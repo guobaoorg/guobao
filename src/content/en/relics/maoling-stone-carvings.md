@@ -1,28 +1,28 @@
 ---
 id: maoling-stone-carvings
 name: "Maoling Stone Carvings"
-era: "Han Dynasty"
+era: "Western Han"
 category: "Stone Carving"
 museum: "茂陵博物馆"
 province: shaanxi
 provinceName: "陕西省"
 batch: 1
 protection: "Grade I"
-excavation: ""
-tags: ["Stone Carving", "Han Dynasty", "Forbidden from Export"]
+excavation: "In front of and around the tomb of Huo Qubing east of Maoling, Xingping, Shaanxi"
+tags: ["Stone Carving", "Western Han", "Forbidden from Export"]
 confidence: "high"
-contentStatus: draft
-sources: ["国家文物局禁止出国(境)展览文物名录", "茂陵博物馆官网藏品信息", "学术图录交叉验证"]
+contentStatus: published
+sources: ["National Cultural Heritage Administration, 'First Batch of Cultural Relics Prohibited from Overseas Exhibition' (2002)", "Maoling Museum, 'Stone Carvings at the Tomb of Huo Qubing' collection page", "Shaanxi Institute of Archaeology, survey materials on the stone carvings at Huo Qubing's tomb, Maoling"]
 ---
 
 ## Introduction
-Maoling Stone Carvings is a Han Dynasty stone carving and one of the 195 relics forbidden from export (Batch 1), currently housed in 茂陵博物馆. As a representative stone carving of the Han Dynasty, it holds exceptional historical, artistic, and scientific value as a tangible testament to Chinese civilization.
+The Maoling Stone Carvings are a group of large Western Han tomb sculptures arranged before and around the tomb of Huo Qubing east of Maoling in Xingping, Shaanxi, now protected by the Maoling Museum. Sixteen sculptures survive, including the horse treading on a Xiongnu warrior, a leaping horse, reclining horse, crouching tiger, reclining elephant, stone frog, stone fish and beast devouring a sheep, each carved only lightly from a natural boulder. They were set up by Emperor Wu to commemorate General Huo Qubing's victories over the Xiongnu and constitute the earliest and largest group of Western Han tomb sculptures known in China. In 2002 they entered the first list of relics barred from overseas exhibition.
 
 ## History
-Maoling Stone Carvings dates to the Han Dynasty. The Han Dynasty was a period of remarkable achievement in craftsmanship and aesthetics. Surviving intact for over a millennium, it attests to the continuity of Chinese civilization.
+Huo Qubing was a famous Western Han general under Emperor Wu who led several campaigns against the Xiongnu and was enfeoffed as General of the Agile Cavalry and Marquis of Champion. He died in 117 BCE at the age of twenty-four, and the emperor ordered his tomb mound built in the form of the Qilian Mountains to honour his campaigns there, placing large stone figures before and around it. More sculptures may once have stood there; after two thousand years of weather, war and natural damage sixteen remain, now displayed in the Maoling Museum. Subjects include war horses, beasts, elephants, frogs and fish, as well as narrative pieces such as the horse trampling the Xiongnu and the beast eating a sheep, the former symbolizing Han victory. Scholars noticed the carvings in the Republican period, and after 1949 they were systematically surveyed, protected and exhibited.
 
 ## Body
-As a Han Dynasty stone carving, Maoling Stone Carvings embodies the pinnacle of stone carving craftsmanship of its time. Its refined technique, distinctive form, and elegant decoration embody the superb skill and aesthetic pursuit of ancient artisans.
+All were made from local granite or limestone boulders, the carvers cutting only where necessary according to each stone's original shape, texture and mass, leaving rough natural surfaces while defining heads, limbs and movement. This method of following the stone gives the sculptures a massive, simple vitality. In the horse treading on the Xiongnu, the horse stands head raised, ears pricked and legs thick, while beneath its belly a Xiongnu warrior lies on his back clutching a bow; the leaping horse rears with hind legs tucked and muscles tense; the reclining horse turns its head with calm expression; the crouching tiger hugs the rock, head on forepaws, spine rising, poised to spring. The carvers sought overall mass and animal spirit rather than fine detail, their archaic rough strokes blending with the mound that recalls the Qilian Mountains.
 
 ## Value
-Maoling Stone Carvings is among the relics forbidden from export, representing irreplaceable historical, artistic, and scientific value. As a precious relic, it is vital material evidence for studying Han Dynasty history, culture, and technology. The list of 195 relics forbidden from export represents China's highest level of cultural relic protection — Maoling Stone Carvings truly deserves the title of "national treasure among national treasures."
+Using natural boulders and following their forms, the Maoling carvings inaugurated monumental tomb sculpture in China and deeply influenced Eastern Han stone sheep and beasts and later Six Dynasties tomb figurines. Their horses, tigers and anti-Xiongnu subjects record the military achievements and Silk Road expansion of Emperor Wu's reign, giving them strong commemorative meaning. In art they use the simplest cutting to convey the grandeur of the Han spirit and are recognised as masterpieces of Western Han sculpture and an early model of expressive, idea-led carving, hence their place among the first relics protected from overseas exhibition.

@@ -444,7 +444,7 @@
       "province": "shaanxi",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "qiang-pan-water-vessel",
@@ -456,7 +456,7 @@
       "province": "shaanxi",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "chunhua-large-ding",
@@ -468,7 +468,7 @@
       "province": "shaanxi",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "he-zun-wine-vessel",
@@ -480,7 +480,7 @@
       "province": "shaanxi",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "maoling-stone-carvings",
@@ -492,7 +492,7 @@
       "province": "shaanxi",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "nestorian-stele",
