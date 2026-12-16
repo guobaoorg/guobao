@@ -2,7 +2,7 @@
 
 > 状态：**现行 · 唯一执行依据**
 > 制定日期：2026-12-16
-> **执行进度（2026-12-16 更新）**：阶段 0 ✅ 完成；阶段 1 ✅ 完成；阶段 2A relics 195/195 ✅；阶段 2B nature 35/35 ✅；阶段 2C craft 核心 64/64 ✅ 并扩容至 82 条全部 pass（最新批次 17）。阶段 3 图片管线已打通：通过 Wikimedia Commons 核实许可并下载 CC0/公有领域真实文物图 2 张（龙泉青瓷、景德镇青花），登记于 `data/image-manifest.json` 的 `images` 数组，verify 图片维度通过。**下一步：继续 craft 扩容（目标 ~300）、nature 扩容（目标 ~100），同步扩充图片库。**
+> **执行进度（2026-12-16 更新）**：阶段 0 ✅ 完成；阶段 1 ✅ 完成；阶段 2A relics 195/195 ✅；阶段 2B nature 41 条全部 pass（核心 35 + 扩容 6：川金丝猴、海南坡鹿、普氏原羚、野骆驼、黑颈鹤、白鹤）；阶段 2C craft 118 条全部 pass（110 pass / 8 warn / 0 fail）。阶段 3：图片许可核验与入库管线已打通，`data/image-manifest.json` 已登记 5 张 CC0/公有领域/CC BY 真实图片，craft 详情页与 `/gallery` 已接入真实图片与署名。阶段 5 提前完成：canonical / hreflang / Open Graph / JSON-LD、robots.txt、404 页、全站统一搜索索引（11720 条，覆盖 buildings / relics / nature / craft / trails，gzip 875 KB）。**下一步：继续 craft 扩容（目标 ~300）、nature 扩容（目标 ~100）与图片库扩充；阶段 4 国保 5469 条 S/A/B 分级重做。**
 > 取代：`REFACTOR-PLAN.md` v2.0 的实施路线部分、`NEW-SITES-CONTENT-PLAN.md` v1.1 的进度与验收部分（两文仍作为设计依据与历史记录保留，冲突处以本文为准）
 > 配套：`HANDOFF.md`（交接）、`PROJECT-SUMMARY.md`（现状快照）、`DEPLOYMENT.md`（部署手册）
 
