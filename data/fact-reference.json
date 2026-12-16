@@ -2147,6 +2147,24 @@
       "protection": "国家一级",
       "iucn": "极危(CR)",
       "province": "jilin"
+    },
+    {
+      "name": "黑叶猴",
+      "nameEn": "François' Langur",
+      "scientificName": "Trachypithecus francoisi",
+      "category": "哺乳动物",
+      "protection": "国家一级",
+      "iucn": "濒危(EN)",
+      "province": "guizhou"
+    },
+    {
+      "name": "白头叶猴",
+      "nameEn": "White-headed Langur",
+      "scientificName": "Trachypithecus leucocephalus",
+      "category": "哺乳动物",
+      "protection": "国家一级",
+      "iucn": "极危(CR)",
+      "province": "guangxi"
     }
   ]
 }

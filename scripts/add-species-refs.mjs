@@ -9,6 +9,8 @@ const add = [
   { name: '云豹', nameEn: 'Clouded Leopard', scientificName: 'Neofelis nebulosa', category: '哺乳动物', protection: '国家一级', iucn: '易危(VU)', province: 'yunnan' },
   { name: '中华穿山甲', nameEn: 'Chinese Pangolin', scientificName: 'Manis pentadactyla', category: '哺乳动物', protection: '国家一级', iucn: '极危(CR)', province: 'yunnan' },
   { name: '东北豹', nameEn: 'Amur Leopard', scientificName: 'Panthera pardus orientalis', category: '哺乳动物', protection: '国家一级', iucn: '极危(CR)', province: 'jilin' },
+  { name: '黑叶猴', nameEn: "François' Langur", scientificName: 'Trachypithecus francoisi', category: '哺乳动物', protection: '国家一级', iucn: '濒危(EN)', province: 'guizhou' },
+  { name: '白头叶猴', nameEn: 'White-headed Langur', scientificName: 'Trachypithecus leucocephalus', category: '哺乳动物', protection: '国家一级', iucn: '极危(CR)', province: 'guangxi' },
 ];
 for (const a of add) if (!fr.flagshipSpecies.some((x) => x.name === a.name)) fr.flagshipSpecies.push(a);
 fs.writeFileSync(p, JSON.stringify(fr, null, 2) + '\n', 'utf8');
