@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-16T05:46:39.117Z",
+ "generatedAt": "2026-12-16T05:49:00.534Z",
  "gate": false,
  "summary": {
   "relics": {
-   "total": 151,
-   "pass": 151,
+   "total": 156,
+   "pass": 156,
    "warn": 0,
    "fail": 0,
    "byStatus": {
-    "published": 151
+    "published": 156
    },
    "dimFail": {},
    "dimWarn": {},
@@ -164,6 +164,15 @@
    "site": "relics",
    "id": "bronze-jin-table",
    "name": "淅川出土铜禁",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
+   "id": "bronze-pot-with-gold-and-silver-inlay-and-openwork-mesh",
+   "name": "战国错金银镶嵌丝网套铜壶",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -353,6 +362,15 @@
    "site": "relics",
    "id": "court-ladies-waving-fan",
    "name": "挥扇仕女图",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
+   "id": "cowrie-container-with-oath-taking-scene",
+   "name": "西汉诅盟场面贮贝器",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -810,6 +828,15 @@
   },
   {
    "site": "relics",
+   "id": "lai-pan",
+   "name": "西周逨盘",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
    "id": "large-bronze-ding-of-zhu-ke",
    "name": "铸客大铜鼎",
    "status": "published",
@@ -1125,6 +1152,15 @@
   },
   {
    "site": "relics",
+   "id": "shang-yang-square-sheng",
+   "name": "战国商鞅方升",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
    "id": "shang-zilong-ding",
    "name": "商子龙鼎",
    "status": "published",
@@ -1271,6 +1307,15 @@
    "site": "relics",
    "id": "sun-and-immortal-birds-gold-ornament",
    "name": "太阳神鸟金箔片",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
+   "id": "sword-of-goujian",
+   "name": "春秋越王勾践剑",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
