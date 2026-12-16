@@ -1524,7 +1524,7 @@
       "province": "shaanxi",
       "batch": 3,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "song-rubbing-of-hua-shan-stele",
@@ -1536,7 +1536,7 @@
       "province": "beijing",
       "batch": 3,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "cao-quan-stele-rubbing",
@@ -1548,7 +1548,7 @@
       "province": "shanghai",
       "batch": 3,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "qieyun-rhyme-book",
@@ -1560,7 +1560,7 @@
       "province": "beijing",
       "batch": 3,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "kaibao-zang-scripture",
@@ -1572,7 +1572,7 @@
       "province": "beijing",
       "batch": 3,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "fan-zhongyan-collection",
