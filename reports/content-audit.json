@@ -1,17 +1,19 @@
 {
- "generatedAt": "2026-12-16T09:17:02.796Z",
+ "generatedAt": "2026-12-16T09:22:17.989Z",
  "gate": false,
  "summary": {
   "craft": {
-   "total": 94,
-   "pass": 94,
-   "warn": 0,
+   "total": 100,
+   "pass": 92,
+   "warn": 8,
    "fail": 0,
    "byStatus": {
-    "published": 94
+    "published": 100
    },
    "dimFail": {},
-   "dimWarn": {},
+   "dimWarn": {
+    "template": 13
+   },
    "reasonCount": {}
   }
  },
@@ -189,6 +191,28 @@
   },
   {
    "site": "craft",
+   "id": "henan-quju",
+   "name": "河南曲剧",
+   "status": "published",
+   "verdict": "warn",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "warn",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 10.3%（≥ 10% 提醒）"
+    },
+    {
+     "level": "warn",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 15.0%（≥ 10% 提醒）"
+    }
+   ]
+  },
+  {
+   "site": "craft",
    "id": "hu-brush-making",
    "name": "湖笔制作技艺",
    "status": "published",
@@ -204,6 +228,28 @@
    "verdict": "pass",
    "tier": "curated",
    "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "huai-opera",
+   "name": "淮剧",
+   "status": "published",
+   "verdict": "warn",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "warn",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 11.5%（≥ 10% 提醒）"
+    },
+    {
+     "level": "warn",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 14.5%（≥ 10% 提醒）"
+    }
+   ]
   },
   {
    "site": "craft",
@@ -273,9 +319,16 @@
    "id": "jin-opera",
    "name": "晋剧",
    "status": "published",
-   "verdict": "pass",
+   "verdict": "warn",
    "tier": "curated",
-   "issues": []
+   "issues": [
+    {
+     "level": "warn",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 14.3%（≥ 10% 提醒）"
+    }
+   ]
   },
   {
    "site": "craft",
@@ -351,6 +404,28 @@
   },
   {
    "site": "craft",
+   "id": "lu-opera",
+   "name": "吕剧",
+   "status": "published",
+   "verdict": "warn",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "warn",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 10.2%（≥ 10% 提醒）"
+    },
+    {
+     "level": "warn",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 12.2%（≥ 10% 提醒）"
+    }
+   ]
+  },
+  {
+   "site": "craft",
    "id": "mongolian-long-song",
    "name": "蒙古长调",
    "status": "published",
@@ -405,6 +480,28 @@
   },
   {
    "site": "craft",
+   "id": "north-road-bangzi",
+   "name": "北路梆子",
+   "status": "published",
+   "verdict": "warn",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "warn",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 10.4%（≥ 10% 提醒）"
+    },
+    {
+     "level": "warn",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 16.8%（≥ 10% 提醒）"
+    }
+   ]
+  },
+  {
+   "site": "craft",
    "id": "northeast-errenzhuan",
    "name": "东北二人转",
    "status": "published",
@@ -453,9 +550,16 @@
    "id": "pu-opera",
    "name": "蒲剧",
    "status": "published",
-   "verdict": "pass",
+   "verdict": "warn",
    "tier": "curated",
-   "issues": []
+   "issues": [
+    {
+     "level": "warn",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 12.2%（≥ 10% 提醒）"
+    }
+   ]
   },
   {
    "site": "craft",
@@ -501,6 +605,28 @@
    "verdict": "pass",
    "tier": "curated",
    "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "shangdang-bangzi",
+   "name": "上党梆子",
+   "status": "published",
+   "verdict": "warn",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "warn",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 10.4%（≥ 10% 提醒）"
+    },
+    {
+     "level": "warn",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 16.5%（≥ 10% 提醒）"
+    }
+   ]
   },
   {
    "site": "craft",
@@ -699,6 +825,22 @@
    "verdict": "pass",
    "tier": "curated",
    "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "xi-opera",
+   "name": "锡剧",
+   "status": "published",
+   "verdict": "warn",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "warn",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 12.8%（≥ 10% 提醒）"
+    }
+   ]
   },
   {
    "site": "craft",
