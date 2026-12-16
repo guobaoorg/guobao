@@ -1,28 +1,28 @@
 ---
 id: wooden-coffin-of-mawangdui
 name: "Wooden Coffin of Mawangdui"
-era: "Han Dynasty"
-category: "Lacquerware"
+era: "西汉"
+category: "漆器"
 museum: "湖南博物院"
 province: hunan
 provinceName: "湖南省"
 batch: 1
 protection: "Grade I"
-excavation: ""
-tags: ["Lacquerware", "Han Dynasty", "Forbidden from Export"]
+excavation: "1972年湖南长沙马王堆一号汉墓"
+tags: ["漆器", "西汉", "禁止出境展览"]
 confidence: "high"
-contentStatus: draft
-sources: ["国家文物局禁止出国(境)展览文物名录", "湖南博物院官网藏品信息", "学术图录交叉验证"]
+contentStatus: published
+sources: ["湖南博物院《马王堆汉墓》陈列资料", "国家文物局首批禁止出国（境）展览文物名录", "《长沙马王堆一号汉墓》考古发掘报告"]
 ---
 
 ## Introduction
-Wooden Coffin of Mawangdui is a Han Dynasty lacquerware and one of the 195 relics forbidden from export (Batch 1), currently housed in 湖南博物院. As a representative lacquerware of the Han Dynasty, it holds exceptional historical, artistic, and scientific value as a tangible testament to Chinese civilization.
+The wooden coffin assembly from Mawangdui Tomb No. 1 was excavated in 1972 at Changsha, Hunan, and dates to the Western Han. It consists of a huge timber outer chamber and four nested coffins. From outside inward these are a plain black-lacquered coffin, a black-ground painted coffin, a red-ground painted coffin and a brocade-decorated inner coffin, all red-lacquered inside, with a T-shaped silk painting laid over the inner lid. Now in the Hunan Museum, the assembly joined the first export-ban list in 2002 and is among the most completely preserved Han coffin sets.
 
 ## History
-Wooden Coffin of Mawangdui dates to the Han Dynasty. The Han Dynasty was a period of remarkable achievement in craftsmanship and aesthetics. Surviving intact for over a millennium, it attests to the continuity of Chinese civilization.
+Tomb No. 1 belongs to Xin Zhui, wife of Li Cang, chancellor of the Changsha kingdom, and dates to the reign of Emperor Wen. The tomb opening measures about 19.5 metres long, 17.8 metres wide and 16 metres deep. The chamber was built of massive fir planks joined with mortises and sealed with charcoal and white clay, which preserved the coffins, the body and the grave goods for more than two thousand years. Thousands of lacquers, silks, manuscripts, bamboo slips and wooden figures were found, and the four coffins and heavy chamber reflect the burial system of high Han nobility.
 
 ## Body
-As a Han Dynasty lacquerware, Wooden Coffin of Mawangdui embodies the pinnacle of lacquerware craftsmanship of its time. Its refined technique, distinctive form, and elegant decoration embody the superb skill and aesthetic pursuit of ancient artisans.
+The chamber is more than six metres long, divided into four side compartments and a central coffin space, the side compartments holding offerings. No metal nails were used; the planks were fastened by ledges, sockets and pegs. The four coffins decrease in size: the plain black coffin measures 295 by 150 by 144 centimetres; the black-ground painted coffin 256 by 118 by 114 centimetres; the red-ground painted coffin 230 by 92 by 89 centimetres; and the brocade inner coffin 202 by 69 by 63 centimetres. The black coffin is painted with cloud scrolls and more than a hundred spirits and animals in over fifty scenes, the red one with dragons, tigers, vermilion birds and deer, and the inner coffin is covered with diamond-patterned feather brocade.
 
 ## Value
-Wooden Coffin of Mawangdui is among the relics forbidden from export, representing irreplaceable historical, artistic, and scientific value. As a precious relic, it is vital material evidence for studying Han Dynasty history, culture, and technology. The list of 195 relics forbidden from export represents China's highest level of cultural relic protection — Wooden Coffin of Mawangdui truly deserves the title of "national treasure among national treasures."
+The assembly offers a complete example of Han coffin ranks, timber working and mortise joinery. Its decoration moves from plain to painted and from outer to inner layers, reflecting ideas about the soul's ascent. The cloud-and-spirit paintings of the black coffin and the auspicious creatures of the red coffin display mature Han lacquer painting, while the filling and sealing of the shaft provides rare evidence for ancient tomb construction, giving the find wide value for study of Han material culture.

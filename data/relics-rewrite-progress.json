@@ -684,7 +684,7 @@
       "province": "hunan",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "plain-gauze-gown",
@@ -696,7 +696,7 @@
       "province": "hunan",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "wooden-coffin-of-mawangdui",
@@ -708,7 +708,7 @@
       "province": "hunan",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "t-shaped-silk-painting",
@@ -720,7 +720,7 @@
       "province": "hunan",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "brocade-with-cloud-and-sun-patterns",
@@ -732,7 +732,7 @@
       "province": "qinghai",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "tangut-buddhist-scripture",

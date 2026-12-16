@@ -1,28 +1,28 @@
 ---
 id: silk-painting-of-dragon-and-phoenix
 name: "Silk Painting of Dragon and Phoenix"
-era: "Warring States"
-category: "Painting & Calligraphy"
+era: "战国中晚期"
+category: "书画"
 museum: "湖南博物院"
 province: hunan
 provinceName: "湖南省"
 batch: 1
 protection: "Grade I"
-excavation: ""
-tags: ["Painting & Calligraphy", "Warring States", "Forbidden from Export"]
+excavation: "1949年湖南长沙陈家大山楚墓"
+tags: ["书画", "战国中晚期", "禁止出境展览"]
 confidence: "high"
-contentStatus: draft
-sources: ["国家文物局禁止出国(境)展览文物名录", "湖南博物院官网藏品信息", "学术图录交叉验证"]
+contentStatus: published
+sources: ["湖南博物院官网《人物龙凤帛画》藏品介绍", "国家文物局首批禁止出国（境）展览文物名录", "《文物》长沙陈家大山楚墓帛画研究"]
 ---
 
 ## Introduction
-Silk Painting of Dragon and Phoenix is a Warring States painting & calligraphy and one of the 195 relics forbidden from export (Batch 1), currently housed in 湖南博物院. As a representative painting & calligraphy of the Warring States, it holds exceptional historical, artistic, and scientific value as a tangible testament to Chinese civilization.
+The Silk Painting of a Figure with Dragon and Phoenix is a Warring States silk painting found in 1949 in a Chu tomb at Chejiadashan, Changsha, Hunan. It measures 31 centimetres high and 22.5 centimetres wide. In the lower part a slender woman with a high bun, wide sleeves and a long skirt stands in profile with her hands joined in prayer, while above her a phoenix spreads its wings and a dragon rises in winding curves. It is understood as a funerary banner to guide the soul. Now in the Hunan Museum, it joined the first export-ban list in 2002.
 
 ## History
-Silk Painting of Dragon and Phoenix dates to the Warring States. The Warring States was a period of remarkable achievement in craftsmanship and aesthetics. Surviving intact for over a millennium, it attests to the continuity of Chinese civilization.
+The painting came to light in the late 1940s after the tomb had been looted, and it was later recovered by cultural workers and entered the collection of the Hunan Museum. Because it was not scientifically excavated, full information about the tomb is lost, and scholars date it to the middle or late Warring States period by comparison with other Chu tombs in the Changsha area and their grave goods. Chu people revered spirits and used silk images in funerary rites; this painting and the man-riding-dragon banner found at Zidanku in 1973 together form the material sequence of Chu painting.
 
 ## Body
-As a Warring States painting & calligraphy, Silk Painting of Dragon and Phoenix embodies the pinnacle of painting & calligraphy craftsmanship of its time. Its refined technique, distinctive form, and elegant decoration embody the superb skill and aesthetic pursuit of ancient artisans.
+The painting is drawn in ink with light colour on fine plain silk. The woman wears her hair in a high bun and a long trailing skirt with drooping wide sleeves; she leans slightly forward with her hands crossed at her chest in prayer. A crescent-shaped object beneath her feet is interpreted as cloud vapour or a dragon boat. Above, the phoenix lifts its head and spreads its wings with raised tail feathers and a curved neck, while a dragon winds upward on the left with outstretched claws. The lines are firm and elastic, and the slender figure already shows the beginnings of a linear style.
 
 ## Value
-Silk Painting of Dragon and Phoenix is among the relics forbidden from export, representing irreplaceable historical, artistic, and scientific value. As a precious relic, it is vital material evidence for studying Warring States history, culture, and technology. The list of 195 relics forbidden from export represents China's highest level of cultural relic protection — Silk Painting of Dragon and Phoenix truly deserves the title of "national treasure among national treasures."
+The banner records Chu beliefs about life and ascent to heaven and provides direct material for the study of funerary banners and Warring States burial custom. The woman's dress, hairstyle and bearing reflect the taste of the Chu nobility, and the composition of dragon, phoenix and figure strongly influenced Han silk paintings. As one of the earliest independent Chinese paintings, it holds an irreplaceable place in the history of painting, costume and Chu culture, and it is celebrated together with the man-riding-dragon banner as a pair of pre-Qin masterpieces.
