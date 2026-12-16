@@ -2,27 +2,26 @@
 id: giant-panda-national-park
 name: "Giant Panda National Park"
 nameEn: "Giant Panda National Park"
-
-category: "National Park"
-
-
+scientificName: "National Park"
+category: "国家公园"
 distribution: "四川省"
 province: sichuan
 provinceName: "四川省"
+protection: "国家级"
 tags: ["National Park", "Nature Treasure"]
 confidence: "high"
-contentStatus: draft
-sources: ["UNESCO 世界遗产名录", "国家林草局/国家公园管理局", " provincial 官方资料"]
+contentStatus: published
+sources: ["National Forestry and Grassland Administration plan for Giant Panda National Park", "Giant Panda National Park Administration report on park development", "Sichuan Forestry and Grassland Bureau overview of the Sichuan section of the park", "Shaanxi Forestry Bureau overview of the Shaanxi section of the park", "Gansu Forestry and Grassland Bureau overview of the Gansu section of the park"]
 ---
 
 ## Introduction
-大熊猫国家公园（Giant Panda National Park）位于四川省，是中国第一批国家公园之一。以其独特的自然景观、丰富的生物多样性和重要的生态功能闻名，是中国的"自然国宝"。
+Giant Panda National Park is one of China's first five national parks, formally established on 12 October 2021 from panda reserves and scenic areas in Sichuan, Shaanxi and Gansu. Covering about 22,000 square kilometres, it spans the three provinces and the prefectures and cities of Chengdu, Mianyang, Deyang, Guangyuan, Ya'an, Meishan, Ngawa, Hanzhong and Longnan. Lying in the Qionglai, Min, Qinling and West Qinling mountains, it is the core range of the wild giant panda, protecting about seventy per cent of China's wild pandas and most of their habitat. Mountains rise from about 1,000 metres to over 5,000 metres, holding large areas of subtropical mountain forest and subalpine conifer forest and sheltering golden snub-nosed monkey, takin, red panda and snow leopard, a key area for global biodiversity.
 
 ## History
-大熊猫国家公园历经亿万年地质演化和自然作用形成，记录了地球历史的重要阶段。2016 年起，中国启动国家公园体制试点，大熊猫国家公园作为第一批国家公园之一，实行最严格的保护管理。
+Panda protection began in the 1960s, and after Wolong and other reserves were founded in 1963 dozens of panda reserves followed across Sichuan, Shaanxi and Gansu. From the 1980s China worked with the World Wide Fund for Nature and other bodies on surveys and protection, in the 1990s launched natural forest protection and reforestation, and in the 2000s built habitat corridors. In 2017 the national park pilot began, with the three provinces exploring unified cross-provincial management, habitat restoration, ecological relocation and community co-management. On 12 October 2021 Giant Panda National Park was formally set up, a landmark in China's national park system. The administration has since advanced registration, zoned control and ecological compensation, closed mines and hydropower stations in the core zone, built corridors to reconnect fragmented habitat, and employed local residents as ecological rangers, combining conservation with community development.
 
 ## Body
-大熊猫国家公园拥有独特的自然景观和生态系统，是众多珍稀野生动物的栖息地。其地质地貌、水文特征和生物群落具有极高的科研价值和美学价值，是开展生态保护和环境教育的天然场所。
+The park lies in high mountains and gorges where the eastern Qinghai-Tibet Plateau drops toward the Sichuan Basin, built around the Qionglai, Min and Qinling ranges with ridges mostly above 3,000 metres. Siguniang Mountain's Yaomei Peak rises 6,250 metres and Xuebaoding 5,588 metres, with modern glaciers, alpine lakes and deep gorges. Forest changes from evergreen broad-leaved through mixed forest to subalpine dark conifer forest and alpine scrub and meadow, dominated by fir, spruce, hemlock, birch and maple, with dense bamboo beneath, the panda's main food. Thousands of higher plants have been recorded, including dove tree, yew, beech and Katsura. Wildlife includes wild giant panda, golden snub-nosed monkey, red panda, takin, forest musk deer, snow leopard, clouded leopard and Temminck's tragopan. The park lies at the headwaters of many Yangtze tributaries, storing water, holding soil and forming part of the upper Yangtze ecological barrier.
 
 ## Value
-大熊猫国家公园是中国的自然瑰宝，具有生态、科研、美学和文化多重价值。保护大熊猫国家公园就是保护中国的自然遗产，为子孙后代留下宝贵的自然资源。
+Giant Panda National Park preserves the world's most important wild panda population and habitat, crucial for the species' survival and genetic diversity. By uniting scattered protected areas across three provinces and linking fragmented habitat with corridors, it lets pandas and other wildlife range and breed more widely, marking a shift in China's protected area system from fragmented sector management to unified and efficient administration. As an upper Yangtze ecological barrier, the park stores water, absorbs carbon and sustains biodiversity. Its development also weighs community needs, involving residents through ranger posts, concession operations and ecological compensation, while Tibetan and Qiang cultures blend with conservation; the park has become a destination for nature education and eco-tourism, showing the world China's ecological civilisation in practice.

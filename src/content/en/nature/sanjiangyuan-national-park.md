@@ -2,27 +2,26 @@
 id: sanjiangyuan-national-park
 name: "Sanjiangyuan National Park"
 nameEn: "Sanjiangyuan National Park"
-
-category: "National Park"
-
-
+scientificName: "National Park"
+category: "国家公园"
 distribution: "青海省"
 province: qinghai
 provinceName: "青海省"
+protection: "国家级"
 tags: ["National Park", "Nature Treasure"]
 confidence: "high"
-contentStatus: draft
-sources: ["UNESCO 世界遗产名录", "国家林草局/国家公园管理局", " provincial 官方资料"]
+contentStatus: published
+sources: ["National Forestry and Grassland Administration plan for Sanjiangyuan National Park", "Sanjiangyuan National Park Administration report on park construction and management", "Qinghai Provincial Forestry and Grassland Bureau note on ecological protection in the park", "Northwest Institute of Plateau Biology, Chinese Academy of Sciences monitoring of the Sanjiangyuan ecosystem", "Yushu Prefecture Government overview of community co-management in the park"]
 ---
 
 ## Introduction
-三江源国家公园（Sanjiangyuan National Park）位于青海省，是中国第一批国家公园之一。以其独特的自然景观、丰富的生物多样性和重要的生态功能闻名，是中国的"自然国宝"。
+Deep in the Qinghai-Tibet Plateau of south-western Qinghai, Sanjiangyuan National Park was formally established on 12 October 2021, and with about 190,700 square kilometres it is the largest of China's first five national parks. It includes the Yangtze source, Yellow River source and Lancang source areas, spanning Yushu, Guoluo, Hainan and Huangnan prefectures. Averaging above 4,500 metres, it is the headwater of the Yangtze, Yellow and Lancang rivers, known as China's water tower. Glaciers, snow peaks, alpine meadow, steppe, wetlands and lakes dominate, home to Tibetan antelope, wild yak, snow leopard, Tibetan wild ass and black-necked crane, a key area for high-cold ecosystems and biodiversity. Sanjiangyuan also carries Tibetan herding culture and ecological tradition, with the one household, one post ranger system exploring harmony between people and nature.
 
 ## History
-三江源国家公园历经亿万年地质演化和自然作用形成，记录了地球历史的重要阶段。2016 年起，中国启动国家公园体制试点，三江源国家公园作为第一批国家公园之一，实行最严格的保护管理。
+The area has long been Tibetan grazing land, and in the late twentieth century climate change and overgrazing brought grassland degradation, shrinking lakes and loss of wetlands. A nature reserve was set up in 2000 and made national in 2003; in 2005 the Sanjiangyuan ecological protection project began, with grazing withdrawal, ecological resettlement, rodent control and wetland protection. In 2017 the national park pilot started as China's first, merging Hoh Xil, Sanjiangyuan, Longbao and other protected areas under unified natural resource management and enforcement. Qinghai adopted the Sanjiangyuan National Park regulations in 2018, and on 12 October 2021 the park was formally established. Over the years more than 17,000 ecological rangers, one post per household, have let local herders take part in patrol and monitoring; grassland has recovered and antelope and snow leopard populations have clearly risen.
 
 ## Body
-三江源国家公园拥有独特的自然景观和生态系统，是众多珍稀野生动物的栖息地。其地质地貌、水文特征和生物群落具有极高的科研价值和美学价值，是开展生态保护和环境教育的天然场所。
+The park lies deep in the Qinghai-Tibet Plateau, high and rolling, averaging over 4,500 metres, crossed by the Kunlun, Tanggula and Bayan Har mountains and dotted with lakes such as Zhaling, Eling, Hoh Xil and Taiyang. The Yangtze source area is built around the Tuotuo and Tongtian rivers, the Yellow River source has Zhaling and Eling lakes and the Kari Qu headwaters, and the Lancang source lies in Zadoi, Yushu. Cold and dry with sharp day-night swings, glaciers, permafrost, alpine meadow and highland wetlands form a distinctive water and ecological system, meltwater gathering into rivers that supply the lower reaches. Plateau species predominate: Tibetan antelope, wild yak, Tibetan wild ass, Tibetan gazelle, snow leopard, brown bear, Tibetan fox, upland buzzard and black-necked crane, with sedge, kobresia and cushion plants. Historic sites such as Jyegu Monastery and the Princess Wencheng Temple and Tibetan herding ways remain in the park.
 
 ## Value
-三江源国家公园是中国的自然瑰宝，具有生态、科研、美学和文化多重价值。保护三江源国家公园就是保护中国的自然遗产，为子孙后代留下宝贵的自然资源。
+Lying on the Third Pole, Sanjiangyuan holds a unique high-cold ecosystem and is a natural laboratory for its evolution, climate response and biodiversity. As the source of the Yangtze, Yellow and Lancang rivers, the Chinese water tower stores vast fresh water in ice, lakes and wetlands that underpins water security for hundreds of millions downstream, a value no substitute can replace. Ecological resettlement, grazing withdrawal, resting pastures and the ranger system have restored grassland and wildlife, with Tibetan antelope recovering from the brink, showing that conservation and herder livelihoods can go together. The one post per household ranger model and unified management are a demonstration of China's national park reform; Tibetan herders taking part in patrols carry on a tradition of reverence for mountains and life, and the park has become a platform for plateau research, environmental education and sustainable tourism.
