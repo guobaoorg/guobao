@@ -1,0 +1,86 @@
+---
+// 图片瀑布流画廊骨架页（第一步 1.8：验证图片分站引用链路）
+// 实际图片数据来自 image-manifest.json（构建期注入或运行时加载）
+// 正式图片分站是独立子域名（{主题}img.guobao.org），此页为主站内的画廊预览
+import PageLayout from '../layouts/PageLayout.astro';
+import { getLangFromUrl, type Lang } from '../utils/i18n';
+
+const lang = getLangFromUrl(Astro.url) as Lang;
+
+// 占位图数据（验证瀑布流布局；正式数据从图片分站清单加载）
+const placeholderImages = Array.from({ length: 12 }, (_, i) => ({
+  id: `placeholder-${i}`,
+  title: lang === 'zh' ? `示例图片 ${i + 1}` : `Sample Image ${i + 1}`,
+  // 用 picsum 占位图验证布局（正式环境替换为图片分站 URL）
+  src: `https://picsum.photos/seed/guobao${i}/400/${300 + (i % 4) * 80}`,
+  theme: ['sites', 'relics', 'nature', 'craft'][i % 4],
+}));
+
+const themes = [
+  { key: 'sites', label: lang === 'zh' ? '建筑' : 'Sites', icon: '🏛️' },
+  { key: 'relics', label: lang === 'zh' ? '文物' : 'Relics', icon: '🏺' },
+  { key: 'nature', label: lang === 'zh' ? '自然' : 'Nature', icon: '🌿' },
+  { key: 'craft', label: lang === 'zh' ? '技艺' : 'Craft', icon: '🎭' },
+];
+---
+
+<PageLayout lang={lang} currentPath="/gallery" title={lang === 'zh' ? '图片画廊' : 'Image Gallery'}>
+  <div class="container">
+    <header class="gallery-header">
+      <h1>{lang === 'zh' ? '图片画廊' : 'Image Gallery'}</h1>
+      <p class="gallery-subtitle">
+        {lang === 'zh'
+          ? '免费商用文物图片瀑布流——按主题浏览，所有图片均来自 Wikimedia Commons 等开放来源（署名见图片下方）。'
+          : 'Freely-usable cultural heritage images in a masonry layout — browse by theme. All images from open sources (attribution below each image).'}
+      </p>
+    </header>
+
+    <div class="gallery-themes">
+      {themes.map((t) => (
+        <span class="gallery-theme-chip">{t.icon} {t.label}</span>
+      ))}
+    </div>
+
+    <div class="masonry">
+      {placeholderImages.map((img) => (
+        <div class="masonry-item" data-theme={img.theme}>
+          <img src={img.src} alt={img.title} loading="lazy" />
+          <div class="masonry-item__overlay">
+            <span class="masonry-item__title">{img.title}</span>
+          </div>
+        </div>
+      ))}
+    </div>
+
+    <p class="gallery-note">
+      {lang === 'zh'
+        ? '注：当前为布局预览（占位图）。正式图片将来自独立图片分站（sitesimg/relicsimg/natureimg/craftimg.guobao.org），主仓库不存储图片。'
+        : 'Note: layout preview with placeholders. Production images will come from dedicated image subdomains (sitesimg/relicsimg/natureimg/craftimg.guobao.org); the main repo stores no images.'}
+    </p>
+  </div>
+</PageLayout>
+
+<style is:global>
+  .gallery-header { text-align: center; padding: 2rem 0 1rem; }
+  .gallery-header h1 { font-size: 1.75rem; color: var(--text-primary); margin-bottom: 0.5rem; }
+  .gallery-subtitle { font-size: 0.875rem; color: var(--text-secondary); max-width: 600px; margin: 0 auto; line-height: 1.7; }
+  .gallery-themes { display: flex; gap: 0.5rem; justify-content: center; flex-wrap: wrap; margin-bottom: 1.5rem; }
+  .gallery-theme-chip { font-size: 0.8125rem; padding: 0.3rem 0.75rem; border-radius: 999px; background: var(--bg-card); border: 1px solid var(--border-color); }
+
+  /* 瀑布流布局（CSS columns 实现 masonry） */
+  .masonry { columns: 4 240px; column-gap: 0.75rem; }
+  .masonry-item {
+    break-inside: avoid; margin-bottom: 0.75rem; position: relative;
+    border-radius: 8px; overflow: hidden; background: var(--bg-card);
+  }
+  .masonry-item img { width: 100%; height: auto; display: block; }
+  .masonry-item__overlay {
+    position: absolute; bottom: 0; left: 0; right: 0;
+    padding: 0.5rem 0.75rem; background: linear-gradient(transparent, rgba(0,0,0,0.6));
+    opacity: 0; transition: opacity 0.2s;
+  }
+  .masonry-item:hover .masonry-item__overlay { opacity: 1; }
+  .masonry-item__title { color: #fff; font-size: 0.8125rem; }
+
+  .gallery-note { font-size: 0.75rem; color: var(--text-muted, #999); text-align: center; padding: 1.5rem 0; line-height: 1.6; }
+</style>

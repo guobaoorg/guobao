@@ -1,0 +1,192 @@
+---
+// ============================================================
+// 全站头部：Logo + 主导航 + 分站入口 + 语言/主题切换
+// ============================================================
+import { t, localePath, type Lang } from '../utils/i18n';
+
+interface Props {
+  lang?: Lang;
+  currentPath?: string;
+}
+
+const { lang = 'zh', currentPath = '/' } = Astro.props;
+
+// 主导航项（适配新分站体系）
+const navItems = [
+  { key: 'home', path: '/', icon: '🏠' },
+  { key: 'map', path: '/map', icon: '🗺️' },
+  { key: 'sites', path: '/sites', icon: '🏛️', external: 'https://sites.guobao.org' },
+  { key: 'relics', path: '/relics', icon: '🏺', external: 'https://relics.guobao.org' },
+  { key: 'nature', path: '/nature', icon: '🌿', external: 'https://nature.guobao.org' },
+  { key: 'craft', path: '/craft', icon: '🎭', external: 'https://craft.guobao.org' },
+  { key: 'search', path: '/search', icon: '🔍' },
+];
+
+const isActive = (path: string) => {
+  if (path === '/') return currentPath === '/' || currentPath === '';
+  return currentPath.startsWith(path);
+};
+
+const langHref = lang === 'zh' ? '/en' + (currentPath === '/' ? '' : currentPath) : (currentPath.startsWith('/en') ? currentPath.slice(3) || '/' : currentPath);
+---
+
+<header class="site-header">
+  <div class="header__inner">
+    <a href={localePath('/', lang)} class="site-logo">
+      <span class="site-logo__icon" aria-hidden="true">🐲</span>
+      <span class="site-logo__text">{t('site.name', lang)}</span>
+    </a>
+
+    <nav class="nav-menu" aria-label="主导航">
+      {navItems.map((item) => (
+        item.external ? (
+          <a href={item.external} class="nav-menu__link">{item.icon} {t(`nav.${item.key}`, lang)}</a>
+        ) : (
+          <a href={localePath(item.path, lang)} class="nav-menu__link" class:list={{ active: isActive(item.path) }}>
+            {item.icon} {t(`nav.${item.key}`, lang)}
+          </a>
+        )
+      ))}
+    </nav>
+
+    <div class="header__actions">
+      <a href={langHref} class="lang-toggle" aria-label={t('common.langSwitch', lang)}>
+        {t('common.langSwitch', lang)}
+      </a>
+      <button class="theme-toggle" id="themeToggle" aria-label={t('common.themeToggle', lang)}>🌓</button>
+      <button class="nav-toggle" id="navToggle" aria-label={t('common.menuToggle', lang)}>☰</button>
+    </div>
+  </div>
+</header>
+
+<style>
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--header-bg);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border-light);
+  }
+
+  .header__inner {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    height: var(--header-height);
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0 12px;
+  }
+
+  .site-logo {
+    display: flex;
+    align-items: center;
+    gap: 0.375rem;
+    font-weight: 700;
+    color: var(--text-primary);
+  }
+
+  .site-logo__icon { font-size: 1.25rem; }
+  .site-logo__text { font-size: 1rem; white-space: nowrap; }
+
+  .nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 0.375rem;
+    margin: 0;
+    padding: 0;
+  }
+
+  .nav-menu__link {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.25rem 0.5rem;
+    border-radius: var(--radius-sm);
+    color: var(--text-secondary);
+    font-size: 0.8125rem;
+    white-space: nowrap;
+  }
+
+  .nav-menu__link:hover {
+    color: var(--text-primary);
+    background: var(--bg-hover);
+  }
+
+  .nav-menu__link.active {
+    color: var(--accent-color);
+    background: var(--accent-soft);
+    font-weight: 600;
+  }
+
+  .header__actions {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    margin-left: auto;
+  }
+
+  .lang-toggle,
+  .theme-toggle,
+  .nav-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 32px;
+    height: 28px;
+    padding: 0 0.5rem;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-sm);
+    background: var(--bg-card);
+    color: var(--text-secondary);
+    font-size: 0.75rem;
+    cursor: pointer;
+    transition: var(--transition-fast);
+  }
+
+  .lang-toggle:hover,
+  .theme-toggle:hover,
+  .nav-toggle:hover {
+    border-color: var(--accent-color);
+    color: var(--accent-color);
+  }
+
+  .nav-toggle { display: none; }
+
+  @media (max-width: 768px) {
+    .nav-menu {
+      display: none;
+      position: fixed;
+      top: var(--header-height);
+      left: 0;
+      right: 0;
+      flex-direction: column;
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border-light);
+      padding: 0.5rem;
+      z-index: 999;
+      gap: 0.25rem;
+    }
+    .nav-menu.active { display: flex; }
+    .nav-toggle { display: inline-flex; }
+  }
+</style>
+
+<script>
+  // 主题切换
+  const themeToggle = document.getElementById('themeToggle');
+  themeToggle?.addEventListener('click', () => {
+    const current = document.documentElement.getAttribute('data-theme');
+    const next = current === 'dark' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', next);
+    try { localStorage.setItem('guobao_theme', next); } catch (e) {}
+  });
+
+  // 移动端菜单
+  const navToggle = document.getElementById('navToggle');
+  const navMenu = document.querySelector('.nav-menu');
+  navToggle?.addEventListener('click', () => {
+    navMenu?.classList.toggle('active');
+  });
+</script>

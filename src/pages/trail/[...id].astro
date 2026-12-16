@@ -1,0 +1,102 @@
+---
+// 路线详情页
+import { getCollection } from 'astro:content';
+import PageLayout from '../../layouts/PageLayout.astro';
+import { getLangFromUrl, useTranslations, localePath, type Lang } from '../../utils/i18n';
+
+export async function getStaticPaths() {
+  const zhTrails = await getCollection('trails-zh');
+  const enTrails = await getCollection('trails-en');
+
+  const paths: Array<{ params: { id: string }; props: { trail: any; lang: 'zh' | 'en' } }> = [];
+  for (const entry of zhTrails) {
+    paths.push({ params: { id: entry.data.id }, props: { trail: entry, lang: 'zh' } });
+  }
+  for (const entry of enTrails) {
+    paths.push({ params: { id: `en/${entry.data.id}` }, props: { trail: entry, lang: 'en' } });
+  }
+  return paths;
+}
+
+const { trail, lang } = Astro.props;
+const tr = useTranslations(lang);
+const { data, body } = trail;
+const sections = data.sections || {};
+
+// 解析站点（从 body 提取 ### 标题）
+const stops: Array<{ title: string; content: string }> = [];
+const stopRegex = /###\s+(.+)\n([\s\S]*?)(?=\n###|\n##|$)/g;
+let m;
+while ((m = stopRegex.exec(body)) !== null) {
+  stops.push({ title: m[1].trim(), content: m[2].trim() });
+}
+---
+
+<PageLayout lang={lang} currentPath="/trail" title={data.title}>
+  <div class="container">
+    <nav class="breadcrumb">
+      <a href={localePath('/', lang)}>{tr('breadcrumb.home')}</a>
+      <span>›</span>
+      <a href={localePath('/trail', lang)}>{tr('nav.trail')}</a>
+      <span>›</span>
+      <span>{data.title}</span>
+    </nav>
+
+    <article class="trail-detail" style="--trail-color:{data.color};">
+      <header class="trail-detail__header">
+        <div class="trail-detail__icon">{data.icon}</div>
+        <h1>{data.title}</h1>
+        {data.subtitle && <p class="trail-detail__subtitle">{data.subtitle}</p>}
+        <div class="trail-detail__meta">📍 {data.stopCount} {lang === 'zh' ? '站' : 'stops'}</div>
+      </header>
+
+      {sections.desc && (
+        <section class="trail-detail__intro">
+          <p>{sections.desc}</p>
+        </section>
+      )}
+
+      <section class="trail-detail__stops">
+        <h2>{lang === 'zh' ? '路线站点' : 'Route Stops'}</h2>
+        <div class="stops-list">
+          {stops.map((stop, i) => (
+            <div class="stop-item">
+              <div class="stop-item__num">{i + 1}</div>
+              <div class="stop-item__body">
+                <h3 class="stop-item__title">{stop.title}</h3>
+                {stop.content && <p class="stop-item__content">{stop.content.slice(0, 200)}{stop.content.length > 200 ? '…' : ''}</p>}
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+    </article>
+  </div>
+</PageLayout>
+
+<style is:global>
+  .breadcrumb { font-size: 0.8125rem; color: var(--text-secondary); margin: 1rem 0; }
+  .breadcrumb a { color: var(--accent-color); text-decoration: none; }
+  .trail-detail { max-width: 760px; margin: 0 auto; padding-bottom: 2rem; }
+  .trail-detail__header { text-align: center; padding: 1.5rem 0; }
+  .trail-detail__icon { font-size: 3rem; margin-bottom: 0.5rem; }
+  .trail-detail__header h1 { font-size: 1.75rem; color: var(--text-primary); margin-bottom: 0.5rem; }
+  .trail-detail__subtitle { font-size: 0.875rem; color: var(--text-secondary); margin-bottom: 0.5rem; }
+  .trail-detail__meta { font-size: 0.8125rem; color: var(--accent-color); }
+  .trail-detail__intro { padding: 1rem 0; border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color); margin-bottom: 1.5rem; }
+  .trail-detail__intro p { line-height: 1.8; color: var(--text-primary); font-size: 0.9375rem; }
+  .trail-detail__stops h2 { font-size: 1.25rem; color: var(--text-primary); margin-bottom: 1rem; }
+  .stops-list { display: flex; flex-direction: column; gap: 0.75rem; }
+  .stop-item {
+    display: flex; gap: 1rem; padding: 1rem; border-radius: 8px;
+    background: var(--bg-card); border: 1px solid var(--border-color);
+  }
+  .stop-item__num {
+    flex-shrink: 0; width: 28px; height: 28px; border-radius: 50%;
+    background: var(--trail-color, #B22222); color: #fff;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 0.8125rem; font-weight: 700;
+  }
+  .stop-item__title { font-size: 1rem; color: var(--text-primary); margin: 0 0 0.25rem; }
+  .stop-item__content { font-size: 0.8125rem; color: var(--text-secondary); line-height: 1.6; margin: 0; }
+</style>

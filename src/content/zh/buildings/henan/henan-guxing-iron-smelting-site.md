@@ -1,0 +1,25 @@
+---
+id: henan-guxing-iron-smelting-site
+name: "古荥冶铁遗址"
+province: henan
+provinceName: "河南省"
+city: "郑州市"
+district: "惠济区"
+category: "古遗址"
+era: "汉"
+batch: "第五批"
+tags: ["窑址"]
+contentStatus: migrated
+---
+
+## 简介
+酒店冶铁遗址是战国至汉代的大型冶铁基地。
+
+## 历史
+战国时属楚，汉代为重要冶铁作坊。
+
+## 建筑
+发现炼炉群。
+
+## 特色
+印证了“天下之剑韩为众”的记载。

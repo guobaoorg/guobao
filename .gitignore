@@ -1,0 +1,32 @@
+# 依赖
+node_modules/
+
+# 构建产物
+dist/
+.astro/
+
+# 数据构建产物（由 scripts/build-data.mjs 生成）
+public/data/
+
+# 坐标密钥与加密数据（不进 git，构建期由本地/CI 生成）
+data/.geo-key
+data/coordinates.enc.json
+data/coordinates.sample.json
+data/site-coordinates.enc.json
+
+# 构建期生成物（prebuild 每次重生成，不进 git）
+public/search-index.json
+public/CNAME
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 临时文件
+~$*.xlsx

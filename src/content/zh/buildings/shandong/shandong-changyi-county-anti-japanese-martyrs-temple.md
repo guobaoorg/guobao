@@ -1,0 +1,25 @@
+---
+id: shandong-changyi-county-anti-japanese-martyrs-temple
+name: "昌邑县抗日殉国烈士祠"
+province: shandong
+provinceName: "山东省"
+city: "潍坊市"
+district: "昌邑市"
+category: "近现代重要史迹及代表性建筑"
+era: "1945年"
+batch: "第八批"
+tags: ["红色旅游"]
+contentStatus: migrated
+---
+
+## 简介
+1945年为纪念在抗日战争中牺牲的烈士而建的祠堂。
+
+## 历史
+1945年抗战胜利前夕，昌邑人民建起了这座专门纪念抗日阵亡将士的烈士祠。民族风格的祠院内立有纪念碑，铭刻着牺牲烈士的英名，是山东少有的抗战烈士祠宇建筑。
+
+## 建筑
+民族风格建筑的烈士纪念祠，院内立有烈士纪念碑。
+
+## 特色
+山东地区少有的专门纪念抗日阵亡将士的祠宇建筑。

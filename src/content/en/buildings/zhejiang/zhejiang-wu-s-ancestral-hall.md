@@ -1,0 +1,25 @@
+---
+id: zhejiang-wu-s-ancestral-hall
+name: "Wu’s Ancestral Hall"
+province: zhejiang
+provinceName: "Zhejiang Province"
+city: "Quzhou City"
+district: "Qujiang District"
+category: "Ancient Architectures"
+era: "Ming Dynasty to Qing Dynasty"
+batch: "The Seventh Batch"
+tags: ["Ancestral Hall", "Multi-courtyard Compound"]
+contentStatus: migrated
+---
+
+## Introduction
+Wu’s Ancestral Hall is a historically significant site from the Ming Dynasty to Qing Dynasty period, belonging to the category of Ancient Architectures.
+
+## History
+Wu’s Ancestral Hall was constructed during the Ming Dynasty to Qing Dynasty period and has been preserved through the centuries as an important historical monument.
+
+## Architecture
+The architectural features reflect the building styles and techniques of the Ming Dynasty to Qing Dynasty period.
+
+## Features
+Wu’s Ancestral Hall is a valuable cultural heritage site that provides important insights into the Ming Dynasty to Qing Dynasty period.

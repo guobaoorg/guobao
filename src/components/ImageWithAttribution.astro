@@ -1,0 +1,38 @@
+---
+// 图片组件：图片 + 署名 + AI 生成标识
+// AI 生成图必须显示"AI 生成"显著提示（合规要求 §7.5）
+interface Props {
+  src: string;
+  alt: string;
+  attribution?: string;
+  aiLabel?: boolean;
+  loading?: 'lazy' | 'eager';
+}
+
+const { src, alt, attribution = '', aiLabel = false, loading = 'lazy' } = Astro.props;
+---
+
+<figure class="img-attrib">
+  <img src={src} alt={alt} loading={loading} class="img-attrib__img" />
+  {aiLabel && (
+    <div class="img-attrib__ai-badge">AI 生成示意图 · 非实景</div>
+  )}
+  {attribution && (
+    <figcaption class="img-attrib__caption">{attribution}</figcaption>
+  )}
+</figure>
+
+<style is:global>
+  .img-attrib { margin: 0; position: relative; }
+  .img-attrib__img { width: 100%; height: auto; border-radius: 8px; display: block; }
+  .img-attrib__ai-badge {
+    position: absolute; top: 8px; right: 8px;
+    padding: 0.2rem 0.6rem; border-radius: 4px;
+    background: rgba(0,0,0,0.7); color: #fff;
+    font-size: 0.6875rem; font-weight: 600;
+  }
+  .img-attrib__caption {
+    margin-top: 0.375rem; font-size: 0.6875rem;
+    color: var(--text-muted, #999); line-height: 1.4;
+  }
+</style>

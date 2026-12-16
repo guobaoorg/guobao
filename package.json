@@ -1,0 +1,39 @@
+{
+  "name": "guobao",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "国保地图 - 全国重点文物保护单位查询与文化遗产地图（Astro 重构版）",
+  "scripts": {
+    "dev": "astro dev",
+    "prebuild": "node scripts/prebuild-geo.mjs",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro",
+    "migrate": "node scripts/migrate-excel.mjs",
+    "migrate:trail": "node scripts/migrate-trail.mjs",
+    "migrate:new": "node scripts/migrate-to-new-format.mjs && node scripts/migrate-trails-full.mjs",
+    "build:data": "node scripts/build-data.mjs",
+    "geo:extract": "node scripts/extract-coordinates.mjs",
+    "geo:inject": "node scripts/inject-geo-key.mjs",
+    "gen:samples": "node scripts/gen-samples.mjs",
+    "verify:migration": "node scripts/verify-migration.mjs",
+    "verify:content": "node scripts/verify-content.mjs"
+  },
+  "dependencies": {
+    "@msgpack/msgpack": "^3.1.3",
+    "astro": "^5.1.0",
+    "fuse.js": "^7.5.0",
+    "gray-matter": "^4.0.3",
+    "leaflet": "^1.9.4",
+    "leaflet.markercluster": "^1.5.3",
+    "xlsx": "^0.18.5",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@astrojs/sitemap": "^3.2.1",
+    "@types/leaflet": "^1.9.12",
+    "sharp": "^0.33.5",
+    "typescript": "^5.7.2"
+  }
+}

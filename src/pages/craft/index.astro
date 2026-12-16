@@ -1,0 +1,68 @@
+---
+// craft 非遗站列表页
+import { getCollection } from 'astro:content';
+import PageLayout from '../../layouts/PageLayout.astro';
+import { getLangFromUrl, localePath, type Lang } from '../../utils/i18n';
+
+const lang = getLangFromUrl(Astro.url) as Lang;
+
+const collectionName = lang === 'zh' ? 'craft-zh' : 'craft-en';
+const entries = await getCollection(collectionName as any);
+
+// 按类别分组
+const catMap = new Map<string, any[]>();
+for (const e of entries) {
+  const cat = e.data.category;
+  if (!catMap.has(cat)) catMap.set(cat, []);
+  catMap.get(cat)!.push(e);
+}
+---
+
+<PageLayout lang={lang} currentPath="/craft" title={lang === 'zh' ? '国宝技艺' : 'Craft'}>
+  <div class="container">
+    <header class="site-header">
+      <h1>{lang === 'zh' ? '国宝技艺' : 'Craft'}</h1>
+      <p class="site-subtitle">
+        {lang === 'zh'
+          ? '景泰蓝、云锦、苏绣、龙泉青瓷、宣纸……传统技艺与美术——活着的国宝，指尖上的传承。'
+          : 'Cloisonné, brocade, Suzhou embroidery, Longquan celadon… traditional crafts and arts — living heritage.'}
+      </p>
+    </header>
+
+    {[...catMap.entries()].map(([cat, items]) => (
+        <section class="craft-section">
+          <h2>{cat}</h2>
+          <div class="craft-grid">
+            {items.map((c: any) => (
+              <a href={localePath(`/craft/${c.data.id}`, lang)} class="craft-card">
+                <div class="craft-card__name">{c.data.name}</div>
+                {c.data.origin && <div class="craft-card__origin">📍 {c.data.origin}</div>}
+                <div class="craft-card__meta">
+                  <span class="craft-card__level">{c.data.level}</span>
+                </div>
+              </a>
+            ))}
+          </div>
+        </section>
+      ))}
+  </div>
+</PageLayout>
+
+<style is:global>
+  .site-header { text-align: center; padding: 2rem 0 1rem; }
+  .site-header h1 { font-size: 1.75rem; color: var(--text-primary); margin-bottom: 0.5rem; }
+  .site-subtitle { font-size: 0.875rem; color: var(--text-secondary); max-width: 600px; margin: 0 auto; line-height: 1.7; }
+  .craft-section { margin-bottom: 2rem; }
+  .craft-section h2 { font-size: 1.25rem; color: var(--text-primary); margin-bottom: 0.75rem; padding-bottom: 0.5rem; border-bottom: 2px solid #6A1B9A; display: inline-block; }
+  .craft-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 0.75rem; }
+  .craft-card {
+    display: flex; flex-direction: column; gap: 0.25rem; padding: 1rem;
+    border-radius: 8px; background: var(--bg-card); border: 1px solid var(--border-color);
+    border-left: 3px solid #6A1B9A; text-decoration: none; color: inherit;
+    transition: transform 0.15s;
+  }
+  .craft-card:hover { transform: translateY(-2px); }
+  .craft-card__name { font-size: 1rem; font-weight: 700; color: var(--text-primary); }
+  .craft-card__origin { font-size: 0.6875rem; color: var(--text-secondary); }
+  .craft-card__level { font-size: 0.6875rem; color: #6A1B9A; background: #F3E5F5; padding: 0.1rem 0.5rem; border-radius: 999px; align-self: flex-start; }
+</style>

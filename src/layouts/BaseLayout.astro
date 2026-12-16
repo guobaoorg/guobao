@@ -1,0 +1,45 @@
+---
+// ============================================================
+// 全站基础布局：HTML 骨架 + 设计系统 + 主题/语言切换脚本
+// ============================================================
+import '../styles/global.css';
+import { t, type Lang } from '../utils/i18n';
+
+interface Props {
+  title?: string;
+  description?: string;
+  lang?: Lang;
+}
+
+const { title, description, lang = 'zh' } = Astro.props;
+const pageTitle = title ? `${title} | ${t('site.name', lang)}` : t('meta.pageTitle', lang);
+const pageDesc = description || t('meta.description', lang);
+---
+
+<!DOCTYPE html>
+<html lang={lang === 'en' ? 'en' : 'zh-CN'} data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="description" content={pageDesc} />
+    <meta name="theme-color" content="#B22222" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🐲%3C/text%3E%3C/svg%3E" />
+    <title>{pageTitle}</title>
+    <slot name="head" />
+  </head>
+  <body>
+    <slot />
+
+    <script is:inline>
+      // 主题切换（无闪烁：构建期读取 localStorage 前由内联脚本先行应用）
+      (function () {
+        try {
+          var saved = localStorage.getItem('guobao_theme');
+          if (saved === 'dark' || saved === 'light') {
+            document.documentElement.setAttribute('data-theme', saved);
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </body>
+</html>

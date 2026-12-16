@@ -1,0 +1,42 @@
+---
+// ============================================================
+// 全站页脚
+// ============================================================
+import { t, type Lang } from '../utils/i18n';
+
+interface Props {
+  lang?: Lang;
+}
+
+const { lang = 'zh' } = Astro.props;
+const year = new Date().getFullYear();
+const copyright = t('footer.copyright', lang).replace('{year}', String(year));
+---
+
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <p>{copyright} · {t('footer.slogan', lang)}</p>
+  </div>
+</footer>
+
+<style>
+  .site-footer {
+    background: var(--bg-secondary);
+    border-top: 1px solid var(--border-light);
+    padding: 1rem 0;
+    margin-top: 1rem;
+  }
+
+  .site-footer__inner {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0 12px;
+    text-align: center;
+    font-size: 0.75rem;
+    color: var(--text-muted);
+  }
+
+  .site-footer__inner p {
+    margin: 0;
+  }
+</style>

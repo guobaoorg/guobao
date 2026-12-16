@@ -1,0 +1,77 @@
+---
+// relics 文物站列表页（主仓库路径分区 /relics/）
+import { getCollection } from 'astro:content';
+import PageLayout from '../../layouts/PageLayout.astro';
+import { getLangFromUrl, useTranslations, localePath, type Lang } from '../../utils/i18n';
+
+const lang = getLangFromUrl(Astro.url) as Lang;
+const tr = useTranslations(lang);
+
+const collectionName = lang === 'zh' ? 'relics-zh' : 'relics-en';
+const entries = await getCollection(collectionName as any);
+
+// 按类别分组
+const catMap = new Map<string, number>();
+for (const e of entries) {
+  catMap.set(e.data.category, (catMap.get(e.data.category) || 0) + 1);
+}
+const categories = [...catMap.entries()].sort((a, b) => b[1] - a[1]);
+
+// 只展示 confidence: high 的内容（low 暂缓上线）
+const published = entries.filter((e: any) => e.data.contentStatus === 'published' || e.data.contentStatus === 'verified');
+---
+
+<PageLayout lang={lang} currentPath="/relics" title={lang === 'zh' ? '国宝文物' : 'Relics'}>
+  <div class="container">
+    <header class="site-header">
+      <h1>{lang === 'zh' ? '国宝文物' : 'Relics'}</h1>
+      <p class="site-subtitle">
+        {lang === 'zh'
+          ? '禁止出国（境）展览文物、博物馆镇馆之宝——可移动文物的精粹。每一件都是"国宝中的国宝"。'
+          : 'Relics forbidden from export and museum masterpieces — the essence of movable cultural relics.'}
+      </p>
+    </header>
+
+    <div class="cat-overview">
+      {categories.map(([cat, count]) => (
+        <span class="cat-chip">{cat} <strong>{count}</strong></span>
+      ))}
+    </div>
+
+    <div class="relic-grid">
+      {published.map((relic: any) => (
+        <a href={localePath(`/relics/${relic.data.id}`, lang)} class="relic-card">
+          <div class="relic-card__era">{relic.data.era}</div>
+          <h3 class="relic-card__name">{relic.data.name}</h3>
+          <div class="relic-card__meta">
+            <span class="relic-card__cat">{relic.data.category}</span>
+            {relic.data.museum && <span class="relic-card__museum">📍 {relic.data.museum}</span>}
+          </div>
+          {relic.data.batch > 0 && <div class="relic-card__badge">禁出文物 · 第 {relic.data.batch} 批</div>}
+        </a>
+      ))}
+    </div>
+  </div>
+</PageLayout>
+
+<style is:global>
+  .site-header { text-align: center; padding: 2rem 0 1rem; }
+  .site-header h1 { font-size: 1.75rem; color: var(--text-primary); margin-bottom: 0.5rem; }
+  .site-subtitle { font-size: 0.875rem; color: var(--text-secondary); max-width: 600px; margin: 0 auto; line-height: 1.7; }
+  .cat-overview { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; margin-bottom: 1.5rem; }
+  .cat-chip { font-size: 0.8125rem; padding: 0.3rem 0.75rem; border-radius: 999px; background: var(--bg-card); border: 1px solid var(--border-color); }
+  .cat-chip strong { color: var(--accent-color); }
+  .relic-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 0.75rem; padding-bottom: 2rem; }
+  .relic-card {
+    display: flex; flex-direction: column; gap: 0.375rem; padding: 1rem;
+    border-radius: 8px; background: var(--bg-card); border: 1px solid var(--border-color);
+    border-top: 3px solid var(--accent-color); text-decoration: none; color: inherit;
+    transition: transform 0.15s, box-shadow 0.15s;
+  }
+  .relic-card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
+  .relic-card__era { font-size: 0.6875rem; color: var(--text-secondary); }
+  .relic-card__name { font-size: 1rem; color: var(--text-primary); margin: 0; }
+  .relic-card__meta { display: flex; flex-direction: column; gap: 0.125rem; font-size: 0.75rem; color: var(--text-secondary); }
+  .relic-card__cat { color: var(--accent-color); }
+  .relic-card__badge { font-size: 0.6875rem; color: #8B5A00; background: #FEF3E2; padding: 0.1rem 0.5rem; border-radius: 999px; align-self: flex-start; }
+</style>

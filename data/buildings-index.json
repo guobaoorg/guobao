@@ -1,0 +1,210 @@
+{
+  "generatedAt": "2026-12-11T12:55:46.364Z",
+  "total": 5469,
+  "provinces": [
+    {
+      "id": "anhui",
+      "name": "安徽省",
+      "nameEn": "Anhui Province",
+      "count": 173
+    },
+    {
+      "id": "beijing",
+      "name": "北京市",
+      "nameEn": "Beijing City",
+      "count": 135
+    },
+    {
+      "id": "chongqing",
+      "name": "重庆市",
+      "nameEn": "Chongqing City",
+      "count": 60
+    },
+    {
+      "id": "fujian",
+      "name": "福建省",
+      "nameEn": "Fujian Province",
+      "count": 167
+    },
+    {
+      "id": "gansu",
+      "name": "甘肃省",
+      "nameEn": "Gansu Province",
+      "count": 153
+    },
+    {
+      "id": "guangdong",
+      "name": "广东省",
+      "nameEn": "Guangdong Province",
+      "count": 131
+    },
+    {
+      "id": "guangxi",
+      "name": "广西壮族自治区",
+      "nameEn": "Guangxi Zhuang Autonomous Region",
+      "count": 80
+    },
+    {
+      "id": "guizhou",
+      "name": "贵州省",
+      "nameEn": "Guizhou Province",
+      "count": 80
+    },
+    {
+      "id": "hainan",
+      "name": "海南省",
+      "nameEn": "Hainan Province",
+      "count": 35
+    },
+    {
+      "id": "hebei",
+      "name": "河北省",
+      "nameEn": "Hebei Province",
+      "count": 285
+    },
+    {
+      "id": "heilongjiang",
+      "name": "黑龙江省",
+      "nameEn": "Heilongjiang Province",
+      "count": 57
+    },
+    {
+      "id": "henan",
+      "name": "河南省",
+      "nameEn": "Henan Province",
+      "count": 416
+    },
+    {
+      "id": "hongkong",
+      "name": "香港特别行政区",
+      "nameEn": "Hong Kong Special Administrative Region",
+      "count": 151
+    },
+    {
+      "id": "hubei",
+      "name": "湖北省",
+      "nameEn": "Hubei Province",
+      "count": 167
+    },
+    {
+      "id": "hunan",
+      "name": "湖南省",
+      "nameEn": "Hunan Province",
+      "count": 229
+    },
+    {
+      "id": "jiangsu",
+      "name": "江苏省",
+      "nameEn": "Jiangsu Province",
+      "count": 249
+    },
+    {
+      "id": "jiangxi",
+      "name": "江西省",
+      "nameEn": "Jiangxi Province",
+      "count": 161
+    },
+    {
+      "id": "jilin",
+      "name": "吉林省",
+      "nameEn": "Jilin Province",
+      "count": 94
+    },
+    {
+      "id": "liaoning",
+      "name": "辽宁省",
+      "nameEn": "Liaoning Province",
+      "count": 144
+    },
+    {
+      "id": "macau",
+      "name": "澳门特别行政区",
+      "nameEn": "Macau Special Administrative Region",
+      "count": 144
+    },
+    {
+      "id": "neimenggu",
+      "name": "内蒙古自治区",
+      "nameEn": "Inner Mongolia Autonomous Region",
+      "count": 146
+    },
+    {
+      "id": "ningxia",
+      "name": "宁夏回族自治区",
+      "nameEn": "Ningxia Hui Autonomous Region",
+      "count": 37
+    },
+    {
+      "id": "qinghai",
+      "name": "青海省",
+      "nameEn": "Qinghai Province",
+      "count": 49
+    },
+    {
+      "id": "shaanxi",
+      "name": "陕西省",
+      "nameEn": "Shaanxi Province",
+      "count": 270
+    },
+    {
+      "id": "shandong",
+      "name": "山东省",
+      "nameEn": "Shandong Province",
+      "count": 225
+    },
+    {
+      "id": "shanghai",
+      "name": "上海市",
+      "nameEn": "Shanghai City",
+      "count": 40
+    },
+    {
+      "id": "shanxi",
+      "name": "山西省",
+      "nameEn": "Shanxi Province",
+      "count": 535
+    },
+    {
+      "id": "sichuan",
+      "name": "四川省",
+      "nameEn": "Sichuan Province",
+      "count": 264
+    },
+    {
+      "id": "taiwan",
+      "name": "台湾省",
+      "nameEn": "Taiwan Province",
+      "count": 108
+    },
+    {
+      "id": "tianjin",
+      "name": "天津市",
+      "nameEn": "Tianjin City",
+      "count": 33
+    },
+    {
+      "id": "xinjiang",
+      "name": "新疆维吾尔自治区",
+      "nameEn": "Xinjiang Uygur Autonomous Region",
+      "count": 133
+    },
+    {
+      "id": "xizang",
+      "name": "西藏自治区",
+      "nameEn": "Tibet Autonomous Region",
+      "count": 71
+    },
+    {
+      "id": "yunnan",
+      "name": "云南省",
+      "nameEn": "Yunnan Province",
+      "count": 168
+    },
+    {
+      "id": "zhejiang",
+      "name": "浙江省",
+      "nameEn": "Zhejiang Province",
+      "count": 279
+    }
+  ]
+}

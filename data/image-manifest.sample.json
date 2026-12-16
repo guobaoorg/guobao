@@ -1,0 +1,27 @@
+[
+  {
+    "id": "beijing-the-palace-museum-01",
+    "type": "photo",
+    "source": "wikimedia",
+    "license": "CC-BY-SA-4.0",
+    "attribution": " photographer name, Wikimedia Commons",
+    "theme": "sites",
+    "path": "/buildings/beijing/the-palace-museum/01",
+    "width": 1200,
+    "height": 800
+  },
+  {
+    "id": "beijing-the-palace-museum-diagram",
+    "type": "diagram",
+    "source": "ai-generated",
+    "license": "internal",
+    "theme": "sites",
+    "path": "/buildings/beijing/the-palace-museum/diagram-layout",
+    "ai_label": {
+      "explicit": true,
+      "implicit_metadata": true,
+      "provider": "guobao-org",
+      "content_id": "diagram-bj-palace-001"
+    }
+  }
+]

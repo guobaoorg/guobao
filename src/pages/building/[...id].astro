@@ -1,0 +1,118 @@
+---
+// 建筑详情页（样本验证用）
+// 路由：/building/{province}/{id} 和 /en/building/{province}/{id}
+import { getCollection } from 'astro:content';
+import { getLangFromUrl, useTranslations, localePath } from '../../utils/i18n';
+import PageLayout from '../../layouts/PageLayout.astro';
+
+export async function getStaticPaths() {
+  const zhBuildings = await getCollection('buildings-zh');
+  const enBuildings = await getCollection('buildings-en');
+
+  const paths: Array<{ params: { id: string }; props: { building: any; lang: 'zh' | 'en' } }> = [];
+
+  for (const entry of zhBuildings) {
+    // entry.id 形如 "beijing/beijing-the-palace-museum"（相对 srcDir 的路径）
+    paths.push({
+      params: { id: entry.id },
+      props: { building: entry, lang: 'zh' as const },
+    });
+  }
+  for (const entry of enBuildings) {
+    paths.push({
+      params: { id: `en/${entry.id}` },
+      props: { building: entry, lang: 'en' as const },
+    });
+  }
+  return paths;
+}
+
+const { building, lang } = Astro.props;
+const tr = useTranslations(lang);
+// Astro collection entry 结构：{ id, data, body }，sections 在 data 内
+const { data, body } = building;
+const sections = data.sections || {};
+---
+
+<PageLayout lang={lang} title={data.name} description={sections.desc}>
+  <article class="building-detail">
+    <nav class="breadcrumb">
+      <a href={localePath('/', lang)}>{tr('breadcrumb.home')}</a>
+      <span>›</span>
+      <a href={localePath('/building', lang)}>{tr('nav.sites')}</a>
+      <span>›</span>
+      <span>{data.name}</span>
+    </nav>
+
+    <header class="building-header">
+      <h1>{data.name}</h1>
+      <div class="building-meta">
+        <span class="meta-tag category">{data.category}</span>
+        <span class="meta-tag era">{data.era}</span>
+        <span class="meta-tag batch">{data.batch}</span>
+        <span class="meta-tag location">{data.provinceName} {data.city}{data.district ? ' · ' + data.district : ''}</span>
+      </div>
+      {data.tags.length > 0 && (
+        <div class="building-tags">
+          {data.tags.map((tag: string) => (
+            <span class="tag-badge">{tag}</span>
+          ))}
+        </div>
+      )}
+    </header>
+
+    <div class="building-content">
+      {sections.desc && (
+        <section class="content-section">
+          <h2>{lang === 'zh' ? '简介' : 'Introduction'}</h2>
+          <p>{sections.desc}</p>
+        </section>
+      )}
+      {sections.hist && (
+        <section class="content-section">
+          <h2>{lang === 'zh' ? '历史' : 'History'}</h2>
+          <p>{sections.hist}</p>
+        </section>
+      )}
+      {sections.arch && (
+        <section class="content-section">
+          <h2>{lang === 'zh' ? '建筑' : 'Architecture'}</h2>
+          <p>{sections.arch}</p>
+        </section>
+      )}
+      {sections.feat && (
+        <section class="content-section">
+          <h2>{lang === 'zh' ? '特色' : 'Features'}</h2>
+          <p>{sections.feat}</p>
+        </section>
+      )}
+    </div>
+  </article>
+</PageLayout>
+
+<style>
+  .building-detail { max-width: 800px; margin: 0 auto; padding: 2rem 1rem; }
+  .breadcrumb { font-size: 0.875rem; color: var(--text-secondary, #666); margin-bottom: 1.5rem; }
+  .breadcrumb a { color: var(--accent-color, #B22222); text-decoration: none; }
+  .building-header h1 { font-size: 2rem; margin-bottom: 1rem; color: var(--text-primary, #2C2416); }
+  .building-meta { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem; }
+  .meta-tag {
+    display: inline-block; padding: 0.25rem 0.75rem; border-radius: 999px;
+    font-size: 0.8125rem; background: var(--bg-card, #FDFCFA);
+    border: 1px solid var(--border-color, #e5e0d5); color: var(--text-secondary, #666);
+  }
+  .meta-tag.category { background: #FEF3E2; border-color: #F0D9B5; color: #8B5A00; }
+  .meta-tag.era { background: #E8F4E8; border-color: #C5E0C5; color: #2D6A2D; }
+  .building-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.5rem; }
+  .tag-badge {
+    padding: 0.2rem 0.6rem; border-radius: 4px; font-size: 0.75rem;
+    background: var(--accent-light, #FDE8E8); color: var(--accent-color, #B22222);
+  }
+  .content-section { margin-bottom: 2rem; }
+  .content-section h2 {
+    font-size: 1.25rem; margin-bottom: 0.75rem; color: var(--text-primary, #2C2416);
+    padding-bottom: 0.5rem; border-bottom: 2px solid var(--accent-color, #B22222);
+    display: inline-block;
+  }
+  .content-section p { line-height: 1.8; color: var(--text-primary, #2C2416); }
+</style>

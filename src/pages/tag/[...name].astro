@@ -1,0 +1,76 @@
+---
+// 标签页：含某标签的所有国保单位
+import { getCollection } from 'astro:content';
+import PageLayout from '../../layouts/PageLayout.astro';
+import { getLangFromUrl, useTranslations, localePath, type Lang } from '../../utils/i18n';
+
+export async function getStaticPaths() {
+  const zhBuildings = await getCollection('buildings-zh');
+
+  // 收集所有标签（用中文 collection，避免中英文标签重复）
+  const tagSet = new Set<string>();
+  for (const e of zhBuildings) {
+    for (const tag of e.data.tags || []) tagSet.add(tag);
+  }
+
+  const paths: Array<{ params: { name: string }; props: { tag: string; lang: 'zh' | 'en' } }> = [];
+  for (const tag of tagSet) {
+    paths.push({ params: { name: encodeURIComponent(tag) }, props: { tag, lang: 'zh' } });
+    paths.push({ params: { name: `en/${encodeURIComponent(tag)}` }, props: { tag, lang: 'en' } });
+  }
+  return paths;
+}
+
+const { tag, lang } = Astro.props;
+const tr = useTranslations(lang);
+const decodedTag = decodeURIComponent(tag);
+
+const collectionName = lang === 'zh' ? 'buildings-zh' : 'buildings-en';
+const allEntries = await getCollection(collectionName as any);
+const buildings = allEntries.filter((e: any) => (e.data.tags || []).includes(decodedTag));
+---
+
+<PageLayout lang={lang} currentPath="/tag" title={`#${decodedTag}`}>
+  <div class="container">
+    <nav class="breadcrumb">
+      <a href={localePath('/', lang)}>{tr('breadcrumb.home')}</a>
+      <span>›</span>
+      <span>#{decodedTag}</span>
+    </nav>
+
+    <header class="tag-header">
+      <h1># {decodedTag}</h1>
+      <p class="tag-header__count">
+        {lang === 'zh' ? '共' : 'Total'} <strong>{buildings.length}</strong> {lang === 'zh' ? '处相关全国重点文物保护单位' : 'related heritage sites'}
+      </p>
+    </header>
+
+    <div class="building-list">
+      {buildings.map((b: any) => (
+        <a href={localePath(`/building/${b.data.province}/${b.data.id}`, lang)} class="building-row">
+          <div class="building-row__main">
+            <span class="building-row__name">{b.data.name}</span>
+            <span class="building-row__meta">{b.data.provinceName} · {b.data.era} · {b.data.category}</span>
+          </div>
+          <span class="building-row__arrow">→</span>
+        </a>
+      ))}
+    </div>
+  </div>
+</PageLayout>
+
+<style is:global>
+  .breadcrumb { font-size: 0.8125rem; color: var(--text-secondary); margin: 1rem 0; }
+  .breadcrumb a { color: var(--accent-color); text-decoration: none; }
+  .tag-header { text-align: center; padding: 1.5rem 0; }
+  .tag-header h1 { font-size: 1.75rem; color: var(--accent-color); margin-bottom: 0.5rem; }
+  .tag-header__count { font-size: 0.875rem; color: var(--text-secondary); }
+  .tag-header__count strong { color: var(--accent-color); font-size: 1.25rem; }
+  .building-list { display: flex; flex-direction: column; gap: 0.5rem; padding-bottom: 2rem; }
+  .building-row { display: flex; justify-content: space-between; align-items: center; padding: 0.875rem 1rem; border-radius: 8px; background: var(--bg-card); border: 1px solid var(--border-color); text-decoration: none; color: inherit; }
+  .building-row:hover { border-color: var(--accent-color); }
+  .building-row__main { display: flex; flex-direction: column; gap: 0.25rem; }
+  .building-row__name { font-size: 0.9375rem; color: var(--text-primary); }
+  .building-row__meta { font-size: 0.75rem; color: var(--text-secondary); }
+  .building-row__arrow { color: var(--accent-color); }
+</style>
