@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-16T07:20:09.448Z",
+ "generatedAt": "2026-12-16T07:21:39.465Z",
  "gate": false,
  "summary": {
   "craft": {
-   "total": 79,
-   "pass": 79,
+   "total": 82,
+   "pass": 82,
    "warn": 0,
    "fail": 0,
    "byStatus": {
-    "published": 79
+    "published": 82
    },
    "dimFail": {},
    "dimWarn": {},
@@ -180,6 +180,15 @@
   },
   {
    "site": "craft",
+   "id": "huaer",
+   "name": "花儿",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
    "id": "huangmei-opera",
    "name": "黄梅戏",
    "status": "published",
@@ -308,6 +317,15 @@
    "site": "craft",
    "id": "mongolian-long-song",
    "name": "蒙古长调",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "morin-khuur-music",
+   "name": "蒙古族马头琴音乐",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -560,6 +578,15 @@
    "site": "craft",
    "id": "tongrentang-tcm-culture",
    "name": "同仁堂中医药文化",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "traditional-chinese-medicine-acupuncture",
+   "name": "中医针灸",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",

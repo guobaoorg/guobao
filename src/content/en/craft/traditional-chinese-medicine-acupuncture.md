@@ -1,0 +1,28 @@
+---
+id: traditional-chinese-medicine-acupuncture
+name: "Acupuncture and Moxibustion of Traditional Chinese Medicine"
+category: "传统医药"
+subCategory: "中医药"
+level: "National"
+batch: "第一批"
+origin: "全国"
+province: beijing
+provinceName: "北京市"
+inheritor: ""
+tags: ["传统医药", "中医药", "National ICH"]
+confidence: "high"
+contentStatus: published
+sources: ["China Intangible Cultural Heritage Network entry for acupuncture and moxibustion of traditional Chinese medicine", "National Administration of Traditional Chinese Medicine nomination file for acupuncture and moxibustion", "Institute of Acupuncture and Moxibustion, China Academy of Chinese Medical Sciences, textbook", "World Health Organization international standard on acupoint locations", "UNESCO Representative List of the Intangible Cultural Heritage of Humanity: acupuncture and moxibustion of traditional Chinese medicine"]
+---
+
+## Introduction
+Acupuncture and moxibustion are a major part of traditional Chinese medicine, comprising needling and moxa burning. Based on meridian and acupoint theory, they stimulate points with needles or moxa to regulate qi and blood and organ function, preventing and treating disease. Needling uses filiform, three-edged and cutaneous needles inserted at points with lifting, thrusting, twisting and reinforcing or reducing methods; moxibustion burns or warms points with moxa cones or sticks to warm channels, free the network vessels and support healthy qi. Meridian theory holds that the body has twelve regular channels and eight extraordinary vessels, with points along them and 361 points on the fourteen channels. In 2006 it entered the first national intangible cultural heritage list, nominated nationwide, and on 16 November 2010 it joined UNESCO's Representative List. The Institute of Acupuncture and Moxibustion, hospitals, inheritors and medical universities provide treatment, teaching, research and transmission.
+
+## History
+Acupuncture reaches back to the Neolithic, when stone needles were used to pierce disease; in the Spring and Autumn and Warring States periods iron needles replaced stone, and theory took shape. The Inner Canon of the Yellow Emperor systematically discusses channels, points and needling and laid the foundation of acupuncture science. In the Jin, Huangfu Mi compiled the Classic of Acupuncture and Moxibustion, organising points and methods. In the Tang the imperial medical office had an acupuncture department; in the Song Wang Weiyi supervised bronze acupuncture figures for teaching and examinations; in the Yuan Hua Shou wrote on the fourteen channels, and in the Ming Yang Jizhou compiled the Great Compendium of Acupuncture and Moxibustion, enriching theory and practice. In the Qing it circulated among the people and physicians edited it. After the 1950s China founded research bodies and studied clinical practice and mechanisms, drawing attention to acupuncture anaesthesia and pain relief. It joined the first national list in 2006 and UNESCO's list in 2010. Today it is widely used in Chinese medical institutions, spread to many countries, the WHO set an international standard for point locations, and education and research keep developing.
+
+## Technique
+Diagnosis and treatment cover pattern identification, point selection, disinfection, insertion, manipulation, retention and removal. The doctor diagnoses by inspection, listening, inquiry and palpation and selects primary and supporting points by channels. The needles and skin are disinfected, a filiform needle of suitable length is inserted quickly, then lifted, thrust and twisted until the patient feels soreness, numbness, heaviness or distension, the arrival of qi. Reinforcing and reducing methods follow deficiency or excess, needles are usually retained twenty to thirty minutes and the point pressed with sterile cotton on removal. Other methods include three-edged pricking for bloodletting, cutaneous tapping and intradermal embedding. Moxibustion uses cones, sticks, warm needling, ginger or salt partition moxa, burning moxa to warm the point. Practitioners must know channel routes, point locations, needling depth and manipulation and avoid injuring organs and vessels. Transmission is by medical university education, apprenticeship and hospital clinical teaching; acupuncture programmes train practitioners, senior doctors take pupils, and doctors treat and train at home and abroad.
+
+## Cultural Value
+Based on meridian theory, acupuncture is the fruit of ancient Chinese medicine's understanding of life and disease; simple, effective and inexpensive, it is widely used for common and chronic illness, pain and rehabilitation and serves public health. Classics such as the Inner Canon, the Classic of Acupuncture and Moxibustion and the Great Compendium, and objects such as the bronze acupuncture figure, preserve rich medical knowledge and educational tradition. Acupuncture is an important vehicle of Chinese cultural exchange, now spread across Asia, Europe and the Americas, with international education and clinical research growing. As national and world heritage, it is protected through the National Administration of Traditional Chinese Medicine, the institute, medical universities, hospitals and inheritors; inheriting senior doctors' experience, standardisation research and international exchange advance it, training systems improve, and the WHO point-location standard promotes internationalisation, letting this traditional medicine serve modern society more widely.
