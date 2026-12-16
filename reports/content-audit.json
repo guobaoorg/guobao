@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-16T06:07:48.215Z",
+ "generatedAt": "2026-12-16T06:09:58.480Z",
  "gate": false,
  "summary": {
   "relics": {
-   "total": 191,
-   "pass": 191,
+   "total": 195,
+   "pass": 195,
    "warn": 0,
    "fail": 0,
    "byStatus": {
-    "published": 191
+    "published": 195
    },
    "dimFail": {},
    "dimWarn": {},
@@ -837,8 +837,26 @@
   },
   {
    "site": "relics",
+   "id": "jade-pendant-set-of-the-marquis-of-jin-s-wife",
+   "name": "西周晋侯夫人组玉佩",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
    "id": "jade-screen-with-dongwanggong-and-xiwangmu",
    "name": "镂雕东王公西王母纹玉座屏",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
+   "id": "jade-yue-with-deity-and-beast-mask",
+   "name": "良渚文化神人兽面纹玉钺",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -1073,6 +1091,15 @@
    "site": "relics",
    "id": "money-tree",
    "name": "摇钱树",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
+   "id": "multi-section-jade-pendant-with-linked-rings",
+   "name": "战国多节活环套练玉佩",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -1379,6 +1406,15 @@
    "site": "relics",
    "id": "seal-of-state-preceptor",
    "name": "统领释教大元国师之印",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
+   "id": "seven-holed-jade-blade",
+   "name": "夏七孔玉刀",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",

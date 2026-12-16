@@ -1,0 +1,28 @@
+---
+id: jade-yue-with-deity-and-beast-mask
+name: "Liangzhu Jade Yue with Deity and Beast Mask"
+era: "新石器时代"
+category: "玉器"
+museum: "浙江省博物馆"
+province: zhejiang
+provinceName: "浙江省"
+batch: 3
+protection: "Grade I"
+excavation: "Excavated in 1986 from Tomb 12 at the Fanshan site, Yuhang, Hangzhou, Zhejiang"
+tags: ["Jade", "Neolithic", "Liangzhu Culture", "Forbidden from Export"]
+confidence: "high"
+contentStatus: published
+sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Beijing News article on Liangzhu jades from the newly inscribed World Heritage site", "Xinhua feature on the motifs of Liangzhu jades", "Huanqiu article on the Liangzhu jade yue with its cap and butt ferrule", "Sina News feature on the Neolithic Liangzhu jade yue with deity and beast mask"]
+---
+
+## Introduction
+The Liangzhu Jade Yue with Deity and Beast Mask is a late Neolithic jade ritual weapon of the Liangzhu culture, listed in the third batch of relics forbidden from exhibition abroad. Excavated in 1986 from Tomb 12 at the Fanshan site in Yuhang, Hangzhou, Zhejiang, it is kept in the Zhejiang Provincial Museum. The blade is 17.9 cm long, 14.4 cm wide at the top, 16.8 cm wide at the cutting edge and about 0.9 cm thick, made of pale greenish-white jade with purplish-brown flaw patches and good translucency, finely ground and polished. Its outline is a broad trapezoid, narrow at the shoulder and wide at the edge, with a curved cutting edge and a gently bowed back. A small round hole about 0.5 cm across is drilled at the top centre, with binding scratches above it; the part of the back once set into the wooden haft is rough, the rest lustrous. On both faces, the upper corners of the blade bear a deity-and-beast mask in low relief and the lower corners a divine bird, matching designs with hair-fine lines. A white jade cap and butt ferrule were found with it, forming a complete luxury yue symbolising supreme authority, the only yue carved with the divine emblem and bird, hence called the king of yue.
+
+## History
+The Liangzhu culture, dated about 5300 to 4300 years ago, spread across the Lake Tai region around the Liangzhu ancient city and developed advanced rice farming, palatial platforms, waterworks and a system of jade ritual objects; the site was inscribed on the World Heritage List in 2019. Fanshan lies north-west of the Mojiaoshan palace zone and is the highest-ranking cemetery of the culture, Tomb 12 yielding quantities of fine jades including the great cong known as the king of cong. The yue grew out of the axe, at first a felling and fighting tool; by Liangzhu times thin, adorned jade examples had left practical use behind and stood for royal and military power. When found, the blade lay against the tomb owner's left shoulder and the ferrule in his left hand, the cap and ferrule about 80 cm apart. The wooden haft had rotted, but small jade grains inlaid on it survived, allowing a sceptre roughly seventy to eighty centimetres long to be reconstructed. The mask on the yue shares its design with the divine emblem on the king of cong, suggesting that royal and religious authority were joined. It entered the third batch of export-forbidden relics in 2013.
+
+## Body
+The blade is broad and thin, narrow above and wide below, with a curved flaring edge, a nearly straight slightly bowed back and sides that taper inward, a firm and sharp silhouette. The small hole near the top was made for attachment; its wall is neat, and the rough scratches above it were probably worn by cords bound round the haft. The carving is concentrated at the corners of both faces. At the upper corner is the complete deity-and-beast mask: a deity wearing a broad crown shaped like the character for armour, with a square face, one hand raised to the crown, riding a beast with glaring round eyes, a wide toothy mouth and spread claws. At the lower corner is a divine bird, head turned sideways, long beak curled, wings outspread and tail lifted. The lines are built up in many fine layers, low relief combined with incised work, so that on a surface only a dozen centimetres across a dense image rises subtly but clearly. The jade is mellow, with brown staining in places and small nicks along the edge, otherwise intact. The cap is shaped like a ship's prow, plain, with a mortise below; the oval ferrule has a mortise and cross holes, both in white jade.
+
+## Value
+This yue carves the central image of Liangzhu belief onto the ritual weapon that stood for military command, making it a key object for understanding how royal, military and religious power upheld one another in Liangzhu society. Its emblem matches the deity-and-beast mask on the cong from the same tomb, showing that one image system was applied in a standard way across ritual objects of different materials and that jade production was directed by a unified design and distribution system. The blade is thin and sharp, yet covered with fluent fine line carving, revealing mature Liangzhu skill in cutting, drilling, polishing and micro-carving. The cap takes the shape of the crown in the emblem, linking the top of the sceptre to the deity and giving early expression to the idea that royal power came from heaven. As the only yue carrying the complete emblem and bird, it is a direct standard for the naming, function and ranking of jade yue, and precious evidence for early Chinese ritual institutions and the plural origins of Chinese civilisation.

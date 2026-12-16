@@ -2304,7 +2304,7 @@
       "province": "zhejiang",
       "batch": 3,
       "existing": false,
-      "done": false
+      "done": true
     },
     {
       "id": "seven-holed-jade-blade",
@@ -2316,7 +2316,7 @@
       "province": "henan",
       "batch": 3,
       "existing": false,
-      "done": false
+      "done": true
     },
     {
       "id": "jade-pendant-set-of-the-marquis-of-jin-s-wife",
@@ -2328,7 +2328,7 @@
       "province": "shanxi",
       "batch": 3,
       "existing": false,
-      "done": false
+      "done": true
     },
     {
       "id": "multi-section-jade-pendant-with-linked-rings",
@@ -2340,7 +2340,7 @@
       "province": "hubei",
       "batch": 3,
       "existing": false,
-      "done": false
+      "done": true
     }
   ]
 }
