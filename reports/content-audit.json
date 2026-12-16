@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-16T09:56:49.961Z",
+ "generatedAt": "2026-12-16T10:14:17.340Z",
  "gate": false,
  "summary": {
   "nature": {
-   "total": 41,
-   "pass": 41,
+   "total": 45,
+   "pass": 45,
    "warn": 0,
    "fail": 0,
    "byStatus": {
-    "published": 41
+    "published": 45
    },
    "dimFail": {},
    "dimWarn": {},
@@ -38,6 +38,15 @@
    "site": "nature",
    "id": "chinese-alligator",
    "name": "扬子鳄",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
+   "id": "chinese-sturgeon",
+   "name": "中华鲟",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -333,8 +342,35 @@
   },
   {
    "site": "nature",
+   "id": "tibetan-wild-ass",
+   "name": "藏野驴",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
+   "id": "white-lipped-deer",
+   "name": "白唇鹿",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
    "id": "wild-bactrian-camel",
    "name": "野骆驼",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
+   "id": "wild-yak",
+   "name": "野牦牛",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",

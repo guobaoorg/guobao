@@ -1,6 +1,6 @@
 # 内容质量审计报告（content-audit）
 
-> 生成时间：2026-12-16T09:56:49.961Z
+> 生成时间：2026-12-16T10:14:17.340Z
 > 工具：`scripts/verify-content.mjs`（CONTENT-STANDARD v1.0）
 > 模式：全量基线审计（仅 nature）
 
@@ -8,7 +8,7 @@
 
 | 分站 | 条目 | pass | warn | fail | published | migrated | draft | 其他状态 |
 |---|---|---|---|---|---|---|---|---|
-| nature | 41 | 41 | 0 | 0 | 41 | 0 | 0 | — |
+| nature | 45 | 45 | 0 | 0 | 45 | 0 | 0 | — |
 
 ## 2. 各维度命中（fail 命中次数 / warn 命中次数）
 
@@ -23,7 +23,7 @@
 
 ## 4. 已发布（published）门禁状态
 
-- published 条目：**41** 条；其中 pass **41** / warn 0 / fail 0
+- published 条目：**45** 条；其中 pass **45** / warn 0 / fail 0
 - ✅ published 条目全部为 pass
 
 ## 5. 未启用 / 部分启用的维度

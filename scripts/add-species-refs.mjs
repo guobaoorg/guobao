@@ -1,0 +1,12 @@
+import fs from 'node:fs';
+const p = 'data/fact-reference.json';
+const fr = JSON.parse(fs.readFileSync(p, 'utf8'));
+const add = [
+  { name: '中华鲟', nameEn: 'Chinese Sturgeon', scientificName: 'Acipenser sinensis', category: '鱼类', protection: '国家一级', iucn: '极危(CR)', province: 'hubei' },
+  { name: '白唇鹿', nameEn: 'White-lipped Deer', scientificName: 'Przewalskium albirostris', category: '哺乳动物', protection: '国家一级', iucn: '易危(VU)', province: 'qinghai' },
+  { name: '藏野驴', nameEn: 'Tibetan Wild Ass', scientificName: 'Equus kiang', category: '哺乳动物', protection: '国家一级', iucn: '无危(LC)', province: 'qinghai' },
+  { name: '野牦牛', nameEn: 'Wild Yak', scientificName: 'Bos mutus', category: '哺乳动物', protection: '国家一级', iucn: '易危(VU)', province: 'qinghai' },
+];
+for (const a of add) if (!fr.flagshipSpecies.some((x) => x.name === a.name)) fr.flagshipSpecies.push(a);
+fs.writeFileSync(p, JSON.stringify(fr, null, 2) + '\n', 'utf8');
+console.log('species', fr.flagshipSpecies.length);
