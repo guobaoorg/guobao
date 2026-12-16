@@ -384,7 +384,7 @@
       "province": "liaoning",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "bronze-sacred-tree",
@@ -396,7 +396,7 @@
       "province": "sichuan",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "jade-zhang-blade",
@@ -408,7 +408,7 @@
       "province": "sichuan",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "money-tree",
@@ -420,7 +420,7 @@
       "province": "sichuan",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "bronze-galloping-horse",
@@ -432,7 +432,7 @@
       "province": "gansu",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "bronze-chariot-and-horses",

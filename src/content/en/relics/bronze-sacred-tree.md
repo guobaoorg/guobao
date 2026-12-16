@@ -1,28 +1,28 @@
 ---
 id: bronze-sacred-tree
 name: "Bronze Sacred Tree"
-era: "Shang Dynasty"
+era: "Shang"
 category: "Bronze"
 museum: "三星堆博物馆"
 province: sichuan
 provinceName: "四川省"
 batch: 1
 protection: "Grade I"
-excavation: ""
-tags: ["Bronze", "Shang Dynasty", "Forbidden from Export"]
+excavation: "Unearthed in 1986 from Sacrificial Pit No. 2 at Sanxingdui, Guanghan, Sichuan"
+tags: ["Bronze", "Shang", "Forbidden from Export"]
 confidence: "high"
-contentStatus: draft
-sources: ["国家文物局禁止出国(境)展览文物名录", "三星堆博物馆官网藏品信息", "学术图录交叉验证"]
+contentStatus: published
+sources: ["National Cultural Heritage Administration, 'First Batch of Cultural Relics Prohibited from Overseas Exhibition' (2002)", "Sanxingdui Museum, 'Bronze Sacred Tree' collection page", "Sichuan Institute of Cultural Relics and Archaeology, Sanxingdui Sacrificial Pits excavation report"]
 ---
 
 ## Introduction
-Bronze Sacred Tree is a Shang Dynasty bronze and one of the 195 relics forbidden from export (Batch 1), currently housed in 三星堆博物馆. As a representative bronze of the Shang Dynasty, it holds exceptional historical, artistic, and scientific value as a tangible testament to Chinese civilization.
+The Bronze Sacred Tree is a large Shang-period bronze ritual object made by the ancient Shu state, unearthed in 1986 from Sacrificial Pit No. 2 at Sanxingdui in Guanghan, Sichuan, and now in the Sanxingdui Museum. It stands 3.96 metres high and consists of a base, trunk and branches: the trunk sends out nine branches in three tiers of three, each tipped with a bronze bird, while a bronze dragon coils down one side. It is the largest and most complex Shang-Zhou bronze tree known from China and is associated with Shu sun worship and beliefs about communication between heaven and earth. In 2002 it entered the first list of relics prohibited from overseas exhibition.
 
 ## History
-Bronze Sacred Tree dates to the Shang Dynasty. The Shang Dynasty was a period of remarkable achievement in craftsmanship and aesthetics. Surviving intact for over a millennium, it attests to the continuity of Chinese civilization.
+When the Sichuan Institute of Cultural Relics and Archaeology excavated Pit No. 2 in 1986, it contained quantities of bronze, gold, jade and ivory, and the sacred tree was found smashed, burned and buried in layers. Archaeologists and conservators spent years piecing hundreds of fragments together, welding and filling losses to recover the trunk and base. Sanxingdui, on the Yazi River in Guanghan, was the capital of the Shang-period Shu civilization; its objects show strong local character alongside elements of central-plains ritual bronzes. Scholars mostly connect the tree with mythical trees such as Fusang, Ruomu and Jianmu in the Classic of Mountains and Seas, reading it as an image of the rising sun or a pathway for spirits between heaven and earth, though some stress its role in Shu rites of sacrifice to heaven and sun. Its discovery greatly enriched understanding of the spiritual world of the upper Yangtze in the Shang period.
 
 ## Body
-As a Shang Dynasty bronze, Bronze Sacred Tree embodies the pinnacle of bronze craftsmanship of its time. Its refined technique, distinctive form, and elegant decoration embody the superb skill and aesthetic pursuit of ancient artisans.
+The tree comprises a circular base on three feet, an upright trunk tapering upward, and three tiers of branches. Each tier has three branches that angle downward and then curl upward like wings, each bearing a bird with raised head, open beak and upturned tail. Fruits, blossoms and pendants hang from the branches, and a long dragon winds down one side of the trunk, head lifted and claws gripping the wood. The tree was built by sectional casting: trunk, branches, birds and dragon were cast separately and joined by socketing, riveting and casting-on. When found the trunk was broken into many pieces and base and branches incomplete; restored, it reaches 3.96 metres and is patinated green with patches of blue corrosion and soil staining.
 
 ## Value
-Bronze Sacred Tree is among the relics forbidden from export, representing irreplaceable historical, artistic, and scientific value. As a precious relic, it is vital material evidence for studying Shang Dynasty history, culture, and technology. The list of 195 relics forbidden from export represents China's highest level of cultural relic protection — Bronze Sacred Tree truly deserves the title of "national treasure among national treasures."
+By concentrating the sacred tree, sun birds and dragon in one monumental object, it offers irreplaceable imagery for the Shu view of the cosmos, sun worship and sacrificial order. Its height of nearly four metres and complex casting reveal the organizing power of Shu bronze workshops, showing that the upper Yangtze developed an advanced civilization alongside the central plains in the Shang period. The dragon and birds also trace cultural exchange across regions. Protected from overseas exhibition, the sacred tree has become the defining symbol of Sanxingdui civilization in exhibitions, publications and public communication.
