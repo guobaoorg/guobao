@@ -1,53 +1,41 @@
 # 内容质量审计报告（content-audit）
 
-> 生成时间：2026-12-16T03:25:42.998Z
+> 生成时间：2026-12-16T04:17:47.016Z
 > 工具：`scripts/verify-content.mjs`（CONTENT-STANDARD v1.0）
-> 模式：CI 门禁 --gate
+> 模式：全量基线审计（仅 relics）
 
 ## 1. 总览
 
 | 分站 | 条目 | pass | warn | fail | published | migrated | draft | 其他状态 |
 |---|---|---|---|---|---|---|---|---|
-| relics | 144 | 1 | 0 | 143 | 1 | 0 | 143 | — |
-| nature | 35 | 1 | 0 | 34 | 1 | 0 | 34 | — |
-| craft | 64 | 1 | 0 | 63 | 1 | 0 | 63 | — |
-| buildings | 5469 | 0 | 0 | 5469 | 0 | 5469 | 0 | — |
-| trails | 37 | 0 | 0 | 37 | 0 | 0 | 0 | n/a:37 |
+| relics | 147 | 6 | 0 | 141 | 6 | 0 | 141 | — |
 
 ## 2. 各维度命中（fail 命中次数 / warn 命中次数）
 
 | 分站 | 结构 | 反模板 | 具体性 | 事实一致 | 双语 | 坐标 | 图片 |
 |---|---|---|---|---|---|---|---|
-| relics | 286 / 0 | 2503 / 0 | 715 / 0 | 0 / 3 | 143 / 0 | 0 / 0 | 0 / 0 |
-| nature | 148 / 0 | 175 / 0 | 199 / 0 | 0 / 0 | 34 / 0 | 0 / 0 | 0 / 0 |
-| craft | 126 / 0 | 516 / 0 | 315 / 0 | 0 / 0 | 63 / 0 | 0 / 0 | 0 / 0 |
-| buildings | 9777 / 0 | 9392 / 153 | 23404 / 0 | 0 / 0 | 0 / 0 | 0 / 56 | 0 / 0 |
-| trails | 111 / 0 | 2 / 0 | 0 / 0 | 0 / 0 | 37 / 0 | 0 / 0 | 0 / 0 |
+| relics | 282 / 0 | 2468 / 0 | 705 / 0 | 0 / 3 | 141 / 0 | 0 / 0 | 0 / 0 |
 
 ## 3. 失败原因统计（命中次数）
 
-| 代码 | 含义 | relics | nature | craft | buildings | trails | 合计 |
-|---|---|---|---|---|---|---|---|
-| section_too_short | 分段字数不足 | 572 | 136 | 252 | 18997 | — | 19957 |
-| zh_too_short | 中文全文字数不足 | 143 | 34 | 63 | 5261 | — | 5501 |
-| sources_few | sources 少于 2 条 | — | — | — | 5469 | — | 5469 |
-| en_too_short | 英文词数不足 | 143 | 34 | 63 | 4276 | 37 | 4553 |
-| template_similarity_en | 英文跨条目重合率过高 | 143 | 19 | 63 | 3136 | — | 3361 |
-| facts_low | 硬事实数量不足 | 143 | 34 | 63 | 2780 | — | 3020 |
-| banned_phrase | 命中禁用套话 | 1834 | 34 | 186 | 597 | 2 | 2653 |
-| facts_sections_low | 含硬事实段落数不足 | — | 29 | — | 1627 | — | 1656 |
-| opening_reused | 段落开头句跨条目复用 | 143 | 34 | 63 | 190 | — | 430 |
-| missing_field | 缺必填字段 | — | 80 | — | 240 | — | 320 |
-| source_generic | 来源不具体（占位词） | 143 | 20 | 126 | — | — | 289 |
-| en_has_cjk | 英文正文含中文 | 143 | 34 | 63 | — | 37 | 277 |
-| template_similarity_zh | 中文跨条目重合率过高 | 143 | 34 | 63 | — | — | 240 |
-| sources_reused | sources 组合批量复用 | 97 | 34 | 15 | — | — | 146 |
-| missing_section | 缺分段 | — | — | — | — | 74 | 74 |
+| 代码 | 含义 | relics | 合计 |
+|---|---|---|---|
+| banned_phrase | 命中禁用套话 | 1808 | 1808 |
+| section_too_short | 分段字数不足 | 564 | 564 |
+| zh_too_short | 中文全文字数不足 | 141 | 141 |
+| facts_low | 硬事实数量不足 | 141 | 141 |
+| source_generic | 来源不具体（占位词） | 141 | 141 |
+| template_similarity_zh | 中文跨条目重合率过高 | 141 | 141 |
+| opening_reused | 段落开头句跨条目复用 | 141 | 141 |
+| en_too_short | 英文词数不足 | 141 | 141 |
+| en_has_cjk | 英文正文含中文 | 141 | 141 |
+| template_similarity_en | 英文跨条目重合率过高 | 141 | 141 |
+| sources_reused | sources 组合批量复用 | 96 | 96 |
 
 ## 4. 已发布（published）门禁状态
 
-- published 条目：**3** 条；其中 pass **3** / warn 0 / fail 0
-- ✅ 门禁通过
+- published 条目：**6** 条；其中 pass **6** / warn 0 / fail 0
+- ✅ published 条目全部为 pass
 
 ## 5. 未启用 / 部分启用的维度
 
@@ -56,7 +44,7 @@
 
 ## 6. 明细（每站最多列出 60 条非 pass，完整数据见 content-audit.json）
 
-### relics（非 pass 143 条）
+### relics（非 pass 141 条）
 
 - **a-thousand-li-of-rivers-and-mountains**（千里江山图）[fail] FAIL: 中文全文 300 字 < 800；分段「简介」73 字 < 150；分段「历史」61 字 < 150；分段「本体」55 字 < 150；分段「价值」111 字 < 150；硬事实 3 个 < 5
 - **agate-cup-with-gold-beast-head**（镶金兽首玛瑙杯）[fail] FAIL: 中文全文 314 字 < 800；分段「简介」79 字 < 150；分段「历史」67 字 < 150；分段「本体」56 字 < 150；分段「价值」112 字 < 150；硬事实 3 个 < 5 | WARN: 年代×类别可疑：era="唐代" category="玉器"
@@ -89,7 +77,6 @@
 - **checkered-brocade**（方格兽纹锦）[fail] FAIL: 中文全文 307 字 < 800；分段「简介」81 字 < 150；分段「历史」63 字 < 150；分段「本体」55 字 < 150；分段「价值」108 字 < 150；硬事实 3 个 < 5
 - **chu-slips-on-confucius-and-poetry**（楚简孔子诗论）[fail] FAIL: 中文全文 306 字 < 800；分段「简介」75 字 < 150；分段「历史」65 字 < 150；分段「本体」56 字 < 150；分段「价值」110 字 < 150；硬事实 3 个 < 5
 - **chunhua-large-ding**（淳化大鼎）[fail] FAIL: 中文全文 325 字 < 800；分段「简介」75 字 < 150；分段「历史」72 字 < 150；分段「本体」66 字 < 150；分段「价值」112 字 < 150；硬事实 3 个 < 5
-- **cong-with-god-and-beast-mask**（良渚文化神人兽面纹玉琮）[fail] FAIL: 中文全文 356 字 < 800；分段「简介」92 字 < 150；分段「历史」81 字 < 150；分段「本体」63 字 < 150；分段「价值」120 字 < 150；硬事实 3 个 < 5
 - **court-ladies-mural**（永泰公主墓壁画宫女图）[fail] FAIL: 中文全文 336 字 < 800；分段「简介」85 字 < 150；分段「历史」73 字 < 150；分段「本体」60 字 < 150；分段「价值」118 字 < 150；硬事实 3 个 < 5
 - **court-ladies-waving-fan**（挥扇仕女图）[fail] FAIL: 中文全文 300 字 < 800；分段「简介」73 字 < 150；分段「历史」61 字 < 150；分段「本体」55 字 < 150；分段「价值」111 字 < 150；硬事实 3 个 < 5
 - **cursive-thousand-character-classic**（草书千字文）[fail] FAIL: 中文全文 301 字 < 800；分段「简介」74 字 < 150；分段「历史」61 字 < 150；分段「本体」55 字 < 150；分段「价值」111 字 < 150；硬事实 3 个 < 5
@@ -118,210 +105,6 @@
 - **houmuwu-square-ding**（后母戊鼎）[fail] FAIL: 中文全文 325 字 < 800；分段「简介」75 字 < 150；分段「历史」72 字 < 150；分段「本体」66 字 < 150；分段「价值」112 字 < 150；硬事实 3 个 < 5
 - **huang-quan**（黄筌）[fail] FAIL: 中文全文 279 字 < 800；分段「简介」67 字 < 150；分段「历史」55 字 < 150；分段「本体」52 字 < 150；分段「价值」105 字 < 150；硬事实 3 个 < 5
 - **hunting-procession-mural**（章怀太子墓壁画狩猎出行图）[fail] FAIL: 中文全文 350 字 < 800；分段「简介」89 字 < 150；分段「历史」77 字 < 150；分段「本体」62 字 < 150；分段「价值」122 字 < 150；硬事实 3 个 < 5
-- …（其余 83 条见 JSON）
-
-### nature（非 pass 34 条）
-
-- **asian-elephant**（亚洲象）[fail] FAIL: 中文全文 362 字 < 800；分段「简介」69 字 < 150；分段「历史」103 字 < 150；分段「本体」85 字 < 150；分段「价值」105 字 < 150；硬事实 1 个 < 5
-- **chinese-alligator**（扬子鳄）[fail] FAIL: 中文全文 360 字 < 800；分段「简介」68 字 < 150；分段「历史」103 字 < 150；分段「本体」84 字 < 150；分段「价值」105 字 < 150；硬事实 1 个 < 5
-- **crested-ibis**（朱鹮）[fail] FAIL: 中文全文 350 字 < 800；分段「简介」66 字 < 150；分段「历史」102 字 < 150；分段「本体」81 字 < 150；分段「价值」101 字 < 150；硬事实 1 个 < 5
-- **fanjing-mountain**（贵州梵净山）[fail] FAIL: 缺字段 scientificName；缺字段 protection；中文全文 249 字 < 800；分段「简介」53 字 < 150；分段「历史」59 字 < 150；分段「本体」77 字 < 150
-- **giant-panda-national-park**（大熊猫国家公园）[fail] FAIL: 缺字段 scientificName；缺字段 protection；中文全文 279 字 < 800；分段「简介」59 字 < 150；分段「历史」77 字 < 150；分段「本体」79 字 < 150
-- **golden-camellia**（金花茶）[fail] FAIL: 中文全文 362 字 < 800；分段「简介」71 字 < 150；分段「历史」103 字 < 150；分段「本体」83 字 < 150；分段「价值」105 字 < 150；硬事实 1 个 < 5
-- **green-peafowl**（绿孔雀）[fail] FAIL: 中文全文 358 字 < 800；分段「简介」67 字 < 150；分段「历史」103 字 < 150；分段「本体」83 字 < 150；分段「价值」105 字 < 150；硬事实 1 个 < 5
-- **hainan-gibbon**（海南长臂猿）[fail] FAIL: 中文全文 378 字 < 800；分段「简介」71 字 < 150；分段「历史」105 字 < 150；分段「本体」89 字 < 150；分段「价值」113 字 < 150；硬事实 1 个 < 5
-- **hainan-tropical-rainforest-national-park**（海南热带雨林国家公园）[fail] FAIL: 缺字段 scientificName；缺字段 protection；中文全文 297 字 < 800；分段「简介」62 字 < 150；分段「历史」83 字 < 150；分段「本体」82 字 < 150
-- **hoh-xil**（青海可可西里）[fail] FAIL: 缺字段 scientificName；缺字段 protection；中文全文 254 字 < 800；分段「简介」54 字 < 150；分段「历史」60 字 < 150；分段「本体」78 字 < 150
-- **huanglong-scenic-area**（黄龙风景名胜区）[fail] FAIL: 缺字段 scientificName；缺字段 protection；中文全文 259 字 < 800；分段「简介」55 字 < 150；分段「历史」61 字 < 150；分段「本体」79 字 < 150
-- **jinfoshan**（重庆金佛山）[fail] FAIL: 缺字段 scientificName；缺字段 protection；中文全文 249 字 < 800；分段「简介」53 字 < 150；分段「历史」59 字 < 150；分段「本体」77 字 < 150
-- **jiuzhaigou-valley**（九寨沟风景名胜区）[fail] FAIL: 缺字段 scientificName；缺字段 protection；中文全文 264 字 < 800；分段「简介」56 字 < 150；分段「历史」62 字 < 150；分段「本体」80 字 < 150
-- **mount-qomolangma**（西藏珠穆朗玛）[fail] FAIL: 缺字段 scientificName；缺字段 protection；中文全文 256 字 < 800；分段「简介」56 字 < 150；分段「历史」60 字 < 150；分段「本体」78 字 < 150
-- **mount-sanqing**（江西三清山）[fail] FAIL: 缺字段 scientificName；缺字段 protection；中文全文 249 字 < 800；分段「简介」53 字 < 150；分段「历史」59 字 < 150；分段「本体」77 字 < 150
-- **mount-wuyi**（福建武夷山）[fail] FAIL: 缺字段 scientificName；缺字段 protection；中文全文 249 字 < 800；分段「简介」53 字 < 150；分段「历史」59 字 < 150；分段「本体」77 字 < 150
-- **northeast-china-tiger-and-leopard-national-park**（东北虎豹国家公园）[fail] FAIL: 缺字段 scientificName；缺字段 protection；中文全文 285 字 < 800；分段「简介」60 字 < 150；分段「历史」79 字 < 150；分段「本体」80 字 < 150
-- **pere-david-s-deer**（麋鹿）[fail] FAIL: 中文全文 354 字 < 800；分段「简介」68 字 < 150；分段「历史」102 字 < 150；分段「本体」83 字 < 150；分段「价值」101 字 < 150；硬事实 1 个 < 5
-- **red-crowned-crane**（丹顶鹤）[fail] FAIL: 中文全文 353 字 < 800；分段「简介」68 字 < 150；分段「历史」103 字 < 150；分段「本体」77 字 < 150；分段「价值」105 字 < 150；硬事实 1 个 < 5
-- **sanjiangyuan-national-park**（三江源国家公园）[fail] FAIL: 缺字段 scientificName；缺字段 protection；中文全文 279 字 < 800；分段「简介」59 字 < 150；分段「历史」77 字 < 150；分段「本体」79 字 < 150
-- **scaly-sided-merganser**（中华秋沙鸭）[fail] FAIL: 中文全文 368 字 < 800；分段「简介」69 字 < 150；分段「历史」105 字 < 150；分段「本体」81 字 < 150；分段「价值」113 字 < 150；硬事实 1 个 < 5
-- **shennongjia**（湖北神农架）[fail] FAIL: 缺字段 scientificName；缺字段 protection；中文全文 249 字 < 800；分段「简介」53 字 < 150；分段「历史」59 字 < 150；分段「本体」77 字 < 150
-- **sichuan-giant-panda-sanctuaries**（卧龙大熊猫栖息地）[fail] FAIL: 缺字段 scientificName；缺字段 protection；中文全文 264 字 < 800；分段「简介」56 字 < 150；分段「历史」62 字 < 150；分段「本体」80 字 < 150
-- **snow-leopard**（雪豹）[fail] FAIL: 中文全文 350 字 < 800；分段「简介」70 字 < 150；分段「历史」102 字 < 150；分段「本体」77 字 < 150；分段「价值」101 字 < 150；硬事实 1 个 < 5
-- **south-china-karst**（中国南方喀斯特）[fail] FAIL: 缺字段 scientificName；缺字段 protection；中文全文 259 字 < 800；分段「简介」55 字 < 150；分段「历史」61 字 < 150；分段「本体」79 字 < 150
-- **south-china-tiger**（华南虎）[fail] FAIL: 中文全文 358 字 < 800；分段「简介」71 字 < 150；分段「历史」103 字 < 150；分段「本体」79 字 < 150；分段「价值」105 字 < 150；硬事实 1 个 < 5
-- **stone-forest**（云南石林）[fail] FAIL: 缺字段 scientificName；缺字段 protection；中文全文 244 字 < 800；分段「简介」52 字 < 150；分段「历史」58 字 < 150；分段「本体」76 字 < 150
-- **three-parallel-rivers**（三江并流保护区）[fail] FAIL: 缺字段 scientificName；缺字段 protection；中文全文 259 字 < 800；分段「简介」55 字 < 150；分段「历史」61 字 < 150；分段「本体」79 字 < 150
-- **tibetan-antelope**（藏羚羊）[fail] FAIL: 中文全文 356 字 < 800；分段「简介」69 字 < 150；分段「历史」103 字 < 150；分段「本体」79 字 < 150；分段「价值」105 字 < 150；硬事实 1 个 < 5
-- **wulingyuan**（武陵源风景名胜区）[fail] FAIL: 缺字段 scientificName；缺字段 protection；中文全文 264 字 < 800；分段「简介」56 字 < 150；分段「历史」62 字 < 150；分段「本体」80 字 < 150
-- **wuyi-mountain-national-park**（武夷山国家公园）[fail] FAIL: 缺字段 scientificName；缺字段 protection；中文全文 279 字 < 800；分段「简介」59 字 < 150；分段「历史」77 字 < 150；分段「本体」79 字 < 150
-- **yangtze-finless-porpoise**（长江江豚）[fail] FAIL: 中文全文 370 字 < 800；分段「简介」70 字 < 150；分段「历史」104 字 < 150；分段「本体」87 字 < 150；分段「价值」109 字 < 150；硬事实 1 个 < 5
-- **yellow-breasted-bunting**（黄胸鹀）[fail] FAIL: 中文全文 358 字 < 800；分段「简介」67 字 < 150；分段「历史」103 字 < 150；分段「本体」83 字 < 150；分段「价值」105 字 < 150；硬事实 1 个 < 5
-- **yuntai-mountain**（河南云台山）[fail] FAIL: 缺字段 scientificName；缺字段 protection；中文全文 249 字 < 800；分段「简介」53 字 < 150；分段「历史」59 字 < 150；分段「本体」77 字 < 150
-
-### craft（非 pass 63 条）
-
-- **beijing-jade-carving**（玉雕（北京玉雕））[fail] FAIL: 中文全文 343 字 < 800；分段「简介」73 字 < 150；分段「历史渊源」95 字 < 150；分段「技艺流程」70 字 < 150；分段「文化价值」105 字 < 150；硬事实 3 个 < 5
-- **cantonese-opera**（粤剧）[fail] FAIL: 中文全文 311 字 < 800；分段「简介」65 字 < 150；分段「历史渊源」87 字 < 150；分段「技艺流程」66 字 < 150；分段「文化价值」93 字 < 150；硬事实 3 个 < 5
-- **chaozhou-wood-carving**（潮州木雕）[fail] FAIL: 中文全文 333 字 < 800；分段「简介」73 字 < 150；分段「历史渊源」93 字 < 150；分段「技艺流程」68 字 < 150；分段「文化价值」99 字 < 150；硬事实 3 个 < 5
-- **chinese-paper-cutting**（中国剪纸）[fail] FAIL: 中文全文 325 字 < 800；分段「简介」67 字 < 150；分段「历史渊源」91 字 < 150；分段「技艺流程」68 字 < 150；分段「文化价值」99 字 < 150；硬事实 3 个 < 5
-- **clay-figurine-zhang**（天津泥人张彩塑）[fail] FAIL: 中文全文 351 字 < 800；分段「简介」75 字 < 150；分段「历史渊源」97 字 < 150；分段「技艺流程」71 字 < 150；分段「文化价值」108 字 < 150；硬事实 3 个 < 5
-- **cloisonn-enamel**（景泰蓝制作技艺）[fail] FAIL: 中文全文 347 字 < 800；分段「简介」77 字 < 150；分段「历史渊源」97 字 < 150；分段「技艺流程」65 字 < 150；分段「文化价值」108 字 < 150；硬事实 3 个 < 5
-- **dehua-white-porcelain**（德化白瓷烧制技艺）[fail] FAIL: 中文全文 366 字 < 800；分段「简介」83 字 < 150；分段「历史渊源」101 字 < 150；分段「技艺流程」71 字 < 150；分段「文化价值」111 字 < 150；硬事实 3 个 < 5
-- **dong-grand-choir**（侗族大歌）[fail] FAIL: 中文全文 333 字 < 800；分段「简介」73 字 < 150；分段「历史渊源」93 字 < 150；分段「技艺流程」68 字 < 150；分段「文化价值」99 字 < 150；硬事实 3 个 < 5
-- **duan-inkstone-making**（端砚制作技艺）[fail] FAIL: 中文全文 351 字 < 800；分段「简介」79 字 < 150；分段「历史渊源」97 字 < 150；分段「技艺流程」70 字 < 150；分段「文化价值」105 字 < 150；硬事实 3 个 < 5
-- **epic-of-jangar**（江格尔）[fail] FAIL: 中文全文 339 字 < 800；分段「简介」82 字 < 150；分段「历史渊源」94 字 < 150；分段「技艺流程」67 字 < 150；分段「文化价值」96 字 < 150；硬事实 3 个 < 5
-- **epic-of-king-gesar**（格萨（斯）尔）[fail] FAIL: 中文全文 341 字 < 800；分段「简介」79 字 < 150；分段「历史渊源」95 字 < 150；分段「技艺流程」68 字 < 150；分段「文化价值」99 字 < 150；硬事实 3 个 < 5
-- **epic-of-manas**（玛纳斯）[fail] FAIL: 中文全文 336 字 < 800；分段「简介」80 字 < 150；分段「历史渊源」93 字 < 150；分段「技艺流程」67 字 < 150；分段「文化价值」96 字 < 150；硬事实 3 个 < 5
-- **filigree-inlay**（花丝镶嵌制作技艺）[fail] FAIL: 中文全文 355 字 < 800；分段「简介」79 字 < 150；分段「历史渊源」99 字 < 150；分段「技艺流程」66 字 < 150；分段「文化价值」111 字 < 150；硬事实 3 个 < 5
-- **foshan-paper-cutting**（佛山剪纸）[fail] FAIL: 中文全文 333 字 < 800；分段「简介」73 字 < 150；分段「历史渊源」93 字 < 150；分段「技艺流程」68 字 < 150；分段「文化价值」99 字 < 150；硬事实 3 个 < 5
-- **fuzhou-bodiless-lacquerware**（福州脱胎漆器髹饰技艺）[fail] FAIL: 中文全文 381 字 < 800；分段「简介」85 字 < 150；分段「历史渊源」105 字 < 150；分段「技艺流程」74 字 < 150；分段「文化价值」117 字 < 150；硬事实 3 个 < 5
-- **guqin-art**（古琴艺术）[fail] FAIL: 中文全文 325 字 < 800；分段「简介」67 字 < 150；分段「历史渊源」91 字 < 150；分段「技艺流程」68 字 < 150；分段「文化价值」99 字 < 150；硬事实 3 个 < 5
-- **hu-brush-making**（湖笔制作技艺）[fail] FAIL: 中文全文 351 字 < 800；分段「简介」79 字 < 150；分段「历史渊源」97 字 < 150；分段「技艺流程」70 字 < 150；分段「文化价值」105 字 < 150；硬事实 3 个 < 5
-- **huangmei-opera**（黄梅戏）[fail] FAIL: 中文全文 325 字 < 800；分段「简介」71 字 < 150；分段「历史渊源」91 字 < 150；分段「技艺流程」67 字 < 150；分段「文化价值」96 字 < 150；硬事实 3 个 < 5
-- **hui-ink-stick-making**（徽墨制作技艺）[fail] FAIL: 中文全文 351 字 < 800；分段「简介」79 字 < 150；分段「历史渊源」97 字 < 150；分段「技艺流程」70 字 < 150；分段「文化价值」105 字 < 150；硬事实 3 个 < 5
-- **huishan-clay-figurine**（惠山泥人）[fail] FAIL: 中文全文 333 字 < 800；分段「简介」73 字 < 150；分段「历史渊源」93 字 < 150；分段「技艺流程」68 字 < 150；分段「文化价值」99 字 < 150；硬事实 3 个 < 5
-- **inside-painted-snuff-bottle**（内画鼻烟壶）[fail] FAIL: 中文全文 342 字 < 800；分段「简介」76 字 < 150；分段「历史渊源」95 字 < 150；分段「技艺流程」69 字 < 150；分段「文化价值」102 字 < 150；硬事实 3 个 < 5
-- **ivory-carving**（牙雕（象牙雕刻））[fail] FAIL: 中文全文 343 字 < 800；分段「简介」73 字 < 150；分段「历史渊源」95 字 < 150；分段「技艺流程」70 字 < 150；分段「文化价值」105 字 < 150；硬事实 3 个 < 5
-- **jingdezhen-porcelain**（景德镇手工制瓷技艺）[fail] FAIL: 中文全文 377 字 < 800；分段「简介」87 字 < 150；分段「历史渊源」104 字 < 150；分段「技艺流程」72 字 < 150；分段「文化价值」114 字 < 150；硬事实 3 个 < 5
-- **jun-porcelain**（钧瓷烧制技艺）[fail] FAIL: 中文全文 350 字 < 800；分段「简介」79 字 < 150；分段「历史渊源」97 字 < 150；分段「技艺流程」69 字 < 150；分段「文化价值」105 字 < 150；硬事实 3 个 < 5
-- **kunqu-opera**（昆曲）[fail] FAIL: 中文全文 317 字 < 800；分段「简介」69 字 < 150；分段「历史渊源」89 字 < 150；分段「技艺流程」66 字 < 150；分段「文化价值」93 字 < 150；硬事实 3 个 < 5
-- **liling-underglaze-porcelain**（醴陵釉下五彩瓷烧制技艺）[fail] FAIL: 中文全文 390 字 < 800；分段「简介」89 字 < 150；分段「历史渊源」107 字 < 150；分段「技艺流程」74 字 < 150；分段「文化价值」120 字 < 150；硬事实 3 个 < 5
-- **longjing-tea-processing**（龙井茶制作技艺）[fail] FAIL: 中文全文 357 字 < 800；分段「简介」79 字 < 150；分段「历史渊源」99 字 < 150；分段「技艺流程」71 字 < 150；分段「文化价值」108 字 < 150；硬事实 3 个 < 5
-- **longquan-sword-forging**（龙泉宝剑锻制技艺）[fail] FAIL: 中文全文 361 字 < 800；分段「简介」83 字 < 150；分段「历史渊源」101 字 < 150；分段「技艺流程」66 字 < 150；分段「文化价值」111 字 < 150；硬事实 3 个 < 5
-- **mongolian-long-song**（蒙古长调）[fail] FAIL: 中文全文 333 字 < 800；分段「简介」74 字 < 150；分段「历史渊源」92 字 < 150；分段「技艺流程」68 字 < 150；分段「文化价值」99 字 < 150；硬事实 3 个 < 5
-- **moutai-liquor-brewing**（茅台酒酿制技艺）[fail] FAIL: 中文全文 357 字 < 800；分段「简介」79 字 < 150；分段「历史渊源」99 字 < 150；分段「技艺流程」71 字 < 150；分段「文化价值」108 字 < 150；硬事实 3 个 < 5
-- **nanjing-yunjin-brocade**（云锦织造技艺）[fail] FAIL: 中文全文 344 字 < 800；分段「简介」77 字 < 150；分段「历史渊源」97 字 < 150；分段「技艺流程」65 字 < 150；分段「文化价值」105 字 < 150；硬事实 3 个 < 5
-- **peking-opera**（京剧）[fail] FAIL: 中文全文 311 字 < 800；分段「简介」65 字 < 150；分段「历史渊源」87 字 < 150；分段「技艺流程」66 字 < 150；分段「文化价值」93 字 < 150；硬事实 3 个 < 5
-- **pipa-art**（琵琶艺术）[fail] FAIL: 中文全文 333 字 < 800；分段「简介」73 字 < 150；分段「历史渊源」93 字 < 150；分段「技艺流程」68 字 < 150；分段「文化价值」99 字 < 150；硬事实 3 个 < 5
-- **pu-er-tea-processing**（普洱茶制作技艺）[fail] FAIL: 中文全文 351 字 < 800；分段「简介」75 字 < 150；分段「历史渊源」97 字 < 150；分段「技艺流程」71 字 < 150；分段「文化价值」108 字 < 150；硬事实 3 个 < 5
-- **putian-wood-carving**（莆田木雕）[fail] FAIL: 中文全文 333 字 < 800；分段「简介」73 字 < 150；分段「历史渊源」93 字 < 150；分段「技艺流程」68 字 < 150；分段「文化价值」99 字 < 150；硬事实 3 个 < 5
-- **qingtian-stone-carving**（青田石雕）[fail] FAIL: 中文全文 333 字 < 800；分段「简介」73 字 < 150；分段「历史渊源」93 字 < 150；分段「技艺流程」68 字 < 150；分段「文化价值」99 字 < 150；硬事实 3 个 < 5
-- **quanzhou-marionette**（泉州提线木偶戏）[fail] FAIL: 中文全文 358 字 < 800；分段「简介」80 字 < 150；分段「历史渊源」99 字 < 150；分段「技艺流程」71 字 < 150；分段「文化价值」108 字 < 150；硬事实 3 个 < 5
-- **ronghua-silk-flower**（绒花制作技艺）[fail] FAIL: 中文全文 349 字 < 800；分段「简介」77 字 < 150；分段「历史渊源」97 字 < 150；分段「技艺流程」70 字 < 150；分段「文化价值」105 字 < 150；硬事实 3 个 < 5
-- **shaoxing-rice-wine**（绍兴黄酒酿制技艺）[fail] FAIL: 中文全文 365 字 < 800；分段「简介」81 字 < 150；分段「历史渊源」101 字 < 150；分段「技艺流程」72 字 < 150；分段「文化价值」111 字 < 150；硬事实 3 个 < 5
-- **she-inkstone-making**（歙砚制作技艺）[fail] FAIL: 中文全文 351 字 < 800；分段「简介」79 字 < 150；分段「历史渊源」97 字 < 150；分段「技艺流程」70 字 < 150；分段「文化价值」105 字 < 150；硬事实 3 个 < 5
-- **shoushan-stone-carving**（寿山石雕）[fail] FAIL: 中文全文 333 字 < 800；分段「简介」73 字 < 150；分段「历史渊源」93 字 < 150；分段「技艺流程」68 字 < 150；分段「文化价值」99 字 < 150；硬事实 3 个 < 5
-- **shu-brocade**（蜀锦织造技艺）[fail] FAIL: 中文全文 344 字 < 800；分段「简介」77 字 < 150；分段「历史渊源」97 字 < 150；分段「技艺流程」65 字 < 150；分段「文化价值」105 字 < 150；硬事实 3 个 < 5
-- **sichuan-opera**（川剧）[fail] FAIL: 中文全文 311 字 < 800；分段「简介」65 字 < 150；分段「历史渊源」87 字 < 150；分段「技艺流程」66 字 < 150；分段「文化价值」93 字 < 150；硬事实 3 个 < 5
-- **song-brocade**（宋锦织造技艺）[fail] FAIL: 中文全文 344 字 < 800；分段「简介」77 字 < 150；分段「历史渊源」97 字 < 150；分段「技艺流程」65 字 < 150；分段「文化价值」105 字 < 150；硬事实 3 个 < 5
-- **suzhou-embroidery**（苏绣）[fail] FAIL: 中文全文 317 字 < 800；分段「简介」69 字 < 150；分段「历史渊源」89 字 < 150；分段「技艺流程」66 字 < 150；分段「文化价值」93 字 < 150；硬事实 3 个 < 5
-- **tang-sancai-pottery**（唐三彩制作技艺）[fail] FAIL: 中文全文 358 字 < 800；分段「简介」81 字 < 150；分段「历史渊源」99 字 < 150；分段「技艺流程」70 字 < 150；分段「文化价值」108 字 < 150；硬事实 3 个 < 5
-- **tangshan-shadow-puppetry**（唐山皮影戏）[fail] FAIL: 中文全文 341 字 < 800；分段「简介」75 字 < 150；分段「历史渊源」95 字 < 150；分段「技艺流程」69 字 < 150；分段「文化价值」102 字 < 150；硬事实 3 个 < 5
-- **taohuawu-new-year-picture**（桃花坞木版年画）[fail] FAIL: 中文全文 357 字 < 800；分段「简介」79 字 < 150；分段「历史渊源」99 字 < 150；分段「技艺流程」71 字 < 150；分段「文化价值」108 字 < 150；硬事实 3 个 < 5
-- **tibetan-opera**（藏戏）[fail] FAIL: 中文全文 313 字 < 800；分段「简介」67 字 < 150；分段「历史渊源」87 字 < 150；分段「技艺流程」66 字 < 150；分段「文化价值」93 字 < 150；硬事实 3 个 < 5
-- **traditional-wooden-architecture**（中国传统木结构建筑营造技艺）[fail] FAIL: 中文全文 397 字 < 800；分段「简介」85 字 < 150；分段「历史渊源」109 字 < 150；分段「技艺流程」77 字 < 150；分段「文化价值」126 字 < 150；硬事实 3 个 < 5
-- **uyghur-muqam**（新疆维吾尔木卡姆艺术）[fail] FAIL: 中文全文 382 字 < 800；分段「简介」88 字 < 150；分段「历史渊源」103 字 < 150；分段「技艺流程」74 字 < 150；分段「文化价值」117 字 < 150；硬事实 3 个 < 5
-- **weifang-pit-sculpture**（潍坊核雕）[fail] FAIL: 中文全文 333 字 < 800；分段「简介」73 字 < 150；分段「历史渊源」93 字 < 150；分段「技艺流程」68 字 < 150；分段「文化价值」99 字 < 150；硬事实 3 个 < 5
-- **woodblock-new-year-picture**（木版年画）[fail] FAIL: 中文全文 325 字 < 800；分段「简介」67 字 < 150；分段「历史渊源」91 字 < 150；分段「技艺流程」68 字 < 150；分段「文化价值」99 字 < 150；硬事实 3 个 < 5
-- **xuan-paper-making**（宣纸制作技艺）[fail] FAIL: 中文全文 349 字 < 800；分段「简介」77 字 < 150；分段「历史渊源」97 字 < 150；分段「技艺流程」70 字 < 150；分段「文化价值」105 字 < 150；硬事实 3 个 < 5
-- **yangliuqing-new-year-picture**（杨柳青年画）[fail] FAIL: 中文全文 335 字 < 800；分段「简介」71 字 < 150；分段「历史渊源」93 字 < 150；分段「技艺流程」69 字 < 150；分段「文化价值」102 字 < 150；硬事实 3 个 < 5
-- **yangzhou-jade-carving**（扬州玉雕）[fail] FAIL: 中文全文 333 字 < 800；分段「简介」73 字 < 150；分段「历史渊源」93 字 < 150；分段「技艺流程」68 字 < 150；分段「文化价值」99 字 < 150；硬事实 3 个 < 5
-- **yangzhou-paper-cutting**（扬州剪纸）[fail] FAIL: 中文全文 333 字 < 800；分段「简介」73 字 < 150；分段「历史渊源」93 字 < 150；分段「技艺流程」68 字 < 150；分段「文化价值」99 字 < 150；硬事实 3 个 < 5
-- **yixing-black-tea**（宜兴红茶制作技艺）[fail] FAIL: 中文全文 365 字 < 800；分段「简介」81 字 < 150；分段「历史渊源」101 字 < 150；分段「技艺流程」72 字 < 150；分段「文化价值」111 字 < 150；硬事实 3 个 < 5
-- **yixing-purple-clay-pottery**（宜兴紫砂陶制作技艺）[fail] FAIL: 中文全文 374 字 < 800；分段「简介」85 字 < 150；分段「历史渊源」103 字 < 150；分段「技艺流程」72 字 < 150；分段「文化价值」114 字 < 150；硬事实 3 个 < 5
-- **yu-opera**（豫剧）[fail] FAIL: 中文全文 311 字 < 800；分段「简介」65 字 < 150；分段「历史渊源」87 字 < 150；分段「技艺流程」66 字 < 150；分段「文化价值」93 字 < 150；硬事实 3 个 < 5
-- …（其余 3 条见 JSON）
-
-### buildings（非 pass 5469 条）
-
-- **anhui-ancient-city-han-tomb**（古城汉墓）[fail] FAIL: 中文全文 80 字 < 300；分段「简介」13 字 < 60；分段「历史」32 字 < 60；分段「建筑」15 字 < 60；分段「特色」20 字 < 60；硬事实 0 个 < 2
-- **anhui-anhui-provincial-museum-exhibition-building**（安徽省博物馆陈列展览大楼）[fail] FAIL: 中文全文 124 字 < 300；分段「简介」38 字 < 60；分段「历史」39 字 < 60；分段「建筑」30 字 < 60；分段「特色」17 字 < 60；sources 少于 2 条（当前 0）
-- **anhui-anqing-catholic-church**（安庆天主堂）[fail] FAIL: 中文全文 83 字 < 300；分段「简介」21 字 < 60；分段「历史」23 字 < 60；分段「建筑」20 字 < 60；分段「特色」19 字 < 60；硬事实 0 个 < 2
-- **anhui-anqing-nanguan-mosque**（安庆南关清真寺）[fail] FAIL: 中文全文 102 字 < 300；分段「简介」26 字 < 60；分段「历史」29 字 < 60；分段「建筑」25 字 < 60；分段「特色」22 字 < 60；硬事实 0 个 < 2
-- **anhui-anti-japanese-martyrs-cemeteries-in-yezhai**（野寨抗日阵亡将士公墓）[fail] FAIL: 中文全文 97 字 < 300；分段「简介」31 字 < 60；分段「历史」33 字 < 60；分段「建筑」18 字 < 60；分段「特色」15 字 < 60；sources 少于 2 条（当前 0）
-- **anhui-ba-weizu-s-mansion**（巴慰祖宅）[fail] FAIL: 中文全文 65 字 < 300；分段「简介」21 字 < 60；分段「历史」19 字 < 60；分段「建筑」11 字 < 60；分段「特色」14 字 < 60；sources 少于 2 条（当前 0） | WARN: 与另外 5 条坐标完全相同（118.4101,29.8636）
-- **anhui-baiya-village**（白崖寨）[fail] FAIL: 中文全文 104 字 < 300；分段「简介」30 字 < 60；分段「历史」34 字 < 60；分段「建筑」22 字 < 60；分段「特色」18 字 < 60；硬事实 1 个 < 2
-- **anhui-bao-clan-ancestral-hall-in-shexian-county**（歙县鲍氏宗祠）[fail] FAIL: 中文全文 56 字 < 300；分段「简介」16 字 < 60；分段「历史」14 字 < 60；分段「建筑」16 字 < 60；分段「特色」10 字 < 60；硬事实 0 个 < 2 | WARN: 与另外 5 条坐标完全相同（118.4101,29.8636）
-- **anhui-bei-an-corridor-bridge**（北岸廊桥）[fail] FAIL: 中文全文 64 字 < 300；分段「简介」16 字 < 60；分段「历史」17 字 < 60；分段「建筑」17 字 < 60；分段「特色」14 字 < 60；硬事实 0 个 < 2
-- **anhui-bei-an-wu-clan-ancestral-hall**（北岸吴氏宗祠）[fail] FAIL: 中文全文 60 字 < 300；分段「简介」18 字 < 60；分段「历史」18 字 < 60；分段「建筑」12 字 < 60；分段「特色」12 字 < 60；硬事实 0 个 < 2
-- **anhui-bozhou-ancient-tunnel**（亳州古地道）[fail] FAIL: 中文全文 90 字 < 300；分段「简介」19 字 < 60；分段「历史」33 字 < 60；分段「建筑」19 字 < 60；分段「特色」19 字 < 60；硬事实 0 个 < 2
-- **anhui-bozhou-xuege-pagoda**（亳州薛阁塔）[fail] FAIL: 中文全文 63 字 < 300；分段「简介」16 字 < 60；分段「历史」20 字 < 60；分段「建筑」15 字 < 60；分段「特色」12 字 < 60；硬事实 1 个 < 2
-- **anhui-cao-family-tomb-group**（曹氏家族墓群）[fail] FAIL: 中文全文 90 字 < 300；分段「简介」20 字 < 60；分段「历史」31 字 < 60；分段「建筑」18 字 < 60；分段「特色」21 字 < 60；硬事实 0 个 < 2
-- **anhui-chaji-ancient-architecture-complex**（查济古建筑群）[fail] FAIL: 中文全文 88 字 < 300；分段「简介」30 字 < 60；分段「历史」23 字 < 60；分段「建筑」22 字 < 60；分段「特色」13 字 < 60；硬事实 0 个 < 2
-- **anhui-changqing-temple-pagoda**（长庆寺塔）[fail] FAIL: 中文全文 67 字 < 300；分段「简介」15 字 < 60；分段「历史」20 字 < 60；分段「建筑」18 字 < 60；分段「特色」14 字 < 60；硬事实 1 个 < 2 | WARN: 英文跨条目 5 词重合率 19.4%（≥ 10% 提醒）
-- **anhui-changxi-the-taihu-lake-temple**（昌溪太湖祠）[fail] FAIL: 中文全文 68 字 < 300；分段「简介」17 字 < 60；分段「历史」23 字 < 60；分段「建筑」16 字 < 60；分段「特色」12 字 < 60；硬事实 0 个 < 2
-- **anhui-changxi-zhou-clan-ancestral-hall**（昌溪周氏宗祠）[fail] FAIL: 中文全文 53 字 < 300；分段「简介」17 字 < 60；分段「历史」13 字 < 60；分段「建筑」10 字 < 60；分段「特色」13 字 < 60；硬事实 0 个 < 2
-- **anhui-chen-duxiu-s-tomb**（陈独秀墓）[fail] FAIL: 中文全文 111 字 < 300；分段「简介」25 字 < 60；分段「历史」44 字 < 60；分段「建筑」15 字 < 60；分段「特色」27 字 < 60；sources 少于 2 条（当前 0）
-- **anhui-cheng-s-three-mansions**（程氏三宅）[fail] FAIL: 中文全文 97 字 < 300；分段「简介」28 字 < 60；分段「历史」24 字 < 60；分段「建筑」22 字 < 60；分段「特色」23 字 < 60；硬事实 0 个 < 2
-- **anhui-chengkan-village-ancient-architecture-complex**（呈坎村古建筑群）[fail] FAIL: 中文全文 102 字 < 300；分段「简介」28 字 < 60；分段「历史」25 字 < 60；分段「建筑」27 字 < 60；分段「特色」22 字 < 60；硬事实 0 个 < 2
-- **anhui-chenshan-site**（陈山遗址）[fail] FAIL: 中文全文 89 字 < 300；分段「简介」23 字 < 60；分段「历史」20 字 < 60；分段「建筑」23 字 < 60；分段「特色」23 字 < 60；sources 少于 2 条（当前 0）
-- **anhui-chi-river-taiping-bridge**（池河太平桥）[fail] FAIL: 中文全文 70 字 < 300；分段「简介」19 字 < 60；分段「历史」21 字 < 60；分段「建筑」15 字 < 60；分段「特色」15 字 < 60；硬事实 0 个 < 2
-- **anhui-choushu-memorial-archway-group**（稠墅牌坊群）[fail] FAIL: 中文全文 61 字 < 300；分段「简介」17 字 < 60；分段「历史」21 字 < 60；分段「建筑」10 字 < 60；分段「特色」13 字 < 60；硬事实 1 个 < 2
-- **anhui-chuzhou-wuliang-hall**（滁州无梁殿）[fail] FAIL: 中文全文 71 字 < 300；分段「简介」19 字 < 60；分段「历史」17 字 < 60；分段「建筑」21 字 < 60；分段「特色」14 字 < 60；硬事实 1 个 < 2
-- **anhui-confucius-temple-in-shouxian-county**（寿县孔庙）[fail] FAIL: 中文全文 88 字 < 300；分段「简介」19 字 < 60；分段「历史」29 字 < 60；分段「建筑」22 字 < 60；分段「特色」18 字 < 60；硬事实 0 个 < 2
-- **anhui-dagongshan-fenghuangshan-copper-mine-site**（大工山－凤凰山铜矿遗址）[fail] FAIL: 中文全文 125 字 < 300；分段「简介」31 字 < 60；分段「历史」40 字 < 60；分段「建筑」30 字 < 60；分段「特色」24 字 < 60；硬事实 0 个 < 2
-- **anhui-dai-anlan-s-former-residence**（戴安澜故居）[fail] FAIL: 中文全文 93 字 < 300；分段「简介」18 字 < 60；分段「历史」40 字 < 60；分段「建筑」15 字 < 60；分段「特色」20 字 < 60；sources 少于 2 条（当前 0）
-- **anhui-dongyang-dongwu-tomb**（洞阳东吴墓）[fail] FAIL: 中文全文 84 字 < 300；分段「简介」17 字 < 60；分段「历史」31 字 < 60；分段「建筑」17 字 < 60；分段「特色」19 字 < 60；硬事实 0 个 < 2
-- **anhui-engraved-drama-stage**（花戏楼）[fail] FAIL: 中文全文 119 字 < 300；分段「简介」23 字 < 60；分段「历史」34 字 < 60；分段「建筑」39 字 < 60；分段「特色」23 字 < 60；硬事实 0 个 < 2
-- **anhui-evidence-site-of-the-japanese-invasion-of-huainan**（侵华日军淮南罪证遗址）[fail] FAIL: 中文全文 141 字 < 300；分段「简介」49 字 < 60；分段「历史」38 字 < 60；分段「建筑」24 字 < 60；分段「特色」30 字 < 60；sources 少于 2 条（当前 0）
-- **anhui-fanchang-kiln-site**（繁昌窑遗址）[fail] FAIL: 中文全文 119 字 < 300；分段「简介」32 字 < 60；分段「历史」37 字 < 60；分段「建筑」29 字 < 60；分段「特色」21 字 < 60；硬事实 0 个 < 2
-- **anhui-fayun-temple-pagoda**（法云寺塔）[fail] FAIL: 中文全文 58 字 < 300；分段「简介」12 字 < 60；分段「历史」18 字 < 60；分段「建筑」11 字 < 60；分段「特色」17 字 < 60；硬事实 0 个 < 2
-- **anhui-feng-yuxiang-s-former-residence**（冯玉祥旧居）[fail] FAIL: 中文全文 127 字 < 300；分段「简介」24 字 < 60；分段「历史」48 字 < 60；分段「建筑」32 字 < 60；分段「特色」23 字 < 60；sources 少于 2 条（当前 0）
-- **anhui-fengtang-shaobei**（丰塘（芍陂））[fail] FAIL: 中文全文 120 字 < 300；分段「简介」36 字 < 60；分段「历史」42 字 < 60；分段「建筑」25 字 < 60；分段「特色」17 字 < 60；sources 少于 2 条（当前 0）
-- **anhui-former-residence-of-cheng-dawei**（程大位故居）[fail] FAIL: 中文全文 84 字 < 300；分段「简介」23 字 < 60；分段「历史」25 字 < 60；分段「建筑」16 字 < 60；分段「特色」20 字 < 60；sources 少于 2 条（当前 0）
-- **anhui-former-site-of-banta-defense-battle**（半塔保卫战旧址）[fail] FAIL: 中文全文 89 字 < 300；分段「简介」27 字 < 60；分段「历史」38 字 < 60；分段「建筑」12 字 < 60；分段「特色」12 字 < 60；sources 少于 2 条（当前 0）
-- **anhui-former-site-of-huaiyuan-church-building**（怀远教会建筑旧址）[fail] FAIL: 中文全文 102 字 < 300；分段「简介」27 字 < 60；分段「历史」34 字 < 60；分段「建筑」21 字 < 60；分段「特色」20 字 < 60；硬事实 0 个 < 2
-- **anhui-former-site-of-new-fourth-army-headquarters**（新四军军部旧址）[fail] FAIL: 中文全文 110 字 < 300；分段「简介」28 字 < 60；分段「历史」42 字 < 60；分段「建筑」23 字 < 60；分段「特色」17 字 < 60；sources 少于 2 条（当前 0）
-- **anhui-former-site-of-old-wuhu-customs**（老芜湖海关旧址）[fail] FAIL: 中文全文 104 字 < 300；分段「简介」27 字 < 60；分段「历史」27 字 < 60；分段「建筑」31 字 < 60；分段「特色」19 字 < 60；套话「是研究…的重要实物」
-- **anhui-former-site-of-st-james-s-high-school**（圣雅各中学旧址）[fail] FAIL: 中文全文 82 字 < 300；分段「简介」19 字 < 60；分段「历史」26 字 < 60；分段「建筑」22 字 < 60；分段「特色」15 字 < 60；硬事实 0 个 < 2
-- **anhui-former-site-of-the-british-consulate-general-in-wu**（英驻芜领事署旧址）[fail] FAIL: 中文全文 119 字 < 300；分段「简介」26 字 < 60；分段「历史」39 字 < 60；分段「建筑」33 字 < 60；分段「特色」21 字 < 60；硬事实 1 个 < 2
-- **anhui-former-site-of-the-general-front-committee-of-the--2**（渡江战役总前委旧址）[fail] FAIL: 中文全文 151 字 < 300；分段「简介」35 字 < 60；分段「历史」45 字 < 60；分段「建筑」46 字 < 60；分段「特色」25 字 < 60；sources 少于 2 条（当前 0）
-- **anhui-former-site-of-the-general-front-committee-of-the-**（淮海战役总前委和华东野战军指挥部旧址）[fail] FAIL: 中文全文 88 字 < 300；分段「简介」26 字 < 60；分段「历史」30 字 < 60；分段「建筑」18 字 < 60；分段「特色」14 字 < 60；sources 少于 2 条（当前 0）
-- **anhui-former-site-of-the-headquarters-of-the-communist-p**（中共皖浙赣省委驻地旧址）[fail] FAIL: 中文全文 98 字 < 300；分段「简介」29 字 < 60；分段「历史」27 字 < 60；分段「建筑」22 字 < 60；分段「特色」20 字 < 60；sources 少于 2 条（当前 0）
-- **anhui-former-site-of-the-red-28th-army-reconstruction-co**（红28军重建会议旧址）[fail] FAIL: 中文全文 70 字 < 300；分段「简介」25 字 < 60；分段「历史」28 字 < 60；分段「建筑」7 字 < 60；分段「特色」10 字 < 60；sources 少于 2 条（当前 0）
-- **anhui-former-site-of-the-red-mansion-and-jingfu-academy-**（安徽大学红楼及敬敷书院旧址）[fail] FAIL: 中文全文 118 字 < 300；分段「简介」33 字 < 60；分段「历史」42 字 < 60；分段「建筑」24 字 < 60；分段「特色」19 字 < 60；sources 少于 2 条（当前 0）
-- **anhui-former-site-of-wuhu-neisi-senior-industrial-vocati**（芜湖内思高级工业职业学校旧址）[fail] FAIL: 中文全文 100 字 < 300；分段「简介」24 字 < 60；分段「历史」37 字 < 60；分段「建筑」22 字 < 60；分段「特色」17 字 < 60；硬事实 0 个 < 2
-- **anhui-former-site-of-xiaogang-village**（小岗村旧址）[fail] FAIL: 中文全文 107 字 < 300；分段「简介」39 字 < 60；分段「历史」37 字 < 60；分段「建筑」17 字 < 60；分段「特色」14 字 < 60；sources 少于 2 条（当前 0）
-- **anhui-former-site-of-yansi-new-fourth-army-headquarters**（岩寺新四军军部旧址）[fail] FAIL: 中文全文 90 字 < 300；分段「简介」28 字 < 60；分段「历史」31 字 < 60；分段「建筑」17 字 < 60；分段「特色」14 字 < 60；sources 少于 2 条（当前 0）
-- **anhui-foziling-reservoir-multi-arch-dam**（佛子岭水库连拱坝）[fail] FAIL: 中文全文 108 字 < 300；分段「简介」31 字 < 60；分段「历史」31 字 < 60；分段「建筑」23 字 < 60；分段「特色」23 字 < 60；套话「具有极高的…价值」
-- **anhui-fushan-cliff-carvings**（浮山摩崖石刻）[fail] FAIL: 中文全文 97 字 < 300；分段「简介」23 字 < 60；分段「历史」34 字 < 60；分段「建筑」20 字 < 60；分段「特色」20 字 < 60；套话「是研究…的重要实物」
-- **anhui-gaixia-site**（垓下遗址）[fail] FAIL: 中文全文 99 字 < 300；分段「简介」27 字 < 60；分段「历史」28 字 < 60；分段「建筑」24 字 < 60；分段「特色」20 字 < 60；硬事实 1 个 < 2
-- **anhui-guangjiao-temple-twin-towers**（广教寺双塔）[fail] FAIL: 中文全文 91 字 < 300；分段「简介」27 字 < 60；分段「历史」25 字 < 60；分段「建筑」20 字 < 60；分段「特色」19 字 < 60；sources 少于 2 条（当前 0）
-- **anhui-guichi-baiya-mountain-pagoda**（贵池百牙山塔）[fail] FAIL: 中文全文 52 字 < 300；分段「简介」17 字 < 60；分段「历史」15 字 < 60；分段「建筑」11 字 < 60；分段「特色」9 字 < 60；硬事实 1 个 < 2
-- **anhui-guichi-qingxi-pagoda**（贵池清溪塔）[fail] FAIL: 中文全文 55 字 < 300；分段「简介」14 字 < 60；分段「历史」18 字 < 60；分段「建筑」11 字 < 60；分段「特色」12 字 < 60；硬事实 1 个 < 2
-- **anhui-gujing-gongjiu-brewing-site**（古井贡酒酿造遗址）[fail] FAIL: 中文全文 96 字 < 300；分段「简介」27 字 < 60；分段「历史」32 字 < 60；分段「建筑」16 字 < 60；分段「特色」21 字 < 60；硬事实 1 个 < 2
-- **anhui-guliushan-city-site**（牯牛山城址）[fail] FAIL: 中文全文 94 字 < 300；分段「简介」22 字 < 60；分段「历史」33 字 < 60；分段「建筑」22 字 < 60；分段「特色」17 字 < 60；硬事实 0 个 < 2
-- **anhui-guohe-first-bridge**（涡河一桥）[fail] FAIL: 中文全文 89 字 < 300；分段「简介」19 字 < 60；分段「历史」30 字 < 60；分段「建筑」24 字 < 60；分段「特色」16 字 < 60；硬事实 1 个 < 2 | WARN: 英文跨条目 5 词重合率 16.3%（≥ 10% 提醒）
-- **anhui-gutai-temple-site**（古台寺遗址）[fail] FAIL: 中文全文 61 字 < 300；分段「简介」22 字 < 60；分段「历史」12 字 < 60；分段「建筑」9 字 < 60；分段「特色」18 字 < 60；硬事实 0 个 < 2
-- **anhui-han-dynasty-king-s-tomb-cemetery-in-lu-an**（六安汉代王陵墓地）[fail] FAIL: 中文全文 99 字 < 300；分段「简介」21 字 < 60；分段「历史」36 字 < 60；分段「建筑」23 字 < 60；分段「特色」19 字 < 60；硬事实 0 个 < 2
-- …（其余 5409 条见 JSON）
-
-### trails（非 pass 37 条）
-
-- **benghuai-xingqiong**（Honkai: Star Rail）[fail] FAIL: 缺分段「Introduction」；缺分段「Route」；英文 0 词 < 100；英文正文含中文字符 78 个
-- **changan-zhi**（Chang'an Gazetteer）[fail] FAIL: 缺分段「Introduction」；缺分段「Route」；英文 0 词 < 100；英文正文含中文字符 99 个
-- **changshengdian**（The Palace of Eternal Youth）[fail] FAIL: 缺分段「Introduction」；缺分段「Route」；英文 0 词 < 100；英文正文含中文字符 44 个
-- **datang-xiyuji**（Great Tang Records on the Western Regions）[fail] FAIL: 缺分段「Introduction」；缺分段「Route」；英文 0 词 < 100；英文正文含中文字符 122 个
-- **dijing-jingwulue**（A Brief Account of the Scenery of the Imperial Capital）[fail] FAIL: 缺分段「Introduction」；缺分段「Route」；英文 0 词 < 100；英文正文含中文字符 100 个
-- **dongjing-meng-hua-lu**（Dreams of Splendor of the Eastern Capital）[fail] FAIL: 缺分段「Introduction」；缺分段「Route」；英文 0 词 < 100；英文正文含中文字符 111 个
-- **fengshen-yanyi**（The Investiture of the Gods）[fail] FAIL: 缺分段「Introduction」；缺分段「Route」；英文 0 词 < 100；英文正文含中文字符 60 个
-- **hongloumeng**（Dream of the Red Chamber）[fail] FAIL: 缺分段「Introduction」；缺分段「Route」；英文 0 词 < 100；英文正文含中文字符 430 个
-- **luoyang-qielanji**（A Record of Buddhist Monasteries in Luoyang）[fail] FAIL: 缺分段「Introduction」；缺分段「Route」；英文 0 词 < 100；英文正文含中文字符 71 个
-- **marco-polo**（The Travels of Marco Polo）[fail] FAIL: 缺分段「Introduction」；缺分段「Route」；英文 0 词 < 100；英文正文含中文字符 141 个
-- **mudanting**（The Peony Pavilion）[fail] FAIL: 缺分段「Introduction」；缺分段「Route」；英文 0 词 < 100；英文正文含中文字符 47 个
-- **nishuihan**（Justice）[fail] FAIL: 套话「最高水平/最高成就」；缺分段「Introduction」；缺分段「Route」；英文 0 词 < 100；英文正文含中文字符 77 个
-- **rulin-waishi**（The Scholars）[fail] FAIL: 缺分段「Introduction」；缺分段「Route」；英文 0 词 < 100；英文正文含中文字符 71 个
-- **rushuji**（Record of Entering Shu）[fail] FAIL: 缺分段「Introduction」；缺分段「Route」；英文 0 词 < 100；英文正文含中文字符 63 个
-- **sanguo-yanyi**（Romance of the Three Kingdoms）[fail] FAIL: 缺分段「Introduction」；缺分段「Route」；英文 0 词 < 100；英文正文含中文字符 50 个
-- **sanguozhi**（Records of the Three Kingdoms）[fail] FAIL: 缺分段「Introduction」；缺分段「Route」；英文 0 词 < 100；英文正文含中文字符 40 个
-- **sanyan-erpai**（Three Words, Two Strikes）[fail] FAIL: 缺分段「Introduction」；缺分段「Route」；英文 0 词 < 100；英文正文含中文字符 99 个
-- **shiji**（Records of the Grand Historian）[fail] FAIL: 缺分段「Introduction」；缺分段「Route」；英文 0 词 < 100；英文正文含中文字符 37 个；cliché "continuity of Chinese civilization"
-- **shuihuzhuan**（Water Margin）[fail] FAIL: 缺分段「Introduction」；缺分段「Route」；英文 0 词 < 100；英文正文含中文字符 61 个
-- **shuijingzhu**（Commentary on the Water Classic）[fail] FAIL: 缺分段「Introduction」；缺分段「Route」；英文 0 词 < 100；英文正文含中文字符 100 个
-- **shuoyue-quanzhuan**（The Complete Story of Yue Fei）[fail] FAIL: 缺分段「Introduction」；缺分段「Route」；英文 0 词 < 100；英文正文含中文字符 74 个
-- **suitang-yanyi**（Romance of the Sui and Tang Dynasties）[fail] FAIL: 缺分段「Introduction」；缺分段「Route」；英文 0 词 < 100；英文正文含中文字符 55 个
-- **taohuashan**（The Peach Blossom Fan）[fail] FAIL: 缺分段「Introduction」；缺分段「Route」；英文 0 词 < 100；英文正文含中文字符 35 个
-- **wuchuanlu**（Record of a Boat Trip to Wu）[fail] FAIL: 缺分段「Introduction」；缺分段「Route」；英文 0 词 < 100；英文正文含中文字符 89 个
-- **wukong**（Black Myth: Wukong）[fail] FAIL: 缺分段「Introduction」；缺分段「Route」；英文 0 词 < 100；英文正文含中文字符 281 个
-- **wulin-jiushi**（Past Events of Wulin）[fail] FAIL: 缺分段「Introduction」；缺分段「Route」；英文 0 词 < 100；英文正文含中文字符 102 个
-- **xianjian**（The Legend of Sword and Fairy Series）[fail] FAIL: 缺分段「Introduction」；缺分段「Route」；英文 0 词 < 100；英文正文含中文字符 99 个
-- **xixiangji**（The Story of the Western Wing）[fail] FAIL: 缺分段「Introduction」；缺分段「Route」；英文 0 词 < 100；英文正文含中文字符 56 个
-- **xiyouji**（Journey to the West）[fail] FAIL: 缺分段「Introduction」；缺分段「Route」；英文 0 词 < 100；英文正文含中文字符 85 个
-- **xuxiake-journey**（The Travel Diaries of Xu Xiake）[fail] FAIL: 缺分段「Introduction」；缺分段「Route」；英文 0 词 < 100；英文正文含中文字符 864 个
-- **yanyun-shiliusheng**（Where Winds Meet）[fail] FAIL: 缺分段「Introduction」；缺分段「Route」；英文 0 词 < 100；英文正文含中文字符 84 个
-- **yongjie-wujian**（Naraka: Bladepoint）[fail] FAIL: 缺分段「Introduction」；缺分段「Route」；英文 0 词 < 100；英文正文含中文字符 89 个
-- **yuanshen**（Genshin Impact）[fail] FAIL: 缺分段「Introduction」；缺分段「Route」；英文 0 词 < 100；英文正文含中文字符 51 个
-- **zhanguoce**（Strategies of the Warring States）[fail] FAIL: 缺分段「Introduction」；缺分段「Route」；英文 0 词 < 100；英文正文含中文字符 42 个
-- **zhaoshi-guer**（The Orphan of Zhao）[fail] FAIL: 缺分段「Introduction」；缺分段「Route」；英文 0 词 < 100；英文正文含中文字符 34 个
-- **zizhi-tongjian**（Comprehensive Mirror for Aid in Government）[fail] FAIL: 缺分段「Introduction」；缺分段「Route」；英文 0 词 < 100；英文正文含中文字符 25 个
-- **zuozhuan**（Zuo's Commentary on the Spring and Autumn Annals）[fail] FAIL: 缺分段「Introduction」；缺分段「Route」；英文 0 词 < 100；英文正文含中文字符 40 个
+- **insects-and-birds**（写生珍禽图）[fail] FAIL: 中文全文 300 字 < 800；分段「简介」73 字 < 150；分段「历史」61 字 < 150；分段「本体」55 字 < 150；分段「价值」111 字 < 150；硬事实 3 个 < 5
+- …（其余 81 条见 JSON）
 
