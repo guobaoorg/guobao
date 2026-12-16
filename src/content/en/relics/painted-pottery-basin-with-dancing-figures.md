@@ -1,0 +1,28 @@
+---
+id: painted-pottery-basin-with-dancing-figures
+name: "Painted Pottery Basin with Dancing Figures"
+era: "新石器时代"
+category: "陶器"
+museum: "中国国家博物馆"
+province: beijing
+provinceName: "北京市"
+batch: 3
+protection: "Grade I"
+excavation: "Excavated in 1973 from the Shangsunjiazhai cemetery, Datong, Qinghai"
+tags: ["Pottery", "Neolithic", "Forbidden from Export"]
+confidence: "high"
+contentStatus: published
+sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "National Museum of China collection note on the painted basin with dancing figures", "CCTV News feature on returned cultural relics and the dancing basin", "Gansu Majiayao Culture Research Association article on the dancing basin", "The Paper feature on dancing motifs on painted basins from Qinghai"]
+---
+
+## Introduction
+The Painted Pottery Basin with Dancing Figures belongs to the Majiayao culture painted pottery and is in the third batch of relics forbidden from exhibition abroad, kept in the National Museum of China. Excavated in 1973 from the Shangsunjiazhai cemetery at Datong, Qinghai, it is 14.1 cm high, 28 cm in rim diameter and 10 cm in base diameter. Made of fine red pottery of orange-red colour, it has a slightly constricted wide mouth with rolled lip, a rounded upper belly narrowing to a small flat base, and simple black line decoration on rim and outer wall. The upper inner wall carries three groups of dancing figures, five in each group, fifteen in all. The dancers hold hands, face the same direction and move in unison, with braid-like ornaments on their heads and slanting tail-like ornaments trailing below; the outer arm of the outermost dancer in each group is drawn with two lines, as if to show constant swinging. Parallel string lines border the dance above and below, and the groups are divided by vertical lines and willow-leaf bands. The dancers circle the basin hand in hand, the lines beneath them like rippling water, the whole painted in flat monochrome with simple lively forms. Interpretations range from a hunting dance after the chase to totem dances or rites for harvest; it is generally seen as a vivid record of communal dancing at major events.
+
+## History
+The Majiayao culture is an archaeological culture of the upper Yellow River in the late Neolithic to early Bronze Age, named after Majiayao village in Lintao, Gansu, first found in 1923, dating from about 5700 to 4000 years ago and divided into Shilingxia, Majiayao, Banshan and Machang types; it inherited the Yangshao love of painted pottery and made it more refined and gorgeous. Its people practised dryland farming of millet and broomcorn millet, their settlements mostly on river terraces along the Tao, Daxia and Huangshui rivers. The Shangsunjiazhai cemetery lies northwest of Shangsunjiazhai village, Changning town, Datong county, Xining, Qinghai, on the south bank terrace of the Beichuan River at about 2,300 metres. In 1973, while excavating the cemetery, Qinghai archaeologists found this basin with dancing figures on the inner wall in Tomb M384, together with a bone spindle whorl and other objects. It was the first object found to depict directly the group dances of Neolithic people, drew wide scholarly attention when published, and later entered the National Museum of China. In 1995 another basin with two groups of eleven and thirteen dancers was found at Zongri in Tongde, adding to the study of Majiayao dancing motifs. In 2013 it was listed in the third batch of relics forbidden from exhibition abroad.
+
+## Body
+The basin was made of fine red clay, orange-red in colour, with slightly constricted mouth, rolled lip, rounded upper belly tapering below and a small flat base, a steady form. Black lines decorate the rim and upper outer wall; three string lines on the outside meet in a knot at a projecting lug, as if the pot were bound with rope. On the inner wall the main design runs in black below the rim: three groups of five, the dancers flat-painted as silhouettes, round head, straight body, legs apart, hands linked, all facing one way, braid-like ornaments streaming to one side from the head and slanting ornaments trailing to the other side below, giving unified rhythm. The outer arm of the outermost dancer in each group splits into two lines, as if to show the free arm swinging. Between groups, inward-facing arcs and slanting willow-leaf bands separate the rows, the arcs like hanging branches and the bands like leaves. Several parallel string lines above and below, the lower ones thicker and undulating like water, make the scene a line of people dancing by a pond beneath willows. When the basin held water the painted figures and their reflections shimmered together, a clever union of vessel and picture, the composition balanced and full of rhythm.
+
+## Value
+The basin preserves for the first time in realism the group dance of Neolithic people, one of the earliest dance images known in China, of unique pictorial value for the form, formation, movement and dress of early dance. The arrangement of three groups of five, hand in hand and facing the same way, with tails, braids and swinging arms, gives direct clues to hunting dances, totem dances and harvest rites at major clan events. Its shaping and painting by coiling, slow-wheel finishing and flat black pigment, with concise vivid figures, show the Majiayao culture's command of form and ornament, an outstanding place in Chinese art history. The continuous arrangement of the dance also illustrates the formal laws of early Chinese decorative art. In 2013 it was listed in the third batch of relics forbidden from exhibition abroad.

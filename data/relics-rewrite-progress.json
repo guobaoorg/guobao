@@ -1884,7 +1884,7 @@
       "province": "shaanxi",
       "batch": 3,
       "existing": false,
-      "done": false
+      "done": true
     },
     {
       "id": "cowrie-container-with-human-sacrifice-scene",
@@ -1896,7 +1896,7 @@
       "province": "yunnan",
       "batch": 3,
       "existing": false,
-      "done": false
+      "done": true
     },
     {
       "id": "painted-pottery-basin-with-human-face-and-fish-design",
@@ -1908,7 +1908,7 @@
       "province": "beijing",
       "batch": 3,
       "existing": false,
-      "done": false
+      "done": true
     },
     {
       "id": "painted-pottery-basin-with-dancing-figures",
@@ -1920,7 +1920,7 @@
       "province": "beijing",
       "batch": 3,
       "existing": false,
-      "done": false
+      "done": true
     },
     {
       "id": "painted-pottery-two-handled-jar-with-applied-human-figures",
@@ -1932,7 +1932,7 @@
       "province": "beijing",
       "batch": 3,
       "existing": false,
-      "done": false
+      "done": true
     },
     {
       "id": "boat-shaped-painted-pottery-vessel-with-net-pattern",

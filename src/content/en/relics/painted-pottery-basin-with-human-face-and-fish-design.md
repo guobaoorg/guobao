@@ -1,0 +1,28 @@
+---
+id: painted-pottery-basin-with-human-face-and-fish-design
+name: "Painted Pottery Basin with Human Face and Fish Design"
+era: "新石器时代"
+category: "陶器"
+museum: "中国国家博物馆"
+province: beijing
+provinceName: "北京市"
+batch: 3
+protection: "Grade I"
+excavation: "Excavated in 1955 at Banpo, Xi'an, Shaanxi"
+tags: ["Pottery", "Neolithic", "Forbidden from Export"]
+confidence: "high"
+contentStatus: published
+sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "National Museum of China collection note on the painted basin with human face and fish design", "National Museum of China English collection catalogue", "People's Daily Online article on ceramics forbidden from exhibition abroad", "Artron News feature on the human-face-fish painted basin"]
+---
+
+## Introduction
+The Painted Pottery Basin with Human Face and Fish Design belongs to the Banpo type of Yangshao culture painted pottery, in the third batch of relics forbidden from exhibition abroad and kept in the National Museum of China. Excavated in 1955 at the Banpo site, Xi'an, Shaanxi, it is 16.5 cm high and 39.8 cm in rim diameter. Made of fine red pottery, it has a flared mouth with rolled lip, a broken black band along the rim, and two symmetrical human-face-fish motifs painted in black on the inner wall. The face is round, with a pointed bun-like crest and fish-fin ornaments on top of the head; the right half of the forehead is filled black, the left half an arc of black; the eyes are thin and straight as if closed, the nose a straight inverted T; on each side of the mouth is a stylised fish whose head merges with the mouth outline so that the face seems to hold two big fish at once, while pairs of small fish face each other by the ears, making a strange human-fish composite; between the two faces two large fish chase one another. Basins of this kind were common at Banpo and mostly served as lids for children's urn burials, specially made for burial. Scholars explain the motif as a shaman invoking the fish god to call back the soul of a dead child, or as fish totem worship.
+
+## History
+The Banpo site lies on the east bank of the Chan River in Baqiao district east of Xi'an, Shaanxi, a typical Yangshao culture settlement of about fifty thousand square metres, discovered in 1953 and excavated five times between 1954 and 1957 by the Institute of Archaeology of the Chinese Academy of Sciences. Divided into dwelling, pottery-making and cemetery areas, it yielded quantities of stone, bone and pottery objects, house foundations and burials. Carbon dates corrected for Banpo type give roughly 4800 to 4300 BC. The Banpo people built their village on a river terrace and lived a settled life based on farming with gathering, fishing and hunting, and the fish, deer, frog and human-face motifs common on their painted pottery are an artistic reflection of that life. In the 1955 season a child's urn burial yielded this basin; the institute took a group of specimens including it back to Beijing, and it later entered the National Museum of China. Several other basins with similar designs have been found at Banpo, some fragmentary, complete ones rare. On 25 May 1995 it was rated a Grade I relic, and in 2013 it was listed in the third batch of relics forbidden from exhibition abroad.
+
+## Body
+The basin was shaped from fine red pottery clay and fired, with a flared mouth, rolled lip, deep belly and flat bottom, the lip rounded and rolled outward, the inner wall smoothed and the outer wall rougher. Along the rim runs a broken black band of fairly even width echoing the round mouth. Two symmetrical motifs in black occupy the inner wall: on one side the human-face-fish design, on the other two large fish chasing each other, arranged around the basin so that the design opens fully whichever side is seen. The face is highly imaginative: on the round face the right half of the forehead is solid black and the left merely an arc, a contrast of dark and light; the eyes are thin and level as if closed in thought; the nose is a straight inverted T; at each side of the mouth a stylised fish overlaps the mouth outline as though two big fish were held in the mouth at once; at the ears two small fish are placed symmetrically. Between the faces the two large fish show clear scales and ridges, head to tail. Flat black fill and line combine in a free, lively composition of strong black-and-white contrast and economical strokes full of fantasy, showing the Banpo people's power of generalisation from observing fish and human faces and their rich artistic imagination.
+
+## Value
+The basin is a representative work of Yangshao painted pottery and one of the most iconic Neolithic painted vessels in China. Its fusion of human face and fish, the human-fish composite, offers unique pictorial material for Banpo totem worship, religion, shamanic ritual and burial custom; its common use as a lid for children's urn burials shows that it had passed beyond ordinary household use to a special ritual and funerary function. Using hematite and manganese oxide pigments painted on the leather-hard body and fired in the kiln, painted pottery is among the earliest Chinese painting, and its symmetry, repetition, contrast and multi-viewpoint presentation are of foundational interest for early Chinese aesthetic consciousness and painting tradition. The fish motif is also closely tied to the fishing economy of Banpo, opening a vivid window on Neolithic life in the middle Yellow River valley. In 2013 it was listed in the third batch of relics forbidden from exhibition abroad.

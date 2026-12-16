@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-16T05:49:00.534Z",
+ "generatedAt": "2026-12-16T05:51:21.601Z",
  "gate": false,
  "summary": {
   "relics": {
-   "total": 156,
-   "pass": 156,
+   "total": 161,
+   "pass": 161,
    "warn": 0,
    "fail": 0,
    "byStatus": {
-    "published": 156
+    "published": 161
    },
    "dimFail": {},
    "dimWarn": {},
@@ -362,6 +362,15 @@
    "site": "relics",
    "id": "court-ladies-waving-fan",
    "name": "挥扇仕女图",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
+   "id": "cowrie-container-with-human-sacrifice-scene",
+   "name": "西汉杀人祭柱场面贮贝器",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -981,8 +990,44 @@
   },
   {
    "site": "relics",
+   "id": "painted-bronze-mirror-with-figures-and-chariots",
+   "name": "西汉彩绘人物车马镜",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
+   "id": "painted-pottery-basin-with-dancing-figures",
+   "name": "新石器时代马家窑文化彩陶舞蹈纹盆",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
+   "id": "painted-pottery-basin-with-human-face-and-fish-design",
+   "name": "新石器时代仰韶文化彩陶人面鱼纹盆",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
    "id": "painted-pottery-jar-with-stork-fish-and-stone-axe-",
    "name": "彩绘鹳鱼石斧图陶缸",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
+   "id": "painted-pottery-two-handled-jar-with-applied-human-figures",
+   "name": "新石器时代马家窑文化彩陶贴塑人纹双系壶",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
