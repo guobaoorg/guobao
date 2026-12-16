@@ -1,6 +1,6 @@
 # 内容质量审计报告（content-audit）
 
-> 生成时间：2026-12-16T09:08:01.966Z
+> 生成时间：2026-12-16T09:09:15.128Z
 > 工具：`scripts/verify-content.mjs`（CONTENT-STANDARD v1.0）
 > 模式：全量基线审计（仅 craft）
 

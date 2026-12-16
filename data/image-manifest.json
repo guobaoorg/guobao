@@ -200,6 +200,25 @@
       "width": 500,
       "height": 628,
       "fetchedAt": "2026-12-16"
+    },
+    {
+      "id": "yixing-teapot-rom",
+      "itemSite": "craft",
+      "itemId": "yixing-purple-clay-pottery",
+      "type": "photo",
+      "source": "Wikimedia Commons",
+      "originalFile": "File:Yixing teapot, China, Qing dynasty, c. 1765-1835, stoneware with painted slip - Royal Ontario Museum - DSC03859.JPG",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Yixing_teapot,_China,_Qing_dynasty,_c._1765-1835,_stoneware_with_painted_slip_-_Royal_Ontario_Museum_-_DSC03859.JPG",
+      "url": "https://aka.doubaocdn.com/l/SbpaNOxOwM",
+      "localPath": "public/images/craft/yixing-purple-clay-pottery/yixing-teapot-rom.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Daderot",
+      "attribution": "Daderot / Wikimedia Commons (CC0 1.0)",
+      "description": "清乾隆至道光年间宜兴紫砂加彩山水纹方壶（约1765–1835），加拿大多伦多皇家安大略博物馆藏",
+      "width": 800,
+      "height": 572,
+      "fetchedAt": "2026-12-16"
     }
   ]
 }
