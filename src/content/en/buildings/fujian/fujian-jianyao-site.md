@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Jianyao Site is a Tang-Song site in Wuyishan City, Nanping City, Fujian Province. Jianyao Site is associated with Ceramics in Wuyishan City. Jianyao Site joined the national list in 2001 near Nanping City. Jianyao Site lies within Fujian Province at 27.6848 N, 117.9326 E. Jianyao Site remains a site landmark in Wuyishan City, Nanping City.
+Jianyao Site represents Ceramics heritage in Wuyishan City, Nanping City. Jianyao Site is associated with Ceramics in Wuyishan City. Jianyao Site joined the national list in 2001 near Nanping City. Jianyao Site is part of Ceramics heritage in Nanping City. Jianyao Site belongs to the Tang-Song site heritage of Fujian Province. Jianyao Site remains a site landmark in Wuyishan City, Nanping City.
 
 ## History
 Archives in Nanping City link Jianyao Site to Wuyishan City. Jianyao Site shaped the Wuyishan City landscape across the Tang-Song era. Jianyao Site keeps Ceramics traditions near Nanping City. Local records place Jianyao Site within Wuyishan City history. Jianyao Site is recorded as Tang-Song site in Wuyishan City. Records for Jianyao Site place it in Wuyishan City, Nanping City.

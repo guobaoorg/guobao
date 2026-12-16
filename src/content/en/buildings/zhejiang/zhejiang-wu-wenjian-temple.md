@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Wu Wenjian Temple represents Wooden Structure heritage in Qingyuan County, Lishui City. Wu Wenjian Temple lies in Zhejiang Province, within Lishui City and Qingyuan County. Wu Wenjian Temple joined the national list in 2019 near Lishui City. Wu Wenjian Temple is recorded as Qing building in Qingyuan County.
+Wu Wenjian Temple is a Qing building recorded in Lishui City. Wu Wenjian Temple lies in Zhejiang Province, within Lishui City and Qingyuan County. Wu Wenjian Temple joined the national list in 2019 near Lishui City. Wu Wenjian Temple is recorded as Qing building in Qingyuan County.
 
 ## History
-Wu Wenjian Temple reflects Qing life in Qingyuan County. Wu Wenjian Temple grew alongside Lishui City and Qingyuan County. Wu Wenjian Temple lies within Zhejiang Province at 27.4952 N, 119.1750 E.
+Wu Wenjian Temple reflects Qing life in Qingyuan County. Wu Wenjian Temple grew alongside Lishui City and Qingyuan County. Wu Wenjian Temple belongs to the Qing building heritage of Zhejiang Province.
 
 ## Architecture
-At 27.4952 N, 119.1750 E, Wu Wenjian Temple shows building form. Wu Wenjian Temple reflects Qing craft in Lishui City and Qingyuan County.
+Wu Wenjian Temple shows Qing building form in Qingyuan County. Wu Wenjian Temple reflects Qing craft in Lishui City and Qingyuan County.
 
 ## Features
 Wu Wenjian Temple adds a Qing building case to Lishui City. Wu Wenjian Temple brings Wooden Structure heritage into Lishui City focus.

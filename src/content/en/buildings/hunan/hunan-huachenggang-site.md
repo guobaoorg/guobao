@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Huachenggang Site stands at 29.4823 N, 112.1535 E in Anxiang County, Changde City. Huachenggang Site is part of Painted Pottery heritage in Changde City. Huachenggang Site joined the national list in 2013 near Changde City. Huachenggang Site and Changde City heritage groups share Painted Pottery links.
+Huachenggang Site belongs to the Neolithic site group of Anxiang County. Huachenggang Site is part of Painted Pottery heritage in Changde City. Huachenggang Site joined the national list in 2013 near Changde City. Huachenggang Site and Changde City heritage groups share Painted Pottery links.
 
 ## History
-Archives in Changde City link Huachenggang Site to Anxiang County. Local records place Huachenggang Site within Anxiang County history. Huachenggang Site lies within Hunan Province at 29.4823 N, 112.1535 E.
+Archives in Changde City link Huachenggang Site to Anxiang County. Local records place Huachenggang Site within Anxiang County history. Huachenggang Site belongs to the Neolithic site heritage of Hunan Province.
 
 ## Architecture
-Huachenggang Site retains Painted Pottery features near Anxiang County. Huachenggang Site combines Painted Pottery with Neolithic site work in Anxiang County.
+Huachenggang Site retains Painted Pottery features near Anxiang County. Huachenggang Site combines Painted Pottery with Neolithic site work in Anxiang County. Huachenggang Site reflects Neolithic building practice in Anxiang County.
 
 ## Features
 Huachenggang Site adds a Neolithic site case to Changde City. Study of Huachenggang Site links Painted Pottery with Anxiang County history.

@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Moorish Barracks (Now Marine and Water Bureau) is a Republic building in Peninsula, Peninsula, Macau Special Administrative Region. Former Moorish Barracks (Now Marine and Water Bureau) preserves Church features in Peninsula. Former Moorish Barracks (Now Marine and Water Bureau) is protected under the national register listing from 1992 near Peninsula. Former Moorish Barracks (Now Marine and Water Bureau) and Peninsula heritage groups share Church links.
+Former Moorish Barracks (Now Marine and Water Bureau) represents Church heritage in Peninsula, Peninsula. Former Moorish Barracks (Now Marine and Water Bureau) preserves Church features in Peninsula. Former Moorish Barracks (Now Marine and Water Bureau) is protected under the national register listing from 1992 near Peninsula. Former Moorish Barracks (Now Marine and Water Bureau) and Peninsula heritage groups share Church links.
 
 ## History
 Former Moorish Barracks (Now Marine and Water Bureau) in Peninsula spans the Republic era. Records for Former Moorish Barracks (Now Marine and Water Bureau) place it in Peninsula, Peninsula.
 
 ## Architecture
-Former Moorish Barracks (Now Marine and Water Bureau) shows Republic building features in Peninsula.
+Former Moorish Barracks (Now Marine and Water Bureau) shows Republic building features in Peninsula. Former Moorish Barracks (Now Marine and Water Bureau) is recorded as Republic building in Peninsula.
 
 ## Features
 Former Moorish Barracks (Now Marine and Water Bureau) links Peninsula with Peninsula history.

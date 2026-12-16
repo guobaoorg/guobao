@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wang Guowei Former Residence is located at 30.4039 N, 120.5331 E in Haining City, Jiaxing City, Zhejiang Province. Wang Guowei Former Residence preserves Celebrity Former features in Haining City. Wang Guowei Former Residence joined the national list in 2006 near Jiaxing City. Records for Wang Guowei Former Residence place it in Haining City, Jiaxing City.
+Wang Guowei Former Residence is a 1886—1898 landmark in Haining City, Jiaxing City, Zhejiang Province. Wang Guowei Former Residence preserves Celebrity Former features in Haining City. Wang Guowei Former Residence joined the national list in 2006 near Jiaxing City. Records for Wang Guowei Former Residence place it in Haining City, Jiaxing City.
 
 ## History
 Wang Guowei Former Residence reflects 1886—1898 life in Haining City. Local records place Wang Guowei Former Residence within Haining City history. Wang Guowei Former Residence is recorded as 1886—1898 landmark in Haining City.

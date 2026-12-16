@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Liuhe Tianfei Palace Ruins stands at 31.5072 N, 121.2632 E in Taicang City, Suzhou City. Liuhe Tianfei Palace Ruins preserves Silk Road features in Taicang City. Liuhe Tianfei Palace Ruins joined the national list in 2013 near Suzhou City. Liuhe Tianfei Palace Ruins reflects Qing building practice in Taicang City.
+Liuhe Tianfei Palace Ruins belongs to the Qing building group of Taicang City. Liuhe Tianfei Palace Ruins preserves Silk Road features in Taicang City. Liuhe Tianfei Palace Ruins joined the national list in 2013 near Suzhou City. Liuhe Tianfei Palace Ruins reflects Qing building practice in Taicang City.
 
 ## History
 Liuhe Tianfei Palace Ruins has Qing origins in Suzhou City. Liuhe Tianfei Palace Ruins keeps Silk Road traditions near Suzhou City. Liuhe Tianfei Palace Ruins carries Silk Road heritage in Taicang City, Suzhou City.

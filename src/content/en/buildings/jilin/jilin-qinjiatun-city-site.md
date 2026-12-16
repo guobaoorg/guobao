@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qinjiatun City Site is a Liao-Jin site in Gongzhuling City, Siping City, Jilin Province. Qinjiatun City Site is associated with Military Site in Gongzhuling City. Qinjiatun City Site joined the national list in 2006 near Siping City. Qinjiatun City Site remains a site landmark in Gongzhuling City, Siping City.
+Qinjiatun City Site represents Military Site heritage in Gongzhuling City, Siping City. Qinjiatun City Site is associated with Military Site in Gongzhuling City. Qinjiatun City Site joined the national list in 2006 near Siping City. Qinjiatun City Site remains a site landmark in Gongzhuling City, Siping City.
 
 ## History
 Qinjiatun City Site reflects Liao-Jin life in Gongzhuling City. Qinjiatun City Site grew alongside Siping City and Gongzhuling City. Qinjiatun City Site reflects Liao-Jin building practice in Gongzhuling City.

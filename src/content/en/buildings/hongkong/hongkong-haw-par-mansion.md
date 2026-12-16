@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Haw Par Mansion represents Residence heritage in Wanzai District, Wanzai District. Haw Par Mansion preserves Residence features in Wanzai District. Haw Par Mansion is protected under the national register listing from 2009 near Wanzai District. Haw Par Mansion reflects 1887 building practice in Wanzai District.
+Haw Par Mansion is a 1887 house recorded in Wanzai District. Haw Par Mansion preserves Residence features in Wanzai District. Haw Par Mansion is protected under the national register listing from 2009 near Wanzai District. Haw Par Mansion reflects 1887 building practice in Wanzai District.
 
 ## History
 Haw Par Mansion in Wanzai District spans the 1887 era. Local records place Haw Par Mansion within Wanzai District history. Haw Par Mansion remains a house landmark in Wanzai District, Wanzai District.

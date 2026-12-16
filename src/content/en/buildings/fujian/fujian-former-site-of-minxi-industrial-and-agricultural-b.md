@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Minxi Industrial and Agricultural Bank is a 1930 landmark in Silla District, Longyan City, Fujian Province. Former Site of Minxi Industrial and Agricultural Bank preserves Revolutionary Site features in Silla District. Former Site of Minxi Industrial and Agricultural Bank joined the national list in 2013 near Longyan City. Former Site of Minxi Industrial and Agricultural Bank lies within Fujian Province at 25.1010 N, 117.0323 E.
+Former Site of Minxi Industrial and Agricultural Bank represents Revolutionary Site heritage in Silla District, Longyan City. Former Site of Minxi Industrial and Agricultural Bank preserves Revolutionary Site features in Silla District. Former Site of Minxi Industrial and Agricultural Bank joined the national list in 2013 near Longyan City. Former Site of Minxi Industrial and Agricultural Bank belongs to the 1930 landmark heritage of Fujian Province.
 
 ## History
 Former Site of Minxi Industrial and Agricultural Bank in Silla District spans the 1930 era. Former Site of Minxi Industrial and Agricultural Bank is recorded as 1930 landmark in Silla District.
 
 ## Architecture
-At 25.1010 N, 117.0323 E, Former Site of Minxi Industrial and Agricultural Bank shows landmark form.
+Former Site of Minxi Industrial and Agricultural Bank shows 1930 landmark form in Silla District.
 
 ## Features
 Former Site of Minxi Industrial and Agricultural Bank links Silla District with Longyan City history.

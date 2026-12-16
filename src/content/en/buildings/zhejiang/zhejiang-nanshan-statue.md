@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Nanshan Statue is a Yuan grotto in Yuhang District, Hangzhou City, Zhejiang Province. Nanshan Statue preserves Chinese Buddhism features in Yuhang District. Nanshan Statue joined the national list in 2013 near Hangzhou City. Nanshan Statue is recorded as Yuan grotto in Yuhang District.
+Nanshan Statue represents Chinese Buddhism heritage in Yuhang District, Hangzhou City. Nanshan Statue preserves Chinese Buddhism features in Yuhang District. Nanshan Statue joined the national list in 2013 near Hangzhou City. Nanshan Statue is recorded as Yuan grotto in Yuhang District.
 
 ## History
 Nanshan Statue has Yuan origins in Hangzhou City. Nanshan Statue grew alongside Hangzhou City and Yuhang District. Nanshan Statue and Hangzhou City heritage groups share Chinese Buddhism links.

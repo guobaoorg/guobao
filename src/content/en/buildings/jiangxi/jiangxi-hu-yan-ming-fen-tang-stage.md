@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Hu Yan Ming Fen Tang Stage represents Gable and heritage in Leping City, Jingdezhen City. Hu Yan Ming Fen Tang Stage lies in Jiangxi Province, within Jingdezhen City and Leping City. Hu Yan Ming Fen Tang Stage joined the national list in 2013 near Jingdezhen City. Hu Yan Ming Fen Tang Stage is recorded as Qing building in Leping City.
+Hu Yan Ming Fen Tang Stage is a Qing building recorded in Jingdezhen City. Hu Yan Ming Fen Tang Stage lies in Jiangxi Province, within Jingdezhen City and Leping City. Hu Yan Ming Fen Tang Stage joined the national list in 2013 near Jingdezhen City. Hu Yan Ming Fen Tang Stage is recorded as Qing building in Leping City.
 
 ## History
-Hu Yan Ming Fen Tang Stage in Leping City spans the Qing era. Hu Yan Ming Fen Tang Stage lies within Jiangxi Province at 28.9813 N, 117.1465 E.
+Hu Yan Ming Fen Tang Stage in Leping City spans the Qing era. Hu Yan Ming Fen Tang Stage belongs to the Qing building heritage of Jiangxi Province.
 
 ## Architecture
 Hu Yan Ming Fen Tang Stage shows Qing building features in Leping City. Hu Yan Ming Fen Tang Stage and Jingdezhen City heritage groups share Gable and links.

@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Jinan Wanzhuyuan is a 1917 landmark in Shizhong District, Jinan City, Shandong Province. Jinan Wanzhuyuan is associated with Garden in Shizhong District. Jinan Wanzhuyuan joined the national list in 2019 near Jinan City. Records for Jinan Wanzhuyuan place it in Shizhong District, Jinan City.
+Jinan Wanzhuyuan represents Garden heritage in Shizhong District, Jinan City. Jinan Wanzhuyuan is associated with Garden in Shizhong District. Jinan Wanzhuyuan joined the national list in 2019 near Jinan City. Records for Jinan Wanzhuyuan place it in Shizhong District, Jinan City.
 
 ## History
 Records in Jinan City document Jinan Wanzhuyuan and Shizhong District history. Jinan Wanzhuyuan grew alongside Jinan City and Shizhong District. Jinan Wanzhuyuan carries Garden heritage in Shizhong District, Jinan City.
 
 ## Architecture
-At 36.6602 N, 117.0081 E, Jinan Wanzhuyuan shows landmark form. Jinan Wanzhuyuan combines Garden with 1917 landmark work in Shizhong District. Jinan Wanzhuyuan is recorded as 1917 landmark in Shizhong District.
+Jinan Wanzhuyuan shows 1917 landmark form in Shizhong District. Jinan Wanzhuyuan combines Garden with 1917 landmark work in Shizhong District. Jinan Wanzhuyuan is recorded as 1917 landmark in Shizhong District.
 
 ## Features
 Jinan Wanzhuyuan links Shizhong District with Jinan City history. Protecting Jinan Wanzhuyuan shapes Shizhong District and Jinan City.

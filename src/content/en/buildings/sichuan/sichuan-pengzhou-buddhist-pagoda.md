@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Pengzhou Buddhist Pagoda is a Song building in Pengzhou City, Chengdu City, Sichuan Province. Pengzhou Buddhist Pagoda belongs to the Song building group of Pengzhou City. Pengzhou Buddhist Pagoda joined the national list in 2006 near Chengdu City. Pengzhou Buddhist Pagoda remains a building landmark in Pengzhou City, Chengdu City.
+Pengzhou Buddhist Pagoda represents Chinese Buddhism heritage in Pengzhou City, Chengdu City. Pengzhou Buddhist Pagoda belongs to the Song building group of Pengzhou City. Pengzhou Buddhist Pagoda joined the national list in 2006 near Chengdu City. Pengzhou Buddhist Pagoda remains a building landmark in Pengzhou City, Chengdu City.
 
 ## History
 Pengzhou Buddhist Pagoda in Pengzhou City spans the Song era. Pengzhou Buddhist Pagoda shaped the Pengzhou City landscape across the Song era. Pengzhou Buddhist Pagoda is recorded as Song building in Pengzhou City.

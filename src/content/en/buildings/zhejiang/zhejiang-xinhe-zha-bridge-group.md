@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xinhe Zha Bridge Group is located at 28.3975 N, 121.4102 E in Wenling City, Taizhou City, Zhejiang Province. Xinhe Zha Bridge Group is associated with Water Conservancy in Wenling City. Xinhe Zha Bridge Group joined the national list in 2006 near Taizhou City. Xinhe Zha Bridge Group remains a building landmark in Wenling City, Taizhou City.
+Xinhe Zha Bridge Group is a Song-Qing building in Wenling City, Taizhou City, Zhejiang Province. Xinhe Zha Bridge Group is associated with Water Conservancy in Wenling City. Xinhe Zha Bridge Group joined the national list in 2006 near Taizhou City. Xinhe Zha Bridge Group remains a building landmark in Wenling City, Taizhou City.
 
 ## History
 Xinhe Zha Bridge Group in Wenling City spans the Song-Qing era. Xinhe Zha Bridge Group shaped the Wenling City landscape across the Song-Qing era.

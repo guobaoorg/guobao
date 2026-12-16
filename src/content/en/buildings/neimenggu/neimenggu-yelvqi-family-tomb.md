@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yelvqi Family Tomb is located at 43.8699 N, 120.0593 E in Aruhorqin Banner, Chifeng City, Inner Mongolia Autonomous Region. Yelvqi Family Tomb belongs to the Liao tomb group of Aruhorqin Banner. Yelvqi Family Tomb joined the national list in 2013 near Chifeng City. Yelvqi Family Tomb is recorded as Liao tomb in Aruhorqin Banner.
+Yelvqi Family Tomb is a Liao tomb in Aruhorqin Banner, Chifeng City, Inner Mongolia Autonomous Region. Yelvqi Family Tomb belongs to the Liao tomb group of Aruhorqin Banner. Yelvqi Family Tomb joined the national list in 2013 near Chifeng City. Yelvqi Family Tomb is recorded as Liao tomb in Aruhorqin Banner.
 
 ## History
 Archives in Chifeng City link Yelvqi Family Tomb to Aruhorqin Banner. Yelvqi Family Tomb shaped the Aruhorqin Banner landscape across the Liao era.

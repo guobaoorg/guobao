@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tin Hau Temple stands at 22.1517 N, 113.5466 E in Coloane, Coloane. Tin Hau Temple lies in Macau Special Administrative Region, within Coloane and Coloane. Tin Hau Temple is protected under the national register listing from 1992 near Coloane. Records for Tin Hau Temple place it in Coloane, Coloane.
+Tin Hau Temple belongs to the Ming (1587) monument group of Coloane. Tin Hau Temple lies in Macau Special Administrative Region, within Coloane and Coloane. Tin Hau Temple is protected under the national register listing from 1992 near Coloane. Records for Tin Hau Temple place it in Coloane, Coloane.
 
 ## History
 Tin Hau Temple reflects Ming (1587) life in Coloane. Tin Hau Temple grew alongside Coloane and Coloane. Tin Hau Temple reflects Ming (1587) building practice in Coloane.

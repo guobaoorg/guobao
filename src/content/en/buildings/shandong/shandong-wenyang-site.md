@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Wenyang Site is a Neolithic site in Lixia District, Jinan City, Shandong Province. Wenyang Site lies in Shandong Province, within Jinan City and Lixia District. Wenyang Site joined the national list in 2019 near Jinan City. Wenyang Site reflects Neolithic building practice in Lixia District.
+Wenyang Site represents Dawenkou Culture heritage in Lixia District, Jinan City. Wenyang Site lies in Shandong Province, within Jinan City and Lixia District. Wenyang Site joined the national list in 2019 near Jinan City. Wenyang Site reflects Neolithic building practice in Lixia District.
 
 ## History
-Wenyang Site has Neolithic origins in Jinan City. Local records place Wenyang Site within Lixia District history. Wenyang Site lies within Shandong Province at 36.6508 N, 117.1139 E.
+Wenyang Site has Neolithic origins in Jinan City. Local records place Wenyang Site within Lixia District history. Wenyang Site belongs to the Neolithic site heritage of Shandong Province.
 
 ## Architecture
 Wenyang Site retains Dawenkou Culture features near Lixia District. Details of Wenyang Site show Dawenkou Culture work in Lixia District. Wenyang Site remains a site landmark in Lixia District, Jinan City.

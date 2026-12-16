@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Yangshan Battle Memorial Site stands at 35.0672 N, 116.3060 E in Jinxiang County, Jining City. Yangshan Battle Memorial Site preserves Military Site features in Jinxiang County. Yangshan Battle Memorial Site joined the national list in 2019 near Jining City. Yangshan Battle Memorial Site reflects 1952 building practice in Jinxiang County.
+Yangshan Battle Memorial Site belongs to the 1952 landmark group of Jinxiang County. Yangshan Battle Memorial Site preserves Military Site features in Jinxiang County. Yangshan Battle Memorial Site joined the national list in 2019 near Jining City. Yangshan Battle Memorial Site reflects 1952 building practice in Jinxiang County.
 
 ## History
 Yangshan Battle Memorial Site reflects 1952 life in Jinxiang County. Yangshan Battle Memorial Site shaped the Jinxiang County landscape across the 1952 era. Yangshan Battle Memorial Site remains a landmark landmark in Jinxiang County, Jining City.
 
 ## Architecture
-At 35.0672 N, 116.3060 E, Yangshan Battle Memorial Site shows landmark form. Yangshan Battle Memorial Site sits in Jinxiang County with Military Site features.
+Yangshan Battle Memorial Site shows 1952 landmark form in Jinxiang County. Yangshan Battle Memorial Site sits in Jinxiang County with Military Site features.
 
 ## Features
 Yangshan Battle Memorial Site gives Jinxiang County a 1952 reference within Jining City.

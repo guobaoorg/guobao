@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Youshun Temple is a Qing building in Shuangta District, Chaoyang City, Liaoning Province. Youshun Temple belongs to the Qing building group of Shuangta District. Youshun Temple joined the national list in 2006 near Chaoyang City. Youshun Temple and Chaoyang City heritage groups share Tibetan Buddhism links.
+Youshun Temple represents Tibetan Buddhism heritage in Shuangta District, Chaoyang City. Youshun Temple belongs to the Qing building group of Shuangta District. Youshun Temple joined the national list in 2006 near Chaoyang City. Youshun Temple and Chaoyang City heritage groups share Tibetan Buddhism links.
 
 ## History
 Archives in Chaoyang City link Youshun Temple to Shuangta District. Youshun Temple grew alongside Chaoyang City and Shuangta District. Youshun Temple carries Tibetan Buddhism heritage in Shuangta District, Chaoyang City.

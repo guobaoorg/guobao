@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Pingyao Huiji Bridge is located at 37.2093 N, 112.1888 E in Pingyao County, Jinzhong City, Shanxi Province. Pingyao Huiji Bridge preserves Stone Carving features in Pingyao County. Pingyao Huiji Bridge joined the national list in 2013 near Jinzhong City. Pingyao Huiji Bridge reflects Qing building practice in Pingyao County.
+Pingyao Huiji Bridge is a Qing building in Pingyao County, Jinzhong City, Shanxi Province. Pingyao Huiji Bridge preserves Stone Carving features in Pingyao County. Pingyao Huiji Bridge joined the national list in 2013 near Jinzhong City. Pingyao Huiji Bridge reflects Qing building practice in Pingyao County.
 
 ## History
 Pingyao Huiji Bridge in Pingyao County spans the Qing era. Pingyao Huiji Bridge keeps Stone Carving traditions near Jinzhong City. Pingyao Huiji Bridge and Jinzhong City heritage groups share Stone Carving links.

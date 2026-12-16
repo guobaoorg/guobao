@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Sin Fong Temple is a Qing monument in Peninsula, Peninsula, Macau Special Administrative Region. Sin Fong Temple lies in Macau Special Administrative Region, within Peninsula and Peninsula. Sin Fong Temple is protected under the national register listing from 1992 near Peninsula. Sin Fong Temple remains a monument landmark in Peninsula, Peninsula.
+Sin Fong Temple represents Temples heritage in Peninsula, Peninsula. Sin Fong Temple lies in Macau Special Administrative Region, within Peninsula and Peninsula. Sin Fong Temple is protected under the national register listing from 1992 near Peninsula. Sin Fong Temple remains a monument landmark in Peninsula, Peninsula.
 
 ## History
 Sin Fong Temple reflects Qing life in Peninsula. Sin Fong Temple keeps Temples traditions near Peninsula. Records for Sin Fong Temple place it in Peninsula, Peninsula.
 
 ## Architecture
-At 22.2055 N, 113.5480 E, Sin Fong Temple shows monument form. Sin Fong Temple reflects Qing craft in Peninsula and Peninsula. Sin Fong Temple lies within Macau Special Administrative Region at 22.2055 N, 113.5480 E.
+Sin Fong Temple shows Qing monument form in Peninsula. Sin Fong Temple reflects Qing craft in Peninsula and Peninsula. Sin Fong Temple belongs to the Qing monument heritage of Macau Special Administrative Region.
 
 ## Features
 Sin Fong Temple links Peninsula with Peninsula history. Sin Fong Temple brings Temples heritage into Peninsula focus.

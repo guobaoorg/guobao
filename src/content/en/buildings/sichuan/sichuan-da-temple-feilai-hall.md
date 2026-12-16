@@ -27,13 +27,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Da Temple Feilai Hall is located at 29.6235 N, 103.4754 E in Emeishan City, Leshan City, Sichuan Province. Da Temple Feilai Hall is associated with Gable and in Emeishan City. Da Temple Feilai Hall joined the national list in 1988 near Leshan City. Da Temple Feilai Hall and Leshan City heritage groups share Gable and links. Da Temple Feilai Hall lies within Sichuan Province at 29.6235 N, 103.4754 E.
+Da Temple Feilai Hall is a Song-Yuan building in Emeishan City, Leshan City, Sichuan Province. Da Temple Feilai Hall is associated with Gable and in Emeishan City. Da Temple Feilai Hall joined the national list in 1988 near Leshan City. Da Temple Feilai Hall and Leshan City heritage groups share Gable and links. Da Temple Feilai Hall belongs to the Song-Yuan building heritage of Sichuan Province.
 
 ## History
 Archives in Leshan City link Da Temple Feilai Hall to Emeishan City. Da Temple Feilai Hall shaped the Emeishan City landscape across the Song-Yuan era. Da Temple Feilai Hall keeps Gable and traditions near Leshan City. Da Temple Feilai Hall carries Gable and heritage in Emeishan City, Leshan City. Da Temple Feilai Hall is recorded as Song-Yuan building in Emeishan City.
 
 ## Architecture
-At 29.6235 N, 103.4754 E, Da Temple Feilai Hall shows building form. Details of Da Temple Feilai Hall show Gable and work in Emeishan City. Da Temple Feilai Hall sits in Emeishan City with Gable and features. Records for Da Temple Feilai Hall place it in Emeishan City, Leshan City. Da Temple Feilai Hall reflects Song-Yuan building practice in Emeishan City.
+Da Temple Feilai Hall shows Song-Yuan building form in Emeishan City. Details of Da Temple Feilai Hall show Gable and work in Emeishan City. Da Temple Feilai Hall sits in Emeishan City with Gable and features. Records for Da Temple Feilai Hall place it in Emeishan City, Leshan City. Da Temple Feilai Hall reflects Song-Yuan building practice in Emeishan City.
 
 ## Features
 Da Temple Feilai Hall stands as a Song-Yuan building in Leshan City. Protecting Da Temple Feilai Hall shapes Emeishan City and Leshan City. Da Temple Feilai Hall connects Gable and heritage with Leshan City and Emeishan City. Da Temple Feilai Hall remains a building landmark in Emeishan City, Leshan City.

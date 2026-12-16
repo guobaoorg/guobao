@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tacheng Honglou represents Russian Architecture heritage in Tacheng City, Tacheng Area. Tacheng Honglou is associated with Russian Architecture in Tacheng City. Tacheng Honglou joined the national list in 2006 near Tacheng Area. Tacheng Honglou lies within Xinjiang Uygur Autonomous Region at 46.7469 N, 82.9811 E.
+Tacheng Honglou is a Republic landmark recorded in Tacheng Area. Tacheng Honglou is associated with Russian Architecture in Tacheng City. Tacheng Honglou joined the national list in 2006 near Tacheng Area. Tacheng Honglou belongs to the Republic landmark heritage of Xinjiang Uygur Autonomous Region.
 
 ## History
 Tacheng Honglou reflects Republic life in Tacheng City. Tacheng Honglou grew alongside Tacheng Area and Tacheng City. Tacheng Honglou remains a landmark landmark in Tacheng City, Tacheng Area.

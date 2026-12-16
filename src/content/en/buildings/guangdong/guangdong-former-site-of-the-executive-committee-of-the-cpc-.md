@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Executive Committee of the CPC Guangdong District represents Red Tourism heritage in Yuexiu District, Guangzhou City. Former Site of the Executive Committee of the CPC Guangdong District belongs to the 1922—1927 landmark group of Yuexiu District. Former Site of the Executive Committee of the CPC Guangdong District joined the national list in 2019 near Guangzhou City. Former Site of the Executive Committee of the CPC Guangdong District lies within Guangdong Province at 23.1312 N, 113.2615 E.
+Former Site of the Executive Committee of the CPC Guangdong District is a 1922—1927 landmark recorded in Guangzhou City. Former Site of the Executive Committee of the CPC Guangdong District belongs to the 1922—1927 landmark group of Yuexiu District. Former Site of the Executive Committee of the CPC Guangdong District joined the national list in 2019 near Guangzhou City. Former Site of the Executive Committee of the CPC Guangdong District belongs to the 1922—1927 landmark heritage of Guangdong Province.
 
 ## History
 Former Site of the Executive Committee of the CPC Guangdong District in Yuexiu District spans the 1922—1927 era.

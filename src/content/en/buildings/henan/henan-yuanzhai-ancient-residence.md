@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yuanzhai Ancient Residence stands at 33.3440 N, 114.9611 E in Xiangcheng City, Zhoukou City. Yuanzhai Ancient Residence lies in Henan Province, within Zhoukou City and Xiangcheng City. Yuanzhai Ancient Residence joined the national list in 2013 near Zhoukou City. Yuanzhai Ancient Residence reflects Qing building practice in Xiangcheng City.
+Yuanzhai Ancient Residence belongs to the Qing landmark group of Xiangcheng City. Yuanzhai Ancient Residence lies in Henan Province, within Zhoukou City and Xiangcheng City. Yuanzhai Ancient Residence joined the national list in 2013 near Zhoukou City. Yuanzhai Ancient Residence reflects Qing building practice in Xiangcheng City.
 
 ## History
 Records in Zhoukou City document Yuanzhai Ancient Residence and Xiangcheng City history. Yuanzhai Ancient Residence keeps Residence traditions near Zhoukou City. Yuanzhai Ancient Residence remains a landmark landmark in Xiangcheng City, Zhoukou City.

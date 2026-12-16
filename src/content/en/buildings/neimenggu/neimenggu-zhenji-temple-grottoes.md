@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhenji Temple Grottoes represents Mural heritage in Bahrain Left Banner, Chifeng City. Zhenji Temple Grottoes is associated with Mural in Bahrain Left Banner. Zhenji Temple Grottoes joined the national list in 2006 near Chifeng City. Records for Zhenji Temple Grottoes place it in Bahrain Left Banner, Chifeng City.
+Zhenji Temple Grottoes is a Liao grotto recorded in Chifeng City. Zhenji Temple Grottoes is associated with Mural in Bahrain Left Banner. Zhenji Temple Grottoes joined the national list in 2006 near Chifeng City. Records for Zhenji Temple Grottoes place it in Bahrain Left Banner, Chifeng City.
 
 ## History
 Zhenji Temple Grottoes in Bahrain Left Banner spans the Liao era. Local records place Zhenji Temple Grottoes within Bahrain Left Banner history. Zhenji Temple Grottoes reflects Liao building practice in Bahrain Left Banner.

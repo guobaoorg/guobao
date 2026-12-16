@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Leadership Office of the First Red Army in Jianning is located at 26.8151 N, 116.7818 E in Jianning County, Sanming City, Fujian Province. Former Site of the Leadership Office of the First Red Army in Jianning lies in Fujian Province, within Sanming City and Jianning County. Former Site of the Leadership Office of the First Red Army in Jianning joined the national list in 2006 near Sanming City.
+Former Site of the Leadership Office of the First Red Army in Jianning is a 1931—1933 landmark in Jianning County, Sanming City, Fujian Province. Former Site of the Leadership Office of the First Red Army in Jianning lies in Fujian Province, within Sanming City and Jianning County. Former Site of the Leadership Office of the First Red Army in Jianning joined the national list in 2006 near Sanming City.
 
 ## History
 Archives in Sanming City link Former Site of the Leadership Office of the First Red Army in Jianning to Jianning County.

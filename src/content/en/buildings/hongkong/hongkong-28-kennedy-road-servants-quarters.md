@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-28 Kennedy Road, Servants' Quarters stands at 22.2987 N, 114.1482 E in Zhongxi District, Zhongxi District. 28 Kennedy Road, Servants' Quarters is part of Residence heritage in Zhongxi District. 28 Kennedy Road, Servants' Quarters is protected under the national register listing from 2009 near Zhongxi District. 28 Kennedy Road, Servants' Quarters remains a house landmark in Zhongxi District, Zhongxi District.
+28 Kennedy Road, Servants' Quarters belongs to the 1936 house group of Zhongxi District. 28 Kennedy Road, Servants' Quarters is part of Residence heritage in Zhongxi District. 28 Kennedy Road, Servants' Quarters is protected under the national register listing from 2009 near Zhongxi District. 28 Kennedy Road, Servants' Quarters remains a house landmark in Zhongxi District, Zhongxi District.
 
 ## History
 28 Kennedy Road, Servants' Quarters reflects 1936 life in Zhongxi District. 28 Kennedy Road, Servants' Quarters grew alongside Zhongxi District and Zhongxi District.
 
 ## Architecture
-At 22.2987 N, 114.1482 E, 28 Kennedy Road, Servants' Quarters shows house form.
+28 Kennedy Road, Servants' Quarters shows 1936 house form in Zhongxi District. Details of 28 Kennedy Road, Servants' Quarters show Residence work in Zhongxi District.
 
 ## Features
 28 Kennedy Road, Servants' Quarters links Zhongxi District with Zhongxi District history. Study of 28 Kennedy Road, Servants' Quarters links Residence with Zhongxi District history.

@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Kanto Prefecture Hall is a 1906 landmark in Lvshunkou District, Dalian City, Liaoning Province. Former Site of Kanto Prefecture Hall lies in Liaoning Province, within Dalian City and Lvshunkou District. Former Site of Kanto Prefecture Hall joined the national list in 2013 near Dalian City. Former Site of Kanto Prefecture Hall remains a landmark landmark in Lvshunkou District, Dalian City.
+Former Site of Kanto Prefecture Hall represents Brick and heritage in Lvshunkou District, Dalian City. Former Site of Kanto Prefecture Hall lies in Liaoning Province, within Dalian City and Lvshunkou District. Former Site of Kanto Prefecture Hall joined the national list in 2013 near Dalian City. Former Site of Kanto Prefecture Hall remains a landmark landmark in Lvshunkou District, Dalian City.
 
 ## History
-Former Site of Kanto Prefecture Hall reflects 1906 life in Lvshunkou District. Former Site of Kanto Prefecture Hall keeps Brick and traditions near Dalian City. Former Site of Kanto Prefecture Hall lies within Liaoning Province at 38.8069 N, 121.2328 E.
+Former Site of Kanto Prefecture Hall reflects 1906 life in Lvshunkou District. Former Site of Kanto Prefecture Hall keeps Brick and traditions near Dalian City. Former Site of Kanto Prefecture Hall belongs to the 1906 landmark heritage of Liaoning Province.
 
 ## Architecture
 Former Site of Kanto Prefecture Hall preserves Brick and details in Dalian City.

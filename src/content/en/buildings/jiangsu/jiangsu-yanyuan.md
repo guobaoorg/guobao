@@ -24,7 +24,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yanyuan stands at 31.6506 N, 120.7387 E in Changshu City, Suzhou City. Yanyuan lies in Jiangsu Province, within Suzhou City and Changshu City. Yanyuan joined the national list in 2013 near Suzhou City. Records for Yanyuan place it in Changshu City, Suzhou City.
+Yanyuan belongs to the Qing building group of Changshu City. Yanyuan lies in Jiangsu Province, within Suzhou City and Changshu City. Yanyuan joined the national list in 2013 near Suzhou City. Records for Yanyuan place it in Changshu City, Suzhou City. Yanyuan belongs to the Qing building heritage of Jiangsu Province.
 
 ## History
 Archives in Suzhou City link Yanyuan to Changshu City. Yanyuan grew alongside Suzhou City and Changshu City. Yanyuan is recorded as Qing building in Changshu City.

@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Tianhu Cemetery is a Shang and tomb in Luoshan County, Xinyang City, Henan Province. Tianhu Cemetery belongs to the Shang and tomb group of Luoshan County. Tianhu Cemetery joined the national list in 2019 near Xinyang City. Tianhu Cemetery lies within Henan Province at 32.2052 N, 114.5076 E.
+Tianhu Cemetery represents Tombs heritage in Luoshan County, Xinyang City. Tianhu Cemetery belongs to the Shang and tomb group of Luoshan County. Tianhu Cemetery joined the national list in 2019 near Xinyang City. Tianhu Cemetery belongs to the Shang and tomb heritage of Henan Province.
 
 ## History
 Records in Xinyang City document Tianhu Cemetery and Luoshan County history. Tianhu Cemetery grew alongside Xinyang City and Luoshan County. Tianhu Cemetery is recorded as Shang and tomb in Luoshan County.
 
 ## Architecture
-At 32.2052 N, 114.5076 E, Tianhu Cemetery shows tomb form. Tianhu Cemetery reflects Shang and craft in Xinyang City and Luoshan County.
+Tianhu Cemetery shows Shang and tomb form in Luoshan County. Tianhu Cemetery reflects Shang and craft in Xinyang City and Luoshan County.
 
 ## Features
 Tianhu Cemetery gives Luoshan County a Shang and reference within Xinyang City. Protecting Tianhu Cemetery shapes Luoshan County and Xinyang City.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Jiangtai Fort Revolutionary stands at 35.9338 N, 105.7163 E in Xiji County, Guyuan City. Former Site of Jiangtai Fort Revolutionary is part of Red Tourism heritage in Guyuan City. Former Site of Jiangtai Fort Revolutionary joined the national list in 2006 near Guyuan City. Former Site of Jiangtai Fort Revolutionary remains a landmark landmark in Xiji County, Guyuan City.
+Former Site of Jiangtai Fort Revolutionary belongs to the 1936 landmark group of Xiji County. Former Site of Jiangtai Fort Revolutionary is part of Red Tourism heritage in Guyuan City. Former Site of Jiangtai Fort Revolutionary joined the national list in 2006 near Guyuan City. Former Site of Jiangtai Fort Revolutionary remains a landmark landmark in Xiji County, Guyuan City.
 
 ## History
 Archives in Guyuan City link Former Site of Jiangtai Fort Revolutionary to Xiji County. Former Site of Jiangtai Fort Revolutionary is recorded as 1936 landmark in Xiji County.

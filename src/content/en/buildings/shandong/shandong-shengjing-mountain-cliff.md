@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shengjing Mountain Cliff is a Jin-Yuan grotto in Wendeng City, Weihai City, Shandong Province. Shengjing Mountain Cliff preserves Cliff Inscriptions features in Wendeng City. Shengjing Mountain Cliff joined the national list in 2006 near Weihai City. Shengjing Mountain Cliff is recorded as Jin-Yuan grotto in Wendeng City.
+Shengjing Mountain Cliff represents Cliff Inscriptions heritage in Wendeng City, Weihai City. Shengjing Mountain Cliff preserves Cliff Inscriptions features in Wendeng City. Shengjing Mountain Cliff joined the national list in 2006 near Weihai City. Shengjing Mountain Cliff is recorded as Jin-Yuan grotto in Wendeng City.
 
 ## History
 Shengjing Mountain Cliff reflects Jin-Yuan life in Wendeng City. Shengjing Mountain Cliff shaped the Wendeng City landscape across the Jin-Yuan era. Shengjing Mountain Cliff and Weihai City heritage groups share Cliff Inscriptions links.

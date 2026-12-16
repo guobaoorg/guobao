@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Modern Architecture of St. John's University is located at 31.2517 N, 121.3909 E in Putuo District, Shanghai City, Shanghai City. Modern Architecture of St. John's University belongs to the 1879—1948 landmark group of Putuo District. Modern Architecture of St. John's University joined the national list in 2019 near Shanghai City. Modern Architecture of St. John's University is recorded as 1879—1948 landmark in Putuo District.
+Modern Architecture of St. John's University is a 1879—1948 landmark in Putuo District, Shanghai City, Shanghai City. Modern Architecture of St. John's University belongs to the 1879—1948 landmark group of Putuo District. Modern Architecture of St. John's University joined the national list in 2019 near Shanghai City. Modern Architecture of St. John's University is recorded as 1879—1948 landmark in Putuo District.
 
 ## History
 Archives in Shanghai City link Modern Architecture of St. John's University to Putuo District. Records for Modern Architecture of St. John's University place it in Putuo District, Shanghai City.

@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiaodian Qingdun Site stands at 34.0601 N, 118.3101 E in Suyu District, Suqian City. Xiaodian Qingdun Site preserves Longshan Culture features in Suyu District. Xiaodian Qingdun Site joined the national list in 2013 near Suqian City. Xiaodian Qingdun Site remains a site landmark in Suyu District, Suqian City.
+Xiaodian Qingdun Site belongs to the Western Zhou site group of Suyu District. Xiaodian Qingdun Site preserves Longshan Culture features in Suyu District. Xiaodian Qingdun Site joined the national list in 2013 near Suqian City. Xiaodian Qingdun Site remains a site landmark in Suyu District, Suqian City.
 
 ## History
 Xiaodian Qingdun Site has Western Zhou origins in Suqian City. Xiaodian Qingdun Site shaped the Suyu District landscape across the Western Zhou era. Records for Xiaodian Qingdun Site place it in Suyu District, Suqian City.
 
 ## Architecture
-At 34.0601 N, 118.3101 E, Xiaodian Qingdun Site shows site form. Xiaodian Qingdun Site sits in Suyu District with Longshan Culture features.
+Xiaodian Qingdun Site shows Western Zhou site form in Suyu District. Xiaodian Qingdun Site sits in Suyu District with Longshan Culture features.
 
 ## Features
 Xiaodian Qingdun Site links Suyu District with Suqian City history. Study of Xiaodian Qingdun Site links Longshan Culture with Suyu District history.

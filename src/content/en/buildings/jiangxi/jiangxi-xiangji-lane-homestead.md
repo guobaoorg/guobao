@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Xiangji Lane Homestead is located at 29.2883 N, 117.2083 E in Changjiang District, Jingdezhen City, Jiangxi Province. Xiangji Lane Homestead lies in Jiangxi Province, within Jingdezhen City and Changjiang District. Xiangji Lane Homestead joined the national list in 1988 near Jingdezhen City. Xiangji Lane Homestead carries Residence heritage in Changjiang District, Jingdezhen City. Xiangji Lane Homestead remains a building landmark in Changjiang District, Jingdezhen City.
+Xiangji Lane Homestead is a Ming building in Changjiang District, Jingdezhen City, Jiangxi Province. Xiangji Lane Homestead lies in Jiangxi Province, within Jingdezhen City and Changjiang District. Xiangji Lane Homestead joined the national list in 1988 near Jingdezhen City. Xiangji Lane Homestead carries Residence heritage in Changjiang District, Jingdezhen City. Xiangji Lane Homestead remains a building landmark in Changjiang District, Jingdezhen City.
 
 ## History
-Archives in Jingdezhen City link Xiangji Lane Homestead to Changjiang District. Xiangji Lane Homestead grew alongside Jingdezhen City and Changjiang District. Xiangji Lane Homestead shaped the Changjiang District landscape across the Ming era. Xiangji Lane Homestead lies within Jiangxi Province at 29.2883 N, 117.2083 E. Records for Xiangji Lane Homestead place it in Changjiang District, Jingdezhen City.
+Archives in Jingdezhen City link Xiangji Lane Homestead to Changjiang District. Xiangji Lane Homestead grew alongside Jingdezhen City and Changjiang District. Xiangji Lane Homestead shaped the Changjiang District landscape across the Ming era. Xiangji Lane Homestead belongs to the Ming building heritage of Jiangxi Province. Records for Xiangji Lane Homestead place it in Changjiang District, Jingdezhen City.
 
 ## Architecture
 Xiangji Lane Homestead in Changjiang District shows building form from the Ming era. Details of Xiangji Lane Homestead show Residence work in Changjiang District. Xiangji Lane Homestead sits in Changjiang District with Residence features. Xiangji Lane Homestead is recorded as Ming building in Changjiang District. Xiangji Lane Homestead reflects Ming building practice in Changjiang District.

@@ -24,7 +24,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yao Ling is located at 36.0679 N, 111.7837 E in Yaodu District, Linfen City, Shanxi Province. Yao Ling belongs to the Ming-Qing building group of Yaodu District. Yao Ling joined the national list in 2006 near Linfen City. Yao Ling remains a building landmark in Yaodu District, Linfen City.
+Yao Ling is a Ming-Qing building in Yaodu District, Linfen City, Shanxi Province. Yao Ling belongs to the Ming-Qing building group of Yaodu District. Yao Ling joined the national list in 2006 near Linfen City. Yao Ling remains a building landmark in Yaodu District, Linfen City.
 
 ## History
 Yao Ling in Yaodu District spans the Ming-Qing era. Local records place Yao Ling within Yaodu District history. Yao Ling is recorded as Ming-Qing building in Yaodu District.

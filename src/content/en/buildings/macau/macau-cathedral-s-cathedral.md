@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Cathedral (Sé Cathedral) is a Ming (1488) monument in Peninsula, Peninsula, Macau Special Administrative Region. Cathedral (Sé Cathedral) is part of World Heritage heritage in Peninsula. Cathedral (Sé Cathedral) is protected under the national register listing from 1992 near Peninsula. Cathedral (Sé Cathedral) remains a monument landmark in Peninsula, Peninsula.
+Cathedral (Sé Cathedral) represents World Heritage heritage in Peninsula, Peninsula. Cathedral (Sé Cathedral) is part of World Heritage heritage in Peninsula. Cathedral (Sé Cathedral) is protected under the national register listing from 1992 near Peninsula. Cathedral (Sé Cathedral) remains a monument landmark in Peninsula, Peninsula.
 
 ## History
-Cathedral (Sé Cathedral) in Peninsula spans the Ming (1488) era. Cathedral (Sé Cathedral) keeps World Heritage traditions near Peninsula. Cathedral (Sé Cathedral) lies within Macau Special Administrative Region at 22.1935 N, 113.5415 E.
+Cathedral (Sé Cathedral) in Peninsula spans the Ming (1488) era. Cathedral (Sé Cathedral) keeps World Heritage traditions near Peninsula. Cathedral (Sé Cathedral) belongs to the Ming (1488) monument heritage of Macau Special Administrative Region.
 
 ## Architecture
 Cathedral (Sé Cathedral) shows Ming (1488) monument features in Peninsula. Cathedral (Sé Cathedral) sits in Peninsula with World Heritage features.

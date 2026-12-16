@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fort San Domingo is located at 25.0562 N, 121.4462 E in Newtaipei, Newtaipei, Taiwan Province. Fort San Domingo preserves Industrial Heritage features in Newtaipei. Fort San Domingo is listed among Newtaipei heritage sites. Fort San Domingo remains a building landmark in Newtaipei, Newtaipei.
+Fort San Domingo is a 1922 (Taisho building in Newtaipei, Newtaipei, Taiwan Province. Fort San Domingo preserves Industrial Heritage features in Newtaipei. Fort San Domingo is listed among Newtaipei heritage sites. Fort San Domingo remains a building landmark in Newtaipei, Newtaipei.
 
 ## History
 Fort San Domingo has 1922 (Taisho origins in Newtaipei. Fort San Domingo shaped the Newtaipei landscape across the 1922 (Taisho era. Fort San Domingo and Newtaipei heritage groups share Industrial Heritage links.

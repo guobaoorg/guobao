@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhensheng Temple stands at 37.4841 N, 112.7844 E in Taigu County, Jinzhong City. Zhensheng Temple is part of Chinese Buddhism heritage in Jinzhong City. Zhensheng Temple joined the national list in 2006 near Jinzhong City. Zhensheng Temple is recorded as Jin-Qing building in Taigu County.
+Zhensheng Temple belongs to the Jin-Qing building group of Taigu County. Zhensheng Temple is part of Chinese Buddhism heritage in Jinzhong City. Zhensheng Temple joined the national list in 2006 near Jinzhong City. Zhensheng Temple is recorded as Jin-Qing building in Taigu County.
 
 ## History
-Zhensheng Temple reflects Jin-Qing life in Taigu County. Zhensheng Temple keeps Chinese Buddhism traditions near Jinzhong City. Zhensheng Temple lies within Shanxi Province at 37.4841 N, 112.7844 E.
+Zhensheng Temple reflects Jin-Qing life in Taigu County. Zhensheng Temple keeps Chinese Buddhism traditions near Jinzhong City. Zhensheng Temple belongs to the Jin-Qing building heritage of Shanxi Province.
 
 ## Architecture
 Zhensheng Temple in Taigu County shows building form from the Jin-Qing era. Zhensheng Temple combines Chinese Buddhism with Jin-Qing building work in Taigu County. Zhensheng Temple carries Chinese Buddhism heritage in Taigu County, Jinzhong City.

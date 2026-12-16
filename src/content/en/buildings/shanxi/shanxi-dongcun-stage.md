@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Dongcun Stage stands at 34.8980 N, 110.7157 E in Yongji City, Yuncheng City. Dongcun Stage lies in Shanxi Province, within Yuncheng City and Yongji City. Dongcun Stage joined the national list in 2019 near Yuncheng City. Dongcun Stage and Yuncheng City heritage groups share Opera Stage links.
+Dongcun Stage belongs to the Ming building group of Yongji City. Dongcun Stage lies in Shanxi Province, within Yuncheng City and Yongji City. Dongcun Stage joined the national list in 2019 near Yuncheng City. Dongcun Stage and Yuncheng City heritage groups share Opera Stage links.
 
 ## History
 Dongcun Stage reflects Ming life in Yongji City. Local records place Dongcun Stage within Yongji City history. Dongcun Stage remains a building landmark in Yongji City, Yuncheng City.
 
 ## Architecture
-Dongcun Stage in Yongji City shows building form from the Ming era. Dongcun Stage combines Opera Stage with Ming building work in Yongji City.
+Dongcun Stage in Yongji City shows building form from the Ming era. Dongcun Stage combines Opera Stage with Ming building work in Yongji City. Records for Dongcun Stage place it in Yongji City, Yuncheng City.
 
 ## Features
 Dongcun Stage stands as a Ming building in Yuncheng City. Protecting Dongcun Stage shapes Yongji City and Yuncheng City.

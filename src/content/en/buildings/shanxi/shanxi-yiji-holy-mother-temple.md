@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yiji Holy Mother Temple stands at 37.2732 N, 113.7045 E in Heshun County, Jinzhong City. Yiji Holy Mother Temple is part of Intangible Cultural heritage in Jinzhong City. Yiji Holy Mother Temple joined the national list in 2006 near Jinzhong City. Yiji Holy Mother Temple and Jinzhong City heritage groups share Intangible Cultural links.
+Yiji Holy Mother Temple belongs to the Yuan-Qing building group of Heshun County. Yiji Holy Mother Temple is part of Intangible Cultural heritage in Jinzhong City. Yiji Holy Mother Temple joined the national list in 2006 near Jinzhong City. Yiji Holy Mother Temple and Jinzhong City heritage groups share Intangible Cultural links.
 
 ## History
 Archives in Jinzhong City link Yiji Holy Mother Temple to Heshun County. Yiji Holy Mother Temple grew alongside Jinzhong City and Heshun County.

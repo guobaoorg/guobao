@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shuangbao Memorial Archway is a Qing building in Renshou County, Meishan City, Sichuan Province. Shuangbao Memorial Archway is part of Stone Carving heritage in Meishan City. Shuangbao Memorial Archway joined the national list in 2006 near Meishan City. Shuangbao Memorial Archway and Meishan City heritage groups share Stone Carving links.
+Shuangbao Memorial Archway represents Stone Carving heritage in Renshou County, Meishan City. Shuangbao Memorial Archway is part of Stone Carving heritage in Meishan City. Shuangbao Memorial Archway joined the national list in 2006 near Meishan City. Shuangbao Memorial Archway and Meishan City heritage groups share Stone Carving links.
 
 ## History
 Archives in Meishan City link Shuangbao Memorial Archway to Renshou County. Shuangbao Memorial Archway keeps Stone Carving traditions near Meishan City. Shuangbao Memorial Archway carries Stone Carving heritage in Renshou County, Meishan City.

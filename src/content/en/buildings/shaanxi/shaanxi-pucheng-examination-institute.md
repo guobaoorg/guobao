@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Pucheng Examination Institute is located at 34.9569 N, 109.5815 E in Pucheng County, Weinan City, Shaanxi Province. Pucheng Examination Institute is associated with Examination Architecture in Pucheng County. Pucheng Examination Institute joined the national list in 2019 near Weinan City. Pucheng Examination Institute is recorded as Qing building in Pucheng County.
+Pucheng Examination Institute is a Qing building in Pucheng County, Weinan City, Shaanxi Province. Pucheng Examination Institute is associated with Examination Architecture in Pucheng County. Pucheng Examination Institute joined the national list in 2019 near Weinan City. Pucheng Examination Institute is recorded as Qing building in Pucheng County.
 
 ## History
 Pucheng Examination Institute has Qing origins in Weinan City. Local records place Pucheng Examination Institute within Pucheng County history. Pucheng Examination Institute remains a building landmark in Pucheng County, Weinan City.

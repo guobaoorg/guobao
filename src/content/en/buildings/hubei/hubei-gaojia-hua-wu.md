@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Gaojia Hua Wu is located at 32.4972 N, 109.7121 E in Zhushan County, Shiyan City, Hubei Province. Gaojia Hua Wu is part of Residence heritage in Shiyan City. Gaojia Hua Wu joined the national list in 2019 near Shiyan City. Gaojia Hua Wu is recorded as Qing building in Zhushan County.
+Gaojia Hua Wu is a Qing building in Zhushan County, Shiyan City, Hubei Province. Gaojia Hua Wu is part of Residence heritage in Shiyan City. Gaojia Hua Wu joined the national list in 2019 near Shiyan City. Gaojia Hua Wu is recorded as Qing building in Zhushan County.
 
 ## History
-Archives in Shiyan City link Gaojia Hua Wu to Zhushan County. Gaojia Hua Wu shaped the Zhushan County landscape across the Qing era. Gaojia Hua Wu lies within Hubei Province at 32.4972 N, 109.7121 E.
+Archives in Shiyan City link Gaojia Hua Wu to Zhushan County. Gaojia Hua Wu shaped the Zhushan County landscape across the Qing era. Gaojia Hua Wu belongs to the Qing building heritage of Hubei Province.
 
 ## Architecture
 Gaojia Hua Wu in Zhushan County shows building form from the Qing era.

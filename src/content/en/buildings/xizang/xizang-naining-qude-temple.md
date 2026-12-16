@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Naining Qude Temple is located at 28.5593 N, 89.6797 E in Kangma County, Shigatse Region, Tibet Autonomous Region. Naining Qude Temple is associated with Mural in Kangma County. Naining Qude Temple joined the national list in 2019 near Shigatse Region. Naining Qude Temple lies within Tibet Autonomous Region at 28.5593 N, 89.6797 E.
+Naining Qude Temple is a Northern Song building in Kangma County, Shigatse Region, Tibet Autonomous Region. Naining Qude Temple is associated with Mural in Kangma County. Naining Qude Temple joined the national list in 2019 near Shigatse Region. Naining Qude Temple belongs to the Northern Song building heritage of Tibet Autonomous Region.
 
 ## History
 Naining Qude Temple reflects Northern Song life in Kangma County. Naining Qude Temple shaped the Kangma County landscape across the Northern Song era.

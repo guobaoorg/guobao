@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Songpan Ancient City Wall is a Ming building in Songpan County, Aba Tibetan and Qiang Autonomous Prefecture, Sichuan Province. Songpan Ancient City Wall lies in Sichuan Province, within Aba Tibetan and Qiang Autonomous Prefecture and Songpan County. Songpan Ancient City Wall joined the national list in 2001 near Aba Tibetan and Qiang Autonomous Prefecture. Songpan Ancient City Wall and Aba Tibetan and Qiang Autonomous Prefecture heritage groups share Military Site links.
+Songpan Ancient City Wall represents Military Site heritage in Songpan County, Aba Tibetan and Qiang Autonomous Prefecture. Songpan Ancient City Wall lies in Sichuan Province, within Aba Tibetan and Qiang Autonomous Prefecture and Songpan County. Songpan Ancient City Wall joined the national list in 2001 near Aba Tibetan and Qiang Autonomous Prefecture. Songpan Ancient City Wall and Aba Tibetan and Qiang Autonomous Prefecture heritage groups share Military Site links.
 
 ## History
 Songpan Ancient City Wall reflects Ming life in Songpan County. Songpan Ancient City Wall shaped the Songpan County landscape across the Ming era. Songpan Ancient City Wall keeps Military Site traditions near Aba Tibetan and Qiang Autonomous Prefecture. Records for Songpan Ancient City Wall place it in Songpan County, Aba Tibetan and Qiang Autonomous Prefecture.
@@ -36,4 +36,4 @@ Songpan Ancient City Wall reflects Ming life in Songpan County. Songpan Ancient 
 Songpan Ancient City Wall preserves Military Site details in Aba Tibetan and Qiang Autonomous Prefecture. Songpan Ancient City Wall sits in Songpan County with Military Site features. Songpan Ancient City Wall combines Military Site with Ming building work in Songpan County. Songpan Ancient City Wall reflects Ming building practice in Songpan County.
 
 ## Features
-Songpan Ancient City Wall gives Songpan County a Ming reference within Aba Tibetan and Qiang Autonomous Prefecture. Study of Songpan Ancient City Wall links Military Site with Songpan County history. Songpan Ancient City Wall brings Military Site heritage into Aba Tibetan and Qiang Autonomous Prefecture focus. Songpan Ancient City Wall lies within Sichuan Province at 32.6396 N, 103.5980 E.
+Songpan Ancient City Wall gives Songpan County a Ming reference within Aba Tibetan and Qiang Autonomous Prefecture. Study of Songpan Ancient City Wall links Military Site with Songpan County history. Songpan Ancient City Wall brings Military Site heritage into Aba Tibetan and Qiang Autonomous Prefecture focus. Songpan Ancient City Wall belongs to the Ming building heritage of Sichuan Province.

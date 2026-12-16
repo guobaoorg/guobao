@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Hunan Hubei Sichuan Guizhou Revolutionary Base is located at 29.1896 N, 109.9584 E in Yongshun County, Xiangxi Tujia and Miao Autonomous Prefecture, Hunan Province. Former Site of Hunan Hubei Sichuan Guizhou Revolutionary Base is associated with Revolutionary Site in Yongshun County. Former Site of Hunan Hubei Sichuan Guizhou Revolutionary Base joined the national list in 2006 near Xiangxi Tujia and Miao Autonomous Prefecture.
+Former Site of Hunan Hubei Sichuan Guizhou Revolutionary Base is a 1934—1935 landmark in Yongshun County, Xiangxi Tujia and Miao Autonomous Prefecture, Hunan Province. Former Site of Hunan Hubei Sichuan Guizhou Revolutionary Base is associated with Revolutionary Site in Yongshun County. Former Site of Hunan Hubei Sichuan Guizhou Revolutionary Base joined the national list in 2006 near Xiangxi Tujia and Miao Autonomous Prefecture. Records for Former Site of Hunan Hubei Sichuan Guizhou Revolutionary Base place it in Yongshun County, Xiangxi Tujia and Miao Autonomous Prefecture.
 
 ## History
 Former Site of Hunan Hubei Sichuan Guizhou Revolutionary Base in Yongshun County spans the 1934—1935 era.
 
 ## Architecture
-At 29.1896 N, 109.9584 E, Former Site of Hunan Hubei Sichuan Guizhou Revolutionary Base shows landmark form.
+Former Site of Hunan Hubei Sichuan Guizhou Revolutionary Base shows 1934—1935 landmark form in Yongshun County.
 
 ## Features
 Former Site of Hunan Hubei Sichuan Guizhou Revolutionary Base links Yongshun County with Xiangxi Tujia and Miao Autonomous Prefecture history.

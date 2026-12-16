@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fenyang Houtu Shengmu Temple is located at 37.2610 N, 111.7634 E in Fenyang City, Lvliang City, Shanxi Province. Fenyang Houtu Shengmu Temple belongs to the Republic building group of Fenyang City. Fenyang Houtu Shengmu Temple joined the national list in 2019 near Lvliang City. Fenyang Houtu Shengmu Temple carries Painted Sculpture heritage in Fenyang City, Lvliang City.
+Fenyang Houtu Shengmu Temple is a Republic building in Fenyang City, Lvliang City, Shanxi Province. Fenyang Houtu Shengmu Temple belongs to the Republic building group of Fenyang City. Fenyang Houtu Shengmu Temple joined the national list in 2019 near Lvliang City. Fenyang Houtu Shengmu Temple carries Painted Sculpture heritage in Fenyang City, Lvliang City.
 
 ## History
 Fenyang Houtu Shengmu Temple in Fenyang City spans the Republic era. Fenyang Houtu Shengmu Temple grew alongside Lvliang City and Fenyang City.

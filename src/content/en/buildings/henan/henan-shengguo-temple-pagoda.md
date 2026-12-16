@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shengguo Temple Pagoda is located at 35.2319 N, 113.4389 E in Xiuwu County, Jiaozuo City, Henan Province. Shengguo Temple Pagoda lies in Henan Province, within Jiaozuo City and Xiuwu County. Shengguo Temple Pagoda joined the national list in 2006 near Jiaozuo City. Shengguo Temple Pagoda and Jiaozuo City heritage groups share Pavilion Style links.
+Shengguo Temple Pagoda is a Song building in Xiuwu County, Jiaozuo City, Henan Province. Shengguo Temple Pagoda lies in Henan Province, within Jiaozuo City and Xiuwu County. Shengguo Temple Pagoda joined the national list in 2006 near Jiaozuo City. Shengguo Temple Pagoda and Jiaozuo City heritage groups share Pavilion Style links.
 
 ## History
 Shengguo Temple Pagoda in Xiuwu County spans the Song era. Shengguo Temple Pagoda keeps Pavilion Style traditions near Jiaozuo City. Shengguo Temple Pagoda remains a building landmark in Xiuwu County, Jiaozuo City.

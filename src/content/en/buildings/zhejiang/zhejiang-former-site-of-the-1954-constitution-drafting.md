@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the 1954 Constitution Drafting stands at 30.2616 N, 120.1254 E in Xihu District, Hangzhou City. Former Site of the 1954 Constitution Drafting is associated with Revolutionary Site in Xihu District. Former Site of the 1954 Constitution Drafting joined the national list in 2019 near Hangzhou City. Former Site of the 1954 Constitution Drafting is recorded as 1953—1954 landmark in Xihu District.
+Former Site of the 1954 Constitution Drafting belongs to the 1953—1954 landmark group of Xihu District. Former Site of the 1954 Constitution Drafting is associated with Revolutionary Site in Xihu District. Former Site of the 1954 Constitution Drafting joined the national list in 2019 near Hangzhou City. Former Site of the 1954 Constitution Drafting is recorded as 1953—1954 landmark in Xihu District.
 
 ## History
 Former Site of the 1954 Constitution Drafting has 1953—1954 origins in Hangzhou City. Former Site of the 1954 Constitution Drafting and Hangzhou City heritage groups share Revolutionary Site links.
 
 ## Architecture
-At 30.2616 N, 120.1254 E, Former Site of the 1954 Constitution Drafting shows landmark form.
+Former Site of the 1954 Constitution Drafting shows 1953—1954 landmark form in Xihu District.
 
 ## Features
 Former Site of the 1954 Constitution Drafting gives Xihu District a 1953—1954 reference within Hangzhou City.

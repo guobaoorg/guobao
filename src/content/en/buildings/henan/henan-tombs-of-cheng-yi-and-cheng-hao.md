@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tombs of Cheng Yi and Cheng Hao is located at 34.4226 N, 112.4194 E in Yichuan Prefecture, Luoyang City, Henan Province. Tombs of Cheng Yi and Cheng Hao lies in Henan Province, within Luoyang City and Yichuan Prefecture. Tombs of Cheng Yi and Cheng Hao joined the national list in 2013 near Luoyang City. Records for Tombs of Cheng Yi and Cheng Hao place it in Yichuan Prefecture, Luoyang City.
+Tombs of Cheng Yi and Cheng Hao is a Northern Song tomb in Yichuan Prefecture, Luoyang City, Henan Province. Tombs of Cheng Yi and Cheng Hao lies in Henan Province, within Luoyang City and Yichuan Prefecture. Tombs of Cheng Yi and Cheng Hao joined the national list in 2013 near Luoyang City. Records for Tombs of Cheng Yi and Cheng Hao place it in Yichuan Prefecture, Luoyang City.
 
 ## History
 Tombs of Cheng Yi and Cheng Hao reflects Northern Song life in Yichuan Prefecture. Tombs of Cheng Yi and Cheng Hao remains a tomb landmark in Yichuan Prefecture, Luoyang City.

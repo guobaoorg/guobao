@@ -27,13 +27,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Architectural Complex of the Yu Family's Old Residence in Longshan stands at 30.0890 N, 121.5490 E in Cixi City, Ningbo City. Architectural Complex of the Yu Family's Old Residence in Longshan belongs to the Historic landmark group of Cixi City. Architectural Complex of the Yu Family's Old Residence in Longshan joined the national list in 2001 near Ningbo City. Architectural Complex of the Yu Family's Old Residence in Longshan reflects Historic building practice in Cixi City.
+Architectural Complex of the Yu Family's Old Residence in Longshan belongs to the Historic landmark group of Cixi City. Architectural Complex of the Yu Family's Old Residence in Longshan is part of Wood Carving heritage in Ningbo City. Architectural Complex of the Yu Family's Old Residence in Longshan joined the national list in 2001 near Ningbo City. Architectural Complex of the Yu Family's Old Residence in Longshan reflects Historic building practice in Cixi City.
 
 ## History
 Architectural Complex of the Yu Family's Old Residence in Longshan in Cixi City spans the Historic era. Architectural Complex of the Yu Family's Old Residence in Longshan shaped the Cixi City landscape across the Historic era. Architectural Complex of the Yu Family's Old Residence in Longshan carries Wood Carving heritage in Cixi City, Ningbo City.
 
 ## Architecture
-Architectural Complex of the Yu Family's Old Residence in Longshan preserves Wood Carving details in Ningbo City. Architectural Complex of the Yu Family's Old Residence in Longshan sits in Cixi City with Wood Carving features. Architectural Complex of the Yu Family's Old Residence in Longshan lies within Zhejiang Province at 30.0890 N, 121.5490 E.
+Architectural Complex of the Yu Family's Old Residence in Longshan preserves Wood Carving details in Ningbo City. Architectural Complex of the Yu Family's Old Residence in Longshan sits in Cixi City with Wood Carving features. Architectural Complex of the Yu Family's Old Residence in Longshan belongs to the Historic landmark heritage of Zhejiang Province.
 
 ## Features
 Architectural Complex of the Yu Family's Old Residence in Longshan gives Cixi City a Historic reference within Ningbo City. Architectural Complex of the Yu Family's Old Residence in Longshan connects Wood Carving heritage with Ningbo City and Cixi City. Records for Architectural Complex of the Yu Family's Old Residence in Longshan place it in Cixi City, Ningbo City.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Cizao Kiln Site is located at 24.8367 N, 118.4848 E in Jinjiang City, Quanzhou City, Fujian Province. Cizao Kiln Site preserves Industrial Heritage features in Jinjiang City. Cizao Kiln Site joined the national list in 2006 near Quanzhou City. Cizao Kiln Site lies within Fujian Province at 24.8367 N, 118.4848 E.
+Cizao Kiln Site is a Song-Yuan site in Jinjiang City, Quanzhou City, Fujian Province. Cizao Kiln Site preserves Industrial Heritage features in Jinjiang City. Cizao Kiln Site joined the national list in 2006 near Quanzhou City. Cizao Kiln Site belongs to the Song-Yuan site heritage of Fujian Province.
 
 ## History
 Records in Quanzhou City document Cizao Kiln Site and Jinjiang City history. Cizao Kiln Site shaped the Jinjiang City landscape across the Song-Yuan era.

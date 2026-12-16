@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dacheng Hall of Juye Confucian Temple is a Ming-Qing building in Juye County, Heze City, Shandong Province. Dacheng Hall of Juye Confucian Temple lies in Shandong Province, within Heze City and Juye County. Dacheng Hall of Juye Confucian Temple joined the national list in 2013 near Heze City. Dacheng Hall of Juye Confucian Temple is recorded as Ming-Qing building in Juye County.
+Dacheng Hall of Juye Confucian Temple represents Gable and heritage in Juye County, Heze City. Dacheng Hall of Juye Confucian Temple lies in Shandong Province, within Heze City and Juye County. Dacheng Hall of Juye Confucian Temple joined the national list in 2013 near Heze City. Dacheng Hall of Juye Confucian Temple is recorded as Ming-Qing building in Juye County.
 
 ## History
 Dacheng Hall of Juye Confucian Temple in Juye County spans the Ming-Qing era. Dacheng Hall of Juye Confucian Temple remains a building landmark in Juye County, Heze City.

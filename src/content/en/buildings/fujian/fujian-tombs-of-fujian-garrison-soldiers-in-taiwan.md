@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tombs of Fujian Garrison Soldiers in Taiwan represents Martyr Memorials heritage in Fuding City, Ningde City. Tombs of Fujian Garrison Soldiers in Taiwan preserves Martyr Memorials features in Fuding City. Tombs of Fujian Garrison Soldiers in Taiwan joined the national list in 2013 near Ningde City. Tombs of Fujian Garrison Soldiers in Taiwan carries Martyr Memorials heritage in Fuding City, Ningde City.
+Tombs of Fujian Garrison Soldiers in Taiwan is a Qing landmark recorded in Ningde City. Tombs of Fujian Garrison Soldiers in Taiwan preserves Martyr Memorials features in Fuding City. Tombs of Fujian Garrison Soldiers in Taiwan joined the national list in 2013 near Ningde City. Tombs of Fujian Garrison Soldiers in Taiwan carries Martyr Memorials heritage in Fuding City, Ningde City.
 
 ## History
 Tombs of Fujian Garrison Soldiers in Taiwan reflects Qing life in Fuding City. Tombs of Fujian Garrison Soldiers in Taiwan reflects Qing building practice in Fuding City.

@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Peng's Ancestral Hall is a Qing building in Yunyang County, Chongqing City, Chongqing City. Peng's Ancestral Hall is part of Residence heritage in Chongqing City. Peng's Ancestral Hall joined the national list in 2013 near Chongqing City. Peng's Ancestral Hall lies within Chongqing City at 30.8602 N, 108.8000 E.
+Peng's Ancestral Hall represents Residence heritage in Yunyang County, Chongqing City. Peng's Ancestral Hall is part of Residence heritage in Chongqing City. Peng's Ancestral Hall joined the national list in 2013 near Chongqing City. Peng's Ancestral Hall belongs to the Qing building heritage of Chongqing City.
 
 ## History
 Peng's Ancestral Hall reflects Qing life in Yunyang County. Peng's Ancestral Hall shaped the Yunyang County landscape across the Qing era. Records for Peng's Ancestral Hall place it in Yunyang County, Chongqing City.
 
 ## Architecture
-At 30.8602 N, 108.8000 E, Peng's Ancestral Hall shows building form. Details of Peng's Ancestral Hall show Residence work in Yunyang County.
+Peng's Ancestral Hall shows Qing building form in Yunyang County. Details of Peng's Ancestral Hall show Residence work in Yunyang County.
 
 ## Features
 Peng's Ancestral Hall links Yunyang County with Chongqing City history. Peng's Ancestral Hall connects Residence heritage with Chongqing City and Yunyang County.

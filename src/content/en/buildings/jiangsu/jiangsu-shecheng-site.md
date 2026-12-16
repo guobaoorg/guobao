@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shecheng Site stands at 31.9226 N, 120.2803 E in Jiangyin City, Wuxi City. Shecheng Site is associated with Archaeology in Jiangyin City. Shecheng Site joined the national list in 2013 near Wuxi City. Records for Shecheng Site place it in Jiangyin City, Wuxi City.
+Shecheng Site belongs to the Xia-Zhou site group of Jiangyin City. Shecheng Site is associated with Archaeology in Jiangyin City. Shecheng Site joined the national list in 2013 near Wuxi City. Records for Shecheng Site place it in Jiangyin City, Wuxi City.
 
 ## History
 Shecheng Site in Jiangyin City spans the Xia-Zhou era. Local records place Shecheng Site within Jiangyin City history. Shecheng Site is recorded as Xia-Zhou site in Jiangyin City.

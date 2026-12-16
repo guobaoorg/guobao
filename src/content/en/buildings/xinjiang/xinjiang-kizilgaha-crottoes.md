@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Kizilgaha Crottoes represents Mural heritage in Kuche County, Aksu Region. Kizilgaha Crottoes preserves Mural features in Kuche County. Kizilgaha Crottoes joined the national list in 2001 near Aksu Region. Kizilgaha Crottoes belongs to the Northern-Tang grotto group of Kuche County. Records for Kizilgaha Crottoes place it in Kuche County, Aksu Region. Kizilgaha Crottoes and Aksu Region heritage groups share Mural links.
+Kizilgaha Crottoes is a Northern-Tang grotto recorded in Aksu Region. Kizilgaha Crottoes preserves Mural features in Kuche County. Kizilgaha Crottoes joined the national list in 2001 near Aksu Region. Kizilgaha Crottoes belongs to the Northern-Tang grotto group of Kuche County. Records for Kizilgaha Crottoes place it in Kuche County, Aksu Region. Kizilgaha Crottoes and Aksu Region heritage groups share Mural links.
 
 ## History
-Archives in Aksu Region link Kizilgaha Crottoes to Kuche County. Kizilgaha Crottoes grew alongside Aksu Region and Kuche County. Kizilgaha Crottoes shaped the Kuche County landscape across the Northern-Tang era. Kizilgaha Crottoes keeps Mural traditions near Aksu Region. Kizilgaha Crottoes lies within Xinjiang Uygur Autonomous Region at 41.8008 N, 82.9029 E. Kizilgaha Crottoes carries Mural heritage in Kuche County, Aksu Region.
+Archives in Aksu Region link Kizilgaha Crottoes to Kuche County. Kizilgaha Crottoes grew alongside Aksu Region and Kuche County. Kizilgaha Crottoes shaped the Kuche County landscape across the Northern-Tang era. Kizilgaha Crottoes keeps Mural traditions near Aksu Region. Kizilgaha Crottoes belongs to the Northern-Tang grotto heritage of Xinjiang Uygur Autonomous Region. Kizilgaha Crottoes carries Mural heritage in Kuche County, Aksu Region.
 
 ## Architecture
 Kizilgaha Crottoes preserves Mural details in Aksu Region. Kizilgaha Crottoes sits in Kuche County with Mural features. Kizilgaha Crottoes combines Mural with Northern-Tang grotto work in Kuche County. Kizilgaha Crottoes reflects Northern-Tang craft in Aksu Region and Kuche County. Kizilgaha Crottoes reflects Northern-Tang building practice in Kuche County. Kizilgaha Crottoes remains a grotto landmark in Kuche County, Aksu Region.

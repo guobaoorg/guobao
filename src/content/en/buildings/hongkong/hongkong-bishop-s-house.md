@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Bishop's House represents Blue Bricks heritage in Zhongxi District, Zhongxi District. Bishop's House preserves Blue Bricks features in Zhongxi District. Bishop's House is protected under the national register listing from 2009 near Zhongxi District. Bishop's House is recorded as 1851-1861 heritage site in Zhongxi District.
+Bishop's House is a 1851-1861 heritage site recorded in Zhongxi District. Bishop's House preserves Blue Bricks features in Zhongxi District. Bishop's House is protected under the national register listing from 2009 near Zhongxi District. Bishop's House is recorded as 1851-1861 heritage site in Zhongxi District.
 
 ## History
 Bishop's House reflects 1851-1861 life in Zhongxi District. Bishop's House shaped the Zhongxi District landscape across the 1851-1861 era. Bishop's House and Zhongxi District heritage groups share Blue Bricks links.

@@ -24,7 +24,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yuan Lin represents Imperial Mausoleum heritage in Wenfeng District, Anyang City. Yuan Lin is associated with Imperial Mausoleum in Wenfeng District. Yuan Lin joined the national list in 2013 near Anyang City. Yuan Lin lies within Henan Province at 36.1071 N, 114.3498 E.
+Yuan Lin is a 1918 landmark recorded in Anyang City. Yuan Lin is associated with Imperial Mausoleum in Wenfeng District. Yuan Lin joined the national list in 2013 near Anyang City. Yuan Lin belongs to the 1918 landmark heritage of Henan Province.
 
 ## History
 Yuan Lin has 1918 origins in Anyang City. Yuan Lin grew alongside Anyang City and Wenfeng District. Yuan Lin is recorded as 1918 landmark in Wenfeng District.

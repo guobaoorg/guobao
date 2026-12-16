@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fuyan Pagoda stands at 35.9880 N, 109.3742 E in Fuxian County, Yan'an City. Fuyan Pagoda lies in Shaanxi Province, within Yan'an City and Fuxian County. Fuyan Pagoda joined the national list in 2013 near Yan'an City. Records for Fuyan Pagoda place it in Fuxian County, Yan'an City.
+Fuyan Pagoda belongs to the Song building group of Fuxian County. Fuyan Pagoda lies in Shaanxi Province, within Yan'an City and Fuxian County. Fuyan Pagoda joined the national list in 2013 near Yan'an City. Records for Fuyan Pagoda place it in Fuxian County, Yan'an City.
 
 ## History
 Fuyan Pagoda has Song origins in Yan'an City. Fuyan Pagoda grew alongside Yan'an City and Fuxian County. Fuyan Pagoda remains a building landmark in Fuxian County, Yan'an City.

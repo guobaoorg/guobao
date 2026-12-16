@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Yulingshan Pavilion and Yunting Villa is a Qing building in Jinxian County, Nanchang City, Jiangxi Province. Yulingshan Pavilion and Yunting Villa belongs to the Qing building group of Jinxian County. Yulingshan Pavilion and Yunting Villa joined the national list in 2013 near Nanchang City. Records for Yulingshan Pavilion and Yunting Villa place it in Jinxian County, Nanchang City.
+Yulingshan Pavilion and Yunting Villa represents Garden heritage in Jinxian County, Nanchang City. Yulingshan Pavilion and Yunting Villa belongs to the Qing building group of Jinxian County. Yulingshan Pavilion and Yunting Villa joined the national list in 2013 near Nanchang City. Records for Yulingshan Pavilion and Yunting Villa place it in Jinxian County, Nanchang City.
 
 ## History
-Yulingshan Pavilion and Yunting Villa reflects Qing life in Jinxian County. Yulingshan Pavilion and Yunting Villa keeps Garden traditions near Nanchang City.
+Yulingshan Pavilion and Yunting Villa reflects Qing life in Jinxian County. Yulingshan Pavilion and Yunting Villa keeps Garden traditions near Nanchang City. Yulingshan Pavilion and Yunting Villa remains a building landmark in Jinxian County, Nanchang City.
 
 ## Architecture
 Yulingshan Pavilion and Yunting Villa preserves Garden details in Nanchang City. Yulingshan Pavilion and Yunting Villa combines Garden with Qing building work in Jinxian County.

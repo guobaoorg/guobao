@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dawan Ancient Architecture Complex stands at 22.9443 N, 111.6856 E in Yunan County, Yunfu City. Dawan Ancient Architecture Complex lies in Guangdong Province, within Yunfu City and Yunan County. Dawan Ancient Architecture Complex joined the national list in 2013 near Yunfu City. Records for Dawan Ancient Architecture Complex place it in Yunan County, Yunfu City.
+Dawan Ancient Architecture Complex belongs to the Republic building group of Yunan County. Dawan Ancient Architecture Complex lies in Guangdong Province, within Yunfu City and Yunan County. Dawan Ancient Architecture Complex joined the national list in 2013 near Yunfu City. Records for Dawan Ancient Architecture Complex place it in Yunan County, Yunfu City.
 
 ## History
 Records in Yunfu City document Dawan Ancient Architecture Complex and Yunan County history. Dawan Ancient Architecture Complex reflects Republic building practice in Yunan County.

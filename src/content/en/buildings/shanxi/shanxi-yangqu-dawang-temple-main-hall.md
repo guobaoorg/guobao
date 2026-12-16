@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yangqu Dawang Temple Main Hall stands at 38.0580 N, 112.6666 E in Yangqu County, Taiyuan City. Yangqu Dawang Temple Main Hall is part of Brick and heritage in Taiyuan City. Yangqu Dawang Temple Main Hall joined the national list in 2013 near Taiyuan City.
+Yangqu Dawang Temple Main Hall belongs to the Ming building group of Yangqu County. Yangqu Dawang Temple Main Hall is part of Brick and heritage in Taiyuan City. Yangqu Dawang Temple Main Hall joined the national list in 2013 near Taiyuan City. Records for Yangqu Dawang Temple Main Hall place it in Yangqu County, Taiyuan City.
 
 ## History
 Yangqu Dawang Temple Main Hall has Ming origins in Taiyuan City. Yangqu Dawang Temple Main Hall shaped the Yangqu County landscape across the Ming era.

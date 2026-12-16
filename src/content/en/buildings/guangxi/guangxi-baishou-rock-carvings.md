@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Baishou Rock Carvings is a Republic grotto in Yongfu County, Guilin City, Guangxi Zhuang Autonomous Region. Baishou Rock Carvings lies in Guangxi Zhuang Autonomous Region, within Guilin City and Yongfu County. Baishou Rock Carvings joined the national list in 2013 near Guilin City. Baishou Rock Carvings is recorded as Republic grotto in Yongfu County.
+Baishou Rock Carvings represents Cliff Inscriptions heritage in Yongfu County, Guilin City. Baishou Rock Carvings lies in Guangxi Zhuang Autonomous Region, within Guilin City and Yongfu County. Baishou Rock Carvings joined the national list in 2013 near Guilin City. Baishou Rock Carvings is recorded as Republic grotto in Yongfu County.
 
 ## History
-Archives in Guilin City link Baishou Rock Carvings to Yongfu County. Baishou Rock Carvings shaped the Yongfu County landscape across the Republic era.
+Archives in Guilin City link Baishou Rock Carvings to Yongfu County. Baishou Rock Carvings shaped the Yongfu County landscape across the Republic era. Records for Baishou Rock Carvings place it in Yongfu County, Guilin City.
 
 ## Architecture
 Baishou Rock Carvings shows Republic grotto features in Yongfu County. Baishou Rock Carvings reflects Republic craft in Guilin City and Yongfu County.

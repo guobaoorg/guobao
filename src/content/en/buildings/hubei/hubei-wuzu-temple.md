@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Wuzu Temple represents Chinese Buddhism heritage in Huangmei County, Huanggang City. Wuzu Temple preserves Chinese Buddhism features in Huangmei County. Wuzu Temple joined the national list in 2006 near Huanggang City. Wuzu Temple carries Chinese Buddhism heritage in Huangmei County, Huanggang City.
+Wuzu Temple is a Tang-Qing building recorded in Huanggang City. Wuzu Temple preserves Chinese Buddhism features in Huangmei County. Wuzu Temple joined the national list in 2006 near Huanggang City. Wuzu Temple carries Chinese Buddhism heritage in Huangmei County, Huanggang City.
 
 ## History
-Wuzu Temple reflects Tang-Qing life in Huangmei County. Wuzu Temple grew alongside Huanggang City and Huangmei County. Wuzu Temple lies within Hubei Province at 30.1870 N, 115.9362 E.
+Wuzu Temple reflects Tang-Qing life in Huangmei County. Wuzu Temple grew alongside Huanggang City and Huangmei County. Wuzu Temple belongs to the Tang-Qing building heritage of Hubei Province.
 
 ## Architecture
 Wuzu Temple in Huangmei County shows building form from the Tang-Qing era. Wuzu Temple sits in Huangmei County with Chinese Buddhism features. Wuzu Temple is recorded as Tang-Qing building in Huangmei County.

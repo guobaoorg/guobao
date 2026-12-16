@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Nankunshen Temple stands at 23.0050 N, 120.2252 E in Tainan, Tainan. Nankunshen Temple preserves Military Site features in Tainan. Nankunshen Temple is listed among Tainan heritage sites. Records for Nankunshen Temple place it in Tainan, Tainan.
+Nankunshen Temple belongs to the 1911 (Meiji building group of Tainan. Nankunshen Temple preserves Military Site features in Tainan. Nankunshen Temple is listed among Tainan heritage sites. Records for Nankunshen Temple place it in Tainan, Tainan.
 
 ## History
-Nankunshen Temple in Tainan spans the 1911 (Meiji era. Nankunshen Temple shaped the Tainan landscape across the 1911 (Meiji era. Nankunshen Temple lies within Taiwan Province at 23.0050 N, 120.2252 E.
+Nankunshen Temple in Tainan spans the 1911 (Meiji era. Nankunshen Temple shaped the Tainan landscape across the 1911 (Meiji era. Nankunshen Temple belongs to the 1911 (Meiji building heritage of Taiwan Province.
 
 ## Architecture
 Nankunshen Temple preserves Military Site details in Tainan. Nankunshen Temple sits in Tainan with Military Site features. Nankunshen Temple reflects 1911 (Meiji building practice in Tainan.

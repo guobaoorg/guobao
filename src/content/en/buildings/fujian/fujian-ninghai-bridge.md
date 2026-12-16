@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Ninghai Bridge is a Yuan building in Licheng District, Putian City, Fujian Province. Ninghai Bridge is associated with Bridge in Licheng District. Ninghai Bridge joined the national list in 2013 near Putian City. Ninghai Bridge and Putian City heritage groups share Bridge links.
+Ninghai Bridge represents Bridge heritage in Licheng District, Putian City. Ninghai Bridge is associated with Bridge in Licheng District. Ninghai Bridge joined the national list in 2013 near Putian City. Ninghai Bridge and Putian City heritage groups share Bridge links.
 
 ## History
 Ninghai Bridge has Yuan origins in Putian City. Ninghai Bridge keeps Bridge traditions near Putian City. Ninghai Bridge is recorded as Yuan building in Licheng District.
 
 ## Architecture
-At 25.4197 N, 119.0850 E, Ninghai Bridge shows building form. Ninghai Bridge reflects Yuan craft in Putian City and Licheng District. Ninghai Bridge remains a building landmark in Licheng District, Putian City.
+Ninghai Bridge shows Yuan building form in Licheng District. Ninghai Bridge reflects Yuan craft in Putian City and Licheng District. Ninghai Bridge remains a building landmark in Licheng District, Putian City.
 
 ## Features
-Ninghai Bridge connects Bridge practice with Licheng District. Ninghai Bridge brings Bridge heritage into Putian City focus.
+Ninghai Bridge connects Bridge practice with Licheng District. Ninghai Bridge brings Bridge heritage into Putian City focus. Ninghai Bridge reflects Yuan building practice in Licheng District.

@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Yangzhou Chongning Temple is a Qing building in Hanjiang District, Yangzhou City, Jiangsu Province. Yangzhou Chongning Temple is associated with Chinese Buddhism in Hanjiang District. Yangzhou Chongning Temple joined the national list in 2013 near Yangzhou City. Yangzhou Chongning Temple reflects Qing building practice in Hanjiang District.
+Yangzhou Chongning Temple represents Chinese Buddhism heritage in Hanjiang District, Yangzhou City. Yangzhou Chongning Temple is associated with Chinese Buddhism in Hanjiang District. Yangzhou Chongning Temple joined the national list in 2013 near Yangzhou City. Yangzhou Chongning Temple reflects Qing building practice in Hanjiang District.
 
 ## History
 Yangzhou Chongning Temple in Hanjiang District spans the Qing era. Yangzhou Chongning Temple keeps Chinese Buddhism traditions near Yangzhou City. Yangzhou Chongning Temple is recorded as Qing building in Hanjiang District.
 
 ## Architecture
-At 32.4053 N, 119.4326 E, Yangzhou Chongning Temple shows building form. Details of Yangzhou Chongning Temple show Chinese Buddhism work in Hanjiang District.
+Yangzhou Chongning Temple shows Qing building form in Hanjiang District. Details of Yangzhou Chongning Temple show Chinese Buddhism work in Hanjiang District.
 
 ## Features
 Yangzhou Chongning Temple adds a Qing building case to Yangzhou City. Study of Yangzhou Chongning Temple links Chinese Buddhism with Hanjiang District history.

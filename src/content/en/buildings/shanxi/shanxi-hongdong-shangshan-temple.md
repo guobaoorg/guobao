@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Hongdong Shangshan Temple is a Ming-Qing building in Hongdong County, Linfen City, Shanxi Province. Hongdong Shangshan Temple is part of Theater Stage heritage in Linfen City. Hongdong Shangshan Temple joined the national list in 2013 near Linfen City. Hongdong Shangshan Temple reflects Ming-Qing building practice in Hongdong County.
+Hongdong Shangshan Temple represents Theater Stage heritage in Hongdong County, Linfen City. Hongdong Shangshan Temple is part of Theater Stage heritage in Linfen City. Hongdong Shangshan Temple joined the national list in 2013 near Linfen City. Hongdong Shangshan Temple reflects Ming-Qing building practice in Hongdong County.
 
 ## History
 Hongdong Shangshan Temple has Ming-Qing origins in Linfen City. Hongdong Shangshan Temple shaped the Hongdong County landscape across the Ming-Qing era. Hongdong Shangshan Temple carries Theater Stage heritage in Hongdong County, Linfen City.

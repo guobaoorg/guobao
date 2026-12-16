@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Camões Grotto is a Ming (16th-17th monument in Peninsula, Peninsula, Macau Special Administrative Region. Camões Grotto belongs to the Ming (16th-17th monument group of Peninsula. Camões Grotto is protected under the national register listing from 1992 near Peninsula. Camões Grotto is recorded as Ming (16th-17th monument in Peninsula.
+Camões Grotto represents Rammed Earth heritage in Peninsula, Peninsula. Camões Grotto belongs to the Ming (16th-17th monument group of Peninsula. Camões Grotto is protected under the national register listing from 1992 near Peninsula. Camões Grotto is recorded as Ming (16th-17th monument in Peninsula.
 
 ## History
 Records in Peninsula document Camões Grotto and Peninsula history. Camões Grotto shaped the Peninsula landscape across the Ming (16th-17th era. Camões Grotto carries Rammed Earth heritage in Peninsula, Peninsula.

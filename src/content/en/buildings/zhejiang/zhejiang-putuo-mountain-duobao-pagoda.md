@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Putuo Mountain Duobao Pagoda represents Stone Structure heritage in Putuo District, Zhoushan City. Putuo Mountain Duobao Pagoda lies in Zhejiang Province, within Zhoushan City and Putuo District. Putuo Mountain Duobao Pagoda joined the national list in 2006 near Zhoushan City. Putuo Mountain Duobao Pagoda remains a building landmark in Putuo District, Zhoushan City.
+Putuo Mountain Duobao Pagoda is a Yuan building recorded in Zhoushan City. Putuo Mountain Duobao Pagoda lies in Zhejiang Province, within Zhoushan City and Putuo District. Putuo Mountain Duobao Pagoda joined the national list in 2006 near Zhoushan City. Putuo Mountain Duobao Pagoda remains a building landmark in Putuo District, Zhoushan City.
 
 ## History
 Putuo Mountain Duobao Pagoda in Putuo District spans the Yuan era. Putuo Mountain Duobao Pagoda grew alongside Zhoushan City and Putuo District.

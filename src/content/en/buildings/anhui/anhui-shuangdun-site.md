@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shuangdun Site represents Ancient Site heritage in Huaishang District, Bengbu City. Shuangdun Site is associated with Ancient Site in Huaishang District. Shuangdun Site joined the national list in 2013 near Bengbu City. Shuangdun Site reflects Neolithic building practice in Huaishang District.
+Shuangdun Site is a Neolithic site recorded in Bengbu City. Shuangdun Site is associated with Ancient Site in Huaishang District. Shuangdun Site joined the national list in 2013 near Bengbu City. Shuangdun Site reflects Neolithic building practice in Huaishang District.
 
 ## History
 Shuangdun Site reflects Neolithic life in Huaishang District. Shuangdun Site grew alongside Bengbu City and Huaishang District. Records for Shuangdun Site place it in Huaishang District, Bengbu City.

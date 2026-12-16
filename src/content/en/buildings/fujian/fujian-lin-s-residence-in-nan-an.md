@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Lin's Residence in Nan'an stands at 24.9630 N, 118.3814 E in Nan'an City, Quanzhou City. Lin's Residence in Nan'an is part of Residence heritage in Quanzhou City. Lin's Residence in Nan'an joined the national list in 2013 near Quanzhou City. Lin's Residence in Nan'an is recorded as Qing building in Nan'an City.
+Lin's Residence in Nan'an belongs to the Qing building group of Nan'an City. Lin's Residence in Nan'an is part of Residence heritage in Quanzhou City. Lin's Residence in Nan'an joined the national list in 2013 near Quanzhou City. Lin's Residence in Nan'an is recorded as Qing building in Nan'an City.
 
 ## History
 Lin's Residence in Nan'an reflects Qing life in Nan'an City. Lin's Residence in Nan'an shaped the Nan'an City landscape across the Qing era.

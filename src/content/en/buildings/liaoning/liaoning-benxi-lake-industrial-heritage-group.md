@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Benxi Lake Industrial Heritage Group is located at 41.3271 N, 123.7618 E in Xihu District, Benxi City, Liaoning Province. Benxi Lake Industrial Heritage Group is associated with Industrial Heritage in Xihu District. Benxi Lake Industrial Heritage Group joined the national list in 2013 near Benxi City. Records for Benxi Lake Industrial Heritage Group place it in Xihu District, Benxi City.
+Benxi Lake Industrial Heritage Group is a Republic landmark in Xihu District, Benxi City, Liaoning Province. Benxi Lake Industrial Heritage Group is associated with Industrial Heritage in Xihu District. Benxi Lake Industrial Heritage Group joined the national list in 2013 near Benxi City. Records for Benxi Lake Industrial Heritage Group place it in Xihu District, Benxi City.
 
 ## History
 Archives in Benxi City link Benxi Lake Industrial Heritage Group to Xihu District.

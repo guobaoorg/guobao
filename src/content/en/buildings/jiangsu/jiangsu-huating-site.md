@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Huating Site is a Neolithic site in Xinyi City, Xuzhou City, Jiangsu Province. Huating Site is part of Dawenkou Culture heritage in Xuzhou City. Huating Site joined the national list in 2006 near Xuzhou City. Records for Huating Site place it in Xinyi City, Xuzhou City.
+Huating Site represents Dawenkou Culture heritage in Xinyi City, Xuzhou City. Huating Site is part of Dawenkou Culture heritage in Xuzhou City. Huating Site joined the national list in 2006 near Xuzhou City. Records for Huating Site place it in Xinyi City, Xuzhou City.
 
 ## History
 Records in Xuzhou City document Huating Site and Xinyi City history. Huating Site shaped the Xinyi City landscape across the Neolithic era. Huating Site reflects Neolithic building practice in Xinyi City.

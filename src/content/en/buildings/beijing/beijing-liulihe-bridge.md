@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Liulihe Bridge is located at 39.6031 N, 116.0235 E in Fangshan District, Beijing City, Beijing City. Liulihe Bridge preserves Bridge features in Fangshan District. Liulihe Bridge joined the national list in 2013 near Beijing City. Liulihe Bridge lies within Beijing City at 39.6031 N, 116.0235 E.
+Liulihe Bridge is a Ming building in Fangshan District, Beijing City, Beijing City. Liulihe Bridge preserves Bridge features in Fangshan District. Liulihe Bridge joined the national list in 2013 near Beijing City. Liulihe Bridge belongs to the Ming building heritage of Beijing City.
 
 ## History
 Archives in Beijing City link Liulihe Bridge to Fangshan District. Liulihe Bridge grew alongside Beijing City and Fangshan District. Records for Liulihe Bridge place it in Fangshan District, Beijing City.

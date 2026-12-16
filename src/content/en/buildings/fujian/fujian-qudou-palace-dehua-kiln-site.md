@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Qudou Palace Dehua Kiln Site is located at 25.4465 N, 118.2869 E in Dehua County, Quanzhou City, Fujian Province. Qudou Palace Dehua Kiln Site preserves Industrial Heritage features in Dehua County. Qudou Palace Dehua Kiln Site joined the national list in 1988 near Quanzhou City. Records for Qudou Palace Dehua Kiln Site place it in Dehua County, Quanzhou City. Qudou Palace Dehua Kiln Site reflects Song-Ming building practice in Dehua County.
+Qudou Palace Dehua Kiln Site is a Song-Ming site in Dehua County, Quanzhou City, Fujian Province. Qudou Palace Dehua Kiln Site preserves Industrial Heritage features in Dehua County. Qudou Palace Dehua Kiln Site joined the national list in 1988 near Quanzhou City. Records for Qudou Palace Dehua Kiln Site place it in Dehua County, Quanzhou City. Qudou Palace Dehua Kiln Site reflects Song-Ming building practice in Dehua County.
 
 ## History
-Qudou Palace Dehua Kiln Site reflects Song-Ming life in Dehua County. Local records place Qudou Palace Dehua Kiln Site within Dehua County history. Qudou Palace Dehua Kiln Site grew alongside Quanzhou City and Dehua County. Qudou Palace Dehua Kiln Site lies within Fujian Province at 25.4465 N, 118.2869 E. Qudou Palace Dehua Kiln Site remains a site landmark in Dehua County, Quanzhou City.
+Qudou Palace Dehua Kiln Site reflects Song-Ming life in Dehua County. Local records place Qudou Palace Dehua Kiln Site within Dehua County history. Qudou Palace Dehua Kiln Site grew alongside Quanzhou City and Dehua County. Qudou Palace Dehua Kiln Site belongs to the Song-Ming site heritage of Fujian Province. Qudou Palace Dehua Kiln Site remains a site landmark in Dehua County, Quanzhou City.
 
 ## Architecture
 Qudou Palace Dehua Kiln Site in Dehua County shows site form from the Song-Ming era. Details of Qudou Palace Dehua Kiln Site show Industrial Heritage work in Dehua County. Qudou Palace Dehua Kiln Site sits in Dehua County with Industrial Heritage features. Qudou Palace Dehua Kiln Site is recorded as Song-Ming site in Dehua County.

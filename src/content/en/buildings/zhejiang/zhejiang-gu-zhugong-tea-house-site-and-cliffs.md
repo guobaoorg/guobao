@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Gu Zhugong Tea House Site and Cliffs represents Agricultural Heritage heritage in Changxing County, Huzhou City. Gu Zhugong Tea House Site and Cliffs preserves Agricultural Heritage features in Changxing County. Gu Zhugong Tea House Site and Cliffs joined the national list in 2006 near Huzhou City. Gu Zhugong Tea House Site and Cliffs reflects Tang-Song building practice in Changxing County.
+Gu Zhugong Tea House Site and Cliffs is a Tang-Song grotto recorded in Huzhou City. Gu Zhugong Tea House Site and Cliffs preserves Agricultural Heritage features in Changxing County. Gu Zhugong Tea House Site and Cliffs joined the national list in 2006 near Huzhou City. Gu Zhugong Tea House Site and Cliffs reflects Tang-Song building practice in Changxing County.
 
 ## History
 Archives in Huzhou City link Gu Zhugong Tea House Site and Cliffs to Changxing County. Records for Gu Zhugong Tea House Site and Cliffs place it in Changxing County, Huzhou City.

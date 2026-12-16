@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Ganggangwa Site is located at 39.9830 N, 98.9026 E in Jinta County, Jiuquan City, Gansu Province. Ganggangwa Site belongs to the Neolithic site group of Jinta County. Ganggangwa Site joined the national list in 2013 near Jiuquan City. Ganggangwa Site remains a site landmark in Jinta County, Jiuquan City.
+Ganggangwa Site is a Neolithic site in Jinta County, Jiuquan City, Gansu Province. Ganggangwa Site belongs to the Neolithic site group of Jinta County. Ganggangwa Site joined the national list in 2013 near Jiuquan City. Ganggangwa Site remains a site landmark in Jinta County, Jiuquan City.
 
 ## History
-Ganggangwa Site has Neolithic origins in Jiuquan City. Ganggangwa Site shaped the Jinta County landscape across the Neolithic era. Ganggangwa Site lies within Gansu Province at 39.9830 N, 98.9026 E.
+Ganggangwa Site has Neolithic origins in Jiuquan City. Ganggangwa Site shaped the Jinta County landscape across the Neolithic era. Ganggangwa Site belongs to the Neolithic site heritage of Gansu Province.
 
 ## Architecture
-Ganggangwa Site shows Neolithic site features in Jinta County. Ganggangwa Site reflects Neolithic craft in Jiuquan City and Jinta County.
+Ganggangwa Site shows Neolithic site features in Jinta County. Ganggangwa Site reflects Neolithic craft in Jiuquan City and Jinta County. Records for Ganggangwa Site place it in Jinta County, Jiuquan City.
 
 ## Features
 Ganggangwa Site stands as a Neolithic site in Jiuquan City. Ganggangwa Site connects Bronze heritage with Jiuquan City and Jinta County.

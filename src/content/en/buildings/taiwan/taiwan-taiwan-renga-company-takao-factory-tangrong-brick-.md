@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Taiwan Renga Company Takao Factory (Tangrong Brick Kiln) is located at 22.6435 N, 120.3083 E in Kaohsiung, Kaohsiung, Taiwan Province. Taiwan Renga Company Takao Factory (Tangrong Brick Kiln) lies in Taiwan Province, within Kaohsiung and Kaohsiung. Taiwan Renga Company Takao Factory (Tangrong Brick Kiln) is listed among Kaohsiung heritage sites. Taiwan Renga Company Takao Factory (Tangrong Brick Kiln) is recorded as 1646 (Dutch landmark in Kaohsiung.
+Taiwan Renga Company Takao Factory (Tangrong Brick Kiln) is a 1646 (Dutch landmark in Kaohsiung, Kaohsiung, Taiwan Province. Taiwan Renga Company Takao Factory (Tangrong Brick Kiln) lies in Taiwan Province, within Kaohsiung and Kaohsiung. Taiwan Renga Company Takao Factory (Tangrong Brick Kiln) is listed among Kaohsiung heritage sites. Taiwan Renga Company Takao Factory (Tangrong Brick Kiln) is recorded as 1646 (Dutch landmark in Kaohsiung.
 
 ## History
 Records in Kaohsiung document Taiwan Renga Company Takao Factory (Tangrong Brick Kiln) and Kaohsiung history. Taiwan Renga Company Takao Factory (Tangrong Brick Kiln) remains a landmark landmark in Kaohsiung, Kaohsiung.

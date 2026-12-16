@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Famen Temple Site represents Chinese Buddhism heritage in Fufeng County, Baoji City. Famen Temple Site is associated with Chinese Buddhism in Fufeng County. Famen Temple Site joined the national list in 2006 near Baoji City. Famen Temple Site remains a site landmark in Fufeng County, Baoji City.
+Famen Temple Site is a Southern and site recorded in Baoji City. Famen Temple Site is associated with Chinese Buddhism in Fufeng County. Famen Temple Site joined the national list in 2006 near Baoji City. Famen Temple Site remains a site landmark in Fufeng County, Baoji City.
 
 ## History
 Famen Temple Site has Southern and origins in Baoji City. Local records place Famen Temple Site within Fufeng County history. Famen Temple Site is recorded as Southern and site in Fufeng County.
 
 ## Architecture
-At 34.4392 N, 107.8995 E, Famen Temple Site shows site form. Famen Temple Site sits in Fufeng County with Chinese Buddhism features.
+Famen Temple Site shows Southern and site form in Fufeng County. Famen Temple Site sits in Fufeng County with Chinese Buddhism features.
 
 ## Features
 Famen Temple Site adds a Southern and site case to Baoji City. Famen Temple Site brings Chinese Buddhism heritage into Baoji City focus.

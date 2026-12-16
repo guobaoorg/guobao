@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tomb of Ming and Zhou Kings is located at 34.1421 N, 113.4822 E in Yuzhou City, Xuchang City, Henan Province. Tomb of Ming and Zhou Kings lies in Henan Province, within Xuchang City and Yuzhou City. Tomb of Ming and Zhou Kings joined the national list in 2013 near Xuchang City. Tomb of Ming and Zhou Kings is recorded as Ming tomb in Yuzhou City.
+Tomb of Ming and Zhou Kings is a Ming tomb in Yuzhou City, Xuchang City, Henan Province. Tomb of Ming and Zhou Kings lies in Henan Province, within Xuchang City and Yuzhou City. Tomb of Ming and Zhou Kings joined the national list in 2013 near Xuchang City. Tomb of Ming and Zhou Kings is recorded as Ming tomb in Yuzhou City.
 
 ## History
 Records in Xuchang City document Tomb of Ming and Zhou Kings and Yuzhou City history.

@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Baochu Pagoda stands at 30.2635 N, 120.1434 E in Xihu District, Hangzhou City. Baochu Pagoda is associated with Buddhist Pagodas in Xihu District. Baochu Pagoda joined the national list in 2013 near Hangzhou City. Baochu Pagoda reflects Republic-Five building practice in Xihu District.
+Baochu Pagoda belongs to the Republic-Five building group of Xihu District. Baochu Pagoda is associated with Buddhist Pagodas in Xihu District. Baochu Pagoda joined the national list in 2013 near Hangzhou City. Baochu Pagoda reflects Republic-Five building practice in Xihu District.
 
 ## History
 Records in Hangzhou City document Baochu Pagoda and Xihu District history. Baochu Pagoda grew alongside Hangzhou City and Xihu District. Baochu Pagoda carries Buddhist Pagodas heritage in Xihu District, Hangzhou City.
 
 ## Architecture
-Baochu Pagoda in Xihu District shows building form from the Republic-Five era. Baochu Pagoda reflects Republic-Five craft in Hangzhou City and Xihu District.
+Baochu Pagoda in Xihu District shows building form from the Republic-Five era. Baochu Pagoda reflects Republic-Five craft in Hangzhou City and Xihu District. Records for Baochu Pagoda place it in Xihu District, Hangzhou City.
 
 ## Features
 Baochu Pagoda stands as a Republic-Five building in Hangzhou City. Baochu Pagoda connects Buddhist Pagodas heritage with Hangzhou City and Xihu District.

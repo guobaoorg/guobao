@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Hejiang Cliff Tomb Group stands at 28.8145 N, 105.8276 E in Hejiang County, Luzhou City. Hejiang Cliff Tomb Group is associated with Stone Carving in Hejiang County. Hejiang Cliff Tomb Group joined the national list in 2013 near Luzhou City. Hejiang Cliff Tomb Group and Luzhou City heritage groups share Stone Carving links.
+Hejiang Cliff Tomb Group belongs to the Eastern Han tomb group of Hejiang County. Hejiang Cliff Tomb Group is associated with Stone Carving in Hejiang County. Hejiang Cliff Tomb Group joined the national list in 2013 near Luzhou City. Hejiang Cliff Tomb Group and Luzhou City heritage groups share Stone Carving links.
 
 ## History
 Hejiang Cliff Tomb Group reflects Eastern Han life in Hejiang County. Hejiang Cliff Tomb Group grew alongside Luzhou City and Hejiang County.
 
 ## Architecture
-At 28.8145 N, 105.8276 E, Hejiang Cliff Tomb Group shows tomb form. Hejiang Cliff Tomb Group reflects Eastern Han craft in Luzhou City and Hejiang County.
+Hejiang Cliff Tomb Group shows Eastern Han tomb form in Hejiang County. Hejiang Cliff Tomb Group reflects Eastern Han craft in Luzhou City and Hejiang County.
 
 ## Features
 Hejiang Cliff Tomb Group connects Stone Carving practice with Hejiang County. Hejiang Cliff Tomb Group brings Stone Carving heritage into Luzhou City focus.

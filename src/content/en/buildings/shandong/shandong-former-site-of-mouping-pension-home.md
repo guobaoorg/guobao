@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Mouping Pension Home stands at 37.3835 N, 121.6067 E in Mouping District, Yantai City. Former Site of Mouping Pension Home belongs to the 1933 landmark group of Mouping District. Former Site of Mouping Pension Home joined the national list in 2019 near Yantai City. Former Site of Mouping Pension Home carries Brick and heritage in Mouping District, Yantai City.
+Former Site of Mouping Pension Home belongs to the 1933 landmark group of Mouping District. Former Site of Mouping Pension Home is part of Brick and heritage in Yantai City. Former Site of Mouping Pension Home joined the national list in 2019 near Yantai City. Former Site of Mouping Pension Home carries Brick and heritage in Mouping District, Yantai City.
 
 ## History
 Former Site of Mouping Pension Home in Mouping District spans the 1933 era. Former Site of Mouping Pension Home and Yantai City heritage groups share Brick and links.
 
 ## Architecture
-At 37.3835 N, 121.6067 E, Former Site of Mouping Pension Home shows landmark form.
+Former Site of Mouping Pension Home shows 1933 landmark form in Mouping District. Former Site of Mouping Pension Home remains a landmark landmark in Mouping District, Yantai City.
 
 ## Features
 Former Site of Mouping Pension Home adds a 1933 landmark case to Yantai City.

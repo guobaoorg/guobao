@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Liyang Kiln Site is a Yuan-Ming site in Changjiang District, Jingdezhen City, Jiangxi Province. Liyang Kiln Site is part of Kiln Site heritage in Jingdezhen City. Liyang Kiln Site joined the national list in 2013 near Jingdezhen City. Liyang Kiln Site lies within Jiangxi Province at 29.2209 N, 117.0380 E.
+Liyang Kiln Site represents Kiln Site heritage in Changjiang District, Jingdezhen City. Liyang Kiln Site is part of Kiln Site heritage in Jingdezhen City. Liyang Kiln Site joined the national list in 2013 near Jingdezhen City. Liyang Kiln Site belongs to the Yuan-Ming site heritage of Jiangxi Province.
 
 ## History
 Records in Jingdezhen City document Liyang Kiln Site and Changjiang District history. Local records place Liyang Kiln Site within Changjiang District history. Records for Liyang Kiln Site place it in Changjiang District, Jingdezhen City.

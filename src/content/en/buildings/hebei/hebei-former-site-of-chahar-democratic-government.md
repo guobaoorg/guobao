@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Chahar Democratic Government is located at 40.6072 N, 115.0929 E in Xuanhua District, Zhangjiakou City, Hebei Province. Former Site of Chahar Democratic Government preserves Revolutionary Site features in Xuanhua District. Former Site of Chahar Democratic Government joined the national list in 2013 near Zhangjiakou City. Former Site of Chahar Democratic Government and Zhangjiakou City heritage groups share Revolutionary Site links.
+Former Site of Chahar Democratic Government is a Republic landmark in Xuanhua District, Zhangjiakou City, Hebei Province. Former Site of Chahar Democratic Government preserves Revolutionary Site features in Xuanhua District. Former Site of Chahar Democratic Government joined the national list in 2013 near Zhangjiakou City. Former Site of Chahar Democratic Government and Zhangjiakou City heritage groups share Revolutionary Site links.
 
 ## History
 Former Site of Chahar Democratic Government in Xuanhua District spans the Republic era. Former Site of Chahar Democratic Government remains a landmark landmark in Xuanhua District, Zhangjiakou City.
 
 ## Architecture
-At 40.6072 N, 115.0929 E, Former Site of Chahar Democratic Government shows landmark form.
+Former Site of Chahar Democratic Government shows Republic landmark form in Xuanhua District. Former Site of Chahar Democratic Government belongs to the Republic landmark heritage of Hebei Province.
 
 ## Features
 Former Site of Chahar Democratic Government connects Revolutionary Site practice with Xuanhua District.

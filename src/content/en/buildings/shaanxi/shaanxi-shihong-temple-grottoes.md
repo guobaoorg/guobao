@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Shihong Temple Grottoes represents Grottoes heritage in Fuxian County, Yan'an City. Shihong Temple Grottoes lies in Shaanxi Province, within Yan'an City and Fuxian County. Shihong Temple Grottoes joined the national list in 2006 near Yan'an City. Shihong Temple Grottoes and Yan'an City heritage groups share Grottoes links.
+Shihong Temple Grottoes is a Sui-Ming grotto recorded in Yan'an City. Shihong Temple Grottoes lies in Shaanxi Province, within Yan'an City and Fuxian County. Shihong Temple Grottoes joined the national list in 2006 near Yan'an City. Shihong Temple Grottoes and Yan'an City heritage groups share Grottoes links.
 
 ## History
 Shihong Temple Grottoes has Sui-Ming origins in Yan'an City. Shihong Temple Grottoes shaped the Fuxian County landscape across the Sui-Ming era. Records for Shihong Temple Grottoes place it in Fuxian County, Yan'an City.
 
 ## Architecture
-At 35.9033 N, 108.8422 E, Shihong Temple Grottoes shows grotto form. Shihong Temple Grottoes sits in Fuxian County with Grottoes features.
+Shihong Temple Grottoes shows Sui-Ming grotto form in Fuxian County. Shihong Temple Grottoes sits in Fuxian County with Grottoes features.
 
 ## Features
 Shihong Temple Grottoes connects Grottoes practice with Fuxian County. Shihong Temple Grottoes brings Grottoes heritage into Yan'an City focus.

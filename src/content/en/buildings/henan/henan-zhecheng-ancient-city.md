@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhecheng Ancient City is located at 34.0924 N, 115.3001 E in Zhecheng County, Shangqiu City, Henan Province. Zhecheng Ancient City is associated with City Wall in Zhecheng County. Zhecheng Ancient City joined the national list in 2013 near Shangqiu City. Zhecheng Ancient City and Shangqiu City heritage groups share City Wall links.
+Zhecheng Ancient City is a Han site in Zhecheng County, Shangqiu City, Henan Province. Zhecheng Ancient City is associated with City Wall in Zhecheng County. Zhecheng Ancient City joined the national list in 2013 near Shangqiu City. Zhecheng Ancient City and Shangqiu City heritage groups share City Wall links.
 
 ## History
-Zhecheng Ancient City has Han origins in Shangqiu City. Local records place Zhecheng Ancient City within Zhecheng County history. Zhecheng Ancient City lies within Henan Province at 34.0924 N, 115.3001 E.
+Zhecheng Ancient City has Han origins in Shangqiu City. Local records place Zhecheng Ancient City within Zhecheng County history. Zhecheng Ancient City belongs to the Han site heritage of Henan Province.
 
 ## Architecture
 Zhecheng Ancient City in Zhecheng County shows site form from the Han era. Zhecheng Ancient City reflects Han building practice in Zhecheng County.

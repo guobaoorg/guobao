@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Kaihua Temple Pagoda is a Jin-Ming building in Yuanshi County, Shijiazhuang City, Hebei Province. Kaihua Temple Pagoda is associated with Dense-eave Style in Yuanshi County. Kaihua Temple Pagoda joined the national list in 2013 near Shijiazhuang City. Kaihua Temple Pagoda carries Dense-eave Style heritage in Yuanshi County, Shijiazhuang City.
+Kaihua Temple Pagoda represents Dense-eave Style heritage in Yuanshi County, Shijiazhuang City. Kaihua Temple Pagoda is associated with Dense-eave Style in Yuanshi County. Kaihua Temple Pagoda joined the national list in 2013 near Shijiazhuang City. Kaihua Temple Pagoda carries Dense-eave Style heritage in Yuanshi County, Shijiazhuang City.
 
 ## History
-Kaihua Temple Pagoda in Yuanshi County spans the Jin-Ming era. Kaihua Temple Pagoda shaped the Yuanshi County landscape across the Jin-Ming era. Kaihua Temple Pagoda lies within Hebei Province at 37.7457 N, 114.5100 E.
+Kaihua Temple Pagoda in Yuanshi County spans the Jin-Ming era. Kaihua Temple Pagoda shaped the Yuanshi County landscape across the Jin-Ming era. Kaihua Temple Pagoda belongs to the Jin-Ming building heritage of Hebei Province.
 
 ## Architecture
 Kaihua Temple Pagoda in Yuanshi County shows building form from the Jin-Ming era.

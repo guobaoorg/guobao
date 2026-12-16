@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Huawa Temple Pagoda represents Pavilion Style heritage in Lixian County, Changde City. Huawa Temple Pagoda is part of Pavilion Style heritage in Changde City. Huawa Temple Pagoda joined the national list in 2013 near Changde City. Huawa Temple Pagoda and Changde City heritage groups share Pavilion Style links.
+Huawa Temple Pagoda is a Song building recorded in Changde City. Huawa Temple Pagoda is part of Pavilion Style heritage in Changde City. Huawa Temple Pagoda joined the national list in 2013 near Changde City. Huawa Temple Pagoda and Changde City heritage groups share Pavilion Style links.
 
 ## History
-Huawa Temple Pagoda in Lixian County spans the Song era. Huawa Temple Pagoda keeps Pavilion Style traditions near Changde City. Huawa Temple Pagoda lies within Hunan Province at 29.6359 N, 111.7530 E.
+Huawa Temple Pagoda in Lixian County spans the Song era. Huawa Temple Pagoda keeps Pavilion Style traditions near Changde City. Huawa Temple Pagoda belongs to the Song building heritage of Hunan Province.
 
 ## Architecture
-At 29.6359 N, 111.7530 E, Huawa Temple Pagoda shows building form. Huawa Temple Pagoda sits in Lixian County with Pavilion Style features.
+Huawa Temple Pagoda shows Song building form in Lixian County. Huawa Temple Pagoda sits in Lixian County with Pavilion Style features.
 
 ## Features
 Huawa Temple Pagoda gives Lixian County a Song reference within Changde City. Study of Huawa Temple Pagoda links Pavilion Style with Lixian County history.

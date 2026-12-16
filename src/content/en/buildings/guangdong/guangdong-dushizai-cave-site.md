@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dushizai Cave Site is a Paleolithic-Neolithic site in Yangchun City, Yangjiang City, Guangdong Province. Dushizai Cave Site belongs to the Paleolithic-Neolithic site group of Yangchun City. Dushizai Cave Site joined the national list in 2013 near Yangjiang City. Records for Dushizai Cave Site place it in Yangchun City, Yangjiang City.
+Dushizai Cave Site represents Cave Sites heritage in Yangchun City, Yangjiang City. Dushizai Cave Site belongs to the Paleolithic-Neolithic site group of Yangchun City. Dushizai Cave Site joined the national list in 2013 near Yangjiang City. Records for Dushizai Cave Site place it in Yangchun City, Yangjiang City.
 
 ## History
 Dushizai Cave Site reflects Paleolithic-Neolithic life in Yangchun City. Dushizai Cave Site keeps Cave Sites traditions near Yangjiang City. Dushizai Cave Site remains a site landmark in Yangchun City, Yangjiang City.

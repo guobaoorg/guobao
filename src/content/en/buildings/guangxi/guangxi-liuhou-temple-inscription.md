@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Liuhou Temple Inscription represents Stele Inscription heritage in Liubei District, Liuzhou City. Liuhou Temple Inscription lies in Guangxi Zhuang Autonomous Region, within Liuzhou City and Liubei District. Liuhou Temple Inscription joined the national list in 2006 near Liuzhou City. Liuhou Temple Inscription reflects Republic building practice in Liubei District.
+Liuhou Temple Inscription is a Republic grotto recorded in Liuzhou City. Liuhou Temple Inscription lies in Guangxi Zhuang Autonomous Region, within Liuzhou City and Liubei District. Liuhou Temple Inscription joined the national list in 2006 near Liuzhou City. Liuhou Temple Inscription reflects Republic building practice in Liubei District.
 
 ## History
 Archives in Liuzhou City link Liuhou Temple Inscription to Liubei District. Liuhou Temple Inscription grew alongside Liuzhou City and Liubei District. Liuhou Temple Inscription remains a grotto landmark in Liubei District, Liuzhou City.

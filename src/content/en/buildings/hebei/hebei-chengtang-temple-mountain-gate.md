@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chengtang Temple Mountain Gate stands at 36.5918 N, 113.7301 E in Shexian County, Handan City. Chengtang Temple Mountain Gate lies in Hebei Province, within Handan City and Shexian County. Chengtang Temple Mountain Gate joined the national list in 2006 near Handan City. Chengtang Temple Mountain Gate lies within Hebei Province at 36.5918 N, 113.7301 E.
+Chengtang Temple Mountain Gate belongs to the Jin building group of Shexian County. Chengtang Temple Mountain Gate lies in Hebei Province, within Handan City and Shexian County. Chengtang Temple Mountain Gate joined the national list in 2006 near Handan City. Chengtang Temple Mountain Gate belongs to the Jin building heritage of Hebei Province.
 
 ## History
 Chengtang Temple Mountain Gate in Shexian County spans the Jin era. Chengtang Temple Mountain Gate grew alongside Handan City and Shexian County.

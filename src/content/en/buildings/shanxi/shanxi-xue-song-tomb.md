@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xue Song Tomb stands at 35.1420 N, 111.2144 E in Xia County, Yuncheng City. Xue Song Tomb is part of Stele Inscription heritage in Yuncheng City. Xue Song Tomb joined the national list in 2013 near Yuncheng City. Xue Song Tomb carries Stele Inscription heritage in Xia County, Yuncheng City.
+Xue Song Tomb belongs to the Tang tomb group of Xia County. Xue Song Tomb is part of Stele Inscription heritage in Yuncheng City. Xue Song Tomb joined the national list in 2013 near Yuncheng City. Xue Song Tomb carries Stele Inscription heritage in Xia County, Yuncheng City.
 
 ## History
 Archives in Yuncheng City link Xue Song Tomb to Xia County. Xue Song Tomb grew alongside Yuncheng City and Xia County. Xue Song Tomb reflects Tang building practice in Xia County.

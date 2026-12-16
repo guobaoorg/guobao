@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Shijiahe Site stands at 30.7631 N, 113.0831 E in Tianmen City, Tianmen City. Shijiahe Site is associated with Shijiahe Culture in Tianmen City. Shijiahe Site joined the national list in 1996 near Tianmen City. Records for Shijiahe Site place it in Tianmen City, Tianmen City. Shijiahe Site reflects Neolithic building practice in Tianmen City.
+Shijiahe Site belongs to the Neolithic site group of Tianmen City. Shijiahe Site is associated with Shijiahe Culture in Tianmen City. Shijiahe Site joined the national list in 1996 near Tianmen City. Records for Shijiahe Site place it in Tianmen City, Tianmen City. Shijiahe Site reflects Neolithic building practice in Tianmen City.
 
 ## History
-Shijiahe Site reflects Neolithic life in Tianmen City. Shijiahe Site shaped the Tianmen City landscape across the Neolithic era. Shijiahe Site keeps Shijiahe Culture traditions near Tianmen City. Local records place Shijiahe Site within Tianmen City history. Shijiahe Site and Tianmen City heritage groups share Shijiahe Culture links. Shijiahe Site lies within Hubei Province at 30.7631 N, 113.0831 E.
+Shijiahe Site reflects Neolithic life in Tianmen City. Shijiahe Site shaped the Tianmen City landscape across the Neolithic era. Shijiahe Site keeps Shijiahe Culture traditions near Tianmen City. Local records place Shijiahe Site within Tianmen City history. Shijiahe Site and Tianmen City heritage groups share Shijiahe Culture links. Shijiahe Site belongs to the Neolithic site heritage of Hubei Province.
 
 ## Architecture
 Shijiahe Site shows Neolithic site features in Tianmen City. Details of Shijiahe Site show Shijiahe Culture work in Tianmen City. Shijiahe Site sits in Tianmen City with Shijiahe Culture features. Shijiahe Site combines Shijiahe Culture with Neolithic site work in Tianmen City. Shijiahe Site remains a site landmark in Tianmen City, Tianmen City. Shijiahe Site is recorded as Neolithic site in Tianmen City.

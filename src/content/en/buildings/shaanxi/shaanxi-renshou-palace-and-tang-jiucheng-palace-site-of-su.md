@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Renshou Palace and Tang Jiucheng Palace Site of Sui Dynasty is a Sui and site in Linyou County, Baoji City, Shaanxi Province. Renshou Palace and Tang Jiucheng Palace Site of Sui Dynasty belongs to the Sui and site group of Linyou County. Renshou Palace and Tang Jiucheng Palace Site of Sui Dynasty joined the national list in 1996 near Baoji City. Renshou Palace and Tang Jiucheng Palace Site of Sui Dynasty is recorded as Sui and site in Linyou County.
+Renshou Palace and Tang Jiucheng Palace Site of Sui Dynasty represents Imperial Architecture heritage in Linyou County, Baoji City. Renshou Palace and Tang Jiucheng Palace Site of Sui Dynasty belongs to the Sui and site group of Linyou County. Renshou Palace and Tang Jiucheng Palace Site of Sui Dynasty joined the national list in 1996 near Baoji City. Renshou Palace and Tang Jiucheng Palace Site of Sui Dynasty is recorded as Sui and site in Linyou County.
 
 ## History
 Records in Baoji City document Renshou Palace and Tang Jiucheng Palace Site of Sui Dynasty and Linyou County history. Renshou Palace and Tang Jiucheng Palace Site of Sui Dynasty shaped the Linyou County landscape across the Sui and era. Renshou Palace and Tang Jiucheng Palace Site of Sui Dynasty and Baoji City heritage groups share Imperial Architecture links.

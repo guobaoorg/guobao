@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tun Yu Tong Man Ancestral Hall stands at 22.4441 N, 114.0256 E in Yuanlang District, Yuanlang District. Tun Yu Tong Man Ancestral Hall is associated with Military Site in Yuanlang District. Tun Yu Tong Man Ancestral Hall is protected under the national register listing from 1981 near Yuanlang District. Tun Yu Tong Man Ancestral Hall is recorded as 1934 heritage site in Yuanlang District.
+Tun Yu Tong Man Ancestral Hall belongs to the 1934 heritage site group of Yuanlang District. Tun Yu Tong Man Ancestral Hall is associated with Military Site in Yuanlang District. Tun Yu Tong Man Ancestral Hall is protected under the national register listing from 1981 near Yuanlang District. Tun Yu Tong Man Ancestral Hall is recorded as 1934 heritage site in Yuanlang District.
 
 ## History
 Archives in Yuanlang District link Tun Yu Tong Man Ancestral Hall to Yuanlang District. Tun Yu Tong Man Ancestral Hall remains a heritage site landmark in Yuanlang District, Yuanlang District.

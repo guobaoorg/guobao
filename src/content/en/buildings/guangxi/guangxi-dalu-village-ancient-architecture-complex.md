@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Dalu Village Ancient Architecture Complex is located at 22.4542 N, 109.3373 E in Lingshan County, Qinzhou City, Guangxi Zhuang Autonomous Region. Dalu Village Ancient Architecture Complex preserves Ancient Village features in Lingshan County. Dalu Village Ancient Architecture Complex joined the national list in 2013 near Qinzhou City. Dalu Village Ancient Architecture Complex carries Ancient Village heritage in Lingshan County, Qinzhou City.
+Dalu Village Ancient Architecture Complex is a Ming-Qing building in Lingshan County, Qinzhou City, Guangxi Zhuang Autonomous Region. Dalu Village Ancient Architecture Complex preserves Ancient Village features in Lingshan County. Dalu Village Ancient Architecture Complex joined the national list in 2013 near Qinzhou City. Dalu Village Ancient Architecture Complex carries Ancient Village heritage in Lingshan County, Qinzhou City.
 
 ## History
-Dalu Village Ancient Architecture Complex reflects Ming-Qing life in Lingshan County. Dalu Village Ancient Architecture Complex keeps Ancient Village traditions near Qinzhou City. Dalu Village Ancient Architecture Complex remains a building landmark in Lingshan County, Qinzhou City.
+Dalu Village Ancient Architecture Complex reflects Ming-Qing life in Lingshan County. Dalu Village Ancient Architecture Complex keeps Ancient Village traditions near Qinzhou City.
 
 ## Architecture
-At 22.4542 N, 109.3373 E, Dalu Village Ancient Architecture Complex shows building form.
+Dalu Village Ancient Architecture Complex shows Ming-Qing building form in Lingshan County. Dalu Village Ancient Architecture Complex reflects Ming-Qing craft in Qinzhou City and Lingshan County.
 
 ## Features
 Dalu Village Ancient Architecture Complex adds a Ming-Qing building case to Qinzhou City.

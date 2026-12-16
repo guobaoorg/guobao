@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yu Family Stele Archway is a Qing building in Lixian County, Changde City, Hunan Province. Yu Family Stele Archway preserves Archway Architecture features in Lixian County. Yu Family Stele Archway joined the national list in 2006 near Changde City. Yu Family Stele Archway lies within Hunan Province at 29.6939 N, 111.7058 E.
+Yu Family Stele Archway represents Archway Architecture heritage in Lixian County, Changde City. Yu Family Stele Archway preserves Archway Architecture features in Lixian County. Yu Family Stele Archway joined the national list in 2006 near Changde City. Yu Family Stele Archway belongs to the Qing building heritage of Hunan Province.
 
 ## History
 Archives in Changde City link Yu Family Stele Archway to Lixian County. Yu Family Stele Archway keeps Archway Architecture traditions near Changde City.

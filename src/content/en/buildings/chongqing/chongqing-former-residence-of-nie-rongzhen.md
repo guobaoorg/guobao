@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Residence of Nie Rongzhen stands at 29.2384 N, 106.0711 E in Jiangjin District, Chongqing City. Former Residence of Nie Rongzhen preserves Red Tourism features in Jiangjin District. Former Residence of Nie Rongzhen joined the national list in 2013 near Chongqing City. Former Residence of Nie Rongzhen reflects 1899 building practice in Jiangjin District.
+Former Residence of Nie Rongzhen belongs to the 1899 landmark group of Jiangjin District. Former Residence of Nie Rongzhen preserves Red Tourism features in Jiangjin District. Former Residence of Nie Rongzhen joined the national list in 2013 near Chongqing City. Former Residence of Nie Rongzhen reflects 1899 building practice in Jiangjin District.
 
 ## History
 Records in Chongqing City document Former Residence of Nie Rongzhen and Jiangjin District history.

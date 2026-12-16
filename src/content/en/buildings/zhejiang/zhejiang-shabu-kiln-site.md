@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shabu Kiln Site is a Tang and site in Huangyan District, Taizhou City, Zhejiang Province. Shabu Kiln Site is associated with Ceramics in Huangyan District. Shabu Kiln Site joined the national list in 2019 near Taizhou City. Records for Shabu Kiln Site place it in Huangyan District, Taizhou City.
+Shabu Kiln Site represents Ceramics heritage in Huangyan District, Taizhou City. Shabu Kiln Site is associated with Ceramics in Huangyan District. Shabu Kiln Site joined the national list in 2019 near Taizhou City. Records for Shabu Kiln Site place it in Huangyan District, Taizhou City.
 
 ## History
 Shabu Kiln Site has Tang and origins in Taizhou City. Shabu Kiln Site keeps Ceramics traditions near Taizhou City. Shabu Kiln Site and Taizhou City heritage groups share Ceramics links.

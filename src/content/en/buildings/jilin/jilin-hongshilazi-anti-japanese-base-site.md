@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Hongshilazi Anti Japanese Base Site stands at 42.9437 N, 126.0543 E in Panshi City, Jilin City. Hongshilazi Anti Japanese Base Site is associated with Revolutionary Site in Panshi City. Hongshilazi Anti Japanese Base Site joined the national list in 2019 near Jilin City. Hongshilazi Anti Japanese Base Site is recorded as 1932—1933 landmark in Panshi City.
+Hongshilazi Anti Japanese Base Site belongs to the 1932—1933 landmark group of Panshi City. Hongshilazi Anti Japanese Base Site is associated with Revolutionary Site in Panshi City. Hongshilazi Anti Japanese Base Site joined the national list in 2019 near Jilin City. Hongshilazi Anti Japanese Base Site is recorded as 1932—1933 landmark in Panshi City.
 
 ## History
 Records in Jilin City document Hongshilazi Anti Japanese Base Site and Panshi City history. Records for Hongshilazi Anti Japanese Base Site place it in Panshi City, Jilin City.
 
 ## Architecture
-At 42.9437 N, 126.0543 E, Hongshilazi Anti Japanese Base Site shows landmark form. Hongshilazi Anti Japanese Base Site remains a landmark landmark in Panshi City, Jilin City.
+Hongshilazi Anti Japanese Base Site shows 1932—1933 landmark form in Panshi City. Details of Hongshilazi Anti Japanese Base Site show Revolutionary Site work in Panshi City.
 
 ## Features
 Hongshilazi Anti Japanese Base Site stands as a 1932—1933 landmark in Jilin City.

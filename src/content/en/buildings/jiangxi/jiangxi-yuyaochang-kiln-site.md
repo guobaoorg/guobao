@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yuyaochang Kiln Site stands at 29.2960 N, 117.2023 E in Changjiang District, Jingdezhen City. Yuyaochang Kiln Site lies in Jiangxi Province, within Jingdezhen City and Changjiang District. Yuyaochang Kiln Site joined the national list in 2006 near Jingdezhen City. Yuyaochang Kiln Site carries Imperial Architecture heritage in Changjiang District, Jingdezhen City.
+Yuyaochang Kiln Site belongs to the Ming-Qing site group of Changjiang District. Yuyaochang Kiln Site lies in Jiangxi Province, within Jingdezhen City and Changjiang District. Yuyaochang Kiln Site joined the national list in 2006 near Jingdezhen City. Yuyaochang Kiln Site carries Imperial Architecture heritage in Changjiang District, Jingdezhen City.
 
 ## History
 Yuyaochang Kiln Site has Ming-Qing origins in Jingdezhen City. Yuyaochang Kiln Site keeps Imperial Architecture traditions near Jingdezhen City. Yuyaochang Kiln Site and Jingdezhen City heritage groups share Imperial Architecture links.

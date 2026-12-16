@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Da Bao Guang Pagoda represents Octagonal heritage in Gan County, Ganzhou City. Da Bao Guang Pagoda is part of Octagonal heritage in Ganzhou City. Da Bao Guang Pagoda joined the national list in 2006 near Ganzhou City. Da Bao Guang Pagoda carries Octagonal heritage in Gan County, Ganzhou City.
+Da Bao Guang Pagoda is a Tang building recorded in Ganzhou City. Da Bao Guang Pagoda is part of Octagonal heritage in Ganzhou City. Da Bao Guang Pagoda joined the national list in 2006 near Ganzhou City. Da Bao Guang Pagoda carries Octagonal heritage in Gan County, Ganzhou City.
 
 ## History
 Archives in Ganzhou City link Da Bao Guang Pagoda to Gan County. Da Bao Guang Pagoda grew alongside Ganzhou City and Gan County. Da Bao Guang Pagoda and Ganzhou City heritage groups share Octagonal links.

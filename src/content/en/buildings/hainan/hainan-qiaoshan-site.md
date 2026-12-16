@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qiaoshan Site is located at 18.5077 N, 110.0332 E in Lingshui Li Autonomous County, Lingshui Li Autonomous County, Hainan Province. Qiaoshan Site lies in Hainan Province, within Lingshui Li Autonomous County and Lingshui Li Autonomous County. Qiaoshan Site joined the national list in 2019 near Lingshui Li Autonomous County. Qiaoshan Site and Lingshui Li Autonomous County heritage groups share Ancient Site links.
+Qiaoshan Site is a Neolithic site in Lingshui Li Autonomous County, Lingshui Li Autonomous County, Hainan Province. Qiaoshan Site lies in Hainan Province, within Lingshui Li Autonomous County and Lingshui Li Autonomous County. Qiaoshan Site joined the national list in 2019 near Lingshui Li Autonomous County. Qiaoshan Site and Lingshui Li Autonomous County heritage groups share Ancient Site links.
 
 ## History
 Archives in Lingshui Li Autonomous County link Qiaoshan Site to Lingshui Li Autonomous County.

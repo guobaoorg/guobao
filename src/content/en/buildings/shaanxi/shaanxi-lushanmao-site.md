@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Lushanmao Site stands at 36.6788 N, 109.4803 E in Baota District, Yan'an City. Lushanmao Site is associated with Settlements in Baota District. Lushanmao Site joined the national list in 2019 near Yan'an City. Records for Lushanmao Site place it in Baota District, Yan'an City.
+Lushanmao Site belongs to the Neolithic site group of Baota District. Lushanmao Site is associated with Settlements in Baota District. Lushanmao Site joined the national list in 2019 near Yan'an City. Records for Lushanmao Site place it in Baota District, Yan'an City.
 
 ## History
 Lushanmao Site has Neolithic origins in Yan'an City. Lushanmao Site shaped the Baota District landscape across the Neolithic era. Lushanmao Site reflects Neolithic building practice in Baota District.

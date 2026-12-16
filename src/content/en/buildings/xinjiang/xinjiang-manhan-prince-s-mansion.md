@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Manhan Prince's Mansion is located at 42.3155 N, 86.3952 E in Hejing County, Bayingolin Mongolian Autonomous Prefecture, Xinjiang Uygur Autonomous Region. Manhan Prince's Mansion is part of Ethnic Minorities heritage in Bayingolin Mongolian Autonomous Prefecture. Manhan Prince's Mansion joined the national list in 2013 near Bayingolin Mongolian Autonomous Prefecture. Manhan Prince's Mansion remains a landmark landmark in Hejing County, Bayingolin Mongolian Autonomous Prefecture.
+Manhan Prince's Mansion is a 1919 landmark in Hejing County, Bayingolin Mongolian Autonomous Prefecture, Xinjiang Uygur Autonomous Region. Manhan Prince's Mansion is part of Ethnic Minorities heritage in Bayingolin Mongolian Autonomous Prefecture. Manhan Prince's Mansion joined the national list in 2013 near Bayingolin Mongolian Autonomous Prefecture. Manhan Prince's Mansion remains a landmark landmark in Hejing County, Bayingolin Mongolian Autonomous Prefecture.
 
 ## History
 Manhan Prince's Mansion has 1919 origins in Bayingolin Mongolian Autonomous Prefecture. Manhan Prince's Mansion grew alongside Bayingolin Mongolian Autonomous Prefecture and Hejing County.

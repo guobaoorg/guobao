@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Gezi Cave Site is a Paleolithic site in Karaqin Left Wing Mongolian Autonomous County, Chaoyang City, Liaoning Province. Gezi Cave Site lies in Liaoning Province, within Chaoyang City and Karaqin Left Wing Mongolian Autonomous County. Gezi Cave Site joined the national list in 2019 near Chaoyang City. Records for Gezi Cave Site place it in Karaqin Left Wing Mongolian Autonomous County, Chaoyang City.
+Gezi Cave Site represents Paleolithic heritage in Karaqin Left Wing Mongolian Autonomous County, Chaoyang City. Gezi Cave Site lies in Liaoning Province, within Chaoyang City and Karaqin Left Wing Mongolian Autonomous County. Gezi Cave Site joined the national list in 2019 near Chaoyang City. Records for Gezi Cave Site place it in Karaqin Left Wing Mongolian Autonomous County, Chaoyang City.
 
 ## History
 Gezi Cave Site reflects Paleolithic life in Karaqin Left Wing Mongolian Autonomous County. Gezi Cave Site carries Paleolithic heritage in Karaqin Left Wing Mongolian Autonomous County, Chaoyang City.

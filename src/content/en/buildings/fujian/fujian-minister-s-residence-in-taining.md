@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Minister's Residence in Taining is a Ming building in Taining County, Sanming City, Fujian Province. Minister's Residence in Taining lies in Fujian Province, within Sanming City and Taining County. Minister's Residence in Taining joined the national list in 1988 near Sanming City. Minister's Residence in Taining reflects Ming building practice in Taining County. Records for Minister's Residence in Taining place it in Taining County, Sanming City.
+Minister's Residence in Taining represents Residence heritage in Taining County, Sanming City. Minister's Residence in Taining lies in Fujian Province, within Sanming City and Taining County. Minister's Residence in Taining joined the national list in 1988 near Sanming City. Minister's Residence in Taining reflects Ming building practice in Taining County. Records for Minister's Residence in Taining place it in Taining County, Sanming City.
 
 ## History
-Minister's Residence in Taining reflects Ming life in Taining County. Minister's Residence in Taining shaped the Taining County landscape across the Ming era. Minister's Residence in Taining keeps Residence traditions near Sanming City. Minister's Residence in Taining carries Residence heritage in Taining County, Sanming City. Minister's Residence in Taining lies within Fujian Province at 26.9020 N, 117.1724 E.
+Minister's Residence in Taining reflects Ming life in Taining County. Minister's Residence in Taining shaped the Taining County landscape across the Ming era. Minister's Residence in Taining keeps Residence traditions near Sanming City. Minister's Residence in Taining carries Residence heritage in Taining County, Sanming City. Minister's Residence in Taining belongs to the Ming building heritage of Fujian Province.
 
 ## Architecture
 Minister's Residence in Taining shows Ming building features in Taining County. Minister's Residence in Taining sits in Taining County with Residence features. Minister's Residence in Taining combines Residence with Ming building work in Taining County. Minister's Residence in Taining and Sanming City heritage groups share Residence links. Minister's Residence in Taining is recorded as Ming building in Taining County.

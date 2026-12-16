@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Cultural Celebrities in Xiangyang Lake represents Celebrity Former heritage in Xian'an District, Xianning City. Former Site of Cultural Celebrities in Xiangyang Lake lies in Hubei Province, within Xianning City and Xian'an District. Former Site of Cultural Celebrities in Xiangyang Lake joined the national list in 2013 near Xianning City. Former Site of Cultural Celebrities in Xiangyang Lake and Xianning City heritage groups share Celebrity Former links.
+Former Site of Cultural Celebrities in Xiangyang Lake is a Republic landmark recorded in Xianning City. Former Site of Cultural Celebrities in Xiangyang Lake lies in Hubei Province, within Xianning City and Xian'an District. Former Site of Cultural Celebrities in Xiangyang Lake joined the national list in 2013 near Xianning City. Former Site of Cultural Celebrities in Xiangyang Lake and Xianning City heritage groups share Celebrity Former links.
 
 ## History
 Records in Xianning City document Former Site of Cultural Celebrities in Xiangyang Lake and Xian'an District history. Former Site of Cultural Celebrities in Xiangyang Lake carries Celebrity Former heritage in Xian'an District, Xianning City.

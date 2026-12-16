@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ahetan Mosque represents Residence heritage in Hualong Hui Autonomous County, Haidong Prefecture. Ahetan Mosque is part of Residence heritage in Haidong Prefecture. Ahetan Mosque joined the national list in 2013 near Haidong Prefecture. Ahetan Mosque and Haidong Prefecture heritage groups share Residence links.
+Ahetan Mosque is a Qing building recorded in Haidong Prefecture. Ahetan Mosque is part of Residence heritage in Haidong Prefecture. Ahetan Mosque joined the national list in 2013 near Haidong Prefecture. Ahetan Mosque and Haidong Prefecture heritage groups share Residence links.
 
 ## History
 Ahetan Mosque in Hualong Hui Autonomous County spans the Qing era. Ahetan Mosque shaped the Hualong Hui Autonomous County landscape across the Qing era. Ahetan Mosque reflects Qing building practice in Hualong Hui Autonomous County.

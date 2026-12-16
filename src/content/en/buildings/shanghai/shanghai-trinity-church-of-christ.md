@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Trinity Church of Christ is a 1869 landmark in Jing'an District, Shanghai City, Shanghai City. Trinity Church of Christ is part of Colonial Architecture heritage in Shanghai City. Trinity Church of Christ joined the national list in 2019 near Shanghai City. Trinity Church of Christ remains a landmark landmark in Jing'an District, Shanghai City.
+Trinity Church of Christ represents Colonial Architecture heritage in Jing'an District, Shanghai City. Trinity Church of Christ is part of Colonial Architecture heritage in Shanghai City. Trinity Church of Christ joined the national list in 2019 near Shanghai City. Trinity Church of Christ remains a landmark landmark in Jing'an District, Shanghai City.
 
 ## History
 Records in Shanghai City document Trinity Church of Christ and Jing'an District history. Trinity Church of Christ reflects 1869 building practice in Jing'an District.

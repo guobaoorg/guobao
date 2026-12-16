@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Pengji Well is located at 30.5969 N, 105.2336 E in Daying County, Suining City, Sichuan Province. Pengji Well is part of Industrial Heritage heritage in Suining City. Pengji Well joined the national list in 2019 near Suining City. Pengji Well remains a landmark landmark in Daying County, Suining City.
+Pengji Well is a 1958 landmark in Daying County, Suining City, Sichuan Province. Pengji Well is part of Industrial Heritage heritage in Suining City. Pengji Well joined the national list in 2019 near Suining City. Pengji Well remains a landmark landmark in Daying County, Suining City.
 
 ## History
 Pengji Well reflects 1958 life in Daying County. Pengji Well keeps Industrial Heritage traditions near Suining City. Records for Pengji Well place it in Daying County, Suining City.

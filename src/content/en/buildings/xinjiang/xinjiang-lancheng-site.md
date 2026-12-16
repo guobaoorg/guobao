@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Lancheng Site represents Military Site heritage in Heshuo County, Bayingolin Mongolian Autonomous Prefecture. Lancheng Site is associated with Military Site in Heshuo County. Lancheng Site joined the national list in 2013 near Bayingolin Mongolian Autonomous Prefecture. Lancheng Site lies within Xinjiang Uygur Autonomous Region at 42.2672 N, 86.8615 E.
+Lancheng Site is a Tang site recorded in Bayingolin Mongolian Autonomous Prefecture. Lancheng Site is associated with Military Site in Heshuo County. Lancheng Site joined the national list in 2013 near Bayingolin Mongolian Autonomous Prefecture. Lancheng Site belongs to the Tang site heritage of Xinjiang Uygur Autonomous Region.
 
 ## History
 Lancheng Site has Tang origins in Bayingolin Mongolian Autonomous Prefecture. Local records place Lancheng Site within Heshuo County history. Lancheng Site carries Military Site heritage in Heshuo County, Bayingolin Mongolian Autonomous Prefecture.

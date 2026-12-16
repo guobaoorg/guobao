@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Song Jing Stele represents Stele Inscription heritage in Shahe City, Xingtai City. Song Jing Stele lies in Hebei Province, within Xingtai City and Shahe City. Song Jing Stele joined the national list in 2006 near Xingtai City. Song Jing Stele reflects Tang building practice in Shahe City.
+Song Jing Stele is a Tang grotto recorded in Xingtai City. Song Jing Stele lies in Hebei Province, within Xingtai City and Shahe City. Song Jing Stele joined the national list in 2006 near Xingtai City. Song Jing Stele reflects Tang building practice in Shahe City.
 
 ## History
 Archives in Xingtai City link Song Jing Stele to Shahe City. Song Jing Stele shaped the Shahe City landscape across the Tang era. Song Jing Stele remains a grotto landmark in Shahe City, Xingtai City.
 
 ## Architecture
-Song Jing Stele in Shahe City shows grotto form from the Tang era.
+Song Jing Stele in Shahe City shows grotto form from the Tang era. Song Jing Stele belongs to the Tang grotto heritage of Hebei Province.
 
 ## Features
 Song Jing Stele links Shahe City with Xingtai City history. Song Jing Stele connects Stele Inscription heritage with Xingtai City and Shahe City.

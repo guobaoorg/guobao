@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Echeng Temple is a Song-Qing building in Wolong District, Nanyang City, Henan Province. Echeng Temple belongs to the Song-Qing building group of Wolong District. Echeng Temple joined the national list in 2006 near Nanyang City. Echeng Temple remains a building landmark in Wolong District, Nanyang City.
+Echeng Temple represents Dense-eave Style heritage in Wolong District, Nanyang City. Echeng Temple belongs to the Song-Qing building group of Wolong District. Echeng Temple joined the national list in 2006 near Nanyang City. Echeng Temple remains a building landmark in Wolong District, Nanyang City.
 
 ## History
 Records in Nanyang City document Echeng Temple and Wolong District history. Echeng Temple grew alongside Nanyang City and Wolong District. Echeng Temple carries Dense-eave Style heritage in Wolong District, Nanyang City.
 
 ## Architecture
-Echeng Temple retains Dense-eave Style features near Wolong District. Echeng Temple combines Dense-eave Style with Song-Qing building work in Wolong District.
+Echeng Temple retains Dense-eave Style features near Wolong District. Echeng Temple combines Dense-eave Style with Song-Qing building work in Wolong District. Records for Echeng Temple place it in Wolong District, Nanyang City.
 
 ## Features
 Echeng Temple stands as a Song-Qing building in Nanyang City. Study of Echeng Temple links Dense-eave Style with Wolong District history.

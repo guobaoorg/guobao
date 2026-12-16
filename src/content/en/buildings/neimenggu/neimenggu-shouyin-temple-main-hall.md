@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shouyin Temple Main Hall stands at 42.7335 N, 121.8052 E in Hure Banner, Tongliao City. Shouyin Temple Main Hall belongs to the Qing building group of Hure Banner. Shouyin Temple Main Hall joined the national list in 2013 near Tongliao City. Shouyin Temple Main Hall carries Gable and heritage in Hure Banner, Tongliao City.
+Shouyin Temple Main Hall belongs to the Qing building group of Hure Banner. Shouyin Temple Main Hall is part of Gable and heritage in Tongliao City. Shouyin Temple Main Hall joined the national list in 2013 near Tongliao City. Shouyin Temple Main Hall carries Gable and heritage in Hure Banner, Tongliao City.
 
 ## History
 Shouyin Temple Main Hall has Qing origins in Tongliao City. Shouyin Temple Main Hall keeps Gable and traditions near Tongliao City. Shouyin Temple Main Hall and Tongliao City heritage groups share Gable and links.

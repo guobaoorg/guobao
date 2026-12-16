@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Early Industrial Relics of Kailuan Tangshan Mine is located at 39.6237 N, 118.1480 E in Lunan District, Tangshan City, Hebei Province. Early Industrial Relics of Kailuan Tangshan Mine preserves Industrial Heritage features in Lunan District. Early Industrial Relics of Kailuan Tangshan Mine joined the national list in 2013 near Tangshan City. Records for Early Industrial Relics of Kailuan Tangshan Mine place it in Lunan District, Tangshan City.
+Early Industrial Relics of Kailuan Tangshan Mine is a Qing landmark in Lunan District, Tangshan City, Hebei Province. Early Industrial Relics of Kailuan Tangshan Mine preserves Industrial Heritage features in Lunan District. Early Industrial Relics of Kailuan Tangshan Mine joined the national list in 2013 near Tangshan City. Records for Early Industrial Relics of Kailuan Tangshan Mine place it in Lunan District, Tangshan City.
 
 ## History
 Records in Tangshan City document Early Industrial Relics of Kailuan Tangshan Mine and Lunan District history. Early Industrial Relics of Kailuan Tangshan Mine reflects Qing building practice in Lunan District.

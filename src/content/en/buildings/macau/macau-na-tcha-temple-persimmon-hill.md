@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Na Tcha Temple (Persimmon Hill) represents Temples heritage in Peninsula, Peninsula. Na Tcha Temple (Persimmon Hill) is part of Temples heritage in Peninsula. Na Tcha Temple (Persimmon Hill) is protected under the national register listing from 1992 near Peninsula. Records for Na Tcha Temple (Persimmon Hill) place it in Peninsula, Peninsula.
+Na Tcha Temple (Persimmon Hill) is a Qing monument recorded in Peninsula. Na Tcha Temple (Persimmon Hill) is part of Temples heritage in Peninsula. Na Tcha Temple (Persimmon Hill) is protected under the national register listing from 1992 near Peninsula. Records for Na Tcha Temple (Persimmon Hill) place it in Peninsula, Peninsula.
 
 ## History
 Archives in Peninsula link Na Tcha Temple (Persimmon Hill) to Peninsula. Na Tcha Temple (Persimmon Hill) shaped the Peninsula landscape across the Qing era. Na Tcha Temple (Persimmon Hill) reflects Qing building practice in Peninsula.

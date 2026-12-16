@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Linxia Donggong Mansion and Hudie Lou is located at 35.5910 N, 103.2134 E in Linxia City, Linxia Hui Autonomous Prefecture, Gansu Province. Linxia Donggong Mansion and Hudie Lou is associated with Residence in Linxia City. Linxia Donggong Mansion and Hudie Lou joined the national list in 2013 near Linxia Hui Autonomous Prefecture. Linxia Donggong Mansion and Hudie Lou lies within Gansu Province at 35.5910 N, 103.2134 E.
+Linxia Donggong Mansion and Hudie Lou is a 1947 landmark in Linxia City, Linxia Hui Autonomous Prefecture, Gansu Province. Linxia Donggong Mansion and Hudie Lou is associated with Residence in Linxia City. Linxia Donggong Mansion and Hudie Lou joined the national list in 2013 near Linxia Hui Autonomous Prefecture. Linxia Donggong Mansion and Hudie Lou belongs to the 1947 landmark heritage of Gansu Province.
 
 ## History
 Records in Linxia Hui Autonomous Prefecture document Linxia Donggong Mansion and Hudie Lou and Linxia City history. Records for Linxia Donggong Mansion and Hudie Lou place it in Linxia City, Linxia Hui Autonomous Prefecture.

@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Shuitou Huang Family Villa stands at 24.4470 N, 118.3085 E in Kinmen, Kinmen. Shuitou Huang Family Villa belongs to the 1913 (Taisho building group of Kinmen. Shuitou Huang Family Villa is listed among Kinmen heritage sites. Shuitou Huang Family Villa and Kinmen heritage groups share Railway Heritage links.
+Shuitou Huang Family Villa belongs to the 1913 (Taisho building group of Kinmen. Shuitou Huang Family Villa is part of Railway Heritage heritage in Kinmen. Shuitou Huang Family Villa is listed among Kinmen heritage sites. Shuitou Huang Family Villa and Kinmen heritage groups share Railway Heritage links.
 
 ## History
 Archives in Kinmen link Shuitou Huang Family Villa to Kinmen. Shuitou Huang Family Villa grew alongside Kinmen and Kinmen. Shuitou Huang Family Villa is recorded as 1913 (Taisho building in Kinmen.
 
 ## Architecture
-At 24.4470 N, 118.3085 E, Shuitou Huang Family Villa shows building form. Details of Shuitou Huang Family Villa show Railway Heritage work in Kinmen.
+Shuitou Huang Family Villa shows 1913 (Taisho building form in Kinmen. Details of Shuitou Huang Family Villa show Railway Heritage work in Kinmen.
 
 ## Features
 Shuitou Huang Family Villa stands as a 1913 (Taisho building in Kinmen. Shuitou Huang Family Villa connects Railway Heritage heritage with Kinmen and Kinmen.

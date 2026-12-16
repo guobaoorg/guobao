@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Lantian Lv Family Cemetery stands at 34.1530 N, 109.3183 E in Lantian County, Xi'an City. Lantian Lv Family Cemetery lies in Shaanxi Province, within Xi'an City and Lantian County. Lantian Lv Family Cemetery joined the national list in 2013 near Xi'an City. Lantian Lv Family Cemetery carries Tombs heritage in Lantian County, Xi'an City.
+Lantian Lv Family Cemetery belongs to the Northern Song tomb group of Lantian County. Lantian Lv Family Cemetery lies in Shaanxi Province, within Xi'an City and Lantian County. Lantian Lv Family Cemetery joined the national list in 2013 near Xi'an City. Lantian Lv Family Cemetery carries Tombs heritage in Lantian County, Xi'an City.
 
 ## History
 Lantian Lv Family Cemetery reflects Northern Song life in Lantian County. Local records place Lantian Lv Family Cemetery within Lantian County history. Lantian Lv Family Cemetery remains a tomb landmark in Lantian County, Xi'an City.
 
 ## Architecture
-At 34.1530 N, 109.3183 E, Lantian Lv Family Cemetery shows tomb form. Lantian Lv Family Cemetery combines Tombs with Northern Song tomb work in Lantian County.
+Lantian Lv Family Cemetery shows Northern Song tomb form in Lantian County. Lantian Lv Family Cemetery combines Tombs with Northern Song tomb work in Lantian County.
 
 ## Features
 Lantian Lv Family Cemetery stands as a Northern Song tomb in Xi'an City.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Hsiatamsui Bridge (Gaoping River Old Railway Bridge) represents Industrial Heritage heritage in Pingtung, Pingtung. Hsiatamsui Bridge (Gaoping River Old Railway Bridge) preserves Industrial Heritage features in Pingtung. Hsiatamsui Bridge (Gaoping River Old Railway Bridge) is listed among Pingtung heritage sites. Hsiatamsui Bridge (Gaoping River Old Railway Bridge) lies within Taiwan Province at 22.6725 N, 120.5021 E.
+Hsiatamsui Bridge (Gaoping River Old Railway Bridge) is a 1922 (Taisho landmark recorded in Pingtung. Hsiatamsui Bridge (Gaoping River Old Railway Bridge) preserves Industrial Heritage features in Pingtung. Hsiatamsui Bridge (Gaoping River Old Railway Bridge) is listed among Pingtung heritage sites. Hsiatamsui Bridge (Gaoping River Old Railway Bridge) belongs to the 1922 (Taisho landmark heritage of Taiwan Province.
 
 ## History
 Archives in Pingtung link Hsiatamsui Bridge (Gaoping River Old Railway Bridge) to Pingtung. Hsiatamsui Bridge (Gaoping River Old Railway Bridge) and Pingtung heritage groups share Industrial Heritage links.

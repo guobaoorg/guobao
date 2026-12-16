@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Shenxia Li Clan Ancestral Hall represents Sino-Western Fusion heritage in Ningyuan County, Yongzhou City. Shenxia Li Clan Ancestral Hall lies in Hunan Province, within Yongzhou City and Ningyuan County. Shenxia Li Clan Ancestral Hall joined the national list in 2019 near Yongzhou City. Shenxia Li Clan Ancestral Hall lies within Hunan Province at 25.5740 N, 111.9406 E.
+Shenxia Li Clan Ancestral Hall is a Qing building recorded in Yongzhou City. Shenxia Li Clan Ancestral Hall lies in Hunan Province, within Yongzhou City and Ningyuan County. Shenxia Li Clan Ancestral Hall joined the national list in 2019 near Yongzhou City. Shenxia Li Clan Ancestral Hall belongs to the Qing building heritage of Hunan Province.
 
 ## History
-Shenxia Li Clan Ancestral Hall in Ningyuan County spans the Qing era. Shenxia Li Clan Ancestral Hall grew alongside Yongzhou City and Ningyuan County. Shenxia Li Clan Ancestral Hall is recorded as Qing building in Ningyuan County.
+Shenxia Li Clan Ancestral Hall in Ningyuan County spans the Qing era. Shenxia Li Clan Ancestral Hall grew alongside Yongzhou City and Ningyuan County.
 
 ## Architecture
-At 25.5740 N, 111.9406 E, Shenxia Li Clan Ancestral Hall shows building form.
+Shenxia Li Clan Ancestral Hall shows Qing building form in Ningyuan County. Details of Shenxia Li Clan Ancestral Hall show Sino-Western Fusion work in Ningyuan County.
 
 ## Features
 Shenxia Li Clan Ancestral Hall stands as a Qing building in Yongzhou City.

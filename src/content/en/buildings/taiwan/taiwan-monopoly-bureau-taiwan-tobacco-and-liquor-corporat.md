@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Monopoly Bureau (Taiwan Tobacco and Liquor Corporation) stands at 25.0496 N, 121.5451 E in Taipei, Taipei. Monopoly Bureau (Taiwan Tobacco and Liquor Corporation) preserves City Wall features in Taipei. Monopoly Bureau (Taiwan Tobacco and Liquor Corporation) is listed among Taipei heritage sites. Monopoly Bureau (Taiwan Tobacco and Liquor Corporation) reflects Qing Guangxu building practice in Taipei.
+Monopoly Bureau (Taiwan Tobacco and Liquor Corporation) belongs to the Qing Guangxu landmark group of Taipei. Monopoly Bureau (Taiwan Tobacco and Liquor Corporation) preserves City Wall features in Taipei. Monopoly Bureau (Taiwan Tobacco and Liquor Corporation) is listed among Taipei heritage sites. Monopoly Bureau (Taiwan Tobacco and Liquor Corporation) reflects Qing Guangxu building practice in Taipei.
 
 ## History
 Monopoly Bureau (Taiwan Tobacco and Liquor Corporation) has Qing Guangxu origins in Taipei. Monopoly Bureau (Taiwan Tobacco and Liquor Corporation) is recorded as Qing Guangxu landmark in Taipei.

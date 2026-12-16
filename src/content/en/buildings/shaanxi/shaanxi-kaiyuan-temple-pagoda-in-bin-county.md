@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Kaiyuan Temple Pagoda in Bin County is located at 35.0468 N, 108.0564 E in Bin County, Xianyang City, Shaanxi Province. Kaiyuan Temple Pagoda in Bin County preserves Pavilion Style features in Bin County. Kaiyuan Temple Pagoda in Bin County joined the national list in 2001 near Xianyang City. Kaiyuan Temple Pagoda in Bin County carries Pavilion Style heritage in Bin County, Xianyang City. Kaiyuan Temple Pagoda in Bin County reflects Northern Song building practice in Bin County.
+Kaiyuan Temple Pagoda in Bin County is a Northern Song building in Bin County, Xianyang City, Shaanxi Province. Kaiyuan Temple Pagoda in Bin County preserves Pavilion Style features in Bin County. Kaiyuan Temple Pagoda in Bin County joined the national list in 2001 near Xianyang City. Kaiyuan Temple Pagoda in Bin County carries Pavilion Style heritage in Bin County, Xianyang City. Kaiyuan Temple Pagoda in Bin County reflects Northern Song building practice in Bin County.
 
 ## History
 Kaiyuan Temple Pagoda in Bin County reflects Northern Song life in Bin County. Kaiyuan Temple Pagoda in Bin County shaped the Bin County landscape across the Northern Song era. Kaiyuan Temple Pagoda in Bin County keeps Pavilion Style traditions near Xianyang City. Kaiyuan Temple Pagoda in Bin County remains a building landmark in Bin County, Xianyang City.

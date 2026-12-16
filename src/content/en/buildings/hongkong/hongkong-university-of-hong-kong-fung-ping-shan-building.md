@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-University of Hong Kong, Fung Ping Shan Building is located at 22.3019 N, 114.1540 E in Zhongxi District, Zhongxi District, Hong Kong Special Administrative Region. University of Hong Kong, Fung Ping Shan Building lies in Hong Kong Special Administrative Region, within Zhongxi District and Zhongxi District. University of Hong Kong, Fung Ping Shan Building is protected under the national register listing from 2009 near Zhongxi District. University of Hong Kong, Fung Ping Shan Building is recorded as Circa 1800 heritage site in Zhongxi District.
+University of Hong Kong, Fung Ping Shan Building is a Circa 1800 heritage site in Zhongxi District, Zhongxi District, Hong Kong Special Administrative Region. University of Hong Kong, Fung Ping Shan Building lies in Hong Kong Special Administrative Region, within Zhongxi District and Zhongxi District. University of Hong Kong, Fung Ping Shan Building is protected under the national register listing from 2009 near Zhongxi District. University of Hong Kong, Fung Ping Shan Building is recorded as Circa 1800 heritage site in Zhongxi District.
 
 ## History
 University of Hong Kong, Fung Ping Shan Building has Circa 1800 origins in Zhongxi District.

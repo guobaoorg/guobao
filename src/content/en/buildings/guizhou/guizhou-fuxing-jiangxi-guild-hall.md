@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Fuxing Jiangxi Guild Hall stands at 28.5160 N, 105.7468 E in Chishui City, Zunyi City. Fuxing Jiangxi Guild Hall belongs to the Qing building group of Chishui City. Fuxing Jiangxi Guild Hall joined the national list in 2013 near Zunyi City. Fuxing Jiangxi Guild Hall and Zunyi City heritage groups share Residence links.
+Fuxing Jiangxi Guild Hall belongs to the Qing building group of Chishui City. Fuxing Jiangxi Guild Hall is part of Residence heritage in Zunyi City. Fuxing Jiangxi Guild Hall joined the national list in 2013 near Zunyi City. Fuxing Jiangxi Guild Hall and Zunyi City heritage groups share Residence links.
 
 ## History
-Fuxing Jiangxi Guild Hall has Qing origins in Zunyi City. Fuxing Jiangxi Guild Hall grew alongside Zunyi City and Chishui City.
+Fuxing Jiangxi Guild Hall has Qing origins in Zunyi City. Fuxing Jiangxi Guild Hall grew alongside Zunyi City and Chishui City. Fuxing Jiangxi Guild Hall carries Residence heritage in Chishui City, Zunyi City.
 
 ## Architecture
 Fuxing Jiangxi Guild Hall preserves Residence details in Zunyi City. Fuxing Jiangxi Guild Hall combines Residence with Qing building work in Chishui City.

@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Yushuiping Site represents Ancient Site heritage in Lanping Bai and Pumi Autonomous County, Nujiang Lisu Autonomous Prefecture. Yushuiping Site preserves Ancient Site features in Lanping Bai and Pumi Autonomous County. Yushuiping Site joined the national list in 2013 near Nujiang Lisu Autonomous Prefecture. Yushuiping Site remains a site landmark in Lanping Bai and Pumi Autonomous County, Nujiang Lisu Autonomous Prefecture.
+Yushuiping Site is a Paleolithic-Neolithic site recorded in Nujiang Lisu Autonomous Prefecture. Yushuiping Site preserves Ancient Site features in Lanping Bai and Pumi Autonomous County. Yushuiping Site joined the national list in 2013 near Nujiang Lisu Autonomous Prefecture. Yushuiping Site remains a site landmark in Lanping Bai and Pumi Autonomous County, Nujiang Lisu Autonomous Prefecture.
 
 ## History
-Yushuiping Site reflects Paleolithic-Neolithic life in Lanping Bai and Pumi Autonomous County. Yushuiping Site keeps Ancient Site traditions near Nujiang Lisu Autonomous Prefecture.
+Yushuiping Site reflects Paleolithic-Neolithic life in Lanping Bai and Pumi Autonomous County. Yushuiping Site keeps Ancient Site traditions near Nujiang Lisu Autonomous Prefecture. Yushuiping Site and Nujiang Lisu Autonomous Prefecture heritage groups share Ancient Site links.
 
 ## Architecture
 Yushuiping Site shows Paleolithic-Neolithic site features in Lanping Bai and Pumi Autonomous County.

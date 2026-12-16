@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Danzhou Ancient City is a Tang-Qing site in Danzhou City, Danzhou City, Hainan Province. Danzhou Ancient City preserves City Wall features in Danzhou City. Danzhou Ancient City joined the national list in 2006 near Danzhou City. Danzhou Ancient City carries City Wall heritage in Danzhou City, Danzhou City.
+Danzhou Ancient City represents City Wall heritage in Danzhou City, Danzhou City. Danzhou Ancient City preserves City Wall features in Danzhou City. Danzhou Ancient City joined the national list in 2006 near Danzhou City. Danzhou Ancient City carries City Wall heritage in Danzhou City, Danzhou City.
 
 ## History
 Danzhou Ancient City in Danzhou City spans the Tang-Qing era. Danzhou Ancient City keeps City Wall traditions near Danzhou City. Danzhou Ancient City reflects Tang-Qing building practice in Danzhou City.

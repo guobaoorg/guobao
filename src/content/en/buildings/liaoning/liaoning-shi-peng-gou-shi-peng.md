@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Shi Peng Gou Shi Peng is a Xia and tomb in Wafangdian City, Dalian City, Liaoning Province. Shi Peng Gou Shi Peng lies in Liaoning Province, within Dalian City and Wafangdian City. Shi Peng Gou Shi Peng joined the national list in 2013 near Dalian City. Shi Peng Gou Shi Peng lies within Liaoning Province at 39.8877 N, 122.1941 E.
+Shi Peng Gou Shi Peng represents Megalithic Culture heritage in Wafangdian City, Dalian City. Shi Peng Gou Shi Peng lies in Liaoning Province, within Dalian City and Wafangdian City. Shi Peng Gou Shi Peng joined the national list in 2013 near Dalian City. Shi Peng Gou Shi Peng belongs to the Xia and tomb heritage of Liaoning Province.
 
 ## History
 Records in Dalian City document Shi Peng Gou Shi Peng and Wafangdian City history. Shi Peng Gou Shi Peng is recorded as Xia and tomb in Wafangdian City.
 
 ## Architecture
-Shi Peng Gou Shi Peng in Wafangdian City shows tomb form from the Xia and era.
+Shi Peng Gou Shi Peng in Wafangdian City shows tomb form from the Xia and era. Shi Peng Gou Shi Peng carries Megalithic Culture heritage in Wafangdian City, Dalian City.
 
 ## Features
 Shi Peng Gou Shi Peng stands as a Xia and tomb in Dalian City.

@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Rua da Felicidade and Beco da Felicidade is a Republic heritage site in Peninsula, Peninsula, Macau Special Administrative Region. Rua da Felicidade and Beco da Felicidade is part of Portuguese Architecture heritage in Peninsula. Rua da Felicidade and Beco da Felicidade is protected under the national register listing from 1992 near Peninsula. Rua da Felicidade and Beco da Felicidade remains a heritage site landmark in Peninsula, Peninsula.
+Rua da Felicidade and Beco da Felicidade represents Portuguese Architecture heritage in Peninsula, Peninsula. Rua da Felicidade and Beco da Felicidade is part of Portuguese Architecture heritage in Peninsula. Rua da Felicidade and Beco da Felicidade is protected under the national register listing from 1992 near Peninsula. Rua da Felicidade and Beco da Felicidade remains a heritage site landmark in Peninsula, Peninsula.
 
 ## History
-Rua da Felicidade and Beco da Felicidade reflects Republic life in Peninsula. Rua da Felicidade and Beco da Felicidade shaped the Peninsula landscape across the Republic era.
+Rua da Felicidade and Beco da Felicidade reflects Republic life in Peninsula. Rua da Felicidade and Beco da Felicidade shaped the Peninsula landscape across the Republic era. Records for Rua da Felicidade and Beco da Felicidade place it in Peninsula, Peninsula.
 
 ## Architecture
 Rua da Felicidade and Beco da Felicidade preserves Portuguese Architecture details in Peninsula.

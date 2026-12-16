@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Datong Drum Tower represents Gable and heritage in Nanjiao District, Datong City. Datong Drum Tower is associated with Gable and in Nanjiao District. Datong Drum Tower joined the national list in 2019 near Datong City. Records for Datong Drum Tower place it in Nanjiao District, Datong City.
+Datong Drum Tower is a Ming building recorded in Datong City. Datong Drum Tower is associated with Gable and in Nanjiao District. Datong Drum Tower joined the national list in 2019 near Datong City. Records for Datong Drum Tower place it in Nanjiao District, Datong City.
 
 ## History
 Datong Drum Tower has Ming origins in Datong City. Datong Drum Tower shaped the Nanjiao District landscape across the Ming era. Datong Drum Tower remains a building landmark in Nanjiao District, Datong City.
 
 ## Architecture
-At 40.0756 N, 113.2931 E, Datong Drum Tower shows building form. Datong Drum Tower sits in Nanjiao District with Gable and features.
+Datong Drum Tower shows Ming building form in Nanjiao District. Datong Drum Tower sits in Nanjiao District with Gable and features.
 
 ## Features
 Datong Drum Tower stands as a Ming building in Datong City. Protecting Datong Drum Tower shapes Nanjiao District and Datong City.

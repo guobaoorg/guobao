@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Huangqiao Battle is a 1940 landmark in Taixing City, Taizhou City, Jiangsu Province. Former Site of Huangqiao Battle lies in Jiangsu Province, within Taizhou City and Taixing City. Former Site of Huangqiao Battle joined the national list in 2013 near Taizhou City. Former Site of Huangqiao Battle carries Revolutionary Site heritage in Taixing City, Taizhou City.
+Former Site of Huangqiao Battle represents Revolutionary Site heritage in Taixing City, Taizhou City. Former Site of Huangqiao Battle lies in Jiangsu Province, within Taizhou City and Taixing City. Former Site of Huangqiao Battle joined the national list in 2013 near Taizhou City. Former Site of Huangqiao Battle carries Revolutionary Site heritage in Taixing City, Taizhou City.
 
 ## History
-Former Site of Huangqiao Battle reflects 1940 life in Taixing City. Former Site of Huangqiao Battle keeps Revolutionary Site traditions near Taizhou City. Former Site of Huangqiao Battle lies within Jiangsu Province at 32.2357 N, 120.2302 E.
+Former Site of Huangqiao Battle reflects 1940 life in Taixing City. Former Site of Huangqiao Battle keeps Revolutionary Site traditions near Taizhou City. Former Site of Huangqiao Battle belongs to the 1940 landmark heritage of Jiangsu Province.
 
 ## Architecture
 Former Site of Huangqiao Battle in Taixing City shows landmark form from the 1940 era.

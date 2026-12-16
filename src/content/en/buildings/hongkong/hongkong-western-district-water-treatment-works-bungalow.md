@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Western District Water Treatment Works, Bungalow is located at 22.2916 N, 114.1565 E in Zhongxi District, Zhongxi District, Hong Kong Special Administrative Region. Western District Water Treatment Works, Bungalow belongs to the Circa 1266 heritage site group of Zhongxi District. Western District Water Treatment Works, Bungalow is protected under the national register listing from 1994 near Zhongxi District. Western District Water Treatment Works, Bungalow remains a heritage site landmark in Zhongxi District, Zhongxi District.
+Western District Water Treatment Works, Bungalow is a Circa 1266 heritage site in Zhongxi District, Zhongxi District, Hong Kong Special Administrative Region. Western District Water Treatment Works, Bungalow belongs to the Circa 1266 heritage site group of Zhongxi District. Western District Water Treatment Works, Bungalow is protected under the national register listing from 1994 near Zhongxi District. Western District Water Treatment Works, Bungalow remains a heritage site landmark in Zhongxi District, Zhongxi District.
 
 ## History
 Western District Water Treatment Works, Bungalow in Zhongxi District spans the Circa 1266 era.

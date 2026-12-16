@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Shimen Confucian Temple is located at 29.5868 N, 111.3742 E in Shimen County, Changde City, Hunan Province. Shimen Confucian Temple is part of Altar heritage in Changde City. Shimen Confucian Temple joined the national list in 2019 near Changde City. Shimen Confucian Temple carries Altar heritage in Shimen County, Changde City.
+Shimen Confucian Temple is a Qing building in Shimen County, Changde City, Hunan Province. Shimen Confucian Temple is part of Altar heritage in Changde City. Shimen Confucian Temple joined the national list in 2019 near Changde City. Shimen Confucian Temple carries Altar heritage in Shimen County, Changde City.
 
 ## History
-Records in Changde City document Shimen Confucian Temple and Shimen County history. Shimen Confucian Temple shaped the Shimen County landscape across the Qing era.
+Records in Changde City document Shimen Confucian Temple and Shimen County history. Shimen Confucian Temple shaped the Shimen County landscape across the Qing era. Shimen Confucian Temple is recorded as Qing building in Shimen County.
 
 ## Architecture
 Shimen Confucian Temple shows Qing building features in Shimen County. Shimen Confucian Temple reflects Qing craft in Changde City and Shimen County.

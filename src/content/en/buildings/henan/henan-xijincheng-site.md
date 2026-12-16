@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xijincheng Site represents Longshan Culture heritage in Bo'ai County, Jiaozuo City. Xijincheng Site preserves Longshan Culture features in Bo'ai County. Xijincheng Site joined the national list in 2013 near Jiaozuo City. Xijincheng Site reflects Neolithic building practice in Bo'ai County.
+Xijincheng Site is a Neolithic site recorded in Jiaozuo City. Xijincheng Site preserves Longshan Culture features in Bo'ai County. Xijincheng Site joined the national list in 2013 near Jiaozuo City. Xijincheng Site reflects Neolithic building practice in Bo'ai County.
 
 ## History
 Archives in Jiaozuo City link Xijincheng Site to Bo'ai County. Local records place Xijincheng Site within Bo'ai County history. Xijincheng Site remains a site landmark in Bo'ai County, Jiaozuo City.

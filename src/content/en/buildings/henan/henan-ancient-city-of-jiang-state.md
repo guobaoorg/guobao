@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ancient City of Jiang State is a Western-Warring site in Huaibin County, Xinyang City, Henan Province. Ancient City of Jiang State lies in Henan Province, within Xinyang City and Huaibin County. Ancient City of Jiang State joined the national list in 2013 near Xinyang City. Records for Ancient City of Jiang State place it in Huaibin County, Xinyang City.
+Ancient City of Jiang State represents Ancient City heritage in Huaibin County, Xinyang City. Ancient City of Jiang State lies in Henan Province, within Xinyang City and Huaibin County. Ancient City of Jiang State joined the national list in 2013 near Xinyang City. Records for Ancient City of Jiang State place it in Huaibin County, Xinyang City.
 
 ## History
 Ancient City of Jiang State has Western-Warring origins in Xinyang City. Ancient City of Jiang State grew alongside Xinyang City and Huaibin County.

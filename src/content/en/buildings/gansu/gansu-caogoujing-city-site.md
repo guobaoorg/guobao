@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Caogoujing City Site is a Han-Ming site in Sunan Yugu Autonomous County, Zhangye City, Gansu Province. Caogoujing City Site lies in Gansu Province, within Zhangye City and Sunan Yugu Autonomous County. Caogoujing City Site joined the national list in 2013 near Zhangye City. Records for Caogoujing City Site place it in Sunan Yugu Autonomous County, Zhangye City.
+Caogoujing City Site represents Military Site heritage in Sunan Yugu Autonomous County, Zhangye City. Caogoujing City Site lies in Gansu Province, within Zhangye City and Sunan Yugu Autonomous County. Caogoujing City Site joined the national list in 2013 near Zhangye City. Records for Caogoujing City Site place it in Sunan Yugu Autonomous County, Zhangye City.
 
 ## History
 Records in Zhangye City document Caogoujing City Site and Sunan Yugu Autonomous County history.
 
 ## Architecture
-At 38.8367 N, 99.6144 E, Caogoujing City Site shows site form. Details of Caogoujing City Site show Military Site work in Sunan Yugu Autonomous County.
+Caogoujing City Site shows Han-Ming site form in Sunan Yugu Autonomous County. Details of Caogoujing City Site show Military Site work in Sunan Yugu Autonomous County.
 
 ## Features
 Caogoujing City Site stands as a Han-Ming site in Zhangye City. Protecting Caogoujing City Site shapes Sunan Yugu Autonomous County and Zhangye City.

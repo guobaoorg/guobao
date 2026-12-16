@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Mangkang County Salt Well Ancient Salt Field represents Industrial Heritage heritage in Mangkang County, Changdu Region. Mangkang County Salt Well Ancient Salt Field belongs to the Tang-PRC heritage site group of Mangkang County. Mangkang County Salt Well Ancient Salt Field joined the national list in 2013 near Changdu Region. Mangkang County Salt Well Ancient Salt Field carries Industrial Heritage heritage in Mangkang County, Changdu Region.
+Mangkang County Salt Well Ancient Salt Field is a Tang-PRC heritage site recorded in Changdu Region. Mangkang County Salt Well Ancient Salt Field belongs to the Tang-PRC heritage site group of Mangkang County. Mangkang County Salt Well Ancient Salt Field joined the national list in 2013 near Changdu Region. Mangkang County Salt Well Ancient Salt Field carries Industrial Heritage heritage in Mangkang County, Changdu Region.
 
 ## History
 Mangkang County Salt Well Ancient Salt Field in Mangkang County spans the Tang-PRC era. Mangkang County Salt Well Ancient Salt Field reflects Tang-PRC building practice in Mangkang County.

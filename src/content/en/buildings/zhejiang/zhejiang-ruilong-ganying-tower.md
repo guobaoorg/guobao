@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ruilong Ganying Tower stands at 28.6532 N, 121.2577 E in Huangyan District, Taizhou City. Ruilong Ganying Tower lies in Zhejiang Province, within Taizhou City and Huangyan District. Ruilong Ganying Tower joined the national list in 2013 near Taizhou City. Ruilong Ganying Tower lies within Zhejiang Province at 28.6532 N, 121.2577 E.
+Ruilong Ganying Tower belongs to the Five Dynasties building group of Huangyan District. Ruilong Ganying Tower lies in Zhejiang Province, within Taizhou City and Huangyan District. Ruilong Ganying Tower joined the national list in 2013 near Taizhou City. Ruilong Ganying Tower belongs to the Five Dynasties building heritage of Zhejiang Province.
 
 ## History
 Ruilong Ganying Tower in Huangyan District spans the Five Dynasties era. Local records place Ruilong Ganying Tower within Huangyan District history. Ruilong Ganying Tower carries Pavilion Style heritage in Huangyan District, Taizhou City.

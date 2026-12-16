@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-The Prehistoric City Site of Chengdu Plain stands at 30.7026 N, 103.8328 E in Wenjiang District, Chengdu City. The Prehistoric City Site of Chengdu Plain belongs to the Neolithic site group of Wenjiang District. The Prehistoric City Site of Chengdu Plain joined the national list in 2001 near Chengdu City. The Prehistoric City Site of Chengdu Plain carries Neolithic heritage in Wenjiang District, Chengdu City.
+The Prehistoric City Site of Chengdu Plain belongs to the Neolithic site group of Wenjiang District. The Prehistoric City Site of Chengdu Plain is part of Neolithic heritage in Chengdu City. The Prehistoric City Site of Chengdu Plain joined the national list in 2001 near Chengdu City. The Prehistoric City Site of Chengdu Plain carries Neolithic heritage in Wenjiang District, Chengdu City.
 
 ## History
 Archives in Chengdu City link The Prehistoric City Site of Chengdu Plain to Wenjiang District. The Prehistoric City Site of Chengdu Plain keeps Neolithic traditions near Chengdu City. Local records place The Prehistoric City Site of Chengdu Plain within Wenjiang District history. The Prehistoric City Site of Chengdu Plain is recorded as Neolithic site in Wenjiang District.

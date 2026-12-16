@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Ruins of the Japanese Invasion of China on Sanzao Island is a Republic landmark in Jinwan District, Zhuhai City, Guangdong Province. Ruins of the Japanese Invasion of China on Sanzao Island preserves Tombs features in Jinwan District. Ruins of the Japanese Invasion of China on Sanzao Island joined the national list in 2013 near Zhuhai City. Ruins of the Japanese Invasion of China on Sanzao Island carries Tombs heritage in Jinwan District, Zhuhai City.
+Ruins of the Japanese Invasion of China on Sanzao Island represents Tombs heritage in Jinwan District, Zhuhai City. Ruins of the Japanese Invasion of China on Sanzao Island preserves Tombs features in Jinwan District. Ruins of the Japanese Invasion of China on Sanzao Island joined the national list in 2013 near Zhuhai City. Ruins of the Japanese Invasion of China on Sanzao Island carries Tombs heritage in Jinwan District, Zhuhai City.
 
 ## History
 Ruins of the Japanese Invasion of China on Sanzao Island has Republic origins in Zhuhai City.
 
 ## Architecture
-At 22.0407 N, 113.3658 E, Ruins of the Japanese Invasion of China on Sanzao Island shows landmark form.
+Ruins of the Japanese Invasion of China on Sanzao Island shows Republic landmark form in Jinwan District.
 
 ## Features
 Ruins of the Japanese Invasion of China on Sanzao Island links Jinwan District with Zhuhai City history.

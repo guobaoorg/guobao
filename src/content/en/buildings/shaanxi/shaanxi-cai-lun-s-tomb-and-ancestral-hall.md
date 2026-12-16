@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Cai Lun's Tomb and Ancestral Hall is a Qing tomb in Yang County, Hanzhong City, Shaanxi Province. Cai Lun's Tomb and Ancestral Hall belongs to the Qing tomb group of Yang County. Cai Lun's Tomb and Ancestral Hall joined the national list in 2006 near Hanzhong City. Cai Lun's Tomb and Ancestral Hall is recorded as Qing tomb in Yang County.
+Cai Lun's Tomb and Ancestral Hall represents Industrial Heritage heritage in Yang County, Hanzhong City. Cai Lun's Tomb and Ancestral Hall belongs to the Qing tomb group of Yang County. Cai Lun's Tomb and Ancestral Hall joined the national list in 2006 near Hanzhong City. Cai Lun's Tomb and Ancestral Hall is recorded as Qing tomb in Yang County.
 
 ## History
 Cai Lun's Tomb and Ancestral Hall reflects Qing life in Yang County. Cai Lun's Tomb and Ancestral Hall grew alongside Hanzhong City and Yang County. Cai Lun's Tomb and Ancestral Hall carries Industrial Heritage heritage in Yang County, Hanzhong City.

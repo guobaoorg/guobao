@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qianfuke Xuanquan Temple stands at 38.0580 N, 112.6666 E in Yangqu County, Taiyuan City. Qianfuke Xuanquan Temple preserves Temples features in Yangqu County. Qianfuke Xuanquan Temple joined the national list in 2013 near Taiyuan City. Qianfuke Xuanquan Temple and Taiyuan City heritage groups share Temples links.
+Qianfuke Xuanquan Temple belongs to the Ming-Qing building group of Yangqu County. Qianfuke Xuanquan Temple preserves Temples features in Yangqu County. Qianfuke Xuanquan Temple joined the national list in 2013 near Taiyuan City. Qianfuke Xuanquan Temple and Taiyuan City heritage groups share Temples links.
 
 ## History
 Archives in Taiyuan City link Qianfuke Xuanquan Temple to Yangqu County. Qianfuke Xuanquan Temple keeps Temples traditions near Taiyuan City. Qianfuke Xuanquan Temple carries Temples heritage in Yangqu County, Taiyuan City.

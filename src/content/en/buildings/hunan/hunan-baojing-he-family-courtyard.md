@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Baojing He Family Courtyard stands at 25.1886 N, 111.5742 E in Jianghua Yao Autonomous County, Yongzhou City. Baojing He Family Courtyard lies in Hunan Province, within Yongzhou City and Jianghua Yao Autonomous County. Baojing He Family Courtyard joined the national list in 2019 near Yongzhou City. Records for Baojing He Family Courtyard place it in Jianghua Yao Autonomous County, Yongzhou City.
+Baojing He Family Courtyard belongs to the Republic building group of Jianghua Yao Autonomous County. Baojing He Family Courtyard lies in Hunan Province, within Yongzhou City and Jianghua Yao Autonomous County. Baojing He Family Courtyard joined the national list in 2019 near Yongzhou City. Records for Baojing He Family Courtyard place it in Jianghua Yao Autonomous County, Yongzhou City.
 
 ## History
 Baojing He Family Courtyard has Republic origins in Yongzhou City. Local records place Baojing He Family Courtyard within Jianghua Yao Autonomous County history. Baojing He Family Courtyard is recorded as Republic building in Jianghua Yao Autonomous County.

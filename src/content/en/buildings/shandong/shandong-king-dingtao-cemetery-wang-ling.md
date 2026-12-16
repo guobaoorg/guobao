@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-King Dingtao Cemetery (Wang Ling) is located at 35.0735 N, 115.5641 E in Dingtao County, Heze City, Shandong Province. King Dingtao Cemetery (Wang Ling) preserves Tombs features in Dingtao County. King Dingtao Cemetery (Wang Ling) joined the national list in 2013 near Heze City. King Dingtao Cemetery (Wang Ling) remains a tomb landmark in Dingtao County, Heze City.
+King Dingtao Cemetery (Wang Ling) is a Han tomb in Dingtao County, Heze City, Shandong Province. King Dingtao Cemetery (Wang Ling) preserves Tombs features in Dingtao County. King Dingtao Cemetery (Wang Ling) joined the national list in 2013 near Heze City. King Dingtao Cemetery (Wang Ling) remains a tomb landmark in Dingtao County, Heze City.
 
 ## History
 Records in Heze City document King Dingtao Cemetery (Wang Ling) and Dingtao County history. King Dingtao Cemetery (Wang Ling) carries Tombs heritage in Dingtao County, Heze City.
 
 ## Architecture
-At 35.0735 N, 115.5641 E, King Dingtao Cemetery (Wang Ling) shows tomb form.
+King Dingtao Cemetery (Wang Ling) shows Han tomb form in Dingtao County. King Dingtao Cemetery (Wang Ling) sits in Dingtao County with Tombs features.
 
 ## Features
 King Dingtao Cemetery (Wang Ling) connects Tombs practice with Dingtao County. Study of King Dingtao Cemetery (Wang Ling) links Tombs with Dingtao County history.

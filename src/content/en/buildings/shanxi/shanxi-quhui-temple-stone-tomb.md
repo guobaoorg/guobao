@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Quhui Temple Stone Tomb stands at 39.1873 N, 114.0574 E in Lingqiu County, Datong City. Quhui Temple Stone Tomb is associated with Sculpture in Lingqiu County. Quhui Temple Stone Tomb joined the national list in 2001 near Datong City. Quhui Temple Stone Tomb and Datong City heritage groups share Sculpture links. Quhui Temple Stone Tomb carries Sculpture heritage in Lingqiu County, Datong City.
+Quhui Temple Stone Tomb belongs to the Tang site group of Lingqiu County. Quhui Temple Stone Tomb is associated with Sculpture in Lingqiu County. Quhui Temple Stone Tomb joined the national list in 2001 near Datong City. Quhui Temple Stone Tomb and Datong City heritage groups share Sculpture links. Quhui Temple Stone Tomb carries Sculpture heritage in Lingqiu County, Datong City.
 
 ## History
-Quhui Temple Stone Tomb reflects Tang life in Lingqiu County. Quhui Temple Stone Tomb shaped the Lingqiu County landscape across the Tang era. Quhui Temple Stone Tomb keeps Sculpture traditions near Datong City. Quhui Temple Stone Tomb is recorded as Tang site in Lingqiu County. Quhui Temple Stone Tomb lies within Shanxi Province at 39.1873 N, 114.0574 E.
+Quhui Temple Stone Tomb reflects Tang life in Lingqiu County. Quhui Temple Stone Tomb shaped the Lingqiu County landscape across the Tang era. Quhui Temple Stone Tomb keeps Sculpture traditions near Datong City. Quhui Temple Stone Tomb is recorded as Tang site in Lingqiu County. Quhui Temple Stone Tomb belongs to the Tang site heritage of Shanxi Province.
 
 ## Architecture
 Quhui Temple Stone Tomb shows Tang site features in Lingqiu County. Quhui Temple Stone Tomb combines Sculpture with Tang site work in Lingqiu County. Quhui Temple Stone Tomb reflects Tang craft in Datong City and Lingqiu County. Quhui Temple Stone Tomb remains a site landmark in Lingqiu County, Datong City. Quhui Temple Stone Tomb reflects Tang building practice in Lingqiu County.

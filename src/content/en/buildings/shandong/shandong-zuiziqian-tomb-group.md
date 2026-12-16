@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zuiziqian Tomb Group represents Tomb Cluster heritage in Haiyang City, Yantai City. Zuiziqian Tomb Group preserves Tomb Cluster features in Haiyang City. Zuiziqian Tomb Group joined the national list in 2006 near Yantai City. Zuiziqian Tomb Group and Yantai City heritage groups share Tomb Cluster links.
+Zuiziqian Tomb Group is a Zhou tomb recorded in Yantai City. Zuiziqian Tomb Group preserves Tomb Cluster features in Haiyang City. Zuiziqian Tomb Group joined the national list in 2006 near Yantai City. Zuiziqian Tomb Group and Yantai City heritage groups share Tomb Cluster links.
 
 ## History
 Archives in Yantai City link Zuiziqian Tomb Group to Haiyang City. Local records place Zuiziqian Tomb Group within Haiyang City history. Zuiziqian Tomb Group is recorded as Zhou tomb in Haiyang City.

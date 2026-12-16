@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Jindong Temple stands at 38.4887 N, 112.5482 E in Xinfu District, Xinzhou City. Jindong Temple preserves Chinese Buddhism features in Xinfu District. Jindong Temple joined the national list in 2006 near Xinzhou City. Jindong Temple carries Chinese Buddhism heritage in Xinfu District, Xinzhou City.
+Jindong Temple belongs to the Song-Qing building group of Xinfu District. Jindong Temple preserves Chinese Buddhism features in Xinfu District. Jindong Temple joined the national list in 2006 near Xinzhou City. Jindong Temple carries Chinese Buddhism heritage in Xinfu District, Xinzhou City.
 
 ## History
-Jindong Temple reflects Song-Qing life in Xinfu District. Local records place Jindong Temple within Xinfu District history. Jindong Temple lies within Shanxi Province at 38.4887 N, 112.5482 E.
+Jindong Temple reflects Song-Qing life in Xinfu District. Local records place Jindong Temple within Xinfu District history. Jindong Temple belongs to the Song-Qing building heritage of Shanxi Province.
 
 ## Architecture
 Jindong Temple retains Chinese Buddhism features near Xinfu District. Details of Jindong Temple show Chinese Buddhism work in Xinfu District. Jindong Temple and Xinzhou City heritage groups share Chinese Buddhism links.

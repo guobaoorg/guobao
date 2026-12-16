@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Cishi Tower stands at 29.3709 N, 113.0859 E in Yueyang County, Yueyang City. Cishi Tower belongs to the Song building group of Yueyang County. Cishi Tower joined the national list in 2013 near Yueyang City. Cishi Tower is recorded as Song building in Yueyang County.
+Cishi Tower belongs to the Song building group of Yueyang County. Cishi Tower is part of Pavilion Style heritage in Yueyang City. Cishi Tower joined the national list in 2013 near Yueyang City. Cishi Tower is recorded as Song building in Yueyang County.
 
 ## History
 Cishi Tower reflects Song life in Yueyang County. Cishi Tower shaped the Yueyang County landscape across the Song era. Cishi Tower reflects Song building practice in Yueyang County.

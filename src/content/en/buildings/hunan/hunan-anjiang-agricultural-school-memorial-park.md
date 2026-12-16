@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Anjiang Agricultural School Memorial Park is a 1950 landmark in Hongjiang City, Huaihua City, Hunan Province. Anjiang Agricultural School Memorial Park is associated with Living Heritage in Hongjiang City. Anjiang Agricultural School Memorial Park joined the national list in 2006 near Huaihua City. Records for Anjiang Agricultural School Memorial Park place it in Hongjiang City, Huaihua City.
+Anjiang Agricultural School Memorial Park represents Living Heritage heritage in Hongjiang City, Huaihua City. Anjiang Agricultural School Memorial Park is associated with Living Heritage in Hongjiang City. Anjiang Agricultural School Memorial Park joined the national list in 2006 near Huaihua City. Records for Anjiang Agricultural School Memorial Park place it in Hongjiang City, Huaihua City.
 
 ## History
 Anjiang Agricultural School Memorial Park in Hongjiang City spans the 1950 era. Anjiang Agricultural School Memorial Park shaped the Hongjiang City landscape across the 1950 era.

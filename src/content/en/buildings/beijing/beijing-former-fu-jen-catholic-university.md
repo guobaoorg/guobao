@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Fu Jen Catholic University is located at 39.9338 N, 116.3772 E in Xicheng District, Beijing City, Beijing City. Former Fu Jen Catholic University is associated with Glazed Tile in Xicheng District. Former Fu Jen Catholic University joined the national list in 2013 near Beijing City. Former Fu Jen Catholic University lies within Beijing City at 39.9338 N, 116.3772 E.
+Former Fu Jen Catholic University is a Republic landmark in Xicheng District, Beijing City, Beijing City. Former Fu Jen Catholic University is associated with Glazed Tile in Xicheng District. Former Fu Jen Catholic University joined the national list in 2013 near Beijing City. Former Fu Jen Catholic University belongs to the Republic landmark heritage of Beijing City.
 
 ## History
 Records in Beijing City document Former Fu Jen Catholic University and Xicheng District history. Former Fu Jen Catholic University carries Glazed Tile heritage in Xicheng District, Beijing City.

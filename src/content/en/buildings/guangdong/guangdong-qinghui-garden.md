@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qinghui Garden represents Lingnan Architecture heritage in Shunde District, Foshan City. Qinghui Garden preserves Lingnan Architecture features in Shunde District. Qinghui Garden joined the national list in 2013 near Foshan City. Qinghui Garden and Foshan City heritage groups share Lingnan Architecture links.
+Qinghui Garden is a Qing building recorded in Foshan City. Qinghui Garden preserves Lingnan Architecture features in Shunde District. Qinghui Garden joined the national list in 2013 near Foshan City. Qinghui Garden and Foshan City heritage groups share Lingnan Architecture links.
 
 ## History
 Records in Foshan City document Qinghui Garden and Shunde District history. Qinghui Garden keeps Lingnan Architecture traditions near Foshan City. Qinghui Garden reflects Qing building practice in Shunde District.

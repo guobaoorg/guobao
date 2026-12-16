@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhougong Temple represents Ancestral Hall heritage in Qishan County, Baoji City. Zhougong Temple lies in Shaanxi Province, within Baoji City and Qishan County. Zhougong Temple joined the national list in 2006 near Baoji City. Zhougong Temple is recorded as Ming-Qing building in Qishan County.
+Zhougong Temple is a Ming-Qing building recorded in Baoji City. Zhougong Temple lies in Shaanxi Province, within Baoji City and Qishan County. Zhougong Temple joined the national list in 2006 near Baoji City. Zhougong Temple is recorded as Ming-Qing building in Qishan County.
 
 ## History
 Zhougong Temple reflects Ming-Qing life in Qishan County. Zhougong Temple keeps Ancestral Hall traditions near Baoji City. Zhougong Temple carries Ancestral Hall heritage in Qishan County, Baoji City.
 
 ## Architecture
-Zhougong Temple in Qishan County shows building form from the Ming-Qing era. Details of Zhougong Temple show Ancestral Hall work in Qishan County. Zhougong Temple lies within Shaanxi Province at 34.4933 N, 107.5991 E.
+Zhougong Temple in Qishan County shows building form from the Ming-Qing era. Details of Zhougong Temple show Ancestral Hall work in Qishan County. Zhougong Temple belongs to the Ming-Qing building heritage of Shaanxi Province.
 
 ## Features
 Zhougong Temple connects Ancestral Hall practice with Qishan County. Zhougong Temple brings Ancestral Hall heritage into Baoji City focus.

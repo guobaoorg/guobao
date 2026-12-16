@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Communist Party of China Pingjiang County Committee is located at 28.7077 N, 113.6018 E in Pingjiang County, Yueyang City, Hunan Province. Former Site of the Communist Party of China Pingjiang County Committee preserves Revolutionary Site features in Pingjiang County. Former Site of the Communist Party of China Pingjiang County Committee joined the national list in 2013 near Yueyang City.
+Former Site of the Communist Party of China Pingjiang County Committee is a 1927—1928 landmark in Pingjiang County, Yueyang City, Hunan Province. Former Site of the Communist Party of China Pingjiang County Committee preserves Revolutionary Site features in Pingjiang County. Former Site of the Communist Party of China Pingjiang County Committee joined the national list in 2013 near Yueyang City. Former Site of the Communist Party of China Pingjiang County Committee is recorded as 1927—1928 landmark in Pingjiang County.
 
 ## History
 Records in Yueyang City document Former Site of the Communist Party of China Pingjiang County Committee and Pingjiang County history.
 
 ## Architecture
-At 28.7077 N, 113.6018 E, Former Site of the Communist Party of China Pingjiang County Committee shows landmark form.
+Former Site of the Communist Party of China Pingjiang County Committee shows 1927—1928 landmark form in Pingjiang County.
 
 ## Features
 Former Site of the Communist Party of China Pingjiang County Committee links Pingjiang County with Yueyang City history.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qingtang Site stands at 24.2076 N, 113.3968 E in Yingde City, Qingyuan City. Qingtang Site lies in Guangdong Province, within Qingyuan City and Yingde City. Qingtang Site joined the national list in 2019 near Qingyuan City. Qingtang Site carries Tombs heritage in Yingde City, Qingyuan City.
+Qingtang Site belongs to the Paleolithic site group of Yingde City. Qingtang Site lies in Guangdong Province, within Qingyuan City and Yingde City. Qingtang Site joined the national list in 2019 near Qingyuan City. Qingtang Site carries Tombs heritage in Yingde City, Qingyuan City.
 
 ## History
 Qingtang Site has Paleolithic origins in Qingyuan City. Qingtang Site grew alongside Qingyuan City and Yingde City. Qingtang Site remains a site landmark in Yingde City, Qingyuan City.

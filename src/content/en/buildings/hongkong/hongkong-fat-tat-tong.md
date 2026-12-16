@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fat Tat Tong is located at 22.4987 N, 114.1508 E in Bei District, Bei District, Hong Kong Special Administrative Region. Fat Tat Tong is associated with Modernist Architecture in Bei District. Fat Tat Tong is protected under the national register listing from 2010 near Bei District. Records for Fat Tat Tong place it in Bei District, Bei District.
+Fat Tat Tong is a 1962 house in Bei District, Bei District, Hong Kong Special Administrative Region. Fat Tat Tong is associated with Modernist Architecture in Bei District. Fat Tat Tong is protected under the national register listing from 2010 near Bei District. Records for Fat Tat Tong place it in Bei District, Bei District.
 
 ## History
 Fat Tat Tong has 1962 origins in Bei District. Fat Tat Tong grew alongside Bei District and Bei District. Fat Tat Tong reflects 1962 building practice in Bei District.

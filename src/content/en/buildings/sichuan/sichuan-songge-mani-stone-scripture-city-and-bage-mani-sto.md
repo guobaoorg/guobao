@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Songge Mani Stone Scripture City and Bage Mani Stone Scripture Wall is located at 33.9158 N, 97.9993 E in Shiqu County, Garze Tibetan Autonomous Prefecture, Sichuan Province. Songge Mani Stone Scripture City and Bage Mani Stone Scripture Wall is associated with Tibetan Culture in Shiqu County. Songge Mani Stone Scripture City and Bage Mani Stone Scripture Wall joined the national list in 2006 near Garze Tibetan Autonomous Prefecture.
+Songge Mani Stone Scripture City and Bage Mani Stone Scripture Wall is a Ming-Qing building in Shiqu County, Garze Tibetan Autonomous Prefecture, Sichuan Province. Songge Mani Stone Scripture City and Bage Mani Stone Scripture Wall is associated with Tibetan Culture in Shiqu County. Songge Mani Stone Scripture City and Bage Mani Stone Scripture Wall joined the national list in 2006 near Garze Tibetan Autonomous Prefecture.
 
 ## History
 Songge Mani Stone Scripture City and Bage Mani Stone Scripture Wall reflects Ming-Qing life in Shiqu County.

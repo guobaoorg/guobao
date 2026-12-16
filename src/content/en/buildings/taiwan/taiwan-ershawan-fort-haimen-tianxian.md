@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Ershawan Fort (Haimen Tianxian) stands at 25.1637 N, 121.7390 E in Keelung, Keelung. Ershawan Fort (Haimen Tianxian) is part of Military Site heritage in Keelung. Ershawan Fort (Haimen Tianxian) is listed among Keelung heritage sites. Ershawan Fort (Haimen Tianxian) carries Military Site heritage in Keelung, Keelung.
+Ershawan Fort (Haimen Tianxian) belongs to the 1886 (Qing landmark group of Keelung. Ershawan Fort (Haimen Tianxian) is part of Military Site heritage in Keelung. Ershawan Fort (Haimen Tianxian) is listed among Keelung heritage sites. Ershawan Fort (Haimen Tianxian) carries Military Site heritage in Keelung, Keelung.
 
 ## History
-Ershawan Fort (Haimen Tianxian) reflects 1886 (Qing life in Keelung. Local records place Ershawan Fort (Haimen Tianxian) within Keelung history. Ershawan Fort (Haimen Tianxian) lies within Taiwan Province at 25.1637 N, 121.7390 E.
+Ershawan Fort (Haimen Tianxian) reflects 1886 (Qing life in Keelung. Local records place Ershawan Fort (Haimen Tianxian) within Keelung history. Ershawan Fort (Haimen Tianxian) belongs to the 1886 (Qing landmark heritage of Taiwan Province.
 
 ## Architecture
 Ershawan Fort (Haimen Tianxian) in Keelung shows landmark form from the 1886 (Qing era. Records for Ershawan Fort (Haimen Tianxian) place it in Keelung, Keelung.

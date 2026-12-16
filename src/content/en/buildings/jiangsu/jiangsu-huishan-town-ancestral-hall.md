@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Huishan Town Ancestral Hall stands at 31.5826 N, 120.2672 E in Binhu District, Wuxi City. Huishan Town Ancestral Hall lies in Jiangsu Province, within Wuxi City and Binhu District. Huishan Town Ancestral Hall joined the national list in 2006 near Wuxi City. Huishan Town Ancestral Hall reflects Republic building practice in Binhu District.
+Huishan Town Ancestral Hall belongs to the Republic building group of Binhu District. Huishan Town Ancestral Hall lies in Jiangsu Province, within Wuxi City and Binhu District. Huishan Town Ancestral Hall joined the national list in 2006 near Wuxi City. Huishan Town Ancestral Hall reflects Republic building practice in Binhu District.
 
 ## History
 Huishan Town Ancestral Hall reflects Republic life in Binhu District. Huishan Town Ancestral Hall keeps Stone Carving traditions near Wuxi City.

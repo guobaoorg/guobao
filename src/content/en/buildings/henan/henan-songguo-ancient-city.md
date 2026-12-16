@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Songguo Ancient City is located at 34.3792 N, 115.6445 E in Suiyang District, Shangqiu City, Henan Province. Songguo Ancient City belongs to the Zhou site group of Suiyang District. Songguo Ancient City joined the national list in 2006 near Shangqiu City. Songguo Ancient City reflects Zhou building practice in Suiyang District.
+Songguo Ancient City is a Zhou site in Suiyang District, Shangqiu City, Henan Province. Songguo Ancient City belongs to the Zhou site group of Suiyang District. Songguo Ancient City joined the national list in 2006 near Shangqiu City. Songguo Ancient City reflects Zhou building practice in Suiyang District.
 
 ## History
 Songguo Ancient City in Suiyang District spans the Zhou era. Songguo Ancient City keeps Ancient City traditions near Shangqiu City. Records for Songguo Ancient City place it in Suiyang District, Shangqiu City.

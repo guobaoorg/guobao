@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Cheng'en Temple is located at 39.9344 N, 116.1587 E in Shijingshan District, Beijing City, Beijing City. Cheng'en Temple preserves Chinese Buddhism features in Shijingshan District. Cheng'en Temple joined the national list in 2006 near Beijing City. Cheng'en Temple lies within Beijing City at 39.9344 N, 116.1587 E.
+Cheng'en Temple is a Ming-Qing building in Shijingshan District, Beijing City, Beijing City. Cheng'en Temple preserves Chinese Buddhism features in Shijingshan District. Cheng'en Temple joined the national list in 2006 near Beijing City. Cheng'en Temple belongs to the Ming-Qing building heritage of Beijing City.
 
 ## History
 Records in Beijing City document Cheng'en Temple and Shijingshan District history. Cheng'en Temple shaped the Shijingshan District landscape across the Ming-Qing era. Cheng'en Temple reflects Ming-Qing building practice in Shijingshan District.

@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Qingyuan Confucian Temple is located at 37.6109 N, 112.3417 E in Qingxu County, Taiyuan City, Shanxi Province. Qingyuan Confucian Temple preserves Confucian Architecture features in Qingxu County. Qingyuan Confucian Temple joined the national list in 2006 near Taiyuan City. Qingyuan Confucian Temple and Taiyuan City heritage groups share Confucian Architecture links.
+Qingyuan Confucian Temple is a Jin-Qing building in Qingxu County, Taiyuan City, Shanxi Province. Qingyuan Confucian Temple preserves Confucian Architecture features in Qingxu County. Qingyuan Confucian Temple joined the national list in 2006 near Taiyuan City. Qingyuan Confucian Temple and Taiyuan City heritage groups share Confucian Architecture links.
 
 ## History
 Qingyuan Confucian Temple reflects Jin-Qing life in Qingxu County. Local records place Qingyuan Confucian Temple within Qingxu County history. Qingyuan Confucian Temple is recorded as Jin-Qing building in Qingxu County.
 
 ## Architecture
-At 37.6109 N, 112.3417 E, Qingyuan Confucian Temple shows building form. Qingyuan Confucian Temple reflects Jin-Qing craft in Taiyuan City and Qingxu County.
+Qingyuan Confucian Temple shows Jin-Qing building form in Qingxu County. Qingyuan Confucian Temple reflects Jin-Qing craft in Taiyuan City and Qingxu County.
 
 ## Features
 Qingyuan Confucian Temple adds a Jin-Qing building case to Taiyuan City. Protecting Qingyuan Confucian Temple shapes Qingxu County and Taiyuan City.

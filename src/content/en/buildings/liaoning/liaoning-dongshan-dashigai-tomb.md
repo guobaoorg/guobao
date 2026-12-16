@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Dongshan Dashigai Tomb is a Xia and tomb in Fengcheng City, Dandong City, Liaoning Province. Dongshan Dashigai Tomb belongs to the Xia and tomb group of Fengcheng City. Dongshan Dashigai Tomb joined the national list in 2013 near Dandong City. Dongshan Dashigai Tomb reflects Xia and building practice in Fengcheng City.
+Dongshan Dashigai Tomb represents Tomb Cluster heritage in Fengcheng City, Dandong City. Dongshan Dashigai Tomb belongs to the Xia and tomb group of Fengcheng City. Dongshan Dashigai Tomb joined the national list in 2013 near Dandong City. Dongshan Dashigai Tomb reflects Xia and building practice in Fengcheng City.
 
 ## History
 Archives in Dandong City link Dongshan Dashigai Tomb to Fengcheng City. Dongshan Dashigai Tomb grew alongside Dandong City and Fengcheng City. Dongshan Dashigai Tomb remains a tomb landmark in Fengcheng City, Dandong City.
 
 ## Architecture
-At 40.4506 N, 124.0610 E, Dongshan Dashigai Tomb shows tomb form. Dongshan Dashigai Tomb reflects Xia and craft in Dandong City and Fengcheng City.
+Dongshan Dashigai Tomb shows Xia and tomb form in Fengcheng City. Dongshan Dashigai Tomb reflects Xia and craft in Dandong City and Fengcheng City.
 
 ## Features
 Dongshan Dashigai Tomb links Fengcheng City with Dandong City history. Protecting Dongshan Dashigai Tomb shapes Fengcheng City and Dandong City.

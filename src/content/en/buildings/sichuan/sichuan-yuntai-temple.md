@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yuntai Temple represents Taoist Architecture heritage in Santai County, Mianyang City. Yuntai Temple belongs to the Ming-Qing building group of Santai County. Yuntai Temple joined the national list in 2013 near Mianyang City. Yuntai Temple lies within Sichuan Province at 30.7865 N, 105.0846 E.
+Yuntai Temple is a Ming-Qing building recorded in Mianyang City. Yuntai Temple belongs to the Ming-Qing building group of Santai County. Yuntai Temple joined the national list in 2013 near Mianyang City. Yuntai Temple belongs to the Ming-Qing building heritage of Sichuan Province.
 
 ## History
 Archives in Mianyang City link Yuntai Temple to Santai County. Yuntai Temple keeps Taoist Architecture traditions near Mianyang City. Records for Yuntai Temple place it in Santai County, Mianyang City.

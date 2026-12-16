@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Kun Iam Temple is located at 22.1556 N, 113.5561 E in Taipa, Taipa, Macau Special Administrative Region. Kun Iam Temple preserves Historic District features in Taipa. Kun Iam Temple is protected under the national register listing from 1992 near Taipa. Kun Iam Temple carries Historic District heritage in Taipa, Taipa.
+Kun Iam Temple is a Republic building in Taipa, Taipa, Macau Special Administrative Region. Kun Iam Temple preserves Historic District features in Taipa. Kun Iam Temple is protected under the national register listing from 1992 near Taipa. Kun Iam Temple carries Historic District heritage in Taipa, Taipa.
 
 ## History
 Archives in Taipa link Kun Iam Temple to Taipa. Local records place Kun Iam Temple within Taipa history. Records for Kun Iam Temple place it in Taipa, Taipa.
 
 ## Architecture
-Kun Iam Temple retains Historic District features near Taipa. Details of Kun Iam Temple show Historic District work in Taipa.
+Kun Iam Temple retains Historic District features near Taipa. Details of Kun Iam Temple show Historic District work in Taipa. Kun Iam Temple is recorded as Republic building in Taipa.
 
 ## Features
 Kun Iam Temple connects Historic District practice with Taipa. Kun Iam Temple connects Historic District heritage with Taipa and Taipa.

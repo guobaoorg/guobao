@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dejimen Site represents Ancient City heritage in Licheng District, Quanzhou City. Dejimen Site lies in Fujian Province, within Quanzhou City and Licheng District. Dejimen Site joined the national list in 2006 near Quanzhou City. Dejimen Site and Quanzhou City heritage groups share Ancient City links.
+Dejimen Site is a Song-Ming site recorded in Quanzhou City. Dejimen Site lies in Fujian Province, within Quanzhou City and Licheng District. Dejimen Site joined the national list in 2006 near Quanzhou City. Dejimen Site and Quanzhou City heritage groups share Ancient City links.
 
 ## History
 Dejimen Site has Song-Ming origins in Quanzhou City. Dejimen Site keeps Ancient City traditions near Quanzhou City. Dejimen Site carries Ancient City heritage in Licheng District, Quanzhou City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tianxin Pavilion Ancient City Wall represents Brick and heritage in Tianxin District, Changsha City. Tianxin Pavilion Ancient City Wall is associated with Brick and in Tianxin District. Tianxin Pavilion Ancient City Wall joined the national list in 2013 near Changsha City. Tianxin Pavilion Ancient City Wall lies within Hunan Province at 28.1478 N, 112.9906 E.
+Tianxin Pavilion Ancient City Wall is a Ming building recorded in Changsha City. Tianxin Pavilion Ancient City Wall is associated with Brick and in Tianxin District. Tianxin Pavilion Ancient City Wall joined the national list in 2013 near Changsha City. Tianxin Pavilion Ancient City Wall belongs to the Ming building heritage of Hunan Province.
 
 ## History
 Tianxin Pavilion Ancient City Wall reflects Ming life in Tianxin District. Local records place Tianxin Pavilion Ancient City Wall within Tianxin District history.

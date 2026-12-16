@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Xiangnan Student Union stands at 26.9078 N, 112.6130 E in Shigu District, Hengyang City. Former Site of Xiangnan Student Union lies in Hunan Province, within Hengyang City and Shigu District. Former Site of Xiangnan Student Union joined the national list in 2013 near Hengyang City. Former Site of Xiangnan Student Union reflects 1919 building practice in Shigu District.
+Former Site of Xiangnan Student Union belongs to the 1919 landmark group of Shigu District. Former Site of Xiangnan Student Union lies in Hunan Province, within Hengyang City and Shigu District. Former Site of Xiangnan Student Union joined the national list in 2013 near Hengyang City. Former Site of Xiangnan Student Union reflects 1919 building practice in Shigu District.
 
 ## History
 Records in Hengyang City document Former Site of Xiangnan Student Union and Shigu District history. Former Site of Xiangnan Student Union is recorded as 1919 landmark in Shigu District.
 
 ## Architecture
-Former Site of Xiangnan Student Union shows 1919 landmark features in Shigu District.
+Former Site of Xiangnan Student Union shows 1919 landmark features in Shigu District. Former Site of Xiangnan Student Union belongs to the 1919 landmark heritage of Hunan Province.
 
 ## Features
 Former Site of Xiangnan Student Union gives Shigu District a 1919 reference within Hengyang City.

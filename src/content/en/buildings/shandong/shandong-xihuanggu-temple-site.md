@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Xihuanggu Temple Site stands at 36.0816 N, 119.6998 E in Jiaozhou City, Qingdao City. Xihuanggu Temple Site is associated with Longshan in Jiaozhou City. Xihuanggu Temple Site joined the national list in 2013 near Qingdao City. Records for Xihuanggu Temple Site place it in Jiaozhou City, Qingdao City.
+Xihuanggu Temple Site belongs to the Neolithic-Western site group of Jiaozhou City. Xihuanggu Temple Site is associated with Longshan in Jiaozhou City. Xihuanggu Temple Site joined the national list in 2013 near Qingdao City. Records for Xihuanggu Temple Site place it in Jiaozhou City, Qingdao City.
 
 ## History
 Xihuanggu Temple Site reflects Neolithic-Western life in Jiaozhou City. Xihuanggu Temple Site shaped the Jiaozhou City landscape across the Neolithic-Western era. Xihuanggu Temple Site reflects Neolithic-Western building practice in Jiaozhou City.
 
 ## Architecture
-At 36.0816 N, 119.6998 E, Xihuanggu Temple Site shows site form. Xihuanggu Temple Site combines Longshan with Neolithic-Western site work in Jiaozhou City.
+Xihuanggu Temple Site shows Neolithic-Western site form in Jiaozhou City. Xihuanggu Temple Site combines Longshan with Neolithic-Western site work in Jiaozhou City.
 
 ## Features
 Xihuanggu Temple Site links Jiaozhou City with Qingdao City history. Protecting Xihuanggu Temple Site shapes Jiaozhou City and Qingdao City.

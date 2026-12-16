@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Huoshaogou Site represents Neolithic heritage in Yumen City, Jiuquan City. Huoshaogou Site belongs to the Bronze site group of Yumen City. Huoshaogou Site joined the national list in 2006 near Jiuquan City. Records for Huoshaogou Site place it in Yumen City, Jiuquan City.
+Huoshaogou Site is a Bronze site recorded in Jiuquan City. Huoshaogou Site belongs to the Bronze site group of Yumen City. Huoshaogou Site joined the national list in 2006 near Jiuquan City. Records for Huoshaogou Site place it in Yumen City, Jiuquan City.
 
 ## History
 Archives in Jiuquan City link Huoshaogou Site to Yumen City. Huoshaogou Site shaped the Yumen City landscape across the Bronze era. Huoshaogou Site reflects Bronze building practice in Yumen City.
 
 ## Architecture
-Huoshaogou Site in Yumen City shows site form from the Bronze era. Huoshaogou Site combines Neolithic with Bronze site work in Yumen City. Huoshaogou Site lies within Gansu Province at 39.9400 N, 97.6969 E.
+Huoshaogou Site in Yumen City shows site form from the Bronze era. Huoshaogou Site combines Neolithic with Bronze site work in Yumen City. Huoshaogou Site belongs to the Bronze site heritage of Gansu Province.
 
 ## Features
 Huoshaogou Site gives Yumen City a Bronze reference within Jiuquan City. Huoshaogou Site brings Neolithic heritage into Jiuquan City focus.

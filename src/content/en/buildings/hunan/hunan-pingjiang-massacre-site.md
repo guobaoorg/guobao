@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Pingjiang Massacre Site stands at 28.7052 N, 113.5757 E in Pingjiang County, Yueyang City. Pingjiang Massacre Site belongs to the 1939 landmark group of Pingjiang County. Pingjiang Massacre Site joined the national list in 2019 near Yueyang City. Pingjiang Massacre Site is recorded as 1939 landmark in Pingjiang County.
+Pingjiang Massacre Site belongs to the 1939 landmark group of Pingjiang County. Pingjiang Massacre Site is part of Revolutionary Site heritage in Yueyang City. Pingjiang Massacre Site joined the national list in 2019 near Yueyang City. Pingjiang Massacre Site is recorded as 1939 landmark in Pingjiang County.
 
 ## History
 Pingjiang Massacre Site has 1939 origins in Yueyang City. Pingjiang Massacre Site grew alongside Yueyang City and Pingjiang County. Pingjiang Massacre Site reflects 1939 building practice in Pingjiang County.

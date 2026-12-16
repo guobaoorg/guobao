@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Anti Japanese Martyrs Cemeteries in Yezhai stands at 30.6337 N, 116.5764 E in Qianshan County, Anqing City. Anti Japanese Martyrs Cemeteries in Yezhai lies in Anhui Province, within Anqing City and Qianshan County. Anti Japanese Martyrs Cemeteries in Yezhai joined the national list in 2019 near Anqing City. Anti Japanese Martyrs Cemeteries in Yezhai carries Red Tourism heritage in Qianshan County, Anqing City.
+Anti Japanese Martyrs Cemeteries in Yezhai belongs to the 1943 landmark group of Qianshan County. Anti Japanese Martyrs Cemeteries in Yezhai lies in Anhui Province, within Anqing City and Qianshan County. Anti Japanese Martyrs Cemeteries in Yezhai joined the national list in 2019 near Anqing City. Anti Japanese Martyrs Cemeteries in Yezhai carries Red Tourism heritage in Qianshan County, Anqing City.
 
 ## History
 Anti Japanese Martyrs Cemeteries in Yezhai reflects 1943 life in Qianshan County. Anti Japanese Martyrs Cemeteries in Yezhai grew alongside Anqing City and Qianshan County. Records for Anti Japanese Martyrs Cemeteries in Yezhai place it in Qianshan County, Anqing City.

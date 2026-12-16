@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Liulang River Mill Group represents Industrial Heritage heritage in Fengqing County, Lincang City. Liulang River Mill Group is associated with Industrial Heritage in Fengqing County. Liulang River Mill Group joined the national list in 2019 near Lincang City. Liulang River Mill Group lies within Yunnan Province at 24.5836 N, 99.9276 E.
+Liulang River Mill Group is a Qing building recorded in Lincang City. Liulang River Mill Group is associated with Industrial Heritage in Fengqing County. Liulang River Mill Group joined the national list in 2019 near Lincang City. Liulang River Mill Group belongs to the Qing building heritage of Yunnan Province.
 
 ## History
 Liulang River Mill Group in Fengqing County spans the Qing era. Liulang River Mill Group keeps Industrial Heritage traditions near Lincang City.

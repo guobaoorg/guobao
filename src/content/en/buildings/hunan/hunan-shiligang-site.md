@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shiligang Site represents Neolithic heritage in Lixian County, Changde City. Shiligang Site preserves Neolithic features in Lixian County. Shiligang Site joined the national list in 2013 near Changde City. Shiligang Site carries Neolithic heritage in Lixian County, Changde City.
+Shiligang Site is a Paleolithic site recorded in Changde City. Shiligang Site preserves Neolithic features in Lixian County. Shiligang Site joined the national list in 2013 near Changde City. Shiligang Site carries Neolithic heritage in Lixian County, Changde City.
 
 ## History
 Shiligang Site reflects Paleolithic life in Lixian County. Shiligang Site shaped the Lixian County landscape across the Paleolithic era. Shiligang Site reflects Paleolithic building practice in Lixian County.

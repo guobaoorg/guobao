@@ -31,7 +31,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the First Guangxi Provincial Congress of the Communist Party of China stands at 23.1144 N, 109.5680 E in Gangbei District, Guigang City. Former Site of the First Guangxi Provincial Congress of the Communist Party of China lies in Guangxi Zhuang Autonomous Region, within Guigang City and Gangbei District. Former Site of the First Guangxi Provincial Congress of the Communist Party of China joined the national list in 2019 near Guigang City.
+Former Site of the First Guangxi Provincial Congress of the Communist Party of China belongs to the 1928 landmark group of Gangbei District. Former Site of the First Guangxi Provincial Congress of the Communist Party of China lies in Guangxi Zhuang Autonomous Region, within Guigang City and Gangbei District. Former Site of the First Guangxi Provincial Congress of the Communist Party of China joined the national list in 2019 near Guigang City.
 
 ## History
 Former Site of the First Guangxi Provincial Congress of the Communist Party of China reflects 1928 life in Gangbei District.

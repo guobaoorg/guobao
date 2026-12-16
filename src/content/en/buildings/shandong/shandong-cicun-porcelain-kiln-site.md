@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Cicun Porcelain Kiln Site is located at 36.6164 N, 117.8503 E in Zichuan District, Zibo City, Shandong Province. Cicun Porcelain Kiln Site is associated with Kiln Site in Zichuan District. Cicun Porcelain Kiln Site joined the national list in 2013 near Zibo City. Cicun Porcelain Kiln Site lies within Shandong Province at 36.6164 N, 117.8503 E.
+Cicun Porcelain Kiln Site is a Tang-Yuan site in Zichuan District, Zibo City, Shandong Province. Cicun Porcelain Kiln Site is associated with Kiln Site in Zichuan District. Cicun Porcelain Kiln Site joined the national list in 2013 near Zibo City. Cicun Porcelain Kiln Site belongs to the Tang-Yuan site heritage of Shandong Province.
 
 ## History
 Records in Zibo City document Cicun Porcelain Kiln Site and Zichuan District history. Records for Cicun Porcelain Kiln Site place it in Zichuan District, Zibo City.

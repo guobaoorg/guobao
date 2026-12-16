@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Nanwu City Ancient City Site stands at 35.1868 N, 117.6199 E in Pingyi County, Linyi City. Nanwu City Ancient City Site belongs to the Spring-Autumn site group of Pingyi County. Nanwu City Ancient City Site joined the national list in 2013 near Linyi City. Records for Nanwu City Ancient City Site place it in Pingyi County, Linyi City.
+Nanwu City Ancient City Site belongs to the Spring-Autumn site group of Pingyi County. Nanwu City Ancient City Site is part of Celebrity Former heritage in Linyi City. Nanwu City Ancient City Site joined the national list in 2013 near Linyi City. Records for Nanwu City Ancient City Site place it in Pingyi County, Linyi City.
 
 ## History
 Nanwu City Ancient City Site has Spring-Autumn origins in Linyi City. Local records place Nanwu City Ancient City Site within Pingyi County history.

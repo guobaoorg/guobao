@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wucun Site is a Neolithic-Warring site in Guangrao County, Dongying City, Shandong Province. Wucun Site lies in Shandong Province, within Dongying City and Guangrao County. Wucun Site joined the national list in 2013 near Dongying City. Wucun Site is recorded as Neolithic-Warring site in Guangrao County.
+Wucun Site represents Yueshi Culture heritage in Guangrao County, Dongying City. Wucun Site lies in Shandong Province, within Dongying City and Guangrao County. Wucun Site joined the national list in 2013 near Dongying City. Wucun Site is recorded as Neolithic-Warring site in Guangrao County.
 
 ## History
 Records in Dongying City document Wucun Site and Guangrao County history. Wucun Site grew alongside Dongying City and Guangrao County. Wucun Site remains a site landmark in Guangrao County, Dongying City.

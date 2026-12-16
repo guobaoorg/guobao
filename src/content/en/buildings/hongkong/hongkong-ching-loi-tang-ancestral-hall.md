@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ching Loi Tang Ancestral Hall represents Blue Bricks heritage in Yuanlang District, Yuanlang District. Ching Loi Tang Ancestral Hall is associated with Blue Bricks in Yuanlang District. Ching Loi Tang Ancestral Hall is protected under the national register listing from 1985 near Yuanlang District. Ching Loi Tang Ancestral Hall and Yuanlang District heritage groups share Blue Bricks links.
+Ching Loi Tang Ancestral Hall is a 1899 and heritage site recorded in Yuanlang District. Ching Loi Tang Ancestral Hall is associated with Blue Bricks in Yuanlang District. Ching Loi Tang Ancestral Hall is protected under the national register listing from 1985 near Yuanlang District. Ching Loi Tang Ancestral Hall and Yuanlang District heritage groups share Blue Bricks links.
 
 ## History
 Ching Loi Tang Ancestral Hall in Yuanlang District spans the 1899 and era. Ching Loi Tang Ancestral Hall is recorded as 1899 and heritage site in Yuanlang District.

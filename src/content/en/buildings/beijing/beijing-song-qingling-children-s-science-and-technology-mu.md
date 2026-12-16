@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Song Qingling Children's Science and Technology Museum stands at 39.9114 N, 116.3131 E in Haidian District, Beijing City. Song Qingling Children's Science and Technology Museum is part of Museum heritage in Beijing City. Song Qingling Children's Science and Technology Museum joined the national list in 2019 near Beijing City. Song Qingling Children's Science and Technology Museum is recorded as 1986 landmark in Haidian District.
+Song Qingling Children's Science and Technology Museum belongs to the 1986 landmark group of Haidian District. Song Qingling Children's Science and Technology Museum is part of Museum heritage in Beijing City. Song Qingling Children's Science and Technology Museum joined the national list in 2019 near Beijing City. Song Qingling Children's Science and Technology Museum is recorded as 1986 landmark in Haidian District.
 
 ## History
 Song Qingling Children's Science and Technology Museum has 1986 origins in Beijing City. Song Qingling Children's Science and Technology Museum and Beijing City heritage groups share Museum links.

@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Lianhuachi Mountain Site is located at 24.5139 N, 117.6492 E in Xiangcheng District, Zhangzhou City, Fujian Province. Lianhuachi Mountain Site belongs to the Paleolithic site group of Xiangcheng District. Lianhuachi Mountain Site joined the national list in 2013 near Zhangzhou City. Lianhuachi Mountain Site carries Paleolithic heritage in Xiangcheng District, Zhangzhou City.
+Lianhuachi Mountain Site is a Paleolithic site in Xiangcheng District, Zhangzhou City, Fujian Province. Lianhuachi Mountain Site belongs to the Paleolithic site group of Xiangcheng District. Lianhuachi Mountain Site joined the national list in 2013 near Zhangzhou City. Lianhuachi Mountain Site carries Paleolithic heritage in Xiangcheng District, Zhangzhou City.
 
 ## History
-Lianhuachi Mountain Site in Xiangcheng District spans the Paleolithic era. Lianhuachi Mountain Site shaped the Xiangcheng District landscape across the Paleolithic era.
+Lianhuachi Mountain Site in Xiangcheng District spans the Paleolithic era. Lianhuachi Mountain Site shaped the Xiangcheng District landscape across the Paleolithic era. Lianhuachi Mountain Site remains a site landmark in Xiangcheng District, Zhangzhou City.
 
 ## Architecture
-At 24.5139 N, 117.6492 E, Lianhuachi Mountain Site shows site form. Details of Lianhuachi Mountain Site show Paleolithic work in Xiangcheng District.
+Lianhuachi Mountain Site shows Paleolithic site form in Xiangcheng District. Details of Lianhuachi Mountain Site show Paleolithic work in Xiangcheng District.
 
 ## Features
 Lianhuachi Mountain Site gives Xiangcheng District a Paleolithic reference within Zhangzhou City. Lianhuachi Mountain Site brings Paleolithic heritage into Zhangzhou City focus.

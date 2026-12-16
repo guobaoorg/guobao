@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dacheng Hall of Yonghe Confucian Temple is located at 36.7595 N, 110.6266 E in Yonghe County, Linfen City, Shanxi Province. Dacheng Hall of Yonghe Confucian Temple preserves Academy features in Yonghe County. Dacheng Hall of Yonghe Confucian Temple joined the national list in 2013 near Linfen City. Dacheng Hall of Yonghe Confucian Temple is recorded as Ming building in Yonghe County.
+Dacheng Hall of Yonghe Confucian Temple is a Ming building in Yonghe County, Linfen City, Shanxi Province. Dacheng Hall of Yonghe Confucian Temple preserves Academy features in Yonghe County. Dacheng Hall of Yonghe Confucian Temple joined the national list in 2013 near Linfen City. Dacheng Hall of Yonghe Confucian Temple is recorded as Ming building in Yonghe County.
 
 ## History
 Archives in Linfen City link Dacheng Hall of Yonghe Confucian Temple to Yonghe County. Dacheng Hall of Yonghe Confucian Temple carries Academy heritage in Yonghe County, Linfen City.

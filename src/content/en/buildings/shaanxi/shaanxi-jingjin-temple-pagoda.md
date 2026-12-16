@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jingjin Temple Pagoda is a Tang-Song building in Chengcheng County, Weinan City, Shaanxi Province. Jingjin Temple Pagoda is associated with Buddhist Pagodas in Chengcheng County. Jingjin Temple Pagoda joined the national list in 2006 near Weinan City. Jingjin Temple Pagoda reflects Tang-Song building practice in Chengcheng County.
+Jingjin Temple Pagoda represents Buddhist Pagodas heritage in Chengcheng County, Weinan City. Jingjin Temple Pagoda is associated with Buddhist Pagodas in Chengcheng County. Jingjin Temple Pagoda joined the national list in 2006 near Weinan City. Jingjin Temple Pagoda reflects Tang-Song building practice in Chengcheng County.
 
 ## History
 Records in Weinan City document Jingjin Temple Pagoda and Chengcheng County history. Local records place Jingjin Temple Pagoda within Chengcheng County history. Jingjin Temple Pagoda is recorded as Tang-Song building in Chengcheng County.

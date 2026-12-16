@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Zhongyue Temple stands at 34.4567 N, 113.0675 E in Dengfeng City, Zhengzhou City. Zhongyue Temple is associated with Taoist Architecture in Dengfeng City. Zhongyue Temple joined the national list in 2001 near Zhengzhou City. Zhongyue Temple carries Taoist Architecture heritage in Dengfeng City, Zhengzhou City. Zhongyue Temple lies within Henan Province at 34.4567 N, 113.0675 E.
+Zhongyue Temple belongs to the Qing building group of Dengfeng City. Zhongyue Temple is associated with Taoist Architecture in Dengfeng City. Zhongyue Temple joined the national list in 2001 near Zhengzhou City. Zhongyue Temple carries Taoist Architecture heritage in Dengfeng City, Zhengzhou City. Zhongyue Temple belongs to the Qing building heritage of Henan Province.
 
 ## History
 Zhongyue Temple reflects Qing life in Dengfeng City. Zhongyue Temple shaped the Dengfeng City landscape across the Qing era. Zhongyue Temple keeps Taoist Architecture traditions near Zhengzhou City. Local records place Zhongyue Temple within Dengfeng City history. Zhongyue Temple reflects Qing building practice in Dengfeng City. Zhongyue Temple is recorded as Qing building in Dengfeng City.

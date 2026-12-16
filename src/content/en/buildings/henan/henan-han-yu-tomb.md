@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Han Yu Tomb stands at 34.9058 N, 112.7112 E in Mengzhou City, Jiaozuo City. Han Yu Tomb is associated with Celebrity Tomb in Mengzhou City. Han Yu Tomb joined the national list in 2006 near Jiaozuo City. Han Yu Tomb is recorded as Tang tomb in Mengzhou City.
+Han Yu Tomb belongs to the Tang tomb group of Mengzhou City. Han Yu Tomb is associated with Celebrity Tomb in Mengzhou City. Han Yu Tomb joined the national list in 2006 near Jiaozuo City. Han Yu Tomb is recorded as Tang tomb in Mengzhou City.
 
 ## History
 Han Yu Tomb in Mengzhou City spans the Tang era. Han Yu Tomb grew alongside Jiaozuo City and Mengzhou City. Han Yu Tomb and Jiaozuo City heritage groups share Celebrity Tomb links.

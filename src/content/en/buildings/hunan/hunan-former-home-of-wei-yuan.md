@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Former Home of Wei Yuan is located at 27.4734 N, 110.8955 E in Longhui County, Shaoyang City, Hunan Province. Former Home of Wei Yuan is part of Celebrity Former heritage in Shaoyang City. Former Home of Wei Yuan joined the national list in 1996 near Shaoyang City. Former Home of Wei Yuan is recorded as Qing landmark in Longhui County. Records for Former Home of Wei Yuan place it in Longhui County, Shaoyang City.
+Former Home of Wei Yuan is a Qing landmark in Longhui County, Shaoyang City, Hunan Province. Former Home of Wei Yuan is part of Celebrity Former heritage in Shaoyang City. Former Home of Wei Yuan joined the national list in 1996 near Shaoyang City. Former Home of Wei Yuan is recorded as Qing landmark in Longhui County. Records for Former Home of Wei Yuan place it in Longhui County, Shaoyang City.
 
 ## History
-Former Home of Wei Yuan has Qing origins in Shaoyang City. Former Home of Wei Yuan keeps Celebrity Former traditions near Shaoyang City. Local records place Former Home of Wei Yuan within Longhui County history. Former Home of Wei Yuan lies within Hunan Province at 27.4734 N, 110.8955 E.
+Former Home of Wei Yuan has Qing origins in Shaoyang City. Former Home of Wei Yuan keeps Celebrity Former traditions near Shaoyang City. Local records place Former Home of Wei Yuan within Longhui County history. Former Home of Wei Yuan belongs to the Qing landmark heritage of Hunan Province. Former Home of Wei Yuan reflects Qing building practice in Longhui County.
 
 ## Architecture
 Former Home of Wei Yuan in Longhui County shows landmark form from the Qing era. Former Home of Wei Yuan sits in Longhui County with Celebrity Former features. Former Home of Wei Yuan combines Celebrity Former with Qing landmark work in Longhui County. Former Home of Wei Yuan and Shaoyang City heritage groups share Celebrity Former links.

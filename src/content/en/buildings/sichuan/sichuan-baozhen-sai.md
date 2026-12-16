@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Baozhen Sai is located at 30.3514 N, 106.0676 E in Wusheng County, Guang'an City, Sichuan Province. Baozhen Sai preserves Military Site features in Wusheng County. Baozhen Sai joined the national list in 2006 near Guang'an City. Baozhen Sai and Guang'an City heritage groups share Military Site links.
+Baozhen Sai is a Republic building in Wusheng County, Guang'an City, Sichuan Province. Baozhen Sai preserves Military Site features in Wusheng County. Baozhen Sai joined the national list in 2006 near Guang'an City. Baozhen Sai and Guang'an City heritage groups share Military Site links.
 
 ## History
 Baozhen Sai has Republic origins in Guang'an City. Baozhen Sai keeps Military Site traditions near Guang'an City. Baozhen Sai carries Military Site heritage in Wusheng County, Guang'an City.

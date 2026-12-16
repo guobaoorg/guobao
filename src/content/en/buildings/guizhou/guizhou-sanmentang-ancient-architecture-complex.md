@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Sanmentang Ancient Architecture Complex stands at 26.7823 N, 109.3297 E in Tianzhu County, Qiandongnan Miao and Dong Autonomous Prefecture. Sanmentang Ancient Architecture Complex lies in Guizhou Province, within Qiandongnan Miao and Dong Autonomous Prefecture and Tianzhu County. Sanmentang Ancient Architecture Complex joined the national list in 2013 near Qiandongnan Miao and Dong Autonomous Prefecture. Sanmentang Ancient Architecture Complex lies within Guizhou Province at 26.7823 N, 109.3297 E.
+Sanmentang Ancient Architecture Complex belongs to the Republic building group of Tianzhu County. Sanmentang Ancient Architecture Complex lies in Guizhou Province, within Qiandongnan Miao and Dong Autonomous Prefecture and Tianzhu County. Sanmentang Ancient Architecture Complex joined the national list in 2013 near Qiandongnan Miao and Dong Autonomous Prefecture. Sanmentang Ancient Architecture Complex belongs to the Republic building heritage of Guizhou Province.
 
 ## History
 Sanmentang Ancient Architecture Complex has Republic origins in Qiandongnan Miao and Dong Autonomous Prefecture. Sanmentang Ancient Architecture Complex reflects Republic building practice in Tianzhu County.
 
 ## Architecture
-Sanmentang Ancient Architecture Complex in Tianzhu County shows building form from the Republic era.
+Sanmentang Ancient Architecture Complex in Tianzhu County shows building form from the Republic era. Sanmentang Ancient Architecture Complex carries Stele Inscription heritage in Tianzhu County, Qiandongnan Miao and Dong Autonomous Prefecture.
 
 ## Features
 Sanmentang Ancient Architecture Complex stands as a Republic building in Qiandongnan Miao and Dong Autonomous Prefecture.

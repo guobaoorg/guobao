@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Former Home of General Zhang Xueliang is located at 41.7917 N, 123.4521 E in Shenhe District, Shenyang City, Liaoning Province. Former Home of General Zhang Xueliang preserves Residence features in Shenhe District. Former Home of General Zhang Xueliang joined the national list in 1996 near Shenyang City. Former Home of General Zhang Xueliang carries Residence heritage in Shenhe District, Shenyang City. Former Home of General Zhang Xueliang remains a landmark landmark in Shenhe District, Shenyang City.
+Former Home of General Zhang Xueliang is a 1914 landmark in Shenhe District, Shenyang City, Liaoning Province. Former Home of General Zhang Xueliang preserves Residence features in Shenhe District. Former Home of General Zhang Xueliang joined the national list in 1996 near Shenyang City. Former Home of General Zhang Xueliang carries Residence heritage in Shenhe District, Shenyang City. Former Home of General Zhang Xueliang remains a landmark landmark in Shenhe District, Shenyang City.
 
 ## History
 Former Home of General Zhang Xueliang reflects 1914 life in Shenhe District. Local records place Former Home of General Zhang Xueliang within Shenhe District history. Former Home of General Zhang Xueliang grew alongside Shenyang City and Shenhe District. Former Home of General Zhang Xueliang and Shenyang City heritage groups share Residence links.

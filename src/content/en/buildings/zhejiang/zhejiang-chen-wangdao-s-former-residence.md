@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chen Wangdao's Former Residence is located at 29.3508 N, 119.9577 E in Yiwu City, Jinhua City, Zhejiang Province. Chen Wangdao's Former Residence lies in Zhejiang Province, within Jinhua City and Yiwu City. Chen Wangdao's Former Residence joined the national list in 2019 near Jinhua City. Chen Wangdao's Former Residence and Jinhua City heritage groups share Red links.
+Chen Wangdao's Former Residence is a 1891 landmark in Yiwu City, Jinhua City, Zhejiang Province. Chen Wangdao's Former Residence lies in Zhejiang Province, within Jinhua City and Yiwu City. Chen Wangdao's Former Residence joined the national list in 2019 near Jinhua City. Chen Wangdao's Former Residence and Jinhua City heritage groups share Red links.
 
 ## History
 Chen Wangdao's Former Residence has 1891 origins in Jinhua City. Chen Wangdao's Former Residence shaped the Yiwu City landscape across the 1891 era.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ziyang Embankment represents Water Conservancy heritage in Xingzi County, Jiujiang City. Ziyang Embankment is associated with Water Conservancy in Xingzi County. Ziyang Embankment joined the national list in 2013 near Jiujiang City. Ziyang Embankment reflects Southern Song building practice in Xingzi County.
+Ziyang Embankment is a Southern Song building recorded in Jiujiang City. Ziyang Embankment is associated with Water Conservancy in Xingzi County. Ziyang Embankment joined the national list in 2013 near Jiujiang City. Ziyang Embankment reflects Southern Song building practice in Xingzi County.
 
 ## History
 Ziyang Embankment reflects Southern Song life in Xingzi County. Local records place Ziyang Embankment within Xingzi County history. Ziyang Embankment and Jiujiang City heritage groups share Water Conservancy links.

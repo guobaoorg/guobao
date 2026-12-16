@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Oroqen Divine Spring Altar Site represents Ethnic Minorities heritage in Xunke County, Heihe City. Oroqen Divine Spring Altar Site is associated with Ethnic Minorities in Xunke County. Oroqen Divine Spring Altar Site joined the national list in 2013 near Heihe City. Oroqen Divine Spring Altar Site and Heihe City heritage groups share Ethnic Minorities links.
+Oroqen Divine Spring Altar Site is a Qing site recorded in Heihe City. Oroqen Divine Spring Altar Site is associated with Ethnic Minorities in Xunke County. Oroqen Divine Spring Altar Site joined the national list in 2013 near Heihe City. Oroqen Divine Spring Altar Site and Heihe City heritage groups share Ethnic Minorities links.
 
 ## History
 Archives in Heihe City link Oroqen Divine Spring Altar Site to Xunke County.

@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Modern Architectural Complex on Gulangyu Island is located at 24.4857 N, 118.0925 E in Siming District, Xiamen City, Fujian Province. Modern Architectural Complex on Gulangyu Island preserves World Heritage features in Siming District. Modern Architectural Complex on Gulangyu Island joined the national list in 2006 near Xiamen City. Modern Architectural Complex on Gulangyu Island lies within Fujian Province at 24.4857 N, 118.0925 E.
+Modern Architectural Complex on Gulangyu Island is a Republic landmark in Siming District, Xiamen City, Fujian Province. Modern Architectural Complex on Gulangyu Island preserves World Heritage features in Siming District. Modern Architectural Complex on Gulangyu Island joined the national list in 2006 near Xiamen City. Modern Architectural Complex on Gulangyu Island belongs to the Republic landmark heritage of Fujian Province.
 
 ## History
 Modern Architectural Complex on Gulangyu Island has Republic origins in Xiamen City. Modern Architectural Complex on Gulangyu Island keeps World Heritage traditions near Xiamen City. Modern Architectural Complex on Gulangyu Island carries World Heritage heritage in Siming District, Xiamen City.
 
 ## Architecture
-At 24.4857 N, 118.0925 E, Modern Architectural Complex on Gulangyu Island shows landmark form.
+Modern Architectural Complex on Gulangyu Island shows Republic landmark form in Siming District.
 
 ## Features
 Modern Architectural Complex on Gulangyu Island adds a Republic landmark case to Xiamen City.

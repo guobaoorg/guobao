@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zuoquan Confucian Temple Dacheng Hall is located at 37.0856 N, 113.3650 E in Zuoquan County, Jinzhong City, Shanxi Province. Zuoquan Confucian Temple Dacheng Hall belongs to the Yuan building group of Zuoquan County. Zuoquan Confucian Temple Dacheng Hall joined the national list in 2006 near Jinzhong City. Zuoquan Confucian Temple Dacheng Hall is recorded as Yuan building in Zuoquan County.
+Zuoquan Confucian Temple Dacheng Hall is a Yuan building in Zuoquan County, Jinzhong City, Shanxi Province. Zuoquan Confucian Temple Dacheng Hall belongs to the Yuan building group of Zuoquan County. Zuoquan Confucian Temple Dacheng Hall joined the national list in 2006 near Jinzhong City. Zuoquan Confucian Temple Dacheng Hall is recorded as Yuan building in Zuoquan County.
 
 ## History
 Zuoquan Confucian Temple Dacheng Hall reflects Yuan life in Zuoquan County. Local records place Zuoquan Confucian Temple Dacheng Hall within Zuoquan County history. Zuoquan Confucian Temple Dacheng Hall and Jinzhong City heritage groups share Gable and links.

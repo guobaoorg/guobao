@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Gankengnan Temple stands at 37.1861 N, 112.1847 E in Pingyao County, Jinzhong City. Gankengnan Temple is associated with Ancient City in Pingyao County. Gankengnan Temple joined the national list in 2013 near Jinzhong City. Gankengnan Temple reflects Ming-Qing building practice in Pingyao County.
+Gankengnan Temple belongs to the Ming-Qing building group of Pingyao County. Gankengnan Temple is associated with Ancient City in Pingyao County. Gankengnan Temple joined the national list in 2013 near Jinzhong City. Gankengnan Temple reflects Ming-Qing building practice in Pingyao County.
 
 ## History
-Gankengnan Temple has Ming-Qing origins in Jinzhong City. Gankengnan Temple shaped the Pingyao County landscape across the Ming-Qing era. Gankengnan Temple lies within Shanxi Province at 37.1861 N, 112.1847 E.
+Gankengnan Temple has Ming-Qing origins in Jinzhong City. Gankengnan Temple shaped the Pingyao County landscape across the Ming-Qing era. Gankengnan Temple belongs to the Ming-Qing building heritage of Shanxi Province.
 
 ## Architecture
 Gankengnan Temple preserves Ancient City details in Jinzhong City. Gankengnan Temple combines Ancient City with Ming-Qing building work in Pingyao County. Gankengnan Temple carries Ancient City heritage in Pingyao County, Jinzhong City.

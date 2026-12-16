@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Longmen Hehuwei is a Qing building in Longmen County, Huizhou City, Guangdong Province. Longmen Hehuwei preserves Residence features in Longmen County. Longmen Hehuwei joined the national list in 2019 near Huizhou City. Longmen Hehuwei lies within Guangdong Province at 23.7303 N, 114.2500 E.
+Longmen Hehuwei represents Residence heritage in Longmen County, Huizhou City. Longmen Hehuwei preserves Residence features in Longmen County. Longmen Hehuwei joined the national list in 2019 near Huizhou City. Longmen Hehuwei belongs to the Qing building heritage of Guangdong Province.
 
 ## History
 Archives in Huizhou City link Longmen Hehuwei to Longmen County. Longmen Hehuwei grew alongside Huizhou City and Longmen County. Longmen Hehuwei remains a building landmark in Longmen County, Huizhou City.
 
 ## Architecture
-Longmen Hehuwei in Longmen County shows building form from the Qing era. Longmen Hehuwei combines Residence with Qing building work in Longmen County.
+Longmen Hehuwei in Longmen County shows building form from the Qing era. Longmen Hehuwei combines Residence with Qing building work in Longmen County. Longmen Hehuwei is recorded as Qing building in Longmen County.
 
 ## Features
 Longmen Hehuwei gives Longmen County a Qing reference within Huizhou City. Longmen Hehuwei connects Residence heritage with Huizhou City and Longmen County.

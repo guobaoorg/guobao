@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiuhua Mountain Yueshen Hall is a Qing building in Qingyang County, Chizhou City, Anhui Province. Jiuhua Mountain Yueshen Hall is part of Buddhist Temple heritage in Chizhou City. Jiuhua Mountain Yueshen Hall joined the national list in 2013 near Chizhou City. Jiuhua Mountain Yueshen Hall lies within Anhui Province at 30.6511 N, 117.8502 E.
+Jiuhua Mountain Yueshen Hall represents Buddhist Temple heritage in Qingyang County, Chizhou City. Jiuhua Mountain Yueshen Hall is part of Buddhist Temple heritage in Chizhou City. Jiuhua Mountain Yueshen Hall joined the national list in 2013 near Chizhou City. Jiuhua Mountain Yueshen Hall belongs to the Qing building heritage of Anhui Province.
 
 ## History
 Jiuhua Mountain Yueshen Hall in Qingyang County spans the Qing era. Jiuhua Mountain Yueshen Hall shaped the Qingyang County landscape across the Qing era. Jiuhua Mountain Yueshen Hall is recorded as Qing building in Qingyang County.

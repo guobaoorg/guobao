@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Lok Kok Restaurant stands at 22.1945 N, 113.5395 E in Peninsula, Peninsula. Former Lok Kok Restaurant is part of Church heritage in Peninsula. Former Lok Kok Restaurant is protected under the national register listing from 1992 near Peninsula. Former Lok Kok Restaurant carries Church heritage in Peninsula, Peninsula.
+Former Lok Kok Restaurant belongs to the Republic building group of Peninsula. Former Lok Kok Restaurant is part of Church heritage in Peninsula. Former Lok Kok Restaurant is protected under the national register listing from 1992 near Peninsula. Former Lok Kok Restaurant carries Church heritage in Peninsula, Peninsula.
 
 ## History
-Records in Peninsula document Former Lok Kok Restaurant and Peninsula history. Local records place Former Lok Kok Restaurant within Peninsula history. Former Lok Kok Restaurant lies within Macau Special Administrative Region at 22.1945 N, 113.5395 E.
+Records in Peninsula document Former Lok Kok Restaurant and Peninsula history. Local records place Former Lok Kok Restaurant within Peninsula history. Former Lok Kok Restaurant belongs to the Republic building heritage of Macau Special Administrative Region.
 
 ## Architecture
-At 22.1945 N, 113.5395 E, Former Lok Kok Restaurant shows building form. Details of Former Lok Kok Restaurant show Church work in Peninsula.
+Former Lok Kok Restaurant shows Republic building form in Peninsula. Details of Former Lok Kok Restaurant show Church work in Peninsula.
 
 ## Features
 Former Lok Kok Restaurant links Peninsula with Peninsula history. Protecting Former Lok Kok Restaurant shapes Peninsula and Peninsula.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yangfeng Ancient City Site is located at 28.9712 N, 110.0987 E in Yongshun County, Xiangxi Tujia and Miao Autonomous Prefecture, Hunan Province. Yangfeng Ancient City Site is part of Ancient City heritage in Xiangxi Tujia and Miao Autonomous Prefecture. Yangfeng Ancient City Site joined the national list in 2013 near Xiangxi Tujia and Miao Autonomous Prefecture. Yangfeng Ancient City Site reflects Song building practice in Yongshun County.
+Yangfeng Ancient City Site is a Song site in Yongshun County, Xiangxi Tujia and Miao Autonomous Prefecture, Hunan Province. Yangfeng Ancient City Site is part of Ancient City heritage in Xiangxi Tujia and Miao Autonomous Prefecture. Yangfeng Ancient City Site joined the national list in 2013 near Xiangxi Tujia and Miao Autonomous Prefecture. Yangfeng Ancient City Site reflects Song building practice in Yongshun County.
 
 ## History
 Archives in Xiangxi Tujia and Miao Autonomous Prefecture link Yangfeng Ancient City Site to Yongshun County. Yangfeng Ancient City Site remains a site landmark in Yongshun County, Xiangxi Tujia and Miao Autonomous Prefecture.

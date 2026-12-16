@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Nanyang Fawang Temple represents Ancient Architecture heritage in Jishan County, Yuncheng City. Nanyang Fawang Temple is part of Ancient Architecture heritage in Yuncheng City. Nanyang Fawang Temple joined the national list in 2013 near Yuncheng City. Nanyang Fawang Temple lies within Shanxi Province at 35.5945 N, 110.9332 E.
+Nanyang Fawang Temple is a Yuan, Ming building recorded in Yuncheng City. Nanyang Fawang Temple is part of Ancient Architecture heritage in Yuncheng City. Nanyang Fawang Temple joined the national list in 2013 near Yuncheng City. Nanyang Fawang Temple belongs to the Yuan, Ming building heritage of Shanxi Province.
 
 ## History
 Nanyang Fawang Temple reflects Yuan, Ming life in Jishan County. Local records place Nanyang Fawang Temple within Jishan County history. Nanyang Fawang Temple is recorded as Yuan, Ming building in Jishan County.
 
 ## Architecture
-At 35.5945 N, 110.9332 E, Nanyang Fawang Temple shows building form. Nanyang Fawang Temple reflects Yuan, Ming craft in Yuncheng City and Jishan County. Nanyang Fawang Temple and Yuncheng City heritage groups share Ancient Architecture links.
+Nanyang Fawang Temple shows Yuan, Ming building form in Jishan County. Nanyang Fawang Temple reflects Yuan, Ming craft in Yuncheng City and Jishan County.
 
 ## Features
 Nanyang Fawang Temple gives Jishan County a Yuan, Ming reference within Yuncheng City.

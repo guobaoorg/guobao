@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Li Zhuang Wu Temple stands at 36.3166 N, 113.3840 E in Lucheng City, Changzhi City. Li Zhuang Wu Temple is part of Guandi Temple heritage in Changzhi City. Li Zhuang Wu Temple joined the national list in 2013 near Changzhi City. Records for Li Zhuang Wu Temple place it in Lucheng City, Changzhi City.
+Li Zhuang Wu Temple belongs to the Yuan and building group of Lucheng City. Li Zhuang Wu Temple is part of Guandi Temple heritage in Changzhi City. Li Zhuang Wu Temple joined the national list in 2013 near Changzhi City. Records for Li Zhuang Wu Temple place it in Lucheng City, Changzhi City.
 
 ## History
 Li Zhuang Wu Temple has Yuan and origins in Changzhi City. Li Zhuang Wu Temple shaped the Lucheng City landscape across the Yuan and era.

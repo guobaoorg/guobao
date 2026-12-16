@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Manchun Manfo Temple is a Qing building in Jinghong City, Xishuangbanna Dai Autonomous Prefecture, Yunnan Province. Manchun Manfo Temple belongs to the Qing building group of Jinghong City. Manchun Manfo Temple joined the national list in 2013 near Xishuangbanna Dai Autonomous Prefecture. Manchun Manfo Temple is recorded as Qing building in Jinghong City.
+Manchun Manfo Temple represents Mural heritage in Jinghong City, Xishuangbanna Dai Autonomous Prefecture. Manchun Manfo Temple belongs to the Qing building group of Jinghong City. Manchun Manfo Temple joined the national list in 2013 near Xishuangbanna Dai Autonomous Prefecture. Manchun Manfo Temple is recorded as Qing building in Jinghong City.
 
 ## History
 Records in Xishuangbanna Dai Autonomous Prefecture document Manchun Manfo Temple and Jinghong City history. Manchun Manfo Temple reflects Qing building practice in Jinghong City.

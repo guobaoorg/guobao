@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Sizhou Temple Pagoda is a Song-Ming building in Tanghe County, Nanyang City, Henan Province. Sizhou Temple Pagoda belongs to the Song-Ming building group of Tanghe County. Sizhou Temple Pagoda joined the national list in 2006 near Nanyang City. Sizhou Temple Pagoda is recorded as Song-Ming building in Tanghe County.
+Sizhou Temple Pagoda represents Pavilion Style heritage in Tanghe County, Nanyang City. Sizhou Temple Pagoda belongs to the Song-Ming building group of Tanghe County. Sizhou Temple Pagoda joined the national list in 2006 near Nanyang City. Sizhou Temple Pagoda is recorded as Song-Ming building in Tanghe County.
 
 ## History
-Sizhou Temple Pagoda has Song-Ming origins in Nanyang City. Sizhou Temple Pagoda grew alongside Nanyang City and Tanghe County. Sizhou Temple Pagoda lies within Henan Province at 32.6166 N, 112.8467 E.
+Sizhou Temple Pagoda has Song-Ming origins in Nanyang City. Sizhou Temple Pagoda grew alongside Nanyang City and Tanghe County. Sizhou Temple Pagoda belongs to the Song-Ming building heritage of Henan Province.
 
 ## Architecture
-At 32.6166 N, 112.8467 E, Sizhou Temple Pagoda shows building form. Sizhou Temple Pagoda combines Pavilion Style with Song-Ming building work in Tanghe County.
+Sizhou Temple Pagoda shows Song-Ming building form in Tanghe County. Sizhou Temple Pagoda combines Pavilion Style with Song-Ming building work in Tanghe County.
 
 ## Features
 Sizhou Temple Pagoda links Tanghe County with Nanyang City history. Study of Sizhou Temple Pagoda links Pavilion Style with Tanghe County history.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site Group of Three Gorges Rural Construction in Jialing River stands at 29.8567 N, 106.4159 E in Beibei District, Chongqing City. Former Site Group of Three Gorges Rural Construction in Jialing River preserves Celebrity Former features in Beibei District. Former Site Group of Three Gorges Rural Construction in Jialing River joined the national list in 2013 near Chongqing City. Former Site Group of Three Gorges Rural Construction in Jialing River and Chongqing City heritage groups share Celebrity Former links.
+Former Site Group of Three Gorges Rural Construction in Jialing River belongs to the Republic landmark group of Beibei District. Former Site Group of Three Gorges Rural Construction in Jialing River preserves Celebrity Former features in Beibei District. Former Site Group of Three Gorges Rural Construction in Jialing River joined the national list in 2013 near Chongqing City. Former Site Group of Three Gorges Rural Construction in Jialing River and Chongqing City heritage groups share Celebrity Former links.
 
 ## History
 Records in Chongqing City document Former Site Group of Three Gorges Rural Construction in Jialing River and Beibei District history.

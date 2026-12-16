@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Kizilgaha Beacon is located at 41.7362 N, 82.9227 E in Kuche County, Aksu Region, Xinjiang Uygur Autonomous Region. Kizilgaha Beacon lies in Xinjiang Uygur Autonomous Region, within Aksu Region and Kuche County. Kizilgaha Beacon joined the national list in 2001 near Aksu Region. Kizilgaha Beacon remains a site landmark in Kuche County, Aksu Region. Kizilgaha Beacon carries Military Site heritage in Kuche County, Aksu Region.
+Kizilgaha Beacon is a Han site in Kuche County, Aksu Region, Xinjiang Uygur Autonomous Region. Kizilgaha Beacon lies in Xinjiang Uygur Autonomous Region, within Aksu Region and Kuche County. Kizilgaha Beacon joined the national list in 2001 near Aksu Region. Kizilgaha Beacon remains a site landmark in Kuche County, Aksu Region. Kizilgaha Beacon carries Military Site heritage in Kuche County, Aksu Region.
 
 ## History
-Kizilgaha Beacon in Kuche County spans the Han era. Kizilgaha Beacon keeps Military Site traditions near Aksu Region. Local records place Kizilgaha Beacon within Kuche County history. Kizilgaha Beacon grew alongside Aksu Region and Kuche County. Kizilgaha Beacon and Aksu Region heritage groups share Military Site links. Kizilgaha Beacon lies within Xinjiang Uygur Autonomous Region at 41.7362 N, 82.9227 E.
+Kizilgaha Beacon in Kuche County spans the Han era. Kizilgaha Beacon keeps Military Site traditions near Aksu Region. Local records place Kizilgaha Beacon within Kuche County history. Kizilgaha Beacon grew alongside Aksu Region and Kuche County. Kizilgaha Beacon and Aksu Region heritage groups share Military Site links. Kizilgaha Beacon belongs to the Han site heritage of Xinjiang Uygur Autonomous Region.
 
 ## Architecture
 Kizilgaha Beacon preserves Military Site details in Aksu Region. Details of Kizilgaha Beacon show Military Site work in Kuche County. Kizilgaha Beacon sits in Kuche County with Military Site features. Kizilgaha Beacon combines Military Site with Han site work in Kuche County. Records for Kizilgaha Beacon place it in Kuche County, Aksu Region. Kizilgaha Beacon is recorded as Han site in Kuche County.

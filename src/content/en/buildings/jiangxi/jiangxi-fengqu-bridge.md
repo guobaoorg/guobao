@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fengqu Bridge represents Buddhist Sites heritage in Yifeng County, Yichun City. Fengqu Bridge belongs to the Song building group of Yifeng County. Fengqu Bridge joined the national list in 2013 near Yichun City. Fengqu Bridge reflects Song building practice in Yifeng County.
+Fengqu Bridge is a Song building recorded in Yichun City. Fengqu Bridge belongs to the Song building group of Yifeng County. Fengqu Bridge joined the national list in 2013 near Yichun City. Fengqu Bridge reflects Song building practice in Yifeng County.
 
 ## History
 Records in Yichun City document Fengqu Bridge and Yifeng County history. Fengqu Bridge keeps Buddhist Sites traditions near Yichun City. Fengqu Bridge is recorded as Song building in Yifeng County.

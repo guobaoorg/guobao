@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-"Xin Xiu Bai Shui Lu Ji" Cliffs stands at 33.8887 N, 106.0226 E in Huixian County, Longnan City. "Xin Xiu Bai Shui Lu Ji" Cliffs preserves Stele Inscription features in Huixian County. "Xin Xiu Bai Shui Lu Ji" Cliffs joined the national list in 2006 near Longnan City. Records for "Xin Xiu Bai Shui Lu Ji" Cliffs place it in Huixian County, Longnan City.
+"Xin Xiu Bai Shui Lu Ji" Cliffs belongs to the Song grotto group of Huixian County. "Xin Xiu Bai Shui Lu Ji" Cliffs preserves Stele Inscription features in Huixian County. "Xin Xiu Bai Shui Lu Ji" Cliffs joined the national list in 2006 near Longnan City. Records for "Xin Xiu Bai Shui Lu Ji" Cliffs place it in Huixian County, Longnan City.
 
 ## History
-Records in Longnan City document "Xin Xiu Bai Shui Lu Ji" Cliffs and Huixian County history. "Xin Xiu Bai Shui Lu Ji" Cliffs lies within Gansu Province at 33.8887 N, 106.0226 E.
+Records in Longnan City document "Xin Xiu Bai Shui Lu Ji" Cliffs and Huixian County history. "Xin Xiu Bai Shui Lu Ji" Cliffs belongs to the Song grotto heritage of Gansu Province.
 
 ## Architecture
 "Xin Xiu Bai Shui Lu Ji" Cliffs preserves Stele Inscription details in Longnan City.

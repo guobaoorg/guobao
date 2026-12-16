@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Salt Industry Bank represents Western-style Houses heritage in Heping District, Tianjin City. Former Site of Salt Industry Bank is associated with Western-style Houses in Heping District. Former Site of Salt Industry Bank joined the national list in 2006 near Tianjin City. Former Site of Salt Industry Bank carries Western-style Houses heritage in Heping District, Tianjin City.
+Former Site of Salt Industry Bank is a Republic landmark recorded in Tianjin City. Former Site of Salt Industry Bank is associated with Western-style Houses in Heping District. Former Site of Salt Industry Bank joined the national list in 2006 near Tianjin City. Former Site of Salt Industry Bank carries Western-style Houses heritage in Heping District, Tianjin City.
 
 ## History
 Records in Tianjin City document Former Site of Salt Industry Bank and Heping District history. Records for Former Site of Salt Industry Bank place it in Heping District, Tianjin City.

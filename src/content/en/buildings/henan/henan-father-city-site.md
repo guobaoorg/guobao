@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Father City Site represents Ancient City heritage in Baofeng County, Pingdingshan City. Father City Site is associated with Ancient City in Baofeng County. Father City Site joined the national list in 2013 near Pingdingshan City. Father City Site carries Ancient City heritage in Baofeng County, Pingdingshan City.
+Father City Site is a Eastern Zhou site recorded in Pingdingshan City. Father City Site is associated with Ancient City in Baofeng County. Father City Site joined the national list in 2013 near Pingdingshan City. Father City Site carries Ancient City heritage in Baofeng County, Pingdingshan City.
 
 ## History
-Father City Site has Eastern Zhou origins in Pingdingshan City. Father City Site keeps Ancient City traditions near Pingdingshan City. Father City Site lies within Henan Province at 33.8516 N, 113.2488 E.
+Father City Site has Eastern Zhou origins in Pingdingshan City. Father City Site keeps Ancient City traditions near Pingdingshan City. Father City Site belongs to the Eastern Zhou site heritage of Henan Province.
 
 ## Architecture
 Father City Site preserves Ancient City details in Pingdingshan City. Details of Father City Site show Ancient City work in Baofeng County.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Lanzhou office of the Eighth Route Army represents Red Tourism heritage in Chengguan District, Lanzhou City. Former Site of the Lanzhou office of the Eighth Route Army is associated with Red Tourism in Chengguan District. Former Site of the Lanzhou office of the Eighth Route Army joined the national list in 2013 near Lanzhou City. Former Site of the Lanzhou office of the Eighth Route Army is recorded as 1937—1943 landmark in Chengguan District.
+Former Site of the Lanzhou office of the Eighth Route Army is a 1937—1943 landmark recorded in Lanzhou City. Former Site of the Lanzhou office of the Eighth Route Army is associated with Red Tourism in Chengguan District. Former Site of the Lanzhou office of the Eighth Route Army joined the national list in 2013 near Lanzhou City. Former Site of the Lanzhou office of the Eighth Route Army is recorded as 1937—1943 landmark in Chengguan District.
 
 ## History
 Former Site of the Lanzhou office of the Eighth Route Army has 1937—1943 origins in Lanzhou City.

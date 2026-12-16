@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Bei'an Wu Clan Ancestral Hall is a Qing building in Shexian County, Huangshan City, Anhui Province. Bei'an Wu Clan Ancestral Hall belongs to the Qing building group of Shexian County. Bei'an Wu Clan Ancestral Hall joined the national list in 2013 near Huangshan City. Bei'an Wu Clan Ancestral Hall remains a building landmark in Shexian County, Huangshan City.
+Bei'an Wu Clan Ancestral Hall represents Wood Carving heritage in Shexian County, Huangshan City. Bei'an Wu Clan Ancestral Hall belongs to the Qing building group of Shexian County. Bei'an Wu Clan Ancestral Hall joined the national list in 2013 near Huangshan City. Bei'an Wu Clan Ancestral Hall remains a building landmark in Shexian County, Huangshan City.
 
 ## History
 Bei'an Wu Clan Ancestral Hall reflects Qing life in Shexian County. Bei'an Wu Clan Ancestral Hall shaped the Shexian County landscape across the Qing era.
 
 ## Architecture
-At 29.9093 N, 118.5760 E, Bei'an Wu Clan Ancestral Hall shows building form.
+Bei'an Wu Clan Ancestral Hall shows Qing building form in Shexian County. Details of Bei'an Wu Clan Ancestral Hall show Wood Carving work in Shexian County.
 
 ## Features
 Bei'an Wu Clan Ancestral Hall links Shexian County with Huangshan City history. Protecting Bei'an Wu Clan Ancestral Hall shapes Shexian County and Huangshan City.

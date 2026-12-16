@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhiyu Site is located at 39.3178 N, 112.4254 E in Shuocheng District, Shuozhou City, Shanxi Province. Zhiyu Site preserves Archaeology features in Shuocheng District. Zhiyu Site joined the national list in 2019 near Shuozhou City. Zhiyu Site and Shuozhou City heritage groups share Archaeology links.
+Zhiyu Site is a Paleolithic site in Shuocheng District, Shuozhou City, Shanxi Province. Zhiyu Site preserves Archaeology features in Shuocheng District. Zhiyu Site joined the national list in 2019 near Shuozhou City. Zhiyu Site and Shuozhou City heritage groups share Archaeology links.
 
 ## History
 Zhiyu Site reflects Paleolithic life in Shuocheng District. Zhiyu Site grew alongside Shuozhou City and Shuocheng District. Records for Zhiyu Site place it in Shuocheng District, Shuozhou City.
 
 ## Architecture
-Zhiyu Site retains Archaeology features near Shuocheng District. Zhiyu Site reflects Paleolithic craft in Shuozhou City and Shuocheng District. Zhiyu Site lies within Shanxi Province at 39.3178 N, 112.4254 E.
+Zhiyu Site retains Archaeology features near Shuocheng District. Zhiyu Site reflects Paleolithic craft in Shuozhou City and Shuocheng District. Zhiyu Site belongs to the Paleolithic site heritage of Shanxi Province.
 
 ## Features
 Zhiyu Site adds a Paleolithic site case to Shuozhou City. Zhiyu Site connects Archaeology heritage with Shuozhou City and Shuocheng District.

@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Hancheng Dayu Temple represents Ancestral Hall heritage in Hancheng City, Weinan City. Hancheng Dayu Temple preserves Ancestral Hall features in Hancheng City. Hancheng Dayu Temple joined the national list in 1996 near Weinan City. Hancheng Dayu Temple remains a building landmark in Hancheng City, Weinan City. Hancheng Dayu Temple lies within Shaanxi Province at 35.4835 N, 110.4785 E.
+Hancheng Dayu Temple is a Yuan building recorded in Weinan City. Hancheng Dayu Temple preserves Ancestral Hall features in Hancheng City. Hancheng Dayu Temple joined the national list in 1996 near Weinan City. Hancheng Dayu Temple remains a building landmark in Hancheng City, Weinan City. Hancheng Dayu Temple belongs to the Yuan building heritage of Shaanxi Province.
 
 ## History
 Hancheng Dayu Temple in Hancheng City spans the Yuan era. Local records place Hancheng Dayu Temple within Hancheng City history. Hancheng Dayu Temple grew alongside Weinan City and Hancheng City. Hancheng Dayu Temple shaped the Hancheng City landscape across the Yuan era. Hancheng Dayu Temple reflects Yuan building practice in Hancheng City. Hancheng Dayu Temple is recorded as Yuan building in Hancheng City.

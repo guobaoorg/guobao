@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Donggu Pingmin Bank stands at 27.0853 N, 115.0098 E in Qingyuan District, Ji'an City. Former Site of Donggu Pingmin Bank preserves Commerce features in Qingyuan District. Former Site of Donggu Pingmin Bank joined the national list in 2013 near Ji'an City. Former Site of Donggu Pingmin Bank reflects 1928—1930 building practice in Qingyuan District.
+Former Site of Donggu Pingmin Bank belongs to the 1928—1930 landmark group of Qingyuan District. Former Site of Donggu Pingmin Bank preserves Commerce features in Qingyuan District. Former Site of Donggu Pingmin Bank joined the national list in 2013 near Ji'an City. Former Site of Donggu Pingmin Bank reflects 1928—1930 building practice in Qingyuan District.
 
 ## History
 Former Site of Donggu Pingmin Bank reflects 1928—1930 life in Qingyuan District. Former Site of Donggu Pingmin Bank shaped the Qingyuan District landscape across the 1928—1930 era. Records for Former Site of Donggu Pingmin Bank place it in Qingyuan District, Ji'an City.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site Group of Nanquan Anti Japanese War represents Revolutionary Site heritage in Banan District, Chongqing City. Former Site Group of Nanquan Anti Japanese War is associated with Revolutionary Site in Banan District. Former Site Group of Nanquan Anti Japanese War joined the national list in 2013 near Chongqing City. Former Site Group of Nanquan Anti Japanese War carries Revolutionary Site heritage in Banan District, Chongqing City.
+Former Site Group of Nanquan Anti Japanese War is a 1938—1946 landmark recorded in Chongqing City. Former Site Group of Nanquan Anti Japanese War is associated with Revolutionary Site in Banan District. Former Site Group of Nanquan Anti Japanese War joined the national list in 2013 near Chongqing City. Former Site Group of Nanquan Anti Japanese War carries Revolutionary Site heritage in Banan District, Chongqing City.
 
 ## History
 Records in Chongqing City document Former Site Group of Nanquan Anti Japanese War and Banan District history. Former Site Group of Nanquan Anti Japanese War is recorded as 1938—1946 landmark in Banan District.

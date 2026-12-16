@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Erling Pagoda stands at 29.8191 N, 121.5424 E in Yinzhou District, Ningbo City. Erling Pagoda preserves Buddhist Pagodas features in Yinzhou District. Erling Pagoda joined the national list in 2013 near Ningbo City. Erling Pagoda and Ningbo City heritage groups share Buddhist Pagodas links.
+Erling Pagoda belongs to the Song building group of Yinzhou District. Erling Pagoda preserves Buddhist Pagodas features in Yinzhou District. Erling Pagoda joined the national list in 2013 near Ningbo City. Erling Pagoda and Ningbo City heritage groups share Buddhist Pagodas links.
 
 ## History
 Erling Pagoda has Song origins in Ningbo City. Local records place Erling Pagoda within Yinzhou District history. Erling Pagoda carries Buddhist Pagodas heritage in Yinzhou District, Ningbo City.

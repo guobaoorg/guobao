@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the New Fourth Army Headquarters in Huanghuatang is located at 32.8886 N, 118.7450 E in Xuyi County, Huai'an City, Jiangsu Province. Former Site of the New Fourth Army Headquarters in Huanghuatang belongs to the 1943—1945 landmark group of Xuyi County. Former Site of the New Fourth Army Headquarters in Huanghuatang joined the national list in 2019 near Huai'an City. Former Site of the New Fourth Army Headquarters in Huanghuatang is recorded as 1943—1945 landmark in Xuyi County.
+Former Site of the New Fourth Army Headquarters in Huanghuatang is a 1943—1945 landmark in Xuyi County, Huai'an City, Jiangsu Province. Former Site of the New Fourth Army Headquarters in Huanghuatang belongs to the 1943—1945 landmark group of Xuyi County. Former Site of the New Fourth Army Headquarters in Huanghuatang joined the national list in 2019 near Huai'an City. Former Site of the New Fourth Army Headquarters in Huanghuatang is recorded as 1943—1945 landmark in Xuyi County.
 
 ## History
 Records in Huai'an City document Former Site of the New Fourth Army Headquarters in Huanghuatang and Xuyi County history.

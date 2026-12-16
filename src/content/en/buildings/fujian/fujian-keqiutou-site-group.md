@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Keqiutou Site Group stands at 25.6247 N, 119.7491 E in Pingtan County, Fuzhou City. Keqiutou Site Group is part of Austronesian heritage in Fuzhou City. Keqiutou Site Group joined the national list in 2019 near Fuzhou City. Keqiutou Site Group is recorded as Neolithic site in Pingtan County.
+Keqiutou Site Group belongs to the Neolithic site group of Pingtan County. Keqiutou Site Group is part of Austronesian heritage in Fuzhou City. Keqiutou Site Group joined the national list in 2019 near Fuzhou City. Keqiutou Site Group is recorded as Neolithic site in Pingtan County.
 
 ## History
 Keqiutou Site Group has Neolithic origins in Fuzhou City. Keqiutou Site Group grew alongside Fuzhou City and Pingtan County. Keqiutou Site Group and Fuzhou City heritage groups share Austronesian links.

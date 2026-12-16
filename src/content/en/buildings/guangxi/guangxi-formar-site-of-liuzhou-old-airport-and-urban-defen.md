@@ -28,13 +28,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Formar Site of Liuzhou Old Airport and Urban Defense Works stands at 24.2996 N, 109.4023 E in Liunan District, Liuzhou City. Formar Site of Liuzhou Old Airport and Urban Defense Works preserves Revolutionary Site features in Liunan District. Formar Site of Liuzhou Old Airport and Urban Defense Works joined the national list in 2013 near Liuzhou City. Records for Formar Site of Liuzhou Old Airport and Urban Defense Works place it in Liunan District, Liuzhou City.
+Formar Site of Liuzhou Old Airport and Urban Defense Works belongs to the 1929 landmark group of Liunan District. Formar Site of Liuzhou Old Airport and Urban Defense Works preserves Revolutionary Site features in Liunan District. Formar Site of Liuzhou Old Airport and Urban Defense Works joined the national list in 2013 near Liuzhou City. Records for Formar Site of Liuzhou Old Airport and Urban Defense Works place it in Liunan District, Liuzhou City.
 
 ## History
 Archives in Liuzhou City link Formar Site of Liuzhou Old Airport and Urban Defense Works to Liunan District.
 
 ## Architecture
-At 24.2996 N, 109.4023 E, Formar Site of Liuzhou Old Airport and Urban Defense Works shows landmark form.
+Formar Site of Liuzhou Old Airport and Urban Defense Works shows 1929 landmark form in Liunan District.
 
 ## Features
 Formar Site of Liuzhou Old Airport and Urban Defense Works connects Revolutionary Site practice with Liunan District.

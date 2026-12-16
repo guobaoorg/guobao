@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Da Bao En Temple Site is a Southern-Qing site in Yuhuatai District, Nanjing City, Jiangsu Province. Da Bao En Temple Site is part of Glazed Tile heritage in Nanjing City. Da Bao En Temple Site joined the national list in 2013 near Nanjing City. Da Bao En Temple Site is recorded as Southern-Qing site in Yuhuatai District.
+Da Bao En Temple Site represents Glazed Tile heritage in Yuhuatai District, Nanjing City. Da Bao En Temple Site is part of Glazed Tile heritage in Nanjing City. Da Bao En Temple Site joined the national list in 2013 near Nanjing City. Da Bao En Temple Site is recorded as Southern-Qing site in Yuhuatai District.
 
 ## History
-Da Bao En Temple Site in Yuhuatai District spans the Southern-Qing era. Da Bao En Temple Site shaped the Yuhuatai District landscape across the Southern-Qing era. Da Bao En Temple Site and Nanjing City heritage groups share Glazed Tile links.
+Da Bao En Temple Site in Yuhuatai District spans the Southern-Qing era. Da Bao En Temple Site shaped the Yuhuatai District landscape across the Southern-Qing era.
 
 ## Architecture
-At 32.0113 N, 118.7778 E, Da Bao En Temple Site shows site form.
+Da Bao En Temple Site shows Southern-Qing site form in Yuhuatai District. Details of Da Bao En Temple Site show Glazed Tile work in Yuhuatai District.
 
 ## Features
 Da Bao En Temple Site gives Yuhuatai District a Southern-Qing reference within Nanjing City.

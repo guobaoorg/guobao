@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Hangtou Site is located at 35.5801 N, 118.8316 E in Juxian County, Rizhao City, Shandong Province. Hangtou Site is part of Dawenkou Culture heritage in Rizhao City. Hangtou Site joined the national list in 2013 near Rizhao City. Hangtou Site is recorded as Neolithic-Warring site in Juxian County.
+Hangtou Site is a Neolithic-Warring site in Juxian County, Rizhao City, Shandong Province. Hangtou Site is part of Dawenkou Culture heritage in Rizhao City. Hangtou Site joined the national list in 2013 near Rizhao City. Hangtou Site is recorded as Neolithic-Warring site in Juxian County.
 
 ## History
 Hangtou Site reflects Neolithic-Warring life in Juxian County. Local records place Hangtou Site within Juxian County history. Hangtou Site carries Dawenkou Culture heritage in Juxian County, Rizhao City.
 
 ## Architecture
-At 35.5801 N, 118.8316 E, Hangtou Site shows site form. Details of Hangtou Site show Dawenkou Culture work in Juxian County.
+Hangtou Site shows Neolithic-Warring site form in Juxian County. Details of Hangtou Site show Dawenkou Culture work in Juxian County. Hangtou Site and Rizhao City heritage groups share Dawenkou Culture links.
 
 ## Features
 Hangtou Site stands as a Neolithic-Warring site in Rizhao City. Hangtou Site connects Dawenkou Culture heritage with Rizhao City and Juxian County.

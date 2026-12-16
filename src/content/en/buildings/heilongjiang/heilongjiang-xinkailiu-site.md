@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Xinkailiu Site is located at 45.5276 N, 131.8392 E in Mishan City, Jixi City, Heilongjiang Province. Xinkailiu Site belongs to the Neolithic site group of Mishan City. Xinkailiu Site joined the national list in 2019 near Jixi City. Records for Xinkailiu Site place it in Mishan City, Jixi City.
+Xinkailiu Site is a Neolithic site in Mishan City, Jixi City, Heilongjiang Province. Xinkailiu Site belongs to the Neolithic site group of Mishan City. Xinkailiu Site joined the national list in 2019 near Jixi City. Records for Xinkailiu Site place it in Mishan City, Jixi City.
 
 ## History
-Archives in Jixi City link Xinkailiu Site to Mishan City. Xinkailiu Site keeps Tombs traditions near Jixi City. Xinkailiu Site lies within Heilongjiang Province at 45.5276 N, 131.8392 E.
+Archives in Jixi City link Xinkailiu Site to Mishan City. Xinkailiu Site keeps Tombs traditions near Jixi City. Xinkailiu Site belongs to the Neolithic site heritage of Heilongjiang Province.
 
 ## Architecture
-Xinkailiu Site shows Neolithic site features in Mishan City. Xinkailiu Site combines Tombs with Neolithic site work in Mishan City.
+Xinkailiu Site shows Neolithic site features in Mishan City. Xinkailiu Site combines Tombs with Neolithic site work in Mishan City. Xinkailiu Site is recorded as Neolithic site in Mishan City.
 
 ## Features
 Xinkailiu Site stands as a Neolithic site in Jixi City. Xinkailiu Site connects Tombs heritage with Jixi City and Mishan City.

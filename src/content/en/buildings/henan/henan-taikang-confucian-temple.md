@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Taikang Confucian Temple is a Qing building in Taikang County, Zhoukou City, Henan Province. Taikang Confucian Temple is part of Academy heritage in Zhoukou City. Taikang Confucian Temple joined the national list in 2006 near Zhoukou City. Records for Taikang Confucian Temple place it in Taikang County, Zhoukou City.
+Taikang Confucian Temple represents Academy heritage in Taikang County, Zhoukou City. Taikang Confucian Temple is part of Academy heritage in Zhoukou City. Taikang Confucian Temple joined the national list in 2006 near Zhoukou City. Records for Taikang Confucian Temple place it in Taikang County, Zhoukou City.
 
 ## History
 Taikang Confucian Temple has Qing origins in Zhoukou City. Local records place Taikang Confucian Temple within Taikang County history. Taikang Confucian Temple reflects Qing building practice in Taikang County.
 
 ## Architecture
-Taikang Confucian Temple preserves Academy details in Zhoukou City. Taikang Confucian Temple combines Academy with Qing building work in Taikang County.
+Taikang Confucian Temple preserves Academy details in Zhoukou City. Taikang Confucian Temple combines Academy with Qing building work in Taikang County. Taikang Confucian Temple carries Academy heritage in Taikang County, Zhoukou City.
 
 ## Features
 Taikang Confucian Temple connects Academy practice with Taikang County. Taikang Confucian Temple brings Academy heritage into Zhoukou City focus.

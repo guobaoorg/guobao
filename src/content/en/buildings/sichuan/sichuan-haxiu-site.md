@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Haxiu Site is a Neolithic site in Malkang County, Aba Tibetan and Qiang Autonomous Prefecture, Sichuan Province. Haxiu Site is associated with Majiayao in Malkang County. Haxiu Site joined the national list in 2013 near Aba Tibetan and Qiang Autonomous Prefecture. Haxiu Site is recorded as Neolithic site in Malkang County.
+Haxiu Site represents Majiayao heritage in Malkang County, Aba Tibetan and Qiang Autonomous Prefecture. Haxiu Site is associated with Majiayao in Malkang County. Haxiu Site joined the national list in 2013 near Aba Tibetan and Qiang Autonomous Prefecture. Haxiu Site is recorded as Neolithic site in Malkang County.
 
 ## History
 Haxiu Site in Malkang County spans the Neolithic era. Haxiu Site shaped the Malkang County landscape across the Neolithic era. Haxiu Site and Aba Tibetan and Qiang Autonomous Prefecture heritage groups share Majiayao links.
 
 ## Architecture
-At 31.9080 N, 102.2048 E, Haxiu Site shows site form. Details of Haxiu Site show Majiayao work in Malkang County.
+Haxiu Site shows Neolithic site form in Malkang County. Details of Haxiu Site show Majiayao work in Malkang County. Haxiu Site remains a site landmark in Malkang County, Aba Tibetan and Qiang Autonomous Prefecture.
 
 ## Features
 Haxiu Site links Malkang County with Aba Tibetan and Qiang Autonomous Prefecture history.

@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Yongtai Village Architectural Complex is located at 25.8699 N, 118.9280 E in Yongtai County, Fuzhou City, Fujian Province. Yongtai Village Architectural Complex is part of Residence heritage in Fuzhou City. Yongtai Village Architectural Complex joined the national list in 2019 near Fuzhou City. Yongtai Village Architectural Complex reflects Qing building practice in Yongtai County.
+Yongtai Village Architectural Complex is a Qing building in Yongtai County, Fuzhou City, Fujian Province. Yongtai Village Architectural Complex is part of Residence heritage in Fuzhou City. Yongtai Village Architectural Complex joined the national list in 2019 near Fuzhou City. Yongtai Village Architectural Complex reflects Qing building practice in Yongtai County.
 
 ## History
-Yongtai Village Architectural Complex has Qing origins in Fuzhou City. Yongtai Village Architectural Complex grew alongside Fuzhou City and Yongtai County.
+Yongtai Village Architectural Complex has Qing origins in Fuzhou City. Yongtai Village Architectural Complex grew alongside Fuzhou City and Yongtai County. Yongtai Village Architectural Complex is recorded as Qing building in Yongtai County.
 
 ## Architecture
 Yongtai Village Architectural Complex preserves Residence details in Fuzhou City. Details of Yongtai Village Architectural Complex show Residence work in Yongtai County.

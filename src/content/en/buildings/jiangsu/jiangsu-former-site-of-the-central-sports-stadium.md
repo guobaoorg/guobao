@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Central Sports Stadium is located at 32.0454 N, 118.8632 E in Xuanwu District, Nanjing City, Jiangsu Province. Former Site of the Central Sports Stadium is associated with Public Architecture in Xuanwu District. Former Site of the Central Sports Stadium joined the national list in 2006 near Nanjing City. Former Site of the Central Sports Stadium is recorded as Republic landmark in Xuanwu District.
+Former Site of the Central Sports Stadium is a Republic landmark in Xuanwu District, Nanjing City, Jiangsu Province. Former Site of the Central Sports Stadium is associated with Public Architecture in Xuanwu District. Former Site of the Central Sports Stadium joined the national list in 2006 near Nanjing City. Former Site of the Central Sports Stadium is recorded as Republic landmark in Xuanwu District.
 
 ## History
 Records in Nanjing City document Former Site of the Central Sports Stadium and Xuanwu District history. Former Site of the Central Sports Stadium remains a landmark landmark in Xuanwu District, Nanjing City.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Guangsheng Temple Pagoda stands at 41.5309 N, 121.2336 E in Yixian County, Jinzhou City. Guangsheng Temple Pagoda belongs to the Liao building group of Yixian County. Guangsheng Temple Pagoda joined the national list in 2013 near Jinzhou City. Guangsheng Temple Pagoda reflects Liao building practice in Yixian County.
+Guangsheng Temple Pagoda belongs to the Liao building group of Yixian County. Guangsheng Temple Pagoda is part of Octagonal heritage in Jinzhou City. Guangsheng Temple Pagoda joined the national list in 2013 near Jinzhou City. Guangsheng Temple Pagoda reflects Liao building practice in Yixian County.
 
 ## History
 Archives in Jinzhou City link Guangsheng Temple Pagoda to Yixian County. Guangsheng Temple Pagoda keeps Octagonal traditions near Jinzhou City. Records for Guangsheng Temple Pagoda place it in Yixian County, Jinzhou City.

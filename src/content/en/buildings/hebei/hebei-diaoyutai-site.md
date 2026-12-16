@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Diaoyutai Site stands at 38.6161 N, 114.7005 E in Quyang County, Baoding City. Diaoyutai Site preserves Neolithic features in Quyang County. Diaoyutai Site joined the national list in 2006 near Baoding City. Diaoyutai Site remains a site landmark in Quyang County, Baoding City.
+Diaoyutai Site belongs to the Neolithic site group of Quyang County. Diaoyutai Site preserves Neolithic features in Quyang County. Diaoyutai Site joined the national list in 2006 near Baoding City. Diaoyutai Site remains a site landmark in Quyang County, Baoding City.
 
 ## History
 Diaoyutai Site reflects Neolithic life in Quyang County. Diaoyutai Site grew alongside Baoding City and Quyang County. Diaoyutai Site reflects Neolithic building practice in Quyang County.

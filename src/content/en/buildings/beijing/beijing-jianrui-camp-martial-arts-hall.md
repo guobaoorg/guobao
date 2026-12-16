@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Jianrui Camp Martial Arts Hall represents Military Site heritage in Haidian District, Beijing City. Jianrui Camp Martial Arts Hall belongs to the Qing building group of Haidian District. Jianrui Camp Martial Arts Hall joined the national list in 2006 near Beijing City. Jianrui Camp Martial Arts Hall is recorded as Qing building in Haidian District.
+Jianrui Camp Martial Arts Hall is a Qing building recorded in Beijing City. Jianrui Camp Martial Arts Hall belongs to the Qing building group of Haidian District. Jianrui Camp Martial Arts Hall joined the national list in 2006 near Beijing City. Jianrui Camp Martial Arts Hall is recorded as Qing building in Haidian District.
 
 ## History
-Jianrui Camp Martial Arts Hall has Qing origins in Beijing City. Jianrui Camp Martial Arts Hall keeps Military Site traditions near Beijing City.
+Jianrui Camp Martial Arts Hall has Qing origins in Beijing City. Jianrui Camp Martial Arts Hall keeps Military Site traditions near Beijing City. Jianrui Camp Martial Arts Hall reflects Qing building practice in Haidian District.
 
 ## Architecture
 Jianrui Camp Martial Arts Hall preserves Military Site details in Beijing City. Jianrui Camp Martial Arts Hall reflects Qing craft in Beijing City and Haidian District.

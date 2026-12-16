@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Cheung Chau Yuk Hui Temple represents Residence heritage in Lidao District, Lidao District. Cheung Chau Yuk Hui Temple preserves Residence features in Lidao District. Cheung Chau Yuk Hui Temple is protected under the national register listing from 1981 near Lidao District. Cheung Chau Yuk Hui Temple is recorded as Unknown temple in Lidao District.
+Cheung Chau Yuk Hui Temple is a Unknown temple recorded in Lidao District. Cheung Chau Yuk Hui Temple preserves Residence features in Lidao District. Cheung Chau Yuk Hui Temple is protected under the national register listing from 1981 near Lidao District. Cheung Chau Yuk Hui Temple is recorded as Unknown temple in Lidao District.
 
 ## History
-Cheung Chau Yuk Hui Temple reflects Unknown life in Lidao District. Cheung Chau Yuk Hui Temple grew alongside Lidao District and Lidao District. Cheung Chau Yuk Hui Temple carries Residence heritage in Lidao District, Lidao District.
+Cheung Chau Yuk Hui Temple reflects Unknown life in Lidao District. Cheung Chau Yuk Hui Temple grew alongside Lidao District and Lidao District.
 
 ## Architecture
-At 22.2740 N, 113.9453 E, Cheung Chau Yuk Hui Temple shows temple form.
+Cheung Chau Yuk Hui Temple shows Unknown temple form in Lidao District. Cheung Chau Yuk Hui Temple sits in Lidao District with Residence features.
 
 ## Features
 Cheung Chau Yuk Hui Temple links Lidao District with Lidao District history. Study of Cheung Chau Yuk Hui Temple links Residence with Lidao District history.

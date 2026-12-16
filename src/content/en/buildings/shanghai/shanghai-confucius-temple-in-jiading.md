@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Confucius Temple in Jiading is located at 31.3776 N, 121.2609 E in Jiading District, Shanghai City, Shanghai City. Confucius Temple in Jiading is associated with Confucian Temple in Jiading District. Confucius Temple in Jiading joined the national list in 2013 near Shanghai City. Confucius Temple in Jiading remains a building landmark in Jiading District, Shanghai City.
+Confucius Temple in Jiading is a Ming-Qing building in Jiading District, Shanghai City, Shanghai City. Confucius Temple in Jiading is associated with Confucian Temple in Jiading District. Confucius Temple in Jiading joined the national list in 2013 near Shanghai City. Confucius Temple in Jiading remains a building landmark in Jiading District, Shanghai City.
 
 ## History
 Confucius Temple in Jiading reflects Ming-Qing life in Jiading District. Confucius Temple in Jiading grew alongside Shanghai City and Jiading District.

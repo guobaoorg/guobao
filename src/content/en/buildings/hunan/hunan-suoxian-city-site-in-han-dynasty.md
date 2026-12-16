@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Suoxian City Site in Han Dynasty stands at 29.0217 N, 111.6752 E in Dingcheng District, Changde City. Suoxian City Site in Han Dynasty preserves City Wall features in Dingcheng District. Suoxian City Site in Han Dynasty joined the national list in 2013 near Changde City. Suoxian City Site in Han Dynasty is recorded as Han site in Dingcheng District.
+Suoxian City Site in Han Dynasty belongs to the Han site group of Dingcheng District. Suoxian City Site in Han Dynasty preserves City Wall features in Dingcheng District. Suoxian City Site in Han Dynasty joined the national list in 2013 near Changde City. Suoxian City Site in Han Dynasty is recorded as Han site in Dingcheng District.
 
 ## History
-Suoxian City Site in Han Dynasty reflects Han life in Dingcheng District. Suoxian City Site in Han Dynasty shaped the Dingcheng District landscape across the Han era. Suoxian City Site in Han Dynasty lies within Hunan Province at 29.0217 N, 111.6752 E.
+Suoxian City Site in Han Dynasty reflects Han life in Dingcheng District. Suoxian City Site in Han Dynasty shaped the Dingcheng District landscape across the Han era. Suoxian City Site in Han Dynasty belongs to the Han site heritage of Hunan Province.
 
 ## Architecture
 Suoxian City Site in Han Dynasty in Dingcheng District shows site form from the Han era.

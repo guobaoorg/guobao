@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-2 Jesuit Memorial Square represents Residence heritage in Peninsula, Peninsula. 2 Jesuit Memorial Square is part of Residence heritage in Peninsula. 2 Jesuit Memorial Square is protected under the national register listing from 1992 near Peninsula. Records for 2 Jesuit Memorial Square place it in Peninsula, Peninsula.
+2 Jesuit Memorial Square is a Republic building recorded in Peninsula. 2 Jesuit Memorial Square is part of Residence heritage in Peninsula. 2 Jesuit Memorial Square is protected under the national register listing from 1992 near Peninsula. Records for 2 Jesuit Memorial Square place it in Peninsula, Peninsula.
 
 ## History
 Records in Peninsula document 2 Jesuit Memorial Square and Peninsula history. Local records place 2 Jesuit Memorial Square within Peninsula history. 2 Jesuit Memorial Square reflects Republic building practice in Peninsula.

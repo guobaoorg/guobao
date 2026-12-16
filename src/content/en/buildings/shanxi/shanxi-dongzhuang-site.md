@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dongzhuang Site represents Settlement Sites heritage in Ruicheng County, Yuncheng City. Dongzhuang Site is part of Settlement Sites heritage in Yuncheng City. Dongzhuang Site joined the national list in 2013 near Yuncheng City. Dongzhuang Site carries Settlement Sites heritage in Ruicheng County, Yuncheng City.
+Dongzhuang Site is a Neolithic site recorded in Yuncheng City. Dongzhuang Site is part of Settlement Sites heritage in Yuncheng City. Dongzhuang Site joined the national list in 2013 near Yuncheng City. Dongzhuang Site carries Settlement Sites heritage in Ruicheng County, Yuncheng City.
 
 ## History
 Dongzhuang Site reflects Neolithic life in Ruicheng County. Dongzhuang Site keeps Settlement Sites traditions near Yuncheng City. Dongzhuang Site is recorded as Neolithic site in Ruicheng County.

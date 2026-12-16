@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Bawang Chaoshan City Ruins is located at 41.1232 N, 126.1883 E in Ji'an City, Tonghua City, Jilin Province. Bawang Chaoshan City Ruins is part of Ethnic Minorities heritage in Tonghua City. Bawang Chaoshan City Ruins joined the national list in 2019 near Tonghua City. Bawang Chaoshan City Ruins reflects Han-Tang building practice in Ji'an City.
+Bawang Chaoshan City Ruins is a Han-Tang site in Ji'an City, Tonghua City, Jilin Province. Bawang Chaoshan City Ruins is part of Ethnic Minorities heritage in Tonghua City. Bawang Chaoshan City Ruins joined the national list in 2019 near Tonghua City. Bawang Chaoshan City Ruins reflects Han-Tang building practice in Ji'an City.
 
 ## History
 Bawang Chaoshan City Ruins reflects Han-Tang life in Ji'an City. Bawang Chaoshan City Ruins keeps Ethnic Minorities traditions near Tonghua City. Bawang Chaoshan City Ruins carries Ethnic Minorities heritage in Ji'an City, Tonghua City.

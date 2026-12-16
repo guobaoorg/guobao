@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tuqiao Sluice Site stands at 36.4346 N, 115.9828 E in Dongchangfu District, Liaocheng City. Tuqiao Sluice Site preserves Stone Structure features in Dongchangfu District. Tuqiao Sluice Site joined the national list in 2013 near Liaocheng City. Tuqiao Sluice Site reflects Ming building practice in Dongchangfu District.
+Tuqiao Sluice Site belongs to the Ming site group of Dongchangfu District. Tuqiao Sluice Site preserves Stone Structure features in Dongchangfu District. Tuqiao Sluice Site joined the national list in 2013 near Liaocheng City. Tuqiao Sluice Site reflects Ming building practice in Dongchangfu District.
 
 ## History
 Archives in Liaocheng City link Tuqiao Sluice Site to Dongchangfu District. Local records place Tuqiao Sluice Site within Dongchangfu District history. Tuqiao Sluice Site and Liaocheng City heritage groups share Stone Structure links.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tao Shu Tomb represents Celebrity Tomb heritage in Anhua County, Yiyang City. Tao Shu Tomb lies in Hunan Province, within Yiyang City and Anhua County. Tao Shu Tomb joined the national list in 2013 near Yiyang City. Tao Shu Tomb remains a tomb landmark in Anhua County, Yiyang City.
+Tao Shu Tomb is a Qing tomb recorded in Yiyang City. Tao Shu Tomb lies in Hunan Province, within Yiyang City and Anhua County. Tao Shu Tomb joined the national list in 2013 near Yiyang City. Tao Shu Tomb remains a tomb landmark in Anhua County, Yiyang City.
 
 ## History
 Tao Shu Tomb reflects Qing life in Anhua County. Tao Shu Tomb grew alongside Yiyang City and Anhua County. Tao Shu Tomb carries Celebrity Tomb heritage in Anhua County, Yiyang City.

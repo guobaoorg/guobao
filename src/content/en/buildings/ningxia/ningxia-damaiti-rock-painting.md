@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Damaiti Rock Painting stands at 37.5140 N, 105.1868 E in Shapotou District, Zhongwei City. Damaiti Rock Painting preserves Rock Painting features in Shapotou District. Damaiti Rock Painting joined the national list in 2019 near Zhongwei City. Damaiti Rock Painting and Zhongwei City heritage groups share Rock Painting links.
+Damaiti Rock Painting belongs to the Neolithic-Western grotto group of Shapotou District. Damaiti Rock Painting preserves Rock Painting features in Shapotou District. Damaiti Rock Painting joined the national list in 2019 near Zhongwei City. Damaiti Rock Painting and Zhongwei City heritage groups share Rock Painting links.
 
 ## History
 Damaiti Rock Painting in Shapotou District spans the Neolithic-Western era. Damaiti Rock Painting grew alongside Zhongwei City and Shapotou District. Records for Damaiti Rock Painting place it in Shapotou District, Zhongwei City.
 
 ## Architecture
-At 37.5140 N, 105.1868 E, Damaiti Rock Painting shows grotto form. Damaiti Rock Painting reflects Neolithic-Western craft in Zhongwei City and Shapotou District.
+Damaiti Rock Painting shows Neolithic-Western grotto form in Shapotou District. Damaiti Rock Painting reflects Neolithic-Western craft in Zhongwei City and Shapotou District.
 
 ## Features
 Damaiti Rock Painting links Shapotou District with Zhongwei City history. Study of Damaiti Rock Painting links Rock Painting with Shapotou District history.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Gesar Thirty Generals Spirit Pagoda and Dana Temple is a Song and building in Nangqian County, Yushu Tibetan Autonomous Prefecture, Qinghai Province. Gesar Thirty Generals Spirit Pagoda and Dana Temple belongs to the Song and building group of Nangqian County. Gesar Thirty Generals Spirit Pagoda and Dana Temple joined the national list in 2006 near Yushu Tibetan Autonomous Prefecture. Gesar Thirty Generals Spirit Pagoda and Dana Temple carries Ethnic Minorities heritage in Nangqian County, Yushu Tibetan Autonomous Prefecture.
+Gesar Thirty Generals Spirit Pagoda and Dana Temple represents Ethnic Minorities heritage in Nangqian County, Yushu Tibetan Autonomous Prefecture. Gesar Thirty Generals Spirit Pagoda and Dana Temple belongs to the Song and building group of Nangqian County. Gesar Thirty Generals Spirit Pagoda and Dana Temple joined the national list in 2006 near Yushu Tibetan Autonomous Prefecture. Gesar Thirty Generals Spirit Pagoda and Dana Temple carries Ethnic Minorities heritage in Nangqian County, Yushu Tibetan Autonomous Prefecture.
 
 ## History
 Gesar Thirty Generals Spirit Pagoda and Dana Temple in Nangqian County spans the Song and era.

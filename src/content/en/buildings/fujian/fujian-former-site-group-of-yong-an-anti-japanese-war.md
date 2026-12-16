@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site Group of Yong'an Anti Japanese War represents Revolutionary Site heritage in Yong'an City, Sanming City. Former Site Group of Yong'an Anti Japanese War is associated with Revolutionary Site in Yong'an City. Former Site Group of Yong'an Anti Japanese War joined the national list in 2013 near Sanming City. Records for Former Site Group of Yong'an Anti Japanese War place it in Yong'an City, Sanming City.
+Former Site Group of Yong'an Anti Japanese War is a 1938—1945 landmark recorded in Sanming City. Former Site Group of Yong'an Anti Japanese War is associated with Revolutionary Site in Yong'an City. Former Site Group of Yong'an Anti Japanese War joined the national list in 2013 near Sanming City. Records for Former Site Group of Yong'an Anti Japanese War place it in Yong'an City, Sanming City.
 
 ## History
 Former Site Group of Yong'an Anti Japanese War in Yong'an City spans the 1938—1945 era. Former Site Group of Yong'an Anti Japanese War carries Revolutionary Site heritage in Yong'an City, Sanming City.
 
 ## Architecture
-At 25.9793 N, 117.3692 E, Former Site Group of Yong'an Anti Japanese War shows landmark form.
+Former Site Group of Yong'an Anti Japanese War shows 1938—1945 landmark form in Yong'an City.
 
 ## Features
 Former Site Group of Yong'an Anti Japanese War adds a 1938—1945 landmark case to Sanming City.

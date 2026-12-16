@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Shaliangpo Tomb Group is a Han tomb in Tianzhen County, Datong City, Shanxi Province. Shaliangpo Tomb Group lies in Shanxi Province, within Datong City and Tianzhen County. Shaliangpo Tomb Group joined the national list in 2006 near Datong City. Shaliangpo Tomb Group is recorded as Han tomb in Tianzhen County.
+Shaliangpo Tomb Group represents Frontier Archaeology heritage in Tianzhen County, Datong City. Shaliangpo Tomb Group lies in Shanxi Province, within Datong City and Tianzhen County. Shaliangpo Tomb Group joined the national list in 2006 near Datong City. Shaliangpo Tomb Group is recorded as Han tomb in Tianzhen County.
 
 ## History
 Records in Datong City document Shaliangpo Tomb Group and Tianzhen County history. Shaliangpo Tomb Group grew alongside Datong City and Tianzhen County. Shaliangpo Tomb Group and Datong City heritage groups share Frontier Archaeology links.
 
 ## Architecture
-Shaliangpo Tomb Group in Tianzhen County shows tomb form from the Han era.
+Shaliangpo Tomb Group in Tianzhen County shows tomb form from the Han era. Records for Shaliangpo Tomb Group place it in Tianzhen County, Datong City.
 
 ## Features
 Shaliangpo Tomb Group adds a Han tomb case to Datong City. Protecting Shaliangpo Tomb Group shapes Tianzhen County and Datong City.

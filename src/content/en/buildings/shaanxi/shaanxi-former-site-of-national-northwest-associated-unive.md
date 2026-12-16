@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of National Northwest Associated University represents Education heritage in Chenggu County, Hanzhong City. Former Site of National Northwest Associated University belongs to the 1938—1946 landmark group of Chenggu County. Former Site of National Northwest Associated University joined the national list in 2019 near Hanzhong City. Former Site of National Northwest Associated University lies within Shaanxi Province at 33.1589 N, 107.3292 E.
+Former Site of National Northwest Associated University is a 1938—1946 landmark recorded in Hanzhong City. Former Site of National Northwest Associated University belongs to the 1938—1946 landmark group of Chenggu County. Former Site of National Northwest Associated University joined the national list in 2019 near Hanzhong City. Former Site of National Northwest Associated University belongs to the 1938—1946 landmark heritage of Shaanxi Province.
 
 ## History
 Former Site of National Northwest Associated University reflects 1938—1946 life in Chenggu County. Former Site of National Northwest Associated University remains a landmark landmark in Chenggu County, Hanzhong City.

@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Monument to Sichuan Tibet and Qinghai Tibet Highway stands at 29.6483 N, 91.0957 E in Chengguan District, Lhasa City. Monument to Sichuan Tibet and Qinghai Tibet Highway preserves Red Tourism features in Chengguan District. Monument to Sichuan Tibet and Qinghai Tibet Highway joined the national list in 2019 near Lhasa City. Monument to Sichuan Tibet and Qinghai Tibet Highway carries Red Tourism heritage in Chengguan District, Lhasa City.
+Monument to Sichuan Tibet and Qinghai Tibet Highway belongs to the 1984 landmark group of Chengguan District. Monument to Sichuan Tibet and Qinghai Tibet Highway preserves Red Tourism features in Chengguan District. Monument to Sichuan Tibet and Qinghai Tibet Highway joined the national list in 2019 near Lhasa City. Monument to Sichuan Tibet and Qinghai Tibet Highway carries Red Tourism heritage in Chengguan District, Lhasa City.
 
 ## History
-Records in Lhasa City document Monument to Sichuan Tibet and Qinghai Tibet Highway and Chengguan District history. Monument to Sichuan Tibet and Qinghai Tibet Highway lies within Tibet Autonomous Region at 29.6483 N, 91.0957 E.
+Records in Lhasa City document Monument to Sichuan Tibet and Qinghai Tibet Highway and Chengguan District history. Monument to Sichuan Tibet and Qinghai Tibet Highway belongs to the 1984 landmark heritage of Tibet Autonomous Region.
 
 ## Architecture
 Monument to Sichuan Tibet and Qinghai Tibet Highway shows 1984 landmark features in Chengguan District.

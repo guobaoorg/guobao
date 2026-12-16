@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Chawuhu Ancient Tomb Group stands at 42.8210 N, 85.1910 E in Hejing County, Bayingolin Mongolian Autonomous Prefecture. Chawuhu Ancient Tomb Group lies in Xinjiang Uygur Autonomous Region, within Bayingolin Mongolian Autonomous Prefecture and Hejing County. Chawuhu Ancient Tomb Group joined the national list in 2001 near Bayingolin Mongolian Autonomous Prefecture. Chawuhu Ancient Tomb Group remains a tomb landmark in Hejing County, Bayingolin Mongolian Autonomous Prefecture. Chawuhu Ancient Tomb Group lies within Xinjiang Uygur Autonomous Region at 42.8210 N, 85.1910 E.
+Chawuhu Ancient Tomb Group belongs to the Spring-Autumn tomb group of Hejing County. Chawuhu Ancient Tomb Group lies in Xinjiang Uygur Autonomous Region, within Bayingolin Mongolian Autonomous Prefecture and Hejing County. Chawuhu Ancient Tomb Group joined the national list in 2001 near Bayingolin Mongolian Autonomous Prefecture. Chawuhu Ancient Tomb Group remains a tomb landmark in Hejing County, Bayingolin Mongolian Autonomous Prefecture. Chawuhu Ancient Tomb Group belongs to the Spring-Autumn tomb heritage of Xinjiang Uygur Autonomous Region.
 
 ## History
 Chawuhu Ancient Tomb Group has Spring-Autumn origins in Bayingolin Mongolian Autonomous Prefecture. Local records place Chawuhu Ancient Tomb Group within Hejing County history. Chawuhu Ancient Tomb Group grew alongside Bayingolin Mongolian Autonomous Prefecture and Hejing County. Chawuhu Ancient Tomb Group and Bayingolin Mongolian Autonomous Prefecture heritage groups share Tomb Cluster links.

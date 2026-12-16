@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Beiganquan Shengmu Temple stands at 36.2272 N, 113.2669 E in Pingshun County, Changzhi City. Beiganquan Shengmu Temple preserves Madonna features in Pingshun County. Beiganquan Shengmu Temple joined the national list in 2013 near Changzhi City. Beiganquan Shengmu Temple carries Madonna heritage in Pingshun County, Changzhi City.
+Beiganquan Shengmu Temple belongs to the Yuan and building group of Pingshun County. Beiganquan Shengmu Temple preserves Madonna features in Pingshun County. Beiganquan Shengmu Temple joined the national list in 2013 near Changzhi City. Beiganquan Shengmu Temple carries Madonna heritage in Pingshun County, Changzhi City.
 
 ## History
 Beiganquan Shengmu Temple reflects Yuan and life in Pingshun County. Beiganquan Shengmu Temple keeps Madonna traditions near Changzhi City. Beiganquan Shengmu Temple and Changzhi City heritage groups share Madonna links.

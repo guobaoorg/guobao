@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Mianzhu Ancient City Site is located at 31.1446 N, 104.4143 E in Jingyang District, Deyang City, Sichuan Province. Mianzhu Ancient City Site preserves Government Office features in Jingyang District. Mianzhu Ancient City Site joined the national list in 2019 near Deyang City. Mianzhu Ancient City Site reflects Han and building practice in Jingyang District.
+Mianzhu Ancient City Site is a Han and site in Jingyang District, Deyang City, Sichuan Province. Mianzhu Ancient City Site preserves Government Office features in Jingyang District. Mianzhu Ancient City Site joined the national list in 2019 near Deyang City. Mianzhu Ancient City Site reflects Han and building practice in Jingyang District.
 
 ## History
 Mianzhu Ancient City Site in Jingyang District spans the Han and era. Mianzhu Ancient City Site grew alongside Deyang City and Jingyang District.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ningqiang Qiang People's Cemetery is a Song-Qing tomb in Ningqiang County, Hanzhong City, Shaanxi Province. Ningqiang Qiang People's Cemetery is associated with Ethnic Minority in Ningqiang County. Ningqiang Qiang People's Cemetery joined the national list in 2013 near Hanzhong City. Ningqiang Qiang People's Cemetery remains a tomb landmark in Ningqiang County, Hanzhong City.
+Ningqiang Qiang People's Cemetery represents Ethnic Minority heritage in Ningqiang County, Hanzhong City. Ningqiang Qiang People's Cemetery is associated with Ethnic Minority in Ningqiang County. Ningqiang Qiang People's Cemetery joined the national list in 2013 near Hanzhong City. Ningqiang Qiang People's Cemetery remains a tomb landmark in Ningqiang County, Hanzhong City.
 
 ## History
 Ningqiang Qiang People's Cemetery reflects Song-Qing life in Ningqiang County. Ningqiang Qiang People's Cemetery keeps Ethnic Minority traditions near Hanzhong City. Ningqiang Qiang People's Cemetery and Hanzhong City heritage groups share Ethnic Minority links.

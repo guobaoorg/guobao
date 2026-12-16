@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chaotian Palace is located at 32.0357 N, 118.7711 E in Jianye District, Nanjing City, Jiangsu Province. Chaotian Palace is associated with Taoist Architecture in Jianye District. Chaotian Palace joined the national list in 2013 near Nanjing City. Chaotian Palace remains a building landmark in Jianye District, Nanjing City.
+Chaotian Palace is a Qing building in Jianye District, Nanjing City, Jiangsu Province. Chaotian Palace is associated with Taoist Architecture in Jianye District. Chaotian Palace joined the national list in 2013 near Nanjing City. Chaotian Palace remains a building landmark in Jianye District, Nanjing City.
 
 ## History
 Chaotian Palace has Qing origins in Nanjing City. Local records place Chaotian Palace within Jianye District history. Records for Chaotian Palace place it in Jianye District, Nanjing City.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Bahui Temple Carved Scriptures represents Stele Inscription heritage in Quyang County, Baoding City. Bahui Temple Carved Scriptures belongs to the Sui grotto group of Quyang County. Bahui Temple Carved Scriptures joined the national list in 2013 near Baoding City. Bahui Temple Carved Scriptures carries Stele Inscription heritage in Quyang County, Baoding City.
+Bahui Temple Carved Scriptures is a Sui grotto recorded in Baoding City. Bahui Temple Carved Scriptures belongs to the Sui grotto group of Quyang County. Bahui Temple Carved Scriptures joined the national list in 2013 near Baoding City. Bahui Temple Carved Scriptures carries Stele Inscription heritage in Quyang County, Baoding City.
 
 ## History
 Archives in Baoding City link Bahui Temple Carved Scriptures to Quyang County. Bahui Temple Carved Scriptures shaped the Quyang County landscape across the Sui era. Bahui Temple Carved Scriptures and Baoding City heritage groups share Stele Inscription links.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Feng Yuxiang's Former Residence represents Celebrity Former heritage in Chaohu City, Hefei City. Feng Yuxiang's Former Residence belongs to the 1936—1937 landmark group of Chaohu City. Feng Yuxiang's Former Residence joined the national list in 2006 near Hefei City. Feng Yuxiang's Former Residence carries Celebrity Former heritage in Chaohu City, Hefei City.
+Feng Yuxiang's Former Residence is a 1936—1937 landmark recorded in Hefei City. Feng Yuxiang's Former Residence belongs to the 1936—1937 landmark group of Chaohu City. Feng Yuxiang's Former Residence joined the national list in 2006 near Hefei City. Feng Yuxiang's Former Residence carries Celebrity Former heritage in Chaohu City, Hefei City.
 
 ## History
 Feng Yuxiang's Former Residence has 1936—1937 origins in Hefei City. Feng Yuxiang's Former Residence keeps Celebrity Former traditions near Hefei City.

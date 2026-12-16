@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Cliff Statues of Shimen Dafo Temple is a Song-Yuan grotto in Jiangjin District, Chongqing City, Chongqing City. Cliff Statues of Shimen Dafo Temple is associated with Buddhist Art in Jiangjin District. Cliff Statues of Shimen Dafo Temple joined the national list in 2013 near Chongqing City. Cliff Statues of Shimen Dafo Temple and Chongqing City heritage groups share Buddhist Art links.
+Cliff Statues of Shimen Dafo Temple represents Buddhist Art heritage in Jiangjin District, Chongqing City. Cliff Statues of Shimen Dafo Temple is associated with Buddhist Art in Jiangjin District. Cliff Statues of Shimen Dafo Temple joined the national list in 2013 near Chongqing City. Cliff Statues of Shimen Dafo Temple and Chongqing City heritage groups share Buddhist Art links.
 
 ## History
 Cliff Statues of Shimen Dafo Temple reflects Song-Yuan life in Jiangjin District. Cliff Statues of Shimen Dafo Temple keeps Buddhist Art traditions near Chongqing City. Cliff Statues of Shimen Dafo Temple reflects Song-Yuan building practice in Jiangjin District.
 
 ## Architecture
-At 29.1012 N, 106.0272 E, Cliff Statues of Shimen Dafo Temple shows grotto form.
+Cliff Statues of Shimen Dafo Temple shows Song-Yuan grotto form in Jiangjin District.
 
 ## Features
 Cliff Statues of Shimen Dafo Temple links Jiangjin District with Chongqing City history.

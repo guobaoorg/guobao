@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Sites of the Qing Army and Navy Headquarters represents Military Site heritage in Dongcheng District, Beijing City. Former Sites of the Qing Army and Navy Headquarters is associated with Military Site in Dongcheng District. Former Sites of the Qing Army and Navy Headquarters joined the national list in 2006 near Beijing City. Former Sites of the Qing Army and Navy Headquarters reflects Qing building practice in Dongcheng District.
+Former Sites of the Qing Army and Navy Headquarters is a Qing landmark recorded in Beijing City. Former Sites of the Qing Army and Navy Headquarters is associated with Military Site in Dongcheng District. Former Sites of the Qing Army and Navy Headquarters joined the national list in 2006 near Beijing City. Former Sites of the Qing Army and Navy Headquarters reflects Qing building practice in Dongcheng District.
 
 ## History
 Former Sites of the Qing Army and Navy Headquarters has Qing origins in Beijing City. Former Sites of the Qing Army and Navy Headquarters carries Military Site heritage in Dongcheng District, Beijing City.

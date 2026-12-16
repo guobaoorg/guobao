@@ -26,10 +26,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Bell Tower of Kaiyuan Temple is a Tang-Qing building in Zhengding County, Shijiazhuang City, Hebei Province. Bell Tower of Kaiyuan Temple belongs to the Tang-Qing building group of Zhengding County. Bell Tower of Kaiyuan Temple joined the national list in 1988 near Shijiazhuang City. Bell Tower of Kaiyuan Temple and Shijiazhuang City heritage groups share Chinese Buddhism links. Bell Tower of Kaiyuan Temple carries Chinese Buddhism heritage in Zhengding County, Shijiazhuang City.
+Bell Tower of Kaiyuan Temple represents Chinese Buddhism heritage in Zhengding County, Shijiazhuang City. Bell Tower of Kaiyuan Temple belongs to the Tang-Qing building group of Zhengding County. Bell Tower of Kaiyuan Temple joined the national list in 1988 near Shijiazhuang City. Bell Tower of Kaiyuan Temple and Shijiazhuang City heritage groups share Chinese Buddhism links. Bell Tower of Kaiyuan Temple carries Chinese Buddhism heritage in Zhengding County, Shijiazhuang City.
 
 ## History
-Records in Shijiazhuang City document Bell Tower of Kaiyuan Temple and Zhengding County history. Local records place Bell Tower of Kaiyuan Temple within Zhengding County history. Bell Tower of Kaiyuan Temple grew alongside Shijiazhuang City and Zhengding County. Bell Tower of Kaiyuan Temple lies within Hebei Province at 38.1396 N, 114.5653 E. Bell Tower of Kaiyuan Temple remains a building landmark in Zhengding County, Shijiazhuang City.
+Records in Shijiazhuang City document Bell Tower of Kaiyuan Temple and Zhengding County history. Local records place Bell Tower of Kaiyuan Temple within Zhengding County history. Bell Tower of Kaiyuan Temple grew alongside Shijiazhuang City and Zhengding County. Bell Tower of Kaiyuan Temple belongs to the Tang-Qing building heritage of Hebei Province. Bell Tower of Kaiyuan Temple remains a building landmark in Zhengding County, Shijiazhuang City.
 
 ## Architecture
 Bell Tower of Kaiyuan Temple retains Chinese Buddhism features near Zhengding County. Bell Tower of Kaiyuan Temple reflects Tang-Qing craft in Shijiazhuang City and Zhengding County. Details of Bell Tower of Kaiyuan Temple show Chinese Buddhism work in Zhengding County. Bell Tower of Kaiyuan Temple reflects Tang-Qing building practice in Zhengding County.

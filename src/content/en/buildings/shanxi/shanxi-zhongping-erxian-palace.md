@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhongping Erxian Palace is located at 35.8033 N, 113.0769 E in Gaoping City, Jincheng City, Shanxi Province. Zhongping Erxian Palace is associated with Gable and in Gaoping City. Zhongping Erxian Palace joined the national list in 2006 near Jincheng City. Zhongping Erxian Palace remains a building landmark in Gaoping City, Jincheng City.
+Zhongping Erxian Palace is a Jin-Qing building in Gaoping City, Jincheng City, Shanxi Province. Zhongping Erxian Palace is associated with Gable and in Gaoping City. Zhongping Erxian Palace joined the national list in 2006 near Jincheng City. Zhongping Erxian Palace remains a building landmark in Gaoping City, Jincheng City.
 
 ## History
-Zhongping Erxian Palace in Gaoping City spans the Jin-Qing era. Zhongping Erxian Palace keeps Gable and traditions near Jincheng City. Zhongping Erxian Palace lies within Shanxi Province at 35.8033 N, 113.0769 E.
+Zhongping Erxian Palace in Gaoping City spans the Jin-Qing era. Zhongping Erxian Palace keeps Gable and traditions near Jincheng City. Zhongping Erxian Palace belongs to the Jin-Qing building heritage of Shanxi Province.
 
 ## Architecture
-Zhongping Erxian Palace in Gaoping City shows building form from the Jin-Qing era.
+Zhongping Erxian Palace in Gaoping City shows building form from the Jin-Qing era. Records for Zhongping Erxian Palace place it in Gaoping City, Jincheng City.
 
 ## Features
 Zhongping Erxian Palace adds a Jin-Qing building case to Jincheng City. Protecting Zhongping Erxian Palace shapes Gaoping City and Jincheng City.

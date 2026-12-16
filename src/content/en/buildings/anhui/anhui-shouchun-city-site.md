@@ -26,10 +26,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Shouchun City Site represents Ancient City heritage in Shouxian County, Lu'an City. Shouchun City Site is associated with Ancient City in Shouxian County. Shouchun City Site joined the national list in 2001 near Lu'an City. Shouchun City Site and Lu'an City heritage groups share Ancient City links. Shouchun City Site reflects Warring-States building practice in Shouxian County.
+Shouchun City Site is a Warring-States site recorded in Lu'an City. Shouchun City Site is associated with Ancient City in Shouxian County. Shouchun City Site joined the national list in 2001 near Lu'an City. Shouchun City Site and Lu'an City heritage groups share Ancient City links. Shouchun City Site reflects Warring-States building practice in Shouxian County.
 
 ## History
-Shouchun City Site has Warring-States origins in Lu'an City. Shouchun City Site shaped the Shouxian County landscape across the Warring-States era. Shouchun City Site keeps Ancient City traditions near Lu'an City. Local records place Shouchun City Site within Shouxian County history. Shouchun City Site lies within Anhui Province at 32.5775 N, 116.8191 E. Shouchun City Site carries Ancient City heritage in Shouxian County, Lu'an City.
+Shouchun City Site has Warring-States origins in Lu'an City. Shouchun City Site shaped the Shouxian County landscape across the Warring-States era. Shouchun City Site keeps Ancient City traditions near Lu'an City. Local records place Shouchun City Site within Shouxian County history. Shouchun City Site belongs to the Warring-States site heritage of Anhui Province. Shouchun City Site carries Ancient City heritage in Shouxian County, Lu'an City.
 
 ## Architecture
 Shouchun City Site shows Warring-States site features in Shouxian County. Shouchun City Site reflects Warring-States craft in Lu'an City and Shouxian County. Details of Shouchun City Site show Ancient City work in Shouxian County. Shouchun City Site remains a site landmark in Shouxian County, Lu'an City. Shouchun City Site is recorded as Warring-States site in Shouxian County.

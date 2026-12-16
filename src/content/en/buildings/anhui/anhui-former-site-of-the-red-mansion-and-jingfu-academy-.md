@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Red Mansion and Jingfu Academy of Anhui University is located at 30.5563 N, 117.0163 E in Daguan District, Anqing City, Anhui Province. Former Site of the Red Mansion and Jingfu Academy of Anhui University belongs to the Republic landmark group of Daguan District. Former Site of the Red Mansion and Jingfu Academy of Anhui University joined the national list in 2013 near Anqing City.
+Former Site of the Red Mansion and Jingfu Academy of Anhui University is a Republic landmark in Daguan District, Anqing City, Anhui Province. Former Site of the Red Mansion and Jingfu Academy of Anhui University belongs to the Republic landmark group of Daguan District. Former Site of the Red Mansion and Jingfu Academy of Anhui University joined the national list in 2013 near Anqing City.
 
 ## History
 Former Site of the Red Mansion and Jingfu Academy of Anhui University reflects Republic life in Daguan District.
 
 ## Architecture
-At 30.5563 N, 117.0163 E, Former Site of the Red Mansion and Jingfu Academy of Anhui University shows landmark form.
+Former Site of the Red Mansion and Jingfu Academy of Anhui University shows Republic landmark form in Daguan District.
 
 ## Features
 Former Site of the Red Mansion and Jingfu Academy of Anhui University links Daguan District with Anqing City history.

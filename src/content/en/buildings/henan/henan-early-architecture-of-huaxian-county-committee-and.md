@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Early Architecture of Huaxian County Committee and Government stands at 35.5766 N, 114.5115 E in Huaxian County, Anyang City. Early Architecture of Huaxian County Committee and Government lies in Henan Province, within Anyang City and Huaxian County. Early Architecture of Huaxian County Committee and Government joined the national list in 2019 near Anyang City. Records for Early Architecture of Huaxian County Committee and Government place it in Huaxian County, Anyang City.
+Early Architecture of Huaxian County Committee and Government belongs to the 1959 landmark group of Huaxian County. Early Architecture of Huaxian County Committee and Government lies in Henan Province, within Anyang City and Huaxian County. Early Architecture of Huaxian County Committee and Government joined the national list in 2019 near Anyang City. Records for Early Architecture of Huaxian County Committee and Government place it in Huaxian County, Anyang City.
 
 ## History
 Records in Anyang City document Early Architecture of Huaxian County Committee and Government and Huaxian County history.

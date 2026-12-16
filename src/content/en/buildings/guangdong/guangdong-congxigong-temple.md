@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Congxigong Temple is a Qing building in Xiangqiao District, Chaozhou City, Guangdong Province. Congxigong Temple is associated with Stone Carving in Xiangqiao District. Congxigong Temple joined the national list in 2006 near Chaozhou City. Congxigong Temple carries Stone Carving heritage in Xiangqiao District, Chaozhou City.
+Congxigong Temple represents Stone Carving heritage in Xiangqiao District, Chaozhou City. Congxigong Temple is associated with Stone Carving in Xiangqiao District. Congxigong Temple joined the national list in 2006 near Chaozhou City. Congxigong Temple carries Stone Carving heritage in Xiangqiao District, Chaozhou City.
 
 ## History
 Archives in Chaozhou City link Congxigong Temple to Xiangqiao District. Local records place Congxigong Temple within Xiangqiao District history. Congxigong Temple reflects Qing building practice in Xiangqiao District.

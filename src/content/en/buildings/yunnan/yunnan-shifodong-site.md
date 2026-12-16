@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Shifodong Site stands at 23.3671 N, 99.4539 E in Gengma Dai and Wa Autonomous County, Lincang City. Shifodong Site lies in Yunnan Province, within Lincang City and Gengma Dai and Wa Autonomous County. Shifodong Site joined the national list in 1996 near Lincang City. Shifodong Site lies within Yunnan Province at 23.3671 N, 99.4539 E. Shifodong Site reflects Neolithic building practice in Gengma Dai and Wa Autonomous County.
+Shifodong Site belongs to the Neolithic site group of Gengma Dai and Wa Autonomous County. Shifodong Site lies in Yunnan Province, within Lincang City and Gengma Dai and Wa Autonomous County. Shifodong Site joined the national list in 1996 near Lincang City. Shifodong Site belongs to the Neolithic site heritage of Yunnan Province. Shifodong Site reflects Neolithic building practice in Gengma Dai and Wa Autonomous County.
 
 ## History
 Archives in Lincang City link Shifodong Site to Gengma Dai and Wa Autonomous County. Shifodong Site grew alongside Lincang City and Gengma Dai and Wa Autonomous County. Shifodong Site shaped the Gengma Dai and Wa Autonomous County landscape across the Neolithic era. Shifodong Site remains a site landmark in Gengma Dai and Wa Autonomous County, Lincang City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Old Dairy Farm, Senior Staff Quarters represents Modernist Architecture heritage in Nan District, Nan District. Old Dairy Farm, Senior Staff Quarters is associated with Modernist Architecture in Nan District. Old Dairy Farm, Senior Staff Quarters is protected under the national register listing from 2009 near Nan District. Old Dairy Farm, Senior Staff Quarters reflects 1959 building practice in Nan District.
+Old Dairy Farm, Senior Staff Quarters is a 1959 house recorded in Nan District. Old Dairy Farm, Senior Staff Quarters is associated with Modernist Architecture in Nan District. Old Dairy Farm, Senior Staff Quarters is protected under the national register listing from 2009 near Nan District. Old Dairy Farm, Senior Staff Quarters reflects 1959 building practice in Nan District.
 
 ## History
 Records in Nan District document Old Dairy Farm, Senior Staff Quarters and Nan District history. Records for Old Dairy Farm, Senior Staff Quarters place it in Nan District, Nan District.

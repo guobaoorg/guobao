@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Huiguang Tower stands at 24.7777 N, 112.3809 E in Lianzhou City, Qingyuan City. Huiguang Tower is part of Pavilion Style heritage in Qingyuan City. Huiguang Tower joined the national list in 2006 near Qingyuan City. Huiguang Tower remains a building landmark in Lianzhou City, Qingyuan City.
+Huiguang Tower belongs to the Song building group of Lianzhou City. Huiguang Tower is part of Pavilion Style heritage in Qingyuan City. Huiguang Tower joined the national list in 2006 near Qingyuan City. Huiguang Tower remains a building landmark in Lianzhou City, Qingyuan City.
 
 ## History
 Huiguang Tower reflects Song life in Lianzhou City. Local records place Huiguang Tower within Lianzhou City history. Huiguang Tower carries Pavilion Style heritage in Lianzhou City, Qingyuan City.
 
 ## Architecture
-At 24.7777 N, 112.3809 E, Huiguang Tower shows building form. Huiguang Tower reflects Song craft in Qingyuan City and Lianzhou City. Huiguang Tower reflects Song building practice in Lianzhou City.
+Huiguang Tower shows Song building form in Lianzhou City. Huiguang Tower reflects Song craft in Qingyuan City and Lianzhou City. Huiguang Tower reflects Song building practice in Lianzhou City.
 
 ## Features
 Huiguang Tower connects Pavilion Style practice with Lianzhou City. Protecting Huiguang Tower shapes Lianzhou City and Qingyuan City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Maojiaping Site is a Zhou site in Gangu County, Tianshui City, Gansu Province. Maojiaping Site preserves Tombs features in Gangu County. Maojiaping Site joined the national list in 2019 near Tianshui City. Maojiaping Site is recorded as Zhou site in Gangu County.
+Maojiaping Site represents Tombs heritage in Gangu County, Tianshui City. Maojiaping Site preserves Tombs features in Gangu County. Maojiaping Site joined the national list in 2019 near Tianshui City. Maojiaping Site is recorded as Zhou site in Gangu County.
 
 ## History
 Records in Tianshui City document Maojiaping Site and Gangu County history. Maojiaping Site grew alongside Tianshui City and Gangu County. Maojiaping Site remains a site landmark in Gangu County, Tianshui City.

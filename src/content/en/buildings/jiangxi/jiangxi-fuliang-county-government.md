@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fuliang County Government represents Government Office heritage in Changjiang District, Jingdezhen City. Fuliang County Government belongs to the Qing building group of Changjiang District. Fuliang County Government joined the national list in 2019 near Jingdezhen City. Fuliang County Government remains a building landmark in Changjiang District, Jingdezhen City.
+Fuliang County Government is a Qing building recorded in Jingdezhen City. Fuliang County Government belongs to the Qing building group of Changjiang District. Fuliang County Government joined the national list in 2019 near Jingdezhen City. Fuliang County Government remains a building landmark in Changjiang District, Jingdezhen City.
 
 ## History
 Archives in Jingdezhen City link Fuliang County Government to Changjiang District. Fuliang County Government grew alongside Jingdezhen City and Changjiang District. Fuliang County Government is recorded as Qing building in Changjiang District.

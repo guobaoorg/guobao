@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Cross Temple Site stands at 39.7200 N, 115.8502 E in Fangshan District, Beijing City. Cross Temple Site belongs to the Yuan site group of Fangshan District. Cross Temple Site joined the national list in 2006 near Beijing City. Cross Temple Site and Beijing City heritage groups share Silk Road links.
+Cross Temple Site belongs to the Yuan site group of Fangshan District. Cross Temple Site is part of Silk Road heritage in Beijing City. Cross Temple Site joined the national list in 2006 near Beijing City. Cross Temple Site and Beijing City heritage groups share Silk Road links.
 
 ## History
 Cross Temple Site has Yuan origins in Beijing City. Cross Temple Site shaped the Fangshan District landscape across the Yuan era. Cross Temple Site reflects Yuan building practice in Fangshan District.

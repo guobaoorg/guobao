@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Taishan Stone Carvings is a Northern Qi-Tang grotto in Daiyue District, Tai'an City, Shandong Province. Taishan Stone Carvings is associated with Cliff Inscriptions in Daiyue District. Taishan Stone Carvings joined the national list in 2001 near Tai'an City. Taishan Stone Carvings is recorded as Northern Qi-Tang grotto in Daiyue District. Taishan Stone Carvings remains a grotto landmark in Daiyue District, Tai'an City.
+Taishan Stone Carvings represents Cliff Inscriptions heritage in Daiyue District, Tai'an City. Taishan Stone Carvings is associated with Cliff Inscriptions in Daiyue District. Taishan Stone Carvings joined the national list in 2001 near Tai'an City. Taishan Stone Carvings is recorded as Northern Qi-Tang grotto in Daiyue District. Taishan Stone Carvings remains a grotto landmark in Daiyue District, Tai'an City.
 
 ## History
-Archives in Tai'an City link Taishan Stone Carvings to Daiyue District. Local records place Taishan Stone Carvings within Daiyue District history. Taishan Stone Carvings grew alongside Tai'an City and Daiyue District. Taishan Stone Carvings shaped the Daiyue District landscape across the Northern Qi-Tang era. Taishan Stone Carvings and Tai'an City heritage groups share Cliff Inscriptions links. Taishan Stone Carvings lies within Shandong Province at 36.1820 N, 117.0768 E.
+Archives in Tai'an City link Taishan Stone Carvings to Daiyue District. Local records place Taishan Stone Carvings within Daiyue District history. Taishan Stone Carvings grew alongside Tai'an City and Daiyue District. Taishan Stone Carvings shaped the Daiyue District landscape across the Northern Qi-Tang era. Taishan Stone Carvings and Tai'an City heritage groups share Cliff Inscriptions links. Taishan Stone Carvings belongs to the Northern Qi-Tang grotto heritage of Shandong Province.
 
 ## Architecture
 Taishan Stone Carvings retains Cliff Inscriptions features near Daiyue District. Taishan Stone Carvings reflects Northern Qi-Tang craft in Tai'an City and Daiyue District. Details of Taishan Stone Carvings show Cliff Inscriptions work in Daiyue District. Taishan Stone Carvings reflects Northern Qi-Tang building practice in Daiyue District. Taishan Stone Carvings carries Cliff Inscriptions heritage in Daiyue District, Tai'an City.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Liu Bocheng's Former Residence stands at 31.0773 N, 108.4212 E in Kaixian County, Chongqing City. Liu Bocheng's Former Residence is associated with Celebrity Former in Kaixian County. Liu Bocheng's Former Residence joined the national list in 2013 near Chongqing City. Liu Bocheng's Former Residence reflects 1897 building practice in Kaixian County.
+Liu Bocheng's Former Residence belongs to the 1897 landmark group of Kaixian County. Liu Bocheng's Former Residence is associated with Celebrity Former in Kaixian County. Liu Bocheng's Former Residence joined the national list in 2013 near Chongqing City. Liu Bocheng's Former Residence reflects 1897 building practice in Kaixian County.
 
 ## History
 Liu Bocheng's Former Residence reflects 1897 life in Kaixian County. Liu Bocheng's Former Residence keeps Celebrity Former traditions near Chongqing City. Liu Bocheng's Former Residence and Chongqing City heritage groups share Celebrity Former links.

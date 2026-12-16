@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Youyicun Tomb Group represents Tomb Cluster heritage in Lishu County, Siping City. Youyicun Tomb Group is part of Tomb Cluster heritage in Siping City. Youyicun Tomb Group joined the national list in 2013 near Siping City. Youyicun Tomb Group carries Tomb Cluster heritage in Lishu County, Siping City.
+Youyicun Tomb Group is a Jin tomb recorded in Siping City. Youyicun Tomb Group is part of Tomb Cluster heritage in Siping City. Youyicun Tomb Group joined the national list in 2013 near Siping City. Youyicun Tomb Group carries Tomb Cluster heritage in Lishu County, Siping City.
 
 ## History
 Youyicun Tomb Group in Lishu County spans the Jin era. Local records place Youyicun Tomb Group within Lishu County history. Youyicun Tomb Group reflects Jin building practice in Lishu County.

@@ -31,7 +31,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Command Headquarters of the Shaanxi Gansu Ningxia Jin Sui Joint Defense Army in Linxian County is located at 37.9502 N, 110.9860 E in Linxian County, Lvliang City, Shanxi Province. Former Site of the Command Headquarters of the Shaanxi Gansu Ningxia Jin Sui Joint Defense Army in Linxian County is associated with Red Tourism in Linxian County. Former Site of the Command Headquarters of the Shaanxi Gansu Ningxia Jin Sui Joint Defense Army in Linxian County joined the national list in 2019 near Lvliang City.
+Former Site of the Command Headquarters of the Shaanxi Gansu Ningxia Jin Sui Joint Defense Army in Linxian County is a 1947 landmark in Linxian County, Lvliang City, Shanxi Province. Former Site of the Command Headquarters of the Shaanxi Gansu Ningxia Jin Sui Joint Defense Army in Linxian County is associated with Red Tourism in Linxian County. Former Site of the Command Headquarters of the Shaanxi Gansu Ningxia Jin Sui Joint Defense Army in Linxian County joined the national list in 2019 near Lvliang City.
 
 ## History
 Former Site of the Command Headquarters of the Shaanxi Gansu Ningxia Jin Sui Joint Defense Army in Linxian County reflects 1947 life in Linxian County.

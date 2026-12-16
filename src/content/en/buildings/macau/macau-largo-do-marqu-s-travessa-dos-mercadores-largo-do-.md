@@ -28,7 +28,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Largo do Marquês - Travessa dos Mercadores - Largo do Presidente Eanes is a Ming (1629) heritage site in Coloane, Coloane, Macau Special Administrative Region. Largo do Marquês - Travessa dos Mercadores - Largo do Presidente Eanes is part of Military Site heritage in Coloane. Largo do Marquês - Travessa dos Mercadores - Largo do Presidente Eanes is protected under the national register listing from 1992 near Coloane.
+Largo do Marquês - Travessa dos Mercadores - Largo do Presidente Eanes represents Military Site heritage in Coloane, Coloane. Largo do Marquês - Travessa dos Mercadores - Largo do Presidente Eanes is part of Military Site heritage in Coloane. Largo do Marquês - Travessa dos Mercadores - Largo do Presidente Eanes is protected under the national register listing from 1992 near Coloane.
 
 ## History
 Largo do Marquês - Travessa dos Mercadores - Largo do Presidente Eanes reflects Ming (1629) life in Coloane.

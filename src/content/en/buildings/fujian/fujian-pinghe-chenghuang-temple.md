@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Pinghe Chenghuang Temple is located at 24.3627 N, 117.3058 E in Pinghe County, Zhangzhou City, Fujian Province. Pinghe Chenghuang Temple is associated with Plaques in Pinghe County. Pinghe Chenghuang Temple joined the national list in 2013 near Zhangzhou City. Pinghe Chenghuang Temple lies within Fujian Province at 24.3627 N, 117.3058 E.
+Pinghe Chenghuang Temple is a Qing building in Pinghe County, Zhangzhou City, Fujian Province. Pinghe Chenghuang Temple is associated with Plaques in Pinghe County. Pinghe Chenghuang Temple joined the national list in 2013 near Zhangzhou City. Pinghe Chenghuang Temple belongs to the Qing building heritage of Fujian Province.
 
 ## History
 Archives in Zhangzhou City link Pinghe Chenghuang Temple to Pinghe County. Pinghe Chenghuang Temple grew alongside Zhangzhou City and Pinghe County. Pinghe Chenghuang Temple is recorded as Qing building in Pinghe County.

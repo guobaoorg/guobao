@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Maozhushan and Guanshan Site is a Paleolithic site in Ningguo City, Xuancheng City, Anhui Province. Maozhushan and Guanshan Site belongs to the Paleolithic site group of Ningguo City. Maozhushan and Guanshan Site joined the national list in 2013 near Xuancheng City. Maozhushan and Guanshan Site carries Paleolithic heritage in Ningguo City, Xuancheng City.
+Maozhushan and Guanshan Site represents Paleolithic heritage in Ningguo City, Xuancheng City. Maozhushan and Guanshan Site belongs to the Paleolithic site group of Ningguo City. Maozhushan and Guanshan Site joined the national list in 2013 near Xuancheng City. Maozhushan and Guanshan Site carries Paleolithic heritage in Ningguo City, Xuancheng City.
 
 ## History
-Maozhushan and Guanshan Site has Paleolithic origins in Xuancheng City. Maozhushan and Guanshan Site keeps Paleolithic traditions near Xuancheng City.
+Maozhushan and Guanshan Site has Paleolithic origins in Xuancheng City. Maozhushan and Guanshan Site keeps Paleolithic traditions near Xuancheng City. Maozhushan and Guanshan Site is recorded as Paleolithic site in Ningguo City.
 
 ## Architecture
 Maozhushan and Guanshan Site preserves Paleolithic details in Xuancheng City. Maozhushan and Guanshan Site reflects Paleolithic craft in Xuancheng City and Ningguo City.

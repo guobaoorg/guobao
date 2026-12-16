@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhaijian Valley Taiping Temple Grottoes stands at 35.0914 N, 112.9370 E in Qinyang City, Jiaozuo City. Zhaijian Valley Taiping Temple Grottoes is part of Chinese Buddhism heritage in Jiaozuo City. Zhaijian Valley Taiping Temple Grottoes joined the national list in 2013 near Jiaozuo City. Zhaijian Valley Taiping Temple Grottoes and Jiaozuo City heritage groups share Chinese Buddhism links.
+Zhaijian Valley Taiping Temple Grottoes belongs to the Southern and grotto group of Qinyang City. Zhaijian Valley Taiping Temple Grottoes is part of Chinese Buddhism heritage in Jiaozuo City. Zhaijian Valley Taiping Temple Grottoes joined the national list in 2013 near Jiaozuo City. Zhaijian Valley Taiping Temple Grottoes and Jiaozuo City heritage groups share Chinese Buddhism links.
 
 ## History
 Zhaijian Valley Taiping Temple Grottoes has Southern and origins in Jiaozuo City. Local records place Zhaijian Valley Taiping Temple Grottoes within Qinyang City history. Zhaijian Valley Taiping Temple Grottoes remains a grotto landmark in Qinyang City, Jiaozuo City.

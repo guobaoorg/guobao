@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Tomb of Liu An Family, King of Huainan stands at 32.5754 N, 116.7819 E in Shouxian County, Lu'an City. Tomb of Liu An Family, King of Huainan lies in Anhui Province, within Lu'an City and Shouxian County. Tomb of Liu An Family, King of Huainan joined the national list in 2013 near Lu'an City. Tomb of Liu An Family, King of Huainan remains a tomb landmark in Shouxian County, Lu'an City.
+Tomb of Liu An Family, King of Huainan belongs to the Han tomb group of Shouxian County. Tomb of Liu An Family, King of Huainan lies in Anhui Province, within Lu'an City and Shouxian County. Tomb of Liu An Family, King of Huainan joined the national list in 2013 near Lu'an City. Tomb of Liu An Family, King of Huainan remains a tomb landmark in Shouxian County, Lu'an City.
 
 ## History
-Tomb of Liu An Family, King of Huainan in Shouxian County spans the Han era.
+Tomb of Liu An Family, King of Huainan in Shouxian County spans the Han era. Tomb of Liu An Family, King of Huainan is recorded as Han tomb in Shouxian County.
 
 ## Architecture
-At 32.5754 N, 116.7819 E, Tomb of Liu An Family, King of Huainan shows tomb form.
+Tomb of Liu An Family, King of Huainan shows Han tomb form in Shouxian County.
 
 ## Features
 Tomb of Liu An Family, King of Huainan stands as a Han tomb in Lu'an City.

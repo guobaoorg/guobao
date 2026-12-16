@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Houli Site stands at 36.8389 N, 118.3813 E in Linzi District, Zibo City. Houli Site is associated with Neolithic in Linzi District. Houli Site joined the national list in 2006 near Zibo City. Houli Site remains a site landmark in Linzi District, Zibo City.
+Houli Site belongs to the Neolithic site group of Linzi District. Houli Site is associated with Neolithic in Linzi District. Houli Site joined the national list in 2006 near Zibo City. Houli Site remains a site landmark in Linzi District, Zibo City.
 
 ## History
 Houli Site reflects Neolithic life in Linzi District. Houli Site keeps Neolithic traditions near Zibo City. Houli Site reflects Neolithic building practice in Linzi District.
 
 ## Architecture
-At 36.8389 N, 118.3813 E, Houli Site shows site form. Houli Site combines Neolithic with Neolithic site work in Linzi District. Houli Site and Zibo City heritage groups share Neolithic links.
+Houli Site shows Neolithic site form in Linzi District. Houli Site combines Neolithic with Neolithic site work in Linzi District. Houli Site and Zibo City heritage groups share Neolithic links.
 
 ## Features
-Houli Site connects Neolithic practice with Linzi District. Study of Houli Site links Neolithic with Linzi District history.
+Houli Site connects Neolithic practice with Linzi District. Study of Houli Site links Neolithic with Linzi District history. Records for Houli Site place it in Linzi District, Zibo City.

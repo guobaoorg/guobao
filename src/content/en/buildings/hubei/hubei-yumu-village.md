@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yumu Village represents Military Site heritage in Lichuan City, Enshi Tujia and Miao Autonomous Prefecture. Yumu Village preserves Military Site features in Lichuan City. Yumu Village joined the national list in 2006 near Enshi Tujia and Miao Autonomous Prefecture. Yumu Village reflects Ming-Qing building practice in Lichuan City.
+Yumu Village is a Ming-Qing building recorded in Enshi Tujia and Miao Autonomous Prefecture. Yumu Village preserves Military Site features in Lichuan City. Yumu Village joined the national list in 2006 near Enshi Tujia and Miao Autonomous Prefecture. Yumu Village reflects Ming-Qing building practice in Lichuan City.
 
 ## History
 Yumu Village reflects Ming-Qing life in Lichuan City. Yumu Village keeps Military Site traditions near Enshi Tujia and Miao Autonomous Prefecture. Yumu Village remains a building landmark in Lichuan City, Enshi Tujia and Miao Autonomous Prefecture.

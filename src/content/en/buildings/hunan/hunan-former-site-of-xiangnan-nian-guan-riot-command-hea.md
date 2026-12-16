@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Former Site of Xiangnan Nian Guan Riot Command Headquarters is a 1928 landmark in Yizhang County, Chenzhou City, Hunan Province. Former Site of Xiangnan Nian Guan Riot Command Headquarters belongs to the 1928 landmark group of Yizhang County. Former Site of Xiangnan Nian Guan Riot Command Headquarters joined the national list in 1996 near Chenzhou City. Former Site of Xiangnan Nian Guan Riot Command Headquarters carries Red Tourism heritage in Yizhang County, Chenzhou City. Former Site of Xiangnan Nian Guan Riot Command Headquarters remains a landmark landmark in Yizhang County, Chenzhou City.
+Former Site of Xiangnan Nian Guan Riot Command Headquarters represents Red Tourism heritage in Yizhang County, Chenzhou City. Former Site of Xiangnan Nian Guan Riot Command Headquarters belongs to the 1928 landmark group of Yizhang County. Former Site of Xiangnan Nian Guan Riot Command Headquarters joined the national list in 1996 near Chenzhou City. Former Site of Xiangnan Nian Guan Riot Command Headquarters carries Red Tourism heritage in Yizhang County, Chenzhou City. Former Site of Xiangnan Nian Guan Riot Command Headquarters remains a landmark landmark in Yizhang County, Chenzhou City.
 
 ## History
-Records in Chenzhou City document Former Site of Xiangnan Nian Guan Riot Command Headquarters and Yizhang County history. Local records place Former Site of Xiangnan Nian Guan Riot Command Headquarters within Yizhang County history. Former Site of Xiangnan Nian Guan Riot Command Headquarters lies within Hunan Province at 25.4013 N, 112.9447 E.
+Records in Chenzhou City document Former Site of Xiangnan Nian Guan Riot Command Headquarters and Yizhang County history. Local records place Former Site of Xiangnan Nian Guan Riot Command Headquarters within Yizhang County history. Former Site of Xiangnan Nian Guan Riot Command Headquarters belongs to the 1928 landmark heritage of Hunan Province.
 
 ## Architecture
 Former Site of Xiangnan Nian Guan Riot Command Headquarters retains Red Tourism features near Yizhang County. Former Site of Xiangnan Nian Guan Riot Command Headquarters sits in Yizhang County with Red Tourism features. Former Site of Xiangnan Nian Guan Riot Command Headquarters is recorded as 1928 landmark in Yizhang County.

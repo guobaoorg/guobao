@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qingcheng Ancient Residence is located at 36.3305 N, 104.1862 E in Yuzhong County, Lanzhou City, Gansu Province. Qingcheng Ancient Residence lies in Gansu Province, within Lanzhou City and Yuzhong County. Qingcheng Ancient Residence joined the national list in 2013 near Lanzhou City. Qingcheng Ancient Residence lies within Gansu Province at 36.3305 N, 104.1862 E.
+Qingcheng Ancient Residence is a Republic building in Yuzhong County, Lanzhou City, Gansu Province. Qingcheng Ancient Residence lies in Gansu Province, within Lanzhou City and Yuzhong County. Qingcheng Ancient Residence joined the national list in 2013 near Lanzhou City. Qingcheng Ancient Residence belongs to the Republic building heritage of Gansu Province.
 
 ## History
 Qingcheng Ancient Residence in Yuzhong County spans the Republic era. Qingcheng Ancient Residence grew alongside Lanzhou City and Yuzhong County. Qingcheng Ancient Residence remains a building landmark in Yuzhong County, Lanzhou City.

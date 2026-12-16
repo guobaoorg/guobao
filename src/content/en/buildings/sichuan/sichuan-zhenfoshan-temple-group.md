@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhenfoshan Temple Group is a Qing building in Daxian County, Dazhou City, Sichuan Province. Zhenfoshan Temple Group is associated with Chinese Buddhism in Daxian County. Zhenfoshan Temple Group joined the national list in 2013 near Dazhou City. Zhenfoshan Temple Group carries Chinese Buddhism heritage in Daxian County, Dazhou City.
+Zhenfoshan Temple Group represents Chinese Buddhism heritage in Daxian County, Dazhou City. Zhenfoshan Temple Group is associated with Chinese Buddhism in Daxian County. Zhenfoshan Temple Group joined the national list in 2013 near Dazhou City. Zhenfoshan Temple Group carries Chinese Buddhism heritage in Daxian County, Dazhou City.
 
 ## History
 Records in Dazhou City document Zhenfoshan Temple Group and Daxian County history. Local records place Zhenfoshan Temple Group within Daxian County history. Records for Zhenfoshan Temple Group place it in Daxian County, Dazhou City.
 
 ## Architecture
-Zhenfoshan Temple Group in Daxian County shows building form from the Qing era. Zhenfoshan Temple Group lies within Sichuan Province at 31.0471 N, 107.5885 E.
+Zhenfoshan Temple Group in Daxian County shows building form from the Qing era. Zhenfoshan Temple Group belongs to the Qing building heritage of Sichuan Province.
 
 ## Features
 Zhenfoshan Temple Group links Daxian County with Dazhou City history. Zhenfoshan Temple Group brings Chinese Buddhism heritage into Dazhou City focus.

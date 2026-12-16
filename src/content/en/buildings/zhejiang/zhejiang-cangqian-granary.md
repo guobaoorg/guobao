@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Cangqian Granary is a Qing-PRC landmark in Yuhang District, Hangzhou City, Zhejiang Province. Cangqian Granary belongs to the Qing-PRC landmark group of Yuhang District. Cangqian Granary joined the national list in 2013 near Hangzhou City. Cangqian Granary is recorded as Qing-PRC landmark in Yuhang District.
+Cangqian Granary represents Brick and heritage in Yuhang District, Hangzhou City. Cangqian Granary belongs to the Qing-PRC landmark group of Yuhang District. Cangqian Granary joined the national list in 2013 near Hangzhou City. Cangqian Granary is recorded as Qing-PRC landmark in Yuhang District.
 
 ## History
 Archives in Hangzhou City link Cangqian Granary to Yuhang District. Cangqian Granary grew alongside Hangzhou City and Yuhang District. Cangqian Granary reflects Qing-PRC building practice in Yuhang District.

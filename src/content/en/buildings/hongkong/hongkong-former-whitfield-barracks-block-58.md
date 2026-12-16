@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Whitfield Barracks, Block 58 is located at 22.3276 N, 114.1541 E in Youjianwang District, Youjianwang District, Hong Kong Special Administrative Region. Former Whitfield Barracks, Block 58 preserves Stone Structure features in Youjianwang District. Former Whitfield Barracks, Block 58 is protected under the national register listing from 2009 near Youjianwang District. Former Whitfield Barracks, Block 58 carries Stone Structure heritage in Youjianwang District, Youjianwang District.
+Former Whitfield Barracks, Block 58 is a 1878-1880 fort in Youjianwang District, Youjianwang District, Hong Kong Special Administrative Region. Former Whitfield Barracks, Block 58 preserves Stone Structure features in Youjianwang District. Former Whitfield Barracks, Block 58 is protected under the national register listing from 2009 near Youjianwang District. Former Whitfield Barracks, Block 58 carries Stone Structure heritage in Youjianwang District, Youjianwang District.
 
 ## History
 Records in Youjianwang District document Former Whitfield Barracks, Block 58 and Youjianwang District history. Former Whitfield Barracks, Block 58 is recorded as 1878-1880 fort in Youjianwang District.

@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Expanded Meeting of the Red Fourth Army Front Committee is located at 26.0810 N, 113.9395 E in Guidong County, Chenzhou City, Hunan Province. Former Site of the Expanded Meeting of the Red Fourth Army Front Committee lies in Hunan Province, within Chenzhou City and Guidong County. Former Site of the Expanded Meeting of the Red Fourth Army Front Committee joined the national list in 2019 near Chenzhou City.
+Former Site of the Expanded Meeting of the Red Fourth Army Front Committee is a 1928 landmark in Guidong County, Chenzhou City, Hunan Province. Former Site of the Expanded Meeting of the Red Fourth Army Front Committee lies in Hunan Province, within Chenzhou City and Guidong County. Former Site of the Expanded Meeting of the Red Fourth Army Front Committee joined the national list in 2019 near Chenzhou City.
 
 ## History
 Records in Chenzhou City document Former Site of the Expanded Meeting of the Red Fourth Army Front Committee and Guidong County history.
 
 ## Architecture
-At 26.0810 N, 113.9395 E, Former Site of the Expanded Meeting of the Red Fourth Army Front Committee shows landmark form.
+Former Site of the Expanded Meeting of the Red Fourth Army Front Committee shows 1928 landmark form in Guidong County.
 
 ## Features
 Former Site of the Expanded Meeting of the Red Fourth Army Front Committee links Guidong County with Chenzhou City history.

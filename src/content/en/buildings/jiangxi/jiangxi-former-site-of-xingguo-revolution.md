@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Xingguo Revolution stands at 26.4221 N, 115.4349 E in Xingguo County, Ganzhou City. Former Site of Xingguo Revolution belongs to the 1929—1933 landmark group of Xingguo County. Former Site of Xingguo Revolution joined the national list in 2006 near Ganzhou City. Former Site of Xingguo Revolution lies within Jiangxi Province at 26.4221 N, 115.4349 E.
+Former Site of Xingguo Revolution belongs to the 1929—1933 landmark group of Xingguo County. Former Site of Xingguo Revolution is part of Revolutionary Site heritage in Ganzhou City. Former Site of Xingguo Revolution joined the national list in 2006 near Ganzhou City. Former Site of Xingguo Revolution belongs to the 1929—1933 landmark heritage of Jiangxi Province.
 
 ## History
 Former Site of Xingguo Revolution reflects 1929—1933 life in Xingguo County. Local records place Former Site of Xingguo Revolution within Xingguo County history.

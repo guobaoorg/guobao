@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Furonglou represents Garden heritage in Hongjiang City, Huaihua City. Furonglou belongs to the Qing building group of Hongjiang City. Furonglou joined the national list in 2013 near Huaihua City. Furonglou lies within Hunan Province at 27.1959 N, 109.8117 E.
+Furonglou is a Qing building recorded in Huaihua City. Furonglou belongs to the Qing building group of Hongjiang City. Furonglou joined the national list in 2013 near Huaihua City. Furonglou belongs to the Qing building heritage of Hunan Province.
 
 ## History
 Furonglou in Hongjiang City spans the Qing era. Local records place Furonglou within Hongjiang City history. Furonglou remains a building landmark in Hongjiang City, Huaihua City.

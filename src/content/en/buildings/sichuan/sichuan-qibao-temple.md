@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Qibao Temple is located at 30.8786 N, 105.7984 E in Jialing District, Nanchong City, Sichuan Province. Qibao Temple preserves Chinese Buddhism features in Jialing District. Qibao Temple joined the national list in 2019 near Nanchong City. Qibao Temple carries Chinese Buddhism heritage in Jialing District, Nanchong City.
+Qibao Temple is a Ming and building in Jialing District, Nanchong City, Sichuan Province. Qibao Temple preserves Chinese Buddhism features in Jialing District. Qibao Temple joined the national list in 2019 near Nanchong City. Qibao Temple carries Chinese Buddhism heritage in Jialing District, Nanchong City.
 
 ## History
-Records in Nanchong City document Qibao Temple and Jialing District history. Local records place Qibao Temple within Jialing District history. Qibao Temple lies within Sichuan Province at 30.8786 N, 105.7984 E.
+Records in Nanchong City document Qibao Temple and Jialing District history. Local records place Qibao Temple within Jialing District history. Qibao Temple belongs to the Ming and building heritage of Sichuan Province.
 
 ## Architecture
 Qibao Temple preserves Chinese Buddhism details in Nanchong City. Details of Qibao Temple show Chinese Buddhism work in Jialing District.

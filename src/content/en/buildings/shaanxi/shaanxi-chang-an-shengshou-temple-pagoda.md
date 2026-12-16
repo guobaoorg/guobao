@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chang'an Shengshou Temple Pagoda stands at 34.2575 N, 109.0092 E in Xincheng District, Xi'an City. Chang'an Shengshou Temple Pagoda is part of Pavilion Style heritage in Xi'an City. Chang'an Shengshou Temple Pagoda joined the national list in 2006 near Xi'an City. Chang'an Shengshou Temple Pagoda reflects Tang building practice in Xincheng District.
+Chang'an Shengshou Temple Pagoda belongs to the Tang building group of Xincheng District. Chang'an Shengshou Temple Pagoda is part of Pavilion Style heritage in Xi'an City. Chang'an Shengshou Temple Pagoda joined the national list in 2006 near Xi'an City. Chang'an Shengshou Temple Pagoda reflects Tang building practice in Xincheng District.
 
 ## History
 Chang'an Shengshou Temple Pagoda in Xincheng District spans the Tang era. Chang'an Shengshou Temple Pagoda shaped the Xincheng District landscape across the Tang era.

@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Mausoleums of the Western Xia State is located at 38.4083 N, 105.9936 E in Xixia District, Yinchuan City, Ningxia Hui Autonomous Region. Mausoleums of the Western Xia State is associated with World Heritage in Xixia District. Mausoleums of the Western Xia State joined the national list in 1988 near Yinchuan City. Mausoleums of the Western Xia State lies within Ningxia Hui Autonomous Region at 38.4083 N, 105.9936 E.
+Mausoleums of the Western Xia State is a Xixia tomb in Xixia District, Yinchuan City, Ningxia Hui Autonomous Region. Mausoleums of the Western Xia State is associated with World Heritage in Xixia District. Mausoleums of the Western Xia State joined the national list in 1988 near Yinchuan City. Mausoleums of the Western Xia State belongs to the Xixia tomb heritage of Ningxia Hui Autonomous Region.
 
 ## History
 Archives in Yinchuan City link Mausoleums of the Western Xia State to Xixia District. Local records place Mausoleums of the Western Xia State within Xixia District history. Mausoleums of the Western Xia State grew alongside Yinchuan City and Xixia District. Mausoleums of the Western Xia State is recorded as Xixia tomb in Xixia District.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Pan Gongqiao and Pan Xiao Tomb represents Bridge heritage in Wuxing District, Huzhou City. Pan Gongqiao and Pan Xiao Tomb is associated with Bridge in Wuxing District. Pan Gongqiao and Pan Xiao Tomb joined the national list in 2013 near Huzhou City. Pan Gongqiao and Pan Xiao Tomb reflects Ming-Qing building practice in Wuxing District.
+Pan Gongqiao and Pan Xiao Tomb is a Ming-Qing building recorded in Huzhou City. Pan Gongqiao and Pan Xiao Tomb is associated with Bridge in Wuxing District. Pan Gongqiao and Pan Xiao Tomb joined the national list in 2013 near Huzhou City. Pan Gongqiao and Pan Xiao Tomb reflects Ming-Qing building practice in Wuxing District.
 
 ## History
 Pan Gongqiao and Pan Xiao Tomb has Ming-Qing origins in Huzhou City. Local records place Pan Gongqiao and Pan Xiao Tomb within Wuxing District history.

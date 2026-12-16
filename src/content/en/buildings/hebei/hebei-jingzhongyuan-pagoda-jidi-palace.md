@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jingzhongyuan Pagoda Jidi Palace is located at 38.5175 N, 114.9843 E in Dingzhou City, Baoding City, Hebei Province. Jingzhongyuan Pagoda Jidi Palace lies in Hebei Province, within Baoding City and Dingzhou City. Jingzhongyuan Pagoda Jidi Palace joined the national list in 2006 near Baoding City. Jingzhongyuan Pagoda Jidi Palace is recorded as Song building in Dingzhou City.
+Jingzhongyuan Pagoda Jidi Palace is a Song building in Dingzhou City, Baoding City, Hebei Province. Jingzhongyuan Pagoda Jidi Palace lies in Hebei Province, within Baoding City and Dingzhou City. Jingzhongyuan Pagoda Jidi Palace joined the national list in 2006 near Baoding City. Jingzhongyuan Pagoda Jidi Palace is recorded as Song building in Dingzhou City.
 
 ## History
 Jingzhongyuan Pagoda Jidi Palace in Dingzhou City spans the Song era. Jingzhongyuan Pagoda Jidi Palace keeps Underground Palaces traditions near Baoding City.

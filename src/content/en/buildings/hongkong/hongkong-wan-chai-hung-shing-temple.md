@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wan Chai Hung Shing Temple is located at 22.2725 N, 114.1688 E in Wanzai District, Wanzai District, Hong Kong Special Administrative Region. Wan Chai Hung Shing Temple preserves Church features in Wanzai District. Wan Chai Hung Shing Temple is protected under the national register listing from 1987 near Wanzai District. Wan Chai Hung Shing Temple and Wanzai District heritage groups share Church links.
+Wan Chai Hung Shing Temple is a 1931 temple in Wanzai District, Wanzai District, Hong Kong Special Administrative Region. Wan Chai Hung Shing Temple preserves Church features in Wanzai District. Wan Chai Hung Shing Temple is protected under the national register listing from 1987 near Wanzai District. Wan Chai Hung Shing Temple and Wanzai District heritage groups share Church links.
 
 ## History
 Wan Chai Hung Shing Temple reflects 1931 life in Wanzai District. Wan Chai Hung Shing Temple keeps Church traditions near Wanzai District.

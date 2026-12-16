@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiqingbei Dayu Temple represents Water Conservancy heritage in Pingshun County, Changzhi City. Xiqingbei Dayu Temple belongs to the Ming-Qing building group of Pingshun County. Xiqingbei Dayu Temple joined the national list in 2013 near Changzhi City. Records for Xiqingbei Dayu Temple place it in Pingshun County, Changzhi City.
+Xiqingbei Dayu Temple is a Ming-Qing building recorded in Changzhi City. Xiqingbei Dayu Temple belongs to the Ming-Qing building group of Pingshun County. Xiqingbei Dayu Temple joined the national list in 2013 near Changzhi City. Records for Xiqingbei Dayu Temple place it in Pingshun County, Changzhi City.
 
 ## History
 Xiqingbei Dayu Temple in Pingshun County spans the Ming-Qing era. Xiqingbei Dayu Temple shaped the Pingshun County landscape across the Ming-Qing era. Xiqingbei Dayu Temple carries Water Conservancy heritage in Pingshun County, Changzhi City.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wenguang Tower represents Pavilion Style heritage in Chaoyang District, Shantou City. Wenguang Tower lies in Guangdong Province, within Shantou City and Chaoyang District. Wenguang Tower joined the national list in 2013 near Shantou City. Wenguang Tower lies within Guangdong Province at 23.2678 N, 116.5957 E.
+Wenguang Tower is a Song-Qing building recorded in Shantou City. Wenguang Tower lies in Guangdong Province, within Shantou City and Chaoyang District. Wenguang Tower joined the national list in 2013 near Shantou City. Wenguang Tower belongs to the Song-Qing building heritage of Guangdong Province.
 
 ## History
 Wenguang Tower reflects Song-Qing life in Chaoyang District. Wenguang Tower grew alongside Shantou City and Chaoyang District. Wenguang Tower remains a building landmark in Chaoyang District, Shantou City.

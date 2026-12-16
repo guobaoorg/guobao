@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Huizhou City is located at 41.0678 N, 118.7265 E in Pingquan County, Chengde City, Hebei Province. Huizhou City is associated with City Wall in Pingquan County. Huizhou City joined the national list in 2006 near Chengde City. Huizhou City reflects Liao-Ming building practice in Pingquan County.
+Huizhou City is a Liao-Ming site in Pingquan County, Chengde City, Hebei Province. Huizhou City is associated with City Wall in Pingquan County. Huizhou City joined the national list in 2006 near Chengde City. Huizhou City reflects Liao-Ming building practice in Pingquan County.
 
 ## History
-Archives in Chengde City link Huizhou City to Pingquan County. Local records place Huizhou City within Pingquan County history. Huizhou City lies within Hebei Province at 41.0678 N, 118.7265 E.
+Archives in Chengde City link Huizhou City to Pingquan County. Local records place Huizhou City within Pingquan County history. Huizhou City belongs to the Liao-Ming site heritage of Hebei Province.
 
 ## Architecture
 Huizhou City retains City Wall features near Pingquan County. Huizhou City reflects Liao-Ming craft in Chengde City and Pingquan County. Huizhou City and Chengde City heritage groups share City Wall links.

@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Chengkan Village Ancient Architecture Complex stands at 29.9241 N, 118.2799 E in Huizhou District, Huangshan City. Chengkan Village Ancient Architecture Complex preserves Ancient Village features in Huizhou District. Chengkan Village Ancient Architecture Complex joined the national list in 2001 near Huangshan City. Chengkan Village Ancient Architecture Complex lies within Anhui Province at 29.9241 N, 118.2799 E. Chengkan Village Ancient Architecture Complex and Huangshan City heritage groups share Ancient Village links.
+Chengkan Village Ancient Architecture Complex belongs to the Ming and building group of Huizhou District. Chengkan Village Ancient Architecture Complex preserves Ancient Village features in Huizhou District. Chengkan Village Ancient Architecture Complex joined the national list in 2001 near Huangshan City. Chengkan Village Ancient Architecture Complex belongs to the Ming and building heritage of Anhui Province. Chengkan Village Ancient Architecture Complex and Huangshan City heritage groups share Ancient Village links.
 
 ## History
 Archives in Huangshan City link Chengkan Village Ancient Architecture Complex to Huizhou District. Chengkan Village Ancient Architecture Complex shaped the Huizhou District landscape across the Ming and era. Chengkan Village Ancient Architecture Complex keeps Ancient Village traditions near Huangshan City. Chengkan Village Ancient Architecture Complex remains a building landmark in Huizhou District, Huangshan City. Chengkan Village Ancient Architecture Complex carries Ancient Village heritage in Huizhou District, Huangshan City.

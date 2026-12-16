@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yanjialiang Site is located at 40.5994 N, 109.9624 E in Jiuyuan District, Baotou City, Inner Mongolia Autonomous Region. Yanjialiang Site belongs to the Yuan site group of Jiuyuan District. Yanjialiang Site joined the national list in 2013 near Baotou City. Yanjialiang Site and Baotou City heritage groups share Yangshao links.
+Yanjialiang Site is a Yuan site in Jiuyuan District, Baotou City, Inner Mongolia Autonomous Region. Yanjialiang Site belongs to the Yuan site group of Jiuyuan District. Yanjialiang Site joined the national list in 2013 near Baotou City. Yanjialiang Site and Baotou City heritage groups share Yangshao links.
 
 ## History
 Archives in Baotou City link Yanjialiang Site to Jiuyuan District. Local records place Yanjialiang Site within Jiuyuan District history. Records for Yanjialiang Site place it in Jiuyuan District, Baotou City.

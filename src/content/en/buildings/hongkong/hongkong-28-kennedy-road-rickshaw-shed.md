@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-28 Kennedy Road, Rickshaw Shed stands at 22.3034 N, 114.1510 E in Zhongxi District, Zhongxi District. 28 Kennedy Road, Rickshaw Shed is part of Education heritage in Zhongxi District. 28 Kennedy Road, Rickshaw Shed is protected under the national register listing from 2009 near Zhongxi District. 28 Kennedy Road, Rickshaw Shed and Zhongxi District heritage groups share Education links.
+28 Kennedy Road, Rickshaw Shed belongs to the 1936 heritage site group of Zhongxi District. 28 Kennedy Road, Rickshaw Shed is part of Education heritage in Zhongxi District. 28 Kennedy Road, Rickshaw Shed is protected under the national register listing from 2009 near Zhongxi District. 28 Kennedy Road, Rickshaw Shed and Zhongxi District heritage groups share Education links.
 
 ## History
 28 Kennedy Road, Rickshaw Shed reflects 1936 life in Zhongxi District. 28 Kennedy Road, Rickshaw Shed shaped the Zhongxi District landscape across the 1936 era. 28 Kennedy Road, Rickshaw Shed is recorded as 1936 heritage site in Zhongxi District.
 
 ## Architecture
-At 22.3034 N, 114.1510 E, 28 Kennedy Road, Rickshaw Shed shows heritage site form.
+28 Kennedy Road, Rickshaw Shed shows 1936 heritage site form in Zhongxi District.
 
 ## Features
 28 Kennedy Road, Rickshaw Shed stands as a 1936 heritage site in Zhongxi District.

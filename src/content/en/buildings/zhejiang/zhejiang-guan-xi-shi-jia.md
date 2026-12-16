@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Guan Xi Shi Jia stands at 29.0311 N, 119.1672 E in Longyou County, Quzhou City. Guan Xi Shi Jia is part of Ancestral Hall heritage in Quzhou City. Guan Xi Shi Jia joined the national list in 2013 near Quzhou City. Guan Xi Shi Jia lies within Zhejiang Province at 29.0311 N, 119.1672 E.
+Guan Xi Shi Jia belongs to the Ming building group of Longyou County. Guan Xi Shi Jia is part of Ancestral Hall heritage in Quzhou City. Guan Xi Shi Jia joined the national list in 2013 near Quzhou City. Guan Xi Shi Jia belongs to the Ming building heritage of Zhejiang Province.
 
 ## History
 Guan Xi Shi Jia in Longyou County spans the Ming era. Guan Xi Shi Jia shaped the Longyou County landscape across the Ming era.

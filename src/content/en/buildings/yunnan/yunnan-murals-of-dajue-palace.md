@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Murals of Dajue Palace is located at 26.8807 N, 100.2246 E in Gucheng District, Lijiang City, Yunnan Province. Murals of Dajue Palace preserves Gable and features in Gucheng District. Murals of Dajue Palace joined the national list in 2013 near Lijiang City. Murals of Dajue Palace is recorded as Ming building in Gucheng District.
+Murals of Dajue Palace is a Ming building in Gucheng District, Lijiang City, Yunnan Province. Murals of Dajue Palace preserves Gable and features in Gucheng District. Murals of Dajue Palace joined the national list in 2013 near Lijiang City. Murals of Dajue Palace is recorded as Ming building in Gucheng District.
 
 ## History
 Murals of Dajue Palace has Ming origins in Lijiang City. Murals of Dajue Palace shaped the Gucheng District landscape across the Ming era.

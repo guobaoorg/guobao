@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tombs of King Gaochang and King Xining is a Yuan tomb in Liangzhou District, Wuwei City, Gansu Province. Tombs of King Gaochang and King Xining lies in Gansu Province, within Wuwei City and Liangzhou District. Tombs of King Gaochang and King Xining joined the national list in 2013 near Wuwei City. Tombs of King Gaochang and King Xining lies within Gansu Province at 37.8202 N, 102.7279 E.
+Tombs of King Gaochang and King Xining represents Stele Inscription heritage in Liangzhou District, Wuwei City. Tombs of King Gaochang and King Xining lies in Gansu Province, within Wuwei City and Liangzhou District. Tombs of King Gaochang and King Xining joined the national list in 2013 near Wuwei City. Tombs of King Gaochang and King Xining belongs to the Yuan tomb heritage of Gansu Province.
 
 ## History
 Tombs of King Gaochang and King Xining in Liangzhou District spans the Yuan era. Records for Tombs of King Gaochang and King Xining place it in Liangzhou District, Wuwei City.

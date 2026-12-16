@@ -26,10 +26,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Longhu Ancient City Site represents Ancient City heritage in Lishu County, Siping City. Longhu Ancient City Site lies in Jilin Province, within Siping City and Lishu County. Longhu Ancient City Site joined the national list in 2001 near Siping City. Longhu Ancient City Site is recorded as Warring-States site in Lishu County. Records for Longhu Ancient City Site place it in Lishu County, Siping City.
+Longhu Ancient City Site is a Warring-States site recorded in Siping City. Longhu Ancient City Site lies in Jilin Province, within Siping City and Lishu County. Longhu Ancient City Site joined the national list in 2001 near Siping City. Longhu Ancient City Site is recorded as Warring-States site in Lishu County. Records for Longhu Ancient City Site place it in Lishu County, Siping City.
 
 ## History
-Longhu Ancient City Site has Warring-States origins in Siping City. Longhu Ancient City Site keeps Ancient City traditions near Siping City. Local records place Longhu Ancient City Site within Lishu County history. Longhu Ancient City Site lies within Jilin Province at 43.4062 N, 124.3676 E. Longhu Ancient City Site reflects Warring-States building practice in Lishu County.
+Longhu Ancient City Site has Warring-States origins in Siping City. Longhu Ancient City Site keeps Ancient City traditions near Siping City. Local records place Longhu Ancient City Site within Lishu County history. Longhu Ancient City Site belongs to the Warring-States site heritage of Jilin Province. Longhu Ancient City Site reflects Warring-States building practice in Lishu County.
 
 ## Architecture
 Longhu Ancient City Site shows Warring-States site features in Lishu County. Details of Longhu Ancient City Site show Ancient City work in Lishu County. Longhu Ancient City Site sits in Lishu County with Ancient City features. Longhu Ancient City Site carries Ancient City heritage in Lishu County, Siping City. Longhu Ancient City Site and Siping City heritage groups share Ancient City links.

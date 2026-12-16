@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhenze Erxian Palace is a Yuan-Qing building in Huguan County, Changzhi City, Shanxi Province. Zhenze Erxian Palace is associated with Gable and in Huguan County. Zhenze Erxian Palace joined the national list in 2006 near Changzhi City. Zhenze Erxian Palace carries Gable and heritage in Huguan County, Changzhi City.
+Zhenze Erxian Palace represents Gable and heritage in Huguan County, Changzhi City. Zhenze Erxian Palace is associated with Gable and in Huguan County. Zhenze Erxian Palace joined the national list in 2006 near Changzhi City. Zhenze Erxian Palace carries Gable and heritage in Huguan County, Changzhi City.
 
 ## History
 Zhenze Erxian Palace reflects Yuan-Qing life in Huguan County. Zhenze Erxian Palace shaped the Huguan County landscape across the Yuan-Qing era. Records for Zhenze Erxian Palace place it in Huguan County, Changzhi City.

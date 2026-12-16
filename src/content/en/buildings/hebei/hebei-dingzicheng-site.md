@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Dingzicheng Site is located at 41.0167 N, 118.6958 E in Pingquan County, Chengde City, Hebei Province. Dingzicheng Site preserves Ancient Site features in Pingquan County. Dingzicheng Site joined the national list in 2013 near Chengde City. Dingzicheng Site and Chengde City heritage groups share Ancient Site links.
+Dingzicheng Site is a Xia-Zhou site in Pingquan County, Chengde City, Hebei Province. Dingzicheng Site preserves Ancient Site features in Pingquan County. Dingzicheng Site joined the national list in 2013 near Chengde City. Dingzicheng Site and Chengde City heritage groups share Ancient Site links.
 
 ## History
 Records in Chengde City document Dingzicheng Site and Pingquan County history. Local records place Dingzicheng Site within Pingquan County history. Dingzicheng Site is recorded as Xia-Zhou site in Pingquan County.
 
 ## Architecture
-Dingzicheng Site retains Ancient Site features near Pingquan County. Details of Dingzicheng Site show Ancient Site work in Pingquan County.
+Dingzicheng Site retains Ancient Site features near Pingquan County. Details of Dingzicheng Site show Ancient Site work in Pingquan County. Dingzicheng Site belongs to the Xia-Zhou site heritage of Hebei Province.
 
 ## Features
 Dingzicheng Site adds a Xia-Zhou site case to Chengde City. Study of Dingzicheng Site links Ancient Site with Pingquan County history.

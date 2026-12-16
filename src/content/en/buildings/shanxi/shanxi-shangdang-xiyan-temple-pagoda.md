@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Shangdang Xiyan Temple Pagoda is a Tang building in Urban District, Changzhi City, Shanxi Province. Shangdang Xiyan Temple Pagoda preserves Pavilion Style features in Urban District. Shangdang Xiyan Temple Pagoda joined the national list in 2019 near Changzhi City. Shangdang Xiyan Temple Pagoda is recorded as Tang building in Urban District.
+Shangdang Xiyan Temple Pagoda represents Pavilion Style heritage in Urban District, Changzhi City. Shangdang Xiyan Temple Pagoda preserves Pavilion Style features in Urban District. Shangdang Xiyan Temple Pagoda joined the national list in 2019 near Changzhi City. Shangdang Xiyan Temple Pagoda is recorded as Tang building in Urban District.
 
 ## History
 Records in Changzhi City document Shangdang Xiyan Temple Pagoda and Urban District history. Shangdang Xiyan Temple Pagoda carries Pavilion Style heritage in Urban District, Changzhi City.
 
 ## Architecture
-At 36.1870 N, 113.1045 E, Shangdang Xiyan Temple Pagoda shows building form. Details of Shangdang Xiyan Temple Pagoda show Pavilion Style work in Urban District.
+Shangdang Xiyan Temple Pagoda shows Tang building form in Urban District. Details of Shangdang Xiyan Temple Pagoda show Pavilion Style work in Urban District.
 
 ## Features
 Shangdang Xiyan Temple Pagoda adds a Tang building case to Changzhi City. Study of Shangdang Xiyan Temple Pagoda links Pavilion Style with Urban District history.

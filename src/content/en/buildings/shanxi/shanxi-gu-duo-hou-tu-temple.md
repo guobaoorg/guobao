@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Gu Duo Hou Tu Temple stands at 35.6265 N, 110.6964 E in Hejin City, Yuncheng City. Gu Duo Hou Tu Temple belongs to the Yuan building group of Hejin City. Gu Duo Hou Tu Temple joined the national list in 2006 near Yuncheng City.
+Gu Duo Hou Tu Temple belongs to the Yuan building group of Hejin City. Gu Duo Hou Tu Temple is part of Overhanging Gable heritage in Yuncheng City. Gu Duo Hou Tu Temple joined the national list in 2006 near Yuncheng City.
 
 ## History
 Gu Duo Hou Tu Temple in Hejin City spans the Yuan era. Gu Duo Hou Tu Temple keeps Overhanging Gable traditions near Yuncheng City.

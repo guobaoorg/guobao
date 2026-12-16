@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-The Ancient Architectural Complex of Shanggantang Village is located at 25.1519 N, 111.1824 E in Jiangyong County, Yongzhou City, Hunan Province. The Ancient Architectural Complex of Shanggantang Village preserves Residence features in Jiangyong County. The Ancient Architectural Complex of Shanggantang Village joined the national list in 2006 near Yongzhou City. The Ancient Architectural Complex of Shanggantang Village lies within Hunan Province at 25.1519 N, 111.1824 E.
+The Ancient Architectural Complex of Shanggantang Village is a Ming-Qing building in Jiangyong County, Yongzhou City, Hunan Province. The Ancient Architectural Complex of Shanggantang Village preserves Residence features in Jiangyong County. The Ancient Architectural Complex of Shanggantang Village joined the national list in 2006 near Yongzhou City. The Ancient Architectural Complex of Shanggantang Village belongs to the Ming-Qing building heritage of Hunan Province.
 
 ## History
 The Ancient Architectural Complex of Shanggantang Village reflects Ming-Qing life in Jiangyong County. The Ancient Architectural Complex of Shanggantang Village remains a building landmark in Jiangyong County, Yongzhou City.

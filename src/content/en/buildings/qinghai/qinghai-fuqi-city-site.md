@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fuqi City Site represents Silk Road heritage in Gonghe County, Hainan Tibetan Autonomous Prefecture. Fuqi City Site is associated with Silk Road in Gonghe County. Fuqi City Site joined the national list in 2019 near Hainan Tibetan Autonomous Prefecture. Fuqi City Site reflects Northern-Sui and building practice in Gonghe County.
+Fuqi City Site is a Northern-Sui and site recorded in Hainan Tibetan Autonomous Prefecture. Fuqi City Site is associated with Silk Road in Gonghe County. Fuqi City Site joined the national list in 2019 near Hainan Tibetan Autonomous Prefecture. Fuqi City Site reflects Northern-Sui and building practice in Gonghe County.
 
 ## History
 Fuqi City Site has Northern-Sui and origins in Hainan Tibetan Autonomous Prefecture. Fuqi City Site shaped the Gonghe County landscape across the Northern-Sui and era.

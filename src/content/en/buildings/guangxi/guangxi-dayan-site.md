@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dayan Site is located at 25.2415 N, 110.2079 E in Lingui County, Guilin City, Guangxi Zhuang Autonomous Region. Dayan Site is part of Guangxi Archaeology heritage in Guilin City. Dayan Site joined the national list in 2019 near Guilin City. Records for Dayan Site place it in Lingui County, Guilin City.
+Dayan Site is a Paleolithic-Neolithic site in Lingui County, Guilin City, Guangxi Zhuang Autonomous Region. Dayan Site is part of Guangxi Archaeology heritage in Guilin City. Dayan Site joined the national list in 2019 near Guilin City. Records for Dayan Site place it in Lingui County, Guilin City.
 
 ## History
 Archives in Guilin City link Dayan Site to Lingui County. Dayan Site grew alongside Guilin City and Lingui County. Dayan Site and Guilin City heritage groups share Guangxi Archaeology links.

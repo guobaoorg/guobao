@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Wuliping Revolutionary is a 1929—1933 landmark in Hefeng County, Enshi Tujia and Miao Autonomous Prefecture, Hubei Province. Former Site of Wuliping Revolutionary is part of Revolutionary Site heritage in Enshi Tujia and Miao Autonomous Prefecture. Former Site of Wuliping Revolutionary joined the national list in 2006 near Enshi Tujia and Miao Autonomous Prefecture. Former Site of Wuliping Revolutionary reflects 1929—1933 building practice in Hefeng County.
+Former Site of Wuliping Revolutionary represents Revolutionary Site heritage in Hefeng County, Enshi Tujia and Miao Autonomous Prefecture. Former Site of Wuliping Revolutionary is part of Revolutionary Site heritage in Enshi Tujia and Miao Autonomous Prefecture. Former Site of Wuliping Revolutionary joined the national list in 2006 near Enshi Tujia and Miao Autonomous Prefecture. Former Site of Wuliping Revolutionary reflects 1929—1933 building practice in Hefeng County.
 
 ## History
 Former Site of Wuliping Revolutionary has 1929—1933 origins in Enshi Tujia and Miao Autonomous Prefecture.

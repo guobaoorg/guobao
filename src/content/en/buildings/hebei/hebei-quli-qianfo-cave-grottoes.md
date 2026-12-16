@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Quli Qianfo Cave Grottoes is a Ming grotto in Shexian County, Handan City, Hebei Province. Quli Qianfo Cave Grottoes is part of Grottoes heritage in Handan City. Quli Qianfo Cave Grottoes joined the national list in 2019 near Handan City. Quli Qianfo Cave Grottoes carries Grottoes heritage in Shexian County, Handan City.
+Quli Qianfo Cave Grottoes represents Grottoes heritage in Shexian County, Handan City. Quli Qianfo Cave Grottoes is part of Grottoes heritage in Handan City. Quli Qianfo Cave Grottoes joined the national list in 2019 near Handan City. Quli Qianfo Cave Grottoes carries Grottoes heritage in Shexian County, Handan City.
 
 ## History
 Quli Qianfo Cave Grottoes has Ming origins in Handan City. Quli Qianfo Cave Grottoes shaped the Shexian County landscape across the Ming era.

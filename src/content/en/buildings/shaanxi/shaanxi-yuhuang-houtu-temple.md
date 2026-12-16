@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yuhuang Houtu Temple is a Ming-Qing building in Hancheng City, Weinan City, Shaanxi Province. Yuhuang Houtu Temple preserves Taoist Architecture features in Hancheng City. Yuhuang Houtu Temple joined the national list in 2006 near Weinan City. Records for Yuhuang Houtu Temple place it in Hancheng City, Weinan City.
+Yuhuang Houtu Temple represents Taoist Architecture heritage in Hancheng City, Weinan City. Yuhuang Houtu Temple preserves Taoist Architecture features in Hancheng City. Yuhuang Houtu Temple joined the national list in 2006 near Weinan City. Records for Yuhuang Houtu Temple place it in Hancheng City, Weinan City.
 
 ## History
 Yuhuang Houtu Temple has Ming-Qing origins in Weinan City. Yuhuang Houtu Temple shaped the Hancheng City landscape across the Ming-Qing era. Yuhuang Houtu Temple reflects Ming-Qing building practice in Hancheng City.

@@ -31,13 +31,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Residence of the Leaders of the Central Committee of the Communist Party of China in Hankou represents Revolutionary Site heritage in Jianghan District, Wuhan City. Former Residence of the Leaders of the Central Committee of the Communist Party of China in Hankou preserves Revolutionary Site features in Jianghan District. Former Residence of the Leaders of the Central Committee of the Communist Party of China in Hankou joined the national list in 2013 near Wuhan City.
+Former Residence of the Leaders of the Central Committee of the Communist Party of China in Hankou is a 1927 landmark recorded in Wuhan City. Former Residence of the Leaders of the Central Committee of the Communist Party of China in Hankou preserves Revolutionary Site features in Jianghan District. Former Residence of the Leaders of the Central Committee of the Communist Party of China in Hankou joined the national list in 2013 near Wuhan City.
 
 ## History
 Archives in Wuhan City link Former Residence of the Leaders of the Central Committee of the Communist Party of China in Hankou to Jianghan District.
 
 ## Architecture
-At 30.5951 N, 114.2733 E, Former Residence of the Leaders of the Central Committee of the Communist Party of China in Hankou shows landmark form.
+Former Residence of the Leaders of the Central Committee of the Communist Party of China in Hankou shows 1927 landmark form in Jianghan District.
 
 ## Features
 Former Residence of the Leaders of the Central Committee of the Communist Party of China in Hankou gives Jianghan District a 1927 reference within Wuhan City.

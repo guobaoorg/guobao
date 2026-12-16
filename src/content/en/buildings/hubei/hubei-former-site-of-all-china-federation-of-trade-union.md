@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of All-China Federation of Trade Unions in Hankou stands at 30.5934 N, 114.2901 E in Jiang'an District, Wuhan City. Former Site of All-China Federation of Trade Unions in Hankou is associated with Red Tourism in Jiang'an District. Former Site of All-China Federation of Trade Unions in Hankou joined the national list in 2006 near Wuhan City. Former Site of All-China Federation of Trade Unions in Hankou lies within Hubei Province at 30.5934 N, 114.2901 E.
+Former Site of All-China Federation of Trade Unions in Hankou belongs to the 1926—1927 landmark group of Jiang'an District. Former Site of All-China Federation of Trade Unions in Hankou is associated with Red Tourism in Jiang'an District. Former Site of All-China Federation of Trade Unions in Hankou joined the national list in 2006 near Wuhan City. Former Site of All-China Federation of Trade Unions in Hankou belongs to the 1926—1927 landmark heritage of Hubei Province.
 
 ## History
 Former Site of All-China Federation of Trade Unions in Hankou reflects 1926—1927 life in Jiang'an District.

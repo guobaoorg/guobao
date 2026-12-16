@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Heshun Library stands at 25.0137 N, 98.4574 E in Tengchong County, Baoshan City. Former Site of Heshun Library lies in Yunnan Province, within Baoshan City and Tengchong County. Former Site of Heshun Library joined the national list in 2006 near Baoshan City.
+Former Site of Heshun Library belongs to the Republic landmark group of Tengchong County. Former Site of Heshun Library lies in Yunnan Province, within Baoshan City and Tengchong County. Former Site of Heshun Library joined the national list in 2006 near Baoshan City.
 
 ## History
 Former Site of Heshun Library in Tengchong County spans the Republic era. Local records place Former Site of Heshun Library within Tengchong County history.

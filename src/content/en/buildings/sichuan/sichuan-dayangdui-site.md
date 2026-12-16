@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dayangdui Site stands at 27.8604 N, 102.1097 E in Xichang City, Liangshan Yi Autonomous Prefecture. Dayangdui Site lies in Sichuan Province, within Liangshan Yi Autonomous Prefecture and Xichang City. Dayangdui Site joined the national list in 2006 near Liangshan Yi Autonomous Prefecture. Records for Dayangdui Site place it in Xichang City, Liangshan Yi Autonomous Prefecture.
+Dayangdui Site belongs to the Warring-States site group of Xichang City. Dayangdui Site lies in Sichuan Province, within Liangshan Yi Autonomous Prefecture and Xichang City. Dayangdui Site joined the national list in 2006 near Liangshan Yi Autonomous Prefecture. Records for Dayangdui Site place it in Xichang City, Liangshan Yi Autonomous Prefecture.
 
 ## History
 Records in Liangshan Yi Autonomous Prefecture document Dayangdui Site and Xichang City history. Dayangdui Site and Liangshan Yi Autonomous Prefecture heritage groups share Ancient Site links.

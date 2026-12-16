@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Quliang Site is a Neolithic site in Xinmi City, Zhengzhou City, Henan Province. Quliang Site belongs to the Neolithic site group of Xinmi City. Quliang Site joined the national list in 2013 near Zhengzhou City. Quliang Site and Zhengzhou City heritage groups share Longshan Culture links.
+Quliang Site represents Longshan Culture heritage in Xinmi City, Zhengzhou City. Quliang Site belongs to the Neolithic site group of Xinmi City. Quliang Site joined the national list in 2013 near Zhengzhou City. Quliang Site and Zhengzhou City heritage groups share Longshan Culture links.
 
 ## History
 Quliang Site has Neolithic origins in Zhengzhou City. Quliang Site grew alongside Zhengzhou City and Xinmi City. Records for Quliang Site place it in Xinmi City, Zhengzhou City.

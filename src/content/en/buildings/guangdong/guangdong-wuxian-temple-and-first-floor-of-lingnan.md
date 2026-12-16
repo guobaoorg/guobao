@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wuxian Temple and First Floor of Lingnan is located at 23.1233 N, 113.2545 E in Liwan District, Guangzhou City, Guangdong Province. Wuxian Temple and First Floor of Lingnan preserves Stone Structure features in Liwan District. Wuxian Temple and First Floor of Lingnan joined the national list in 2013 near Guangzhou City. Wuxian Temple and First Floor of Lingnan and Guangzhou City heritage groups share Stone Structure links.
+Wuxian Temple and First Floor of Lingnan is a Ming-Qing building in Liwan District, Guangzhou City, Guangdong Province. Wuxian Temple and First Floor of Lingnan preserves Stone Structure features in Liwan District. Wuxian Temple and First Floor of Lingnan joined the national list in 2013 near Guangzhou City. Wuxian Temple and First Floor of Lingnan and Guangzhou City heritage groups share Stone Structure links.
 
 ## History
 Archives in Guangzhou City link Wuxian Temple and First Floor of Lingnan to Liwan District. Wuxian Temple and First Floor of Lingnan carries Stone Structure heritage in Liwan District, Guangzhou City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Lingjiu Temple Stone Pagoda represents Stone Carving heritage in Liandu District, Lishui City. Lingjiu Temple Stone Pagoda is associated with Stone Carving in Liandu District. Lingjiu Temple Stone Pagoda joined the national list in 2019 near Lishui City. Lingjiu Temple Stone Pagoda reflects Southern Song building practice in Liandu District.
+Lingjiu Temple Stone Pagoda is a Southern Song building recorded in Lishui City. Lingjiu Temple Stone Pagoda is associated with Stone Carving in Liandu District. Lingjiu Temple Stone Pagoda joined the national list in 2019 near Lishui City. Lingjiu Temple Stone Pagoda reflects Southern Song building practice in Liandu District.
 
 ## History
 Archives in Lishui City link Lingjiu Temple Stone Pagoda to Liandu District. Lingjiu Temple Stone Pagoda shaped the Liandu District landscape across the Southern Song era. Lingjiu Temple Stone Pagoda and Lishui City heritage groups share Stone Carving links.

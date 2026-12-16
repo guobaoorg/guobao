@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhangye General Gao's Mansion stands at 38.9292 N, 100.4764 E in Ganzhou District, Zhangye City. Zhangye General Gao's Mansion preserves Residence features in Ganzhou District. Zhangye General Gao's Mansion joined the national list in 2019 near Zhangye City. Zhangye General Gao's Mansion is recorded as Qing building in Ganzhou District.
+Zhangye General Gao's Mansion belongs to the Qing building group of Ganzhou District. Zhangye General Gao's Mansion preserves Residence features in Ganzhou District. Zhangye General Gao's Mansion joined the national list in 2019 near Zhangye City. Zhangye General Gao's Mansion is recorded as Qing building in Ganzhou District.
 
 ## History
 Archives in Zhangye City link Zhangye General Gao's Mansion to Ganzhou District. Local records place Zhangye General Gao's Mansion within Ganzhou District history. Zhangye General Gao's Mansion reflects Qing building practice in Ganzhou District.

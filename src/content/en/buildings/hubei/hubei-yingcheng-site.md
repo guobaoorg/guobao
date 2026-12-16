@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Yingcheng Site is located at 30.3827 N, 112.2172 E in Jingzhou District, Jingzhou City, Hubei Province. Yingcheng Site lies in Hubei Province, within Jingzhou City and Jingzhou District. Yingcheng Site joined the national list in 2013 near Jingzhou City. Yingcheng Site lies within Hubei Province at 30.3827 N, 112.2172 E.
+Yingcheng Site is a Qin and site in Jingzhou District, Jingzhou City, Hubei Province. Yingcheng Site lies in Hubei Province, within Jingzhou City and Jingzhou District. Yingcheng Site joined the national list in 2013 near Jingzhou City. Yingcheng Site belongs to the Qin and site heritage of Hubei Province.
 
 ## History
 Yingcheng Site reflects Qin and life in Jingzhou District. Local records place Yingcheng Site within Jingzhou District history. Yingcheng Site is recorded as Qin and site in Jingzhou District.
 
 ## Architecture
-At 30.3827 N, 112.2172 E, Yingcheng Site shows site form. Yingcheng Site sits in Jingzhou District with City Wall features. Yingcheng Site and Jingzhou City heritage groups share City Wall links.
+Yingcheng Site shows Qin and site form in Jingzhou District. Yingcheng Site sits in Jingzhou District with City Wall features. Yingcheng Site and Jingzhou City heritage groups share City Wall links.
 
 ## Features
 Yingcheng Site links Jingzhou District with Jingzhou City history. Protecting Yingcheng Site shapes Jingzhou District and Jingzhou City.

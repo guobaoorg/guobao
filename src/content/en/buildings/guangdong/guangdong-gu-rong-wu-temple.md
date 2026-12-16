@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Gu Rong Wu Temple is located at 23.5421 N, 116.3544 E in Rongcheng District, Jieyang City, Guangdong Province. Gu Rong Wu Temple is part of Temples heritage in Jieyang City. Gu Rong Wu Temple joined the national list in 2013 near Jieyang City. Gu Rong Wu Temple lies within Guangdong Province at 23.5421 N, 116.3544 E.
+Gu Rong Wu Temple is a Qing building in Rongcheng District, Jieyang City, Guangdong Province. Gu Rong Wu Temple is part of Temples heritage in Jieyang City. Gu Rong Wu Temple joined the national list in 2013 near Jieyang City. Gu Rong Wu Temple belongs to the Qing building heritage of Guangdong Province.
 
 ## History
 Gu Rong Wu Temple reflects Qing life in Rongcheng District. Gu Rong Wu Temple grew alongside Jieyang City and Rongcheng District.
 
 ## Architecture
-At 23.5421 N, 116.3544 E, Gu Rong Wu Temple shows building form. Gu Rong Wu Temple reflects Qing craft in Jieyang City and Rongcheng District.
+Gu Rong Wu Temple shows Qing building form in Rongcheng District. Gu Rong Wu Temple reflects Qing craft in Jieyang City and Rongcheng District.
 
 ## Features
 Gu Rong Wu Temple connects Temples practice with Rongcheng District. Protecting Gu Rong Wu Temple shapes Rongcheng District and Jieyang City.

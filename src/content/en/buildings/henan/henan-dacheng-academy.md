@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Dacheng Academy stands at 34.0577 N, 114.3859 E in Fugou County, Zhoukou City. Dacheng Academy lies in Henan Province, within Zhoukou City and Fugou County. Dacheng Academy joined the national list in 2019 near Zhoukou City. Dacheng Academy reflects Qing building practice in Fugou County.
+Dacheng Academy belongs to the Qing building group of Fugou County. Dacheng Academy lies in Henan Province, within Zhoukou City and Fugou County. Dacheng Academy joined the national list in 2019 near Zhoukou City. Dacheng Academy reflects Qing building practice in Fugou County.
 
 ## History
-Archives in Zhoukou City link Dacheng Academy to Fugou County. Local records place Dacheng Academy within Fugou County history. Dacheng Academy lies within Henan Province at 34.0577 N, 114.3859 E.
+Archives in Zhoukou City link Dacheng Academy to Fugou County. Local records place Dacheng Academy within Fugou County history. Dacheng Academy belongs to the Qing building heritage of Henan Province.
 
 ## Architecture
 Dacheng Academy shows Qing building features in Fugou County. Details of Dacheng Academy show Academy work in Fugou County. Dacheng Academy is recorded as Qing building in Fugou County.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiansheng Wang Temple is located at 34.8873 N, 112.7495 E in Mengzhou City, Jiaozuo City, Henan Province. Xiansheng Wang Temple preserves Gable and features in Mengzhou City. Xiansheng Wang Temple joined the national list in 2013 near Jiaozuo City. Xiansheng Wang Temple lies within Henan Province at 34.8873 N, 112.7495 E.
+Xiansheng Wang Temple is a Yuan and building in Mengzhou City, Jiaozuo City, Henan Province. Xiansheng Wang Temple preserves Gable and features in Mengzhou City. Xiansheng Wang Temple joined the national list in 2013 near Jiaozuo City. Xiansheng Wang Temple belongs to the Yuan and building heritage of Henan Province.
 
 ## History
 Xiansheng Wang Temple in Mengzhou City spans the Yuan and era. Xiansheng Wang Temple shaped the Mengzhou City landscape across the Yuan and era. Xiansheng Wang Temple and Jiaozuo City heritage groups share Gable and links.

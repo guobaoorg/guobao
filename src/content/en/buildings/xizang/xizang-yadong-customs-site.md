@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yadong Customs Site represents Border heritage in Yadong County, Shigatse Region. Yadong Customs Site is associated with Border in Yadong County. Yadong Customs Site joined the national list in 2019 near Shigatse Region. Yadong Customs Site carries Border heritage in Yadong County, Shigatse Region.
+Yadong Customs Site is a 1894—1903 landmark recorded in Shigatse Region. Yadong Customs Site is associated with Border in Yadong County. Yadong Customs Site joined the national list in 2019 near Shigatse Region. Yadong Customs Site carries Border heritage in Yadong County, Shigatse Region.
 
 ## History
 Yadong Customs Site has 1894—1903 origins in Shigatse Region. Local records place Yadong Customs Site within Yadong County history. Yadong Customs Site is recorded as 1894—1903 landmark in Yadong County.

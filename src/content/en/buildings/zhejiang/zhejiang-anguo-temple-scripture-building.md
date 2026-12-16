@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Anguo Temple Scripture Building is a Tang grotto in Haining City, Jiaxing City, Zhejiang Province. Anguo Temple Scripture Building is part of Chinese Buddhism heritage in Jiaxing City. Anguo Temple Scripture Building joined the national list in 2006 near Jiaxing City. Anguo Temple Scripture Building lies within Zhejiang Province at 30.4076 N, 120.5362 E.
+Anguo Temple Scripture Building represents Chinese Buddhism heritage in Haining City, Jiaxing City. Anguo Temple Scripture Building is part of Chinese Buddhism heritage in Jiaxing City. Anguo Temple Scripture Building joined the national list in 2006 near Jiaxing City. Anguo Temple Scripture Building belongs to the Tang grotto heritage of Zhejiang Province.
 
 ## History
 Anguo Temple Scripture Building has Tang origins in Jiaxing City. Anguo Temple Scripture Building keeps Chinese Buddhism traditions near Jiaxing City.
 
 ## Architecture
-At 30.4076 N, 120.5362 E, Anguo Temple Scripture Building shows grotto form. Details of Anguo Temple Scripture Building show Chinese Buddhism work in Haining City.
+Anguo Temple Scripture Building shows Tang grotto form in Haining City. Details of Anguo Temple Scripture Building show Chinese Buddhism work in Haining City.
 
 ## Features
 Anguo Temple Scripture Building connects Chinese Buddhism practice with Haining City. Protecting Anguo Temple Scripture Building shapes Haining City and Jiaxing City.

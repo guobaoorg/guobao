@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Jinglou and Diaolou of the Guanzhai of Wori Tusi is a Qing building in Xiaojin County, Aba Tibetan and Qiang Autonomous Prefecture, Sichuan Province. Jinglou and Diaolou of the Guanzhai of Wori Tusi is associated with Watchtower in Xiaojin County. Jinglou and Diaolou of the Guanzhai of Wori Tusi joined the national list in 2013 near Aba Tibetan and Qiang Autonomous Prefecture.
+Jinglou and Diaolou of the Guanzhai of Wori Tusi represents Watchtower heritage in Xiaojin County, Aba Tibetan and Qiang Autonomous Prefecture. Jinglou and Diaolou of the Guanzhai of Wori Tusi is associated with Watchtower in Xiaojin County. Jinglou and Diaolou of the Guanzhai of Wori Tusi joined the national list in 2013 near Aba Tibetan and Qiang Autonomous Prefecture. Jinglou and Diaolou of the Guanzhai of Wori Tusi remains a building landmark in Xiaojin County, Aba Tibetan and Qiang Autonomous Prefecture.
 
 ## History
 Jinglou and Diaolou of the Guanzhai of Wori Tusi has Qing origins in Aba Tibetan and Qiang Autonomous Prefecture.
 
 ## Architecture
-At 31.0013 N, 102.3626 E, Jinglou and Diaolou of the Guanzhai of Wori Tusi shows building form.
+Jinglou and Diaolou of the Guanzhai of Wori Tusi shows Qing building form in Xiaojin County.
 
 ## Features
 Jinglou and Diaolou of the Guanzhai of Wori Tusi adds a Qing building case to Aba Tibetan and Qiang Autonomous Prefecture.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tai An Building in Dapu is located at 24.3532 N, 116.6780 E in Dapu County, Meizhou City, Guangdong Province. Tai An Building in Dapu lies in Guangdong Province, within Meizhou City and Dapu County. Tai An Building in Dapu joined the national list in 2019 near Meizhou City. Records for Tai An Building in Dapu place it in Dapu County, Meizhou City.
+Tai An Building in Dapu is a Qing building in Dapu County, Meizhou City, Guangdong Province. Tai An Building in Dapu lies in Guangdong Province, within Meizhou City and Dapu County. Tai An Building in Dapu joined the national list in 2019 near Meizhou City. Records for Tai An Building in Dapu place it in Dapu County, Meizhou City.
 
 ## History
 Tai An Building in Dapu reflects Qing life in Dapu County. Tai An Building in Dapu shaped the Dapu County landscape across the Qing era. Tai An Building in Dapu reflects Qing building practice in Dapu County.

@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Yansi New Fourth Army Headquarters stands at 29.8297 N, 118.3315 E in Huizhou District, Huangshan City. Former Site of Yansi New Fourth Army Headquarters belongs to the 1938 landmark group of Huizhou District. Former Site of Yansi New Fourth Army Headquarters joined the national list in 2013 near Huangshan City. Records for Former Site of Yansi New Fourth Army Headquarters place it in Huizhou District, Huangshan City.
+Former Site of Yansi New Fourth Army Headquarters belongs to the 1938 landmark group of Huizhou District. Former Site of Yansi New Fourth Army Headquarters is part of Red Tourism heritage in Huangshan City. Former Site of Yansi New Fourth Army Headquarters joined the national list in 2013 near Huangshan City. Records for Former Site of Yansi New Fourth Army Headquarters place it in Huizhou District, Huangshan City.
 
 ## History
-Former Site of Yansi New Fourth Army Headquarters has 1938 origins in Huangshan City. Former Site of Yansi New Fourth Army Headquarters lies within Anhui Province at 29.8297 N, 118.3315 E.
+Former Site of Yansi New Fourth Army Headquarters has 1938 origins in Huangshan City. Former Site of Yansi New Fourth Army Headquarters belongs to the 1938 landmark heritage of Anhui Province.
 
 ## Architecture
 Former Site of Yansi New Fourth Army Headquarters retains Red Tourism features near Huizhou District.

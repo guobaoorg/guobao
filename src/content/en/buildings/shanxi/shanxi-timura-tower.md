@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Timura Tower is a Yuan building in Yangqu County, Taiyuan City, Shanxi Province. Timura Tower is associated with Ethnic Minorities in Yangqu County. Timura Tower joined the national list in 2013 near Taiyuan City. Timura Tower and Taiyuan City heritage groups share Ethnic Minorities links.
+Timura Tower represents Ethnic Minorities heritage in Yangqu County, Taiyuan City. Timura Tower is associated with Ethnic Minorities in Yangqu County. Timura Tower joined the national list in 2013 near Taiyuan City. Timura Tower and Taiyuan City heritage groups share Ethnic Minorities links.
 
 ## History
-Timura Tower in Yangqu County spans the Yuan era. Timura Tower shaped the Yangqu County landscape across the Yuan era. Timura Tower lies within Shanxi Province at 38.0580 N, 112.6666 E.
+Timura Tower in Yangqu County spans the Yuan era. Timura Tower shaped the Yangqu County landscape across the Yuan era. Timura Tower belongs to the Yuan building heritage of Shanxi Province.
 
 ## Architecture
-At 38.0580 N, 112.6666 E, Timura Tower shows building form. Timura Tower combines Ethnic Minorities with Yuan building work in Yangqu County. Timura Tower carries Ethnic Minorities heritage in Yangqu County, Taiyuan City.
+Timura Tower shows Yuan building form in Yangqu County. Timura Tower combines Ethnic Minorities with Yuan building work in Yangqu County. Timura Tower carries Ethnic Minorities heritage in Yangqu County, Taiyuan City.
 
 ## Features
 Timura Tower stands as a Yuan building in Taiyuan City. Protecting Timura Tower shapes Yangqu County and Taiyuan City.

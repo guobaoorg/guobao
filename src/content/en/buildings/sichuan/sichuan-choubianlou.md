@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Choubianlou is a Qing building in Lixian County, Aba Tibetan and Qiang Autonomous Prefecture, Sichuan Province. Choubianlou lies in Sichuan Province, within Aba Tibetan and Qiang Autonomous Prefecture and Lixian County. Choubianlou joined the national list in 2013 near Aba Tibetan and Qiang Autonomous Prefecture. Choubianlou remains a building landmark in Lixian County, Aba Tibetan and Qiang Autonomous Prefecture.
+Choubianlou represents Government Office heritage in Lixian County, Aba Tibetan and Qiang Autonomous Prefecture. Choubianlou lies in Sichuan Province, within Aba Tibetan and Qiang Autonomous Prefecture and Lixian County. Choubianlou joined the national list in 2013 near Aba Tibetan and Qiang Autonomous Prefecture. Choubianlou remains a building landmark in Lixian County, Aba Tibetan and Qiang Autonomous Prefecture.
 
 ## History
 Records in Aba Tibetan and Qiang Autonomous Prefecture document Choubianlou and Lixian County history. Records for Choubianlou place it in Lixian County, Aba Tibetan and Qiang Autonomous Prefecture.
 
 ## Architecture
-At 31.5542 N, 103.3112 E, Choubianlou shows building form. Choubianlou combines Government Office with Qing building work in Lixian County.
+Choubianlou shows Qing building form in Lixian County. Choubianlou combines Government Office with Qing building work in Lixian County. Choubianlou carries Government Office heritage in Lixian County, Aba Tibetan and Qiang Autonomous Prefecture.
 
 ## Features
 Choubianlou adds a Qing building case to Aba Tibetan and Qiang Autonomous Prefecture.

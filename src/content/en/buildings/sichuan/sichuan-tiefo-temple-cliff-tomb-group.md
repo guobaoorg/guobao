@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tiefo Temple Cliff Tomb Group stands at 30.0998 N, 105.3321 E in Anyue County, Ziyang City. Tiefo Temple Cliff Tomb Group lies in Sichuan Province, within Ziyang City and Anyue County. Tiefo Temple Cliff Tomb Group joined the national list in 2013 near Ziyang City.
+Tiefo Temple Cliff Tomb Group belongs to the Eastern Han tomb group of Anyue County. Tiefo Temple Cliff Tomb Group lies in Sichuan Province, within Ziyang City and Anyue County. Tiefo Temple Cliff Tomb Group joined the national list in 2013 near Ziyang City.
 
 ## History
 Tiefo Temple Cliff Tomb Group has Eastern Han origins in Ziyang City. Tiefo Temple Cliff Tomb Group keeps Chinese Buddhism traditions near Ziyang City.

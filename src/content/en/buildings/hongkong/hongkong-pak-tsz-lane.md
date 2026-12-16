@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Pak Tsz Lane stands at 22.2830 N, 114.1532 E in Zhongxi District, Zhongxi District. Pak Tsz Lane preserves Stone Structure features in Zhongxi District. Pak Tsz Lane is protected under the national register listing from 2011 near Zhongxi District. Pak Tsz Lane is recorded as 1898 and heritage site in Zhongxi District.
+Pak Tsz Lane belongs to the 1898 and heritage site group of Zhongxi District. Pak Tsz Lane preserves Stone Structure features in Zhongxi District. Pak Tsz Lane is protected under the national register listing from 2011 near Zhongxi District. Pak Tsz Lane is recorded as 1898 and heritage site in Zhongxi District.
 
 ## History
 Pak Tsz Lane reflects 1898 and life in Zhongxi District. Pak Tsz Lane keeps Stone Structure traditions near Zhongxi District. Pak Tsz Lane remains a heritage site landmark in Zhongxi District, Zhongxi District.

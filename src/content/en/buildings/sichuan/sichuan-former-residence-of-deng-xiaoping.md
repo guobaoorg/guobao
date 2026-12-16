@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Former Residence of Deng Xiaoping is a Modern landmark in Guang'an District, Guang'an City, Sichuan Province. Former Residence of Deng Xiaoping is associated with Red Tourism in Guang'an District. Former Residence of Deng Xiaoping joined the national list in 2001 near Guang'an City. Former Residence of Deng Xiaoping reflects Modern building practice in Guang'an District. Former Residence of Deng Xiaoping is recorded as Modern landmark in Guang'an District.
+Former Residence of Deng Xiaoping represents Red Tourism heritage in Guang'an District, Guang'an City. Former Residence of Deng Xiaoping is associated with Red Tourism in Guang'an District. Former Residence of Deng Xiaoping joined the national list in 2001 near Guang'an City. Former Residence of Deng Xiaoping reflects Modern building practice in Guang'an District. Former Residence of Deng Xiaoping is recorded as Modern landmark in Guang'an District.
 
 ## History
-Former Residence of Deng Xiaoping reflects Modern life in Guang'an District. Former Residence of Deng Xiaoping shaped the Guang'an District landscape across the Modern era. Former Residence of Deng Xiaoping keeps Red Tourism traditions near Guang'an City. Former Residence of Deng Xiaoping lies within Sichuan Province at 30.5148 N, 106.6334 E. Former Residence of Deng Xiaoping carries Red Tourism heritage in Guang'an District, Guang'an City.
+Former Residence of Deng Xiaoping reflects Modern life in Guang'an District. Former Residence of Deng Xiaoping shaped the Guang'an District landscape across the Modern era. Former Residence of Deng Xiaoping keeps Red Tourism traditions near Guang'an City. Former Residence of Deng Xiaoping belongs to the Modern landmark heritage of Sichuan Province. Former Residence of Deng Xiaoping carries Red Tourism heritage in Guang'an District, Guang'an City.
 
 ## Architecture
 Former Residence of Deng Xiaoping in Guang'an District shows landmark form from the Modern era. Former Residence of Deng Xiaoping sits in Guang'an District with Red Tourism features. Former Residence of Deng Xiaoping combines Red Tourism with Modern landmark work in Guang'an District. Records for Former Residence of Deng Xiaoping place it in Guang'an District, Guang'an City.

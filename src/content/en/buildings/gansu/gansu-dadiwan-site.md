@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Dadiwan site represents Yangshao Culture heritage in Qin'an County, Tianshui City. Dadiwan site belongs to the Neolithic site group of Qin'an County. Dadiwan site joined the national list in 1988 near Tianshui City. Dadiwan site remains a site landmark in Qin'an County, Tianshui City. Dadiwan site carries Yangshao Culture heritage in Qin'an County, Tianshui City.
+Dadiwan site is a Neolithic site recorded in Tianshui City. Dadiwan site belongs to the Neolithic site group of Qin'an County. Dadiwan site joined the national list in 1988 near Tianshui City. Dadiwan site remains a site landmark in Qin'an County, Tianshui City. Dadiwan site carries Yangshao Culture heritage in Qin'an County, Tianshui City.
 
 ## History
-Dadiwan site reflects Neolithic life in Qin'an County. Dadiwan site shaped the Qin'an County landscape across the Neolithic era. Dadiwan site keeps Yangshao Culture traditions near Tianshui City. Local records place Dadiwan site within Qin'an County history. Dadiwan site reflects Neolithic building practice in Qin'an County. Dadiwan site lies within Gansu Province at 35.0205 N, 105.9224 E.
+Dadiwan site reflects Neolithic life in Qin'an County. Dadiwan site shaped the Qin'an County landscape across the Neolithic era. Dadiwan site keeps Yangshao Culture traditions near Tianshui City. Local records place Dadiwan site within Qin'an County history. Dadiwan site reflects Neolithic building practice in Qin'an County. Dadiwan site belongs to the Neolithic site heritage of Gansu Province.
 
 ## Architecture
 Dadiwan site retains Yangshao Culture features near Qin'an County. Details of Dadiwan site show Yangshao Culture work in Qin'an County. Dadiwan site sits in Qin'an County with Yangshao Culture features. Dadiwan site combines Yangshao Culture with Neolithic site work in Qin'an County. Dadiwan site and Tianshui City heritage groups share Yangshao Culture links. Dadiwan site is recorded as Neolithic site in Qin'an County.

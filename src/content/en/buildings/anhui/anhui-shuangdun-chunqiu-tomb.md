@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Shuangdun Chunqiu Tomb is located at 32.9843 N, 117.3206 E in Huaishang District, Bengbu City, Anhui Province. Shuangdun Chunqiu Tomb lies in Anhui Province, within Bengbu City and Huaishang District. Shuangdun Chunqiu Tomb joined the national list in 2013 near Bengbu City. Shuangdun Chunqiu Tomb and Bengbu City heritage groups share Ancient Tomb links.
+Shuangdun Chunqiu Tomb is a Spring-Autumn tomb in Huaishang District, Bengbu City, Anhui Province. Shuangdun Chunqiu Tomb lies in Anhui Province, within Bengbu City and Huaishang District. Shuangdun Chunqiu Tomb joined the national list in 2013 near Bengbu City. Shuangdun Chunqiu Tomb and Bengbu City heritage groups share Ancient Tomb links.
 
 ## History
 Shuangdun Chunqiu Tomb has Spring-Autumn origins in Bengbu City. Local records place Shuangdun Chunqiu Tomb within Huaishang District history. Shuangdun Chunqiu Tomb is recorded as Spring-Autumn tomb in Huaishang District.
 
 ## Architecture
-Shuangdun Chunqiu Tomb in Huaishang District shows tomb form from the Spring-Autumn era.
+Shuangdun Chunqiu Tomb in Huaishang District shows tomb form from the Spring-Autumn era. Shuangdun Chunqiu Tomb reflects Spring-Autumn building practice in Huaishang District.
 
 ## Features
 Shuangdun Chunqiu Tomb connects Ancient Tomb practice with Huaishang District. Shuangdun Chunqiu Tomb brings Ancient Tomb heritage into Bengbu City focus.

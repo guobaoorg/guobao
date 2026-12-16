@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Kaifu Temple stands at 35.4800 N, 112.4228 E in Yangcheng County, Jincheng City. Kaifu Temple lies in Shanxi Province, within Jincheng City and Yangcheng County. Kaifu Temple joined the national list in 2006 near Jincheng City. Kaifu Temple reflects Jin-Ming building practice in Yangcheng County.
+Kaifu Temple belongs to the Jin-Ming building group of Yangcheng County. Kaifu Temple lies in Shanxi Province, within Jincheng City and Yangcheng County. Kaifu Temple joined the national list in 2006 near Jincheng City. Kaifu Temple reflects Jin-Ming building practice in Yangcheng County.
 
 ## History
 Kaifu Temple has Jin-Ming origins in Jincheng City. Local records place Kaifu Temple within Yangcheng County history. Kaifu Temple carries Mural heritage in Yangcheng County, Jincheng City.
 
 ## Architecture
-Kaifu Temple in Yangcheng County shows building form from the Jin-Ming era. Kaifu Temple reflects Jin-Ming craft in Jincheng City and Yangcheng County. Kaifu Temple lies within Shanxi Province at 35.4800 N, 112.4228 E.
+Kaifu Temple in Yangcheng County shows building form from the Jin-Ming era. Kaifu Temple reflects Jin-Ming craft in Jincheng City and Yangcheng County. Kaifu Temple belongs to the Jin-Ming building heritage of Shanxi Province.
 
 ## Features
 Kaifu Temple stands as a Jin-Ming building in Jincheng City. Kaifu Temple brings Mural heritage into Jincheng City focus.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qu's Manor in Luxian County represents Residence heritage in Luxian County, Luzhou City. Qu's Manor in Luxian County is part of Residence heritage in Luzhou City. Qu's Manor in Luxian County joined the national list in 2013 near Luzhou City. Qu's Manor in Luxian County reflects Republic building practice in Luxian County.
+Qu's Manor in Luxian County is a Republic building recorded in Luzhou City. Qu's Manor in Luxian County is part of Residence heritage in Luzhou City. Qu's Manor in Luxian County joined the national list in 2013 near Luzhou City. Qu's Manor in Luxian County reflects Republic building practice in Luxian County.
 
 ## History
 Qu's Manor in Luxian County has Republic origins in Luzhou City. Qu's Manor in Luxian County shaped the Luxian County landscape across the Republic era.

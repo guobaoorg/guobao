@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qilijiao Qianfo Cave Grottoes is located at 36.7587 N, 110.9623 E in Xixian County, Linfen City, Shanxi Province. Qilijiao Qianfo Cave Grottoes is part of Grottoes heritage in Linfen City. Qilijiao Qianfo Cave Grottoes joined the national list in 2013 near Linfen City. Records for Qilijiao Qianfo Cave Grottoes place it in Xixian County, Linfen City.
+Qilijiao Qianfo Cave Grottoes is a Southern and grotto in Xixian County, Linfen City, Shanxi Province. Qilijiao Qianfo Cave Grottoes is part of Grottoes heritage in Linfen City. Qilijiao Qianfo Cave Grottoes joined the national list in 2013 near Linfen City. Records for Qilijiao Qianfo Cave Grottoes place it in Xixian County, Linfen City.
 
 ## History
 Archives in Linfen City link Qilijiao Qianfo Cave Grottoes to Xixian County. Local records place Qilijiao Qianfo Cave Grottoes within Xixian County history. Qilijiao Qianfo Cave Grottoes and Linfen City heritage groups share Grottoes links.

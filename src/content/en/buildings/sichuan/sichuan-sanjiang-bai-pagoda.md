@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Sanjiang Bai Pagoda is located at 29.5331 N, 104.0312 E in Jingyan County, Leshan City, Sichuan Province. Sanjiang Bai Pagoda is part of Dense-eave Style heritage in Leshan City. Sanjiang Bai Pagoda joined the national list in 2013 near Leshan City. Sanjiang Bai Pagoda carries Dense-eave Style heritage in Jingyan County, Leshan City.
+Sanjiang Bai Pagoda is a Song building in Jingyan County, Leshan City, Sichuan Province. Sanjiang Bai Pagoda is part of Dense-eave Style heritage in Leshan City. Sanjiang Bai Pagoda joined the national list in 2013 near Leshan City. Sanjiang Bai Pagoda carries Dense-eave Style heritage in Jingyan County, Leshan City.
 
 ## History
-Archives in Leshan City link Sanjiang Bai Pagoda to Jingyan County. Local records place Sanjiang Bai Pagoda within Jingyan County history.
+Archives in Leshan City link Sanjiang Bai Pagoda to Jingyan County. Local records place Sanjiang Bai Pagoda within Jingyan County history. Records for Sanjiang Bai Pagoda place it in Jingyan County, Leshan City.
 
 ## Architecture
 Sanjiang Bai Pagoda preserves Dense-eave Style details in Leshan City. Sanjiang Bai Pagoda reflects Song craft in Leshan City and Jingyan County.

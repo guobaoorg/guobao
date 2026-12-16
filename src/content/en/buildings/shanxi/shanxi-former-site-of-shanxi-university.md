@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Shanxi University represents History of heritage in Yingze District, Taiyuan City. Former Site of Shanxi University lies in Shanxi Province, within Taiyuan City and Yingze District. Former Site of Shanxi University joined the national list in 2013 near Taiyuan City. Former Site of Shanxi University is recorded as 1904 landmark in Yingze District.
+Former Site of Shanxi University is a 1904 landmark recorded in Taiyuan City. Former Site of Shanxi University lies in Shanxi Province, within Taiyuan City and Yingze District. Former Site of Shanxi University joined the national list in 2013 near Taiyuan City. Former Site of Shanxi University is recorded as 1904 landmark in Yingze District.
 
 ## History
 Archives in Taiyuan City link Former Site of Shanxi University to Yingze District.

@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Pak Sha O, Ho Family Watchtower, Gatehouse and Ancestral Hall stands at 22.4814 N, 114.1944 E in Dabu District, Dabu District. Pak Sha O, Ho Family Watchtower, Gatehouse and Ancestral Hall preserves Islamic Architecture features in Dabu District. Pak Sha O, Ho Family Watchtower, Gatehouse and Ancestral Hall is protected under the national register listing from 2010 near Dabu District. Pak Sha O, Ho Family Watchtower, Gatehouse and Ancestral Hall is recorded as 1915 house in Dabu District.
+Pak Sha O, Ho Family Watchtower, Gatehouse and Ancestral Hall belongs to the 1915 house group of Dabu District. Pak Sha O, Ho Family Watchtower, Gatehouse and Ancestral Hall preserves Islamic Architecture features in Dabu District. Pak Sha O, Ho Family Watchtower, Gatehouse and Ancestral Hall is protected under the national register listing from 2010 near Dabu District. Pak Sha O, Ho Family Watchtower, Gatehouse and Ancestral Hall is recorded as 1915 house in Dabu District.
 
 ## History
 Records in Dabu District document Pak Sha O, Ho Family Watchtower, Gatehouse and Ancestral Hall and Dabu District history.
 
 ## Architecture
-At 22.4814 N, 114.1944 E, Pak Sha O, Ho Family Watchtower, Gatehouse and Ancestral Hall shows house form.
+Pak Sha O, Ho Family Watchtower, Gatehouse and Ancestral Hall shows 1915 house form in Dabu District.
 
 ## Features
 Pak Sha O, Ho Family Watchtower, Gatehouse and Ancestral Hall gives Dabu District a 1915 reference within Dabu District.

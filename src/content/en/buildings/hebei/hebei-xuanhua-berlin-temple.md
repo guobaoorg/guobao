@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xuanhua Berlin Temple represents Chinese Buddhism heritage in Xuanhua District, Zhangjiakou City. Xuanhua Berlin Temple preserves Chinese Buddhism features in Xuanhua District. Xuanhua Berlin Temple joined the national list in 2013 near Zhangjiakou City. Xuanhua Berlin Temple carries Chinese Buddhism heritage in Xuanhua District, Zhangjiakou City.
+Xuanhua Berlin Temple is a Ming-Qing building recorded in Zhangjiakou City. Xuanhua Berlin Temple preserves Chinese Buddhism features in Xuanhua District. Xuanhua Berlin Temple joined the national list in 2013 near Zhangjiakou City. Xuanhua Berlin Temple carries Chinese Buddhism heritage in Xuanhua District, Zhangjiakou City.
 
 ## History
 Archives in Zhangjiakou City link Xuanhua Berlin Temple to Xuanhua District. Xuanhua Berlin Temple keeps Chinese Buddhism traditions near Zhangjiakou City. Xuanhua Berlin Temple is recorded as Ming-Qing building in Xuanhua District.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shang Village Site represents Yangshao Culture heritage in Wuzhi County, Jiaozuo City. Shang Village Site preserves Yangshao Culture features in Wuzhi County. Shang Village Site joined the national list in 2013 near Jiaozuo City. Shang Village Site remains a site landmark in Wuzhi County, Jiaozuo City.
+Shang Village Site is a Neolithic site recorded in Jiaozuo City. Shang Village Site preserves Yangshao Culture features in Wuzhi County. Shang Village Site joined the national list in 2013 near Jiaozuo City. Shang Village Site remains a site landmark in Wuzhi County, Jiaozuo City.
 
 ## History
 Archives in Jiaozuo City link Shang Village Site to Wuzhi County. Local records place Shang Village Site within Wuzhi County history. Shang Village Site reflects Neolithic building practice in Wuzhi County.

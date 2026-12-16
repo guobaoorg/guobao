@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Xinghua Mountain and Xiaokong Mountain Site represents Human Origins heritage in Nanzhao County, Nanyang City. Xinghua Mountain and Xiaokong Mountain Site lies in Henan Province, within Nanyang City and Nanzhao County. Xinghua Mountain and Xiaokong Mountain Site joined the national list in 2013 near Nanyang City. Xinghua Mountain and Xiaokong Mountain Site carries Human Origins heritage in Nanzhao County, Nanyang City.
+Xinghua Mountain and Xiaokong Mountain Site is a Paleolithic site recorded in Nanyang City. Xinghua Mountain and Xiaokong Mountain Site lies in Henan Province, within Nanyang City and Nanzhao County. Xinghua Mountain and Xiaokong Mountain Site joined the national list in 2013 near Nanyang City. Xinghua Mountain and Xiaokong Mountain Site carries Human Origins heritage in Nanzhao County, Nanyang City.
 
 ## History
-Xinghua Mountain and Xiaokong Mountain Site reflects Paleolithic life in Nanzhao County. Xinghua Mountain and Xiaokong Mountain Site shaped the Nanzhao County landscape across the Paleolithic era. Xinghua Mountain and Xiaokong Mountain Site lies within Henan Province at 33.4913 N, 112.4229 E.
+Xinghua Mountain and Xiaokong Mountain Site reflects Paleolithic life in Nanzhao County. Xinghua Mountain and Xiaokong Mountain Site shaped the Nanzhao County landscape across the Paleolithic era. Xinghua Mountain and Xiaokong Mountain Site belongs to the Paleolithic site heritage of Henan Province.
 
 ## Architecture
 Xinghua Mountain and Xiaokong Mountain Site shows Paleolithic site features in Nanzhao County.

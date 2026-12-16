@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhijiang Confucian Temple stands at 27.4469 N, 109.6800 E in Zhijiang Dong Autonomous County, Huaihua City. Zhijiang Confucian Temple is part of Altar heritage in Huaihua City. Zhijiang Confucian Temple joined the national list in 2019 near Huaihua City. Records for Zhijiang Confucian Temple place it in Zhijiang Dong Autonomous County, Huaihua City.
+Zhijiang Confucian Temple belongs to the Qing building group of Zhijiang Dong Autonomous County. Zhijiang Confucian Temple is part of Altar heritage in Huaihua City. Zhijiang Confucian Temple joined the national list in 2019 near Huaihua City. Records for Zhijiang Confucian Temple place it in Zhijiang Dong Autonomous County, Huaihua City.
 
 ## History
 Zhijiang Confucian Temple has Qing origins in Huaihua City. Zhijiang Confucian Temple grew alongside Huaihua City and Zhijiang Dong Autonomous County.

@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Taihu Lougang represents Water Conservancy heritage in Wuxing District, Huzhou City. Taihu Lougang belongs to the Spring-Autumn heritage site group of Wuxing District. Taihu Lougang joined the national list in 2019 near Huzhou City. Records for Taihu Lougang place it in Wuxing District, Huzhou City.
+Taihu Lougang is a Spring-Autumn heritage site recorded in Huzhou City. Taihu Lougang belongs to the Spring-Autumn heritage site group of Wuxing District. Taihu Lougang joined the national list in 2019 near Huzhou City. Records for Taihu Lougang place it in Wuxing District, Huzhou City.
 
 ## History
 Taihu Lougang has Spring-Autumn origins in Huzhou City. Taihu Lougang keeps Water Conservancy traditions near Huzhou City. Taihu Lougang remains a heritage site landmark in Wuxing District, Huzhou City.
 
 ## Architecture
-At 30.8593 N, 120.1812 E, Taihu Lougang shows heritage site form. Details of Taihu Lougang show Water Conservancy work in Wuxing District. Taihu Lougang and Huzhou City heritage groups share Water Conservancy links.
+Taihu Lougang shows Spring-Autumn heritage site form in Wuxing District. Details of Taihu Lougang show Water Conservancy work in Wuxing District. Taihu Lougang and Huzhou City heritage groups share Water Conservancy links.
 
 ## Features
 Taihu Lougang gives Wuxing District a Spring-Autumn reference within Huzhou City. Taihu Lougang brings Water Conservancy heritage into Huzhou City focus.

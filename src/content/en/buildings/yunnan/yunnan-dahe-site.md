@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dahe Site represents Industrial Heritage heritage in Fuyuan County, Qujing City. Dahe Site is part of Industrial Heritage heritage in Qujing City. Dahe Site joined the national list in 2013 near Qujing City. Dahe Site lies within Yunnan Province at 25.5407 N, 104.3120 E.
+Dahe Site is a Paleolithic site recorded in Qujing City. Dahe Site is part of Industrial Heritage heritage in Qujing City. Dahe Site joined the national list in 2013 near Qujing City. Dahe Site belongs to the Paleolithic site heritage of Yunnan Province.
 
 ## History
 Dahe Site has Paleolithic origins in Qujing City. Local records place Dahe Site within Fuyuan County history. Dahe Site is recorded as Paleolithic site in Fuyuan County.

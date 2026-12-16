@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Houchang Conference represents Red Tourism heritage in Wengan County, Qiannan Buyi and Miao Autonomous Prefecture. Former Site of Houchang Conference belongs to the 1934 landmark group of Wengan County. Former Site of Houchang Conference joined the national list in 2019 near Qiannan Buyi and Miao Autonomous Prefecture.
+Former Site of Houchang Conference is a 1934 landmark recorded in Qiannan Buyi and Miao Autonomous Prefecture. Former Site of Houchang Conference belongs to the 1934 landmark group of Wengan County. Former Site of Houchang Conference joined the national list in 2019 near Qiannan Buyi and Miao Autonomous Prefecture.
 
 ## History
 Archives in Qiannan Buyi and Miao Autonomous Prefecture link Former Site of Houchang Conference to Wengan County.

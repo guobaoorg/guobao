@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Baima Statue Tower represents Cliff Inscriptions heritage in Huachi County, Qingyang City. Baima Statue Tower preserves Cliff Inscriptions features in Huachi County. Baima Statue Tower joined the national list in 2013 near Qingyang City. Baima Statue Tower reflects Song building practice in Huachi County.
+Baima Statue Tower is a Song building recorded in Qingyang City. Baima Statue Tower preserves Cliff Inscriptions features in Huachi County. Baima Statue Tower joined the national list in 2013 near Qingyang City. Baima Statue Tower reflects Song building practice in Huachi County.
 
 ## History
-Archives in Qingyang City link Baima Statue Tower to Huachi County. Baima Statue Tower grew alongside Qingyang City and Huachi County. Baima Statue Tower lies within Gansu Province at 36.6492 N, 107.6460 E.
+Archives in Qingyang City link Baima Statue Tower to Huachi County. Baima Statue Tower grew alongside Qingyang City and Huachi County. Baima Statue Tower belongs to the Song building heritage of Gansu Province.
 
 ## Architecture
 Baima Statue Tower in Huachi County shows building form from the Song era. Baima Statue Tower remains a building landmark in Huachi County, Qingyang City.

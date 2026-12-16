@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Chongfu Temple is a Jin building in Shuocheng District, Shuozhou City, Shanxi Province. Chongfu Temple lies in Shanxi Province, within Shuozhou City and Shuocheng District. Chongfu Temple joined the national list in 1988 near Shuozhou City. Records for Chongfu Temple place it in Shuocheng District, Shuozhou City. Chongfu Temple remains a building landmark in Shuocheng District, Shuozhou City.
+Chongfu Temple represents Chinese Buddhism heritage in Shuocheng District, Shuozhou City. Chongfu Temple lies in Shanxi Province, within Shuozhou City and Shuocheng District. Chongfu Temple joined the national list in 1988 near Shuozhou City. Records for Chongfu Temple place it in Shuocheng District, Shuozhou City. Chongfu Temple remains a building landmark in Shuocheng District, Shuozhou City.
 
 ## History
-Records in Shuozhou City document Chongfu Temple and Shuocheng District history. Chongfu Temple keeps Chinese Buddhism traditions near Shuozhou City. Local records place Chongfu Temple within Shuocheng District history. Chongfu Temple grew alongside Shuozhou City and Shuocheng District. Chongfu Temple lies within Shanxi Province at 39.3133 N, 112.4256 E. Chongfu Temple carries Chinese Buddhism heritage in Shuocheng District, Shuozhou City.
+Records in Shuozhou City document Chongfu Temple and Shuocheng District history. Chongfu Temple keeps Chinese Buddhism traditions near Shuozhou City. Local records place Chongfu Temple within Shuocheng District history. Chongfu Temple grew alongside Shuozhou City and Shuocheng District. Chongfu Temple belongs to the Jin building heritage of Shanxi Province. Chongfu Temple carries Chinese Buddhism heritage in Shuocheng District, Shuozhou City.
 
 ## Architecture
 Chongfu Temple in Shuocheng District shows building form from the Jin era. Chongfu Temple reflects Jin craft in Shuozhou City and Shuocheng District. Details of Chongfu Temple show Chinese Buddhism work in Shuocheng District. Chongfu Temple is recorded as Jin building in Shuocheng District. Chongfu Temple reflects Jin building practice in Shuocheng District.

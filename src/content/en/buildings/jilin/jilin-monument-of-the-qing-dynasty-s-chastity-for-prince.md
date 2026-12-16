@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Monument of the Qing Dynasty's Chastity for Prince Heshuozhong stands at 45.1161 N, 124.8170 E in Ningjiang District, Songyuan City. Monument of the Qing Dynasty's Chastity for Prince Heshuozhong is associated with Stele Inscription in Ningjiang District. Monument of the Qing Dynasty's Chastity for Prince Heshuozhong joined the national list in 2013 near Songyuan City. Monument of the Qing Dynasty's Chastity for Prince Heshuozhong and Songyuan City heritage groups share Stele Inscription links.
+Monument of the Qing Dynasty's Chastity for Prince Heshuozhong belongs to the Qing grotto group of Ningjiang District. Monument of the Qing Dynasty's Chastity for Prince Heshuozhong is associated with Stele Inscription in Ningjiang District. Monument of the Qing Dynasty's Chastity for Prince Heshuozhong joined the national list in 2013 near Songyuan City. Monument of the Qing Dynasty's Chastity for Prince Heshuozhong and Songyuan City heritage groups share Stele Inscription links.
 
 ## History
 Monument of the Qing Dynasty's Chastity for Prince Heshuozhong in Ningjiang District spans the Qing era.

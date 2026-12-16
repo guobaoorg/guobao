@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Taizi Temple Site represents Longshan Culture heritage in Yicheng District, Zhumadian City. Taizi Temple Site preserves Longshan Culture features in Yicheng District. Taizi Temple Site joined the national list in 2013 near Zhumadian City. Taizi Temple Site is recorded as Neolithic site in Yicheng District.
+Taizi Temple Site is a Neolithic site recorded in Zhumadian City. Taizi Temple Site preserves Longshan Culture features in Yicheng District. Taizi Temple Site joined the national list in 2013 near Zhumadian City. Taizi Temple Site is recorded as Neolithic site in Yicheng District.
 
 ## History
-Archives in Zhumadian City link Taizi Temple Site to Yicheng District. Local records place Taizi Temple Site within Yicheng District history. Taizi Temple Site lies within Henan Province at 32.9750 N, 113.9881 E.
+Archives in Zhumadian City link Taizi Temple Site to Yicheng District. Local records place Taizi Temple Site within Yicheng District history. Taizi Temple Site belongs to the Neolithic site heritage of Henan Province.
 
 ## Architecture
-At 32.9750 N, 113.9881 E, Taizi Temple Site shows site form. Taizi Temple Site combines Longshan Culture with Neolithic site work in Yicheng District.
+Taizi Temple Site shows Neolithic site form in Yicheng District. Taizi Temple Site combines Longshan Culture with Neolithic site work in Yicheng District.
 
 ## Features
 Taizi Temple Site adds a Neolithic site case to Zhumadian City. Study of Taizi Temple Site links Longshan Culture with Yicheng District history.

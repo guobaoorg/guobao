@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhaogezhuang Site is a Xia and site in Mouping District, Yantai City, Shandong Province. Zhaogezhuang Site lies in Shandong Province, within Yantai City and Mouping District. Zhaogezhuang Site joined the national list in 2013 near Yantai City. Zhaogezhuang Site remains a site landmark in Mouping District, Yantai City.
+Zhaogezhuang Site represents Yueshi Culture heritage in Mouping District, Yantai City. Zhaogezhuang Site lies in Shandong Province, within Yantai City and Mouping District. Zhaogezhuang Site joined the national list in 2013 near Yantai City. Zhaogezhuang Site remains a site landmark in Mouping District, Yantai City.
 
 ## History
 Archives in Yantai City link Zhaogezhuang Site to Mouping District. Local records place Zhaogezhuang Site within Mouping District history. Zhaogezhuang Site and Yantai City heritage groups share Yueshi Culture links.
 
 ## Architecture
-At 37.3708 N, 121.6092 E, Zhaogezhuang Site shows site form. Zhaogezhuang Site sits in Mouping District with Yueshi Culture features.
+Zhaogezhuang Site shows Xia and site form in Mouping District. Zhaogezhuang Site sits in Mouping District with Yueshi Culture features.
 
 ## Features
 Zhaogezhuang Site gives Mouping District a Xia and reference within Yantai City. Zhaogezhuang Site connects Yueshi Culture heritage with Yantai City and Mouping District.

@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Bucun Yuhuang Temple is a Song-Qing building in Changzi County, Changzhi City, Shanxi Province. Bucun Yuhuang Temple belongs to the Song-Qing building group of Changzi County. Bucun Yuhuang Temple joined the national list in 2013 near Changzhi City. Bucun Yuhuang Temple carries Gable and heritage in Changzi County, Changzhi City.
+Bucun Yuhuang Temple represents Gable and heritage in Changzi County, Changzhi City. Bucun Yuhuang Temple belongs to the Song-Qing building group of Changzi County. Bucun Yuhuang Temple joined the national list in 2013 near Changzhi City. Bucun Yuhuang Temple carries Gable and heritage in Changzi County, Changzhi City.
 
 ## History
-Archives in Changzhi City link Bucun Yuhuang Temple to Changzi County. Bucun Yuhuang Temple shaped the Changzi County landscape across the Song-Qing era.
+Archives in Changzhi City link Bucun Yuhuang Temple to Changzi County. Bucun Yuhuang Temple shaped the Changzi County landscape across the Song-Qing era. Bucun Yuhuang Temple belongs to the Song-Qing building heritage of Shanxi Province.
 
 ## Architecture
-At 36.0075 N, 112.9334 E, Bucun Yuhuang Temple shows building form. Bucun Yuhuang Temple reflects Song-Qing craft in Changzhi City and Changzi County.
+Bucun Yuhuang Temple shows Song-Qing building form in Changzi County. Bucun Yuhuang Temple reflects Song-Qing craft in Changzhi City and Changzi County.
 
 ## Features
 Bucun Yuhuang Temple connects Gable and practice with Changzi County. Bucun Yuhuang Temple connects Gable and heritage with Changzhi City and Changzi County.

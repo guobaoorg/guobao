@@ -26,10 +26,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Fawang Temple Pagoda represents Dense-eave Style heritage in Dengfeng City, Zhengzhou City. Fawang Temple Pagoda belongs to the Tang building group of Dengfeng City. Fawang Temple Pagoda joined the national list in 2001 near Zhengzhou City. Fawang Temple Pagoda and Zhengzhou City heritage groups share Dense-eave Style links. Fawang Temple Pagoda carries Dense-eave Style heritage in Dengfeng City, Zhengzhou City.
+Fawang Temple Pagoda is a Tang building recorded in Zhengzhou City. Fawang Temple Pagoda belongs to the Tang building group of Dengfeng City. Fawang Temple Pagoda joined the national list in 2001 near Zhengzhou City. Fawang Temple Pagoda and Zhengzhou City heritage groups share Dense-eave Style links. Fawang Temple Pagoda carries Dense-eave Style heritage in Dengfeng City, Zhengzhou City.
 
 ## History
-Fawang Temple Pagoda reflects Tang life in Dengfeng City. Fawang Temple Pagoda shaped the Dengfeng City landscape across the Tang era. Fawang Temple Pagoda keeps Dense-eave Style traditions near Zhengzhou City. Local records place Fawang Temple Pagoda within Dengfeng City history. Fawang Temple Pagoda remains a building landmark in Dengfeng City, Zhengzhou City. Fawang Temple Pagoda lies within Henan Province at 34.5054 N, 113.0205 E.
+Fawang Temple Pagoda reflects Tang life in Dengfeng City. Fawang Temple Pagoda shaped the Dengfeng City landscape across the Tang era. Fawang Temple Pagoda keeps Dense-eave Style traditions near Zhengzhou City. Local records place Fawang Temple Pagoda within Dengfeng City history. Fawang Temple Pagoda remains a building landmark in Dengfeng City, Zhengzhou City. Fawang Temple Pagoda belongs to the Tang building heritage of Henan Province.
 
 ## Architecture
 Fawang Temple Pagoda preserves Dense-eave Style details in Zhengzhou City. Details of Fawang Temple Pagoda show Dense-eave Style work in Dengfeng City. Fawang Temple Pagoda sits in Dengfeng City with Dense-eave Style features. Fawang Temple Pagoda is recorded as Tang building in Dengfeng City. Fawang Temple Pagoda reflects Tang building practice in Dengfeng City.

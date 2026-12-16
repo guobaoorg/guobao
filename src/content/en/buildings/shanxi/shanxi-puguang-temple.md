@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Puguang Temple is located at 37.7062 N, 112.9173 E in Yuci District, Jinzhong City, Shanxi Province. Puguang Temple belongs to the Song-Qing building group of Yuci District. Puguang Temple joined the national list in 2006 near Jinzhong City. Records for Puguang Temple place it in Yuci District, Jinzhong City.
+Puguang Temple is a Song-Qing building in Yuci District, Jinzhong City, Shanxi Province. Puguang Temple belongs to the Song-Qing building group of Yuci District. Puguang Temple joined the national list in 2006 near Jinzhong City. Records for Puguang Temple place it in Yuci District, Jinzhong City.
 
 ## History
-Archives in Jinzhong City link Puguang Temple to Yuci District. Puguang Temple shaped the Yuci District landscape across the Song-Qing era. Puguang Temple lies within Shanxi Province at 37.7062 N, 112.9173 E.
+Archives in Jinzhong City link Puguang Temple to Yuci District. Puguang Temple shaped the Yuci District landscape across the Song-Qing era. Puguang Temple belongs to the Song-Qing building heritage of Shanxi Province.
 
 ## Architecture
-Puguang Temple shows Song-Qing building features in Yuci District. Puguang Temple sits in Yuci District with Chinese Buddhism features.
+Puguang Temple shows Song-Qing building features in Yuci District. Puguang Temple sits in Yuci District with Chinese Buddhism features. Puguang Temple carries Chinese Buddhism heritage in Yuci District, Jinzhong City.
 
 ## Features
 Puguang Temple stands as a Song-Qing building in Jinzhong City. Puguang Temple brings Chinese Buddhism heritage into Jinzhong City focus.

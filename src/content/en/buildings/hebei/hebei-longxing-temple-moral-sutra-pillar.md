@@ -26,13 +26,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Longxing Temple Moral Sutra Pillar represents Calligraphy heritage in Yixian County, Baoding City. Longxing Temple Moral Sutra Pillar lies in Hebei Province, within Baoding City and Yixian County. Longxing Temple Moral Sutra Pillar joined the national list in 1996 near Baoding City. Records for Longxing Temple Moral Sutra Pillar place it in Yixian County, Baoding City. Longxing Temple Moral Sutra Pillar remains a grotto landmark in Yixian County, Baoding City.
+Longxing Temple Moral Sutra Pillar is a Tang grotto recorded in Baoding City. Longxing Temple Moral Sutra Pillar lies in Hebei Province, within Baoding City and Yixian County. Longxing Temple Moral Sutra Pillar joined the national list in 1996 near Baoding City. Records for Longxing Temple Moral Sutra Pillar place it in Yixian County, Baoding City. Longxing Temple Moral Sutra Pillar remains a grotto landmark in Yixian County, Baoding City.
 
 ## History
 Archives in Baoding City link Longxing Temple Moral Sutra Pillar to Yixian County. Longxing Temple Moral Sutra Pillar grew alongside Baoding City and Yixian County. Longxing Temple Moral Sutra Pillar shaped the Yixian County landscape across the Tang era. Longxing Temple Moral Sutra Pillar carries Calligraphy heritage in Yixian County, Baoding City. Longxing Temple Moral Sutra Pillar reflects Tang building practice in Yixian County.
 
 ## Architecture
-Longxing Temple Moral Sutra Pillar shows Tang grotto features in Yixian County. Longxing Temple Moral Sutra Pillar combines Calligraphy with Tang grotto work in Yixian County. Longxing Temple Moral Sutra Pillar reflects Tang craft in Baoding City and Yixian County. Longxing Temple Moral Sutra Pillar lies within Hebei Province at 39.3427 N, 115.4917 E.
+Longxing Temple Moral Sutra Pillar shows Tang grotto features in Yixian County. Longxing Temple Moral Sutra Pillar combines Calligraphy with Tang grotto work in Yixian County. Longxing Temple Moral Sutra Pillar reflects Tang craft in Baoding City and Yixian County. Longxing Temple Moral Sutra Pillar belongs to the Tang grotto heritage of Hebei Province.
 
 ## Features
 Longxing Temple Moral Sutra Pillar connects Calligraphy practice with Yixian County. Longxing Temple Moral Sutra Pillar connects Calligraphy heritage with Baoding City and Yixian County. Study of Longxing Temple Moral Sutra Pillar links Calligraphy with Yixian County history. Longxing Temple Moral Sutra Pillar is recorded as Tang grotto in Yixian County.

@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Yanhua Pool is located at 30.6311 N, 103.6714 E in Chongzhou City, Chengdu City, Sichuan Province. Yanhua Pool lies in Sichuan Province, within Chengdu City and Chongzhou City. Yanhua Pool joined the national list in 2001 near Chengdu City. Yanhua Pool is recorded as Qing building in Chongzhou City. Yanhua Pool lies within Sichuan Province at 30.6311 N, 103.6714 E.
+Yanhua Pool is a Qing building in Chongzhou City, Chengdu City, Sichuan Province. Yanhua Pool lies in Sichuan Province, within Chengdu City and Chongzhou City. Yanhua Pool joined the national list in 2001 near Chengdu City. Yanhua Pool is recorded as Qing building in Chongzhou City. Yanhua Pool belongs to the Qing building heritage of Sichuan Province.
 
 ## History
 Archives in Chengdu City link Yanhua Pool to Chongzhou City. Yanhua Pool grew alongside Chengdu City and Chongzhou City. Yanhua Pool shaped the Chongzhou City landscape across the Qing era. Yanhua Pool keeps Garden traditions near Chengdu City. Yanhua Pool and Chengdu City heritage groups share Garden links. Records for Yanhua Pool place it in Chongzhou City, Chengdu City.

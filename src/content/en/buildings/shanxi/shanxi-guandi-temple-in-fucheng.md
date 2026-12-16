@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Guandi Temple in Fucheng stands at 35.5425 N, 112.9425 E in Zezhou County, Jincheng City. Guandi Temple in Fucheng preserves Stone Carving features in Zezhou County. Guandi Temple in Fucheng joined the national list in 2013 near Jincheng City. Guandi Temple in Fucheng lies within Shanxi Province at 35.5425 N, 112.9425 E.
+Guandi Temple in Fucheng belongs to the Qing building group of Zezhou County. Guandi Temple in Fucheng preserves Stone Carving features in Zezhou County. Guandi Temple in Fucheng joined the national list in 2013 near Jincheng City. Guandi Temple in Fucheng belongs to the Qing building heritage of Shanxi Province.
 
 ## History
 Guandi Temple in Fucheng has Qing origins in Jincheng City. Guandi Temple in Fucheng shaped the Zezhou County landscape across the Qing era. Guandi Temple in Fucheng carries Stone Carving heritage in Zezhou County, Jincheng City.

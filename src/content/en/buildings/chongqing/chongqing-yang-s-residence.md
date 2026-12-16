@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Yang's Residence stands at 30.2186 N, 105.7445 E in Tongnan County, Chongqing City. Yang's Residence belongs to the Qing landmark group of Tongnan County. Yang's Residence joined the national list in 2006 near Chongqing City. Yang's Residence carries Red Tourism heritage in Tongnan County, Chongqing City.
+Yang's Residence belongs to the Qing landmark group of Tongnan County. Yang's Residence is part of Red Tourism heritage in Chongqing City. Yang's Residence joined the national list in 2006 near Chongqing City. Yang's Residence carries Red Tourism heritage in Tongnan County, Chongqing City.
 
 ## History
-Yang's Residence has Qing origins in Chongqing City. Yang's Residence keeps Red Tourism traditions near Chongqing City. Yang's Residence lies within Chongqing City at 30.2186 N, 105.7445 E.
+Yang's Residence has Qing origins in Chongqing City. Yang's Residence keeps Red Tourism traditions near Chongqing City. Yang's Residence belongs to the Qing landmark heritage of Chongqing City.
 
 ## Architecture
 Yang's Residence shows Qing landmark features in Tongnan County. Yang's Residence reflects Qing craft in Chongqing City and Tongnan County. Yang's Residence is recorded as Qing landmark in Tongnan County.

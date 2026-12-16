@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Longjiao Mountain Stone Tomb Group is a Sui-Ming tomb in Linxiang City, Yueyang City, Hunan Province. Longjiao Mountain Stone Tomb Group is part of Ethnic Minorities heritage in Yueyang City. Longjiao Mountain Stone Tomb Group joined the national list in 2013 near Yueyang City. Longjiao Mountain Stone Tomb Group carries Ethnic Minorities heritage in Linxiang City, Yueyang City.
+Longjiao Mountain Stone Tomb Group represents Ethnic Minorities heritage in Linxiang City, Yueyang City. Longjiao Mountain Stone Tomb Group is part of Ethnic Minorities heritage in Yueyang City. Longjiao Mountain Stone Tomb Group joined the national list in 2013 near Yueyang City. Longjiao Mountain Stone Tomb Group carries Ethnic Minorities heritage in Linxiang City, Yueyang City.
 
 ## History
 Longjiao Mountain Stone Tomb Group reflects Sui-Ming life in Linxiang City. Longjiao Mountain Stone Tomb Group shaped the Linxiang City landscape across the Sui-Ming era.

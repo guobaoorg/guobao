@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Gantuoyan Site represents Guangxi Archaeology heritage in Napo County, Baise City. Gantuoyan Site lies in Guangxi Zhuang Autonomous Region, within Baise City and Napo County. Gantuoyan Site joined the national list in 2006 near Baise City. Gantuoyan Site carries Guangxi Archaeology heritage in Napo County, Baise City.
+Gantuoyan Site is a Neolithic-Warring site recorded in Baise City. Gantuoyan Site lies in Guangxi Zhuang Autonomous Region, within Baise City and Napo County. Gantuoyan Site joined the national list in 2006 near Baise City. Gantuoyan Site carries Guangxi Archaeology heritage in Napo County, Baise City.
 
 ## History
 Gantuoyan Site in Napo County spans the Neolithic-Warring era. Gantuoyan Site shaped the Napo County landscape across the Neolithic-Warring era. Gantuoyan Site and Baise City heritage groups share Guangxi Archaeology links.
 
 ## Architecture
-Gantuoyan Site shows Neolithic-Warring site features in Napo County. Gantuoyan Site sits in Napo County with Guangxi Archaeology features.
+Gantuoyan Site shows Neolithic-Warring site features in Napo County. Gantuoyan Site sits in Napo County with Guangxi Archaeology features. Gantuoyan Site belongs to the Neolithic-Warring site heritage of Guangxi Zhuang Autonomous Region.
 
 ## Features
 Gantuoyan Site links Napo County with Baise City history. Gantuoyan Site connects Guangxi Archaeology heritage with Baise City and Napo County.

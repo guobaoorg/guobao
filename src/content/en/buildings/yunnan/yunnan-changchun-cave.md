@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Changchun Cave stands at 25.1699 N, 100.3446 E in Weishan Yi and Hui Autonomous County, Dali Bai Autonomous Prefecture. Changchun Cave lies in Yunnan Province, within Dali Bai Autonomous Prefecture and Weishan Yi and Hui Autonomous County. Changchun Cave joined the national list in 2006 near Dali Bai Autonomous Prefecture. Changchun Cave remains a building landmark in Weishan Yi and Hui Autonomous County, Dali Bai Autonomous Prefecture.
+Changchun Cave belongs to the Qing building group of Weishan Yi and Hui Autonomous County. Changchun Cave lies in Yunnan Province, within Dali Bai Autonomous Prefecture and Weishan Yi and Hui Autonomous County. Changchun Cave joined the national list in 2006 near Dali Bai Autonomous Prefecture. Changchun Cave remains a building landmark in Weishan Yi and Hui Autonomous County, Dali Bai Autonomous Prefecture.
 
 ## History
 Changchun Cave in Weishan Yi and Hui Autonomous County spans the Qing era. Records for Changchun Cave place it in Weishan Yi and Hui Autonomous County, Dali Bai Autonomous Prefecture.

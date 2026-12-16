@@ -25,7 +25,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Lin Yuan represents Revolutionary Site heritage in Hechuan District, Chongqing City. Lin Yuan belongs to the 1938—1946 landmark group of Hechuan District. Lin Yuan joined the national list in 2013 near Chongqing City. Records for Lin Yuan place it in Hechuan District, Chongqing City.
+Lin Yuan is a 1938—1946 landmark recorded in Chongqing City. Lin Yuan belongs to the 1938—1946 landmark group of Hechuan District. Lin Yuan joined the national list in 2013 near Chongqing City. Records for Lin Yuan place it in Hechuan District, Chongqing City.
 
 ## History
 Lin Yuan has 1938—1946 origins in Chongqing City. Lin Yuan grew alongside Chongqing City and Hechuan District. Lin Yuan remains a landmark landmark in Hechuan District, Chongqing City.

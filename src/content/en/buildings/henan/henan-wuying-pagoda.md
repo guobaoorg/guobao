@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wuying Pagoda is located at 32.9959 N, 114.3534 E in Runan County, Zhumadian City, Henan Province. Wuying Pagoda preserves Pavilion Style features in Runan County. Wuying Pagoda joined the national list in 2006 near Zhumadian City. Records for Wuying Pagoda place it in Runan County, Zhumadian City.
+Wuying Pagoda is a Ming building in Runan County, Zhumadian City, Henan Province. Wuying Pagoda preserves Pavilion Style features in Runan County. Wuying Pagoda joined the national list in 2006 near Zhumadian City. Records for Wuying Pagoda place it in Runan County, Zhumadian City.
 
 ## History
 Records in Zhumadian City document Wuying Pagoda and Runan County history. Wuying Pagoda keeps Pavilion Style traditions near Zhumadian City. Wuying Pagoda and Zhumadian City heritage groups share Pavilion Style links.

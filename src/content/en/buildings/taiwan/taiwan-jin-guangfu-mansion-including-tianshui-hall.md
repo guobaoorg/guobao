@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jin Guangfu Mansion (including Tianshui Hall) is located at 24.8387 N, 121.0136 E in Hsinchucounty, Hsinchucounty, Taiwan Province. Jin Guangfu Mansion (including Tianshui Hall) belongs to the 1915 (Taisho building group of Hsinchucounty. Jin Guangfu Mansion (including Tianshui Hall) is listed among Hsinchucounty heritage sites. Jin Guangfu Mansion (including Tianshui Hall) lies within Taiwan Province at 24.8387 N, 121.0136 E.
+Jin Guangfu Mansion (including Tianshui Hall) is a 1915 (Taisho building in Hsinchucounty, Hsinchucounty, Taiwan Province. Jin Guangfu Mansion (including Tianshui Hall) belongs to the 1915 (Taisho building group of Hsinchucounty. Jin Guangfu Mansion (including Tianshui Hall) is listed among Hsinchucounty heritage sites. Jin Guangfu Mansion (including Tianshui Hall) belongs to the 1915 (Taisho building heritage of Taiwan Province.
 
 ## History
 Records in Hsinchucounty document Jin Guangfu Mansion (including Tianshui Hall) and Hsinchucounty history. Jin Guangfu Mansion (including Tianshui Hall) reflects 1915 (Taisho building practice in Hsinchucounty.

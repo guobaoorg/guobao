@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wuyi Mountain Min-Gan Ancient Post Road represents Post Roads heritage in Wuyishan City, Nanping City. Wuyi Mountain Min-Gan Ancient Post Road preserves Post Roads features in Wuyishan City. Wuyi Mountain Min-Gan Ancient Post Road joined the national list in 2019 near Nanping City. Wuyi Mountain Min-Gan Ancient Post Road carries Post Roads heritage in Wuyishan City, Nanping City.
+Wuyi Mountain Min-Gan Ancient Post Road is a Tang-Qing site recorded in Nanping City. Wuyi Mountain Min-Gan Ancient Post Road preserves Post Roads features in Wuyishan City. Wuyi Mountain Min-Gan Ancient Post Road joined the national list in 2019 near Nanping City. Wuyi Mountain Min-Gan Ancient Post Road carries Post Roads heritage in Wuyishan City, Nanping City.
 
 ## History
 Archives in Nanping City link Wuyi Mountain Min-Gan Ancient Post Road to Wuyishan City. Wuyi Mountain Min-Gan Ancient Post Road and Nanping City heritage groups share Post Roads links.

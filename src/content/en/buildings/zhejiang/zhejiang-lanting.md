@@ -25,13 +25,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Lanting is a Qing building in Shaoxing County, Shaoxing City, Zhejiang Province. Lanting is part of Calligraphy heritage in Shaoxing City. Lanting joined the national list in 2013 near Shaoxing City. Records for Lanting place it in Shaoxing County, Shaoxing City.
+Lanting represents Calligraphy heritage in Shaoxing County, Shaoxing City. Lanting is part of Calligraphy heritage in Shaoxing City. Lanting joined the national list in 2013 near Shaoxing City. Records for Lanting place it in Shaoxing County, Shaoxing City. Lanting and Shaoxing City heritage groups share Calligraphy links.
 
 ## History
 Lanting has Qing origins in Shaoxing City. Lanting keeps Calligraphy traditions near Shaoxing City. Lanting reflects Qing building practice in Shaoxing County.
 
 ## Architecture
-At 29.9237 N, 120.4986 E, Lanting shows building form. Details of Lanting show Calligraphy work in Shaoxing County. Lanting lies within Zhejiang Province at 29.9237 N, 120.4986 E.
+Lanting shows Qing building form in Shaoxing County. Details of Lanting show Calligraphy work in Shaoxing County. Lanting belongs to the Qing building heritage of Zhejiang Province.
 
 ## Features
 Lanting gives Shaoxing County a Qing reference within Shaoxing City. Study of Lanting links Calligraphy with Shaoxing County history. Lanting remains a building landmark in Shaoxing County, Shaoxing City.

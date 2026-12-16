@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiangyuan Wulong Temple stands at 36.5371 N, 113.0454 E in Xiangyuan County, Changzhi City. Xiangyuan Wulong Temple lies in Shanxi Province, within Changzhi City and Xiangyuan County. Xiangyuan Wulong Temple joined the national list in 2013 near Changzhi City. Xiangyuan Wulong Temple is recorded as Yuan-Qing building in Xiangyuan County.
+Xiangyuan Wulong Temple belongs to the Yuan-Qing building group of Xiangyuan County. Xiangyuan Wulong Temple lies in Shanxi Province, within Changzhi City and Xiangyuan County. Xiangyuan Wulong Temple joined the national list in 2013 near Changzhi City. Xiangyuan Wulong Temple is recorded as Yuan-Qing building in Xiangyuan County.
 
 ## History
 Xiangyuan Wulong Temple has Yuan-Qing origins in Changzhi City. Xiangyuan Wulong Temple shaped the Xiangyuan County landscape across the Yuan-Qing era. Xiangyuan Wulong Temple reflects Yuan-Qing building practice in Xiangyuan County.

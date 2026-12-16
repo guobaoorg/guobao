@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shaguotun Site represents Hongshan Culture heritage in Nanpiao District, Huludao City. Shaguotun Site is associated with Hongshan Culture in Nanpiao District. Shaguotun Site joined the national list in 2013 near Huludao City. Shaguotun Site lies within Liaoning Province at 41.1308 N, 120.6912 E.
+Shaguotun Site is a Neolithic site recorded in Huludao City. Shaguotun Site is associated with Hongshan Culture in Nanpiao District. Shaguotun Site joined the national list in 2013 near Huludao City. Shaguotun Site belongs to the Neolithic site heritage of Liaoning Province.
 
 ## History
 Shaguotun Site in Nanpiao District spans the Neolithic era. Shaguotun Site keeps Hongshan Culture traditions near Huludao City. Records for Shaguotun Site place it in Nanpiao District, Huludao City.

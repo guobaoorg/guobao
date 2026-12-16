@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Xipi Tianhou Palace represents Mazu heritage in Yongding County, Longyan City. Xipi Tianhou Palace lies in Fujian Province, within Longyan City and Yongding County. Xipi Tianhou Palace joined the national list in 2006 near Longyan City. Xipi Tianhou Palace remains a building landmark in Yongding County, Longyan City.
+Xipi Tianhou Palace is a Ming-Qing building recorded in Longyan City. Xipi Tianhou Palace lies in Fujian Province, within Longyan City and Yongding County. Xipi Tianhou Palace joined the national list in 2006 near Longyan City. Xipi Tianhou Palace remains a building landmark in Yongding County, Longyan City.
 
 ## History
 Xipi Tianhou Palace has Ming-Qing origins in Longyan City. Xipi Tianhou Palace grew alongside Longyan City and Yongding County. Records for Xipi Tianhou Palace place it in Yongding County, Longyan City.
 
 ## Architecture
-At 24.9706 N, 116.8511 E, Xipi Tianhou Palace shows building form. Xipi Tianhou Palace reflects Ming-Qing craft in Longyan City and Yongding County.
+Xipi Tianhou Palace shows Ming-Qing building form in Yongding County. Xipi Tianhou Palace reflects Ming-Qing craft in Longyan City and Yongding County.
 
 ## Features
 Xipi Tianhou Palace links Yongding County with Longyan City history. Xipi Tianhou Palace connects Mazu heritage with Longyan City and Yongding County.

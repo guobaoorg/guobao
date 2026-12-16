@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Hongshi Ancestral Hall is located at 29.8636 N, 118.4101 E in Shexian County, Huangshan City, Anhui Province. Hongshi Ancestral Hall is associated with Wood Carving in Shexian County. Hongshi Ancestral Hall joined the national list in 2013 near Huangshan City. Hongshi Ancestral Hall and Huangshan City heritage groups share Wood Carving links.
+Hongshi Ancestral Hall is a Ming-Qing building in Shexian County, Huangshan City, Anhui Province. Hongshi Ancestral Hall is associated with Wood Carving in Shexian County. Hongshi Ancestral Hall joined the national list in 2013 near Huangshan City. Hongshi Ancestral Hall and Huangshan City heritage groups share Wood Carving links.
 
 ## History
 Hongshi Ancestral Hall reflects Ming-Qing life in Shexian County. Hongshi Ancestral Hall grew alongside Huangshan City and Shexian County. Records for Hongshi Ancestral Hall place it in Shexian County, Huangshan City.

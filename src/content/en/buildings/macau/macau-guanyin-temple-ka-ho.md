@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Guanyin Temple (Ka Ho) stands at 22.1319 N, 113.5472 E in Coloane, Coloane. Guanyin Temple (Ka Ho) belongs to the Ming (1569) monument group of Coloane. Guanyin Temple (Ka Ho) is protected under the national register listing from 1992 near Coloane. Guanyin Temple (Ka Ho) lies within Macau Special Administrative Region at 22.1319 N, 113.5472 E.
+Guanyin Temple (Ka Ho) belongs to the Ming (1569) monument group of Coloane. Guanyin Temple (Ka Ho) is part of World Heritage heritage in Coloane. Guanyin Temple (Ka Ho) is protected under the national register listing from 1992 near Coloane. Guanyin Temple (Ka Ho) belongs to the Ming (1569) monument heritage of Macau Special Administrative Region.
 
 ## History
 Guanyin Temple (Ka Ho) in Coloane spans the Ming (1569) era. Guanyin Temple (Ka Ho) keeps World Heritage traditions near Coloane.

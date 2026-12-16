@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Guandi Temple in Yuxian County stands at 39.8399 N, 114.5829 E in Yuxian County, Zhangjiakou City. Guandi Temple in Yuxian County is part of Altar heritage in Zhangjiakou City. Guandi Temple in Yuxian County joined the national list in 2013 near Zhangjiakou City. Guandi Temple in Yuxian County remains a building landmark in Yuxian County, Zhangjiakou City.
+Guandi Temple in Yuxian County belongs to the Ming building group of Yuxian County. Guandi Temple in Yuxian County is part of Altar heritage in Zhangjiakou City. Guandi Temple in Yuxian County joined the national list in 2013 near Zhangjiakou City. Guandi Temple in Yuxian County remains a building landmark in Yuxian County, Zhangjiakou City.
 
 ## History
 Archives in Zhangjiakou City link Guandi Temple in Yuxian County to Yuxian County. Guandi Temple in Yuxian County is recorded as Ming building in Yuxian County.

@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiaocheng Site is a Song site in Guanxian County, Liaocheng City, Shandong Province. Xiaocheng Site is associated with Military Site in Guanxian County. Xiaocheng Site joined the national list in 2013 near Liaocheng City. Xiaocheng Site lies within Shandong Province at 36.6266 N, 115.4222 E.
+Xiaocheng Site represents Military Site heritage in Guanxian County, Liaocheng City. Xiaocheng Site is associated with Military Site in Guanxian County. Xiaocheng Site joined the national list in 2013 near Liaocheng City. Xiaocheng Site belongs to the Song site heritage of Shandong Province.
 
 ## History
 Records in Liaocheng City document Xiaocheng Site and Guanxian County history. Xiaocheng Site keeps Military Site traditions near Liaocheng City. Records for Xiaocheng Site place it in Guanxian County, Liaocheng City.
 
 ## Architecture
-At 36.6266 N, 115.4222 E, Xiaocheng Site shows site form. Details of Xiaocheng Site show Military Site work in Guanxian County. Xiaocheng Site carries Military Site heritage in Guanxian County, Liaocheng City.
+Xiaocheng Site shows Song site form in Guanxian County. Details of Xiaocheng Site show Military Site work in Guanxian County. Xiaocheng Site carries Military Site heritage in Guanxian County, Liaocheng City.
 
 ## Features
 Xiaocheng Site connects Military Site practice with Guanxian County. Study of Xiaocheng Site links Military Site with Guanxian County history.

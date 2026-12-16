@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Potou Taishan Temple is located at 38.1554 N, 113.5393 E in Yuxian County, Yangquan City, Shanxi Province. Potou Taishan Temple lies in Shanxi Province, within Yangquan City and Yuxian County. Potou Taishan Temple joined the national list in 2006 near Yangquan City. Records for Potou Taishan Temple place it in Yuxian County, Yangquan City.
+Potou Taishan Temple is a Yuan-Qing building in Yuxian County, Yangquan City, Shanxi Province. Potou Taishan Temple lies in Shanxi Province, within Yangquan City and Yuxian County. Potou Taishan Temple joined the national list in 2006 near Yangquan City. Records for Potou Taishan Temple place it in Yuxian County, Yangquan City.
 
 ## History
-Potou Taishan Temple has Yuan-Qing origins in Yangquan City. Potou Taishan Temple keeps Theater Stage traditions near Yangquan City. Potou Taishan Temple lies within Shanxi Province at 38.1554 N, 113.5393 E.
+Potou Taishan Temple has Yuan-Qing origins in Yangquan City. Potou Taishan Temple keeps Theater Stage traditions near Yangquan City. Potou Taishan Temple belongs to the Yuan-Qing building heritage of Shanxi Province.
 
 ## Architecture
 Potou Taishan Temple preserves Theater Stage details in Yangquan City. Details of Potou Taishan Temple show Theater Stage work in Yuxian County.

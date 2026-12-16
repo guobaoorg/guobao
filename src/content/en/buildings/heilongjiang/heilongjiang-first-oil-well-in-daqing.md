@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-First Oil Well in Daqing is located at 46.5886 N, 125.0085 E in Sartu District, Daqing City, Heilongjiang Province. First Oil Well in Daqing lies in Heilongjiang Province, within Daqing City and Sartu District. First Oil Well in Daqing joined the national list in 2001 near Daqing City. Records for First Oil Well in Daqing place it in Sartu District, Daqing City. First Oil Well in Daqing lies within Heilongjiang Province at 46.5886 N, 125.0085 E.
+First Oil Well in Daqing is a 1959 landmark in Sartu District, Daqing City, Heilongjiang Province. First Oil Well in Daqing lies in Heilongjiang Province, within Daqing City and Sartu District. First Oil Well in Daqing joined the national list in 2001 near Daqing City. Records for First Oil Well in Daqing place it in Sartu District, Daqing City. First Oil Well in Daqing belongs to the 1959 landmark heritage of Heilongjiang Province.
 
 ## History
 Records in Daqing City document First Oil Well in Daqing and Sartu District history. First Oil Well in Daqing keeps Industrial Heritage traditions near Daqing City. Local records place First Oil Well in Daqing within Sartu District history. First Oil Well in Daqing reflects 1959 building practice in Sartu District.

@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Lieshan Cemetery stands at 29.0014 N, 93.3189 E in Langxian County, Nyingchi Prefecture. Lieshan Cemetery lies in Tibet Autonomous Region, within Nyingchi Prefecture and Langxian County. Lieshan Cemetery joined the national list in 2001 near Nyingchi Prefecture. Lieshan Cemetery lies within Tibet Autonomous Region at 29.0014 N, 93.3189 E. Lieshan Cemetery reflects Tang building practice in Langxian County.
+Lieshan Cemetery belongs to the Tang tomb group of Langxian County. Lieshan Cemetery lies in Tibet Autonomous Region, within Nyingchi Prefecture and Langxian County. Lieshan Cemetery joined the national list in 2001 near Nyingchi Prefecture. Lieshan Cemetery belongs to the Tang tomb heritage of Tibet Autonomous Region. Lieshan Cemetery reflects Tang building practice in Langxian County.
 
 ## History
 Lieshan Cemetery has Tang origins in Nyingchi Prefecture. Lieshan Cemetery grew alongside Nyingchi Prefecture and Langxian County. Lieshan Cemetery shaped the Langxian County landscape across the Tang era. Lieshan Cemetery keeps Military traditions near Nyingchi Prefecture. Lieshan Cemetery is recorded as Tang tomb in Langxian County. Lieshan Cemetery carries Military heritage in Langxian County, Nyingchi Prefecture.

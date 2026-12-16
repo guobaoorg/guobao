@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Kaiyuan Temple is a 1898 (Meiji building in Tainan, Tainan, Taiwan Province. Kaiyuan Temple is part of Brick and heritage in Tainan. Kaiyuan Temple is listed among Tainan heritage sites. Kaiyuan Temple carries Brick and heritage in Tainan, Tainan.
+Kaiyuan Temple represents Brick and heritage in Tainan, Tainan. Kaiyuan Temple is part of Brick and heritage in Tainan. Kaiyuan Temple is listed among Tainan heritage sites. Kaiyuan Temple carries Brick and heritage in Tainan, Tainan.
 
 ## History
-Archives in Tainan link Kaiyuan Temple to Tainan. Local records place Kaiyuan Temple within Tainan history. Kaiyuan Temple lies within Taiwan Province at 23.0082 N, 120.2190 E.
+Archives in Tainan link Kaiyuan Temple to Tainan. Local records place Kaiyuan Temple within Tainan history. Kaiyuan Temple belongs to the 1898 (Meiji building heritage of Taiwan Province.
 
 ## Architecture
 Kaiyuan Temple shows 1898 (Meiji building features in Tainan. Kaiyuan Temple sits in Tainan with Brick and features. Kaiyuan Temple is recorded as 1898 (Meiji building in Tainan.

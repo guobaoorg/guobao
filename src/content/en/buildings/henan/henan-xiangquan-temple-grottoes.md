@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiangquan Temple Grottoes represents Cliff Inscriptions heritage in Weihui City, Xinxiang City. Xiangquan Temple Grottoes lies in Henan Province, within Xinxiang City and Weihui City. Xiangquan Temple Grottoes joined the national list in 2013 near Xinxiang City. Records for Xiangquan Temple Grottoes place it in Weihui City, Xinxiang City.
+Xiangquan Temple Grottoes is a Southern and grotto recorded in Xinxiang City. Xiangquan Temple Grottoes lies in Henan Province, within Xinxiang City and Weihui City. Xiangquan Temple Grottoes joined the national list in 2013 near Xinxiang City. Records for Xiangquan Temple Grottoes place it in Weihui City, Xinxiang City.
 
 ## History
 Xiangquan Temple Grottoes has Southern and origins in Xinxiang City. Xiangquan Temple Grottoes shaped the Weihui City landscape across the Southern and era.

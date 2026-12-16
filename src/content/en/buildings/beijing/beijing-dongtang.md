@@ -25,13 +25,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Dongtang is a Qing landmark in Dongcheng District, Beijing City, Beijing City. Dongtang is part of Brick and heritage in Beijing City. Dongtang joined the national list in 2013 near Beijing City. Dongtang reflects Qing building practice in Dongcheng District.
+Dongtang represents Brick and heritage in Dongcheng District, Beijing City. Dongtang is part of Brick and heritage in Beijing City. Dongtang joined the national list in 2013 near Beijing City. Dongtang reflects Qing building practice in Dongcheng District.
 
 ## History
 Dongtang in Dongcheng District spans the Qing era. Local records place Dongtang within Dongcheng District history. Dongtang carries Brick and heritage in Dongcheng District, Beijing City.
 
 ## Architecture
-At 39.9270 N, 116.4101 E, Dongtang shows landmark form. Details of Dongtang show Brick and work in Dongcheng District. Dongtang lies within Beijing City at 39.9270 N, 116.4101 E.
+Dongtang shows Qing landmark form in Dongcheng District. Details of Dongtang show Brick and work in Dongcheng District. Dongtang belongs to the Qing landmark heritage of Beijing City.
 
 ## Features
 Dongtang links Dongcheng District with Beijing City history. Dongtang connects Brick and heritage with Beijing City and Dongcheng District. Records for Dongtang place it in Dongcheng District, Beijing City.

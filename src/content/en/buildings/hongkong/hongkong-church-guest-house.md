@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Church Guest House is located at 22.2835 N, 114.1558 E in Zhongxi District, Zhongxi District, Hong Kong Special Administrative Region. Church Guest House is part of Village Houses heritage in Zhongxi District. Church Guest House is protected under the national register listing from 2010 near Zhongxi District. Church Guest House lies within Hong Kong Special Administrative Region at 22.2835 N, 114.1558 E.
+Church Guest House is a 1933 temple in Zhongxi District, Zhongxi District, Hong Kong Special Administrative Region. Church Guest House is part of Village Houses heritage in Zhongxi District. Church Guest House is protected under the national register listing from 2010 near Zhongxi District. Church Guest House belongs to the 1933 temple heritage of Hong Kong Special Administrative Region.
 
 ## History
 Archives in Zhongxi District link Church Guest House to Zhongxi District. Local records place Church Guest House within Zhongxi District history.

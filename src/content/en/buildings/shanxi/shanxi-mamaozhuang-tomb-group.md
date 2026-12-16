@@ -27,13 +27,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Mamaozhuang Tomb Group stands at 37.5186 N, 111.1470 E in Lishi District, Lvliang City. Mamaozhuang Tomb Group belongs to the Eastern Han tomb group of Lishi District. Mamaozhuang Tomb Group joined the national list in 2001 near Lvliang City. Mamaozhuang Tomb Group lies within Shanxi Province at 37.5186 N, 111.1470 E. Mamaozhuang Tomb Group and Lvliang City heritage groups share Stone Reliefs links.
+Mamaozhuang Tomb Group belongs to the Eastern Han tomb group of Lishi District. Mamaozhuang Tomb Group is part of Stone Reliefs heritage in Lvliang City. Mamaozhuang Tomb Group joined the national list in 2001 near Lvliang City. Mamaozhuang Tomb Group belongs to the Eastern Han tomb heritage of Shanxi Province. Mamaozhuang Tomb Group and Lvliang City heritage groups share Stone Reliefs links.
 
 ## History
 Archives in Lvliang City link Mamaozhuang Tomb Group to Lishi District. Mamaozhuang Tomb Group grew alongside Lvliang City and Lishi District. Mamaozhuang Tomb Group shaped the Lishi District landscape across the Eastern Han era. Mamaozhuang Tomb Group is recorded as Eastern Han tomb in Lishi District. Mamaozhuang Tomb Group reflects Eastern Han building practice in Lishi District.
 
 ## Architecture
-At 37.5186 N, 111.1470 E, Mamaozhuang Tomb Group shows tomb form. Details of Mamaozhuang Tomb Group show Stone Reliefs work in Lishi District. Mamaozhuang Tomb Group sits in Lishi District with Stone Reliefs features. Mamaozhuang Tomb Group remains a tomb landmark in Lishi District, Lvliang City. Mamaozhuang Tomb Group carries Stone Reliefs heritage in Lishi District, Lvliang City.
+Mamaozhuang Tomb Group shows Eastern Han tomb form in Lishi District. Details of Mamaozhuang Tomb Group show Stone Reliefs work in Lishi District. Mamaozhuang Tomb Group sits in Lishi District with Stone Reliefs features. Mamaozhuang Tomb Group remains a tomb landmark in Lishi District, Lvliang City. Mamaozhuang Tomb Group carries Stone Reliefs heritage in Lishi District, Lvliang City.
 
 ## Features
 Mamaozhuang Tomb Group links Lishi District with Lvliang City history. Mamaozhuang Tomb Group brings Stone Reliefs heritage into Lvliang City focus. Protecting Mamaozhuang Tomb Group shapes Lishi District and Lvliang City. Mamaozhuang Tomb Group connects Stone Reliefs heritage with Lvliang City and Lishi District. Records for Mamaozhuang Tomb Group place it in Lishi District, Lvliang City.

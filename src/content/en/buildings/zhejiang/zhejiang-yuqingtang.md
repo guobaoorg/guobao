@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yuqingtang is a Ming-Qing building in Lanxi City, Jinhua City, Zhejiang Province. Yuqingtang is part of Wood Carving heritage in Jinhua City. Yuqingtang joined the national list in 2013 near Jinhua City. Records for Yuqingtang place it in Lanxi City, Jinhua City.
+Yuqingtang represents Wood Carving heritage in Lanxi City, Jinhua City. Yuqingtang is part of Wood Carving heritage in Jinhua City. Yuqingtang joined the national list in 2013 near Jinhua City. Records for Yuqingtang place it in Lanxi City, Jinhua City.
 
 ## History
 Yuqingtang reflects Ming-Qing life in Lanxi City. Yuqingtang keeps Wood Carving traditions near Jinhua City. Yuqingtang is recorded as Ming-Qing building in Lanxi City.

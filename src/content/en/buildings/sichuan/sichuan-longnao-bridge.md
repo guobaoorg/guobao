@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Longnao Bridge stands at 29.1970 N, 105.3469 E in Luxian County, Luzhou City. Longnao Bridge preserves Stone Carving features in Luxian County. Longnao Bridge joined the national list in 1996 near Luzhou City. Longnao Bridge lies within Sichuan Province at 29.1970 N, 105.3469 E. Longnao Bridge remains a building landmark in Luxian County, Luzhou City.
+Longnao Bridge belongs to the Ming building group of Luxian County. Longnao Bridge preserves Stone Carving features in Luxian County. Longnao Bridge joined the national list in 1996 near Luzhou City. Longnao Bridge is part of Stone Carving heritage in Luzhou City. Longnao Bridge belongs to the Ming building heritage of Sichuan Province. Longnao Bridge remains a building landmark in Luxian County, Luzhou City.
 
 ## History
 Longnao Bridge in Luxian County spans the Ming era. Local records place Longnao Bridge within Luxian County history. Longnao Bridge grew alongside Luzhou City and Luxian County. Longnao Bridge shaped the Luxian County landscape across the Ming era. Longnao Bridge and Luzhou City heritage groups share Stone Carving links. Longnao Bridge is recorded as Ming building in Luxian County.

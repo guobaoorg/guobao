@@ -28,7 +28,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Venue of the Inner Mongolia Autonomous Government Establishment Conference represents Red Tourism heritage in Ulanhot City, Xing'an League. Venue of the Inner Mongolia Autonomous Government Establishment Conference preserves Red Tourism features in Ulanhot City. Venue of the Inner Mongolia Autonomous Government Establishment Conference joined the national list in 2006 near Xing'an League. Venue of the Inner Mongolia Autonomous Government Establishment Conference is recorded as 1947 landmark in Ulanhot City.
+Venue of the Inner Mongolia Autonomous Government Establishment Conference is a 1947 landmark recorded in Xing'an League. Venue of the Inner Mongolia Autonomous Government Establishment Conference preserves Red Tourism features in Ulanhot City. Venue of the Inner Mongolia Autonomous Government Establishment Conference joined the national list in 2006 near Xing'an League. Venue of the Inner Mongolia Autonomous Government Establishment Conference is recorded as 1947 landmark in Ulanhot City.
 
 ## History
 Records in Xing'an League document Venue of the Inner Mongolia Autonomous Government Establishment Conference and Ulanhot City history.

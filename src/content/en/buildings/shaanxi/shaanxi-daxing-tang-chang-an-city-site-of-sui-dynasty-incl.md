@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Daxing Tang Chang'an City Site of Sui Dynasty (including Qinglong Temple Site) is located at 34.2944 N, 108.8670 E in Lianhu District, Xi'an City, Shaanxi Province. Daxing Tang Chang'an City Site of Sui Dynasty (including Qinglong Temple Site) is part of Capital City heritage in Xi'an City. Daxing Tang Chang'an City Site of Sui Dynasty (including Qinglong Temple Site) joined the national list in 1996 near Xi'an City. Daxing Tang Chang'an City Site of Sui Dynasty (including Qinglong Temple Site) and Xi'an City heritage groups share Capital City links.
+Daxing Tang Chang'an City Site of Sui Dynasty (including Qinglong Temple Site) is a Sui and site in Lianhu District, Xi'an City, Shaanxi Province. Daxing Tang Chang'an City Site of Sui Dynasty (including Qinglong Temple Site) is part of Capital City heritage in Xi'an City. Daxing Tang Chang'an City Site of Sui Dynasty (including Qinglong Temple Site) joined the national list in 1996 near Xi'an City. Daxing Tang Chang'an City Site of Sui Dynasty (including Qinglong Temple Site) and Xi'an City heritage groups share Capital City links.
 
 ## History
 Records in Xi'an City document Daxing Tang Chang'an City Site of Sui Dynasty (including Qinglong Temple Site) and Lianhu District history. Daxing Tang Chang'an City Site of Sui Dynasty (including Qinglong Temple Site) keeps Capital City traditions near Xi'an City. Daxing Tang Chang'an City Site of Sui Dynasty (including Qinglong Temple Site) carries Capital City heritage in Lianhu District, Xi'an City.

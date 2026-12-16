@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiebu Granary Site stands at 27.7693 N, 115.3822 E in Xingan County, Ji'an City. Jiebu Granary Site belongs to the Warring-States site group of Xingan County. Jiebu Granary Site joined the national list in 2013 near Ji'an City. Jiebu Granary Site carries Warehouses heritage in Xingan County, Ji'an City.
+Jiebu Granary Site belongs to the Warring-States site group of Xingan County. Jiebu Granary Site is part of Warehouses heritage in Ji'an City. Jiebu Granary Site joined the national list in 2013 near Ji'an City. Jiebu Granary Site carries Warehouses heritage in Xingan County, Ji'an City.
 
 ## History
-Jiebu Granary Site has Warring-States origins in Ji'an City. Local records place Jiebu Granary Site within Xingan County history. Jiebu Granary Site lies within Jiangxi Province at 27.7693 N, 115.3822 E.
+Jiebu Granary Site has Warring-States origins in Ji'an City. Local records place Jiebu Granary Site within Xingan County history. Jiebu Granary Site belongs to the Warring-States site heritage of Jiangxi Province.
 
 ## Architecture
-At 27.7693 N, 115.3822 E, Jiebu Granary Site shows site form. Details of Jiebu Granary Site show Warehouses work in Xingan County.
+Jiebu Granary Site shows Warring-States site form in Xingan County. Details of Jiebu Granary Site show Warehouses work in Xingan County.
 
 ## Features
 Jiebu Granary Site stands as a Warring-States site in Ji'an City. Protecting Jiebu Granary Site shapes Xingan County and Ji'an City.

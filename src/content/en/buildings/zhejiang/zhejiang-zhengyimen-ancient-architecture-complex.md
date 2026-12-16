@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Zhengyimen Ancient Architecture Complex stands at 29.5229 N, 119.8995 E in Pujiang County, Jinhua City. Zhengyimen Ancient Architecture Complex is associated with Clan in Pujiang County. Zhengyimen Ancient Architecture Complex joined the national list in 2001 near Jinhua City. Zhengyimen Ancient Architecture Complex lies within Zhejiang Province at 29.5229 N, 119.8995 E. Zhengyimen Ancient Architecture Complex carries Clan heritage in Pujiang County, Jinhua City.
+Zhengyimen Ancient Architecture Complex belongs to the Qing building group of Pujiang County. Zhengyimen Ancient Architecture Complex is associated with Clan in Pujiang County. Zhengyimen Ancient Architecture Complex joined the national list in 2001 near Jinhua City. Zhengyimen Ancient Architecture Complex belongs to the Qing building heritage of Zhejiang Province. Zhengyimen Ancient Architecture Complex carries Clan heritage in Pujiang County, Jinhua City.
 
 ## History
 Zhengyimen Ancient Architecture Complex in Pujiang County spans the Qing era. Local records place Zhengyimen Ancient Architecture Complex within Pujiang County history. Zhengyimen Ancient Architecture Complex grew alongside Jinhua City and Pujiang County. Records for Zhengyimen Ancient Architecture Complex place it in Pujiang County, Jinhua City. Zhengyimen Ancient Architecture Complex is recorded as Qing building in Pujiang County.

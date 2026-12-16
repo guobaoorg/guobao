@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Dapi Mountain Cliff Giant Buddha and Stone Carvings stands at 35.6800 N, 114.4548 E in Junxian County, Hebi City. Dapi Mountain Cliff Giant Buddha and Stone Carvings is part of Cliff Inscriptions heritage in Hebi City. Dapi Mountain Cliff Giant Buddha and Stone Carvings joined the national list in 2001 near Hebi City. Dapi Mountain Cliff Giant Buddha and Stone Carvings is recorded as Northern-Ming grotto in Junxian County. Dapi Mountain Cliff Giant Buddha and Stone Carvings lies within Henan Province at 35.6800 N, 114.4548 E.
+Dapi Mountain Cliff Giant Buddha and Stone Carvings belongs to the Northern-Ming grotto group of Junxian County. Dapi Mountain Cliff Giant Buddha and Stone Carvings is part of Cliff Inscriptions heritage in Hebi City. Dapi Mountain Cliff Giant Buddha and Stone Carvings joined the national list in 2001 near Hebi City. Dapi Mountain Cliff Giant Buddha and Stone Carvings is recorded as Northern-Ming grotto in Junxian County. Dapi Mountain Cliff Giant Buddha and Stone Carvings belongs to the Northern-Ming grotto heritage of Henan Province.
 
 ## History
 Dapi Mountain Cliff Giant Buddha and Stone Carvings in Junxian County spans the Northern-Ming era. Dapi Mountain Cliff Giant Buddha and Stone Carvings shaped the Junxian County landscape across the Northern-Ming era. Records for Dapi Mountain Cliff Giant Buddha and Stone Carvings place it in Junxian County, Hebi City. Dapi Mountain Cliff Giant Buddha and Stone Carvings and Hebi City heritage groups share Cliff Inscriptions links.

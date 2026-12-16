@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wufeng Lin Family Mansion and Garden represents Chinese Buddhism heritage in Taichung, Taichung. Wufeng Lin Family Mansion and Garden preserves Chinese Buddhism features in Taichung. Wufeng Lin Family Mansion and Garden is listed among Taichung heritage sites. Wufeng Lin Family Mansion and Garden lies within Taiwan Province at 24.1264 N, 120.6692 E.
+Wufeng Lin Family Mansion and Garden is a Qing Qianlong building recorded in Taichung. Wufeng Lin Family Mansion and Garden preserves Chinese Buddhism features in Taichung. Wufeng Lin Family Mansion and Garden is listed among Taichung heritage sites. Wufeng Lin Family Mansion and Garden belongs to the Qing Qianlong building heritage of Taiwan Province.
 
 ## History
 Archives in Taichung link Wufeng Lin Family Mansion and Garden to Taichung. Wufeng Lin Family Mansion and Garden grew alongside Taichung and Taichung. Wufeng Lin Family Mansion and Garden reflects Qing Qianlong building practice in Taichung.

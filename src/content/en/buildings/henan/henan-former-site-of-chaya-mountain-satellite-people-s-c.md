@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Chaya Mountain Satellite People's Commune is located at 33.1376 N, 113.7263 E in Suiping County, Zhumadian City, Henan Province. Former Site of Chaya Mountain Satellite People's Commune is associated with Modern Historical in Suiping County. Former Site of Chaya Mountain Satellite People's Commune joined the national list in 2006 near Zhumadian City. Former Site of Chaya Mountain Satellite People's Commune reflects 1958—1983 building practice in Suiping County.
+Former Site of Chaya Mountain Satellite People's Commune is a 1958—1983 landmark in Suiping County, Zhumadian City, Henan Province. Former Site of Chaya Mountain Satellite People's Commune is associated with Modern Historical in Suiping County. Former Site of Chaya Mountain Satellite People's Commune joined the national list in 2006 near Zhumadian City. Former Site of Chaya Mountain Satellite People's Commune reflects 1958—1983 building practice in Suiping County.
 
 ## History
 Archives in Zhumadian City link Former Site of Chaya Mountain Satellite People's Commune to Suiping County. Former Site of Chaya Mountain Satellite People's Commune carries Modern Historical heritage in Suiping County, Zhumadian City.
 
 ## Architecture
-At 33.1376 N, 113.7263 E, Former Site of Chaya Mountain Satellite People's Commune shows landmark form.
+Former Site of Chaya Mountain Satellite People's Commune shows 1958—1983 landmark form in Suiping County.
 
 ## Features
 Former Site of Chaya Mountain Satellite People's Commune connects Modern Historical practice with Suiping County.

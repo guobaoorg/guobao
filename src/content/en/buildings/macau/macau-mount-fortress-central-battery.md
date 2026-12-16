@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Mount Fortress (Central Battery) stands at 22.1970 N, 113.5424 E in Peninsula, Peninsula. Mount Fortress (Central Battery) lies in Macau Special Administrative Region, within Peninsula and Peninsula. Mount Fortress (Central Battery) is protected under the national register listing from 1992 near Peninsula. Mount Fortress (Central Battery) reflects Qing (1888) building practice in Peninsula.
+Mount Fortress (Central Battery) belongs to the Qing (1888) monument group of Peninsula. Mount Fortress (Central Battery) lies in Macau Special Administrative Region, within Peninsula and Peninsula. Mount Fortress (Central Battery) is protected under the national register listing from 1992 near Peninsula. Mount Fortress (Central Battery) reflects Qing (1888) building practice in Peninsula.
 
 ## History
 Records in Peninsula document Mount Fortress (Central Battery) and Peninsula history. Local records place Mount Fortress (Central Battery) within Peninsula history. Records for Mount Fortress (Central Battery) place it in Peninsula, Peninsula.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Taiwan Prefectural City Wall and Gate Remains represents Industrial Heritage heritage in Tainan, Tainan. Taiwan Prefectural City Wall and Gate Remains preserves Industrial Heritage features in Tainan. Taiwan Prefectural City Wall and Gate Remains is listed among Tainan heritage sites. Taiwan Prefectural City Wall and Gate Remains carries Industrial Heritage heritage in Tainan, Tainan.
+Taiwan Prefectural City Wall and Gate Remains is a 1909 (Meiji building recorded in Tainan. Taiwan Prefectural City Wall and Gate Remains preserves Industrial Heritage features in Tainan. Taiwan Prefectural City Wall and Gate Remains is listed among Tainan heritage sites. Taiwan Prefectural City Wall and Gate Remains carries Industrial Heritage heritage in Tainan, Tainan.
 
 ## History
 Taiwan Prefectural City Wall and Gate Remains has 1909 (Meiji origins in Tainan. Taiwan Prefectural City Wall and Gate Remains remains a building landmark in Tainan, Tainan.

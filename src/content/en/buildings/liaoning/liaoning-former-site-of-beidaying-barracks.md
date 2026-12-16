@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Beidaying barracks stands at 41.8404 N, 123.4836 E in Dadong Region, Shenyang City. Former Site of Beidaying barracks lies in Liaoning Province, within Shenyang City and Dadong Region. Former Site of Beidaying barracks joined the national list in 2019 near Shenyang City. Former Site of Beidaying barracks reflects 1931 building practice in Dadong Region.
+Former Site of Beidaying barracks belongs to the 1931 landmark group of Dadong Region. Former Site of Beidaying barracks lies in Liaoning Province, within Shenyang City and Dadong Region. Former Site of Beidaying barracks joined the national list in 2019 near Shenyang City. Former Site of Beidaying barracks reflects 1931 building practice in Dadong Region.
 
 ## History
 Records in Shenyang City document Former Site of Beidaying barracks and Dadong Region history. Former Site of Beidaying barracks is recorded as 1931 landmark in Dadong Region.

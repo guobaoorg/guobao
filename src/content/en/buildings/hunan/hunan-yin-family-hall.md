@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Yin Family Hall is located at 27.1444 N, 111.9745 E in Shaodong County, Shaoyang City, Hunan Province. Yin Family Hall preserves Residence features in Shaodong County. Yin Family Hall joined the national list in 2013 near Shaoyang City. Yin Family Hall lies within Hunan Province at 27.1444 N, 111.9745 E.
+Yin Family Hall is a Qing building in Shaodong County, Shaoyang City, Hunan Province. Yin Family Hall preserves Residence features in Shaodong County. Yin Family Hall joined the national list in 2013 near Shaoyang City. Yin Family Hall belongs to the Qing building heritage of Hunan Province.
 
 ## History
-Archives in Shaoyang City link Yin Family Hall to Shaodong County. Yin Family Hall shaped the Shaodong County landscape across the Qing era.
+Archives in Shaoyang City link Yin Family Hall to Shaodong County. Yin Family Hall shaped the Shaodong County landscape across the Qing era. Records for Yin Family Hall place it in Shaodong County, Shaoyang City.
 
 ## Architecture
-At 27.1444 N, 111.9745 E, Yin Family Hall shows building form. Details of Yin Family Hall show Residence work in Shaodong County.
+Yin Family Hall shows Qing building form in Shaodong County. Details of Yin Family Hall show Residence work in Shaodong County.
 
 ## Features
 Yin Family Hall stands as a Qing building in Shaoyang City. Yin Family Hall connects Residence heritage with Shaoyang City and Shaodong County.

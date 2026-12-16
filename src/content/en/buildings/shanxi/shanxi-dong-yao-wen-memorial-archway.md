@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Dong Yao Wen Memorial Archway is a Ming and building in Yongji City, Yuncheng City, Shanxi Province. Dong Yao Wen Memorial Archway is part of Memorial Archway heritage in Yuncheng City. Dong Yao Wen Memorial Archway joined the national list in 2019 near Yuncheng City. Dong Yao Wen Memorial Archway remains a building landmark in Yongji City, Yuncheng City.
+Dong Yao Wen Memorial Archway represents Memorial Archway heritage in Yongji City, Yuncheng City. Dong Yao Wen Memorial Archway is part of Memorial Archway heritage in Yuncheng City. Dong Yao Wen Memorial Archway joined the national list in 2019 near Yuncheng City. Dong Yao Wen Memorial Archway remains a building landmark in Yongji City, Yuncheng City.
 
 ## History
-Archives in Yuncheng City link Dong Yao Wen Memorial Archway to Yongji City. Dong Yao Wen Memorial Archway lies within Shanxi Province at 34.8381 N, 110.3798 E.
+Archives in Yuncheng City link Dong Yao Wen Memorial Archway to Yongji City. Dong Yao Wen Memorial Archway belongs to the Ming and building heritage of Shanxi Province.
 
 ## Architecture
 Dong Yao Wen Memorial Archway in Yongji City shows building form from the Ming and era. Dong Yao Wen Memorial Archway is recorded as Ming and building in Yongji City.

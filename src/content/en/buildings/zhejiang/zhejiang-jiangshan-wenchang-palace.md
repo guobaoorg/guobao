@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiangshan Wenchang Palace is a Qing building in Jiangshan City, Quzhou City, Zhejiang Province. Jiangshan Wenchang Palace is associated with Gate Towers in Jiangshan City. Jiangshan Wenchang Palace joined the national list in 2019 near Quzhou City. Jiangshan Wenchang Palace is recorded as Qing building in Jiangshan City.
+Jiangshan Wenchang Palace represents Gate Towers heritage in Jiangshan City, Quzhou City. Jiangshan Wenchang Palace is associated with Gate Towers in Jiangshan City. Jiangshan Wenchang Palace joined the national list in 2019 near Quzhou City. Jiangshan Wenchang Palace is recorded as Qing building in Jiangshan City.
 
 ## History
 Archives in Quzhou City link Jiangshan Wenchang Palace to Jiangshan City. Jiangshan Wenchang Palace shaped the Jiangshan City landscape across the Qing era. Jiangshan Wenchang Palace reflects Qing building practice in Jiangshan City.

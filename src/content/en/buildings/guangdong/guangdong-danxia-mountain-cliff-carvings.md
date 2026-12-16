@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Danxia Mountain Cliff Carvings represents Cliff Inscriptions heritage in Renhua County, Shaoguan City. Danxia Mountain Cliff Carvings is part of Cliff Inscriptions heritage in Shaoguan City. Danxia Mountain Cliff Carvings joined the national list in 2013 near Shaoguan City. Danxia Mountain Cliff Carvings reflects Republic building practice in Renhua County.
+Danxia Mountain Cliff Carvings is a Republic grotto recorded in Shaoguan City. Danxia Mountain Cliff Carvings is part of Cliff Inscriptions heritage in Shaoguan City. Danxia Mountain Cliff Carvings joined the national list in 2013 near Shaoguan City. Danxia Mountain Cliff Carvings reflects Republic building practice in Renhua County.
 
 ## History
 Records in Shaoguan City document Danxia Mountain Cliff Carvings and Renhua County history. Danxia Mountain Cliff Carvings remains a grotto landmark in Renhua County, Shaoguan City.

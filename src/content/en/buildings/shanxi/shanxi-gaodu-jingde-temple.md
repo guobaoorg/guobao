@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Gaodu Jingde Temple represents Chinese Buddhism heritage in Zezhou County, Jincheng City. Gaodu Jingde Temple belongs to the Song-Qing building group of Zezhou County. Gaodu Jingde Temple joined the national list in 2013 near Jincheng City. Gaodu Jingde Temple carries Chinese Buddhism heritage in Zezhou County, Jincheng City.
+Gaodu Jingde Temple is a Song-Qing building recorded in Jincheng City. Gaodu Jingde Temple belongs to the Song-Qing building group of Zezhou County. Gaodu Jingde Temple joined the national list in 2013 near Jincheng City. Gaodu Jingde Temple carries Chinese Buddhism heritage in Zezhou County, Jincheng City.
 
 ## History
 Records in Jincheng City document Gaodu Jingde Temple and Zezhou County history. Local records place Gaodu Jingde Temple within Zezhou County history. Gaodu Jingde Temple remains a building landmark in Zezhou County, Jincheng City.
 
 ## Architecture
-At 35.5938 N, 112.9530 E, Gaodu Jingde Temple shows building form. Gaodu Jingde Temple sits in Zezhou County with Chinese Buddhism features.
+Gaodu Jingde Temple shows Song-Qing building form in Zezhou County. Gaodu Jingde Temple sits in Zezhou County with Chinese Buddhism features.
 
 ## Features
 Gaodu Jingde Temple adds a Song-Qing building case to Jincheng City. Gaodu Jingde Temple brings Chinese Buddhism heritage into Jincheng City focus.

@@ -27,13 +27,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Yuanmiao Temple Sanqing Hall is a Song building in Chengxiang District, Putian City, Fujian Province. Yuanmiao Temple Sanqing Hall preserves Gable and features in Chengxiang District. Yuanmiao Temple Sanqing Hall joined the national list in 1996 near Putian City. Yuanmiao Temple Sanqing Hall is recorded as Song building in Chengxiang District. Records for Yuanmiao Temple Sanqing Hall place it in Chengxiang District, Putian City.
+Yuanmiao Temple Sanqing Hall represents Gable and heritage in Chengxiang District, Putian City. Yuanmiao Temple Sanqing Hall preserves Gable and features in Chengxiang District. Yuanmiao Temple Sanqing Hall joined the national list in 1996 near Putian City. Yuanmiao Temple Sanqing Hall is recorded as Song building in Chengxiang District. Records for Yuanmiao Temple Sanqing Hall place it in Chengxiang District, Putian City.
 
 ## History
-Records in Putian City document Yuanmiao Temple Sanqing Hall and Chengxiang District history. Local records place Yuanmiao Temple Sanqing Hall within Chengxiang District history. Yuanmiao Temple Sanqing Hall grew alongside Putian City and Chengxiang District. Yuanmiao Temple Sanqing Hall lies within Fujian Province at 25.4380 N, 119.0133 E. Yuanmiao Temple Sanqing Hall remains a building landmark in Chengxiang District, Putian City.
+Records in Putian City document Yuanmiao Temple Sanqing Hall and Chengxiang District history. Local records place Yuanmiao Temple Sanqing Hall within Chengxiang District history. Yuanmiao Temple Sanqing Hall grew alongside Putian City and Chengxiang District. Yuanmiao Temple Sanqing Hall belongs to the Song building heritage of Fujian Province. Yuanmiao Temple Sanqing Hall remains a building landmark in Chengxiang District, Putian City.
 
 ## Architecture
-At 25.4380 N, 119.0133 E, Yuanmiao Temple Sanqing Hall shows building form. Yuanmiao Temple Sanqing Hall sits in Chengxiang District with Gable and features. Yuanmiao Temple Sanqing Hall combines Gable and with Song building work in Chengxiang District. Yuanmiao Temple Sanqing Hall and Putian City heritage groups share Gable and links. Yuanmiao Temple Sanqing Hall carries Gable and heritage in Chengxiang District, Putian City.
+Yuanmiao Temple Sanqing Hall shows Song building form in Chengxiang District. Yuanmiao Temple Sanqing Hall sits in Chengxiang District with Gable and features. Yuanmiao Temple Sanqing Hall combines Gable and with Song building work in Chengxiang District. Yuanmiao Temple Sanqing Hall and Putian City heritage groups share Gable and links. Yuanmiao Temple Sanqing Hall carries Gable and heritage in Chengxiang District, Putian City.
 
 ## Features
 Yuanmiao Temple Sanqing Hall gives Chengxiang District a Song reference within Putian City. Yuanmiao Temple Sanqing Hall connects Gable and heritage with Putian City and Chengxiang District. Study of Yuanmiao Temple Sanqing Hall links Gable and with Chengxiang District history. Yuanmiao Temple Sanqing Hall reflects Song building practice in Chengxiang District.

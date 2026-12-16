@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Sifang City Site is located at 28.7370 N, 109.6660 E in Baojing County, Xiangxi Tujia and Miao Autonomous Prefecture, Hunan Province. Sifang City Site is associated with Ancient City in Baojing County. Sifang City Site joined the national list in 2013 near Xiangxi Tujia and Miao Autonomous Prefecture. Sifang City Site lies within Hunan Province at 28.7370 N, 109.6660 E.
+Sifang City Site is a Warring-States site in Baojing County, Xiangxi Tujia and Miao Autonomous Prefecture, Hunan Province. Sifang City Site is associated with Ancient City in Baojing County. Sifang City Site joined the national list in 2013 near Xiangxi Tujia and Miao Autonomous Prefecture. Sifang City Site belongs to the Warring-States site heritage of Hunan Province.
 
 ## History
 Records in Xiangxi Tujia and Miao Autonomous Prefecture document Sifang City Site and Baojing County history.

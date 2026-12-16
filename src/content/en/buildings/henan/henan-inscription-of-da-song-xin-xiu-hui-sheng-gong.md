@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Inscription of Da Song Xin Xiu Hui Sheng Gong is located at 34.7283 N, 112.7834 E in Yanshi City, Luoyang City, Henan Province. Inscription of Da Song Xin Xiu Hui Sheng Gong is part of Stele Inscription heritage in Luoyang City. Inscription of Da Song Xin Xiu Hui Sheng Gong joined the national list in 2013 near Luoyang City. Inscription of Da Song Xin Xiu Hui Sheng Gong is recorded as Northern Song grotto in Yanshi City.
+Inscription of Da Song Xin Xiu Hui Sheng Gong is a Northern Song grotto in Yanshi City, Luoyang City, Henan Province. Inscription of Da Song Xin Xiu Hui Sheng Gong is part of Stele Inscription heritage in Luoyang City. Inscription of Da Song Xin Xiu Hui Sheng Gong joined the national list in 2013 near Luoyang City. Inscription of Da Song Xin Xiu Hui Sheng Gong is recorded as Northern Song grotto in Yanshi City.
 
 ## History
 Inscription of Da Song Xin Xiu Hui Sheng Gong reflects Northern Song life in Yanshi City.

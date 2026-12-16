@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yongzhen Bridge stands at 25.1396 N, 115.3888 E in Anyuan County, Ganzhou City. Yongzhen Bridge lies in Jiangxi Province, within Ganzhou City and Anyuan County. Yongzhen Bridge joined the national list in 2013 near Ganzhou City. Records for Yongzhen Bridge place it in Anyuan County, Ganzhou City.
+Yongzhen Bridge belongs to the Qing building group of Anyuan County. Yongzhen Bridge lies in Jiangxi Province, within Ganzhou City and Anyuan County. Yongzhen Bridge joined the national list in 2013 near Ganzhou City. Records for Yongzhen Bridge place it in Anyuan County, Ganzhou City.
 
 ## History
 Yongzhen Bridge reflects Qing life in Anyuan County. Local records place Yongzhen Bridge within Anyuan County history. Yongzhen Bridge reflects Qing building practice in Anyuan County.

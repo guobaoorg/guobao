@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Yangjia Village Site stands at 34.3105 N, 107.7204 E in Meixian County, Baoji City. Yangjia Village Site lies in Shaanxi Province, within Baoji City and Meixian County. Yangjia Village Site joined the national list in 2006 near Baoji City. Yangjia Village Site is recorded as Zhou site in Meixian County.
+Yangjia Village Site belongs to the Zhou site group of Meixian County. Yangjia Village Site lies in Shaanxi Province, within Baoji City and Meixian County. Yangjia Village Site joined the national list in 2006 near Baoji City. Yangjia Village Site is recorded as Zhou site in Meixian County.
 
 ## History
-Records in Baoji City document Yangjia Village Site and Meixian County history. Yangjia Village Site shaped the Meixian County landscape across the Zhou era.
+Records in Baoji City document Yangjia Village Site and Meixian County history. Yangjia Village Site shaped the Meixian County landscape across the Zhou era. Yangjia Village Site and Baoji City heritage groups share Bronze Culture links.
 
 ## Architecture
-At 34.3105 N, 107.7204 E, Yangjia Village Site shows site form. Yangjia Village Site reflects Zhou craft in Baoji City and Meixian County.
+Yangjia Village Site shows Zhou site form in Meixian County. Yangjia Village Site reflects Zhou craft in Baoji City and Meixian County.
 
 ## Features
 Yangjia Village Site stands as a Zhou site in Baoji City. Yangjia Village Site brings Bronze Culture heritage into Baoji City focus.

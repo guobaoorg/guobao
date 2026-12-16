@@ -27,13 +27,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Dacheng Hall of Zhengding Confucian Temple is located at 38.1433 N, 114.5613 E in Zhengding County, Shijiazhuang City, Hebei Province. Dacheng Hall of Zhengding Confucian Temple lies in Hebei Province, within Shijiazhuang City and Zhengding County. Dacheng Hall of Zhengding Confucian Temple joined the national list in 1996 near Shijiazhuang City. Records for Dacheng Hall of Zhengding Confucian Temple place it in Zhengding County, Shijiazhuang City.
+Dacheng Hall of Zhengding Confucian Temple is a Five Dynasties building in Zhengding County, Shijiazhuang City, Hebei Province. Dacheng Hall of Zhengding Confucian Temple lies in Hebei Province, within Shijiazhuang City and Zhengding County. Dacheng Hall of Zhengding Confucian Temple joined the national list in 1996 near Shijiazhuang City. Records for Dacheng Hall of Zhengding Confucian Temple place it in Zhengding County, Shijiazhuang City.
 
 ## History
 Dacheng Hall of Zhengding Confucian Temple has Five Dynasties origins in Shijiazhuang City. Dacheng Hall of Zhengding Confucian Temple grew alongside Shijiazhuang City and Zhengding County. Dacheng Hall of Zhengding Confucian Temple shaped the Zhengding County landscape across the Five Dynasties era. Dacheng Hall of Zhengding Confucian Temple is recorded as Five Dynasties building in Zhengding County.
 
 ## Architecture
-At 38.1433 N, 114.5613 E, Dacheng Hall of Zhengding Confucian Temple shows building form. Dacheng Hall of Zhengding Confucian Temple reflects Five Dynasties craft in Shijiazhuang City and Zhengding County. Details of Dacheng Hall of Zhengding Confucian Temple show Confucian Culture work in Zhengding County. Dacheng Hall of Zhengding Confucian Temple reflects Five Dynasties building practice in Zhengding County.
+Dacheng Hall of Zhengding Confucian Temple shows Five Dynasties building form in Zhengding County. Dacheng Hall of Zhengding Confucian Temple reflects Five Dynasties craft in Shijiazhuang City and Zhengding County. Details of Dacheng Hall of Zhengding Confucian Temple show Confucian Culture work in Zhengding County. Dacheng Hall of Zhengding Confucian Temple reflects Five Dynasties building practice in Zhengding County.
 
 ## Features
 Dacheng Hall of Zhengding Confucian Temple connects Confucian Culture practice with Zhengding County. Dacheng Hall of Zhengding Confucian Temple connects Confucian Culture heritage with Shijiazhuang City and Zhengding County. Study of Dacheng Hall of Zhengding Confucian Temple links Confucian Culture with Zhengding County history. Dacheng Hall of Zhengding Confucian Temple and Shijiazhuang City heritage groups share Confucian Culture links.

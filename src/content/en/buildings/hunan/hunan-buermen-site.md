@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Buermen Site is a Shang and site in Yongshun County, Xiangxi Tujia and Miao Autonomous Prefecture, Hunan Province. Buermen Site is part of Neolithic heritage in Xiangxi Tujia and Miao Autonomous Prefecture. Buermen Site joined the national list in 2013 near Xiangxi Tujia and Miao Autonomous Prefecture. Buermen Site and Xiangxi Tujia and Miao Autonomous Prefecture heritage groups share Neolithic links.
+Buermen Site represents Neolithic heritage in Yongshun County, Xiangxi Tujia and Miao Autonomous Prefecture. Buermen Site is part of Neolithic heritage in Xiangxi Tujia and Miao Autonomous Prefecture. Buermen Site joined the national list in 2013 near Xiangxi Tujia and Miao Autonomous Prefecture. Buermen Site and Xiangxi Tujia and Miao Autonomous Prefecture heritage groups share Neolithic links.
 
 ## History
-Archives in Xiangxi Tujia and Miao Autonomous Prefecture link Buermen Site to Yongshun County.
+Archives in Xiangxi Tujia and Miao Autonomous Prefecture link Buermen Site to Yongshun County. Buermen Site belongs to the Shang and site heritage of Hunan Province.
 
 ## Architecture
 Buermen Site preserves Neolithic details in Xiangxi Tujia and Miao Autonomous Prefecture. Buermen Site reflects Shang and craft in Xiangxi Tujia and Miao Autonomous Prefecture and Yongshun County.

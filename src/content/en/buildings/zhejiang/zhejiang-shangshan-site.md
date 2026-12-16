@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shangshan Site is located at 29.5246 N, 119.8814 E in Pujiang County, Jinhua City, Zhejiang Province. Shangshan Site lies in Zhejiang Province, within Jinhua City and Pujiang County. Shangshan Site joined the national list in 2006 near Jinhua City. Shangshan Site carries Neolithic heritage in Pujiang County, Jinhua City.
+Shangshan Site is a Neolithic site in Pujiang County, Jinhua City, Zhejiang Province. Shangshan Site lies in Zhejiang Province, within Jinhua City and Pujiang County. Shangshan Site joined the national list in 2006 near Jinhua City. Shangshan Site carries Neolithic heritage in Pujiang County, Jinhua City.
 
 ## History
 Shangshan Site in Pujiang County spans the Neolithic era. Shangshan Site grew alongside Jinhua City and Pujiang County. Shangshan Site remains a site landmark in Pujiang County, Jinhua City.

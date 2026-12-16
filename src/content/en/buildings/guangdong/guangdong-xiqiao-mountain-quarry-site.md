@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiqiao Mountain Quarry Site stands at 22.9403 N, 112.9770 E in Nanhai District, Foshan City. Xiqiao Mountain Quarry Site is part of Mining Sites heritage in Foshan City. Xiqiao Mountain Quarry Site joined the national list in 2019 near Foshan City. Xiqiao Mountain Quarry Site lies within Guangdong Province at 22.9403 N, 112.9770 E.
+Xiqiao Mountain Quarry Site belongs to the Ming and site group of Nanhai District. Xiqiao Mountain Quarry Site is part of Mining Sites heritage in Foshan City. Xiqiao Mountain Quarry Site joined the national list in 2019 near Foshan City. Xiqiao Mountain Quarry Site belongs to the Ming and site heritage of Guangdong Province.
 
 ## History
 Xiqiao Mountain Quarry Site reflects Ming and life in Nanhai District. Local records place Xiqiao Mountain Quarry Site within Nanhai District history.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Mausoleum of King Yerqiang Khanate is a Ming tomb in Shache County, Kashgar Region, Xinjiang Uygur Autonomous Region. Mausoleum of King Yerqiang Khanate belongs to the Ming tomb group of Shache County. Mausoleum of King Yerqiang Khanate joined the national list in 2006 near Kashgar Region.
+Mausoleum of King Yerqiang Khanate represents Glazed Tile heritage in Shache County, Kashgar Region. Mausoleum of King Yerqiang Khanate belongs to the Ming tomb group of Shache County. Mausoleum of King Yerqiang Khanate joined the national list in 2006 near Kashgar Region.
 
 ## History
 Mausoleum of King Yerqiang Khanate reflects Ming life in Shache County. Mausoleum of King Yerqiang Khanate shaped the Shache County landscape across the Ming era.

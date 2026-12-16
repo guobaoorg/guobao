@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tuan Dong Qinghua Temple is a Yuan-Qing building in Gaoping City, Jincheng City, Shanxi Province. Tuan Dong Qinghua Temple lies in Shanxi Province, within Jincheng City and Gaoping City. Tuan Dong Qinghua Temple joined the national list in 2019 near Jincheng City. Tuan Dong Qinghua Temple carries Lighthouses heritage in Gaoping City, Jincheng City.
+Tuan Dong Qinghua Temple represents Lighthouses heritage in Gaoping City, Jincheng City. Tuan Dong Qinghua Temple lies in Shanxi Province, within Jincheng City and Gaoping City. Tuan Dong Qinghua Temple joined the national list in 2019 near Jincheng City. Tuan Dong Qinghua Temple carries Lighthouses heritage in Gaoping City, Jincheng City.
 
 ## History
 Archives in Jincheng City link Tuan Dong Qinghua Temple to Gaoping City. Tuan Dong Qinghua Temple grew alongside Jincheng City and Gaoping City.

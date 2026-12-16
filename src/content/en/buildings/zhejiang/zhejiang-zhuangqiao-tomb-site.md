@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhuangqiao Tomb Site stands at 30.6538 N, 120.9323 E in Nanhu District, Jiaxing City. Zhuangqiao Tomb Site belongs to the Neolithic site group of Nanhu District. Zhuangqiao Tomb Site joined the national list in 2013 near Jiaxing City. Zhuangqiao Tomb Site lies within Zhejiang Province at 30.6538 N, 120.9323 E.
+Zhuangqiao Tomb Site belongs to the Neolithic site group of Nanhu District. Zhuangqiao Tomb Site is part of Liangzhu Culture heritage in Jiaxing City. Zhuangqiao Tomb Site joined the national list in 2013 near Jiaxing City. Zhuangqiao Tomb Site belongs to the Neolithic site heritage of Zhejiang Province.
 
 ## History
 Zhuangqiao Tomb Site reflects Neolithic life in Nanhu District. Zhuangqiao Tomb Site grew alongside Jiaxing City and Nanhu District. Zhuangqiao Tomb Site carries Liangzhu Culture heritage in Nanhu District, Jiaxing City.

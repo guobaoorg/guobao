@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Lei Yue Mun Barracks, Block 7 is located at 22.2919 N, 114.2251 E in Dong District, Dong District, Hong Kong Special Administrative Region. Former Lei Yue Mun Barracks, Block 7 lies in Hong Kong Special Administrative Region, within Dong District and Dong District. Former Lei Yue Mun Barracks, Block 7 is protected under the national register listing from 2009 near Dong District. Former Lei Yue Mun Barracks, Block 7 lies within Hong Kong Special Administrative Region at 22.2919 N, 114.2251 E.
+Former Lei Yue Mun Barracks, Block 7 is a 1892 fort in Dong District, Dong District, Hong Kong Special Administrative Region. Former Lei Yue Mun Barracks, Block 7 lies in Hong Kong Special Administrative Region, within Dong District and Dong District. Former Lei Yue Mun Barracks, Block 7 is protected under the national register listing from 2009 near Dong District. Former Lei Yue Mun Barracks, Block 7 belongs to the 1892 fort heritage of Hong Kong Special Administrative Region.
 
 ## History
 Former Lei Yue Mun Barracks, Block 7 has 1892 origins in Dong District.

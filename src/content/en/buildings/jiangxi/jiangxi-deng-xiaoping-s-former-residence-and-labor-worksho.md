@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Deng Xiaoping's Former Residence and Labor Workshop stands at 28.6961 N, 115.8103 E in Xinjian County, Nanchang City. Deng Xiaoping's Former Residence and Labor Workshop belongs to the 1969—1972 landmark group of Xinjian County. Deng Xiaoping's Former Residence and Labor Workshop joined the national list in 2013 near Nanchang City. Deng Xiaoping's Former Residence and Labor Workshop lies within Jiangxi Province at 28.6961 N, 115.8103 E.
+Deng Xiaoping's Former Residence and Labor Workshop belongs to the 1969—1972 landmark group of Xinjian County. Deng Xiaoping's Former Residence and Labor Workshop is part of Celebrity Former heritage in Nanchang City. Deng Xiaoping's Former Residence and Labor Workshop joined the national list in 2013 near Nanchang City. Deng Xiaoping's Former Residence and Labor Workshop belongs to the 1969—1972 landmark heritage of Jiangxi Province.
 
 ## History
 Archives in Nanchang City link Deng Xiaoping's Former Residence and Labor Workshop to Xinjian County. Records for Deng Xiaoping's Former Residence and Labor Workshop place it in Xinjian County, Nanchang City.

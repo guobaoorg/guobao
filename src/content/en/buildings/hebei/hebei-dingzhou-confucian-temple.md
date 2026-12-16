@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dingzhou Confucian Temple represents Confucian Culture heritage in Dingzhou City, Baoding City. Dingzhou Confucian Temple is associated with Confucian Culture in Dingzhou City. Dingzhou Confucian Temple joined the national list in 2013 near Baoding City. Dingzhou Confucian Temple lies within Hebei Province at 38.5148 N, 114.9952 E.
+Dingzhou Confucian Temple is a Qing building recorded in Baoding City. Dingzhou Confucian Temple is associated with Confucian Culture in Dingzhou City. Dingzhou Confucian Temple joined the national list in 2013 near Baoding City. Dingzhou Confucian Temple belongs to the Qing building heritage of Hebei Province.
 
 ## History
 Records in Baoding City document Dingzhou Confucian Temple and Dingzhou City history. Dingzhou Confucian Temple shaped the Dingzhou City landscape across the Qing era. Records for Dingzhou Confucian Temple place it in Dingzhou City, Baoding City.

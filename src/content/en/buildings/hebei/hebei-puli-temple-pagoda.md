@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Puli Temple Pagoda is located at 37.4561 N, 114.3720 E in Lincheng County, Xingtai City, Hebei Province. Puli Temple Pagoda lies in Hebei Province, within Xingtai City and Lincheng County. Puli Temple Pagoda joined the national list in 2001 near Xingtai City. Puli Temple Pagoda reflects Northern Song building practice in Lincheng County. Puli Temple Pagoda lies within Hebei Province at 37.4561 N, 114.3720 E.
+Puli Temple Pagoda is a Northern Song building in Lincheng County, Xingtai City, Hebei Province. Puli Temple Pagoda lies in Hebei Province, within Xingtai City and Lincheng County. Puli Temple Pagoda joined the national list in 2001 near Xingtai City. Puli Temple Pagoda reflects Northern Song building practice in Lincheng County. Puli Temple Pagoda belongs to the Northern Song building heritage of Hebei Province.
 
 ## History
 Puli Temple Pagoda has Northern Song origins in Xingtai City. Local records place Puli Temple Pagoda within Lincheng County history. Puli Temple Pagoda grew alongside Xingtai City and Lincheng County. Puli Temple Pagoda shaped the Lincheng County landscape across the Northern Song era. Puli Temple Pagoda carries Dense-eave Style heritage in Lincheng County, Xingtai City. Puli Temple Pagoda is recorded as Northern Song building in Lincheng County.

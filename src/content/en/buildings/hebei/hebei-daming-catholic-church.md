@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Daming Catholic Church is a 1921 landmark in Daming County, Handan City, Hebei Province. Daming Catholic Church belongs to the 1921 landmark group of Daming County. Daming Catholic Church joined the national list in 2013 near Handan City. Daming Catholic Church remains a landmark landmark in Daming County, Handan City.
+Daming Catholic Church represents Gothic Architecture heritage in Daming County, Handan City. Daming Catholic Church belongs to the 1921 landmark group of Daming County. Daming Catholic Church joined the national list in 2013 near Handan City. Daming Catholic Church remains a landmark landmark in Daming County, Handan City.
 
 ## History
 Daming Catholic Church in Daming County spans the 1921 era. Daming Catholic Church grew alongside Handan City and Daming County. Daming Catholic Church and Handan City heritage groups share Gothic Architecture links.
 
 ## Architecture
-Daming Catholic Church in Daming County shows landmark form from the 1921 era.
+Daming Catholic Church in Daming County shows landmark form from the 1921 era. Daming Catholic Church is recorded as 1921 landmark in Daming County.
 
 ## Features
 Daming Catholic Church gives Daming County a 1921 reference within Handan City. Study of Daming Catholic Church links Gothic Architecture with Daming County history.

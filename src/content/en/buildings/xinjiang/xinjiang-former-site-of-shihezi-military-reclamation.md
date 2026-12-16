@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Shihezi Military Reclamation stands at 44.3047 N, 86.0383 E in Shihezi City, Shihezi City. Former Site of Shihezi Military Reclamation is part of Red Tourism heritage in Shihezi City. Former Site of Shihezi Military Reclamation joined the national list in 2019 near Shihezi City. Former Site of Shihezi Military Reclamation and Shihezi City heritage groups share Red Tourism links.
+Former Site of Shihezi Military Reclamation belongs to the 1952 landmark group of Shihezi City. Former Site of Shihezi Military Reclamation is part of Red Tourism heritage in Shihezi City. Former Site of Shihezi Military Reclamation joined the national list in 2019 near Shihezi City. Former Site of Shihezi Military Reclamation and Shihezi City heritage groups share Red Tourism links.
 
 ## History
 Archives in Shihezi City link Former Site of Shihezi Military Reclamation to Shihezi City. Former Site of Shihezi Military Reclamation is recorded as 1952 landmark in Shihezi City.
 
 ## Architecture
-Former Site of Shihezi Military Reclamation in Shihezi City shows landmark form from the 1952 era.
+Former Site of Shihezi Military Reclamation in Shihezi City shows landmark form from the 1952 era. Former Site of Shihezi Military Reclamation belongs to the 1952 landmark heritage of Xinjiang Uygur Autonomous Region.
 
 ## Features
 Former Site of Shihezi Military Reclamation connects Red Tourism practice with Shihezi City.

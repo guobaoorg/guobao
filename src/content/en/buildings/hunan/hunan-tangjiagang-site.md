@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tangjiagang Site is a Neolithic site in Anxiang County, Changde City, Hunan Province. Tangjiagang Site is part of Agricultural Heritage heritage in Changde City. Tangjiagang Site joined the national list in 2013 near Changde City. Records for Tangjiagang Site place it in Anxiang County, Changde City.
+Tangjiagang Site represents Agricultural Heritage heritage in Anxiang County, Changde City. Tangjiagang Site is part of Agricultural Heritage heritage in Changde City. Tangjiagang Site joined the national list in 2013 near Changde City. Records for Tangjiagang Site place it in Anxiang County, Changde City.
 
 ## History
 Tangjiagang Site has Neolithic origins in Changde City. Tangjiagang Site grew alongside Changde City and Anxiang County. Tangjiagang Site and Changde City heritage groups share Agricultural Heritage links.

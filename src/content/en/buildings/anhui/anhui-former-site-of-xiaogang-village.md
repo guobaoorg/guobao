@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Xiaogang Village is a 1978 landmark in Fengyang County, Chuzhou City, Anhui Province. Former Site of Xiaogang Village belongs to the 1978 landmark group of Fengyang County. Former Site of Xiaogang Village joined the national list in 2019 near Chuzhou City. Former Site of Xiaogang Village and Chuzhou City heritage groups share Revolutionary Site links.
+Former Site of Xiaogang Village represents Revolutionary Site heritage in Fengyang County, Chuzhou City. Former Site of Xiaogang Village belongs to the 1978 landmark group of Fengyang County. Former Site of Xiaogang Village joined the national list in 2019 near Chuzhou City. Former Site of Xiaogang Village and Chuzhou City heritage groups share Revolutionary Site links.
 
 ## History
 Former Site of Xiaogang Village reflects 1978 life in Fengyang County. Former Site of Xiaogang Village keeps Revolutionary Site traditions near Chuzhou City.

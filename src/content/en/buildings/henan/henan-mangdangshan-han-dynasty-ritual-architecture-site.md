@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Mangdangshan Han Dynasty Ritual Architecture Site stands at 34.1900 N, 116.4981 E in Yongcheng City, Shangqiu City. Mangdangshan Han Dynasty Ritual Architecture Site lies in Henan Province, within Shangqiu City and Yongcheng City. Mangdangshan Han Dynasty Ritual Architecture Site joined the national list in 2013 near Shangqiu City. Records for Mangdangshan Han Dynasty Ritual Architecture Site place it in Yongcheng City, Shangqiu City.
+Mangdangshan Han Dynasty Ritual Architecture Site belongs to the Han site group of Yongcheng City. Mangdangshan Han Dynasty Ritual Architecture Site lies in Henan Province, within Shangqiu City and Yongcheng City. Mangdangshan Han Dynasty Ritual Architecture Site joined the national list in 2013 near Shangqiu City. Records for Mangdangshan Han Dynasty Ritual Architecture Site place it in Yongcheng City, Shangqiu City.
 
 ## History
 Mangdangshan Han Dynasty Ritual Architecture Site in Yongcheng City spans the Han era. Mangdangshan Han Dynasty Ritual Architecture Site is recorded as Han site in Yongcheng City.
 
 ## Architecture
-At 34.1900 N, 116.4981 E, Mangdangshan Han Dynasty Ritual Architecture Site shows site form.
+Mangdangshan Han Dynasty Ritual Architecture Site shows Han site form in Yongcheng City. Mangdangshan Han Dynasty Ritual Architecture Site carries Ancestral Hall heritage in Yongcheng City, Shangqiu City.
 
 ## Features
 Mangdangshan Han Dynasty Ritual Architecture Site adds a Han site case to Shangqiu City.

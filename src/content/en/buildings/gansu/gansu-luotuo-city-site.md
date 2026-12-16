@@ -26,13 +26,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Luotuo City Site is a Han-Tang site in Gaotai County, Zhangye City, Gansu Province. Luotuo City Site belongs to the Han-Tang site group of Gaotai County. Luotuo City Site joined the national list in 1996 near Zhangye City. Luotuo City Site remains a site landmark in Gaotai County, Zhangye City. Luotuo City Site reflects Han-Tang building practice in Gaotai County.
+Luotuo City Site represents Archaeological Culture heritage in Gaotai County, Zhangye City. Luotuo City Site belongs to the Han-Tang site group of Gaotai County. Luotuo City Site joined the national list in 1996 near Zhangye City. Luotuo City Site remains a site landmark in Gaotai County, Zhangye City. Luotuo City Site reflects Han-Tang building practice in Gaotai County.
 
 ## History
 Luotuo City Site in Gaotai County spans the Han-Tang era. Luotuo City Site grew alongside Zhangye City and Gaotai County. Luotuo City Site shaped the Gaotai County landscape across the Han-Tang era. Luotuo City Site is recorded as Han-Tang site in Gaotai County. Records for Luotuo City Site place it in Gaotai County, Zhangye City.
 
 ## Architecture
-Luotuo City Site shows Han-Tang site features in Gaotai County. Luotuo City Site combines Archaeological Culture with Han-Tang site work in Gaotai County. Luotuo City Site reflects Han-Tang craft in Zhangye City and Gaotai County. Luotuo City Site and Zhangye City heritage groups share Archaeological Culture links. Luotuo City Site lies within Gansu Province at 39.3087 N, 99.6450 E.
+Luotuo City Site shows Han-Tang site features in Gaotai County. Luotuo City Site combines Archaeological Culture with Han-Tang site work in Gaotai County. Luotuo City Site reflects Han-Tang craft in Zhangye City and Gaotai County. Luotuo City Site and Zhangye City heritage groups share Archaeological Culture links. Luotuo City Site belongs to the Han-Tang site heritage of Gansu Province.
 
 ## Features
 Luotuo City Site stands as a Han-Tang site in Zhangye City. Luotuo City Site connects Archaeological Culture heritage with Zhangye City and Gaotai County. Study of Luotuo City Site links Archaeological Culture with Gaotai County history. Luotuo City Site carries Archaeological Culture heritage in Gaotai County, Zhangye City.

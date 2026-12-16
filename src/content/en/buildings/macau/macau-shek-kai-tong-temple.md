@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shek Kai Tong Temple is a Republic monument in Peninsula, Peninsula, Macau Special Administrative Region. Shek Kai Tong Temple is part of Church heritage in Peninsula. Shek Kai Tong Temple is protected under the national register listing from 1992 near Peninsula. Records for Shek Kai Tong Temple place it in Peninsula, Peninsula.
+Shek Kai Tong Temple represents Church heritage in Peninsula, Peninsula. Shek Kai Tong Temple is part of Church heritage in Peninsula. Shek Kai Tong Temple is protected under the national register listing from 1992 near Peninsula. Records for Shek Kai Tong Temple place it in Peninsula, Peninsula.
 
 ## History
 Shek Kai Tong Temple reflects Republic life in Peninsula. Shek Kai Tong Temple shaped the Peninsula landscape across the Republic era. Shek Kai Tong Temple remains a monument landmark in Peninsula, Peninsula.

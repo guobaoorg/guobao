@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zeelandia Remains (Fort Zeelandia City Wall and Buildings) represents Chinese Buddhism heritage in Tainan, Tainan. Zeelandia Remains (Fort Zeelandia City Wall and Buildings) lies in Taiwan Province, within Tainan and Tainan. Zeelandia Remains (Fort Zeelandia City Wall and Buildings) is listed among Tainan heritage sites. Zeelandia Remains (Fort Zeelandia City Wall and Buildings) carries Chinese Buddhism heritage in Tainan, Tainan.
+Zeelandia Remains (Fort Zeelandia City Wall and Buildings) is a Song-Qing site recorded in Tainan. Zeelandia Remains (Fort Zeelandia City Wall and Buildings) lies in Taiwan Province, within Tainan and Tainan. Zeelandia Remains (Fort Zeelandia City Wall and Buildings) is listed among Tainan heritage sites. Zeelandia Remains (Fort Zeelandia City Wall and Buildings) carries Chinese Buddhism heritage in Tainan, Tainan.
 
 ## History
 Records in Tainan document Zeelandia Remains (Fort Zeelandia City Wall and Buildings) and Tainan history. Zeelandia Remains (Fort Zeelandia City Wall and Buildings) is recorded as Song-Qing site in Tainan.

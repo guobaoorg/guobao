@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Northeast Fortress of Japanese Invaders represents Revolutionary Site heritage in Dongning County, Mudanjiang City. Northeast Fortress of Japanese Invaders belongs to the 1934—1945 landmark group of Dongning County. Northeast Fortress of Japanese Invaders joined the national list in 2006 near Mudanjiang City. Records for Northeast Fortress of Japanese Invaders place it in Dongning County, Mudanjiang City.
+Northeast Fortress of Japanese Invaders is a 1934—1945 landmark recorded in Mudanjiang City. Northeast Fortress of Japanese Invaders belongs to the 1934—1945 landmark group of Dongning County. Northeast Fortress of Japanese Invaders joined the national list in 2006 near Mudanjiang City. Records for Northeast Fortress of Japanese Invaders place it in Dongning County, Mudanjiang City.
 
 ## History
 Northeast Fortress of Japanese Invaders has 1934—1945 origins in Mudanjiang City. Northeast Fortress of Japanese Invaders grew alongside Mudanjiang City and Dongning County.

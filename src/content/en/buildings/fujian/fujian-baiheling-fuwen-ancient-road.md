@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Baiheling Fuwen Ancient Road stands at 26.6485 N, 119.5034 E in Jiaocheng District, Ningde City. Baiheling Fuwen Ancient Road is part of Post Roads heritage in Ningde City. Baiheling Fuwen Ancient Road joined the national list in 2019 near Ningde City. Baiheling Fuwen Ancient Road and Ningde City heritage groups share Post Roads links.
+Baiheling Fuwen Ancient Road belongs to the Southern Song site group of Jiaocheng District. Baiheling Fuwen Ancient Road is part of Post Roads heritage in Ningde City. Baiheling Fuwen Ancient Road joined the national list in 2019 near Ningde City. Baiheling Fuwen Ancient Road and Ningde City heritage groups share Post Roads links.
 
 ## History
 Archives in Ningde City link Baiheling Fuwen Ancient Road to Jiaocheng District. Local records place Baiheling Fuwen Ancient Road within Jiaocheng District history. Baiheling Fuwen Ancient Road remains a site landmark in Jiaocheng District, Ningde City.

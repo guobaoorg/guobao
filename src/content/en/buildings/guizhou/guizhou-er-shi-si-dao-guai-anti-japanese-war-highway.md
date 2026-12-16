@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-"Er Shi Si Dao Guai" Anti Japanese War Highway represents Red Tourism heritage in Qinglong County, Qianxinan Buyei and Miao Autonomous Prefecture. "Er Shi Si Dao Guai" Anti Japanese War Highway preserves Red Tourism features in Qinglong County. "Er Shi Si Dao Guai" Anti Japanese War Highway joined the national list in 2006 near Qianxinan Buyei and Miao Autonomous Prefecture. "Er Shi Si Dao Guai" Anti Japanese War Highway lies within Guizhou Province at 25.8218 N, 105.2012 E.
+"Er Shi Si Dao Guai" Anti Japanese War Highway is a 1936 landmark recorded in Qianxinan Buyei and Miao Autonomous Prefecture. "Er Shi Si Dao Guai" Anti Japanese War Highway preserves Red Tourism features in Qinglong County. "Er Shi Si Dao Guai" Anti Japanese War Highway joined the national list in 2006 near Qianxinan Buyei and Miao Autonomous Prefecture. "Er Shi Si Dao Guai" Anti Japanese War Highway belongs to the 1936 landmark heritage of Guizhou Province.
 
 ## History
 Archives in Qianxinan Buyei and Miao Autonomous Prefecture link "Er Shi Si Dao Guai" Anti Japanese War Highway to Qinglong County.

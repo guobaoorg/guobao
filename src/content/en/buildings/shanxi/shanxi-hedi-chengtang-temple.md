@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Hedi Chengtang Temple represents Temples heritage in Zezhou County, Jincheng City. Hedi Chengtang Temple is part of Temples heritage in Jincheng City. Hedi Chengtang Temple joined the national list in 2013 near Jincheng City. Hedi Chengtang Temple is recorded as Song-Qing building in Zezhou County.
+Hedi Chengtang Temple is a Song-Qing building recorded in Jincheng City. Hedi Chengtang Temple is part of Temples heritage in Jincheng City. Hedi Chengtang Temple joined the national list in 2013 near Jincheng City. Hedi Chengtang Temple is recorded as Song-Qing building in Zezhou County.
 
 ## History
 Hedi Chengtang Temple has Song-Qing origins in Jincheng City. Hedi Chengtang Temple shaped the Zezhou County landscape across the Song-Qing era. Hedi Chengtang Temple reflects Song-Qing building practice in Zezhou County.

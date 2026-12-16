@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Da Zhi Peng Family Stone Carvings stands at 27.3585 N, 114.4439 E in Anfu County, Ji'an City. Da Zhi Peng Family Stone Carvings preserves Stone Carving features in Anfu County. Da Zhi Peng Family Stone Carvings joined the national list in 2006 near Ji'an City. Da Zhi Peng Family Stone Carvings carries Stone Carving heritage in Anfu County, Ji'an City.
+Da Zhi Peng Family Stone Carvings belongs to the Ming grotto group of Anfu County. Da Zhi Peng Family Stone Carvings preserves Stone Carving features in Anfu County. Da Zhi Peng Family Stone Carvings joined the national list in 2006 near Ji'an City. Da Zhi Peng Family Stone Carvings carries Stone Carving heritage in Anfu County, Ji'an City.
 
 ## History
 Da Zhi Peng Family Stone Carvings has Ming origins in Ji'an City. Da Zhi Peng Family Stone Carvings grew alongside Ji'an City and Anfu County. Da Zhi Peng Family Stone Carvings is recorded as Ming grotto in Anfu County.

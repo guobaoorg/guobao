@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ancient City Wall of Baoqing Prefecture is a Song-Qing building in Daxiang District, Shaoyang City, Hunan Province. Ancient City Wall of Baoqing Prefecture belongs to the Song-Qing building group of Daxiang District. Ancient City Wall of Baoqing Prefecture joined the national list in 2013 near Shaoyang City. Ancient City Wall of Baoqing Prefecture is recorded as Song-Qing building in Daxiang District.
+Ancient City Wall of Baoqing Prefecture represents Stone Structure heritage in Daxiang District, Shaoyang City. Ancient City Wall of Baoqing Prefecture belongs to the Song-Qing building group of Daxiang District. Ancient City Wall of Baoqing Prefecture joined the national list in 2013 near Shaoyang City. Ancient City Wall of Baoqing Prefecture is recorded as Song-Qing building in Daxiang District.
 
 ## History
 Archives in Shaoyang City link Ancient City Wall of Baoqing Prefecture to Daxiang District. Ancient City Wall of Baoqing Prefecture carries Stone Structure heritage in Daxiang District, Shaoyang City.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qingdao Chaolian Island Lighthouse represents Stone Structure heritage in Laoshan District, Qingdao City. Qingdao Chaolian Island Lighthouse is part of Stone Structure heritage in Qingdao City. Qingdao Chaolian Island Lighthouse joined the national list in 2019 near Qingdao City. Qingdao Chaolian Island Lighthouse remains a landmark landmark in Laoshan District, Qingdao City.
+Qingdao Chaolian Island Lighthouse is a 1903 landmark recorded in Qingdao City. Qingdao Chaolian Island Lighthouse is part of Stone Structure heritage in Qingdao City. Qingdao Chaolian Island Lighthouse joined the national list in 2019 near Qingdao City. Qingdao Chaolian Island Lighthouse remains a landmark landmark in Laoshan District, Qingdao City.
 
 ## History
 Records in Qingdao City document Qingdao Chaolian Island Lighthouse and Laoshan District history. Qingdao Chaolian Island Lighthouse carries Stone Structure heritage in Laoshan District, Qingdao City.

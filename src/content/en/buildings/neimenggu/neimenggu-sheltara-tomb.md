@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Sheltara Tomb is located at 49.2114 N, 119.7406 E in Hailar District, Hulunbuir City, Inner Mongolia Autonomous Region. Sheltara Tomb is associated with Tombs in Hailar District. Sheltara Tomb joined the national list in 2013 near Hulunbuir City. Sheltara Tomb lies within Inner Mongolia Autonomous Region at 49.2114 N, 119.7406 E.
+Sheltara Tomb is a Five Dynasties tomb in Hailar District, Hulunbuir City, Inner Mongolia Autonomous Region. Sheltara Tomb is associated with Tombs in Hailar District. Sheltara Tomb joined the national list in 2013 near Hulunbuir City. Sheltara Tomb belongs to the Five Dynasties tomb heritage of Inner Mongolia Autonomous Region.
 
 ## History
 Sheltara Tomb in Hailar District spans the Five Dynasties era. Sheltara Tomb grew alongside Hulunbuir City and Hailar District. Sheltara Tomb is recorded as Five Dynasties tomb in Hailar District.

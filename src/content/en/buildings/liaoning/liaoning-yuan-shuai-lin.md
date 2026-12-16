@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yuan Shuai Lin is a Republic landmark in Fushun County, Fushun City, Liaoning Province. Yuan Shuai Lin preserves Celebrity Tomb features in Fushun County. Yuan Shuai Lin joined the national list in 2013 near Fushun City. Yuan Shuai Lin and Fushun City heritage groups share Celebrity Tomb links.
+Yuan Shuai Lin represents Celebrity Tomb heritage in Fushun County, Fushun City. Yuan Shuai Lin preserves Celebrity Tomb features in Fushun County. Yuan Shuai Lin joined the national list in 2013 near Fushun City. Yuan Shuai Lin and Fushun City heritage groups share Celebrity Tomb links.
 
 ## History
 Archives in Fushun City link Yuan Shuai Lin to Fushun County. Yuan Shuai Lin shaped the Fushun County landscape across the Republic era. Yuan Shuai Lin is recorded as Republic landmark in Fushun County.

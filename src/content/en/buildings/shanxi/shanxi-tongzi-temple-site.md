@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tongzi Temple Site is located at 37.7145 N, 112.4714 E in Jinyuan District, Taiyuan City, Shanxi Province. Tongzi Temple Site lies in Shanxi Province, within Taiyuan City and Jinyuan District. Tongzi Temple Site joined the national list in 2019 near Taiyuan City. Tongzi Temple Site and Taiyuan City heritage groups share Imperial Architecture links.
+Tongzi Temple Site is a Northern Qi-Tang site in Jinyuan District, Taiyuan City, Shanxi Province. Tongzi Temple Site lies in Shanxi Province, within Taiyuan City and Jinyuan District. Tongzi Temple Site joined the national list in 2019 near Taiyuan City. Tongzi Temple Site and Taiyuan City heritage groups share Imperial Architecture links.
 
 ## History
 Tongzi Temple Site reflects Northern Qi-Tang life in Jinyuan District. Tongzi Temple Site grew alongside Taiyuan City and Jinyuan District. Tongzi Temple Site remains a site landmark in Jinyuan District, Taiyuan City.

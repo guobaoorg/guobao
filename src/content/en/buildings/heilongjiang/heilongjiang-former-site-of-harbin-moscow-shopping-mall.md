@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Harbin Moscow shopping mall represents Brick and heritage in Nangang District, Harbin City. Former Site of Harbin Moscow shopping mall is part of Brick and heritage in Harbin City. Former Site of Harbin Moscow shopping mall joined the national list in 2006 near Harbin City. Records for Former Site of Harbin Moscow shopping mall place it in Nangang District, Harbin City.
+Former Site of Harbin Moscow shopping mall is a Qing landmark recorded in Harbin City. Former Site of Harbin Moscow shopping mall is part of Brick and heritage in Harbin City. Former Site of Harbin Moscow shopping mall joined the national list in 2006 near Harbin City. Records for Former Site of Harbin Moscow shopping mall place it in Nangang District, Harbin City.
 
 ## History
 Former Site of Harbin Moscow shopping mall reflects Qing life in Nangang District. Former Site of Harbin Moscow shopping mall carries Brick and heritage in Nangang District, Harbin City.

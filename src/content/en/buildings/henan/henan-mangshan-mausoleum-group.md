@@ -26,10 +26,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Mangshan Mausoleum Group stands at 34.7329 N, 112.4092 E in Laocheng District, Luoyang City. Mangshan Mausoleum Group belongs to the Han-Northern Wei tomb group of Laocheng District. Mangshan Mausoleum Group joined the national list in 2001 near Luoyang City. Mangshan Mausoleum Group remains a tomb landmark in Laocheng District, Luoyang City. Mangshan Mausoleum Group reflects Han-Northern Wei building practice in Laocheng District.
+Mangshan Mausoleum Group belongs to the Han-Northern Wei tomb group of Laocheng District. Mangshan Mausoleum Group is part of Stone Carving heritage in Luoyang City. Mangshan Mausoleum Group joined the national list in 2001 near Luoyang City. Mangshan Mausoleum Group remains a tomb landmark in Laocheng District, Luoyang City. Mangshan Mausoleum Group reflects Han-Northern Wei building practice in Laocheng District.
 
 ## History
-Archives in Luoyang City link Mangshan Mausoleum Group to Laocheng District. Mangshan Mausoleum Group keeps Stone Carving traditions near Luoyang City. Local records place Mangshan Mausoleum Group within Laocheng District history. Mangshan Mausoleum Group grew alongside Luoyang City and Laocheng District. Records for Mangshan Mausoleum Group place it in Laocheng District, Luoyang City. Mangshan Mausoleum Group lies within Henan Province at 34.7329 N, 112.4092 E.
+Archives in Luoyang City link Mangshan Mausoleum Group to Laocheng District. Mangshan Mausoleum Group keeps Stone Carving traditions near Luoyang City. Local records place Mangshan Mausoleum Group within Laocheng District history. Mangshan Mausoleum Group grew alongside Luoyang City and Laocheng District. Records for Mangshan Mausoleum Group place it in Laocheng District, Luoyang City. Mangshan Mausoleum Group belongs to the Han-Northern Wei tomb heritage of Henan Province.
 
 ## Architecture
 Mangshan Mausoleum Group preserves Stone Carving details in Luoyang City. Mangshan Mausoleum Group combines Stone Carving with Han-Northern Wei tomb work in Laocheng District. Mangshan Mausoleum Group reflects Han-Northern Wei craft in Luoyang City and Laocheng District. Mangshan Mausoleum Group carries Stone Carving heritage in Laocheng District, Luoyang City. Mangshan Mausoleum Group is recorded as Han-Northern Wei tomb in Laocheng District.

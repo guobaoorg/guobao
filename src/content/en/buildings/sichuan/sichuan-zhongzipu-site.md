@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhongzipu Site is a Neolithic site in Chaotian District, Guangyuan City, Sichuan Province. Zhongzipu Site is part of Yangshao heritage in Guangyuan City. Zhongzipu Site joined the national list in 2019 near Guangyuan City. Zhongzipu Site remains a site landmark in Chaotian District, Guangyuan City.
+Zhongzipu Site represents Yangshao heritage in Chaotian District, Guangyuan City. Zhongzipu Site is part of Yangshao heritage in Guangyuan City. Zhongzipu Site joined the national list in 2019 near Guangyuan City. Zhongzipu Site remains a site landmark in Chaotian District, Guangyuan City.
 
 ## History
 Archives in Guangyuan City link Zhongzipu Site to Chaotian District. Local records place Zhongzipu Site within Chaotian District history. Records for Zhongzipu Site place it in Chaotian District, Guangyuan City.

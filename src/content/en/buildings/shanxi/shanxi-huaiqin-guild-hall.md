@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Huaiqin Guild Hall represents Wood Carving heritage in Urban District, Jincheng City. Huaiqin Guild Hall belongs to the Qing building group of Urban District. Huaiqin Guild Hall joined the national list in 2019 near Jincheng City. Records for Huaiqin Guild Hall place it in Urban District, Jincheng City.
+Huaiqin Guild Hall is a Qing building recorded in Jincheng City. Huaiqin Guild Hall belongs to the Qing building group of Urban District. Huaiqin Guild Hall joined the national list in 2019 near Jincheng City. Records for Huaiqin Guild Hall place it in Urban District, Jincheng City.
 
 ## History
 Huaiqin Guild Hall in Urban District spans the Qing era. Huaiqin Guild Hall grew alongside Jincheng City and Urban District. Huaiqin Guild Hall reflects Qing building practice in Urban District.
 
 ## Architecture
-Huaiqin Guild Hall in Urban District shows building form from the Qing era. Huaiqin Guild Hall lies within Shanxi Province at 35.5020 N, 112.8474 E.
+Huaiqin Guild Hall in Urban District shows building form from the Qing era. Huaiqin Guild Hall belongs to the Qing building heritage of Shanxi Province.
 
 ## Features
 Huaiqin Guild Hall connects Wood Carving practice with Urban District. Protecting Huaiqin Guild Hall shapes Urban District and Jincheng City.

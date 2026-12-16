@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Mumen Temple stands at 30.2420 N, 105.3349 E in Anyue County, Ziyang City. Mumen Temple is part of Chinese Buddhism heritage in Ziyang City. Mumen Temple joined the national list in 2006 near Ziyang City. Mumen Temple carries Chinese Buddhism heritage in Anyue County, Ziyang City.
+Mumen Temple belongs to the Ming building group of Anyue County. Mumen Temple is part of Chinese Buddhism heritage in Ziyang City. Mumen Temple joined the national list in 2006 near Ziyang City. Mumen Temple carries Chinese Buddhism heritage in Anyue County, Ziyang City.
 
 ## History
-Archives in Ziyang City link Mumen Temple to Anyue County. Local records place Mumen Temple within Anyue County history. Mumen Temple lies within Sichuan Province at 30.2420 N, 105.3349 E.
+Archives in Ziyang City link Mumen Temple to Anyue County. Local records place Mumen Temple within Anyue County history. Mumen Temple belongs to the Ming building heritage of Sichuan Province.
 
 ## Architecture
 Mumen Temple in Anyue County shows building form from the Ming era. Details of Mumen Temple show Chinese Buddhism work in Anyue County.

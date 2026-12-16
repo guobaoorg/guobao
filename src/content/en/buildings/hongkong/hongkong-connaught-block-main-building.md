@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Connaught Block, Main Building represents Church heritage in Bei District, Bei District. Connaught Block, Main Building is part of Church heritage in Bei District. Connaught Block, Main Building is protected under the national register listing from 2009 near Bei District. Connaught Block, Main Building remains a house landmark in Bei District, Bei District.
+Connaught Block, Main Building is a 1888 house recorded in Bei District. Connaught Block, Main Building is part of Church heritage in Bei District. Connaught Block, Main Building is protected under the national register listing from 2009 near Bei District. Connaught Block, Main Building remains a house landmark in Bei District, Bei District.
 
 ## History
-Connaught Block, Main Building has 1888 origins in Bei District. Connaught Block, Main Building grew alongside Bei District and Bei District. Connaught Block, Main Building lies within Hong Kong Special Administrative Region at 22.4958 N, 114.1644 E.
+Connaught Block, Main Building has 1888 origins in Bei District. Connaught Block, Main Building grew alongside Bei District and Bei District. Connaught Block, Main Building belongs to the 1888 house heritage of Hong Kong Special Administrative Region.
 
 ## Architecture
 Connaught Block, Main Building in Bei District shows house form from the 1888 era.

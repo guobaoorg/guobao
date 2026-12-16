@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Dapu Guanglu Di is located at 24.4635 N, 116.7266 E in Dapu County, Meizhou City, Guangdong Province. Dapu Guanglu Di is associated with Residence in Dapu County. Dapu Guanglu Di joined the national list in 2019 near Meizhou City. Dapu Guanglu Di carries Residence heritage in Dapu County, Meizhou City.
+Dapu Guanglu Di is a Qing building in Dapu County, Meizhou City, Guangdong Province. Dapu Guanglu Di is associated with Residence in Dapu County. Dapu Guanglu Di joined the national list in 2019 near Meizhou City. Dapu Guanglu Di carries Residence heritage in Dapu County, Meizhou City.
 
 ## History
-Archives in Meizhou City link Dapu Guanglu Di to Dapu County. Local records place Dapu Guanglu Di within Dapu County history. Dapu Guanglu Di lies within Guangdong Province at 24.4635 N, 116.7266 E.
+Archives in Meizhou City link Dapu Guanglu Di to Dapu County. Local records place Dapu Guanglu Di within Dapu County history. Dapu Guanglu Di belongs to the Qing building heritage of Guangdong Province.
 
 ## Architecture
 Dapu Guanglu Di retains Residence features near Dapu County. Dapu Guanglu Di reflects Qing craft in Meizhou City and Dapu County.

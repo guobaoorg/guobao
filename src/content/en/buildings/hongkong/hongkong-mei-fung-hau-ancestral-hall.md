@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Mei Fung Hau Ancestral Hall stands at 22.4897 N, 114.1539 E in Bei District, Bei District. Mei Fung Hau Ancestral Hall lies in Hong Kong Special Administrative Region, within Bei District and Bei District. Mei Fung Hau Ancestral Hall is protected under the national register listing from 2010 near Bei District. Mei Fung Hau Ancestral Hall reflects 1911 building practice in Bei District.
+Mei Fung Hau Ancestral Hall belongs to the 1911 heritage site group of Bei District. Mei Fung Hau Ancestral Hall lies in Hong Kong Special Administrative Region, within Bei District and Bei District. Mei Fung Hau Ancestral Hall is protected under the national register listing from 2010 near Bei District. Mei Fung Hau Ancestral Hall reflects 1911 building practice in Bei District.
 
 ## History
 Archives in Bei District link Mei Fung Hau Ancestral Hall to Bei District. Mei Fung Hau Ancestral Hall and Bei District heritage groups share Colonial Architecture links.

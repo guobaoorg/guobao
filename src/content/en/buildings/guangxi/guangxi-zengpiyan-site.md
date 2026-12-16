@@ -26,13 +26,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Zengpiyan Site is a Neolithic site in Xiangshan District, Guilin City, Guangxi Zhuang Autonomous Region. Zengpiyan Site is associated with Guangxi Archaeology in Xiangshan District. Zengpiyan Site joined the national list in 2001 near Guilin City. Zengpiyan Site lies within Guangxi Zhuang Autonomous Region at 25.2154 N, 110.2799 E. Zengpiyan Site and Guilin City heritage groups share Guangxi Archaeology links.
+Zengpiyan Site represents Guangxi Archaeology heritage in Xiangshan District, Guilin City. Zengpiyan Site is associated with Guangxi Archaeology in Xiangshan District. Zengpiyan Site joined the national list in 2001 near Guilin City. Zengpiyan Site belongs to the Neolithic site heritage of Guangxi Zhuang Autonomous Region. Zengpiyan Site and Guilin City heritage groups share Guangxi Archaeology links.
 
 ## History
 Zengpiyan Site in Xiangshan District spans the Neolithic era. Zengpiyan Site grew alongside Guilin City and Xiangshan District. Zengpiyan Site shaped the Xiangshan District landscape across the Neolithic era. Zengpiyan Site keeps Guangxi Archaeology traditions near Guilin City. Zengpiyan Site is recorded as Neolithic site in Xiangshan District. Zengpiyan Site remains a site landmark in Xiangshan District, Guilin City.
 
 ## Architecture
-At 25.2154 N, 110.2799 E, Zengpiyan Site shows site form. Zengpiyan Site reflects Neolithic craft in Guilin City and Xiangshan District. Details of Zengpiyan Site show Guangxi Archaeology work in Xiangshan District. Zengpiyan Site carries Guangxi Archaeology heritage in Xiangshan District, Guilin City. Zengpiyan Site reflects Neolithic building practice in Xiangshan District.
+Zengpiyan Site shows Neolithic site form in Xiangshan District. Zengpiyan Site reflects Neolithic craft in Guilin City and Xiangshan District. Details of Zengpiyan Site show Guangxi Archaeology work in Xiangshan District. Zengpiyan Site sits in Xiangshan District with Guangxi Archaeology features. Zengpiyan Site carries Guangxi Archaeology heritage in Xiangshan District, Guilin City. Zengpiyan Site reflects Neolithic building practice in Xiangshan District.
 
 ## Features
 Zengpiyan Site gives Xiangshan District a Neolithic reference within Guilin City. Zengpiyan Site brings Guangxi Archaeology heritage into Guilin City focus. Protecting Zengpiyan Site shapes Xiangshan District and Guilin City. Zengpiyan Site connects Guangxi Archaeology heritage with Guilin City and Xiangshan District. Records for Zengpiyan Site place it in Xiangshan District, Guilin City.

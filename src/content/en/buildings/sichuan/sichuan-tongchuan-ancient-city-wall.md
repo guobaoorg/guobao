@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tongchuan Ancient City Wall is located at 31.0919 N, 105.0904 E in Santai County, Mianyang City, Sichuan Province. Tongchuan Ancient City Wall preserves Military Site features in Santai County. Tongchuan Ancient City Wall joined the national list in 2013 near Mianyang City. Records for Tongchuan Ancient City Wall place it in Santai County, Mianyang City.
+Tongchuan Ancient City Wall is a Ming-Qing building in Santai County, Mianyang City, Sichuan Province. Tongchuan Ancient City Wall preserves Military Site features in Santai County. Tongchuan Ancient City Wall joined the national list in 2013 near Mianyang City. Records for Tongchuan Ancient City Wall place it in Santai County, Mianyang City.
 
 ## History
 Records in Mianyang City document Tongchuan Ancient City Wall and Santai County history. Tongchuan Ancient City Wall carries Military Site heritage in Santai County, Mianyang City.

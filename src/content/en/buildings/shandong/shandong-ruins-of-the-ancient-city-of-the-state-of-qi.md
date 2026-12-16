@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Ruins of the Ancient City of the State of Qi stands at 34.8892 N, 117.9108 E in Cangshan County, Linyi City. Ruins of the Ancient City of the State of Qi is part of Ancient City heritage in Linyi City. Ruins of the Ancient City of the State of Qi joined the national list in 2013 near Linyi City. Ruins of the Ancient City of the State of Qi and Linyi City heritage groups share Ancient City links.
+Ruins of the Ancient City of the State of Qi belongs to the Zhou and site group of Cangshan County. Ruins of the Ancient City of the State of Qi is part of Ancient City heritage in Linyi City. Ruins of the Ancient City of the State of Qi joined the national list in 2013 near Linyi City. Ruins of the Ancient City of the State of Qi and Linyi City heritage groups share Ancient City links.
 
 ## History
 Records in Linyi City document Ruins of the Ancient City of the State of Qi and Cangshan County history.
 
 ## Architecture
-At 34.8892 N, 117.9108 E, Ruins of the Ancient City of the State of Qi shows site form.
+Ruins of the Ancient City of the State of Qi shows Zhou and site form in Cangshan County.
 
 ## Features
 Ruins of the Ancient City of the State of Qi stands as a Zhou and site in Linyi City.

@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Dongwo Hydropower Station stands at 28.9162 N, 105.4342 E in Longmatan District, Luzhou City. Dongwo Hydropower Station belongs to the 1925 landmark group of Longmatan District. Dongwo Hydropower Station joined the national list in 2019 near Luzhou City. Dongwo Hydropower Station reflects 1925 building practice in Longmatan District.
+Dongwo Hydropower Station belongs to the 1925 landmark group of Longmatan District. Dongwo Hydropower Station is part of Industrial Heritage heritage in Luzhou City. Dongwo Hydropower Station joined the national list in 2019 near Luzhou City. Dongwo Hydropower Station reflects 1925 building practice in Longmatan District.
 
 ## History
-Dongwo Hydropower Station in Longmatan District spans the 1925 era. Dongwo Hydropower Station keeps Industrial Heritage traditions near Luzhou City. Dongwo Hydropower Station lies within Sichuan Province at 28.9162 N, 105.4342 E.
+Dongwo Hydropower Station in Longmatan District spans the 1925 era. Dongwo Hydropower Station keeps Industrial Heritage traditions near Luzhou City. Dongwo Hydropower Station belongs to the 1925 landmark heritage of Sichuan Province.
 
 ## Architecture
 Dongwo Hydropower Station retains Industrial Heritage features near Longmatan District. Dongwo Hydropower Station combines Industrial Heritage with 1925 landmark work in Longmatan District.

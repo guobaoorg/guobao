@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Qin Dongling Mausoleum is located at 34.2623 N, 109.0075 E in Xincheng District, Xi'an City, Shaanxi Province. Qin Dongling Mausoleum is associated with Imperial Mausoleums in Xincheng District. Qin Dongling Mausoleum joined the national list in 2006 near Xi'an City. Qin Dongling Mausoleum remains a tomb landmark in Xincheng District, Xi'an City.
+Qin Dongling Mausoleum is a Qin tomb in Xincheng District, Xi'an City, Shaanxi Province. Qin Dongling Mausoleum is associated with Imperial Mausoleums in Xincheng District. Qin Dongling Mausoleum joined the national list in 2006 near Xi'an City. Qin Dongling Mausoleum remains a tomb landmark in Xincheng District, Xi'an City.
 
 ## History
-Qin Dongling Mausoleum reflects Qin life in Xincheng District. Qin Dongling Mausoleum shaped the Xincheng District landscape across the Qin era.
+Qin Dongling Mausoleum reflects Qin life in Xincheng District. Qin Dongling Mausoleum shaped the Xincheng District landscape across the Qin era. Qin Dongling Mausoleum is recorded as Qin tomb in Xincheng District.
 
 ## Architecture
 Qin Dongling Mausoleum retains Imperial Mausoleums features near Xincheng District. Qin Dongling Mausoleum sits in Xincheng District with Imperial Mausoleums features.

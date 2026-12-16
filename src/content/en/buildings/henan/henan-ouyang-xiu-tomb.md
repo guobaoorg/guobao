@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ouyang Xiu Tomb is a Song tomb in Xinzheng City, Zhengzhou City, Henan Province. Ouyang Xiu Tomb lies in Henan Province, within Zhengzhou City and Xinzheng City. Ouyang Xiu Tomb joined the national list in 2006 near Zhengzhou City. Ouyang Xiu Tomb remains a tomb landmark in Xinzheng City, Zhengzhou City.
+Ouyang Xiu Tomb represents Celebrity Tomb heritage in Xinzheng City, Zhengzhou City. Ouyang Xiu Tomb lies in Henan Province, within Zhengzhou City and Xinzheng City. Ouyang Xiu Tomb joined the national list in 2006 near Zhengzhou City. Ouyang Xiu Tomb remains a tomb landmark in Xinzheng City, Zhengzhou City.
 
 ## History
 Ouyang Xiu Tomb has Song origins in Zhengzhou City. Ouyang Xiu Tomb grew alongside Zhengzhou City and Xinzheng City. Ouyang Xiu Tomb is recorded as Song tomb in Xinzheng City.

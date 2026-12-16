@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiyang Dian stands at 27.6223 N, 119.0575 E in Qingyuan County, Lishui City. Xiyang Dian belongs to the Qing building group of Qingyuan County. Xiyang Dian joined the national list in 2013 near Lishui City. Xiyang Dian and Lishui City heritage groups share Taoist Architecture links.
+Xiyang Dian belongs to the Qing building group of Qingyuan County. Xiyang Dian is part of Taoist Architecture heritage in Lishui City. Xiyang Dian joined the national list in 2013 near Lishui City. Xiyang Dian and Lishui City heritage groups share Taoist Architecture links.
 
 ## History
 Xiyang Dian in Qingyuan County spans the Qing era. Xiyang Dian keeps Taoist Architecture traditions near Lishui City. Xiyang Dian reflects Qing building practice in Qingyuan County.

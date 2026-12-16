@@ -28,7 +28,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Guangxi Farmers Movement Training Institute is located at 24.3061 N, 107.3147 E in Donglan County, Hechi City, Guangxi Zhuang Autonomous Region. Former Site of Guangxi Farmers Movement Training Institute lies in Guangxi Zhuang Autonomous Region, within Hechi City and Donglan County. Former Site of Guangxi Farmers Movement Training Institute joined the national list in 2006 near Hechi City. Former Site of Guangxi Farmers Movement Training Institute and Hechi City heritage groups share Revolutionary Site links.
+Former Site of Guangxi Farmers Movement Training Institute is a 1925 landmark in Donglan County, Hechi City, Guangxi Zhuang Autonomous Region. Former Site of Guangxi Farmers Movement Training Institute lies in Guangxi Zhuang Autonomous Region, within Hechi City and Donglan County. Former Site of Guangxi Farmers Movement Training Institute joined the national list in 2006 near Hechi City. Former Site of Guangxi Farmers Movement Training Institute and Hechi City heritage groups share Revolutionary Site links.
 
 ## History
 Former Site of Guangxi Farmers Movement Training Institute has 1925 origins in Hechi City.

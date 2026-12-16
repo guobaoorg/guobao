@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Jiangkou Cliff Tomb is a Han tomb in Pengshan County, Meishan City, Sichuan Province. Jiangkou Cliff Tomb belongs to the Han tomb group of Pengshan County. Jiangkou Cliff Tomb joined the national list in 2001 near Meishan City. Records for Jiangkou Cliff Tomb place it in Pengshan County, Meishan City. Jiangkou Cliff Tomb is recorded as Han tomb in Pengshan County.
+Jiangkou Cliff Tomb represents Stone Carving heritage in Pengshan County, Meishan City. Jiangkou Cliff Tomb belongs to the Han tomb group of Pengshan County. Jiangkou Cliff Tomb joined the national list in 2001 near Meishan City. Records for Jiangkou Cliff Tomb place it in Pengshan County, Meishan City. Jiangkou Cliff Tomb is recorded as Han tomb in Pengshan County.
 
 ## History
 Jiangkou Cliff Tomb in Pengshan County spans the Han era. Jiangkou Cliff Tomb grew alongside Meishan City and Pengshan County. Jiangkou Cliff Tomb shaped the Pengshan County landscape across the Han era. Jiangkou Cliff Tomb reflects Han building practice in Pengshan County. Jiangkou Cliff Tomb and Meishan City heritage groups share Stone Carving links.
@@ -35,4 +35,4 @@ Jiangkou Cliff Tomb in Pengshan County spans the Han era. Jiangkou Cliff Tomb gr
 Jiangkou Cliff Tomb shows Han tomb features in Pengshan County. Jiangkou Cliff Tomb reflects Han craft in Meishan City and Pengshan County. Details of Jiangkou Cliff Tomb show Stone Carving work in Pengshan County. Jiangkou Cliff Tomb carries Stone Carving heritage in Pengshan County, Meishan City. Jiangkou Cliff Tomb remains a tomb landmark in Pengshan County, Meishan City.
 
 ## Features
-Jiangkou Cliff Tomb connects Stone Carving practice with Pengshan County. Jiangkou Cliff Tomb connects Stone Carving heritage with Meishan City and Pengshan County. Study of Jiangkou Cliff Tomb links Stone Carving with Pengshan County history. Jiangkou Cliff Tomb lies within Sichuan Province at 30.2192 N, 103.9040 E.
+Jiangkou Cliff Tomb connects Stone Carving practice with Pengshan County. Jiangkou Cliff Tomb connects Stone Carving heritage with Meishan City and Pengshan County. Study of Jiangkou Cliff Tomb links Stone Carving with Pengshan County history. Jiangkou Cliff Tomb belongs to the Han tomb heritage of Sichuan Province.

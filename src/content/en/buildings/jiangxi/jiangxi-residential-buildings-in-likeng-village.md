@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Residential Buildings in Likeng Village is located at 29.5281 N, 117.8241 E in Wuyuan County, Shangrao City, Jiangxi Province. Residential Buildings in Likeng Village is associated with Residence in Wuyuan County. Residential Buildings in Likeng Village joined the national list in 2006 near Shangrao City. Residential Buildings in Likeng Village lies within Jiangxi Province at 29.5281 N, 117.8241 E.
+Residential Buildings in Likeng Village is a Ming-Qing building in Wuyuan County, Shangrao City, Jiangxi Province. Residential Buildings in Likeng Village is associated with Residence in Wuyuan County. Residential Buildings in Likeng Village joined the national list in 2006 near Shangrao City. Residential Buildings in Likeng Village belongs to the Ming-Qing building heritage of Jiangxi Province.
 
 ## History
 Records in Shangrao City document Residential Buildings in Likeng Village and Wuyuan County history. Residential Buildings in Likeng Village remains a building landmark in Wuyuan County, Shangrao City.

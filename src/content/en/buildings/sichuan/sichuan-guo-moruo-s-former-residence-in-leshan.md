@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Guo Moruo's Former Residence in Leshan represents Celebrity Former heritage in Shawan District, Leshan City. Guo Moruo's Former Residence in Leshan is part of Celebrity Former heritage in Leshan City. Guo Moruo's Former Residence in Leshan joined the national list in 2006 near Leshan City. Guo Moruo's Former Residence in Leshan reflects Qing building practice in Shawan District.
+Guo Moruo's Former Residence in Leshan is a Qing landmark recorded in Leshan City. Guo Moruo's Former Residence in Leshan is part of Celebrity Former heritage in Leshan City. Guo Moruo's Former Residence in Leshan joined the national list in 2006 near Leshan City. Guo Moruo's Former Residence in Leshan reflects Qing building practice in Shawan District.
 
 ## History
 Records in Leshan City document Guo Moruo's Former Residence in Leshan and Shawan District history. Guo Moruo's Former Residence in Leshan carries Celebrity Former heritage in Shawan District, Leshan City.
 
 ## Architecture
-Guo Moruo's Former Residence in Leshan preserves Celebrity Former details in Leshan City. Guo Moruo's Former Residence in Leshan lies within Sichuan Province at 29.4147 N, 103.5454 E.
+Guo Moruo's Former Residence in Leshan preserves Celebrity Former details in Leshan City. Guo Moruo's Former Residence in Leshan belongs to the Qing landmark heritage of Sichuan Province.
 
 ## Features
 Guo Moruo's Former Residence in Leshan adds a Qing landmark case to Leshan City.

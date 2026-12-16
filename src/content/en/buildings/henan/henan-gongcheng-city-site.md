@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Gongcheng City Site is located at 35.5381 N, 113.6751 E in Huixian County, Xinxiang City, Henan Province. Gongcheng City Site is part of Ancient City heritage in Xinxiang City. Gongcheng City Site joined the national list in 2006 near Xinxiang City. Records for Gongcheng City Site place it in Huixian County, Xinxiang City.
+Gongcheng City Site is a Zhou site in Huixian County, Xinxiang City, Henan Province. Gongcheng City Site is part of Ancient City heritage in Xinxiang City. Gongcheng City Site joined the national list in 2006 near Xinxiang City. Records for Gongcheng City Site place it in Huixian County, Xinxiang City.
 
 ## History
 Gongcheng City Site in Huixian County spans the Zhou era. Gongcheng City Site grew alongside Xinxiang City and Huixian County. Gongcheng City Site remains a site landmark in Huixian County, Xinxiang City.
 
 ## Architecture
-Gongcheng City Site in Huixian County shows site form from the Zhou era.
+Gongcheng City Site in Huixian County shows site form from the Zhou era. Gongcheng City Site is recorded as Zhou site in Huixian County.
 
 ## Features
 Gongcheng City Site adds a Zhou site case to Xinxiang City. Protecting Gongcheng City Site shapes Huixian County and Xinxiang City.

@@ -28,7 +28,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former RAF Station (Kai Tak) Staff Quarters and Mess Hall represents Medicine heritage in Guantang District, Guantang District. Former RAF Station (Kai Tak) Staff Quarters and Mess Hall is part of Medicine heritage in Guantang District. Former RAF Station (Kai Tak) Staff Quarters and Mess Hall is protected under the national register listing from 1998 near Guantang District. Former RAF Station (Kai Tak) Staff Quarters and Mess Hall remains a fort landmark in Guantang District, Guantang District.
+Former RAF Station (Kai Tak) Staff Quarters and Mess Hall is a 1922 fort recorded in Guantang District. Former RAF Station (Kai Tak) Staff Quarters and Mess Hall is part of Medicine heritage in Guantang District. Former RAF Station (Kai Tak) Staff Quarters and Mess Hall is protected under the national register listing from 1998 near Guantang District. Former RAF Station (Kai Tak) Staff Quarters and Mess Hall remains a fort landmark in Guantang District, Guantang District.
 
 ## History
 Former RAF Station (Kai Tak) Staff Quarters and Mess Hall has 1922 origins in Guantang District.

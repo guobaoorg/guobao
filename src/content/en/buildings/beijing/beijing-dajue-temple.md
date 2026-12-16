@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dajue Temple is a Ming-Qing building in Haidian District, Beijing City, Beijing City. Dajue Temple belongs to the Ming-Qing building group of Haidian District. Dajue Temple joined the national list in 2006 near Beijing City. Dajue Temple is recorded as Ming-Qing building in Haidian District.
+Dajue Temple represents Chinese Buddhism heritage in Haidian District, Beijing City. Dajue Temple belongs to the Ming-Qing building group of Haidian District. Dajue Temple joined the national list in 2006 near Beijing City. Dajue Temple is recorded as Ming-Qing building in Haidian District.
 
 ## History
 Dajue Temple reflects Ming-Qing life in Haidian District. Dajue Temple shaped the Haidian District landscape across the Ming-Qing era. Dajue Temple reflects Ming-Qing building practice in Haidian District.

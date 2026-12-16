@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yandao City Site is a Han site in Yingjing County, Ya'an City, Sichuan Province. Yandao City Site preserves Cliff Inscriptions features in Yingjing County. Yandao City Site joined the national list in 2006 near Ya'an City. Yandao City Site remains a site landmark in Yingjing County, Ya'an City.
+Yandao City Site represents Cliff Inscriptions heritage in Yingjing County, Ya'an City. Yandao City Site preserves Cliff Inscriptions features in Yingjing County. Yandao City Site joined the national list in 2006 near Ya'an City. Yandao City Site remains a site landmark in Yingjing County, Ya'an City.
 
 ## History
 Yandao City Site reflects Han life in Yingjing County. Local records place Yandao City Site within Yingjing County history. Records for Yandao City Site place it in Yingjing County, Ya'an City.

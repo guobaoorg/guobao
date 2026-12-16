@@ -30,7 +30,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Memorial Monument to the Victory of the Anti Japanese War and the People's Liberation Monument is a 1947 landmark in Yuzhong District, Chongqing City, Chongqing City. Memorial Monument to the Victory of the Anti Japanese War and the People's Liberation Monument preserves Red Tourism features in Yuzhong District. Memorial Monument to the Victory of the Anti Japanese War and the People's Liberation Monument joined the national list in 2013 near Chongqing City.
+Memorial Monument to the Victory of the Anti Japanese War and the People's Liberation Monument represents Red Tourism heritage in Yuzhong District, Chongqing City. Memorial Monument to the Victory of the Anti Japanese War and the People's Liberation Monument preserves Red Tourism features in Yuzhong District. Memorial Monument to the Victory of the Anti Japanese War and the People's Liberation Monument joined the national list in 2013 near Chongqing City.
 
 ## History
 Memorial Monument to the Victory of the Anti Japanese War and the People's Liberation Monument has 1947 origins in Chongqing City.

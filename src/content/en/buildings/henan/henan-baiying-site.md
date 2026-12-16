@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Baiying Site stands at 35.9386 N, 114.4324 E in Tangyin County, Anyang City. Baiying Site is associated with Longshan Culture in Tangyin County. Baiying Site joined the national list in 2013 near Anyang City. Records for Baiying Site place it in Tangyin County, Anyang City.
+Baiying Site belongs to the Neolithic site group of Tangyin County. Baiying Site is associated with Longshan Culture in Tangyin County. Baiying Site joined the national list in 2013 near Anyang City. Records for Baiying Site place it in Tangyin County, Anyang City.
 
 ## History
 Baiying Site in Tangyin County spans the Neolithic era. Baiying Site keeps Longshan Culture traditions near Anyang City. Baiying Site reflects Neolithic building practice in Tangyin County.

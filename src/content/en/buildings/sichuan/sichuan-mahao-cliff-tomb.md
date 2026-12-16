@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Mahao Cliff Tomb stands at 29.5417 N, 103.7716 E in Shizhong District, Leshan City. Mahao Cliff Tomb preserves Silk Road features in Shizhong District. Mahao Cliff Tomb joined the national list in 1988 near Leshan City. Mahao Cliff Tomb is recorded as Eastern Han tomb in Shizhong District. Mahao Cliff Tomb lies within Sichuan Province at 29.5417 N, 103.7716 E.
+Mahao Cliff Tomb belongs to the Eastern Han tomb group of Shizhong District. Mahao Cliff Tomb preserves Silk Road features in Shizhong District. Mahao Cliff Tomb joined the national list in 1988 near Leshan City. Mahao Cliff Tomb is recorded as Eastern Han tomb in Shizhong District. Mahao Cliff Tomb belongs to the Eastern Han tomb heritage of Sichuan Province.
 
 ## History
 Mahao Cliff Tomb reflects Eastern Han life in Shizhong District. Mahao Cliff Tomb grew alongside Leshan City and Shizhong District. Mahao Cliff Tomb shaped the Shizhong District landscape across the Eastern Han era. Mahao Cliff Tomb reflects Eastern Han building practice in Shizhong District. Records for Mahao Cliff Tomb place it in Shizhong District, Leshan City.

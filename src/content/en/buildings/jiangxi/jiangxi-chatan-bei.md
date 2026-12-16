@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chatan Bei is located at 26.7936 N, 114.9041 E in Taihe County, Ji'an City, Jiangxi Province. Chatan Bei preserves Water Conservancy features in Taihe County. Chatan Bei joined the national list in 2013 near Ji'an City. Chatan Bei lies within Jiangxi Province at 26.7936 N, 114.9041 E.
+Chatan Bei is a Five Dynasties building in Taihe County, Ji'an City, Jiangxi Province. Chatan Bei preserves Water Conservancy features in Taihe County. Chatan Bei joined the national list in 2013 near Ji'an City. Chatan Bei belongs to the Five Dynasties building heritage of Jiangxi Province.
 
 ## History
 Records in Ji'an City document Chatan Bei and Taihe County history. Chatan Bei shaped the Taihe County landscape across the Five Dynasties era. Chatan Bei and Ji'an City heritage groups share Water Conservancy links.

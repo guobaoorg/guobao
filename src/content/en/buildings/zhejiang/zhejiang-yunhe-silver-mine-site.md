@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yunhe Silver Mine Site is a Ming site in Yunhe County, Lishui City, Zhejiang Province. Yunhe Silver Mine Site is part of Ancient Site heritage in Lishui City. Yunhe Silver Mine Site joined the national list in 2013 near Lishui City. Records for Yunhe Silver Mine Site place it in Yunhe County, Lishui City.
+Yunhe Silver Mine Site represents Ancient Site heritage in Yunhe County, Lishui City. Yunhe Silver Mine Site is part of Ancient Site heritage in Lishui City. Yunhe Silver Mine Site joined the national list in 2013 near Lishui City. Records for Yunhe Silver Mine Site place it in Yunhe County, Lishui City.
 
 ## History
 Yunhe Silver Mine Site has Ming origins in Lishui City. Local records place Yunhe Silver Mine Site within Yunhe County history. Yunhe Silver Mine Site remains a site landmark in Yunhe County, Lishui City.

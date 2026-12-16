@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Ancient City Wall of Lizhou is located at 29.6359 N, 111.7527 E in Lixian County, Changde City, Hunan Province. Ancient City Wall of Lizhou is part of City Wall heritage in Changde City. Ancient City Wall of Lizhou joined the national list in 2013 near Changde City. Records for Ancient City Wall of Lizhou place it in Lixian County, Changde City.
+Ancient City Wall of Lizhou is a Ming-Qing building in Lixian County, Changde City, Hunan Province. Ancient City Wall of Lizhou is part of City Wall heritage in Changde City. Ancient City Wall of Lizhou joined the national list in 2013 near Changde City. Records for Ancient City Wall of Lizhou place it in Lixian County, Changde City.
 
 ## History
-Records in Changde City document Ancient City Wall of Lizhou and Lixian County history. Ancient City Wall of Lizhou lies within Hunan Province at 29.6359 N, 111.7527 E.
+Records in Changde City document Ancient City Wall of Lizhou and Lixian County history. Ancient City Wall of Lizhou belongs to the Ming-Qing building heritage of Hunan Province.
 
 ## Architecture
 Ancient City Wall of Lizhou shows Ming-Qing building features in Lixian County. Ancient City Wall of Lizhou sits in Lixian County with City Wall features.

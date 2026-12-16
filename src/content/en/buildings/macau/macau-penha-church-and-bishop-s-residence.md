@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Penha Church and Bishop's Residence is a Jin-Ming building in Peninsula, Peninsula, Macau Special Administrative Region. Penha Church and Bishop's Residence is part of Temples heritage in Peninsula. Penha Church and Bishop's Residence is protected under the national register listing from 1992 near Peninsula. Penha Church and Bishop's Residence remains a building landmark in Peninsula, Peninsula.
+Penha Church and Bishop's Residence represents Temples heritage in Peninsula, Peninsula. Penha Church and Bishop's Residence is part of Temples heritage in Peninsula. Penha Church and Bishop's Residence is protected under the national register listing from 1992 near Peninsula. Penha Church and Bishop's Residence remains a building landmark in Peninsula, Peninsula.
 
 ## History
-Records in Peninsula document Penha Church and Bishop's Residence and Peninsula history. Penha Church and Bishop's Residence grew alongside Peninsula and Peninsula.
+Records in Peninsula document Penha Church and Bishop's Residence and Peninsula history. Penha Church and Bishop's Residence grew alongside Peninsula and Peninsula. Penha Church and Bishop's Residence belongs to the Jin-Ming building heritage of Macau Special Administrative Region.
 
 ## Architecture
 Penha Church and Bishop's Residence shows Jin-Ming building features in Peninsula. Details of Penha Church and Bishop's Residence show Temples work in Peninsula.

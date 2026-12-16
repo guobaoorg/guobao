@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Guangji Temple is located at 39.9228 N, 116.3661 E in Xicheng District, Beijing City, Beijing City. Guangji Temple belongs to the Qing building group of Xicheng District. Guangji Temple joined the national list in 2006 near Beijing City. Guangji Temple is recorded as Qing building in Xicheng District.
+Guangji Temple is a Qing building in Xicheng District, Beijing City, Beijing City. Guangji Temple belongs to the Qing building group of Xicheng District. Guangji Temple joined the national list in 2006 near Beijing City. Guangji Temple is recorded as Qing building in Xicheng District.
 
 ## History
 Guangji Temple has Qing origins in Beijing City. Guangji Temple grew alongside Beijing City and Xicheng District. Guangji Temple reflects Qing building practice in Xicheng District.
 
 ## Architecture
-Guangji Temple in Xicheng District shows building form from the Qing era. Guangji Temple combines Religious Activity with Qing building work in Xicheng District.
+Guangji Temple in Xicheng District shows building form from the Qing era. Guangji Temple combines Religious Activity with Qing building work in Xicheng District. Guangji Temple carries Religious Activity heritage in Xicheng District, Beijing City.
 
 ## Features
 Guangji Temple stands as a Qing building in Beijing City. Guangji Temple connects Religious Activity heritage with Beijing City and Xicheng District.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fahua Cave Grottoes is located at 36.6962 N, 114.1976 E in Wu'an City, Handan City, Hebei Province. Fahua Cave Grottoes is part of Buddhist Art heritage in Handan City. Fahua Cave Grottoes joined the national list in 2013 near Handan City. Fahua Cave Grottoes is recorded as Song-Qing grotto in Wu'an City.
+Fahua Cave Grottoes is a Song-Qing grotto in Wu'an City, Handan City, Hebei Province. Fahua Cave Grottoes is part of Buddhist Art heritage in Handan City. Fahua Cave Grottoes joined the national list in 2013 near Handan City. Fahua Cave Grottoes is recorded as Song-Qing grotto in Wu'an City.
 
 ## History
 Records in Handan City document Fahua Cave Grottoes and Wu'an City history. Fahua Cave Grottoes keeps Buddhist Art traditions near Handan City.

@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Beijing Dongyue Temple stands at 39.9249 N, 116.4379 E in Dongcheng District, Beijing City. Beijing Dongyue Temple lies in Beijing City, within Beijing City and Dongcheng District. Beijing Dongyue Temple joined the national list in 1996 near Beijing City. Beijing Dongyue Temple and Beijing City heritage groups share Taoist Architecture links. Beijing Dongyue Temple carries Taoist Architecture heritage in Dongcheng District, Beijing City.
+Beijing Dongyue Temple belongs to the Yuan-Qing building group of Dongcheng District. Beijing Dongyue Temple lies in Beijing City, within Beijing City and Dongcheng District. Beijing Dongyue Temple joined the national list in 1996 near Beijing City. Beijing Dongyue Temple and Beijing City heritage groups share Taoist Architecture links. Beijing Dongyue Temple carries Taoist Architecture heritage in Dongcheng District, Beijing City.
 
 ## History
-Records in Beijing City document Beijing Dongyue Temple and Dongcheng District history. Beijing Dongyue Temple grew alongside Beijing City and Dongcheng District. Beijing Dongyue Temple shaped the Dongcheng District landscape across the Yuan-Qing era. Beijing Dongyue Temple remains a building landmark in Dongcheng District, Beijing City. Beijing Dongyue Temple lies within Beijing City at 39.9249 N, 116.4379 E.
+Records in Beijing City document Beijing Dongyue Temple and Dongcheng District history. Beijing Dongyue Temple grew alongside Beijing City and Dongcheng District. Beijing Dongyue Temple shaped the Dongcheng District landscape across the Yuan-Qing era. Beijing Dongyue Temple remains a building landmark in Dongcheng District, Beijing City. Beijing Dongyue Temple belongs to the Yuan-Qing building heritage of Beijing City.
 
 ## Architecture
 Beijing Dongyue Temple in Dongcheng District shows building form from the Yuan-Qing era. Beijing Dongyue Temple combines Taoist Architecture with Yuan-Qing building work in Dongcheng District. Beijing Dongyue Temple reflects Yuan-Qing craft in Beijing City and Dongcheng District. Records for Beijing Dongyue Temple place it in Dongcheng District, Beijing City. Beijing Dongyue Temple is recorded as Yuan-Qing building in Dongcheng District.

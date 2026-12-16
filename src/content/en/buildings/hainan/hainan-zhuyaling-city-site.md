@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhuyaling City Site is located at 20.0052 N, 110.3496 E in Qiongshan District, Haikou City, Hainan Province. Zhuyaling City Site is associated with Military Site in Qiongshan District. Zhuyaling City Site joined the national list in 2013 near Haikou City. Zhuyaling City Site is recorded as Han-Tang site in Qiongshan District.
+Zhuyaling City Site is a Han-Tang site in Qiongshan District, Haikou City, Hainan Province. Zhuyaling City Site is associated with Military Site in Qiongshan District. Zhuyaling City Site joined the national list in 2013 near Haikou City. Zhuyaling City Site is recorded as Han-Tang site in Qiongshan District.
 
 ## History
 Archives in Haikou City link Zhuyaling City Site to Qiongshan District. Zhuyaling City Site shaped the Qiongshan District landscape across the Han-Tang era. Zhuyaling City Site and Haikou City heritage groups share Military Site links.

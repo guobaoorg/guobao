@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jingxian Jia Clan Ancestral Hall is a Ming building in Gao'an City, Yichun City, Jiangxi Province. Jingxian Jia Clan Ancestral Hall is part of Wooden Structure heritage in Yichun City. Jingxian Jia Clan Ancestral Hall joined the national list in 2013 near Yichun City.
+Jingxian Jia Clan Ancestral Hall represents Wooden Structure heritage in Gao'an City, Yichun City. Jingxian Jia Clan Ancestral Hall is part of Wooden Structure heritage in Yichun City. Jingxian Jia Clan Ancestral Hall joined the national list in 2013 near Yichun City.
 
 ## History
 Jingxian Jia Clan Ancestral Hall reflects Ming life in Gao'an City. Jingxian Jia Clan Ancestral Hall shaped the Gao'an City landscape across the Ming era.

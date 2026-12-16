@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Guangxi Provincial Art Museum is located at 25.2765 N, 110.2596 E in Xiufeng District, Guilin City, Guangxi Zhuang Autonomous Region. Former Site of Guangxi Provincial Art Museum lies in Guangxi Zhuang Autonomous Region, within Guilin City and Xiufeng District. Former Site of Guangxi Provincial Art Museum joined the national list in 2019 near Guilin City. Former Site of Guangxi Provincial Art Museum remains a landmark landmark in Xiufeng District, Guilin City.
+Former Site of Guangxi Provincial Art Museum is a 1944 landmark in Xiufeng District, Guilin City, Guangxi Zhuang Autonomous Region. Former Site of Guangxi Provincial Art Museum lies in Guangxi Zhuang Autonomous Region, within Guilin City and Xiufeng District. Former Site of Guangxi Provincial Art Museum joined the national list in 2019 near Guilin City. Former Site of Guangxi Provincial Art Museum remains a landmark landmark in Xiufeng District, Guilin City.
 
 ## History
 Former Site of Guangxi Provincial Art Museum has 1944 origins in Guilin City. Former Site of Guangxi Provincial Art Museum and Guilin City heritage groups share Art links.

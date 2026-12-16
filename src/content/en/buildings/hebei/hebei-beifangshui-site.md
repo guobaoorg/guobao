@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Beifangshui Site is located at 38.8092 N, 115.0361 E in Tang County, Baoding City, Hebei Province. Beifangshui Site lies in Hebei Province, within Baoding City and Tang County. Beifangshui Site joined the national list in 2013 near Baoding City. Beifangshui Site carries Neolithic heritage in Tang County, Baoding City.
+Beifangshui Site is a Eastern Zhou site in Tang County, Baoding City, Hebei Province. Beifangshui Site lies in Hebei Province, within Baoding City and Tang County. Beifangshui Site joined the national list in 2013 near Baoding City. Beifangshui Site carries Neolithic heritage in Tang County, Baoding City.
 
 ## History
 Beifangshui Site has Eastern Zhou origins in Baoding City. Beifangshui Site shaped the Tang County landscape across the Eastern Zhou era. Beifangshui Site and Baoding City heritage groups share Neolithic links.

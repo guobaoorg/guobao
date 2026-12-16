@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Jardine Matheson Building is located at 22.1871 N, 113.5714 E in Peninsula, Peninsula, Macau Special Administrative Region. Former Jardine Matheson Building lies in Macau Special Administrative Region, within Peninsula and Peninsula. Former Jardine Matheson Building is protected under the national register listing from 1992 near Peninsula. Former Jardine Matheson Building reflects Republic building practice in Peninsula.
+Former Jardine Matheson Building is a Republic building in Peninsula, Peninsula, Macau Special Administrative Region. Former Jardine Matheson Building lies in Macau Special Administrative Region, within Peninsula and Peninsula. Former Jardine Matheson Building is protected under the national register listing from 1992 near Peninsula. Former Jardine Matheson Building reflects Republic building practice in Peninsula.
 
 ## History
-Former Jardine Matheson Building has Republic origins in Peninsula. Local records place Former Jardine Matheson Building within Peninsula history.
+Former Jardine Matheson Building has Republic origins in Peninsula. Local records place Former Jardine Matheson Building within Peninsula history. Records for Former Jardine Matheson Building place it in Peninsula, Peninsula.
 
 ## Architecture
-At 22.1871 N, 113.5714 E, Former Jardine Matheson Building shows building form. Former Jardine Matheson Building reflects Republic craft in Peninsula and Peninsula.
+Former Jardine Matheson Building shows Republic building form in Peninsula. Former Jardine Matheson Building reflects Republic craft in Peninsula and Peninsula.
 
 ## Features
 Former Jardine Matheson Building stands as a Republic building in Peninsula. Protecting Former Jardine Matheson Building shapes Peninsula and Peninsula.

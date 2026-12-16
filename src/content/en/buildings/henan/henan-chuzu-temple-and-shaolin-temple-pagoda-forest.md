@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Chuzu Temple and Shaolin Temple Pagoda Forest stands at 34.5077 N, 112.9335 E in Dengfeng City, Zhengzhou City. Chuzu Temple and Shaolin Temple Pagoda Forest preserves Chinese Buddhism features in Dengfeng City. Chuzu Temple and Shaolin Temple Pagoda Forest joined the national list in 1996 near Zhengzhou City. Chuzu Temple and Shaolin Temple Pagoda Forest carries Chinese Buddhism heritage in Dengfeng City, Zhengzhou City.
+Chuzu Temple and Shaolin Temple Pagoda Forest belongs to the Tang-Qing building group of Dengfeng City. Chuzu Temple and Shaolin Temple Pagoda Forest preserves Chinese Buddhism features in Dengfeng City. Chuzu Temple and Shaolin Temple Pagoda Forest joined the national list in 1996 near Zhengzhou City. Chuzu Temple and Shaolin Temple Pagoda Forest carries Chinese Buddhism heritage in Dengfeng City, Zhengzhou City.
 
 ## History
 Chuzu Temple and Shaolin Temple Pagoda Forest has Tang-Qing origins in Zhengzhou City. Chuzu Temple and Shaolin Temple Pagoda Forest shaped the Dengfeng City landscape across the Tang-Qing era. Chuzu Temple and Shaolin Temple Pagoda Forest keeps Chinese Buddhism traditions near Zhengzhou City. Chuzu Temple and Shaolin Temple Pagoda Forest remains a building landmark in Dengfeng City, Zhengzhou City.

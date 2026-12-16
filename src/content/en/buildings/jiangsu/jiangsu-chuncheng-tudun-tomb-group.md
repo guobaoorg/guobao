@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chuncheng Tudun Tomb Group is a Shang and tomb in Jurong City, Zhenjiang City, Jiangsu Province. Chuncheng Tudun Tomb Group is associated with Wu-Yue in Jurong City. Chuncheng Tudun Tomb Group joined the national list in 2013 near Zhenjiang City. Records for Chuncheng Tudun Tomb Group place it in Jurong City, Zhenjiang City.
+Chuncheng Tudun Tomb Group represents Wu-Yue heritage in Jurong City, Zhenjiang City. Chuncheng Tudun Tomb Group is associated with Wu-Yue in Jurong City. Chuncheng Tudun Tomb Group joined the national list in 2013 near Zhenjiang City. Records for Chuncheng Tudun Tomb Group place it in Jurong City, Zhenjiang City.
 
 ## History
 Chuncheng Tudun Tomb Group has Shang and origins in Zhenjiang City. Chuncheng Tudun Tomb Group keeps Wu-Yue traditions near Zhenjiang City. Chuncheng Tudun Tomb Group reflects Shang and building practice in Jurong City.

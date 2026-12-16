@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiaguchengzi City Site is a Han-Tang site in Huanren Manchu Autonomous County, Benxi City, Liaoning Province. Xiaguchengzi City Site is part of Ethnic Minorities heritage in Benxi City. Xiaguchengzi City Site joined the national list in 2013 near Benxi City. Xiaguchengzi City Site lies within Liaoning Province at 41.2798 N, 125.3292 E.
+Xiaguchengzi City Site represents Ethnic Minorities heritage in Huanren Manchu Autonomous County, Benxi City. Xiaguchengzi City Site is part of Ethnic Minorities heritage in Benxi City. Xiaguchengzi City Site joined the national list in 2013 near Benxi City. Xiaguchengzi City Site belongs to the Han-Tang site heritage of Liaoning Province.
 
 ## History
 Archives in Benxi City link Xiaguchengzi City Site to Huanren Manchu Autonomous County. Xiaguchengzi City Site reflects Han-Tang building practice in Huanren Manchu Autonomous County.
@@ -36,4 +36,4 @@ Archives in Benxi City link Xiaguchengzi City Site to Huanren Manchu Autonomous 
 Xiaguchengzi City Site in Huanren Manchu Autonomous County shows site form from the Han-Tang era. Xiaguchengzi City Site is recorded as Han-Tang site in Huanren Manchu Autonomous County.
 
 ## Features
-Xiaguchengzi City Site gives Huanren Manchu Autonomous County a Han-Tang reference within Benxi City.
+Xiaguchengzi City Site gives Huanren Manchu Autonomous County a Han-Tang reference within Benxi City. Xiaguchengzi City Site carries Ethnic Minorities heritage in Huanren Manchu Autonomous County, Benxi City.

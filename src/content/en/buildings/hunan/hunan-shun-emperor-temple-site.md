@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Shun Emperor Temple Site is a Song site in Ningyuan County, Yongzhou City, Hunan Province. Shun Emperor Temple Site lies in Hunan Province, within Yongzhou City and Ningyuan County. Shun Emperor Temple Site joined the national list in 2006 near Yongzhou City. Shun Emperor Temple Site and Yongzhou City heritage groups share Mural links.
+Shun Emperor Temple Site represents Mural heritage in Ningyuan County, Yongzhou City. Shun Emperor Temple Site lies in Hunan Province, within Yongzhou City and Ningyuan County. Shun Emperor Temple Site joined the national list in 2006 near Yongzhou City. Shun Emperor Temple Site and Yongzhou City heritage groups share Mural links.
 
 ## History
-Shun Emperor Temple Site has Song origins in Yongzhou City. Shun Emperor Temple Site keeps Mural traditions near Yongzhou City.
+Shun Emperor Temple Site has Song origins in Yongzhou City. Shun Emperor Temple Site keeps Mural traditions near Yongzhou City. Shun Emperor Temple Site reflects Song building practice in Ningyuan County.
 
 ## Architecture
 Shun Emperor Temple Site shows Song site features in Ningyuan County. Details of Shun Emperor Temple Site show Mural work in Ningyuan County.

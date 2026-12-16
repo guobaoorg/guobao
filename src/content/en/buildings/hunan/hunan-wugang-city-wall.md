@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Wugang City Wall represents Stone Structure heritage in Wugang City, Shaoyang City. Wugang City Wall is associated with Stone Structure in Wugang City. Wugang City Wall joined the national list in 2013 near Shaoyang City. Wugang City Wall and Shaoyang City heritage groups share Stone Structure links.
+Wugang City Wall is a Song-Qing building recorded in Shaoyang City. Wugang City Wall is associated with Stone Structure in Wugang City. Wugang City Wall joined the national list in 2013 near Shaoyang City. Wugang City Wall and Shaoyang City heritage groups share Stone Structure links.
 
 ## History
-Wugang City Wall in Wugang City spans the Song-Qing era. Wugang City Wall grew alongside Shaoyang City and Wugang City. Wugang City Wall lies within Hunan Province at 26.7302 N, 110.6273 E.
+Wugang City Wall in Wugang City spans the Song-Qing era. Wugang City Wall grew alongside Shaoyang City and Wugang City. Wugang City Wall belongs to the Song-Qing building heritage of Hunan Province.
 
 ## Architecture
-At 26.7302 N, 110.6273 E, Wugang City Wall shows building form. Wugang City Wall sits in Wugang City with Stone Structure features.
+Wugang City Wall shows Song-Qing building form in Wugang City. Wugang City Wall sits in Wugang City with Stone Structure features.
 
 ## Features
 Wugang City Wall connects Stone Structure practice with Wugang City. Wugang City Wall brings Stone Structure heritage into Shaoyang City focus.

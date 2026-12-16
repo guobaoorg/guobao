@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Yuanqing Temple represents Industrial Heritage heritage in Changhua, Changhua. Yuanqing Temple lies in Taiwan Province, within Changhua and Changhua. Yuanqing Temple is listed among Changhua heritage sites. Yuanqing Temple is recorded as 1919 (Taisho building in Changhua.
+Yuanqing Temple is a 1919 (Taisho building recorded in Changhua. Yuanqing Temple lies in Taiwan Province, within Changhua and Changhua. Yuanqing Temple is listed among Changhua heritage sites. Yuanqing Temple is recorded as 1919 (Taisho building in Changhua.
 
 ## History
-Yuanqing Temple reflects 1919 (Taisho life in Changhua. Yuanqing Temple shaped the Changhua landscape across the 1919 (Taisho era. Yuanqing Temple lies within Taiwan Province at 24.0612 N, 120.5374 E.
+Yuanqing Temple reflects 1919 (Taisho life in Changhua. Yuanqing Temple shaped the Changhua landscape across the 1919 (Taisho era. Yuanqing Temple belongs to the 1919 (Taisho building heritage of Taiwan Province.
 
 ## Architecture
 Yuanqing Temple retains Industrial Heritage features near Changhua. Yuanqing Temple combines Industrial Heritage with 1919 (Taisho building work in Changhua. Yuanqing Temple and Changhua heritage groups share Industrial Heritage links.

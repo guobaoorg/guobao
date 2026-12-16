@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tazi City Site stands at 46.5958 N, 123.5449 E in Tailai County, Qiqihar City. Tazi City Site is associated with Military in Tailai County. Tazi City Site joined the national list in 2006 near Qiqihar City. Tazi City Site carries Military heritage in Tailai County, Qiqihar City.
+Tazi City Site belongs to the Liao site group of Tailai County. Tazi City Site is associated with Military in Tailai County. Tazi City Site joined the national list in 2006 near Qiqihar City. Tazi City Site carries Military heritage in Tailai County, Qiqihar City.
 
 ## History
 Archives in Qiqihar City link Tazi City Site to Tailai County. Local records place Tazi City Site within Tailai County history. Tazi City Site remains a site landmark in Tailai County, Qiqihar City.

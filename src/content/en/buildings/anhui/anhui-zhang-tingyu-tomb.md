@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhang Tingyu Tomb is located at 31.0381 N, 116.9689 E in Tongcheng City, Anqing City, Anhui Province. Zhang Tingyu Tomb is part of Celebrity Tomb heritage in Anqing City. Zhang Tingyu Tomb joined the national list in 2013 near Anqing City. Records for Zhang Tingyu Tomb place it in Tongcheng City, Anqing City.
+Zhang Tingyu Tomb is a Qing tomb in Tongcheng City, Anqing City, Anhui Province. Zhang Tingyu Tomb is part of Celebrity Tomb heritage in Anqing City. Zhang Tingyu Tomb joined the national list in 2013 near Anqing City. Records for Zhang Tingyu Tomb place it in Tongcheng City, Anqing City.
 
 ## History
 Records in Anqing City document Zhang Tingyu Tomb and Tongcheng City history. Zhang Tingyu Tomb shaped the Tongcheng City landscape across the Qing era.

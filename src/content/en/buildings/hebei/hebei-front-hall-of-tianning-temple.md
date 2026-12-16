@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Front Hall of Tianning Temple is located at 37.0611 N, 114.4861 E in Qiaoxi District, Xingtai City, Hebei Province. Front Hall of Tianning Temple lies in Hebei Province, within Xingtai City and Qiaoxi District. Front Hall of Tianning Temple joined the national list in 2013 near Xingtai City. Front Hall of Tianning Temple is recorded as Yuan building in Qiaoxi District.
+Front Hall of Tianning Temple is a Yuan building in Qiaoxi District, Xingtai City, Hebei Province. Front Hall of Tianning Temple lies in Hebei Province, within Xingtai City and Qiaoxi District. Front Hall of Tianning Temple joined the national list in 2013 near Xingtai City. Front Hall of Tianning Temple is recorded as Yuan building in Qiaoxi District.
 
 ## History
 Records in Xingtai City document Front Hall of Tianning Temple and Qiaoxi District history. Front Hall of Tianning Temple reflects Yuan building practice in Qiaoxi District.

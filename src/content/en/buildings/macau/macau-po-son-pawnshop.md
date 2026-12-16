@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Po Son Pawnshop is located at 22.1443 N, 113.5422 E in Taipa, Taipa, Macau Special Administrative Region. Po Son Pawnshop is associated with Historic District in Taipa. Po Son Pawnshop is protected under the national register listing from 1992 near Taipa. Po Son Pawnshop is recorded as Republic building in Taipa.
+Po Son Pawnshop is a Republic building in Taipa, Taipa, Macau Special Administrative Region. Po Son Pawnshop is associated with Historic District in Taipa. Po Son Pawnshop is protected under the national register listing from 1992 near Taipa. Po Son Pawnshop is recorded as Republic building in Taipa.
 
 ## History
-Records in Taipa document Po Son Pawnshop and Taipa history. Po Son Pawnshop shaped the Taipa landscape across the Republic era. Po Son Pawnshop lies within Macau Special Administrative Region at 22.1443 N, 113.5422 E.
+Records in Taipa document Po Son Pawnshop and Taipa history. Po Son Pawnshop shaped the Taipa landscape across the Republic era. Po Son Pawnshop belongs to the Republic building heritage of Macau Special Administrative Region.
 
 ## Architecture
 Po Son Pawnshop in Taipa shows building form from the Republic era. Po Son Pawnshop combines Historic District with Republic building work in Taipa.

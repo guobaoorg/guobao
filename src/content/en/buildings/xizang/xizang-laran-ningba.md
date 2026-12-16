@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Laran Ningba stands at 29.6520 N, 91.1326 E in Chengguan District, Lhasa City. Laran Ningba is part of Lhasa Old heritage in Lhasa City. Laran Ningba joined the national list in 2013 near Lhasa City. Laran Ningba is recorded as Ming building in Chengguan District.
+Laran Ningba belongs to the Ming building group of Chengguan District. Laran Ningba is part of Lhasa Old heritage in Lhasa City. Laran Ningba joined the national list in 2013 near Lhasa City. Laran Ningba is recorded as Ming building in Chengguan District.
 
 ## History
 Archives in Lhasa City link Laran Ningba to Chengguan District. Local records place Laran Ningba within Chengguan District history. Laran Ningba and Lhasa City heritage groups share Lhasa Old links.
 
 ## Architecture
-Laran Ningba in Chengguan District shows building form from the Ming era. Laran Ningba combines Lhasa Old with Ming building work in Chengguan District.
+Laran Ningba in Chengguan District shows building form from the Ming era. Laran Ningba combines Lhasa Old with Ming building work in Chengguan District. Laran Ningba remains a building landmark in Chengguan District, Lhasa City.
 
 ## Features
 Laran Ningba connects Lhasa Old practice with Chengguan District. Study of Laran Ningba links Lhasa Old with Chengguan District history.

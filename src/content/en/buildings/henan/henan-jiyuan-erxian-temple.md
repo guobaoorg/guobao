@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiyuan Erxian Temple is a Ming and building in Jiyuan City, Jiyuan City, Henan Province. Jiyuan Erxian Temple is associated with Wooden Structure in Jiyuan City. Jiyuan Erxian Temple joined the national list in 2019 near Jiyuan City. Jiyuan Erxian Temple is recorded as Ming and building in Jiyuan City.
+Jiyuan Erxian Temple represents Wooden Structure heritage in Jiyuan City, Jiyuan City. Jiyuan Erxian Temple is associated with Wooden Structure in Jiyuan City. Jiyuan Erxian Temple joined the national list in 2019 near Jiyuan City. Jiyuan Erxian Temple is recorded as Ming and building in Jiyuan City.
 
 ## History
-Records in Jiyuan City document Jiyuan Erxian Temple and Jiyuan City history. Jiyuan Erxian Temple keeps Wooden Structure traditions near Jiyuan City.
+Records in Jiyuan City document Jiyuan Erxian Temple and Jiyuan City history. Jiyuan Erxian Temple keeps Wooden Structure traditions near Jiyuan City. Jiyuan Erxian Temple and Jiyuan City heritage groups share Wooden Structure links.
 
 ## Architecture
-At 35.1048 N, 112.7107 E, Jiyuan Erxian Temple shows building form. Jiyuan Erxian Temple reflects Ming and craft in Jiyuan City and Jiyuan City.
+Jiyuan Erxian Temple shows Ming and building form in Jiyuan City. Jiyuan Erxian Temple reflects Ming and craft in Jiyuan City and Jiyuan City.
 
 ## Features
 Jiyuan Erxian Temple connects Wooden Structure practice with Jiyuan City. Jiyuan Erxian Temple connects Wooden Structure heritage with Jiyuan City and Jiyuan City.

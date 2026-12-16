@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wufushan Silver Lead Mine Site is a Tang and site in Xinzhou District, Shangrao City, Jiangxi Province. Wufushan Silver Lead Mine Site is part of Mining Sites heritage in Shangrao City. Wufushan Silver Lead Mine Site joined the national list in 2019 near Shangrao City. Wufushan Silver Lead Mine Site remains a site landmark in Xinzhou District, Shangrao City.
+Wufushan Silver Lead Mine Site represents Mining Sites heritage in Xinzhou District, Shangrao City. Wufushan Silver Lead Mine Site is part of Mining Sites heritage in Shangrao City. Wufushan Silver Lead Mine Site joined the national list in 2019 near Shangrao City. Wufushan Silver Lead Mine Site remains a site landmark in Xinzhou District, Shangrao City.
 
 ## History
 Records in Shangrao City document Wufushan Silver Lead Mine Site and Xinzhou District history. Wufushan Silver Lead Mine Site carries Mining Sites heritage in Xinzhou District, Shangrao City.

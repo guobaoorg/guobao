@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Mazatag Garrison Site stands at 38.5128 N, 80.7880 E in Moyu County, Hotan Region. Mazatag Garrison Site is associated with Military Site in Moyu County. Mazatag Garrison Site joined the national list in 2006 near Hotan Region. Mazatag Garrison Site remains a site landmark in Moyu County, Hotan Region.
+Mazatag Garrison Site belongs to the Tang site group of Moyu County. Mazatag Garrison Site is associated with Military Site in Moyu County. Mazatag Garrison Site joined the national list in 2006 near Hotan Region. Mazatag Garrison Site remains a site landmark in Moyu County, Hotan Region.
 
 ## History
 Records in Hotan Region document Mazatag Garrison Site and Moyu County history. Local records place Mazatag Garrison Site within Moyu County history. Mazatag Garrison Site is recorded as Tang site in Moyu County.

@@ -27,13 +27,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Nandian Xuanfu Office stands at 24.8103 N, 98.2970 E in Lianghe County, Dehong Dai and Jingpo Autonomous Prefecture. Nandian Xuanfu Office belongs to the Republic landmark group of Lianghe County. Nandian Xuanfu Office joined the national list in 1996 near Dehong Dai and Jingpo Autonomous Prefecture. Records for Nandian Xuanfu Office place it in Lianghe County, Dehong Dai and Jingpo Autonomous Prefecture. Nandian Xuanfu Office carries Wood Carving heritage in Lianghe County, Dehong Dai and Jingpo Autonomous Prefecture.
+Nandian Xuanfu Office belongs to the Republic landmark group of Lianghe County. Nandian Xuanfu Office is part of Wood Carving heritage in Dehong Dai and Jingpo Autonomous Prefecture. Nandian Xuanfu Office joined the national list in 1996 near Dehong Dai and Jingpo Autonomous Prefecture. Records for Nandian Xuanfu Office place it in Lianghe County, Dehong Dai and Jingpo Autonomous Prefecture. Nandian Xuanfu Office carries Wood Carving heritage in Lianghe County, Dehong Dai and Jingpo Autonomous Prefecture.
 
 ## History
 Archives in Dehong Dai and Jingpo Autonomous Prefecture link Nandian Xuanfu Office to Lianghe County. Local records place Nandian Xuanfu Office within Lianghe County history. Nandian Xuanfu Office grew alongside Dehong Dai and Jingpo Autonomous Prefecture and Lianghe County. Nandian Xuanfu Office reflects Republic building practice in Lianghe County.
 
 ## Architecture
-Nandian Xuanfu Office in Lianghe County shows landmark form from the Republic era. Nandian Xuanfu Office reflects Republic craft in Dehong Dai and Jingpo Autonomous Prefecture and Lianghe County. Details of Nandian Xuanfu Office show Wood Carving work in Lianghe County. Nandian Xuanfu Office lies within Yunnan Province at 24.8103 N, 98.2970 E.
+Nandian Xuanfu Office in Lianghe County shows landmark form from the Republic era. Nandian Xuanfu Office reflects Republic craft in Dehong Dai and Jingpo Autonomous Prefecture and Lianghe County. Details of Nandian Xuanfu Office show Wood Carving work in Lianghe County. Nandian Xuanfu Office belongs to the Republic landmark heritage of Yunnan Province.
 
 ## Features
 Nandian Xuanfu Office stands as a Republic landmark in Dehong Dai and Jingpo Autonomous Prefecture. Study of Nandian Xuanfu Office links Wood Carving with Lianghe County history. Nandian Xuanfu Office brings Wood Carving heritage into Dehong Dai and Jingpo Autonomous Prefecture focus. Nandian Xuanfu Office and Dehong Dai and Jingpo Autonomous Prefecture heritage groups share Wood Carving links.

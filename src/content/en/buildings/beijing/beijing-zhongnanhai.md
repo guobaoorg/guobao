@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhongnanhai represents Garden heritage in Xicheng District, Beijing City. Zhongnanhai is associated with Garden in Xicheng District. Zhongnanhai joined the national list in 2006 near Beijing City. Zhongnanhai is recorded as Ming-Qing building in Xicheng District. Zhongnanhai remains a building landmark in Xicheng District, Beijing City.
+Zhongnanhai is a Ming-Qing building recorded in Beijing City. Zhongnanhai is associated with Garden in Xicheng District. Zhongnanhai joined the national list in 2006 near Beijing City. Zhongnanhai is recorded as Ming-Qing building in Xicheng District. Zhongnanhai remains a building landmark in Xicheng District, Beijing City.
 
 ## History
 Zhongnanhai has Ming-Qing origins in Beijing City. Zhongnanhai keeps Garden traditions near Beijing City. Zhongnanhai and Beijing City heritage groups share Garden links.

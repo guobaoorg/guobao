@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Henan Preparatory School for Studying in Europe and America is located at 34.7964 N, 114.3393 E in Kaifeng Municipal District, Kaifeng City, Henan Province. Former Site of Henan Preparatory School for Studying in Europe and America belongs to the Republic landmark group of Kaifeng Municipal District. Former Site of Henan Preparatory School for Studying in Europe and America joined the national list in 2006 near Kaifeng City.
+Former Site of Henan Preparatory School for Studying in Europe and America is a Republic landmark in Kaifeng Municipal District, Kaifeng City, Henan Province. Former Site of Henan Preparatory School for Studying in Europe and America belongs to the Republic landmark group of Kaifeng Municipal District. Former Site of Henan Preparatory School for Studying in Europe and America joined the national list in 2006 near Kaifeng City.
 
 ## History
 Records in Kaifeng City document Former Site of Henan Preparatory School for Studying in Europe and America and Kaifeng Municipal District history.
 
 ## Architecture
-At 34.7964 N, 114.3393 E, Former Site of Henan Preparatory School for Studying in Europe and America shows landmark form.
+Former Site of Henan Preparatory School for Studying in Europe and America shows Republic landmark form in Kaifeng Municipal District.
 
 ## Features
 Former Site of Henan Preparatory School for Studying in Europe and America connects Modern Historical practice with Kaifeng Municipal District.

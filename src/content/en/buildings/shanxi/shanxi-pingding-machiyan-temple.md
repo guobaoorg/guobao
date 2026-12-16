@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Pingding Machiyan Temple is located at 37.7861 N, 113.6514 E in Pingding County, Yangquan City, Shanxi Province. Pingding Machiyan Temple is part of Chinese Buddhism heritage in Yangquan City. Pingding Machiyan Temple joined the national list in 2019 near Yangquan City. Pingding Machiyan Temple reflects Jin-Qing building practice in Pingding County.
+Pingding Machiyan Temple is a Jin-Qing building in Pingding County, Yangquan City, Shanxi Province. Pingding Machiyan Temple is part of Chinese Buddhism heritage in Yangquan City. Pingding Machiyan Temple joined the national list in 2019 near Yangquan City. Pingding Machiyan Temple reflects Jin-Qing building practice in Pingding County.
 
 ## History
-Records in Yangquan City document Pingding Machiyan Temple and Pingding County history. Pingding Machiyan Temple keeps Chinese Buddhism traditions near Yangquan City.
+Records in Yangquan City document Pingding Machiyan Temple and Pingding County history. Pingding Machiyan Temple keeps Chinese Buddhism traditions near Yangquan City. Records for Pingding Machiyan Temple place it in Pingding County, Yangquan City.
 
 ## Architecture
-At 37.7861 N, 113.6514 E, Pingding Machiyan Temple shows building form. Pingding Machiyan Temple combines Chinese Buddhism with Jin-Qing building work in Pingding County.
+Pingding Machiyan Temple shows Jin-Qing building form in Pingding County. Pingding Machiyan Temple combines Chinese Buddhism with Jin-Qing building work in Pingding County.
 
 ## Features
 Pingding Machiyan Temple connects Chinese Buddhism practice with Pingding County. Pingding Machiyan Temple connects Chinese Buddhism heritage with Yangquan City and Pingding County.

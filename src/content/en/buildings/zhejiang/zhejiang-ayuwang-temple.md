@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Ayuwang Temple represents Chinese Buddhism heritage in Yinzhou District, Ningbo City. Ayuwang Temple lies in Zhejiang Province, within Ningbo City and Yinzhou District. Ayuwang Temple joined the national list in 2006 near Ningbo City. Ayuwang Temple reflects Yuan-Qing building practice in Yinzhou District.
+Ayuwang Temple is a Yuan-Qing building recorded in Ningbo City. Ayuwang Temple lies in Zhejiang Province, within Ningbo City and Yinzhou District. Ayuwang Temple joined the national list in 2006 near Ningbo City. Ayuwang Temple reflects Yuan-Qing building practice in Yinzhou District.
 
 ## History
-Ayuwang Temple in Yinzhou District spans the Yuan-Qing era. Ayuwang Temple keeps Chinese Buddhism traditions near Ningbo City. Ayuwang Temple lies within Zhejiang Province at 29.8491 N, 121.7397 E.
+Ayuwang Temple in Yinzhou District spans the Yuan-Qing era. Ayuwang Temple keeps Chinese Buddhism traditions near Ningbo City. Ayuwang Temple belongs to the Yuan-Qing building heritage of Zhejiang Province.
 
 ## Architecture
 Ayuwang Temple retains Chinese Buddhism features near Yinzhou District. Ayuwang Temple combines Chinese Buddhism with Yuan-Qing building work in Yinzhou District. Ayuwang Temple is recorded as Yuan-Qing building in Yinzhou District.

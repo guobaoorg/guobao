@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Longtoushan Ancient Tomb Group is located at 42.6742 N, 129.2164 E in Helong City, Yanbian Korean Autonomous Prefecture, Jilin Province. Longtoushan Ancient Tomb Group preserves Mural features in Helong City. Longtoushan Ancient Tomb Group joined the national list in 1988 near Yanbian Korean Autonomous Prefecture. Records for Longtoushan Ancient Tomb Group place it in Helong City, Yanbian Korean Autonomous Prefecture. Longtoushan Ancient Tomb Group reflects Bohai State building practice in Helong City.
+Longtoushan Ancient Tomb Group is a Bohai State tomb in Helong City, Yanbian Korean Autonomous Prefecture, Jilin Province. Longtoushan Ancient Tomb Group preserves Mural features in Helong City. Longtoushan Ancient Tomb Group joined the national list in 1988 near Yanbian Korean Autonomous Prefecture. Records for Longtoushan Ancient Tomb Group place it in Helong City, Yanbian Korean Autonomous Prefecture. Longtoushan Ancient Tomb Group reflects Bohai State building practice in Helong City.
 
 ## History
-Longtoushan Ancient Tomb Group in Helong City spans the Bohai State era. Longtoushan Ancient Tomb Group shaped the Helong City landscape across the Bohai State era. Longtoushan Ancient Tomb Group keeps Mural traditions near Yanbian Korean Autonomous Prefecture. Longtoushan Ancient Tomb Group carries Mural heritage in Helong City, Yanbian Korean Autonomous Prefecture. Longtoushan Ancient Tomb Group lies within Jilin Province at 42.6742 N, 129.2164 E.
+Longtoushan Ancient Tomb Group in Helong City spans the Bohai State era. Longtoushan Ancient Tomb Group shaped the Helong City landscape across the Bohai State era. Longtoushan Ancient Tomb Group keeps Mural traditions near Yanbian Korean Autonomous Prefecture. Longtoushan Ancient Tomb Group carries Mural heritage in Helong City, Yanbian Korean Autonomous Prefecture. Longtoushan Ancient Tomb Group belongs to the Bohai State tomb heritage of Jilin Province.
 
 ## Architecture
 Longtoushan Ancient Tomb Group retains Mural features near Helong City. Details of Longtoushan Ancient Tomb Group show Mural work in Helong City. Longtoushan Ancient Tomb Group sits in Helong City with Mural features. Longtoushan Ancient Tomb Group and Yanbian Korean Autonomous Prefecture heritage groups share Mural links.

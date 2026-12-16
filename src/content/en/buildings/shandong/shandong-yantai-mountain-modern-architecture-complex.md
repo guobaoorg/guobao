@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yantai Mountain Modern Architecture Complex stands at 37.5479 N, 121.3970 E in Zhifu District, Yantai City. Yantai Mountain Modern Architecture Complex preserves Colonial Architecture features in Zhifu District. Yantai Mountain Modern Architecture Complex joined the national list in 2006 near Yantai City. Yantai Mountain Modern Architecture Complex reflects Republic building practice in Zhifu District.
+Yantai Mountain Modern Architecture Complex belongs to the Republic landmark group of Zhifu District. Yantai Mountain Modern Architecture Complex preserves Colonial Architecture features in Zhifu District. Yantai Mountain Modern Architecture Complex joined the national list in 2006 near Yantai City. Yantai Mountain Modern Architecture Complex reflects Republic building practice in Zhifu District.
 
 ## History
 Archives in Yantai City link Yantai Mountain Modern Architecture Complex to Zhifu District. Yantai Mountain Modern Architecture Complex carries Colonial Architecture heritage in Zhifu District, Yantai City.

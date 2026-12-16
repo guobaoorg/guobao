@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site Group of Chongqing Anti Japanese War Financial Institutions is a 1938—1946 landmark in Yuzhong District, Chongqing City, Chongqing City. Former Site Group of Chongqing Anti Japanese War Financial Institutions preserves Revolutionary Site features in Yuzhong District. Former Site Group of Chongqing Anti Japanese War Financial Institutions joined the national list in 2013 near Chongqing City. Former Site Group of Chongqing Anti Japanese War Financial Institutions reflects 1938—1946 building practice in Yuzhong District.
+Former Site Group of Chongqing Anti Japanese War Financial Institutions represents Revolutionary Site heritage in Yuzhong District, Chongqing City. Former Site Group of Chongqing Anti Japanese War Financial Institutions preserves Revolutionary Site features in Yuzhong District. Former Site Group of Chongqing Anti Japanese War Financial Institutions joined the national list in 2013 near Chongqing City. Former Site Group of Chongqing Anti Japanese War Financial Institutions reflects 1938—1946 building practice in Yuzhong District.
 
 ## History
 Records in Chongqing City document Former Site Group of Chongqing Anti Japanese War Financial Institutions and Yuzhong District history.
 
 ## Architecture
-At 29.5589 N, 106.5802 E, Former Site Group of Chongqing Anti Japanese War Financial Institutions shows landmark form.
+Former Site Group of Chongqing Anti Japanese War Financial Institutions shows 1938—1946 landmark form in Yuzhong District.
 
 ## Features
 Former Site Group of Chongqing Anti Japanese War Financial Institutions gives Yuzhong District a 1938—1946 reference within Chongqing City.

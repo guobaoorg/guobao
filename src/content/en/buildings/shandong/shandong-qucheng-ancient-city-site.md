@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Qucheng Ancient City Site stands at 37.3545 N, 120.4288 E in Zhaoyuan City, Yantai City. Qucheng Ancient City Site belongs to the Western Zhou site group of Zhaoyuan City. Qucheng Ancient City Site joined the national list in 2019 near Yantai City. Qucheng Ancient City Site remains a site landmark in Zhaoyuan City, Yantai City.
+Qucheng Ancient City Site belongs to the Western Zhou site group of Zhaoyuan City. Qucheng Ancient City Site is part of Ancient City heritage in Yantai City. Qucheng Ancient City Site joined the national list in 2019 near Yantai City. Qucheng Ancient City Site remains a site landmark in Zhaoyuan City, Yantai City.
 
 ## History
-Archives in Yantai City link Qucheng Ancient City Site to Zhaoyuan City. Qucheng Ancient City Site shaped the Zhaoyuan City landscape across the Western Zhou era.
+Archives in Yantai City link Qucheng Ancient City Site to Zhaoyuan City. Qucheng Ancient City Site shaped the Zhaoyuan City landscape across the Western Zhou era. Qucheng Ancient City Site belongs to the Western Zhou site heritage of Shandong Province.
 
 ## Architecture
 Qucheng Ancient City Site preserves Ancient City details in Yantai City. Details of Qucheng Ancient City Site show Ancient City work in Zhaoyuan City.

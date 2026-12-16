@@ -31,7 +31,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Headquarters and Political Department of the National Revolutionary Army's Eastern Expedition Army is located at 23.3682 N, 116.6989 E in Jinping District, Shantou City, Guangdong Province. Former Site of the Headquarters and Political Department of the National Revolutionary Army's Eastern Expedition Army is part of Revolutionary Site heritage in Shantou City. Former Site of the Headquarters and Political Department of the National Revolutionary Army's Eastern Expedition Army joined the national list in 2013 near Shantou City.
+Former Site of the Headquarters and Political Department of the National Revolutionary Army's Eastern Expedition Army is a 1925 landmark in Jinping District, Shantou City, Guangdong Province. Former Site of the Headquarters and Political Department of the National Revolutionary Army's Eastern Expedition Army is part of Revolutionary Site heritage in Shantou City. Former Site of the Headquarters and Political Department of the National Revolutionary Army's Eastern Expedition Army joined the national list in 2013 near Shantou City.
 
 ## History
 Records in Shantou City document Former Site of the Headquarters and Political Department of the National Revolutionary Army's Eastern Expedition Army and Jinping District history.

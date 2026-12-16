@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Furong Village Ancient Architecture Complex is a Ming-Qing building in Yongjia County, Wenzhou City, Zhejiang Province. Furong Village Ancient Architecture Complex preserves Wooden Structure features in Yongjia County. Furong Village Ancient Architecture Complex joined the national list in 2006 near Wenzhou City. Records for Furong Village Ancient Architecture Complex place it in Yongjia County, Wenzhou City.
+Furong Village Ancient Architecture Complex represents Wooden Structure heritage in Yongjia County, Wenzhou City. Furong Village Ancient Architecture Complex preserves Wooden Structure features in Yongjia County. Furong Village Ancient Architecture Complex joined the national list in 2006 near Wenzhou City. Records for Furong Village Ancient Architecture Complex place it in Yongjia County, Wenzhou City.
 
 ## History
 Furong Village Ancient Architecture Complex in Yongjia County spans the Ming-Qing era. Furong Village Ancient Architecture Complex keeps Wooden Structure traditions near Wenzhou City.

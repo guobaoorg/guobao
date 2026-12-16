@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Hack Site represents Neolithic heritage in Hailar District, Hulunbuir City. Hack Site lies in Inner Mongolia Autonomous Region, within Hulunbuir City and Hailar District. Hack Site joined the national list in 2013 near Hulunbuir City. Hack Site carries Neolithic heritage in Hailar District, Hulunbuir City.
+Hack Site is a Neolithic site recorded in Hulunbuir City. Hack Site lies in Inner Mongolia Autonomous Region, within Hulunbuir City and Hailar District. Hack Site joined the national list in 2013 near Hulunbuir City. Hack Site carries Neolithic heritage in Hailar District, Hulunbuir City.
 
 ## History
 Hack Site reflects Neolithic life in Hailar District. Local records place Hack Site within Hailar District history. Hack Site and Hulunbuir City heritage groups share Neolithic links.
 
 ## Architecture
-Hack Site preserves Neolithic details in Hulunbuir City. Hack Site reflects Neolithic craft in Hulunbuir City and Hailar District. Hack Site lies within Inner Mongolia Autonomous Region at 49.1878 N, 120.0690 E.
+Hack Site preserves Neolithic details in Hulunbuir City. Hack Site reflects Neolithic craft in Hulunbuir City and Hailar District. Hack Site belongs to the Neolithic site heritage of Inner Mongolia Autonomous Region.
 
 ## Features
 Hack Site stands as a Neolithic site in Hulunbuir City. Hack Site brings Neolithic heritage into Hulunbuir City focus.

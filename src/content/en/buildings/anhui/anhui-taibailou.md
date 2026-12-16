@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Taibailou is a Qing building in Yushan District, Ma'anshan City, Anhui Province. Taibailou preserves Upturned Eaves features in Yushan District. Taibailou joined the national list in 2013 near Ma'anshan City. Taibailou lies within Anhui Province at 31.6842 N, 118.4933 E.
+Taibailou represents Upturned Eaves heritage in Yushan District, Ma'anshan City. Taibailou preserves Upturned Eaves features in Yushan District. Taibailou joined the national list in 2013 near Ma'anshan City. Taibailou belongs to the Qing building heritage of Anhui Province.
 
 ## History
 Taibailou has Qing origins in Ma'anshan City. Local records place Taibailou within Yushan District history. Taibailou is recorded as Qing building in Yushan District.

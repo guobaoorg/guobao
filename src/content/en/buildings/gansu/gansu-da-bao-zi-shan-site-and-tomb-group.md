@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Da Bao Zi Shan Site and Tomb Group is a Western-Spring site in Lixian County, Longnan City, Gansu Province. Da Bao Zi Shan Site and Tomb Group preserves Archaeological Holy features in Lixian County. Da Bao Zi Shan Site and Tomb Group joined the national list in 2001 near Longnan City. Records for Da Bao Zi Shan Site and Tomb Group place it in Lixian County, Longnan City. Da Bao Zi Shan Site and Tomb Group lies within Gansu Province at 34.2108 N, 105.2695 E.
+Da Bao Zi Shan Site and Tomb Group represents Archaeological Holy heritage in Lixian County, Longnan City. Da Bao Zi Shan Site and Tomb Group preserves Archaeological Holy features in Lixian County. Da Bao Zi Shan Site and Tomb Group joined the national list in 2001 near Longnan City. Records for Da Bao Zi Shan Site and Tomb Group place it in Lixian County, Longnan City. Da Bao Zi Shan Site and Tomb Group belongs to the Western-Spring site heritage of Gansu Province.
 
 ## History
 Archives in Longnan City link Da Bao Zi Shan Site and Tomb Group to Lixian County. Local records place Da Bao Zi Shan Site and Tomb Group within Lixian County history. Da Bao Zi Shan Site and Tomb Group grew alongside Longnan City and Lixian County. Da Bao Zi Shan Site and Tomb Group and Longnan City heritage groups share Archaeological Holy links.

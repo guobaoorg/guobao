@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Wang Mingfan's Mansion is located at 29.6258 N, 114.4487 E in Tongshan County, Xianning City, Hubei Province. Wang Mingfan's Mansion belongs to the Qing building group of Tongshan County. Wang Mingfan's Mansion joined the national list in 2013 near Xianning City. Wang Mingfan's Mansion remains a building landmark in Tongshan County, Xianning City.
+Wang Mingfan's Mansion is a Qing building in Tongshan County, Xianning City, Hubei Province. Wang Mingfan's Mansion belongs to the Qing building group of Tongshan County. Wang Mingfan's Mansion joined the national list in 2013 near Xianning City. Wang Mingfan's Mansion remains a building landmark in Tongshan County, Xianning City.
 
 ## History
 Archives in Xianning City link Wang Mingfan's Mansion to Tongshan County. Wang Mingfan's Mansion grew alongside Xianning City and Tongshan County. Records for Wang Mingfan's Mansion place it in Tongshan County, Xianning City.
 
 ## Architecture
-Wang Mingfan's Mansion in Tongshan County shows building form from the Qing era.
+Wang Mingfan's Mansion in Tongshan County shows building form from the Qing era. Wang Mingfan's Mansion reflects Qing building practice in Tongshan County.
 
 ## Features
 Wang Mingfan's Mansion adds a Qing building case to Xianning City. Wang Mingfan's Mansion brings Residence heritage into Xianning City focus.

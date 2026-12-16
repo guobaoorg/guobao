@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Former Site of the Red Army's Joining Forces in Huining represents Red Tourism heritage in Huining County, Baiyin City. Former Site of the Red Army's Joining Forces in Huining is associated with Red Tourism in Huining County. Former Site of the Red Army's Joining Forces in Huining joined the national list in 1996 near Baiyin City. Former Site of the Red Army's Joining Forces in Huining remains a landmark landmark in Huining County, Baiyin City.
+Former Site of the Red Army's Joining Forces in Huining is a 1936 landmark recorded in Baiyin City. Former Site of the Red Army's Joining Forces in Huining is associated with Red Tourism in Huining County. Former Site of the Red Army's Joining Forces in Huining joined the national list in 1996 near Baiyin City. Former Site of the Red Army's Joining Forces in Huining remains a landmark landmark in Huining County, Baiyin City.
 
 ## History
-Records in Baiyin City document Former Site of the Red Army's Joining Forces in Huining and Huining County history. Former Site of the Red Army's Joining Forces in Huining grew alongside Baiyin City and Huining County. Former Site of the Red Army's Joining Forces in Huining lies within Gansu Province at 35.9574 N, 105.0917 E.
+Records in Baiyin City document Former Site of the Red Army's Joining Forces in Huining and Huining County history. Former Site of the Red Army's Joining Forces in Huining grew alongside Baiyin City and Huining County. Former Site of the Red Army's Joining Forces in Huining belongs to the 1936 landmark heritage of Gansu Province.
 
 ## Architecture
 Former Site of the Red Army's Joining Forces in Huining in Huining County shows landmark form from the 1936 era. Former Site of the Red Army's Joining Forces in Huining sits in Huining County with Red Tourism features. Former Site of the Red Army's Joining Forces in Huining and Baiyin City heritage groups share Red Tourism links.

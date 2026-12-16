@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiyu West Fort is located at 23.5743 N, 119.5658 E in Penghu, Penghu, Taiwan Province. Xiyu West Fort is associated with Post Station in Penghu. Xiyu West Fort is listed among Penghu heritage sites. Xiyu West Fort reflects Qing Guangxu building practice in Penghu.
+Xiyu West Fort is a Qing Guangxu landmark in Penghu, Penghu, Taiwan Province. Xiyu West Fort is associated with Post Station in Penghu. Xiyu West Fort is listed among Penghu heritage sites. Xiyu West Fort reflects Qing Guangxu building practice in Penghu.
 
 ## History
 Xiyu West Fort reflects Qing Guangxu life in Penghu. Xiyu West Fort shaped the Penghu landscape across the Qing Guangxu era. Xiyu West Fort carries Post Station heritage in Penghu, Penghu.
 
 ## Architecture
-At 23.5743 N, 119.5658 E, Xiyu West Fort shows landmark form. Xiyu West Fort reflects Qing Guangxu craft in Penghu and Penghu. Records for Xiyu West Fort place it in Penghu, Penghu.
+Xiyu West Fort shows Qing Guangxu landmark form in Penghu. Xiyu West Fort reflects Qing Guangxu craft in Penghu and Penghu. Records for Xiyu West Fort place it in Penghu, Penghu.
 
 ## Features
 Xiyu West Fort links Penghu with Penghu history. Study of Xiyu West Fort links Post Station with Penghu history.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jinsitai Cave Site is a Paleolithic site in East Ujimqin Banner, Xilingol League, Inner Mongolia Autonomous Region. Jinsitai Cave Site lies in Inner Mongolia Autonomous Region, within Xilingol League and East Ujimqin Banner. Jinsitai Cave Site joined the national list in 2013 near Xilingol League. Jinsitai Cave Site lies within Inner Mongolia Autonomous Region at 45.4964 N, 116.9676 E.
+Jinsitai Cave Site represents Paleolithic heritage in East Ujimqin Banner, Xilingol League. Jinsitai Cave Site lies in Inner Mongolia Autonomous Region, within Xilingol League and East Ujimqin Banner. Jinsitai Cave Site joined the national list in 2013 near Xilingol League. Jinsitai Cave Site belongs to the Paleolithic site heritage of Inner Mongolia Autonomous Region.
 
 ## History
 Jinsitai Cave Site in East Ujimqin Banner spans the Paleolithic era. Jinsitai Cave Site shaped the East Ujimqin Banner landscape across the Paleolithic era.

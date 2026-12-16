@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhukaigou Site represents Bronze Culture heritage in Zhungeer Banner, Ordos City. Zhukaigou Site lies in Inner Mongolia Autonomous Region, within Ordos City and Zhungeer Banner. Zhukaigou Site joined the national list in 2006 near Ordos City. Records for Zhukaigou Site place it in Zhungeer Banner, Ordos City.
+Zhukaigou Site is a Neolithic site recorded in Ordos City. Zhukaigou Site lies in Inner Mongolia Autonomous Region, within Ordos City and Zhungeer Banner. Zhukaigou Site joined the national list in 2006 near Ordos City. Records for Zhukaigou Site place it in Zhungeer Banner, Ordos City.
 
 ## History
 Zhukaigou Site has Neolithic origins in Ordos City. Zhukaigou Site grew alongside Ordos City and Zhungeer Banner. Zhukaigou Site and Ordos City heritage groups share Bronze Culture links.

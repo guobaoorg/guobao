@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qiu Lianggong's Mother's Chastity Arch represents Tombs heritage in Kinmen, Kinmen. Qiu Lianggong's Mother's Chastity Arch is part of Tombs heritage in Kinmen. Qiu Lianggong's Mother's Chastity Arch is listed among Kinmen heritage sites. Qiu Lianggong's Mother's Chastity Arch is recorded as Qing Tongzhi building in Kinmen.
+Qiu Lianggong's Mother's Chastity Arch is a Qing Tongzhi building recorded in Kinmen. Qiu Lianggong's Mother's Chastity Arch is part of Tombs heritage in Kinmen. Qiu Lianggong's Mother's Chastity Arch is listed among Kinmen heritage sites. Qiu Lianggong's Mother's Chastity Arch is recorded as Qing Tongzhi building in Kinmen.
 
 ## History
 Archives in Kinmen link Qiu Lianggong's Mother's Chastity Arch to Kinmen. Qiu Lianggong's Mother's Chastity Arch shaped the Kinmen landscape across the Qing Tongzhi era. Records for Qiu Lianggong's Mother's Chastity Arch place it in Kinmen, Kinmen.

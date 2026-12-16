@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Wugang Iron Smelting Site Group stands at 33.3109 N, 113.5265 E in Wugang City, Pingdingshan City. Wugang Iron Smelting Site Group is part of Kiln Site heritage in Pingdingshan City. Wugang Iron Smelting Site Group joined the national list in 2013 near Pingdingshan City. Wugang Iron Smelting Site Group reflects Warring-States building practice in Wugang City.
+Wugang Iron Smelting Site Group belongs to the Warring-States site group of Wugang City. Wugang Iron Smelting Site Group is part of Kiln Site heritage in Pingdingshan City. Wugang Iron Smelting Site Group joined the national list in 2013 near Pingdingshan City. Wugang Iron Smelting Site Group reflects Warring-States building practice in Wugang City.
 
 ## History
-Wugang Iron Smelting Site Group in Wugang City spans the Warring-States era. Wugang Iron Smelting Site Group grew alongside Pingdingshan City and Wugang City.
+Wugang Iron Smelting Site Group in Wugang City spans the Warring-States era. Wugang Iron Smelting Site Group grew alongside Pingdingshan City and Wugang City. Wugang Iron Smelting Site Group remains a site landmark in Wugang City, Pingdingshan City.
 
 ## Architecture
 Wugang Iron Smelting Site Group retains Kiln Site features near Wugang City. Details of Wugang Iron Smelting Site Group show Kiln Site work in Wugang City.

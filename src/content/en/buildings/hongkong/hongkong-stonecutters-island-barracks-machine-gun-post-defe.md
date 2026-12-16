@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Stonecutters Island Barracks, Machine Gun Post Defence Wall stands at 22.3382 N, 114.1791 E in Shenshuibu District, Shenshuibu District. Stonecutters Island Barracks, Machine Gun Post Defence Wall is part of Military heritage in Shenshuibu District. Stonecutters Island Barracks, Machine Gun Post Defence Wall is protected under the national register listing from 1997 near Shenshuibu District. Stonecutters Island Barracks, Machine Gun Post Defence Wall and Shenshuibu District heritage groups share Military links.
+Stonecutters Island Barracks, Machine Gun Post Defence Wall belongs to the 1909 fort group of Shenshuibu District. Stonecutters Island Barracks, Machine Gun Post Defence Wall is part of Military heritage in Shenshuibu District. Stonecutters Island Barracks, Machine Gun Post Defence Wall is protected under the national register listing from 1997 near Shenshuibu District. Stonecutters Island Barracks, Machine Gun Post Defence Wall and Shenshuibu District heritage groups share Military links.
 
 ## History
-Stonecutters Island Barracks, Machine Gun Post Defence Wall reflects 1909 life in Shenshuibu District.
+Stonecutters Island Barracks, Machine Gun Post Defence Wall reflects 1909 life in Shenshuibu District. Stonecutters Island Barracks, Machine Gun Post Defence Wall belongs to the 1909 fort heritage of Hong Kong Special Administrative Region.
 
 ## Architecture
 Stonecutters Island Barracks, Machine Gun Post Defence Wall in Shenshuibu District shows fort form from the 1909 era.

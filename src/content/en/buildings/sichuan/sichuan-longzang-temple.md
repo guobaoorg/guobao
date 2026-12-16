@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Longzang Temple stands at 30.8259 N, 104.1562 E in Xindu District, Chengdu City. Longzang Temple is associated with Mural in Xindu District. Longzang Temple joined the national list in 2019 near Chengdu City. Longzang Temple and Chengdu City heritage groups share Mural links.
+Longzang Temple belongs to the Ming and building group of Xindu District. Longzang Temple is associated with Mural in Xindu District. Longzang Temple joined the national list in 2019 near Chengdu City. Longzang Temple and Chengdu City heritage groups share Mural links.
 
 ## History
-Longzang Temple reflects Ming and life in Xindu District. Local records place Longzang Temple within Xindu District history. Longzang Temple lies within Sichuan Province at 30.8259 N, 104.1562 E.
+Longzang Temple reflects Ming and life in Xindu District. Local records place Longzang Temple within Xindu District history. Longzang Temple belongs to the Ming and building heritage of Sichuan Province.
 
 ## Architecture
 Longzang Temple in Xindu District shows building form from the Ming and era. Longzang Temple reflects Ming and building practice in Xindu District.

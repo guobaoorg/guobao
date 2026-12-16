@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Jinyin Island Sunken Ship Site represents Stone Structure heritage in Sansha Municipal District, Sansha City. Jinyin Island Sunken Ship Site preserves Stone Structure features in Sansha Municipal District. Jinyin Island Sunken Ship Site joined the national list in 2019 near Sansha City. Jinyin Island Sunken Ship Site carries Stone Structure heritage in Sansha Municipal District, Sansha City.
+Jinyin Island Sunken Ship Site is a Southern Song site recorded in Sansha City. Jinyin Island Sunken Ship Site preserves Stone Structure features in Sansha Municipal District. Jinyin Island Sunken Ship Site joined the national list in 2019 near Sansha City. Jinyin Island Sunken Ship Site carries Stone Structure heritage in Sansha Municipal District, Sansha City.
 
 ## History
-Archives in Sansha City link Jinyin Island Sunken Ship Site to Sansha Municipal District. Jinyin Island Sunken Ship Site lies within Hainan Province at 16.8335 N, 112.3338 E.
+Archives in Sansha City link Jinyin Island Sunken Ship Site to Sansha Municipal District. Jinyin Island Sunken Ship Site belongs to the Southern Song site heritage of Hainan Province.
 
 ## Architecture
 Jinyin Island Sunken Ship Site preserves Stone Structure details in Sansha City. Details of Jinyin Island Sunken Ship Site show Stone Structure work in Sansha Municipal District.

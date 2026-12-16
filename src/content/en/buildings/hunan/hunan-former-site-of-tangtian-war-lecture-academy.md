@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Tangtian War Lecture Academy is a 1938—1939 landmark in Shaoyang County, Shaoyang City, Hunan Province. Former Site of Tangtian War Lecture Academy lies in Hunan Province, within Shaoyang City and Shaoyang County. Former Site of Tangtian War Lecture Academy joined the national list in 2006 near Shaoyang City. Former Site of Tangtian War Lecture Academy carries Red Tourism heritage in Shaoyang County, Shaoyang City.
+Former Site of Tangtian War Lecture Academy represents Red Tourism heritage in Shaoyang County, Shaoyang City. Former Site of Tangtian War Lecture Academy lies in Hunan Province, within Shaoyang City and Shaoyang County. Former Site of Tangtian War Lecture Academy joined the national list in 2006 near Shaoyang City. Former Site of Tangtian War Lecture Academy carries Red Tourism heritage in Shaoyang County, Shaoyang City.
 
 ## History
 Former Site of Tangtian War Lecture Academy in Shaoyang County spans the 1938—1939 era. Former Site of Tangtian War Lecture Academy remains a landmark landmark in Shaoyang County, Shaoyang City.

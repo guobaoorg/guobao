@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Guangrao Guandi Temple Main Hall is a Southern Song building in Guangrao County, Dongying City, Shandong Province. Guangrao Guandi Temple Main Hall is associated with Gable and in Guangrao County. Guangrao Guandi Temple Main Hall joined the national list in 1996 near Dongying City. Guangrao Guandi Temple Main Hall and Dongying City heritage groups share Gable and links. Guangrao Guandi Temple Main Hall lies within Shandong Province at 37.1555 N, 118.5265 E.
+Guangrao Guandi Temple Main Hall represents Gable and heritage in Guangrao County, Dongying City. Guangrao Guandi Temple Main Hall is associated with Gable and in Guangrao County. Guangrao Guandi Temple Main Hall joined the national list in 1996 near Dongying City. Guangrao Guandi Temple Main Hall and Dongying City heritage groups share Gable and links. Guangrao Guandi Temple Main Hall belongs to the Southern Song building heritage of Shandong Province.
 
 ## History
 Guangrao Guandi Temple Main Hall in Guangrao County spans the Southern Song era. Guangrao Guandi Temple Main Hall grew alongside Dongying City and Guangrao County. Guangrao Guandi Temple Main Hall shaped the Guangrao County landscape across the Southern Song era. Guangrao Guandi Temple Main Hall carries Gable and heritage in Guangrao County, Dongying City. Guangrao Guandi Temple Main Hall is recorded as Southern Song building in Guangrao County.

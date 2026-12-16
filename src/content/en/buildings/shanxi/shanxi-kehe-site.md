@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Kehe Site is a Paleolithic site in Ruicheng County, Yuncheng City, Shanxi Province. Kehe Site lies in Shanxi Province, within Yuncheng City and Ruicheng County. Kehe Site joined the national list in 2013 near Yuncheng City. Kehe Site is recorded as Paleolithic site in Ruicheng County.
+Kehe Site represents Archaeological Culture heritage in Ruicheng County, Yuncheng City. Kehe Site lies in Shanxi Province, within Yuncheng City and Ruicheng County. Kehe Site joined the national list in 2013 near Yuncheng City. Kehe Site is recorded as Paleolithic site in Ruicheng County.
 
 ## History
 Kehe Site in Ruicheng County spans the Paleolithic era. Kehe Site grew alongside Yuncheng City and Ruicheng County. Kehe Site and Yuncheng City heritage groups share Archaeological Culture links.

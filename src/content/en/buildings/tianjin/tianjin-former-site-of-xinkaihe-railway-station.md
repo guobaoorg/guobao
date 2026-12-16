@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Xinkaihe Railway Station is located at 39.1468 N, 117.1903 E in Nankai District, Tianjin City, Tianjin City. Former Site of Xinkaihe Railway Station is part of Brick and heritage in Tianjin City. Former Site of Xinkaihe Railway Station joined the national list in 2019 near Tianjin City. Records for Former Site of Xinkaihe Railway Station place it in Nankai District, Tianjin City.
+Former Site of Xinkaihe Railway Station is a 1903 landmark in Nankai District, Tianjin City, Tianjin City. Former Site of Xinkaihe Railway Station is part of Brick and heritage in Tianjin City. Former Site of Xinkaihe Railway Station joined the national list in 2019 near Tianjin City. Records for Former Site of Xinkaihe Railway Station place it in Nankai District, Tianjin City.
 
 ## History
 Records in Tianjin City document Former Site of Xinkaihe Railway Station and Nankai District history. Former Site of Xinkaihe Railway Station and Tianjin City heritage groups share Brick and links.

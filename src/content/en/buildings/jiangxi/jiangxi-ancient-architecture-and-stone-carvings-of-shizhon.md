@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ancient Architecture and Stone Carvings of Shizhong Mountain represents Cliff Inscriptions heritage in Hukou County, Jiujiang City. Ancient Architecture and Stone Carvings of Shizhong Mountain is part of Cliff Inscriptions heritage in Jiujiang City. Ancient Architecture and Stone Carvings of Shizhong Mountain joined the national list in 2013 near Jiujiang City. Ancient Architecture and Stone Carvings of Shizhong Mountain is recorded as Republic building in Hukou County.
+Ancient Architecture and Stone Carvings of Shizhong Mountain is a Republic building recorded in Jiujiang City. Ancient Architecture and Stone Carvings of Shizhong Mountain is part of Cliff Inscriptions heritage in Jiujiang City. Ancient Architecture and Stone Carvings of Shizhong Mountain joined the national list in 2013 near Jiujiang City. Ancient Architecture and Stone Carvings of Shizhong Mountain is recorded as Republic building in Hukou County.
 
 ## History
 Ancient Architecture and Stone Carvings of Shizhong Mountain reflects Republic life in Hukou County. Ancient Architecture and Stone Carvings of Shizhong Mountain reflects Republic building practice in Hukou County.

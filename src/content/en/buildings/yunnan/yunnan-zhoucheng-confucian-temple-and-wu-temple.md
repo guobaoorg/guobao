@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhoucheng Confucian Temple and Wu Temple represents Guandi Temple heritage in Binchuan County, Dali Bai Autonomous Prefecture. Zhoucheng Confucian Temple and Wu Temple preserves Guandi Temple features in Binchuan County. Zhoucheng Confucian Temple and Wu Temple joined the national list in 2006 near Dali Bai Autonomous Prefecture. Zhoucheng Confucian Temple and Wu Temple and Dali Bai Autonomous Prefecture heritage groups share Guandi Temple links.
+Zhoucheng Confucian Temple and Wu Temple is a Ming-Qing building recorded in Dali Bai Autonomous Prefecture. Zhoucheng Confucian Temple and Wu Temple preserves Guandi Temple features in Binchuan County. Zhoucheng Confucian Temple and Wu Temple joined the national list in 2006 near Dali Bai Autonomous Prefecture. Zhoucheng Confucian Temple and Wu Temple and Dali Bai Autonomous Prefecture heritage groups share Guandi Temple links.
 
 ## History
-Archives in Dali Bai Autonomous Prefecture link Zhoucheng Confucian Temple and Wu Temple to Binchuan County. Zhoucheng Confucian Temple and Wu Temple lies within Yunnan Province at 25.8730 N, 100.6200 E.
+Archives in Dali Bai Autonomous Prefecture link Zhoucheng Confucian Temple and Wu Temple to Binchuan County. Zhoucheng Confucian Temple and Wu Temple belongs to the Ming-Qing building heritage of Yunnan Province.
 
 ## Architecture
 Zhoucheng Confucian Temple and Wu Temple in Binchuan County shows building form from the Ming-Qing era.

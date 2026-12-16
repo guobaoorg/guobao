@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yongji Bianque Temple stands at 34.8679 N, 110.4420 E in Yongji City, Yuncheng City. Yongji Bianque Temple is associated with Living Heritage in Yongji City. Yongji Bianque Temple joined the national list in 2019 near Yuncheng City. Yongji Bianque Temple lies within Shanxi Province at 34.8679 N, 110.4420 E.
+Yongji Bianque Temple belongs to the Ming building group of Yongji City. Yongji Bianque Temple is associated with Living Heritage in Yongji City. Yongji Bianque Temple joined the national list in 2019 near Yuncheng City. Yongji Bianque Temple belongs to the Ming building heritage of Shanxi Province.
 
 ## History
 Yongji Bianque Temple has Ming origins in Yuncheng City. Local records place Yongji Bianque Temple within Yongji City history. Yongji Bianque Temple remains a building landmark in Yongji City, Yuncheng City.

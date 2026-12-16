@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Danxia Temple Pagoda Forest stands at 33.5133 N, 112.5532 E in Nanzhao County, Nanyang City. Danxia Temple Pagoda Forest lies in Henan Province, within Nanyang City and Nanzhao County. Danxia Temple Pagoda Forest joined the national list in 2019 near Nanyang City. Records for Danxia Temple Pagoda Forest place it in Nanzhao County, Nanyang City.
+Danxia Temple Pagoda Forest belongs to the Yuan-Qing building group of Nanzhao County. Danxia Temple Pagoda Forest lies in Henan Province, within Nanyang City and Nanzhao County. Danxia Temple Pagoda Forest joined the national list in 2019 near Nanyang City. Records for Danxia Temple Pagoda Forest place it in Nanzhao County, Nanyang City.
 
 ## History
 Danxia Temple Pagoda Forest in Nanzhao County spans the Yuan-Qing era. Danxia Temple Pagoda Forest keeps Buddhist Pagodas traditions near Nanyang City.
 
 ## Architecture
-At 33.5133 N, 112.5532 E, Danxia Temple Pagoda Forest shows building form. Danxia Temple Pagoda Forest combines Buddhist Pagodas with Yuan-Qing building work in Nanzhao County.
+Danxia Temple Pagoda Forest shows Yuan-Qing building form in Nanzhao County. Danxia Temple Pagoda Forest combines Buddhist Pagodas with Yuan-Qing building work in Nanzhao County.
 
 ## Features
 Danxia Temple Pagoda Forest adds a Yuan-Qing building case to Nanyang City. Protecting Danxia Temple Pagoda Forest shapes Nanzhao County and Nanyang City.

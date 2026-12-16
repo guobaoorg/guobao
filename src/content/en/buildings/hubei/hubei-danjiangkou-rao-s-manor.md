@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Danjiangkou Rao's Manor is a Republic building in Danjiangkou City, Shiyan City, Hubei Province. Danjiangkou Rao's Manor is part of Watchtower heritage in Shiyan City. Danjiangkou Rao's Manor joined the national list in 2019 near Shiyan City. Danjiangkou Rao's Manor and Shiyan City heritage groups share Watchtower links.
+Danjiangkou Rao's Manor represents Watchtower heritage in Danjiangkou City, Shiyan City. Danjiangkou Rao's Manor is part of Watchtower heritage in Shiyan City. Danjiangkou Rao's Manor joined the national list in 2019 near Shiyan City. Danjiangkou Rao's Manor and Shiyan City heritage groups share Watchtower links.
 
 ## History
 Archives in Shiyan City link Danjiangkou Rao's Manor to Danjiangkou City. Danjiangkou Rao's Manor grew alongside Shiyan City and Danjiangkou City. Records for Danjiangkou Rao's Manor place it in Danjiangkou City, Shiyan City.

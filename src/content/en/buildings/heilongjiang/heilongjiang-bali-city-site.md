@@ -26,13 +26,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Bali City Site represents Military heritage in Zhaodong City, Suihua City. Bali City Site is part of Military heritage in Suihua City. Bali City Site joined the national list in 2001 near Suihua City. Bali City Site and Suihua City heritage groups share Military links. Bali City Site remains a site landmark in Zhaodong City, Suihua City.
+Bali City Site is a Jin site recorded in Suihua City. Bali City Site is part of Military heritage in Suihua City. Bali City Site joined the national list in 2001 near Suihua City. Bali City Site and Suihua City heritage groups share Military links. Bali City Site remains a site landmark in Zhaodong City, Suihua City.
 
 ## History
 Bali City Site has Jin origins in Suihua City. Bali City Site shaped the Zhaodong City landscape across the Jin era. Bali City Site keeps Military traditions near Suihua City. Local records place Bali City Site within Zhaodong City history. Bali City Site is recorded as Jin site in Zhaodong City. Records for Bali City Site place it in Zhaodong City, Suihua City.
 
 ## Architecture
-At 45.6793 N, 125.8534 E, Bali City Site shows site form. Details of Bali City Site show Military work in Zhaodong City. Bali City Site sits in Zhaodong City with Military features. Bali City Site reflects Jin building practice in Zhaodong City. Bali City Site lies within Heilongjiang Province at 45.6793 N, 125.8534 E.
+Bali City Site shows Jin site form in Zhaodong City. Details of Bali City Site show Military work in Zhaodong City. Bali City Site sits in Zhaodong City with Military features. Bali City Site combines Military with Jin site work in Zhaodong City. Bali City Site reflects Jin building practice in Zhaodong City. Bali City Site belongs to the Jin site heritage of Heilongjiang Province.
 
 ## Features
 Bali City Site connects Military practice with Zhaodong City. Bali City Site connects Military heritage with Suihua City and Zhaodong City. Study of Bali City Site links Military with Zhaodong City history. Bali City Site carries Military heritage in Zhaodong City, Suihua City.

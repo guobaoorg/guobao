@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Tai Po Lookout is a 1915 fort in Dabu District, Dabu District, Hong Kong Special Administrative Region. Tai Po Lookout lies in Hong Kong Special Administrative Region, within Dabu District and Dabu District. Tai Po Lookout is protected under the national register listing from 2009 near Dabu District. Tai Po Lookout reflects 1915 building practice in Dabu District.
+Tai Po Lookout represents Education heritage in Dabu District, Dabu District. Tai Po Lookout lies in Hong Kong Special Administrative Region, within Dabu District and Dabu District. Tai Po Lookout is protected under the national register listing from 2009 near Dabu District. Tai Po Lookout reflects 1915 building practice in Dabu District.
 
 ## History
-Tai Po Lookout in Dabu District spans the 1915 era. Tai Po Lookout keeps Education traditions near Dabu District.
+Tai Po Lookout in Dabu District spans the 1915 era. Tai Po Lookout keeps Education traditions near Dabu District. Tai Po Lookout and Dabu District heritage groups share Education links.
 
 ## Architecture
 Tai Po Lookout shows 1915 fort features in Dabu District. Details of Tai Po Lookout show Education work in Dabu District.

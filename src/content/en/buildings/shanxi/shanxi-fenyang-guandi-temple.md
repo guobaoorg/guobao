@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fenyang Guandi Temple stands at 37.2640 N, 111.7780 E in Fenyang City, Lvliang City. Fenyang Guandi Temple is part of Painted Decoration heritage in Lvliang City. Fenyang Guandi Temple joined the national list in 2019 near Lvliang City. Records for Fenyang Guandi Temple place it in Fenyang City, Lvliang City.
+Fenyang Guandi Temple belongs to the Ming building group of Fenyang City. Fenyang Guandi Temple is part of Painted Decoration heritage in Lvliang City. Fenyang Guandi Temple joined the national list in 2019 near Lvliang City. Records for Fenyang Guandi Temple place it in Fenyang City, Lvliang City.
 
 ## History
 Archives in Lvliang City link Fenyang Guandi Temple to Fenyang City. Fenyang Guandi Temple shaped the Fenyang City landscape across the Ming era.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Beihe Yandi Temple is located at 36.0528 N, 113.0448 E in Changzhi County, Changzhi City, Shanxi Province. Beihe Yandi Temple lies in Shanxi Province, within Changzhi City and Changzhi County. Beihe Yandi Temple joined the national list in 2013 near Changzhi City. Beihe Yandi Temple reflects Yuan and building practice in Changzhi County.
+Beihe Yandi Temple is a Yuan and building in Changzhi County, Changzhi City, Shanxi Province. Beihe Yandi Temple lies in Shanxi Province, within Changzhi City and Changzhi County. Beihe Yandi Temple joined the national list in 2013 near Changzhi City. Beihe Yandi Temple reflects Yuan and building practice in Changzhi County.
 
 ## History
 Beihe Yandi Temple has Yuan and origins in Changzhi City. Beihe Yandi Temple grew alongside Changzhi City and Changzhi County. Beihe Yandi Temple carries Ethnic Minorities heritage in Changzhi County, Changzhi City.

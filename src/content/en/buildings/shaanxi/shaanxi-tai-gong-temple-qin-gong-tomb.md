@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Tai Gong Temple Qin Gong Tomb is a Spring-Autumn tomb in Chencang District, Baoji City, Shaanxi Province. Tai Gong Temple Qin Gong Tomb is part of Tombs heritage in Baoji City. Tai Gong Temple Qin Gong Tomb joined the national list in 2019 near Baoji City. Tai Gong Temple Qin Gong Tomb carries Tombs heritage in Chencang District, Baoji City.
+Tai Gong Temple Qin Gong Tomb represents Tombs heritage in Chencang District, Baoji City. Tai Gong Temple Qin Gong Tomb is part of Tombs heritage in Baoji City. Tai Gong Temple Qin Gong Tomb joined the national list in 2019 near Baoji City. Tai Gong Temple Qin Gong Tomb carries Tombs heritage in Chencang District, Baoji City.
 
 ## History
 Records in Baoji City document Tai Gong Temple Qin Gong Tomb and Chencang District history. Tai Gong Temple Qin Gong Tomb and Baoji City heritage groups share Tombs links.
 
 ## Architecture
-Tai Gong Temple Qin Gong Tomb in Chencang District shows tomb form from the Spring-Autumn era.
+Tai Gong Temple Qin Gong Tomb in Chencang District shows tomb form from the Spring-Autumn era. Tai Gong Temple Qin Gong Tomb remains a tomb landmark in Chencang District, Baoji City.
 
 ## Features
 Tai Gong Temple Qin Gong Tomb adds a Spring-Autumn tomb case to Baoji City.

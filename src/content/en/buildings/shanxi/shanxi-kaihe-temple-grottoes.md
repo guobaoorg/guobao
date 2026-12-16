@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Kaihe Temple Grottoes represents Cliff Inscriptions heritage in Pingding County, Yangquan City. Kaihe Temple Grottoes belongs to the Southern and grotto group of Pingding County. Kaihe Temple Grottoes joined the national list in 2013 near Yangquan City. Kaihe Temple Grottoes reflects Southern and building practice in Pingding County.
+Kaihe Temple Grottoes is a Southern and grotto recorded in Yangquan City. Kaihe Temple Grottoes belongs to the Southern and grotto group of Pingding County. Kaihe Temple Grottoes joined the national list in 2013 near Yangquan City. Kaihe Temple Grottoes reflects Southern and building practice in Pingding County.
 
 ## History
 Kaihe Temple Grottoes reflects Southern and life in Pingding County. Local records place Kaihe Temple Grottoes within Pingding County history. Kaihe Temple Grottoes is recorded as Southern and grotto in Pingding County.

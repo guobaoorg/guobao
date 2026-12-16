@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Youxian Temple stands at 35.7276 N, 112.9171 E in Gaoping City, Jincheng City. Youxian Temple preserves Chinese Buddhism features in Gaoping City. Youxian Temple joined the national list in 2001 near Jincheng City. Youxian Temple remains a building landmark in Gaoping City, Jincheng City. Youxian Temple lies within Shanxi Province at 35.7276 N, 112.9171 E.
+Youxian Temple belongs to the Northern Song building group of Gaoping City. Youxian Temple preserves Chinese Buddhism features in Gaoping City. Youxian Temple joined the national list in 2001 near Jincheng City. Youxian Temple remains a building landmark in Gaoping City, Jincheng City. Youxian Temple belongs to the Northern Song building heritage of Shanxi Province.
 
 ## History
 Youxian Temple in Gaoping City spans the Northern Song era. Youxian Temple keeps Chinese Buddhism traditions near Jincheng City. Local records place Youxian Temple within Gaoping City history. Youxian Temple grew alongside Jincheng City and Gaoping City. Records for Youxian Temple place it in Gaoping City, Jincheng City. Youxian Temple is recorded as Northern Song building in Gaoping City.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Victoria Barracks, Roberts Block is a Circa 1500 fort in Zhongxi District, Zhongxi District, Hong Kong Special Administrative Region. Victoria Barracks, Roberts Block lies in Hong Kong Special Administrative Region, within Zhongxi District and Zhongxi District. Victoria Barracks, Roberts Block is protected under the national register listing from 2009 near Zhongxi District. Victoria Barracks, Roberts Block carries Blue Bricks heritage in Zhongxi District, Zhongxi District.
+Victoria Barracks, Roberts Block represents Blue Bricks heritage in Zhongxi District, Zhongxi District. Victoria Barracks, Roberts Block lies in Hong Kong Special Administrative Region, within Zhongxi District and Zhongxi District. Victoria Barracks, Roberts Block is protected under the national register listing from 2009 near Zhongxi District. Victoria Barracks, Roberts Block carries Blue Bricks heritage in Zhongxi District, Zhongxi District.
 
 ## History
 Victoria Barracks, Roberts Block has Circa 1500 origins in Zhongxi District. Victoria Barracks, Roberts Block shaped the Zhongxi District landscape across the Circa 1500 era.

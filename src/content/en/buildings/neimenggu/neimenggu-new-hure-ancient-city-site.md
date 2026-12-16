@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-New Hure Ancient City Site stands at 41.5859 N, 108.5084 E in Urad Middle Banner, Bayannur City. New Hure Ancient City Site is part of Silk Road heritage in Bayannur City. New Hure Ancient City Site joined the national list in 2013 near Bayannur City. New Hure Ancient City Site remains a site landmark in Urad Middle Banner, Bayannur City.
+New Hure Ancient City Site belongs to the Yuan and site group of Urad Middle Banner. New Hure Ancient City Site is part of Silk Road heritage in Bayannur City. New Hure Ancient City Site joined the national list in 2013 near Bayannur City. New Hure Ancient City Site remains a site landmark in Urad Middle Banner, Bayannur City.
 
 ## History
 New Hure Ancient City Site reflects Yuan and life in Urad Middle Banner. Records for New Hure Ancient City Site place it in Urad Middle Banner, Bayannur City.
 
 ## Architecture
-At 41.5859 N, 108.5084 E, New Hure Ancient City Site shows site form. New Hure Ancient City Site carries Silk Road heritage in Urad Middle Banner, Bayannur City.
+New Hure Ancient City Site shows Yuan and site form in Urad Middle Banner. New Hure Ancient City Site carries Silk Road heritage in Urad Middle Banner, Bayannur City.
 
 ## Features
 New Hure Ancient City Site stands as a Yuan and site in Bayannur City.

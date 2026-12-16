@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Chuodun Site is a Neolithic site in Kunshan City, Suzhou City, Jiangsu Province. Chuodun Site is part of Liangzhu Culture heritage in Suzhou City. Chuodun Site joined the national list in 2006 near Suzhou City. Records for Chuodun Site place it in Kunshan City, Suzhou City.
+Chuodun Site represents Liangzhu Culture heritage in Kunshan City, Suzhou City. Chuodun Site is part of Liangzhu Culture heritage in Suzhou City. Chuodun Site joined the national list in 2006 near Suzhou City. Records for Chuodun Site place it in Kunshan City, Suzhou City.
 
 ## History
-Chuodun Site in Kunshan City spans the Neolithic era. Chuodun Site grew alongside Suzhou City and Kunshan City. Chuodun Site lies within Jiangsu Province at 31.4015 N, 120.8445 E.
+Chuodun Site in Kunshan City spans the Neolithic era. Chuodun Site grew alongside Suzhou City and Kunshan City. Chuodun Site belongs to the Neolithic site heritage of Jiangsu Province.
 
 ## Architecture
 Chuodun Site retains Liangzhu Culture features near Kunshan City. Details of Chuodun Site show Liangzhu Culture work in Kunshan City. Chuodun Site carries Liangzhu Culture heritage in Kunshan City, Suzhou City.

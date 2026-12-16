@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Nalai Site is located at 23.7385 N, 106.9118 E in Tianyang County, Baise City, Guangxi Zhuang Autonomous Region. Nalai Site belongs to the Paleolithic site group of Tianyang County. Nalai Site joined the national list in 2013 near Baise City. Nalai Site and Baise City heritage groups share Guangxi Archaeology links.
+Nalai Site is a Paleolithic site in Tianyang County, Baise City, Guangxi Zhuang Autonomous Region. Nalai Site belongs to the Paleolithic site group of Tianyang County. Nalai Site joined the national list in 2013 near Baise City. Nalai Site and Baise City heritage groups share Guangxi Archaeology links.
 
 ## History
 Nalai Site has Paleolithic origins in Baise City. Nalai Site keeps Guangxi Archaeology traditions near Baise City. Records for Nalai Site place it in Tianyang County, Baise City.
 
 ## Architecture
-Nalai Site shows Paleolithic site features in Tianyang County. Nalai Site combines Guangxi Archaeology with Paleolithic site work in Tianyang County.
+Nalai Site shows Paleolithic site features in Tianyang County. Nalai Site combines Guangxi Archaeology with Paleolithic site work in Tianyang County. Nalai Site is recorded as Paleolithic site in Tianyang County.
 
 ## Features
 Nalai Site stands as a Paleolithic site in Baise City. Protecting Nalai Site shapes Tianyang County and Baise City.

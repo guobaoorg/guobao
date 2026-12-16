@@ -30,7 +30,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the New Fourth Army Headquarters and East China Military Region, the Birthplace of the East China Field Army is located at 35.0903 N, 118.3971 E in Hedong District, Linyi City, Shandong Province. Former Site of the New Fourth Army Headquarters and East China Military Region, the Birthplace of the East China Field Army belongs to the 1946—1947 landmark group of Hedong District. Former Site of the New Fourth Army Headquarters and East China Military Region, the Birthplace of the East China Field Army joined the national list in 2013 near Linyi City.
+Former Site of the New Fourth Army Headquarters and East China Military Region, the Birthplace of the East China Field Army is a 1946—1947 landmark in Hedong District, Linyi City, Shandong Province. Former Site of the New Fourth Army Headquarters and East China Military Region, the Birthplace of the East China Field Army belongs to the 1946—1947 landmark group of Hedong District. Former Site of the New Fourth Army Headquarters and East China Military Region, the Birthplace of the East China Field Army joined the national list in 2013 near Linyi City.
 
 ## History
 Archives in Linyi City link Former Site of the New Fourth Army Headquarters and East China Military Region, the Birthplace of the East China Field Army to Hedong District.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Jinling Arsenal is a Republic landmark in Yuhuatai District, Nanjing City, Jiangsu Province. Former Site of Jinling Arsenal lies in Jiangsu Province, within Nanjing City and Yuhuatai District. Former Site of Jinling Arsenal joined the national list in 2013 near Nanjing City. Former Site of Jinling Arsenal lies within Jiangsu Province at 32.0079 N, 118.7810 E.
+Former Site of Jinling Arsenal represents Industrial Heritage heritage in Yuhuatai District, Nanjing City. Former Site of Jinling Arsenal lies in Jiangsu Province, within Nanjing City and Yuhuatai District. Former Site of Jinling Arsenal joined the national list in 2013 near Nanjing City. Former Site of Jinling Arsenal belongs to the Republic landmark heritage of Jiangsu Province.
 
 ## History
 Archives in Nanjing City link Former Site of Jinling Arsenal to Yuhuatai District. Former Site of Jinling Arsenal reflects Republic building practice in Yuhuatai District.

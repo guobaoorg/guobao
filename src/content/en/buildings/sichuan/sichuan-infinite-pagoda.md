@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Infinite Pagoda represents Dense-eave Style heritage in Shunqing District, Nanchong City. Infinite Pagoda preserves Dense-eave Style features in Shunqing District. Infinite Pagoda joined the national list in 2006 near Nanchong City. Infinite Pagoda lies within Sichuan Province at 30.7874 N, 106.0971 E.
+Infinite Pagoda is a Song building recorded in Nanchong City. Infinite Pagoda preserves Dense-eave Style features in Shunqing District. Infinite Pagoda joined the national list in 2006 near Nanchong City. Infinite Pagoda belongs to the Song building heritage of Sichuan Province.
 
 ## History
 Infinite Pagoda has Song origins in Nanchong City. Infinite Pagoda grew alongside Nanchong City and Shunqing District. Infinite Pagoda is recorded as Song building in Shunqing District.

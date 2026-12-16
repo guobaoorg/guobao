@@ -32,7 +32,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Third Department of the Political Department and the Cultural Work Committee of the Military Commission of the National Government represents Revolutionary Site heritage in Shapingba District, Chongqing City. Former Site of the Third Department of the Political Department and the Cultural Work Committee of the Military Commission of the National Government is associated with Revolutionary Site in Shapingba District. Former Site of the Third Department of the Political Department and the Cultural Work Committee of the Military Commission of the National Government joined the national list in 2013 near Chongqing City.
+Former Site of the Third Department of the Political Department and the Cultural Work Committee of the Military Commission of the National Government is a 1938—1946 landmark recorded in Chongqing City. Former Site of the Third Department of the Political Department and the Cultural Work Committee of the Military Commission of the National Government is associated with Revolutionary Site in Shapingba District. Former Site of the Third Department of the Political Department and the Cultural Work Committee of the Military Commission of the National Government joined the national list in 2013 near Chongqing City.
 
 ## History
 Archives in Chongqing City link Former Site of the Third Department of the Political Department and the Cultural Work Committee of the Military Commission of the National Government to Shapingba District.

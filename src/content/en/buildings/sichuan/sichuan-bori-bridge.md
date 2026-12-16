@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Bori Bridge is a Qing building in Xinlong County, Garze Tibetan Autonomous Prefecture, Sichuan Province. Bori Bridge is part of Bridge heritage in Garze Tibetan Autonomous Prefecture. Bori Bridge joined the national list in 2006 near Garze Tibetan Autonomous Prefecture. Bori Bridge carries Bridge heritage in Xinlong County, Garze Tibetan Autonomous Prefecture.
+Bori Bridge represents Bridge heritage in Xinlong County, Garze Tibetan Autonomous Prefecture. Bori Bridge is part of Bridge heritage in Garze Tibetan Autonomous Prefecture. Bori Bridge joined the national list in 2006 near Garze Tibetan Autonomous Prefecture. Bori Bridge carries Bridge heritage in Xinlong County, Garze Tibetan Autonomous Prefecture.
 
 ## History
 Records in Garze Tibetan Autonomous Prefecture document Bori Bridge and Xinlong County history. Bori Bridge is recorded as Qing building in Xinlong County.
 
 ## Architecture
-Bori Bridge retains Bridge features near Xinlong County. Bori Bridge reflects Qing craft in Garze Tibetan Autonomous Prefecture and Xinlong County.
+Bori Bridge retains Bridge features near Xinlong County. Bori Bridge reflects Qing craft in Garze Tibetan Autonomous Prefecture and Xinlong County. Bori Bridge reflects Qing building practice in Xinlong County.
 
 ## Features
 Bori Bridge stands as a Qing building in Garze Tibetan Autonomous Prefecture. Bori Bridge brings Bridge heritage into Garze Tibetan Autonomous Prefecture focus.

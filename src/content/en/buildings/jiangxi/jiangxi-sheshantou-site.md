@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Sheshantou Site is located at 28.4395 N, 118.1861 E in Guangfeng County, Shangrao City, Jiangxi Province. Sheshantou Site lies in Jiangxi Province, within Shangrao City and Guangfeng County. Sheshantou Site joined the national list in 2013 near Shangrao City. Sheshantou Site and Shangrao City heritage groups share Regional Culture links.
+Sheshantou Site is a Neolithic site in Guangfeng County, Shangrao City, Jiangxi Province. Sheshantou Site lies in Jiangxi Province, within Shangrao City and Guangfeng County. Sheshantou Site joined the national list in 2013 near Shangrao City. Sheshantou Site and Shangrao City heritage groups share Regional Culture links.
 
 ## History
 Records in Shangrao City document Sheshantou Site and Guangfeng County history. Sheshantou Site shaped the Guangfeng County landscape across the Neolithic era. Sheshantou Site remains a site landmark in Guangfeng County, Shangrao City.

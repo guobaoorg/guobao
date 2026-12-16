@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Shiqian Wanshou Palace is located at 27.5262 N, 108.2280 E in Shiqian County, Tongren City, Guizhou Province. Shiqian Wanshou Palace belongs to the Ming building group of Shiqian County. Shiqian Wanshou Palace joined the national list in 2001 near Tongren City. Shiqian Wanshou Palace remains a building landmark in Shiqian County, Tongren City. Shiqian Wanshou Palace carries Historic District heritage in Shiqian County, Tongren City.
+Shiqian Wanshou Palace is a Ming building in Shiqian County, Tongren City, Guizhou Province. Shiqian Wanshou Palace belongs to the Ming building group of Shiqian County. Shiqian Wanshou Palace joined the national list in 2001 near Tongren City. Shiqian Wanshou Palace remains a building landmark in Shiqian County, Tongren City. Shiqian Wanshou Palace carries Historic District heritage in Shiqian County, Tongren City.
 
 ## History
-Shiqian Wanshou Palace reflects Ming life in Shiqian County. Shiqian Wanshou Palace grew alongside Tongren City and Shiqian County. Shiqian Wanshou Palace shaped the Shiqian County landscape across the Ming era. Shiqian Wanshou Palace keeps Historic District traditions near Tongren City. Shiqian Wanshou Palace lies within Guizhou Province at 27.5262 N, 108.2280 E. Shiqian Wanshou Palace is recorded as Ming building in Shiqian County.
+Shiqian Wanshou Palace reflects Ming life in Shiqian County. Shiqian Wanshou Palace grew alongside Tongren City and Shiqian County. Shiqian Wanshou Palace shaped the Shiqian County landscape across the Ming era. Shiqian Wanshou Palace keeps Historic District traditions near Tongren City. Shiqian Wanshou Palace belongs to the Ming building heritage of Guizhou Province. Shiqian Wanshou Palace is recorded as Ming building in Shiqian County.
 
 ## Architecture
 Shiqian Wanshou Palace in Shiqian County shows building form from the Ming era. Details of Shiqian Wanshou Palace show Historic District work in Shiqian County. Shiqian Wanshou Palace sits in Shiqian County with Historic District features. Records for Shiqian Wanshou Palace place it in Shiqian County, Tongren City. Shiqian Wanshou Palace and Tongren City heritage groups share Historic District links.

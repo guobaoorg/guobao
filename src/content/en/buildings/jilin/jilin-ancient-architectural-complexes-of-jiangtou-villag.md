@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Ancient Architectural Complexes of Jiangtou Village and Changgangling Village is a Republic building in Yongji County, Jilin City, Jilin Province. Ancient Architectural Complexes of Jiangtou Village and Changgangling Village is associated with building in Yongji County. Ancient Architectural Complexes of Jiangtou Village and Changgangling Village joined the national list in 2006 near Jilin City. Ancient Architectural Complexes of Jiangtou Village and Changgangling Village carries building heritage in Yongji County, Jilin City.
+Ancient Architectural Complexes of Jiangtou Village and Changgangling Village represents building heritage in Yongji County, Jilin City. Ancient Architectural Complexes of Jiangtou Village and Changgangling Village is associated with building in Yongji County. Ancient Architectural Complexes of Jiangtou Village and Changgangling Village joined the national list in 2006 near Jilin City. Ancient Architectural Complexes of Jiangtou Village and Changgangling Village carries building heritage in Yongji County, Jilin City.
 
 ## History
-Ancient Architectural Complexes of Jiangtou Village and Changgangling Village has Republic origins in Jilin City.
+Ancient Architectural Complexes of Jiangtou Village and Changgangling Village has Republic origins in Jilin City. Ancient Architectural Complexes of Jiangtou Village and Changgangling Village and Jilin City heritage groups share building links.
 
 ## Architecture
 Ancient Architectural Complexes of Jiangtou Village and Changgangling Village shows Republic building features in Yongji County.

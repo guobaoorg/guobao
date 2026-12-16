@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wentong Tower represents Brick and heritage in Huai'an District, Huai'an City. Wentong Tower belongs to the Song building group of Huai'an District. Wentong Tower joined the national list in 2013 near Huai'an City. Wentong Tower is recorded as Song building in Huai'an District.
+Wentong Tower is a Song building recorded in Huai'an City. Wentong Tower belongs to the Song building group of Huai'an District. Wentong Tower joined the national list in 2013 near Huai'an City. Wentong Tower is recorded as Song building in Huai'an District.
 
 ## History
 Archives in Huai'an City link Wentong Tower to Huai'an District. Local records place Wentong Tower within Huai'an District history. Records for Wentong Tower place it in Huai'an District, Huai'an City.

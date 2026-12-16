@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Cailing City Site is a Warring-States site in Taoyuan County, Changde City, Hunan Province. Cailing City Site preserves Ancient City features in Taoyuan County. Cailing City Site joined the national list in 2013 near Changde City. Records for Cailing City Site place it in Taoyuan County, Changde City.
+Cailing City Site represents Ancient City heritage in Taoyuan County, Changde City. Cailing City Site preserves Ancient City features in Taoyuan County. Cailing City Site joined the national list in 2013 near Changde City. Records for Cailing City Site place it in Taoyuan County, Changde City.
 
 ## History
 Archives in Changde City link Cailing City Site to Taoyuan County. Local records place Cailing City Site within Taoyuan County history. Cailing City Site reflects Warring-States building practice in Taoyuan County.

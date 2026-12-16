@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Communist Party of China Manchuria Provincial Committee is located at 41.8053 N, 123.4183 E in Heping District, Shenyang City, Liaoning Province. Former Site of the Communist Party of China Manchuria Provincial Committee is associated with Red Tourism in Heping District. Former Site of the Communist Party of China Manchuria Provincial Committee joined the national list in 2019 near Shenyang City.
+Former Site of the Communist Party of China Manchuria Provincial Committee is a 1927—1929 landmark in Heping District, Shenyang City, Liaoning Province. Former Site of the Communist Party of China Manchuria Provincial Committee is associated with Red Tourism in Heping District. Former Site of the Communist Party of China Manchuria Provincial Committee joined the national list in 2019 near Shenyang City. Former Site of the Communist Party of China Manchuria Provincial Committee carries Red Tourism heritage in Heping District, Shenyang City.
 
 ## History
 Archives in Shenyang City link Former Site of the Communist Party of China Manchuria Provincial Committee to Heping District.
 
 ## Architecture
-At 41.8053 N, 123.4183 E, Former Site of the Communist Party of China Manchuria Provincial Committee shows landmark form.
+Former Site of the Communist Party of China Manchuria Provincial Committee shows 1927—1929 landmark form in Heping District.
 
 ## Features
 Former Site of the Communist Party of China Manchuria Provincial Committee stands as a 1927—1929 landmark in Shenyang City.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Li Xiannian's Former Residence represents Red Tourism heritage in Huangpi District, Wuhan City. Li Xiannian's Former Residence is part of Red Tourism heritage in Wuhan City. Li Xiannian's Former Residence joined the national list in 2006 near Wuhan City. Li Xiannian's Former Residence lies within Hubei Province at 31.1510 N, 114.5148 E.
+Li Xiannian's Former Residence is a Qing landmark recorded in Wuhan City. Li Xiannian's Former Residence is part of Red Tourism heritage in Wuhan City. Li Xiannian's Former Residence joined the national list in 2006 near Wuhan City. Li Xiannian's Former Residence belongs to the Qing landmark heritage of Hubei Province.
 
 ## History
 Records in Wuhan City document Li Xiannian's Former Residence and Huangpi District history. Li Xiannian's Former Residence is recorded as Qing landmark in Huangpi District.

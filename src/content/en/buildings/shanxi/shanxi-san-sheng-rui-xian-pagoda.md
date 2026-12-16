@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-San Sheng Rui Xian Pagoda is a Jin building in Zezhou County, Jincheng City, Shanxi Province. San Sheng Rui Xian Pagoda is part of Octagonal heritage in Jincheng City. San Sheng Rui Xian Pagoda joined the national list in 2006 near Jincheng City. San Sheng Rui Xian Pagoda remains a building landmark in Zezhou County, Jincheng City.
+San Sheng Rui Xian Pagoda represents Octagonal heritage in Zezhou County, Jincheng City. San Sheng Rui Xian Pagoda is part of Octagonal heritage in Jincheng City. San Sheng Rui Xian Pagoda joined the national list in 2006 near Jincheng City. San Sheng Rui Xian Pagoda remains a building landmark in Zezhou County, Jincheng City.
 
 ## History
 Records in Jincheng City document San Sheng Rui Xian Pagoda and Zezhou County history. San Sheng Rui Xian Pagoda carries Octagonal heritage in Zezhou County, Jincheng City.
 
 ## Architecture
-San Sheng Rui Xian Pagoda retains Octagonal features near Zezhou County. San Sheng Rui Xian Pagoda sits in Zezhou County with Octagonal features.
+San Sheng Rui Xian Pagoda retains Octagonal features near Zezhou County. San Sheng Rui Xian Pagoda sits in Zezhou County with Octagonal features. San Sheng Rui Xian Pagoda belongs to the Jin building heritage of Shanxi Province.
 
 ## Features
 San Sheng Rui Xian Pagoda stands as a Jin building in Jincheng City.

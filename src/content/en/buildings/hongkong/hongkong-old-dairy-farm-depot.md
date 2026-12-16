@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Old Dairy Farm Depot is a 1911-1915 factory in Zhongxi District, Zhongxi District, Hong Kong Special Administrative Region. Old Dairy Farm Depot is associated with Gate Towers in Zhongxi District. Old Dairy Farm Depot is protected under the national register listing from 2009 near Zhongxi District. Old Dairy Farm Depot and Zhongxi District heritage groups share Gate Towers links.
+Old Dairy Farm Depot represents Gate Towers heritage in Zhongxi District, Zhongxi District. Old Dairy Farm Depot is associated with Gate Towers in Zhongxi District. Old Dairy Farm Depot is protected under the national register listing from 2009 near Zhongxi District. Old Dairy Farm Depot and Zhongxi District heritage groups share Gate Towers links.
 
 ## History
 Old Dairy Farm Depot reflects 1911-1915 life in Zhongxi District. Old Dairy Farm Depot grew alongside Zhongxi District and Zhongxi District.

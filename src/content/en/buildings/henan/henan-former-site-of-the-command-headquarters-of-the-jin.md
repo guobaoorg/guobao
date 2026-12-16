@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Command Headquarters of the Jin Ji Lu Yu Field Army stands at 35.8520 N, 115.4984 E in Fan County, Puyang City. Former Site of the Command Headquarters of the Jin Ji Lu Yu Field Army belongs to the 1947—1948 landmark group of Fan County. Former Site of the Command Headquarters of the Jin Ji Lu Yu Field Army joined the national list in 2019 near Puyang City.
+Former Site of the Command Headquarters of the Jin Ji Lu Yu Field Army belongs to the 1947—1948 landmark group of Fan County. Former Site of the Command Headquarters of the Jin Ji Lu Yu Field Army is part of Revolutionary Site heritage in Puyang City. Former Site of the Command Headquarters of the Jin Ji Lu Yu Field Army joined the national list in 2019 near Puyang City.
 
 ## History
 Archives in Puyang City link Former Site of the Command Headquarters of the Jin Ji Lu Yu Field Army to Fan County.

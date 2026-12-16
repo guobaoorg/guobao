@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fengqi Wu Family Mansion represents Residence heritage in Zherong County, Ningde City. Fengqi Wu Family Mansion preserves Residence features in Zherong County. Fengqi Wu Family Mansion joined the national list in 2013 near Ningde City. Fengqi Wu Family Mansion reflects Qing building practice in Zherong County.
+Fengqi Wu Family Mansion is a Qing building recorded in Ningde City. Fengqi Wu Family Mansion preserves Residence features in Zherong County. Fengqi Wu Family Mansion joined the national list in 2013 near Ningde City. Fengqi Wu Family Mansion reflects Qing building practice in Zherong County.
 
 ## History
 Fengqi Wu Family Mansion reflects Qing life in Zherong County. Local records place Fengqi Wu Family Mansion within Zherong County history. Records for Fengqi Wu Family Mansion place it in Zherong County, Ningde City.

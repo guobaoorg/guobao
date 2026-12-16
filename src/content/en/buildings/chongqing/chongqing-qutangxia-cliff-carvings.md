@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qutangxia Cliff Carvings represents Cliff Inscriptions heritage in Fengjie County, Chongqing City. Qutangxia Cliff Carvings belongs to the Southern-Republic grotto group of Fengjie County. Qutangxia Cliff Carvings joined the national list in 2013 near Chongqing City. Qutangxia Cliff Carvings and Chongqing City heritage groups share Cliff Inscriptions links.
+Qutangxia Cliff Carvings is a Southern-Republic grotto recorded in Chongqing City. Qutangxia Cliff Carvings belongs to the Southern-Republic grotto group of Fengjie County. Qutangxia Cliff Carvings joined the national list in 2013 near Chongqing City. Qutangxia Cliff Carvings and Chongqing City heritage groups share Cliff Inscriptions links.
 
 ## History
 Qutangxia Cliff Carvings has Southern-Republic origins in Chongqing City. Qutangxia Cliff Carvings shaped the Fengjie County landscape across the Southern-Republic era. Qutangxia Cliff Carvings remains a grotto landmark in Fengjie County, Chongqing City.

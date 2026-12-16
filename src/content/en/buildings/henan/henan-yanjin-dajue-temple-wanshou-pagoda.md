@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yanjin Dajue Temple Wanshou Pagoda is located at 35.1455 N, 114.1955 E in Yanjin County, Xinxiang City, Henan Province. Yanjin Dajue Temple Wanshou Pagoda preserves Pavilion Style features in Yanjin County. Yanjin Dajue Temple Wanshou Pagoda joined the national list in 2019 near Xinxiang City. Yanjin Dajue Temple Wanshou Pagoda lies within Henan Province at 35.1455 N, 114.1955 E.
+Yanjin Dajue Temple Wanshou Pagoda is a Ming building in Yanjin County, Xinxiang City, Henan Province. Yanjin Dajue Temple Wanshou Pagoda preserves Pavilion Style features in Yanjin County. Yanjin Dajue Temple Wanshou Pagoda joined the national list in 2019 near Xinxiang City. Yanjin Dajue Temple Wanshou Pagoda belongs to the Ming building heritage of Henan Province.
 
 ## History
 Records in Xinxiang City document Yanjin Dajue Temple Wanshou Pagoda and Yanjin County history. Yanjin Dajue Temple Wanshou Pagoda is recorded as Ming building in Yanjin County.

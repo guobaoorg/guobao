@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jieyang Academy is a Qing building in Rongcheng District, Jieyang City, Guangdong Province. Jieyang Academy is associated with Confucian Temple in Rongcheng District. Jieyang Academy joined the national list in 2013 near Jieyang City. Jieyang Academy carries Confucian Temple heritage in Rongcheng District, Jieyang City.
+Jieyang Academy represents Confucian Temple heritage in Rongcheng District, Jieyang City. Jieyang Academy is associated with Confucian Temple in Rongcheng District. Jieyang Academy joined the national list in 2013 near Jieyang City. Jieyang Academy carries Confucian Temple heritage in Rongcheng District, Jieyang City.
 
 ## History
 Jieyang Academy in Rongcheng District spans the Qing era. Jieyang Academy grew alongside Jieyang City and Rongcheng District. Jieyang Academy is recorded as Qing building in Rongcheng District.

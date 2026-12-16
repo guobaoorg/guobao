@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Awen Stele of Shuinanguan Mosque is a Yuan grotto in Qinyang City, Jiaozuo City, Henan Province. Awen Stele of Shuinanguan Mosque lies in Henan Province, within Jiaozuo City and Qinyang City. Awen Stele of Shuinanguan Mosque joined the national list in 2013 near Jiaozuo City. Awen Stele of Shuinanguan Mosque is recorded as Yuan grotto in Qinyang City.
+Awen Stele of Shuinanguan Mosque represents Stele Inscription heritage in Qinyang City, Jiaozuo City. Awen Stele of Shuinanguan Mosque lies in Henan Province, within Jiaozuo City and Qinyang City. Awen Stele of Shuinanguan Mosque joined the national list in 2013 near Jiaozuo City. Awen Stele of Shuinanguan Mosque is recorded as Yuan grotto in Qinyang City.
 
 ## History
 Awen Stele of Shuinanguan Mosque reflects Yuan life in Qinyang City. Local records place Awen Stele of Shuinanguan Mosque within Qinyang City history.

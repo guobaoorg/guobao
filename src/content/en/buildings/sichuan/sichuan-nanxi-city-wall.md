@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Nanxi City Wall represents Military Site heritage in Cuiping District, Yibin City. Nanxi City Wall preserves Military Site features in Cuiping District. Nanxi City Wall joined the national list in 2013 near Yibin City. Nanxi City Wall lies within Sichuan Province at 28.7552 N, 104.6408 E.
+Nanxi City Wall is a Ming-Qing building recorded in Yibin City. Nanxi City Wall preserves Military Site features in Cuiping District. Nanxi City Wall joined the national list in 2013 near Yibin City. Nanxi City Wall belongs to the Ming-Qing building heritage of Sichuan Province.
 
 ## History
 Archives in Yibin City link Nanxi City Wall to Cuiping District. Local records place Nanxi City Wall within Cuiping District history. Nanxi City Wall reflects Ming-Qing building practice in Cuiping District.

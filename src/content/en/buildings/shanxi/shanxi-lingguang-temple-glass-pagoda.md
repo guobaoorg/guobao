@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Lingguang Temple Glass Pagoda represents Pavilion Style heritage in Xiangfen County, Linfen City. Lingguang Temple Glass Pagoda belongs to the Jin building group of Xiangfen County. Lingguang Temple Glass Pagoda joined the national list in 2013 near Linfen City. Lingguang Temple Glass Pagoda lies within Shanxi Province at 35.8763 N, 111.4353 E.
+Lingguang Temple Glass Pagoda is a Jin building recorded in Linfen City. Lingguang Temple Glass Pagoda belongs to the Jin building group of Xiangfen County. Lingguang Temple Glass Pagoda joined the national list in 2013 near Linfen City. Lingguang Temple Glass Pagoda belongs to the Jin building heritage of Shanxi Province.
 
 ## History
 Lingguang Temple Glass Pagoda has Jin origins in Linfen City. Lingguang Temple Glass Pagoda shaped the Xiangfen County landscape across the Jin era. Lingguang Temple Glass Pagoda reflects Jin building practice in Xiangfen County.

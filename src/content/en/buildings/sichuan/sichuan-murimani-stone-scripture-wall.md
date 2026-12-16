@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Murimani Stone Scripture Wall stands at 32.9809 N, 98.1023 E in Shiqu County, Garze Tibetan Autonomous Prefecture. Murimani Stone Scripture Wall is associated with Stone Carving in Shiqu County. Murimani Stone Scripture Wall joined the national list in 2013 near Garze Tibetan Autonomous Prefecture. Murimani Stone Scripture Wall reflects Tang-Qing building practice in Shiqu County.
+Murimani Stone Scripture Wall belongs to the Tang-Qing grotto group of Shiqu County. Murimani Stone Scripture Wall is associated with Stone Carving in Shiqu County. Murimani Stone Scripture Wall joined the national list in 2013 near Garze Tibetan Autonomous Prefecture. Murimani Stone Scripture Wall reflects Tang-Qing building practice in Shiqu County.
 
 ## History
 Archives in Garze Tibetan Autonomous Prefecture link Murimani Stone Scripture Wall to Shiqu County. Records for Murimani Stone Scripture Wall place it in Shiqu County, Garze Tibetan Autonomous Prefecture.
 
 ## Architecture
-At 32.9809 N, 98.1023 E, Murimani Stone Scripture Wall shows grotto form. Murimani Stone Scripture Wall combines Stone Carving with Tang-Qing grotto work in Shiqu County.
+Murimani Stone Scripture Wall shows Tang-Qing grotto form in Shiqu County. Murimani Stone Scripture Wall combines Stone Carving with Tang-Qing grotto work in Shiqu County.
 
 ## Features
 Murimani Stone Scripture Wall adds a Tang-Qing grotto case to Garze Tibetan Autonomous Prefecture.

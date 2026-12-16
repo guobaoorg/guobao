@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Gongcheng Ancient Architecture Complex is located at 24.9463 N, 110.8983 E in Gongcheng Yao Autonomous County, Guilin City, Guangxi Zhuang Autonomous Region. Gongcheng Ancient Architecture Complex lies in Guangxi Zhuang Autonomous Region, within Guilin City and Gongcheng Yao Autonomous County. Gongcheng Ancient Architecture Complex joined the national list in 2006 near Guilin City. Gongcheng Ancient Architecture Complex carries Brick and heritage in Gongcheng Yao Autonomous County, Guilin City.
+Gongcheng Ancient Architecture Complex is a Ming-Qing building in Gongcheng Yao Autonomous County, Guilin City, Guangxi Zhuang Autonomous Region. Gongcheng Ancient Architecture Complex lies in Guangxi Zhuang Autonomous Region, within Guilin City and Gongcheng Yao Autonomous County. Gongcheng Ancient Architecture Complex joined the national list in 2006 near Guilin City. Gongcheng Ancient Architecture Complex carries Brick and heritage in Gongcheng Yao Autonomous County, Guilin City.
 
 ## History
 Gongcheng Ancient Architecture Complex in Gongcheng Yao Autonomous County spans the Ming-Qing era.

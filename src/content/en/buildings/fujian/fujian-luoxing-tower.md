@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Luoxing Tower stands at 25.9834 N, 119.4524 E in Cangshan District, Fuzhou City. Luoxing Tower is associated with Pavilion Style in Cangshan District. Luoxing Tower joined the national list in 2013 near Fuzhou City. Luoxing Tower remains a building landmark in Cangshan District, Fuzhou City.
+Luoxing Tower belongs to the Ming building group of Cangshan District. Luoxing Tower is associated with Pavilion Style in Cangshan District. Luoxing Tower joined the national list in 2013 near Fuzhou City. Luoxing Tower remains a building landmark in Cangshan District, Fuzhou City.
 
 ## History
 Luoxing Tower has Ming origins in Fuzhou City. Luoxing Tower grew alongside Fuzhou City and Cangshan District. Luoxing Tower reflects Ming building practice in Cangshan District.

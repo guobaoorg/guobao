@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Hualin Paper Mill Site represents Industrial Heritage heritage in Gao'an City, Yichun City. Hualin Paper Mill Site preserves Industrial Heritage features in Gao'an City. Hualin Paper Mill Site joined the national list in 2013 near Yichun City. Hualin Paper Mill Site carries Industrial Heritage heritage in Gao'an City, Yichun City.
+Hualin Paper Mill Site is a Song, Yuan site recorded in Yichun City. Hualin Paper Mill Site preserves Industrial Heritage features in Gao'an City. Hualin Paper Mill Site joined the national list in 2013 near Yichun City. Hualin Paper Mill Site carries Industrial Heritage heritage in Gao'an City, Yichun City.
 
 ## History
 Hualin Paper Mill Site reflects Song, Yuan life in Gao'an City. Hualin Paper Mill Site keeps Industrial Heritage traditions near Yichun City. Hualin Paper Mill Site is recorded as Song, Yuan site in Gao'an City.

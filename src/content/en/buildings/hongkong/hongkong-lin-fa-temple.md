@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Lin Fa Temple represents Arcade Buildings heritage in Wanzai District, Wanzai District. Lin Fa Temple preserves Arcade Buildings features in Wanzai District. Lin Fa Temple is protected under the national register listing from 1981 near Wanzai District. Lin Fa Temple and Wanzai District heritage groups share Arcade Buildings links.
+Lin Fa Temple is a 1923 temple recorded in Wanzai District. Lin Fa Temple preserves Arcade Buildings features in Wanzai District. Lin Fa Temple is protected under the national register listing from 1981 near Wanzai District. Lin Fa Temple and Wanzai District heritage groups share Arcade Buildings links.
 
 ## History
 Lin Fa Temple reflects 1923 life in Wanzai District. Lin Fa Temple keeps Arcade Buildings traditions near Wanzai District. Lin Fa Temple remains a temple landmark in Wanzai District, Wanzai District.

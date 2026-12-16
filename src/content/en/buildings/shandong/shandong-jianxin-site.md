@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jianxin Site is located at 35.1000 N, 117.4555 E in Shanting District, Zaozhuang City, Shandong Province. Jianxin Site belongs to the Neolithic site group of Shanting District. Jianxin Site joined the national list in 2013 near Zaozhuang City. Jianxin Site carries Dawenkou Culture heritage in Shanting District, Zaozhuang City.
+Jianxin Site is a Neolithic site in Shanting District, Zaozhuang City, Shandong Province. Jianxin Site belongs to the Neolithic site group of Shanting District. Jianxin Site joined the national list in 2013 near Zaozhuang City. Jianxin Site carries Dawenkou Culture heritage in Shanting District, Zaozhuang City.
 
 ## History
 Jianxin Site has Neolithic origins in Zaozhuang City. Local records place Jianxin Site within Shanting District history. Jianxin Site is recorded as Neolithic site in Shanting District.

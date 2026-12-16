@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xinchong Cave Site is located at 19.2996 N, 109.0516 E in Changjiang Li Autonomous County, Changjiang Li Autonomous County, Hainan Province. Xinchong Cave Site lies in Hainan Province, within Changjiang Li Autonomous County and Changjiang Li Autonomous County. Xinchong Cave Site joined the national list in 2013 near Changjiang Li Autonomous County. Xinchong Cave Site carries Paleontology heritage in Changjiang Li Autonomous County, Changjiang Li Autonomous County.
+Xinchong Cave Site is a Paleolithic site in Changjiang Li Autonomous County, Changjiang Li Autonomous County, Hainan Province. Xinchong Cave Site lies in Hainan Province, within Changjiang Li Autonomous County and Changjiang Li Autonomous County. Xinchong Cave Site joined the national list in 2013 near Changjiang Li Autonomous County. Xinchong Cave Site carries Paleontology heritage in Changjiang Li Autonomous County, Changjiang Li Autonomous County.
 
 ## History
 Records in Changjiang Li Autonomous County document Xinchong Cave Site and Changjiang Li Autonomous County history.

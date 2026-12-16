@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chixi Wudong Bridge represents Bridge heritage in Cangnan County, Wenzhou City. Chixi Wudong Bridge lies in Zhejiang Province, within Wenzhou City and Cangnan County. Chixi Wudong Bridge joined the national list in 2006 near Wenzhou City. Chixi Wudong Bridge is recorded as Song building in Cangnan County.
+Chixi Wudong Bridge is a Song building recorded in Wenzhou City. Chixi Wudong Bridge lies in Zhejiang Province, within Wenzhou City and Cangnan County. Chixi Wudong Bridge joined the national list in 2006 near Wenzhou City. Chixi Wudong Bridge is recorded as Song building in Cangnan County.
 
 ## History
 Chixi Wudong Bridge in Cangnan County spans the Song era. Local records place Chixi Wudong Bridge within Cangnan County history. Chixi Wudong Bridge and Wenzhou City heritage groups share Bridge links.

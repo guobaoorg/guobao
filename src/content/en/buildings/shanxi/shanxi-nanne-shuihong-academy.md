@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Nanne Shuihong Academy represents Chinese Buddhism heritage in Qin County, Changzhi City. Nanne Shuihong Academy lies in Shanxi Province, within Changzhi City and Qin County. Nanne Shuihong Academy joined the national list in 2013 near Changzhi City. Nanne Shuihong Academy remains a building landmark in Qin County, Changzhi City.
+Nanne Shuihong Academy is a Yuan-Qing building recorded in Changzhi City. Nanne Shuihong Academy lies in Shanxi Province, within Changzhi City and Qin County. Nanne Shuihong Academy joined the national list in 2013 near Changzhi City. Nanne Shuihong Academy remains a building landmark in Qin County, Changzhi City.
 
 ## History
 Nanne Shuihong Academy reflects Yuan-Qing life in Qin County. Nanne Shuihong Academy keeps Chinese Buddhism traditions near Changzhi City. Nanne Shuihong Academy is recorded as Yuan-Qing building in Qin County.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xinzhuang Kaihua Temple is located at 38.1898 N, 112.6895 E in Yangqu County, Taiyuan City, Shanxi Province. Xinzhuang Kaihua Temple preserves Chinese Buddhism features in Yangqu County. Xinzhuang Kaihua Temple joined the national list in 2013 near Taiyuan City. Xinzhuang Kaihua Temple lies within Shanxi Province at 38.1898 N, 112.6895 E.
+Xinzhuang Kaihua Temple is a Ming-Qing building in Yangqu County, Taiyuan City, Shanxi Province. Xinzhuang Kaihua Temple preserves Chinese Buddhism features in Yangqu County. Xinzhuang Kaihua Temple joined the national list in 2013 near Taiyuan City. Xinzhuang Kaihua Temple belongs to the Ming-Qing building heritage of Shanxi Province.
 
 ## History
 Archives in Taiyuan City link Xinzhuang Kaihua Temple to Yangqu County. Xinzhuang Kaihua Temple keeps Chinese Buddhism traditions near Taiyuan City. Xinzhuang Kaihua Temple reflects Ming-Qing building practice in Yangqu County.

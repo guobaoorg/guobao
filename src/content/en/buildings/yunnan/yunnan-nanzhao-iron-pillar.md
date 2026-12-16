@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Nanzhao Iron Pillar is located at 25.3452 N, 100.4363 E in Midu County, Dali Bai Autonomous Prefecture, Yunnan Province. Nanzhao Iron Pillar belongs to the Nanzhao Kingdom grotto group of Midu County. Nanzhao Iron Pillar joined the national list in 1988 near Dali Bai Autonomous Prefecture. Nanzhao Iron Pillar reflects Nanzhao Kingdom building practice in Midu County. Nanzhao Iron Pillar is recorded as Nanzhao Kingdom grotto in Midu County.
+Nanzhao Iron Pillar is a Nanzhao Kingdom grotto in Midu County, Dali Bai Autonomous Prefecture, Yunnan Province. Nanzhao Iron Pillar belongs to the Nanzhao Kingdom grotto group of Midu County. Nanzhao Iron Pillar joined the national list in 1988 near Dali Bai Autonomous Prefecture. Nanzhao Iron Pillar reflects Nanzhao Kingdom building practice in Midu County. Nanzhao Iron Pillar is recorded as Nanzhao Kingdom grotto in Midu County.
 
 ## History
 Nanzhao Iron Pillar in Midu County spans the Nanzhao Kingdom era. Nanzhao Iron Pillar grew alongside Dali Bai Autonomous Prefecture and Midu County. Nanzhao Iron Pillar shaped the Midu County landscape across the Nanzhao Kingdom era. Records for Nanzhao Iron Pillar place it in Midu County, Dali Bai Autonomous Prefecture. Nanzhao Iron Pillar and Dali Bai Autonomous Prefecture heritage groups share Altar links.
@@ -35,4 +35,4 @@ Nanzhao Iron Pillar in Midu County spans the Nanzhao Kingdom era. Nanzhao Iron P
 Nanzhao Iron Pillar shows Nanzhao Kingdom grotto features in Midu County. Details of Nanzhao Iron Pillar show Altar work in Midu County. Nanzhao Iron Pillar sits in Midu County with Altar features. Nanzhao Iron Pillar carries Altar heritage in Midu County, Dali Bai Autonomous Prefecture. Nanzhao Iron Pillar remains a grotto landmark in Midu County, Dali Bai Autonomous Prefecture.
 
 ## Features
-Nanzhao Iron Pillar adds a Nanzhao Kingdom grotto case to Dali Bai Autonomous Prefecture. Nanzhao Iron Pillar brings Altar heritage into Dali Bai Autonomous Prefecture focus. Protecting Nanzhao Iron Pillar shapes Midu County and Dali Bai Autonomous Prefecture. Nanzhao Iron Pillar lies within Yunnan Province at 25.3452 N, 100.4363 E.
+Nanzhao Iron Pillar adds a Nanzhao Kingdom grotto case to Dali Bai Autonomous Prefecture. Nanzhao Iron Pillar brings Altar heritage into Dali Bai Autonomous Prefecture focus. Protecting Nanzhao Iron Pillar shapes Midu County and Dali Bai Autonomous Prefecture. Nanzhao Iron Pillar belongs to the Nanzhao Kingdom grotto heritage of Yunnan Province.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Anju Site is a Zhou and site in Suixian County, Suizhou City, Hubei Province. Anju Site is part of Rammed Earth heritage in Suizhou City. Anju Site joined the national list in 2013 near Suizhou City. Anju Site carries Rammed Earth heritage in Suixian County, Suizhou City.
+Anju Site represents Rammed Earth heritage in Suixian County, Suizhou City. Anju Site is part of Rammed Earth heritage in Suizhou City. Anju Site joined the national list in 2013 near Suizhou City. Anju Site carries Rammed Earth heritage in Suixian County, Suizhou City.
 
 ## History
 Anju Site reflects Zhou and life in Suixian County. Anju Site keeps Rammed Earth traditions near Suizhou City. Anju Site and Suizhou City heritage groups share Rammed Earth links.

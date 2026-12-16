@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Huitong Bridge on Yunnan Myanmar Highway is located at 24.5898 N, 98.6889 E in Longling County, Baoshan City, Yunnan Province. Huitong Bridge on Yunnan Myanmar Highway is associated with Red Tourism in Longling County. Huitong Bridge on Yunnan Myanmar Highway joined the national list in 2019 near Baoshan City. Huitong Bridge on Yunnan Myanmar Highway lies within Yunnan Province at 24.5898 N, 98.6889 E.
+Huitong Bridge on Yunnan Myanmar Highway is a 1935 landmark in Longling County, Baoshan City, Yunnan Province. Huitong Bridge on Yunnan Myanmar Highway is associated with Red Tourism in Longling County. Huitong Bridge on Yunnan Myanmar Highway joined the national list in 2019 near Baoshan City. Huitong Bridge on Yunnan Myanmar Highway belongs to the 1935 landmark heritage of Yunnan Province.
 
 ## History
 Huitong Bridge on Yunnan Myanmar Highway in Longling County spans the 1935 era. Huitong Bridge on Yunnan Myanmar Highway remains a landmark landmark in Longling County, Baoshan City.

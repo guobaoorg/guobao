@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Nanping Village Ancient Architecture Complex is located at 29.9015 N, 117.9003 E in Yixian County, Huangshan City, Anhui Province. Nanping Village Ancient Architecture Complex preserves Ancient Village features in Yixian County. Nanping Village Ancient Architecture Complex joined the national list in 2006 near Huangshan City. Nanping Village Ancient Architecture Complex and Huangshan City heritage groups share Ancient Village links.
+Nanping Village Ancient Architecture Complex is a Ming-Qing building in Yixian County, Huangshan City, Anhui Province. Nanping Village Ancient Architecture Complex preserves Ancient Village features in Yixian County. Nanping Village Ancient Architecture Complex joined the national list in 2006 near Huangshan City. Nanping Village Ancient Architecture Complex and Huangshan City heritage groups share Ancient Village links.
 
 ## History
 Nanping Village Ancient Architecture Complex reflects Ming-Qing life in Yixian County. Local records place Nanping Village Ancient Architecture Complex within Yixian County history.

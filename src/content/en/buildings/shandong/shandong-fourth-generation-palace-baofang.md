@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fourth generation Palace Baofang is a Ming building in Huantai County, Zibo City, Shandong Province. Fourth generation Palace Baofang preserves Wooden Structure features in Huantai County. Fourth generation Palace Baofang joined the national list in 2013 near Zibo City. Fourth generation Palace Baofang and Zibo City heritage groups share Wooden Structure links.
+Fourth generation Palace Baofang represents Wooden Structure heritage in Huantai County, Zibo City. Fourth generation Palace Baofang preserves Wooden Structure features in Huantai County. Fourth generation Palace Baofang joined the national list in 2013 near Zibo City. Fourth generation Palace Baofang and Zibo City heritage groups share Wooden Structure links.
 
 ## History
 Fourth generation Palace Baofang in Huantai County spans the Ming era. Local records place Fourth generation Palace Baofang within Huantai County history.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tianfei Palace Site is a Yuan-Qing site in Hexi District, Tianjin City, Tianjin City. Tianfei Palace Site belongs to the Yuan-Qing site group of Hexi District. Tianfei Palace Site joined the national list in 2006 near Tianjin City. Tianfei Palace Site and Tianjin City heritage groups share Mazu links.
+Tianfei Palace Site represents Mazu heritage in Hexi District, Tianjin City. Tianfei Palace Site belongs to the Yuan-Qing site group of Hexi District. Tianfei Palace Site joined the national list in 2006 near Tianjin City. Tianfei Palace Site and Tianjin City heritage groups share Mazu links.
 
 ## History
 Records in Tianjin City document Tianfei Palace Site and Hexi District history. Tianfei Palace Site keeps Mazu traditions near Tianjin City. Tianfei Palace Site remains a site landmark in Hexi District, Tianjin City.

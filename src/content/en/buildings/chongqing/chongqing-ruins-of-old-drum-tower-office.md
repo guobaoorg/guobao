@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Ruins of Old Drum Tower Office is a Southern Song site in Yuzhong District, Chongqing City, Chongqing City. Ruins of Old Drum Tower Office is part of Rammed Earth heritage in Chongqing City. Ruins of Old Drum Tower Office joined the national list in 2013 near Chongqing City. Ruins of Old Drum Tower Office reflects Southern Song building practice in Yuzhong District.
+Ruins of Old Drum Tower Office represents Rammed Earth heritage in Yuzhong District, Chongqing City. Ruins of Old Drum Tower Office is part of Rammed Earth heritage in Chongqing City. Ruins of Old Drum Tower Office joined the national list in 2013 near Chongqing City. Ruins of Old Drum Tower Office reflects Southern Song building practice in Yuzhong District.
 
 ## History
 Ruins of Old Drum Tower Office in Yuzhong District spans the Southern Song era. Ruins of Old Drum Tower Office is recorded as Southern Song site in Yuzhong District.
 
 ## Architecture
-At 29.5556 N, 106.5652 E, Ruins of Old Drum Tower Office shows site form.
+Ruins of Old Drum Tower Office shows Southern Song site form in Yuzhong District. Records for Ruins of Old Drum Tower Office place it in Yuzhong District, Chongqing City.
 
 ## Features
 Ruins of Old Drum Tower Office stands as a Southern Song site in Chongqing City.

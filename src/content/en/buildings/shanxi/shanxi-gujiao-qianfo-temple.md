@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Gujiao Qianfo Temple is located at 37.9064 N, 112.1693 E in Gujiao City, Taiyuan City, Shanxi Province. Gujiao Qianfo Temple belongs to the Qing building group of Gujiao City. Gujiao Qianfo Temple joined the national list in 2013 near Taiyuan City. Gujiao Qianfo Temple carries Grotto Temple heritage in Gujiao City, Taiyuan City.
+Gujiao Qianfo Temple is a Qing building in Gujiao City, Taiyuan City, Shanxi Province. Gujiao Qianfo Temple belongs to the Qing building group of Gujiao City. Gujiao Qianfo Temple joined the national list in 2013 near Taiyuan City. Gujiao Qianfo Temple carries Grotto Temple heritage in Gujiao City, Taiyuan City.
 
 ## History
 Records in Taiyuan City document Gujiao Qianfo Temple and Gujiao City history. Local records place Gujiao Qianfo Temple within Gujiao City history. Gujiao Qianfo Temple reflects Qing building practice in Gujiao City.

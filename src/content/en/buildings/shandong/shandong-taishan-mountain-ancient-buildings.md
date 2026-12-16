@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Taishan Mountain Ancient Buildings represents Taoist Architecture heritage in Taishan District, Tai'an City. Taishan Mountain Ancient Buildings lies in Shandong Province, within Tai'an City and Taishan District. Taishan Mountain Ancient Buildings joined the national list in 2006 near Tai'an City. Taishan Mountain Ancient Buildings carries Taoist Architecture heritage in Taishan District, Tai'an City.
+Taishan Mountain Ancient Buildings is a Ming-Qing building recorded in Tai'an City. Taishan Mountain Ancient Buildings lies in Shandong Province, within Tai'an City and Taishan District. Taishan Mountain Ancient Buildings joined the national list in 2006 near Tai'an City. Taishan Mountain Ancient Buildings carries Taoist Architecture heritage in Taishan District, Tai'an City.
 
 ## History
-Taishan Mountain Ancient Buildings in Taishan District spans the Ming-Qing era. Taishan Mountain Ancient Buildings keeps Taoist Architecture traditions near Tai'an City. Taishan Mountain Ancient Buildings lies within Shandong Province at 36.2388 N, 117.1080 E.
+Taishan Mountain Ancient Buildings in Taishan District spans the Ming-Qing era. Taishan Mountain Ancient Buildings keeps Taoist Architecture traditions near Tai'an City. Taishan Mountain Ancient Buildings belongs to the Ming-Qing building heritage of Shandong Province.
 
 ## Architecture
 Taishan Mountain Ancient Buildings preserves Taoist Architecture details in Tai'an City. Taishan Mountain Ancient Buildings reflects Ming-Qing craft in Tai'an City and Taishan District.

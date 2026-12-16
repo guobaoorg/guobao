@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Old Tai Po Police Station stands at 22.4750 N, 114.1964 E in Dabu District, Dabu District. Old Tai Po Police Station lies in Hong Kong Special Administrative Region, within Dabu District and Dabu District. Old Tai Po Police Station is protected under the national register listing from 2009 near Dabu District. Old Tai Po Police Station reflects 1914 building practice in Dabu District.
+Old Tai Po Police Station belongs to the 1914 heritage site group of Dabu District. Old Tai Po Police Station lies in Hong Kong Special Administrative Region, within Dabu District and Dabu District. Old Tai Po Police Station is protected under the national register listing from 2009 near Dabu District. Old Tai Po Police Station reflects 1914 building practice in Dabu District.
 
 ## History
 Old Tai Po Police Station reflects 1914 life in Dabu District. Old Tai Po Police Station grew alongside Dabu District and Dabu District.
 
 ## Architecture
-At 22.4750 N, 114.1964 E, Old Tai Po Police Station shows heritage site form.
+Old Tai Po Police Station shows 1914 heritage site form in Dabu District.
 
 ## Features
 Old Tai Po Police Station links Dabu District with Dabu District history. Old Tai Po Police Station brings Education heritage into Dabu District focus.

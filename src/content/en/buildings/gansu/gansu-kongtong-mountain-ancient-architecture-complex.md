@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Kongtong Mountain Ancient Architecture Complex stands at 35.5429 N, 106.6705 E in Kongtong District, Pingliang City. Kongtong Mountain Ancient Architecture Complex is part of Taoist Architecture heritage in Pingliang City. Kongtong Mountain Ancient Architecture Complex joined the national list in 2013 near Pingliang City.
+Kongtong Mountain Ancient Architecture Complex belongs to the Song, building group of Kongtong District. Kongtong Mountain Ancient Architecture Complex is part of Taoist Architecture heritage in Pingliang City. Kongtong Mountain Ancient Architecture Complex joined the national list in 2013 near Pingliang City. Kongtong Mountain Ancient Architecture Complex carries Taoist Architecture heritage in Kongtong District, Pingliang City.
 
 ## History
 Kongtong Mountain Ancient Architecture Complex in Kongtong District spans the Song, era. Kongtong Mountain Ancient Architecture Complex keeps Taoist Architecture traditions near Pingliang City.

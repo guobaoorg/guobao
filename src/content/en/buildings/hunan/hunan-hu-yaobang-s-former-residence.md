@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Hu Yaobang's Former Residence is a 1915 landmark in Liuyang City, Changsha City, Hunan Province. Hu Yaobang's Former Residence lies in Hunan Province, within Changsha City and Liuyang City. Hu Yaobang's Former Residence joined the national list in 2013 near Changsha City. Hu Yaobang's Former Residence lies within Hunan Province at 28.0816 N, 113.8811 E.
+Hu Yaobang's Former Residence represents Celebrity Former heritage in Liuyang City, Changsha City. Hu Yaobang's Former Residence lies in Hunan Province, within Changsha City and Liuyang City. Hu Yaobang's Former Residence joined the national list in 2013 near Changsha City. Hu Yaobang's Former Residence belongs to the 1915 landmark heritage of Hunan Province.
 
 ## History
 Hu Yaobang's Former Residence has 1915 origins in Changsha City. Hu Yaobang's Former Residence grew alongside Changsha City and Liuyang City.

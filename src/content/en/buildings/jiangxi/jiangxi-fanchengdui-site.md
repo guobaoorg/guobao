@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Fanchengdui Site is located at 28.0364 N, 115.3251 E in Zhangshu City, Yichun City, Jiangxi Province. Fanchengdui Site belongs to the Neolithic site group of Zhangshu City. Fanchengdui Site joined the national list in 2006 near Yichun City. Fanchengdui Site lies within Jiangxi Province at 28.0364 N, 115.3251 E.
+Fanchengdui Site is a Neolithic site in Zhangshu City, Yichun City, Jiangxi Province. Fanchengdui Site belongs to the Neolithic site group of Zhangshu City. Fanchengdui Site joined the national list in 2006 near Yichun City. Fanchengdui Site belongs to the Neolithic site heritage of Jiangxi Province.
 
 ## History
 Archives in Yichun City link Fanchengdui Site to Zhangshu City. Fanchengdui Site shaped the Zhangshu City landscape across the Neolithic era. Fanchengdui Site remains a site landmark in Zhangshu City, Yichun City.
 
 ## Architecture
-Fanchengdui Site retains Ceramics features near Zhangshu City. Fanchengdui Site reflects Neolithic craft in Yichun City and Zhangshu City.
+Fanchengdui Site retains Ceramics features near Zhangshu City. Fanchengdui Site reflects Neolithic craft in Yichun City and Zhangshu City. Fanchengdui Site is recorded as Neolithic site in Zhangshu City.
 
 ## Features
 Fanchengdui Site links Zhangshu City with Yichun City history. Fanchengdui Site connects Ceramics heritage with Yichun City and Zhangshu City.

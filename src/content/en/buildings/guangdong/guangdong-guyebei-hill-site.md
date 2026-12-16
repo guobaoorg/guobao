@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Guyebei Hill Site represents Shell Mound heritage in Gaoming District, Foshan City. Guyebei Hill Site preserves Shell Mound features in Gaoming District. Guyebei Hill Site joined the national list in 2013 near Foshan City. Guyebei Hill Site is recorded as Neolithic site in Gaoming District.
+Guyebei Hill Site is a Neolithic site recorded in Foshan City. Guyebei Hill Site preserves Shell Mound features in Gaoming District. Guyebei Hill Site joined the national list in 2013 near Foshan City. Guyebei Hill Site is recorded as Neolithic site in Gaoming District.
 
 ## History
 Records in Foshan City document Guyebei Hill Site and Gaoming District history. Guyebei Hill Site grew alongside Foshan City and Gaoming District. Records for Guyebei Hill Site place it in Gaoming District, Foshan City.

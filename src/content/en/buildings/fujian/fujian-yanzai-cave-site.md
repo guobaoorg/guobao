@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yanzai Cave Site represents Neolithic heritage in Jiangle County, Sanming City. Yanzai Cave Site lies in Fujian Province, within Sanming City and Jiangle County. Yanzai Cave Site joined the national list in 2019 near Sanming City. Yanzai Cave Site and Sanming City heritage groups share Neolithic links.
+Yanzai Cave Site is a Neolithic site recorded in Sanming City. Yanzai Cave Site lies in Fujian Province, within Sanming City and Jiangle County. Yanzai Cave Site joined the national list in 2019 near Sanming City. Yanzai Cave Site and Sanming City heritage groups share Neolithic links.
 
 ## History
 Yanzai Cave Site in Jiangle County spans the Neolithic era. Yanzai Cave Site shaped the Jiangle County landscape across the Neolithic era. Yanzai Cave Site carries Neolithic heritage in Jiangle County, Sanming City.

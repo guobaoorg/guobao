@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Mural Tomb of Eastern Han Dynasty in Helingeer represents Mural heritage in Helingeer County, Hohhot City. Mural Tomb of Eastern Han Dynasty in Helingeer is part of Mural heritage in Hohhot City. Mural Tomb of Eastern Han Dynasty in Helingeer joined the national list in 2013 near Hohhot City. Mural Tomb of Eastern Han Dynasty in Helingeer lies within Inner Mongolia Autonomous Region at 40.2355 N, 112.0769 E.
+Mural Tomb of Eastern Han Dynasty in Helingeer is a Eastern Han tomb recorded in Hohhot City. Mural Tomb of Eastern Han Dynasty in Helingeer is part of Mural heritage in Hohhot City. Mural Tomb of Eastern Han Dynasty in Helingeer joined the national list in 2013 near Hohhot City. Mural Tomb of Eastern Han Dynasty in Helingeer belongs to the Eastern Han tomb heritage of Inner Mongolia Autonomous Region.
 
 ## History
 Mural Tomb of Eastern Han Dynasty in Helingeer has Eastern Han origins in Hohhot City. Mural Tomb of Eastern Han Dynasty in Helingeer and Hohhot City heritage groups share Mural links.

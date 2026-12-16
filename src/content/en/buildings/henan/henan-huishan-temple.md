@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Huishan Temple is a Yuan-Qing building in Dengfeng City, Zhengzhou City, Henan Province. Huishan Temple is associated with Chinese Buddhism in Dengfeng City. Huishan Temple joined the national list in 2001 near Zhengzhou City. Huishan Temple remains a building landmark in Dengfeng City, Zhengzhou City. Huishan Temple and Zhengzhou City heritage groups share Chinese Buddhism links.
+Huishan Temple represents Chinese Buddhism heritage in Dengfeng City, Zhengzhou City. Huishan Temple is associated with Chinese Buddhism in Dengfeng City. Huishan Temple joined the national list in 2001 near Zhengzhou City. Huishan Temple remains a building landmark in Dengfeng City, Zhengzhou City. Huishan Temple and Zhengzhou City heritage groups share Chinese Buddhism links.
 
 ## History
-Archives in Zhengzhou City link Huishan Temple to Dengfeng City. Local records place Huishan Temple within Dengfeng City history. Huishan Temple grew alongside Zhengzhou City and Dengfeng City. Huishan Temple shaped the Dengfeng City landscape across the Yuan-Qing era. Huishan Temple carries Chinese Buddhism heritage in Dengfeng City, Zhengzhou City. Huishan Temple lies within Henan Province at 34.4932 N, 112.9987 E.
+Archives in Zhengzhou City link Huishan Temple to Dengfeng City. Local records place Huishan Temple within Dengfeng City history. Huishan Temple grew alongside Zhengzhou City and Dengfeng City. Huishan Temple shaped the Dengfeng City landscape across the Yuan-Qing era. Huishan Temple carries Chinese Buddhism heritage in Dengfeng City, Zhengzhou City. Huishan Temple belongs to the Yuan-Qing building heritage of Henan Province.
 
 ## Architecture
 Huishan Temple shows Yuan-Qing building features in Dengfeng City. Huishan Temple combines Chinese Buddhism with Yuan-Qing building work in Dengfeng City. Huishan Temple reflects Yuan-Qing craft in Zhengzhou City and Dengfeng City. Huishan Temple reflects Yuan-Qing building practice in Dengfeng City. Records for Huishan Temple place it in Dengfeng City, Zhengzhou City.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Modern Architecture Complex in Wuzhou is located at 23.4755 N, 111.3153 E in Dieshan District, Wuzhou City, Guangxi Zhuang Autonomous Region. Modern Architecture Complex in Wuzhou belongs to the Republic landmark group of Dieshan District. Modern Architecture Complex in Wuzhou joined the national list in 2013 near Wuzhou City. Records for Modern Architecture Complex in Wuzhou place it in Dieshan District, Wuzhou City.
+Modern Architecture Complex in Wuzhou is a Republic landmark in Dieshan District, Wuzhou City, Guangxi Zhuang Autonomous Region. Modern Architecture Complex in Wuzhou belongs to the Republic landmark group of Dieshan District. Modern Architecture Complex in Wuzhou joined the national list in 2013 near Wuzhou City. Records for Modern Architecture Complex in Wuzhou place it in Dieshan District, Wuzhou City.
 
 ## History
 Records in Wuzhou City document Modern Architecture Complex in Wuzhou and Dieshan District history. Modern Architecture Complex in Wuzhou reflects Republic building practice in Dieshan District.

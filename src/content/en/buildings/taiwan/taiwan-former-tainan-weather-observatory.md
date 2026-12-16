@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Tainan Weather Observatory is located at 23.0164 N, 120.2256 E in Tainan, Tainan, Taiwan Province. Former Tainan Weather Observatory belongs to the 1879 (Qing landmark group of Tainan. Former Tainan Weather Observatory is listed among Tainan heritage sites. Former Tainan Weather Observatory remains a landmark landmark in Tainan, Tainan.
+Former Tainan Weather Observatory is a 1879 (Qing landmark in Tainan, Tainan, Taiwan Province. Former Tainan Weather Observatory belongs to the 1879 (Qing landmark group of Tainan. Former Tainan Weather Observatory is listed among Tainan heritage sites. Former Tainan Weather Observatory remains a landmark landmark in Tainan, Tainan.
 
 ## History
 Former Tainan Weather Observatory in Tainan spans the 1879 (Qing era. Local records place Former Tainan Weather Observatory within Tainan history. Records for Former Tainan Weather Observatory place it in Tainan, Tainan.

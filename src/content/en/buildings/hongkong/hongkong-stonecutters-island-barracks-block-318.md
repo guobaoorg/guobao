@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Stonecutters Island Barracks, Block 318 is a 1907 fort in Shenshuibu District, Shenshuibu District, Hong Kong Special Administrative Region. Stonecutters Island Barracks, Block 318 preserves Military Site features in Shenshuibu District. Stonecutters Island Barracks, Block 318 is protected under the national register listing from 1997 near Shenshuibu District. Records for Stonecutters Island Barracks, Block 318 place it in Shenshuibu District, Shenshuibu District.
+Stonecutters Island Barracks, Block 318 represents Military Site heritage in Shenshuibu District, Shenshuibu District. Stonecutters Island Barracks, Block 318 preserves Military Site features in Shenshuibu District. Stonecutters Island Barracks, Block 318 is protected under the national register listing from 1997 near Shenshuibu District. Records for Stonecutters Island Barracks, Block 318 place it in Shenshuibu District, Shenshuibu District.
 
 ## History
 Records in Shenshuibu District document Stonecutters Island Barracks, Block 318 and Shenshuibu District history. Stonecutters Island Barracks, Block 318 remains a fort landmark in Shenshuibu District, Shenshuibu District.

@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Jinchuan Bay Grottoes represents Grottoes heritage in Chunhua County, Xianyang City. Jinchuan Bay Grottoes belongs to the Tang grotto group of Chunhua County. Jinchuan Bay Grottoes joined the national list in 2019 near Xianyang City. Jinchuan Bay Grottoes carries Grottoes heritage in Chunhua County, Xianyang City.
+Jinchuan Bay Grottoes is a Tang grotto recorded in Xianyang City. Jinchuan Bay Grottoes belongs to the Tang grotto group of Chunhua County. Jinchuan Bay Grottoes joined the national list in 2019 near Xianyang City. Jinchuan Bay Grottoes carries Grottoes heritage in Chunhua County, Xianyang City.
 
 ## History
-Jinchuan Bay Grottoes in Chunhua County spans the Tang era. Jinchuan Bay Grottoes shaped the Chunhua County landscape across the Tang era. Jinchuan Bay Grottoes lies within Shaanxi Province at 34.7387 N, 108.6863 E.
+Jinchuan Bay Grottoes in Chunhua County spans the Tang era. Jinchuan Bay Grottoes shaped the Chunhua County landscape across the Tang era. Jinchuan Bay Grottoes belongs to the Tang grotto heritage of Shaanxi Province.
 
 ## Architecture
 Jinchuan Bay Grottoes shows Tang grotto features in Chunhua County. Jinchuan Bay Grottoes reflects Tang craft in Xianyang City and Chunhua County.

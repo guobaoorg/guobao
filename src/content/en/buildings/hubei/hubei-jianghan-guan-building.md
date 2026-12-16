@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Jianghan Guan Building is a 1924 landmark in Jianghan District, Wuhan City, Hubei Province. Jianghan Guan Building belongs to the 1924 landmark group of Jianghan District. Jianghan Guan Building joined the national list in 2001 near Wuhan City. Records for Jianghan Guan Building place it in Jianghan District, Wuhan City. Jianghan Guan Building lies within Hubei Province at 30.5786 N, 114.2921 E.
+Jianghan Guan Building represents European Architecture heritage in Jianghan District, Wuhan City. Jianghan Guan Building belongs to the 1924 landmark group of Jianghan District. Jianghan Guan Building joined the national list in 2001 near Wuhan City. Records for Jianghan Guan Building place it in Jianghan District, Wuhan City. Jianghan Guan Building belongs to the 1924 landmark heritage of Hubei Province.
 
 ## History
 Jianghan Guan Building reflects 1924 life in Jianghan District. Jianghan Guan Building shaped the Jianghan District landscape across the 1924 era. Jianghan Guan Building keeps European Architecture traditions near Wuhan City. Local records place Jianghan Guan Building within Jianghan District history. Jianghan Guan Building remains a landmark landmark in Jianghan District, Wuhan City. Jianghan Guan Building is recorded as 1924 landmark in Jianghan District.

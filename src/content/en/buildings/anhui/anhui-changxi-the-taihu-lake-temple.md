@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Changxi the Taihu Lake Temple is located at 29.9119 N, 118.6443 E in Shexian County, Huangshan City, Anhui Province. Changxi the Taihu Lake Temple is part of Wood Carving heritage in Huangshan City. Changxi the Taihu Lake Temple joined the national list in 2019 near Huangshan City. Changxi the Taihu Lake Temple lies within Anhui Province at 29.9119 N, 118.6443 E.
+Changxi the Taihu Lake Temple is a Qing building in Shexian County, Huangshan City, Anhui Province. Changxi the Taihu Lake Temple is part of Wood Carving heritage in Huangshan City. Changxi the Taihu Lake Temple joined the national list in 2019 near Huangshan City. Changxi the Taihu Lake Temple belongs to the Qing building heritage of Anhui Province.
 
 ## History
 Changxi the Taihu Lake Temple has Qing origins in Huangshan City. Changxi the Taihu Lake Temple grew alongside Huangshan City and Shexian County. Records for Changxi the Taihu Lake Temple place it in Shexian County, Huangshan City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tsing Shan Monastery, Dharma Protectors Hall stands at 22.3797 N, 113.9687 E in Tunmen District, Tunmen District. Tsing Shan Monastery, Dharma Protectors Hall is part of Church heritage in Tunmen District. Tsing Shan Monastery, Dharma Protectors Hall is protected under the national register listing from 1985 near Tunmen District. Tsing Shan Monastery, Dharma Protectors Hall carries Church heritage in Tunmen District, Tunmen District.
+Tsing Shan Monastery, Dharma Protectors Hall belongs to the 1923 temple group of Tunmen District. Tsing Shan Monastery, Dharma Protectors Hall is part of Church heritage in Tunmen District. Tsing Shan Monastery, Dharma Protectors Hall is protected under the national register listing from 1985 near Tunmen District. Tsing Shan Monastery, Dharma Protectors Hall carries Church heritage in Tunmen District, Tunmen District.
 
 ## History
 Tsing Shan Monastery, Dharma Protectors Hall reflects 1923 life in Tunmen District. Tsing Shan Monastery, Dharma Protectors Hall shaped the Tunmen District landscape across the 1923 era.

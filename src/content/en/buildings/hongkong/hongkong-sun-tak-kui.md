@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Sun Tak Kui is located at 22.4453 N, 114.0313 E in Yuanlang District, Yuanlang District, Hong Kong Special Administrative Region. Sun Tak Kui preserves Mural features in Yuanlang District. Sun Tak Kui is protected under the national register listing from 1994 near Yuanlang District. Sun Tak Kui is recorded as 1874 house in Yuanlang District.
+Sun Tak Kui is a 1874 house in Yuanlang District, Yuanlang District, Hong Kong Special Administrative Region. Sun Tak Kui preserves Mural features in Yuanlang District. Sun Tak Kui is protected under the national register listing from 1994 near Yuanlang District. Sun Tak Kui is recorded as 1874 house in Yuanlang District.
 
 ## History
 Sun Tak Kui reflects 1874 life in Yuanlang District. Sun Tak Kui keeps Mural traditions near Yuanlang District. Sun Tak Kui reflects 1874 building practice in Yuanlang District.

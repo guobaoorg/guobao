@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-St. Lazarus Neighbourhood is located at 22.1932 N, 113.5579 E in Peninsula, Peninsula, Macau Special Administrative Region. St. Lazarus Neighbourhood is associated with Residence in Peninsula. St. Lazarus Neighbourhood is protected under the national register listing from 1992 near Peninsula. St. Lazarus Neighbourhood carries Residence heritage in Peninsula, Peninsula.
+St. Lazarus Neighbourhood is a Republic heritage site in Peninsula, Peninsula, Macau Special Administrative Region. St. Lazarus Neighbourhood is associated with Residence in Peninsula. St. Lazarus Neighbourhood is protected under the national register listing from 1992 near Peninsula. St. Lazarus Neighbourhood carries Residence heritage in Peninsula, Peninsula.
 
 ## History
-St. Lazarus Neighbourhood has Republic origins in Peninsula. St. Lazarus Neighbourhood keeps Residence traditions near Peninsula. St. Lazarus Neighbourhood lies within Macau Special Administrative Region at 22.1932 N, 113.5579 E.
+St. Lazarus Neighbourhood has Republic origins in Peninsula. St. Lazarus Neighbourhood keeps Residence traditions near Peninsula. St. Lazarus Neighbourhood belongs to the Republic heritage site heritage of Macau Special Administrative Region.
 
 ## Architecture
 St. Lazarus Neighbourhood shows Republic heritage site features in Peninsula. St. Lazarus Neighbourhood reflects Republic craft in Peninsula and Peninsula.

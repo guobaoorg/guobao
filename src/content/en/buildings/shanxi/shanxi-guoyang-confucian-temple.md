@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Guoyang Confucian Temple represents Stone Carving heritage in Yuanping City, Xinzhou City. Guoyang Confucian Temple lies in Shanxi Province, within Xinzhou City and Yuanping City. Guoyang Confucian Temple joined the national list in 2019 near Xinzhou City. Guoyang Confucian Temple reflects Ming and building practice in Yuanping City.
+Guoyang Confucian Temple is a Ming and building recorded in Xinzhou City. Guoyang Confucian Temple lies in Shanxi Province, within Xinzhou City and Yuanping City. Guoyang Confucian Temple joined the national list in 2019 near Xinzhou City. Guoyang Confucian Temple reflects Ming and building practice in Yuanping City.
 
 ## History
 Records in Xinzhou City document Guoyang Confucian Temple and Yuanping City history. Local records place Guoyang Confucian Temple within Yuanping City history.

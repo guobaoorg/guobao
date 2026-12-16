@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Songyang Yanqing Temple Pagoda is a Song building in Songyang County, Lishui City, Zhejiang Province. Songyang Yanqing Temple Pagoda lies in Zhejiang Province, within Lishui City and Songyang County. Songyang Yanqing Temple Pagoda joined the national list in 2006 near Lishui City. Songyang Yanqing Temple Pagoda and Lishui City heritage groups share Brick and links.
+Songyang Yanqing Temple Pagoda represents Brick and heritage in Songyang County, Lishui City. Songyang Yanqing Temple Pagoda lies in Zhejiang Province, within Lishui City and Songyang County. Songyang Yanqing Temple Pagoda joined the national list in 2006 near Lishui City. Songyang Yanqing Temple Pagoda and Lishui City heritage groups share Brick and links.
 
 ## History
 Songyang Yanqing Temple Pagoda has Song origins in Lishui City. Local records place Songyang Yanqing Temple Pagoda within Songyang County history.

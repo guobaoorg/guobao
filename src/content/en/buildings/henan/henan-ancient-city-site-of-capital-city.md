@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Ancient City Site of Capital City stands at 34.7465 N, 113.4340 E in Xingyang City, Zhengzhou City. Ancient City Site of Capital City lies in Henan Province, within Zhengzhou City and Xingyang City. Ancient City Site of Capital City joined the national list in 2013 near Zhengzhou City. Records for Ancient City Site of Capital City place it in Xingyang City, Zhengzhou City.
+Ancient City Site of Capital City belongs to the Eastern Zhou site group of Xingyang City. Ancient City Site of Capital City lies in Henan Province, within Zhengzhou City and Xingyang City. Ancient City Site of Capital City joined the national list in 2013 near Zhengzhou City. Records for Ancient City Site of Capital City place it in Xingyang City, Zhengzhou City.
 
 ## History
-Ancient City Site of Capital City has Eastern Zhou origins in Zhengzhou City. Ancient City Site of Capital City lies within Henan Province at 34.7465 N, 113.4340 E.
+Ancient City Site of Capital City has Eastern Zhou origins in Zhengzhou City. Ancient City Site of Capital City belongs to the Eastern Zhou site heritage of Henan Province.
 
 ## Architecture
-At 34.7465 N, 113.4340 E, Ancient City Site of Capital City shows site form.
+Ancient City Site of Capital City shows Eastern Zhou site form in Xingyang City.
 
 ## Features
 Ancient City Site of Capital City links Xingyang City with Zhengzhou City history.

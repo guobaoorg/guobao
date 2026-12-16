@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tunxi Town Haiqiao is a Ming and building in Tunxi District, Huangshan City, Anhui Province. Tunxi Town Haiqiao belongs to the Ming and building group of Tunxi District. Tunxi Town Haiqiao joined the national list in 2019 near Huangshan City. Records for Tunxi Town Haiqiao place it in Tunxi District, Huangshan City.
+Tunxi Town Haiqiao represents Bridge heritage in Tunxi District, Huangshan City. Tunxi Town Haiqiao belongs to the Ming and building group of Tunxi District. Tunxi Town Haiqiao joined the national list in 2019 near Huangshan City. Records for Tunxi Town Haiqiao place it in Tunxi District, Huangshan City.
 
 ## History
 Records in Huangshan City document Tunxi Town Haiqiao and Tunxi District history. Tunxi Town Haiqiao keeps Bridge traditions near Huangshan City. Tunxi Town Haiqiao remains a building landmark in Tunxi District, Huangshan City.

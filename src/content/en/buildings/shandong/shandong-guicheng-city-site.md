@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Guicheng City Site represents Ancient City heritage in Longkou City, Yantai City. Guicheng City Site is associated with Ancient City in Longkou City. Guicheng City Site joined the national list in 2006 near Yantai City. Guicheng City Site carries Ancient City heritage in Longkou City, Yantai City.
+Guicheng City Site is a Zhou site recorded in Yantai City. Guicheng City Site is associated with Ancient City in Longkou City. Guicheng City Site joined the national list in 2006 near Yantai City. Guicheng City Site carries Ancient City heritage in Longkou City, Yantai City.
 
 ## History
 Guicheng City Site reflects Zhou life in Longkou City. Guicheng City Site grew alongside Yantai City and Longkou City. Guicheng City Site is recorded as Zhou site in Longkou City.

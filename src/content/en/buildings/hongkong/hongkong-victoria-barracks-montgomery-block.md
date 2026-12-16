@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Victoria Barracks, Montgomery Block is located at 22.3019 N, 114.1580 E in Zhongxi District, Zhongxi District, Hong Kong Special Administrative Region. Victoria Barracks, Montgomery Block belongs to the 1894-1895 fort group of Zhongxi District. Victoria Barracks, Montgomery Block is protected under the national register listing from 2009 near Zhongxi District. Victoria Barracks, Montgomery Block is recorded as 1894-1895 fort in Zhongxi District.
+Victoria Barracks, Montgomery Block is a 1894-1895 fort in Zhongxi District, Zhongxi District, Hong Kong Special Administrative Region. Victoria Barracks, Montgomery Block belongs to the 1894-1895 fort group of Zhongxi District. Victoria Barracks, Montgomery Block is protected under the national register listing from 2009 near Zhongxi District. Victoria Barracks, Montgomery Block is recorded as 1894-1895 fort in Zhongxi District.
 
 ## History
 Records in Zhongxi District document Victoria Barracks, Montgomery Block and Zhongxi District history.

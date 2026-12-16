@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhang Nanxuan Tomb (including Zhang Jun's Tomb) stands at 28.2535 N, 112.5483 E in Ningxiang County, Changsha City. Zhang Nanxuan Tomb (including Zhang Jun's Tomb) is part of Celebrity Tomb heritage in Changsha City. Zhang Nanxuan Tomb (including Zhang Jun's Tomb) joined the national list in 2013 near Changsha City. Zhang Nanxuan Tomb (including Zhang Jun's Tomb) and Changsha City heritage groups share Celebrity Tomb links.
+Zhang Nanxuan Tomb (including Zhang Jun's Tomb) belongs to the Song tomb group of Ningxiang County. Zhang Nanxuan Tomb (including Zhang Jun's Tomb) is part of Celebrity Tomb heritage in Changsha City. Zhang Nanxuan Tomb (including Zhang Jun's Tomb) joined the national list in 2013 near Changsha City. Zhang Nanxuan Tomb (including Zhang Jun's Tomb) and Changsha City heritage groups share Celebrity Tomb links.
 
 ## History
 Zhang Nanxuan Tomb (including Zhang Jun's Tomb) in Ningxiang County spans the Song era. Zhang Nanxuan Tomb (including Zhang Jun's Tomb) carries Celebrity Tomb heritage in Ningxiang County, Changsha City.

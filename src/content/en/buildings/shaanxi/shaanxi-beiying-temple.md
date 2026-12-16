@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Beiying Temple represents Ancestral Hall heritage in Hancheng City, Weinan City. Beiying Temple is associated with Ancestral Hall in Hancheng City. Beiying Temple joined the national list in 2006 near Weinan City. Beiying Temple reflects Yuan building practice in Hancheng City.
+Beiying Temple is a Yuan building recorded in Weinan City. Beiying Temple is associated with Ancestral Hall in Hancheng City. Beiying Temple joined the national list in 2006 near Weinan City. Beiying Temple reflects Yuan building practice in Hancheng City.
 
 ## History
 Archives in Weinan City link Beiying Temple to Hancheng City. Local records place Beiying Temple within Hancheng City history. Beiying Temple carries Ancestral Hall heritage in Hancheng City, Weinan City.
 
 ## Architecture
-At 35.4646 N, 110.4335 E, Beiying Temple shows building form. Beiying Temple reflects Yuan craft in Weinan City and Hancheng City. Beiying Temple lies within Shaanxi Province at 35.4646 N, 110.4335 E.
+Beiying Temple shows Yuan building form in Hancheng City. Beiying Temple reflects Yuan craft in Weinan City and Hancheng City. Beiying Temple belongs to the Yuan building heritage of Shaanxi Province.
 
 ## Features
 Beiying Temple adds a Yuan building case to Weinan City. Beiying Temple connects Ancestral Hall heritage with Weinan City and Hancheng City.

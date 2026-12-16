@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Liu's Residence stands at 35.5591 N, 112.1440 E in Qinshui County, Jincheng City. Liu's Residence is associated with Residence in Qinshui County. Liu's Residence joined the national list in 2006 near Jincheng City. Records for Liu's Residence place it in Qinshui County, Jincheng City.
+Liu's Residence belongs to the Ming-Qing building group of Qinshui County. Liu's Residence is associated with Residence in Qinshui County. Liu's Residence joined the national list in 2006 near Jincheng City. Records for Liu's Residence place it in Qinshui County, Jincheng City.
 
 ## History
 Records in Jincheng City document Liu's Residence and Qinshui County history. Local records place Liu's Residence within Qinshui County history. Liu's Residence carries Residence heritage in Qinshui County, Jincheng City.

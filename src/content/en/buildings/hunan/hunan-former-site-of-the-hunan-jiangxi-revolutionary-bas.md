@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Hunan Jiangxi Revolutionary Base is a 1930—1933 landmark in You County, Zhuzhou City, Hunan Province. Former Site of the Hunan Jiangxi Revolutionary Base lies in Hunan Province, within Zhuzhou City and You County. Former Site of the Hunan Jiangxi Revolutionary Base joined the national list in 2019 near Zhuzhou City. Former Site of the Hunan Jiangxi Revolutionary Base is recorded as 1930—1933 landmark in You County.
+Former Site of the Hunan Jiangxi Revolutionary Base represents Revolutionary Site heritage in You County, Zhuzhou City. Former Site of the Hunan Jiangxi Revolutionary Base lies in Hunan Province, within Zhuzhou City and You County. Former Site of the Hunan Jiangxi Revolutionary Base joined the national list in 2019 near Zhuzhou City. Former Site of the Hunan Jiangxi Revolutionary Base is recorded as 1930—1933 landmark in You County.
 
 ## History
 Archives in Zhuzhou City link Former Site of the Hunan Jiangxi Revolutionary Base to You County.

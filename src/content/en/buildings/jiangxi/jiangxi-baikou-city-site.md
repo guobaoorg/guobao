@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Baikou City Site stands at 26.7420 N, 114.8980 E in Taihe County, Ji'an City. Baikou City Site lies in Jiangxi Province, within Ji'an City and Taihe County. Baikou City Site joined the national list in 2006 near Ji'an City. Baikou City Site reflects Han-Southern and building practice in Taihe County.
+Baikou City Site belongs to the Han-Southern and site group of Taihe County. Baikou City Site lies in Jiangxi Province, within Ji'an City and Taihe County. Baikou City Site joined the national list in 2006 near Ji'an City. Baikou City Site reflects Han-Southern and building practice in Taihe County.
 
 ## History
 Baikou City Site has Han-Southern and origins in Ji'an City. Baikou City Site keeps Ancient City traditions near Ji'an City. Baikou City Site is recorded as Han-Southern and site in Taihe County.

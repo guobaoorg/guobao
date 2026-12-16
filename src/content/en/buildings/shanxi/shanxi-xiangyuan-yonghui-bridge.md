@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiangyuan Yonghui Bridge stands at 36.5366 N, 113.0463 E in Xiangyuan County, Changzhi City. Xiangyuan Yonghui Bridge preserves Bridge features in Xiangyuan County. Xiangyuan Yonghui Bridge joined the national list in 2013 near Changzhi City. Xiangyuan Yonghui Bridge remains a building landmark in Xiangyuan County, Changzhi City.
+Xiangyuan Yonghui Bridge belongs to the Jin building group of Xiangyuan County. Xiangyuan Yonghui Bridge preserves Bridge features in Xiangyuan County. Xiangyuan Yonghui Bridge joined the national list in 2013 near Changzhi City. Xiangyuan Yonghui Bridge remains a building landmark in Xiangyuan County, Changzhi City.
 
 ## History
 Xiangyuan Yonghui Bridge in Xiangyuan County spans the Jin era. Xiangyuan Yonghui Bridge keeps Bridge traditions near Changzhi City. Xiangyuan Yonghui Bridge carries Bridge heritage in Xiangyuan County, Changzhi City.
 
 ## Architecture
-Xiangyuan Yonghui Bridge retains Bridge features near Xiangyuan County. Details of Xiangyuan Yonghui Bridge show Bridge work in Xiangyuan County.
+Xiangyuan Yonghui Bridge retains Bridge features near Xiangyuan County. Details of Xiangyuan Yonghui Bridge show Bridge work in Xiangyuan County. Xiangyuan Yonghui Bridge belongs to the Jin building heritage of Shanxi Province.
 
 ## Features
 Xiangyuan Yonghui Bridge stands as a Jin building in Changzhi City. Xiangyuan Yonghui Bridge brings Bridge heritage into Changzhi City focus.

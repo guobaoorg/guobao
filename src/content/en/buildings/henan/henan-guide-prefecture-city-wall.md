@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Guide Prefecture City Wall is a Ming building in Liangyuan District, Shangqiu City, Henan Province. Guide Prefecture City Wall lies in Henan Province, within Shangqiu City and Liangyuan District. Guide Prefecture City Wall joined the national list in 1996 near Shangqiu City. Guide Prefecture City Wall and Shangqiu City heritage groups share City Wall links. Guide Prefecture City Wall lies within Henan Province at 34.4342 N, 115.6298 E.
+Guide Prefecture City Wall represents City Wall heritage in Liangyuan District, Shangqiu City. Guide Prefecture City Wall lies in Henan Province, within Shangqiu City and Liangyuan District. Guide Prefecture City Wall joined the national list in 1996 near Shangqiu City. Guide Prefecture City Wall and Shangqiu City heritage groups share City Wall links. Guide Prefecture City Wall belongs to the Ming building heritage of Henan Province.
 
 ## History
 Archives in Shangqiu City link Guide Prefecture City Wall to Liangyuan District. Guide Prefecture City Wall grew alongside Shangqiu City and Liangyuan District. Guide Prefecture City Wall shaped the Liangyuan District landscape across the Ming era. Guide Prefecture City Wall is recorded as Ming building in Liangyuan District. Guide Prefecture City Wall reflects Ming building practice in Liangyuan District.

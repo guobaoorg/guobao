@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Liancheng Fortress Site and Youyi Guan is located at 21.9765 N, 106.7121 E in Pingxiang City, Chongzuo City, Guangxi Zhuang Autonomous Region. Liancheng Fortress Site and Youyi Guan preserves Red Tourism features in Pingxiang City. Liancheng Fortress Site and Youyi Guan joined the national list in 2006 near Chongzuo City. Liancheng Fortress Site and Youyi Guan and Chongzuo City heritage groups share Red Tourism links.
+Liancheng Fortress Site and Youyi Guan is a Ming-Qing landmark in Pingxiang City, Chongzuo City, Guangxi Zhuang Autonomous Region. Liancheng Fortress Site and Youyi Guan preserves Red Tourism features in Pingxiang City. Liancheng Fortress Site and Youyi Guan joined the national list in 2006 near Chongzuo City. Liancheng Fortress Site and Youyi Guan and Chongzuo City heritage groups share Red Tourism links.
 
 ## History
 Records in Chongzuo City document Liancheng Fortress Site and Youyi Guan and Pingxiang City history. Liancheng Fortress Site and Youyi Guan remains a landmark landmark in Pingxiang City, Chongzuo City.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiuzhou Ancient Architecture Complex is a Ming-Qing building in Huangping County, Qiandongnan Miao and Dong Autonomous Prefecture, Guizhou Province. Jiuzhou Ancient Architecture Complex preserves Red Tourism features in Huangping County. Jiuzhou Ancient Architecture Complex joined the national list in 2006 near Qiandongnan Miao and Dong Autonomous Prefecture. Jiuzhou Ancient Architecture Complex reflects Ming-Qing building practice in Huangping County.
+Jiuzhou Ancient Architecture Complex represents Red Tourism heritage in Huangping County, Qiandongnan Miao and Dong Autonomous Prefecture. Jiuzhou Ancient Architecture Complex preserves Red Tourism features in Huangping County. Jiuzhou Ancient Architecture Complex joined the national list in 2006 near Qiandongnan Miao and Dong Autonomous Prefecture. Jiuzhou Ancient Architecture Complex reflects Ming-Qing building practice in Huangping County.
 
 ## History
 Jiuzhou Ancient Architecture Complex reflects Ming-Qing life in Huangping County. Local records place Jiuzhou Ancient Architecture Complex within Huangping County history.

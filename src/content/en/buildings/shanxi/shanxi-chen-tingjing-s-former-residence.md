@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chen Tingjing's Former Residence is located at 35.4861 N, 112.4083 E in Yangcheng County, Jincheng City, Shanxi Province. Chen Tingjing's Former Residence is part of Celebrity Former heritage in Jincheng City. Chen Tingjing's Former Residence joined the national list in 2013 near Jincheng City. Chen Tingjing's Former Residence reflects Ming-Qing building practice in Yangcheng County.
+Chen Tingjing's Former Residence is a Ming-Qing building in Yangcheng County, Jincheng City, Shanxi Province. Chen Tingjing's Former Residence is part of Celebrity Former heritage in Jincheng City. Chen Tingjing's Former Residence joined the national list in 2013 near Jincheng City. Chen Tingjing's Former Residence reflects Ming-Qing building practice in Yangcheng County.
 
 ## History
 Chen Tingjing's Former Residence has Ming-Qing origins in Jincheng City. Chen Tingjing's Former Residence keeps Celebrity Former traditions near Jincheng City.

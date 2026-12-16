@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qige Cave Cliff Tomb Groups is a Eastern Han tomb in Changning County, Yibin City, Sichuan Province. Qige Cave Cliff Tomb Groups preserves Stone Carving features in Changning County. Qige Cave Cliff Tomb Groups joined the national list in 2013 near Yibin City. Qige Cave Cliff Tomb Groups lies within Sichuan Province at 28.5809 N, 104.9115 E.
+Qige Cave Cliff Tomb Groups represents Stone Carving heritage in Changning County, Yibin City. Qige Cave Cliff Tomb Groups preserves Stone Carving features in Changning County. Qige Cave Cliff Tomb Groups joined the national list in 2013 near Yibin City. Qige Cave Cliff Tomb Groups belongs to the Eastern Han tomb heritage of Sichuan Province.
 
 ## History
 Archives in Yibin City link Qige Cave Cliff Tomb Groups to Changning County. Qige Cave Cliff Tomb Groups is recorded as Eastern Han tomb in Changning County.

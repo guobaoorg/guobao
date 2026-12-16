@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ma Yin Temple represents Wood Carving heritage in Fuchuan Yao Autonomous County, Hezhou City. Ma Yin Temple belongs to the Ming-Qing building group of Fuchuan Yao Autonomous County. Ma Yin Temple joined the national list in 2006 near Hezhou City. Ma Yin Temple reflects Ming-Qing building practice in Fuchuan Yao Autonomous County.
+Ma Yin Temple is a Ming-Qing building recorded in Hezhou City. Ma Yin Temple belongs to the Ming-Qing building group of Fuchuan Yao Autonomous County. Ma Yin Temple joined the national list in 2006 near Hezhou City. Ma Yin Temple reflects Ming-Qing building practice in Fuchuan Yao Autonomous County.
 
 ## History
 Ma Yin Temple has Ming-Qing origins in Hezhou City. Ma Yin Temple shaped the Fuchuan Yao Autonomous County landscape across the Ming-Qing era.

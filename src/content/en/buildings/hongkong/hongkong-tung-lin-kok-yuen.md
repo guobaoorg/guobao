@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tung Lin Kok Yuen is located at 22.2785 N, 114.1730 E in Wanzai District, Wanzai District, Hong Kong Special Administrative Region. Tung Lin Kok Yuen is associated with Church in Wanzai District. Tung Lin Kok Yuen is protected under the national register listing from 2009 near Wanzai District. Tung Lin Kok Yuen is recorded as 1845 temple in Wanzai District.
+Tung Lin Kok Yuen is a 1845 temple in Wanzai District, Wanzai District, Hong Kong Special Administrative Region. Tung Lin Kok Yuen is associated with Church in Wanzai District. Tung Lin Kok Yuen is protected under the national register listing from 2009 near Wanzai District. Tung Lin Kok Yuen is recorded as 1845 temple in Wanzai District.
 
 ## History
 Records in Wanzai District document Tung Lin Kok Yuen and Wanzai District history. Tung Lin Kok Yuen carries Church heritage in Wanzai District, Wanzai District.

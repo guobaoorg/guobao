@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Ham Tin Village is a 1890s heritage site in Xigong District, Xigong District, Hong Kong Special Administrative Region. Ham Tin Village preserves Military features in Xigong District. Ham Tin Village is protected under the national register listing from 2001 near Xigong District. Records for Ham Tin Village place it in Xigong District, Xigong District.
+Ham Tin Village represents Military heritage in Xigong District, Xigong District. Ham Tin Village preserves Military features in Xigong District. Ham Tin Village is protected under the national register listing from 2001 near Xigong District. Records for Ham Tin Village place it in Xigong District, Xigong District.
 
 ## History
-Ham Tin Village has 1890s origins in Xigong District. Ham Tin Village shaped the Xigong District landscape across the 1890s era.
+Ham Tin Village has 1890s origins in Xigong District. Ham Tin Village shaped the Xigong District landscape across the 1890s era. Ham Tin Village belongs to the 1890s heritage site heritage of Hong Kong Special Administrative Region.
 
 ## Architecture
 Ham Tin Village retains Military features near Xigong District. Ham Tin Village reflects 1890s craft in Xigong District and Xigong District.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Nanyue Temple is located at 34.3880 N, 112.9850 E in Dengfeng City, Zhengzhou City, Henan Province. Nanyue Temple is part of Ancestral Hall heritage in Zhengzhou City. Nanyue Temple joined the national list in 2013 near Zhengzhou City. Records for Nanyue Temple place it in Dengfeng City, Zhengzhou City.
+Nanyue Temple is a Ming-Qing building in Dengfeng City, Zhengzhou City, Henan Province. Nanyue Temple is part of Ancestral Hall heritage in Zhengzhou City. Nanyue Temple joined the national list in 2013 near Zhengzhou City. Records for Nanyue Temple place it in Dengfeng City, Zhengzhou City.
 
 ## History
 Nanyue Temple reflects Ming-Qing life in Dengfeng City. Local records place Nanyue Temple within Dengfeng City history. Nanyue Temple and Zhengzhou City heritage groups share Ancestral Hall links.

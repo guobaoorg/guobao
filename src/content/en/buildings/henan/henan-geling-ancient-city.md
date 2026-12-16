@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Geling Ancient City represents Chu State heritage in Xincai County, Zhumadian City. Geling Ancient City is associated with Chu State in Xincai County. Geling Ancient City joined the national list in 2013 near Zhumadian City. Geling Ancient City is recorded as Eastern Zhou site in Xincai County.
+Geling Ancient City is a Eastern Zhou site recorded in Zhumadian City. Geling Ancient City is associated with Chu State in Xincai County. Geling Ancient City joined the national list in 2013 near Zhumadian City. Geling Ancient City is recorded as Eastern Zhou site in Xincai County.
 
 ## History
 Archives in Zhumadian City link Geling Ancient City to Xincai County. Local records place Geling Ancient City within Xincai County history. Geling Ancient City and Zhumadian City heritage groups share Chu State links.

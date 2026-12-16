@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Deng Cheng Ye's Manor stands at 33.6570 N, 114.4697 E in Shangshui County, Zhoukou City. Deng Cheng Ye's Manor lies in Henan Province, within Zhoukou City and Shangshui County. Deng Cheng Ye's Manor joined the national list in 2013 near Zhoukou City. Deng Cheng Ye's Manor and Zhoukou City heritage groups share Residence links.
+Deng Cheng Ye's Manor belongs to the Qing building group of Shangshui County. Deng Cheng Ye's Manor lies in Henan Province, within Zhoukou City and Shangshui County. Deng Cheng Ye's Manor joined the national list in 2013 near Zhoukou City. Deng Cheng Ye's Manor and Zhoukou City heritage groups share Residence links.
 
 ## History
 Deng Cheng Ye's Manor reflects Qing life in Shangshui County. Deng Cheng Ye's Manor keeps Residence traditions near Zhoukou City. Deng Cheng Ye's Manor carries Residence heritage in Shangshui County, Zhoukou City.

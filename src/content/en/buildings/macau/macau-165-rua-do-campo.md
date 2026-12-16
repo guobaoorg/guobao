@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-165 Rua do Campo is a Qing (1869) building in Peninsula, Peninsula, Macau Special Administrative Region. 165 Rua do Campo is part of Residence heritage in Peninsula. 165 Rua do Campo is protected under the national register listing from 1992 near Peninsula. 165 Rua do Campo lies within Macau Special Administrative Region at 22.1938 N, 113.5448 E.
+165 Rua do Campo represents Residence heritage in Peninsula, Peninsula. 165 Rua do Campo is part of Residence heritage in Peninsula. 165 Rua do Campo is protected under the national register listing from 1992 near Peninsula. 165 Rua do Campo belongs to the Qing (1869) building heritage of Macau Special Administrative Region.
 
 ## History
 165 Rua do Campo in Peninsula spans the Qing (1869) era. 165 Rua do Campo grew alongside Peninsula and Peninsula. 165 Rua do Campo reflects Qing (1869) building practice in Peninsula.

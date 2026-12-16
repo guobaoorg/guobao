@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Beacon Flint Group in Changji Prefecture is a Tang-Qing site in Changji City, Changji Hui Autonomous Prefecture, Xinjiang Uygur Autonomous Region. Beacon Flint Group in Changji Prefecture lies in Xinjiang Uygur Autonomous Region, within Changji Hui Autonomous Prefecture and Changji City. Beacon Flint Group in Changji Prefecture joined the national list in 2013 near Changji Hui Autonomous Prefecture. Beacon Flint Group in Changji Prefecture remains a site landmark in Changji City, Changji Hui Autonomous Prefecture.
+Beacon Flint Group in Changji Prefecture represents Military Site heritage in Changji City, Changji Hui Autonomous Prefecture. Beacon Flint Group in Changji Prefecture lies in Xinjiang Uygur Autonomous Region, within Changji Hui Autonomous Prefecture and Changji City. Beacon Flint Group in Changji Prefecture joined the national list in 2013 near Changji Hui Autonomous Prefecture. Beacon Flint Group in Changji Prefecture remains a site landmark in Changji City, Changji Hui Autonomous Prefecture.
 
 ## History
-Beacon Flint Group in Changji Prefecture in Changji City spans the Tang-Qing era.
+Beacon Flint Group in Changji Prefecture in Changji City spans the Tang-Qing era. Records for Beacon Flint Group in Changji Prefecture place it in Changji City, Changji Hui Autonomous Prefecture.
 
 ## Architecture
 Beacon Flint Group in Changji Prefecture preserves Military Site details in Changji Hui Autonomous Prefecture.

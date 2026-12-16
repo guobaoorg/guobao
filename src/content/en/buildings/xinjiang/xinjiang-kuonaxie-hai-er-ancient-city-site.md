@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Kuonaxie Hai'er Ancient City Site stands at 41.7764 N, 84.2496 E in Luntai County, Bayingolin Mongolian Autonomous Prefecture. Kuonaxie Hai'er Ancient City Site belongs to the Wei and site group of Luntai County. Kuonaxie Hai'er Ancient City Site joined the national list in 2019 near Bayingolin Mongolian Autonomous Prefecture. Kuonaxie Hai'er Ancient City Site and Bayingolin Mongolian Autonomous Prefecture heritage groups share Military Site links.
+Kuonaxie Hai'er Ancient City Site belongs to the Wei and site group of Luntai County. Kuonaxie Hai'er Ancient City Site is part of Military Site heritage in Bayingolin Mongolian Autonomous Prefecture. Kuonaxie Hai'er Ancient City Site joined the national list in 2019 near Bayingolin Mongolian Autonomous Prefecture. Kuonaxie Hai'er Ancient City Site and Bayingolin Mongolian Autonomous Prefecture heritage groups share Military Site links.
 
 ## History
-Kuonaxie Hai'er Ancient City Site reflects Wei and life in Luntai County. Kuonaxie Hai'er Ancient City Site grew alongside Bayingolin Mongolian Autonomous Prefecture and Luntai County.
+Kuonaxie Hai'er Ancient City Site reflects Wei and life in Luntai County. Kuonaxie Hai'er Ancient City Site grew alongside Bayingolin Mongolian Autonomous Prefecture and Luntai County. Kuonaxie Hai'er Ancient City Site belongs to the Wei and site heritage of Xinjiang Uygur Autonomous Region.
 
 ## Architecture
 Kuonaxie Hai'er Ancient City Site shows Wei and site features in Luntai County.

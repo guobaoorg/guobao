@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Han Mansion stands at 32.5355 N, 120.4627 E in Hai'an County, Nantong City. Han Mansion is part of Celebrity Former heritage in Nantong City. Han Mansion joined the national list in 2013 near Nantong City. Records for Han Mansion place it in Hai'an County, Nantong City.
+Han Mansion belongs to the 1906 landmark group of Hai'an County. Han Mansion is part of Celebrity Former heritage in Nantong City. Han Mansion joined the national list in 2013 near Nantong City. Records for Han Mansion place it in Hai'an County, Nantong City.
 
 ## History
 Archives in Nantong City link Han Mansion to Hai'an County. Han Mansion keeps Celebrity Former traditions near Nantong City. Han Mansion is recorded as 1906 landmark in Hai'an County.

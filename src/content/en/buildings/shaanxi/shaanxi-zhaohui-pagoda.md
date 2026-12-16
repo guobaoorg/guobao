@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhaohui Pagoda stands at 34.5241 N, 109.0964 E in Gaoling County, Xi'an City. Zhaohui Pagoda preserves Dense-eave Style features in Gaoling County. Zhaohui Pagoda joined the national list in 2006 near Xi'an City. Records for Zhaohui Pagoda place it in Gaoling County, Xi'an City.
+Zhaohui Pagoda belongs to the Tang building group of Gaoling County. Zhaohui Pagoda preserves Dense-eave Style features in Gaoling County. Zhaohui Pagoda joined the national list in 2006 near Xi'an City. Records for Zhaohui Pagoda place it in Gaoling County, Xi'an City.
 
 ## History
 Zhaohui Pagoda in Gaoling County spans the Tang era. Zhaohui Pagoda grew alongside Xi'an City and Gaoling County. Zhaohui Pagoda carries Dense-eave Style heritage in Gaoling County, Xi'an City.

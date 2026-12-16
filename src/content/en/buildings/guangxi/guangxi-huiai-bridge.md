@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Huiai Bridge represents Bridge heritage in Hepu County, Beihai City. Huiai Bridge is associated with Bridge in Hepu County. Huiai Bridge joined the national list in 2013 near Beihai City. Huiai Bridge and Beihai City heritage groups share Bridge links.
+Huiai Bridge is a Qing building recorded in Beihai City. Huiai Bridge is associated with Bridge in Hepu County. Huiai Bridge joined the national list in 2013 near Beihai City. Huiai Bridge and Beihai City heritage groups share Bridge links.
 
 ## History
 Huiai Bridge in Hepu County spans the Qing era. Huiai Bridge keeps Bridge traditions near Beihai City. Huiai Bridge carries Bridge heritage in Hepu County, Beihai City.

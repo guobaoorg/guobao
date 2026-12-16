@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xilimen Erxian Temple represents Gable and heritage in Gaoping City, Jincheng City. Xilimen Erxian Temple belongs to the Jin-Qing building group of Gaoping City. Xilimen Erxian Temple joined the national list in 2006 near Jincheng City. Xilimen Erxian Temple is recorded as Jin-Qing building in Gaoping City.
+Xilimen Erxian Temple is a Jin-Qing building recorded in Jincheng City. Xilimen Erxian Temple belongs to the Jin-Qing building group of Gaoping City. Xilimen Erxian Temple joined the national list in 2006 near Jincheng City. Xilimen Erxian Temple is recorded as Jin-Qing building in Gaoping City.
 
 ## History
 Xilimen Erxian Temple in Gaoping City spans the Jin-Qing era. Local records place Xilimen Erxian Temple within Gaoping City history. Records for Xilimen Erxian Temple place it in Gaoping City, Jincheng City.

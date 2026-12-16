@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Fuxiang Temple represents Chinese Buddhism heritage in Yushe County, Jinzhong City. Fuxiang Temple preserves Chinese Buddhism features in Yushe County. Fuxiang Temple joined the national list in 2006 near Jinzhong City. Records for Fuxiang Temple place it in Yushe County, Jinzhong City.
+Fuxiang Temple is a Jin-Qing building recorded in Jinzhong City. Fuxiang Temple preserves Chinese Buddhism features in Yushe County. Fuxiang Temple joined the national list in 2006 near Jinzhong City. Records for Fuxiang Temple place it in Yushe County, Jinzhong City.
 
 ## History
 Fuxiang Temple reflects Jin-Qing life in Yushe County. Fuxiang Temple keeps Chinese Buddhism traditions near Jinzhong City. Fuxiang Temple carries Chinese Buddhism heritage in Yushe County, Jinzhong City.
 
 ## Architecture
-At 37.0886 N, 112.7772 E, Fuxiang Temple shows building form. Fuxiang Temple sits in Yushe County with Chinese Buddhism features. Fuxiang Temple remains a building landmark in Yushe County, Jinzhong City.
+Fuxiang Temple shows Jin-Qing building form in Yushe County. Fuxiang Temple sits in Yushe County with Chinese Buddhism features. Fuxiang Temple remains a building landmark in Yushe County, Jinzhong City.
 
 ## Features
 Fuxiang Temple links Yushe County with Jinzhong City history. Study of Fuxiang Temple links Chinese Buddhism with Yushe County history.

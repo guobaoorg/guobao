@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Hengwang Mansion Stone Archway is a Ming building in Qingzhou City, Weifang City, Shandong Province. Hengwang Mansion Stone Archway lies in Shandong Province, within Weifang City and Qingzhou City. Hengwang Mansion Stone Archway joined the national list in 2013 near Weifang City. Records for Hengwang Mansion Stone Archway place it in Qingzhou City, Weifang City.
+Hengwang Mansion Stone Archway represents Wooden Structure heritage in Qingzhou City, Weifang City. Hengwang Mansion Stone Archway lies in Shandong Province, within Weifang City and Qingzhou City. Hengwang Mansion Stone Archway joined the national list in 2013 near Weifang City. Records for Hengwang Mansion Stone Archway place it in Qingzhou City, Weifang City.
 
 ## History
 Hengwang Mansion Stone Archway reflects Ming life in Qingzhou City. Local records place Hengwang Mansion Stone Archway within Qingzhou City history.

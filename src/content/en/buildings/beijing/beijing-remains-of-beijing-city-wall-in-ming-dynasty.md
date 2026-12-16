@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Remains of Beijing City Wall in Ming Dynasty represents Military Site heritage in Xicheng District, Beijing City. Remains of Beijing City Wall in Ming Dynasty is part of Military Site heritage in Beijing City. Remains of Beijing City Wall in Ming Dynasty joined the national list in 2013 near Beijing City. Remains of Beijing City Wall in Ming Dynasty lies within Beijing City at 39.8989 N, 116.3511 E.
+Remains of Beijing City Wall in Ming Dynasty is a Ming building recorded in Beijing City. Remains of Beijing City Wall in Ming Dynasty is part of Military Site heritage in Beijing City. Remains of Beijing City Wall in Ming Dynasty joined the national list in 2013 near Beijing City. Remains of Beijing City Wall in Ming Dynasty belongs to the Ming building heritage of Beijing City.
 
 ## History
 Records in Beijing City document Remains of Beijing City Wall in Ming Dynasty and Xicheng District history. Remains of Beijing City Wall in Ming Dynasty and Beijing City heritage groups share Military Site links.

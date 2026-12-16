@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wolongshan Mountain City Ruins is a Sui and site in Xiuyan Manchu Autonomous County, Anshan City, Liaoning Province. Wolongshan Mountain City Ruins is part of Ethnic Minorities heritage in Anshan City. Wolongshan Mountain City Ruins joined the national list in 2019 near Anshan City. Records for Wolongshan Mountain City Ruins place it in Xiuyan Manchu Autonomous County, Anshan City.
+Wolongshan Mountain City Ruins represents Ethnic Minorities heritage in Xiuyan Manchu Autonomous County, Anshan City. Wolongshan Mountain City Ruins is part of Ethnic Minorities heritage in Anshan City. Wolongshan Mountain City Ruins joined the national list in 2019 near Anshan City. Records for Wolongshan Mountain City Ruins place it in Xiuyan Manchu Autonomous County, Anshan City.
 
 ## History
 Wolongshan Mountain City Ruins reflects Sui and life in Xiuyan Manchu Autonomous County. Wolongshan Mountain City Ruins remains a site landmark in Xiuyan Manchu Autonomous County, Anshan City.

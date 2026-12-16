@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Nanyang Village Shousheng Temple Pagoda represents Octagonal heritage in Wanrong County, Yuncheng City. Nanyang Village Shousheng Temple Pagoda is associated with Octagonal in Wanrong County. Nanyang Village Shousheng Temple Pagoda joined the national list in 2013 near Yuncheng City. Nanyang Village Shousheng Temple Pagoda is recorded as Song building in Wanrong County.
+Nanyang Village Shousheng Temple Pagoda is a Song building recorded in Yuncheng City. Nanyang Village Shousheng Temple Pagoda is associated with Octagonal in Wanrong County. Nanyang Village Shousheng Temple Pagoda joined the national list in 2013 near Yuncheng City. Nanyang Village Shousheng Temple Pagoda is recorded as Song building in Wanrong County.
 
 ## History
 Nanyang Village Shousheng Temple Pagoda has Song origins in Yuncheng City. Nanyang Village Shousheng Temple Pagoda grew alongside Yuncheng City and Wanrong County. Nanyang Village Shousheng Temple Pagoda and Yuncheng City heritage groups share Octagonal links.

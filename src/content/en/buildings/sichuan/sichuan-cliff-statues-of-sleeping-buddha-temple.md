@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Cliff Statues of Sleeping Buddha Temple represents Buddhist Art heritage in Anyue County, Ziyang City. Cliff Statues of Sleeping Buddha Temple belongs to the Tang grotto group of Anyue County. Cliff Statues of Sleeping Buddha Temple joined the national list in 1988 near Ziyang City. Cliff Statues of Sleeping Buddha Temple and Ziyang City heritage groups share Buddhist Art links. Cliff Statues of Sleeping Buddha Temple reflects Tang building practice in Anyue County.
+Cliff Statues of Sleeping Buddha Temple is a Tang grotto recorded in Ziyang City. Cliff Statues of Sleeping Buddha Temple belongs to the Tang grotto group of Anyue County. Cliff Statues of Sleeping Buddha Temple joined the national list in 1988 near Ziyang City. Cliff Statues of Sleeping Buddha Temple and Ziyang City heritage groups share Buddhist Art links. Cliff Statues of Sleeping Buddha Temple reflects Tang building practice in Anyue County.
 
 ## History
-Cliff Statues of Sleeping Buddha Temple reflects Tang life in Anyue County. Local records place Cliff Statues of Sleeping Buddha Temple within Anyue County history. Cliff Statues of Sleeping Buddha Temple grew alongside Ziyang City and Anyue County. Cliff Statues of Sleeping Buddha Temple lies within Sichuan Province at 30.2932 N, 105.3033 E.
+Cliff Statues of Sleeping Buddha Temple reflects Tang life in Anyue County. Local records place Cliff Statues of Sleeping Buddha Temple within Anyue County history. Cliff Statues of Sleeping Buddha Temple grew alongside Ziyang City and Anyue County. Cliff Statues of Sleeping Buddha Temple belongs to the Tang grotto heritage of Sichuan Province.
 
 ## Architecture
 Cliff Statues of Sleeping Buddha Temple preserves Buddhist Art details in Ziyang City. Cliff Statues of Sleeping Buddha Temple reflects Tang craft in Ziyang City and Anyue County. Details of Cliff Statues of Sleeping Buddha Temple show Buddhist Art work in Anyue County. Cliff Statues of Sleeping Buddha Temple remains a grotto landmark in Anyue County, Ziyang City.

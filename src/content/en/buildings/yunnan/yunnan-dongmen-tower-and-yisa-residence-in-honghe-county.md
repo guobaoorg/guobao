@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dongmen Tower and Yisa Residence in Honghe County is a Republic building in Honghe County, Honghe Hani and Yi Autonomous Prefecture, Yunnan Province. Dongmen Tower and Yisa Residence in Honghe County belongs to the Republic building group of Honghe County. Dongmen Tower and Yisa Residence in Honghe County joined the national list in 2013 near Honghe Hani and Yi Autonomous Prefecture. Dongmen Tower and Yisa Residence in Honghe County remains a building landmark in Honghe County, Honghe Hani and Yi Autonomous Prefecture.
+Dongmen Tower and Yisa Residence in Honghe County represents Gable and heritage in Honghe County, Honghe Hani and Yi Autonomous Prefecture. Dongmen Tower and Yisa Residence in Honghe County belongs to the Republic building group of Honghe County. Dongmen Tower and Yisa Residence in Honghe County joined the national list in 2013 near Honghe Hani and Yi Autonomous Prefecture. Dongmen Tower and Yisa Residence in Honghe County remains a building landmark in Honghe County, Honghe Hani and Yi Autonomous Prefecture.
 
 ## History
 Dongmen Tower and Yisa Residence in Honghe County in Honghe County spans the Republic era.

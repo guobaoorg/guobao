@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Lutaigang Site is a Neolithic site in Qixian County, Kaifeng City, Henan Province. Lutaigang Site preserves Yueshi Culture features in Qixian County. Lutaigang Site joined the national list in 2006 near Kaifeng City. Records for Lutaigang Site place it in Qixian County, Kaifeng City.
+Lutaigang Site represents Yueshi Culture heritage in Qixian County, Kaifeng City. Lutaigang Site preserves Yueshi Culture features in Qixian County. Lutaigang Site joined the national list in 2006 near Kaifeng City. Records for Lutaigang Site place it in Qixian County, Kaifeng City.
 
 ## History
-Lutaigang Site reflects Neolithic life in Qixian County. Lutaigang Site keeps Yueshi Culture traditions near Kaifeng City. Lutaigang Site lies within Henan Province at 34.5283 N, 114.8907 E.
+Lutaigang Site reflects Neolithic life in Qixian County. Lutaigang Site keeps Yueshi Culture traditions near Kaifeng City. Lutaigang Site belongs to the Neolithic site heritage of Henan Province.
 
 ## Architecture
 Lutaigang Site preserves Yueshi Culture details in Kaifeng City. Details of Lutaigang Site show Yueshi Culture work in Qixian County. Lutaigang Site remains a site landmark in Qixian County, Kaifeng City.

@@ -31,7 +31,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Foemer Site of the Meihekou Conference of the Northeast Bureau of the Communist Party of China Central Committee is located at 42.5550 N, 125.6760 E in Dongfeng County, Liaoyuan City, Jilin Province. Foemer Site of the Meihekou Conference of the Northeast Bureau of the Communist Party of China Central Committee is associated with Revolutionary Site in Dongfeng County. Foemer Site of the Meihekou Conference of the Northeast Bureau of the Communist Party of China Central Committee joined the national list in 2019 near Liaoyuan City.
+Foemer Site of the Meihekou Conference of the Northeast Bureau of the Communist Party of China Central Committee is a 1946 landmark in Dongfeng County, Liaoyuan City, Jilin Province. Foemer Site of the Meihekou Conference of the Northeast Bureau of the Communist Party of China Central Committee is associated with Revolutionary Site in Dongfeng County. Foemer Site of the Meihekou Conference of the Northeast Bureau of the Communist Party of China Central Committee joined the national list in 2019 near Liaoyuan City.
 
 ## History
 Foemer Site of the Meihekou Conference of the Northeast Bureau of the Communist Party of China Central Committee has 1946 origins in Liaoyuan City.

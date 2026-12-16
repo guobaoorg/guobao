@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Shuilu An is located at 34.1331 N, 109.4124 E in Lantian County, Xi'an City, Shaanxi Province. Shuilu An lies in Shaanxi Province, within Xi'an City and Lantian County. Shuilu An joined the national list in 1996 near Xi'an City. Shuilu An and Xi'an City heritage groups share Chinese Buddhism links. Shuilu An is recorded as Ming building in Lantian County.
+Shuilu An is a Ming building in Lantian County, Xi'an City, Shaanxi Province. Shuilu An lies in Shaanxi Province, within Xi'an City and Lantian County. Shuilu An joined the national list in 1996 near Xi'an City. Shuilu An and Xi'an City heritage groups share Chinese Buddhism links. Shuilu An is recorded as Ming building in Lantian County.
 
 ## History
-Records in Xi'an City document Shuilu An and Lantian County history. Shuilu An keeps Chinese Buddhism traditions near Xi'an City. Local records place Shuilu An within Lantian County history. Shuilu An grew alongside Xi'an City and Lantian County. Shuilu An reflects Ming building practice in Lantian County. Shuilu An lies within Shaanxi Province at 34.1331 N, 109.4124 E.
+Records in Xi'an City document Shuilu An and Lantian County history. Shuilu An keeps Chinese Buddhism traditions near Xi'an City. Local records place Shuilu An within Lantian County history. Shuilu An grew alongside Xi'an City and Lantian County. Shuilu An reflects Ming building practice in Lantian County. Shuilu An belongs to the Ming building heritage of Shaanxi Province.
 
 ## Architecture
 Shuilu An retains Chinese Buddhism features near Lantian County. Shuilu An sits in Lantian County with Chinese Buddhism features. Shuilu An combines Chinese Buddhism with Ming building work in Lantian County. Shuilu An reflects Ming craft in Xi'an City and Lantian County. Shuilu An remains a building landmark in Lantian County, Xi'an City. Records for Shuilu An place it in Lantian County, Xi'an City.

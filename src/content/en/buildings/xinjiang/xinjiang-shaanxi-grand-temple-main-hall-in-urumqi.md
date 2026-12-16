@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shaanxi Grand Temple Main Hall in Urumqi is a Qing building in Tianshan District, Urumqi City, Xinjiang Uygur Autonomous Region. Shaanxi Grand Temple Main Hall in Urumqi preserves Gable and features in Tianshan District. Shaanxi Grand Temple Main Hall in Urumqi joined the national list in 2013 near Urumqi City. Records for Shaanxi Grand Temple Main Hall in Urumqi place it in Tianshan District, Urumqi City.
+Shaanxi Grand Temple Main Hall in Urumqi represents Gable and heritage in Tianshan District, Urumqi City. Shaanxi Grand Temple Main Hall in Urumqi preserves Gable and features in Tianshan District. Shaanxi Grand Temple Main Hall in Urumqi joined the national list in 2013 near Urumqi City. Records for Shaanxi Grand Temple Main Hall in Urumqi place it in Tianshan District, Urumqi City.
 
 ## History
 Records in Urumqi City document Shaanxi Grand Temple Main Hall in Urumqi and Tianshan District history. Shaanxi Grand Temple Main Hall in Urumqi reflects Qing building practice in Tianshan District.

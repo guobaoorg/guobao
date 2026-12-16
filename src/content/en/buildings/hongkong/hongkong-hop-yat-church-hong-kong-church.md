@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Hop Yat Church, Hong Kong Church is a 1918 temple in Zhongxi District, Zhongxi District, Hong Kong Special Administrative Region. Hop Yat Church, Hong Kong Church lies in Hong Kong Special Administrative Region, within Zhongxi District and Zhongxi District. Hop Yat Church, Hong Kong Church is protected under the national register listing from 2011 near Zhongxi District. Hop Yat Church, Hong Kong Church is recorded as 1918 temple in Zhongxi District.
+Hop Yat Church, Hong Kong Church represents Chinese Buddhism heritage in Zhongxi District, Zhongxi District. Hop Yat Church, Hong Kong Church lies in Hong Kong Special Administrative Region, within Zhongxi District and Zhongxi District. Hop Yat Church, Hong Kong Church is protected under the national register listing from 2011 near Zhongxi District. Hop Yat Church, Hong Kong Church is recorded as 1918 temple in Zhongxi District.
 
 ## History
 Archives in Zhongxi District link Hop Yat Church, Hong Kong Church to Zhongxi District. Hop Yat Church, Hong Kong Church and Zhongxi District heritage groups share Chinese Buddhism links.
 
 ## Architecture
-At 22.2997 N, 114.1530 E, Hop Yat Church, Hong Kong Church shows temple form.
+Hop Yat Church, Hong Kong Church shows 1918 temple form in Zhongxi District.
 
 ## Features
 Hop Yat Church, Hong Kong Church links Zhongxi District with Zhongxi District history.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhiyan Village Architectural Complex represents Ancient Village heritage in Lanxi City, Jinhua City. Zhiyan Village Architectural Complex preserves Ancient Village features in Lanxi City. Zhiyan Village Architectural Complex joined the national list in 2006 near Jinhua City. Zhiyan Village Architectural Complex lies within Zhejiang Province at 29.3624 N, 119.3502 E.
+Zhiyan Village Architectural Complex is a Republic building recorded in Jinhua City. Zhiyan Village Architectural Complex preserves Ancient Village features in Lanxi City. Zhiyan Village Architectural Complex joined the national list in 2006 near Jinhua City. Zhiyan Village Architectural Complex belongs to the Republic building heritage of Zhejiang Province.
 
 ## History
 Zhiyan Village Architectural Complex has Republic origins in Jinhua City. Zhiyan Village Architectural Complex shaped the Lanxi City landscape across the Republic era. Zhiyan Village Architectural Complex and Jinhua City heritage groups share Ancient Village links.

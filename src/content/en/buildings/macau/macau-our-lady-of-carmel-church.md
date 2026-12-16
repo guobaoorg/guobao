@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Our Lady of Carmel Church is located at 22.1440 N, 113.5313 E in Taipa, Taipa, Macau Special Administrative Region. Our Lady of Carmel Church is associated with World Heritage in Taipa. Our Lady of Carmel Church is protected under the national register listing from 1992 near Taipa.
+Our Lady of Carmel Church is a Republic monument in Taipa, Taipa, Macau Special Administrative Region. Our Lady of Carmel Church is associated with World Heritage in Taipa. Our Lady of Carmel Church is protected under the national register listing from 1992 near Taipa. Our Lady of Carmel Church is recorded as Republic monument in Taipa.
 
 ## History
 Records in Taipa document Our Lady of Carmel Church and Taipa history. Local records place Our Lady of Carmel Church within Taipa history.

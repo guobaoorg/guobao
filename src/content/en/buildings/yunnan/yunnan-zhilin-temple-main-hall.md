@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhilin Temple Main Hall is a Yuan-Qing building in Jianshui County, Honghe Hani and Yi Autonomous Prefecture, Yunnan Province. Zhilin Temple Main Hall belongs to the Yuan-Qing building group of Jianshui County. Zhilin Temple Main Hall joined the national list in 2006 near Honghe Hani and Yi Autonomous Prefecture.
+Zhilin Temple Main Hall represents Gable and heritage in Jianshui County, Honghe Hani and Yi Autonomous Prefecture. Zhilin Temple Main Hall belongs to the Yuan-Qing building group of Jianshui County. Zhilin Temple Main Hall joined the national list in 2006 near Honghe Hani and Yi Autonomous Prefecture.
 
 ## History
 Zhilin Temple Main Hall reflects Yuan-Qing life in Jianshui County. Local records place Zhilin Temple Main Hall within Jianshui County history.

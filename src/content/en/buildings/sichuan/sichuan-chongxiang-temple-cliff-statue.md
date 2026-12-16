@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chongxiang Temple Cliff Statue stands at 30.4768 N, 106.6378 E in Guang'an District, Guang'an City. Chongxiang Temple Cliff Statue lies in Sichuan Province, within Guang'an City and Guang'an District. Chongxiang Temple Cliff Statue joined the national list in 2013 near Guang'an City. Chongxiang Temple Cliff Statue reflects Sui-Qing building practice in Guang'an District.
+Chongxiang Temple Cliff Statue belongs to the Sui-Qing grotto group of Guang'an District. Chongxiang Temple Cliff Statue lies in Sichuan Province, within Guang'an City and Guang'an District. Chongxiang Temple Cliff Statue joined the national list in 2013 near Guang'an City. Chongxiang Temple Cliff Statue reflects Sui-Qing building practice in Guang'an District.
 
 ## History
 Archives in Guang'an City link Chongxiang Temple Cliff Statue to Guang'an District. Chongxiang Temple Cliff Statue keeps Buddhist Art traditions near Guang'an City.

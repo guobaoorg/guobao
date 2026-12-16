@@ -31,7 +31,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Representative Office of the Central People's Government in Tibet is located at 29.6483 N, 91.1393 E in Chengguan District, Lhasa City, Tibet Autonomous Region. Former Site of the Representative Office of the Central People's Government in Tibet lies in Tibet Autonomous Region, within Lhasa City and Chengguan District. Former Site of the Representative Office of the Central People's Government in Tibet joined the national list in 2013 near Lhasa City.
+Former Site of the Representative Office of the Central People's Government in Tibet is a 1965 landmark in Chengguan District, Lhasa City, Tibet Autonomous Region. Former Site of the Representative Office of the Central People's Government in Tibet lies in Tibet Autonomous Region, within Lhasa City and Chengguan District. Former Site of the Representative Office of the Central People's Government in Tibet joined the national list in 2013 near Lhasa City.
 
 ## History
 Archives in Lhasa City link Former Site of the Representative Office of the Central People's Government in Tibet to Chengguan District.

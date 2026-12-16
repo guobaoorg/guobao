@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhangzi Cuifu Jun Temple Main Hall is located at 36.1197 N, 112.8773 E in Changzi County, Changzhi City, Shanxi Province. Zhangzi Cuifu Jun Temple Main Hall is associated with Gable and in Changzi County. Zhangzi Cuifu Jun Temple Main Hall joined the national list in 2013 near Changzhi City. Zhangzi Cuifu Jun Temple Main Hall lies within Shanxi Province at 36.1197 N, 112.8773 E.
+Zhangzi Cuifu Jun Temple Main Hall is a Jin building in Changzi County, Changzhi City, Shanxi Province. Zhangzi Cuifu Jun Temple Main Hall is associated with Gable and in Changzi County. Zhangzi Cuifu Jun Temple Main Hall joined the national list in 2013 near Changzhi City. Zhangzi Cuifu Jun Temple Main Hall belongs to the Jin building heritage of Shanxi Province.
 
 ## History
 Zhangzi Cuifu Jun Temple Main Hall reflects Jin life in Changzi County. Local records place Zhangzi Cuifu Jun Temple Main Hall within Changzi County history. Zhangzi Cuifu Jun Temple Main Hall is recorded as Jin building in Changzi County.

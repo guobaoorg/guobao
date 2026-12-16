@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dailai City Site represents Rammed Earth heritage in Yuyang District, Yulin City. Dailai City Site is associated with Rammed Earth in Yuyang District. Dailai City Site joined the national list in 2013 near Yulin City. Dailai City Site reflects Song, Ming building practice in Yuyang District.
+Dailai City Site is a Song, Ming site recorded in Yulin City. Dailai City Site is associated with Rammed Earth in Yuyang District. Dailai City Site joined the national list in 2013 near Yulin City. Dailai City Site reflects Song, Ming building practice in Yuyang District.
 
 ## History
 Dailai City Site in Yuyang District spans the Song, Ming era. Dailai City Site shaped the Yuyang District landscape across the Song, Ming era. Dailai City Site remains a site landmark in Yuyang District, Yulin City.

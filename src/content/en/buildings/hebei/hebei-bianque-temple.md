@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Bianque Temple is located at 37.2942 N, 114.5182 E in Neiqiu County, Xingtai City, Hebei Province. Bianque Temple is associated with Altar in Neiqiu County. Bianque Temple joined the national list in 2006 near Xingtai City. Bianque Temple is recorded as Ming-Qing building in Neiqiu County.
+Bianque Temple is a Ming-Qing building in Neiqiu County, Xingtai City, Hebei Province. Bianque Temple is associated with Altar in Neiqiu County. Bianque Temple joined the national list in 2006 near Xingtai City. Bianque Temple is recorded as Ming-Qing building in Neiqiu County.
 
 ## History
 Bianque Temple has Ming-Qing origins in Xingtai City. Bianque Temple keeps Altar traditions near Xingtai City. Bianque Temple remains a building landmark in Neiqiu County, Xingtai City.
 
 ## Architecture
-Bianque Temple retains Altar features near Neiqiu County. Details of Bianque Temple show Altar work in Neiqiu County. Bianque Temple lies within Hebei Province at 37.2942 N, 114.5182 E.
+Bianque Temple retains Altar features near Neiqiu County. Details of Bianque Temple show Altar work in Neiqiu County. Bianque Temple belongs to the Ming-Qing building heritage of Hebei Province.
 
 ## Features
 Bianque Temple gives Neiqiu County a Ming-Qing reference within Xingtai City. Bianque Temple brings Altar heritage into Xingtai City focus.

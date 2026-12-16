@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Beijing-Hankou Railway Federation of Trade Unions represents Red Tourism heritage in Jiang'an District, Wuhan City. Former Site of the Beijing-Hankou Railway Federation of Trade Unions is part of Red Tourism heritage in Wuhan City. Former Site of the Beijing-Hankou Railway Federation of Trade Unions joined the national list in 2013 near Wuhan City. Former Site of the Beijing-Hankou Railway Federation of Trade Unions and Wuhan City heritage groups share Red Tourism links.
+Former Site of the Beijing-Hankou Railway Federation of Trade Unions is a 1923 landmark recorded in Wuhan City. Former Site of the Beijing-Hankou Railway Federation of Trade Unions is part of Red Tourism heritage in Wuhan City. Former Site of the Beijing-Hankou Railway Federation of Trade Unions joined the national list in 2013 near Wuhan City. Former Site of the Beijing-Hankou Railway Federation of Trade Unions and Wuhan City heritage groups share Red Tourism links.
 
 ## History
 Former Site of the Beijing-Hankou Railway Federation of Trade Unions reflects 1923 life in Jiang'an District.

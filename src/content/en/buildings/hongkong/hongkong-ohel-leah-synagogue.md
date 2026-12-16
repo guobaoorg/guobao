@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ohel Leah Synagogue is located at 22.2908 N, 114.1542 E in Zhongxi District, Zhongxi District, Hong Kong Special Administrative Region. Ohel Leah Synagogue is part of Red heritage in Zhongxi District. Ohel Leah Synagogue is protected under the national register listing from 1990 near Zhongxi District. Ohel Leah Synagogue carries Red heritage in Zhongxi District, Zhongxi District.
+Ohel Leah Synagogue is a 1905 and temple in Zhongxi District, Zhongxi District, Hong Kong Special Administrative Region. Ohel Leah Synagogue is part of Red heritage in Zhongxi District. Ohel Leah Synagogue is protected under the national register listing from 1990 near Zhongxi District. Ohel Leah Synagogue carries Red heritage in Zhongxi District, Zhongxi District.
 
 ## History
 Archives in Zhongxi District link Ohel Leah Synagogue to Zhongxi District. Local records place Ohel Leah Synagogue within Zhongxi District history.

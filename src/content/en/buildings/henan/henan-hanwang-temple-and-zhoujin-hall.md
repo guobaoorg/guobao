@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Hanwang Temple and Zhoujin Hall is a Yuan-Qing building in Wenfeng District, Anyang City, Henan Province. Hanwang Temple and Zhoujin Hall lies in Henan Province, within Anyang City and Wenfeng District. Hanwang Temple and Zhoujin Hall joined the national list in 2013 near Anyang City. Records for Hanwang Temple and Zhoujin Hall place it in Wenfeng District, Anyang City.
+Hanwang Temple and Zhoujin Hall represents Celebrity Former heritage in Wenfeng District, Anyang City. Hanwang Temple and Zhoujin Hall lies in Henan Province, within Anyang City and Wenfeng District. Hanwang Temple and Zhoujin Hall joined the national list in 2013 near Anyang City. Records for Hanwang Temple and Zhoujin Hall place it in Wenfeng District, Anyang City.
 
 ## History
 Hanwang Temple and Zhoujin Hall has Yuan-Qing origins in Anyang City. Hanwang Temple and Zhoujin Hall grew alongside Anyang City and Wenfeng District.

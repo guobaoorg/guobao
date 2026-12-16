@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Qinglin Temple Pagoda is located at 37.3070 N, 115.8322 E in Gucheng County, Hengshui City, Hebei Province. Qinglin Temple Pagoda lies in Hebei Province, within Hengshui City and Gucheng County. Qinglin Temple Pagoda joined the national list in 2006 near Hengshui City. Records for Qinglin Temple Pagoda place it in Gucheng County, Hengshui City.
+Qinglin Temple Pagoda is a Song building in Gucheng County, Hengshui City, Hebei Province. Qinglin Temple Pagoda lies in Hebei Province, within Hengshui City and Gucheng County. Qinglin Temple Pagoda joined the national list in 2006 near Hengshui City. Records for Qinglin Temple Pagoda place it in Gucheng County, Hengshui City.
 
 ## History
-Qinglin Temple Pagoda in Gucheng County spans the Song era. Local records place Qinglin Temple Pagoda within Gucheng County history.
+Qinglin Temple Pagoda in Gucheng County spans the Song era. Local records place Qinglin Temple Pagoda within Gucheng County history. Qinglin Temple Pagoda belongs to the Song building heritage of Hebei Province.
 
 ## Architecture
 Qinglin Temple Pagoda shows Song building features in Gucheng County. Details of Qinglin Temple Pagoda show Dense-eave Style work in Gucheng County.

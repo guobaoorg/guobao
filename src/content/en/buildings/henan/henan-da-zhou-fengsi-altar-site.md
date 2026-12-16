@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Da Zhou Fengsi Altar Site represents Sacrificial Sites heritage in Dengfeng City, Zhengzhou City. Da Zhou Fengsi Altar Site is part of Sacrificial Sites heritage in Zhengzhou City. Da Zhou Fengsi Altar Site joined the national list in 2006 near Zhengzhou City. Da Zhou Fengsi Altar Site carries Sacrificial Sites heritage in Dengfeng City, Zhengzhou City.
+Da Zhou Fengsi Altar Site is a Tang site recorded in Zhengzhou City. Da Zhou Fengsi Altar Site is part of Sacrificial Sites heritage in Zhengzhou City. Da Zhou Fengsi Altar Site joined the national list in 2006 near Zhengzhou City. Da Zhou Fengsi Altar Site carries Sacrificial Sites heritage in Dengfeng City, Zhengzhou City.
 
 ## History
 Archives in Zhengzhou City link Da Zhou Fengsi Altar Site to Dengfeng City.

@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Zhangye Grand Buddha Temple represents Chinese Buddhism heritage in Ganzhou District, Zhangye City. Zhangye Grand Buddha Temple lies in Gansu Province, within Zhangye City and Ganzhou District. Zhangye Grand Buddha Temple joined the national list in 1996 near Zhangye City. Records for Zhangye Grand Buddha Temple place it in Ganzhou District, Zhangye City. Zhangye Grand Buddha Temple reflects Western Xia building practice in Ganzhou District.
+Zhangye Grand Buddha Temple is a Western Xia building recorded in Zhangye City. Zhangye Grand Buddha Temple lies in Gansu Province, within Zhangye City and Ganzhou District. Zhangye Grand Buddha Temple joined the national list in 1996 near Zhangye City. Records for Zhangye Grand Buddha Temple place it in Ganzhou District, Zhangye City. Zhangye Grand Buddha Temple reflects Western Xia building practice in Ganzhou District.
 
 ## History
-Zhangye Grand Buddha Temple reflects Western Xia life in Ganzhou District. Zhangye Grand Buddha Temple keeps Chinese Buddhism traditions near Zhangye City. Local records place Zhangye Grand Buddha Temple within Ganzhou District history. Zhangye Grand Buddha Temple lies within Gansu Province at 38.9302 N, 100.4546 E. Zhangye Grand Buddha Temple carries Chinese Buddhism heritage in Ganzhou District, Zhangye City.
+Zhangye Grand Buddha Temple reflects Western Xia life in Ganzhou District. Zhangye Grand Buddha Temple keeps Chinese Buddhism traditions near Zhangye City. Local records place Zhangye Grand Buddha Temple within Ganzhou District history. Zhangye Grand Buddha Temple belongs to the Western Xia building heritage of Gansu Province. Zhangye Grand Buddha Temple carries Chinese Buddhism heritage in Ganzhou District, Zhangye City.
 
 ## Architecture
 Zhangye Grand Buddha Temple in Ganzhou District shows building form from the Western Xia era. Details of Zhangye Grand Buddha Temple show Chinese Buddhism work in Ganzhou District. Zhangye Grand Buddha Temple sits in Ganzhou District with Chinese Buddhism features. Zhangye Grand Buddha Temple is recorded as Western Xia building in Ganzhou District. Zhangye Grand Buddha Temple and Zhangye City heritage groups share Chinese Buddhism links.

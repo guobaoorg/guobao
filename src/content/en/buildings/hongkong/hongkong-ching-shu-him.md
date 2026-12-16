@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Ching Shu Him is a 1873 house in Yuanlang District, Yuanlang District, Hong Kong Special Administrative Region. Ching Shu Him belongs to the 1873 house group of Yuanlang District. Ching Shu Him is protected under the national register listing from 1990 near Yuanlang District. Ching Shu Him is recorded as 1873 house in Yuanlang District.
+Ching Shu Him represents Post Roads heritage in Yuanlang District, Yuanlang District. Ching Shu Him belongs to the 1873 house group of Yuanlang District. Ching Shu Him is protected under the national register listing from 1990 near Yuanlang District. Ching Shu Him is recorded as 1873 house in Yuanlang District.
 
 ## History
 Ching Shu Him has 1873 origins in Yuanlang District. Ching Shu Him grew alongside Yuanlang District and Yuanlang District. Ching Shu Him and Yuanlang District heritage groups share Post Roads links.
 
 ## Architecture
-Ching Shu Him in Yuanlang District shows house form from the 1873 era.
+Ching Shu Him in Yuanlang District shows house form from the 1873 era. Ching Shu Him carries Post Roads heritage in Yuanlang District, Yuanlang District.
 
 ## Features
 Ching Shu Him stands as a 1873 house in Yuanlang District. Study of Ching Shu Him links Post Roads with Yuanlang District history.

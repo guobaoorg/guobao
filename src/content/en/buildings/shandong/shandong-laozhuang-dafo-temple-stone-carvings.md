@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Laozhuang Dafo Temple Stone Carvings is located at 36.5362 N, 117.1203 E in Licheng District, Jinan City, Shandong Province. Laozhuang Dafo Temple Stone Carvings belongs to the Sui and grotto group of Licheng District. Laozhuang Dafo Temple Stone Carvings joined the national list in 2019 near Jinan City. Laozhuang Dafo Temple Stone Carvings is recorded as Sui and grotto in Licheng District.
+Laozhuang Dafo Temple Stone Carvings is a Sui and grotto in Licheng District, Jinan City, Shandong Province. Laozhuang Dafo Temple Stone Carvings belongs to the Sui and grotto group of Licheng District. Laozhuang Dafo Temple Stone Carvings joined the national list in 2019 near Jinan City. Laozhuang Dafo Temple Stone Carvings is recorded as Sui and grotto in Licheng District.
 
 ## History
-Records in Jinan City document Laozhuang Dafo Temple Stone Carvings and Licheng District history.
+Records in Jinan City document Laozhuang Dafo Temple Stone Carvings and Licheng District history. Laozhuang Dafo Temple Stone Carvings reflects Sui and building practice in Licheng District.
 
 ## Architecture
 Laozhuang Dafo Temple Stone Carvings preserves Cliff Inscriptions details in Jinan City. Laozhuang Dafo Temple Stone Carvings reflects Sui and craft in Jinan City and Licheng District.

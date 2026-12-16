@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Liucheng Juyuan Cave is a Paleolithic site in Liucheng County, Liuzhou City, Guangxi Zhuang Autonomous Region. Liucheng Juyuan Cave lies in Guangxi Zhuang Autonomous Region, within Liuzhou City and Liucheng County. Liucheng Juyuan Cave joined the national list in 2013 near Liuzhou City. Liucheng Juyuan Cave remains a site landmark in Liucheng County, Liuzhou City.
+Liucheng Juyuan Cave represents Early Humans heritage in Liucheng County, Liuzhou City. Liucheng Juyuan Cave lies in Guangxi Zhuang Autonomous Region, within Liuzhou City and Liucheng County. Liucheng Juyuan Cave joined the national list in 2013 near Liuzhou City. Liucheng Juyuan Cave remains a site landmark in Liucheng County, Liuzhou City.
 
 ## History
 Records in Liuzhou City document Liucheng Juyuan Cave and Liucheng County history. Local records place Liucheng Juyuan Cave within Liucheng County history. Liucheng Juyuan Cave is recorded as Paleolithic site in Liucheng County.

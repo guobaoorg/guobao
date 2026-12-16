@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Dongshan Ancient Architecture Complex is located at 27.6723 N, 109.1574 E in Bijiang District, Tongren City, Guizhou Province. Dongshan Ancient Architecture Complex lies in Guizhou Province, within Tongren City and Bijiang District. Dongshan Ancient Architecture Complex joined the national list in 2006 near Tongren City. Dongshan Ancient Architecture Complex and Tongren City heritage groups share Celebrity Former links.
+Dongshan Ancient Architecture Complex is a Ming-Qing building in Bijiang District, Tongren City, Guizhou Province. Dongshan Ancient Architecture Complex lies in Guizhou Province, within Tongren City and Bijiang District. Dongshan Ancient Architecture Complex joined the national list in 2006 near Tongren City. Dongshan Ancient Architecture Complex and Tongren City heritage groups share Celebrity Former links.
 
 ## History
-Records in Tongren City document Dongshan Ancient Architecture Complex and Bijiang District history.
+Records in Tongren City document Dongshan Ancient Architecture Complex and Bijiang District history. Dongshan Ancient Architecture Complex remains a building landmark in Bijiang District, Tongren City.
 
 ## Architecture
 Dongshan Ancient Architecture Complex preserves Celebrity Former details in Tongren City. Dongshan Ancient Architecture Complex sits in Bijiang District with Celebrity Former features.

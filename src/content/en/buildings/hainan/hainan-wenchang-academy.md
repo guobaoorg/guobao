@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Wenchang Academy is a Qing building in Wenchang City, Wenchang City, Hainan Province. Wenchang Academy is part of Confucian Temple heritage in Wenchang City. Wenchang Academy joined the national list in 2013 near Wenchang City. Wenchang Academy and Wenchang City heritage groups share Confucian Temple links.
+Wenchang Academy represents Confucian Temple heritage in Wenchang City, Wenchang City. Wenchang Academy is part of Confucian Temple heritage in Wenchang City. Wenchang Academy joined the national list in 2013 near Wenchang City. Wenchang Academy and Wenchang City heritage groups share Confucian Temple links.
 
 ## History
 Records in Wenchang City document Wenchang Academy and Wenchang City history. Wenchang Academy keeps Confucian Temple traditions near Wenchang City. Records for Wenchang Academy place it in Wenchang City, Wenchang City.
 
 ## Architecture
-Wenchang Academy preserves Confucian Temple details in Wenchang City. Details of Wenchang Academy show Confucian Temple work in Wenchang City.
+Wenchang Academy preserves Confucian Temple details in Wenchang City. Details of Wenchang Academy show Confucian Temple work in Wenchang City. Wenchang Academy remains a building landmark in Wenchang City, Wenchang City.
 
 ## Features
 Wenchang Academy adds a Qing building case to Wenchang City. Study of Wenchang Academy links Confucian Temple with Wenchang City history.

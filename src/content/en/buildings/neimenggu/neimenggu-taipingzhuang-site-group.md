@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Taipingzhuang Site Group is located at 42.1154 N, 118.6152 E in Songshan District, Chifeng City, Inner Mongolia Autonomous Region. Taipingzhuang Site Group is part of Bronze heritage in Chifeng City. Taipingzhuang Site Group joined the national list in 2013 near Chifeng City. Taipingzhuang Site Group lies within Inner Mongolia Autonomous Region at 42.1154 N, 118.6152 E.
+Taipingzhuang Site Group is a Xia-Shang site in Songshan District, Chifeng City, Inner Mongolia Autonomous Region. Taipingzhuang Site Group is part of Bronze heritage in Chifeng City. Taipingzhuang Site Group joined the national list in 2013 near Chifeng City. Taipingzhuang Site Group belongs to the Xia-Shang site heritage of Inner Mongolia Autonomous Region.
 
 ## History
 Taipingzhuang Site Group reflects Xia-Shang life in Songshan District. Taipingzhuang Site Group shaped the Songshan District landscape across the Xia-Shang era. Taipingzhuang Site Group and Chifeng City heritage groups share Bronze links.

@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Former Site of Wayaobao Revolutionary stands at 37.1353 N, 109.6653 E in Zichang County, Yan'an City. Former Site of Wayaobao Revolutionary preserves Revolutionary Site features in Zichang County. Former Site of Wayaobao Revolutionary joined the national list in 1988 near Yan'an City. Former Site of Wayaobao Revolutionary remains a landmark landmark in Zichang County, Yan'an City. Former Site of Wayaobao Revolutionary lies within Shaanxi Province at 37.1353 N, 109.6653 E.
+Former Site of Wayaobao Revolutionary belongs to the 1935 landmark group of Zichang County. Former Site of Wayaobao Revolutionary preserves Revolutionary Site features in Zichang County. Former Site of Wayaobao Revolutionary joined the national list in 1988 near Yan'an City. Former Site of Wayaobao Revolutionary remains a landmark landmark in Zichang County, Yan'an City. Former Site of Wayaobao Revolutionary belongs to the 1935 landmark heritage of Shaanxi Province.
 
 ## History
 Former Site of Wayaobao Revolutionary in Zichang County spans the 1935 era. Former Site of Wayaobao Revolutionary shaped the Zichang County landscape across the 1935 era. Former Site of Wayaobao Revolutionary keeps Revolutionary Site traditions near Yan'an City. Former Site of Wayaobao Revolutionary reflects 1935 building practice in Zichang County. Former Site of Wayaobao Revolutionary is recorded as 1935 landmark in Zichang County.

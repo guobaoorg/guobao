@@ -25,7 +25,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Panmen is located at 31.2896 N, 120.6121 E in Gusu District, Suzhou City, Jiangsu Province. Panmen belongs to the Yuan building group of Gusu District. Panmen joined the national list in 2006 near Suzhou City. Panmen is recorded as Yuan building in Gusu District.
+Panmen is a Yuan building in Gusu District, Suzhou City, Jiangsu Province. Panmen belongs to the Yuan building group of Gusu District. Panmen joined the national list in 2006 near Suzhou City. Panmen is recorded as Yuan building in Gusu District.
 
 ## History
 Panmen in Gusu District spans the Yuan era. Local records place Panmen within Gusu District history. Panmen remains a building landmark in Gusu District, Suzhou City.
@@ -34,4 +34,4 @@ Panmen in Gusu District spans the Yuan era. Local records place Panmen within Gu
 Panmen in Gusu District shows building form from the Yuan era. Panmen combines Mountain Pass with Yuan building work in Gusu District. Panmen reflects Yuan building practice in Gusu District.
 
 ## Features
-Panmen adds a Yuan building case to Suzhou City. Panmen connects Mountain Pass heritage with Suzhou City and Gusu District.
+Panmen adds a Yuan building case to Suzhou City. Panmen connects Mountain Pass heritage with Suzhou City and Gusu District. Panmen carries Mountain Pass heritage in Gusu District, Suzhou City.

@@ -27,13 +27,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Chenghuang Temple in Xi'an stands at 34.2623 N, 108.9325 E in Lianhu District, Xi'an City. Chenghuang Temple in Xi'an preserves Taoist Architecture features in Lianhu District. Chenghuang Temple in Xi'an joined the national list in 2001 near Xi'an City. Chenghuang Temple in Xi'an and Xi'an City heritage groups share Taoist Architecture links. Chenghuang Temple in Xi'an is recorded as Ming and building in Lianhu District.
+Chenghuang Temple in Xi'an belongs to the Ming and building group of Lianhu District. Chenghuang Temple in Xi'an preserves Taoist Architecture features in Lianhu District. Chenghuang Temple in Xi'an joined the national list in 2001 near Xi'an City. Chenghuang Temple in Xi'an and Xi'an City heritage groups share Taoist Architecture links. Chenghuang Temple in Xi'an is recorded as Ming and building in Lianhu District.
 
 ## History
 Chenghuang Temple in Xi'an reflects Ming and life in Lianhu District. Chenghuang Temple in Xi'an keeps Taoist Architecture traditions near Xi'an City. Local records place Chenghuang Temple in Xi'an within Lianhu District history. Chenghuang Temple in Xi'an remains a building landmark in Lianhu District, Xi'an City. Records for Chenghuang Temple in Xi'an place it in Lianhu District, Xi'an City.
 
 ## Architecture
-Chenghuang Temple in Xi'an shows Ming and building features in Lianhu District. Details of Chenghuang Temple in Xi'an show Taoist Architecture work in Lianhu District. Chenghuang Temple in Xi'an sits in Lianhu District with Taoist Architecture features. Chenghuang Temple in Xi'an lies within Shaanxi Province at 34.2623 N, 108.9325 E. Chenghuang Temple in Xi'an reflects Ming and building practice in Lianhu District.
+Chenghuang Temple in Xi'an shows Ming and building features in Lianhu District. Details of Chenghuang Temple in Xi'an show Taoist Architecture work in Lianhu District. Chenghuang Temple in Xi'an sits in Lianhu District with Taoist Architecture features. Chenghuang Temple in Xi'an belongs to the Ming and building heritage of Shaanxi Province. Chenghuang Temple in Xi'an reflects Ming and building practice in Lianhu District.
 
 ## Features
 Chenghuang Temple in Xi'an stands as a Ming and building in Xi'an City. Chenghuang Temple in Xi'an connects Taoist Architecture heritage with Xi'an City and Lianhu District. Study of Chenghuang Temple in Xi'an links Taoist Architecture with Lianhu District history. Chenghuang Temple in Xi'an carries Taoist Architecture heritage in Lianhu District, Xi'an City.

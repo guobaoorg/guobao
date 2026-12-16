@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Rishe Garden is a Republic building in Hailing District, Taizhou City, Jiangsu Province. Rishe Garden is associated with Garden in Hailing District. Rishe Garden joined the national list in 2013 near Taizhou City. Rishe Garden lies within Jiangsu Province at 32.4896 N, 119.9132 E.
+Rishe Garden represents Garden heritage in Hailing District, Taizhou City. Rishe Garden is associated with Garden in Hailing District. Rishe Garden joined the national list in 2013 near Taizhou City. Rishe Garden belongs to the Republic building heritage of Jiangsu Province.
 
 ## History
 Records in Taizhou City document Rishe Garden and Hailing District history. Rishe Garden keeps Garden traditions near Taizhou City. Rishe Garden remains a building landmark in Hailing District, Taizhou City.

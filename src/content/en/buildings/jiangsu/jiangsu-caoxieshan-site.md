@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Caoxieshan Site represents Liangzhu Culture heritage in Wuzhong District, Suzhou City. Caoxieshan Site preserves Liangzhu Culture features in Wuzhong District. Caoxieshan Site joined the national list in 2013 near Suzhou City. Caoxieshan Site remains a site landmark in Wuzhong District, Suzhou City.
+Caoxieshan Site is a Neolithic site recorded in Suzhou City. Caoxieshan Site preserves Liangzhu Culture features in Wuzhong District. Caoxieshan Site joined the national list in 2013 near Suzhou City. Caoxieshan Site remains a site landmark in Wuzhong District, Suzhou City.
 
 ## History
 Archives in Suzhou City link Caoxieshan Site to Wuzhong District. Caoxieshan Site shaped the Wuzhong District landscape across the Neolithic era. Caoxieshan Site reflects Neolithic building practice in Wuzhong District.

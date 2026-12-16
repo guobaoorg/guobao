@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Guizhou Aviation Engine Factory on the Third Line is a 1965 landmark in Pingba County, Anshun City, Guizhou Province. Former Site of Guizhou Aviation Engine Factory on the Third Line is part of Industrial Heritage heritage in Anshun City. Former Site of Guizhou Aviation Engine Factory on the Third Line joined the national list in 2019 near Anshun City.
+Former Site of Guizhou Aviation Engine Factory on the Third Line represents Industrial Heritage heritage in Pingba County, Anshun City. Former Site of Guizhou Aviation Engine Factory on the Third Line is part of Industrial Heritage heritage in Anshun City. Former Site of Guizhou Aviation Engine Factory on the Third Line joined the national list in 2019 near Anshun City. Former Site of Guizhou Aviation Engine Factory on the Third Line remains a landmark landmark in Pingba County, Anshun City.
 
 ## History
 Archives in Anshun City link Former Site of Guizhou Aviation Engine Factory on the Third Line to Pingba County.

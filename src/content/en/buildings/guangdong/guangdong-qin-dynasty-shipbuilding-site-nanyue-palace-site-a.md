@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Qin Dynasty Shipbuilding Site, Nanyue Palace Site, and Nanyue King Wen Tomb represents Imperial Mausoleums heritage in Yuexiu District, Guangzhou City. Qin Dynasty Shipbuilding Site, Nanyue Palace Site, and Nanyue King Wen Tomb is associated with Imperial Mausoleums in Yuexiu District. Qin Dynasty Shipbuilding Site, Nanyue Palace Site, and Nanyue King Wen Tomb joined the national list in 1996 near Guangzhou City. Records for Qin Dynasty Shipbuilding Site, Nanyue Palace Site, and Nanyue King Wen Tomb place it in Yuexiu District, Guangzhou City.
+Qin Dynasty Shipbuilding Site, Nanyue Palace Site, and Nanyue King Wen Tomb is a Western Han site recorded in Guangzhou City. Qin Dynasty Shipbuilding Site, Nanyue Palace Site, and Nanyue King Wen Tomb is associated with Imperial Mausoleums in Yuexiu District. Qin Dynasty Shipbuilding Site, Nanyue Palace Site, and Nanyue King Wen Tomb joined the national list in 1996 near Guangzhou City. Records for Qin Dynasty Shipbuilding Site, Nanyue Palace Site, and Nanyue King Wen Tomb place it in Yuexiu District, Guangzhou City.
 
 ## History
 Records in Guangzhou City document Qin Dynasty Shipbuilding Site, Nanyue Palace Site, and Nanyue King Wen Tomb and Yuexiu District history. Qin Dynasty Shipbuilding Site, Nanyue Palace Site, and Nanyue King Wen Tomb shaped the Yuexiu District landscape across the Western Han era. Qin Dynasty Shipbuilding Site, Nanyue Palace Site, and Nanyue King Wen Tomb reflects Western Han building practice in Yuexiu District.

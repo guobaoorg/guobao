@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Huangtian Village Ancient Architecture Complex represents Residence heritage in Jing County, Xuancheng City. Huangtian Village Ancient Architecture Complex lies in Anhui Province, within Xuancheng City and Jing County. Huangtian Village Ancient Architecture Complex joined the national list in 2006 near Xuancheng City. Huangtian Village Ancient Architecture Complex is recorded as Qing building in Jing County.
+Huangtian Village Ancient Architecture Complex is a Qing building recorded in Xuancheng City. Huangtian Village Ancient Architecture Complex lies in Anhui Province, within Xuancheng City and Jing County. Huangtian Village Ancient Architecture Complex joined the national list in 2006 near Xuancheng City. Huangtian Village Ancient Architecture Complex is recorded as Qing building in Jing County.
 
 ## History
-Records in Xuancheng City document Huangtian Village Ancient Architecture Complex and Jing County history. Huangtian Village Ancient Architecture Complex lies within Anhui Province at 30.4616 N, 118.4962 E.
+Records in Xuancheng City document Huangtian Village Ancient Architecture Complex and Jing County history. Huangtian Village Ancient Architecture Complex belongs to the Qing building heritage of Anhui Province.
 
 ## Architecture
-At 30.4616 N, 118.4962 E, Huangtian Village Ancient Architecture Complex shows building form. Huangtian Village Ancient Architecture Complex reflects Qing building practice in Jing County.
+Huangtian Village Ancient Architecture Complex shows Qing building form in Jing County. Huangtian Village Ancient Architecture Complex sits in Jing County with Residence features.
 
 ## Features
 Huangtian Village Ancient Architecture Complex adds a Qing building case to Xuancheng City.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Weihai English Style Architecture is a 1900、1901 landmark in Huancui District, Weihai City, Shandong Province. Weihai English Style Architecture is associated with Colonial Architecture in Huancui District. Weihai English Style Architecture joined the national list in 2013 near Weihai City. Weihai English Style Architecture carries Colonial Architecture heritage in Huancui District, Weihai City.
+Weihai English Style Architecture represents Colonial Architecture heritage in Huancui District, Weihai City. Weihai English Style Architecture is associated with Colonial Architecture in Huancui District. Weihai English Style Architecture joined the national list in 2013 near Weihai City. Weihai English Style Architecture carries Colonial Architecture heritage in Huancui District, Weihai City.
 
 ## History
 Weihai English Style Architecture in Huancui District spans the 1900、1901 era. Local records place Weihai English Style Architecture within Huancui District history.

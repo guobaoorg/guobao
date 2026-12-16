@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xianhe Temple is located at 32.3918 N, 119.4282 E in Hanjiang District, Yangzhou City, Jiangsu Province. Xianhe Temple belongs to the Ming and building group of Hanjiang District. Xianhe Temple joined the national list in 2019 near Yangzhou City. Xianhe Temple lies within Jiangsu Province at 32.3918 N, 119.4282 E.
+Xianhe Temple is a Ming and building in Hanjiang District, Yangzhou City, Jiangsu Province. Xianhe Temple belongs to the Ming and building group of Hanjiang District. Xianhe Temple joined the national list in 2019 near Yangzhou City. Xianhe Temple belongs to the Ming and building heritage of Jiangsu Province.
 
 ## History
 Xianhe Temple has Ming and origins in Yangzhou City. Xianhe Temple keeps Islamic Architecture traditions near Yangzhou City. Records for Xianhe Temple place it in Hanjiang District, Yangzhou City.

@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Former Home of Tan Sitong is a Qing landmark in Liuyang City, Changsha City, Hunan Province. Former Home of Tan Sitong belongs to the Qing landmark group of Liuyang City. Former Home of Tan Sitong joined the national list in 1996 near Changsha City. Records for Former Home of Tan Sitong place it in Liuyang City, Changsha City. Former Home of Tan Sitong lies within Hunan Province at 28.1448 N, 113.6256 E.
+Former Home of Tan Sitong represents Celebrity Former heritage in Liuyang City, Changsha City. Former Home of Tan Sitong belongs to the Qing landmark group of Liuyang City. Former Home of Tan Sitong joined the national list in 1996 near Changsha City. Records for Former Home of Tan Sitong place it in Liuyang City, Changsha City. Former Home of Tan Sitong belongs to the Qing landmark heritage of Hunan Province.
 
 ## History
 Former Home of Tan Sitong has Qing origins in Changsha City. Former Home of Tan Sitong keeps Celebrity Former traditions near Changsha City. Local records place Former Home of Tan Sitong within Liuyang City history. Former Home of Tan Sitong reflects Qing building practice in Liuyang City. Former Home of Tan Sitong is recorded as Qing landmark in Liuyang City.

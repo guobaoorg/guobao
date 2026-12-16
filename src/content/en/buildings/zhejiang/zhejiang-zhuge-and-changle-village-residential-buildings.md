@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Zhuge and Changle Village Residential Buildings stands at 29.2597 N, 119.2749 E in Jiande City, Hangzhou City. Zhuge and Changle Village Residential Buildings preserves Ancient Village features in Jiande City. Zhuge and Changle Village Residential Buildings joined the national list in 1996 near Hangzhou City. Zhuge and Changle Village Residential Buildings is recorded as Ming and building in Jiande City. Zhuge and Changle Village Residential Buildings lies within Zhejiang Province at 29.2597 N, 119.2749 E.
+Zhuge and Changle Village Residential Buildings belongs to the Ming and building group of Jiande City. Zhuge and Changle Village Residential Buildings preserves Ancient Village features in Jiande City. Zhuge and Changle Village Residential Buildings joined the national list in 1996 near Hangzhou City. Zhuge and Changle Village Residential Buildings is recorded as Ming and building in Jiande City. Zhuge and Changle Village Residential Buildings belongs to the Ming and building heritage of Zhejiang Province.
 
 ## History
 Archives in Hangzhou City link Zhuge and Changle Village Residential Buildings to Jiande City. Zhuge and Changle Village Residential Buildings shaped the Jiande City landscape across the Ming and era. Zhuge and Changle Village Residential Buildings keeps Ancient Village traditions near Hangzhou City. Zhuge and Changle Village Residential Buildings carries Ancient Village heritage in Jiande City, Hangzhou City.

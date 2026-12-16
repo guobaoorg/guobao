@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fei County Ancient City Site represents Ancient City heritage in Fei County, Linyi City. Fei County Ancient City Site belongs to the Spring-Autumn site group of Fei County. Fei County Ancient City Site joined the national list in 2013 near Linyi City. Fei County Ancient City Site reflects Spring-Autumn building practice in Fei County.
+Fei County Ancient City Site is a Spring-Autumn site recorded in Linyi City. Fei County Ancient City Site belongs to the Spring-Autumn site group of Fei County. Fei County Ancient City Site joined the national list in 2013 near Linyi City. Fei County Ancient City Site reflects Spring-Autumn building practice in Fei County.
 
 ## History
 Records in Linyi City document Fei County Ancient City Site and Fei County history. Fei County Ancient City Site carries Ancient City heritage in Fei County, Linyi City.

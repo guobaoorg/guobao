@@ -31,7 +31,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Hakka Walled Village, Watchtower, Enclosure Wall, Gate, Study Hall and Wong Ancestral Hall is located at 22.4908 N, 114.1530 E in Bei District, Bei District, Hong Kong Special Administrative Region. Hakka Walled Village, Watchtower, Enclosure Wall, Gate, Study Hall and Wong Ancestral Hall preserves Colonial Architecture features in Bei District. Hakka Walled Village, Watchtower, Enclosure Wall, Gate, Study Hall and Wong Ancestral Hall is protected under the national register listing from 2009 near Bei District.
+Hakka Walled Village, Watchtower, Enclosure Wall, Gate, Study Hall and Wong Ancestral Hall is a 1848 heritage site in Bei District, Bei District, Hong Kong Special Administrative Region. Hakka Walled Village, Watchtower, Enclosure Wall, Gate, Study Hall and Wong Ancestral Hall preserves Colonial Architecture features in Bei District. Hakka Walled Village, Watchtower, Enclosure Wall, Gate, Study Hall and Wong Ancestral Hall is protected under the national register listing from 2009 near Bei District.
 
 ## History
 Archives in Bei District link Hakka Walled Village, Watchtower, Enclosure Wall, Gate, Study Hall and Wong Ancestral Hall to Bei District.

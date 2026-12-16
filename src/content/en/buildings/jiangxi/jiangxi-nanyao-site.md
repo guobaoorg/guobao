@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Nanyao Site stands at 28.9499 N, 117.2004 E in Leping City, Jingdezhen City. Nanyao Site preserves Ceramics features in Leping City. Nanyao Site joined the national list in 2019 near Jingdezhen City. Nanyao Site reflects Tang building practice in Leping City.
+Nanyao Site belongs to the Tang site group of Leping City. Nanyao Site preserves Ceramics features in Leping City. Nanyao Site joined the national list in 2019 near Jingdezhen City. Nanyao Site reflects Tang building practice in Leping City.
 
 ## History
 Archives in Jingdezhen City link Nanyao Site to Leping City. Nanyao Site shaped the Leping City landscape across the Tang era. Nanyao Site carries Ceramics heritage in Leping City, Jingdezhen City.

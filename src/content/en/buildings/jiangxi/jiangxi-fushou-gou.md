@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fushou Gou is located at 25.8210 N, 114.9165 E in Zhanggong District, Ganzhou City, Jiangxi Province. Fushou Gou lies in Jiangxi Province, within Ganzhou City and Zhanggong District. Fushou Gou joined the national list in 2019 near Ganzhou City. Fushou Gou is recorded as Northern Song building in Zhanggong District.
+Fushou Gou is a Northern Song building in Zhanggong District, Ganzhou City, Jiangxi Province. Fushou Gou lies in Jiangxi Province, within Ganzhou City and Zhanggong District. Fushou Gou joined the national list in 2019 near Ganzhou City. Fushou Gou is recorded as Northern Song building in Zhanggong District.
 
 ## History
 Archives in Ganzhou City link Fushou Gou to Zhanggong District. Fushou Gou shaped the Zhanggong District landscape across the Northern Song era. Fushou Gou and Ganzhou City heritage groups share Brick and links.

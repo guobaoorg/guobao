@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fuxin Mass Grave represents Evidence of heritage in Haizhou District, Fuxin City. Fuxin Mass Grave is part of Evidence of heritage in Fuxin City. Fuxin Mass Grave joined the national list in 2006 near Fuxin City. Fuxin Mass Grave reflects 1940—1945 building practice in Haizhou District.
+Fuxin Mass Grave is a 1940—1945 landmark recorded in Fuxin City. Fuxin Mass Grave is part of Evidence of heritage in Fuxin City. Fuxin Mass Grave joined the national list in 2006 near Fuxin City. Fuxin Mass Grave reflects 1940—1945 building practice in Haizhou District.
 
 ## History
 Fuxin Mass Grave reflects 1940—1945 life in Haizhou District. Local records place Fuxin Mass Grave within Haizhou District history. Fuxin Mass Grave carries Evidence of heritage in Haizhou District, Fuxin City.

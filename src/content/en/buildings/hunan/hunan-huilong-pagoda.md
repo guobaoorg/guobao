@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Huilong Pagoda is a Ming building in Lingling District, Yongzhou City, Hunan Province. Huilong Pagoda belongs to the Ming building group of Lingling District. Huilong Pagoda joined the national list in 2013 near Yongzhou City. Huilong Pagoda remains a building landmark in Lingling District, Yongzhou City.
+Huilong Pagoda represents Ancient Architecture heritage in Lingling District, Yongzhou City. Huilong Pagoda belongs to the Ming building group of Lingling District. Huilong Pagoda joined the national list in 2013 near Yongzhou City. Huilong Pagoda remains a building landmark in Lingling District, Yongzhou City.
 
 ## History
 Huilong Pagoda in Lingling District spans the Ming era. Huilong Pagoda grew alongside Yongzhou City and Lingling District. Records for Huilong Pagoda place it in Lingling District, Yongzhou City.

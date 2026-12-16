@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qiannan Shui Ethnic Tomb Group stands at 25.4137 N, 107.8825 E in Libo County, Qiannan Buyi and Miao Autonomous Prefecture. Qiannan Shui Ethnic Tomb Group is associated with Ethnic Minorities in Libo County. Qiannan Shui Ethnic Tomb Group joined the national list in 2013 near Qiannan Buyi and Miao Autonomous Prefecture. Qiannan Shui Ethnic Tomb Group lies within Guizhou Province at 25.4137 N, 107.8825 E.
+Qiannan Shui Ethnic Tomb Group belongs to the Ming-Qing tomb group of Libo County. Qiannan Shui Ethnic Tomb Group is associated with Ethnic Minorities in Libo County. Qiannan Shui Ethnic Tomb Group joined the national list in 2013 near Qiannan Buyi and Miao Autonomous Prefecture. Qiannan Shui Ethnic Tomb Group belongs to the Ming-Qing tomb heritage of Guizhou Province.
 
 ## History
 Records in Qiannan Buyi and Miao Autonomous Prefecture document Qiannan Shui Ethnic Tomb Group and Libo County history. Qiannan Shui Ethnic Tomb Group is recorded as Ming-Qing tomb in Libo County.

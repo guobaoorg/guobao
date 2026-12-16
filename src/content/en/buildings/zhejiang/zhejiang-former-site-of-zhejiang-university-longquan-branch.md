@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Zhejiang University Longquan Branch is located at 28.0777 N, 119.1364 E in Longquan City, Lishui City, Zhejiang Province. Former Site of Zhejiang University Longquan Branch lies in Zhejiang Province, within Lishui City and Longquan City. Former Site of Zhejiang University Longquan Branch joined the national list in 2013 near Lishui City. Former Site of Zhejiang University Longquan Branch reflects 1939 building practice in Longquan City.
+Former Site of Zhejiang University Longquan Branch is a 1939 landmark in Longquan City, Lishui City, Zhejiang Province. Former Site of Zhejiang University Longquan Branch lies in Zhejiang Province, within Lishui City and Longquan City. Former Site of Zhejiang University Longquan Branch joined the national list in 2013 near Lishui City. Former Site of Zhejiang University Longquan Branch reflects 1939 building practice in Longquan City.
 
 ## History
 Former Site of Zhejiang University Longquan Branch has 1939 origins in Lishui City. Former Site of Zhejiang University Longquan Branch carries Education heritage in Longquan City, Lishui City.

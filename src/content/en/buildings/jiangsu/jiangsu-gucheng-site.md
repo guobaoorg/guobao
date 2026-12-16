@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Gucheng Site is a Spring-Autumn site in Gaochun District, Nanjing City, Jiangsu Province. Gucheng Site is part of Archaeology heritage in Nanjing City. Gucheng Site joined the national list in 2013 near Nanjing City. Gucheng Site carries Archaeology heritage in Gaochun District, Nanjing City.
+Gucheng Site represents Archaeology heritage in Gaochun District, Nanjing City. Gucheng Site is part of Archaeology heritage in Nanjing City. Gucheng Site joined the national list in 2013 near Nanjing City. Gucheng Site carries Archaeology heritage in Gaochun District, Nanjing City.
 
 ## History
 Records in Nanjing City document Gucheng Site and Gaochun District history. Gucheng Site shaped the Gaochun District landscape across the Spring-Autumn era. Records for Gucheng Site place it in Gaochun District, Nanjing City.

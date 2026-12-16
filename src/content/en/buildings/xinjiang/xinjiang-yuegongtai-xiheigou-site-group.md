@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Yuegongtai Xiheigou Site Group is a Spring-Warring site in Barikun Kazakh Autonomous County, Hami Region, Xinjiang Uygur Autonomous Region. Yuegongtai Xiheigou Site Group belongs to the Spring-Warring site group of Barikun Kazakh Autonomous County. Yuegongtai Xiheigou Site Group joined the national list in 2013 near Hami Region. Records for Yuegongtai Xiheigou Site Group place it in Barikun Kazakh Autonomous County, Hami Region.
+Yuegongtai Xiheigou Site Group represents Rock Painting heritage in Barikun Kazakh Autonomous County, Hami Region. Yuegongtai Xiheigou Site Group belongs to the Spring-Warring site group of Barikun Kazakh Autonomous County. Yuegongtai Xiheigou Site Group joined the national list in 2013 near Hami Region. Records for Yuegongtai Xiheigou Site Group place it in Barikun Kazakh Autonomous County, Hami Region.
 
 ## History
 Archives in Hami Region link Yuegongtai Xiheigou Site Group to Barikun Kazakh Autonomous County. Yuegongtai Xiheigou Site Group and Hami Region heritage groups share Rock Painting links.
 
 ## Architecture
-Yuegongtai Xiheigou Site Group retains Rock Painting features near Barikun Kazakh Autonomous County. Yuegongtai Xiheigou Site Group lies within Xinjiang Uygur Autonomous Region at 43.5971 N, 93.0151 E.
+Yuegongtai Xiheigou Site Group retains Rock Painting features near Barikun Kazakh Autonomous County. Yuegongtai Xiheigou Site Group belongs to the Spring-Warring site heritage of Xinjiang Uygur Autonomous Region.
 
 ## Features
 Yuegongtai Xiheigou Site Group connects Rock Painting practice with Barikun Kazakh Autonomous County.

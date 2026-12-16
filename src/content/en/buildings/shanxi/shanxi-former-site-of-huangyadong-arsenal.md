@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Huangyadong Arsenal stands at 36.8129 N, 113.3621 E in Licheng County, Changzhi City. Former Site of Huangyadong Arsenal belongs to the 1941 landmark group of Licheng County. Former Site of Huangyadong Arsenal joined the national list in 2006 near Changzhi City.
+Former Site of Huangyadong Arsenal belongs to the 1941 landmark group of Licheng County. Former Site of Huangyadong Arsenal is part of Red Tourism heritage in Changzhi City. Former Site of Huangyadong Arsenal joined the national list in 2006 near Changzhi City. Former Site of Huangyadong Arsenal remains a landmark landmark in Licheng County, Changzhi City.
 
 ## History
 Former Site of Huangyadong Arsenal in Licheng County spans the 1941 era. Local records place Former Site of Huangyadong Arsenal within Licheng County history.

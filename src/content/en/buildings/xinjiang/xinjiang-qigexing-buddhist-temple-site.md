@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Qigexing Buddhist Temple Site is a Jin-Song site in Yanqi Hui Autonomous County, Bayingolin Mongolian Autonomous Prefecture, Xinjiang Uygur Autonomous Region. Qigexing Buddhist Temple Site is part of Chinese Buddhism heritage in Bayingolin Mongolian Autonomous Prefecture. Qigexing Buddhist Temple Site joined the national list in 2001 near Bayingolin Mongolian Autonomous Prefecture. Qigexing Buddhist Temple Site and Bayingolin Mongolian Autonomous Prefecture heritage groups share Chinese Buddhism links.
+Qigexing Buddhist Temple Site represents Chinese Buddhism heritage in Yanqi Hui Autonomous County, Bayingolin Mongolian Autonomous Prefecture. Qigexing Buddhist Temple Site is part of Chinese Buddhism heritage in Bayingolin Mongolian Autonomous Prefecture. Qigexing Buddhist Temple Site joined the national list in 2001 near Bayingolin Mongolian Autonomous Prefecture. Qigexing Buddhist Temple Site and Bayingolin Mongolian Autonomous Prefecture heritage groups share Chinese Buddhism links.
 
 ## History
 Archives in Bayingolin Mongolian Autonomous Prefecture link Qigexing Buddhist Temple Site to Yanqi Hui Autonomous County. Qigexing Buddhist Temple Site grew alongside Bayingolin Mongolian Autonomous Prefecture and Yanqi Hui Autonomous County. Qigexing Buddhist Temple Site shaped the Yanqi Hui Autonomous County landscape across the Jin-Song era. Qigexing Buddhist Temple Site carries Chinese Buddhism heritage in Yanqi Hui Autonomous County, Bayingolin Mongolian Autonomous Prefecture.

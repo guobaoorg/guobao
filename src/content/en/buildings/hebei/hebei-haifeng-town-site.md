@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Haifeng Town Site stands at 38.3109 N, 117.5780 E in Huanghua City, Cangzhou City. Haifeng Town Site lies in Hebei Province, within Cangzhou City and Huanghua City. Haifeng Town Site joined the national list in 2006 near Cangzhou City. Haifeng Town Site and Cangzhou City heritage groups share Industrial Heritage links.
+Haifeng Town Site belongs to the Jin site group of Huanghua City. Haifeng Town Site lies in Hebei Province, within Cangzhou City and Huanghua City. Haifeng Town Site joined the national list in 2006 near Cangzhou City. Haifeng Town Site and Cangzhou City heritage groups share Industrial Heritage links.
 
 ## History
 Records in Cangzhou City document Haifeng Town Site and Huanghua City history. Haifeng Town Site grew alongside Cangzhou City and Huanghua City. Haifeng Town Site remains a site landmark in Huanghua City, Cangzhou City.

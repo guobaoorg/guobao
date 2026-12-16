@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dacheng Hall of Xiangling Confucian Temple stands at 35.8763 N, 111.4353 E in Xiangfen County, Linfen City. Dacheng Hall of Xiangling Confucian Temple is part of Academy heritage in Linfen City. Dacheng Hall of Xiangling Confucian Temple joined the national list in 2013 near Linfen City. Dacheng Hall of Xiangling Confucian Temple carries Academy heritage in Xiangfen County, Linfen City.
+Dacheng Hall of Xiangling Confucian Temple belongs to the Yuan building group of Xiangfen County. Dacheng Hall of Xiangling Confucian Temple is part of Academy heritage in Linfen City. Dacheng Hall of Xiangling Confucian Temple joined the national list in 2013 near Linfen City. Dacheng Hall of Xiangling Confucian Temple carries Academy heritage in Xiangfen County, Linfen City.
 
 ## History
 Archives in Linfen City link Dacheng Hall of Xiangling Confucian Temple to Xiangfen County.

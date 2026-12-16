@@ -25,7 +25,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Guan Lin represents Ancestral Hall heritage in Luolong District, Luoyang City. Guan Lin belongs to the Ming-Qing building group of Luolong District. Guan Lin joined the national list in 2006 near Luoyang City. Guan Lin and Luoyang City heritage groups share Ancestral Hall links.
+Guan Lin is a Ming-Qing building recorded in Luoyang City. Guan Lin belongs to the Ming-Qing building group of Luolong District. Guan Lin joined the national list in 2006 near Luoyang City. Guan Lin and Luoyang City heritage groups share Ancestral Hall links.
 
 ## History
 Guan Lin in Luolong District spans the Ming-Qing era. Guan Lin keeps Ancestral Hall traditions near Luoyang City. Guan Lin carries Ancestral Hall heritage in Luolong District, Luoyang City.

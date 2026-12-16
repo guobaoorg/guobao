@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Jinling University stands at 32.0572 N, 118.7758 E in Gulou District, Nanjing City. Former Site of Jinling University is part of Palace heritage in Nanjing City. Former Site of Jinling University joined the national list in 2006 near Nanjing City. Former Site of Jinling University is recorded as Republic landmark in Gulou District.
+Former Site of Jinling University belongs to the Republic landmark group of Gulou District. Former Site of Jinling University is part of Palace heritage in Nanjing City. Former Site of Jinling University joined the national list in 2006 near Nanjing City. Former Site of Jinling University is recorded as Republic landmark in Gulou District.
 
 ## History
 Former Site of Jinling University in Gulou District spans the Republic era. Local records place Former Site of Jinling University within Gulou District history. Former Site of Jinling University carries Palace heritage in Gulou District, Nanjing City.

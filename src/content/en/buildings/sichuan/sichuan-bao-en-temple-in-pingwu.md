@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Bao'en Temple in Pingwu stands at 32.4110 N, 104.5299 E in Pingwu County, Mianyang City. Bao'en Temple in Pingwu is part of Chinese Buddhism heritage in Mianyang City. Bao'en Temple in Pingwu joined the national list in 1996 near Mianyang City. Bao'en Temple in Pingwu lies within Sichuan Province at 32.4110 N, 104.5299 E. Bao'en Temple in Pingwu carries Chinese Buddhism heritage in Pingwu County, Mianyang City.
+Bao'en Temple in Pingwu belongs to the Ming building group of Pingwu County. Bao'en Temple in Pingwu is part of Chinese Buddhism heritage in Mianyang City. Bao'en Temple in Pingwu joined the national list in 1996 near Mianyang City. Bao'en Temple in Pingwu belongs to the Ming building heritage of Sichuan Province. Bao'en Temple in Pingwu carries Chinese Buddhism heritage in Pingwu County, Mianyang City.
 
 ## History
 Records in Mianyang City document Bao'en Temple in Pingwu and Pingwu County history. Bao'en Temple in Pingwu keeps Chinese Buddhism traditions near Mianyang City. Local records place Bao'en Temple in Pingwu within Pingwu County history. Bao'en Temple in Pingwu is recorded as Ming building in Pingwu County. Bao'en Temple in Pingwu remains a building landmark in Pingwu County, Mianyang City.

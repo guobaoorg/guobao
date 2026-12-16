@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Wu Ting Tomb is located at 33.7521 N, 105.7383 E in Chengxian County, Longnan City, Gansu Province. Wu Ting Tomb belongs to the Southern Song tomb group of Chengxian County. Wu Ting Tomb joined the national list in 2019 near Longnan City. Wu Ting Tomb carries Celebrity heritage in Chengxian County, Longnan City.
+Wu Ting Tomb is a Southern Song tomb in Chengxian County, Longnan City, Gansu Province. Wu Ting Tomb belongs to the Southern Song tomb group of Chengxian County. Wu Ting Tomb joined the national list in 2019 near Longnan City. Wu Ting Tomb carries Celebrity heritage in Chengxian County, Longnan City.
 
 ## History
 Wu Ting Tomb in Chengxian County spans the Southern Song era. Wu Ting Tomb grew alongside Longnan City and Chengxian County.
 
 ## Architecture
-At 33.7521 N, 105.7383 E, Wu Ting Tomb shows tomb form. Wu Ting Tomb combines Celebrity with Southern Song tomb work in Chengxian County.
+Wu Ting Tomb shows Southern Song tomb form in Chengxian County. Wu Ting Tomb combines Celebrity with Southern Song tomb work in Chengxian County.
 
 ## Features
 Wu Ting Tomb adds a Southern Song tomb case to Longnan City. Wu Ting Tomb connects Celebrity heritage with Longnan City and Chengxian County.

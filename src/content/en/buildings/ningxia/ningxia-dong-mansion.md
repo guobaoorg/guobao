@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dong Mansion is a Qing building in Qingtongxia City, Wuzhong City, Ningxia Hui Autonomous Region. Dong Mansion is part of Residence heritage in Wuzhong City. Dong Mansion joined the national list in 2006 near Wuzhong City. Dong Mansion and Wuzhong City heritage groups share Residence links.
+Dong Mansion represents Residence heritage in Qingtongxia City, Wuzhong City. Dong Mansion is part of Residence heritage in Wuzhong City. Dong Mansion joined the national list in 2006 near Wuzhong City. Dong Mansion and Wuzhong City heritage groups share Residence links.
 
 ## History
 Archives in Wuzhong City link Dong Mansion to Qingtongxia City. Dong Mansion shaped the Qingtongxia City landscape across the Qing era. Dong Mansion is recorded as Qing building in Qingtongxia City.

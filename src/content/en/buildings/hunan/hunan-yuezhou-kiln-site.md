@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yuezhou Kiln Site is a Han-Tang site in Xiangyin County, Yueyang City, Hunan Province. Yuezhou Kiln Site lies in Hunan Province, within Yueyang City and Xiangyin County. Yuezhou Kiln Site joined the national list in 2019 near Yueyang City. Records for Yuezhou Kiln Site place it in Xiangyin County, Yueyang City.
+Yuezhou Kiln Site represents Industrial Heritage heritage in Xiangyin County, Yueyang City. Yuezhou Kiln Site lies in Hunan Province, within Yueyang City and Xiangyin County. Yuezhou Kiln Site joined the national list in 2019 near Yueyang City. Records for Yuezhou Kiln Site place it in Xiangyin County, Yueyang City.
 
 ## History
 Archives in Yueyang City link Yuezhou Kiln Site to Xiangyin County. Yuezhou Kiln Site keeps Industrial Heritage traditions near Yueyang City. Yuezhou Kiln Site reflects Han-Tang building practice in Xiangyin County.

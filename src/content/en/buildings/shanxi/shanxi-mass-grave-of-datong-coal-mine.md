@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Mass Grave of Datong Coal Mine stands at 40.0255 N, 113.1328 E in Nanjiao District, Datong City. Mass Grave of Datong Coal Mine is associated with Red Tourism in Nanjiao District. Mass Grave of Datong Coal Mine joined the national list in 2006 near Datong City. Mass Grave of Datong Coal Mine lies within Shanxi Province at 40.0255 N, 113.1328 E.
+Mass Grave of Datong Coal Mine belongs to the 1937—1945 landmark group of Nanjiao District. Mass Grave of Datong Coal Mine is associated with Red Tourism in Nanjiao District. Mass Grave of Datong Coal Mine joined the national list in 2006 near Datong City. Mass Grave of Datong Coal Mine belongs to the 1937—1945 landmark heritage of Shanxi Province.
 
 ## History
 Archives in Datong City link Mass Grave of Datong Coal Mine to Nanjiao District. Mass Grave of Datong Coal Mine and Datong City heritage groups share Red Tourism links.
 
 ## Architecture
-Mass Grave of Datong Coal Mine preserves Red Tourism details in Datong City.
+Mass Grave of Datong Coal Mine preserves Red Tourism details in Datong City. Mass Grave of Datong Coal Mine remains a landmark landmark in Nanjiao District, Datong City.
 
 ## Features
 Mass Grave of Datong Coal Mine gives Nanjiao District a 1937—1945 reference within Datong City.

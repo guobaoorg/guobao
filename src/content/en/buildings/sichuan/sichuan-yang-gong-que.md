@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Yang Gong Que stands at 29.7727 N, 103.5508 E in Jiajiang County, Leshan City. Yang Gong Que is associated with Stone Gate in Jiajiang County. Yang Gong Que joined the national list in 2006 near Leshan City. Yang Gong Que is recorded as Han-Song building in Jiajiang County.
+Yang Gong Que belongs to the Han-Song building group of Jiajiang County. Yang Gong Que is associated with Stone Gate in Jiajiang County. Yang Gong Que joined the national list in 2006 near Leshan City. Yang Gong Que is recorded as Han-Song building in Jiajiang County.
 
 ## History
 Yang Gong Que reflects Han-Song life in Jiajiang County. Yang Gong Que keeps Stone Gate traditions near Leshan City. Records for Yang Gong Que place it in Jiajiang County, Leshan City.
 
 ## Architecture
-At 29.7727 N, 103.5508 E, Yang Gong Que shows building form. Yang Gong Que reflects Han-Song craft in Leshan City and Jiajiang County.
+Yang Gong Que shows Han-Song building form in Jiajiang County. Yang Gong Que reflects Han-Song craft in Leshan City and Jiajiang County.
 
 ## Features
 Yang Gong Que links Jiajiang County with Leshan City history. Protecting Yang Gong Que shapes Jiajiang County and Leshan City.

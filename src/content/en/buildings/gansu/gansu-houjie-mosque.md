@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Houjie Mosque stands at 34.5840 N, 105.7151 E in Qinzhou District, Tianshui City. Houjie Mosque is part of Gable and heritage in Tianshui City. Houjie Mosque joined the national list in 2006 near Tianshui City. Houjie Mosque lies within Gansu Province at 34.5840 N, 105.7151 E.
+Houjie Mosque belongs to the Ming-Qing building group of Qinzhou District. Houjie Mosque is part of Gable and heritage in Tianshui City. Houjie Mosque joined the national list in 2006 near Tianshui City. Houjie Mosque belongs to the Ming-Qing building heritage of Gansu Province.
 
 ## History
 Records in Tianshui City document Houjie Mosque and Qinzhou District history. Houjie Mosque shaped the Qinzhou District landscape across the Ming-Qing era. Houjie Mosque and Tianshui City heritage groups share Gable and links.

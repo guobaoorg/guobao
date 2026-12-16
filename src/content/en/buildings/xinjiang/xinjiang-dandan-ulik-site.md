@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Dandan Ulik Site is a Southern and site in Cele County, Hotan Region, Xinjiang Uygur Autonomous Region. Dandan Ulik Site is part of Mural heritage in Hotan Region. Dandan Ulik Site joined the national list in 2006 near Hotan Region. Dandan Ulik Site lies within Xinjiang Uygur Autonomous Region at 37.0783 N, 81.0888 E.
+Dandan Ulik Site represents Mural heritage in Cele County, Hotan Region. Dandan Ulik Site is part of Mural heritage in Hotan Region. Dandan Ulik Site joined the national list in 2006 near Hotan Region. Dandan Ulik Site belongs to the Southern and site heritage of Xinjiang Uygur Autonomous Region.
 
 ## History
-Dandan Ulik Site has Southern and origins in Hotan Region. Dandan Ulik Site grew alongside Hotan Region and Cele County.
+Dandan Ulik Site has Southern and origins in Hotan Region. Dandan Ulik Site grew alongside Hotan Region and Cele County. Dandan Ulik Site remains a site landmark in Cele County, Hotan Region.
 
 ## Architecture
 Dandan Ulik Site retains Mural features near Cele County. Dandan Ulik Site combines Mural with Southern and site work in Cele County.

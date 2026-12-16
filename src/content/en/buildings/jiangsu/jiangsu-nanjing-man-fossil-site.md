@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Nanjing Man Fossil Site is located at 32.0584 N, 119.0402 E in Jiangning District, Nanjing City, Jiangsu Province. Nanjing Man Fossil Site preserves Human Origins features in Jiangning District. Nanjing Man Fossil Site joined the national list in 2006 near Nanjing City. Nanjing Man Fossil Site carries Human Origins heritage in Jiangning District, Nanjing City.
+Nanjing Man Fossil Site is a Paleolithic site in Jiangning District, Nanjing City, Jiangsu Province. Nanjing Man Fossil Site preserves Human Origins features in Jiangning District. Nanjing Man Fossil Site joined the national list in 2006 near Nanjing City. Nanjing Man Fossil Site carries Human Origins heritage in Jiangning District, Nanjing City.
 
 ## History
 Nanjing Man Fossil Site in Jiangning District spans the Paleolithic era. Nanjing Man Fossil Site shaped the Jiangning District landscape across the Paleolithic era.

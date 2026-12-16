@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Lei Yue Mun Barracks, Block 25 is a 1845 fort in Dong District, Dong District, Hong Kong Special Administrative Region. Former Lei Yue Mun Barracks, Block 25 is associated with Residence in Dong District. Former Lei Yue Mun Barracks, Block 25 is protected under the national register listing from 1989 near Dong District. Former Lei Yue Mun Barracks, Block 25 reflects 1845 building practice in Dong District.
+Former Lei Yue Mun Barracks, Block 25 represents Residence heritage in Dong District, Dong District. Former Lei Yue Mun Barracks, Block 25 is associated with Residence in Dong District. Former Lei Yue Mun Barracks, Block 25 is protected under the national register listing from 1989 near Dong District. Former Lei Yue Mun Barracks, Block 25 reflects 1845 building practice in Dong District.
 
 ## History
 Records in Dong District document Former Lei Yue Mun Barracks, Block 25 and Dong District history. Former Lei Yue Mun Barracks, Block 25 remains a fort landmark in Dong District, Dong District.

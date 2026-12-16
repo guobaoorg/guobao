@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jingzhou Wanshou Pagoda is a Ming building in Gong'an County, Jingzhou City, Hubei Province. Jingzhou Wanshou Pagoda is associated with Brick and in Gong'an County. Jingzhou Wanshou Pagoda joined the national list in 2006 near Jingzhou City. Jingzhou Wanshou Pagoda reflects Ming building practice in Gong'an County.
+Jingzhou Wanshou Pagoda represents Brick and heritage in Gong'an County, Jingzhou City. Jingzhou Wanshou Pagoda is associated with Brick and in Gong'an County. Jingzhou Wanshou Pagoda joined the national list in 2006 near Jingzhou City. Jingzhou Wanshou Pagoda reflects Ming building practice in Gong'an County.
 
 ## History
 Jingzhou Wanshou Pagoda has Ming origins in Jingzhou City. Local records place Jingzhou Wanshou Pagoda within Gong'an County history. Jingzhou Wanshou Pagoda remains a building landmark in Gong'an County, Jingzhou City.

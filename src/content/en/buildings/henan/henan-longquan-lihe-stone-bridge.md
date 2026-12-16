@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Longquan Lihe Stone Bridge represents Bridge heritage in Ye County, Pingdingshan City. Longquan Lihe Stone Bridge is associated with Bridge in Ye County. Longquan Lihe Stone Bridge joined the national list in 2019 near Pingdingshan City. Longquan Lihe Stone Bridge carries Bridge heritage in Ye County, Pingdingshan City.
+Longquan Lihe Stone Bridge is a Ming building recorded in Pingdingshan City. Longquan Lihe Stone Bridge is associated with Bridge in Ye County. Longquan Lihe Stone Bridge joined the national list in 2019 near Pingdingshan City. Longquan Lihe Stone Bridge carries Bridge heritage in Ye County, Pingdingshan City.
 
 ## History
-Records in Pingdingshan City document Longquan Lihe Stone Bridge and Ye County history. Longquan Lihe Stone Bridge lies within Henan Province at 33.4883 N, 113.4263 E.
+Records in Pingdingshan City document Longquan Lihe Stone Bridge and Ye County history. Longquan Lihe Stone Bridge belongs to the Ming building heritage of Henan Province.
 
 ## Architecture
 Longquan Lihe Stone Bridge shows Ming building features in Ye County. Details of Longquan Lihe Stone Bridge show Bridge work in Ye County.

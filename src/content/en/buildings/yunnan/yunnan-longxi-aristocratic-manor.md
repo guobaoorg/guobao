@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Longxi Aristocratic Manor is a 1938 landmark in Xinping Yi and Dai Autonomous County, Yuxi City, Yunnan Province. Longxi Aristocratic Manor is part of Residence heritage in Yuxi City. Longxi Aristocratic Manor joined the national list in 2013 near Yuxi City. Longxi Aristocratic Manor and Yuxi City heritage groups share Residence links.
+Longxi Aristocratic Manor represents Residence heritage in Xinping Yi and Dai Autonomous County, Yuxi City. Longxi Aristocratic Manor is part of Residence heritage in Yuxi City. Longxi Aristocratic Manor joined the national list in 2013 near Yuxi City. Longxi Aristocratic Manor and Yuxi City heritage groups share Residence links.
 
 ## History
 Longxi Aristocratic Manor reflects 1938 life in Xinping Yi and Dai Autonomous County. Longxi Aristocratic Manor remains a landmark landmark in Xinping Yi and Dai Autonomous County, Yuxi City.

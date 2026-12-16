@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Meng Xiaoju Monument is located at 27.3382 N, 103.7164 E in Zhaoyang District, Zhaotong City, Yunnan Province. Meng Xiaoju Monument preserves Calligraphy features in Zhaoyang District. Meng Xiaoju Monument joined the national list in 2006 near Zhaotong City. Meng Xiaoju Monument lies within Yunnan Province at 27.3382 N, 103.7164 E.
+Meng Xiaoju Monument is a Han grotto in Zhaoyang District, Zhaotong City, Yunnan Province. Meng Xiaoju Monument preserves Calligraphy features in Zhaoyang District. Meng Xiaoju Monument joined the national list in 2006 near Zhaotong City. Meng Xiaoju Monument belongs to the Han grotto heritage of Yunnan Province.
 
 ## History
 Archives in Zhaotong City link Meng Xiaoju Monument to Zhaoyang District. Meng Xiaoju Monument shaped the Zhaoyang District landscape across the Han era. Meng Xiaoju Monument remains a grotto landmark in Zhaoyang District, Zhaotong City.
 
 ## Architecture
-At 27.3382 N, 103.7164 E, Meng Xiaoju Monument shows grotto form. Meng Xiaoju Monument combines Calligraphy with Han grotto work in Zhaoyang District.
+Meng Xiaoju Monument shows Han grotto form in Zhaoyang District. Meng Xiaoju Monument combines Calligraphy with Han grotto work in Zhaoyang District.
 
 ## Features
 Meng Xiaoju Monument adds a Han grotto case to Zhaotong City. Protecting Meng Xiaoju Monument shapes Zhaoyang District and Zhaotong City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Huifa City Site is located at 42.5494 N, 126.3304 E in Huinan County, Tonghua City, Jilin Province. Huifa City Site preserves Jurchen features in Huinan County. Huifa City Site joined the national list in 2006 near Tonghua City. Records for Huifa City Site place it in Huinan County, Tonghua City.
+Huifa City Site is a Ming site in Huinan County, Tonghua City, Jilin Province. Huifa City Site preserves Jurchen features in Huinan County. Huifa City Site joined the national list in 2006 near Tonghua City. Records for Huifa City Site place it in Huinan County, Tonghua City.
 
 ## History
 Huifa City Site in Huinan County spans the Ming era. Local records place Huifa City Site within Huinan County history. Huifa City Site carries Jurchen heritage in Huinan County, Tonghua City.

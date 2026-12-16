@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yuzhou City Site and Cemetery stands at 44.5547 N, 120.9061 E in Zhalute Banner, Tongliao City. Yuzhou City Site and Cemetery belongs to the Liao site group of Zhalute Banner. Yuzhou City Site and Cemetery joined the national list in 2013 near Tongliao City. Yuzhou City Site and Cemetery reflects Liao building practice in Zhalute Banner.
+Yuzhou City Site and Cemetery belongs to the Liao site group of Zhalute Banner. Yuzhou City Site and Cemetery is part of Tombs heritage in Tongliao City. Yuzhou City Site and Cemetery joined the national list in 2013 near Tongliao City. Yuzhou City Site and Cemetery reflects Liao building practice in Zhalute Banner.
 
 ## History
 Archives in Tongliao City link Yuzhou City Site and Cemetery to Zhalute Banner. Records for Yuzhou City Site and Cemetery place it in Zhalute Banner, Tongliao City.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xu Teli's Former Residence represents Red Tourism heritage in Changsha County, Changsha City. Xu Teli's Former Residence lies in Hunan Province, within Changsha City and Changsha County. Xu Teli's Former Residence joined the national list in 2013 near Changsha City. Xu Teli's Former Residence carries Red Tourism heritage in Changsha County, Changsha City.
+Xu Teli's Former Residence is a 1889 landmark recorded in Changsha City. Xu Teli's Former Residence lies in Hunan Province, within Changsha City and Changsha County. Xu Teli's Former Residence joined the national list in 2013 near Changsha City. Xu Teli's Former Residence carries Red Tourism heritage in Changsha County, Changsha City.
 
 ## History
 Xu Teli's Former Residence in Changsha County spans the 1889 era. Local records place Xu Teli's Former Residence within Changsha County history.

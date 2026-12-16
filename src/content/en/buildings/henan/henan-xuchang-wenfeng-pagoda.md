@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Xuchang Wenfeng Pagoda is located at 34.0192 N, 113.8312 E in Weidu District, Xuchang City, Henan Province. Xuchang Wenfeng Pagoda lies in Henan Province, within Xuchang City and Weidu District. Xuchang Wenfeng Pagoda joined the national list in 2006 near Xuchang City. Xuchang Wenfeng Pagoda and Xuchang City heritage groups share Pavilion Style links.
+Xuchang Wenfeng Pagoda is a Ming building in Weidu District, Xuchang City, Henan Province. Xuchang Wenfeng Pagoda lies in Henan Province, within Xuchang City and Weidu District. Xuchang Wenfeng Pagoda joined the national list in 2006 near Xuchang City. Xuchang Wenfeng Pagoda and Xuchang City heritage groups share Pavilion Style links.
 
 ## History
-Xuchang Wenfeng Pagoda has Ming origins in Xuchang City. Xuchang Wenfeng Pagoda grew alongside Xuchang City and Weidu District.
+Xuchang Wenfeng Pagoda has Ming origins in Xuchang City. Xuchang Wenfeng Pagoda grew alongside Xuchang City and Weidu District. Xuchang Wenfeng Pagoda remains a building landmark in Weidu District, Xuchang City.
 
 ## Architecture
-At 34.0192 N, 113.8312 E, Xuchang Wenfeng Pagoda shows building form. Xuchang Wenfeng Pagoda sits in Weidu District with Pavilion Style features.
+Xuchang Wenfeng Pagoda shows Ming building form in Weidu District. Xuchang Wenfeng Pagoda sits in Weidu District with Pavilion Style features.
 
 ## Features
 Xuchang Wenfeng Pagoda gives Weidu District a Ming reference within Xuchang City. Xuchang Wenfeng Pagoda brings Pavilion Style heritage into Xuchang City focus.

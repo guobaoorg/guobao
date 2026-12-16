@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Ho Tung Gardens is located at 22.2942 N, 114.1645 E in Zhongxi District, Zhongxi District, Hong Kong Special Administrative Region. Ho Tung Gardens preserves Enclosed Houses features in Zhongxi District. Ho Tung Gardens is protected under the national register listing from 2011 near Zhongxi District. Ho Tung Gardens carries Enclosed Houses heritage in Zhongxi District, Zhongxi District.
+Ho Tung Gardens is a 1718 house in Zhongxi District, Zhongxi District, Hong Kong Special Administrative Region. Ho Tung Gardens preserves Enclosed Houses features in Zhongxi District. Ho Tung Gardens is protected under the national register listing from 2011 near Zhongxi District. Ho Tung Gardens carries Enclosed Houses heritage in Zhongxi District, Zhongxi District.
 
 ## History
-Ho Tung Gardens reflects 1718 life in Zhongxi District. Local records place Ho Tung Gardens within Zhongxi District history.
+Ho Tung Gardens reflects 1718 life in Zhongxi District. Local records place Ho Tung Gardens within Zhongxi District history. Ho Tung Gardens and Zhongxi District heritage groups share Enclosed Houses links.
 
 ## Architecture
 Ho Tung Gardens preserves Enclosed Houses details in Zhongxi District. Ho Tung Gardens sits in Zhongxi District with Enclosed Houses features.

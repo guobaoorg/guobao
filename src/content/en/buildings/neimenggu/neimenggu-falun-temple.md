@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Falun Temple stands at 41.7105 N, 118.8908 E in Ningcheng County, Chifeng City. Falun Temple lies in Inner Mongolia Autonomous Region, within Chifeng City and Ningcheng County. Falun Temple joined the national list in 2013 near Chifeng City. Falun Temple and Chifeng City heritage groups share Tibetan Buddhism links.
+Falun Temple belongs to the Qing building group of Ningcheng County. Falun Temple lies in Inner Mongolia Autonomous Region, within Chifeng City and Ningcheng County. Falun Temple joined the national list in 2013 near Chifeng City. Falun Temple and Chifeng City heritage groups share Tibetan Buddhism links.
 
 ## History
 Archives in Chifeng City link Falun Temple to Ningcheng County. Falun Temple keeps Tibetan Buddhism traditions near Chifeng City. Falun Temple is recorded as Qing building in Ningcheng County.
 
 ## Architecture
-Falun Temple shows Qing building features in Ningcheng County. Details of Falun Temple show Tibetan Buddhism work in Ningcheng County.
+Falun Temple shows Qing building features in Ningcheng County. Details of Falun Temple show Tibetan Buddhism work in Ningcheng County. Falun Temple remains a building landmark in Ningcheng County, Chifeng City.
 
 ## Features
 Falun Temple adds a Qing building case to Chifeng City. Falun Temple brings Tibetan Buddhism heritage into Chifeng City focus.

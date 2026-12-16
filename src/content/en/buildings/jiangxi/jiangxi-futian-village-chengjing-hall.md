@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Futian Village Chengjing Hall represents Wooden Structure heritage in Qingyuan District, Ji'an City. Futian Village Chengjing Hall lies in Jiangxi Province, within Ji'an City and Qingyuan District. Futian Village Chengjing Hall joined the national list in 2013 near Ji'an City. Futian Village Chengjing Hall remains a landmark landmark in Qingyuan District, Ji'an City.
+Futian Village Chengjing Hall is a 1929—1931 landmark recorded in Ji'an City. Futian Village Chengjing Hall lies in Jiangxi Province, within Ji'an City and Qingyuan District. Futian Village Chengjing Hall joined the national list in 2013 near Ji'an City. Futian Village Chengjing Hall remains a landmark landmark in Qingyuan District, Ji'an City.
 
 ## History
 Futian Village Chengjing Hall reflects 1929—1931 life in Qingyuan District. Futian Village Chengjing Hall shaped the Qingyuan District landscape across the 1929—1931 era. Records for Futian Village Chengjing Hall place it in Qingyuan District, Ji'an City.

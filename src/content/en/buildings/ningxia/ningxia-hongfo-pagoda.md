@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Hongfo Pagoda stands at 38.5716 N, 106.4276 E in Helan County, Yinchuan City. Hongfo Pagoda lies in Ningxia Hui Autonomous Region, within Yinchuan City and Helan County. Hongfo Pagoda joined the national list in 2013 near Yinchuan City. Hongfo Pagoda reflects Song building practice in Helan County.
+Hongfo Pagoda belongs to the Song building group of Helan County. Hongfo Pagoda lies in Ningxia Hui Autonomous Region, within Yinchuan City and Helan County. Hongfo Pagoda joined the national list in 2013 near Yinchuan City. Hongfo Pagoda reflects Song building practice in Helan County.
 
 ## History
-Records in Yinchuan City document Hongfo Pagoda and Helan County history. Local records place Hongfo Pagoda within Helan County history. Hongfo Pagoda lies within Ningxia Hui Autonomous Region at 38.5716 N, 106.4276 E.
+Records in Yinchuan City document Hongfo Pagoda and Helan County history. Local records place Hongfo Pagoda within Helan County history. Hongfo Pagoda belongs to the Song building heritage of Ningxia Hui Autonomous Region.
 
 ## Architecture
 Hongfo Pagoda shows Song building features in Helan County. Hongfo Pagoda sits in Helan County with Pavilion Style features. Hongfo Pagoda is recorded as Song building in Helan County.

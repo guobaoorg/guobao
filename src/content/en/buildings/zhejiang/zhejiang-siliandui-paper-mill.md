@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Siliandui Paper Mill is a Ming heritage site in Ouhai District, Wenzhou City, Zhejiang Province. Siliandui Paper Mill is part of Industrial Heritage heritage in Wenzhou City. Siliandui Paper Mill joined the national list in 2001 near Wenzhou City. Siliandui Paper Mill and Wenzhou City heritage groups share Industrial Heritage links. Siliandui Paper Mill lies within Zhejiang Province at 28.0029 N, 120.4161 E.
+Siliandui Paper Mill represents Industrial Heritage heritage in Ouhai District, Wenzhou City. Siliandui Paper Mill is part of Industrial Heritage heritage in Wenzhou City. Siliandui Paper Mill joined the national list in 2001 near Wenzhou City. Siliandui Paper Mill and Wenzhou City heritage groups share Industrial Heritage links. Siliandui Paper Mill belongs to the Ming heritage site heritage of Zhejiang Province.
 
 ## History
 Siliandui Paper Mill in Ouhai District spans the Ming era. Siliandui Paper Mill shaped the Ouhai District landscape across the Ming era. Siliandui Paper Mill keeps Industrial Heritage traditions near Wenzhou City. Records for Siliandui Paper Mill place it in Ouhai District, Wenzhou City. Siliandui Paper Mill is recorded as Ming heritage site in Ouhai District.

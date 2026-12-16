@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yau Ma Tei Tin Hau Temple is located at 22.3290 N, 114.1516 E in Youjianwang District, Youjianwang District, Hong Kong Special Administrative Region. Yau Ma Tei Tin Hau Temple lies in Hong Kong Special Administrative Region, within Youjianwang District and Youjianwang District. Yau Ma Tei Tin Hau Temple is protected under the national register listing from 2010 near Youjianwang District. Yau Ma Tei Tin Hau Temple carries Arcade Buildings heritage in Youjianwang District, Youjianwang District.
+Yau Ma Tei Tin Hau Temple is a 1931 temple in Youjianwang District, Youjianwang District, Hong Kong Special Administrative Region. Yau Ma Tei Tin Hau Temple lies in Hong Kong Special Administrative Region, within Youjianwang District and Youjianwang District. Yau Ma Tei Tin Hau Temple is protected under the national register listing from 2010 near Youjianwang District. Yau Ma Tei Tin Hau Temple carries Arcade Buildings heritage in Youjianwang District, Youjianwang District.
 
 ## History
 Archives in Youjianwang District link Yau Ma Tei Tin Hau Temple to Youjianwang District. Yau Ma Tei Tin Hau Temple remains a temple landmark in Youjianwang District, Youjianwang District.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shousheng Temple Twin Towers is a Song building in Zhongmu County, Zhengzhou City, Henan Province. Shousheng Temple Twin Towers lies in Henan Province, within Zhengzhou City and Zhongmu County. Shousheng Temple Twin Towers joined the national list in 2013 near Zhengzhou City. Shousheng Temple Twin Towers is recorded as Song building in Zhongmu County.
+Shousheng Temple Twin Towers represents Pavilion Style heritage in Zhongmu County, Zhengzhou City. Shousheng Temple Twin Towers lies in Henan Province, within Zhengzhou City and Zhongmu County. Shousheng Temple Twin Towers joined the national list in 2013 near Zhengzhou City. Shousheng Temple Twin Towers is recorded as Song building in Zhongmu County.
 
 ## History
 Records in Zhengzhou City document Shousheng Temple Twin Towers and Zhongmu County history. Shousheng Temple Twin Towers remains a building landmark in Zhongmu County, Zhengzhou City.

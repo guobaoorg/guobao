@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Wuxi County Chamber of Commerce stands at 31.5776 N, 120.2920 E in Nanchang District, Wuxi City. Former Site of Wuxi County Chamber of Commerce is part of Commerce heritage in Wuxi City. Former Site of Wuxi County Chamber of Commerce joined the national list in 2013 near Wuxi City. Former Site of Wuxi County Chamber of Commerce and Wuxi City heritage groups share Commerce links.
+Former Site of Wuxi County Chamber of Commerce belongs to the 1915 landmark group of Nanchang District. Former Site of Wuxi County Chamber of Commerce is part of Commerce heritage in Wuxi City. Former Site of Wuxi County Chamber of Commerce joined the national list in 2013 near Wuxi City. Former Site of Wuxi County Chamber of Commerce and Wuxi City heritage groups share Commerce links.
 
 ## History
 Records in Wuxi City document Former Site of Wuxi County Chamber of Commerce and Nanchang District history. Former Site of Wuxi County Chamber of Commerce carries Commerce heritage in Nanchang District, Wuxi City.
 
 ## Architecture
-At 31.5776 N, 120.2920 E, Former Site of Wuxi County Chamber of Commerce shows landmark form.
+Former Site of Wuxi County Chamber of Commerce shows 1915 landmark form in Nanchang District.
 
 ## Features
 Former Site of Wuxi County Chamber of Commerce links Nanchang District with Wuxi City history.

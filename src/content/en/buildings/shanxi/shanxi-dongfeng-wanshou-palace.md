@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dongfeng Wanshou Palace is located at 35.7983 N, 112.9178 E in Gaoping City, Jincheng City, Shanxi Province. Dongfeng Wanshou Palace lies in Shanxi Province, within Jincheng City and Gaoping City. Dongfeng Wanshou Palace joined the national list in 2013 near Jincheng City. Dongfeng Wanshou Palace lies within Shanxi Province at 35.7983 N, 112.9178 E.
+Dongfeng Wanshou Palace is a Yuan-Qing building in Gaoping City, Jincheng City, Shanxi Province. Dongfeng Wanshou Palace lies in Shanxi Province, within Jincheng City and Gaoping City. Dongfeng Wanshou Palace joined the national list in 2013 near Jincheng City. Dongfeng Wanshou Palace belongs to the Yuan-Qing building heritage of Shanxi Province.
 
 ## History
 Archives in Jincheng City link Dongfeng Wanshou Palace to Gaoping City. Dongfeng Wanshou Palace shaped the Gaoping City landscape across the Yuan-Qing era.

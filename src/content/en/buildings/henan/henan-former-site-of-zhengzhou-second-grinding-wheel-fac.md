@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Zhengzhou Second Grinding Wheel Factory is a 1964 landmark in Zhongyuan District, Zhengzhou City, Henan Province. Former Site of Zhengzhou Second Grinding Wheel Factory is associated with Industrial Heritage in Zhongyuan District. Former Site of Zhengzhou Second Grinding Wheel Factory joined the national list in 2019 near Zhengzhou City. Former Site of Zhengzhou Second Grinding Wheel Factory remains a landmark landmark in Zhongyuan District, Zhengzhou City.
+Former Site of Zhengzhou Second Grinding Wheel Factory represents Industrial Heritage heritage in Zhongyuan District, Zhengzhou City. Former Site of Zhengzhou Second Grinding Wheel Factory is associated with Industrial Heritage in Zhongyuan District. Former Site of Zhengzhou Second Grinding Wheel Factory joined the national list in 2019 near Zhengzhou City. Former Site of Zhengzhou Second Grinding Wheel Factory remains a landmark landmark in Zhongyuan District, Zhengzhou City.
 
 ## History
 Former Site of Zhengzhou Second Grinding Wheel Factory in Zhongyuan District spans the 1964 era. Records for Former Site of Zhengzhou Second Grinding Wheel Factory place it in Zhongyuan District, Zhengzhou City.

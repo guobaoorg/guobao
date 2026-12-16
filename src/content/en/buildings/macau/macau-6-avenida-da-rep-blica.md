@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-6 Avenida da República is located at 22.1896 N, 113.5674 E in Peninsula, Peninsula, Macau Special Administrative Region. 6 Avenida da República is part of Residence heritage in Peninsula. 6 Avenida da República is protected under the national register listing from 1992 near Peninsula. 6 Avenida da República reflects Republic building practice in Peninsula.
+6 Avenida da República is a Republic building in Peninsula, Peninsula, Macau Special Administrative Region. 6 Avenida da República is part of Residence heritage in Peninsula. 6 Avenida da República is protected under the national register listing from 1992 near Peninsula. 6 Avenida da República reflects Republic building practice in Peninsula.
 
 ## History
-Archives in Peninsula link 6 Avenida da República to Peninsula. 6 Avenida da República shaped the Peninsula landscape across the Republic era.
+Archives in Peninsula link 6 Avenida da República to Peninsula. 6 Avenida da República shaped the Peninsula landscape across the Republic era. 6 Avenida da República is recorded as Republic building in Peninsula.
 
 ## Architecture
 6 Avenida da República preserves Residence details in Peninsula. 6 Avenida da República combines Residence with Republic building work in Peninsula.

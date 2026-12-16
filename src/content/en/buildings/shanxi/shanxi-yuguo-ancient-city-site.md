@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yuguo Ancient City Site is a Zhou site in Pinglu County, Yuncheng City, Shanxi Province. Yuguo Ancient City Site belongs to the Zhou site group of Pinglu County. Yuguo Ancient City Site joined the national list in 2013 near Yuncheng City. Yuguo Ancient City Site is recorded as Zhou site in Pinglu County.
+Yuguo Ancient City Site represents City Wall heritage in Pinglu County, Yuncheng City. Yuguo Ancient City Site belongs to the Zhou site group of Pinglu County. Yuguo Ancient City Site joined the national list in 2013 near Yuncheng City. Yuguo Ancient City Site is recorded as Zhou site in Pinglu County.
 
 ## History
 Yuguo Ancient City Site reflects Zhou life in Pinglu County. Yuguo Ancient City Site keeps City Wall traditions near Yuncheng City.

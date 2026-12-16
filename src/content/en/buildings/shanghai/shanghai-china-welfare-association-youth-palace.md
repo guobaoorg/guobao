@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-China Welfare Association Youth Palace is located at 31.2228 N, 121.4389 E in Changning District, Shanghai City, Shanghai City. China Welfare Association Youth Palace is part of French Architecture heritage in Shanghai City. China Welfare Association Youth Palace joined the national list in 2019 near Shanghai City. China Welfare Association Youth Palace reflects 1953 building practice in Changning District.
+China Welfare Association Youth Palace is a 1953 landmark in Changning District, Shanghai City, Shanghai City. China Welfare Association Youth Palace is part of French Architecture heritage in Shanghai City. China Welfare Association Youth Palace joined the national list in 2019 near Shanghai City. China Welfare Association Youth Palace reflects 1953 building practice in Changning District.
 
 ## History
 Records in Shanghai City document China Welfare Association Youth Palace and Changning District history. China Welfare Association Youth Palace remains a landmark landmark in Changning District, Shanghai City.

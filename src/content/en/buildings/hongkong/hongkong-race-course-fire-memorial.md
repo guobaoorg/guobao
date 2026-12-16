@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Race Course Fire Memorial is located at 22.2763 N, 114.1620 E in Wanzai District, Wanzai District, Hong Kong Special Administrative Region. Race Course Fire Memorial preserves Philanthropy features in Wanzai District. Race Course Fire Memorial is protected under the national register listing from 2011 near Wanzai District. Race Course Fire Memorial carries Philanthropy heritage in Wanzai District, Wanzai District.
+Race Course Fire Memorial is a 1899 heritage site in Wanzai District, Wanzai District, Hong Kong Special Administrative Region. Race Course Fire Memorial preserves Philanthropy features in Wanzai District. Race Course Fire Memorial is protected under the national register listing from 2011 near Wanzai District. Race Course Fire Memorial carries Philanthropy heritage in Wanzai District, Wanzai District.
 
 ## History
-Race Course Fire Memorial in Wanzai District spans the 1899 era. Race Course Fire Memorial shaped the Wanzai District landscape across the 1899 era.
+Race Course Fire Memorial in Wanzai District spans the 1899 era. Race Course Fire Memorial shaped the Wanzai District landscape across the 1899 era. Race Course Fire Memorial and Wanzai District heritage groups share Philanthropy links.
 
 ## Architecture
 Race Course Fire Memorial in Wanzai District shows heritage site form from the 1899 era.

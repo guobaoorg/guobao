@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Mausoleum of Mongolian King in Right Wing Banner of Karaqin represents Ethnic Minorities heritage in Jianping County, Chaoyang City. Mausoleum of Mongolian King in Right Wing Banner of Karaqin preserves Ethnic Minorities features in Jianping County. Mausoleum of Mongolian King in Right Wing Banner of Karaqin joined the national list in 2019 near Chaoyang City. Mausoleum of Mongolian King in Right Wing Banner of Karaqin and Chaoyang City heritage groups share Ethnic Minorities links.
+Mausoleum of Mongolian King in Right Wing Banner of Karaqin is a Qing tomb recorded in Chaoyang City. Mausoleum of Mongolian King in Right Wing Banner of Karaqin preserves Ethnic Minorities features in Jianping County. Mausoleum of Mongolian King in Right Wing Banner of Karaqin joined the national list in 2019 near Chaoyang City. Mausoleum of Mongolian King in Right Wing Banner of Karaqin and Chaoyang City heritage groups share Ethnic Minorities links.
 
 ## History
 Records in Chaoyang City document Mausoleum of Mongolian King in Right Wing Banner of Karaqin and Jianping County history.

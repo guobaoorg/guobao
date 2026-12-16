@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhenhai Tower and Guangzhou Ming City Wall stands at 23.1312 N, 113.2615 E in Yuexiu District, Guangzhou City. Zhenhai Tower and Guangzhou Ming City Wall is part of Brick and heritage in Guangzhou City. Zhenhai Tower and Guangzhou Ming City Wall joined the national list in 2013 near Guangzhou City. Zhenhai Tower and Guangzhou Ming City Wall reflects Republic building practice in Yuexiu District.
+Zhenhai Tower and Guangzhou Ming City Wall belongs to the Republic building group of Yuexiu District. Zhenhai Tower and Guangzhou Ming City Wall is part of Brick and heritage in Guangzhou City. Zhenhai Tower and Guangzhou Ming City Wall joined the national list in 2013 near Guangzhou City. Zhenhai Tower and Guangzhou Ming City Wall reflects Republic building practice in Yuexiu District.
 
 ## History
-Archives in Guangzhou City link Zhenhai Tower and Guangzhou Ming City Wall to Yuexiu District. Zhenhai Tower and Guangzhou Ming City Wall lies within Guangdong Province at 23.1312 N, 113.2615 E.
+Archives in Guangzhou City link Zhenhai Tower and Guangzhou Ming City Wall to Yuexiu District. Zhenhai Tower and Guangzhou Ming City Wall belongs to the Republic building heritage of Guangdong Province.
 
 ## Architecture
 Zhenhai Tower and Guangzhou Ming City Wall in Yuexiu District shows building form from the Republic era.

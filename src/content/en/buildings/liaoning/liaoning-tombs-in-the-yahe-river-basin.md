@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tombs in the Yahe River Basin is a Han-Tang tomb in Huanren Manchu Autonomous County, Benxi City, Liaoning Province. Tombs in the Yahe River Basin preserves Ethnic Minorities features in Huanren Manchu Autonomous County. Tombs in the Yahe River Basin joined the national list in 2013 near Benxi City. Tombs in the Yahe River Basin carries Ethnic Minorities heritage in Huanren Manchu Autonomous County, Benxi City.
+Tombs in the Yahe River Basin represents Ethnic Minorities heritage in Huanren Manchu Autonomous County, Benxi City. Tombs in the Yahe River Basin preserves Ethnic Minorities features in Huanren Manchu Autonomous County. Tombs in the Yahe River Basin joined the national list in 2013 near Benxi City. Tombs in the Yahe River Basin carries Ethnic Minorities heritage in Huanren Manchu Autonomous County, Benxi City.
 
 ## History
 Tombs in the Yahe River Basin reflects Han-Tang life in Huanren Manchu Autonomous County. Tombs in the Yahe River Basin and Benxi City heritage groups share Ethnic Minorities links.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhicheng Guandi Temple is located at 35.1045 N, 112.4662 E in Jiyuan City, Jiyuan City, Henan Province. Zhicheng Guandi Temple is associated with Ancestral Hall in Jiyuan City. Zhicheng Guandi Temple joined the national list in 2019 near Jiyuan City. Zhicheng Guandi Temple carries Ancestral Hall heritage in Jiyuan City, Jiyuan City.
+Zhicheng Guandi Temple is a Jin and building in Jiyuan City, Jiyuan City, Henan Province. Zhicheng Guandi Temple is associated with Ancestral Hall in Jiyuan City. Zhicheng Guandi Temple joined the national list in 2019 near Jiyuan City. Zhicheng Guandi Temple carries Ancestral Hall heritage in Jiyuan City, Jiyuan City.
 
 ## History
 Zhicheng Guandi Temple has Jin and origins in Jiyuan City. Zhicheng Guandi Temple shaped the Jiyuan City landscape across the Jin and era. Zhicheng Guandi Temple and Jiyuan City heritage groups share Ancestral Hall links.

@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Huozhou State Office Lobby is a Yuan building in Huozhou City, Linfen City, Shanxi Province. Huozhou State Office Lobby is part of Dougong Brackets heritage in Linfen City. Huozhou State Office Lobby joined the national list in 1996 near Linfen City. Huozhou State Office Lobby lies within Shanxi Province at 36.5701 N, 111.7224 E. Huozhou State Office Lobby and Linfen City heritage groups share Dougong Brackets links.
+Huozhou State Office Lobby represents Dougong Brackets heritage in Huozhou City, Linfen City. Huozhou State Office Lobby is part of Dougong Brackets heritage in Linfen City. Huozhou State Office Lobby joined the national list in 1996 near Linfen City. Huozhou State Office Lobby belongs to the Yuan building heritage of Shanxi Province. Huozhou State Office Lobby and Linfen City heritage groups share Dougong Brackets links.
 
 ## History
 Huozhou State Office Lobby in Huozhou City spans the Yuan era. Huozhou State Office Lobby shaped the Huozhou City landscape across the Yuan era. Huozhou State Office Lobby keeps Dougong Brackets traditions near Linfen City. Huozhou State Office Lobby reflects Yuan building practice in Huozhou City. Huozhou State Office Lobby remains a building landmark in Huozhou City, Linfen City.

@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Dongyang Dongwu Tomb is a Three Kingdoms tomb in Dangtu County, Ma'anshan City, Anhui Province. Dongyang Dongwu Tomb is part of Tombs heritage in Ma'anshan City. Dongyang Dongwu Tomb joined the national list in 2019 near Ma'anshan City. Dongyang Dongwu Tomb and Ma'anshan City heritage groups share Tombs links.
+Dongyang Dongwu Tomb represents Tombs heritage in Dangtu County, Ma'anshan City. Dongyang Dongwu Tomb is part of Tombs heritage in Ma'anshan City. Dongyang Dongwu Tomb joined the national list in 2019 near Ma'anshan City. Dongyang Dongwu Tomb and Ma'anshan City heritage groups share Tombs links.
 
 ## History
 Dongyang Dongwu Tomb in Dangtu County spans the Three Kingdoms era. Dongyang Dongwu Tomb grew alongside Ma'anshan City and Dangtu County. Dongyang Dongwu Tomb remains a tomb landmark in Dangtu County, Ma'anshan City.
 
 ## Architecture
-At 31.5720 N, 118.5919 E, Dongyang Dongwu Tomb shows tomb form. Dongyang Dongwu Tomb combines Tombs with Three Kingdoms tomb work in Dangtu County.
+Dongyang Dongwu Tomb shows Three Kingdoms tomb form in Dangtu County. Dongyang Dongwu Tomb combines Tombs with Three Kingdoms tomb work in Dangtu County. Dongyang Dongwu Tomb reflects Three Kingdoms building practice in Dangtu County.
 
 ## Features
 Dongyang Dongwu Tomb gives Dangtu County a Three Kingdoms reference within Ma'anshan City.

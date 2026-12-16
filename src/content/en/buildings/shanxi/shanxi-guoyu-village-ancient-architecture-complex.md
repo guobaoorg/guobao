@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Guoyu Village Ancient Architecture Complex is a Ming-Qing building in Yangcheng County, Jincheng City, Shanxi Province. Guoyu Village Ancient Architecture Complex is part of City Wall heritage in Jincheng City. Guoyu Village Ancient Architecture Complex joined the national list in 2006 near Jincheng City.
+Guoyu Village Ancient Architecture Complex represents City Wall heritage in Yangcheng County, Jincheng City. Guoyu Village Ancient Architecture Complex is part of City Wall heritage in Jincheng City. Guoyu Village Ancient Architecture Complex joined the national list in 2006 near Jincheng City. Guoyu Village Ancient Architecture Complex and Jincheng City heritage groups share City Wall links.
 
 ## History
 Guoyu Village Ancient Architecture Complex has Ming-Qing origins in Jincheng City. Guoyu Village Ancient Architecture Complex keeps City Wall traditions near Jincheng City.

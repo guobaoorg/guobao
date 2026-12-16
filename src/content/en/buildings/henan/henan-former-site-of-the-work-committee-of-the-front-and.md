@@ -30,7 +30,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Work Committee of the Front and Back Regions of Henan, Shaanxi, and Hubei stands at 33.7402 N, 112.9021 E in Lushan County, Pingdingshan City. Former Site of the Work Committee of the Front and Back Regions of Henan, Shaanxi, and Hubei is associated with Revolutionary Site in Lushan County. Former Site of the Work Committee of the Front and Back Regions of Henan, Shaanxi, and Hubei joined the national list in 2013 near Pingdingshan City.
+Former Site of the Work Committee of the Front and Back Regions of Henan, Shaanxi, and Hubei belongs to the 1947 landmark group of Lushan County. Former Site of the Work Committee of the Front and Back Regions of Henan, Shaanxi, and Hubei is associated with Revolutionary Site in Lushan County. Former Site of the Work Committee of the Front and Back Regions of Henan, Shaanxi, and Hubei joined the national list in 2013 near Pingdingshan City.
 
 ## History
 Former Site of the Work Committee of the Front and Back Regions of Henan, Shaanxi, and Hubei has 1947 origins in Pingdingshan City.

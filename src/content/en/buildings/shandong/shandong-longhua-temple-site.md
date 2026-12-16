@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Longhua Temple Site is a Southern and site in Boxing County, Binzhou City, Shandong Province. Longhua Temple Site is part of Buddhist Sites heritage in Binzhou City. Longhua Temple Site joined the national list in 2006 near Binzhou City. Longhua Temple Site and Binzhou City heritage groups share Buddhist Sites links.
+Longhua Temple Site represents Buddhist Sites heritage in Boxing County, Binzhou City. Longhua Temple Site is part of Buddhist Sites heritage in Binzhou City. Longhua Temple Site joined the national list in 2006 near Binzhou City. Longhua Temple Site and Binzhou City heritage groups share Buddhist Sites links.
 
 ## History
 Longhua Temple Site reflects Southern and life in Boxing County. Longhua Temple Site grew alongside Binzhou City and Boxing County. Longhua Temple Site remains a site landmark in Boxing County, Binzhou City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shicheng Cliff Tomb Group stands at 28.9038 N, 104.3737 E in Yibin County, Yibin City. Shicheng Cliff Tomb Group preserves Tomb Cluster features in Yibin County. Shicheng Cliff Tomb Group joined the national list in 2006 near Yibin City. Shicheng Cliff Tomb Group and Yibin City heritage groups share Tomb Cluster links.
+Shicheng Cliff Tomb Group belongs to the Song-Ming tomb group of Yibin County. Shicheng Cliff Tomb Group preserves Tomb Cluster features in Yibin County. Shicheng Cliff Tomb Group joined the national list in 2006 near Yibin City. Shicheng Cliff Tomb Group and Yibin City heritage groups share Tomb Cluster links.
 
 ## History
 Shicheng Cliff Tomb Group in Yibin County spans the Song-Ming era. Local records place Shicheng Cliff Tomb Group within Yibin County history. Shicheng Cliff Tomb Group remains a tomb landmark in Yibin County, Yibin City.

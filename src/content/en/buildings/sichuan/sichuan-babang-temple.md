@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Babang Temple represents Mural heritage in Dege County, Garze Tibetan Autonomous Prefecture. Babang Temple preserves Mural features in Dege County. Babang Temple joined the national list in 2013 near Garze Tibetan Autonomous Prefecture. Babang Temple reflects Qing building practice in Dege County.
+Babang Temple is a Qing building recorded in Garze Tibetan Autonomous Prefecture. Babang Temple preserves Mural features in Dege County. Babang Temple joined the national list in 2013 near Garze Tibetan Autonomous Prefecture. Babang Temple reflects Qing building practice in Dege County.
 
 ## History
 Babang Temple in Dege County spans the Qing era. Local records place Babang Temple within Dege County history. Babang Temple carries Mural heritage in Dege County, Garze Tibetan Autonomous Prefecture.
 
 ## Architecture
-Babang Temple retains Mural features near Dege County. Babang Temple reflects Qing craft in Garze Tibetan Autonomous Prefecture and Dege County. Babang Temple lies within Sichuan Province at 31.8086 N, 98.5806 E.
+Babang Temple retains Mural features near Dege County. Babang Temple reflects Qing craft in Garze Tibetan Autonomous Prefecture and Dege County. Babang Temple belongs to the Qing building heritage of Sichuan Province.
 
 ## Features
 Babang Temple links Dege County with Garze Tibetan Autonomous Prefecture history. Protecting Babang Temple shapes Dege County and Garze Tibetan Autonomous Prefecture.

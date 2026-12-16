@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Headquarters of the Fifth Division of the New Fourth Army represents Revolutionary Site heritage in Zengdu District, Suizhou City. Former Site of the Headquarters of the Fifth Division of the New Fourth Army preserves Revolutionary Site features in Zengdu District. Former Site of the Headquarters of the Fifth Division of the New Fourth Army joined the national list in 2019 near Suizhou City.
+Former Site of the Headquarters of the Fifth Division of the New Fourth Army is a 1939—1945 landmark recorded in Suizhou City. Former Site of the Headquarters of the Fifth Division of the New Fourth Army preserves Revolutionary Site features in Zengdu District. Former Site of the Headquarters of the Fifth Division of the New Fourth Army joined the national list in 2019 near Suizhou City.
 
 ## History
 Former Site of the Headquarters of the Fifth Division of the New Fourth Army reflects 1939—1945 life in Zengdu District.

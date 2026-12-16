@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiangyin Silkworm Seed Farm represents Industrial Heritage heritage in Jiangyin City, Wuxi City. Jiangyin Silkworm Seed Farm is associated with Industrial Heritage in Jiangyin City. Jiangyin Silkworm Seed Farm joined the national list in 2019 near Wuxi City. Records for Jiangyin Silkworm Seed Farm place it in Jiangyin City, Wuxi City.
+Jiangyin Silkworm Seed Farm is a 1928 heritage site recorded in Wuxi City. Jiangyin Silkworm Seed Farm is associated with Industrial Heritage in Jiangyin City. Jiangyin Silkworm Seed Farm joined the national list in 2019 near Wuxi City. Records for Jiangyin Silkworm Seed Farm place it in Jiangyin City, Wuxi City.
 
 ## History
 Archives in Wuxi City link Jiangyin Silkworm Seed Farm to Jiangyin City. Jiangyin Silkworm Seed Farm keeps Industrial Heritage traditions near Wuxi City. Jiangyin Silkworm Seed Farm is recorded as 1928 heritage site in Jiangyin City.
 
 ## Architecture
-At 31.7521 N, 120.4835 E, Jiangyin Silkworm Seed Farm shows heritage site form. Jiangyin Silkworm Seed Farm carries Industrial Heritage heritage in Jiangyin City, Wuxi City.
+Jiangyin Silkworm Seed Farm shows 1928 heritage site form in Jiangyin City. Jiangyin Silkworm Seed Farm sits in Jiangyin City with Industrial Heritage features.
 
 ## Features
 Jiangyin Silkworm Seed Farm stands as a 1928 heritage site in Wuxi City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xianhe Temple Six Dynasties Cemetery represents Brick Carving heritage in Xuanwu District, Nanjing City. Xianhe Temple Six Dynasties Cemetery preserves Brick Carving features in Xuanwu District. Xianhe Temple Six Dynasties Cemetery joined the national list in 2013 near Nanjing City. Xianhe Temple Six Dynasties Cemetery remains a tomb landmark in Xuanwu District, Nanjing City.
+Xianhe Temple Six Dynasties Cemetery is a Three Kingdoms tomb recorded in Nanjing City. Xianhe Temple Six Dynasties Cemetery preserves Brick Carving features in Xuanwu District. Xianhe Temple Six Dynasties Cemetery joined the national list in 2013 near Nanjing City. Xianhe Temple Six Dynasties Cemetery remains a tomb landmark in Xuanwu District, Nanjing City.
 
 ## History
 Xianhe Temple Six Dynasties Cemetery reflects Three Kingdoms life in Xuanwu District. Xianhe Temple Six Dynasties Cemetery grew alongside Nanjing City and Xuanwu District.

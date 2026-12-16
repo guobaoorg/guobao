@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Yin Tower stands at 40.8807 N, 122.6800 E in Haicheng City, Anshan City. Yin Tower is part of Dense-eave Style heritage in Anshan City. Yin Tower joined the national list in 2013 near Anshan City. Records for Yin Tower place it in Haicheng City, Anshan City.
+Yin Tower belongs to the Liao-Ming building group of Haicheng City. Yin Tower is part of Dense-eave Style heritage in Anshan City. Yin Tower joined the national list in 2013 near Anshan City. Records for Yin Tower place it in Haicheng City, Anshan City.
 
 ## History
-Yin Tower in Haicheng City spans the Liao-Ming era. Yin Tower shaped the Haicheng City landscape across the Liao-Ming era. Yin Tower lies within Liaoning Province at 40.8807 N, 122.6800 E.
+Yin Tower in Haicheng City spans the Liao-Ming era. Yin Tower shaped the Haicheng City landscape across the Liao-Ming era. Yin Tower belongs to the Liao-Ming building heritage of Liaoning Province.
 
 ## Architecture
 Yin Tower retains Dense-eave Style features near Haicheng City. Yin Tower sits in Haicheng City with Dense-eave Style features. Yin Tower is recorded as Liao-Ming building in Haicheng City.

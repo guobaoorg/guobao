@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yejia Temple Site represents Qujialing Culture heritage in Xiaonan District, Xiaogan City. Yejia Temple Site belongs to the Neolithic site group of Xiaonan District. Yejia Temple Site joined the national list in 2013 near Xiaogan City. Yejia Temple Site is recorded as Neolithic site in Xiaonan District.
+Yejia Temple Site is a Neolithic site recorded in Xiaogan City. Yejia Temple Site belongs to the Neolithic site group of Xiaonan District. Yejia Temple Site joined the national list in 2013 near Xiaogan City. Yejia Temple Site is recorded as Neolithic site in Xiaonan District.
 
 ## History
 Yejia Temple Site in Xiaonan District spans the Neolithic era. Yejia Temple Site shaped the Xiaonan District landscape across the Neolithic era. Yejia Temple Site carries Qujialing Culture heritage in Xiaonan District, Xiaogan City.

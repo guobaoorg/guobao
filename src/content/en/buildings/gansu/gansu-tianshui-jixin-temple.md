@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tianshui Jixin Temple is located at 34.5821 N, 105.7218 E in Qinzhou District, Tianshui City, Gansu Province. Tianshui Jixin Temple lies in Gansu Province, within Tianshui City and Qinzhou District. Tianshui Jixin Temple joined the national list in 2019 near Tianshui City. Tianshui Jixin Temple reflects Republic building practice in Qinzhou District.
+Tianshui Jixin Temple is a Republic building in Qinzhou District, Tianshui City, Gansu Province. Tianshui Jixin Temple lies in Gansu Province, within Tianshui City and Qinzhou District. Tianshui Jixin Temple joined the national list in 2019 near Tianshui City. Tianshui Jixin Temple reflects Republic building practice in Qinzhou District.
 
 ## History
 Tianshui Jixin Temple has Republic origins in Tianshui City. Tianshui Jixin Temple keeps Brick and traditions near Tianshui City. Tianshui Jixin Temple remains a building landmark in Qinzhou District, Tianshui City.

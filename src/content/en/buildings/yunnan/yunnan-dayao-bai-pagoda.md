@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dayao Bai Pagoda represents Octagonal heritage in Dayao County, Chuxiong Yi Autonomous Prefecture. Dayao Bai Pagoda is part of Octagonal heritage in Chuxiong Yi Autonomous Prefecture. Dayao Bai Pagoda joined the national list in 2006 near Chuxiong Yi Autonomous Prefecture. Dayao Bai Pagoda reflects Tang building practice in Dayao County.
+Dayao Bai Pagoda is a Tang building recorded in Chuxiong Yi Autonomous Prefecture. Dayao Bai Pagoda is part of Octagonal heritage in Chuxiong Yi Autonomous Prefecture. Dayao Bai Pagoda joined the national list in 2006 near Chuxiong Yi Autonomous Prefecture. Dayao Bai Pagoda reflects Tang building practice in Dayao County.
 
 ## History
 Records in Chuxiong Yi Autonomous Prefecture document Dayao Bai Pagoda and Dayao County history. Dayao Bai Pagoda and Chuxiong Yi Autonomous Prefecture heritage groups share Octagonal links.

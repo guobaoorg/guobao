@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yuji Mountain Cliff Statue is a Tang grotto in Nanbu County, Nanchong City, Sichuan Province. Yuji Mountain Cliff Statue lies in Sichuan Province, within Nanchong City and Nanbu County. Yuji Mountain Cliff Statue joined the national list in 2013 near Nanchong City. Yuji Mountain Cliff Statue reflects Tang building practice in Nanbu County.
+Yuji Mountain Cliff Statue represents Cliff Inscriptions heritage in Nanbu County, Nanchong City. Yuji Mountain Cliff Statue lies in Sichuan Province, within Nanchong City and Nanbu County. Yuji Mountain Cliff Statue joined the national list in 2013 near Nanchong City. Yuji Mountain Cliff Statue reflects Tang building practice in Nanbu County.
 
 ## History
 Records in Nanchong City document Yuji Mountain Cliff Statue and Nanbu County history. Records for Yuji Mountain Cliff Statue place it in Nanbu County, Nanchong City.

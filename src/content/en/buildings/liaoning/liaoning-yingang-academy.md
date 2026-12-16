@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Yingang Academy stands at 42.2981 N, 123.8471 E in Yinzhou District, Tieling City. Yingang Academy is associated with Academy in Yinzhou District. Yingang Academy joined the national list in 2013 near Tieling City. Yingang Academy is recorded as Qing building in Yinzhou District.
+Yingang Academy belongs to the Qing building group of Yinzhou District. Yingang Academy is associated with Academy in Yinzhou District. Yingang Academy joined the national list in 2013 near Tieling City. Yingang Academy is recorded as Qing building in Yinzhou District.
 
 ## History
-Yingang Academy in Yinzhou District spans the Qing era. Yingang Academy shaped the Yinzhou District landscape across the Qing era. Yingang Academy lies within Liaoning Province at 42.2981 N, 123.8471 E.
+Yingang Academy in Yinzhou District spans the Qing era. Yingang Academy shaped the Yinzhou District landscape across the Qing era. Yingang Academy belongs to the Qing building heritage of Liaoning Province.
 
 ## Architecture
 Yingang Academy preserves Academy details in Tieling City. Yingang Academy sits in Yinzhou District with Academy features. Records for Yingang Academy place it in Yinzhou District, Tieling City.

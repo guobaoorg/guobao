@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dongyang Baitan Residence represents Residence heritage in Dongyang City, Jinhua City. Dongyang Baitan Residence lies in Zhejiang Province, within Jinhua City and Dongyang City. Dongyang Baitan Residence joined the national list in 2019 near Jinhua City. Dongyang Baitan Residence reflects Qing building practice in Dongyang City.
+Dongyang Baitan Residence is a Qing building recorded in Jinhua City. Dongyang Baitan Residence lies in Zhejiang Province, within Jinhua City and Dongyang City. Dongyang Baitan Residence joined the national list in 2019 near Jinhua City. Dongyang Baitan Residence reflects Qing building practice in Dongyang City.
 
 ## History
 Records in Jinhua City document Dongyang Baitan Residence and Dongyang City history. Local records place Dongyang Baitan Residence within Dongyang City history. Dongyang Baitan Residence carries Residence heritage in Dongyang City, Jinhua City.

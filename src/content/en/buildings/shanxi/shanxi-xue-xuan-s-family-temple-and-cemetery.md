@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xue Xuan's Family Temple and Cemetery represents Ancestral Hall heritage in Wanrong County, Yuncheng City. Xue Xuan's Family Temple and Cemetery preserves Ancestral Hall features in Wanrong County. Xue Xuan's Family Temple and Cemetery joined the national list in 2013 near Yuncheng City. Xue Xuan's Family Temple and Cemetery reflects Ming-Qing building practice in Wanrong County.
+Xue Xuan's Family Temple and Cemetery is a Ming-Qing building recorded in Yuncheng City. Xue Xuan's Family Temple and Cemetery preserves Ancestral Hall features in Wanrong County. Xue Xuan's Family Temple and Cemetery joined the national list in 2013 near Yuncheng City. Xue Xuan's Family Temple and Cemetery reflects Ming-Qing building practice in Wanrong County.
 
 ## History
 Archives in Yuncheng City link Xue Xuan's Family Temple and Cemetery to Wanrong County. Xue Xuan's Family Temple and Cemetery is recorded as Ming-Qing building in Wanrong County.

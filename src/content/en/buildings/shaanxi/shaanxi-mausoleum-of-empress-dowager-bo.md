@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Mausoleum of Empress Dowager Bo stands at 34.2183 N, 109.0953 E in Baqiao District, Xi'an City. Mausoleum of Empress Dowager Bo belongs to the Han tomb group of Baqiao District. Mausoleum of Empress Dowager Bo joined the national list in 2013 near Xi'an City. Mausoleum of Empress Dowager Bo and Xi'an City heritage groups share Imperial Mausoleums links.
+Mausoleum of Empress Dowager Bo belongs to the Han tomb group of Baqiao District. Mausoleum of Empress Dowager Bo is part of Imperial Mausoleums heritage in Xi'an City. Mausoleum of Empress Dowager Bo joined the national list in 2013 near Xi'an City. Mausoleum of Empress Dowager Bo and Xi'an City heritage groups share Imperial Mausoleums links.
 
 ## History
 Mausoleum of Empress Dowager Bo reflects Han life in Baqiao District. Mausoleum of Empress Dowager Bo keeps Imperial Mausoleums traditions near Xi'an City.
 
 ## Architecture
-At 34.2183 N, 109.0953 E, Mausoleum of Empress Dowager Bo shows tomb form.
+Mausoleum of Empress Dowager Bo shows Han tomb form in Baqiao District. Mausoleum of Empress Dowager Bo sits in Baqiao District with Imperial Mausoleums features.
 
 ## Features
 Mausoleum of Empress Dowager Bo links Baqiao District with Xi'an City history. Mausoleum of Empress Dowager Bo brings Imperial Mausoleums heritage into Xi'an City focus.

@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Shiyang Shihu Tomb Group is a Liao-Jin tomb in Pingquan County, Chengde City, Hebei Province. Shiyang Shihu Tomb Group is part of Stone Carving heritage in Chengde City. Shiyang Shihu Tomb Group joined the national list in 2013 near Chengde City. Shiyang Shihu Tomb Group and Chengde City heritage groups share Stone Carving links.
+Shiyang Shihu Tomb Group represents Stone Carving heritage in Pingquan County, Chengde City. Shiyang Shihu Tomb Group is part of Stone Carving heritage in Chengde City. Shiyang Shihu Tomb Group joined the national list in 2013 near Chengde City. Shiyang Shihu Tomb Group and Chengde City heritage groups share Stone Carving links.
 
 ## History
 Shiyang Shihu Tomb Group has Liao-Jin origins in Chengde City. Shiyang Shihu Tomb Group shaped the Pingquan County landscape across the Liao-Jin era. Shiyang Shihu Tomb Group remains a tomb landmark in Pingquan County, Chengde City.
 
 ## Architecture
-At 41.0167 N, 118.6958 E, Shiyang Shihu Tomb Group shows tomb form. Shiyang Shihu Tomb Group sits in Pingquan County with Stone Carving features.
+Shiyang Shihu Tomb Group shows Liao-Jin tomb form in Pingquan County. Shiyang Shihu Tomb Group sits in Pingquan County with Stone Carving features.
 
 ## Features
 Shiyang Shihu Tomb Group gives Pingquan County a Liao-Jin reference within Chengde City.

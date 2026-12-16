@@ -31,7 +31,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Qinghai Tibet Highway Construction Command Headquarters (General Building) stands at 36.4198 N, 94.8825 E in Golmud City, Haixi Mongol and Tibetan Autonomous Prefecture. Former Site of the Qinghai Tibet Highway Construction Command Headquarters (General Building) is associated with Red Tourism in Golmud City. Former Site of the Qinghai Tibet Highway Construction Command Headquarters (General Building) joined the national list in 2013 near Haixi Mongol and Tibetan Autonomous Prefecture.
+Former Site of the Qinghai Tibet Highway Construction Command Headquarters (General Building) belongs to the 1956 landmark group of Golmud City. Former Site of the Qinghai Tibet Highway Construction Command Headquarters (General Building) is associated with Red Tourism in Golmud City. Former Site of the Qinghai Tibet Highway Construction Command Headquarters (General Building) joined the national list in 2013 near Haixi Mongol and Tibetan Autonomous Prefecture.
 
 ## History
 Former Site of the Qinghai Tibet Highway Construction Command Headquarters (General Building) has 1956 origins in Haixi Mongol and Tibetan Autonomous Prefecture.

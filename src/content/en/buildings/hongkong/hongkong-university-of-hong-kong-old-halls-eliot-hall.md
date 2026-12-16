@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-University of Hong Kong, Old Halls (Eliot Hall) stands at 22.2822 N, 114.1546 E in Zhongxi District, Zhongxi District. University of Hong Kong, Old Halls (Eliot Hall) belongs to the 1935-1937 school group of Zhongxi District. University of Hong Kong, Old Halls (Eliot Hall) is protected under the national register listing from 2009 near Zhongxi District. University of Hong Kong, Old Halls (Eliot Hall) and Zhongxi District heritage groups share Water Conservancy links.
+University of Hong Kong, Old Halls (Eliot Hall) belongs to the 1935-1937 school group of Zhongxi District. University of Hong Kong, Old Halls (Eliot Hall) is part of Water Conservancy heritage in Zhongxi District. University of Hong Kong, Old Halls (Eliot Hall) is protected under the national register listing from 2009 near Zhongxi District. University of Hong Kong, Old Halls (Eliot Hall) and Zhongxi District heritage groups share Water Conservancy links.
 
 ## History
-University of Hong Kong, Old Halls (Eliot Hall) reflects 1935-1937 life in Zhongxi District.
+University of Hong Kong, Old Halls (Eliot Hall) reflects 1935-1937 life in Zhongxi District. University of Hong Kong, Old Halls (Eliot Hall) carries Water Conservancy heritage in Zhongxi District, Zhongxi District.
 
 ## Architecture
 University of Hong Kong, Old Halls (Eliot Hall) retains Water Conservancy features near Zhongxi District.

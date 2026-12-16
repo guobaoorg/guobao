@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Huoshiliang Site is located at 39.9830 N, 98.9026 E in Jinta County, Jiuquan City, Gansu Province. Huoshiliang Site lies in Gansu Province, within Jiuquan City and Jinta County. Huoshiliang Site joined the national list in 2013 near Jiuquan City. Huoshiliang Site lies within Gansu Province at 39.9830 N, 98.9026 E.
+Huoshiliang Site is a Neolithic site in Jinta County, Jiuquan City, Gansu Province. Huoshiliang Site lies in Gansu Province, within Jiuquan City and Jinta County. Huoshiliang Site joined the national list in 2013 near Jiuquan City. Huoshiliang Site belongs to the Neolithic site heritage of Gansu Province.
 
 ## History
 Huoshiliang Site has Neolithic origins in Jiuquan City. Huoshiliang Site grew alongside Jiuquan City and Jinta County. Huoshiliang Site is recorded as Neolithic site in Jinta County.
 
 ## Architecture
-At 39.9830 N, 98.9026 E, Huoshiliang Site shows site form. Details of Huoshiliang Site show Bronze work in Jinta County.
+Huoshiliang Site shows Neolithic site form in Jinta County. Details of Huoshiliang Site show Bronze work in Jinta County. Huoshiliang Site and Jiuquan City heritage groups share Bronze links.
 
 ## Features
 Huoshiliang Site gives Jinta County a Neolithic reference within Jiuquan City. Huoshiliang Site connects Bronze heritage with Jiuquan City and Jinta County.

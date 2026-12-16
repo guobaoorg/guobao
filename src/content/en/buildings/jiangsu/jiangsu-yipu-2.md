@@ -25,7 +25,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yipu is a Qing building in Hanjiang District, Yangzhou City, Jiangsu Province. Yipu lies in Jiangsu Province, within Yangzhou City and Hanjiang District. Yipu joined the national list in 2013 near Yangzhou City. Yipu lies within Jiangsu Province at 32.3966 N, 119.4264 E.
+Yipu represents Garden heritage in Hanjiang District, Yangzhou City. Yipu lies in Jiangsu Province, within Yangzhou City and Hanjiang District. Yipu joined the national list in 2013 near Yangzhou City. Yipu belongs to the Qing building heritage of Jiangsu Province.
 
 ## History
 Yipu reflects Qing life in Hanjiang District. Yipu keeps Garden traditions near Yangzhou City. Yipu is recorded as Qing building in Hanjiang District.

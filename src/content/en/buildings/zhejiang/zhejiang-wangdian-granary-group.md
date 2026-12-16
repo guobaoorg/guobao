@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wangdian Granary Group stands at 30.6207 N, 120.7140 E in Xiuzhou District, Jiaxing City. Wangdian Granary Group is part of Industrial Heritage heritage in Jiaxing City. Wangdian Granary Group joined the national list in 2019 near Jiaxing City. Records for Wangdian Granary Group place it in Xiuzhou District, Jiaxing City.
+Wangdian Granary Group belongs to the 1950s landmark group of Xiuzhou District. Wangdian Granary Group is part of Industrial Heritage heritage in Jiaxing City. Wangdian Granary Group joined the national list in 2019 near Jiaxing City. Records for Wangdian Granary Group place it in Xiuzhou District, Jiaxing City.
 
 ## History
 Wangdian Granary Group in Xiuzhou District spans the 1950s era. Wangdian Granary Group shaped the Xiuzhou District landscape across the 1950s era. Wangdian Granary Group reflects 1950s building practice in Xiuzhou District.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Residence of Cheng Dawei is located at 29.7137 N, 118.3234 E in Tunxi District, Huangshan City, Anhui Province. Former Residence of Cheng Dawei belongs to the Ming building group of Tunxi District. Former Residence of Cheng Dawei joined the national list in 2013 near Huangshan City. Former Residence of Cheng Dawei reflects Ming building practice in Tunxi District.
+Former Residence of Cheng Dawei is a Ming building in Tunxi District, Huangshan City, Anhui Province. Former Residence of Cheng Dawei belongs to the Ming building group of Tunxi District. Former Residence of Cheng Dawei joined the national list in 2013 near Huangshan City. Former Residence of Cheng Dawei reflects Ming building practice in Tunxi District.
 
 ## History
 Records in Huangshan City document Former Residence of Cheng Dawei and Tunxi District history.

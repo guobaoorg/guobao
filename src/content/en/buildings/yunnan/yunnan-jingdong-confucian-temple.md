@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Jingdong Confucian Temple represents Stone Carving heritage in Jingdong Yi Autonomous County, Pu'er City. Jingdong Confucian Temple belongs to the Qing building group of Jingdong Yi Autonomous County. Jingdong Confucian Temple joined the national list in 2013 near Pu'er City. Jingdong Confucian Temple remains a building landmark in Jingdong Yi Autonomous County, Pu'er City.
+Jingdong Confucian Temple is a Qing building recorded in Pu'er City. Jingdong Confucian Temple belongs to the Qing building group of Jingdong Yi Autonomous County. Jingdong Confucian Temple joined the national list in 2013 near Pu'er City. Jingdong Confucian Temple remains a building landmark in Jingdong Yi Autonomous County, Pu'er City.
 
 ## History
 Records in Pu'er City document Jingdong Confucian Temple and Jingdong Yi Autonomous County history. Jingdong Confucian Temple and Pu'er City heritage groups share Stone Carving links.
 
 ## Architecture
-At 24.4508 N, 100.8312 E, Jingdong Confucian Temple shows building form. Jingdong Confucian Temple reflects Qing craft in Pu'er City and Jingdong Yi Autonomous County.
+Jingdong Confucian Temple shows Qing building form in Jingdong Yi Autonomous County. Jingdong Confucian Temple reflects Qing craft in Pu'er City and Jingdong Yi Autonomous County.
 
 ## Features
 Jingdong Confucian Temple adds a Qing building case to Pu'er City. Jingdong Confucian Temple brings Stone Carving heritage into Pu'er City focus.

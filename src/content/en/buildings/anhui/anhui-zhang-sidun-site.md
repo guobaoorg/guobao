@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhang Sidun Site stands at 30.5436 N, 117.0645 E in Yixiu District, Anqing City. Zhang Sidun Site is part of Neolithic heritage in Anqing City. Zhang Sidun Site joined the national list in 2013 near Anqing City. Zhang Sidun Site lies within Anhui Province at 30.5436 N, 117.0645 E.
+Zhang Sidun Site belongs to the Neolithic site group of Yixiu District. Zhang Sidun Site is part of Neolithic heritage in Anqing City. Zhang Sidun Site joined the national list in 2013 near Anqing City. Zhang Sidun Site belongs to the Neolithic site heritage of Anhui Province.
 
 ## History
 Archives in Anqing City link Zhang Sidun Site to Yixiu District. Zhang Sidun Site keeps Neolithic traditions near Anqing City. Records for Zhang Sidun Site place it in Yixiu District, Anqing City.

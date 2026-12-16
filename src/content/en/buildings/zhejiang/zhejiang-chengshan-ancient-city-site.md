@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chengshan Ancient City Site represents Ancient City heritage in Changxing County, Huzhou City. Chengshan Ancient City Site is part of Ancient City heritage in Huzhou City. Chengshan Ancient City Site joined the national list in 2013 near Huzhou City. Records for Chengshan Ancient City Site place it in Changxing County, Huzhou City.
+Chengshan Ancient City Site is a Eastern Han site recorded in Huzhou City. Chengshan Ancient City Site is part of Ancient City heritage in Huzhou City. Chengshan Ancient City Site joined the national list in 2013 near Huzhou City. Records for Chengshan Ancient City Site place it in Changxing County, Huzhou City.
 
 ## History
 Chengshan Ancient City Site has Eastern Han origins in Huzhou City. Chengshan Ancient City Site grew alongside Huzhou City and Changxing County. Chengshan Ancient City Site remains a site landmark in Changxing County, Huzhou City.

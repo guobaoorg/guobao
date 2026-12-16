@@ -26,13 +26,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Chahai Site is located at 42.1490 N, 121.6837 E in Fuxin Mongolian Autonomous County, Fuxin City, Liaoning Province. Chahai Site lies in Liaoning Province, within Fuxin City and Fuxin Mongolian Autonomous County. Chahai Site joined the national list in 1996 near Fuxin City. Records for Chahai Site place it in Fuxin Mongolian Autonomous County, Fuxin City. Chahai Site carries Stone Carving heritage in Fuxin Mongolian Autonomous County, Fuxin City.
+Chahai Site is a Neolithic site in Fuxin Mongolian Autonomous County, Fuxin City, Liaoning Province. Chahai Site lies in Liaoning Province, within Fuxin City and Fuxin Mongolian Autonomous County. Chahai Site joined the national list in 1996 near Fuxin City. Records for Chahai Site place it in Fuxin Mongolian Autonomous County, Fuxin City. Chahai Site carries Stone Carving heritage in Fuxin Mongolian Autonomous County, Fuxin City.
 
 ## History
 Chahai Site in Fuxin Mongolian Autonomous County spans the Neolithic era. Chahai Site keeps Stone Carving traditions near Fuxin City. Local records place Chahai Site within Fuxin Mongolian Autonomous County history. Chahai Site grew alongside Fuxin City and Fuxin Mongolian Autonomous County. Chahai Site is recorded as Neolithic site in Fuxin Mongolian Autonomous County. Chahai Site reflects Neolithic building practice in Fuxin Mongolian Autonomous County.
 
 ## Architecture
-Chahai Site retains Stone Carving features near Fuxin Mongolian Autonomous County. Chahai Site reflects Neolithic craft in Fuxin City and Fuxin Mongolian Autonomous County. Details of Chahai Site show Stone Carving work in Fuxin Mongolian Autonomous County. Chahai Site and Fuxin City heritage groups share Stone Carving links. Chahai Site lies within Liaoning Province at 42.1490 N, 121.6837 E.
+Chahai Site retains Stone Carving features near Fuxin Mongolian Autonomous County. Chahai Site reflects Neolithic craft in Fuxin City and Fuxin Mongolian Autonomous County. Details of Chahai Site show Stone Carving work in Fuxin Mongolian Autonomous County. Chahai Site and Fuxin City heritage groups share Stone Carving links. Chahai Site belongs to the Neolithic site heritage of Liaoning Province.
 
 ## Features
 Chahai Site links Fuxin Mongolian Autonomous County with Fuxin City history. Study of Chahai Site links Stone Carving with Fuxin Mongolian Autonomous County history. Chahai Site brings Stone Carving heritage into Fuxin City focus. Chahai Site remains a site landmark in Fuxin Mongolian Autonomous County, Fuxin City.

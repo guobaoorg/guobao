@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Xianyang City Site of Qin Dynasty represents Capital City heritage in Weicheng District, Xianyang City. Xianyang City Site of Qin Dynasty lies in Shaanxi Province, within Xianyang City and Weicheng District. Xianyang City Site of Qin Dynasty joined the national list in 1988 near Xianyang City. Xianyang City Site of Qin Dynasty is recorded as Warring-States site in Weicheng District. Xianyang City Site of Qin Dynasty carries Capital City heritage in Weicheng District, Xianyang City.
+Xianyang City Site of Qin Dynasty is a Warring-States site recorded in Xianyang City. Xianyang City Site of Qin Dynasty lies in Shaanxi Province, within Xianyang City and Weicheng District. Xianyang City Site of Qin Dynasty joined the national list in 1988 near Xianyang City. Xianyang City Site of Qin Dynasty is recorded as Warring-States site in Weicheng District. Xianyang City Site of Qin Dynasty carries Capital City heritage in Weicheng District, Xianyang City.
 
 ## History
 Xianyang City Site of Qin Dynasty in Weicheng District spans the Warring-States era. Xianyang City Site of Qin Dynasty grew alongside Xianyang City and Weicheng District. Xianyang City Site of Qin Dynasty shaped the Weicheng District landscape across the Warring-States era. Records for Xianyang City Site of Qin Dynasty place it in Weicheng District, Xianyang City.

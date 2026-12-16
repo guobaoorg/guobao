@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Former Site of the First Congress of the Communist Party of China at Qiongya represents Red Tourism heritage in Longhua District, Haikou City. Former Site of the First Congress of the Communist Party of China at Qiongya is associated with Red Tourism in Longhua District. Former Site of the First Congress of the Communist Party of China at Qiongya joined the national list in 2001 near Haikou City. Records for Former Site of the First Congress of the Communist Party of China at Qiongya place it in Longhua District, Haikou City.
+Former Site of the First Congress of the Communist Party of China at Qiongya is a 1926 landmark recorded in Haikou City. Former Site of the First Congress of the Communist Party of China at Qiongya is associated with Red Tourism in Longhua District. Former Site of the First Congress of the Communist Party of China at Qiongya joined the national list in 2001 near Haikou City. Records for Former Site of the First Congress of the Communist Party of China at Qiongya place it in Longhua District, Haikou City.
 
 ## History
 Former Site of the First Congress of the Communist Party of China at Qiongya in Longhua District spans the 1926 era. Former Site of the First Congress of the Communist Party of China at Qiongya keeps Red Tourism traditions near Haikou City. Former Site of the First Congress of the Communist Party of China at Qiongya reflects 1926 building practice in Longhua District.

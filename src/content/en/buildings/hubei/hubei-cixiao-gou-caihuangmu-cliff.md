@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Cixiao Gou "Caihuangmu" Cliff stands at 32.1835 N, 109.7201 E in Zhuxi County, Shiyan City. Cixiao Gou "Caihuangmu" Cliff is part of Industrial Heritage heritage in Shiyan City. Cixiao Gou "Caihuangmu" Cliff joined the national list in 2006 near Shiyan City. Cixiao Gou "Caihuangmu" Cliff reflects Ming building practice in Zhuxi County.
+Cixiao Gou "Caihuangmu" Cliff belongs to the Ming grotto group of Zhuxi County. Cixiao Gou "Caihuangmu" Cliff is part of Industrial Heritage heritage in Shiyan City. Cixiao Gou "Caihuangmu" Cliff joined the national list in 2006 near Shiyan City. Cixiao Gou "Caihuangmu" Cliff reflects Ming building practice in Zhuxi County.
 
 ## History
-Archives in Shiyan City link Cixiao Gou "Caihuangmu" Cliff to Zhuxi County. Cixiao Gou "Caihuangmu" Cliff keeps Industrial Heritage traditions near Shiyan City. Cixiao Gou "Caihuangmu" Cliff lies within Hubei Province at 32.1835 N, 109.7201 E.
+Archives in Shiyan City link Cixiao Gou "Caihuangmu" Cliff to Zhuxi County. Cixiao Gou "Caihuangmu" Cliff keeps Industrial Heritage traditions near Shiyan City. Cixiao Gou "Caihuangmu" Cliff belongs to the Ming grotto heritage of Hubei Province.
 
 ## Architecture
 Cixiao Gou "Caihuangmu" Cliff preserves Industrial Heritage details in Shiyan City. Cixiao Gou "Caihuangmu" Cliff reflects Ming craft in Shiyan City and Zhuxi County.

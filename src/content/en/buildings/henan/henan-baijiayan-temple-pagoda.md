@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Baijiayan Temple Pagoda is located at 35.3042 N, 113.3504 E in Ma Village District, Jiaozuo City, Henan Province. Baijiayan Temple Pagoda is part of Dense-eave Style heritage in Jiaozuo City. Baijiayan Temple Pagoda joined the national list in 2006 near Jiaozuo City. Baijiayan Temple Pagoda and Jiaozuo City heritage groups share Dense-eave Style links.
+Baijiayan Temple Pagoda is a Jin building in Ma Village District, Jiaozuo City, Henan Province. Baijiayan Temple Pagoda is part of Dense-eave Style heritage in Jiaozuo City. Baijiayan Temple Pagoda joined the national list in 2006 near Jiaozuo City. Baijiayan Temple Pagoda and Jiaozuo City heritage groups share Dense-eave Style links.
 
 ## History
 Archives in Jiaozuo City link Baijiayan Temple Pagoda to Ma Village District. Baijiayan Temple Pagoda shaped the Ma Village District landscape across the Jin era. Baijiayan Temple Pagoda remains a building landmark in Ma Village District, Jiaozuo City.

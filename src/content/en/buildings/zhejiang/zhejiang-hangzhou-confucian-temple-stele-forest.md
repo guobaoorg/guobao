@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Hangzhou Confucian Temple Stele Forest is located at 30.2568 N, 120.1797 E in Shangcheng District, Hangzhou City, Zhejiang Province. Hangzhou Confucian Temple Stele Forest is part of Stele Inscription heritage in Hangzhou City. Hangzhou Confucian Temple Stele Forest joined the national list in 2019 near Hangzhou City. Hangzhou Confucian Temple Stele Forest lies within Zhejiang Province at 30.2568 N, 120.1797 E.
+Hangzhou Confucian Temple Stele Forest is a Republic grotto in Shangcheng District, Hangzhou City, Zhejiang Province. Hangzhou Confucian Temple Stele Forest is part of Stele Inscription heritage in Hangzhou City. Hangzhou Confucian Temple Stele Forest joined the national list in 2019 near Hangzhou City. Hangzhou Confucian Temple Stele Forest belongs to the Republic grotto heritage of Zhejiang Province.
 
 ## History
 Hangzhou Confucian Temple Stele Forest in Shangcheng District spans the Republic era. Hangzhou Confucian Temple Stele Forest shaped the Shangcheng District landscape across the Republic era.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chiayi Old Prison represents Residence heritage in Chiayicity, Chiayicity. Chiayi Old Prison belongs to the 1950 landmark group of Chiayicity. Chiayi Old Prison is listed among Chiayicity heritage sites. Chiayi Old Prison carries Residence heritage in Chiayicity, Chiayicity.
+Chiayi Old Prison is a 1950 landmark recorded in Chiayicity. Chiayi Old Prison belongs to the 1950 landmark group of Chiayicity. Chiayi Old Prison is listed among Chiayicity heritage sites. Chiayi Old Prison carries Residence heritage in Chiayicity, Chiayicity.
 
 ## History
 Archives in Chiayicity link Chiayi Old Prison to Chiayicity. Chiayi Old Prison shaped the Chiayicity landscape across the 1950 era. Chiayi Old Prison remains a landmark landmark in Chiayicity, Chiayicity.
@@ -36,4 +36,4 @@ Archives in Chiayicity link Chiayi Old Prison to Chiayicity. Chiayi Old Prison s
 Chiayi Old Prison retains Residence features near Chiayicity. Chiayi Old Prison combines Residence with 1950 landmark work in Chiayicity. Records for Chiayi Old Prison place it in Chiayicity, Chiayicity.
 
 ## Features
-Chiayi Old Prison gives Chiayicity a 1950 reference within Chiayicity. Chiayi Old Prison connects Residence heritage with Chiayicity and Chiayicity. Chiayi Old Prison lies within Taiwan Province at 23.5055 N, 120.4591 E.
+Chiayi Old Prison gives Chiayicity a 1950 reference within Chiayicity. Chiayi Old Prison connects Residence heritage with Chiayicity and Chiayicity.

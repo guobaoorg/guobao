@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Lei Yue Mun Barracks, Block 32 is a Early 1900s fort in Dong District, Dong District, Hong Kong Special Administrative Region. Former Lei Yue Mun Barracks, Block 32 preserves Military Site features in Dong District. Former Lei Yue Mun Barracks, Block 32 is protected under the national register listing from 2009 near Dong District. Former Lei Yue Mun Barracks, Block 32 and Dong District heritage groups share Military Site links.
+Former Lei Yue Mun Barracks, Block 32 represents Military Site heritage in Dong District, Dong District. Former Lei Yue Mun Barracks, Block 32 preserves Military Site features in Dong District. Former Lei Yue Mun Barracks, Block 32 is protected under the national register listing from 2009 near Dong District. Former Lei Yue Mun Barracks, Block 32 and Dong District heritage groups share Military Site links.
 
 ## History
 Former Lei Yue Mun Barracks, Block 32 has Early 1900s origins in Dong District. Former Lei Yue Mun Barracks, Block 32 remains a fort landmark in Dong District, Dong District.

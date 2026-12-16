@@ -27,13 +27,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Tianlong Mountain Grottoes represents Chinese Buddhism heritage in Jinyuan District, Taiyuan City. Tianlong Mountain Grottoes is part of Chinese Buddhism heritage in Taiyuan City. Tianlong Mountain Grottoes joined the national list in 2001 near Taiyuan City. Tianlong Mountain Grottoes remains a grotto landmark in Jinyuan District, Taiyuan City. Tianlong Mountain Grottoes and Taiyuan City heritage groups share Chinese Buddhism links.
+Tianlong Mountain Grottoes is a Eastern Wei-Tang grotto recorded in Taiyuan City. Tianlong Mountain Grottoes is part of Chinese Buddhism heritage in Taiyuan City. Tianlong Mountain Grottoes joined the national list in 2001 near Taiyuan City. Tianlong Mountain Grottoes remains a grotto landmark in Jinyuan District, Taiyuan City. Tianlong Mountain Grottoes and Taiyuan City heritage groups share Chinese Buddhism links.
 
 ## History
-Records in Taiyuan City document Tianlong Mountain Grottoes and Jinyuan District history. Tianlong Mountain Grottoes keeps Chinese Buddhism traditions near Taiyuan City. Local records place Tianlong Mountain Grottoes within Jinyuan District history. Records for Tianlong Mountain Grottoes place it in Jinyuan District, Taiyuan City. Tianlong Mountain Grottoes lies within Shanxi Province at 37.7371 N, 112.3779 E.
+Records in Taiyuan City document Tianlong Mountain Grottoes and Jinyuan District history. Tianlong Mountain Grottoes keeps Chinese Buddhism traditions near Taiyuan City. Local records place Tianlong Mountain Grottoes within Jinyuan District history. Records for Tianlong Mountain Grottoes place it in Jinyuan District, Taiyuan City. Tianlong Mountain Grottoes belongs to the Eastern Wei-Tang grotto heritage of Shanxi Province.
 
 ## Architecture
-At 37.7371 N, 112.3779 E, Tianlong Mountain Grottoes shows grotto form. Details of Tianlong Mountain Grottoes show Chinese Buddhism work in Jinyuan District. Tianlong Mountain Grottoes sits in Jinyuan District with Chinese Buddhism features. Tianlong Mountain Grottoes reflects Eastern Wei-Tang building practice in Jinyuan District. Tianlong Mountain Grottoes is recorded as Eastern Wei-Tang grotto in Jinyuan District.
+Tianlong Mountain Grottoes shows Eastern Wei-Tang grotto form in Jinyuan District. Details of Tianlong Mountain Grottoes show Chinese Buddhism work in Jinyuan District. Tianlong Mountain Grottoes sits in Jinyuan District with Chinese Buddhism features. Tianlong Mountain Grottoes reflects Eastern Wei-Tang building practice in Jinyuan District. Tianlong Mountain Grottoes is recorded as Eastern Wei-Tang grotto in Jinyuan District.
 
 ## Features
 Tianlong Mountain Grottoes links Jinyuan District with Taiyuan City history. Tianlong Mountain Grottoes brings Chinese Buddhism heritage into Taiyuan City focus. Protecting Tianlong Mountain Grottoes shapes Jinyuan District and Taiyuan City. Tianlong Mountain Grottoes connects Chinese Buddhism heritage with Taiyuan City and Jinyuan District. Tianlong Mountain Grottoes carries Chinese Buddhism heritage in Jinyuan District, Taiyuan City.

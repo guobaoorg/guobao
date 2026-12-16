@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Modern Architecture Complex of Qinhuangdao Port represents Industrial Heritage heritage in Haigang District, Qinhuangdao City. Modern Architecture Complex of Qinhuangdao Port is associated with Industrial Heritage in Haigang District. Modern Architecture Complex of Qinhuangdao Port joined the national list in 2013 near Qinhuangdao City. Modern Architecture Complex of Qinhuangdao Port remains a landmark landmark in Haigang District, Qinhuangdao City.
+Modern Architecture Complex of Qinhuangdao Port is a Republic landmark recorded in Qinhuangdao City. Modern Architecture Complex of Qinhuangdao Port is associated with Industrial Heritage in Haigang District. Modern Architecture Complex of Qinhuangdao Port joined the national list in 2013 near Qinhuangdao City. Modern Architecture Complex of Qinhuangdao Port remains a landmark landmark in Haigang District, Qinhuangdao City.
 
 ## History
 Archives in Qinhuangdao City link Modern Architecture Complex of Qinhuangdao Port to Haigang District. Modern Architecture Complex of Qinhuangdao Port reflects Republic building practice in Haigang District.

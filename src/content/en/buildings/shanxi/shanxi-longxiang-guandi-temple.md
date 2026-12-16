@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Longxiang Guandi Temple represents Guandi Temple heritage in Xinjiang County, Yuncheng City. Longxiang Guandi Temple is part of Guandi Temple heritage in Yuncheng City. Longxiang Guandi Temple joined the national list in 2006 near Yuncheng City. Longxiang Guandi Temple and Yuncheng City heritage groups share Guandi Temple links.
+Longxiang Guandi Temple is a Republic building recorded in Yuncheng City. Longxiang Guandi Temple is part of Guandi Temple heritage in Yuncheng City. Longxiang Guandi Temple joined the national list in 2006 near Yuncheng City. Longxiang Guandi Temple and Yuncheng City heritage groups share Guandi Temple links.
 
 ## History
 Longxiang Guandi Temple reflects Republic life in Xinjiang County. Longxiang Guandi Temple keeps Guandi Temple traditions near Yuncheng City. Records for Longxiang Guandi Temple place it in Xinjiang County, Yuncheng City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chengcun Site is a Eastern Zhou site in Linyi County, Yuncheng City, Shanxi Province. Chengcun Site lies in Shanxi Province, within Yuncheng City and Linyi County. Chengcun Site joined the national list in 2013 near Yuncheng City. Chengcun Site lies within Shanxi Province at 35.0276 N, 110.6146 E.
+Chengcun Site represents Settlement Sites heritage in Linyi County, Yuncheng City. Chengcun Site lies in Shanxi Province, within Yuncheng City and Linyi County. Chengcun Site joined the national list in 2013 near Yuncheng City. Chengcun Site belongs to the Eastern Zhou site heritage of Shanxi Province.
 
 ## History
 Archives in Yuncheng City link Chengcun Site to Linyi County. Chengcun Site grew alongside Yuncheng City and Linyi County. Chengcun Site and Yuncheng City heritage groups share Settlement Sites links.

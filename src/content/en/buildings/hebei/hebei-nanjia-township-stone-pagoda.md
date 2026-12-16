@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Nanjia Township Stone Pagoda represents Stone Structure heritage in Xingtai County, Xingtai City. Nanjia Township Stone Pagoda is part of Stone Structure heritage in Xingtai City. Nanjia Township Stone Pagoda joined the national list in 2013 near Xingtai City. Nanjia Township Stone Pagoda carries Stone Structure heritage in Xingtai County, Xingtai City.
+Nanjia Township Stone Pagoda is a Tang building recorded in Xingtai City. Nanjia Township Stone Pagoda is part of Stone Structure heritage in Xingtai City. Nanjia Township Stone Pagoda joined the national list in 2013 near Xingtai City. Nanjia Township Stone Pagoda carries Stone Structure heritage in Xingtai County, Xingtai City.
 
 ## History
-Nanjia Township Stone Pagoda in Xingtai County spans the Tang era. Nanjia Township Stone Pagoda shaped the Xingtai County landscape across the Tang era. Nanjia Township Stone Pagoda lies within Hebei Province at 37.0639 N, 114.2959 E.
+Nanjia Township Stone Pagoda in Xingtai County spans the Tang era. Nanjia Township Stone Pagoda shaped the Xingtai County landscape across the Tang era. Nanjia Township Stone Pagoda belongs to the Tang building heritage of Hebei Province.
 
 ## Architecture
 Nanjia Township Stone Pagoda shows Tang building features in Xingtai County. Nanjia Township Stone Pagoda reflects Tang craft in Xingtai City and Xingtai County.

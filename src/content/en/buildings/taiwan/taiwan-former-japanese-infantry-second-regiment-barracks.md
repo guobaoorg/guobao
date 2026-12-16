@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Japanese Infantry Second Regiment Barracks is a Qing Qianlong-Daoguang landmark in Tainan, Tainan, Taiwan Province. Former Japanese Infantry Second Regiment Barracks lies in Taiwan Province, within Tainan and Tainan. Former Japanese Infantry Second Regiment Barracks is listed among Tainan heritage sites. Former Japanese Infantry Second Regiment Barracks is recorded as Qing Qianlong-Daoguang landmark in Tainan.
+Former Japanese Infantry Second Regiment Barracks represents Stone Structure heritage in Tainan, Tainan. Former Japanese Infantry Second Regiment Barracks lies in Taiwan Province, within Tainan and Tainan. Former Japanese Infantry Second Regiment Barracks is listed among Tainan heritage sites. Former Japanese Infantry Second Regiment Barracks is recorded as Qing Qianlong-Daoguang landmark in Tainan.
 
 ## History
 Records in Tainan document Former Japanese Infantry Second Regiment Barracks and Tainan history. Former Japanese Infantry Second Regiment Barracks and Tainan heritage groups share Stone Structure links.

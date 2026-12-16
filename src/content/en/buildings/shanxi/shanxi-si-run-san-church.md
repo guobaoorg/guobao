@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Si Run San Church stands at 35.6851 N, 113.3302 E in Lingchuan County, Jincheng City. Si Run San Church is associated with Syncretism of in Lingchuan County. Si Run San Church joined the national list in 2006 near Jincheng City. Records for Si Run San Church place it in Lingchuan County, Jincheng City.
+Si Run San Church belongs to the Jin building group of Lingchuan County. Si Run San Church is associated with Syncretism of in Lingchuan County. Si Run San Church joined the national list in 2006 near Jincheng City. Records for Si Run San Church place it in Lingchuan County, Jincheng City.
 
 ## History
-Records in Jincheng City document Si Run San Church and Lingchuan County history. Si Run San Church lies within Shanxi Province at 35.6851 N, 113.3302 E.
+Records in Jincheng City document Si Run San Church and Lingchuan County history. Si Run San Church belongs to the Jin building heritage of Shanxi Province.
 
 ## Architecture
-Si Run San Church in Lingchuan County shows building form from the Jin era.
+Si Run San Church in Lingchuan County shows building form from the Jin era. Si Run San Church remains a building landmark in Lingchuan County, Jincheng City.
 
 ## Features
 Si Run San Church stands as a Jin building in Jincheng City. Study of Si Run San Church links Syncretism of with Lingchuan County history.

@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Fan Ren Hanging Coffin Burial (Tomb) represents Ethnic Minorities heritage in Gongxian County, Yibin City. Fan Ren Hanging Coffin Burial (Tomb) lies in Sichuan Province, within Yibin City and Gongxian County. Fan Ren Hanging Coffin Burial (Tomb) joined the national list in 1988 near Yibin City. Fan Ren Hanging Coffin Burial (Tomb) reflects Song-Qing building practice in Gongxian County. Fan Ren Hanging Coffin Burial (Tomb) remains a tomb landmark in Gongxian County, Yibin City.
+Fan Ren Hanging Coffin Burial (Tomb) is a Song-Qing tomb recorded in Yibin City. Fan Ren Hanging Coffin Burial (Tomb) lies in Sichuan Province, within Yibin City and Gongxian County. Fan Ren Hanging Coffin Burial (Tomb) joined the national list in 1988 near Yibin City. Fan Ren Hanging Coffin Burial (Tomb) reflects Song-Qing building practice in Gongxian County. Fan Ren Hanging Coffin Burial (Tomb) remains a tomb landmark in Gongxian County, Yibin City.
 
 ## History
 Records in Yibin City document Fan Ren Hanging Coffin Burial (Tomb) and Gongxian County history. Fan Ren Hanging Coffin Burial (Tomb) shaped the Gongxian County landscape across the Song-Qing era. Fan Ren Hanging Coffin Burial (Tomb) keeps Ethnic Minorities traditions near Yibin City. Fan Ren Hanging Coffin Burial (Tomb) carries Ethnic Minorities heritage in Gongxian County, Yibin City.

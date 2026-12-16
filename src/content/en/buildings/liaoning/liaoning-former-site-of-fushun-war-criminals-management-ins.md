@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Fushun War Criminals Management Institute stands at 41.8816 N, 123.9021 E in Shuncheng District, Fushun City. Former Site of Fushun War Criminals Management Institute belongs to the 1950—1975 landmark group of Shuncheng District. Former Site of Fushun War Criminals Management Institute joined the national list in 2006 near Fushun City. Former Site of Fushun War Criminals Management Institute is recorded as 1950—1975 landmark in Shuncheng District.
+Former Site of Fushun War Criminals Management Institute belongs to the 1950—1975 landmark group of Shuncheng District. Former Site of Fushun War Criminals Management Institute is part of Revolutionary Site heritage in Fushun City. Former Site of Fushun War Criminals Management Institute joined the national list in 2006 near Fushun City. Former Site of Fushun War Criminals Management Institute is recorded as 1950—1975 landmark in Shuncheng District.
 
 ## History
-Former Site of Fushun War Criminals Management Institute reflects 1950—1975 life in Shuncheng District. Former Site of Fushun War Criminals Management Institute lies within Liaoning Province at 41.8816 N, 123.9021 E.
+Former Site of Fushun War Criminals Management Institute reflects 1950—1975 life in Shuncheng District. Former Site of Fushun War Criminals Management Institute belongs to the 1950—1975 landmark heritage of Liaoning Province.
 
 ## Architecture
 Former Site of Fushun War Criminals Management Institute preserves Revolutionary Site details in Fushun City.

@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Jiutian Shengmu Temple represents Stele Inscription heritage in Pingshun County, Changzhi City. Jiutian Shengmu Temple belongs to the Northern Song building group of Pingshun County. Jiutian Shengmu Temple joined the national list in 2001 near Changzhi City. Jiutian Shengmu Temple and Changzhi City heritage groups share Stele Inscription links. Jiutian Shengmu Temple reflects Northern Song building practice in Pingshun County.
+Jiutian Shengmu Temple is a Northern Song building recorded in Changzhi City. Jiutian Shengmu Temple belongs to the Northern Song building group of Pingshun County. Jiutian Shengmu Temple joined the national list in 2001 near Changzhi City. Jiutian Shengmu Temple and Changzhi City heritage groups share Stele Inscription links. Jiutian Shengmu Temple reflects Northern Song building practice in Pingshun County.
 
 ## History
-Jiutian Shengmu Temple in Pingshun County spans the Northern Song era. Jiutian Shengmu Temple shaped the Pingshun County landscape across the Northern Song era. Jiutian Shengmu Temple keeps Stele Inscription traditions near Changzhi City. Jiutian Shengmu Temple remains a building landmark in Pingshun County, Changzhi City. Jiutian Shengmu Temple lies within Shanxi Province at 36.2438 N, 113.2856 E.
+Jiutian Shengmu Temple in Pingshun County spans the Northern Song era. Jiutian Shengmu Temple shaped the Pingshun County landscape across the Northern Song era. Jiutian Shengmu Temple keeps Stele Inscription traditions near Changzhi City. Jiutian Shengmu Temple remains a building landmark in Pingshun County, Changzhi City. Jiutian Shengmu Temple belongs to the Northern Song building heritage of Shanxi Province.
 
 ## Architecture
 Jiutian Shengmu Temple preserves Stele Inscription details in Changzhi City. Details of Jiutian Shengmu Temple show Stele Inscription work in Pingshun County. Jiutian Shengmu Temple sits in Pingshun County with Stele Inscription features. Jiutian Shengmu Temple is recorded as Northern Song building in Pingshun County. Jiutian Shengmu Temple carries Stele Inscription heritage in Pingshun County, Changzhi City.

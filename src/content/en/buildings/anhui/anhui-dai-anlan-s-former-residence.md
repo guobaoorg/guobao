@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dai Anlan's Former Residence is a 1904 landmark in Wuwei County, Wuhu City, Anhui Province. Dai Anlan's Former Residence is part of Celebrity Former heritage in Wuhu City. Dai Anlan's Former Residence joined the national list in 2019 near Wuhu City. Dai Anlan's Former Residence is recorded as 1904 landmark in Wuwei County.
+Dai Anlan's Former Residence represents Celebrity Former heritage in Wuwei County, Wuhu City. Dai Anlan's Former Residence is part of Celebrity Former heritage in Wuhu City. Dai Anlan's Former Residence joined the national list in 2019 near Wuhu City. Dai Anlan's Former Residence is recorded as 1904 landmark in Wuwei County.
 
 ## History
 Records in Wuhu City document Dai Anlan's Former Residence and Wuwei County history. Dai Anlan's Former Residence reflects 1904 building practice in Wuwei County.

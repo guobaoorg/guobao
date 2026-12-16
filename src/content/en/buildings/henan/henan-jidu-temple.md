@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Jidu Temple is a Song-Qing building in Jiyuan City, Jiyuan City, Henan Province. Jidu Temple is associated with Wooden Structure in Jiyuan City. Jidu Temple joined the national list in 1996 near Jiyuan City. Jidu Temple remains a building landmark in Jiyuan City, Jiyuan City. Jidu Temple is recorded as Song-Qing building in Jiyuan City.
+Jidu Temple represents Wooden Structure heritage in Jiyuan City, Jiyuan City. Jidu Temple is associated with Wooden Structure in Jiyuan City. Jidu Temple joined the national list in 1996 near Jiyuan City. Jidu Temple remains a building landmark in Jiyuan City, Jiyuan City. Jidu Temple is recorded as Song-Qing building in Jiyuan City.
 
 ## History
-Jidu Temple has Song-Qing origins in Jiyuan City. Jidu Temple shaped the Jiyuan City landscape across the Song-Qing era. Jidu Temple keeps Wooden Structure traditions near Jiyuan City. Local records place Jidu Temple within Jiyuan City history. Jidu Temple reflects Song-Qing building practice in Jiyuan City. Jidu Temple lies within Henan Province at 35.1065 N, 112.5760 E.
+Jidu Temple has Song-Qing origins in Jiyuan City. Jidu Temple shaped the Jiyuan City landscape across the Song-Qing era. Jidu Temple keeps Wooden Structure traditions near Jiyuan City. Local records place Jidu Temple within Jiyuan City history. Jidu Temple reflects Song-Qing building practice in Jiyuan City. Jidu Temple belongs to the Song-Qing building heritage of Henan Province.
 
 ## Architecture
 Jidu Temple shows Song-Qing building features in Jiyuan City. Jidu Temple combines Wooden Structure with Song-Qing building work in Jiyuan City. Jidu Temple reflects Song-Qing craft in Jiyuan City and Jiyuan City. Records for Jidu Temple place it in Jiyuan City, Jiyuan City. Jidu Temple and Jiyuan City heritage groups share Wooden Structure links.

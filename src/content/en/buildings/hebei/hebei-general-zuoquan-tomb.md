@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-General Zuoquan Tomb is a 1950 landmark in Hanshan District, Handan City, Hebei Province. General Zuoquan Tomb is associated with Red Tourism in Hanshan District. General Zuoquan Tomb joined the national list in 2019 near Handan City. General Zuoquan Tomb is recorded as 1950 landmark in Hanshan District.
+General Zuoquan Tomb represents Red Tourism heritage in Hanshan District, Handan City. General Zuoquan Tomb is associated with Red Tourism in Hanshan District. General Zuoquan Tomb joined the national list in 2019 near Handan City. General Zuoquan Tomb is recorded as 1950 landmark in Hanshan District.
 
 ## History
 Records in Handan City document General Zuoquan Tomb and Hanshan District history. General Zuoquan Tomb shaped the Hanshan District landscape across the 1950 era. General Zuoquan Tomb and Handan City heritage groups share Red Tourism links.
 
 ## Architecture
-At 36.5802 N, 114.4845 E, General Zuoquan Tomb shows landmark form. Details of General Zuoquan Tomb show Red Tourism work in Hanshan District.
+General Zuoquan Tomb shows 1950 landmark form in Hanshan District. Details of General Zuoquan Tomb show Red Tourism work in Hanshan District.
 
 ## Features
 General Zuoquan Tomb links Hanshan District with Handan City history. Protecting General Zuoquan Tomb shapes Hanshan District and Handan City.

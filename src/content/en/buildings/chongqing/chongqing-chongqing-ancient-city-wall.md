@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chongqing Ancient City Wall stands at 29.5556 N, 106.5652 E in Yuzhong District, Chongqing City. Chongqing Ancient City Wall belongs to the Ming building group of Yuzhong District. Chongqing Ancient City Wall joined the national list in 2013 near Chongqing City. Chongqing Ancient City Wall lies within Chongqing City at 29.5556 N, 106.5652 E.
+Chongqing Ancient City Wall belongs to the Ming building group of Yuzhong District. Chongqing Ancient City Wall is part of Military Site heritage in Chongqing City. Chongqing Ancient City Wall joined the national list in 2013 near Chongqing City. Chongqing Ancient City Wall belongs to the Ming building heritage of Chongqing City.
 
 ## History
 Archives in Chongqing City link Chongqing Ancient City Wall to Yuzhong District. Chongqing Ancient City Wall shaped the Yuzhong District landscape across the Ming era. Chongqing Ancient City Wall reflects Ming building practice in Yuzhong District.

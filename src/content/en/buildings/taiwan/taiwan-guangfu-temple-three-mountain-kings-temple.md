@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Guangfu Temple (Three Mountain Kings Temple) is a Qing Daoguang building in Newtaipei, Newtaipei, Taiwan Province. Guangfu Temple (Three Mountain Kings Temple) belongs to the Qing Daoguang building group of Newtaipei. Guangfu Temple (Three Mountain Kings Temple) is listed among Newtaipei heritage sites. Guangfu Temple (Three Mountain Kings Temple) reflects Qing Daoguang building practice in Newtaipei.
+Guangfu Temple (Three Mountain Kings Temple) represents Residence heritage in Newtaipei, Newtaipei. Guangfu Temple (Three Mountain Kings Temple) belongs to the Qing Daoguang building group of Newtaipei. Guangfu Temple (Three Mountain Kings Temple) is listed among Newtaipei heritage sites. Guangfu Temple (Three Mountain Kings Temple) reflects Qing Daoguang building practice in Newtaipei.
 
 ## History
 Records in Newtaipei document Guangfu Temple (Three Mountain Kings Temple) and Newtaipei history. Guangfu Temple (Three Mountain Kings Temple) carries Residence heritage in Newtaipei, Newtaipei.

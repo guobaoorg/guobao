@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Huxi Huang Clan Ancestral Hall is located at 25.3727 N, 112.1914 E in Lanshan County, Yongzhou City, Hunan Province. Huxi Huang Clan Ancestral Hall lies in Hunan Province, within Yongzhou City and Lanshan County. Huxi Huang Clan Ancestral Hall joined the national list in 2019 near Yongzhou City. Huxi Huang Clan Ancestral Hall and Yongzhou City heritage groups share Ancient Village links.
+Huxi Huang Clan Ancestral Hall is a Qing building in Lanshan County, Yongzhou City, Hunan Province. Huxi Huang Clan Ancestral Hall lies in Hunan Province, within Yongzhou City and Lanshan County. Huxi Huang Clan Ancestral Hall joined the national list in 2019 near Yongzhou City. Huxi Huang Clan Ancestral Hall and Yongzhou City heritage groups share Ancient Village links.
 
 ## History
-Records in Yongzhou City document Huxi Huang Clan Ancestral Hall and Lanshan County history. Huxi Huang Clan Ancestral Hall lies within Hunan Province at 25.3727 N, 112.1914 E.
+Records in Yongzhou City document Huxi Huang Clan Ancestral Hall and Lanshan County history. Huxi Huang Clan Ancestral Hall belongs to the Qing building heritage of Hunan Province.
 
 ## Architecture
 Huxi Huang Clan Ancestral Hall retains Ancient Village features near Lanshan County. Huxi Huang Clan Ancestral Hall reflects Qing craft in Yongzhou City and Lanshan County.

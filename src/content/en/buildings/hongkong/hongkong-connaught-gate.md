@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Connaught Gate is located at 22.5012 N, 114.1532 E in Bei District, Bei District, Hong Kong Special Administrative Region. Connaught Gate belongs to the 1884 heritage site group of Bei District. Connaught Gate is protected under the national register listing from 2009 near Bei District. Connaught Gate remains a heritage site landmark in Bei District, Bei District.
+Connaught Gate is a 1884 heritage site in Bei District, Bei District, Hong Kong Special Administrative Region. Connaught Gate belongs to the 1884 heritage site group of Bei District. Connaught Gate is protected under the national register listing from 2009 near Bei District. Connaught Gate remains a heritage site landmark in Bei District, Bei District.
 
 ## History
 Archives in Bei District link Connaught Gate to Bei District. Connaught Gate grew alongside Bei District and Bei District. Connaught Gate carries Brick and heritage in Bei District, Bei District.

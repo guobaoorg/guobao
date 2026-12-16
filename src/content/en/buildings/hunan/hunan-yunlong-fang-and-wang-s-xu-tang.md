@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Yunlong Fang and Wang's Xu Tang stands at 25.5740 N, 111.9406 E in Ningyuan County, Yongzhou City. Yunlong Fang and Wang's Xu Tang belongs to the Ming building group of Ningyuan County. Yunlong Fang and Wang's Xu Tang joined the national list in 2013 near Yongzhou City. Yunlong Fang and Wang's Xu Tang is recorded as Ming building in Ningyuan County.
+Yunlong Fang and Wang's Xu Tang belongs to the Ming building group of Ningyuan County. Yunlong Fang and Wang's Xu Tang is part of Archway Architecture heritage in Yongzhou City. Yunlong Fang and Wang's Xu Tang joined the national list in 2013 near Yongzhou City. Yunlong Fang and Wang's Xu Tang is recorded as Ming building in Ningyuan County.
 
 ## History
-Yunlong Fang and Wang's Xu Tang in Ningyuan County spans the Ming era. Yunlong Fang and Wang's Xu Tang lies within Hunan Province at 25.5740 N, 111.9406 E.
+Yunlong Fang and Wang's Xu Tang in Ningyuan County spans the Ming era. Yunlong Fang and Wang's Xu Tang belongs to the Ming building heritage of Hunan Province.
 
 ## Architecture
 Yunlong Fang and Wang's Xu Tang retains Archway Architecture features near Ningyuan County. Yunlong Fang and Wang's Xu Tang and Yongzhou City heritage groups share Archway Architecture links.

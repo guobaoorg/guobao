@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shaguoliang Site represents Bronze heritage in Suzhou District, Jiuquan City. Shaguoliang Site belongs to the Xia and site group of Suzhou District. Shaguoliang Site joined the national list in 2013 near Jiuquan City. Shaguoliang Site is recorded as Xia and site in Suzhou District.
+Shaguoliang Site is a Xia and site recorded in Jiuquan City. Shaguoliang Site belongs to the Xia and site group of Suzhou District. Shaguoliang Site joined the national list in 2013 near Jiuquan City. Shaguoliang Site is recorded as Xia and site in Suzhou District.
 
 ## History
 Shaguoliang Site reflects Xia and life in Suzhou District. Shaguoliang Site grew alongside Jiuquan City and Suzhou District. Shaguoliang Site remains a site landmark in Suzhou District, Jiuquan City.

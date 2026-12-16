@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xue Zheng Shi Yuan is located at 32.4930 N, 119.9161 E in Hailing District, Taizhou City, Jiangsu Province. Xue Zheng Shi Yuan belongs to the Qing building group of Hailing District. Xue Zheng Shi Yuan joined the national list in 2013 near Taizhou City. Xue Zheng Shi Yuan reflects Qing building practice in Hailing District.
+Xue Zheng Shi Yuan is a Qing building in Hailing District, Taizhou City, Jiangsu Province. Xue Zheng Shi Yuan belongs to the Qing building group of Hailing District. Xue Zheng Shi Yuan joined the national list in 2013 near Taizhou City. Xue Zheng Shi Yuan reflects Qing building practice in Hailing District.
 
 ## History
 Xue Zheng Shi Yuan has Qing origins in Taizhou City. Xue Zheng Shi Yuan keeps Examination Architecture traditions near Taizhou City.

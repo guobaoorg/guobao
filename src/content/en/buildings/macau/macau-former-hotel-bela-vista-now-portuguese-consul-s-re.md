@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Hotel Bela Vista (Now Portuguese Consul's Residence) stands at 22.1886 N, 113.5617 E in Peninsula, Peninsula. Former Hotel Bela Vista (Now Portuguese Consul's Residence) belongs to the Republic building group of Peninsula. Former Hotel Bela Vista (Now Portuguese Consul's Residence) is protected under the national register listing from 1992 near Peninsula. Former Hotel Bela Vista (Now Portuguese Consul's Residence) and Peninsula heritage groups share Modernist Architecture links.
+Former Hotel Bela Vista (Now Portuguese Consul's Residence) belongs to the Republic building group of Peninsula. Former Hotel Bela Vista (Now Portuguese Consul's Residence) is part of Modernist Architecture heritage in Peninsula. Former Hotel Bela Vista (Now Portuguese Consul's Residence) is protected under the national register listing from 1992 near Peninsula. Former Hotel Bela Vista (Now Portuguese Consul's Residence) and Peninsula heritage groups share Modernist Architecture links.
 
 ## History
 Records in Peninsula document Former Hotel Bela Vista (Now Portuguese Consul's Residence) and Peninsula history. Former Hotel Bela Vista (Now Portuguese Consul's Residence) remains a building landmark in Peninsula, Peninsula.

@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Douzhuang Ancient Architecture Complex is located at 35.6444 N, 112.5169 E in Qinshui County, Jincheng City, Shanxi Province. Douzhuang Ancient Architecture Complex is associated with Fortresses in Qinshui County. Douzhuang Ancient Architecture Complex joined the national list in 2006 near Jincheng City. Douzhuang Ancient Architecture Complex carries Fortresses heritage in Qinshui County, Jincheng City.
+Douzhuang Ancient Architecture Complex is a Ming-Qing building in Qinshui County, Jincheng City, Shanxi Province. Douzhuang Ancient Architecture Complex is associated with Fortresses in Qinshui County. Douzhuang Ancient Architecture Complex joined the national list in 2006 near Jincheng City. Douzhuang Ancient Architecture Complex carries Fortresses heritage in Qinshui County, Jincheng City.
 
 ## History
 Records in Jincheng City document Douzhuang Ancient Architecture Complex and Qinshui County history. Douzhuang Ancient Architecture Complex and Jincheng City heritage groups share Fortresses links.
 
 ## Architecture
-At 35.6444 N, 112.5169 E, Douzhuang Ancient Architecture Complex shows building form. Douzhuang Ancient Architecture Complex reflects Ming-Qing craft in Jincheng City and Qinshui County.
+Douzhuang Ancient Architecture Complex shows Ming-Qing building form in Qinshui County. Douzhuang Ancient Architecture Complex reflects Ming-Qing craft in Jincheng City and Qinshui County.
 
 ## Features
 Douzhuang Ancient Architecture Complex connects Fortresses practice with Qinshui County. Protecting Douzhuang Ancient Architecture Complex shapes Qinshui County and Jincheng City.

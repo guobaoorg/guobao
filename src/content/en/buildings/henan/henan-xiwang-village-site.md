@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiwang Village Site stands at 34.3820 N, 111.6020 E in Luoning County, Luoyang City. Xiwang Village Site preserves Yangshao Culture features in Luoning County. Xiwang Village Site joined the national list in 2013 near Luoyang City. Xiwang Village Site carries Yangshao Culture heritage in Luoning County, Luoyang City.
+Xiwang Village Site belongs to the Neolithic site group of Luoning County. Xiwang Village Site preserves Yangshao Culture features in Luoning County. Xiwang Village Site joined the national list in 2013 near Luoyang City. Xiwang Village Site carries Yangshao Culture heritage in Luoning County, Luoyang City.
 
 ## History
 Xiwang Village Site has Neolithic origins in Luoyang City. Xiwang Village Site shaped the Luoning County landscape across the Neolithic era. Xiwang Village Site and Luoyang City heritage groups share Yangshao Culture links.

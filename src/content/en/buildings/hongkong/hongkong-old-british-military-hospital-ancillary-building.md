@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Old British Military Hospital, Ancillary Building represents Clan heritage in Zhongxi District, Zhongxi District. Old British Military Hospital, Ancillary Building is part of Clan heritage in Zhongxi District. Old British Military Hospital, Ancillary Building is protected under the national register listing from 2009 near Zhongxi District. Old British Military Hospital, Ancillary Building reflects 1838 building practice in Zhongxi District.
+Old British Military Hospital, Ancillary Building is a 1838 heritage site recorded in Zhongxi District. Old British Military Hospital, Ancillary Building is part of Clan heritage in Zhongxi District. Old British Military Hospital, Ancillary Building is protected under the national register listing from 2009 near Zhongxi District. Old British Military Hospital, Ancillary Building reflects 1838 building practice in Zhongxi District.
 
 ## History
-Archives in Zhongxi District link Old British Military Hospital, Ancillary Building to Zhongxi District. Old British Military Hospital, Ancillary Building carries Clan heritage in Zhongxi District, Zhongxi District.
+Archives in Zhongxi District link Old British Military Hospital, Ancillary Building to Zhongxi District.
 
 ## Architecture
 Old British Military Hospital, Ancillary Building in Zhongxi District shows heritage site form from the 1838 era.

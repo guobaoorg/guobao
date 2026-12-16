@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shirengou Site is a Paleolithic site in Helong City, Yanbian Korean Autonomous Prefecture, Jilin Province. Shirengou Site lies in Jilin Province, within Yanbian Korean Autonomous Prefecture and Helong City. Shirengou Site joined the national list in 2013 near Yanbian Korean Autonomous Prefecture. Shirengou Site and Yanbian Korean Autonomous Prefecture heritage groups share Ancient Site links.
+Shirengou Site represents Ancient Site heritage in Helong City, Yanbian Korean Autonomous Prefecture. Shirengou Site lies in Jilin Province, within Yanbian Korean Autonomous Prefecture and Helong City. Shirengou Site joined the national list in 2013 near Yanbian Korean Autonomous Prefecture. Shirengou Site and Yanbian Korean Autonomous Prefecture heritage groups share Ancient Site links.
 
 ## History
 Archives in Yanbian Korean Autonomous Prefecture link Shirengou Site to Helong City. Shirengou Site shaped the Helong City landscape across the Paleolithic era.

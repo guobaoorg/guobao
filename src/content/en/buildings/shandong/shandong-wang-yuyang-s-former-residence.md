@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wang Yuyang's Former Residence stands at 36.9508 N, 117.9380 E in Huantai County, Zibo City. Wang Yuyang's Former Residence belongs to the Republic building group of Huantai County. Wang Yuyang's Former Residence joined the national list in 2019 near Zibo City. Wang Yuyang's Former Residence lies within Shandong Province at 36.9508 N, 117.9380 E.
+Wang Yuyang's Former Residence belongs to the Republic building group of Huantai County. Wang Yuyang's Former Residence is part of Celebrity Former heritage in Zibo City. Wang Yuyang's Former Residence joined the national list in 2019 near Zibo City. Wang Yuyang's Former Residence belongs to the Republic building heritage of Shandong Province.
 
 ## History
 Wang Yuyang's Former Residence in Huantai County spans the Republic era. Wang Yuyang's Former Residence keeps Celebrity Former traditions near Zibo City. Wang Yuyang's Former Residence carries Celebrity Former heritage in Huantai County, Zibo City.

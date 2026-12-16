@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Donghuali Ancient Architecture Complex is a Republic building in Shunde District, Foshan City, Guangdong Province. Donghuali Ancient Architecture Complex belongs to the Republic building group of Shunde District. Donghuali Ancient Architecture Complex joined the national list in 2001 near Foshan City. Donghuali Ancient Architecture Complex lies within Guangdong Province at 22.8074 N, 113.1181 E. Records for Donghuali Ancient Architecture Complex place it in Shunde District, Foshan City.
+Donghuali Ancient Architecture Complex represents Residence heritage in Shunde District, Foshan City. Donghuali Ancient Architecture Complex belongs to the Republic building group of Shunde District. Donghuali Ancient Architecture Complex joined the national list in 2001 near Foshan City. Donghuali Ancient Architecture Complex belongs to the Republic building heritage of Guangdong Province. Records for Donghuali Ancient Architecture Complex place it in Shunde District, Foshan City.
 
 ## History
 Donghuali Ancient Architecture Complex reflects Republic life in Shunde District. Local records place Donghuali Ancient Architecture Complex within Shunde District history. Donghuali Ancient Architecture Complex grew alongside Foshan City and Shunde District. Donghuali Ancient Architecture Complex and Foshan City heritage groups share Residence links. Donghuali Ancient Architecture Complex reflects Republic building practice in Shunde District.

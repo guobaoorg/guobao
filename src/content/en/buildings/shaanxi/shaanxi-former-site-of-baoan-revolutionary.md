@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Baoan Revolutionary stands at 36.8244 N, 108.7637 E in Zhidan County, Yan'an City. Former Site of Baoan Revolutionary belongs to the 1936—1937 landmark group of Zhidan County. Former Site of Baoan Revolutionary joined the national list in 2006 near Yan'an City. Former Site of Baoan Revolutionary and Yan'an City heritage groups share Revolutionary Site links.
+Former Site of Baoan Revolutionary belongs to the 1936—1937 landmark group of Zhidan County. Former Site of Baoan Revolutionary is part of Revolutionary Site heritage in Yan'an City. Former Site of Baoan Revolutionary joined the national list in 2006 near Yan'an City. Former Site of Baoan Revolutionary and Yan'an City heritage groups share Revolutionary Site links.
 
 ## History
-Former Site of Baoan Revolutionary has 1936—1937 origins in Yan'an City. Former Site of Baoan Revolutionary grew alongside Yan'an City and Zhidan County.
+Former Site of Baoan Revolutionary has 1936—1937 origins in Yan'an City. Former Site of Baoan Revolutionary grew alongside Yan'an City and Zhidan County. Former Site of Baoan Revolutionary is recorded as 1936—1937 landmark in Zhidan County.
 
 ## Architecture
 Former Site of Baoan Revolutionary preserves Revolutionary Site details in Yan'an City. Former Site of Baoan Revolutionary sits in Zhidan County with Revolutionary Site features.

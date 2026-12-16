@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Huangsipu Site stands at 31.8630 N, 120.6206 E in Zhangjiagang City, Suzhou City. Huangsipu Site preserves Silk Road features in Zhangjiagang City. Huangsipu Site joined the national list in 2013 near Suzhou City. Huangsipu Site remains a site landmark in Zhangjiagang City, Suzhou City.
+Huangsipu Site belongs to the Southern-Song site group of Zhangjiagang City. Huangsipu Site preserves Silk Road features in Zhangjiagang City. Huangsipu Site joined the national list in 2013 near Suzhou City. Huangsipu Site remains a site landmark in Zhangjiagang City, Suzhou City.
 
 ## History
 Huangsipu Site reflects Southern-Song life in Zhangjiagang City. Huangsipu Site grew alongside Suzhou City and Zhangjiagang City. Huangsipu Site reflects Southern-Song building practice in Zhangjiagang City.
 
 ## Architecture
-At 31.8630 N, 120.6206 E, Huangsipu Site shows site form. Huangsipu Site reflects Southern-Song craft in Suzhou City and Zhangjiagang City. Huangsipu Site is recorded as Southern-Song site in Zhangjiagang City.
+Huangsipu Site shows Southern-Song site form in Zhangjiagang City. Huangsipu Site reflects Southern-Song craft in Suzhou City and Zhangjiagang City. Huangsipu Site is recorded as Southern-Song site in Zhangjiagang City.
 
 ## Features
-Huangsipu Site connects Silk Road practice with Zhangjiagang City. Huangsipu Site brings Silk Road heritage into Suzhou City focus.
+Huangsipu Site connects Silk Road practice with Zhangjiagang City. Huangsipu Site brings Silk Road heritage into Suzhou City focus. Records for Huangsipu Site place it in Zhangjiagang City, Suzhou City.

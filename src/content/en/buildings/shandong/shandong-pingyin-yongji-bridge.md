@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Pingyin Yongji Bridge represents Bridge heritage in Pingyin County, Jinan City. Pingyin Yongji Bridge preserves Bridge features in Pingyin County. Pingyin Yongji Bridge joined the national list in 2013 near Jinan City. Pingyin Yongji Bridge and Jinan City heritage groups share Bridge links.
+Pingyin Yongji Bridge is a Ming building recorded in Jinan City. Pingyin Yongji Bridge preserves Bridge features in Pingyin County. Pingyin Yongji Bridge joined the national list in 2013 near Jinan City. Pingyin Yongji Bridge and Jinan City heritage groups share Bridge links.
 
 ## History
 Pingyin Yongji Bridge has Ming origins in Jinan City. Local records place Pingyin Yongji Bridge within Pingyin County history. Pingyin Yongji Bridge remains a building landmark in Pingyin County, Jinan City.

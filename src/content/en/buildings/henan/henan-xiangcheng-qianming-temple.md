@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiangcheng Qianming Temple represents Chinese Buddhism heritage in Xiangcheng County, Xuchang City. Xiangcheng Qianming Temple is associated with Chinese Buddhism in Xiangcheng County. Xiangcheng Qianming Temple joined the national list in 2013 near Xuchang City. Xiangcheng Qianming Temple and Xuchang City heritage groups share Chinese Buddhism links.
+Xiangcheng Qianming Temple is a Ming-Qing building recorded in Xuchang City. Xiangcheng Qianming Temple is associated with Chinese Buddhism in Xiangcheng County. Xiangcheng Qianming Temple joined the national list in 2013 near Xuchang City. Xiangcheng Qianming Temple and Xuchang City heritage groups share Chinese Buddhism links.
 
 ## History
 Xiangcheng Qianming Temple in Xiangcheng County spans the Ming-Qing era. Local records place Xiangcheng Qianming Temple within Xiangcheng County history. Xiangcheng Qianming Temple carries Chinese Buddhism heritage in Xiangcheng County, Xuchang City.

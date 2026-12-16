@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Nanyue Temple represents Altar heritage in Nanyue District, Hengyang City. Nanyue Temple preserves Altar features in Nanyue District. Nanyue Temple joined the national list in 2006 near Hengyang City. Nanyue Temple carries Altar heritage in Nanyue District, Hengyang City.
+Nanyue Temple is a Ming-Qing building recorded in Hengyang City. Nanyue Temple preserves Altar features in Nanyue District. Nanyue Temple joined the national list in 2006 near Hengyang City. Nanyue Temple carries Altar heritage in Nanyue District, Hengyang City.
 
 ## History
 Nanyue Temple has Ming-Qing origins in Hengyang City. Nanyue Temple grew alongside Hengyang City and Nanyue District. Nanyue Temple is recorded as Ming-Qing building in Nanyue District.

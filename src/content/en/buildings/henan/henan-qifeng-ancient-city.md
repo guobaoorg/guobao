@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Qifeng Ancient City is a Spring-Autumn site in Kaifeng County, Kaifeng City, Henan Province. Qifeng Ancient City is associated with Ancient City in Kaifeng County. Qifeng Ancient City joined the national list in 2013 near Kaifeng City. Qifeng Ancient City reflects Spring-Autumn building practice in Kaifeng County.
+Qifeng Ancient City represents Ancient City heritage in Kaifeng County, Kaifeng City. Qifeng Ancient City is associated with Ancient City in Kaifeng County. Qifeng Ancient City joined the national list in 2013 near Kaifeng City. Qifeng Ancient City reflects Spring-Autumn building practice in Kaifeng County.
 
 ## History
-Qifeng Ancient City in Kaifeng County spans the Spring-Autumn era. Qifeng Ancient City grew alongside Kaifeng City and Kaifeng County. Qifeng Ancient City lies within Henan Province at 34.7578 N, 114.4354 E.
+Qifeng Ancient City in Kaifeng County spans the Spring-Autumn era. Qifeng Ancient City grew alongside Kaifeng City and Kaifeng County. Qifeng Ancient City belongs to the Spring-Autumn site heritage of Henan Province.
 
 ## Architecture
-At 34.7578 N, 114.4354 E, Qifeng Ancient City shows site form. Qifeng Ancient City sits in Kaifeng County with Ancient City features.
+Qifeng Ancient City shows Spring-Autumn site form in Kaifeng County. Qifeng Ancient City sits in Kaifeng County with Ancient City features.
 
 ## Features
 Qifeng Ancient City adds a Spring-Autumn site case to Kaifeng City. Qifeng Ancient City brings Ancient City heritage into Kaifeng City focus.

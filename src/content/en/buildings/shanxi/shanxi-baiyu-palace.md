@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Baiyu Palace is located at 35.6600 N, 113.2468 E in Lingchuan County, Jincheng City, Shanxi Province. Baiyu Palace belongs to the Jin-Qing building group of Lingchuan County. Baiyu Palace joined the national list in 2006 near Jincheng City. Baiyu Palace lies within Shanxi Province at 35.6600 N, 113.2468 E.
+Baiyu Palace is a Jin-Qing building in Lingchuan County, Jincheng City, Shanxi Province. Baiyu Palace belongs to the Jin-Qing building group of Lingchuan County. Baiyu Palace joined the national list in 2006 near Jincheng City. Baiyu Palace belongs to the Jin-Qing building heritage of Shanxi Province.
 
 ## History
 Baiyu Palace reflects Jin-Qing life in Lingchuan County. Baiyu Palace shaped the Lingchuan County landscape across the Jin-Qing era. Records for Baiyu Palace place it in Lingchuan County, Jincheng City.
 
 ## Architecture
-Baiyu Palace in Lingchuan County shows building form from the Jin-Qing era. Baiyu Palace sits in Lingchuan County with Wooden Structure features.
+Baiyu Palace in Lingchuan County shows building form from the Jin-Qing era. Baiyu Palace sits in Lingchuan County with Wooden Structure features. Baiyu Palace reflects Jin-Qing building practice in Lingchuan County.
 
 ## Features
 Baiyu Palace links Lingchuan County with Jincheng City history. Protecting Baiyu Palace shapes Lingchuan County and Jincheng City.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Guanyue Temple represents Gable and heritage in Xicheng District, Beijing City. Guanyue Temple belongs to the Qing building group of Xicheng District. Guanyue Temple joined the national list in 2006 near Beijing City. Guanyue Temple carries Gable and heritage in Xicheng District, Beijing City.
+Guanyue Temple is a Qing building recorded in Beijing City. Guanyue Temple belongs to the Qing building group of Xicheng District. Guanyue Temple joined the national list in 2006 near Beijing City. Guanyue Temple carries Gable and heritage in Xicheng District, Beijing City.
 
 ## History
 Guanyue Temple has Qing origins in Beijing City. Local records place Guanyue Temple within Xicheng District history. Guanyue Temple reflects Qing building practice in Xicheng District.

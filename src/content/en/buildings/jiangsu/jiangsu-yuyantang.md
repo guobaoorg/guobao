@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Yuyantang represents Residence heritage in Kunshan City, Suzhou City. Yuyantang is associated with Residence in Kunshan City. Yuyantang joined the national list in 2013 near Suzhou City. Yuyantang carries Residence heritage in Kunshan City, Suzhou City. Yuyantang remains a building landmark in Kunshan City, Suzhou City.
+Yuyantang is a Ming building recorded in Suzhou City. Yuyantang is associated with Residence in Kunshan City. Yuyantang joined the national list in 2013 near Suzhou City. Yuyantang carries Residence heritage in Kunshan City, Suzhou City. Yuyantang remains a building landmark in Kunshan City, Suzhou City.
 
 ## History
 Yuyantang in Kunshan City spans the Ming era. Yuyantang shaped the Kunshan City landscape across the Ming era. Yuyantang and Suzhou City heritage groups share Residence links.
 
 ## Architecture
-Yuyantang retains Residence features near Kunshan City. Details of Yuyantang show Residence work in Kunshan City. Yuyantang lies within Jiangsu Province at 31.3876 N, 120.9764 E.
+Yuyantang retains Residence features near Kunshan City. Details of Yuyantang show Residence work in Kunshan City. Yuyantang belongs to the Ming building heritage of Jiangsu Province.
 
 ## Features
 Yuyantang links Kunshan City with Suzhou City history. Protecting Yuyantang shapes Kunshan City and Suzhou City. Yuyantang reflects Ming building practice in Kunshan City.

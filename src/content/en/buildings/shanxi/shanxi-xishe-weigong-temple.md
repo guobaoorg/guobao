@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xishe Weigong Temple represents Overhanging Gable heritage in Pingshun County, Changzhi City. Xishe Weigong Temple lies in Shanxi Province, within Changzhi City and Pingshun County. Xishe Weigong Temple joined the national list in 2019 near Changzhi City. Xishe Weigong Temple lies within Shanxi Province at 36.2000 N, 113.4293 E.
+Xishe Weigong Temple is a Yuan-Qing building recorded in Changzhi City. Xishe Weigong Temple lies in Shanxi Province, within Changzhi City and Pingshun County. Xishe Weigong Temple joined the national list in 2019 near Changzhi City. Xishe Weigong Temple belongs to the Yuan-Qing building heritage of Shanxi Province.
 
 ## History
 Archives in Changzhi City link Xishe Weigong Temple to Pingshun County. Xishe Weigong Temple grew alongside Changzhi City and Pingshun County. Xishe Weigong Temple remains a building landmark in Pingshun County, Changzhi City.

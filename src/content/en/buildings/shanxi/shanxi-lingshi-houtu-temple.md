@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Lingshi Houtu Temple represents Gable and heritage in Lingshi County, Jinzhong City. Lingshi Houtu Temple is part of Gable and heritage in Jinzhong City. Lingshi Houtu Temple joined the national list in 2006 near Jinzhong City. Lingshi Houtu Temple remains a building landmark in Lingshi County, Jinzhong City.
+Lingshi Houtu Temple is a Yuan building recorded in Jinzhong City. Lingshi Houtu Temple is part of Gable and heritage in Jinzhong City. Lingshi Houtu Temple joined the national list in 2006 near Jinzhong City. Lingshi Houtu Temple remains a building landmark in Lingshi County, Jinzhong City.
 
 ## History
 Records in Jinzhong City document Lingshi Houtu Temple and Lingshi County history. Local records place Lingshi Houtu Temple within Lingshi County history. Lingshi Houtu Temple carries Gable and heritage in Lingshi County, Jinzhong City.

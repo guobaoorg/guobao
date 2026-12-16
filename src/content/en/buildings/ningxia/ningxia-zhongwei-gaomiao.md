@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhongwei Gaomiao is located at 37.5182 N, 105.1853 E in Shapotou District, Zhongwei City, Ningxia Hui Autonomous Region. Zhongwei Gaomiao is part of Taoist Architecture heritage in Zhongwei City. Zhongwei Gaomiao joined the national list in 2013 near Zhongwei City. Zhongwei Gaomiao lies within Ningxia Hui Autonomous Region at 37.5182 N, 105.1853 E.
+Zhongwei Gaomiao is a Republic building in Shapotou District, Zhongwei City, Ningxia Hui Autonomous Region. Zhongwei Gaomiao is part of Taoist Architecture heritage in Zhongwei City. Zhongwei Gaomiao joined the national list in 2013 near Zhongwei City. Zhongwei Gaomiao belongs to the Republic building heritage of Ningxia Hui Autonomous Region.
 
 ## History
 Records in Zhongwei City document Zhongwei Gaomiao and Shapotou District history. Zhongwei Gaomiao keeps Taoist Architecture traditions near Zhongwei City. Zhongwei Gaomiao is recorded as Republic building in Shapotou District.

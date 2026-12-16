@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Jingyun Palace Jade Emperor Hall represents Taoist Architecture heritage in Jiang County, Yuncheng City. Jingyun Palace Jade Emperor Hall preserves Taoist Architecture features in Jiang County. Jingyun Palace Jade Emperor Hall joined the national list in 2006 near Yuncheng City. Jingyun Palace Jade Emperor Hall and Yuncheng City heritage groups share Taoist Architecture links.
+Jingyun Palace Jade Emperor Hall is a Yuan building recorded in Yuncheng City. Jingyun Palace Jade Emperor Hall preserves Taoist Architecture features in Jiang County. Jingyun Palace Jade Emperor Hall joined the national list in 2006 near Yuncheng City. Jingyun Palace Jade Emperor Hall and Yuncheng City heritage groups share Taoist Architecture links.
 
 ## History
 Records in Yuncheng City document Jingyun Palace Jade Emperor Hall and Jiang County history. Jingyun Palace Jade Emperor Hall remains a building landmark in Jiang County, Yuncheng City.
 
 ## Architecture
-At 35.4932 N, 111.6322 E, Jingyun Palace Jade Emperor Hall shows building form. Jingyun Palace Jade Emperor Hall is recorded as Yuan building in Jiang County.
+Jingyun Palace Jade Emperor Hall shows Yuan building form in Jiang County. Jingyun Palace Jade Emperor Hall combines Taoist Architecture with Yuan building work in Jiang County.
 
 ## Features
 Jingyun Palace Jade Emperor Hall gives Jiang County a Yuan reference within Yuncheng City.

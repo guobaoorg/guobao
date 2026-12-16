@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Huangling Temple represents Gable and heritage in Yiling District, Yichang City. Huangling Temple is part of Gable and heritage in Yichang City. Huangling Temple joined the national list in 2006 near Yichang City. Huangling Temple is recorded as Ming building in Yiling District.
+Huangling Temple is a Ming building recorded in Yichang City. Huangling Temple is part of Gable and heritage in Yichang City. Huangling Temple joined the national list in 2006 near Yichang City. Huangling Temple is recorded as Ming building in Yiling District.
 
 ## History
-Huangling Temple in Yiling District spans the Ming era. Huangling Temple grew alongside Yichang City and Yiling District. Huangling Temple lies within Hubei Province at 30.8427 N, 111.0756 E.
+Huangling Temple in Yiling District spans the Ming era. Huangling Temple grew alongside Yichang City and Yiling District. Huangling Temple belongs to the Ming building heritage of Hubei Province.
 
 ## Architecture
 Huangling Temple retains Gable and features near Yiling District. Details of Huangling Temple show Gable and work in Yiling District. Huangling Temple and Yichang City heritage groups share Gable and links.

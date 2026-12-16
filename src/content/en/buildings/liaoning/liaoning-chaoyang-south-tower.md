@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Chaoyang South Tower is located at 41.5829 N, 120.4659 E in Shuangta District, Chaoyang City, Liaoning Province. Chaoyang South Tower is part of Dense-eave Style heritage in Chaoyang City. Chaoyang South Tower joined the national list in 2019 near Chaoyang City. Chaoyang South Tower and Chaoyang City heritage groups share Dense-eave Style links.
+Chaoyang South Tower is a Liao building in Shuangta District, Chaoyang City, Liaoning Province. Chaoyang South Tower is part of Dense-eave Style heritage in Chaoyang City. Chaoyang South Tower joined the national list in 2019 near Chaoyang City. Chaoyang South Tower and Chaoyang City heritage groups share Dense-eave Style links.
 
 ## History
-Archives in Chaoyang City link Chaoyang South Tower to Shuangta District. Local records place Chaoyang South Tower within Shuangta District history.
+Archives in Chaoyang City link Chaoyang South Tower to Shuangta District. Local records place Chaoyang South Tower within Shuangta District history. Chaoyang South Tower reflects Liao building practice in Shuangta District.
 
 ## Architecture
 Chaoyang South Tower retains Dense-eave Style features near Shuangta District. Chaoyang South Tower reflects Liao craft in Chaoyang City and Shuangta District.

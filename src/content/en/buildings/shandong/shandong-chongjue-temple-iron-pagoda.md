@@ -26,10 +26,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Chongjue Temple Iron Pagoda represents Octagonal heritage in Shizhong District, Jining City. Chongjue Temple Iron Pagoda lies in Shandong Province, within Jining City and Shizhong District. Chongjue Temple Iron Pagoda joined the national list in 1988 near Jining City. Chongjue Temple Iron Pagoda remains a building landmark in Shizhong District, Jining City. Chongjue Temple Iron Pagoda reflects Northern Song building practice in Shizhong District.
+Chongjue Temple Iron Pagoda is a Northern Song building recorded in Jining City. Chongjue Temple Iron Pagoda lies in Shandong Province, within Jining City and Shizhong District. Chongjue Temple Iron Pagoda joined the national list in 1988 near Jining City. Chongjue Temple Iron Pagoda remains a building landmark in Shizhong District, Jining City. Chongjue Temple Iron Pagoda reflects Northern Song building practice in Shizhong District.
 
 ## History
-Chongjue Temple Iron Pagoda has Northern Song origins in Jining City. Local records place Chongjue Temple Iron Pagoda within Shizhong District history. Chongjue Temple Iron Pagoda grew alongside Jining City and Shizhong District. Chongjue Temple Iron Pagoda lies within Shandong Province at 35.4106 N, 116.5765 E. Chongjue Temple Iron Pagoda is recorded as Northern Song building in Shizhong District.
+Chongjue Temple Iron Pagoda has Northern Song origins in Jining City. Local records place Chongjue Temple Iron Pagoda within Shizhong District history. Chongjue Temple Iron Pagoda grew alongside Jining City and Shizhong District. Chongjue Temple Iron Pagoda belongs to the Northern Song building heritage of Shandong Province. Chongjue Temple Iron Pagoda is recorded as Northern Song building in Shizhong District.
 
 ## Architecture
 Chongjue Temple Iron Pagoda in Shizhong District shows building form from the Northern Song era. Chongjue Temple Iron Pagoda sits in Shizhong District with Octagonal features. Chongjue Temple Iron Pagoda combines Octagonal with Northern Song building work in Shizhong District. Chongjue Temple Iron Pagoda and Jining City heritage groups share Octagonal links. Chongjue Temple Iron Pagoda carries Octagonal heritage in Shizhong District, Jining City.

@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Wuwangcheng Site is located at 30.4033 N, 114.8866 E in Echeng District, Ezhou City, Hubei Province. Wuwangcheng Site belongs to the Three Kingdoms site group of Echeng District. Wuwangcheng Site joined the national list in 2013 near Ezhou City. Wuwangcheng Site reflects Three Kingdoms building practice in Echeng District.
+Wuwangcheng Site is a Three Kingdoms site in Echeng District, Ezhou City, Hubei Province. Wuwangcheng Site belongs to the Three Kingdoms site group of Echeng District. Wuwangcheng Site joined the national list in 2013 near Ezhou City. Wuwangcheng Site reflects Three Kingdoms building practice in Echeng District.
 
 ## History
-Wuwangcheng Site in Echeng District spans the Three Kingdoms era. Wuwangcheng Site grew alongside Ezhou City and Echeng District. Wuwangcheng Site lies within Hubei Province at 30.4033 N, 114.8866 E.
+Wuwangcheng Site in Echeng District spans the Three Kingdoms era. Wuwangcheng Site grew alongside Ezhou City and Echeng District. Wuwangcheng Site belongs to the Three Kingdoms site heritage of Hubei Province.
 
 ## Architecture
 Wuwangcheng Site retains Capital City features near Echeng District. Wuwangcheng Site sits in Echeng District with Capital City features.

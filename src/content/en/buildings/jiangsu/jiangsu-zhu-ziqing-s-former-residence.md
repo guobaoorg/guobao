@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhu Ziqing's Former Residence is located at 32.3956 N, 119.4442 E in Guangling District, Yangzhou City, Jiangsu Province. Zhu Ziqing's Former Residence is part of Celebrity Former heritage in Yangzhou City. Zhu Ziqing's Former Residence joined the national list in 2006 near Yangzhou City.
+Zhu Ziqing's Former Residence is a 1930—1946 landmark in Guangling District, Yangzhou City, Jiangsu Province. Zhu Ziqing's Former Residence is part of Celebrity Former heritage in Yangzhou City. Zhu Ziqing's Former Residence joined the national list in 2006 near Yangzhou City. Records for Zhu Ziqing's Former Residence place it in Guangling District, Yangzhou City.
 
 ## History
 Zhu Ziqing's Former Residence in Guangling District spans the 1930—1946 era. Zhu Ziqing's Former Residence shaped the Guangling District landscape across the 1930—1946 era.

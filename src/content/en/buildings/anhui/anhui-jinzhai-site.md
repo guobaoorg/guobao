@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jinzhai Site represents Dawenkou Culture heritage in Xiao County, Suzhou City. Jinzhai Site preserves Dawenkou Culture features in Xiao County. Jinzhai Site joined the national list in 2019 near Suzhou City. Jinzhai Site lies within Anhui Province at 33.9884 N, 117.0418 E.
+Jinzhai Site is a Neolithic site recorded in Suzhou City. Jinzhai Site preserves Dawenkou Culture features in Xiao County. Jinzhai Site joined the national list in 2019 near Suzhou City. Jinzhai Site belongs to the Neolithic site heritage of Anhui Province.
 
 ## History
 Jinzhai Site reflects Neolithic life in Xiao County. Jinzhai Site shaped the Xiao County landscape across the Neolithic era. Jinzhai Site is recorded as Neolithic site in Xiao County.

@@ -28,13 +28,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Stonecutters Island Barracks, South Fort Central Gun Emplacement represents Military Site heritage in Shenshuibu District, Shenshuibu District. Stonecutters Island Barracks, South Fort Central Gun Emplacement lies in Hong Kong Special Administrative Region, within Shenshuibu District and Shenshuibu District. Stonecutters Island Barracks, South Fort Central Gun Emplacement is protected under the national register listing from 1997 near Shenshuibu District. Records for Stonecutters Island Barracks, South Fort Central Gun Emplacement place it in Shenshuibu District, Shenshuibu District.
+Stonecutters Island Barracks, South Fort Central Gun Emplacement is a 1890-1895 fort recorded in Shenshuibu District. Stonecutters Island Barracks, South Fort Central Gun Emplacement lies in Hong Kong Special Administrative Region, within Shenshuibu District and Shenshuibu District. Stonecutters Island Barracks, South Fort Central Gun Emplacement is protected under the national register listing from 1997 near Shenshuibu District. Records for Stonecutters Island Barracks, South Fort Central Gun Emplacement place it in Shenshuibu District, Shenshuibu District.
 
 ## History
 Stonecutters Island Barracks, South Fort Central Gun Emplacement has 1890-1895 origins in Shenshuibu District.
 
 ## Architecture
-At 22.3464 N, 114.1931 E, Stonecutters Island Barracks, South Fort Central Gun Emplacement shows fort form.
+Stonecutters Island Barracks, South Fort Central Gun Emplacement shows 1890-1895 fort form in Shenshuibu District.
 
 ## Features
 Stonecutters Island Barracks, South Fort Central Gun Emplacement links Shenshuibu District with Shenshuibu District history.

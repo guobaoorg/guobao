@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Arzhyatkok Stone Enclosure and Stone Pile Tomb Complex represents Stone Tombs heritage in Wenquan County, Bortala Mongolian Autonomous Prefecture. Arzhyatkok Stone Enclosure and Stone Pile Tomb Complex is associated with Stone Tombs in Wenquan County. Arzhyatkok Stone Enclosure and Stone Pile Tomb Complex joined the national list in 2013 near Bortala Mongolian Autonomous Prefecture. Records for Arzhyatkok Stone Enclosure and Stone Pile Tomb Complex place it in Wenquan County, Bortala Mongolian Autonomous Prefecture.
+Arzhyatkok Stone Enclosure and Stone Pile Tomb Complex is a Spring-Warring tomb recorded in Bortala Mongolian Autonomous Prefecture. Arzhyatkok Stone Enclosure and Stone Pile Tomb Complex is associated with Stone Tombs in Wenquan County. Arzhyatkok Stone Enclosure and Stone Pile Tomb Complex joined the national list in 2013 near Bortala Mongolian Autonomous Prefecture. Records for Arzhyatkok Stone Enclosure and Stone Pile Tomb Complex place it in Wenquan County, Bortala Mongolian Autonomous Prefecture.
 
 ## History
 Archives in Bortala Mongolian Autonomous Prefecture link Arzhyatkok Stone Enclosure and Stone Pile Tomb Complex to Wenquan County.

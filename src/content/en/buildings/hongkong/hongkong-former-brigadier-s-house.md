@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Brigadier's House stands at 22.2960 N, 114.1561 E in Zhongxi District, Zhongxi District. Former Brigadier's House belongs to the 1918 house group of Zhongxi District. Former Brigadier's House is protected under the national register listing from 2009 near Zhongxi District. Former Brigadier's House lies within Hong Kong Special Administrative Region at 22.2960 N, 114.1561 E.
+Former Brigadier's House belongs to the 1918 house group of Zhongxi District. Former Brigadier's House is part of Gate Towers heritage in Zhongxi District. Former Brigadier's House is protected under the national register listing from 2009 near Zhongxi District. Former Brigadier's House belongs to the 1918 house heritage of Hong Kong Special Administrative Region.
 
 ## History
 Records in Zhongxi District document Former Brigadier's House and Zhongxi District history. Former Brigadier's House keeps Gate Towers traditions near Zhongxi District. Former Brigadier's House is recorded as 1918 house in Zhongxi District.

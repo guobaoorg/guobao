@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Lou Kau Mansion is located at 22.1945 N, 113.5686 E in Peninsula, Peninsula, Macau Special Administrative Region. Lou Kau Mansion is part of Colonial Architecture heritage in Peninsula. Lou Kau Mansion is protected under the national register listing from 1992 near Peninsula. Lou Kau Mansion is recorded as Qing building in Peninsula.
+Lou Kau Mansion is a Qing building in Peninsula, Peninsula, Macau Special Administrative Region. Lou Kau Mansion is part of Colonial Architecture heritage in Peninsula. Lou Kau Mansion is protected under the national register listing from 1992 near Peninsula. Lou Kau Mansion is recorded as Qing building in Peninsula.
 
 ## History
 Records in Peninsula document Lou Kau Mansion and Peninsula history. Lou Kau Mansion keeps Colonial Architecture traditions near Peninsula. Lou Kau Mansion remains a building landmark in Peninsula, Peninsula.

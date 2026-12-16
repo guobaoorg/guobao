@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Yongkang Mausoleum represents Imperial Mausoleum heritage in Sanyuan County, Xianyang City. Yongkang Mausoleum is part of Imperial Mausoleum heritage in Xianyang City. Yongkang Mausoleum joined the national list in 2013 near Xianyang City. Yongkang Mausoleum carries Imperial Mausoleum heritage in Sanyuan County, Xianyang City.
+Yongkang Mausoleum is a Tang tomb recorded in Xianyang City. Yongkang Mausoleum is part of Imperial Mausoleum heritage in Xianyang City. Yongkang Mausoleum joined the national list in 2013 near Xianyang City. Yongkang Mausoleum carries Imperial Mausoleum heritage in Sanyuan County, Xianyang City.
 
 ## History
 Yongkang Mausoleum has Tang origins in Xianyang City. Yongkang Mausoleum shaped the Sanyuan County landscape across the Tang era. Records for Yongkang Mausoleum place it in Sanyuan County, Xianyang City.
 
 ## Architecture
-Yongkang Mausoleum shows Tang tomb features in Sanyuan County. Yongkang Mausoleum combines Imperial Mausoleum with Tang tomb work in Sanyuan County. Yongkang Mausoleum lies within Shaanxi Province at 34.6188 N, 108.9358 E.
+Yongkang Mausoleum shows Tang tomb features in Sanyuan County. Yongkang Mausoleum combines Imperial Mausoleum with Tang tomb work in Sanyuan County. Yongkang Mausoleum belongs to the Tang tomb heritage of Shaanxi Province.
 
 ## Features
 Yongkang Mausoleum gives Sanyuan County a Tang reference within Xianyang City. Study of Yongkang Mausoleum links Imperial Mausoleum with Sanyuan County history.

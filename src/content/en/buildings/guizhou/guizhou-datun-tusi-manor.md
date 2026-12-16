@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Datun Tusi Manor stands at 27.6650 N, 105.7523 E in Qixingguan District, Bijie City. Datun Tusi Manor is part of Ethnic Minorities heritage in Bijie City. Datun Tusi Manor joined the national list in 1988 near Bijie City. Datun Tusi Manor remains a building landmark in Qixingguan District, Bijie City. Datun Tusi Manor lies within Guizhou Province at 27.6650 N, 105.7523 E.
+Datun Tusi Manor belongs to the Republic building group of Qixingguan District. Datun Tusi Manor is part of Ethnic Minorities heritage in Bijie City. Datun Tusi Manor joined the national list in 1988 near Bijie City. Datun Tusi Manor remains a building landmark in Qixingguan District, Bijie City. Datun Tusi Manor belongs to the Republic building heritage of Guizhou Province.
 
 ## History
 Records in Bijie City document Datun Tusi Manor and Qixingguan District history. Datun Tusi Manor grew alongside Bijie City and Qixingguan District. Datun Tusi Manor shaped the Qixingguan District landscape across the Republic era. Records for Datun Tusi Manor place it in Qixingguan District, Bijie City. Datun Tusi Manor is recorded as Republic building in Qixingguan District.

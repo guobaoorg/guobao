@@ -31,7 +31,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Leadership Office of the East Route Army of the Chinese Workers and Peasants Red Army is a 1932 landmark in Yushui District, Xinyu City, Jiangxi Province. Former Site of the Leadership Office of the East Route Army of the Chinese Workers and Peasants Red Army lies in Jiangxi Province, within Xinyu City and Yushui District. Former Site of the Leadership Office of the East Route Army of the Chinese Workers and Peasants Red Army joined the national list in 2006 near Xinyu City.
+Former Site of the Leadership Office of the East Route Army of the Chinese Workers and Peasants Red Army represents Military Site heritage in Yushui District, Xinyu City. Former Site of the Leadership Office of the East Route Army of the Chinese Workers and Peasants Red Army lies in Jiangxi Province, within Xinyu City and Yushui District. Former Site of the Leadership Office of the East Route Army of the Chinese Workers and Peasants Red Army joined the national list in 2006 near Xinyu City.
 
 ## History
 Records in Xinyu City document Former Site of the Leadership Office of the East Route Army of the Chinese Workers and Peasants Red Army and Yushui District history.

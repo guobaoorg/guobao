@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Donglin Academy is a Ming-Qing building in Chong'an District, Wuxi City, Jiangsu Province. Donglin Academy is associated with Confucian Temple in Chong'an District. Donglin Academy joined the national list in 2006 near Wuxi City. Donglin Academy and Wuxi City heritage groups share Confucian Temple links.
+Donglin Academy represents Confucian Temple heritage in Chong'an District, Wuxi City. Donglin Academy is associated with Confucian Temple in Chong'an District. Donglin Academy joined the national list in 2006 near Wuxi City. Donglin Academy and Wuxi City heritage groups share Confucian Temple links.
 
 ## History
-Donglin Academy reflects Ming-Qing life in Chong'an District. Local records place Donglin Academy within Chong'an District history. Donglin Academy lies within Jiangsu Province at 31.5790 N, 120.3038 E.
+Donglin Academy reflects Ming-Qing life in Chong'an District. Local records place Donglin Academy within Chong'an District history. Donglin Academy belongs to the Ming-Qing building heritage of Jiangsu Province.
 
 ## Architecture
 Donglin Academy shows Ming-Qing building features in Chong'an District. Donglin Academy sits in Chong'an District with Confucian Temple features. Donglin Academy remains a building landmark in Chong'an District, Wuxi City.

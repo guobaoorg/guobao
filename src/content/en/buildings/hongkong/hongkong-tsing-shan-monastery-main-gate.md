@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tsing Shan Monastery, Main Gate stands at 22.3764 N, 113.9722 E in Tunmen District, Tunmen District. Tsing Shan Monastery, Main Gate is part of Brick and heritage in Tunmen District. Tsing Shan Monastery, Main Gate is protected under the national register listing from 1985 near Tunmen District. Tsing Shan Monastery, Main Gate is recorded as 1863 temple in Tunmen District.
+Tsing Shan Monastery, Main Gate belongs to the 1863 temple group of Tunmen District. Tsing Shan Monastery, Main Gate is part of Brick and heritage in Tunmen District. Tsing Shan Monastery, Main Gate is protected under the national register listing from 1985 near Tunmen District. Tsing Shan Monastery, Main Gate is recorded as 1863 temple in Tunmen District.
 
 ## History
 Tsing Shan Monastery, Main Gate in Tunmen District spans the 1863 era. Tsing Shan Monastery, Main Gate keeps Brick and traditions near Tunmen District.

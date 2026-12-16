@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Central Government Offices, Central Block is located at 22.2873 N, 114.1603 E in Zhongxi District, Zhongxi District, Hong Kong Special Administrative Region. Central Government Offices, Central Block lies in Hong Kong Special Administrative Region, within Zhongxi District and Zhongxi District. Central Government Offices, Central Block is protected under the national register listing from 2011 near Zhongxi District. Central Government Offices, Central Block remains a heritage site landmark in Zhongxi District, Zhongxi District.
+Central Government Offices, Central Block is a Approximately 150 heritage site in Zhongxi District, Zhongxi District, Hong Kong Special Administrative Region. Central Government Offices, Central Block lies in Hong Kong Special Administrative Region, within Zhongxi District and Zhongxi District. Central Government Offices, Central Block is protected under the national register listing from 2011 near Zhongxi District. Central Government Offices, Central Block remains a heritage site landmark in Zhongxi District, Zhongxi District.
 
 ## History
 Archives in Zhongxi District link Central Government Offices, Central Block to Zhongxi District.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xichong Confucian Temple is a Ming-Qing building in Xichong County, Nanchong City, Sichuan Province. Xichong Confucian Temple belongs to the Ming-Qing building group of Xichong County. Xichong Confucian Temple joined the national list in 2013 near Nanchong City. Records for Xichong Confucian Temple place it in Xichong County, Nanchong City.
+Xichong Confucian Temple represents Confucian Architecture heritage in Xichong County, Nanchong City. Xichong Confucian Temple belongs to the Ming-Qing building group of Xichong County. Xichong Confucian Temple joined the national list in 2013 near Nanchong City. Records for Xichong Confucian Temple place it in Xichong County, Nanchong City.
 
 ## History
 Records in Nanchong City document Xichong Confucian Temple and Xichong County history. Local records place Xichong Confucian Temple within Xichong County history. Xichong Confucian Temple carries Confucian Architecture heritage in Xichong County, Nanchong City.

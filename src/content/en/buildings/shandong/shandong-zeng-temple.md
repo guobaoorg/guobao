@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Zeng Temple stands at 35.2565 N, 116.3133 E in Jiaxiang County, Jining City. Zeng Temple is part of Confucian Architecture heritage in Jining City. Zeng Temple joined the national list in 2006 near Jining City. Zeng Temple carries Confucian Architecture heritage in Jiaxiang County, Jining City.
+Zeng Temple belongs to the Ming-Qing building group of Jiaxiang County. Zeng Temple is part of Confucian Architecture heritage in Jining City. Zeng Temple joined the national list in 2006 near Jining City. Zeng Temple carries Confucian Architecture heritage in Jiaxiang County, Jining City.
 
 ## History
 Archives in Jining City link Zeng Temple to Jiaxiang County. Local records place Zeng Temple within Jiaxiang County history. Zeng Temple remains a building landmark in Jiaxiang County, Jining City.
 
 ## Architecture
-At 35.2565 N, 116.3133 E, Zeng Temple shows building form. Zeng Temple reflects Ming-Qing craft in Jining City and Jiaxiang County.
+Zeng Temple shows Ming-Qing building form in Jiaxiang County. Zeng Temple reflects Ming-Qing craft in Jining City and Jiaxiang County. Zeng Temple belongs to the Ming-Qing building heritage of Shandong Province.
 
 ## Features
 Zeng Temple gives Jiaxiang County a Ming-Qing reference within Jining City. Zeng Temple brings Confucian Architecture heritage into Jining City focus.

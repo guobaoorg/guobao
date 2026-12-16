@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yuquan Temple Main Hall is a Jin-Yuan building in Shexian County, Handan City, Hebei Province. Yuquan Temple Main Hall is associated with Gable and in Shexian County. Yuquan Temple Main Hall joined the national list in 2013 near Handan City. Yuquan Temple Main Hall remains a building landmark in Shexian County, Handan City.
+Yuquan Temple Main Hall represents Gable and heritage in Shexian County, Handan City. Yuquan Temple Main Hall is associated with Gable and in Shexian County. Yuquan Temple Main Hall joined the national list in 2013 near Handan City. Yuquan Temple Main Hall remains a building landmark in Shexian County, Handan City.
 
 ## History
 Archives in Handan City link Yuquan Temple Main Hall to Shexian County. Yuquan Temple Main Hall keeps Gable and traditions near Handan City. Yuquan Temple Main Hall reflects Jin-Yuan building practice in Shexian County.

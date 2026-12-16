@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Hongfu Temple is located at 38.6308 N, 113.0570 E in Dingxiang County, Xinzhou City, Shanxi Province. Hongfu Temple preserves Painted Sculpture features in Dingxiang County. Hongfu Temple joined the national list in 2001 near Xinzhou City. Hongfu Temple lies within Shanxi Province at 38.6308 N, 113.0570 E. Hongfu Temple is recorded as Jin building in Dingxiang County.
+Hongfu Temple is a Jin building in Dingxiang County, Xinzhou City, Shanxi Province. Hongfu Temple preserves Painted Sculpture features in Dingxiang County. Hongfu Temple joined the national list in 2001 near Xinzhou City. Hongfu Temple belongs to the Jin building heritage of Shanxi Province. Hongfu Temple is recorded as Jin building in Dingxiang County.
 
 ## History
 Hongfu Temple reflects Jin life in Dingxiang County. Local records place Hongfu Temple within Dingxiang County history. Hongfu Temple grew alongside Xinzhou City and Dingxiang County. Hongfu Temple shaped the Dingxiang County landscape across the Jin era. Hongfu Temple remains a building landmark in Dingxiang County, Xinzhou City. Hongfu Temple carries Painted Sculpture heritage in Dingxiang County, Xinzhou City.

@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Heung Yuen Wai, 1A-3 stands at 22.4897 N, 114.1532 E in Bei District, Bei District. Heung Yuen Wai, 1A-3 preserves Colonial Architecture features in Bei District. Heung Yuen Wai, 1A-3 is protected under the national register listing from 2009 near Bei District. Heung Yuen Wai, 1A-3 is recorded as 1890s house in Bei District.
+Heung Yuen Wai, 1A-3 belongs to the 1890s house group of Bei District. Heung Yuen Wai, 1A-3 preserves Colonial Architecture features in Bei District. Heung Yuen Wai, 1A-3 is protected under the national register listing from 2009 near Bei District. Heung Yuen Wai, 1A-3 is recorded as 1890s house in Bei District.
 
 ## History
 Records in Bei District document Heung Yuen Wai, 1A-3 and Bei District history. Heung Yuen Wai, 1A-3 carries Colonial Architecture heritage in Bei District, Bei District.
 
 ## Architecture
-Heung Yuen Wai, 1A-3 shows 1890s house features in Bei District. Heung Yuen Wai, 1A-3 reflects 1890s craft in Bei District and Bei District. Heung Yuen Wai, 1A-3 lies within Hong Kong Special Administrative Region at 22.4897 N, 114.1532 E.
+Heung Yuen Wai, 1A-3 shows 1890s house features in Bei District. Heung Yuen Wai, 1A-3 reflects 1890s craft in Bei District and Bei District. Heung Yuen Wai, 1A-3 belongs to the 1890s house heritage of Hong Kong Special Administrative Region.
 
 ## Features
 Heung Yuen Wai, 1A-3 gives Bei District a 1890s reference within Bei District.

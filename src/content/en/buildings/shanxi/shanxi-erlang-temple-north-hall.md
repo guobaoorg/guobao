@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Erlang Temple North Hall stands at 35.2161 N, 111.8122 E in Yuanqu County, Yuncheng City. Erlang Temple North Hall belongs to the Yuan building group of Yuanqu County. Erlang Temple North Hall joined the national list in 2006 near Yuncheng City. Erlang Temple North Hall remains a building landmark in Yuanqu County, Yuncheng City.
+Erlang Temple North Hall belongs to the Yuan building group of Yuanqu County. Erlang Temple North Hall is part of Taoism heritage in Yuncheng City. Erlang Temple North Hall joined the national list in 2006 near Yuncheng City. Erlang Temple North Hall remains a building landmark in Yuanqu County, Yuncheng City.
 
 ## History
 Erlang Temple North Hall reflects Yuan life in Yuanqu County. Erlang Temple North Hall shaped the Yuanqu County landscape across the Yuan era.

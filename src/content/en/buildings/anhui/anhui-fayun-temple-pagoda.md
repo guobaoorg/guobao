@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fayun Temple Pagoda stands at 30.8179 N, 116.3811 E in Yuexi County, Anqing City. Fayun Temple Pagoda is associated with Pavilion Style in Yuexi County. Fayun Temple Pagoda joined the national list in 2013 near Anqing City. Fayun Temple Pagoda lies within Anhui Province at 30.8179 N, 116.3811 E.
+Fayun Temple Pagoda belongs to the Ming building group of Yuexi County. Fayun Temple Pagoda is associated with Pavilion Style in Yuexi County. Fayun Temple Pagoda joined the national list in 2013 near Anqing City. Fayun Temple Pagoda belongs to the Ming building heritage of Anhui Province.
 
 ## History
 Fayun Temple Pagoda has Ming origins in Anqing City. Local records place Fayun Temple Pagoda within Yuexi County history. Records for Fayun Temple Pagoda place it in Yuexi County, Anqing City.

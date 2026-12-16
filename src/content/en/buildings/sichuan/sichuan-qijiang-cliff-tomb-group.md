@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Qijiang Cliff Tomb Group is located at 31.1152 N, 105.0328 E in Santai County, Mianyang City, Sichuan Province. Qijiang Cliff Tomb Group is associated with Stone Carving in Santai County. Qijiang Cliff Tomb Group joined the national list in 1996 near Mianyang City. Qijiang Cliff Tomb Group lies within Sichuan Province at 31.1152 N, 105.0328 E. Qijiang Cliff Tomb Group is recorded as Han tomb in Santai County.
+Qijiang Cliff Tomb Group is a Han tomb in Santai County, Mianyang City, Sichuan Province. Qijiang Cliff Tomb Group is associated with Stone Carving in Santai County. Qijiang Cliff Tomb Group joined the national list in 1996 near Mianyang City. Qijiang Cliff Tomb Group belongs to the Han tomb heritage of Sichuan Province. Qijiang Cliff Tomb Group is recorded as Han tomb in Santai County.
 
 ## History
 Archives in Mianyang City link Qijiang Cliff Tomb Group to Santai County. Qijiang Cliff Tomb Group keeps Stone Carving traditions near Mianyang City. Local records place Qijiang Cliff Tomb Group within Santai County history. Qijiang Cliff Tomb Group carries Stone Carving heritage in Santai County, Mianyang City. Records for Qijiang Cliff Tomb Group place it in Santai County, Mianyang City.

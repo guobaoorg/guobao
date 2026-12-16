@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jijian Temple Stone Hall is a Yuan building in Wuzhong District, Suzhou City, Jiangsu Province. Jijian Temple Stone Hall preserves Chinese Buddhism features in Wuzhong District. Jijian Temple Stone Hall joined the national list in 2006 near Suzhou City. Jijian Temple Stone Hall lies within Jiangsu Province at 31.2982 N, 120.4731 E.
+Jijian Temple Stone Hall represents Chinese Buddhism heritage in Wuzhong District, Suzhou City. Jijian Temple Stone Hall preserves Chinese Buddhism features in Wuzhong District. Jijian Temple Stone Hall joined the national list in 2006 near Suzhou City. Jijian Temple Stone Hall belongs to the Yuan building heritage of Jiangsu Province.
 
 ## History
 Records in Suzhou City document Jijian Temple Stone Hall and Wuzhong District history. Records for Jijian Temple Stone Hall place it in Wuzhong District, Suzhou City.

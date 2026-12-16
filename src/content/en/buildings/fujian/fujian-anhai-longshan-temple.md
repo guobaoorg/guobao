@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Anhai Longshan Temple is a Ming-Qing building in Jinjiang City, Quanzhou City, Fujian Province. Anhai Longshan Temple is associated with Theravada Buddhism in Jinjiang City. Anhai Longshan Temple joined the national list in 2013 near Quanzhou City. Anhai Longshan Temple reflects Ming-Qing building practice in Jinjiang City.
+Anhai Longshan Temple represents Theravada Buddhism heritage in Jinjiang City, Quanzhou City. Anhai Longshan Temple is associated with Theravada Buddhism in Jinjiang City. Anhai Longshan Temple joined the national list in 2013 near Quanzhou City. Anhai Longshan Temple reflects Ming-Qing building practice in Jinjiang City.
 
 ## History
-Archives in Quanzhou City link Anhai Longshan Temple to Jinjiang City. Local records place Anhai Longshan Temple within Jinjiang City history. Anhai Longshan Temple lies within Fujian Province at 24.7255 N, 118.4619 E.
+Archives in Quanzhou City link Anhai Longshan Temple to Jinjiang City. Local records place Anhai Longshan Temple within Jinjiang City history. Anhai Longshan Temple belongs to the Ming-Qing building heritage of Fujian Province.
 
 ## Architecture
 Anhai Longshan Temple retains Theravada Buddhism features near Jinjiang City. Details of Anhai Longshan Temple show Theravada Buddhism work in Jinjiang City.

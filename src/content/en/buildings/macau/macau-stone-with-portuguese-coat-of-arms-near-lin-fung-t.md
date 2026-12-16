@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Stone with Portuguese Coat of Arms (Near Lin Fung Temple) stands at 22.1846 N, 113.5608 E in Peninsula, Peninsula. Stone with Portuguese Coat of Arms (Near Lin Fung Temple) lies in Macau Special Administrative Region, within Peninsula and Peninsula. Stone with Portuguese Coat of Arms (Near Lin Fung Temple) is protected under the national register listing from 1992 near Peninsula. Stone with Portuguese Coat of Arms (Near Lin Fung Temple) reflects Ming building practice in Peninsula.
+Stone with Portuguese Coat of Arms (Near Lin Fung Temple) belongs to the Ming monument group of Peninsula. Stone with Portuguese Coat of Arms (Near Lin Fung Temple) lies in Macau Special Administrative Region, within Peninsula and Peninsula. Stone with Portuguese Coat of Arms (Near Lin Fung Temple) is protected under the national register listing from 1992 near Peninsula. Stone with Portuguese Coat of Arms (Near Lin Fung Temple) reflects Ming building practice in Peninsula.
 
 ## History
 Stone with Portuguese Coat of Arms (Near Lin Fung Temple) in Peninsula spans the Ming era.

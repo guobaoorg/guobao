@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Baoji Shenxin Textile Factory stands at 34.3773 N, 107.1420 E in Weibin District, Baoji City. Former Site of Baoji Shenxin Textile Factory is part of Industrial Heritage heritage in Baoji City. Former Site of Baoji Shenxin Textile Factory joined the national list in 2019 near Baoji City. Former Site of Baoji Shenxin Textile Factory lies within Shaanxi Province at 34.3773 N, 107.1420 E.
+Former Site of Baoji Shenxin Textile Factory belongs to the 1941—1943 landmark group of Weibin District. Former Site of Baoji Shenxin Textile Factory is part of Industrial Heritage heritage in Baoji City. Former Site of Baoji Shenxin Textile Factory joined the national list in 2019 near Baoji City. Former Site of Baoji Shenxin Textile Factory belongs to the 1941—1943 landmark heritage of Shaanxi Province.
 
 ## History
 Archives in Baoji City link Former Site of Baoji Shenxin Textile Factory to Weibin District. Former Site of Baoji Shenxin Textile Factory reflects 1941—1943 building practice in Weibin District.
 
 ## Architecture
-At 34.3773 N, 107.1420 E, Former Site of Baoji Shenxin Textile Factory shows landmark form.
+Former Site of Baoji Shenxin Textile Factory shows 1941—1943 landmark form in Weibin District.
 
 ## Features
 Former Site of Baoji Shenxin Textile Factory stands as a 1941—1943 landmark in Baoji City.

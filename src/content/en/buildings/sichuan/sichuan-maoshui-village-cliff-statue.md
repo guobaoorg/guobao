@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Maoshui Village Cliff Statue is a Song-Qing grotto in Renshou County, Meishan City, Sichuan Province. Maoshui Village Cliff Statue lies in Sichuan Province, within Meishan City and Renshou County. Maoshui Village Cliff Statue joined the national list in 2013 near Meishan City. Records for Maoshui Village Cliff Statue place it in Renshou County, Meishan City.
+Maoshui Village Cliff Statue represents Buddhist Art heritage in Renshou County, Meishan City. Maoshui Village Cliff Statue lies in Sichuan Province, within Meishan City and Renshou County. Maoshui Village Cliff Statue joined the national list in 2013 near Meishan City. Records for Maoshui Village Cliff Statue place it in Renshou County, Meishan City.
 
 ## History
 Records in Meishan City document Maoshui Village Cliff Statue and Renshou County history. Maoshui Village Cliff Statue reflects Song-Qing building practice in Renshou County.

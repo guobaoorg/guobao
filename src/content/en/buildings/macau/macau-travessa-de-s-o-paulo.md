@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Travessa de São Paulo is located at 22.1978 N, 113.5420 E in Peninsula, Peninsula, Macau Special Administrative Region. Travessa de São Paulo lies in Macau Special Administrative Region, within Peninsula and Peninsula. Travessa de São Paulo is protected under the national register listing from 1992 near Peninsula. Travessa de São Paulo remains a heritage site landmark in Peninsula, Peninsula.
+Travessa de São Paulo is a Republic heritage site in Peninsula, Peninsula, Macau Special Administrative Region. Travessa de São Paulo lies in Macau Special Administrative Region, within Peninsula and Peninsula. Travessa de São Paulo is protected under the national register listing from 1992 near Peninsula. Travessa de São Paulo remains a heritage site landmark in Peninsula, Peninsula.
 
 ## History
-Records in Peninsula document Travessa de São Paulo and Peninsula history. Travessa de São Paulo keeps Museum traditions near Peninsula.
+Records in Peninsula document Travessa de São Paulo and Peninsula history. Travessa de São Paulo keeps Museum traditions near Peninsula. Records for Travessa de São Paulo place it in Peninsula, Peninsula.
 
 ## Architecture
 Travessa de São Paulo preserves Museum details in Peninsula. Details of Travessa de São Paulo show Museum work in Peninsula.

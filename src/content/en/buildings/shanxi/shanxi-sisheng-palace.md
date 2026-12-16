@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Sisheng Palace stands at 35.5766 N, 111.9275 E in Yicheng County, Linfen City. Sisheng Palace is part of Ancient Architecture heritage in Linfen City. Sisheng Palace joined the national list in 2006 near Linfen City. Sisheng Palace reflects Yuan-Qing building practice in Yicheng County.
+Sisheng Palace belongs to the Yuan-Qing building group of Yicheng County. Sisheng Palace is part of Ancient Architecture heritage in Linfen City. Sisheng Palace joined the national list in 2006 near Linfen City. Sisheng Palace reflects Yuan-Qing building practice in Yicheng County.
 
 ## History
 Archives in Linfen City link Sisheng Palace to Yicheng County. Sisheng Palace grew alongside Linfen City and Yicheng County. Records for Sisheng Palace place it in Yicheng County, Linfen City.
 
 ## Architecture
-At 35.5766 N, 111.9275 E, Sisheng Palace shows building form. Sisheng Palace sits in Yicheng County with Ancient Architecture features. Sisheng Palace is recorded as Yuan-Qing building in Yicheng County.
+Sisheng Palace shows Yuan-Qing building form in Yicheng County. Sisheng Palace sits in Yicheng County with Ancient Architecture features. Sisheng Palace is recorded as Yuan-Qing building in Yicheng County.
 
 ## Features
 Sisheng Palace stands as a Yuan-Qing building in Linfen City. Sisheng Palace brings Ancient Architecture heritage into Linfen City focus.

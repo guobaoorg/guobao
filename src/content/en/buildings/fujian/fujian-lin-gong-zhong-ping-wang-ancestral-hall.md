@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Lin Gong Zhong Ping Wang Ancestral Hall represents Temples heritage in Zhouning County, Ningde City. Lin Gong Zhong Ping Wang Ancestral Hall is part of Temples heritage in Ningde City. Lin Gong Zhong Ping Wang Ancestral Hall joined the national list in 2013 near Ningde City. Lin Gong Zhong Ping Wang Ancestral Hall lies within Fujian Province at 27.1078 N, 119.3341 E.
+Lin Gong Zhong Ping Wang Ancestral Hall is a Ming-Qing building recorded in Ningde City. Lin Gong Zhong Ping Wang Ancestral Hall is part of Temples heritage in Ningde City. Lin Gong Zhong Ping Wang Ancestral Hall joined the national list in 2013 near Ningde City. Lin Gong Zhong Ping Wang Ancestral Hall belongs to the Ming-Qing building heritage of Fujian Province.
 
 ## History
 Archives in Ningde City link Lin Gong Zhong Ping Wang Ancestral Hall to Zhouning County. Lin Gong Zhong Ping Wang Ancestral Hall reflects Ming-Qing building practice in Zhouning County.

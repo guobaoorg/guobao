@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Miaofeng Temple Twin Towers is a Liao building in Suizhong County, Huludao City, Liaoning Province. Miaofeng Temple Twin Towers is part of Dense-eave Style heritage in Huludao City. Miaofeng Temple Twin Towers joined the national list in 2013 near Huludao City. Miaofeng Temple Twin Towers remains a building landmark in Suizhong County, Huludao City.
+Miaofeng Temple Twin Towers represents Dense-eave Style heritage in Suizhong County, Huludao City. Miaofeng Temple Twin Towers is part of Dense-eave Style heritage in Huludao City. Miaofeng Temple Twin Towers joined the national list in 2013 near Huludao City. Miaofeng Temple Twin Towers remains a building landmark in Suizhong County, Huludao City.
 
 ## History
 Miaofeng Temple Twin Towers reflects Liao life in Suizhong County. Miaofeng Temple Twin Towers keeps Dense-eave Style traditions near Huludao City. Miaofeng Temple Twin Towers reflects Liao building practice in Suizhong County.

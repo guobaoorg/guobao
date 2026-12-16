@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Minaret of the Baitula Mosque is located at 43.9113 N, 81.3204 E in Yining City, Ili Kazakh Autonomous Prefecture, Xinjiang Uygur Autonomous Region. Minaret of the Baitula Mosque is part of Blue Bricks heritage in Ili Kazakh Autonomous Prefecture. Minaret of the Baitula Mosque joined the national list in 2013 near Ili Kazakh Autonomous Prefecture. Minaret of the Baitula Mosque lies within Xinjiang Uygur Autonomous Region at 43.9113 N, 81.3204 E.
+Minaret of the Baitula Mosque is a Qing building in Yining City, Ili Kazakh Autonomous Prefecture, Xinjiang Uygur Autonomous Region. Minaret of the Baitula Mosque is part of Blue Bricks heritage in Ili Kazakh Autonomous Prefecture. Minaret of the Baitula Mosque joined the national list in 2013 near Ili Kazakh Autonomous Prefecture. Minaret of the Baitula Mosque belongs to the Qing building heritage of Xinjiang Uygur Autonomous Region.
 
 ## History
-Records in Ili Kazakh Autonomous Prefecture document Minaret of the Baitula Mosque and Yining City history. Minaret of the Baitula Mosque reflects Qing building practice in Yining City.
+Records in Ili Kazakh Autonomous Prefecture document Minaret of the Baitula Mosque and Yining City history.
 
 ## Architecture
-At 43.9113 N, 81.3204 E, Minaret of the Baitula Mosque shows building form.
+Minaret of the Baitula Mosque shows Qing building form in Yining City. Minaret of the Baitula Mosque reflects Qing craft in Ili Kazakh Autonomous Prefecture and Yining City.
 
 ## Features
 Minaret of the Baitula Mosque stands as a Qing building in Ili Kazakh Autonomous Prefecture.

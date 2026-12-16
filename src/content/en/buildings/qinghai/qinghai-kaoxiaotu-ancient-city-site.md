@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Kaoxiaotu Ancient City Site represents Chinese Buddhism heritage in Dulan County, Haixi Mongol and Tibetan Autonomous Prefecture. Kaoxiaotu Ancient City Site belongs to the Tang site group of Dulan County. Kaoxiaotu Ancient City Site joined the national list in 2019 near Haixi Mongol and Tibetan Autonomous Prefecture. Kaoxiaotu Ancient City Site remains a site landmark in Dulan County, Haixi Mongol and Tibetan Autonomous Prefecture.
+Kaoxiaotu Ancient City Site is a Tang site recorded in Haixi Mongol and Tibetan Autonomous Prefecture. Kaoxiaotu Ancient City Site belongs to the Tang site group of Dulan County. Kaoxiaotu Ancient City Site joined the national list in 2019 near Haixi Mongol and Tibetan Autonomous Prefecture. Kaoxiaotu Ancient City Site remains a site landmark in Dulan County, Haixi Mongol and Tibetan Autonomous Prefecture.
 
 ## History
 Archives in Haixi Mongol and Tibetan Autonomous Prefecture link Kaoxiaotu Ancient City Site to Dulan County.

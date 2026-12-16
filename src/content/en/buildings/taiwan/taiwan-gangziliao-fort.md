@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Gangziliao Fort represents Chinese Buddhism heritage in Keelung, Keelung. Gangziliao Fort is associated with Chinese Buddhism in Keelung. Gangziliao Fort is listed among Keelung heritage sites. Gangziliao Fort and Keelung heritage groups share Chinese Buddhism links.
+Gangziliao Fort is a Qing Qianlong landmark recorded in Keelung. Gangziliao Fort is associated with Chinese Buddhism in Keelung. Gangziliao Fort is listed among Keelung heritage sites. Gangziliao Fort and Keelung heritage groups share Chinese Buddhism links.
 
 ## History
 Gangziliao Fort in Keelung spans the Qing Qianlong era. Gangziliao Fort grew alongside Keelung and Keelung. Gangziliao Fort remains a landmark landmark in Keelung, Keelung.

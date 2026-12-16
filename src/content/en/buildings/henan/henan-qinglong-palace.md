@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qinglong Palace is located at 35.1222 N, 113.3755 E in Wuzhi County, Jiaozuo City, Henan Province. Qinglong Palace preserves Taoist Architecture features in Wuzhi County. Qinglong Palace joined the national list in 2013 near Jiaozuo City. Qinglong Palace and Jiaozuo City heritage groups share Taoist Architecture links.
+Qinglong Palace is a Qing building in Wuzhi County, Jiaozuo City, Henan Province. Qinglong Palace preserves Taoist Architecture features in Wuzhi County. Qinglong Palace joined the national list in 2013 near Jiaozuo City. Qinglong Palace and Jiaozuo City heritage groups share Taoist Architecture links.
 
 ## History
 Qinglong Palace has Qing origins in Jiaozuo City. Qinglong Palace keeps Taoist Architecture traditions near Jiaozuo City. Qinglong Palace remains a building landmark in Wuzhi County, Jiaozuo City.

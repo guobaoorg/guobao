@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhongzhang Fuxi Temple represents Ethnic Minorities heritage in Changzi County, Changzhi City. Zhongzhang Fuxi Temple is associated with Ethnic Minorities in Changzi County. Zhongzhang Fuxi Temple joined the national list in 2013 near Changzhi City. Zhongzhang Fuxi Temple and Changzhi City heritage groups share Ethnic Minorities links.
+Zhongzhang Fuxi Temple is a Yuan and building recorded in Changzhi City. Zhongzhang Fuxi Temple is associated with Ethnic Minorities in Changzi County. Zhongzhang Fuxi Temple joined the national list in 2013 near Changzhi City. Zhongzhang Fuxi Temple and Changzhi City heritage groups share Ethnic Minorities links.
 
 ## History
 Records in Changzhi City document Zhongzhang Fuxi Temple and Changzi County history. Zhongzhang Fuxi Temple shaped the Changzi County landscape across the Yuan and era. Zhongzhang Fuxi Temple remains a building landmark in Changzi County, Changzhi City.
 
 ## Architecture
-At 36.1225 N, 112.8718 E, Zhongzhang Fuxi Temple shows building form. Zhongzhang Fuxi Temple sits in Changzi County with Ethnic Minorities features.
+Zhongzhang Fuxi Temple shows Yuan and building form in Changzi County. Zhongzhang Fuxi Temple sits in Changzi County with Ethnic Minorities features.
 
 ## Features
 Zhongzhang Fuxi Temple gives Changzi County a Yuan and reference within Changzhi City.

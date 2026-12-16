@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Lingkong Mountain Shengshou Temple is located at 36.5924 N, 112.0811 E in Qinyuan County, Changzhi City, Shanxi Province. Lingkong Mountain Shengshou Temple lies in Shanxi Province, within Changzhi City and Qinyuan County. Lingkong Mountain Shengshou Temple joined the national list in 2013 near Changzhi City. Lingkong Mountain Shengshou Temple reflects Ming-Qing building practice in Qinyuan County.
+Lingkong Mountain Shengshou Temple is a Ming-Qing building in Qinyuan County, Changzhi City, Shanxi Province. Lingkong Mountain Shengshou Temple lies in Shanxi Province, within Changzhi City and Qinyuan County. Lingkong Mountain Shengshou Temple joined the national list in 2013 near Changzhi City. Lingkong Mountain Shengshou Temple reflects Ming-Qing building practice in Qinyuan County.
 
 ## History
 Lingkong Mountain Shengshou Temple reflects Ming-Qing life in Qinyuan County. Lingkong Mountain Shengshou Temple grew alongside Changzhi City and Qinyuan County. Lingkong Mountain Shengshou Temple remains a building landmark in Qinyuan County, Changzhi City.

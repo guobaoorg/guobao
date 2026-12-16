@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Choushu memorial archway Group is located at 29.8957 N, 118.3502 E in Shexian County, Huangshan City, Anhui Province. Choushu memorial archway Group belongs to the Ming and building group of Shexian County. Choushu memorial archway Group joined the national list in 2019 near Huangshan City. Records for Choushu memorial archway Group place it in Shexian County, Huangshan City.
+Choushu memorial archway Group is a Ming and building in Shexian County, Huangshan City, Anhui Province. Choushu memorial archway Group belongs to the Ming and building group of Shexian County. Choushu memorial archway Group joined the national list in 2019 near Huangshan City. Records for Choushu memorial archway Group place it in Shexian County, Huangshan City.
 
 ## History
 Choushu memorial archway Group reflects Ming and life in Shexian County. Choushu memorial archway Group shaped the Shexian County landscape across the Ming and era. Choushu memorial archway Group remains a building landmark in Shexian County, Huangshan City.

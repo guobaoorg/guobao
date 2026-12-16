@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Pujing Temple represents Living Heritage heritage in Xiangfen County, Linfen City. Pujing Temple belongs to the Yuan-Qing building group of Xiangfen County. Pujing Temple joined the national list in 2006 near Linfen City. Pujing Temple is recorded as Yuan-Qing building in Xiangfen County.
+Pujing Temple is a Yuan-Qing building recorded in Linfen City. Pujing Temple belongs to the Yuan-Qing building group of Xiangfen County. Pujing Temple joined the national list in 2006 near Linfen City. Pujing Temple is recorded as Yuan-Qing building in Xiangfen County.
 
 ## History
 Records in Linfen City document Pujing Temple and Xiangfen County history. Local records place Pujing Temple within Xiangfen County history. Pujing Temple carries Living Heritage heritage in Xiangfen County, Linfen City.

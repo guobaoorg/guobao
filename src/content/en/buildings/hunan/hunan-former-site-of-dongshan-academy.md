@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Dongshan Academy is located at 27.7332 N, 112.5469 E in Xiangxiang City, Xiangtan City, Hunan Province. Former Site of Dongshan Academy lies in Hunan Province, within Xiangtan City and Xiangxiang City. Former Site of Dongshan Academy joined the national list in 2006 near Xiangtan City. Former Site of Dongshan Academy lies within Hunan Province at 27.7332 N, 112.5469 E.
+Former Site of Dongshan Academy is a Republic landmark in Xiangxiang City, Xiangtan City, Hunan Province. Former Site of Dongshan Academy lies in Hunan Province, within Xiangtan City and Xiangxiang City. Former Site of Dongshan Academy joined the national list in 2006 near Xiangtan City. Former Site of Dongshan Academy belongs to the Republic landmark heritage of Hunan Province.
 
 ## History
 Records in Xiangtan City document Former Site of Dongshan Academy and Xiangxiang City history.

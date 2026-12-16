@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zheng Gong Pagoda represents Buddhist Pagodas heritage in Wuxue City, Huanggang City. Zheng Gong Pagoda preserves Buddhist Pagodas features in Wuxue City. Zheng Gong Pagoda joined the national list in 2013 near Huanggang City. Zheng Gong Pagoda lies within Hubei Province at 30.0126 N, 115.7747 E.
+Zheng Gong Pagoda is a Yuan-Ming building recorded in Huanggang City. Zheng Gong Pagoda preserves Buddhist Pagodas features in Wuxue City. Zheng Gong Pagoda joined the national list in 2013 near Huanggang City. Zheng Gong Pagoda belongs to the Yuan-Ming building heritage of Hubei Province.
 
 ## History
 Archives in Huanggang City link Zheng Gong Pagoda to Wuxue City. Zheng Gong Pagoda keeps Buddhist Pagodas traditions near Huanggang City. Zheng Gong Pagoda reflects Yuan-Ming building practice in Wuxue City.

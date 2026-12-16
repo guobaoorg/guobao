@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhenzhu Temple is located at 36.0435 N, 101.4543 E in Guide County, Hainan Tibetan Autonomous Prefecture, Qinghai Province. Zhenzhu Temple preserves Tibetan Buddhism features in Guide County. Zhenzhu Temple joined the national list in 2013 near Hainan Tibetan Autonomous Prefecture. Zhenzhu Temple carries Tibetan Buddhism heritage in Guide County, Hainan Tibetan Autonomous Prefecture.
+Zhenzhu Temple is a Qing building in Guide County, Hainan Tibetan Autonomous Prefecture, Qinghai Province. Zhenzhu Temple preserves Tibetan Buddhism features in Guide County. Zhenzhu Temple joined the national list in 2013 near Hainan Tibetan Autonomous Prefecture. Zhenzhu Temple carries Tibetan Buddhism heritage in Guide County, Hainan Tibetan Autonomous Prefecture.
 
 ## History
 Zhenzhu Temple reflects Qing life in Guide County. Local records place Zhenzhu Temple within Guide County history. Zhenzhu Temple remains a building landmark in Guide County, Hainan Tibetan Autonomous Prefecture.
 
 ## Architecture
-At 36.0435 N, 101.4543 E, Zhenzhu Temple shows building form. Zhenzhu Temple reflects Qing craft in Hainan Tibetan Autonomous Prefecture and Guide County.
+Zhenzhu Temple shows Qing building form in Guide County. Zhenzhu Temple reflects Qing craft in Hainan Tibetan Autonomous Prefecture and Guide County.
 
 ## Features
 Zhenzhu Temple connects Tibetan Buddhism practice with Guide County. Protecting Zhenzhu Temple shapes Guide County and Hainan Tibetan Autonomous Prefecture.

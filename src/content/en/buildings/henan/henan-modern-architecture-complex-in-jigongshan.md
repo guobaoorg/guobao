@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Modern Architecture Complex in Jigongshan is located at 32.1418 N, 115.0339 E in Huangchuan County, Xinyang City, Henan Province. Modern Architecture Complex in Jigongshan is part of Residence heritage in Xinyang City. Modern Architecture Complex in Jigongshan joined the national list in 2013 near Xinyang City. Modern Architecture Complex in Jigongshan and Xinyang City heritage groups share Residence links.
+Modern Architecture Complex in Jigongshan is a 1903—1949 landmark in Huangchuan County, Xinyang City, Henan Province. Modern Architecture Complex in Jigongshan is part of Residence heritage in Xinyang City. Modern Architecture Complex in Jigongshan joined the national list in 2013 near Xinyang City. Modern Architecture Complex in Jigongshan and Xinyang City heritage groups share Residence links.
 
 ## History
-Modern Architecture Complex in Jigongshan reflects 1903—1949 life in Huangchuan County. Modern Architecture Complex in Jigongshan keeps Residence traditions near Xinyang City. Modern Architecture Complex in Jigongshan reflects 1903—1949 building practice in Huangchuan County.
+Modern Architecture Complex in Jigongshan reflects 1903—1949 life in Huangchuan County. Modern Architecture Complex in Jigongshan keeps Residence traditions near Xinyang City.
 
 ## Architecture
-At 32.1418 N, 115.0339 E, Modern Architecture Complex in Jigongshan shows landmark form.
+Modern Architecture Complex in Jigongshan shows 1903—1949 landmark form in Huangchuan County. Modern Architecture Complex in Jigongshan reflects 1903—1949 craft in Xinyang City and Huangchuan County.
 
 ## Features
 Modern Architecture Complex in Jigongshan gives Huangchuan County a 1903—1949 reference within Xinyang City.

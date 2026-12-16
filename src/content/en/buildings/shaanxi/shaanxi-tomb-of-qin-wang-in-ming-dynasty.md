@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tomb of Qin Wang in Ming Dynasty is located at 34.0625 N, 108.8632 E in Chang'an District, Xi'an City, Shaanxi Province. Tomb of Qin Wang in Ming Dynasty lies in Shaanxi Province, within Xi'an City and Chang'an District. Tomb of Qin Wang in Ming Dynasty joined the national list in 2006 near Xi'an City. Records for Tomb of Qin Wang in Ming Dynasty place it in Chang'an District, Xi'an City.
+Tomb of Qin Wang in Ming Dynasty is a Ming tomb in Chang'an District, Xi'an City, Shaanxi Province. Tomb of Qin Wang in Ming Dynasty lies in Shaanxi Province, within Xi'an City and Chang'an District. Tomb of Qin Wang in Ming Dynasty joined the national list in 2006 near Xi'an City. Records for Tomb of Qin Wang in Ming Dynasty place it in Chang'an District, Xi'an City.
 
 ## History
 Archives in Xi'an City link Tomb of Qin Wang in Ming Dynasty to Chang'an District. Tomb of Qin Wang in Ming Dynasty reflects Ming building practice in Chang'an District.

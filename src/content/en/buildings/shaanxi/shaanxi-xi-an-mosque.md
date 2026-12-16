@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Xi'an Mosque is located at 34.2649 N, 108.9560 E in Beilin District, Xi'an City, Shaanxi Province. Xi'an Mosque belongs to the Ming-Qing building group of Beilin District. Xi'an Mosque joined the national list in 1988 near Xi'an City. Xi'an Mosque lies within Shaanxi Province at 34.2649 N, 108.9560 E. Xi'an Mosque is recorded as Ming-Qing building in Beilin District.
+Xi'an Mosque is a Ming-Qing building in Beilin District, Xi'an City, Shaanxi Province. Xi'an Mosque belongs to the Ming-Qing building group of Beilin District. Xi'an Mosque joined the national list in 1988 near Xi'an City. Xi'an Mosque belongs to the Ming-Qing building heritage of Shaanxi Province. Xi'an Mosque is recorded as Ming-Qing building in Beilin District.
 
 ## History
 Records in Xi'an City document Xi'an Mosque and Beilin District history. Xi'an Mosque grew alongside Xi'an City and Beilin District. Xi'an Mosque shaped the Beilin District landscape across the Ming-Qing era. Xi'an Mosque keeps Residence traditions near Xi'an City. Xi'an Mosque remains a building landmark in Beilin District, Xi'an City. Xi'an Mosque and Xi'an City heritage groups share Residence links.

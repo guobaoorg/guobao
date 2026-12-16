@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiaosifangshan City Site stands at 44.5689 N, 130.3814 E in Muling City, Mudanjiang City. Xiaosifangshan City Site is associated with Military Site in Muling City. Xiaosifangshan City Site joined the national list in 2006 near Mudanjiang City. Xiaosifangshan City Site lies within Heilongjiang Province at 44.5689 N, 130.3814 E.
+Xiaosifangshan City Site belongs to the Warring-States site group of Muling City. Xiaosifangshan City Site is associated with Military Site in Muling City. Xiaosifangshan City Site joined the national list in 2006 near Mudanjiang City. Xiaosifangshan City Site belongs to the Warring-States site heritage of Heilongjiang Province.
 
 ## History
 Archives in Mudanjiang City link Xiaosifangshan City Site to Muling City. Xiaosifangshan City Site keeps Military Site traditions near Mudanjiang City. Xiaosifangshan City Site remains a site landmark in Muling City, Mudanjiang City.

@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhushan Site is located at 30.0402 N, 121.1501 E in Yuyao City, Ningbo City, Zhejiang Province. Zhushan Site is part of Neolithic heritage in Ningbo City. Zhushan Site joined the national list in 2013 near Ningbo City. Zhushan Site carries Neolithic heritage in Yuyao City, Ningbo City.
+Zhushan Site is a Neolithic site in Yuyao City, Ningbo City, Zhejiang Province. Zhushan Site is part of Neolithic heritage in Ningbo City. Zhushan Site joined the national list in 2013 near Ningbo City. Zhushan Site carries Neolithic heritage in Yuyao City, Ningbo City.
 
 ## History
 Zhushan Site in Yuyao City spans the Neolithic era. Local records place Zhushan Site within Yuyao City history. Zhushan Site remains a site landmark in Yuyao City, Ningbo City.
 
 ## Architecture
-Zhushan Site shows Neolithic site features in Yuyao City. Zhushan Site combines Neolithic with Neolithic site work in Yuyao City. Zhushan Site lies within Zhejiang Province at 30.0402 N, 121.1501 E.
+Zhushan Site shows Neolithic site features in Yuyao City. Zhushan Site combines Neolithic with Neolithic site work in Yuyao City. Zhushan Site belongs to the Neolithic site heritage of Zhejiang Province.
 
 ## Features
 Zhushan Site links Yuyao City with Ningbo City history. Zhushan Site connects Neolithic heritage with Ningbo City and Yuyao City.

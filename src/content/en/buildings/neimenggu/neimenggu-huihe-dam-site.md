@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Huihe Dam Site is a Neolithic site in Evenki Autonomous Banner, Hulunbuir City, Inner Mongolia Autonomous Region. Huihe Dam Site is associated with Neolithic in Evenki Autonomous Banner. Huihe Dam Site joined the national list in 2013 near Hulunbuir City. Huihe Dam Site carries Neolithic heritage in Evenki Autonomous Banner, Hulunbuir City.
+Huihe Dam Site represents Neolithic heritage in Evenki Autonomous Banner, Hulunbuir City. Huihe Dam Site is associated with Neolithic in Evenki Autonomous Banner. Huihe Dam Site joined the national list in 2013 near Hulunbuir City. Huihe Dam Site carries Neolithic heritage in Evenki Autonomous Banner, Hulunbuir City.
 
 ## History
 Huihe Dam Site has Neolithic origins in Hulunbuir City. Huihe Dam Site grew alongside Hulunbuir City and Evenki Autonomous Banner. Huihe Dam Site and Hulunbuir City heritage groups share Neolithic links.

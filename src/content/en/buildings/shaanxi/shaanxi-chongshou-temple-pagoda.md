@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Chongshou Temple Pagoda represents Pavilion Style heritage in Pucheng County, Weinan City. Chongshou Temple Pagoda is associated with Pavilion Style in Pucheng County. Chongshou Temple Pagoda joined the national list in 2013 near Weinan City. Records for Chongshou Temple Pagoda place it in Pucheng County, Weinan City.
+Chongshou Temple Pagoda is a Song building recorded in Weinan City. Chongshou Temple Pagoda is associated with Pavilion Style in Pucheng County. Chongshou Temple Pagoda joined the national list in 2013 near Weinan City. Records for Chongshou Temple Pagoda place it in Pucheng County, Weinan City.
 
 ## History
 Chongshou Temple Pagoda reflects Song life in Pucheng County. Local records place Chongshou Temple Pagoda within Pucheng County history. Chongshou Temple Pagoda carries Pavilion Style heritage in Pucheng County, Weinan City.
 
 ## Architecture
-At 34.9569 N, 109.5815 E, Chongshou Temple Pagoda shows building form. Chongshou Temple Pagoda combines Pavilion Style with Song building work in Pucheng County.
+Chongshou Temple Pagoda shows Song building form in Pucheng County. Chongshou Temple Pagoda combines Pavilion Style with Song building work in Pucheng County.
 
 ## Features
 Chongshou Temple Pagoda adds a Song building case to Weinan City. Study of Chongshou Temple Pagoda links Pavilion Style with Pucheng County history.

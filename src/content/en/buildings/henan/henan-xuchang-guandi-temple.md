@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xuchang Guandi Temple is located at 33.9956 N, 113.8121 E in Xuchang County, Xuchang City, Henan Province. Xuchang Guandi Temple is part of Ancestral Hall heritage in Xuchang City. Xuchang Guandi Temple joined the national list in 2013 near Xuchang City. Xuchang Guandi Temple reflects Qing building practice in Xuchang County.
+Xuchang Guandi Temple is a Qing building in Xuchang County, Xuchang City, Henan Province. Xuchang Guandi Temple is part of Ancestral Hall heritage in Xuchang City. Xuchang Guandi Temple joined the national list in 2013 near Xuchang City. Xuchang Guandi Temple reflects Qing building practice in Xuchang County.
 
 ## History
 Xuchang Guandi Temple has Qing origins in Xuchang City. Xuchang Guandi Temple shaped the Xuchang County landscape across the Qing era. Xuchang Guandi Temple and Xuchang City heritage groups share Ancestral Hall links.

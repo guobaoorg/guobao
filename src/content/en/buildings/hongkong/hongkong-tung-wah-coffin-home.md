@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tung Wah Coffin Home is located at 22.2708 N, 114.1446 E in Nan District, Nan District, Hong Kong Special Administrative Region. Tung Wah Coffin Home lies in Hong Kong Special Administrative Region, within Nan District and Nan District. Tung Wah Coffin Home is protected under the national register listing from 2010 near Nan District. Tung Wah Coffin Home carries Military Site heritage in Nan District, Nan District.
+Tung Wah Coffin Home is a 1900-1910 heritage site in Nan District, Nan District, Hong Kong Special Administrative Region. Tung Wah Coffin Home lies in Hong Kong Special Administrative Region, within Nan District and Nan District. Tung Wah Coffin Home is protected under the national register listing from 2010 near Nan District. Tung Wah Coffin Home carries Military Site heritage in Nan District, Nan District.
 
 ## History
 Tung Wah Coffin Home reflects 1900-1910 life in Nan District. Local records place Tung Wah Coffin Home within Nan District history.

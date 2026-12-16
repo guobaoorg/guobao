@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Anqiu Dongjiazhuang Han Portrait Stone Tomb is located at 36.4521 N, 119.1935 E in Anqiu City, Weifang City, Shandong Province. Anqiu Dongjiazhuang Han Portrait Stone Tomb preserves Stone Structure features in Anqiu City. Anqiu Dongjiazhuang Han Portrait Stone Tomb joined the national list in 2013 near Weifang City. Anqiu Dongjiazhuang Han Portrait Stone Tomb lies within Shandong Province at 36.4521 N, 119.1935 E.
+Anqiu Dongjiazhuang Han Portrait Stone Tomb is a Eastern Han tomb in Anqiu City, Weifang City, Shandong Province. Anqiu Dongjiazhuang Han Portrait Stone Tomb preserves Stone Structure features in Anqiu City. Anqiu Dongjiazhuang Han Portrait Stone Tomb joined the national list in 2013 near Weifang City. Anqiu Dongjiazhuang Han Portrait Stone Tomb belongs to the Eastern Han tomb heritage of Shandong Province.
 
 ## History
 Anqiu Dongjiazhuang Han Portrait Stone Tomb reflects Eastern Han life in Anqiu City. Anqiu Dongjiazhuang Han Portrait Stone Tomb carries Stone Structure heritage in Anqiu City, Weifang City.
 
 ## Architecture
-Anqiu Dongjiazhuang Han Portrait Stone Tomb shows Eastern Han tomb features in Anqiu City.
+Anqiu Dongjiazhuang Han Portrait Stone Tomb shows Eastern Han tomb features in Anqiu City. Anqiu Dongjiazhuang Han Portrait Stone Tomb is recorded as Eastern Han tomb in Anqiu City.
 
 ## Features
 Anqiu Dongjiazhuang Han Portrait Stone Tomb connects Stone Structure practice with Anqiu City.

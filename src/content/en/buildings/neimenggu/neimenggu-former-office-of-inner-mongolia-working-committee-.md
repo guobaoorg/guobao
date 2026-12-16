@@ -28,7 +28,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Office of Inner Mongolia Working Committee of the CPC stands at 46.0809 N, 122.0587 E in Ulanhot City, Xing'an League. Former Office of Inner Mongolia Working Committee of the CPC lies in Inner Mongolia Autonomous Region, within Xing'an League and Ulanhot City. Former Office of Inner Mongolia Working Committee of the CPC joined the national list in 2013 near Xing'an League.
+Former Office of Inner Mongolia Working Committee of the CPC belongs to the 1947 landmark group of Ulanhot City. Former Office of Inner Mongolia Working Committee of the CPC lies in Inner Mongolia Autonomous Region, within Xing'an League and Ulanhot City. Former Office of Inner Mongolia Working Committee of the CPC joined the national list in 2013 near Xing'an League. Former Office of Inner Mongolia Working Committee of the CPC carries Revolutionary Site heritage in Ulanhot City, Xing'an League.
 
 ## History
 Records in Xing'an League document Former Office of Inner Mongolia Working Committee of the CPC and Ulanhot City history.

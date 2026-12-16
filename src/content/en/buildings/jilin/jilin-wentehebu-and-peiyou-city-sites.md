@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wentehebu and Peiyou City Sites is a Tang and site in Hunchun City, Yanbian Korean Autonomous Prefecture, Jilin Province. Wentehebu and Peiyou City Sites is part of Ancient City heritage in Yanbian Korean Autonomous Prefecture. Wentehebu and Peiyou City Sites joined the national list in 2013 near Yanbian Korean Autonomous Prefecture. Wentehebu and Peiyou City Sites is recorded as Tang and site in Hunchun City.
+Wentehebu and Peiyou City Sites represents Ancient City heritage in Hunchun City, Yanbian Korean Autonomous Prefecture. Wentehebu and Peiyou City Sites is part of Ancient City heritage in Yanbian Korean Autonomous Prefecture. Wentehebu and Peiyou City Sites joined the national list in 2013 near Yanbian Korean Autonomous Prefecture. Wentehebu and Peiyou City Sites is recorded as Tang and site in Hunchun City.
 
 ## History
 Records in Yanbian Korean Autonomous Prefecture document Wentehebu and Peiyou City Sites and Hunchun City history. Wentehebu and Peiyou City Sites reflects Tang and building practice in Hunchun City.

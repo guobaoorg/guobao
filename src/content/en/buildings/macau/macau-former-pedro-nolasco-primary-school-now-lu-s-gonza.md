@@ -28,7 +28,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Pedro Nolasco Primary School (Now Luís Gonzaga Gomes School) is located at 22.1985 N, 113.5455 E in Peninsula, Peninsula, Macau Special Administrative Region. Former Pedro Nolasco Primary School (Now Luís Gonzaga Gomes School) lies in Macau Special Administrative Region, within Peninsula and Peninsula. Former Pedro Nolasco Primary School (Now Luís Gonzaga Gomes School) is protected under the national register listing from 1992 near Peninsula. Records for Former Pedro Nolasco Primary School (Now Luís Gonzaga Gomes School) place it in Peninsula, Peninsula.
+Former Pedro Nolasco Primary School (Now Luís Gonzaga Gomes School) is a Republic building in Peninsula, Peninsula, Macau Special Administrative Region. Former Pedro Nolasco Primary School (Now Luís Gonzaga Gomes School) lies in Macau Special Administrative Region, within Peninsula and Peninsula. Former Pedro Nolasco Primary School (Now Luís Gonzaga Gomes School) is protected under the national register listing from 1992 near Peninsula. Records for Former Pedro Nolasco Primary School (Now Luís Gonzaga Gomes School) place it in Peninsula, Peninsula.
 
 ## History
 Records in Peninsula document Former Pedro Nolasco Primary School (Now Luís Gonzaga Gomes School) and Peninsula history.

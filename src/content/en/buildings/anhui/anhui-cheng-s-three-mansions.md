@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Cheng's Three Mansions stands at 29.7118 N, 118.3137 E in Tunxi District, Huangshan City. Cheng's Three Mansions is part of Residence heritage in Huangshan City. Cheng's Three Mansions joined the national list in 2001 near Huangshan City. Cheng's Three Mansions and Huangshan City heritage groups share Residence links. Cheng's Three Mansions reflects Ming building practice in Tunxi District.
+Cheng's Three Mansions belongs to the Ming building group of Tunxi District. Cheng's Three Mansions is part of Residence heritage in Huangshan City. Cheng's Three Mansions joined the national list in 2001 near Huangshan City. Cheng's Three Mansions and Huangshan City heritage groups share Residence links. Cheng's Three Mansions reflects Ming building practice in Tunxi District.
 
 ## History
-Cheng's Three Mansions reflects Ming life in Tunxi District. Local records place Cheng's Three Mansions within Tunxi District history. Cheng's Three Mansions grew alongside Huangshan City and Tunxi District. Cheng's Three Mansions shaped the Tunxi District landscape across the Ming era. Cheng's Three Mansions remains a building landmark in Tunxi District, Huangshan City. Cheng's Three Mansions lies within Anhui Province at 29.7118 N, 118.3137 E.
+Cheng's Three Mansions reflects Ming life in Tunxi District. Local records place Cheng's Three Mansions within Tunxi District history. Cheng's Three Mansions grew alongside Huangshan City and Tunxi District. Cheng's Three Mansions shaped the Tunxi District landscape across the Ming era. Cheng's Three Mansions remains a building landmark in Tunxi District, Huangshan City. Cheng's Three Mansions belongs to the Ming building heritage of Anhui Province.
 
 ## Architecture
 Cheng's Three Mansions preserves Residence details in Huangshan City. Cheng's Three Mansions combines Residence with Ming building work in Tunxi District. Cheng's Three Mansions reflects Ming craft in Huangshan City and Tunxi District. Records for Cheng's Three Mansions place it in Tunxi District, Huangshan City. Cheng's Three Mansions is recorded as Ming building in Tunxi District.

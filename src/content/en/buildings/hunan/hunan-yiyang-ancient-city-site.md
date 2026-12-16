@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Yiyang Ancient City Site is located at 28.5825 N, 112.3683 E in Heshan District, Yiyang City, Hunan Province. Yiyang Ancient City Site is associated with City Wall in Heshan District. Yiyang Ancient City Site joined the national list in 2019 near Yiyang City. Records for Yiyang Ancient City Site place it in Heshan District, Yiyang City.
+Yiyang Ancient City Site is a Eastern Zhou site in Heshan District, Yiyang City, Hunan Province. Yiyang Ancient City Site is associated with City Wall in Heshan District. Yiyang Ancient City Site joined the national list in 2019 near Yiyang City. Records for Yiyang Ancient City Site place it in Heshan District, Yiyang City.
 
 ## History
 Archives in Yiyang City link Yiyang Ancient City Site to Heshan District. Yiyang Ancient City Site shaped the Heshan District landscape across the Eastern Zhou era.
 
 ## Architecture
-At 28.5825 N, 112.3683 E, Yiyang Ancient City Site shows site form. Details of Yiyang Ancient City Site show City Wall work in Heshan District.
+Yiyang Ancient City Site shows Eastern Zhou site form in Heshan District. Details of Yiyang Ancient City Site show City Wall work in Heshan District.
 
 ## Features
 Yiyang Ancient City Site connects City Wall practice with Heshan District. Yiyang Ancient City Site brings City Wall heritage into Yiyang City focus.

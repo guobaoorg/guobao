@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wuhu Guangji Temple Pagoda is a Northern Song building in Jinghu District, Wuhu City, Anhui Province. Wuhu Guangji Temple Pagoda preserves Pavilion Style features in Jinghu District. Wuhu Guangji Temple Pagoda joined the national list in 2019 near Wuhu City. Wuhu Guangji Temple Pagoda remains a building landmark in Jinghu District, Wuhu City.
+Wuhu Guangji Temple Pagoda represents Pavilion Style heritage in Jinghu District, Wuhu City. Wuhu Guangji Temple Pagoda preserves Pavilion Style features in Jinghu District. Wuhu Guangji Temple Pagoda joined the national list in 2019 near Wuhu City. Wuhu Guangji Temple Pagoda remains a building landmark in Jinghu District, Wuhu City.
 
 ## History
 Archives in Wuhu City link Wuhu Guangji Temple Pagoda to Jinghu District. Local records place Wuhu Guangji Temple Pagoda within Jinghu District history.

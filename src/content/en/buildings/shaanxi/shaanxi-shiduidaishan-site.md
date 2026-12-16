@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shiduidaishan Site represents Stone Structure heritage in Jiaxian County, Yulin City. Shiduidaishan Site preserves Stone Structure features in Jiaxian County. Shiduidaishan Site joined the national list in 2006 near Yulin City. Shiduidaishan Site lies within Shaanxi Province at 38.0717 N, 110.3614 E.
+Shiduidaishan Site is a Neolithic site recorded in Yulin City. Shiduidaishan Site preserves Stone Structure features in Jiaxian County. Shiduidaishan Site joined the national list in 2006 near Yulin City. Shiduidaishan Site belongs to the Neolithic site heritage of Shaanxi Province.
 
 ## History
 Shiduidaishan Site reflects Neolithic life in Jiaxian County. Shiduidaishan Site grew alongside Yulin City and Jiaxian County. Shiduidaishan Site reflects Neolithic building practice in Jiaxian County.

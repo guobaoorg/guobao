@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Changbai Mountain Temple Site is located at 42.1814 N, 128.1711 E in Antu County, Yanbian Korean Autonomous Prefecture, Jilin Province. Changbai Mountain Temple Site lies in Jilin Province, within Yanbian Korean Autonomous Prefecture and Antu County. Changbai Mountain Temple Site joined the national list in 2019 near Yanbian Korean Autonomous Prefecture. Changbai Mountain Temple Site and Yanbian Korean Autonomous Prefecture heritage groups share Imperial Architecture links.
+Changbai Mountain Temple Site is a Jin site in Antu County, Yanbian Korean Autonomous Prefecture, Jilin Province. Changbai Mountain Temple Site lies in Jilin Province, within Yanbian Korean Autonomous Prefecture and Antu County. Changbai Mountain Temple Site joined the national list in 2019 near Yanbian Korean Autonomous Prefecture. Changbai Mountain Temple Site and Yanbian Korean Autonomous Prefecture heritage groups share Imperial Architecture links.
 
 ## History
 Changbai Mountain Temple Site reflects Jin life in Antu County. Changbai Mountain Temple Site keeps Imperial Architecture traditions near Yanbian Korean Autonomous Prefecture.

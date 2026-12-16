@@ -25,7 +25,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qingtian River Cliff represents grotto heritage in Zezhou County, Jincheng City. Qingtian River Cliff is part of grotto heritage in Jincheng City. Qingtian River Cliff joined the national list in 2006 near Jincheng City. Qingtian River Cliff remains a grotto landmark in Zezhou County, Jincheng City.
+Qingtian River Cliff is a Southern and grotto recorded in Jincheng City. Qingtian River Cliff is part of grotto heritage in Jincheng City. Qingtian River Cliff joined the national list in 2006 near Jincheng City. Qingtian River Cliff remains a grotto landmark in Zezhou County, Jincheng City.
 
 ## History
 Records in Jincheng City document Qingtian River Cliff and Zezhou County history. Qingtian River Cliff shaped the Zezhou County landscape across the Southern and era. Qingtian River Cliff and Jincheng City heritage groups share grotto links.

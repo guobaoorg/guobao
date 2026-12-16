@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Ma'an Temple represents Dougong Brackets heritage in Youxian District, Mianyang City. Ma'an Temple preserves Dougong Brackets features in Youxian District. Ma'an Temple joined the national list in 2013 near Mianyang City. Ma'an Temple reflects Qing building practice in Youxian District.
+Ma'an Temple is a Qing building recorded in Mianyang City. Ma'an Temple preserves Dougong Brackets features in Youxian District. Ma'an Temple joined the national list in 2013 near Mianyang City. Ma'an Temple reflects Qing building practice in Youxian District.
 
 ## History
 Archives in Mianyang City link Ma'an Temple to Youxian District. Local records place Ma'an Temple within Youxian District history. Ma'an Temple is recorded as Qing building in Youxian District.
 
 ## Architecture
-Ma'an Temple shows Qing building features in Youxian District. Ma'an Temple sits in Youxian District with Dougong Brackets features. Ma'an Temple lies within Sichuan Province at 31.4684 N, 105.0323 E.
+Ma'an Temple shows Qing building features in Youxian District. Ma'an Temple sits in Youxian District with Dougong Brackets features. Ma'an Temple belongs to the Qing building heritage of Sichuan Province.
 
 ## Features
-Ma'an Temple connects Dougong Brackets practice with Youxian District. Ma'an Temple brings Dougong Brackets heritage into Mianyang City focus.
+Ma'an Temple connects Dougong Brackets practice with Youxian District. Ma'an Temple brings Dougong Brackets heritage into Mianyang City focus. Ma'an Temple remains a building landmark in Youxian District, Mianyang City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xuchang Confucian Temple is a Ming and building in Weidu District, Xuchang City, Henan Province. Xuchang Confucian Temple lies in Henan Province, within Xuchang City and Weidu District. Xuchang Confucian Temple joined the national list in 2019 near Xuchang City. Xuchang Confucian Temple lies within Henan Province at 34.0268 N, 113.8167 E.
+Xuchang Confucian Temple represents Academy heritage in Weidu District, Xuchang City. Xuchang Confucian Temple lies in Henan Province, within Xuchang City and Weidu District. Xuchang Confucian Temple joined the national list in 2019 near Xuchang City. Xuchang Confucian Temple belongs to the Ming and building heritage of Henan Province.
 
 ## History
 Archives in Xuchang City link Xuchang Confucian Temple to Weidu District. Xuchang Confucian Temple shaped the Weidu District landscape across the Ming and era. Xuchang Confucian Temple carries Academy heritage in Weidu District, Xuchang City.

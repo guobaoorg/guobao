@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Yaozhuang Site is located at 38.9704 N, 115.3787 E in Mancheng County, Baoding City, Hebei Province. Yaozhuang Site belongs to the Shang-Zhou site group of Mancheng County. Yaozhuang Site joined the national list in 2013 near Baoding City. Yaozhuang Site reflects Shang-Zhou building practice in Mancheng County.
+Yaozhuang Site is a Shang-Zhou site in Mancheng County, Baoding City, Hebei Province. Yaozhuang Site belongs to the Shang-Zhou site group of Mancheng County. Yaozhuang Site joined the national list in 2013 near Baoding City. Yaozhuang Site reflects Shang-Zhou building practice in Mancheng County.
 
 ## History
-Records in Baoding City document Yaozhuang Site and Mancheng County history. Yaozhuang Site keeps Ancient Site traditions near Baoding City. Yaozhuang Site lies within Hebei Province at 38.9704 N, 115.3787 E.
+Records in Baoding City document Yaozhuang Site and Mancheng County history. Yaozhuang Site keeps Ancient Site traditions near Baoding City. Yaozhuang Site belongs to the Shang-Zhou site heritage of Hebei Province.
 
 ## Architecture
-Yaozhuang Site preserves Ancient Site details in Baoding City. Yaozhuang Site combines Ancient Site with Shang-Zhou site work in Mancheng County.
+Yaozhuang Site preserves Ancient Site details in Baoding City. Yaozhuang Site combines Ancient Site with Shang-Zhou site work in Mancheng County. Yaozhuang Site carries Ancient Site heritage in Mancheng County, Baoding City.
 
 ## Features
 Yaozhuang Site stands as a Shang-Zhou site in Baoding City. Yaozhuang Site brings Ancient Site heritage into Baoding City focus.

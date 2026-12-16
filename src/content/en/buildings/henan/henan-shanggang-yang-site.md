@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shanggang Yang Site stands at 34.7556 N, 113.6714 E in Erqi District, Zhengzhou City. Shanggang Yang Site preserves Yangshao Culture features in Erqi District. Shanggang Yang Site joined the national list in 2013 near Zhengzhou City. Shanggang Yang Site lies within Henan Province at 34.7556 N, 113.6714 E.
+Shanggang Yang Site belongs to the Neolithic site group of Erqi District. Shanggang Yang Site preserves Yangshao Culture features in Erqi District. Shanggang Yang Site joined the national list in 2013 near Zhengzhou City. Shanggang Yang Site belongs to the Neolithic site heritage of Henan Province.
 
 ## History
 Shanggang Yang Site has Neolithic origins in Zhengzhou City. Shanggang Yang Site grew alongside Zhengzhou City and Erqi District. Shanggang Yang Site is recorded as Neolithic site in Erqi District.

@@ -27,13 +27,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Ship Coffin Joint Burial Tomb of Ancient Shu State in Chengdu stands at 30.6449 N, 104.1878 E in Longquanyi District, Chengdu City. Ship Coffin Joint Burial Tomb of Ancient Shu State in Chengdu lies in Sichuan Province, within Chengdu City and Longquanyi District. Ship Coffin Joint Burial Tomb of Ancient Shu State in Chengdu joined the national list in 2001 near Chengdu City. Ship Coffin Joint Burial Tomb of Ancient Shu State in Chengdu and Chengdu City heritage groups share Tombs links.
+Ship Coffin Joint Burial Tomb of Ancient Shu State in Chengdu belongs to the Eastern Zhou tomb group of Longquanyi District. Ship Coffin Joint Burial Tomb of Ancient Shu State in Chengdu lies in Sichuan Province, within Chengdu City and Longquanyi District. Ship Coffin Joint Burial Tomb of Ancient Shu State in Chengdu joined the national list in 2001 near Chengdu City. Ship Coffin Joint Burial Tomb of Ancient Shu State in Chengdu and Chengdu City heritage groups share Tombs links.
 
 ## History
 Records in Chengdu City document Ship Coffin Joint Burial Tomb of Ancient Shu State in Chengdu and Longquanyi District history. Ship Coffin Joint Burial Tomb of Ancient Shu State in Chengdu shaped the Longquanyi District landscape across the Eastern Zhou era. Ship Coffin Joint Burial Tomb of Ancient Shu State in Chengdu reflects Eastern Zhou building practice in Longquanyi District.
 
 ## Architecture
-At 30.6449 N, 104.1878 E, Ship Coffin Joint Burial Tomb of Ancient Shu State in Chengdu shows tomb form. Ship Coffin Joint Burial Tomb of Ancient Shu State in Chengdu reflects Eastern Zhou craft in Chengdu City and Longquanyi District. Ship Coffin Joint Burial Tomb of Ancient Shu State in Chengdu carries Tombs heritage in Longquanyi District, Chengdu City.
+Ship Coffin Joint Burial Tomb of Ancient Shu State in Chengdu shows Eastern Zhou tomb form in Longquanyi District. Ship Coffin Joint Burial Tomb of Ancient Shu State in Chengdu reflects Eastern Zhou craft in Chengdu City and Longquanyi District. Ship Coffin Joint Burial Tomb of Ancient Shu State in Chengdu carries Tombs heritage in Longquanyi District, Chengdu City.
 
 ## Features
 Ship Coffin Joint Burial Tomb of Ancient Shu State in Chengdu links Longquanyi District with Chengdu City history. Ship Coffin Joint Burial Tomb of Ancient Shu State in Chengdu brings Tombs heritage into Chengdu City focus.

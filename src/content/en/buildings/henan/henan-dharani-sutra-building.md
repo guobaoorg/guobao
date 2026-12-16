@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dharani Sutra Building is a Five Dynasties grotto in Weihui City, Xinxiang City, Henan Province. Dharani Sutra Building is associated with Octagonal in Weihui City. Dharani Sutra Building joined the national list in 2013 near Xinxiang City. Dharani Sutra Building remains a grotto landmark in Weihui City, Xinxiang City.
+Dharani Sutra Building represents Octagonal heritage in Weihui City, Xinxiang City. Dharani Sutra Building is associated with Octagonal in Weihui City. Dharani Sutra Building joined the national list in 2013 near Xinxiang City. Dharani Sutra Building remains a grotto landmark in Weihui City, Xinxiang City.
 
 ## History
 Dharani Sutra Building reflects Five Dynasties life in Weihui City. Dharani Sutra Building shaped the Weihui City landscape across the Five Dynasties era. Dharani Sutra Building is recorded as Five Dynasties grotto in Weihui City.

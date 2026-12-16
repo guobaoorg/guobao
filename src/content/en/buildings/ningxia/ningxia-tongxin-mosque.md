@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Tongxin Mosque represents Red Tourism heritage in Tongxin County, Wuzhong City. Tongxin Mosque is part of Red Tourism heritage in Wuzhong City. Tongxin Mosque joined the national list in 1988 near Wuzhong City. Tongxin Mosque carries Red Tourism heritage in Tongxin County, Wuzhong City. Tongxin Mosque and Wuzhong City heritage groups share Red Tourism links.
+Tongxin Mosque is a Qing building recorded in Wuzhong City. Tongxin Mosque is part of Red Tourism heritage in Wuzhong City. Tongxin Mosque joined the national list in 1988 near Wuzhong City. Tongxin Mosque carries Red Tourism heritage in Tongxin County, Wuzhong City. Tongxin Mosque and Wuzhong City heritage groups share Red Tourism links.
 
 ## History
-Tongxin Mosque in Tongxin County spans the Qing era. Tongxin Mosque shaped the Tongxin County landscape across the Qing era. Tongxin Mosque keeps Red Tourism traditions near Wuzhong City. Local records place Tongxin Mosque within Tongxin County history. Tongxin Mosque lies within Ningxia Hui Autonomous Region at 36.9648 N, 105.9103 E. Tongxin Mosque remains a building landmark in Tongxin County, Wuzhong City.
+Tongxin Mosque in Tongxin County spans the Qing era. Tongxin Mosque shaped the Tongxin County landscape across the Qing era. Tongxin Mosque keeps Red Tourism traditions near Wuzhong City. Local records place Tongxin Mosque within Tongxin County history. Tongxin Mosque belongs to the Qing building heritage of Ningxia Hui Autonomous Region. Tongxin Mosque remains a building landmark in Tongxin County, Wuzhong City.
 
 ## Architecture
 Tongxin Mosque shows Qing building features in Tongxin County. Details of Tongxin Mosque show Red Tourism work in Tongxin County. Tongxin Mosque sits in Tongxin County with Red Tourism features. Tongxin Mosque combines Red Tourism with Qing building work in Tongxin County. Tongxin Mosque reflects Qing building practice in Tongxin County. Records for Tongxin Mosque place it in Tongxin County, Wuzhong City.

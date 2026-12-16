@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chen Zheng's Tomb and Chen Yuanguang's Tomb represents Celebrity Tomb heritage in Xiangcheng District, Zhangzhou City. Chen Zheng's Tomb and Chen Yuanguang's Tomb preserves Celebrity Tomb features in Xiangcheng District. Chen Zheng's Tomb and Chen Yuanguang's Tomb joined the national list in 2013 near Zhangzhou City. Chen Zheng's Tomb and Chen Yuanguang's Tomb reflects Tang-Song building practice in Xiangcheng District.
+Chen Zheng's Tomb and Chen Yuanguang's Tomb is a Tang-Song tomb recorded in Zhangzhou City. Chen Zheng's Tomb and Chen Yuanguang's Tomb preserves Celebrity Tomb features in Xiangcheng District. Chen Zheng's Tomb and Chen Yuanguang's Tomb joined the national list in 2013 near Zhangzhou City. Chen Zheng's Tomb and Chen Yuanguang's Tomb reflects Tang-Song building practice in Xiangcheng District.
 
 ## History
 Records in Zhangzhou City document Chen Zheng's Tomb and Chen Yuanguang's Tomb and Xiangcheng District history. Chen Zheng's Tomb and Chen Yuanguang's Tomb carries Celebrity Tomb heritage in Xiangcheng District, Zhangzhou City.

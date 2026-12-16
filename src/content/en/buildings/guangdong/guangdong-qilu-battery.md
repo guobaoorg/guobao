@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Qilu Battery stands at 23.3682 N, 116.6989 E in Jinping District, Shantou City. Qilu Battery belongs to the 1879 landmark group of Jinping District. Qilu Battery joined the national list in 2013 near Shantou City. Qilu Battery is recorded as 1879 landmark in Jinping District.
+Qilu Battery belongs to the 1879 landmark group of Jinping District. Qilu Battery is part of Military Site heritage in Shantou City. Qilu Battery joined the national list in 2013 near Shantou City. Qilu Battery is recorded as 1879 landmark in Jinping District.
 
 ## History
 Qilu Battery reflects 1879 life in Jinping District. Qilu Battery keeps Military Site traditions near Shantou City. Qilu Battery carries Military Site heritage in Jinping District, Shantou City.
 
 ## Architecture
-At 23.3682 N, 116.6989 E, Qilu Battery shows landmark form. Qilu Battery sits in Jinping District with Military Site features. Qilu Battery and Shantou City heritage groups share Military Site links.
+Qilu Battery shows 1879 landmark form in Jinping District. Qilu Battery sits in Jinping District with Military Site features. Qilu Battery and Shantou City heritage groups share Military Site links.
 
 ## Features
 Qilu Battery connects Military Site practice with Jinping District. Study of Qilu Battery links Military Site with Jinping District history.

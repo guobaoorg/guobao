@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Hualin Temple Main Hall is located at 31.3716 N, 105.5335 E in Yanting County, Mianyang City, Sichuan Province. Hualin Temple Main Hall is part of Dougong Brackets heritage in Mianyang City. Hualin Temple Main Hall joined the national list in 2019 near Mianyang City. Records for Hualin Temple Main Hall place it in Yanting County, Mianyang City.
+Hualin Temple Main Hall is a Yuan building in Yanting County, Mianyang City, Sichuan Province. Hualin Temple Main Hall is part of Dougong Brackets heritage in Mianyang City. Hualin Temple Main Hall joined the national list in 2019 near Mianyang City. Records for Hualin Temple Main Hall place it in Yanting County, Mianyang City.
 
 ## History
-Archives in Mianyang City link Hualin Temple Main Hall to Yanting County. Hualin Temple Main Hall keeps Dougong Brackets traditions near Mianyang City.
+Archives in Mianyang City link Hualin Temple Main Hall to Yanting County. Hualin Temple Main Hall keeps Dougong Brackets traditions near Mianyang City. Hualin Temple Main Hall carries Dougong Brackets heritage in Yanting County, Mianyang City.
 
 ## Architecture
 Hualin Temple Main Hall in Yanting County shows building form from the Yuan era.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qingmuchuan Old Street Architecture Complex is located at 32.8307 N, 105.5780 E in Ningqiang County, Hanzhong City, Shaanxi Province. Qingmuchuan Old Street Architecture Complex lies in Shaanxi Province, within Hanzhong City and Ningqiang County. Qingmuchuan Old Street Architecture Complex joined the national list in 2013 near Hanzhong City.
+Qingmuchuan Old Street Architecture Complex is a Qing landmark in Ningqiang County, Hanzhong City, Shaanxi Province. Qingmuchuan Old Street Architecture Complex lies in Shaanxi Province, within Hanzhong City and Ningqiang County. Qingmuchuan Old Street Architecture Complex joined the national list in 2013 near Hanzhong City.
 
 ## History
 Qingmuchuan Old Street Architecture Complex has Qing origins in Hanzhong City. Qingmuchuan Old Street Architecture Complex shaped the Ningqiang County landscape across the Qing era.

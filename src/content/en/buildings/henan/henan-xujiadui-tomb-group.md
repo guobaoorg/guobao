@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xujiadui Tomb Group represents Tomb Cluster heritage in Liangyuan District, Shangqiu City. Xujiadui Tomb Group preserves Tomb Cluster features in Liangyuan District. Xujiadui Tomb Group joined the national list in 2013 near Shangqiu City. Xujiadui Tomb Group lies within Henan Province at 34.4453 N, 115.6085 E.
+Xujiadui Tomb Group is a Eastern Han tomb recorded in Shangqiu City. Xujiadui Tomb Group preserves Tomb Cluster features in Liangyuan District. Xujiadui Tomb Group joined the national list in 2013 near Shangqiu City. Xujiadui Tomb Group belongs to the Eastern Han tomb heritage of Henan Province.
 
 ## History
 Xujiadui Tomb Group reflects Eastern Han life in Liangyuan District. Local records place Xujiadui Tomb Group within Liangyuan District history. Records for Xujiadui Tomb Group place it in Liangyuan District, Shangqiu City.

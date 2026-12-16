@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Tianzhen Temple is located at 37.5247 N, 111.1401 E in Lishi District, Lvliang City, Shanxi Province. Tianzhen Temple lies in Shanxi Province, within Lvliang City and Lishi District. Tianzhen Temple joined the national list in 2006 near Lvliang City. Tianzhen Temple is recorded as Ming-Qing building in Lishi District.
+Tianzhen Temple is a Ming-Qing building in Lishi District, Lvliang City, Shanxi Province. Tianzhen Temple lies in Shanxi Province, within Lvliang City and Lishi District. Tianzhen Temple joined the national list in 2006 near Lvliang City. Tianzhen Temple is recorded as Ming-Qing building in Lishi District.
 
 ## History
 Tianzhen Temple reflects Ming-Qing life in Lishi District. Tianzhen Temple keeps Taoist Architecture traditions near Lvliang City. Tianzhen Temple carries Taoist Architecture heritage in Lishi District, Lvliang City.
 
 ## Architecture
-Tianzhen Temple preserves Taoist Architecture details in Lvliang City. Tianzhen Temple combines Taoist Architecture with Ming-Qing building work in Lishi District.
+Tianzhen Temple preserves Taoist Architecture details in Lvliang City. Tianzhen Temple combines Taoist Architecture with Ming-Qing building work in Lishi District. Tianzhen Temple reflects Ming-Qing building practice in Lishi District.
 
 ## Features
 Tianzhen Temple stands as a Ming-Qing building in Lvliang City. Study of Tianzhen Temple links Taoist Architecture with Lishi District history.

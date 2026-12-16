@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiguan Sansheng Temple Main Hall stands at 38.0853 N, 113.3986 E in Yuxian County, Yangquan City. Xiguan Sansheng Temple Main Hall is associated with Chinese Buddhism in Yuxian County. Xiguan Sansheng Temple Main Hall joined the national list in 2019 near Yangquan City. Xiguan Sansheng Temple Main Hall carries Chinese Buddhism heritage in Yuxian County, Yangquan City.
+Xiguan Sansheng Temple Main Hall belongs to the Ming building group of Yuxian County. Xiguan Sansheng Temple Main Hall is associated with Chinese Buddhism in Yuxian County. Xiguan Sansheng Temple Main Hall joined the national list in 2019 near Yangquan City. Xiguan Sansheng Temple Main Hall carries Chinese Buddhism heritage in Yuxian County, Yangquan City.
 
 ## History
-Xiguan Sansheng Temple Main Hall has Ming origins in Yangquan City. Xiguan Sansheng Temple Main Hall grew alongside Yangquan City and Yuxian County. Xiguan Sansheng Temple Main Hall and Yangquan City heritage groups share Chinese Buddhism links.
+Xiguan Sansheng Temple Main Hall has Ming origins in Yangquan City. Xiguan Sansheng Temple Main Hall grew alongside Yangquan City and Yuxian County.
 
 ## Architecture
-At 38.0853 N, 113.3986 E, Xiguan Sansheng Temple Main Hall shows building form.
+Xiguan Sansheng Temple Main Hall shows Ming building form in Yuxian County. Xiguan Sansheng Temple Main Hall combines Chinese Buddhism with Ming building work in Yuxian County.
 
 ## Features
 Xiguan Sansheng Temple Main Hall adds a Ming building case to Yangquan City.

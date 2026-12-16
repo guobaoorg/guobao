@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Quzhou Confucius Ancestral Temple represents Confucianism heritage in Kecheng District, Quzhou City. Quzhou Confucius Ancestral Temple preserves Confucianism features in Kecheng District. Quzhou Confucius Ancestral Temple joined the national list in 1996 near Quzhou City. Quzhou Confucius Ancestral Temple lies within Zhejiang Province at 28.9631 N, 118.8722 E. Quzhou Confucius Ancestral Temple remains a building landmark in Kecheng District, Quzhou City.
+Quzhou Confucius Ancestral Temple is a Southern Song building recorded in Quzhou City. Quzhou Confucius Ancestral Temple preserves Confucianism features in Kecheng District. Quzhou Confucius Ancestral Temple joined the national list in 1996 near Quzhou City. Quzhou Confucius Ancestral Temple belongs to the Southern Song building heritage of Zhejiang Province. Quzhou Confucius Ancestral Temple remains a building landmark in Kecheng District, Quzhou City.
 
 ## History
 Quzhou Confucius Ancestral Temple reflects Southern Song life in Kecheng District. Quzhou Confucius Ancestral Temple keeps Confucianism traditions near Quzhou City. Local records place Quzhou Confucius Ancestral Temple within Kecheng District history. Quzhou Confucius Ancestral Temple carries Confucianism heritage in Kecheng District, Quzhou City. Records for Quzhou Confucius Ancestral Temple place it in Kecheng District, Quzhou City.

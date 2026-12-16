@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiaozhang Biyun Temple Main Hall represents Chinese Buddhism heritage in Changzi County, Changzhi City. Xiaozhang Biyun Temple Main Hall preserves Chinese Buddhism features in Changzi County. Xiaozhang Biyun Temple Main Hall joined the national list in 2013 near Changzhi City. Records for Xiaozhang Biyun Temple Main Hall place it in Changzi County, Changzhi City.
+Xiaozhang Biyun Temple Main Hall is a Song building recorded in Changzhi City. Xiaozhang Biyun Temple Main Hall preserves Chinese Buddhism features in Changzi County. Xiaozhang Biyun Temple Main Hall joined the national list in 2013 near Changzhi City. Records for Xiaozhang Biyun Temple Main Hall place it in Changzi County, Changzhi City.
 
 ## History
 Records in Changzhi City document Xiaozhang Biyun Temple Main Hall and Changzi County history. Xiaozhang Biyun Temple Main Hall reflects Song building practice in Changzi County.

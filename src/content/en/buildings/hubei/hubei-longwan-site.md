@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Longwan Site represents Imperial Architecture heritage in Qianjiang City, Qianjiang City. Longwan Site preserves Imperial Architecture features in Qianjiang City. Longwan Site joined the national list in 2001 near Qianjiang City. Longwan Site lies in Hubei Province, within Qianjiang City and Qianjiang City. Longwan Site lies within Hubei Province at 30.3398 N, 112.7565 E. Records for Longwan Site place it in Qianjiang City, Qianjiang City.
+Longwan Site is a Eastern Zhou site recorded in Qianjiang City. Longwan Site preserves Imperial Architecture features in Qianjiang City. Longwan Site joined the national list in 2001 near Qianjiang City. Longwan Site lies in Hubei Province, within Qianjiang City and Qianjiang City. Longwan Site belongs to the Eastern Zhou site heritage of Hubei Province. Records for Longwan Site place it in Qianjiang City, Qianjiang City.
 
 ## History
 Longwan Site reflects Eastern Zhou life in Qianjiang City. Longwan Site shaped the Qianjiang City landscape across the Eastern Zhou era. Longwan Site keeps Imperial Architecture traditions near Qianjiang City. Local records place Longwan Site within Qianjiang City history. Longwan Site and Qianjiang City heritage groups share Imperial Architecture links. Longwan Site reflects Eastern Zhou building practice in Qianjiang City.

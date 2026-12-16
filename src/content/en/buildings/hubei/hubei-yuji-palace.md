@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yuji Palace is a Qing building in Hanyang District, Wuhan City, Hubei Province. Yuji Palace is associated with Altar in Hanyang District. Yuji Palace joined the national list in 2013 near Wuhan City. Yuji Palace carries Altar heritage in Hanyang District, Wuhan City.
+Yuji Palace represents Altar heritage in Hanyang District, Wuhan City. Yuji Palace is associated with Altar in Hanyang District. Yuji Palace joined the national list in 2013 near Wuhan City. Yuji Palace carries Altar heritage in Hanyang District, Wuhan City.
 
 ## History
 Yuji Palace has Qing origins in Wuhan City. Local records place Yuji Palace within Hanyang District history. Yuji Palace remains a building landmark in Hanyang District, Wuhan City.
@@ -35,4 +35,4 @@ Yuji Palace has Qing origins in Wuhan City. Local records place Yuji Palace with
 Yuji Palace preserves Altar details in Wuhan City. Yuji Palace sits in Hanyang District with Altar features. Yuji Palace and Wuhan City heritage groups share Altar links.
 
 ## Features
-Yuji Palace adds a Qing building case to Wuhan City. Study of Yuji Palace links Altar with Hanyang District history.
+Yuji Palace adds a Qing building case to Wuhan City. Study of Yuji Palace links Altar with Hanyang District history. Yuji Palace belongs to the Qing building heritage of Hubei Province.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Luoxi Temple is a Ming-Qing building in Wutai County, Xinzhou City, Shanxi Province. Luoxi Temple is part of Tibetan Buddhism heritage in Xinzhou City. Luoxi Temple joined the national list in 2013 near Xinzhou City. Records for Luoxi Temple place it in Wutai County, Xinzhou City.
+Luoxi Temple represents Tibetan Buddhism heritage in Wutai County, Xinzhou City. Luoxi Temple is part of Tibetan Buddhism heritage in Xinzhou City. Luoxi Temple joined the national list in 2013 near Xinzhou City. Records for Luoxi Temple place it in Wutai County, Xinzhou City.
 
 ## History
 Luoxi Temple reflects Ming-Qing life in Wutai County. Luoxi Temple grew alongside Xinzhou City and Wutai County. Luoxi Temple carries Tibetan Buddhism heritage in Wutai County, Xinzhou City.

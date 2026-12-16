@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Shaohao Mausoleum and Jingling Palace Ruins stands at 35.5812 N, 116.9808 E in Qufu City, Jining City. Shaohao Mausoleum and Jingling Palace Ruins is associated with Imperial Mausoleums in Qufu City. Shaohao Mausoleum and Jingling Palace Ruins joined the national list in 2019 near Jining City. Shaohao Mausoleum and Jingling Palace Ruins remains a site landmark in Qufu City, Jining City.
+Shaohao Mausoleum and Jingling Palace Ruins belongs to the Song-Qing site group of Qufu City. Shaohao Mausoleum and Jingling Palace Ruins is associated with Imperial Mausoleums in Qufu City. Shaohao Mausoleum and Jingling Palace Ruins joined the national list in 2019 near Jining City. Shaohao Mausoleum and Jingling Palace Ruins remains a site landmark in Qufu City, Jining City.
 
 ## History
 Shaohao Mausoleum and Jingling Palace Ruins in Qufu City spans the Song-Qing era. Shaohao Mausoleum and Jingling Palace Ruins reflects Song-Qing building practice in Qufu City.
 
 ## Architecture
-At 35.5812 N, 116.9808 E, Shaohao Mausoleum and Jingling Palace Ruins shows site form. Records for Shaohao Mausoleum and Jingling Palace Ruins place it in Qufu City, Jining City.
+Shaohao Mausoleum and Jingling Palace Ruins shows Song-Qing site form in Qufu City. Records for Shaohao Mausoleum and Jingling Palace Ruins place it in Qufu City, Jining City.
 
 ## Features
 Shaohao Mausoleum and Jingling Palace Ruins gives Qufu City a Song-Qing reference within Jining City.

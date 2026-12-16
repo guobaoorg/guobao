@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Tomb of Princess Heshuo Duanjing stands at 41.9253 N, 118.6956 E in Karaqin Banner, Chifeng City. Tomb of Princess Heshuo Duanjing is associated with Ancient Tomb in Karaqin Banner. Tomb of Princess Heshuo Duanjing joined the national list in 2013 near Chifeng City. Records for Tomb of Princess Heshuo Duanjing place it in Karaqin Banner, Chifeng City.
+Tomb of Princess Heshuo Duanjing belongs to the Qing tomb group of Karaqin Banner. Tomb of Princess Heshuo Duanjing is associated with Ancient Tomb in Karaqin Banner. Tomb of Princess Heshuo Duanjing joined the national list in 2013 near Chifeng City. Records for Tomb of Princess Heshuo Duanjing place it in Karaqin Banner, Chifeng City.
 
 ## History
-Tomb of Princess Heshuo Duanjing in Karaqin Banner spans the Qing era. Tomb of Princess Heshuo Duanjing shaped the Karaqin Banner landscape across the Qing era. Tomb of Princess Heshuo Duanjing reflects Qing building practice in Karaqin Banner.
+Tomb of Princess Heshuo Duanjing in Karaqin Banner spans the Qing era. Tomb of Princess Heshuo Duanjing shaped the Karaqin Banner landscape across the Qing era.
 
 ## Architecture
-At 41.9253 N, 118.6956 E, Tomb of Princess Heshuo Duanjing shows tomb form.
+Tomb of Princess Heshuo Duanjing shows Qing tomb form in Karaqin Banner. Tomb of Princess Heshuo Duanjing sits in Karaqin Banner with Ancient Tomb features.
 
 ## Features
 Tomb of Princess Heshuo Duanjing stands as a Qing tomb in Chifeng City.

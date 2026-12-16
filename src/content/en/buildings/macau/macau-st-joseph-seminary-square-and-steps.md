@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-St. Joseph Seminary, Square and Steps stands at 22.1921 N, 113.5370 E in Peninsula, Peninsula. St. Joseph Seminary, Square and Steps lies in Macau Special Administrative Region, within Peninsula and Peninsula. St. Joseph Seminary, Square and Steps is protected under the national register listing from 1992 near Peninsula. St. Joseph Seminary, Square and Steps remains a monument landmark in Peninsula, Peninsula.
+St. Joseph Seminary, Square and Steps belongs to the Qing (1860) monument group of Peninsula. St. Joseph Seminary, Square and Steps lies in Macau Special Administrative Region, within Peninsula and Peninsula. St. Joseph Seminary, Square and Steps is protected under the national register listing from 1992 near Peninsula. St. Joseph Seminary, Square and Steps remains a monument landmark in Peninsula, Peninsula.
 
 ## History
 St. Joseph Seminary, Square and Steps reflects Qing (1860) life in Peninsula. Local records place St. Joseph Seminary, Square and Steps within Peninsula history. St. Joseph Seminary, Square and Steps carries Brick and heritage in Peninsula, Peninsula.

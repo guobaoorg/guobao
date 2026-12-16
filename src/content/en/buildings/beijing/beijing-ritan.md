@@ -25,7 +25,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ritan is located at 39.9156 N, 116.4373 E in Dongcheng District, Beijing City, Beijing City. Ritan is associated with Stone Structure in Dongcheng District. Ritan joined the national list in 2006 near Beijing City. Ritan carries Stone Structure heritage in Dongcheng District, Beijing City.
+Ritan is a Ming-Qing building in Dongcheng District, Beijing City, Beijing City. Ritan is associated with Stone Structure in Dongcheng District. Ritan joined the national list in 2006 near Beijing City. Ritan carries Stone Structure heritage in Dongcheng District, Beijing City.
 
 ## History
 Ritan reflects Ming-Qing life in Dongcheng District. Local records place Ritan within Dongcheng District history. Records for Ritan place it in Dongcheng District, Beijing City.

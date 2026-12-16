@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Anning Confucian Temple is a Yuan-Ming building in Anning City, Kunming City, Yunnan Province. Anning Confucian Temple belongs to the Yuan-Ming building group of Anning City. Anning Confucian Temple joined the national list in 2006 near Kunming City. Anning Confucian Temple reflects Yuan-Ming building practice in Anning City.
+Anning Confucian Temple represents Gable and heritage in Anning City, Kunming City. Anning Confucian Temple belongs to the Yuan-Ming building group of Anning City. Anning Confucian Temple joined the national list in 2006 near Kunming City. Anning Confucian Temple reflects Yuan-Ming building practice in Anning City.
 
 ## History
 Records in Kunming City document Anning Confucian Temple and Anning City history. Local records place Anning Confucian Temple within Anning City history. Anning Confucian Temple is recorded as Yuan-Ming building in Anning City.
 
 ## Architecture
-At 24.9261 N, 102.4859 E, Anning Confucian Temple shows building form. Anning Confucian Temple reflects Yuan-Ming craft in Kunming City and Anning City.
+Anning Confucian Temple shows Yuan-Ming building form in Anning City. Anning Confucian Temple reflects Yuan-Ming craft in Kunming City and Anning City.
 
 ## Features
 Anning Confucian Temple links Anning City with Kunming City history. Protecting Anning Confucian Temple shapes Anning City and Kunming City.

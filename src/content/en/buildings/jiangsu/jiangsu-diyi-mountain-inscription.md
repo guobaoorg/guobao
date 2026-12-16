@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Diyi Mountain Inscription is a Republic grotto in Xuyi County, Huai'an City, Jiangsu Province. Diyi Mountain Inscription lies in Jiangsu Province, within Huai'an City and Xuyi County. Diyi Mountain Inscription joined the national list in 2013 near Huai'an City. Diyi Mountain Inscription and Huai'an City heritage groups share Calligraphy links.
+Diyi Mountain Inscription represents Calligraphy heritage in Xuyi County, Huai'an City. Diyi Mountain Inscription lies in Jiangsu Province, within Huai'an City and Xuyi County. Diyi Mountain Inscription joined the national list in 2013 near Huai'an City. Diyi Mountain Inscription and Huai'an City heritage groups share Calligraphy links.
 
 ## History
 Diyi Mountain Inscription has Republic origins in Huai'an City. Diyi Mountain Inscription grew alongside Huai'an City and Xuyi County. Diyi Mountain Inscription carries Calligraphy heritage in Xuyi County, Huai'an City.

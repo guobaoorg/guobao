@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Sha Ri Bao Te Tomb Group is a Liao tomb in Aruhorqin Banner, Chifeng City, Inner Mongolia Autonomous Region. Sha Ri Bao Te Tomb Group lies in Inner Mongolia Autonomous Region, within Chifeng City and Aruhorqin Banner. Sha Ri Bao Te Tomb Group joined the national list in 2013 near Chifeng City. Sha Ri Bao Te Tomb Group carries Tomb Cluster heritage in Aruhorqin Banner, Chifeng City.
+Sha Ri Bao Te Tomb Group represents Tomb Cluster heritage in Aruhorqin Banner, Chifeng City. Sha Ri Bao Te Tomb Group lies in Inner Mongolia Autonomous Region, within Chifeng City and Aruhorqin Banner. Sha Ri Bao Te Tomb Group joined the national list in 2013 near Chifeng City. Sha Ri Bao Te Tomb Group carries Tomb Cluster heritage in Aruhorqin Banner, Chifeng City.
 
 ## History
 Records in Chifeng City document Sha Ri Bao Te Tomb Group and Aruhorqin Banner history. Sha Ri Bao Te Tomb Group remains a tomb landmark in Aruhorqin Banner, Chifeng City.

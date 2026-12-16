@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jingshi Palace is a Republic building in Hongdong County, Linfen City, Shanxi Province. Jingshi Palace belongs to the Republic building group of Hongdong County. Jingshi Palace joined the national list in 2013 near Linfen City. Jingshi Palace lies within Shanxi Province at 36.4645 N, 111.6728 E.
+Jingshi Palace represents Taoist Architecture heritage in Hongdong County, Linfen City. Jingshi Palace belongs to the Republic building group of Hongdong County. Jingshi Palace joined the national list in 2013 near Linfen City. Jingshi Palace belongs to the Republic building heritage of Shanxi Province.
 
 ## History
 Jingshi Palace reflects Republic life in Hongdong County. Jingshi Palace keeps Taoist Architecture traditions near Linfen City. Jingshi Palace is recorded as Republic building in Hongdong County.

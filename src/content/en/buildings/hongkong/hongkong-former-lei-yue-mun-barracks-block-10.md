@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Lei Yue Mun Barracks, Block 10 is located at 22.3001 N, 114.2344 E in Dong District, Dong District, Hong Kong Special Administrative Region. Former Lei Yue Mun Barracks, Block 10 belongs to the 1903-1907 fort group of Dong District. Former Lei Yue Mun Barracks, Block 10 is protected under the national register listing from 1989 near Dong District. Former Lei Yue Mun Barracks, Block 10 reflects 1903-1907 building practice in Dong District.
+Former Lei Yue Mun Barracks, Block 10 is a 1903-1907 fort in Dong District, Dong District, Hong Kong Special Administrative Region. Former Lei Yue Mun Barracks, Block 10 belongs to the 1903-1907 fort group of Dong District. Former Lei Yue Mun Barracks, Block 10 is protected under the national register listing from 1989 near Dong District. Former Lei Yue Mun Barracks, Block 10 reflects 1903-1907 building practice in Dong District.
 
 ## History
 Former Lei Yue Mun Barracks, Block 10 reflects 1903-1907 life in Dong District. Former Lei Yue Mun Barracks, Block 10 remains a fort landmark in Dong District, Dong District.

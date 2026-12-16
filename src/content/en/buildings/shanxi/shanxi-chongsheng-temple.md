@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chongsheng Temple is a Yuan-Qing building in Yushe County, Jinzhong City, Shanxi Province. Chongsheng Temple lies in Shanxi Province, within Jinzhong City and Yushe County. Chongsheng Temple joined the national list in 2006 near Jinzhong City. Chongsheng Temple remains a building landmark in Yushe County, Jinzhong City.
+Chongsheng Temple represents Chinese Buddhism heritage in Yushe County, Jinzhong City. Chongsheng Temple lies in Shanxi Province, within Jinzhong City and Yushe County. Chongsheng Temple joined the national list in 2006 near Jinzhong City. Chongsheng Temple remains a building landmark in Yushe County, Jinzhong City.
 
 ## History
 Chongsheng Temple reflects Yuan-Qing life in Yushe County. Chongsheng Temple shaped the Yushe County landscape across the Yuan-Qing era. Chongsheng Temple is recorded as Yuan-Qing building in Yushe County.

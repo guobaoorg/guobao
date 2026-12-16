@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shajinglu General Manager's Mansion Ancient City represents City Wall heritage in Siziwang Banner, Ulanqab City. Shajinglu General Manager's Mansion Ancient City belongs to the Yuan site group of Siziwang Banner. Shajinglu General Manager's Mansion Ancient City joined the national list in 2006 near Ulanqab City. Shajinglu General Manager's Mansion Ancient City reflects Yuan building practice in Siziwang Banner.
+Shajinglu General Manager's Mansion Ancient City is a Yuan site recorded in Ulanqab City. Shajinglu General Manager's Mansion Ancient City belongs to the Yuan site group of Siziwang Banner. Shajinglu General Manager's Mansion Ancient City joined the national list in 2006 near Ulanqab City. Shajinglu General Manager's Mansion Ancient City reflects Yuan building practice in Siziwang Banner.
 
 ## History
 Archives in Ulanqab City link Shajinglu General Manager's Mansion Ancient City to Siziwang Banner. Shajinglu General Manager's Mansion Ancient City remains a site landmark in Siziwang Banner, Ulanqab City.

@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhangbi Ancient Fortress is located at 36.9614 N, 111.9674 E in Jiexiu City, Jinzhong City, Shanxi Province. Zhangbi Ancient Fortress is part of Ancient Village heritage in Jinzhong City. Zhangbi Ancient Fortress joined the national list in 2006 near Jinzhong City. Records for Zhangbi Ancient Fortress place it in Jiexiu City, Jinzhong City.
+Zhangbi Ancient Fortress is a Song-Qing building in Jiexiu City, Jinzhong City, Shanxi Province. Zhangbi Ancient Fortress is part of Ancient Village heritage in Jinzhong City. Zhangbi Ancient Fortress joined the national list in 2006 near Jinzhong City. Records for Zhangbi Ancient Fortress place it in Jiexiu City, Jinzhong City.
 
 ## History
 Zhangbi Ancient Fortress reflects Song-Qing life in Jiexiu City. Local records place Zhangbi Ancient Fortress within Jiexiu City history. Zhangbi Ancient Fortress is recorded as Song-Qing building in Jiexiu City.
 
 ## Architecture
-At 36.9614 N, 111.9674 E, Zhangbi Ancient Fortress shows building form. Zhangbi Ancient Fortress combines Ancient Village with Song-Qing building work in Jiexiu City.
+Zhangbi Ancient Fortress shows Song-Qing building form in Jiexiu City. Zhangbi Ancient Fortress combines Ancient Village with Song-Qing building work in Jiexiu City.
 
 ## Features
 Zhangbi Ancient Fortress connects Ancient Village practice with Jiexiu City. Protecting Zhangbi Ancient Fortress shapes Jiexiu City and Jinzhong City.

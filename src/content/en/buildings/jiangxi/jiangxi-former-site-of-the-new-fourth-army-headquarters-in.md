@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the New Fourth Army Headquarters in Nanchang is located at 28.6706 N, 115.8908 E in Xihu District, Nanchang City, Jiangxi Province. Former Site of the New Fourth Army Headquarters in Nanchang belongs to the 1938 landmark group of Xihu District. Former Site of the New Fourth Army Headquarters in Nanchang joined the national list in 2006 near Nanchang City. Former Site of the New Fourth Army Headquarters in Nanchang remains a landmark landmark in Xihu District, Nanchang City.
+Former Site of the New Fourth Army Headquarters in Nanchang is a 1938 landmark in Xihu District, Nanchang City, Jiangxi Province. Former Site of the New Fourth Army Headquarters in Nanchang belongs to the 1938 landmark group of Xihu District. Former Site of the New Fourth Army Headquarters in Nanchang joined the national list in 2006 near Nanchang City. Former Site of the New Fourth Army Headquarters in Nanchang remains a landmark landmark in Xihu District, Nanchang City.
 
 ## History
 Archives in Nanchang City link Former Site of the New Fourth Army Headquarters in Nanchang to Xihu District.
 
 ## Architecture
-At 28.6706 N, 115.8908 E, Former Site of the New Fourth Army Headquarters in Nanchang shows landmark form.
+Former Site of the New Fourth Army Headquarters in Nanchang shows 1938 landmark form in Xihu District.
 
 ## Features
 Former Site of the New Fourth Army Headquarters in Nanchang links Xihu District with Nanchang City history.

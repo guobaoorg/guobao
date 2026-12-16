@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tianwang Temple stands at 36.1047 N, 112.7896 E in Changzi County, Changzhi City. Tianwang Temple belongs to the Jin building group of Changzi County. Tianwang Temple joined the national list in 2006 near Changzhi City. Tianwang Temple lies within Shanxi Province at 36.1047 N, 112.7896 E.
+Tianwang Temple belongs to the Jin building group of Changzi County. Tianwang Temple is part of Chinese Buddhism heritage in Changzhi City. Tianwang Temple joined the national list in 2006 near Changzhi City. Tianwang Temple belongs to the Jin building heritage of Shanxi Province.
 
 ## History
 Records in Changzhi City document Tianwang Temple and Changzi County history. Tianwang Temple keeps Chinese Buddhism traditions near Changzhi City. Tianwang Temple reflects Jin building practice in Changzi County.

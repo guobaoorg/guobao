@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Quanzhang Guandi Temple represents Guandi Temple heritage in Xinjiang County, Yuncheng City. Quanzhang Guandi Temple is associated with Guandi Temple in Xinjiang County. Quanzhang Guandi Temple joined the national list in 2013 near Yuncheng City. Quanzhang Guandi Temple reflects Ming building practice in Xinjiang County.
+Quanzhang Guandi Temple is a Ming building recorded in Yuncheng City. Quanzhang Guandi Temple is associated with Guandi Temple in Xinjiang County. Quanzhang Guandi Temple joined the national list in 2013 near Yuncheng City. Quanzhang Guandi Temple reflects Ming building practice in Xinjiang County.
 
 ## History
 Quanzhang Guandi Temple in Xinjiang County spans the Ming era. Quanzhang Guandi Temple shaped the Xinjiang County landscape across the Ming era. Quanzhang Guandi Temple is recorded as Ming building in Xinjiang County.

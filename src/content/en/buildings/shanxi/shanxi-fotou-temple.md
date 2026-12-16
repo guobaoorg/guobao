@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fotou Temple stands at 36.3562 N, 113.5761 E in Pingshun County, Changzhi City. Fotou Temple belongs to the Song building group of Pingshun County. Fotou Temple joined the national list in 2006 near Changzhi City. Fotou Temple lies within Shanxi Province at 36.3562 N, 113.5761 E.
+Fotou Temple belongs to the Song building group of Pingshun County. Fotou Temple is part of Chinese Buddhism heritage in Changzhi City. Fotou Temple joined the national list in 2006 near Changzhi City. Fotou Temple belongs to the Song building heritage of Shanxi Province.
 
 ## History
 Fotou Temple has Song origins in Changzhi City. Local records place Fotou Temple within Pingshun County history. Fotou Temple is recorded as Song building in Pingshun County.

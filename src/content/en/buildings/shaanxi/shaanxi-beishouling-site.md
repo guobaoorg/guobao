@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Beishouling Site is located at 34.3856 N, 107.1546 E in Jintai District, Baoji City, Shaanxi Province. Beishouling Site preserves Yangshao Culture features in Jintai District. Beishouling Site joined the national list in 2006 near Baoji City. Beishouling Site lies within Shaanxi Province at 34.3856 N, 107.1546 E.
+Beishouling Site is a Neolithic site in Jintai District, Baoji City, Shaanxi Province. Beishouling Site preserves Yangshao Culture features in Jintai District. Beishouling Site joined the national list in 2006 near Baoji City. Beishouling Site belongs to the Neolithic site heritage of Shaanxi Province.
 
 ## History
 Records in Baoji City document Beishouling Site and Jintai District history. Beishouling Site keeps Yangshao Culture traditions near Baoji City. Beishouling Site remains a site landmark in Jintai District, Baoji City.
 
 ## Architecture
-Beishouling Site retains Yangshao Culture features near Jintai District. Details of Beishouling Site show Yangshao Culture work in Jintai District.
+Beishouling Site retains Yangshao Culture features near Jintai District. Details of Beishouling Site show Yangshao Culture work in Jintai District. Beishouling Site reflects Neolithic building practice in Jintai District.
 
 ## Features
 Beishouling Site links Jintai District with Baoji City history. Beishouling Site connects Yangshao Culture heritage with Baoji City and Jintai District.

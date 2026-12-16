@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Bajiazi City Site is located at 41.4012 N, 119.6373 E in Jianping County, Chaoyang City, Liaoning Province. Bajiazi City Site is associated with Rammed Earth in Jianping County. Bajiazi City Site joined the national list in 2013 near Chaoyang City. Bajiazi City Site lies within Liaoning Province at 41.4012 N, 119.6373 E.
+Bajiazi City Site is a Liao-Yuan site in Jianping County, Chaoyang City, Liaoning Province. Bajiazi City Site is associated with Rammed Earth in Jianping County. Bajiazi City Site joined the national list in 2013 near Chaoyang City. Bajiazi City Site belongs to the Liao-Yuan site heritage of Liaoning Province.
 
 ## History
 Archives in Chaoyang City link Bajiazi City Site to Jianping County. Bajiazi City Site keeps Rammed Earth traditions near Chaoyang City. Bajiazi City Site carries Rammed Earth heritage in Jianping County, Chaoyang City.

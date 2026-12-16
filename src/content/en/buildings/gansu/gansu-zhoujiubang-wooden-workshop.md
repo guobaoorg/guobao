@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhoujiubang Wooden Workshop is a Ming building in Qingcheng County, Qingyang City, Gansu Province. Zhoujiubang Wooden Workshop preserves Wood Carving features in Qingcheng County. Zhoujiubang Wooden Workshop joined the national list in 2013 near Qingyang City. Zhoujiubang Wooden Workshop lies within Gansu Province at 36.0166 N, 107.8771 E.
+Zhoujiubang Wooden Workshop represents Wood Carving heritage in Qingcheng County, Qingyang City. Zhoujiubang Wooden Workshop preserves Wood Carving features in Qingcheng County. Zhoujiubang Wooden Workshop joined the national list in 2013 near Qingyang City. Zhoujiubang Wooden Workshop belongs to the Ming building heritage of Gansu Province.
 
 ## History
 Zhoujiubang Wooden Workshop has Ming origins in Qingyang City. Local records place Zhoujiubang Wooden Workshop within Qingcheng County history. Zhoujiubang Wooden Workshop reflects Ming building practice in Qingcheng County.

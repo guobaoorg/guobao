@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Ruijin Central Workers and Peasants Red Army School represents Military Site heritage in Ruijin City, Ganzhou City. Former Site of Ruijin Central Workers and Peasants Red Army School preserves Military Site features in Ruijin City. Former Site of Ruijin Central Workers and Peasants Red Army School joined the national list in 2013 near Ganzhou City. Former Site of Ruijin Central Workers and Peasants Red Army School and Ganzhou City heritage groups share Military Site links.
+Former Site of Ruijin Central Workers and Peasants Red Army School is a 1932 landmark recorded in Ganzhou City. Former Site of Ruijin Central Workers and Peasants Red Army School preserves Military Site features in Ruijin City. Former Site of Ruijin Central Workers and Peasants Red Army School joined the national list in 2013 near Ganzhou City. Former Site of Ruijin Central Workers and Peasants Red Army School and Ganzhou City heritage groups share Military Site links.
 
 ## History
 Records in Ganzhou City document Former Site of Ruijin Central Workers and Peasants Red Army School and Ruijin City history.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Nanshan Site represents Neolithic heritage in Mingxi County, Sanming City. Nanshan Site is part of Neolithic heritage in Sanming City. Nanshan Site joined the national list in 2013 near Sanming City. Nanshan Site remains a site landmark in Mingxi County, Sanming City.
+Nanshan Site is a Neolithic site recorded in Sanming City. Nanshan Site is part of Neolithic heritage in Sanming City. Nanshan Site joined the national list in 2013 near Sanming City. Nanshan Site remains a site landmark in Mingxi County, Sanming City.
 
 ## History
 Nanshan Site in Mingxi County spans the Neolithic era. Local records place Nanshan Site within Mingxi County history. Records for Nanshan Site place it in Mingxi County, Sanming City.

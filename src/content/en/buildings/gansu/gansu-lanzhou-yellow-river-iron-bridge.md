@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Lanzhou Yellow River Iron Bridge represents Bridge heritage in Anning District, Lanzhou City. Lanzhou Yellow River Iron Bridge is associated with Bridge in Anning District. Lanzhou Yellow River Iron Bridge joined the national list in 2006 near Lanzhou City. Lanzhou Yellow River Iron Bridge reflects Qing building practice in Anning District.
+Lanzhou Yellow River Iron Bridge is a Qing landmark recorded in Lanzhou City. Lanzhou Yellow River Iron Bridge is associated with Bridge in Anning District. Lanzhou Yellow River Iron Bridge joined the national list in 2006 near Lanzhou City. Lanzhou Yellow River Iron Bridge reflects Qing building practice in Anning District.
 
 ## History
-Archives in Lanzhou City link Lanzhou Yellow River Iron Bridge to Anning District. Lanzhou Yellow River Iron Bridge lies within Gansu Province at 36.1350 N, 103.5983 E.
+Archives in Lanzhou City link Lanzhou Yellow River Iron Bridge to Anning District. Lanzhou Yellow River Iron Bridge belongs to the Qing landmark heritage of Gansu Province.
 
 ## Architecture
 Lanzhou Yellow River Iron Bridge shows Qing landmark features in Anning District. Lanzhou Yellow River Iron Bridge reflects Qing craft in Lanzhou City and Anning District.

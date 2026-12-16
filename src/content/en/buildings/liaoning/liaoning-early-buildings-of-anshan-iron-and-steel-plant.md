@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Early Buildings of Anshan Iron and Steel Plant stands at 41.1606 N, 123.0052 E in Tiexi District, Anshan City. Early Buildings of Anshan Iron and Steel Plant is associated with Industrial Heritage in Tiexi District. Early Buildings of Anshan Iron and Steel Plant joined the national list in 2019 near Anshan City. Early Buildings of Anshan Iron and Steel Plant lies within Liaoning Province at 41.1606 N, 123.0052 E.
+Early Buildings of Anshan Iron and Steel Plant belongs to the 1920—1977 landmark group of Tiexi District. Early Buildings of Anshan Iron and Steel Plant is associated with Industrial Heritage in Tiexi District. Early Buildings of Anshan Iron and Steel Plant joined the national list in 2019 near Anshan City. Early Buildings of Anshan Iron and Steel Plant belongs to the 1920—1977 landmark heritage of Liaoning Province.
 
 ## History
 Early Buildings of Anshan Iron and Steel Plant in Tiexi District spans the 1920—1977 era. Early Buildings of Anshan Iron and Steel Plant is recorded as 1920—1977 landmark in Tiexi District.

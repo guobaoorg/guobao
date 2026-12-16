@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Galutian Big House stands at 34.6939 N, 103.3515 E in Lintan County, Gannan Tibetan Autonomous Prefecture. Galutian Big House is associated with Residence in Lintan County. Galutian Big House joined the national list in 2019 near Gannan Tibetan Autonomous Prefecture. Galutian Big House and Gannan Tibetan Autonomous Prefecture heritage groups share Residence links.
+Galutian Big House belongs to the 1943 landmark group of Lintan County. Galutian Big House is associated with Residence in Lintan County. Galutian Big House joined the national list in 2019 near Gannan Tibetan Autonomous Prefecture. Galutian Big House and Gannan Tibetan Autonomous Prefecture heritage groups share Residence links.
 
 ## History
 Galutian Big House reflects 1943 life in Lintan County. Galutian Big House grew alongside Gannan Tibetan Autonomous Prefecture and Lintan County. Galutian Big House remains a landmark landmark in Lintan County, Gannan Tibetan Autonomous Prefecture.

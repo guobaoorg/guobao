@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Changzhi Jade Emperor Temple stands at 35.9641 N, 113.1392 E in Changzhi County, Changzhi City. Changzhi Jade Emperor Temple lies in Shanxi Province, within Changzhi City and Changzhi County. Changzhi Jade Emperor Temple joined the national list in 2006 near Changzhi City. Changzhi Jade Emperor Temple reflects Yuan-Qing building practice in Changzhi County.
+Changzhi Jade Emperor Temple belongs to the Yuan-Qing building group of Changzhi County. Changzhi Jade Emperor Temple lies in Shanxi Province, within Changzhi City and Changzhi County. Changzhi Jade Emperor Temple joined the national list in 2006 near Changzhi City. Changzhi Jade Emperor Temple reflects Yuan-Qing building practice in Changzhi County.
 
 ## History
 Archives in Changzhi City link Changzhi Jade Emperor Temple to Changzhi County. Changzhi Jade Emperor Temple shaped the Changzhi County landscape across the Yuan-Qing era.

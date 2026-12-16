@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Penha Governor's Residence (Now Government House) is located at 22.1922 N, 113.5624 E in Peninsula, Peninsula, Macau Special Administrative Region. Former Penha Governor's Residence (Now Government House) preserves Temples features in Peninsula. Former Penha Governor's Residence (Now Government House) is protected under the national register listing from 1992 near Peninsula. Former Penha Governor's Residence (Now Government House) carries Temples heritage in Peninsula, Peninsula.
+Former Penha Governor's Residence (Now Government House) is a Qing building in Peninsula, Peninsula, Macau Special Administrative Region. Former Penha Governor's Residence (Now Government House) preserves Temples features in Peninsula. Former Penha Governor's Residence (Now Government House) is protected under the national register listing from 1992 near Peninsula. Former Penha Governor's Residence (Now Government House) carries Temples heritage in Peninsula, Peninsula.
 
 ## History
-Former Penha Governor's Residence (Now Government House) in Peninsula spans the Qing era. Former Penha Governor's Residence (Now Government House) lies within Macau Special Administrative Region at 22.1922 N, 113.5624 E.
+Former Penha Governor's Residence (Now Government House) in Peninsula spans the Qing era. Former Penha Governor's Residence (Now Government House) belongs to the Qing building heritage of Macau Special Administrative Region.
 
 ## Architecture
 Former Penha Governor's Residence (Now Government House) shows Qing building features in Peninsula.

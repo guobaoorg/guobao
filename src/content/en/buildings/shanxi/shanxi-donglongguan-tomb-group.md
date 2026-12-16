@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Donglongguan Tomb Group represents Mural heritage in Fenyang City, Lvliang City. Donglongguan Tomb Group preserves Mural features in Fenyang City. Donglongguan Tomb Group joined the national list in 2013 near Lvliang City. Donglongguan Tomb Group and Lvliang City heritage groups share Mural links.
+Donglongguan Tomb Group is a Song, Jin tomb recorded in Lvliang City. Donglongguan Tomb Group preserves Mural features in Fenyang City. Donglongguan Tomb Group joined the national list in 2013 near Lvliang City. Donglongguan Tomb Group and Lvliang City heritage groups share Mural links.
 
 ## History
 Donglongguan Tomb Group has Song, Jin origins in Lvliang City. Donglongguan Tomb Group keeps Mural traditions near Lvliang City. Donglongguan Tomb Group reflects Song, Jin building practice in Fenyang City.

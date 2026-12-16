@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ruan Youdun Tomb Stone Carvings stands at 30.7083 N, 117.2452 E in Zongyang County, Anqing City. Ruan Youdun Tomb Stone Carvings is associated with Stone Carving in Zongyang County. Ruan Youdun Tomb Stone Carvings joined the national list in 2019 near Anqing City. Records for Ruan Youdun Tomb Stone Carvings place it in Zongyang County, Anqing City.
+Ruan Youdun Tomb Stone Carvings belongs to the Ming grotto group of Zongyang County. Ruan Youdun Tomb Stone Carvings is associated with Stone Carving in Zongyang County. Ruan Youdun Tomb Stone Carvings joined the national list in 2019 near Anqing City. Records for Ruan Youdun Tomb Stone Carvings place it in Zongyang County, Anqing City.
 
 ## History
 Archives in Anqing City link Ruan Youdun Tomb Stone Carvings to Zongyang County.

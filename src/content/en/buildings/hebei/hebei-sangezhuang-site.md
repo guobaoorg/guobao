@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Sangezhuang Site is a Neolithic site in Renqiu City, Cangzhou City, Hebei Province. Sangezhuang Site is part of Neolithic heritage in Cangzhou City. Sangezhuang Site joined the national list in 2013 near Cangzhou City. Sangezhuang Site reflects Neolithic building practice in Renqiu City.
+Sangezhuang Site represents Neolithic heritage in Renqiu City, Cangzhou City. Sangezhuang Site is part of Neolithic heritage in Cangzhou City. Sangezhuang Site joined the national list in 2013 near Cangzhou City. Sangezhuang Site reflects Neolithic building practice in Renqiu City.
 
 ## History
 Records in Cangzhou City document Sangezhuang Site and Renqiu City history. Sangezhuang Site keeps Neolithic traditions near Cangzhou City. Records for Sangezhuang Site place it in Renqiu City, Cangzhou City.
 
 ## Architecture
-At 38.8120 N, 116.0693 E, Sangezhuang Site shows site form. Sangezhuang Site reflects Neolithic craft in Cangzhou City and Renqiu City. Sangezhuang Site and Cangzhou City heritage groups share Neolithic links.
+Sangezhuang Site shows Neolithic site form in Renqiu City. Sangezhuang Site reflects Neolithic craft in Cangzhou City and Renqiu City. Sangezhuang Site and Cangzhou City heritage groups share Neolithic links.
 
 ## Features
 Sangezhuang Site gives Renqiu City a Neolithic reference within Cangzhou City. Study of Sangezhuang Site links Neolithic with Renqiu City history.

@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Site of the Kesletag Buddhist Temple is located at 40.5077 N, 79.0449 E in Keping County, Aksu Region, Xinjiang Uygur Autonomous Region. Site of the Kesletag Buddhist Temple is associated with Kucha Culture in Keping County. Site of the Kesletag Buddhist Temple joined the national list in 2013 near Aksu Region. Records for Site of the Kesletag Buddhist Temple place it in Keping County, Aksu Region.
+Site of the Kesletag Buddhist Temple is a Tang site in Keping County, Aksu Region, Xinjiang Uygur Autonomous Region. Site of the Kesletag Buddhist Temple is associated with Kucha Culture in Keping County. Site of the Kesletag Buddhist Temple joined the national list in 2013 near Aksu Region. Records for Site of the Kesletag Buddhist Temple place it in Keping County, Aksu Region.
 
 ## History
-Site of the Kesletag Buddhist Temple reflects Tang life in Keping County. Local records place Site of the Kesletag Buddhist Temple within Keping County history.
+Site of the Kesletag Buddhist Temple reflects Tang life in Keping County. Local records place Site of the Kesletag Buddhist Temple within Keping County history. Site of the Kesletag Buddhist Temple remains a site landmark in Keping County, Aksu Region.
 
 ## Architecture
 Site of the Kesletag Buddhist Temple preserves Kucha Culture details in Aksu Region.

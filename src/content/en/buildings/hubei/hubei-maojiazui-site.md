@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Maojiazui Site is located at 30.2283 N, 115.4315 E in Qichun County, Huanggang City, Hubei Province. Maojiazui Site is associated with Wooden Structure in Qichun County. Maojiazui Site joined the national list in 2013 near Huanggang City. Maojiazui Site lies within Hubei Province at 30.2283 N, 115.4315 E.
+Maojiazui Site is a Western Zhou site in Qichun County, Huanggang City, Hubei Province. Maojiazui Site is associated with Wooden Structure in Qichun County. Maojiazui Site joined the national list in 2013 near Huanggang City. Maojiazui Site belongs to the Western Zhou site heritage of Hubei Province.
 
 ## History
 Records in Huanggang City document Maojiazui Site and Qichun County history. Maojiazui Site keeps Wooden Structure traditions near Huanggang City. Maojiazui Site reflects Western Zhou building practice in Qichun County.

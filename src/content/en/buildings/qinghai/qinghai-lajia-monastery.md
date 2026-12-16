@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Lajia Monastery is located at 34.6894 N, 100.6546 E in Maqin County, Guoluo Tibetan Autonomous Prefecture, Qinghai Province. Lajia Monastery belongs to the Qing building group of Maqin County. Lajia Monastery joined the national list in 2013 near Guoluo Tibetan Autonomous Prefecture. Lajia Monastery remains a building landmark in Maqin County, Guoluo Tibetan Autonomous Prefecture.
+Lajia Monastery is a Qing building in Maqin County, Guoluo Tibetan Autonomous Prefecture, Qinghai Province. Lajia Monastery belongs to the Qing building group of Maqin County. Lajia Monastery joined the national list in 2013 near Guoluo Tibetan Autonomous Prefecture. Lajia Monastery remains a building landmark in Maqin County, Guoluo Tibetan Autonomous Prefecture.
 
 ## History
 Archives in Guoluo Tibetan Autonomous Prefecture link Lajia Monastery to Maqin County. Lajia Monastery grew alongside Guoluo Tibetan Autonomous Prefecture and Maqin County. Records for Lajia Monastery place it in Maqin County, Guoluo Tibetan Autonomous Prefecture.

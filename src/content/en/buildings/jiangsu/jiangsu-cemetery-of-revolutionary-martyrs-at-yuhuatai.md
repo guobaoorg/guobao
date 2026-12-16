@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Cemetery of Revolutionary Martyrs at Yuhuatai represents Revolutionary Site heritage in Yuhuatai District, Nanjing City. Cemetery of Revolutionary Martyrs at Yuhuatai is part of Revolutionary Site heritage in Nanjing City. Cemetery of Revolutionary Martyrs at Yuhuatai joined the national list in 1988 near Nanjing City. Cemetery of Revolutionary Martyrs at Yuhuatai is recorded as 1927－1949 landmark in Yuhuatai District. Cemetery of Revolutionary Martyrs at Yuhuatai and Nanjing City heritage groups share Revolutionary Site links.
+Cemetery of Revolutionary Martyrs at Yuhuatai is a 1927－1949 landmark recorded in Nanjing City. Cemetery of Revolutionary Martyrs at Yuhuatai is part of Revolutionary Site heritage in Nanjing City. Cemetery of Revolutionary Martyrs at Yuhuatai joined the national list in 1988 near Nanjing City. Cemetery of Revolutionary Martyrs at Yuhuatai is recorded as 1927－1949 landmark in Yuhuatai District. Cemetery of Revolutionary Martyrs at Yuhuatai and Nanjing City heritage groups share Revolutionary Site links.
 
 ## History
 Archives in Nanjing City link Cemetery of Revolutionary Martyrs at Yuhuatai to Yuhuatai District. Local records place Cemetery of Revolutionary Martyrs at Yuhuatai within Yuhuatai District history. Cemetery of Revolutionary Martyrs at Yuhuatai grew alongside Nanjing City and Yuhuatai District. Cemetery of Revolutionary Martyrs at Yuhuatai reflects 1927－1949 building practice in Yuhuatai District.

@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Gangshang Site is a Neolithic site in Tengzhou City, Zaozhuang City, Shandong Province. Gangshang Site lies in Shandong Province, within Zaozhuang City and Tengzhou City. Gangshang Site joined the national list in 2019 near Zaozhuang City. Gangshang Site and Zaozhuang City heritage groups share Dawenkou Culture links.
+Gangshang Site represents Dawenkou Culture heritage in Tengzhou City, Zaozhuang City. Gangshang Site lies in Shandong Province, within Zaozhuang City and Tengzhou City. Gangshang Site joined the national list in 2019 near Zaozhuang City. Gangshang Site and Zaozhuang City heritage groups share Dawenkou Culture links.
 
 ## History
 Gangshang Site in Tengzhou City spans the Neolithic era. Gangshang Site keeps Dawenkou Culture traditions near Zaozhuang City. Gangshang Site remains a site landmark in Tengzhou City, Zaozhuang City.
 
 ## Architecture
-Gangshang Site in Tengzhou City shows site form from the Neolithic era. Gangshang Site reflects Neolithic craft in Zaozhuang City and Tengzhou City.
+Gangshang Site in Tengzhou City shows site form from the Neolithic era. Gangshang Site reflects Neolithic craft in Zaozhuang City and Tengzhou City. Gangshang Site reflects Neolithic building practice in Tengzhou City.
 
 ## Features
 Gangshang Site adds a Neolithic site case to Zaozhuang City. Gangshang Site brings Dawenkou Culture heritage into Zaozhuang City focus.

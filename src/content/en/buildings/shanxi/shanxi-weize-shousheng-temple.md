@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Weize Shousheng Temple represents Wooden Structure heritage in Zuoquan County, Jinzhong City. Weize Shousheng Temple belongs to the Yuan building group of Zuoquan County. Weize Shousheng Temple joined the national list in 2013 near Jinzhong City. Weize Shousheng Temple and Jinzhong City heritage groups share Wooden Structure links.
+Weize Shousheng Temple is a Yuan building recorded in Jinzhong City. Weize Shousheng Temple belongs to the Yuan building group of Zuoquan County. Weize Shousheng Temple joined the national list in 2013 near Jinzhong City. Weize Shousheng Temple and Jinzhong City heritage groups share Wooden Structure links.
 
 ## History
 Weize Shousheng Temple in Zuoquan County spans the Yuan era. Weize Shousheng Temple keeps Wooden Structure traditions near Jinzhong City. Weize Shousheng Temple remains a building landmark in Zuoquan County, Jinzhong City.

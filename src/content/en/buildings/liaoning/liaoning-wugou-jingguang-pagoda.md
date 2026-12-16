@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Wugou Jingguang Pagoda represents Octagonal heritage in Shenhe District, Shenyang City. Wugou Jingguang Pagoda belongs to the Liao building group of Shenhe District. Wugou Jingguang Pagoda joined the national list in 2013 near Shenyang City. Wugou Jingguang Pagoda carries Octagonal heritage in Shenhe District, Shenyang City.
+Wugou Jingguang Pagoda is a Liao building recorded in Shenyang City. Wugou Jingguang Pagoda belongs to the Liao building group of Shenhe District. Wugou Jingguang Pagoda joined the national list in 2013 near Shenyang City. Wugou Jingguang Pagoda carries Octagonal heritage in Shenhe District, Shenyang City.
 
 ## History
-Wugou Jingguang Pagoda in Shenhe District spans the Liao era. Wugou Jingguang Pagoda grew alongside Shenyang City and Shenhe District. Wugou Jingguang Pagoda lies within Liaoning Province at 41.8224 N, 123.4358 E.
+Wugou Jingguang Pagoda in Shenhe District spans the Liao era. Wugou Jingguang Pagoda grew alongside Shenyang City and Shenhe District. Wugou Jingguang Pagoda belongs to the Liao building heritage of Liaoning Province.
 
 ## Architecture
 Wugou Jingguang Pagoda shows Liao building features in Shenhe District. Details of Wugou Jingguang Pagoda show Octagonal work in Shenhe District.

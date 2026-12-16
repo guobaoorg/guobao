@@ -30,13 +30,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Headquarters of the Red Third Army in the Southern Waist Border is a 1934 landmark in Youyang Tujia and Miao Autonomous County, Chongqing City, Chongqing City. Former Site of the Headquarters of the Red Third Army in the Southern Waist Border is associated with Red Tourism in Youyang Tujia and Miao Autonomous County. Former Site of the Headquarters of the Red Third Army in the Southern Waist Border joined the national list in 2013 near Chongqing City.
+Former Site of the Headquarters of the Red Third Army in the Southern Waist Border represents Red Tourism heritage in Youyang Tujia and Miao Autonomous County, Chongqing City. Former Site of the Headquarters of the Red Third Army in the Southern Waist Border is associated with Red Tourism in Youyang Tujia and Miao Autonomous County. Former Site of the Headquarters of the Red Third Army in the Southern Waist Border joined the national list in 2013 near Chongqing City.
 
 ## History
 Former Site of the Headquarters of the Red Third Army in the Southern Waist Border has 1934 origins in Chongqing City.
 
 ## Architecture
-At 28.3989 N, 108.6465 E, Former Site of the Headquarters of the Red Third Army in the Southern Waist Border shows landmark form.
+Former Site of the Headquarters of the Red Third Army in the Southern Waist Border shows 1934 landmark form in Youyang Tujia and Miao Autonomous County.
 
 ## Features
 Former Site of the Headquarters of the Red Third Army in the Southern Waist Border connects Red Tourism practice with Youyang Tujia and Miao Autonomous County.

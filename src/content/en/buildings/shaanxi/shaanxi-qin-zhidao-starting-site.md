@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Qin Zhidao Starting Site represents Ancient Site heritage in Chunhua County, Xianyang City. Qin Zhidao Starting Site belongs to the Qin site group of Chunhua County. Qin Zhidao Starting Site joined the national list in 2013 near Xianyang City. Qin Zhidao Starting Site lies within Shaanxi Province at 34.8005 N, 108.5762 E.
+Qin Zhidao Starting Site is a Qin site recorded in Xianyang City. Qin Zhidao Starting Site belongs to the Qin site group of Chunhua County. Qin Zhidao Starting Site joined the national list in 2013 near Xianyang City. Qin Zhidao Starting Site belongs to the Qin site heritage of Shaanxi Province.
 
 ## History
 Records in Xianyang City document Qin Zhidao Starting Site and Chunhua County history. Records for Qin Zhidao Starting Site place it in Chunhua County, Xianyang City.
 
 ## Architecture
-At 34.8005 N, 108.5762 E, Qin Zhidao Starting Site shows site form. Qin Zhidao Starting Site combines Ancient Site with Qin site work in Chunhua County.
+Qin Zhidao Starting Site shows Qin site form in Chunhua County. Qin Zhidao Starting Site combines Ancient Site with Qin site work in Chunhua County.
 
 ## Features
 Qin Zhidao Starting Site links Chunhua County with Xianyang City history. Protecting Qin Zhidao Starting Site shapes Chunhua County and Xianyang City.

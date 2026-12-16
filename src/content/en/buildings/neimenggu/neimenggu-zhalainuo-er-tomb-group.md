@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhalainuo'er Tomb Group is located at 49.4557 N, 117.7101 E in Manzhouli City, Hulunbuir City, Inner Mongolia Autonomous Region. Zhalainuo'er Tomb Group is associated with Industrial Heritage in Manzhouli City. Zhalainuo'er Tomb Group joined the national list in 2006 near Hulunbuir City. Zhalainuo'er Tomb Group remains a tomb landmark in Manzhouli City, Hulunbuir City.
+Zhalainuo'er Tomb Group is a Han tomb in Manzhouli City, Hulunbuir City, Inner Mongolia Autonomous Region. Zhalainuo'er Tomb Group is associated with Industrial Heritage in Manzhouli City. Zhalainuo'er Tomb Group joined the national list in 2006 near Hulunbuir City. Zhalainuo'er Tomb Group remains a tomb landmark in Manzhouli City, Hulunbuir City.
 
 ## History
 Zhalainuo'er Tomb Group has Han origins in Hulunbuir City. Zhalainuo'er Tomb Group grew alongside Hulunbuir City and Manzhouli City. Zhalainuo'er Tomb Group is recorded as Han tomb in Manzhouli City.

@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Taiyuan Mosque is located at 37.8634 N, 112.5544 E in Yingze District, Taiyuan City, Shanxi Province. Taiyuan Mosque lies in Shanxi Province, within Taiyuan City and Yingze District. Taiyuan Mosque joined the national list in 2013 near Taiyuan City. Taiyuan Mosque carries Wooden Structure heritage in Yingze District, Taiyuan City.
+Taiyuan Mosque is a Ming-Qing building in Yingze District, Taiyuan City, Shanxi Province. Taiyuan Mosque lies in Shanxi Province, within Taiyuan City and Yingze District. Taiyuan Mosque joined the national list in 2013 near Taiyuan City. Taiyuan Mosque carries Wooden Structure heritage in Yingze District, Taiyuan City.
 
 ## History
-Archives in Taiyuan City link Taiyuan Mosque to Yingze District. Taiyuan Mosque grew alongside Taiyuan City and Yingze District. Taiyuan Mosque lies within Shanxi Province at 37.8634 N, 112.5544 E.
+Archives in Taiyuan City link Taiyuan Mosque to Yingze District. Taiyuan Mosque grew alongside Taiyuan City and Yingze District. Taiyuan Mosque belongs to the Ming-Qing building heritage of Shanxi Province.
 
 ## Architecture
-Taiyuan Mosque retains Wooden Structure features near Yingze District. Details of Taiyuan Mosque show Wooden Structure work in Yingze District.
+Taiyuan Mosque retains Wooden Structure features near Yingze District. Details of Taiyuan Mosque show Wooden Structure work in Yingze District. Taiyuan Mosque is recorded as Ming-Qing building in Yingze District.
 
 ## Features
 Taiyuan Mosque links Yingze District with Taiyuan City history. Taiyuan Mosque brings Wooden Structure heritage into Taiyuan City focus.

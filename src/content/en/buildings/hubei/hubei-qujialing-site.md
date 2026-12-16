@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Qujialing Site is located at 30.8328 N, 112.9013 E in Jingshan County, Jingmen City, Hubei Province. Qujialing Site is associated with Qujialing Culture in Jingshan County. Qujialing Site joined the national list in 1988 near Jingmen City. Records for Qujialing Site place it in Jingshan County, Jingmen City. Qujialing Site carries Qujialing Culture heritage in Jingshan County, Jingmen City.
+Qujialing Site is a Neolithic site in Jingshan County, Jingmen City, Hubei Province. Qujialing Site is associated with Qujialing Culture in Jingshan County. Qujialing Site joined the national list in 1988 near Jingmen City. Records for Qujialing Site place it in Jingshan County, Jingmen City. Qujialing Site carries Qujialing Culture heritage in Jingshan County, Jingmen City.
 
 ## History
-Archives in Jingmen City link Qujialing Site to Jingshan County. Qujialing Site keeps Qujialing Culture traditions near Jingmen City. Local records place Qujialing Site within Jingshan County history. Qujialing Site grew alongside Jingmen City and Jingshan County. Qujialing Site and Jingmen City heritage groups share Qujialing Culture links. Qujialing Site lies within Hubei Province at 30.8328 N, 112.9013 E.
+Archives in Jingmen City link Qujialing Site to Jingshan County. Qujialing Site keeps Qujialing Culture traditions near Jingmen City. Local records place Qujialing Site within Jingshan County history. Qujialing Site grew alongside Jingmen City and Jingshan County. Qujialing Site and Jingmen City heritage groups share Qujialing Culture links. Qujialing Site belongs to the Neolithic site heritage of Hubei Province.
 
 ## Architecture
 Qujialing Site retains Qujialing Culture features near Jingshan County. Qujialing Site combines Qujialing Culture with Neolithic site work in Jingshan County. Qujialing Site reflects Neolithic craft in Jingmen City and Jingshan County. Qujialing Site reflects Neolithic building practice in Jingshan County. Qujialing Site is recorded as Neolithic site in Jingshan County.

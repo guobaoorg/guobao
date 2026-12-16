@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Caoxie Village Site is located at 21.6651 N, 109.1880 E in Hepu County, Beihai City, Guangxi Zhuang Autonomous Region. Caoxie Village Site is associated with Silk Road in Hepu County. Caoxie Village Site joined the national list in 2013 near Beihai City. Caoxie Village Site carries Silk Road heritage in Hepu County, Beihai City.
+Caoxie Village Site is a Han site in Hepu County, Beihai City, Guangxi Zhuang Autonomous Region. Caoxie Village Site is associated with Silk Road in Hepu County. Caoxie Village Site joined the national list in 2013 near Beihai City. Caoxie Village Site carries Silk Road heritage in Hepu County, Beihai City.
 
 ## History
-Caoxie Village Site in Hepu County spans the Han era. Local records place Caoxie Village Site within Hepu County history.
+Caoxie Village Site in Hepu County spans the Han era. Local records place Caoxie Village Site within Hepu County history. Caoxie Village Site remains a site landmark in Hepu County, Beihai City.
 
 ## Architecture
 Caoxie Village Site shows Han site features in Hepu County. Caoxie Village Site combines Silk Road with Han site work in Hepu County.

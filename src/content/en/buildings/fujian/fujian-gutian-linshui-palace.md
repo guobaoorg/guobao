@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Gutian Linshui Palace is located at 26.5812 N, 118.7415 E in Gutian County, Ningde City, Fujian Province. Gutian Linshui Palace lies in Fujian Province, within Ningde City and Gutian County. Gutian Linshui Palace joined the national list in 2013 near Ningde City. Gutian Linshui Palace is recorded as Ming-Qing building in Gutian County.
+Gutian Linshui Palace is a Ming-Qing building in Gutian County, Ningde City, Fujian Province. Gutian Linshui Palace lies in Fujian Province, within Ningde City and Gutian County. Gutian Linshui Palace joined the national list in 2013 near Ningde City. Gutian Linshui Palace is recorded as Ming-Qing building in Gutian County.
 
 ## History
 Gutian Linshui Palace in Gutian County spans the Ming-Qing era. Gutian Linshui Palace keeps Taoist Architecture traditions near Ningde City. Gutian Linshui Palace and Ningde City heritage groups share Taoist Architecture links.

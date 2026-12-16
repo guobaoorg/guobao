@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Feng Sufu Tomb is a Sixteen States tomb in Beipiao City, Chaoyang City, Liaoning Province. Feng Sufu Tomb is part of Northern Dynasty heritage in Chaoyang City. Feng Sufu Tomb joined the national list in 2006 near Chaoyang City. Feng Sufu Tomb lies within Liaoning Province at 41.8570 N, 120.8000 E.
+Feng Sufu Tomb represents Northern Dynasty heritage in Beipiao City, Chaoyang City. Feng Sufu Tomb is part of Northern Dynasty heritage in Chaoyang City. Feng Sufu Tomb joined the national list in 2006 near Chaoyang City. Feng Sufu Tomb belongs to the Sixteen States tomb heritage of Liaoning Province.
 
 ## History
-Archives in Chaoyang City link Feng Sufu Tomb to Beipiao City. Feng Sufu Tomb grew alongside Chaoyang City and Beipiao City.
+Archives in Chaoyang City link Feng Sufu Tomb to Beipiao City. Feng Sufu Tomb grew alongside Chaoyang City and Beipiao City. Feng Sufu Tomb remains a tomb landmark in Beipiao City, Chaoyang City.
 
 ## Architecture
 Feng Sufu Tomb shows Sixteen States tomb features in Beipiao City. Details of Feng Sufu Tomb show Northern Dynasty work in Beipiao City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Hong Kung Temple is a Qing monument in Peninsula, Peninsula, Macau Special Administrative Region. Hong Kung Temple lies in Macau Special Administrative Region, within Peninsula and Peninsula. Hong Kung Temple is protected under the national register listing from 1992 near Peninsula. Hong Kung Temple reflects Qing building practice in Peninsula.
+Hong Kung Temple represents Stone Carving heritage in Peninsula, Peninsula. Hong Kung Temple lies in Macau Special Administrative Region, within Peninsula and Peninsula. Hong Kung Temple is protected under the national register listing from 1992 near Peninsula. Hong Kung Temple reflects Qing building practice in Peninsula.
 
 ## History
 Hong Kung Temple reflects Qing life in Peninsula. Hong Kung Temple keeps Stone Carving traditions near Peninsula. Hong Kung Temple carries Stone Carving heritage in Peninsula, Peninsula.

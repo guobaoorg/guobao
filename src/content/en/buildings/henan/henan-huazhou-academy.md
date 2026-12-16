@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Huazhou Academy is a Qing building in Dengzhou City, Nanyang City, Henan Province. Huazhou Academy preserves Academy features in Dengzhou City. Huazhou Academy joined the national list in 2019 near Nanyang City. Records for Huazhou Academy place it in Dengzhou City, Nanyang City.
+Huazhou Academy represents Academy heritage in Dengzhou City, Nanyang City. Huazhou Academy preserves Academy features in Dengzhou City. Huazhou Academy joined the national list in 2019 near Nanyang City. Records for Huazhou Academy place it in Dengzhou City, Nanyang City.
 
 ## History
 Archives in Nanyang City link Huazhou Academy to Dengzhou City. Huazhou Academy grew alongside Nanyang City and Dengzhou City. Huazhou Academy reflects Qing building practice in Dengzhou City.
 
 ## Architecture
-At 32.6750 N, 112.0928 E, Huazhou Academy shows building form. Details of Huazhou Academy show Academy work in Dengzhou City. Huazhou Academy carries Academy heritage in Dengzhou City, Nanyang City.
+Huazhou Academy shows Qing building form in Dengzhou City. Details of Huazhou Academy show Academy work in Dengzhou City. Huazhou Academy carries Academy heritage in Dengzhou City, Nanyang City.
 
 ## Features
-Huazhou Academy stands as a Qing building in Nanyang City. Protecting Huazhou Academy shapes Dengzhou City and Nanyang City.
+Huazhou Academy stands as a Qing building in Nanyang City. Protecting Huazhou Academy shapes Dengzhou City and Nanyang City. Huazhou Academy and Nanyang City heritage groups share Academy links.

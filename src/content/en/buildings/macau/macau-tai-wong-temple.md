@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tai Wong Temple is a Ming (1576) building in Coloane, Coloane, Macau Special Administrative Region. Tai Wong Temple is associated with World Heritage in Coloane. Tai Wong Temple is protected under the national register listing from 1992 near Coloane. Tai Wong Temple lies within Macau Special Administrative Region at 22.1301 N, 113.5451 E.
+Tai Wong Temple represents World Heritage heritage in Coloane, Coloane. Tai Wong Temple is associated with World Heritage in Coloane. Tai Wong Temple is protected under the national register listing from 1992 near Coloane. Tai Wong Temple belongs to the Ming (1576) building heritage of Macau Special Administrative Region.
 
 ## History
 Archives in Coloane link Tai Wong Temple to Coloane. Local records place Tai Wong Temple within Coloane history. Records for Tai Wong Temple place it in Coloane, Coloane.

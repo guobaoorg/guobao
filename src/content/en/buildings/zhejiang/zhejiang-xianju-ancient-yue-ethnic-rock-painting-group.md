@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xianju Ancient Yue Ethnic Rock Painting Group stands at 28.8522 N, 120.7309 E in Xianju County, Taizhou City. Xianju Ancient Yue Ethnic Rock Painting Group lies in Zhejiang Province, within Taizhou City and Xianju County. Xianju Ancient Yue Ethnic Rock Painting Group joined the national list in 2013 near Taizhou City. Xianju Ancient Yue Ethnic Rock Painting Group reflects Spring-Warring building practice in Xianju County.
+Xianju Ancient Yue Ethnic Rock Painting Group belongs to the Spring-Warring grotto group of Xianju County. Xianju Ancient Yue Ethnic Rock Painting Group lies in Zhejiang Province, within Taizhou City and Xianju County. Xianju Ancient Yue Ethnic Rock Painting Group joined the national list in 2013 near Taizhou City. Xianju Ancient Yue Ethnic Rock Painting Group reflects Spring-Warring building practice in Xianju County.
 
 ## History
 Xianju Ancient Yue Ethnic Rock Painting Group reflects Spring-Warring life in Xianju County. Xianju Ancient Yue Ethnic Rock Painting Group carries Totems heritage in Xianju County, Taizhou City.

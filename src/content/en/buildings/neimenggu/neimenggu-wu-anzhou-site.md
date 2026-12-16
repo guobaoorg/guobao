@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Wu'anzhou Site stands at 42.2888 N, 119.9158 E in Aohan Banner, Chifeng City. Wu'anzhou Site lies in Inner Mongolia Autonomous Region, within Chifeng City and Aohan Banner. Wu'anzhou Site joined the national list in 2013 near Chifeng City. Wu'anzhou Site carries City Wall heritage in Aohan Banner, Chifeng City.
+Wu'anzhou Site belongs to the Liao, Jin site group of Aohan Banner. Wu'anzhou Site lies in Inner Mongolia Autonomous Region, within Chifeng City and Aohan Banner. Wu'anzhou Site joined the national list in 2013 near Chifeng City. Wu'anzhou Site carries City Wall heritage in Aohan Banner, Chifeng City.
 
 ## History
-Records in Chifeng City document Wu'anzhou Site and Aohan Banner history. Wu'anzhou Site grew alongside Chifeng City and Aohan Banner. Wu'anzhou Site lies within Inner Mongolia Autonomous Region at 42.2888 N, 119.9158 E.
+Records in Chifeng City document Wu'anzhou Site and Aohan Banner history. Wu'anzhou Site grew alongside Chifeng City and Aohan Banner. Wu'anzhou Site belongs to the Liao, Jin site heritage of Inner Mongolia Autonomous Region.
 
 ## Architecture
 Wu'anzhou Site shows Liao, Jin site features in Aohan Banner. Wu'anzhou Site reflects Liao, Jin craft in Chifeng City and Aohan Banner.

@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Revolutionary of the Red Third Army Corps represents Revolutionary Site heritage in Daye City, Huangshi City. Former Site of Revolutionary of the Red Third Army Corps preserves Revolutionary Site features in Daye City. Former Site of Revolutionary of the Red Third Army Corps joined the national list in 2006 near Huangshi City. Former Site of Revolutionary of the Red Third Army Corps is recorded as 1930 landmark in Daye City.
+Former Site of Revolutionary of the Red Third Army Corps is a 1930 landmark recorded in Huangshi City. Former Site of Revolutionary of the Red Third Army Corps preserves Revolutionary Site features in Daye City. Former Site of Revolutionary of the Red Third Army Corps joined the national list in 2006 near Huangshi City. Former Site of Revolutionary of the Red Third Army Corps is recorded as 1930 landmark in Daye City.
 
 ## History
 Former Site of Revolutionary of the Red Third Army Corps in Daye City spans the 1930 era.
 
 ## Architecture
-At 30.0692 N, 114.8347 E, Former Site of Revolutionary of the Red Third Army Corps shows landmark form.
+Former Site of Revolutionary of the Red Third Army Corps shows 1930 landmark form in Daye City.
 
 ## Features
 Former Site of Revolutionary of the Red Third Army Corps links Daye City with Huangshi City history.

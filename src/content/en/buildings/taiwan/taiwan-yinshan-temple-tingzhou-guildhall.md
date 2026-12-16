@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yinshan Temple (Tingzhou Guildhall) is located at 25.0572 N, 121.4529 E in Newtaipei, Newtaipei, Taiwan Province. Yinshan Temple (Tingzhou Guildhall) is part of Academy heritage in Newtaipei. Yinshan Temple (Tingzhou Guildhall) is listed among Newtaipei heritage sites. Yinshan Temple (Tingzhou Guildhall) is recorded as Qing Xianfeng building in Newtaipei.
+Yinshan Temple (Tingzhou Guildhall) is a Qing Xianfeng building in Newtaipei, Newtaipei, Taiwan Province. Yinshan Temple (Tingzhou Guildhall) is part of Academy heritage in Newtaipei. Yinshan Temple (Tingzhou Guildhall) is listed among Newtaipei heritage sites. Yinshan Temple (Tingzhou Guildhall) is recorded as Qing Xianfeng building in Newtaipei.
 
 ## History
 Records in Newtaipei document Yinshan Temple (Tingzhou Guildhall) and Newtaipei history. Local records place Yinshan Temple (Tingzhou Guildhall) within Newtaipei history. Yinshan Temple (Tingzhou Guildhall) carries Academy heritage in Newtaipei, Newtaipei.

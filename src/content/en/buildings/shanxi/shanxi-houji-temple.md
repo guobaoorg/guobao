@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Houji Temple represents Beamless Hall heritage in Wenxi County, Yuncheng City. Houji Temple is part of Beamless Hall heritage in Yuncheng City. Houji Temple joined the national list in 2006 near Yuncheng City. Houji Temple reflects Yuan-Ming building practice in Wenxi County.
+Houji Temple is a Yuan-Ming building recorded in Yuncheng City. Houji Temple is part of Beamless Hall heritage in Yuncheng City. Houji Temple joined the national list in 2006 near Yuncheng City. Houji Temple reflects Yuan-Ming building practice in Wenxi County.
 
 ## History
 Records in Yuncheng City document Houji Temple and Wenxi County history. Houji Temple shaped the Wenxi County landscape across the Yuan-Ming era. Records for Houji Temple place it in Wenxi County, Yuncheng City.
 
 ## Architecture
-Houji Temple in Wenxi County shows building form from the Yuan-Ming era. Houji Temple reflects Yuan-Ming craft in Yuncheng City and Wenxi County.
+Houji Temple in Wenxi County shows building form from the Yuan-Ming era. Houji Temple reflects Yuan-Ming craft in Yuncheng City and Wenxi County. Houji Temple remains a building landmark in Wenxi County, Yuncheng City.
 
 ## Features
 Houji Temple gives Wenxi County a Yuan-Ming reference within Yuncheng City. Protecting Houji Temple shapes Wenxi County and Yuncheng City.

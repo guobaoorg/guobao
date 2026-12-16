@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Shengxin Middle School and Youzhen Girls' Middle School is a Republic landmark in Xicheng District, Beijing City, Beijing City. Former Site of Shengxin Middle School and Youzhen Girls' Middle School is part of Brick and heritage in Beijing City. Former Site of Shengxin Middle School and Youzhen Girls' Middle School joined the national list in 2013 near Beijing City. Former Site of Shengxin Middle School and Youzhen Girls' Middle School lies within Beijing City at 39.9109 N, 116.3597 E.
+Former Site of Shengxin Middle School and Youzhen Girls' Middle School represents Brick and heritage in Xicheng District, Beijing City. Former Site of Shengxin Middle School and Youzhen Girls' Middle School is part of Brick and heritage in Beijing City. Former Site of Shengxin Middle School and Youzhen Girls' Middle School joined the national list in 2013 near Beijing City. Former Site of Shengxin Middle School and Youzhen Girls' Middle School belongs to the Republic landmark heritage of Beijing City.
 
 ## History
 Former Site of Shengxin Middle School and Youzhen Girls' Middle School in Xicheng District spans the Republic era.
 
 ## Architecture
-At 39.9109 N, 116.3597 E, Former Site of Shengxin Middle School and Youzhen Girls' Middle School shows landmark form.
+Former Site of Shengxin Middle School and Youzhen Girls' Middle School shows Republic landmark form in Xicheng District.
 
 ## Features
 Former Site of Shengxin Middle School and Youzhen Girls' Middle School links Xicheng District with Beijing City history.

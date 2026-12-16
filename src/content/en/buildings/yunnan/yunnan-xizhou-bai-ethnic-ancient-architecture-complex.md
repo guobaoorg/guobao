@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Xizhou Bai Ethnic Ancient Architecture Complex represents Residence heritage in Dali City, Dali Bai Autonomous Prefecture. Xizhou Bai Ethnic Ancient Architecture Complex lies in Yunnan Province, within Dali Bai Autonomous Prefecture and Dali City. Xizhou Bai Ethnic Ancient Architecture Complex joined the national list in 2001 near Dali Bai Autonomous Prefecture. Xizhou Bai Ethnic Ancient Architecture Complex reflects Ming and building practice in Dali City.
+Xizhou Bai Ethnic Ancient Architecture Complex is a Ming and building recorded in Dali Bai Autonomous Prefecture. Xizhou Bai Ethnic Ancient Architecture Complex lies in Yunnan Province, within Dali Bai Autonomous Prefecture and Dali City. Xizhou Bai Ethnic Ancient Architecture Complex joined the national list in 2001 near Dali Bai Autonomous Prefecture. Xizhou Bai Ethnic Ancient Architecture Complex reflects Ming and building practice in Dali City.
 
 ## History
 Xizhou Bai Ethnic Ancient Architecture Complex in Dali City spans the Ming and era. Xizhou Bai Ethnic Ancient Architecture Complex keeps Residence traditions near Dali Bai Autonomous Prefecture. Local records place Xizhou Bai Ethnic Ancient Architecture Complex within Dali City history. Xizhou Bai Ethnic Ancient Architecture Complex remains a building landmark in Dali City, Dali Bai Autonomous Prefecture.

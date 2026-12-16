@@ -26,13 +26,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Former Site of the Central Plains Bureau of the Communist Party of China represents Revolutionary Site heritage in Queshan County, Zhumadian City. Former Site of the Central Plains Bureau of the Communist Party of China lies in Henan Province, within Zhumadian City and Queshan County. Former Site of the Central Plains Bureau of the Communist Party of China joined the national list in 1988 near Zhumadian City. Former Site of the Central Plains Bureau of the Communist Party of China lies within Henan Province at 32.7084 N, 113.9513 E.
+Former Site of the Central Plains Bureau of the Communist Party of China is a 1938－1939 landmark recorded in Zhumadian City. Former Site of the Central Plains Bureau of the Communist Party of China lies in Henan Province, within Zhumadian City and Queshan County. Former Site of the Central Plains Bureau of the Communist Party of China joined the national list in 1988 near Zhumadian City. Former Site of the Central Plains Bureau of the Communist Party of China belongs to the 1938－1939 landmark heritage of Henan Province.
 
 ## History
 Former Site of the Central Plains Bureau of the Communist Party of China reflects 1938－1939 life in Queshan County. Former Site of the Central Plains Bureau of the Communist Party of China grew alongside Zhumadian City and Queshan County. Former Site of the Central Plains Bureau of the Communist Party of China remains a landmark landmark in Queshan County, Zhumadian City.
 
 ## Architecture
-At 32.7084 N, 113.9513 E, Former Site of the Central Plains Bureau of the Communist Party of China shows landmark form. Former Site of the Central Plains Bureau of the Communist Party of China sits in Queshan County with Revolutionary Site features.
+Former Site of the Central Plains Bureau of the Communist Party of China shows 1938－1939 landmark form in Queshan County. Former Site of the Central Plains Bureau of the Communist Party of China sits in Queshan County with Revolutionary Site features. Records for Former Site of the Central Plains Bureau of the Communist Party of China place it in Queshan County, Zhumadian City.
 
 ## Features
 Former Site of the Central Plains Bureau of the Communist Party of China adds a 1938－1939 landmark case to Zhumadian City. Former Site of the Central Plains Bureau of the Communist Party of China connects Revolutionary Site heritage with Zhumadian City and Queshan County.

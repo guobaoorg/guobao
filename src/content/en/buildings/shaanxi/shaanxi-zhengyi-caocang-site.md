@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhengyi Caocang Site stands at 34.9569 N, 109.5815 E in Pucheng County, Weinan City. Zhengyi Caocang Site is associated with Industrial Heritage in Pucheng County. Zhengyi Caocang Site joined the national list in 2013 near Weinan City. Zhengyi Caocang Site remains a site landmark in Pucheng County, Weinan City.
+Zhengyi Caocang Site belongs to the Spring-Western site group of Pucheng County. Zhengyi Caocang Site is associated with Industrial Heritage in Pucheng County. Zhengyi Caocang Site joined the national list in 2013 near Weinan City. Zhengyi Caocang Site remains a site landmark in Pucheng County, Weinan City.
 
 ## History
 Zhengyi Caocang Site in Pucheng County spans the Spring-Western era. Zhengyi Caocang Site grew alongside Weinan City and Pucheng County. Zhengyi Caocang Site is recorded as Spring-Western site in Pucheng County.

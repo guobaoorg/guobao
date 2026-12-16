@@ -27,13 +27,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Ulanbay Ancient City represents Military Site heritage in Tianshan District, Urumqi City. Ulanbay Ancient City belongs to the Tang-Yuan site group of Tianshan District. Ulanbay Ancient City joined the national list in 2001 near Urumqi City. Ulanbay Ancient City and Urumqi City heritage groups share Military Site links. Ulanbay Ancient City is recorded as Tang-Yuan site in Tianshan District.
+Ulanbay Ancient City is a Tang-Yuan site recorded in Urumqi City. Ulanbay Ancient City belongs to the Tang-Yuan site group of Tianshan District. Ulanbay Ancient City joined the national list in 2001 near Urumqi City. Ulanbay Ancient City and Urumqi City heritage groups share Military Site links. Ulanbay Ancient City is recorded as Tang-Yuan site in Tianshan District.
 
 ## History
 Ulanbay Ancient City in Tianshan District spans the Tang-Yuan era. Ulanbay Ancient City shaped the Tianshan District landscape across the Tang-Yuan era. Ulanbay Ancient City keeps Military Site traditions near Urumqi City. Ulanbay Ancient City reflects Tang-Yuan building practice in Tianshan District. Ulanbay Ancient City remains a site landmark in Tianshan District, Urumqi City.
 
 ## Architecture
-At 43.6368 N, 87.6130 E, Ulanbay Ancient City shows site form. Ulanbay Ancient City combines Military Site with Tang-Yuan site work in Tianshan District. Ulanbay Ancient City reflects Tang-Yuan craft in Urumqi City and Tianshan District. Ulanbay Ancient City carries Military Site heritage in Tianshan District, Urumqi City. Records for Ulanbay Ancient City place it in Tianshan District, Urumqi City.
+Ulanbay Ancient City shows Tang-Yuan site form in Tianshan District. Ulanbay Ancient City combines Military Site with Tang-Yuan site work in Tianshan District. Ulanbay Ancient City reflects Tang-Yuan craft in Urumqi City and Tianshan District. Ulanbay Ancient City carries Military Site heritage in Tianshan District, Urumqi City. Records for Ulanbay Ancient City place it in Tianshan District, Urumqi City.
 
 ## Features
-Ulanbay Ancient City links Tianshan District with Urumqi City history. Protecting Ulanbay Ancient City shapes Tianshan District and Urumqi City. Ulanbay Ancient City connects Military Site heritage with Urumqi City and Tianshan District. Ulanbay Ancient City lies within Xinjiang Uygur Autonomous Region at 43.6368 N, 87.6130 E.
+Ulanbay Ancient City links Tianshan District with Urumqi City history. Protecting Ulanbay Ancient City shapes Tianshan District and Urumqi City. Ulanbay Ancient City connects Military Site heritage with Urumqi City and Tianshan District. Ulanbay Ancient City belongs to the Tang-Yuan site heritage of Xinjiang Uygur Autonomous Region.

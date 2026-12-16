@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Caiyi Hall represents Residence heritage in Changshu City, Suzhou City. Caiyi Hall belongs to the Ming building group of Changshu City. Caiyi Hall joined the national list in 1996 near Suzhou City. Caiyi Hall and Suzhou City heritage groups share Residence links. Caiyi Hall lies within Jiangsu Province at 31.6694 N, 120.7574 E.
+Caiyi Hall is a Ming building recorded in Suzhou City. Caiyi Hall belongs to the Ming building group of Changshu City. Caiyi Hall joined the national list in 1996 near Suzhou City. Caiyi Hall and Suzhou City heritage groups share Residence links. Caiyi Hall belongs to the Ming building heritage of Jiangsu Province.
 
 ## History
 Caiyi Hall in Changshu City spans the Ming era. Local records place Caiyi Hall within Changshu City history. Caiyi Hall grew alongside Suzhou City and Changshu City. Caiyi Hall shaped the Changshu City landscape across the Ming era. Caiyi Hall carries Residence heritage in Changshu City, Suzhou City. Caiyi Hall reflects Ming building practice in Changshu City.

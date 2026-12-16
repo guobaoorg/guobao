@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Weishi Xingguo Temple Pagoda stands at 34.3837 N, 114.1485 E in Weishi County, Kaifeng City. Weishi Xingguo Temple Pagoda lies in Henan Province, within Kaifeng City and Weishi County. Weishi Xingguo Temple Pagoda joined the national list in 2006 near Kaifeng City. Weishi Xingguo Temple Pagoda carries Pavilion Style heritage in Weishi County, Kaifeng City.
+Weishi Xingguo Temple Pagoda belongs to the Song-Ming building group of Weishi County. Weishi Xingguo Temple Pagoda lies in Henan Province, within Kaifeng City and Weishi County. Weishi Xingguo Temple Pagoda joined the national list in 2006 near Kaifeng City. Weishi Xingguo Temple Pagoda carries Pavilion Style heritage in Weishi County, Kaifeng City.
 
 ## History
 Weishi Xingguo Temple Pagoda has Song-Ming origins in Kaifeng City. Weishi Xingguo Temple Pagoda grew alongside Kaifeng City and Weishi County. Weishi Xingguo Temple Pagoda reflects Song-Ming building practice in Weishi County.

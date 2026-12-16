@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shisi memorial archway and Musi memorial archway is a Ming-Qing building in Yicheng County, Linfen City, Shanxi Province. Shisi memorial archway and Musi memorial archway belongs to the Ming-Qing building group of Yicheng County. Shisi memorial archway and Musi memorial archway joined the national list in 2013 near Linfen City. Shisi memorial archway and Musi memorial archway is recorded as Ming-Qing building in Yicheng County.
+Shisi memorial archway and Musi memorial archway represents Memorial Archway heritage in Yicheng County, Linfen City. Shisi memorial archway and Musi memorial archway belongs to the Ming-Qing building group of Yicheng County. Shisi memorial archway and Musi memorial archway joined the national list in 2013 near Linfen City. Shisi memorial archway and Musi memorial archway is recorded as Ming-Qing building in Yicheng County.
 
 ## History
 Shisi memorial archway and Musi memorial archway in Yicheng County spans the Ming-Qing era. Shisi memorial archway and Musi memorial archway and Linfen City heritage groups share Memorial Archway links.

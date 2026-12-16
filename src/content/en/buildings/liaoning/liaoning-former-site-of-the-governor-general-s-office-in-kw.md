@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Governor General's Office in Kwantung Leased Territory is a 1899 landmark in Lvshunkou District, Dalian City, Liaoning Province. Former Site of the Governor General's Office in Kwantung Leased Territory preserves Colonial Architecture features in Lvshunkou District. Former Site of the Governor General's Office in Kwantung Leased Territory joined the national list in 2013 near Dalian City.
+Former Site of the Governor General's Office in Kwantung Leased Territory represents Colonial Architecture heritage in Lvshunkou District, Dalian City. Former Site of the Governor General's Office in Kwantung Leased Territory preserves Colonial Architecture features in Lvshunkou District. Former Site of the Governor General's Office in Kwantung Leased Territory joined the national list in 2013 near Dalian City. Former Site of the Governor General's Office in Kwantung Leased Territory and Dalian City heritage groups share Colonial Architecture links.
 
 ## History
 Archives in Dalian City link Former Site of the Governor General's Office in Kwantung Leased Territory to Lvshunkou District.

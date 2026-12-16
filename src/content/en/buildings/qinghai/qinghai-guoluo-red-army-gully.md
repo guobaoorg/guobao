@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Guoluo Red Army Gully is a 1936 landmark in Banma County, Guoluo Tibetan Autonomous Prefecture, Qinghai Province. Guoluo Red Army Gully lies in Qinghai Province, within Guoluo Tibetan Autonomous Prefecture and Banma County. Guoluo Red Army Gully joined the national list in 2019 near Guoluo Tibetan Autonomous Prefecture. Guoluo Red Army Gully lies within Qinghai Province at 32.9349 N, 100.7357 E.
+Guoluo Red Army Gully represents Red Tourism heritage in Banma County, Guoluo Tibetan Autonomous Prefecture. Guoluo Red Army Gully lies in Qinghai Province, within Guoluo Tibetan Autonomous Prefecture and Banma County. Guoluo Red Army Gully joined the national list in 2019 near Guoluo Tibetan Autonomous Prefecture. Guoluo Red Army Gully belongs to the 1936 landmark heritage of Qinghai Province.
 
 ## History
 Records in Guoluo Tibetan Autonomous Prefecture document Guoluo Red Army Gully and Banma County history. Records for Guoluo Red Army Gully place it in Banma County, Guoluo Tibetan Autonomous Prefecture.

@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Ping Yunnan Stele of Yuan Dynasty Emperor Shizu is located at 25.6945 N, 100.1488 E in Dali City, Dali Bai Autonomous Prefecture, Yunnan Province. Ping Yunnan Stele of Yuan Dynasty Emperor Shizu is associated with Stele Inscription in Dali City. Ping Yunnan Stele of Yuan Dynasty Emperor Shizu joined the national list in 2001 near Dali Bai Autonomous Prefecture. Ping Yunnan Stele of Yuan Dynasty Emperor Shizu carries Stele Inscription heritage in Dali City, Dali Bai Autonomous Prefecture.
+Ping Yunnan Stele of Yuan Dynasty Emperor Shizu is a Yuan grotto in Dali City, Dali Bai Autonomous Prefecture, Yunnan Province. Ping Yunnan Stele of Yuan Dynasty Emperor Shizu is associated with Stele Inscription in Dali City. Ping Yunnan Stele of Yuan Dynasty Emperor Shizu joined the national list in 2001 near Dali Bai Autonomous Prefecture. Ping Yunnan Stele of Yuan Dynasty Emperor Shizu carries Stele Inscription heritage in Dali City, Dali Bai Autonomous Prefecture.
 
 ## History
 Ping Yunnan Stele of Yuan Dynasty Emperor Shizu in Dali City spans the Yuan era. Local records place Ping Yunnan Stele of Yuan Dynasty Emperor Shizu within Dali City history. Ping Yunnan Stele of Yuan Dynasty Emperor Shizu grew alongside Dali Bai Autonomous Prefecture and Dali City. Ping Yunnan Stele of Yuan Dynasty Emperor Shizu reflects Yuan building practice in Dali City.

@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-St. Augustine Church is a Ming (1629) monument in Peninsula, Peninsula, Macau Special Administrative Region. St. Augustine Church preserves Military Site features in Peninsula. St. Augustine Church is protected under the national register listing from 1992 near Peninsula. St. Augustine Church is recorded as Ming (1629) monument in Peninsula.
+St. Augustine Church represents Military Site heritage in Peninsula, Peninsula. St. Augustine Church preserves Military Site features in Peninsula. St. Augustine Church is protected under the national register listing from 1992 near Peninsula. St. Augustine Church is recorded as Ming (1629) monument in Peninsula.
 
 ## History
 St. Augustine Church reflects Ming (1629) life in Peninsula. Local records place St. Augustine Church within Peninsula history. St. Augustine Church and Peninsula heritage groups share Military Site links.
 
 ## Architecture
-St. Augustine Church shows Ming (1629) monument features in Peninsula. St. Augustine Church sits in Peninsula with Military Site features.
+St. Augustine Church shows Ming (1629) monument features in Peninsula. St. Augustine Church sits in Peninsula with Military Site features. St. Augustine Church carries Military Site heritage in Peninsula, Peninsula.
 
 ## Features
 St. Augustine Church adds a Ming (1629) monument case to Peninsula. St. Augustine Church brings Military Site heritage into Peninsula focus.

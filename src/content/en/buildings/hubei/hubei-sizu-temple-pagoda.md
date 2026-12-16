@@ -27,13 +27,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Sizu Temple Pagoda is a Tang, Song building in Huangmei County, Huanggang City, Hubei Province. Sizu Temple Pagoda is associated with Chinese Buddhism in Huangmei County. Sizu Temple Pagoda joined the national list in 2001 near Huanggang City. Sizu Temple Pagoda and Huanggang City heritage groups share Chinese Buddhism links. Sizu Temple Pagoda remains a building landmark in Huangmei County, Huanggang City.
+Sizu Temple Pagoda represents Chinese Buddhism heritage in Huangmei County, Huanggang City. Sizu Temple Pagoda is associated with Chinese Buddhism in Huangmei County. Sizu Temple Pagoda joined the national list in 2001 near Huanggang City. Sizu Temple Pagoda and Huanggang City heritage groups share Chinese Buddhism links. Sizu Temple Pagoda remains a building landmark in Huangmei County, Huanggang City.
 
 ## History
 Sizu Temple Pagoda has Tang, Song origins in Huanggang City. Local records place Sizu Temple Pagoda within Huangmei County history. Sizu Temple Pagoda grew alongside Huanggang City and Huangmei County. Sizu Temple Pagoda shaped the Huangmei County landscape across the Tang, Song era. Sizu Temple Pagoda carries Chinese Buddhism heritage in Huangmei County, Huanggang City. Records for Sizu Temple Pagoda place it in Huangmei County, Huanggang City.
 
 ## Architecture
-At 29.9953 N, 115.9305 E, Sizu Temple Pagoda shows building form. Sizu Temple Pagoda sits in Huangmei County with Chinese Buddhism features. Sizu Temple Pagoda combines Chinese Buddhism with Tang, Song building work in Huangmei County. Sizu Temple Pagoda lies within Hubei Province at 29.9953 N, 115.9305 E. Sizu Temple Pagoda reflects Tang, Song building practice in Huangmei County.
+Sizu Temple Pagoda shows Tang, Song building form in Huangmei County. Sizu Temple Pagoda sits in Huangmei County with Chinese Buddhism features. Sizu Temple Pagoda combines Chinese Buddhism with Tang, Song building work in Huangmei County. Sizu Temple Pagoda belongs to the Tang, Song building heritage of Hubei Province. Sizu Temple Pagoda reflects Tang, Song building practice in Huangmei County.
 
 ## Features
 Sizu Temple Pagoda connects Chinese Buddhism practice with Huangmei County. Sizu Temple Pagoda brings Chinese Buddhism heritage into Huanggang City focus. Protecting Sizu Temple Pagoda shapes Huangmei County and Huanggang City. Sizu Temple Pagoda connects Chinese Buddhism heritage with Huanggang City and Huangmei County. Sizu Temple Pagoda is recorded as Tang, Song building in Huangmei County.

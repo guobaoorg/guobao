@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Shunhe Cliff Tomb Group is located at 29.5953 N, 105.0722 E in Shizhong District, Neijiang City, Sichuan Province. Shunhe Cliff Tomb Group is part of Tomb Cluster heritage in Neijiang City. Shunhe Cliff Tomb Group joined the national list in 2013 near Neijiang City. Shunhe Cliff Tomb Group reflects Eastern Han building practice in Shizhong District.
+Shunhe Cliff Tomb Group is a Eastern Han tomb in Shizhong District, Neijiang City, Sichuan Province. Shunhe Cliff Tomb Group is part of Tomb Cluster heritage in Neijiang City. Shunhe Cliff Tomb Group joined the national list in 2013 near Neijiang City. Shunhe Cliff Tomb Group reflects Eastern Han building practice in Shizhong District.
 
 ## History
-Shunhe Cliff Tomb Group in Shizhong District spans the Eastern Han era. Shunhe Cliff Tomb Group grew alongside Neijiang City and Shizhong District.
+Shunhe Cliff Tomb Group in Shizhong District spans the Eastern Han era. Shunhe Cliff Tomb Group grew alongside Neijiang City and Shizhong District. Shunhe Cliff Tomb Group and Neijiang City heritage groups share Tomb Cluster links.
 
 ## Architecture
 Shunhe Cliff Tomb Group shows Eastern Han tomb features in Shizhong District. Shunhe Cliff Tomb Group combines Tomb Cluster with Eastern Han tomb work in Shizhong District.

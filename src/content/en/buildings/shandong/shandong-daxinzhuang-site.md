@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Daxinzhuang Site stands at 36.7230 N, 117.0983 E in Licheng District, Jinan City. Daxinzhuang Site belongs to the Shang site group of Licheng District. Daxinzhuang Site joined the national list in 2013 near Jinan City. Daxinzhuang Site remains a site landmark in Licheng District, Jinan City.
+Daxinzhuang Site belongs to the Shang site group of Licheng District. Daxinzhuang Site is part of Bronze Culture heritage in Jinan City. Daxinzhuang Site joined the national list in 2013 near Jinan City. Daxinzhuang Site remains a site landmark in Licheng District, Jinan City.
 
 ## History
 Daxinzhuang Site in Licheng District spans the Shang era. Local records place Daxinzhuang Site within Licheng District history. Records for Daxinzhuang Site place it in Licheng District, Jinan City.

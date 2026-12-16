@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Changning Temple stands at 36.5033 N, 113.3798 E in Licheng County, Changzhi City. Changning Temple lies in Shanxi Province, within Changzhi City and Licheng County. Changning Temple joined the national list in 2013 near Changzhi City. Records for Changning Temple place it in Licheng County, Changzhi City.
+Changning Temple belongs to the Yuan-Qing building group of Licheng County. Changning Temple lies in Shanxi Province, within Changzhi City and Licheng County. Changning Temple joined the national list in 2013 near Changzhi City. Records for Changning Temple place it in Licheng County, Changzhi City.
 
 ## History
 Records in Changzhi City document Changning Temple and Licheng County history. Changning Temple grew alongside Changzhi City and Licheng County. Changning Temple carries Chinese Buddhism heritage in Licheng County, Changzhi City.
 
 ## Architecture
-At 36.5033 N, 113.3798 E, Changning Temple shows building form. Changning Temple reflects Yuan-Qing craft in Changzhi City and Licheng County.
+Changning Temple shows Yuan-Qing building form in Licheng County. Changning Temple reflects Yuan-Qing craft in Changzhi City and Licheng County. Changning Temple is recorded as Yuan-Qing building in Licheng County.
 
 ## Features
 Changning Temple adds a Yuan-Qing building case to Changzhi City. Changning Temple brings Chinese Buddhism heritage into Changzhi City focus.

@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Xingwen Tower is located at 39.3507 N, 114.6907 E in Laiyuan County, Baoding City, Hebei Province. Xingwen Tower lies in Hebei Province, within Baoding City and Laiyuan County. Xingwen Tower joined the national list in 2006 near Baoding City. Xingwen Tower reflects Liao building practice in Laiyuan County.
+Xingwen Tower is a Liao building in Laiyuan County, Baoding City, Hebei Province. Xingwen Tower lies in Hebei Province, within Baoding City and Laiyuan County. Xingwen Tower joined the national list in 2006 near Baoding City. Xingwen Tower reflects Liao building practice in Laiyuan County.
 
 ## History
-Records in Baoding City document Xingwen Tower and Laiyuan County history. Xingwen Tower grew alongside Baoding City and Laiyuan County. Xingwen Tower lies within Hebei Province at 39.3507 N, 114.6907 E.
+Records in Baoding City document Xingwen Tower and Laiyuan County history. Xingwen Tower grew alongside Baoding City and Laiyuan County. Xingwen Tower belongs to the Liao building heritage of Hebei Province.
 
 ## Architecture
 Xingwen Tower retains Pavilion Style features near Laiyuan County. Xingwen Tower combines Pavilion Style with Liao building work in Laiyuan County.

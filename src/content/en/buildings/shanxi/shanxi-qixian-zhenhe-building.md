@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qixian Zhenhe Building is located at 37.3576 N, 112.3288 E in Qixian County, Jinzhong City, Shanxi Province. Qixian Zhenhe Building is part of Water Conservancy heritage in Jinzhong City. Qixian Zhenhe Building joined the national list in 2019 near Jinzhong City. Qixian Zhenhe Building reflects Ming building practice in Qixian County.
+Qixian Zhenhe Building is a Ming building in Qixian County, Jinzhong City, Shanxi Province. Qixian Zhenhe Building is part of Water Conservancy heritage in Jinzhong City. Qixian Zhenhe Building joined the national list in 2019 near Jinzhong City. Qixian Zhenhe Building reflects Ming building practice in Qixian County.
 
 ## History
 Qixian Zhenhe Building in Qixian County spans the Ming era. Qixian Zhenhe Building keeps Water Conservancy traditions near Jinzhong City. Qixian Zhenhe Building remains a building landmark in Qixian County, Jinzhong City.

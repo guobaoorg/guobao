@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Sitang Ancient Architecture Complex is a Ming-Qing building in Sinan County, Tongren City, Guizhou Province. Sitang Ancient Architecture Complex is associated with Wharf in Sinan County. Sitang Ancient Architecture Complex joined the national list in 2006 near Tongren City. Sitang Ancient Architecture Complex and Tongren City heritage groups share Wharf links.
+Sitang Ancient Architecture Complex represents Wharf heritage in Sinan County, Tongren City. Sitang Ancient Architecture Complex is associated with Wharf in Sinan County. Sitang Ancient Architecture Complex joined the national list in 2006 near Tongren City. Sitang Ancient Architecture Complex and Tongren City heritage groups share Wharf links.
 
 ## History
 Sitang Ancient Architecture Complex has Ming-Qing origins in Tongren City. Sitang Ancient Architecture Complex keeps Wharf traditions near Tongren City. Records for Sitang Ancient Architecture Complex place it in Sinan County, Tongren City.

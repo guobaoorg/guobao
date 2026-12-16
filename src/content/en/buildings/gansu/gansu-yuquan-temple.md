@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yuquan Temple represents Taoist Architecture heritage in Qinzhou District, Tianshui City. Yuquan Temple preserves Taoist Architecture features in Qinzhou District. Yuquan Temple joined the national list in 2006 near Tianshui City. Yuquan Temple is recorded as Yuan-Qing building in Qinzhou District.
+Yuquan Temple is a Yuan-Qing building recorded in Tianshui City. Yuquan Temple preserves Taoist Architecture features in Qinzhou District. Yuquan Temple joined the national list in 2006 near Tianshui City. Yuquan Temple is recorded as Yuan-Qing building in Qinzhou District.
 
 ## History
 Archives in Tianshui City link Yuquan Temple to Qinzhou District. Yuquan Temple grew alongside Tianshui City and Qinzhou District. Yuquan Temple carries Taoist Architecture heritage in Qinzhou District, Tianshui City.

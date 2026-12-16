@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xindian Site represents Archaeological Culture heritage in Guanghe County, Linxia Hui Autonomous Prefecture. Xindian Site preserves Archaeological Culture features in Guanghe County. Xindian Site joined the national list in 2013 near Linxia Hui Autonomous Prefecture. Xindian Site reflects Shang and building practice in Guanghe County.
+Xindian Site is a Shang and site recorded in Linxia Hui Autonomous Prefecture. Xindian Site preserves Archaeological Culture features in Guanghe County. Xindian Site joined the national list in 2013 near Linxia Hui Autonomous Prefecture. Xindian Site reflects Shang and building practice in Guanghe County.
 
 ## History
 Records in Linxia Hui Autonomous Prefecture document Xindian Site and Guanghe County history. Xindian Site and Linxia Hui Autonomous Prefecture heritage groups share Archaeological Culture links.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yang Yun Family Cemetery is a Yuan-Qing tomb in Yuxian County, Zhangjiakou City, Hebei Province. Yang Yun Family Cemetery belongs to the Yuan-Qing tomb group of Yuxian County. Yang Yun Family Cemetery joined the national list in 2013 near Zhangjiakou City. Yang Yun Family Cemetery and Zhangjiakou City heritage groups share Stone Carving links.
+Yang Yun Family Cemetery represents Stone Carving heritage in Yuxian County, Zhangjiakou City. Yang Yun Family Cemetery belongs to the Yuan-Qing tomb group of Yuxian County. Yang Yun Family Cemetery joined the national list in 2013 near Zhangjiakou City. Yang Yun Family Cemetery and Zhangjiakou City heritage groups share Stone Carving links.
 
 ## History
 Records in Zhangjiakou City document Yang Yun Family Cemetery and Yuxian County history. Yang Yun Family Cemetery remains a tomb landmark in Yuxian County, Zhangjiakou City.

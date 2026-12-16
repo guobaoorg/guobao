@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yunmeng Mountain Cliff stands at 35.5949 N, 114.0699 E in Qi County, Hebi City. Yunmeng Mountain Cliff preserves Cliff Inscriptions features in Qi County. Yunmeng Mountain Cliff joined the national list in 2006 near Hebi City. Yunmeng Mountain Cliff reflects Republic building practice in Qi County.
+Yunmeng Mountain Cliff belongs to the Republic grotto group of Qi County. Yunmeng Mountain Cliff preserves Cliff Inscriptions features in Qi County. Yunmeng Mountain Cliff joined the national list in 2006 near Hebi City. Yunmeng Mountain Cliff reflects Republic building practice in Qi County.
 
 ## History
 Records in Hebi City document Yunmeng Mountain Cliff and Qi County history. Local records place Yunmeng Mountain Cliff within Qi County history. Yunmeng Mountain Cliff carries Cliff Inscriptions heritage in Qi County, Hebi City.

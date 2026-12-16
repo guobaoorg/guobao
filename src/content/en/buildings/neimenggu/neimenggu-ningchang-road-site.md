@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ningchang Road Site is located at 42.2888 N, 119.9158 E in Aohan Banner, Chifeng City, Inner Mongolia Autonomous Region. Ningchang Road Site is associated with Post Roads in Aohan Banner. Ningchang Road Site joined the national list in 2013 near Chifeng City. Ningchang Road Site and Chifeng City heritage groups share Post Roads links.
+Ningchang Road Site is a Liao, Jin site in Aohan Banner, Chifeng City, Inner Mongolia Autonomous Region. Ningchang Road Site is associated with Post Roads in Aohan Banner. Ningchang Road Site joined the national list in 2013 near Chifeng City. Ningchang Road Site and Chifeng City heritage groups share Post Roads links.
 
 ## History
 Records in Chifeng City document Ningchang Road Site and Aohan Banner history. Local records place Ningchang Road Site within Aohan Banner history.

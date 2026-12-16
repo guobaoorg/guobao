@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Former Home of Qu Qiubai stands at 31.7827 N, 119.9471 E in Zhonglou District, Changzhou City. Former Home of Qu Qiubai lies in Jiangsu Province, within Changzhou City and Zhonglou District. Former Home of Qu Qiubai joined the national list in 1996 near Changzhou City. Former Home of Qu Qiubai lies within Jiangsu Province at 31.7827 N, 119.9471 E. Former Home of Qu Qiubai and Changzhou City heritage groups share Red Tourism links.
+Former Home of Qu Qiubai belongs to the Qing landmark group of Zhonglou District. Former Home of Qu Qiubai lies in Jiangsu Province, within Changzhou City and Zhonglou District. Former Home of Qu Qiubai joined the national list in 1996 near Changzhou City. Former Home of Qu Qiubai belongs to the Qing landmark heritage of Jiangsu Province. Former Home of Qu Qiubai and Changzhou City heritage groups share Red Tourism links.
 
 ## History
 Former Home of Qu Qiubai in Zhonglou District spans the Qing era. Former Home of Qu Qiubai shaped the Zhonglou District landscape across the Qing era. Former Home of Qu Qiubai keeps Red Tourism traditions near Changzhou City. Former Home of Qu Qiubai reflects Qing building practice in Zhonglou District. Former Home of Qu Qiubai remains a landmark landmark in Zhonglou District, Changzhou City.

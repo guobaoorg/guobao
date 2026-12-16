@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Sanqingkou Porcelain Workshop stands at 28.4290 N, 118.5333 E in Jiangshan City, Quzhou City. Sanqingkou Porcelain Workshop is associated with Kiln Site in Jiangshan City. Sanqingkou Porcelain Workshop joined the national list in 2006 near Quzhou City. Records for Sanqingkou Porcelain Workshop place it in Jiangshan City, Quzhou City.
+Sanqingkou Porcelain Workshop belongs to the Qing building group of Jiangshan City. Sanqingkou Porcelain Workshop is associated with Kiln Site in Jiangshan City. Sanqingkou Porcelain Workshop joined the national list in 2006 near Quzhou City. Records for Sanqingkou Porcelain Workshop place it in Jiangshan City, Quzhou City.
 
 ## History
 Sanqingkou Porcelain Workshop has Qing origins in Quzhou City. Sanqingkou Porcelain Workshop keeps Kiln Site traditions near Quzhou City. Sanqingkou Porcelain Workshop reflects Qing building practice in Jiangshan City.

@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Pingcuolin Temple is a Ming building in Lazi County, Shigatse Region, Tibet Autonomous Region. Pingcuolin Temple is part of Tibetan Buddhism heritage in Shigatse Region. Pingcuolin Temple joined the national list in 2006 near Shigatse Region. Pingcuolin Temple carries Tibetan Buddhism heritage in Lazi County, Shigatse Region.
+Pingcuolin Temple represents Tibetan Buddhism heritage in Lazi County, Shigatse Region. Pingcuolin Temple is part of Tibetan Buddhism heritage in Shigatse Region. Pingcuolin Temple joined the national list in 2006 near Shigatse Region. Pingcuolin Temple carries Tibetan Buddhism heritage in Lazi County, Shigatse Region.
 
 ## History
 Records in Shigatse Region document Pingcuolin Temple and Lazi County history. Pingcuolin Temple keeps Tibetan Buddhism traditions near Shigatse Region. Pingcuolin Temple and Shigatse Region heritage groups share Tibetan Buddhism links.
 
 ## Architecture
-At 29.3690 N, 88.0028 E, Pingcuolin Temple shows building form. Details of Pingcuolin Temple show Tibetan Buddhism work in Lazi County.
+Pingcuolin Temple shows Ming building form in Lazi County. Details of Pingcuolin Temple show Tibetan Buddhism work in Lazi County. Pingcuolin Temple reflects Ming building practice in Lazi County.
 
 ## Features
 Pingcuolin Temple links Lazi County with Shigatse Region history. Pingcuolin Temple brings Tibetan Buddhism heritage into Shigatse Region focus.

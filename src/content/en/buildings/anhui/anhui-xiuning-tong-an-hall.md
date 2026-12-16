@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiuning Tong'an Hall stands at 29.7916 N, 118.1940 E in Xiuning County, Huangshan City. Xiuning Tong'an Hall belongs to the Qing building group of Xiuning County. Xiuning Tong'an Hall joined the national list in 2019 near Huangshan City. Xiuning Tong'an Hall reflects Qing building practice in Xiuning County.
+Xiuning Tong'an Hall belongs to the Qing building group of Xiuning County. Xiuning Tong'an Hall is part of Commerce heritage in Huangshan City. Xiuning Tong'an Hall joined the national list in 2019 near Huangshan City. Xiuning Tong'an Hall reflects Qing building practice in Xiuning County.
 
 ## History
 Xiuning Tong'an Hall in Xiuning County spans the Qing era. Xiuning Tong'an Hall shaped the Xiuning County landscape across the Qing era. Records for Xiuning Tong'an Hall place it in Xiuning County, Huangshan City.

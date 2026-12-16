@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiezi Gongbei is located at 35.8488 N, 102.4838 E in Xunhua Sala Autonomous County, Haidong Prefecture, Qinghai Province. Jiezi Gongbei is associated with Temples in Xunhua Sala Autonomous County. Jiezi Gongbei joined the national list in 2013 near Haidong Prefecture. Jiezi Gongbei is recorded as Qing tomb in Xunhua Sala Autonomous County.
+Jiezi Gongbei is a Qing tomb in Xunhua Sala Autonomous County, Haidong Prefecture, Qinghai Province. Jiezi Gongbei is associated with Temples in Xunhua Sala Autonomous County. Jiezi Gongbei joined the national list in 2013 near Haidong Prefecture. Jiezi Gongbei is recorded as Qing tomb in Xunhua Sala Autonomous County.
 
 ## History
 Archives in Haidong Prefecture link Jiezi Gongbei to Xunhua Sala Autonomous County. Jiezi Gongbei grew alongside Haidong Prefecture and Xunhua Sala Autonomous County. Jiezi Gongbei carries Temples heritage in Xunhua Sala Autonomous County, Haidong Prefecture.

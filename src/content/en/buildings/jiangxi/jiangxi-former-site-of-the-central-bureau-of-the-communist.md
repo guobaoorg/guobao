@@ -30,7 +30,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Central Bureau of the Communist Party of China in the Soviet Area represents Revolutionary Site heritage in Ningdu County, Ganzhou City. Former Site of the Central Bureau of the Communist Party of China in the Soviet Area belongs to the 1931 landmark group of Ningdu County. Former Site of the Central Bureau of the Communist Party of China in the Soviet Area joined the national list in 2013 near Ganzhou City.
+Former Site of the Central Bureau of the Communist Party of China in the Soviet Area is a 1931 landmark recorded in Ganzhou City. Former Site of the Central Bureau of the Communist Party of China in the Soviet Area belongs to the 1931 landmark group of Ningdu County. Former Site of the Central Bureau of the Communist Party of China in the Soviet Area joined the national list in 2013 near Ganzhou City.
 
 ## History
 Former Site of the Central Bureau of the Communist Party of China in the Soviet Area has 1931 origins in Ganzhou City.

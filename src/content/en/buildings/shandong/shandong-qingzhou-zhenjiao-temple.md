@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qingzhou Zhenjiao Temple is a Qing building in Qingzhou City, Weifang City, Shandong Province. Qingzhou Zhenjiao Temple belongs to the Qing building group of Qingzhou City. Qingzhou Zhenjiao Temple joined the national list in 2013 near Weifang City. Qingzhou Zhenjiao Temple is recorded as Qing building in Qingzhou City.
+Qingzhou Zhenjiao Temple represents Multi-courtyard Compound heritage in Qingzhou City, Weifang City. Qingzhou Zhenjiao Temple belongs to the Qing building group of Qingzhou City. Qingzhou Zhenjiao Temple joined the national list in 2013 near Weifang City. Qingzhou Zhenjiao Temple is recorded as Qing building in Qingzhou City.
 
 ## History
 Qingzhou Zhenjiao Temple in Qingzhou City spans the Qing era. Qingzhou Zhenjiao Temple keeps Multi-courtyard Compound traditions near Weifang City. Qingzhou Zhenjiao Temple and Weifang City heritage groups share Multi-courtyard Compound links.

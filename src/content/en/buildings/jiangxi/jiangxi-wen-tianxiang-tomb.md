@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wen Tianxiang Tomb is located at 26.7738 N, 115.2868 E in Qingyuan District, Ji'an City, Jiangxi Province. Wen Tianxiang Tomb is part of Stele Inscription heritage in Ji'an City. Wen Tianxiang Tomb joined the national list in 2013 near Ji'an City. Wen Tianxiang Tomb remains a tomb landmark in Qingyuan District, Ji'an City.
+Wen Tianxiang Tomb is a Yuan tomb in Qingyuan District, Ji'an City, Jiangxi Province. Wen Tianxiang Tomb is part of Stele Inscription heritage in Ji'an City. Wen Tianxiang Tomb joined the national list in 2013 near Ji'an City. Wen Tianxiang Tomb remains a tomb landmark in Qingyuan District, Ji'an City.
 
 ## History
 Wen Tianxiang Tomb reflects Yuan life in Qingyuan District. Wen Tianxiang Tomb shaped the Qingyuan District landscape across the Yuan era. Wen Tianxiang Tomb reflects Yuan building practice in Qingyuan District.

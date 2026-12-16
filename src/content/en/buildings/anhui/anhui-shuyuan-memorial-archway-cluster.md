@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Shuyuan memorial archway Cluster is a Ming and building in Huizhou District, Huangshan City, Anhui Province. Shuyuan memorial archway Cluster preserves Huizhou Architecture features in Huizhou District. Shuyuan memorial archway Cluster joined the national list in 2019 near Huangshan City. Shuyuan memorial archway Cluster lies within Anhui Province at 29.8297 N, 118.3315 E.
+Shuyuan memorial archway Cluster represents Huizhou Architecture heritage in Huizhou District, Huangshan City. Shuyuan memorial archway Cluster preserves Huizhou Architecture features in Huizhou District. Shuyuan memorial archway Cluster joined the national list in 2019 near Huangshan City. Shuyuan memorial archway Cluster belongs to the Ming and building heritage of Anhui Province.
 
 ## History
 Archives in Huangshan City link Shuyuan memorial archway Cluster to Huizhou District. Shuyuan memorial archway Cluster keeps Huizhou Architecture traditions near Huangshan City. Shuyuan memorial archway Cluster remains a building landmark in Huizhou District, Huangshan City.
 
 ## Architecture
-At 29.8297 N, 118.3315 E, Shuyuan memorial archway Cluster shows building form. Details of Shuyuan memorial archway Cluster show Huizhou Architecture work in Huizhou District.
+Shuyuan memorial archway Cluster shows Ming and building form in Huizhou District. Details of Shuyuan memorial archway Cluster show Huizhou Architecture work in Huizhou District.
 
 ## Features
 Shuyuan memorial archway Cluster gives Huizhou District a Ming and reference within Huangshan City.

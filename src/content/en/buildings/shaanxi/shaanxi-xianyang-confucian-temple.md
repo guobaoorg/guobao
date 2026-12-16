@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xianyang Confucian Temple represents Academy heritage in Weicheng District, Xianyang City. Xianyang Confucian Temple is part of Academy heritage in Xianyang City. Xianyang Confucian Temple joined the national list in 2006 near Xianyang City. Xianyang Confucian Temple lies within Shaanxi Province at 34.3354 N, 108.7200 E.
+Xianyang Confucian Temple is a Ming building recorded in Xianyang City. Xianyang Confucian Temple is part of Academy heritage in Xianyang City. Xianyang Confucian Temple joined the national list in 2006 near Xianyang City. Xianyang Confucian Temple belongs to the Ming building heritage of Shaanxi Province.
 
 ## History
 Records in Xianyang City document Xianyang Confucian Temple and Weicheng District history. Xianyang Confucian Temple shaped the Weicheng District landscape across the Ming era. Records for Xianyang Confucian Temple place it in Weicheng District, Xianyang City.

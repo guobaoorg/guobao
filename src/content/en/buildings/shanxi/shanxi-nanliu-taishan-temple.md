@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Nanliu Taishan Temple is located at 35.5586 N, 111.6056 E in Jiang County, Yuncheng City, Shanxi Province. Nanliu Taishan Temple preserves Dougong Brackets features in Jiang County. Nanliu Taishan Temple joined the national list in 2013 near Yuncheng City. Nanliu Taishan Temple reflects Yuan-Qing building practice in Jiang County.
+Nanliu Taishan Temple is a Yuan-Qing building in Jiang County, Yuncheng City, Shanxi Province. Nanliu Taishan Temple preserves Dougong Brackets features in Jiang County. Nanliu Taishan Temple joined the national list in 2013 near Yuncheng City. Nanliu Taishan Temple reflects Yuan-Qing building practice in Jiang County.
 
 ## History
 Nanliu Taishan Temple reflects Yuan-Qing life in Jiang County. Nanliu Taishan Temple keeps Dougong Brackets traditions near Yuncheng City. Nanliu Taishan Temple is recorded as Yuan-Qing building in Jiang County.
 
 ## Architecture
-At 35.5586 N, 111.6056 E, Nanliu Taishan Temple shows building form. Nanliu Taishan Temple sits in Jiang County with Dougong Brackets features.
+Nanliu Taishan Temple shows Yuan-Qing building form in Jiang County. Nanliu Taishan Temple sits in Jiang County with Dougong Brackets features.
 
 ## Features
 Nanliu Taishan Temple links Jiang County with Yuncheng City history. Study of Nanliu Taishan Temple links Dougong Brackets with Jiang County history.

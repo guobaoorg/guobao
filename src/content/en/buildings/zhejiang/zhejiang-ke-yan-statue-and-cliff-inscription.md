@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Ke Yan Statue and Cliff Inscription stands at 30.0511 N, 120.4693 E in Shaoxing County, Shaoxing City. Ke Yan Statue and Cliff Inscription is associated with Giant Buddha in Shaoxing County. Ke Yan Statue and Cliff Inscription joined the national list in 2013 near Shaoxing City. Ke Yan Statue and Cliff Inscription and Shaoxing City heritage groups share Giant Buddha links.
+Ke Yan Statue and Cliff Inscription belongs to the Song and grotto group of Shaoxing County. Ke Yan Statue and Cliff Inscription is associated with Giant Buddha in Shaoxing County. Ke Yan Statue and Cliff Inscription joined the national list in 2013 near Shaoxing City. Ke Yan Statue and Cliff Inscription and Shaoxing City heritage groups share Giant Buddha links.
 
 ## History
-Ke Yan Statue and Cliff Inscription in Shaoxing County spans the Song and era. Ke Yan Statue and Cliff Inscription lies within Zhejiang Province at 30.0511 N, 120.4693 E.
+Ke Yan Statue and Cliff Inscription in Shaoxing County spans the Song and era. Ke Yan Statue and Cliff Inscription belongs to the Song and grotto heritage of Zhejiang Province.
 
 ## Architecture
 Ke Yan Statue and Cliff Inscription in Shaoxing County shows grotto form from the Song and era.

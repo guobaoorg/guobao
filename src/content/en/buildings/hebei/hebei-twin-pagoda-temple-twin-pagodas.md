@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Twin Pagoda Temple Twin Pagodas is located at 39.3483 N, 115.4913 E in Yixian County, Baoding City, Hebei Province. Twin Pagoda Temple Twin Pagodas lies in Hebei Province, within Baoding City and Yixian County. Twin Pagoda Temple Twin Pagodas joined the national list in 2013 near Baoding City. Twin Pagoda Temple Twin Pagodas carries Buddhist Pagodas heritage in Yixian County, Baoding City.
+Twin Pagoda Temple Twin Pagodas is a Jin-Ming building in Yixian County, Baoding City, Hebei Province. Twin Pagoda Temple Twin Pagodas lies in Hebei Province, within Baoding City and Yixian County. Twin Pagoda Temple Twin Pagodas joined the national list in 2013 near Baoding City. Twin Pagoda Temple Twin Pagodas carries Buddhist Pagodas heritage in Yixian County, Baoding City.
 
 ## History
 Twin Pagoda Temple Twin Pagodas has Jin-Ming origins in Baoding City. Local records place Twin Pagoda Temple Twin Pagodas within Yixian County history.

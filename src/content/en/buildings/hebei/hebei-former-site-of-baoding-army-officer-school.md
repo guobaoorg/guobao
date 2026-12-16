@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Baoding Army Officer School is located at 38.8800 N, 115.4820 E in Xinshi District, Baoding City, Hebei Province. Former Site of Baoding Army Officer School lies in Hebei Province, within Baoding City and Xinshi District. Former Site of Baoding Army Officer School joined the national list in 2006 near Baoding City. Records for Former Site of Baoding Army Officer School place it in Xinshi District, Baoding City.
+Former Site of Baoding Army Officer School is a 1912—1923 landmark in Xinshi District, Baoding City, Hebei Province. Former Site of Baoding Army Officer School lies in Hebei Province, within Baoding City and Xinshi District. Former Site of Baoding Army Officer School joined the national list in 2006 near Baoding City. Records for Former Site of Baoding Army Officer School place it in Xinshi District, Baoding City.
 
 ## History
 Former Site of Baoding Army Officer School in Xinshi District spans the 1912—1923 era. Former Site of Baoding Army Officer School remains a landmark landmark in Xinshi District, Baoding City.

@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Guanwang Temple Main Hall on Pojie Street represents Gable and heritage in Yuzhou City, Xuchang City. Guanwang Temple Main Hall on Pojie Street preserves Gable and features in Yuzhou City. Guanwang Temple Main Hall on Pojie Street joined the national list in 2013 near Xuchang City. Guanwang Temple Main Hall on Pojie Street lies within Henan Province at 34.1421 N, 113.4822 E.
+Guanwang Temple Main Hall on Pojie Street is a Yuan building recorded in Xuchang City. Guanwang Temple Main Hall on Pojie Street preserves Gable and features in Yuzhou City. Guanwang Temple Main Hall on Pojie Street joined the national list in 2013 near Xuchang City. Guanwang Temple Main Hall on Pojie Street belongs to the Yuan building heritage of Henan Province.
 
 ## History
 Guanwang Temple Main Hall on Pojie Street has Yuan origins in Xuchang City. Records for Guanwang Temple Main Hall on Pojie Street place it in Yuzhou City, Xuchang City.
 
 ## Architecture
-At 34.1421 N, 113.4822 E, Guanwang Temple Main Hall on Pojie Street shows building form.
+Guanwang Temple Main Hall on Pojie Street shows Yuan building form in Yuzhou City.
 
 ## Features
 Guanwang Temple Main Hall on Pojie Street connects Gable and practice with Yuzhou City.

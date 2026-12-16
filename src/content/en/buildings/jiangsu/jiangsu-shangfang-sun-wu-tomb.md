@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Shangfang Sun Wu Tomb is a Three Kingdoms tomb in Jiangning District, Nanjing City, Jiangsu Province. Shangfang Sun Wu Tomb belongs to the Three Kingdoms tomb group of Jiangning District. Shangfang Sun Wu Tomb joined the national list in 2013 near Nanjing City. Shangfang Sun Wu Tomb and Nanjing City heritage groups share Imperial Mausoleums links.
+Shangfang Sun Wu Tomb represents Imperial Mausoleums heritage in Jiangning District, Nanjing City. Shangfang Sun Wu Tomb belongs to the Three Kingdoms tomb group of Jiangning District. Shangfang Sun Wu Tomb joined the national list in 2013 near Nanjing City. Shangfang Sun Wu Tomb and Nanjing City heritage groups share Imperial Mausoleums links.
 
 ## History
 Shangfang Sun Wu Tomb in Jiangning District spans the Three Kingdoms era. Shangfang Sun Wu Tomb shaped the Jiangning District landscape across the Three Kingdoms era.
 
 ## Architecture
-At 31.9624 N, 118.8786 E, Shangfang Sun Wu Tomb shows tomb form. Shangfang Sun Wu Tomb reflects Three Kingdoms craft in Nanjing City and Jiangning District.
+Shangfang Sun Wu Tomb shows Three Kingdoms tomb form in Jiangning District. Shangfang Sun Wu Tomb reflects Three Kingdoms craft in Nanjing City and Jiangning District.
 
 ## Features
 Shangfang Sun Wu Tomb gives Jiangning District a Three Kingdoms reference within Nanjing City.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Haihui Temple is a Ming-Qing building in Yangcheng County, Jincheng City, Shanxi Province. Haihui Temple lies in Shanxi Province, within Jincheng City and Yangcheng County. Haihui Temple joined the national list in 2006 near Jincheng City. Haihui Temple carries Chinese Buddhism heritage in Yangcheng County, Jincheng City.
+Haihui Temple represents Chinese Buddhism heritage in Yangcheng County, Jincheng City. Haihui Temple lies in Shanxi Province, within Jincheng City and Yangcheng County. Haihui Temple joined the national list in 2006 near Jincheng City. Haihui Temple carries Chinese Buddhism heritage in Yangcheng County, Jincheng City.
 
 ## History
 Haihui Temple reflects Ming-Qing life in Yangcheng County. Local records place Haihui Temple within Yangcheng County history. Haihui Temple and Jincheng City heritage groups share Chinese Buddhism links.

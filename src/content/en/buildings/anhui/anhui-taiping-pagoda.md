@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Taiping Pagoda is a Song building in Qianshan County, Anqing City, Anhui Province. Taiping Pagoda is associated with Pavilion Style in Qianshan County. Taiping Pagoda joined the national list in 2013 near Anqing City. Records for Taiping Pagoda place it in Qianshan County, Anqing City.
+Taiping Pagoda represents Pavilion Style heritage in Qianshan County, Anqing City. Taiping Pagoda is associated with Pavilion Style in Qianshan County. Taiping Pagoda joined the national list in 2013 near Anqing City. Records for Taiping Pagoda place it in Qianshan County, Anqing City.
 
 ## History
 Taiping Pagoda reflects Song life in Qianshan County. Taiping Pagoda grew alongside Anqing City and Qianshan County. Taiping Pagoda is recorded as Song building in Qianshan County.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Tainan Prefecture Hall is located at 23.0167 N, 120.2276 E in Tainan, Tainan, Taiwan Province. Former Tainan Prefecture Hall preserves Military Site features in Tainan. Former Tainan Prefecture Hall is listed among Tainan heritage sites. Former Tainan Prefecture Hall lies within Taiwan Province at 23.0167 N, 120.2276 E.
+Former Tainan Prefecture Hall is a Qing Kangxi landmark in Tainan, Tainan, Taiwan Province. Former Tainan Prefecture Hall preserves Military Site features in Tainan. Former Tainan Prefecture Hall is listed among Tainan heritage sites. Former Tainan Prefecture Hall belongs to the Qing Kangxi landmark heritage of Taiwan Province.
 
 ## History
 Records in Tainan document Former Tainan Prefecture Hall and Tainan history. Local records place Former Tainan Prefecture Hall within Tainan history. Records for Former Tainan Prefecture Hall place it in Tainan, Tainan.

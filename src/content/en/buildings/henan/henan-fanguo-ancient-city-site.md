@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Fanguo Ancient City Site is a Eastern Zhou site in Gushi County, Xinyang City, Henan Province. Fanguo Ancient City Site is part of Ancient City heritage in Xinyang City. Fanguo Ancient City Site joined the national list in 2001 near Xinyang City. Fanguo Ancient City Site is recorded as Eastern Zhou site in Gushi County. Fanguo Ancient City Site lies within Henan Province at 32.1872 N, 115.6610 E.
+Fanguo Ancient City Site represents Ancient City heritage in Gushi County, Xinyang City. Fanguo Ancient City Site is part of Ancient City heritage in Xinyang City. Fanguo Ancient City Site joined the national list in 2001 near Xinyang City. Fanguo Ancient City Site is recorded as Eastern Zhou site in Gushi County. Fanguo Ancient City Site belongs to the Eastern Zhou site heritage of Henan Province.
 
 ## History
 Fanguo Ancient City Site has Eastern Zhou origins in Xinyang City. Local records place Fanguo Ancient City Site within Gushi County history. Fanguo Ancient City Site grew alongside Xinyang City and Gushi County. Records for Fanguo Ancient City Site place it in Gushi County, Xinyang City. Fanguo Ancient City Site remains a site landmark in Gushi County, Xinyang City.

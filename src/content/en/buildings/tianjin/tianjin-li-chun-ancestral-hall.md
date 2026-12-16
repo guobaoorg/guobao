@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Li Chun Ancestral Hall stands at 39.1371 N, 117.1443 E in Nankai District, Tianjin City. Li Chun Ancestral Hall is associated with Brick and in Nankai District. Li Chun Ancestral Hall joined the national list in 2013 near Tianjin City. Records for Li Chun Ancestral Hall place it in Nankai District, Tianjin City.
+Li Chun Ancestral Hall belongs to the Republic building group of Nankai District. Li Chun Ancestral Hall is associated with Brick and in Nankai District. Li Chun Ancestral Hall joined the national list in 2013 near Tianjin City. Records for Li Chun Ancestral Hall place it in Nankai District, Tianjin City.
 
 ## History
 Records in Tianjin City document Li Chun Ancestral Hall and Nankai District history. Li Chun Ancestral Hall remains a building landmark in Nankai District, Tianjin City.

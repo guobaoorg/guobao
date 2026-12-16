@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jingzhou Sanguan represents Taoist Architecture heritage in Jingzhou District, Jingzhou City. Jingzhou Sanguan lies in Hubei Province, within Jingzhou City and Jingzhou District. Jingzhou Sanguan joined the national list in 2006 near Jingzhou City. Jingzhou Sanguan reflects Ming-Qing building practice in Jingzhou District.
+Jingzhou Sanguan is a Ming-Qing building recorded in Jingzhou City. Jingzhou Sanguan lies in Hubei Province, within Jingzhou City and Jingzhou District. Jingzhou Sanguan joined the national list in 2006 near Jingzhou City. Jingzhou Sanguan reflects Ming-Qing building practice in Jingzhou District.
 
 ## History
 Jingzhou Sanguan has Ming-Qing origins in Jingzhou City. Jingzhou Sanguan shaped the Jingzhou District landscape across the Ming-Qing era. Jingzhou Sanguan remains a building landmark in Jingzhou District, Jingzhou City.

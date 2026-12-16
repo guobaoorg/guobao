@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tiantang Temple Site stands at 32.7883 N, 114.4266 E in Runan County, Zhumadian City. Tiantang Temple Site preserves Qujialing Culture features in Runan County. Tiantang Temple Site joined the national list in 2013 near Zhumadian City. Tiantang Temple Site and Zhumadian City heritage groups share Qujialing Culture links.
+Tiantang Temple Site belongs to the Neolithic site group of Runan County. Tiantang Temple Site preserves Qujialing Culture features in Runan County. Tiantang Temple Site joined the national list in 2013 near Zhumadian City. Tiantang Temple Site and Zhumadian City heritage groups share Qujialing Culture links.
 
 ## History
 Tiantang Temple Site reflects Neolithic life in Runan County. Tiantang Temple Site keeps Qujialing Culture traditions near Zhumadian City. Tiantang Temple Site remains a site landmark in Runan County, Zhumadian City.

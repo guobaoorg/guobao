@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Tomb of King Chu of Ming Dynasty is a Ming tomb in Jiangxia District, Wuhan City, Hubei Province. Tomb of King Chu of Ming Dynasty belongs to the Ming tomb group of Jiangxia District. Tomb of King Chu of Ming Dynasty joined the national list in 2001 near Wuhan City. Records for Tomb of King Chu of Ming Dynasty place it in Jiangxia District, Wuhan City.
+Tomb of King Chu of Ming Dynasty represents Imperial Mausoleums heritage in Jiangxia District, Wuhan City. Tomb of King Chu of Ming Dynasty belongs to the Ming tomb group of Jiangxia District. Tomb of King Chu of Ming Dynasty joined the national list in 2001 near Wuhan City. Records for Tomb of King Chu of Ming Dynasty place it in Jiangxia District, Wuhan City.
 
 ## History
 Archives in Wuhan City link Tomb of King Chu of Ming Dynasty to Jiangxia District. Local records place Tomb of King Chu of Ming Dynasty within Jiangxia District history. Tomb of King Chu of Ming Dynasty grew alongside Wuhan City and Jiangxia District. Tomb of King Chu of Ming Dynasty is recorded as Ming tomb in Jiangxia District.

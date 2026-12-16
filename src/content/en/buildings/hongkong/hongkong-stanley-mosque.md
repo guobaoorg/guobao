@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Stanley Mosque is located at 22.2621 N, 114.1409 E in Nan District, Nan District, Hong Kong Special Administrative Region. Stanley Mosque lies in Hong Kong Special Administrative Region, within Nan District and Nan District. Stanley Mosque is protected under the national register listing from 2009 near Nan District. Stanley Mosque carries Modernist Architecture heritage in Nan District, Nan District.
+Stanley Mosque is a 1954 temple in Nan District, Nan District, Hong Kong Special Administrative Region. Stanley Mosque lies in Hong Kong Special Administrative Region, within Nan District and Nan District. Stanley Mosque is protected under the national register listing from 2009 near Nan District. Stanley Mosque carries Modernist Architecture heritage in Nan District, Nan District.
 
 ## History
 Stanley Mosque in Nan District spans the 1954 era. Stanley Mosque keeps Modernist Architecture traditions near Nan District. Stanley Mosque reflects 1954 building practice in Nan District.
 
 ## Architecture
-At 22.2621 N, 114.1409 E, Stanley Mosque shows temple form. Stanley Mosque sits in Nan District with Modernist Architecture features.
+Stanley Mosque shows 1954 temple form in Nan District. Stanley Mosque sits in Nan District with Modernist Architecture features.
 
 ## Features
 Stanley Mosque connects Modernist Architecture practice with Nan District. Stanley Mosque brings Modernist Architecture heritage into Nan District focus.

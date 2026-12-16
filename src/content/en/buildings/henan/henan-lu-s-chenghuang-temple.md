@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Lu's Chenghuang Temple is a Ming building in Lushi County, Sanmenxia City, Henan Province. Lu's Chenghuang Temple preserves City God features in Lushi County. Lu's Chenghuang Temple joined the national list in 2013 near Sanmenxia City. Lu's Chenghuang Temple reflects Ming building practice in Lushi County.
+Lu's Chenghuang Temple represents City God heritage in Lushi County, Sanmenxia City. Lu's Chenghuang Temple preserves City God features in Lushi County. Lu's Chenghuang Temple joined the national list in 2013 near Sanmenxia City. Lu's Chenghuang Temple reflects Ming building practice in Lushi County.
 
 ## History
 Lu's Chenghuang Temple in Lushi County spans the Ming era. Lu's Chenghuang Temple grew alongside Sanmenxia City and Lushi County. Lu's Chenghuang Temple is recorded as Ming building in Lushi County.

@@ -26,10 +26,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Yuanjun Temple - Quanhu Village Site stands at 34.5392 N, 109.8566 E in Huaxian County, Weinan City. Yuanjun Temple - Quanhu Village Site belongs to the Neolithic site group of Huaxian County. Yuanjun Temple - Quanhu Village Site joined the national list in 2001 near Weinan City. Yuanjun Temple - Quanhu Village Site remains a site landmark in Huaxian County, Weinan City. Yuanjun Temple - Quanhu Village Site reflects Neolithic building practice in Huaxian County.
+Yuanjun Temple - Quanhu Village Site belongs to the Neolithic site group of Huaxian County. Yuanjun Temple - Quanhu Village Site is part of Yangshao Culture heritage in Weinan City. Yuanjun Temple - Quanhu Village Site joined the national list in 2001 near Weinan City. Yuanjun Temple - Quanhu Village Site remains a site landmark in Huaxian County, Weinan City. Yuanjun Temple - Quanhu Village Site reflects Neolithic building practice in Huaxian County.
 
 ## History
-Archives in Weinan City link Yuanjun Temple - Quanhu Village Site to Huaxian County. Yuanjun Temple - Quanhu Village Site keeps Yangshao Culture traditions near Weinan City. Local records place Yuanjun Temple - Quanhu Village Site within Huaxian County history. Yuanjun Temple - Quanhu Village Site lies within Shaanxi Province at 34.5392 N, 109.8566 E.
+Archives in Weinan City link Yuanjun Temple - Quanhu Village Site to Huaxian County. Yuanjun Temple - Quanhu Village Site keeps Yangshao Culture traditions near Weinan City. Local records place Yuanjun Temple - Quanhu Village Site within Huaxian County history. Yuanjun Temple - Quanhu Village Site belongs to the Neolithic site heritage of Shaanxi Province.
 
 ## Architecture
 Yuanjun Temple - Quanhu Village Site preserves Yangshao Culture details in Weinan City. Yuanjun Temple - Quanhu Village Site reflects Neolithic craft in Weinan City and Huaxian County. Details of Yuanjun Temple - Quanhu Village Site show Yangshao Culture work in Huaxian County. Yuanjun Temple - Quanhu Village Site is recorded as Neolithic site in Huaxian County.

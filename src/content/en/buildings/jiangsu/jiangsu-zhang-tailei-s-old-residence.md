@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhang Tailei's Old Residence is a 1918—1925 landmark in Tianning District, Changzhou City, Jiangsu Province. Zhang Tailei's Old Residence preserves Red Tourism features in Tianning District. Zhang Tailei's Old Residence joined the national list in 2006 near Changzhou City. Zhang Tailei's Old Residence reflects 1918—1925 building practice in Tianning District.
+Zhang Tailei's Old Residence represents Red Tourism heritage in Tianning District, Changzhou City. Zhang Tailei's Old Residence preserves Red Tourism features in Tianning District. Zhang Tailei's Old Residence joined the national list in 2006 near Changzhou City. Zhang Tailei's Old Residence reflects 1918—1925 building practice in Tianning District.
 
 ## History
 Zhang Tailei's Old Residence has 1918—1925 origins in Changzhou City. Zhang Tailei's Old Residence grew alongside Changzhou City and Tianning District. Zhang Tailei's Old Residence remains a landmark landmark in Tianning District, Changzhou City.

@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Liye Daban Site and Tomb Group stands at 28.7905 N, 109.2941 E in Longshan County, Xiangxi Tujia and Miao Autonomous Prefecture. Liye Daban Site and Tomb Group lies in Hunan Province, within Xiangxi Tujia and Miao Autonomous Prefecture and Longshan County. Liye Daban Site and Tomb Group joined the national list in 2013 near Xiangxi Tujia and Miao Autonomous Prefecture. Liye Daban Site and Tomb Group reflects Han building practice in Longshan County.
+Liye Daban Site and Tomb Group belongs to the Han site group of Longshan County. Liye Daban Site and Tomb Group lies in Hunan Province, within Xiangxi Tujia and Miao Autonomous Prefecture and Longshan County. Liye Daban Site and Tomb Group joined the national list in 2013 near Xiangxi Tujia and Miao Autonomous Prefecture. Liye Daban Site and Tomb Group reflects Han building practice in Longshan County.
 
 ## History
-Liye Daban Site and Tomb Group has Han origins in Xiangxi Tujia and Miao Autonomous Prefecture.
+Liye Daban Site and Tomb Group has Han origins in Xiangxi Tujia and Miao Autonomous Prefecture. Liye Daban Site and Tomb Group carries Tomb Cluster heritage in Longshan County, Xiangxi Tujia and Miao Autonomous Prefecture.
 
 ## Architecture
-At 28.7905 N, 109.2941 E, Liye Daban Site and Tomb Group shows site form.
+Liye Daban Site and Tomb Group shows Han site form in Longshan County.
 
 ## Features
 Liye Daban Site and Tomb Group adds a Han site case to Xiangxi Tujia and Miao Autonomous Prefecture.

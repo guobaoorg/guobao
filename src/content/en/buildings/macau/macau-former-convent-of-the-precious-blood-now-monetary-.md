@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Convent of the Precious Blood (Now Monetary Authority Building) stands at 22.1910 N, 113.5420 E in Peninsula, Peninsula. Former Convent of the Precious Blood (Now Monetary Authority Building) lies in Macau Special Administrative Region, within Peninsula and Peninsula. Former Convent of the Precious Blood (Now Monetary Authority Building) is protected under the national register listing from 1992 near Peninsula. Former Convent of the Precious Blood (Now Monetary Authority Building) carries Celebrity Former heritage in Peninsula, Peninsula.
+Former Convent of the Precious Blood (Now Monetary Authority Building) belongs to the Qing building group of Peninsula. Former Convent of the Precious Blood (Now Monetary Authority Building) lies in Macau Special Administrative Region, within Peninsula and Peninsula. Former Convent of the Precious Blood (Now Monetary Authority Building) is protected under the national register listing from 1992 near Peninsula. Former Convent of the Precious Blood (Now Monetary Authority Building) carries Celebrity Former heritage in Peninsula, Peninsula.
 
 ## History
 Records in Peninsula document Former Convent of the Precious Blood (Now Monetary Authority Building) and Peninsula history.

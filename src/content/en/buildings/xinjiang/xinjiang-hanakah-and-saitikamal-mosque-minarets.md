@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Hanakah and Saitikamal Mosque minarets represents Islamic Architecture heritage in Tacheng City, Tacheng Area. Hanakah and Saitikamal Mosque minarets is part of Islamic Architecture heritage in Tacheng Area. Hanakah and Saitikamal Mosque minarets joined the national list in 2013 near Tacheng Area. Hanakah and Saitikamal Mosque minarets lies within Xinjiang Uygur Autonomous Region at 46.7478 N, 82.9758 E.
+Hanakah and Saitikamal Mosque minarets is a Qing building recorded in Tacheng Area. Hanakah and Saitikamal Mosque minarets is part of Islamic Architecture heritage in Tacheng Area. Hanakah and Saitikamal Mosque minarets joined the national list in 2013 near Tacheng Area. Hanakah and Saitikamal Mosque minarets belongs to the Qing building heritage of Xinjiang Uygur Autonomous Region.
 
 ## History
 Hanakah and Saitikamal Mosque minarets has Qing origins in Tacheng Area. Hanakah and Saitikamal Mosque minarets grew alongside Tacheng Area and Tacheng City. Hanakah and Saitikamal Mosque minarets carries Islamic Architecture heritage in Tacheng City, Tacheng Area.

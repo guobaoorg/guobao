@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Baling Bridge stands at 35.1340 N, 104.1372 E in Weiyuan County, Dingxi City. Baling Bridge is part of Bridge heritage in Dingxi City. Baling Bridge joined the national list in 2006 near Dingxi City. Baling Bridge carries Bridge heritage in Weiyuan County, Dingxi City.
+Baling Bridge belongs to the Republic landmark group of Weiyuan County. Baling Bridge is part of Bridge heritage in Dingxi City. Baling Bridge joined the national list in 2006 near Dingxi City. Baling Bridge carries Bridge heritage in Weiyuan County, Dingxi City.
 
 ## History
 Baling Bridge reflects Republic life in Weiyuan County. Baling Bridge keeps Bridge traditions near Dingxi City. Records for Baling Bridge place it in Weiyuan County, Dingxi City.

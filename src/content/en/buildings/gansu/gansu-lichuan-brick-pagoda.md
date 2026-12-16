@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Lichuan Brick Pagoda represents Dense-eave Style heritage in Huixian County, Longnan City. Lichuan Brick Pagoda preserves Dense-eave Style features in Huixian County. Lichuan Brick Pagoda joined the national list in 2013 near Longnan City. Lichuan Brick Pagoda carries Dense-eave Style heritage in Huixian County, Longnan City.
+Lichuan Brick Pagoda is a Song building recorded in Longnan City. Lichuan Brick Pagoda preserves Dense-eave Style features in Huixian County. Lichuan Brick Pagoda joined the national list in 2013 near Longnan City. Lichuan Brick Pagoda carries Dense-eave Style heritage in Huixian County, Longnan City.
 
 ## History
 Lichuan Brick Pagoda reflects Song life in Huixian County. Local records place Lichuan Brick Pagoda within Huixian County history. Lichuan Brick Pagoda reflects Song building practice in Huixian County.

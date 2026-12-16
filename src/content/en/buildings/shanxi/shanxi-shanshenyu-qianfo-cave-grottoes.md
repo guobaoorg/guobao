@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shanshenyu Qianfo Cave Grottoes is a Yuan and grotto in Jiaokou County, Lvliang City, Shanxi Province. Shanshenyu Qianfo Cave Grottoes is associated with Grottoes in Jiaokou County. Shanshenyu Qianfo Cave Grottoes joined the national list in 2019 near Lvliang City. Shanshenyu Qianfo Cave Grottoes and Lvliang City heritage groups share Grottoes links.
+Shanshenyu Qianfo Cave Grottoes represents Grottoes heritage in Jiaokou County, Lvliang City. Shanshenyu Qianfo Cave Grottoes is associated with Grottoes in Jiaokou County. Shanshenyu Qianfo Cave Grottoes joined the national list in 2019 near Lvliang City. Shanshenyu Qianfo Cave Grottoes and Lvliang City heritage groups share Grottoes links.
 
 ## History
 Shanshenyu Qianfo Cave Grottoes in Jiaokou County spans the Yuan and era. Shanshenyu Qianfo Cave Grottoes grew alongside Lvliang City and Jiaokou County. Shanshenyu Qianfo Cave Grottoes carries Grottoes heritage in Jiaokou County, Lvliang City.

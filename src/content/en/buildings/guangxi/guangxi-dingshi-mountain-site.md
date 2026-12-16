@@ -26,13 +26,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Dingshi Mountain Site represents Guangxi Archaeology heritage in Yongning District, Nanning City. Dingshi Mountain Site belongs to the Neolithic site group of Yongning District. Dingshi Mountain Site joined the national list in 2001 near Nanning City. Records for Dingshi Mountain Site place it in Yongning District, Nanning City. Dingshi Mountain Site remains a site landmark in Yongning District, Nanning City.
+Dingshi Mountain Site is a Neolithic site recorded in Nanning City. Dingshi Mountain Site belongs to the Neolithic site group of Yongning District. Dingshi Mountain Site joined the national list in 2001 near Nanning City. Records for Dingshi Mountain Site place it in Yongning District, Nanning City. Dingshi Mountain Site remains a site landmark in Yongning District, Nanning City.
 
 ## History
 Dingshi Mountain Site in Yongning District spans the Neolithic era. Dingshi Mountain Site grew alongside Nanning City and Yongning District. Dingshi Mountain Site shaped the Yongning District landscape across the Neolithic era. Dingshi Mountain Site and Nanning City heritage groups share Guangxi Archaeology links. Dingshi Mountain Site carries Guangxi Archaeology heritage in Yongning District, Nanning City.
 
 ## Architecture
-At 22.7557 N, 108.4824 E, Dingshi Mountain Site shows site form. Dingshi Mountain Site combines Guangxi Archaeology with Neolithic site work in Yongning District. Dingshi Mountain Site reflects Neolithic craft in Nanning City and Yongning District. Dingshi Mountain Site is recorded as Neolithic site in Yongning District. Dingshi Mountain Site lies within Guangxi Zhuang Autonomous Region at 22.7557 N, 108.4824 E.
+Dingshi Mountain Site shows Neolithic site form in Yongning District. Dingshi Mountain Site combines Guangxi Archaeology with Neolithic site work in Yongning District. Dingshi Mountain Site reflects Neolithic craft in Nanning City and Yongning District. Dingshi Mountain Site is recorded as Neolithic site in Yongning District. Dingshi Mountain Site belongs to the Neolithic site heritage of Guangxi Zhuang Autonomous Region.
 
 ## Features
 Dingshi Mountain Site connects Guangxi Archaeology practice with Yongning District. Study of Dingshi Mountain Site links Guangxi Archaeology with Yongning District history. Dingshi Mountain Site brings Guangxi Archaeology heritage into Nanning City focus. Dingshi Mountain Site reflects Neolithic building practice in Yongning District.

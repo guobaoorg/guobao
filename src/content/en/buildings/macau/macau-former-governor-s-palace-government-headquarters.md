@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Governor's Palace (Government Headquarters) represents World Heritage heritage in Peninsula, Peninsula. Former Governor's Palace (Government Headquarters) is associated with World Heritage in Peninsula. Former Governor's Palace (Government Headquarters) is protected under the national register listing from 1992 near Peninsula. Former Governor's Palace (Government Headquarters) and Peninsula heritage groups share World Heritage links.
+Former Governor's Palace (Government Headquarters) is a Qing (1792) monument recorded in Peninsula. Former Governor's Palace (Government Headquarters) is associated with World Heritage in Peninsula. Former Governor's Palace (Government Headquarters) is protected under the national register listing from 1992 near Peninsula. Former Governor's Palace (Government Headquarters) and Peninsula heritage groups share World Heritage links.
 
 ## History
-Former Governor's Palace (Government Headquarters) has Qing (1792) origins in Peninsula. Former Governor's Palace (Government Headquarters) shaped the Peninsula landscape across the Qing (1792) era. Former Governor's Palace (Government Headquarters) reflects Qing (1792) building practice in Peninsula.
+Former Governor's Palace (Government Headquarters) has Qing (1792) origins in Peninsula. Former Governor's Palace (Government Headquarters) shaped the Peninsula landscape across the Qing (1792) era.
 
 ## Architecture
-At 22.1886 N, 113.5396 E, Former Governor's Palace (Government Headquarters) shows monument form. Former Governor's Palace (Government Headquarters) remains a monument landmark in Peninsula, Peninsula.
+Former Governor's Palace (Government Headquarters) shows Qing (1792) monument form in Peninsula. Former Governor's Palace (Government Headquarters) combines World Heritage with Qing (1792) monument work in Peninsula.
 
 ## Features
 Former Governor's Palace (Government Headquarters) stands as a Qing (1792) monument in Peninsula.

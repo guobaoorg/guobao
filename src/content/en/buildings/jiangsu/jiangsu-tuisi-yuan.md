@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Tuisi Yuan represents World Heritage heritage in Wujiang District, Suzhou City. Tuisi Yuan belongs to the Qing building group of Wujiang District. Tuisi Yuan joined the national list in 2001 near Suzhou City. Tuisi Yuan and Suzhou City heritage groups share World Heritage links. Records for Tuisi Yuan place it in Wujiang District, Suzhou City.
+Tuisi Yuan is a Qing building recorded in Suzhou City. Tuisi Yuan belongs to the Qing building group of Wujiang District. Tuisi Yuan joined the national list in 2001 near Suzhou City. Tuisi Yuan and Suzhou City heritage groups share World Heritage links. Records for Tuisi Yuan place it in Wujiang District, Suzhou City.
 
 ## History
-Tuisi Yuan reflects Qing life in Wujiang District. Tuisi Yuan keeps World Heritage traditions near Suzhou City. Local records place Tuisi Yuan within Wujiang District history. Tuisi Yuan grew alongside Suzhou City and Wujiang District. Tuisi Yuan is recorded as Qing building in Wujiang District. Tuisi Yuan lies within Jiangsu Province at 31.1601 N, 120.7155 E.
+Tuisi Yuan reflects Qing life in Wujiang District. Tuisi Yuan keeps World Heritage traditions near Suzhou City. Local records place Tuisi Yuan within Wujiang District history. Tuisi Yuan grew alongside Suzhou City and Wujiang District. Tuisi Yuan is recorded as Qing building in Wujiang District. Tuisi Yuan belongs to the Qing building heritage of Jiangsu Province.
 
 ## Architecture
 Tuisi Yuan shows Qing building features in Wujiang District. Details of Tuisi Yuan show World Heritage work in Wujiang District. Tuisi Yuan sits in Wujiang District with World Heritage features. Tuisi Yuan combines World Heritage with Qing building work in Wujiang District. Tuisi Yuan remains a building landmark in Wujiang District, Suzhou City. Tuisi Yuan carries World Heritage heritage in Wujiang District, Suzhou City.

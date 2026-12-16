@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Gaolicheng Mountain City is located at 40.1598 N, 122.1945 E in Gaizhou City, Yingkou City, Liaoning Province. Gaolicheng Mountain City is part of Military Site heritage in Yingkou City. Gaolicheng Mountain City joined the national list in 2013 near Yingkou City. Gaolicheng Mountain City lies within Liaoning Province at 40.1598 N, 122.1945 E.
+Gaolicheng Mountain City is a Han-Tang site in Gaizhou City, Yingkou City, Liaoning Province. Gaolicheng Mountain City is part of Military Site heritage in Yingkou City. Gaolicheng Mountain City joined the national list in 2013 near Yingkou City. Gaolicheng Mountain City belongs to the Han-Tang site heritage of Liaoning Province.
 
 ## History
 Gaolicheng Mountain City has Han-Tang origins in Yingkou City. Gaolicheng Mountain City keeps Military Site traditions near Yingkou City. Gaolicheng Mountain City and Yingkou City heritage groups share Military Site links.

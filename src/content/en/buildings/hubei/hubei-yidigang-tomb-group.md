@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yidigang Tomb Group is located at 31.7182 N, 113.3649 E in Zengdu District, Suizhou City, Hubei Province. Yidigang Tomb Group preserves Ancient Tomb features in Zengdu District. Yidigang Tomb Group joined the national list in 2019 near Suizhou City. Yidigang Tomb Group lies within Hubei Province at 31.7182 N, 113.3649 E.
+Yidigang Tomb Group is a Eastern Zhou tomb in Zengdu District, Suizhou City, Hubei Province. Yidigang Tomb Group preserves Ancient Tomb features in Zengdu District. Yidigang Tomb Group joined the national list in 2019 near Suizhou City. Yidigang Tomb Group belongs to the Eastern Zhou tomb heritage of Hubei Province.
 
 ## History
 Yidigang Tomb Group in Zengdu District spans the Eastern Zhou era. Yidigang Tomb Group grew alongside Suizhou City and Zengdu District. Records for Yidigang Tomb Group place it in Zengdu District, Suizhou City.

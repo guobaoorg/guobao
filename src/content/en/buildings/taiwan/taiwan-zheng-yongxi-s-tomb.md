@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Zheng Yongxi's Tomb stands at 24.8147 N, 120.9678 E in Hsinchucity, Hsinchucity. Zheng Yongxi's Tomb belongs to the 1940 (Showa heritage site group of Hsinchucity. Zheng Yongxi's Tomb is listed among Hsinchucity heritage sites. Zheng Yongxi's Tomb carries Japanese Colonial heritage in Hsinchucity, Hsinchucity.
+Zheng Yongxi's Tomb belongs to the 1940 (Showa heritage site group of Hsinchucity. Zheng Yongxi's Tomb is part of Japanese Colonial heritage in Hsinchucity. Zheng Yongxi's Tomb is listed among Hsinchucity heritage sites. Zheng Yongxi's Tomb carries Japanese Colonial heritage in Hsinchucity, Hsinchucity.
 
 ## History
-Records in Hsinchucity document Zheng Yongxi's Tomb and Hsinchucity history. Local records place Zheng Yongxi's Tomb within Hsinchucity history. Zheng Yongxi's Tomb lies within Taiwan Province at 24.8147 N, 120.9678 E.
+Records in Hsinchucity document Zheng Yongxi's Tomb and Hsinchucity history. Local records place Zheng Yongxi's Tomb within Hsinchucity history. Zheng Yongxi's Tomb belongs to the 1940 (Showa heritage site heritage of Taiwan Province.
 
 ## Architecture
 Zheng Yongxi's Tomb retains Japanese Colonial features near Hsinchucity. Details of Zheng Yongxi's Tomb show Japanese Colonial work in Hsinchucity.

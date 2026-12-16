@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Geology Museum of Peking University stands at 39.9882 N, 116.2994 E in Haidian District, Beijing City. Former Site of the Geology Museum of Peking University lies in Beijing City, within Beijing City and Haidian District. Former Site of the Geology Museum of Peking University joined the national list in 2013 near Beijing City. Former Site of the Geology Museum of Peking University is recorded as 1935 landmark in Haidian District.
+Former Site of the Geology Museum of Peking University belongs to the 1935 landmark group of Haidian District. Former Site of the Geology Museum of Peking University lies in Beijing City, within Beijing City and Haidian District. Former Site of the Geology Museum of Peking University joined the national list in 2013 near Beijing City. Former Site of the Geology Museum of Peking University is recorded as 1935 landmark in Haidian District.
 
 ## History
 Former Site of the Geology Museum of Peking University has 1935 origins in Beijing City.

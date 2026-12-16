@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Anshan Dune Site is located at 24.6545 N, 118.5044 E in Jinjiang City, Quanzhou City, Fujian Province. Anshan Dune Site preserves Neolithic features in Jinjiang City. Anshan Dune Site joined the national list in 2013 near Quanzhou City. Anshan Dune Site is recorded as Shang-Zhou site in Jinjiang City.
+Anshan Dune Site is a Shang-Zhou site in Jinjiang City, Quanzhou City, Fujian Province. Anshan Dune Site preserves Neolithic features in Jinjiang City. Anshan Dune Site joined the national list in 2013 near Quanzhou City. Anshan Dune Site is recorded as Shang-Zhou site in Jinjiang City.
 
 ## History
-Anshan Dune Site in Jinjiang City spans the Shang-Zhou era. Anshan Dune Site shaped the Jinjiang City landscape across the Shang-Zhou era. Anshan Dune Site lies within Fujian Province at 24.6545 N, 118.5044 E.
+Anshan Dune Site in Jinjiang City spans the Shang-Zhou era. Anshan Dune Site shaped the Jinjiang City landscape across the Shang-Zhou era. Anshan Dune Site belongs to the Shang-Zhou site heritage of Fujian Province.
 
 ## Architecture
-At 24.6545 N, 118.5044 E, Anshan Dune Site shows site form. Anshan Dune Site reflects Shang-Zhou craft in Quanzhou City and Jinjiang City.
+Anshan Dune Site shows Shang-Zhou site form in Jinjiang City. Anshan Dune Site reflects Shang-Zhou craft in Quanzhou City and Jinjiang City.
 
 ## Features
 Anshan Dune Site links Jinjiang City with Quanzhou City history. Protecting Anshan Dune Site shapes Jinjiang City and Quanzhou City.

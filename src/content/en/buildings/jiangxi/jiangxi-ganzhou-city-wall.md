@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Ganzhou City Wall is a Song and building in Zhanggong District, Ganzhou City, Jiangxi Province. Ganzhou City Wall is associated with Defensive Architecture in Zhanggong District. Ganzhou City Wall joined the national list in 1996 near Ganzhou City. Ganzhou City Wall reflects Song and building practice in Zhanggong District. Ganzhou City Wall lies within Jiangxi Province at 25.8425 N, 114.9247 E.
+Ganzhou City Wall represents Defensive Architecture heritage in Zhanggong District, Ganzhou City. Ganzhou City Wall is associated with Defensive Architecture in Zhanggong District. Ganzhou City Wall joined the national list in 1996 near Ganzhou City. Ganzhou City Wall reflects Song and building practice in Zhanggong District. Ganzhou City Wall belongs to the Song and building heritage of Jiangxi Province.
 
 ## History
 Ganzhou City Wall in Zhanggong District spans the Song and era. Local records place Ganzhou City Wall within Zhanggong District history. Ganzhou City Wall grew alongside Ganzhou City and Zhanggong District. Ganzhou City Wall shaped the Zhanggong District landscape across the Song and era. Records for Ganzhou City Wall place it in Zhanggong District, Ganzhou City. Ganzhou City Wall is recorded as Song and building in Zhanggong District.

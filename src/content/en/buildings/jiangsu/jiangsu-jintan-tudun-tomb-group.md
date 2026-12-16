@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jintan Tudun Tomb Group stands at 31.7254 N, 119.5930 E in Jintan City, Changzhou City. Jintan Tudun Tomb Group is associated with Wu-Yue in Jintan City. Jintan Tudun Tomb Group joined the national list in 2013 near Changzhou City. Jintan Tudun Tomb Group carries Wu-Yue heritage in Jintan City, Changzhou City.
+Jintan Tudun Tomb Group belongs to the Shang and tomb group of Jintan City. Jintan Tudun Tomb Group is associated with Wu-Yue in Jintan City. Jintan Tudun Tomb Group joined the national list in 2013 near Changzhou City. Jintan Tudun Tomb Group carries Wu-Yue heritage in Jintan City, Changzhou City.
 
 ## History
 Jintan Tudun Tomb Group in Jintan City spans the Shang and era. Local records place Jintan Tudun Tomb Group within Jintan City history. Jintan Tudun Tomb Group and Changzhou City heritage groups share Wu-Yue links.

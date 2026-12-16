@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Lingling Wenwu Shuangmiao represents Confucian Temple heritage in Lingling District, Yongzhou City. Lingling Wenwu Shuangmiao lies in Hunan Province, within Yongzhou City and Lingling District. Lingling Wenwu Shuangmiao joined the national list in 2013 near Yongzhou City. Lingling Wenwu Shuangmiao carries Confucian Temple heritage in Lingling District, Yongzhou City.
+Lingling Wenwu Shuangmiao is a Qing building recorded in Yongzhou City. Lingling Wenwu Shuangmiao lies in Hunan Province, within Yongzhou City and Lingling District. Lingling Wenwu Shuangmiao joined the national list in 2013 near Yongzhou City. Lingling Wenwu Shuangmiao carries Confucian Temple heritage in Lingling District, Yongzhou City.
 
 ## History
-Records in Yongzhou City document Lingling Wenwu Shuangmiao and Lingling District history. Lingling Wenwu Shuangmiao keeps Confucian Temple traditions near Yongzhou City. Lingling Wenwu Shuangmiao lies within Hunan Province at 26.2254 N, 111.6259 E.
+Records in Yongzhou City document Lingling Wenwu Shuangmiao and Lingling District history. Lingling Wenwu Shuangmiao keeps Confucian Temple traditions near Yongzhou City. Lingling Wenwu Shuangmiao belongs to the Qing building heritage of Hunan Province.
 
 ## Architecture
 Lingling Wenwu Shuangmiao retains Confucian Temple features near Lingling District. Lingling Wenwu Shuangmiao reflects Qing craft in Yongzhou City and Lingling District.

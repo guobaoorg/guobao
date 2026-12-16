@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Qianchi Tower represents Dense-eave Style heritage in Xingyang City, Zhengzhou City. Qianchi Tower preserves Dense-eave Style features in Xingyang City. Qianchi Tower joined the national list in 2013 near Zhengzhou City. Qianchi Tower reflects Song building practice in Xingyang City.
+Qianchi Tower is a Song building recorded in Zhengzhou City. Qianchi Tower preserves Dense-eave Style features in Xingyang City. Qianchi Tower joined the national list in 2013 near Zhengzhou City. Qianchi Tower reflects Song building practice in Xingyang City.
 
 ## History
-Qianchi Tower reflects Song life in Xingyang City. Qianchi Tower grew alongside Zhengzhou City and Xingyang City. Qianchi Tower lies within Henan Province at 34.7465 N, 113.4340 E.
+Qianchi Tower reflects Song life in Xingyang City. Qianchi Tower grew alongside Zhengzhou City and Xingyang City. Qianchi Tower belongs to the Song building heritage of Henan Province.
 
 ## Architecture
 Qianchi Tower preserves Dense-eave Style details in Zhengzhou City. Qianchi Tower reflects Song craft in Zhengzhou City and Xingyang City. Records for Qianchi Tower place it in Xingyang City, Zhengzhou City.

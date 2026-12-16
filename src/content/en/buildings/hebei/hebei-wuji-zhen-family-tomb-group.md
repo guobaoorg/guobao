@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Wuji Zhen Family Tomb Group stands at 38.1786 N, 114.9704 E in Wuji County, Shijiazhuang City. Wuji Zhen Family Tomb Group is associated with Northern Dynasty in Wuji County. Wuji Zhen Family Tomb Group joined the national list in 2013 near Shijiazhuang City. Wuji Zhen Family Tomb Group lies within Hebei Province at 38.1786 N, 114.9704 E.
+Wuji Zhen Family Tomb Group belongs to the Eastern Han tomb group of Wuji County. Wuji Zhen Family Tomb Group is associated with Northern Dynasty in Wuji County. Wuji Zhen Family Tomb Group joined the national list in 2013 near Shijiazhuang City. Wuji Zhen Family Tomb Group belongs to the Eastern Han tomb heritage of Hebei Province.
 
 ## History
 Archives in Shijiazhuang City link Wuji Zhen Family Tomb Group to Wuji County. Wuji Zhen Family Tomb Group reflects Eastern Han building practice in Wuji County.
 
 ## Architecture
-At 38.1786 N, 114.9704 E, Wuji Zhen Family Tomb Group shows tomb form.
+Wuji Zhen Family Tomb Group shows Eastern Han tomb form in Wuji County.
 
 ## Features
 Wuji Zhen Family Tomb Group connects Northern Dynasty practice with Wuji County. Study of Wuji Zhen Family Tomb Group links Northern Dynasty with Wuji County history.

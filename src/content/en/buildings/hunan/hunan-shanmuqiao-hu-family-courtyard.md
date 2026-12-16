@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shanmuqiao Hu Family Courtyard is located at 26.3314 N, 111.8310 E in Lingling District, Yongzhou City, Hunan Province. Shanmuqiao Hu Family Courtyard preserves Residence features in Lingling District. Shanmuqiao Hu Family Courtyard joined the national list in 2019 near Yongzhou City. Shanmuqiao Hu Family Courtyard remains a building landmark in Lingling District, Yongzhou City.
+Shanmuqiao Hu Family Courtyard is a Qing building in Lingling District, Yongzhou City, Hunan Province. Shanmuqiao Hu Family Courtyard preserves Residence features in Lingling District. Shanmuqiao Hu Family Courtyard joined the national list in 2019 near Yongzhou City. Shanmuqiao Hu Family Courtyard remains a building landmark in Lingling District, Yongzhou City.
 
 ## History
 Shanmuqiao Hu Family Courtyard reflects Qing life in Lingling District. Shanmuqiao Hu Family Courtyard shaped the Lingling District landscape across the Qing era.

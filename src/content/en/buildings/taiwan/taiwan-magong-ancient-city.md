@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Magong Ancient City represents Chinese Buddhism heritage in Penghu, Penghu. Magong Ancient City belongs to the Qing Kangxi building group of Penghu. Magong Ancient City is listed among Penghu heritage sites. Magong Ancient City reflects Qing Kangxi building practice in Penghu.
+Magong Ancient City is a Qing Kangxi building recorded in Penghu. Magong Ancient City belongs to the Qing Kangxi building group of Penghu. Magong Ancient City is listed among Penghu heritage sites. Magong Ancient City reflects Qing Kangxi building practice in Penghu.
 
 ## History
-Records in Penghu document Magong Ancient City and Penghu history. Magong Ancient City keeps Chinese Buddhism traditions near Penghu. Magong Ancient City lies within Taiwan Province at 23.5897 N, 119.5683 E.
+Records in Penghu document Magong Ancient City and Penghu history. Magong Ancient City keeps Chinese Buddhism traditions near Penghu. Magong Ancient City belongs to the Qing Kangxi building heritage of Taiwan Province.
 
 ## Architecture
 Magong Ancient City preserves Chinese Buddhism details in Penghu. Magong Ancient City combines Chinese Buddhism with Qing Kangxi building work in Penghu. Magong Ancient City is recorded as Qing Kangxi building in Penghu.

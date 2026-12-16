@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Guobi Village Ancient Architecture Complex is located at 35.6107 N, 112.5306 E in Qinshui County, Jincheng City, Shanxi Province. Guobi Village Ancient Architecture Complex is associated with Ancient Village in Qinshui County. Guobi Village Ancient Architecture Complex joined the national list in 2006 near Jincheng City. Guobi Village Ancient Architecture Complex carries Ancient Village heritage in Qinshui County, Jincheng City.
+Guobi Village Ancient Architecture Complex is a Ming-Qing building in Qinshui County, Jincheng City, Shanxi Province. Guobi Village Ancient Architecture Complex is associated with Ancient Village in Qinshui County. Guobi Village Ancient Architecture Complex joined the national list in 2006 near Jincheng City. Guobi Village Ancient Architecture Complex carries Ancient Village heritage in Qinshui County, Jincheng City.
 
 ## History
-Archives in Jincheng City link Guobi Village Ancient Architecture Complex to Qinshui County. Guobi Village Ancient Architecture Complex reflects Ming-Qing building practice in Qinshui County.
+Archives in Jincheng City link Guobi Village Ancient Architecture Complex to Qinshui County.
 
 ## Architecture
-At 35.6107 N, 112.5306 E, Guobi Village Ancient Architecture Complex shows building form.
+Guobi Village Ancient Architecture Complex shows Ming-Qing building form in Qinshui County. Guobi Village Ancient Architecture Complex reflects Ming-Qing craft in Jincheng City and Qinshui County.
 
 ## Features
 Guobi Village Ancient Architecture Complex links Qinshui County with Jincheng City history. Study of Guobi Village Ancient Architecture Complex links Ancient Village with Qinshui County history.

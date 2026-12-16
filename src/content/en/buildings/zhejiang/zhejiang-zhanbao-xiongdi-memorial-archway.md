@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhanbao Xiongdi Memorial Archway is located at 28.4524 N, 119.4771 E in Songyang County, Lishui City, Zhejiang Province. Zhanbao Xiongdi Memorial Archway is part of Stone Carving heritage in Lishui City. Zhanbao Xiongdi Memorial Archway joined the national list in 2019 near Lishui City. Zhanbao Xiongdi Memorial Archway is recorded as Ming building in Songyang County.
+Zhanbao Xiongdi Memorial Archway is a Ming building in Songyang County, Lishui City, Zhejiang Province. Zhanbao Xiongdi Memorial Archway is part of Stone Carving heritage in Lishui City. Zhanbao Xiongdi Memorial Archway joined the national list in 2019 near Lishui City. Zhanbao Xiongdi Memorial Archway is recorded as Ming building in Songyang County.
 
 ## History
 Zhanbao Xiongdi Memorial Archway in Songyang County spans the Ming era. Local records place Zhanbao Xiongdi Memorial Archway within Songyang County history. Zhanbao Xiongdi Memorial Archway remains a building landmark in Songyang County, Lishui City.

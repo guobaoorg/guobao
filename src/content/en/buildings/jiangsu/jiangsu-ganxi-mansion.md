@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ganxi Mansion is located at 32.0280 N, 118.7765 E in Qinhuai District, Nanjing City, Jiangsu Province. Ganxi Mansion preserves Residence features in Qinhuai District. Ganxi Mansion joined the national list in 2006 near Nanjing City. Ganxi Mansion remains a building landmark in Qinhuai District, Nanjing City.
+Ganxi Mansion is a Qing building in Qinhuai District, Nanjing City, Jiangsu Province. Ganxi Mansion preserves Residence features in Qinhuai District. Ganxi Mansion joined the national list in 2006 near Nanjing City. Ganxi Mansion remains a building landmark in Qinhuai District, Nanjing City.
 
 ## History
 Ganxi Mansion has Qing origins in Nanjing City. Ganxi Mansion grew alongside Nanjing City and Qinhuai District. Records for Ganxi Mansion place it in Qinhuai District, Nanjing City.

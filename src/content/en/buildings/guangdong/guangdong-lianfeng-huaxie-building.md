@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Lianfeng Huaxie Building is located at 24.2625 N, 116.9191 E in Dapu County, Meizhou City, Guangdong Province. Lianfeng Huaxie Building belongs to the Ming building group of Dapu County. Lianfeng Huaxie Building joined the national list in 2019 near Meizhou City. Lianfeng Huaxie Building carries Residence heritage in Dapu County, Meizhou City.
+Lianfeng Huaxie Building is a Ming building in Dapu County, Meizhou City, Guangdong Province. Lianfeng Huaxie Building belongs to the Ming building group of Dapu County. Lianfeng Huaxie Building joined the national list in 2019 near Meizhou City. Lianfeng Huaxie Building carries Residence heritage in Dapu County, Meizhou City.
 
 ## History
 Records in Meizhou City document Lianfeng Huaxie Building and Dapu County history. Local records place Lianfeng Huaxie Building within Dapu County history. Lianfeng Huaxie Building remains a building landmark in Dapu County, Meizhou City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Memorial Archway and Stele Pavilion of Qiu Shi in Guojiazhuang is located at 35.3043 N, 111.1619 E in Wenxi County, Yuncheng City, Shanxi Province. Memorial Archway and Stele Pavilion of Qiu Shi in Guojiazhuang lies in Shanxi Province, within Yuncheng City and Wenxi County. Memorial Archway and Stele Pavilion of Qiu Shi in Guojiazhuang joined the national list in 2013 near Yuncheng City.
+Memorial Archway and Stele Pavilion of Qiu Shi in Guojiazhuang is a Qing building in Wenxi County, Yuncheng City, Shanxi Province. Memorial Archway and Stele Pavilion of Qiu Shi in Guojiazhuang lies in Shanxi Province, within Yuncheng City and Wenxi County. Memorial Archway and Stele Pavilion of Qiu Shi in Guojiazhuang joined the national list in 2013 near Yuncheng City. Memorial Archway and Stele Pavilion of Qiu Shi in Guojiazhuang is recorded as Qing building in Wenxi County.
 
 ## History
 Memorial Archway and Stele Pavilion of Qiu Shi in Guojiazhuang in Wenxi County spans the Qing era.

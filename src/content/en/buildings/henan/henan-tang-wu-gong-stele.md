@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tang Wu Gong Stele stands at 35.7147 N, 115.2213 E in Puyang County, Puyang City. Tang Wu Gong Stele lies in Henan Province, within Puyang City and Puyang County. Tang Wu Gong Stele joined the national list in 2006 near Puyang City. Tang Wu Gong Stele is recorded as Yuan grotto in Puyang County.
+Tang Wu Gong Stele belongs to the Yuan grotto group of Puyang County. Tang Wu Gong Stele lies in Henan Province, within Puyang City and Puyang County. Tang Wu Gong Stele joined the national list in 2006 near Puyang City. Tang Wu Gong Stele is recorded as Yuan grotto in Puyang County.
 
 ## History
 Tang Wu Gong Stele in Puyang County spans the Yuan era. Local records place Tang Wu Gong Stele within Puyang County history.

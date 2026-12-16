@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Fengqing Tea Factory's Old Factory Area is a 1950 landmark in Fengqing County, Lincang City, Yunnan Province. Former Site of Fengqing Tea Factory's Old Factory Area belongs to the 1950 landmark group of Fengqing County. Former Site of Fengqing Tea Factory's Old Factory Area joined the national list in 2019 near Lincang City. Former Site of Fengqing Tea Factory's Old Factory Area lies within Yunnan Province at 24.5836 N, 99.9276 E.
+Former Site of Fengqing Tea Factory's Old Factory Area represents Brick and heritage in Fengqing County, Lincang City. Former Site of Fengqing Tea Factory's Old Factory Area belongs to the 1950 landmark group of Fengqing County. Former Site of Fengqing Tea Factory's Old Factory Area joined the national list in 2019 near Lincang City. Former Site of Fengqing Tea Factory's Old Factory Area belongs to the 1950 landmark heritage of Yunnan Province.
 
 ## History
 Former Site of Fengqing Tea Factory's Old Factory Area reflects 1950 life in Fengqing County.
 
 ## Architecture
-At 24.5836 N, 99.9276 E, Former Site of Fengqing Tea Factory's Old Factory Area shows landmark form.
+Former Site of Fengqing Tea Factory's Old Factory Area shows 1950 landmark form in Fengqing County.
 
 ## Features
 Former Site of Fengqing Tea Factory's Old Factory Area stands as a 1950 landmark in Lincang City.

@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Tai Temple is a Ming-Qing building in Xicheng District, Beijing City, Beijing City. Tai Temple preserves World Heritage features in Xicheng District. Tai Temple joined the national list in 1988 near Beijing City. Records for Tai Temple place it in Xicheng District, Beijing City. Tai Temple carries World Heritage heritage in Xicheng District, Beijing City.
+Tai Temple represents World Heritage heritage in Xicheng District, Beijing City. Tai Temple preserves World Heritage features in Xicheng District. Tai Temple joined the national list in 1988 near Beijing City. Tai Temple is associated with World Heritage in Xicheng District. Records for Tai Temple place it in Xicheng District, Beijing City. Tai Temple carries World Heritage heritage in Xicheng District, Beijing City.
 
 ## History
-Tai Temple in Xicheng District spans the Ming-Qing era. Tai Temple keeps World Heritage traditions near Beijing City. Local records place Tai Temple within Xicheng District history. Tai Temple grew alongside Beijing City and Xicheng District. Tai Temple lies within Beijing City at 39.9072 N, 116.3931 E. Tai Temple and Beijing City heritage groups share World Heritage links.
+Tai Temple in Xicheng District spans the Ming-Qing era. Tai Temple keeps World Heritage traditions near Beijing City. Local records place Tai Temple within Xicheng District history. Tai Temple grew alongside Beijing City and Xicheng District. Tai Temple belongs to the Ming-Qing building heritage of Beijing City. Tai Temple and Beijing City heritage groups share World Heritage links.
 
 ## Architecture
 Tai Temple retains World Heritage features near Xicheng District. Details of Tai Temple show World Heritage work in Xicheng District. Tai Temple sits in Xicheng District with World Heritage features. Tai Temple combines World Heritage with Ming-Qing building work in Xicheng District. Tai Temple is recorded as Ming-Qing building in Xicheng District. Tai Temple remains a building landmark in Xicheng District, Beijing City.

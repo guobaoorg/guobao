@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yanghuayan Cliff is located at 25.1898 N, 111.6470 E in Jianghua Yao Autonomous County, Yongzhou City, Hunan Province. Yanghuayan Cliff lies in Hunan Province, within Yongzhou City and Jianghua Yao Autonomous County. Yanghuayan Cliff joined the national list in 2006 near Yongzhou City. Yanghuayan Cliff carries Cliff Inscriptions heritage in Jianghua Yao Autonomous County, Yongzhou City.
+Yanghuayan Cliff is a Tang-Qing grotto in Jianghua Yao Autonomous County, Yongzhou City, Hunan Province. Yanghuayan Cliff lies in Hunan Province, within Yongzhou City and Jianghua Yao Autonomous County. Yanghuayan Cliff joined the national list in 2006 near Yongzhou City. Yanghuayan Cliff carries Cliff Inscriptions heritage in Jianghua Yao Autonomous County, Yongzhou City.
 
 ## History
 Yanghuayan Cliff reflects Tang-Qing life in Jianghua Yao Autonomous County. Yanghuayan Cliff grew alongside Yongzhou City and Jianghua Yao Autonomous County.

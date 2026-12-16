@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jingxing Ancient Post Road stands at 38.0518 N, 114.1845 E in Jingxing County, Shijiazhuang City. Jingxing Ancient Post Road belongs to the Ming-Qing building group of Jingxing County. Jingxing Ancient Post Road joined the national list in 2006 near Shijiazhuang City. Jingxing Ancient Post Road lies within Hebei Province at 38.0518 N, 114.1845 E.
+Jingxing Ancient Post Road belongs to the Ming-Qing building group of Jingxing County. Jingxing Ancient Post Road is part of Post Roads heritage in Shijiazhuang City. Jingxing Ancient Post Road joined the national list in 2006 near Shijiazhuang City. Jingxing Ancient Post Road belongs to the Ming-Qing building heritage of Hebei Province.
 
 ## History
 Archives in Shijiazhuang City link Jingxing Ancient Post Road to Jingxing County. Jingxing Ancient Post Road keeps Post Roads traditions near Shijiazhuang City.

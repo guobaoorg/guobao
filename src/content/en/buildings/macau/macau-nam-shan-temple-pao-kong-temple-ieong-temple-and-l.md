@@ -28,7 +28,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Nam Shan Temple, Pao Kong Temple, Ieong Temple and Loi Choi Sin Temple stands at 22.1976 N, 113.5708 E in Peninsula, Peninsula. Nam Shan Temple, Pao Kong Temple, Ieong Temple and Loi Choi Sin Temple is part of Military Site heritage in Peninsula. Nam Shan Temple, Pao Kong Temple, Ieong Temple and Loi Choi Sin Temple is protected under the national register listing from 1992 near Peninsula.
+Nam Shan Temple, Pao Kong Temple, Ieong Temple and Loi Choi Sin Temple belongs to the Ming (16th-17th monument group of Peninsula. Nam Shan Temple, Pao Kong Temple, Ieong Temple and Loi Choi Sin Temple is part of Military Site heritage in Peninsula. Nam Shan Temple, Pao Kong Temple, Ieong Temple and Loi Choi Sin Temple is protected under the national register listing from 1992 near Peninsula.
 
 ## History
 Archives in Peninsula link Nam Shan Temple, Pao Kong Temple, Ieong Temple and Loi Choi Sin Temple to Peninsula.

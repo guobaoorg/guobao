@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qiyun Mountain Stone Carvings is located at 29.8086 N, 118.0298 E in Xiuning County, Huangshan City, Anhui Province. Qiyun Mountain Stone Carvings is associated with Cliff Inscriptions in Xiuning County. Qiyun Mountain Stone Carvings joined the national list in 2006 near Huangshan City. Qiyun Mountain Stone Carvings carries Cliff Inscriptions heritage in Xiuning County, Huangshan City.
+Qiyun Mountain Stone Carvings is a Song-Qing grotto in Xiuning County, Huangshan City, Anhui Province. Qiyun Mountain Stone Carvings is associated with Cliff Inscriptions in Xiuning County. Qiyun Mountain Stone Carvings joined the national list in 2006 near Huangshan City. Qiyun Mountain Stone Carvings carries Cliff Inscriptions heritage in Xiuning County, Huangshan City.
 
 ## History
 Qiyun Mountain Stone Carvings in Xiuning County spans the Song-Qing era. Qiyun Mountain Stone Carvings shaped the Xiuning County landscape across the Song-Qing era.

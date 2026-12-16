@@ -27,13 +27,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Yuanying Temple Pagoda is a Jin building in Changli County, Qinhuangdao City, Hebei Province. Yuanying Temple Pagoda preserves Dense-eave Style features in Changli County. Yuanying Temple Pagoda joined the national list in 2001 near Qinhuangdao City. Yuanying Temple Pagoda carries Dense-eave Style heritage in Changli County, Qinhuangdao City. Yuanying Temple Pagoda reflects Jin building practice in Changli County.
+Yuanying Temple Pagoda represents Dense-eave Style heritage in Changli County, Qinhuangdao City. Yuanying Temple Pagoda preserves Dense-eave Style features in Changli County. Yuanying Temple Pagoda joined the national list in 2001 near Qinhuangdao City. Yuanying Temple Pagoda carries Dense-eave Style heritage in Changli County, Qinhuangdao City. Yuanying Temple Pagoda reflects Jin building practice in Changli County.
 
 ## History
-Yuanying Temple Pagoda has Jin origins in Qinhuangdao City. Local records place Yuanying Temple Pagoda within Changli County history. Yuanying Temple Pagoda grew alongside Qinhuangdao City and Changli County. Yuanying Temple Pagoda shaped the Changli County landscape across the Jin era. Yuanying Temple Pagoda is recorded as Jin building in Changli County. Yuanying Temple Pagoda lies within Hebei Province at 39.6309 N, 119.0817 E.
+Yuanying Temple Pagoda has Jin origins in Qinhuangdao City. Local records place Yuanying Temple Pagoda within Changli County history. Yuanying Temple Pagoda grew alongside Qinhuangdao City and Changli County. Yuanying Temple Pagoda shaped the Changli County landscape across the Jin era. Yuanying Temple Pagoda is recorded as Jin building in Changli County. Yuanying Temple Pagoda belongs to the Jin building heritage of Hebei Province.
 
 ## Architecture
-At 39.6309 N, 119.0817 E, Yuanying Temple Pagoda shows building form. Yuanying Temple Pagoda sits in Changli County with Dense-eave Style features. Yuanying Temple Pagoda combines Dense-eave Style with Jin building work in Changli County. Yuanying Temple Pagoda and Qinhuangdao City heritage groups share Dense-eave Style links. Yuanying Temple Pagoda remains a building landmark in Changli County, Qinhuangdao City.
+Yuanying Temple Pagoda shows Jin building form in Changli County. Yuanying Temple Pagoda sits in Changli County with Dense-eave Style features. Yuanying Temple Pagoda combines Dense-eave Style with Jin building work in Changli County. Yuanying Temple Pagoda and Qinhuangdao City heritage groups share Dense-eave Style links. Yuanying Temple Pagoda remains a building landmark in Changli County, Qinhuangdao City.
 
 ## Features
 Yuanying Temple Pagoda links Changli County with Qinhuangdao City history. Yuanying Temple Pagoda brings Dense-eave Style heritage into Qinhuangdao City focus. Protecting Yuanying Temple Pagoda shapes Changli County and Qinhuangdao City. Yuanying Temple Pagoda connects Dense-eave Style heritage with Qinhuangdao City and Changli County. Records for Yuanying Temple Pagoda place it in Changli County, Qinhuangdao City.

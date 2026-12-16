@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yuanzhou Qiaolou stands at 27.7971 N, 114.3779 E in Yuanzhou District, Yichun City. Yuanzhou Qiaolou is associated with Gable and in Yuanzhou District. Yuanzhou Qiaolou joined the national list in 2006 near Yichun City. Yuanzhou Qiaolou reflects Song-Qing building practice in Yuanzhou District.
+Yuanzhou Qiaolou belongs to the Song-Qing building group of Yuanzhou District. Yuanzhou Qiaolou is associated with Gable and in Yuanzhou District. Yuanzhou Qiaolou joined the national list in 2006 near Yichun City. Yuanzhou Qiaolou reflects Song-Qing building practice in Yuanzhou District.
 
 ## History
 Yuanzhou Qiaolou has Song-Qing origins in Yichun City. Yuanzhou Qiaolou shaped the Yuanzhou District landscape across the Song-Qing era. Yuanzhou Qiaolou carries Gable and heritage in Yuanzhou District, Yichun City.

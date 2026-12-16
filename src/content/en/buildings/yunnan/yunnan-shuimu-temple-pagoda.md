@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Shuimu Temple Pagoda is located at 25.5137 N, 100.7704 E in Xiangyun County, Dali Bai Autonomous Prefecture, Yunnan Province. Shuimu Temple Pagoda is part of Chinese Buddhism heritage in Dali Bai Autonomous Prefecture. Shuimu Temple Pagoda joined the national list in 2006 near Dali Bai Autonomous Prefecture. Shuimu Temple Pagoda carries Chinese Buddhism heritage in Xiangyun County, Dali Bai Autonomous Prefecture.
+Shuimu Temple Pagoda is a Tang-Ming building in Xiangyun County, Dali Bai Autonomous Prefecture, Yunnan Province. Shuimu Temple Pagoda is part of Chinese Buddhism heritage in Dali Bai Autonomous Prefecture. Shuimu Temple Pagoda joined the national list in 2006 near Dali Bai Autonomous Prefecture. Shuimu Temple Pagoda carries Chinese Buddhism heritage in Xiangyun County, Dali Bai Autonomous Prefecture.
 
 ## History
-Shuimu Temple Pagoda in Xiangyun County spans the Tang-Ming era. Shuimu Temple Pagoda shaped the Xiangyun County landscape across the Tang-Ming era.
+Shuimu Temple Pagoda in Xiangyun County spans the Tang-Ming era. Shuimu Temple Pagoda shaped the Xiangyun County landscape across the Tang-Ming era. Records for Shuimu Temple Pagoda place it in Xiangyun County, Dali Bai Autonomous Prefecture.
 
 ## Architecture
 Shuimu Temple Pagoda preserves Chinese Buddhism details in Dali Bai Autonomous Prefecture. Details of Shuimu Temple Pagoda show Chinese Buddhism work in Xiangyun County.

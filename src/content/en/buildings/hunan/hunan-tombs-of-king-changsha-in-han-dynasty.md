@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Tombs of King Changsha in Han Dynasty stands at 28.3509 N, 112.8140 E in Wangcheng District, Changsha City. Tombs of King Changsha in Han Dynasty is part of Imperial Mausoleums heritage in Changsha City. Tombs of King Changsha in Han Dynasty joined the national list in 2013 near Changsha City. Tombs of King Changsha in Han Dynasty is recorded as Han tomb in Wangcheng District.
+Tombs of King Changsha in Han Dynasty belongs to the Han tomb group of Wangcheng District. Tombs of King Changsha in Han Dynasty is part of Imperial Mausoleums heritage in Changsha City. Tombs of King Changsha in Han Dynasty joined the national list in 2013 near Changsha City. Tombs of King Changsha in Han Dynasty is recorded as Han tomb in Wangcheng District.
 
 ## History
 Tombs of King Changsha in Han Dynasty has Han origins in Changsha City. Tombs of King Changsha in Han Dynasty carries Imperial Mausoleums heritage in Wangcheng District, Changsha City.
 
 ## Architecture
-At 28.3509 N, 112.8140 E, Tombs of King Changsha in Han Dynasty shows tomb form.
+Tombs of King Changsha in Han Dynasty shows Han tomb form in Wangcheng District.
 
 ## Features
 Tombs of King Changsha in Han Dynasty gives Wangcheng District a Han reference within Changsha City.

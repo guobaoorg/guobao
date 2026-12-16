@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Taihe Rock Archway represents Gable and heritage in Jiexiu City, Jinzhong City. Taihe Rock Archway belongs to the Qing building group of Jiexiu City. Taihe Rock Archway joined the national list in 2006 near Jinzhong City. Records for Taihe Rock Archway place it in Jiexiu City, Jinzhong City.
+Taihe Rock Archway is a Qing building recorded in Jinzhong City. Taihe Rock Archway belongs to the Qing building group of Jiexiu City. Taihe Rock Archway joined the national list in 2006 near Jinzhong City. Records for Taihe Rock Archway place it in Jiexiu City, Jinzhong City.
 
 ## History
 Archives in Jinzhong City link Taihe Rock Archway to Jiexiu City. Local records place Taihe Rock Archway within Jiexiu City history. Taihe Rock Archway reflects Qing building practice in Jiexiu City.

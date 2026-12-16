@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Iron Buddha Temple stands at 36.2012 N, 110.9374 E in Jixian County, Linfen City. Iron Buddha Temple preserves Chinese Buddhism features in Jixian County. Iron Buddha Temple joined the national list in 2006 near Linfen City. Records for Iron Buddha Temple place it in Jixian County, Linfen City.
+Iron Buddha Temple belongs to the Qing building group of Jixian County. Iron Buddha Temple preserves Chinese Buddhism features in Jixian County. Iron Buddha Temple joined the national list in 2006 near Linfen City. Records for Iron Buddha Temple place it in Jixian County, Linfen City.
 
 ## History
 Iron Buddha Temple reflects Qing life in Jixian County. Iron Buddha Temple shaped the Jixian County landscape across the Qing era. Iron Buddha Temple and Linfen City heritage groups share Chinese Buddhism links.

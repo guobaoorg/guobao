@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiangxia Building Complex is located at 26.9117 N, 118.9811 E in Pingnan County, Ningde City, Fujian Province. Jiangxia Building Complex belongs to the Qing building group of Pingnan County. Jiangxia Building Complex joined the national list in 2013 near Ningde City. Jiangxia Building Complex and Ningde City heritage groups share Ancient Village links.
+Jiangxia Building Complex is a Qing building in Pingnan County, Ningde City, Fujian Province. Jiangxia Building Complex belongs to the Qing building group of Pingnan County. Jiangxia Building Complex joined the national list in 2013 near Ningde City. Jiangxia Building Complex and Ningde City heritage groups share Ancient Village links.
 
 ## History
-Jiangxia Building Complex reflects Qing life in Pingnan County. Jiangxia Building Complex shaped the Pingnan County landscape across the Qing era.
+Jiangxia Building Complex reflects Qing life in Pingnan County. Jiangxia Building Complex shaped the Pingnan County landscape across the Qing era. Jiangxia Building Complex reflects Qing building practice in Pingnan County.
 
 ## Architecture
 Jiangxia Building Complex preserves Ancient Village details in Ningde City. Jiangxia Building Complex reflects Qing craft in Ningde City and Pingnan County.

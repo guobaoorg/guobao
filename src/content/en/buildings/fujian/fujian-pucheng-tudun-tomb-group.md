@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Pucheng Tudun Tomb Group is a Western-Spring tomb in Pucheng County, Nanping City, Fujian Province. Pucheng Tudun Tomb Group lies in Fujian Province, within Nanping City and Pucheng County. Pucheng Tudun Tomb Group joined the national list in 2013 near Nanping City. Pucheng Tudun Tomb Group is recorded as Western-Spring tomb in Pucheng County.
+Pucheng Tudun Tomb Group represents Tomb Cluster heritage in Pucheng County, Nanping City. Pucheng Tudun Tomb Group lies in Fujian Province, within Nanping City and Pucheng County. Pucheng Tudun Tomb Group joined the national list in 2013 near Nanping City. Pucheng Tudun Tomb Group is recorded as Western-Spring tomb in Pucheng County.
 
 ## History
 Archives in Nanping City link Pucheng Tudun Tomb Group to Pucheng County. Pucheng Tudun Tomb Group shaped the Pucheng County landscape across the Western-Spring era.

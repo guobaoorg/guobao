@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Huizhao Temple Pagoda is a Ming building in Linwei District, Weinan City, Shaanxi Province. Huizhao Temple Pagoda is part of Dense-eave Style heritage in Weinan City. Huizhao Temple Pagoda joined the national list in 2013 near Weinan City. Huizhao Temple Pagoda and Weinan City heritage groups share Dense-eave Style links.
+Huizhao Temple Pagoda represents Dense-eave Style heritage in Linwei District, Weinan City. Huizhao Temple Pagoda is part of Dense-eave Style heritage in Weinan City. Huizhao Temple Pagoda joined the national list in 2013 near Weinan City. Huizhao Temple Pagoda and Weinan City heritage groups share Dense-eave Style links.
 
 ## History
 Records in Weinan City document Huizhao Temple Pagoda and Linwei District history. Local records place Huizhao Temple Pagoda within Linwei District history.

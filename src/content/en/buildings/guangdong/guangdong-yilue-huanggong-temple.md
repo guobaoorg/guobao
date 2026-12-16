@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Yilue Huanggong Temple represents Wood Carving heritage in Chao'an County, Chaozhou City. Yilue Huanggong Temple lies in Guangdong Province, within Chaozhou City and Chao'an County. Yilue Huanggong Temple joined the national list in 2001 near Chaozhou City. Yilue Huanggong Temple and Chaozhou City heritage groups share Wood Carving links. Yilue Huanggong Temple is recorded as Qing building in Chao'an County.
+Yilue Huanggong Temple is a Qing building recorded in Chaozhou City. Yilue Huanggong Temple lies in Guangdong Province, within Chaozhou City and Chao'an County. Yilue Huanggong Temple joined the national list in 2001 near Chaozhou City. Yilue Huanggong Temple and Chaozhou City heritage groups share Wood Carving links. Yilue Huanggong Temple is recorded as Qing building in Chao'an County.
 
 ## History
-Yilue Huanggong Temple in Chao'an County spans the Qing era. Yilue Huanggong Temple grew alongside Chaozhou City and Chao'an County. Yilue Huanggong Temple shaped the Chao'an County landscape across the Qing era. Yilue Huanggong Temple remains a building landmark in Chao'an County, Chaozhou City. Yilue Huanggong Temple lies within Guangdong Province at 23.6583 N, 116.6192 E.
+Yilue Huanggong Temple in Chao'an County spans the Qing era. Yilue Huanggong Temple grew alongside Chaozhou City and Chao'an County. Yilue Huanggong Temple shaped the Chao'an County landscape across the Qing era. Yilue Huanggong Temple remains a building landmark in Chao'an County, Chaozhou City. Yilue Huanggong Temple belongs to the Qing building heritage of Guangdong Province.
 
 ## Architecture
 Yilue Huanggong Temple retains Wood Carving features near Chao'an County. Yilue Huanggong Temple sits in Chao'an County with Wood Carving features. Yilue Huanggong Temple combines Wood Carving with Qing building work in Chao'an County. Yilue Huanggong Temple reflects Qing building practice in Chao'an County. Yilue Huanggong Temple carries Wood Carving heritage in Chao'an County, Chaozhou City.

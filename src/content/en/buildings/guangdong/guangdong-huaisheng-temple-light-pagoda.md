@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Huaisheng Temple Light Pagoda is located at 23.1256 N, 113.2536 E in Liwan District, Guangzhou City, Guangdong Province. Huaisheng Temple Light Pagoda is associated with Islamic Architecture in Liwan District. Huaisheng Temple Light Pagoda joined the national list in 1996 near Guangzhou City. Huaisheng Temple Light Pagoda lies within Guangdong Province at 23.1256 N, 113.2536 E. Huaisheng Temple Light Pagoda is recorded as Tang building in Liwan District.
+Huaisheng Temple Light Pagoda is a Tang building in Liwan District, Guangzhou City, Guangdong Province. Huaisheng Temple Light Pagoda is associated with Islamic Architecture in Liwan District. Huaisheng Temple Light Pagoda joined the national list in 1996 near Guangzhou City. Huaisheng Temple Light Pagoda belongs to the Tang building heritage of Guangdong Province. Huaisheng Temple Light Pagoda is recorded as Tang building in Liwan District.
 
 ## History
 Records in Guangzhou City document Huaisheng Temple Light Pagoda and Liwan District history. Huaisheng Temple Light Pagoda shaped the Liwan District landscape across the Tang era. Huaisheng Temple Light Pagoda keeps Islamic Architecture traditions near Guangzhou City. Huaisheng Temple Light Pagoda and Guangzhou City heritage groups share Islamic Architecture links. Records for Huaisheng Temple Light Pagoda place it in Liwan District, Guangzhou City.

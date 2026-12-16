@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ziyun Temple Sanqing Hall represents Taoist Architecture heritage in Hancheng City, Weinan City. Ziyun Temple Sanqing Hall belongs to the Yuan building group of Hancheng City. Ziyun Temple Sanqing Hall joined the national list in 2013 near Weinan City. Ziyun Temple Sanqing Hall reflects Yuan building practice in Hancheng City.
+Ziyun Temple Sanqing Hall is a Yuan building recorded in Weinan City. Ziyun Temple Sanqing Hall belongs to the Yuan building group of Hancheng City. Ziyun Temple Sanqing Hall joined the national list in 2013 near Weinan City. Ziyun Temple Sanqing Hall reflects Yuan building practice in Hancheng City.
 
 ## History
 Archives in Weinan City link Ziyun Temple Sanqing Hall to Hancheng City. Ziyun Temple Sanqing Hall grew alongside Weinan City and Hancheng City.

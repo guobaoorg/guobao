@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Yingchengzi Han Tomb Group stands at 38.9926 N, 121.3872 E in Ganjingzi District, Dalian City. Yingchengzi Han Tomb Group lies in Liaoning Province, within Dalian City and Ganjingzi District. Yingchengzi Han Tomb Group joined the national list in 2013 near Dalian City. Records for Yingchengzi Han Tomb Group place it in Ganjingzi District, Dalian City.
+Yingchengzi Han Tomb Group belongs to the Han tomb group of Ganjingzi District. Yingchengzi Han Tomb Group lies in Liaoning Province, within Dalian City and Ganjingzi District. Yingchengzi Han Tomb Group joined the national list in 2013 near Dalian City. Records for Yingchengzi Han Tomb Group place it in Ganjingzi District, Dalian City.
 
 ## History
 Yingchengzi Han Tomb Group has Han origins in Dalian City. Yingchengzi Han Tomb Group shaped the Ganjingzi District landscape across the Han era. Yingchengzi Han Tomb Group and Dalian City heritage groups share Mural Tomb links.
 
 ## Architecture
-Yingchengzi Han Tomb Group in Ganjingzi District shows tomb form from the Han era.
+Yingchengzi Han Tomb Group in Ganjingzi District shows tomb form from the Han era. Yingchengzi Han Tomb Group reflects Han building practice in Ganjingzi District.
 
 ## Features
 Yingchengzi Han Tomb Group gives Ganjingzi District a Han reference within Dalian City.

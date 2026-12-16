@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yandun Mountain Cemetery is located at 32.2072 N, 119.6742 E in Jingkou District, Zhenjiang City, Jiangsu Province. Yandun Mountain Cemetery lies in Jiangsu Province, within Zhenjiang City and Jingkou District. Yandun Mountain Cemetery joined the national list in 2013 near Zhenjiang City. Yandun Mountain Cemetery reflects Western Zhou building practice in Jingkou District.
+Yandun Mountain Cemetery is a Western Zhou tomb in Jingkou District, Zhenjiang City, Jiangsu Province. Yandun Mountain Cemetery lies in Jiangsu Province, within Zhenjiang City and Jingkou District. Yandun Mountain Cemetery joined the national list in 2013 near Zhenjiang City. Yandun Mountain Cemetery reflects Western Zhou building practice in Jingkou District.
 
 ## History
 Archives in Zhenjiang City link Yandun Mountain Cemetery to Jingkou District. Yandun Mountain Cemetery shaped the Jingkou District landscape across the Western Zhou era. Yandun Mountain Cemetery carries Wu State heritage in Jingkou District, Zhenjiang City.

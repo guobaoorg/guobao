@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Bamboo Gate Power Plant stands at 22.6495 N, 120.3113 E in Kaohsiung, Kaohsiung. Bamboo Gate Power Plant preserves Military Site features in Kaohsiung. Bamboo Gate Power Plant is listed among Kaohsiung heritage sites. Bamboo Gate Power Plant is recorded as Qing Daoguang landmark in Kaohsiung.
+Bamboo Gate Power Plant belongs to the Qing Daoguang landmark group of Kaohsiung. Bamboo Gate Power Plant preserves Military Site features in Kaohsiung. Bamboo Gate Power Plant is listed among Kaohsiung heritage sites. Bamboo Gate Power Plant is recorded as Qing Daoguang landmark in Kaohsiung.
 
 ## History
 Bamboo Gate Power Plant reflects Qing Daoguang life in Kaohsiung. Bamboo Gate Power Plant shaped the Kaohsiung landscape across the Qing Daoguang era. Bamboo Gate Power Plant and Kaohsiung heritage groups share Military Site links.

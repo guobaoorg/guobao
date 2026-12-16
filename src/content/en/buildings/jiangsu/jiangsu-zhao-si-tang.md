@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhao Si Tang is a Ming-Qing building in Xiangcheng District, Suzhou City, Jiangsu Province. Zhao Si Tang is associated with Gable and in Xiangcheng District. Zhao Si Tang joined the national list in 2006 near Suzhou City. Zhao Si Tang lies within Jiangsu Province at 31.4541 N, 120.4478 E.
+Zhao Si Tang represents Gable and heritage in Xiangcheng District, Suzhou City. Zhao Si Tang is associated with Gable and in Xiangcheng District. Zhao Si Tang joined the national list in 2006 near Suzhou City. Zhao Si Tang belongs to the Ming-Qing building heritage of Jiangsu Province.
 
 ## History
 Zhao Si Tang in Xiangcheng District spans the Ming-Qing era. Zhao Si Tang keeps Gable and traditions near Suzhou City. Zhao Si Tang is recorded as Ming-Qing building in Xiangcheng District.

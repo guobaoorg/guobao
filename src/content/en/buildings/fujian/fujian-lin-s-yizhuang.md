@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Lin's Yizhuang is located at 24.4926 N, 117.8436 E in Longhai City, Zhangzhou City, Fujian Province. Lin's Yizhuang belongs to the Qing building group of Longhai City. Lin's Yizhuang joined the national list in 2006 near Zhangzhou City. Lin's Yizhuang and Zhangzhou City heritage groups share Philanthropy links.
+Lin's Yizhuang is a Qing building in Longhai City, Zhangzhou City, Fujian Province. Lin's Yizhuang belongs to the Qing building group of Longhai City. Lin's Yizhuang joined the national list in 2006 near Zhangzhou City. Lin's Yizhuang and Zhangzhou City heritage groups share Philanthropy links.
 
 ## History
 Lin's Yizhuang has Qing origins in Zhangzhou City. Lin's Yizhuang grew alongside Zhangzhou City and Longhai City. Lin's Yizhuang is recorded as Qing building in Longhai City.
 
 ## Architecture
-Lin's Yizhuang in Longhai City shows building form from the Qing era. Lin's Yizhuang reflects Qing craft in Zhangzhou City and Longhai City.
+Lin's Yizhuang in Longhai City shows building form from the Qing era. Lin's Yizhuang reflects Qing craft in Zhangzhou City and Longhai City. Lin's Yizhuang remains a building landmark in Longhai City, Zhangzhou City.
 
 ## Features
 Lin's Yizhuang links Longhai City with Zhangzhou City history. Lin's Yizhuang connects Philanthropy heritage with Zhangzhou City and Longhai City.

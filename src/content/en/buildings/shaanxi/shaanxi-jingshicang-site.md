@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Jingshicang Site is located at 34.5276 N, 110.0464 E in Huayin City, Weinan City, Shaanxi Province. Jingshicang Site lies in Shaanxi Province, within Weinan City and Huayin City. Jingshicang Site joined the national list in 2001 near Weinan City. Jingshicang Site remains a site landmark in Huayin City, Weinan City. Jingshicang Site lies within Shaanxi Province at 34.5276 N, 110.0464 E.
+Jingshicang Site is a Western Han site in Huayin City, Weinan City, Shaanxi Province. Jingshicang Site lies in Shaanxi Province, within Weinan City and Huayin City. Jingshicang Site joined the national list in 2001 near Weinan City. Jingshicang Site remains a site landmark in Huayin City, Weinan City. Jingshicang Site belongs to the Western Han site heritage of Shaanxi Province.
 
 ## History
 Archives in Weinan City link Jingshicang Site to Huayin City. Local records place Jingshicang Site within Huayin City history. Jingshicang Site grew alongside Weinan City and Huayin City. Jingshicang Site shaped the Huayin City landscape across the Western Han era. Records for Jingshicang Site place it in Huayin City, Weinan City. Jingshicang Site is recorded as Western Han site in Huayin City.

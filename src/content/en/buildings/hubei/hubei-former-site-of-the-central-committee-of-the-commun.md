@@ -28,7 +28,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Central Committee of the Communist Party of China in Wuhan represents Red Tourism heritage in Jianghan District, Wuhan City. Former Site of the Central Committee of the Communist Party of China in Wuhan is associated with Red Tourism in Jianghan District. Former Site of the Central Committee of the Communist Party of China in Wuhan joined the national list in 2013 near Wuhan City.
+Former Site of the Central Committee of the Communist Party of China in Wuhan is a 1927 landmark recorded in Wuhan City. Former Site of the Central Committee of the Communist Party of China in Wuhan is associated with Red Tourism in Jianghan District. Former Site of the Central Committee of the Communist Party of China in Wuhan joined the national list in 2013 near Wuhan City.
 
 ## History
 Records in Wuhan City document Former Site of the Central Committee of the Communist Party of China in Wuhan and Jianghan District history.

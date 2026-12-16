@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Yacheng Academy is located at 18.3728 N, 109.1669 E in Municipal District, Sanya City, Hainan Province. Yacheng Academy belongs to the Qing building group of Municipal District. Yacheng Academy joined the national list in 2013 near Sanya City. Yacheng Academy carries Wooden Structure heritage in Municipal District, Sanya City.
+Yacheng Academy is a Qing building in Municipal District, Sanya City, Hainan Province. Yacheng Academy belongs to the Qing building group of Municipal District. Yacheng Academy joined the national list in 2013 near Sanya City. Yacheng Academy carries Wooden Structure heritage in Municipal District, Sanya City.
 
 ## History
 Yacheng Academy in Municipal District spans the Qing era. Yacheng Academy grew alongside Sanya City and Municipal District. Records for Yacheng Academy place it in Municipal District, Sanya City.
 
 ## Architecture
-At 18.3728 N, 109.1669 E, Yacheng Academy shows building form. Yacheng Academy reflects Qing craft in Sanya City and Municipal District.
+Yacheng Academy shows Qing building form in Municipal District. Yacheng Academy reflects Qing craft in Sanya City and Municipal District. Yacheng Academy and Sanya City heritage groups share Wooden Structure links.
 
 ## Features
 Yacheng Academy adds a Qing building case to Sanya City. Yacheng Academy brings Wooden Structure heritage into Sanya City focus.

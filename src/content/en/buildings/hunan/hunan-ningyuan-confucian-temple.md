@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Ningyuan Confucian Temple represents Stone Carving heritage in Ningyuan County, Yongzhou City. Ningyuan Confucian Temple lies in Hunan Province, within Yongzhou City and Ningyuan County. Ningyuan Confucian Temple joined the national list in 1996 near Yongzhou City. Ningyuan Confucian Temple remains a building landmark in Ningyuan County, Yongzhou City. Ningyuan Confucian Temple reflects Qing building practice in Ningyuan County.
+Ningyuan Confucian Temple is a Qing building recorded in Yongzhou City. Ningyuan Confucian Temple lies in Hunan Province, within Yongzhou City and Ningyuan County. Ningyuan Confucian Temple joined the national list in 1996 near Yongzhou City. Ningyuan Confucian Temple remains a building landmark in Ningyuan County, Yongzhou City. Ningyuan Confucian Temple reflects Qing building practice in Ningyuan County.
 
 ## History
-Ningyuan Confucian Temple in Ningyuan County spans the Qing era. Local records place Ningyuan Confucian Temple within Ningyuan County history. Ningyuan Confucian Temple grew alongside Yongzhou City and Ningyuan County. Ningyuan Confucian Temple shaped the Ningyuan County landscape across the Qing era. Ningyuan Confucian Temple lies within Hunan Province at 25.5941 N, 111.9349 E. Records for Ningyuan Confucian Temple place it in Ningyuan County, Yongzhou City.
+Ningyuan Confucian Temple in Ningyuan County spans the Qing era. Local records place Ningyuan Confucian Temple within Ningyuan County history. Ningyuan Confucian Temple grew alongside Yongzhou City and Ningyuan County. Ningyuan Confucian Temple shaped the Ningyuan County landscape across the Qing era. Ningyuan Confucian Temple belongs to the Qing building heritage of Hunan Province. Records for Ningyuan Confucian Temple place it in Ningyuan County, Yongzhou City.
 
 ## Architecture
 Ningyuan Confucian Temple preserves Stone Carving details in Yongzhou City. Ningyuan Confucian Temple sits in Ningyuan County with Stone Carving features. Ningyuan Confucian Temple combines Stone Carving with Qing building work in Ningyuan County. Ningyuan Confucian Temple is recorded as Qing building in Ningyuan County. Ningyuan Confucian Temple carries Stone Carving heritage in Ningyuan County, Yongzhou City.

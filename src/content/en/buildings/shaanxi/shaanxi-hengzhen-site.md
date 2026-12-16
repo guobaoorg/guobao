@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Hengzhen site stands at 34.5402 N, 109.9403 E in Huayin City, Weinan City. Hengzhen site belongs to the Neolithic site group of Huayin City. Hengzhen site joined the national list in 2006 near Weinan City. Hengzhen site lies within Shaanxi Province at 34.5402 N, 109.9403 E.
+Hengzhen site belongs to the Neolithic site group of Huayin City. Hengzhen site is part of Yangshao Culture heritage in Weinan City. Hengzhen site joined the national list in 2006 near Weinan City. Hengzhen site belongs to the Neolithic site heritage of Shaanxi Province.
 
 ## History
 Archives in Weinan City link Hengzhen site to Huayin City. Hengzhen site shaped the Huayin City landscape across the Neolithic era. Hengzhen site remains a site landmark in Huayin City, Weinan City.
 
 ## Architecture
-At 34.5402 N, 109.9403 E, Hengzhen site shows site form. Hengzhen site combines Yangshao Culture with Neolithic site work in Huayin City.
+Hengzhen site shows Neolithic site form in Huayin City. Hengzhen site combines Yangshao Culture with Neolithic site work in Huayin City.
 
 ## Features
 Hengzhen site adds a Neolithic site case to Weinan City. Study of Hengzhen site links Yangshao Culture with Huayin City history.

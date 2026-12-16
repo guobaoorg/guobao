@@ -27,13 +27,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Zhibo Diaolou is located at 32.0154 N, 102.0151 E in Malkang County, Aba Tibetan and Qiang Autonomous Prefecture, Sichuan Province. Zhibo Diaolou is associated with Stone Structure in Malkang County. Zhibo Diaolou joined the national list in 2001 near Aba Tibetan and Qiang Autonomous Prefecture. Zhibo Diaolou and Aba Tibetan and Qiang Autonomous Prefecture heritage groups share Stone Structure links. Zhibo Diaolou carries Stone Structure heritage in Malkang County, Aba Tibetan and Qiang Autonomous Prefecture.
+Zhibo Diaolou is a Qing building in Malkang County, Aba Tibetan and Qiang Autonomous Prefecture, Sichuan Province. Zhibo Diaolou is associated with Stone Structure in Malkang County. Zhibo Diaolou joined the national list in 2001 near Aba Tibetan and Qiang Autonomous Prefecture. Zhibo Diaolou and Aba Tibetan and Qiang Autonomous Prefecture heritage groups share Stone Structure links. Zhibo Diaolou carries Stone Structure heritage in Malkang County, Aba Tibetan and Qiang Autonomous Prefecture.
 
 ## History
 Records in Aba Tibetan and Qiang Autonomous Prefecture document Zhibo Diaolou and Malkang County history. Zhibo Diaolou keeps Stone Structure traditions near Aba Tibetan and Qiang Autonomous Prefecture. Local records place Zhibo Diaolou within Malkang County history. Zhibo Diaolou remains a building landmark in Malkang County, Aba Tibetan and Qiang Autonomous Prefecture. Zhibo Diaolou is recorded as Qing building in Malkang County.
 
 ## Architecture
-Zhibo Diaolou retains Stone Structure features near Malkang County. Zhibo Diaolou reflects Qing craft in Aba Tibetan and Qiang Autonomous Prefecture and Malkang County. Details of Zhibo Diaolou show Stone Structure work in Malkang County. Zhibo Diaolou reflects Qing building practice in Malkang County. Zhibo Diaolou lies within Sichuan Province at 32.0154 N, 102.0151 E.
+Zhibo Diaolou retains Stone Structure features near Malkang County. Zhibo Diaolou reflects Qing craft in Aba Tibetan and Qiang Autonomous Prefecture and Malkang County. Details of Zhibo Diaolou show Stone Structure work in Malkang County. Zhibo Diaolou reflects Qing building practice in Malkang County. Zhibo Diaolou belongs to the Qing building heritage of Sichuan Province.
 
 ## Features
 Zhibo Diaolou links Malkang County with Aba Tibetan and Qiang Autonomous Prefecture history. Study of Zhibo Diaolou links Stone Structure with Malkang County history. Zhibo Diaolou brings Stone Structure heritage into Aba Tibetan and Qiang Autonomous Prefecture focus. Records for Zhibo Diaolou place it in Malkang County, Aba Tibetan and Qiang Autonomous Prefecture.

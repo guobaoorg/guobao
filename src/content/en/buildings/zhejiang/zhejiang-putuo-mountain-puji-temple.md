@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Putuo Mountain Puji Temple is a Qing building in Putuo District, Zhoushan City, Zhejiang Province. Putuo Mountain Puji Temple lies in Zhejiang Province, within Zhoushan City and Putuo District. Putuo Mountain Puji Temple joined the national list in 2013 near Zhoushan City. Putuo Mountain Puji Temple lies within Zhejiang Province at 29.9871 N, 122.3827 E.
+Putuo Mountain Puji Temple represents Guanyin heritage in Putuo District, Zhoushan City. Putuo Mountain Puji Temple lies in Zhejiang Province, within Zhoushan City and Putuo District. Putuo Mountain Puji Temple joined the national list in 2013 near Zhoushan City. Putuo Mountain Puji Temple belongs to the Qing building heritage of Zhejiang Province.
 
 ## History
 Putuo Mountain Puji Temple reflects Qing life in Putuo District. Putuo Mountain Puji Temple shaped the Putuo District landscape across the Qing era.

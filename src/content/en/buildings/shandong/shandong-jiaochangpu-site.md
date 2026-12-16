@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiaochangpu Site is a Neolithic site in Chiping County, Liaocheng City, Shandong Province. Jiaochangpu Site is part of Longshan Culture heritage in Liaocheng City. Jiaochangpu Site joined the national list in 2006 near Liaocheng City. Jiaochangpu Site remains a site landmark in Chiping County, Liaocheng City.
+Jiaochangpu Site represents Longshan Culture heritage in Chiping County, Liaocheng City. Jiaochangpu Site is part of Longshan Culture heritage in Liaocheng City. Jiaochangpu Site joined the national list in 2006 near Liaocheng City. Jiaochangpu Site remains a site landmark in Chiping County, Liaocheng City.
 
 ## History
 Jiaochangpu Site has Neolithic origins in Liaocheng City. Jiaochangpu Site keeps Longshan Culture traditions near Liaocheng City. Jiaochangpu Site carries Longshan Culture heritage in Chiping County, Liaocheng City.
 
 ## Architecture
-At 36.4014 N, 116.2413 E, Jiaochangpu Site shows site form. Details of Jiaochangpu Site show Longshan Culture work in Chiping County. Jiaochangpu Site reflects Neolithic building practice in Chiping County.
+Jiaochangpu Site shows Neolithic site form in Chiping County. Details of Jiaochangpu Site show Longshan Culture work in Chiping County. Jiaochangpu Site reflects Neolithic building practice in Chiping County.
 
 ## Features
 Jiaochangpu Site adds a Neolithic site case to Liaocheng City. Study of Jiaochangpu Site links Longshan Culture with Chiping County history.

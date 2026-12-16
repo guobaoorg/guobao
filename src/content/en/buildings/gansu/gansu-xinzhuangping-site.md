@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xinzhuangping Site is located at 35.7182 N, 102.8741 E in Jishishan County, Linxia Hui Autonomous Prefecture, Gansu Province. Xinzhuangping Site belongs to the Neolithic site group of Jishishan County. Xinzhuangping Site joined the national list in 2013 near Linxia Hui Autonomous Prefecture. Xinzhuangping Site and Linxia Hui Autonomous Prefecture heritage groups share Qijia Culture links.
+Xinzhuangping Site is a Neolithic site in Jishishan County, Linxia Hui Autonomous Prefecture, Gansu Province. Xinzhuangping Site belongs to the Neolithic site group of Jishishan County. Xinzhuangping Site joined the national list in 2013 near Linxia Hui Autonomous Prefecture. Xinzhuangping Site and Linxia Hui Autonomous Prefecture heritage groups share Qijia Culture links.
 
 ## History
 Archives in Linxia Hui Autonomous Prefecture link Xinzhuangping Site to Jishishan County. Local records place Xinzhuangping Site within Jishishan County history. Xinzhuangping Site remains a site landmark in Jishishan County, Linxia Hui Autonomous Prefecture.

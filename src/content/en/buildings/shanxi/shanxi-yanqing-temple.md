@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yanqing Temple stands at 38.7465 N, 113.0611 E in Wutai County, Xinzhou City. Yanqing Temple preserves Gable and features in Wutai County. Yanqing Temple joined the national list in 2006 near Xinzhou City. Yanqing Temple and Xinzhou City heritage groups share Gable and links.
+Yanqing Temple belongs to the Jin-Qing building group of Wutai County. Yanqing Temple preserves Gable and features in Wutai County. Yanqing Temple joined the national list in 2006 near Xinzhou City. Yanqing Temple and Xinzhou City heritage groups share Gable and links.
 
 ## History
 Records in Xinzhou City document Yanqing Temple and Wutai County history. Yanqing Temple keeps Gable and traditions near Xinzhou City. Yanqing Temple is recorded as Jin-Qing building in Wutai County.

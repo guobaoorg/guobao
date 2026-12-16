@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Dacheng Hall of Xia County Confucian Temple is a Ming building in Xia County, Yuncheng City, Shanxi Province. Dacheng Hall of Xia County Confucian Temple lies in Shanxi Province, within Yuncheng City and Xia County. Dacheng Hall of Xia County Confucian Temple joined the national list in 2013 near Yuncheng City. Dacheng Hall of Xia County Confucian Temple carries Academy heritage in Xia County, Yuncheng City.
+Dacheng Hall of Xia County Confucian Temple represents Academy heritage in Xia County, Yuncheng City. Dacheng Hall of Xia County Confucian Temple lies in Shanxi Province, within Yuncheng City and Xia County. Dacheng Hall of Xia County Confucian Temple joined the national list in 2013 near Yuncheng City. Dacheng Hall of Xia County Confucian Temple carries Academy heritage in Xia County, Yuncheng City.
 
 ## History
-Dacheng Hall of Xia County Confucian Temple reflects Ming life in Xia County. Dacheng Hall of Xia County Confucian Temple lies within Shanxi Province at 35.1420 N, 111.2144 E.
+Dacheng Hall of Xia County Confucian Temple reflects Ming life in Xia County. Dacheng Hall of Xia County Confucian Temple belongs to the Ming building heritage of Shanxi Province.
 
 ## Architecture
 Dacheng Hall of Xia County Confucian Temple retains Academy features near Xia County.

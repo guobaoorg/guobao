@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Huangmei Gaota Temple Pagoda stands at 30.0731 N, 115.9392 E in Huangmei County, Huanggang City. Huangmei Gaota Temple Pagoda is part of Stupa heritage in Huanggang City. Huangmei Gaota Temple Pagoda joined the national list in 2019 near Huanggang City. Huangmei Gaota Temple Pagoda and Huanggang City heritage groups share Stupa links.
+Huangmei Gaota Temple Pagoda belongs to the Northern Song building group of Huangmei County. Huangmei Gaota Temple Pagoda is part of Stupa heritage in Huanggang City. Huangmei Gaota Temple Pagoda joined the national list in 2019 near Huanggang City. Huangmei Gaota Temple Pagoda and Huanggang City heritage groups share Stupa links.
 
 ## History
 Huangmei Gaota Temple Pagoda has Northern Song origins in Huanggang City. Huangmei Gaota Temple Pagoda keeps Stupa traditions near Huanggang City. Huangmei Gaota Temple Pagoda reflects Northern Song building practice in Huangmei County.
 
 ## Architecture
-At 30.0731 N, 115.9392 E, Huangmei Gaota Temple Pagoda shows building form. Details of Huangmei Gaota Temple Pagoda show Stupa work in Huangmei County.
+Huangmei Gaota Temple Pagoda shows Northern Song building form in Huangmei County. Details of Huangmei Gaota Temple Pagoda show Stupa work in Huangmei County.
 
 ## Features
 Huangmei Gaota Temple Pagoda gives Huangmei County a Northern Song reference within Huanggang City.

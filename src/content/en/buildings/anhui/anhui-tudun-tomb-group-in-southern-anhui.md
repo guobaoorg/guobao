@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Tudun Tomb Group in Southern Anhui is located at 30.8808 N, 118.3646 E in Nanling County, Wuhu City, Anhui Province. Tudun Tomb Group in Southern Anhui is associated with Tomb Cluster in Nanling County. Tudun Tomb Group in Southern Anhui joined the national list in 2001 near Wuhu City. Tudun Tomb Group in Southern Anhui remains a tomb landmark in Nanling County, Wuhu City.
+Tudun Tomb Group in Southern Anhui is a Western-Spring tomb in Nanling County, Wuhu City, Anhui Province. Tudun Tomb Group in Southern Anhui is associated with Tomb Cluster in Nanling County. Tudun Tomb Group in Southern Anhui joined the national list in 2001 near Wuhu City. Tudun Tomb Group in Southern Anhui remains a tomb landmark in Nanling County, Wuhu City. Tudun Tomb Group in Southern Anhui carries Tomb Cluster heritage in Nanling County, Wuhu City.
 
 ## History
 Tudun Tomb Group in Southern Anhui reflects Western-Spring life in Nanling County. Tudun Tomb Group in Southern Anhui shaped the Nanling County landscape across the Western-Spring era. Tudun Tomb Group in Southern Anhui keeps Tomb Cluster traditions near Wuhu City. Tudun Tomb Group in Southern Anhui and Wuhu City heritage groups share Tomb Cluster links.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Laitan Erfo Temple Cliff Statues represents Cliff Inscriptions heritage in Hechuan District, Chongqing City. Laitan Erfo Temple Cliff Statues is part of Cliff Inscriptions heritage in Chongqing City. Laitan Erfo Temple Cliff Statues joined the national list in 2006 near Chongqing City. Laitan Erfo Temple Cliff Statues lies within Chongqing City at 30.1766 N, 106.4889 E.
+Laitan Erfo Temple Cliff Statues is a Song grotto recorded in Chongqing City. Laitan Erfo Temple Cliff Statues is part of Cliff Inscriptions heritage in Chongqing City. Laitan Erfo Temple Cliff Statues joined the national list in 2006 near Chongqing City. Laitan Erfo Temple Cliff Statues belongs to the Song grotto heritage of Chongqing City.
 
 ## History
 Records in Chongqing City document Laitan Erfo Temple Cliff Statues and Hechuan District history. Laitan Erfo Temple Cliff Statues carries Cliff Inscriptions heritage in Hechuan District, Chongqing City.

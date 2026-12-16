@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Beiyao Site is located at 34.6940 N, 112.4855 E in Laocheng District, Luoyang City, Henan Province. Beiyao Site preserves Paleolithic features in Laocheng District. Beiyao Site joined the national list in 2013 near Luoyang City. Records for Beiyao Site place it in Laocheng District, Luoyang City.
+Beiyao Site is a Paleolithic site in Laocheng District, Luoyang City, Henan Province. Beiyao Site preserves Paleolithic features in Laocheng District. Beiyao Site joined the national list in 2013 near Luoyang City. Records for Beiyao Site place it in Laocheng District, Luoyang City.
 
 ## History
-Records in Luoyang City document Beiyao Site and Laocheng District history. Local records place Beiyao Site within Laocheng District history. Beiyao Site lies within Henan Province at 34.6940 N, 112.4855 E.
+Records in Luoyang City document Beiyao Site and Laocheng District history. Local records place Beiyao Site within Laocheng District history. Beiyao Site belongs to the Paleolithic site heritage of Henan Province.
 
 ## Architecture
-Beiyao Site in Laocheng District shows site form from the Paleolithic era. Beiyao Site sits in Laocheng District with Paleolithic features.
+Beiyao Site in Laocheng District shows site form from the Paleolithic era. Beiyao Site sits in Laocheng District with Paleolithic features. Beiyao Site remains a site landmark in Laocheng District, Luoyang City.
 
 ## Features
 Beiyao Site gives Laocheng District a Paleolithic reference within Luoyang City. Beiyao Site brings Paleolithic heritage into Luoyang City focus.

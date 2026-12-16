@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Huiguang Temple Pagoda and Changle Temple Pagoda stands at 25.0319 N, 102.7076 E in Xishan District, Kunming City. Huiguang Temple Pagoda and Changle Temple Pagoda is part of Buddhist Pagodas heritage in Kunming City. Huiguang Temple Pagoda and Changle Temple Pagoda joined the national list in 2006 near Kunming City. Huiguang Temple Pagoda and Changle Temple Pagoda reflects Tang and building practice in Xishan District.
+Huiguang Temple Pagoda and Changle Temple Pagoda belongs to the Tang and building group of Xishan District. Huiguang Temple Pagoda and Changle Temple Pagoda is part of Buddhist Pagodas heritage in Kunming City. Huiguang Temple Pagoda and Changle Temple Pagoda joined the national list in 2006 near Kunming City. Huiguang Temple Pagoda and Changle Temple Pagoda reflects Tang and building practice in Xishan District.
 
 ## History
 Records in Kunming City document Huiguang Temple Pagoda and Changle Temple Pagoda and Xishan District history. Huiguang Temple Pagoda and Changle Temple Pagoda remains a building landmark in Xishan District, Kunming City.
 
 ## Architecture
-At 25.0319 N, 102.7076 E, Huiguang Temple Pagoda and Changle Temple Pagoda shows building form.
+Huiguang Temple Pagoda and Changle Temple Pagoda shows Tang and building form in Xishan District.
 
 ## Features
 Huiguang Temple Pagoda and Changle Temple Pagoda connects Buddhist Pagodas practice with Xishan District.

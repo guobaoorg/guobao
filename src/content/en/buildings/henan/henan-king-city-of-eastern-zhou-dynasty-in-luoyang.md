@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-King City of Eastern Zhou Dynasty in Luoyang is located at 34.6608 N, 112.4221 E in Jianxi District, Luoyang City, Henan Province. King City of Eastern Zhou Dynasty in Luoyang preserves Palace features in Jianxi District. King City of Eastern Zhou Dynasty in Luoyang joined the national list in 2013 near Luoyang City. Records for King City of Eastern Zhou Dynasty in Luoyang place it in Jianxi District, Luoyang City.
+King City of Eastern Zhou Dynasty in Luoyang is a Eastern Zhou site in Jianxi District, Luoyang City, Henan Province. King City of Eastern Zhou Dynasty in Luoyang preserves Palace features in Jianxi District. King City of Eastern Zhou Dynasty in Luoyang joined the national list in 2013 near Luoyang City. Records for King City of Eastern Zhou Dynasty in Luoyang place it in Jianxi District, Luoyang City.
 
 ## History
 Records in Luoyang City document King City of Eastern Zhou Dynasty in Luoyang and Jianxi District history. King City of Eastern Zhou Dynasty in Luoyang carries Palace heritage in Jianxi District, Luoyang City.

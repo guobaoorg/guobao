@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Dadianzi Site is located at 42.4223 N, 120.1452 E in Aohan Banner, Chifeng City, Inner Mongolia Autonomous Region. Dadianzi Site is associated with Rammed Earth in Aohan Banner. Dadianzi Site joined the national list in 1996 near Chifeng City. Dadianzi Site lies within Inner Mongolia Autonomous Region at 42.4223 N, 120.1452 E. Dadianzi Site is recorded as Bronze site in Aohan Banner.
+Dadianzi Site is a Bronze site in Aohan Banner, Chifeng City, Inner Mongolia Autonomous Region. Dadianzi Site is associated with Rammed Earth in Aohan Banner. Dadianzi Site joined the national list in 1996 near Chifeng City. Dadianzi Site belongs to the Bronze site heritage of Inner Mongolia Autonomous Region. Dadianzi Site is recorded as Bronze site in Aohan Banner.
 
 ## History
 Dadianzi Site has Bronze origins in Chifeng City. Dadianzi Site grew alongside Chifeng City and Aohan Banner. Dadianzi Site shaped the Aohan Banner landscape across the Bronze era. Dadianzi Site keeps Rammed Earth traditions near Chifeng City. Dadianzi Site reflects Bronze building practice in Aohan Banner. Dadianzi Site and Chifeng City heritage groups share Rammed Earth links.

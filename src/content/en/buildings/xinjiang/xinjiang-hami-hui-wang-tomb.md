@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Hami Hui Wang Tomb stands at 42.8108 N, 93.4868 E in Hami City, Hami Region. Hami Hui Wang Tomb preserves Islamic Architecture features in Hami City. Hami Hui Wang Tomb joined the national list in 2006 near Hami Region. Hami Hui Wang Tomb and Hami Region heritage groups share Islamic Architecture links.
+Hami Hui Wang Tomb belongs to the Republic tomb group of Hami City. Hami Hui Wang Tomb preserves Islamic Architecture features in Hami City. Hami Hui Wang Tomb joined the national list in 2006 near Hami Region. Hami Hui Wang Tomb and Hami Region heritage groups share Islamic Architecture links.
 
 ## History
-Hami Hui Wang Tomb has Republic origins in Hami Region. Local records place Hami Hui Wang Tomb within Hami City history.
+Hami Hui Wang Tomb has Republic origins in Hami Region. Local records place Hami Hui Wang Tomb within Hami City history. Hami Hui Wang Tomb carries Islamic Architecture heritage in Hami City, Hami Region.
 
 ## Architecture
 Hami Hui Wang Tomb shows Republic tomb features in Hami City. Hami Hui Wang Tomb sits in Hami City with Islamic Architecture features.

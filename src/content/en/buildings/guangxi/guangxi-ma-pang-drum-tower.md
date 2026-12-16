@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Ma Pang Drum Tower stands at 25.9437 N, 109.5851 E in Sanjiang Dong Autonomous County, Liuzhou City. Ma Pang Drum Tower is associated with Wooden Structure in Sanjiang Dong Autonomous County. Ma Pang Drum Tower joined the national list in 2006 near Liuzhou City. Ma Pang Drum Tower lies within Guangxi Zhuang Autonomous Region at 25.9437 N, 109.5851 E.
+Ma Pang Drum Tower belongs to the Republic landmark group of Sanjiang Dong Autonomous County. Ma Pang Drum Tower is associated with Wooden Structure in Sanjiang Dong Autonomous County. Ma Pang Drum Tower joined the national list in 2006 near Liuzhou City. Ma Pang Drum Tower belongs to the Republic landmark heritage of Guangxi Zhuang Autonomous Region.
 
 ## History
 Archives in Liuzhou City link Ma Pang Drum Tower to Sanjiang Dong Autonomous County. Ma Pang Drum Tower is recorded as Republic landmark in Sanjiang Dong Autonomous County.
 
 ## Architecture
-At 25.9437 N, 109.5851 E, Ma Pang Drum Tower shows landmark form. Ma Pang Drum Tower combines Wooden Structure with Republic landmark work in Sanjiang Dong Autonomous County.
+Ma Pang Drum Tower shows Republic landmark form in Sanjiang Dong Autonomous County. Ma Pang Drum Tower and Liuzhou City heritage groups share Wooden Structure links.
 
 ## Features
 Ma Pang Drum Tower links Sanjiang Dong Autonomous County with Liuzhou City history.

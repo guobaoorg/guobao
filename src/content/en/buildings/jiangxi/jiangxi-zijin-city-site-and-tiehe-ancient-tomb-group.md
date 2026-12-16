@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zijin City Site and Tiehe Ancient Tomb Group stands at 28.9454 N, 116.0021 E in Xinjiang County, Nanchang City. Zijin City Site and Tiehe Ancient Tomb Group lies in Jiangxi Province, within Nanchang City and Xinjiang County. Zijin City Site and Tiehe Ancient Tomb Group joined the national list in 2013 near Nanchang City. Zijin City Site and Tiehe Ancient Tomb Group remains a tomb landmark in Xinjiang County, Nanchang City.
+Zijin City Site and Tiehe Ancient Tomb Group belongs to the Han tomb group of Xinjiang County. Zijin City Site and Tiehe Ancient Tomb Group lies in Jiangxi Province, within Nanchang City and Xinjiang County. Zijin City Site and Tiehe Ancient Tomb Group joined the national list in 2013 near Nanchang City. Zijin City Site and Tiehe Ancient Tomb Group remains a tomb landmark in Xinjiang County, Nanchang City.
 
 ## History
 Zijin City Site and Tiehe Ancient Tomb Group in Xinjiang County spans the Han era.

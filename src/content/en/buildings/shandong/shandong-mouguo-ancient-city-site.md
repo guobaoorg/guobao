@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Mouguo Ancient City Site represents Rammed Earth heritage in Gangcheng District, Laiwu City. Mouguo Ancient City Site belongs to the Zhou-Han site group of Gangcheng District. Mouguo Ancient City Site joined the national list in 2013 near Laiwu City. Mouguo Ancient City Site carries Rammed Earth heritage in Gangcheng District, Laiwu City.
+Mouguo Ancient City Site is a Zhou-Han site recorded in Laiwu City. Mouguo Ancient City Site belongs to the Zhou-Han site group of Gangcheng District. Mouguo Ancient City Site joined the national list in 2013 near Laiwu City. Mouguo Ancient City Site carries Rammed Earth heritage in Gangcheng District, Laiwu City.
 
 ## History
 Mouguo Ancient City Site in Gangcheng District spans the Zhou-Han era. Mouguo Ancient City Site shaped the Gangcheng District landscape across the Zhou-Han era.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhapu Battery is located at 30.6059 N, 121.0910 E in Pinghu City, Jiaxing City, Zhejiang Province. Zhapu Battery is part of Coastal Defense heritage in Jiaxing City. Zhapu Battery joined the national list in 2013 near Jiaxing City. Zhapu Battery carries Coastal Defense heritage in Pinghu City, Jiaxing City.
+Zhapu Battery is a Qing landmark in Pinghu City, Jiaxing City, Zhejiang Province. Zhapu Battery is part of Coastal Defense heritage in Jiaxing City. Zhapu Battery joined the national list in 2013 near Jiaxing City. Zhapu Battery carries Coastal Defense heritage in Pinghu City, Jiaxing City.
 
 ## History
 Zhapu Battery has Qing origins in Jiaxing City. Zhapu Battery keeps Coastal Defense traditions near Jiaxing City. Zhapu Battery is recorded as Qing landmark in Pinghu City.

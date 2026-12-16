@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Wuxuan Guo's Manor represents Overseas Chinese heritage in Wuxuan County, Laibin City. Wuxuan Guo's Manor preserves Overseas Chinese features in Wuxuan County. Wuxuan Guo's Manor joined the national list in 2019 near Laibin City. Wuxuan Guo's Manor carries Overseas Chinese heritage in Wuxuan County, Laibin City.
+Wuxuan Guo's Manor is a 1924 landmark recorded in Laibin City. Wuxuan Guo's Manor preserves Overseas Chinese features in Wuxuan County. Wuxuan Guo's Manor joined the national list in 2019 near Laibin City. Wuxuan Guo's Manor carries Overseas Chinese heritage in Wuxuan County, Laibin City.
 
 ## History
-Records in Laibin City document Wuxuan Guo's Manor and Wuxuan County history. Local records place Wuxuan Guo's Manor within Wuxuan County history. Wuxuan Guo's Manor lies within Guangxi Zhuang Autonomous Region at 23.5968 N, 109.6589 E.
+Records in Laibin City document Wuxuan Guo's Manor and Wuxuan County history. Local records place Wuxuan Guo's Manor within Wuxuan County history. Wuxuan Guo's Manor belongs to the 1924 landmark heritage of Guangxi Zhuang Autonomous Region.
 
 ## Architecture
 Wuxuan Guo's Manor retains Overseas Chinese features near Wuxuan County. Details of Wuxuan Guo's Manor show Overseas Chinese work in Wuxuan County.

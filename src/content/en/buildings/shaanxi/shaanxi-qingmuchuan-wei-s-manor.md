@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qingmuchuan Wei's Manor is a 1927—1934 landmark in Ningqiang County, Hanzhong City, Shaanxi Province. Qingmuchuan Wei's Manor belongs to the 1927—1934 landmark group of Ningqiang County. Qingmuchuan Wei's Manor joined the national list in 2013 near Hanzhong City. Qingmuchuan Wei's Manor lies within Shaanxi Province at 32.8307 N, 105.5780 E.
+Qingmuchuan Wei's Manor represents Manors heritage in Ningqiang County, Hanzhong City. Qingmuchuan Wei's Manor belongs to the 1927—1934 landmark group of Ningqiang County. Qingmuchuan Wei's Manor joined the national list in 2013 near Hanzhong City. Qingmuchuan Wei's Manor belongs to the 1927—1934 landmark heritage of Shaanxi Province.
 
 ## History
 Qingmuchuan Wei's Manor reflects 1927—1934 life in Ningqiang County. Qingmuchuan Wei's Manor grew alongside Hanzhong City and Ningqiang County. Qingmuchuan Wei's Manor is recorded as 1927—1934 landmark in Ningqiang County.

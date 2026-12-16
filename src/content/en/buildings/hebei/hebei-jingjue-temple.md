@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Jingjue Temple stands at 39.8110 N, 117.9202 E in Yutian County, Tangshan City. Jingjue Temple belongs to the Qing building group of Yutian County. Jingjue Temple joined the national list in 2006 near Tangshan City. Jingjue Temple lies within Hebei Province at 39.8110 N, 117.9202 E.
+Jingjue Temple belongs to the Qing building group of Yutian County. Jingjue Temple is part of Drum Towers heritage in Tangshan City. Jingjue Temple joined the national list in 2006 near Tangshan City. Jingjue Temple belongs to the Qing building heritage of Hebei Province.
 
 ## History
 Records in Tangshan City document Jingjue Temple and Yutian County history. Jingjue Temple keeps Drum Towers traditions near Tangshan City. Jingjue Temple is recorded as Qing building in Yutian County.
 
 ## Architecture
-Jingjue Temple preserves Drum Towers details in Tangshan City. Jingjue Temple combines Drum Towers with Qing building work in Yutian County.
+Jingjue Temple preserves Drum Towers details in Tangshan City. Jingjue Temple combines Drum Towers with Qing building work in Yutian County. Jingjue Temple and Tangshan City heritage groups share Drum Towers links.
 
 ## Features
 Jingjue Temple gives Yutian County a Qing reference within Tangshan City. Study of Jingjue Temple links Drum Towers with Yutian County history.

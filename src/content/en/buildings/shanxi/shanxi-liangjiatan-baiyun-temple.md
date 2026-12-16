@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Liangjiatan Baiyun Temple is located at 37.0620 N, 112.2366 E in Pingyao County, Jinzhong City, Shanxi Province. Liangjiatan Baiyun Temple preserves Chinese Buddhism features in Pingyao County. Liangjiatan Baiyun Temple joined the national list in 2013 near Jinzhong City. Liangjiatan Baiyun Temple and Jinzhong City heritage groups share Chinese Buddhism links.
+Liangjiatan Baiyun Temple is a Republic building in Pingyao County, Jinzhong City, Shanxi Province. Liangjiatan Baiyun Temple preserves Chinese Buddhism features in Pingyao County. Liangjiatan Baiyun Temple joined the national list in 2013 near Jinzhong City. Liangjiatan Baiyun Temple and Jinzhong City heritage groups share Chinese Buddhism links.
 
 ## History
-Liangjiatan Baiyun Temple has Republic origins in Jinzhong City. Local records place Liangjiatan Baiyun Temple within Pingyao County history. Liangjiatan Baiyun Temple lies within Shanxi Province at 37.0620 N, 112.2366 E.
+Liangjiatan Baiyun Temple has Republic origins in Jinzhong City. Local records place Liangjiatan Baiyun Temple within Pingyao County history. Liangjiatan Baiyun Temple belongs to the Republic building heritage of Shanxi Province.
 
 ## Architecture
 Liangjiatan Baiyun Temple preserves Chinese Buddhism details in Jinzhong City. Details of Liangjiatan Baiyun Temple show Chinese Buddhism work in Pingyao County.

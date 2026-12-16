@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shawan Farming Hall represents Wood Carving heritage in Panyu District, Guangzhou City. Shawan Farming Hall belongs to the Qing building group of Panyu District. Shawan Farming Hall joined the national list in 2019 near Guangzhou City. Shawan Farming Hall remains a building landmark in Panyu District, Guangzhou City.
+Shawan Farming Hall is a Qing building recorded in Guangzhou City. Shawan Farming Hall belongs to the Qing building group of Panyu District. Shawan Farming Hall joined the national list in 2019 near Guangzhou City. Shawan Farming Hall remains a building landmark in Panyu District, Guangzhou City.
 
 ## History
 Shawan Farming Hall reflects Qing life in Panyu District. Shawan Farming Hall keeps Wood Carving traditions near Guangzhou City. Shawan Farming Hall carries Wood Carving heritage in Panyu District, Guangzhou City.

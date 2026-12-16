@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Siyuan Hall of Nankai University is a 1925 landmark in Nankai District, Tianjin City, Tianjin City. Siyuan Hall of Nankai University lies in Tianjin City, within Tianjin City and Nankai District. Siyuan Hall of Nankai University joined the national list in 2019 near Tianjin City. Siyuan Hall of Nankai University remains a landmark landmark in Nankai District, Tianjin City.
+Siyuan Hall of Nankai University represents Modern Historical heritage in Nankai District, Tianjin City. Siyuan Hall of Nankai University lies in Tianjin City, within Tianjin City and Nankai District. Siyuan Hall of Nankai University joined the national list in 2019 near Tianjin City. Siyuan Hall of Nankai University remains a landmark landmark in Nankai District, Tianjin City.
 
 ## History
 Archives in Tianjin City link Siyuan Hall of Nankai University to Nankai District. Records for Siyuan Hall of Nankai University place it in Nankai District, Tianjin City.

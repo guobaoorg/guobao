@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Sailimu Lake Ancient Tomb Group stands at 44.8529 N, 82.0478 E in Bole City, Bortala Mongolian Autonomous Prefecture. Sailimu Lake Ancient Tomb Group belongs to the Bronze, tomb group of Bole City. Sailimu Lake Ancient Tomb Group joined the national list in 2013 near Bortala Mongolian Autonomous Prefecture. Sailimu Lake Ancient Tomb Group is recorded as Bronze, tomb in Bole City.
+Sailimu Lake Ancient Tomb Group belongs to the Bronze, tomb group of Bole City. Sailimu Lake Ancient Tomb Group is part of Tomb Cluster heritage in Bortala Mongolian Autonomous Prefecture. Sailimu Lake Ancient Tomb Group joined the national list in 2013 near Bortala Mongolian Autonomous Prefecture. Sailimu Lake Ancient Tomb Group is recorded as Bronze, tomb in Bole City.
 
 ## History
 Archives in Bortala Mongolian Autonomous Prefecture link Sailimu Lake Ancient Tomb Group to Bole City.

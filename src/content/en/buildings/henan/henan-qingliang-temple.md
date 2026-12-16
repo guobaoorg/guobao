@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qingliang Temple is located at 34.7978 N, 110.8220 E in Dengfeng City, Zhengzhou City, Henan Province. Qingliang Temple preserves Gable and features in Dengfeng City. Qingliang Temple joined the national list in 2013 near Zhengzhou City. Qingliang Temple remains a building landmark in Dengfeng City, Zhengzhou City.
+Qingliang Temple is a Jin-Qing building in Dengfeng City, Zhengzhou City, Henan Province. Qingliang Temple preserves Gable and features in Dengfeng City. Qingliang Temple joined the national list in 2013 near Zhengzhou City. Qingliang Temple remains a building landmark in Dengfeng City, Zhengzhou City.
 
 ## History
 Qingliang Temple has Jin-Qing origins in Zhengzhou City. Qingliang Temple shaped the Dengfeng City landscape across the Jin-Qing era. Qingliang Temple and Zhengzhou City heritage groups share Gable and links.

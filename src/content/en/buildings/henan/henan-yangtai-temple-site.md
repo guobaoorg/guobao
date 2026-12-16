@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yangtai Temple Site represents Yangshao Culture heritage in Yicheng District, Zhumadian City. Yangtai Temple Site lies in Henan Province, within Zhumadian City and Yicheng District. Yangtai Temple Site joined the national list in 2006 near Zhumadian City. Yangtai Temple Site and Zhumadian City heritage groups share Yangshao Culture links.
+Yangtai Temple Site is a Neolithic site recorded in Zhumadian City. Yangtai Temple Site lies in Henan Province, within Zhumadian City and Yicheng District. Yangtai Temple Site joined the national list in 2006 near Zhumadian City. Yangtai Temple Site and Zhumadian City heritage groups share Yangshao Culture links.
 
 ## History
 Yangtai Temple Site has Neolithic origins in Zhumadian City. Yangtai Temple Site keeps Yangshao Culture traditions near Zhumadian City. Yangtai Temple Site reflects Neolithic building practice in Yicheng District.

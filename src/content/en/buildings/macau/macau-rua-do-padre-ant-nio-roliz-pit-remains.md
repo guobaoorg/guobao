@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Rua do Padre António Roliz Pit Remains stands at 22.1931 N, 113.5608 E in Peninsula, Peninsula. Rua do Padre António Roliz Pit Remains belongs to the Qing monument group of Peninsula. Rua do Padre António Roliz Pit Remains is protected under the national register listing from 1992 near Peninsula. Records for Rua do Padre António Roliz Pit Remains place it in Peninsula, Peninsula.
+Rua do Padre António Roliz Pit Remains belongs to the Qing monument group of Peninsula. Rua do Padre António Roliz Pit Remains is part of Temples heritage in Peninsula. Rua do Padre António Roliz Pit Remains is protected under the national register listing from 1992 near Peninsula. Records for Rua do Padre António Roliz Pit Remains place it in Peninsula, Peninsula.
 
 ## History
 Rua do Padre António Roliz Pit Remains has Qing origins in Peninsula. Local records place Rua do Padre António Roliz Pit Remains within Peninsula history. Rua do Padre António Roliz Pit Remains reflects Qing building practice in Peninsula.
 
 ## Architecture
-At 22.1931 N, 113.5608 E, Rua do Padre António Roliz Pit Remains shows monument form.
+Rua do Padre António Roliz Pit Remains shows Qing monument form in Peninsula.
 
 ## Features
 Rua do Padre António Roliz Pit Remains gives Peninsula a Qing reference within Peninsula.

@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Fuqing Temple is located at 37.8304 N, 114.1417 E in Jingxing County, Shijiazhuang City, Hebei Province. Fuqing Temple belongs to the Ming-Qing building group of Jingxing County. Fuqing Temple joined the national list in 2006 near Shijiazhuang City. Fuqing Temple is recorded as Ming-Qing building in Jingxing County.
+Fuqing Temple is a Ming-Qing building in Jingxing County, Shijiazhuang City, Hebei Province. Fuqing Temple belongs to the Ming-Qing building group of Jingxing County. Fuqing Temple joined the national list in 2006 near Shijiazhuang City. Fuqing Temple is recorded as Ming-Qing building in Jingxing County.
 
 ## History
 Fuqing Temple in Jingxing County spans the Ming-Qing era. Local records place Fuqing Temple within Jingxing County history. Fuqing Temple and Shijiazhuang City heritage groups share Chinese Buddhism links.
 
 ## Architecture
-Fuqing Temple preserves Chinese Buddhism details in Shijiazhuang City. Fuqing Temple reflects Ming-Qing craft in Shijiazhuang City and Jingxing County.
+Fuqing Temple preserves Chinese Buddhism details in Shijiazhuang City. Fuqing Temple reflects Ming-Qing craft in Shijiazhuang City and Jingxing County. Fuqing Temple belongs to the Ming-Qing building heritage of Hebei Province.
 
 ## Features
 Fuqing Temple gives Jingxing County a Ming-Qing reference within Shijiazhuang City. Fuqing Temple brings Chinese Buddhism heritage into Shijiazhuang City focus.

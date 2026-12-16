@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Han'eyi Neolithic Cultural Site and Han Dynasty Stone Coffin Tomb Group represents Tomb Cluster heritage in Danba County, Garze Tibetan Autonomous Prefecture. Han'eyi Neolithic Cultural Site and Han Dynasty Stone Coffin Tomb Group preserves Tomb Cluster features in Danba County. Han'eyi Neolithic Cultural Site and Han Dynasty Stone Coffin Tomb Group joined the national list in 2013 near Garze Tibetan Autonomous Prefecture.
+Han'eyi Neolithic Cultural Site and Han Dynasty Stone Coffin Tomb Group is a Neolithic site recorded in Garze Tibetan Autonomous Prefecture. Han'eyi Neolithic Cultural Site and Han Dynasty Stone Coffin Tomb Group preserves Tomb Cluster features in Danba County. Han'eyi Neolithic Cultural Site and Han Dynasty Stone Coffin Tomb Group joined the national list in 2013 near Garze Tibetan Autonomous Prefecture. Han'eyi Neolithic Cultural Site and Han Dynasty Stone Coffin Tomb Group carries Tomb Cluster heritage in Danba County, Garze Tibetan Autonomous Prefecture.
 
 ## History
 Han'eyi Neolithic Cultural Site and Han Dynasty Stone Coffin Tomb Group reflects Neolithic life in Danba County.

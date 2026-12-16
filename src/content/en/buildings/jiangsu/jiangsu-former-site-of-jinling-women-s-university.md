@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Jinling Women's University stands at 32.0562 N, 118.7659 E in Gulou District, Nanjing City. Former Site of Jinling Women's University lies in Jiangsu Province, within Nanjing City and Gulou District. Former Site of Jinling Women's University joined the national list in 2006 near Nanjing City. Records for Former Site of Jinling Women's University place it in Gulou District, Nanjing City.
+Former Site of Jinling Women's University belongs to the Republic landmark group of Gulou District. Former Site of Jinling Women's University lies in Jiangsu Province, within Nanjing City and Gulou District. Former Site of Jinling Women's University joined the national list in 2006 near Nanjing City. Records for Former Site of Jinling Women's University place it in Gulou District, Nanjing City.
 
 ## History
 Former Site of Jinling Women's University in Gulou District spans the Republic era. Former Site of Jinling Women's University remains a landmark landmark in Gulou District, Nanjing City.
 
 ## Architecture
-At 32.0562 N, 118.7659 E, Former Site of Jinling Women's University shows landmark form.
+Former Site of Jinling Women's University shows Republic landmark form in Gulou District.
 
 ## Features
 Former Site of Jinling Women's University connects Palace practice with Gulou District. Study of Former Site of Jinling Women's University links Palace with Gulou District history.

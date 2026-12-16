@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Naiman Mongolian Palace represents Academy heritage in Naiman Banner, Tongliao City. Naiman Mongolian Palace belongs to the Qing building group of Naiman Banner. Naiman Mongolian Palace joined the national list in 2013 near Tongliao City. Naiman Mongolian Palace reflects Qing building practice in Naiman Banner.
+Naiman Mongolian Palace is a Qing building recorded in Tongliao City. Naiman Mongolian Palace belongs to the Qing building group of Naiman Banner. Naiman Mongolian Palace joined the national list in 2013 near Tongliao City. Naiman Mongolian Palace reflects Qing building practice in Naiman Banner.
 
 ## History
 Naiman Mongolian Palace in Naiman Banner spans the Qing era. Local records place Naiman Mongolian Palace within Naiman Banner history. Naiman Mongolian Palace is recorded as Qing building in Naiman Banner.

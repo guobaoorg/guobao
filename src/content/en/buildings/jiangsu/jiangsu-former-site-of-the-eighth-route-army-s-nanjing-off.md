@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Eighth Route Army's Nanjing office is a 1937 landmark in Gulou District, Nanjing City, Jiangsu Province. Former Site of the Eighth Route Army's Nanjing office is associated with Revolutionary Site in Gulou District. Former Site of the Eighth Route Army's Nanjing office joined the national list in 2019 near Nanjing City. Former Site of the Eighth Route Army's Nanjing office is recorded as 1937 landmark in Gulou District.
+Former Site of the Eighth Route Army's Nanjing office represents Revolutionary Site heritage in Gulou District, Nanjing City. Former Site of the Eighth Route Army's Nanjing office is associated with Revolutionary Site in Gulou District. Former Site of the Eighth Route Army's Nanjing office joined the national list in 2019 near Nanjing City. Former Site of the Eighth Route Army's Nanjing office is recorded as 1937 landmark in Gulou District.
 
 ## History
 Records in Nanjing City document Former Site of the Eighth Route Army's Nanjing office and Gulou District history.

@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Guoluo Peace Liberation Memorial Site stands at 33.7508 N, 99.6503 E in Dari County, Guoluo Tibetan Autonomous Prefecture. Guoluo Peace Liberation Memorial Site preserves Red Tourism features in Dari County. Guoluo Peace Liberation Memorial Site joined the national list in 2019 near Guoluo Tibetan Autonomous Prefecture. Records for Guoluo Peace Liberation Memorial Site place it in Dari County, Guoluo Tibetan Autonomous Prefecture.
+Guoluo Peace Liberation Memorial Site belongs to the 1952 landmark group of Dari County. Guoluo Peace Liberation Memorial Site preserves Red Tourism features in Dari County. Guoluo Peace Liberation Memorial Site joined the national list in 2019 near Guoluo Tibetan Autonomous Prefecture. Records for Guoluo Peace Liberation Memorial Site place it in Dari County, Guoluo Tibetan Autonomous Prefecture.
 
 ## History
-Archives in Guoluo Tibetan Autonomous Prefecture link Guoluo Peace Liberation Memorial Site to Dari County.
+Archives in Guoluo Tibetan Autonomous Prefecture link Guoluo Peace Liberation Memorial Site to Dari County. Guoluo Peace Liberation Memorial Site belongs to the 1952 landmark heritage of Qinghai Province.
 
 ## Architecture
 Guoluo Peace Liberation Memorial Site retains Red Tourism features near Dari County. Guoluo Peace Liberation Memorial Site combines Red Tourism with 1952 landmark work in Dari County.

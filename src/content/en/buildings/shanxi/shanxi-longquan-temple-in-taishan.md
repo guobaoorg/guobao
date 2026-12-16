@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Longquan Temple in Taishan is located at 37.7503 N, 112.4360 E in Jinyuan District, Taiyuan City, Shanxi Province. Longquan Temple in Taishan is associated with Chinese Buddhism in Jinyuan District. Longquan Temple in Taishan joined the national list in 2013 near Taiyuan City. Longquan Temple in Taishan remains a building landmark in Jinyuan District, Taiyuan City.
+Longquan Temple in Taishan is a Ming-Qing building in Jinyuan District, Taiyuan City, Shanxi Province. Longquan Temple in Taishan is associated with Chinese Buddhism in Jinyuan District. Longquan Temple in Taishan joined the national list in 2013 near Taiyuan City. Longquan Temple in Taishan remains a building landmark in Jinyuan District, Taiyuan City.
 
 ## History
 Archives in Taiyuan City link Longquan Temple in Taishan to Jinyuan District. Longquan Temple in Taishan shaped the Jinyuan District landscape across the Ming-Qing era.

@@ -25,7 +25,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ruianbao stands at 38.5912 N, 103.0685 E in Minqin County, Wuwei City. Ruianbao belongs to the Republic landmark group of Minqin County. Ruianbao joined the national list in 2006 near Wuwei City. Ruianbao remains a landmark landmark in Minqin County, Wuwei City.
+Ruianbao belongs to the Republic landmark group of Minqin County. Ruianbao is part of Residence heritage in Wuwei City. Ruianbao joined the national list in 2006 near Wuwei City. Ruianbao remains a landmark landmark in Minqin County, Wuwei City.
 
 ## History
 Archives in Wuwei City link Ruianbao to Minqin County. Local records place Ruianbao within Minqin County history. Ruianbao and Wuwei City heritage groups share Residence links.

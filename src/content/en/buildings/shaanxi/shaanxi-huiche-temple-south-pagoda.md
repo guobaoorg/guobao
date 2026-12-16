@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Huiche Temple South Pagoda is a Tang building in Pucheng County, Weinan City, Shaanxi Province. Huiche Temple South Pagoda is associated with Buddhist Pagodas in Pucheng County. Huiche Temple South Pagoda joined the national list in 2013 near Weinan City. Huiche Temple South Pagoda lies within Shaanxi Province at 34.9569 N, 109.5815 E.
+Huiche Temple South Pagoda represents Buddhist Pagodas heritage in Pucheng County, Weinan City. Huiche Temple South Pagoda is associated with Buddhist Pagodas in Pucheng County. Huiche Temple South Pagoda joined the national list in 2013 near Weinan City. Huiche Temple South Pagoda belongs to the Tang building heritage of Shaanxi Province.
 
 ## History
 Huiche Temple South Pagoda reflects Tang life in Pucheng County. Local records place Huiche Temple South Pagoda within Pucheng County history. Huiche Temple South Pagoda and Weinan City heritage groups share Buddhist Pagodas links.

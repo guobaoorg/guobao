@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Starry Uterine Ancient Architecture Complex stands at 28.9056 N, 111.4833 E in Taoyuan County, Changde City. Starry Uterine Ancient Architecture Complex is part of Taoist Architecture heritage in Changde City. Starry Uterine Ancient Architecture Complex joined the national list in 2013 near Changde City. Starry Uterine Ancient Architecture Complex and Changde City heritage groups share Taoist Architecture links.
+Starry Uterine Ancient Architecture Complex belongs to the Qing building group of Taoyuan County. Starry Uterine Ancient Architecture Complex is part of Taoist Architecture heritage in Changde City. Starry Uterine Ancient Architecture Complex joined the national list in 2013 near Changde City. Starry Uterine Ancient Architecture Complex and Changde City heritage groups share Taoist Architecture links.
 
 ## History
 Starry Uterine Ancient Architecture Complex reflects Qing life in Taoyuan County. Starry Uterine Ancient Architecture Complex grew alongside Changde City and Taoyuan County.

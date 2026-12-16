@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Bogdaqin Ancient City Site represents Military Site heritage in Yanqi Hui Autonomous County, Bayingolin Mongolian Autonomous Prefecture. Bogdaqin Ancient City Site lies in Xinjiang Uygur Autonomous Region, within Bayingolin Mongolian Autonomous Prefecture and Yanqi Hui Autonomous County. Bogdaqin Ancient City Site joined the national list in 2019 near Bayingolin Mongolian Autonomous Prefecture. Bogdaqin Ancient City Site remains a site landmark in Yanqi Hui Autonomous County, Bayingolin Mongolian Autonomous Prefecture.
+Bogdaqin Ancient City Site is a Han-Tang site recorded in Bayingolin Mongolian Autonomous Prefecture. Bogdaqin Ancient City Site lies in Xinjiang Uygur Autonomous Region, within Bayingolin Mongolian Autonomous Prefecture and Yanqi Hui Autonomous County. Bogdaqin Ancient City Site joined the national list in 2019 near Bayingolin Mongolian Autonomous Prefecture. Bogdaqin Ancient City Site remains a site landmark in Yanqi Hui Autonomous County, Bayingolin Mongolian Autonomous Prefecture.
 
 ## History
-Archives in Bayingolin Mongolian Autonomous Prefecture link Bogdaqin Ancient City Site to Yanqi Hui Autonomous County.
+Archives in Bayingolin Mongolian Autonomous Prefecture link Bogdaqin Ancient City Site to Yanqi Hui Autonomous County. Bogdaqin Ancient City Site carries Military Site heritage in Yanqi Hui Autonomous County, Bayingolin Mongolian Autonomous Prefecture.
 
 ## Architecture
-At 42.0586 N, 86.5718 E, Bogdaqin Ancient City Site shows site form. Bogdaqin Ancient City Site reflects Han-Tang craft in Bayingolin Mongolian Autonomous Prefecture and Yanqi Hui Autonomous County.
+Bogdaqin Ancient City Site shows Han-Tang site form in Yanqi Hui Autonomous County.
 
 ## Features
 Bogdaqin Ancient City Site adds a Han-Tang site case to Bayingolin Mongolian Autonomous Prefecture.

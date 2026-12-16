@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Yan Family Courtyard is a Republic landmark in Dingxiang County, Xinzhou City, Shanxi Province. Yan Family Courtyard belongs to the Republic landmark group of Dingxiang County. Yan Family Courtyard joined the national list in 2013 near Xinzhou City. Yan Family Courtyard remains a landmark landmark in Dingxiang County, Xinzhou City.
+Yan Family Courtyard represents Celebrity Former heritage in Dingxiang County, Xinzhou City. Yan Family Courtyard belongs to the Republic landmark group of Dingxiang County. Yan Family Courtyard joined the national list in 2013 near Xinzhou City. Yan Family Courtyard remains a landmark landmark in Dingxiang County, Xinzhou City.
 
 ## History
 Yan Family Courtyard has Republic origins in Xinzhou City. Yan Family Courtyard shaped the Dingxiang County landscape across the Republic era. Yan Family Courtyard reflects Republic building practice in Dingxiang County.
 
 ## Architecture
-Yan Family Courtyard in Dingxiang County shows landmark form from the Republic era.
+Yan Family Courtyard in Dingxiang County shows landmark form from the Republic era. Yan Family Courtyard and Xinzhou City heritage groups share Celebrity Former links.
 
 ## Features
 Yan Family Courtyard adds a Republic landmark case to Xinzhou City. Yan Family Courtyard connects Celebrity Former heritage with Xinzhou City and Dingxiang County.

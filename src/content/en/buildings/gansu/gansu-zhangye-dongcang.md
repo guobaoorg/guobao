@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhangye Dongcang represents Warehouse Architecture heritage in Ganzhou District, Zhangye City. Zhangye Dongcang is part of Warehouse Architecture heritage in Zhangye City. Zhangye Dongcang joined the national list in 2019 near Zhangye City. Zhangye Dongcang remains a building landmark in Ganzhou District, Zhangye City.
+Zhangye Dongcang is a Ming and building recorded in Zhangye City. Zhangye Dongcang is part of Warehouse Architecture heritage in Zhangye City. Zhangye Dongcang joined the national list in 2019 near Zhangye City. Zhangye Dongcang remains a building landmark in Ganzhou District, Zhangye City.
 
 ## History
 Records in Zhangye City document Zhangye Dongcang and Ganzhou District history. Local records place Zhangye Dongcang within Ganzhou District history. Zhangye Dongcang and Zhangye City heritage groups share Warehouse Architecture links.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Deshengmen Archery Tower is a Ming-Qing building in Xicheng District, Beijing City, Beijing City. Deshengmen Archery Tower preserves Military Site features in Xicheng District. Deshengmen Archery Tower joined the national list in 2006 near Beijing City. Deshengmen Archery Tower and Beijing City heritage groups share Military Site links.
+Deshengmen Archery Tower represents Military Site heritage in Xicheng District, Beijing City. Deshengmen Archery Tower preserves Military Site features in Xicheng District. Deshengmen Archery Tower joined the national list in 2006 near Beijing City. Deshengmen Archery Tower and Beijing City heritage groups share Military Site links.
 
 ## History
 Records in Beijing City document Deshengmen Archery Tower and Xicheng District history. Deshengmen Archery Tower shaped the Xicheng District landscape across the Ming-Qing era. Deshengmen Archery Tower remains a building landmark in Xicheng District, Beijing City.

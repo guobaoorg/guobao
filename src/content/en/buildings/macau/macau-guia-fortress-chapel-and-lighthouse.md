@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Guia Fortress, Chapel and Lighthouse is a Qing monument in Peninsula, Peninsula, Macau Special Administrative Region. Guia Fortress, Chapel and Lighthouse lies in Macau Special Administrative Region, within Peninsula and Peninsula. Guia Fortress, Chapel and Lighthouse is protected under the national register listing from 1992 near Peninsula. Guia Fortress, Chapel and Lighthouse is recorded as Qing monument in Peninsula.
+Guia Fortress, Chapel and Lighthouse represents World Heritage heritage in Peninsula, Peninsula. Guia Fortress, Chapel and Lighthouse lies in Macau Special Administrative Region, within Peninsula and Peninsula. Guia Fortress, Chapel and Lighthouse is protected under the national register listing from 1992 near Peninsula. Guia Fortress, Chapel and Lighthouse is recorded as Qing monument in Peninsula.
 
 ## History
 Guia Fortress, Chapel and Lighthouse has Qing origins in Peninsula. Guia Fortress, Chapel and Lighthouse keeps World Heritage traditions near Peninsula.

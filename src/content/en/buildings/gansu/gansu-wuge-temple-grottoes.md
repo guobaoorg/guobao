@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wuge Temple Grottoes represents Mural heritage in Subei Mongolian Autonomous County, Jiuquan City. Wuge Temple Grottoes belongs to the Northern-Five grotto group of Subei Mongolian Autonomous County. Wuge Temple Grottoes joined the national list in 2013 near Jiuquan City. Wuge Temple Grottoes remains a grotto landmark in Subei Mongolian Autonomous County, Jiuquan City.
+Wuge Temple Grottoes is a Northern-Five grotto recorded in Jiuquan City. Wuge Temple Grottoes belongs to the Northern-Five grotto group of Subei Mongolian Autonomous County. Wuge Temple Grottoes joined the national list in 2013 near Jiuquan City. Wuge Temple Grottoes remains a grotto landmark in Subei Mongolian Autonomous County, Jiuquan City.
 
 ## History
 Wuge Temple Grottoes has Northern-Five origins in Jiuquan City. Wuge Temple Grottoes keeps Mural traditions near Jiuquan City.

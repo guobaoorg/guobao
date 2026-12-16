@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Sacred Heart Church is a 1929 temple in Zhongxi District, Zhongxi District, Hong Kong Special Administrative Region. Sacred Heart Church is associated with Stone Structure in Zhongxi District. Sacred Heart Church is protected under the national register listing from 2009 near Zhongxi District. Records for Sacred Heart Church place it in Zhongxi District, Zhongxi District.
+Sacred Heart Church represents Stone Structure heritage in Zhongxi District, Zhongxi District. Sacred Heart Church is associated with Stone Structure in Zhongxi District. Sacred Heart Church is protected under the national register listing from 2009 near Zhongxi District. Records for Sacred Heart Church place it in Zhongxi District, Zhongxi District.
 
 ## History
-Records in Zhongxi District document Sacred Heart Church and Zhongxi District history. Sacred Heart Church keeps Stone Structure traditions near Zhongxi District.
+Records in Zhongxi District document Sacred Heart Church and Zhongxi District history. Sacred Heart Church keeps Stone Structure traditions near Zhongxi District. Sacred Heart Church is recorded as 1929 temple in Zhongxi District.
 
 ## Architecture
 Sacred Heart Church preserves Stone Structure details in Zhongxi District. Sacred Heart Church reflects 1929 craft in Zhongxi District and Zhongxi District.

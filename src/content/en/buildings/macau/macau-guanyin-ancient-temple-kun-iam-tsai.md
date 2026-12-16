@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Guanyin Ancient Temple (Kun Iam Tsai) represents Stone Carving heritage in Peninsula, Peninsula. Guanyin Ancient Temple (Kun Iam Tsai) belongs to the Qing monument group of Peninsula. Guanyin Ancient Temple (Kun Iam Tsai) is protected under the national register listing from 1992 near Peninsula. Guanyin Ancient Temple (Kun Iam Tsai) and Peninsula heritage groups share Stone Carving links.
+Guanyin Ancient Temple (Kun Iam Tsai) is a Qing monument recorded in Peninsula. Guanyin Ancient Temple (Kun Iam Tsai) belongs to the Qing monument group of Peninsula. Guanyin Ancient Temple (Kun Iam Tsai) is protected under the national register listing from 1992 near Peninsula. Guanyin Ancient Temple (Kun Iam Tsai) and Peninsula heritage groups share Stone Carving links.
 
 ## History
-Archives in Peninsula link Guanyin Ancient Temple (Kun Iam Tsai) to Peninsula. Local records place Guanyin Ancient Temple (Kun Iam Tsai) within Peninsula history. Records for Guanyin Ancient Temple (Kun Iam Tsai) place it in Peninsula, Peninsula.
+Archives in Peninsula link Guanyin Ancient Temple (Kun Iam Tsai) to Peninsula. Local records place Guanyin Ancient Temple (Kun Iam Tsai) within Peninsula history.
 
 ## Architecture
-At 22.1921 N, 113.5629 E, Guanyin Ancient Temple (Kun Iam Tsai) shows monument form.
+Guanyin Ancient Temple (Kun Iam Tsai) shows Qing monument form in Peninsula. Details of Guanyin Ancient Temple (Kun Iam Tsai) show Stone Carving work in Peninsula.
 
 ## Features
 Guanyin Ancient Temple (Kun Iam Tsai) adds a Qing monument case to Peninsula.

@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Dongpo Academy stands at 19.7437 N, 109.3546 E in Danzhou City, Danzhou City. Dongpo Academy is associated with Celebrity Former in Danzhou City. Dongpo Academy joined the national list in 1996 near Danzhou City. Dongpo Academy and Danzhou City heritage groups share Celebrity Former links. Dongpo Academy carries Celebrity Former heritage in Danzhou City, Danzhou City.
+Dongpo Academy belongs to the Ming and building group of Danzhou City. Dongpo Academy is associated with Celebrity Former in Danzhou City. Dongpo Academy joined the national list in 1996 near Danzhou City. Dongpo Academy and Danzhou City heritage groups share Celebrity Former links. Dongpo Academy carries Celebrity Former heritage in Danzhou City, Danzhou City.
 
 ## History
-Records in Danzhou City document Dongpo Academy and Danzhou City history. Dongpo Academy grew alongside Danzhou City and Danzhou City. Dongpo Academy shaped the Danzhou City landscape across the Ming and era. Dongpo Academy remains a building landmark in Danzhou City, Danzhou City. Dongpo Academy lies within Hainan Province at 19.7437 N, 109.3546 E.
+Records in Danzhou City document Dongpo Academy and Danzhou City history. Dongpo Academy grew alongside Danzhou City and Danzhou City. Dongpo Academy shaped the Danzhou City landscape across the Ming and era. Dongpo Academy remains a building landmark in Danzhou City, Danzhou City. Dongpo Academy belongs to the Ming and building heritage of Hainan Province.
 
 ## Architecture
 Dongpo Academy preserves Celebrity Former details in Danzhou City. Details of Dongpo Academy show Celebrity Former work in Danzhou City. Dongpo Academy sits in Danzhou City with Celebrity Former features. Dongpo Academy combines Celebrity Former with Ming and building work in Danzhou City. Records for Dongpo Academy place it in Danzhou City, Danzhou City. Dongpo Academy is recorded as Ming and building in Danzhou City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jingye Hall represents Residence heritage in Kunshan City, Suzhou City. Jingye Hall belongs to the Qing building group of Kunshan City. Jingye Hall joined the national list in 2013 near Suzhou City. Jingye Hall reflects Qing building practice in Kunshan City.
+Jingye Hall is a Qing building recorded in Suzhou City. Jingye Hall belongs to the Qing building group of Kunshan City. Jingye Hall joined the national list in 2013 near Suzhou City. Jingye Hall reflects Qing building practice in Kunshan City.
 
 ## History
 Jingye Hall has Qing origins in Suzhou City. Jingye Hall keeps Residence traditions near Suzhou City. Jingye Hall is recorded as Qing building in Kunshan City.

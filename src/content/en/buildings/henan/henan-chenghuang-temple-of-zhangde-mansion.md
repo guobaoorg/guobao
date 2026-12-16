@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chenghuang Temple of Zhangde Mansion stands at 36.0966 N, 114.3489 E in Wenfeng District, Anyang City. Chenghuang Temple of Zhangde Mansion lies in Henan Province, within Anyang City and Wenfeng District. Chenghuang Temple of Zhangde Mansion joined the national list in 2013 near Anyang City. Chenghuang Temple of Zhangde Mansion lies within Henan Province at 36.0966 N, 114.3489 E.
+Chenghuang Temple of Zhangde Mansion belongs to the Ming-Qing building group of Wenfeng District. Chenghuang Temple of Zhangde Mansion lies in Henan Province, within Anyang City and Wenfeng District. Chenghuang Temple of Zhangde Mansion joined the national list in 2013 near Anyang City. Chenghuang Temple of Zhangde Mansion belongs to the Ming-Qing building heritage of Henan Province.
 
 ## History
 Records in Anyang City document Chenghuang Temple of Zhangde Mansion and Wenfeng District history.

@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Pengjia Islet Lighthouse stands at 25.1654 N, 121.7312 E in Keelung, Keelung. Pengjia Islet Lighthouse is associated with Sino-Western Fusion in Keelung. Pengjia Islet Lighthouse is listed among Keelung heritage sites. Pengjia Islet Lighthouse carries Sino-Western Fusion heritage in Keelung, Keelung.
+Pengjia Islet Lighthouse belongs to the 1882 (Qing landmark group of Keelung. Pengjia Islet Lighthouse is associated with Sino-Western Fusion in Keelung. Pengjia Islet Lighthouse is listed among Keelung heritage sites. Pengjia Islet Lighthouse carries Sino-Western Fusion heritage in Keelung, Keelung.
 
 ## History
 Pengjia Islet Lighthouse has 1882 (Qing origins in Keelung. Local records place Pengjia Islet Lighthouse within Keelung history. Pengjia Islet Lighthouse remains a landmark landmark in Keelung, Keelung.
 
 ## Architecture
-At 25.1654 N, 121.7312 E, Pengjia Islet Lighthouse shows landmark form. Details of Pengjia Islet Lighthouse show Sino-Western Fusion work in Keelung. Records for Pengjia Islet Lighthouse place it in Keelung, Keelung.
+Pengjia Islet Lighthouse shows 1882 (Qing landmark form in Keelung. Details of Pengjia Islet Lighthouse show Sino-Western Fusion work in Keelung. Records for Pengjia Islet Lighthouse place it in Keelung, Keelung.
 
 ## Features
 Pengjia Islet Lighthouse adds a 1882 (Qing landmark case to Keelung. Pengjia Islet Lighthouse connects Sino-Western Fusion heritage with Keelung and Keelung.

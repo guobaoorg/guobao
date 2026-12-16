@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Huilan Bridge Pavilion represents Octagonal heritage in Shiping County, Honghe Hani and Yi Autonomous Prefecture. Huilan Bridge Pavilion is part of Octagonal heritage in Honghe Hani and Yi Autonomous Prefecture. Huilan Bridge Pavilion joined the national list in 2019 near Honghe Hani and Yi Autonomous Prefecture. Huilan Bridge Pavilion remains a building landmark in Shiping County, Honghe Hani and Yi Autonomous Prefecture.
+Huilan Bridge Pavilion is a Qing building recorded in Honghe Hani and Yi Autonomous Prefecture. Huilan Bridge Pavilion is part of Octagonal heritage in Honghe Hani and Yi Autonomous Prefecture. Huilan Bridge Pavilion joined the national list in 2019 near Honghe Hani and Yi Autonomous Prefecture. Huilan Bridge Pavilion remains a building landmark in Shiping County, Honghe Hani and Yi Autonomous Prefecture.
 
 ## History
 Huilan Bridge Pavilion has Qing origins in Honghe Hani and Yi Autonomous Prefecture. Records for Huilan Bridge Pavilion place it in Shiping County, Honghe Hani and Yi Autonomous Prefecture.

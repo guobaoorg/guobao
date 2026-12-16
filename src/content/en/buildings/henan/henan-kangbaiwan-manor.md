@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Kangbaiwan Manor is a Qing building in Gongyi City, Zhengzhou City, Henan Province. Kangbaiwan Manor is part of Residence heritage in Zhengzhou City. Kangbaiwan Manor joined the national list in 2001 near Zhengzhou City. Kangbaiwan Manor lies within Henan Province at 34.7640 N, 112.9446 E. Kangbaiwan Manor remains a building landmark in Gongyi City, Zhengzhou City.
+Kangbaiwan Manor represents Residence heritage in Gongyi City, Zhengzhou City. Kangbaiwan Manor is part of Residence heritage in Zhengzhou City. Kangbaiwan Manor joined the national list in 2001 near Zhengzhou City. Kangbaiwan Manor lies in Henan Province, within Zhengzhou City and Gongyi City. Kangbaiwan Manor belongs to the Qing building heritage of Henan Province. Kangbaiwan Manor remains a building landmark in Gongyi City, Zhengzhou City.
 
 ## History
 Kangbaiwan Manor has Qing origins in Zhengzhou City. Kangbaiwan Manor keeps Residence traditions near Zhengzhou City. Local records place Kangbaiwan Manor within Gongyi City history. Kangbaiwan Manor grew alongside Zhengzhou City and Gongyi City. Kangbaiwan Manor carries Residence heritage in Gongyi City, Zhengzhou City. Records for Kangbaiwan Manor place it in Gongyi City, Zhengzhou City.

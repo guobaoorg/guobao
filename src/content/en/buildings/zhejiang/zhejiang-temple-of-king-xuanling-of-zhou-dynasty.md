@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Temple of King Xuanling of Zhou Dynasty is a Qing building in Kecheng District, Quzhou City, Zhejiang Province. Temple of King Xuanling of Zhou Dynasty is associated with Wood Carving in Kecheng District. Temple of King Xuanling of Zhou Dynasty joined the national list in 2013 near Quzhou City. Temple of King Xuanling of Zhou Dynasty and Quzhou City heritage groups share Wood Carving links.
+Temple of King Xuanling of Zhou Dynasty represents Wood Carving heritage in Kecheng District, Quzhou City. Temple of King Xuanling of Zhou Dynasty is associated with Wood Carving in Kecheng District. Temple of King Xuanling of Zhou Dynasty joined the national list in 2013 near Quzhou City. Temple of King Xuanling of Zhou Dynasty and Quzhou City heritage groups share Wood Carving links.
 
 ## History
 Records in Quzhou City document Temple of King Xuanling of Zhou Dynasty and Kecheng District history. Records for Temple of King Xuanling of Zhou Dynasty place it in Kecheng District, Quzhou City.

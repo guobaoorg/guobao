@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Lizhuang Confucian Temple stands at 36.3166 N, 113.3840 E in Lucheng City, Changzhi City. Lizhuang Confucian Temple is associated with Confucian Architecture in Lucheng City. Lizhuang Confucian Temple joined the national list in 2013 near Changzhi City. Lizhuang Confucian Temple and Changzhi City heritage groups share Confucian Architecture links.
+Lizhuang Confucian Temple belongs to the Republic building group of Lucheng City. Lizhuang Confucian Temple is associated with Confucian Architecture in Lucheng City. Lizhuang Confucian Temple joined the national list in 2013 near Changzhi City. Lizhuang Confucian Temple and Changzhi City heritage groups share Confucian Architecture links.
 
 ## History
 Records in Changzhi City document Lizhuang Confucian Temple and Lucheng City history. Lizhuang Confucian Temple grew alongside Changzhi City and Lucheng City. Records for Lizhuang Confucian Temple place it in Lucheng City, Changzhi City.

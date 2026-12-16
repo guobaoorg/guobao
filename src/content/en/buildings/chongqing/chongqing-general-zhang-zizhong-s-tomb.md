@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-General Zhang Zizhong's Tomb stands at 29.8118 N, 106.4063 E in Beibei District, Chongqing City. General Zhang Zizhong's Tomb preserves Red Tourism features in Beibei District. General Zhang Zizhong's Tomb joined the national list in 2019 near Chongqing City. General Zhang Zizhong's Tomb lies within Chongqing City at 29.8118 N, 106.4063 E.
+General Zhang Zizhong's Tomb belongs to the 1940 landmark group of Beibei District. General Zhang Zizhong's Tomb preserves Red Tourism features in Beibei District. General Zhang Zizhong's Tomb joined the national list in 2019 near Chongqing City. General Zhang Zizhong's Tomb belongs to the 1940 landmark heritage of Chongqing City.
 
 ## History
 Records in Chongqing City document General Zhang Zizhong's Tomb and Beibei District history. General Zhang Zizhong's Tomb reflects 1940 building practice in Beibei District.

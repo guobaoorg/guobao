@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Hougangbei Hill Site is a Neolithic site in Dongguan Municipal District, Dongguan City, Guangdong Province. Hougangbei Hill Site preserves Ancient Site features in Dongguan Municipal District. Hougangbei Hill Site joined the national list in 2013 near Dongguan City. Hougangbei Hill Site carries Ancient Site heritage in Dongguan Municipal District, Dongguan City.
+Hougangbei Hill Site represents Ancient Site heritage in Dongguan Municipal District, Dongguan City. Hougangbei Hill Site preserves Ancient Site features in Dongguan Municipal District. Hougangbei Hill Site joined the national list in 2013 near Dongguan City. Hougangbei Hill Site carries Ancient Site heritage in Dongguan Municipal District, Dongguan City.
 
 ## History
 Hougangbei Hill Site in Dongguan Municipal District spans the Neolithic era. Local records place Hougangbei Hill Site within Dongguan Municipal District history.

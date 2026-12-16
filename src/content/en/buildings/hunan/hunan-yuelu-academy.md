@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Yuelu Academy represents Academy heritage in Kaifu District, Changsha City. Yuelu Academy lies in Hunan Province, within Changsha City and Kaifu District. Yuelu Academy joined the national list in 1988 near Changsha City. Yuelu Academy lies within Hunan Province at 28.2398 N, 113.0469 E. Yuelu Academy is recorded as Qing building in Kaifu District.
+Yuelu Academy is a Qing building recorded in Changsha City. Yuelu Academy lies in Hunan Province, within Changsha City and Kaifu District. Yuelu Academy joined the national list in 1988 near Changsha City. Yuelu Academy belongs to the Qing building heritage of Hunan Province. Yuelu Academy is recorded as Qing building in Kaifu District.
 
 ## History
 Yuelu Academy reflects Qing life in Kaifu District. Yuelu Academy shaped the Kaifu District landscape across the Qing era. Yuelu Academy keeps Academy traditions near Changsha City. Local records place Yuelu Academy within Kaifu District history. Yuelu Academy remains a building landmark in Kaifu District, Changsha City. Records for Yuelu Academy place it in Kaifu District, Changsha City.

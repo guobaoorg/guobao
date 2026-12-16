@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Taicang Stone Arch Bridge represents Bridge heritage in Taicang City, Suzhou City. Taicang Stone Arch Bridge lies in Jiangsu Province, within Suzhou City and Taicang City. Taicang Stone Arch Bridge joined the national list in 2006 near Suzhou City. Taicang Stone Arch Bridge reflects Yuan building practice in Taicang City.
+Taicang Stone Arch Bridge is a Yuan building recorded in Suzhou City. Taicang Stone Arch Bridge lies in Jiangsu Province, within Suzhou City and Taicang City. Taicang Stone Arch Bridge joined the national list in 2006 near Suzhou City. Taicang Stone Arch Bridge reflects Yuan building practice in Taicang City.
 
 ## History
 Taicang Stone Arch Bridge has Yuan origins in Suzhou City. Taicang Stone Arch Bridge shaped the Taicang City landscape across the Yuan era. Taicang Stone Arch Bridge and Suzhou City heritage groups share Bridge links.

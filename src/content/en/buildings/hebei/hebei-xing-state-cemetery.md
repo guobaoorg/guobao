@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Xing State Cemetery stands at 37.0632 N, 114.5081 E in Qiaodong District, Xingtai City. Xing State Cemetery belongs to the Zhou tomb group of Qiaodong District. Xing State Cemetery joined the national list in 2006 near Xingtai City. Xing State Cemetery carries Tombs heritage in Qiaodong District, Xingtai City.
+Xing State Cemetery belongs to the Zhou tomb group of Qiaodong District. Xing State Cemetery is part of Tombs heritage in Xingtai City. Xing State Cemetery joined the national list in 2006 near Xingtai City. Xing State Cemetery carries Tombs heritage in Qiaodong District, Xingtai City.
 
 ## History
 Xing State Cemetery has Zhou origins in Xingtai City. Xing State Cemetery keeps Tombs traditions near Xingtai City. Xing State Cemetery is recorded as Zhou tomb in Qiaodong District.
 
 ## Architecture
-Xing State Cemetery preserves Tombs details in Xingtai City. Details of Xing State Cemetery show Tombs work in Qiaodong District.
+Xing State Cemetery preserves Tombs details in Xingtai City. Details of Xing State Cemetery show Tombs work in Qiaodong District. Xing State Cemetery belongs to the Zhou tomb heritage of Hebei Province.
 
 ## Features
 Xing State Cemetery connects Tombs practice with Qiaodong District. Study of Xing State Cemetery links Tombs with Qiaodong District history.

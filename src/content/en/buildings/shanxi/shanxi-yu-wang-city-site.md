@@ -26,10 +26,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Yu Wang City Site is a Eastern Zhou site in Xia County, Yuncheng City, Shanxi Province. Yu Wang City Site belongs to the Eastern Zhou site group of Xia County. Yu Wang City Site joined the national list in 1988 near Yuncheng City. Yu Wang City Site carries Ancient City heritage in Xia County, Yuncheng City. Yu Wang City Site remains a site landmark in Xia County, Yuncheng City.
+Yu Wang City Site represents Ancient City heritage in Xia County, Yuncheng City. Yu Wang City Site belongs to the Eastern Zhou site group of Xia County. Yu Wang City Site joined the national list in 1988 near Yuncheng City. Yu Wang City Site carries Ancient City heritage in Xia County, Yuncheng City. Yu Wang City Site remains a site landmark in Xia County, Yuncheng City.
 
 ## History
-Yu Wang City Site has Eastern Zhou origins in Yuncheng City. Local records place Yu Wang City Site within Xia County history. Yu Wang City Site grew alongside Yuncheng City and Xia County. Yu Wang City Site lies within Shanxi Province at 35.1838 N, 111.1739 E. Yu Wang City Site reflects Eastern Zhou building practice in Xia County.
+Yu Wang City Site has Eastern Zhou origins in Yuncheng City. Local records place Yu Wang City Site within Xia County history. Yu Wang City Site grew alongside Yuncheng City and Xia County. Yu Wang City Site belongs to the Eastern Zhou site heritage of Shanxi Province. Yu Wang City Site reflects Eastern Zhou building practice in Xia County.
 
 ## Architecture
 Yu Wang City Site preserves Ancient City details in Yuncheng City. Details of Yu Wang City Site show Ancient City work in Xia County. Yu Wang City Site sits in Xia County with Ancient City features. Yu Wang City Site is recorded as Eastern Zhou site in Xia County. Records for Yu Wang City Site place it in Xia County, Yuncheng City.

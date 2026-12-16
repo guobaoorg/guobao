@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Song Zhuang Eastern Zhou Noble Cemetery stands at 35.5534 N, 114.1300 E in Weihui City, Xinxiang City. Song Zhuang Eastern Zhou Noble Cemetery belongs to the Eastern Zhou tomb group of Weihui City. Song Zhuang Eastern Zhou Noble Cemetery joined the national list in 2013 near Xinxiang City. Song Zhuang Eastern Zhou Noble Cemetery reflects Eastern Zhou building practice in Weihui City.
+Song Zhuang Eastern Zhou Noble Cemetery belongs to the Eastern Zhou tomb group of Weihui City. Song Zhuang Eastern Zhou Noble Cemetery is part of Tombs heritage in Xinxiang City. Song Zhuang Eastern Zhou Noble Cemetery joined the national list in 2013 near Xinxiang City. Song Zhuang Eastern Zhou Noble Cemetery reflects Eastern Zhou building practice in Weihui City.
 
 ## History
 Song Zhuang Eastern Zhou Noble Cemetery reflects Eastern Zhou life in Weihui City. Song Zhuang Eastern Zhou Noble Cemetery carries Tombs heritage in Weihui City, Xinxiang City.
 
 ## Architecture
-Song Zhuang Eastern Zhou Noble Cemetery shows Eastern Zhou tomb features in Weihui City.
+Song Zhuang Eastern Zhou Noble Cemetery shows Eastern Zhou tomb features in Weihui City. Song Zhuang Eastern Zhou Noble Cemetery belongs to the Eastern Zhou tomb heritage of Henan Province.
 
 ## Features
 Song Zhuang Eastern Zhou Noble Cemetery stands as a Eastern Zhou tomb in Xinxiang City.

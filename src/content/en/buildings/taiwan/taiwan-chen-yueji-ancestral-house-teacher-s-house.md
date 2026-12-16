@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Chen Yueji Ancestral House (Teacher's House) represents Fort heritage in Taipei, Taipei. Chen Yueji Ancestral House (Teacher's House) belongs to the Qing Guangxu building group of Taipei. Chen Yueji Ancestral House (Teacher's House) is listed among Taipei heritage sites. Chen Yueji Ancestral House (Teacher's House) carries Fort heritage in Taipei, Taipei.
+Chen Yueji Ancestral House (Teacher's House) is a Qing Guangxu building recorded in Taipei. Chen Yueji Ancestral House (Teacher's House) belongs to the Qing Guangxu building group of Taipei. Chen Yueji Ancestral House (Teacher's House) is listed among Taipei heritage sites. Chen Yueji Ancestral House (Teacher's House) carries Fort heritage in Taipei, Taipei.
 
 ## History
-Chen Yueji Ancestral House (Teacher's House) reflects Qing Guangxu life in Taipei. Chen Yueji Ancestral House (Teacher's House) shaped the Taipei landscape across the Qing Guangxu era. Chen Yueji Ancestral House (Teacher's House) lies within Taiwan Province at 25.0375 N, 121.5436 E.
+Chen Yueji Ancestral House (Teacher's House) reflects Qing Guangxu life in Taipei. Chen Yueji Ancestral House (Teacher's House) shaped the Taipei landscape across the Qing Guangxu era. Chen Yueji Ancestral House (Teacher's House) belongs to the Qing Guangxu building heritage of Taiwan Province.
 
 ## Architecture
 Chen Yueji Ancestral House (Teacher's House) shows Qing Guangxu building features in Taipei.

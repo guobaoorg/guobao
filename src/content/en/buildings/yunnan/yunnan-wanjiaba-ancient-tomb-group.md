@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wanjiaba Ancient Tomb Group is located at 25.0145 N, 101.5590 E in Chuxiong City, Chuxiong Yi Autonomous Prefecture, Yunnan Province. Wanjiaba Ancient Tomb Group lies in Yunnan Province, within Chuxiong Yi Autonomous Prefecture and Chuxiong City. Wanjiaba Ancient Tomb Group joined the national list in 2013 near Chuxiong Yi Autonomous Prefecture. Wanjiaba Ancient Tomb Group carries Bronze Culture heritage in Chuxiong City, Chuxiong Yi Autonomous Prefecture.
+Wanjiaba Ancient Tomb Group is a Zhou tomb in Chuxiong City, Chuxiong Yi Autonomous Prefecture, Yunnan Province. Wanjiaba Ancient Tomb Group lies in Yunnan Province, within Chuxiong Yi Autonomous Prefecture and Chuxiong City. Wanjiaba Ancient Tomb Group joined the national list in 2013 near Chuxiong Yi Autonomous Prefecture. Wanjiaba Ancient Tomb Group carries Bronze Culture heritage in Chuxiong City, Chuxiong Yi Autonomous Prefecture.
 
 ## History
 Wanjiaba Ancient Tomb Group reflects Zhou life in Chuxiong City. Wanjiaba Ancient Tomb Group keeps Bronze Culture traditions near Chuxiong Yi Autonomous Prefecture.

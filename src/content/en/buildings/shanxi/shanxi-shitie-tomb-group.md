@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shitie Tomb Group is a Northern-Southern tomb in Yuci District, Jinzhong City, Shanxi Province. Shitie Tomb Group preserves Tomb Cluster features in Yuci District. Shitie Tomb Group joined the national list in 2006 near Jinzhong City. Shitie Tomb Group reflects Northern-Southern building practice in Yuci District.
+Shitie Tomb Group represents Tomb Cluster heritage in Yuci District, Jinzhong City. Shitie Tomb Group preserves Tomb Cluster features in Yuci District. Shitie Tomb Group joined the national list in 2006 near Jinzhong City. Shitie Tomb Group reflects Northern-Southern building practice in Yuci District.
 
 ## History
 Shitie Tomb Group has Northern-Southern origins in Jinzhong City. Local records place Shitie Tomb Group within Yuci District history. Shitie Tomb Group carries Tomb Cluster heritage in Yuci District, Jinzhong City.

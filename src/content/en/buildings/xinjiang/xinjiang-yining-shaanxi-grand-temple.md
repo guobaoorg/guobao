@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Yining Shaanxi Grand Temple represents Ethnic Minorities heritage in Yining City, Ili Kazakh Autonomous Prefecture. Yining Shaanxi Grand Temple preserves Ethnic Minorities features in Yining City. Yining Shaanxi Grand Temple joined the national list in 2013 near Ili Kazakh Autonomous Prefecture. Yining Shaanxi Grand Temple reflects Qing building practice in Yining City.
+Yining Shaanxi Grand Temple is a Qing building recorded in Ili Kazakh Autonomous Prefecture. Yining Shaanxi Grand Temple preserves Ethnic Minorities features in Yining City. Yining Shaanxi Grand Temple joined the national list in 2013 near Ili Kazakh Autonomous Prefecture. Yining Shaanxi Grand Temple reflects Qing building practice in Yining City.
 
 ## History
-Records in Ili Kazakh Autonomous Prefecture document Yining Shaanxi Grand Temple and Yining City history.
+Records in Ili Kazakh Autonomous Prefecture document Yining Shaanxi Grand Temple and Yining City history. Records for Yining Shaanxi Grand Temple place it in Yining City, Ili Kazakh Autonomous Prefecture.
 
 ## Architecture
 Yining Shaanxi Grand Temple retains Ethnic Minorities features near Yining City. Details of Yining Shaanxi Grand Temple show Ethnic Minorities work in Yining City.

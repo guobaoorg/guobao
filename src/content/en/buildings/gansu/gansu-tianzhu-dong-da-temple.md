@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Tianzhu Dong Da Temple is a Qing building in Tianzhu Tibetan Autonomous County, Wuwei City, Gansu Province. Tianzhu Dong Da Temple is associated with Gable and in Tianzhu Tibetan Autonomous County. Tianzhu Dong Da Temple joined the national list in 2019 near Wuwei City. Tianzhu Dong Da Temple reflects Qing building practice in Tianzhu Tibetan Autonomous County.
+Tianzhu Dong Da Temple represents Gable and heritage in Tianzhu Tibetan Autonomous County, Wuwei City. Tianzhu Dong Da Temple is associated with Gable and in Tianzhu Tibetan Autonomous County. Tianzhu Dong Da Temple joined the national list in 2019 near Wuwei City. Tianzhu Dong Da Temple reflects Qing building practice in Tianzhu Tibetan Autonomous County.
 
 ## History
-Tianzhu Dong Da Temple reflects Qing life in Tianzhu Tibetan Autonomous County. Local records place Tianzhu Dong Da Temple within Tianzhu Tibetan Autonomous County history.
+Tianzhu Dong Da Temple reflects Qing life in Tianzhu Tibetan Autonomous County. Local records place Tianzhu Dong Da Temple within Tianzhu Tibetan Autonomous County history. Tianzhu Dong Da Temple is recorded as Qing building in Tianzhu Tibetan Autonomous County.
 
 ## Architecture
 Tianzhu Dong Da Temple retains Gable and features near Tianzhu Tibetan Autonomous County.

@@ -31,7 +31,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Political Department of the Military Commission of the Nationalist Government is a 1937—1946 landmark in Qijiang District, Chongqing City, Chongqing City. Former Site of the Political Department of the Military Commission of the Nationalist Government belongs to the 1937—1946 landmark group of Qijiang District. Former Site of the Political Department of the Military Commission of the Nationalist Government joined the national list in 2013 near Chongqing City.
+Former Site of the Political Department of the Military Commission of the Nationalist Government represents Revolutionary Site heritage in Qijiang District, Chongqing City. Former Site of the Political Department of the Military Commission of the Nationalist Government belongs to the 1937—1946 landmark group of Qijiang District. Former Site of the Political Department of the Military Commission of the Nationalist Government joined the national list in 2013 near Chongqing City.
 
 ## History
 Former Site of the Political Department of the Military Commission of the Nationalist Government has 1937—1946 origins in Chongqing City.

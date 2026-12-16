@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Former Site of Hongan Qiliping Revolutionary is located at 31.2863 N, 114.6166 E in Hong'an County, Huanggang City, Hubei Province. Former Site of Hongan Qiliping Revolutionary is associated with Revolutionary Site in Hong'an County. Former Site of Hongan Qiliping Revolutionary joined the national list in 1988 near Huanggang City. Former Site of Hongan Qiliping Revolutionary is recorded as 1927－1934 landmark in Hong'an County.
+Former Site of Hongan Qiliping Revolutionary is a 1927－1934 landmark in Hong'an County, Huanggang City, Hubei Province. Former Site of Hongan Qiliping Revolutionary is associated with Revolutionary Site in Hong'an County. Former Site of Hongan Qiliping Revolutionary joined the national list in 1988 near Huanggang City. Former Site of Hongan Qiliping Revolutionary is recorded as 1927－1934 landmark in Hong'an County. Former Site of Hongan Qiliping Revolutionary reflects 1927－1934 building practice in Hong'an County.
 
 ## History
 Archives in Huanggang City link Former Site of Hongan Qiliping Revolutionary to Hong'an County. Local records place Former Site of Hongan Qiliping Revolutionary within Hong'an County history. Former Site of Hongan Qiliping Revolutionary grew alongside Huanggang City and Hong'an County. Records for Former Site of Hongan Qiliping Revolutionary place it in Hong'an County, Huanggang City.

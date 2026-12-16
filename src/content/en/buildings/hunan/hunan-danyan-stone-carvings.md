@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Danyan Stone Carvings stands at 26.2254 N, 111.6259 E in Lingling District, Yongzhou City. Danyan Stone Carvings lies in Hunan Province, within Yongzhou City and Lingling District. Danyan Stone Carvings joined the national list in 2013 near Yongzhou City. Danyan Stone Carvings reflects Republic building practice in Lingling District.
+Danyan Stone Carvings belongs to the Republic grotto group of Lingling District. Danyan Stone Carvings lies in Hunan Province, within Yongzhou City and Lingling District. Danyan Stone Carvings joined the national list in 2013 near Yongzhou City. Danyan Stone Carvings reflects Republic building practice in Lingling District.
 
 ## History
 Danyan Stone Carvings in Lingling District spans the Republic era. Danyan Stone Carvings shaped the Lingling District landscape across the Republic era. Danyan Stone Carvings carries Cliff Inscriptions heritage in Lingling District, Yongzhou City.

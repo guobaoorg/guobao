@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Luce Memorial Chapel stands at 24.1210 N, 120.6689 E in Taichung, Taichung. Luce Memorial Chapel is part of Military Site heritage in Taichung. Luce Memorial Chapel is listed among Taichung heritage sites. Luce Memorial Chapel lies within Taiwan Province at 24.1210 N, 120.6689 E.
+Luce Memorial Chapel belongs to the Qing Daoguang landmark group of Taichung. Luce Memorial Chapel is part of Military Site heritage in Taichung. Luce Memorial Chapel is listed among Taichung heritage sites. Luce Memorial Chapel belongs to the Qing Daoguang landmark heritage of Taiwan Province.
 
 ## History
 Luce Memorial Chapel has Qing Daoguang origins in Taichung. Luce Memorial Chapel shaped the Taichung landscape across the Qing Daoguang era. Records for Luce Memorial Chapel place it in Taichung, Taichung.
 
 ## Architecture
-Luce Memorial Chapel preserves Military Site details in Taichung. Luce Memorial Chapel combines Military Site with Qing Daoguang landmark work in Taichung. Luce Memorial Chapel reflects Qing Daoguang building practice in Taichung.
+Luce Memorial Chapel preserves Military Site details in Taichung. Luce Memorial Chapel combines Military Site with Qing Daoguang landmark work in Taichung.
 
 ## Features
 Luce Memorial Chapel connects Military Site practice with Taichung. Study of Luce Memorial Chapel links Military Site with Taichung history.

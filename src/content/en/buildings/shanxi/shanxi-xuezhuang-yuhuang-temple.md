@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xuezhuang Yuhuang Temple represents Moon Terrace heritage in Zezhou County, Jincheng City. Xuezhuang Yuhuang Temple is part of Moon Terrace heritage in Jincheng City. Xuezhuang Yuhuang Temple joined the national list in 2013 near Jincheng City. Xuezhuang Yuhuang Temple is recorded as Yuan-Qing building in Zezhou County.
+Xuezhuang Yuhuang Temple is a Yuan-Qing building recorded in Jincheng City. Xuezhuang Yuhuang Temple is part of Moon Terrace heritage in Jincheng City. Xuezhuang Yuhuang Temple joined the national list in 2013 near Jincheng City. Xuezhuang Yuhuang Temple is recorded as Yuan-Qing building in Zezhou County.
 
 ## History
 Xuezhuang Yuhuang Temple has Yuan-Qing origins in Jincheng City. Xuezhuang Yuhuang Temple keeps Moon Terrace traditions near Jincheng City. Xuezhuang Yuhuang Temple and Jincheng City heritage groups share Moon Terrace links.

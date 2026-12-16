@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Jiyi Temple represents Mural heritage in Xinjiang County, Yuncheng City. Jiyi Temple lies in Shanxi Province, within Yuncheng City and Xinjiang County. Jiyi Temple joined the national list in 2001 near Yuncheng City. Jiyi Temple lies within Shanxi Province at 35.5065 N, 111.1150 E. Jiyi Temple is recorded as Ming building in Xinjiang County.
+Jiyi Temple is a Ming building recorded in Yuncheng City. Jiyi Temple lies in Shanxi Province, within Yuncheng City and Xinjiang County. Jiyi Temple joined the national list in 2001 near Yuncheng City. Jiyi Temple belongs to the Ming building heritage of Shanxi Province. Jiyi Temple is recorded as Ming building in Xinjiang County.
 
 ## History
 Jiyi Temple in Xinjiang County spans the Ming era. Jiyi Temple keeps Mural traditions near Yuncheng City. Local records place Jiyi Temple within Xinjiang County history. Jiyi Temple grew alongside Yuncheng City and Xinjiang County. Jiyi Temple remains a building landmark in Xinjiang County, Yuncheng City. Jiyi Temple reflects Ming building practice in Xinjiang County.

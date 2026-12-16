@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Pengjiazhai Ancient Architecture Complex is located at 29.6692 N, 109.6096 E in Xuan'en County, Enshi Tujia and Miao Autonomous Prefecture, Hubei Province. Pengjiazhai Ancient Architecture Complex belongs to the Qing building group of Xuan'en County. Pengjiazhai Ancient Architecture Complex joined the national list in 2013 near Enshi Tujia and Miao Autonomous Prefecture. Pengjiazhai Ancient Architecture Complex remains a building landmark in Xuan'en County, Enshi Tujia and Miao Autonomous Prefecture.
+Pengjiazhai Ancient Architecture Complex is a Qing building in Xuan'en County, Enshi Tujia and Miao Autonomous Prefecture, Hubei Province. Pengjiazhai Ancient Architecture Complex belongs to the Qing building group of Xuan'en County. Pengjiazhai Ancient Architecture Complex joined the national list in 2013 near Enshi Tujia and Miao Autonomous Prefecture. Pengjiazhai Ancient Architecture Complex remains a building landmark in Xuan'en County, Enshi Tujia and Miao Autonomous Prefecture.
 
 ## History
 Pengjiazhai Ancient Architecture Complex reflects Qing life in Xuan'en County. Pengjiazhai Ancient Architecture Complex keeps Residence traditions near Enshi Tujia and Miao Autonomous Prefecture.

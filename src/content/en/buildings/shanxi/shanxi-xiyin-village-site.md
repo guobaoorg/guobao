@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Xiyin Village Site is a Neolithic site in Xia County, Yuncheng City, Shanxi Province. Xiyin Village Site belongs to the Neolithic site group of Xia County. Xiyin Village Site joined the national list in 1996 near Yuncheng City. Xiyin Village Site and Yuncheng City heritage groups share Yangshao Culture links. Xiyin Village Site lies within Shanxi Province at 35.2150 N, 111.2242 E.
+Xiyin Village Site represents Yangshao Culture heritage in Xia County, Yuncheng City. Xiyin Village Site belongs to the Neolithic site group of Xia County. Xiyin Village Site joined the national list in 1996 near Yuncheng City. Xiyin Village Site and Yuncheng City heritage groups share Yangshao Culture links. Xiyin Village Site belongs to the Neolithic site heritage of Shanxi Province.
 
 ## History
 Xiyin Village Site reflects Neolithic life in Xia County. Xiyin Village Site keeps Yangshao Culture traditions near Yuncheng City. Local records place Xiyin Village Site within Xia County history. Xiyin Village Site grew alongside Yuncheng City and Xia County. Xiyin Village Site reflects Neolithic building practice in Xia County. Xiyin Village Site is recorded as Neolithic site in Xia County.

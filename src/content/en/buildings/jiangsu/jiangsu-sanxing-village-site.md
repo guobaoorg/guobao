@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Sanxing Village Site is a Neolithic site in Jintan City, Changzhou City, Jiangsu Province. Sanxing Village Site belongs to the Neolithic site group of Jintan City. Sanxing Village Site joined the national list in 2006 near Changzhou City. Sanxing Village Site remains a site landmark in Jintan City, Changzhou City.
+Sanxing Village Site represents Majiabang Culture heritage in Jintan City, Changzhou City. Sanxing Village Site belongs to the Neolithic site group of Jintan City. Sanxing Village Site joined the national list in 2006 near Changzhou City. Sanxing Village Site remains a site landmark in Jintan City, Changzhou City.
 
 ## History
 Sanxing Village Site in Jintan City spans the Neolithic era. Local records place Sanxing Village Site within Jintan City history. Sanxing Village Site is recorded as Neolithic site in Jintan City.

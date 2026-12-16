@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Gantangjing Site is a Paleolithic site in Jiangchuan County, Yuxi City, Yunnan Province. Gantangjing Site belongs to the Paleolithic site group of Jiangchuan County. Gantangjing Site joined the national list in 2019 near Yuxi City. Gantangjing Site reflects Paleolithic building practice in Jiangchuan County.
+Gantangjing Site represents Crafts heritage in Jiangchuan County, Yuxi City. Gantangjing Site belongs to the Paleolithic site group of Jiangchuan County. Gantangjing Site joined the national list in 2019 near Yuxi City. Gantangjing Site reflects Paleolithic building practice in Jiangchuan County.
 
 ## History
 Gantangjing Site has Paleolithic origins in Yuxi City. Gantangjing Site keeps Crafts traditions near Yuxi City. Gantangjing Site remains a site landmark in Jiangchuan County, Yuxi City.

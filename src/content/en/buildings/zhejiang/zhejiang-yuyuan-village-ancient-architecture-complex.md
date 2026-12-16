@@ -26,10 +26,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Yuyuan Village Ancient Architecture Complex is located at 28.7704 N, 119.6637 E in Wuyi County, Jinhua City, Zhejiang Province. Yuyuan Village Ancient Architecture Complex is part of Ancient Village heritage in Jinhua City. Yuyuan Village Ancient Architecture Complex joined the national list in 2001 near Jinhua City. Yuyuan Village Ancient Architecture Complex carries Ancient Village heritage in Wuyi County, Jinhua City. Yuyuan Village Ancient Architecture Complex and Jinhua City heritage groups share Ancient Village links.
+Yuyuan Village Ancient Architecture Complex is a Yuan-Qing building in Wuyi County, Jinhua City, Zhejiang Province. Yuyuan Village Ancient Architecture Complex is part of Ancient Village heritage in Jinhua City. Yuyuan Village Ancient Architecture Complex joined the national list in 2001 near Jinhua City. Yuyuan Village Ancient Architecture Complex carries Ancient Village heritage in Wuyi County, Jinhua City. Yuyuan Village Ancient Architecture Complex and Jinhua City heritage groups share Ancient Village links.
 
 ## History
-Records in Jinhua City document Yuyuan Village Ancient Architecture Complex and Wuyi County history. Yuyuan Village Ancient Architecture Complex shaped the Wuyi County landscape across the Yuan-Qing era. Yuyuan Village Ancient Architecture Complex keeps Ancient Village traditions near Jinhua City. Records for Yuyuan Village Ancient Architecture Complex place it in Wuyi County, Jinhua City. Yuyuan Village Ancient Architecture Complex lies within Zhejiang Province at 28.7704 N, 119.6637 E.
+Records in Jinhua City document Yuyuan Village Ancient Architecture Complex and Wuyi County history. Yuyuan Village Ancient Architecture Complex shaped the Wuyi County landscape across the Yuan-Qing era. Yuyuan Village Ancient Architecture Complex keeps Ancient Village traditions near Jinhua City. Records for Yuyuan Village Ancient Architecture Complex place it in Wuyi County, Jinhua City. Yuyuan Village Ancient Architecture Complex belongs to the Yuan-Qing building heritage of Zhejiang Province.
 
 ## Architecture
 Yuyuan Village Ancient Architecture Complex preserves Ancient Village details in Jinhua City. Yuyuan Village Ancient Architecture Complex combines Ancient Village with Yuan-Qing building work in Wuyi County. Yuyuan Village Ancient Architecture Complex reflects Yuan-Qing craft in Jinhua City and Wuyi County. Yuyuan Village Ancient Architecture Complex is recorded as Yuan-Qing building in Wuyi County.

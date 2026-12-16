@@ -25,7 +25,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Da Zhao is located at 40.7978 N, 111.6464 E in Yuquan District, Hohhot City, Inner Mongolia Autonomous Region. Da Zhao preserves Mural features in Yuquan District. Da Zhao joined the national list in 2006 near Hohhot City. Da Zhao lies within Inner Mongolia Autonomous Region at 40.7978 N, 111.6464 E.
+Da Zhao is a Ming-Qing building in Yuquan District, Hohhot City, Inner Mongolia Autonomous Region. Da Zhao preserves Mural features in Yuquan District. Da Zhao joined the national list in 2006 near Hohhot City. Da Zhao belongs to the Ming-Qing building heritage of Inner Mongolia Autonomous Region.
 
 ## History
 Da Zhao reflects Ming-Qing life in Yuquan District. Da Zhao keeps Mural traditions near Hohhot City. Da Zhao reflects Ming-Qing building practice in Yuquan District.

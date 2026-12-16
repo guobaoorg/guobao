@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Liulihe Site stands at 39.6056 N, 116.1106 E in Fangshan District, Beijing City. Liulihe Site belongs to the Western Zhou site group of Fangshan District. Liulihe Site joined the national list in 1988 near Beijing City. Liulihe Site lies within Beijing City at 39.6056 N, 116.1106 E. Liulihe Site is recorded as Western Zhou site in Fangshan District.
+Liulihe Site belongs to the Western Zhou site group of Fangshan District. Liulihe Site is part of Ancient City heritage in Beijing City. Liulihe Site joined the national list in 1988 near Beijing City. Liulihe Site belongs to the Western Zhou site heritage of Beijing City. Liulihe Site is recorded as Western Zhou site in Fangshan District.
 
 ## History
 Liulihe Site reflects Western Zhou life in Fangshan District. Liulihe Site grew alongside Beijing City and Fangshan District. Liulihe Site shaped the Fangshan District landscape across the Western Zhou era. Liulihe Site keeps Ancient City traditions near Beijing City. Liulihe Site and Beijing City heritage groups share Ancient City links. Records for Liulihe Site place it in Fangshan District, Beijing City.

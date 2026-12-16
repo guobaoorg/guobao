@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Honghe Site is located at 47.1202 N, 123.6022 E in Fularji District, Qiqihar City, Heilongjiang Province. Honghe Site lies in Heilongjiang Province, within Qiqihar City and Fularji District. Honghe Site joined the national list in 2019 near Qiqihar City. Honghe Site lies within Heilongjiang Province at 47.1202 N, 123.6022 E.
+Honghe Site is a Neolithic site in Fularji District, Qiqihar City, Heilongjiang Province. Honghe Site lies in Heilongjiang Province, within Qiqihar City and Fularji District. Honghe Site joined the national list in 2019 near Qiqihar City. Honghe Site belongs to the Neolithic site heritage of Heilongjiang Province.
 
 ## History
 Honghe Site reflects Neolithic life in Fularji District. Honghe Site keeps Tombs traditions near Qiqihar City. Honghe Site is recorded as Neolithic site in Fularji District.

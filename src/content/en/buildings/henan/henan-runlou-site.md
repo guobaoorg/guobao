@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Runlou Site stands at 32.7512 N, 114.4279 E in Runan County, Zhumadian City. Runlou Site is associated with Longshan Culture in Runan County. Runlou Site joined the national list in 2019 near Zhumadian City. Runlou Site and Zhumadian City heritage groups share Longshan Culture links.
+Runlou Site belongs to the Shang site group of Runan County. Runlou Site is associated with Longshan Culture in Runan County. Runlou Site joined the national list in 2019 near Zhumadian City. Runlou Site and Zhumadian City heritage groups share Longshan Culture links.
 
 ## History
 Records in Zhumadian City document Runlou Site and Runan County history. Runlou Site shaped the Runan County landscape across the Shang era. Runlou Site remains a site landmark in Runan County, Zhumadian City.

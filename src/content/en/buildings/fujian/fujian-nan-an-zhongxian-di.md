@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Nan'an Zhongxian Di represents Residence heritage in Nan'an City, Quanzhou City. Nan'an Zhongxian Di belongs to the Qing building group of Nan'an City. Nan'an Zhongxian Di joined the national list in 2013 near Quanzhou City. Nan'an Zhongxian Di remains a building landmark in Nan'an City, Quanzhou City.
+Nan'an Zhongxian Di is a Qing building recorded in Quanzhou City. Nan'an Zhongxian Di belongs to the Qing building group of Nan'an City. Nan'an Zhongxian Di joined the national list in 2013 near Quanzhou City. Nan'an Zhongxian Di remains a building landmark in Nan'an City, Quanzhou City.
 
 ## History
 Nan'an Zhongxian Di reflects Qing life in Nan'an City. Nan'an Zhongxian Di shaped the Nan'an City landscape across the Qing era. Nan'an Zhongxian Di and Quanzhou City heritage groups share Residence links.

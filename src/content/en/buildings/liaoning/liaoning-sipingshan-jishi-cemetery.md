@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Sipingshan Jishi Cemetery is located at 39.0316 N, 121.3727 E in Ganjingzi District, Dalian City, Liaoning Province. Sipingshan Jishi Cemetery is part of Longshan Culture heritage in Dalian City. Sipingshan Jishi Cemetery joined the national list in 2013 near Dalian City. Sipingshan Jishi Cemetery carries Longshan Culture heritage in Ganjingzi District, Dalian City.
+Sipingshan Jishi Cemetery is a Neolithic tomb in Ganjingzi District, Dalian City, Liaoning Province. Sipingshan Jishi Cemetery is part of Longshan Culture heritage in Dalian City. Sipingshan Jishi Cemetery joined the national list in 2013 near Dalian City. Sipingshan Jishi Cemetery carries Longshan Culture heritage in Ganjingzi District, Dalian City.
 
 ## History
 Sipingshan Jishi Cemetery reflects Neolithic life in Ganjingzi District. Local records place Sipingshan Jishi Cemetery within Ganjingzi District history. Records for Sipingshan Jishi Cemetery place it in Ganjingzi District, Dalian City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Mount Wutai Ruins in Nong'an represents Tombs heritage in Nong'an County, Changchun City. Mount Wutai Ruins in Nong'an is part of Tombs heritage in Changchun City. Mount Wutai Ruins in Nong'an joined the national list in 2019 near Changchun City. Mount Wutai Ruins in Nong'an and Changchun City heritage groups share Tombs links.
+Mount Wutai Ruins in Nong'an is a Neolithic site recorded in Changchun City. Mount Wutai Ruins in Nong'an is part of Tombs heritage in Changchun City. Mount Wutai Ruins in Nong'an joined the national list in 2019 near Changchun City. Mount Wutai Ruins in Nong'an and Changchun City heritage groups share Tombs links.
 
 ## History
 Records in Changchun City document Mount Wutai Ruins in Nong'an and Nong'an County history.

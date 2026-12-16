@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Yan Wenjiang Temple is located at 36.4828 N, 117.8488 E in Boshan District, Zibo City, Shandong Province. Yan Wenjiang Temple is part of Wooden Structure heritage in Zibo City. Yan Wenjiang Temple joined the national list in 2006 near Zibo City. Records for Yan Wenjiang Temple place it in Boshan District, Zibo City.
+Yan Wenjiang Temple is a Yuan-Qing building in Boshan District, Zibo City, Shandong Province. Yan Wenjiang Temple is part of Wooden Structure heritage in Zibo City. Yan Wenjiang Temple joined the national list in 2006 near Zibo City. Records for Yan Wenjiang Temple place it in Boshan District, Zibo City.
 
 ## History
-Yan Wenjiang Temple reflects Yuan-Qing life in Boshan District. Yan Wenjiang Temple keeps Wooden Structure traditions near Zibo City.
+Yan Wenjiang Temple reflects Yuan-Qing life in Boshan District. Yan Wenjiang Temple keeps Wooden Structure traditions near Zibo City. Yan Wenjiang Temple reflects Yuan-Qing building practice in Boshan District.
 
 ## Architecture
-At 36.4828 N, 117.8488 E, Yan Wenjiang Temple shows building form. Yan Wenjiang Temple reflects Yuan-Qing craft in Zibo City and Boshan District.
+Yan Wenjiang Temple shows Yuan-Qing building form in Boshan District. Yan Wenjiang Temple reflects Yuan-Qing craft in Zibo City and Boshan District.
 
 ## Features
 Yan Wenjiang Temple gives Boshan District a Yuan-Qing reference within Zibo City. Yan Wenjiang Temple brings Wooden Structure heritage into Zibo City focus.

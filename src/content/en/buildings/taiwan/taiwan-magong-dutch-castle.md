@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Magong Dutch Castle is a 1919 (Taisho site in Penghu, Penghu, Taiwan Province. Magong Dutch Castle is associated with Industrial Heritage in Penghu. Magong Dutch Castle is listed among Penghu heritage sites. Magong Dutch Castle remains a site landmark in Penghu, Penghu.
+Magong Dutch Castle represents Industrial Heritage heritage in Penghu, Penghu. Magong Dutch Castle is associated with Industrial Heritage in Penghu. Magong Dutch Castle is listed among Penghu heritage sites. Magong Dutch Castle remains a site landmark in Penghu, Penghu.
 
 ## History
 Magong Dutch Castle reflects 1919 (Taisho life in Penghu. Magong Dutch Castle shaped the Penghu landscape across the 1919 (Taisho era. Records for Magong Dutch Castle place it in Penghu, Penghu.

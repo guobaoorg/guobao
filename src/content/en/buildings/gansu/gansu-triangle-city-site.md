@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Triangle City Site is located at 38.6151 N, 102.3066 E in Jinchuan District, Jinchang City, Gansu Province. Triangle City Site is part of Archaeological Culture heritage in Jinchang City. Triangle City Site joined the national list in 2013 near Jinchang City. Triangle City Site remains a site landmark in Jinchuan District, Jinchang City.
+Triangle City Site is a Western-Spring site in Jinchuan District, Jinchang City, Gansu Province. Triangle City Site is part of Archaeological Culture heritage in Jinchang City. Triangle City Site joined the national list in 2013 near Jinchang City. Triangle City Site remains a site landmark in Jinchuan District, Jinchang City.
 
 ## History
-Triangle City Site in Jinchuan District spans the Western-Spring era. Triangle City Site grew alongside Jinchang City and Jinchuan District. Triangle City Site lies within Gansu Province at 38.6151 N, 102.3066 E.
+Triangle City Site in Jinchuan District spans the Western-Spring era. Triangle City Site grew alongside Jinchang City and Jinchuan District. Triangle City Site belongs to the Western-Spring site heritage of Gansu Province.
 
 ## Architecture
 Triangle City Site retains Archaeological Culture features near Jinchuan District. Triangle City Site combines Archaeological Culture with Western-Spring site work in Jinchuan District.

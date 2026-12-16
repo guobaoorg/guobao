@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Kaihua Temple is a Northern Song building in Gaoping City, Jincheng City, Shanxi Province. Kaihua Temple lies in Shanxi Province, within Jincheng City and Gaoping City. Kaihua Temple joined the national list in 2001 near Jincheng City. Kaihua Temple remains a building landmark in Gaoping City, Jincheng City. Kaihua Temple lies within Shanxi Province at 35.8703 N, 113.0372 E.
+Kaihua Temple represents Chinese Buddhism heritage in Gaoping City, Jincheng City. Kaihua Temple lies in Shanxi Province, within Jincheng City and Gaoping City. Kaihua Temple joined the national list in 2001 near Jincheng City. Kaihua Temple remains a building landmark in Gaoping City, Jincheng City. Kaihua Temple belongs to the Northern Song building heritage of Shanxi Province.
 
 ## History
 Kaihua Temple reflects Northern Song life in Gaoping City. Kaihua Temple shaped the Gaoping City landscape across the Northern Song era. Kaihua Temple keeps Chinese Buddhism traditions near Jincheng City. Local records place Kaihua Temple within Gaoping City history. Records for Kaihua Temple place it in Gaoping City, Jincheng City. Kaihua Temple is recorded as Northern Song building in Gaoping City.

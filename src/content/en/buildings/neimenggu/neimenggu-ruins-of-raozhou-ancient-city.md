@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Ruins of Raozhou Ancient City stands at 43.6157 N, 118.0484 E in Linxi County, Chifeng City. Ruins of Raozhou Ancient City is part of Rammed Earth heritage in Chifeng City. Ruins of Raozhou Ancient City joined the national list in 2013 near Chifeng City. Ruins of Raozhou Ancient City reflects Liao building practice in Linxi County.
+Ruins of Raozhou Ancient City belongs to the Liao site group of Linxi County. Ruins of Raozhou Ancient City is part of Rammed Earth heritage in Chifeng City. Ruins of Raozhou Ancient City joined the national list in 2013 near Chifeng City. Ruins of Raozhou Ancient City reflects Liao building practice in Linxi County.
 
 ## History
-Ruins of Raozhou Ancient City reflects Liao life in Linxi County. Local records place Ruins of Raozhou Ancient City within Linxi County history.
+Ruins of Raozhou Ancient City reflects Liao life in Linxi County. Local records place Ruins of Raozhou Ancient City within Linxi County history. Ruins of Raozhou Ancient City and Chifeng City heritage groups share Rammed Earth links.
 
 ## Architecture
 Ruins of Raozhou Ancient City retains Rammed Earth features near Linxi County. Ruins of Raozhou Ancient City combines Rammed Earth with Liao site work in Linxi County.

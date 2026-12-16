@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Bao'an Ancient Tuntian Fort Ancient Architecture Complex is located at 35.5165 N, 102.0164 E in Tongren County, Huangnan Tibetan Autonomous Prefecture, Qinghai Province. Bao'an Ancient Tuntian Fort Ancient Architecture Complex belongs to the Ming-Qing building group of Tongren County. Bao'an Ancient Tuntian Fort Ancient Architecture Complex joined the national list in 2013 near Huangnan Tibetan Autonomous Prefecture. Bao'an Ancient Tuntian Fort Ancient Architecture Complex is recorded as Ming-Qing building in Tongren County.
+Bao'an Ancient Tuntian Fort Ancient Architecture Complex is a Ming-Qing building in Tongren County, Huangnan Tibetan Autonomous Prefecture, Qinghai Province. Bao'an Ancient Tuntian Fort Ancient Architecture Complex belongs to the Ming-Qing building group of Tongren County. Bao'an Ancient Tuntian Fort Ancient Architecture Complex joined the national list in 2013 near Huangnan Tibetan Autonomous Prefecture. Bao'an Ancient Tuntian Fort Ancient Architecture Complex is recorded as Ming-Qing building in Tongren County.
 
 ## History
 Records in Huangnan Tibetan Autonomous Prefecture document Bao'an Ancient Tuntian Fort Ancient Architecture Complex and Tongren County history.

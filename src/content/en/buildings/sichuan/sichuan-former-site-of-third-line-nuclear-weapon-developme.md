@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Third Line Nuclear Weapon Development Base is a 1969 landmark in Zitong County, Mianyang City, Sichuan Province. Former Site of Third Line Nuclear Weapon Development Base is part of Industrial Heritage heritage in Mianyang City. Former Site of Third Line Nuclear Weapon Development Base joined the national list in 2019 near Mianyang City. Former Site of Third Line Nuclear Weapon Development Base is recorded as 1969 landmark in Zitong County.
+Former Site of Third Line Nuclear Weapon Development Base represents Industrial Heritage heritage in Zitong County, Mianyang City. Former Site of Third Line Nuclear Weapon Development Base is part of Industrial Heritage heritage in Mianyang City. Former Site of Third Line Nuclear Weapon Development Base joined the national list in 2019 near Mianyang City. Former Site of Third Line Nuclear Weapon Development Base is recorded as 1969 landmark in Zitong County.
 
 ## History
 Former Site of Third Line Nuclear Weapon Development Base reflects 1969 life in Zitong County.

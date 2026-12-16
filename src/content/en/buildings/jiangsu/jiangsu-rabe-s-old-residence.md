@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Rabe's Old Residence is located at 32.0527 N, 118.7780 E in Gulou District, Nanjing City, Jiangsu Province. Rabe's Old Residence is associated with Celebrity Former in Gulou District. Rabe's Old Residence joined the national list in 2013 near Nanjing City. Rabe's Old Residence lies within Jiangsu Province at 32.0527 N, 118.7780 E.
+Rabe's Old Residence is a 1934—1938 landmark in Gulou District, Nanjing City, Jiangsu Province. Rabe's Old Residence is associated with Celebrity Former in Gulou District. Rabe's Old Residence joined the national list in 2013 near Nanjing City. Rabe's Old Residence belongs to the 1934—1938 landmark heritage of Jiangsu Province.
 
 ## History
 Rabe's Old Residence has 1934—1938 origins in Nanjing City. Local records place Rabe's Old Residence within Gulou District history. Rabe's Old Residence reflects 1934—1938 building practice in Gulou District.

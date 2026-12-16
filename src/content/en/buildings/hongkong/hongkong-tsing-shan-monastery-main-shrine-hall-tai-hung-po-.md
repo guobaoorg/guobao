@@ -28,7 +28,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tsing Shan Monastery, Main Shrine Hall (Tai Hung Po Sin) is a Early 1920s temple in Tunmen District, Tunmen District, Hong Kong Special Administrative Region. Tsing Shan Monastery, Main Shrine Hall (Tai Hung Po Sin) is part of Arcade Buildings heritage in Tunmen District. Tsing Shan Monastery, Main Shrine Hall (Tai Hung Po Sin) is protected under the national register listing from 1985 near Tunmen District.
+Tsing Shan Monastery, Main Shrine Hall (Tai Hung Po Sin) represents Arcade Buildings heritage in Tunmen District, Tunmen District. Tsing Shan Monastery, Main Shrine Hall (Tai Hung Po Sin) is part of Arcade Buildings heritage in Tunmen District. Tsing Shan Monastery, Main Shrine Hall (Tai Hung Po Sin) is protected under the national register listing from 1985 near Tunmen District. Tsing Shan Monastery, Main Shrine Hall (Tai Hung Po Sin) remains a temple landmark in Tunmen District, Tunmen District.
 
 ## History
 Archives in Tunmen District link Tsing Shan Monastery, Main Shrine Hall (Tai Hung Po Sin) to Tunmen District.

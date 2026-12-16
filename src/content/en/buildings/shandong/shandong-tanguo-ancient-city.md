@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Tanguo Ancient City is located at 34.6307 N, 118.3511 E in Tancheng County, Linyi City, Shandong Province. Tanguo Ancient City is associated with Ancient City in Tancheng County. Tanguo Ancient City joined the national list in 2006 near Linyi City. Tanguo Ancient City is recorded as Zhou-Han site in Tancheng County.
+Tanguo Ancient City is a Zhou-Han site in Tancheng County, Linyi City, Shandong Province. Tanguo Ancient City is associated with Ancient City in Tancheng County. Tanguo Ancient City joined the national list in 2006 near Linyi City. Tanguo Ancient City is recorded as Zhou-Han site in Tancheng County.
 
 ## History
-Records in Linyi City document Tanguo Ancient City and Tancheng County history. Local records place Tanguo Ancient City within Tancheng County history.
+Records in Linyi City document Tanguo Ancient City and Tancheng County history. Local records place Tanguo Ancient City within Tancheng County history. Tanguo Ancient City remains a site landmark in Tancheng County, Linyi City.
 
 ## Architecture
 Tanguo Ancient City shows Zhou-Han site features in Tancheng County. Tanguo Ancient City combines Ancient City with Zhou-Han site work in Tancheng County.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiexiu Chenghuang Temple represents Ancient City heritage in Jiexiu City, Jinzhong City. Jiexiu Chenghuang Temple preserves Ancient City features in Jiexiu City. Jiexiu Chenghuang Temple joined the national list in 2013 near Jinzhong City. Jiexiu Chenghuang Temple is recorded as Ming-Qing building in Jiexiu City.
+Jiexiu Chenghuang Temple is a Ming-Qing building recorded in Jinzhong City. Jiexiu Chenghuang Temple preserves Ancient City features in Jiexiu City. Jiexiu Chenghuang Temple joined the national list in 2013 near Jinzhong City. Jiexiu Chenghuang Temple is recorded as Ming-Qing building in Jiexiu City.
 
 ## History
 Jiexiu Chenghuang Temple reflects Ming-Qing life in Jiexiu City. Jiexiu Chenghuang Temple grew alongside Jinzhong City and Jiexiu City. Jiexiu Chenghuang Temple and Jinzhong City heritage groups share Ancient City links.

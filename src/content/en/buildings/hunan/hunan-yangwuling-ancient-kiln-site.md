@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yangwuling Ancient Kiln Site represents Industrial Heritage heritage in Heshan District, Yiyang City. Yangwuling Ancient Kiln Site is part of Industrial Heritage heritage in Yiyang City. Yangwuling Ancient Kiln Site joined the national list in 2013 near Yiyang City. Yangwuling Ancient Kiln Site and Yiyang City heritage groups share Industrial Heritage links.
+Yangwuling Ancient Kiln Site is a Song-Qing site recorded in Yiyang City. Yangwuling Ancient Kiln Site is part of Industrial Heritage heritage in Yiyang City. Yangwuling Ancient Kiln Site joined the national list in 2013 near Yiyang City. Yangwuling Ancient Kiln Site and Yiyang City heritage groups share Industrial Heritage links.
 
 ## History
 Yangwuling Ancient Kiln Site reflects Song-Qing life in Heshan District. Yangwuling Ancient Kiln Site shaped the Heshan District landscape across the Song-Qing era.

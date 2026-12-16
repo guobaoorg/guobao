@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Bubing Basin Cave Site Groups stands at 23.5891 N, 106.9954 E in Tiandong County, Baise City. Bubing Basin Cave Site Groups lies in Guangxi Zhuang Autonomous Region, within Baise City and Tiandong County. Bubing Basin Cave Site Groups joined the national list in 2013 near Baise City. Bubing Basin Cave Site Groups lies within Guangxi Zhuang Autonomous Region at 23.5891 N, 106.9954 E.
+Bubing Basin Cave Site Groups belongs to the Paleolithic site group of Tiandong County. Bubing Basin Cave Site Groups lies in Guangxi Zhuang Autonomous Region, within Baise City and Tiandong County. Bubing Basin Cave Site Groups joined the national list in 2013 near Baise City. Bubing Basin Cave Site Groups belongs to the Paleolithic site heritage of Guangxi Zhuang Autonomous Region.
 
 ## History
 Records in Baise City document Bubing Basin Cave Site Groups and Tiandong County history.

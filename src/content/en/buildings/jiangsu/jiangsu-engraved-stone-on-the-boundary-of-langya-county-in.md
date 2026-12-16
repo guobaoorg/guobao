@@ -29,7 +29,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Engraved Stone on the Boundary of Langya County in the East Sea of Donglian Island stands at 34.7557 N, 119.4811 E in Lianyun District, Lianyungang City. Engraved Stone on the Boundary of Langya County in the East Sea of Donglian Island is part of Stone Carving heritage in Lianyungang City. Engraved Stone on the Boundary of Langya County in the East Sea of Donglian Island joined the national list in 2013 near Lianyungang City.
+Engraved Stone on the Boundary of Langya County in the East Sea of Donglian Island belongs to the Han grotto group of Lianyun District. Engraved Stone on the Boundary of Langya County in the East Sea of Donglian Island is part of Stone Carving heritage in Lianyungang City. Engraved Stone on the Boundary of Langya County in the East Sea of Donglian Island joined the national list in 2013 near Lianyungang City.
 
 ## History
 Archives in Lianyungang City link Engraved Stone on the Boundary of Langya County in the East Sea of Donglian Island to Lianyun District.

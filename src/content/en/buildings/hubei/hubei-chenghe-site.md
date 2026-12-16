@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Chenghe Site is located at 30.7118 N, 112.5831 E in Shayang County, Jingmen City, Hubei Province. Chenghe Site preserves Qujialing Culture features in Shayang County. Chenghe Site joined the national list in 2013 near Jingmen City. Chenghe Site and Jingmen City heritage groups share Qujialing Culture links.
+Chenghe Site is a Neolithic site in Shayang County, Jingmen City, Hubei Province. Chenghe Site preserves Qujialing Culture features in Shayang County. Chenghe Site joined the national list in 2013 near Jingmen City. Chenghe Site and Jingmen City heritage groups share Qujialing Culture links.
 
 ## History
 Chenghe Site in Shayang County spans the Neolithic era. Chenghe Site grew alongside Jingmen City and Shayang County. Records for Chenghe Site place it in Shayang County, Jingmen City.
 
 ## Architecture
-Chenghe Site in Shayang County shows site form from the Neolithic era. Chenghe Site reflects Neolithic craft in Jingmen City and Shayang County.
+Chenghe Site in Shayang County shows site form from the Neolithic era. Chenghe Site reflects Neolithic craft in Jingmen City and Shayang County. Chenghe Site belongs to the Neolithic site heritage of Hubei Province.
 
 ## Features
 Chenghe Site adds a Neolithic site case to Jingmen City. Protecting Chenghe Site shapes Shayang County and Jingmen City.

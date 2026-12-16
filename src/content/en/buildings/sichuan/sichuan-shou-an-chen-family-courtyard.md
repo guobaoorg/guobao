@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shou'an Chen Family Courtyard is located at 30.6931 N, 103.8350 E in Wenjiang District, Chengdu City, Sichuan Province. Shou'an Chen Family Courtyard preserves Residence features in Wenjiang District. Shou'an Chen Family Courtyard joined the national list in 2013 near Chengdu City. Shou'an Chen Family Courtyard remains a building landmark in Wenjiang District, Chengdu City.
+Shou'an Chen Family Courtyard is a Qing building in Wenjiang District, Chengdu City, Sichuan Province. Shou'an Chen Family Courtyard preserves Residence features in Wenjiang District. Shou'an Chen Family Courtyard joined the national list in 2013 near Chengdu City. Shou'an Chen Family Courtyard remains a building landmark in Wenjiang District, Chengdu City.
 
 ## History
 Records in Chengdu City document Shou'an Chen Family Courtyard and Wenjiang District history. Records for Shou'an Chen Family Courtyard place it in Wenjiang District, Chengdu City.

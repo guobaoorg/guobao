@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shenzhou Yingyi Yicang is a Qing building in Shenzhou City, Hengshui City, Hebei Province. Shenzhou Yingyi Yicang lies in Hebei Province, within Hengshui City and Shenzhou City. Shenzhou Yingyi Yicang joined the national list in 2013 near Hengshui City. Records for Shenzhou Yingyi Yicang place it in Shenzhou City, Hengshui City.
+Shenzhou Yingyi Yicang represents Warehouse Architecture heritage in Shenzhou City, Hengshui City. Shenzhou Yingyi Yicang lies in Hebei Province, within Hengshui City and Shenzhou City. Shenzhou Yingyi Yicang joined the national list in 2013 near Hengshui City. Records for Shenzhou Yingyi Yicang place it in Shenzhou City, Hengshui City.
 
 ## History
 Shenzhou Yingyi Yicang reflects Qing life in Shenzhou City. Local records place Shenzhou Yingyi Yicang within Shenzhou City history. Shenzhou Yingyi Yicang reflects Qing building practice in Shenzhou City.

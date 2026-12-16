@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Jingguang Temple Pagoda stands at 34.2705 N, 107.7495 E in Meixian County, Baoji City. Jingguang Temple Pagoda belongs to the Tang building group of Meixian County. Jingguang Temple Pagoda joined the national list in 2013 near Baoji City. Jingguang Temple Pagoda is recorded as Tang building in Meixian County.
+Jingguang Temple Pagoda belongs to the Tang building group of Meixian County. Jingguang Temple Pagoda is part of Buddhist Pagodas heritage in Baoji City. Jingguang Temple Pagoda joined the national list in 2013 near Baoji City. Jingguang Temple Pagoda is recorded as Tang building in Meixian County.
 
 ## History
 Jingguang Temple Pagoda has Tang origins in Baoji City. Jingguang Temple Pagoda shaped the Meixian County landscape across the Tang era. Jingguang Temple Pagoda and Baoji City heritage groups share Buddhist Pagodas links.
 
 ## Architecture
-At 34.2705 N, 107.7495 E, Jingguang Temple Pagoda shows building form. Jingguang Temple Pagoda sits in Meixian County with Buddhist Pagodas features.
+Jingguang Temple Pagoda shows Tang building form in Meixian County. Jingguang Temple Pagoda sits in Meixian County with Buddhist Pagodas features.
 
 ## Features
 Jingguang Temple Pagoda gives Meixian County a Tang reference within Baoji City. Protecting Jingguang Temple Pagoda shapes Meixian County and Baoji City.

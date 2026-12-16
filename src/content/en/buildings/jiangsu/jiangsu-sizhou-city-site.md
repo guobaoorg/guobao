@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Sizhou City Site stands at 33.0314 N, 118.4781 E in Xuyi County, Huai'an City. Sizhou City Site belongs to the Tang-Qing site group of Xuyi County. Sizhou City Site joined the national list in 2013 near Huai'an City. Sizhou City Site lies within Jiangsu Province at 33.0314 N, 118.4781 E.
+Sizhou City Site belongs to the Tang-Qing site group of Xuyi County. Sizhou City Site is part of Ancient City heritage in Huai'an City. Sizhou City Site joined the national list in 2013 near Huai'an City. Sizhou City Site belongs to the Tang-Qing site heritage of Jiangsu Province.
 
 ## History
 Sizhou City Site reflects Tang-Qing life in Xuyi County. Local records place Sizhou City Site within Xuyi County history. Sizhou City Site and Huai'an City heritage groups share Ancient City links.

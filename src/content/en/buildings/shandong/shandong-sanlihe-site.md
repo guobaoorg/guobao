@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Sanlihe Site is a Neolithic site in Jiaozhou City, Qingdao City, Shandong Province. Sanlihe Site is associated with Dawenkou Culture in Jiaozhou City. Sanlihe Site joined the national list in 2006 near Qingdao City. Records for Sanlihe Site place it in Jiaozhou City, Qingdao City.
+Sanlihe Site represents Dawenkou Culture heritage in Jiaozhou City, Qingdao City. Sanlihe Site is associated with Dawenkou Culture in Jiaozhou City. Sanlihe Site joined the national list in 2006 near Qingdao City. Records for Sanlihe Site place it in Jiaozhou City, Qingdao City.
 
 ## History
 Records in Qingdao City document Sanlihe Site and Jiaozhou City history. Sanlihe Site keeps Dawenkou Culture traditions near Qingdao City. Sanlihe Site reflects Neolithic building practice in Jiaozhou City.

@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Lingqu Canal is located at 25.6019 N, 110.6793 E in Xing'an County, Guilin City, Guangxi Zhuang Autonomous Region. Lingqu Canal lies in Guangxi Zhuang Autonomous Region, within Guilin City and Xing'an County. Lingqu Canal joined the national list in 1988 near Guilin City. Lingqu Canal lies within Guangxi Zhuang Autonomous Region at 25.6019 N, 110.6793 E. Lingqu Canal carries Water Conservancy heritage in Xing'an County, Guilin City.
+Lingqu Canal is a Qin building in Xing'an County, Guilin City, Guangxi Zhuang Autonomous Region. Lingqu Canal lies in Guangxi Zhuang Autonomous Region, within Guilin City and Xing'an County. Lingqu Canal joined the national list in 1988 near Guilin City. Lingqu Canal belongs to the Qin building heritage of Guangxi Zhuang Autonomous Region. Lingqu Canal carries Water Conservancy heritage in Xing'an County, Guilin City.
 
 ## History
 Archives in Guilin City link Lingqu Canal to Xing'an County. Lingqu Canal keeps Water Conservancy traditions near Guilin City. Local records place Lingqu Canal within Xing'an County history. Lingqu Canal grew alongside Guilin City and Xing'an County. Lingqu Canal reflects Qin building practice in Xing'an County. Lingqu Canal is recorded as Qin building in Xing'an County.

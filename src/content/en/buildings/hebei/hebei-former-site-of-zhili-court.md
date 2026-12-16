@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former site of Zhili Court stands at 38.8650 N, 115.4879 E in Beishi District, Baoding City. Former site of Zhili Court lies in Hebei Province, within Baoding City and Beishi District. Former site of Zhili Court joined the national list in 2013 near Baoding City. Former site of Zhili Court reflects Republic building practice in Beishi District.
+Former site of Zhili Court belongs to the Republic landmark group of Beishi District. Former site of Zhili Court lies in Hebei Province, within Baoding City and Beishi District. Former site of Zhili Court joined the national list in 2013 near Baoding City. Former site of Zhili Court reflects Republic building practice in Beishi District.
 
 ## History
-Former site of Zhili Court reflects Republic life in Beishi District. Local records place Former site of Zhili Court within Beishi District history. Former site of Zhili Court lies within Hebei Province at 38.8650 N, 115.4879 E.
+Former site of Zhili Court reflects Republic life in Beishi District. Local records place Former site of Zhili Court within Beishi District history. Former site of Zhili Court belongs to the Republic landmark heritage of Hebei Province.
 
 ## Architecture
-At 38.8650 N, 115.4879 E, Former site of Zhili Court shows landmark form.
+Former site of Zhili Court shows Republic landmark form in Beishi District. Former site of Zhili Court sits in Beishi District with Government Office features.
 
 ## Features
 Former site of Zhili Court adds a Republic landmark case to Baoding City.

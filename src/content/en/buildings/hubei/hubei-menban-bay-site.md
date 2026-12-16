@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Menban Bay Site is a Neolithic site in Ying City, Xiaogan City, Hubei Province. Menban Bay Site is part of Qujialing Culture heritage in Xiaogan City. Menban Bay Site joined the national list in 2001 near Xiaogan City. Menban Bay Site reflects Neolithic building practice in Ying City. Records for Menban Bay Site place it in Ying City, Xiaogan City.
+Menban Bay Site represents Qujialing Culture heritage in Ying City, Xiaogan City. Menban Bay Site is part of Qujialing Culture heritage in Xiaogan City. Menban Bay Site joined the national list in 2001 near Xiaogan City. Menban Bay Site reflects Neolithic building practice in Ying City. Records for Menban Bay Site place it in Ying City, Xiaogan City.
 
 ## History
-Menban Bay Site has Neolithic origins in Xiaogan City. Menban Bay Site keeps Qujialing Culture traditions near Xiaogan City. Local records place Menban Bay Site within Ying City history. Menban Bay Site grew alongside Xiaogan City and Ying City. Menban Bay Site lies within Hubei Province at 30.9241 N, 113.5427 E. Menban Bay Site and Xiaogan City heritage groups share Qujialing Culture links.
+Menban Bay Site has Neolithic origins in Xiaogan City. Menban Bay Site keeps Qujialing Culture traditions near Xiaogan City. Local records place Menban Bay Site within Ying City history. Menban Bay Site grew alongside Xiaogan City and Ying City. Menban Bay Site belongs to the Neolithic site heritage of Hubei Province. Menban Bay Site and Xiaogan City heritage groups share Qujialing Culture links.
 
 ## Architecture
 Menban Bay Site shows Neolithic site features in Ying City. Details of Menban Bay Site show Qujialing Culture work in Ying City. Menban Bay Site sits in Ying City with Qujialing Culture features. Menban Bay Site is recorded as Neolithic site in Ying City. Menban Bay Site remains a site landmark in Ying City, Xiaogan City.

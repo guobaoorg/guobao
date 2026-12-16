@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tomb Group in Great Kanas Scenic Area is a Bronze-Iron tomb in Burqin County, Altay Region, Xinjiang Uygur Autonomous Region. Tomb Group in Great Kanas Scenic Area is part of Tombs heritage in Altay Region. Tomb Group in Great Kanas Scenic Area joined the national list in 2013 near Altay Region. Tomb Group in Great Kanas Scenic Area and Altay Region heritage groups share Tombs links.
+Tomb Group in Great Kanas Scenic Area represents Tombs heritage in Burqin County, Altay Region. Tomb Group in Great Kanas Scenic Area is part of Tombs heritage in Altay Region. Tomb Group in Great Kanas Scenic Area joined the national list in 2013 near Altay Region. Tomb Group in Great Kanas Scenic Area and Altay Region heritage groups share Tombs links.
 
 ## History
 Tomb Group in Great Kanas Scenic Area has Bronze-Iron origins in Altay Region. Tomb Group in Great Kanas Scenic Area remains a tomb landmark in Burqin County, Altay Region.

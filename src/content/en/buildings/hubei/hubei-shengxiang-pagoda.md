@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shengxiang Pagoda represents Buddhist Pagodas heritage in Wuchang District, Wuhan City. Shengxiang Pagoda is part of Buddhist Pagodas heritage in Wuhan City. Shengxiang Pagoda joined the national list in 2013 near Wuhan City. Shengxiang Pagoda and Wuhan City heritage groups share Buddhist Pagodas links.
+Shengxiang Pagoda is a Yuan-Ming building recorded in Wuhan City. Shengxiang Pagoda is part of Buddhist Pagodas heritage in Wuhan City. Shengxiang Pagoda joined the national list in 2013 near Wuhan City. Shengxiang Pagoda and Wuhan City heritage groups share Buddhist Pagodas links.
 
 ## History
 Shengxiang Pagoda has Yuan-Ming origins in Wuhan City. Local records place Shengxiang Pagoda within Wuchang District history. Records for Shengxiang Pagoda place it in Wuchang District, Wuhan City.

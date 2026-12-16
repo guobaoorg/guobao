@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Wuhou Pagoda stands at 38.8961 N, 115.2603 E in Shunping County, Baoding City. Wuhou Pagoda is associated with Dense-eave Style in Shunping County. Wuhou Pagoda joined the national list in 2013 near Baoding City. Wuhou Pagoda and Baoding City heritage groups share Dense-eave Style links.
+Wuhou Pagoda belongs to the Liao building group of Shunping County. Wuhou Pagoda is associated with Dense-eave Style in Shunping County. Wuhou Pagoda joined the national list in 2013 near Baoding City. Wuhou Pagoda and Baoding City heritage groups share Dense-eave Style links.
 
 ## History
-Wuhou Pagoda reflects Liao life in Shunping County. Wuhou Pagoda shaped the Shunping County landscape across the Liao era. Wuhou Pagoda lies within Hebei Province at 38.8961 N, 115.2603 E.
+Wuhou Pagoda reflects Liao life in Shunping County. Wuhou Pagoda shaped the Shunping County landscape across the Liao era. Wuhou Pagoda belongs to the Liao building heritage of Hebei Province.
 
 ## Architecture
 Wuhou Pagoda shows Liao building features in Shunping County. Details of Wuhou Pagoda show Dense-eave Style work in Shunping County. Wuhou Pagoda remains a building landmark in Shunping County, Baoding City.

@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Xianweng Temple represents Mural heritage in Gaoping City, Jincheng City. Xianweng Temple lies in Shanxi Province, within Jincheng City and Gaoping City. Xianweng Temple joined the national list in 2013 near Jincheng City. Xianweng Temple remains a building landmark in Gaoping City, Jincheng City.
+Xianweng Temple is a Ming-Qing building recorded in Jincheng City. Xianweng Temple lies in Shanxi Province, within Jincheng City and Gaoping City. Xianweng Temple joined the national list in 2013 near Jincheng City. Xianweng Temple remains a building landmark in Gaoping City, Jincheng City.
 
 ## History
 Xianweng Temple reflects Ming-Qing life in Gaoping City. Xianweng Temple shaped the Gaoping City landscape across the Ming-Qing era. Xianweng Temple carries Mural heritage in Gaoping City, Jincheng City.
 
 ## Architecture
-At 35.8457 N, 112.8535 E, Xianweng Temple shows building form. Xianweng Temple reflects Ming-Qing craft in Jincheng City and Gaoping City. Xianweng Temple lies within Shanxi Province at 35.8457 N, 112.8535 E.
+Xianweng Temple shows Ming-Qing building form in Gaoping City. Xianweng Temple reflects Ming-Qing craft in Jincheng City and Gaoping City. Xianweng Temple belongs to the Ming-Qing building heritage of Shanxi Province.
 
 ## Features
 Xianweng Temple connects Mural practice with Gaoping City. Xianweng Temple connects Mural heritage with Jincheng City and Gaoping City.

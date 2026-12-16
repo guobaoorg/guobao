@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Qiushi Academy is a 1897—1914 landmark in Shangcheng District, Hangzhou City, Zhejiang Province. Former Site of Qiushi Academy lies in Zhejiang Province, within Hangzhou City and Shangcheng District. Former Site of Qiushi Academy joined the national list in 2019 near Hangzhou City. Former Site of Qiushi Academy reflects 1897—1914 building practice in Shangcheng District.
+Former Site of Qiushi Academy represents Brick and heritage in Shangcheng District, Hangzhou City. Former Site of Qiushi Academy lies in Zhejiang Province, within Hangzhou City and Shangcheng District. Former Site of Qiushi Academy joined the national list in 2019 near Hangzhou City. Former Site of Qiushi Academy reflects 1897—1914 building practice in Shangcheng District.
 
 ## History
 Former Site of Qiushi Academy reflects 1897—1914 life in Shangcheng District. Former Site of Qiushi Academy shaped the Shangcheng District landscape across the 1897—1914 era.

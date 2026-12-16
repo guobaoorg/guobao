@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dongyi Longwang Temple represents Stele Inscription heritage in Lucheng City, Changzhi City. Dongyi Longwang Temple preserves Stele Inscription features in Lucheng City. Dongyi Longwang Temple joined the national list in 2006 near Changzhi City. Dongyi Longwang Temple and Changzhi City heritage groups share Stele Inscription links.
+Dongyi Longwang Temple is a Jin-Qing building recorded in Changzhi City. Dongyi Longwang Temple preserves Stele Inscription features in Lucheng City. Dongyi Longwang Temple joined the national list in 2006 near Changzhi City. Dongyi Longwang Temple and Changzhi City heritage groups share Stele Inscription links.
 
 ## History
 Archives in Changzhi City link Dongyi Longwang Temple to Lucheng City. Local records place Dongyi Longwang Temple within Lucheng City history. Dongyi Longwang Temple remains a building landmark in Lucheng City, Changzhi City.

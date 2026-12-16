@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jingfeng Pavilion Ancient Architecture Complex represents Octagonal heritage in Jianchuan County, Dali Bai Autonomous Prefecture. Jingfeng Pavilion Ancient Architecture Complex preserves Octagonal features in Jianchuan County. Jingfeng Pavilion Ancient Architecture Complex joined the national list in 2013 near Dali Bai Autonomous Prefecture. Jingfeng Pavilion Ancient Architecture Complex carries Octagonal heritage in Jianchuan County, Dali Bai Autonomous Prefecture.
+Jingfeng Pavilion Ancient Architecture Complex is a Qing building recorded in Dali Bai Autonomous Prefecture. Jingfeng Pavilion Ancient Architecture Complex preserves Octagonal features in Jianchuan County. Jingfeng Pavilion Ancient Architecture Complex joined the national list in 2013 near Dali Bai Autonomous Prefecture. Jingfeng Pavilion Ancient Architecture Complex carries Octagonal heritage in Jianchuan County, Dali Bai Autonomous Prefecture.
 
 ## History
 Jingfeng Pavilion Ancient Architecture Complex in Jianchuan County spans the Qing era. Jingfeng Pavilion Ancient Architecture Complex keeps Octagonal traditions near Dali Bai Autonomous Prefecture.

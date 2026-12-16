@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Ruins of Liye Ancient City is located at 28.7938 N, 109.3072 E in Longshan County, Xiangxi Tujia and Miao Autonomous Prefecture, Hunan Province. Ruins of Liye Ancient City preserves Ancient City features in Longshan County. Ruins of Liye Ancient City joined the national list in 2001 near Xiangxi Tujia and Miao Autonomous Prefecture. Ruins of Liye Ancient City and Xiangxi Tujia and Miao Autonomous Prefecture heritage groups share Ancient City links.
+Ruins of Liye Ancient City is a Warring-States site in Longshan County, Xiangxi Tujia and Miao Autonomous Prefecture, Hunan Province. Ruins of Liye Ancient City preserves Ancient City features in Longshan County. Ruins of Liye Ancient City joined the national list in 2001 near Xiangxi Tujia and Miao Autonomous Prefecture. Ruins of Liye Ancient City and Xiangxi Tujia and Miao Autonomous Prefecture heritage groups share Ancient City links.
 
 ## History
 Archives in Xiangxi Tujia and Miao Autonomous Prefecture link Ruins of Liye Ancient City to Longshan County. Local records place Ruins of Liye Ancient City within Longshan County history. Ruins of Liye Ancient City grew alongside Xiangxi Tujia and Miao Autonomous Prefecture and Longshan County. Ruins of Liye Ancient City reflects Warring-States building practice in Longshan County.

@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Dongping House Tower represents Octagonal heritage in Chaoyang County, Chaoyang City. Dongping House Tower belongs to the Liao building group of Chaoyang County. Dongping House Tower joined the national list in 2013 near Chaoyang City. Dongping House Tower reflects Liao building practice in Chaoyang County.
+Dongping House Tower is a Liao building recorded in Chaoyang City. Dongping House Tower belongs to the Liao building group of Chaoyang County. Dongping House Tower joined the national list in 2013 near Chaoyang City. Dongping House Tower reflects Liao building practice in Chaoyang County.
 
 ## History
 Dongping House Tower in Chaoyang County spans the Liao era. Dongping House Tower grew alongside Chaoyang City and Chaoyang County. Dongping House Tower carries Octagonal heritage in Chaoyang County, Chaoyang City.
 
 ## Architecture
-At 41.4422 N, 120.1936 E, Dongping House Tower shows building form. Dongping House Tower reflects Liao craft in Chaoyang City and Chaoyang County.
+Dongping House Tower shows Liao building form in Chaoyang County. Dongping House Tower reflects Liao craft in Chaoyang City and Chaoyang County.
 
 ## Features
 Dongping House Tower adds a Liao building case to Chaoyang City. Dongping House Tower connects Octagonal heritage with Chaoyang City and Chaoyang County.

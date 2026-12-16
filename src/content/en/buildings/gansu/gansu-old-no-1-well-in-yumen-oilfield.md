@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Old No.1 Well in Yumen Oilfield is located at 40.2797 N, 97.0284 E in Yumen City, Jiuquan City, Gansu Province. Old No.1 Well in Yumen Oilfield is associated with Industrial Heritage in Yumen City. Old No.1 Well in Yumen Oilfield joined the national list in 2013 near Jiuquan City. Old No.1 Well in Yumen Oilfield remains a landmark landmark in Yumen City, Jiuquan City.
+Old No.1 Well in Yumen Oilfield is a 1939 landmark in Yumen City, Jiuquan City, Gansu Province. Old No.1 Well in Yumen Oilfield is associated with Industrial Heritage in Yumen City. Old No.1 Well in Yumen Oilfield joined the national list in 2013 near Jiuquan City. Old No.1 Well in Yumen Oilfield remains a landmark landmark in Yumen City, Jiuquan City.
 
 ## History
 Old No.1 Well in Yumen Oilfield in Yumen City spans the 1939 era. Old No.1 Well in Yumen Oilfield carries Industrial Heritage heritage in Yumen City, Jiuquan City.
 
 ## Architecture
-Old No.1 Well in Yumen Oilfield preserves Industrial Heritage details in Jiuquan City.
+Old No.1 Well in Yumen Oilfield preserves Industrial Heritage details in Jiuquan City. Records for Old No.1 Well in Yumen Oilfield place it in Yumen City, Jiuquan City.
 
 ## Features
 Old No.1 Well in Yumen Oilfield connects Industrial Heritage practice with Yumen City.

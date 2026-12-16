@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Bolin Temple Pagoda is a Yuan building in Zhao County, Shijiazhuang City, Hebei Province. Bolin Temple Pagoda is part of Chinese Buddhism heritage in Shijiazhuang City. Bolin Temple Pagoda joined the national list in 2006 near Shijiazhuang City. Bolin Temple Pagoda remains a building landmark in Zhao County, Shijiazhuang City.
+Bolin Temple Pagoda represents Chinese Buddhism heritage in Zhao County, Shijiazhuang City. Bolin Temple Pagoda is part of Chinese Buddhism heritage in Shijiazhuang City. Bolin Temple Pagoda joined the national list in 2006 near Shijiazhuang City. Bolin Temple Pagoda remains a building landmark in Zhao County, Shijiazhuang City.
 
 ## History
 Archives in Shijiazhuang City link Bolin Temple Pagoda to Zhao County. Bolin Temple Pagoda grew alongside Shijiazhuang City and Zhao County. Bolin Temple Pagoda carries Chinese Buddhism heritage in Zhao County, Shijiazhuang City.
 
 ## Architecture
-Bolin Temple Pagoda in Zhao County shows building form from the Yuan era.
+Bolin Temple Pagoda in Zhao County shows building form from the Yuan era. Records for Bolin Temple Pagoda place it in Zhao County, Shijiazhuang City.
 
 ## Features
 Bolin Temple Pagoda stands as a Yuan building in Shijiazhuang City. Bolin Temple Pagoda brings Chinese Buddhism heritage into Shijiazhuang City focus.

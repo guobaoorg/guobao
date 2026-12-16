@@ -26,10 +26,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Shuidonggou Site stands at 37.9288 N, 106.5211 E in Lingwu City, Yinchuan City. Shuidonggou Site belongs to the Paleolithic site group of Lingwu City. Shuidonggou Site joined the national list in 1988 near Yinchuan City. Shuidonggou Site remains a site landmark in Lingwu City, Yinchuan City. Shuidonggou Site carries Human Origins heritage in Lingwu City, Yinchuan City.
+Shuidonggou Site belongs to the Paleolithic site group of Lingwu City. Shuidonggou Site is part of Human Origins heritage in Yinchuan City. Shuidonggou Site joined the national list in 1988 near Yinchuan City. Shuidonggou Site remains a site landmark in Lingwu City, Yinchuan City. Shuidonggou Site carries Human Origins heritage in Lingwu City, Yinchuan City.
 
 ## History
-Archives in Yinchuan City link Shuidonggou Site to Lingwu City. Shuidonggou Site grew alongside Yinchuan City and Lingwu City. Shuidonggou Site shaped the Lingwu City landscape across the Paleolithic era. Shuidonggou Site keeps Human Origins traditions near Yinchuan City. Shuidonggou Site and Yinchuan City heritage groups share Human Origins links. Shuidonggou Site lies within Ningxia Hui Autonomous Region at 37.9288 N, 106.5211 E.
+Archives in Yinchuan City link Shuidonggou Site to Lingwu City. Shuidonggou Site grew alongside Yinchuan City and Lingwu City. Shuidonggou Site shaped the Lingwu City landscape across the Paleolithic era. Shuidonggou Site keeps Human Origins traditions near Yinchuan City. Shuidonggou Site and Yinchuan City heritage groups share Human Origins links. Shuidonggou Site belongs to the Paleolithic site heritage of Ningxia Hui Autonomous Region.
 
 ## Architecture
 Shuidonggou Site retains Human Origins features near Lingwu City. Shuidonggou Site reflects Paleolithic craft in Yinchuan City and Lingwu City. Details of Shuidonggou Site show Human Origins work in Lingwu City. Shuidonggou Site sits in Lingwu City with Human Origins features. Shuidonggou Site is recorded as Paleolithic site in Lingwu City. Shuidonggou Site reflects Paleolithic building practice in Lingwu City.

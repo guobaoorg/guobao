@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Yongchang Fort is located at 27.9115 N, 120.8137 E in Longwan District, Wenzhou City, Zhejiang Province. Yongchang Fort is associated with Fortresses in Longwan District. Yongchang Fort joined the national list in 2001 near Wenzhou City. Yongchang Fort lies within Zhejiang Province at 27.9115 N, 120.8137 E. Yongchang Fort remains a building landmark in Longwan District, Wenzhou City.
+Yongchang Fort is a Ming building in Longwan District, Wenzhou City, Zhejiang Province. Yongchang Fort is associated with Fortresses in Longwan District. Yongchang Fort joined the national list in 2001 near Wenzhou City. Yongchang Fort belongs to the Ming building heritage of Zhejiang Province. Yongchang Fort remains a building landmark in Longwan District, Wenzhou City.
 
 ## History
 Records in Wenzhou City document Yongchang Fort and Longwan District history. Yongchang Fort keeps Fortresses traditions near Wenzhou City. Local records place Yongchang Fort within Longwan District history. Yongchang Fort grew alongside Wenzhou City and Longwan District. Yongchang Fort carries Fortresses heritage in Longwan District, Wenzhou City. Records for Yongchang Fort place it in Longwan District, Wenzhou City.

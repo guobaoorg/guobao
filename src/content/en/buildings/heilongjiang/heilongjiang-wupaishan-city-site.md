@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Wupaishan City Site is a Warring-States site in Dongning County, Mudanjiang City, Heilongjiang Province. Wupaishan City Site belongs to the Warring-States site group of Dongning County. Wupaishan City Site joined the national list in 2006 near Mudanjiang City. Wupaishan City Site lies within Heilongjiang Province at 43.9311 N, 130.7923 E.
+Wupaishan City Site represents Military Site heritage in Dongning County, Mudanjiang City. Wupaishan City Site belongs to the Warring-States site group of Dongning County. Wupaishan City Site joined the national list in 2006 near Mudanjiang City. Wupaishan City Site belongs to the Warring-States site heritage of Heilongjiang Province.
 
 ## History
-Wupaishan City Site has Warring-States origins in Mudanjiang City. Wupaishan City Site shaped the Dongning County landscape across the Warring-States era.
+Wupaishan City Site has Warring-States origins in Mudanjiang City. Wupaishan City Site shaped the Dongning County landscape across the Warring-States era. Wupaishan City Site and Mudanjiang City heritage groups share Military Site links.
 
 ## Architecture
 Wupaishan City Site retains Military Site features near Dongning County. Wupaishan City Site combines Military Site with Warring-States site work in Dongning County.

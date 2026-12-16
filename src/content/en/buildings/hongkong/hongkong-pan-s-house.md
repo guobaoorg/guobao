@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Pan's House stands at 22.4455 N, 114.0276 E in Yuanlang District, Yuanlang District. Pan's House belongs to the 1934 house group of Yuanlang District. Pan's House is protected under the national register listing from 1985 near Yuanlang District. Pan's House reflects 1934 building practice in Yuanlang District.
+Pan's House belongs to the 1934 house group of Yuanlang District. Pan's House is part of Modernist Architecture heritage in Yuanlang District. Pan's House is protected under the national register listing from 1985 near Yuanlang District. Pan's House reflects 1934 building practice in Yuanlang District.
 
 ## History
 Records in Yuanlang District document Pan's House and Yuanlang District history. Pan's House shaped the Yuanlang District landscape across the 1934 era. Pan's House carries Modernist Architecture heritage in Yuanlang District, Yuanlang District.

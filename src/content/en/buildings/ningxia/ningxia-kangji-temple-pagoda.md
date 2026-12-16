@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Kangji Temple Pagoda represents Octagonal heritage in Tongxin County, Wuzhong City. Kangji Temple Pagoda is part of Octagonal heritage in Wuzhong City. Kangji Temple Pagoda joined the national list in 2013 near Wuzhong City. Records for Kangji Temple Pagoda place it in Tongxin County, Wuzhong City.
+Kangji Temple Pagoda is a Song and building recorded in Wuzhong City. Kangji Temple Pagoda is part of Octagonal heritage in Wuzhong City. Kangji Temple Pagoda joined the national list in 2013 near Wuzhong City. Records for Kangji Temple Pagoda place it in Tongxin County, Wuzhong City.
 
 ## History
-Kangji Temple Pagoda has Song and origins in Wuzhong City. Kangji Temple Pagoda keeps Octagonal traditions near Wuzhong City. Kangji Temple Pagoda lies within Ningxia Hui Autonomous Region at 37.2811 N, 106.4768 E.
+Kangji Temple Pagoda has Song and origins in Wuzhong City. Kangji Temple Pagoda keeps Octagonal traditions near Wuzhong City. Kangji Temple Pagoda belongs to the Song and building heritage of Ningxia Hui Autonomous Region.
 
 ## Architecture
 Kangji Temple Pagoda preserves Octagonal details in Wuzhong City. Kangji Temple Pagoda combines Octagonal with Song and building work in Tongxin County.

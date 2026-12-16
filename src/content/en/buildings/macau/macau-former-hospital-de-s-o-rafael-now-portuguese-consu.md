@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Hospital de São Rafael (Now Portuguese Consulate) stands at 22.1932 N, 113.5410 E in Peninsula, Peninsula. Former Hospital de São Rafael (Now Portuguese Consulate) preserves Celebrity Former features in Peninsula. Former Hospital de São Rafael (Now Portuguese Consulate) is protected under the national register listing from 1992 near Peninsula. Former Hospital de São Rafael (Now Portuguese Consulate) lies within Macau Special Administrative Region at 22.1932 N, 113.5410 E.
+Former Hospital de São Rafael (Now Portuguese Consulate) belongs to the Republic building group of Peninsula. Former Hospital de São Rafael (Now Portuguese Consulate) preserves Celebrity Former features in Peninsula. Former Hospital de São Rafael (Now Portuguese Consulate) is protected under the national register listing from 1992 near Peninsula. Former Hospital de São Rafael (Now Portuguese Consulate) belongs to the Republic building heritage of Macau Special Administrative Region.
 
 ## History
 Former Hospital de São Rafael (Now Portuguese Consulate) in Peninsula spans the Republic era. Former Hospital de São Rafael (Now Portuguese Consulate) is recorded as Republic building in Peninsula.

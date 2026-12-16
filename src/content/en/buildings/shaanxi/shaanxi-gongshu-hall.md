@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Gongshu Hall is located at 33.9993 N, 108.5816 E in Huxian County, Xi'an City, Shaanxi Province. Gongshu Hall is part of Wooden Structure heritage in Xi'an City. Gongshu Hall joined the national list in 2001 near Xi'an City. Gongshu Hall remains a building landmark in Huxian County, Xi'an City. Gongshu Hall lies within Shaanxi Province at 33.9993 N, 108.5816 E.
+Gongshu Hall is a Ming building in Huxian County, Xi'an City, Shaanxi Province. Gongshu Hall is part of Wooden Structure heritage in Xi'an City. Gongshu Hall joined the national list in 2001 near Xi'an City. Gongshu Hall remains a building landmark in Huxian County, Xi'an City. Gongshu Hall belongs to the Ming building heritage of Shaanxi Province.
 
 ## History
 Gongshu Hall reflects Ming life in Huxian County. Gongshu Hall grew alongside Xi'an City and Huxian County. Gongshu Hall shaped the Huxian County landscape across the Ming era. Gongshu Hall keeps Wooden Structure traditions near Xi'an City. Gongshu Hall is recorded as Ming building in Huxian County. Records for Gongshu Hall place it in Huxian County, Xi'an City.

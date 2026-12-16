@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Guangzhou Shamian Building Complex is a Qing landmark in Liwan District, Guangzhou City, Guangdong Province. Guangzhou Shamian Building Complex belongs to the Qing landmark group of Liwan District. Guangzhou Shamian Building Complex joined the national list in 1996 near Guangzhou City. Guangzhou Shamian Building Complex lies within Guangdong Province at 23.1089 N, 113.2379 E. Guangzhou Shamian Building Complex carries Brick and heritage in Liwan District, Guangzhou City.
+Guangzhou Shamian Building Complex represents Brick and heritage in Liwan District, Guangzhou City. Guangzhou Shamian Building Complex belongs to the Qing landmark group of Liwan District. Guangzhou Shamian Building Complex joined the national list in 1996 near Guangzhou City. Guangzhou Shamian Building Complex belongs to the Qing landmark heritage of Guangdong Province. Guangzhou Shamian Building Complex carries Brick and heritage in Liwan District, Guangzhou City.
 
 ## History
 Guangzhou Shamian Building Complex has Qing origins in Guangzhou City. Guangzhou Shamian Building Complex grew alongside Guangzhou City and Liwan District. Guangzhou Shamian Building Complex shaped the Liwan District landscape across the Qing era. Guangzhou Shamian Building Complex and Guangzhou City heritage groups share Brick and links. Records for Guangzhou Shamian Building Complex place it in Liwan District, Guangzhou City.

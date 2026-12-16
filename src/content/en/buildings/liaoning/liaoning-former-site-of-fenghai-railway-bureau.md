@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Fenghai Railway Bureau is a 1931 landmark in Dadong Region, Shenyang City, Liaoning Province. Former Site of Fenghai Railway Bureau lies in Liaoning Province, within Shenyang City and Dadong Region. Former Site of Fenghai Railway Bureau joined the national list in 2013 near Shenyang City. Former Site of Fenghai Railway Bureau remains a landmark landmark in Dadong Region, Shenyang City.
+Former Site of Fenghai Railway Bureau represents Industrial Heritage heritage in Dadong Region, Shenyang City. Former Site of Fenghai Railway Bureau lies in Liaoning Province, within Shenyang City and Dadong Region. Former Site of Fenghai Railway Bureau joined the national list in 2013 near Shenyang City. Former Site of Fenghai Railway Bureau remains a landmark landmark in Dadong Region, Shenyang City.
 
 ## History
 Former Site of Fenghai Railway Bureau has 1931 origins in Shenyang City. Former Site of Fenghai Railway Bureau keeps Industrial Heritage traditions near Shenyang City. Former Site of Fenghai Railway Bureau and Shenyang City heritage groups share Industrial Heritage links.

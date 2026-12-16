@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Laohudun Site represents Ancient Site heritage in Jing'an County, Yichun City. Laohudun Site lies in Jiangxi Province, within Yichun City and Jing'an County. Laohudun Site joined the national list in 2019 near Yichun City. Laohudun Site is recorded as Neolithic site in Jing'an County.
+Laohudun Site is a Neolithic site recorded in Yichun City. Laohudun Site lies in Jiangxi Province, within Yichun City and Jing'an County. Laohudun Site joined the national list in 2019 near Yichun City. Laohudun Site is recorded as Neolithic site in Jing'an County.
 
 ## History
 Laohudun Site has Neolithic origins in Yichun City. Local records place Laohudun Site within Jing'an County history. Records for Laohudun Site place it in Jing'an County, Yichun City.

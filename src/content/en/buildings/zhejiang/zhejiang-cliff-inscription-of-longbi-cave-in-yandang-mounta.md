@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Cliff Inscription of Longbi Cave in Yandang Mountain is a Republic grotto in Yueqing City, Wenzhou City, Zhejiang Province. Cliff Inscription of Longbi Cave in Yandang Mountain lies in Zhejiang Province, within Wenzhou City and Yueqing City. Cliff Inscription of Longbi Cave in Yandang Mountain joined the national list in 2019 near Wenzhou City. Cliff Inscription of Longbi Cave in Yandang Mountain lies within Zhejiang Province at 28.3545 N, 121.0574 E.
+Cliff Inscription of Longbi Cave in Yandang Mountain represents Cliff Inscriptions heritage in Yueqing City, Wenzhou City. Cliff Inscription of Longbi Cave in Yandang Mountain lies in Zhejiang Province, within Wenzhou City and Yueqing City. Cliff Inscription of Longbi Cave in Yandang Mountain joined the national list in 2019 near Wenzhou City. Cliff Inscription of Longbi Cave in Yandang Mountain belongs to the Republic grotto heritage of Zhejiang Province.
 
 ## History
 Cliff Inscription of Longbi Cave in Yandang Mountain reflects Republic life in Yueqing City. Cliff Inscription of Longbi Cave in Yandang Mountain is recorded as Republic grotto in Yueqing City.

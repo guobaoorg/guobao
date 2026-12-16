@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Yunfeng Temple Stone Buddha Hall is a Ming-Qing building in Jiexiu City, Jinzhong City, Shanxi Province. Yunfeng Temple Stone Buddha Hall belongs to the Ming-Qing building group of Jiexiu City. Yunfeng Temple Stone Buddha Hall joined the national list in 2013 near Jinzhong City. Yunfeng Temple Stone Buddha Hall is recorded as Ming-Qing building in Jiexiu City.
+Yunfeng Temple Stone Buddha Hall represents Chinese Buddhism heritage in Jiexiu City, Jinzhong City. Yunfeng Temple Stone Buddha Hall belongs to the Ming-Qing building group of Jiexiu City. Yunfeng Temple Stone Buddha Hall joined the national list in 2013 near Jinzhong City. Yunfeng Temple Stone Buddha Hall is recorded as Ming-Qing building in Jiexiu City.
 
 ## History
-Archives in Jinzhong City link Yunfeng Temple Stone Buddha Hall to Jiexiu City. Yunfeng Temple Stone Buddha Hall carries Chinese Buddhism heritage in Jiexiu City, Jinzhong City.
+Archives in Jinzhong City link Yunfeng Temple Stone Buddha Hall to Jiexiu City.
 
 ## Architecture
-At 37.0267 N, 111.9105 E, Yunfeng Temple Stone Buddha Hall shows building form.
+Yunfeng Temple Stone Buddha Hall shows Ming-Qing building form in Jiexiu City. Yunfeng Temple Stone Buddha Hall reflects Ming-Qing craft in Jinzhong City and Jiexiu City.
 
 ## Features
 Yunfeng Temple Stone Buddha Hall links Jiexiu City with Jinzhong City history. Protecting Yunfeng Temple Stone Buddha Hall shapes Jiexiu City and Jinzhong City.

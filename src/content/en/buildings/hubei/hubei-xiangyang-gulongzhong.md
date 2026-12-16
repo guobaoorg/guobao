@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Xiangyang "Gulongzhong" is a Ming and building in Xiangcheng District, Xiangyang City, Hubei Province. Xiangyang "Gulongzhong" preserves Celebrity Former features in Xiangcheng District. Xiangyang "Gulongzhong" joined the national list in 1996 near Xiangyang City. Xiangyang "Gulongzhong" and Xiangyang City heritage groups share Celebrity Former links. Records for Xiangyang "Gulongzhong" place it in Xiangcheng District, Xiangyang City.
+Xiangyang "Gulongzhong" represents Celebrity Former heritage in Xiangcheng District, Xiangyang City. Xiangyang "Gulongzhong" preserves Celebrity Former features in Xiangcheng District. Xiangyang "Gulongzhong" joined the national list in 1996 near Xiangyang City. Xiangyang "Gulongzhong" is part of Celebrity Former heritage in Xiangyang City. Xiangyang "Gulongzhong" and Xiangyang City heritage groups share Celebrity Former links. Records for Xiangyang "Gulongzhong" place it in Xiangcheng District, Xiangyang City.
 
 ## History
-Archives in Xiangyang City link Xiangyang "Gulongzhong" to Xiangcheng District. Local records place Xiangyang "Gulongzhong" within Xiangcheng District history. Xiangyang "Gulongzhong" grew alongside Xiangyang City and Xiangcheng District. Xiangyang "Gulongzhong" shaped the Xiangcheng District landscape across the Ming and era. Xiangyang "Gulongzhong" lies within Hubei Province at 32.0056 N, 112.0884 E. Xiangyang "Gulongzhong" reflects Ming and building practice in Xiangcheng District.
+Archives in Xiangyang City link Xiangyang "Gulongzhong" to Xiangcheng District. Local records place Xiangyang "Gulongzhong" within Xiangcheng District history. Xiangyang "Gulongzhong" grew alongside Xiangyang City and Xiangcheng District. Xiangyang "Gulongzhong" shaped the Xiangcheng District landscape across the Ming and era. Xiangyang "Gulongzhong" belongs to the Ming and building heritage of Hubei Province. Xiangyang "Gulongzhong" reflects Ming and building practice in Xiangcheng District.
 
 ## Architecture
 Xiangyang "Gulongzhong" in Xiangcheng District shows building form from the Ming and era. Details of Xiangyang "Gulongzhong" show Celebrity Former work in Xiangcheng District. Xiangyang "Gulongzhong" sits in Xiangcheng District with Celebrity Former features. Xiangyang "Gulongzhong" is recorded as Ming and building in Xiangcheng District. Xiangyang "Gulongzhong" carries Celebrity Former heritage in Xiangcheng District, Xiangyang City.

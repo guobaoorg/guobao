@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Slaughterhouse of the Shanghai Ministry of Works Bureau is a 1933 landmark in Hongkou District, Shanghai City, Shanghai City. Former Site of the Slaughterhouse of the Shanghai Ministry of Works Bureau lies in Shanghai City, within Shanghai City and Hongkou District. Former Site of the Slaughterhouse of the Shanghai Ministry of Works Bureau joined the national list in 2019 near Shanghai City.
+Former Site of the Slaughterhouse of the Shanghai Ministry of Works Bureau represents Industrial Heritage heritage in Hongkou District, Shanghai City. Former Site of the Slaughterhouse of the Shanghai Ministry of Works Bureau lies in Shanghai City, within Shanghai City and Hongkou District. Former Site of the Slaughterhouse of the Shanghai Ministry of Works Bureau joined the national list in 2019 near Shanghai City.
 
 ## History
 Former Site of the Slaughterhouse of the Shanghai Ministry of Works Bureau has 1933 origins in Shanghai City.

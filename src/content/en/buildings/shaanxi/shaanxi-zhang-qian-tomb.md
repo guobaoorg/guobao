@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhang Qian Tomb stands at 33.2194 N, 107.2498 E in Chenggu County, Hanzhong City. Zhang Qian Tomb belongs to the Han tomb group of Chenggu County. Zhang Qian Tomb joined the national list in 2006 near Hanzhong City. Records for Zhang Qian Tomb place it in Chenggu County, Hanzhong City.
+Zhang Qian Tomb belongs to the Han tomb group of Chenggu County. Zhang Qian Tomb is part of World Heritage heritage in Hanzhong City. Zhang Qian Tomb joined the national list in 2006 near Hanzhong City. Records for Zhang Qian Tomb place it in Chenggu County, Hanzhong City.
 
 ## History
 Zhang Qian Tomb in Chenggu County spans the Han era. Local records place Zhang Qian Tomb within Chenggu County history. Zhang Qian Tomb is recorded as Han tomb in Chenggu County.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Third Line Rocket Launcher Assembly Plant is located at 32.3613 N, 111.6780 E in Laohekou City, Xiangyang City, Hubei Province. Former Site of the Third Line Rocket Launcher Assembly Plant belongs to the 1970 landmark group of Laohekou City. Former Site of the Third Line Rocket Launcher Assembly Plant joined the national list in 2019 near Xiangyang City. Former Site of the Third Line Rocket Launcher Assembly Plant reflects 1970 building practice in Laohekou City.
+Former Site of the Third Line Rocket Launcher Assembly Plant is a 1970 landmark in Laohekou City, Xiangyang City, Hubei Province. Former Site of the Third Line Rocket Launcher Assembly Plant belongs to the 1970 landmark group of Laohekou City. Former Site of the Third Line Rocket Launcher Assembly Plant joined the national list in 2019 near Xiangyang City. Former Site of the Third Line Rocket Launcher Assembly Plant reflects 1970 building practice in Laohekou City.
 
 ## History
 Records in Xiangyang City document Former Site of the Third Line Rocket Launcher Assembly Plant and Laohekou City history.

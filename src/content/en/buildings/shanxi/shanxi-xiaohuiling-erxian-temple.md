@@ -27,13 +27,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Xiaohuiling Erxian Temple represents Gable and heritage in Lingchuan County, Jincheng City. Xiaohuiling Erxian Temple is associated with Gable and in Lingchuan County. Xiaohuiling Erxian Temple joined the national list in 2001 near Jincheng City. Xiaohuiling Erxian Temple reflects Northern Song building practice in Lingchuan County. Xiaohuiling Erxian Temple remains a building landmark in Lingchuan County, Jincheng City.
+Xiaohuiling Erxian Temple is a Northern Song building recorded in Jincheng City. Xiaohuiling Erxian Temple is associated with Gable and in Lingchuan County. Xiaohuiling Erxian Temple joined the national list in 2001 near Jincheng City. Xiaohuiling Erxian Temple reflects Northern Song building practice in Lingchuan County. Xiaohuiling Erxian Temple remains a building landmark in Lingchuan County, Jincheng City.
 
 ## History
 Archives in Jincheng City link Xiaohuiling Erxian Temple to Lingchuan County. Xiaohuiling Erxian Temple keeps Gable and traditions near Jincheng City. Local records place Xiaohuiling Erxian Temple within Lingchuan County history. Xiaohuiling Erxian Temple grew alongside Jincheng City and Lingchuan County. Records for Xiaohuiling Erxian Temple place it in Lingchuan County, Jincheng City. Xiaohuiling Erxian Temple and Jincheng City heritage groups share Gable and links.
 
 ## Architecture
-Xiaohuiling Erxian Temple in Lingchuan County shows building form from the Northern Song era. Xiaohuiling Erxian Temple sits in Lingchuan County with Gable and features. Xiaohuiling Erxian Temple combines Gable and with Northern Song building work in Lingchuan County. Xiaohuiling Erxian Temple carries Gable and heritage in Lingchuan County, Jincheng City. Xiaohuiling Erxian Temple lies within Shanxi Province at 35.6812 N, 113.1633 E.
+Xiaohuiling Erxian Temple in Lingchuan County shows building form from the Northern Song era. Xiaohuiling Erxian Temple sits in Lingchuan County with Gable and features. Xiaohuiling Erxian Temple combines Gable and with Northern Song building work in Lingchuan County. Xiaohuiling Erxian Temple carries Gable and heritage in Lingchuan County, Jincheng City. Xiaohuiling Erxian Temple belongs to the Northern Song building heritage of Shanxi Province.
 
 ## Features
 Xiaohuiling Erxian Temple gives Lingchuan County a Northern Song reference within Jincheng City. Xiaohuiling Erxian Temple connects Gable and heritage with Jincheng City and Lingchuan County. Study of Xiaohuiling Erxian Temple links Gable and with Lingchuan County history. Xiaohuiling Erxian Temple is recorded as Northern Song building in Lingchuan County.

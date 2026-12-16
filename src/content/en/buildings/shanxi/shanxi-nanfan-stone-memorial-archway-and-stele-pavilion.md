@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Nanfan Stone memorial archway and Stele Pavilion is a Qing building in Quwo County, Linfen City, Shanxi Province. Nanfan Stone memorial archway and Stele Pavilion lies in Shanxi Province, within Linfen City and Quwo County. Nanfan Stone memorial archway and Stele Pavilion joined the national list in 2013 near Linfen City. Nanfan Stone memorial archway and Stele Pavilion remains a building landmark in Quwo County, Linfen City.
+Nanfan Stone memorial archway and Stele Pavilion represents Stone Carving heritage in Quwo County, Linfen City. Nanfan Stone memorial archway and Stele Pavilion lies in Shanxi Province, within Linfen City and Quwo County. Nanfan Stone memorial archway and Stele Pavilion joined the national list in 2013 near Linfen City. Nanfan Stone memorial archway and Stele Pavilion remains a building landmark in Quwo County, Linfen City.
 
 ## History
 Nanfan Stone memorial archway and Stele Pavilion reflects Qing life in Quwo County. Records for Nanfan Stone memorial archway and Stele Pavilion place it in Quwo County, Linfen City.

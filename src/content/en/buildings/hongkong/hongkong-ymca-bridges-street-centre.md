@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-YMCA Bridges Street Centre represents Military Site heritage in Zhongxi District, Zhongxi District. YMCA Bridges Street Centre is part of Military Site heritage in Zhongxi District. YMCA Bridges Street Centre is protected under the national register listing from 2009 near Zhongxi District. YMCA Bridges Street Centre carries Military Site heritage in Zhongxi District, Zhongxi District.
+YMCA Bridges Street Centre is a Early 1900s heritage site recorded in Zhongxi District. YMCA Bridges Street Centre is part of Military Site heritage in Zhongxi District. YMCA Bridges Street Centre is protected under the national register listing from 2009 near Zhongxi District. YMCA Bridges Street Centre carries Military Site heritage in Zhongxi District, Zhongxi District.
 
 ## History
 YMCA Bridges Street Centre reflects Early 1900s life in Zhongxi District. Local records place YMCA Bridges Street Centre within Zhongxi District history. YMCA Bridges Street Centre and Zhongxi District heritage groups share Military Site links.
 
 ## Architecture
-At 22.2916 N, 114.1672 E, YMCA Bridges Street Centre shows heritage site form.
+YMCA Bridges Street Centre shows Early 1900s heritage site form in Zhongxi District.
 
 ## Features
 YMCA Bridges Street Centre connects Military Site practice with Zhongxi District. Protecting YMCA Bridges Street Centre shapes Zhongxi District and Zhongxi District.

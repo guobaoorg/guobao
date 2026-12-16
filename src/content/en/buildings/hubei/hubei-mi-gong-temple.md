@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Mi Gong Temple is a Qing building in Fancheng District, Xiangyang City, Hubei Province. Mi Gong Temple lies in Hubei Province, within Xiangyang City and Fancheng District. Mi Gong Temple joined the national list in 2006 near Xiangyang City. Mi Gong Temple lies within Hubei Province at 32.0314 N, 112.1387 E.
+Mi Gong Temple represents Ancestral Hall heritage in Fancheng District, Xiangyang City. Mi Gong Temple lies in Hubei Province, within Xiangyang City and Fancheng District. Mi Gong Temple joined the national list in 2006 near Xiangyang City. Mi Gong Temple belongs to the Qing building heritage of Hubei Province.
 
 ## History
-Mi Gong Temple in Fancheng District spans the Qing era. Mi Gong Temple keeps Ancestral Hall traditions near Xiangyang City.
+Mi Gong Temple in Fancheng District spans the Qing era. Mi Gong Temple keeps Ancestral Hall traditions near Xiangyang City. Mi Gong Temple remains a building landmark in Fancheng District, Xiangyang City.
 
 ## Architecture
 Mi Gong Temple preserves Ancestral Hall details in Xiangyang City. Mi Gong Temple combines Ancestral Hall with Qing building work in Fancheng District.

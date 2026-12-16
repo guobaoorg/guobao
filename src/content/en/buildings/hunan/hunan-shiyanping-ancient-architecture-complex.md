@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shiyanping Ancient Architecture Complex is a Republic building in Yongding District, Zhangjiajie City, Hunan Province. Shiyanping Ancient Architecture Complex preserves Residence features in Yongding District. Shiyanping Ancient Architecture Complex joined the national list in 2013 near Zhangjiajie City. Shiyanping Ancient Architecture Complex lies within Hunan Province at 29.1229 N, 110.5324 E.
+Shiyanping Ancient Architecture Complex represents Residence heritage in Yongding District, Zhangjiajie City. Shiyanping Ancient Architecture Complex preserves Residence features in Yongding District. Shiyanping Ancient Architecture Complex joined the national list in 2013 near Zhangjiajie City. Shiyanping Ancient Architecture Complex belongs to the Republic building heritage of Hunan Province.
 
 ## History
 Records in Zhangjiajie City document Shiyanping Ancient Architecture Complex and Yongding District history. Shiyanping Ancient Architecture Complex remains a building landmark in Yongding District, Zhangjiajie City.

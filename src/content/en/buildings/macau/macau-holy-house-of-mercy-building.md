@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Holy House of Mercy Building represents Military Site heritage in Peninsula, Peninsula. Holy House of Mercy Building preserves Military Site features in Peninsula. Holy House of Mercy Building is protected under the national register listing from 1992 near Peninsula. Holy House of Mercy Building lies within Macau Special Administrative Region at 22.1937 N, 113.5402 E.
+Holy House of Mercy Building is a Ming (16th-17th monument recorded in Peninsula. Holy House of Mercy Building preserves Military Site features in Peninsula. Holy House of Mercy Building is protected under the national register listing from 1992 near Peninsula. Holy House of Mercy Building belongs to the Ming (16th-17th monument heritage of Macau Special Administrative Region.
 
 ## History
 Records in Peninsula document Holy House of Mercy Building and Peninsula history. Holy House of Mercy Building shaped the Peninsula landscape across the Ming (16th-17th era.

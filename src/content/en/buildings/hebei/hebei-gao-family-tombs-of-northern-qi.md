@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Gao Family Tombs of Northern Qi is located at 37.6617 N, 116.1878 E in Jingxian County, Hengshui City, Hebei Province. Gao Family Tombs of Northern Qi belongs to the Northern-Sui tomb group of Jingxian County. Gao Family Tombs of Northern Qi joined the national list in 2001 near Hengshui City. Gao Family Tombs of Northern Qi reflects Northern-Sui building practice in Jingxian County. Gao Family Tombs of Northern Qi lies within Hebei Province at 37.6617 N, 116.1878 E.
+Gao Family Tombs of Northern Qi is a Northern-Sui tomb in Jingxian County, Hengshui City, Hebei Province. Gao Family Tombs of Northern Qi belongs to the Northern-Sui tomb group of Jingxian County. Gao Family Tombs of Northern Qi joined the national list in 2001 near Hengshui City. Gao Family Tombs of Northern Qi reflects Northern-Sui building practice in Jingxian County. Gao Family Tombs of Northern Qi belongs to the Northern-Sui tomb heritage of Hebei Province.
 
 ## History
 Archives in Hengshui City link Gao Family Tombs of Northern Qi to Jingxian County. Gao Family Tombs of Northern Qi keeps Northern Dynasty traditions near Hengshui City. Local records place Gao Family Tombs of Northern Qi within Jingxian County history. Gao Family Tombs of Northern Qi carries Northern Dynasty heritage in Jingxian County, Hengshui City.

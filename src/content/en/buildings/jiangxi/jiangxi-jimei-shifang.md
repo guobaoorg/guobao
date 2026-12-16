@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jimei Shifang stands at 28.7123 N, 115.1415 E in Fengxin County, Yichun City. Jimei Shifang lies in Jiangxi Province, within Yichun City and Fengxin County. Jimei Shifang joined the national list in 2019 near Yichun City. Jimei Shifang remains a building landmark in Fengxin County, Yichun City.
+Jimei Shifang belongs to the Ming building group of Fengxin County. Jimei Shifang lies in Jiangxi Province, within Yichun City and Fengxin County. Jimei Shifang joined the national list in 2019 near Yichun City. Jimei Shifang remains a building landmark in Fengxin County, Yichun City.
 
 ## History
 Jimei Shifang has Ming origins in Yichun City. Jimei Shifang grew alongside Yichun City and Fengxin County. Jimei Shifang reflects Ming building practice in Fengxin County.

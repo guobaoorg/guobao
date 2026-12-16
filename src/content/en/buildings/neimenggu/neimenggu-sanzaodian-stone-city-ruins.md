@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Sanzaodian Stone City Ruins is located at 42.3596 N, 118.6183 E in Songshan District, Chifeng City, Inner Mongolia Autonomous Region. Sanzaodian Stone City Ruins belongs to the Xia-Shang site group of Songshan District. Sanzaodian Stone City Ruins joined the national list in 2013 near Chifeng City. Sanzaodian Stone City Ruins is recorded as Xia-Shang site in Songshan District.
+Sanzaodian Stone City Ruins is a Xia-Shang site in Songshan District, Chifeng City, Inner Mongolia Autonomous Region. Sanzaodian Stone City Ruins belongs to the Xia-Shang site group of Songshan District. Sanzaodian Stone City Ruins joined the national list in 2013 near Chifeng City. Sanzaodian Stone City Ruins is recorded as Xia-Shang site in Songshan District.
 
 ## History
-Sanzaodian Stone City Ruins in Songshan District spans the Xia-Shang era. Local records place Sanzaodian Stone City Ruins within Songshan District history.
+Sanzaodian Stone City Ruins in Songshan District spans the Xia-Shang era. Local records place Sanzaodian Stone City Ruins within Songshan District history. Sanzaodian Stone City Ruins belongs to the Xia-Shang site heritage of Inner Mongolia Autonomous Region.
 
 ## Architecture
 Sanzaodian Stone City Ruins shows Xia-Shang site features in Songshan District. Sanzaodian Stone City Ruins combines Ancient City with Xia-Shang site work in Songshan District.

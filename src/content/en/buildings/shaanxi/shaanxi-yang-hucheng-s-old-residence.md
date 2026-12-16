@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yang Hucheng's Old Residence stands at 34.9549 N, 109.5797 E in Pucheng County, Weinan City. Yang Hucheng's Old Residence belongs to the 1934 landmark group of Pucheng County. Yang Hucheng's Old Residence joined the national list in 2013 near Weinan City. Yang Hucheng's Old Residence remains a landmark landmark in Pucheng County, Weinan City.
+Yang Hucheng's Old Residence belongs to the 1934 landmark group of Pucheng County. Yang Hucheng's Old Residence is part of Celebrity Former heritage in Weinan City. Yang Hucheng's Old Residence joined the national list in 2013 near Weinan City. Yang Hucheng's Old Residence remains a landmark landmark in Pucheng County, Weinan City.
 
 ## History
 Yang Hucheng's Old Residence in Pucheng County spans the 1934 era. Yang Hucheng's Old Residence keeps Celebrity Former traditions near Weinan City. Yang Hucheng's Old Residence reflects 1934 building practice in Pucheng County.

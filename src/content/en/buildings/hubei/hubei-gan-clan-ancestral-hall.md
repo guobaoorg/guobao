@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Gan Clan Ancestral Hall represents Brick and heritage in Zhuxi County, Shiyan City. Gan Clan Ancestral Hall lies in Hubei Province, within Shiyan City and Zhuxi County. Gan Clan Ancestral Hall joined the national list in 2013 near Shiyan City. Gan Clan Ancestral Hall reflects Qing building practice in Zhuxi County.
+Gan Clan Ancestral Hall is a Qing building recorded in Shiyan City. Gan Clan Ancestral Hall lies in Hubei Province, within Shiyan City and Zhuxi County. Gan Clan Ancestral Hall joined the national list in 2013 near Shiyan City. Gan Clan Ancestral Hall reflects Qing building practice in Zhuxi County.
 
 ## History
 Records in Shiyan City document Gan Clan Ancestral Hall and Zhuxi County history. Gan Clan Ancestral Hall carries Brick and heritage in Zhuxi County, Shiyan City.

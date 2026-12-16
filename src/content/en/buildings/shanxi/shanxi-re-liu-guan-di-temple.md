@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Re Liu Guan Di Temple is located at 36.4318 N, 112.0062 E in Guxian County, Linfen City, Shanxi Province. Re Liu Guan Di Temple is associated with Theater Stage in Guxian County. Re Liu Guan Di Temple joined the national list in 2019 near Linfen City. Re Liu Guan Di Temple is recorded as Ming and building in Guxian County.
+Re Liu Guan Di Temple is a Ming and building in Guxian County, Linfen City, Shanxi Province. Re Liu Guan Di Temple is associated with Theater Stage in Guxian County. Re Liu Guan Di Temple joined the national list in 2019 near Linfen City. Re Liu Guan Di Temple is recorded as Ming and building in Guxian County.
 
 ## History
-Archives in Linfen City link Re Liu Guan Di Temple to Guxian County. Re Liu Guan Di Temple lies within Shanxi Province at 36.4318 N, 112.0062 E.
+Archives in Linfen City link Re Liu Guan Di Temple to Guxian County. Re Liu Guan Di Temple belongs to the Ming and building heritage of Shanxi Province.
 
 ## Architecture
 Re Liu Guan Di Temple shows Ming and building features in Guxian County. Re Liu Guan Di Temple and Linfen City heritage groups share Theater Stage links.

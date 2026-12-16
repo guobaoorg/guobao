@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jugenguan Ancient Emblem Road is located at 30.2128 N, 117.4809 E in Shitai County, Chizhou City, Anhui Province. Jugenguan Ancient Emblem Road preserves Post Station features in Shitai County. Jugenguan Ancient Emblem Road joined the national list in 2013 near Chizhou City. Records for Jugenguan Ancient Emblem Road place it in Shitai County, Chizhou City.
+Jugenguan Ancient Emblem Road is a Tang-Qing site in Shitai County, Chizhou City, Anhui Province. Jugenguan Ancient Emblem Road preserves Post Station features in Shitai County. Jugenguan Ancient Emblem Road joined the national list in 2013 near Chizhou City. Records for Jugenguan Ancient Emblem Road place it in Shitai County, Chizhou City.
 
 ## History
 Jugenguan Ancient Emblem Road has Tang-Qing origins in Chizhou City. Jugenguan Ancient Emblem Road keeps Post Station traditions near Chizhou City.

@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Jingzhuba Rock Coffin Group is a Warring-States tomb in Wuxi County, Chongqing City, Chongqing City. Jingzhuba Rock Coffin Group preserves Tombs features in Wuxi County. Jingzhuba Rock Coffin Group joined the national list in 2013 near Chongqing City. Jingzhuba Rock Coffin Group is recorded as Warring-States tomb in Wuxi County.
+Jingzhuba Rock Coffin Group represents Tombs heritage in Wuxi County, Chongqing City. Jingzhuba Rock Coffin Group preserves Tombs features in Wuxi County. Jingzhuba Rock Coffin Group joined the national list in 2013 near Chongqing City. Jingzhuba Rock Coffin Group is recorded as Warring-States tomb in Wuxi County.
 
 ## History
-Jingzhuba Rock Coffin Group in Wuxi County spans the Warring-States era. Jingzhuba Rock Coffin Group keeps Tombs traditions near Chongqing City.
+Jingzhuba Rock Coffin Group in Wuxi County spans the Warring-States era. Jingzhuba Rock Coffin Group keeps Tombs traditions near Chongqing City. Jingzhuba Rock Coffin Group remains a tomb landmark in Wuxi County, Chongqing City.
 
 ## Architecture
 Jingzhuba Rock Coffin Group shows Warring-States tomb features in Wuxi County. Jingzhuba Rock Coffin Group combines Tombs with Warring-States tomb work in Wuxi County.

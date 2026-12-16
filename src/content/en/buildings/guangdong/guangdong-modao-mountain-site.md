@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Modao Mountain Site is located at 23.2374 N, 111.5302 E in Yunan County, Yunfu City, Guangdong Province. Modao Mountain Site belongs to the Paleolithic site group of Yunan County. Modao Mountain Site joined the national list in 2019 near Yunfu City. Modao Mountain Site and Yunfu City heritage groups share Paleolithic links.
+Modao Mountain Site is a Paleolithic site in Yunan County, Yunfu City, Guangdong Province. Modao Mountain Site belongs to the Paleolithic site group of Yunan County. Modao Mountain Site joined the national list in 2019 near Yunfu City. Modao Mountain Site and Yunfu City heritage groups share Paleolithic links.
 
 ## History
 Modao Mountain Site in Yunan County spans the Paleolithic era. Local records place Modao Mountain Site within Yunan County history. Modao Mountain Site carries Paleolithic heritage in Yunan County, Yunfu City.

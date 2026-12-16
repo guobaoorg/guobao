@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Babaoshan Revolutionary Cemetery represents Red Tourism heritage in Shijingshan District, Beijing City. Babaoshan Revolutionary Cemetery belongs to the Modern landmark group of Shijingshan District. Babaoshan Revolutionary Cemetery joined the national list in 2013 near Beijing City. Babaoshan Revolutionary Cemetery reflects Modern building practice in Shijingshan District.
+Babaoshan Revolutionary Cemetery is a Modern landmark recorded in Beijing City. Babaoshan Revolutionary Cemetery belongs to the Modern landmark group of Shijingshan District. Babaoshan Revolutionary Cemetery joined the national list in 2013 near Beijing City. Babaoshan Revolutionary Cemetery reflects Modern building practice in Shijingshan District.
 
 ## History
 Babaoshan Revolutionary Cemetery in Shijingshan District spans the Modern era. Babaoshan Revolutionary Cemetery grew alongside Beijing City and Shijingshan District. Babaoshan Revolutionary Cemetery and Beijing City heritage groups share Red Tourism links.

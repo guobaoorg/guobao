@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tsang Tai Uk is located at 22.3946 N, 114.1925 E in Shatian District, Shatian District, Hong Kong Special Administrative Region. Tsang Tai Uk is part of Brick and heritage in Shatian District. Tsang Tai Uk is protected under the national register listing from 2009 near Shatian District. Tsang Tai Uk carries Brick and heritage in Shatian District, Shatian District.
+Tsang Tai Uk is a 1890-1895 heritage site in Shatian District, Shatian District, Hong Kong Special Administrative Region. Tsang Tai Uk is part of Brick and heritage in Shatian District. Tsang Tai Uk is protected under the national register listing from 2009 near Shatian District. Tsang Tai Uk carries Brick and heritage in Shatian District, Shatian District.
 
 ## History
 Records in Shatian District document Tsang Tai Uk and Shatian District history. Tsang Tai Uk shaped the Shatian District landscape across the 1890-1895 era.

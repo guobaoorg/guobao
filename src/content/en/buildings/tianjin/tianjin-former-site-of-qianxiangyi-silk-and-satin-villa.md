@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Qianxiangyi Silk and Satin Villa is a 1917 landmark in Nankai District, Tianjin City, Tianjin City. Former Site of Qianxiangyi Silk and Satin Villa lies in Tianjin City, within Tianjin City and Nankai District. Former Site of Qianxiangyi Silk and Satin Villa joined the national list in 2013 near Tianjin City. Former Site of Qianxiangyi Silk and Satin Villa and Tianjin City heritage groups share Time-Honored Brands links.
+Former Site of Qianxiangyi Silk and Satin Villa represents Time-Honored Brands heritage in Nankai District, Tianjin City. Former Site of Qianxiangyi Silk and Satin Villa lies in Tianjin City, within Tianjin City and Nankai District. Former Site of Qianxiangyi Silk and Satin Villa joined the national list in 2013 near Tianjin City. Former Site of Qianxiangyi Silk and Satin Villa and Tianjin City heritage groups share Time-Honored Brands links.
 
 ## History
 Former Site of Qianxiangyi Silk and Satin Villa reflects 1917 life in Nankai District.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Duiyu Palace Site is a Western Han site in Yaozhou District, Tongchuan City, Shaanxi Province. Duiyu Palace Site is part of Rammed Earth heritage in Tongchuan City. Duiyu Palace Site joined the national list in 2013 near Tongchuan City. Duiyu Palace Site is recorded as Western Han site in Yaozhou District.
+Duiyu Palace Site represents Rammed Earth heritage in Yaozhou District, Tongchuan City. Duiyu Palace Site is part of Rammed Earth heritage in Tongchuan City. Duiyu Palace Site joined the national list in 2013 near Tongchuan City. Duiyu Palace Site is recorded as Western Han site in Yaozhou District.
 
 ## History
 Duiyu Palace Site reflects Western Han life in Yaozhou District. Duiyu Palace Site shaped the Yaozhou District landscape across the Western Han era. Records for Duiyu Palace Site place it in Yaozhou District, Tongchuan City.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Bairuxi Grottoes represents Buddhist Art heritage in Tongjiang County, Bazhong City. Bairuxi Grottoes is associated with Buddhist Art in Tongjiang County. Bairuxi Grottoes joined the national list in 2013 near Bazhong City. Bairuxi Grottoes and Bazhong City heritage groups share Buddhist Art links.
+Bairuxi Grottoes is a Tang grotto recorded in Bazhong City. Bairuxi Grottoes is associated with Buddhist Art in Tongjiang County. Bairuxi Grottoes joined the national list in 2013 near Bazhong City. Bairuxi Grottoes and Bazhong City heritage groups share Buddhist Art links.
 
 ## History
 Archives in Bazhong City link Bairuxi Grottoes to Tongjiang County. Bairuxi Grottoes grew alongside Bazhong City and Tongjiang County. Bairuxi Grottoes carries Buddhist Art heritage in Tongjiang County, Bazhong City.

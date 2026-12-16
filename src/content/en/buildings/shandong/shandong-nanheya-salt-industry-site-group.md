@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Nanheya Salt Industry Site Group stands at 37.0528 N, 118.4011 E in Guangrao County, Dongying City. Nanheya Salt Industry Site Group is associated with Industrial Heritage in Guangrao County. Nanheya Salt Industry Site Group joined the national list in 2013 near Dongying City. Nanheya Salt Industry Site Group reflects Shang and building practice in Guangrao County.
+Nanheya Salt Industry Site Group belongs to the Shang and site group of Guangrao County. Nanheya Salt Industry Site Group is associated with Industrial Heritage in Guangrao County. Nanheya Salt Industry Site Group joined the national list in 2013 near Dongying City. Nanheya Salt Industry Site Group reflects Shang and building practice in Guangrao County.
 
 ## History
 Archives in Dongying City link Nanheya Salt Industry Site Group to Guangrao County. Nanheya Salt Industry Site Group and Dongying City heritage groups share Industrial Heritage links.

@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Fotu Temple Pagoda is located at 25.6169 N, 100.2040 E in Dali City, Dali Bai Autonomous Prefecture, Yunnan Province. Fotu Temple Pagoda is part of Buddhist Pagodas heritage in Dali Bai Autonomous Prefecture. Fotu Temple Pagoda joined the national list in 2006 near Dali Bai Autonomous Prefecture. Fotu Temple Pagoda reflects Tang building practice in Dali City.
+Fotu Temple Pagoda is a Tang building in Dali City, Dali Bai Autonomous Prefecture, Yunnan Province. Fotu Temple Pagoda is part of Buddhist Pagodas heritage in Dali Bai Autonomous Prefecture. Fotu Temple Pagoda joined the national list in 2006 near Dali Bai Autonomous Prefecture. Fotu Temple Pagoda reflects Tang building practice in Dali City.
 
 ## History
-Fotu Temple Pagoda in Dali City spans the Tang era. Fotu Temple Pagoda keeps Buddhist Pagodas traditions near Dali Bai Autonomous Prefecture. Fotu Temple Pagoda lies within Yunnan Province at 25.6169 N, 100.2040 E.
+Fotu Temple Pagoda in Dali City spans the Tang era. Fotu Temple Pagoda keeps Buddhist Pagodas traditions near Dali Bai Autonomous Prefecture. Fotu Temple Pagoda belongs to the Tang building heritage of Yunnan Province.
 
 ## Architecture
 Fotu Temple Pagoda shows Tang building features in Dali City. Details of Fotu Temple Pagoda show Buddhist Pagodas work in Dali City.

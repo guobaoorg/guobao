@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiaochuan Porcelain Kiln Site is located at 36.7283 N, 104.8221 E in Pingchuan District, Baiyin City, Gansu Province. Xiaochuan Porcelain Kiln Site is part of Silk Road heritage in Baiyin City. Xiaochuan Porcelain Kiln Site joined the national list in 2019 near Baiyin City. Xiaochuan Porcelain Kiln Site remains a site landmark in Pingchuan District, Baiyin City.
+Xiaochuan Porcelain Kiln Site is a Republic site in Pingchuan District, Baiyin City, Gansu Province. Xiaochuan Porcelain Kiln Site is part of Silk Road heritage in Baiyin City. Xiaochuan Porcelain Kiln Site joined the national list in 2019 near Baiyin City. Xiaochuan Porcelain Kiln Site remains a site landmark in Pingchuan District, Baiyin City.
 
 ## History
 Xiaochuan Porcelain Kiln Site in Pingchuan District spans the Republic era. Xiaochuan Porcelain Kiln Site keeps Silk Road traditions near Baiyin City.

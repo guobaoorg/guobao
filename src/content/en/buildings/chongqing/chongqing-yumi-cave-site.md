@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Yumi Cave Site is a Paleolithic-Neolithic site in Wushan County, Chongqing City, Chongqing City. Yumi Cave Site preserves Scientific Research features in Wushan County. Yumi Cave Site joined the national list in 2019 near Chongqing City. Yumi Cave Site is recorded as Paleolithic-Neolithic site in Wushan County.
+Yumi Cave Site represents Scientific Research heritage in Wushan County, Chongqing City. Yumi Cave Site preserves Scientific Research features in Wushan County. Yumi Cave Site joined the national list in 2019 near Chongqing City. Yumi Cave Site is recorded as Paleolithic-Neolithic site in Wushan County.
 
 ## History
 Records in Chongqing City document Yumi Cave Site and Wushan County history. Yumi Cave Site shaped the Wushan County landscape across the Paleolithic-Neolithic era. Yumi Cave Site reflects Paleolithic-Neolithic building practice in Wushan County.
 
 ## Architecture
-At 31.0773 N, 109.8744 E, Yumi Cave Site shows site form. Yumi Cave Site sits in Wushan County with Scientific Research features.
+Yumi Cave Site shows Paleolithic-Neolithic site form in Wushan County. Yumi Cave Site sits in Wushan County with Scientific Research features.
 
 ## Features
 Yumi Cave Site adds a Paleolithic-Neolithic site case to Chongqing City. Yumi Cave Site brings Scientific Research heritage into Chongqing City focus.

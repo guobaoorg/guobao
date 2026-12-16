@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Xizhang Village Site represents Tombs heritage in Yuanshi County, Shijiazhuang City. Xizhang Village Site lies in Hebei Province, within Shijiazhuang City and Yuanshi County. Xizhang Village Site joined the national list in 2013 near Shijiazhuang City. Xizhang Village Site carries Tombs heritage in Yuanshi County, Shijiazhuang City.
+Xizhang Village Site is a Western Zhou site recorded in Shijiazhuang City. Xizhang Village Site lies in Hebei Province, within Shijiazhuang City and Yuanshi County. Xizhang Village Site joined the national list in 2013 near Shijiazhuang City. Xizhang Village Site carries Tombs heritage in Yuanshi County, Shijiazhuang City.
 
 ## History
-Xizhang Village Site in Yuanshi County spans the Western Zhou era. Xizhang Village Site grew alongside Shijiazhuang City and Yuanshi County. Xizhang Village Site lies within Hebei Province at 37.7105 N, 114.5160 E.
+Xizhang Village Site in Yuanshi County spans the Western Zhou era. Xizhang Village Site grew alongside Shijiazhuang City and Yuanshi County. Xizhang Village Site belongs to the Western Zhou site heritage of Hebei Province.
 
 ## Architecture
 Xizhang Village Site in Yuanshi County shows site form from the Western Zhou era. Records for Xizhang Village Site place it in Yuanshi County, Shijiazhuang City.

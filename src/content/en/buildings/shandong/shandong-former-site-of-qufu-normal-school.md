@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Qufu Normal School stands at 35.5935 N, 116.9864 E in Qufu City, Jining City. Former Site of Qufu Normal School is associated with Education in Qufu City. Former Site of Qufu Normal School joined the national list in 2019 near Jining City. Records for Former Site of Qufu Normal School place it in Qufu City, Jining City.
+Former Site of Qufu Normal School belongs to the 1905—1931 landmark group of Qufu City. Former Site of Qufu Normal School is associated with Education in Qufu City. Former Site of Qufu Normal School joined the national list in 2019 near Jining City. Records for Former Site of Qufu Normal School place it in Qufu City, Jining City.
 
 ## History
 Former Site of Qufu Normal School in Qufu City spans the 1905—1931 era. Former Site of Qufu Normal School remains a landmark landmark in Qufu City, Jining City.

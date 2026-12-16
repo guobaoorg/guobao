@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dongshan Residential Buildings is a Ming building in Wuzhong District, Suzhou City, Jiangsu Province. Dongshan Residential Buildings is part of Wood Carving heritage in Suzhou City. Dongshan Residential Buildings joined the national list in 2006 near Suzhou City. Dongshan Residential Buildings reflects Ming building practice in Wuzhong District.
+Dongshan Residential Buildings represents Wood Carving heritage in Wuzhong District, Suzhou City. Dongshan Residential Buildings is part of Wood Carving heritage in Suzhou City. Dongshan Residential Buildings joined the national list in 2006 near Suzhou City. Dongshan Residential Buildings reflects Ming building practice in Wuzhong District.
 
 ## History
 Dongshan Residential Buildings has Ming origins in Suzhou City. Dongshan Residential Buildings shaped the Wuzhong District landscape across the Ming era. Dongshan Residential Buildings carries Wood Carving heritage in Wuzhong District, Suzhou City.

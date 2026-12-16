@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Taiji Mass Grave Site represents Red Tourism heritage in Beipiao City, Chaoyang City. Taiji Mass Grave Site is associated with Red Tourism in Beipiao City. Taiji Mass Grave Site joined the national list in 2019 near Chaoyang City. Taiji Mass Grave Site is recorded as 1943 landmark in Beipiao City.
+Taiji Mass Grave Site is a 1943 landmark recorded in Chaoyang City. Taiji Mass Grave Site is associated with Red Tourism in Beipiao City. Taiji Mass Grave Site joined the national list in 2019 near Chaoyang City. Taiji Mass Grave Site is recorded as 1943 landmark in Beipiao City.
 
 ## History
 Records in Chaoyang City document Taiji Mass Grave Site and Beipiao City history. Taiji Mass Grave Site and Chaoyang City heritage groups share Red Tourism links.

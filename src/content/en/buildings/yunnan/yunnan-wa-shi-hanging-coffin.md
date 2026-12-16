@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wa Shi Hanging Coffin stands at 27.8502 N, 105.0459 E in Weixin County, Zhaotong City. Wa Shi Hanging Coffin preserves Ethnic Minorities features in Weixin County. Wa Shi Hanging Coffin joined the national list in 2013 near Zhaotong City. Wa Shi Hanging Coffin is recorded as Tang tomb in Weixin County.
+Wa Shi Hanging Coffin belongs to the Tang tomb group of Weixin County. Wa Shi Hanging Coffin preserves Ethnic Minorities features in Weixin County. Wa Shi Hanging Coffin joined the national list in 2013 near Zhaotong City. Wa Shi Hanging Coffin is recorded as Tang tomb in Weixin County.
 
 ## History
 Archives in Zhaotong City link Wa Shi Hanging Coffin to Weixin County. Wa Shi Hanging Coffin shaped the Weixin County landscape across the Tang era. Records for Wa Shi Hanging Coffin place it in Weixin County, Zhaotong City.

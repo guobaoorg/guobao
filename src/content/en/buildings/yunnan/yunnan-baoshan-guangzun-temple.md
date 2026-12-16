@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Baoshan Guangzun Temple represents Chinese Buddhism heritage in Longyang District, Baoshan City. Baoshan Guangzun Temple is part of Chinese Buddhism heritage in Baoshan City. Baoshan Guangzun Temple joined the national list in 2019 near Baoshan City. Baoshan Guangzun Temple remains a building landmark in Longyang District, Baoshan City.
+Baoshan Guangzun Temple is a Republic building recorded in Baoshan City. Baoshan Guangzun Temple is part of Chinese Buddhism heritage in Baoshan City. Baoshan Guangzun Temple joined the national list in 2019 near Baoshan City. Baoshan Guangzun Temple remains a building landmark in Longyang District, Baoshan City.
 
 ## History
-Baoshan Guangzun Temple has Republic origins in Baoshan City. Local records place Baoshan Guangzun Temple within Longyang District history. Baoshan Guangzun Temple lies within Yunnan Province at 25.1240 N, 99.1647 E.
+Baoshan Guangzun Temple has Republic origins in Baoshan City. Local records place Baoshan Guangzun Temple within Longyang District history. Baoshan Guangzun Temple belongs to the Republic building heritage of Yunnan Province.
 
 ## Architecture
 Baoshan Guangzun Temple retains Chinese Buddhism features near Longyang District. Baoshan Guangzun Temple reflects Republic craft in Baoshan City and Longyang District.

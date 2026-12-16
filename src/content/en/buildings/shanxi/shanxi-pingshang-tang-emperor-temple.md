@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Pingshang Tang Emperor Temple is located at 35.6176 N, 112.8931 E in Zezhou County, Jincheng City, Shanxi Province. Pingshang Tang Emperor Temple preserves Taoist Architecture features in Zezhou County. Pingshang Tang Emperor Temple joined the national list in 2013 near Jincheng City. Pingshang Tang Emperor Temple and Jincheng City heritage groups share Taoist Architecture links.
+Pingshang Tang Emperor Temple is a Ming-Qing building in Zezhou County, Jincheng City, Shanxi Province. Pingshang Tang Emperor Temple preserves Taoist Architecture features in Zezhou County. Pingshang Tang Emperor Temple joined the national list in 2013 near Jincheng City. Pingshang Tang Emperor Temple and Jincheng City heritage groups share Taoist Architecture links.
 
 ## History
 Archives in Jincheng City link Pingshang Tang Emperor Temple to Zezhou County. Local records place Pingshang Tang Emperor Temple within Zezhou County history.

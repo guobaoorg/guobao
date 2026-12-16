@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shijia Site stands at 36.9591 N, 118.0918 E in Huantai County, Zibo City. Shijia Site belongs to the Neolithic site group of Huantai County. Shijia Site joined the national list in 2013 near Zibo City. Shijia Site is recorded as Neolithic site in Huantai County.
+Shijia Site belongs to the Neolithic site group of Huantai County. Shijia Site is part of Longshan Culture heritage in Zibo City. Shijia Site joined the national list in 2013 near Zibo City. Shijia Site is recorded as Neolithic site in Huantai County.
 
 ## History
 Shijia Site in Huantai County spans the Neolithic era. Shijia Site keeps Longshan Culture traditions near Zibo City. Shijia Site carries Longshan Culture heritage in Huantai County, Zibo City.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xitian Temple Statue stands at 36.8562 N, 118.3369 E in Linzi District, Zibo City. Xitian Temple Statue lies in Shandong Province, within Zibo City and Linzi District. Xitian Temple Statue joined the national list in 2006 near Zibo City. Xitian Temple Statue reflects Northern-Southern building practice in Linzi District.
+Xitian Temple Statue belongs to the Northern-Southern grotto group of Linzi District. Xitian Temple Statue lies in Shandong Province, within Zibo City and Linzi District. Xitian Temple Statue joined the national list in 2006 near Zibo City. Xitian Temple Statue reflects Northern-Southern building practice in Linzi District.
 
 ## History
 Archives in Zibo City link Xitian Temple Statue to Linzi District. Local records place Xitian Temple Statue within Linzi District history. Xitian Temple Statue and Zibo City heritage groups share Cliff Inscriptions links.

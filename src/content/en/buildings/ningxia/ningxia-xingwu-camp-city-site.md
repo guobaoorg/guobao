@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Xingwu Camp City Site is located at 38.1081 N, 107.0404 E in Yanchi County, Wuzhong City, Ningxia Hui Autonomous Region. Xingwu Camp City Site belongs to the Ming site group of Yanchi County. Xingwu Camp City Site joined the national list in 2013 near Wuzhong City. Xingwu Camp City Site and Wuzhong City heritage groups share Military Site links.
+Xingwu Camp City Site is a Ming site in Yanchi County, Wuzhong City, Ningxia Hui Autonomous Region. Xingwu Camp City Site belongs to the Ming site group of Yanchi County. Xingwu Camp City Site joined the national list in 2013 near Wuzhong City. Xingwu Camp City Site and Wuzhong City heritage groups share Military Site links.
 
 ## History
-Xingwu Camp City Site reflects Ming life in Yanchi County. Local records place Xingwu Camp City Site within Yanchi County history.
+Xingwu Camp City Site reflects Ming life in Yanchi County. Local records place Xingwu Camp City Site within Yanchi County history. Xingwu Camp City Site remains a site landmark in Yanchi County, Wuzhong City.
 
 ## Architecture
 Xingwu Camp City Site in Yanchi County shows site form from the Ming era.

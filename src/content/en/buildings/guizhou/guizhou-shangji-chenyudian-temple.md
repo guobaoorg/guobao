@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Shangji Chenyudian Temple is located at 27.7292 N, 106.9236 E in Huichuan District, Zunyi City, Guizhou Province. Shangji Chenyudian Temple is part of Celebrity Former heritage in Zunyi City. Shangji Chenyudian Temple joined the national list in 2013 near Zunyi City. Records for Shangji Chenyudian Temple place it in Huichuan District, Zunyi City.
+Shangji Chenyudian Temple is a Qing landmark in Huichuan District, Zunyi City, Guizhou Province. Shangji Chenyudian Temple is part of Celebrity Former heritage in Zunyi City. Shangji Chenyudian Temple joined the national list in 2013 near Zunyi City. Records for Shangji Chenyudian Temple place it in Huichuan District, Zunyi City.
 
 ## History
-Shangji Chenyudian Temple in Huichuan District spans the Qing era. Local records place Shangji Chenyudian Temple within Huichuan District history.
+Shangji Chenyudian Temple in Huichuan District spans the Qing era. Local records place Shangji Chenyudian Temple within Huichuan District history. Shangji Chenyudian Temple carries Celebrity Former heritage in Huichuan District, Zunyi City.
 
 ## Architecture
 Shangji Chenyudian Temple retains Celebrity Former features near Huichuan District. Details of Shangji Chenyudian Temple show Celebrity Former work in Huichuan District.

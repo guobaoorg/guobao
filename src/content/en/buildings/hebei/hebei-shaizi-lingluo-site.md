@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shaizi Lingluo Site represents Neolithic heritage in Yuxian County, Zhangjiakou City. Shaizi Lingluo Site belongs to the Neolithic site group of Yuxian County. Shaizi Lingluo Site joined the national list in 2013 near Zhangjiakou City. Shaizi Lingluo Site is recorded as Neolithic site in Yuxian County.
+Shaizi Lingluo Site is a Neolithic site recorded in Zhangjiakou City. Shaizi Lingluo Site belongs to the Neolithic site group of Yuxian County. Shaizi Lingluo Site joined the national list in 2013 near Zhangjiakou City. Shaizi Lingluo Site is recorded as Neolithic site in Yuxian County.
 
 ## History
 Archives in Zhangjiakou City link Shaizi Lingluo Site to Yuxian County. Shaizi Lingluo Site keeps Neolithic traditions near Zhangjiakou City. Shaizi Lingluo Site and Zhangjiakou City heritage groups share Neolithic links.

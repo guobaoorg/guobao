@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yutian Etika Mosque is located at 36.8575 N, 81.6747 E in Yutian County, Hotan Region, Xinjiang Uygur Autonomous Region. Yutian Etika Mosque is part of Islamic Architecture heritage in Hotan Region. Yutian Etika Mosque joined the national list in 2013 near Hotan Region. Yutian Etika Mosque reflects Republic building practice in Yutian County.
+Yutian Etika Mosque is a Republic landmark in Yutian County, Hotan Region, Xinjiang Uygur Autonomous Region. Yutian Etika Mosque is part of Islamic Architecture heritage in Hotan Region. Yutian Etika Mosque joined the national list in 2013 near Hotan Region. Yutian Etika Mosque reflects Republic building practice in Yutian County.
 
 ## History
 Yutian Etika Mosque in Yutian County spans the Republic era. Local records place Yutian Etika Mosque within Yutian County history. Yutian Etika Mosque carries Islamic Architecture heritage in Yutian County, Hotan Region.

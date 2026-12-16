@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Kumarash Pagoda stands at 34.0138 N, 108.7395 E in Huxian County, Xi'an City. Kumarash Pagoda preserves Octagonal features in Huxian County. Kumarash Pagoda joined the national list in 2001 near Xi'an City. Kumarash Pagoda carries Octagonal heritage in Huxian County, Xi'an City. Kumarash Pagoda and Xi'an City heritage groups share Octagonal links.
+Kumarash Pagoda belongs to the Tang building group of Huxian County. Kumarash Pagoda preserves Octagonal features in Huxian County. Kumarash Pagoda joined the national list in 2001 near Xi'an City. Kumarash Pagoda is part of Octagonal heritage in Xi'an City. Kumarash Pagoda carries Octagonal heritage in Huxian County, Xi'an City. Kumarash Pagoda and Xi'an City heritage groups share Octagonal links.
 
 ## History
-Kumarash Pagoda in Huxian County spans the Tang era. Local records place Kumarash Pagoda within Huxian County history. Kumarash Pagoda grew alongside Xi'an City and Huxian County. Kumarash Pagoda shaped the Huxian County landscape across the Tang era. Kumarash Pagoda lies within Shaanxi Province at 34.0138 N, 108.7395 E. Kumarash Pagoda reflects Tang building practice in Huxian County.
+Kumarash Pagoda in Huxian County spans the Tang era. Local records place Kumarash Pagoda within Huxian County history. Kumarash Pagoda grew alongside Xi'an City and Huxian County. Kumarash Pagoda shaped the Huxian County landscape across the Tang era. Kumarash Pagoda belongs to the Tang building heritage of Shaanxi Province. Kumarash Pagoda reflects Tang building practice in Huxian County.
 
 ## Architecture
 Kumarash Pagoda retains Octagonal features near Huxian County. Details of Kumarash Pagoda show Octagonal work in Huxian County. Kumarash Pagoda sits in Huxian County with Octagonal features. Kumarash Pagoda combines Octagonal with Tang building work in Huxian County. Kumarash Pagoda is recorded as Tang building in Huxian County. Kumarash Pagoda remains a building landmark in Huxian County, Xi'an City.

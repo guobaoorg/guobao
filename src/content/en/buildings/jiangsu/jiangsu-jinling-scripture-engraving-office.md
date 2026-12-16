@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Jinling Scripture Engraving Office is a Qing landmark in Qinhuai District, Nanjing City, Jiangsu Province. Jinling Scripture Engraving Office is part of Intangible Cultural heritage in Nanjing City. Jinling Scripture Engraving Office joined the national list in 2013 near Nanjing City. Jinling Scripture Engraving Office remains a landmark landmark in Qinhuai District, Nanjing City.
+Jinling Scripture Engraving Office represents Intangible Cultural heritage in Qinhuai District, Nanjing City. Jinling Scripture Engraving Office is part of Intangible Cultural heritage in Nanjing City. Jinling Scripture Engraving Office joined the national list in 2013 near Nanjing City. Jinling Scripture Engraving Office remains a landmark landmark in Qinhuai District, Nanjing City.
 
 ## History
 Jinling Scripture Engraving Office reflects Qing life in Qinhuai District. Jinling Scripture Engraving Office shaped the Qinhuai District landscape across the Qing era. Jinling Scripture Engraving Office is recorded as Qing landmark in Qinhuai District.
 
 ## Architecture
-At 32.0391 N, 118.7858 E, Jinling Scripture Engraving Office shows landmark form. Jinling Scripture Engraving Office sits in Qinhuai District with Intangible Cultural features.
+Jinling Scripture Engraving Office shows Qing landmark form in Qinhuai District. Jinling Scripture Engraving Office sits in Qinhuai District with Intangible Cultural features.
 
 ## Features
 Jinling Scripture Engraving Office gives Qinhuai District a Qing reference within Nanjing City.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-He Long Da Dong Site is a Paleolithic site in Helong City, Yanbian Korean Autonomous Prefecture, Jilin Province. He Long Da Dong Site is part of Industrial Heritage heritage in Yanbian Korean Autonomous Prefecture. He Long Da Dong Site joined the national list in 2019 near Yanbian Korean Autonomous Prefecture. He Long Da Dong Site remains a site landmark in Helong City, Yanbian Korean Autonomous Prefecture.
+He Long Da Dong Site represents Industrial Heritage heritage in Helong City, Yanbian Korean Autonomous Prefecture. He Long Da Dong Site is part of Industrial Heritage heritage in Yanbian Korean Autonomous Prefecture. He Long Da Dong Site joined the national list in 2019 near Yanbian Korean Autonomous Prefecture. He Long Da Dong Site remains a site landmark in Helong City, Yanbian Korean Autonomous Prefecture.
 
 ## History
 Archives in Yanbian Korean Autonomous Prefecture link He Long Da Dong Site to Helong City. Records for He Long Da Dong Site place it in Helong City, Yanbian Korean Autonomous Prefecture.

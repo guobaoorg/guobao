@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Baiyun Temple stands at 35.4873 N, 113.5268 E in Huixian County, Xinxiang City. Baiyun Temple is part of Chinese Buddhism heritage in Xinxiang City. Baiyun Temple joined the national list in 2006 near Xinxiang City. Baiyun Temple is recorded as Ming-Qing building in Huixian County.
+Baiyun Temple belongs to the Ming-Qing building group of Huixian County. Baiyun Temple is part of Chinese Buddhism heritage in Xinxiang City. Baiyun Temple joined the national list in 2006 near Xinxiang City. Baiyun Temple is recorded as Ming-Qing building in Huixian County.
 
 ## History
 Baiyun Temple in Huixian County spans the Ming-Qing era. Baiyun Temple shaped the Huixian County landscape across the Ming-Qing era. Baiyun Temple reflects Ming-Qing building practice in Huixian County.

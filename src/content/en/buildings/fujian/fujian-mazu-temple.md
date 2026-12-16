@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Mazu Temple is located at 25.0931 N, 119.1400 E in Xiuyu District, Putian City, Fujian Province. Mazu Temple is associated with World Heritage in Xiuyu District. Mazu Temple joined the national list in 2006 near Putian City. Mazu Temple carries World Heritage heritage in Xiuyu District, Putian City.
+Mazu Temple is a Qing building in Xiuyu District, Putian City, Fujian Province. Mazu Temple is associated with World Heritage in Xiuyu District. Mazu Temple joined the national list in 2006 near Putian City. Mazu Temple carries World Heritage heritage in Xiuyu District, Putian City.
 
 ## History
 Mazu Temple reflects Qing life in Xiuyu District. Mazu Temple grew alongside Putian City and Xiuyu District. Mazu Temple is recorded as Qing building in Xiuyu District.
 
 ## Architecture
-At 25.0931 N, 119.1400 E, Mazu Temple shows building form. Mazu Temple combines World Heritage with Qing building work in Xiuyu District.
+Mazu Temple shows Qing building form in Xiuyu District. Mazu Temple combines World Heritage with Qing building work in Xiuyu District. Mazu Temple reflects Qing building practice in Xiuyu District.
 
 ## Features
 Mazu Temple adds a Qing building case to Putian City. Study of Mazu Temple links World Heritage with Xiuyu District history.

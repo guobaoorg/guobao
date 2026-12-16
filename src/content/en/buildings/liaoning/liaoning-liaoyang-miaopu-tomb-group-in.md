@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Liaoyang Miaopu Tomb Group in stands at 41.2511 N, 123.1760 E in Taizihe District, Liaoyang City. Liaoyang Miaopu Tomb Group in lies in Liaoning Province, within Liaoyang City and Taizihe District. Liaoyang Miaopu Tomb Group in joined the national list in 2013 near Liaoyang City.
+Liaoyang Miaopu Tomb Group in belongs to the Han and tomb group of Taizihe District. Liaoyang Miaopu Tomb Group in lies in Liaoning Province, within Liaoyang City and Taizihe District. Liaoyang Miaopu Tomb Group in joined the national list in 2013 near Liaoyang City.
 
 ## History
 Liaoyang Miaopu Tomb Group in reflects Han and life in Taizihe District. Liaoyang Miaopu Tomb Group in shaped the Taizihe District landscape across the Han and era.

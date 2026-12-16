@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xianyang Qin Wang Ling represents Imperial Mausoleums heritage in Weicheng District, Xianyang City. Xianyang Qin Wang Ling lies in Shaanxi Province, within Xianyang City and Weicheng District. Xianyang Qin Wang Ling joined the national list in 2019 near Xianyang City. Xianyang Qin Wang Ling carries Imperial Mausoleums heritage in Weicheng District, Xianyang City.
+Xianyang Qin Wang Ling is a Warring-States tomb recorded in Xianyang City. Xianyang Qin Wang Ling lies in Shaanxi Province, within Xianyang City and Weicheng District. Xianyang Qin Wang Ling joined the national list in 2019 near Xianyang City. Xianyang Qin Wang Ling carries Imperial Mausoleums heritage in Weicheng District, Xianyang City.
 
 ## History
 Records in Xianyang City document Xianyang Qin Wang Ling and Weicheng District history. Xianyang Qin Wang Ling reflects Warring-States building practice in Weicheng District.

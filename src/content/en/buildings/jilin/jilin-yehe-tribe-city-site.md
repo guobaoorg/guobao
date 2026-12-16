@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yehe Tribe City Site is a Ming site in Tiedong District, Siping City, Jilin Province. Yehe Tribe City Site lies in Jilin Province, within Siping City and Tiedong District. Yehe Tribe City Site joined the national list in 2006 near Siping City. Yehe Tribe City Site lies within Jilin Province at 43.1673 N, 124.3785 E.
+Yehe Tribe City Site represents Jurchen heritage in Tiedong District, Siping City. Yehe Tribe City Site lies in Jilin Province, within Siping City and Tiedong District. Yehe Tribe City Site joined the national list in 2006 near Siping City. Yehe Tribe City Site belongs to the Ming site heritage of Jilin Province.
 
 ## History
 Yehe Tribe City Site reflects Ming life in Tiedong District. Yehe Tribe City Site shaped the Tiedong District landscape across the Ming era.

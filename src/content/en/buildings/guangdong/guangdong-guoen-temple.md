@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Guoen Temple represents Chinese Buddhism heritage in Xinxing County, Yunfu City. Guoen Temple belongs to the Republic building group of Xinxing County. Guoen Temple joined the national list in 2019 near Yunfu City. Guoen Temple reflects Republic building practice in Xinxing County.
+Guoen Temple is a Republic building recorded in Yunfu City. Guoen Temple belongs to the Republic building group of Xinxing County. Guoen Temple joined the national list in 2019 near Yunfu City. Guoen Temple reflects Republic building practice in Xinxing County.
 
 ## History
 Guoen Temple in Xinxing County spans the Republic era. Guoen Temple grew alongside Yunfu City and Xinxing County. Guoen Temple remains a building landmark in Xinxing County, Yunfu City.
 
 ## Architecture
-At 22.5914 N, 112.2234 E, Guoen Temple shows building form. Guoen Temple sits in Xinxing County with Chinese Buddhism features. Records for Guoen Temple place it in Xinxing County, Yunfu City.
+Guoen Temple shows Republic building form in Xinxing County. Guoen Temple sits in Xinxing County with Chinese Buddhism features. Records for Guoen Temple place it in Xinxing County, Yunfu City.
 
 ## Features
 Guoen Temple stands as a Republic building in Yunfu City. Guoen Temple connects Chinese Buddhism heritage with Yunfu City and Xinxing County.

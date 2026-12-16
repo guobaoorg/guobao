@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Shanxi Provincial Third Middle School is located at 39.6876 N, 113.6842 E in Hunyuan County, Datong City, Shanxi Province. Former Site of Shanxi Provincial Third Middle School is part of Brick and heritage in Datong City. Former Site of Shanxi Provincial Third Middle School joined the national list in 2006 near Datong City. Records for Former Site of Shanxi Provincial Third Middle School place it in Hunyuan County, Datong City.
+Former Site of Shanxi Provincial Third Middle School is a Republic landmark in Hunyuan County, Datong City, Shanxi Province. Former Site of Shanxi Provincial Third Middle School is part of Brick and heritage in Datong City. Former Site of Shanxi Provincial Third Middle School joined the national list in 2006 near Datong City. Records for Former Site of Shanxi Provincial Third Middle School place it in Hunyuan County, Datong City.
 
 ## History
-Former Site of Shanxi Provincial Third Middle School in Hunyuan County spans the Republic era.
+Former Site of Shanxi Provincial Third Middle School in Hunyuan County spans the Republic era. Former Site of Shanxi Provincial Third Middle School is recorded as Republic landmark in Hunyuan County.
 
 ## Architecture
 Former Site of Shanxi Provincial Third Middle School preserves Brick and details in Datong City.

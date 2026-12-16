@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wanshou Temple Pagoda Forest is located at 38.3553 N, 114.2022 E in Pingshan County, Shijiazhuang City, Hebei Province. Wanshou Temple Pagoda Forest belongs to the Five Dynasties building group of Pingshan County. Wanshou Temple Pagoda Forest joined the national list in 2006 near Shijiazhuang City. Wanshou Temple Pagoda Forest lies within Hebei Province at 38.3553 N, 114.2022 E.
+Wanshou Temple Pagoda Forest is a Five Dynasties building in Pingshan County, Shijiazhuang City, Hebei Province. Wanshou Temple Pagoda Forest belongs to the Five Dynasties building group of Pingshan County. Wanshou Temple Pagoda Forest joined the national list in 2006 near Shijiazhuang City. Wanshou Temple Pagoda Forest belongs to the Five Dynasties building heritage of Hebei Province.
 
 ## History
 Wanshou Temple Pagoda Forest has Five Dynasties origins in Shijiazhuang City. Wanshou Temple Pagoda Forest shaped the Pingshan County landscape across the Five Dynasties era.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Caoxi Temple stands at 24.9517 N, 102.4473 E in Anning City, Kunming City. Caoxi Temple is part of Chinese Buddhism heritage in Kunming City. Caoxi Temple joined the national list in 2006 near Kunming City. Caoxi Temple reflects Ming-Qing building practice in Anning City.
+Caoxi Temple belongs to the Ming-Qing building group of Anning City. Caoxi Temple is part of Chinese Buddhism heritage in Kunming City. Caoxi Temple joined the national list in 2006 near Kunming City. Caoxi Temple reflects Ming-Qing building practice in Anning City.
 
 ## History
 Archives in Kunming City link Caoxi Temple to Anning City. Caoxi Temple grew alongside Kunming City and Anning City. Records for Caoxi Temple place it in Anning City, Kunming City.

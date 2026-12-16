@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Yangjia Salt Industry Site Group represents Industrial Heritage heritage in Zhanhua County, Binzhou City. Yangjia Salt Industry Site Group lies in Shandong Province, within Binzhou City and Zhanhua County. Yangjia Salt Industry Site Group joined the national list in 2013 near Binzhou City. Yangjia Salt Industry Site Group and Binzhou City heritage groups share Industrial Heritage links.
+Yangjia Salt Industry Site Group is a Zhou site recorded in Binzhou City. Yangjia Salt Industry Site Group lies in Shandong Province, within Binzhou City and Zhanhua County. Yangjia Salt Industry Site Group joined the national list in 2013 near Binzhou City. Yangjia Salt Industry Site Group and Binzhou City heritage groups share Industrial Heritage links.
 
 ## History
-Archives in Binzhou City link Yangjia Salt Industry Site Group to Zhanhua County. Yangjia Salt Industry Site Group remains a site landmark in Zhanhua County, Binzhou City.
+Archives in Binzhou City link Yangjia Salt Industry Site Group to Zhanhua County.
 
 ## Architecture
-At 37.6983 N, 118.0927 E, Yangjia Salt Industry Site Group shows site form.
+Yangjia Salt Industry Site Group shows Zhou site form in Zhanhua County. Yangjia Salt Industry Site Group sits in Zhanhua County with Industrial Heritage features.
 
 ## Features
 Yangjia Salt Industry Site Group links Zhanhua County with Binzhou City history. Yangjia Salt Industry Site Group brings Industrial Heritage heritage into Binzhou City focus.

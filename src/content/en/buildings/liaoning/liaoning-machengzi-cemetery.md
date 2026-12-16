@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Machengzi Cemetery is a Western Zhou tomb in Benxi Manchu Autonomous County, Benxi City, Liaoning Province. Machengzi Cemetery is associated with Cliff Tombs in Benxi Manchu Autonomous County. Machengzi Cemetery joined the national list in 2013 near Benxi City. Records for Machengzi Cemetery place it in Benxi Manchu Autonomous County, Benxi City.
+Machengzi Cemetery represents Cliff Tombs heritage in Benxi Manchu Autonomous County, Benxi City. Machengzi Cemetery is associated with Cliff Tombs in Benxi Manchu Autonomous County. Machengzi Cemetery joined the national list in 2013 near Benxi City. Records for Machengzi Cemetery place it in Benxi Manchu Autonomous County, Benxi City.
 
 ## History
 Machengzi Cemetery reflects Western Zhou life in Benxi Manchu Autonomous County. Machengzi Cemetery keeps Cliff Tombs traditions near Benxi City. Machengzi Cemetery carries Cliff Tombs heritage in Benxi Manchu Autonomous County, Benxi City.

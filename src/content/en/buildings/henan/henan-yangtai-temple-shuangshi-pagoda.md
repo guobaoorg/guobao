@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yangtai Temple Shuangshi Pagoda is a Tang building in Linzhou City, Anyang City, Henan Province. Yangtai Temple Shuangshi Pagoda lies in Henan Province, within Anyang City and Linzhou City. Yangtai Temple Shuangshi Pagoda joined the national list in 2013 near Anyang City. Records for Yangtai Temple Shuangshi Pagoda place it in Linzhou City, Anyang City.
+Yangtai Temple Shuangshi Pagoda represents Buddhist Pagodas heritage in Linzhou City, Anyang City. Yangtai Temple Shuangshi Pagoda lies in Henan Province, within Anyang City and Linzhou City. Yangtai Temple Shuangshi Pagoda joined the national list in 2013 near Anyang City. Records for Yangtai Temple Shuangshi Pagoda place it in Linzhou City, Anyang City.
 
 ## History
 Yangtai Temple Shuangshi Pagoda in Linzhou City spans the Tang era. Local records place Yangtai Temple Shuangshi Pagoda within Linzhou City history. Yangtai Temple Shuangshi Pagoda is recorded as Tang building in Linzhou City.

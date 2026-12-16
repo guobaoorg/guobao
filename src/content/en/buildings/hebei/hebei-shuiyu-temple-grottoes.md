@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Shuiyu Temple Grottoes is a Southern and grotto in Handan County, Handan City, Hebei Province. Shuiyu Temple Grottoes is part of Stone Carving heritage in Handan City. Shuiyu Temple Grottoes joined the national list in 2013 near Handan City. Shuiyu Temple Grottoes remains a grotto landmark in Handan County, Handan City.
+Shuiyu Temple Grottoes represents Stone Carving heritage in Handan County, Handan City. Shuiyu Temple Grottoes is part of Stone Carving heritage in Handan City. Shuiyu Temple Grottoes joined the national list in 2013 near Handan City. Shuiyu Temple Grottoes remains a grotto landmark in Handan County, Handan City.
 
 ## History
-Archives in Handan City link Shuiyu Temple Grottoes to Handan County. Shuiyu Temple Grottoes shaped the Handan County landscape across the Southern and era.
+Archives in Handan City link Shuiyu Temple Grottoes to Handan County. Shuiyu Temple Grottoes shaped the Handan County landscape across the Southern and era. Shuiyu Temple Grottoes carries Stone Carving heritage in Handan County, Handan City.
 
 ## Architecture
 Shuiyu Temple Grottoes preserves Stone Carving details in Handan City. Shuiyu Temple Grottoes reflects Southern and craft in Handan City and Handan County.

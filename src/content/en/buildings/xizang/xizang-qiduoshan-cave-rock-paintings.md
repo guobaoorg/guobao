@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qiduoshan Cave Rock Paintings represents Red heritage in Bangor County, Nagqu Region. Qiduoshan Cave Rock Paintings preserves Red features in Bangor County. Qiduoshan Cave Rock Paintings joined the national list in 2013 near Nagqu Region. Qiduoshan Cave Rock Paintings is recorded as Neolithic grotto in Bangor County.
+Qiduoshan Cave Rock Paintings is a Neolithic grotto recorded in Nagqu Region. Qiduoshan Cave Rock Paintings preserves Red features in Bangor County. Qiduoshan Cave Rock Paintings joined the national list in 2013 near Nagqu Region. Qiduoshan Cave Rock Paintings is recorded as Neolithic grotto in Bangor County.
 
 ## History
 Records in Nagqu Region document Qiduoshan Cave Rock Paintings and Bangor County history. Records for Qiduoshan Cave Rock Paintings place it in Bangor County, Nagqu Region.

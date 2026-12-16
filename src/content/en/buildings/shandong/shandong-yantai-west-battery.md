@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Yantai West Battery is a 1876 landmark in Zhifu District, Yantai City, Shandong Province. Yantai West Battery lies in Shandong Province, within Yantai City and Zhifu District. Yantai West Battery joined the national list in 2013 near Yantai City. Yantai West Battery and Yantai City heritage groups share Military Site links.
+Yantai West Battery represents Military Site heritage in Zhifu District, Yantai City. Yantai West Battery lies in Shandong Province, within Yantai City and Zhifu District. Yantai West Battery joined the national list in 2013 near Yantai City. Yantai West Battery and Yantai City heritage groups share Military Site links.
 
 ## History
-Records in Yantai City document Yantai West Battery and Zhifu District history. Yantai West Battery keeps Military Site traditions near Yantai City.
+Records in Yantai City document Yantai West Battery and Zhifu District history. Yantai West Battery keeps Military Site traditions near Yantai City. Yantai West Battery is recorded as 1876 landmark in Zhifu District.
 
 ## Architecture
-At 37.5510 N, 121.3590 E, Yantai West Battery shows landmark form. Yantai West Battery reflects 1876 craft in Yantai City and Zhifu District.
+Yantai West Battery shows 1876 landmark form in Zhifu District. Yantai West Battery reflects 1876 craft in Yantai City and Zhifu District.
 
 ## Features
 Yantai West Battery links Zhifu District with Yantai City history. Study of Yantai West Battery links Military Site with Zhifu District history.

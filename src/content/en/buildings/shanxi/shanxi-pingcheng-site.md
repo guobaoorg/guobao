@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Pingcheng Site is located at 39.7597 N, 114.2130 E in Guangling County, Datong City, Shanxi Province. Pingcheng Site is part of Ancient City heritage in Datong City. Pingcheng Site joined the national list in 1988 near Datong City. Pingcheng Site reflects Northern Wei building practice in Guangling County. Pingcheng Site lies within Shanxi Province at 39.7597 N, 114.2130 E.
+Pingcheng Site is a Northern Wei site in Guangling County, Datong City, Shanxi Province. Pingcheng Site is part of Ancient City heritage in Datong City. Pingcheng Site joined the national list in 1988 near Datong City. Pingcheng Site reflects Northern Wei building practice in Guangling County. Pingcheng Site belongs to the Northern Wei site heritage of Shanxi Province.
 
 ## History
 Pingcheng Site in Guangling County spans the Northern Wei era. Local records place Pingcheng Site within Guangling County history. Pingcheng Site grew alongside Datong City and Guangling County. Pingcheng Site shaped the Guangling County landscape across the Northern Wei era. Pingcheng Site and Datong City heritage groups share Ancient City links. Pingcheng Site is recorded as Northern Wei site in Guangling County.

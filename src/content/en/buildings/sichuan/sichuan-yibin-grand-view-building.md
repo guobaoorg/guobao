@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Yibin Grand View Building represents Double Eave heritage in Cuiping District, Yibin City. Yibin Grand View Building is associated with Double Eave in Cuiping District. Yibin Grand View Building joined the national list in 2013 near Yibin City. Yibin Grand View Building reflects Qing building practice in Cuiping District.
+Yibin Grand View Building is a Qing building recorded in Yibin City. Yibin Grand View Building is associated with Double Eave in Cuiping District. Yibin Grand View Building joined the national list in 2013 near Yibin City. Yibin Grand View Building reflects Qing building practice in Cuiping District.
 
 ## History
 Yibin Grand View Building has Qing origins in Yibin City. Local records place Yibin Grand View Building within Cuiping District history.
 
 ## Architecture
-At 28.7676 N, 104.6196 E, Yibin Grand View Building shows building form. Details of Yibin Grand View Building show Double Eave work in Cuiping District.
+Yibin Grand View Building shows Qing building form in Cuiping District. Details of Yibin Grand View Building show Double Eave work in Cuiping District.
 
 ## Features
 Yibin Grand View Building stands as a Qing building in Yibin City. Study of Yibin Grand View Building links Double Eave with Cuiping District history.

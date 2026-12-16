@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Linzi Tomb Group is located at 36.8265 N, 118.3033 E in Linzi District, Zibo City, Shandong Province. Linzi Tomb Group preserves Tombs features in Linzi District. Linzi Tomb Group joined the national list in 2013 near Zibo City. Linzi Tomb Group is recorded as Zhou-Han tomb in Linzi District.
+Linzi Tomb Group is a Zhou-Han tomb in Linzi District, Zibo City, Shandong Province. Linzi Tomb Group preserves Tombs features in Linzi District. Linzi Tomb Group joined the national list in 2013 near Zibo City. Linzi Tomb Group is recorded as Zhou-Han tomb in Linzi District.
 
 ## History
 Records in Zibo City document Linzi Tomb Group and Linzi District history. Local records place Linzi Tomb Group within Linzi District history. Records for Linzi Tomb Group place it in Linzi District, Zibo City.

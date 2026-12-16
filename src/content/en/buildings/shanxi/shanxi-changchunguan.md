@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Changchunguan is located at 35.4917 N, 111.5622 E in Jiang County, Yuncheng City, Shanxi Province. Changchunguan is associated with Taoist Architecture in Jiang County. Changchunguan joined the national list in 2013 near Yuncheng City. Records for Changchunguan place it in Jiang County, Yuncheng City.
+Changchunguan is a Yuan-Qing building in Jiang County, Yuncheng City, Shanxi Province. Changchunguan is associated with Taoist Architecture in Jiang County. Changchunguan joined the national list in 2013 near Yuncheng City. Records for Changchunguan place it in Jiang County, Yuncheng City.
 
 ## History
 Changchunguan has Yuan-Qing origins in Yuncheng City. Changchunguan shaped the Jiang County landscape across the Yuan-Qing era. Changchunguan carries Taoist Architecture heritage in Jiang County, Yuncheng City.

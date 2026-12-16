@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Yongzuo Temple represents Pavilion Style heritage in Yingze District, Taiyuan City. Yongzuo Temple is part of Pavilion Style heritage in Taiyuan City. Yongzuo Temple joined the national list in 2006 near Taiyuan City. Yongzuo Temple reflects Ming-Qing building practice in Yingze District.
+Yongzuo Temple is a Ming-Qing building recorded in Taiyuan City. Yongzuo Temple is part of Pavilion Style heritage in Taiyuan City. Yongzuo Temple joined the national list in 2006 near Taiyuan City. Yongzuo Temple reflects Ming-Qing building practice in Yingze District.
 
 ## History
 Records in Taiyuan City document Yongzuo Temple and Yingze District history. Local records place Yongzuo Temple within Yingze District history. Yongzuo Temple carries Pavilion Style heritage in Yingze District, Taiyuan City.
 
 ## Architecture
-Yongzuo Temple preserves Pavilion Style details in Taiyuan City. Details of Yongzuo Temple show Pavilion Style work in Yingze District. Yongzuo Temple lies within Shanxi Province at 37.8456 N, 112.5907 E.
+Yongzuo Temple preserves Pavilion Style details in Taiyuan City. Details of Yongzuo Temple show Pavilion Style work in Yingze District. Yongzuo Temple belongs to the Ming-Qing building heritage of Shanxi Province.
 
 ## Features
 Yongzuo Temple adds a Ming-Qing building case to Taiyuan City. Yongzuo Temple brings Pavilion Style heritage into Taiyuan City focus.

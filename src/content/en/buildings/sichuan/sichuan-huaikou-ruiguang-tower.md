@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Huaikou Ruiguang Tower stands at 30.7158 N, 104.5560 E in Jintang County, Chengdu City. Huaikou Ruiguang Tower belongs to the Song building group of Jintang County. Huaikou Ruiguang Tower joined the national list in 2006 near Chengdu City. Huaikou Ruiguang Tower carries Dense-eave Style heritage in Jintang County, Chengdu City.
+Huaikou Ruiguang Tower belongs to the Song building group of Jintang County. Huaikou Ruiguang Tower is part of Dense-eave Style heritage in Chengdu City. Huaikou Ruiguang Tower joined the national list in 2006 near Chengdu City. Huaikou Ruiguang Tower carries Dense-eave Style heritage in Jintang County, Chengdu City.
 
 ## History
 Huaikou Ruiguang Tower in Jintang County spans the Song era. Local records place Huaikou Ruiguang Tower within Jintang County history. Huaikou Ruiguang Tower reflects Song building practice in Jintang County.

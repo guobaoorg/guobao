@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site Group of Anti Japanese War in Mount Huangshan, Chongqing is located at 29.5670 N, 106.6149 E in Nan'an District, Chongqing City, Chongqing City. Former Site Group of Anti Japanese War in Mount Huangshan, Chongqing belongs to the 1938—1946 landmark group of Nan'an District. Former Site Group of Anti Japanese War in Mount Huangshan, Chongqing joined the national list in 2013 near Chongqing City.
+Former Site Group of Anti Japanese War in Mount Huangshan, Chongqing is a 1938—1946 landmark in Nan'an District, Chongqing City, Chongqing City. Former Site Group of Anti Japanese War in Mount Huangshan, Chongqing belongs to the 1938—1946 landmark group of Nan'an District. Former Site Group of Anti Japanese War in Mount Huangshan, Chongqing joined the national list in 2013 near Chongqing City. Former Site Group of Anti Japanese War in Mount Huangshan, Chongqing carries Revolutionary Site heritage in Nan'an District, Chongqing City.
 
 ## History
 Former Site Group of Anti Japanese War in Mount Huangshan, Chongqing reflects 1938—1946 life in Nan'an District.

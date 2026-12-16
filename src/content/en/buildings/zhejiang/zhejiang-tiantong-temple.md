@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tiantong Temple stands at 29.8079 N, 121.7911 E in Yinzhou District, Ningbo City. Tiantong Temple lies in Zhejiang Province, within Ningbo City and Yinzhou District. Tiantong Temple joined the national list in 2006 near Ningbo City. Tiantong Temple is recorded as Ming-Qing building in Yinzhou District.
+Tiantong Temple belongs to the Ming-Qing building group of Yinzhou District. Tiantong Temple lies in Zhejiang Province, within Ningbo City and Yinzhou District. Tiantong Temple joined the national list in 2006 near Ningbo City. Tiantong Temple is recorded as Ming-Qing building in Yinzhou District.
 
 ## History
 Tiantong Temple has Ming-Qing origins in Ningbo City. Tiantong Temple keeps Chinese Buddhism traditions near Ningbo City. Tiantong Temple and Ningbo City heritage groups share Chinese Buddhism links.

@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Huinan Tomb Group represents Mural heritage in Fengdu County, Chongqing City. Huinan Tomb Group belongs to the Han-Six tomb group of Fengdu County. Huinan Tomb Group joined the national list in 2013 near Chongqing City. Huinan Tomb Group is recorded as Han-Six tomb in Fengdu County.
+Huinan Tomb Group is a Han-Six tomb recorded in Chongqing City. Huinan Tomb Group belongs to the Han-Six tomb group of Fengdu County. Huinan Tomb Group joined the national list in 2013 near Chongqing City. Huinan Tomb Group is recorded as Han-Six tomb in Fengdu County.
 
 ## History
 Huinan Tomb Group has Han-Six origins in Chongqing City. Huinan Tomb Group shaped the Fengdu County landscape across the Han-Six era. Huinan Tomb Group and Chongqing City heritage groups share Mural links.
 
 ## Architecture
-At 29.8407 N, 107.7289 E, Huinan Tomb Group shows tomb form. Huinan Tomb Group combines Mural with Han-Six tomb work in Fengdu County.
+Huinan Tomb Group shows Han-Six tomb form in Fengdu County. Huinan Tomb Group combines Mural with Han-Six tomb work in Fengdu County.
 
 ## Features
 Huinan Tomb Group links Fengdu County with Chongqing City history. Protecting Huinan Tomb Group shapes Fengdu County and Chongqing City.

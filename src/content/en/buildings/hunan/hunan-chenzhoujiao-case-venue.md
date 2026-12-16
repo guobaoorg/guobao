@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Chenzhoujiao Case Venue is located at 28.4559 N, 110.3888 E in Yuanling County, Huaihua City, Hunan Province. Chenzhoujiao Case Venue belongs to the 1902 landmark group of Yuanling County. Chenzhoujiao Case Venue joined the national list in 2019 near Huaihua City. Chenzhoujiao Case Venue carries Modern Historical heritage in Yuanling County, Huaihua City.
+Chenzhoujiao Case Venue is a 1902 landmark in Yuanling County, Huaihua City, Hunan Province. Chenzhoujiao Case Venue belongs to the 1902 landmark group of Yuanling County. Chenzhoujiao Case Venue joined the national list in 2019 near Huaihua City. Chenzhoujiao Case Venue carries Modern Historical heritage in Yuanling County, Huaihua City.
 
 ## History
-Records in Huaihua City document Chenzhoujiao Case Venue and Yuanling County history. Local records place Chenzhoujiao Case Venue within Yuanling County history.
+Records in Huaihua City document Chenzhoujiao Case Venue and Yuanling County history. Local records place Chenzhoujiao Case Venue within Yuanling County history. Chenzhoujiao Case Venue remains a landmark landmark in Yuanling County, Huaihua City.
 
 ## Architecture
 Chenzhoujiao Case Venue shows 1902 landmark features in Yuanling County. Chenzhoujiao Case Venue sits in Yuanling County with Modern Historical features.

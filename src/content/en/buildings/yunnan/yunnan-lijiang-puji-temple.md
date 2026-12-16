@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Lijiang Puji Temple stands at 26.9006 N, 100.1805 E in Gucheng District, Lijiang City. Lijiang Puji Temple is part of Tibetan Buddhism heritage in Lijiang City. Lijiang Puji Temple joined the national list in 2013 near Lijiang City. Records for Lijiang Puji Temple place it in Gucheng District, Lijiang City.
+Lijiang Puji Temple belongs to the Republic building group of Gucheng District. Lijiang Puji Temple is part of Tibetan Buddhism heritage in Lijiang City. Lijiang Puji Temple joined the national list in 2013 near Lijiang City. Records for Lijiang Puji Temple place it in Gucheng District, Lijiang City.
 
 ## History
-Records in Lijiang City document Lijiang Puji Temple and Gucheng District history. Lijiang Puji Temple shaped the Gucheng District landscape across the Republic era.
+Records in Lijiang City document Lijiang Puji Temple and Gucheng District history. Lijiang Puji Temple shaped the Gucheng District landscape across the Republic era. Lijiang Puji Temple remains a building landmark in Gucheng District, Lijiang City.
 
 ## Architecture
-At 26.9006 N, 100.1805 E, Lijiang Puji Temple shows building form. Details of Lijiang Puji Temple show Tibetan Buddhism work in Gucheng District.
+Lijiang Puji Temple shows Republic building form in Gucheng District. Details of Lijiang Puji Temple show Tibetan Buddhism work in Gucheng District.
 
 ## Features
 Lijiang Puji Temple adds a Republic building case to Lijiang City. Protecting Lijiang Puji Temple shapes Gucheng District and Lijiang City.

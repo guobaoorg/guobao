@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Yaowang Temple Main Hall in Hanfang is a Jin building in Changzi County, Changzhi City, Shanxi Province. Yaowang Temple Main Hall in Hanfang belongs to the Jin building group of Changzi County. Yaowang Temple Main Hall in Hanfang joined the national list in 2013 near Changzhi City. Yaowang Temple Main Hall in Hanfang carries Gable and heritage in Changzi County, Changzhi City.
+Yaowang Temple Main Hall in Hanfang represents Gable and heritage in Changzi County, Changzhi City. Yaowang Temple Main Hall in Hanfang belongs to the Jin building group of Changzi County. Yaowang Temple Main Hall in Hanfang joined the national list in 2013 near Changzhi City. Yaowang Temple Main Hall in Hanfang carries Gable and heritage in Changzi County, Changzhi City.
 
 ## History
-Yaowang Temple Main Hall in Hanfang has Jin origins in Changzhi City. Local records place Yaowang Temple Main Hall in Hanfang within Changzi County history. Yaowang Temple Main Hall in Hanfang lies within Shanxi Province at 36.1225 N, 112.8718 E.
+Yaowang Temple Main Hall in Hanfang has Jin origins in Changzhi City. Local records place Yaowang Temple Main Hall in Hanfang within Changzi County history. Yaowang Temple Main Hall in Hanfang belongs to the Jin building heritage of Shanxi Province.
 
 ## Architecture
 Yaowang Temple Main Hall in Hanfang retains Gable and features near Changzi County.

@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Wanzhong Tomb is located at 38.8168 N, 121.2553 E in Lvshunkou District, Dalian City, Liaoning Province. Wanzhong Tomb is part of Red Tourism heritage in Dalian City. Wanzhong Tomb joined the national list in 2006 near Dalian City. Wanzhong Tomb and Dalian City heritage groups share Red Tourism links.
+Wanzhong Tomb is a Qing landmark in Lvshunkou District, Dalian City, Liaoning Province. Wanzhong Tomb is part of Red Tourism heritage in Dalian City. Wanzhong Tomb joined the national list in 2006 near Dalian City. Wanzhong Tomb and Dalian City heritage groups share Red Tourism links.
 
 ## History
 Archives in Dalian City link Wanzhong Tomb to Lvshunkou District. Wanzhong Tomb keeps Red Tourism traditions near Dalian City. Wanzhong Tomb reflects Qing building practice in Lvshunkou District.
 
 ## Architecture
-Wanzhong Tomb shows Qing landmark features in Lvshunkou District. Wanzhong Tomb reflects Qing craft in Dalian City and Lvshunkou District.
+Wanzhong Tomb shows Qing landmark features in Lvshunkou District. Wanzhong Tomb reflects Qing craft in Dalian City and Lvshunkou District. Records for Wanzhong Tomb place it in Lvshunkou District, Dalian City.
 
 ## Features
 Wanzhong Tomb gives Lvshunkou District a Qing reference within Dalian City. Study of Wanzhong Tomb links Red Tourism with Lvshunkou District history.

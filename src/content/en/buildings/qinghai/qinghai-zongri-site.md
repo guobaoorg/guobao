@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zongri Site is located at 35.2557 N, 100.5768 E in Tongde County, Hainan Tibetan Autonomous Prefecture, Qinghai Province. Zongri Site is associated with Archaeological Culture in Tongde County. Zongri Site joined the national list in 2013 near Hainan Tibetan Autonomous Prefecture. Zongri Site carries Archaeological Culture heritage in Tongde County, Hainan Tibetan Autonomous Prefecture.
+Zongri Site is a Neolithic site in Tongde County, Hainan Tibetan Autonomous Prefecture, Qinghai Province. Zongri Site is associated with Archaeological Culture in Tongde County. Zongri Site joined the national list in 2013 near Hainan Tibetan Autonomous Prefecture. Zongri Site carries Archaeological Culture heritage in Tongde County, Hainan Tibetan Autonomous Prefecture.
 
 ## History
 Records in Hainan Tibetan Autonomous Prefecture document Zongri Site and Tongde County history. Zongri Site reflects Neolithic building practice in Tongde County.

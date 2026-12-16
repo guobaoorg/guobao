@@ -30,7 +30,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the First Party Congress of the Communist Party of China in Southwest Jiangxi stands at 27.0853 N, 115.0098 E in Qingyuan District, Ji'an City. Former Site of the First Party Congress of the Communist Party of China in Southwest Jiangxi is associated with Ancestral Hall in Qingyuan District. Former Site of the First Party Congress of the Communist Party of China in Southwest Jiangxi joined the national list in 2019 near Ji'an City.
+Former Site of the First Party Congress of the Communist Party of China in Southwest Jiangxi belongs to the 1930 landmark group of Qingyuan District. Former Site of the First Party Congress of the Communist Party of China in Southwest Jiangxi is associated with Ancestral Hall in Qingyuan District. Former Site of the First Party Congress of the Communist Party of China in Southwest Jiangxi joined the national list in 2019 near Ji'an City.
 
 ## History
 Archives in Ji'an City link Former Site of the First Party Congress of the Communist Party of China in Southwest Jiangxi to Qingyuan District.

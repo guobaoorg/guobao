@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Machang Battery is a Qing landmark in Qingxian County, Cangzhou City, Hebei Province. Machang Battery preserves Military Site features in Qingxian County. Machang Battery joined the national list in 2013 near Cangzhou City. Records for Machang Battery place it in Qingxian County, Cangzhou City.
+Machang Battery represents Military Site heritage in Qingxian County, Cangzhou City. Machang Battery preserves Military Site features in Qingxian County. Machang Battery joined the national list in 2013 near Cangzhou City. Records for Machang Battery place it in Qingxian County, Cangzhou City.
 
 ## History
 Archives in Cangzhou City link Machang Battery to Qingxian County. Machang Battery shaped the Qingxian County landscape across the Qing era. Machang Battery reflects Qing building practice in Qingxian County.

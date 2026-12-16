@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Site of Tieren Yikou Well represents Industrial Heritage heritage in Honggang District, Daqing City. Site of Tieren Yikou Well is associated with Industrial Heritage in Honggang District. Site of Tieren Yikou Well joined the national list in 2013 near Daqing City. Site of Tieren Yikou Well and Daqing City heritage groups share Industrial Heritage links.
+Site of Tieren Yikou Well is a 1960 landmark recorded in Daqing City. Site of Tieren Yikou Well is associated with Industrial Heritage in Honggang District. Site of Tieren Yikou Well joined the national list in 2013 near Daqing City. Site of Tieren Yikou Well and Daqing City heritage groups share Industrial Heritage links.
 
 ## History
 Records in Daqing City document Site of Tieren Yikou Well and Honggang District history. Site of Tieren Yikou Well reflects 1960 building practice in Honggang District.

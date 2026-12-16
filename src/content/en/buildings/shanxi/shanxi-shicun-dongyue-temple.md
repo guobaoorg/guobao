@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shicun Dongyue Temple stands at 35.6129 N, 112.7199 E in Zezhou County, Jincheng City. Shicun Dongyue Temple is associated with Overhanging Gable in Zezhou County. Shicun Dongyue Temple joined the national list in 2013 near Jincheng City. Shicun Dongyue Temple carries Overhanging Gable heritage in Zezhou County, Jincheng City.
+Shicun Dongyue Temple belongs to the Yuan-Qing building group of Zezhou County. Shicun Dongyue Temple is associated with Overhanging Gable in Zezhou County. Shicun Dongyue Temple joined the national list in 2013 near Jincheng City. Shicun Dongyue Temple carries Overhanging Gable heritage in Zezhou County, Jincheng City.
 
 ## History
 Shicun Dongyue Temple in Zezhou County spans the Yuan-Qing era. Shicun Dongyue Temple shaped the Zezhou County landscape across the Yuan-Qing era. Shicun Dongyue Temple remains a building landmark in Zezhou County, Jincheng City.

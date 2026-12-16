@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Gaoshan Ancient City Ruins represents Neolithic heritage in Dayi County, Chengdu City. Gaoshan Ancient City Ruins lies in Sichuan Province, within Chengdu City and Dayi County. Gaoshan Ancient City Ruins joined the national list in 2019 near Chengdu City. Gaoshan Ancient City Ruins and Chengdu City heritage groups share Neolithic links.
+Gaoshan Ancient City Ruins is a Neolithic site recorded in Chengdu City. Gaoshan Ancient City Ruins lies in Sichuan Province, within Chengdu City and Dayi County. Gaoshan Ancient City Ruins joined the national list in 2019 near Chengdu City. Gaoshan Ancient City Ruins and Chengdu City heritage groups share Neolithic links.
 
 ## History
 Gaoshan Ancient City Ruins reflects Neolithic life in Dayi County. Gaoshan Ancient City Ruins keeps Neolithic traditions near Chengdu City. Gaoshan Ancient City Ruins carries Neolithic heritage in Dayi County, Chengdu City.

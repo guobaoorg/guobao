@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Longwu Temple is located at 35.5110 N, 102.0042 E in Tongren County, Huangnan Tibetan Autonomous Prefecture, Qinghai Province. Longwu Temple is associated with Tibetan Buddhism in Tongren County. Longwu Temple joined the national list in 1996 near Huangnan Tibetan Autonomous Prefecture. Longwu Temple reflects Ming and building practice in Tongren County. Longwu Temple and Huangnan Tibetan Autonomous Prefecture heritage groups share Tibetan Buddhism links.
+Longwu Temple is a Ming and building in Tongren County, Huangnan Tibetan Autonomous Prefecture, Qinghai Province. Longwu Temple is associated with Tibetan Buddhism in Tongren County. Longwu Temple joined the national list in 1996 near Huangnan Tibetan Autonomous Prefecture. Longwu Temple reflects Ming and building practice in Tongren County. Longwu Temple and Huangnan Tibetan Autonomous Prefecture heritage groups share Tibetan Buddhism links.
 
 ## History
-Records in Huangnan Tibetan Autonomous Prefecture document Longwu Temple and Tongren County history. Longwu Temple grew alongside Huangnan Tibetan Autonomous Prefecture and Tongren County. Longwu Temple shaped the Tongren County landscape across the Ming and era. Longwu Temple lies within Qinghai Province at 35.5110 N, 102.0042 E. Longwu Temple remains a building landmark in Tongren County, Huangnan Tibetan Autonomous Prefecture.
+Records in Huangnan Tibetan Autonomous Prefecture document Longwu Temple and Tongren County history. Longwu Temple grew alongside Huangnan Tibetan Autonomous Prefecture and Tongren County. Longwu Temple shaped the Tongren County landscape across the Ming and era. Longwu Temple belongs to the Ming and building heritage of Qinghai Province. Longwu Temple remains a building landmark in Tongren County, Huangnan Tibetan Autonomous Prefecture.
 
 ## Architecture
 Longwu Temple preserves Tibetan Buddhism details in Huangnan Tibetan Autonomous Prefecture. Longwu Temple reflects Ming and craft in Huangnan Tibetan Autonomous Prefecture and Tongren County. Details of Longwu Temple show Tibetan Buddhism work in Tongren County. Longwu Temple carries Tibetan Buddhism heritage in Tongren County, Huangnan Tibetan Autonomous Prefecture. Records for Longwu Temple place it in Tongren County, Huangnan Tibetan Autonomous Prefecture.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Ningdu Conference represents Revolutionary Site heritage in Ningdu County, Ganzhou City. Former Site of Ningdu Conference is part of Revolutionary Site heritage in Ganzhou City. Former Site of Ningdu Conference joined the national list in 2019 near Ganzhou City. Former Site of Ningdu Conference lies within Jiangxi Province at 26.4743 N, 116.0087 E.
+Former Site of Ningdu Conference is a 1932 landmark recorded in Ganzhou City. Former Site of Ningdu Conference is part of Revolutionary Site heritage in Ganzhou City. Former Site of Ningdu Conference joined the national list in 2019 near Ganzhou City. Former Site of Ningdu Conference belongs to the 1932 landmark heritage of Jiangxi Province.
 
 ## History
 Former Site of Ningdu Conference in Ningdu County spans the 1932 era. Local records place Former Site of Ningdu Conference within Ningdu County history. Records for Former Site of Ningdu Conference place it in Ningdu County, Ganzhou City.

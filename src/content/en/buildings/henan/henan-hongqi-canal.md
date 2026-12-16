@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Hongqi Canal is a 1969 landmark in Linzhou City, Anyang City, Henan Province. Hongqi Canal is associated with Water Conservancy in Linzhou City. Hongqi Canal joined the national list in 2006 near Anyang City. Hongqi Canal carries Water Conservancy heritage in Linzhou City, Anyang City.
+Hongqi Canal represents Water Conservancy heritage in Linzhou City, Anyang City. Hongqi Canal is associated with Water Conservancy in Linzhou City. Hongqi Canal joined the national list in 2006 near Anyang City. Hongqi Canal carries Water Conservancy heritage in Linzhou City, Anyang City.
 
 ## History
 Archives in Anyang City link Hongqi Canal to Linzhou City. Hongqi Canal keeps Water Conservancy traditions near Anyang City. Hongqi Canal and Anyang City heritage groups share Water Conservancy links.

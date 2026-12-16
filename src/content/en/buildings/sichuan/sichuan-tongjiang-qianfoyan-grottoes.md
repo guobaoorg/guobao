@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tongjiang Qianfoyan Grottoes represents Buddhist Art heritage in Tongjiang County, Bazhong City. Tongjiang Qianfoyan Grottoes lies in Sichuan Province, within Bazhong City and Tongjiang County. Tongjiang Qianfoyan Grottoes joined the national list in 2006 near Bazhong City. Tongjiang Qianfoyan Grottoes lies within Sichuan Province at 31.9264 N, 107.2181 E.
+Tongjiang Qianfoyan Grottoes is a Tang grotto recorded in Bazhong City. Tongjiang Qianfoyan Grottoes lies in Sichuan Province, within Bazhong City and Tongjiang County. Tongjiang Qianfoyan Grottoes joined the national list in 2006 near Bazhong City. Tongjiang Qianfoyan Grottoes belongs to the Tang grotto heritage of Sichuan Province.
 
 ## History
 Records in Bazhong City document Tongjiang Qianfoyan Grottoes and Tongjiang County history. Local records place Tongjiang Qianfoyan Grottoes within Tongjiang County history. Tongjiang Qianfoyan Grottoes and Bazhong City heritage groups share Buddhist Art links.

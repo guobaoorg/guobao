@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xujiaqiao General Mansion is a Ming building in Lingling District, Yongzhou City, Hunan Province. Xujiaqiao General Mansion preserves Gate Towers features in Lingling District. Xujiaqiao General Mansion joined the national list in 2019 near Yongzhou City. Xujiaqiao General Mansion lies within Hunan Province at 26.1295 N, 111.4882 E.
+Xujiaqiao General Mansion represents Gate Towers heritage in Lingling District, Yongzhou City. Xujiaqiao General Mansion preserves Gate Towers features in Lingling District. Xujiaqiao General Mansion joined the national list in 2019 near Yongzhou City. Xujiaqiao General Mansion belongs to the Ming building heritage of Hunan Province.
 
 ## History
 Xujiaqiao General Mansion reflects Ming life in Lingling District. Local records place Xujiaqiao General Mansion within Lingling District history. Xujiaqiao General Mansion and Yongzhou City heritage groups share Gate Towers links.

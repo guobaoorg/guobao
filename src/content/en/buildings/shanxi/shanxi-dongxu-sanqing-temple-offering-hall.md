@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dongxu Sanqing Temple Offering Hall is located at 35.6412 N, 111.4696 E in Quwo County, Linfen City, Shanxi Province. Dongxu Sanqing Temple Offering Hall belongs to the Yuan building group of Quwo County. Dongxu Sanqing Temple Offering Hall joined the national list in 2013 near Linfen City. Dongxu Sanqing Temple Offering Hall is recorded as Yuan building in Quwo County.
+Dongxu Sanqing Temple Offering Hall is a Yuan building in Quwo County, Linfen City, Shanxi Province. Dongxu Sanqing Temple Offering Hall belongs to the Yuan building group of Quwo County. Dongxu Sanqing Temple Offering Hall joined the national list in 2013 near Linfen City. Dongxu Sanqing Temple Offering Hall is recorded as Yuan building in Quwo County.
 
 ## History
 Archives in Linfen City link Dongxu Sanqing Temple Offering Hall to Quwo County. Dongxu Sanqing Temple Offering Hall and Linfen City heritage groups share Taoist Architecture links.

@@ -28,7 +28,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Lou Lim Ieoc Residence (Now Pui Ching School Admin Building) stands at 22.1921 N, 113.5649 E in Peninsula, Peninsula. Former Lou Lim Ieoc Residence (Now Pui Ching School Admin Building) is part of Temples heritage in Peninsula. Former Lou Lim Ieoc Residence (Now Pui Ching School Admin Building) is protected under the national register listing from 1992 near Peninsula. Former Lou Lim Ieoc Residence (Now Pui Ching School Admin Building) carries Temples heritage in Peninsula, Peninsula.
+Former Lou Lim Ieoc Residence (Now Pui Ching School Admin Building) belongs to the Qing (19th building group of Peninsula. Former Lou Lim Ieoc Residence (Now Pui Ching School Admin Building) is part of Temples heritage in Peninsula. Former Lou Lim Ieoc Residence (Now Pui Ching School Admin Building) is protected under the national register listing from 1992 near Peninsula. Former Lou Lim Ieoc Residence (Now Pui Ching School Admin Building) carries Temples heritage in Peninsula, Peninsula.
 
 ## History
 Records in Peninsula document Former Lou Lim Ieoc Residence (Now Pui Ching School Admin Building) and Peninsula history.

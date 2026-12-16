@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-A Ba He Ming Ma Zha (Tomb) is a Qing tomb in Kashgar City, Kashgar Region, Xinjiang Uygur Autonomous Region. A Ba He Ming Ma Zha (Tomb) is part of Celebrity Tomb heritage in Kashgar Region. A Ba He Ming Ma Zha (Tomb) joined the national list in 1988 near Kashgar Region. A Ba He Ming Ma Zha (Tomb) lies within Xinjiang Uygur Autonomous Region at 39.4900 N, 76.0230 E.
+A Ba He Ming Ma Zha (Tomb) represents Celebrity Tomb heritage in Kashgar City, Kashgar Region. A Ba He Ming Ma Zha (Tomb) is part of Celebrity Tomb heritage in Kashgar Region. A Ba He Ming Ma Zha (Tomb) joined the national list in 1988 near Kashgar Region. A Ba He Ming Ma Zha (Tomb) belongs to the Qing tomb heritage of Xinjiang Uygur Autonomous Region. A Ba He Ming Ma Zha (Tomb) is recorded as Qing tomb in Kashgar City.
 
 ## History
 A Ba He Ming Ma Zha (Tomb) reflects Qing life in Kashgar City. A Ba He Ming Ma Zha (Tomb) shaped the Kashgar City landscape across the Qing era. A Ba He Ming Ma Zha (Tomb) keeps Celebrity Tomb traditions near Kashgar Region. A Ba He Ming Ma Zha (Tomb) remains a tomb landmark in Kashgar City, Kashgar Region.

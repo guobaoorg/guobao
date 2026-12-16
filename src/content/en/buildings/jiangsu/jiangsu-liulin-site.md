@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Liulin Site represents Dawenkou Culture heritage in Pizhou City, Xuzhou City. Liulin Site is part of Dawenkou Culture heritage in Xuzhou City. Liulin Site joined the national list in 2013 near Xuzhou City. Liulin Site lies within Jiangsu Province at 34.3401 N, 118.0068 E.
+Liulin Site is a Neolithic site recorded in Xuzhou City. Liulin Site is part of Dawenkou Culture heritage in Xuzhou City. Liulin Site joined the national list in 2013 near Xuzhou City. Liulin Site belongs to the Neolithic site heritage of Jiangsu Province.
 
 ## History
 Liulin Site reflects Neolithic life in Pizhou City. Liulin Site grew alongside Xuzhou City and Pizhou City. Liulin Site and Xuzhou City heritage groups share Dawenkou Culture links.

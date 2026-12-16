@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Dongjing Mausoleum represents Imperial Mausoleums heritage in Taizihe District, Liaoyang City. Dongjing Mausoleum belongs to the Ming tomb group of Taizihe District. Dongjing Mausoleum joined the national list in 2013 near Liaoyang City. Dongjing Mausoleum and Liaoyang City heritage groups share Imperial Mausoleums links.
+Dongjing Mausoleum is a Ming tomb recorded in Liaoyang City. Dongjing Mausoleum belongs to the Ming tomb group of Taizihe District. Dongjing Mausoleum joined the national list in 2013 near Liaoyang City. Dongjing Mausoleum and Liaoyang City heritage groups share Imperial Mausoleums links.
 
 ## History
-Dongjing Mausoleum in Taizihe District spans the Ming era. Local records place Dongjing Mausoleum within Taizihe District history. Dongjing Mausoleum lies within Liaoning Province at 41.2965 N, 123.2435 E.
+Dongjing Mausoleum in Taizihe District spans the Ming era. Local records place Dongjing Mausoleum within Taizihe District history. Dongjing Mausoleum belongs to the Ming tomb heritage of Liaoning Province.
 
 ## Architecture
 Dongjing Mausoleum in Taizihe District shows tomb form from the Ming era. Dongjing Mausoleum combines Imperial Mausoleums with Ming tomb work in Taizihe District. Dongjing Mausoleum reflects Ming building practice in Taizihe District.

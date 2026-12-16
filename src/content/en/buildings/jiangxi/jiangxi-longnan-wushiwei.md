@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Longnan Wushiwei stands at 24.6328 N, 114.6697 E in Longnan County, Ganzhou City. Longnan Wushiwei is associated with Hakka Architecture in Longnan County. Longnan Wushiwei joined the national list in 2019 near Ganzhou City. Longnan Wushiwei is recorded as Ming building in Longnan County.
+Longnan Wushiwei belongs to the Ming building group of Longnan County. Longnan Wushiwei is associated with Hakka Architecture in Longnan County. Longnan Wushiwei joined the national list in 2019 near Ganzhou City. Longnan Wushiwei is recorded as Ming building in Longnan County.
 
 ## History
 Records in Ganzhou City document Longnan Wushiwei and Longnan County history. Local records place Longnan Wushiwei within Longnan County history. Longnan Wushiwei and Ganzhou City heritage groups share Hakka Architecture links.

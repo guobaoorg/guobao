@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiming Mountain Residential Garden is located at 29.0264 N, 119.1799 E in Longyou County, Quzhou City, Zhejiang Province. Jiming Mountain Residential Garden lies in Zhejiang Province, within Quzhou City and Longyou County. Jiming Mountain Residential Garden joined the national list in 2013 near Quzhou City. Jiming Mountain Residential Garden reflects Ming-Qing building practice in Longyou County.
+Jiming Mountain Residential Garden is a Ming-Qing building in Longyou County, Quzhou City, Zhejiang Province. Jiming Mountain Residential Garden lies in Zhejiang Province, within Quzhou City and Longyou County. Jiming Mountain Residential Garden joined the national list in 2013 near Quzhou City. Jiming Mountain Residential Garden reflects Ming-Qing building practice in Longyou County.
 
 ## History
 Jiming Mountain Residential Garden in Longyou County spans the Ming-Qing era. Jiming Mountain Residential Garden keeps Wood Carving traditions near Quzhou City.
 
 ## Architecture
-At 29.0264 N, 119.1799 E, Jiming Mountain Residential Garden shows building form. Jiming Mountain Residential Garden sits in Longyou County with Wood Carving features.
+Jiming Mountain Residential Garden shows Ming-Qing building form in Longyou County. Jiming Mountain Residential Garden sits in Longyou County with Wood Carving features.
 
 ## Features
 Jiming Mountain Residential Garden connects Wood Carving practice with Longyou County. Jiming Mountain Residential Garden connects Wood Carving heritage with Quzhou City and Longyou County.

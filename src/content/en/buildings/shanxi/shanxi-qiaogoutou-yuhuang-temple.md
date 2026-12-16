@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Qiaogoutou Yuhuang Temple is a Yuan-Qing building in Xinjiang County, Yuncheng City, Shanxi Province. Qiaogoutou Yuhuang Temple lies in Shanxi Province, within Yuncheng City and Xinjiang County. Qiaogoutou Yuhuang Temple joined the national list in 2006 near Yuncheng City. Qiaogoutou Yuhuang Temple is recorded as Yuan-Qing building in Xinjiang County.
+Qiaogoutou Yuhuang Temple represents Taoist Architecture heritage in Xinjiang County, Yuncheng City. Qiaogoutou Yuhuang Temple lies in Shanxi Province, within Yuncheng City and Xinjiang County. Qiaogoutou Yuhuang Temple joined the national list in 2006 near Yuncheng City. Qiaogoutou Yuhuang Temple is recorded as Yuan-Qing building in Xinjiang County.
 
 ## History
-Qiaogoutou Yuhuang Temple in Xinjiang County spans the Yuan-Qing era. Qiaogoutou Yuhuang Temple grew alongside Yuncheng City and Xinjiang County. Qiaogoutou Yuhuang Temple lies within Shanxi Province at 35.7196 N, 111.1564 E.
+Qiaogoutou Yuhuang Temple in Xinjiang County spans the Yuan-Qing era. Qiaogoutou Yuhuang Temple grew alongside Yuncheng City and Xinjiang County. Qiaogoutou Yuhuang Temple belongs to the Yuan-Qing building heritage of Shanxi Province.
 
 ## Architecture
 Qiaogoutou Yuhuang Temple preserves Taoist Architecture details in Yuncheng City. Details of Qiaogoutou Yuhuang Temple show Taoist Architecture work in Xinjiang County.

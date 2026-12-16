@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dadu River Suspension Bridge on Sichuan Tibet Highway stands at 29.9540 N, 102.2137 E in Luding County, Garze Tibetan Autonomous Prefecture. Dadu River Suspension Bridge on Sichuan Tibet Highway preserves Bridge features in Luding County. Dadu River Suspension Bridge on Sichuan Tibet Highway joined the national list in 2019 near Garze Tibetan Autonomous Prefecture. Dadu River Suspension Bridge on Sichuan Tibet Highway is recorded as 1951 landmark in Luding County.
+Dadu River Suspension Bridge on Sichuan Tibet Highway belongs to the 1951 landmark group of Luding County. Dadu River Suspension Bridge on Sichuan Tibet Highway preserves Bridge features in Luding County. Dadu River Suspension Bridge on Sichuan Tibet Highway joined the national list in 2019 near Garze Tibetan Autonomous Prefecture. Dadu River Suspension Bridge on Sichuan Tibet Highway is recorded as 1951 landmark in Luding County.
 
 ## History
 Records in Garze Tibetan Autonomous Prefecture document Dadu River Suspension Bridge on Sichuan Tibet Highway and Luding County history.

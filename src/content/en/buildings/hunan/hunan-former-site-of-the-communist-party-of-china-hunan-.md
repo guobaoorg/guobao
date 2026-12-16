@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Communist Party of China Hunan District Committee is a 1922—1923 landmark in Furong District, Changsha City, Hunan Province. Former Site of the Communist Party of China Hunan District Committee belongs to the 1922—1923 landmark group of Furong District. Former Site of the Communist Party of China Hunan District Committee joined the national list in 2006 near Changsha City. Former Site of the Communist Party of China Hunan District Committee reflects 1922—1923 building practice in Furong District.
+Former Site of the Communist Party of China Hunan District Committee represents Revolutionary Site heritage in Furong District, Changsha City. Former Site of the Communist Party of China Hunan District Committee belongs to the 1922—1923 landmark group of Furong District. Former Site of the Communist Party of China Hunan District Committee joined the national list in 2006 near Changsha City. Former Site of the Communist Party of China Hunan District Committee reflects 1922—1923 building practice in Furong District.
 
 ## History
 Former Site of the Communist Party of China Hunan District Committee in Furong District spans the 1922—1923 era.

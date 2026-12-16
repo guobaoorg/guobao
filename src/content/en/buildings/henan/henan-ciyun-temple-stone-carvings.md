@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ciyun Temple Stone Carvings is a Yuan-Qing grotto in Gongyi City, Zhengzhou City, Henan Province. Ciyun Temple Stone Carvings lies in Henan Province, within Zhengzhou City and Gongyi City. Ciyun Temple Stone Carvings joined the national list in 2013 near Zhengzhou City. Ciyun Temple Stone Carvings carries Stele Inscription heritage in Gongyi City, Zhengzhou City.
+Ciyun Temple Stone Carvings represents Stele Inscription heritage in Gongyi City, Zhengzhou City. Ciyun Temple Stone Carvings lies in Henan Province, within Zhengzhou City and Gongyi City. Ciyun Temple Stone Carvings joined the national list in 2013 near Zhengzhou City. Ciyun Temple Stone Carvings carries Stele Inscription heritage in Gongyi City, Zhengzhou City.
 
 ## History
 Ciyun Temple Stone Carvings in Gongyi City spans the Yuan-Qing era. Ciyun Temple Stone Carvings keeps Stele Inscription traditions near Zhengzhou City.

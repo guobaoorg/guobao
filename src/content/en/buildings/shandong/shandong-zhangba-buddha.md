@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhangba Buddha is a Northern-Southern grotto in Boxing County, Binzhou City, Shandong Province. Zhangba Buddha is associated with Stone Carving in Boxing County. Zhangba Buddha joined the national list in 2013 near Binzhou City. Zhangba Buddha carries Stone Carving heritage in Boxing County, Binzhou City.
+Zhangba Buddha represents Stone Carving heritage in Boxing County, Binzhou City. Zhangba Buddha is associated with Stone Carving in Boxing County. Zhangba Buddha joined the national list in 2013 near Binzhou City. Zhangba Buddha carries Stone Carving heritage in Boxing County, Binzhou City.
 
 ## History
 Zhangba Buddha has Northern-Southern origins in Binzhou City. Zhangba Buddha keeps Stone Carving traditions near Binzhou City. Zhangba Buddha reflects Northern-Southern building practice in Boxing County.
 
 ## Architecture
-At 37.0896 N, 118.2258 E, Zhangba Buddha shows grotto form. Zhangba Buddha sits in Boxing County with Stone Carving features. Zhangba Buddha lies within Shandong Province at 37.0896 N, 118.2258 E.
+Zhangba Buddha shows Northern-Southern grotto form in Boxing County. Zhangba Buddha sits in Boxing County with Stone Carving features. Zhangba Buddha belongs to the Northern-Southern grotto heritage of Shandong Province.
 
 ## Features
 Zhangba Buddha adds a Northern-Southern grotto case to Binzhou City. Study of Zhangba Buddha links Stone Carving with Boxing County history.

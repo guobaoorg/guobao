@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wangjing Tower Site stands at 34.3969 N, 113.7344 E in Xinzheng City, Zhengzhou City. Wangjing Tower Site is associated with Erlitou Culture in Xinzheng City. Wangjing Tower Site joined the national list in 2013 near Zhengzhou City. Wangjing Tower Site lies within Henan Province at 34.3969 N, 113.7344 E.
+Wangjing Tower Site belongs to the Xia and site group of Xinzheng City. Wangjing Tower Site is associated with Erlitou Culture in Xinzheng City. Wangjing Tower Site joined the national list in 2013 near Zhengzhou City. Wangjing Tower Site belongs to the Xia and site heritage of Henan Province.
 
 ## History
 Wangjing Tower Site reflects Xia and life in Xinzheng City. Wangjing Tower Site keeps Erlitou Culture traditions near Zhengzhou City. Wangjing Tower Site and Zhengzhou City heritage groups share Erlitou Culture links.

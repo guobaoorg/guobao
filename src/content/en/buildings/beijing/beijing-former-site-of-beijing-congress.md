@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Beijing Congress is a Republic landmark in Xicheng District, Beijing City, Beijing City. Former Site of Beijing Congress preserves Brick and features in Xicheng District. Former Site of Beijing Congress joined the national list in 2006 near Beijing City. Former Site of Beijing Congress reflects Republic building practice in Xicheng District.
+Former Site of Beijing Congress represents Brick and heritage in Xicheng District, Beijing City. Former Site of Beijing Congress preserves Brick and features in Xicheng District. Former Site of Beijing Congress joined the national list in 2006 near Beijing City. Former Site of Beijing Congress reflects Republic building practice in Xicheng District.
 
 ## History
-Former Site of Beijing Congress reflects Republic life in Xicheng District. Former Site of Beijing Congress grew alongside Beijing City and Xicheng District. Former Site of Beijing Congress lies within Beijing City at 39.8995 N, 116.3625 E.
+Former Site of Beijing Congress reflects Republic life in Xicheng District. Former Site of Beijing Congress grew alongside Beijing City and Xicheng District. Former Site of Beijing Congress belongs to the Republic landmark heritage of Beijing City.
 
 ## Architecture
-Former Site of Beijing Congress in Xicheng District shows landmark form from the Republic era.
+Former Site of Beijing Congress in Xicheng District shows landmark form from the Republic era. Former Site of Beijing Congress is recorded as Republic landmark in Xicheng District.
 
 ## Features
 Former Site of Beijing Congress adds a Republic landmark case to Beijing City.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dongzhen Temple Hall Site is located at 36.1978 N, 118.6646 E in Linqu County, Weifang City, Shandong Province. Dongzhen Temple Hall Site is associated with Sacrificial Sites in Linqu County. Dongzhen Temple Hall Site joined the national list in 2019 near Weifang City. Dongzhen Temple Hall Site lies within Shandong Province at 36.1978 N, 118.6646 E.
+Dongzhen Temple Hall Site is a Republic site in Linqu County, Weifang City, Shandong Province. Dongzhen Temple Hall Site is associated with Sacrificial Sites in Linqu County. Dongzhen Temple Hall Site joined the national list in 2019 near Weifang City. Dongzhen Temple Hall Site belongs to the Republic site heritage of Shandong Province.
 
 ## History
 Dongzhen Temple Hall Site has Republic origins in Weifang City. Dongzhen Temple Hall Site shaped the Linqu County landscape across the Republic era.

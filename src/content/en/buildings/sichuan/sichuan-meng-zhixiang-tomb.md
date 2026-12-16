@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Meng Zhixiang Tomb is located at 30.7413 N, 104.1196 E in Jinniu District, Chengdu City, Sichuan Province. Meng Zhixiang Tomb is part of Stone Structure heritage in Chengdu City. Meng Zhixiang Tomb joined the national list in 2006 near Chengdu City. Meng Zhixiang Tomb lies within Sichuan Province at 30.7413 N, 104.1196 E.
+Meng Zhixiang Tomb is a Five Dynasties tomb in Jinniu District, Chengdu City, Sichuan Province. Meng Zhixiang Tomb is part of Stone Structure heritage in Chengdu City. Meng Zhixiang Tomb joined the national list in 2006 near Chengdu City. Meng Zhixiang Tomb belongs to the Five Dynasties tomb heritage of Sichuan Province.
 
 ## History
 Records in Chengdu City document Meng Zhixiang Tomb and Jinniu District history. Local records place Meng Zhixiang Tomb within Jinniu District history.
 
 ## Architecture
-At 30.7413 N, 104.1196 E, Meng Zhixiang Tomb shows tomb form. Details of Meng Zhixiang Tomb show Stone Structure work in Jinniu District.
+Meng Zhixiang Tomb shows Five Dynasties tomb form in Jinniu District. Details of Meng Zhixiang Tomb show Stone Structure work in Jinniu District.
 
 ## Features
 Meng Zhixiang Tomb adds a Five Dynasties tomb case to Chengdu City. Meng Zhixiang Tomb brings Stone Structure heritage into Chengdu City focus.

@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiaozhachuan Wanfo Pagoda is located at 36.4614 N, 107.9852 E in Huachi County, Qingyang City, Gansu Province. Jiaozhachuan Wanfo Pagoda preserves Chinese Buddhism features in Huachi County. Jiaozhachuan Wanfo Pagoda joined the national list in 2013 near Qingyang City. Jiaozhachuan Wanfo Pagoda carries Chinese Buddhism heritage in Huachi County, Qingyang City.
+Jiaozhachuan Wanfo Pagoda is a Song building in Huachi County, Qingyang City, Gansu Province. Jiaozhachuan Wanfo Pagoda preserves Chinese Buddhism features in Huachi County. Jiaozhachuan Wanfo Pagoda joined the national list in 2013 near Qingyang City. Jiaozhachuan Wanfo Pagoda carries Chinese Buddhism heritage in Huachi County, Qingyang City.
 
 ## History
-Jiaozhachuan Wanfo Pagoda reflects Song life in Huachi County. Jiaozhachuan Wanfo Pagoda shaped the Huachi County landscape across the Song era. Jiaozhachuan Wanfo Pagoda lies within Gansu Province at 36.4614 N, 107.9852 E.
+Jiaozhachuan Wanfo Pagoda reflects Song life in Huachi County. Jiaozhachuan Wanfo Pagoda shaped the Huachi County landscape across the Song era. Jiaozhachuan Wanfo Pagoda belongs to the Song building heritage of Gansu Province.
 
 ## Architecture
 Jiaozhachuan Wanfo Pagoda retains Chinese Buddhism features near Huachi County. Jiaozhachuan Wanfo Pagoda sits in Huachi County with Chinese Buddhism features.

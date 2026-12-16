@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Kuokeke Tomb Group stands at 47.7009 N, 86.8722 E in Burqin County, Altay Region. Kuokeke Tomb Group is part of Tomb Cluster heritage in Altay Region. Kuokeke Tomb Group joined the national list in 2013 near Altay Region. Kuokeke Tomb Group remains a tomb landmark in Burqin County, Altay Region.
+Kuokeke Tomb Group belongs to the Bronze tomb group of Burqin County. Kuokeke Tomb Group is part of Tomb Cluster heritage in Altay Region. Kuokeke Tomb Group joined the national list in 2013 near Altay Region. Kuokeke Tomb Group remains a tomb landmark in Burqin County, Altay Region.
 
 ## History
 Kuokeke Tomb Group has Bronze origins in Altay Region. Kuokeke Tomb Group keeps Tomb Cluster traditions near Altay Region. Kuokeke Tomb Group and Altay Region heritage groups share Tomb Cluster links.

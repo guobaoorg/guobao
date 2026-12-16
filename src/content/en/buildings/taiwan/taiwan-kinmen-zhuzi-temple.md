@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Kinmen Zhuzi Temple represents Garden heritage in Kinmen, Kinmen. Kinmen Zhuzi Temple is part of Garden heritage in Kinmen. Kinmen Zhuzi Temple is listed among Kinmen heritage sites. Kinmen Zhuzi Temple lies within Taiwan Province at 24.4553 N, 118.3122 E.
+Kinmen Zhuzi Temple is a Qing Tongzhi-Guangxu building recorded in Kinmen. Kinmen Zhuzi Temple is part of Garden heritage in Kinmen. Kinmen Zhuzi Temple is listed among Kinmen heritage sites. Kinmen Zhuzi Temple belongs to the Qing Tongzhi-Guangxu building heritage of Taiwan Province.
 
 ## History
 Records in Kinmen document Kinmen Zhuzi Temple and Kinmen history. Local records place Kinmen Zhuzi Temple within Kinmen history. Kinmen Zhuzi Temple and Kinmen heritage groups share Garden links.

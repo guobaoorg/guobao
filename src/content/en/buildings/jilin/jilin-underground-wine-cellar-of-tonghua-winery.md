@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Underground wine cellar of Tonghua Winery is a 1937—1983 landmark in Dongchang District, Tonghua City, Jilin Province. Underground wine cellar of Tonghua Winery is associated with Industrial Heritage in Dongchang District. Underground wine cellar of Tonghua Winery joined the national list in 2013 near Tonghua City. Underground wine cellar of Tonghua Winery remains a landmark landmark in Dongchang District, Tonghua City.
+Underground wine cellar of Tonghua Winery represents Industrial Heritage heritage in Dongchang District, Tonghua City. Underground wine cellar of Tonghua Winery is associated with Industrial Heritage in Dongchang District. Underground wine cellar of Tonghua Winery joined the national list in 2013 near Tonghua City. Underground wine cellar of Tonghua Winery remains a landmark landmark in Dongchang District, Tonghua City.
 
 ## History
 Records in Tonghua City document Underground wine cellar of Tonghua Winery and Dongchang District history. Underground wine cellar of Tonghua Winery carries Industrial Heritage heritage in Dongchang District, Tonghua City.
 
 ## Architecture
-Underground wine cellar of Tonghua Winery preserves Industrial Heritage details in Tonghua City.
+Underground wine cellar of Tonghua Winery preserves Industrial Heritage details in Tonghua City. Records for Underground wine cellar of Tonghua Winery place it in Dongchang District, Tonghua City.
 
 ## Features
 Underground wine cellar of Tonghua Winery gives Dongchang District a 1937—1983 reference within Tonghua City.

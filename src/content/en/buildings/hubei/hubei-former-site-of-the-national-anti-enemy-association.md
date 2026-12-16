@@ -30,13 +30,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the National Anti Enemy Association of the Chinese Literary and Art Circles in Hankou is a 1938 landmark in Jianghan District, Wuhan City, Hubei Province. Former Site of the National Anti Enemy Association of the Chinese Literary and Art Circles in Hankou belongs to the 1938 landmark group of Jianghan District. Former Site of the National Anti Enemy Association of the Chinese Literary and Art Circles in Hankou joined the national list in 2019 near Wuhan City.
+Former Site of the National Anti Enemy Association of the Chinese Literary and Art Circles in Hankou represents Revolutionary Site heritage in Jianghan District, Wuhan City. Former Site of the National Anti Enemy Association of the Chinese Literary and Art Circles in Hankou belongs to the 1938 landmark group of Jianghan District. Former Site of the National Anti Enemy Association of the Chinese Literary and Art Circles in Hankou joined the national list in 2019 near Wuhan City.
 
 ## History
 Records in Wuhan City document Former Site of the National Anti Enemy Association of the Chinese Literary and Art Circles in Hankou and Jianghan District history.
 
 ## Architecture
-At 30.6202 N, 114.2524 E, Former Site of the National Anti Enemy Association of the Chinese Literary and Art Circles in Hankou shows landmark form.
+Former Site of the National Anti Enemy Association of the Chinese Literary and Art Circles in Hankou shows 1938 landmark form in Jianghan District.
 
 ## Features
 Former Site of the National Anti Enemy Association of the Chinese Literary and Art Circles in Hankou links Jianghan District with Wuhan City history.

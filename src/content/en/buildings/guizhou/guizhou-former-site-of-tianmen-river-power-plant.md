@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Tianmen River Power Plant is located at 28.1443 N, 106.8583 E in Tongzi County, Zunyi City, Guizhou Province. Former Site of Tianmen River Power Plant is part of Industrial Heritage heritage in Zunyi City. Former Site of Tianmen River Power Plant joined the national list in 2019 near Zunyi City. Former Site of Tianmen River Power Plant carries Industrial Heritage heritage in Tongzi County, Zunyi City.
+Former Site of Tianmen River Power Plant is a 1943 landmark in Tongzi County, Zunyi City, Guizhou Province. Former Site of Tianmen River Power Plant is part of Industrial Heritage heritage in Zunyi City. Former Site of Tianmen River Power Plant joined the national list in 2019 near Zunyi City. Former Site of Tianmen River Power Plant carries Industrial Heritage heritage in Tongzi County, Zunyi City.
 
 ## History
 Former Site of Tianmen River Power Plant has 1943 origins in Zunyi City. Former Site of Tianmen River Power Plant remains a landmark landmark in Tongzi County, Zunyi City.

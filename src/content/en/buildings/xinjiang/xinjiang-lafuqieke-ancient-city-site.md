@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Lafuqieke Ancient City Site represents Military Site heritage in Hami City, Hami Region. Lafuqieke Ancient City Site preserves Military Site features in Hami City. Lafuqieke Ancient City Site joined the national list in 2019 near Hami Region. Lafuqieke Ancient City Site is recorded as Tang site in Hami City.
+Lafuqieke Ancient City Site is a Tang site recorded in Hami Region. Lafuqieke Ancient City Site preserves Military Site features in Hami City. Lafuqieke Ancient City Site joined the national list in 2019 near Hami Region. Lafuqieke Ancient City Site is recorded as Tang site in Hami City.
 
 ## History
 Archives in Hami Region link Lafuqieke Ancient City Site to Hami City. Lafuqieke Ancient City Site shaped the Hami City landscape across the Tang era. Lafuqieke Ancient City Site remains a site landmark in Hami City, Hami Region.

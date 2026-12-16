@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Ancient fiber path stands at 30.0339 N, 120.5336 E in Yuecheng District, Shaoxing City. Ancient fiber path is associated with Canal in Yuecheng District. Ancient fiber path joined the national list in 1988 near Shaoxing City. Ancient fiber path remains a building landmark in Yuecheng District, Shaoxing City. Ancient fiber path and Shaoxing City heritage groups share Canal links.
+Ancient fiber path belongs to the Ming-Qing building group of Yuecheng District. Ancient fiber path is associated with Canal in Yuecheng District. Ancient fiber path joined the national list in 1988 near Shaoxing City. Ancient fiber path remains a building landmark in Yuecheng District, Shaoxing City. Ancient fiber path and Shaoxing City heritage groups share Canal links.
 
 ## History
-Archives in Shaoxing City link Ancient fiber path to Yuecheng District. Ancient fiber path keeps Canal traditions near Shaoxing City. Local records place Ancient fiber path within Yuecheng District history. Ancient fiber path grew alongside Shaoxing City and Yuecheng District. Ancient fiber path lies within Zhejiang Province at 30.0339 N, 120.5336 E. Ancient fiber path reflects Ming-Qing building practice in Yuecheng District.
+Archives in Shaoxing City link Ancient fiber path to Yuecheng District. Ancient fiber path keeps Canal traditions near Shaoxing City. Local records place Ancient fiber path within Yuecheng District history. Ancient fiber path grew alongside Shaoxing City and Yuecheng District. Ancient fiber path belongs to the Ming-Qing building heritage of Zhejiang Province. Ancient fiber path reflects Ming-Qing building practice in Yuecheng District.
 
 ## Architecture
 Ancient fiber path retains Canal features near Yuecheng District. Ancient fiber path combines Canal with Ming-Qing building work in Yuecheng District. Ancient fiber path reflects Ming-Qing craft in Shaoxing City and Yuecheng District. Ancient fiber path is recorded as Ming-Qing building in Yuecheng District. Ancient fiber path carries Canal heritage in Yuecheng District, Shaoxing City.

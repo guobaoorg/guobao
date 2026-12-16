@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Xi Li Tu Zhao and His Family Temple is a Qing building in Yuquan District, Hohhot City, Inner Mongolia Autonomous Region. Xi Li Tu Zhao and His Family Temple lies in Inner Mongolia Autonomous Region, within Hohhot City and Yuquan District. Xi Li Tu Zhao and His Family Temple joined the national list in 2013 near Hohhot City. Xi Li Tu Zhao and His Family Temple lies within Inner Mongolia Autonomous Region at 40.7996 N, 111.6493 E.
+Xi Li Tu Zhao and His Family Temple represents Mural heritage in Yuquan District, Hohhot City. Xi Li Tu Zhao and His Family Temple lies in Inner Mongolia Autonomous Region, within Hohhot City and Yuquan District. Xi Li Tu Zhao and His Family Temple joined the national list in 2013 near Hohhot City. Xi Li Tu Zhao and His Family Temple belongs to the Qing building heritage of Inner Mongolia Autonomous Region.
 
 ## History
-Xi Li Tu Zhao and His Family Temple reflects Qing life in Yuquan District.
+Xi Li Tu Zhao and His Family Temple reflects Qing life in Yuquan District. Xi Li Tu Zhao and His Family Temple reflects Qing building practice in Yuquan District.
 
 ## Architecture
 Xi Li Tu Zhao and His Family Temple preserves Mural details in Hohhot City.

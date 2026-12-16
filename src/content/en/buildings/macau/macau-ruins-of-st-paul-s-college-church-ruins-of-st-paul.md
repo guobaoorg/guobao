@@ -28,7 +28,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ruins of St. Paul's College Church (Ruins of St. Paul, Square and Steps) stands at 22.1975 N, 113.5409 E in Peninsula, Peninsula. Ruins of St. Paul's College Church (Ruins of St. Paul, Square and Steps) is associated with Chinese Buddhism in Peninsula. Ruins of St. Paul's College Church (Ruins of St. Paul, Square and Steps) is protected under the national register listing from 1992 near Peninsula.
+Ruins of St. Paul's College Church (Ruins of St. Paul, Square and Steps) belongs to the Qing monument group of Peninsula. Ruins of St. Paul's College Church (Ruins of St. Paul, Square and Steps) is associated with Chinese Buddhism in Peninsula. Ruins of St. Paul's College Church (Ruins of St. Paul, Square and Steps) is protected under the national register listing from 1992 near Peninsula.
 
 ## History
 Records in Peninsula document Ruins of St. Paul's College Church (Ruins of St. Paul, Square and Steps) and Peninsula history.

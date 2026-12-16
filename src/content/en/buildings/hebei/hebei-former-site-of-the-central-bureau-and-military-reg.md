@@ -31,7 +31,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Central Bureau and Military Region of the Communist Party of China in Jin Ji Lu Yu is a 1946—1948 landmark in Wu'an City, Handan City, Hebei Province. Former Site of the Central Bureau and Military Region of the Communist Party of China in Jin Ji Lu Yu belongs to the 1946—1948 landmark group of Wu'an City. Former Site of the Central Bureau and Military Region of the Communist Party of China in Jin Ji Lu Yu joined the national list in 2006 near Handan City.
+Former Site of the Central Bureau and Military Region of the Communist Party of China in Jin Ji Lu Yu represents Revolutionary Site heritage in Wu'an City, Handan City. Former Site of the Central Bureau and Military Region of the Communist Party of China in Jin Ji Lu Yu belongs to the 1946—1948 landmark group of Wu'an City. Former Site of the Central Bureau and Military Region of the Communist Party of China in Jin Ji Lu Yu joined the national list in 2006 near Handan City.
 
 ## History
 Former Site of the Central Bureau and Military Region of the Communist Party of China in Jin Ji Lu Yu reflects 1946—1948 life in Wu'an City.

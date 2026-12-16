@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Fushan Cliff Carvings represents Cliff Inscriptions heritage in Zongyang County, Anqing City. Fushan Cliff Carvings belongs to the Republic grotto group of Zongyang County. Fushan Cliff Carvings joined the national list in 2013 near Anqing City. Fushan Cliff Carvings carries Cliff Inscriptions heritage in Zongyang County, Anqing City.
+Fushan Cliff Carvings is a Republic grotto recorded in Anqing City. Fushan Cliff Carvings belongs to the Republic grotto group of Zongyang County. Fushan Cliff Carvings joined the national list in 2013 near Anqing City. Fushan Cliff Carvings carries Cliff Inscriptions heritage in Zongyang County, Anqing City.
 
 ## History
-Fushan Cliff Carvings in Zongyang County spans the Republic era. Local records place Fushan Cliff Carvings within Zongyang County history. Fushan Cliff Carvings lies within Anhui Province at 30.9286 N, 117.2716 E.
+Fushan Cliff Carvings in Zongyang County spans the Republic era. Local records place Fushan Cliff Carvings within Zongyang County history. Fushan Cliff Carvings belongs to the Republic grotto heritage of Anhui Province.
 
 ## Architecture
 Fushan Cliff Carvings shows Republic grotto features in Zongyang County. Fushan Cliff Carvings combines Cliff Inscriptions with Republic grotto work in Zongyang County.

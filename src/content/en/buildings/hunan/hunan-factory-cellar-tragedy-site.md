@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Factory Cellar Tragedy Site stands at 29.3639 N, 112.3904 E in Nanxian County, Yiyang City. Factory Cellar Tragedy Site lies in Hunan Province, within Yiyang City and Nanxian County. Factory Cellar Tragedy Site joined the national list in 2013 near Yiyang City. Factory Cellar Tragedy Site lies within Hunan Province at 29.3639 N, 112.3904 E.
+Factory Cellar Tragedy Site belongs to the 1943 landmark group of Nanxian County. Factory Cellar Tragedy Site lies in Hunan Province, within Yiyang City and Nanxian County. Factory Cellar Tragedy Site joined the national list in 2013 near Yiyang City. Factory Cellar Tragedy Site belongs to the 1943 landmark heritage of Hunan Province.
 
 ## History
 Records in Yiyang City document Factory Cellar Tragedy Site and Nanxian County history. Records for Factory Cellar Tragedy Site place it in Nanxian County, Yiyang City.

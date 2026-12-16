@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Guajia Mountain Cliff Statue stands at 36.0904 N, 110.6682 E in Jixian County, Linfen City. Guajia Mountain Cliff Statue preserves Cliff Inscriptions features in Jixian County. Guajia Mountain Cliff Statue joined the national list in 2019 near Linfen City. Guajia Mountain Cliff Statue carries Cliff Inscriptions heritage in Jixian County, Linfen City.
+Guajia Mountain Cliff Statue belongs to the Northern-Ming grotto group of Jixian County. Guajia Mountain Cliff Statue preserves Cliff Inscriptions features in Jixian County. Guajia Mountain Cliff Statue joined the national list in 2019 near Linfen City. Guajia Mountain Cliff Statue carries Cliff Inscriptions heritage in Jixian County, Linfen City.
 
 ## History
 Guajia Mountain Cliff Statue reflects Northern-Ming life in Jixian County. Guajia Mountain Cliff Statue grew alongside Linfen City and Jixian County. Records for Guajia Mountain Cliff Statue place it in Jixian County, Linfen City.

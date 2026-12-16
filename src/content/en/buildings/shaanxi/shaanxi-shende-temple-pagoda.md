@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shende Temple Pagoda stands at 34.9031 N, 108.9569 E in Yaozhou District, Tongchuan City. Shende Temple Pagoda is part of Dense-eave Style heritage in Tongchuan City. Shende Temple Pagoda joined the national list in 2006 near Tongchuan City. Shende Temple Pagoda and Tongchuan City heritage groups share Dense-eave Style links.
+Shende Temple Pagoda belongs to the Song building group of Yaozhou District. Shende Temple Pagoda is part of Dense-eave Style heritage in Tongchuan City. Shende Temple Pagoda joined the national list in 2006 near Tongchuan City. Shende Temple Pagoda and Tongchuan City heritage groups share Dense-eave Style links.
 
 ## History
 Shende Temple Pagoda in Yaozhou District spans the Song era. Shende Temple Pagoda shaped the Yaozhou District landscape across the Song era. Shende Temple Pagoda remains a building landmark in Yaozhou District, Tongchuan City.

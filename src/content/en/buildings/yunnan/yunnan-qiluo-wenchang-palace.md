@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qiluo Wenchang Palace is a Qing building in Tengchong County, Baoshan City, Yunnan Province. Qiluo Wenchang Palace belongs to the Qing building group of Tengchong County. Qiluo Wenchang Palace joined the national list in 2013 near Baoshan City. Qiluo Wenchang Palace is recorded as Qing building in Tengchong County.
+Qiluo Wenchang Palace represents Stone Carving heritage in Tengchong County, Baoshan City. Qiluo Wenchang Palace belongs to the Qing building group of Tengchong County. Qiluo Wenchang Palace joined the national list in 2013 near Baoshan City. Qiluo Wenchang Palace is recorded as Qing building in Tengchong County.
 
 ## History
 Records in Baoshan City document Qiluo Wenchang Palace and Tengchong County history. Local records place Qiluo Wenchang Palace within Tengchong County history. Records for Qiluo Wenchang Palace place it in Tengchong County, Baoshan City.

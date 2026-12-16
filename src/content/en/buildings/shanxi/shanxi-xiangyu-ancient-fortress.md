@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiangyu Ancient Fortress stands at 35.7458 N, 112.3644 E in Qinshui County, Jincheng City. Xiangyu Ancient Fortress is part of Fortresses heritage in Jincheng City. Xiangyu Ancient Fortress joined the national list in 2006 near Jincheng City. Records for Xiangyu Ancient Fortress place it in Qinshui County, Jincheng City.
+Xiangyu Ancient Fortress belongs to the Ming-Qing building group of Qinshui County. Xiangyu Ancient Fortress is part of Fortresses heritage in Jincheng City. Xiangyu Ancient Fortress joined the national list in 2006 near Jincheng City. Records for Xiangyu Ancient Fortress place it in Qinshui County, Jincheng City.
 
 ## History
 Archives in Jincheng City link Xiangyu Ancient Fortress to Qinshui County. Local records place Xiangyu Ancient Fortress within Qinshui County history. Xiangyu Ancient Fortress carries Fortresses heritage in Qinshui County, Jincheng City.

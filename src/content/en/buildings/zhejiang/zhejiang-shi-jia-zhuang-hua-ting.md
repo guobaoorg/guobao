@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shi Jia Zhuang Hua Ting represents Sculpture heritage in Dongyang City, Jinhua City. Shi Jia Zhuang Hua Ting is part of Sculpture heritage in Jinhua City. Shi Jia Zhuang Hua Ting joined the national list in 2019 near Jinhua City. Records for Shi Jia Zhuang Hua Ting place it in Dongyang City, Jinhua City.
+Shi Jia Zhuang Hua Ting is a 1915 landmark recorded in Jinhua City. Shi Jia Zhuang Hua Ting is part of Sculpture heritage in Jinhua City. Shi Jia Zhuang Hua Ting joined the national list in 2019 near Jinhua City. Records for Shi Jia Zhuang Hua Ting place it in Dongyang City, Jinhua City.
 
 ## History
 Shi Jia Zhuang Hua Ting reflects 1915 life in Dongyang City. Shi Jia Zhuang Hua Ting keeps Sculpture traditions near Jinhua City.

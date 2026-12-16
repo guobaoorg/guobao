@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fanshi Zhengjue Temple Daxiong Hall stands at 39.1890 N, 113.2679 E in Fanzhi County, Xinzhou City. Fanshi Zhengjue Temple Daxiong Hall preserves Chinese Buddhism features in Fanzhi County. Fanshi Zhengjue Temple Daxiong Hall joined the national list in 2013 near Xinzhou City. Fanshi Zhengjue Temple Daxiong Hall remains a building landmark in Fanzhi County, Xinzhou City.
+Fanshi Zhengjue Temple Daxiong Hall belongs to the Jin building group of Fanzhi County. Fanshi Zhengjue Temple Daxiong Hall preserves Chinese Buddhism features in Fanzhi County. Fanshi Zhengjue Temple Daxiong Hall joined the national list in 2013 near Xinzhou City. Fanshi Zhengjue Temple Daxiong Hall remains a building landmark in Fanzhi County, Xinzhou City.
 
 ## History
 Records in Xinzhou City document Fanshi Zhengjue Temple Daxiong Hall and Fanzhi County history.

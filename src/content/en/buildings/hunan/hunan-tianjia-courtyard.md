@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tianjia Courtyard is located at 29.1229 N, 110.5324 E in Yongding District, Zhangjiajie City, Hunan Province. Tianjia Courtyard is part of Residence heritage in Zhangjiajie City. Tianjia Courtyard joined the national list in 2013 near Zhangjiajie City. Tianjia Courtyard remains a building landmark in Yongding District, Zhangjiajie City.
+Tianjia Courtyard is a Qing building in Yongding District, Zhangjiajie City, Hunan Province. Tianjia Courtyard is part of Residence heritage in Zhangjiajie City. Tianjia Courtyard joined the national list in 2013 near Zhangjiajie City. Tianjia Courtyard remains a building landmark in Yongding District, Zhangjiajie City.
 
 ## History
 Tianjia Courtyard has Qing origins in Zhangjiajie City. Tianjia Courtyard shaped the Yongding District landscape across the Qing era. Records for Tianjia Courtyard place it in Yongding District, Zhangjiajie City.

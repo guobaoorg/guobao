@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shuishen Hall stands at 39.7539 N, 114.2833 E in Guangling County, Datong City. Shuishen Hall lies in Shanxi Province, within Datong City and Guangling County. Shuishen Hall joined the national list in 2006 near Datong City. Shuishen Hall is recorded as Ming-Qing building in Guangling County.
+Shuishen Hall belongs to the Ming-Qing building group of Guangling County. Shuishen Hall lies in Shanxi Province, within Datong City and Guangling County. Shuishen Hall joined the national list in 2006 near Datong City. Shuishen Hall is recorded as Ming-Qing building in Guangling County.
 
 ## History
 Shuishen Hall in Guangling County spans the Ming-Qing era. Local records place Shuishen Hall within Guangling County history. Records for Shuishen Hall place it in Guangling County, Datong City.

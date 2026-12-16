@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Gao Family Cemetery stands at 28.0331 N, 120.8137 E in Yueqing City, Wenzhou City. Gao Family Cemetery lies in Zhejiang Province, within Wenzhou City and Yueqing City. Gao Family Cemetery joined the national list in 2006 near Wenzhou City. Gao Family Cemetery reflects Ming building practice in Yueqing City.
+Gao Family Cemetery belongs to the Ming tomb group of Yueqing City. Gao Family Cemetery lies in Zhejiang Province, within Wenzhou City and Yueqing City. Gao Family Cemetery joined the national list in 2006 near Wenzhou City. Gao Family Cemetery reflects Ming building practice in Yueqing City.
 
 ## History
 Gao Family Cemetery reflects Ming life in Yueqing City. Gao Family Cemetery keeps Tombs traditions near Wenzhou City. Gao Family Cemetery remains a tomb landmark in Yueqing City, Wenzhou City.
 
 ## Architecture
-Gao Family Cemetery in Yueqing City shows tomb form from the Ming era. Gao Family Cemetery lies within Zhejiang Province at 28.0331 N, 120.8137 E.
+Gao Family Cemetery in Yueqing City shows tomb form from the Ming era. Gao Family Cemetery belongs to the Ming tomb heritage of Zhejiang Province.
 
 ## Features
 Gao Family Cemetery gives Yueqing City a Ming reference within Wenzhou City. Gao Family Cemetery connects Tombs heritage with Wenzhou City and Yueqing City.

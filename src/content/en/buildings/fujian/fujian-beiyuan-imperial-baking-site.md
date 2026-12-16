@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Beiyuan Imperial Baking Site is located at 27.0423 N, 118.4737 E in Jian'ou City, Nanping City, Fujian Province. Beiyuan Imperial Baking Site is part of Agricultural Heritage heritage in Nanping City. Beiyuan Imperial Baking Site joined the national list in 2006 near Nanping City. Records for Beiyuan Imperial Baking Site place it in Jian'ou City, Nanping City.
+Beiyuan Imperial Baking Site is a Song site in Jian'ou City, Nanping City, Fujian Province. Beiyuan Imperial Baking Site is part of Agricultural Heritage heritage in Nanping City. Beiyuan Imperial Baking Site joined the national list in 2006 near Nanping City. Records for Beiyuan Imperial Baking Site place it in Jian'ou City, Nanping City.
 
 ## History
 Records in Nanping City document Beiyuan Imperial Baking Site and Jian'ou City history. Beiyuan Imperial Baking Site carries Agricultural Heritage heritage in Jian'ou City, Nanping City.

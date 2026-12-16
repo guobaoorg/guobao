@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ding's Guanglu Temple represents Stele Inscription heritage in Rongcheng District, Jieyang City. Ding's Guanglu Temple belongs to the 1878 landmark group of Rongcheng District. Ding's Guanglu Temple joined the national list in 2013 near Jieyang City. Records for Ding's Guanglu Temple place it in Rongcheng District, Jieyang City.
+Ding's Guanglu Temple is a 1878 landmark recorded in Jieyang City. Ding's Guanglu Temple belongs to the 1878 landmark group of Rongcheng District. Ding's Guanglu Temple joined the national list in 2013 near Jieyang City. Records for Ding's Guanglu Temple place it in Rongcheng District, Jieyang City.
 
 ## History
 Archives in Jieyang City link Ding's Guanglu Temple to Rongcheng District. Ding's Guanglu Temple shaped the Rongcheng District landscape across the 1878 era. Ding's Guanglu Temple carries Stele Inscription heritage in Rongcheng District, Jieyang City.

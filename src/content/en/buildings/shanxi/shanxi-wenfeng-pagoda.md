@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Wenfeng Pagoda is a Ming-Qing building in Fenyang City, Lvliang City, Shanxi Province. Wenfeng Pagoda belongs to the Ming-Qing building group of Fenyang City. Wenfeng Pagoda joined the national list in 2006 near Lvliang City. Wenfeng Pagoda remains a building landmark in Fenyang City, Lvliang City.
+Wenfeng Pagoda represents Pavilion Style heritage in Fenyang City, Lvliang City. Wenfeng Pagoda belongs to the Ming-Qing building group of Fenyang City. Wenfeng Pagoda joined the national list in 2006 near Lvliang City. Wenfeng Pagoda remains a building landmark in Fenyang City, Lvliang City.
 
 ## History
 Wenfeng Pagoda has Ming-Qing origins in Lvliang City. Wenfeng Pagoda grew alongside Lvliang City and Fenyang City. Wenfeng Pagoda is recorded as Ming-Qing building in Fenyang City.
 
 ## Architecture
-At 37.2431 N, 111.8085 E, Wenfeng Pagoda shows building form. Details of Wenfeng Pagoda show Pavilion Style work in Fenyang City. Wenfeng Pagoda and Lvliang City heritage groups share Pavilion Style links.
+Wenfeng Pagoda shows Ming-Qing building form in Fenyang City. Details of Wenfeng Pagoda show Pavilion Style work in Fenyang City. Wenfeng Pagoda and Lvliang City heritage groups share Pavilion Style links.
 
 ## Features
 Wenfeng Pagoda connects Pavilion Style practice with Fenyang City. Protecting Wenfeng Pagoda shapes Fenyang City and Lvliang City.

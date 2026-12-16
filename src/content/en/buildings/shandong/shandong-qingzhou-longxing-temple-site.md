@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qingzhou Longxing Temple Site represents Stone Carving heritage in Qingzhou City, Weifang City. Qingzhou Longxing Temple Site belongs to the Southern and site group of Qingzhou City. Qingzhou Longxing Temple Site joined the national list in 2013 near Weifang City. Qingzhou Longxing Temple Site is recorded as Southern and site in Qingzhou City.
+Qingzhou Longxing Temple Site is a Southern and site recorded in Weifang City. Qingzhou Longxing Temple Site belongs to the Southern and site group of Qingzhou City. Qingzhou Longxing Temple Site joined the national list in 2013 near Weifang City. Qingzhou Longxing Temple Site is recorded as Southern and site in Qingzhou City.
 
 ## History
 Records in Weifang City document Qingzhou Longxing Temple Site and Qingzhou City history. Qingzhou Longxing Temple Site and Weifang City heritage groups share Stone Carving links.

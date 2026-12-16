@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiaohe Cemetery represents Wood Carving heritage in Ruoqiang County, Bayingolin Mongolian Autonomous Prefecture. Xiaohe Cemetery belongs to the 2000-1500 BC tomb group of Ruoqiang County. Xiaohe Cemetery joined the national list in 2013 near Bayingolin Mongolian Autonomous Prefecture. Xiaohe Cemetery and Bayingolin Mongolian Autonomous Prefecture heritage groups share Wood Carving links.
+Xiaohe Cemetery is a 2000-1500 BC tomb recorded in Bayingolin Mongolian Autonomous Prefecture. Xiaohe Cemetery belongs to the 2000-1500 BC tomb group of Ruoqiang County. Xiaohe Cemetery joined the national list in 2013 near Bayingolin Mongolian Autonomous Prefecture. Xiaohe Cemetery and Bayingolin Mongolian Autonomous Prefecture heritage groups share Wood Carving links.
 
 ## History
 Xiaohe Cemetery reflects 2000-1500 BC life in Ruoqiang County. Xiaohe Cemetery shaped the Ruoqiang County landscape across the 2000-1500 BC era. Records for Xiaohe Cemetery place it in Ruoqiang County, Bayingolin Mongolian Autonomous Prefecture.

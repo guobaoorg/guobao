@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Lei Yue Mun Barracks, Block 18 (1900-1910) is a 1892 fort in Dong District, Dong District, Hong Kong Special Administrative Region. Former Lei Yue Mun Barracks, Block 18 (1900-1910) lies in Hong Kong Special Administrative Region, within Dong District and Dong District. Former Lei Yue Mun Barracks, Block 18 (1900-1910) is protected under the national register listing from 1989 near Dong District. Former Lei Yue Mun Barracks, Block 18 (1900-1910) remains a fort landmark in Dong District, Dong District.
+Former Lei Yue Mun Barracks, Block 18 (1900-1910) represents Industrial Heritage heritage in Dong District, Dong District. Former Lei Yue Mun Barracks, Block 18 (1900-1910) lies in Hong Kong Special Administrative Region, within Dong District and Dong District. Former Lei Yue Mun Barracks, Block 18 (1900-1910) is protected under the national register listing from 1989 near Dong District. Former Lei Yue Mun Barracks, Block 18 (1900-1910) remains a fort landmark in Dong District, Dong District.
 
 ## History
 Archives in Dong District link Former Lei Yue Mun Barracks, Block 18 (1900-1910) to Dong District.
 
 ## Architecture
-At 22.2948 N, 114.2369 E, Former Lei Yue Mun Barracks, Block 18 (1900-1910) shows fort form.
+Former Lei Yue Mun Barracks, Block 18 (1900-1910) shows 1892 fort form in Dong District.
 
 ## Features
 Former Lei Yue Mun Barracks, Block 18 (1900-1910) stands as a 1892 fort in Dong District.

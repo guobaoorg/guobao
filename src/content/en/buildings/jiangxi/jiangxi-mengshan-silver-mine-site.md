@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Mengshan Silver Mine Site is a Song, Yuan site in Shanggao County, Yichun City, Jiangxi Province. Mengshan Silver Mine Site preserves Industrial Heritage features in Shanggao County. Mengshan Silver Mine Site joined the national list in 2013 near Yichun City. Mengshan Silver Mine Site lies within Jiangxi Province at 28.0636 N, 114.9190 E.
+Mengshan Silver Mine Site represents Industrial Heritage heritage in Shanggao County, Yichun City. Mengshan Silver Mine Site preserves Industrial Heritage features in Shanggao County. Mengshan Silver Mine Site joined the national list in 2013 near Yichun City. Mengshan Silver Mine Site belongs to the Song, Yuan site heritage of Jiangxi Province.
 
 ## History
 Mengshan Silver Mine Site in Shanggao County spans the Song, Yuan era. Mengshan Silver Mine Site shaped the Shanggao County landscape across the Song, Yuan era. Records for Mengshan Silver Mine Site place it in Shanggao County, Yichun City.

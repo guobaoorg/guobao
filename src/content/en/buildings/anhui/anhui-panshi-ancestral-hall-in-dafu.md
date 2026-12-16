@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Panshi Ancestral Hall in Dafu is located at 29.9024 N, 118.5619 E in Shexian County, Huangshan City, Anhui Province. Panshi Ancestral Hall in Dafu preserves Ancestral Hall features in Shexian County. Panshi Ancestral Hall in Dafu joined the national list in 2019 near Huangshan City.
+Panshi Ancestral Hall in Dafu is a Qing building in Shexian County, Huangshan City, Anhui Province. Panshi Ancestral Hall in Dafu preserves Ancestral Hall features in Shexian County. Panshi Ancestral Hall in Dafu joined the national list in 2019 near Huangshan City.
 
 ## History
 Panshi Ancestral Hall in Dafu in Shexian County spans the Qing era. Panshi Ancestral Hall in Dafu keeps Ancestral Hall traditions near Huangshan City.

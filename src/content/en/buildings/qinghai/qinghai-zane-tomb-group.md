@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zane Tomb Group is located at 32.9952 N, 97.0083 E in Yushu County, Yushu Tibetan Autonomous Prefecture, Qinghai Province. Zane Tomb Group belongs to the Tang tomb group of Yushu County. Zane Tomb Group joined the national list in 2013 near Yushu Tibetan Autonomous Prefecture. Zane Tomb Group and Yushu Tibetan Autonomous Prefecture heritage groups share Stone Structure links.
+Zane Tomb Group is a Tang tomb in Yushu County, Yushu Tibetan Autonomous Prefecture, Qinghai Province. Zane Tomb Group belongs to the Tang tomb group of Yushu County. Zane Tomb Group joined the national list in 2013 near Yushu Tibetan Autonomous Prefecture. Zane Tomb Group and Yushu Tibetan Autonomous Prefecture heritage groups share Stone Structure links.
 
 ## History
 Records in Yushu Tibetan Autonomous Prefecture document Zane Tomb Group and Yushu County history. Zane Tomb Group is recorded as Tang tomb in Yushu County.

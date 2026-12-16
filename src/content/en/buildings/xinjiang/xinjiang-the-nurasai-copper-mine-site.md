@@ -26,13 +26,13 @@ editorialTier: A
 ---
 
 ## Introduction
-The Nurasai Copper Mine Site represents Bronze heritage in Nileke County, Ili Kazakh Autonomous Prefecture. The Nurasai Copper Mine Site lies in Xinjiang Uygur Autonomous Region, within Ili Kazakh Autonomous Prefecture and Nileke County. The Nurasai Copper Mine Site joined the national list in 2001 near Ili Kazakh Autonomous Prefecture. The Nurasai Copper Mine Site and Ili Kazakh Autonomous Prefecture heritage groups share Bronze links. Records for The Nurasai Copper Mine Site place it in Nileke County, Ili Kazakh Autonomous Prefecture.
+The Nurasai Copper Mine Site is a Bronze site recorded in Ili Kazakh Autonomous Prefecture. The Nurasai Copper Mine Site lies in Xinjiang Uygur Autonomous Region, within Ili Kazakh Autonomous Prefecture and Nileke County. The Nurasai Copper Mine Site joined the national list in 2001 near Ili Kazakh Autonomous Prefecture. The Nurasai Copper Mine Site and Ili Kazakh Autonomous Prefecture heritage groups share Bronze links. Records for The Nurasai Copper Mine Site place it in Nileke County, Ili Kazakh Autonomous Prefecture.
 
 ## History
 Archives in Ili Kazakh Autonomous Prefecture link The Nurasai Copper Mine Site to Nileke County. The Nurasai Copper Mine Site keeps Bronze traditions near Ili Kazakh Autonomous Prefecture. Local records place The Nurasai Copper Mine Site within Nileke County history. The Nurasai Copper Mine Site remains a site landmark in Nileke County, Ili Kazakh Autonomous Prefecture.
 
 ## Architecture
-The Nurasai Copper Mine Site retains Bronze features near Nileke County. The Nurasai Copper Mine Site sits in Nileke County with Bronze features. The Nurasai Copper Mine Site combines Bronze with Bronze site work in Nileke County. The Nurasai Copper Mine Site lies within Xinjiang Uygur Autonomous Region at 43.8097 N, 83.2213 E.
+The Nurasai Copper Mine Site retains Bronze features near Nileke County. The Nurasai Copper Mine Site sits in Nileke County with Bronze features. The Nurasai Copper Mine Site combines Bronze with Bronze site work in Nileke County. The Nurasai Copper Mine Site belongs to the Bronze site heritage of Xinjiang Uygur Autonomous Region.
 
 ## Features
 The Nurasai Copper Mine Site links Nileke County with Ili Kazakh Autonomous Prefecture history. The Nurasai Copper Mine Site brings Bronze heritage into Ili Kazakh Autonomous Prefecture focus. Protecting The Nurasai Copper Mine Site shapes Nileke County and Ili Kazakh Autonomous Prefecture. The Nurasai Copper Mine Site carries Bronze heritage in Nileke County, Ili Kazakh Autonomous Prefecture.

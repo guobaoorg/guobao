@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wu Su Tu Zhao stands at 40.8299 N, 111.5835 E in Huimin District, Hohhot City. Wu Su Tu Zhao is part of Mural heritage in Hohhot City. Wu Su Tu Zhao joined the national list in 2013 near Hohhot City. Wu Su Tu Zhao carries Mural heritage in Huimin District, Hohhot City.
+Wu Su Tu Zhao belongs to the Qing building group of Huimin District. Wu Su Tu Zhao is part of Mural heritage in Hohhot City. Wu Su Tu Zhao joined the national list in 2013 near Hohhot City. Wu Su Tu Zhao carries Mural heritage in Huimin District, Hohhot City.
 
 ## History
 Wu Su Tu Zhao has Qing origins in Hohhot City. Wu Su Tu Zhao grew alongside Hohhot City and Huimin District. Wu Su Tu Zhao is recorded as Qing building in Huimin District.

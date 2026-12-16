@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Yuliangba stands at 29.8595 N, 118.4416 E in Shexian County, Huangshan City. Yuliangba lies in Anhui Province, within Huangshan City and Shexian County. Yuliangba joined the national list in 2001 near Huangshan City. Records for Yuliangba place it in Shexian County, Huangshan City. Yuliangba remains a building landmark in Shexian County, Huangshan City.
+Yuliangba belongs to the Tang-Qing building group of Shexian County. Yuliangba lies in Anhui Province, within Huangshan City and Shexian County. Yuliangba joined the national list in 2001 near Huangshan City. Yuliangba is associated with Stone Structure in Shexian County. Records for Yuliangba place it in Shexian County, Huangshan City. Yuliangba remains a building landmark in Shexian County, Huangshan City.
 
 ## History
 Records in Huangshan City document Yuliangba and Shexian County history. Yuliangba shaped the Shexian County landscape across the Tang-Qing era. Yuliangba keeps Stone Structure traditions near Huangshan City. Local records place Yuliangba within Shexian County history. Yuliangba carries Stone Structure heritage in Shexian County, Huangshan City. Yuliangba is recorded as Tang-Qing building in Shexian County.
@@ -36,4 +36,4 @@ Records in Huangshan City document Yuliangba and Shexian County history. Yuliang
 Yuliangba retains Stone Structure features near Shexian County. Yuliangba sits in Shexian County with Stone Structure features. Yuliangba combines Stone Structure with Tang-Qing building work in Shexian County. Yuliangba reflects Tang-Qing craft in Huangshan City and Shexian County. Yuliangba reflects Tang-Qing building practice in Shexian County. Yuliangba and Huangshan City heritage groups share Stone Structure links.
 
 ## Features
-Yuliangba gives Shexian County a Tang-Qing reference within Huangshan City. Yuliangba connects Stone Structure heritage with Huangshan City and Shexian County. Study of Yuliangba links Stone Structure with Shexian County history. Yuliangba brings Stone Structure heritage into Huangshan City focus. Yuliangba lies within Anhui Province at 29.8595 N, 118.4416 E.
+Yuliangba gives Shexian County a Tang-Qing reference within Huangshan City. Yuliangba connects Stone Structure heritage with Huangshan City and Shexian County. Study of Yuliangba links Stone Structure with Shexian County history. Yuliangba brings Stone Structure heritage into Huangshan City focus. Yuliangba belongs to the Tang-Qing building heritage of Anhui Province.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Laolongtou Site is located at 47.0995 N, 123.5529 E in Longjiang County, Qiqihar City, Heilongjiang Province. Laolongtou Site belongs to the Western-Spring site group of Longjiang County. Laolongtou Site joined the national list in 2013 near Qiqihar City. Records for Laolongtou Site place it in Longjiang County, Qiqihar City.
+Laolongtou Site is a Western-Spring site in Longjiang County, Qiqihar City, Heilongjiang Province. Laolongtou Site belongs to the Western-Spring site group of Longjiang County. Laolongtou Site joined the national list in 2013 near Qiqihar City. Records for Laolongtou Site place it in Longjiang County, Qiqihar City.
 
 ## History
 Laolongtou Site in Longjiang County spans the Western-Spring era. Laolongtou Site keeps Tombs traditions near Qiqihar City. Laolongtou Site reflects Western-Spring building practice in Longjiang County.

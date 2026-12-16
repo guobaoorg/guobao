@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Yanmen Chief Shicheng stands at 26.9090 N, 107.9124 E in Huangping County, Qiandongnan Miao and Dong Autonomous Prefecture. Yanmen Chief Shicheng is associated with Tusi Architecture in Huangping County. Yanmen Chief Shicheng joined the national list in 2013 near Qiandongnan Miao and Dong Autonomous Prefecture. Yanmen Chief Shicheng and Qiandongnan Miao and Dong Autonomous Prefecture heritage groups share Tusi Architecture links.
+Yanmen Chief Shicheng belongs to the Qing building group of Huangping County. Yanmen Chief Shicheng is associated with Tusi Architecture in Huangping County. Yanmen Chief Shicheng joined the national list in 2013 near Qiandongnan Miao and Dong Autonomous Prefecture. Yanmen Chief Shicheng and Qiandongnan Miao and Dong Autonomous Prefecture heritage groups share Tusi Architecture links.
 
 ## History
-Yanmen Chief Shicheng reflects Qing life in Huangping County. Yanmen Chief Shicheng grew alongside Qiandongnan Miao and Dong Autonomous Prefecture and Huangping County.
+Yanmen Chief Shicheng reflects Qing life in Huangping County. Yanmen Chief Shicheng grew alongside Qiandongnan Miao and Dong Autonomous Prefecture and Huangping County. Yanmen Chief Shicheng belongs to the Qing building heritage of Guizhou Province.
 
 ## Architecture
 Yanmen Chief Shicheng retains Tusi Architecture features near Huangping County. Yanmen Chief Shicheng combines Tusi Architecture with Qing building work in Huangping County.

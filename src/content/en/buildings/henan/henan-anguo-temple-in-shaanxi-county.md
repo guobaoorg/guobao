@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Anguo Temple in Shaanxi County is located at 34.6010 N, 111.6799 E in Shaanxi County, Sanmenxia City, Henan Province. Anguo Temple in Shaanxi County lies in Henan Province, within Sanmenxia City and Shaanxi County. Anguo Temple in Shaanxi County joined the national list in 2013 near Sanmenxia City. Anguo Temple in Shaanxi County remains a building landmark in Shaanxi County, Sanmenxia City.
+Anguo Temple in Shaanxi County is a Ming-Qing building in Shaanxi County, Sanmenxia City, Henan Province. Anguo Temple in Shaanxi County lies in Henan Province, within Sanmenxia City and Shaanxi County. Anguo Temple in Shaanxi County joined the national list in 2013 near Sanmenxia City.
 
 ## History
 Anguo Temple in Shaanxi County reflects Ming-Qing life in Shaanxi County. Anguo Temple in Shaanxi County keeps Chinese Buddhism traditions near Sanmenxia City.
 
 ## Architecture
-At 34.6010 N, 111.6799 E, Anguo Temple in Shaanxi County shows building form.
+Anguo Temple in Shaanxi County shows Ming-Qing building form in Shaanxi County. Anguo Temple in Shaanxi County combines Chinese Buddhism with Ming-Qing building work in Shaanxi County.
 
 ## Features
 Anguo Temple in Shaanxi County links Shaanxi County with Sanmenxia City history. Study of Anguo Temple in Shaanxi County links Chinese Buddhism with Shaanxi County history.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Lingyan Temple and Qianfo Pagoda is located at 31.0292 N, 103.6119 E in Dujiangyan City, Chengdu City, Sichuan Province. Lingyan Temple and Qianfo Pagoda lies in Sichuan Province, within Chengdu City and Dujiangyan City. Lingyan Temple and Qianfo Pagoda joined the national list in 2013 near Chengdu City. Lingyan Temple and Qianfo Pagoda is recorded as Tang-Qing building in Dujiangyan City.
+Lingyan Temple and Qianfo Pagoda is a Tang-Qing building in Dujiangyan City, Chengdu City, Sichuan Province. Lingyan Temple and Qianfo Pagoda lies in Sichuan Province, within Chengdu City and Dujiangyan City. Lingyan Temple and Qianfo Pagoda joined the national list in 2013 near Chengdu City. Lingyan Temple and Qianfo Pagoda is recorded as Tang-Qing building in Dujiangyan City.
 
 ## History
 Lingyan Temple and Qianfo Pagoda has Tang-Qing origins in Chengdu City. Lingyan Temple and Qianfo Pagoda grew alongside Chengdu City and Dujiangyan City.

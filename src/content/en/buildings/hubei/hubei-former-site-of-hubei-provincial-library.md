@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Hubei Provincial Library is located at 30.5437 N, 114.3058 E in Wuchang District, Wuhan City, Hubei Province. Former Site of Hubei Provincial Library preserves Library Buildings features in Wuchang District. Former Site of Hubei Provincial Library joined the national list in 2013 near Wuhan City. Former Site of Hubei Provincial Library carries Library Buildings heritage in Wuchang District, Wuhan City.
+Former Site of Hubei Provincial Library is a 1936 landmark in Wuchang District, Wuhan City, Hubei Province. Former Site of Hubei Provincial Library preserves Library Buildings features in Wuchang District. Former Site of Hubei Provincial Library joined the national list in 2013 near Wuhan City. Former Site of Hubei Provincial Library carries Library Buildings heritage in Wuchang District, Wuhan City.
 
 ## History
 Archives in Wuhan City link Former Site of Hubei Provincial Library to Wuchang District. Former Site of Hubei Provincial Library reflects 1936 building practice in Wuchang District.
 
 ## Architecture
-Former Site of Hubei Provincial Library preserves Library Buildings details in Wuhan City. Former Site of Hubei Provincial Library lies within Hubei Province at 30.5437 N, 114.3058 E.
+Former Site of Hubei Provincial Library preserves Library Buildings details in Wuhan City. Former Site of Hubei Provincial Library belongs to the 1936 landmark heritage of Hubei Province.
 
 ## Features
 Former Site of Hubei Provincial Library connects Library Buildings practice with Wuchang District.

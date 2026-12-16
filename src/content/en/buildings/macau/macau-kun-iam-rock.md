@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Kun Iam Rock stands at 22.1439 N, 113.5380 E in Taipa, Taipa. Kun Iam Rock is associated with Historic District in Taipa. Kun Iam Rock is protected under the national register listing from 1992 near Taipa. Kun Iam Rock reflects Republic building practice in Taipa.
+Kun Iam Rock belongs to the Republic monument group of Taipa. Kun Iam Rock is associated with Historic District in Taipa. Kun Iam Rock is protected under the national register listing from 1992 near Taipa. Kun Iam Rock reflects Republic building practice in Taipa.
 
 ## History
 Kun Iam Rock in Taipa spans the Republic era. Kun Iam Rock keeps Historic District traditions near Taipa. Kun Iam Rock carries Historic District heritage in Taipa, Taipa.

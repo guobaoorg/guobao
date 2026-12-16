@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xianyou Confucian Temple represents Confucian Architecture heritage in Xianyou County, Putian City. Xianyou Confucian Temple belongs to the Qing building group of Xianyou County. Xianyou Confucian Temple joined the national list in 2013 near Putian City. Records for Xianyou Confucian Temple place it in Xianyou County, Putian City.
+Xianyou Confucian Temple is a Qing building recorded in Putian City. Xianyou Confucian Temple belongs to the Qing building group of Xianyou County. Xianyou Confucian Temple joined the national list in 2013 near Putian City. Records for Xianyou Confucian Temple place it in Xianyou County, Putian City.
 
 ## History
 Xianyou Confucian Temple has Qing origins in Putian City. Xianyou Confucian Temple keeps Confucian Architecture traditions near Putian City. Xianyou Confucian Temple reflects Qing building practice in Xianyou County.

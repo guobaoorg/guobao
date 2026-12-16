@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Changzhou Tang Family Residence represents Residence heritage in Tianning District, Changzhou City. Changzhou Tang Family Residence is part of Residence heritage in Changzhou City. Changzhou Tang Family Residence joined the national list in 2019 near Changzhou City. Records for Changzhou Tang Family Residence place it in Tianning District, Changzhou City.
+Changzhou Tang Family Residence is a Republic building recorded in Changzhou City. Changzhou Tang Family Residence is part of Residence heritage in Changzhou City. Changzhou Tang Family Residence joined the national list in 2019 near Changzhou City. Records for Changzhou Tang Family Residence place it in Tianning District, Changzhou City.
 
 ## History
 Changzhou Tang Family Residence in Tianning District spans the Republic era. Changzhou Tang Family Residence keeps Residence traditions near Changzhou City. Changzhou Tang Family Residence reflects Republic building practice in Tianning District.

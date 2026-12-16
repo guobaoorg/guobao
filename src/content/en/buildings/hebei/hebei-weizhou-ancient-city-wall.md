@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Weizhou Ancient City Wall is a Ming building in Yuxian County, Zhangjiakou City, Hebei Province. Weizhou Ancient City Wall is part of City Wall heritage in Zhangjiakou City. Weizhou Ancient City Wall joined the national list in 2013 near Zhangjiakou City. Weizhou Ancient City Wall carries City Wall heritage in Yuxian County, Zhangjiakou City.
+Weizhou Ancient City Wall represents City Wall heritage in Yuxian County, Zhangjiakou City. Weizhou Ancient City Wall is part of City Wall heritage in Zhangjiakou City. Weizhou Ancient City Wall joined the national list in 2013 near Zhangjiakou City. Weizhou Ancient City Wall carries City Wall heritage in Yuxian County, Zhangjiakou City.
 
 ## History
 Records in Zhangjiakou City document Weizhou Ancient City Wall and Yuxian County history. Records for Weizhou Ancient City Wall place it in Yuxian County, Zhangjiakou City.

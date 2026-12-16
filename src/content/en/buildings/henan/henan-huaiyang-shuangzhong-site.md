@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Huaiyang Shuangzhong Site represents Longshan Culture heritage in Huaiyang County, Zhoukou City. Huaiyang Shuangzhong Site lies in Henan Province, within Zhoukou City and Huaiyang County. Huaiyang Shuangzhong Site joined the national list in 2019 near Zhoukou City. Huaiyang Shuangzhong Site and Zhoukou City heritage groups share Longshan Culture links.
+Huaiyang Shuangzhong Site is a Neolithic site recorded in Zhoukou City. Huaiyang Shuangzhong Site lies in Henan Province, within Zhoukou City and Huaiyang County. Huaiyang Shuangzhong Site joined the national list in 2019 near Zhoukou City. Huaiyang Shuangzhong Site and Zhoukou City heritage groups share Longshan Culture links.
 
 ## History
 Huaiyang Shuangzhong Site reflects Neolithic life in Huaiyang County. Local records place Huaiyang Shuangzhong Site within Huaiyang County history. Huaiyang Shuangzhong Site remains a site landmark in Huaiyang County, Zhoukou City.

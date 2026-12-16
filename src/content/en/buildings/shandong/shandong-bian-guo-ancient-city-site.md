@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Bian Guo Ancient City Site is located at 35.6644 N, 117.2453 E in Sishui County, Jining City, Shandong Province. Bian Guo Ancient City Site preserves Ancient City features in Sishui County. Bian Guo Ancient City Site joined the national list in 2019 near Jining City.
+Bian Guo Ancient City Site is a Spring-Autumn site in Sishui County, Jining City, Shandong Province. Bian Guo Ancient City Site preserves Ancient City features in Sishui County. Bian Guo Ancient City Site joined the national list in 2019 near Jining City.
 
 ## History
 Bian Guo Ancient City Site reflects Spring-Autumn life in Sishui County. Bian Guo Ancient City Site shaped the Sishui County landscape across the Spring-Autumn era.

@@ -30,7 +30,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Burial Ground of Compatriots Who Died in the Nanjing Massacre of the Invading Japanese Army in China is a 1937 landmark in Jianye District, Nanjing City, Jiangsu Province. Burial Ground of Compatriots Who Died in the Nanjing Massacre of the Invading Japanese Army in China is part of Red Tourism heritage in Nanjing City. Burial Ground of Compatriots Who Died in the Nanjing Massacre of the Invading Japanese Army in China joined the national list in 2006 near Nanjing City.
+Burial Ground of Compatriots Who Died in the Nanjing Massacre of the Invading Japanese Army in China represents Red Tourism heritage in Jianye District, Nanjing City. Burial Ground of Compatriots Who Died in the Nanjing Massacre of the Invading Japanese Army in China is part of Red Tourism heritage in Nanjing City. Burial Ground of Compatriots Who Died in the Nanjing Massacre of the Invading Japanese Army in China joined the national list in 2006 near Nanjing City.
 
 ## History
 Archives in Nanjing City link Burial Ground of Compatriots Who Died in the Nanjing Massacre of the Invading Japanese Army in China to Jianye District.

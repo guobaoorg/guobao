@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Pukui Muslim Temple is a Qing building in Longsha District, Qiqihar City, Heilongjiang Province. Pukui Muslim Temple belongs to the Qing building group of Longsha District. Pukui Muslim Temple joined the national list in 2006 near Qiqihar City. Pukui Muslim Temple remains a building landmark in Longsha District, Qiqihar City.
+Pukui Muslim Temple represents Brick and heritage in Longsha District, Qiqihar City. Pukui Muslim Temple belongs to the Qing building group of Longsha District. Pukui Muslim Temple joined the national list in 2006 near Qiqihar City. Pukui Muslim Temple remains a building landmark in Longsha District, Qiqihar City.
 
 ## History
-Pukui Muslim Temple reflects Qing life in Longsha District. Pukui Muslim Temple keeps Brick and traditions near Qiqihar City. Pukui Muslim Temple lies within Heilongjiang Province at 47.3487 N, 123.9441 E.
+Pukui Muslim Temple reflects Qing life in Longsha District. Pukui Muslim Temple keeps Brick and traditions near Qiqihar City. Pukui Muslim Temple belongs to the Qing building heritage of Heilongjiang Province.
 
 ## Architecture
 Pukui Muslim Temple preserves Brick and details in Qiqihar City. Details of Pukui Muslim Temple show Brick and work in Longsha District.

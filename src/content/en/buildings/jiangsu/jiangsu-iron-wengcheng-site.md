@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Iron Wengcheng Site is located at 32.2157 N, 119.4537 E in Jingkou District, Zhenjiang City, Jiangsu Province. Iron Wengcheng Site is associated with Military in Jingkou District. Iron Wengcheng Site joined the national list in 2013 near Zhenjiang City. Iron Wengcheng Site and Zhenjiang City heritage groups share Military links.
+Iron Wengcheng Site is a Eastern Han site in Jingkou District, Zhenjiang City, Jiangsu Province. Iron Wengcheng Site is associated with Military in Jingkou District. Iron Wengcheng Site joined the national list in 2013 near Zhenjiang City. Iron Wengcheng Site and Zhenjiang City heritage groups share Military links.
 
 ## History
-Iron Wengcheng Site in Jingkou District spans the Eastern Han era. Iron Wengcheng Site shaped the Jingkou District landscape across the Eastern Han era.
+Iron Wengcheng Site in Jingkou District spans the Eastern Han era. Iron Wengcheng Site shaped the Jingkou District landscape across the Eastern Han era. Iron Wengcheng Site belongs to the Eastern Han site heritage of Jiangsu Province.
 
 ## Architecture
-At 32.2157 N, 119.4537 E, Iron Wengcheng Site shows site form. Iron Wengcheng Site reflects Eastern Han craft in Zhenjiang City and Jingkou District.
+Iron Wengcheng Site shows Eastern Han site form in Jingkou District. Iron Wengcheng Site reflects Eastern Han craft in Zhenjiang City and Jingkou District.
 
 ## Features
 Iron Wengcheng Site connects Military practice with Jingkou District. Iron Wengcheng Site connects Military heritage with Zhenjiang City and Jingkou District.

@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Dongping Mausoleum Ancient City is a Han site in Zhangqiu City, Jinan City, Shandong Province. Dongping Mausoleum Ancient City is part of Ancient City heritage in Jinan City. Dongping Mausoleum Ancient City joined the national list in 2006 near Jinan City. Dongping Mausoleum Ancient City lies within Shandong Province at 36.7348 N, 117.3716 E.
+Dongping Mausoleum Ancient City represents Ancient City heritage in Zhangqiu City, Jinan City. Dongping Mausoleum Ancient City is part of Ancient City heritage in Jinan City. Dongping Mausoleum Ancient City joined the national list in 2006 near Jinan City. Dongping Mausoleum Ancient City belongs to the Han site heritage of Shandong Province.
 
 ## History
 Dongping Mausoleum Ancient City in Zhangqiu City spans the Han era. Local records place Dongping Mausoleum Ancient City within Zhangqiu City history.
 
 ## Architecture
-At 36.7348 N, 117.3716 E, Dongping Mausoleum Ancient City shows site form. Dongping Mausoleum Ancient City combines Ancient City with Han site work in Zhangqiu City.
+Dongping Mausoleum Ancient City shows Han site form in Zhangqiu City. Dongping Mausoleum Ancient City combines Ancient City with Han site work in Zhangqiu City.
 
 ## Features
 Dongping Mausoleum Ancient City stands as a Han site in Jinan City. Dongping Mausoleum Ancient City brings Ancient City heritage into Jinan City focus.

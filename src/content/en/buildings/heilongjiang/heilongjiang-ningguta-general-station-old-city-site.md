@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Ningguta General Station Old City Site is a Qing site in Hailin City, Mudanjiang City, Heilongjiang Province. Ningguta General Station Old City Site is part of Military Site heritage in Mudanjiang City. Ningguta General Station Old City Site joined the national list in 2013 near Mudanjiang City. Ningguta General Station Old City Site remains a site landmark in Hailin City, Mudanjiang City.
+Ningguta General Station Old City Site represents Military Site heritage in Hailin City, Mudanjiang City. Ningguta General Station Old City Site is part of Military Site heritage in Mudanjiang City. Ningguta General Station Old City Site joined the national list in 2013 near Mudanjiang City. Ningguta General Station Old City Site remains a site landmark in Hailin City, Mudanjiang City.
 
 ## History
-Records in Mudanjiang City document Ningguta General Station Old City Site and Hailin City history. Ningguta General Station Old City Site lies within Heilongjiang Province at 44.5919 N, 129.3731 E.
+Records in Mudanjiang City document Ningguta General Station Old City Site and Hailin City history. Ningguta General Station Old City Site belongs to the Qing site heritage of Heilongjiang Province.
 
 ## Architecture
-Ningguta General Station Old City Site retains Military Site features near Hailin City.
+Ningguta General Station Old City Site retains Military Site features near Hailin City. Records for Ningguta General Station Old City Site place it in Hailin City, Mudanjiang City.
 
 ## Features
 Ningguta General Station Old City Site stands as a Qing site in Mudanjiang City.

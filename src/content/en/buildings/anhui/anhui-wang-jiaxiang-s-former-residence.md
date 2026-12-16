@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Wang Jiaxiang's Former Residence stands at 30.5481 N, 118.0541 E in Jing County, Xuancheng City. Wang Jiaxiang's Former Residence is associated with Celebrity Former in Jing County. Wang Jiaxiang's Former Residence joined the national list in 2013 near Xuancheng City. Records for Wang Jiaxiang's Former Residence place it in Jing County, Xuancheng City.
+Wang Jiaxiang's Former Residence belongs to the 1906 landmark group of Jing County. Wang Jiaxiang's Former Residence is associated with Celebrity Former in Jing County. Wang Jiaxiang's Former Residence joined the national list in 2013 near Xuancheng City. Records for Wang Jiaxiang's Former Residence place it in Jing County, Xuancheng City.
 
 ## History
-Records in Xuancheng City document Wang Jiaxiang's Former Residence and Jing County history. Wang Jiaxiang's Former Residence lies within Anhui Province at 30.5481 N, 118.0541 E.
+Records in Xuancheng City document Wang Jiaxiang's Former Residence and Jing County history. Wang Jiaxiang's Former Residence belongs to the 1906 landmark heritage of Anhui Province.
 
 ## Architecture
 Wang Jiaxiang's Former Residence shows 1906 landmark features in Jing County. Wang Jiaxiang's Former Residence combines Celebrity Former with 1906 landmark work in Jing County.

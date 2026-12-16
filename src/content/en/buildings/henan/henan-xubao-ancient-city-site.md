@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xubao Ancient City Site stands at 35.0350 N, 113.0890 E in Wen County, Jiaozuo City. Xubao Ancient City Site lies in Henan Province, within Jiaozuo City and Wen County. Xubao Ancient City Site joined the national list in 2013 near Jiaozuo City. Xubao Ancient City Site lies within Henan Province at 35.0350 N, 113.0890 E.
+Xubao Ancient City Site belongs to the Neolithic site group of Wen County. Xubao Ancient City Site lies in Henan Province, within Jiaozuo City and Wen County. Xubao Ancient City Site joined the national list in 2013 near Jiaozuo City. Xubao Ancient City Site belongs to the Neolithic site heritage of Henan Province.
 
 ## History
 Xubao Ancient City Site in Wen County spans the Neolithic era. Local records place Xubao Ancient City Site within Wen County history.

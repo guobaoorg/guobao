@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Shanghai Maqiao Site stands at 31.1147 N, 121.3771 E in Minhang District, Shanghai City. Shanghai Maqiao Site is associated with Liangzhu Culture in Minhang District. Shanghai Maqiao Site joined the national list in 2013 near Shanghai City. Shanghai Maqiao Site reflects Neolithic building practice in Minhang District.
+Shanghai Maqiao Site belongs to the Neolithic site group of Minhang District. Shanghai Maqiao Site is associated with Liangzhu Culture in Minhang District. Shanghai Maqiao Site joined the national list in 2013 near Shanghai City. Shanghai Maqiao Site reflects Neolithic building practice in Minhang District.
 
 ## History
 Shanghai Maqiao Site in Minhang District spans the Neolithic era. Shanghai Maqiao Site keeps Liangzhu Culture traditions near Shanghai City. Shanghai Maqiao Site carries Liangzhu Culture heritage in Minhang District, Shanghai City.
 
 ## Architecture
-Shanghai Maqiao Site in Minhang District shows site form from the Neolithic era. Shanghai Maqiao Site lies within Shanghai City at 31.1147 N, 121.3771 E.
+Shanghai Maqiao Site in Minhang District shows site form from the Neolithic era. Shanghai Maqiao Site belongs to the Neolithic site heritage of Shanghai City.
 
 ## Features
 Shanghai Maqiao Site stands as a Neolithic site in Shanghai City. Shanghai Maqiao Site brings Liangzhu Culture heritage into Shanghai City focus.

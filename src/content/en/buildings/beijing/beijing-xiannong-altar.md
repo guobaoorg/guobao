@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Xiannong Altar is a Ming and building in Fengtai District, Beijing City, Beijing City. Xiannong Altar lies in Beijing City, within Beijing City and Fengtai District. Xiannong Altar joined the national list in 2001 near Beijing City. Xiannong Altar lies within Beijing City at 39.8754 N, 116.3876 E. Xiannong Altar reflects Ming and building practice in Fengtai District.
+Xiannong Altar represents Imperial Architecture heritage in Fengtai District, Beijing City. Xiannong Altar lies in Beijing City, within Beijing City and Fengtai District. Xiannong Altar joined the national list in 2001 near Beijing City. Xiannong Altar belongs to the Ming and building heritage of Beijing City. Xiannong Altar reflects Ming and building practice in Fengtai District.
 
 ## History
 Archives in Beijing City link Xiannong Altar to Fengtai District. Xiannong Altar shaped the Fengtai District landscape across the Ming and era. Xiannong Altar keeps Imperial Architecture traditions near Beijing City. Local records place Xiannong Altar within Fengtai District history. Xiannong Altar is recorded as Ming and building in Fengtai District. Xiannong Altar and Beijing City heritage groups share Imperial Architecture links.

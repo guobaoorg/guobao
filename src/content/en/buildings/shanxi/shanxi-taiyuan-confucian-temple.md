@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Taiyuan Confucian Temple is a Qing building in Yingze District, Taiyuan City, Shanxi Province. Taiyuan Confucian Temple lies in Shanxi Province, within Taiyuan City and Yingze District. Taiyuan Confucian Temple joined the national list in 2013 near Taiyuan City. Taiyuan Confucian Temple carries Gable and heritage in Yingze District, Taiyuan City.
+Taiyuan Confucian Temple represents Gable and heritage in Yingze District, Taiyuan City. Taiyuan Confucian Temple lies in Shanxi Province, within Taiyuan City and Yingze District. Taiyuan Confucian Temple joined the national list in 2013 near Taiyuan City. Taiyuan Confucian Temple carries Gable and heritage in Yingze District, Taiyuan City.
 
 ## History
-Taiyuan Confucian Temple reflects Qing life in Yingze District. Local records place Taiyuan Confucian Temple within Yingze District history. Taiyuan Confucian Temple lies within Shanxi Province at 37.8656 N, 112.5736 E.
+Taiyuan Confucian Temple reflects Qing life in Yingze District. Local records place Taiyuan Confucian Temple within Yingze District history. Taiyuan Confucian Temple belongs to the Qing building heritage of Shanxi Province.
 
 ## Architecture
-At 37.8656 N, 112.5736 E, Taiyuan Confucian Temple shows building form. Taiyuan Confucian Temple reflects Qing craft in Taiyuan City and Yingze District.
+Taiyuan Confucian Temple shows Qing building form in Yingze District. Taiyuan Confucian Temple reflects Qing craft in Taiyuan City and Yingze District.
 
 ## Features
 Taiyuan Confucian Temple adds a Qing building case to Taiyuan City. Protecting Taiyuan Confucian Temple shapes Yingze District and Taiyuan City.

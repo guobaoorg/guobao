@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wuhua Temple Pagoda stands at 34.4461 N, 111.7879 E in Yiyang County, Luoyang City. Wuhua Temple Pagoda lies in Henan Province, within Luoyang City and Yiyang County. Wuhua Temple Pagoda joined the national list in 2013 near Luoyang City. Wuhua Temple Pagoda lies within Henan Province at 34.4461 N, 111.7879 E.
+Wuhua Temple Pagoda belongs to the Song building group of Yiyang County. Wuhua Temple Pagoda lies in Henan Province, within Luoyang City and Yiyang County. Wuhua Temple Pagoda joined the national list in 2013 near Luoyang City. Wuhua Temple Pagoda belongs to the Song building heritage of Henan Province.
 
 ## History
 Wuhua Temple Pagoda has Song origins in Luoyang City. Wuhua Temple Pagoda keeps Dense-eave Style traditions near Luoyang City. Wuhua Temple Pagoda reflects Song building practice in Yiyang County.

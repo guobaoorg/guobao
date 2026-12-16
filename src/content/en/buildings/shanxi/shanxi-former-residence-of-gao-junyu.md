@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Residence of Gao Junyu is located at 38.1662 N, 111.8637 E in Loufan County, Taiyuan City, Shanxi Province. Former Residence of Gao Junyu preserves Red Tourism features in Loufan County. Former Residence of Gao Junyu joined the national list in 2019 near Taiyuan City. Former Residence of Gao Junyu and Taiyuan City heritage groups share Red Tourism links.
+Former Residence of Gao Junyu is a 1896—1912 landmark in Loufan County, Taiyuan City, Shanxi Province. Former Residence of Gao Junyu preserves Red Tourism features in Loufan County. Former Residence of Gao Junyu joined the national list in 2019 near Taiyuan City. Former Residence of Gao Junyu and Taiyuan City heritage groups share Red Tourism links.
 
 ## History
 Records in Taiyuan City document Former Residence of Gao Junyu and Loufan County history. Former Residence of Gao Junyu remains a landmark landmark in Loufan County, Taiyuan City.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Lingbaoxiu Yuan stands at 31.1452 N, 103.8812 E in Pengzhou City, Chengdu City. Lingbaoxiu Yuan lies in Sichuan Province, within Chengdu City and Pengzhou City. Lingbaoxiu Yuan joined the national list in 2006 near Chengdu City. Lingbaoxiu Yuan lies within Sichuan Province at 31.1452 N, 103.8812 E.
+Lingbaoxiu Yuan belongs to the Qing landmark group of Pengzhou City. Lingbaoxiu Yuan lies in Sichuan Province, within Chengdu City and Pengzhou City. Lingbaoxiu Yuan joined the national list in 2006 near Chengdu City. Lingbaoxiu Yuan belongs to the Qing landmark heritage of Sichuan Province.
 
 ## History
 Lingbaoxiu Yuan reflects Qing life in Pengzhou City. Local records place Lingbaoxiu Yuan within Pengzhou City history. Records for Lingbaoxiu Yuan place it in Pengzhou City, Chengdu City.

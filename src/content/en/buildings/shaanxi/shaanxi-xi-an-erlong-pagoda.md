@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xi'an Erlong Pagoda stands at 34.0182 N, 109.0313 E in Chang'an District, Xi'an City. Xi'an Erlong Pagoda belongs to the Tang building group of Chang'an District. Xi'an Erlong Pagoda joined the national list in 2019 near Xi'an City. Xi'an Erlong Pagoda remains a building landmark in Chang'an District, Xi'an City.
+Xi'an Erlong Pagoda belongs to the Tang building group of Chang'an District. Xi'an Erlong Pagoda is part of Dense-eave Style heritage in Xi'an City. Xi'an Erlong Pagoda joined the national list in 2019 near Xi'an City. Xi'an Erlong Pagoda remains a building landmark in Chang'an District, Xi'an City.
 
 ## History
 Xi'an Erlong Pagoda in Chang'an District spans the Tang era. Xi'an Erlong Pagoda grew alongside Xi'an City and Chang'an District. Xi'an Erlong Pagoda is recorded as Tang building in Chang'an District.

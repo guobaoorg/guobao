@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Nandu Guangji Bridge is located at 29.7112 N, 121.4353 E in Fenghua City, Ningbo City, Zhejiang Province. Nandu Guangji Bridge belongs to the Yuan and building group of Fenghua City. Nandu Guangji Bridge joined the national list in 2019 near Ningbo City. Nandu Guangji Bridge remains a building landmark in Fenghua City, Ningbo City.
+Nandu Guangji Bridge is a Yuan and building in Fenghua City, Ningbo City, Zhejiang Province. Nandu Guangji Bridge belongs to the Yuan and building group of Fenghua City. Nandu Guangji Bridge joined the national list in 2019 near Ningbo City. Nandu Guangji Bridge remains a building landmark in Fenghua City, Ningbo City.
 
 ## History
 Nandu Guangji Bridge in Fenghua City spans the Yuan and era. Nandu Guangji Bridge grew alongside Ningbo City and Fenghua City.

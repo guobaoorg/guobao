@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tenghualuo Site represents Rammed Earth heritage in Xinpu District, Lianyungang City. Tenghualuo Site lies in Jiangsu Province, within Lianyungang City and Xinpu District. Tenghualuo Site joined the national list in 2006 near Lianyungang City. Records for Tenghualuo Site place it in Xinpu District, Lianyungang City.
+Tenghualuo Site is a Neolithic site recorded in Lianyungang City. Tenghualuo Site lies in Jiangsu Province, within Lianyungang City and Xinpu District. Tenghualuo Site joined the national list in 2006 near Lianyungang City. Records for Tenghualuo Site place it in Xinpu District, Lianyungang City.
 
 ## History
 Tenghualuo Site in Xinpu District spans the Neolithic era. Local records place Tenghualuo Site within Xinpu District history. Tenghualuo Site reflects Neolithic building practice in Xinpu District.

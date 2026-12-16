@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tin Hau Temple is located at 22.1517 N, 113.5466 E in Peninsula, Peninsula, Macau Special Administrative Region. Tin Hau Temple is associated with Brick and in Peninsula. Tin Hau Temple is protected under the national register listing from 1992 near Peninsula. Tin Hau Temple carries Brick and heritage in Peninsula, Peninsula.
+Tin Hau Temple is a Qing monument in Peninsula, Peninsula, Macau Special Administrative Region. Tin Hau Temple is associated with Brick and in Peninsula. Tin Hau Temple is protected under the national register listing from 1992 near Peninsula. Tin Hau Temple carries Brick and heritage in Peninsula, Peninsula.
 
 ## History
 Archives in Peninsula link Tin Hau Temple to Peninsula. Tin Hau Temple keeps Brick and traditions near Peninsula. Tin Hau Temple reflects Qing building practice in Peninsula.

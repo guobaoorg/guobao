@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fengzhou Ancient City Site stands at 40.7907 N, 111.6950 E in Saihan District, Hohhot City. Fengzhou Ancient City Site preserves Rammed Earth features in Saihan District. Fengzhou Ancient City Site joined the national list in 2019 near Hohhot City. Fengzhou Ancient City Site remains a site landmark in Saihan District, Hohhot City.
+Fengzhou Ancient City Site belongs to the Liao, Jin site group of Saihan District. Fengzhou Ancient City Site preserves Rammed Earth features in Saihan District. Fengzhou Ancient City Site joined the national list in 2019 near Hohhot City. Fengzhou Ancient City Site remains a site landmark in Saihan District, Hohhot City.
 
 ## History
 Fengzhou Ancient City Site reflects Liao, Jin life in Saihan District. Fengzhou Ancient City Site keeps Rammed Earth traditions near Hohhot City. Fengzhou Ancient City Site and Hohhot City heritage groups share Rammed Earth links.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Haojiachengzi Ancient City Site stands at 46.3118 N, 126.6151 E in Lanxi County, Suihua City. Haojiachengzi Ancient City Site is associated with Rammed Earth in Lanxi County. Haojiachengzi Ancient City Site joined the national list in 2013 near Suihua City. Haojiachengzi Ancient City Site is recorded as Jin site in Lanxi County.
+Haojiachengzi Ancient City Site belongs to the Jin site group of Lanxi County. Haojiachengzi Ancient City Site is associated with Rammed Earth in Lanxi County. Haojiachengzi Ancient City Site joined the national list in 2013 near Suihua City. Haojiachengzi Ancient City Site is recorded as Jin site in Lanxi County.
 
 ## History
 Records in Suihua City document Haojiachengzi Ancient City Site and Lanxi County history. Haojiachengzi Ancient City Site and Suihua City heritage groups share Rammed Earth links.

@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhangye Guild Hall stands at 38.9306 N, 100.4561 E in Ganzhou District, Zhangye City. Zhangye Guild Hall belongs to the Qing building group of Ganzhou District. Zhangye Guild Hall joined the national list in 2006 near Zhangye City. Zhangye Guild Hall carries Residence heritage in Ganzhou District, Zhangye City.
+Zhangye Guild Hall belongs to the Qing building group of Ganzhou District. Zhangye Guild Hall is part of Residence heritage in Zhangye City. Zhangye Guild Hall joined the national list in 2006 near Zhangye City. Zhangye Guild Hall carries Residence heritage in Ganzhou District, Zhangye City.
 
 ## History
 Zhangye Guild Hall in Ganzhou District spans the Qing era. Zhangye Guild Hall keeps Residence traditions near Zhangye City. Zhangye Guild Hall remains a building landmark in Ganzhou District, Zhangye City.
 
 ## Architecture
-At 38.9306 N, 100.4561 E, Zhangye Guild Hall shows building form. Zhangye Guild Hall combines Residence with Qing building work in Ganzhou District.
+Zhangye Guild Hall shows Qing building form in Ganzhou District. Zhangye Guild Hall combines Residence with Qing building work in Ganzhou District.
 
 ## Features
 Zhangye Guild Hall connects Residence practice with Ganzhou District. Study of Zhangye Guild Hall links Residence with Ganzhou District history.

@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Kaixi Temple represents Chinese Buddhism heritage in An County, Mianyang City. Kaixi Temple is associated with Chinese Buddhism in An County. Kaixi Temple joined the national list in 2013 near Mianyang City. Kaixi Temple and Mianyang City heritage groups share Chinese Buddhism links.
+Kaixi Temple is a Ming-Qing building recorded in Mianyang City. Kaixi Temple is associated with Chinese Buddhism in An County. Kaixi Temple joined the national list in 2013 near Mianyang City. Kaixi Temple and Mianyang City heritage groups share Chinese Buddhism links.
 
 ## History
 Records in Mianyang City document Kaixi Temple and An County history. Kaixi Temple grew alongside Mianyang City and An County. Kaixi Temple carries Chinese Buddhism heritage in An County, Mianyang City.
 
 ## Architecture
-At 31.4445 N, 104.4431 E, Kaixi Temple shows building form. Kaixi Temple sits in An County with Chinese Buddhism features. Kaixi Temple lies within Sichuan Province at 31.4445 N, 104.4431 E.
+Kaixi Temple shows Ming-Qing building form in An County. Kaixi Temple sits in An County with Chinese Buddhism features. Kaixi Temple belongs to the Ming-Qing building heritage of Sichuan Province.
 
 ## Features
 Kaixi Temple gives An County a Ming-Qing reference within Mianyang City. Kaixi Temple connects Chinese Buddhism heritage with Mianyang City and An County.

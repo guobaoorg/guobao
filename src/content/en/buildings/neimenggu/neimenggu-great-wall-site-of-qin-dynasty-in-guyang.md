@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Great Wall Site of Qin Dynasty in Guyang represents Military Site heritage in Guyang County, Baotou City. Great Wall Site of Qin Dynasty in Guyang is part of Military Site heritage in Baotou City. Great Wall Site of Qin Dynasty in Guyang joined the national list in 1996 near Baotou City. Great Wall Site of Qin Dynasty in Guyang lies within Inner Mongolia Autonomous Region at 41.1101 N, 110.0517 E.
+Great Wall Site of Qin Dynasty in Guyang is a Qin site recorded in Baotou City. Great Wall Site of Qin Dynasty in Guyang is part of Military Site heritage in Baotou City. Great Wall Site of Qin Dynasty in Guyang joined the national list in 1996 near Baotou City. Great Wall Site of Qin Dynasty in Guyang belongs to the Qin site heritage of Inner Mongolia Autonomous Region.
 
 ## History
 Archives in Baotou City link Great Wall Site of Qin Dynasty in Guyang to Guyang County. Great Wall Site of Qin Dynasty in Guyang keeps Military Site traditions near Baotou City. Local records place Great Wall Site of Qin Dynasty in Guyang within Guyang County history. Great Wall Site of Qin Dynasty in Guyang remains a site landmark in Guyang County, Baotou City.

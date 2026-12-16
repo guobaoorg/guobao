@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-2 Rua Nova de São Francisco is a Republic building in Peninsula, Peninsula, Macau Special Administrative Region. 2 Rua Nova de São Francisco lies in Macau Special Administrative Region, within Peninsula and Peninsula. 2 Rua Nova de São Francisco is protected under the national register listing from 1992 near Peninsula.
+2 Rua Nova de São Francisco represents Residence heritage in Peninsula, Peninsula. 2 Rua Nova de São Francisco lies in Macau Special Administrative Region, within Peninsula and Peninsula. 2 Rua Nova de São Francisco is protected under the national register listing from 1992 near Peninsula. 2 Rua Nova de São Francisco remains a building landmark in Peninsula, Peninsula.
 
 ## History
 2 Rua Nova de São Francisco has Republic origins in Peninsula. 2 Rua Nova de São Francisco shaped the Peninsula landscape across the Republic era.

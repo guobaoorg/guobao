@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Bao'en Temple Pagoda is located at 31.3252 N, 120.6155 E in Gusu District, Suzhou City, Jiangsu Province. Bao'en Temple Pagoda preserves Brick and features in Gusu District. Bao'en Temple Pagoda joined the national list in 2006 near Suzhou City. Bao'en Temple Pagoda carries Brick and heritage in Gusu District, Suzhou City.
+Bao'en Temple Pagoda is a Song-Qing building in Gusu District, Suzhou City, Jiangsu Province. Bao'en Temple Pagoda preserves Brick and features in Gusu District. Bao'en Temple Pagoda joined the national list in 2006 near Suzhou City. Bao'en Temple Pagoda carries Brick and heritage in Gusu District, Suzhou City.
 
 ## History
 Bao'en Temple Pagoda has Song-Qing origins in Suzhou City. Bao'en Temple Pagoda shaped the Gusu District landscape across the Song-Qing era. Records for Bao'en Temple Pagoda place it in Gusu District, Suzhou City.

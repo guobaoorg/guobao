@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Liu Yazi's Former Residence represents Celebrity Former heritage in Wujiang District, Suzhou City. Liu Yazi's Former Residence belongs to the 1922—1937 landmark group of Wujiang District. Liu Yazi's Former Residence joined the national list in 2006 near Suzhou City. Liu Yazi's Former Residence lies within Jiangsu Province at 30.9911 N, 120.7070 E.
+Liu Yazi's Former Residence is a 1922—1937 landmark recorded in Suzhou City. Liu Yazi's Former Residence belongs to the 1922—1937 landmark group of Wujiang District. Liu Yazi's Former Residence joined the national list in 2006 near Suzhou City. Liu Yazi's Former Residence belongs to the 1922—1937 landmark heritage of Jiangsu Province.
 
 ## History
 Liu Yazi's Former Residence has 1922—1937 origins in Suzhou City. Local records place Liu Yazi's Former Residence within Wujiang District history. Liu Yazi's Former Residence and Suzhou City heritage groups share Celebrity Former links.

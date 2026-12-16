@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Guzhen Ancient City Site represents City Wall heritage in Wu'an City, Handan City. Guzhen Ancient City Site lies in Hebei Province, within Handan City and Wu'an City. Guzhen Ancient City Site joined the national list in 2013 near Handan City. Guzhen Ancient City Site remains a site landmark in Wu'an City, Handan City.
+Guzhen Ancient City Site is a Eastern-Eastern site recorded in Handan City. Guzhen Ancient City Site lies in Hebei Province, within Handan City and Wu'an City. Guzhen Ancient City Site joined the national list in 2013 near Handan City. Guzhen Ancient City Site remains a site landmark in Wu'an City, Handan City.
 
 ## History
 Archives in Handan City link Guzhen Ancient City Site to Wu'an City. Guzhen Ancient City Site keeps City Wall traditions near Handan City. Guzhen Ancient City Site reflects Eastern-Eastern building practice in Wu'an City.

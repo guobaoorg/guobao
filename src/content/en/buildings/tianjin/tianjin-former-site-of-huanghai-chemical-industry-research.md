@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Huanghai Chemical Industry Research Society represents Industrial Heritage heritage in Binhai New Area, Tianjin City. Former Site of Huanghai Chemical Industry Research Society preserves Industrial Heritage features in Binhai New Area. Former Site of Huanghai Chemical Industry Research Society joined the national list in 2013 near Tianjin City. Former Site of Huanghai Chemical Industry Research Society and Tianjin City heritage groups share Industrial Heritage links.
+Former Site of Huanghai Chemical Industry Research Society is a 1922 landmark recorded in Tianjin City. Former Site of Huanghai Chemical Industry Research Society preserves Industrial Heritage features in Binhai New Area. Former Site of Huanghai Chemical Industry Research Society joined the national list in 2013 near Tianjin City. Former Site of Huanghai Chemical Industry Research Society and Tianjin City heritage groups share Industrial Heritage links.
 
 ## History
 Records in Tianjin City document Former Site of Huanghai Chemical Industry Research Society and Binhai New Area history.

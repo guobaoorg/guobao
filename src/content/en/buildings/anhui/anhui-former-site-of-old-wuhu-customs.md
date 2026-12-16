@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Old Wuhu Customs represents Western Architecture heritage in Wuwei County, Wuhu City. Former Site of Old Wuhu Customs is associated with Western Architecture in Wuwei County. Former Site of Old Wuhu Customs joined the national list in 2019 near Wuhu City. Former Site of Old Wuhu Customs lies within Anhui Province at 31.3377 N, 118.3514 E.
+Former Site of Old Wuhu Customs is a 1919 landmark recorded in Wuhu City. Former Site of Old Wuhu Customs is associated with Western Architecture in Wuwei County. Former Site of Old Wuhu Customs joined the national list in 2019 near Wuhu City. Former Site of Old Wuhu Customs belongs to the 1919 landmark heritage of Anhui Province.
 
 ## History
 Archives in Wuhu City link Former Site of Old Wuhu Customs to Wuwei County. Former Site of Old Wuhu Customs carries Western Architecture heritage in Wuwei County, Wuhu City.

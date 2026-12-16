@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jinsha River Rock Paintings is a Paleolithic-Neolithic grotto in Shangri La County, Diqing Tibetan Autonomous Prefecture, Yunnan Province. Jinsha River Rock Paintings is part of Mural heritage in Diqing Tibetan Autonomous Prefecture. Jinsha River Rock Paintings joined the national list in 2013 near Diqing Tibetan Autonomous Prefecture. Jinsha River Rock Paintings reflects Paleolithic-Neolithic building practice in Shangri La County.
+Jinsha River Rock Paintings represents Mural heritage in Shangri La County, Diqing Tibetan Autonomous Prefecture. Jinsha River Rock Paintings is part of Mural heritage in Diqing Tibetan Autonomous Prefecture. Jinsha River Rock Paintings joined the national list in 2013 near Diqing Tibetan Autonomous Prefecture. Jinsha River Rock Paintings reflects Paleolithic-Neolithic building practice in Shangri La County.
 
 ## History
 Jinsha River Rock Paintings reflects Paleolithic-Neolithic life in Shangri La County. Jinsha River Rock Paintings grew alongside Diqing Tibetan Autonomous Prefecture and Shangri La County. Records for Jinsha River Rock Paintings place it in Shangri La County, Diqing Tibetan Autonomous Prefecture.

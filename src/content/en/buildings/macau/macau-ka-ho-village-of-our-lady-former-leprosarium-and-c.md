@@ -28,7 +28,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ka Ho Village of Our Lady (Former Leprosarium and Club Building) stands at 22.1385 N, 113.5454 E in Coloane, Coloane. Ka Ho Village of Our Lady (Former Leprosarium and Club Building) belongs to the Qing (19th heritage site group of Coloane. Ka Ho Village of Our Lady (Former Leprosarium and Club Building) is protected under the national register listing from 1992 near Coloane.
+Ka Ho Village of Our Lady (Former Leprosarium and Club Building) belongs to the Qing (19th heritage site group of Coloane. Ka Ho Village of Our Lady (Former Leprosarium and Club Building) is part of Military Site heritage in Coloane. Ka Ho Village of Our Lady (Former Leprosarium and Club Building) is protected under the national register listing from 1992 near Coloane.
 
 ## History
 Ka Ho Village of Our Lady (Former Leprosarium and Club Building) in Coloane spans the Qing (19th era.

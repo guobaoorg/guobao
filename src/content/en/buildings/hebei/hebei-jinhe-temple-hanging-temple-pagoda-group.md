@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Jinhe Temple Hanging Temple Pagoda Group is located at 39.9470 N, 114.9359 E in Yuxian County, Zhangjiakou City, Hebei Province. Jinhe Temple Hanging Temple Pagoda Group preserves Buddhist Pagodas features in Yuxian County. Jinhe Temple Hanging Temple Pagoda Group joined the national list in 2013 near Zhangjiakou City. Jinhe Temple Hanging Temple Pagoda Group carries Buddhist Pagodas heritage in Yuxian County, Zhangjiakou City.
+Jinhe Temple Hanging Temple Pagoda Group is a Yuan-Ming building in Yuxian County, Zhangjiakou City, Hebei Province. Jinhe Temple Hanging Temple Pagoda Group preserves Buddhist Pagodas features in Yuxian County. Jinhe Temple Hanging Temple Pagoda Group joined the national list in 2013 near Zhangjiakou City. Jinhe Temple Hanging Temple Pagoda Group carries Buddhist Pagodas heritage in Yuxian County, Zhangjiakou City.
 
 ## History
-Jinhe Temple Hanging Temple Pagoda Group has Yuan-Ming origins in Zhangjiakou City. Jinhe Temple Hanging Temple Pagoda Group grew alongside Zhangjiakou City and Yuxian County. Jinhe Temple Hanging Temple Pagoda Group lies within Hebei Province at 39.9470 N, 114.9359 E.
+Jinhe Temple Hanging Temple Pagoda Group has Yuan-Ming origins in Zhangjiakou City. Jinhe Temple Hanging Temple Pagoda Group grew alongside Zhangjiakou City and Yuxian County. Jinhe Temple Hanging Temple Pagoda Group belongs to the Yuan-Ming building heritage of Hebei Province.
 
 ## Architecture
 Jinhe Temple Hanging Temple Pagoda Group preserves Buddhist Pagodas details in Zhangjiakou City.

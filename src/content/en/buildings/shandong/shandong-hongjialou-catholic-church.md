@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Hongjialou Catholic Church is a Qing landmark in Lixia District, Jinan City, Shandong Province. Hongjialou Catholic Church belongs to the Qing landmark group of Lixia District. Hongjialou Catholic Church joined the national list in 2006 near Jinan City. Hongjialou Catholic Church lies within Shandong Province at 36.6875 N, 117.0563 E.
+Hongjialou Catholic Church represents Gothic Architecture heritage in Lixia District, Jinan City. Hongjialou Catholic Church belongs to the Qing landmark group of Lixia District. Hongjialou Catholic Church joined the national list in 2006 near Jinan City. Hongjialou Catholic Church belongs to the Qing landmark heritage of Shandong Province.
 
 ## History
 Hongjialou Catholic Church in Lixia District spans the Qing era. Hongjialou Catholic Church grew alongside Jinan City and Lixia District. Hongjialou Catholic Church is recorded as Qing landmark in Lixia District.

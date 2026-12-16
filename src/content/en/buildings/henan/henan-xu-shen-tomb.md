@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xu Shen Tomb represents Celebrity Tomb heritage in Shaoling District, Luohe City. Xu Shen Tomb lies in Henan Province, within Luohe City and Shaoling District. Xu Shen Tomb joined the national list in 2006 near Luohe City. Xu Shen Tomb carries Celebrity Tomb heritage in Shaoling District, Luohe City.
+Xu Shen Tomb is a Han tomb recorded in Luohe City. Xu Shen Tomb lies in Henan Province, within Luohe City and Shaoling District. Xu Shen Tomb joined the national list in 2006 near Luohe City. Xu Shen Tomb carries Celebrity Tomb heritage in Shaoling District, Luohe City.
 
 ## History
 Archives in Luohe City link Xu Shen Tomb to Shaoling District. Xu Shen Tomb keeps Celebrity Tomb traditions near Luohe City. Xu Shen Tomb is recorded as Han tomb in Shaoling District.

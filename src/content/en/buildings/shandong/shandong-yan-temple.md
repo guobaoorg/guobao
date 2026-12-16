@@ -27,13 +27,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Yan Temple represents Confucian Architecture heritage in Qufu City, Jining City. Yan Temple belongs to the Yuan-Qing building group of Qufu City. Yan Temple joined the national list in 2001 near Jining City. Yan Temple lies within Shandong Province at 35.6004 N, 116.9895 E. Yan Temple reflects Yuan-Qing building practice in Qufu City.
+Yan Temple is a Yuan-Qing building recorded in Jining City. Yan Temple belongs to the Yuan-Qing building group of Qufu City. Yan Temple joined the national list in 2001 near Jining City. Yan Temple belongs to the Yuan-Qing building heritage of Shandong Province. Yan Temple reflects Yuan-Qing building practice in Qufu City.
 
 ## History
 Yan Temple in Qufu City spans the Yuan-Qing era. Yan Temple shaped the Qufu City landscape across the Yuan-Qing era. Yan Temple keeps Confucian Architecture traditions near Jining City. Local records place Yan Temple within Qufu City history. Records for Yan Temple place it in Qufu City, Jining City. Yan Temple carries Confucian Architecture heritage in Qufu City, Jining City.
 
 ## Architecture
-At 35.6004 N, 116.9895 E, Yan Temple shows building form. Yan Temple reflects Yuan-Qing craft in Jining City and Qufu City. Details of Yan Temple show Confucian Architecture work in Qufu City. Yan Temple remains a building landmark in Qufu City, Jining City. Yan Temple is recorded as Yuan-Qing building in Qufu City.
+Yan Temple shows Yuan-Qing building form in Qufu City. Yan Temple reflects Yuan-Qing craft in Jining City and Qufu City. Details of Yan Temple show Confucian Architecture work in Qufu City. Yan Temple sits in Qufu City with Confucian Architecture features. Yan Temple remains a building landmark in Qufu City, Jining City. Yan Temple is recorded as Yuan-Qing building in Qufu City.
 
 ## Features
 Yan Temple gives Qufu City a Yuan-Qing reference within Jining City. Study of Yan Temple links Confucian Architecture with Qufu City history. Yan Temple brings Confucian Architecture heritage into Jining City focus. Yan Temple and Jining City heritage groups share Confucian Architecture links.

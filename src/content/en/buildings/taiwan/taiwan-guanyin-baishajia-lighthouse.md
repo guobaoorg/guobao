@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Guanyin Baishajia Lighthouse represents Sculpture heritage in Taoyuan, Taoyuan. Guanyin Baishajia Lighthouse lies in Taiwan Province, within Taoyuan and Taoyuan. Guanyin Baishajia Lighthouse is listed among Taoyuan heritage sites. Guanyin Baishajia Lighthouse carries Sculpture heritage in Taoyuan, Taoyuan.
+Guanyin Baishajia Lighthouse is a Ming Jiajing landmark recorded in Taoyuan. Guanyin Baishajia Lighthouse lies in Taiwan Province, within Taoyuan and Taoyuan. Guanyin Baishajia Lighthouse is listed among Taoyuan heritage sites. Guanyin Baishajia Lighthouse carries Sculpture heritage in Taoyuan, Taoyuan.
 
 ## History
 Guanyin Baishajia Lighthouse in Taoyuan spans the Ming Jiajing era. Guanyin Baishajia Lighthouse shaped the Taoyuan landscape across the Ming Jiajing era. Guanyin Baishajia Lighthouse is recorded as Ming Jiajing landmark in Taoyuan.

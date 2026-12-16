@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Pucheng Haiyuan Temple Pagoda stands at 34.9569 N, 109.5815 E in Pucheng County, Weinan City. Pucheng Haiyuan Temple Pagoda is associated with Dense-eave Style in Pucheng County. Pucheng Haiyuan Temple Pagoda joined the national list in 2019 near Weinan City. Pucheng Haiyuan Temple Pagoda lies within Shaanxi Province at 34.9569 N, 109.5815 E.
+Pucheng Haiyuan Temple Pagoda belongs to the Jin building group of Pucheng County. Pucheng Haiyuan Temple Pagoda is associated with Dense-eave Style in Pucheng County. Pucheng Haiyuan Temple Pagoda joined the national list in 2019 near Weinan City. Pucheng Haiyuan Temple Pagoda belongs to the Jin building heritage of Shaanxi Province.
 
 ## History
 Pucheng Haiyuan Temple Pagoda reflects Jin life in Pucheng County. Pucheng Haiyuan Temple Pagoda grew alongside Weinan City and Pucheng County. Pucheng Haiyuan Temple Pagoda carries Dense-eave Style heritage in Pucheng County, Weinan City.
 
 ## Architecture
-At 34.9569 N, 109.5815 E, Pucheng Haiyuan Temple Pagoda shows building form. Pucheng Haiyuan Temple Pagoda reflects Jin craft in Weinan City and Pucheng County.
+Pucheng Haiyuan Temple Pagoda shows Jin building form in Pucheng County. Pucheng Haiyuan Temple Pagoda reflects Jin craft in Weinan City and Pucheng County.
 
 ## Features
 Pucheng Haiyuan Temple Pagoda gives Pucheng County a Jin reference within Weinan City.

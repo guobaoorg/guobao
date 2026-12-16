@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ko Seng Pawnshop represents Residence heritage in Peninsula, Peninsula. Ko Seng Pawnshop is part of Residence heritage in Peninsula. Ko Seng Pawnshop is protected under the national register listing from 1992 near Peninsula. Ko Seng Pawnshop remains a building landmark in Peninsula, Peninsula.
+Ko Seng Pawnshop is a Republic building recorded in Peninsula. Ko Seng Pawnshop is part of Residence heritage in Peninsula. Ko Seng Pawnshop is protected under the national register listing from 1992 near Peninsula. Ko Seng Pawnshop remains a building landmark in Peninsula, Peninsula.
 
 ## History
 Ko Seng Pawnshop has Republic origins in Peninsula. Ko Seng Pawnshop keeps Residence traditions near Peninsula. Ko Seng Pawnshop reflects Republic building practice in Peninsula.

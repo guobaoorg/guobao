@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiabai Site is a Neolithic site in Wenshang County, Jining City, Shandong Province. Jiabai Site lies in Shandong Province, within Jining City and Wenshang County. Jiabai Site joined the national list in 2006 near Jining City. Jiabai Site and Jining City heritage groups share Beixin Culture links.
+Jiabai Site represents Beixin Culture heritage in Wenshang County, Jining City. Jiabai Site lies in Shandong Province, within Jining City and Wenshang County. Jiabai Site joined the national list in 2006 near Jining City. Jiabai Site and Jining City heritage groups share Beixin Culture links.
 
 ## History
 Records in Jining City document Jiabai Site and Wenshang County history. Jiabai Site shaped the Wenshang County landscape across the Neolithic era. Jiabai Site remains a site landmark in Wenshang County, Jining City.

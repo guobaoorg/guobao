@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Cao'e Temple is a 1936 landmark in Shangyu City, Shaoxing City, Zhejiang Province. Cao'e Temple preserves Wood Carving features in Shangyu City. Cao'e Temple joined the national list in 2013 near Shaoxing City. Cao'e Temple remains a landmark landmark in Shangyu City, Shaoxing City.
+Cao'e Temple represents Wood Carving heritage in Shangyu City, Shaoxing City. Cao'e Temple preserves Wood Carving features in Shangyu City. Cao'e Temple joined the national list in 2013 near Shaoxing City. Cao'e Temple remains a landmark landmark in Shangyu City, Shaoxing City.
 
 ## History
 Records in Shaoxing City document Cao'e Temple and Shangyu City history. Local records place Cao'e Temple within Shangyu City history. Records for Cao'e Temple place it in Shangyu City, Shaoxing City.

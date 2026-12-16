@@ -26,10 +26,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Jinniushan Site is a Paleolithic site in Laobian District, Yingkou City, Liaoning Province. Jinniushan Site lies in Liaoning Province, within Yingkou City and Laobian District. Jinniushan Site joined the national list in 1988 near Yingkou City. Jinniushan Site is recorded as Paleolithic site in Laobian District. Jinniushan Site carries Top 100 heritage in Laobian District, Yingkou City.
+Jinniushan Site represents Top 100 heritage in Laobian District, Yingkou City. Jinniushan Site lies in Liaoning Province, within Yingkou City and Laobian District. Jinniushan Site joined the national list in 1988 near Yingkou City. Jinniushan Site is recorded as Paleolithic site in Laobian District. Jinniushan Site carries Top 100 heritage in Laobian District, Yingkou City.
 
 ## History
-Jinniushan Site has Paleolithic origins in Yingkou City. Jinniushan Site grew alongside Yingkou City and Laobian District. Jinniushan Site shaped the Laobian District landscape across the Paleolithic era. Jinniushan Site keeps Top 100 traditions near Yingkou City. Jinniushan Site remains a site landmark in Laobian District, Yingkou City. Jinniushan Site lies within Liaoning Province at 40.5873 N, 122.4424 E.
+Jinniushan Site has Paleolithic origins in Yingkou City. Jinniushan Site grew alongside Yingkou City and Laobian District. Jinniushan Site shaped the Laobian District landscape across the Paleolithic era. Jinniushan Site keeps Top 100 traditions near Yingkou City. Jinniushan Site remains a site landmark in Laobian District, Yingkou City. Jinniushan Site belongs to the Paleolithic site heritage of Liaoning Province.
 
 ## Architecture
 Jinniushan Site preserves Top 100 details in Yingkou City. Jinniushan Site combines Top 100 with Paleolithic site work in Laobian District. Jinniushan Site reflects Paleolithic craft in Yingkou City and Laobian District. Records for Jinniushan Site place it in Laobian District, Yingkou City. Jinniushan Site and Yingkou City heritage groups share Top 100 links.

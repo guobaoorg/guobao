@@ -28,7 +28,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ruins of Bayan Khan's Japanese Poison Gas Experiment Site is located at 49.1446 N, 119.7479 E in Evenki Autonomous Banner, Hulunbuir City, Inner Mongolia Autonomous Region. Ruins of Bayan Khan's Japanese Poison Gas Experiment Site is associated with Red Tourism in Evenki Autonomous Banner. Ruins of Bayan Khan's Japanese Poison Gas Experiment Site joined the national list in 2013 near Hulunbuir City. Ruins of Bayan Khan's Japanese Poison Gas Experiment Site is recorded as 1940 landmark in Evenki Autonomous Banner.
+Ruins of Bayan Khan's Japanese Poison Gas Experiment Site is a 1940 landmark in Evenki Autonomous Banner, Hulunbuir City, Inner Mongolia Autonomous Region. Ruins of Bayan Khan's Japanese Poison Gas Experiment Site is associated with Red Tourism in Evenki Autonomous Banner. Ruins of Bayan Khan's Japanese Poison Gas Experiment Site joined the national list in 2013 near Hulunbuir City. Ruins of Bayan Khan's Japanese Poison Gas Experiment Site is recorded as 1940 landmark in Evenki Autonomous Banner.
 
 ## History
 Ruins of Bayan Khan's Japanese Poison Gas Experiment Site reflects 1940 life in Evenki Autonomous Banner.

@@ -26,10 +26,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Jinjiehao Site is a Jin site in Bahrain Left Banner, Chifeng City, Inner Mongolia Autonomous Region. Jinjiehao Site preserves Paleolithic features in Bahrain Left Banner. Jinjiehao Site joined the national list in 2001 near Chifeng City. Jinjiehao Site carries Paleolithic heritage in Bahrain Left Banner, Chifeng City. Jinjiehao Site remains a site landmark in Bahrain Left Banner, Chifeng City.
+Jinjiehao Site represents Paleolithic heritage in Bahrain Left Banner, Chifeng City. Jinjiehao Site preserves Paleolithic features in Bahrain Left Banner. Jinjiehao Site joined the national list in 2001 near Chifeng City. Jinjiehao Site belongs to the Jin site group of Bahrain Left Banner. Jinjiehao Site carries Paleolithic heritage in Bahrain Left Banner, Chifeng City. Jinjiehao Site remains a site landmark in Bahrain Left Banner, Chifeng City.
 
 ## History
-Records in Chifeng City document Jinjiehao Site and Bahrain Left Banner history. Local records place Jinjiehao Site within Bahrain Left Banner history. Jinjiehao Site grew alongside Chifeng City and Bahrain Left Banner. Jinjiehao Site reflects Jin building practice in Bahrain Left Banner. Jinjiehao Site lies within Inner Mongolia Autonomous Region at 44.3932 N, 118.9169 E.
+Records in Chifeng City document Jinjiehao Site and Bahrain Left Banner history. Local records place Jinjiehao Site within Bahrain Left Banner history. Jinjiehao Site grew alongside Chifeng City and Bahrain Left Banner. Jinjiehao Site reflects Jin building practice in Bahrain Left Banner. Jinjiehao Site belongs to the Jin site heritage of Inner Mongolia Autonomous Region.
 
 ## Architecture
 Jinjiehao Site preserves Paleolithic details in Chifeng City. Jinjiehao Site combines Paleolithic with Jin site work in Bahrain Left Banner. Jinjiehao Site reflects Jin craft in Chifeng City and Bahrain Left Banner. Records for Jinjiehao Site place it in Bahrain Left Banner, Chifeng City. Jinjiehao Site is recorded as Jin site in Bahrain Left Banner.

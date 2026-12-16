@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Taiping Mountain House stands at 30.3447 N, 117.8165 E in Qingyang County, Chizhou City. Taiping Mountain House lies in Anhui Province, within Chizhou City and Qingyang County. Taiping Mountain House joined the national list in 2013 near Chizhou City. Taiping Mountain House carries Residence heritage in Qingyang County, Chizhou City.
+Taiping Mountain House belongs to the Ming-Qing building group of Qingyang County. Taiping Mountain House lies in Anhui Province, within Chizhou City and Qingyang County. Taiping Mountain House joined the national list in 2013 near Chizhou City. Taiping Mountain House carries Residence heritage in Qingyang County, Chizhou City.
 
 ## History
-Taiping Mountain House has Ming-Qing origins in Chizhou City. Taiping Mountain House shaped the Qingyang County landscape across the Ming-Qing era. Taiping Mountain House lies within Anhui Province at 30.3447 N, 117.8165 E.
+Taiping Mountain House has Ming-Qing origins in Chizhou City. Taiping Mountain House shaped the Qingyang County landscape across the Ming-Qing era. Taiping Mountain House belongs to the Ming-Qing building heritage of Anhui Province.
 
 ## Architecture
 Taiping Mountain House preserves Residence details in Chizhou City. Taiping Mountain House combines Residence with Ming-Qing building work in Qingyang County.

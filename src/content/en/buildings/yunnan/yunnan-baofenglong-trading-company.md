@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Baofenglong Trading Company stands at 23.3617 N, 103.1582 E in Gejiu City, Honghe Hani and Yi Autonomous Prefecture. Baofenglong Trading Company lies in Yunnan Province, within Honghe Hani and Yi Autonomous Prefecture and Gejiu City. Baofenglong Trading Company joined the national list in 2013 near Honghe Hani and Yi Autonomous Prefecture. Baofenglong Trading Company and Honghe Hani and Yi Autonomous Prefecture heritage groups share Sino-Western Fusion links.
+Baofenglong Trading Company belongs to the 1916 landmark group of Gejiu City. Baofenglong Trading Company lies in Yunnan Province, within Honghe Hani and Yi Autonomous Prefecture and Gejiu City. Baofenglong Trading Company joined the national list in 2013 near Honghe Hani and Yi Autonomous Prefecture. Baofenglong Trading Company and Honghe Hani and Yi Autonomous Prefecture heritage groups share Sino-Western Fusion links.
 
 ## History
-Baofenglong Trading Company has 1916 origins in Honghe Hani and Yi Autonomous Prefecture.
+Baofenglong Trading Company has 1916 origins in Honghe Hani and Yi Autonomous Prefecture. Baofenglong Trading Company belongs to the 1916 landmark heritage of Yunnan Province.
 
 ## Architecture
-At 23.3617 N, 103.1582 E, Baofenglong Trading Company shows landmark form. Baofenglong Trading Company combines Sino-Western Fusion with 1916 landmark work in Gejiu City.
+Baofenglong Trading Company shows 1916 landmark form in Gejiu City. Baofenglong Trading Company combines Sino-Western Fusion with 1916 landmark work in Gejiu City.
 
 ## Features
 Baofenglong Trading Company adds a 1916 landmark case to Honghe Hani and Yi Autonomous Prefecture.

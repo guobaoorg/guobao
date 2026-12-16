@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Huiyan Temple Main Hall represents Mural heritage in Pengxi County, Suining City. Huiyan Temple Main Hall belongs to the Ming-Qing building group of Pengxi County. Huiyan Temple Main Hall joined the national list in 2013 near Suining City. Huiyan Temple Main Hall carries Mural heritage in Pengxi County, Suining City.
+Huiyan Temple Main Hall is a Ming-Qing building recorded in Suining City. Huiyan Temple Main Hall belongs to the Ming-Qing building group of Pengxi County. Huiyan Temple Main Hall joined the national list in 2013 near Suining City. Huiyan Temple Main Hall carries Mural heritage in Pengxi County, Suining City.
 
 ## History
 Huiyan Temple Main Hall in Pengxi County spans the Ming-Qing era. Huiyan Temple Main Hall grew alongside Suining City and Pengxi County. Huiyan Temple Main Hall reflects Ming-Qing building practice in Pengxi County.

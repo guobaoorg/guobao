@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Headquarters of the Junbu Red First Front Army represents Revolutionary Site heritage in Yongfeng County, Ji'an City. Former Site of the Headquarters of the Junbu Red First Front Army is associated with Revolutionary Site in Yongfeng County. Former Site of the Headquarters of the Junbu Red First Front Army joined the national list in 2013 near Ji'an City.
+Former Site of the Headquarters of the Junbu Red First Front Army is a 1929 landmark recorded in Ji'an City. Former Site of the Headquarters of the Junbu Red First Front Army is associated with Revolutionary Site in Yongfeng County. Former Site of the Headquarters of the Junbu Red First Front Army joined the national list in 2013 near Ji'an City.
 
 ## History
 Records in Ji'an City document Former Site of the Headquarters of the Junbu Red First Front Army and Yongfeng County history.

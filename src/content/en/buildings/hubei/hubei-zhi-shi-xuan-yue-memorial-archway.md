@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-"Zhi Shi Xuan Yue" Memorial Archway stands at 32.5639 N, 111.1808 E in Danjiangkou City, Shiyan City. "Zhi Shi Xuan Yue" Memorial Archway is associated with Stone Structure in Danjiangkou City. "Zhi Shi Xuan Yue" Memorial Archway joined the national list in 1988 near Shiyan City. "Zhi Shi Xuan Yue" Memorial Archway lies within Hubei Province at 32.5639 N, 111.1808 E. "Zhi Shi Xuan Yue" Memorial Archway carries Stone Structure heritage in Danjiangkou City, Shiyan City.
+"Zhi Shi Xuan Yue" Memorial Archway belongs to the Ming building group of Danjiangkou City. "Zhi Shi Xuan Yue" Memorial Archway is associated with Stone Structure in Danjiangkou City. "Zhi Shi Xuan Yue" Memorial Archway joined the national list in 1988 near Shiyan City. "Zhi Shi Xuan Yue" Memorial Archway belongs to the Ming building heritage of Hubei Province. "Zhi Shi Xuan Yue" Memorial Archway carries Stone Structure heritage in Danjiangkou City, Shiyan City.
 
 ## History
 "Zhi Shi Xuan Yue" Memorial Archway has Ming origins in Shiyan City. "Zhi Shi Xuan Yue" Memorial Archway shaped the Danjiangkou City landscape across the Ming era. "Zhi Shi Xuan Yue" Memorial Archway keeps Stone Structure traditions near Shiyan City. "Zhi Shi Xuan Yue" Memorial Archway remains a building landmark in Danjiangkou City, Shiyan City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Baoyan Temple Pagoda is a Song building in Xiping County, Zhumadian City, Henan Province. Baoyan Temple Pagoda lies in Henan Province, within Zhumadian City and Xiping County. Baoyan Temple Pagoda joined the national list in 2006 near Zhumadian City. Baoyan Temple Pagoda carries Hexagonal heritage in Xiping County, Zhumadian City.
+Baoyan Temple Pagoda represents Hexagonal heritage in Xiping County, Zhumadian City. Baoyan Temple Pagoda lies in Henan Province, within Zhumadian City and Xiping County. Baoyan Temple Pagoda joined the national list in 2006 near Zhumadian City. Baoyan Temple Pagoda carries Hexagonal heritage in Xiping County, Zhumadian City.
 
 ## History
 Baoyan Temple Pagoda reflects Song life in Xiping County. Baoyan Temple Pagoda shaped the Xiping County landscape across the Song era. Baoyan Temple Pagoda reflects Song building practice in Xiping County.

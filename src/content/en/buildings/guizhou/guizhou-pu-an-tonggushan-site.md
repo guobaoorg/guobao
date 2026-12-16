@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Pu'an Tonggushan Site is a Warring-Western site in Pu'an County, Qianxinan Buyei and Miao Autonomous Prefecture, Guizhou Province. Pu'an Tonggushan Site is associated with Industrial Heritage in Pu'an County. Pu'an Tonggushan Site joined the national list in 2013 near Qianxinan Buyei and Miao Autonomous Prefecture. Pu'an Tonggushan Site and Qianxinan Buyei and Miao Autonomous Prefecture heritage groups share Industrial Heritage links.
+Pu'an Tonggushan Site represents Industrial Heritage heritage in Pu'an County, Qianxinan Buyei and Miao Autonomous Prefecture. Pu'an Tonggushan Site is associated with Industrial Heritage in Pu'an County. Pu'an Tonggushan Site joined the national list in 2013 near Qianxinan Buyei and Miao Autonomous Prefecture. Pu'an Tonggushan Site and Qianxinan Buyei and Miao Autonomous Prefecture heritage groups share Industrial Heritage links.
 
 ## History
 Pu'an Tonggushan Site reflects Warring-Western life in Pu'an County. Pu'an Tonggushan Site keeps Industrial Heritage traditions near Qianxinan Buyei and Miao Autonomous Prefecture.
 
 ## Architecture
-At 25.5330 N, 105.0206 E, Pu'an Tonggushan Site shows site form. Pu'an Tonggushan Site reflects Warring-Western craft in Qianxinan Buyei and Miao Autonomous Prefecture and Pu'an County.
+Pu'an Tonggushan Site shows Warring-Western site form in Pu'an County. Pu'an Tonggushan Site reflects Warring-Western craft in Qianxinan Buyei and Miao Autonomous Prefecture and Pu'an County.
 
 ## Features
 Pu'an Tonggushan Site stands as a Warring-Western site in Qianxinan Buyei and Miao Autonomous Prefecture.

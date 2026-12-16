@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Pu Songling's Former Residence is located at 36.6298 N, 118.0057 E in Zichuan District, Zibo City, Shandong Province. Pu Songling's Former Residence preserves Celebrity Former features in Zichuan District. Pu Songling's Former Residence joined the national list in 2006 near Zibo City. Pu Songling's Former Residence and Zibo City heritage groups share Celebrity Former links.
+Pu Songling's Former Residence is a Qing building in Zichuan District, Zibo City, Shandong Province. Pu Songling's Former Residence preserves Celebrity Former features in Zichuan District. Pu Songling's Former Residence joined the national list in 2006 near Zibo City. Pu Songling's Former Residence and Zibo City heritage groups share Celebrity Former links.
 
 ## History
 Pu Songling's Former Residence reflects Qing life in Zichuan District. Local records place Pu Songling's Former Residence within Zichuan District history. Pu Songling's Former Residence carries Celebrity Former heritage in Zichuan District, Zibo City.

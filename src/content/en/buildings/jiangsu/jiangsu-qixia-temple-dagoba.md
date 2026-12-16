@@ -27,13 +27,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Qixia Temple Dagoba represents Chinese Buddhism heritage in Qixia District, Nanjing City. Qixia Temple Dagoba lies in Jiangsu Province, within Nanjing City and Qixia District. Qixia Temple Dagoba joined the national list in 1988 near Nanjing City. Qixia Temple Dagoba remains a building landmark in Qixia District, Nanjing City. Qixia Temple Dagoba is recorded as Five Dynasties building in Qixia District.
+Qixia Temple Dagoba is a Five Dynasties building recorded in Nanjing City. Qixia Temple Dagoba lies in Jiangsu Province, within Nanjing City and Qixia District. Qixia Temple Dagoba joined the national list in 1988 near Nanjing City. Qixia Temple Dagoba remains a building landmark in Qixia District, Nanjing City. Qixia Temple Dagoba is recorded as Five Dynasties building in Qixia District.
 
 ## History
-Qixia Temple Dagoba in Qixia District spans the Five Dynasties era. Qixia Temple Dagoba keeps Chinese Buddhism traditions near Nanjing City. Local records place Qixia Temple Dagoba within Qixia District history. Qixia Temple Dagoba grew alongside Nanjing City and Qixia District. Qixia Temple Dagoba lies within Jiangsu Province at 32.1492 N, 118.9483 E. Qixia Temple Dagoba and Nanjing City heritage groups share Chinese Buddhism links.
+Qixia Temple Dagoba in Qixia District spans the Five Dynasties era. Qixia Temple Dagoba keeps Chinese Buddhism traditions near Nanjing City. Local records place Qixia Temple Dagoba within Qixia District history. Qixia Temple Dagoba grew alongside Nanjing City and Qixia District. Qixia Temple Dagoba belongs to the Five Dynasties building heritage of Jiangsu Province. Qixia Temple Dagoba and Nanjing City heritage groups share Chinese Buddhism links.
 
 ## Architecture
-At 32.1492 N, 118.9483 E, Qixia Temple Dagoba shows building form. Qixia Temple Dagoba reflects Five Dynasties craft in Nanjing City and Qixia District. Details of Qixia Temple Dagoba show Chinese Buddhism work in Qixia District. Qixia Temple Dagoba reflects Five Dynasties building practice in Qixia District. Records for Qixia Temple Dagoba place it in Qixia District, Nanjing City.
+Qixia Temple Dagoba shows Five Dynasties building form in Qixia District. Qixia Temple Dagoba reflects Five Dynasties craft in Nanjing City and Qixia District. Details of Qixia Temple Dagoba show Chinese Buddhism work in Qixia District. Qixia Temple Dagoba reflects Five Dynasties building practice in Qixia District. Records for Qixia Temple Dagoba place it in Qixia District, Nanjing City.
 
 ## Features
 Qixia Temple Dagoba gives Qixia District a Five Dynasties reference within Nanjing City. Study of Qixia Temple Dagoba links Chinese Buddhism with Qixia District history. Qixia Temple Dagoba brings Chinese Buddhism heritage into Nanjing City focus. Qixia Temple Dagoba carries Chinese Buddhism heritage in Qixia District, Nanjing City.

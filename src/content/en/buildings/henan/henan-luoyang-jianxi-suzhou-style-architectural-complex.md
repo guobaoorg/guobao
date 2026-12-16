@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Luoyang Jianxi Suzhou-style Architectural Complex represents Industrial Heritage heritage in Jianxi District, Luoyang City. Luoyang Jianxi Suzhou-style Architectural Complex preserves Industrial Heritage features in Jianxi District. Luoyang Jianxi Suzhou-style Architectural Complex joined the national list in 2013 near Luoyang City. Luoyang Jianxi Suzhou-style Architectural Complex carries Industrial Heritage heritage in Jianxi District, Luoyang City.
+Luoyang Jianxi Suzhou-style Architectural Complex is a 1954 landmark recorded in Luoyang City. Luoyang Jianxi Suzhou-style Architectural Complex preserves Industrial Heritage features in Jianxi District. Luoyang Jianxi Suzhou-style Architectural Complex joined the national list in 2013 near Luoyang City. Luoyang Jianxi Suzhou-style Architectural Complex carries Industrial Heritage heritage in Jianxi District, Luoyang City.
 
 ## History
 Luoyang Jianxi Suzhou-style Architectural Complex in Jianxi District spans the 1954 era. Local records place Luoyang Jianxi Suzhou-style Architectural Complex within Jianxi District history. Luoyang Jianxi Suzhou-style Architectural Complex is recorded as 1954 landmark in Jianxi District.

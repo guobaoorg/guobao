@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Early Architecture of Shanghai Jiao Tong University represents Brick and heritage in Xuhui District, Shanghai City. Early Architecture of Shanghai Jiao Tong University preserves Brick and features in Xuhui District. Early Architecture of Shanghai Jiao Tong University joined the national list in 2019 near Shanghai City. Early Architecture of Shanghai Jiao Tong University lies within Shanghai City at 31.2009 N, 121.4285 E.
+Early Architecture of Shanghai Jiao Tong University is a 1896 landmark recorded in Shanghai City. Early Architecture of Shanghai Jiao Tong University preserves Brick and features in Xuhui District. Early Architecture of Shanghai Jiao Tong University joined the national list in 2019 near Shanghai City. Early Architecture of Shanghai Jiao Tong University belongs to the 1896 landmark heritage of Shanghai City.
 
 ## History
 Records in Shanghai City document Early Architecture of Shanghai Jiao Tong University and Xuhui District history. Early Architecture of Shanghai Jiao Tong University reflects 1896 building practice in Xuhui District.

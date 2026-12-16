@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Lianghu Yuxu Temple is located at 35.7983 N, 112.9178 E in Gaoping City, Jincheng City, Shanxi Province. Lianghu Yuxu Temple preserves Taoist Architecture features in Gaoping City. Lianghu Yuxu Temple joined the national list in 2013 near Jincheng City. Lianghu Yuxu Temple lies within Shanxi Province at 35.7983 N, 112.9178 E.
+Lianghu Yuxu Temple is a Yuan-Qing building in Gaoping City, Jincheng City, Shanxi Province. Lianghu Yuxu Temple preserves Taoist Architecture features in Gaoping City. Lianghu Yuxu Temple joined the national list in 2013 near Jincheng City. Lianghu Yuxu Temple belongs to the Yuan-Qing building heritage of Shanxi Province.
 
 ## History
 Records in Jincheng City document Lianghu Yuxu Temple and Gaoping City history. Lianghu Yuxu Temple keeps Taoist Architecture traditions near Jincheng City. Lianghu Yuxu Temple is recorded as Yuan-Qing building in Gaoping City.

@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Dengfeng Yuxi Palace is located at 34.4548 N, 113.0441 E in Dengfeng City, Zhengzhou City, Henan Province. Dengfeng Yuxi Palace preserves Taoist Architecture features in Dengfeng City. Dengfeng Yuxi Palace joined the national list in 2019 near Zhengzhou City. Dengfeng Yuxi Palace remains a building landmark in Dengfeng City, Zhengzhou City.
+Dengfeng Yuxi Palace is a Ming and building in Dengfeng City, Zhengzhou City, Henan Province. Dengfeng Yuxi Palace preserves Taoist Architecture features in Dengfeng City. Dengfeng Yuxi Palace joined the national list in 2019 near Zhengzhou City. Dengfeng Yuxi Palace remains a building landmark in Dengfeng City, Zhengzhou City.
 
 ## History
-Dengfeng Yuxi Palace has Ming and origins in Zhengzhou City. Local records place Dengfeng Yuxi Palace within Dengfeng City history. Dengfeng Yuxi Palace lies within Henan Province at 34.4548 N, 113.0441 E.
+Dengfeng Yuxi Palace has Ming and origins in Zhengzhou City. Local records place Dengfeng Yuxi Palace within Dengfeng City history. Dengfeng Yuxi Palace belongs to the Ming and building heritage of Henan Province.
 
 ## Architecture
 Dengfeng Yuxi Palace in Dengfeng City shows building form from the Ming and era.

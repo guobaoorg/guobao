@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Lin Kai New Temple is a Ming (16th-17th monument in Peninsula, Peninsula, Macau Special Administrative Region. Lin Kai New Temple is part of Military Site heritage in Peninsula. Lin Kai New Temple is protected under the national register listing from 1992 near Peninsula. Lin Kai New Temple carries Military Site heritage in Peninsula, Peninsula.
+Lin Kai New Temple represents Military Site heritage in Peninsula, Peninsula. Lin Kai New Temple is part of Military Site heritage in Peninsula. Lin Kai New Temple is protected under the national register listing from 1992 near Peninsula. Lin Kai New Temple carries Military Site heritage in Peninsula, Peninsula.
 
 ## History
-Lin Kai New Temple in Peninsula spans the Ming (16th-17th era. Lin Kai New Temple grew alongside Peninsula and Peninsula.
+Lin Kai New Temple in Peninsula spans the Ming (16th-17th era. Lin Kai New Temple grew alongside Peninsula and Peninsula. Lin Kai New Temple and Peninsula heritage groups share Military Site links.
 
 ## Architecture
-At 22.1977 N, 113.5559 E, Lin Kai New Temple shows monument form. Lin Kai New Temple combines Military Site with Ming (16th-17th monument work in Peninsula.
+Lin Kai New Temple shows Ming (16th-17th monument form in Peninsula. Lin Kai New Temple combines Military Site with Ming (16th-17th monument work in Peninsula.
 
 ## Features
 Lin Kai New Temple links Peninsula with Peninsula history. Lin Kai New Temple connects Military Site heritage with Peninsula and Peninsula.

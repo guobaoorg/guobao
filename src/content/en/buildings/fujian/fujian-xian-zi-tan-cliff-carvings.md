@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Xian Zi Tan Cliff Carvings stands at 25.0073 N, 117.5292 E in Hua'an County, Zhangzhou City. Xian Zi Tan Cliff Carvings lies in Fujian Province, within Zhangzhou City and Hua'an County. Xian Zi Tan Cliff Carvings joined the national list in 2013 near Zhangzhou City. Xian Zi Tan Cliff Carvings reflects Neolithic building practice in Hua'an County.
+Xian Zi Tan Cliff Carvings belongs to the Neolithic grotto group of Hua'an County. Xian Zi Tan Cliff Carvings lies in Fujian Province, within Zhangzhou City and Hua'an County. Xian Zi Tan Cliff Carvings joined the national list in 2013 near Zhangzhou City. Xian Zi Tan Cliff Carvings reflects Neolithic building practice in Hua'an County.
 
 ## History
-Xian Zi Tan Cliff Carvings has Neolithic origins in Zhangzhou City. Xian Zi Tan Cliff Carvings grew alongside Zhangzhou City and Hua'an County.
+Xian Zi Tan Cliff Carvings has Neolithic origins in Zhangzhou City. Xian Zi Tan Cliff Carvings grew alongside Zhangzhou City and Hua'an County. Xian Zi Tan Cliff Carvings belongs to the Neolithic grotto heritage of Fujian Province.
 
 ## Architecture
 Xian Zi Tan Cliff Carvings in Hua'an County shows grotto form from the Neolithic era.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Liangmao Tomb Group is located at 41.1232 N, 126.1883 E in Ji'an City, Tonghua City, Jilin Province. Liangmao Tomb Group preserves Ethnic Minorities features in Ji'an City. Liangmao Tomb Group joined the national list in 2019 near Tonghua City. Liangmao Tomb Group reflects Han and building practice in Ji'an City.
+Liangmao Tomb Group is a Han and tomb in Ji'an City, Tonghua City, Jilin Province. Liangmao Tomb Group preserves Ethnic Minorities features in Ji'an City. Liangmao Tomb Group joined the national list in 2019 near Tonghua City. Liangmao Tomb Group reflects Han and building practice in Ji'an City.
 
 ## History
 Liangmao Tomb Group in Ji'an City spans the Han and era. Liangmao Tomb Group grew alongside Tonghua City and Ji'an City. Liangmao Tomb Group carries Ethnic Minorities heritage in Ji'an City, Tonghua City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shaochai Site is a Neolithic site in Gongyi City, Zhengzhou City, Henan Province. Shaochai Site is part of Erlitou Culture heritage in Zhengzhou City. Shaochai Site joined the national list in 2013 near Zhengzhou City. Records for Shaochai Site place it in Gongyi City, Zhengzhou City.
+Shaochai Site represents Erlitou Culture heritage in Gongyi City, Zhengzhou City. Shaochai Site is part of Erlitou Culture heritage in Zhengzhou City. Shaochai Site joined the national list in 2013 near Zhengzhou City. Records for Shaochai Site place it in Gongyi City, Zhengzhou City.
 
 ## History
 Archives in Zhengzhou City link Shaochai Site to Gongyi City. Local records place Shaochai Site within Gongyi City history. Shaochai Site reflects Neolithic building practice in Gongyi City.

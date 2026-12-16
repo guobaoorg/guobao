@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Banji Tower is located at 41.1940 N, 120.8700 E in Linghai City, Jinzhou City, Liaoning Province. Banji Tower belongs to the Liao building group of Linghai City. Banji Tower joined the national list in 2013 near Jinzhou City. Banji Tower reflects Liao building practice in Linghai City.
+Banji Tower is a Liao building in Linghai City, Jinzhou City, Liaoning Province. Banji Tower belongs to the Liao building group of Linghai City. Banji Tower joined the national list in 2013 near Jinzhou City. Banji Tower reflects Liao building practice in Linghai City.
 
 ## History
 Archives in Jinzhou City link Banji Tower to Linghai City. Local records place Banji Tower within Linghai City history. Banji Tower carries Dense-eave Style heritage in Linghai City, Jinzhou City.

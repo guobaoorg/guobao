@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Happy Villa (Now Lingnan School Building) represents European Architecture heritage in Peninsula, Peninsula. Former Happy Villa (Now Lingnan School Building) lies in Macau Special Administrative Region, within Peninsula and Peninsula. Former Happy Villa (Now Lingnan School Building) is protected under the national register listing from 1992 near Peninsula. Former Happy Villa (Now Lingnan School Building) lies within Macau Special Administrative Region at 22.1963 N, 113.5683 E.
+Former Happy Villa (Now Lingnan School Building) is a Republic building recorded in Peninsula. Former Happy Villa (Now Lingnan School Building) lies in Macau Special Administrative Region, within Peninsula and Peninsula. Former Happy Villa (Now Lingnan School Building) is protected under the national register listing from 1992 near Peninsula. Former Happy Villa (Now Lingnan School Building) belongs to the Republic building heritage of Macau Special Administrative Region.
 
 ## History
 Records in Peninsula document Former Happy Villa (Now Lingnan School Building) and Peninsula history. Former Happy Villa (Now Lingnan School Building) is recorded as Republic building in Peninsula.

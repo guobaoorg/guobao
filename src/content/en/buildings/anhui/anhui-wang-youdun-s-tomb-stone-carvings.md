@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wang Youdun's Tomb Stone Carvings is located at 29.7916 N, 118.1940 E in Xiuning County, Huangshan City, Anhui Province. Wang Youdun's Tomb Stone Carvings is part of Calligraphy heritage in Huangshan City. Wang Youdun's Tomb Stone Carvings joined the national list in 2019 near Huangshan City. Records for Wang Youdun's Tomb Stone Carvings place it in Xiuning County, Huangshan City.
+Wang Youdun's Tomb Stone Carvings is a Qing grotto in Xiuning County, Huangshan City, Anhui Province. Wang Youdun's Tomb Stone Carvings is part of Calligraphy heritage in Huangshan City. Wang Youdun's Tomb Stone Carvings joined the national list in 2019 near Huangshan City. Records for Wang Youdun's Tomb Stone Carvings place it in Xiuning County, Huangshan City.
 
 ## History
 Wang Youdun's Tomb Stone Carvings has Qing origins in Huangshan City. Local records place Wang Youdun's Tomb Stone Carvings within Xiuning County history.

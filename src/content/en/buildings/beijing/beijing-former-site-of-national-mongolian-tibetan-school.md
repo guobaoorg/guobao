@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of National Mongolian Tibetan School is located at 39.9270 N, 116.3605 E in Xicheng District, Beijing City, Beijing City. Former Site of National Mongolian Tibetan School belongs to the Qing landmark group of Xicheng District. Former Site of National Mongolian Tibetan School joined the national list in 2006 near Beijing City. Former Site of National Mongolian Tibetan School remains a landmark landmark in Xicheng District, Beijing City.
+Former Site of National Mongolian Tibetan School is a Qing landmark in Xicheng District, Beijing City, Beijing City. Former Site of National Mongolian Tibetan School belongs to the Qing landmark group of Xicheng District. Former Site of National Mongolian Tibetan School joined the national list in 2006 near Beijing City. Former Site of National Mongolian Tibetan School remains a landmark landmark in Xicheng District, Beijing City.
 
 ## History
-Former Site of National Mongolian Tibetan School has Qing origins in Beijing City. Former Site of National Mongolian Tibetan School lies within Beijing City at 39.9270 N, 116.3605 E.
+Former Site of National Mongolian Tibetan School has Qing origins in Beijing City. Former Site of National Mongolian Tibetan School belongs to the Qing landmark heritage of Beijing City.
 
 ## Architecture
 Former Site of National Mongolian Tibetan School shows Qing landmark features in Xicheng District.

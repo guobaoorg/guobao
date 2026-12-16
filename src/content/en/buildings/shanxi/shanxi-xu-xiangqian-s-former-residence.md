@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xu Xiangqian's Former Residence is located at 38.6291 N, 113.1626 E in Wutai County, Xinzhou City, Shanxi Province. Xu Xiangqian's Former Residence lies in Shanxi Province, within Xinzhou City and Wutai County. Xu Xiangqian's Former Residence joined the national list in 2006 near Xinzhou City. Xu Xiangqian's Former Residence carries Red Tourism heritage in Wutai County, Xinzhou City.
+Xu Xiangqian's Former Residence is a Qing landmark in Wutai County, Xinzhou City, Shanxi Province. Xu Xiangqian's Former Residence lies in Shanxi Province, within Xinzhou City and Wutai County. Xu Xiangqian's Former Residence joined the national list in 2006 near Xinzhou City. Xu Xiangqian's Former Residence carries Red Tourism heritage in Wutai County, Xinzhou City.
 
 ## History
 Xu Xiangqian's Former Residence in Wutai County spans the Qing era. Xu Xiangqian's Former Residence grew alongside Xinzhou City and Wutai County.

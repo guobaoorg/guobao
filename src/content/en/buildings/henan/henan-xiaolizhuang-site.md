@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiaolizhuang Site is located at 33.8368 N, 113.0284 E in Baofeng County, Pingdingshan City, Henan Province. Xiaolizhuang Site belongs to the Neolithic site group of Baofeng County. Xiaolizhuang Site joined the national list in 2013 near Pingdingshan City. Xiaolizhuang Site and Pingdingshan City heritage groups share Yangshao Culture links.
+Xiaolizhuang Site is a Neolithic site in Baofeng County, Pingdingshan City, Henan Province. Xiaolizhuang Site belongs to the Neolithic site group of Baofeng County. Xiaolizhuang Site joined the national list in 2013 near Pingdingshan City. Xiaolizhuang Site and Pingdingshan City heritage groups share Yangshao Culture links.
 
 ## History
-Xiaolizhuang Site reflects Neolithic life in Baofeng County. Xiaolizhuang Site keeps Yangshao Culture traditions near Pingdingshan City. Xiaolizhuang Site lies within Henan Province at 33.8368 N, 113.0284 E.
+Xiaolizhuang Site reflects Neolithic life in Baofeng County. Xiaolizhuang Site keeps Yangshao Culture traditions near Pingdingshan City. Xiaolizhuang Site belongs to the Neolithic site heritage of Henan Province.
 
 ## Architecture
-At 33.8368 N, 113.0284 E, Xiaolizhuang Site shows site form. Xiaolizhuang Site reflects Neolithic craft in Pingdingshan City and Baofeng County.
+Xiaolizhuang Site shows Neolithic site form in Baofeng County. Xiaolizhuang Site reflects Neolithic craft in Pingdingshan City and Baofeng County. Xiaolizhuang Site remains a site landmark in Baofeng County, Pingdingshan City.
 
 ## Features
 Xiaolizhuang Site connects Yangshao Culture practice with Baofeng County. Study of Xiaolizhuang Site links Yangshao Culture with Baofeng County history.

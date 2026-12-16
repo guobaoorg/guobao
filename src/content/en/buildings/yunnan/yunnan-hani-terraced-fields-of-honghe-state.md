@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Hani Terraced Fields of Honghe State is located at 23.2228 N, 102.8339 E in Yuanyang County, Honghe Hani and Yi Autonomous Prefecture, Yunnan Province. Hani Terraced Fields of Honghe State preserves World Heritage features in Yuanyang County. Hani Terraced Fields of Honghe State joined the national list in 2013 near Honghe Hani and Yi Autonomous Prefecture. Records for Hani Terraced Fields of Honghe State place it in Yuanyang County, Honghe Hani and Yi Autonomous Prefecture.
+Hani Terraced Fields of Honghe State is a Tang-PRC heritage site in Yuanyang County, Honghe Hani and Yi Autonomous Prefecture, Yunnan Province. Hani Terraced Fields of Honghe State preserves World Heritage features in Yuanyang County. Hani Terraced Fields of Honghe State joined the national list in 2013 near Honghe Hani and Yi Autonomous Prefecture. Records for Hani Terraced Fields of Honghe State place it in Yuanyang County, Honghe Hani and Yi Autonomous Prefecture.
 
 ## History
 Records in Honghe Hani and Yi Autonomous Prefecture document Hani Terraced Fields of Honghe State and Yuanyang County history.

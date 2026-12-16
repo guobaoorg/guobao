@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jianyantou Zhou Family Courtyard Ancient Architecture Complex represents Residence heritage in Lingling District, Yongzhou City. Jianyantou Zhou Family Courtyard Ancient Architecture Complex lies in Hunan Province, within Yongzhou City and Lingling District. Jianyantou Zhou Family Courtyard Ancient Architecture Complex joined the national list in 2013 near Yongzhou City. Jianyantou Zhou Family Courtyard Ancient Architecture Complex and Yongzhou City heritage groups share Residence links.
+Jianyantou Zhou Family Courtyard Ancient Architecture Complex is a Ming-Qing building recorded in Yongzhou City. Jianyantou Zhou Family Courtyard Ancient Architecture Complex lies in Hunan Province, within Yongzhou City and Lingling District. Jianyantou Zhou Family Courtyard Ancient Architecture Complex joined the national list in 2013 near Yongzhou City. Jianyantou Zhou Family Courtyard Ancient Architecture Complex and Yongzhou City heritage groups share Residence links.
 
 ## History
 Jianyantou Zhou Family Courtyard Ancient Architecture Complex reflects Ming-Qing life in Lingling District. Jianyantou Zhou Family Courtyard Ancient Architecture Complex carries Residence heritage in Lingling District, Yongzhou City.

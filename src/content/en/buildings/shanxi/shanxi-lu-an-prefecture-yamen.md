@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Lu'an Prefecture Yamen stands at 36.1958 N, 113.1071 E in Urban District, Changzhi City. Lu'an Prefecture Yamen lies in Shanxi Province, within Changzhi City and Urban District. Lu'an Prefecture Yamen joined the national list in 2006 near Changzhi City. Lu'an Prefecture Yamen and Changzhi City heritage groups share Government Office links.
+Lu'an Prefecture Yamen belongs to the Ming building group of Urban District. Lu'an Prefecture Yamen lies in Shanxi Province, within Changzhi City and Urban District. Lu'an Prefecture Yamen joined the national list in 2006 near Changzhi City. Lu'an Prefecture Yamen and Changzhi City heritage groups share Government Office links.
 
 ## History
 Lu'an Prefecture Yamen has Ming origins in Changzhi City. Lu'an Prefecture Yamen grew alongside Changzhi City and Urban District. Lu'an Prefecture Yamen remains a building landmark in Urban District, Changzhi City.

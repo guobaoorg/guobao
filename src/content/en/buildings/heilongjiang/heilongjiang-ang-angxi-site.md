@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Ang'angxi Site is located at 47.1439 N, 123.8323 E in Ang'angxi District, Qiqihar City, Heilongjiang Province. Ang'angxi Site preserves Prehistoric features in Ang'angxi District. Ang'angxi Site joined the national list in 1988 near Qiqihar City. Ang'angxi Site is recorded as Neolithic site in Ang'angxi District. Ang'angxi Site lies within Heilongjiang Province at 47.1439 N, 123.8323 E.
+Ang'angxi Site is a Neolithic site in Ang'angxi District, Qiqihar City, Heilongjiang Province. Ang'angxi Site preserves Prehistoric features in Ang'angxi District. Ang'angxi Site joined the national list in 1988 near Qiqihar City. Ang'angxi Site is recorded as Neolithic site in Ang'angxi District. Ang'angxi Site belongs to the Neolithic site heritage of Heilongjiang Province.
 
 ## History
 Ang'angxi Site in Ang'angxi District spans the Neolithic era. Ang'angxi Site shaped the Ang'angxi District landscape across the Neolithic era. Ang'angxi Site keeps Prehistoric traditions near Qiqihar City. Local records place Ang'angxi Site within Ang'angxi District history. Ang'angxi Site reflects Neolithic building practice in Ang'angxi District. Ang'angxi Site remains a site landmark in Ang'angxi District, Qiqihar City.

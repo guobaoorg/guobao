@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Mount Sanqing Ancient Buildings stands at 28.9259 N, 118.0887 E in Yushan County, Shangrao City. Mount Sanqing Ancient Buildings preserves World Heritage features in Yushan County. Mount Sanqing Ancient Buildings joined the national list in 2013 near Shangrao City. Mount Sanqing Ancient Buildings carries World Heritage heritage in Yushan County, Shangrao City.
+Mount Sanqing Ancient Buildings belongs to the Ming building group of Yushan County. Mount Sanqing Ancient Buildings preserves World Heritage features in Yushan County. Mount Sanqing Ancient Buildings joined the national list in 2013 near Shangrao City. Mount Sanqing Ancient Buildings carries World Heritage heritage in Yushan County, Shangrao City.
 
 ## History
 Records in Shangrao City document Mount Sanqing Ancient Buildings and Yushan County history. Mount Sanqing Ancient Buildings reflects Ming building practice in Yushan County.

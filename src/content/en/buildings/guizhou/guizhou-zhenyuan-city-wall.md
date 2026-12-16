@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhenyuan City Wall represents Military Site heritage in Zhenyuan County, Qiandongnan Miao and Dong Autonomous Prefecture. Zhenyuan City Wall belongs to the Ming-Qing building group of Zhenyuan County. Zhenyuan City Wall joined the national list in 2013 near Qiandongnan Miao and Dong Autonomous Prefecture. Zhenyuan City Wall is recorded as Ming-Qing building in Zhenyuan County.
+Zhenyuan City Wall is a Ming-Qing building recorded in Qiandongnan Miao and Dong Autonomous Prefecture. Zhenyuan City Wall belongs to the Ming-Qing building group of Zhenyuan County. Zhenyuan City Wall joined the national list in 2013 near Qiandongnan Miao and Dong Autonomous Prefecture. Zhenyuan City Wall is recorded as Ming-Qing building in Zhenyuan County.
 
 ## History
 Zhenyuan City Wall reflects Ming-Qing life in Zhenyuan County. Zhenyuan City Wall grew alongside Qiandongnan Miao and Dong Autonomous Prefecture and Zhenyuan County. Zhenyuan City Wall and Qiandongnan Miao and Dong Autonomous Prefecture heritage groups share Military Site links.

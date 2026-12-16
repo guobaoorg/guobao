@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Huzhua Mountain Site is located at 29.6033 N, 111.8720 E in Jinshi City, Changde City, Hunan Province. Huzhua Mountain Site is associated with Human Origins in Jinshi City. Huzhua Mountain Site joined the national list in 2013 near Changde City. Huzhua Mountain Site is recorded as Paleolithic site in Jinshi City.
+Huzhua Mountain Site is a Paleolithic site in Jinshi City, Changde City, Hunan Province. Huzhua Mountain Site is associated with Human Origins in Jinshi City. Huzhua Mountain Site joined the national list in 2013 near Changde City. Huzhua Mountain Site is recorded as Paleolithic site in Jinshi City.
 
 ## History
 Huzhua Mountain Site has Paleolithic origins in Changde City. Huzhua Mountain Site keeps Human Origins traditions near Changde City. Huzhua Mountain Site remains a site landmark in Jinshi City, Changde City.
 
 ## Architecture
-At 29.6033 N, 111.8720 E, Huzhua Mountain Site shows site form. Details of Huzhua Mountain Site show Human Origins work in Jinshi City.
+Huzhua Mountain Site shows Paleolithic site form in Jinshi City. Details of Huzhua Mountain Site show Human Origins work in Jinshi City.
 
 ## Features
 Huzhua Mountain Site connects Human Origins practice with Jinshi City. Huzhua Mountain Site connects Human Origins heritage with Changde City and Jinshi City.

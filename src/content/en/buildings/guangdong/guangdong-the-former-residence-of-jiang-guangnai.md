@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-The Former Residence of Jiang Guangnai is a 1930 landmark in Dongguan Municipal District, Dongguan City, Guangdong Province. The Former Residence of Jiang Guangnai lies in Guangdong Province, within Dongguan City and Dongguan Municipal District. The Former Residence of Jiang Guangnai joined the national list in 2019 near Dongguan City. The Former Residence of Jiang Guangnai remains a landmark landmark in Dongguan Municipal District, Dongguan City.
+The Former Residence of Jiang Guangnai represents Celebrity Former heritage in Dongguan Municipal District, Dongguan City. The Former Residence of Jiang Guangnai lies in Guangdong Province, within Dongguan City and Dongguan Municipal District. The Former Residence of Jiang Guangnai joined the national list in 2019 near Dongguan City. The Former Residence of Jiang Guangnai remains a landmark landmark in Dongguan Municipal District, Dongguan City.
 
 ## History
 The Former Residence of Jiang Guangnai in Dongguan Municipal District spans the 1930 era. The Former Residence of Jiang Guangnai reflects 1930 building practice in Dongguan Municipal District.

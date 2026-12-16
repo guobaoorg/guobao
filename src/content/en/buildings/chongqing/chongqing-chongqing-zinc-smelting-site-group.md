@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chongqing Zinc Smelting Site Group stands at 30.0017 N, 108.1095 E in Shizhu Tujia Autonomous County, Chongqing City. Chongqing Zinc Smelting Site Group is part of Industrial Heritage heritage in Chongqing City. Chongqing Zinc Smelting Site Group joined the national list in 2013 near Chongqing City. Chongqing Zinc Smelting Site Group lies within Chongqing City at 30.0017 N, 108.1095 E.
+Chongqing Zinc Smelting Site Group belongs to the Ming-Qing site group of Shizhu Tujia Autonomous County. Chongqing Zinc Smelting Site Group is part of Industrial Heritage heritage in Chongqing City. Chongqing Zinc Smelting Site Group joined the national list in 2013 near Chongqing City. Chongqing Zinc Smelting Site Group belongs to the Ming-Qing site heritage of Chongqing City.
 
 ## History
 Chongqing Zinc Smelting Site Group reflects Ming-Qing life in Shizhu Tujia Autonomous County. Chongqing Zinc Smelting Site Group carries Industrial Heritage heritage in Shizhu Tujia Autonomous County, Chongqing City.

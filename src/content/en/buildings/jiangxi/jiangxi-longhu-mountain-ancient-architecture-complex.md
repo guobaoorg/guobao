@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Longhu Mountain Ancient Architecture Complex is located at 28.0874 N, 116.9880 E in Guixi City, Yingtan City, Jiangxi Province. Longhu Mountain Ancient Architecture Complex lies in Jiangxi Province, within Yingtan City and Guixi City. Longhu Mountain Ancient Architecture Complex joined the national list in 2013 near Yingtan City. Longhu Mountain Ancient Architecture Complex is recorded as Southern Song building in Guixi City.
+Longhu Mountain Ancient Architecture Complex is a Southern Song building in Guixi City, Yingtan City, Jiangxi Province. Longhu Mountain Ancient Architecture Complex lies in Jiangxi Province, within Yingtan City and Guixi City. Longhu Mountain Ancient Architecture Complex joined the national list in 2013 near Yingtan City. Longhu Mountain Ancient Architecture Complex is recorded as Southern Song building in Guixi City.
 
 ## History
 Records in Yingtan City document Longhu Mountain Ancient Architecture Complex and Guixi City history.

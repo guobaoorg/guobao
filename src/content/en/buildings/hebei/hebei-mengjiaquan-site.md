@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Mengjiaquan Site is a Paleolithic site in Yutian County, Tangshan City, Hebei Province. Mengjiaquan Site belongs to the Paleolithic site group of Yutian County. Mengjiaquan Site joined the national list in 2013 near Tangshan City. Mengjiaquan Site lies within Hebei Province at 39.8992 N, 117.7322 E.
+Mengjiaquan Site represents Human Origins heritage in Yutian County, Tangshan City. Mengjiaquan Site belongs to the Paleolithic site group of Yutian County. Mengjiaquan Site joined the national list in 2013 near Tangshan City. Mengjiaquan Site belongs to the Paleolithic site heritage of Hebei Province.
 
 ## History
 Mengjiaquan Site reflects Paleolithic life in Yutian County. Mengjiaquan Site grew alongside Tangshan City and Yutian County. Mengjiaquan Site reflects Paleolithic building practice in Yutian County.

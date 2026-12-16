@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Jin Ji Lu Yu Border Region Government is located at 36.6172 N, 113.6204 E in Shexian County, Handan City, Hebei Province. Former Site of the Jin Ji Lu Yu Border Region Government is associated with Revolutionary Site in Shexian County. Former Site of the Jin Ji Lu Yu Border Region Government joined the national list in 2013 near Handan City.
+Former Site of the Jin Ji Lu Yu Border Region Government is a 1942—1945 landmark in Shexian County, Handan City, Hebei Province. Former Site of the Jin Ji Lu Yu Border Region Government is associated with Revolutionary Site in Shexian County. Former Site of the Jin Ji Lu Yu Border Region Government joined the national list in 2013 near Handan City. Former Site of the Jin Ji Lu Yu Border Region Government carries Revolutionary Site heritage in Shexian County, Handan City.
 
 ## History
 Former Site of the Jin Ji Lu Yu Border Region Government reflects 1942—1945 life in Shexian County.
 
 ## Architecture
-At 36.6172 N, 113.6204 E, Former Site of the Jin Ji Lu Yu Border Region Government shows landmark form.
+Former Site of the Jin Ji Lu Yu Border Region Government shows 1942—1945 landmark form in Shexian County.
 
 ## Features
 Former Site of the Jin Ji Lu Yu Border Region Government links Shexian County with Handan City history.

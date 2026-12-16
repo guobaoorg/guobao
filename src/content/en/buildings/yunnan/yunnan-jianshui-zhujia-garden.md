@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jianshui Zhujia Garden is located at 23.6187 N, 102.8256 E in Jianshui County, Honghe Hani and Yi Autonomous Prefecture, Yunnan Province. Jianshui Zhujia Garden lies in Yunnan Province, within Honghe Hani and Yi Autonomous Prefecture and Jianshui County. Jianshui Zhujia Garden joined the national list in 2013 near Honghe Hani and Yi Autonomous Prefecture. Records for Jianshui Zhujia Garden place it in Jianshui County, Honghe Hani and Yi Autonomous Prefecture.
+Jianshui Zhujia Garden is a Qing building in Jianshui County, Honghe Hani and Yi Autonomous Prefecture, Yunnan Province. Jianshui Zhujia Garden lies in Yunnan Province, within Honghe Hani and Yi Autonomous Prefecture and Jianshui County. Jianshui Zhujia Garden joined the national list in 2013 near Honghe Hani and Yi Autonomous Prefecture. Records for Jianshui Zhujia Garden place it in Jianshui County, Honghe Hani and Yi Autonomous Prefecture.
 
 ## History
 Records in Honghe Hani and Yi Autonomous Prefecture document Jianshui Zhujia Garden and Jianshui County history. Jianshui Zhujia Garden and Honghe Hani and Yi Autonomous Prefecture heritage groups share Residence links.

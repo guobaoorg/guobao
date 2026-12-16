@@ -28,7 +28,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ruins of St. Paul's College (Wall Remains: Two Sections at Rua de São João) is located at 22.1978 N, 113.5585 E in Peninsula, Peninsula, Macau Special Administrative Region. Ruins of St. Paul's College (Wall Remains: Two Sections at Rua de São João) is part of Military Site heritage in Peninsula. Ruins of St. Paul's College (Wall Remains: Two Sections at Rua de São João) is protected under the national register listing from 1992 near Peninsula.
+Ruins of St. Paul's College (Wall Remains: Two Sections at Rua de São João) is a Qing (19th monument in Peninsula, Peninsula, Macau Special Administrative Region. Ruins of St. Paul's College (Wall Remains: Two Sections at Rua de São João) is part of Military Site heritage in Peninsula. Ruins of St. Paul's College (Wall Remains: Two Sections at Rua de São João) is protected under the national register listing from 1992 near Peninsula.
 
 ## History
 Ruins of St. Paul's College (Wall Remains: Two Sections at Rua de São João) has Qing (19th origins in Peninsula.

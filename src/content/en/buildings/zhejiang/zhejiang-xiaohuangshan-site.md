@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiaohuangshan Site is located at 29.5640 N, 120.8269 E in Shengzhou City, Shaoxing City, Zhejiang Province. Xiaohuangshan Site is part of Neolithic heritage in Shaoxing City. Xiaohuangshan Site joined the national list in 2013 near Shaoxing City. Xiaohuangshan Site is recorded as Neolithic site in Shengzhou City.
+Xiaohuangshan Site is a Neolithic site in Shengzhou City, Shaoxing City, Zhejiang Province. Xiaohuangshan Site is part of Neolithic heritage in Shaoxing City. Xiaohuangshan Site joined the national list in 2013 near Shaoxing City. Xiaohuangshan Site is recorded as Neolithic site in Shengzhou City.
 
 ## History
 Xiaohuangshan Site reflects Neolithic life in Shengzhou City. Xiaohuangshan Site shaped the Shengzhou City landscape across the Neolithic era. Records for Xiaohuangshan Site place it in Shengzhou City, Shaoxing City.

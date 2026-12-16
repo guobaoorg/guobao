@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yunshan Yujing Ancient Kiln Site is a Song site in Jiangyong County, Yongzhou City, Hunan Province. Yunshan Yujing Ancient Kiln Site preserves Industrial Heritage features in Jiangyong County. Yunshan Yujing Ancient Kiln Site joined the national list in 2013 near Yongzhou City. Yunshan Yujing Ancient Kiln Site carries Industrial Heritage heritage in Jiangyong County, Yongzhou City.
+Yunshan Yujing Ancient Kiln Site represents Industrial Heritage heritage in Jiangyong County, Yongzhou City. Yunshan Yujing Ancient Kiln Site preserves Industrial Heritage features in Jiangyong County. Yunshan Yujing Ancient Kiln Site joined the national list in 2013 near Yongzhou City. Yunshan Yujing Ancient Kiln Site carries Industrial Heritage heritage in Jiangyong County, Yongzhou City.
 
 ## History
 Records in Yongzhou City document Yunshan Yujing Ancient Kiln Site and Jiangyong County history.

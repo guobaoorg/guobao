@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yuen Long Old Market Tai Wong Temple is a 1934 temple in Yuanlang District, Yuanlang District, Hong Kong Special Administrative Region. Yuen Long Old Market Tai Wong Temple preserves Residence features in Yuanlang District. Yuen Long Old Market Tai Wong Temple is protected under the national register listing from 1994 near Yuanlang District. Yuen Long Old Market Tai Wong Temple remains a temple landmark in Yuanlang District, Yuanlang District.
+Yuen Long Old Market Tai Wong Temple represents Residence heritage in Yuanlang District, Yuanlang District. Yuen Long Old Market Tai Wong Temple preserves Residence features in Yuanlang District. Yuen Long Old Market Tai Wong Temple is protected under the national register listing from 1994 near Yuanlang District. Yuen Long Old Market Tai Wong Temple remains a temple landmark in Yuanlang District, Yuanlang District.
 
 ## History
 Yuen Long Old Market Tai Wong Temple in Yuanlang District spans the 1934 era. Yuen Long Old Market Tai Wong Temple and Yuanlang District heritage groups share Residence links.

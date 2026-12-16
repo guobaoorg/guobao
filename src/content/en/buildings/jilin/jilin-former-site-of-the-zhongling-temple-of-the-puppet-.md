@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Zhongling Temple of the Puppet Manchukuo Kingdom is located at 43.8401 N, 125.3159 E in Chaoyang District, Changchun City, Jilin Province. Former Site of the Zhongling Temple of the Puppet Manchukuo Kingdom belongs to the 1940—1945 landmark group of Chaoyang District. Former Site of the Zhongling Temple of the Puppet Manchukuo Kingdom joined the national list in 2019 near Changchun City.
+Former Site of the Zhongling Temple of the Puppet Manchukuo Kingdom is a 1940—1945 landmark in Chaoyang District, Changchun City, Jilin Province. Former Site of the Zhongling Temple of the Puppet Manchukuo Kingdom belongs to the 1940—1945 landmark group of Chaoyang District. Former Site of the Zhongling Temple of the Puppet Manchukuo Kingdom joined the national list in 2019 near Changchun City. Former Site of the Zhongling Temple of the Puppet Manchukuo Kingdom reflects 1940—1945 building practice in Chaoyang District.
 
 ## History
 Former Site of the Zhongling Temple of the Puppet Manchukuo Kingdom has 1940—1945 origins in Changchun City.

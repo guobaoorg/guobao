@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xishiku Church stands at 39.9224 N, 116.3728 E in Xicheng District, Beijing City. Xishiku Church lies in Beijing City, within Beijing City and Xicheng District. Xishiku Church joined the national list in 2006 near Beijing City. Xishiku Church lies within Beijing City at 39.9224 N, 116.3728 E.
+Xishiku Church belongs to the Qing landmark group of Xicheng District. Xishiku Church lies in Beijing City, within Beijing City and Xicheng District. Xishiku Church joined the national list in 2006 near Beijing City. Xishiku Church belongs to the Qing landmark heritage of Beijing City.
 
 ## History
 Xishiku Church has Qing origins in Beijing City. Local records place Xishiku Church within Xicheng District history. Xishiku Church reflects Qing building practice in Xicheng District.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yabazhuang Site is a Neolithic-Eastern site in Renqiu City, Cangzhou City, Hebei Province. Yabazhuang Site lies in Hebei Province, within Cangzhou City and Renqiu City. Yabazhuang Site joined the national list in 2013 near Cangzhou City. Yabazhuang Site reflects Neolithic-Eastern building practice in Renqiu City.
+Yabazhuang Site represents Neolithic heritage in Renqiu City, Cangzhou City. Yabazhuang Site lies in Hebei Province, within Cangzhou City and Renqiu City. Yabazhuang Site joined the national list in 2013 near Cangzhou City. Yabazhuang Site reflects Neolithic-Eastern building practice in Renqiu City.
 
 ## History
 Archives in Cangzhou City link Yabazhuang Site to Renqiu City. Yabazhuang Site shaped the Renqiu City landscape across the Neolithic-Eastern era. Yabazhuang Site carries Neolithic heritage in Renqiu City, Cangzhou City.

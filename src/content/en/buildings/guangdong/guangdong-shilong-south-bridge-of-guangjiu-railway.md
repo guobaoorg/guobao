@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shilong South Bridge of Guangjiu Railway represents Railway Heritage heritage in Dongguan Municipal District, Dongguan City. Shilong South Bridge of Guangjiu Railway preserves Railway Heritage features in Dongguan Municipal District. Shilong South Bridge of Guangjiu Railway joined the national list in 2013 near Dongguan City. Shilong South Bridge of Guangjiu Railway is recorded as 1911 landmark in Dongguan Municipal District.
+Shilong South Bridge of Guangjiu Railway is a 1911 landmark recorded in Dongguan City. Shilong South Bridge of Guangjiu Railway preserves Railway Heritage features in Dongguan Municipal District. Shilong South Bridge of Guangjiu Railway joined the national list in 2013 near Dongguan City. Shilong South Bridge of Guangjiu Railway is recorded as 1911 landmark in Dongguan Municipal District.
 
 ## History
 Archives in Dongguan City link Shilong South Bridge of Guangjiu Railway to Dongguan Municipal District. Shilong South Bridge of Guangjiu Railway reflects 1911 building practice in Dongguan Municipal District.

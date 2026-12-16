@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Taiyuan Branch of the Communist Party of China stands at 37.8662 N, 112.5757 E in Yingze District, Taiyuan City. Former Site of the Taiyuan Branch of the Communist Party of China preserves Red Tourism features in Yingze District. Former Site of the Taiyuan Branch of the Communist Party of China joined the national list in 2013 near Taiyuan City.
+Former Site of the Taiyuan Branch of the Communist Party of China belongs to the 1924 landmark group of Yingze District. Former Site of the Taiyuan Branch of the Communist Party of China preserves Red Tourism features in Yingze District. Former Site of the Taiyuan Branch of the Communist Party of China joined the national list in 2013 near Taiyuan City.
 
 ## History
 Former Site of the Taiyuan Branch of the Communist Party of China reflects 1924 life in Yingze District.
 
 ## Architecture
-At 37.8662 N, 112.5757 E, Former Site of the Taiyuan Branch of the Communist Party of China shows landmark form.
+Former Site of the Taiyuan Branch of the Communist Party of China shows 1924 landmark form in Yingze District.
 
 ## Features
 Former Site of the Taiyuan Branch of the Communist Party of China gives Yingze District a 1924 reference within Taiyuan City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Laoshan Taoist Architecture Complex represents Taoist Architecture heritage in Laoshan District, Qingdao City. Laoshan Taoist Architecture Complex preserves Taoist Architecture features in Laoshan District. Laoshan Taoist Architecture Complex joined the national list in 2013 near Qingdao City. Laoshan Taoist Architecture Complex remains a building landmark in Laoshan District, Qingdao City.
+Laoshan Taoist Architecture Complex is a Yuan-Qing building recorded in Qingdao City. Laoshan Taoist Architecture Complex preserves Taoist Architecture features in Laoshan District. Laoshan Taoist Architecture Complex joined the national list in 2013 near Qingdao City. Laoshan Taoist Architecture Complex remains a building landmark in Laoshan District, Qingdao City.
 
 ## History
 Archives in Qingdao City link Laoshan Taoist Architecture Complex to Laoshan District. Laoshan Taoist Architecture Complex keeps Taoist Architecture traditions near Qingdao City. Records for Laoshan Taoist Architecture Complex place it in Laoshan District, Qingdao City.

@@ -28,7 +28,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Revolutionary Committee of Sichuan Yunnan Guizhou Province represents Red Tourism heritage in Qixingguan District, Bijie City. Former Site of the Revolutionary Committee of Sichuan Yunnan Guizhou Province preserves Red Tourism features in Qixingguan District. Former Site of the Revolutionary Committee of Sichuan Yunnan Guizhou Province joined the national list in 2006 near Bijie City. Records for Former Site of the Revolutionary Committee of Sichuan Yunnan Guizhou Province place it in Qixingguan District, Bijie City.
+Former Site of the Revolutionary Committee of Sichuan Yunnan Guizhou Province is a 1936 landmark recorded in Bijie City. Former Site of the Revolutionary Committee of Sichuan Yunnan Guizhou Province preserves Red Tourism features in Qixingguan District. Former Site of the Revolutionary Committee of Sichuan Yunnan Guizhou Province joined the national list in 2006 near Bijie City. Records for Former Site of the Revolutionary Committee of Sichuan Yunnan Guizhou Province place it in Qixingguan District, Bijie City.
 
 ## History
 Former Site of the Revolutionary Committee of Sichuan Yunnan Guizhou Province has 1936 origins in Bijie City.

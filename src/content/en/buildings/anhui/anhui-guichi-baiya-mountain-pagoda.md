@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Guichi Baiya Mountain Pagoda represents Pavilion Style heritage in Guichi District, Chizhou City. Guichi Baiya Mountain Pagoda preserves Pavilion Style features in Guichi District. Guichi Baiya Mountain Pagoda joined the national list in 2019 near Chizhou City. Guichi Baiya Mountain Pagoda remains a building landmark in Guichi District, Chizhou City.
+Guichi Baiya Mountain Pagoda is a Ming building recorded in Chizhou City. Guichi Baiya Mountain Pagoda preserves Pavilion Style features in Guichi District. Guichi Baiya Mountain Pagoda joined the national list in 2019 near Chizhou City. Guichi Baiya Mountain Pagoda remains a building landmark in Guichi District, Chizhou City.
 
 ## History
 Records in Chizhou City document Guichi Baiya Mountain Pagoda and Guichi District history. Guichi Baiya Mountain Pagoda is recorded as Ming building in Guichi District.

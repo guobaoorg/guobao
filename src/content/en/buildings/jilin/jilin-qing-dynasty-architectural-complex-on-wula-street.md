@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Qing Dynasty Architectural Complex on Wula Street is a Qing building in Longtan District, Jilin City, Jilin Province. Qing Dynasty Architectural Complex on Wula Street preserves Residence features in Longtan District. Qing Dynasty Architectural Complex on Wula Street joined the national list in 2013 near Jilin City. Records for Qing Dynasty Architectural Complex on Wula Street place it in Longtan District, Jilin City.
+Qing Dynasty Architectural Complex on Wula Street represents Residence heritage in Longtan District, Jilin City. Qing Dynasty Architectural Complex on Wula Street preserves Residence features in Longtan District. Qing Dynasty Architectural Complex on Wula Street joined the national list in 2013 near Jilin City. Records for Qing Dynasty Architectural Complex on Wula Street place it in Longtan District, Jilin City.
 
 ## History
 Archives in Jilin City link Qing Dynasty Architectural Complex on Wula Street to Longtan District. Qing Dynasty Architectural Complex on Wula Street reflects Qing building practice in Longtan District.
 
 ## Architecture
-Qing Dynasty Architectural Complex on Wula Street shows Qing building features in Longtan District.
+Qing Dynasty Architectural Complex on Wula Street shows Qing building features in Longtan District. Qing Dynasty Architectural Complex on Wula Street carries Residence heritage in Longtan District, Jilin City.
 
 ## Features
 Qing Dynasty Architectural Complex on Wula Street connects Residence practice with Longtan District.

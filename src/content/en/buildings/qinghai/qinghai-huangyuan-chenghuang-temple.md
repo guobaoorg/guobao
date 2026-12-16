@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Huangyuan Chenghuang Temple stands at 36.6888 N, 101.2643 E in Huangyuan County, Xining City. Huangyuan Chenghuang Temple preserves Mural features in Huangyuan County. Huangyuan Chenghuang Temple joined the national list in 2013 near Xining City. Huangyuan Chenghuang Temple carries Mural heritage in Huangyuan County, Xining City.
+Huangyuan Chenghuang Temple belongs to the Republic building group of Huangyuan County. Huangyuan Chenghuang Temple preserves Mural features in Huangyuan County. Huangyuan Chenghuang Temple joined the national list in 2013 near Xining City. Huangyuan Chenghuang Temple carries Mural heritage in Huangyuan County, Xining City.
 
 ## History
-Records in Xining City document Huangyuan Chenghuang Temple and Huangyuan County history. Huangyuan Chenghuang Temple keeps Mural traditions near Xining City. Huangyuan Chenghuang Temple lies within Qinghai Province at 36.6888 N, 101.2643 E.
+Records in Xining City document Huangyuan Chenghuang Temple and Huangyuan County history. Huangyuan Chenghuang Temple keeps Mural traditions near Xining City. Huangyuan Chenghuang Temple belongs to the Republic building heritage of Qinghai Province.
 
 ## Architecture
 Huangyuan Chenghuang Temple preserves Mural details in Xining City. Huangyuan Chenghuang Temple combines Mural with Republic building work in Huangyuan County.

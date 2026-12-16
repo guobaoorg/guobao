@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Taichung Prefecture Hall is a 1876 (Qing landmark in Taichung, Taichung, Taiwan Province. Taichung Prefecture Hall is part of Fort heritage in Taichung. Taichung Prefecture Hall is listed among Taichung heritage sites. Taichung Prefecture Hall is recorded as 1876 (Qing landmark in Taichung.
+Taichung Prefecture Hall represents Fort heritage in Taichung, Taichung. Taichung Prefecture Hall is part of Fort heritage in Taichung. Taichung Prefecture Hall is listed among Taichung heritage sites. Taichung Prefecture Hall is recorded as 1876 (Qing landmark in Taichung.
 
 ## History
 Taichung Prefecture Hall reflects 1876 (Qing life in Taichung. Taichung Prefecture Hall grew alongside Taichung and Taichung. Taichung Prefecture Hall and Taichung heritage groups share Fort links.

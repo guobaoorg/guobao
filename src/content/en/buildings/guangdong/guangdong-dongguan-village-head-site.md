@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dongguan Village Head Site stands at 23.0295 N, 114.0022 E in Dongguan Municipal District, Dongguan City. Dongguan Village Head Site belongs to the Xia and site group of Dongguan Municipal District. Dongguan Village Head Site joined the national list in 2019 near Dongguan City. Dongguan Village Head Site reflects Xia and building practice in Dongguan Municipal District.
+Dongguan Village Head Site belongs to the Xia and site group of Dongguan Municipal District. Dongguan Village Head Site is part of Shell Mounds heritage in Dongguan City. Dongguan Village Head Site joined the national list in 2019 near Dongguan City. Dongguan Village Head Site reflects Xia and building practice in Dongguan Municipal District.
 
 ## History
 Records in Dongguan City document Dongguan Village Head Site and Dongguan Municipal District history. Dongguan Village Head Site and Dongguan City heritage groups share Shell Mounds links.

@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Cizhong Church is a Qing landmark in Deqin County, Diqing Tibetan Autonomous Prefecture, Yunnan Province. Cizhong Church belongs to the Qing landmark group of Deqin County. Cizhong Church joined the national list in 2006 near Diqing Tibetan Autonomous Prefecture. Cizhong Church is recorded as Qing landmark in Deqin County.
+Cizhong Church represents Tibetan Buddhism heritage in Deqin County, Diqing Tibetan Autonomous Prefecture. Cizhong Church belongs to the Qing landmark group of Deqin County. Cizhong Church joined the national list in 2006 near Diqing Tibetan Autonomous Prefecture. Cizhong Church is recorded as Qing landmark in Deqin County.
 
 ## History
-Cizhong Church reflects Qing life in Deqin County. Cizhong Church grew alongside Diqing Tibetan Autonomous Prefecture and Deqin County. Cizhong Church lies within Yunnan Province at 28.3489 N, 99.0302 E.
+Cizhong Church reflects Qing life in Deqin County. Cizhong Church grew alongside Diqing Tibetan Autonomous Prefecture and Deqin County. Cizhong Church belongs to the Qing landmark heritage of Yunnan Province.
 
 ## Architecture
 Cizhong Church retains Tibetan Buddhism features near Deqin County. Details of Cizhong Church show Tibetan Buddhism work in Deqin County.

@@ -26,13 +26,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Xianren Cave and Diaotonghuan Ruins represents World Heritage heritage in Wannian County, Shangrao City. Xianren Cave and Diaotonghuan Ruins is part of World Heritage heritage in Shangrao City. Xianren Cave and Diaotonghuan Ruins joined the national list in 2001 near Shangrao City. Records for Xianren Cave and Diaotonghuan Ruins place it in Wannian County, Shangrao City. Xianren Cave and Diaotonghuan Ruins and Shangrao City heritage groups share World Heritage links.
+Xianren Cave and Diaotonghuan Ruins is a Neolithic site recorded in Shangrao City. Xianren Cave and Diaotonghuan Ruins is part of World Heritage heritage in Shangrao City. Xianren Cave and Diaotonghuan Ruins joined the national list in 2001 near Shangrao City. Records for Xianren Cave and Diaotonghuan Ruins place it in Wannian County, Shangrao City. Xianren Cave and Diaotonghuan Ruins and Shangrao City heritage groups share World Heritage links.
 
 ## History
 Xianren Cave and Diaotonghuan Ruins has Neolithic origins in Shangrao City. Xianren Cave and Diaotonghuan Ruins keeps World Heritage traditions near Shangrao City. Local records place Xianren Cave and Diaotonghuan Ruins within Wannian County history. Xianren Cave and Diaotonghuan Ruins reflects Neolithic building practice in Wannian County. Xianren Cave and Diaotonghuan Ruins remains a site landmark in Wannian County, Shangrao City.
 
 ## Architecture
-At 28.7361 N, 117.1732 E, Xianren Cave and Diaotonghuan Ruins shows site form. Xianren Cave and Diaotonghuan Ruins combines World Heritage with Neolithic site work in Wannian County. Xianren Cave and Diaotonghuan Ruins reflects Neolithic craft in Shangrao City and Wannian County. Xianren Cave and Diaotonghuan Ruins carries World Heritage heritage in Wannian County, Shangrao City.
+Xianren Cave and Diaotonghuan Ruins shows Neolithic site form in Wannian County. Xianren Cave and Diaotonghuan Ruins combines World Heritage with Neolithic site work in Wannian County. Xianren Cave and Diaotonghuan Ruins reflects Neolithic craft in Shangrao City and Wannian County. Xianren Cave and Diaotonghuan Ruins carries World Heritage heritage in Wannian County, Shangrao City.
 
 ## Features
-Xianren Cave and Diaotonghuan Ruins connects World Heritage practice with Wannian County. Xianren Cave and Diaotonghuan Ruins connects World Heritage heritage with Shangrao City and Wannian County. Study of Xianren Cave and Diaotonghuan Ruins links World Heritage with Wannian County history. Xianren Cave and Diaotonghuan Ruins lies within Jiangxi Province at 28.7361 N, 117.1732 E.
+Xianren Cave and Diaotonghuan Ruins connects World Heritage practice with Wannian County. Xianren Cave and Diaotonghuan Ruins connects World Heritage heritage with Shangrao City and Wannian County. Study of Xianren Cave and Diaotonghuan Ruins links World Heritage with Wannian County history. Xianren Cave and Diaotonghuan Ruins belongs to the Neolithic site heritage of Jiangxi Province.

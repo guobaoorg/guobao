@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Huzhou Daqu Laojiao Pond stands at 29.3355 N, 105.2868 E in Longchang County, Neijiang City. Huzhou Daqu Laojiao Pond preserves Industrial Heritage features in Longchang County. Huzhou Daqu Laojiao Pond joined the national list in 1996 near Neijiang City. Huzhou Daqu Laojiao Pond carries Industrial Heritage heritage in Longchang County, Neijiang City. Records for Huzhou Daqu Laojiao Pond place it in Longchang County, Neijiang City.
+Huzhou Daqu Laojiao Pond belongs to the Ming heritage site group of Longchang County. Huzhou Daqu Laojiao Pond preserves Industrial Heritage features in Longchang County. Huzhou Daqu Laojiao Pond joined the national list in 1996 near Neijiang City. Huzhou Daqu Laojiao Pond carries Industrial Heritage heritage in Longchang County, Neijiang City. Records for Huzhou Daqu Laojiao Pond place it in Longchang County, Neijiang City.
 
 ## History
-Huzhou Daqu Laojiao Pond has Ming origins in Neijiang City. Local records place Huzhou Daqu Laojiao Pond within Longchang County history. Huzhou Daqu Laojiao Pond grew alongside Neijiang City and Longchang County. Huzhou Daqu Laojiao Pond lies within Sichuan Province at 29.3355 N, 105.2868 E. Huzhou Daqu Laojiao Pond and Neijiang City heritage groups share Industrial Heritage links.
+Huzhou Daqu Laojiao Pond has Ming origins in Neijiang City. Local records place Huzhou Daqu Laojiao Pond within Longchang County history. Huzhou Daqu Laojiao Pond grew alongside Neijiang City and Longchang County. Huzhou Daqu Laojiao Pond belongs to the Ming heritage site heritage of Sichuan Province. Huzhou Daqu Laojiao Pond and Neijiang City heritage groups share Industrial Heritage links.
 
 ## Architecture
 Huzhou Daqu Laojiao Pond shows Ming heritage site features in Longchang County. Details of Huzhou Daqu Laojiao Pond show Industrial Heritage work in Longchang County. Huzhou Daqu Laojiao Pond sits in Longchang County with Industrial Heritage features. Huzhou Daqu Laojiao Pond reflects Ming building practice in Longchang County. Huzhou Daqu Laojiao Pond remains a heritage site landmark in Longchang County, Neijiang City.

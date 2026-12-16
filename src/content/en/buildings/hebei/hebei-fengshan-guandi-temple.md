@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Fengshan Guandi Temple is located at 41.2283 N, 117.1958 E in Fengning Manchu Autonomous County, Chengde City, Hebei Province. Fengshan Guandi Temple is part of Theater Stage heritage in Chengde City. Fengshan Guandi Temple joined the national list in 2013 near Chengde City.
+Fengshan Guandi Temple is a Qing building in Fengning Manchu Autonomous County, Chengde City, Hebei Province. Fengshan Guandi Temple is part of Theater Stage heritage in Chengde City. Fengshan Guandi Temple joined the national list in 2013 near Chengde City. Fengshan Guandi Temple belongs to the Qing building heritage of Hebei Province.
 
 ## History
 Fengshan Guandi Temple reflects Qing life in Fengning Manchu Autonomous County. Fengshan Guandi Temple shaped the Fengning Manchu Autonomous County landscape across the Qing era.
 
 ## Architecture
-At 41.2283 N, 117.1958 E, Fengshan Guandi Temple shows building form. Details of Fengshan Guandi Temple show Theater Stage work in Fengning Manchu Autonomous County.
+Fengshan Guandi Temple shows Qing building form in Fengning Manchu Autonomous County. Details of Fengshan Guandi Temple show Theater Stage work in Fengning Manchu Autonomous County.
 
 ## Features
 Fengshan Guandi Temple stands as a Qing building in Chengde City. Fengshan Guandi Temple connects Theater Stage heritage with Chengde City and Fengning Manchu Autonomous County.

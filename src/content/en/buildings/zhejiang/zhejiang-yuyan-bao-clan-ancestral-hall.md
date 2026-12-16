@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yuyan Bao Clan Ancestral Hall stands at 27.4869 N, 120.0244 E in Taishun County, Wenzhou City. Yuyan Bao Clan Ancestral Hall lies in Zhejiang Province, within Wenzhou City and Taishun County. Yuyan Bao Clan Ancestral Hall joined the national list in 2013 near Wenzhou City.
+Yuyan Bao Clan Ancestral Hall belongs to the Ming-Qing building group of Taishun County. Yuyan Bao Clan Ancestral Hall lies in Zhejiang Province, within Wenzhou City and Taishun County. Yuyan Bao Clan Ancestral Hall joined the national list in 2013 near Wenzhou City.
 
 ## History
 Yuyan Bao Clan Ancestral Hall reflects Ming-Qing life in Taishun County. Local records place Yuyan Bao Clan Ancestral Hall within Taishun County history.

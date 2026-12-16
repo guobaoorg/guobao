@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Da Baoji Palace and Liuli Hall is a Ming building in Gucheng District, Lijiang City, Yunnan Province. Da Baoji Palace and Liuli Hall is associated with Chinese Buddhism in Gucheng District. Da Baoji Palace and Liuli Hall joined the national list in 1996 near Lijiang City. Da Baoji Palace and Liuli Hall is recorded as Ming building in Gucheng District. Da Baoji Palace and Liuli Hall reflects Ming building practice in Gucheng District.
+Da Baoji Palace and Liuli Hall represents Chinese Buddhism heritage in Gucheng District, Lijiang City. Da Baoji Palace and Liuli Hall is associated with Chinese Buddhism in Gucheng District. Da Baoji Palace and Liuli Hall joined the national list in 1996 near Lijiang City. Da Baoji Palace and Liuli Hall is recorded as Ming building in Gucheng District. Da Baoji Palace and Liuli Hall reflects Ming building practice in Gucheng District.
 
 ## History
 Archives in Lijiang City link Da Baoji Palace and Liuli Hall to Gucheng District. Da Baoji Palace and Liuli Hall shaped the Gucheng District landscape across the Ming era. Da Baoji Palace and Liuli Hall keeps Chinese Buddhism traditions near Lijiang City. Da Baoji Palace and Liuli Hall remains a building landmark in Gucheng District, Lijiang City.

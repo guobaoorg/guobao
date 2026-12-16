@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Changshan County Ancient City is a Han site in Yuanshi County, Shijiazhuang City, Hebei Province. Changshan County Ancient City is part of Commandery Seat heritage in Shijiazhuang City. Changshan County Ancient City joined the national list in 2006 near Shijiazhuang City. Changshan County Ancient City and Shijiazhuang City heritage groups share Commandery Seat links.
+Changshan County Ancient City represents Commandery Seat heritage in Yuanshi County, Shijiazhuang City. Changshan County Ancient City is part of Commandery Seat heritage in Shijiazhuang City. Changshan County Ancient City joined the national list in 2006 near Shijiazhuang City. Changshan County Ancient City and Shijiazhuang City heritage groups share Commandery Seat links.
 
 ## History
 Archives in Shijiazhuang City link Changshan County Ancient City to Yuanshi County. Changshan County Ancient City shaped the Yuanshi County landscape across the Han era.
 
 ## Architecture
-At 37.8008 N, 114.4155 E, Changshan County Ancient City shows site form. Details of Changshan County Ancient City show Commandery Seat work in Yuanshi County.
+Changshan County Ancient City shows Han site form in Yuanshi County. Details of Changshan County Ancient City show Commandery Seat work in Yuanshi County.
 
 ## Features
 Changshan County Ancient City links Yuanshi County with Shijiazhuang City history. Protecting Changshan County Ancient City shapes Yuanshi County and Shijiazhuang City.

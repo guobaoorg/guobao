@@ -25,7 +25,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Da Tu Ge is located at 21.7367 N, 109.3246 E in Hepu County, Beihai City, Guangxi Zhuang Autonomous Region. Da Tu Ge preserves Chinese Buddhism features in Hepu County. Da Tu Ge joined the national list in 1988 near Beihai City. Da Tu Ge remains a building landmark in Hepu County, Beihai City. Da Tu Ge lies within Guangxi Zhuang Autonomous Region at 21.7367 N, 109.3246 E.
+Da Tu Ge is a Ming building in Hepu County, Beihai City, Guangxi Zhuang Autonomous Region. Da Tu Ge preserves Chinese Buddhism features in Hepu County. Da Tu Ge joined the national list in 1988 near Beihai City. Da Tu Ge remains a building landmark in Hepu County, Beihai City. Da Tu Ge belongs to the Ming building heritage of Guangxi Zhuang Autonomous Region.
 
 ## History
 Archives in Beihai City link Da Tu Ge to Hepu County. Da Tu Ge shaped the Hepu County landscape across the Ming era. Da Tu Ge keeps Chinese Buddhism traditions near Beihai City. Records for Da Tu Ge place it in Hepu County, Beihai City. Da Tu Ge is recorded as Ming building in Hepu County.

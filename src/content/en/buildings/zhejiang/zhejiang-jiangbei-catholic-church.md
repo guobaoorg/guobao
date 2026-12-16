@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiangbei Catholic Church represents Bell Towers heritage in Haishu District, Ningbo City. Jiangbei Catholic Church is associated with Bell Towers in Haishu District. Jiangbei Catholic Church joined the national list in 2006 near Ningbo City. Jiangbei Catholic Church carries Bell Towers heritage in Haishu District, Ningbo City.
+Jiangbei Catholic Church is a Qing landmark recorded in Ningbo City. Jiangbei Catholic Church is associated with Bell Towers in Haishu District. Jiangbei Catholic Church joined the national list in 2006 near Ningbo City. Jiangbei Catholic Church carries Bell Towers heritage in Haishu District, Ningbo City.
 
 ## History
 Archives in Ningbo City link Jiangbei Catholic Church to Haishu District. Local records place Jiangbei Catholic Church within Haishu District history. Jiangbei Catholic Church is recorded as Qing landmark in Haishu District.

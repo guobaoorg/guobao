@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the British Embassy in China is located at 32.0684 N, 118.7646 E in Gulou District, Nanjing City, Jiangsu Province. Former Site of the British Embassy in China lies in Jiangsu Province, within Nanjing City and Gulou District. Former Site of the British Embassy in China joined the national list in 2013 near Nanjing City. Former Site of the British Embassy in China and Nanjing City heritage groups share Wooden Structure links.
+Former Site of the British Embassy in China is a 1946 landmark in Gulou District, Nanjing City, Jiangsu Province. Former Site of the British Embassy in China lies in Jiangsu Province, within Nanjing City and Gulou District. Former Site of the British Embassy in China joined the national list in 2013 near Nanjing City. Former Site of the British Embassy in China and Nanjing City heritage groups share Wooden Structure links.
 
 ## History
 Former Site of the British Embassy in China in Gulou District spans the 1946 era.

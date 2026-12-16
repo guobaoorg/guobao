@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Sanxian Aerospace 066 Missile Base stands at 31.0633 N, 111.6349 E in Yuan'an County, Yichang City. Former Site of Sanxian Aerospace 066 Missile Base belongs to the 1970 landmark group of Yuan'an County. Former Site of Sanxian Aerospace 066 Missile Base joined the national list in 2019 near Yichang City. Records for Former Site of Sanxian Aerospace 066 Missile Base place it in Yuan'an County, Yichang City.
+Former Site of Sanxian Aerospace 066 Missile Base belongs to the 1970 landmark group of Yuan'an County. Former Site of Sanxian Aerospace 066 Missile Base is part of Industrial Heritage heritage in Yichang City. Former Site of Sanxian Aerospace 066 Missile Base joined the national list in 2019 near Yichang City. Records for Former Site of Sanxian Aerospace 066 Missile Base place it in Yuan'an County, Yichang City.
 
 ## History
-Former Site of Sanxian Aerospace 066 Missile Base in Yuan'an County spans the 1970 era.
+Former Site of Sanxian Aerospace 066 Missile Base in Yuan'an County spans the 1970 era. Former Site of Sanxian Aerospace 066 Missile Base belongs to the 1970 landmark heritage of Hubei Province.
 
 ## Architecture
 Former Site of Sanxian Aerospace 066 Missile Base in Yuan'an County shows landmark form from the 1970 era.

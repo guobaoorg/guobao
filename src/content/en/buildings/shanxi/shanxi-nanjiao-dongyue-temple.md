@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Nanjiao Dongyue Temple represents Overhanging Gable heritage in Yicheng County, Linfen City. Nanjiao Dongyue Temple preserves Overhanging Gable features in Yicheng County. Nanjiao Dongyue Temple joined the national list in 2006 near Linfen City. Nanjiao Dongyue Temple is recorded as Yuan-Qing building in Yicheng County.
+Nanjiao Dongyue Temple is a Yuan-Qing building recorded in Linfen City. Nanjiao Dongyue Temple preserves Overhanging Gable features in Yicheng County. Nanjiao Dongyue Temple joined the national list in 2006 near Linfen City. Nanjiao Dongyue Temple is recorded as Yuan-Qing building in Yicheng County.
 
 ## History
 Nanjiao Dongyue Temple has Yuan-Qing origins in Linfen City. Nanjiao Dongyue Temple keeps Overhanging Gable traditions near Linfen City. Nanjiao Dongyue Temple and Linfen City heritage groups share Overhanging Gable links.

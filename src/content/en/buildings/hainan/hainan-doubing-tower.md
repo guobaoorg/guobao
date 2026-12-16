@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Doubing Tower is a Ming-Qing building in Wenchang City, Wenchang City, Hainan Province. Doubing Tower belongs to the Ming-Qing building group of Wenchang City. Doubing Tower joined the national list in 2013 near Wenchang City. Doubing Tower remains a building landmark in Wenchang City, Wenchang City.
+Doubing Tower represents Buddhist Pagodas heritage in Wenchang City, Wenchang City. Doubing Tower belongs to the Ming-Qing building group of Wenchang City. Doubing Tower joined the national list in 2013 near Wenchang City. Doubing Tower remains a building landmark in Wenchang City, Wenchang City.
 
 ## History
 Records in Wenchang City document Doubing Tower and Wenchang City history. Doubing Tower grew alongside Wenchang City and Wenchang City. Doubing Tower reflects Ming-Qing building practice in Wenchang City.
 
 ## Architecture
-Doubing Tower in Wenchang City shows building form from the Ming-Qing era. Doubing Tower combines Buddhist Pagodas with Ming-Qing building work in Wenchang City.
+Doubing Tower in Wenchang City shows building form from the Ming-Qing era. Doubing Tower combines Buddhist Pagodas with Ming-Qing building work in Wenchang City. Doubing Tower is recorded as Ming-Qing building in Wenchang City.
 
 ## Features
 Doubing Tower links Wenchang City with Wenchang City history. Doubing Tower brings Buddhist Pagodas heritage into Wenchang City focus.

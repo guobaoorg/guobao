@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the First Controlled Nuclear Fusion Experimental Facility represents Industrial Heritage heritage in Shizhong District, Leshan City. Former Site of the First Controlled Nuclear Fusion Experimental Facility is associated with Industrial Heritage in Shizhong District. Former Site of the First Controlled Nuclear Fusion Experimental Facility joined the national list in 2019 near Leshan City. Former Site of the First Controlled Nuclear Fusion Experimental Facility and Leshan City heritage groups share Industrial Heritage links.
+Former Site of the First Controlled Nuclear Fusion Experimental Facility is a 1971 landmark recorded in Leshan City. Former Site of the First Controlled Nuclear Fusion Experimental Facility is associated with Industrial Heritage in Shizhong District. Former Site of the First Controlled Nuclear Fusion Experimental Facility joined the national list in 2019 near Leshan City. Former Site of the First Controlled Nuclear Fusion Experimental Facility and Leshan City heritage groups share Industrial Heritage links.
 
 ## History
 Records in Leshan City document Former Site of the First Controlled Nuclear Fusion Experimental Facility and Shizhong District history.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Mumen Conference is a 1933 landmark in Wangcang County, Guangyuan City, Sichuan Province. Former Site of Mumen Conference is associated with Revolutionary Site in Wangcang County. Former Site of Mumen Conference joined the national list in 2019 near Guangyuan City.
+Former Site of Mumen Conference represents Revolutionary Site heritage in Wangcang County, Guangyuan City. Former Site of Mumen Conference is associated with Revolutionary Site in Wangcang County. Former Site of Mumen Conference joined the national list in 2019 near Guangyuan City. Former Site of Mumen Conference and Guangyuan City heritage groups share Revolutionary Site links.
 
 ## History
 Former Site of Mumen Conference in Wangcang County spans the 1933 era. Local records place Former Site of Mumen Conference within Wangcang County history.

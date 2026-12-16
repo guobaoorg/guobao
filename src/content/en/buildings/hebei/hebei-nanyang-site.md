@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Nanyang Site is a Zhou site in Rongcheng County, Baoding City, Hebei Province. Nanyang Site is associated with Regional Culture in Rongcheng County. Nanyang Site joined the national list in 2006 near Baoding City. Records for Nanyang Site place it in Rongcheng County, Baoding City.
+Nanyang Site represents Regional Culture heritage in Rongcheng County, Baoding City. Nanyang Site is associated with Regional Culture in Rongcheng County. Nanyang Site joined the national list in 2006 near Baoding City. Records for Nanyang Site place it in Rongcheng County, Baoding City.
 
 ## History
-Nanyang Site has Zhou origins in Baoding City. Nanyang Site keeps Regional Culture traditions near Baoding City. Nanyang Site lies within Hebei Province at 39.0509 N, 115.8965 E.
+Nanyang Site has Zhou origins in Baoding City. Nanyang Site keeps Regional Culture traditions near Baoding City. Nanyang Site belongs to the Zhou site heritage of Hebei Province.
 
 ## Architecture
 Nanyang Site in Rongcheng County shows site form from the Zhou era. Nanyang Site reflects Zhou craft in Baoding City and Rongcheng County. Nanyang Site is recorded as Zhou site in Rongcheng County.

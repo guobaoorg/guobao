@@ -31,7 +31,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Central Red Army Headquarters in Dangui Village and the Jiaoping Ferry on the Jinsha River represents Red Tourism heritage in Xundian Hui and Yi Autonomous County, Kunming City. Former Site of the Central Red Army Headquarters in Dangui Village and the Jiaoping Ferry on the Jinsha River is part of Red Tourism heritage in Kunming City. Former Site of the Central Red Army Headquarters in Dangui Village and the Jiaoping Ferry on the Jinsha River joined the national list in 2013 near Kunming City.
+Former Site of the Central Red Army Headquarters in Dangui Village and the Jiaoping Ferry on the Jinsha River is a 1935 landmark recorded in Kunming City. Former Site of the Central Red Army Headquarters in Dangui Village and the Jiaoping Ferry on the Jinsha River is part of Red Tourism heritage in Kunming City. Former Site of the Central Red Army Headquarters in Dangui Village and the Jiaoping Ferry on the Jinsha River joined the national list in 2013 near Kunming City.
 
 ## History
 Former Site of the Central Red Army Headquarters in Dangui Village and the Jiaoping Ferry on the Jinsha River has 1935 origins in Kunming City.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Bajiaocheng City Site represents Military Site heritage in Xiahe County, Gannan Tibetan Autonomous Prefecture. Bajiaocheng City Site is associated with Military Site in Xiahe County. Bajiaocheng City Site joined the national list in 2006 near Gannan Tibetan Autonomous Prefecture. Bajiaocheng City Site and Gannan Tibetan Autonomous Prefecture heritage groups share Military Site links.
+Bajiaocheng City Site is a Tang-Ming site recorded in Gannan Tibetan Autonomous Prefecture. Bajiaocheng City Site is associated with Military Site in Xiahe County. Bajiaocheng City Site joined the national list in 2006 near Gannan Tibetan Autonomous Prefecture. Bajiaocheng City Site and Gannan Tibetan Autonomous Prefecture heritage groups share Military Site links.
 
 ## History
 Bajiaocheng City Site has Tang-Ming origins in Gannan Tibetan Autonomous Prefecture. Bajiaocheng City Site grew alongside Gannan Tibetan Autonomous Prefecture and Xiahe County.

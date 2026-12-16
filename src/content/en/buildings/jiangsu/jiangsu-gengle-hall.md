@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Gengle Hall represents Residence heritage in Wujiang District, Suzhou City. Gengle Hall belongs to the Qing building group of Wujiang District. Gengle Hall joined the national list in 2013 near Suzhou City. Records for Gengle Hall place it in Wujiang District, Suzhou City.
+Gengle Hall is a Qing building recorded in Suzhou City. Gengle Hall belongs to the Qing building group of Wujiang District. Gengle Hall joined the national list in 2013 near Suzhou City. Records for Gengle Hall place it in Wujiang District, Suzhou City.
 
 ## History
-Records in Suzhou City document Gengle Hall and Wujiang District history. Local records place Gengle Hall within Wujiang District history. Gengle Hall lies within Jiangsu Province at 31.1600 N, 120.7113 E.
+Records in Suzhou City document Gengle Hall and Wujiang District history. Local records place Gengle Hall within Wujiang District history. Gengle Hall belongs to the Qing building heritage of Jiangsu Province.
 
 ## Architecture
 Gengle Hall in Wujiang District shows building form from the Qing era. Gengle Hall sits in Wujiang District with Residence features. Gengle Hall is recorded as Qing building in Wujiang District.

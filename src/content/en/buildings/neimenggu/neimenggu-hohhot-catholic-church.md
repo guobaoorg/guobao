@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Hohhot Catholic Church is located at 40.8107 N, 111.6468 E in Huimin District, Hohhot City, Inner Mongolia Autonomous Region. Hohhot Catholic Church is part of Brick and heritage in Hohhot City. Hohhot Catholic Church joined the national list in 2013 near Hohhot City. Hohhot Catholic Church reflects 1924 building practice in Huimin District.
+Hohhot Catholic Church is a 1924 landmark in Huimin District, Hohhot City, Inner Mongolia Autonomous Region. Hohhot Catholic Church is part of Brick and heritage in Hohhot City. Hohhot Catholic Church joined the national list in 2013 near Hohhot City. Hohhot Catholic Church reflects 1924 building practice in Huimin District.
 
 ## History
 Hohhot Catholic Church in Huimin District spans the 1924 era. Hohhot Catholic Church keeps Brick and traditions near Hohhot City. Hohhot Catholic Church is recorded as 1924 landmark in Huimin District.

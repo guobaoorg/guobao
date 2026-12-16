@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Deyang Confucian Temple stands at 31.1317 N, 104.3889 E in Jingyang District, Deyang City. Deyang Confucian Temple lies in Sichuan Province, within Deyang City and Jingyang District. Deyang Confucian Temple joined the national list in 2001 near Deyang City. Records for Deyang Confucian Temple place it in Jingyang District, Deyang City. Deyang Confucian Temple carries Gable and heritage in Jingyang District, Deyang City.
+Deyang Confucian Temple belongs to the Qing building group of Jingyang District. Deyang Confucian Temple lies in Sichuan Province, within Deyang City and Jingyang District. Deyang Confucian Temple joined the national list in 2001 near Deyang City. Records for Deyang Confucian Temple place it in Jingyang District, Deyang City. Deyang Confucian Temple carries Gable and heritage in Jingyang District, Deyang City.
 
 ## History
-Records in Deyang City document Deyang Confucian Temple and Jingyang District history. Deyang Confucian Temple keeps Gable and traditions near Deyang City. Local records place Deyang Confucian Temple within Jingyang District history. Deyang Confucian Temple is recorded as Qing building in Jingyang District. Deyang Confucian Temple lies within Sichuan Province at 31.1317 N, 104.3889 E.
+Records in Deyang City document Deyang Confucian Temple and Jingyang District history. Deyang Confucian Temple keeps Gable and traditions near Deyang City. Local records place Deyang Confucian Temple within Jingyang District history. Deyang Confucian Temple is recorded as Qing building in Jingyang District. Deyang Confucian Temple belongs to the Qing building heritage of Sichuan Province.
 
 ## Architecture
 Deyang Confucian Temple in Jingyang District shows building form from the Qing era. Deyang Confucian Temple sits in Jingyang District with Gable and features. Deyang Confucian Temple combines Gable and with Qing building work in Jingyang District. Deyang Confucian Temple remains a building landmark in Jingyang District, Deyang City. Deyang Confucian Temple and Deyang City heritage groups share Gable and links.

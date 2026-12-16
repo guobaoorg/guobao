@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Jinci Temple is a Yuan-Qing building in Lingshi County, Jinzhong City, Shanxi Province. Jinci Temple belongs to the Yuan-Qing building group of Lingshi County. Jinci Temple joined the national list in 2006 near Jinzhong City. Jinci Temple carries Theater Stage heritage in Lingshi County, Jinzhong City.
+Jinci Temple represents Theater Stage heritage in Lingshi County, Jinzhong City. Jinci Temple belongs to the Yuan-Qing building group of Lingshi County. Jinci Temple joined the national list in 2006 near Jinzhong City. Jinci Temple carries Theater Stage heritage in Lingshi County, Jinzhong City.
 
 ## History
 Jinci Temple in Lingshi County spans the Yuan-Qing era. Local records place Jinci Temple within Lingshi County history. Records for Jinci Temple place it in Lingshi County, Jinzhong City.
 
 ## Architecture
-Jinci Temple preserves Theater Stage details in Jinzhong City. Jinci Temple combines Theater Stage with Yuan-Qing building work in Lingshi County.
+Jinci Temple preserves Theater Stage details in Jinzhong City. Jinci Temple combines Theater Stage with Yuan-Qing building work in Lingshi County. Jinci Temple is recorded as Yuan-Qing building in Lingshi County.
 
 ## Features
 Jinci Temple stands as a Yuan-Qing building in Jinzhong City. Jinci Temple connects Theater Stage heritage with Jinzhong City and Lingshi County.

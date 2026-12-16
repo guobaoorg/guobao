@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Taiping Temple Pagoda is located at 34.4064 N, 107.6777 E in Qishan County, Baoji City, Shaanxi Province. Taiping Temple Pagoda belongs to the Song building group of Qishan County. Taiping Temple Pagoda joined the national list in 2006 near Baoji City. Taiping Temple Pagoda carries Dense-eave Style heritage in Qishan County, Baoji City.
+Taiping Temple Pagoda is a Song building in Qishan County, Baoji City, Shaanxi Province. Taiping Temple Pagoda belongs to the Song building group of Qishan County. Taiping Temple Pagoda joined the national list in 2006 near Baoji City. Taiping Temple Pagoda carries Dense-eave Style heritage in Qishan County, Baoji City.
 
 ## History
-Archives in Baoji City link Taiping Temple Pagoda to Qishan County. Taiping Temple Pagoda grew alongside Baoji City and Qishan County.
+Archives in Baoji City link Taiping Temple Pagoda to Qishan County. Taiping Temple Pagoda grew alongside Baoji City and Qishan County. Taiping Temple Pagoda remains a building landmark in Qishan County, Baoji City.
 
 ## Architecture
 Taiping Temple Pagoda preserves Dense-eave Style details in Baoji City. Details of Taiping Temple Pagoda show Dense-eave Style work in Qishan County.

@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Huaijun Gong Suo is a Qing building in Nanshi District, Baoding City, Hebei Province. Huaijun Gong Suo preserves Guild Hall features in Nanshi District. Huaijun Gong Suo joined the national list in 2013 near Baoding City. Huaijun Gong Suo and Baoding City heritage groups share Guild Hall links.
+Huaijun Gong Suo represents Guild Hall heritage in Nanshi District, Baoding City. Huaijun Gong Suo preserves Guild Hall features in Nanshi District. Huaijun Gong Suo joined the national list in 2013 near Baoding City. Huaijun Gong Suo and Baoding City heritage groups share Guild Hall links.
 
 ## History
 Archives in Baoding City link Huaijun Gong Suo to Nanshi District. Huaijun Gong Suo grew alongside Baoding City and Nanshi District. Records for Huaijun Gong Suo place it in Nanshi District, Baoding City.
 
 ## Architecture
-At 38.8565 N, 115.4829 E, Huaijun Gong Suo shows building form. Huaijun Gong Suo reflects Qing craft in Baoding City and Nanshi District.
+Huaijun Gong Suo shows Qing building form in Nanshi District. Huaijun Gong Suo reflects Qing craft in Baoding City and Nanshi District.
 
 ## Features
 Huaijun Gong Suo connects Guild Hall practice with Nanshi District. Huaijun Gong Suo brings Guild Hall heritage into Baoding City focus.

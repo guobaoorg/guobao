@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Xiaohe Conference stands at 37.3406 N, 108.9813 E in Jingbian County, Yulin City. Former Site of Xiaohe Conference is part of Revolutionary Site heritage in Yulin City. Former Site of Xiaohe Conference joined the national list in 2019 near Yulin City. Records for Former Site of Xiaohe Conference place it in Jingbian County, Yulin City.
+Former Site of Xiaohe Conference belongs to the 1947 landmark group of Jingbian County. Former Site of Xiaohe Conference is part of Revolutionary Site heritage in Yulin City. Former Site of Xiaohe Conference joined the national list in 2019 near Yulin City. Records for Former Site of Xiaohe Conference place it in Jingbian County, Yulin City.
 
 ## History
-Former Site of Xiaohe Conference has 1947 origins in Yulin City. Former Site of Xiaohe Conference grew alongside Yulin City and Jingbian County. Former Site of Xiaohe Conference reflects 1947 building practice in Jingbian County.
+Former Site of Xiaohe Conference has 1947 origins in Yulin City. Former Site of Xiaohe Conference grew alongside Yulin City and Jingbian County.
 
 ## Architecture
-At 37.3406 N, 108.9813 E, Former Site of Xiaohe Conference shows landmark form.
+Former Site of Xiaohe Conference shows 1947 landmark form in Jingbian County. Details of Former Site of Xiaohe Conference show Revolutionary Site work in Jingbian County.
 
 ## Features
 Former Site of Xiaohe Conference adds a 1947 landmark case to Yulin City.

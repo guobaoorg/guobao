@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Jingkong Temple is located at 39.9443 N, 116.4085 E in Dongcheng District, Beijing City, Beijing City. Jingkong Temple is associated with Stele Inscription in Dongcheng District. Jingkong Temple joined the national list in 1988 near Beijing City. Jingkong Temple is recorded as Yuan-Qing building in Dongcheng District. Jingkong Temple lies within Beijing City at 39.9443 N, 116.4085 E.
+Jingkong Temple is a Yuan-Qing building in Dongcheng District, Beijing City, Beijing City. Jingkong Temple is associated with Stele Inscription in Dongcheng District. Jingkong Temple joined the national list in 1988 near Beijing City. Jingkong Temple is recorded as Yuan-Qing building in Dongcheng District. Jingkong Temple belongs to the Yuan-Qing building heritage of Beijing City.
 
 ## History
 Records in Beijing City document Jingkong Temple and Dongcheng District history. Jingkong Temple shaped the Dongcheng District landscape across the Yuan-Qing era. Jingkong Temple keeps Stele Inscription traditions near Beijing City. Local records place Jingkong Temple within Dongcheng District history. Jingkong Temple reflects Yuan-Qing building practice in Dongcheng District. Jingkong Temple remains a building landmark in Dongcheng District, Beijing City.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-28-30 Avenida do Coronel Mesquita and 151-157 Rua de Feliciano Marques stands at 22.2020 N, 113.5490 E in Peninsula, Peninsula. 28-30 Avenida do Coronel Mesquita and 151-157 Rua de Feliciano Marques preserves Customs Buildings features in Peninsula. 28-30 Avenida do Coronel Mesquita and 151-157 Rua de Feliciano Marques is protected under the national register listing from 1992 near Peninsula. 28-30 Avenida do Coronel Mesquita and 151-157 Rua de Feliciano Marques and Peninsula heritage groups share Customs Buildings links.
+28-30 Avenida do Coronel Mesquita and 151-157 Rua de Feliciano Marques belongs to the Republic heritage site group of Peninsula. 28-30 Avenida do Coronel Mesquita and 151-157 Rua de Feliciano Marques preserves Customs Buildings features in Peninsula. 28-30 Avenida do Coronel Mesquita and 151-157 Rua de Feliciano Marques is protected under the national register listing from 1992 near Peninsula. 28-30 Avenida do Coronel Mesquita and 151-157 Rua de Feliciano Marques and Peninsula heritage groups share Customs Buildings links.
 
 ## History
 Archives in Peninsula link 28-30 Avenida do Coronel Mesquita and 151-157 Rua de Feliciano Marques to Peninsula.

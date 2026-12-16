@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wubao Tomb Group is a Bronze tomb in Hami City, Hami Region, Xinjiang Uygur Autonomous Region. Wubao Tomb Group belongs to the Bronze tomb group of Hami City. Wubao Tomb Group joined the national list in 2006 near Hami Region. Wubao Tomb Group is recorded as Bronze tomb in Hami City.
+Wubao Tomb Group represents Mummies heritage in Hami City, Hami Region. Wubao Tomb Group belongs to the Bronze tomb group of Hami City. Wubao Tomb Group joined the national list in 2006 near Hami Region. Wubao Tomb Group is recorded as Bronze tomb in Hami City.
 
 ## History
 Wubao Tomb Group reflects Bronze life in Hami City. Wubao Tomb Group grew alongside Hami Region and Hami City. Records for Wubao Tomb Group place it in Hami City, Hami Region.

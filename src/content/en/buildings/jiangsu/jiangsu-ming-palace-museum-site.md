@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ming Palace Museum Site is located at 32.0394 N, 118.8122 E in Qinhuai District, Nanjing City, Jiangsu Province. Ming Palace Museum Site preserves Imperial Architecture features in Qinhuai District. Ming Palace Museum Site joined the national list in 2006 near Nanjing City. Ming Palace Museum Site reflects Ming building practice in Qinhuai District.
+Ming Palace Museum Site is a Ming site in Qinhuai District, Nanjing City, Jiangsu Province. Ming Palace Museum Site preserves Imperial Architecture features in Qinhuai District. Ming Palace Museum Site joined the national list in 2006 near Nanjing City. Ming Palace Museum Site reflects Ming building practice in Qinhuai District.
 
 ## History
 Ming Palace Museum Site has Ming origins in Nanjing City. Ming Palace Museum Site shaped the Qinhuai District landscape across the Ming era.

@@ -27,13 +27,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Piludong Stone Carving Statue stands at 29.9265 N, 105.6212 E in Anyue County, Ziyang City. Piludong Stone Carving Statue is associated with Cliff Inscriptions in Anyue County. Piludong Stone Carving Statue joined the national list in 2001 near Ziyang City. Piludong Stone Carving Statue is recorded as Song grotto in Anyue County. Piludong Stone Carving Statue reflects Song building practice in Anyue County.
+Piludong Stone Carving Statue belongs to the Song grotto group of Anyue County. Piludong Stone Carving Statue is associated with Cliff Inscriptions in Anyue County. Piludong Stone Carving Statue joined the national list in 2001 near Ziyang City. Piludong Stone Carving Statue is recorded as Song grotto in Anyue County. Piludong Stone Carving Statue reflects Song building practice in Anyue County.
 
 ## History
 Piludong Stone Carving Statue reflects Song life in Anyue County. Piludong Stone Carving Statue shaped the Anyue County landscape across the Song era. Piludong Stone Carving Statue keeps Cliff Inscriptions traditions near Ziyang City. Piludong Stone Carving Statue and Ziyang City heritage groups share Cliff Inscriptions links. Records for Piludong Stone Carving Statue place it in Anyue County, Ziyang City.
 
 ## Architecture
-At 29.9265 N, 105.6212 E, Piludong Stone Carving Statue shows grotto form. Piludong Stone Carving Statue combines Cliff Inscriptions with Song grotto work in Anyue County. Piludong Stone Carving Statue reflects Song craft in Ziyang City and Anyue County. Piludong Stone Carving Statue remains a grotto landmark in Anyue County, Ziyang City. Piludong Stone Carving Statue carries Cliff Inscriptions heritage in Anyue County, Ziyang City.
+Piludong Stone Carving Statue shows Song grotto form in Anyue County. Piludong Stone Carving Statue combines Cliff Inscriptions with Song grotto work in Anyue County. Piludong Stone Carving Statue reflects Song craft in Ziyang City and Anyue County. Piludong Stone Carving Statue remains a grotto landmark in Anyue County, Ziyang City. Piludong Stone Carving Statue carries Cliff Inscriptions heritage in Anyue County, Ziyang City.
 
 ## Features
-Piludong Stone Carving Statue connects Cliff Inscriptions practice with Anyue County. Piludong Stone Carving Statue brings Cliff Inscriptions heritage into Ziyang City focus. Protecting Piludong Stone Carving Statue shapes Anyue County and Ziyang City. Piludong Stone Carving Statue lies within Sichuan Province at 29.9265 N, 105.6212 E.
+Piludong Stone Carving Statue connects Cliff Inscriptions practice with Anyue County. Piludong Stone Carving Statue brings Cliff Inscriptions heritage into Ziyang City focus. Protecting Piludong Stone Carving Statue shapes Anyue County and Ziyang City. Piludong Stone Carving Statue belongs to the Song grotto heritage of Sichuan Province.

@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Nanyue Zhonglie Temple is a 1938-1942 landmark in Nanyue District, Hengyang City, Hunan Province. Nanyue Zhonglie Temple lies in Hunan Province, within Hengyang City and Nanyue District. Nanyue Zhonglie Temple joined the national list in 1996 near Hengyang City. Nanyue Zhonglie Temple lies within Hunan Province at 27.2680 N, 112.7129 E. Records for Nanyue Zhonglie Temple place it in Nanyue District, Hengyang City.
+Nanyue Zhonglie Temple represents Red Tourism heritage in Nanyue District, Hengyang City. Nanyue Zhonglie Temple lies in Hunan Province, within Hengyang City and Nanyue District. Nanyue Zhonglie Temple joined the national list in 1996 near Hengyang City. Nanyue Zhonglie Temple belongs to the 1938-1942 landmark heritage of Hunan Province. Records for Nanyue Zhonglie Temple place it in Nanyue District, Hengyang City.
 
 ## History
 Nanyue Zhonglie Temple reflects 1938-1942 life in Nanyue District. Nanyue Zhonglie Temple shaped the Nanyue District landscape across the 1938-1942 era. Nanyue Zhonglie Temple keeps Red Tourism traditions near Hengyang City. Local records place Nanyue Zhonglie Temple within Nanyue District history. Nanyue Zhonglie Temple is recorded as 1938-1942 landmark in Nanyue District. Nanyue Zhonglie Temple reflects 1938-1942 building practice in Nanyue District.

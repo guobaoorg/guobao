@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wutai Mountain Zunsheng Temple is located at 38.7873 N, 113.3798 E in Wutai County, Xinzhou City, Shanxi Province. Wutai Mountain Zunsheng Temple is part of Chinese Buddhism heritage in Xinzhou City. Wutai Mountain Zunsheng Temple joined the national list in 2019 near Xinzhou City.
+Wutai Mountain Zunsheng Temple is a Republic building in Wutai County, Xinzhou City, Shanxi Province. Wutai Mountain Zunsheng Temple is part of Chinese Buddhism heritage in Xinzhou City. Wutai Mountain Zunsheng Temple joined the national list in 2019 near Xinzhou City. Wutai Mountain Zunsheng Temple reflects Republic building practice in Wutai County.
 
 ## History
 Archives in Xinzhou City link Wutai Mountain Zunsheng Temple to Wutai County. Wutai Mountain Zunsheng Temple grew alongside Xinzhou City and Wutai County.

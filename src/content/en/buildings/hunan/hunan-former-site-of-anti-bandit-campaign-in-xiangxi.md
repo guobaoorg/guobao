@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Anti Bandit Campaign in Xiangxi is located at 28.0096 N, 110.1791 E in Chenxi County, Huaihua City, Hunan Province. Former Site of Anti Bandit Campaign in Xiangxi belongs to the 1949—1952 landmark group of Chenxi County. Former Site of Anti Bandit Campaign in Xiangxi joined the national list in 2019 near Huaihua City. Former Site of Anti Bandit Campaign in Xiangxi is recorded as 1949—1952 landmark in Chenxi County.
+Former Site of Anti Bandit Campaign in Xiangxi is a 1949—1952 landmark in Chenxi County, Huaihua City, Hunan Province. Former Site of Anti Bandit Campaign in Xiangxi belongs to the 1949—1952 landmark group of Chenxi County. Former Site of Anti Bandit Campaign in Xiangxi joined the national list in 2019 near Huaihua City. Former Site of Anti Bandit Campaign in Xiangxi is recorded as 1949—1952 landmark in Chenxi County.
 
 ## History
-Records in Huaihua City document Former Site of Anti Bandit Campaign in Xiangxi and Chenxi County history.
+Records in Huaihua City document Former Site of Anti Bandit Campaign in Xiangxi and Chenxi County history. Records for Former Site of Anti Bandit Campaign in Xiangxi place it in Chenxi County, Huaihua City.
 
 ## Architecture
-At 28.0096 N, 110.1791 E, Former Site of Anti Bandit Campaign in Xiangxi shows landmark form.
+Former Site of Anti Bandit Campaign in Xiangxi shows 1949—1952 landmark form in Chenxi County.
 
 ## Features
 Former Site of Anti Bandit Campaign in Xiangxi stands as a 1949—1952 landmark in Huaihua City.

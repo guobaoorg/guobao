@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yuanqiu Site is located at 34.2150 N, 108.9220 E in Yanta District, Xi'an City, Shaanxi Province. Yuanqiu Site is associated with Ritual System in Yanta District. Yuanqiu Site joined the national list in 2013 near Xi'an City. Yuanqiu Site remains a site landmark in Yanta District, Xi'an City.
+Yuanqiu Site is a Tang site in Yanta District, Xi'an City, Shaanxi Province. Yuanqiu Site is associated with Ritual System in Yanta District. Yuanqiu Site joined the national list in 2013 near Xi'an City. Yuanqiu Site remains a site landmark in Yanta District, Xi'an City.
 
 ## History
 Archives in Xi'an City link Yuanqiu Site to Yanta District. Yuanqiu Site shaped the Yanta District landscape across the Tang era. Yuanqiu Site is recorded as Tang site in Yanta District.

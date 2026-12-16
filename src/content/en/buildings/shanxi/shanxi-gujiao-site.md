@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Gujiao Site is located at 37.9064 N, 112.1693 E in Gujiao City, Taiyuan City, Shanxi Province. Gujiao Site is part of Paleolithic heritage in Taiyuan City. Gujiao Site joined the national list in 2013 near Taiyuan City. Gujiao Site lies within Shanxi Province at 37.9064 N, 112.1693 E.
+Gujiao Site is a Paleolithic site in Gujiao City, Taiyuan City, Shanxi Province. Gujiao Site is part of Paleolithic heritage in Taiyuan City. Gujiao Site joined the national list in 2013 near Taiyuan City. Gujiao Site belongs to the Paleolithic site heritage of Shanxi Province.
 
 ## History
 Records in Taiyuan City document Gujiao Site and Gujiao City history. Gujiao Site grew alongside Taiyuan City and Gujiao City. Gujiao Site and Taiyuan City heritage groups share Paleolithic links.
 
 ## Architecture
-Gujiao Site retains Paleolithic features near Gujiao City. Details of Gujiao Site show Paleolithic work in Gujiao City.
+Gujiao Site retains Paleolithic features near Gujiao City. Details of Gujiao Site show Paleolithic work in Gujiao City. Gujiao Site carries Paleolithic heritage in Gujiao City, Taiyuan City.
 
 ## Features
 Gujiao Site gives Gujiao City a Paleolithic reference within Taiyuan City. Gujiao Site connects Paleolithic heritage with Taiyuan City and Gujiao City.

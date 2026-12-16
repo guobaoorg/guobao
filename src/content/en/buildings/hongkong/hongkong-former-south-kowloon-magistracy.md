@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former South Kowloon Magistracy is a 1863 heritage site in Youjianwang District, Youjianwang District, Hong Kong Special Administrative Region. Former South Kowloon Magistracy is associated with Military in Youjianwang District. Former South Kowloon Magistracy is protected under the national register listing from 2009 near Youjianwang District. Former South Kowloon Magistracy lies within Hong Kong Special Administrative Region at 22.3311 N, 114.1547 E.
+Former South Kowloon Magistracy represents Military heritage in Youjianwang District, Youjianwang District. Former South Kowloon Magistracy is associated with Military in Youjianwang District. Former South Kowloon Magistracy is protected under the national register listing from 2009 near Youjianwang District. Former South Kowloon Magistracy belongs to the 1863 heritage site heritage of Hong Kong Special Administrative Region.
 
 ## History
 Records in Youjianwang District document Former South Kowloon Magistracy and Youjianwang District history. Former South Kowloon Magistracy carries Military heritage in Youjianwang District, Youjianwang District.

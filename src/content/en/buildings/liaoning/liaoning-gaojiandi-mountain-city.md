@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Gaojiandi Mountain City represents Military Site heritage in Huanren Manchu Autonomous County, Benxi City. Gaojiandi Mountain City is part of Military Site heritage in Benxi City. Gaojiandi Mountain City joined the national list in 2013 near Benxi City. Gaojiandi Mountain City remains a site landmark in Huanren Manchu Autonomous County, Benxi City.
+Gaojiandi Mountain City is a Han-Tang site recorded in Benxi City. Gaojiandi Mountain City is part of Military Site heritage in Benxi City. Gaojiandi Mountain City joined the national list in 2013 near Benxi City. Gaojiandi Mountain City remains a site landmark in Huanren Manchu Autonomous County, Benxi City.
 
 ## History
 Archives in Benxi City link Gaojiandi Mountain City to Huanren Manchu Autonomous County. Records for Gaojiandi Mountain City place it in Huanren Manchu Autonomous County, Benxi City.

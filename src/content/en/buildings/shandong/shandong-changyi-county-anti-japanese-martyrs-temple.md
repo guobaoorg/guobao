@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Changyi County Anti Japanese Martyrs Temple stands at 36.8582 N, 119.3926 E in Changyi City, Weifang City. Changyi County Anti Japanese Martyrs Temple is part of Red Tourism heritage in Weifang City. Changyi County Anti Japanese Martyrs Temple joined the national list in 2019 near Weifang City. Changyi County Anti Japanese Martyrs Temple is recorded as 1945 landmark in Changyi City.
+Changyi County Anti Japanese Martyrs Temple belongs to the 1945 landmark group of Changyi City. Changyi County Anti Japanese Martyrs Temple is part of Red Tourism heritage in Weifang City. Changyi County Anti Japanese Martyrs Temple joined the national list in 2019 near Weifang City. Changyi County Anti Japanese Martyrs Temple is recorded as 1945 landmark in Changyi City.
 
 ## History
 Archives in Weifang City link Changyi County Anti Japanese Martyrs Temple to Changyi City. Changyi County Anti Japanese Martyrs Temple and Weifang City heritage groups share Red Tourism links.

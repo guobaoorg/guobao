@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Yuefei Temple in Zhuxian Town (including Guandi Temple) is a Ming-Qing building in Kaifeng County, Kaifeng City, Henan Province. Yuefei Temple in Zhuxian Town (including Guandi Temple) lies in Henan Province, within Kaifeng City and Kaifeng County. Yuefei Temple in Zhuxian Town (including Guandi Temple) joined the national list in 2013 near Kaifeng City. Yuefei Temple in Zhuxian Town (including Guandi Temple) remains a building landmark in Kaifeng County, Kaifeng City.
+Yuefei Temple in Zhuxian Town (including Guandi Temple) represents Ancestral Hall heritage in Kaifeng County, Kaifeng City. Yuefei Temple in Zhuxian Town (including Guandi Temple) lies in Henan Province, within Kaifeng City and Kaifeng County. Yuefei Temple in Zhuxian Town (including Guandi Temple) joined the national list in 2013 near Kaifeng City. Yuefei Temple in Zhuxian Town (including Guandi Temple) remains a building landmark in Kaifeng County, Kaifeng City.
 
 ## History
-Yuefei Temple in Zhuxian Town (including Guandi Temple) in Kaifeng County spans the Ming-Qing era.
+Yuefei Temple in Zhuxian Town (including Guandi Temple) in Kaifeng County spans the Ming-Qing era. Yuefei Temple in Zhuxian Town (including Guandi Temple) is recorded as Ming-Qing building in Kaifeng County.
 
 ## Architecture
 Yuefei Temple in Zhuxian Town (including Guandi Temple) in Kaifeng County shows building form from the Ming-Qing era.

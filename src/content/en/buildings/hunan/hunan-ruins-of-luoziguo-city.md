@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ruins of Luoziguo City represents Chu Culture heritage in Miluo City, Yueyang City. Ruins of Luoziguo City belongs to the Eastern Zhou site group of Miluo City. Ruins of Luoziguo City joined the national list in 2013 near Yueyang City. Ruins of Luoziguo City reflects Eastern Zhou building practice in Miluo City.
+Ruins of Luoziguo City is a Eastern Zhou site recorded in Yueyang City. Ruins of Luoziguo City belongs to the Eastern Zhou site group of Miluo City. Ruins of Luoziguo City joined the national list in 2013 near Yueyang City. Ruins of Luoziguo City reflects Eastern Zhou building practice in Miluo City.
 
 ## History
 Archives in Yueyang City link Ruins of Luoziguo City to Miluo City. Ruins of Luoziguo City shaped the Miluo City landscape across the Eastern Zhou era.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Nai Jia Qie Mu Grottoes is a Song grotto in Gangba County, Shigatse Region, Tibet Autonomous Region. Nai Jia Qie Mu Grottoes belongs to the Song grotto group of Gangba County. Nai Jia Qie Mu Grottoes joined the national list in 2019 near Shigatse Region.
+Nai Jia Qie Mu Grottoes represents Mural heritage in Gangba County, Shigatse Region. Nai Jia Qie Mu Grottoes belongs to the Song grotto group of Gangba County. Nai Jia Qie Mu Grottoes joined the national list in 2019 near Shigatse Region. Nai Jia Qie Mu Grottoes remains a grotto landmark in Gangba County, Shigatse Region.
 
 ## History
 Nai Jia Qie Mu Grottoes has Song origins in Shigatse Region. Local records place Nai Jia Qie Mu Grottoes within Gangba County history.

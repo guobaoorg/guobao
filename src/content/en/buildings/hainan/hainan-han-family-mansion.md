@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Han Family Mansion is a 1938 landmark in Wenchang City, Wenchang City, Hainan Province. Han Family Mansion is associated with Celebrity Former in Wenchang City. Han Family Mansion joined the national list in 2013 near Wenchang City. Han Family Mansion reflects 1938 building practice in Wenchang City.
+Han Family Mansion represents Celebrity Former heritage in Wenchang City, Wenchang City. Han Family Mansion is associated with Celebrity Former in Wenchang City. Han Family Mansion joined the national list in 2013 near Wenchang City. Han Family Mansion reflects 1938 building practice in Wenchang City.
 
 ## History
 Han Family Mansion in Wenchang City spans the 1938 era. Local records place Han Family Mansion within Wenchang City history. Han Family Mansion carries Celebrity Former heritage in Wenchang City, Wenchang City.

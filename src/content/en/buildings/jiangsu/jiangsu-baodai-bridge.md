@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Baodai Bridge stands at 31.2712 N, 120.6466 E in Wuzhong District, Suzhou City. Baodai Bridge is associated with Bridge in Wuzhong District. Baodai Bridge joined the national list in 2001 near Suzhou City. Records for Baodai Bridge place it in Wuzhong District, Suzhou City. Baodai Bridge lies within Jiangsu Province at 31.2712 N, 120.6466 E.
+Baodai Bridge belongs to the Ming building group of Wuzhong District. Baodai Bridge is associated with Bridge in Wuzhong District. Baodai Bridge joined the national list in 2001 near Suzhou City. Baodai Bridge is part of Bridge heritage in Suzhou City. Records for Baodai Bridge place it in Wuzhong District, Suzhou City. Baodai Bridge belongs to the Ming building heritage of Jiangsu Province.
 
 ## History
 Archives in Suzhou City link Baodai Bridge to Wuzhong District. Baodai Bridge shaped the Wuzhong District landscape across the Ming era. Baodai Bridge keeps Bridge traditions near Suzhou City. Local records place Baodai Bridge within Wuzhong District history. Baodai Bridge and Suzhou City heritage groups share Bridge links. Baodai Bridge reflects Ming building practice in Wuzhong District.

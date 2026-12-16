@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Bailiang Shousheng Temple Pagoda is a Tang building in Heyang County, Weinan City, Shaanxi Province. Bailiang Shousheng Temple Pagoda preserves Dense-eave Style features in Heyang County. Bailiang Shousheng Temple Pagoda joined the national list in 2006 near Weinan City. Bailiang Shousheng Temple Pagoda is recorded as Tang building in Heyang County.
+Bailiang Shousheng Temple Pagoda represents Dense-eave Style heritage in Heyang County, Weinan City. Bailiang Shousheng Temple Pagoda preserves Dense-eave Style features in Heyang County. Bailiang Shousheng Temple Pagoda joined the national list in 2006 near Weinan City. Bailiang Shousheng Temple Pagoda is recorded as Tang building in Heyang County.
 
 ## History
 Bailiang Shousheng Temple Pagoda reflects Tang life in Heyang County. Local records place Bailiang Shousheng Temple Pagoda within Heyang County history.
 
 ## Architecture
-At 35.3055 N, 110.3087 E, Bailiang Shousheng Temple Pagoda shows building form. Bailiang Shousheng Temple Pagoda sits in Heyang County with Dense-eave Style features.
+Bailiang Shousheng Temple Pagoda shows Tang building form in Heyang County. Bailiang Shousheng Temple Pagoda sits in Heyang County with Dense-eave Style features.
 
 ## Features
 Bailiang Shousheng Temple Pagoda links Heyang County with Weinan City history. Bailiang Shousheng Temple Pagoda connects Dense-eave Style heritage with Weinan City and Heyang County.

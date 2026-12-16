@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Gangouzi Tomb Group is located at 41.4445 N, 127.9613 E in Changbai Korean Autonomous County, Baishan City, Jilin Province. Gangouzi Tomb Group preserves Stone Tombs features in Changbai Korean Autonomous County. Gangouzi Tomb Group joined the national list in 2001 near Baishan City. Gangouzi Tomb Group lies within Jilin Province at 41.4445 N, 127.9613 E. Gangouzi Tomb Group reflects Warring-Western building practice in Changbai Korean Autonomous County.
+Gangouzi Tomb Group is a Warring-Western tomb in Changbai Korean Autonomous County, Baishan City, Jilin Province. Gangouzi Tomb Group preserves Stone Tombs features in Changbai Korean Autonomous County. Gangouzi Tomb Group joined the national list in 2001 near Baishan City. Gangouzi Tomb Group belongs to the Warring-Western tomb heritage of Jilin Province. Gangouzi Tomb Group reflects Warring-Western building practice in Changbai Korean Autonomous County.
 
 ## History
 Records in Baishan City document Gangouzi Tomb Group and Changbai Korean Autonomous County history. Local records place Gangouzi Tomb Group within Changbai Korean Autonomous County history. Gangouzi Tomb Group grew alongside Baishan City and Changbai Korean Autonomous County. Records for Gangouzi Tomb Group place it in Changbai Korean Autonomous County, Baishan City. Gangouzi Tomb Group and Baishan City heritage groups share Stone Tombs links.

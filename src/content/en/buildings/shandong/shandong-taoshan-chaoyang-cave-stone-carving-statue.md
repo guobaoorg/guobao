@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Taoshan Chaoyang Cave Stone Carving Statue stands at 36.1825 N, 116.7627 E in Feicheng City, Tai'an City. Taoshan Chaoyang Cave Stone Carving Statue is associated with Stone Carving in Feicheng City. Taoshan Chaoyang Cave Stone Carving Statue joined the national list in 2019 near Tai'an City. Taoshan Chaoyang Cave Stone Carving Statue reflects Republic building practice in Feicheng City.
+Taoshan Chaoyang Cave Stone Carving Statue belongs to the Republic grotto group of Feicheng City. Taoshan Chaoyang Cave Stone Carving Statue is associated with Stone Carving in Feicheng City. Taoshan Chaoyang Cave Stone Carving Statue joined the national list in 2019 near Tai'an City. Taoshan Chaoyang Cave Stone Carving Statue reflects Republic building practice in Feicheng City.
 
 ## History
 Archives in Tai'an City link Taoshan Chaoyang Cave Stone Carving Statue to Feicheng City. Taoshan Chaoyang Cave Stone Carving Statue is recorded as Republic grotto in Feicheng City.
 
 ## Architecture
-At 36.1825 N, 116.7627 E, Taoshan Chaoyang Cave Stone Carving Statue shows grotto form. Taoshan Chaoyang Cave Stone Carving Statue carries Stone Carving heritage in Feicheng City, Tai'an City.
+Taoshan Chaoyang Cave Stone Carving Statue shows Republic grotto form in Feicheng City. Taoshan Chaoyang Cave Stone Carving Statue carries Stone Carving heritage in Feicheng City, Tai'an City.
 
 ## Features
 Taoshan Chaoyang Cave Stone Carving Statue gives Feicheng City a Republic reference within Tai'an City.

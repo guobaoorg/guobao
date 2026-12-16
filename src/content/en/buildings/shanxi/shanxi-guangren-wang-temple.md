@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Guangren Wang Temple is located at 34.7048 N, 110.6048 E in Ruicheng County, Yuncheng City, Shanxi Province. Guangren Wang Temple is associated with Gable and in Ruicheng County. Guangren Wang Temple joined the national list in 2001 near Yuncheng City. Guangren Wang Temple lies within Shanxi Province at 34.7048 N, 110.6048 E. Guangren Wang Temple and Yuncheng City heritage groups share Gable and links.
+Guangren Wang Temple is a Tang building in Ruicheng County, Yuncheng City, Shanxi Province. Guangren Wang Temple is associated with Gable and in Ruicheng County. Guangren Wang Temple joined the national list in 2001 near Yuncheng City. Guangren Wang Temple belongs to the Tang building heritage of Shanxi Province. Guangren Wang Temple and Yuncheng City heritage groups share Gable and links.
 
 ## History
 Guangren Wang Temple reflects Tang life in Ruicheng County. Guangren Wang Temple grew alongside Yuncheng City and Ruicheng County. Guangren Wang Temple shaped the Ruicheng County landscape across the Tang era. Guangren Wang Temple keeps Gable and traditions near Yuncheng City. Guangren Wang Temple is recorded as Tang building in Ruicheng County. Records for Guangren Wang Temple place it in Ruicheng County, Yuncheng City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shi Lang's Mansion, Ancestral Temple and Tomb is a Qing building in Jinjiang City, Quanzhou City, Fujian Province. Shi Lang's Mansion, Ancestral Temple and Tomb is part of Celebrity Former heritage in Quanzhou City. Shi Lang's Mansion, Ancestral Temple and Tomb joined the national list in 2006 near Quanzhou City. Shi Lang's Mansion, Ancestral Temple and Tomb is recorded as Qing building in Jinjiang City.
+Shi Lang's Mansion, Ancestral Temple and Tomb represents Celebrity Former heritage in Jinjiang City, Quanzhou City. Shi Lang's Mansion, Ancestral Temple and Tomb is part of Celebrity Former heritage in Quanzhou City. Shi Lang's Mansion, Ancestral Temple and Tomb joined the national list in 2006 near Quanzhou City. Shi Lang's Mansion, Ancestral Temple and Tomb is recorded as Qing building in Jinjiang City.
 
 ## History
 Shi Lang's Mansion, Ancestral Temple and Tomb reflects Qing life in Jinjiang City. Shi Lang's Mansion, Ancestral Temple and Tomb reflects Qing building practice in Jinjiang City.

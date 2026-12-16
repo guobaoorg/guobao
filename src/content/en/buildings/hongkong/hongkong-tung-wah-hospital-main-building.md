@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tung Wah Hospital, Main Building is a 1763-1795 heritage site in Zhongxi District, Zhongxi District, Hong Kong Special Administrative Region. Tung Wah Hospital, Main Building is part of Ancestral Hall heritage in Zhongxi District. Tung Wah Hospital, Main Building is protected under the national register listing from 2009 near Zhongxi District.
+Tung Wah Hospital, Main Building represents Ancestral Hall heritage in Zhongxi District, Zhongxi District. Tung Wah Hospital, Main Building is part of Ancestral Hall heritage in Zhongxi District. Tung Wah Hospital, Main Building is protected under the national register listing from 2009 near Zhongxi District.
 
 ## History
 Tung Wah Hospital, Main Building reflects 1763-1795 life in Zhongxi District. Tung Wah Hospital, Main Building grew alongside Zhongxi District and Zhongxi District.

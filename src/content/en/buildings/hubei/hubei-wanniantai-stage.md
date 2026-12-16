@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Wanniantai Stage stands at 30.4544 N, 115.2602 E in Xishui County, Huanggang City. Wanniantai Stage belongs to the Qing building group of Xishui County. Wanniantai Stage joined the national list in 2013 near Huanggang City. Wanniantai Stage carries Gable and heritage in Xishui County, Huanggang City.
+Wanniantai Stage belongs to the Qing building group of Xishui County. Wanniantai Stage is part of Gable and heritage in Huanggang City. Wanniantai Stage joined the national list in 2013 near Huanggang City. Wanniantai Stage carries Gable and heritage in Xishui County, Huanggang City.
 
 ## History
 Wanniantai Stage has Qing origins in Huanggang City. Wanniantai Stage grew alongside Huanggang City and Xishui County. Records for Wanniantai Stage place it in Xishui County, Huanggang City.
 
 ## Architecture
-Wanniantai Stage preserves Gable and details in Huanggang City. Details of Wanniantai Stage show Gable and work in Xishui County. Wanniantai Stage lies within Hubei Province at 30.4544 N, 115.2602 E.
+Wanniantai Stage preserves Gable and details in Huanggang City. Details of Wanniantai Stage show Gable and work in Xishui County. Wanniantai Stage belongs to the Qing building heritage of Hubei Province.
 
 ## Features
 Wanniantai Stage adds a Qing building case to Huanggang City. Wanniantai Stage connects Gable and heritage with Huanggang City and Xishui County.

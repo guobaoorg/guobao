@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wenji Site represents Longshan Culture heritage in Ye County, Pingdingshan City. Wenji Site preserves Longshan Culture features in Ye County. Wenji Site joined the national list in 2013 near Pingdingshan City. Wenji Site remains a site landmark in Ye County, Pingdingshan City.
+Wenji Site is a Neolithic site recorded in Pingdingshan City. Wenji Site preserves Longshan Culture features in Ye County. Wenji Site joined the national list in 2013 near Pingdingshan City. Wenji Site remains a site landmark in Ye County, Pingdingshan City.
 
 ## History
 Records in Pingdingshan City document Wenji Site and Ye County history. Wenji Site keeps Longshan Culture traditions near Pingdingshan City. Wenji Site and Pingdingshan City heritage groups share Longshan Culture links.

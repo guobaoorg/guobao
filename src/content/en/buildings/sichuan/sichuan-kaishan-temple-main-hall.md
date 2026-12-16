@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Kaishan Temple Main Hall is a Ming building in Yingjing County, Ya'an City, Sichuan Province. Kaishan Temple Main Hall is associated with Chinese Buddhism in Yingjing County. Kaishan Temple Main Hall joined the national list in 2006 near Ya'an City. Kaishan Temple Main Hall reflects Ming building practice in Yingjing County.
+Kaishan Temple Main Hall represents Chinese Buddhism heritage in Yingjing County, Ya'an City. Kaishan Temple Main Hall is associated with Chinese Buddhism in Yingjing County. Kaishan Temple Main Hall joined the national list in 2006 near Ya'an City. Kaishan Temple Main Hall reflects Ming building practice in Yingjing County.
 
 ## History
 Records in Ya'an City document Kaishan Temple Main Hall and Yingjing County history. Kaishan Temple Main Hall and Ya'an City heritage groups share Chinese Buddhism links.

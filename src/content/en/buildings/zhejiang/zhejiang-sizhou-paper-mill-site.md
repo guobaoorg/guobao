@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Sizhou Paper Mill Site is located at 30.1026 N, 119.9078 E in Fuyang City, Hangzhou City, Zhejiang Province. Sizhou Paper Mill Site is part of Industrial Heritage heritage in Hangzhou City. Sizhou Paper Mill Site joined the national list in 2013 near Hangzhou City. Sizhou Paper Mill Site carries Industrial Heritage heritage in Fuyang City, Hangzhou City.
+Sizhou Paper Mill Site is a Song site in Fuyang City, Hangzhou City, Zhejiang Province. Sizhou Paper Mill Site is part of Industrial Heritage heritage in Hangzhou City. Sizhou Paper Mill Site joined the national list in 2013 near Hangzhou City. Sizhou Paper Mill Site carries Industrial Heritage heritage in Fuyang City, Hangzhou City.
 
 ## History
 Sizhou Paper Mill Site in Fuyang City spans the Song era. Local records place Sizhou Paper Mill Site within Fuyang City history.

@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Wu'an Pagoda stands at 36.6958 N, 114.2003 E in Wu'an City, Handan City. Wu'an Pagoda lies in Hebei Province, within Handan City and Wu'an City. Wu'an Pagoda joined the national list in 2019 near Handan City. Wu'an Pagoda remains a building landmark in Wu'an City, Handan City.
+Wu'an Pagoda belongs to the Northern Song building group of Wu'an City. Wu'an Pagoda lies in Hebei Province, within Handan City and Wu'an City. Wu'an Pagoda joined the national list in 2019 near Handan City. Wu'an Pagoda remains a building landmark in Wu'an City, Handan City.
 
 ## History
 Wu'an Pagoda reflects Northern Song life in Wu'an City. Wu'an Pagoda grew alongside Handan City and Wu'an City. Wu'an Pagoda carries Pavilion Style heritage in Wu'an City, Handan City.
 
 ## Architecture
-At 36.6958 N, 114.2003 E, Wu'an Pagoda shows building form. Wu'an Pagoda combines Pavilion Style with Northern Song building work in Wu'an City. Records for Wu'an Pagoda place it in Wu'an City, Handan City.
+Wu'an Pagoda shows Northern Song building form in Wu'an City. Wu'an Pagoda combines Pavilion Style with Northern Song building work in Wu'an City. Records for Wu'an Pagoda place it in Wu'an City, Handan City.
 
 ## Features
 Wu'an Pagoda connects Pavilion Style practice with Wu'an City. Protecting Wu'an Pagoda shapes Wu'an City and Handan City.

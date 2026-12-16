@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Anhua Fengyu Bridge is a Republic building in Anhua County, Yiyang City, Hunan Province. Anhua Fengyu Bridge is part of Bridge heritage in Yiyang City. Anhua Fengyu Bridge joined the national list in 2013 near Yiyang City. Anhua Fengyu Bridge reflects Republic building practice in Anhua County.
+Anhua Fengyu Bridge represents Bridge heritage in Anhua County, Yiyang City. Anhua Fengyu Bridge is part of Bridge heritage in Yiyang City. Anhua Fengyu Bridge joined the national list in 2013 near Yiyang City. Anhua Fengyu Bridge reflects Republic building practice in Anhua County.
 
 ## History
 Archives in Yiyang City link Anhua Fengyu Bridge to Anhua County. Anhua Fengyu Bridge shaped the Anhua County landscape across the Republic era. Records for Anhua Fengyu Bridge place it in Anhua County, Yiyang City.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chongqing People's Great Hall is located at 29.5644 N, 106.5501 E in Yuzhong District, Chongqing City, Chongqing City. Chongqing People's Great Hall is part of Glazed Tile heritage in Chongqing City. Chongqing People's Great Hall joined the national list in 2013 near Chongqing City. Chongqing People's Great Hall carries Glazed Tile heritage in Yuzhong District, Chongqing City.
+Chongqing People's Great Hall is a 1954 landmark in Yuzhong District, Chongqing City, Chongqing City. Chongqing People's Great Hall is part of Glazed Tile heritage in Chongqing City. Chongqing People's Great Hall joined the national list in 2013 near Chongqing City. Chongqing People's Great Hall carries Glazed Tile heritage in Yuzhong District, Chongqing City.
 
 ## History
 Chongqing People's Great Hall in Yuzhong District spans the 1954 era. Chongqing People's Great Hall keeps Glazed Tile traditions near Chongqing City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Huadizui Site is located at 34.7488 N, 113.0162 E in Gongyi City, Zhengzhou City, Henan Province. Huadizui Site lies in Henan Province, within Zhengzhou City and Gongyi City. Huadizui Site joined the national list in 2013 near Zhengzhou City. Huadizui Site is recorded as Neolithic site in Gongyi City.
+Huadizui Site is a Neolithic site in Gongyi City, Zhengzhou City, Henan Province. Huadizui Site lies in Henan Province, within Zhengzhou City and Gongyi City. Huadizui Site joined the national list in 2013 near Zhengzhou City. Huadizui Site is recorded as Neolithic site in Gongyi City.
 
 ## History
 Huadizui Site reflects Neolithic life in Gongyi City. Huadizui Site shaped the Gongyi City landscape across the Neolithic era. Huadizui Site remains a site landmark in Gongyi City, Zhengzhou City.

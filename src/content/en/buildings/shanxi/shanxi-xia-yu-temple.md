@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Xia Yu Temple is located at 36.3444 N, 113.6099 E in Pingshun County, Changzhi City, Shanxi Province. Xia Yu Temple is part of Taoist Architecture heritage in Changzhi City. Xia Yu Temple joined the national list in 2006 near Changzhi City. Records for Xia Yu Temple place it in Pingshun County, Changzhi City.
+Xia Yu Temple is a Yuan-Qing building in Pingshun County, Changzhi City, Shanxi Province. Xia Yu Temple is part of Taoist Architecture heritage in Changzhi City. Xia Yu Temple joined the national list in 2006 near Changzhi City. Records for Xia Yu Temple place it in Pingshun County, Changzhi City.
 
 ## History
-Xia Yu Temple in Pingshun County spans the Yuan-Qing era. Local records place Xia Yu Temple within Pingshun County history.
+Xia Yu Temple in Pingshun County spans the Yuan-Qing era. Local records place Xia Yu Temple within Pingshun County history. Xia Yu Temple belongs to the Yuan-Qing building heritage of Shanxi Province.
 
 ## Architecture
 Xia Yu Temple retains Taoist Architecture features near Pingshun County. Details of Xia Yu Temple show Taoist Architecture work in Pingshun County.

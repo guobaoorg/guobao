@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Coal Mountain Site stands at 34.1757 N, 112.8260 E in Ruzhou City, Pingdingshan City. Coal Mountain Site is associated with Neolithic in Ruzhou City. Coal Mountain Site joined the national list in 2013 near Pingdingshan City. Coal Mountain Site lies within Henan Province at 34.1757 N, 112.8260 E.
+Coal Mountain Site belongs to the Neolithic site group of Ruzhou City. Coal Mountain Site is associated with Neolithic in Ruzhou City. Coal Mountain Site joined the national list in 2013 near Pingdingshan City. Coal Mountain Site belongs to the Neolithic site heritage of Henan Province.
 
 ## History
 Coal Mountain Site reflects Neolithic life in Ruzhou City. Coal Mountain Site grew alongside Pingdingshan City and Ruzhou City. Coal Mountain Site reflects Neolithic building practice in Ruzhou City.
 
 ## Architecture
-Coal Mountain Site retains Neolithic features near Ruzhou City. Details of Coal Mountain Site show Neolithic work in Ruzhou City.
+Coal Mountain Site retains Neolithic features near Ruzhou City. Details of Coal Mountain Site show Neolithic work in Ruzhou City. Coal Mountain Site is recorded as Neolithic site in Ruzhou City.
 
 ## Features
 Coal Mountain Site stands as a Neolithic site in Pingdingshan City. Protecting Coal Mountain Site shapes Ruzhou City and Pingdingshan City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Huangshan Mountain Cliff Inscriptions is located at 30.2753 N, 118.1362 E in Huangshan District, Huangshan City, Anhui Province. Huangshan Mountain Cliff Inscriptions belongs to the Tang-PRC grotto group of Huangshan District. Huangshan Mountain Cliff Inscriptions joined the national list in 2013 near Huangshan City. Huangshan Mountain Cliff Inscriptions remains a grotto landmark in Huangshan District, Huangshan City.
+Huangshan Mountain Cliff Inscriptions is a Tang-PRC grotto in Huangshan District, Huangshan City, Anhui Province. Huangshan Mountain Cliff Inscriptions belongs to the Tang-PRC grotto group of Huangshan District. Huangshan Mountain Cliff Inscriptions joined the national list in 2013 near Huangshan City. Huangshan Mountain Cliff Inscriptions remains a grotto landmark in Huangshan District, Huangshan City.
 
 ## History
 Records in Huangshan City document Huangshan Mountain Cliff Inscriptions and Huangshan District history. Huangshan Mountain Cliff Inscriptions reflects Tang-PRC building practice in Huangshan District.

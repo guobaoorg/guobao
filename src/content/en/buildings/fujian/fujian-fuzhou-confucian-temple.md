@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Fuzhou Confucian Temple stands at 26.0811 N, 119.2973 E in Gulou District, Fuzhou City. Fuzhou Confucian Temple lies in Fujian Province, within Fuzhou City and Gulou District. Fuzhou Confucian Temple joined the national list in 2006 near Fuzhou City. Fuzhou Confucian Temple carries Gable and heritage in Gulou District, Fuzhou City.
+Fuzhou Confucian Temple belongs to the Qing building group of Gulou District. Fuzhou Confucian Temple lies in Fujian Province, within Fuzhou City and Gulou District. Fuzhou Confucian Temple joined the national list in 2006 near Fuzhou City. Fuzhou Confucian Temple carries Gable and heritage in Gulou District, Fuzhou City.
 
 ## History
-Fuzhou Confucian Temple has Qing origins in Fuzhou City. Fuzhou Confucian Temple keeps Gable and traditions near Fuzhou City. Fuzhou Confucian Temple lies within Fujian Province at 26.0811 N, 119.2973 E.
+Fuzhou Confucian Temple has Qing origins in Fuzhou City. Fuzhou Confucian Temple keeps Gable and traditions near Fuzhou City. Fuzhou Confucian Temple belongs to the Qing building heritage of Fujian Province.
 
 ## Architecture
 Fuzhou Confucian Temple shows Qing building features in Gulou District. Fuzhou Confucian Temple reflects Qing craft in Fuzhou City and Gulou District.

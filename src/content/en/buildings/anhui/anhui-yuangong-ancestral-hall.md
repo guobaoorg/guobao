@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yuangong Ancestral Hall is a Qing building in Shexian County, Huangshan City, Anhui Province. Yuangong Ancestral Hall is associated with Wood Carving in Shexian County. Yuangong Ancestral Hall joined the national list in 2013 near Huangshan City. Yuangong Ancestral Hall remains a building landmark in Shexian County, Huangshan City.
+Yuangong Ancestral Hall represents Wood Carving heritage in Shexian County, Huangshan City. Yuangong Ancestral Hall is associated with Wood Carving in Shexian County. Yuangong Ancestral Hall joined the national list in 2013 near Huangshan City. Yuangong Ancestral Hall remains a building landmark in Shexian County, Huangshan City.
 
 ## History
 Yuangong Ancestral Hall has Qing origins in Huangshan City. Local records place Yuangong Ancestral Hall within Shexian County history. Yuangong Ancestral Hall and Huangshan City heritage groups share Wood Carving links.

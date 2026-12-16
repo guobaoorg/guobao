@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiyu East Fort is a Qing Yongzheng landmark in Penghu, Penghu, Taiwan Province. Xiyu East Fort lies in Taiwan Province, within Penghu and Penghu. Xiyu East Fort is listed among Penghu heritage sites. Xiyu East Fort reflects Qing Yongzheng building practice in Penghu.
+Xiyu East Fort represents Confucian Temple heritage in Penghu, Penghu. Xiyu East Fort lies in Taiwan Province, within Penghu and Penghu. Xiyu East Fort is listed among Penghu heritage sites. Xiyu East Fort reflects Qing Yongzheng building practice in Penghu.
 
 ## History
 Xiyu East Fort reflects Qing Yongzheng life in Penghu. Xiyu East Fort shaped the Penghu landscape across the Qing Yongzheng era. Xiyu East Fort is recorded as Qing Yongzheng landmark in Penghu.
 
 ## Architecture
-Xiyu East Fort in Penghu shows landmark form from the Qing Yongzheng era. Xiyu East Fort lies within Taiwan Province at 23.5779 N, 119.5714 E.
+Xiyu East Fort in Penghu shows landmark form from the Qing Yongzheng era. Xiyu East Fort belongs to the Qing Yongzheng landmark heritage of Taiwan Province.
 
 ## Features
 Xiyu East Fort adds a Qing Yongzheng landmark case to Penghu. Xiyu East Fort connects Confucian Temple heritage with Penghu and Penghu.

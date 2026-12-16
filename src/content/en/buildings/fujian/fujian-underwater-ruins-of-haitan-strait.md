@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Underwater Ruins of Haitan Strait represents Silk Road heritage in Pingtan County, Fuzhou City. Underwater Ruins of Haitan Strait is part of Silk Road heritage in Fuzhou City. Underwater Ruins of Haitan Strait joined the national list in 2013 near Fuzhou City. Underwater Ruins of Haitan Strait remains a site landmark in Pingtan County, Fuzhou City.
+Underwater Ruins of Haitan Strait is a Five Dynasties site recorded in Fuzhou City. Underwater Ruins of Haitan Strait is part of Silk Road heritage in Fuzhou City. Underwater Ruins of Haitan Strait joined the national list in 2013 near Fuzhou City. Underwater Ruins of Haitan Strait remains a site landmark in Pingtan County, Fuzhou City.
 
 ## History
 Underwater Ruins of Haitan Strait in Pingtan County spans the Five Dynasties era.

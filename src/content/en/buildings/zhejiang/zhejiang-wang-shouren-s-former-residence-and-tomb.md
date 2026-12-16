@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wang Shouren's Former Residence and Tomb is a Ming building in Yuyao City, Ningbo City, Zhejiang Province. Wang Shouren's Former Residence and Tomb is part of Celebrity Former heritage in Ningbo City. Wang Shouren's Former Residence and Tomb joined the national list in 2006 near Ningbo City. Wang Shouren's Former Residence and Tomb remains a building landmark in Yuyao City, Ningbo City.
+Wang Shouren's Former Residence and Tomb represents Celebrity Former heritage in Yuyao City, Ningbo City. Wang Shouren's Former Residence and Tomb is part of Celebrity Former heritage in Ningbo City. Wang Shouren's Former Residence and Tomb joined the national list in 2006 near Ningbo City. Wang Shouren's Former Residence and Tomb remains a building landmark in Yuyao City, Ningbo City.
 
 ## History
 Wang Shouren's Former Residence and Tomb reflects Ming life in Yuyao City. Wang Shouren's Former Residence and Tomb keeps Celebrity Former traditions near Ningbo City. Wang Shouren's Former Residence and Tomb carries Celebrity Former heritage in Yuyao City, Ningbo City.

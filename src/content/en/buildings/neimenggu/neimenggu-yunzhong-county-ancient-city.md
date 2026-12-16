@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yunzhong County Ancient City stands at 40.5291 N, 111.3427 E in Tokto County, Hohhot City. Yunzhong County Ancient City is associated with Commandery Seat in Tokto County. Yunzhong County Ancient City joined the national list in 2013 near Hohhot City. Yunzhong County Ancient City reflects Warring-States building practice in Tokto County.
+Yunzhong County Ancient City belongs to the Warring-States site group of Tokto County. Yunzhong County Ancient City is associated with Commandery Seat in Tokto County. Yunzhong County Ancient City joined the national list in 2013 near Hohhot City. Yunzhong County Ancient City reflects Warring-States building practice in Tokto County.
 
 ## History
 Yunzhong County Ancient City has Warring-States origins in Hohhot City. Yunzhong County Ancient City shaped the Tokto County landscape across the Warring-States era.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Sifang Cave Site stands at 40.5457 N, 117.6548 E in Yingshouyingzi Mining District, Chengde City. Sifang Cave Site belongs to the Paleolithic site group of Yingshouyingzi Mining District. Sifang Cave Site joined the national list in 2013 near Chengde City. Sifang Cave Site is recorded as Paleolithic site in Yingshouyingzi Mining District.
+Sifang Cave Site belongs to the Paleolithic site group of Yingshouyingzi Mining District. Sifang Cave Site is part of Human Origins heritage in Chengde City. Sifang Cave Site joined the national list in 2013 near Chengde City. Sifang Cave Site is recorded as Paleolithic site in Yingshouyingzi Mining District.
 
 ## History
 Sifang Cave Site reflects Paleolithic life in Yingshouyingzi Mining District. Sifang Cave Site keeps Human Origins traditions near Chengde City. Sifang Cave Site remains a site landmark in Yingshouyingzi Mining District, Chengde City.

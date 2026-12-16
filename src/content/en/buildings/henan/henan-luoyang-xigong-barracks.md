@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Luoyang Xigong Barracks is a 1914 landmark in Jianxi District, Luoyang City, Henan Province. Luoyang Xigong Barracks belongs to the 1914 landmark group of Jianxi District. Luoyang Xigong Barracks joined the national list in 2013 near Luoyang City. Records for Luoyang Xigong Barracks place it in Jianxi District, Luoyang City.
+Luoyang Xigong Barracks represents Military Site heritage in Jianxi District, Luoyang City. Luoyang Xigong Barracks belongs to the 1914 landmark group of Jianxi District. Luoyang Xigong Barracks joined the national list in 2013 near Luoyang City. Records for Luoyang Xigong Barracks place it in Jianxi District, Luoyang City.
 
 ## History
 Archives in Luoyang City link Luoyang Xigong Barracks to Jianxi District. Luoyang Xigong Barracks shaped the Jianxi District landscape across the 1914 era. Luoyang Xigong Barracks and Luoyang City heritage groups share Military Site links.

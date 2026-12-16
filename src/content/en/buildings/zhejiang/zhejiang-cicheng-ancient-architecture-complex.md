@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Cicheng Ancient Architecture Complex represents Ancient City heritage in Jiangbei District, Ningbo City. Cicheng Ancient Architecture Complex is associated with Ancient City in Jiangbei District. Cicheng Ancient Architecture Complex joined the national list in 2006 near Ningbo City. Cicheng Ancient Architecture Complex remains a building landmark in Jiangbei District, Ningbo City.
+Cicheng Ancient Architecture Complex is a Ming-Qing building recorded in Ningbo City. Cicheng Ancient Architecture Complex is associated with Ancient City in Jiangbei District. Cicheng Ancient Architecture Complex joined the national list in 2006 near Ningbo City. Cicheng Ancient Architecture Complex remains a building landmark in Jiangbei District, Ningbo City.
 
 ## History
 Cicheng Ancient Architecture Complex in Jiangbei District spans the Ming-Qing era. Cicheng Ancient Architecture Complex grew alongside Ningbo City and Jiangbei District.

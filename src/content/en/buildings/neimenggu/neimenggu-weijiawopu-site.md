@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Weijiawopu Site is located at 42.1393 N, 118.9490 E in Songshan District, Chifeng City, Inner Mongolia Autonomous Region. Weijiawopu Site is associated with Hongshan Culture in Songshan District. Weijiawopu Site joined the national list in 2013 near Chifeng City. Weijiawopu Site is recorded as Neolithic site in Songshan District.
+Weijiawopu Site is a Neolithic site in Songshan District, Chifeng City, Inner Mongolia Autonomous Region. Weijiawopu Site is associated with Hongshan Culture in Songshan District. Weijiawopu Site joined the national list in 2013 near Chifeng City. Weijiawopu Site is recorded as Neolithic site in Songshan District.
 
 ## History
 Weijiawopu Site reflects Neolithic life in Songshan District. Local records place Weijiawopu Site within Songshan District history. Weijiawopu Site and Chifeng City heritage groups share Hongshan Culture links.
 
 ## Architecture
-Weijiawopu Site in Songshan District shows site form from the Neolithic era. Details of Weijiawopu Site show Hongshan Culture work in Songshan District.
+Weijiawopu Site in Songshan District shows site form from the Neolithic era. Details of Weijiawopu Site show Hongshan Culture work in Songshan District. Records for Weijiawopu Site place it in Songshan District, Chifeng City.
 
 ## Features
 Weijiawopu Site connects Hongshan Culture practice with Songshan District. Weijiawopu Site brings Hongshan Culture heritage into Chifeng City focus.

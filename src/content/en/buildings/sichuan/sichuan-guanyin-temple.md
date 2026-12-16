@@ -27,13 +27,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Guanyin Temple is located at 30.3609 N, 103.7713 E in Xinjin County, Chengdu City, Sichuan Province. Guanyin Temple is associated with Chinese Buddhism in Xinjin County. Guanyin Temple joined the national list in 2001 near Chengdu City. Guanyin Temple and Chengdu City heritage groups share Chinese Buddhism links. Guanyin Temple carries Chinese Buddhism heritage in Xinjin County, Chengdu City.
+Guanyin Temple is a Ming building in Xinjin County, Chengdu City, Sichuan Province. Guanyin Temple is associated with Chinese Buddhism in Xinjin County. Guanyin Temple joined the national list in 2001 near Chengdu City. Guanyin Temple and Chengdu City heritage groups share Chinese Buddhism links. Guanyin Temple carries Chinese Buddhism heritage in Xinjin County, Chengdu City.
 
 ## History
 Guanyin Temple has Ming origins in Chengdu City. Local records place Guanyin Temple within Xinjin County history. Guanyin Temple grew alongside Chengdu City and Xinjin County. Guanyin Temple shaped the Xinjin County landscape across the Ming era. Guanyin Temple is recorded as Ming building in Xinjin County. Records for Guanyin Temple place it in Xinjin County, Chengdu City.
 
 ## Architecture
-Guanyin Temple shows Ming building features in Xinjin County. Guanyin Temple sits in Xinjin County with Chinese Buddhism features. Guanyin Temple combines Chinese Buddhism with Ming building work in Xinjin County. Guanyin Temple reflects Ming craft in Chengdu City and Xinjin County. Guanyin Temple reflects Ming building practice in Xinjin County. Guanyin Temple lies within Sichuan Province at 30.3609 N, 103.7713 E.
+Guanyin Temple shows Ming building features in Xinjin County. Guanyin Temple sits in Xinjin County with Chinese Buddhism features. Guanyin Temple combines Chinese Buddhism with Ming building work in Xinjin County. Guanyin Temple reflects Ming craft in Chengdu City and Xinjin County. Guanyin Temple reflects Ming building practice in Xinjin County. Guanyin Temple belongs to the Ming building heritage of Sichuan Province.
 
 ## Features
 Guanyin Temple links Xinjin County with Chengdu City history. Protecting Guanyin Temple shapes Xinjin County and Chengdu City. Guanyin Temple connects Chinese Buddhism heritage with Chengdu City and Xinjin County. Study of Guanyin Temple links Chinese Buddhism with Xinjin County history. Guanyin Temple remains a building landmark in Xinjin County, Chengdu City.

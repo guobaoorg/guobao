@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Yufu Site is a Zhou-Han site in Panshi City, Jilin City, Jilin Province. Yufu Site is part of Xituanshan Culture heritage in Jilin City. Yufu Site joined the national list in 2013 near Jilin City. Yufu Site carries Xituanshan Culture heritage in Panshi City, Jilin City.
+Yufu Site represents Xituanshan Culture heritage in Panshi City, Jilin City. Yufu Site is part of Xituanshan Culture heritage in Jilin City. Yufu Site joined the national list in 2013 near Jilin City. Yufu Site carries Xituanshan Culture heritage in Panshi City, Jilin City.
 
 ## History
 Records in Jilin City document Yufu Site and Panshi City history. Local records place Yufu Site within Panshi City history. Records for Yufu Site place it in Panshi City, Jilin City.
 
 ## Architecture
-At 42.9437 N, 126.0543 E, Yufu Site shows site form. Yufu Site reflects Zhou-Han craft in Jilin City and Panshi City. Yufu Site and Jilin City heritage groups share Xituanshan Culture links.
+Yufu Site shows Zhou-Han site form in Panshi City. Yufu Site reflects Zhou-Han craft in Jilin City and Panshi City. Yufu Site and Jilin City heritage groups share Xituanshan Culture links.
 
 ## Features
 Yufu Site stands as a Zhou-Han site in Jilin City. Protecting Yufu Site shapes Panshi City and Jilin City.

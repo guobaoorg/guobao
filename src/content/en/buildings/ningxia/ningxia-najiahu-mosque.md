@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Najiahu Mosque is a Qing building in Yongning County, Yinchuan City, Ningxia Hui Autonomous Region. Najiahu Mosque preserves Islamic Architecture features in Yongning County. Najiahu Mosque joined the national list in 2013 near Yinchuan City. Najiahu Mosque reflects Qing building practice in Yongning County.
+Najiahu Mosque represents Islamic Architecture heritage in Yongning County, Yinchuan City. Najiahu Mosque preserves Islamic Architecture features in Yongning County. Najiahu Mosque joined the national list in 2013 near Yinchuan City. Najiahu Mosque reflects Qing building practice in Yongning County.
 
 ## History
 Archives in Yinchuan City link Najiahu Mosque to Yongning County. Najiahu Mosque keeps Islamic Architecture traditions near Yinchuan City. Najiahu Mosque is recorded as Qing building in Yongning County.

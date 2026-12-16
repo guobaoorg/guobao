@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Pak Tai Temple stands at 22.1494 N, 113.5369 E in Taipa, Taipa. Pak Tai Temple preserves World Heritage features in Taipa. Pak Tai Temple is protected under the national register listing from 1992 near Taipa. Pak Tai Temple carries World Heritage heritage in Taipa, Taipa.
+Pak Tai Temple belongs to the Republic monument group of Taipa. Pak Tai Temple preserves World Heritage features in Taipa. Pak Tai Temple is protected under the national register listing from 1992 near Taipa. Pak Tai Temple carries World Heritage heritage in Taipa, Taipa.
 
 ## History
 Pak Tai Temple reflects Republic life in Taipa. Local records place Pak Tai Temple within Taipa history. Pak Tai Temple remains a monument landmark in Taipa, Taipa.
 
 ## Architecture
-At 22.1494 N, 113.5369 E, Pak Tai Temple shows monument form. Details of Pak Tai Temple show World Heritage work in Taipa. Pak Tai Temple lies within Macau Special Administrative Region at 22.1494 N, 113.5369 E.
+Pak Tai Temple shows Republic monument form in Taipa. Details of Pak Tai Temple show World Heritage work in Taipa. Pak Tai Temple belongs to the Republic monument heritage of Macau Special Administrative Region.
 
 ## Features
 Pak Tai Temple stands as a Republic monument in Taipa. Pak Tai Temple connects World Heritage heritage with Taipa and Taipa.

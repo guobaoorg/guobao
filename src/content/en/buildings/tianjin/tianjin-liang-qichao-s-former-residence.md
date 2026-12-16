@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Liang Qichao's Former Residence represents Celebrity Former heritage in Heping District, Tianjin City. Liang Qichao's Former Residence preserves Celebrity Former features in Heping District. Liang Qichao's Former Residence joined the national list in 2006 near Tianjin City. Liang Qichao's Former Residence lies within Tianjin City at 39.1359 N, 117.1934 E.
+Liang Qichao's Former Residence is a 1914—1929 landmark recorded in Tianjin City. Liang Qichao's Former Residence preserves Celebrity Former features in Heping District. Liang Qichao's Former Residence joined the national list in 2006 near Tianjin City. Liang Qichao's Former Residence belongs to the 1914—1929 landmark heritage of Tianjin City.
 
 ## History
 Liang Qichao's Former Residence reflects 1914—1929 life in Heping District. Local records place Liang Qichao's Former Residence within Heping District history.

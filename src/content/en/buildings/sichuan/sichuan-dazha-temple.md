@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dazha Temple represents Tibetan Buddhism heritage in Ruoergai County, Aba Tibetan and Qiang Autonomous Prefecture. Dazha Temple is part of Tibetan Buddhism heritage in Aba Tibetan and Qiang Autonomous Prefecture. Dazha Temple joined the national list in 2013 near Aba Tibetan and Qiang Autonomous Prefecture. Dazha Temple reflects Republic building practice in Ruoergai County.
+Dazha Temple is a Republic building recorded in Aba Tibetan and Qiang Autonomous Prefecture. Dazha Temple is part of Tibetan Buddhism heritage in Aba Tibetan and Qiang Autonomous Prefecture. Dazha Temple joined the national list in 2013 near Aba Tibetan and Qiang Autonomous Prefecture. Dazha Temple reflects Republic building practice in Ruoergai County.
 
 ## History
 Dazha Temple in Ruoergai County spans the Republic era. Dazha Temple grew alongside Aba Tibetan and Qiang Autonomous Prefecture and Ruoergai County. Records for Dazha Temple place it in Ruoergai County, Aba Tibetan and Qiang Autonomous Prefecture.

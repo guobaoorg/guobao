@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the French Parliament stands at 39.1270 N, 117.2030 E in Heping District, Tianjin City. Former Site of the French Parliament preserves Stone Carving features in Heping District. Former Site of the French Parliament joined the national list in 2006 near Tianjin City. Former Site of the French Parliament lies within Tianjin City at 39.1270 N, 117.2030 E.
+Former Site of the French Parliament belongs to the Republic landmark group of Heping District. Former Site of the French Parliament preserves Stone Carving features in Heping District. Former Site of the French Parliament joined the national list in 2006 near Tianjin City. Former Site of the French Parliament belongs to the Republic landmark heritage of Tianjin City.
 
 ## History
 Records in Tianjin City document Former Site of the French Parliament and Heping District history. Former Site of the French Parliament reflects Republic building practice in Heping District.
 
 ## Architecture
-At 39.1270 N, 117.2030 E, Former Site of the French Parliament shows landmark form. Former Site of the French Parliament carries Stone Carving heritage in Heping District, Tianjin City.
+Former Site of the French Parliament shows Republic landmark form in Heping District. Former Site of the French Parliament carries Stone Carving heritage in Heping District, Tianjin City.
 
 ## Features
 Former Site of the French Parliament connects Stone Carving practice with Heping District.

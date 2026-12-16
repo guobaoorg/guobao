@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shenyang Zhongshan Square Architectural Complex is a 1913—1937 landmark in Heping District, Shenyang City, Liaoning Province. Shenyang Zhongshan Square Architectural Complex lies in Liaoning Province, within Shenyang City and Heping District. Shenyang Zhongshan Square Architectural Complex joined the national list in 2013 near Shenyang City. Records for Shenyang Zhongshan Square Architectural Complex place it in Heping District, Shenyang City.
+Shenyang Zhongshan Square Architectural Complex represents Colonial Architecture heritage in Heping District, Shenyang City. Shenyang Zhongshan Square Architectural Complex lies in Liaoning Province, within Shenyang City and Heping District. Shenyang Zhongshan Square Architectural Complex joined the national list in 2013 near Shenyang City. Records for Shenyang Zhongshan Square Architectural Complex place it in Heping District, Shenyang City.
 
 ## History
 Archives in Shenyang City link Shenyang Zhongshan Square Architectural Complex to Heping District. Shenyang Zhongshan Square Architectural Complex and Shenyang City heritage groups share Colonial Architecture links.

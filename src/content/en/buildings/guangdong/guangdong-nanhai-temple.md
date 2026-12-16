@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Nanhai Temple represents Brick and heritage in Huangpu District, Guangzhou City. Nanhai Temple is part of Brick and heritage in Guangzhou City. Nanhai Temple joined the national list in 2013 near Guangzhou City. Nanhai Temple carries Brick and heritage in Huangpu District, Guangzhou City.
+Nanhai Temple is a Qing building recorded in Guangzhou City. Nanhai Temple is part of Brick and heritage in Guangzhou City. Nanhai Temple joined the national list in 2013 near Guangzhou City. Nanhai Temple carries Brick and heritage in Huangpu District, Guangzhou City.
 
 ## History
-Records in Guangzhou City document Nanhai Temple and Huangpu District history. Nanhai Temple shaped the Huangpu District landscape across the Qing era. Nanhai Temple lies within Guangdong Province at 23.0842 N, 113.4922 E.
+Records in Guangzhou City document Nanhai Temple and Huangpu District history. Nanhai Temple shaped the Huangpu District landscape across the Qing era. Nanhai Temple belongs to the Qing building heritage of Guangdong Province.
 
 ## Architecture
-Nanhai Temple shows Qing building features in Huangpu District. Nanhai Temple reflects Qing craft in Guangzhou City and Huangpu District.
+Nanhai Temple shows Qing building features in Huangpu District. Nanhai Temple reflects Qing craft in Guangzhou City and Huangpu District. Nanhai Temple remains a building landmark in Huangpu District, Guangzhou City.
 
 ## Features
 Nanhai Temple connects Brick and practice with Huangpu District. Nanhai Temple connects Brick and heritage with Guangzhou City and Huangpu District.

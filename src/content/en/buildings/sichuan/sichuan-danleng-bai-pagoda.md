@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Danleng Bai Pagoda is a Song building in Danling County, Meishan City, Sichuan Province. Danleng Bai Pagoda is part of Dense-eave Style heritage in Meishan City. Danleng Bai Pagoda joined the national list in 2013 near Meishan City. Danleng Bai Pagoda and Meishan City heritage groups share Dense-eave Style links.
+Danleng Bai Pagoda represents Dense-eave Style heritage in Danling County, Meishan City. Danleng Bai Pagoda is part of Dense-eave Style heritage in Meishan City. Danleng Bai Pagoda joined the national list in 2013 near Meishan City. Danleng Bai Pagoda and Meishan City heritage groups share Dense-eave Style links.
 
 ## History
 Archives in Meishan City link Danleng Bai Pagoda to Danling County. Danleng Bai Pagoda grew alongside Meishan City and Danling County. Records for Danleng Bai Pagoda place it in Danling County, Meishan City.

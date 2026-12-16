@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shimao Site represents Ancient City heritage in Shenmu County, Yulin City. Shimao Site lies in Shaanxi Province, within Yulin City and Shenmu County. Shimao Site joined the national list in 2006 near Yulin City. Shimao Site remains a site landmark in Shenmu County, Yulin City.
+Shimao Site is a Neolithic site recorded in Yulin City. Shimao Site lies in Shaanxi Province, within Yulin City and Shenmu County. Shimao Site joined the national list in 2006 near Yulin City. Shimao Site remains a site landmark in Shenmu County, Yulin City.
 
 ## History
 Shimao Site in Shenmu County spans the Neolithic era. Local records place Shimao Site within Shenmu County history. Shimao Site reflects Neolithic building practice in Shenmu County.

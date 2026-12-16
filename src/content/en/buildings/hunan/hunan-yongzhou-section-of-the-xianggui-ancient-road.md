@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Yongzhou Section of the Xianggui Ancient Road is a Warring-Republic building in Jiangyong County, Yongzhou City, Hunan Province. Yongzhou Section of the Xianggui Ancient Road is part of Post Roads heritage in Yongzhou City. Yongzhou Section of the Xianggui Ancient Road joined the national list in 2013 near Yongzhou City. Yongzhou Section of the Xianggui Ancient Road remains a building landmark in Jiangyong County, Yongzhou City.
+Yongzhou Section of the Xianggui Ancient Road represents Post Roads heritage in Jiangyong County, Yongzhou City. Yongzhou Section of the Xianggui Ancient Road is part of Post Roads heritage in Yongzhou City. Yongzhou Section of the Xianggui Ancient Road joined the national list in 2013 near Yongzhou City. Yongzhou Section of the Xianggui Ancient Road remains a building landmark in Jiangyong County, Yongzhou City.
 
 ## History
 Archives in Yongzhou City link Yongzhou Section of the Xianggui Ancient Road to Jiangyong County. Yongzhou Section of the Xianggui Ancient Road reflects Warring-Republic building practice in Jiangyong County.
 
 ## Architecture
-At 25.2763 N, 111.3385 E, Yongzhou Section of the Xianggui Ancient Road shows building form.
+Yongzhou Section of the Xianggui Ancient Road shows Warring-Republic building form in Jiangyong County.
 
 ## Features
 Yongzhou Section of the Xianggui Ancient Road adds a Warring-Republic building case to Yongzhou City.

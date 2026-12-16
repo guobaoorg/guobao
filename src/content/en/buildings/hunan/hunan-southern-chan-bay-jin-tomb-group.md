@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Southern Chan Bay Jin Tomb Group stands at 29.4139 N, 112.1654 E in Anxiang County, Changde City. Southern Chan Bay Jin Tomb Group is part of Tomb Cluster heritage in Changde City. Southern Chan Bay Jin Tomb Group joined the national list in 2013 near Changde City. Southern Chan Bay Jin Tomb Group lies within Hunan Province at 29.4139 N, 112.1654 E.
+Southern Chan Bay Jin Tomb Group belongs to the Western Jin tomb group of Anxiang County. Southern Chan Bay Jin Tomb Group is part of Tomb Cluster heritage in Changde City. Southern Chan Bay Jin Tomb Group joined the national list in 2013 near Changde City. Southern Chan Bay Jin Tomb Group belongs to the Western Jin tomb heritage of Hunan Province.
 
 ## History
 Southern Chan Bay Jin Tomb Group has Western Jin origins in Changde City. Southern Chan Bay Jin Tomb Group reflects Western Jin building practice in Anxiang County.

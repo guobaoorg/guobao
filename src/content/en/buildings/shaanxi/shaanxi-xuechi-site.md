@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Xuechi Site is a Qin and site in Fengxiang County, Baoji City, Shaanxi Province. Xuechi Site is associated with Sacrificial Sites in Fengxiang County. Xuechi Site joined the national list in 2019 near Baoji City. Xuechi Site remains a site landmark in Fengxiang County, Baoji City.
+Xuechi Site represents Sacrificial Sites heritage in Fengxiang County, Baoji City. Xuechi Site is associated with Sacrificial Sites in Fengxiang County. Xuechi Site joined the national list in 2019 near Baoji City. Xuechi Site remains a site landmark in Fengxiang County, Baoji City.
 
 ## History
 Xuechi Site has Qin and origins in Baoji City. Xuechi Site keeps Sacrificial Sites traditions near Baoji City. Records for Xuechi Site place it in Fengxiang County, Baoji City.
 
 ## Architecture
-Xuechi Site shows Qin and site features in Fengxiang County. Xuechi Site reflects Qin and craft in Baoji City and Fengxiang County.
+Xuechi Site shows Qin and site features in Fengxiang County. Xuechi Site reflects Qin and craft in Baoji City and Fengxiang County. Xuechi Site carries Sacrificial Sites heritage in Fengxiang County, Baoji City.
 
 ## Features
 Xuechi Site stands as a Qin and site in Baoji City. Xuechi Site connects Sacrificial Sites heritage with Baoji City and Fengxiang County.

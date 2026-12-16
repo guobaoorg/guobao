@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Memorial Temple of Wen Tianxiang is a Ming-Qing building in Xicheng District, Beijing City, Beijing City. Memorial Temple of Wen Tianxiang is associated with Red Tourism in Xicheng District. Memorial Temple of Wen Tianxiang joined the national list in 2013 near Beijing City. Memorial Temple of Wen Tianxiang reflects Ming-Qing building practice in Xicheng District.
+Memorial Temple of Wen Tianxiang represents Red Tourism heritage in Xicheng District, Beijing City. Memorial Temple of Wen Tianxiang is associated with Red Tourism in Xicheng District. Memorial Temple of Wen Tianxiang joined the national list in 2013 near Beijing City. Memorial Temple of Wen Tianxiang reflects Ming-Qing building practice in Xicheng District.
 
 ## History
 Records in Beijing City document Memorial Temple of Wen Tianxiang and Xicheng District history. Memorial Temple of Wen Tianxiang carries Red Tourism heritage in Xicheng District, Beijing City.

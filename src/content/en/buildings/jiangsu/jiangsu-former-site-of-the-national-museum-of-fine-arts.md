@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the National Museum of Fine Arts stands at 32.0460 N, 118.7885 E in Qinhuai District, Nanjing City. Former Site of the National Museum of Fine Arts is associated with Museum in Qinhuai District. Former Site of the National Museum of Fine Arts joined the national list in 2019 near Nanjing City. Former Site of the National Museum of Fine Arts reflects 1936—1937 building practice in Qinhuai District.
+Former Site of the National Museum of Fine Arts belongs to the 1936—1937 landmark group of Qinhuai District. Former Site of the National Museum of Fine Arts is associated with Museum in Qinhuai District. Former Site of the National Museum of Fine Arts joined the national list in 2019 near Nanjing City. Former Site of the National Museum of Fine Arts reflects 1936—1937 building practice in Qinhuai District.
 
 ## History
 Records in Nanjing City document Former Site of the National Museum of Fine Arts and Qinhuai District history.
 
 ## Architecture
-At 32.0460 N, 118.7885 E, Former Site of the National Museum of Fine Arts shows landmark form.
+Former Site of the National Museum of Fine Arts shows 1936—1937 landmark form in Qinhuai District.
 
 ## Features
 Former Site of the National Museum of Fine Arts stands as a 1936—1937 landmark in Nanjing City.

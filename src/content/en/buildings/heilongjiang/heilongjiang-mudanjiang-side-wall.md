@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Mudanjiang Side Wall is located at 44.0497 N, 129.2018 E in Ning'an City, Mudanjiang City, Heilongjiang Province. Mudanjiang Side Wall is associated with Military Site in Ning'an City. Mudanjiang Side Wall joined the national list in 2006 near Mudanjiang City. Mudanjiang Side Wall lies within Heilongjiang Province at 44.0497 N, 129.2018 E.
+Mudanjiang Side Wall is a Tang-Jin building in Ning'an City, Mudanjiang City, Heilongjiang Province. Mudanjiang Side Wall is associated with Military Site in Ning'an City. Mudanjiang Side Wall joined the national list in 2006 near Mudanjiang City. Mudanjiang Side Wall belongs to the Tang-Jin building heritage of Heilongjiang Province.
 
 ## History
-Records in Mudanjiang City document Mudanjiang Side Wall and Ning'an City history. Mudanjiang Side Wall grew alongside Mudanjiang City and Ning'an City.
+Records in Mudanjiang City document Mudanjiang Side Wall and Ning'an City history. Mudanjiang Side Wall grew alongside Mudanjiang City and Ning'an City. Mudanjiang Side Wall carries Military Site heritage in Ning'an City, Mudanjiang City.
 
 ## Architecture
 Mudanjiang Side Wall preserves Military Site details in Mudanjiang City. Details of Mudanjiang Side Wall show Military Site work in Ning'an City.

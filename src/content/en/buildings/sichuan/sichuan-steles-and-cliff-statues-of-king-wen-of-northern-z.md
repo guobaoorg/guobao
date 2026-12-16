@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Steles and Cliff Statues of King Wen of Northern Zhou Dynasty is located at 30.5591 N, 104.2722 E in Longquanyi District, Chengdu City, Sichuan Province. Steles and Cliff Statues of King Wen of Northern Zhou Dynasty belongs to the Southern and grotto group of Longquanyi District. Steles and Cliff Statues of King Wen of Northern Zhou Dynasty joined the national list in 2013 near Chengdu City.
+Steles and Cliff Statues of King Wen of Northern Zhou Dynasty is a Southern and grotto in Longquanyi District, Chengdu City, Sichuan Province. Steles and Cliff Statues of King Wen of Northern Zhou Dynasty belongs to the Southern and grotto group of Longquanyi District. Steles and Cliff Statues of King Wen of Northern Zhou Dynasty joined the national list in 2013 near Chengdu City.
 
 ## History
 Steles and Cliff Statues of King Wen of Northern Zhou Dynasty reflects Southern and life in Longquanyi District.

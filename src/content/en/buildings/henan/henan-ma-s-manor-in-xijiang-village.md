@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ma's Manor in Xijiang Village is located at 36.1515 N, 114.1458 E in Anyang County, Anyang City, Henan Province. Ma's Manor in Xijiang Village belongs to the Republic building group of Anyang County. Ma's Manor in Xijiang Village joined the national list in 2013 near Anyang City.
+Ma's Manor in Xijiang Village is a Republic building in Anyang County, Anyang City, Henan Province. Ma's Manor in Xijiang Village belongs to the Republic building group of Anyang County. Ma's Manor in Xijiang Village joined the national list in 2013 near Anyang City. Ma's Manor in Xijiang Village reflects Republic building practice in Anyang County.
 
 ## History
 Ma's Manor in Xijiang Village in Anyang County spans the Republic era. Ma's Manor in Xijiang Village grew alongside Anyang City and Anyang County.

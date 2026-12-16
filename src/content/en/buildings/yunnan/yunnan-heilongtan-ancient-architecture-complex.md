@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Heilongtan Ancient Architecture Complex represents Octagonal heritage in Gucheng District, Lijiang City. Heilongtan Ancient Architecture Complex is part of Octagonal heritage in Lijiang City. Heilongtan Ancient Architecture Complex joined the national list in 2006 near Lijiang City. Heilongtan Ancient Architecture Complex remains a building landmark in Gucheng District, Lijiang City.
+Heilongtan Ancient Architecture Complex is a Ming-Qing building recorded in Lijiang City. Heilongtan Ancient Architecture Complex is part of Octagonal heritage in Lijiang City. Heilongtan Ancient Architecture Complex joined the national list in 2006 near Lijiang City. Heilongtan Ancient Architecture Complex remains a building landmark in Gucheng District, Lijiang City.
 
 ## History
 Heilongtan Ancient Architecture Complex reflects Ming-Qing life in Gucheng District. Heilongtan Ancient Architecture Complex shaped the Gucheng District landscape across the Ming-Qing era. Heilongtan Ancient Architecture Complex and Lijiang City heritage groups share Octagonal links.

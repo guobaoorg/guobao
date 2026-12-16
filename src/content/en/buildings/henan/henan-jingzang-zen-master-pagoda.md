@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Jingzang Zen Master Pagoda is located at 34.4132 N, 113.0290 E in Dengfeng City, Zhengzhou City, Henan Province. Jingzang Zen Master Pagoda is associated with Wooden Structure in Dengfeng City. Jingzang Zen Master Pagoda joined the national list in 1988 near Zhengzhou City. Jingzang Zen Master Pagoda lies within Henan Province at 34.4132 N, 113.0290 E. Records for Jingzang Zen Master Pagoda place it in Dengfeng City, Zhengzhou City.
+Jingzang Zen Master Pagoda is a Tang building in Dengfeng City, Zhengzhou City, Henan Province. Jingzang Zen Master Pagoda is associated with Wooden Structure in Dengfeng City. Jingzang Zen Master Pagoda joined the national list in 1988 near Zhengzhou City. Jingzang Zen Master Pagoda belongs to the Tang building heritage of Henan Province. Records for Jingzang Zen Master Pagoda place it in Dengfeng City, Zhengzhou City.
 
 ## History
 Jingzang Zen Master Pagoda in Dengfeng City spans the Tang era. Jingzang Zen Master Pagoda shaped the Dengfeng City landscape across the Tang era. Jingzang Zen Master Pagoda keeps Wooden Structure traditions near Zhengzhou City. Jingzang Zen Master Pagoda remains a building landmark in Dengfeng City, Zhengzhou City. Jingzang Zen Master Pagoda reflects Tang building practice in Dengfeng City.

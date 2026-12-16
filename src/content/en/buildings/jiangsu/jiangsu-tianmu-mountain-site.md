@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tianmu Mountain Site stands at 32.5293 N, 120.1406 E in Jiangyan District, Taizhou City. Tianmu Mountain Site lies in Jiangsu Province, within Taizhou City and Jiangyan District. Tianmu Mountain Site joined the national list in 2006 near Taizhou City. Tianmu Mountain Site remains a site landmark in Jiangyan District, Taizhou City.
+Tianmu Mountain Site belongs to the Zhou site group of Jiangyan District. Tianmu Mountain Site lies in Jiangsu Province, within Taizhou City and Jiangyan District. Tianmu Mountain Site joined the national list in 2006 near Taizhou City. Tianmu Mountain Site remains a site landmark in Jiangyan District, Taizhou City.
 
 ## History
 Tianmu Mountain Site has Zhou origins in Taizhou City. Tianmu Mountain Site keeps Wu State traditions near Taizhou City. Tianmu Mountain Site is recorded as Zhou site in Jiangyan District.

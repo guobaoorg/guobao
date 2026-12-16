@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tomb of Lady Xian of Qiao State in Sui Dynasty stands at 21.5167 N, 111.0087 E in Dianbai County, Maoming City. Tomb of Lady Xian of Qiao State in Sui Dynasty is associated with Celebrity Tomb in Dianbai County. Tomb of Lady Xian of Qiao State in Sui Dynasty joined the national list in 2013 near Maoming City. Tomb of Lady Xian of Qiao State in Sui Dynasty remains a tomb landmark in Dianbai County, Maoming City.
+Tomb of Lady Xian of Qiao State in Sui Dynasty belongs to the Sui tomb group of Dianbai County. Tomb of Lady Xian of Qiao State in Sui Dynasty is associated with Celebrity Tomb in Dianbai County. Tomb of Lady Xian of Qiao State in Sui Dynasty joined the national list in 2013 near Maoming City. Tomb of Lady Xian of Qiao State in Sui Dynasty remains a tomb landmark in Dianbai County, Maoming City.
 
 ## History
 Archives in Maoming City link Tomb of Lady Xian of Qiao State in Sui Dynasty to Dianbai County.

@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Tuanshan Residential Architecture Complex stands at 23.6459 N, 102.7385 E in Jianshui County, Honghe Hani and Yi Autonomous Prefecture. Tuanshan Residential Architecture Complex is part of Calligraphy heritage in Honghe Hani and Yi Autonomous Prefecture. Tuanshan Residential Architecture Complex joined the national list in 2013 near Honghe Hani and Yi Autonomous Prefecture. Tuanshan Residential Architecture Complex reflects Republic building practice in Jianshui County.
+Tuanshan Residential Architecture Complex belongs to the Republic building group of Jianshui County. Tuanshan Residential Architecture Complex is part of Calligraphy heritage in Honghe Hani and Yi Autonomous Prefecture. Tuanshan Residential Architecture Complex joined the national list in 2013 near Honghe Hani and Yi Autonomous Prefecture. Tuanshan Residential Architecture Complex reflects Republic building practice in Jianshui County.
 
 ## History
 Tuanshan Residential Architecture Complex has Republic origins in Honghe Hani and Yi Autonomous Prefecture. Tuanshan Residential Architecture Complex carries Calligraphy heritage in Jianshui County, Honghe Hani and Yi Autonomous Prefecture.
 
 ## Architecture
-At 23.6459 N, 102.7385 E, Tuanshan Residential Architecture Complex shows building form. Tuanshan Residential Architecture Complex sits in Jianshui County with Calligraphy features.
+Tuanshan Residential Architecture Complex shows Republic building form in Jianshui County. Tuanshan Residential Architecture Complex sits in Jianshui County with Calligraphy features.
 
 ## Features
 Tuanshan Residential Architecture Complex adds a Republic building case to Honghe Hani and Yi Autonomous Prefecture.

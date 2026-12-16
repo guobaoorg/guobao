@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ciyun Temple is a Ming building in Tianzhen County, Datong City, Shanxi Province. Ciyun Temple lies in Shanxi Province, within Datong City and Tianzhen County. Ciyun Temple joined the national list in 2006 near Datong City. Ciyun Temple and Datong City heritage groups share Drum Towers links.
+Ciyun Temple represents Drum Towers heritage in Tianzhen County, Datong City. Ciyun Temple lies in Shanxi Province, within Datong City and Tianzhen County. Ciyun Temple joined the national list in 2006 near Datong City. Ciyun Temple and Datong City heritage groups share Drum Towers links.
 
 ## History
 Ciyun Temple has Ming origins in Datong City. Ciyun Temple grew alongside Datong City and Tianzhen County. Ciyun Temple remains a building landmark in Tianzhen County, Datong City.

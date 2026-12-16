@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shifeng Temple is a Ming-Qing building in Fu'an City, Ningde City, Fujian Province. Shifeng Temple is associated with Chinese Buddhism in Fu'an City. Shifeng Temple joined the national list in 2006 near Ningde City. Shifeng Temple and Ningde City heritage groups share Chinese Buddhism links.
+Shifeng Temple represents Chinese Buddhism heritage in Fu'an City, Ningde City. Shifeng Temple is associated with Chinese Buddhism in Fu'an City. Shifeng Temple joined the national list in 2006 near Ningde City. Shifeng Temple and Ningde City heritage groups share Chinese Buddhism links.
 
 ## History
 Shifeng Temple has Ming-Qing origins in Ningde City. Shifeng Temple shaped the Fu'an City landscape across the Ming-Qing era. Shifeng Temple is recorded as Ming-Qing building in Fu'an City.

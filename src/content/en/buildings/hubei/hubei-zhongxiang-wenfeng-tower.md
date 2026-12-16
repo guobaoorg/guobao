@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhongxiang Wenfeng Tower stands at 31.2411 N, 112.5728 E in Zhongxiang City, Jingmen City. Zhongxiang Wenfeng Tower lies in Hubei Province, within Jingmen City and Zhongxiang City. Zhongxiang Wenfeng Tower joined the national list in 2006 near Jingmen City. Zhongxiang Wenfeng Tower reflects Ming building practice in Zhongxiang City.
+Zhongxiang Wenfeng Tower belongs to the Ming building group of Zhongxiang City. Zhongxiang Wenfeng Tower lies in Hubei Province, within Jingmen City and Zhongxiang City. Zhongxiang Wenfeng Tower joined the national list in 2006 near Jingmen City. Zhongxiang Wenfeng Tower reflects Ming building practice in Zhongxiang City.
 
 ## History
-Zhongxiang Wenfeng Tower reflects Ming life in Zhongxiang City. Zhongxiang Wenfeng Tower grew alongside Jingmen City and Zhongxiang City. Zhongxiang Wenfeng Tower lies within Hubei Province at 31.2411 N, 112.5728 E.
+Zhongxiang Wenfeng Tower reflects Ming life in Zhongxiang City. Zhongxiang Wenfeng Tower grew alongside Jingmen City and Zhongxiang City. Zhongxiang Wenfeng Tower belongs to the Ming building heritage of Hubei Province.
 
 ## Architecture
 Zhongxiang Wenfeng Tower in Zhongxiang City shows building form from the Ming era. Zhongxiang Wenfeng Tower is recorded as Ming building in Zhongxiang City.

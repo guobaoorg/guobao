@@ -27,13 +27,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Shaoyang North Tower is a Ming building in Beita District, Shaoyang City, Hunan Province. Shaoyang North Tower lies in Hunan Province, within Shaoyang City and Beita District. Shaoyang North Tower joined the national list in 2001 near Shaoyang City. Shaoyang North Tower remains a building landmark in Beita District, Shaoyang City. Shaoyang North Tower is recorded as Ming building in Beita District.
+Shaoyang North Tower represents Pavilion Style heritage in Beita District, Shaoyang City. Shaoyang North Tower lies in Hunan Province, within Shaoyang City and Beita District. Shaoyang North Tower joined the national list in 2001 near Shaoyang City. Shaoyang North Tower remains a building landmark in Beita District, Shaoyang City. Shaoyang North Tower is recorded as Ming building in Beita District.
 
 ## History
 Shaoyang North Tower in Beita District spans the Ming era. Local records place Shaoyang North Tower within Beita District history. Shaoyang North Tower grew alongside Shaoyang City and Beita District. Shaoyang North Tower shaped the Beita District landscape across the Ming era. Shaoyang North Tower and Shaoyang City heritage groups share Pavilion Style links. Shaoyang North Tower carries Pavilion Style heritage in Beita District, Shaoyang City.
 
 ## Architecture
-At 27.2504 N, 111.4667 E, Shaoyang North Tower shows building form. Shaoyang North Tower sits in Beita District with Pavilion Style features. Shaoyang North Tower combines Pavilion Style with Ming building work in Beita District. Records for Shaoyang North Tower place it in Beita District, Shaoyang City. Shaoyang North Tower lies within Hunan Province at 27.2504 N, 111.4667 E.
+Shaoyang North Tower shows Ming building form in Beita District. Shaoyang North Tower sits in Beita District with Pavilion Style features. Shaoyang North Tower combines Pavilion Style with Ming building work in Beita District. Records for Shaoyang North Tower place it in Beita District, Shaoyang City. Shaoyang North Tower belongs to the Ming building heritage of Hunan Province.
 
 ## Features
 Shaoyang North Tower connects Pavilion Style practice with Beita District. Study of Shaoyang North Tower links Pavilion Style with Beita District history. Shaoyang North Tower brings Pavilion Style heritage into Shaoyang City focus. Shaoyang North Tower reflects Ming building practice in Beita District.

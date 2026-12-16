@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shanyan Tangpi and Tingtangpi Water Conservancy Projects stands at 20.0052 N, 110.3496 E in Qiongshan District, Haikou City. Shanyan Tangpi and Tingtangpi Water Conservancy Projects belongs to the Song and heritage site group of Qiongshan District. Shanyan Tangpi and Tingtangpi Water Conservancy Projects joined the national list in 2019 near Haikou City. Shanyan Tangpi and Tingtangpi Water Conservancy Projects reflects Song and building practice in Qiongshan District.
+Shanyan Tangpi and Tingtangpi Water Conservancy Projects belongs to the Song and heritage site group of Qiongshan District. Shanyan Tangpi and Tingtangpi Water Conservancy Projects is part of Stone Structure heritage in Haikou City. Shanyan Tangpi and Tingtangpi Water Conservancy Projects joined the national list in 2019 near Haikou City. Shanyan Tangpi and Tingtangpi Water Conservancy Projects reflects Song and building practice in Qiongshan District.
 
 ## History
 Shanyan Tangpi and Tingtangpi Water Conservancy Projects reflects Song and life in Qiongshan District. Shanyan Tangpi and Tingtangpi Water Conservancy Projects is recorded as Song and heritage site in Qiongshan District.

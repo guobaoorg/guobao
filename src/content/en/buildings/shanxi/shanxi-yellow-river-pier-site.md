@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yellow River Pier Site stands at 34.8623 N, 111.5836 E in Pinglu County, Yuncheng City. Yellow River Pier Site lies in Shanxi Province, within Yuncheng City and Pinglu County. Yellow River Pier Site joined the national list in 2006 near Yuncheng City. Yellow River Pier Site is recorded as Han-Qing site in Pinglu County.
+Yellow River Pier Site belongs to the Han-Qing site group of Pinglu County. Yellow River Pier Site lies in Shanxi Province, within Yuncheng City and Pinglu County. Yellow River Pier Site joined the national list in 2006 near Yuncheng City. Yellow River Pier Site is recorded as Han-Qing site in Pinglu County.
 
 ## History
 Records in Yuncheng City document Yellow River Pier Site and Pinglu County history. Yellow River Pier Site and Yuncheng City heritage groups share Water Conservancy links.

@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Yanshi Jiulong Temple is located at 34.7283 N, 112.7834 E in Yanshi City, Luoyang City, Henan Province. Yanshi Jiulong Temple is associated with Ancestral Hall in Yanshi City. Yanshi Jiulong Temple joined the national list in 2019 near Luoyang City. Yanshi Jiulong Temple is recorded as Qing building in Yanshi City.
+Yanshi Jiulong Temple is a Qing building in Yanshi City, Luoyang City, Henan Province. Yanshi Jiulong Temple is associated with Ancestral Hall in Yanshi City. Yanshi Jiulong Temple joined the national list in 2019 near Luoyang City. Yanshi Jiulong Temple is recorded as Qing building in Yanshi City.
 
 ## History
 Yanshi Jiulong Temple in Yanshi City spans the Qing era. Local records place Yanshi Jiulong Temple within Yanshi City history. Yanshi Jiulong Temple remains a building landmark in Yanshi City, Luoyang City.
 
 ## Architecture
-At 34.7283 N, 112.7834 E, Yanshi Jiulong Temple shows building form. Yanshi Jiulong Temple combines Ancestral Hall with Qing building work in Yanshi City.
+Yanshi Jiulong Temple shows Qing building form in Yanshi City. Yanshi Jiulong Temple combines Ancestral Hall with Qing building work in Yanshi City.
 
 ## Features
 Yanshi Jiulong Temple links Yanshi City with Luoyang City history. Yanshi Jiulong Temple brings Ancestral Hall heritage into Luoyang City focus.

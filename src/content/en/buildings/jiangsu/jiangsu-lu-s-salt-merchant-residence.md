@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Lu's Salt Merchant Residence stands at 32.3859 N, 119.4465 E in Guangling District, Yangzhou City. Lu's Salt Merchant Residence is associated with Residence in Guangling District. Lu's Salt Merchant Residence joined the national list in 2013 near Yangzhou City. Lu's Salt Merchant Residence reflects Qing building practice in Guangling District.
+Lu's Salt Merchant Residence belongs to the Qing building group of Guangling District. Lu's Salt Merchant Residence is associated with Residence in Guangling District. Lu's Salt Merchant Residence joined the national list in 2013 near Yangzhou City. Lu's Salt Merchant Residence reflects Qing building practice in Guangling District.
 
 ## History
-Lu's Salt Merchant Residence reflects Qing life in Guangling District. Lu's Salt Merchant Residence shaped the Guangling District landscape across the Qing era.
+Lu's Salt Merchant Residence reflects Qing life in Guangling District. Lu's Salt Merchant Residence shaped the Guangling District landscape across the Qing era. Lu's Salt Merchant Residence belongs to the Qing building heritage of Jiangsu Province.
 
 ## Architecture
 Lu's Salt Merchant Residence shows Qing building features in Guangling District. Lu's Salt Merchant Residence reflects Qing craft in Yangzhou City and Guangling District.

@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Maxing Chen Residence (Yiyuan Mansion) is located at 24.0551 N, 120.5425 E in Changhua, Changhua, Taiwan Province. Maxing Chen Residence (Yiyuan Mansion) lies in Taiwan Province, within Changhua and Changhua. Maxing Chen Residence (Yiyuan Mansion) is listed among Changhua heritage sites. Maxing Chen Residence (Yiyuan Mansion) remains a building landmark in Changhua, Changhua.
+Maxing Chen Residence (Yiyuan Mansion) is a 1966 building in Changhua, Changhua, Taiwan Province. Maxing Chen Residence (Yiyuan Mansion) lies in Taiwan Province, within Changhua and Changhua. Maxing Chen Residence (Yiyuan Mansion) is listed among Changhua heritage sites. Maxing Chen Residence (Yiyuan Mansion) remains a building landmark in Changhua, Changhua.
 
 ## History
-Archives in Changhua link Maxing Chen Residence (Yiyuan Mansion) to Changhua. Local records place Maxing Chen Residence (Yiyuan Mansion) within Changhua history. Records for Maxing Chen Residence (Yiyuan Mansion) place it in Changhua, Changhua.
+Archives in Changhua link Maxing Chen Residence (Yiyuan Mansion) to Changhua. Local records place Maxing Chen Residence (Yiyuan Mansion) within Changhua history.
 
 ## Architecture
-At 24.0551 N, 120.5425 E, Maxing Chen Residence (Yiyuan Mansion) shows building form.
+Maxing Chen Residence (Yiyuan Mansion) shows 1966 building form in Changhua. Maxing Chen Residence (Yiyuan Mansion) combines Historical Events with 1966 building work in Changhua.
 
 ## Features
 Maxing Chen Residence (Yiyuan Mansion) stands as a 1966 building in Changhua. Maxing Chen Residence (Yiyuan Mansion) connects Historical Events heritage with Changhua and Changhua.

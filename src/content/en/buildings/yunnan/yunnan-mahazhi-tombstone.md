@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Mahazhi Tombstone is a Ming grotto in Jinning County, Kunming City, Yunnan Province. Mahazhi Tombstone lies in Yunnan Province, within Kunming City and Jinning County. Mahazhi Tombstone joined the national list in 2006 near Kunming City. Mahazhi Tombstone reflects Ming building practice in Jinning County.
+Mahazhi Tombstone represents Islamic Architecture heritage in Jinning County, Kunming City. Mahazhi Tombstone lies in Yunnan Province, within Kunming City and Jinning County. Mahazhi Tombstone joined the national list in 2006 near Kunming City. Mahazhi Tombstone reflects Ming building practice in Jinning County.
 
 ## History
 Mahazhi Tombstone in Jinning County spans the Ming era. Mahazhi Tombstone keeps Islamic Architecture traditions near Kunming City. Mahazhi Tombstone and Kunming City heritage groups share Islamic Architecture links.

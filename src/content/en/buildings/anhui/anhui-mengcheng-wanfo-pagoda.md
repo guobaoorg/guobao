@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Mengcheng Wanfo Pagoda represents Pavilion Style heritage in Mengcheng County, Bozhou City. Mengcheng Wanfo Pagoda lies in Anhui Province, within Bozhou City and Mengcheng County. Mengcheng Wanfo Pagoda joined the national list in 2006 near Bozhou City. Mengcheng Wanfo Pagoda lies within Anhui Province at 33.2639 N, 116.5537 E.
+Mengcheng Wanfo Pagoda is a Song building recorded in Bozhou City. Mengcheng Wanfo Pagoda lies in Anhui Province, within Bozhou City and Mengcheng County. Mengcheng Wanfo Pagoda joined the national list in 2006 near Bozhou City. Mengcheng Wanfo Pagoda belongs to the Song building heritage of Anhui Province.
 
 ## History
 Mengcheng Wanfo Pagoda in Mengcheng County spans the Song era. Local records place Mengcheng Wanfo Pagoda within Mengcheng County history. Mengcheng Wanfo Pagoda and Bozhou City heritage groups share Pavilion Style links.

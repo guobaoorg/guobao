@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shimo Xuansheng Temple is a Yuan and building in Gaoping City, Jincheng City, Shanxi Province. Shimo Xuansheng Temple is part of Confucian Temple heritage in Jincheng City. Shimo Xuansheng Temple joined the national list in 2013 near Jincheng City. Shimo Xuansheng Temple is recorded as Yuan and building in Gaoping City.
+Shimo Xuansheng Temple represents Confucian Temple heritage in Gaoping City, Jincheng City. Shimo Xuansheng Temple is part of Confucian Temple heritage in Jincheng City. Shimo Xuansheng Temple joined the national list in 2013 near Jincheng City. Shimo Xuansheng Temple is recorded as Yuan and building in Gaoping City.
 
 ## History
 Shimo Xuansheng Temple in Gaoping City spans the Yuan and era. Shimo Xuansheng Temple keeps Confucian Temple traditions near Jincheng City. Records for Shimo Xuansheng Temple place it in Gaoping City, Jincheng City.

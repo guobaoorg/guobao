@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chen Yi's Former Residence is a Qing landmark in Lezhi County, Ziyang City, Sichuan Province. Chen Yi's Former Residence belongs to the Qing landmark group of Lezhi County. Chen Yi's Former Residence joined the national list in 2006 near Ziyang City. Chen Yi's Former Residence lies within Sichuan Province at 30.3794 N, 104.9516 E.
+Chen Yi's Former Residence represents Celebrity Former heritage in Lezhi County, Ziyang City. Chen Yi's Former Residence belongs to the Qing landmark group of Lezhi County. Chen Yi's Former Residence joined the national list in 2006 near Ziyang City. Chen Yi's Former Residence belongs to the Qing landmark heritage of Sichuan Province.
 
 ## History
 Records in Ziyang City document Chen Yi's Former Residence and Lezhi County history. Chen Yi's Former Residence and Ziyang City heritage groups share Celebrity Former links.

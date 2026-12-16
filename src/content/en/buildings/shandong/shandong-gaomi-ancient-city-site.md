@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Gaomi Ancient City Site represents Ancient City heritage in Gaomi City, Weifang City. Gaomi Ancient City Site preserves Ancient City features in Gaomi City. Gaomi Ancient City Site joined the national list in 2019 near Weifang City. Gaomi Ancient City Site carries Ancient City heritage in Gaomi City, Weifang City.
+Gaomi Ancient City Site is a Eastern-Eastern site recorded in Weifang City. Gaomi Ancient City Site preserves Ancient City features in Gaomi City. Gaomi Ancient City Site joined the national list in 2019 near Weifang City. Gaomi Ancient City Site carries Ancient City heritage in Gaomi City, Weifang City.
 
 ## History
 Gaomi Ancient City Site in Gaomi City spans the Eastern-Eastern era. Gaomi Ancient City Site grew alongside Weifang City and Gaomi City.

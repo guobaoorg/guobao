@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Jintai Temple represents Taoist Architecture heritage in Weibin District, Baoji City. Jintai Temple lies in Shaanxi Province, within Baoji City and Weibin District. Jintai Temple joined the national list in 2013 near Baoji City. Jintai Temple carries Taoist Architecture heritage in Weibin District, Baoji City.
+Jintai Temple is a Ming-Qing building recorded in Baoji City. Jintai Temple lies in Shaanxi Province, within Baoji City and Weibin District. Jintai Temple joined the national list in 2013 near Baoji City. Jintai Temple carries Taoist Architecture heritage in Weibin District, Baoji City.
 
 ## History
 Jintai Temple has Ming-Qing origins in Baoji City. Jintai Temple shaped the Weibin District landscape across the Ming-Qing era. Jintai Temple reflects Ming-Qing building practice in Weibin District.
 
 ## Architecture
-At 34.3773 N, 107.1420 E, Jintai Temple shows building form. Details of Jintai Temple show Taoist Architecture work in Weibin District. Jintai Temple is recorded as Ming-Qing building in Weibin District.
+Jintai Temple shows Ming-Qing building form in Weibin District. Details of Jintai Temple show Taoist Architecture work in Weibin District. Jintai Temple is recorded as Ming-Qing building in Weibin District.
 
 ## Features
 Jintai Temple gives Weibin District a Ming-Qing reference within Baoji City. Jintai Temple connects Taoist Architecture heritage with Baoji City and Weibin District.

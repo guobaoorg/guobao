@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Baluntai Huangmiao Ancient Architecture Complex is located at 42.6683 N, 86.3235 E in Hejing County, Bayingolin Mongolian Autonomous Prefecture, Xinjiang Uygur Autonomous Region. Baluntai Huangmiao Ancient Architecture Complex is part of Tibetan Buddhism heritage in Bayingolin Mongolian Autonomous Prefecture. Baluntai Huangmiao Ancient Architecture Complex joined the national list in 2013 near Bayingolin Mongolian Autonomous Prefecture. Baluntai Huangmiao Ancient Architecture Complex is recorded as Qing building in Hejing County.
+Baluntai Huangmiao Ancient Architecture Complex is a Qing building in Hejing County, Bayingolin Mongolian Autonomous Prefecture, Xinjiang Uygur Autonomous Region. Baluntai Huangmiao Ancient Architecture Complex is part of Tibetan Buddhism heritage in Bayingolin Mongolian Autonomous Prefecture. Baluntai Huangmiao Ancient Architecture Complex joined the national list in 2013 near Bayingolin Mongolian Autonomous Prefecture. Baluntai Huangmiao Ancient Architecture Complex is recorded as Qing building in Hejing County.
 
 ## History
 Baluntai Huangmiao Ancient Architecture Complex reflects Qing life in Hejing County. Baluntai Huangmiao Ancient Architecture Complex shaped the Hejing County landscape across the Qing era.

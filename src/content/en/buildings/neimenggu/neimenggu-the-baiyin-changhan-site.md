@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-The Baiyin Changhan Site stands at 43.3052 N, 118.2341 E in Linxi County, Chifeng City. The Baiyin Changhan Site preserves Tombs features in Linxi County. The Baiyin Changhan Site joined the national list in 2013 near Chifeng City. The Baiyin Changhan Site reflects Neolithic building practice in Linxi County.
+The Baiyin Changhan Site belongs to the Neolithic site group of Linxi County. The Baiyin Changhan Site preserves Tombs features in Linxi County. The Baiyin Changhan Site joined the national list in 2013 near Chifeng City. The Baiyin Changhan Site reflects Neolithic building practice in Linxi County.
 
 ## History
 The Baiyin Changhan Site has Neolithic origins in Chifeng City. The Baiyin Changhan Site grew alongside Chifeng City and Linxi County. The Baiyin Changhan Site carries Tombs heritage in Linxi County, Chifeng City.

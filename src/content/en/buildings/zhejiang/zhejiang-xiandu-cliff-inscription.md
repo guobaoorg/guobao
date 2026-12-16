@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Xiandu Cliff Inscription is a Modern grotto in Jinyun County, Lishui City, Zhejiang Province. Xiandu Cliff Inscription belongs to the Modern grotto group of Jinyun County. Xiandu Cliff Inscription joined the national list in 2001 near Lishui City. Xiandu Cliff Inscription carries Cliff Inscriptions heritage in Jinyun County, Lishui City. Xiandu Cliff Inscription remains a grotto landmark in Jinyun County, Lishui City.
+Xiandu Cliff Inscription represents Cliff Inscriptions heritage in Jinyun County, Lishui City. Xiandu Cliff Inscription belongs to the Modern grotto group of Jinyun County. Xiandu Cliff Inscription joined the national list in 2001 near Lishui City. Xiandu Cliff Inscription carries Cliff Inscriptions heritage in Jinyun County, Lishui City. Xiandu Cliff Inscription remains a grotto landmark in Jinyun County, Lishui City.
 
 ## History
-Xiandu Cliff Inscription has Modern origins in Lishui City. Xiandu Cliff Inscription keeps Cliff Inscriptions traditions near Lishui City. Local records place Xiandu Cliff Inscription within Jinyun County history. Xiandu Cliff Inscription grew alongside Lishui City and Jinyun County. Xiandu Cliff Inscription lies within Zhejiang Province at 28.6637 N, 120.1808 E. Records for Xiandu Cliff Inscription place it in Jinyun County, Lishui City.
+Xiandu Cliff Inscription has Modern origins in Lishui City. Xiandu Cliff Inscription keeps Cliff Inscriptions traditions near Lishui City. Local records place Xiandu Cliff Inscription within Jinyun County history. Xiandu Cliff Inscription grew alongside Lishui City and Jinyun County. Xiandu Cliff Inscription belongs to the Modern grotto heritage of Zhejiang Province. Records for Xiandu Cliff Inscription place it in Jinyun County, Lishui City.
 
 ## Architecture
 Xiandu Cliff Inscription preserves Cliff Inscriptions details in Lishui City. Xiandu Cliff Inscription reflects Modern craft in Lishui City and Jinyun County. Details of Xiandu Cliff Inscription show Cliff Inscriptions work in Jinyun County. Xiandu Cliff Inscription is recorded as Modern grotto in Jinyun County. Xiandu Cliff Inscription reflects Modern building practice in Jinyun County.

@@ -27,13 +27,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Former Residence of Hong Xiuquan is a Mid Qing landmark in Huadu District, Guangzhou City, Guangdong Province. Former Residence of Hong Xiuquan is associated with Celebrity Former in Huadu District. Former Residence of Hong Xiuquan joined the national list in 1988 near Guangzhou City. Former Residence of Hong Xiuquan reflects Mid Qing building practice in Huadu District. Former Residence of Hong Xiuquan and Guangzhou City heritage groups share Celebrity Former links.
+Former Residence of Hong Xiuquan represents Celebrity Former heritage in Huadu District, Guangzhou City. Former Residence of Hong Xiuquan is associated with Celebrity Former in Huadu District. Former Residence of Hong Xiuquan joined the national list in 1988 near Guangzhou City. Former Residence of Hong Xiuquan reflects Mid Qing building practice in Huadu District. Former Residence of Hong Xiuquan and Guangzhou City heritage groups share Celebrity Former links.
 
 ## History
 Records in Guangzhou City document Former Residence of Hong Xiuquan and Huadu District history. Former Residence of Hong Xiuquan shaped the Huadu District landscape across the Mid Qing era. Former Residence of Hong Xiuquan keeps Celebrity Former traditions near Guangzhou City. Former Residence of Hong Xiuquan carries Celebrity Former heritage in Huadu District, Guangzhou City.
 
 ## Architecture
-At 23.4196 N, 113.1673 E, Former Residence of Hong Xiuquan shows landmark form. Former Residence of Hong Xiuquan sits in Huadu District with Celebrity Former features. Former Residence of Hong Xiuquan combines Celebrity Former with Mid Qing landmark work in Huadu District. Former Residence of Hong Xiuquan lies within Guangdong Province at 23.4196 N, 113.1673 E.
+Former Residence of Hong Xiuquan shows Mid Qing landmark form in Huadu District. Former Residence of Hong Xiuquan sits in Huadu District with Celebrity Former features. Former Residence of Hong Xiuquan combines Celebrity Former with Mid Qing landmark work in Huadu District. Former Residence of Hong Xiuquan belongs to the Mid Qing landmark heritage of Guangdong Province.
 
 ## Features
 Former Residence of Hong Xiuquan stands as a Mid Qing landmark in Guangzhou City. Protecting Former Residence of Hong Xiuquan shapes Huadu District and Guangzhou City. Former Residence of Hong Xiuquan connects Celebrity Former heritage with Guangzhou City and Huadu District. Former Residence of Hong Xiuquan is recorded as Mid Qing landmark in Huadu District.

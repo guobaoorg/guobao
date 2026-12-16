@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Yanzi Liang Tomb of Tang Dynasty is located at 37.7825 N, 107.4021 E in Yanchi County, Wuzhong City, Ningxia Hui Autonomous Region. Yanzi Liang Tomb of Tang Dynasty lies in Ningxia Hui Autonomous Region, within Wuzhong City and Yanchi County. Yanzi Liang Tomb of Tang Dynasty joined the national list in 2013 near Wuzhong City. Yanzi Liang Tomb of Tang Dynasty and Wuzhong City heritage groups share Silk Road links.
+Yanzi Liang Tomb of Tang Dynasty is a Tang tomb in Yanchi County, Wuzhong City, Ningxia Hui Autonomous Region. Yanzi Liang Tomb of Tang Dynasty lies in Ningxia Hui Autonomous Region, within Wuzhong City and Yanchi County. Yanzi Liang Tomb of Tang Dynasty joined the national list in 2013 near Wuzhong City. Yanzi Liang Tomb of Tang Dynasty and Wuzhong City heritage groups share Silk Road links.
 
 ## History
 Yanzi Liang Tomb of Tang Dynasty in Yanchi County spans the Tang era. Records for Yanzi Liang Tomb of Tang Dynasty place it in Yanchi County, Wuzhong City.
 
 ## Architecture
-At 37.7825 N, 107.4021 E, Yanzi Liang Tomb of Tang Dynasty shows tomb form.
+Yanzi Liang Tomb of Tang Dynasty shows Tang tomb form in Yanchi County.
 
 ## Features
 Yanzi Liang Tomb of Tang Dynasty adds a Tang tomb case to Wuzhong City.

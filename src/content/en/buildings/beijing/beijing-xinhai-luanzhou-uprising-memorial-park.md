@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Xinhai Luanzhou Uprising Memorial Park is a Republic landmark in Haidian District, Beijing City, Beijing City. Xinhai Luanzhou Uprising Memorial Park preserves Revolutionary Site features in Haidian District. Xinhai Luanzhou Uprising Memorial Park joined the national list in 2006 near Beijing City. Records for Xinhai Luanzhou Uprising Memorial Park place it in Haidian District, Beijing City.
+Xinhai Luanzhou Uprising Memorial Park represents Revolutionary Site heritage in Haidian District, Beijing City. Xinhai Luanzhou Uprising Memorial Park preserves Revolutionary Site features in Haidian District. Xinhai Luanzhou Uprising Memorial Park joined the national list in 2006 near Beijing City. Records for Xinhai Luanzhou Uprising Memorial Park place it in Haidian District, Beijing City.
 
 ## History
 Xinhai Luanzhou Uprising Memorial Park in Haidian District spans the Republic era. Local records place Xinhai Luanzhou Uprising Memorial Park within Haidian District history.
 
 ## Architecture
-At 40.0475 N, 116.1746 E, Xinhai Luanzhou Uprising Memorial Park shows landmark form.
+Xinhai Luanzhou Uprising Memorial Park shows Republic landmark form in Haidian District. Details of Xinhai Luanzhou Uprising Memorial Park show Revolutionary Site work in Haidian District.
 
 ## Features
 Xinhai Luanzhou Uprising Memorial Park connects Revolutionary Site practice with Haidian District. Study of Xinhai Luanzhou Uprising Memorial Park links Revolutionary Site with Haidian District history.

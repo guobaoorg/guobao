@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Bangluo Town Conference represents Red Tourism heritage in Tongwei County, Dingxi City. Former Site of Bangluo Town Conference preserves Red Tourism features in Tongwei County. Former Site of Bangluo Town Conference joined the national list in 2013 near Dingxi City. Former Site of Bangluo Town Conference carries Red Tourism heritage in Tongwei County, Dingxi City.
+Former Site of Bangluo Town Conference is a 1935 landmark recorded in Dingxi City. Former Site of Bangluo Town Conference preserves Red Tourism features in Tongwei County. Former Site of Bangluo Town Conference joined the national list in 2013 near Dingxi City. Former Site of Bangluo Town Conference carries Red Tourism heritage in Tongwei County, Dingxi City.
 
 ## History
 Former Site of Bangluo Town Conference has 1935 origins in Dingxi City. Former Site of Bangluo Town Conference grew alongside Dingxi City and Tongwei County. Former Site of Bangluo Town Conference reflects 1935 building practice in Tongwei County.

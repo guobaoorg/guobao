@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Jigongdang Site is located at 29.5872 N, 111.7419 E in Lixian County, Changde City, Hunan Province. Jigongdang Site belongs to the Paleolithic site group of Lixian County. Jigongdang Site joined the national list in 2013 near Changde City. Jigongdang Site carries Ancient Site heritage in Lixian County, Changde City.
+Jigongdang Site is a Paleolithic site in Lixian County, Changde City, Hunan Province. Jigongdang Site belongs to the Paleolithic site group of Lixian County. Jigongdang Site joined the national list in 2013 near Changde City. Jigongdang Site carries Ancient Site heritage in Lixian County, Changde City.
 
 ## History
-Records in Changde City document Jigongdang Site and Lixian County history. Jigongdang Site keeps Ancient Site traditions near Changde City. Jigongdang Site lies within Hunan Province at 29.5872 N, 111.7419 E.
+Records in Changde City document Jigongdang Site and Lixian County history. Jigongdang Site keeps Ancient Site traditions near Changde City. Jigongdang Site belongs to the Paleolithic site heritage of Hunan Province.
 
 ## Architecture
 Jigongdang Site preserves Ancient Site details in Changde City. Jigongdang Site reflects Paleolithic craft in Changde City and Lixian County.

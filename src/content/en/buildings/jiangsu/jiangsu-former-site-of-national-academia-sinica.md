@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of National Academia Sinica represents Glazed Tile heritage in Gulou District, Nanjing City. Former Site of National Academia Sinica lies in Jiangsu Province, within Nanjing City and Gulou District. Former Site of National Academia Sinica joined the national list in 2013 near Nanjing City. Former Site of National Academia Sinica remains a landmark landmark in Gulou District, Nanjing City.
+Former Site of National Academia Sinica is a 1933—1935 landmark recorded in Nanjing City. Former Site of National Academia Sinica lies in Jiangsu Province, within Nanjing City and Gulou District. Former Site of National Academia Sinica joined the national list in 2013 near Nanjing City. Former Site of National Academia Sinica remains a landmark landmark in Gulou District, Nanjing City.
 
 ## History
 Records in Nanjing City document Former Site of National Academia Sinica and Gulou District history. Records for Former Site of National Academia Sinica place it in Gulou District, Nanjing City.

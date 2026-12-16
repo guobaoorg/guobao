@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Duandian Kiln Site represents Ceramics heritage in Lushan County, Pingdingshan City. Duandian Kiln Site is part of Ceramics heritage in Pingdingshan City. Duandian Kiln Site joined the national list in 2006 near Pingdingshan City. Records for Duandian Kiln Site place it in Lushan County, Pingdingshan City.
+Duandian Kiln Site is a Tang-Song site recorded in Pingdingshan City. Duandian Kiln Site is part of Ceramics heritage in Pingdingshan City. Duandian Kiln Site joined the national list in 2006 near Pingdingshan City. Records for Duandian Kiln Site place it in Lushan County, Pingdingshan City.
 
 ## History
 Duandian Kiln Site in Lushan County spans the Tang-Song era. Duandian Kiln Site shaped the Lushan County landscape across the Tang-Song era. Duandian Kiln Site is recorded as Tang-Song site in Lushan County.

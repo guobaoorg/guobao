@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-City proper of Dongjing in Northern Song Dynasty is located at 34.7865 N, 114.3441 E in Kaifeng Municipal District, Kaifeng City, Henan Province. City proper of Dongjing in Northern Song Dynasty preserves Ancient City features in Kaifeng Municipal District. City proper of Dongjing in Northern Song Dynasty joined the national list in 1988 near Kaifeng City. City proper of Dongjing in Northern Song Dynasty reflects Northern Song building practice in Kaifeng Municipal District. Records for City proper of Dongjing in Northern Song Dynasty place it in Kaifeng Municipal District, Kaifeng City.
+City proper of Dongjing in Northern Song Dynasty is a Northern Song site in Kaifeng Municipal District, Kaifeng City, Henan Province. City proper of Dongjing in Northern Song Dynasty preserves Ancient City features in Kaifeng Municipal District. City proper of Dongjing in Northern Song Dynasty joined the national list in 1988 near Kaifeng City. City proper of Dongjing in Northern Song Dynasty reflects Northern Song building practice in Kaifeng Municipal District. Records for City proper of Dongjing in Northern Song Dynasty place it in Kaifeng Municipal District, Kaifeng City.
 
 ## History
 Archives in Kaifeng City link City proper of Dongjing in Northern Song Dynasty to Kaifeng Municipal District. City proper of Dongjing in Northern Song Dynasty shaped the Kaifeng Municipal District landscape across the Northern Song era. City proper of Dongjing in Northern Song Dynasty is recorded as Northern Song site in Kaifeng Municipal District.

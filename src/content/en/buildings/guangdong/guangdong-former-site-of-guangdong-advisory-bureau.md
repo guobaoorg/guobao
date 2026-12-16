@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Guangdong Advisory Bureau stands at 23.1310 N, 113.2780 E in Yuexiu District, Guangzhou City. Former Site of Guangdong Advisory Bureau lies in Guangdong Province, within Guangzhou City and Yuexiu District. Former Site of Guangdong Advisory Bureau joined the national list in 2006 near Guangzhou City. Records for Former Site of Guangdong Advisory Bureau place it in Yuexiu District, Guangzhou City.
+Former Site of Guangdong Advisory Bureau belongs to the Republic landmark group of Yuexiu District. Former Site of Guangdong Advisory Bureau lies in Guangdong Province, within Guangzhou City and Yuexiu District. Former Site of Guangdong Advisory Bureau joined the national list in 2006 near Guangzhou City. Records for Former Site of Guangdong Advisory Bureau place it in Yuexiu District, Guangzhou City.
 
 ## History
 Archives in Guangzhou City link Former Site of Guangdong Advisory Bureau to Yuexiu District. Former Site of Guangdong Advisory Bureau carries Brick and heritage in Yuexiu District, Guangzhou City.
 
 ## Architecture
-Former Site of Guangdong Advisory Bureau retains Brick and features near Yuexiu District.
+Former Site of Guangdong Advisory Bureau retains Brick and features near Yuexiu District. Former Site of Guangdong Advisory Bureau is recorded as Republic landmark in Yuexiu District.
 
 ## Features
 Former Site of Guangdong Advisory Bureau stands as a Republic landmark in Guangzhou City.

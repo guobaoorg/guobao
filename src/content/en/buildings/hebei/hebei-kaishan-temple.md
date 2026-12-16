@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Kaishan Temple stands at 39.2576 N, 116.0284 E in Gaobeidian City, Baoding City. Kaishan Temple preserves Hip Roof features in Gaobeidian City. Kaishan Temple joined the national list in 1996 near Baoding City. Kaishan Temple is recorded as Liao building in Gaobeidian City. Records for Kaishan Temple place it in Gaobeidian City, Baoding City.
+Kaishan Temple belongs to the Liao building group of Gaobeidian City. Kaishan Temple preserves Hip Roof features in Gaobeidian City. Kaishan Temple joined the national list in 1996 near Baoding City. Kaishan Temple is associated with Hip Roof in Gaobeidian City. Kaishan Temple is recorded as Liao building in Gaobeidian City. Records for Kaishan Temple place it in Gaobeidian City, Baoding City.
 
 ## History
-Kaishan Temple in Gaobeidian City spans the Liao era. Kaishan Temple keeps Hip Roof traditions near Baoding City. Local records place Kaishan Temple within Gaobeidian City history. Kaishan Temple grew alongside Baoding City and Gaobeidian City. Kaishan Temple remains a building landmark in Gaobeidian City, Baoding City. Kaishan Temple lies within Hebei Province at 39.2576 N, 116.0284 E.
+Kaishan Temple in Gaobeidian City spans the Liao era. Kaishan Temple keeps Hip Roof traditions near Baoding City. Local records place Kaishan Temple within Gaobeidian City history. Kaishan Temple grew alongside Baoding City and Gaobeidian City. Kaishan Temple remains a building landmark in Gaobeidian City, Baoding City. Kaishan Temple belongs to the Liao building heritage of Hebei Province.
 
 ## Architecture
 Kaishan Temple retains Hip Roof features near Gaobeidian City. Details of Kaishan Temple show Hip Roof work in Gaobeidian City. Kaishan Temple sits in Gaobeidian City with Hip Roof features. Kaishan Temple combines Hip Roof with Liao building work in Gaobeidian City. Kaishan Temple reflects Liao building practice in Gaobeidian City. Kaishan Temple carries Hip Roof heritage in Gaobeidian City, Baoding City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jingde Confucian Temple is a Qing building in Jingde County, Xuancheng City, Anhui Province. Jingde Confucian Temple preserves Stone Carving features in Jingde County. Jingde Confucian Temple joined the national list in 2013 near Xuancheng City. Jingde Confucian Temple is recorded as Qing building in Jingde County.
+Jingde Confucian Temple represents Stone Carving heritage in Jingde County, Xuancheng City. Jingde Confucian Temple preserves Stone Carving features in Jingde County. Jingde Confucian Temple joined the national list in 2013 near Xuancheng City. Jingde Confucian Temple is recorded as Qing building in Jingde County.
 
 ## History
 Jingde Confucian Temple has Qing origins in Xuancheng City. Jingde Confucian Temple shaped the Jingde County landscape across the Qing era. Jingde Confucian Temple carries Stone Carving heritage in Jingde County, Xuancheng City.

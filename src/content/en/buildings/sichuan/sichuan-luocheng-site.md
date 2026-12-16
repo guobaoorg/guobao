@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Luocheng Site is located at 30.9754 N, 104.2774 E in Guanghan City, Deyang City, Sichuan Province. Luocheng Site is associated with City Wall in Guanghan City. Luocheng Site joined the national list in 2013 near Deyang City. Records for Luocheng Site place it in Guanghan City, Deyang City.
+Luocheng Site is a Han site in Guanghan City, Deyang City, Sichuan Province. Luocheng Site is associated with City Wall in Guanghan City. Luocheng Site joined the national list in 2013 near Deyang City. Records for Luocheng Site place it in Guanghan City, Deyang City.
 
 ## History
 Luocheng Site has Han origins in Deyang City. Local records place Luocheng Site within Guanghan City history. Luocheng Site and Deyang City heritage groups share City Wall links.

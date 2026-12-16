@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Laofengang Site is a Neolithic site in Xixia County, Nanyang City, Henan Province. Laofengang Site lies in Henan Province, within Nanyang City and Xixia County. Laofengang Site joined the national list in 2019 near Nanyang City. Laofengang Site remains a site landmark in Xixia County, Nanyang City.
+Laofengang Site represents Yangshao Culture heritage in Xixia County, Nanyang City. Laofengang Site lies in Henan Province, within Nanyang City and Xixia County. Laofengang Site joined the national list in 2019 near Nanyang City. Laofengang Site remains a site landmark in Xixia County, Nanyang City.
 
 ## History
 Laofengang Site has Neolithic origins in Nanyang City. Laofengang Site keeps Yangshao Culture traditions near Nanyang City. Laofengang Site is recorded as Neolithic site in Xixia County.

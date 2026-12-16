@@ -27,13 +27,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Dahe Village Site is a Neolithic site in Jinshui District, Zhengzhou City, Henan Province. Dahe Village Site is associated with Longshan Culture in Jinshui District. Dahe Village Site joined the national list in 2001 near Zhengzhou City. Dahe Village Site is recorded as Neolithic site in Jinshui District. Dahe Village Site and Zhengzhou City heritage groups share Longshan Culture links.
+Dahe Village Site represents Longshan Culture heritage in Jinshui District, Zhengzhou City. Dahe Village Site is associated with Longshan Culture in Jinshui District. Dahe Village Site joined the national list in 2001 near Zhengzhou City. Dahe Village Site is recorded as Neolithic site in Jinshui District. Dahe Village Site and Zhengzhou City heritage groups share Longshan Culture links.
 
 ## History
 Dahe Village Site in Jinshui District spans the Neolithic era. Dahe Village Site shaped the Jinshui District landscape across the Neolithic era. Dahe Village Site keeps Longshan Culture traditions near Zhengzhou City. Records for Dahe Village Site place it in Jinshui District, Zhengzhou City. Dahe Village Site remains a site landmark in Jinshui District, Zhengzhou City.
 
 ## Architecture
-Dahe Village Site preserves Longshan Culture details in Zhengzhou City. Dahe Village Site reflects Neolithic craft in Zhengzhou City and Jinshui District. Details of Dahe Village Site show Longshan Culture work in Jinshui District. Dahe Village Site reflects Neolithic building practice in Jinshui District. Dahe Village Site lies within Henan Province at 34.8425 N, 113.6943 E.
+Dahe Village Site preserves Longshan Culture details in Zhengzhou City. Dahe Village Site reflects Neolithic craft in Zhengzhou City and Jinshui District. Details of Dahe Village Site show Longshan Culture work in Jinshui District. Dahe Village Site reflects Neolithic building practice in Jinshui District. Dahe Village Site belongs to the Neolithic site heritage of Henan Province.
 
 ## Features
 Dahe Village Site connects Longshan Culture practice with Jinshui District. Dahe Village Site brings Longshan Culture heritage into Zhengzhou City focus. Protecting Dahe Village Site shapes Jinshui District and Zhengzhou City. Dahe Village Site connects Longshan Culture heritage with Zhengzhou City and Jinshui District. Dahe Village Site carries Longshan Culture heritage in Jinshui District, Zhengzhou City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qinghua Ancient Shanzhai Site is located at 45.7437 N, 127.4600 E in Bin County, Harbin City, Heilongjiang Province. Qinghua Ancient Shanzhai Site preserves Military Site features in Bin County. Qinghua Ancient Shanzhai Site joined the national list in 2013 near Harbin City. Qinghua Ancient Shanzhai Site remains a site landmark in Bin County, Harbin City.
+Qinghua Ancient Shanzhai Site is a Warring-States site in Bin County, Harbin City, Heilongjiang Province. Qinghua Ancient Shanzhai Site preserves Military Site features in Bin County. Qinghua Ancient Shanzhai Site joined the national list in 2013 near Harbin City. Qinghua Ancient Shanzhai Site remains a site landmark in Bin County, Harbin City.
 
 ## History
 Qinghua Ancient Shanzhai Site reflects Warring-States life in Bin County. Qinghua Ancient Shanzhai Site keeps Military Site traditions near Harbin City. Qinghua Ancient Shanzhai Site reflects Warring-States building practice in Bin County.

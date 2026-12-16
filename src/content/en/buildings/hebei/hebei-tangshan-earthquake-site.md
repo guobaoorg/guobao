@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tangshan Earthquake Site is located at 39.6431 N, 118.1707 E in Lubei District, Tangshan City, Hebei Province. Tangshan Earthquake Site belongs to the 1976 landmark group of Lubei District. Tangshan Earthquake Site joined the national list in 2006 near Tangshan City. Tangshan Earthquake Site reflects 1976 building practice in Lubei District.
+Tangshan Earthquake Site is a 1976 landmark in Lubei District, Tangshan City, Hebei Province. Tangshan Earthquake Site belongs to the 1976 landmark group of Lubei District. Tangshan Earthquake Site joined the national list in 2006 near Tangshan City. Tangshan Earthquake Site reflects 1976 building practice in Lubei District.
 
 ## History
 Tangshan Earthquake Site has 1976 origins in Tangshan City. Tangshan Earthquake Site shaped the Lubei District landscape across the 1976 era. Tangshan Earthquake Site remains a landmark landmark in Lubei District, Tangshan City.

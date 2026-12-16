@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Menzikang represents Revolutionary Site heritage in Chengguan District, Lhasa City. Menzikang is part of Revolutionary Site heritage in Lhasa City. Menzikang joined the national list in 2013 near Lhasa City. Menzikang reflects 1916 building practice in Chengguan District.
+Menzikang is a 1916 building recorded in Lhasa City. Menzikang is part of Revolutionary Site heritage in Lhasa City. Menzikang joined the national list in 2013 near Lhasa City. Menzikang reflects 1916 building practice in Chengguan District.
 
 ## History
 Menzikang reflects 1916 life in Chengguan District. Menzikang grew alongside Lhasa City and Chengguan District. Menzikang is recorded as 1916 building in Chengguan District.

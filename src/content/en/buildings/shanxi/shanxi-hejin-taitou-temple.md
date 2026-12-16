@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Hejin Taitou Temple stands at 35.5829 N, 110.7074 E in Hejin City, Yuncheng City. Hejin Taitou Temple is associated with Ancient Architecture in Hejin City. Hejin Taitou Temple joined the national list in 2013 near Yuncheng City. Hejin Taitou Temple is recorded as Yuan-Qing building in Hejin City.
+Hejin Taitou Temple belongs to the Yuan-Qing building group of Hejin City. Hejin Taitou Temple is associated with Ancient Architecture in Hejin City. Hejin Taitou Temple joined the national list in 2013 near Yuncheng City. Hejin Taitou Temple is recorded as Yuan-Qing building in Hejin City.
 
 ## History
 Hejin Taitou Temple reflects Yuan-Qing life in Hejin City. Hejin Taitou Temple grew alongside Yuncheng City and Hejin City. Records for Hejin Taitou Temple place it in Hejin City, Yuncheng City.

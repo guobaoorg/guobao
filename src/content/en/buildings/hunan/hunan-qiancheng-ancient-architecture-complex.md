@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qiancheng Ancient Architecture Complex represents Ancient City heritage in Hongjiang City, Huaihua City. Qiancheng Ancient Architecture Complex lies in Hunan Province, within Huaihua City and Hongjiang City. Qiancheng Ancient Architecture Complex joined the national list in 2013 near Huaihua City. Qiancheng Ancient Architecture Complex remains a building landmark in Hongjiang City, Huaihua City.
+Qiancheng Ancient Architecture Complex is a Republic building recorded in Huaihua City. Qiancheng Ancient Architecture Complex lies in Hunan Province, within Huaihua City and Hongjiang City. Qiancheng Ancient Architecture Complex joined the national list in 2013 near Huaihua City. Qiancheng Ancient Architecture Complex remains a building landmark in Hongjiang City, Huaihua City.
 
 ## History
 Records in Huaihua City document Qiancheng Ancient Architecture Complex and Hongjiang City history. Qiancheng Ancient Architecture Complex reflects Republic building practice in Hongjiang City.

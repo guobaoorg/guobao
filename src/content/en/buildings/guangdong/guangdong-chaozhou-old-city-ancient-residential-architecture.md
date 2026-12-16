@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chaozhou Old City Ancient Residential Architecture Complex stands at 23.6597 N, 116.6182 E in Chao'an County, Chaozhou City. Chaozhou Old City Ancient Residential Architecture Complex is part of Lingnan Architecture heritage in Chaozhou City. Chaozhou Old City Ancient Residential Architecture Complex joined the national list in 2013 near Chaozhou City. Chaozhou Old City Ancient Residential Architecture Complex reflects Ming-Qing building practice in Chao'an County.
+Chaozhou Old City Ancient Residential Architecture Complex belongs to the Ming-Qing building group of Chao'an County. Chaozhou Old City Ancient Residential Architecture Complex is part of Lingnan Architecture heritage in Chaozhou City. Chaozhou Old City Ancient Residential Architecture Complex joined the national list in 2013 near Chaozhou City. Chaozhou Old City Ancient Residential Architecture Complex reflects Ming-Qing building practice in Chao'an County.
 
 ## History
 Chaozhou Old City Ancient Residential Architecture Complex in Chao'an County spans the Ming-Qing era. Records for Chaozhou Old City Ancient Residential Architecture Complex place it in Chao'an County, Chaozhou City.

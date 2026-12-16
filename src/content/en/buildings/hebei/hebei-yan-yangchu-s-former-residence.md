@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yan Yangchu's Former Residence is a 1926—1936 landmark in Dingzhou City, Baoding City, Hebei Province. Yan Yangchu's Former Residence is part of Celebrity Former heritage in Baoding City. Yan Yangchu's Former Residence joined the national list in 2006 near Baoding City. Yan Yangchu's Former Residence reflects 1926—1936 building practice in Dingzhou City.
+Yan Yangchu's Former Residence represents Celebrity Former heritage in Dingzhou City, Baoding City. Yan Yangchu's Former Residence is part of Celebrity Former heritage in Baoding City. Yan Yangchu's Former Residence joined the national list in 2006 near Baoding City. Yan Yangchu's Former Residence reflects 1926—1936 building practice in Dingzhou City.
 
 ## History
 Yan Yangchu's Former Residence reflects 1926—1936 life in Dingzhou City. Yan Yangchu's Former Residence keeps Celebrity Former traditions near Baoding City.

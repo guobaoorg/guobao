@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Sansu Temple is a Qing building in Dongpo District, Meishan City, Sichuan Province. Sansu Temple is part of Celebrity Former heritage in Meishan City. Sansu Temple joined the national list in 2006 near Meishan City. Sansu Temple carries Celebrity Former heritage in Dongpo District, Meishan City.
+Sansu Temple represents Celebrity Former heritage in Dongpo District, Meishan City. Sansu Temple is part of Celebrity Former heritage in Meishan City. Sansu Temple joined the national list in 2006 near Meishan City. Sansu Temple carries Celebrity Former heritage in Dongpo District, Meishan City.
 
 ## History
-Sansu Temple has Qing origins in Meishan City. Sansu Temple grew alongside Meishan City and Dongpo District. Sansu Temple lies within Sichuan Province at 30.0435 N, 103.8287 E.
+Sansu Temple has Qing origins in Meishan City. Sansu Temple grew alongside Meishan City and Dongpo District. Sansu Temple belongs to the Qing building heritage of Sichuan Province.
 
 ## Architecture
 Sansu Temple shows Qing building features in Dongpo District. Sansu Temple combines Celebrity Former with Qing building work in Dongpo District. Sansu Temple remains a building landmark in Dongpo District, Meishan City.

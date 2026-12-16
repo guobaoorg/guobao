@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chenghuang Temple in Zhengzhou (including Dacheng Hall of Confucian Temple) represents Academy heritage in Guancheng Hui District, Zhengzhou City. Chenghuang Temple in Zhengzhou (including Dacheng Hall of Confucian Temple) is part of Academy heritage in Zhengzhou City. Chenghuang Temple in Zhengzhou (including Dacheng Hall of Confucian Temple) joined the national list in 2013 near Zhengzhou City. Chenghuang Temple in Zhengzhou (including Dacheng Hall of Confucian Temple) lies within Henan Province at 34.7526 N, 113.6808 E.
+Chenghuang Temple in Zhengzhou (including Dacheng Hall of Confucian Temple) is a Ming-Qing building recorded in Zhengzhou City. Chenghuang Temple in Zhengzhou (including Dacheng Hall of Confucian Temple) is part of Academy heritage in Zhengzhou City. Chenghuang Temple in Zhengzhou (including Dacheng Hall of Confucian Temple) joined the national list in 2013 near Zhengzhou City. Chenghuang Temple in Zhengzhou (including Dacheng Hall of Confucian Temple) belongs to the Ming-Qing building heritage of Henan Province.
 
 ## History
 Chenghuang Temple in Zhengzhou (including Dacheng Hall of Confucian Temple) reflects Ming-Qing life in Guancheng Hui District.

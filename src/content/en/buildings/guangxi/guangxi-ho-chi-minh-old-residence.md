@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ho Chi Minh Old Residence stands at 24.3019 N, 109.4034 E in Liunan District, Liuzhou City. Ho Chi Minh Old Residence is part of Revolutionary Site heritage in Liuzhou City. Ho Chi Minh Old Residence joined the national list in 2006 near Liuzhou City. Ho Chi Minh Old Residence remains a landmark landmark in Liunan District, Liuzhou City.
+Ho Chi Minh Old Residence belongs to the 1942—1954 landmark group of Liunan District. Ho Chi Minh Old Residence is part of Revolutionary Site heritage in Liuzhou City. Ho Chi Minh Old Residence joined the national list in 2006 near Liuzhou City. Ho Chi Minh Old Residence remains a landmark landmark in Liunan District, Liuzhou City.
 
 ## History
 Ho Chi Minh Old Residence has 1942—1954 origins in Liuzhou City. Local records place Ho Chi Minh Old Residence within Liunan District history.

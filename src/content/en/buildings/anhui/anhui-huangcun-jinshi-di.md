@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Huangcun Jinshi Di stands at 29.8321 N, 118.1601 E in Xiuning County, Huangshan City. Huangcun Jinshi Di is part of Brick and heritage in Huangshan City. Huangcun Jinshi Di joined the national list in 2013 near Huangshan City. Huangcun Jinshi Di and Huangshan City heritage groups share Brick and links.
+Huangcun Jinshi Di belongs to the Ming building group of Xiuning County. Huangcun Jinshi Di is part of Brick and heritage in Huangshan City. Huangcun Jinshi Di joined the national list in 2013 near Huangshan City. Huangcun Jinshi Di and Huangshan City heritage groups share Brick and links.
 
 ## History
 Huangcun Jinshi Di in Xiuning County spans the Ming era. Local records place Huangcun Jinshi Di within Xiuning County history. Huangcun Jinshi Di carries Brick and heritage in Xiuning County, Huangshan City.

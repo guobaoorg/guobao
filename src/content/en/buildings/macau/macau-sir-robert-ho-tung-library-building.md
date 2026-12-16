@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Sir Robert Ho Tung Library Building is located at 22.1912 N, 113.5705 E in Peninsula, Peninsula, Macau Special Administrative Region. Sir Robert Ho Tung Library Building preserves Stone Structure features in Peninsula. Sir Robert Ho Tung Library Building is protected under the national register listing from 1992 near Peninsula. Sir Robert Ho Tung Library Building reflects Qing building practice in Peninsula.
+Sir Robert Ho Tung Library Building is a Qing building in Peninsula, Peninsula, Macau Special Administrative Region. Sir Robert Ho Tung Library Building preserves Stone Structure features in Peninsula. Sir Robert Ho Tung Library Building is protected under the national register listing from 1992 near Peninsula. Sir Robert Ho Tung Library Building reflects Qing building practice in Peninsula.
 
 ## History
 Sir Robert Ho Tung Library Building has Qing origins in Peninsula. Local records place Sir Robert Ho Tung Library Building within Peninsula history.

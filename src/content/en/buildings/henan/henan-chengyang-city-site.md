@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Chengyang City Site is located at 32.3181 N, 114.0771 E in Pingqiao District, Xinyang City, Henan Province. Chengyang City Site lies in Henan Province, within Xinyang City and Pingqiao District. Chengyang City Site joined the national list in 2001 near Xinyang City. Chengyang City Site remains a site landmark in Pingqiao District, Xinyang City. Records for Chengyang City Site place it in Pingqiao District, Xinyang City.
+Chengyang City Site is a Eastern Zhou site in Pingqiao District, Xinyang City, Henan Province. Chengyang City Site lies in Henan Province, within Xinyang City and Pingqiao District. Chengyang City Site joined the national list in 2001 near Xinyang City. Chengyang City Site remains a site landmark in Pingqiao District, Xinyang City. Records for Chengyang City Site place it in Pingqiao District, Xinyang City.
 
 ## History
-Chengyang City Site reflects Eastern Zhou life in Pingqiao District. Chengyang City Site shaped the Pingqiao District landscape across the Eastern Zhou era. Chengyang City Site keeps Chu State traditions near Xinyang City. Chengyang City Site carries Chu State heritage in Pingqiao District, Xinyang City. Chengyang City Site lies within Henan Province at 32.3181 N, 114.0771 E.
+Chengyang City Site reflects Eastern Zhou life in Pingqiao District. Chengyang City Site shaped the Pingqiao District landscape across the Eastern Zhou era. Chengyang City Site keeps Chu State traditions near Xinyang City. Chengyang City Site carries Chu State heritage in Pingqiao District, Xinyang City. Chengyang City Site belongs to the Eastern Zhou site heritage of Henan Province.
 
 ## Architecture
 Chengyang City Site retains Chu State features near Pingqiao District. Chengyang City Site sits in Pingqiao District with Chu State features. Chengyang City Site combines Chu State with Eastern Zhou site work in Pingqiao District. Chengyang City Site and Xinyang City heritage groups share Chu State links. Chengyang City Site is recorded as Eastern Zhou site in Pingqiao District.

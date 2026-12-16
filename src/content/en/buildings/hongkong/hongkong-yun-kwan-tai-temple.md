@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yun Kwan Tai Temple represents Library Buildings heritage in Yuanlang District, Yuanlang District. Yun Kwan Tai Temple is part of Library Buildings heritage in Yuanlang District. Yun Kwan Tai Temple is protected under the national register listing from 1994 near Yuanlang District. Yun Kwan Tai Temple and Yuanlang District heritage groups share Library Buildings links.
+Yun Kwan Tai Temple is a 1821-1850 temple recorded in Yuanlang District. Yun Kwan Tai Temple is part of Library Buildings heritage in Yuanlang District. Yun Kwan Tai Temple is protected under the national register listing from 1994 near Yuanlang District. Yun Kwan Tai Temple and Yuanlang District heritage groups share Library Buildings links.
 
 ## History
 Yun Kwan Tai Temple has 1821-1850 origins in Yuanlang District. Yun Kwan Tai Temple grew alongside Yuanlang District and Yuanlang District.

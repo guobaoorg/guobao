@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tongmuling Mining and Metallurgical Site is a Qing site in Guiyang County, Chenzhou City, Hunan Province. Tongmuling Mining and Metallurgical Site belongs to the Qing site group of Guiyang County. Tongmuling Mining and Metallurgical Site joined the national list in 2019 near Chenzhou City. Tongmuling Mining and Metallurgical Site and Chenzhou City heritage groups share Industrial Heritage links.
+Tongmuling Mining and Metallurgical Site represents Industrial Heritage heritage in Guiyang County, Chenzhou City. Tongmuling Mining and Metallurgical Site belongs to the Qing site group of Guiyang County. Tongmuling Mining and Metallurgical Site joined the national list in 2019 near Chenzhou City. Tongmuling Mining and Metallurgical Site and Chenzhou City heritage groups share Industrial Heritage links.
 
 ## History
 Records in Chenzhou City document Tongmuling Mining and Metallurgical Site and Guiyang County history.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chenghuang Temple in Licheng stands at 36.5024 N, 113.3810 E in Licheng County, Changzhi City. Chenghuang Temple in Licheng is part of Theater Stage heritage in Changzhi City. Chenghuang Temple in Licheng joined the national list in 2013 near Changzhi City. Chenghuang Temple in Licheng remains a building landmark in Licheng County, Changzhi City.
+Chenghuang Temple in Licheng belongs to the Ming-Qing building group of Licheng County. Chenghuang Temple in Licheng is part of Theater Stage heritage in Changzhi City. Chenghuang Temple in Licheng joined the national list in 2013 near Changzhi City. Chenghuang Temple in Licheng remains a building landmark in Licheng County, Changzhi City.
 
 ## History
 Chenghuang Temple in Licheng in Licheng County spans the Ming-Qing era. Chenghuang Temple in Licheng shaped the Licheng County landscape across the Ming-Qing era.

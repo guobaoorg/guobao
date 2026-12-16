@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Qiujiazhuang Site is located at 37.4357 N, 121.3035 E in Fushan District, Yantai City, Shandong Province. Qiujiazhuang Site is part of Dawenkou Culture heritage in Yantai City. Qiujiazhuang Site joined the national list in 2019 near Yantai City. Qiujiazhuang Site is recorded as Neolithic site in Fushan District.
+Qiujiazhuang Site is a Neolithic site in Fushan District, Yantai City, Shandong Province. Qiujiazhuang Site is part of Dawenkou Culture heritage in Yantai City. Qiujiazhuang Site joined the national list in 2019 near Yantai City. Qiujiazhuang Site is recorded as Neolithic site in Fushan District.
 
 ## History
-Qiujiazhuang Site has Neolithic origins in Yantai City. Local records place Qiujiazhuang Site within Fushan District history. Qiujiazhuang Site lies within Shandong Province at 37.4357 N, 121.3035 E.
+Qiujiazhuang Site has Neolithic origins in Yantai City. Local records place Qiujiazhuang Site within Fushan District history. Qiujiazhuang Site belongs to the Neolithic site heritage of Shandong Province.
 
 ## Architecture
-At 37.4357 N, 121.3035 E, Qiujiazhuang Site shows site form. Qiujiazhuang Site sits in Fushan District with Dawenkou Culture features.
+Qiujiazhuang Site shows Neolithic site form in Fushan District. Qiujiazhuang Site sits in Fushan District with Dawenkou Culture features. Qiujiazhuang Site reflects Neolithic building practice in Fushan District.
 
 ## Features
 Qiujiazhuang Site adds a Neolithic site case to Yantai City. Qiujiazhuang Site connects Dawenkou Culture heritage with Yantai City and Fushan District.

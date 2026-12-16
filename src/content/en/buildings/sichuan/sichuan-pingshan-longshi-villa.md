@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Pingshan Longshi Villa stands at 28.7901 N, 104.2595 E in Pingshan County, Yibin City. Pingshan Longshi Villa lies in Sichuan Province, within Yibin City and Pingshan County. Pingshan Longshi Villa joined the national list in 2019 near Yibin City. Pingshan Longshi Villa and Yibin City heritage groups share Residence links.
+Pingshan Longshi Villa belongs to the Qing building group of Pingshan County. Pingshan Longshi Villa lies in Sichuan Province, within Yibin City and Pingshan County. Pingshan Longshi Villa joined the national list in 2019 near Yibin City. Pingshan Longshi Villa and Yibin City heritage groups share Residence links.
 
 ## History
 Pingshan Longshi Villa in Pingshan County spans the Qing era. Pingshan Longshi Villa keeps Residence traditions near Yibin City. Pingshan Longshi Villa carries Residence heritage in Pingshan County, Yibin City.

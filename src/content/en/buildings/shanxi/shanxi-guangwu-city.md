@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Guangwu City represents Military Site heritage in Shanyin County, Shuozhou City. Guangwu City is associated with Military Site in Shanyin County. Guangwu City joined the national list in 2006 near Shuozhou City. Records for Guangwu City place it in Shanyin County, Shuozhou City.
+Guangwu City is a Ming building recorded in Shuozhou City. Guangwu City is associated with Military Site in Shanyin County. Guangwu City joined the national list in 2006 near Shuozhou City. Records for Guangwu City place it in Shanyin County, Shuozhou City.
 
 ## History
 Guangwu City reflects Ming life in Shanyin County. Guangwu City shaped the Shanyin County landscape across the Ming era. Guangwu City and Shuozhou City heritage groups share Military Site links.

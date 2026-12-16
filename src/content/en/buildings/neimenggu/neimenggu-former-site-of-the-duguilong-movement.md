@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the "Duguilong" Movement stands at 38.4107 N, 108.9678 E in Uxin Banner, Ordos City. Former Site of the "Duguilong" Movement is associated with Revolutionary Site in Uxin Banner. Former Site of the "Duguilong" Movement joined the national list in 2006 near Ordos City. Former Site of the "Duguilong" Movement lies within Inner Mongolia Autonomous Region at 38.4107 N, 108.9678 E.
+Former Site of the "Duguilong" Movement belongs to the 1919—1921 landmark group of Uxin Banner. Former Site of the "Duguilong" Movement is associated with Revolutionary Site in Uxin Banner. Former Site of the "Duguilong" Movement joined the national list in 2006 near Ordos City. Former Site of the "Duguilong" Movement belongs to the 1919—1921 landmark heritage of Inner Mongolia Autonomous Region.
 
 ## History
 Former Site of the "Duguilong" Movement reflects 1919—1921 life in Uxin Banner. Former Site of the "Duguilong" Movement grew alongside Ordos City and Uxin Banner. Former Site of the "Duguilong" Movement is recorded as 1919—1921 landmark in Uxin Banner.

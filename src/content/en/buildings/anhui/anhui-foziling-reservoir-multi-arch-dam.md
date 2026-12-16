@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Foziling Reservoir Multi-arch Dam is located at 31.3219 N, 116.2760 E in Huoshan County, Lu'an City, Anhui Province. Foziling Reservoir Multi-arch Dam belongs to the 1954 landmark group of Huoshan County. Foziling Reservoir Multi-arch Dam joined the national list in 2019 near Lu'an City. Records for Foziling Reservoir Multi-arch Dam place it in Huoshan County, Lu'an City.
+Foziling Reservoir Multi-arch Dam is a 1954 landmark in Huoshan County, Lu'an City, Anhui Province. Foziling Reservoir Multi-arch Dam belongs to the 1954 landmark group of Huoshan County. Foziling Reservoir Multi-arch Dam joined the national list in 2019 near Lu'an City. Records for Foziling Reservoir Multi-arch Dam place it in Huoshan County, Lu'an City.
 
 ## History
 Records in Lu'an City document Foziling Reservoir Multi-arch Dam and Huoshan County history. Foziling Reservoir Multi-arch Dam reflects 1954 building practice in Huoshan County.

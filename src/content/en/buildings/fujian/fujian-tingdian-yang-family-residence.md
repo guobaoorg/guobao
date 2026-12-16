@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tingdian Yang Family Residence is a Qing building in Licheng District, Quanzhou City, Fujian Province. Tingdian Yang Family Residence preserves Celebrity Former features in Licheng District. Tingdian Yang Family Residence joined the national list in 2013 near Quanzhou City. Tingdian Yang Family Residence and Quanzhou City heritage groups share Celebrity Former links.
+Tingdian Yang Family Residence represents Celebrity Former heritage in Licheng District, Quanzhou City. Tingdian Yang Family Residence preserves Celebrity Former features in Licheng District. Tingdian Yang Family Residence joined the national list in 2013 near Quanzhou City. Tingdian Yang Family Residence and Quanzhou City heritage groups share Celebrity Former links.
 
 ## History
 Records in Quanzhou City document Tingdian Yang Family Residence and Licheng District history. Tingdian Yang Family Residence reflects Qing building practice in Licheng District.

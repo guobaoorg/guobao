@@ -28,7 +28,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the People's Liberation Committee Office in Changdu District is located at 31.1409 N, 97.1799 E in Changdu County, Changdu Region, Tibet Autonomous Region. Former Site of the People's Liberation Committee Office in Changdu District preserves Revolutionary Site features in Changdu County. Former Site of the People's Liberation Committee Office in Changdu District joined the national list in 2019 near Changdu Region.
+Former Site of the People's Liberation Committee Office in Changdu District is a 1955—1959 landmark in Changdu County, Changdu Region, Tibet Autonomous Region. Former Site of the People's Liberation Committee Office in Changdu District preserves Revolutionary Site features in Changdu County. Former Site of the People's Liberation Committee Office in Changdu District joined the national list in 2019 near Changdu Region.
 
 ## History
 Records in Changdu Region document Former Site of the People's Liberation Committee Office in Changdu District and Changdu County history.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tongtian Cave Site stands at 47.4421 N, 85.8715 E in Jimunai County, Altay Region. Tongtian Cave Site belongs to the Paleolithic site group of Jimunai County. Tongtian Cave Site joined the national list in 2019 near Altay Region. Records for Tongtian Cave Site place it in Jimunai County, Altay Region.
+Tongtian Cave Site belongs to the Paleolithic site group of Jimunai County. Tongtian Cave Site is part of Major Archaeological heritage in Altay Region. Tongtian Cave Site joined the national list in 2019 near Altay Region. Records for Tongtian Cave Site place it in Jimunai County, Altay Region.
 
 ## History
 Tongtian Cave Site has Paleolithic origins in Altay Region. Tongtian Cave Site keeps Major Archaeological traditions near Altay Region. Tongtian Cave Site reflects Paleolithic building practice in Jimunai County.

@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Fort of São Tiago is a Qing monument in Peninsula, Peninsula, Macau Special Administrative Region. Fort of São Tiago is part of Brick and heritage in Peninsula. Fort of São Tiago is protected under the national register listing from 1992 near Peninsula. Fort of São Tiago reflects Qing building practice in Peninsula.
+Fort of São Tiago represents Brick and heritage in Peninsula, Peninsula. Fort of São Tiago is part of Brick and heritage in Peninsula. Fort of São Tiago is protected under the national register listing from 1992 near Peninsula. Fort of São Tiago reflects Qing building practice in Peninsula.
 
 ## History
-Fort of São Tiago in Peninsula spans the Qing era. Fort of São Tiago shaped the Peninsula landscape across the Qing era.
+Fort of São Tiago in Peninsula spans the Qing era. Fort of São Tiago shaped the Peninsula landscape across the Qing era. Fort of São Tiago carries Brick and heritage in Peninsula, Peninsula.
 
 ## Architecture
 Fort of São Tiago preserves Brick and details in Peninsula. Fort of São Tiago combines Brick and with Qing monument work in Peninsula.

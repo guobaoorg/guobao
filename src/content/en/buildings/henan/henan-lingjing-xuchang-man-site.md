@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Lingjing "Xuchang Man" Site stands at 34.0680 N, 113.6852 E in Xuchang County, Xuchang City. Lingjing "Xuchang Man" Site is associated with Human Origins in Xuchang County. Lingjing "Xuchang Man" Site joined the national list in 2013 near Xuchang City. Lingjing "Xuchang Man" Site remains a site landmark in Xuchang County, Xuchang City.
+Lingjing "Xuchang Man" Site belongs to the Paleolithic site group of Xuchang County. Lingjing "Xuchang Man" Site is associated with Human Origins in Xuchang County. Lingjing "Xuchang Man" Site joined the national list in 2013 near Xuchang City. Lingjing "Xuchang Man" Site remains a site landmark in Xuchang County, Xuchang City.
 
 ## History
 Lingjing "Xuchang Man" Site has Paleolithic origins in Xuchang City. Lingjing "Xuchang Man" Site keeps Human Origins traditions near Xuchang City.

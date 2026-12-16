@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shouchang Bridge represents Bridge heritage in Deqing County, Huzhou City. Shouchang Bridge preserves Bridge features in Deqing County. Shouchang Bridge joined the national list in 2006 near Huzhou City. Shouchang Bridge remains a building landmark in Deqing County, Huzhou City.
+Shouchang Bridge is a Song building recorded in Huzhou City. Shouchang Bridge preserves Bridge features in Deqing County. Shouchang Bridge joined the national list in 2006 near Huzhou City. Shouchang Bridge remains a building landmark in Deqing County, Huzhou City.
 
 ## History
 Shouchang Bridge has Song origins in Huzhou City. Local records place Shouchang Bridge within Deqing County history. Records for Shouchang Bridge place it in Deqing County, Huzhou City.

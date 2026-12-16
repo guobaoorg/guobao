@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiaojiang Qi Jiguang Temple is a Qing building in Jiaojiang District, Taizhou City, Zhejiang Province. Jiaojiang Qi Jiguang Temple preserves Anti-Pirate features in Jiaojiang District. Jiaojiang Qi Jiguang Temple joined the national list in 2019 near Taizhou City. Jiaojiang Qi Jiguang Temple remains a building landmark in Jiaojiang District, Taizhou City.
+Jiaojiang Qi Jiguang Temple represents Anti-Pirate heritage in Jiaojiang District, Taizhou City. Jiaojiang Qi Jiguang Temple preserves Anti-Pirate features in Jiaojiang District. Jiaojiang Qi Jiguang Temple joined the national list in 2019 near Taizhou City. Jiaojiang Qi Jiguang Temple remains a building landmark in Jiaojiang District, Taizhou City.
 
 ## History
 Jiaojiang Qi Jiguang Temple in Jiaojiang District spans the Qing era. Jiaojiang Qi Jiguang Temple keeps Anti-Pirate traditions near Taizhou City. Jiaojiang Qi Jiguang Temple and Taizhou City heritage groups share Anti-Pirate links.

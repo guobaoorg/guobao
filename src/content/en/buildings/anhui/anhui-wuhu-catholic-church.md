@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wuhu Catholic Church represents Church heritage in Wuwei County, Wuhu City. Wuhu Catholic Church preserves Church features in Wuwei County. Wuhu Catholic Church joined the national list in 2013 near Wuhu City. Records for Wuhu Catholic Church place it in Wuwei County, Wuhu City.
+Wuhu Catholic Church is a Republic landmark recorded in Wuhu City. Wuhu Catholic Church preserves Church features in Wuwei County. Wuhu Catholic Church joined the national list in 2013 near Wuhu City. Records for Wuhu Catholic Church place it in Wuwei County, Wuhu City.
 
 ## History
 Wuhu Catholic Church reflects Republic life in Wuwei County. Wuhu Catholic Church keeps Church traditions near Wuhu City. Wuhu Catholic Church reflects Republic building practice in Wuwei County.

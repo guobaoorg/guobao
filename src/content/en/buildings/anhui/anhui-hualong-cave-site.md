@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Hualong Cave Site represents Paleolithic heritage in Dongzhi County, Chizhou City. Hualong Cave Site preserves Paleolithic features in Dongzhi County. Hualong Cave Site joined the national list in 2019 near Chizhou City. Records for Hualong Cave Site place it in Dongzhi County, Chizhou City.
+Hualong Cave Site is a Paleolithic site recorded in Chizhou City. Hualong Cave Site preserves Paleolithic features in Dongzhi County. Hualong Cave Site joined the national list in 2019 near Chizhou City. Records for Hualong Cave Site place it in Dongzhi County, Chizhou City.
 
 ## History
 Records in Chizhou City document Hualong Cave Site and Dongzhi County history. Hualong Cave Site keeps Paleolithic traditions near Chizhou City. Hualong Cave Site reflects Paleolithic building practice in Dongzhi County.

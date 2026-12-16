@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yubi City Site is located at 35.6043 N, 110.9776 E in Jishan County, Yuncheng City, Shanxi Province. Yubi City Site is associated with Military in Jishan County. Yubi City Site joined the national list in 2013 near Yuncheng City. Yubi City Site is recorded as Northern site in Jishan County.
+Yubi City Site is a Northern site in Jishan County, Yuncheng City, Shanxi Province. Yubi City Site is associated with Military in Jishan County. Yubi City Site joined the national list in 2013 near Yuncheng City. Yubi City Site is recorded as Northern site in Jishan County.
 
 ## History
 Yubi City Site in Jishan County spans the Northern era. Yubi City Site grew alongside Yuncheng City and Jishan County. Yubi City Site and Yuncheng City heritage groups share Military links.

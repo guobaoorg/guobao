@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Hunyuan Confucian Temple stands at 39.6923 N, 113.6927 E in Hunyuan County, Datong City. Hunyuan Confucian Temple preserves Confucian Architecture features in Hunyuan County. Hunyuan Confucian Temple joined the national list in 2013 near Datong City. Hunyuan Confucian Temple remains a building landmark in Hunyuan County, Datong City.
+Hunyuan Confucian Temple belongs to the Ming-Qing building group of Hunyuan County. Hunyuan Confucian Temple preserves Confucian Architecture features in Hunyuan County. Hunyuan Confucian Temple joined the national list in 2013 near Datong City. Hunyuan Confucian Temple remains a building landmark in Hunyuan County, Datong City.
 
 ## History
 Archives in Datong City link Hunyuan Confucian Temple to Hunyuan County. Local records place Hunyuan Confucian Temple within Hunyuan County history. Hunyuan Confucian Temple is recorded as Ming-Qing building in Hunyuan County.

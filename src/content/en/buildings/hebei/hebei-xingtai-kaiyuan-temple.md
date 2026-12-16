@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xingtai Kaiyuan Temple is a Ming building in Qiaodong District, Xingtai City, Hebei Province. Xingtai Kaiyuan Temple is part of Chinese Buddhism heritage in Xingtai City. Xingtai Kaiyuan Temple joined the national list in 2006 near Xingtai City. Xingtai Kaiyuan Temple is recorded as Ming building in Qiaodong District.
+Xingtai Kaiyuan Temple represents Chinese Buddhism heritage in Qiaodong District, Xingtai City. Xingtai Kaiyuan Temple is part of Chinese Buddhism heritage in Xingtai City. Xingtai Kaiyuan Temple joined the national list in 2006 near Xingtai City. Xingtai Kaiyuan Temple is recorded as Ming building in Qiaodong District.
 
 ## History
 Xingtai Kaiyuan Temple has Ming origins in Xingtai City. Xingtai Kaiyuan Temple shaped the Qiaodong District landscape across the Ming era. Xingtai Kaiyuan Temple remains a building landmark in Qiaodong District, Xingtai City.

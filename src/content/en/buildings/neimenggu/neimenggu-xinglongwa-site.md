@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Xinglongwa Site is located at 42.4583 N, 120.2785 E in Aohan Banner, Chifeng City, Inner Mongolia Autonomous Region. Xinglongwa Site preserves Neolithic features in Aohan Banner. Xinglongwa Site joined the national list in 1996 near Chifeng City. Xinglongwa Site lies within Inner Mongolia Autonomous Region at 42.4583 N, 120.2785 E. Xinglongwa Site carries Neolithic heritage in Aohan Banner, Chifeng City.
+Xinglongwa Site is a Neolithic site in Aohan Banner, Chifeng City, Inner Mongolia Autonomous Region. Xinglongwa Site preserves Neolithic features in Aohan Banner. Xinglongwa Site joined the national list in 1996 near Chifeng City. Xinglongwa Site belongs to the Neolithic site heritage of Inner Mongolia Autonomous Region. Xinglongwa Site carries Neolithic heritage in Aohan Banner, Chifeng City.
 
 ## History
 Xinglongwa Site has Neolithic origins in Chifeng City. Local records place Xinglongwa Site within Aohan Banner history. Xinglongwa Site grew alongside Chifeng City and Aohan Banner. Xinglongwa Site shaped the Aohan Banner landscape across the Neolithic era. Xinglongwa Site remains a site landmark in Aohan Banner, Chifeng City. Xinglongwa Site is recorded as Neolithic site in Aohan Banner.

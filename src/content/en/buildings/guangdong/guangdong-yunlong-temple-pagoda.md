@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Yunlong Temple Pagoda is located at 25.1451 N, 113.7737 E in Renhua County, Shaoguan City, Guangdong Province. Yunlong Temple Pagoda lies in Guangdong Province, within Shaoguan City and Renhua County. Yunlong Temple Pagoda joined the national list in 1988 near Shaoguan City. Records for Yunlong Temple Pagoda place it in Renhua County, Shaoguan City. Yunlong Temple Pagoda remains a building landmark in Renhua County, Shaoguan City.
+Yunlong Temple Pagoda is a Tang building in Renhua County, Shaoguan City, Guangdong Province. Yunlong Temple Pagoda lies in Guangdong Province, within Shaoguan City and Renhua County. Yunlong Temple Pagoda joined the national list in 1988 near Shaoguan City. Records for Yunlong Temple Pagoda place it in Renhua County, Shaoguan City. Yunlong Temple Pagoda remains a building landmark in Renhua County, Shaoguan City.
 
 ## History
-Records in Shaoguan City document Yunlong Temple Pagoda and Renhua County history. Local records place Yunlong Temple Pagoda within Renhua County history. Yunlong Temple Pagoda grew alongside Shaoguan City and Renhua County. Yunlong Temple Pagoda reflects Tang building practice in Renhua County. Yunlong Temple Pagoda lies within Guangdong Province at 25.1451 N, 113.7737 E.
+Records in Shaoguan City document Yunlong Temple Pagoda and Renhua County history. Local records place Yunlong Temple Pagoda within Renhua County history. Yunlong Temple Pagoda grew alongside Shaoguan City and Renhua County. Yunlong Temple Pagoda reflects Tang building practice in Renhua County. Yunlong Temple Pagoda belongs to the Tang building heritage of Guangdong Province.
 
 ## Architecture
 Yunlong Temple Pagoda in Renhua County shows building form from the Tang era. Yunlong Temple Pagoda sits in Renhua County with Pavilion Style features. Yunlong Temple Pagoda combines Pavilion Style with Tang building work in Renhua County. Yunlong Temple Pagoda and Shaoguan City heritage groups share Pavilion Style links. Yunlong Temple Pagoda is recorded as Tang building in Renhua County.

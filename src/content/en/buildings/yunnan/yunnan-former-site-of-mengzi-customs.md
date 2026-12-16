@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Mengzi Customs is located at 23.3435 N, 103.4912 E in Mengzi City, Honghe Hani and Yi Autonomous Prefecture, Yunnan Province. Former Site of Mengzi Customs is associated with Eclecticism in Mengzi City. Former Site of Mengzi Customs joined the national list in 2006 near Honghe Hani and Yi Autonomous Prefecture. Former Site of Mengzi Customs carries Eclecticism heritage in Mengzi City, Honghe Hani and Yi Autonomous Prefecture.
+Former Site of Mengzi Customs is a Republic landmark in Mengzi City, Honghe Hani and Yi Autonomous Prefecture, Yunnan Province. Former Site of Mengzi Customs is associated with Eclecticism in Mengzi City. Former Site of Mengzi Customs joined the national list in 2006 near Honghe Hani and Yi Autonomous Prefecture. Former Site of Mengzi Customs carries Eclecticism heritage in Mengzi City, Honghe Hani and Yi Autonomous Prefecture.
 
 ## History
 Records in Honghe Hani and Yi Autonomous Prefecture document Former Site of Mengzi Customs and Mengzi City history.

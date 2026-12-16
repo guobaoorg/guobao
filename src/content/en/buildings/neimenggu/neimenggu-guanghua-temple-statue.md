@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Guanghua Temple Statue represents Northern Wei heritage in Tumote Left Banner, Hohhot City. Guanghua Temple Statue is part of Northern Wei heritage in Hohhot City. Guanghua Temple Statue joined the national list in 2013 near Hohhot City. Guanghua Temple Statue remains a grotto landmark in Tumote Left Banner, Hohhot City.
+Guanghua Temple Statue is a Ming-Qing grotto recorded in Hohhot City. Guanghua Temple Statue is part of Northern Wei heritage in Hohhot City. Guanghua Temple Statue joined the national list in 2013 near Hohhot City. Guanghua Temple Statue remains a grotto landmark in Tumote Left Banner, Hohhot City.
 
 ## History
 Guanghua Temple Statue in Tumote Left Banner spans the Ming-Qing era. Local records place Guanghua Temple Statue within Tumote Left Banner history.
 
 ## Architecture
-At 40.7281 N, 111.1572 E, Guanghua Temple Statue shows grotto form. Details of Guanghua Temple Statue show Northern Wei work in Tumote Left Banner.
+Guanghua Temple Statue shows Ming-Qing grotto form in Tumote Left Banner. Details of Guanghua Temple Statue show Northern Wei work in Tumote Left Banner.
 
 ## Features
 Guanghua Temple Statue links Tumote Left Banner with Hohhot City history. Study of Guanghua Temple Statue links Northern Wei with Tumote Left Banner history.

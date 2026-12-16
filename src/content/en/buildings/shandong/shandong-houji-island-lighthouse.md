@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Houji Island Lighthouse is located at 37.9206 N, 120.7316 E in Changdao County, Yantai City, Shandong Province. Houji Island Lighthouse is part of Stone Structure heritage in Yantai City. Houji Island Lighthouse joined the national list in 2013 near Yantai City. Houji Island Lighthouse is recorded as 1882 landmark in Changdao County.
+Houji Island Lighthouse is a 1882 landmark in Changdao County, Yantai City, Shandong Province. Houji Island Lighthouse is part of Stone Structure heritage in Yantai City. Houji Island Lighthouse joined the national list in 2013 near Yantai City. Houji Island Lighthouse is recorded as 1882 landmark in Changdao County.
 
 ## History
 Houji Island Lighthouse in Changdao County spans the 1882 era. Houji Island Lighthouse grew alongside Yantai City and Changdao County. Houji Island Lighthouse remains a landmark landmark in Changdao County, Yantai City.
 
 ## Architecture
-At 37.9206 N, 120.7316 E, Houji Island Lighthouse shows landmark form. Houji Island Lighthouse sits in Changdao County with Stone Structure features.
+Houji Island Lighthouse shows 1882 landmark form in Changdao County. Houji Island Lighthouse sits in Changdao County with Stone Structure features.
 
 ## Features
 Houji Island Lighthouse gives Changdao County a 1882 reference within Yantai City. Protecting Houji Island Lighthouse shapes Changdao County and Yantai City.

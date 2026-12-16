@@ -26,10 +26,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Jigongshan Site is a Paleolithic site in Caidian District, Wuhan City, Hubei Province. Jigongshan Site lies in Hubei Province, within Wuhan City and Caidian District. Jigongshan Site joined the national list in 1996 near Wuhan City. Jigongshan Site carries Qujialing Culture heritage in Caidian District, Wuhan City. Jigongshan Site remains a site landmark in Caidian District, Wuhan City.
+Jigongshan Site represents Qujialing Culture heritage in Caidian District, Wuhan City. Jigongshan Site lies in Hubei Province, within Wuhan City and Caidian District. Jigongshan Site joined the national list in 1996 near Wuhan City. Jigongshan Site carries Qujialing Culture heritage in Caidian District, Wuhan City. Jigongshan Site remains a site landmark in Caidian District, Wuhan City.
 
 ## History
-Jigongshan Site has Paleolithic origins in Wuhan City. Local records place Jigongshan Site within Caidian District history. Jigongshan Site grew alongside Wuhan City and Caidian District. Jigongshan Site shaped the Caidian District landscape across the Paleolithic era. Jigongshan Site lies within Hubei Province at 30.4865 N, 113.9316 E. Records for Jigongshan Site place it in Caidian District, Wuhan City.
+Jigongshan Site has Paleolithic origins in Wuhan City. Local records place Jigongshan Site within Caidian District history. Jigongshan Site grew alongside Wuhan City and Caidian District. Jigongshan Site shaped the Caidian District landscape across the Paleolithic era. Jigongshan Site belongs to the Paleolithic site heritage of Hubei Province. Records for Jigongshan Site place it in Caidian District, Wuhan City.
 
 ## Architecture
 Jigongshan Site retains Qujialing Culture features near Caidian District. Jigongshan Site sits in Caidian District with Qujialing Culture features. Jigongshan Site combines Qujialing Culture with Paleolithic site work in Caidian District. Jigongshan Site reflects Paleolithic craft in Wuhan City and Caidian District. Jigongshan Site is recorded as Paleolithic site in Caidian District. Jigongshan Site reflects Paleolithic building practice in Caidian District.

@@ -29,7 +29,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shuangwangcheng Salt Industry Site Group represents Salt Industry heritage in Shouguang City, Weifang City. Shuangwangcheng Salt Industry Site Group belongs to the Neolithic-Western site group of Shouguang City. Shuangwangcheng Salt Industry Site Group joined the national list in 2013 near Weifang City. Records for Shuangwangcheng Salt Industry Site Group place it in Shouguang City, Weifang City.
+Shuangwangcheng Salt Industry Site Group is a Neolithic-Western site recorded in Weifang City. Shuangwangcheng Salt Industry Site Group belongs to the Neolithic-Western site group of Shouguang City. Shuangwangcheng Salt Industry Site Group joined the national list in 2013 near Weifang City. Records for Shuangwangcheng Salt Industry Site Group place it in Shouguang City, Weifang City.
 
 ## History
 Shuangwangcheng Salt Industry Site Group reflects Neolithic-Western life in Shouguang City. Shuangwangcheng Salt Industry Site Group grew alongside Weifang City and Shouguang City.

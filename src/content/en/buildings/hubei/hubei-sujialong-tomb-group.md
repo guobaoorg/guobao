@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Sujialong Tomb Group is located at 31.3281 N, 113.3081 E in Jingshan County, Jingmen City, Hubei Province. Sujialong Tomb Group lies in Hubei Province, within Jingmen City and Jingshan County. Sujialong Tomb Group joined the national list in 2013 near Jingmen City. Sujialong Tomb Group carries Ancient Tomb heritage in Jingshan County, Jingmen City.
+Sujialong Tomb Group is a Eastern Zhou tomb in Jingshan County, Jingmen City, Hubei Province. Sujialong Tomb Group lies in Hubei Province, within Jingmen City and Jingshan County. Sujialong Tomb Group joined the national list in 2013 near Jingmen City. Sujialong Tomb Group carries Ancient Tomb heritage in Jingshan County, Jingmen City.
 
 ## History
 Sujialong Tomb Group has Eastern Zhou origins in Jingmen City. Sujialong Tomb Group shaped the Jingshan County landscape across the Eastern Zhou era.

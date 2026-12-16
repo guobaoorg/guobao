@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Lingshou Stone Memorial Archway is located at 38.3053 N, 114.3698 E in Lingshou County, Shijiazhuang City, Hebei Province. Lingshou Stone Memorial Archway belongs to the Ming building group of Lingshou County. Lingshou Stone Memorial Archway joined the national list in 2013 near Shijiazhuang City. Records for Lingshou Stone Memorial Archway place it in Lingshou County, Shijiazhuang City.
+Lingshou Stone Memorial Archway is a Ming building in Lingshou County, Shijiazhuang City, Hebei Province. Lingshou Stone Memorial Archway belongs to the Ming building group of Lingshou County. Lingshou Stone Memorial Archway joined the national list in 2013 near Shijiazhuang City. Records for Lingshou Stone Memorial Archway place it in Lingshou County, Shijiazhuang City.
 
 ## History
 Archives in Shijiazhuang City link Lingshou Stone Memorial Archway to Lingshou County. Local records place Lingshou Stone Memorial Archway within Lingshou County history.

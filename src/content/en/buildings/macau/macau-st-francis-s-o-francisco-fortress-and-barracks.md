@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-St. Francis (São Francisco) Fortress and Barracks represents Temples heritage in Peninsula, Peninsula. St. Francis (São Francisco) Fortress and Barracks preserves Temples features in Peninsula. St. Francis (São Francisco) Fortress and Barracks is protected under the national register listing from 1992 near Peninsula. Records for St. Francis (São Francisco) Fortress and Barracks place it in Peninsula, Peninsula.
+St. Francis (São Francisco) Fortress and Barracks is a Qing monument recorded in Peninsula. St. Francis (São Francisco) Fortress and Barracks preserves Temples features in Peninsula. St. Francis (São Francisco) Fortress and Barracks is protected under the national register listing from 1992 near Peninsula. Records for St. Francis (São Francisco) Fortress and Barracks place it in Peninsula, Peninsula.
 
 ## History
 St. Francis (São Francisco) Fortress and Barracks reflects Qing life in Peninsula. St. Francis (São Francisco) Fortress and Barracks shaped the Peninsula landscape across the Qing era. St. Francis (São Francisco) Fortress and Barracks and Peninsula heritage groups share Temples links.

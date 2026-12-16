@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Residence of Xie Jinyuan is located at 24.6615 N, 116.1666 E in Jiaoling County, Meizhou City, Guangdong Province. Former Residence of Xie Jinyuan is associated with Celebrity Former in Jiaoling County. Former Residence of Xie Jinyuan joined the national list in 2013 near Meizhou City. Former Residence of Xie Jinyuan and Meizhou City heritage groups share Celebrity Former links.
+Former Residence of Xie Jinyuan is a 1905 landmark in Jiaoling County, Meizhou City, Guangdong Province. Former Residence of Xie Jinyuan is associated with Celebrity Former in Jiaoling County. Former Residence of Xie Jinyuan joined the national list in 2013 near Meizhou City. Former Residence of Xie Jinyuan and Meizhou City heritage groups share Celebrity Former links.
 
 ## History
 Archives in Meizhou City link Former Residence of Xie Jinyuan to Jiaoling County. Former Residence of Xie Jinyuan reflects 1905 building practice in Jiaoling County.
 
 ## Architecture
-At 24.6615 N, 116.1666 E, Former Residence of Xie Jinyuan shows landmark form. Former Residence of Xie Jinyuan lies within Guangdong Province at 24.6615 N, 116.1666 E.
+Former Residence of Xie Jinyuan shows 1905 landmark form in Jiaoling County. Former Residence of Xie Jinyuan sits in Jiaoling County with Celebrity Former features.
 
 ## Features
 Former Residence of Xie Jinyuan gives Jiaoling County a 1905 reference within Meizhou City.

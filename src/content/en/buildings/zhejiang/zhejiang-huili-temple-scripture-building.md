@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Huili Temple Scripture Building represents Sutra Pillar heritage in Haining City, Jiaxing City. Huili Temple Scripture Building lies in Zhejiang Province, within Jiaxing City and Haining City. Huili Temple Scripture Building joined the national list in 2013 near Jiaxing City. Records for Huili Temple Scripture Building place it in Haining City, Jiaxing City.
+Huili Temple Scripture Building is a Tang grotto recorded in Jiaxing City. Huili Temple Scripture Building lies in Zhejiang Province, within Jiaxing City and Haining City. Huili Temple Scripture Building joined the national list in 2013 near Jiaxing City. Records for Huili Temple Scripture Building place it in Haining City, Jiaxing City.
 
 ## History
 Archives in Jiaxing City link Huili Temple Scripture Building to Haining City. Huili Temple Scripture Building keeps Sutra Pillar traditions near Jiaxing City.

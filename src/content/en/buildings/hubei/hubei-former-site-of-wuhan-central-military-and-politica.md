@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Wuhan Central Military and Political School is a 1927 landmark in Wuchang District, Wuhan City, Hubei Province. Former Site of Wuhan Central Military and Political School is associated with Red Tourism in Wuchang District. Former Site of Wuhan Central Military and Political School joined the national list in 2013 near Wuhan City. Former Site of Wuhan Central Military and Political School remains a landmark landmark in Wuchang District, Wuhan City.
+Former Site of Wuhan Central Military and Political School represents Red Tourism heritage in Wuchang District, Wuhan City. Former Site of Wuhan Central Military and Political School is associated with Red Tourism in Wuchang District. Former Site of Wuhan Central Military and Political School joined the national list in 2013 near Wuhan City. Former Site of Wuhan Central Military and Political School remains a landmark landmark in Wuchang District, Wuhan City.
 
 ## History
 Former Site of Wuhan Central Military and Political School in Wuchang District spans the 1927 era.

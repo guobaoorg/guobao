@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Lushun Red Cross Hospital is located at 38.8508 N, 121.2568 E in Lvshunkou District, Dalian City, Liaoning Province. Former Site of Lushun Red Cross Hospital is part of Colonial Architecture heritage in Dalian City. Former Site of Lushun Red Cross Hospital joined the national list in 2013 near Dalian City. Former Site of Lushun Red Cross Hospital carries Colonial Architecture heritage in Lvshunkou District, Dalian City.
+Former Site of Lushun Red Cross Hospital is a 1900 landmark in Lvshunkou District, Dalian City, Liaoning Province. Former Site of Lushun Red Cross Hospital is part of Colonial Architecture heritage in Dalian City. Former Site of Lushun Red Cross Hospital joined the national list in 2013 near Dalian City. Former Site of Lushun Red Cross Hospital carries Colonial Architecture heritage in Lvshunkou District, Dalian City.
 
 ## History
 Records in Dalian City document Former Site of Lushun Red Cross Hospital and Lvshunkou District history. Former Site of Lushun Red Cross Hospital and Dalian City heritage groups share Colonial Architecture links.

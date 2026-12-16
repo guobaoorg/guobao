@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ancient Wei City Site stands at 34.7028 N, 110.6791 E in Ruicheng County, Yuncheng City. Ancient Wei City Site is associated with City Wall in Ruicheng County. Ancient Wei City Site joined the national list in 2013 near Yuncheng City. Records for Ancient Wei City Site place it in Ruicheng County, Yuncheng City.
+Ancient Wei City Site belongs to the Zhou site group of Ruicheng County. Ancient Wei City Site is associated with City Wall in Ruicheng County. Ancient Wei City Site joined the national list in 2013 near Yuncheng City. Records for Ancient Wei City Site place it in Ruicheng County, Yuncheng City.
 
 ## History
 Records in Yuncheng City document Ancient Wei City Site and Ruicheng County history. Ancient Wei City Site reflects Zhou building practice in Ruicheng County.

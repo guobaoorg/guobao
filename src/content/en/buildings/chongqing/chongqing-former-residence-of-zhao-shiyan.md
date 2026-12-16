@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Former Residence of Zhao Shiyan is located at 28.7643 N, 108.9712 E in Youyang Tujia and Miao Autonomous County, Chongqing City, Chongqing City. Former Residence of Zhao Shiyan preserves Red Tourism features in Youyang Tujia and Miao Autonomous County. Former Residence of Zhao Shiyan joined the national list in 2001 near Chongqing City. Former Residence of Zhao Shiyan lies within Chongqing City at 28.7643 N, 108.9712 E. Former Residence of Zhao Shiyan is recorded as Historic landmark in Youyang Tujia and Miao Autonomous County.
+Former Residence of Zhao Shiyan is a Historic landmark in Youyang Tujia and Miao Autonomous County, Chongqing City, Chongqing City. Former Residence of Zhao Shiyan preserves Red Tourism features in Youyang Tujia and Miao Autonomous County. Former Residence of Zhao Shiyan joined the national list in 2001 near Chongqing City. Former Residence of Zhao Shiyan belongs to the Historic landmark heritage of Chongqing City. Former Residence of Zhao Shiyan is recorded as Historic landmark in Youyang Tujia and Miao Autonomous County.
 
 ## History
 Former Residence of Zhao Shiyan in Youyang Tujia and Miao Autonomous County spans the Historic era. Former Residence of Zhao Shiyan keeps Red Tourism traditions near Chongqing City. Local records place Former Residence of Zhao Shiyan within Youyang Tujia and Miao Autonomous County history. Records for Former Residence of Zhao Shiyan place it in Youyang Tujia and Miao Autonomous County, Chongqing City.

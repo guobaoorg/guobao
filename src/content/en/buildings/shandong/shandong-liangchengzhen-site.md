@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Liangchengzhen Site stands at 35.5757 N, 119.5655 E in Donggang District, Rizhao City. Liangchengzhen Site is part of Longshan Culture heritage in Rizhao City. Liangchengzhen Site joined the national list in 2006 near Rizhao City. Liangchengzhen Site reflects Neolithic building practice in Donggang District.
+Liangchengzhen Site belongs to the Neolithic site group of Donggang District. Liangchengzhen Site is part of Longshan Culture heritage in Rizhao City. Liangchengzhen Site joined the national list in 2006 near Rizhao City. Liangchengzhen Site reflects Neolithic building practice in Donggang District.
 
 ## History
 Liangchengzhen Site in Donggang District spans the Neolithic era. Liangchengzhen Site grew alongside Rizhao City and Donggang District. Records for Liangchengzhen Site place it in Donggang District, Rizhao City.

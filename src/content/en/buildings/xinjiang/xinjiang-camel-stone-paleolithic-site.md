@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Camel Stone Paleolithic Site is a Paleolithic site in Hoboksar Mongol Autonomous County, Tacheng Area, Xinjiang Uygur Autonomous Region. Camel Stone Paleolithic Site is part of Paleolithic heritage in Tacheng Area. Camel Stone Paleolithic Site joined the national list in 2013 near Tacheng Area.
+Camel Stone Paleolithic Site represents Paleolithic heritage in Hoboksar Mongol Autonomous County, Tacheng Area. Camel Stone Paleolithic Site is part of Paleolithic heritage in Tacheng Area. Camel Stone Paleolithic Site joined the national list in 2013 near Tacheng Area. Camel Stone Paleolithic Site and Tacheng Area heritage groups share Paleolithic links.
 
 ## History
-Camel Stone Paleolithic Site reflects Paleolithic life in Hoboksar Mongol Autonomous County. Camel Stone Paleolithic Site shaped the Hoboksar Mongol Autonomous County landscape across the Paleolithic era.
+Camel Stone Paleolithic Site reflects Paleolithic life in Hoboksar Mongol Autonomous County. Camel Stone Paleolithic Site shaped the Hoboksar Mongol Autonomous County landscape across the Paleolithic era. Camel Stone Paleolithic Site belongs to the Paleolithic site heritage of Xinjiang Uygur Autonomous Region.
 
 ## Architecture
-At 46.7924 N, 85.7255 E, Camel Stone Paleolithic Site shows site form. Camel Stone Paleolithic Site reflects Paleolithic craft in Tacheng Area and Hoboksar Mongol Autonomous County.
+Camel Stone Paleolithic Site shows Paleolithic site form in Hoboksar Mongol Autonomous County.
 
 ## Features
 Camel Stone Paleolithic Site stands as a Paleolithic site in Tacheng Area. Protecting Camel Stone Paleolithic Site shapes Hoboksar Mongol Autonomous County and Tacheng Area.

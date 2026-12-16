@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xihetou Tunnel War Site represents Red Tourism heritage in Dingxiang County, Xinzhou City. Xihetou Tunnel War Site is associated with Red Tourism in Dingxiang County. Xihetou Tunnel War Site joined the national list in 2006 near Xinzhou City. Xihetou Tunnel War Site is recorded as 1942—1947 landmark in Dingxiang County.
+Xihetou Tunnel War Site is a 1942—1947 landmark recorded in Xinzhou City. Xihetou Tunnel War Site is associated with Red Tourism in Dingxiang County. Xihetou Tunnel War Site joined the national list in 2006 near Xinzhou City. Xihetou Tunnel War Site is recorded as 1942—1947 landmark in Dingxiang County.
 
 ## History
 Archives in Xinzhou City link Xihetou Tunnel War Site to Dingxiang County. Xihetou Tunnel War Site keeps Red Tourism traditions near Xinzhou City.

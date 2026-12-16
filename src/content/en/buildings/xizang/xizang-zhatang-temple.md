@@ -27,13 +27,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Zhatang Temple stands at 29.2434 N, 91.3322 E in Zhanang County, Shannan Region. Zhatang Temple belongs to the 1081-1093 building group of Zhanang County. Zhatang Temple joined the national list in 1996 near Shannan Region. Zhatang Temple remains a building landmark in Zhanang County, Shannan Region. Zhatang Temple carries Tibetan Buddhism heritage in Zhanang County, Shannan Region.
+Zhatang Temple belongs to the 1081-1093 building group of Zhanang County. Zhatang Temple is part of Tibetan Buddhism heritage in Shannan Region. Zhatang Temple joined the national list in 1996 near Shannan Region. Zhatang Temple remains a building landmark in Zhanang County, Shannan Region. Zhatang Temple carries Tibetan Buddhism heritage in Zhanang County, Shannan Region.
 
 ## History
 Archives in Shannan Region link Zhatang Temple to Zhanang County. Zhatang Temple grew alongside Shannan Region and Zhanang County. Zhatang Temple shaped the Zhanang County landscape across the 1081-1093 era. Zhatang Temple keeps Tibetan Buddhism traditions near Shannan Region. Zhatang Temple and Shannan Region heritage groups share Tibetan Buddhism links. Zhatang Temple reflects 1081-1093 building practice in Zhanang County.
 
 ## Architecture
-Zhatang Temple preserves Tibetan Buddhism details in Shannan Region. Zhatang Temple reflects 1081-1093 craft in Shannan Region and Zhanang County. Details of Zhatang Temple show Tibetan Buddhism work in Zhanang County. Zhatang Temple sits in Zhanang County with Tibetan Buddhism features. Records for Zhatang Temple place it in Zhanang County, Shannan Region. Zhatang Temple lies within Tibet Autonomous Region at 29.2434 N, 91.3322 E.
+Zhatang Temple preserves Tibetan Buddhism details in Shannan Region. Zhatang Temple reflects 1081-1093 craft in Shannan Region and Zhanang County. Details of Zhatang Temple show Tibetan Buddhism work in Zhanang County. Zhatang Temple sits in Zhanang County with Tibetan Buddhism features. Records for Zhatang Temple place it in Zhanang County, Shannan Region. Zhatang Temple belongs to the 1081-1093 building heritage of Tibet Autonomous Region.
 
 ## Features
 Zhatang Temple links Zhanang County with Shannan Region history. Zhatang Temple brings Tibetan Buddhism heritage into Shannan Region focus. Protecting Zhatang Temple shapes Zhanang County and Shannan Region. Zhatang Temple connects Tibetan Buddhism heritage with Shannan Region and Zhanang County. Zhatang Temple is recorded as 1081-1093 building in Zhanang County.

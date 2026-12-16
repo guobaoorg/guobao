@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Site of Beacon Tower in Shi'er Liancheng is located at 34.5455 N, 110.2411 E in Tongguan County, Weinan City, Shaanxi Province. Site of Beacon Tower in Shi'er Liancheng belongs to the Eastern Zhou site group of Tongguan County. Site of Beacon Tower in Shi'er Liancheng joined the national list in 2013 near Weinan City. Site of Beacon Tower in Shi'er Liancheng and Weinan City heritage groups share Military Site links.
+Site of Beacon Tower in Shi'er Liancheng is a Eastern Zhou site in Tongguan County, Weinan City, Shaanxi Province. Site of Beacon Tower in Shi'er Liancheng belongs to the Eastern Zhou site group of Tongguan County. Site of Beacon Tower in Shi'er Liancheng joined the national list in 2013 near Weinan City. Site of Beacon Tower in Shi'er Liancheng and Weinan City heritage groups share Military Site links.
 
 ## History
 Site of Beacon Tower in Shi'er Liancheng has Eastern Zhou origins in Weinan City. Site of Beacon Tower in Shi'er Liancheng remains a site landmark in Tongguan County, Weinan City.

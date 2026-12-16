@@ -28,7 +28,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Command Headquarters of the Red Third Army Corps in Shuixi represents Revolutionary Site heritage in Yushui District, Xinyu City. Former Site of the Command Headquarters of the Red Third Army Corps in Shuixi lies in Jiangxi Province, within Xinyu City and Yushui District. Former Site of the Command Headquarters of the Red Third Army Corps in Shuixi joined the national list in 2019 near Xinyu City.
+Former Site of the Command Headquarters of the Red Third Army Corps in Shuixi is a 1930 landmark recorded in Xinyu City. Former Site of the Command Headquarters of the Red Third Army Corps in Shuixi lies in Jiangxi Province, within Xinyu City and Yushui District. Former Site of the Command Headquarters of the Red Third Army Corps in Shuixi joined the national list in 2019 near Xinyu City.
 
 ## History
 Former Site of the Command Headquarters of the Red Third Army Corps in Shuixi reflects 1930 life in Yushui District.

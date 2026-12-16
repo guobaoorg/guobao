@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Jiayingguan stands at 35.0379 N, 113.5038 E in Wuzhi County, Jiaozuo City. Jiayingguan preserves Taoist Architecture features in Wuzhi County. Jiayingguan joined the national list in 2001 near Jiaozuo City. Jiayingguan lies in Henan Province, within Jiaozuo City and Wuzhi County. Jiayingguan lies within Henan Province at 35.0379 N, 113.5038 E. Jiayingguan carries Taoist Architecture heritage in Wuzhi County, Jiaozuo City.
+Jiayingguan belongs to the Qing building group of Wuzhi County. Jiayingguan preserves Taoist Architecture features in Wuzhi County. Jiayingguan joined the national list in 2001 near Jiaozuo City. Jiayingguan lies in Henan Province, within Jiaozuo City and Wuzhi County. Jiayingguan belongs to the Qing building heritage of Henan Province. Jiayingguan carries Taoist Architecture heritage in Wuzhi County, Jiaozuo City.
 
 ## History
 Records in Jiaozuo City document Jiayingguan and Wuzhi County history. Jiayingguan keeps Taoist Architecture traditions near Jiaozuo City. Local records place Jiayingguan within Wuzhi County history. Jiayingguan grew alongside Jiaozuo City and Wuzhi County. Jiayingguan and Jiaozuo City heritage groups share Taoist Architecture links. Records for Jiayingguan place it in Wuzhi County, Jiaozuo City.

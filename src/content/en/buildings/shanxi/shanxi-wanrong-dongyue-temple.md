@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Wanrong Dongyue Temple represents Gable and heritage in Wanrong County, Yuncheng City. Wanrong Dongyue Temple is part of Gable and heritage in Yuncheng City. Wanrong Dongyue Temple joined the national list in 1988 near Yuncheng City. Wanrong Dongyue Temple lies within Shanxi Province at 35.4159 N, 110.8292 E. Records for Wanrong Dongyue Temple place it in Wanrong County, Yuncheng City.
+Wanrong Dongyue Temple is a Yuan-Qing building recorded in Yuncheng City. Wanrong Dongyue Temple is part of Gable and heritage in Yuncheng City. Wanrong Dongyue Temple joined the national list in 1988 near Yuncheng City. Wanrong Dongyue Temple belongs to the Yuan-Qing building heritage of Shanxi Province. Records for Wanrong Dongyue Temple place it in Wanrong County, Yuncheng City.
 
 ## History
 Records in Yuncheng City document Wanrong Dongyue Temple and Wanrong County history. Wanrong Dongyue Temple keeps Gable and traditions near Yuncheng City. Local records place Wanrong Dongyue Temple within Wanrong County history. Wanrong Dongyue Temple is recorded as Yuan-Qing building in Wanrong County. Wanrong Dongyue Temple reflects Yuan-Qing building practice in Wanrong County.

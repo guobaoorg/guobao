@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shoushan Xianren Cave Site stands at 42.9697 N, 126.7405 E in Huadian City, Jilin City. Shoushan Xianren Cave Site is associated with Paleolithic in Huadian City. Shoushan Xianren Cave Site joined the national list in 2013 near Jilin City. Shoushan Xianren Cave Site is recorded as Paleolithic site in Huadian City.
+Shoushan Xianren Cave Site belongs to the Paleolithic site group of Huadian City. Shoushan Xianren Cave Site is associated with Paleolithic in Huadian City. Shoushan Xianren Cave Site joined the national list in 2013 near Jilin City. Shoushan Xianren Cave Site is recorded as Paleolithic site in Huadian City.
 
 ## History
 Shoushan Xianren Cave Site reflects Paleolithic life in Huadian City. Shoushan Xianren Cave Site keeps Paleolithic traditions near Jilin City. Shoushan Xianren Cave Site and Jilin City heritage groups share Paleolithic links.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xinjiang Shousheng Temple Main Hall represents Wooden Structure heritage in Xinjiang County, Yuncheng City. Xinjiang Shousheng Temple Main Hall lies in Shanxi Province, within Yuncheng City and Xinjiang County. Xinjiang Shousheng Temple Main Hall joined the national list in 2019 near Yuncheng City. Xinjiang Shousheng Temple Main Hall reflects Yuan building practice in Xinjiang County.
+Xinjiang Shousheng Temple Main Hall is a Yuan building recorded in Yuncheng City. Xinjiang Shousheng Temple Main Hall lies in Shanxi Province, within Yuncheng City and Xinjiang County. Xinjiang Shousheng Temple Main Hall joined the national list in 2019 near Yuncheng City. Xinjiang Shousheng Temple Main Hall reflects Yuan building practice in Xinjiang County.
 
 ## History
 Xinjiang Shousheng Temple Main Hall in Xinjiang County spans the Yuan era. Xinjiang Shousheng Temple Main Hall keeps Wooden Structure traditions near Yuncheng City. Xinjiang Shousheng Temple Main Hall is recorded as Yuan building in Xinjiang County.

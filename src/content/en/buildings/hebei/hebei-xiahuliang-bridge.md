@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiahuliang Bridge stands at 39.5308 N, 115.9693 E in Zhuozhou City, Baoding City. Xiahuliang Bridge lies in Hebei Province, within Baoding City and Zhuozhou City. Xiahuliang Bridge joined the national list in 2013 near Baoding City. Xiahuliang Bridge carries Bridge heritage in Zhuozhou City, Baoding City.
+Xiahuliang Bridge belongs to the Ming building group of Zhuozhou City. Xiahuliang Bridge lies in Hebei Province, within Baoding City and Zhuozhou City. Xiahuliang Bridge joined the national list in 2013 near Baoding City. Xiahuliang Bridge carries Bridge heritage in Zhuozhou City, Baoding City.
 
 ## History
 Xiahuliang Bridge reflects Ming life in Zhuozhou City. Local records place Xiahuliang Bridge within Zhuozhou City history. Xiahuliang Bridge remains a building landmark in Zhuozhou City, Baoding City.

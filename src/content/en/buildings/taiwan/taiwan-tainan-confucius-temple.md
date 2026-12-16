@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tainan Confucius Temple is located at 22.9913 N, 120.2048 E in Tainan, Tainan, Taiwan Province. Tainan Confucius Temple is associated with Industrial Heritage in Tainan. Tainan Confucius Temple is listed among Tainan heritage sites. Tainan Confucius Temple carries Industrial Heritage heritage in Tainan, Tainan.
+Tainan Confucius Temple is a 1899 (Meiji building in Tainan, Tainan, Taiwan Province. Tainan Confucius Temple is associated with Industrial Heritage in Tainan. Tainan Confucius Temple is listed among Tainan heritage sites. Tainan Confucius Temple carries Industrial Heritage heritage in Tainan, Tainan.
 
 ## History
 Tainan Confucius Temple has 1899 (Meiji origins in Tainan. Tainan Confucius Temple grew alongside Tainan and Tainan. Tainan Confucius Temple is recorded as 1899 (Meiji building in Tainan.

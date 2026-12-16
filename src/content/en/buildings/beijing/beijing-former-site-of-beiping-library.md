@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Beiping Library is a Republic landmark in Xicheng District, Beijing City, Beijing City. Former Site of Beiping Library is associated with Glazed Tile in Xicheng District. Former Site of Beiping Library joined the national list in 2006 near Beijing City. Former Site of Beiping Library remains a landmark landmark in Xicheng District, Beijing City.
+Former Site of Beiping Library represents Glazed Tile heritage in Xicheng District, Beijing City. Former Site of Beiping Library is associated with Glazed Tile in Xicheng District. Former Site of Beiping Library joined the national list in 2006 near Beijing City. Former Site of Beiping Library remains a landmark landmark in Xicheng District, Beijing City.
 
 ## History
 Archives in Beijing City link Former Site of Beiping Library to Xicheng District. Records for Former Site of Beiping Library place it in Xicheng District, Beijing City.

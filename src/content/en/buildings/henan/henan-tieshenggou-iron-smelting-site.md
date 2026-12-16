@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tieshenggou Iron Smelting Site is located at 34.6206 N, 113.0338 E in Gongyi City, Zhengzhou City, Henan Province. Tieshenggou Iron Smelting Site is part of Kiln Site heritage in Zhengzhou City. Tieshenggou Iron Smelting Site joined the national list in 2013 near Zhengzhou City. Tieshenggou Iron Smelting Site is recorded as Han site in Gongyi City.
+Tieshenggou Iron Smelting Site is a Han site in Gongyi City, Zhengzhou City, Henan Province. Tieshenggou Iron Smelting Site is part of Kiln Site heritage in Zhengzhou City. Tieshenggou Iron Smelting Site joined the national list in 2013 near Zhengzhou City. Tieshenggou Iron Smelting Site is recorded as Han site in Gongyi City.
 
 ## History
 Tieshenggou Iron Smelting Site in Gongyi City spans the Han era. Tieshenggou Iron Smelting Site shaped the Gongyi City landscape across the Han era.

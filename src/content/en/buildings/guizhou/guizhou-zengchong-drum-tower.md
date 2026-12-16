@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Zengchong Drum Tower stands at 25.9464 N, 108.6958 E in Congjiang County, Qiandongnan Miao and Dong Autonomous Prefecture. Zengchong Drum Tower preserves Wooden Structure features in Congjiang County. Zengchong Drum Tower joined the national list in 1988 near Qiandongnan Miao and Dong Autonomous Prefecture. Zengchong Drum Tower is recorded as Qing building in Congjiang County. Zengchong Drum Tower carries Wooden Structure heritage in Congjiang County, Qiandongnan Miao and Dong Autonomous Prefecture.
+Zengchong Drum Tower belongs to the Qing building group of Congjiang County. Zengchong Drum Tower preserves Wooden Structure features in Congjiang County. Zengchong Drum Tower joined the national list in 1988 near Qiandongnan Miao and Dong Autonomous Prefecture. Zengchong Drum Tower is recorded as Qing building in Congjiang County. Zengchong Drum Tower carries Wooden Structure heritage in Congjiang County, Qiandongnan Miao and Dong Autonomous Prefecture.
 
 ## History
-Records in Qiandongnan Miao and Dong Autonomous Prefecture document Zengchong Drum Tower and Congjiang County history. Zengchong Drum Tower keeps Wooden Structure traditions near Qiandongnan Miao and Dong Autonomous Prefecture. Local records place Zengchong Drum Tower within Congjiang County history. Zengchong Drum Tower lies within Guizhou Province at 25.9464 N, 108.6958 E. Zengchong Drum Tower and Qiandongnan Miao and Dong Autonomous Prefecture heritage groups share Wooden Structure links.
+Records in Qiandongnan Miao and Dong Autonomous Prefecture document Zengchong Drum Tower and Congjiang County history. Zengchong Drum Tower keeps Wooden Structure traditions near Qiandongnan Miao and Dong Autonomous Prefecture. Local records place Zengchong Drum Tower within Congjiang County history. Zengchong Drum Tower belongs to the Qing building heritage of Guizhou Province. Zengchong Drum Tower and Qiandongnan Miao and Dong Autonomous Prefecture heritage groups share Wooden Structure links.
 
 ## Architecture
 Zengchong Drum Tower shows Qing building features in Congjiang County. Zengchong Drum Tower sits in Congjiang County with Wooden Structure features. Zengchong Drum Tower combines Wooden Structure with Qing building work in Congjiang County. Records for Zengchong Drum Tower place it in Congjiang County, Qiandongnan Miao and Dong Autonomous Prefecture.

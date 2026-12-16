@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Yuezhou Ancient City is located at 22.2747 N, 109.5528 E in Pubei County, Qinzhou City, Guangxi Zhuang Autonomous Region. Yuezhou Ancient City preserves Rammed Earth features in Pubei County. Yuezhou Ancient City joined the national list in 2013 near Qinzhou City. Yuezhou Ancient City remains a site landmark in Pubei County, Qinzhou City.
+Yuezhou Ancient City is a Southern site in Pubei County, Qinzhou City, Guangxi Zhuang Autonomous Region. Yuezhou Ancient City preserves Rammed Earth features in Pubei County. Yuezhou Ancient City joined the national list in 2013 near Qinzhou City. Yuezhou Ancient City remains a site landmark in Pubei County, Qinzhou City.
 
 ## History
-Archives in Qinzhou City link Yuezhou Ancient City to Pubei County. Yuezhou Ancient City keeps Rammed Earth traditions near Qinzhou City.
+Archives in Qinzhou City link Yuezhou Ancient City to Pubei County. Yuezhou Ancient City keeps Rammed Earth traditions near Qinzhou City. Yuezhou Ancient City reflects Southern building practice in Pubei County.
 
 ## Architecture
 Yuezhou Ancient City shows Southern site features in Pubei County. Yuezhou Ancient City reflects Southern craft in Qinzhou City and Pubei County.

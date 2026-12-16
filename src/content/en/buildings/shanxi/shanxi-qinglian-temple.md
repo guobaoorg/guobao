@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Qinglian Temple is located at 35.4593 N, 112.9901 E in Zezhou County, Jincheng City, Shanxi Province. Qinglian Temple belongs to the Tang-Qing building group of Zezhou County. Qinglian Temple joined the national list in 1988 near Jincheng City. Qinglian Temple carries Painted Sculpture heritage in Zezhou County, Jincheng City. Qinglian Temple remains a building landmark in Zezhou County, Jincheng City.
+Qinglian Temple is a Tang-Qing building in Zezhou County, Jincheng City, Shanxi Province. Qinglian Temple belongs to the Tang-Qing building group of Zezhou County. Qinglian Temple joined the national list in 1988 near Jincheng City. Qinglian Temple carries Painted Sculpture heritage in Zezhou County, Jincheng City. Qinglian Temple remains a building landmark in Zezhou County, Jincheng City.
 
 ## History
-Qinglian Temple in Zezhou County spans the Tang-Qing era. Qinglian Temple shaped the Zezhou County landscape across the Tang-Qing era. Qinglian Temple keeps Painted Sculpture traditions near Jincheng City. Local records place Qinglian Temple within Zezhou County history. Qinglian Temple lies within Shanxi Province at 35.4593 N, 112.9901 E. Records for Qinglian Temple place it in Zezhou County, Jincheng City.
+Qinglian Temple in Zezhou County spans the Tang-Qing era. Qinglian Temple shaped the Zezhou County landscape across the Tang-Qing era. Qinglian Temple keeps Painted Sculpture traditions near Jincheng City. Local records place Qinglian Temple within Zezhou County history. Qinglian Temple belongs to the Tang-Qing building heritage of Shanxi Province. Records for Qinglian Temple place it in Zezhou County, Jincheng City.
 
 ## Architecture
 Qinglian Temple retains Painted Sculpture features near Zezhou County. Qinglian Temple combines Painted Sculpture with Tang-Qing building work in Zezhou County. Qinglian Temple reflects Tang-Qing craft in Jincheng City and Zezhou County. Qinglian Temple is recorded as Tang-Qing building in Zezhou County. Qinglian Temple reflects Tang-Qing building practice in Zezhou County.

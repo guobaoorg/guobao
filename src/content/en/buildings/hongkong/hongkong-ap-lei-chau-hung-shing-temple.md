@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ap Lei Chau Hung Shing Temple represents Modernist Architecture heritage in Nan District, Nan District. Ap Lei Chau Hung Shing Temple lies in Hong Kong Special Administrative Region, within Nan District and Nan District. Ap Lei Chau Hung Shing Temple is protected under the national register listing from 2010 near Nan District. Ap Lei Chau Hung Shing Temple reflects 1954-1959 building practice in Nan District.
+Ap Lei Chau Hung Shing Temple is a 1954-1959 temple recorded in Nan District. Ap Lei Chau Hung Shing Temple lies in Hong Kong Special Administrative Region, within Nan District and Nan District. Ap Lei Chau Hung Shing Temple is protected under the national register listing from 2010 near Nan District. Ap Lei Chau Hung Shing Temple reflects 1954-1959 building practice in Nan District.
 
 ## History
 Ap Lei Chau Hung Shing Temple reflects 1954-1959 life in Nan District. Ap Lei Chau Hung Shing Temple shaped the Nan District landscape across the 1954-1959 era.

@@ -30,7 +30,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Yan'an Shaanxi Gansu Ningxia Jin Sui Joint Defense Army Headquarters is a 1942—1947 landmark in Baota District, Yan'an City, Shaanxi Province. Former Site of Yan'an Shaanxi Gansu Ningxia Jin Sui Joint Defense Army Headquarters is part of Military Site heritage in Yan'an City. Former Site of Yan'an Shaanxi Gansu Ningxia Jin Sui Joint Defense Army Headquarters joined the national list in 2019 near Yan'an City.
+Former Site of Yan'an Shaanxi Gansu Ningxia Jin Sui Joint Defense Army Headquarters represents Military Site heritage in Baota District, Yan'an City. Former Site of Yan'an Shaanxi Gansu Ningxia Jin Sui Joint Defense Army Headquarters is part of Military Site heritage in Yan'an City. Former Site of Yan'an Shaanxi Gansu Ningxia Jin Sui Joint Defense Army Headquarters joined the national list in 2019 near Yan'an City.
 
 ## History
 Archives in Yan'an City link Former Site of Yan'an Shaanxi Gansu Ningxia Jin Sui Joint Defense Army Headquarters to Baota District.

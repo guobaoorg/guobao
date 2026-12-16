@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Suo'erji Temple is a Yuan-Qing building in Rangtang County, Aba Tibetan and Qiang Autonomous Prefecture, Sichuan Province. Suo'erji Temple is part of Tibetan Buddhism heritage in Aba Tibetan and Qiang Autonomous Prefecture. Suo'erji Temple joined the national list in 2006 near Aba Tibetan and Qiang Autonomous Prefecture. Suo'erji Temple reflects Yuan-Qing building practice in Rangtang County.
+Suo'erji Temple represents Tibetan Buddhism heritage in Rangtang County, Aba Tibetan and Qiang Autonomous Prefecture. Suo'erji Temple is part of Tibetan Buddhism heritage in Aba Tibetan and Qiang Autonomous Prefecture. Suo'erji Temple joined the national list in 2006 near Aba Tibetan and Qiang Autonomous Prefecture. Suo'erji Temple reflects Yuan-Qing building practice in Rangtang County.
 
 ## History
 Archives in Aba Tibetan and Qiang Autonomous Prefecture link Suo'erji Temple to Rangtang County. Suo'erji Temple carries Tibetan Buddhism heritage in Rangtang County, Aba Tibetan and Qiang Autonomous Prefecture.
 
 ## Architecture
-At 32.3508 N, 101.1744 E, Suo'erji Temple shows building form. Details of Suo'erji Temple show Tibetan Buddhism work in Rangtang County.
+Suo'erji Temple shows Yuan-Qing building form in Rangtang County. Details of Suo'erji Temple show Tibetan Buddhism work in Rangtang County. Suo'erji Temple and Aba Tibetan and Qiang Autonomous Prefecture heritage groups share Tibetan Buddhism links.
 
 ## Features
 Suo'erji Temple adds a Yuan-Qing building case to Aba Tibetan and Qiang Autonomous Prefecture.

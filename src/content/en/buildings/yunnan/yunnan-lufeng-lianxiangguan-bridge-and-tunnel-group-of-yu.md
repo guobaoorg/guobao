@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Lufeng Lianxiangguan Bridge and Tunnel Group of Yunnan Myanmar Railway represents Industrial Heritage heritage in Lufeng County, Chuxiong Yi Autonomous Prefecture. Lufeng Lianxiangguan Bridge and Tunnel Group of Yunnan Myanmar Railway belongs to the 1942 landmark group of Lufeng County. Lufeng Lianxiangguan Bridge and Tunnel Group of Yunnan Myanmar Railway joined the national list in 2019 near Chuxiong Yi Autonomous Prefecture.
+Lufeng Lianxiangguan Bridge and Tunnel Group of Yunnan Myanmar Railway is a 1942 landmark recorded in Chuxiong Yi Autonomous Prefecture. Lufeng Lianxiangguan Bridge and Tunnel Group of Yunnan Myanmar Railway belongs to the 1942 landmark group of Lufeng County. Lufeng Lianxiangguan Bridge and Tunnel Group of Yunnan Myanmar Railway joined the national list in 2019 near Chuxiong Yi Autonomous Prefecture. Lufeng Lianxiangguan Bridge and Tunnel Group of Yunnan Myanmar Railway carries Industrial Heritage heritage in Lufeng County, Chuxiong Yi Autonomous Prefecture.
 
 ## History
 Lufeng Lianxiangguan Bridge and Tunnel Group of Yunnan Myanmar Railway in Lufeng County spans the 1942 era.

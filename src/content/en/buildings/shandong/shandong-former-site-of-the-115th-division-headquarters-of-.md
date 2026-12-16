@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Former Site of the 115th Division Headquarters of the Eighth Route Army stands at 35.3389 N, 118.7655 E in Junan County, Linyi City. Former Site of the 115th Division Headquarters of the Eighth Route Army lies in Shandong Province, within Linyi City and Junan County. Former Site of the 115th Division Headquarters of the Eighth Route Army joined the national list in 1996 near Linyi City. Former Site of the 115th Division Headquarters of the Eighth Route Army and Linyi City heritage groups share Revolutionary Site links.
+Former Site of the 115th Division Headquarters of the Eighth Route Army belongs to the 1941-1945 landmark group of Junan County. Former Site of the 115th Division Headquarters of the Eighth Route Army lies in Shandong Province, within Linyi City and Junan County. Former Site of the 115th Division Headquarters of the Eighth Route Army joined the national list in 1996 near Linyi City. Former Site of the 115th Division Headquarters of the Eighth Route Army and Linyi City heritage groups share Revolutionary Site links.
 
 ## History
 Former Site of the 115th Division Headquarters of the Eighth Route Army has 1941-1945 origins in Linyi City. Former Site of the 115th Division Headquarters of the Eighth Route Army keeps Revolutionary Site traditions near Linyi City. Former Site of the 115th Division Headquarters of the Eighth Route Army reflects 1941-1945 building practice in Junan County.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Russian Boundary Conference stands at 34.0011 N, 103.5619 E in Diebu County, Gannan Tibetan Autonomous Prefecture. Former Site of the Russian Boundary Conference belongs to the 1935 landmark group of Diebu County. Former Site of the Russian Boundary Conference joined the national list in 2006 near Gannan Tibetan Autonomous Prefecture. Former Site of the Russian Boundary Conference and Gannan Tibetan Autonomous Prefecture heritage groups share Red Tourism links.
+Former Site of the Russian Boundary Conference belongs to the 1935 landmark group of Diebu County. Former Site of the Russian Boundary Conference is part of Red Tourism heritage in Gannan Tibetan Autonomous Prefecture. Former Site of the Russian Boundary Conference joined the national list in 2006 near Gannan Tibetan Autonomous Prefecture. Former Site of the Russian Boundary Conference and Gannan Tibetan Autonomous Prefecture heritage groups share Red Tourism links.
 
 ## History
 Archives in Gannan Tibetan Autonomous Prefecture link Former Site of the Russian Boundary Conference to Diebu County. Former Site of the Russian Boundary Conference remains a landmark landmark in Diebu County, Gannan Tibetan Autonomous Prefecture.

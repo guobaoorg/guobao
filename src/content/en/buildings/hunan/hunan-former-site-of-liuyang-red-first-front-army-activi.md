@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Liuyang Red First Front Army Activity stands at 28.1663 N, 113.6376 E in Liuyang City, Changsha City. Former Site of Liuyang Red First Front Army Activity preserves Red Tourism features in Liuyang City. Former Site of Liuyang Red First Front Army Activity joined the national list in 2019 near Changsha City. Former Site of Liuyang Red First Front Army Activity remains a landmark landmark in Liuyang City, Changsha City.
+Former Site of Liuyang Red First Front Army Activity belongs to the 1930 landmark group of Liuyang City. Former Site of Liuyang Red First Front Army Activity preserves Red Tourism features in Liuyang City. Former Site of Liuyang Red First Front Army Activity joined the national list in 2019 near Changsha City. Former Site of Liuyang Red First Front Army Activity remains a landmark landmark in Liuyang City, Changsha City.
 
 ## History
 Records in Changsha City document Former Site of Liuyang Red First Front Army Activity and Liuyang City history.

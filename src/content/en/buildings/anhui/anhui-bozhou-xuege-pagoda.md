@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Bozhou Xuege Pagoda represents Pavilion Style heritage in Qiaocheng District, Bozhou City. Bozhou Xuege Pagoda preserves Pavilion Style features in Qiaocheng District. Bozhou Xuege Pagoda joined the national list in 2019 near Bozhou City. Bozhou Xuege Pagoda and Bozhou City heritage groups share Pavilion Style links.
+Bozhou Xuege Pagoda is a Qing building recorded in Bozhou City. Bozhou Xuege Pagoda preserves Pavilion Style features in Qiaocheng District. Bozhou Xuege Pagoda joined the national list in 2019 near Bozhou City. Bozhou Xuege Pagoda and Bozhou City heritage groups share Pavilion Style links.
 
 ## History
 Bozhou Xuege Pagoda reflects Qing life in Qiaocheng District. Bozhou Xuege Pagoda keeps Pavilion Style traditions near Bozhou City. Bozhou Xuege Pagoda remains a building landmark in Qiaocheng District, Bozhou City.

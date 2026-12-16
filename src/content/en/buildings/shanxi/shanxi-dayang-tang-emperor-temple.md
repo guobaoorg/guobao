@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dayang Tang Emperor Temple stands at 35.3738 N, 112.6791 E in Zezhou County, Jincheng City. Dayang Tang Emperor Temple is associated with Living Heritage in Zezhou County. Dayang Tang Emperor Temple joined the national list in 2006 near Jincheng City. Dayang Tang Emperor Temple reflects Yuan-Qing building practice in Zezhou County.
+Dayang Tang Emperor Temple belongs to the Yuan-Qing building group of Zezhou County. Dayang Tang Emperor Temple is associated with Living Heritage in Zezhou County. Dayang Tang Emperor Temple joined the national list in 2006 near Jincheng City. Dayang Tang Emperor Temple reflects Yuan-Qing building practice in Zezhou County.
 
 ## History
 Archives in Jincheng City link Dayang Tang Emperor Temple to Zezhou County. Dayang Tang Emperor Temple keeps Living Heritage traditions near Jincheng City. Dayang Tang Emperor Temple carries Living Heritage heritage in Zezhou County, Jincheng City.

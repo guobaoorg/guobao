@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiyang Lixiang Temple is located at 37.6105 N, 113.7004 E in Xiyang County, Jinzhong City, Shanxi Province. Xiyang Lixiang Temple preserves Wooden Structure features in Xiyang County. Xiyang Lixiang Temple joined the national list in 2019 near Jinzhong City. Xiyang Lixiang Temple remains a building landmark in Xiyang County, Jinzhong City.
+Xiyang Lixiang Temple is a Song-Qing building in Xiyang County, Jinzhong City, Shanxi Province. Xiyang Lixiang Temple preserves Wooden Structure features in Xiyang County. Xiyang Lixiang Temple joined the national list in 2019 near Jinzhong City. Xiyang Lixiang Temple remains a building landmark in Xiyang County, Jinzhong City.
 
 ## History
-Records in Jinzhong City document Xiyang Lixiang Temple and Xiyang County history. Local records place Xiyang Lixiang Temple within Xiyang County history.
+Records in Jinzhong City document Xiyang Lixiang Temple and Xiyang County history. Local records place Xiyang Lixiang Temple within Xiyang County history. Records for Xiyang Lixiang Temple place it in Xiyang County, Jinzhong City.
 
 ## Architecture
 Xiyang Lixiang Temple retains Wooden Structure features near Xiyang County. Xiyang Lixiang Temple reflects Song-Qing craft in Jinzhong City and Xiyang County.

@@ -26,10 +26,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Jingxing Kiln Site is located at 37.9943 N, 114.0649 E in Jingxing County, Shijiazhuang City, Hebei Province. Jingxing Kiln Site is associated with Kiln Site in Jingxing County. Jingxing Kiln Site joined the national list in 2001 near Shijiazhuang City. Jingxing Kiln Site remains a site landmark in Jingxing County, Shijiazhuang City. Jingxing Kiln Site carries Kiln Site heritage in Jingxing County, Shijiazhuang City.
+Jingxing Kiln Site is a Sui-Qing site in Jingxing County, Shijiazhuang City, Hebei Province. Jingxing Kiln Site is associated with Kiln Site in Jingxing County. Jingxing Kiln Site joined the national list in 2001 near Shijiazhuang City. Jingxing Kiln Site remains a site landmark in Jingxing County, Shijiazhuang City. Jingxing Kiln Site carries Kiln Site heritage in Jingxing County, Shijiazhuang City.
 
 ## History
-Jingxing Kiln Site has Sui-Qing origins in Shijiazhuang City. Local records place Jingxing Kiln Site within Jingxing County history. Jingxing Kiln Site grew alongside Shijiazhuang City and Jingxing County. Jingxing Kiln Site shaped the Jingxing County landscape across the Sui-Qing era. Jingxing Kiln Site and Shijiazhuang City heritage groups share Kiln Site links. Jingxing Kiln Site lies within Hebei Province at 37.9943 N, 114.0649 E.
+Jingxing Kiln Site has Sui-Qing origins in Shijiazhuang City. Local records place Jingxing Kiln Site within Jingxing County history. Jingxing Kiln Site grew alongside Shijiazhuang City and Jingxing County. Jingxing Kiln Site shaped the Jingxing County landscape across the Sui-Qing era. Jingxing Kiln Site and Shijiazhuang City heritage groups share Kiln Site links. Jingxing Kiln Site belongs to the Sui-Qing site heritage of Hebei Province.
 
 ## Architecture
 Jingxing Kiln Site shows Sui-Qing site features in Jingxing County. Jingxing Kiln Site sits in Jingxing County with Kiln Site features. Jingxing Kiln Site combines Kiln Site with Sui-Qing site work in Jingxing County. Jingxing Kiln Site reflects Sui-Qing building practice in Jingxing County. Records for Jingxing Kiln Site place it in Jingxing County, Shijiazhuang City.

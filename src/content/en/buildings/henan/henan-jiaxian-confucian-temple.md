@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiaxian Confucian Temple is a Jin-Qing building in Jiaxian County, Pingdingshan City, Henan Province. Jiaxian Confucian Temple is part of Stone Carving heritage in Pingdingshan City. Jiaxian Confucian Temple joined the national list in 2006 near Pingdingshan City. Jiaxian Confucian Temple reflects Jin-Qing building practice in Jiaxian County.
+Jiaxian Confucian Temple represents Stone Carving heritage in Jiaxian County, Pingdingshan City. Jiaxian Confucian Temple is part of Stone Carving heritage in Pingdingshan City. Jiaxian Confucian Temple joined the national list in 2006 near Pingdingshan City. Jiaxian Confucian Temple reflects Jin-Qing building practice in Jiaxian County.
 
 ## History
 Archives in Pingdingshan City link Jiaxian Confucian Temple to Jiaxian County. Jiaxian Confucian Temple grew alongside Pingdingshan City and Jiaxian County. Jiaxian Confucian Temple carries Stone Carving heritage in Jiaxian County, Pingdingshan City.
 
 ## Architecture
-At 33.9689 N, 113.2087 E, Jiaxian Confucian Temple shows building form. Jiaxian Confucian Temple combines Stone Carving with Jin-Qing building work in Jiaxian County.
+Jiaxian Confucian Temple shows Jin-Qing building form in Jiaxian County. Jiaxian Confucian Temple combines Stone Carving with Jin-Qing building work in Jiaxian County.
 
 ## Features
 Jiaxian Confucian Temple adds a Jin-Qing building case to Pingdingshan City. Jiaxian Confucian Temple connects Stone Carving heritage with Pingdingshan City and Jiaxian County.

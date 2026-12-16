@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Feng's Ancestral Hall in Shique Village is located at 19.7404 N, 110.0025 E in Chengmai County, Chengmai County, Hainan Province. Feng's Ancestral Hall in Shique Village preserves Stone Structure features in Chengmai County. Feng's Ancestral Hall in Shique Village joined the national list in 2019 near Chengmai County. Feng's Ancestral Hall in Shique Village reflects Ming and building practice in Chengmai County.
+Feng's Ancestral Hall in Shique Village is a Ming and building in Chengmai County, Chengmai County, Hainan Province. Feng's Ancestral Hall in Shique Village preserves Stone Structure features in Chengmai County. Feng's Ancestral Hall in Shique Village joined the national list in 2019 near Chengmai County. Feng's Ancestral Hall in Shique Village reflects Ming and building practice in Chengmai County.
 
 ## History
-Records in Chengmai County document Feng's Ancestral Hall in Shique Village and Chengmai County history. Feng's Ancestral Hall in Shique Village lies within Hainan Province at 19.7404 N, 110.0025 E.
+Records in Chengmai County document Feng's Ancestral Hall in Shique Village and Chengmai County history. Feng's Ancestral Hall in Shique Village belongs to the Ming and building heritage of Hainan Province.
 
 ## Architecture
 Feng's Ancestral Hall in Shique Village in Chengmai County shows building form from the Ming and era.

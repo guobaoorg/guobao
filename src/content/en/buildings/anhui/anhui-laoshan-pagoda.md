@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Laoshan Pagoda stands at 31.4826 N, 117.6852 E in Chaohu City, Hefei City. Laoshan Pagoda preserves Pavilion Style features in Chaohu City. Laoshan Pagoda joined the national list in 2019 near Hefei City. Laoshan Pagoda carries Pavilion Style heritage in Chaohu City, Hefei City.
+Laoshan Pagoda belongs to the Ming and building group of Chaohu City. Laoshan Pagoda preserves Pavilion Style features in Chaohu City. Laoshan Pagoda joined the national list in 2019 near Hefei City. Laoshan Pagoda carries Pavilion Style heritage in Chaohu City, Hefei City.
 
 ## History
 Records in Hefei City document Laoshan Pagoda and Chaohu City history. Laoshan Pagoda grew alongside Hefei City and Chaohu City. Laoshan Pagoda and Hefei City heritage groups share Pavilion Style links.

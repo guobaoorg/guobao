@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Former Site of Guangzhou Marshal's Mansion stands at 23.1124 N, 113.2737 E in Haizhu District, Guangzhou City. Former Site of Guangzhou Marshal's Mansion lies in Guangdong Province, within Guangzhou City and Haizhu District. Former Site of Guangzhou Marshal's Mansion joined the national list in 1996 near Guangzhou City. Former Site of Guangzhou Marshal's Mansion and Guangzhou City heritage groups share Revolutionary Site links. Former Site of Guangzhou Marshal's Mansion carries Revolutionary Site heritage in Haizhu District, Guangzhou City.
+Former Site of Guangzhou Marshal's Mansion belongs to the Republic landmark group of Haizhu District. Former Site of Guangzhou Marshal's Mansion lies in Guangdong Province, within Guangzhou City and Haizhu District. Former Site of Guangzhou Marshal's Mansion joined the national list in 1996 near Guangzhou City. Former Site of Guangzhou Marshal's Mansion and Guangzhou City heritage groups share Revolutionary Site links. Former Site of Guangzhou Marshal's Mansion carries Revolutionary Site heritage in Haizhu District, Guangzhou City.
 
 ## History
 Former Site of Guangzhou Marshal's Mansion reflects Republic life in Haizhu District. Former Site of Guangzhou Marshal's Mansion shaped the Haizhu District landscape across the Republic era. Former Site of Guangzhou Marshal's Mansion keeps Revolutionary Site traditions near Guangzhou City. Former Site of Guangzhou Marshal's Mansion remains a landmark landmark in Haizhu District, Guangzhou City.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Anren Porcelain Kiln Site represents Kiln Site heritage in Xunyi County, Xianyang City. Anren Porcelain Kiln Site preserves Kiln Site features in Xunyi County. Anren Porcelain Kiln Site joined the national list in 2013 near Xianyang City. Anren Porcelain Kiln Site carries Kiln Site heritage in Xunyi County, Xianyang City.
+Anren Porcelain Kiln Site is a Song-Yuan site recorded in Xianyang City. Anren Porcelain Kiln Site preserves Kiln Site features in Xunyi County. Anren Porcelain Kiln Site joined the national list in 2013 near Xianyang City. Anren Porcelain Kiln Site carries Kiln Site heritage in Xunyi County, Xianyang City.
 
 ## History
 Archives in Xianyang City link Anren Porcelain Kiln Site to Xunyi County. Anren Porcelain Kiln Site keeps Kiln Site traditions near Xianyang City.

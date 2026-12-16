@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shenna Site is a Neolithic site in Chengbei District, Xining City, Qinghai Province. Shenna Site belongs to the Neolithic site group of Chengbei District. Shenna Site joined the national list in 2006 near Xining City. Shenna Site reflects Neolithic building practice in Chengbei District.
+Shenna Site represents Qijia Culture heritage in Chengbei District, Xining City. Shenna Site belongs to the Neolithic site group of Chengbei District. Shenna Site joined the national list in 2006 near Xining City. Shenna Site reflects Neolithic building practice in Chengbei District.
 
 ## History
 Shenna Site reflects Neolithic life in Chengbei District. Shenna Site keeps Qijia Culture traditions near Xining City. Shenna Site carries Qijia Culture heritage in Chengbei District, Xining City.

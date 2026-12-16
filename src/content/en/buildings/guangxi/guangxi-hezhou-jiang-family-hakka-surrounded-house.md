@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Hezhou Jiang Family Hakka Surrounded House represents Residence heritage in Babu District, Hezhou City. Hezhou Jiang Family Hakka Surrounded House belongs to the Qing building group of Babu District. Hezhou Jiang Family Hakka Surrounded House joined the national list in 2019 near Hezhou City. Hezhou Jiang Family Hakka Surrounded House lies within Guangxi Zhuang Autonomous Region at 24.4300 N, 111.6529 E.
+Hezhou Jiang Family Hakka Surrounded House is a Qing building recorded in Hezhou City. Hezhou Jiang Family Hakka Surrounded House belongs to the Qing building group of Babu District. Hezhou Jiang Family Hakka Surrounded House joined the national list in 2019 near Hezhou City. Hezhou Jiang Family Hakka Surrounded House belongs to the Qing building heritage of Guangxi Zhuang Autonomous Region.
 
 ## History
 Hezhou Jiang Family Hakka Surrounded House reflects Qing life in Babu District. Local records place Hezhou Jiang Family Hakka Surrounded House within Babu District history. Hezhou Jiang Family Hakka Surrounded House reflects Qing building practice in Babu District.
 
 ## Architecture
-At 24.4300 N, 111.6529 E, Hezhou Jiang Family Hakka Surrounded House shows building form.
+Hezhou Jiang Family Hakka Surrounded House shows Qing building form in Babu District.
 
 ## Features
 Hezhou Jiang Family Hakka Surrounded House adds a Qing building case to Hezhou City.

@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Cunliji City Site and Tomb Group stands at 37.5395 N, 120.7765 E in Penglai City, Yantai City. Cunliji City Site and Tomb Group is part of Ancient City heritage in Yantai City. Cunliji City Site and Tomb Group joined the national list in 2013 near Yantai City. Cunliji City Site and Tomb Group remains a tomb landmark in Penglai City, Yantai City.
+Cunliji City Site and Tomb Group belongs to the Western-Warring tomb group of Penglai City. Cunliji City Site and Tomb Group is part of Ancient City heritage in Yantai City. Cunliji City Site and Tomb Group joined the national list in 2013 near Yantai City. Cunliji City Site and Tomb Group remains a tomb landmark in Penglai City, Yantai City.
 
 ## History
 Archives in Yantai City link Cunliji City Site and Tomb Group to Penglai City. Records for Cunliji City Site and Tomb Group place it in Penglai City, Yantai City.
 
 ## Architecture
-Cunliji City Site and Tomb Group shows Western-Warring tomb features in Penglai City.
+Cunliji City Site and Tomb Group shows Western-Warring tomb features in Penglai City. Cunliji City Site and Tomb Group reflects Western-Warring building practice in Penglai City.
 
 ## Features
 Cunliji City Site and Tomb Group stands as a Western-Warring tomb in Yantai City.

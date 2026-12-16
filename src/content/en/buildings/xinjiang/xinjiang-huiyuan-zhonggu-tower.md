@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Huiyuan Zhonggu Tower is located at 44.0527 N, 80.8719 E in Huocheng County, Ili Kazakh Autonomous Prefecture, Xinjiang Uygur Autonomous Region. Huiyuan Zhonggu Tower belongs to the Qing building group of Huocheng County. Huiyuan Zhonggu Tower joined the national list in 2013 near Ili Kazakh Autonomous Prefecture. Huiyuan Zhonggu Tower and Ili Kazakh Autonomous Prefecture heritage groups share Gable and links.
+Huiyuan Zhonggu Tower is a Qing building in Huocheng County, Ili Kazakh Autonomous Prefecture, Xinjiang Uygur Autonomous Region. Huiyuan Zhonggu Tower belongs to the Qing building group of Huocheng County. Huiyuan Zhonggu Tower joined the national list in 2013 near Ili Kazakh Autonomous Prefecture. Huiyuan Zhonggu Tower and Ili Kazakh Autonomous Prefecture heritage groups share Gable and links.
 
 ## History
 Huiyuan Zhonggu Tower reflects Qing life in Huocheng County. Huiyuan Zhonggu Tower grew alongside Ili Kazakh Autonomous Prefecture and Huocheng County. Huiyuan Zhonggu Tower remains a building landmark in Huocheng County, Ili Kazakh Autonomous Prefecture.

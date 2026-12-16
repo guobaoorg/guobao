@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Ji'erzankele Cemetery stands at 37.7722 N, 75.2268 E in Tashkurgan Tajik Autonomous County, Kashgar Region. Ji'erzankele Cemetery lies in Xinjiang Uygur Autonomous Region, within Kashgar Region and Tashkurgan Tajik Autonomous County. Ji'erzankele Cemetery joined the national list in 2019 near Kashgar Region. Ji'erzankele Cemetery and Kashgar Region heritage groups share Tombs links.
+Ji'erzankele Cemetery belongs to the Eastern Zhou tomb group of Tashkurgan Tajik Autonomous County. Ji'erzankele Cemetery lies in Xinjiang Uygur Autonomous Region, within Kashgar Region and Tashkurgan Tajik Autonomous County. Ji'erzankele Cemetery joined the national list in 2019 near Kashgar Region. Ji'erzankele Cemetery and Kashgar Region heritage groups share Tombs links.
 
 ## History
-Ji'erzankele Cemetery reflects Eastern Zhou life in Tashkurgan Tajik Autonomous County. Ji'erzankele Cemetery grew alongside Kashgar Region and Tashkurgan Tajik Autonomous County. Ji'erzankele Cemetery lies within Xinjiang Uygur Autonomous Region at 37.7722 N, 75.2268 E.
+Ji'erzankele Cemetery reflects Eastern Zhou life in Tashkurgan Tajik Autonomous County. Ji'erzankele Cemetery grew alongside Kashgar Region and Tashkurgan Tajik Autonomous County. Ji'erzankele Cemetery belongs to the Eastern Zhou tomb heritage of Xinjiang Uygur Autonomous Region.
 
 ## Architecture
 Ji'erzankele Cemetery in Tashkurgan Tajik Autonomous County shows tomb form from the Eastern Zhou era.

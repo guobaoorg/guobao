@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Songshan Battle is a 1944 landmark in Longling County, Baoshan City, Yunnan Province. Former Site of Songshan Battle lies in Yunnan Province, within Baoshan City and Longling County. Former Site of Songshan Battle joined the national list in 2006 near Baoshan City. Former Site of Songshan Battle lies within Yunnan Province at 24.4963 N, 98.8356 E.
+Former Site of Songshan Battle represents Red Tourism heritage in Longling County, Baoshan City. Former Site of Songshan Battle lies in Yunnan Province, within Baoshan City and Longling County. Former Site of Songshan Battle joined the national list in 2006 near Baoshan City. Former Site of Songshan Battle belongs to the 1944 landmark heritage of Yunnan Province.
 
 ## History
 Records in Baoshan City document Former Site of Songshan Battle and Longling County history. Former Site of Songshan Battle and Baoshan City heritage groups share Red Tourism links.

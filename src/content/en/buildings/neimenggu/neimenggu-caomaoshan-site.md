@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Caomaoshan Site represents Ancient Site heritage in Aohan Banner, Chifeng City. Caomaoshan Site lies in Inner Mongolia Autonomous Region, within Chifeng City and Aohan Banner. Caomaoshan Site joined the national list in 2013 near Chifeng City. Records for Caomaoshan Site place it in Aohan Banner, Chifeng City.
+Caomaoshan Site is a Neolithic site recorded in Chifeng City. Caomaoshan Site lies in Inner Mongolia Autonomous Region, within Chifeng City and Aohan Banner. Caomaoshan Site joined the national list in 2013 near Chifeng City. Records for Caomaoshan Site place it in Aohan Banner, Chifeng City.
 
 ## History
 Caomaoshan Site in Aohan Banner spans the Neolithic era. Caomaoshan Site shaped the Aohan Banner landscape across the Neolithic era. Caomaoshan Site remains a site landmark in Aohan Banner, Chifeng City.

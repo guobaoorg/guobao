@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-The Site of the Battle of Tingsi Bridge in the Northern Expedition represents Military Site heritage in Chibi City, Xianning City. The Site of the Battle of Tingsi Bridge in the Northern Expedition belongs to the 1926 landmark group of Chibi City. The Site of the Battle of Tingsi Bridge in the Northern Expedition joined the national list in 1988 near Xianning City. The Site of the Battle of Tingsi Bridge in the Northern Expedition lies within Hubei Province at 29.8202 N, 114.1630 E.
+The Site of the Battle of Tingsi Bridge in the Northern Expedition is a 1926 landmark recorded in Xianning City. The Site of the Battle of Tingsi Bridge in the Northern Expedition belongs to the 1926 landmark group of Chibi City. The Site of the Battle of Tingsi Bridge in the Northern Expedition joined the national list in 1988 near Xianning City. The Site of the Battle of Tingsi Bridge in the Northern Expedition belongs to the 1926 landmark heritage of Hubei Province.
 
 ## History
 The Site of the Battle of Tingsi Bridge in the Northern Expedition reflects 1926 life in Chibi City. The Site of the Battle of Tingsi Bridge in the Northern Expedition shaped the Chibi City landscape across the 1926 era. Records for The Site of the Battle of Tingsi Bridge in the Northern Expedition place it in Chibi City, Xianning City.

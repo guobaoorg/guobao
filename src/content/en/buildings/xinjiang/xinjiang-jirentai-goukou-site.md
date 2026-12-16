@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jirentai Goukou Site represents Stone Structure heritage in Nileke County, Ili Kazakh Autonomous Prefecture. Jirentai Goukou Site belongs to the Shang and site group of Nileke County. Jirentai Goukou Site joined the national list in 2019 near Ili Kazakh Autonomous Prefecture. Jirentai Goukou Site reflects Shang and building practice in Nileke County.
+Jirentai Goukou Site is a Shang and site recorded in Ili Kazakh Autonomous Prefecture. Jirentai Goukou Site belongs to the Shang and site group of Nileke County. Jirentai Goukou Site joined the national list in 2019 near Ili Kazakh Autonomous Prefecture. Jirentai Goukou Site reflects Shang and building practice in Nileke County.
 
 ## History
 Jirentai Goukou Site in Nileke County spans the Shang and era. Local records place Jirentai Goukou Site within Nileke County history. Jirentai Goukou Site carries Stone Structure heritage in Nileke County, Ili Kazakh Autonomous Prefecture.

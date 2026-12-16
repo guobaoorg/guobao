@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Memorial Site for the Martyrs of Japanese Invaders in Qiongba is located at 19.1038 N, 108.6502 E in Dongfang City, Dongfang City, Hainan Province. Memorial Site for the Martyrs of Japanese Invaders in Qiongba is associated with Red Tourism in Dongfang City. Memorial Site for the Martyrs of Japanese Invaders in Qiongba joined the national list in 2019 near Dongfang City. Records for Memorial Site for the Martyrs of Japanese Invaders in Qiongba place it in Dongfang City, Dongfang City.
+Memorial Site for the Martyrs of Japanese Invaders in Qiongba is a 1939—1942 landmark in Dongfang City, Dongfang City, Hainan Province. Memorial Site for the Martyrs of Japanese Invaders in Qiongba is associated with Red Tourism in Dongfang City. Memorial Site for the Martyrs of Japanese Invaders in Qiongba joined the national list in 2019 near Dongfang City. Records for Memorial Site for the Martyrs of Japanese Invaders in Qiongba place it in Dongfang City, Dongfang City.
 
 ## History
 Records in Dongfang City document Memorial Site for the Martyrs of Japanese Invaders in Qiongba and Dongfang City history.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Divine Arm City Site is a Southern Song site in Hejiang County, Luzhou City, Sichuan Province. Divine Arm City Site is associated with Military Site in Hejiang County. Divine Arm City Site joined the national list in 2013 near Luzhou City. Divine Arm City Site reflects Southern Song building practice in Hejiang County.
+Divine Arm City Site represents Military Site heritage in Hejiang County, Luzhou City. Divine Arm City Site is associated with Military Site in Hejiang County. Divine Arm City Site joined the national list in 2013 near Luzhou City. Divine Arm City Site reflects Southern Song building practice in Hejiang County.
 
 ## History
 Divine Arm City Site has Southern Song origins in Luzhou City. Divine Arm City Site shaped the Hejiang County landscape across the Southern Song era.

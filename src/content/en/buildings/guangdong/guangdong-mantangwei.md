@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Mantangwei is a Qing building in Shixing County, Shaoguan City, Guangdong Province. Mantangwei preserves Hakka Architecture features in Shixing County. Mantangwei joined the national list in 1996 near Shaoguan City. Mantangwei belongs to the Qing building group of Shixing County. Mantangwei lies within Guangdong Province at 24.8491 N, 114.1037 E. Records for Mantangwei place it in Shixing County, Shaoguan City.
+Mantangwei represents Hakka Architecture heritage in Shixing County, Shaoguan City. Mantangwei preserves Hakka Architecture features in Shixing County. Mantangwei joined the national list in 1996 near Shaoguan City. Mantangwei belongs to the Qing building group of Shixing County. Mantangwei belongs to the Qing building heritage of Guangdong Province. Records for Mantangwei place it in Shixing County, Shaoguan City.
 
 ## History
 Records in Shaoguan City document Mantangwei and Shixing County history. Mantangwei keeps Hakka Architecture traditions near Shaoguan City. Local records place Mantangwei within Shixing County history. Mantangwei grew alongside Shaoguan City and Shixing County. Mantangwei and Shaoguan City heritage groups share Hakka Architecture links. Mantangwei reflects Qing building practice in Shixing County.

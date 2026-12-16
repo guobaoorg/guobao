@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Mao Zedong's Shuikou Company's Founding Party is located at 26.4933 N, 113.7672 E in Yanling County, Zhuzhou City, Hunan Province. Former Site of Mao Zedong's Shuikou Company's Founding Party is part of Revolutionary Site heritage in Zhuzhou City. Former Site of Mao Zedong's Shuikou Company's Founding Party joined the national list in 2019 near Zhuzhou City. Former Site of Mao Zedong's Shuikou Company's Founding Party remains a landmark landmark in Yanling County, Zhuzhou City.
+Former Site of Mao Zedong's Shuikou Company's Founding Party is a 1927 landmark in Yanling County, Zhuzhou City, Hunan Province. Former Site of Mao Zedong's Shuikou Company's Founding Party is part of Revolutionary Site heritage in Zhuzhou City. Former Site of Mao Zedong's Shuikou Company's Founding Party joined the national list in 2019 near Zhuzhou City. Former Site of Mao Zedong's Shuikou Company's Founding Party remains a landmark landmark in Yanling County, Zhuzhou City.
 
 ## History
 Former Site of Mao Zedong's Shuikou Company's Founding Party has 1927 origins in Zhuzhou City.

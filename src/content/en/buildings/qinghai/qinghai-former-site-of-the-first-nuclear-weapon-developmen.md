@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Former Site of the First Nuclear Weapon Development Base is located at 37.1087 N, 100.8353 E in Haiyan County, Haibei Tibetan Autonomous Prefecture, Qinghai Province. Former Site of the First Nuclear Weapon Development Base is part of Red Tourism heritage in Haibei Tibetan Autonomous Prefecture. Former Site of the First Nuclear Weapon Development Base joined the national list in 2001 near Haibei Tibetan Autonomous Prefecture. Records for Former Site of the First Nuclear Weapon Development Base place it in Haiyan County, Haibei Tibetan Autonomous Prefecture.
+Former Site of the First Nuclear Weapon Development Base is a Historic landmark in Haiyan County, Haibei Tibetan Autonomous Prefecture, Qinghai Province. Former Site of the First Nuclear Weapon Development Base is part of Red Tourism heritage in Haibei Tibetan Autonomous Prefecture. Former Site of the First Nuclear Weapon Development Base joined the national list in 2001 near Haibei Tibetan Autonomous Prefecture. Records for Former Site of the First Nuclear Weapon Development Base place it in Haiyan County, Haibei Tibetan Autonomous Prefecture.
 
 ## History
 Archives in Haibei Tibetan Autonomous Prefecture link Former Site of the First Nuclear Weapon Development Base to Haiyan County. Former Site of the First Nuclear Weapon Development Base keeps Red Tourism traditions near Haibei Tibetan Autonomous Prefecture. Former Site of the First Nuclear Weapon Development Base is recorded as Historic landmark in Haiyan County.

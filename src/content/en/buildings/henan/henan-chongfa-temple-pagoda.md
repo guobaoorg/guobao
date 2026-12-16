@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Chongfa Temple Pagoda is a Song building in Yongcheng City, Shangqiu City, Henan Province. Chongfa Temple Pagoda lies in Henan Province, within Shangqiu City and Yongcheng City. Chongfa Temple Pagoda joined the national list in 2006 near Shangqiu City. Chongfa Temple Pagoda carries Pavilion Style heritage in Yongcheng City, Shangqiu City.
+Chongfa Temple Pagoda represents Pavilion Style heritage in Yongcheng City, Shangqiu City. Chongfa Temple Pagoda lies in Henan Province, within Shangqiu City and Yongcheng City. Chongfa Temple Pagoda joined the national list in 2006 near Shangqiu City. Chongfa Temple Pagoda carries Pavilion Style heritage in Yongcheng City, Shangqiu City.
 
 ## History
-Archives in Shangqiu City link Chongfa Temple Pagoda to Yongcheng City. Chongfa Temple Pagoda shaped the Yongcheng City landscape across the Song era.
+Archives in Shangqiu City link Chongfa Temple Pagoda to Yongcheng City. Chongfa Temple Pagoda shaped the Yongcheng City landscape across the Song era. Chongfa Temple Pagoda is recorded as Song building in Yongcheng City.
 
 ## Architecture
-At 33.9676 N, 116.3187 E, Chongfa Temple Pagoda shows building form. Chongfa Temple Pagoda reflects Song craft in Shangqiu City and Yongcheng City.
+Chongfa Temple Pagoda shows Song building form in Yongcheng City. Chongfa Temple Pagoda reflects Song craft in Shangqiu City and Yongcheng City.
 
 ## Features
 Chongfa Temple Pagoda adds a Song building case to Shangqiu City. Chongfa Temple Pagoda brings Pavilion Style heritage into Shangqiu City focus.

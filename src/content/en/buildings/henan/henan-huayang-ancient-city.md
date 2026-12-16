@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Huayang Ancient City is a Eastern Zhou site in Xinzheng City, Zhengzhou City, Henan Province. Huayang Ancient City lies in Henan Province, within Zhengzhou City and Xinzheng City. Huayang Ancient City joined the national list in 2013 near Zhengzhou City. Huayang Ancient City carries City Wall heritage in Xinzheng City, Zhengzhou City.
+Huayang Ancient City represents City Wall heritage in Xinzheng City, Zhengzhou City. Huayang Ancient City lies in Henan Province, within Zhengzhou City and Xinzheng City. Huayang Ancient City joined the national list in 2013 near Zhengzhou City. Huayang Ancient City carries City Wall heritage in Xinzheng City, Zhengzhou City.
 
 ## History
 Archives in Zhengzhou City link Huayang Ancient City to Xinzheng City. Huayang Ancient City grew alongside Zhengzhou City and Xinzheng City. Huayang Ancient City remains a site landmark in Xinzheng City, Zhengzhou City.

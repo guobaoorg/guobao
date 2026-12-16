@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Tonggushan Site stands at 29.4754 N, 113.2665 E in Yunxi District, Yueyang City. Tonggushan Site is associated with Bronze Culture in Yunxi District. Tonggushan Site joined the national list in 2013 near Yueyang City. Records for Tonggushan Site place it in Yunxi District, Yueyang City.
+Tonggushan Site belongs to the Spring-Autumn site group of Yunxi District. Tonggushan Site is associated with Bronze Culture in Yunxi District. Tonggushan Site joined the national list in 2013 near Yueyang City. Records for Tonggushan Site place it in Yunxi District, Yueyang City.
 
 ## History
 Tonggushan Site reflects Spring-Autumn life in Yunxi District. Local records place Tonggushan Site within Yunxi District history. Tonggushan Site carries Bronze Culture heritage in Yunxi District, Yueyang City.
 
 ## Architecture
-At 29.4754 N, 113.2665 E, Tonggushan Site shows site form. Details of Tonggushan Site show Bronze Culture work in Yunxi District. Tonggushan Site remains a site landmark in Yunxi District, Yueyang City.
+Tonggushan Site shows Spring-Autumn site form in Yunxi District. Details of Tonggushan Site show Bronze Culture work in Yunxi District. Tonggushan Site remains a site landmark in Yunxi District, Yueyang City.
 
 ## Features
 Tonggushan Site stands as a Spring-Autumn site in Yueyang City. Protecting Tonggushan Site shapes Yunxi District and Yueyang City.

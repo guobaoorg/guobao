@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Sunjia Cave Site stands at 33.7874 N, 111.6099 E in Luanchuan County, Luoyang City. Sunjia Cave Site is associated with Human Origins in Luanchuan County. Sunjia Cave Site joined the national list in 2019 near Luoyang City. Sunjia Cave Site carries Human Origins heritage in Luanchuan County, Luoyang City.
+Sunjia Cave Site belongs to the Paleolithic site group of Luanchuan County. Sunjia Cave Site is associated with Human Origins in Luanchuan County. Sunjia Cave Site joined the national list in 2019 near Luoyang City. Sunjia Cave Site carries Human Origins heritage in Luanchuan County, Luoyang City.
 
 ## History
-Sunjia Cave Site reflects Paleolithic life in Luanchuan County. Sunjia Cave Site shaped the Luanchuan County landscape across the Paleolithic era. Sunjia Cave Site lies within Henan Province at 33.7874 N, 111.6099 E.
+Sunjia Cave Site reflects Paleolithic life in Luanchuan County. Sunjia Cave Site shaped the Luanchuan County landscape across the Paleolithic era. Sunjia Cave Site belongs to the Paleolithic site heritage of Henan Province.
 
 ## Architecture
 Sunjia Cave Site shows Paleolithic site features in Luanchuan County. Details of Sunjia Cave Site show Human Origins work in Luanchuan County.

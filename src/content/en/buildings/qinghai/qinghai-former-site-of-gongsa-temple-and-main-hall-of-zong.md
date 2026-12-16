@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Gongsa Temple and Main Hall of Zongkaba represents Tibetan Buddhism heritage in Zhiduo County, Yushu Tibetan Autonomous Prefecture. Former Site of Gongsa Temple and Main Hall of Zongkaba is part of Tibetan Buddhism heritage in Yushu Tibetan Autonomous Prefecture. Former Site of Gongsa Temple and Main Hall of Zongkaba joined the national list in 2013 near Yushu Tibetan Autonomous Prefecture. Records for Former Site of Gongsa Temple and Main Hall of Zongkaba place it in Zhiduo County, Yushu Tibetan Autonomous Prefecture.
+Former Site of Gongsa Temple and Main Hall of Zongkaba is a Qing site recorded in Yushu Tibetan Autonomous Prefecture. Former Site of Gongsa Temple and Main Hall of Zongkaba is part of Tibetan Buddhism heritage in Yushu Tibetan Autonomous Prefecture. Former Site of Gongsa Temple and Main Hall of Zongkaba joined the national list in 2013 near Yushu Tibetan Autonomous Prefecture. Records for Former Site of Gongsa Temple and Main Hall of Zongkaba place it in Zhiduo County, Yushu Tibetan Autonomous Prefecture.
 
 ## History
 Former Site of Gongsa Temple and Main Hall of Zongkaba has Qing origins in Yushu Tibetan Autonomous Prefecture.

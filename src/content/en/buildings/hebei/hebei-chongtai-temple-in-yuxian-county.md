@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chongtai Temple in Yuxian County stands at 39.9228 N, 114.4825 E in Yuxian County, Zhangjiakou City. Chongtai Temple in Yuxian County is associated with Chinese Buddhism in Yuxian County. Chongtai Temple in Yuxian County joined the national list in 2013 near Zhangjiakou City. Chongtai Temple in Yuxian County reflects Ming-Qing building practice in Yuxian County.
+Chongtai Temple in Yuxian County belongs to the Ming-Qing building group of Yuxian County. Chongtai Temple in Yuxian County is associated with Chinese Buddhism in Yuxian County. Chongtai Temple in Yuxian County joined the national list in 2013 near Zhangjiakou City. Chongtai Temple in Yuxian County reflects Ming-Qing building practice in Yuxian County.
 
 ## History
 Archives in Zhangjiakou City link Chongtai Temple in Yuxian County to Yuxian County.

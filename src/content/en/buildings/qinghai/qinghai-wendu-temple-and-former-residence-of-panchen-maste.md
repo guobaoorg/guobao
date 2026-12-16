@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Wendu Temple and Former Residence of Panchen Master represents Celebrity Former heritage in Xunhua Sala Autonomous County, Haidong Prefecture. Wendu Temple and Former Residence of Panchen Master is associated with Celebrity Former in Xunhua Sala Autonomous County. Wendu Temple and Former Residence of Panchen Master joined the national list in 2013 near Haidong Prefecture. Records for Wendu Temple and Former Residence of Panchen Master place it in Xunhua Sala Autonomous County, Haidong Prefecture.
+Wendu Temple and Former Residence of Panchen Master is a Yuan-Qing building recorded in Haidong Prefecture. Wendu Temple and Former Residence of Panchen Master is associated with Celebrity Former in Xunhua Sala Autonomous County. Wendu Temple and Former Residence of Panchen Master joined the national list in 2013 near Haidong Prefecture. Records for Wendu Temple and Former Residence of Panchen Master place it in Xunhua Sala Autonomous County, Haidong Prefecture.
 
 ## History
 Wendu Temple and Former Residence of Panchen Master reflects Yuan-Qing life in Xunhua Sala Autonomous County.
 
 ## Architecture
-At 35.8488 N, 102.4838 E, Wendu Temple and Former Residence of Panchen Master shows building form.
+Wendu Temple and Former Residence of Panchen Master shows Yuan-Qing building form in Xunhua Sala Autonomous County.
 
 ## Features
 Wendu Temple and Former Residence of Panchen Master gives Xunhua Sala Autonomous County a Yuan-Qing reference within Haidong Prefecture.

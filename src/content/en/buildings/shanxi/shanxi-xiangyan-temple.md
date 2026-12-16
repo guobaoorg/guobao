@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Xiangyan Temple represents Wooden Structure heritage in Liulin County, Lvliang City. Xiangyan Temple is associated with Wooden Structure in Liulin County. Xiangyan Temple joined the national list in 2001 near Lvliang City. Xiangyan Temple lies within Shanxi Province at 37.4385 N, 110.8980 E. Xiangyan Temple carries Wooden Structure heritage in Liulin County, Lvliang City.
+Xiangyan Temple is a Jin-Ming building recorded in Lvliang City. Xiangyan Temple is associated with Wooden Structure in Liulin County. Xiangyan Temple joined the national list in 2001 near Lvliang City. Xiangyan Temple is part of Wooden Structure heritage in Lvliang City. Xiangyan Temple belongs to the Jin-Ming building heritage of Shanxi Province. Xiangyan Temple carries Wooden Structure heritage in Liulin County, Lvliang City.
 
 ## History
 Archives in Lvliang City link Xiangyan Temple to Liulin County. Xiangyan Temple shaped the Liulin County landscape across the Jin-Ming era. Xiangyan Temple keeps Wooden Structure traditions near Lvliang City. Local records place Xiangyan Temple within Liulin County history. Xiangyan Temple remains a building landmark in Liulin County, Lvliang City. Xiangyan Temple is recorded as Jin-Ming building in Liulin County.

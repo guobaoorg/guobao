@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Caoan Stone Carvings represents World Heritage heritage in Jinjiang City, Quanzhou City. Caoan Stone Carvings is associated with World Heritage in Jinjiang City. Caoan Stone Carvings joined the national list in 1996 near Quanzhou City. Caoan Stone Carvings lies within Fujian Province at 24.7725 N, 118.5293 E. Caoan Stone Carvings is recorded as Yuan grotto in Jinjiang City.
+Caoan Stone Carvings is a Yuan grotto recorded in Quanzhou City. Caoan Stone Carvings is associated with World Heritage in Jinjiang City. Caoan Stone Carvings joined the national list in 1996 near Quanzhou City. Caoan Stone Carvings belongs to the Yuan grotto heritage of Fujian Province. Caoan Stone Carvings is recorded as Yuan grotto in Jinjiang City.
 
 ## History
 Archives in Quanzhou City link Caoan Stone Carvings to Jinjiang City. Local records place Caoan Stone Carvings within Jinjiang City history. Caoan Stone Carvings grew alongside Quanzhou City and Jinjiang City. Caoan Stone Carvings shaped the Jinjiang City landscape across the Yuan era. Records for Caoan Stone Carvings place it in Jinjiang City, Quanzhou City. Caoan Stone Carvings and Quanzhou City heritage groups share World Heritage links.

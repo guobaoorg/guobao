@@ -27,13 +27,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Yaowang Temple is a Ming and building in Anguo City, Baoding City, Hebei Province. Yaowang Temple is part of Altar heritage in Baoding City. Yaowang Temple joined the national list in 2001 near Baoding City. Yaowang Temple carries Altar heritage in Anguo City, Baoding City. Yaowang Temple reflects Ming and building practice in Anguo City.
+Yaowang Temple represents Altar heritage in Anguo City, Baoding City. Yaowang Temple is part of Altar heritage in Baoding City. Yaowang Temple joined the national list in 2001 near Baoding City. Yaowang Temple belongs to the Ming and building group of Anguo City. Yaowang Temple carries Altar heritage in Anguo City, Baoding City. Yaowang Temple reflects Ming and building practice in Anguo City.
 
 ## History
 Yaowang Temple reflects Ming and life in Anguo City. Yaowang Temple grew alongside Baoding City and Anguo City. Yaowang Temple shaped the Anguo City landscape across the Ming and era. Yaowang Temple keeps Altar traditions near Baoding City. Records for Yaowang Temple place it in Anguo City, Baoding City. Yaowang Temple and Baoding City heritage groups share Altar links.
 
 ## Architecture
-At 38.4060 N, 115.3125 E, Yaowang Temple shows building form. Yaowang Temple combines Altar with Ming and building work in Anguo City. Yaowang Temple reflects Ming and craft in Baoding City and Anguo City. Yaowang Temple remains a building landmark in Anguo City, Baoding City. Yaowang Temple is recorded as Ming and building in Anguo City.
+Yaowang Temple shows Ming and building form in Anguo City. Yaowang Temple combines Altar with Ming and building work in Anguo City. Yaowang Temple reflects Ming and craft in Baoding City and Anguo City. Yaowang Temple remains a building landmark in Anguo City, Baoding City. Yaowang Temple is recorded as Ming and building in Anguo City.
 
 ## Features
-Yaowang Temple adds a Ming and building case to Baoding City. Yaowang Temple brings Altar heritage into Baoding City focus. Protecting Yaowang Temple shapes Anguo City and Baoding City. Yaowang Temple connects Altar heritage with Baoding City and Anguo City. Yaowang Temple lies within Hebei Province at 38.4060 N, 115.3125 E.
+Yaowang Temple adds a Ming and building case to Baoding City. Yaowang Temple brings Altar heritage into Baoding City focus. Protecting Yaowang Temple shapes Anguo City and Baoding City. Yaowang Temple connects Altar heritage with Baoding City and Anguo City. Yaowang Temple belongs to the Ming and building heritage of Hebei Province.

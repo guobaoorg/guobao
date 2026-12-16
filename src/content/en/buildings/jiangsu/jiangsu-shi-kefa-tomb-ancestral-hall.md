@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shi Kefa Tomb Ancestral Hall is a Qing building in Guangling District, Yangzhou City, Jiangsu Province. Shi Kefa Tomb Ancestral Hall lies in Jiangsu Province, within Yangzhou City and Guangling District. Shi Kefa Tomb Ancestral Hall joined the national list in 2013 near Yangzhou City. Records for Shi Kefa Tomb Ancestral Hall place it in Guangling District, Yangzhou City.
+Shi Kefa Tomb Ancestral Hall represents Celebrity Tomb heritage in Guangling District, Yangzhou City. Shi Kefa Tomb Ancestral Hall lies in Jiangsu Province, within Yangzhou City and Guangling District. Shi Kefa Tomb Ancestral Hall joined the national list in 2013 near Yangzhou City. Records for Shi Kefa Tomb Ancestral Hall place it in Guangling District, Yangzhou City.
 
 ## History
 Records in Yangzhou City document Shi Kefa Tomb Ancestral Hall and Guangling District history. Shi Kefa Tomb Ancestral Hall reflects Qing building practice in Guangling District.

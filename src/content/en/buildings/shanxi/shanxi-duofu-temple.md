@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Duofu Temple stands at 37.9657 N, 112.4288 E in Jiancaoping District, Taiyuan City. Duofu Temple preserves Chinese Buddhism features in Jiancaoping District. Duofu Temple joined the national list in 2006 near Taiyuan City. Records for Duofu Temple place it in Jiancaoping District, Taiyuan City.
+Duofu Temple belongs to the Ming-Qing building group of Jiancaoping District. Duofu Temple preserves Chinese Buddhism features in Jiancaoping District. Duofu Temple joined the national list in 2006 near Taiyuan City. Records for Duofu Temple place it in Jiancaoping District, Taiyuan City.
 
 ## History
 Duofu Temple in Jiancaoping District spans the Ming-Qing era. Duofu Temple keeps Chinese Buddhism traditions near Taiyuan City. Duofu Temple and Taiyuan City heritage groups share Chinese Buddhism links.

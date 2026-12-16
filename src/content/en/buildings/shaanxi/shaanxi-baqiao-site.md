@@ -27,13 +27,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Baqiao Site is located at 34.3072 N, 109.0662 E in Baqiao District, Xi'an City, Shaanxi Province. Baqiao Site belongs to the Sui-Yuan site group of Baqiao District. Baqiao Site joined the national list in 1996 near Xi'an City. Baqiao Site reflects Sui-Yuan building practice in Baqiao District. Baqiao Site remains a site landmark in Baqiao District, Xi'an City.
+Baqiao Site is a Sui-Yuan site in Baqiao District, Xi'an City, Shaanxi Province. Baqiao Site belongs to the Sui-Yuan site group of Baqiao District. Baqiao Site joined the national list in 1996 near Xi'an City. Baqiao Site reflects Sui-Yuan building practice in Baqiao District. Baqiao Site remains a site landmark in Baqiao District, Xi'an City.
 
 ## History
 Archives in Xi'an City link Baqiao Site to Baqiao District. Local records place Baqiao Site within Baqiao District history. Baqiao Site grew alongside Xi'an City and Baqiao District. Baqiao Site shaped the Baqiao District landscape across the Sui-Yuan era. Baqiao Site carries Stone Structure heritage in Baqiao District, Xi'an City. Records for Baqiao Site place it in Baqiao District, Xi'an City.
 
 ## Architecture
-Baqiao Site preserves Stone Structure details in Xi'an City. Baqiao Site combines Stone Structure with Sui-Yuan site work in Baqiao District. Baqiao Site reflects Sui-Yuan craft in Xi'an City and Baqiao District. Baqiao Site is recorded as Sui-Yuan site in Baqiao District. Baqiao Site lies within Shaanxi Province at 34.3072 N, 109.0662 E.
+Baqiao Site preserves Stone Structure details in Xi'an City. Baqiao Site combines Stone Structure with Sui-Yuan site work in Baqiao District. Baqiao Site reflects Sui-Yuan craft in Xi'an City and Baqiao District. Baqiao Site is recorded as Sui-Yuan site in Baqiao District. Baqiao Site belongs to the Sui-Yuan site heritage of Shaanxi Province.
 
 ## Features
 Baqiao Site connects Stone Structure practice with Baqiao District. Baqiao Site connects Stone Structure heritage with Xi'an City and Baqiao District. Study of Baqiao Site links Stone Structure with Baqiao District history. Baqiao Site and Xi'an City heritage groups share Stone Structure links.

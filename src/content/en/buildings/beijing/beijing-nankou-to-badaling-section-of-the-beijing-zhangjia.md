@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Nankou to Badaling section of the Beijing Zhangjiakou Railway is a Republic landmark in Yanqing County, Beijing City, Beijing City. Nankou to Badaling section of the Beijing Zhangjiakou Railway is part of Industrial Heritage heritage in Beijing City. Nankou to Badaling section of the Beijing Zhangjiakou Railway joined the national list in 2013 near Beijing City. Nankou to Badaling section of the Beijing Zhangjiakou Railway lies within Beijing City at 40.3570 N, 115.9981 E.
+Nankou to Badaling section of the Beijing Zhangjiakou Railway represents Industrial Heritage heritage in Yanqing County, Beijing City. Nankou to Badaling section of the Beijing Zhangjiakou Railway is part of Industrial Heritage heritage in Beijing City. Nankou to Badaling section of the Beijing Zhangjiakou Railway joined the national list in 2013 near Beijing City. Nankou to Badaling section of the Beijing Zhangjiakou Railway belongs to the Republic landmark heritage of Beijing City.
 
 ## History
 Nankou to Badaling section of the Beijing Zhangjiakou Railway has Republic origins in Beijing City.

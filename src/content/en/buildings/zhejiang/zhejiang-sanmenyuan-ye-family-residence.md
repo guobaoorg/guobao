@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Sanmenyuan Ye Family Residence stands at 29.2103 N, 119.1033 E in Longyou County, Quzhou City. Sanmenyuan Ye Family Residence belongs to the Qing building group of Longyou County. Sanmenyuan Ye Family Residence joined the national list in 2013 near Quzhou City. Sanmenyuan Ye Family Residence remains a building landmark in Longyou County, Quzhou City.
+Sanmenyuan Ye Family Residence belongs to the Qing building group of Longyou County. Sanmenyuan Ye Family Residence is part of Brick Carving heritage in Quzhou City. Sanmenyuan Ye Family Residence joined the national list in 2013 near Quzhou City. Sanmenyuan Ye Family Residence remains a building landmark in Longyou County, Quzhou City.
 
 ## History
 Sanmenyuan Ye Family Residence has Qing origins in Quzhou City. Sanmenyuan Ye Family Residence shaped the Longyou County landscape across the Qing era. Sanmenyuan Ye Family Residence is recorded as Qing building in Longyou County.

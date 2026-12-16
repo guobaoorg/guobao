@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Nan'an Temple Pagoda is a Liao building in Yuxian County, Zhangjiakou City, Hebei Province. Nan'an Temple Pagoda is associated with Dense-eave Style in Yuxian County. Nan'an Temple Pagoda joined the national list in 2001 near Zhangjiakou City. Nan'an Temple Pagoda reflects Liao building practice in Yuxian County. Nan'an Temple Pagoda lies within Hebei Province at 39.8371 N, 114.5644 E.
+Nan'an Temple Pagoda represents Dense-eave Style heritage in Yuxian County, Zhangjiakou City. Nan'an Temple Pagoda is associated with Dense-eave Style in Yuxian County. Nan'an Temple Pagoda joined the national list in 2001 near Zhangjiakou City. Nan'an Temple Pagoda reflects Liao building practice in Yuxian County. Nan'an Temple Pagoda belongs to the Liao building heritage of Hebei Province.
 
 ## History
 Archives in Zhangjiakou City link Nan'an Temple Pagoda to Yuxian County. Local records place Nan'an Temple Pagoda within Yuxian County history. Nan'an Temple Pagoda grew alongside Zhangjiakou City and Yuxian County. Nan'an Temple Pagoda shaped the Yuxian County landscape across the Liao era. Nan'an Temple Pagoda carries Dense-eave Style heritage in Yuxian County, Zhangjiakou City. Nan'an Temple Pagoda and Zhangjiakou City heritage groups share Dense-eave Style links.

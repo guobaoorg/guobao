@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Agang Temple Site is located at 33.4397 N, 113.6034 E in Wuyang County, Luohe City, Henan Province. Agang Temple Site belongs to the Neolithic site group of Wuyang County. Agang Temple Site joined the national list in 2013 near Luohe City. Agang Temple Site remains a site landmark in Wuyang County, Luohe City.
+Agang Temple Site is a Neolithic site in Wuyang County, Luohe City, Henan Province. Agang Temple Site belongs to the Neolithic site group of Wuyang County. Agang Temple Site joined the national list in 2013 near Luohe City. Agang Temple Site remains a site landmark in Wuyang County, Luohe City.
 
 ## History
 Records in Luohe City document Agang Temple Site and Wuyang County history. Agang Temple Site grew alongside Luohe City and Wuyang County. Agang Temple Site and Luohe City heritage groups share Neolithic links.

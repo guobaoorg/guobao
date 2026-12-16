@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Puzhao Temple Main Hall represents Chinese Buddhism heritage in Qin County, Changzhi City. Puzhao Temple Main Hall is associated with Chinese Buddhism in Qin County. Puzhao Temple Main Hall joined the national list in 2006 near Changzhi City. Puzhao Temple Main Hall remains a building landmark in Qin County, Changzhi City.
+Puzhao Temple Main Hall is a Jin building recorded in Changzhi City. Puzhao Temple Main Hall is associated with Chinese Buddhism in Qin County. Puzhao Temple Main Hall joined the national list in 2006 near Changzhi City. Puzhao Temple Main Hall remains a building landmark in Qin County, Changzhi City.
 
 ## History
 Puzhao Temple Main Hall in Qin County spans the Jin era. Puzhao Temple Main Hall grew alongside Changzhi City and Qin County.

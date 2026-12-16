@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Changyu Company's Wine Cellar represents Industrial Heritage heritage in Zhifu District, Yantai City. Changyu Company's Wine Cellar is associated with Industrial Heritage in Zhifu District. Changyu Company's Wine Cellar joined the national list in 2013 near Yantai City. Changyu Company's Wine Cellar and Yantai City heritage groups share Industrial Heritage links.
+Changyu Company's Wine Cellar is a 1905 landmark recorded in Yantai City. Changyu Company's Wine Cellar is associated with Industrial Heritage in Zhifu District. Changyu Company's Wine Cellar joined the national list in 2013 near Yantai City. Changyu Company's Wine Cellar and Yantai City heritage groups share Industrial Heritage links.
 
 ## History
 Changyu Company's Wine Cellar reflects 1905 life in Zhifu District. Changyu Company's Wine Cellar keeps Industrial Heritage traditions near Yantai City.
 
 ## Architecture
-At 37.5224 N, 121.3655 E, Changyu Company's Wine Cellar shows landmark form. Details of Changyu Company's Wine Cellar show Industrial Heritage work in Zhifu District.
+Changyu Company's Wine Cellar shows 1905 landmark form in Zhifu District. Details of Changyu Company's Wine Cellar show Industrial Heritage work in Zhifu District.
 
 ## Features
 Changyu Company's Wine Cellar adds a 1905 landmark case to Yantai City. Protecting Changyu Company's Wine Cellar shapes Zhifu District and Yantai City.

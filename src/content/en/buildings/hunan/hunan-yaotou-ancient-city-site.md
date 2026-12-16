@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yaotou Ancient City Site represents Tombs heritage in Yuanling County, Huaihua City. Yaotou Ancient City Site belongs to the Warring-States site group of Yuanling County. Yaotou Ancient City Site joined the national list in 2019 near Huaihua City. Yaotou Ancient City Site reflects Warring-States building practice in Yuanling County.
+Yaotou Ancient City Site is a Warring-States site recorded in Huaihua City. Yaotou Ancient City Site belongs to the Warring-States site group of Yuanling County. Yaotou Ancient City Site joined the national list in 2019 near Huaihua City. Yaotou Ancient City Site reflects Warring-States building practice in Yuanling County.
 
 ## History
 Yaotou Ancient City Site in Yuanling County spans the Warring-States era. Yaotou Ancient City Site shaped the Yuanling County landscape across the Warring-States era.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dajelin Temple is located at 28.9294 N, 91.9042 E in Naidong County, Shannan Region, Tibet Autonomous Region. Dajelin Temple preserves Tibetan Buddhism features in Naidong County. Dajelin Temple joined the national list in 2013 near Shannan Region. Dajelin Temple reflects Republic building practice in Naidong County.
+Dajelin Temple is a Republic building in Naidong County, Shannan Region, Tibet Autonomous Region. Dajelin Temple preserves Tibetan Buddhism features in Naidong County. Dajelin Temple joined the national list in 2013 near Shannan Region. Dajelin Temple reflects Republic building practice in Naidong County.
 
 ## History
 Dajelin Temple reflects Republic life in Naidong County. Local records place Dajelin Temple within Naidong County history. Dajelin Temple and Shannan Region heritage groups share Tibetan Buddhism links.

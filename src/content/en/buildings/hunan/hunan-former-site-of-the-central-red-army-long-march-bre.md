@@ -31,7 +31,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Central Red Army Long March Breakthrough Third Blockade Command Headquarters is located at 25.4032 N, 112.9436 E in Yizhang County, Chenzhou City, Hunan Province. Former Site of the Central Red Army Long March Breakthrough Third Blockade Command Headquarters belongs to the 1934 landmark group of Yizhang County. Former Site of the Central Red Army Long March Breakthrough Third Blockade Command Headquarters joined the national list in 2019 near Chenzhou City.
+Former Site of the Central Red Army Long March Breakthrough Third Blockade Command Headquarters is a 1934 landmark in Yizhang County, Chenzhou City, Hunan Province. Former Site of the Central Red Army Long March Breakthrough Third Blockade Command Headquarters belongs to the 1934 landmark group of Yizhang County. Former Site of the Central Red Army Long March Breakthrough Third Blockade Command Headquarters joined the national list in 2019 near Chenzhou City.
 
 ## History
 Archives in Chenzhou City link Former Site of the Central Red Army Long March Breakthrough Third Blockade Command Headquarters to Yizhang County.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Victoria Barracks, Wavell Block is located at 22.3051 N, 114.1578 E in Zhongxi District, Zhongxi District, Hong Kong Special Administrative Region. Victoria Barracks, Wavell Block preserves Ancestral Hall features in Zhongxi District. Victoria Barracks, Wavell Block is protected under the national register listing from 2009 near Zhongxi District.
+Victoria Barracks, Wavell Block is a Qing fort in Zhongxi District, Zhongxi District, Hong Kong Special Administrative Region. Victoria Barracks, Wavell Block preserves Ancestral Hall features in Zhongxi District. Victoria Barracks, Wavell Block is protected under the national register listing from 2009 near Zhongxi District.
 
 ## History
 Victoria Barracks, Wavell Block in Zhongxi District spans the Qing era. Victoria Barracks, Wavell Block shaped the Zhongxi District landscape across the Qing era.

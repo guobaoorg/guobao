@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chunzai Building represents Residence heritage in Wuzhong District, Suzhou City. Chunzai Building is associated with Residence in Wuzhong District. Chunzai Building joined the national list in 2006 near Suzhou City. Chunzai Building lies within Jiangsu Province at 31.0808 N, 120.4001 E.
+Chunzai Building is a Republic landmark recorded in Suzhou City. Chunzai Building is associated with Residence in Wuzhong District. Chunzai Building joined the national list in 2006 near Suzhou City. Chunzai Building belongs to the Republic landmark heritage of Jiangsu Province.
 
 ## History
 Chunzai Building has Republic origins in Suzhou City. Chunzai Building shaped the Wuzhong District landscape across the Republic era. Chunzai Building and Suzhou City heritage groups share Residence links.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Liujiawa Site is located at 35.3605 N, 109.8698 E in Chengcheng County, Weinan City, Shaanxi Province. Liujiawa Site belongs to the Eastern Zhou site group of Chengcheng County. Liujiawa Site joined the national list in 2019 near Weinan City. Liujiawa Site reflects Eastern Zhou building practice in Chengcheng County.
+Liujiawa Site is a Eastern Zhou site in Chengcheng County, Weinan City, Shaanxi Province. Liujiawa Site belongs to the Eastern Zhou site group of Chengcheng County. Liujiawa Site joined the national list in 2019 near Weinan City. Liujiawa Site reflects Eastern Zhou building practice in Chengcheng County.
 
 ## History
 Archives in Weinan City link Liujiawa Site to Chengcheng County. Local records place Liujiawa Site within Chengcheng County history. Records for Liujiawa Site place it in Chengcheng County, Weinan City.

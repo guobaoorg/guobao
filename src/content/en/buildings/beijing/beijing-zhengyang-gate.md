@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Zhengyang Gate is located at 39.8993 N, 116.3916 E in Xicheng District, Beijing City, Beijing City. Zhengyang Gate is associated with Military Site in Xicheng District. Zhengyang Gate joined the national list in 1988 near Beijing City. Zhengyang Gate remains a building landmark in Xicheng District, Beijing City. Zhengyang Gate and Beijing City heritage groups share Military Site links.
+Zhengyang Gate is a Ming-Qing building in Xicheng District, Beijing City, Beijing City. Zhengyang Gate is associated with Military Site in Xicheng District. Zhengyang Gate joined the national list in 1988 near Beijing City. Zhengyang Gate remains a building landmark in Xicheng District, Beijing City. Zhengyang Gate and Beijing City heritage groups share Military Site links.
 
 ## History
-Zhengyang Gate in Xicheng District spans the Ming-Qing era. Local records place Zhengyang Gate within Xicheng District history. Zhengyang Gate grew alongside Beijing City and Xicheng District. Zhengyang Gate shaped the Xicheng District landscape across the Ming-Qing era. Zhengyang Gate lies within Beijing City at 39.8993 N, 116.3916 E. Records for Zhengyang Gate place it in Xicheng District, Beijing City.
+Zhengyang Gate in Xicheng District spans the Ming-Qing era. Local records place Zhengyang Gate within Xicheng District history. Zhengyang Gate grew alongside Beijing City and Xicheng District. Zhengyang Gate shaped the Xicheng District landscape across the Ming-Qing era. Zhengyang Gate belongs to the Ming-Qing building heritage of Beijing City. Records for Zhengyang Gate place it in Xicheng District, Beijing City.
 
 ## Architecture
 Zhengyang Gate in Xicheng District shows building form from the Ming-Qing era. Zhengyang Gate combines Military Site with Ming-Qing building work in Xicheng District. Zhengyang Gate reflects Ming-Qing craft in Beijing City and Xicheng District. Zhengyang Gate reflects Ming-Qing building practice in Xicheng District. Zhengyang Gate carries Military Site heritage in Xicheng District, Beijing City.

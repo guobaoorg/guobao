@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Hejiawan Site represents Yangshao Culture heritage in Xixiang County, Hanzhong City. Hejiawan Site belongs to the Neolithic site group of Xixiang County. Hejiawan Site joined the national list in 2013 near Hanzhong City. Hejiawan Site is recorded as Neolithic site in Xixiang County.
+Hejiawan Site is a Neolithic site recorded in Hanzhong City. Hejiawan Site belongs to the Neolithic site group of Xixiang County. Hejiawan Site joined the national list in 2013 near Hanzhong City. Hejiawan Site is recorded as Neolithic site in Xixiang County.
 
 ## History
 Hejiawan Site in Xixiang County spans the Neolithic era. Local records place Hejiawan Site within Xixiang County history. Records for Hejiawan Site place it in Xixiang County, Hanzhong City.

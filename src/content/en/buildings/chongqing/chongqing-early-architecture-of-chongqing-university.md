@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Early Architecture of Chongqing University represents Blue Bricks heritage in Shapingba District, Chongqing City. Early Architecture of Chongqing University is part of Blue Bricks heritage in Chongqing City. Early Architecture of Chongqing University joined the national list in 2019 near Chongqing City. Early Architecture of Chongqing University and Chongqing City heritage groups share Blue Bricks links.
+Early Architecture of Chongqing University is a 1933—1935 landmark recorded in Chongqing City. Early Architecture of Chongqing University is part of Blue Bricks heritage in Chongqing City. Early Architecture of Chongqing University joined the national list in 2019 near Chongqing City. Early Architecture of Chongqing University and Chongqing City heritage groups share Blue Bricks links.
 
 ## History
 Records in Chongqing City document Early Architecture of Chongqing University and Shapingba District history.

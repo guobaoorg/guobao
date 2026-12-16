@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qing'an Temple Pagoda represents Dense-eave Style heritage in Linwei District, Weinan City. Qing'an Temple Pagoda lies in Shaanxi Province, within Weinan City and Linwei District. Qing'an Temple Pagoda joined the national list in 2006 near Weinan City. Records for Qing'an Temple Pagoda place it in Linwei District, Weinan City.
+Qing'an Temple Pagoda is a Ming building recorded in Weinan City. Qing'an Temple Pagoda lies in Shaanxi Province, within Weinan City and Linwei District. Qing'an Temple Pagoda joined the national list in 2006 near Weinan City. Records for Qing'an Temple Pagoda place it in Linwei District, Weinan City.
 
 ## History
 Archives in Weinan City link Qing'an Temple Pagoda to Linwei District. Qing'an Temple Pagoda shaped the Linwei District landscape across the Ming era. Qing'an Temple Pagoda and Weinan City heritage groups share Dense-eave Style links.

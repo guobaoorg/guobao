@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Holy Spirit Seminary, Old Block is a 1956 temple in Nan District, Nan District, Hong Kong Special Administrative Region. Holy Spirit Seminary, Old Block is part of Modernist Architecture heritage in Nan District. Holy Spirit Seminary, Old Block is protected under the national register listing from 2010 near Nan District. Holy Spirit Seminary, Old Block and Nan District heritage groups share Modernist Architecture links.
+Holy Spirit Seminary, Old Block represents Modernist Architecture heritage in Nan District, Nan District. Holy Spirit Seminary, Old Block is part of Modernist Architecture heritage in Nan District. Holy Spirit Seminary, Old Block is protected under the national register listing from 2010 near Nan District. Holy Spirit Seminary, Old Block and Nan District heritage groups share Modernist Architecture links.
 
 ## History
-Archives in Nan District link Holy Spirit Seminary, Old Block to Nan District.
+Archives in Nan District link Holy Spirit Seminary, Old Block to Nan District. Holy Spirit Seminary, Old Block is recorded as 1956 temple in Nan District.
 
 ## Architecture
 Holy Spirit Seminary, Old Block shows 1956 temple features in Nan District. Holy Spirit Seminary, Old Block combines Modernist Architecture with 1956 temple work in Nan District.

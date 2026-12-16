@@ -27,13 +27,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Buddha Pagoda in Kailu County represents Dense-eave Style heritage in Kailu County, Tongliao City. Buddha Pagoda in Kailu County belongs to the Yuan building group of Kailu County. Buddha Pagoda in Kailu County joined the national list in 2001 near Tongliao City. Buddha Pagoda in Kailu County remains a building landmark in Kailu County, Tongliao City. Records for Buddha Pagoda in Kailu County place it in Kailu County, Tongliao City.
+Buddha Pagoda in Kailu County is a Yuan building recorded in Tongliao City. Buddha Pagoda in Kailu County belongs to the Yuan building group of Kailu County. Buddha Pagoda in Kailu County joined the national list in 2001 near Tongliao City. Buddha Pagoda in Kailu County remains a building landmark in Kailu County, Tongliao City. Records for Buddha Pagoda in Kailu County place it in Kailu County, Tongliao City.
 
 ## History
 Archives in Tongliao City link Buddha Pagoda in Kailu County to Kailu County. Buddha Pagoda in Kailu County keeps Dense-eave Style traditions near Tongliao City. Local records place Buddha Pagoda in Kailu County within Kailu County history. Buddha Pagoda in Kailu County and Tongliao City heritage groups share Dense-eave Style links. Buddha Pagoda in Kailu County reflects Yuan building practice in Kailu County.
 
 ## Architecture
-Buddha Pagoda in Kailu County retains Dense-eave Style features near Kailu County. Buddha Pagoda in Kailu County reflects Yuan craft in Tongliao City and Kailu County. Details of Buddha Pagoda in Kailu County show Dense-eave Style work in Kailu County. Buddha Pagoda in Kailu County lies within Inner Mongolia Autonomous Region at 43.7262 N, 121.3118 E.
+Buddha Pagoda in Kailu County retains Dense-eave Style features near Kailu County. Buddha Pagoda in Kailu County reflects Yuan craft in Tongliao City and Kailu County. Details of Buddha Pagoda in Kailu County show Dense-eave Style work in Kailu County. Buddha Pagoda in Kailu County belongs to the Yuan building heritage of Inner Mongolia Autonomous Region.
 
 ## Features
 Buddha Pagoda in Kailu County stands as a Yuan building in Tongliao City. Buddha Pagoda in Kailu County brings Dense-eave Style heritage into Tongliao City focus. Protecting Buddha Pagoda in Kailu County shapes Kailu County and Tongliao City. Buddha Pagoda in Kailu County is recorded as Yuan building in Kailu County.

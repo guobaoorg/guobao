@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Luodongshu Temple stands at 29.7310 N, 118.2820 E in Tunxi District, Huangshan City. Luodongshu Temple lies in Anhui Province, within Huangshan City and Tunxi District. Luodongshu Temple joined the national list in 1996 near Huangshan City. Luodongshu Temple and Huangshan City heritage groups share Ancestral Hall links. Luodongshu Temple is recorded as Ming building in Tunxi District.
+Luodongshu Temple belongs to the Ming building group of Tunxi District. Luodongshu Temple lies in Anhui Province, within Huangshan City and Tunxi District. Luodongshu Temple joined the national list in 1996 near Huangshan City. Luodongshu Temple and Huangshan City heritage groups share Ancestral Hall links. Luodongshu Temple is recorded as Ming building in Tunxi District.
 
 ## History
-Luodongshu Temple in Tunxi District spans the Ming era. Luodongshu Temple shaped the Tunxi District landscape across the Ming era. Luodongshu Temple keeps Ancestral Hall traditions near Huangshan City. Local records place Luodongshu Temple within Tunxi District history. Luodongshu Temple carries Ancestral Hall heritage in Tunxi District, Huangshan City. Luodongshu Temple lies within Anhui Province at 29.7310 N, 118.2820 E.
+Luodongshu Temple in Tunxi District spans the Ming era. Luodongshu Temple shaped the Tunxi District landscape across the Ming era. Luodongshu Temple keeps Ancestral Hall traditions near Huangshan City. Local records place Luodongshu Temple within Tunxi District history. Luodongshu Temple carries Ancestral Hall heritage in Tunxi District, Huangshan City. Luodongshu Temple belongs to the Ming building heritage of Anhui Province.
 
 ## Architecture
 Luodongshu Temple in Tunxi District shows building form from the Ming era. Luodongshu Temple reflects Ming craft in Huangshan City and Tunxi District. Details of Luodongshu Temple show Ancestral Hall work in Tunxi District. Luodongshu Temple reflects Ming building practice in Tunxi District. Records for Luodongshu Temple place it in Tunxi District, Huangshan City.

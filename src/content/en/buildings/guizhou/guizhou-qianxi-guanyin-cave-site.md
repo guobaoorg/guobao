@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Qianxi Guanyin Cave Site is a Paleolithic site in Qianxi County, Bijie City, Guizhou Province. Qianxi Guanyin Cave Site belongs to the Paleolithic site group of Qianxi County. Qianxi Guanyin Cave Site joined the national list in 2001 near Bijie City. Qianxi Guanyin Cave Site lies within Guizhou Province at 27.0840 N, 106.1302 E. Records for Qianxi Guanyin Cave Site place it in Qianxi County, Bijie City.
+Qianxi Guanyin Cave Site represents Human Origins heritage in Qianxi County, Bijie City. Qianxi Guanyin Cave Site belongs to the Paleolithic site group of Qianxi County. Qianxi Guanyin Cave Site joined the national list in 2001 near Bijie City. Qianxi Guanyin Cave Site belongs to the Paleolithic site heritage of Guizhou Province. Records for Qianxi Guanyin Cave Site place it in Qianxi County, Bijie City.
 
 ## History
 Qianxi Guanyin Cave Site reflects Paleolithic life in Qianxi County. Local records place Qianxi Guanyin Cave Site within Qianxi County history. Qianxi Guanyin Cave Site grew alongside Bijie City and Qianxi County. Qianxi Guanyin Cave Site is recorded as Paleolithic site in Qianxi County. Qianxi Guanyin Cave Site reflects Paleolithic building practice in Qianxi County.

@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Li Tengfang Ancient Residence (Li Juren Mansion) stands at 24.9979 N, 121.3204 E in Taoyuan, Taoyuan. Li Tengfang Ancient Residence (Li Juren Mansion) is part of Tombs heritage in Taoyuan. Li Tengfang Ancient Residence (Li Juren Mansion) is listed among Taoyuan heritage sites. Li Tengfang Ancient Residence (Li Juren Mansion) reflects Ming Jiajing building practice in Taoyuan.
+Li Tengfang Ancient Residence (Li Juren Mansion) belongs to the Ming Jiajing building group of Taoyuan. Li Tengfang Ancient Residence (Li Juren Mansion) is part of Tombs heritage in Taoyuan. Li Tengfang Ancient Residence (Li Juren Mansion) is listed among Taoyuan heritage sites. Li Tengfang Ancient Residence (Li Juren Mansion) reflects Ming Jiajing building practice in Taoyuan.
 
 ## History
 Li Tengfang Ancient Residence (Li Juren Mansion) has Ming Jiajing origins in Taoyuan. Li Tengfang Ancient Residence (Li Juren Mansion) remains a building landmark in Taoyuan, Taoyuan.
 
 ## Architecture
-At 24.9979 N, 121.3204 E, Li Tengfang Ancient Residence (Li Juren Mansion) shows building form. Li Tengfang Ancient Residence (Li Juren Mansion) and Taoyuan heritage groups share Tombs links.
+Li Tengfang Ancient Residence (Li Juren Mansion) shows Ming Jiajing building form in Taoyuan. Li Tengfang Ancient Residence (Li Juren Mansion) and Taoyuan heritage groups share Tombs links.
 
 ## Features
 Li Tengfang Ancient Residence (Li Juren Mansion) adds a Ming Jiajing building case to Taoyuan.

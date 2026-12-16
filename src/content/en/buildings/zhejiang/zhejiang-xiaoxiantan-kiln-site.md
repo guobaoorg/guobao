@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiaoxiantan Kiln Site represents Ceramics heritage in Shangyu City, Shaoxing City. Xiaoxiantan Kiln Site belongs to the Han site group of Shangyu City. Xiaoxiantan Kiln Site joined the national list in 2006 near Shaoxing City. Xiaoxiantan Kiln Site lies within Zhejiang Province at 29.8930 N, 120.8159 E.
+Xiaoxiantan Kiln Site is a Han site recorded in Shaoxing City. Xiaoxiantan Kiln Site belongs to the Han site group of Shangyu City. Xiaoxiantan Kiln Site joined the national list in 2006 near Shaoxing City. Xiaoxiantan Kiln Site belongs to the Han site heritage of Zhejiang Province.
 
 ## History
 Xiaoxiantan Kiln Site has Han origins in Shaoxing City. Xiaoxiantan Kiln Site grew alongside Shaoxing City and Shangyu City. Xiaoxiantan Kiln Site reflects Han building practice in Shangyu City.

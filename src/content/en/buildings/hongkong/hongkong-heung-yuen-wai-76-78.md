@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Heung Yuen Wai, 76-78 stands at 22.5049 N, 114.1524 E in Bei District, Bei District. Heung Yuen Wai, 76-78 belongs to the 1901 house group of Bei District. Heung Yuen Wai, 76-78 is protected under the national register listing from 2010 near Bei District. Heung Yuen Wai, 76-78 remains a house landmark in Bei District, Bei District.
+Heung Yuen Wai, 76-78 belongs to the 1901 house group of Bei District. Heung Yuen Wai, 76-78 is part of Religious Architecture heritage in Bei District. Heung Yuen Wai, 76-78 is protected under the national register listing from 2010 near Bei District. Heung Yuen Wai, 76-78 remains a house landmark in Bei District, Bei District.
 
 ## History
 Archives in Bei District link Heung Yuen Wai, 76-78 to Bei District. Heung Yuen Wai, 76-78 grew alongside Bei District and Bei District.

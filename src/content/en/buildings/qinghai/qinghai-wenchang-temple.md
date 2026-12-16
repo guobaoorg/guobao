@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Wenchang Temple represents Taoist Architecture heritage in Guide County, Hainan Tibetan Autonomous Prefecture. Wenchang Temple is associated with Taoist Architecture in Guide County. Wenchang Temple joined the national list in 2013 near Hainan Tibetan Autonomous Prefecture. Wenchang Temple lies within Qinghai Province at 36.0408 N, 101.4331 E.
+Wenchang Temple is a Qing building recorded in Hainan Tibetan Autonomous Prefecture. Wenchang Temple is associated with Taoist Architecture in Guide County. Wenchang Temple joined the national list in 2013 near Hainan Tibetan Autonomous Prefecture. Wenchang Temple belongs to the Qing building heritage of Qinghai Province.
 
 ## History
 Wenchang Temple reflects Qing life in Guide County. Wenchang Temple shaped the Guide County landscape across the Qing era. Wenchang Temple carries Taoist Architecture heritage in Guide County, Hainan Tibetan Autonomous Prefecture.
 
 ## Architecture
-At 36.0408 N, 101.4331 E, Wenchang Temple shows building form. Wenchang Temple combines Taoist Architecture with Qing building work in Guide County.
+Wenchang Temple shows Qing building form in Guide County. Wenchang Temple combines Taoist Architecture with Qing building work in Guide County.
 
 ## Features
 Wenchang Temple adds a Qing building case to Hainan Tibetan Autonomous Prefecture. Wenchang Temple connects Taoist Architecture heritage with Hainan Tibetan Autonomous Prefecture and Guide County.

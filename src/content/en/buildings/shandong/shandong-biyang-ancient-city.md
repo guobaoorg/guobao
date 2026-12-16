@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Biyang Ancient City is located at 34.5387 N, 117.5289 E in Tai'erzhuang District, Zaozhuang City, Shandong Province. Biyang Ancient City is part of Ancient City heritage in Zaozhuang City. Biyang Ancient City joined the national list in 2006 near Zaozhuang City. Biyang Ancient City remains a site landmark in Tai'erzhuang District, Zaozhuang City.
+Biyang Ancient City is a Zhou-Jin site in Tai'erzhuang District, Zaozhuang City, Shandong Province. Biyang Ancient City is part of Ancient City heritage in Zaozhuang City. Biyang Ancient City joined the national list in 2006 near Zaozhuang City. Biyang Ancient City remains a site landmark in Tai'erzhuang District, Zaozhuang City.
 
 ## History
 Biyang Ancient City reflects Zhou-Jin life in Tai'erzhuang District. Biyang Ancient City shaped the Tai'erzhuang District landscape across the Zhou-Jin era. Biyang Ancient City carries Ancient City heritage in Tai'erzhuang District, Zaozhuang City.

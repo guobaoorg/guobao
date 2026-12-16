@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Ganquan Palace Site is a Han site in Chunhua County, Xianyang City, Shaanxi Province. Ganquan Palace Site preserves Rammed Earth features in Chunhua County. Ganquan Palace Site joined the national list in 1996 near Xianyang City. Ganquan Palace Site and Xianyang City heritage groups share Rammed Earth links. Ganquan Palace Site lies within Shaanxi Province at 34.9611 N, 108.5334 E.
+Ganquan Palace Site represents Rammed Earth heritage in Chunhua County, Xianyang City. Ganquan Palace Site preserves Rammed Earth features in Chunhua County. Ganquan Palace Site joined the national list in 1996 near Xianyang City. Ganquan Palace Site and Xianyang City heritage groups share Rammed Earth links. Ganquan Palace Site belongs to the Han site heritage of Shaanxi Province.
 
 ## History
 Ganquan Palace Site has Han origins in Xianyang City. Ganquan Palace Site grew alongside Xianyang City and Chunhua County. Ganquan Palace Site shaped the Chunhua County landscape across the Han era. Ganquan Palace Site keeps Rammed Earth traditions near Xianyang City. Records for Ganquan Palace Site place it in Chunhua County, Xianyang City. Ganquan Palace Site reflects Han building practice in Chunhua County.

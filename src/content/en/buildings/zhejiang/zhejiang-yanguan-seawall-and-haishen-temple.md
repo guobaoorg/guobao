@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Yanguan Seawall and Haishen Temple stands at 30.4112 N, 120.5439 E in Haining City, Jiaxing City. Yanguan Seawall and Haishen Temple is part of Taoist Architecture heritage in Jiaxing City. Yanguan Seawall and Haishen Temple joined the national list in 2001 near Jiaxing City. Yanguan Seawall and Haishen Temple remains a building landmark in Haining City, Jiaxing City. Records for Yanguan Seawall and Haishen Temple place it in Haining City, Jiaxing City.
+Yanguan Seawall and Haishen Temple belongs to the Qing building group of Haining City. Yanguan Seawall and Haishen Temple is part of Taoist Architecture heritage in Jiaxing City. Yanguan Seawall and Haishen Temple joined the national list in 2001 near Jiaxing City. Yanguan Seawall and Haishen Temple remains a building landmark in Haining City, Jiaxing City. Records for Yanguan Seawall and Haishen Temple place it in Haining City, Jiaxing City.
 
 ## History
 Records in Jiaxing City document Yanguan Seawall and Haishen Temple and Haining City history. Yanguan Seawall and Haishen Temple shaped the Haining City landscape across the Qing era. Yanguan Seawall and Haishen Temple keeps Taoist Architecture traditions near Jiaxing City. Yanguan Seawall and Haishen Temple is recorded as Qing building in Haining City. Yanguan Seawall and Haishen Temple carries Taoist Architecture heritage in Haining City, Jiaxing City.

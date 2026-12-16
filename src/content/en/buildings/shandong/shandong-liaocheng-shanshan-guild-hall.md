@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Liaocheng Shanshan Guild Hall is a Qing building in Dongchangfu District, Liaocheng City, Shandong Province. Liaocheng Shanshan Guild Hall belongs to the Qing building group of Dongchangfu District. Liaocheng Shanshan Guild Hall joined the national list in 1988 near Liaocheng City. Liaocheng Shanshan Guild Hall is recorded as Qing building in Dongchangfu District. Liaocheng Shanshan Guild Hall lies within Shandong Province at 36.4385 N, 115.9746 E.
+Liaocheng Shanshan Guild Hall represents Wood Carving heritage in Dongchangfu District, Liaocheng City. Liaocheng Shanshan Guild Hall belongs to the Qing building group of Dongchangfu District. Liaocheng Shanshan Guild Hall joined the national list in 1988 near Liaocheng City. Liaocheng Shanshan Guild Hall is recorded as Qing building in Dongchangfu District. Liaocheng Shanshan Guild Hall belongs to the Qing building heritage of Shandong Province.
 
 ## History
 Liaocheng Shanshan Guild Hall reflects Qing life in Dongchangfu District. Liaocheng Shanshan Guild Hall keeps Wood Carving traditions near Liaocheng City. Local records place Liaocheng Shanshan Guild Hall within Dongchangfu District history. Liaocheng Shanshan Guild Hall remains a building landmark in Dongchangfu District, Liaocheng City. Records for Liaocheng Shanshan Guild Hall place it in Dongchangfu District, Liaocheng City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ancient City of Xudu during Han and Wei Dynasties is a Han and site in Weidu District, Xuchang City, Henan Province. Ancient City of Xudu during Han and Wei Dynasties preserves Ancient City features in Weidu District. Ancient City of Xudu during Han and Wei Dynasties joined the national list in 2013 near Xuchang City. Ancient City of Xudu during Han and Wei Dynasties is recorded as Han and site in Weidu District.
+Ancient City of Xudu during Han and Wei Dynasties represents Ancient City heritage in Weidu District, Xuchang City. Ancient City of Xudu during Han and Wei Dynasties preserves Ancient City features in Weidu District. Ancient City of Xudu during Han and Wei Dynasties joined the national list in 2013 near Xuchang City. Ancient City of Xudu during Han and Wei Dynasties is recorded as Han and site in Weidu District.
 
 ## History
 Archives in Xuchang City link Ancient City of Xudu during Han and Wei Dynasties to Weidu District.

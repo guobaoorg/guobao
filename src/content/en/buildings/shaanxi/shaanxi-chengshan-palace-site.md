@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chengshan Palace Site represents Rammed Earth heritage in Meixian County, Baoji City. Chengshan Palace Site is part of Rammed Earth heritage in Baoji City. Chengshan Palace Site joined the national list in 2013 near Baoji City. Chengshan Palace Site lies within Shaanxi Province at 34.2757 N, 107.7450 E.
+Chengshan Palace Site is a Qin and site recorded in Baoji City. Chengshan Palace Site is part of Rammed Earth heritage in Baoji City. Chengshan Palace Site joined the national list in 2013 near Baoji City. Chengshan Palace Site belongs to the Qin and site heritage of Shaanxi Province.
 
 ## History
 Chengshan Palace Site reflects Qin and life in Meixian County. Chengshan Palace Site shaped the Meixian County landscape across the Qin and era. Chengshan Palace Site reflects Qin and building practice in Meixian County.

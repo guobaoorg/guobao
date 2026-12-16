@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiyang Chongjiao Temple is a Yuan building in Xiyang County, Jinzhong City, Shanxi Province. Xiyang Chongjiao Temple is part of Wooden Structure heritage in Jinzhong City. Xiyang Chongjiao Temple joined the national list in 2006 near Jinzhong City. Xiyang Chongjiao Temple and Jinzhong City heritage groups share Wooden Structure links.
+Xiyang Chongjiao Temple represents Wooden Structure heritage in Xiyang County, Jinzhong City. Xiyang Chongjiao Temple is part of Wooden Structure heritage in Jinzhong City. Xiyang Chongjiao Temple joined the national list in 2006 near Jinzhong City. Xiyang Chongjiao Temple and Jinzhong City heritage groups share Wooden Structure links.
 
 ## History
 Archives in Jinzhong City link Xiyang Chongjiao Temple to Xiyang County. Local records place Xiyang Chongjiao Temple within Xiyang County history. Xiyang Chongjiao Temple carries Wooden Structure heritage in Xiyang County, Jinzhong City.

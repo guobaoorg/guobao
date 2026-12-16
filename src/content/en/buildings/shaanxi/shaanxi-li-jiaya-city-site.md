@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Li Jiaya City Site represents Ethnic Minorities heritage in Zizhou County, Yulin City. Li Jiaya City Site is associated with Ethnic Minorities in Zizhou County. Li Jiaya City Site joined the national list in 2006 near Yulin City. Li Jiaya City Site and Yulin City heritage groups share Ethnic Minorities links.
+Li Jiaya City Site is a Shang-Zhou site recorded in Yulin City. Li Jiaya City Site is associated with Ethnic Minorities in Zizhou County. Li Jiaya City Site joined the national list in 2006 near Yulin City. Li Jiaya City Site and Yulin City heritage groups share Ethnic Minorities links.
 
 ## History
 Li Jiaya City Site reflects Shang-Zhou life in Zizhou County. Li Jiaya City Site shaped the Zizhou County landscape across the Shang-Zhou era.

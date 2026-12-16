@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Liaoyuan Miner's Tomb is a 1931 landmark in Xi'an District, Liaoyuan City, Jilin Province. Liaoyuan Miner's Tomb is part of Red Tourism heritage in Liaoyuan City. Liaoyuan Miner's Tomb joined the national list in 2013 near Liaoyuan City. Records for Liaoyuan Miner's Tomb place it in Xi'an District, Liaoyuan City.
+Liaoyuan Miner's Tomb represents Red Tourism heritage in Xi'an District, Liaoyuan City. Liaoyuan Miner's Tomb is part of Red Tourism heritage in Liaoyuan City. Liaoyuan Miner's Tomb joined the national list in 2013 near Liaoyuan City. Records for Liaoyuan Miner's Tomb place it in Xi'an District, Liaoyuan City.
 
 ## History
 Archives in Liaoyuan City link Liaoyuan Miner's Tomb to Xi'an District. Liaoyuan Miner's Tomb keeps Red Tourism traditions near Liaoyuan City. Liaoyuan Miner's Tomb reflects 1931 building practice in Xi'an District.

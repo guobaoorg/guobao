@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiaoyi Tianqi Temple stands at 37.1458 N, 111.7724 E in Xiaoyi City, Lvliang City. Xiaoyi Tianqi Temple is part of Eastern Peak heritage in Lvliang City. Xiaoyi Tianqi Temple joined the national list in 2013 near Lvliang City. Records for Xiaoyi Tianqi Temple place it in Xiaoyi City, Lvliang City.
+Xiaoyi Tianqi Temple belongs to the Yuan and building group of Xiaoyi City. Xiaoyi Tianqi Temple is part of Eastern Peak heritage in Lvliang City. Xiaoyi Tianqi Temple joined the national list in 2013 near Lvliang City. Records for Xiaoyi Tianqi Temple place it in Xiaoyi City, Lvliang City.
 
 ## History
 Xiaoyi Tianqi Temple has Yuan and origins in Lvliang City. Xiaoyi Tianqi Temple grew alongside Lvliang City and Xiaoyi City. Xiaoyi Tianqi Temple remains a building landmark in Xiaoyi City, Lvliang City.

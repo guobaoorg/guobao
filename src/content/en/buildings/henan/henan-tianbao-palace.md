@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Tianbao Palace is located at 34.1564 N, 113.6549 E in Xuchang County, Xuchang City, Henan Province. Tianbao Palace is part of Taoist Architecture heritage in Xuchang City. Tianbao Palace joined the national list in 2013 near Xuchang City. Tianbao Palace and Xuchang City heritage groups share Taoist Architecture links.
+Tianbao Palace is a Ming-Qing building in Xuchang County, Xuchang City, Henan Province. Tianbao Palace is part of Taoist Architecture heritage in Xuchang City. Tianbao Palace joined the national list in 2013 near Xuchang City. Tianbao Palace and Xuchang City heritage groups share Taoist Architecture links.
 
 ## History
-Tianbao Palace in Xuchang County spans the Ming-Qing era. Tianbao Palace keeps Taoist Architecture traditions near Xuchang City. Tianbao Palace lies within Henan Province at 34.1564 N, 113.6549 E.
+Tianbao Palace in Xuchang County spans the Ming-Qing era. Tianbao Palace keeps Taoist Architecture traditions near Xuchang City. Tianbao Palace belongs to the Ming-Qing building heritage of Henan Province.
 
 ## Architecture
-Tianbao Palace in Xuchang County shows building form from the Ming-Qing era. Tianbao Palace sits in Xuchang County with Taoist Architecture features.
+Tianbao Palace in Xuchang County shows building form from the Ming-Qing era. Tianbao Palace sits in Xuchang County with Taoist Architecture features. Tianbao Palace carries Taoist Architecture heritage in Xuchang County, Xuchang City.
 
 ## Features
 Tianbao Palace links Xuchang County with Xuchang City history. Study of Tianbao Palace links Taoist Architecture with Xuchang County history.

@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Engraved Drama Stage is a Qing building in Qiaocheng District, Bozhou City, Anhui Province. Engraved Drama Stage preserves Wood Carving features in Qiaocheng District. Engraved Drama Stage joined the national list in 1988 near Bozhou City. Engraved Drama Stage and Bozhou City heritage groups share Wood Carving links. Records for Engraved Drama Stage place it in Qiaocheng District, Bozhou City.
+Engraved Drama Stage represents Wood Carving heritage in Qiaocheng District, Bozhou City. Engraved Drama Stage preserves Wood Carving features in Qiaocheng District. Engraved Drama Stage joined the national list in 1988 near Bozhou City. Engraved Drama Stage and Bozhou City heritage groups share Wood Carving links. Records for Engraved Drama Stage place it in Qiaocheng District, Bozhou City.
 
 ## History
 Engraved Drama Stage in Qiaocheng District spans the Qing era. Local records place Engraved Drama Stage within Qiaocheng District history. Engraved Drama Stage grew alongside Bozhou City and Qiaocheng District. Engraved Drama Stage shaped the Qiaocheng District landscape across the Qing era. Engraved Drama Stage remains a building landmark in Qiaocheng District, Bozhou City. Engraved Drama Stage reflects Qing building practice in Qiaocheng District.
@@ -36,4 +36,4 @@ Engraved Drama Stage in Qiaocheng District spans the Qing era. Local records pla
 Engraved Drama Stage in Qiaocheng District shows building form from the Qing era. Engraved Drama Stage sits in Qiaocheng District with Wood Carving features. Engraved Drama Stage combines Wood Carving with Qing building work in Qiaocheng District. Engraved Drama Stage is recorded as Qing building in Qiaocheng District. Engraved Drama Stage carries Wood Carving heritage in Qiaocheng District, Bozhou City.
 
 ## Features
-Engraved Drama Stage links Qiaocheng District with Bozhou City history. Study of Engraved Drama Stage links Wood Carving with Qiaocheng District history. Engraved Drama Stage brings Wood Carving heritage into Bozhou City focus. Engraved Drama Stage lies within Anhui Province at 33.8866 N, 115.7684 E.
+Engraved Drama Stage links Qiaocheng District with Bozhou City history. Study of Engraved Drama Stage links Wood Carving with Qiaocheng District history. Engraved Drama Stage brings Wood Carving heritage into Bozhou City focus. Engraved Drama Stage belongs to the Qing building heritage of Anhui Province.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Hutai Site is a Sixteen States site in Chengxi District, Xining City, Qinghai Province. Hutai Site belongs to the Sixteen States site group of Chengxi District. Hutai Site joined the national list in 2013 near Xining City. Records for Hutai Site place it in Chengxi District, Xining City.
+Hutai Site represents Ancient City heritage in Chengxi District, Xining City. Hutai Site belongs to the Sixteen States site group of Chengxi District. Hutai Site joined the national list in 2013 near Xining City. Records for Hutai Site place it in Chengxi District, Xining City.
 
 ## History
 Archives in Xining City link Hutai Site to Chengxi District. Hutai Site grew alongside Xining City and Chengxi District. Hutai Site and Xining City heritage groups share Ancient City links.

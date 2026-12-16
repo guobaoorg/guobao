@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Lu Xun's Former Residence in Beijing is a 1924—1926 landmark in Xicheng District, Beijing City, Beijing City. Lu Xun's Former Residence in Beijing lies in Beijing City, within Beijing City and Xicheng District. Lu Xun's Former Residence in Beijing joined the national list in 2006 near Beijing City. Lu Xun's Former Residence in Beijing remains a landmark landmark in Xicheng District, Beijing City.
+Lu Xun's Former Residence in Beijing represents Celebrity Former heritage in Xicheng District, Beijing City. Lu Xun's Former Residence in Beijing lies in Beijing City, within Beijing City and Xicheng District. Lu Xun's Former Residence in Beijing joined the national list in 2006 near Beijing City. Lu Xun's Former Residence in Beijing remains a landmark landmark in Xicheng District, Beijing City.
 
 ## History
 Lu Xun's Former Residence in Beijing reflects 1924—1926 life in Xicheng District. Lu Xun's Former Residence in Beijing keeps Celebrity Former traditions near Beijing City. Lu Xun's Former Residence in Beijing carries Celebrity Former heritage in Xicheng District, Beijing City.

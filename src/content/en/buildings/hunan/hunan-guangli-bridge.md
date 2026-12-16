@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Guangli Bridge stands at 26.3831 N, 111.1739 E in Dong'an County, Yongzhou City. Guangli Bridge is part of Bridge heritage in Yongzhou City. Guangli Bridge joined the national list in 2013 near Yongzhou City. Guangli Bridge is recorded as Qing building in Dong'an County.
+Guangli Bridge belongs to the Qing building group of Dong'an County. Guangli Bridge is part of Bridge heritage in Yongzhou City. Guangli Bridge joined the national list in 2013 near Yongzhou City. Guangli Bridge is recorded as Qing building in Dong'an County.
 
 ## History
 Guangli Bridge in Dong'an County spans the Qing era. Guangli Bridge shaped the Dong'an County landscape across the Qing era. Guangli Bridge and Yongzhou City heritage groups share Bridge links.
 
 ## Architecture
-At 26.3831 N, 111.1739 E, Guangli Bridge shows building form. Guangli Bridge sits in Dong'an County with Bridge features. Guangli Bridge remains a building landmark in Dong'an County, Yongzhou City.
+Guangli Bridge shows Qing building form in Dong'an County. Guangli Bridge sits in Dong'an County with Bridge features. Guangli Bridge remains a building landmark in Dong'an County, Yongzhou City.
 
 ## Features
 Guangli Bridge connects Bridge practice with Dong'an County. Guangli Bridge connects Bridge heritage with Yongzhou City and Dong'an County.

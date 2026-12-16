@@ -31,7 +31,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Communist Party of China Heilongjiang Provincial Working Committee and Provincial Government stands at 48.2392 N, 126.4845 E in Beian City, Heihe City. Former Site of the Communist Party of China Heilongjiang Provincial Working Committee and Provincial Government belongs to the 1945—1949 landmark group of Beian City. Former Site of the Communist Party of China Heilongjiang Provincial Working Committee and Provincial Government joined the national list in 2019 near Heihe City.
+Former Site of the Communist Party of China Heilongjiang Provincial Working Committee and Provincial Government belongs to the 1945—1949 landmark group of Beian City. Former Site of the Communist Party of China Heilongjiang Provincial Working Committee and Provincial Government is part of Red Tourism heritage in Heihe City. Former Site of the Communist Party of China Heilongjiang Provincial Working Committee and Provincial Government joined the national list in 2019 near Heihe City.
 
 ## History
 Former Site of the Communist Party of China Heilongjiang Provincial Working Committee and Provincial Government in Beian City spans the 1945—1949 era.

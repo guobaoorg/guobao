@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Jixi Mass Grave Site is located at 45.3466 N, 130.8363 E in Didao District, Jixi City, Heilongjiang Province. Jixi Mass Grave Site preserves Red Tourism features in Didao District. Jixi Mass Grave Site joined the national list in 2019 near Jixi City. Jixi Mass Grave Site remains a landmark landmark in Didao District, Jixi City.
+Jixi Mass Grave Site is a 1934—1945 landmark in Didao District, Jixi City, Heilongjiang Province. Jixi Mass Grave Site preserves Red Tourism features in Didao District. Jixi Mass Grave Site joined the national list in 2019 near Jixi City. Jixi Mass Grave Site remains a landmark landmark in Didao District, Jixi City.
 
 ## History
 Jixi Mass Grave Site reflects 1934—1945 life in Didao District. Local records place Jixi Mass Grave Site within Didao District history. Records for Jixi Mass Grave Site place it in Didao District, Jixi City.
 
 ## Architecture
-At 45.3466 N, 130.8363 E, Jixi Mass Grave Site shows landmark form. Details of Jixi Mass Grave Site show Red Tourism work in Didao District.
+Jixi Mass Grave Site shows 1934—1945 landmark form in Didao District. Details of Jixi Mass Grave Site show Red Tourism work in Didao District.
 
 ## Features
 Jixi Mass Grave Site gives Didao District a 1934—1945 reference within Jixi City.

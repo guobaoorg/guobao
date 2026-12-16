@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Huize College of Yunnan University stands at 25.0558 N, 102.7022 E in Wuhua District, Kunming City. Huize College of Yunnan University is associated with French Architecture in Wuhua District. Huize College of Yunnan University joined the national list in 2019 near Kunming City. Huize College of Yunnan University and Kunming City heritage groups share French Architecture links.
+Huize College of Yunnan University belongs to the 1924 landmark group of Wuhua District. Huize College of Yunnan University is associated with French Architecture in Wuhua District. Huize College of Yunnan University joined the national list in 2019 near Kunming City. Huize College of Yunnan University and Kunming City heritage groups share French Architecture links.
 
 ## History
 Huize College of Yunnan University has 1924 origins in Kunming City. Huize College of Yunnan University shaped the Wuhua District landscape across the 1924 era.

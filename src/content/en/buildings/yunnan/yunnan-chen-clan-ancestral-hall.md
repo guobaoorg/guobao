@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Chen Clan Ancestral Hall represents Ancestral Hall heritage in Shiping County, Honghe Hani and Yi Autonomous Prefecture. Chen Clan Ancestral Hall is part of Ancestral Hall heritage in Honghe Hani and Yi Autonomous Prefecture. Chen Clan Ancestral Hall joined the national list in 2006 near Honghe Hani and Yi Autonomous Prefecture.
+Chen Clan Ancestral Hall is a Republic landmark recorded in Honghe Hani and Yi Autonomous Prefecture. Chen Clan Ancestral Hall is part of Ancestral Hall heritage in Honghe Hani and Yi Autonomous Prefecture. Chen Clan Ancestral Hall joined the national list in 2006 near Honghe Hani and Yi Autonomous Prefecture.
 
 ## History
 Chen Clan Ancestral Hall reflects Republic life in Shiping County. Chen Clan Ancestral Hall keeps Ancestral Hall traditions near Honghe Hani and Yi Autonomous Prefecture.
 
 ## Architecture
-At 23.7470 N, 102.4026 E, Chen Clan Ancestral Hall shows landmark form. Details of Chen Clan Ancestral Hall show Ancestral Hall work in Shiping County.
+Chen Clan Ancestral Hall shows Republic landmark form in Shiping County. Details of Chen Clan Ancestral Hall show Ancestral Hall work in Shiping County.
 
 ## Features
 Chen Clan Ancestral Hall connects Ancestral Hall practice with Shiping County. Study of Chen Clan Ancestral Hall links Ancestral Hall with Shiping County history.

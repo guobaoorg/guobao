@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Huozhou Drum Tower is a Ming and building in Huozhou City, Linfen City, Shanxi Province. Huozhou Drum Tower is associated with Gable and in Huozhou City. Huozhou Drum Tower joined the national list in 2019 near Linfen City. Huozhou Drum Tower remains a building landmark in Huozhou City, Linfen City.
+Huozhou Drum Tower represents Gable and heritage in Huozhou City, Linfen City. Huozhou Drum Tower is associated with Gable and in Huozhou City. Huozhou Drum Tower joined the national list in 2019 near Linfen City. Huozhou Drum Tower remains a building landmark in Huozhou City, Linfen City.
 
 ## History
-Huozhou Drum Tower reflects Ming and life in Huozhou City. Huozhou Drum Tower grew alongside Linfen City and Huozhou City.
+Huozhou Drum Tower reflects Ming and life in Huozhou City. Huozhou Drum Tower grew alongside Linfen City and Huozhou City. Records for Huozhou Drum Tower place it in Huozhou City, Linfen City.
 
 ## Architecture
 Huozhou Drum Tower shows Ming and building features in Huozhou City. Huozhou Drum Tower combines Gable and with Ming and building work in Huozhou City.

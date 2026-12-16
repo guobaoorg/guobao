@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Xinjiang Longxing Temple is a Yuan-Qing building in Xinjiang County, Yuncheng City, Shanxi Province. Xinjiang Longxing Temple is associated with Chinese Buddhism in Xinjiang County. Xinjiang Longxing Temple joined the national list in 2006 near Yuncheng City. Xinjiang Longxing Temple lies within Shanxi Province at 35.6178 N, 111.2199 E.
+Xinjiang Longxing Temple represents Chinese Buddhism heritage in Xinjiang County, Yuncheng City. Xinjiang Longxing Temple is associated with Chinese Buddhism in Xinjiang County. Xinjiang Longxing Temple joined the national list in 2006 near Yuncheng City. Xinjiang Longxing Temple belongs to the Yuan-Qing building heritage of Shanxi Province.
 
 ## History
 Archives in Yuncheng City link Xinjiang Longxing Temple to Xinjiang County. Local records place Xinjiang Longxing Temple within Xinjiang County history. Xinjiang Longxing Temple reflects Yuan-Qing building practice in Xinjiang County.
 
 ## Architecture
-Xinjiang Longxing Temple in Xinjiang County shows building form from the Yuan-Qing era.
+Xinjiang Longxing Temple in Xinjiang County shows building form from the Yuan-Qing era. Records for Xinjiang Longxing Temple place it in Xinjiang County, Yuncheng City.
 
 ## Features
 Xinjiang Longxing Temple gives Xinjiang County a Yuan-Qing reference within Yuncheng City. Xinjiang Longxing Temple connects Chinese Buddhism heritage with Yuncheng City and Xinjiang County.

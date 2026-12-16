@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Mindong Northeast Corridor Bridge is located at 26.9578 N, 119.0109 E in Pingnan County, Ningde City, Fujian Province. Mindong Northeast Corridor Bridge is part of Bridge heritage in Ningde City. Mindong Northeast Corridor Bridge joined the national list in 2006 near Ningde City. Mindong Northeast Corridor Bridge is recorded as Qing building in Pingnan County.
+Mindong Northeast Corridor Bridge is a Qing building in Pingnan County, Ningde City, Fujian Province. Mindong Northeast Corridor Bridge is part of Bridge heritage in Ningde City. Mindong Northeast Corridor Bridge joined the national list in 2006 near Ningde City. Mindong Northeast Corridor Bridge is recorded as Qing building in Pingnan County.
 
 ## History
 Mindong Northeast Corridor Bridge in Pingnan County spans the Qing era. Mindong Northeast Corridor Bridge shaped the Pingnan County landscape across the Qing era. Mindong Northeast Corridor Bridge carries Bridge heritage in Pingnan County, Ningde City.

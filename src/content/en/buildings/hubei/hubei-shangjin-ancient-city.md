@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shangjin Ancient City is a Qing building in Yunxi County, Shiyan City, Hubei Province. Shangjin Ancient City preserves Military Site features in Yunxi County. Shangjin Ancient City joined the national list in 2013 near Shiyan City. Records for Shangjin Ancient City place it in Yunxi County, Shiyan City.
+Shangjin Ancient City represents Military Site heritage in Yunxi County, Shiyan City. Shangjin Ancient City preserves Military Site features in Yunxi County. Shangjin Ancient City joined the national list in 2013 near Shiyan City. Records for Shangjin Ancient City place it in Yunxi County, Shiyan City.
 
 ## History
 Archives in Shiyan City link Shangjin Ancient City to Yunxi County. Shangjin Ancient City keeps Military Site traditions near Shiyan City. Shangjin Ancient City reflects Qing building practice in Yunxi County.

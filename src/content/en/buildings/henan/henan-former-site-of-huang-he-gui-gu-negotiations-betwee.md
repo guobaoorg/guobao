@@ -30,7 +30,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Huang He Gui Gu Negotiations Between the Kuomintang and the Communist Party is located at 34.7779 N, 114.3423 E in Kaifeng Municipal District, Kaifeng City, Henan Province. Former Site of Huang He Gui Gu Negotiations Between the Kuomintang and the Communist Party is associated with Revolutionary Site in Kaifeng Municipal District. Former Site of Huang He Gui Gu Negotiations Between the Kuomintang and the Communist Party joined the national list in 2013 near Kaifeng City.
+Former Site of Huang He Gui Gu Negotiations Between the Kuomintang and the Communist Party is a 1946 landmark in Kaifeng Municipal District, Kaifeng City, Henan Province. Former Site of Huang He Gui Gu Negotiations Between the Kuomintang and the Communist Party is associated with Revolutionary Site in Kaifeng Municipal District. Former Site of Huang He Gui Gu Negotiations Between the Kuomintang and the Communist Party joined the national list in 2013 near Kaifeng City.
 
 ## History
 Former Site of Huang He Gui Gu Negotiations Between the Kuomintang and the Communist Party reflects 1946 life in Kaifeng Municipal District.

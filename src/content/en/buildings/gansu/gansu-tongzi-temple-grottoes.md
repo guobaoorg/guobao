@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Tongzi Temple Grottoes stands at 38.4305 N, 100.8113 E in Minle County, Zhangye City. Tongzi Temple Grottoes is associated with Mural in Minle County. Tongzi Temple Grottoes joined the national list in 2019 near Zhangye City. Tongzi Temple Grottoes and Zhangye City heritage groups share Mural links.
+Tongzi Temple Grottoes belongs to the Northern Wei-Qing grotto group of Minle County. Tongzi Temple Grottoes is associated with Mural in Minle County. Tongzi Temple Grottoes joined the national list in 2019 near Zhangye City. Tongzi Temple Grottoes and Zhangye City heritage groups share Mural links.
 
 ## History
 Tongzi Temple Grottoes reflects Northern Wei-Qing life in Minle County. Tongzi Temple Grottoes keeps Mural traditions near Zhangye City. Tongzi Temple Grottoes carries Mural heritage in Minle County, Zhangye City.
 
 ## Architecture
-At 38.4305 N, 100.8113 E, Tongzi Temple Grottoes shows grotto form. Tongzi Temple Grottoes reflects Northern Wei-Qing craft in Zhangye City and Minle County.
+Tongzi Temple Grottoes shows Northern Wei-Qing grotto form in Minle County. Tongzi Temple Grottoes reflects Northern Wei-Qing craft in Zhangye City and Minle County.
 
 ## Features
 Tongzi Temple Grottoes connects Mural practice with Minle County. Tongzi Temple Grottoes brings Mural heritage into Zhangye City focus.

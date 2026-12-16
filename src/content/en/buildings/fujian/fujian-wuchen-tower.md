@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wuchen Tower represents Pavilion Style heritage in Xianyou County, Putian City. Wuchen Tower lies in Fujian Province, within Putian City and Xianyou County. Wuchen Tower joined the national list in 2006 near Putian City. Wuchen Tower lies within Fujian Province at 25.4649 N, 118.6935 E.
+Wuchen Tower is a Song building recorded in Putian City. Wuchen Tower lies in Fujian Province, within Putian City and Xianyou County. Wuchen Tower joined the national list in 2006 near Putian City. Wuchen Tower belongs to the Song building heritage of Fujian Province.
 
 ## History
 Wuchen Tower reflects Song life in Xianyou County. Local records place Wuchen Tower within Xianyou County history. Records for Wuchen Tower place it in Xianyou County, Putian City.

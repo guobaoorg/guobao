@@ -31,13 +31,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Revolutionary Government of the Southern Liang Shaanxi Gansu Border Region is a 1934—1935 landmark in Huachi County, Qingyang City, Gansu Province. Former Site of the Revolutionary Government of the Southern Liang Shaanxi Gansu Border Region preserves Red Tourism features in Huachi County. Former Site of the Revolutionary Government of the Southern Liang Shaanxi Gansu Border Region joined the national list in 2013 near Qingyang City.
+Former Site of the Revolutionary Government of the Southern Liang Shaanxi Gansu Border Region represents Red Tourism heritage in Huachi County, Qingyang City. Former Site of the Revolutionary Government of the Southern Liang Shaanxi Gansu Border Region preserves Red Tourism features in Huachi County. Former Site of the Revolutionary Government of the Southern Liang Shaanxi Gansu Border Region joined the national list in 2013 near Qingyang City.
 
 ## History
 Records in Qingyang City document Former Site of the Revolutionary Government of the Southern Liang Shaanxi Gansu Border Region and Huachi County history.
 
 ## Architecture
-At 36.7367 N, 107.6881 E, Former Site of the Revolutionary Government of the Southern Liang Shaanxi Gansu Border Region shows landmark form.
+Former Site of the Revolutionary Government of the Southern Liang Shaanxi Gansu Border Region shows 1934—1935 landmark form in Huachi County.
 
 ## Features
 Former Site of the Revolutionary Government of the Southern Liang Shaanxi Gansu Border Region gives Huachi County a 1934—1935 reference within Qingyang City.

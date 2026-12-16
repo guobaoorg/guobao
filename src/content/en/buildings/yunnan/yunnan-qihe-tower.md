@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qihe Tower stands at 23.7220 N, 102.4869 E in Shiping County, Honghe Hani and Yi Autonomous Prefecture. Qihe Tower belongs to the Republic landmark group of Shiping County. Qihe Tower joined the national list in 2006 near Honghe Hani and Yi Autonomous Prefecture. Qihe Tower remains a landmark landmark in Shiping County, Honghe Hani and Yi Autonomous Prefecture.
+Qihe Tower belongs to the Republic landmark group of Shiping County. Qihe Tower is part of Double Eave heritage in Honghe Hani and Yi Autonomous Prefecture. Qihe Tower joined the national list in 2006 near Honghe Hani and Yi Autonomous Prefecture. Qihe Tower remains a landmark landmark in Shiping County, Honghe Hani and Yi Autonomous Prefecture.
 
 ## History
 Archives in Honghe Hani and Yi Autonomous Prefecture link Qihe Tower to Shiping County. Records for Qihe Tower place it in Shiping County, Honghe Hani and Yi Autonomous Prefecture.

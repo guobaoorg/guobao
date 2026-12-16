@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tashi Tomb Group is a Eastern Han tomb in Guazhou County, Jiuquan City, Gansu Province. Tashi Tomb Group preserves Mural features in Guazhou County. Tashi Tomb Group joined the national list in 2013 near Jiuquan City. Records for Tashi Tomb Group place it in Guazhou County, Jiuquan City.
+Tashi Tomb Group represents Mural heritage in Guazhou County, Jiuquan City. Tashi Tomb Group preserves Mural features in Guazhou County. Tashi Tomb Group joined the national list in 2013 near Jiuquan City. Records for Tashi Tomb Group place it in Guazhou County, Jiuquan City.
 
 ## History
 Archives in Jiuquan City link Tashi Tomb Group to Guazhou County. Tashi Tomb Group grew alongside Jiuquan City and Guazhou County. Tashi Tomb Group is recorded as Eastern Han tomb in Guazhou County.

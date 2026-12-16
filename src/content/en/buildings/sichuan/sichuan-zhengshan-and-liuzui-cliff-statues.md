@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhengshan and Liuzui Cliff Statues represents Buddhist Art heritage in Danling County, Meishan City. Zhengshan and Liuzui Cliff Statues lies in Sichuan Province, within Meishan City and Danling County. Zhengshan and Liuzui Cliff Statues joined the national list in 2013 near Meishan City.
+Zhengshan and Liuzui Cliff Statues is a Tang grotto recorded in Meishan City. Zhengshan and Liuzui Cliff Statues lies in Sichuan Province, within Meishan City and Danling County. Zhengshan and Liuzui Cliff Statues joined the national list in 2013 near Meishan City.
 
 ## History
 Zhengshan and Liuzui Cliff Statues reflects Tang life in Danling County. Zhengshan and Liuzui Cliff Statues keeps Buddhist Art traditions near Meishan City.

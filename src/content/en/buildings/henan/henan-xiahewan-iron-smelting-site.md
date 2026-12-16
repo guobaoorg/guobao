@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiahewan Iron Smelting Site represents Kiln Site heritage in Miyang County, Zhumadian City. Xiahewan Iron Smelting Site belongs to the Warring-States site group of Miyang County. Xiahewan Iron Smelting Site joined the national list in 2006 near Zhumadian City. Xiahewan Iron Smelting Site remains a site landmark in Miyang County, Zhumadian City.
+Xiahewan Iron Smelting Site is a Warring-States site recorded in Zhumadian City. Xiahewan Iron Smelting Site belongs to the Warring-States site group of Miyang County. Xiahewan Iron Smelting Site joined the national list in 2006 near Zhumadian City. Xiahewan Iron Smelting Site remains a site landmark in Miyang County, Zhumadian City.
 
 ## History
-Xiahewan Iron Smelting Site has Warring-States origins in Zhumadian City. Local records place Xiahewan Iron Smelting Site within Miyang County history.
+Xiahewan Iron Smelting Site has Warring-States origins in Zhumadian City. Local records place Xiahewan Iron Smelting Site within Miyang County history. Xiahewan Iron Smelting Site belongs to the Warring-States site heritage of Henan Province.
 
 ## Architecture
-At 32.6218 N, 113.5401 E, Xiahewan Iron Smelting Site shows site form. Xiahewan Iron Smelting Site sits in Miyang County with Kiln Site features.
+Xiahewan Iron Smelting Site shows Warring-States site form in Miyang County. Xiahewan Iron Smelting Site sits in Miyang County with Kiln Site features.
 
 ## Features
 Xiahewan Iron Smelting Site connects Kiln Site practice with Miyang County. Protecting Xiahewan Iron Smelting Site shapes Miyang County and Zhumadian City.

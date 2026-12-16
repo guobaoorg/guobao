@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhenping Bodhi Temple is located at 33.1373 N, 112.2757 E in Zhenping County, Nanyang City, Henan Province. Zhenping Bodhi Temple is part of Chinese Buddhism heritage in Nanyang City. Zhenping Bodhi Temple joined the national list in 2013 near Nanyang City. Zhenping Bodhi Temple remains a building landmark in Zhenping County, Nanyang City.
+Zhenping Bodhi Temple is a Qing building in Zhenping County, Nanyang City, Henan Province. Zhenping Bodhi Temple is part of Chinese Buddhism heritage in Nanyang City. Zhenping Bodhi Temple joined the national list in 2013 near Nanyang City. Zhenping Bodhi Temple remains a building landmark in Zhenping County, Nanyang City.
 
 ## History
 Zhenping Bodhi Temple reflects Qing life in Zhenping County. Local records place Zhenping Bodhi Temple within Zhenping County history. Zhenping Bodhi Temple carries Chinese Buddhism heritage in Zhenping County, Nanyang City.

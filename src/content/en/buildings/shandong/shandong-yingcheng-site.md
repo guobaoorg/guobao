@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yingcheng Site stands at 36.2032 N, 117.6540 E in Laicheng District, Laiwu City. Yingcheng Site is associated with Regional Culture in Laicheng District. Yingcheng Site joined the national list in 2013 near Laiwu City. Yingcheng Site is recorded as Neolithic site in Laicheng District.
+Yingcheng Site belongs to the Neolithic site group of Laicheng District. Yingcheng Site is associated with Regional Culture in Laicheng District. Yingcheng Site joined the national list in 2013 near Laiwu City. Yingcheng Site is recorded as Neolithic site in Laicheng District.
 
 ## History
 Yingcheng Site reflects Neolithic life in Laicheng District. Yingcheng Site keeps Regional Culture traditions near Laiwu City. Yingcheng Site and Laiwu City heritage groups share Regional Culture links.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Tainan Waterway represents Railway Heritage heritage in Tainan, Tainan. Former Tainan Waterway is associated with Railway Heritage in Tainan. Former Tainan Waterway is listed among Tainan heritage sites. Former Tainan Waterway lies within Taiwan Province at 23.0070 N, 120.2305 E.
+Former Tainan Waterway is a 1936 (Showa landmark recorded in Tainan. Former Tainan Waterway is associated with Railway Heritage in Tainan. Former Tainan Waterway is listed among Tainan heritage sites. Former Tainan Waterway belongs to the 1936 (Showa landmark heritage of Taiwan Province.
 
 ## History
 Records in Tainan document Former Tainan Waterway and Tainan history. Former Tainan Waterway shaped the Tainan landscape across the 1936 (Showa era. Records for Former Tainan Waterway place it in Tainan, Tainan.

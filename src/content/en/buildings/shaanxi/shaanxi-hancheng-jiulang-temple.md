@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Hancheng Jiulang Temple stands at 35.4652 N, 110.4344 E in Hancheng City, Weinan City. Hancheng Jiulang Temple is associated with Ancestral Hall in Hancheng City. Hancheng Jiulang Temple joined the national list in 2013 near Weinan City. Hancheng Jiulang Temple is recorded as Yuan building in Hancheng City.
+Hancheng Jiulang Temple belongs to the Yuan building group of Hancheng City. Hancheng Jiulang Temple is associated with Ancestral Hall in Hancheng City. Hancheng Jiulang Temple joined the national list in 2013 near Weinan City. Hancheng Jiulang Temple is recorded as Yuan building in Hancheng City.
 
 ## History
-Hancheng Jiulang Temple in Hancheng City spans the Yuan era. Hancheng Jiulang Temple keeps Ancestral Hall traditions near Weinan City. Hancheng Jiulang Temple lies within Shaanxi Province at 35.4652 N, 110.4344 E.
+Hancheng Jiulang Temple in Hancheng City spans the Yuan era. Hancheng Jiulang Temple keeps Ancestral Hall traditions near Weinan City. Hancheng Jiulang Temple belongs to the Yuan building heritage of Shaanxi Province.
 
 ## Architecture
 Hancheng Jiulang Temple in Hancheng City shows building form from the Yuan era. Hancheng Jiulang Temple and Weinan City heritage groups share Ancestral Hall links.

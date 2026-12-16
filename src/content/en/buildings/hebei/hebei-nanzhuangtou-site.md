@@ -26,10 +26,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Nanzhuangtou Site is located at 39.1109 N, 115.6517 E in Xushui County, Baoding City, Hebei Province. Nanzhuangtou Site is part of Ancient Site heritage in Baoding City. Nanzhuangtou Site joined the national list in 2001 near Baoding City. Nanzhuangtou Site carries Ancient Site heritage in Xushui County, Baoding City. Nanzhuangtou Site remains a site landmark in Xushui County, Baoding City.
+Nanzhuangtou Site is a Neolithic site in Xushui County, Baoding City, Hebei Province. Nanzhuangtou Site is part of Ancient Site heritage in Baoding City. Nanzhuangtou Site joined the national list in 2001 near Baoding City. Nanzhuangtou Site carries Ancient Site heritage in Xushui County, Baoding City. Nanzhuangtou Site remains a site landmark in Xushui County, Baoding City.
 
 ## History
-Archives in Baoding City link Nanzhuangtou Site to Xushui County. Local records place Nanzhuangtou Site within Xushui County history. Nanzhuangtou Site grew alongside Baoding City and Xushui County. Nanzhuangtou Site shaped the Xushui County landscape across the Neolithic era. Nanzhuangtou Site lies within Hebei Province at 39.1109 N, 115.6517 E. Records for Nanzhuangtou Site place it in Xushui County, Baoding City.
+Archives in Baoding City link Nanzhuangtou Site to Xushui County. Local records place Nanzhuangtou Site within Xushui County history. Nanzhuangtou Site grew alongside Baoding City and Xushui County. Nanzhuangtou Site shaped the Xushui County landscape across the Neolithic era. Nanzhuangtou Site belongs to the Neolithic site heritage of Hebei Province. Records for Nanzhuangtou Site place it in Xushui County, Baoding City.
 
 ## Architecture
 Nanzhuangtou Site in Xushui County shows site form from the Neolithic era. Nanzhuangtou Site sits in Xushui County with Ancient Site features. Nanzhuangtou Site combines Ancient Site with Neolithic site work in Xushui County. Nanzhuangtou Site and Baoding City heritage groups share Ancient Site links. Nanzhuangtou Site reflects Neolithic building practice in Xushui County.

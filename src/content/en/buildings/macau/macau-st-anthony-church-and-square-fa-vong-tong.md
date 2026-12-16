@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-St. Anthony Church and Square (Fa Vong Tong) represents Military Site heritage in Peninsula, Peninsula. St. Anthony Church and Square (Fa Vong Tong) is associated with Military Site in Peninsula. St. Anthony Church and Square (Fa Vong Tong) is protected under the national register listing from 1992 near Peninsula. St. Anthony Church and Square (Fa Vong Tong) remains a monument landmark in Peninsula, Peninsula.
+St. Anthony Church and Square (Fa Vong Tong) is a Qing (1870) monument recorded in Peninsula. St. Anthony Church and Square (Fa Vong Tong) is associated with Military Site in Peninsula. St. Anthony Church and Square (Fa Vong Tong) is protected under the national register listing from 1992 near Peninsula. St. Anthony Church and Square (Fa Vong Tong) remains a monument landmark in Peninsula, Peninsula.
 
 ## History
 Records in Peninsula document St. Anthony Church and Square (Fa Vong Tong) and Peninsula history. St. Anthony Church and Square (Fa Vong Tong) and Peninsula heritage groups share Military Site links.

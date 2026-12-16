@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yun Kwan Yi Tai Temple is a Mid 18th temple in Yuanlang District, Yuanlang District, Hong Kong Special Administrative Region. Yun Kwan Yi Tai Temple preserves Wood Carving features in Yuanlang District. Yun Kwan Yi Tai Temple is protected under the national register listing from 1994 near Yuanlang District. Yun Kwan Yi Tai Temple remains a temple landmark in Yuanlang District, Yuanlang District.
+Yun Kwan Yi Tai Temple represents Wood Carving heritage in Yuanlang District, Yuanlang District. Yun Kwan Yi Tai Temple preserves Wood Carving features in Yuanlang District. Yun Kwan Yi Tai Temple is protected under the national register listing from 1994 near Yuanlang District. Yun Kwan Yi Tai Temple remains a temple landmark in Yuanlang District, Yuanlang District.
 
 ## History
 Yun Kwan Yi Tai Temple reflects Mid 18th life in Yuanlang District. Local records place Yun Kwan Yi Tai Temple within Yuanlang District history. Records for Yun Kwan Yi Tai Temple place it in Yuanlang District, Yuanlang District.

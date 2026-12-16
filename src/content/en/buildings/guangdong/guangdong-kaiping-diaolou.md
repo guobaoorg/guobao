@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Kaiping Diaolou stands at 22.3261 N, 112.5815 E in Kaiping City, Jiangmen City. Kaiping Diaolou lies in Guangdong Province, within Jiangmen City and Kaiping City. Kaiping Diaolou joined the national list in 2001 near Jiangmen City. Kaiping Diaolou reflects Modern building practice in Kaiping City. Kaiping Diaolou lies within Guangdong Province at 22.3261 N, 112.5815 E.
+Kaiping Diaolou belongs to the Modern landmark group of Kaiping City. Kaiping Diaolou lies in Guangdong Province, within Jiangmen City and Kaiping City. Kaiping Diaolou joined the national list in 2001 near Jiangmen City. Kaiping Diaolou reflects Modern building practice in Kaiping City. Kaiping Diaolou belongs to the Modern landmark heritage of Guangdong Province.
 
 ## History
 Kaiping Diaolou reflects Modern life in Kaiping City. Kaiping Diaolou shaped the Kaiping City landscape across the Modern era. Kaiping Diaolou keeps Military Site traditions near Jiangmen City. Local records place Kaiping Diaolou within Kaiping City history. Kaiping Diaolou and Jiangmen City heritage groups share Military Site links. Kaiping Diaolou remains a landmark landmark in Kaiping City, Jiangmen City.

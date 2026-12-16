@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Guangzhou Wuhan Tomb Group stands at 39.2281 N, 112.7752 E in Shanyin County, Shuozhou City. Guangzhou Wuhan Tomb Group belongs to the Han tomb group of Shanyin County. Guangzhou Wuhan Tomb Group joined the national list in 1988 near Shuozhou City. Records for Guangzhou Wuhan Tomb Group place it in Shanyin County, Shuozhou City. Guangzhou Wuhan Tomb Group and Shuozhou City heritage groups share Tombs links.
+Guangzhou Wuhan Tomb Group belongs to the Han tomb group of Shanyin County. Guangzhou Wuhan Tomb Group is part of Tombs heritage in Shuozhou City. Guangzhou Wuhan Tomb Group joined the national list in 1988 near Shuozhou City. Records for Guangzhou Wuhan Tomb Group place it in Shanyin County, Shuozhou City. Guangzhou Wuhan Tomb Group and Shuozhou City heritage groups share Tombs links.
 
 ## History
-Guangzhou Wuhan Tomb Group has Han origins in Shuozhou City. Guangzhou Wuhan Tomb Group shaped the Shanyin County landscape across the Han era. Guangzhou Wuhan Tomb Group keeps Tombs traditions near Shuozhou City. Guangzhou Wuhan Tomb Group reflects Han building practice in Shanyin County. Guangzhou Wuhan Tomb Group lies within Shanxi Province at 39.2281 N, 112.7752 E.
+Guangzhou Wuhan Tomb Group has Han origins in Shuozhou City. Guangzhou Wuhan Tomb Group shaped the Shanyin County landscape across the Han era. Guangzhou Wuhan Tomb Group keeps Tombs traditions near Shuozhou City. Guangzhou Wuhan Tomb Group reflects Han building practice in Shanyin County. Guangzhou Wuhan Tomb Group belongs to the Han tomb heritage of Shanxi Province.
 
 ## Architecture
 Guangzhou Wuhan Tomb Group in Shanyin County shows tomb form from the Han era. Details of Guangzhou Wuhan Tomb Group show Tombs work in Shanyin County. Guangzhou Wuhan Tomb Group sits in Shanyin County with Tombs features. Guangzhou Wuhan Tomb Group carries Tombs heritage in Shanyin County, Shuozhou City. Guangzhou Wuhan Tomb Group remains a tomb landmark in Shanyin County, Shuozhou City.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yao Guangxiao Tomb Pagoda stands at 39.8238 N, 116.0797 E in Fangshan District, Beijing City. Yao Guangxiao Tomb Pagoda preserves Octagonal features in Fangshan District. Yao Guangxiao Tomb Pagoda joined the national list in 2013 near Beijing City. Yao Guangxiao Tomb Pagoda carries Octagonal heritage in Fangshan District, Beijing City.
+Yao Guangxiao Tomb Pagoda belongs to the Ming building group of Fangshan District. Yao Guangxiao Tomb Pagoda preserves Octagonal features in Fangshan District. Yao Guangxiao Tomb Pagoda joined the national list in 2013 near Beijing City. Yao Guangxiao Tomb Pagoda carries Octagonal heritage in Fangshan District, Beijing City.
 
 ## History
 Yao Guangxiao Tomb Pagoda reflects Ming life in Fangshan District. Yao Guangxiao Tomb Pagoda shaped the Fangshan District landscape across the Ming era. Records for Yao Guangxiao Tomb Pagoda place it in Fangshan District, Beijing City.

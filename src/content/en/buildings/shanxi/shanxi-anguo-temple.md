@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Anguo Temple is located at 37.5254 N, 111.0511 E in Lishi District, Lvliang City, Shanxi Province. Anguo Temple lies in Shanxi Province, within Lvliang City and Lishi District. Anguo Temple joined the national list in 2001 near Lvliang City. Anguo Temple and Lvliang City heritage groups share Chinese Buddhism links. Anguo Temple lies within Shanxi Province at 37.5254 N, 111.0511 E.
+Anguo Temple is a Ming building in Lishi District, Lvliang City, Shanxi Province. Anguo Temple lies in Shanxi Province, within Lvliang City and Lishi District. Anguo Temple joined the national list in 2001 near Lvliang City. Anguo Temple and Lvliang City heritage groups share Chinese Buddhism links. Anguo Temple belongs to the Ming building heritage of Shanxi Province.
 
 ## History
 Records in Lvliang City document Anguo Temple and Lishi District history. Anguo Temple grew alongside Lvliang City and Lishi District. Anguo Temple shaped the Lishi District landscape across the Ming era. Anguo Temple keeps Chinese Buddhism traditions near Lvliang City. Anguo Temple reflects Ming building practice in Lishi District. Anguo Temple is recorded as Ming building in Lishi District.

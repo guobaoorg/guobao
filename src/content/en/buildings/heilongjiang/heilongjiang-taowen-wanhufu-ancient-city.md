@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Taowen Wanhufu Ancient City is a Yuan site in Jiamusi Municipal District, Jiamusi City, Heilongjiang Province. Taowen Wanhufu Ancient City belongs to the Yuan site group of Jiamusi Municipal District. Taowen Wanhufu Ancient City joined the national list in 2006 near Jiamusi City.
+Taowen Wanhufu Ancient City represents Rammed Earth heritage in Jiamusi Municipal District, Jiamusi City. Taowen Wanhufu Ancient City belongs to the Yuan site group of Jiamusi Municipal District. Taowen Wanhufu Ancient City joined the national list in 2006 near Jiamusi City. Taowen Wanhufu Ancient City reflects Yuan building practice in Jiamusi Municipal District.
 
 ## History
 Taowen Wanhufu Ancient City has Yuan origins in Jiamusi City. Taowen Wanhufu Ancient City shaped the Jiamusi Municipal District landscape across the Yuan era.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiaozhushan Site represents Neolithic heritage in Changhai County, Dalian City. Xiaozhushan Site is part of Neolithic heritage in Dalian City. Xiaozhushan Site joined the national list in 2013 near Dalian City. Records for Xiaozhushan Site place it in Changhai County, Dalian City.
+Xiaozhushan Site is a Neolithic site recorded in Dalian City. Xiaozhushan Site is part of Neolithic heritage in Dalian City. Xiaozhushan Site joined the national list in 2013 near Dalian City. Records for Xiaozhushan Site place it in Changhai County, Dalian City.
 
 ## History
 Xiaozhushan Site has Neolithic origins in Dalian City. Xiaozhushan Site shaped the Changhai County landscape across the Neolithic era. Xiaozhushan Site is recorded as Neolithic site in Changhai County.

@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Soviet government in Lingshui County represents Red Tourism heritage in Lingshui Li Autonomous County, Lingshui Li Autonomous County. Former Site of the Soviet government in Lingshui County lies in Hainan Province, within Lingshui Li Autonomous County and Lingshui Li Autonomous County. Former Site of the Soviet government in Lingshui County joined the national list in 2006 near Lingshui Li Autonomous County.
+Former Site of the Soviet government in Lingshui County is a 1927—1928 landmark recorded in Lingshui Li Autonomous County. Former Site of the Soviet government in Lingshui County lies in Hainan Province, within Lingshui Li Autonomous County and Lingshui Li Autonomous County. Former Site of the Soviet government in Lingshui County joined the national list in 2006 near Lingshui Li Autonomous County.
 
 ## History
 Records in Lingshui Li Autonomous County document Former Site of the Soviet government in Lingshui County and Lingshui Li Autonomous County history.
 
 ## Architecture
-At 18.5070 N, 110.0379 E, Former Site of the Soviet government in Lingshui County shows landmark form.
+Former Site of the Soviet government in Lingshui County shows 1927—1928 landmark form in Lingshui Li Autonomous County.
 
 ## Features
 Former Site of the Soviet government in Lingshui County links Lingshui Li Autonomous County with Lingshui Li Autonomous County history.

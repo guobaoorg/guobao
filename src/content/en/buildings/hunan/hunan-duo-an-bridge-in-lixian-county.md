@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Duo'an Bridge in Lixian County represents Bridge heritage in Lixian County, Changde City. Duo'an Bridge in Lixian County preserves Bridge features in Lixian County. Duo'an Bridge in Lixian County joined the national list in 2019 near Changde City. Duo'an Bridge in Lixian County remains a building landmark in Lixian County, Changde City.
+Duo'an Bridge in Lixian County is a Qing building recorded in Changde City. Duo'an Bridge in Lixian County preserves Bridge features in Lixian County. Duo'an Bridge in Lixian County joined the national list in 2019 near Changde City. Duo'an Bridge in Lixian County remains a building landmark in Lixian County, Changde City.
 
 ## History
 Duo'an Bridge in Lixian County has Qing origins in Changde City. Duo'an Bridge in Lixian County keeps Bridge traditions near Changde City. Duo'an Bridge in Lixian County carries Bridge heritage in Lixian County, Changde City.
 
 ## Architecture
-At 29.6400 N, 111.7639 E, Duo'an Bridge in Lixian County shows building form. Duo'an Bridge in Lixian County and Changde City heritage groups share Bridge links.
+Duo'an Bridge in Lixian County shows Qing building form in Lixian County. Duo'an Bridge in Lixian County sits in Lixian County with Bridge features.
 
 ## Features
 Duo'an Bridge in Lixian County gives Lixian County a Qing reference within Changde City.

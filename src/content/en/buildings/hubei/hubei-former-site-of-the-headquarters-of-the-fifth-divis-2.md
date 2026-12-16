@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Former Site of the Headquarters of the Fifth Division of the New Fourth Army stands at 31.4316 N, 114.2013 E in Dawu County, Xiaogan City. Former Site of the Headquarters of the Fifth Division of the New Fourth Army is part of Red Tourism heritage in Xiaogan City. Former Site of the Headquarters of the Fifth Division of the New Fourth Army joined the national list in 1996 near Xiaogan City. Former Site of the Headquarters of the Fifth Division of the New Fourth Army remains a landmark landmark in Dawu County, Xiaogan City.
+Former Site of the Headquarters of the Fifth Division of the New Fourth Army belongs to the 1942-1945 landmark group of Dawu County. Former Site of the Headquarters of the Fifth Division of the New Fourth Army is part of Red Tourism heritage in Xiaogan City. Former Site of the Headquarters of the Fifth Division of the New Fourth Army joined the national list in 1996 near Xiaogan City. Former Site of the Headquarters of the Fifth Division of the New Fourth Army remains a landmark landmark in Dawu County, Xiaogan City.
 
 ## History
 Archives in Xiaogan City link Former Site of the Headquarters of the Fifth Division of the New Fourth Army to Dawu County. Former Site of the Headquarters of the Fifth Division of the New Fourth Army grew alongside Xiaogan City and Dawu County. Former Site of the Headquarters of the Fifth Division of the New Fourth Army carries Red Tourism heritage in Dawu County, Xiaogan City.

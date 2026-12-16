@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Liu Pingguo Carving Stones is located at 41.7958 N, 81.8714 E in Baicheng County, Aksu Region, Xinjiang Uygur Autonomous Region. Liu Pingguo Carving Stones belongs to the Eastern Han grotto group of Baicheng County. Liu Pingguo Carving Stones joined the national list in 2019 near Aksu Region. Liu Pingguo Carving Stones and Aksu Region heritage groups share Cliff Inscriptions links.
+Liu Pingguo Carving Stones is a Eastern Han grotto in Baicheng County, Aksu Region, Xinjiang Uygur Autonomous Region. Liu Pingguo Carving Stones belongs to the Eastern Han grotto group of Baicheng County. Liu Pingguo Carving Stones joined the national list in 2019 near Aksu Region. Liu Pingguo Carving Stones and Aksu Region heritage groups share Cliff Inscriptions links.
 
 ## History
-Liu Pingguo Carving Stones has Eastern Han origins in Aksu Region. Liu Pingguo Carving Stones keeps Cliff Inscriptions traditions near Aksu Region.
+Liu Pingguo Carving Stones has Eastern Han origins in Aksu Region. Liu Pingguo Carving Stones keeps Cliff Inscriptions traditions near Aksu Region. Liu Pingguo Carving Stones is recorded as Eastern Han grotto in Baicheng County.
 
 ## Architecture
 Liu Pingguo Carving Stones shows Eastern Han grotto features in Baicheng County. Liu Pingguo Carving Stones sits in Baicheng County with Cliff Inscriptions features.

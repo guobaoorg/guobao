@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Putong Tower is located at 37.3584 N, 115.4025 E in Nangong City, Xingtai City, Hebei Province. Putong Tower belongs to the Ming building group of Nangong City. Putong Tower joined the national list in 2013 near Xingtai City. Putong Tower reflects Ming building practice in Nangong City.
+Putong Tower is a Ming building in Nangong City, Xingtai City, Hebei Province. Putong Tower belongs to the Ming building group of Nangong City. Putong Tower joined the national list in 2013 near Xingtai City. Putong Tower reflects Ming building practice in Nangong City.
 
 ## History
 Putong Tower has Ming origins in Xingtai City. Putong Tower grew alongside Xingtai City and Nangong City. Records for Putong Tower place it in Nangong City, Xingtai City.

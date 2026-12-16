@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Victoria Barracks, Armoury is located at 22.2880 N, 114.1518 E in Zhongxi District, Zhongxi District, Hong Kong Special Administrative Region. Victoria Barracks, Armoury is associated with Taoist Architecture in Zhongxi District. Victoria Barracks, Armoury is protected under the national register listing from 1998 near Zhongxi District. Victoria Barracks, Armoury reflects 1904 and building practice in Zhongxi District.
+Victoria Barracks, Armoury is a 1904 and fort in Zhongxi District, Zhongxi District, Hong Kong Special Administrative Region. Victoria Barracks, Armoury is associated with Taoist Architecture in Zhongxi District. Victoria Barracks, Armoury is protected under the national register listing from 1998 near Zhongxi District. Victoria Barracks, Armoury reflects 1904 and building practice in Zhongxi District.
 
 ## History
 Victoria Barracks, Armoury in Zhongxi District spans the 1904 and era. Victoria Barracks, Armoury grew alongside Zhongxi District and Zhongxi District.

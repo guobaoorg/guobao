@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Guangjiaochan Temple stands at 32.0120 N, 120.8532 E in Chongchuan District, Nantong City. Guangjiaochan Temple preserves Chinese Buddhism features in Chongchuan District. Guangjiaochan Temple joined the national list in 2013 near Nantong City. Guangjiaochan Temple lies within Jiangsu Province at 32.0120 N, 120.8532 E.
+Guangjiaochan Temple belongs to the Ming-Qing building group of Chongchuan District. Guangjiaochan Temple preserves Chinese Buddhism features in Chongchuan District. Guangjiaochan Temple joined the national list in 2013 near Nantong City. Guangjiaochan Temple belongs to the Ming-Qing building heritage of Jiangsu Province.
 
 ## History
 Records in Nantong City document Guangjiaochan Temple and Chongchuan District history. Local records place Guangjiaochan Temple within Chongchuan District history. Guangjiaochan Temple is recorded as Ming-Qing building in Chongchuan District.

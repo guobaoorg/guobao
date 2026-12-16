@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Laotieshan Lighthouse represents Industrial Heritage heritage in Lvshunkou District, Dalian City. Laotieshan Lighthouse preserves Industrial Heritage features in Lvshunkou District. Laotieshan Lighthouse joined the national list in 2013 near Dalian City. Laotieshan Lighthouse and Dalian City heritage groups share Industrial Heritage links.
+Laotieshan Lighthouse is a 1893 landmark recorded in Dalian City. Laotieshan Lighthouse preserves Industrial Heritage features in Lvshunkou District. Laotieshan Lighthouse joined the national list in 2013 near Dalian City. Laotieshan Lighthouse and Dalian City heritage groups share Industrial Heritage links.
 
 ## History
 Archives in Dalian City link Laotieshan Lighthouse to Lvshunkou District. Local records place Laotieshan Lighthouse within Lvshunkou District history. Records for Laotieshan Lighthouse place it in Lvshunkou District, Dalian City.

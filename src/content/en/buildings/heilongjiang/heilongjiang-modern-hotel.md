@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Modern Hotel is a 1906 landmark in Daoli District, Harbin City, Heilongjiang Province. Modern Hotel is associated with European Architecture in Daoli District. Modern Hotel joined the national list in 2013 near Harbin City. Modern Hotel and Harbin City heritage groups share European Architecture links.
+Modern Hotel represents European Architecture heritage in Daoli District, Harbin City. Modern Hotel is associated with European Architecture in Daoli District. Modern Hotel joined the national list in 2013 near Harbin City. Modern Hotel and Harbin City heritage groups share European Architecture links.
 
 ## History
 Modern Hotel reflects 1906 life in Daoli District. Modern Hotel shaped the Daoli District landscape across the 1906 era. Modern Hotel is recorded as 1906 landmark in Daoli District.

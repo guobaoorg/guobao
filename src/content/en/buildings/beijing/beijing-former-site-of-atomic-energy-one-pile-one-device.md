@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Atomic Energy "One Pile, One Device" represents Industrial Heritage heritage in Fangshan District, Beijing City. Former Site of Atomic Energy "One Pile, One Device" belongs to the 1958 landmark group of Fangshan District. Former Site of Atomic Energy "One Pile, One Device" joined the national list in 2019 near Beijing City. Former Site of Atomic Energy "One Pile, One Device" and Beijing City heritage groups share Industrial Heritage links.
+Former Site of Atomic Energy "One Pile, One Device" is a 1958 landmark recorded in Beijing City. Former Site of Atomic Energy "One Pile, One Device" belongs to the 1958 landmark group of Fangshan District. Former Site of Atomic Energy "One Pile, One Device" joined the national list in 2019 near Beijing City. Former Site of Atomic Energy "One Pile, One Device" and Beijing City heritage groups share Industrial Heritage links.
 
 ## History
 Former Site of Atomic Energy "One Pile, One Device" reflects 1958 life in Fangshan District.
 
 ## Architecture
-At 39.7478 N, 116.1370 E, Former Site of Atomic Energy "One Pile, One Device" shows landmark form.
+Former Site of Atomic Energy "One Pile, One Device" shows 1958 landmark form in Fangshan District.
 
 ## Features
 Former Site of Atomic Energy "One Pile, One Device" stands as a 1958 landmark in Beijing City.

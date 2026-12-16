@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Anxi Confucian Temple represents Wooden Structure heritage in Anxi County, Quanzhou City. Anxi Confucian Temple is associated with Wooden Structure in Anxi County. Anxi Confucian Temple joined the national list in 2006 near Quanzhou City. Anxi Confucian Temple lies within Fujian Province at 25.0562 N, 118.1830 E.
+Anxi Confucian Temple is a Qing building recorded in Quanzhou City. Anxi Confucian Temple is associated with Wooden Structure in Anxi County. Anxi Confucian Temple joined the national list in 2006 near Quanzhou City. Anxi Confucian Temple belongs to the Qing building heritage of Fujian Province.
 
 ## History
 Anxi Confucian Temple has Qing origins in Quanzhou City. Anxi Confucian Temple grew alongside Quanzhou City and Anxi County. Anxi Confucian Temple is recorded as Qing building in Anxi County.

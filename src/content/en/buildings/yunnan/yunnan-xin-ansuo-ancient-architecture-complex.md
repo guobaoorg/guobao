@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Xin'ansuo Ancient Architecture Complex stands at 23.3211 N, 103.4359 E in Mengzi City, Honghe Hani and Yi Autonomous Prefecture. Xin'ansuo Ancient Architecture Complex is associated with Military Site in Mengzi City. Xin'ansuo Ancient Architecture Complex joined the national list in 2019 near Honghe Hani and Yi Autonomous Prefecture. Xin'ansuo Ancient Architecture Complex is recorded as Ming and building in Mengzi City.
+Xin'ansuo Ancient Architecture Complex belongs to the Ming and building group of Mengzi City. Xin'ansuo Ancient Architecture Complex is associated with Military Site in Mengzi City. Xin'ansuo Ancient Architecture Complex joined the national list in 2019 near Honghe Hani and Yi Autonomous Prefecture. Xin'ansuo Ancient Architecture Complex is recorded as Ming and building in Mengzi City.
 
 ## History
 Archives in Honghe Hani and Yi Autonomous Prefecture link Xin'ansuo Ancient Architecture Complex to Mengzi City.
 
 ## Architecture
-At 23.3211 N, 103.4359 E, Xin'ansuo Ancient Architecture Complex shows building form. Xin'ansuo Ancient Architecture Complex reflects Ming and craft in Honghe Hani and Yi Autonomous Prefecture and Mengzi City.
+Xin'ansuo Ancient Architecture Complex shows Ming and building form in Mengzi City. Xin'ansuo Ancient Architecture Complex reflects Ming and craft in Honghe Hani and Yi Autonomous Prefecture and Mengzi City.
 
 ## Features
 Xin'ansuo Ancient Architecture Complex stands as a Ming and building in Honghe Hani and Yi Autonomous Prefecture.

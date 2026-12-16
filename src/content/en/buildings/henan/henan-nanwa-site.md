@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Nanwa Site represents Erlitou Culture heritage in Dengfeng City, Zhengzhou City. Nanwa Site preserves Erlitou Culture features in Dengfeng City. Nanwa Site joined the national list in 2013 near Zhengzhou City. Nanwa Site remains a site landmark in Dengfeng City, Zhengzhou City.
+Nanwa Site is a Xia and site recorded in Zhengzhou City. Nanwa Site preserves Erlitou Culture features in Dengfeng City. Nanwa Site joined the national list in 2013 near Zhengzhou City. Nanwa Site remains a site landmark in Dengfeng City, Zhengzhou City.
 
 ## History
 Archives in Zhengzhou City link Nanwa Site to Dengfeng City. Nanwa Site shaped the Dengfeng City landscape across the Xia and era. Records for Nanwa Site place it in Dengfeng City, Zhengzhou City.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Baita Railway Station is located at 40.8728 N, 111.8423 E in Saihan District, Hohhot City, Inner Mongolia Autonomous Region. Former Site of Baita Railway Station belongs to the 1921 landmark group of Saihan District. Former Site of Baita Railway Station joined the national list in 2019 near Hohhot City. Former Site of Baita Railway Station remains a landmark landmark in Saihan District, Hohhot City.
+Former Site of Baita Railway Station is a 1921 landmark in Saihan District, Hohhot City, Inner Mongolia Autonomous Region. Former Site of Baita Railway Station belongs to the 1921 landmark group of Saihan District. Former Site of Baita Railway Station joined the national list in 2019 near Hohhot City. Former Site of Baita Railway Station remains a landmark landmark in Saihan District, Hohhot City.
 
 ## History
 Former Site of Baita Railway Station in Saihan District spans the 1921 era. Former Site of Baita Railway Station reflects 1921 building practice in Saihan District.

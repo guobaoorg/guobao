@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Hunyuan Yuanjue Temple Pagoda represents Octagonal heritage in Hunyuan County, Datong City. Hunyuan Yuanjue Temple Pagoda is part of Octagonal heritage in Datong City. Hunyuan Yuanjue Temple Pagoda joined the national list in 2013 near Datong City. Hunyuan Yuanjue Temple Pagoda remains a building landmark in Hunyuan County, Datong City.
+Hunyuan Yuanjue Temple Pagoda is a Jin building recorded in Datong City. Hunyuan Yuanjue Temple Pagoda is part of Octagonal heritage in Datong City. Hunyuan Yuanjue Temple Pagoda joined the national list in 2013 near Datong City. Hunyuan Yuanjue Temple Pagoda remains a building landmark in Hunyuan County, Datong City.
 
 ## History
 Archives in Datong City link Hunyuan Yuanjue Temple Pagoda to Hunyuan County. Hunyuan Yuanjue Temple Pagoda grew alongside Datong City and Hunyuan County. Hunyuan Yuanjue Temple Pagoda carries Octagonal heritage in Hunyuan County, Datong City.

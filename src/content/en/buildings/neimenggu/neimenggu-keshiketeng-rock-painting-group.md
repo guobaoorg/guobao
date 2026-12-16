@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Keshiketeng Rock Painting Group represents Rock Painting heritage in Hexigten Banner, Chifeng City. Keshiketeng Rock Painting Group belongs to the Neolithic grotto group of Hexigten Banner. Keshiketeng Rock Painting Group joined the national list in 2013 near Chifeng City. Keshiketeng Rock Painting Group remains a grotto landmark in Hexigten Banner, Chifeng City.
+Keshiketeng Rock Painting Group is a Neolithic grotto recorded in Chifeng City. Keshiketeng Rock Painting Group belongs to the Neolithic grotto group of Hexigten Banner. Keshiketeng Rock Painting Group joined the national list in 2013 near Chifeng City. Keshiketeng Rock Painting Group remains a grotto landmark in Hexigten Banner, Chifeng City.
 
 ## History
 Records in Chifeng City document Keshiketeng Rock Painting Group and Hexigten Banner history. Keshiketeng Rock Painting Group is recorded as Neolithic grotto in Hexigten Banner.

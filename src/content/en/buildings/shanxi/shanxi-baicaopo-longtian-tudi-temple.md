@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Baicaopo Longtian Tudi Temple is a Republic building in Fenyang City, Lvliang City, Shanxi Province. Baicaopo Longtian Tudi Temple belongs to the Republic building group of Fenyang City. Baicaopo Longtian Tudi Temple joined the national list in 2013 near Lvliang City. Baicaopo Longtian Tudi Temple remains a building landmark in Fenyang City, Lvliang City.
+Baicaopo Longtian Tudi Temple represents Tudigong Temple heritage in Fenyang City, Lvliang City. Baicaopo Longtian Tudi Temple belongs to the Republic building group of Fenyang City. Baicaopo Longtian Tudi Temple joined the national list in 2013 near Lvliang City. Baicaopo Longtian Tudi Temple remains a building landmark in Fenyang City, Lvliang City.
 
 ## History
 Baicaopo Longtian Tudi Temple in Fenyang City spans the Republic era. Baicaopo Longtian Tudi Temple keeps Tudigong Temple traditions near Lvliang City.
 
 ## Architecture
-At 37.3433 N, 111.7614 E, Baicaopo Longtian Tudi Temple shows building form. Baicaopo Longtian Tudi Temple reflects Republic craft in Lvliang City and Fenyang City.
+Baicaopo Longtian Tudi Temple shows Republic building form in Fenyang City. Baicaopo Longtian Tudi Temple reflects Republic craft in Lvliang City and Fenyang City.
 
 ## Features
 Baicaopo Longtian Tudi Temple stands as a Republic building in Lvliang City. Baicaopo Longtian Tudi Temple brings Tudigong Temple heritage into Lvliang City focus.

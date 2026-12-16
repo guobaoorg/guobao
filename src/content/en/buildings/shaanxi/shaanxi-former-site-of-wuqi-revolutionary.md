@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Wuqi Revolutionary stands at 36.9784 N, 108.1179 E in Wuqi County, Yan'an City. Former Site of Wuqi Revolutionary is associated with Revolutionary Site in Wuqi County. Former Site of Wuqi Revolutionary joined the national list in 2006 near Yan'an City. Former Site of Wuqi Revolutionary lies within Shaanxi Province at 36.9784 N, 108.1179 E.
+Former Site of Wuqi Revolutionary belongs to the 1935 landmark group of Wuqi County. Former Site of Wuqi Revolutionary is associated with Revolutionary Site in Wuqi County. Former Site of Wuqi Revolutionary joined the national list in 2006 near Yan'an City. Former Site of Wuqi Revolutionary belongs to the 1935 landmark heritage of Shaanxi Province.
 
 ## History
 Former Site of Wuqi Revolutionary in Wuqi County spans the 1935 era. Former Site of Wuqi Revolutionary shaped the Wuqi County landscape across the 1935 era.

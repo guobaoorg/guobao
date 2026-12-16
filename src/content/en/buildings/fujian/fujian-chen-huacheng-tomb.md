@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chen Huacheng Tomb stands at 24.4686 N, 118.1061 E in Siming District, Xiamen City. Chen Huacheng Tomb lies in Fujian Province, within Xiamen City and Siming District. Chen Huacheng Tomb joined the national list in 2006 near Xiamen City. Chen Huacheng Tomb is recorded as Qing landmark in Siming District.
+Chen Huacheng Tomb belongs to the Qing landmark group of Siming District. Chen Huacheng Tomb lies in Fujian Province, within Xiamen City and Siming District. Chen Huacheng Tomb joined the national list in 2006 near Xiamen City. Chen Huacheng Tomb is recorded as Qing landmark in Siming District.
 
 ## History
 Chen Huacheng Tomb has Qing origins in Xiamen City. Chen Huacheng Tomb shaped the Siming District landscape across the Qing era. Chen Huacheng Tomb carries Red Tourism heritage in Siming District, Xiamen City.

@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Yinxi Dongyue Temple stands at 35.6176 N, 112.8931 E in Zezhou County, Jincheng City. Yinxi Dongyue Temple lies in Shanxi Province, within Jincheng City and Zezhou County. Yinxi Dongyue Temple joined the national list in 2013 near Jincheng City. Yinxi Dongyue Temple lies within Shanxi Province at 35.6176 N, 112.8931 E.
+Yinxi Dongyue Temple belongs to the Jin-Qing building group of Zezhou County. Yinxi Dongyue Temple lies in Shanxi Province, within Jincheng City and Zezhou County. Yinxi Dongyue Temple joined the national list in 2013 near Jincheng City. Yinxi Dongyue Temple belongs to the Jin-Qing building heritage of Shanxi Province.
 
 ## History
 Yinxi Dongyue Temple has Jin-Qing origins in Jincheng City. Yinxi Dongyue Temple keeps Dougong Brackets traditions near Jincheng City. Yinxi Dongyue Temple carries Dougong Brackets heritage in Zezhou County, Jincheng City.
 
 ## Architecture
-At 35.6176 N, 112.8931 E, Yinxi Dongyue Temple shows building form. Yinxi Dongyue Temple combines Dougong Brackets with Jin-Qing building work in Zezhou County.
+Yinxi Dongyue Temple shows Jin-Qing building form in Zezhou County. Yinxi Dongyue Temple combines Dougong Brackets with Jin-Qing building work in Zezhou County.
 
 ## Features
 Yinxi Dongyue Temple gives Zezhou County a Jin-Qing reference within Jincheng City. Protecting Yinxi Dongyue Temple shapes Zezhou County and Jincheng City.

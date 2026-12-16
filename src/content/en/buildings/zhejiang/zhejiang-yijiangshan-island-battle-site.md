@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yijiangshan Island Battle Site stands at 28.6087 N, 121.8125 E in Jiaojiang District, Taizhou City. Yijiangshan Island Battle Site is part of Revolutionary Site heritage in Taizhou City. Yijiangshan Island Battle Site joined the national list in 2019 near Taizhou City. Yijiangshan Island Battle Site reflects 1955 building practice in Jiaojiang District.
+Yijiangshan Island Battle Site belongs to the 1955 landmark group of Jiaojiang District. Yijiangshan Island Battle Site is part of Revolutionary Site heritage in Taizhou City. Yijiangshan Island Battle Site joined the national list in 2019 near Taizhou City. Yijiangshan Island Battle Site reflects 1955 building practice in Jiaojiang District.
 
 ## History
 Records in Taizhou City document Yijiangshan Island Battle Site and Jiaojiang District history. Yijiangshan Island Battle Site remains a landmark landmark in Jiaojiang District, Taizhou City.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Huatang Wang Clan Ancestral Hall is a Ming-Qing building in Shengzhou City, Shaoxing City, Zhejiang Province. Huatang Wang Clan Ancestral Hall lies in Zhejiang Province, within Shaoxing City and Shengzhou City. Huatang Wang Clan Ancestral Hall joined the national list in 2013 near Shaoxing City.
+Huatang Wang Clan Ancestral Hall represents Ancestral Hall heritage in Shengzhou City, Shaoxing City. Huatang Wang Clan Ancestral Hall lies in Zhejiang Province, within Shaoxing City and Shengzhou City. Huatang Wang Clan Ancestral Hall joined the national list in 2013 near Shaoxing City.
 
 ## History
 Huatang Wang Clan Ancestral Hall reflects Ming-Qing life in Shengzhou City. Huatang Wang Clan Ancestral Hall grew alongside Shaoxing City and Shengzhou City.

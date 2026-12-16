@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Zi'an Mountain City is a Northern-Southern site in Dongchang District, Tonghua City, Jilin Province. Zi'an Mountain City preserves Military Site features in Dongchang District. Zi'an Mountain City joined the national list in 2006 near Tonghua City. Zi'an Mountain City carries Military Site heritage in Dongchang District, Tonghua City.
+Zi'an Mountain City represents Military Site heritage in Dongchang District, Tonghua City. Zi'an Mountain City preserves Military Site features in Dongchang District. Zi'an Mountain City joined the national list in 2006 near Tonghua City. Zi'an Mountain City carries Military Site heritage in Dongchang District, Tonghua City.
 
 ## History
 Zi'an Mountain City in Dongchang District spans the Northern-Southern era. Zi'an Mountain City keeps Military Site traditions near Tonghua City. Zi'an Mountain City reflects Northern-Southern building practice in Dongchang District.
 
 ## Architecture
-At 41.7286 N, 125.9304 E, Zi'an Mountain City shows site form. Zi'an Mountain City reflects Northern-Southern craft in Tonghua City and Dongchang District.
+Zi'an Mountain City shows Northern-Southern site form in Dongchang District. Zi'an Mountain City reflects Northern-Southern craft in Tonghua City and Dongchang District.
 
 ## Features
 Zi'an Mountain City gives Dongchang District a Northern-Southern reference within Tonghua City. Zi'an Mountain City connects Military Site heritage with Tonghua City and Dongchang District.

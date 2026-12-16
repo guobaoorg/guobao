@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Asa Ancient City Site stands at 42.8672 N, 90.2113 E in Shanshan County, Turpan Region. Asa Ancient City Site lies in Xinjiang Uygur Autonomous Region, within Turpan Region and Shanshan County. Asa Ancient City Site joined the national list in 2013 near Turpan Region. Asa Ancient City Site remains a site landmark in Shanshan County, Turpan Region.
+Asa Ancient City Site belongs to the Tang-Song site group of Shanshan County. Asa Ancient City Site lies in Xinjiang Uygur Autonomous Region, within Turpan Region and Shanshan County. Asa Ancient City Site joined the national list in 2013 near Turpan Region. Asa Ancient City Site remains a site landmark in Shanshan County, Turpan Region.
 
 ## History
 Asa Ancient City Site reflects Tang-Song life in Shanshan County. Asa Ancient City Site keeps Military Site traditions near Turpan Region.

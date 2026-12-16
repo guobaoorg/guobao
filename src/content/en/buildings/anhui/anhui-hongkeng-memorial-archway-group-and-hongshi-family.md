@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Hongkeng Memorial Archway Group and Hongshi Family Temple is a Ming and building in Huizhou District, Huangshan City, Anhui Province. Hongkeng Memorial Archway Group and Hongshi Family Temple preserves Ancestral Hall features in Huizhou District. Hongkeng Memorial Archway Group and Hongshi Family Temple joined the national list in 2019 near Huangshan City. Hongkeng Memorial Archway Group and Hongshi Family Temple reflects Ming and building practice in Huizhou District.
+Hongkeng Memorial Archway Group and Hongshi Family Temple represents Ancestral Hall heritage in Huizhou District, Huangshan City. Hongkeng Memorial Archway Group and Hongshi Family Temple preserves Ancestral Hall features in Huizhou District. Hongkeng Memorial Archway Group and Hongshi Family Temple joined the national list in 2019 near Huangshan City. Hongkeng Memorial Archway Group and Hongshi Family Temple reflects Ming and building practice in Huizhou District.
 
 ## History
 Hongkeng Memorial Archway Group and Hongshi Family Temple has Ming and origins in Huangshan City. Hongkeng Memorial Archway Group and Hongshi Family Temple and Huangshan City heritage groups share Ancestral Hall links.

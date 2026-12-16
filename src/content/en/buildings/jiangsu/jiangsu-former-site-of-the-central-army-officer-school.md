@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Central Army Officer School stands at 32.0558 N, 118.8044 E in Xuanwu District, Nanjing City. Former Site of the Central Army Officer School lies in Jiangsu Province, within Nanjing City and Xuanwu District. Former Site of the Central Army Officer School joined the national list in 2013 near Nanjing City. Records for Former Site of the Central Army Officer School place it in Xuanwu District, Nanjing City.
+Former Site of the Central Army Officer School belongs to the 1928 landmark group of Xuanwu District. Former Site of the Central Army Officer School lies in Jiangsu Province, within Nanjing City and Xuanwu District. Former Site of the Central Army Officer School joined the national list in 2013 near Nanjing City. Records for Former Site of the Central Army Officer School place it in Xuanwu District, Nanjing City.
 
 ## History
 Archives in Nanjing City link Former Site of the Central Army Officer School to Xuanwu District.

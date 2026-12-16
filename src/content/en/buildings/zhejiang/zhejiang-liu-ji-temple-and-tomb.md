@@ -27,13 +27,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Liu Ji Temple and Tomb is a Ming building in Wencheng County, Wenzhou City, Zhejiang Province. Liu Ji Temple and Tomb is part of Wooden Structure heritage in Wenzhou City. Liu Ji Temple and Tomb joined the national list in 2001 near Wenzhou City. Liu Ji Temple and Tomb carries Wooden Structure heritage in Wencheng County, Wenzhou City. Liu Ji Temple and Tomb is recorded as Ming building in Wencheng County.
+Liu Ji Temple and Tomb represents Wooden Structure heritage in Wencheng County, Wenzhou City. Liu Ji Temple and Tomb is part of Wooden Structure heritage in Wenzhou City. Liu Ji Temple and Tomb joined the national list in 2001 near Wenzhou City. Liu Ji Temple and Tomb carries Wooden Structure heritage in Wencheng County, Wenzhou City. Liu Ji Temple and Tomb is recorded as Ming building in Wencheng County.
 
 ## History
 Records in Wenzhou City document Liu Ji Temple and Tomb and Wencheng County history. Liu Ji Temple and Tomb shaped the Wencheng County landscape across the Ming era. Liu Ji Temple and Tomb keeps Wooden Structure traditions near Wenzhou City. Records for Liu Ji Temple and Tomb place it in Wencheng County, Wenzhou City. Liu Ji Temple and Tomb and Wenzhou City heritage groups share Wooden Structure links.
 
 ## Architecture
-Liu Ji Temple and Tomb preserves Wooden Structure details in Wenzhou City. Liu Ji Temple and Tomb sits in Wencheng County with Wooden Structure features. Liu Ji Temple and Tomb combines Wooden Structure with Ming building work in Wencheng County. Liu Ji Temple and Tomb lies within Zhejiang Province at 27.9193 N, 119.9512 E.
+Liu Ji Temple and Tomb preserves Wooden Structure details in Wenzhou City. Liu Ji Temple and Tomb sits in Wencheng County with Wooden Structure features. Liu Ji Temple and Tomb combines Wooden Structure with Ming building work in Wencheng County. Liu Ji Temple and Tomb belongs to the Ming building heritage of Zhejiang Province.
 
 ## Features
 Liu Ji Temple and Tomb connects Wooden Structure practice with Wencheng County. Liu Ji Temple and Tomb brings Wooden Structure heritage into Wenzhou City focus. Protecting Liu Ji Temple and Tomb shapes Wencheng County and Wenzhou City. Liu Ji Temple and Tomb reflects Ming building practice in Wencheng County.

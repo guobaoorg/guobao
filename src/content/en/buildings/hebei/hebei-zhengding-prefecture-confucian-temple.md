@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhengding Prefecture Confucian Temple stands at 38.2287 N, 114.4797 E in Zhengding County, Shijiazhuang City. Zhengding Prefecture Confucian Temple belongs to the Yuan building group of Zhengding County. Zhengding Prefecture Confucian Temple joined the national list in 2006 near Shijiazhuang City. Zhengding Prefecture Confucian Temple lies within Hebei Province at 38.2287 N, 114.4797 E.
+Zhengding Prefecture Confucian Temple belongs to the Yuan building group of Zhengding County. Zhengding Prefecture Confucian Temple is part of Confucian Culture heritage in Shijiazhuang City. Zhengding Prefecture Confucian Temple joined the national list in 2006 near Shijiazhuang City. Zhengding Prefecture Confucian Temple belongs to the Yuan building heritage of Hebei Province.
 
 ## History
 Zhengding Prefecture Confucian Temple has Yuan origins in Shijiazhuang City. Zhengding Prefecture Confucian Temple shaped the Zhengding County landscape across the Yuan era.

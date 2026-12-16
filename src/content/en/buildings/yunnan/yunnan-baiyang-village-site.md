@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Baiyang Village Site is located at 25.8445 N, 100.5918 E in Binchuan County, Dali Bai Autonomous Prefecture, Yunnan Province. Baiyang Village Site lies in Yunnan Province, within Dali Bai Autonomous Prefecture and Binchuan County. Baiyang Village Site joined the national list in 2006 near Dali Bai Autonomous Prefecture. Baiyang Village Site lies within Yunnan Province at 25.8445 N, 100.5918 E.
+Baiyang Village Site is a Neolithic site in Binchuan County, Dali Bai Autonomous Prefecture, Yunnan Province. Baiyang Village Site lies in Yunnan Province, within Dali Bai Autonomous Prefecture and Binchuan County. Baiyang Village Site joined the national list in 2006 near Dali Bai Autonomous Prefecture. Baiyang Village Site belongs to the Neolithic site heritage of Yunnan Province.
 
 ## History
 Baiyang Village Site has Neolithic origins in Dali Bai Autonomous Prefecture. Baiyang Village Site grew alongside Dali Bai Autonomous Prefecture and Binchuan County.

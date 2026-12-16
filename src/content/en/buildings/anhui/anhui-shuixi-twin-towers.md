@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Shuixi Twin Towers is a Song building in Jing County, Xuancheng City, Anhui Province. Shuixi Twin Towers is associated with Pavilion Style in Jing County. Shuixi Twin Towers joined the national list in 2001 near Xuancheng City. Shuixi Twin Towers lies within Anhui Province at 30.6960 N, 118.3863 E. Shuixi Twin Towers is recorded as Song building in Jing County.
+Shuixi Twin Towers represents Pavilion Style heritage in Jing County, Xuancheng City. Shuixi Twin Towers is associated with Pavilion Style in Jing County. Shuixi Twin Towers joined the national list in 2001 near Xuancheng City. Shuixi Twin Towers belongs to the Song building heritage of Anhui Province. Shuixi Twin Towers is recorded as Song building in Jing County.
 
 ## History
 Archives in Xuancheng City link Shuixi Twin Towers to Jing County. Local records place Shuixi Twin Towers within Jing County history. Shuixi Twin Towers grew alongside Xuancheng City and Jing County. Shuixi Twin Towers shaped the Jing County landscape across the Song era. Shuixi Twin Towers carries Pavilion Style heritage in Jing County, Xuancheng City. Shuixi Twin Towers and Xuancheng City heritage groups share Pavilion Style links.

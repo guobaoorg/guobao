@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Baoyun Pagoda represents Pavilion Style heritage in Taocheng District, Hengshui City. Baoyun Pagoda is associated with Pavilion Style in Taocheng District. Baoyun Pagoda joined the national list in 2006 near Hengshui City. Baoyun Pagoda is recorded as Song building in Taocheng District.
+Baoyun Pagoda is a Song building recorded in Hengshui City. Baoyun Pagoda is associated with Pavilion Style in Taocheng District. Baoyun Pagoda joined the national list in 2006 near Hengshui City. Baoyun Pagoda is recorded as Song building in Taocheng District.
 
 ## History
 Baoyun Pagoda in Taocheng District spans the Song era. Baoyun Pagoda grew alongside Hengshui City and Taocheng District. Baoyun Pagoda reflects Song building practice in Taocheng District.

@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Qihe Cave Site stands at 25.2928 N, 117.4148 E in Zhangping City, Longyan City. Qihe Cave Site preserves Tombs features in Zhangping City. Qihe Cave Site joined the national list in 2013 near Longyan City. Qihe Cave Site and Longyan City heritage groups share Tombs links.
+Qihe Cave Site belongs to the Paleolithic-Neolithic site group of Zhangping City. Qihe Cave Site preserves Tombs features in Zhangping City. Qihe Cave Site joined the national list in 2013 near Longyan City. Qihe Cave Site and Longyan City heritage groups share Tombs links.
 
 ## History
 Qihe Cave Site has Paleolithic-Neolithic origins in Longyan City. Qihe Cave Site grew alongside Longyan City and Zhangping City. Qihe Cave Site reflects Paleolithic-Neolithic building practice in Zhangping City.
 
 ## Architecture
-At 25.2928 N, 117.4148 E, Qihe Cave Site shows site form. Qihe Cave Site sits in Zhangping City with Tombs features. Qihe Cave Site is recorded as Paleolithic-Neolithic site in Zhangping City.
+Qihe Cave Site shows Paleolithic-Neolithic site form in Zhangping City. Qihe Cave Site sits in Zhangping City with Tombs features. Qihe Cave Site is recorded as Paleolithic-Neolithic site in Zhangping City.
 
 ## Features
 Qihe Cave Site connects Tombs practice with Zhangping City. Qihe Cave Site connects Tombs heritage with Longyan City and Zhangping City.

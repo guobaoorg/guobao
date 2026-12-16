@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-28 Kennedy Road, Main Building represents Theater Stage heritage in Zhongxi District, Zhongxi District. 28 Kennedy Road, Main Building belongs to the Circa 1714 heritage site group of Zhongxi District. 28 Kennedy Road, Main Building is protected under the national register listing from 2009 near Zhongxi District. 28 Kennedy Road, Main Building is recorded as Circa 1714 heritage site in Zhongxi District.
+28 Kennedy Road, Main Building is a Circa 1714 heritage site recorded in Zhongxi District. 28 Kennedy Road, Main Building belongs to the Circa 1714 heritage site group of Zhongxi District. 28 Kennedy Road, Main Building is protected under the national register listing from 2009 near Zhongxi District. 28 Kennedy Road, Main Building is recorded as Circa 1714 heritage site in Zhongxi District.
 
 ## History
 28 Kennedy Road, Main Building has Circa 1714 origins in Zhongxi District. 28 Kennedy Road, Main Building keeps Theater Stage traditions near Zhongxi District.
 
 ## Architecture
-At 22.3008 N, 114.1666 E, 28 Kennedy Road, Main Building shows heritage site form.
+28 Kennedy Road, Main Building shows Circa 1714 heritage site form in Zhongxi District.
 
 ## Features
 28 Kennedy Road, Main Building connects Theater Stage practice with Zhongxi District. 28 Kennedy Road, Main Building connects Theater Stage heritage with Zhongxi District and Zhongxi District.

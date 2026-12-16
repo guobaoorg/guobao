@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Andabaozi City Site represents Rammed Earth heritage in Urad Middle Banner, Bayannur City. Andabaozi City Site is associated with Rammed Earth in Urad Middle Banner. Andabaozi City Site joined the national list in 2006 near Bayannur City. Andabaozi City Site is recorded as Jin-Yuan site in Urad Middle Banner.
+Andabaozi City Site is a Jin-Yuan site recorded in Bayannur City. Andabaozi City Site is associated with Rammed Earth in Urad Middle Banner. Andabaozi City Site joined the national list in 2006 near Bayannur City. Andabaozi City Site is recorded as Jin-Yuan site in Urad Middle Banner.
 
 ## History
 Andabaozi City Site has Jin-Yuan origins in Bayannur City. Local records place Andabaozi City Site within Urad Middle Banner history. Records for Andabaozi City Site place it in Urad Middle Banner, Bayannur City.

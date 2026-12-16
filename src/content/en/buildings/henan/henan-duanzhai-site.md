@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Duanzhai Site stands at 33.6076 N, 115.1198 E in Dancheng County, Zhoukou City. Duanzhai Site belongs to the Neolithic site group of Dancheng County. Duanzhai Site joined the national list in 2013 near Zhoukou City. Duanzhai Site lies within Henan Province at 33.6076 N, 115.1198 E.
+Duanzhai Site belongs to the Neolithic site group of Dancheng County. Duanzhai Site is part of Longshan Culture heritage in Zhoukou City. Duanzhai Site joined the national list in 2013 near Zhoukou City. Duanzhai Site belongs to the Neolithic site heritage of Henan Province.
 
 ## History
 Duanzhai Site reflects Neolithic life in Dancheng County. Duanzhai Site shaped the Dancheng County landscape across the Neolithic era. Records for Duanzhai Site place it in Dancheng County, Zhoukou City.

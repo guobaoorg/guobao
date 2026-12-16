@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shudong Single Column Drum Tower is a 1922 landmark in Liping County, Qiandongnan Miao and Dong Autonomous Prefecture, Guizhou Province. Shudong Single Column Drum Tower preserves Wooden Structure features in Liping County. Shudong Single Column Drum Tower joined the national list in 2013 near Qiandongnan Miao and Dong Autonomous Prefecture. Shudong Single Column Drum Tower remains a landmark landmark in Liping County, Qiandongnan Miao and Dong Autonomous Prefecture.
+Shudong Single Column Drum Tower represents Wooden Structure heritage in Liping County, Qiandongnan Miao and Dong Autonomous Prefecture. Shudong Single Column Drum Tower preserves Wooden Structure features in Liping County. Shudong Single Column Drum Tower joined the national list in 2013 near Qiandongnan Miao and Dong Autonomous Prefecture. Shudong Single Column Drum Tower remains a landmark landmark in Liping County, Qiandongnan Miao and Dong Autonomous Prefecture.
 
 ## History
 Shudong Single Column Drum Tower reflects 1922 life in Liping County. Shudong Single Column Drum Tower shaped the Liping County landscape across the 1922 era.

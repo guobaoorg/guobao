@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Eighth Route Army Luoyang Office represents Revolutionary Site heritage in Laocheng District, Luoyang City. Former Site of the Eighth Route Army Luoyang Office is part of Revolutionary Site heritage in Luoyang City. Former Site of the Eighth Route Army Luoyang Office joined the national list in 2006 near Luoyang City. Former Site of the Eighth Route Army Luoyang Office lies within Henan Province at 34.6776 N, 112.4755 E.
+Former Site of the Eighth Route Army Luoyang Office is a 1938—1942 landmark recorded in Luoyang City. Former Site of the Eighth Route Army Luoyang Office is part of Revolutionary Site heritage in Luoyang City. Former Site of the Eighth Route Army Luoyang Office joined the national list in 2006 near Luoyang City. Former Site of the Eighth Route Army Luoyang Office belongs to the 1938—1942 landmark heritage of Henan Province.
 
 ## History
 Former Site of the Eighth Route Army Luoyang Office in Laocheng District spans the 1938—1942 era.

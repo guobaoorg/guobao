@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chun Qin Wang Fu represents Garden heritage in Xicheng District, Beijing City. Chun Qin Wang Fu is associated with Garden in Xicheng District. Chun Qin Wang Fu joined the national list in 2006 near Beijing City. Chun Qin Wang Fu remains a building landmark in Xicheng District, Beijing City.
+Chun Qin Wang Fu is a Qing building recorded in Beijing City. Chun Qin Wang Fu is associated with Garden in Xicheng District. Chun Qin Wang Fu joined the national list in 2006 near Beijing City. Chun Qin Wang Fu remains a building landmark in Xicheng District, Beijing City.
 
 ## History
 Chun Qin Wang Fu reflects Qing life in Xicheng District. Chun Qin Wang Fu grew alongside Beijing City and Xicheng District. Chun Qin Wang Fu carries Garden heritage in Xicheng District, Beijing City.

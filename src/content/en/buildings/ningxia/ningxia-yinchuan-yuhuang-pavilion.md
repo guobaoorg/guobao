@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yinchuan Yuhuang Pavilion is a Qing building in Xingqing District, Yinchuan City, Ningxia Hui Autonomous Region. Yinchuan Yuhuang Pavilion lies in Ningxia Hui Autonomous Region, within Yinchuan City and Xingqing District. Yinchuan Yuhuang Pavilion joined the national list in 2013 near Yinchuan City. Yinchuan Yuhuang Pavilion lies within Ningxia Hui Autonomous Region at 38.4645 N, 106.2797 E.
+Yinchuan Yuhuang Pavilion represents Rammed Earth heritage in Xingqing District, Yinchuan City. Yinchuan Yuhuang Pavilion lies in Ningxia Hui Autonomous Region, within Yinchuan City and Xingqing District. Yinchuan Yuhuang Pavilion joined the national list in 2013 near Yinchuan City. Yinchuan Yuhuang Pavilion belongs to the Qing building heritage of Ningxia Hui Autonomous Region.
 
 ## History
 Yinchuan Yuhuang Pavilion in Xingqing District spans the Qing era. Yinchuan Yuhuang Pavilion keeps Rammed Earth traditions near Yinchuan City. Yinchuan Yuhuang Pavilion and Yinchuan City heritage groups share Rammed Earth links.

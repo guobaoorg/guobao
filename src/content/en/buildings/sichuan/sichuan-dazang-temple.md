@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Dazang Temple represents Tibetan Buddhism heritage in Malkang County, Aba Tibetan and Qiang Autonomous Prefecture. Dazang Temple lies in Sichuan Province, within Aba Tibetan and Qiang Autonomous Prefecture and Malkang County. Dazang Temple joined the national list in 2013 near Aba Tibetan and Qiang Autonomous Prefecture. Dazang Temple and Aba Tibetan and Qiang Autonomous Prefecture heritage groups share Tibetan Buddhism links.
+Dazang Temple is a Ming-Qing building recorded in Aba Tibetan and Qiang Autonomous Prefecture. Dazang Temple lies in Sichuan Province, within Aba Tibetan and Qiang Autonomous Prefecture and Malkang County. Dazang Temple joined the national list in 2013 near Aba Tibetan and Qiang Autonomous Prefecture. Dazang Temple and Aba Tibetan and Qiang Autonomous Prefecture heritage groups share Tibetan Buddhism links.
 
 ## History
-Records in Aba Tibetan and Qiang Autonomous Prefecture document Dazang Temple and Malkang County history. Dazang Temple lies within Sichuan Province at 32.1403 N, 102.2258 E.
+Records in Aba Tibetan and Qiang Autonomous Prefecture document Dazang Temple and Malkang County history. Dazang Temple belongs to the Ming-Qing building heritage of Sichuan Province.
 
 ## Architecture
 Dazang Temple shows Ming-Qing building features in Malkang County. Dazang Temple sits in Malkang County with Tibetan Buddhism features.

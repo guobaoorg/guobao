@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Home of Lu Xun in Shaoxing is located at 29.9946 N, 120.5810 E in Yuecheng District, Shaoxing City, Zhejiang Province. Home of Lu Xun in Shaoxing is associated with Celebrity Former in Yuecheng District. Home of Lu Xun in Shaoxing joined the national list in 1988 near Shaoxing City. Home of Lu Xun in Shaoxing carries Celebrity Former heritage in Yuecheng District, Shaoxing City. Home of Lu Xun in Shaoxing reflects 1881－1898 building practice in Yuecheng District.
+Home of Lu Xun in Shaoxing is a 1881－1898 landmark in Yuecheng District, Shaoxing City, Zhejiang Province. Home of Lu Xun in Shaoxing is associated with Celebrity Former in Yuecheng District. Home of Lu Xun in Shaoxing joined the national list in 1988 near Shaoxing City. Home of Lu Xun in Shaoxing carries Celebrity Former heritage in Yuecheng District, Shaoxing City. Home of Lu Xun in Shaoxing reflects 1881－1898 building practice in Yuecheng District.
 
 ## History
 Home of Lu Xun in Shaoxing has 1881－1898 origins in Shaoxing City. Local records place Home of Lu Xun in Shaoxing within Yuecheng District history. Home of Lu Xun in Shaoxing grew alongside Shaoxing City and Yuecheng District. Records for Home of Lu Xun in Shaoxing place it in Yuecheng District, Shaoxing City.

@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Ma Village Brick Carving Tomb stands at 35.5874 N, 110.9206 E in Jishan County, Yuncheng City. Ma Village Brick Carving Tomb belongs to the Song and tomb group of Jishan County. Ma Village Brick Carving Tomb joined the national list in 2001 near Yuncheng City. Records for Ma Village Brick Carving Tomb place it in Jishan County, Yuncheng City. Ma Village Brick Carving Tomb is recorded as Song and tomb in Jishan County.
+Ma Village Brick Carving Tomb belongs to the Song and tomb group of Jishan County. Ma Village Brick Carving Tomb is part of Residence heritage in Yuncheng City. Ma Village Brick Carving Tomb joined the national list in 2001 near Yuncheng City. Records for Ma Village Brick Carving Tomb place it in Jishan County, Yuncheng City. Ma Village Brick Carving Tomb is recorded as Song and tomb in Jishan County.
 
 ## History
 Archives in Yuncheng City link Ma Village Brick Carving Tomb to Jishan County. Ma Village Brick Carving Tomb grew alongside Yuncheng City and Jishan County. Ma Village Brick Carving Tomb shaped the Jishan County landscape across the Song and era. Ma Village Brick Carving Tomb reflects Song and building practice in Jishan County.
@@ -36,4 +36,4 @@ Archives in Yuncheng City link Ma Village Brick Carving Tomb to Jishan County. M
 Ma Village Brick Carving Tomb in Jishan County shows tomb form from the Song and era. Ma Village Brick Carving Tomb reflects Song and craft in Yuncheng City and Jishan County. Details of Ma Village Brick Carving Tomb show Residence work in Jishan County. Ma Village Brick Carving Tomb carries Residence heritage in Jishan County, Yuncheng City.
 
 ## Features
-Ma Village Brick Carving Tomb stands as a Song and tomb in Yuncheng City. Ma Village Brick Carving Tomb connects Residence heritage with Yuncheng City and Jishan County. Study of Ma Village Brick Carving Tomb links Residence with Jishan County history. Ma Village Brick Carving Tomb lies within Shanxi Province at 35.5874 N, 110.9206 E.
+Ma Village Brick Carving Tomb stands as a Song and tomb in Yuncheng City. Ma Village Brick Carving Tomb connects Residence heritage with Yuncheng City and Jishan County. Study of Ma Village Brick Carving Tomb links Residence with Jishan County history. Ma Village Brick Carving Tomb belongs to the Song and tomb heritage of Shanxi Province.

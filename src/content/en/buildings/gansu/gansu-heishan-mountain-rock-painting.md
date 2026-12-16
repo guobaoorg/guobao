@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Heishan Mountain Rock Painting represents Rock Painting heritage in Jiayuguan Municipal District, Jiayuguan City. Heishan Mountain Rock Painting lies in Gansu Province, within Jiayuguan City and Jiayuguan Municipal District. Heishan Mountain Rock Painting joined the national list in 2013 near Jiayuguan City. Heishan Mountain Rock Painting and Jiayuguan City heritage groups share Rock Painting links.
+Heishan Mountain Rock Painting is a Warring-States grotto recorded in Jiayuguan City. Heishan Mountain Rock Painting lies in Gansu Province, within Jiayuguan City and Jiayuguan Municipal District. Heishan Mountain Rock Painting joined the national list in 2013 near Jiayuguan City. Heishan Mountain Rock Painting and Jiayuguan City heritage groups share Rock Painting links.
 
 ## History
 Archives in Jiayuguan City link Heishan Mountain Rock Painting to Jiayuguan Municipal District. Heishan Mountain Rock Painting carries Rock Painting heritage in Jiayuguan Municipal District, Jiayuguan City.

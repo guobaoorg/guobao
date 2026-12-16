@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yaotou Kiln Site stands at 34.9876 N, 109.9589 E in Chengcheng County, Weinan City. Yaotou Kiln Site preserves Kiln Site features in Chengcheng County. Yaotou Kiln Site joined the national list in 2013 near Weinan City. Records for Yaotou Kiln Site place it in Chengcheng County, Weinan City.
+Yaotou Kiln Site belongs to the Tang-Qing site group of Chengcheng County. Yaotou Kiln Site preserves Kiln Site features in Chengcheng County. Yaotou Kiln Site joined the national list in 2013 near Weinan City. Records for Yaotou Kiln Site place it in Chengcheng County, Weinan City.
 
 ## History
 Yaotou Kiln Site in Chengcheng County spans the Tang-Qing era. Yaotou Kiln Site grew alongside Weinan City and Chengcheng County. Yaotou Kiln Site and Weinan City heritage groups share Kiln Site links.

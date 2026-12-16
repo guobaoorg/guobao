@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jieyang Chenghuang Temple stands at 23.5370 N, 116.3503 E in Rongcheng District, Jieyang City. Jieyang Chenghuang Temple lies in Guangdong Province, within Jieyang City and Rongcheng District. Jieyang Chenghuang Temple joined the national list in 2019 near Jieyang City. Jieyang Chenghuang Temple and Jieyang City heritage groups share City God links.
+Jieyang Chenghuang Temple belongs to the Ming and building group of Rongcheng District. Jieyang Chenghuang Temple lies in Guangdong Province, within Jieyang City and Rongcheng District. Jieyang Chenghuang Temple joined the national list in 2019 near Jieyang City. Jieyang Chenghuang Temple and Jieyang City heritage groups share City God links.
 
 ## History
 Records in Jieyang City document Jieyang Chenghuang Temple and Rongcheng District history. Jieyang Chenghuang Temple grew alongside Jieyang City and Rongcheng District.

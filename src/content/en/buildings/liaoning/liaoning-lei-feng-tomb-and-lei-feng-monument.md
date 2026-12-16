@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Lei Feng Tomb and Lei Feng Monument stands at 41.8514 N, 123.7783 E in Wanghua District, Fushun City. Lei Feng Tomb and Lei Feng Monument is associated with Red Tourism in Wanghua District. Lei Feng Tomb and Lei Feng Monument joined the national list in 2013 near Fushun City. Lei Feng Tomb and Lei Feng Monument carries Red Tourism heritage in Wanghua District, Fushun City.
+Lei Feng Tomb and Lei Feng Monument belongs to the 1964 landmark group of Wanghua District. Lei Feng Tomb and Lei Feng Monument is associated with Red Tourism in Wanghua District. Lei Feng Tomb and Lei Feng Monument joined the national list in 2013 near Fushun City. Lei Feng Tomb and Lei Feng Monument carries Red Tourism heritage in Wanghua District, Fushun City.
 
 ## History
 Lei Feng Tomb and Lei Feng Monument in Wanghua District spans the 1964 era. Lei Feng Tomb and Lei Feng Monument is recorded as 1964 landmark in Wanghua District.

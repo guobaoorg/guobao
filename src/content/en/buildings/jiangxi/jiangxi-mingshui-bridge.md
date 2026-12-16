@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Mingshui Bridge represents Bridge heritage in Zhangshu City, Yichun City. Mingshui Bridge is associated with Bridge in Zhangshu City. Mingshui Bridge joined the national list in 2006 near Yichun City. Mingshui Bridge remains a building landmark in Zhangshu City, Yichun City.
+Mingshui Bridge is a Song building recorded in Yichun City. Mingshui Bridge is associated with Bridge in Zhangshu City. Mingshui Bridge joined the national list in 2006 near Yichun City. Mingshui Bridge remains a building landmark in Zhangshu City, Yichun City.
 
 ## History
 Mingshui Bridge in Zhangshu City spans the Song era. Mingshui Bridge shaped the Zhangshu City landscape across the Song era. Records for Mingshui Bridge place it in Zhangshu City, Yichun City.

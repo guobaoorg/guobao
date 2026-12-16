@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dongta Mountain Pagoda is located at 42.0630 N, 121.7524 E in Fuxin Mongolian Autonomous County, Fuxin City, Liaoning Province. Dongta Mountain Pagoda belongs to the Liao building group of Fuxin Mongolian Autonomous County. Dongta Mountain Pagoda joined the national list in 2013 near Fuxin City. Dongta Mountain Pagoda and Fuxin City heritage groups share Octagonal links.
+Dongta Mountain Pagoda is a Liao building in Fuxin Mongolian Autonomous County, Fuxin City, Liaoning Province. Dongta Mountain Pagoda belongs to the Liao building group of Fuxin Mongolian Autonomous County. Dongta Mountain Pagoda joined the national list in 2013 near Fuxin City. Dongta Mountain Pagoda and Fuxin City heritage groups share Octagonal links.
 
 ## History
 Dongta Mountain Pagoda reflects Liao life in Fuxin Mongolian Autonomous County. Local records place Dongta Mountain Pagoda within Fuxin Mongolian Autonomous County history.

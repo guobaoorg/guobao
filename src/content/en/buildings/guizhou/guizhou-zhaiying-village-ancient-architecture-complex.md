@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhaiying Village Ancient Architecture Complex is located at 27.9438 N, 108.9086 E in Songtao Miao Autonomous County, Tongren City, Guizhou Province. Zhaiying Village Ancient Architecture Complex preserves Military Site features in Songtao Miao Autonomous County. Zhaiying Village Ancient Architecture Complex joined the national list in 2006 near Tongren City. Zhaiying Village Ancient Architecture Complex reflects Ming-Qing building practice in Songtao Miao Autonomous County.
+Zhaiying Village Ancient Architecture Complex is a Ming-Qing building in Songtao Miao Autonomous County, Tongren City, Guizhou Province. Zhaiying Village Ancient Architecture Complex preserves Military Site features in Songtao Miao Autonomous County. Zhaiying Village Ancient Architecture Complex joined the national list in 2006 near Tongren City. Zhaiying Village Ancient Architecture Complex reflects Ming-Qing building practice in Songtao Miao Autonomous County.
 
 ## History
 Archives in Tongren City link Zhaiying Village Ancient Architecture Complex to Songtao Miao Autonomous County. Zhaiying Village Ancient Architecture Complex and Tongren City heritage groups share Military Site links.

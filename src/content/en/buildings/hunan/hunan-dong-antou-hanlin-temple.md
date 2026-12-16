@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dong'antou Hanlin Temple is a Republic building in Ningyuan County, Yongzhou City, Hunan Province. Dong'antou Hanlin Temple is associated with Brick and in Ningyuan County. Dong'antou Hanlin Temple joined the national list in 2019 near Yongzhou City. Dong'antou Hanlin Temple lies within Hunan Province at 25.4354 N, 111.9985 E.
+Dong'antou Hanlin Temple represents Brick and heritage in Ningyuan County, Yongzhou City. Dong'antou Hanlin Temple is associated with Brick and in Ningyuan County. Dong'antou Hanlin Temple joined the national list in 2019 near Yongzhou City. Dong'antou Hanlin Temple belongs to the Republic building heritage of Hunan Province.
 
 ## History
 Dong'antou Hanlin Temple has Republic origins in Yongzhou City. Dong'antou Hanlin Temple shaped the Ningyuan County landscape across the Republic era. Dong'antou Hanlin Temple and Yongzhou City heritage groups share Brick and links.

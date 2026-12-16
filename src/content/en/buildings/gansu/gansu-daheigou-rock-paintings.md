@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Daheigou Rock Paintings is a Warring-States grotto in Subei Mongolian Autonomous County, Jiuquan City, Gansu Province. Daheigou Rock Paintings lies in Gansu Province, within Jiuquan City and Subei Mongolian Autonomous County. Daheigou Rock Paintings joined the national list in 2013 near Jiuquan City. Daheigou Rock Paintings carries Rock Painting heritage in Subei Mongolian Autonomous County, Jiuquan City.
+Daheigou Rock Paintings represents Rock Painting heritage in Subei Mongolian Autonomous County, Jiuquan City. Daheigou Rock Paintings lies in Gansu Province, within Jiuquan City and Subei Mongolian Autonomous County. Daheigou Rock Paintings joined the national list in 2013 near Jiuquan City. Daheigou Rock Paintings carries Rock Painting heritage in Subei Mongolian Autonomous County, Jiuquan City.
 
 ## History
 Archives in Jiuquan City link Daheigou Rock Paintings to Subei Mongolian Autonomous County. Records for Daheigou Rock Paintings place it in Subei Mongolian Autonomous County, Jiuquan City.

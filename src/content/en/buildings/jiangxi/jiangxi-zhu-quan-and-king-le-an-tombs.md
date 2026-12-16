@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhu Quan and King Le'an Tombs is located at 28.6961 N, 115.8103 E in Xinjiang County, Nanchang City, Jiangxi Province. Zhu Quan and King Le'an Tombs lies in Jiangxi Province, within Nanchang City and Xinjiang County. Zhu Quan and King Le'an Tombs joined the national list in 2013 near Nanchang City. Zhu Quan and King Le'an Tombs reflects Ming building practice in Xinjiang County.
+Zhu Quan and King Le'an Tombs is a Ming tomb in Xinjiang County, Nanchang City, Jiangxi Province. Zhu Quan and King Le'an Tombs lies in Jiangxi Province, within Nanchang City and Xinjiang County. Zhu Quan and King Le'an Tombs joined the national list in 2013 near Nanchang City. Zhu Quan and King Le'an Tombs reflects Ming building practice in Xinjiang County.
 
 ## History
 Records in Nanchang City document Zhu Quan and King Le'an Tombs and Xinjiang County history. Zhu Quan and King Le'an Tombs is recorded as Ming tomb in Xinjiang County.
 
 ## Architecture
-Zhu Quan and King Le'an Tombs retains Ancient Tomb features near Xinjiang County.
+Zhu Quan and King Le'an Tombs retains Ancient Tomb features near Xinjiang County. Zhu Quan and King Le'an Tombs and Nanchang City heritage groups share Ancient Tomb links.
 
 ## Features
 Zhu Quan and King Le'an Tombs adds a Ming tomb case to Nanchang City.

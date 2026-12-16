@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yangguanzhai Site is a Neolithic site in Gaoling County, Xi'an City, Shaanxi Province. Yangguanzhai Site lies in Shaanxi Province, within Xi'an City and Gaoling County. Yangguanzhai Site joined the national list in 2013 near Xi'an City. Yangguanzhai Site lies within Shaanxi Province at 34.4723 N, 109.0187 E.
+Yangguanzhai Site represents Yangshao Culture heritage in Gaoling County, Xi'an City. Yangguanzhai Site lies in Shaanxi Province, within Xi'an City and Gaoling County. Yangguanzhai Site joined the national list in 2013 near Xi'an City. Yangguanzhai Site belongs to the Neolithic site heritage of Shaanxi Province.
 
 ## History
 Yangguanzhai Site in Gaoling County spans the Neolithic era. Yangguanzhai Site grew alongside Xi'an City and Gaoling County. Yangguanzhai Site is recorded as Neolithic site in Gaoling County.

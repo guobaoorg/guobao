@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Peacock River Beacon Flint Group is a Han-Jin site in Yuli County, Bayingolin Mongolian Autonomous Prefecture, Xinjiang Uygur Autonomous Region. Peacock River Beacon Flint Group preserves Military Site features in Yuli County. Peacock River Beacon Flint Group joined the national list in 2001 near Bayingolin Mongolian Autonomous Prefecture. Peacock River Beacon Flint Group lies within Xinjiang Uygur Autonomous Region at 40.8519 N, 86.8582 E.
+Peacock River Beacon Flint Group represents Military Site heritage in Yuli County, Bayingolin Mongolian Autonomous Prefecture. Peacock River Beacon Flint Group preserves Military Site features in Yuli County. Peacock River Beacon Flint Group joined the national list in 2001 near Bayingolin Mongolian Autonomous Prefecture. Peacock River Beacon Flint Group belongs to the Han-Jin site heritage of Xinjiang Uygur Autonomous Region.
 
 ## History
 Records in Bayingolin Mongolian Autonomous Prefecture document Peacock River Beacon Flint Group and Yuli County history. Local records place Peacock River Beacon Flint Group within Yuli County history. Peacock River Beacon Flint Group grew alongside Bayingolin Mongolian Autonomous Prefecture and Yuli County. Records for Peacock River Beacon Flint Group place it in Yuli County, Bayingolin Mongolian Autonomous Prefecture.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shiwang Coin Casting Site represents Mining Sites heritage in Yangchun City, Yangjiang City. Shiwang Coin Casting Site belongs to the Five Dynasties site group of Yangchun City. Shiwang Coin Casting Site joined the national list in 2019 near Yangjiang City. Shiwang Coin Casting Site and Yangjiang City heritage groups share Mining Sites links.
+Shiwang Coin Casting Site is a Five Dynasties site recorded in Yangjiang City. Shiwang Coin Casting Site belongs to the Five Dynasties site group of Yangchun City. Shiwang Coin Casting Site joined the national list in 2019 near Yangjiang City. Shiwang Coin Casting Site and Yangjiang City heritage groups share Mining Sites links.
 
 ## History
 Records in Yangjiang City document Shiwang Coin Casting Site and Yangchun City history. Records for Shiwang Coin Casting Site place it in Yangchun City, Yangjiang City.

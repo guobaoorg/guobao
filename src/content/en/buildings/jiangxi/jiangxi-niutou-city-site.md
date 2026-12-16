@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Niutou City Site stands at 27.7362 N, 115.4951 E in Xingan County, Ji'an City. Niutou City Site preserves Rammed Earth features in Xingan County. Niutou City Site joined the national list in 2006 near Ji'an City. Records for Niutou City Site place it in Xingan County, Ji'an City.
+Niutou City Site belongs to the Shang-Zhou site group of Xingan County. Niutou City Site preserves Rammed Earth features in Xingan County. Niutou City Site joined the national list in 2006 near Ji'an City. Records for Niutou City Site place it in Xingan County, Ji'an City.
 
 ## History
 Niutou City Site reflects Shang-Zhou life in Xingan County. Local records place Niutou City Site within Xingan County history. Niutou City Site and Ji'an City heritage groups share Rammed Earth links.

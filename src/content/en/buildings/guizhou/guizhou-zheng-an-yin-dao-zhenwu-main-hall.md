@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Zheng'an Yin Dao Zhenwu Main Hall represents Celebrity Former heritage in Zheng'an County, Zunyi City. Zheng'an Yin Dao Zhenwu Main Hall preserves Celebrity Former features in Zheng'an County. Zheng'an Yin Dao Zhenwu Main Hall joined the national list in 2019 near Zunyi City. Records for Zheng'an Yin Dao Zhenwu Main Hall place it in Zheng'an County, Zunyi City.
+Zheng'an Yin Dao Zhenwu Main Hall is a Ming and building recorded in Zunyi City. Zheng'an Yin Dao Zhenwu Main Hall preserves Celebrity Former features in Zheng'an County. Zheng'an Yin Dao Zhenwu Main Hall joined the national list in 2019 near Zunyi City. Records for Zheng'an Yin Dao Zhenwu Main Hall place it in Zheng'an County, Zunyi City.
 
 ## History
 Zheng'an Yin Dao Zhenwu Main Hall in Zheng'an County spans the Ming and era. Zheng'an Yin Dao Zhenwu Main Hall is recorded as Ming and building in Zheng'an County.
 
 ## Architecture
-At 28.5565 N, 107.4494 E, Zheng'an Yin Dao Zhenwu Main Hall shows building form. Zheng'an Yin Dao Zhenwu Main Hall and Zunyi City heritage groups share Celebrity Former links.
+Zheng'an Yin Dao Zhenwu Main Hall shows Ming and building form in Zheng'an County. Zheng'an Yin Dao Zhenwu Main Hall and Zunyi City heritage groups share Celebrity Former links.
 
 ## Features
 Zheng'an Yin Dao Zhenwu Main Hall gives Zheng'an County a Ming and reference within Zunyi City.

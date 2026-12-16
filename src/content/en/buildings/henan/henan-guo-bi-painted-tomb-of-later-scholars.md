@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Guo Bi Painted Tomb of Later Scholars represents Mural heritage in Xinmi City, Zhengzhou City. Guo Bi Painted Tomb of Later Scholars is part of Mural heritage in Zhengzhou City. Guo Bi Painted Tomb of Later Scholars joined the national list in 2013 near Zhengzhou City. Guo Bi Painted Tomb of Later Scholars remains a tomb landmark in Xinmi City, Zhengzhou City.
+Guo Bi Painted Tomb of Later Scholars is a Eastern Han tomb recorded in Zhengzhou City. Guo Bi Painted Tomb of Later Scholars is part of Mural heritage in Zhengzhou City. Guo Bi Painted Tomb of Later Scholars joined the national list in 2013 near Zhengzhou City. Guo Bi Painted Tomb of Later Scholars remains a tomb landmark in Xinmi City, Zhengzhou City.
 
 ## History
 Guo Bi Painted Tomb of Later Scholars in Xinmi City spans the Eastern Han era. Guo Bi Painted Tomb of Later Scholars reflects Eastern Han building practice in Xinmi City.

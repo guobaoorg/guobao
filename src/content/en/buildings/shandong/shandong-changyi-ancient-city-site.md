@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Changyi Ancient City Site is a Western Han site in Juye County, Heze City, Shandong Province. Changyi Ancient City Site lies in Shandong Province, within Heze City and Juye County. Changyi Ancient City Site joined the national list in 2013 near Heze City. Changyi Ancient City Site and Heze City heritage groups share Ancient City links.
+Changyi Ancient City Site represents Ancient City heritage in Juye County, Heze City. Changyi Ancient City Site lies in Shandong Province, within Heze City and Juye County. Changyi Ancient City Site joined the national list in 2013 near Heze City. Changyi Ancient City Site and Heze City heritage groups share Ancient City links.
 
 ## History
-Archives in Heze City link Changyi Ancient City Site to Juye County. Changyi Ancient City Site shaped the Juye County landscape across the Western Han era.
+Archives in Heze City link Changyi Ancient City Site to Juye County. Changyi Ancient City Site shaped the Juye County landscape across the Western Han era. Changyi Ancient City Site reflects Western Han building practice in Juye County.
 
 ## Architecture
 Changyi Ancient City Site retains Ancient City features near Juye County. Changyi Ancient City Site reflects Western Han craft in Heze City and Juye County.

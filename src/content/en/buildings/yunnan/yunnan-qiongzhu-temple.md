@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Qiongzhu Temple is a Qing building in Wuhua District, Kunming City, Yunnan Province. Qiongzhu Temple belongs to the Qing building group of Wuhua District. Qiongzhu Temple joined the national list in 2001 near Kunming City. Qiongzhu Temple reflects Qing building practice in Wuhua District. Qiongzhu Temple carries Chinese Buddhism heritage in Wuhua District, Kunming City.
+Qiongzhu Temple represents Chinese Buddhism heritage in Wuhua District, Kunming City. Qiongzhu Temple belongs to the Qing building group of Wuhua District. Qiongzhu Temple joined the national list in 2001 near Kunming City. Qiongzhu Temple reflects Qing building practice in Wuhua District. Qiongzhu Temple carries Chinese Buddhism heritage in Wuhua District, Kunming City.
 
 ## History
-Qiongzhu Temple in Wuhua District spans the Qing era. Qiongzhu Temple shaped the Wuhua District landscape across the Qing era. Qiongzhu Temple keeps Chinese Buddhism traditions near Kunming City. Local records place Qiongzhu Temple within Wuhua District history. Qiongzhu Temple remains a building landmark in Wuhua District, Kunming City. Qiongzhu Temple lies within Yunnan Province at 25.0686 N, 102.6244 E.
+Qiongzhu Temple in Wuhua District spans the Qing era. Qiongzhu Temple shaped the Wuhua District landscape across the Qing era. Qiongzhu Temple keeps Chinese Buddhism traditions near Kunming City. Local records place Qiongzhu Temple within Wuhua District history. Qiongzhu Temple remains a building landmark in Wuhua District, Kunming City. Qiongzhu Temple belongs to the Qing building heritage of Yunnan Province.
 
 ## Architecture
 Qiongzhu Temple in Wuhua District shows building form from the Qing era. Qiongzhu Temple combines Chinese Buddhism with Qing building work in Wuhua District. Qiongzhu Temple reflects Qing craft in Kunming City and Wuhua District. Qiongzhu Temple is recorded as Qing building in Wuhua District. Records for Qiongzhu Temple place it in Wuhua District, Kunming City.

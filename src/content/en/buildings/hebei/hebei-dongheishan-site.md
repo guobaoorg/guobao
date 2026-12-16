@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dongheishan Site is located at 39.0802 N, 115.4124 E in Xushui County, Baoding City, Hebei Province. Dongheishan Site belongs to the Warring-States site group of Xushui County. Dongheishan Site joined the national list in 2013 near Baoding City. Dongheishan Site carries Ancient Site heritage in Xushui County, Baoding City.
+Dongheishan Site is a Warring-States site in Xushui County, Baoding City, Hebei Province. Dongheishan Site belongs to the Warring-States site group of Xushui County. Dongheishan Site joined the national list in 2013 near Baoding City. Dongheishan Site carries Ancient Site heritage in Xushui County, Baoding City.
 
 ## History
 Dongheishan Site has Warring-States origins in Baoding City. Dongheishan Site shaped the Xushui County landscape across the Warring-States era. Dongheishan Site remains a site landmark in Xushui County, Baoding City.

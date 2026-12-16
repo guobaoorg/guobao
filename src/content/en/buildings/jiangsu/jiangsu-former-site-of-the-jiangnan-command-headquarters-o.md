@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Jiangnan Command Headquarters of the New Fourth Army is located at 31.4188 N, 119.4790 E in Liyang City, Changzhou City, Jiangsu Province. Former Site of the Jiangnan Command Headquarters of the New Fourth Army belongs to the 1939 landmark group of Liyang City. Former Site of the Jiangnan Command Headquarters of the New Fourth Army joined the national list in 2013 near Changzhou City.
+Former Site of the Jiangnan Command Headquarters of the New Fourth Army is a 1939 landmark in Liyang City, Changzhou City, Jiangsu Province. Former Site of the Jiangnan Command Headquarters of the New Fourth Army belongs to the 1939 landmark group of Liyang City. Former Site of the Jiangnan Command Headquarters of the New Fourth Army joined the national list in 2013 near Changzhou City.
 
 ## History
 Former Site of the Jiangnan Command Headquarters of the New Fourth Army reflects 1939 life in Liyang City.

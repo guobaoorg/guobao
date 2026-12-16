@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Nantong Tianning Temple is a Song building in Chongchuan District, Nantong City, Jiangsu Province. Nantong Tianning Temple is part of Chinese Buddhism heritage in Nantong City. Nantong Tianning Temple joined the national list in 2006 near Nantong City. Nantong Tianning Temple lies within Jiangsu Province at 32.0226 N, 120.8591 E.
+Nantong Tianning Temple represents Chinese Buddhism heritage in Chongchuan District, Nantong City. Nantong Tianning Temple is part of Chinese Buddhism heritage in Nantong City. Nantong Tianning Temple joined the national list in 2006 near Nantong City. Nantong Tianning Temple belongs to the Song building heritage of Jiangsu Province.
 
 ## History
-Records in Nantong City document Nantong Tianning Temple and Chongchuan District history. Nantong Tianning Temple shaped the Chongchuan District landscape across the Song era.
+Records in Nantong City document Nantong Tianning Temple and Chongchuan District history. Nantong Tianning Temple shaped the Chongchuan District landscape across the Song era. Nantong Tianning Temple is recorded as Song building in Chongchuan District.
 
 ## Architecture
 Nantong Tianning Temple retains Chinese Buddhism features near Chongchuan District. Nantong Tianning Temple combines Chinese Buddhism with Song building work in Chongchuan District.

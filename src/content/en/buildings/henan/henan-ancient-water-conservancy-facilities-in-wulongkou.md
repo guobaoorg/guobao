@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Ancient Water Conservancy Facilities in Wulongkou is located at 35.1884 N, 112.7026 E in Jiyuan City, Jiyuan City, Henan Province. Ancient Water Conservancy Facilities in Wulongkou preserves Water Conservancy features in Jiyuan City. Ancient Water Conservancy Facilities in Wulongkou joined the national list in 2013 near Jiyuan City. Ancient Water Conservancy Facilities in Wulongkou is recorded as Qin-Qing building in Jiyuan City.
+Ancient Water Conservancy Facilities in Wulongkou is a Qin-Qing building in Jiyuan City, Jiyuan City, Henan Province. Ancient Water Conservancy Facilities in Wulongkou preserves Water Conservancy features in Jiyuan City. Ancient Water Conservancy Facilities in Wulongkou joined the national list in 2013 near Jiyuan City. Ancient Water Conservancy Facilities in Wulongkou is recorded as Qin-Qing building in Jiyuan City.
 
 ## History
 Records in Jiyuan City document Ancient Water Conservancy Facilities in Wulongkou and Jiyuan City history. Ancient Water Conservancy Facilities in Wulongkou carries Water Conservancy heritage in Jiyuan City, Jiyuan City.
 
 ## Architecture
-Ancient Water Conservancy Facilities in Wulongkou shows Qin-Qing building features in Jiyuan City.
+Ancient Water Conservancy Facilities in Wulongkou shows Qin-Qing building features in Jiyuan City. Ancient Water Conservancy Facilities in Wulongkou and Jiyuan City heritage groups share Water Conservancy links.
 
 ## Features
 Ancient Water Conservancy Facilities in Wulongkou stands as a Qin-Qing building in Jiyuan City.

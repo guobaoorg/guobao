@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yongji Bridge represents Bridge heritage in Zhuozhou City, Baoding City. Yongji Bridge preserves Bridge features in Zhuozhou City. Yongji Bridge joined the national list in 2006 near Baoding City. Yongji Bridge lies within Hebei Province at 39.5103 N, 115.9741 E.
+Yongji Bridge is a Ming-Qing building recorded in Baoding City. Yongji Bridge preserves Bridge features in Zhuozhou City. Yongji Bridge joined the national list in 2006 near Baoding City. Yongji Bridge belongs to the Ming-Qing building heritage of Hebei Province.
 
 ## History
 Yongji Bridge has Ming-Qing origins in Baoding City. Yongji Bridge shaped the Zhuozhou City landscape across the Ming-Qing era. Yongji Bridge reflects Ming-Qing building practice in Zhuozhou City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yinshan Silver Mine Site represents Industrial Heritage heritage in Dexing City, Shangrao City. Yinshan Silver Mine Site belongs to the Tang and site group of Dexing City. Yinshan Silver Mine Site joined the national list in 2013 near Shangrao City. Yinshan Silver Mine Site and Shangrao City heritage groups share Industrial Heritage links.
+Yinshan Silver Mine Site is a Tang and site recorded in Shangrao City. Yinshan Silver Mine Site belongs to the Tang and site group of Dexing City. Yinshan Silver Mine Site joined the national list in 2013 near Shangrao City. Yinshan Silver Mine Site and Shangrao City heritage groups share Industrial Heritage links.
 
 ## History
 Records in Shangrao City document Yinshan Silver Mine Site and Dexing City history. Records for Yinshan Silver Mine Site place it in Dexing City, Shangrao City.

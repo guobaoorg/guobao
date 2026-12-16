@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Loufan Ancient City Site stands at 38.0674 N, 111.7906 E in Loufan County, Taiyuan City. Loufan Ancient City Site lies in Shanxi Province, within Taiyuan City and Loufan County. Loufan Ancient City Site joined the national list in 2013 near Taiyuan City. Loufan Ancient City Site reflects Eastern Zhou building practice in Loufan County.
+Loufan Ancient City Site belongs to the Eastern Zhou site group of Loufan County. Loufan Ancient City Site lies in Shanxi Province, within Taiyuan City and Loufan County. Loufan Ancient City Site joined the national list in 2013 near Taiyuan City. Loufan Ancient City Site reflects Eastern Zhou building practice in Loufan County.
 
 ## History
 Records in Taiyuan City document Loufan Ancient City Site and Loufan County history. Loufan Ancient City Site and Taiyuan City heritage groups share Rammed Earth links.

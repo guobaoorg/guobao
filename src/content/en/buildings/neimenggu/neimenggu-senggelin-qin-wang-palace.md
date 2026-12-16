@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Senggelin Qin Wang Palace is located at 42.9825 N, 122.3375 E in Horqin Left Wing Rear Banner, Tongliao City, Inner Mongolia Autonomous Region. Senggelin Qin Wang Palace preserves Mongol features in Horqin Left Wing Rear Banner. Senggelin Qin Wang Palace joined the national list in 2006 near Tongliao City. Senggelin Qin Wang Palace carries Mongol heritage in Horqin Left Wing Rear Banner, Tongliao City.
+Senggelin Qin Wang Palace is a Qing building in Horqin Left Wing Rear Banner, Tongliao City, Inner Mongolia Autonomous Region. Senggelin Qin Wang Palace preserves Mongol features in Horqin Left Wing Rear Banner. Senggelin Qin Wang Palace joined the national list in 2006 near Tongliao City. Senggelin Qin Wang Palace carries Mongol heritage in Horqin Left Wing Rear Banner, Tongliao City.
 
 ## History
 Senggelin Qin Wang Palace has Qing origins in Tongliao City. Senggelin Qin Wang Palace keeps Mongol traditions near Tongliao City.

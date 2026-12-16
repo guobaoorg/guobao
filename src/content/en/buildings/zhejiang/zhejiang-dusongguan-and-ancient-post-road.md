@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dusongguan and Ancient Post Road is a Song-Qing building in Anji County, Huzhou City, Zhejiang Province. Dusongguan and Ancient Post Road preserves Post Roads features in Anji County. Dusongguan and Ancient Post Road joined the national list in 2006 near Huzhou City.
+Dusongguan and Ancient Post Road represents Post Roads heritage in Anji County, Huzhou City. Dusongguan and Ancient Post Road preserves Post Roads features in Anji County. Dusongguan and Ancient Post Road joined the national list in 2006 near Huzhou City. Dusongguan and Ancient Post Road and Huzhou City heritage groups share Post Roads links.
 
 ## History
 Dusongguan and Ancient Post Road in Anji County spans the Song-Qing era. Dusongguan and Ancient Post Road shaped the Anji County landscape across the Song-Qing era.

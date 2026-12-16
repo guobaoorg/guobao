@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zheng Chonghe's Tomb stands at 24.5643 N, 120.8204 E in Miaoli, Miaoli. Zheng Chonghe's Tomb belongs to the 1913 (Taisho heritage site group of Miaoli. Zheng Chonghe's Tomb is listed among Miaoli heritage sites. Records for Zheng Chonghe's Tomb place it in Miaoli, Miaoli.
+Zheng Chonghe's Tomb belongs to the 1913 (Taisho heritage site group of Miaoli. Zheng Chonghe's Tomb is part of Japanese Colonial heritage in Miaoli. Zheng Chonghe's Tomb is listed among Miaoli heritage sites. Records for Zheng Chonghe's Tomb place it in Miaoli, Miaoli.
 
 ## History
 Zheng Chonghe's Tomb has 1913 (Taisho origins in Miaoli. Zheng Chonghe's Tomb shaped the Miaoli landscape across the 1913 (Taisho era. Zheng Chonghe's Tomb is recorded as 1913 (Taisho heritage site in Miaoli.

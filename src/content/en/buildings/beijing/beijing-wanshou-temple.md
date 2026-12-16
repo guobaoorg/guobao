@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wanshou Temple represents Chinese Buddhism heritage in Haidian District, Beijing City. Wanshou Temple belongs to the Qing building group of Haidian District. Wanshou Temple joined the national list in 2006 near Beijing City. Wanshou Temple carries Chinese Buddhism heritage in Haidian District, Beijing City.
+Wanshou Temple is a Qing building recorded in Beijing City. Wanshou Temple belongs to the Qing building group of Haidian District. Wanshou Temple joined the national list in 2006 near Beijing City. Wanshou Temple carries Chinese Buddhism heritage in Haidian District, Beijing City.
 
 ## History
 Records in Beijing City document Wanshou Temple and Haidian District history. Wanshou Temple keeps Chinese Buddhism traditions near Beijing City. Wanshou Temple is recorded as Qing building in Haidian District.

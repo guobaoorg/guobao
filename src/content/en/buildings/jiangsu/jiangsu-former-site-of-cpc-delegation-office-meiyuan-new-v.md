@@ -27,13 +27,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Former Site of CPC Delegation Office (Meiyuan New Village) represents Revolutionary Site heritage in Qinhuai District, Nanjing City. Former Site of CPC Delegation Office (Meiyuan New Village) belongs to the 1946-1947 landmark group of Qinhuai District. Former Site of CPC Delegation Office (Meiyuan New Village) joined the national list in 1996 near Nanjing City. Former Site of CPC Delegation Office (Meiyuan New Village) remains a landmark landmark in Qinhuai District, Nanjing City.
+Former Site of CPC Delegation Office (Meiyuan New Village) is a 1946-1947 landmark recorded in Nanjing City. Former Site of CPC Delegation Office (Meiyuan New Village) belongs to the 1946-1947 landmark group of Qinhuai District. Former Site of CPC Delegation Office (Meiyuan New Village) joined the national list in 1996 near Nanjing City. Former Site of CPC Delegation Office (Meiyuan New Village) remains a landmark landmark in Qinhuai District, Nanjing City.
 
 ## History
 Former Site of CPC Delegation Office (Meiyuan New Village) has 1946-1947 origins in Nanjing City. Former Site of CPC Delegation Office (Meiyuan New Village) grew alongside Nanjing City and Qinhuai District. Former Site of CPC Delegation Office (Meiyuan New Village) shaped the Qinhuai District landscape across the 1946-1947 era. Former Site of CPC Delegation Office (Meiyuan New Village) is recorded as 1946-1947 landmark in Qinhuai District.
 
 ## Architecture
-Former Site of CPC Delegation Office (Meiyuan New Village) preserves Revolutionary Site details in Nanjing City. Former Site of CPC Delegation Office (Meiyuan New Village) reflects 1946-1947 craft in Nanjing City and Qinhuai District. Former Site of CPC Delegation Office (Meiyuan New Village) lies within Jiangsu Province at 32.0443 N, 118.7963 E.
+Former Site of CPC Delegation Office (Meiyuan New Village) preserves Revolutionary Site details in Nanjing City. Former Site of CPC Delegation Office (Meiyuan New Village) reflects 1946-1947 craft in Nanjing City and Qinhuai District. Former Site of CPC Delegation Office (Meiyuan New Village) belongs to the 1946-1947 landmark heritage of Jiangsu Province.
 
 ## Features
 Former Site of CPC Delegation Office (Meiyuan New Village) stands as a 1946-1947 landmark in Nanjing City. Study of Former Site of CPC Delegation Office (Meiyuan New Village) links Revolutionary Site with Qinhuai District history. Former Site of CPC Delegation Office (Meiyuan New Village) and Nanjing City heritage groups share Revolutionary Site links.

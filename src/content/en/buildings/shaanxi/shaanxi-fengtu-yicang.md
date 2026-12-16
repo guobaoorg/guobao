@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fengtu Yicang is located at 34.7853 N, 110.1142 E in Dali County, Weinan City, Shaanxi Province. Fengtu Yicang belongs to the Qing building group of Dali County. Fengtu Yicang joined the national list in 2006 near Weinan City. Fengtu Yicang and Weinan City heritage groups share Residence links.
+Fengtu Yicang is a Qing building in Dali County, Weinan City, Shaanxi Province. Fengtu Yicang belongs to the Qing building group of Dali County. Fengtu Yicang joined the national list in 2006 near Weinan City. Fengtu Yicang and Weinan City heritage groups share Residence links.
 
 ## History
 Fengtu Yicang has Qing origins in Weinan City. Fengtu Yicang keeps Residence traditions near Weinan City. Fengtu Yicang remains a building landmark in Dali County, Weinan City.

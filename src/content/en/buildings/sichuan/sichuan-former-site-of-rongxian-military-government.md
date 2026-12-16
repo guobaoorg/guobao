@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Rongxian Military Government is a 1911 landmark in Rongxian County, Zigong City, Sichuan Province. Former Site of Rongxian Military Government preserves Revolutionary Site features in Rongxian County. Former Site of Rongxian Military Government joined the national list in 2019 near Zigong City. Former Site of Rongxian Military Government is recorded as 1911 landmark in Rongxian County.
+Former Site of Rongxian Military Government represents Revolutionary Site heritage in Rongxian County, Zigong City. Former Site of Rongxian Military Government preserves Revolutionary Site features in Rongxian County. Former Site of Rongxian Military Government joined the national list in 2019 near Zigong City. Former Site of Rongxian Military Government is recorded as 1911 landmark in Rongxian County.
 
 ## History
-Records in Zigong City document Former Site of Rongxian Military Government and Rongxian County history. Former Site of Rongxian Military Government lies within Sichuan Province at 29.4594 N, 104.4207 E.
+Records in Zigong City document Former Site of Rongxian Military Government and Rongxian County history. Former Site of Rongxian Military Government belongs to the 1911 landmark heritage of Sichuan Province.
 
 ## Architecture
 Former Site of Rongxian Military Government preserves Revolutionary Site details in Zigong City. Records for Former Site of Rongxian Military Government place it in Rongxian County, Zigong City.

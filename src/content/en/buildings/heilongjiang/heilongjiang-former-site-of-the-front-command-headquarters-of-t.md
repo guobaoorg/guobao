@@ -31,7 +31,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Front Command Headquarters of the Northeast Democratic United Army is located at 45.3726 N, 126.3080 E in Shuangcheng City, Harbin City, Heilongjiang Province. Former Site of the Front Command Headquarters of the Northeast Democratic United Army is associated with Red Tourism in Shuangcheng City. Former Site of the Front Command Headquarters of the Northeast Democratic United Army joined the national list in 2013 near Harbin City.
+Former Site of the Front Command Headquarters of the Northeast Democratic United Army is a 1946 landmark in Shuangcheng City, Harbin City, Heilongjiang Province. Former Site of the Front Command Headquarters of the Northeast Democratic United Army is associated with Red Tourism in Shuangcheng City. Former Site of the Front Command Headquarters of the Northeast Democratic United Army joined the national list in 2013 near Harbin City.
 
 ## History
 Former Site of the Front Command Headquarters of the Northeast Democratic United Army reflects 1946 life in Shuangcheng City.

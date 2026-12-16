@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Guangtang Temple Pagoda stands at 35.1425 N, 114.1993 E in Yanjin County, Xinxiang City. Guangtang Temple Pagoda belongs to the Song building group of Yanjin County. Guangtang Temple Pagoda joined the national list in 2013 near Xinxiang City. Guangtang Temple Pagoda lies within Henan Province at 35.1425 N, 114.1993 E.
+Guangtang Temple Pagoda belongs to the Song building group of Yanjin County. Guangtang Temple Pagoda is part of Dense-eave Style heritage in Xinxiang City. Guangtang Temple Pagoda joined the national list in 2013 near Xinxiang City. Guangtang Temple Pagoda belongs to the Song building heritage of Henan Province.
 
 ## History
 Records in Xinxiang City document Guangtang Temple Pagoda and Yanjin County history. Local records place Guangtang Temple Pagoda within Yanjin County history. Records for Guangtang Temple Pagoda place it in Yanjin County, Xinxiang City.
 
 ## Architecture
-Guangtang Temple Pagoda in Yanjin County shows building form from the Song era.
+Guangtang Temple Pagoda in Yanjin County shows building form from the Song era. Guangtang Temple Pagoda is recorded as Song building in Yanjin County.
 
 ## Features
 Guangtang Temple Pagoda gives Yanjin County a Song reference within Xinxiang City. Protecting Guangtang Temple Pagoda shapes Yanjin County and Xinxiang City.

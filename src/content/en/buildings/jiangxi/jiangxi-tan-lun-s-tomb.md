@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Tan Lun's Tomb is located at 27.5494 N, 116.2173 E in Yihuang County, Fuzhou City, Jiangxi Province. Tan Lun's Tomb is part of Ancient Tomb heritage in Fuzhou City. Tan Lun's Tomb joined the national list in 2013 near Fuzhou City. Tan Lun's Tomb and Fuzhou City heritage groups share Ancient Tomb links.
+Tan Lun's Tomb is a Ming tomb in Yihuang County, Fuzhou City, Jiangxi Province. Tan Lun's Tomb is part of Ancient Tomb heritage in Fuzhou City. Tan Lun's Tomb joined the national list in 2013 near Fuzhou City. Tan Lun's Tomb and Fuzhou City heritage groups share Ancient Tomb links.
 
 ## History
-Records in Fuzhou City document Tan Lun's Tomb and Yihuang County history. Tan Lun's Tomb shaped the Yihuang County landscape across the Ming era.
+Records in Fuzhou City document Tan Lun's Tomb and Yihuang County history. Tan Lun's Tomb shaped the Yihuang County landscape across the Ming era. Tan Lun's Tomb remains a tomb landmark in Yihuang County, Fuzhou City.
 
 ## Architecture
-At 27.5494 N, 116.2173 E, Tan Lun's Tomb shows tomb form. Tan Lun's Tomb reflects Ming craft in Fuzhou City and Yihuang County.
+Tan Lun's Tomb shows Ming tomb form in Yihuang County. Tan Lun's Tomb reflects Ming craft in Fuzhou City and Yihuang County.
 
 ## Features
 Tan Lun's Tomb stands as a Ming tomb in Fuzhou City. Protecting Tan Lun's Tomb shapes Yihuang County and Fuzhou City.

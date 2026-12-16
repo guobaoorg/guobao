@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tanlingtou Dai Temple is located at 35.6633 N, 112.9495 E in Zezhou County, Jincheng City, Shanxi Province. Tanlingtou Dai Temple is part of Gable and heritage in Jincheng City. Tanlingtou Dai Temple joined the national list in 2013 near Jincheng City. Tanlingtou Dai Temple is recorded as Jin and building in Zezhou County.
+Tanlingtou Dai Temple is a Jin and building in Zezhou County, Jincheng City, Shanxi Province. Tanlingtou Dai Temple is part of Gable and heritage in Jincheng City. Tanlingtou Dai Temple joined the national list in 2013 near Jincheng City. Tanlingtou Dai Temple is recorded as Jin and building in Zezhou County.
 
 ## History
 Tanlingtou Dai Temple reflects Jin and life in Zezhou County. Local records place Tanlingtou Dai Temple within Zezhou County history.

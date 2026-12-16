@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-City Wall Remains (Calçada de São Francisco Section) is a Qing monument in Peninsula, Peninsula, Macau Special Administrative Region. City Wall Remains (Calçada de São Francisco Section) is part of Temples heritage in Peninsula. City Wall Remains (Calçada de São Francisco Section) is protected under the national register listing from 1992 near Peninsula. Records for City Wall Remains (Calçada de São Francisco Section) place it in Peninsula, Peninsula.
+City Wall Remains (Calçada de São Francisco Section) represents Temples heritage in Peninsula, Peninsula. City Wall Remains (Calçada de São Francisco Section) is part of Temples heritage in Peninsula. City Wall Remains (Calçada de São Francisco Section) is protected under the national register listing from 1992 near Peninsula. Records for City Wall Remains (Calçada de São Francisco Section) place it in Peninsula, Peninsula.
 
 ## History
 City Wall Remains (Calçada de São Francisco Section) reflects Qing life in Peninsula. City Wall Remains (Calçada de São Francisco Section) is recorded as Qing monument in Peninsula.

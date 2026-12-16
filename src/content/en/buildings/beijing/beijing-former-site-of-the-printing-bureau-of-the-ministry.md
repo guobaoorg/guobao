@@ -30,7 +30,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Printing Bureau of the Ministry of Finance of the Nationalist Government is a Republic landmark in Fengtai District, Beijing City, Beijing City. Former Site of the Printing Bureau of the Ministry of Finance of the Nationalist Government belongs to the Republic landmark group of Fengtai District. Former Site of the Printing Bureau of the Ministry of Finance of the Nationalist Government joined the national list in 2006 near Beijing City.
+Former Site of the Printing Bureau of the Ministry of Finance of the Nationalist Government represents Industrial Heritage heritage in Fengtai District, Beijing City. Former Site of the Printing Bureau of the Ministry of Finance of the Nationalist Government belongs to the Republic landmark group of Fengtai District. Former Site of the Printing Bureau of the Ministry of Finance of the Nationalist Government joined the national list in 2006 near Beijing City.
 
 ## History
 Former Site of the Printing Bureau of the Ministry of Finance of the Nationalist Government has Republic origins in Beijing City.

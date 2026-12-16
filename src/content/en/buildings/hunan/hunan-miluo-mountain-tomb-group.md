@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Miluo Mountain Tomb Group is located at 28.8099 N, 113.0614 E in Miluo City, Yueyang City, Hunan Province. Miluo Mountain Tomb Group is associated with Tomb Cluster in Miluo City. Miluo Mountain Tomb Group joined the national list in 2019 near Yueyang City. Miluo Mountain Tomb Group carries Tomb Cluster heritage in Miluo City, Yueyang City.
+Miluo Mountain Tomb Group is a Warring-States tomb in Miluo City, Yueyang City, Hunan Province. Miluo Mountain Tomb Group is associated with Tomb Cluster in Miluo City. Miluo Mountain Tomb Group joined the national list in 2019 near Yueyang City. Miluo Mountain Tomb Group carries Tomb Cluster heritage in Miluo City, Yueyang City.
 
 ## History
 Records in Yueyang City document Miluo Mountain Tomb Group and Miluo City history. Miluo Mountain Tomb Group is recorded as Warring-States tomb in Miluo City.

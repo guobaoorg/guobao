@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Liuzhong Ancient City Site is a Tang-Qing site in Shanshan County, Turpan Region, Xinjiang Uygur Autonomous Region. Liuzhong Ancient City Site is part of Rammed Earth heritage in Turpan Region. Liuzhong Ancient City Site joined the national list in 2013 near Turpan Region. Liuzhong Ancient City Site is recorded as Tang-Qing site in Shanshan County.
+Liuzhong Ancient City Site represents Rammed Earth heritage in Shanshan County, Turpan Region. Liuzhong Ancient City Site is part of Rammed Earth heritage in Turpan Region. Liuzhong Ancient City Site joined the national list in 2013 near Turpan Region. Liuzhong Ancient City Site is recorded as Tang-Qing site in Shanshan County.
 
 ## History
 Archives in Turpan Region link Liuzhong Ancient City Site to Shanshan County. Liuzhong Ancient City Site grew alongside Turpan Region and Shanshan County. Liuzhong Ancient City Site reflects Tang-Qing building practice in Shanshan County.

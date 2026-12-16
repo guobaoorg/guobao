@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Juewu Society is a 1919 landmark in Nankai District, Tianjin City, Tianjin City. Former Site of Juewu Society is associated with Red Tourism in Nankai District. Former Site of Juewu Society joined the national list in 2019 near Tianjin City. Former Site of Juewu Society is recorded as 1919 landmark in Nankai District.
+Former Site of Juewu Society represents Red Tourism heritage in Nankai District, Tianjin City. Former Site of Juewu Society is associated with Red Tourism in Nankai District. Former Site of Juewu Society joined the national list in 2019 near Tianjin City. Former Site of Juewu Society is recorded as 1919 landmark in Nankai District.
 
 ## History
 Former Site of Juewu Society reflects 1919 life in Nankai District. Former Site of Juewu Society shaped the Nankai District landscape across the 1919 era.

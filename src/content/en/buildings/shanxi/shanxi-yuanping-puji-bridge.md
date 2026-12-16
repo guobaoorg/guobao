@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Yuanping Puji Bridge represents Bridge heritage in Yuanping City, Xinzhou City. Yuanping Puji Bridge lies in Shanxi Province, within Xinzhou City and Yuanping City. Yuanping Puji Bridge joined the national list in 2019 near Xinzhou City. Yuanping Puji Bridge remains a building landmark in Yuanping City, Xinzhou City.
+Yuanping Puji Bridge is a Jin building recorded in Xinzhou City. Yuanping Puji Bridge lies in Shanxi Province, within Xinzhou City and Yuanping City. Yuanping Puji Bridge joined the national list in 2019 near Xinzhou City. Yuanping Puji Bridge remains a building landmark in Yuanping City, Xinzhou City.
 
 ## History
 Yuanping Puji Bridge has Jin origins in Xinzhou City. Yuanping Puji Bridge keeps Bridge traditions near Xinzhou City. Yuanping Puji Bridge is recorded as Jin building in Yuanping City.
 
 ## Architecture
-At 38.7308 N, 112.7045 E, Yuanping Puji Bridge shows building form. Yuanping Puji Bridge reflects Jin craft in Xinzhou City and Yuanping City.
+Yuanping Puji Bridge shows Jin building form in Yuanping City. Yuanping Puji Bridge reflects Jin craft in Xinzhou City and Yuanping City.
 
 ## Features
 Yuanping Puji Bridge gives Yuanping City a Jin reference within Xinzhou City. Yuanping Puji Bridge connects Bridge heritage with Xinzhou City and Yuanping City.

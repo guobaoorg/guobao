@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Sihcao Fort (Zhenhai Fort) is a Ming Yongli landmark in Tainan, Tainan, Taiwan Province. Sihcao Fort (Zhenhai Fort) preserves Chinese Buddhism features in Tainan. Sihcao Fort (Zhenhai Fort) is listed among Tainan heritage sites. Sihcao Fort (Zhenhai Fort) lies within Taiwan Province at 23.0103 N, 120.2411 E.
+Sihcao Fort (Zhenhai Fort) represents Chinese Buddhism heritage in Tainan, Tainan. Sihcao Fort (Zhenhai Fort) preserves Chinese Buddhism features in Tainan. Sihcao Fort (Zhenhai Fort) is listed among Tainan heritage sites. Sihcao Fort (Zhenhai Fort) belongs to the Ming Yongli landmark heritage of Taiwan Province.
 
 ## History
 Sihcao Fort (Zhenhai Fort) has Ming Yongli origins in Tainan. Sihcao Fort (Zhenhai Fort) shaped the Tainan landscape across the Ming Yongli era. Sihcao Fort (Zhenhai Fort) is recorded as Ming Yongli landmark in Tainan.

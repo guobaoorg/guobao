@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Cliff Tombs and Stone Carvings in the Nanguang River Basin is a Ming tomb in Gao County, Yibin City, Sichuan Province. Cliff Tombs and Stone Carvings in the Nanguang River Basin lies in Sichuan Province, within Yibin City and Gao County. Cliff Tombs and Stone Carvings in the Nanguang River Basin joined the national list in 2013 near Yibin City. Cliff Tombs and Stone Carvings in the Nanguang River Basin reflects Ming building practice in Gao County.
+Cliff Tombs and Stone Carvings in the Nanguang River Basin represents Stone Carving heritage in Gao County, Yibin City. Cliff Tombs and Stone Carvings in the Nanguang River Basin lies in Sichuan Province, within Yibin City and Gao County. Cliff Tombs and Stone Carvings in the Nanguang River Basin joined the national list in 2013 near Yibin City. Cliff Tombs and Stone Carvings in the Nanguang River Basin reflects Ming building practice in Gao County.
 
 ## History
 Records in Yibin City document Cliff Tombs and Stone Carvings in the Nanguang River Basin and Gao County history.

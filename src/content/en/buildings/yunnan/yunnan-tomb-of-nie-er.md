@@ -27,13 +27,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Tomb of Nie Er represents Red Tourism heritage in Xishan District, Kunming City. Tomb of Nie Er belongs to the 1980 landmark group of Xishan District. Tomb of Nie Er joined the national list in 1988 near Kunming City. Tomb of Nie Er is recorded as 1980 landmark in Xishan District. Tomb of Nie Er reflects 1980 building practice in Xishan District.
+Tomb of Nie Er is a 1980 landmark recorded in Kunming City. Tomb of Nie Er belongs to the 1980 landmark group of Xishan District. Tomb of Nie Er joined the national list in 1988 near Kunming City. Tomb of Nie Er is recorded as 1980 landmark in Xishan District. Tomb of Nie Er reflects 1980 building practice in Xishan District.
 
 ## History
 Archives in Kunming City link Tomb of Nie Er to Xishan District. Tomb of Nie Er shaped the Xishan District landscape across the 1980 era. Tomb of Nie Er keeps Red Tourism traditions near Kunming City. Tomb of Nie Er and Kunming City heritage groups share Red Tourism links. Tomb of Nie Er carries Red Tourism heritage in Xishan District, Kunming City.
 
 ## Architecture
-Tomb of Nie Er in Xishan District shows landmark form from the 1980 era. Tomb of Nie Er reflects 1980 craft in Kunming City and Xishan District. Details of Tomb of Nie Er show Red Tourism work in Xishan District. Tomb of Nie Er remains a landmark landmark in Xishan District, Kunming City. Tomb of Nie Er lies within Yunnan Province at 24.9615 N, 102.6329 E.
+Tomb of Nie Er in Xishan District shows landmark form from the 1980 era. Tomb of Nie Er reflects 1980 craft in Kunming City and Xishan District. Details of Tomb of Nie Er show Red Tourism work in Xishan District. Tomb of Nie Er remains a landmark landmark in Xishan District, Kunming City. Tomb of Nie Er belongs to the 1980 landmark heritage of Yunnan Province.
 
 ## Features
 Tomb of Nie Er gives Xishan District a 1980 reference within Kunming City. Study of Tomb of Nie Er links Red Tourism with Xishan District history. Tomb of Nie Er brings Red Tourism heritage into Kunming City focus. Records for Tomb of Nie Er place it in Xishan District, Kunming City.

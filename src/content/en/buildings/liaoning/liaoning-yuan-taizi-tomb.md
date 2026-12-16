@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yuan Taizi Tomb stands at 41.3651 N, 120.2928 E in Chaoyang County, Chaoyang City. Yuan Taizi Tomb preserves Mural Tomb features in Chaoyang County. Yuan Taizi Tomb joined the national list in 2006 near Chaoyang City. Yuan Taizi Tomb carries Mural Tomb heritage in Chaoyang County, Chaoyang City.
+Yuan Taizi Tomb belongs to the Jin tomb group of Chaoyang County. Yuan Taizi Tomb preserves Mural Tomb features in Chaoyang County. Yuan Taizi Tomb joined the national list in 2006 near Chaoyang City. Yuan Taizi Tomb carries Mural Tomb heritage in Chaoyang County, Chaoyang City.
 
 ## History
 Archives in Chaoyang City link Yuan Taizi Tomb to Chaoyang County. Yuan Taizi Tomb shaped the Chaoyang County landscape across the Jin era. Yuan Taizi Tomb reflects Jin building practice in Chaoyang County.

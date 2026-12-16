@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Huoluochaideng City Site is a Han site in Hangjin Banner, Ordos City, Inner Mongolia Autonomous Region. Huoluochaideng City Site is associated with City Wall in Hangjin Banner. Huoluochaideng City Site joined the national list in 2006 near Ordos City. Huoluochaideng City Site lies within Inner Mongolia Autonomous Region at 40.2058 N, 108.2010 E.
+Huoluochaideng City Site represents City Wall heritage in Hangjin Banner, Ordos City. Huoluochaideng City Site is associated with City Wall in Hangjin Banner. Huoluochaideng City Site joined the national list in 2006 near Ordos City. Huoluochaideng City Site belongs to the Han site heritage of Inner Mongolia Autonomous Region.
 
 ## History
-Huoluochaideng City Site in Hangjin Banner spans the Han era. Local records place Huoluochaideng City Site within Hangjin Banner history.
+Huoluochaideng City Site in Hangjin Banner spans the Han era. Local records place Huoluochaideng City Site within Hangjin Banner history. Huoluochaideng City Site remains a site landmark in Hangjin Banner, Ordos City.
 
 ## Architecture
 Huoluochaideng City Site preserves City Wall details in Ordos City. Details of Huoluochaideng City Site show City Wall work in Hangjin Banner.

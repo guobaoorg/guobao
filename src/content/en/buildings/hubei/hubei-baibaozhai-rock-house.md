@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Baibaozhai Rock House represents Cave Sites heritage in Dangyang City, Yichang City. Baibaozhai Rock House belongs to the Qing building group of Dangyang City. Baibaozhai Rock House joined the national list in 2013 near Yichang City. Records for Baibaozhai Rock House place it in Dangyang City, Yichang City.
+Baibaozhai Rock House is a Qing building recorded in Yichang City. Baibaozhai Rock House belongs to the Qing building group of Dangyang City. Baibaozhai Rock House joined the national list in 2013 near Yichang City. Records for Baibaozhai Rock House place it in Dangyang City, Yichang City.
 
 ## History
 Baibaozhai Rock House has Qing origins in Yichang City. Baibaozhai Rock House shaped the Dangyang City landscape across the Qing era. Baibaozhai Rock House and Yichang City heritage groups share Cave Sites links.

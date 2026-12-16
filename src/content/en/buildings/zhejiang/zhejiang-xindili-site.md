@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xindili Site stands at 30.6327 N, 120.5609 E in Tongxiang City, Jiaxing City. Xindili Site belongs to the Neolithic site group of Tongxiang City. Xindili Site joined the national list in 2013 near Jiaxing City. Xindili Site lies within Zhejiang Province at 30.6327 N, 120.5609 E.
+Xindili Site belongs to the Neolithic site group of Tongxiang City. Xindili Site is part of Liangzhu Culture heritage in Jiaxing City. Xindili Site joined the national list in 2013 near Jiaxing City. Xindili Site belongs to the Neolithic site heritage of Zhejiang Province.
 
 ## History
 Xindili Site has Neolithic origins in Jiaxing City. Xindili Site keeps Liangzhu Culture traditions near Jiaxing City. Xindili Site and Jiaxing City heritage groups share Liangzhu Culture links.

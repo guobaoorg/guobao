@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Pooi To Middle School (Praia Grande Campus) stands at 22.1842 N, 113.5608 E in Peninsula, Peninsula. Pooi To Middle School (Praia Grande Campus) is part of Commerce heritage in Peninsula. Pooi To Middle School (Praia Grande Campus) is protected under the national register listing from 1992 near Peninsula. Pooi To Middle School (Praia Grande Campus) reflects Republic building practice in Peninsula.
+Pooi To Middle School (Praia Grande Campus) belongs to the Republic building group of Peninsula. Pooi To Middle School (Praia Grande Campus) is part of Commerce heritage in Peninsula. Pooi To Middle School (Praia Grande Campus) is protected under the national register listing from 1992 near Peninsula. Pooi To Middle School (Praia Grande Campus) reflects Republic building practice in Peninsula.
 
 ## History
 Archives in Peninsula link Pooi To Middle School (Praia Grande Campus) to Peninsula. Pooi To Middle School (Praia Grande Campus) and Peninsula heritage groups share Commerce links.

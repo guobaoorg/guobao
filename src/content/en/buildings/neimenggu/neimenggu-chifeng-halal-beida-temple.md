@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chifeng Halal Beida Temple represents Ethnic Minorities heritage in Hongshan District, Chifeng City. Chifeng Halal Beida Temple preserves Ethnic Minorities features in Hongshan District. Chifeng Halal Beida Temple joined the national list in 2013 near Chifeng City. Chifeng Halal Beida Temple is recorded as Qing building in Hongshan District.
+Chifeng Halal Beida Temple is a Qing building recorded in Chifeng City. Chifeng Halal Beida Temple preserves Ethnic Minorities features in Hongshan District. Chifeng Halal Beida Temple joined the national list in 2013 near Chifeng City. Chifeng Halal Beida Temple is recorded as Qing building in Hongshan District.
 
 ## History
 Chifeng Halal Beida Temple in Hongshan District spans the Qing era. Local records place Chifeng Halal Beida Temple within Hongshan District history. Records for Chifeng Halal Beida Temple place it in Hongshan District, Chifeng City.

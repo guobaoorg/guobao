@@ -30,7 +30,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the First Expanded Conference of the Central Bureau of the Communist Party of China Soviet Area in Huangpi is located at 26.6939 N, 115.8497 E in Ningdu County, Ganzhou City, Jiangxi Province. Former Site of the First Expanded Conference of the Central Bureau of the Communist Party of China Soviet Area in Huangpi is part of Conference Sites heritage in Ganzhou City. Former Site of the First Expanded Conference of the Central Bureau of the Communist Party of China Soviet Area in Huangpi joined the national list in 2019 near Ganzhou City.
+Former Site of the First Expanded Conference of the Central Bureau of the Communist Party of China Soviet Area in Huangpi is a 1931 landmark in Ningdu County, Ganzhou City, Jiangxi Province. Former Site of the First Expanded Conference of the Central Bureau of the Communist Party of China Soviet Area in Huangpi is part of Conference Sites heritage in Ganzhou City. Former Site of the First Expanded Conference of the Central Bureau of the Communist Party of China Soviet Area in Huangpi joined the national list in 2019 near Ganzhou City.
 
 ## History
 Former Site of the First Expanded Conference of the Central Bureau of the Communist Party of China Soviet Area in Huangpi reflects 1931 life in Ningdu County.

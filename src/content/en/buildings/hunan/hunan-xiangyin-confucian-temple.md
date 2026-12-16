@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiangyin Confucian Temple stands at 28.6925 N, 112.9040 E in Xiangyin County, Yueyang City. Xiangyin Confucian Temple is associated with Altar in Xiangyin County. Xiangyin Confucian Temple joined the national list in 2013 near Yueyang City. Xiangyin Confucian Temple and Yueyang City heritage groups share Altar links.
+Xiangyin Confucian Temple belongs to the Qing building group of Xiangyin County. Xiangyin Confucian Temple is associated with Altar in Xiangyin County. Xiangyin Confucian Temple joined the national list in 2013 near Yueyang City. Xiangyin Confucian Temple and Yueyang City heritage groups share Altar links.
 
 ## History
-Records in Yueyang City document Xiangyin Confucian Temple and Xiangyin County history. Xiangyin Confucian Temple shaped the Xiangyin County landscape across the Qing era. Xiangyin Confucian Temple lies within Hunan Province at 28.6925 N, 112.9040 E.
+Records in Yueyang City document Xiangyin Confucian Temple and Xiangyin County history. Xiangyin Confucian Temple shaped the Xiangyin County landscape across the Qing era. Xiangyin Confucian Temple belongs to the Qing building heritage of Hunan Province.
 
 ## Architecture
 Xiangyin Confucian Temple retains Altar features near Xiangyin County. Xiangyin Confucian Temple sits in Xiangyin County with Altar features.

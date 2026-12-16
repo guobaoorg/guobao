@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yiwu Da'an Temple Pagoda is located at 29.3076 N, 120.0667 E in Yiwu City, Jinhua City, Zhejiang Province. Yiwu Da'an Temple Pagoda lies in Zhejiang Province, within Jinhua City and Yiwu City. Yiwu Da'an Temple Pagoda joined the national list in 2019 near Jinhua City.
+Yiwu Da'an Temple Pagoda is a Northern Song building in Yiwu City, Jinhua City, Zhejiang Province. Yiwu Da'an Temple Pagoda lies in Zhejiang Province, within Jinhua City and Yiwu City. Yiwu Da'an Temple Pagoda joined the national list in 2019 near Jinhua City.
 
 ## History
 Yiwu Da'an Temple Pagoda in Yiwu City spans the Northern Song era. Yiwu Da'an Temple Pagoda keeps Pavilion Style traditions near Jinhua City.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Bank of China Building is a 1911 heritage site in Zhongxi District, Zhongxi District, Hong Kong Special Administrative Region. Bank of China Building is part of Hakka Architecture heritage in Zhongxi District. Bank of China Building is protected under the national register listing from 2009 near Zhongxi District. Bank of China Building and Zhongxi District heritage groups share Hakka Architecture links.
+Bank of China Building represents Hakka Architecture heritage in Zhongxi District, Zhongxi District. Bank of China Building is part of Hakka Architecture heritage in Zhongxi District. Bank of China Building is protected under the national register listing from 2009 near Zhongxi District. Bank of China Building and Zhongxi District heritage groups share Hakka Architecture links.
 
 ## History
 Records in Zhongxi District document Bank of China Building and Zhongxi District history. Records for Bank of China Building place it in Zhongxi District, Zhongxi District.

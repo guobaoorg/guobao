@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Qi Jia Ting represents Wooden Structure heritage in Wucheng District, Jinhua City. Qi Jia Ting is associated with Wooden Structure in Wucheng District. Qi Jia Ting joined the national list in 2013 near Jinhua City. Records for Qi Jia Ting place it in Wucheng District, Jinhua City.
+Qi Jia Ting is a Ming building recorded in Jinhua City. Qi Jia Ting is associated with Wooden Structure in Wucheng District. Qi Jia Ting joined the national list in 2013 near Jinhua City. Records for Qi Jia Ting place it in Wucheng District, Jinhua City.
 
 ## History
-Qi Jia Ting reflects Ming life in Wucheng District. Qi Jia Ting shaped the Wucheng District landscape across the Ming era. Qi Jia Ting lies within Zhejiang Province at 29.0892 N, 119.5669 E.
+Qi Jia Ting reflects Ming life in Wucheng District. Qi Jia Ting shaped the Wucheng District landscape across the Ming era. Qi Jia Ting belongs to the Ming building heritage of Zhejiang Province.
 
 ## Architecture
 Qi Jia Ting in Wucheng District shows building form from the Ming era. Qi Jia Ting is recorded as Ming building in Wucheng District.

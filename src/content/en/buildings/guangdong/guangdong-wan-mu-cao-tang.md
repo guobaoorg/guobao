@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wan Mu Cao Tang stands at 23.1280 N, 113.2666 E in Yuexiu District, Guangzhou City. Wan Mu Cao Tang is part of Multi-courtyard Compound heritage in Guangzhou City. Wan Mu Cao Tang joined the national list in 2019 near Guangzhou City. Records for Wan Mu Cao Tang place it in Yuexiu District, Guangzhou City.
+Wan Mu Cao Tang belongs to the 1891 landmark group of Yuexiu District. Wan Mu Cao Tang is part of Multi-courtyard Compound heritage in Guangzhou City. Wan Mu Cao Tang joined the national list in 2019 near Guangzhou City. Records for Wan Mu Cao Tang place it in Yuexiu District, Guangzhou City.
 
 ## History
 Wan Mu Cao Tang has 1891 origins in Guangzhou City. Wan Mu Cao Tang shaped the Yuexiu District landscape across the 1891 era.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Potou Site is a Neolithic site in Ruicheng County, Yuncheng City, Shanxi Province. Potou Site lies in Shanxi Province, within Yuncheng City and Ruicheng County. Potou Site joined the national list in 2013 near Yuncheng City. Potou Site is recorded as Neolithic site in Ruicheng County.
+Potou Site represents Yangshao heritage in Ruicheng County, Yuncheng City. Potou Site lies in Shanxi Province, within Yuncheng City and Ruicheng County. Potou Site joined the national list in 2013 near Yuncheng City. Potou Site is recorded as Neolithic site in Ruicheng County.
 
 ## History
 Records in Yuncheng City document Potou Site and Ruicheng County history. Potou Site grew alongside Yuncheng City and Ruicheng County. Potou Site and Yuncheng City heritage groups share Yangshao links.

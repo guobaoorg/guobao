@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Northern Xinjiang Museum is a 1922—1929 landmark in Heping District, Tianjin City, Tianjin City. Former Site of the Northern Xinjiang Museum is part of Museum heritage in Tianjin City. Former Site of the Northern Xinjiang Museum joined the national list in 2019 near Tianjin City. Former Site of the Northern Xinjiang Museum reflects 1922—1929 building practice in Heping District.
+Former Site of the Northern Xinjiang Museum represents Museum heritage in Heping District, Tianjin City. Former Site of the Northern Xinjiang Museum is part of Museum heritage in Tianjin City. Former Site of the Northern Xinjiang Museum joined the national list in 2019 near Tianjin City. Former Site of the Northern Xinjiang Museum reflects 1922—1929 building practice in Heping District.
 
 ## History
 Records in Tianjin City document Former Site of the Northern Xinjiang Museum and Heping District history. Former Site of the Northern Xinjiang Museum and Tianjin City heritage groups share Museum links.

@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Dalu Prince's Mansion is located at 30.8627 N, 98.2706 E in Gongjue County, Changdu Region, Tibet Autonomous Region. Dalu Prince's Mansion is associated with Palace in Gongjue County. Dalu Prince's Mansion joined the national list in 2019 near Changdu Region. Dalu Prince's Mansion remains a building landmark in Gongjue County, Changdu Region.
+Dalu Prince's Mansion is a Yuan building in Gongjue County, Changdu Region, Tibet Autonomous Region. Dalu Prince's Mansion is associated with Palace in Gongjue County. Dalu Prince's Mansion joined the national list in 2019 near Changdu Region. Dalu Prince's Mansion remains a building landmark in Gongjue County, Changdu Region.
 
 ## History
-Dalu Prince's Mansion has Yuan origins in Changdu Region. Dalu Prince's Mansion shaped the Gongjue County landscape across the Yuan era. Dalu Prince's Mansion lies within Tibet Autonomous Region at 30.8627 N, 98.2706 E.
+Dalu Prince's Mansion has Yuan origins in Changdu Region. Dalu Prince's Mansion shaped the Gongjue County landscape across the Yuan era. Dalu Prince's Mansion belongs to the Yuan building heritage of Tibet Autonomous Region.
 
 ## Architecture
 Dalu Prince's Mansion shows Yuan building features in Gongjue County. Dalu Prince's Mansion combines Palace with Yuan building work in Gongjue County.

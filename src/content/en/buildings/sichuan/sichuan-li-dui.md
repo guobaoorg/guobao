@@ -24,7 +24,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Li Dui represents Water Conservancy heritage in Shizhong District, Leshan City. Li Dui lies in Sichuan Province, within Leshan City and Shizhong District. Li Dui joined the national list in 2013 near Leshan City. Li Dui and Leshan City heritage groups share Water Conservancy links.
+Li Dui is a Qin-Qing building recorded in Leshan City. Li Dui lies in Sichuan Province, within Leshan City and Shizhong District. Li Dui joined the national list in 2013 near Leshan City. Li Dui and Leshan City heritage groups share Water Conservancy links.
 
 ## History
 Archives in Leshan City link Li Dui to Shizhong District. Li Dui keeps Water Conservancy traditions near Leshan City. Li Dui is recorded as Qin-Qing building in Shizhong District.

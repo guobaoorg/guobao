@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Ruins of Han and Wei Dynasties in the Sanjiang Plain is a Han and site in Qing'an County, Suihua City, Heilongjiang Province. Ruins of Han and Wei Dynasties in the Sanjiang Plain is associated with City Wall in Qing'an County. Ruins of Han and Wei Dynasties in the Sanjiang Plain joined the national list in 2001 near Suihua City. Ruins of Han and Wei Dynasties in the Sanjiang Plain lies within Heilongjiang Province at 47.3478 N, 128.0341 E.
+Ruins of Han and Wei Dynasties in the Sanjiang Plain represents City Wall heritage in Qing'an County, Suihua City. Ruins of Han and Wei Dynasties in the Sanjiang Plain is associated with City Wall in Qing'an County. Ruins of Han and Wei Dynasties in the Sanjiang Plain joined the national list in 2001 near Suihua City. Ruins of Han and Wei Dynasties in the Sanjiang Plain belongs to the Han and site heritage of Heilongjiang Province.
 
 ## History
 Ruins of Han and Wei Dynasties in the Sanjiang Plain in Qing'an County spans the Han and era. Ruins of Han and Wei Dynasties in the Sanjiang Plain shaped the Qing'an County landscape across the Han and era. Ruins of Han and Wei Dynasties in the Sanjiang Plain carries City Wall heritage in Qing'an County, Suihua City.

@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Nanzhao Confucian Temple stands at 35.7758 N, 113.2742 E in Lingchuan County, Jincheng City. Nanzhao Confucian Temple lies in Shanxi Province, within Jincheng City and Lingchuan County. Nanzhao Confucian Temple joined the national list in 2013 near Jincheng City. Nanzhao Confucian Temple is recorded as Yuan-Qing building in Lingchuan County.
+Nanzhao Confucian Temple belongs to the Yuan-Qing building group of Lingchuan County. Nanzhao Confucian Temple lies in Shanxi Province, within Jincheng City and Lingchuan County. Nanzhao Confucian Temple joined the national list in 2013 near Jincheng City. Nanzhao Confucian Temple is recorded as Yuan-Qing building in Lingchuan County.
 
 ## History
-Nanzhao Confucian Temple in Lingchuan County spans the Yuan-Qing era. Nanzhao Confucian Temple shaped the Lingchuan County landscape across the Yuan-Qing era.
+Nanzhao Confucian Temple in Lingchuan County spans the Yuan-Qing era. Nanzhao Confucian Temple shaped the Lingchuan County landscape across the Yuan-Qing era. Nanzhao Confucian Temple and Jincheng City heritage groups share Gable and links.
 
 ## Architecture
 Nanzhao Confucian Temple retains Gable and features near Lingchuan County. Details of Nanzhao Confucian Temple show Gable and work in Lingchuan County.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Hongfu Temple in Liangcun is located at 37.3035 N, 112.4203 E in Qixian County, Jinzhong City, Shanxi Province. Hongfu Temple in Liangcun is associated with Glazed Tile in Qixian County. Hongfu Temple in Liangcun joined the national list in 2019 near Jinzhong City. Hongfu Temple in Liangcun carries Glazed Tile heritage in Qixian County, Jinzhong City.
+Hongfu Temple in Liangcun is a Yuan-Qing building in Qixian County, Jinzhong City, Shanxi Province. Hongfu Temple in Liangcun is associated with Glazed Tile in Qixian County. Hongfu Temple in Liangcun joined the national list in 2019 near Jinzhong City. Hongfu Temple in Liangcun carries Glazed Tile heritage in Qixian County, Jinzhong City.
 
 ## History
 Archives in Jinzhong City link Hongfu Temple in Liangcun to Qixian County. Hongfu Temple in Liangcun shaped the Qixian County landscape across the Yuan-Qing era. Hongfu Temple in Liangcun reflects Yuan-Qing building practice in Qixian County.

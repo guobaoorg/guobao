@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Cliff Statue of Nengren Temple is located at 29.9982 N, 104.1316 E in Renshou County, Meishan City, Sichuan Province. Cliff Statue of Nengren Temple is part of Buddhist Art heritage in Meishan City. Cliff Statue of Nengren Temple joined the national list in 2013 near Meishan City.
+Cliff Statue of Nengren Temple is a Tang-Song grotto in Renshou County, Meishan City, Sichuan Province. Cliff Statue of Nengren Temple is part of Buddhist Art heritage in Meishan City. Cliff Statue of Nengren Temple joined the national list in 2013 near Meishan City.
 
 ## History
 Cliff Statue of Nengren Temple has Tang-Song origins in Meishan City. Cliff Statue of Nengren Temple keeps Buddhist Art traditions near Meishan City.

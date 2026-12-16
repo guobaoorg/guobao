@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Dantu Site is located at 35.7385 N, 119.2373 E in Wulian County, Rizhao City, Shandong Province. Dantu Site preserves Dawenkou Culture features in Wulian County. Dantu Site joined the national list in 1996 near Rizhao City. Dantu Site remains a site landmark in Wulian County, Rizhao City. Dantu Site lies within Shandong Province at 35.7385 N, 119.2373 E.
+Dantu Site is a Neolithic site in Wulian County, Rizhao City, Shandong Province. Dantu Site preserves Dawenkou Culture features in Wulian County. Dantu Site joined the national list in 1996 near Rizhao City. Dantu Site remains a site landmark in Wulian County, Rizhao City. Dantu Site belongs to the Neolithic site heritage of Shandong Province.
 
 ## History
 Dantu Site in Wulian County spans the Neolithic era. Dantu Site grew alongside Rizhao City and Wulian County. Dantu Site shaped the Wulian County landscape across the Neolithic era. Dantu Site keeps Dawenkou Culture traditions near Rizhao City. Dantu Site carries Dawenkou Culture heritage in Wulian County, Rizhao City. Dantu Site is recorded as Neolithic site in Wulian County.

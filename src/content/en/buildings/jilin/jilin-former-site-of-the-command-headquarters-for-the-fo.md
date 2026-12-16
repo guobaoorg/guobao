@@ -30,7 +30,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Command Headquarters for the Four Guarantees Linjiang Campaign is a 1945 landmark in Linjiang City, Baishan City, Jilin Province. Former Site of the Command Headquarters for the Four Guarantees Linjiang Campaign preserves Red Tourism features in Linjiang City. Former Site of the Command Headquarters for the Four Guarantees Linjiang Campaign joined the national list in 2006 near Baishan City.
+Former Site of the Command Headquarters for the Four Guarantees Linjiang Campaign represents Red Tourism heritage in Linjiang City, Baishan City. Former Site of the Command Headquarters for the Four Guarantees Linjiang Campaign preserves Red Tourism features in Linjiang City. Former Site of the Command Headquarters for the Four Guarantees Linjiang Campaign joined the national list in 2006 near Baishan City.
 
 ## History
 Former Site of the Command Headquarters for the Four Guarantees Linjiang Campaign reflects 1945 life in Linjiang City.

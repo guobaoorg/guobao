@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dalang Ancient City Site represents Rammed Earth heritage in Hepu County, Beihai City. Dalang Ancient City Site belongs to the Han site group of Hepu County. Dalang Ancient City Site joined the national list in 2013 near Beihai City. Dalang Ancient City Site and Beihai City heritage groups share Rammed Earth links.
+Dalang Ancient City Site is a Han site recorded in Beihai City. Dalang Ancient City Site belongs to the Han site group of Hepu County. Dalang Ancient City Site joined the national list in 2013 near Beihai City. Dalang Ancient City Site and Beihai City heritage groups share Rammed Earth links.
 
 ## History
 Records in Beihai City document Dalang Ancient City Site and Hepu County history. Dalang Ancient City Site remains a site landmark in Hepu County, Beihai City.

@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Jizhou Kiln Site is a Song and site in Ji'an County, Ji'an City, Jiangxi Province. Jizhou Kiln Site is associated with Ceramics in Ji'an County. Jizhou Kiln Site joined the national list in 2001 near Ji'an City. Jizhou Kiln Site and Ji'an City heritage groups share Ceramics links. Jizhou Kiln Site carries Ceramics heritage in Ji'an County, Ji'an City.
+Jizhou Kiln Site represents Ceramics heritage in Ji'an County, Ji'an City. Jizhou Kiln Site is associated with Ceramics in Ji'an County. Jizhou Kiln Site joined the national list in 2001 near Ji'an City. Jizhou Kiln Site and Ji'an City heritage groups share Ceramics links. Jizhou Kiln Site carries Ceramics heritage in Ji'an County, Ji'an City.
 
 ## History
-Jizhou Kiln Site in Ji'an County spans the Song and era. Local records place Jizhou Kiln Site within Ji'an County history. Jizhou Kiln Site grew alongside Ji'an City and Ji'an County. Jizhou Kiln Site shaped the Ji'an County landscape across the Song and era. Records for Jizhou Kiln Site place it in Ji'an County, Ji'an City. Jizhou Kiln Site lies within Jiangxi Province at 27.0218 N, 115.0059 E.
+Jizhou Kiln Site in Ji'an County spans the Song and era. Local records place Jizhou Kiln Site within Ji'an County history. Jizhou Kiln Site grew alongside Ji'an City and Ji'an County. Jizhou Kiln Site shaped the Ji'an County landscape across the Song and era. Records for Jizhou Kiln Site place it in Ji'an County, Ji'an City. Jizhou Kiln Site belongs to the Song and site heritage of Jiangxi Province.
 
 ## Architecture
 Jizhou Kiln Site in Ji'an County shows site form from the Song and era. Details of Jizhou Kiln Site show Ceramics work in Ji'an County. Jizhou Kiln Site sits in Ji'an County with Ceramics features. Jizhou Kiln Site is recorded as Song and site in Ji'an County. Jizhou Kiln Site remains a site landmark in Ji'an County, Ji'an City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Mizhi Changshi Manor is a Republic building in Mizhi County, Yulin City, Shaanxi Province. Mizhi Changshi Manor is associated with Cave Dwelling in Mizhi County. Mizhi Changshi Manor joined the national list in 2019 near Yulin City. Mizhi Changshi Manor is recorded as Republic building in Mizhi County.
+Mizhi Changshi Manor represents Cave Dwelling heritage in Mizhi County, Yulin City. Mizhi Changshi Manor is associated with Cave Dwelling in Mizhi County. Mizhi Changshi Manor joined the national list in 2019 near Yulin City. Mizhi Changshi Manor is recorded as Republic building in Mizhi County.
 
 ## History
 Mizhi Changshi Manor reflects Republic life in Mizhi County. Mizhi Changshi Manor grew alongside Yulin City and Mizhi County. Mizhi Changshi Manor remains a building landmark in Mizhi County, Yulin City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Nanzhuang Yuhuang Temple is a Yuan-Qing building in Zezhou County, Jincheng City, Shanxi Province. Nanzhuang Yuhuang Temple preserves Ancient Architecture features in Zezhou County. Nanzhuang Yuhuang Temple joined the national list in 2013 near Jincheng City. Nanzhuang Yuhuang Temple and Jincheng City heritage groups share Ancient Architecture links.
+Nanzhuang Yuhuang Temple represents Ancient Architecture heritage in Zezhou County, Jincheng City. Nanzhuang Yuhuang Temple preserves Ancient Architecture features in Zezhou County. Nanzhuang Yuhuang Temple joined the national list in 2013 near Jincheng City. Nanzhuang Yuhuang Temple and Jincheng City heritage groups share Ancient Architecture links.
 
 ## History
 Nanzhuang Yuhuang Temple in Zezhou County spans the Yuan-Qing era. Local records place Nanzhuang Yuhuang Temple within Zezhou County history. Nanzhuang Yuhuang Temple remains a building landmark in Zezhou County, Jincheng City.

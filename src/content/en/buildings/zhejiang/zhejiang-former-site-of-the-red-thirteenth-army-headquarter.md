@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Red Thirteenth Army Headquarters is located at 28.1539 N, 120.6781 E in Yongjia County, Wenzhou City, Zhejiang Province. Former Site of the Red Thirteenth Army Headquarters preserves Red Tourism features in Yongjia County. Former Site of the Red Thirteenth Army Headquarters joined the national list in 2013 near Wenzhou City. Former Site of the Red Thirteenth Army Headquarters reflects 1930 building practice in Yongjia County.
+Former Site of the Red Thirteenth Army Headquarters is a 1930 landmark in Yongjia County, Wenzhou City, Zhejiang Province. Former Site of the Red Thirteenth Army Headquarters preserves Red Tourism features in Yongjia County. Former Site of the Red Thirteenth Army Headquarters joined the national list in 2013 near Wenzhou City. Former Site of the Red Thirteenth Army Headquarters reflects 1930 building practice in Yongjia County.
 
 ## History
 Former Site of the Red Thirteenth Army Headquarters in Yongjia County spans the 1930 era. Records for Former Site of the Red Thirteenth Army Headquarters place it in Yongjia County, Wenzhou City.

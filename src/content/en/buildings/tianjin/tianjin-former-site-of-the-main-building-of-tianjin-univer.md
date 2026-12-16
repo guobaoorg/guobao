@@ -30,13 +30,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Main Building of Tianjin University of Business and Technology represents French Architecture heritage in Heping District, Tianjin City. Former Site of the Main Building of Tianjin University of Business and Technology is associated with French Architecture in Heping District. Former Site of the Main Building of Tianjin University of Business and Technology joined the national list in 2013 near Tianjin City.
+Former Site of the Main Building of Tianjin University of Business and Technology is a 1924 landmark recorded in Tianjin City. Former Site of the Main Building of Tianjin University of Business and Technology is associated with French Architecture in Heping District. Former Site of the Main Building of Tianjin University of Business and Technology joined the national list in 2013 near Tianjin City.
 
 ## History
 Former Site of the Main Building of Tianjin University of Business and Technology in Heping District spans the 1924 era.
 
 ## Architecture
-At 39.1083 N, 117.2021 E, Former Site of the Main Building of Tianjin University of Business and Technology shows landmark form.
+Former Site of the Main Building of Tianjin University of Business and Technology shows 1924 landmark form in Heping District.
 
 ## Features
 Former Site of the Main Building of Tianjin University of Business and Technology gives Heping District a 1924 reference within Tianjin City.

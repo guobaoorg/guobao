@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Cuandia Village Ancient Architecture Complex is a Qing building in Mentougou District, Beijing City, Beijing City. Cuandia Village Ancient Architecture Complex belongs to the Qing building group of Mentougou District. Cuandia Village Ancient Architecture Complex joined the national list in 2006 near Beijing City. Cuandia Village Ancient Architecture Complex is recorded as Qing building in Mentougou District.
+Cuandia Village Ancient Architecture Complex represents Residence heritage in Mentougou District, Beijing City. Cuandia Village Ancient Architecture Complex belongs to the Qing building group of Mentougou District. Cuandia Village Ancient Architecture Complex joined the national list in 2006 near Beijing City. Cuandia Village Ancient Architecture Complex is recorded as Qing building in Mentougou District.
 
 ## History
-Records in Beijing City document Cuandia Village Ancient Architecture Complex and Mentougou District history. Cuandia Village Ancient Architecture Complex and Beijing City heritage groups share Residence links.
+Records in Beijing City document Cuandia Village Ancient Architecture Complex and Mentougou District history.
 
 ## Architecture
-At 39.9940 N, 115.6399 E, Cuandia Village Ancient Architecture Complex shows building form.
+Cuandia Village Ancient Architecture Complex shows Qing building form in Mentougou District. Cuandia Village Ancient Architecture Complex reflects Qing craft in Beijing City and Mentougou District.
 
 ## Features
 Cuandia Village Ancient Architecture Complex links Mentougou District with Beijing City history. Cuandia Village Ancient Architecture Complex connects Residence heritage with Beijing City and Mentougou District.

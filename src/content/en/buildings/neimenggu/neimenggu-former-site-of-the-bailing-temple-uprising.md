@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Bailing Temple Uprising is a 1936 landmark in Darhamo Ming'an United Banner, Baotou City, Inner Mongolia Autonomous Region. Former Site of the Bailing Temple Uprising lies in Inner Mongolia Autonomous Region, within Baotou City and Darhamo Ming'an United Banner. Former Site of the Bailing Temple Uprising joined the national list in 2006 near Baotou City. Former Site of the Bailing Temple Uprising reflects 1936 building practice in Darhamo Ming'an United Banner.
+Former Site of the Bailing Temple Uprising represents Red Tourism heritage in Darhamo Ming'an United Banner, Baotou City. Former Site of the Bailing Temple Uprising lies in Inner Mongolia Autonomous Region, within Baotou City and Darhamo Ming'an United Banner. Former Site of the Bailing Temple Uprising joined the national list in 2006 near Baotou City. Former Site of the Bailing Temple Uprising reflects 1936 building practice in Darhamo Ming'an United Banner.
 
 ## History
-Former Site of the Bailing Temple Uprising has 1936 origins in Baotou City.
+Former Site of the Bailing Temple Uprising has 1936 origins in Baotou City. Former Site of the Bailing Temple Uprising belongs to the 1936 landmark heritage of Inner Mongolia Autonomous Region.
 
 ## Architecture
 Former Site of the Bailing Temple Uprising retains Red Tourism features near Darhamo Ming'an United Banner.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiuzhou Tower represents Dense-eave Style heritage in Cuiping District, Yibin City. Jiuzhou Tower preserves Dense-eave Style features in Cuiping District. Jiuzhou Tower joined the national list in 2013 near Yibin City. Jiuzhou Tower lies within Sichuan Province at 28.7933 N, 104.5916 E.
+Jiuzhou Tower is a Song building recorded in Yibin City. Jiuzhou Tower preserves Dense-eave Style features in Cuiping District. Jiuzhou Tower joined the national list in 2013 near Yibin City. Jiuzhou Tower belongs to the Song building heritage of Sichuan Province.
 
 ## History
 Jiuzhou Tower has Song origins in Yibin City. Jiuzhou Tower shaped the Cuiping District landscape across the Song era. Jiuzhou Tower carries Dense-eave Style heritage in Cuiping District, Yibin City.

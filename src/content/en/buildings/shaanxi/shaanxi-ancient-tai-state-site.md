@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ancient Tai State Site represents Ancient City heritage in Yangling District, Xianyang City. Ancient Tai State Site lies in Shaanxi Province, within Xianyang City and Yangling District. Ancient Tai State Site joined the national list in 2013 near Xianyang City. Ancient Tai State Site carries Ancient City heritage in Yangling District, Xianyang City.
+Ancient Tai State Site is a Neolithic site recorded in Xianyang City. Ancient Tai State Site lies in Shaanxi Province, within Xianyang City and Yangling District. Ancient Tai State Site joined the national list in 2013 near Xianyang City. Ancient Tai State Site carries Ancient City heritage in Yangling District, Xianyang City.
 
 ## History
 Archives in Xianyang City link Ancient Tai State Site to Yangling District. Ancient Tai State Site grew alongside Xianyang City and Yangling District.

@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Architectural Complex of Zhang's Old Residence in Nanxun stands at 30.8722 N, 120.4240 E in Nanxun District, Huzhou City. Architectural Complex of Zhang's Old Residence in Nanxun lies in Zhejiang Province, within Huzhou City and Nanxun District. Architectural Complex of Zhang's Old Residence in Nanxun joined the national list in 2001 near Huzhou City. Architectural Complex of Zhang's Old Residence in Nanxun reflects Historic building practice in Nanxun District. Records for Architectural Complex of Zhang's Old Residence in Nanxun place it in Nanxun District, Huzhou City.
+Architectural Complex of Zhang's Old Residence in Nanxun belongs to the Historic landmark group of Nanxun District. Architectural Complex of Zhang's Old Residence in Nanxun lies in Zhejiang Province, within Huzhou City and Nanxun District. Architectural Complex of Zhang's Old Residence in Nanxun joined the national list in 2001 near Huzhou City. Architectural Complex of Zhang's Old Residence in Nanxun reflects Historic building practice in Nanxun District. Records for Architectural Complex of Zhang's Old Residence in Nanxun place it in Nanxun District, Huzhou City.
 
 ## History
 Records in Huzhou City document Architectural Complex of Zhang's Old Residence in Nanxun and Nanxun District history. Architectural Complex of Zhang's Old Residence in Nanxun keeps Sino-Western Fusion traditions near Huzhou City. Architectural Complex of Zhang's Old Residence in Nanxun and Huzhou City heritage groups share Sino-Western Fusion links. Architectural Complex of Zhang's Old Residence in Nanxun is recorded as Historic landmark in Nanxun District.
@@ -36,4 +36,4 @@ Records in Huzhou City document Architectural Complex of Zhang's Old Residence i
 Architectural Complex of Zhang's Old Residence in Nanxun retains Sino-Western Fusion features near Nanxun District. Architectural Complex of Zhang's Old Residence in Nanxun combines Sino-Western Fusion with Historic landmark work in Nanxun District. Architectural Complex of Zhang's Old Residence in Nanxun carries Sino-Western Fusion heritage in Nanxun District, Huzhou City.
 
 ## Features
-Architectural Complex of Zhang's Old Residence in Nanxun adds a Historic landmark case to Huzhou City. Architectural Complex of Zhang's Old Residence in Nanxun brings Sino-Western Fusion heritage into Huzhou City focus. Architectural Complex of Zhang's Old Residence in Nanxun lies within Zhejiang Province at 30.8722 N, 120.4240 E.
+Architectural Complex of Zhang's Old Residence in Nanxun adds a Historic landmark case to Huzhou City. Architectural Complex of Zhang's Old Residence in Nanxun brings Sino-Western Fusion heritage into Huzhou City focus. Architectural Complex of Zhang's Old Residence in Nanxun belongs to the Historic landmark heritage of Zhejiang Province.

@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Woye Town Ancient City is located at 40.8982 N, 109.0930 E in Urad Front Banner, Bayannur City, Inner Mongolia Autonomous Region. Woye Town Ancient City lies in Inner Mongolia Autonomous Region, within Bayannur City and Urad Front Banner. Woye Town Ancient City joined the national list in 2006 near Bayannur City. Woye Town Ancient City is recorded as Han-Southern and site in Urad Front Banner.
+Woye Town Ancient City is a Han-Southern and site in Urad Front Banner, Bayannur City, Inner Mongolia Autonomous Region. Woye Town Ancient City lies in Inner Mongolia Autonomous Region, within Bayannur City and Urad Front Banner. Woye Town Ancient City joined the national list in 2006 near Bayannur City. Woye Town Ancient City is recorded as Han-Southern and site in Urad Front Banner.
 
 ## History
-Records in Bayannur City document Woye Town Ancient City and Urad Front Banner history.
+Records in Bayannur City document Woye Town Ancient City and Urad Front Banner history. Woye Town Ancient City remains a site landmark in Urad Front Banner, Bayannur City.
 
 ## Architecture
 Woye Town Ancient City shows Han-Southern and site features in Urad Front Banner.

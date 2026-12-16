@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shujiu Temple Pagoda is a Jin-Yuan building in Yangyuan County, Zhangjiakou City, Hebei Province. Shujiu Temple Pagoda is associated with Dense-eave Style in Yangyuan County. Shujiu Temple Pagoda joined the national list in 2013 near Zhangjiakou City. Records for Shujiu Temple Pagoda place it in Yangyuan County, Zhangjiakou City.
+Shujiu Temple Pagoda represents Dense-eave Style heritage in Yangyuan County, Zhangjiakou City. Shujiu Temple Pagoda is associated with Dense-eave Style in Yangyuan County. Shujiu Temple Pagoda joined the national list in 2013 near Zhangjiakou City. Records for Shujiu Temple Pagoda place it in Yangyuan County, Zhangjiakou City.
 
 ## History
 Shujiu Temple Pagoda in Yangyuan County spans the Jin-Yuan era. Shujiu Temple Pagoda shaped the Yangyuan County landscape across the Jin-Yuan era. Shujiu Temple Pagoda remains a building landmark in Yangyuan County, Zhangjiakou City.

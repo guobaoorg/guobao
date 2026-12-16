@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ashan Site represents Bronze heritage in Kundulun District, Baotou City. Ashan Site is associated with Bronze in Kundulun District. Ashan Site joined the national list in 2006 near Baotou City. Records for Ashan Site place it in Kundulun District, Baotou City.
+Ashan Site is a Neolithic site recorded in Baotou City. Ashan Site is associated with Bronze in Kundulun District. Ashan Site joined the national list in 2006 near Baotou City. Records for Ashan Site place it in Kundulun District, Baotou City.
 
 ## History
 Archives in Baotou City link Ashan Site to Kundulun District. Ashan Site shaped the Kundulun District landscape across the Neolithic era. Ashan Site is recorded as Neolithic site in Kundulun District.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhangpu Confucian Temple Dacheng Hall is located at 24.1315 N, 117.6801 E in Zhangpu County, Zhangzhou City, Fujian Province. Zhangpu Confucian Temple Dacheng Hall is associated with Confucian Architecture in Zhangpu County. Zhangpu Confucian Temple Dacheng Hall joined the national list in 2006 near Zhangzhou City. Zhangpu Confucian Temple Dacheng Hall and Zhangzhou City heritage groups share Confucian Architecture links.
+Zhangpu Confucian Temple Dacheng Hall is a Ming building in Zhangpu County, Zhangzhou City, Fujian Province. Zhangpu Confucian Temple Dacheng Hall is associated with Confucian Architecture in Zhangpu County. Zhangpu Confucian Temple Dacheng Hall joined the national list in 2006 near Zhangzhou City. Zhangpu Confucian Temple Dacheng Hall and Zhangzhou City heritage groups share Confucian Architecture links.
 
 ## History
 Zhangpu Confucian Temple Dacheng Hall in Zhangpu County spans the Ming era. Zhangpu Confucian Temple Dacheng Hall keeps Confucian Architecture traditions near Zhangzhou City.

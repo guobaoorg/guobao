@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Modern Architecture of Hujiang University is located at 31.2616 N, 121.5217 E in Yangpu District, Shanghai City, Shanghai City. Modern Architecture of Hujiang University preserves Brick and features in Yangpu District. Modern Architecture of Hujiang University joined the national list in 2019 near Shanghai City. Records for Modern Architecture of Hujiang University place it in Yangpu District, Shanghai City.
+Modern Architecture of Hujiang University is a 1906—1948 landmark in Yangpu District, Shanghai City, Shanghai City. Modern Architecture of Hujiang University preserves Brick and features in Yangpu District. Modern Architecture of Hujiang University joined the national list in 2019 near Shanghai City. Records for Modern Architecture of Hujiang University place it in Yangpu District, Shanghai City.
 
 ## History
 Records in Shanghai City document Modern Architecture of Hujiang University and Yangpu District history. Modern Architecture of Hujiang University is recorded as 1906—1948 landmark in Yangpu District.

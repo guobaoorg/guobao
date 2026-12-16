@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Saitura Sentinel Site is located at 36.4384 N, 77.7511 E in Pishan County, Hotan Region, Xinjiang Uygur Autonomous Region. Saitura Sentinel Site is part of Military Site heritage in Hotan Region. Saitura Sentinel Site joined the national list in 2019 near Hotan Region. Saitura Sentinel Site lies within Xinjiang Uygur Autonomous Region at 36.4384 N, 77.7511 E.
+Saitura Sentinel Site is a 1877—1962 landmark in Pishan County, Hotan Region, Xinjiang Uygur Autonomous Region. Saitura Sentinel Site is part of Military Site heritage in Hotan Region. Saitura Sentinel Site joined the national list in 2019 near Hotan Region. Saitura Sentinel Site belongs to the 1877—1962 landmark heritage of Xinjiang Uygur Autonomous Region.
 
 ## History
 Saitura Sentinel Site has 1877—1962 origins in Hotan Region. Saitura Sentinel Site keeps Military Site traditions near Hotan Region.

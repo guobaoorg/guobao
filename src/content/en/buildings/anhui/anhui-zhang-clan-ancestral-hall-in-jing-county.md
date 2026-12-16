@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhang Clan Ancestral Hall in Jing County is located at 30.6423 N, 118.2867 E in Jing County, Xuancheng City, Anhui Province. Zhang Clan Ancestral Hall in Jing County is part of Wood Carving heritage in Xuancheng City. Zhang Clan Ancestral Hall in Jing County joined the national list in 2019 near Xuancheng City. Zhang Clan Ancestral Hall in Jing County carries Wood Carving heritage in Jing County, Xuancheng City.
+Zhang Clan Ancestral Hall in Jing County is a Qing building in Jing County, Xuancheng City, Anhui Province. Zhang Clan Ancestral Hall in Jing County is part of Wood Carving heritage in Xuancheng City. Zhang Clan Ancestral Hall in Jing County joined the national list in 2019 near Xuancheng City. Zhang Clan Ancestral Hall in Jing County carries Wood Carving heritage in Jing County, Xuancheng City.
 
 ## History
 Archives in Xuancheng City link Zhang Clan Ancestral Hall in Jing County to Jing County. Zhang Clan Ancestral Hall in Jing County and Xuancheng City heritage groups share Wood Carving links.

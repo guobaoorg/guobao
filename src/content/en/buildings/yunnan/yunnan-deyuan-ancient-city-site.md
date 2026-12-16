@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Deyuan Ancient City Site stands at 26.1147 N, 99.9501 E in Eryuan County, Dali Bai Autonomous Prefecture. Deyuan Ancient City Site lies in Yunnan Province, within Dali Bai Autonomous Prefecture and Eryuan County. Deyuan Ancient City Site joined the national list in 2019 near Dali Bai Autonomous Prefecture. Deyuan Ancient City Site reflects Tang building practice in Eryuan County.
+Deyuan Ancient City Site belongs to the Tang site group of Eryuan County. Deyuan Ancient City Site lies in Yunnan Province, within Dali Bai Autonomous Prefecture and Eryuan County. Deyuan Ancient City Site joined the national list in 2019 near Dali Bai Autonomous Prefecture. Deyuan Ancient City Site reflects Tang building practice in Eryuan County.
 
 ## History
 Deyuan Ancient City Site has Tang origins in Dali Bai Autonomous Prefecture. Deyuan Ancient City Site grew alongside Dali Bai Autonomous Prefecture and Eryuan County. Deyuan Ancient City Site is recorded as Tang site in Eryuan County.

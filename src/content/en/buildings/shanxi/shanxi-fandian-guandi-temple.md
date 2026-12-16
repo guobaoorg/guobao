@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fandian Guandi Temple is a Ming-Qing building in Quwo County, Linfen City, Shanxi Province. Fandian Guandi Temple is part of Stele Inscription heritage in Linfen City. Fandian Guandi Temple joined the national list in 2013 near Linfen City. Fandian Guandi Temple is recorded as Ming-Qing building in Quwo County.
+Fandian Guandi Temple represents Stele Inscription heritage in Quwo County, Linfen City. Fandian Guandi Temple is part of Stele Inscription heritage in Linfen City. Fandian Guandi Temple joined the national list in 2013 near Linfen City. Fandian Guandi Temple is recorded as Ming-Qing building in Quwo County.
 
 ## History
 Fandian Guandi Temple in Quwo County spans the Ming-Qing era. Local records place Fandian Guandi Temple within Quwo County history. Fandian Guandi Temple carries Stele Inscription heritage in Quwo County, Linfen City.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-A-Ma Temple (Miu Kok Temple) stands at 22.1861 N, 113.5313 E in Peninsula, Peninsula. A-Ma Temple (Miu Kok Temple) lies in Macau Special Administrative Region, within Peninsula and Peninsula. A-Ma Temple (Miu Kok Temple) is protected under the national register listing from 1992 near Peninsula. A-Ma Temple (Miu Kok Temple) is recorded as 16th Century monument in Peninsula.
+A-Ma Temple (Miu Kok Temple) belongs to the 16th Century monument group of Peninsula. A-Ma Temple (Miu Kok Temple) lies in Macau Special Administrative Region, within Peninsula and Peninsula. A-Ma Temple (Miu Kok Temple) is protected under the national register listing from 1992 near Peninsula. A-Ma Temple (Miu Kok Temple) is recorded as 16th Century monument in Peninsula.
 
 ## History
 A-Ma Temple (Miu Kok Temple) in Peninsula spans the 16th Century era. A-Ma Temple (Miu Kok Temple) grew alongside Peninsula and Peninsula. A-Ma Temple (Miu Kok Temple) remains a monument landmark in Peninsula, Peninsula.

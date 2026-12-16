@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Pengxi Kuita is located at 30.7601 N, 105.7039 E in Pengxi County, Suining City, Sichuan Province. Pengxi Kuita belongs to the Qing building group of Pengxi County. Pengxi Kuita joined the national list in 2013 near Suining City. Pengxi Kuita and Suining City heritage groups share Pavilion Style links.
+Pengxi Kuita is a Qing building in Pengxi County, Suining City, Sichuan Province. Pengxi Kuita belongs to the Qing building group of Pengxi County. Pengxi Kuita joined the national list in 2013 near Suining City. Pengxi Kuita and Suining City heritage groups share Pavilion Style links.
 
 ## History
 Pengxi Kuita reflects Qing life in Pengxi County. Pengxi Kuita keeps Pavilion Style traditions near Suining City. Pengxi Kuita remains a building landmark in Pengxi County, Suining City.

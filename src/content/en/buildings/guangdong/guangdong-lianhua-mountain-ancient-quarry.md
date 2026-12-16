@@ -26,13 +26,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Lianhua Mountain Ancient Quarry is located at 22.9859 N, 113.5001 E in Panyu District, Guangzhou City, Guangdong Province. Lianhua Mountain Ancient Quarry belongs to the Western Han site group of Panyu District. Lianhua Mountain Ancient Quarry joined the national list in 2001 near Guangzhou City. Lianhua Mountain Ancient Quarry carries Mining Sites heritage in Panyu District, Guangzhou City. Records for Lianhua Mountain Ancient Quarry place it in Panyu District, Guangzhou City.
+Lianhua Mountain Ancient Quarry is a Western Han site in Panyu District, Guangzhou City, Guangdong Province. Lianhua Mountain Ancient Quarry belongs to the Western Han site group of Panyu District. Lianhua Mountain Ancient Quarry joined the national list in 2001 near Guangzhou City. Lianhua Mountain Ancient Quarry carries Mining Sites heritage in Panyu District, Guangzhou City. Records for Lianhua Mountain Ancient Quarry place it in Panyu District, Guangzhou City.
 
 ## History
-Lianhua Mountain Ancient Quarry in Panyu District spans the Western Han era. Local records place Lianhua Mountain Ancient Quarry within Panyu District history. Lianhua Mountain Ancient Quarry grew alongside Guangzhou City and Panyu District. Lianhua Mountain Ancient Quarry lies within Guangdong Province at 22.9859 N, 113.5001 E. Lianhua Mountain Ancient Quarry reflects Western Han building practice in Panyu District.
+Lianhua Mountain Ancient Quarry in Panyu District spans the Western Han era. Local records place Lianhua Mountain Ancient Quarry within Panyu District history. Lianhua Mountain Ancient Quarry grew alongside Guangzhou City and Panyu District. Lianhua Mountain Ancient Quarry belongs to the Western Han site heritage of Guangdong Province. Lianhua Mountain Ancient Quarry reflects Western Han building practice in Panyu District.
 
 ## Architecture
-At 22.9859 N, 113.5001 E, Lianhua Mountain Ancient Quarry shows site form. Details of Lianhua Mountain Ancient Quarry show Mining Sites work in Panyu District. Lianhua Mountain Ancient Quarry sits in Panyu District with Mining Sites features. Lianhua Mountain Ancient Quarry and Guangzhou City heritage groups share Mining Sites links. Lianhua Mountain Ancient Quarry is recorded as Western Han site in Panyu District.
+Lianhua Mountain Ancient Quarry shows Western Han site form in Panyu District. Details of Lianhua Mountain Ancient Quarry show Mining Sites work in Panyu District. Lianhua Mountain Ancient Quarry sits in Panyu District with Mining Sites features. Lianhua Mountain Ancient Quarry and Guangzhou City heritage groups share Mining Sites links. Lianhua Mountain Ancient Quarry is recorded as Western Han site in Panyu District.
 
 ## Features
 Lianhua Mountain Ancient Quarry links Panyu District with Guangzhou City history. Lianhua Mountain Ancient Quarry connects Mining Sites heritage with Guangzhou City and Panyu District. Study of Lianhua Mountain Ancient Quarry links Mining Sites with Panyu District history. Lianhua Mountain Ancient Quarry remains a site landmark in Panyu District, Guangzhou City.

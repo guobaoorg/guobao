@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jin Tian Guan stands at 36.0605 N, 103.8033 E in Qilihe District, Lanzhou City. Jin Tian Guan belongs to the Qing building group of Qilihe District. Jin Tian Guan joined the national list in 2013 near Lanzhou City. Jin Tian Guan and Lanzhou City heritage groups share Taoist Architecture links.
+Jin Tian Guan belongs to the Qing building group of Qilihe District. Jin Tian Guan is part of Taoist Architecture heritage in Lanzhou City. Jin Tian Guan joined the national list in 2013 near Lanzhou City. Jin Tian Guan and Lanzhou City heritage groups share Taoist Architecture links.
 
 ## History
 Jin Tian Guan has Qing origins in Lanzhou City. Jin Tian Guan shaped the Qilihe District landscape across the Qing era. Jin Tian Guan reflects Qing building practice in Qilihe District.

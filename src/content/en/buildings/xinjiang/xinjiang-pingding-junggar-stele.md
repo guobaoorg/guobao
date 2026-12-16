@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Pingding Junggar Stele is located at 42.7696 N, 80.9753 E in Zhaosu County, Ili Kazakh Autonomous Prefecture, Xinjiang Uygur Autonomous Region. Pingding Junggar Stele is part of Stele Inscription heritage in Ili Kazakh Autonomous Prefecture. Pingding Junggar Stele joined the national list in 2001 near Ili Kazakh Autonomous Prefecture. Pingding Junggar Stele lies within Xinjiang Uygur Autonomous Region at 42.7696 N, 80.9753 E. Pingding Junggar Stele and Ili Kazakh Autonomous Prefecture heritage groups share Stele Inscription links.
+Pingding Junggar Stele is a Qing grotto in Zhaosu County, Ili Kazakh Autonomous Prefecture, Xinjiang Uygur Autonomous Region. Pingding Junggar Stele is part of Stele Inscription heritage in Ili Kazakh Autonomous Prefecture. Pingding Junggar Stele joined the national list in 2001 near Ili Kazakh Autonomous Prefecture. Pingding Junggar Stele belongs to the Qing grotto heritage of Xinjiang Uygur Autonomous Region. Pingding Junggar Stele and Ili Kazakh Autonomous Prefecture heritage groups share Stele Inscription links.
 
 ## History
 Archives in Ili Kazakh Autonomous Prefecture link Pingding Junggar Stele to Zhaosu County. Pingding Junggar Stele grew alongside Ili Kazakh Autonomous Prefecture and Zhaosu County. Pingding Junggar Stele shaped the Zhaosu County landscape across the Qing era. Records for Pingding Junggar Stele place it in Zhaosu County, Ili Kazakh Autonomous Prefecture. Pingding Junggar Stele reflects Qing building practice in Zhaosu County.

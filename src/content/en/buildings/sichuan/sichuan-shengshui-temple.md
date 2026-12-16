@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shengshui Temple is located at 29.5980 N, 105.0580 E in Shizhong District, Neijiang City, Sichuan Province. Shengshui Temple is part of Chinese Buddhism heritage in Neijiang City. Shengshui Temple joined the national list in 2013 near Neijiang City. Shengshui Temple and Neijiang City heritage groups share Chinese Buddhism links.
+Shengshui Temple is a Qing building in Shizhong District, Neijiang City, Sichuan Province. Shengshui Temple is part of Chinese Buddhism heritage in Neijiang City. Shengshui Temple joined the national list in 2013 near Neijiang City. Shengshui Temple and Neijiang City heritage groups share Chinese Buddhism links.
 
 ## History
 Records in Neijiang City document Shengshui Temple and Shizhong District history. Shengshui Temple grew alongside Neijiang City and Shizhong District. Shengshui Temple reflects Qing building practice in Shizhong District.

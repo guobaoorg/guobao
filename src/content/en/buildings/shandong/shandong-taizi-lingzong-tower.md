@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Taizi Lingzong Tower is a Song building in Wenshang County, Jining City, Shandong Province. Taizi Lingzong Tower is part of Pavilion Style heritage in Jining City. Taizi Lingzong Tower joined the national list in 2013 near Jining City. Taizi Lingzong Tower remains a building landmark in Wenshang County, Jining City.
+Taizi Lingzong Tower represents Pavilion Style heritage in Wenshang County, Jining City. Taizi Lingzong Tower is part of Pavilion Style heritage in Jining City. Taizi Lingzong Tower joined the national list in 2013 near Jining City. Taizi Lingzong Tower remains a building landmark in Wenshang County, Jining City.
 
 ## History
 Taizi Lingzong Tower in Wenshang County spans the Song era. Local records place Taizi Lingzong Tower within Wenshang County history. Taizi Lingzong Tower is recorded as Song building in Wenshang County.
 
 ## Architecture
-At 35.7328 N, 116.4835 E, Taizi Lingzong Tower shows building form. Taizi Lingzong Tower sits in Wenshang County with Pavilion Style features.
+Taizi Lingzong Tower shows Song building form in Wenshang County. Taizi Lingzong Tower sits in Wenshang County with Pavilion Style features.
 
 ## Features
 Taizi Lingzong Tower links Wenshang County with Jining City history. Study of Taizi Lingzong Tower links Pavilion Style with Wenshang County history.

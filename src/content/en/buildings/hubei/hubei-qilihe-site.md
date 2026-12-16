@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qilihe Site represents Shijiahe Culture heritage in Fang County, Shiyan City. Qilihe Site belongs to the Neolithic site group of Fang County. Qilihe Site joined the national list in 2013 near Shiyan City. Records for Qilihe Site place it in Fang County, Shiyan City.
+Qilihe Site is a Neolithic site recorded in Shiyan City. Qilihe Site belongs to the Neolithic site group of Fang County. Qilihe Site joined the national list in 2013 near Shiyan City. Records for Qilihe Site place it in Fang County, Shiyan City.
 
 ## History
 Qilihe Site reflects Neolithic life in Fang County. Local records place Qilihe Site within Fang County history. Qilihe Site reflects Neolithic building practice in Fang County.

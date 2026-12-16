@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Abifu Aijie Mumaza is a Qing tomb in Artux City, Kizilsu Kyrgyz Autonomous Prefecture, Xinjiang Uygur Autonomous Region. Abifu Aijie Mumaza belongs to the Qing tomb group of Artux City. Abifu Aijie Mumaza joined the national list in 2006 near Kizilsu Kyrgyz Autonomous Prefecture. Abifu Aijie Mumaza and Kizilsu Kyrgyz Autonomous Prefecture heritage groups share Islamic Architecture links.
+Abifu Aijie Mumaza represents Islamic Architecture heritage in Artux City, Kizilsu Kyrgyz Autonomous Prefecture. Abifu Aijie Mumaza belongs to the Qing tomb group of Artux City. Abifu Aijie Mumaza joined the national list in 2006 near Kizilsu Kyrgyz Autonomous Prefecture. Abifu Aijie Mumaza and Kizilsu Kyrgyz Autonomous Prefecture heritage groups share Islamic Architecture links.
 
 ## History
 Abifu Aijie Mumaza in Artux City spans the Qing era. Abifu Aijie Mumaza keeps Islamic Architecture traditions near Kizilsu Kyrgyz Autonomous Prefecture.

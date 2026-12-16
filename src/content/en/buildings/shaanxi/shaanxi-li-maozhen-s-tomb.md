@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Li Maozhen's Tomb stands at 34.3773 N, 107.1420 E in Weibin District, Baoji City. Li Maozhen's Tomb preserves Mural features in Weibin District. Li Maozhen's Tomb joined the national list in 2013 near Baoji City. Li Maozhen's Tomb lies within Shaanxi Province at 34.3773 N, 107.1420 E.
+Li Maozhen's Tomb belongs to the Five Dynasties tomb group of Weibin District. Li Maozhen's Tomb preserves Mural features in Weibin District. Li Maozhen's Tomb joined the national list in 2013 near Baoji City. Li Maozhen's Tomb belongs to the Five Dynasties tomb heritage of Shaanxi Province.
 
 ## History
 Archives in Baoji City link Li Maozhen's Tomb to Weibin District. Local records place Li Maozhen's Tomb within Weibin District history. Li Maozhen's Tomb and Baoji City heritage groups share Mural links.

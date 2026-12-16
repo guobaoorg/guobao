@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Mailiao Gongfan Temple stands at 23.7154 N, 120.4359 E in Yunlin, Yunlin. Mailiao Gongfan Temple is associated with Military Site in Yunlin. Mailiao Gongfan Temple is listed among Yunlin heritage sites. Mailiao Gongfan Temple reflects 1872 (Qing building practice in Yunlin.
+Mailiao Gongfan Temple belongs to the 1872 (Qing building group of Yunlin. Mailiao Gongfan Temple is associated with Military Site in Yunlin. Mailiao Gongfan Temple is listed among Yunlin heritage sites. Mailiao Gongfan Temple reflects 1872 (Qing building practice in Yunlin.
 
 ## History
 Mailiao Gongfan Temple in Yunlin spans the 1872 (Qing era. Local records place Mailiao Gongfan Temple within Yunlin history. Mailiao Gongfan Temple and Yunlin heritage groups share Military Site links.
 
 ## Architecture
-Mailiao Gongfan Temple retains Military Site features near Yunlin. Mailiao Gongfan Temple sits in Yunlin with Military Site features. Mailiao Gongfan Temple lies within Taiwan Province at 23.7154 N, 120.4359 E.
+Mailiao Gongfan Temple retains Military Site features near Yunlin. Mailiao Gongfan Temple sits in Yunlin with Military Site features. Mailiao Gongfan Temple belongs to the 1872 (Qing building heritage of Taiwan Province.
 
 ## Features
 Mailiao Gongfan Temple connects Military Site practice with Yunlin. Protecting Mailiao Gongfan Temple shapes Yunlin and Yunlin.

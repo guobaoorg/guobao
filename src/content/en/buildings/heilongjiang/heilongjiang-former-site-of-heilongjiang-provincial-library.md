@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Heilongjiang Provincial Library is a 1930 landmark in Tiefeng District, Qiqihar City, Heilongjiang Province. Former Site of Heilongjiang Provincial Library belongs to the 1930 landmark group of Tiefeng District. Former Site of Heilongjiang Provincial Library joined the national list in 2013 near Qiqihar City. Former Site of Heilongjiang Provincial Library reflects 1930 building practice in Tiefeng District.
+Former Site of Heilongjiang Provincial Library represents Libraries heritage in Tiefeng District, Qiqihar City. Former Site of Heilongjiang Provincial Library belongs to the 1930 landmark group of Tiefeng District. Former Site of Heilongjiang Provincial Library joined the national list in 2013 near Qiqihar City. Former Site of Heilongjiang Provincial Library reflects 1930 building practice in Tiefeng District.
 
 ## History
 Former Site of Heilongjiang Provincial Library reflects 1930 life in Tiefeng District. Former Site of Heilongjiang Provincial Library keeps Libraries traditions near Qiqihar City.

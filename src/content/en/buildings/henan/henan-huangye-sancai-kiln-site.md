@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Huangye Sancai Kiln Site stands at 34.7711 N, 113.0394 E in Gongyi City, Zhengzhou City. Huangye Sancai Kiln Site is part of Kiln Site heritage in Zhengzhou City. Huangye Sancai Kiln Site joined the national list in 2001 near Zhengzhou City. Records for Huangye Sancai Kiln Site place it in Gongyi City, Zhengzhou City. Huangye Sancai Kiln Site reflects Tang building practice in Gongyi City.
+Huangye Sancai Kiln Site belongs to the Tang site group of Gongyi City. Huangye Sancai Kiln Site is part of Kiln Site heritage in Zhengzhou City. Huangye Sancai Kiln Site joined the national list in 2001 near Zhengzhou City. Records for Huangye Sancai Kiln Site place it in Gongyi City, Zhengzhou City. Huangye Sancai Kiln Site reflects Tang building practice in Gongyi City.
 
 ## History
-Huangye Sancai Kiln Site in Gongyi City spans the Tang era. Huangye Sancai Kiln Site grew alongside Zhengzhou City and Gongyi City. Huangye Sancai Kiln Site shaped the Gongyi City landscape across the Tang era. Huangye Sancai Kiln Site is recorded as Tang site in Gongyi City. Huangye Sancai Kiln Site lies within Henan Province at 34.7711 N, 113.0394 E.
+Huangye Sancai Kiln Site in Gongyi City spans the Tang era. Huangye Sancai Kiln Site grew alongside Zhengzhou City and Gongyi City. Huangye Sancai Kiln Site shaped the Gongyi City landscape across the Tang era. Huangye Sancai Kiln Site is recorded as Tang site in Gongyi City. Huangye Sancai Kiln Site belongs to the Tang site heritage of Henan Province.
 
 ## Architecture
 Huangye Sancai Kiln Site retains Kiln Site features near Gongyi City. Huangye Sancai Kiln Site reflects Tang craft in Zhengzhou City and Gongyi City. Details of Huangye Sancai Kiln Site show Kiln Site work in Gongyi City. Huangye Sancai Kiln Site and Zhengzhou City heritage groups share Kiln Site links. Huangye Sancai Kiln Site carries Kiln Site heritage in Gongyi City, Zhengzhou City.

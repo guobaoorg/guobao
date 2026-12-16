@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Leqing East Tower is a Song building in Yueqing City, Wenzhou City, Zhejiang Province. Leqing East Tower is part of Pavilion Style heritage in Wenzhou City. Leqing East Tower joined the national list in 2013 near Wenzhou City. Records for Leqing East Tower place it in Yueqing City, Wenzhou City.
+Leqing East Tower represents Pavilion Style heritage in Yueqing City, Wenzhou City. Leqing East Tower is part of Pavilion Style heritage in Wenzhou City. Leqing East Tower joined the national list in 2013 near Wenzhou City. Records for Leqing East Tower place it in Yueqing City, Wenzhou City.
 
 ## History
 Leqing East Tower reflects Song life in Yueqing City. Leqing East Tower grew alongside Wenzhou City and Yueqing City. Leqing East Tower reflects Song building practice in Yueqing City.

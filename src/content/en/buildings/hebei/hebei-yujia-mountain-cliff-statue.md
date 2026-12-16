@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yujia Mountain Cliff Statue represents Buddhist Art heritage in Pingshan County, Shijiazhuang City. Yujia Mountain Cliff Statue preserves Buddhist Art features in Pingshan County. Yujia Mountain Cliff Statue joined the national list in 2013 near Shijiazhuang City. Yujia Mountain Cliff Statue and Shijiazhuang City heritage groups share Buddhist Art links.
+Yujia Mountain Cliff Statue is a Song and grotto recorded in Shijiazhuang City. Yujia Mountain Cliff Statue preserves Buddhist Art features in Pingshan County. Yujia Mountain Cliff Statue joined the national list in 2013 near Shijiazhuang City. Yujia Mountain Cliff Statue and Shijiazhuang City heritage groups share Buddhist Art links.
 
 ## History
 Yujia Mountain Cliff Statue reflects Song and life in Pingshan County. Yujia Mountain Cliff Statue grew alongside Shijiazhuang City and Pingshan County.

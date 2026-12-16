@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Nancheng Village Site is located at 36.3738 N, 114.3678 E in Cixian County, Handan City, Hebei Province. Nancheng Village Site is associated with Ancient Site in Cixian County. Nancheng Village Site joined the national list in 2013 near Handan City. Nancheng Village Site lies within Hebei Province at 36.3738 N, 114.3678 E.
+Nancheng Village Site is a Neolithic site in Cixian County, Handan City, Hebei Province. Nancheng Village Site is associated with Ancient Site in Cixian County. Nancheng Village Site joined the national list in 2013 near Handan City. Nancheng Village Site belongs to the Neolithic site heritage of Hebei Province.
 
 ## History
 Records in Handan City document Nancheng Village Site and Cixian County history. Nancheng Village Site keeps Ancient Site traditions near Handan City. Nancheng Village Site and Handan City heritage groups share Ancient Site links.

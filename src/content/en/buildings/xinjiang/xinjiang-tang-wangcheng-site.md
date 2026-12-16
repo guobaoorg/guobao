@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Tang Wangcheng Site is located at 41.7167 N, 82.9592 E in Kuche County, Aksu Region, Xinjiang Uygur Autonomous Region. Tang Wangcheng Site is associated with Military Site in Kuche County. Tang Wangcheng Site joined the national list in 2013 near Aksu Region. Tang Wangcheng Site reflects Tang building practice in Kuche County.
+Tang Wangcheng Site is a Tang site in Kuche County, Aksu Region, Xinjiang Uygur Autonomous Region. Tang Wangcheng Site is associated with Military Site in Kuche County. Tang Wangcheng Site joined the national list in 2013 near Aksu Region. Tang Wangcheng Site reflects Tang building practice in Kuche County.
 
 ## History
 Tang Wangcheng Site reflects Tang life in Kuche County. Tang Wangcheng Site grew alongside Aksu Region and Kuche County. Tang Wangcheng Site carries Military Site heritage in Kuche County, Aksu Region.
 
 ## Architecture
-At 41.7167 N, 82.9592 E, Tang Wangcheng Site shows site form. Tang Wangcheng Site reflects Tang craft in Aksu Region and Kuche County.
+Tang Wangcheng Site shows Tang site form in Kuche County. Tang Wangcheng Site reflects Tang craft in Aksu Region and Kuche County.
 
 ## Features
 Tang Wangcheng Site links Kuche County with Aksu Region history. Tang Wangcheng Site brings Military Site heritage into Aksu Region focus.

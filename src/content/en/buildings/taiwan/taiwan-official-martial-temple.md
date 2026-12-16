@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Official Martial Temple is located at 23.0059 N, 120.2355 E in Tainan, Tainan, Taiwan Province. Official Martial Temple is associated with Gable and in Tainan. Official Martial Temple is listed among Tainan heritage sites. Official Martial Temple carries Gable and heritage in Tainan, Tainan.
+Official Martial Temple is a Ming Yongli building in Tainan, Tainan, Taiwan Province. Official Martial Temple is associated with Gable and in Tainan. Official Martial Temple is listed among Tainan heritage sites. Official Martial Temple carries Gable and heritage in Tainan, Tainan.
 
 ## History
 Archives in Tainan link Official Martial Temple to Tainan. Local records place Official Martial Temple within Tainan history. Official Martial Temple is recorded as Ming Yongli building in Tainan.

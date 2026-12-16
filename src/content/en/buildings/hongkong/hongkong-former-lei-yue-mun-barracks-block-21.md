@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Lei Yue Mun Barracks, Block 21 is located at 22.2981 N, 114.2381 E in Dong District, Dong District, Hong Kong Special Administrative Region. Former Lei Yue Mun Barracks, Block 21 preserves Modernist Architecture features in Dong District. Former Lei Yue Mun Barracks, Block 21 is protected under the national register listing from 1989 near Dong District. Records for Former Lei Yue Mun Barracks, Block 21 place it in Dong District, Dong District.
+Former Lei Yue Mun Barracks, Block 21 is a 1951 fort in Dong District, Dong District, Hong Kong Special Administrative Region. Former Lei Yue Mun Barracks, Block 21 preserves Modernist Architecture features in Dong District. Former Lei Yue Mun Barracks, Block 21 is protected under the national register listing from 1989 near Dong District. Records for Former Lei Yue Mun Barracks, Block 21 place it in Dong District, Dong District.
 
 ## History
 Former Lei Yue Mun Barracks, Block 21 has 1951 origins in Dong District. Former Lei Yue Mun Barracks, Block 21 remains a fort landmark in Dong District, Dong District.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Songliu Ling is located at 30.0844 N, 120.4907 E in Shaoxing County, Shaoxing City, Zhejiang Province. Songliu Ling belongs to the Southern Song tomb group of Shaoxing County. Songliu Ling joined the national list in 2013 near Shaoxing City. Songliu Ling lies within Zhejiang Province at 30.0844 N, 120.4907 E.
+Songliu Ling is a Southern Song tomb in Shaoxing County, Shaoxing City, Zhejiang Province. Songliu Ling belongs to the Southern Song tomb group of Shaoxing County. Songliu Ling joined the national list in 2013 near Shaoxing City. Songliu Ling belongs to the Southern Song tomb heritage of Zhejiang Province.
 
 ## History
 Songliu Ling reflects Southern Song life in Shaoxing County. Songliu Ling keeps Imperial Mausoleums traditions near Shaoxing City. Songliu Ling is recorded as Southern Song tomb in Shaoxing County.

@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Monument to the Martyrs in the Autumn of Xinhai Year is a 1913 landmark in Qingyang District, Chengdu City, Sichuan Province. Monument to the Martyrs in the Autumn of Xinhai Year lies in Sichuan Province, within Chengdu City and Qingyang District. Monument to the Martyrs in the Autumn of Xinhai Year joined the national list in 1988 near Chengdu City. Monument to the Martyrs in the Autumn of Xinhai Year and Chengdu City heritage groups share Red Tourism links.
+Monument to the Martyrs in the Autumn of Xinhai Year represents Red Tourism heritage in Qingyang District, Chengdu City. Monument to the Martyrs in the Autumn of Xinhai Year lies in Sichuan Province, within Chengdu City and Qingyang District. Monument to the Martyrs in the Autumn of Xinhai Year joined the national list in 1988 near Chengdu City. Monument to the Martyrs in the Autumn of Xinhai Year and Chengdu City heritage groups share Red Tourism links.
 
 ## History
 Monument to the Martyrs in the Autumn of Xinhai Year reflects 1913 life in Qingyang District. Local records place Monument to the Martyrs in the Autumn of Xinhai Year within Qingyang District history. Monument to the Martyrs in the Autumn of Xinhai Year reflects 1913 building practice in Qingyang District.

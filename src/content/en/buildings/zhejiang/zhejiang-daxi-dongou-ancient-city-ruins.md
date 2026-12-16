@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Daxi Dongou Ancient City Ruins stands at 28.3756 N, 121.3812 E in Wenling City, Taizhou City. Daxi Dongou Ancient City Ruins is associated with Rammed Earth in Wenling City. Daxi Dongou Ancient City Ruins joined the national list in 2013 near Taizhou City. Daxi Dongou Ancient City Ruins is recorded as Western Han site in Wenling City.
+Daxi Dongou Ancient City Ruins belongs to the Western Han site group of Wenling City. Daxi Dongou Ancient City Ruins is associated with Rammed Earth in Wenling City. Daxi Dongou Ancient City Ruins joined the national list in 2013 near Taizhou City. Daxi Dongou Ancient City Ruins is recorded as Western Han site in Wenling City.
 
 ## History
-Records in Taizhou City document Daxi Dongou Ancient City Ruins and Wenling City history. Daxi Dongou Ancient City Ruins lies within Zhejiang Province at 28.3756 N, 121.3812 E.
+Records in Taizhou City document Daxi Dongou Ancient City Ruins and Wenling City history. Daxi Dongou Ancient City Ruins belongs to the Western Han site heritage of Zhejiang Province.
 
 ## Architecture
 Daxi Dongou Ancient City Ruins in Wenling City shows site form from the Western Han era. Daxi Dongou Ancient City Ruins and Taizhou City heritage groups share Rammed Earth links.

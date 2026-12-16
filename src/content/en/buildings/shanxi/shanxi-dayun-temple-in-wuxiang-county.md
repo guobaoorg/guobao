@@ -26,10 +26,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Dayun Temple in Wuxiang County is located at 36.8823 N, 112.9546 E in Wuxiang County, Changzhi City, Shanxi Province. Dayun Temple in Wuxiang County preserves Chinese Buddhism features in Wuxiang County. Dayun Temple in Wuxiang County joined the national list in 2001 near Changzhi City. Dayun Temple in Wuxiang County reflects Song-Qing building practice in Wuxiang County. Dayun Temple in Wuxiang County remains a building landmark in Wuxiang County, Changzhi City.
+Dayun Temple in Wuxiang County is a Song-Qing building in Wuxiang County, Changzhi City, Shanxi Province. Dayun Temple in Wuxiang County preserves Chinese Buddhism features in Wuxiang County. Dayun Temple in Wuxiang County joined the national list in 2001 near Changzhi City. Dayun Temple in Wuxiang County reflects Song-Qing building practice in Wuxiang County. Dayun Temple in Wuxiang County remains a building landmark in Wuxiang County, Changzhi City.
 
 ## History
-Dayun Temple in Wuxiang County has Song-Qing origins in Changzhi City. Dayun Temple in Wuxiang County grew alongside Changzhi City and Wuxiang County. Dayun Temple in Wuxiang County shaped the Wuxiang County landscape across the Song-Qing era. Dayun Temple in Wuxiang County lies within Shanxi Province at 36.8823 N, 112.9546 E. Dayun Temple in Wuxiang County carries Chinese Buddhism heritage in Wuxiang County, Changzhi City.
+Dayun Temple in Wuxiang County has Song-Qing origins in Changzhi City. Dayun Temple in Wuxiang County grew alongside Changzhi City and Wuxiang County. Dayun Temple in Wuxiang County shaped the Wuxiang County landscape across the Song-Qing era. Dayun Temple in Wuxiang County belongs to the Song-Qing building heritage of Shanxi Province. Dayun Temple in Wuxiang County carries Chinese Buddhism heritage in Wuxiang County, Changzhi City.
 
 ## Architecture
 Dayun Temple in Wuxiang County preserves Chinese Buddhism details in Changzhi City. Dayun Temple in Wuxiang County reflects Song-Qing craft in Changzhi City and Wuxiang County. Details of Dayun Temple in Wuxiang County show Chinese Buddhism work in Wuxiang County. Dayun Temple in Wuxiang County and Changzhi City heritage groups share Chinese Buddhism links.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jianshui Yuhuang Pavilion and Chongwen Pagoda is located at 23.6175 N, 102.8304 E in Jianshui County, Honghe Hani and Yi Autonomous Prefecture, Yunnan Province. Jianshui Yuhuang Pavilion and Chongwen Pagoda lies in Yunnan Province, within Honghe Hani and Yi Autonomous Prefecture and Jianshui County. Jianshui Yuhuang Pavilion and Chongwen Pagoda joined the national list in 2019 near Honghe Hani and Yi Autonomous Prefecture. Records for Jianshui Yuhuang Pavilion and Chongwen Pagoda place it in Jianshui County, Honghe Hani and Yi Autonomous Prefecture.
+Jianshui Yuhuang Pavilion and Chongwen Pagoda is a Ming and building in Jianshui County, Honghe Hani and Yi Autonomous Prefecture, Yunnan Province. Jianshui Yuhuang Pavilion and Chongwen Pagoda lies in Yunnan Province, within Honghe Hani and Yi Autonomous Prefecture and Jianshui County. Jianshui Yuhuang Pavilion and Chongwen Pagoda joined the national list in 2019 near Honghe Hani and Yi Autonomous Prefecture. Records for Jianshui Yuhuang Pavilion and Chongwen Pagoda place it in Jianshui County, Honghe Hani and Yi Autonomous Prefecture.
 
 ## History
 Archives in Honghe Hani and Yi Autonomous Prefecture link Jianshui Yuhuang Pavilion and Chongwen Pagoda to Jianshui County.

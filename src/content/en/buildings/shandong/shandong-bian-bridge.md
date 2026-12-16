@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Bian Bridge is located at 35.6330 N, 117.4950 E in Sishui County, Jining City, Shandong Province. Bian Bridge belongs to the Tang-Jin building group of Sishui County. Bian Bridge joined the national list in 2006 near Jining City. Bian Bridge and Jining City heritage groups share Bridge links.
+Bian Bridge is a Tang-Jin building in Sishui County, Jining City, Shandong Province. Bian Bridge belongs to the Tang-Jin building group of Sishui County. Bian Bridge joined the national list in 2006 near Jining City. Bian Bridge and Jining City heritage groups share Bridge links.
 
 ## History
 Bian Bridge has Tang-Jin origins in Jining City. Bian Bridge keeps Bridge traditions near Jining City. Bian Bridge reflects Tang-Jin building practice in Sishui County.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Hujiagou Brick Pagoda represents Buddhist Pagodas heritage in Xingxian County, Lvliang City. Hujiagou Brick Pagoda belongs to the Ming building group of Xingxian County. Hujiagou Brick Pagoda joined the national list in 2019 near Lvliang City. Hujiagou Brick Pagoda carries Buddhist Pagodas heritage in Xingxian County, Lvliang City.
+Hujiagou Brick Pagoda is a Ming building recorded in Lvliang City. Hujiagou Brick Pagoda belongs to the Ming building group of Xingxian County. Hujiagou Brick Pagoda joined the national list in 2019 near Lvliang City. Hujiagou Brick Pagoda carries Buddhist Pagodas heritage in Xingxian County, Lvliang City.
 
 ## History
 Hujiagou Brick Pagoda has Ming origins in Lvliang City. Local records place Hujiagou Brick Pagoda within Xingxian County history. Records for Hujiagou Brick Pagoda place it in Xingxian County, Lvliang City.

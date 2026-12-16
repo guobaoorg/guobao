@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xingguo Temple Pagoda is a Song and building in Jiangyin City, Wuxi City, Jiangsu Province. Xingguo Temple Pagoda preserves Pavilion Style features in Jiangyin City. Xingguo Temple Pagoda joined the national list in 2013 near Wuxi City. Xingguo Temple Pagoda is recorded as Song and building in Jiangyin City.
+Xingguo Temple Pagoda represents Pavilion Style heritage in Jiangyin City, Wuxi City. Xingguo Temple Pagoda preserves Pavilion Style features in Jiangyin City. Xingguo Temple Pagoda joined the national list in 2013 near Wuxi City. Xingguo Temple Pagoda is recorded as Song and building in Jiangyin City.
 
 ## History
 Xingguo Temple Pagoda reflects Song and life in Jiangyin City. Xingguo Temple Pagoda keeps Pavilion Style traditions near Wuxi City. Xingguo Temple Pagoda reflects Song and building practice in Jiangyin City.

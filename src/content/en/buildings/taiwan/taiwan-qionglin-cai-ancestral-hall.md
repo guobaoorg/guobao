@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Qionglin Cai Ancestral Hall is located at 24.4550 N, 118.3082 E in Kinmen, Kinmen, Taiwan Province. Qionglin Cai Ancestral Hall lies in Taiwan Province, within Kinmen and Kinmen. Qionglin Cai Ancestral Hall is listed among Kinmen heritage sites. Qionglin Cai Ancestral Hall carries City Wall heritage in Kinmen, Kinmen.
+Qionglin Cai Ancestral Hall is a Qing Daoguang building in Kinmen, Kinmen, Taiwan Province. Qionglin Cai Ancestral Hall lies in Taiwan Province, within Kinmen and Kinmen. Qionglin Cai Ancestral Hall is listed among Kinmen heritage sites. Qionglin Cai Ancestral Hall carries City Wall heritage in Kinmen, Kinmen.
 
 ## History
-Qionglin Cai Ancestral Hall has Qing Daoguang origins in Kinmen. Qionglin Cai Ancestral Hall keeps City Wall traditions near Kinmen. Qionglin Cai Ancestral Hall lies within Taiwan Province at 24.4550 N, 118.3082 E.
+Qionglin Cai Ancestral Hall has Qing Daoguang origins in Kinmen. Qionglin Cai Ancestral Hall keeps City Wall traditions near Kinmen. Qionglin Cai Ancestral Hall belongs to the Qing Daoguang building heritage of Taiwan Province.
 
 ## Architecture
 Qionglin Cai Ancestral Hall shows Qing Daoguang building features in Kinmen. Qionglin Cai Ancestral Hall sits in Kinmen with City Wall features.

@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Saizong Temple represents Tibetan Buddhism heritage in Xinghai County, Hainan Tibetan Autonomous Prefecture. Saizong Temple is associated with Tibetan Buddhism in Xinghai County. Saizong Temple joined the national list in 2013 near Hainan Tibetan Autonomous Prefecture. Records for Saizong Temple place it in Xinghai County, Hainan Tibetan Autonomous Prefecture.
+Saizong Temple is a Republic building recorded in Hainan Tibetan Autonomous Prefecture. Saizong Temple is associated with Tibetan Buddhism in Xinghai County. Saizong Temple joined the national list in 2013 near Hainan Tibetan Autonomous Prefecture. Records for Saizong Temple place it in Xinghai County, Hainan Tibetan Autonomous Prefecture.
 
 ## History
 Saizong Temple has Republic origins in Hainan Tibetan Autonomous Prefecture. Saizong Temple keeps Tibetan Buddhism traditions near Hainan Tibetan Autonomous Prefecture. Saizong Temple reflects Republic building practice in Xinghai County.
 
 ## Architecture
-At 35.5094 N, 99.8012 E, Saizong Temple shows building form. Details of Saizong Temple show Tibetan Buddhism work in Xinghai County.
+Saizong Temple shows Republic building form in Xinghai County. Details of Saizong Temple show Tibetan Buddhism work in Xinghai County.
 
 ## Features
 Saizong Temple stands as a Republic building in Hainan Tibetan Autonomous Prefecture. Protecting Saizong Temple shapes Xinghai County and Hainan Tibetan Autonomous Prefecture.

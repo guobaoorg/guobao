@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yutang Kiln Site stands at 30.9723 N, 103.6035 E in Dujiangyan City, Chengdu City. Yutang Kiln Site is associated with Large Archaeological in Dujiangyan City. Yutang Kiln Site joined the national list in 2013 near Chengdu City. Yutang Kiln Site reflects Northern Song building practice in Dujiangyan City.
+Yutang Kiln Site belongs to the Northern Song site group of Dujiangyan City. Yutang Kiln Site is associated with Large Archaeological in Dujiangyan City. Yutang Kiln Site joined the national list in 2013 near Chengdu City. Yutang Kiln Site reflects Northern Song building practice in Dujiangyan City.
 
 ## History
 Records in Chengdu City document Yutang Kiln Site and Dujiangyan City history. Local records place Yutang Kiln Site within Dujiangyan City history. Yutang Kiln Site carries Large Archaeological heritage in Dujiangyan City, Chengdu City.

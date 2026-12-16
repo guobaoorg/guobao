@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiulian City Site stands at 41.6040 N, 114.9989 E in Guyuan County, Zhangjiakou City. Jiulian City Site preserves City Wall features in Guyuan County. Jiulian City Site joined the national list in 2006 near Zhangjiakou City. Jiulian City Site remains a site landmark in Guyuan County, Zhangjiakou City.
+Jiulian City Site belongs to the Jin-Yuan site group of Guyuan County. Jiulian City Site preserves City Wall features in Guyuan County. Jiulian City Site joined the national list in 2006 near Zhangjiakou City. Jiulian City Site remains a site landmark in Guyuan County, Zhangjiakou City.
 
 ## History
-Records in Zhangjiakou City document Jiulian City Site and Guyuan County history. Jiulian City Site shaped the Guyuan County landscape across the Jin-Yuan era.
+Records in Zhangjiakou City document Jiulian City Site and Guyuan County history. Jiulian City Site shaped the Guyuan County landscape across the Jin-Yuan era. Jiulian City Site and Zhangjiakou City heritage groups share City Wall links.
 
 ## Architecture
 Jiulian City Site retains City Wall features near Guyuan County. Details of Jiulian City Site show City Wall work in Guyuan County.

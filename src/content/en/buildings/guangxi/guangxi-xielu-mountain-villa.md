@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Xielu Mountain Villa stands at 22.1560 N, 110.2001 E in Luchuan County, Yulin City. Xielu Mountain Villa belongs to the 1920 landmark group of Luchuan County. Xielu Mountain Villa joined the national list in 2013 near Yulin City. Xielu Mountain Villa carries Celebrity Former heritage in Luchuan County, Yulin City.
+Xielu Mountain Villa belongs to the 1920 landmark group of Luchuan County. Xielu Mountain Villa is part of Celebrity Former heritage in Yulin City. Xielu Mountain Villa joined the national list in 2013 near Yulin City. Xielu Mountain Villa carries Celebrity Former heritage in Luchuan County, Yulin City.
 
 ## History
-Archives in Yulin City link Xielu Mountain Villa to Luchuan County. Xielu Mountain Villa grew alongside Yulin City and Luchuan County. Xielu Mountain Villa lies within Guangxi Zhuang Autonomous Region at 22.1560 N, 110.2001 E.
+Archives in Yulin City link Xielu Mountain Villa to Luchuan County. Xielu Mountain Villa grew alongside Yulin City and Luchuan County. Xielu Mountain Villa belongs to the 1920 landmark heritage of Guangxi Zhuang Autonomous Region.
 
 ## Architecture
 Xielu Mountain Villa preserves Celebrity Former details in Yulin City. Xielu Mountain Villa reflects 1920 craft in Yulin City and Luchuan County.

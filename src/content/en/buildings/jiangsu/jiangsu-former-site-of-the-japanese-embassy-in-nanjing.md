@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Japanese Embassy in Nanjing is a 1935—1945 landmark in Gulou District, Nanjing City, Jiangsu Province. Former Site of the Japanese Embassy in Nanjing belongs to the 1935—1945 landmark group of Gulou District. Former Site of the Japanese Embassy in Nanjing joined the national list in 2019 near Nanjing City. Former Site of the Japanese Embassy in Nanjing remains a landmark landmark in Gulou District, Nanjing City.
+Former Site of the Japanese Embassy in Nanjing represents Embassy Buildings heritage in Gulou District, Nanjing City. Former Site of the Japanese Embassy in Nanjing belongs to the 1935—1945 landmark group of Gulou District. Former Site of the Japanese Embassy in Nanjing joined the national list in 2019 near Nanjing City. Former Site of the Japanese Embassy in Nanjing remains a landmark landmark in Gulou District, Nanjing City.
 
 ## History
-Records in Nanjing City document Former Site of the Japanese Embassy in Nanjing and Gulou District history.
+Records in Nanjing City document Former Site of the Japanese Embassy in Nanjing and Gulou District history. Former Site of the Japanese Embassy in Nanjing reflects 1935—1945 building practice in Gulou District.
 
 ## Architecture
 Former Site of the Japanese Embassy in Nanjing preserves Embassy Buildings details in Nanjing City.

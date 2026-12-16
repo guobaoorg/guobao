@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yijiapu Site is located at 34.3770 N, 107.8957 E in Fufeng County, Baoji City, Shaanxi Province. Yijiapu Site is associated with Yangshao in Fufeng County. Yijiapu Site joined the national list in 2013 near Baoji City. Yijiapu Site and Baoji City heritage groups share Yangshao links.
+Yijiapu Site is a Neolithic site in Fufeng County, Baoji City, Shaanxi Province. Yijiapu Site is associated with Yangshao in Fufeng County. Yijiapu Site joined the national list in 2013 near Baoji City. Yijiapu Site and Baoji City heritage groups share Yangshao links.
 
 ## History
 Archives in Baoji City link Yijiapu Site to Fufeng County. Yijiapu Site grew alongside Baoji City and Fufeng County. Yijiapu Site is recorded as Neolithic site in Fufeng County.

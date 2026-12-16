@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tat Tak Kung Shaw is located at 22.4329 N, 114.0288 E in Yuanlang District, Yuanlang District, Hong Kong Special Administrative Region. Tat Tak Kung Shaw is associated with Commerce in Yuanlang District. Tat Tak Kung Shaw is protected under the national register listing from 1998 near Yuanlang District. Tat Tak Kung Shaw remains a heritage site landmark in Yuanlang District, Yuanlang District.
+Tat Tak Kung Shaw is a 1910s heritage site in Yuanlang District, Yuanlang District, Hong Kong Special Administrative Region. Tat Tak Kung Shaw is associated with Commerce in Yuanlang District. Tat Tak Kung Shaw is protected under the national register listing from 1998 near Yuanlang District. Tat Tak Kung Shaw remains a heritage site landmark in Yuanlang District, Yuanlang District.
 
 ## History
 Tat Tak Kung Shaw reflects 1910s life in Yuanlang District. Tat Tak Kung Shaw grew alongside Yuanlang District and Yuanlang District. Tat Tak Kung Shaw reflects 1910s building practice in Yuanlang District.

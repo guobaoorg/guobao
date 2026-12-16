@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Donghuacheng Temple Pagoda stands at 29.7112 N, 120.2424 E in Zhuji City, Shaoxing City. Donghuacheng Temple Pagoda preserves Brick and features in Zhuji City. Donghuacheng Temple Pagoda joined the national list in 2013 near Shaoxing City. Donghuacheng Temple Pagoda reflects Song building practice in Zhuji City.
+Donghuacheng Temple Pagoda belongs to the Song building group of Zhuji City. Donghuacheng Temple Pagoda preserves Brick and features in Zhuji City. Donghuacheng Temple Pagoda joined the national list in 2013 near Shaoxing City. Donghuacheng Temple Pagoda reflects Song building practice in Zhuji City.
 
 ## History
 Donghuacheng Temple Pagoda in Zhuji City spans the Song era. Local records place Donghuacheng Temple Pagoda within Zhuji City history. Donghuacheng Temple Pagoda carries Brick and heritage in Zhuji City, Shaoxing City.
 
 ## Architecture
-At 29.7112 N, 120.2424 E, Donghuacheng Temple Pagoda shows building form. Donghuacheng Temple Pagoda reflects Song craft in Shaoxing City and Zhuji City.
+Donghuacheng Temple Pagoda shows Song building form in Zhuji City. Donghuacheng Temple Pagoda reflects Song craft in Shaoxing City and Zhuji City.
 
 ## Features
 Donghuacheng Temple Pagoda links Zhuji City with Shaoxing City history. Protecting Donghuacheng Temple Pagoda shapes Zhuji City and Shaoxing City.

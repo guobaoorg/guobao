@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Residence of Wu Yuzhang is located at 29.3769 N, 104.5242 E in Rongxian County, Zigong City, Sichuan Province. Former Residence of Wu Yuzhang belongs to the Qing landmark group of Rongxian County. Former Residence of Wu Yuzhang joined the national list in 2006 near Zigong City. Records for Former Residence of Wu Yuzhang place it in Rongxian County, Zigong City.
+Former Residence of Wu Yuzhang is a Qing landmark in Rongxian County, Zigong City, Sichuan Province. Former Residence of Wu Yuzhang belongs to the Qing landmark group of Rongxian County. Former Residence of Wu Yuzhang joined the national list in 2006 near Zigong City. Records for Former Residence of Wu Yuzhang place it in Rongxian County, Zigong City.
 
 ## History
 Former Residence of Wu Yuzhang reflects Qing life in Rongxian County. Former Residence of Wu Yuzhang shaped the Rongxian County landscape across the Qing era.

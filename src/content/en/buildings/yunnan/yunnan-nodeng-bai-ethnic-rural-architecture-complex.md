@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Nodeng Bai Ethnic Rural Architecture Complex is a Ming-Qing building in Yunlong County, Dali Bai Autonomous Prefecture, Yunnan Province. Nodeng Bai Ethnic Rural Architecture Complex lies in Yunnan Province, within Dali Bai Autonomous Prefecture and Yunlong County. Nodeng Bai Ethnic Rural Architecture Complex joined the national list in 2013 near Dali Bai Autonomous Prefecture. Nodeng Bai Ethnic Rural Architecture Complex reflects Ming-Qing building practice in Yunlong County.
+Nodeng Bai Ethnic Rural Architecture Complex represents Residence heritage in Yunlong County, Dali Bai Autonomous Prefecture. Nodeng Bai Ethnic Rural Architecture Complex lies in Yunnan Province, within Dali Bai Autonomous Prefecture and Yunlong County. Nodeng Bai Ethnic Rural Architecture Complex joined the national list in 2013 near Dali Bai Autonomous Prefecture. Nodeng Bai Ethnic Rural Architecture Complex reflects Ming-Qing building practice in Yunlong County.
 
 ## History
 Archives in Dali Bai Autonomous Prefecture link Nodeng Bai Ethnic Rural Architecture Complex to Yunlong County. Nodeng Bai Ethnic Rural Architecture Complex carries Residence heritage in Yunlong County, Dali Bai Autonomous Prefecture.

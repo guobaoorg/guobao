@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Qiongya Workers and Peasants Red Army Yunlong Reorganization is located at 20.0052 N, 110.3496 E in Qiongshan District, Haikou City, Hainan Province. Former Site of Qiongya Workers and Peasants Red Army Yunlong Reorganization is associated with Revolutionary Site in Qiongshan District. Former Site of Qiongya Workers and Peasants Red Army Yunlong Reorganization joined the national list in 2019 near Haikou City.
+Former Site of Qiongya Workers and Peasants Red Army Yunlong Reorganization is a 1938 landmark in Qiongshan District, Haikou City, Hainan Province. Former Site of Qiongya Workers and Peasants Red Army Yunlong Reorganization is associated with Revolutionary Site in Qiongshan District. Former Site of Qiongya Workers and Peasants Red Army Yunlong Reorganization joined the national list in 2019 near Haikou City. Records for Former Site of Qiongya Workers and Peasants Red Army Yunlong Reorganization place it in Qiongshan District, Haikou City.
 
 ## History
 Archives in Haikou City link Former Site of Qiongya Workers and Peasants Red Army Yunlong Reorganization to Qiongshan District.

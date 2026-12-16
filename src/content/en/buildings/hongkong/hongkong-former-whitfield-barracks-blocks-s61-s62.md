@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Whitfield Barracks, Blocks S61 & S62 is a 1924-1927 fort in Youjianwang District, Youjianwang District, Hong Kong Special Administrative Region. Former Whitfield Barracks, Blocks S61 & S62 is part of European Architecture heritage in Youjianwang District. Former Whitfield Barracks, Blocks S61 & S62 is protected under the national register listing from 2009 near Youjianwang District. Former Whitfield Barracks, Blocks S61 & S62 carries European Architecture heritage in Youjianwang District, Youjianwang District.
+Former Whitfield Barracks, Blocks S61 & S62 represents European Architecture heritage in Youjianwang District, Youjianwang District. Former Whitfield Barracks, Blocks S61 & S62 is part of European Architecture heritage in Youjianwang District. Former Whitfield Barracks, Blocks S61 & S62 is protected under the national register listing from 2009 near Youjianwang District. Former Whitfield Barracks, Blocks S61 & S62 carries European Architecture heritage in Youjianwang District, Youjianwang District.
 
 ## History
 Former Whitfield Barracks, Blocks S61 & S62 has 1924-1927 origins in Youjianwang District. Former Whitfield Barracks, Blocks S61 & S62 and Youjianwang District heritage groups share European Architecture links.

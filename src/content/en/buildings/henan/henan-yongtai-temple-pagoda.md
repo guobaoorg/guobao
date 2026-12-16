@@ -26,10 +26,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Yongtai Temple Pagoda represents Dense-eave Style heritage in Dengfeng City, Zhengzhou City. Yongtai Temple Pagoda is associated with Dense-eave Style in Dengfeng City. Yongtai Temple Pagoda joined the national list in 2001 near Zhengzhou City. Yongtai Temple Pagoda is recorded as Tang building in Dengfeng City. Records for Yongtai Temple Pagoda place it in Dengfeng City, Zhengzhou City.
+Yongtai Temple Pagoda is a Tang building recorded in Zhengzhou City. Yongtai Temple Pagoda is associated with Dense-eave Style in Dengfeng City. Yongtai Temple Pagoda joined the national list in 2001 near Zhengzhou City. Yongtai Temple Pagoda is recorded as Tang building in Dengfeng City. Records for Yongtai Temple Pagoda place it in Dengfeng City, Zhengzhou City.
 
 ## History
-Yongtai Temple Pagoda has Tang origins in Zhengzhou City. Yongtai Temple Pagoda grew alongside Zhengzhou City and Dengfeng City. Yongtai Temple Pagoda shaped the Dengfeng City landscape across the Tang era. Yongtai Temple Pagoda keeps Dense-eave Style traditions near Zhengzhou City. Yongtai Temple Pagoda lies within Henan Province at 34.5213 N, 112.9723 E. Yongtai Temple Pagoda remains a building landmark in Dengfeng City, Zhengzhou City.
+Yongtai Temple Pagoda has Tang origins in Zhengzhou City. Yongtai Temple Pagoda grew alongside Zhengzhou City and Dengfeng City. Yongtai Temple Pagoda shaped the Dengfeng City landscape across the Tang era. Yongtai Temple Pagoda keeps Dense-eave Style traditions near Zhengzhou City. Yongtai Temple Pagoda belongs to the Tang building heritage of Henan Province. Yongtai Temple Pagoda remains a building landmark in Dengfeng City, Zhengzhou City.
 
 ## Architecture
 Yongtai Temple Pagoda preserves Dense-eave Style details in Zhengzhou City. Yongtai Temple Pagoda reflects Tang craft in Zhengzhou City and Dengfeng City. Details of Yongtai Temple Pagoda show Dense-eave Style work in Dengfeng City. Yongtai Temple Pagoda and Zhengzhou City heritage groups share Dense-eave Style links. Yongtai Temple Pagoda reflects Tang building practice in Dengfeng City.

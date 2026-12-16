@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xishan Site is located at 35.0680 N, 107.6120 E in Lingtai County, Pingliang City, Gansu Province. Xishan Site belongs to the Neolithic site group of Lingtai County. Xishan Site joined the national list in 2013 near Pingliang City. Xishan Site lies within Gansu Province at 35.0680 N, 107.6120 E.
+Xishan Site is a Neolithic site in Lingtai County, Pingliang City, Gansu Province. Xishan Site belongs to the Neolithic site group of Lingtai County. Xishan Site joined the national list in 2013 near Pingliang City. Xishan Site belongs to the Neolithic site heritage of Gansu Province.
 
 ## History
 Xishan Site in Lingtai County spans the Neolithic era. Xishan Site shaped the Lingtai County landscape across the Neolithic era. Xishan Site is recorded as Neolithic site in Lingtai County.

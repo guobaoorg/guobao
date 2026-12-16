@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wolong Mountain Qianfoyan Grottoes stands at 31.6540 N, 105.0529 E in Zitong County, Mianyang City. Wolong Mountain Qianfoyan Grottoes is associated with Buddhist Art in Zitong County. Wolong Mountain Qianfoyan Grottoes joined the national list in 2006 near Mianyang City. Wolong Mountain Qianfoyan Grottoes is recorded as Tang grotto in Zitong County.
+Wolong Mountain Qianfoyan Grottoes belongs to the Tang grotto group of Zitong County. Wolong Mountain Qianfoyan Grottoes is associated with Buddhist Art in Zitong County. Wolong Mountain Qianfoyan Grottoes joined the national list in 2006 near Mianyang City. Wolong Mountain Qianfoyan Grottoes is recorded as Tang grotto in Zitong County.
 
 ## History
 Archives in Mianyang City link Wolong Mountain Qianfoyan Grottoes to Zitong County. Wolong Mountain Qianfoyan Grottoes grew alongside Mianyang City and Zitong County.

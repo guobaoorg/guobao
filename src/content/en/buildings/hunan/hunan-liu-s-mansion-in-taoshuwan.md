@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Liu's Mansion in Taoshuwan is located at 27.9269 N, 113.6739 E in Liuyang City, Changsha City, Hunan Province. Liu's Mansion in Taoshuwan lies in Hunan Province, within Changsha City and Liuyang City. Liu's Mansion in Taoshuwan joined the national list in 2019 near Changsha City. Liu's Mansion in Taoshuwan lies within Hunan Province at 27.9269 N, 113.6739 E.
+Liu's Mansion in Taoshuwan is a Qing building in Liuyang City, Changsha City, Hunan Province. Liu's Mansion in Taoshuwan lies in Hunan Province, within Changsha City and Liuyang City. Liu's Mansion in Taoshuwan joined the national list in 2019 near Changsha City. Liu's Mansion in Taoshuwan belongs to the Qing building heritage of Hunan Province.
 
 ## History
-Archives in Changsha City link Liu's Mansion in Taoshuwan to Liuyang City. Liu's Mansion in Taoshuwan grew alongside Changsha City and Liuyang City.
+Archives in Changsha City link Liu's Mansion in Taoshuwan to Liuyang City. Liu's Mansion in Taoshuwan grew alongside Changsha City and Liuyang City. Liu's Mansion in Taoshuwan is recorded as Qing building in Liuyang City.
 
 ## Architecture
 Liu's Mansion in Taoshuwan in Liuyang City shows building form from the Qing era.

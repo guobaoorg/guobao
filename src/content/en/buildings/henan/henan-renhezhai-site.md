@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Renhezhai Site is located at 34.4290 N, 113.6444 E in Xinzheng City, Zhengzhou City, Henan Province. Renhezhai Site preserves Longshan Culture features in Xinzheng City. Renhezhai Site joined the national list in 2013 near Zhengzhou City. Renhezhai Site is recorded as Neolithic site in Xinzheng City.
+Renhezhai Site is a Neolithic site in Xinzheng City, Zhengzhou City, Henan Province. Renhezhai Site preserves Longshan Culture features in Xinzheng City. Renhezhai Site joined the national list in 2013 near Zhengzhou City. Renhezhai Site is recorded as Neolithic site in Xinzheng City.
 
 ## History
 Records in Zhengzhou City document Renhezhai Site and Xinzheng City history. Renhezhai Site keeps Longshan Culture traditions near Zhengzhou City. Renhezhai Site reflects Neolithic building practice in Xinzheng City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ganlu Temple Iron Pagoda represents Octagonal heritage in Runzhou District, Zhenjiang City. Ganlu Temple Iron Pagoda is associated with Octagonal in Runzhou District. Ganlu Temple Iron Pagoda joined the national list in 2013 near Zhenjiang City. Ganlu Temple Iron Pagoda carries Octagonal heritage in Runzhou District, Zhenjiang City.
+Ganlu Temple Iron Pagoda is a Song and building recorded in Zhenjiang City. Ganlu Temple Iron Pagoda is associated with Octagonal in Runzhou District. Ganlu Temple Iron Pagoda joined the national list in 2013 near Zhenjiang City. Ganlu Temple Iron Pagoda carries Octagonal heritage in Runzhou District, Zhenjiang City.
 
 ## History
 Ganlu Temple Iron Pagoda reflects Song and life in Runzhou District. Ganlu Temple Iron Pagoda grew alongside Zhenjiang City and Runzhou District. Records for Ganlu Temple Iron Pagoda place it in Runzhou District, Zhenjiang City.

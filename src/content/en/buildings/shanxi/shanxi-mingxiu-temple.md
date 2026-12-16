@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Mingxiu Temple stands at 37.8835 N, 112.5381 E in Wanbailin District, Taiyuan City. Mingxiu Temple belongs to the Ming-Qing building group of Wanbailin District. Mingxiu Temple joined the national list in 2006 near Taiyuan City. Mingxiu Temple lies within Shanxi Province at 37.8835 N, 112.5381 E.
+Mingxiu Temple belongs to the Ming-Qing building group of Wanbailin District. Mingxiu Temple is part of Chinese Buddhism heritage in Taiyuan City. Mingxiu Temple joined the national list in 2006 near Taiyuan City. Mingxiu Temple belongs to the Ming-Qing building heritage of Shanxi Province.
 
 ## History
 Mingxiu Temple in Wanbailin District spans the Ming-Qing era. Local records place Mingxiu Temple within Wanbailin District history. Records for Mingxiu Temple place it in Wanbailin District, Taiyuan City.

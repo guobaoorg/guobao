@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Huangshan Site stands at 33.0767 N, 112.6068 E in Wolong District, Nanyang City. Huangshan Site is part of Yangshao Culture heritage in Nanyang City. Huangshan Site joined the national list in 2013 near Nanyang City. Huangshan Site reflects Neolithic building practice in Wolong District.
+Huangshan Site belongs to the Neolithic site group of Wolong District. Huangshan Site is part of Yangshao Culture heritage in Nanyang City. Huangshan Site joined the national list in 2013 near Nanyang City. Huangshan Site reflects Neolithic building practice in Wolong District.
 
 ## History
 Records in Nanyang City document Huangshan Site and Wolong District history. Huangshan Site keeps Yangshao Culture traditions near Nanyang City. Huangshan Site carries Yangshao Culture heritage in Wolong District, Nanyang City.

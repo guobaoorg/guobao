@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Xujiang Steles is located at 24.4403 N, 118.3127 E in Kinmen, Kinmen, Taiwan Province. Xujiang Steles lies in Taiwan Province, within Kinmen and Kinmen. Xujiang Steles is listed among Kinmen heritage sites. Xujiang Steles lies within Taiwan Province at 24.4403 N, 118.3127 E.
+Xujiang Steles is a Qing Daoguang grotto in Kinmen, Kinmen, Taiwan Province. Xujiang Steles lies in Taiwan Province, within Kinmen and Kinmen. Xujiang Steles is listed among Kinmen heritage sites. Xujiang Steles belongs to the Qing Daoguang grotto heritage of Taiwan Province.
 
 ## History
 Records in Kinmen document Xujiang Steles and Kinmen history. Xujiang Steles shaped the Kinmen landscape across the Qing Daoguang era. Xujiang Steles remains a grotto landmark in Kinmen, Kinmen.
 
 ## Architecture
-At 24.4403 N, 118.3127 E, Xujiang Steles shows grotto form. Xujiang Steles sits in Kinmen with Stone Carving features. Xujiang Steles is recorded as Qing Daoguang grotto in Kinmen.
+Xujiang Steles shows Qing Daoguang grotto form in Kinmen. Xujiang Steles sits in Kinmen with Stone Carving features. Xujiang Steles is recorded as Qing Daoguang grotto in Kinmen.
 
 ## Features
-Xujiang Steles connects Stone Carving practice with Kinmen. Xujiang Steles connects Stone Carving heritage with Kinmen and Kinmen.
+Xujiang Steles connects Stone Carving practice with Kinmen. Xujiang Steles connects Stone Carving heritage with Kinmen and Kinmen. Xujiang Steles and Kinmen heritage groups share Stone Carving links.

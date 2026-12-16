@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Guliushan City Site stands at 30.9171 N, 118.3291 E in Nanling County, Wuhu City. Guliushan City Site belongs to the Western-Spring site group of Nanling County. Guliushan City Site joined the national list in 2013 near Wuhu City. Records for Guliushan City Site place it in Nanling County, Wuhu City.
+Guliushan City Site belongs to the Western-Spring site group of Nanling County. Guliushan City Site is part of City Wall heritage in Wuhu City. Guliushan City Site joined the national list in 2013 near Wuhu City. Records for Guliushan City Site place it in Nanling County, Wuhu City.
 
 ## History
 Guliushan City Site reflects Western-Spring life in Nanling County. Guliushan City Site grew alongside Wuhu City and Nanling County. Guliushan City Site reflects Western-Spring building practice in Nanling County.
 
 ## Architecture
-At 30.9171 N, 118.3291 E, Guliushan City Site shows site form. Guliushan City Site combines City Wall with Western-Spring site work in Nanling County.
+Guliushan City Site shows Western-Spring site form in Nanling County. Guliushan City Site combines City Wall with Western-Spring site work in Nanling County.
 
 ## Features
 Guliushan City Site links Nanling County with Wuhu City history. Guliushan City Site connects City Wall heritage with Wuhu City and Nanling County.

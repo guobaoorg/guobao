@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jingping Village Ancient Architecture Complex is a Ming-Qing building in Zhongfang County, Huaihua City, Hunan Province. Jingping Village Ancient Architecture Complex lies in Hunan Province, within Huaihua City and Zhongfang County. Jingping Village Ancient Architecture Complex joined the national list in 2013 near Huaihua City. Records for Jingping Village Ancient Architecture Complex place it in Zhongfang County, Huaihua City.
+Jingping Village Ancient Architecture Complex represents Residence heritage in Zhongfang County, Huaihua City. Jingping Village Ancient Architecture Complex lies in Hunan Province, within Huaihua City and Zhongfang County. Jingping Village Ancient Architecture Complex joined the national list in 2013 near Huaihua City. Records for Jingping Village Ancient Architecture Complex place it in Zhongfang County, Huaihua City.
 
 ## History
 Records in Huaihua City document Jingping Village Ancient Architecture Complex and Zhongfang County history.

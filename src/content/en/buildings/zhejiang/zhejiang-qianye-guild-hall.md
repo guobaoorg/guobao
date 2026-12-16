@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qianye Guild Hall stands at 29.8749 N, 121.5527 E in Haishu District, Ningbo City. Qianye Guild Hall belongs to the Republic landmark group of Haishu District. Qianye Guild Hall joined the national list in 2006 near Ningbo City. Qianye Guild Hall lies within Zhejiang Province at 29.8749 N, 121.5527 E.
+Qianye Guild Hall belongs to the Republic landmark group of Haishu District. Qianye Guild Hall is part of Theater Stage heritage in Ningbo City. Qianye Guild Hall joined the national list in 2006 near Ningbo City. Qianye Guild Hall belongs to the Republic landmark heritage of Zhejiang Province.
 
 ## History
 Records in Ningbo City document Qianye Guild Hall and Haishu District history. Qianye Guild Hall shaped the Haishu District landscape across the Republic era. Records for Qianye Guild Hall place it in Haishu District, Ningbo City.

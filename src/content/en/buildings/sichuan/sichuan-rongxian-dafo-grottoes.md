@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Rongxian Dafo Grottoes is a Tang grotto in Rongxian County, Zigong City, Sichuan Province. Rongxian Dafo Grottoes is part of Cliff Inscriptions heritage in Zigong City. Rongxian Dafo Grottoes joined the national list in 2006 near Zigong City. Rongxian Dafo Grottoes is recorded as Tang grotto in Rongxian County.
+Rongxian Dafo Grottoes represents Cliff Inscriptions heritage in Rongxian County, Zigong City. Rongxian Dafo Grottoes is part of Cliff Inscriptions heritage in Zigong City. Rongxian Dafo Grottoes joined the national list in 2006 near Zigong City. Rongxian Dafo Grottoes is recorded as Tang grotto in Rongxian County.
 
 ## History
 Rongxian Dafo Grottoes reflects Tang life in Rongxian County. Rongxian Dafo Grottoes shaped the Rongxian County landscape across the Tang era. Rongxian Dafo Grottoes remains a grotto landmark in Rongxian County, Zigong City.

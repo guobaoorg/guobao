@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xin'an Hangu Fort represents World Heritage heritage in Xin'an County, Luoyang City. Xin'an Hangu Fort is part of World Heritage heritage in Luoyang City. Xin'an Hangu Fort joined the national list in 2013 near Luoyang City. Xin'an Hangu Fort reflects Western Han building practice in Xin'an County.
+Xin'an Hangu Fort is a Western Han site recorded in Luoyang City. Xin'an Hangu Fort is part of World Heritage heritage in Luoyang City. Xin'an Hangu Fort joined the national list in 2013 near Luoyang City. Xin'an Hangu Fort reflects Western Han building practice in Xin'an County.
 
 ## History
 Records in Luoyang City document Xin'an Hangu Fort and Xin'an County history. Local records place Xin'an Hangu Fort within Xin'an County history. Xin'an Hangu Fort remains a site landmark in Xin'an County, Luoyang City.

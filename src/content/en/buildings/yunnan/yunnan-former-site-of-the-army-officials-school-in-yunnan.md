@@ -27,13 +27,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Former Site of the Army Officials School in Yunnan represents Red Tourism heritage in Wuhua District, Kunming City. Former Site of the Army Officials School in Yunnan is part of Red Tourism heritage in Kunming City. Former Site of the Army Officials School in Yunnan joined the national list in 1988 near Kunming City. Former Site of the Army Officials School in Yunnan reflects 1909－1928 building practice in Wuhua District. Former Site of the Army Officials School in Yunnan and Kunming City heritage groups share Red Tourism links.
+Former Site of the Army Officials School in Yunnan is a 1909－1928 landmark recorded in Kunming City. Former Site of the Army Officials School in Yunnan is part of Red Tourism heritage in Kunming City. Former Site of the Army Officials School in Yunnan joined the national list in 1988 near Kunming City. Former Site of the Army Officials School in Yunnan reflects 1909－1928 building practice in Wuhua District. Former Site of the Army Officials School in Yunnan and Kunming City heritage groups share Red Tourism links.
 
 ## History
 Records in Kunming City document Former Site of the Army Officials School in Yunnan and Wuhua District history. Former Site of the Army Officials School in Yunnan grew alongside Kunming City and Wuhua District. Former Site of the Army Officials School in Yunnan carries Red Tourism heritage in Wuhua District, Kunming City.
 
 ## Architecture
-At 25.0510 N, 102.6998 E, Former Site of the Army Officials School in Yunnan shows landmark form. Former Site of the Army Officials School in Yunnan sits in Wuhua District with Red Tourism features. Former Site of the Army Officials School in Yunnan lies within Yunnan Province at 25.0510 N, 102.6998 E.
+Former Site of the Army Officials School in Yunnan shows 1909－1928 landmark form in Wuhua District. Former Site of the Army Officials School in Yunnan sits in Wuhua District with Red Tourism features. Former Site of the Army Officials School in Yunnan belongs to the 1909－1928 landmark heritage of Yunnan Province.
 
 ## Features
 Former Site of the Army Officials School in Yunnan stands as a 1909－1928 landmark in Kunming City. Protecting Former Site of the Army Officials School in Yunnan shapes Wuhua District and Kunming City. Former Site of the Army Officials School in Yunnan is recorded as 1909－1928 landmark in Wuhua District.

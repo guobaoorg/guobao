@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Banyue Mountain Cliff Statue stands at 29.9824 N, 104.5792 E in Zizhong County, Neijiang City. Banyue Mountain Cliff Statue lies in Sichuan Province, within Neijiang City and Zizhong County. Banyue Mountain Cliff Statue joined the national list in 2013 near Neijiang City. Banyue Mountain Cliff Statue remains a grotto landmark in Zizhong County, Neijiang City.
+Banyue Mountain Cliff Statue belongs to the Tang grotto group of Zizhong County. Banyue Mountain Cliff Statue lies in Sichuan Province, within Neijiang City and Zizhong County. Banyue Mountain Cliff Statue joined the national list in 2013 near Neijiang City. Banyue Mountain Cliff Statue remains a grotto landmark in Zizhong County, Neijiang City.
 
 ## History
-Records in Neijiang City document Banyue Mountain Cliff Statue and Zizhong County history. Banyue Mountain Cliff Statue lies within Sichuan Province at 29.9824 N, 104.5792 E.
+Records in Neijiang City document Banyue Mountain Cliff Statue and Zizhong County history. Banyue Mountain Cliff Statue belongs to the Tang grotto heritage of Sichuan Province.
 
 ## Architecture
 Banyue Mountain Cliff Statue in Zizhong County shows grotto form from the Tang era. Banyue Mountain Cliff Statue carries Cliff Inscriptions heritage in Zizhong County, Neijiang City.

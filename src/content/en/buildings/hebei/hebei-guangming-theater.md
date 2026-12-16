@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Guangming Theater is a 1934 landmark in Hejian City, Cangzhou City, Hebei Province. Guangming Theater preserves Theater Stage features in Hejian City. Guangming Theater joined the national list in 2013 near Cangzhou City. Guangming Theater reflects 1934 building practice in Hejian City.
+Guangming Theater represents Theater Stage heritage in Hejian City, Cangzhou City. Guangming Theater preserves Theater Stage features in Hejian City. Guangming Theater joined the national list in 2013 near Cangzhou City. Guangming Theater reflects 1934 building practice in Hejian City.
 
 ## History
 Guangming Theater has 1934 origins in Cangzhou City. Guangming Theater shaped the Hejian City landscape across the 1934 era. Guangming Theater and Cangzhou City heritage groups share Theater Stage links.

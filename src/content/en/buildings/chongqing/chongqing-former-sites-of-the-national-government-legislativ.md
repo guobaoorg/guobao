@@ -31,7 +31,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Sites of the National Government Legislative Yuan, Judicial Yuan, and Mongolian Tibetan Commission is a 1937—1946 landmark in Yuzhong District, Chongqing City, Chongqing City. Former Sites of the National Government Legislative Yuan, Judicial Yuan, and Mongolian Tibetan Commission is part of Revolutionary Site heritage in Chongqing City. Former Sites of the National Government Legislative Yuan, Judicial Yuan, and Mongolian Tibetan Commission joined the national list in 2013 near Chongqing City.
+Former Sites of the National Government Legislative Yuan, Judicial Yuan, and Mongolian Tibetan Commission represents Revolutionary Site heritage in Yuzhong District, Chongqing City. Former Sites of the National Government Legislative Yuan, Judicial Yuan, and Mongolian Tibetan Commission is part of Revolutionary Site heritage in Chongqing City. Former Sites of the National Government Legislative Yuan, Judicial Yuan, and Mongolian Tibetan Commission joined the national list in 2013 near Chongqing City.
 
 ## History
 Former Sites of the National Government Legislative Yuan, Judicial Yuan, and Mongolian Tibetan Commission has 1937—1946 origins in Chongqing City.

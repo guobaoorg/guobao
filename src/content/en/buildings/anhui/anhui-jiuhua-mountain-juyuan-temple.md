@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiuhua Mountain Juyuan Temple is located at 30.4830 N, 117.7993 E in Qingyang County, Chizhou City, Anhui Province. Jiuhua Mountain Juyuan Temple is part of Chinese Buddhism heritage in Chizhou City. Jiuhua Mountain Juyuan Temple joined the national list in 2013 near Chizhou City. Records for Jiuhua Mountain Juyuan Temple place it in Qingyang County, Chizhou City.
+Jiuhua Mountain Juyuan Temple is a Republic building in Qingyang County, Chizhou City, Anhui Province. Jiuhua Mountain Juyuan Temple is part of Chinese Buddhism heritage in Chizhou City. Jiuhua Mountain Juyuan Temple joined the national list in 2013 near Chizhou City. Records for Jiuhua Mountain Juyuan Temple place it in Qingyang County, Chizhou City.
 
 ## History
 Archives in Chizhou City link Jiuhua Mountain Juyuan Temple to Qingyang County. Jiuhua Mountain Juyuan Temple keeps Chinese Buddhism traditions near Chizhou City.

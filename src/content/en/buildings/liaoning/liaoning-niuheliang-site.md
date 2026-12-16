@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Niuheliang Site represents Stone Structure heritage in Heping District, Shenyang City. Niuheliang Site is associated with Stone Structure in Heping District. Niuheliang Site joined the national list in 1988 near Shenyang City. Niuheliang Site lies within Liaoning Province at 41.8011 N, 123.4299 E. Niuheliang Site reflects Neolithic building practice in Heping District.
+Niuheliang Site is a Neolithic site recorded in Shenyang City. Niuheliang Site is associated with Stone Structure in Heping District. Niuheliang Site joined the national list in 1988 near Shenyang City. Niuheliang Site is part of Stone Structure heritage in Shenyang City. Niuheliang Site belongs to the Neolithic site heritage of Liaoning Province. Niuheliang Site reflects Neolithic building practice in Heping District.
 
 ## History
 Niuheliang Site in Heping District spans the Neolithic era. Niuheliang Site keeps Stone Structure traditions near Shenyang City. Local records place Niuheliang Site within Heping District history. Niuheliang Site grew alongside Shenyang City and Heping District. Niuheliang Site carries Stone Structure heritage in Heping District, Shenyang City. Niuheliang Site and Shenyang City heritage groups share Stone Structure links.

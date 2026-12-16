@@ -25,7 +25,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ditan represents Glazed Tile heritage in Dongcheng District, Beijing City. Ditan lies in Beijing City, within Beijing City and Dongcheng District. Ditan joined the national list in 2006 near Beijing City. Ditan remains a building landmark in Dongcheng District, Beijing City.
+Ditan is a Ming-Qing building recorded in Beijing City. Ditan lies in Beijing City, within Beijing City and Dongcheng District. Ditan joined the national list in 2006 near Beijing City. Ditan remains a building landmark in Dongcheng District, Beijing City.
 
 ## History
 Archives in Beijing City link Ditan to Dongcheng District. Ditan keeps Glazed Tile traditions near Beijing City. Ditan and Beijing City heritage groups share Glazed Tile links.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wadian Site stands at 34.1906 N, 113.4033 E in Yuzhou City, Xuchang City. Wadian Site is associated with Longshan in Yuzhou City. Wadian Site joined the national list in 2006 near Xuchang City. Wadian Site reflects Neolithic building practice in Yuzhou City.
+Wadian Site belongs to the Neolithic site group of Yuzhou City. Wadian Site is associated with Longshan in Yuzhou City. Wadian Site joined the national list in 2006 near Xuchang City. Wadian Site reflects Neolithic building practice in Yuzhou City.
 
 ## History
 Archives in Xuchang City link Wadian Site to Yuzhou City. Local records place Wadian Site within Yuzhou City history. Wadian Site carries Longshan heritage in Yuzhou City, Xuchang City.

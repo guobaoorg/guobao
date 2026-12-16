@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wong Tai Sin Temple stands at 22.3415 N, 114.1932 E in Huangdaxian District, Huangdaxian District. Wong Tai Sin Temple is part of Public Architecture heritage in Huangdaxian District. Wong Tai Sin Temple is protected under the national register listing from 2010 near Huangdaxian District. Wong Tai Sin Temple carries Public Architecture heritage in Huangdaxian District, Huangdaxian District.
+Wong Tai Sin Temple belongs to the Early 1900s temple group of Huangdaxian District. Wong Tai Sin Temple is part of Public Architecture heritage in Huangdaxian District. Wong Tai Sin Temple is protected under the national register listing from 2010 near Huangdaxian District. Wong Tai Sin Temple carries Public Architecture heritage in Huangdaxian District, Huangdaxian District.
 
 ## History
 Wong Tai Sin Temple has Early 1900s origins in Huangdaxian District. Local records place Wong Tai Sin Temple within Huangdaxian District history.

@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Qina Ancient Architecture Complex stands at 26.3097 N, 100.6254 E in Yongsheng County, Lijiang City. Qina Ancient Architecture Complex preserves Residence features in Yongsheng County. Qina Ancient Architecture Complex joined the national list in 2019 near Lijiang City. Qina Ancient Architecture Complex carries Residence heritage in Yongsheng County, Lijiang City.
+Qina Ancient Architecture Complex belongs to the Ming and building group of Yongsheng County. Qina Ancient Architecture Complex preserves Residence features in Yongsheng County. Qina Ancient Architecture Complex joined the national list in 2019 near Lijiang City. Qina Ancient Architecture Complex carries Residence heritage in Yongsheng County, Lijiang City.
 
 ## History
 Records in Lijiang City document Qina Ancient Architecture Complex and Yongsheng County history. Records for Qina Ancient Architecture Complex place it in Yongsheng County, Lijiang City.
 
 ## Architecture
-Qina Ancient Architecture Complex in Yongsheng County shows building form from the Ming and era. Qina Ancient Architecture Complex lies within Yunnan Province at 26.3097 N, 100.6254 E.
+Qina Ancient Architecture Complex in Yongsheng County shows building form from the Ming and era. Qina Ancient Architecture Complex belongs to the Ming and building heritage of Yunnan Province.
 
 ## Features
 Qina Ancient Architecture Complex stands as a Ming and building in Lijiang City. Qina Ancient Architecture Complex reflects Ming and building practice in Yongsheng County.

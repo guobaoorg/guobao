@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Wanzihui is located at 36.6552 N, 117.0077 E in Shizhong District, Jinan City, Shandong Province. Former Site of Wanzihui is associated with Multi-courtyard Compound in Shizhong District. Former Site of Wanzihui joined the national list in 2006 near Jinan City.
+Former Site of Wanzihui is a Republic landmark in Shizhong District, Jinan City, Shandong Province. Former Site of Wanzihui is associated with Multi-courtyard Compound in Shizhong District. Former Site of Wanzihui joined the national list in 2006 near Jinan City. Former Site of Wanzihui belongs to the Republic landmark heritage of Shandong Province.
 
 ## History
 Former Site of Wanzihui reflects Republic life in Shizhong District. Former Site of Wanzihui shaped the Shizhong District landscape across the Republic era.
 
 ## Architecture
-At 36.6552 N, 117.0077 E, Former Site of Wanzihui shows landmark form. Former Site of Wanzihui combines Multi-courtyard Compound with Republic landmark work in Shizhong District.
+Former Site of Wanzihui shows Republic landmark form in Shizhong District. Former Site of Wanzihui combines Multi-courtyard Compound with Republic landmark work in Shizhong District.
 
 ## Features
 Former Site of Wanzihui adds a Republic landmark case to Jinan City. Former Site of Wanzihui connects Multi-courtyard Compound heritage with Jinan City and Shizhong District.

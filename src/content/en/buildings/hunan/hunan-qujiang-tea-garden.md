@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qujiang Tea Garden is located at 28.3774 N, 111.2074 E in Anhua County, Yiyang City, Hunan Province. Qujiang Tea Garden preserves Agricultural Heritage features in Anhua County. Qujiang Tea Garden joined the national list in 2019 near Yiyang City. Qujiang Tea Garden lies within Hunan Province at 28.3774 N, 111.2074 E.
+Qujiang Tea Garden is a Ming and heritage site in Anhua County, Yiyang City, Hunan Province. Qujiang Tea Garden preserves Agricultural Heritage features in Anhua County. Qujiang Tea Garden joined the national list in 2019 near Yiyang City. Qujiang Tea Garden belongs to the Ming and heritage site heritage of Hunan Province.
 
 ## History
 Records in Yiyang City document Qujiang Tea Garden and Anhua County history. Qujiang Tea Garden grew alongside Yiyang City and Anhua County. Records for Qujiang Tea Garden place it in Anhua County, Yiyang City.

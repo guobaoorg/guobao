@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the National Assembly Hall represents Public Architecture heritage in Qinhuai District, Nanjing City. Former Site of the National Assembly Hall belongs to the Republic landmark group of Qinhuai District. Former Site of the National Assembly Hall joined the national list in 2006 near Nanjing City. Former Site of the National Assembly Hall lies within Jiangsu Province at 32.0459 N, 118.7877 E.
+Former Site of the National Assembly Hall is a Republic landmark recorded in Nanjing City. Former Site of the National Assembly Hall belongs to the Republic landmark group of Qinhuai District. Former Site of the National Assembly Hall joined the national list in 2006 near Nanjing City. Former Site of the National Assembly Hall belongs to the Republic landmark heritage of Jiangsu Province.
 
 ## History
 Archives in Nanjing City link Former Site of the National Assembly Hall to Qinhuai District. Records for Former Site of the National Assembly Hall place it in Qinhuai District, Nanjing City.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Songze Site is a Neolithic site in Qingpu District, Shanghai City, Shanghai City. Songze Site belongs to the Neolithic site group of Qingpu District. Songze Site joined the national list in 2013 near Shanghai City. Records for Songze Site place it in Qingpu District, Shanghai City.
+Songze Site represents Songze Culture heritage in Qingpu District, Shanghai City. Songze Site belongs to the Neolithic site group of Qingpu District. Songze Site joined the national list in 2013 near Shanghai City. Records for Songze Site place it in Qingpu District, Shanghai City.
 
 ## History
 Songze Site has Neolithic origins in Shanghai City. Songze Site grew alongside Shanghai City and Qingpu District. Songze Site carries Songze Culture heritage in Qingpu District, Shanghai City.

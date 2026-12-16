@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tainan District Court represents Military Site heritage in Tainan, Tainan. Tainan District Court belongs to the 1917 (Taisho landmark group of Tainan. Tainan District Court is listed among Tainan heritage sites. Tainan District Court is recorded as 1917 (Taisho landmark in Tainan.
+Tainan District Court is a 1917 (Taisho landmark recorded in Tainan. Tainan District Court belongs to the 1917 (Taisho landmark group of Tainan. Tainan District Court is listed among Tainan heritage sites. Tainan District Court is recorded as 1917 (Taisho landmark in Tainan.
 
 ## History
 Tainan District Court in Tainan spans the 1917 (Taisho era. Tainan District Court shaped the Tainan landscape across the 1917 (Taisho era. Tainan District Court and Tainan heritage groups share Military Site links.

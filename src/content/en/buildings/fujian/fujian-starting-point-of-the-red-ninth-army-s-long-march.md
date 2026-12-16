@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Starting Point of the Red Ninth Army's Long March represents Revolutionary Site heritage in Changting County, Longyan City. Starting Point of the Red Ninth Army's Long March preserves Revolutionary Site features in Changting County. Starting Point of the Red Ninth Army's Long March joined the national list in 2013 near Longyan City. Starting Point of the Red Ninth Army's Long March remains a landmark landmark in Changting County, Longyan City.
+Starting Point of the Red Ninth Army's Long March is a 1934 landmark recorded in Longyan City. Starting Point of the Red Ninth Army's Long March preserves Revolutionary Site features in Changting County. Starting Point of the Red Ninth Army's Long March joined the national list in 2013 near Longyan City. Starting Point of the Red Ninth Army's Long March remains a landmark landmark in Changting County, Longyan City.
 
 ## History
 Records in Longyan City document Starting Point of the Red Ninth Army's Long March and Changting County history.

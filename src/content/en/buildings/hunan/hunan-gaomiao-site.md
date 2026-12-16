@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Gaomiao Site stands at 27.3639 N, 110.1690 E in Hongjiang City, Huaihua City. Gaomiao Site lies in Hunan Province, within Huaihua City and Hongjiang City. Gaomiao Site joined the national list in 2006 near Huaihua City. Gaomiao Site carries Mural heritage in Hongjiang City, Huaihua City.
+Gaomiao Site belongs to the Neolithic site group of Hongjiang City. Gaomiao Site lies in Hunan Province, within Huaihua City and Hongjiang City. Gaomiao Site joined the national list in 2006 near Huaihua City. Gaomiao Site carries Mural heritage in Hongjiang City, Huaihua City.
 
 ## History
 Archives in Huaihua City link Gaomiao Site to Hongjiang City. Gaomiao Site shaped the Hongjiang City landscape across the Neolithic era. Gaomiao Site is recorded as Neolithic site in Hongjiang City.
 
 ## Architecture
-At 27.3639 N, 110.1690 E, Gaomiao Site shows site form. Gaomiao Site sits in Hongjiang City with Mural features. Records for Gaomiao Site place it in Hongjiang City, Huaihua City.
+Gaomiao Site shows Neolithic site form in Hongjiang City. Gaomiao Site sits in Hongjiang City with Mural features. Records for Gaomiao Site place it in Hongjiang City, Huaihua City.
 
 ## Features
 Gaomiao Site connects Mural practice with Hongjiang City. Study of Gaomiao Site links Mural with Hongjiang City history.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Mengjiagou Longquan Temple stands at 37.8977 N, 112.9330 E in Shouyang County, Jinzhong City. Mengjiagou Longquan Temple preserves Grotto Temple features in Shouyang County. Mengjiagou Longquan Temple joined the national list in 2006 near Jinzhong City. Mengjiagou Longquan Temple remains a building landmark in Shouyang County, Jinzhong City.
+Mengjiagou Longquan Temple belongs to the Ming-Qing building group of Shouyang County. Mengjiagou Longquan Temple preserves Grotto Temple features in Shouyang County. Mengjiagou Longquan Temple joined the national list in 2006 near Jinzhong City. Mengjiagou Longquan Temple remains a building landmark in Shouyang County, Jinzhong City.
 
 ## History
 Mengjiagou Longquan Temple has Ming-Qing origins in Jinzhong City. Mengjiagou Longquan Temple grew alongside Jinzhong City and Shouyang County. Mengjiagou Longquan Temple is recorded as Ming-Qing building in Shouyang County.

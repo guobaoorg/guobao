@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xingguo Temple Pagoda is a Song building in Yanling County, Xuchang City, Henan Province. Xingguo Temple Pagoda lies in Henan Province, within Xuchang City and Yanling County. Xingguo Temple Pagoda joined the national list in 2013 near Xuchang City. Xingguo Temple Pagoda is recorded as Song building in Yanling County.
+Xingguo Temple Pagoda represents Pavilion Style heritage in Yanling County, Xuchang City. Xingguo Temple Pagoda lies in Henan Province, within Xuchang City and Yanling County. Xingguo Temple Pagoda joined the national list in 2013 near Xuchang City. Xingguo Temple Pagoda is recorded as Song building in Yanling County.
 
 ## History
 Archives in Xuchang City link Xingguo Temple Pagoda to Yanling County. Xingguo Temple Pagoda grew alongside Xuchang City and Yanling County. Xingguo Temple Pagoda and Xuchang City heritage groups share Pavilion Style links.

@@ -30,7 +30,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Western Overseas Chinese Concentration Camp in Weixian County stands at 36.7072 N, 119.1265 E in Kuiwen District, Weifang City. Former Site of the Western Overseas Chinese Concentration Camp in Weixian County lies in Shandong Province, within Weifang City and Kuiwen District. Former Site of the Western Overseas Chinese Concentration Camp in Weixian County joined the national list in 2019 near Weifang City.
+Former Site of the Western Overseas Chinese Concentration Camp in Weixian County belongs to the 1942—1945 landmark group of Kuiwen District. Former Site of the Western Overseas Chinese Concentration Camp in Weixian County lies in Shandong Province, within Weifang City and Kuiwen District. Former Site of the Western Overseas Chinese Concentration Camp in Weixian County joined the national list in 2019 near Weifang City.
 
 ## History
 Former Site of the Western Overseas Chinese Concentration Camp in Weixian County reflects 1942—1945 life in Kuiwen District.

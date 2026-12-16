@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Nanshangen Site is a Zhou site in Ningcheng County, Chifeng City, Inner Mongolia Autonomous Region. Nanshangen Site belongs to the Zhou site group of Ningcheng County. Nanshangen Site joined the national list in 2013 near Chifeng City. Nanshangen Site is recorded as Zhou site in Ningcheng County.
+Nanshangen Site represents Bronze heritage in Ningcheng County, Chifeng City. Nanshangen Site belongs to the Zhou site group of Ningcheng County. Nanshangen Site joined the national list in 2013 near Chifeng City. Nanshangen Site is recorded as Zhou site in Ningcheng County.
 
 ## History
 Nanshangen Site has Zhou origins in Chifeng City. Nanshangen Site keeps Bronze traditions near Chifeng City. Nanshangen Site reflects Zhou building practice in Ningcheng County.

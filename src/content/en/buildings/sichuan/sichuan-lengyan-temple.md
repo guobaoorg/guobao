@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Lengyan Temple represents Chinese Buddhism heritage in Pingshan County, Yibin City. Lengyan Temple lies in Sichuan Province, within Yibin City and Pingshan County. Lengyan Temple joined the national list in 2013 near Yibin City. Lengyan Temple is recorded as Ming building in Pingshan County.
+Lengyan Temple is a Ming building recorded in Yibin City. Lengyan Temple lies in Sichuan Province, within Yibin City and Pingshan County. Lengyan Temple joined the national list in 2013 near Yibin City. Lengyan Temple is recorded as Ming building in Pingshan County.
 
 ## History
 Records in Yibin City document Lengyan Temple and Pingshan County history. Local records place Lengyan Temple within Pingshan County history. Lengyan Temple reflects Ming building practice in Pingshan County.

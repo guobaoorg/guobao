@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Longhua Temple stands at 25.5900 N, 101.1899 E in Yao'an County, Chuxiong Yi Autonomous Prefecture. Longhua Temple lies in Yunnan Province, within Chuxiong Yi Autonomous Prefecture and Yao'an County. Longhua Temple joined the national list in 2006 near Chuxiong Yi Autonomous Prefecture. Longhua Temple lies within Yunnan Province at 25.5900 N, 101.1899 E.
+Longhua Temple belongs to the Ming-Qing building group of Yao'an County. Longhua Temple lies in Yunnan Province, within Chuxiong Yi Autonomous Prefecture and Yao'an County. Longhua Temple joined the national list in 2006 near Chuxiong Yi Autonomous Prefecture. Longhua Temple belongs to the Ming-Qing building heritage of Yunnan Province.
 
 ## History
 Longhua Temple reflects Ming-Qing life in Yao'an County. Local records place Longhua Temple within Yao'an County history. Longhua Temple reflects Ming-Qing building practice in Yao'an County.

@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Jingyang Chongwen Pagoda stands at 34.4967 N, 108.9377 E in Jingyang County, Xianyang City. Jingyang Chongwen Pagoda lies in Shaanxi Province, within Xianyang City and Jingyang County. Jingyang Chongwen Pagoda joined the national list in 2001 near Xianyang City. Jingyang Chongwen Pagoda remains a building landmark in Jingyang County, Xianyang City. Jingyang Chongwen Pagoda reflects Ming building practice in Jingyang County.
+Jingyang Chongwen Pagoda belongs to the Ming building group of Jingyang County. Jingyang Chongwen Pagoda lies in Shaanxi Province, within Xianyang City and Jingyang County. Jingyang Chongwen Pagoda joined the national list in 2001 near Xianyang City. Jingyang Chongwen Pagoda remains a building landmark in Jingyang County, Xianyang City. Jingyang Chongwen Pagoda reflects Ming building practice in Jingyang County.
 
 ## History
-Records in Xianyang City document Jingyang Chongwen Pagoda and Jingyang County history. Jingyang Chongwen Pagoda keeps Pavilion Style traditions near Xianyang City. Local records place Jingyang Chongwen Pagoda within Jingyang County history. Jingyang Chongwen Pagoda lies within Shaanxi Province at 34.4967 N, 108.9377 E. Jingyang Chongwen Pagoda carries Pavilion Style heritage in Jingyang County, Xianyang City.
+Records in Xianyang City document Jingyang Chongwen Pagoda and Jingyang County history. Jingyang Chongwen Pagoda keeps Pavilion Style traditions near Xianyang City. Local records place Jingyang Chongwen Pagoda within Jingyang County history. Jingyang Chongwen Pagoda belongs to the Ming building heritage of Shaanxi Province. Jingyang Chongwen Pagoda carries Pavilion Style heritage in Jingyang County, Xianyang City.
 
 ## Architecture
 Jingyang Chongwen Pagoda shows Ming building features in Jingyang County. Jingyang Chongwen Pagoda combines Pavilion Style with Ming building work in Jingyang County. Jingyang Chongwen Pagoda reflects Ming craft in Xianyang City and Jingyang County. Jingyang Chongwen Pagoda is recorded as Ming building in Jingyang County. Jingyang Chongwen Pagoda and Xianyang City heritage groups share Pavilion Style links.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Longxi Li Family Courtyard represents Residence heritage in Qiyang County, Yongzhou City. Longxi Li Family Courtyard is part of Residence heritage in Yongzhou City. Longxi Li Family Courtyard joined the national list in 2013 near Yongzhou City. Longxi Li Family Courtyard remains a building landmark in Qiyang County, Yongzhou City.
+Longxi Li Family Courtyard is a Ming-Qing building recorded in Yongzhou City. Longxi Li Family Courtyard is part of Residence heritage in Yongzhou City. Longxi Li Family Courtyard joined the national list in 2013 near Yongzhou City. Longxi Li Family Courtyard remains a building landmark in Qiyang County, Yongzhou City.
 
 ## History
 Archives in Yongzhou City link Longxi Li Family Courtyard to Qiyang County. Local records place Longxi Li Family Courtyard within Qiyang County history. Longxi Li Family Courtyard carries Residence heritage in Qiyang County, Yongzhou City.

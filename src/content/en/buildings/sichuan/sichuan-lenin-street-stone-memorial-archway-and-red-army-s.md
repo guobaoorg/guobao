@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Lenin Street Stone memorial archway and Red Army Slogan represents Revolutionary Site heritage in Daxian County, Dazhou City. Lenin Street Stone memorial archway and Red Army Slogan is part of Revolutionary Site heritage in Dazhou City. Lenin Street Stone memorial archway and Red Army Slogan joined the national list in 2013 near Dazhou City. Lenin Street Stone memorial archway and Red Army Slogan and Dazhou City heritage groups share Revolutionary Site links.
+Lenin Street Stone memorial archway and Red Army Slogan is a 1933 landmark recorded in Dazhou City. Lenin Street Stone memorial archway and Red Army Slogan is part of Revolutionary Site heritage in Dazhou City. Lenin Street Stone memorial archway and Red Army Slogan joined the national list in 2013 near Dazhou City. Lenin Street Stone memorial archway and Red Army Slogan and Dazhou City heritage groups share Revolutionary Site links.
 
 ## History
 Records in Dazhou City document Lenin Street Stone memorial archway and Red Army Slogan and Daxian County history.
 
 ## Architecture
-At 31.2942 N, 107.1051 E, Lenin Street Stone memorial archway and Red Army Slogan shows landmark form.
+Lenin Street Stone memorial archway and Red Army Slogan shows 1933 landmark form in Daxian County.
 
 ## Features
 Lenin Street Stone memorial archway and Red Army Slogan links Daxian County with Dazhou City history.

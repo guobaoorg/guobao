@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Stone Carvings of the Ao and Luo Tombs stands at 27.4626 N, 106.2166 E in Jinsha County, Bijie City. Stone Carvings of the Ao and Luo Tombs is associated with Funerary Culture in Jinsha County. Stone Carvings of the Ao and Luo Tombs joined the national list in 2013 near Bijie City. Stone Carvings of the Ao and Luo Tombs lies within Guizhou Province at 27.4626 N, 106.2166 E.
+Stone Carvings of the Ao and Luo Tombs belongs to the Qing grotto group of Jinsha County. Stone Carvings of the Ao and Luo Tombs is associated with Funerary Culture in Jinsha County. Stone Carvings of the Ao and Luo Tombs joined the national list in 2013 near Bijie City. Stone Carvings of the Ao and Luo Tombs belongs to the Qing grotto heritage of Guizhou Province.
 
 ## History
 Archives in Bijie City link Stone Carvings of the Ao and Luo Tombs to Jinsha County. Records for Stone Carvings of the Ao and Luo Tombs place it in Jinsha County, Bijie City.

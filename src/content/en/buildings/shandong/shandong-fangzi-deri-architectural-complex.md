@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fangzi Deri Architectural Complex is located at 36.6540 N, 119.1606 E in Fangzi District, Weifang City, Shandong Province. Fangzi Deri Architectural Complex lies in Shandong Province, within Weifang City and Fangzi District. Fangzi Deri Architectural Complex joined the national list in 2013 near Weifang City. Fangzi Deri Architectural Complex reflects 1898—1945 building practice in Fangzi District.
+Fangzi Deri Architectural Complex is a 1898—1945 landmark in Fangzi District, Weifang City, Shandong Province. Fangzi Deri Architectural Complex lies in Shandong Province, within Weifang City and Fangzi District. Fangzi Deri Architectural Complex joined the national list in 2013 near Weifang City. Fangzi Deri Architectural Complex reflects 1898—1945 building practice in Fangzi District.
 
 ## History
 Fangzi Deri Architectural Complex reflects 1898—1945 life in Fangzi District. Fangzi Deri Architectural Complex grew alongside Weifang City and Fangzi District.

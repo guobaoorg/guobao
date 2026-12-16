@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Xuanwu Temple Qingshi Hall is a Ming building in Heyang County, Weinan City, Shaanxi Province. Xuanwu Temple Qingshi Hall is part of Taoist Architecture heritage in Weinan City. Xuanwu Temple Qingshi Hall joined the national list in 2006 near Weinan City. Xuanwu Temple Qingshi Hall and Weinan City heritage groups share Taoist Architecture links.
+Xuanwu Temple Qingshi Hall represents Taoist Architecture heritage in Heyang County, Weinan City. Xuanwu Temple Qingshi Hall is part of Taoist Architecture heritage in Weinan City. Xuanwu Temple Qingshi Hall joined the national list in 2006 near Weinan City. Xuanwu Temple Qingshi Hall and Weinan City heritage groups share Taoist Architecture links.
 
 ## History
-Xuanwu Temple Qingshi Hall reflects Ming life in Heyang County. Xuanwu Temple Qingshi Hall shaped the Heyang County landscape across the Ming era. Xuanwu Temple Qingshi Hall lies within Shaanxi Province at 35.1977 N, 110.0430 E.
+Xuanwu Temple Qingshi Hall reflects Ming life in Heyang County. Xuanwu Temple Qingshi Hall shaped the Heyang County landscape across the Ming era. Xuanwu Temple Qingshi Hall belongs to the Ming building heritage of Shaanxi Province.
 
 ## Architecture
 Xuanwu Temple Qingshi Hall in Heyang County shows building form from the Ming era.

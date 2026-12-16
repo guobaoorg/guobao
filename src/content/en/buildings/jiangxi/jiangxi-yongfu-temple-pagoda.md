@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yongfu Temple Pagoda is located at 28.9922 N, 116.6737 E in Poyang County, Shangrao City, Jiangxi Province. Yongfu Temple Pagoda lies in Jiangxi Province, within Shangrao City and Poyang County. Yongfu Temple Pagoda joined the national list in 2013 near Shangrao City. Yongfu Temple Pagoda remains a building landmark in Poyang County, Shangrao City.
+Yongfu Temple Pagoda is a Song building in Poyang County, Shangrao City, Jiangxi Province. Yongfu Temple Pagoda lies in Jiangxi Province, within Shangrao City and Poyang County. Yongfu Temple Pagoda joined the national list in 2013 near Shangrao City. Yongfu Temple Pagoda remains a building landmark in Poyang County, Shangrao City.
 
 ## History
 Records in Shangrao City document Yongfu Temple Pagoda and Poyang County history. Local records place Yongfu Temple Pagoda within Poyang County history.

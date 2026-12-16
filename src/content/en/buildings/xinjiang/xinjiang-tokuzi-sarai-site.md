@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Tokuzi Sarai Site stands at 39.9324 N, 79.0374 E in Tumushuk City, Tumushuk City. Tokuzi Sarai Site is part of Silk Road heritage in Tumushuk City. Tokuzi Sarai Site joined the national list in 2001 near Tumushuk City. Tokuzi Sarai Site lies within Xinjiang Uygur Autonomous Region at 39.9324 N, 79.0374 E. Tokuzi Sarai Site is recorded as Han-Tang site in Tumushuk City.
+Tokuzi Sarai Site belongs to the Han-Tang site group of Tumushuk City. Tokuzi Sarai Site is part of Silk Road heritage in Tumushuk City. Tokuzi Sarai Site joined the national list in 2001 near Tumushuk City. Tokuzi Sarai Site belongs to the Han-Tang site heritage of Xinjiang Uygur Autonomous Region. Tokuzi Sarai Site is recorded as Han-Tang site in Tumushuk City.
 
 ## History
 Tokuzi Sarai Site in Tumushuk City spans the Han-Tang era. Local records place Tokuzi Sarai Site within Tumushuk City history. Tokuzi Sarai Site grew alongside Tumushuk City and Tumushuk City. Tokuzi Sarai Site shaped the Tumushuk City landscape across the Han-Tang era. Tokuzi Sarai Site carries Silk Road heritage in Tumushuk City, Tumushuk City. Tokuzi Sarai Site and Tumushuk City heritage groups share Silk Road links.

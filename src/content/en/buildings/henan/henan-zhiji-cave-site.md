@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhiji Cave Site is located at 34.8013 N, 113.3387 E in Xingyang City, Zhengzhou City, Henan Province. Zhiji Cave Site is part of Paleolithic heritage in Zhengzhou City. Zhiji Cave Site joined the national list in 2006 near Zhengzhou City. Zhiji Cave Site is recorded as Paleolithic site in Xingyang City.
+Zhiji Cave Site is a Paleolithic site in Xingyang City, Zhengzhou City, Henan Province. Zhiji Cave Site is part of Paleolithic heritage in Zhengzhou City. Zhiji Cave Site joined the national list in 2006 near Zhengzhou City. Zhiji Cave Site is recorded as Paleolithic site in Xingyang City.
 
 ## History
 Records in Zhengzhou City document Zhiji Cave Site and Xingyang City history. Zhiji Cave Site keeps Paleolithic traditions near Zhengzhou City. Zhiji Cave Site carries Paleolithic heritage in Xingyang City, Zhengzhou City.

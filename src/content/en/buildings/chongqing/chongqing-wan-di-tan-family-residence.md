@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Wan Di Tan Family Residence is located at 30.0017 N, 108.1095 E in Shizhu Tujia Autonomous County, Chongqing City, Chongqing City. Wan Di Tan Family Residence is associated with Residence in Shizhu Tujia Autonomous County. Wan Di Tan Family Residence joined the national list in 2019 near Chongqing City. Wan Di Tan Family Residence reflects Qing building practice in Shizhu Tujia Autonomous County.
+Wan Di Tan Family Residence is a Qing building in Shizhu Tujia Autonomous County, Chongqing City, Chongqing City. Wan Di Tan Family Residence is associated with Residence in Shizhu Tujia Autonomous County. Wan Di Tan Family Residence joined the national list in 2019 near Chongqing City. Wan Di Tan Family Residence reflects Qing building practice in Shizhu Tujia Autonomous County.
 
 ## History
-Archives in Chongqing City link Wan Di Tan Family Residence to Shizhu Tujia Autonomous County.
+Archives in Chongqing City link Wan Di Tan Family Residence to Shizhu Tujia Autonomous County. Wan Di Tan Family Residence carries Residence heritage in Shizhu Tujia Autonomous County, Chongqing City.
 
 ## Architecture
 Wan Di Tan Family Residence preserves Residence details in Chongqing City. Details of Wan Di Tan Family Residence show Residence work in Shizhu Tujia Autonomous County.

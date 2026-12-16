@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tianzun Pavilion is a Qing building in Ninghe County, Tianjin City, Tianjin City. Tianzun Pavilion preserves Taoist Architecture features in Ninghe County. Tianzun Pavilion joined the national list in 2013 near Tianjin City. Tianzun Pavilion reflects Qing building practice in Ninghe County.
+Tianzun Pavilion represents Taoist Architecture heritage in Ninghe County, Tianjin City. Tianzun Pavilion preserves Taoist Architecture features in Ninghe County. Tianzun Pavilion joined the national list in 2013 near Tianjin City. Tianzun Pavilion reflects Qing building practice in Ninghe County.
 
 ## History
 Archives in Tianjin City link Tianzun Pavilion to Ninghe County. Tianzun Pavilion shaped the Ninghe County landscape across the Qing era. Tianzun Pavilion carries Taoist Architecture heritage in Ninghe County, Tianjin City.

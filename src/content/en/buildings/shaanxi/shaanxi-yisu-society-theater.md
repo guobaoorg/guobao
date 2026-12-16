@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yisu Society Theater stands at 34.2632 N, 108.9443 E in Beilin District, Xi'an City. Yisu Society Theater preserves Theater Stage features in Beilin District. Yisu Society Theater joined the national list in 2006 near Xi'an City. Records for Yisu Society Theater place it in Beilin District, Xi'an City.
+Yisu Society Theater belongs to the Republic landmark group of Beilin District. Yisu Society Theater preserves Theater Stage features in Beilin District. Yisu Society Theater joined the national list in 2006 near Xi'an City. Records for Yisu Society Theater place it in Beilin District, Xi'an City.
 
 ## History
 Yisu Society Theater has Republic origins in Xi'an City. Local records place Yisu Society Theater within Beilin District history. Yisu Society Theater carries Theater Stage heritage in Beilin District, Xi'an City.

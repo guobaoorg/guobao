@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Twin Pagoda Temple Statue Pagoda is a Song building in Huachi County, Qingyang City, Gansu Province. Twin Pagoda Temple Statue Pagoda lies in Gansu Province, within Qingyang City and Huachi County. Twin Pagoda Temple Statue Pagoda joined the national list in 2013 near Qingyang City. Twin Pagoda Temple Statue Pagoda remains a building landmark in Huachi County, Qingyang City.
+Twin Pagoda Temple Statue Pagoda represents Stone Carving heritage in Huachi County, Qingyang City. Twin Pagoda Temple Statue Pagoda lies in Gansu Province, within Qingyang City and Huachi County. Twin Pagoda Temple Statue Pagoda joined the national list in 2013 near Qingyang City. Twin Pagoda Temple Statue Pagoda remains a building landmark in Huachi County, Qingyang City.
 
 ## History
 Records in Qingyang City document Twin Pagoda Temple Statue Pagoda and Huachi County history. Twin Pagoda Temple Statue Pagoda is recorded as Song building in Huachi County.

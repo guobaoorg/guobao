@@ -27,13 +27,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Lingguang Tower represents Ethnic Minorities heritage in Changbai Korean Autonomous County, Baishan City. Lingguang Tower is part of Ethnic Minorities heritage in Baishan City. Lingguang Tower joined the national list in 1988 near Baishan City. Lingguang Tower is recorded as Bohai State building in Changbai Korean Autonomous County. Lingguang Tower reflects Bohai State building practice in Changbai Korean Autonomous County.
+Lingguang Tower is a Bohai State building recorded in Baishan City. Lingguang Tower is part of Ethnic Minorities heritage in Baishan City. Lingguang Tower joined the national list in 1988 near Baishan City. Lingguang Tower is recorded as Bohai State building in Changbai Korean Autonomous County. Lingguang Tower reflects Bohai State building practice in Changbai Korean Autonomous County.
 
 ## History
-Archives in Baishan City link Lingguang Tower to Changbai Korean Autonomous County. Lingguang Tower shaped the Changbai Korean Autonomous County landscape across the Bohai State era. Lingguang Tower keeps Ethnic Minorities traditions near Baishan City. Lingguang Tower and Baishan City heritage groups share Ethnic Minorities links. Lingguang Tower lies within Jilin Province at 41.4210 N, 128.1819 E.
+Archives in Baishan City link Lingguang Tower to Changbai Korean Autonomous County. Lingguang Tower shaped the Changbai Korean Autonomous County landscape across the Bohai State era. Lingguang Tower keeps Ethnic Minorities traditions near Baishan City. Lingguang Tower and Baishan City heritage groups share Ethnic Minorities links. Lingguang Tower belongs to the Bohai State building heritage of Jilin Province.
 
 ## Architecture
-At 41.4210 N, 128.1819 E, Lingguang Tower shows building form. Details of Lingguang Tower show Ethnic Minorities work in Changbai Korean Autonomous County. Lingguang Tower sits in Changbai Korean Autonomous County with Ethnic Minorities features. Lingguang Tower remains a building landmark in Changbai Korean Autonomous County, Baishan City. Records for Lingguang Tower place it in Changbai Korean Autonomous County, Baishan City.
+Lingguang Tower shows Bohai State building form in Changbai Korean Autonomous County. Details of Lingguang Tower show Ethnic Minorities work in Changbai Korean Autonomous County. Lingguang Tower sits in Changbai Korean Autonomous County with Ethnic Minorities features. Lingguang Tower remains a building landmark in Changbai Korean Autonomous County, Baishan City. Records for Lingguang Tower place it in Changbai Korean Autonomous County, Baishan City.
 
 ## Features
 Lingguang Tower gives Changbai Korean Autonomous County a Bohai State reference within Baishan City. Lingguang Tower brings Ethnic Minorities heritage into Baishan City focus. Protecting Lingguang Tower shapes Changbai Korean Autonomous County and Baishan City. Lingguang Tower carries Ethnic Minorities heritage in Changbai Korean Autonomous County, Baishan City.

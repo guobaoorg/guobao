@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Taojiahu Site is located at 30.9222 N, 113.5442 E in Ying City, Xiaogan City, Hubei Province. Taojiahu Site belongs to the Neolithic site group of Ying City. Taojiahu Site joined the national list in 2006 near Xiaogan City. Taojiahu Site is recorded as Neolithic site in Ying City.
+Taojiahu Site is a Neolithic site in Ying City, Xiaogan City, Hubei Province. Taojiahu Site belongs to the Neolithic site group of Ying City. Taojiahu Site joined the national list in 2006 near Xiaogan City. Taojiahu Site is recorded as Neolithic site in Ying City.
 
 ## History
 Archives in Xiaogan City link Taojiahu Site to Ying City. Local records place Taojiahu Site within Ying City history. Taojiahu Site and Xiaogan City heritage groups share Qujialing Culture links.
 
 ## Architecture
-Taojiahu Site preserves Qujialing Culture details in Xiaogan City. Taojiahu Site reflects Neolithic craft in Xiaogan City and Ying City.
+Taojiahu Site preserves Qujialing Culture details in Xiaogan City. Taojiahu Site reflects Neolithic craft in Xiaogan City and Ying City. Records for Taojiahu Site place it in Ying City, Xiaogan City.
 
 ## Features
 Taojiahu Site gives Ying City a Neolithic reference within Xiaogan City. Study of Taojiahu Site links Qujialing Culture with Ying City history.

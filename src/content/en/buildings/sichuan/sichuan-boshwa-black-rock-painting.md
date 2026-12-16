@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Boshwa Black Rock Painting represents Cliff Inscriptions heritage in Zhaojue County, Liangshan Yi Autonomous Prefecture. Boshwa Black Rock Painting preserves Cliff Inscriptions features in Zhaojue County. Boshwa Black Rock Painting joined the national list in 2006 near Liangshan Yi Autonomous Prefecture. Boshwa Black Rock Painting carries Cliff Inscriptions heritage in Zhaojue County, Liangshan Yi Autonomous Prefecture.
+Boshwa Black Rock Painting is a Tang-Song grotto recorded in Liangshan Yi Autonomous Prefecture. Boshwa Black Rock Painting preserves Cliff Inscriptions features in Zhaojue County. Boshwa Black Rock Painting joined the national list in 2006 near Liangshan Yi Autonomous Prefecture. Boshwa Black Rock Painting carries Cliff Inscriptions heritage in Zhaojue County, Liangshan Yi Autonomous Prefecture.
 
 ## History
 Boshwa Black Rock Painting has Tang-Song origins in Liangshan Yi Autonomous Prefecture. Boshwa Black Rock Painting grew alongside Liangshan Yi Autonomous Prefecture and Zhaojue County. Boshwa Black Rock Painting remains a grotto landmark in Zhaojue County, Liangshan Yi Autonomous Prefecture.

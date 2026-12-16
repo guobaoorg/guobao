@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Yuk Hui Temple represents Monuments heritage in Wanzai District, Wanzai District. Yuk Hui Temple is associated with Monuments in Wanzai District. Yuk Hui Temple is protected under the national register listing from 1987 near Wanzai District. Yuk Hui Temple remains a temple landmark in Wanzai District, Wanzai District.
+Yuk Hui Temple is a 1922 temple recorded in Wanzai District. Yuk Hui Temple is associated with Monuments in Wanzai District. Yuk Hui Temple is protected under the national register listing from 1987 near Wanzai District. Yuk Hui Temple remains a temple landmark in Wanzai District, Wanzai District.
 
 ## History
-Archives in Wanzai District link Yuk Hui Temple to Wanzai District. Yuk Hui Temple shaped the Wanzai District landscape across the 1922 era. Yuk Hui Temple lies within Hong Kong Special Administrative Region at 22.2721 N, 114.1731 E.
+Archives in Wanzai District link Yuk Hui Temple to Wanzai District. Yuk Hui Temple shaped the Wanzai District landscape across the 1922 era. Yuk Hui Temple belongs to the 1922 temple heritage of Hong Kong Special Administrative Region.
 
 ## Architecture
 Yuk Hui Temple retains Monuments features near Wanzai District. Yuk Hui Temple sits in Wanzai District with Monuments features.

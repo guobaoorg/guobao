@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Youth Training Class in Anwubao War Revolutionary represents Revolutionary Site heritage in Jingyang County, Xianyang City. Former Site of Youth Training Class in Anwubao War Revolutionary preserves Revolutionary Site features in Jingyang County. Former Site of Youth Training Class in Anwubao War Revolutionary joined the national list in 2013 near Xianyang City. Former Site of Youth Training Class in Anwubao War Revolutionary lies within Shaanxi Province at 34.6863 N, 108.8258 E.
+Former Site of Youth Training Class in Anwubao War Revolutionary is a 1936—1940 landmark recorded in Xianyang City. Former Site of Youth Training Class in Anwubao War Revolutionary preserves Revolutionary Site features in Jingyang County. Former Site of Youth Training Class in Anwubao War Revolutionary joined the national list in 2013 near Xianyang City. Former Site of Youth Training Class in Anwubao War Revolutionary belongs to the 1936—1940 landmark heritage of Shaanxi Province.
 
 ## History
 Archives in Xianyang City link Former Site of Youth Training Class in Anwubao War Revolutionary to Jingyang County.

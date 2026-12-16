@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Luliang Dajue Temple represents Chinese Buddhism heritage in Luliang County, Qujing City. Luliang Dajue Temple preserves Chinese Buddhism features in Luliang County. Luliang Dajue Temple joined the national list in 2013 near Qujing City. Luliang Dajue Temple lies within Yunnan Province at 25.0243 N, 103.6660 E.
+Luliang Dajue Temple is a Yuan and building recorded in Qujing City. Luliang Dajue Temple preserves Chinese Buddhism features in Luliang County. Luliang Dajue Temple joined the national list in 2013 near Qujing City. Luliang Dajue Temple belongs to the Yuan and building heritage of Yunnan Province.
 
 ## History
 Luliang Dajue Temple has Yuan and origins in Qujing City. Local records place Luliang Dajue Temple within Luliang County history. Luliang Dajue Temple remains a building landmark in Luliang County, Qujing City.

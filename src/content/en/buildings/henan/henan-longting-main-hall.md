@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Longting Main Hall is a Qing building in Kaifeng Municipal District, Kaifeng City, Henan Province. Longting Main Hall is part of Palace heritage in Kaifeng City. Longting Main Hall joined the national list in 2019 near Kaifeng City. Longting Main Hall reflects Qing building practice in Kaifeng Municipal District.
+Longting Main Hall represents Palace heritage in Kaifeng Municipal District, Kaifeng City. Longting Main Hall is part of Palace heritage in Kaifeng City. Longting Main Hall joined the national list in 2019 near Kaifeng City. Longting Main Hall reflects Qing building practice in Kaifeng Municipal District.
 
 ## History
 Longting Main Hall has Qing origins in Kaifeng City. Longting Main Hall keeps Palace traditions near Kaifeng City. Longting Main Hall carries Palace heritage in Kaifeng Municipal District, Kaifeng City.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Houzhuang Wang Site represents Yangshao Culture heritage in Zhongyuan District, Zhengzhou City. Houzhuang Wang Site lies in Henan Province, within Zhengzhou City and Zhongyuan District. Houzhuang Wang Site joined the national list in 2013 near Zhengzhou City. Houzhuang Wang Site and Zhengzhou City heritage groups share Yangshao Culture links.
+Houzhuang Wang Site is a Neolithic site recorded in Zhengzhou City. Houzhuang Wang Site lies in Henan Province, within Zhengzhou City and Zhongyuan District. Houzhuang Wang Site joined the national list in 2013 near Zhengzhou City. Houzhuang Wang Site and Zhengzhou City heritage groups share Yangshao Culture links.
 
 ## History
 Records in Zhengzhou City document Houzhuang Wang Site and Zhongyuan District history. Local records place Houzhuang Wang Site within Zhongyuan District history. Houzhuang Wang Site reflects Neolithic building practice in Zhongyuan District.

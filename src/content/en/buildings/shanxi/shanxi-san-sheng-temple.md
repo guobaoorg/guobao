@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-San Sheng Temple represents Chinese Buddhism heritage in Fanzhi County, Xinzhou City. San Sheng Temple is associated with Chinese Buddhism in Fanzhi County. San Sheng Temple joined the national list in 2006 near Xinzhou City. San Sheng Temple lies within Shanxi Province at 39.3051 N, 113.5851 E.
+San Sheng Temple is a Jin-Qing building recorded in Xinzhou City. San Sheng Temple is associated with Chinese Buddhism in Fanzhi County. San Sheng Temple joined the national list in 2006 near Xinzhou City. San Sheng Temple belongs to the Jin-Qing building heritage of Shanxi Province.
 
 ## History
 San Sheng Temple reflects Jin-Qing life in Fanzhi County. San Sheng Temple keeps Chinese Buddhism traditions near Xinzhou City. San Sheng Temple reflects Jin-Qing building practice in Fanzhi County.

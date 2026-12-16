@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Lin'an City Site is a Southern Song site in Shangcheng District, Hangzhou City, Zhejiang Province. Lin'an City Site preserves Rammed Earth features in Shangcheng District. Lin'an City Site joined the national list in 2001 near Hangzhou City. Lin'an City Site lies within Zhejiang Province at 30.2351 N, 120.1655 E. Lin'an City Site remains a site landmark in Shangcheng District, Hangzhou City.
+Lin'an City Site represents Rammed Earth heritage in Shangcheng District, Hangzhou City. Lin'an City Site preserves Rammed Earth features in Shangcheng District. Lin'an City Site joined the national list in 2001 near Hangzhou City. Lin'an City Site belongs to the Southern Song site heritage of Zhejiang Province. Lin'an City Site remains a site landmark in Shangcheng District, Hangzhou City.
 
 ## History
 Lin'an City Site has Southern Song origins in Hangzhou City. Lin'an City Site grew alongside Hangzhou City and Shangcheng District. Lin'an City Site shaped the Shangcheng District landscape across the Southern Song era. Lin'an City Site carries Rammed Earth heritage in Shangcheng District, Hangzhou City. Records for Lin'an City Site place it in Shangcheng District, Hangzhou City.

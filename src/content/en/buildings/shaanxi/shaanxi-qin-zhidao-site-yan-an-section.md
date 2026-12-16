@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Qin Zhidao Site Yan'an Section is a Qin site in Zhidan County, Yan'an City, Shaanxi Province. Qin Zhidao Site Yan'an Section is part of Post Station heritage in Yan'an City. Qin Zhidao Site Yan'an Section joined the national list in 2013 near Yan'an City. Qin Zhidao Site Yan'an Section is recorded as Qin site in Zhidan County.
+Qin Zhidao Site Yan'an Section represents Post Station heritage in Zhidan County, Yan'an City. Qin Zhidao Site Yan'an Section is part of Post Station heritage in Yan'an City. Qin Zhidao Site Yan'an Section joined the national list in 2013 near Yan'an City. Qin Zhidao Site Yan'an Section is recorded as Qin site in Zhidan County.
 
 ## History
-Archives in Yan'an City link Qin Zhidao Site Yan'an Section to Zhidan County. Qin Zhidao Site Yan'an Section lies within Shaanxi Province at 36.8220 N, 108.7635 E.
+Archives in Yan'an City link Qin Zhidao Site Yan'an Section to Zhidan County. Qin Zhidao Site Yan'an Section belongs to the Qin site heritage of Shaanxi Province.
 
 ## Architecture
 Qin Zhidao Site Yan'an Section preserves Post Station details in Yan'an City. Qin Zhidao Site Yan'an Section combines Post Station with Qin site work in Zhidan County.

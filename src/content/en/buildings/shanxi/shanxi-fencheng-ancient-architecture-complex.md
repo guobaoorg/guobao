@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fencheng Ancient Architecture Complex stands at 35.8680 N, 111.3731 E in Xiangfen County, Linfen City. Fencheng Ancient Architecture Complex is part of Drum Towers heritage in Linfen City. Fencheng Ancient Architecture Complex joined the national list in 2006 near Linfen City. Fencheng Ancient Architecture Complex carries Drum Towers heritage in Xiangfen County, Linfen City.
+Fencheng Ancient Architecture Complex belongs to the Jin-Qing building group of Xiangfen County. Fencheng Ancient Architecture Complex is part of Drum Towers heritage in Linfen City. Fencheng Ancient Architecture Complex joined the national list in 2006 near Linfen City. Fencheng Ancient Architecture Complex carries Drum Towers heritage in Xiangfen County, Linfen City.
 
 ## History
 Archives in Linfen City link Fencheng Ancient Architecture Complex to Xiangfen County. Fencheng Ancient Architecture Complex keeps Drum Towers traditions near Linfen City.

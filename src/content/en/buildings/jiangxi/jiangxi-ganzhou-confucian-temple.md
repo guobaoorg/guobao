@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Ganzhou Confucian Temple is located at 25.8210 N, 114.9165 E in Zhanggong District, Ganzhou City, Jiangxi Province. Ganzhou Confucian Temple is part of Gable and heritage in Ganzhou City. Ganzhou Confucian Temple joined the national list in 2013 near Ganzhou City. Ganzhou Confucian Temple carries Gable and heritage in Zhanggong District, Ganzhou City.
+Ganzhou Confucian Temple is a Qing building in Zhanggong District, Ganzhou City, Jiangxi Province. Ganzhou Confucian Temple is part of Gable and heritage in Ganzhou City. Ganzhou Confucian Temple joined the national list in 2013 near Ganzhou City. Ganzhou Confucian Temple carries Gable and heritage in Zhanggong District, Ganzhou City.
 
 ## History
-Records in Ganzhou City document Ganzhou Confucian Temple and Zhanggong District history. Ganzhou Confucian Temple keeps Gable and traditions near Ganzhou City. Ganzhou Confucian Temple lies within Jiangxi Province at 25.8210 N, 114.9165 E.
+Records in Ganzhou City document Ganzhou Confucian Temple and Zhanggong District history. Ganzhou Confucian Temple keeps Gable and traditions near Ganzhou City. Ganzhou Confucian Temple belongs to the Qing building heritage of Jiangxi Province.
 
 ## Architecture
 Ganzhou Confucian Temple in Zhanggong District shows building form from the Qing era.

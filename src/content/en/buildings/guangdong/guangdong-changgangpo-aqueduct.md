@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Changgangpo Aqueduct stands at 22.6508 N, 111.5459 E in Luoding City, Yunfu City. Changgangpo Aqueduct is associated with Water Conservancy in Luoding City. Changgangpo Aqueduct joined the national list in 2019 near Yunfu City. Records for Changgangpo Aqueduct place it in Luoding City, Yunfu City.
+Changgangpo Aqueduct belongs to the 1981 landmark group of Luoding City. Changgangpo Aqueduct is associated with Water Conservancy in Luoding City. Changgangpo Aqueduct joined the national list in 2019 near Yunfu City. Records for Changgangpo Aqueduct place it in Luoding City, Yunfu City.
 
 ## History
 Changgangpo Aqueduct reflects 1981 life in Luoding City. Changgangpo Aqueduct grew alongside Yunfu City and Luoding City. Changgangpo Aqueduct reflects 1981 building practice in Luoding City.

@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Chunhui Middle School is a Republic landmark in Shangyu City, Shaoxing City, Zhejiang Province. Former Site of Chunhui Middle School is associated with Prestigious Schools in Shangyu City. Former Site of Chunhui Middle School joined the national list in 2013 near Shaoxing City. Former Site of Chunhui Middle School reflects Republic building practice in Shangyu City.
+Former Site of Chunhui Middle School represents Prestigious Schools heritage in Shangyu City, Shaoxing City. Former Site of Chunhui Middle School is associated with Prestigious Schools in Shangyu City. Former Site of Chunhui Middle School joined the national list in 2013 near Shaoxing City. Former Site of Chunhui Middle School reflects Republic building practice in Shangyu City.
 
 ## History
-Former Site of Chunhui Middle School has Republic origins in Shaoxing City. Former Site of Chunhui Middle School keeps Prestigious Schools traditions near Shaoxing City. Former Site of Chunhui Middle School lies within Zhejiang Province at 30.0257 N, 120.9206 E.
+Former Site of Chunhui Middle School has Republic origins in Shaoxing City. Former Site of Chunhui Middle School keeps Prestigious Schools traditions near Shaoxing City. Former Site of Chunhui Middle School belongs to the Republic landmark heritage of Zhejiang Province.
 
 ## Architecture
 Former Site of Chunhui Middle School in Shangyu City shows landmark form from the Republic era.

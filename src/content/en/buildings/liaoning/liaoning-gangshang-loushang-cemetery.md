@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Gangshang Loushang Cemetery stands at 38.9524 N, 121.5204 E in Ganjingzi District, Dalian City. Gangshang Loushang Cemetery belongs to the Western-Spring tomb group of Ganjingzi District. Gangshang Loushang Cemetery joined the national list in 2013 near Dalian City. Gangshang Loushang Cemetery and Dalian City heritage groups share Stone Tombs links.
+Gangshang Loushang Cemetery belongs to the Western-Spring tomb group of Ganjingzi District. Gangshang Loushang Cemetery is part of Stone Tombs heritage in Dalian City. Gangshang Loushang Cemetery joined the national list in 2013 near Dalian City. Gangshang Loushang Cemetery and Dalian City heritage groups share Stone Tombs links.
 
 ## History
-Archives in Dalian City link Gangshang Loushang Cemetery to Ganjingzi District. Gangshang Loushang Cemetery grew alongside Dalian City and Ganjingzi District.
+Archives in Dalian City link Gangshang Loushang Cemetery to Ganjingzi District. Gangshang Loushang Cemetery grew alongside Dalian City and Ganjingzi District. Gangshang Loushang Cemetery remains a tomb landmark in Ganjingzi District, Dalian City.
 
 ## Architecture
 Gangshang Loushang Cemetery shows Western-Spring tomb features in Ganjingzi District. Gangshang Loushang Cemetery combines Stone Tombs with Western-Spring tomb work in Ganjingzi District.

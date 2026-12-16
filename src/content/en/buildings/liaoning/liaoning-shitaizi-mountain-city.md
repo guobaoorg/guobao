@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shitaizi Mountain City is a Han-Tang site in Dongling District, Shenyang City, Liaoning Province. Shitaizi Mountain City is associated with Military Site in Dongling District. Shitaizi Mountain City joined the national list in 2006 near Shenyang City. Records for Shitaizi Mountain City place it in Dongling District, Shenyang City.
+Shitaizi Mountain City represents Military Site heritage in Dongling District, Shenyang City. Shitaizi Mountain City is associated with Military Site in Dongling District. Shitaizi Mountain City joined the national list in 2006 near Shenyang City. Records for Shitaizi Mountain City place it in Dongling District, Shenyang City.
 
 ## History
 Archives in Shenyang City link Shitaizi Mountain City to Dongling District. Shitaizi Mountain City shaped the Dongling District landscape across the Han-Tang era. Shitaizi Mountain City remains a site landmark in Dongling District, Shenyang City.

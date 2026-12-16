@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Gutai Temple Site is located at 33.6416 N, 116.9720 E in Yongqiao District, Suzhou City, Anhui Province. Gutai Temple Site preserves Neolithic features in Yongqiao District. Gutai Temple Site joined the national list in 2013 near Suzhou City. Gutai Temple Site and Suzhou City heritage groups share Neolithic links.
+Gutai Temple Site is a Neolithic site in Yongqiao District, Suzhou City, Anhui Province. Gutai Temple Site preserves Neolithic features in Yongqiao District. Gutai Temple Site joined the national list in 2013 near Suzhou City. Gutai Temple Site and Suzhou City heritage groups share Neolithic links.
 
 ## History
 Archives in Suzhou City link Gutai Temple Site to Yongqiao District. Gutai Temple Site keeps Neolithic traditions near Suzhou City. Gutai Temple Site remains a site landmark in Yongqiao District, Suzhou City.

@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Zunde Hall is a 1877 landmark in Nanxun District, Huzhou City, Zhejiang Province. Zunde Hall lies in Zhejiang Province, within Huzhou City and Nanxun District. Zunde Hall joined the national list in 2013 near Huzhou City. Zunde Hall and Huzhou City heritage groups share Multi-courtyard Compound links.
+Zunde Hall represents Multi-courtyard Compound heritage in Nanxun District, Huzhou City. Zunde Hall lies in Zhejiang Province, within Huzhou City and Nanxun District. Zunde Hall joined the national list in 2013 near Huzhou City. Zunde Hall and Huzhou City heritage groups share Multi-courtyard Compound links.
 
 ## History
-Zunde Hall has 1877 origins in Huzhou City. Local records place Zunde Hall within Nanxun District history. Zunde Hall lies within Zhejiang Province at 30.8518 N, 120.4139 E.
+Zunde Hall has 1877 origins in Huzhou City. Local records place Zunde Hall within Nanxun District history. Zunde Hall belongs to the 1877 landmark heritage of Zhejiang Province.
 
 ## Architecture
 Zunde Hall preserves Multi-courtyard Compound details in Huzhou City. Zunde Hall combines Multi-courtyard Compound with 1877 landmark work in Nanxun District. Zunde Hall reflects 1877 building practice in Nanxun District.

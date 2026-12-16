@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Quxian Confucian Temple stands at 30.8405 N, 106.9668 E in Qu County, Dazhou City. Quxian Confucian Temple is part of Confucian Architecture heritage in Dazhou City. Quxian Confucian Temple joined the national list in 2013 near Dazhou City. Quxian Confucian Temple and Dazhou City heritage groups share Confucian Architecture links.
+Quxian Confucian Temple belongs to the Qing building group of Qu County. Quxian Confucian Temple is part of Confucian Architecture heritage in Dazhou City. Quxian Confucian Temple joined the national list in 2013 near Dazhou City. Quxian Confucian Temple and Dazhou City heritage groups share Confucian Architecture links.
 
 ## History
 Archives in Dazhou City link Quxian Confucian Temple to Qu County. Quxian Confucian Temple grew alongside Dazhou City and Qu County. Quxian Confucian Temple is recorded as Qing building in Qu County.

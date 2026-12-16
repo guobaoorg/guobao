@@ -25,10 +25,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Da Ci Ge is a Qing building in Xinshi District, Baoding City, Hebei Province. Da Ci Ge is associated with Chinese Buddhism in Xinshi District. Da Ci Ge joined the national list in 2006 near Baoding City. Da Ci Ge carries Chinese Buddhism heritage in Xinshi District, Baoding City.
+Da Ci Ge represents Chinese Buddhism heritage in Xinshi District, Baoding City. Da Ci Ge is associated with Chinese Buddhism in Xinshi District. Da Ci Ge joined the national list in 2006 near Baoding City. Da Ci Ge carries Chinese Buddhism heritage in Xinshi District, Baoding City.
 
 ## History
-Da Ci Ge reflects Qing life in Xinshi District. Da Ci Ge grew alongside Baoding City and Xinshi District. Da Ci Ge lies within Hebei Province at 38.9002 N, 115.4738 E.
+Da Ci Ge reflects Qing life in Xinshi District. Da Ci Ge grew alongside Baoding City and Xinshi District. Da Ci Ge belongs to the Qing building heritage of Hebei Province.
 
 ## Architecture
 Da Ci Ge retains Chinese Buddhism features near Xinshi District. Da Ci Ge reflects Qing craft in Baoding City and Xinshi District.

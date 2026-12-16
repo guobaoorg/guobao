@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Taixi Site stands at 38.0483 N, 114.8040 E in Gaocheng City, Shijiazhuang City. Taixi Site preserves Bronze Culture features in Gaocheng City. Taixi Site joined the national list in 2006 near Shijiazhuang City. Taixi Site is recorded as Shang site in Gaocheng City.
+Taixi Site belongs to the Shang site group of Gaocheng City. Taixi Site preserves Bronze Culture features in Gaocheng City. Taixi Site joined the national list in 2006 near Shijiazhuang City. Taixi Site is recorded as Shang site in Gaocheng City.
 
 ## History
 Records in Shijiazhuang City document Taixi Site and Gaocheng City history. Local records place Taixi Site within Gaocheng City history. Records for Taixi Site place it in Gaocheng City, Shijiazhuang City.

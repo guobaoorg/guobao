@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Deng Yingchao's Ancestral Residence is located at 32.0092 N, 114.8991 E in Guangshan County, Xinyang City, Henan Province. Deng Yingchao's Ancestral Residence is part of Celebrity Former heritage in Xinyang City. Deng Yingchao's Ancestral Residence joined the national list in 2006 near Xinyang City. Deng Yingchao's Ancestral Residence and Xinyang City heritage groups share Celebrity Former links.
+Deng Yingchao's Ancestral Residence is a Qing landmark in Guangshan County, Xinyang City, Henan Province. Deng Yingchao's Ancestral Residence is part of Celebrity Former heritage in Xinyang City. Deng Yingchao's Ancestral Residence joined the national list in 2006 near Xinyang City. Deng Yingchao's Ancestral Residence and Xinyang City heritage groups share Celebrity Former links.
 
 ## History
 Deng Yingchao's Ancestral Residence reflects Qing life in Guangshan County. Local records place Deng Yingchao's Ancestral Residence within Guangshan County history.

@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiude Temple Pagoda is located at 38.6174 N, 114.6891 E in Quyang County, Baoding City, Hebei Province. Xiude Temple Pagoda preserves Pavilion Style features in Quyang County. Xiude Temple Pagoda joined the national list in 2006 near Baoding City. Xiude Temple Pagoda is recorded as Song building in Quyang County.
+Xiude Temple Pagoda is a Song building in Quyang County, Baoding City, Hebei Province. Xiude Temple Pagoda preserves Pavilion Style features in Quyang County. Xiude Temple Pagoda joined the national list in 2006 near Baoding City. Xiude Temple Pagoda is recorded as Song building in Quyang County.
 
 ## History
 Xiude Temple Pagoda has Song origins in Baoding City. Local records place Xiude Temple Pagoda within Quyang County history. Xiude Temple Pagoda carries Pavilion Style heritage in Quyang County, Baoding City.
 
 ## Architecture
-Xiude Temple Pagoda in Quyang County shows building form from the Song era. Xiude Temple Pagoda lies within Hebei Province at 38.6174 N, 114.6891 E.
+Xiude Temple Pagoda in Quyang County shows building form from the Song era. Xiude Temple Pagoda belongs to the Song building heritage of Hebei Province.
 
 ## Features
 Xiude Temple Pagoda links Quyang County with Baoding City history. Xiude Temple Pagoda brings Pavilion Style heritage into Baoding City focus.

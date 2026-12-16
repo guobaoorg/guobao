@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Shanchengbao Battle stands at 36.9420 N, 107.0332 E in Huanxian County, Qingyang City. Former Site of Shanchengbao Battle preserves Red Tourism features in Huanxian County. Former Site of Shanchengbao Battle joined the national list in 2019 near Qingyang City. Former Site of Shanchengbao Battle remains a landmark landmark in Huanxian County, Qingyang City.
+Former Site of Shanchengbao Battle belongs to the 1936 landmark group of Huanxian County. Former Site of Shanchengbao Battle preserves Red Tourism features in Huanxian County. Former Site of Shanchengbao Battle joined the national list in 2019 near Qingyang City. Former Site of Shanchengbao Battle remains a landmark landmark in Huanxian County, Qingyang City.
 
 ## History
 Former Site of Shanchengbao Battle has 1936 origins in Qingyang City. Former Site of Shanchengbao Battle keeps Red Tourism traditions near Qingyang City. Former Site of Shanchengbao Battle carries Red Tourism heritage in Huanxian County, Qingyang City.

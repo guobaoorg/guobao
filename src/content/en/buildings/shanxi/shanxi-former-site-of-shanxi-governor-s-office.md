@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Shanxi Governor's Office stands at 37.8935 N, 112.5643 E in Xinghualing District, Taiyuan City. Former Site of Shanxi Governor's Office is associated with Government Office in Xinghualing District. Former Site of Shanxi Governor's Office joined the national list in 2019 near Taiyuan City. Former Site of Shanxi Governor's Office carries Government Office heritage in Xinghualing District, Taiyuan City.
+Former Site of Shanxi Governor's Office belongs to the 1916—1937 landmark group of Xinghualing District. Former Site of Shanxi Governor's Office is associated with Government Office in Xinghualing District. Former Site of Shanxi Governor's Office joined the national list in 2019 near Taiyuan City. Former Site of Shanxi Governor's Office carries Government Office heritage in Xinghualing District, Taiyuan City.
 
 ## History
 Former Site of Shanxi Governor's Office has 1916—1937 origins in Taiyuan City. Former Site of Shanxi Governor's Office keeps Government Office traditions near Taiyuan City. Records for Former Site of Shanxi Governor's Office place it in Xinghualing District, Taiyuan City.

@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiangxian Confucian Temple is located at 35.6167 N, 111.2246 E in Xinjiang County, Yuncheng City, Shanxi Province. Jiangxian Confucian Temple lies in Shanxi Province, within Yuncheng City and Xinjiang County. Jiangxian Confucian Temple joined the national list in 2013 near Yuncheng City. Jiangxian Confucian Temple reflects Ming-Qing building practice in Xinjiang County.
+Jiangxian Confucian Temple is a Ming-Qing building in Xinjiang County, Yuncheng City, Shanxi Province. Jiangxian Confucian Temple lies in Shanxi Province, within Yuncheng City and Xinjiang County. Jiangxian Confucian Temple joined the national list in 2013 near Yuncheng City. Jiangxian Confucian Temple reflects Ming-Qing building practice in Xinjiang County.
 
 ## History
 Jiangxian Confucian Temple reflects Ming-Qing life in Xinjiang County. Jiangxian Confucian Temple keeps Academy traditions near Yuncheng City. Jiangxian Confucian Temple remains a building landmark in Xinjiang County, Yuncheng City.
 
 ## Architecture
-Jiangxian Confucian Temple in Xinjiang County shows building form from the Ming-Qing era. Jiangxian Confucian Temple lies within Shanxi Province at 35.6167 N, 111.2246 E.
+Jiangxian Confucian Temple in Xinjiang County shows building form from the Ming-Qing era. Jiangxian Confucian Temple belongs to the Ming-Qing building heritage of Shanxi Province.
 
 ## Features
 Jiangxian Confucian Temple links Xinjiang County with Yuncheng City history. Study of Jiangxian Confucian Temple links Academy with Xinjiang County history.

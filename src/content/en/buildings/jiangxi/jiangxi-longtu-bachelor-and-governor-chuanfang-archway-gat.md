@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Longtu Bachelor and Governor Chuanfang Archway Gate is located at 27.4321 N, 115.8256 E in Le'an County, Fuzhou City, Jiangxi Province. Longtu Bachelor and Governor Chuanfang Archway Gate is associated with Gable and in Le'an County. Longtu Bachelor and Governor Chuanfang Archway Gate joined the national list in 2013 near Fuzhou City. Records for Longtu Bachelor and Governor Chuanfang Archway Gate place it in Le'an County, Fuzhou City.
+Longtu Bachelor and Governor Chuanfang Archway Gate is a Ming-Qing building in Le'an County, Fuzhou City, Jiangxi Province. Longtu Bachelor and Governor Chuanfang Archway Gate is associated with Gable and in Le'an County. Longtu Bachelor and Governor Chuanfang Archway Gate joined the national list in 2013 near Fuzhou City. Records for Longtu Bachelor and Governor Chuanfang Archway Gate place it in Le'an County, Fuzhou City.
 
 ## History
 Records in Fuzhou City document Longtu Bachelor and Governor Chuanfang Archway Gate and Le'an County history. Longtu Bachelor and Governor Chuanfang Archway Gate remains a building landmark in Le'an County, Fuzhou City.

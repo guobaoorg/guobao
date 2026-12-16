@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yuquan Dongyue Temple represents Glazed Art heritage in Lingchuan County, Jincheng City. Yuquan Dongyue Temple lies in Shanxi Province, within Jincheng City and Lingchuan County. Yuquan Dongyue Temple joined the national list in 2006 near Jincheng City. Yuquan Dongyue Temple lies within Shanxi Province at 35.6792 N, 113.1885 E.
+Yuquan Dongyue Temple is a Jin-Qing building recorded in Jincheng City. Yuquan Dongyue Temple lies in Shanxi Province, within Jincheng City and Lingchuan County. Yuquan Dongyue Temple joined the national list in 2006 near Jincheng City. Yuquan Dongyue Temple belongs to the Jin-Qing building heritage of Shanxi Province.
 
 ## History
 Records in Jincheng City document Yuquan Dongyue Temple and Lingchuan County history. Yuquan Dongyue Temple grew alongside Jincheng City and Lingchuan County. Yuquan Dongyue Temple is recorded as Jin-Qing building in Lingchuan County.

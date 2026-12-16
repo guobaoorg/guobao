@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Bianjialin Site stands at 35.3990 N, 103.7301 E in Kangle County, Linxia Hui Autonomous Prefecture. Bianjialin Site is associated with Majiaoyao Culture in Kangle County. Bianjialin Site joined the national list in 2013 near Linxia Hui Autonomous Prefecture. Bianjialin Site remains a site landmark in Kangle County, Linxia Hui Autonomous Prefecture.
+Bianjialin Site belongs to the Neolithic site group of Kangle County. Bianjialin Site is associated with Majiaoyao Culture in Kangle County. Bianjialin Site joined the national list in 2013 near Linxia Hui Autonomous Prefecture. Bianjialin Site remains a site landmark in Kangle County, Linxia Hui Autonomous Prefecture.
 
 ## History
 Records in Linxia Hui Autonomous Prefecture document Bianjialin Site and Kangle County history. Bianjialin Site reflects Neolithic building practice in Kangle County.
@@ -36,4 +36,4 @@ Records in Linxia Hui Autonomous Prefecture document Bianjialin Site and Kangle 
 Bianjialin Site retains Majiaoyao Culture features near Kangle County. Bianjialin Site sits in Kangle County with Majiaoyao Culture features. Bianjialin Site carries Majiaoyao Culture heritage in Kangle County, Linxia Hui Autonomous Prefecture.
 
 ## Features
-Bianjialin Site gives Kangle County a Neolithic reference within Linxia Hui Autonomous Prefecture.
+Bianjialin Site gives Kangle County a Neolithic reference within Linxia Hui Autonomous Prefecture. Bianjialin Site belongs to the Neolithic site heritage of Gansu Province.

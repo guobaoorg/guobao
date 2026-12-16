@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Temple and Tomb of Tiber stands at 31.5438 N, 120.4302 E in Binhu District, Wuxi City. Temple and Tomb of Tiber lies in Jiangsu Province, within Wuxi City and Binhu District. Temple and Tomb of Tiber joined the national list in 2006 near Wuxi City. Temple and Tomb of Tiber and Wuxi City heritage groups share Ancestral Hall links.
+Temple and Tomb of Tiber belongs to the Ming-Qing building group of Binhu District. Temple and Tomb of Tiber lies in Jiangsu Province, within Wuxi City and Binhu District. Temple and Tomb of Tiber joined the national list in 2006 near Wuxi City. Temple and Tomb of Tiber and Wuxi City heritage groups share Ancestral Hall links.
 
 ## History
 Temple and Tomb of Tiber in Binhu District spans the Ming-Qing era. Local records place Temple and Tomb of Tiber within Binhu District history.

@@ -31,7 +31,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Surrender Hall of the Nationalist Government's Sixth Theater Command is located at 30.6039 N, 114.2655 E in Jianghan District, Wuhan City, Hubei Province. Former Site of the Surrender Hall of the Nationalist Government's Sixth Theater Command preserves Revolutionary Site features in Jianghan District. Former Site of the Surrender Hall of the Nationalist Government's Sixth Theater Command joined the national list in 2019 near Wuhan City.
+Former Site of the Surrender Hall of the Nationalist Government's Sixth Theater Command is a 1945 landmark in Jianghan District, Wuhan City, Hubei Province. Former Site of the Surrender Hall of the Nationalist Government's Sixth Theater Command preserves Revolutionary Site features in Jianghan District. Former Site of the Surrender Hall of the Nationalist Government's Sixth Theater Command joined the national list in 2019 near Wuhan City.
 
 ## History
 Archives in Wuhan City link Former Site of the Surrender Hall of the Nationalist Government's Sixth Theater Command to Jianghan District.

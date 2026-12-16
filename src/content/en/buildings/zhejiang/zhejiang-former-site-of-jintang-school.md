@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Jintang School is a 1909 landmark in Cixi City, Ningbo City, Zhejiang Province. Former Site of Jintang School preserves Brick and features in Cixi City. Former Site of Jintang School joined the national list in 2013 near Ningbo City.
+Former Site of Jintang School represents Brick and heritage in Cixi City, Ningbo City. Former Site of Jintang School preserves Brick and features in Cixi City. Former Site of Jintang School joined the national list in 2013 near Ningbo City. Former Site of Jintang School carries Brick and heritage in Cixi City, Ningbo City.
 
 ## History
 Former Site of Jintang School in Cixi City spans the 1909 era. Former Site of Jintang School keeps Brick and traditions near Ningbo City.

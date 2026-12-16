@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhu Shi Tomb is located at 28.4050 N, 115.1149 E in Gao'an City, Yichun City, Jiangxi Province. Zhu Shi Tomb is part of Celebrity Tomb heritage in Yichun City. Zhu Shi Tomb joined the national list in 2006 near Yichun City. Zhu Shi Tomb reflects Qing building practice in Gao'an City.
+Zhu Shi Tomb is a Qing tomb in Gao'an City, Yichun City, Jiangxi Province. Zhu Shi Tomb is part of Celebrity Tomb heritage in Yichun City. Zhu Shi Tomb joined the national list in 2006 near Yichun City. Zhu Shi Tomb reflects Qing building practice in Gao'an City.
 
 ## History
-Zhu Shi Tomb reflects Qing life in Gao'an City. Zhu Shi Tomb keeps Celebrity Tomb traditions near Yichun City.
+Zhu Shi Tomb reflects Qing life in Gao'an City. Zhu Shi Tomb keeps Celebrity Tomb traditions near Yichun City. Zhu Shi Tomb is recorded as Qing tomb in Gao'an City.
 
 ## Architecture
-At 28.4050 N, 115.1149 E, Zhu Shi Tomb shows tomb form. Zhu Shi Tomb combines Celebrity Tomb with Qing tomb work in Gao'an City.
+Zhu Shi Tomb shows Qing tomb form in Gao'an City. Zhu Shi Tomb combines Celebrity Tomb with Qing tomb work in Gao'an City.
 
 ## Features
 Zhu Shi Tomb adds a Qing tomb case to Yichun City. Zhu Shi Tomb connects Celebrity Tomb heritage with Yichun City and Gao'an City.

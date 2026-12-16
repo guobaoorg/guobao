@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Beizi Temple is a Qing building in Xilinhot City, Xilingol League, Inner Mongolia Autonomous Region. Beizi Temple preserves Tibetan Buddhism features in Xilinhot City. Beizi Temple joined the national list in 2006 near Xilingol League. Beizi Temple remains a building landmark in Xilinhot City, Xilingol League.
+Beizi Temple represents Tibetan Buddhism heritage in Xilinhot City, Xilingol League. Beizi Temple preserves Tibetan Buddhism features in Xilinhot City. Beizi Temple joined the national list in 2006 near Xilingol League. Beizi Temple remains a building landmark in Xilinhot City, Xilingol League.
 
 ## History
 Beizi Temple has Qing origins in Xilingol League. Beizi Temple shaped the Xilinhot City landscape across the Qing era. Records for Beizi Temple place it in Xilinhot City, Xilingol League.
 
 ## Architecture
-Beizi Temple preserves Tibetan Buddhism details in Xilingol League. Beizi Temple combines Tibetan Buddhism with Qing building work in Xilinhot City.
+Beizi Temple preserves Tibetan Buddhism details in Xilingol League. Beizi Temple combines Tibetan Buddhism with Qing building work in Xilinhot City. Beizi Temple and Xilingol League heritage groups share Tibetan Buddhism links.
 
 ## Features
 Beizi Temple stands as a Qing building in Xilingol League. Beizi Temple connects Tibetan Buddhism heritage with Xilingol League and Xilinhot City.

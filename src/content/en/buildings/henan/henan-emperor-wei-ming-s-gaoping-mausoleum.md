@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Emperor Wei Ming's Gaoping Mausoleum is located at 34.1553 N, 112.4670 E in Ruyang County, Luoyang City, Henan Province. Emperor Wei Ming's Gaoping Mausoleum is associated with Tombs in Ruyang County. Emperor Wei Ming's Gaoping Mausoleum joined the national list in 2013 near Luoyang City. Records for Emperor Wei Ming's Gaoping Mausoleum place it in Ruyang County, Luoyang City.
+Emperor Wei Ming's Gaoping Mausoleum is a Three Kingdoms tomb in Ruyang County, Luoyang City, Henan Province. Emperor Wei Ming's Gaoping Mausoleum is associated with Tombs in Ruyang County. Emperor Wei Ming's Gaoping Mausoleum joined the national list in 2013 near Luoyang City. Records for Emperor Wei Ming's Gaoping Mausoleum place it in Ruyang County, Luoyang City.
 
 ## History
 Emperor Wei Ming's Gaoping Mausoleum has Three Kingdoms origins in Luoyang City. Local records place Emperor Wei Ming's Gaoping Mausoleum within Ruyang County history.

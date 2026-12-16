@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Taicang Marine Warehouse Site is a Yuan site in Taicang City, Suzhou City, Jiangsu Province. Taicang Marine Warehouse Site lies in Jiangsu Province, within Suzhou City and Taicang City. Taicang Marine Warehouse Site joined the national list in 2013 near Suzhou City. Taicang Marine Warehouse Site is recorded as Yuan site in Taicang City.
+Taicang Marine Warehouse Site represents Wharf heritage in Taicang City, Suzhou City. Taicang Marine Warehouse Site lies in Jiangsu Province, within Suzhou City and Taicang City. Taicang Marine Warehouse Site joined the national list in 2013 near Suzhou City. Taicang Marine Warehouse Site is recorded as Yuan site in Taicang City.
 
 ## History
 Records in Suzhou City document Taicang Marine Warehouse Site and Taicang City history. Taicang Marine Warehouse Site carries Wharf heritage in Taicang City, Suzhou City.

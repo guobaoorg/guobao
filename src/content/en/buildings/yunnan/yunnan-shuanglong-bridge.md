@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shuanglong Bridge is a Qing building in Jianshui County, Honghe Hani and Yi Autonomous Prefecture, Yunnan Province. Shuanglong Bridge lies in Yunnan Province, within Honghe Hani and Yi Autonomous Prefecture and Jianshui County. Shuanglong Bridge joined the national list in 2006 near Honghe Hani and Yi Autonomous Prefecture. Shuanglong Bridge is recorded as Qing building in Jianshui County.
+Shuanglong Bridge represents Gable and heritage in Jianshui County, Honghe Hani and Yi Autonomous Prefecture. Shuanglong Bridge lies in Yunnan Province, within Honghe Hani and Yi Autonomous Prefecture and Jianshui County. Shuanglong Bridge joined the national list in 2006 near Honghe Hani and Yi Autonomous Prefecture. Shuanglong Bridge is recorded as Qing building in Jianshui County.
 
 ## History
 Records in Honghe Hani and Yi Autonomous Prefecture document Shuanglong Bridge and Jianshui County history. Shuanglong Bridge and Honghe Hani and Yi Autonomous Prefecture heritage groups share Gable and links.

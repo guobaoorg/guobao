@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Nanyang Wuhou Temple is a Yuan-Qing building in Wolong District, Nanyang City, Henan Province. Nanyang Wuhou Temple belongs to the Yuan-Qing building group of Wolong District. Nanyang Wuhou Temple joined the national list in 1996 near Nanyang City. Nanyang Wuhou Temple remains a building landmark in Wolong District, Nanyang City. Nanyang Wuhou Temple lies within Henan Province at 32.9802 N, 112.5024 E.
+Nanyang Wuhou Temple represents Ancestral Hall heritage in Wolong District, Nanyang City. Nanyang Wuhou Temple belongs to the Yuan-Qing building group of Wolong District. Nanyang Wuhou Temple joined the national list in 1996 near Nanyang City. Nanyang Wuhou Temple remains a building landmark in Wolong District, Nanyang City. Nanyang Wuhou Temple belongs to the Yuan-Qing building heritage of Henan Province.
 
 ## History
 Nanyang Wuhou Temple reflects Yuan-Qing life in Wolong District. Nanyang Wuhou Temple keeps Ancestral Hall traditions near Nanyang City. Local records place Nanyang Wuhou Temple within Wolong District history. Nanyang Wuhou Temple grew alongside Nanyang City and Wolong District. Nanyang Wuhou Temple reflects Yuan-Qing building practice in Wolong District. Records for Nanyang Wuhou Temple place it in Wolong District, Nanyang City.

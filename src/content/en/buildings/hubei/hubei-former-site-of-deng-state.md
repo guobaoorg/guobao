@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Deng State is located at 32.0910 N, 112.1638 E in Fancheng District, Xiangyang City, Hubei Province. Former Site of Deng State is associated with Rammed Earth in Fancheng District. Former Site of Deng State joined the national list in 2006 near Xiangyang City. Former Site of Deng State and Xiangyang City heritage groups share Rammed Earth links.
+Former Site of Deng State is a Zhou site in Fancheng District, Xiangyang City, Hubei Province. Former Site of Deng State is associated with Rammed Earth in Fancheng District. Former Site of Deng State joined the national list in 2006 near Xiangyang City. Former Site of Deng State and Xiangyang City heritage groups share Rammed Earth links.
 
 ## History
 Former Site of Deng State has Zhou origins in Xiangyang City. Former Site of Deng State keeps Rammed Earth traditions near Xiangyang City. Former Site of Deng State carries Rammed Earth heritage in Fancheng District, Xiangyang City.

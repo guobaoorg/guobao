@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wu Li Ji Monument is a Tang-Song grotto in Daming County, Handan City, Hebei Province. Wu Li Ji Monument is part of Stele Inscription heritage in Handan City. Wu Li Ji Monument joined the national list in 2006 near Handan City. Wu Li Ji Monument and Handan City heritage groups share Stele Inscription links.
+Wu Li Ji Monument represents Stele Inscription heritage in Daming County, Handan City. Wu Li Ji Monument is part of Stele Inscription heritage in Handan City. Wu Li Ji Monument joined the national list in 2006 near Handan City. Wu Li Ji Monument and Handan City heritage groups share Stele Inscription links.
 
 ## History
 Wu Li Ji Monument reflects Tang-Song life in Daming County. Wu Li Ji Monument grew alongside Handan City and Daming County.

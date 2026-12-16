@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Bonna Monastery is a Ming building in Suoxian County, Nagqu Region, Tibet Autonomous Region. Bonna Monastery preserves Tibetan Buddhism features in Suoxian County. Bonna Monastery joined the national list in 2006 near Nagqu Region. Bonna Monastery and Nagqu Region heritage groups share Tibetan Buddhism links.
+Bonna Monastery represents Tibetan Buddhism heritage in Suoxian County, Nagqu Region. Bonna Monastery preserves Tibetan Buddhism features in Suoxian County. Bonna Monastery joined the national list in 2006 near Nagqu Region. Bonna Monastery and Nagqu Region heritage groups share Tibetan Buddhism links.
 
 ## History
 Archives in Nagqu Region link Bonna Monastery to Suoxian County. Bonna Monastery keeps Tibetan Buddhism traditions near Nagqu Region. Bonna Monastery is recorded as Ming building in Suoxian County.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Hefei Caowei New City Site stands at 31.8807 N, 117.2591 E in Luyang District, Hefei City. Hefei Caowei New City Site is part of Military Site heritage in Hefei City. Hefei Caowei New City Site joined the national list in 2019 near Hefei City. Hefei Caowei New City Site reflects Three Kingdoms building practice in Luyang District.
+Hefei Caowei New City Site belongs to the Three Kingdoms site group of Luyang District. Hefei Caowei New City Site is part of Military Site heritage in Hefei City. Hefei Caowei New City Site joined the national list in 2019 near Hefei City. Hefei Caowei New City Site reflects Three Kingdoms building practice in Luyang District.
 
 ## History
 Archives in Hefei City link Hefei Caowei New City Site to Luyang District.

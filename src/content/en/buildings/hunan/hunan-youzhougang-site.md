@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Youzhougang Site is located at 29.6359 N, 111.7530 E in Lixian County, Changde City, Hunan Province. Youzhougang Site is associated with Neolithic in Lixian County. Youzhougang Site joined the national list in 2019 near Changde City. Records for Youzhougang Site place it in Lixian County, Changde City.
+Youzhougang Site is a Neolithic site in Lixian County, Changde City, Hunan Province. Youzhougang Site is associated with Neolithic in Lixian County. Youzhougang Site joined the national list in 2019 near Changde City. Records for Youzhougang Site place it in Lixian County, Changde City.
 
 ## History
 Archives in Changde City link Youzhougang Site to Lixian County. Youzhougang Site grew alongside Changde City and Lixian County. Youzhougang Site reflects Neolithic building practice in Lixian County.

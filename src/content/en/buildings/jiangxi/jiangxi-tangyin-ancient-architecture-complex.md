@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tangyin Ancient Architecture Complex is a Ming and building in Yihuang County, Fuzhou City, Jiangxi Province. Tangyin Ancient Architecture Complex belongs to the Ming and building group of Yihuang County. Tangyin Ancient Architecture Complex joined the national list in 2019 near Fuzhou City. Records for Tangyin Ancient Architecture Complex place it in Yihuang County, Fuzhou City.
+Tangyin Ancient Architecture Complex represents Gan-style Vernacular heritage in Yihuang County, Fuzhou City. Tangyin Ancient Architecture Complex belongs to the Ming and building group of Yihuang County. Tangyin Ancient Architecture Complex joined the national list in 2019 near Fuzhou City. Records for Tangyin Ancient Architecture Complex place it in Yihuang County, Fuzhou City.
 
 ## History
 Archives in Fuzhou City link Tangyin Ancient Architecture Complex to Yihuang County. Tangyin Ancient Architecture Complex keeps Gan-style Vernacular traditions near Fuzhou City.

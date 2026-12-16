@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Embroidery Workshop (including Fan Family Temple and Zhongcheng Temple) stands at 25.5498 N, 113.6829 E in Rucheng County, Chenzhou City. Embroidery Workshop (including Fan Family Temple and Zhongcheng Temple) is associated with Archway Architecture in Rucheng County. Embroidery Workshop (including Fan Family Temple and Zhongcheng Temple) joined the national list in 2013 near Chenzhou City. Embroidery Workshop (including Fan Family Temple and Zhongcheng Temple) is recorded as Ming building in Rucheng County.
+Embroidery Workshop (including Fan Family Temple and Zhongcheng Temple) belongs to the Ming building group of Rucheng County. Embroidery Workshop (including Fan Family Temple and Zhongcheng Temple) is associated with Archway Architecture in Rucheng County. Embroidery Workshop (including Fan Family Temple and Zhongcheng Temple) joined the national list in 2013 near Chenzhou City. Embroidery Workshop (including Fan Family Temple and Zhongcheng Temple) is recorded as Ming building in Rucheng County.
 
 ## History
-Embroidery Workshop (including Fan Family Temple and Zhongcheng Temple) reflects Ming life in Rucheng County.
+Embroidery Workshop (including Fan Family Temple and Zhongcheng Temple) reflects Ming life in Rucheng County. Embroidery Workshop (including Fan Family Temple and Zhongcheng Temple) belongs to the Ming building heritage of Hunan Province.
 
 ## Architecture
 Embroidery Workshop (including Fan Family Temple and Zhongcheng Temple) preserves Archway Architecture details in Chenzhou City.

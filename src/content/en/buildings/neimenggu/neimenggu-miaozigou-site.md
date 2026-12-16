@@ -26,13 +26,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Miaozigou Site stands at 40.9744 N, 113.2274 E in Chahar Right Wing Front Banner, Ulanqab City. Miaozigou Site is associated with Neolithic in Chahar Right Wing Front Banner. Miaozigou Site joined the national list in 2001 near Ulanqab City. Miaozigou Site is recorded as Neolithic site in Chahar Right Wing Front Banner. Records for Miaozigou Site place it in Chahar Right Wing Front Banner, Ulanqab City.
+Miaozigou Site belongs to the Neolithic site group of Chahar Right Wing Front Banner. Miaozigou Site is associated with Neolithic in Chahar Right Wing Front Banner. Miaozigou Site joined the national list in 2001 near Ulanqab City. Miaozigou Site is recorded as Neolithic site in Chahar Right Wing Front Banner. Records for Miaozigou Site place it in Chahar Right Wing Front Banner, Ulanqab City.
 
 ## History
 Records in Ulanqab City document Miaozigou Site and Chahar Right Wing Front Banner history. Local records place Miaozigou Site within Chahar Right Wing Front Banner history. Miaozigou Site grew alongside Ulanqab City and Chahar Right Wing Front Banner. Miaozigou Site carries Neolithic heritage in Chahar Right Wing Front Banner, Ulanqab City. Miaozigou Site reflects Neolithic building practice in Chahar Right Wing Front Banner.
 
 ## Architecture
-Miaozigou Site preserves Neolithic details in Ulanqab City. Miaozigou Site sits in Chahar Right Wing Front Banner with Neolithic features. Miaozigou Site combines Neolithic with Neolithic site work in Chahar Right Wing Front Banner. Miaozigou Site and Ulanqab City heritage groups share Neolithic links. Miaozigou Site lies within Inner Mongolia Autonomous Region at 40.9744 N, 113.2274 E.
+Miaozigou Site preserves Neolithic details in Ulanqab City. Miaozigou Site sits in Chahar Right Wing Front Banner with Neolithic features. Miaozigou Site combines Neolithic with Neolithic site work in Chahar Right Wing Front Banner. Miaozigou Site and Ulanqab City heritage groups share Neolithic links. Miaozigou Site belongs to the Neolithic site heritage of Inner Mongolia Autonomous Region.
 
 ## Features
 Miaozigou Site stands as a Neolithic site in Ulanqab City. Study of Miaozigou Site links Neolithic with Chahar Right Wing Front Banner history. Miaozigou Site brings Neolithic heritage into Ulanqab City focus. Miaozigou Site remains a site landmark in Chahar Right Wing Front Banner, Ulanqab City.

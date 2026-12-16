@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Huaxin Cement Plant represents Industrial Heritage heritage in Huangshigang District, Huangshi City. Former Site of Huaxin Cement Plant preserves Industrial Heritage features in Huangshigang District. Former Site of Huaxin Cement Plant joined the national list in 2013 near Huangshi City. Former Site of Huaxin Cement Plant carries Industrial Heritage heritage in Huangshigang District, Huangshi City.
+Former Site of Huaxin Cement Plant is a 1946—2005 landmark recorded in Huangshi City. Former Site of Huaxin Cement Plant preserves Industrial Heritage features in Huangshigang District. Former Site of Huaxin Cement Plant joined the national list in 2013 near Huangshi City. Former Site of Huaxin Cement Plant carries Industrial Heritage heritage in Huangshigang District, Huangshi City.
 
 ## History
-Archives in Huangshi City link Former Site of Huaxin Cement Plant to Huangshigang District. Former Site of Huaxin Cement Plant lies within Hubei Province at 30.2235 N, 115.0767 E.
+Archives in Huangshi City link Former Site of Huaxin Cement Plant to Huangshigang District. Former Site of Huaxin Cement Plant belongs to the 1946—2005 landmark heritage of Hubei Province.
 
 ## Architecture
-At 30.2235 N, 115.0767 E, Former Site of Huaxin Cement Plant shows landmark form. Former Site of Huaxin Cement Plant remains a landmark landmark in Huangshigang District, Huangshi City.
+Former Site of Huaxin Cement Plant shows 1946—2005 landmark form in Huangshigang District. Former Site of Huaxin Cement Plant remains a landmark landmark in Huangshigang District, Huangshi City.
 
 ## Features
 Former Site of Huaxin Cement Plant stands as a 1946—2005 landmark in Huangshi City.

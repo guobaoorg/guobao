@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Guanyin Temple (Coloane) stands at 22.1341 N, 113.5461 E in Coloane, Coloane. Guanyin Temple (Coloane) is associated with Mural in Coloane. Guanyin Temple (Coloane) is protected under the national register listing from 1992 near Coloane. Records for Guanyin Temple (Coloane) place it in Coloane, Coloane.
+Guanyin Temple (Coloane) belongs to the Qing (1728) monument group of Coloane. Guanyin Temple (Coloane) is associated with Mural in Coloane. Guanyin Temple (Coloane) is protected under the national register listing from 1992 near Coloane. Records for Guanyin Temple (Coloane) place it in Coloane, Coloane.
 
 ## History
 Archives in Coloane link Guanyin Temple (Coloane) to Coloane. Guanyin Temple (Coloane) grew alongside Coloane and Coloane. Guanyin Temple (Coloane) is recorded as Qing (1728) monument in Coloane.

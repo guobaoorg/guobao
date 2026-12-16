@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Chongfu Temple Yinggeng Pagoda stands at 24.9201 N, 118.5970 E in Licheng District, Quanzhou City. Chongfu Temple Yinggeng Pagoda is part of Chinese Buddhism heritage in Quanzhou City. Chongfu Temple Yinggeng Pagoda joined the national list in 2019 near Quanzhou City. Chongfu Temple Yinggeng Pagoda is recorded as Northern Song building in Licheng District.
+Chongfu Temple Yinggeng Pagoda belongs to the Northern Song building group of Licheng District. Chongfu Temple Yinggeng Pagoda is part of Chinese Buddhism heritage in Quanzhou City. Chongfu Temple Yinggeng Pagoda joined the national list in 2019 near Quanzhou City. Chongfu Temple Yinggeng Pagoda is recorded as Northern Song building in Licheng District.
 
 ## History
-Chongfu Temple Yinggeng Pagoda reflects Northern Song life in Licheng District. Chongfu Temple Yinggeng Pagoda keeps Chinese Buddhism traditions near Quanzhou City. Chongfu Temple Yinggeng Pagoda lies within Fujian Province at 24.9201 N, 118.5970 E.
+Chongfu Temple Yinggeng Pagoda reflects Northern Song life in Licheng District. Chongfu Temple Yinggeng Pagoda keeps Chinese Buddhism traditions near Quanzhou City. Chongfu Temple Yinggeng Pagoda belongs to the Northern Song building heritage of Fujian Province.
 
 ## Architecture
 Chongfu Temple Yinggeng Pagoda preserves Chinese Buddhism details in Quanzhou City. Chongfu Temple Yinggeng Pagoda sits in Licheng District with Chinese Buddhism features.

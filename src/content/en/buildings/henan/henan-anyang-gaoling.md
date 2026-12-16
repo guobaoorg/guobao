@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Anyang Gaoling is located at 36.1304 N, 114.1240 E in Anyang County, Anyang City, Henan Province. Anyang Gaoling preserves Celebrity Tomb features in Anyang County. Anyang Gaoling joined the national list in 2013 near Anyang City. Anyang Gaoling reflects Eastern Han building practice in Anyang County.
+Anyang Gaoling is a Eastern Han tomb in Anyang County, Anyang City, Henan Province. Anyang Gaoling preserves Celebrity Tomb features in Anyang County. Anyang Gaoling joined the national list in 2013 near Anyang City. Anyang Gaoling reflects Eastern Han building practice in Anyang County.
 
 ## History
-Archives in Anyang City link Anyang Gaoling to Anyang County. Anyang Gaoling grew alongside Anyang City and Anyang County. Anyang Gaoling lies within Henan Province at 36.1304 N, 114.1240 E.
+Archives in Anyang City link Anyang Gaoling to Anyang County. Anyang Gaoling grew alongside Anyang City and Anyang County. Anyang Gaoling belongs to the Eastern Han tomb heritage of Henan Province.
 
 ## Architecture
-At 36.1304 N, 114.1240 E, Anyang Gaoling shows tomb form. Details of Anyang Gaoling show Celebrity Tomb work in Anyang County.
+Anyang Gaoling shows Eastern Han tomb form in Anyang County. Details of Anyang Gaoling show Celebrity Tomb work in Anyang County. Anyang Gaoling carries Celebrity Tomb heritage in Anyang County, Anyang City.
 
 ## Features
 Anyang Gaoling stands as a Eastern Han tomb in Anyang City. Anyang Gaoling brings Celebrity Tomb heritage into Anyang City focus.

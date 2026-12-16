@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Qiao Family Courtyard represents Brick and heritage in Qixian County, Jinzhong City. Qiao Family Courtyard lies in Shanxi Province, within Jinzhong City and Qixian County. Qiao Family Courtyard joined the national list in 2001 near Jinzhong City. Records for Qiao Family Courtyard place it in Qixian County, Jinzhong City. Qiao Family Courtyard carries Brick and heritage in Qixian County, Jinzhong City.
+Qiao Family Courtyard is a Qing building recorded in Jinzhong City. Qiao Family Courtyard lies in Shanxi Province, within Jinzhong City and Qixian County. Qiao Family Courtyard joined the national list in 2001 near Jinzhong City. Records for Qiao Family Courtyard place it in Qixian County, Jinzhong City. Qiao Family Courtyard carries Brick and heritage in Qixian County, Jinzhong City.
 
 ## History
 Records in Jinzhong City document Qiao Family Courtyard and Qixian County history. Local records place Qiao Family Courtyard within Qixian County history. Qiao Family Courtyard grew alongside Jinzhong City and Qixian County. Qiao Family Courtyard remains a building landmark in Qixian County, Jinzhong City. Qiao Family Courtyard reflects Qing building practice in Qixian County.
@@ -36,4 +36,4 @@ Records in Jinzhong City document Qiao Family Courtyard and Qixian County histor
 Qiao Family Courtyard shows Qing building features in Qixian County. Qiao Family Courtyard combines Brick and with Qing building work in Qixian County. Qiao Family Courtyard reflects Qing craft in Jinzhong City and Qixian County. Qiao Family Courtyard is recorded as Qing building in Qixian County. Qiao Family Courtyard and Jinzhong City heritage groups share Brick and links.
 
 ## Features
-Qiao Family Courtyard links Qixian County with Jinzhong City history. Qiao Family Courtyard brings Brick and heritage into Jinzhong City focus. Protecting Qiao Family Courtyard shapes Qixian County and Jinzhong City. Qiao Family Courtyard connects Brick and heritage with Jinzhong City and Qixian County. Qiao Family Courtyard lies within Shanxi Province at 37.4060 N, 112.4353 E.
+Qiao Family Courtyard links Qixian County with Jinzhong City history. Qiao Family Courtyard brings Brick and heritage into Jinzhong City focus. Protecting Qiao Family Courtyard shapes Qixian County and Jinzhong City. Qiao Family Courtyard connects Brick and heritage with Jinzhong City and Qixian County. Qiao Family Courtyard belongs to the Qing building heritage of Shanxi Province.

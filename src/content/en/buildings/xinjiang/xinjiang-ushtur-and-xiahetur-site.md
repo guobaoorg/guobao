@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ushtur and Xiahetur Site is located at 41.5471 N, 82.6066 E in Xinhe County, Aksu Region, Xinjiang Uygur Autonomous Region. Ushtur and Xiahetur Site is associated with Kucha Culture in Xinhe County. Ushtur and Xiahetur Site joined the national list in 2019 near Aksu Region. Ushtur and Xiahetur Site lies within Xinjiang Uygur Autonomous Region at 41.5471 N, 82.6066 E.
+Ushtur and Xiahetur Site is a Jin-Song site in Xinhe County, Aksu Region, Xinjiang Uygur Autonomous Region. Ushtur and Xiahetur Site is associated with Kucha Culture in Xinhe County. Ushtur and Xiahetur Site joined the national list in 2019 near Aksu Region. Ushtur and Xiahetur Site belongs to the Jin-Song site heritage of Xinjiang Uygur Autonomous Region.
 
 ## History
 Ushtur and Xiahetur Site reflects Jin-Song life in Xinhe County. Local records place Ushtur and Xiahetur Site within Xinhe County history.

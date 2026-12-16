@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Xu Clan Ancestral Hall in Shinan Tang stands at 29.0244 N, 119.7271 E in Wucheng District, Jinhua City. Xu Clan Ancestral Hall in Shinan Tang is associated with Ancestral Hall in Wucheng District. Xu Clan Ancestral Hall in Shinan Tang joined the national list in 2019 near Jinhua City. Xu Clan Ancestral Hall in Shinan Tang remains a building landmark in Wucheng District, Jinhua City.
+Xu Clan Ancestral Hall in Shinan Tang belongs to the Ming and building group of Wucheng District. Xu Clan Ancestral Hall in Shinan Tang is associated with Ancestral Hall in Wucheng District. Xu Clan Ancestral Hall in Shinan Tang joined the national list in 2019 near Jinhua City. Xu Clan Ancestral Hall in Shinan Tang remains a building landmark in Wucheng District, Jinhua City.
 
 ## History
-Xu Clan Ancestral Hall in Shinan Tang reflects Ming and life in Wucheng District. Xu Clan Ancestral Hall in Shinan Tang lies within Zhejiang Province at 29.0244 N, 119.7271 E.
+Xu Clan Ancestral Hall in Shinan Tang reflects Ming and life in Wucheng District. Xu Clan Ancestral Hall in Shinan Tang belongs to the Ming and building heritage of Zhejiang Province.
 
 ## Architecture
-At 29.0244 N, 119.7271 E, Xu Clan Ancestral Hall in Shinan Tang shows building form.
+Xu Clan Ancestral Hall in Shinan Tang shows Ming and building form in Wucheng District.
 
 ## Features
 Xu Clan Ancestral Hall in Shinan Tang adds a Ming and building case to Jinhua City.

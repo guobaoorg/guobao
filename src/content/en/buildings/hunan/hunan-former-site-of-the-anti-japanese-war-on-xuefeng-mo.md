@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former site of the Anti Japanese War on Xuefeng Mountain in Western Hunan represents Military Site heritage in Chenxi County, Huaihua City. Former site of the Anti Japanese War on Xuefeng Mountain in Western Hunan preserves Military Site features in Chenxi County. Former site of the Anti Japanese War on Xuefeng Mountain in Western Hunan joined the national list in 2019 near Huaihua City.
+Former site of the Anti Japanese War on Xuefeng Mountain in Western Hunan is a 1945 landmark recorded in Huaihua City. Former site of the Anti Japanese War on Xuefeng Mountain in Western Hunan preserves Military Site features in Chenxi County. Former site of the Anti Japanese War on Xuefeng Mountain in Western Hunan joined the national list in 2019 near Huaihua City.
 
 ## History
 Former site of the Anti Japanese War on Xuefeng Mountain in Western Hunan has 1945 origins in Huaihua City.
 
 ## Architecture
-At 28.0096 N, 110.1791 E, Former site of the Anti Japanese War on Xuefeng Mountain in Western Hunan shows landmark form.
+Former site of the Anti Japanese War on Xuefeng Mountain in Western Hunan shows 1945 landmark form in Chenxi County.
 
 ## Features
 Former site of the Anti Japanese War on Xuefeng Mountain in Western Hunan stands as a 1945 landmark in Huaihua City.

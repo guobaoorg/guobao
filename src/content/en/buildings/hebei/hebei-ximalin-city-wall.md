@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Ximalin City Wall stands at 40.8149 N, 114.4636 E in Wanquan County, Zhangjiakou City. Ximalin City Wall is associated with Military Site in Wanquan County. Ximalin City Wall joined the national list in 2013 near Zhangjiakou City. Records for Ximalin City Wall place it in Wanquan County, Zhangjiakou City.
+Ximalin City Wall belongs to the Ming-Qing building group of Wanquan County. Ximalin City Wall is associated with Military Site in Wanquan County. Ximalin City Wall joined the national list in 2013 near Zhangjiakou City. Records for Ximalin City Wall place it in Wanquan County, Zhangjiakou City.
 
 ## History
 Records in Zhangjiakou City document Ximalin City Wall and Wanquan County history. Local records place Ximalin City Wall within Wanquan County history. Ximalin City Wall reflects Ming-Qing building practice in Wanquan County.
 
 ## Architecture
-Ximalin City Wall in Wanquan County shows building form from the Ming-Qing era.
+Ximalin City Wall in Wanquan County shows building form from the Ming-Qing era. Ximalin City Wall carries Military Site heritage in Wanquan County, Zhangjiakou City.
 
 ## Features
 Ximalin City Wall gives Wanquan County a Ming-Qing reference within Zhangjiakou City. Ximalin City Wall connects Military Site heritage with Zhangjiakou City and Wanquan County.

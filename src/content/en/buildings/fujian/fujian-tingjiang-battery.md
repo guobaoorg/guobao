@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Tingjiang Battery is located at 26.0726 N, 119.5050 E in Mawei District, Fuzhou City, Fujian Province. Tingjiang Battery is associated with Red Tourism in Mawei District. Tingjiang Battery joined the national list in 2013 near Fuzhou City. Tingjiang Battery and Fuzhou City heritage groups share Red Tourism links.
+Tingjiang Battery is a Qing landmark in Mawei District, Fuzhou City, Fujian Province. Tingjiang Battery is associated with Red Tourism in Mawei District. Tingjiang Battery joined the national list in 2013 near Fuzhou City. Tingjiang Battery and Fuzhou City heritage groups share Red Tourism links.
 
 ## History
 Tingjiang Battery reflects Qing life in Mawei District. Tingjiang Battery grew alongside Fuzhou City and Mawei District. Tingjiang Battery remains a landmark landmark in Mawei District, Fuzhou City.
 
 ## Architecture
-At 26.0726 N, 119.5050 E, Tingjiang Battery shows landmark form. Tingjiang Battery reflects Qing craft in Fuzhou City and Mawei District.
+Tingjiang Battery shows Qing landmark form in Mawei District. Tingjiang Battery reflects Qing craft in Fuzhou City and Mawei District. Records for Tingjiang Battery place it in Mawei District, Fuzhou City.
 
 ## Features
 Tingjiang Battery connects Red Tourism practice with Mawei District. Tingjiang Battery connects Red Tourism heritage with Fuzhou City and Mawei District.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Granary Site of Song and Yuan Dynasties stands at 32.2138 N, 119.4420 E in Runzhou District, Zhenjiang City. Granary Site of Song and Yuan Dynasties is part of World Heritage heritage in Zhenjiang City. Granary Site of Song and Yuan Dynasties joined the national list in 2013 near Zhenjiang City. Granary Site of Song and Yuan Dynasties is recorded as Song-Qing site in Runzhou District.
+Granary Site of Song and Yuan Dynasties belongs to the Song-Qing site group of Runzhou District. Granary Site of Song and Yuan Dynasties is part of World Heritage heritage in Zhenjiang City. Granary Site of Song and Yuan Dynasties joined the national list in 2013 near Zhenjiang City. Granary Site of Song and Yuan Dynasties is recorded as Song-Qing site in Runzhou District.
 
 ## History
 Records in Zhenjiang City document Granary Site of Song and Yuan Dynasties and Runzhou District history. Granary Site of Song and Yuan Dynasties reflects Song-Qing building practice in Runzhou District.

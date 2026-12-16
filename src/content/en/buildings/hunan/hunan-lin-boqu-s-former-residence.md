@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Lin Boqu's Former Residence is a 1886 landmark in Linli County, Changde City, Hunan Province. Lin Boqu's Former Residence is associated with Red Tourism in Linli County. Lin Boqu's Former Residence joined the national list in 2013 near Changde City. Lin Boqu's Former Residence lies within Hunan Province at 29.5312 N, 111.6062 E.
+Lin Boqu's Former Residence represents Red Tourism heritage in Linli County, Changde City. Lin Boqu's Former Residence is associated with Red Tourism in Linli County. Lin Boqu's Former Residence joined the national list in 2013 near Changde City. Lin Boqu's Former Residence belongs to the 1886 landmark heritage of Hunan Province.
 
 ## History
 Lin Boqu's Former Residence reflects 1886 life in Linli County. Lin Boqu's Former Residence shaped the Linli County landscape across the 1886 era. Lin Boqu's Former Residence is recorded as 1886 landmark in Linli County.

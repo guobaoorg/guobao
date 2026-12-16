@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Kuomintang Fortress Command in Jiangyin stands at 31.9074 N, 120.2715 E in Jiangyin City, Wuxi City. Former Site of Kuomintang Fortress Command in Jiangyin lies in Jiangsu Province, within Wuxi City and Jiangyin City. Former Site of Kuomintang Fortress Command in Jiangyin joined the national list in 2013 near Wuxi City. Former Site of Kuomintang Fortress Command in Jiangyin and Wuxi City heritage groups share Military Site links.
+Former Site of Kuomintang Fortress Command in Jiangyin belongs to the 1947 landmark group of Jiangyin City. Former Site of Kuomintang Fortress Command in Jiangyin lies in Jiangsu Province, within Wuxi City and Jiangyin City. Former Site of Kuomintang Fortress Command in Jiangyin joined the national list in 2013 near Wuxi City. Former Site of Kuomintang Fortress Command in Jiangyin and Wuxi City heritage groups share Military Site links.
 
 ## History
 Former Site of Kuomintang Fortress Command in Jiangyin reflects 1947 life in Jiangyin City. Records for Former Site of Kuomintang Fortress Command in Jiangyin place it in Jiangyin City, Wuxi City.

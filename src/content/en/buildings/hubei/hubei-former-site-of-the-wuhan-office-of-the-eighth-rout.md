@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Wuhan Office of the Eighth Route Army is a 1937—1938 landmark in Jiang'an District, Wuhan City, Hubei Province. Former Site of the Wuhan Office of the Eighth Route Army lies in Hubei Province, within Wuhan City and Jiang'an District. Former Site of the Wuhan Office of the Eighth Route Army joined the national list in 2013 near Wuhan City. Records for Former Site of the Wuhan Office of the Eighth Route Army place it in Jiang'an District, Wuhan City.
+Former Site of the Wuhan Office of the Eighth Route Army represents Revolutionary Site heritage in Jiang'an District, Wuhan City. Former Site of the Wuhan Office of the Eighth Route Army lies in Hubei Province, within Wuhan City and Jiang'an District. Former Site of the Wuhan Office of the Eighth Route Army joined the national list in 2013 near Wuhan City. Records for Former Site of the Wuhan Office of the Eighth Route Army place it in Jiang'an District, Wuhan City.
 
 ## History
 Former Site of the Wuhan Office of the Eighth Route Army reflects 1937—1938 life in Jiang'an District.

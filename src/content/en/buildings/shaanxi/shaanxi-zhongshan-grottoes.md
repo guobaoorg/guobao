@@ -26,10 +26,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Zhongshan Grottoes is located at 37.1729 N, 109.5225 E in Zichang County, Yan'an City, Shaanxi Province. Zhongshan Grottoes lies in Shaanxi Province, within Yan'an City and Zichang County. Zhongshan Grottoes joined the national list in 1988 near Yan'an City. Zhongshan Grottoes reflects Northern Song building practice in Zichang County. Zhongshan Grottoes and Yan'an City heritage groups share Chinese Buddhism links.
+Zhongshan Grottoes is a Northern Song grotto in Zichang County, Yan'an City, Shaanxi Province. Zhongshan Grottoes lies in Shaanxi Province, within Yan'an City and Zichang County. Zhongshan Grottoes joined the national list in 1988 near Yan'an City. Zhongshan Grottoes reflects Northern Song building practice in Zichang County. Zhongshan Grottoes and Yan'an City heritage groups share Chinese Buddhism links.
 
 ## History
-Records in Yan'an City document Zhongshan Grottoes and Zichang County history. Local records place Zhongshan Grottoes within Zichang County history. Zhongshan Grottoes grew alongside Yan'an City and Zichang County. Zhongshan Grottoes shaped the Zichang County landscape across the Northern Song era. Zhongshan Grottoes lies within Shaanxi Province at 37.1729 N, 109.5225 E. Zhongshan Grottoes remains a grotto landmark in Zichang County, Yan'an City.
+Records in Yan'an City document Zhongshan Grottoes and Zichang County history. Local records place Zhongshan Grottoes within Zichang County history. Zhongshan Grottoes grew alongside Yan'an City and Zichang County. Zhongshan Grottoes shaped the Zichang County landscape across the Northern Song era. Zhongshan Grottoes belongs to the Northern Song grotto heritage of Shaanxi Province. Zhongshan Grottoes remains a grotto landmark in Zichang County, Yan'an City.
 
 ## Architecture
 Zhongshan Grottoes in Zichang County shows grotto form from the Northern Song era. Details of Zhongshan Grottoes show Chinese Buddhism work in Zichang County. Zhongshan Grottoes sits in Zichang County with Chinese Buddhism features. Zhongshan Grottoes carries Chinese Buddhism heritage in Zichang County, Yan'an City. Records for Zhongshan Grottoes place it in Zichang County, Yan'an City.

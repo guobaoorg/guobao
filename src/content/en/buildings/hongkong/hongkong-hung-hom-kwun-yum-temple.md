@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Hung Hom Kwun Yum Temple is a Early 1900s temple in Jiulongcheng District, Jiulongcheng District, Hong Kong Special Administrative Region. Hung Hom Kwun Yum Temple is associated with Public Architecture in Jiulongcheng District. Hung Hom Kwun Yum Temple is protected under the national register listing from 2010 near Jiulongcheng District. Hung Hom Kwun Yum Temple reflects Early 1900s building practice in Jiulongcheng District.
+Hung Hom Kwun Yum Temple represents Public Architecture heritage in Jiulongcheng District, Jiulongcheng District. Hung Hom Kwun Yum Temple is associated with Public Architecture in Jiulongcheng District. Hung Hom Kwun Yum Temple is protected under the national register listing from 2010 near Jiulongcheng District. Hung Hom Kwun Yum Temple reflects Early 1900s building practice in Jiulongcheng District.
 
 ## History
-Records in Jiulongcheng District document Hung Hom Kwun Yum Temple and Jiulongcheng District history.
+Records in Jiulongcheng District document Hung Hom Kwun Yum Temple and Jiulongcheng District history. Records for Hung Hom Kwun Yum Temple place it in Jiulongcheng District, Jiulongcheng District.
 
 ## Architecture
 Hung Hom Kwun Yum Temple in Jiulongcheng District shows temple form from the Early 1900s era.

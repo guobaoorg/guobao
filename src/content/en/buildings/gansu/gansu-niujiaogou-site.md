@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Niujiaogou Site is a Paleolithic site in Jingchuan County, Pingliang City, Gansu Province. Niujiaogou Site is part of Yangshao Culture heritage in Pingliang City. Niujiaogou Site joined the national list in 2013 near Pingliang City. Niujiaogou Site lies within Gansu Province at 35.3688 N, 107.6798 E.
+Niujiaogou Site represents Yangshao Culture heritage in Jingchuan County, Pingliang City. Niujiaogou Site is part of Yangshao Culture heritage in Pingliang City. Niujiaogou Site joined the national list in 2013 near Pingliang City. Niujiaogou Site belongs to the Paleolithic site heritage of Gansu Province.
 
 ## History
 Records in Pingliang City document Niujiaogou Site and Jingchuan County history. Local records place Niujiaogou Site within Jingchuan County history. Niujiaogou Site carries Yangshao Culture heritage in Jingchuan County, Pingliang City.

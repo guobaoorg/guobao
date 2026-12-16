@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Liyuzui Site is a Paleolithic-Neolithic site in Liunan District, Liuzhou City, Guangxi Zhuang Autonomous Region. Liyuzui Site lies in Guangxi Zhuang Autonomous Region, within Liuzhou City and Liunan District. Liyuzui Site joined the national list in 2006 near Liuzhou City. Liyuzui Site remains a site landmark in Liunan District, Liuzhou City.
+Liyuzui Site represents Neolithic heritage in Liunan District, Liuzhou City. Liyuzui Site lies in Guangxi Zhuang Autonomous Region, within Liuzhou City and Liunan District. Liyuzui Site joined the national list in 2006 near Liuzhou City. Liyuzui Site remains a site landmark in Liunan District, Liuzhou City.
 
 ## History
 Records in Liuzhou City document Liyuzui Site and Liunan District history. Liyuzui Site grew alongside Liuzhou City and Liunan District. Liyuzui Site and Liuzhou City heritage groups share Neolithic links.
 
 ## Architecture
-At 24.2820 N, 109.4073 E, Liyuzui Site shows site form. Details of Liyuzui Site show Neolithic work in Liunan District.
+Liyuzui Site shows Paleolithic-Neolithic site form in Liunan District. Details of Liyuzui Site show Neolithic work in Liunan District. Records for Liyuzui Site place it in Liunan District, Liuzhou City.
 
 ## Features
 Liyuzui Site connects Neolithic practice with Liunan District. Study of Liyuzui Site links Neolithic with Liunan District history.

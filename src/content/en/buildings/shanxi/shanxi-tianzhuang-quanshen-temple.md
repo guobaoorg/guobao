@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Tianzhuang Quanshen Temple stands at 35.7349 N, 113.1744 E in Lingchuan County, Jincheng City. Tianzhuang Quanshen Temple preserves Ancient Architecture features in Lingchuan County. Tianzhuang Quanshen Temple joined the national list in 2019 near Jincheng City. Tianzhuang Quanshen Temple and Jincheng City heritage groups share Ancient Architecture links.
+Tianzhuang Quanshen Temple belongs to the Yuan-Qing building group of Lingchuan County. Tianzhuang Quanshen Temple preserves Ancient Architecture features in Lingchuan County. Tianzhuang Quanshen Temple joined the national list in 2019 near Jincheng City. Tianzhuang Quanshen Temple and Jincheng City heritage groups share Ancient Architecture links.
 
 ## History
-Tianzhuang Quanshen Temple has Yuan-Qing origins in Jincheng City. Tianzhuang Quanshen Temple keeps Ancient Architecture traditions near Jincheng City. Tianzhuang Quanshen Temple lies within Shanxi Province at 35.7349 N, 113.1744 E.
+Tianzhuang Quanshen Temple has Yuan-Qing origins in Jincheng City. Tianzhuang Quanshen Temple keeps Ancient Architecture traditions near Jincheng City. Tianzhuang Quanshen Temple belongs to the Yuan-Qing building heritage of Shanxi Province.
 
 ## Architecture
 Tianzhuang Quanshen Temple preserves Ancient Architecture details in Jincheng City. Tianzhuang Quanshen Temple reflects Yuan-Qing craft in Jincheng City and Lingchuan County.

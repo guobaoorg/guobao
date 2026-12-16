@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Shaling Tomb Group is located at 40.0756 N, 113.2931 E in Nanjiao District, Datong City, Shanxi Province. Shaling Tomb Group is associated with Mural in Nanjiao District. Shaling Tomb Group joined the national list in 2019 near Datong City. Shaling Tomb Group remains a tomb landmark in Nanjiao District, Datong City.
+Shaling Tomb Group is a Northern Wei tomb in Nanjiao District, Datong City, Shanxi Province. Shaling Tomb Group is associated with Mural in Nanjiao District. Shaling Tomb Group joined the national list in 2019 near Datong City. Shaling Tomb Group remains a tomb landmark in Nanjiao District, Datong City.
 
 ## History
-Archives in Datong City link Shaling Tomb Group to Nanjiao District. Shaling Tomb Group keeps Mural traditions near Datong City. Shaling Tomb Group lies within Shanxi Province at 40.0756 N, 113.2931 E.
+Archives in Datong City link Shaling Tomb Group to Nanjiao District. Shaling Tomb Group keeps Mural traditions near Datong City. Shaling Tomb Group belongs to the Northern Wei tomb heritage of Shanxi Province.
 
 ## Architecture
-At 40.0756 N, 113.2931 E, Shaling Tomb Group shows tomb form. Details of Shaling Tomb Group show Mural work in Nanjiao District.
+Shaling Tomb Group shows Northern Wei tomb form in Nanjiao District. Details of Shaling Tomb Group show Mural work in Nanjiao District.
 
 ## Features
 Shaling Tomb Group links Nanjiao District with Datong City history. Shaling Tomb Group brings Mural heritage into Datong City focus.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jishan Jiwang Temple represents Wood Carving heritage in Jishan County, Yuncheng City. Jishan Jiwang Temple preserves Wood Carving features in Jishan County. Jishan Jiwang Temple joined the national list in 2006 near Yuncheng City. Records for Jishan Jiwang Temple place it in Jishan County, Yuncheng City.
+Jishan Jiwang Temple is a Yuan-Qing building recorded in Yuncheng City. Jishan Jiwang Temple preserves Wood Carving features in Jishan County. Jishan Jiwang Temple joined the national list in 2006 near Yuncheng City. Records for Jishan Jiwang Temple place it in Jishan County, Yuncheng City.
 
 ## History
 Records in Yuncheng City document Jishan Jiwang Temple and Jishan County history. Jishan Jiwang Temple keeps Wood Carving traditions near Yuncheng City. Jishan Jiwang Temple remains a building landmark in Jishan County, Yuncheng City.

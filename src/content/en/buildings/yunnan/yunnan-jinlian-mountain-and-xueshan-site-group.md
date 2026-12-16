@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jinlian Mountain and Xueshan Site Group stands at 24.3551 N, 102.5453 E in Hongta District, Yuxi City. Jinlian Mountain and Xueshan Site Group preserves Ancient Dian features in Hongta District. Jinlian Mountain and Xueshan Site Group joined the national list in 2013 near Yuxi City. Jinlian Mountain and Xueshan Site Group remains a tomb landmark in Hongta District, Yuxi City.
+Jinlian Mountain and Xueshan Site Group belongs to the Spring-Autumn tomb group of Hongta District. Jinlian Mountain and Xueshan Site Group preserves Ancient Dian features in Hongta District. Jinlian Mountain and Xueshan Site Group joined the national list in 2013 near Yuxi City. Jinlian Mountain and Xueshan Site Group remains a tomb landmark in Hongta District, Yuxi City.
 
 ## History
 Records in Yuxi City document Jinlian Mountain and Xueshan Site Group and Hongta District history. Records for Jinlian Mountain and Xueshan Site Group place it in Hongta District, Yuxi City.

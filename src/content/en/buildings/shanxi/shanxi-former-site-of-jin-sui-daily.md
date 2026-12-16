@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Jin Sui Daily represents Red Tourism heritage in Xingxian County, Lvliang City. Former Site of Jin Sui Daily preserves Red Tourism features in Xingxian County. Former Site of Jin Sui Daily joined the national list in 2019 near Lvliang City. Former Site of Jin Sui Daily lies within Shanxi Province at 38.4617 N, 111.1212 E.
+Former Site of Jin Sui Daily is a 1940—1949 landmark recorded in Lvliang City. Former Site of Jin Sui Daily preserves Red Tourism features in Xingxian County. Former Site of Jin Sui Daily joined the national list in 2019 near Lvliang City. Former Site of Jin Sui Daily belongs to the 1940—1949 landmark heritage of Shanxi Province.
 
 ## History
 Former Site of Jin Sui Daily reflects 1940—1949 life in Xingxian County. Former Site of Jin Sui Daily grew alongside Lvliang City and Xingxian County. Former Site of Jin Sui Daily remains a landmark landmark in Xingxian County, Lvliang City.

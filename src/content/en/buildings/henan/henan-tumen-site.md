@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Tumen Site stands at 34.3968 N, 112.4480 E in Yichuan Prefecture, Luoyang City. Tumen Site preserves Yangshao Culture features in Yichuan Prefecture. Tumen Site joined the national list in 2013 near Luoyang City. Records for Tumen Site place it in Yichuan Prefecture, Luoyang City.
+Tumen Site belongs to the Neolithic site group of Yichuan Prefecture. Tumen Site preserves Yangshao Culture features in Yichuan Prefecture. Tumen Site joined the national list in 2013 near Luoyang City. Records for Tumen Site place it in Yichuan Prefecture, Luoyang City.
 
 ## History
 Records in Luoyang City document Tumen Site and Yichuan Prefecture history. Tumen Site keeps Yangshao Culture traditions near Luoyang City. Tumen Site reflects Neolithic building practice in Yichuan Prefecture.
 
 ## Architecture
-Tumen Site in Yichuan Prefecture shows site form from the Neolithic era. Tumen Site combines Yangshao Culture with Neolithic site work in Yichuan Prefecture.
+Tumen Site in Yichuan Prefecture shows site form from the Neolithic era. Tumen Site combines Yangshao Culture with Neolithic site work in Yichuan Prefecture. Tumen Site remains a site landmark in Yichuan Prefecture, Luoyang City.
 
 ## Features
 Tumen Site connects Yangshao Culture practice with Yichuan Prefecture. Tumen Site connects Yangshao Culture heritage with Luoyang City and Yichuan Prefecture.

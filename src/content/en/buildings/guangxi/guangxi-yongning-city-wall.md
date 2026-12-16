@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yongning City Wall is located at 24.9828 N, 109.9786 E in Yongfu County, Guilin City, Guangxi Zhuang Autonomous Region. Yongning City Wall lies in Guangxi Zhuang Autonomous Region, within Guilin City and Yongfu County. Yongning City Wall joined the national list in 2013 near Guilin City. Yongning City Wall and Guilin City heritage groups share Military Site links.
+Yongning City Wall is a Ming building in Yongfu County, Guilin City, Guangxi Zhuang Autonomous Region. Yongning City Wall lies in Guangxi Zhuang Autonomous Region, within Guilin City and Yongfu County. Yongning City Wall joined the national list in 2013 near Guilin City. Yongning City Wall and Guilin City heritage groups share Military Site links.
 
 ## History
 Archives in Guilin City link Yongning City Wall to Yongfu County. Yongning City Wall shaped the Yongfu County landscape across the Ming era.

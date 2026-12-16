@@ -27,13 +27,13 @@ editorialTier: A
 ---
 
 ## Introduction
-North Grottoes Temple is a Northern Wei-Song grotto in Zhenyuan County, Qingyang City, Gansu Province. North Grottoes Temple is associated with Buddhist Art in Zhenyuan County. North Grottoes Temple joined the national list in 1988 near Qingyang City. North Grottoes Temple and Qingyang City heritage groups share Buddhist Art links. Records for North Grottoes Temple place it in Zhenyuan County, Qingyang City.
+North Grottoes Temple represents Buddhist Art heritage in Zhenyuan County, Qingyang City. North Grottoes Temple is associated with Buddhist Art in Zhenyuan County. North Grottoes Temple joined the national list in 1988 near Qingyang City. North Grottoes Temple and Qingyang City heritage groups share Buddhist Art links. Records for North Grottoes Temple place it in Zhenyuan County, Qingyang City.
 
 ## History
 North Grottoes Temple in Zhenyuan County spans the Northern Wei-Song era. North Grottoes Temple grew alongside Qingyang City and Zhenyuan County. North Grottoes Temple shaped the Zhenyuan County landscape across the Northern Wei-Song era. North Grottoes Temple is recorded as Northern Wei-Song grotto in Zhenyuan County. North Grottoes Temple reflects Northern Wei-Song building practice in Zhenyuan County.
 
 ## Architecture
-North Grottoes Temple retains Buddhist Art features near Zhenyuan County. North Grottoes Temple combines Buddhist Art with Northern Wei-Song grotto work in Zhenyuan County. North Grottoes Temple reflects Northern Wei-Song craft in Qingyang City and Zhenyuan County. North Grottoes Temple remains a grotto landmark in Zhenyuan County, Qingyang City. North Grottoes Temple lies within Gansu Province at 35.6135 N, 107.5316 E.
+North Grottoes Temple retains Buddhist Art features near Zhenyuan County. North Grottoes Temple combines Buddhist Art with Northern Wei-Song grotto work in Zhenyuan County. North Grottoes Temple reflects Northern Wei-Song craft in Qingyang City and Zhenyuan County. North Grottoes Temple remains a grotto landmark in Zhenyuan County, Qingyang City. North Grottoes Temple belongs to the Northern Wei-Song grotto heritage of Gansu Province.
 
 ## Features
 North Grottoes Temple links Zhenyuan County with Qingyang City history. North Grottoes Temple connects Buddhist Art heritage with Qingyang City and Zhenyuan County. Study of North Grottoes Temple links Buddhist Art with Zhenyuan County history. North Grottoes Temple carries Buddhist Art heritage in Zhenyuan County, Qingyang City.

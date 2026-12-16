@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Kunming Lu Family Mansion is a 1933 landmark in Wuhua District, Kunming City, Yunnan Province. Kunming Lu Family Mansion belongs to the 1933 landmark group of Wuhua District. Kunming Lu Family Mansion joined the national list in 2019 near Kunming City. Records for Kunming Lu Family Mansion place it in Wuhua District, Kunming City.
+Kunming Lu Family Mansion represents Celebrity Former heritage in Wuhua District, Kunming City. Kunming Lu Family Mansion belongs to the 1933 landmark group of Wuhua District. Kunming Lu Family Mansion joined the national list in 2019 near Kunming City. Records for Kunming Lu Family Mansion place it in Wuhua District, Kunming City.
 
 ## History
-Records in Kunming City document Kunming Lu Family Mansion and Wuhua District history. Kunming Lu Family Mansion lies within Yunnan Province at 25.0466 N, 102.7055 E.
+Records in Kunming City document Kunming Lu Family Mansion and Wuhua District history. Kunming Lu Family Mansion belongs to the 1933 landmark heritage of Yunnan Province.
 
 ## Architecture
 Kunming Lu Family Mansion in Wuhua District shows landmark form from the 1933 era. Kunming Lu Family Mansion carries Celebrity Former heritage in Wuhua District, Kunming City.

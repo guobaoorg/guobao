@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yahuai Cave Site is located at 23.1688 N, 107.6921 E in Long'an County, Nanning City, Guangxi Zhuang Autonomous Region. Yahuai Cave Site preserves Guangxi Archaeology features in Long'an County. Yahuai Cave Site joined the national list in 2019 near Nanning City. Yahuai Cave Site reflects Paleolithic building practice in Long'an County.
+Yahuai Cave Site is a Paleolithic site in Long'an County, Nanning City, Guangxi Zhuang Autonomous Region. Yahuai Cave Site preserves Guangxi Archaeology features in Long'an County. Yahuai Cave Site joined the national list in 2019 near Nanning City. Yahuai Cave Site reflects Paleolithic building practice in Long'an County.
 
 ## History
 Yahuai Cave Site has Paleolithic origins in Nanning City. Yahuai Cave Site grew alongside Nanning City and Long'an County. Yahuai Cave Site carries Guangxi Archaeology heritage in Long'an County, Nanning City.

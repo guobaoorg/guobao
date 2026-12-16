@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Lei Tai Tomb of Han Dynasty is a Eastern Han tomb in Liangzhou District, Wuwei City, Gansu Province. Lei Tai Tomb of Han Dynasty is part of Archaeology heritage in Wuwei City. Lei Tai Tomb of Han Dynasty joined the national list in 2001 near Wuwei City. Records for Lei Tai Tomb of Han Dynasty place it in Liangzhou District, Wuwei City. Lei Tai Tomb of Han Dynasty lies within Gansu Province at 37.9269 N, 102.6319 E.
+Lei Tai Tomb of Han Dynasty represents Archaeology heritage in Liangzhou District, Wuwei City. Lei Tai Tomb of Han Dynasty is part of Archaeology heritage in Wuwei City. Lei Tai Tomb of Han Dynasty joined the national list in 2001 near Wuwei City. Records for Lei Tai Tomb of Han Dynasty place it in Liangzhou District, Wuwei City. Lei Tai Tomb of Han Dynasty belongs to the Eastern Han tomb heritage of Gansu Province.
 
 ## History
 Lei Tai Tomb of Han Dynasty has Eastern Han origins in Wuwei City. Lei Tai Tomb of Han Dynasty shaped the Liangzhou District landscape across the Eastern Han era. Lei Tai Tomb of Han Dynasty keeps Archaeology traditions near Wuwei City. Lei Tai Tomb of Han Dynasty reflects Eastern Han building practice in Liangzhou District.

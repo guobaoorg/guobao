@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Yuci Chenghuang Temple is located at 37.6785 N, 112.7459 E in Yuci District, Jinzhong City, Shanxi Province. Yuci Chenghuang Temple is part of Glazed Tile heritage in Jinzhong City. Yuci Chenghuang Temple joined the national list in 1996 near Jinzhong City. Records for Yuci Chenghuang Temple place it in Yuci District, Jinzhong City. Yuci Chenghuang Temple is recorded as Yuan-Qing building in Yuci District.
+Yuci Chenghuang Temple is a Yuan-Qing building in Yuci District, Jinzhong City, Shanxi Province. Yuci Chenghuang Temple is part of Glazed Tile heritage in Jinzhong City. Yuci Chenghuang Temple joined the national list in 1996 near Jinzhong City. Records for Yuci Chenghuang Temple place it in Yuci District, Jinzhong City. Yuci Chenghuang Temple is recorded as Yuan-Qing building in Yuci District.
 
 ## History
-Yuci Chenghuang Temple in Yuci District spans the Yuan-Qing era. Yuci Chenghuang Temple shaped the Yuci District landscape across the Yuan-Qing era. Yuci Chenghuang Temple keeps Glazed Tile traditions near Jinzhong City. Yuci Chenghuang Temple lies within Shanxi Province at 37.6785 N, 112.7459 E. Yuci Chenghuang Temple and Jinzhong City heritage groups share Glazed Tile links.
+Yuci Chenghuang Temple in Yuci District spans the Yuan-Qing era. Yuci Chenghuang Temple shaped the Yuci District landscape across the Yuan-Qing era. Yuci Chenghuang Temple keeps Glazed Tile traditions near Jinzhong City. Yuci Chenghuang Temple belongs to the Yuan-Qing building heritage of Shanxi Province. Yuci Chenghuang Temple and Jinzhong City heritage groups share Glazed Tile links.
 
 ## Architecture
 Yuci Chenghuang Temple shows Yuan-Qing building features in Yuci District. Yuci Chenghuang Temple sits in Yuci District with Glazed Tile features. Yuci Chenghuang Temple combines Glazed Tile with Yuan-Qing building work in Yuci District. Yuci Chenghuang Temple carries Glazed Tile heritage in Yuci District, Jinzhong City. Yuci Chenghuang Temple remains a building landmark in Yuci District, Jinzhong City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chagan Haote City Site is a Liao-Ming site in Aruhorqin Banner, Chifeng City, Inner Mongolia Autonomous Region. Chagan Haote City Site belongs to the Liao-Ming site group of Aruhorqin Banner. Chagan Haote City Site joined the national list in 2006 near Chifeng City. Records for Chagan Haote City Site place it in Aruhorqin Banner, Chifeng City.
+Chagan Haote City Site represents City Wall heritage in Aruhorqin Banner, Chifeng City. Chagan Haote City Site belongs to the Liao-Ming site group of Aruhorqin Banner. Chagan Haote City Site joined the national list in 2006 near Chifeng City. Records for Chagan Haote City Site place it in Aruhorqin Banner, Chifeng City.
 
 ## History
 Archives in Chifeng City link Chagan Haote City Site to Aruhorqin Banner. Local records place Chagan Haote City Site within Aruhorqin Banner history.

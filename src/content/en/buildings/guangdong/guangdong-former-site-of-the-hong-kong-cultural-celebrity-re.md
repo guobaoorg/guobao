@@ -28,13 +28,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Hong Kong Cultural Celebrity Rescue Command Headquarters is a 1942 landmark in Longchuan County, Heyuan City, Guangdong Province. Former Site of the Hong Kong Cultural Celebrity Rescue Command Headquarters belongs to the 1942 landmark group of Longchuan County. Former Site of the Hong Kong Cultural Celebrity Rescue Command Headquarters joined the national list in 2019 near Heyuan City. Former Site of the Hong Kong Cultural Celebrity Rescue Command Headquarters is recorded as 1942 landmark in Longchuan County.
+Former Site of the Hong Kong Cultural Celebrity Rescue Command Headquarters represents Revolutionary Site heritage in Longchuan County, Heyuan City. Former Site of the Hong Kong Cultural Celebrity Rescue Command Headquarters belongs to the 1942 landmark group of Longchuan County. Former Site of the Hong Kong Cultural Celebrity Rescue Command Headquarters joined the national list in 2019 near Heyuan City. Former Site of the Hong Kong Cultural Celebrity Rescue Command Headquarters is recorded as 1942 landmark in Longchuan County.
 
 ## History
 Former Site of the Hong Kong Cultural Celebrity Rescue Command Headquarters has 1942 origins in Heyuan City.
 
 ## Architecture
-At 24.1028 N, 115.2550 E, Former Site of the Hong Kong Cultural Celebrity Rescue Command Headquarters shows landmark form.
+Former Site of the Hong Kong Cultural Celebrity Rescue Command Headquarters shows 1942 landmark form in Longchuan County.
 
 ## Features
 Former Site of the Hong Kong Cultural Celebrity Rescue Command Headquarters connects Revolutionary Site practice with Longchuan County.

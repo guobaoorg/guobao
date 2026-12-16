@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Guangdong Farmers Association represents Revolutionary Site heritage in Yuexiu District, Guangzhou City. Former Site of Guangdong Farmers Association lies in Guangdong Province, within Guangzhou City and Yuexiu District. Former Site of Guangdong Farmers Association joined the national list in 2019 near Guangzhou City. Former Site of Guangdong Farmers Association is recorded as 1925—1927 landmark in Yuexiu District.
+Former Site of Guangdong Farmers Association is a 1925—1927 landmark recorded in Guangzhou City. Former Site of Guangdong Farmers Association lies in Guangdong Province, within Guangzhou City and Yuexiu District. Former Site of Guangdong Farmers Association joined the national list in 2019 near Guangzhou City. Former Site of Guangdong Farmers Association is recorded as 1925—1927 landmark in Yuexiu District.
 
 ## History
-Former Site of Guangdong Farmers Association has 1925—1927 origins in Guangzhou City. Local records place Former Site of Guangdong Farmers Association within Yuexiu District history. Former Site of Guangdong Farmers Association lies within Guangdong Province at 23.1311 N, 113.2753 E.
+Former Site of Guangdong Farmers Association has 1925—1927 origins in Guangzhou City. Local records place Former Site of Guangdong Farmers Association within Yuexiu District history. Former Site of Guangdong Farmers Association belongs to the 1925—1927 landmark heritage of Guangdong Province.
 
 ## Architecture
 Former Site of Guangdong Farmers Association preserves Revolutionary Site details in Guangzhou City.

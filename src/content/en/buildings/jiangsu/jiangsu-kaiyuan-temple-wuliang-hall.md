@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Kaiyuan Temple Wuliang Hall is located at 31.2950 N, 120.6136 E in Gusu District, Suzhou City, Jiangsu Province. Kaiyuan Temple Wuliang Hall belongs to the Ming building group of Gusu District. Kaiyuan Temple Wuliang Hall joined the national list in 2013 near Suzhou City.
+Kaiyuan Temple Wuliang Hall is a Ming building in Gusu District, Suzhou City, Jiangsu Province. Kaiyuan Temple Wuliang Hall belongs to the Ming building group of Gusu District. Kaiyuan Temple Wuliang Hall joined the national list in 2013 near Suzhou City. Kaiyuan Temple Wuliang Hall reflects Ming building practice in Gusu District.
 
 ## History
 Kaiyuan Temple Wuliang Hall has Ming origins in Suzhou City. Kaiyuan Temple Wuliang Hall shaped the Gusu District landscape across the Ming era.

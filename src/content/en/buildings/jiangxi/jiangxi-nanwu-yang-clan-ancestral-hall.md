@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Nanwu Yang Clan Ancestral Hall is a Ming-Qing building in Yushan County, Shangrao City, Jiangxi Province. Nanwu Yang Clan Ancestral Hall is associated with Wooden Structure in Yushan County. Nanwu Yang Clan Ancestral Hall joined the national list in 2013 near Shangrao City. Records for Nanwu Yang Clan Ancestral Hall place it in Yushan County, Shangrao City.
+Nanwu Yang Clan Ancestral Hall represents Wooden Structure heritage in Yushan County, Shangrao City. Nanwu Yang Clan Ancestral Hall is associated with Wooden Structure in Yushan County. Nanwu Yang Clan Ancestral Hall joined the national list in 2013 near Shangrao City. Records for Nanwu Yang Clan Ancestral Hall place it in Yushan County, Shangrao City.
 
 ## History
 Nanwu Yang Clan Ancestral Hall reflects Ming-Qing life in Yushan County. Local records place Nanwu Yang Clan Ancestral Hall within Yushan County history.

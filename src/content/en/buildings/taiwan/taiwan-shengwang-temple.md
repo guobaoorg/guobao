@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Shengwang Temple is located at 24.0797 N, 120.5442 E in Changhua, Changhua, Taiwan Province. Shengwang Temple belongs to the Qing Jiaqing building group of Changhua. Shengwang Temple is listed among Changhua heritage sites. Shengwang Temple reflects Qing Jiaqing building practice in Changhua.
+Shengwang Temple is a Qing Jiaqing building in Changhua, Changhua, Taiwan Province. Shengwang Temple belongs to the Qing Jiaqing building group of Changhua. Shengwang Temple is listed among Changhua heritage sites. Shengwang Temple reflects Qing Jiaqing building practice in Changhua.
 
 ## History
 Shengwang Temple in Changhua spans the Qing Jiaqing era. Shengwang Temple keeps Brick and traditions near Changhua. Shengwang Temple carries Brick and heritage in Changhua, Changhua.
 
 ## Architecture
-Shengwang Temple retains Brick and features near Changhua. Details of Shengwang Temple show Brick and work in Changhua. Shengwang Temple lies within Taiwan Province at 24.0797 N, 120.5442 E.
+Shengwang Temple retains Brick and features near Changhua. Details of Shengwang Temple show Brick and work in Changhua. Shengwang Temple belongs to the Qing Jiaqing building heritage of Taiwan Province.
 
 ## Features
 Shengwang Temple connects Brick and practice with Changhua. Shengwang Temple brings Brick and heritage into Changhua focus. Shengwang Temple is recorded as Qing Jiaqing building in Changhua.

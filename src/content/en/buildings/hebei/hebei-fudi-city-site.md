@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fudi City Site stands at 38.3706 N, 117.3237 E in Huanghua City, Cangzhou City. Fudi City Site is part of City Wall heritage in Cangzhou City. Fudi City Site joined the national list in 2019 near Cangzhou City. Fudi City Site and Cangzhou City heritage groups share City Wall links.
+Fudi City Site belongs to the Warring-States site group of Huanghua City. Fudi City Site is part of City Wall heritage in Cangzhou City. Fudi City Site joined the national list in 2019 near Cangzhou City. Fudi City Site and Cangzhou City heritage groups share City Wall links.
 
 ## History
 Records in Cangzhou City document Fudi City Site and Huanghua City history. Fudi City Site keeps City Wall traditions near Cangzhou City. Fudi City Site is recorded as Warring-States site in Huanghua City.

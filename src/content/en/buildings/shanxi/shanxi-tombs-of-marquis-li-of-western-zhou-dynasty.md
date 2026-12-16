@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Tombs of Marquis Li of Western Zhou Dynasty is a Western-Spring tomb in Licheng County, Changzhi City, Shanxi Province. Tombs of Marquis Li of Western Zhou Dynasty belongs to the Western-Spring tomb group of Licheng County. Tombs of Marquis Li of Western Zhou Dynasty joined the national list in 2013 near Changzhi City. Records for Tombs of Marquis Li of Western Zhou Dynasty place it in Licheng County, Changzhi City.
+Tombs of Marquis Li of Western Zhou Dynasty represents Ancient City heritage in Licheng County, Changzhi City. Tombs of Marquis Li of Western Zhou Dynasty belongs to the Western-Spring tomb group of Licheng County. Tombs of Marquis Li of Western Zhou Dynasty joined the national list in 2013 near Changzhi City. Records for Tombs of Marquis Li of Western Zhou Dynasty place it in Licheng County, Changzhi City.
 
 ## History
 Tombs of Marquis Li of Western Zhou Dynasty has Western-Spring origins in Changzhi City. Tombs of Marquis Li of Western Zhou Dynasty and Changzhi City heritage groups share Ancient City links.
 
 ## Architecture
-At 36.5033 N, 113.3798 E, Tombs of Marquis Li of Western Zhou Dynasty shows tomb form.
+Tombs of Marquis Li of Western Zhou Dynasty shows Western-Spring tomb form in Licheng County.
 
 ## Features
 Tombs of Marquis Li of Western Zhou Dynasty links Licheng County with Changzhi City history.

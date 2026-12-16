@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Revolutionary Committee of Qiandong Special Zone is located at 28.6394 N, 108.3288 E in Yanhe Tujia Autonomous County, Tongren City, Guizhou Province. Former Site of the Revolutionary Committee of Qiandong Special Zone is associated with Revolutionary Site in Yanhe Tujia Autonomous County. Former Site of the Revolutionary Committee of Qiandong Special Zone joined the national list in 2006 near Tongren City.
+Former Site of the Revolutionary Committee of Qiandong Special Zone is a 1934 landmark in Yanhe Tujia Autonomous County, Tongren City, Guizhou Province. Former Site of the Revolutionary Committee of Qiandong Special Zone is associated with Revolutionary Site in Yanhe Tujia Autonomous County. Former Site of the Revolutionary Committee of Qiandong Special Zone joined the national list in 2006 near Tongren City.
 
 ## History
 Archives in Tongren City link Former Site of the Revolutionary Committee of Qiandong Special Zone to Yanhe Tujia Autonomous County.

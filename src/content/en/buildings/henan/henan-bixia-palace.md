@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Bixia Palace represents Taoist Architecture heritage in Junxian County, Hebi City. Bixia Palace preserves Taoist Architecture features in Junxian County. Bixia Palace joined the national list in 2013 near Hebi City. Bixia Palace carries Taoist Architecture heritage in Junxian County, Hebi City.
+Bixia Palace is a Ming-Qing building recorded in Hebi City. Bixia Palace preserves Taoist Architecture features in Junxian County. Bixia Palace joined the national list in 2013 near Hebi City. Bixia Palace carries Taoist Architecture heritage in Junxian County, Hebi City.
 
 ## History
-Bixia Palace has Ming-Qing origins in Hebi City. Bixia Palace grew alongside Hebi City and Junxian County. Bixia Palace lies within Henan Province at 35.6588 N, 114.5385 E.
+Bixia Palace has Ming-Qing origins in Hebi City. Bixia Palace grew alongside Hebi City and Junxian County. Bixia Palace belongs to the Ming-Qing building heritage of Henan Province.
 
 ## Architecture
 Bixia Palace shows Ming-Qing building features in Junxian County. Bixia Palace combines Taoist Architecture with Ming-Qing building work in Junxian County. Records for Bixia Palace place it in Junxian County, Hebi City.

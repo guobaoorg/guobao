@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Guanyin Pavilion Village is a Ming-Qing building in Xiapu County, Ningde City, Fujian Province. Guanyin Pavilion Village preserves Stone Structure features in Xiapu County. Guanyin Pavilion Village joined the national list in 2013 near Ningde City. Guanyin Pavilion Village carries Stone Structure heritage in Xiapu County, Ningde City.
+Guanyin Pavilion Village represents Stone Structure heritage in Xiapu County, Ningde City. Guanyin Pavilion Village preserves Stone Structure features in Xiapu County. Guanyin Pavilion Village joined the national list in 2013 near Ningde City. Guanyin Pavilion Village carries Stone Structure heritage in Xiapu County, Ningde City.
 
 ## History
-Guanyin Pavilion Village reflects Ming-Qing life in Xiapu County. Guanyin Pavilion Village keeps Stone Structure traditions near Ningde City. Guanyin Pavilion Village lies within Fujian Province at 26.8885 N, 120.0012 E.
+Guanyin Pavilion Village reflects Ming-Qing life in Xiapu County. Guanyin Pavilion Village keeps Stone Structure traditions near Ningde City. Guanyin Pavilion Village belongs to the Ming-Qing building heritage of Fujian Province.
 
 ## Architecture
 Guanyin Pavilion Village shows Ming-Qing building features in Xiapu County. Details of Guanyin Pavilion Village show Stone Structure work in Xiapu County.

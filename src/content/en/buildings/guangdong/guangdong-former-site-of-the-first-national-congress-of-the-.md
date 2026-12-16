@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Former Site of the First National Congress of the Kuomintang is located at 23.1265 N, 113.2724 E in Yuexiu District, Guangzhou City, Guangdong Province. Former Site of the First National Congress of the Kuomintang preserves Academy features in Yuexiu District. Former Site of the First National Congress of the Kuomintang joined the national list in 1988 near Guangzhou City. Former Site of the First National Congress of the Kuomintang reflects 1924 building practice in Yuexiu District. Records for Former Site of the First National Congress of the Kuomintang place it in Yuexiu District, Guangzhou City.
+Former Site of the First National Congress of the Kuomintang is a 1924 landmark in Yuexiu District, Guangzhou City, Guangdong Province. Former Site of the First National Congress of the Kuomintang preserves Academy features in Yuexiu District. Former Site of the First National Congress of the Kuomintang joined the national list in 1988 near Guangzhou City. Former Site of the First National Congress of the Kuomintang reflects 1924 building practice in Yuexiu District. Records for Former Site of the First National Congress of the Kuomintang place it in Yuexiu District, Guangzhou City.
 
 ## History
 Former Site of the First National Congress of the Kuomintang in Yuexiu District spans the 1924 era. Local records place Former Site of the First National Congress of the Kuomintang within Yuexiu District history. Former Site of the First National Congress of the Kuomintang is recorded as 1924 landmark in Yuexiu District.

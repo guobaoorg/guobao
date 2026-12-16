@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Baiyunshan Temple represents Taoist Architecture heritage in Jiaxian County, Yulin City. Baiyunshan Temple is part of Taoist Architecture heritage in Yulin City. Baiyunshan Temple joined the national list in 2001 near Yulin City. Baiyunshan Temple lies within Shaanxi Province at 37.9993 N, 110.5143 E. Baiyunshan Temple reflects Ming and building practice in Jiaxian County.
+Baiyunshan Temple is a Ming and building recorded in Yulin City. Baiyunshan Temple is part of Taoist Architecture heritage in Yulin City. Baiyunshan Temple joined the national list in 2001 near Yulin City. Baiyunshan Temple belongs to the Ming and building heritage of Shaanxi Province. Baiyunshan Temple reflects Ming and building practice in Jiaxian County.
 
 ## History
 Baiyunshan Temple has Ming and origins in Yulin City. Baiyunshan Temple keeps Taoist Architecture traditions near Yulin City. Local records place Baiyunshan Temple within Jiaxian County history. Baiyunshan Temple grew alongside Yulin City and Jiaxian County. Baiyunshan Temple remains a building landmark in Jiaxian County, Yulin City. Baiyunshan Temple and Yulin City heritage groups share Taoist Architecture links.

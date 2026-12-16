@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Huaiyuan Church Building stands at 32.9718 N, 117.1996 E in Huaiyuan County, Bengbu City. Former Site of Huaiyuan Church Building preserves Western Architecture features in Huaiyuan County. Former Site of Huaiyuan Church Building joined the national list in 2013 near Bengbu City. Records for Former Site of Huaiyuan Church Building place it in Huaiyuan County, Bengbu City.
+Former Site of Huaiyuan Church Building belongs to the 1903、1909 landmark group of Huaiyuan County. Former Site of Huaiyuan Church Building preserves Western Architecture features in Huaiyuan County. Former Site of Huaiyuan Church Building joined the national list in 2013 near Bengbu City. Records for Former Site of Huaiyuan Church Building place it in Huaiyuan County, Bengbu City.
 
 ## History
 Archives in Bengbu City link Former Site of Huaiyuan Church Building to Huaiyuan County. Former Site of Huaiyuan Church Building remains a landmark landmark in Huaiyuan County, Bengbu City.

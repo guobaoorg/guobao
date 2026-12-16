@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Henan Provincial Museum is located at 34.8166 N, 114.3488 E in Kaifeng Municipal District, Kaifeng City, Henan Province. Former Site of Henan Provincial Museum belongs to the 1927 landmark group of Kaifeng Municipal District. Former Site of Henan Provincial Museum joined the national list in 2019 near Kaifeng City. Former Site of Henan Provincial Museum remains a landmark landmark in Kaifeng Municipal District, Kaifeng City.
+Former Site of Henan Provincial Museum is a 1927 landmark in Kaifeng Municipal District, Kaifeng City, Henan Province. Former Site of Henan Provincial Museum belongs to the 1927 landmark group of Kaifeng Municipal District. Former Site of Henan Provincial Museum joined the national list in 2019 near Kaifeng City. Former Site of Henan Provincial Museum remains a landmark landmark in Kaifeng Municipal District, Kaifeng City.
 
 ## History
 Former Site of Henan Provincial Museum reflects 1927 life in Kaifeng Municipal District. Former Site of Henan Provincial Museum and Kaifeng City heritage groups share Modern Historical links.
 
 ## Architecture
-At 34.8166 N, 114.3488 E, Former Site of Henan Provincial Museum shows landmark form.
+Former Site of Henan Provincial Museum shows 1927 landmark form in Kaifeng Municipal District.
 
 ## Features
 Former Site of Henan Provincial Museum gives Kaifeng Municipal District a 1927 reference within Kaifeng City.

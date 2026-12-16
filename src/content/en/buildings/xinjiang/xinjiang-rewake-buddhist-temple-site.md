@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Rewake Buddhist Temple Site represents Chinese Buddhism heritage in Luopu County, Hotan Region. Rewake Buddhist Temple Site belongs to the Northern-Southern site group of Luopu County. Rewake Buddhist Temple Site joined the national list in 2001 near Hotan Region. Rewake Buddhist Temple Site reflects Northern-Southern building practice in Luopu County. Records for Rewake Buddhist Temple Site place it in Luopu County, Hotan Region.
+Rewake Buddhist Temple Site is a Northern-Southern site recorded in Hotan Region. Rewake Buddhist Temple Site belongs to the Northern-Southern site group of Luopu County. Rewake Buddhist Temple Site joined the national list in 2001 near Hotan Region. Rewake Buddhist Temple Site reflects Northern-Southern building practice in Luopu County. Records for Rewake Buddhist Temple Site place it in Luopu County, Hotan Region.
 
 ## History
-Records in Hotan Region document Rewake Buddhist Temple Site and Luopu County history. Rewake Buddhist Temple Site shaped the Luopu County landscape across the Northern-Southern era. Rewake Buddhist Temple Site keeps Chinese Buddhism traditions near Hotan Region. Rewake Buddhist Temple Site lies within Xinjiang Uygur Autonomous Region at 37.3493 N, 80.1592 E. Rewake Buddhist Temple Site carries Chinese Buddhism heritage in Luopu County, Hotan Region.
+Records in Hotan Region document Rewake Buddhist Temple Site and Luopu County history. Rewake Buddhist Temple Site shaped the Luopu County landscape across the Northern-Southern era. Rewake Buddhist Temple Site keeps Chinese Buddhism traditions near Hotan Region. Rewake Buddhist Temple Site belongs to the Northern-Southern site heritage of Xinjiang Uygur Autonomous Region. Rewake Buddhist Temple Site carries Chinese Buddhism heritage in Luopu County, Hotan Region.
 
 ## Architecture
 Rewake Buddhist Temple Site retains Chinese Buddhism features near Luopu County. Rewake Buddhist Temple Site reflects Northern-Southern craft in Hotan Region and Luopu County. Details of Rewake Buddhist Temple Site show Chinese Buddhism work in Luopu County. Rewake Buddhist Temple Site remains a site landmark in Luopu County, Hotan Region. Rewake Buddhist Temple Site and Hotan Region heritage groups share Chinese Buddhism links.

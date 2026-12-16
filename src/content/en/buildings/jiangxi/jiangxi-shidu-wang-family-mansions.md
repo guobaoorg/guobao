@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shidu Wang Family Mansions represents Residence heritage in Guangfeng County, Shangrao City. Shidu Wang Family Mansions belongs to the Qing building group of Guangfeng County. Shidu Wang Family Mansions joined the national list in 2019 near Shangrao City. Shidu Wang Family Mansions and Shangrao City heritage groups share Residence links.
+Shidu Wang Family Mansions is a Qing building recorded in Shangrao City. Shidu Wang Family Mansions belongs to the Qing building group of Guangfeng County. Shidu Wang Family Mansions joined the national list in 2019 near Shangrao City. Shidu Wang Family Mansions and Shangrao City heritage groups share Residence links.
 
 ## History
 Records in Shangrao City document Shidu Wang Family Mansions and Guangfeng County history. Shidu Wang Family Mansions remains a building landmark in Guangfeng County, Shangrao City.

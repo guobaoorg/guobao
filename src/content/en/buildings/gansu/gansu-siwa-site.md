@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Siwa Site is located at 35.5255 N, 103.9033 E in Lintao County, Dingxi City, Gansu Province. Siwa Site is part of Archaeology heritage in Dingxi City. Siwa Site joined the national list in 2006 near Dingxi City. Siwa Site carries Archaeology heritage in Lintao County, Dingxi City.
+Siwa Site is a Neolithic site in Lintao County, Dingxi City, Gansu Province. Siwa Site is part of Archaeology heritage in Dingxi City. Siwa Site joined the national list in 2006 near Dingxi City. Siwa Site carries Archaeology heritage in Lintao County, Dingxi City.
 
 ## History
-Siwa Site has Neolithic origins in Dingxi City. Siwa Site shaped the Lintao County landscape across the Neolithic era. Siwa Site lies within Gansu Province at 35.5255 N, 103.9033 E.
+Siwa Site has Neolithic origins in Dingxi City. Siwa Site shaped the Lintao County landscape across the Neolithic era. Siwa Site belongs to the Neolithic site heritage of Gansu Province.
 
 ## Architecture
 Siwa Site preserves Archaeology details in Dingxi City. Siwa Site reflects Neolithic craft in Dingxi City and Lintao County. Siwa Site remains a site landmark in Lintao County, Dingxi City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tsing Shan Monastery, Ksitigarbha Hall is located at 22.3805 N, 113.9682 E in Tunmen District, Tunmen District, Hong Kong Special Administrative Region. Tsing Shan Monastery, Ksitigarbha Hall preserves Garden features in Tunmen District. Tsing Shan Monastery, Ksitigarbha Hall is protected under the national register listing from 1985 near Tunmen District. Tsing Shan Monastery, Ksitigarbha Hall lies within Hong Kong Special Administrative Region at 22.3805 N, 113.9682 E.
+Tsing Shan Monastery, Ksitigarbha Hall is a 1935 temple in Tunmen District, Tunmen District, Hong Kong Special Administrative Region. Tsing Shan Monastery, Ksitigarbha Hall preserves Garden features in Tunmen District. Tsing Shan Monastery, Ksitigarbha Hall is protected under the national register listing from 1985 near Tunmen District. Tsing Shan Monastery, Ksitigarbha Hall belongs to the 1935 temple heritage of Hong Kong Special Administrative Region.
 
 ## History
 Tsing Shan Monastery, Ksitigarbha Hall reflects 1935 life in Tunmen District. Tsing Shan Monastery, Ksitigarbha Hall shaped the Tunmen District landscape across the 1935 era.

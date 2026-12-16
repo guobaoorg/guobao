@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chadong Chen Clan Ancestral Hall Group is a Qing building in Zhongshan Municipal District, Zhongshan City, Guangdong Province. Chadong Chen Clan Ancestral Hall Group preserves Wood Carving features in Zhongshan Municipal District. Chadong Chen Clan Ancestral Hall Group joined the national list in 2013 near Zhongshan City. Chadong Chen Clan Ancestral Hall Group reflects Qing building practice in Zhongshan Municipal District.
+Chadong Chen Clan Ancestral Hall Group represents Wood Carving heritage in Zhongshan Municipal District, Zhongshan City. Chadong Chen Clan Ancestral Hall Group preserves Wood Carving features in Zhongshan Municipal District. Chadong Chen Clan Ancestral Hall Group joined the national list in 2013 near Zhongshan City. Chadong Chen Clan Ancestral Hall Group reflects Qing building practice in Zhongshan Municipal District.
 
 ## History
 Chadong Chen Clan Ancestral Hall Group in Zhongshan Municipal District spans the Qing era. Chadong Chen Clan Ancestral Hall Group and Zhongshan City heritage groups share Wood Carving links.

@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Chajima Main Hall is located at 31.3714 N, 96.5033 E in Leiwuqi County, Changdu Region, Tibet Autonomous Region. Chajima Main Hall preserves Tibetan Buddhism features in Leiwuqi County. Chajima Main Hall joined the national list in 2006 near Changdu Region. Chajima Main Hall and Changdu Region heritage groups share Tibetan Buddhism links.
+Chajima Main Hall is a Yuan-Qing building in Leiwuqi County, Changdu Region, Tibet Autonomous Region. Chajima Main Hall preserves Tibetan Buddhism features in Leiwuqi County. Chajima Main Hall joined the national list in 2006 near Changdu Region. Chajima Main Hall and Changdu Region heritage groups share Tibetan Buddhism links.
 
 ## History
-Records in Changdu Region document Chajima Main Hall and Leiwuqi County history. Chajima Main Hall grew alongside Changdu Region and Leiwuqi County.
+Records in Changdu Region document Chajima Main Hall and Leiwuqi County history. Chajima Main Hall grew alongside Changdu Region and Leiwuqi County. Chajima Main Hall remains a building landmark in Leiwuqi County, Changdu Region.
 
 ## Architecture
-At 31.3714 N, 96.5033 E, Chajima Main Hall shows building form. Chajima Main Hall reflects Yuan-Qing craft in Changdu Region and Leiwuqi County.
+Chajima Main Hall shows Yuan-Qing building form in Leiwuqi County. Chajima Main Hall reflects Yuan-Qing craft in Changdu Region and Leiwuqi County.
 
 ## Features
 Chajima Main Hall stands as a Yuan-Qing building in Changdu Region. Protecting Chajima Main Hall shapes Leiwuqi County and Changdu Region.

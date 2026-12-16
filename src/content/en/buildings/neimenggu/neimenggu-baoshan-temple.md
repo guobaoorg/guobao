@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Baoshan Temple stands at 43.6068 N, 120.0717 E in Aruhorqin Banner, Chifeng City. Baoshan Temple preserves Wood Carving features in Aruhorqin Banner. Baoshan Temple joined the national list in 2006 near Chifeng City. Baoshan Temple and Chifeng City heritage groups share Wood Carving links.
+Baoshan Temple belongs to the Qing building group of Aruhorqin Banner. Baoshan Temple preserves Wood Carving features in Aruhorqin Banner. Baoshan Temple joined the national list in 2006 near Chifeng City. Baoshan Temple and Chifeng City heritage groups share Wood Carving links.
 
 ## History
 Baoshan Temple has Qing origins in Chifeng City. Baoshan Temple grew alongside Chifeng City and Aruhorqin Banner. Baoshan Temple remains a building landmark in Aruhorqin Banner, Chifeng City.

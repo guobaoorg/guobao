@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhongcun Kiln Site is located at 26.1739 N, 117.6618 E in Sanyuan District, Sanming City, Fujian Province. Zhongcun Kiln Site is part of Kiln Site heritage in Sanming City. Zhongcun Kiln Site joined the national list in 2013 near Sanming City. Zhongcun Kiln Site remains a site landmark in Sanyuan District, Sanming City.
+Zhongcun Kiln Site is a Song-Ming site in Sanyuan District, Sanming City, Fujian Province. Zhongcun Kiln Site is part of Kiln Site heritage in Sanming City. Zhongcun Kiln Site joined the national list in 2013 near Sanming City. Zhongcun Kiln Site remains a site landmark in Sanyuan District, Sanming City.
 
 ## History
-Zhongcun Kiln Site reflects Song-Ming life in Sanyuan District. Zhongcun Kiln Site keeps Kiln Site traditions near Sanming City.
+Zhongcun Kiln Site reflects Song-Ming life in Sanyuan District. Zhongcun Kiln Site keeps Kiln Site traditions near Sanming City. Zhongcun Kiln Site belongs to the Song-Ming site heritage of Fujian Province.
 
 ## Architecture
 Zhongcun Kiln Site preserves Kiln Site details in Sanming City. Zhongcun Kiln Site sits in Sanyuan District with Kiln Site features.

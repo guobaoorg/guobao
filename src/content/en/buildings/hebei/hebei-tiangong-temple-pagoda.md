@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Tiangong Temple Pagoda represents Dense-eave Style heritage in Fengrun District, Tangshan City. Tiangong Temple Pagoda preserves Dense-eave Style features in Fengrun District. Tiangong Temple Pagoda joined the national list in 2006 near Tangshan City. Tiangong Temple Pagoda carries Dense-eave Style heritage in Fengrun District, Tangshan City.
+Tiangong Temple Pagoda is a Liao building recorded in Tangshan City. Tiangong Temple Pagoda preserves Dense-eave Style features in Fengrun District. Tiangong Temple Pagoda joined the national list in 2006 near Tangshan City. Tiangong Temple Pagoda carries Dense-eave Style heritage in Fengrun District, Tangshan City.
 
 ## History
-Archives in Tangshan City link Tiangong Temple Pagoda to Fengrun District. Tiangong Temple Pagoda keeps Dense-eave Style traditions near Tangshan City. Tiangong Temple Pagoda lies within Hebei Province at 39.8228 N, 118.1165 E.
+Archives in Tangshan City link Tiangong Temple Pagoda to Fengrun District. Tiangong Temple Pagoda keeps Dense-eave Style traditions near Tangshan City. Tiangong Temple Pagoda belongs to the Liao building heritage of Hebei Province.
 
 ## Architecture
-At 39.8228 N, 118.1165 E, Tiangong Temple Pagoda shows building form. Details of Tiangong Temple Pagoda show Dense-eave Style work in Fengrun District.
+Tiangong Temple Pagoda shows Liao building form in Fengrun District. Details of Tiangong Temple Pagoda show Dense-eave Style work in Fengrun District.
 
 ## Features
 Tiangong Temple Pagoda links Fengrun District with Tangshan City history. Tiangong Temple Pagoda brings Dense-eave Style heritage into Tangshan City focus.

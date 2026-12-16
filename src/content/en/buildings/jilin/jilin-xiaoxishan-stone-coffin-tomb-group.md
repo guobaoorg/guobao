@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiaoxishan Stone Coffin Tomb Group stands at 42.9437 N, 126.0543 E in Panshi City, Jilin City. Xiaoxishan Stone Coffin Tomb Group is associated with Tomb Cluster in Panshi City. Xiaoxishan Stone Coffin Tomb Group joined the national list in 2013 near Jilin City. Xiaoxishan Stone Coffin Tomb Group reflects Shang-Zhou building practice in Panshi City.
+Xiaoxishan Stone Coffin Tomb Group belongs to the Shang-Zhou tomb group of Panshi City. Xiaoxishan Stone Coffin Tomb Group is associated with Tomb Cluster in Panshi City. Xiaoxishan Stone Coffin Tomb Group joined the national list in 2013 near Jilin City. Xiaoxishan Stone Coffin Tomb Group reflects Shang-Zhou building practice in Panshi City.
 
 ## History
 Xiaoxishan Stone Coffin Tomb Group in Panshi City spans the Shang-Zhou era. Xiaoxishan Stone Coffin Tomb Group grew alongside Jilin City and Panshi City. Xiaoxishan Stone Coffin Tomb Group is recorded as Shang-Zhou tomb in Panshi City.
 
 ## Architecture
-At 42.9437 N, 126.0543 E, Xiaoxishan Stone Coffin Tomb Group shows tomb form.
+Xiaoxishan Stone Coffin Tomb Group shows Shang-Zhou tomb form in Panshi City. Xiaoxishan Stone Coffin Tomb Group sits in Panshi City with Tomb Cluster features.
 
 ## Features
 Xiaoxishan Stone Coffin Tomb Group adds a Shang-Zhou tomb case to Jilin City.

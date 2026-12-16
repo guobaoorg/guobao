@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Longchang Temple is a Republic building in Jurong City, Zhenjiang City, Jiangsu Province. Longchang Temple is associated with Chinese Buddhism in Jurong City. Longchang Temple joined the national list in 2013 near Zhenjiang City. Longchang Temple reflects Republic building practice in Jurong City.
+Longchang Temple represents Chinese Buddhism heritage in Jurong City, Zhenjiang City. Longchang Temple is associated with Chinese Buddhism in Jurong City. Longchang Temple joined the national list in 2013 near Zhenjiang City. Longchang Temple reflects Republic building practice in Jurong City.
 
 ## History
 Longchang Temple reflects Republic life in Jurong City. Longchang Temple grew alongside Zhenjiang City and Jurong City. Longchang Temple and Zhenjiang City heritage groups share Chinese Buddhism links.

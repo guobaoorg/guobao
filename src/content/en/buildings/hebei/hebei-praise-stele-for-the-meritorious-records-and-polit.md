@@ -30,7 +30,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Praise Stele for the Meritorious Records and Political Records of the King of Qinghe County in Tang Dynasty stands at 38.1426 N, 114.5656 E in Zhengding County, Shijiazhuang City. Praise Stele for the Meritorious Records and Political Records of the King of Qinghe County in Tang Dynasty preserves Stele Inscription features in Zhengding County. Praise Stele for the Meritorious Records and Political Records of the King of Qinghe County in Tang Dynasty joined the national list in 2001 near Shijiazhuang City.
+Praise Stele for the Meritorious Records and Political Records of the King of Qinghe County in Tang Dynasty belongs to the Tang grotto group of Zhengding County. Praise Stele for the Meritorious Records and Political Records of the King of Qinghe County in Tang Dynasty preserves Stele Inscription features in Zhengding County. Praise Stele for the Meritorious Records and Political Records of the King of Qinghe County in Tang Dynasty joined the national list in 2001 near Shijiazhuang City.
 
 ## History
 Praise Stele for the Meritorious Records and Political Records of the King of Qinghe County in Tang Dynasty reflects Tang life in Zhengding County. Praise Stele for the Meritorious Records and Political Records of the King of Qinghe County in Tang Dynasty keeps Stele Inscription traditions near Shijiazhuang City.

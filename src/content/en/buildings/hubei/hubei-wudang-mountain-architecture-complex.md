@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wudang Mountain Architecture Complex stands at 30.5489 N, 114.2557 E in Hanyang District, Wuhan City. Wudang Mountain Architecture Complex is associated with World Heritage in Hanyang District. Wudang Mountain Architecture Complex joined the national list in 2006 near Wuhan City. Wudang Mountain Architecture Complex remains a building landmark in Hanyang District, Wuhan City.
+Wudang Mountain Architecture Complex belongs to the Ming building group of Hanyang District. Wudang Mountain Architecture Complex is associated with World Heritage in Hanyang District. Wudang Mountain Architecture Complex joined the national list in 2006 near Wuhan City. Wudang Mountain Architecture Complex remains a building landmark in Hanyang District, Wuhan City.
 
 ## History
 Wudang Mountain Architecture Complex reflects Ming life in Hanyang District. Wudang Mountain Architecture Complex grew alongside Wuhan City and Hanyang District. Records for Wudang Mountain Architecture Complex place it in Hanyang District, Wuhan City.

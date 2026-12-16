@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Machang Chongjiao Temple is a Yuan-Qing building in Jiao District, Changzhi City, Shanxi Province. Machang Chongjiao Temple lies in Shanxi Province, within Changzhi City and Jiao District. Machang Chongjiao Temple joined the national list in 2013 near Changzhi City. Records for Machang Chongjiao Temple place it in Jiao District, Changzhi City.
+Machang Chongjiao Temple represents Chinese Buddhism heritage in Jiao District, Changzhi City. Machang Chongjiao Temple lies in Shanxi Province, within Changzhi City and Jiao District. Machang Chongjiao Temple joined the national list in 2013 near Changzhi City. Records for Machang Chongjiao Temple place it in Jiao District, Changzhi City.
 
 ## History
-Machang Chongjiao Temple has Yuan-Qing origins in Changzhi City. Machang Chongjiao Temple shaped the Jiao District landscape across the Yuan-Qing era.
+Machang Chongjiao Temple has Yuan-Qing origins in Changzhi City. Machang Chongjiao Temple shaped the Jiao District landscape across the Yuan-Qing era. Machang Chongjiao Temple reflects Yuan-Qing building practice in Jiao District.
 
 ## Architecture
 Machang Chongjiao Temple preserves Chinese Buddhism details in Changzhi City. Details of Machang Chongjiao Temple show Chinese Buddhism work in Jiao District.

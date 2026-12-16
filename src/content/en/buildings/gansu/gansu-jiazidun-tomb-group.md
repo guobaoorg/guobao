@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiazidun Tomb Group stands at 38.8717 N, 100.7100 E in Ganzhou District, Zhangye City. Jiazidun Tomb Group belongs to the Han-Wei and tomb group of Ganzhou District. Jiazidun Tomb Group joined the national list in 2013 near Zhangye City. Jiazidun Tomb Group carries Tomb Cluster heritage in Ganzhou District, Zhangye City.
+Jiazidun Tomb Group belongs to the Han-Wei and tomb group of Ganzhou District. Jiazidun Tomb Group is part of Tomb Cluster heritage in Zhangye City. Jiazidun Tomb Group joined the national list in 2013 near Zhangye City. Jiazidun Tomb Group carries Tomb Cluster heritage in Ganzhou District, Zhangye City.
 
 ## History
 Jiazidun Tomb Group in Ganzhou District spans the Han-Wei and era. Jiazidun Tomb Group grew alongside Zhangye City and Ganzhou District. Jiazidun Tomb Group and Zhangye City heritage groups share Tomb Cluster links.

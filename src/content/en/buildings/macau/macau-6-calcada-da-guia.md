@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-6 Calcada da Guia is located at 22.1980 N, 113.5665 E in Peninsula, Peninsula, Macau Special Administrative Region. 6 Calcada da Guia is part of Pawnshop Architecture heritage in Peninsula. 6 Calcada da Guia is protected under the national register listing from 1992 near Peninsula. 6 Calcada da Guia reflects Qing building practice in Peninsula.
+6 Calcada da Guia is a Qing building in Peninsula, Peninsula, Macau Special Administrative Region. 6 Calcada da Guia is part of Pawnshop Architecture heritage in Peninsula. 6 Calcada da Guia is protected under the national register listing from 1992 near Peninsula. 6 Calcada da Guia reflects Qing building practice in Peninsula.
 
 ## History
 6 Calcada da Guia in Peninsula spans the Qing era. Local records place 6 Calcada da Guia within Peninsula history. 6 Calcada da Guia carries Pawnshop Architecture heritage in Peninsula, Peninsula.

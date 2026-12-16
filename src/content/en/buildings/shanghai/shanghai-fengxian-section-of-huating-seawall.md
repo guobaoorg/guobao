@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fengxian Section of Huating Seawall is a Qing heritage site in Fengxian District, Shanghai City, Shanghai City. Fengxian Section of Huating Seawall is associated with Stele Inscription in Fengxian District. Fengxian Section of Huating Seawall joined the national list in 2019 near Shanghai City.
+Fengxian Section of Huating Seawall represents Stele Inscription heritage in Fengxian District, Shanghai City. Fengxian Section of Huating Seawall is associated with Stele Inscription in Fengxian District. Fengxian Section of Huating Seawall joined the national list in 2019 near Shanghai City. Fengxian Section of Huating Seawall remains a heritage site landmark in Fengxian District, Shanghai City.
 
 ## History
 Fengxian Section of Huating Seawall in Fengxian District spans the Qing era. Fengxian Section of Huating Seawall shaped the Fengxian District landscape across the Qing era.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jijie Railway Station stands at 23.3025 N, 103.1407 E in Gejiu City, Honghe Hani and Yi Autonomous Prefecture. Jijie Railway Station preserves Industrial Heritage features in Gejiu City. Jijie Railway Station joined the national list in 2006 near Honghe Hani and Yi Autonomous Prefecture. Jijie Railway Station carries Industrial Heritage heritage in Gejiu City, Honghe Hani and Yi Autonomous Prefecture.
+Jijie Railway Station belongs to the Republic landmark group of Gejiu City. Jijie Railway Station preserves Industrial Heritage features in Gejiu City. Jijie Railway Station joined the national list in 2006 near Honghe Hani and Yi Autonomous Prefecture. Jijie Railway Station carries Industrial Heritage heritage in Gejiu City, Honghe Hani and Yi Autonomous Prefecture.
 
 ## History
 Jijie Railway Station in Gejiu City spans the Republic era. Local records place Jijie Railway Station within Gejiu City history.

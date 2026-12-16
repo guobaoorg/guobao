@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-St. Francis Church represents World Heritage heritage in Coloane, Coloane. St. Francis Church lies in Macau Special Administrative Region, within Coloane and Coloane. St. Francis Church is protected under the national register listing from 1992 near Coloane. St. Francis Church is recorded as Ming (1586) monument in Coloane.
+St. Francis Church is a Ming (1586) monument recorded in Coloane. St. Francis Church lies in Macau Special Administrative Region, within Coloane and Coloane. St. Francis Church is protected under the national register listing from 1992 near Coloane. St. Francis Church is recorded as Ming (1586) monument in Coloane.
 
 ## History
 St. Francis Church has Ming (1586) origins in Coloane. Local records place St. Francis Church within Coloane history. Records for St. Francis Church place it in Coloane, Coloane.

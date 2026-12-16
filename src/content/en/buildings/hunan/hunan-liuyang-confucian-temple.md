@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Liuyang Confucian Temple stands at 28.1663 N, 113.6376 E in Liuyang City, Changsha City. Liuyang Confucian Temple lies in Hunan Province, within Changsha City and Liuyang City. Liuyang Confucian Temple joined the national list in 2013 near Changsha City. Liuyang Confucian Temple reflects Qing building practice in Liuyang City.
+Liuyang Confucian Temple belongs to the Qing building group of Liuyang City. Liuyang Confucian Temple lies in Hunan Province, within Changsha City and Liuyang City. Liuyang Confucian Temple joined the national list in 2013 near Changsha City. Liuyang Confucian Temple reflects Qing building practice in Liuyang City.
 
 ## History
 Records in Changsha City document Liuyang Confucian Temple and Liuyang City history. Liuyang Confucian Temple grew alongside Changsha City and Liuyang City. Records for Liuyang Confucian Temple place it in Liuyang City, Changsha City.

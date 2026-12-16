@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dongkou Ancestral Temple Complex stands at 27.0639 N, 110.5713 E in Dongkou County, Shaoyang City. Dongkou Ancestral Temple Complex lies in Hunan Province, within Shaoyang City and Dongkou County. Dongkou Ancestral Temple Complex joined the national list in 2013 near Shaoyang City. Dongkou Ancestral Temple Complex carries Brick and heritage in Dongkou County, Shaoyang City.
+Dongkou Ancestral Temple Complex belongs to the Republic building group of Dongkou County. Dongkou Ancestral Temple Complex lies in Hunan Province, within Shaoyang City and Dongkou County. Dongkou Ancestral Temple Complex joined the national list in 2013 near Shaoyang City. Dongkou Ancestral Temple Complex carries Brick and heritage in Dongkou County, Shaoyang City.
 
 ## History
 Dongkou Ancestral Temple Complex in Dongkou County spans the Republic era. Dongkou Ancestral Temple Complex keeps Brick and traditions near Shaoyang City.

@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Zuojiang Guilong Leaning Tower represents Pavilion Style heritage in Jiangzhou District, Chongzuo City. Zuojiang Guilong Leaning Tower is part of Pavilion Style heritage in Chongzuo City. Zuojiang Guilong Leaning Tower joined the national list in 2019 near Chongzuo City. Zuojiang Guilong Leaning Tower reflects Ming and building practice in Jiangzhou District.
+Zuojiang Guilong Leaning Tower is a Ming and building recorded in Chongzuo City. Zuojiang Guilong Leaning Tower is part of Pavilion Style heritage in Chongzuo City. Zuojiang Guilong Leaning Tower joined the national list in 2019 near Chongzuo City. Zuojiang Guilong Leaning Tower reflects Ming and building practice in Jiangzhou District.
 
 ## History
 Archives in Chongzuo City link Zuojiang Guilong Leaning Tower to Jiangzhou District. Zuojiang Guilong Leaning Tower keeps Pavilion Style traditions near Chongzuo City.
 
 ## Architecture
-At 22.4081 N, 107.3493 E, Zuojiang Guilong Leaning Tower shows building form. Zuojiang Guilong Leaning Tower reflects Ming and craft in Chongzuo City and Jiangzhou District.
+Zuojiang Guilong Leaning Tower shows Ming and building form in Jiangzhou District. Zuojiang Guilong Leaning Tower reflects Ming and craft in Chongzuo City and Jiangzhou District.
 
 ## Features
 Zuojiang Guilong Leaning Tower links Jiangzhou District with Chongzuo City history. Zuojiang Guilong Leaning Tower connects Pavilion Style heritage with Chongzuo City and Jiangzhou District.

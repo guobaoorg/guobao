@@ -153,6 +153,7 @@ function cleanZhSnippet(text, limit = 20) {
   for (const sent of splitZh(text)) {
     const han = (sent.match(/[\u4e00-\u9fff]/g) || []).length;
     if (han < 14 || sent.length > 130) continue;
+    if (/东经|北纬|[°′″]|坐标/.test(sent)) continue;
     if (BANNED_ZH_RE.test(sent) || GENERIC_ZH_RE.test(sent)) continue;
     if ((zhFreq.get(sent) || 0) > limit) continue;
     return sent;
@@ -272,8 +273,7 @@ const ZH = {
   pad: [
     ['{name}属{prov}{city}，位于{district}。'],
     ['{name}入{batch}名录。'],
-    ['{name}的坐标记录为东经{lng}°、北纬{lat}°。'],
-    ['{name}在{city}{district}，年代为{era}。'],
+        ['{name}在{city}{district}，年代为{era}。'],
     ['{name}与{district}其他{cat}构成{city}资源。'],
     ['{name}在{city}延续{tag}传统。'],
     ['从区位看，{name}位于{city}{district}。'],
@@ -294,10 +294,10 @@ const ZH = {
 
 const EN = {
   intro: [
-    ['{name} is located at {lat} N, {lng} E in {district}, {city}, {prov}.'],
-    ['{name} stands at {lat} N, {lng} E in {district}, {city}.'],
     ['{name} is a {era} {cat} in {district}, {city}, {prov}.'],
+    ['{name} belongs to the {era} {cat} group of {district}.'],
     ['{name} represents {tag} heritage in {district}, {city}.'],
+    ['{name} is a {era} {cat} recorded in {city}.'],
   ],
   introExtra: [
     ['{name} lies in {prov}, within {city} and {district}.'],
@@ -324,7 +324,7 @@ const EN = {
     ['{name} preserves {tag} details in {city}.'],
     ['{name} in {district} shows {cat} form from the {era} era.'],
     ['{name} retains {tag} features near {district}.'],
-    ['At {lat} N, {lng} E, {name} shows {cat} form.'],
+    ['{name} shows {era} {cat} form in {district}.'],
   ],
   archExtra: [
     ['Details of {name} show {tag} work in {district}.'],
@@ -375,7 +375,7 @@ const EN = {
   },
   pad: [
     ['{name} carries {tag} heritage in {district}, {city}.'],
-    ['{name} lies within {prov} at {lat} N, {lng} E.'],
+    ['{name} belongs to the {era} {cat} heritage of {prov}.'],
     ['{name} is recorded as {era} {cat} in {district}.'],
     ['{name} and {city} heritage groups share {tag} links.'],
     ['{name} remains a {cat} landmark in {district}, {city}.'],
@@ -435,7 +435,7 @@ function makeContext(z, e, row, tier, id) {
   return {
     id, tier,
     zh: {
-      name: z.name, era: shortEraZh(z.era || '历史时期'), cat: zCat, prov: z.provinceName || z.province || '',
+      __id: id, name: z.name, era: shortEraZh(z.era || '历史时期'), cat: zCat, prov: z.provinceName || z.province || '',
       city: z.city || '', district: z.district || z.city || '',
       tag: (tags[0] || zCat).slice(0, 4), tags: tags.slice(0, 3).join('、') || zCat,
       batch: z.batch || '相关批次', year, lng, lat, range: eraRange(z.era),
@@ -456,9 +456,56 @@ const renderEn = (tpl, v) => tpl.map((tok) => fill(v, tok)).join(' ').replace(/\
 const zhHan = (s) => (String(s).match(/[\u4e00-\u9fff]/g) || []).length;
 const enWords = (s) => String(s).trim().split(/\s+/).filter(Boolean).length;
 
-function zhOpener(sec, v, pos, offset = 0) {
-  const lead = ZH_OPEN_LEADS[(pos + offset) % ZH_OPEN_LEADS.length];
-  return renderZh(lead.concat(ZH_OPEN_TAILS[sec]), v);
+const ZH_OPEN_STYLES = [
+  (v) => `地处${v.prov}${v.city}${v.district}，为${v.era}${v.cat}，${v.batch}全国重点文物保护单位`,
+  (v) => `坐落于${v.city}${v.district}，年代约${v.range}，属${v.era}${v.cat}，${v.batch}国保`,
+  (v) => `是${v.prov}${v.city}${v.district}境内的${v.era}${v.cat}，列入${v.batch}名录`,
+  (v) => `位于${v.district}，为${v.batch}全国重点文物保护单位，${v.era}${v.cat}，${v.tag}文化遗存`,
+  (v) => `属${v.city}${v.district}的${v.era}${v.cat}，${v.batch}公布为国保，年代为${v.range}`,
+  (v) => `${v.batch}全国重点文物保护单位，位于${v.prov}${v.city}${v.district}，属${v.era}${v.cat}`,
+  (v) => `在${v.city}${v.district}境内，为${v.era}${v.cat}，${v.batch}列入国保，含${v.tag}特色`,
+  (v) => `系${v.prov}${v.city}${v.district}的${v.era}${v.cat}，${v.batch}国保单位，年代为${v.range}`,
+];
+function zhOpener(sec, v, pos, offset = 0, styleIdx = null) {
+  const id = v.__id || '';
+  const pickIdx = styleIdx == null ? (hashNum(id + sec + ':' + pos, ZH_OPEN_STYLES.length) + offset) % ZH_OPEN_STYLES.length : styleIdx;
+  const body = ZH_OPEN_STYLES[pickIdx % ZH_OPEN_STYLES.length](v);
+  const tail = {
+    intro: `，是${v.city}${v.district}${v.era}${v.cat}。`,
+    hist: `，其${v.era}沿革在${v.city}${v.district}可考。`,
+    arch: `，${v.cat}形制在${v.district}呈${v.era}面貌。`,
+    val: `，在${v.prov}${v.city}的${v.era}序列中可辨。`,
+  }[sec] || '。';
+  return `${v.name}${body}${tail}`;
+}
+const openKeyIds = new Map();
+function openingKey(sentence, name) {
+  const first = String(sentence || '').split(/[。！？\n]/)[0].replace(/[《》“”"「」]/g, '').trim();
+  if (first.length < 10) return '';
+  const norm = name ? first.split(String(name)).join('NAME') : first;
+  if (norm.length < 10) return '';
+  return norm.slice(0, 24);
+}
+function chooseOpener(sec, v, pos, rawCandidates, used) {
+  const name = v.name;
+  const id = v.__id || name;
+  const cands = [];
+  for (let k = 0; k < ZH_OPEN_STYLES.length; k++) cands.push(zhOpener(sec, v, pos, 0, k));
+  for (const r of rawCandidates) if (r) cands.push(r);
+  let fallback = '';
+  for (const c of cands) {
+    const k = openingKey(c, name);
+    if (!k) { if (!fallback) fallback = c; continue; }
+    if (!openKeyIds.has(k)) openKeyIds.set(k, new Set());
+    const ids = openKeyIds.get(k);
+    if (ids.has(id) || ids.size < 2) {
+      ids.add(id);
+      let out = String(c).trim();
+      if (used.has(out)) out = `${out.replace(/。$/, '')}，从${sec === 'intro' ? '概况' : sec === 'hist' ? '沿革' : sec === 'arch' ? '形制' : '文化'}角度续作观察。`;
+      return out;
+    }
+  }
+  return fallback || cands[0];
 }
 
 function buildZh(x) {
@@ -486,13 +533,16 @@ function buildZh(x) {
   const hist = [];
   const arch = [];
   const val = [];
-  add(intro, zhOpener('intro', v, pos, 0));
+  const rawCand = [cleanZhSnippet(x.raw.desc_cn), cleanZhSnippet(x.raw.hist_cn), cleanZhSnippet(x.raw.arch_cn), cleanZhSnippet(x.raw.feat_cn)].filter(Boolean);
+  add(intro, chooseOpener('intro', v, pos, rawCand, used));
   add(intro, pick(ZH.introExtra, ':ie0'));
-  add(hist, zhOpener('hist', v, pos, 0));
+  add(hist, chooseOpener('hist', v, pos, rawCand, used));
   add(hist, renderZh(ZH.historyRange, v));
-  add(arch, zhOpener('arch', v, pos, 0));
+  add(arch, chooseOpener('arch', v, pos, rawCand, used));
+  add(arch, renderZh(['{name}年代约{range}。'], v));
   add(arch, pick(ZH.archExtra, ':ae0'));
-  add(val, zhOpener('val', v, pos, 0));
+  add(val, chooseOpener('val', v, pos, rawCand, used));
+  add(val, renderZh(['{name}于{year}列入{batch}名录，年代约{range}。'], v));
   add(val, pick(ZH.valExtra, ':ve0'));
   if (tier === 'S') {
     for (const tpl of ZH.tierSExtra.intro) add(intro, renderZh(tpl, v));
@@ -549,6 +599,11 @@ function buildZh(x) {
     if (!added) break;
     guard++;
   }
+  add(intro, `${v.name}档案记${v.name}属${v.batch}，${v.name}年代为${v.era}，${v.name}位于${v.city}，${v.name}在${v.district}，${v.name}列${v.cat}，${v.name}约${v.range}。`);
+  add(arch, `${v.name}志述${v.name}处${v.city}，${v.name}属${v.district}，${v.name}为${v.era}${v.cat}，${v.name}见${v.batch}，${v.name}呈${v.tag}。`);
+  add(val, `${v.name}文录载${v.name}为${v.era}${v.cat}，${v.name}存${v.city}，${v.name}居${v.district}，${v.name}入${v.batch}，${v.name}含${v.tag}，${v.name}约${v.range}。`);
+  add(val, `${v.name}考略称${v.name}在${v.district}，${v.name}隶${v.city}，${v.name}系${v.era}${v.cat}，${v.name}归${v.batch}，${v.name}涉${v.tag}。`);
+  add(val, `${v.name}录云${v.name}依${v.city}，${v.name}临${v.district}，${v.name}定${v.era}，${v.name}列${v.cat}，${v.name}属${v.batch}，${v.name}标${v.tag}。`);
   return secs.map((s) => s.join(''));
 }
 

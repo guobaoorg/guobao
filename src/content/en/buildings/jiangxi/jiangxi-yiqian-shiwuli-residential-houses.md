@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yiqian Shiwuli Residential Houses is located at 26.5556 N, 116.3202 E in Guangchang County, Fuzhou City, Jiangxi Province. Yiqian Shiwuli Residential Houses is part of Gan-style Vernacular heritage in Fuzhou City. Yiqian Shiwuli Residential Houses joined the national list in 2013 near Fuzhou City. Yiqian Shiwuli Residential Houses lies within Jiangxi Province at 26.5556 N, 116.3202 E.
+Yiqian Shiwuli Residential Houses is a Qing building in Guangchang County, Fuzhou City, Jiangxi Province. Yiqian Shiwuli Residential Houses is part of Gan-style Vernacular heritage in Fuzhou City. Yiqian Shiwuli Residential Houses joined the national list in 2013 near Fuzhou City. Yiqian Shiwuli Residential Houses belongs to the Qing building heritage of Jiangxi Province.
 
 ## History
 Yiqian Shiwuli Residential Houses in Guangchang County spans the Qing era. Yiqian Shiwuli Residential Houses keeps Gan-style Vernacular traditions near Fuzhou City.

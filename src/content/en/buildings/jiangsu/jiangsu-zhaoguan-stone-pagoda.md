@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhaoguan Stone Pagoda is a Yuan building in Runzhou District, Zhenjiang City, Jiangsu Province. Zhaoguan Stone Pagoda is part of Buddhist Pagodas heritage in Zhenjiang City. Zhaoguan Stone Pagoda joined the national list in 2006 near Zhenjiang City. Zhaoguan Stone Pagoda lies within Jiangsu Province at 32.2163 N, 119.4256 E.
+Zhaoguan Stone Pagoda represents Buddhist Pagodas heritage in Runzhou District, Zhenjiang City. Zhaoguan Stone Pagoda is part of Buddhist Pagodas heritage in Zhenjiang City. Zhaoguan Stone Pagoda joined the national list in 2006 near Zhenjiang City. Zhaoguan Stone Pagoda belongs to the Yuan building heritage of Jiangsu Province.
 
 ## History
 Zhaoguan Stone Pagoda reflects Yuan life in Runzhou District. Local records place Zhaoguan Stone Pagoda within Runzhou District history. Zhaoguan Stone Pagoda is recorded as Yuan building in Runzhou District.

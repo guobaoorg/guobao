@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ancient Architectural Complex of Puguang Zen Temple is a Ming-Qing building in Yongding District, Zhangjiajie City, Hunan Province. Ancient Architectural Complex of Puguang Zen Temple is associated with Drum Towers in Yongding District. Ancient Architectural Complex of Puguang Zen Temple joined the national list in 2013 near Zhangjiajie City. Ancient Architectural Complex of Puguang Zen Temple carries Drum Towers heritage in Yongding District, Zhangjiajie City.
+Ancient Architectural Complex of Puguang Zen Temple represents Drum Towers heritage in Yongding District, Zhangjiajie City. Ancient Architectural Complex of Puguang Zen Temple is associated with Drum Towers in Yongding District. Ancient Architectural Complex of Puguang Zen Temple joined the national list in 2013 near Zhangjiajie City. Ancient Architectural Complex of Puguang Zen Temple carries Drum Towers heritage in Yongding District, Zhangjiajie City.
 
 ## History
 Records in Zhangjiajie City document Ancient Architectural Complex of Puguang Zen Temple and Yongding District history. Ancient Architectural Complex of Puguang Zen Temple reflects Ming-Qing building practice in Yongding District.

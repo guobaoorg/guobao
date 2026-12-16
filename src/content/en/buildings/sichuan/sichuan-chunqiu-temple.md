@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chunqiu Temple is located at 28.1719 N, 105.4372 E in Xuyong County, Luzhou City, Sichuan Province. Chunqiu Temple lies in Sichuan Province, within Luzhou City and Xuyong County. Chunqiu Temple joined the national list in 2006 near Luzhou City. Chunqiu Temple reflects Qing building practice in Xuyong County.
+Chunqiu Temple is a Qing building in Xuyong County, Luzhou City, Sichuan Province. Chunqiu Temple lies in Sichuan Province, within Luzhou City and Xuyong County. Chunqiu Temple joined the national list in 2006 near Luzhou City. Chunqiu Temple reflects Qing building practice in Xuyong County.
 
 ## History
 Chunqiu Temple in Xuyong County spans the Qing era. Local records place Chunqiu Temple within Xuyong County history. Records for Chunqiu Temple place it in Xuyong County, Luzhou City.

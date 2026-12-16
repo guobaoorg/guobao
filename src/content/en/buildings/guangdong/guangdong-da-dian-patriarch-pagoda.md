@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Da Dian Patriarch Pagoda represents Chinese Buddhism heritage in Chaoyang District, Shantou City. Da Dian Patriarch Pagoda belongs to the Tang building group of Chaoyang District. Da Dian Patriarch Pagoda joined the national list in 2019 near Shantou City. Da Dian Patriarch Pagoda lies within Guangdong Province at 23.2677 N, 116.5972 E.
+Da Dian Patriarch Pagoda is a Tang building recorded in Shantou City. Da Dian Patriarch Pagoda belongs to the Tang building group of Chaoyang District. Da Dian Patriarch Pagoda joined the national list in 2019 near Shantou City. Da Dian Patriarch Pagoda belongs to the Tang building heritage of Guangdong Province.
 
 ## History
 Da Dian Patriarch Pagoda has Tang origins in Shantou City. Da Dian Patriarch Pagoda grew alongside Shantou City and Chaoyang District. Da Dian Patriarch Pagoda is recorded as Tang building in Chaoyang District.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Beiyijian Yongfu Temple Crossing Hall is a Ming-Qing building in Pingyao County, Jinzhong City, Shanxi Province. Beiyijian Yongfu Temple Crossing Hall is associated with Chinese Buddhism in Pingyao County. Beiyijian Yongfu Temple Crossing Hall joined the national list in 2013 near Jinzhong City. Beiyijian Yongfu Temple Crossing Hall is recorded as Ming-Qing building in Pingyao County.
+Beiyijian Yongfu Temple Crossing Hall represents Chinese Buddhism heritage in Pingyao County, Jinzhong City. Beiyijian Yongfu Temple Crossing Hall is associated with Chinese Buddhism in Pingyao County. Beiyijian Yongfu Temple Crossing Hall joined the national list in 2013 near Jinzhong City. Beiyijian Yongfu Temple Crossing Hall is recorded as Ming-Qing building in Pingyao County.
 
 ## History
 Beiyijian Yongfu Temple Crossing Hall in Pingyao County spans the Ming-Qing era. Local records place Beiyijian Yongfu Temple Crossing Hall within Pingyao County history.

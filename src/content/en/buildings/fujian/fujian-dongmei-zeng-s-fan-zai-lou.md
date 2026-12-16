@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dongmei Zeng's Fan Zai Lou represents Overseas Chinese heritage in Longhai City, Zhangzhou City. Dongmei Zeng's Fan Zai Lou lies in Fujian Province, within Zhangzhou City and Longhai City. Dongmei Zeng's Fan Zai Lou joined the national list in 2019 near Zhangzhou City. Dongmei Zeng's Fan Zai Lou and Zhangzhou City heritage groups share Overseas Chinese links.
+Dongmei Zeng's Fan Zai Lou is a 1910 landmark recorded in Zhangzhou City. Dongmei Zeng's Fan Zai Lou lies in Fujian Province, within Zhangzhou City and Longhai City. Dongmei Zeng's Fan Zai Lou joined the national list in 2019 near Zhangzhou City. Dongmei Zeng's Fan Zai Lou and Zhangzhou City heritage groups share Overseas Chinese links.
 
 ## History
 Records in Zhangzhou City document Dongmei Zeng's Fan Zai Lou and Longhai City history. Records for Dongmei Zeng's Fan Zai Lou place it in Longhai City, Zhangzhou City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yushan Examination Studio represents Imperial Examination heritage in Yushan County, Shangrao City. Yushan Examination Studio is associated with Imperial Examination in Yushan County. Yushan Examination Studio joined the national list in 2019 near Shangrao City. Records for Yushan Examination Studio place it in Yushan County, Shangrao City.
+Yushan Examination Studio is a Qing building recorded in Shangrao City. Yushan Examination Studio is associated with Imperial Examination in Yushan County. Yushan Examination Studio joined the national list in 2019 near Shangrao City. Records for Yushan Examination Studio place it in Yushan County, Shangrao City.
 
 ## History
 Yushan Examination Studio in Yushan County spans the Qing era. Local records place Yushan Examination Studio within Yushan County history. Yushan Examination Studio remains a building landmark in Yushan County, Shangrao City.

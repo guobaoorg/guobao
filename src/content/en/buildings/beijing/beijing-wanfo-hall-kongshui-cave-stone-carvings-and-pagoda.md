@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Wanfo Hall, Kongshui Cave Stone Carvings and Pagodas is a Sui and building in Fangshan District, Beijing City, Beijing City. Wanfo Hall, Kongshui Cave Stone Carvings and Pagodas belongs to the Sui and building group of Fangshan District. Wanfo Hall, Kongshui Cave Stone Carvings and Pagodas joined the national list in 2001 near Beijing City. Wanfo Hall, Kongshui Cave Stone Carvings and Pagodas and Beijing City heritage groups share Octagonal links.
+Wanfo Hall, Kongshui Cave Stone Carvings and Pagodas represents Octagonal heritage in Fangshan District, Beijing City. Wanfo Hall, Kongshui Cave Stone Carvings and Pagodas belongs to the Sui and building group of Fangshan District. Wanfo Hall, Kongshui Cave Stone Carvings and Pagodas joined the national list in 2001 near Beijing City. Wanfo Hall, Kongshui Cave Stone Carvings and Pagodas and Beijing City heritage groups share Octagonal links. Wanfo Hall, Kongshui Cave Stone Carvings and Pagodas belongs to the Sui and building heritage of Beijing City.
 
 ## History
 Records in Beijing City document Wanfo Hall, Kongshui Cave Stone Carvings and Pagodas and Fangshan District history. Wanfo Hall, Kongshui Cave Stone Carvings and Pagodas shaped the Fangshan District landscape across the Sui and era. Records for Wanfo Hall, Kongshui Cave Stone Carvings and Pagodas place it in Fangshan District, Beijing City.

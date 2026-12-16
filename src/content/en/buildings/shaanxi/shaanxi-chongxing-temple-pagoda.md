@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chongxing Temple Pagoda represents Dense-eave Style heritage in Yintai District, Tongchuan City. Chongxing Temple Pagoda is associated with Dense-eave Style in Yintai District. Chongxing Temple Pagoda joined the national list in 2013 near Tongchuan City. Chongxing Temple Pagoda and Tongchuan City heritage groups share Dense-eave Style links.
+Chongxing Temple Pagoda is a Song building recorded in Tongchuan City. Chongxing Temple Pagoda is associated with Dense-eave Style in Yintai District. Chongxing Temple Pagoda joined the national list in 2013 near Tongchuan City. Chongxing Temple Pagoda and Tongchuan City heritage groups share Dense-eave Style links.
 
 ## History
 Chongxing Temple Pagoda in Yintai District spans the Song era. Chongxing Temple Pagoda grew alongside Tongchuan City and Yintai District. Records for Chongxing Temple Pagoda place it in Yintai District, Tongchuan City.

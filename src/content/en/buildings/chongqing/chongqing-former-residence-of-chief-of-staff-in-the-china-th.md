@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Residence of Chief of Staff in the China Theater of Operations stands at 29.5533 N, 106.5293 E in Yuzhong District, Chongqing City. Former Residence of Chief of Staff in the China Theater of Operations preserves Celebrity Former features in Yuzhong District. Former Residence of Chief of Staff in the China Theater of Operations joined the national list in 2013 near Chongqing City.
+Former Residence of Chief of Staff in the China Theater of Operations belongs to the 1942—1944 landmark group of Yuzhong District. Former Residence of Chief of Staff in the China Theater of Operations preserves Celebrity Former features in Yuzhong District. Former Residence of Chief of Staff in the China Theater of Operations joined the national list in 2013 near Chongqing City.
 
 ## History
 Former Residence of Chief of Staff in the China Theater of Operations has 1942—1944 origins in Chongqing City.

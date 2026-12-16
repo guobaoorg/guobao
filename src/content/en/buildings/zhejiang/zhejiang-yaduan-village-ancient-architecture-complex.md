@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Yaduan Village Ancient Architecture Complex represents Ancient Village heritage in Jindong District, Jinhua City. Yaduan Village Ancient Architecture Complex is associated with Ancient Village in Jindong District. Yaduan Village Ancient Architecture Complex joined the national list in 2019 near Jinhua City. Yaduan Village Ancient Architecture Complex and Jinhua City heritage groups share Ancient Village links.
+Yaduan Village Ancient Architecture Complex is a Qing building recorded in Jinhua City. Yaduan Village Ancient Architecture Complex is associated with Ancient Village in Jindong District. Yaduan Village Ancient Architecture Complex joined the national list in 2019 near Jinhua City. Yaduan Village Ancient Architecture Complex and Jinhua City heritage groups share Ancient Village links.
 
 ## History
 Archives in Jinhua City link Yaduan Village Ancient Architecture Complex to Jindong District. Yaduan Village Ancient Architecture Complex remains a building landmark in Jindong District, Jinhua City.
 
 ## Architecture
-At 29.2488 N, 119.9064 E, Yaduan Village Ancient Architecture Complex shows building form.
+Yaduan Village Ancient Architecture Complex shows Qing building form in Jindong District. Yaduan Village Ancient Architecture Complex sits in Jindong District with Ancient Village features.
 
 ## Features
 Yaduan Village Ancient Architecture Complex links Jindong District with Jinhua City history. Protecting Yaduan Village Ancient Architecture Complex shapes Jindong District and Jinhua City.

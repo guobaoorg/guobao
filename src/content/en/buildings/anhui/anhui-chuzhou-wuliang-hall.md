@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chuzhou Wuliang Hall is a Ming building in Langya District, Chuzhou City, Anhui Province. Chuzhou Wuliang Hall preserves Beamless Hall features in Langya District. Chuzhou Wuliang Hall joined the national list in 2019 near Chuzhou City. Chuzhou Wuliang Hall remains a building landmark in Langya District, Chuzhou City.
+Chuzhou Wuliang Hall represents Beamless Hall heritage in Langya District, Chuzhou City. Chuzhou Wuliang Hall preserves Beamless Hall features in Langya District. Chuzhou Wuliang Hall joined the national list in 2019 near Chuzhou City. Chuzhou Wuliang Hall remains a building landmark in Langya District, Chuzhou City.
 
 ## History
 Archives in Chuzhou City link Chuzhou Wuliang Hall to Langya District. Chuzhou Wuliang Hall shaped the Langya District landscape across the Ming era. Records for Chuzhou Wuliang Hall place it in Langya District, Chuzhou City.

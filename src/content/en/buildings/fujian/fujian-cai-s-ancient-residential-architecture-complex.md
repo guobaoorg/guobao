@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Cai's Ancient Residential Architecture Complex is a Qing building in Jinjiang City, Quanzhou City, Fujian Province. Cai's Ancient Residential Architecture Complex lies in Fujian Province, within Quanzhou City and Jinjiang City. Cai's Ancient Residential Architecture Complex joined the national list in 2001 near Quanzhou City. Cai's Ancient Residential Architecture Complex lies within Fujian Province at 24.8461 N, 118.5958 E. Cai's Ancient Residential Architecture Complex and Quanzhou City heritage groups share Brick and links.
+Cai's Ancient Residential Architecture Complex represents Brick and heritage in Jinjiang City, Quanzhou City. Cai's Ancient Residential Architecture Complex lies in Fujian Province, within Quanzhou City and Jinjiang City. Cai's Ancient Residential Architecture Complex joined the national list in 2001 near Quanzhou City. Cai's Ancient Residential Architecture Complex belongs to the Qing building heritage of Fujian Province. Cai's Ancient Residential Architecture Complex and Quanzhou City heritage groups share Brick and links.
 
 ## History
 Cai's Ancient Residential Architecture Complex reflects Qing life in Jinjiang City. Local records place Cai's Ancient Residential Architecture Complex within Jinjiang City history. Cai's Ancient Residential Architecture Complex grew alongside Quanzhou City and Jinjiang City. Cai's Ancient Residential Architecture Complex carries Brick and heritage in Jinjiang City, Quanzhou City. Cai's Ancient Residential Architecture Complex remains a building landmark in Jinjiang City, Quanzhou City.

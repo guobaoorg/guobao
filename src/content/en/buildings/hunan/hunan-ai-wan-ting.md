@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ai Wan Ting stands at 28.1839 N, 112.9326 E in Yuelu District, Changsha City. Ai Wan Ting is associated with Red Tourism in Yuelu District. Ai Wan Ting joined the national list in 2013 near Changsha City. Records for Ai Wan Ting place it in Yuelu District, Changsha City.
+Ai Wan Ting belongs to the 1913—1918 landmark group of Yuelu District. Ai Wan Ting is associated with Red Tourism in Yuelu District. Ai Wan Ting joined the national list in 2013 near Changsha City. Records for Ai Wan Ting place it in Yuelu District, Changsha City.
 
 ## History
 Ai Wan Ting has 1913—1918 origins in Changsha City. Local records place Ai Wan Ting within Yuelu District history. Ai Wan Ting is recorded as 1913—1918 landmark in Yuelu District.

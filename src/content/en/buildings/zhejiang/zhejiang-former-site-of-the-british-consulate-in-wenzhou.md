@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the British Consulate in Wenzhou represents British Architecture heritage in Lucheng District, Wenzhou City. Former Site of the British Consulate in Wenzhou is part of British Architecture heritage in Wenzhou City. Former Site of the British Consulate in Wenzhou joined the national list in 2019 near Wenzhou City. Former Site of the British Consulate in Wenzhou is recorded as 1894—1924 landmark in Lucheng District.
+Former Site of the British Consulate in Wenzhou is a 1894—1924 landmark recorded in Wenzhou City. Former Site of the British Consulate in Wenzhou is part of British Architecture heritage in Wenzhou City. Former Site of the British Consulate in Wenzhou joined the national list in 2019 near Wenzhou City. Former Site of the British Consulate in Wenzhou is recorded as 1894—1924 landmark in Lucheng District.
 
 ## History
 Former Site of the British Consulate in Wenzhou in Lucheng District spans the 1894—1924 era. Former Site of the British Consulate in Wenzhou carries British Architecture heritage in Lucheng District, Wenzhou City.

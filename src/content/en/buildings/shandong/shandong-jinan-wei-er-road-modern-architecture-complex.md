@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jinan Wei'er Road Modern Architecture Complex is a 1901—1932 landmark in Huaiyin District, Jinan City, Shandong Province. Jinan Wei'er Road Modern Architecture Complex is part of Gothic Architecture heritage in Jinan City. Jinan Wei'er Road Modern Architecture Complex joined the national list in 2013 near Jinan City. Jinan Wei'er Road Modern Architecture Complex is recorded as 1901—1932 landmark in Huaiyin District.
+Jinan Wei'er Road Modern Architecture Complex represents Gothic Architecture heritage in Huaiyin District, Jinan City. Jinan Wei'er Road Modern Architecture Complex is part of Gothic Architecture heritage in Jinan City. Jinan Wei'er Road Modern Architecture Complex joined the national list in 2013 near Jinan City. Jinan Wei'er Road Modern Architecture Complex is recorded as 1901—1932 landmark in Huaiyin District.
 
 ## History
 Jinan Wei'er Road Modern Architecture Complex reflects 1901—1932 life in Huaiyin District. Local records place Jinan Wei'er Road Modern Architecture Complex within Huaiyin District history. Records for Jinan Wei'er Road Modern Architecture Complex place it in Huaiyin District, Jinan City.

@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Zunsheng Dharani Sutra Building is located at 35.3027 N, 113.8598 E in Weibin District, Xinxiang City, Henan Province. Zunsheng Dharani Sutra Building belongs to the Tang grotto group of Weibin District. Zunsheng Dharani Sutra Building joined the national list in 2013 near Xinxiang City. Zunsheng Dharani Sutra Building remains a grotto landmark in Weibin District, Xinxiang City.
+Zunsheng Dharani Sutra Building is a Tang grotto in Weibin District, Xinxiang City, Henan Province. Zunsheng Dharani Sutra Building belongs to the Tang grotto group of Weibin District. Zunsheng Dharani Sutra Building joined the national list in 2013 near Xinxiang City. Zunsheng Dharani Sutra Building remains a grotto landmark in Weibin District, Xinxiang City.
 
 ## History
-Archives in Xinxiang City link Zunsheng Dharani Sutra Building to Weibin District. Local records place Zunsheng Dharani Sutra Building within Weibin District history.
+Archives in Xinxiang City link Zunsheng Dharani Sutra Building to Weibin District. Local records place Zunsheng Dharani Sutra Building within Weibin District history. Records for Zunsheng Dharani Sutra Building place it in Weibin District, Xinxiang City.
 
 ## Architecture
 Zunsheng Dharani Sutra Building in Weibin District shows grotto form from the Tang era.

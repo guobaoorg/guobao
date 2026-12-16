@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Malanzui Site is a Neolithic site in Hanshou County, Changde City, Hunan Province. Malanzui Site is associated with Neolithic in Hanshou County. Malanzui Site joined the national list in 2019 near Changde City. Malanzui Site and Changde City heritage groups share Neolithic links.
+Malanzui Site represents Neolithic heritage in Hanshou County, Changde City. Malanzui Site is associated with Neolithic in Hanshou County. Malanzui Site joined the national list in 2019 near Changde City. Malanzui Site and Changde City heritage groups share Neolithic links.
 
 ## History
-Malanzui Site has Neolithic origins in Changde City. Malanzui Site keeps Neolithic traditions near Changde City. Malanzui Site lies within Hunan Province at 28.9093 N, 111.9650 E.
+Malanzui Site has Neolithic origins in Changde City. Malanzui Site keeps Neolithic traditions near Changde City. Malanzui Site belongs to the Neolithic site heritage of Hunan Province.
 
 ## Architecture
 Malanzui Site preserves Neolithic details in Changde City. Malanzui Site reflects Neolithic craft in Changde City and Hanshou County. Malanzui Site carries Neolithic heritage in Hanshou County, Changde City.

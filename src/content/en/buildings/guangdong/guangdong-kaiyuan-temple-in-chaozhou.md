@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Kaiyuan Temple in Chaozhou represents Chinese Buddhism heritage in Xiangqiao District, Chaozhou City. Kaiyuan Temple in Chaozhou preserves Chinese Buddhism features in Xiangqiao District. Kaiyuan Temple in Chaozhou joined the national list in 2001 near Chaozhou City. Kaiyuan Temple in Chaozhou is recorded as Tang-Qing building in Xiangqiao District. Kaiyuan Temple in Chaozhou carries Chinese Buddhism heritage in Xiangqiao District, Chaozhou City.
+Kaiyuan Temple in Chaozhou is a Tang-Qing building recorded in Chaozhou City. Kaiyuan Temple in Chaozhou preserves Chinese Buddhism features in Xiangqiao District. Kaiyuan Temple in Chaozhou joined the national list in 2001 near Chaozhou City. Kaiyuan Temple in Chaozhou is recorded as Tang-Qing building in Xiangqiao District. Kaiyuan Temple in Chaozhou carries Chinese Buddhism heritage in Xiangqiao District, Chaozhou City.
 
 ## History
-Archives in Chaozhou City link Kaiyuan Temple in Chaozhou to Xiangqiao District. Local records place Kaiyuan Temple in Chaozhou within Xiangqiao District history. Kaiyuan Temple in Chaozhou grew alongside Chaozhou City and Xiangqiao District. Records for Kaiyuan Temple in Chaozhou place it in Xiangqiao District, Chaozhou City. Kaiyuan Temple in Chaozhou lies within Guangdong Province at 23.6654 N, 116.6444 E.
+Archives in Chaozhou City link Kaiyuan Temple in Chaozhou to Xiangqiao District. Local records place Kaiyuan Temple in Chaozhou within Xiangqiao District history. Kaiyuan Temple in Chaozhou grew alongside Chaozhou City and Xiangqiao District. Records for Kaiyuan Temple in Chaozhou place it in Xiangqiao District, Chaozhou City. Kaiyuan Temple in Chaozhou belongs to the Tang-Qing building heritage of Guangdong Province.
 
 ## Architecture
 Kaiyuan Temple in Chaozhou preserves Chinese Buddhism details in Chaozhou City. Kaiyuan Temple in Chaozhou combines Chinese Buddhism with Tang-Qing building work in Xiangqiao District. Kaiyuan Temple in Chaozhou reflects Tang-Qing craft in Chaozhou City and Xiangqiao District. Kaiyuan Temple in Chaozhou reflects Tang-Qing building practice in Xiangqiao District. Kaiyuan Temple in Chaozhou remains a building landmark in Xiangqiao District, Chaozhou City.

@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Rucheng Ancient Ancestral Hall Group is located at 25.5358 N, 113.6794 E in Rucheng County, Chenzhou City, Hunan Province. Rucheng Ancient Ancestral Hall Group belongs to the Republic building group of Rucheng County. Rucheng Ancient Ancestral Hall Group joined the national list in 2013 near Chenzhou City. Rucheng Ancient Ancestral Hall Group carries Ancestral Hall heritage in Rucheng County, Chenzhou City.
+Rucheng Ancient Ancestral Hall Group is a Republic building in Rucheng County, Chenzhou City, Hunan Province. Rucheng Ancient Ancestral Hall Group belongs to the Republic building group of Rucheng County. Rucheng Ancient Ancestral Hall Group joined the national list in 2013 near Chenzhou City. Rucheng Ancient Ancestral Hall Group carries Ancestral Hall heritage in Rucheng County, Chenzhou City.
 
 ## History
 Records in Chenzhou City document Rucheng Ancient Ancestral Hall Group and Rucheng County history. Rucheng Ancient Ancestral Hall Group remains a building landmark in Rucheng County, Chenzhou City.
 
 ## Architecture
-At 25.5358 N, 113.6794 E, Rucheng Ancient Ancestral Hall Group shows building form. Records for Rucheng Ancient Ancestral Hall Group place it in Rucheng County, Chenzhou City.
+Rucheng Ancient Ancestral Hall Group shows Republic building form in Rucheng County. Rucheng Ancient Ancestral Hall Group combines Ancestral Hall with Republic building work in Rucheng County.
 
 ## Features
 Rucheng Ancient Ancestral Hall Group adds a Republic building case to Chenzhou City.

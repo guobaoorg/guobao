@@ -28,13 +28,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Carmo Square - Rua dos Mercadores - Rua dos Negociantes - Rua Central is a Republic heritage site in Taipa, Taipa, Macau Special Administrative Region. Carmo Square - Rua dos Mercadores - Rua dos Negociantes - Rua Central belongs to the Republic heritage site group of Taipa. Carmo Square - Rua dos Mercadores - Rua dos Negociantes - Rua Central is protected under the national register listing from 1992 near Taipa.
+Carmo Square - Rua dos Mercadores - Rua dos Negociantes - Rua Central represents Medicine heritage in Taipa, Taipa. Carmo Square - Rua dos Mercadores - Rua dos Negociantes - Rua Central belongs to the Republic heritage site group of Taipa. Carmo Square - Rua dos Mercadores - Rua dos Negociantes - Rua Central is protected under the national register listing from 1992 near Taipa.
 
 ## History
 Archives in Taipa link Carmo Square - Rua dos Mercadores - Rua dos Negociantes - Rua Central to Taipa.
 
 ## Architecture
-At 22.1383 N, 113.5414 E, Carmo Square - Rua dos Mercadores - Rua dos Negociantes - Rua Central shows heritage site form.
+Carmo Square - Rua dos Mercadores - Rua dos Negociantes - Rua Central shows Republic heritage site form in Taipa.
 
 ## Features
 Carmo Square - Rua dos Mercadores - Rua dos Negociantes - Rua Central connects Medicine practice with Taipa.

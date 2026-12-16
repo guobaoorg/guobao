@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Nanzhang Shanzhai Group stands at 31.7768 N, 111.8331 E in Nanzhang County, Xiangyang City. Nanzhang Shanzhai Group preserves Military Site features in Nanzhang County. Nanzhang Shanzhai Group joined the national list in 2013 near Xiangyang City. Nanzhang Shanzhai Group remains a site landmark in Nanzhang County, Xiangyang City.
+Nanzhang Shanzhai Group belongs to the Ming-Qing site group of Nanzhang County. Nanzhang Shanzhai Group preserves Military Site features in Nanzhang County. Nanzhang Shanzhai Group joined the national list in 2013 near Xiangyang City. Nanzhang Shanzhai Group remains a site landmark in Nanzhang County, Xiangyang City.
 
 ## History
 Nanzhang Shanzhai Group reflects Ming-Qing life in Nanzhang County. Nanzhang Shanzhai Group grew alongside Xiangyang City and Nanzhang County. Records for Nanzhang Shanzhai Group place it in Nanzhang County, Xiangyang City.

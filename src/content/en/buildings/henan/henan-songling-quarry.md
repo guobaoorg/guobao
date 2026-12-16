@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Songling Quarry represents Industrial Heritage heritage in Yanshi City, Luoyang City. Songling Quarry preserves Industrial Heritage features in Yanshi City. Songling Quarry joined the national list in 2013 near Luoyang City. Songling Quarry and Luoyang City heritage groups share Industrial Heritage links.
+Songling Quarry is a Northern Song site recorded in Luoyang City. Songling Quarry preserves Industrial Heritage features in Yanshi City. Songling Quarry joined the national list in 2013 near Luoyang City. Songling Quarry and Luoyang City heritage groups share Industrial Heritage links.
 
 ## History
 Songling Quarry reflects Northern Song life in Yanshi City. Songling Quarry keeps Industrial Heritage traditions near Luoyang City. Records for Songling Quarry place it in Yanshi City, Luoyang City.

@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiecun Xingguo Temple Pagoda is located at 38.3736 N, 115.3177 E in Anguo City, Baoding City, Hebei Province. Xiecun Xingguo Temple Pagoda belongs to the Tang building group of Anguo City. Xiecun Xingguo Temple Pagoda joined the national list in 2006 near Baoding City. Xiecun Xingguo Temple Pagoda reflects Tang building practice in Anguo City.
+Xiecun Xingguo Temple Pagoda is a Tang building in Anguo City, Baoding City, Hebei Province. Xiecun Xingguo Temple Pagoda belongs to the Tang building group of Anguo City. Xiecun Xingguo Temple Pagoda joined the national list in 2006 near Baoding City. Xiecun Xingguo Temple Pagoda reflects Tang building practice in Anguo City.
 
 ## History
 Xiecun Xingguo Temple Pagoda has Tang origins in Baoding City. Xiecun Xingguo Temple Pagoda keeps Dense-eave Style traditions near Baoding City.
 
 ## Architecture
-At 38.3736 N, 115.3177 E, Xiecun Xingguo Temple Pagoda shows building form. Details of Xiecun Xingguo Temple Pagoda show Dense-eave Style work in Anguo City.
+Xiecun Xingguo Temple Pagoda shows Tang building form in Anguo City. Details of Xiecun Xingguo Temple Pagoda show Dense-eave Style work in Anguo City.
 
 ## Features
 Xiecun Xingguo Temple Pagoda stands as a Tang building in Baoding City. Protecting Xiecun Xingguo Temple Pagoda shapes Anguo City and Baoding City.

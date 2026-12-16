@@ -27,13 +27,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Jiexiu Houtu Temple is a Ming and building in Jiexiu City, Jinzhong City, Shanxi Province. Jiexiu Houtu Temple is part of Taoist Architecture heritage in Jinzhong City. Jiexiu Houtu Temple joined the national list in 2001 near Jinzhong City. Jiexiu Houtu Temple remains a building landmark in Jiexiu City, Jinzhong City. Records for Jiexiu Houtu Temple place it in Jiexiu City, Jinzhong City.
+Jiexiu Houtu Temple represents Taoist Architecture heritage in Jiexiu City, Jinzhong City. Jiexiu Houtu Temple is part of Taoist Architecture heritage in Jinzhong City. Jiexiu Houtu Temple joined the national list in 2001 near Jinzhong City. Jiexiu Houtu Temple remains a building landmark in Jiexiu City, Jinzhong City. Records for Jiexiu Houtu Temple place it in Jiexiu City, Jinzhong City.
 
 ## History
 Jiexiu Houtu Temple has Ming and origins in Jinzhong City. Jiexiu Houtu Temple keeps Taoist Architecture traditions near Jinzhong City. Local records place Jiexiu Houtu Temple within Jiexiu City history. Jiexiu Houtu Temple grew alongside Jinzhong City and Jiexiu City. Jiexiu Houtu Temple carries Taoist Architecture heritage in Jiexiu City, Jinzhong City. Jiexiu Houtu Temple reflects Ming and building practice in Jiexiu City.
 
 ## Architecture
-Jiexiu Houtu Temple preserves Taoist Architecture details in Jinzhong City. Jiexiu Houtu Temple combines Taoist Architecture with Ming and building work in Jiexiu City. Jiexiu Houtu Temple reflects Ming and craft in Jinzhong City and Jiexiu City. Jiexiu Houtu Temple lies within Shanxi Province at 37.0294 N, 111.9116 E. Jiexiu Houtu Temple and Jinzhong City heritage groups share Taoist Architecture links.
+Jiexiu Houtu Temple preserves Taoist Architecture details in Jinzhong City. Jiexiu Houtu Temple combines Taoist Architecture with Ming and building work in Jiexiu City. Jiexiu Houtu Temple reflects Ming and craft in Jinzhong City and Jiexiu City. Jiexiu Houtu Temple belongs to the Ming and building heritage of Shanxi Province. Jiexiu Houtu Temple and Jinzhong City heritage groups share Taoist Architecture links.
 
 ## Features
 Jiexiu Houtu Temple gives Jiexiu City a Ming and reference within Jinzhong City. Jiexiu Houtu Temple brings Taoist Architecture heritage into Jinzhong City focus. Protecting Jiexiu Houtu Temple shapes Jiexiu City and Jinzhong City. Jiexiu Houtu Temple is recorded as Ming and building in Jiexiu City.

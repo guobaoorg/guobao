@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shide Hall stands at 29.2115 N, 119.4554 E in Lanxi City, Jinhua City. Shide Hall lies in Zhejiang Province, within Jinhua City and Lanxi City. Shide Hall joined the national list in 2013 near Jinhua City. Shide Hall is recorded as Ming-Qing building in Lanxi City.
+Shide Hall belongs to the Ming-Qing building group of Lanxi City. Shide Hall lies in Zhejiang Province, within Jinhua City and Lanxi City. Shide Hall joined the national list in 2013 near Jinhua City. Shide Hall is recorded as Ming-Qing building in Lanxi City.
 
 ## History
 Records in Jinhua City document Shide Hall and Lanxi City history. Shide Hall shaped the Lanxi City landscape across the Ming-Qing era. Shide Hall remains a building landmark in Lanxi City, Jinhua City.

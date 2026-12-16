@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Nansha Site stands at 34.5132 N, 109.7562 E in Huaxian County, Weinan City. Nansha Site lies in Shaanxi Province, within Weinan City and Huaxian County. Nansha Site joined the national list in 2013 near Weinan City. Nansha Site carries Tombs heritage in Huaxian County, Weinan City.
+Nansha Site belongs to the Neolithic site group of Huaxian County. Nansha Site lies in Shaanxi Province, within Weinan City and Huaxian County. Nansha Site joined the national list in 2013 near Weinan City. Nansha Site carries Tombs heritage in Huaxian County, Weinan City.
 
 ## History
 Records in Weinan City document Nansha Site and Huaxian County history. Nansha Site grew alongside Weinan City and Huaxian County. Nansha Site is recorded as Neolithic site in Huaxian County.

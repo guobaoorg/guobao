@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the French Consulate in Longzhou stands at 22.3376 N, 106.8580 E in Longzhou County, Chongzuo City. Former Site of the French Consulate in Longzhou is associated with Brick and in Longzhou County. Former Site of the French Consulate in Longzhou joined the national list in 2019 near Chongzuo City. Former Site of the French Consulate in Longzhou and Chongzuo City heritage groups share Brick and links.
+Former Site of the French Consulate in Longzhou belongs to the 1898—1949 landmark group of Longzhou County. Former Site of the French Consulate in Longzhou is associated with Brick and in Longzhou County. Former Site of the French Consulate in Longzhou joined the national list in 2019 near Chongzuo City. Former Site of the French Consulate in Longzhou and Chongzuo City heritage groups share Brick and links.
 
 ## History
-Records in Chongzuo City document Former Site of the French Consulate in Longzhou and Longzhou County history.
+Records in Chongzuo City document Former Site of the French Consulate in Longzhou and Longzhou County history. Former Site of the French Consulate in Longzhou reflects 1898—1949 building practice in Longzhou County.
 
 ## Architecture
 Former Site of the French Consulate in Longzhou preserves Brick and details in Chongzuo City.

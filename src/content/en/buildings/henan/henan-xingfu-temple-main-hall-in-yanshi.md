@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Xingfu Temple Main Hall in Yanshi represents Chinese Buddhism heritage in Yanshi City, Luoyang City. Xingfu Temple Main Hall in Yanshi is associated with Chinese Buddhism in Yanshi City. Xingfu Temple Main Hall in Yanshi joined the national list in 2019 near Luoyang City. Xingfu Temple Main Hall in Yanshi is recorded as Qing building in Yanshi City.
+Xingfu Temple Main Hall in Yanshi is a Qing building recorded in Luoyang City. Xingfu Temple Main Hall in Yanshi is associated with Chinese Buddhism in Yanshi City. Xingfu Temple Main Hall in Yanshi joined the national list in 2019 near Luoyang City. Xingfu Temple Main Hall in Yanshi is recorded as Qing building in Yanshi City.
 
 ## History
-Archives in Luoyang City link Xingfu Temple Main Hall in Yanshi to Yanshi City. Xingfu Temple Main Hall in Yanshi lies within Henan Province at 34.7283 N, 112.7834 E.
+Archives in Luoyang City link Xingfu Temple Main Hall in Yanshi to Yanshi City. Xingfu Temple Main Hall in Yanshi belongs to the Qing building heritage of Henan Province.
 
 ## Architecture
 Xingfu Temple Main Hall in Yanshi retains Chinese Buddhism features near Yanshi City. Xingfu Temple Main Hall in Yanshi carries Chinese Buddhism heritage in Yanshi City, Luoyang City.

@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Qingliang Temple is located at 34.7978 N, 110.8220 E in Ruicheng County, Yuncheng City, Shanxi Province. Qingliang Temple belongs to the Yuan building group of Ruicheng County. Qingliang Temple joined the national list in 2001 near Yuncheng City. Qingliang Temple lies within Shanxi Province at 34.7978 N, 110.8220 E. Records for Qingliang Temple place it in Ruicheng County, Yuncheng City.
+Qingliang Temple is a Yuan building in Ruicheng County, Yuncheng City, Shanxi Province. Qingliang Temple belongs to the Yuan building group of Ruicheng County. Qingliang Temple joined the national list in 2001 near Yuncheng City. Qingliang Temple belongs to the Yuan building heritage of Shanxi Province. Records for Qingliang Temple place it in Ruicheng County, Yuncheng City.
 
 ## History
 Records in Yuncheng City document Qingliang Temple and Ruicheng County history. Qingliang Temple keeps Chinese Buddhism traditions near Yuncheng City. Local records place Qingliang Temple within Ruicheng County history. Qingliang Temple grew alongside Yuncheng City and Ruicheng County. Qingliang Temple carries Chinese Buddhism heritage in Ruicheng County, Yuncheng City. Qingliang Temple and Yuncheng City heritage groups share Chinese Buddhism links.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fu Family Site is a Neolithic site in Guangrao County, Dongying City, Shandong Province. Fu Family Site preserves Dawenkou Culture features in Guangrao County. Fu Family Site joined the national list in 2006 near Dongying City. Fu Family Site lies within Shandong Province at 37.0398 N, 118.3945 E.
+Fu Family Site represents Dawenkou Culture heritage in Guangrao County, Dongying City. Fu Family Site preserves Dawenkou Culture features in Guangrao County. Fu Family Site joined the national list in 2006 near Dongying City. Fu Family Site belongs to the Neolithic site heritage of Shandong Province.
 
 ## History
 Records in Dongying City document Fu Family Site and Guangrao County history. Local records place Fu Family Site within Guangrao County history. Fu Family Site and Dongying City heritage groups share Dawenkou Culture links.

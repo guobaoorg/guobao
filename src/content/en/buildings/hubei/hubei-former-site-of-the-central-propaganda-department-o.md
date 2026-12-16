@@ -31,7 +31,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Central Propaganda Department of the Communist Party of China in Hankou stands at 30.5889 N, 114.2872 E in Jianghan District, Wuhan City. Former Site of the Central Propaganda Department of the Communist Party of China in Hankou is part of Revolutionary Site heritage in Wuhan City. Former Site of the Central Propaganda Department of the Communist Party of China in Hankou joined the national list in 2013 near Wuhan City.
+Former Site of the Central Propaganda Department of the Communist Party of China in Hankou belongs to the 1927 landmark group of Jianghan District. Former Site of the Central Propaganda Department of the Communist Party of China in Hankou is part of Revolutionary Site heritage in Wuhan City. Former Site of the Central Propaganda Department of the Communist Party of China in Hankou joined the national list in 2013 near Wuhan City.
 
 ## History
 Former Site of the Central Propaganda Department of the Communist Party of China in Hankou reflects 1927 life in Jianghan District.

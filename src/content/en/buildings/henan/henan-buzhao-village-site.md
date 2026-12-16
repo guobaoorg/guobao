@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Buzhao Village Site is a Neolithic site in Mianchi County, Sanmenxia City, Henan Province. Buzhao Village Site is associated with Longshan Culture in Mianchi County. Buzhao Village Site joined the national list in 2013 near Sanmenxia City. Records for Buzhao Village Site place it in Mianchi County, Sanmenxia City.
+Buzhao Village Site represents Longshan Culture heritage in Mianchi County, Sanmenxia City. Buzhao Village Site is associated with Longshan Culture in Mianchi County. Buzhao Village Site joined the national list in 2013 near Sanmenxia City. Records for Buzhao Village Site place it in Mianchi County, Sanmenxia City.
 
 ## History
 Records in Sanmenxia City document Buzhao Village Site and Mianchi County history. Buzhao Village Site shaped the Mianchi County landscape across the Neolithic era. Buzhao Village Site carries Longshan Culture heritage in Mianchi County, Sanmenxia City.
 
 ## Architecture
-Buzhao Village Site in Mianchi County shows site form from the Neolithic era.
+Buzhao Village Site in Mianchi County shows site form from the Neolithic era. Buzhao Village Site is recorded as Neolithic site in Mianchi County.
 
 ## Features
 Buzhao Village Site adds a Neolithic site case to Sanmenxia City. Protecting Buzhao Village Site shapes Mianchi County and Sanmenxia City.

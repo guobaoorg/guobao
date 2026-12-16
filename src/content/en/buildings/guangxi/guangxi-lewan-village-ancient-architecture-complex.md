@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Lewan Village Ancient Architecture Complex represents Residence heritage in Gongcheng Yao Autonomous County, Guilin City. Lewan Village Ancient Architecture Complex preserves Residence features in Gongcheng Yao Autonomous County. Lewan Village Ancient Architecture Complex joined the national list in 2019 near Guilin City. Lewan Village Ancient Architecture Complex reflects Republic building practice in Gongcheng Yao Autonomous County.
+Lewan Village Ancient Architecture Complex is a Republic building recorded in Guilin City. Lewan Village Ancient Architecture Complex preserves Residence features in Gongcheng Yao Autonomous County. Lewan Village Ancient Architecture Complex joined the national list in 2019 near Guilin City. Lewan Village Ancient Architecture Complex reflects Republic building practice in Gongcheng Yao Autonomous County.
 
 ## History
 Records in Guilin City document Lewan Village Ancient Architecture Complex and Gongcheng Yao Autonomous County history. Lewan Village Ancient Architecture Complex is recorded as Republic building in Gongcheng Yao Autonomous County.

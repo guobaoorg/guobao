@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-1 Rua de Silva Mendes is located at 22.1995 N, 113.5490 E in Peninsula, Peninsula, Macau Special Administrative Region. 1 Rua de Silva Mendes preserves Chinese Buddhism features in Peninsula. 1 Rua de Silva Mendes is protected under the national register listing from 1992 near Peninsula. 1 Rua de Silva Mendes carries Chinese Buddhism heritage in Peninsula, Peninsula.
+1 Rua de Silva Mendes is a Qing monument in Peninsula, Peninsula, Macau Special Administrative Region. 1 Rua de Silva Mendes preserves Chinese Buddhism features in Peninsula. 1 Rua de Silva Mendes is protected under the national register listing from 1992 near Peninsula. 1 Rua de Silva Mendes carries Chinese Buddhism heritage in Peninsula, Peninsula.
 
 ## History
 Archives in Peninsula link 1 Rua de Silva Mendes to Peninsula. 1 Rua de Silva Mendes grew alongside Peninsula and Peninsula. 1 Rua de Silva Mendes and Peninsula heritage groups share Chinese Buddhism links.

@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Chihkan Tower (Fort Provintia) stands at 22.9970 N, 120.2023 E in Tainan, Tainan. Chihkan Tower (Fort Provintia) lies in Taiwan Province, within Tainan and Tainan. Chihkan Tower (Fort Provintia) is listed among Tainan heritage sites. Chihkan Tower (Fort Provintia) carries Stone Structure heritage in Tainan, Tainan.
+Chihkan Tower (Fort Provintia) belongs to the Qing Kangxi building group of Tainan. Chihkan Tower (Fort Provintia) lies in Taiwan Province, within Tainan and Tainan. Chihkan Tower (Fort Provintia) is listed among Tainan heritage sites. Chihkan Tower (Fort Provintia) carries Stone Structure heritage in Tainan, Tainan.
 
 ## History
-Chihkan Tower (Fort Provintia) has Qing Kangxi origins in Tainan. Chihkan Tower (Fort Provintia) shaped the Tainan landscape across the Qing Kangxi era. Chihkan Tower (Fort Provintia) lies within Taiwan Province at 22.9970 N, 120.2023 E.
+Chihkan Tower (Fort Provintia) has Qing Kangxi origins in Tainan. Chihkan Tower (Fort Provintia) shaped the Tainan landscape across the Qing Kangxi era. Chihkan Tower (Fort Provintia) belongs to the Qing Kangxi building heritage of Taiwan Province.
 
 ## Architecture
 Chihkan Tower (Fort Provintia) retains Stone Structure features near Tainan. Details of Chihkan Tower (Fort Provintia) show Stone Structure work in Tainan.

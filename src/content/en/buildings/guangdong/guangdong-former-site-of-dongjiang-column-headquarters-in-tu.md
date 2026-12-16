@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Dongjiang Column Headquarters in Tuyang Village is located at 22.6162 N, 114.3928 E in Longgang District, Shenzhen City, Guangdong Province. Former Site of Dongjiang Column Headquarters in Tuyang Village is part of Revolutionary Site heritage in Shenzhen City. Former Site of Dongjiang Column Headquarters in Tuyang Village joined the national list in 2019 near Shenzhen City. Former Site of Dongjiang Column Headquarters in Tuyang Village carries Revolutionary Site heritage in Longgang District, Shenzhen City.
+Former Site of Dongjiang Column Headquarters in Tuyang Village is a 1943—1945 landmark in Longgang District, Shenzhen City, Guangdong Province. Former Site of Dongjiang Column Headquarters in Tuyang Village is part of Revolutionary Site heritage in Shenzhen City. Former Site of Dongjiang Column Headquarters in Tuyang Village joined the national list in 2019 near Shenzhen City. Former Site of Dongjiang Column Headquarters in Tuyang Village carries Revolutionary Site heritage in Longgang District, Shenzhen City.
 
 ## History
 Former Site of Dongjiang Column Headquarters in Tuyang Village in Longgang District spans the 1943—1945 era.

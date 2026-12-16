@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Jingzhou City Wall represents Military Site heritage in Jingzhou District, Jingzhou City. Jingzhou City Wall belongs to the Ming and building group of Jingzhou District. Jingzhou City Wall joined the national list in 1996 near Jingzhou City. Jingzhou City Wall lies within Hubei Province at 30.3589 N, 112.1990 E. Jingzhou City Wall carries Military Site heritage in Jingzhou District, Jingzhou City.
+Jingzhou City Wall is a Ming and building recorded in Jingzhou City. Jingzhou City Wall belongs to the Ming and building group of Jingzhou District. Jingzhou City Wall joined the national list in 1996 near Jingzhou City. Jingzhou City Wall belongs to the Ming and building heritage of Hubei Province. Jingzhou City Wall carries Military Site heritage in Jingzhou District, Jingzhou City.
 
 ## History
 Jingzhou City Wall reflects Ming and life in Jingzhou District. Jingzhou City Wall grew alongside Jingzhou City and Jingzhou District. Jingzhou City Wall shaped the Jingzhou District landscape across the Ming and era. Jingzhou City Wall remains a building landmark in Jingzhou District, Jingzhou City. Records for Jingzhou City Wall place it in Jingzhou District, Jingzhou City.

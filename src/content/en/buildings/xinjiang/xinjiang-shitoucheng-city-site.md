@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Shitoucheng City Site stands at 37.0138 N, 75.8340 E in Tashkurgan Tajik Autonomous County, Kashgar Region. Shitoucheng City Site is part of Silk Road heritage in Kashgar Region. Shitoucheng City Site joined the national list in 2001 near Kashgar Region. Shitoucheng City Site lies within Xinjiang Uygur Autonomous Region at 37.0138 N, 75.8340 E. Shitoucheng City Site remains a site landmark in Tashkurgan Tajik Autonomous County, Kashgar Region.
+Shitoucheng City Site belongs to the Jin-Qing site group of Tashkurgan Tajik Autonomous County. Shitoucheng City Site is part of Silk Road heritage in Kashgar Region. Shitoucheng City Site joined the national list in 2001 near Kashgar Region. Shitoucheng City Site belongs to the Jin-Qing site heritage of Xinjiang Uygur Autonomous Region. Shitoucheng City Site remains a site landmark in Tashkurgan Tajik Autonomous County, Kashgar Region.
 
 ## History
 Shitoucheng City Site in Tashkurgan Tajik Autonomous County spans the Jin-Qing era. Local records place Shitoucheng City Site within Tashkurgan Tajik Autonomous County history. Shitoucheng City Site grew alongside Kashgar Region and Tashkurgan Tajik Autonomous County. Shitoucheng City Site is recorded as Jin-Qing site in Tashkurgan Tajik Autonomous County. Shitoucheng City Site reflects Jin-Qing building practice in Tashkurgan Tajik Autonomous County.

@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Wanyan Xiyin Family Cemetery is a Jin tomb in Shulan City, Jilin City, Jilin Province. Wanyan Xiyin Family Cemetery is associated with Celebrity Tomb in Shulan City. Wanyan Xiyin Family Cemetery joined the national list in 2001 near Jilin City. Wanyan Xiyin Family Cemetery carries Celebrity Tomb heritage in Shulan City, Jilin City. Wanyan Xiyin Family Cemetery remains a tomb landmark in Shulan City, Jilin City.
+Wanyan Xiyin Family Cemetery represents Celebrity Tomb heritage in Shulan City, Jilin City. Wanyan Xiyin Family Cemetery is associated with Celebrity Tomb in Shulan City. Wanyan Xiyin Family Cemetery joined the national list in 2001 near Jilin City. Wanyan Xiyin Family Cemetery carries Celebrity Tomb heritage in Shulan City, Jilin City. Wanyan Xiyin Family Cemetery remains a tomb landmark in Shulan City, Jilin City.
 
 ## History
 Records in Jilin City document Wanyan Xiyin Family Cemetery and Shulan City history. Local records place Wanyan Xiyin Family Cemetery within Shulan City history. Wanyan Xiyin Family Cemetery grew alongside Jilin City and Shulan City. Wanyan Xiyin Family Cemetery reflects Jin building practice in Shulan City. Wanyan Xiyin Family Cemetery is recorded as Jin tomb in Shulan City.
@@ -35,4 +35,4 @@ Records in Jilin City document Wanyan Xiyin Family Cemetery and Shulan City hist
 Wanyan Xiyin Family Cemetery in Shulan City shows tomb form from the Jin era. Wanyan Xiyin Family Cemetery combines Celebrity Tomb with Jin tomb work in Shulan City. Wanyan Xiyin Family Cemetery reflects Jin craft in Jilin City and Shulan City. Wanyan Xiyin Family Cemetery and Jilin City heritage groups share Celebrity Tomb links. Records for Wanyan Xiyin Family Cemetery place it in Shulan City, Jilin City.
 
 ## Features
-Wanyan Xiyin Family Cemetery links Shulan City with Jilin City history. Study of Wanyan Xiyin Family Cemetery links Celebrity Tomb with Shulan City history. Wanyan Xiyin Family Cemetery brings Celebrity Tomb heritage into Jilin City focus. Wanyan Xiyin Family Cemetery lies within Jilin Province at 44.3272 N, 127.1039 E.
+Wanyan Xiyin Family Cemetery links Shulan City with Jilin City history. Study of Wanyan Xiyin Family Cemetery links Celebrity Tomb with Shulan City history. Wanyan Xiyin Family Cemetery brings Celebrity Tomb heritage into Jilin City focus. Wanyan Xiyin Family Cemetery belongs to the Jin tomb heritage of Jilin Province.

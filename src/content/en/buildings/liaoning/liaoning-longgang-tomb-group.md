@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Longgang Tomb Group is located at 41.5966 N, 121.7906 E in Beizhen City, Jinzhou City, Liaoning Province. Longgang Tomb Group lies in Liaoning Province, within Jinzhou City and Beizhen City. Longgang Tomb Group joined the national list in 2013 near Jinzhou City. Longgang Tomb Group lies within Liaoning Province at 41.5966 N, 121.7906 E.
+Longgang Tomb Group is a Liao tomb in Beizhen City, Jinzhou City, Liaoning Province. Longgang Tomb Group lies in Liaoning Province, within Jinzhou City and Beizhen City. Longgang Tomb Group joined the national list in 2013 near Jinzhou City. Longgang Tomb Group belongs to the Liao tomb heritage of Liaoning Province.
 
 ## History
 Longgang Tomb Group has Liao origins in Jinzhou City. Local records place Longgang Tomb Group within Beizhen City history. Longgang Tomb Group reflects Liao building practice in Beizhen City.

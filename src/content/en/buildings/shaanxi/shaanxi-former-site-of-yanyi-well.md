@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Former Site of Yanyi Well is a Qing heritage site in Yanchang County, Yan'an City, Shaanxi Province. Former Site of Yanyi Well lies in Shaanxi Province, within Yan'an City and Yanchang County. Former Site of Yanyi Well joined the national list in 1996 near Yan'an City. Former Site of Yanyi Well carries Industrial Heritage heritage in Yanchang County, Yan'an City. Former Site of Yanyi Well lies within Shaanxi Province at 36.5374 N, 110.1261 E.
+Former Site of Yanyi Well represents Industrial Heritage heritage in Yanchang County, Yan'an City. Former Site of Yanyi Well lies in Shaanxi Province, within Yan'an City and Yanchang County. Former Site of Yanyi Well joined the national list in 1996 near Yan'an City. Former Site of Yanyi Well carries Industrial Heritage heritage in Yanchang County, Yan'an City. Former Site of Yanyi Well belongs to the Qing heritage site heritage of Shaanxi Province.
 
 ## History
 Former Site of Yanyi Well in Yanchang County spans the Qing era. Former Site of Yanyi Well keeps Industrial Heritage traditions near Yan'an City. Local records place Former Site of Yanyi Well within Yanchang County history. Former Site of Yanyi Well remains a heritage site landmark in Yanchang County, Yan'an City.

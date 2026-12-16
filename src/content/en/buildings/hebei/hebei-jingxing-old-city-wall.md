@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jingxing Old City Wall represents City Wall heritage in Jingxing County, Shijiazhuang City. Jingxing Old City Wall is part of City Wall heritage in Shijiazhuang City. Jingxing Old City Wall joined the national list in 2013 near Shijiazhuang City. Records for Jingxing Old City Wall place it in Jingxing County, Shijiazhuang City.
+Jingxing Old City Wall is a Ming-Qing building recorded in Shijiazhuang City. Jingxing Old City Wall is part of City Wall heritage in Shijiazhuang City. Jingxing Old City Wall joined the national list in 2013 near Shijiazhuang City. Records for Jingxing Old City Wall place it in Jingxing County, Shijiazhuang City.
 
 ## History
 Jingxing Old City Wall has Ming-Qing origins in Shijiazhuang City. Local records place Jingxing Old City Wall within Jingxing County history.

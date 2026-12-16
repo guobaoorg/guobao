@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Majiahuan Site represents Qujialing Culture heritage in Shayang County, Jingmen City. Majiahuan Site preserves Qujialing Culture features in Shayang County. Majiahuan Site joined the national list in 2006 near Jingmen City. Majiahuan Site remains a site landmark in Shayang County, Jingmen City.
+Majiahuan Site is a Neolithic site recorded in Jingmen City. Majiahuan Site preserves Qujialing Culture features in Shayang County. Majiahuan Site joined the national list in 2006 near Jingmen City. Majiahuan Site remains a site landmark in Shayang County, Jingmen City.
 
 ## History
 Records in Jingmen City document Majiahuan Site and Shayang County history. Majiahuan Site grew alongside Jingmen City and Shayang County. Records for Majiahuan Site place it in Shayang County, Jingmen City.

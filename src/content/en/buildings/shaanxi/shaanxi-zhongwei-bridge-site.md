@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhongwei Bridge Site is a Qin-Tang site in Lianhu District, Xi'an City, Shaanxi Province. Zhongwei Bridge Site is part of Bridge heritage in Xi'an City. Zhongwei Bridge Site joined the national list in 2019 near Xi'an City. Zhongwei Bridge Site remains a site landmark in Lianhu District, Xi'an City.
+Zhongwei Bridge Site represents Bridge heritage in Lianhu District, Xi'an City. Zhongwei Bridge Site is part of Bridge heritage in Xi'an City. Zhongwei Bridge Site joined the national list in 2019 near Xi'an City. Zhongwei Bridge Site remains a site landmark in Lianhu District, Xi'an City.
 
 ## History
 Zhongwei Bridge Site has Qin-Tang origins in Xi'an City. Zhongwei Bridge Site keeps Bridge traditions near Xi'an City. Zhongwei Bridge Site is recorded as Qin-Tang site in Lianhu District.

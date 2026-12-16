@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Barra Slaughterhouse stands at 22.1855 N, 113.5300 E in Peninsula, Peninsula. Former Barra Slaughterhouse lies in Macau Special Administrative Region, within Peninsula and Peninsula. Former Barra Slaughterhouse is protected under the national register listing from 1992 near Peninsula. Records for Former Barra Slaughterhouse place it in Peninsula, Peninsula.
+Former Barra Slaughterhouse belongs to the Republic building group of Peninsula. Former Barra Slaughterhouse lies in Macau Special Administrative Region, within Peninsula and Peninsula. Former Barra Slaughterhouse is protected under the national register listing from 1992 near Peninsula. Records for Former Barra Slaughterhouse place it in Peninsula, Peninsula.
 
 ## History
 Records in Peninsula document Former Barra Slaughterhouse and Peninsula history. Former Barra Slaughterhouse keeps Residence traditions near Peninsula. Former Barra Slaughterhouse reflects Republic building practice in Peninsula.
 
 ## Architecture
-At 22.1855 N, 113.5300 E, Former Barra Slaughterhouse shows building form. Former Barra Slaughterhouse sits in Peninsula with Residence features. Former Barra Slaughterhouse and Peninsula heritage groups share Residence links.
+Former Barra Slaughterhouse shows Republic building form in Peninsula. Former Barra Slaughterhouse sits in Peninsula with Residence features. Former Barra Slaughterhouse and Peninsula heritage groups share Residence links.
 
 ## Features
 Former Barra Slaughterhouse gives Peninsula a Republic reference within Peninsula. Study of Former Barra Slaughterhouse links Residence with Peninsula history.

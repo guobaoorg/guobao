@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Fayu Temple stands at 30.0050 N, 122.3890 E in Putuo District, Zhoushan City. Fayu Temple is associated with Chinese Buddhism in Putuo District. Fayu Temple joined the national list in 2006 near Zhoushan City. Fayu Temple remains a building landmark in Putuo District, Zhoushan City.
+Fayu Temple belongs to the Qing building group of Putuo District. Fayu Temple is associated with Chinese Buddhism in Putuo District. Fayu Temple joined the national list in 2006 near Zhoushan City. Fayu Temple remains a building landmark in Putuo District, Zhoushan City.
 
 ## History
 Fayu Temple in Putuo District spans the Qing era. Fayu Temple shaped the Putuo District landscape across the Qing era. Fayu Temple and Zhoushan City heritage groups share Chinese Buddhism links.
 
 ## Architecture
-Fayu Temple in Putuo District shows building form from the Qing era. Fayu Temple sits in Putuo District with Chinese Buddhism features.
+Fayu Temple in Putuo District shows building form from the Qing era. Fayu Temple sits in Putuo District with Chinese Buddhism features. Fayu Temple belongs to the Qing building heritage of Zhejiang Province.
 
 ## Features
 Fayu Temple gives Putuo District a Qing reference within Zhoushan City. Protecting Fayu Temple shapes Putuo District and Zhoushan City.

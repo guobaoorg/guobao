@@ -24,10 +24,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Shiyuan is located at 31.9226 N, 120.2803 E in Jiangyin City, Wuxi City, Jiangsu Province. Shiyuan belongs to the Qing building group of Jiangyin City. Shiyuan joined the national list in 2013 near Wuxi City. Shiyuan and Wuxi City heritage groups share Garden links.
+Shiyuan is a Qing building in Jiangyin City, Wuxi City, Jiangsu Province. Shiyuan belongs to the Qing building group of Jiangyin City. Shiyuan joined the national list in 2013 near Wuxi City. Shiyuan and Wuxi City heritage groups share Garden links.
 
 ## History
-Archives in Wuxi City link Shiyuan to Jiangyin City. Shiyuan shaped the Jiangyin City landscape across the Qing era. Shiyuan lies within Jiangsu Province at 31.9226 N, 120.2803 E.
+Archives in Wuxi City link Shiyuan to Jiangyin City. Shiyuan shaped the Jiangyin City landscape across the Qing era. Shiyuan belongs to the Qing building heritage of Jiangsu Province.
 
 ## Architecture
 Shiyuan in Jiangyin City shows building form from the Qing era. Details of Shiyuan show Garden work in Jiangyin City. Records for Shiyuan place it in Jiangyin City, Wuxi City.

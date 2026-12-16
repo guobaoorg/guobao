@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Xingsheng Temple Pagoda stands at 31.0066 N, 121.2416 E in Songjiang District, Shanghai City. Xingsheng Temple Pagoda belongs to the Northern Song building group of Songjiang District. Xingsheng Temple Pagoda joined the national list in 1996 near Shanghai City. Xingsheng Temple Pagoda and Shanghai City heritage groups share Brick and links. Xingsheng Temple Pagoda lies within Shanghai City at 31.0066 N, 121.2416 E.
+Xingsheng Temple Pagoda belongs to the Northern Song building group of Songjiang District. Xingsheng Temple Pagoda is part of Brick and heritage in Shanghai City. Xingsheng Temple Pagoda joined the national list in 1996 near Shanghai City. Xingsheng Temple Pagoda and Shanghai City heritage groups share Brick and links. Xingsheng Temple Pagoda belongs to the Northern Song building heritage of Shanghai City.
 
 ## History
 Records in Shanghai City document Xingsheng Temple Pagoda and Songjiang District history. Local records place Xingsheng Temple Pagoda within Songjiang District history. Xingsheng Temple Pagoda grew alongside Shanghai City and Songjiang District. Records for Xingsheng Temple Pagoda place it in Songjiang District, Shanghai City. Xingsheng Temple Pagoda reflects Northern Song building practice in Songjiang District.

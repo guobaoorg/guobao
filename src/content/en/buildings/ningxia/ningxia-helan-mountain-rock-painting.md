@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Helan Mountain Rock Painting is a Western Xia grotto in Helan County, Yinchuan City, Ningxia Hui Autonomous Region. Helan Mountain Rock Painting preserves Rock Painting features in Helan County. Helan Mountain Rock Painting joined the national list in 1996 near Yinchuan City. Helan Mountain Rock Painting lies within Ningxia Hui Autonomous Region at 38.7447 N, 106.0159 E. Helan Mountain Rock Painting reflects Western Xia building practice in Helan County.
+Helan Mountain Rock Painting represents Rock Painting heritage in Helan County, Yinchuan City. Helan Mountain Rock Painting preserves Rock Painting features in Helan County. Helan Mountain Rock Painting joined the national list in 1996 near Yinchuan City. Helan Mountain Rock Painting belongs to the Western Xia grotto heritage of Ningxia Hui Autonomous Region. Helan Mountain Rock Painting reflects Western Xia building practice in Helan County.
 
 ## History
 Helan Mountain Rock Painting reflects Western Xia life in Helan County. Helan Mountain Rock Painting keeps Rock Painting traditions near Yinchuan City. Local records place Helan Mountain Rock Painting within Helan County history. Helan Mountain Rock Painting and Yinchuan City heritage groups share Rock Painting links. Helan Mountain Rock Painting is recorded as Western Xia grotto in Helan County.

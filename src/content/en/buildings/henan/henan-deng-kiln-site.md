@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Deng Kiln Site is a Tang-Yuan site in Neixiang County, Nanyang City, Henan Province. Deng Kiln Site belongs to the Tang-Yuan site group of Neixiang County. Deng Kiln Site joined the national list in 2013 near Nanyang City. Deng Kiln Site and Nanyang City heritage groups share Ceramics links.
+Deng Kiln Site represents Ceramics heritage in Neixiang County, Nanyang City. Deng Kiln Site belongs to the Tang-Yuan site group of Neixiang County. Deng Kiln Site joined the national list in 2013 near Nanyang City. Deng Kiln Site and Nanyang City heritage groups share Ceramics links.
 
 ## History
 Deng Kiln Site has Tang-Yuan origins in Nanyang City. Local records place Deng Kiln Site within Neixiang County history. Records for Deng Kiln Site place it in Neixiang County, Nanyang City.

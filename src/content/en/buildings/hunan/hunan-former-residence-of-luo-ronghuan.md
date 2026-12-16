@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Residence of Luo Ronghuan stands at 27.0719 N, 113.1497 E in Hengdong County, Hengyang City. Former Residence of Luo Ronghuan belongs to the 1914 landmark group of Hengdong County. Former Residence of Luo Ronghuan joined the national list in 2013 near Hengyang City.
+Former Residence of Luo Ronghuan belongs to the 1914 landmark group of Hengdong County. Former Residence of Luo Ronghuan is part of Celebrity Former heritage in Hengyang City. Former Residence of Luo Ronghuan joined the national list in 2013 near Hengyang City.
 
 ## History
 Former Residence of Luo Ronghuan in Hengdong County spans the 1914 era. Former Residence of Luo Ronghuan keeps Celebrity Former traditions near Hengyang City.

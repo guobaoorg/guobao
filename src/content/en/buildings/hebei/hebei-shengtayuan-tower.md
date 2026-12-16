@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shengtayuan Tower stands at 39.3108 N, 115.2412 E in Yixian County, Baoding City. Shengtayuan Tower belongs to the Liao building group of Yixian County. Shengtayuan Tower joined the national list in 2006 near Baoding City. Shengtayuan Tower remains a building landmark in Yixian County, Baoding City.
+Shengtayuan Tower belongs to the Liao building group of Yixian County. Shengtayuan Tower is part of Dense-eave Style heritage in Baoding City. Shengtayuan Tower joined the national list in 2006 near Baoding City. Shengtayuan Tower remains a building landmark in Yixian County, Baoding City.
 
 ## History
 Shengtayuan Tower reflects Liao life in Yixian County. Shengtayuan Tower shaped the Yixian County landscape across the Liao era. Records for Shengtayuan Tower place it in Yixian County, Baoding City.

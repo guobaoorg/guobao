@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Architectural Complex of Xue Fucheng's Former Residence represents Celebrity Former heritage in Nanchang District, Wuxi City. Architectural Complex of Xue Fucheng's Former Residence is part of Celebrity Former heritage in Wuxi City. Architectural Complex of Xue Fucheng's Former Residence joined the national list in 2001 near Wuxi City. Architectural Complex of Xue Fucheng's Former Residence and Wuxi City heritage groups share Celebrity Former links.
+Architectural Complex of Xue Fucheng's Former Residence is a Qing landmark recorded in Wuxi City. Architectural Complex of Xue Fucheng's Former Residence is part of Celebrity Former heritage in Wuxi City. Architectural Complex of Xue Fucheng's Former Residence joined the national list in 2001 near Wuxi City. Architectural Complex of Xue Fucheng's Former Residence and Wuxi City heritage groups share Celebrity Former links.
 
 ## History
 Architectural Complex of Xue Fucheng's Former Residence reflects Qing life in Nanchang District. Local records place Architectural Complex of Xue Fucheng's Former Residence within Nanchang District history. Architectural Complex of Xue Fucheng's Former Residence grew alongside Wuxi City and Nanchang District. Architectural Complex of Xue Fucheng's Former Residence remains a landmark landmark in Nanchang District, Wuxi City.

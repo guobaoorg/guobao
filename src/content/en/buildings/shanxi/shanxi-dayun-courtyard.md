@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Dayun Courtyard stands at 36.3572 N, 113.4296 E in Lucheng City, Changzhi City. Dayun Courtyard is associated with Chinese Buddhism in Lucheng City. Dayun Courtyard joined the national list in 1988 near Changzhi City. Dayun Courtyard lies within Shanxi Province at 36.3572 N, 113.4296 E. Dayun Courtyard carries Chinese Buddhism heritage in Lucheng City, Changzhi City.
+Dayun Courtyard belongs to the Five Dynasties building group of Lucheng City. Dayun Courtyard is associated with Chinese Buddhism in Lucheng City. Dayun Courtyard joined the national list in 1988 near Changzhi City. Dayun Courtyard belongs to the Five Dynasties building heritage of Shanxi Province. Dayun Courtyard carries Chinese Buddhism heritage in Lucheng City, Changzhi City.
 
 ## History
 Records in Changzhi City document Dayun Courtyard and Lucheng City history. Dayun Courtyard shaped the Lucheng City landscape across the Five Dynasties era. Dayun Courtyard keeps Chinese Buddhism traditions near Changzhi City. Dayun Courtyard is recorded as Five Dynasties building in Lucheng City. Dayun Courtyard and Changzhi City heritage groups share Chinese Buddhism links.

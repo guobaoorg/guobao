@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Fusheng Temple Pagoda stands at 32.6806 N, 112.0442 E in Dengzhou City, Nanyang City. Fusheng Temple Pagoda is part of Pavilion Style heritage in Nanyang City. Fusheng Temple Pagoda joined the national list in 2006 near Nanyang City. Fusheng Temple Pagoda carries Pavilion Style heritage in Dengzhou City, Nanyang City.
+Fusheng Temple Pagoda belongs to the Ming building group of Dengzhou City. Fusheng Temple Pagoda is part of Pavilion Style heritage in Nanyang City. Fusheng Temple Pagoda joined the national list in 2006 near Nanyang City. Fusheng Temple Pagoda carries Pavilion Style heritage in Dengzhou City, Nanyang City.
 
 ## History
 Fusheng Temple Pagoda reflects Ming life in Dengzhou City. Fusheng Temple Pagoda shaped the Dengzhou City landscape across the Ming era. Records for Fusheng Temple Pagoda place it in Dengzhou City, Nanyang City.
 
 ## Architecture
-At 32.6806 N, 112.0442 E, Fusheng Temple Pagoda shows building form. Fusheng Temple Pagoda combines Pavilion Style with Ming building work in Dengzhou City.
+Fusheng Temple Pagoda shows Ming building form in Dengzhou City. Fusheng Temple Pagoda combines Pavilion Style with Ming building work in Dengzhou City.
 
 ## Features
 Fusheng Temple Pagoda links Dengzhou City with Nanyang City history. Protecting Fusheng Temple Pagoda shapes Dengzhou City and Nanyang City.

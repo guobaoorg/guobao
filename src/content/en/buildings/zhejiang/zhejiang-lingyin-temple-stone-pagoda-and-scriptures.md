@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Lingyin Temple Stone Pagoda and Scriptures represents Chinese Buddhism heritage in Xihu District, Hangzhou City. Lingyin Temple Stone Pagoda and Scriptures belongs to the Northern-Five building group of Xihu District. Lingyin Temple Stone Pagoda and Scriptures joined the national list in 2013 near Hangzhou City. Lingyin Temple Stone Pagoda and Scriptures remains a building landmark in Xihu District, Hangzhou City.
+Lingyin Temple Stone Pagoda and Scriptures is a Northern-Five building recorded in Hangzhou City. Lingyin Temple Stone Pagoda and Scriptures belongs to the Northern-Five building group of Xihu District. Lingyin Temple Stone Pagoda and Scriptures joined the national list in 2013 near Hangzhou City. Lingyin Temple Stone Pagoda and Scriptures remains a building landmark in Xihu District, Hangzhou City.
 
 ## History
 Records in Hangzhou City document Lingyin Temple Stone Pagoda and Scriptures and Xihu District history. Lingyin Temple Stone Pagoda and Scriptures and Hangzhou City heritage groups share Chinese Buddhism links.
 
 ## Architecture
-At 30.2422 N, 120.0977 E, Lingyin Temple Stone Pagoda and Scriptures shows building form. Records for Lingyin Temple Stone Pagoda and Scriptures place it in Xihu District, Hangzhou City.
+Lingyin Temple Stone Pagoda and Scriptures shows Northern-Five building form in Xihu District. Records for Lingyin Temple Stone Pagoda and Scriptures place it in Xihu District, Hangzhou City.
 
 ## Features
 Lingyin Temple Stone Pagoda and Scriptures links Xihu District with Hangzhou City history.

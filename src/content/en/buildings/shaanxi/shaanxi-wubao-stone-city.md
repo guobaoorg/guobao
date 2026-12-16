@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wubao Stone City stands at 37.5885 N, 110.6796 E in Wubao County, Yulin City. Wubao Stone City preserves Ancient City features in Wubao County. Wubao Stone City joined the national list in 2006 near Yulin City. Records for Wubao Stone City place it in Wubao County, Yulin City.
+Wubao Stone City belongs to the Ming-Qing building group of Wubao County. Wubao Stone City preserves Ancient City features in Wubao County. Wubao Stone City joined the national list in 2006 near Yulin City. Records for Wubao Stone City place it in Wubao County, Yulin City.
 
 ## History
 Wubao Stone City reflects Ming-Qing life in Wubao County. Wubao Stone City grew alongside Yulin City and Wubao County. Wubao Stone City is recorded as Ming-Qing building in Wubao County.

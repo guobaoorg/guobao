@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Site of the Second National Congress of the CPC is a 1922 landmark in Huangpu District, Shanghai City, Shanghai City. Site of the Second National Congress of the CPC is part of Red Tourism heritage in Shanghai City. Site of the Second National Congress of the CPC joined the national list in 2013 near Shanghai City. Site of the Second National Congress of the CPC remains a landmark landmark in Huangpu District, Shanghai City.
+Site of the Second National Congress of the CPC represents Red Tourism heritage in Huangpu District, Shanghai City. Site of the Second National Congress of the CPC is part of Red Tourism heritage in Shanghai City. Site of the Second National Congress of the CPC joined the national list in 2013 near Shanghai City. Site of the Second National Congress of the CPC remains a landmark landmark in Huangpu District, Shanghai City.
 
 ## History
 Site of the Second National Congress of the CPC has 1922 origins in Shanghai City.
 
 ## Architecture
-At 31.2221 N, 121.4707 E, Site of the Second National Congress of the CPC shows landmark form.
+Site of the Second National Congress of the CPC shows 1922 landmark form in Huangpu District.
 
 ## Features
 Site of the Second National Congress of the CPC links Huangpu District with Shanghai City history.

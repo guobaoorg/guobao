@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-55 Calcada da Vitoria represents Architectural Art heritage in Peninsula, Peninsula. 55 Calcada da Vitoria belongs to the Republic building group of Peninsula. 55 Calcada da Vitoria is protected under the national register listing from 1992 near Peninsula. 55 Calcada da Vitoria is recorded as Republic building in Peninsula.
+55 Calcada da Vitoria is a Republic building recorded in Peninsula. 55 Calcada da Vitoria belongs to the Republic building group of Peninsula. 55 Calcada da Vitoria is protected under the national register listing from 1992 near Peninsula. 55 Calcada da Vitoria is recorded as Republic building in Peninsula.
 
 ## History
 55 Calcada da Vitoria in Peninsula spans the Republic era. Local records place 55 Calcada da Vitoria within Peninsula history. Records for 55 Calcada da Vitoria place it in Peninsula, Peninsula.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wushi Mountain and Yushan Cliff Carvings and Statues stands at 26.0812 N, 119.3034 E in Gulou District, Fuzhou City. Wushi Mountain and Yushan Cliff Carvings and Statues is part of Cliff Inscriptions heritage in Fuzhou City. Wushi Mountain and Yushan Cliff Carvings and Statues joined the national list in 2013 near Fuzhou City. Wushi Mountain and Yushan Cliff Carvings and Statues carries Cliff Inscriptions heritage in Gulou District, Fuzhou City.
+Wushi Mountain and Yushan Cliff Carvings and Statues belongs to the Tang-PRC grotto group of Gulou District. Wushi Mountain and Yushan Cliff Carvings and Statues is part of Cliff Inscriptions heritage in Fuzhou City. Wushi Mountain and Yushan Cliff Carvings and Statues joined the national list in 2013 near Fuzhou City. Wushi Mountain and Yushan Cliff Carvings and Statues carries Cliff Inscriptions heritage in Gulou District, Fuzhou City.
 
 ## History
 Archives in Fuzhou City link Wushi Mountain and Yushan Cliff Carvings and Statues to Gulou District.

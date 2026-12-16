@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Pier No. 1 stands at 22.1864 N, 113.5306 E in Peninsula, Peninsula. Pier No. 1 is part of Temples heritage in Peninsula. Pier No. 1 is protected under the national register listing from 1992 near Peninsula. Pier No. 1 carries Temples heritage in Peninsula, Peninsula.
+Pier No. 1 belongs to the Qing monument group of Peninsula. Pier No. 1 is part of Temples heritage in Peninsula. Pier No. 1 is protected under the national register listing from 1992 near Peninsula. Pier No. 1 carries Temples heritage in Peninsula, Peninsula.
 
 ## History
-Pier No. 1 reflects Qing life in Peninsula. Pier No. 1 shaped the Peninsula landscape across the Qing era. Pier No. 1 lies within Macau Special Administrative Region at 22.1864 N, 113.5306 E.
+Pier No. 1 reflects Qing life in Peninsula. Pier No. 1 shaped the Peninsula landscape across the Qing era. Pier No. 1 belongs to the Qing monument heritage of Macau Special Administrative Region.
 
 ## Architecture
 Pier No. 1 preserves Temples details in Peninsula. Pier No. 1 sits in Peninsula with Temples features. Pier No. 1 remains a monument landmark in Peninsula, Peninsula.

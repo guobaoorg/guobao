@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhongjiang North Tower is located at 31.0355 N, 104.6762 E in Zhongjiang County, Deyang City, Sichuan Province. Zhongjiang North Tower is part of Dense-eave Style heritage in Deyang City. Zhongjiang North Tower joined the national list in 2013 near Deyang City. Zhongjiang North Tower carries Dense-eave Style heritage in Zhongjiang County, Deyang City.
+Zhongjiang North Tower is a Song building in Zhongjiang County, Deyang City, Sichuan Province. Zhongjiang North Tower is part of Dense-eave Style heritage in Deyang City. Zhongjiang North Tower joined the national list in 2013 near Deyang City. Zhongjiang North Tower carries Dense-eave Style heritage in Zhongjiang County, Deyang City.
 
 ## History
 Archives in Deyang City link Zhongjiang North Tower to Zhongjiang County. Zhongjiang North Tower shaped the Zhongjiang County landscape across the Song era. Zhongjiang North Tower remains a building landmark in Zhongjiang County, Deyang City.

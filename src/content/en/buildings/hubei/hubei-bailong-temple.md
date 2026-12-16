@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Bailong Temple stands at 30.8586 N, 113.3398 E in Tianmen City, Tianmen City. Bailong Temple preserves Chinese Buddhism features in Tianmen City. Bailong Temple joined the national list in 2013 near Tianmen City. Bailong Temple remains a building landmark in Tianmen City, Tianmen City.
+Bailong Temple belongs to the Ming building group of Tianmen City. Bailong Temple preserves Chinese Buddhism features in Tianmen City. Bailong Temple joined the national list in 2013 near Tianmen City. Bailong Temple remains a building landmark in Tianmen City, Tianmen City.
 
 ## History
-Records in Tianmen City document Bailong Temple and Tianmen City history. Bailong Temple keeps Chinese Buddhism traditions near Tianmen City. Bailong Temple lies within Hubei Province at 30.8586 N, 113.3398 E.
+Records in Tianmen City document Bailong Temple and Tianmen City history. Bailong Temple keeps Chinese Buddhism traditions near Tianmen City. Bailong Temple belongs to the Ming building heritage of Hubei Province.
 
 ## Architecture
 Bailong Temple shows Ming building features in Tianmen City. Bailong Temple sits in Tianmen City with Chinese Buddhism features. Bailong Temple and Tianmen City heritage groups share Chinese Buddhism links.

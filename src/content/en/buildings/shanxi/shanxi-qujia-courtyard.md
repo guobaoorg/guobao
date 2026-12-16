@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Qujia Courtyard is located at 37.3566 N, 112.3210 E in Qixian County, Jinzhong City, Shanxi Province. Qujia Courtyard is part of Stone Carving heritage in Jinzhong City. Qujia Courtyard joined the national list in 2006 near Jinzhong City. Qujia Courtyard reflects Qing building practice in Qixian County.
+Qujia Courtyard is a Qing building in Qixian County, Jinzhong City, Shanxi Province. Qujia Courtyard is part of Stone Carving heritage in Jinzhong City. Qujia Courtyard joined the national list in 2006 near Jinzhong City. Qujia Courtyard reflects Qing building practice in Qixian County.
 
 ## History
-Archives in Jinzhong City link Qujia Courtyard to Qixian County. Local records place Qujia Courtyard within Qixian County history. Qujia Courtyard lies within Shanxi Province at 37.3566 N, 112.3210 E.
+Archives in Jinzhong City link Qujia Courtyard to Qixian County. Local records place Qujia Courtyard within Qixian County history. Qujia Courtyard belongs to the Qing building heritage of Shanxi Province.
 
 ## Architecture
-Qujia Courtyard in Qixian County shows building form from the Qing era. Details of Qujia Courtyard show Stone Carving work in Qixian County.
+Qujia Courtyard in Qixian County shows building form from the Qing era. Details of Qujia Courtyard show Stone Carving work in Qixian County. Qujia Courtyard and Jinzhong City heritage groups share Stone Carving links.
 
 ## Features
 Qujia Courtyard gives Qixian County a Qing reference within Jinzhong City. Protecting Qujia Courtyard shapes Qixian County and Jinzhong City.

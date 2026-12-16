@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Lingyan Temple Cliffs is located at 33.2997 N, 106.1420 E in Lueyang County, Hanzhong City, Shaanxi Province. Lingyan Temple Cliffs is associated with Cliff Inscriptions in Lueyang County. Lingyan Temple Cliffs joined the national list in 2006 near Hanzhong City. Lingyan Temple Cliffs and Hanzhong City heritage groups share Cliff Inscriptions links.
+Lingyan Temple Cliffs is a Republic grotto in Lueyang County, Hanzhong City, Shaanxi Province. Lingyan Temple Cliffs is associated with Cliff Inscriptions in Lueyang County. Lingyan Temple Cliffs joined the national list in 2006 near Hanzhong City. Lingyan Temple Cliffs and Hanzhong City heritage groups share Cliff Inscriptions links.
 
 ## History
 Archives in Hanzhong City link Lingyan Temple Cliffs to Lueyang County. Lingyan Temple Cliffs keeps Cliff Inscriptions traditions near Hanzhong City. Lingyan Temple Cliffs remains a grotto landmark in Lueyang County, Hanzhong City.

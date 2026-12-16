@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Shi'er Liancheng represents Military heritage in Changge City, Xuchang City. Shi'er Liancheng lies in Henan Province, within Xuchang City and Changge City. Shi'er Liancheng joined the national list in 2013 near Xuchang City. Records for Shi'er Liancheng place it in Changge City, Xuchang City.
+Shi'er Liancheng is a Eastern Zhou site recorded in Xuchang City. Shi'er Liancheng lies in Henan Province, within Xuchang City and Changge City. Shi'er Liancheng joined the national list in 2013 near Xuchang City. Records for Shi'er Liancheng place it in Changge City, Xuchang City.
 
 ## History
-Shi'er Liancheng has Eastern Zhou origins in Xuchang City. Local records place Shi'er Liancheng within Changge City history. Shi'er Liancheng lies within Henan Province at 34.1956 N, 113.8139 E.
+Shi'er Liancheng has Eastern Zhou origins in Xuchang City. Local records place Shi'er Liancheng within Changge City history. Shi'er Liancheng belongs to the Eastern Zhou site heritage of Henan Province.
 
 ## Architecture
 Shi'er Liancheng preserves Military details in Xuchang City. Shi'er Liancheng combines Military with Eastern Zhou site work in Changge City. Shi'er Liancheng is recorded as Eastern Zhou site in Changge City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yin Wan Tomb in Han Dynasty represents Bamboo and heritage in Donghai County, Lianyungang City. Yin Wan Tomb in Han Dynasty is part of Bamboo and heritage in Lianyungang City. Yin Wan Tomb in Han Dynasty joined the national list in 2013 near Lianyungang City. Yin Wan Tomb in Han Dynasty lies within Jiangsu Province at 34.5434 N, 118.7474 E.
+Yin Wan Tomb in Han Dynasty is a Han tomb recorded in Lianyungang City. Yin Wan Tomb in Han Dynasty is part of Bamboo and heritage in Lianyungang City. Yin Wan Tomb in Han Dynasty joined the national list in 2013 near Lianyungang City. Yin Wan Tomb in Han Dynasty belongs to the Han tomb heritage of Jiangsu Province.
 
 ## History
 Yin Wan Tomb in Han Dynasty reflects Han life in Donghai County. Local records place Yin Wan Tomb in Han Dynasty within Donghai County history. Yin Wan Tomb in Han Dynasty and Lianyungang City heritage groups share Bamboo and links.

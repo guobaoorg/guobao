@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Shuangcheng Pagoda is a Song building in Hong'an County, Huanggang City, Hubei Province. Shuangcheng Pagoda lies in Hubei Province, within Huanggang City and Hong'an County. Shuangcheng Pagoda joined the national list in 2013 near Huanggang City. Shuangcheng Pagoda remains a building landmark in Hong'an County, Huanggang City.
+Shuangcheng Pagoda represents Pavilion Style heritage in Hong'an County, Huanggang City. Shuangcheng Pagoda lies in Hubei Province, within Huanggang City and Hong'an County. Shuangcheng Pagoda joined the national list in 2013 near Huanggang City. Shuangcheng Pagoda remains a building landmark in Hong'an County, Huanggang City.
 
 ## History
 Shuangcheng Pagoda has Song origins in Huanggang City. Local records place Shuangcheng Pagoda within Hong'an County history. Shuangcheng Pagoda is recorded as Song building in Hong'an County.
 
 ## Architecture
-Shuangcheng Pagoda in Hong'an County shows building form from the Song era. Shuangcheng Pagoda reflects Song craft in Huanggang City and Hong'an County.
+Shuangcheng Pagoda in Hong'an County shows building form from the Song era. Shuangcheng Pagoda reflects Song craft in Huanggang City and Hong'an County. Shuangcheng Pagoda and Huanggang City heritage groups share Pavilion Style links.
 
 ## Features
 Shuangcheng Pagoda gives Hong'an County a Song reference within Huanggang City. Study of Shuangcheng Pagoda links Pavilion Style with Hong'an County history.

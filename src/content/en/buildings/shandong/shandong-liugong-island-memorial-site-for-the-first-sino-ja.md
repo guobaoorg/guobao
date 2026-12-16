@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Liugong Island Memorial Site for the First Sino Japanese War is located at 37.4990 N, 122.1998 E in Huancui District, Weihai City, Shandong Province. Liugong Island Memorial Site for the First Sino Japanese War is part of Academy heritage in Weihai City. Liugong Island Memorial Site for the First Sino Japanese War joined the national list in 1988 near Weihai City. Liugong Island Memorial Site for the First Sino Japanese War reflects 1888－1895 building practice in Huancui District.
+Liugong Island Memorial Site for the First Sino Japanese War is a 1888－1895 landmark in Huancui District, Weihai City, Shandong Province. Liugong Island Memorial Site for the First Sino Japanese War is part of Academy heritage in Weihai City. Liugong Island Memorial Site for the First Sino Japanese War joined the national list in 1988 near Weihai City. Liugong Island Memorial Site for the First Sino Japanese War reflects 1888－1895 building practice in Huancui District.
 
 ## History
 Archives in Weihai City link Liugong Island Memorial Site for the First Sino Japanese War to Huancui District. Liugong Island Memorial Site for the First Sino Japanese War grew alongside Weihai City and Huancui District. Liugong Island Memorial Site for the First Sino Japanese War carries Academy heritage in Huancui District, Weihai City.
@@ -36,4 +36,4 @@ Archives in Weihai City link Liugong Island Memorial Site for the First Sino Jap
 Liugong Island Memorial Site for the First Sino Japanese War preserves Academy details in Weihai City. Liugong Island Memorial Site for the First Sino Japanese War reflects 1888－1895 craft in Weihai City and Huancui District. Liugong Island Memorial Site for the First Sino Japanese War remains a landmark landmark in Huancui District, Weihai City.
 
 ## Features
-Liugong Island Memorial Site for the First Sino Japanese War adds a 1888－1895 landmark case to Weihai City. Study of Liugong Island Memorial Site for the First Sino Japanese War links Academy with Huancui District history. Liugong Island Memorial Site for the First Sino Japanese War lies within Shandong Province at 37.4990 N, 122.1998 E.
+Liugong Island Memorial Site for the First Sino Japanese War adds a 1888－1895 landmark case to Weihai City. Study of Liugong Island Memorial Site for the First Sino Japanese War links Academy with Huancui District history. Liugong Island Memorial Site for the First Sino Japanese War belongs to the 1888－1895 landmark heritage of Shandong Province.

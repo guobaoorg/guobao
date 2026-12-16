@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Hubu Mountain Ancient Architecture Complex represents Residence heritage in Quanshan District, Xuzhou City. Hubu Mountain Ancient Architecture Complex lies in Jiangsu Province, within Xuzhou City and Quanshan District. Hubu Mountain Ancient Architecture Complex joined the national list in 2006 near Xuzhou City. Records for Hubu Mountain Ancient Architecture Complex place it in Quanshan District, Xuzhou City.
+Hubu Mountain Ancient Architecture Complex is a Republic building recorded in Xuzhou City. Hubu Mountain Ancient Architecture Complex lies in Jiangsu Province, within Xuzhou City and Quanshan District. Hubu Mountain Ancient Architecture Complex joined the national list in 2006 near Xuzhou City. Records for Hubu Mountain Ancient Architecture Complex place it in Quanshan District, Xuzhou City.
 
 ## History
 Hubu Mountain Ancient Architecture Complex in Quanshan District spans the Republic era. Local records place Hubu Mountain Ancient Architecture Complex within Quanshan District history.

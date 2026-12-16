@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Stone Scripture Wall of Heri Temple and Heri Temple is a Qing grotto in Zeku County, Huangnan Tibetan Autonomous Prefecture, Qinghai Province. Stone Scripture Wall of Heri Temple and Heri Temple is part of Industrial Heritage heritage in Huangnan Tibetan Autonomous Prefecture. Stone Scripture Wall of Heri Temple and Heri Temple joined the national list in 2013 near Huangnan Tibetan Autonomous Prefecture. Stone Scripture Wall of Heri Temple and Heri Temple carries Industrial Heritage heritage in Zeku County, Huangnan Tibetan Autonomous Prefecture.
+Stone Scripture Wall of Heri Temple and Heri Temple represents Industrial Heritage heritage in Zeku County, Huangnan Tibetan Autonomous Prefecture. Stone Scripture Wall of Heri Temple and Heri Temple is part of Industrial Heritage heritage in Huangnan Tibetan Autonomous Prefecture. Stone Scripture Wall of Heri Temple and Heri Temple joined the national list in 2013 near Huangnan Tibetan Autonomous Prefecture. Stone Scripture Wall of Heri Temple and Heri Temple carries Industrial Heritage heritage in Zeku County, Huangnan Tibetan Autonomous Prefecture.
 
 ## History
 Records in Huangnan Tibetan Autonomous Prefecture document Stone Scripture Wall of Heri Temple and Heri Temple and Zeku County history.

@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Yuergun Military Reclamation represents Red Tourism heritage in Alar City, Alar City. Former Site of Yuergun Military Reclamation belongs to the 1973 landmark group of Alar City. Former Site of Yuergun Military Reclamation joined the national list in 2019 near Alar City. Former Site of Yuergun Military Reclamation is recorded as 1973 landmark in Alar City.
+Former Site of Yuergun Military Reclamation is a 1973 landmark recorded in Alar City. Former Site of Yuergun Military Reclamation belongs to the 1973 landmark group of Alar City. Former Site of Yuergun Military Reclamation joined the national list in 2019 near Alar City. Former Site of Yuergun Military Reclamation is recorded as 1973 landmark in Alar City.
 
 ## History
 Former Site of Yuergun Military Reclamation reflects 1973 life in Alar City. Former Site of Yuergun Military Reclamation grew alongside Alar City and Alar City. Former Site of Yuergun Military Reclamation and Alar City heritage groups share Red Tourism links.
 
 ## Architecture
-At 40.5413 N, 81.2831 E, Former Site of Yuergun Military Reclamation shows landmark form.
+Former Site of Yuergun Military Reclamation shows 1973 landmark form in Alar City.
 
 ## Features
 Former Site of Yuergun Military Reclamation connects Red Tourism practice with Alar City.

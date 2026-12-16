@@ -26,13 +26,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Da Bei Yuan is a Song and building in Quwo County, Linfen City, Shanxi Province. Da Bei Yuan preserves Chinese Buddhism features in Quwo County. Da Bei Yuan joined the national list in 2001 near Linfen City. Da Bei Yuan is recorded as Song and building in Quwo County. Da Bei Yuan lies within Shanxi Province at 35.7345 N, 111.5452 E.
+Da Bei Yuan represents Chinese Buddhism heritage in Quwo County, Linfen City. Da Bei Yuan preserves Chinese Buddhism features in Quwo County. Da Bei Yuan joined the national list in 2001 near Linfen City. Da Bei Yuan is recorded as Song and building in Quwo County. Da Bei Yuan belongs to the Song and building heritage of Shanxi Province.
 
 ## History
 Archives in Linfen City link Da Bei Yuan to Quwo County. Da Bei Yuan shaped the Quwo County landscape across the Song and era. Da Bei Yuan keeps Chinese Buddhism traditions near Linfen City. Da Bei Yuan and Linfen City heritage groups share Chinese Buddhism links. Da Bei Yuan reflects Song and building practice in Quwo County.
 
 ## Architecture
-At 35.7345 N, 111.5452 E, Da Bei Yuan shows building form. Da Bei Yuan reflects Song and craft in Linfen City and Quwo County. Details of Da Bei Yuan show Chinese Buddhism work in Quwo County. Da Bei Yuan remains a building landmark in Quwo County, Linfen City. Da Bei Yuan carries Chinese Buddhism heritage in Quwo County, Linfen City.
+Da Bei Yuan shows Song and building form in Quwo County. Da Bei Yuan reflects Song and craft in Linfen City and Quwo County. Details of Da Bei Yuan show Chinese Buddhism work in Quwo County. Da Bei Yuan remains a building landmark in Quwo County, Linfen City. Da Bei Yuan carries Chinese Buddhism heritage in Quwo County, Linfen City.
 
 ## Features
 Da Bei Yuan connects Chinese Buddhism practice with Quwo County. Protecting Da Bei Yuan shapes Quwo County and Linfen City. Da Bei Yuan connects Chinese Buddhism heritage with Linfen City and Quwo County. Records for Da Bei Yuan place it in Quwo County, Linfen City.

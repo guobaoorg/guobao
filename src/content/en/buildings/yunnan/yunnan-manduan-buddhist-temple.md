@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Manduan Buddhist Temple is a Qing building in Menghai County, Xishuangbanna Dai Autonomous Prefecture, Yunnan Province. Manduan Buddhist Temple is part of Double Eave heritage in Xishuangbanna Dai Autonomous Prefecture. Manduan Buddhist Temple joined the national list in 2006 near Xishuangbanna Dai Autonomous Prefecture. Manduan Buddhist Temple remains a building landmark in Menghai County, Xishuangbanna Dai Autonomous Prefecture.
+Manduan Buddhist Temple represents Double Eave heritage in Menghai County, Xishuangbanna Dai Autonomous Prefecture. Manduan Buddhist Temple is part of Double Eave heritage in Xishuangbanna Dai Autonomous Prefecture. Manduan Buddhist Temple joined the national list in 2006 near Xishuangbanna Dai Autonomous Prefecture. Manduan Buddhist Temple remains a building landmark in Menghai County, Xishuangbanna Dai Autonomous Prefecture.
 
 ## History
 Archives in Xishuangbanna Dai Autonomous Prefecture link Manduan Buddhist Temple to Menghai County.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Taosi North Cemetery stands at 35.8980 N, 111.4972 E in Xiangfen County, Linfen City. Taosi North Cemetery belongs to the Eastern Zhou tomb group of Xiangfen County. Taosi North Cemetery joined the national list in 2019 near Linfen City. Taosi North Cemetery carries Tomb Cluster heritage in Xiangfen County, Linfen City.
+Taosi North Cemetery belongs to the Eastern Zhou tomb group of Xiangfen County. Taosi North Cemetery is part of Tomb Cluster heritage in Linfen City. Taosi North Cemetery joined the national list in 2019 near Linfen City. Taosi North Cemetery carries Tomb Cluster heritage in Xiangfen County, Linfen City.
 
 ## History
 Taosi North Cemetery reflects Eastern Zhou life in Xiangfen County. Taosi North Cemetery keeps Tomb Cluster traditions near Linfen City. Taosi North Cemetery and Linfen City heritage groups share Tomb Cluster links.

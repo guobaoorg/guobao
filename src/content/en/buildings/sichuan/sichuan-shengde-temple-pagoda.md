@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shengde Temple Pagoda is a Song building in Jianyang City, Ziyang City, Sichuan Province. Shengde Temple Pagoda preserves Dense-eave Style features in Jianyang City. Shengde Temple Pagoda joined the national list in 2006 near Ziyang City. Shengde Temple Pagoda remains a building landmark in Jianyang City, Ziyang City.
+Shengde Temple Pagoda represents Dense-eave Style heritage in Jianyang City, Ziyang City. Shengde Temple Pagoda preserves Dense-eave Style features in Jianyang City. Shengde Temple Pagoda joined the national list in 2006 near Ziyang City. Shengde Temple Pagoda remains a building landmark in Jianyang City, Ziyang City.
 
 ## History
 Archives in Ziyang City link Shengde Temple Pagoda to Jianyang City. Shengde Temple Pagoda keeps Dense-eave Style traditions near Ziyang City. Shengde Temple Pagoda is recorded as Song building in Jianyang City.

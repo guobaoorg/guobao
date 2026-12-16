@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Ding's Former Residence is located at 37.6509 N, 120.5240 E in Longkou City, Yantai City, Shandong Province. Ding's Former Residence is part of Residence heritage in Yantai City. Ding's Former Residence joined the national list in 1996 near Yantai City. Ding's Former Residence remains a building landmark in Longkou City, Yantai City. Ding's Former Residence lies within Shandong Province at 37.6509 N, 120.5240 E.
+Ding's Former Residence is a Qing building in Longkou City, Yantai City, Shandong Province. Ding's Former Residence is part of Residence heritage in Yantai City. Ding's Former Residence joined the national list in 1996 near Yantai City. Ding's Former Residence remains a building landmark in Longkou City, Yantai City. Ding's Former Residence belongs to the Qing building heritage of Shandong Province.
 
 ## History
 Archives in Yantai City link Ding's Former Residence to Longkou City. Local records place Ding's Former Residence within Longkou City history. Ding's Former Residence grew alongside Yantai City and Longkou City. Ding's Former Residence shaped the Longkou City landscape across the Qing era. Ding's Former Residence reflects Qing building practice in Longkou City. Ding's Former Residence is recorded as Qing building in Longkou City.

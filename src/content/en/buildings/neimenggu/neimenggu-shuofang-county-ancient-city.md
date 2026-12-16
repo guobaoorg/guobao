@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Shuofang County Ancient City represents Rammed Earth heritage in Dengkou County, Bayannur City. Shuofang County Ancient City is part of Rammed Earth heritage in Bayannur City. Shuofang County Ancient City joined the national list in 2006 near Bayannur City. Shuofang County Ancient City and Bayannur City heritage groups share Rammed Earth links.
+Shuofang County Ancient City is a Han site recorded in Bayannur City. Shuofang County Ancient City is part of Rammed Earth heritage in Bayannur City. Shuofang County Ancient City joined the national list in 2006 near Bayannur City. Shuofang County Ancient City and Bayannur City heritage groups share Rammed Earth links.
 
 ## History
 Shuofang County Ancient City has Han origins in Bayannur City. Local records place Shuofang County Ancient City within Dengkou County history.
 
 ## Architecture
-At 40.5479 N, 106.6889 E, Shuofang County Ancient City shows site form. Shuofang County Ancient City reflects Han craft in Bayannur City and Dengkou County.
+Shuofang County Ancient City shows Han site form in Dengkou County. Shuofang County Ancient City reflects Han craft in Bayannur City and Dengkou County.
 
 ## Features
 Shuofang County Ancient City connects Rammed Earth practice with Dengkou County. Study of Shuofang County Ancient City links Rammed Earth with Dengkou County history.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yan Jing and Li Family Courtyard represents Residence heritage in Linyi County, Yuncheng City. Yan Jing and Li Family Courtyard is associated with Residence in Linyi County. Yan Jing and Li Family Courtyard joined the national list in 2013 near Yuncheng City. Records for Yan Jing and Li Family Courtyard place it in Linyi County, Yuncheng City.
+Yan Jing and Li Family Courtyard is a Republic building recorded in Yuncheng City. Yan Jing and Li Family Courtyard is associated with Residence in Linyi County. Yan Jing and Li Family Courtyard joined the national list in 2013 near Yuncheng City. Records for Yan Jing and Li Family Courtyard place it in Linyi County, Yuncheng City.
 
 ## History
 Yan Jing and Li Family Courtyard in Linyi County spans the Republic era. Yan Jing and Li Family Courtyard is recorded as Republic building in Linyi County.

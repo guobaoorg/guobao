@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Architecture of Zhixi Ancestral Temple represents Wood Carving heritage in Liancheng County, Longyan City. Architecture of Zhixi Ancestral Temple is associated with Wood Carving in Liancheng County. Architecture of Zhixi Ancestral Temple joined the national list in 2019 near Longyan City. Records for Architecture of Zhixi Ancestral Temple place it in Liancheng County, Longyan City.
+Architecture of Zhixi Ancestral Temple is a Qing building recorded in Longyan City. Architecture of Zhixi Ancestral Temple is associated with Wood Carving in Liancheng County. Architecture of Zhixi Ancestral Temple joined the national list in 2019 near Longyan City. Records for Architecture of Zhixi Ancestral Temple place it in Liancheng County, Longyan City.
 
 ## History
 Archives in Longyan City link Architecture of Zhixi Ancestral Temple to Liancheng County.

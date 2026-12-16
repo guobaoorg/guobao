@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Former Site of Longgang Revolutionary represents Revolutionary Site heritage in Yangxin County, Huangshi City. Former Site of Longgang Revolutionary belongs to the Historic landmark group of Yangxin County. Former Site of Longgang Revolutionary joined the national list in 2001 near Huangshi City. Former Site of Longgang Revolutionary lies within Hubei Province at 29.8248 N, 115.1285 E. Records for Former Site of Longgang Revolutionary place it in Yangxin County, Huangshi City.
+Former Site of Longgang Revolutionary is a Historic landmark recorded in Huangshi City. Former Site of Longgang Revolutionary belongs to the Historic landmark group of Yangxin County. Former Site of Longgang Revolutionary joined the national list in 2001 near Huangshi City. Former Site of Longgang Revolutionary belongs to the Historic landmark heritage of Hubei Province. Records for Former Site of Longgang Revolutionary place it in Yangxin County, Huangshi City.
 
 ## History
 Former Site of Longgang Revolutionary has Historic origins in Huangshi City. Former Site of Longgang Revolutionary shaped the Yangxin County landscape across the Historic era. Former Site of Longgang Revolutionary keeps Revolutionary Site traditions near Huangshi City. Former Site of Longgang Revolutionary is recorded as Historic landmark in Yangxin County. Former Site of Longgang Revolutionary remains a landmark landmark in Yangxin County, Huangshi City.

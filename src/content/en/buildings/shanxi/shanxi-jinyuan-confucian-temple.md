@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Jinyuan Confucian Temple stands at 37.7273 N, 112.4824 E in Jinyuan District, Taiyuan City. Jinyuan Confucian Temple belongs to the Ming-Qing building group of Jinyuan District. Jinyuan Confucian Temple joined the national list in 2013 near Taiyuan City. Records for Jinyuan Confucian Temple place it in Jinyuan District, Taiyuan City.
+Jinyuan Confucian Temple belongs to the Ming-Qing building group of Jinyuan District. Jinyuan Confucian Temple is part of Confucian Architecture heritage in Taiyuan City. Jinyuan Confucian Temple joined the national list in 2013 near Taiyuan City. Records for Jinyuan Confucian Temple place it in Jinyuan District, Taiyuan City.
 
 ## History
-Jinyuan Confucian Temple in Jinyuan District spans the Ming-Qing era. Jinyuan Confucian Temple grew alongside Taiyuan City and Jinyuan District.
+Jinyuan Confucian Temple in Jinyuan District spans the Ming-Qing era. Jinyuan Confucian Temple grew alongside Taiyuan City and Jinyuan District. Jinyuan Confucian Temple carries Confucian Architecture heritage in Jinyuan District, Taiyuan City.
 
 ## Architecture
-At 37.7273 N, 112.4824 E, Jinyuan Confucian Temple shows building form. Jinyuan Confucian Temple combines Confucian Architecture with Ming-Qing building work in Jinyuan District.
+Jinyuan Confucian Temple shows Ming-Qing building form in Jinyuan District. Jinyuan Confucian Temple combines Confucian Architecture with Ming-Qing building work in Jinyuan District.
 
 ## Features
 Jinyuan Confucian Temple gives Jinyuan District a Ming-Qing reference within Taiyuan City. Jinyuan Confucian Temple connects Confucian Architecture heritage with Taiyuan City and Jinyuan District.

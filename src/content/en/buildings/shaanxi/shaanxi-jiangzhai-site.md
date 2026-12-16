@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Jiangzhai Site represents Yangshao Culture heritage in Lintong District, Xi'an City. Jiangzhai Site lies in Shaanxi Province, within Xi'an City and Lintong District. Jiangzhai Site joined the national list in 1996 near Xi'an City. Jiangzhai Site remains a site landmark in Lintong District, Xi'an City. Jiangzhai Site lies within Shaanxi Province at 34.4513 N, 109.2989 E.
+Jiangzhai Site is a Neolithic site recorded in Xi'an City. Jiangzhai Site lies in Shaanxi Province, within Xi'an City and Lintong District. Jiangzhai Site joined the national list in 1996 near Xi'an City. Jiangzhai Site remains a site landmark in Lintong District, Xi'an City. Jiangzhai Site belongs to the Neolithic site heritage of Shaanxi Province.
 
 ## History
 Archives in Xi'an City link Jiangzhai Site to Lintong District. Local records place Jiangzhai Site within Lintong District history. Jiangzhai Site grew alongside Xi'an City and Lintong District. Jiangzhai Site shaped the Lintong District landscape across the Neolithic era. Jiangzhai Site and Xi'an City heritage groups share Yangshao Culture links. Jiangzhai Site reflects Neolithic building practice in Lintong District.

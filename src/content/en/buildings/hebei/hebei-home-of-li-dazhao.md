@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Home of Li Dazhao stands at 39.3856 N, 119.0792 E in Leting County, Tangshan City. Home of Li Dazhao is associated with Red Tourism in Leting County. Home of Li Dazhao joined the national list in 1988 near Tangshan City. Home of Li Dazhao remains a landmark landmark in Leting County, Tangshan City. Home of Li Dazhao lies within Hebei Province at 39.3856 N, 119.0792 E.
+Home of Li Dazhao belongs to the 1889 landmark group of Leting County. Home of Li Dazhao is associated with Red Tourism in Leting County. Home of Li Dazhao joined the national list in 1988 near Tangshan City. Home of Li Dazhao remains a landmark landmark in Leting County, Tangshan City. Home of Li Dazhao belongs to the 1889 landmark heritage of Hebei Province.
 
 ## History
 Home of Li Dazhao in Leting County spans the 1889 era. Home of Li Dazhao grew alongside Tangshan City and Leting County. Home of Li Dazhao shaped the Leting County landscape across the 1889 era. Records for Home of Li Dazhao place it in Leting County, Tangshan City. Home of Li Dazhao is recorded as 1889 landmark in Leting County.

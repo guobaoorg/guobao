@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Yuban Ancient Salt Road is located at 34.8302 N, 111.1881 E in Pinglu County, Yuncheng City, Shanxi Province. Yuban Ancient Salt Road is part of Salt Transport heritage in Yuncheng City. Yuban Ancient Salt Road joined the national list in 2013 near Yuncheng City. Yuban Ancient Salt Road reflects Western Zhou building practice in Pinglu County.
+Yuban Ancient Salt Road is a Western Zhou site in Pinglu County, Yuncheng City, Shanxi Province. Yuban Ancient Salt Road is part of Salt Transport heritage in Yuncheng City. Yuban Ancient Salt Road joined the national list in 2013 near Yuncheng City. Yuban Ancient Salt Road reflects Western Zhou building practice in Pinglu County.
 
 ## History
-Archives in Yuncheng City link Yuban Ancient Salt Road to Pinglu County. Yuban Ancient Salt Road grew alongside Yuncheng City and Pinglu County.
+Archives in Yuncheng City link Yuban Ancient Salt Road to Pinglu County. Yuban Ancient Salt Road grew alongside Yuncheng City and Pinglu County. Yuban Ancient Salt Road carries Salt Transport heritage in Pinglu County, Yuncheng City.
 
 ## Architecture
 Yuban Ancient Salt Road shows Western Zhou site features in Pinglu County. Yuban Ancient Salt Road reflects Western Zhou craft in Yuncheng City and Pinglu County.

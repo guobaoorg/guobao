@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Deng Zhongxia's Former Residence stands at 25.4597 N, 112.9821 E in Yizhang County, Chenzhou City. Deng Zhongxia's Former Residence preserves Red Tourism features in Yizhang County. Deng Zhongxia's Former Residence joined the national list in 2013 near Chenzhou City. Deng Zhongxia's Former Residence and Chenzhou City heritage groups share Red Tourism links.
+Deng Zhongxia's Former Residence belongs to the 1894 landmark group of Yizhang County. Deng Zhongxia's Former Residence preserves Red Tourism features in Yizhang County. Deng Zhongxia's Former Residence joined the national list in 2013 near Chenzhou City. Deng Zhongxia's Former Residence and Chenzhou City heritage groups share Red Tourism links.
 
 ## History
 Deng Zhongxia's Former Residence in Yizhang County spans the 1894 era. Deng Zhongxia's Former Residence grew alongside Chenzhou City and Yizhang County.

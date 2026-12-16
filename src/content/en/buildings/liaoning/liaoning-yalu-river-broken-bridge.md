@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yalu River Broken Bridge represents Red Tourism heritage in Zhenxing District, Dandong City. Yalu River Broken Bridge lies in Liaoning Province, within Dandong City and Zhenxing District. Yalu River Broken Bridge joined the national list in 2006 near Dandong City. Yalu River Broken Bridge and Dandong City heritage groups share Red Tourism links.
+Yalu River Broken Bridge is a 1950 landmark recorded in Dandong City. Yalu River Broken Bridge lies in Liaoning Province, within Dandong City and Zhenxing District. Yalu River Broken Bridge joined the national list in 2006 near Dandong City. Yalu River Broken Bridge and Dandong City heritage groups share Red Tourism links.
 
 ## History
 Archives in Dandong City link Yalu River Broken Bridge to Zhenxing District. Yalu River Broken Bridge keeps Red Tourism traditions near Dandong City. Yalu River Broken Bridge reflects 1950 building practice in Zhenxing District.

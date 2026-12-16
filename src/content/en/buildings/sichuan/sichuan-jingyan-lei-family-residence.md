@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jingyan Lei Family Residence is located at 29.6538 N, 104.0673 E in Jingyan County, Leshan City, Sichuan Province. Jingyan Lei Family Residence preserves Residence features in Jingyan County. Jingyan Lei Family Residence joined the national list in 2019 near Leshan City. Jingyan Lei Family Residence remains a building landmark in Jingyan County, Leshan City.
+Jingyan Lei Family Residence is a Qing building in Jingyan County, Leshan City, Sichuan Province. Jingyan Lei Family Residence preserves Residence features in Jingyan County. Jingyan Lei Family Residence joined the national list in 2019 near Leshan City. Jingyan Lei Family Residence remains a building landmark in Jingyan County, Leshan City.
 
 ## History
 Jingyan Lei Family Residence in Jingyan County spans the Qing era. Jingyan Lei Family Residence grew alongside Leshan City and Jingyan County.

@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Ancheng City Wall stands at 30.7157 N, 119.6951 E in Anji County, Huzhou City. Ancheng City Wall lies in Zhejiang Province, within Huzhou City and Anji County. Ancheng City Wall joined the national list in 2006 near Huzhou City. Ancheng City Wall lies within Zhejiang Province at 30.7157 N, 119.6951 E.
+Ancheng City Wall belongs to the Ming-Qing building group of Anji County. Ancheng City Wall lies in Zhejiang Province, within Huzhou City and Anji County. Ancheng City Wall joined the national list in 2006 near Huzhou City. Ancheng City Wall belongs to the Ming-Qing building heritage of Zhejiang Province.
 
 ## History
-Records in Huzhou City document Ancheng City Wall and Anji County history. Ancheng City Wall grew alongside Huzhou City and Anji County.
+Records in Huzhou City document Ancheng City Wall and Anji County history. Ancheng City Wall grew alongside Huzhou City and Anji County. Ancheng City Wall is recorded as Ming-Qing building in Anji County.
 
 ## Architecture
 Ancheng City Wall retains City Wall features near Anji County. Details of Ancheng City Wall show City Wall work in Anji County.

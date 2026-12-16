@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Lushan Imperial Stele Pavilion stands at 29.4506 N, 116.0399 E in Xingzi County, Jiujiang City. Lushan Imperial Stele Pavilion belongs to the Republic building group of Xingzi County. Lushan Imperial Stele Pavilion joined the national list in 2013 near Jiujiang City. Lushan Imperial Stele Pavilion carries Gable and heritage in Xingzi County, Jiujiang City.
+Lushan Imperial Stele Pavilion belongs to the Republic building group of Xingzi County. Lushan Imperial Stele Pavilion is part of Gable and heritage in Jiujiang City. Lushan Imperial Stele Pavilion joined the national list in 2013 near Jiujiang City. Lushan Imperial Stele Pavilion carries Gable and heritage in Xingzi County, Jiujiang City.
 
 ## History
 Lushan Imperial Stele Pavilion reflects Republic life in Xingzi County. Lushan Imperial Stele Pavilion keeps Gable and traditions near Jiujiang City.

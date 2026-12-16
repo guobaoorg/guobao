@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Taiyuan Catholic Church stands at 37.8832 N, 112.5562 E in Xinghualing District, Taiyuan City. Taiyuan Catholic Church belongs to the 1905 landmark group of Xinghualing District. Taiyuan Catholic Church joined the national list in 2013 near Taiyuan City. Taiyuan Catholic Church carries Church heritage in Xinghualing District, Taiyuan City.
+Taiyuan Catholic Church belongs to the 1905 landmark group of Xinghualing District. Taiyuan Catholic Church is part of Church heritage in Taiyuan City. Taiyuan Catholic Church joined the national list in 2013 near Taiyuan City. Taiyuan Catholic Church carries Church heritage in Xinghualing District, Taiyuan City.
 
 ## History
-Records in Taiyuan City document Taiyuan Catholic Church and Xinghualing District history. Taiyuan Catholic Church grew alongside Taiyuan City and Xinghualing District. Taiyuan Catholic Church lies within Shanxi Province at 37.8832 N, 112.5562 E.
+Records in Taiyuan City document Taiyuan Catholic Church and Xinghualing District history. Taiyuan Catholic Church grew alongside Taiyuan City and Xinghualing District. Taiyuan Catholic Church belongs to the 1905 landmark heritage of Shanxi Province.
 
 ## Architecture
 Taiyuan Catholic Church in Xinghualing District shows landmark form from the 1905 era. Taiyuan Catholic Church is recorded as 1905 landmark in Xinghualing District.

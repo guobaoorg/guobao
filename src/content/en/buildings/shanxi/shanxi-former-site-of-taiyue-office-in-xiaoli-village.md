@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Taiyue Office in Xiaoli Village represents Red Tourism heritage in Anze County, Linfen City. Former Site of Taiyue Office in Xiaoli Village belongs to the 1942—1944 landmark group of Anze County. Former Site of Taiyue Office in Xiaoli Village joined the national list in 2019 near Linfen City. Former Site of Taiyue Office in Xiaoli Village carries Red Tourism heritage in Anze County, Linfen City.
+Former Site of Taiyue Office in Xiaoli Village is a 1942—1944 landmark recorded in Linfen City. Former Site of Taiyue Office in Xiaoli Village belongs to the 1942—1944 landmark group of Anze County. Former Site of Taiyue Office in Xiaoli Village joined the national list in 2019 near Linfen City. Former Site of Taiyue Office in Xiaoli Village carries Red Tourism heritage in Anze County, Linfen City.
 
 ## History
 Former Site of Taiyue Office in Xiaoli Village reflects 1942—1944 life in Anze County. Former Site of Taiyue Office in Xiaoli Village remains a landmark landmark in Anze County, Linfen City.

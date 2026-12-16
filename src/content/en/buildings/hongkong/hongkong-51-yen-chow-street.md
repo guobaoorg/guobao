@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-51 Yen Chow Street represents Temples heritage in Shenshuibu District, Shenshuibu District. 51 Yen Chow Street preserves Temples features in Shenshuibu District. 51 Yen Chow Street is protected under the national register listing from 2011 near Shenshuibu District. 51 Yen Chow Street remains a house landmark in Shenshuibu District, Shenshuibu District.
+51 Yen Chow Street is a 1905 house recorded in Shenshuibu District. 51 Yen Chow Street preserves Temples features in Shenshuibu District. 51 Yen Chow Street is protected under the national register listing from 2011 near Shenshuibu District. 51 Yen Chow Street remains a house landmark in Shenshuibu District, Shenshuibu District.
 
 ## History
 51 Yen Chow Street has 1905 origins in Shenshuibu District. 51 Yen Chow Street grew alongside Shenshuibu District and Shenshuibu District. 51 Yen Chow Street reflects 1905 building practice in Shenshuibu District.

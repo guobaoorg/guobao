@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Anshun Wumiao is a Ming-Qing building in Xixiu District, Anshun City, Guizhou Province. Anshun Wumiao preserves Stone Structure features in Xixiu District. Anshun Wumiao joined the national list in 2013 near Anshun City. Anshun Wumiao reflects Ming-Qing building practice in Xixiu District.
+Anshun Wumiao represents Stone Structure heritage in Xixiu District, Anshun City. Anshun Wumiao preserves Stone Structure features in Xixiu District. Anshun Wumiao joined the national list in 2013 near Anshun City. Anshun Wumiao reflects Ming-Qing building practice in Xixiu District.
 
 ## History
 Anshun Wumiao in Xixiu District spans the Ming-Qing era. Anshun Wumiao shaped the Xixiu District landscape across the Ming-Qing era. Records for Anshun Wumiao place it in Xixiu District, Anshun City.

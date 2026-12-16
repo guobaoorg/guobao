@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Shengxian Taizi Stele stands at 34.5722 N, 112.8479 E in Yanshi City, Luoyang City. Shengxian Taizi Stele belongs to the Tang grotto group of Yanshi City. Shengxian Taizi Stele joined the national list in 2006 near Luoyang City. Shengxian Taizi Stele reflects Tang building practice in Yanshi City.
+Shengxian Taizi Stele belongs to the Tang grotto group of Yanshi City. Shengxian Taizi Stele is part of Stele Inscription heritage in Luoyang City. Shengxian Taizi Stele joined the national list in 2006 near Luoyang City. Shengxian Taizi Stele reflects Tang building practice in Yanshi City.
 
 ## History
-Shengxian Taizi Stele has Tang origins in Luoyang City. Local records place Shengxian Taizi Stele within Yanshi City history. Shengxian Taizi Stele lies within Henan Province at 34.5722 N, 112.8479 E.
+Shengxian Taizi Stele has Tang origins in Luoyang City. Local records place Shengxian Taizi Stele within Yanshi City history. Shengxian Taizi Stele belongs to the Tang grotto heritage of Henan Province.
 
 ## Architecture
-At 34.5722 N, 112.8479 E, Shengxian Taizi Stele shows grotto form. Details of Shengxian Taizi Stele show Stele Inscription work in Yanshi City.
+Shengxian Taizi Stele shows Tang grotto form in Yanshi City. Details of Shengxian Taizi Stele show Stele Inscription work in Yanshi City.
 
 ## Features
 Shengxian Taizi Stele stands as a Tang grotto in Luoyang City. Protecting Shengxian Taizi Stele shapes Yanshi City and Luoyang City.

@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Hongnong Yang Family Cemetery represents Tombs heritage in Huayin City, Weinan City. Hongnong Yang Family Cemetery is part of Tombs heritage in Weinan City. Hongnong Yang Family Cemetery joined the national list in 2019 near Weinan City. Records for Hongnong Yang Family Cemetery place it in Huayin City, Weinan City.
+Hongnong Yang Family Cemetery is a Han-Northern Wei tomb recorded in Weinan City. Hongnong Yang Family Cemetery is part of Tombs heritage in Weinan City. Hongnong Yang Family Cemetery joined the national list in 2019 near Weinan City. Records for Hongnong Yang Family Cemetery place it in Huayin City, Weinan City.
 
 ## History
 Records in Weinan City document Hongnong Yang Family Cemetery and Huayin City history. Hongnong Yang Family Cemetery reflects Han-Northern Wei building practice in Huayin City.
 
 ## Architecture
-At 34.5671 N, 110.0868 E, Hongnong Yang Family Cemetery shows tomb form. Hongnong Yang Family Cemetery sits in Huayin City with Tombs features. Hongnong Yang Family Cemetery carries Tombs heritage in Huayin City, Weinan City.
+Hongnong Yang Family Cemetery shows Han-Northern Wei tomb form in Huayin City. Hongnong Yang Family Cemetery sits in Huayin City with Tombs features. Hongnong Yang Family Cemetery carries Tombs heritage in Huayin City, Weinan City.
 
 ## Features
 Hongnong Yang Family Cemetery adds a Han-Northern Wei tomb case to Weinan City.

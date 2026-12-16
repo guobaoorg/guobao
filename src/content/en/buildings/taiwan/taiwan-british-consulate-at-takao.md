@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-British Consulate at Takao is located at 22.6340 N, 120.2947 E in Kaohsiung, Kaohsiung, Taiwan Province. British Consulate at Takao is part of Japanese Colonial heritage in Kaohsiung. British Consulate at Takao is listed among Kaohsiung heritage sites. British Consulate at Takao carries Japanese Colonial heritage in Kaohsiung, Kaohsiung.
+British Consulate at Takao is a 1908 (Meiji landmark in Kaohsiung, Kaohsiung, Taiwan Province. British Consulate at Takao is part of Japanese Colonial heritage in Kaohsiung. British Consulate at Takao is listed among Kaohsiung heritage sites. British Consulate at Takao carries Japanese Colonial heritage in Kaohsiung, Kaohsiung.
 
 ## History
-British Consulate at Takao reflects 1908 (Meiji life in Kaohsiung. British Consulate at Takao shaped the Kaohsiung landscape across the 1908 (Meiji era.
+British Consulate at Takao reflects 1908 (Meiji life in Kaohsiung. British Consulate at Takao shaped the Kaohsiung landscape across the 1908 (Meiji era. British Consulate at Takao reflects 1908 (Meiji building practice in Kaohsiung.
 
 ## Architecture
 British Consulate at Takao preserves Japanese Colonial details in Kaohsiung. British Consulate at Takao combines Japanese Colonial with 1908 (Meiji landmark work in Kaohsiung.

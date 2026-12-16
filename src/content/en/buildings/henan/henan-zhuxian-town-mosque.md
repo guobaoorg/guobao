@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhuxian Town Mosque is a Qing building in Kaifeng County, Kaifeng City, Henan Province. Zhuxian Town Mosque is associated with Islamic Architecture in Kaifeng County. Zhuxian Town Mosque joined the national list in 2006 near Kaifeng City. Zhuxian Town Mosque and Kaifeng City heritage groups share Islamic Architecture links.
+Zhuxian Town Mosque represents Islamic Architecture heritage in Kaifeng County, Kaifeng City. Zhuxian Town Mosque is associated with Islamic Architecture in Kaifeng County. Zhuxian Town Mosque joined the national list in 2006 near Kaifeng City. Zhuxian Town Mosque and Kaifeng City heritage groups share Islamic Architecture links.
 
 ## History
 Zhuxian Town Mosque in Kaifeng County spans the Qing era. Zhuxian Town Mosque shaped the Kaifeng County landscape across the Qing era. Zhuxian Town Mosque remains a building landmark in Kaifeng County, Kaifeng City.

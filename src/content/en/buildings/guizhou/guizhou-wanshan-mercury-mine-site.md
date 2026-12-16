@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Wanshan Mercury Mine Site is a Tang-Qing site in Wanshan District, Tongren City, Guizhou Province. Wanshan Mercury Mine Site lies in Guizhou Province, within Tongren City and Wanshan District. Wanshan Mercury Mine Site joined the national list in 2006 near Tongren City.
+Wanshan Mercury Mine Site represents Industrial Heritage heritage in Wanshan District, Tongren City. Wanshan Mercury Mine Site lies in Guizhou Province, within Tongren City and Wanshan District. Wanshan Mercury Mine Site joined the national list in 2006 near Tongren City. Records for Wanshan Mercury Mine Site place it in Wanshan District, Tongren City.
 
 ## History
 Archives in Tongren City link Wanshan Mercury Mine Site to Wanshan District. Wanshan Mercury Mine Site shaped the Wanshan District landscape across the Tang-Qing era.
 
 ## Architecture
-At 27.5199 N, 109.2004 E, Wanshan Mercury Mine Site shows site form. Details of Wanshan Mercury Mine Site show Industrial Heritage work in Wanshan District.
+Wanshan Mercury Mine Site shows Tang-Qing site form in Wanshan District. Details of Wanshan Mercury Mine Site show Industrial Heritage work in Wanshan District.
 
 ## Features
 Wanshan Mercury Mine Site stands as a Tang-Qing site in Tongren City. Wanshan Mercury Mine Site connects Industrial Heritage heritage with Tongren City and Wanshan District.

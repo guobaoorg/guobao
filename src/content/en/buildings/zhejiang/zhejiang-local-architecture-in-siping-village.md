@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Local Architecture in Siping Village is a Ming-Qing building in Wucheng District, Jinhua City, Zhejiang Province. Local Architecture in Siping Village belongs to the Ming-Qing building group of Wucheng District. Local Architecture in Siping Village joined the national list in 2013 near Jinhua City. Local Architecture in Siping Village and Jinhua City heritage groups share Ancient Village links.
+Local Architecture in Siping Village represents Ancient Village heritage in Wucheng District, Jinhua City. Local Architecture in Siping Village belongs to the Ming-Qing building group of Wucheng District. Local Architecture in Siping Village joined the national list in 2013 near Jinhua City. Local Architecture in Siping Village and Jinhua City heritage groups share Ancient Village links.
 
 ## History
 Records in Jinhua City document Local Architecture in Siping Village and Wucheng District history. Local Architecture in Siping Village is recorded as Ming-Qing building in Wucheng District.

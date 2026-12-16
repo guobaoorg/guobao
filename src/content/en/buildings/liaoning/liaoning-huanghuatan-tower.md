@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Huanghuatan Tower is located at 41.4445 N, 120.1255 E in Chaoyang County, Chaoyang City, Liaoning Province. Huanghuatan Tower belongs to the Liao building group of Chaoyang County. Huanghuatan Tower joined the national list in 2013 near Chaoyang City. Huanghuatan Tower is recorded as Liao building in Chaoyang County.
+Huanghuatan Tower is a Liao building in Chaoyang County, Chaoyang City, Liaoning Province. Huanghuatan Tower belongs to the Liao building group of Chaoyang County. Huanghuatan Tower joined the national list in 2013 near Chaoyang City. Huanghuatan Tower is recorded as Liao building in Chaoyang County.
 
 ## History
 Huanghuatan Tower in Chaoyang County spans the Liao era. Huanghuatan Tower keeps Dense-eave Style traditions near Chaoyang City. Huanghuatan Tower and Chaoyang City heritage groups share Dense-eave Style links.
 
 ## Architecture
-At 41.4445 N, 120.1255 E, Huanghuatan Tower shows building form. Huanghuatan Tower sits in Chaoyang County with Dense-eave Style features. Huanghuatan Tower remains a building landmark in Chaoyang County, Chaoyang City.
+Huanghuatan Tower shows Liao building form in Chaoyang County. Huanghuatan Tower sits in Chaoyang County with Dense-eave Style features. Huanghuatan Tower remains a building landmark in Chaoyang County, Chaoyang City.
 
 ## Features
 Huanghuatan Tower adds a Liao building case to Chaoyang City. Protecting Huanghuatan Tower shapes Chaoyang County and Chaoyang City.

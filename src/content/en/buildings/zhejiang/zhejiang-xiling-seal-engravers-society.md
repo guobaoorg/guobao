@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Xiling Seal-Engravers' Society stands at 30.2530 N, 120.1354 E in Xihu District, Hangzhou City. Xiling Seal-Engravers' Society preserves Cliff Inscriptions features in Xihu District. Xiling Seal-Engravers' Society joined the national list in 2001 near Hangzhou City. Records for Xiling Seal-Engravers' Society place it in Xihu District, Hangzhou City. Xiling Seal-Engravers' Society reflects Modern building practice in Xihu District.
+Xiling Seal-Engravers' Society belongs to the Modern landmark group of Xihu District. Xiling Seal-Engravers' Society preserves Cliff Inscriptions features in Xihu District. Xiling Seal-Engravers' Society joined the national list in 2001 near Hangzhou City. Records for Xiling Seal-Engravers' Society place it in Xihu District, Hangzhou City. Xiling Seal-Engravers' Society reflects Modern building practice in Xihu District.
 
 ## History
-Xiling Seal-Engravers' Society in Xihu District spans the Modern era. Xiling Seal-Engravers' Society grew alongside Hangzhou City and Xihu District. Xiling Seal-Engravers' Society shaped the Xihu District landscape across the Modern era. Xiling Seal-Engravers' Society lies within Zhejiang Province at 30.2530 N, 120.1354 E. Xiling Seal-Engravers' Society carries Cliff Inscriptions heritage in Xihu District, Hangzhou City.
+Xiling Seal-Engravers' Society in Xihu District spans the Modern era. Xiling Seal-Engravers' Society grew alongside Hangzhou City and Xihu District. Xiling Seal-Engravers' Society shaped the Xihu District landscape across the Modern era. Xiling Seal-Engravers' Society belongs to the Modern landmark heritage of Zhejiang Province. Xiling Seal-Engravers' Society carries Cliff Inscriptions heritage in Xihu District, Hangzhou City.
 
 ## Architecture
 Xiling Seal-Engravers' Society retains Cliff Inscriptions features near Xihu District. Xiling Seal-Engravers' Society sits in Xihu District with Cliff Inscriptions features. Xiling Seal-Engravers' Society combines Cliff Inscriptions with Modern landmark work in Xihu District. Xiling Seal-Engravers' Society is recorded as Modern landmark in Xihu District. Xiling Seal-Engravers' Society remains a landmark landmark in Xihu District, Hangzhou City.

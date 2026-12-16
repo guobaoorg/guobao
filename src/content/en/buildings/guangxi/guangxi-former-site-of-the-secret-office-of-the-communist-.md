@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Secret Office of the Communist Party of Vietnam in Longzhou represents Revolutionary Site heritage in Longzhou County, Chongzuo City. Former Site of the Secret Office of the Communist Party of Vietnam in Longzhou is part of Revolutionary Site heritage in Chongzuo City. Former Site of the Secret Office of the Communist Party of Vietnam in Longzhou joined the national list in 2013 near Chongzuo City.
+Former Site of the Secret Office of the Communist Party of Vietnam in Longzhou is a 1926 landmark recorded in Chongzuo City. Former Site of the Secret Office of the Communist Party of Vietnam in Longzhou is part of Revolutionary Site heritage in Chongzuo City. Former Site of the Secret Office of the Communist Party of Vietnam in Longzhou joined the national list in 2013 near Chongzuo City.
 
 ## History
 Records in Chongzuo City document Former Site of the Secret Office of the Communist Party of Vietnam in Longzhou and Longzhou County history.

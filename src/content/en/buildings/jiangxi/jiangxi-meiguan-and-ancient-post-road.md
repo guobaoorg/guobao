@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Meiguan and Ancient Post Road stands at 25.4448 N, 114.3549 E in Dayu County, Ganzhou City. Meiguan and Ancient Post Road is part of Mountain Pass heritage in Ganzhou City. Meiguan and Ancient Post Road joined the national list in 2006 near Ganzhou City. Records for Meiguan and Ancient Post Road place it in Dayu County, Ganzhou City.
+Meiguan and Ancient Post Road belongs to the Ming building group of Dayu County. Meiguan and Ancient Post Road is part of Mountain Pass heritage in Ganzhou City. Meiguan and Ancient Post Road joined the national list in 2006 near Ganzhou City. Records for Meiguan and Ancient Post Road place it in Dayu County, Ganzhou City.
 
 ## History
-Meiguan and Ancient Post Road has Ming origins in Ganzhou City. Meiguan and Ancient Post Road grew alongside Ganzhou City and Dayu County.
+Meiguan and Ancient Post Road has Ming origins in Ganzhou City. Meiguan and Ancient Post Road grew alongside Ganzhou City and Dayu County. Meiguan and Ancient Post Road carries Mountain Pass heritage in Dayu County, Ganzhou City.
 
 ## Architecture
 Meiguan and Ancient Post Road shows Ming building features in Dayu County. Meiguan and Ancient Post Road sits in Dayu County with Mountain Pass features.

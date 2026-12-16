@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Mandela Mountain Rock Painting Group represents Rock Painting heritage in Alxa Right Banner, Alxa League. Mandela Mountain Rock Painting Group preserves Rock Painting features in Alxa Right Banner. Mandela Mountain Rock Painting Group joined the national list in 2013 near Alxa League. Mandela Mountain Rock Painting Group and Alxa League heritage groups share Rock Painting links.
+Mandela Mountain Rock Painting Group is a Neolithic grotto recorded in Alxa League. Mandela Mountain Rock Painting Group preserves Rock Painting features in Alxa Right Banner. Mandela Mountain Rock Painting Group joined the national list in 2013 near Alxa League. Mandela Mountain Rock Painting Group and Alxa League heritage groups share Rock Painting links.
 
 ## History
 Archives in Alxa League link Mandela Mountain Rock Painting Group to Alxa Right Banner. Mandela Mountain Rock Painting Group remains a grotto landmark in Alxa Right Banner, Alxa League.

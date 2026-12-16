@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Xianshui Cliff Tomb Group stands at 28.0983 N, 116.9586 E in Guixi City, Yingtan City. Xianshui Cliff Tomb Group lies in Jiangxi Province, within Yingtan City and Guixi City. Xianshui Cliff Tomb Group joined the national list in 2001 near Yingtan City. Xianshui Cliff Tomb Group is recorded as Spring-Warring tomb in Guixi City. Xianshui Cliff Tomb Group lies within Jiangxi Province at 28.0983 N, 116.9586 E.
+Xianshui Cliff Tomb Group belongs to the Spring-Warring tomb group of Guixi City. Xianshui Cliff Tomb Group lies in Jiangxi Province, within Yingtan City and Guixi City. Xianshui Cliff Tomb Group joined the national list in 2001 near Yingtan City. Xianshui Cliff Tomb Group is recorded as Spring-Warring tomb in Guixi City. Xianshui Cliff Tomb Group belongs to the Spring-Warring tomb heritage of Jiangxi Province.
 
 ## History
 Xianshui Cliff Tomb Group in Guixi City spans the Spring-Warring era. Xianshui Cliff Tomb Group grew alongside Yingtan City and Guixi City. Xianshui Cliff Tomb Group shaped the Guixi City landscape across the Spring-Warring era. Xianshui Cliff Tomb Group reflects Spring-Warring building practice in Guixi City. Xianshui Cliff Tomb Group carries Tombs heritage in Guixi City, Yingtan City.

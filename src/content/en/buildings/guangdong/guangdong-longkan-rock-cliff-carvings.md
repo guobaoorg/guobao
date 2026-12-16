@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Longkan Rock Cliff Carvings stands at 22.7719 N, 111.5647 E in Luoding City, Yunfu City. Longkan Rock Cliff Carvings is associated with Cliff Inscriptions in Luoding City. Longkan Rock Cliff Carvings joined the national list in 2013 near Yunfu City. Longkan Rock Cliff Carvings and Yunfu City heritage groups share Cliff Inscriptions links.
+Longkan Rock Cliff Carvings belongs to the Republic grotto group of Luoding City. Longkan Rock Cliff Carvings is associated with Cliff Inscriptions in Luoding City. Longkan Rock Cliff Carvings joined the national list in 2013 near Yunfu City. Longkan Rock Cliff Carvings and Yunfu City heritage groups share Cliff Inscriptions links.
 
 ## History
 Longkan Rock Cliff Carvings in Luoding City spans the Republic era. Longkan Rock Cliff Carvings grew alongside Yunfu City and Luoding City.
 
 ## Architecture
-At 22.7719 N, 111.5647 E, Longkan Rock Cliff Carvings shows grotto form. Longkan Rock Cliff Carvings reflects Republic craft in Yunfu City and Luoding City.
+Longkan Rock Cliff Carvings shows Republic grotto form in Luoding City. Longkan Rock Cliff Carvings reflects Republic craft in Yunfu City and Luoding City.
 
 ## Features
 Longkan Rock Cliff Carvings stands as a Republic grotto in Yunfu City. Longkan Rock Cliff Carvings brings Cliff Inscriptions heritage into Yunfu City focus.

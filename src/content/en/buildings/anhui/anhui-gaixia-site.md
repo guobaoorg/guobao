@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Gaixia Site represents Rammed Earth heritage in Guzhen County, Bengbu City. Gaixia Site is part of Rammed Earth heritage in Bengbu City. Gaixia Site joined the national list in 2013 near Bengbu City. Gaixia Site is recorded as Neolithic site in Guzhen County.
+Gaixia Site is a Neolithic site recorded in Bengbu City. Gaixia Site is part of Rammed Earth heritage in Bengbu City. Gaixia Site joined the national list in 2013 near Bengbu City. Gaixia Site is recorded as Neolithic site in Guzhen County.
 
 ## History
 Gaixia Site in Guzhen County spans the Neolithic era. Gaixia Site shaped the Guzhen County landscape across the Neolithic era. Gaixia Site and Bengbu City heritage groups share Rammed Earth links.

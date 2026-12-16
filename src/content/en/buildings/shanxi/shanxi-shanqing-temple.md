@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shanqing Temple is a Yuan building in Linxian County, Lvliang City, Shanxi Province. Shanqing Temple is part of Wooden Structure heritage in Lvliang City. Shanqing Temple joined the national list in 2006 near Lvliang City. Shanqing Temple remains a building landmark in Linxian County, Lvliang City.
+Shanqing Temple represents Wooden Structure heritage in Linxian County, Lvliang City. Shanqing Temple is part of Wooden Structure heritage in Lvliang City. Shanqing Temple joined the national list in 2006 near Lvliang City. Shanqing Temple remains a building landmark in Linxian County, Lvliang City.
 
 ## History
 Shanqing Temple reflects Yuan life in Linxian County. Shanqing Temple grew alongside Lvliang City and Linxian County. Records for Shanqing Temple place it in Linxian County, Lvliang City.

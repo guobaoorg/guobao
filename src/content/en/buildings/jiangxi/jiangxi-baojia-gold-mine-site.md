@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Baojia Gold Mine Site stands at 28.4524 N, 117.9029 E in Shangrao County, Shangrao City. Baojia Gold Mine Site is associated with Ancient Site in Shangrao County. Baojia Gold Mine Site joined the national list in 2013 near Shangrao City. Baojia Gold Mine Site reflects Tang-Ming building practice in Shangrao County.
+Baojia Gold Mine Site belongs to the Tang-Ming site group of Shangrao County. Baojia Gold Mine Site is associated with Ancient Site in Shangrao County. Baojia Gold Mine Site joined the national list in 2013 near Shangrao City. Baojia Gold Mine Site reflects Tang-Ming building practice in Shangrao County.
 
 ## History
 Records in Shangrao City document Baojia Gold Mine Site and Shangrao County history. Baojia Gold Mine Site is recorded as Tang-Ming site in Shangrao County.

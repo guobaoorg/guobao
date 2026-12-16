@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Huijian Temple is located at 31.1216 N, 104.2199 E in Shifang City, Deyang City, Sichuan Province. Huijian Temple lies in Sichuan Province, within Deyang City and Shifang City. Huijian Temple joined the national list in 2013 near Deyang City. Records for Huijian Temple place it in Shifang City, Deyang City.
+Huijian Temple is a Ming-Qing building in Shifang City, Deyang City, Sichuan Province. Huijian Temple lies in Sichuan Province, within Deyang City and Shifang City. Huijian Temple joined the national list in 2013 near Deyang City. Records for Huijian Temple place it in Shifang City, Deyang City.
 
 ## History
 Archives in Deyang City link Huijian Temple to Shifang City. Huijian Temple shaped the Shifang City landscape across the Ming-Qing era. Huijian Temple carries Chinese Buddhism heritage in Shifang City, Deyang City.

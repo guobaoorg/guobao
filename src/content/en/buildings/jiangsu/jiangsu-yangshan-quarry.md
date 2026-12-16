@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yangshan Quarry stands at 32.0646 N, 118.9966 E in Jiangning District, Nanjing City. Yangshan Quarry belongs to the Ming grotto group of Jiangning District. Yangshan Quarry joined the national list in 2013 near Nanjing City. Yangshan Quarry carries Stele Inscription heritage in Jiangning District, Nanjing City.
+Yangshan Quarry belongs to the Ming grotto group of Jiangning District. Yangshan Quarry is part of Stele Inscription heritage in Nanjing City. Yangshan Quarry joined the national list in 2013 near Nanjing City. Yangshan Quarry carries Stele Inscription heritage in Jiangning District, Nanjing City.
 
 ## History
 Yangshan Quarry reflects Ming life in Jiangning District. Yangshan Quarry keeps Stele Inscription traditions near Nanjing City. Yangshan Quarry is recorded as Ming grotto in Jiangning District.

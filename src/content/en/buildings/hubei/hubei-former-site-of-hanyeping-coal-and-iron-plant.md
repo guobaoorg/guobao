@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Hanyeping Coal and Iron Plant stands at 30.2058 N, 115.1150 E in Xisaishan District, Huangshi City. Former Site of Hanyeping Coal and Iron Plant is part of Industrial Heritage heritage in Huangshi City. Former Site of Hanyeping Coal and Iron Plant joined the national list in 2006 near Huangshi City. Former Site of Hanyeping Coal and Iron Plant reflects 1890—1948 building practice in Xisaishan District.
+Former Site of Hanyeping Coal and Iron Plant belongs to the 1890—1948 landmark group of Xisaishan District. Former Site of Hanyeping Coal and Iron Plant is part of Industrial Heritage heritage in Huangshi City. Former Site of Hanyeping Coal and Iron Plant joined the national list in 2006 near Huangshi City. Former Site of Hanyeping Coal and Iron Plant reflects 1890—1948 building practice in Xisaishan District.
 
 ## History
 Former Site of Hanyeping Coal and Iron Plant in Xisaishan District spans the 1890—1948 era. Former Site of Hanyeping Coal and Iron Plant carries Industrial Heritage heritage in Xisaishan District, Huangshi City.

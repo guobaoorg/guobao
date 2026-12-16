@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Huishan Temple Scripture Building is located at 31.5776 N, 120.2920 E in Nanchang District, Wuxi City, Jiangsu Province. Huishan Temple Scripture Building is part of Chinese Buddhism heritage in Wuxi City. Huishan Temple Scripture Building joined the national list in 2013 near Wuxi City. Huishan Temple Scripture Building and Wuxi City heritage groups share Chinese Buddhism links.
+Huishan Temple Scripture Building is a Tang and grotto in Nanchang District, Wuxi City, Jiangsu Province. Huishan Temple Scripture Building is part of Chinese Buddhism heritage in Wuxi City. Huishan Temple Scripture Building joined the national list in 2013 near Wuxi City. Huishan Temple Scripture Building and Wuxi City heritage groups share Chinese Buddhism links.
 
 ## History
 Records in Wuxi City document Huishan Temple Scripture Building and Nanchang District history. Huishan Temple Scripture Building reflects Tang and building practice in Nanchang District.

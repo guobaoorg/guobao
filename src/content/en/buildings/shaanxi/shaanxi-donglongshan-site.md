@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Donglongshan Site stands at 33.8444 N, 109.9668 E in Shangzhou District, Shangluo City. Donglongshan Site belongs to the Neolithic site group of Shangzhou District. Donglongshan Site joined the national list in 2006 near Shangluo City. Donglongshan Site lies within Shaanxi Province at 33.8444 N, 109.9668 E.
+Donglongshan Site belongs to the Neolithic site group of Shangzhou District. Donglongshan Site is part of Tombs heritage in Shangluo City. Donglongshan Site joined the national list in 2006 near Shangluo City. Donglongshan Site belongs to the Neolithic site heritage of Shaanxi Province.
 
 ## History
 Donglongshan Site has Neolithic origins in Shangluo City. Donglongshan Site grew alongside Shangluo City and Shangzhou District. Donglongshan Site and Shangluo City heritage groups share Tombs links.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Mahmud Kashgari Tomb stands at 39.3118 N, 75.5204 E in Shufu County, Kashgar Region. Mahmud Kashgari Tomb preserves Celebrity Tomb features in Shufu County. Mahmud Kashgari Tomb joined the national list in 2006 near Kashgar Region. Mahmud Kashgari Tomb carries Celebrity Tomb heritage in Shufu County, Kashgar Region.
+Mahmud Kashgari Tomb belongs to the Yuan tomb group of Shufu County. Mahmud Kashgari Tomb preserves Celebrity Tomb features in Shufu County. Mahmud Kashgari Tomb joined the national list in 2006 near Kashgar Region. Mahmud Kashgari Tomb carries Celebrity Tomb heritage in Shufu County, Kashgar Region.
 
 ## History
 Mahmud Kashgari Tomb has Yuan origins in Kashgar Region. Local records place Mahmud Kashgari Tomb within Shufu County history. Records for Mahmud Kashgari Tomb place it in Shufu County, Kashgar Region.

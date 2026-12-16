@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Chen Yingshi's Tomb is located at 30.8443 N, 120.1005 E in Wuxing District, Huzhou City, Zhejiang Province. Chen Yingshi's Tomb belongs to the 1916 landmark group of Wuxing District. Chen Yingshi's Tomb joined the national list in 2006 near Huzhou City. Chen Yingshi's Tomb lies within Zhejiang Province at 30.8443 N, 120.1005 E.
+Chen Yingshi's Tomb is a 1916 landmark in Wuxing District, Huzhou City, Zhejiang Province. Chen Yingshi's Tomb belongs to the 1916 landmark group of Wuxing District. Chen Yingshi's Tomb joined the national list in 2006 near Huzhou City. Chen Yingshi's Tomb belongs to the 1916 landmark heritage of Zhejiang Province.
 
 ## History
-Chen Yingshi's Tomb reflects 1916 life in Wuxing District. Chen Yingshi's Tomb shaped the Wuxing District landscape across the 1916 era.
+Chen Yingshi's Tomb reflects 1916 life in Wuxing District. Chen Yingshi's Tomb shaped the Wuxing District landscape across the 1916 era. Chen Yingshi's Tomb and Huzhou City heritage groups share Celebrity Tomb links.
 
 ## Architecture
 Chen Yingshi's Tomb preserves Celebrity Tomb details in Huzhou City. Chen Yingshi's Tomb reflects 1916 craft in Huzhou City and Wuxing District.

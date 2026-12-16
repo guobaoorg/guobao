@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Quanjin Guild Hall stands at 31.3155 N, 120.6315 E in Gusu District, Suzhou City. Quanjin Guild Hall is part of Theater Stage heritage in Suzhou City. Quanjin Guild Hall joined the national list in 2006 near Suzhou City. Quanjin Guild Hall lies within Jiangsu Province at 31.3155 N, 120.6315 E.
+Quanjin Guild Hall belongs to the Qing building group of Gusu District. Quanjin Guild Hall is part of Theater Stage heritage in Suzhou City. Quanjin Guild Hall joined the national list in 2006 near Suzhou City. Quanjin Guild Hall belongs to the Qing building heritage of Jiangsu Province.
 
 ## History
 Quanjin Guild Hall has Qing origins in Suzhou City. Quanjin Guild Hall grew alongside Suzhou City and Gusu District. Quanjin Guild Hall remains a building landmark in Gusu District, Suzhou City.

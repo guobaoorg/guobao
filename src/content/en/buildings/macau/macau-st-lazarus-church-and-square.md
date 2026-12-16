@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-St. Lazarus Church and Square is a Qing (1784) monument in Peninsula, Peninsula, Macau Special Administrative Region. St. Lazarus Church and Square is part of World Heritage heritage in Peninsula. St. Lazarus Church and Square is protected under the national register listing from 1992 near Peninsula. St. Lazarus Church and Square lies within Macau Special Administrative Region at 22.1973 N, 113.5454 E.
+St. Lazarus Church and Square represents World Heritage heritage in Peninsula, Peninsula. St. Lazarus Church and Square is part of World Heritage heritage in Peninsula. St. Lazarus Church and Square is protected under the national register listing from 1992 near Peninsula. St. Lazarus Church and Square belongs to the Qing (1784) monument heritage of Macau Special Administrative Region.
 
 ## History
 Records in Peninsula document St. Lazarus Church and Square and Peninsula history. Local records place St. Lazarus Church and Square within Peninsula history. St. Lazarus Church and Square is recorded as Qing (1784) monument in Peninsula.

@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Luonan Eastern Han Emperor Mausoleum represents Imperial Mausoleums heritage in Yanshi City, Luoyang City. Luonan Eastern Han Emperor Mausoleum belongs to the Eastern Han tomb group of Yanshi City. Luonan Eastern Han Emperor Mausoleum joined the national list in 2013 near Luoyang City. Records for Luonan Eastern Han Emperor Mausoleum place it in Yanshi City, Luoyang City.
+Luonan Eastern Han Emperor Mausoleum is a Eastern Han tomb recorded in Luoyang City. Luonan Eastern Han Emperor Mausoleum belongs to the Eastern Han tomb group of Yanshi City. Luonan Eastern Han Emperor Mausoleum joined the national list in 2013 near Luoyang City. Records for Luonan Eastern Han Emperor Mausoleum place it in Yanshi City, Luoyang City.
 
 ## History
-Archives in Luoyang City link Luonan Eastern Han Emperor Mausoleum to Yanshi City. Luonan Eastern Han Emperor Mausoleum lies within Henan Province at 34.7283 N, 112.7834 E.
+Archives in Luoyang City link Luonan Eastern Han Emperor Mausoleum to Yanshi City. Luonan Eastern Han Emperor Mausoleum belongs to the Eastern Han tomb heritage of Henan Province.
 
 ## Architecture
 Luonan Eastern Han Emperor Mausoleum in Yanshi City shows tomb form from the Eastern Han era. Luonan Eastern Han Emperor Mausoleum reflects Eastern Han building practice in Yanshi City.

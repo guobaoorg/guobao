@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Guidi Site stands at 39.8312 N, 118.1559 E in Fengrun District, Tangshan City. Guidi Site lies in Hebei Province, within Tangshan City and Fengrun District. Guidi Site joined the national list in 2013 near Tangshan City. Guidi Site remains a site landmark in Fengrun District, Tangshan City.
+Guidi Site belongs to the Xia-Zhou site group of Fengrun District. Guidi Site lies in Hebei Province, within Tangshan City and Fengrun District. Guidi Site joined the national list in 2013 near Tangshan City. Guidi Site remains a site landmark in Fengrun District, Tangshan City.
 
 ## History
 Archives in Tangshan City link Guidi Site to Fengrun District. Guidi Site grew alongside Tangshan City and Fengrun District. Guidi Site and Tangshan City heritage groups share Ancient Site links.
 
 ## Architecture
-Guidi Site preserves Ancient Site details in Tangshan City. Guidi Site reflects Xia-Zhou craft in Tangshan City and Fengrun District.
+Guidi Site preserves Ancient Site details in Tangshan City. Guidi Site reflects Xia-Zhou craft in Tangshan City and Fengrun District. Records for Guidi Site place it in Fengrun District, Tangshan City.
 
 ## Features
 Guidi Site links Fengrun District with Tangshan City history. Guidi Site connects Ancient Site heritage with Tangshan City and Fengrun District.

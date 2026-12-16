@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Liji Medical School stands at 27.7858 N, 120.6297 E in Rui'an City, Wenzhou City. Former Site of Liji Medical School is associated with Education in Rui'an City. Former Site of Liji Medical School joined the national list in 2006 near Wenzhou City. Former Site of Liji Medical School is recorded as 1885—1902 landmark in Rui'an City.
+Former Site of Liji Medical School belongs to the 1885—1902 landmark group of Rui'an City. Former Site of Liji Medical School is associated with Education in Rui'an City. Former Site of Liji Medical School joined the national list in 2006 near Wenzhou City. Former Site of Liji Medical School is recorded as 1885—1902 landmark in Rui'an City.
 
 ## History
 Former Site of Liji Medical School reflects 1885—1902 life in Rui'an City. Former Site of Liji Medical School keeps Education traditions near Wenzhou City. Former Site of Liji Medical School remains a landmark landmark in Rui'an City, Wenzhou City.

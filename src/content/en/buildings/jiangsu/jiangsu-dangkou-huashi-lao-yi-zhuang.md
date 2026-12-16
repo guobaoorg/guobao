@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dangkou Huashi Lao Yi Zhuang is a Qing building in Xishan District, Wuxi City, Jiangsu Province. Dangkou Huashi Lao Yi Zhuang preserves Ancient Architecture features in Xishan District. Dangkou Huashi Lao Yi Zhuang joined the national list in 2019 near Wuxi City. Dangkou Huashi Lao Yi Zhuang is recorded as Qing building in Xishan District.
+Dangkou Huashi Lao Yi Zhuang represents Ancient Architecture heritage in Xishan District, Wuxi City. Dangkou Huashi Lao Yi Zhuang preserves Ancient Architecture features in Xishan District. Dangkou Huashi Lao Yi Zhuang joined the national list in 2019 near Wuxi City. Dangkou Huashi Lao Yi Zhuang is recorded as Qing building in Xishan District.
 
 ## History
 Dangkou Huashi Lao Yi Zhuang reflects Qing life in Xishan District. Local records place Dangkou Huashi Lao Yi Zhuang within Xishan District history.

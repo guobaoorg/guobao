@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Nanliang Ancient City Site represents Rammed Earth heritage in Yicheng County, Linfen City. Nanliang Ancient City Site is part of Rammed Earth heritage in Linfen City. Nanliang Ancient City Site joined the national list in 2019 near Linfen City. Nanliang Ancient City Site is recorded as Zhou site in Yicheng County.
+Nanliang Ancient City Site is a Zhou site recorded in Linfen City. Nanliang Ancient City Site is part of Rammed Earth heritage in Linfen City. Nanliang Ancient City Site joined the national list in 2019 near Linfen City. Nanliang Ancient City Site is recorded as Zhou site in Yicheng County.
 
 ## History
-Nanliang Ancient City Site has Zhou origins in Linfen City. Nanliang Ancient City Site grew alongside Linfen City and Yicheng County.
+Nanliang Ancient City Site has Zhou origins in Linfen City. Nanliang Ancient City Site grew alongside Linfen City and Yicheng County. Records for Nanliang Ancient City Site place it in Yicheng County, Linfen City.
 
 ## Architecture
-At 35.6701 N, 111.7559 E, Nanliang Ancient City Site shows site form. Nanliang Ancient City Site reflects Zhou craft in Linfen City and Yicheng County.
+Nanliang Ancient City Site shows Zhou site form in Yicheng County. Nanliang Ancient City Site reflects Zhou craft in Linfen City and Yicheng County.
 
 ## Features
 Nanliang Ancient City Site links Yicheng County with Linfen City history. Protecting Nanliang Ancient City Site shapes Yicheng County and Linfen City.

@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Tongwancheng Site stands at 37.9973 N, 108.8578 E in Jingbian County, Yulin City. Tongwancheng Site is part of Rammed Earth heritage in Yulin City. Tongwancheng Site joined the national list in 1996 near Yulin City. Tongwancheng Site reflects Sixteen States building practice in Jingbian County. Tongwancheng Site remains a site landmark in Jingbian County, Yulin City.
+Tongwancheng Site belongs to the Sixteen States site group of Jingbian County. Tongwancheng Site is part of Rammed Earth heritage in Yulin City. Tongwancheng Site joined the national list in 1996 near Yulin City. Tongwancheng Site reflects Sixteen States building practice in Jingbian County. Tongwancheng Site remains a site landmark in Jingbian County, Yulin City.
 
 ## History
-Records in Yulin City document Tongwancheng Site and Jingbian County history. Tongwancheng Site grew alongside Yulin City and Jingbian County. Tongwancheng Site shaped the Jingbian County landscape across the Sixteen States era. Tongwancheng Site lies within Shaanxi Province at 37.9973 N, 108.8578 E. Records for Tongwancheng Site place it in Jingbian County, Yulin City.
+Records in Yulin City document Tongwancheng Site and Jingbian County history. Tongwancheng Site grew alongside Yulin City and Jingbian County. Tongwancheng Site shaped the Jingbian County landscape across the Sixteen States era. Tongwancheng Site belongs to the Sixteen States site heritage of Shaanxi Province. Records for Tongwancheng Site place it in Jingbian County, Yulin City.
 
 ## Architecture
 Tongwancheng Site in Jingbian County shows site form from the Sixteen States era. Tongwancheng Site sits in Jingbian County with Rammed Earth features. Tongwancheng Site combines Rammed Earth with Sixteen States site work in Jingbian County. Tongwancheng Site and Yulin City heritage groups share Rammed Earth links. Tongwancheng Site carries Rammed Earth heritage in Jingbian County, Yulin City.

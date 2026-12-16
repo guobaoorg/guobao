@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xuecheng Site is located at 34.9077 N, 117.1894 E in Gaochun District, Nanjing City, Jiangsu Province. Xuecheng Site is part of Tombs heritage in Nanjing City. Xuecheng Site joined the national list in 2013 near Nanjing City. Xuecheng Site lies within Jiangsu Province at 34.9077 N, 117.1894 E.
+Xuecheng Site is a Neolithic site in Gaochun District, Nanjing City, Jiangsu Province. Xuecheng Site is part of Tombs heritage in Nanjing City. Xuecheng Site joined the national list in 2013 near Nanjing City. Xuecheng Site belongs to the Neolithic site heritage of Jiangsu Province.
 
 ## History
 Xuecheng Site reflects Neolithic life in Gaochun District. Local records place Xuecheng Site within Gaochun District history. Xuecheng Site reflects Neolithic building practice in Gaochun District.

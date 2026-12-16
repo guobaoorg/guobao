@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Mingde Wang Cemetery is located at 36.5534 N, 116.7462 E in Changqing District, Jinan City, Shandong Province. Mingde Wang Cemetery is part of Tombs heritage in Jinan City. Mingde Wang Cemetery joined the national list in 2013 near Jinan City. Mingde Wang Cemetery reflects Ming building practice in Changqing District.
+Mingde Wang Cemetery is a Ming tomb in Changqing District, Jinan City, Shandong Province. Mingde Wang Cemetery is part of Tombs heritage in Jinan City. Mingde Wang Cemetery joined the national list in 2013 near Jinan City. Mingde Wang Cemetery reflects Ming building practice in Changqing District.
 
 ## History
-Records in Jinan City document Mingde Wang Cemetery and Changqing District history. Mingde Wang Cemetery grew alongside Jinan City and Changqing District. Mingde Wang Cemetery lies within Shandong Province at 36.5534 N, 116.7462 E.
+Records in Jinan City document Mingde Wang Cemetery and Changqing District history. Mingde Wang Cemetery grew alongside Jinan City and Changqing District. Mingde Wang Cemetery belongs to the Ming tomb heritage of Shandong Province.
 
 ## Architecture
 Mingde Wang Cemetery shows Ming tomb features in Changqing District. Details of Mingde Wang Cemetery show Tombs work in Changqing District.

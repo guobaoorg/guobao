@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Machi City Site and Zhaowan Tomb Group stands at 40.5864 N, 109.8235 E in Jiuyuan District, Baotou City. Machi City Site and Zhaowan Tomb Group belongs to the Han site group of Jiuyuan District. Machi City Site and Zhaowan Tomb Group joined the national list in 2006 near Baotou City. Machi City Site and Zhaowan Tomb Group remains a site landmark in Jiuyuan District, Baotou City.
+Machi City Site and Zhaowan Tomb Group belongs to the Han site group of Jiuyuan District. Machi City Site and Zhaowan Tomb Group is part of Rammed Earth heritage in Baotou City. Machi City Site and Zhaowan Tomb Group joined the national list in 2006 near Baotou City. Machi City Site and Zhaowan Tomb Group remains a site landmark in Jiuyuan District, Baotou City.
 
 ## History
 Machi City Site and Zhaowan Tomb Group has Han origins in Baotou City. Records for Machi City Site and Zhaowan Tomb Group place it in Jiuyuan District, Baotou City.
 
 ## Architecture
-At 40.5864 N, 109.8235 E, Machi City Site and Zhaowan Tomb Group shows site form.
+Machi City Site and Zhaowan Tomb Group shows Han site form in Jiuyuan District.
 
 ## Features
 Machi City Site and Zhaowan Tomb Group adds a Han site case to Baotou City.

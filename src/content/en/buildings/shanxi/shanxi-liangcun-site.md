@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Liangcun Site represents Yangshao Culture heritage in Qixian County, Jinzhong City. Liangcun Site belongs to the Neolithic site group of Qixian County. Liangcun Site joined the national list in 2013 near Jinzhong City. Liangcun Site carries Yangshao Culture heritage in Qixian County, Jinzhong City.
+Liangcun Site is a Neolithic site recorded in Jinzhong City. Liangcun Site belongs to the Neolithic site group of Qixian County. Liangcun Site joined the national list in 2013 near Jinzhong City. Liangcun Site carries Yangshao Culture heritage in Qixian County, Jinzhong City.
 
 ## History
 Liangcun Site reflects Neolithic life in Qixian County. Liangcun Site keeps Yangshao Culture traditions near Jinzhong City. Records for Liangcun Site place it in Qixian County, Jinzhong City.
 
 ## Architecture
-At 37.3035 N, 112.4203 E, Liangcun Site shows site form. Liangcun Site combines Yangshao Culture with Neolithic site work in Qixian County. Liangcun Site lies within Shanxi Province at 37.3035 N, 112.4203 E.
+Liangcun Site shows Neolithic site form in Qixian County. Liangcun Site combines Yangshao Culture with Neolithic site work in Qixian County. Liangcun Site belongs to the Neolithic site heritage of Shanxi Province.
 
 ## Features
 Liangcun Site stands as a Neolithic site in Jinzhong City. Study of Liangcun Site links Yangshao Culture with Qixian County history.

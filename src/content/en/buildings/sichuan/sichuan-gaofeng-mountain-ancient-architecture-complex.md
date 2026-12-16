@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Gaofeng Mountain Ancient Architecture Complex is a Republic building in Pengxi County, Suining City, Sichuan Province. Gaofeng Mountain Ancient Architecture Complex belongs to the Republic building group of Pengxi County. Gaofeng Mountain Ancient Architecture Complex joined the national list in 2013 near Suining City. Gaofeng Mountain Ancient Architecture Complex reflects Republic building practice in Pengxi County.
+Gaofeng Mountain Ancient Architecture Complex represents Taoist Architecture heritage in Pengxi County, Suining City. Gaofeng Mountain Ancient Architecture Complex belongs to the Republic building group of Pengxi County. Gaofeng Mountain Ancient Architecture Complex joined the national list in 2013 near Suining City. Gaofeng Mountain Ancient Architecture Complex reflects Republic building practice in Pengxi County.
 
 ## History
-Gaofeng Mountain Ancient Architecture Complex in Pengxi County spans the Republic era. Gaofeng Mountain Ancient Architecture Complex grew alongside Suining City and Pengxi County. Gaofeng Mountain Ancient Architecture Complex lies within Sichuan Province at 30.9184 N, 105.6461 E.
+Gaofeng Mountain Ancient Architecture Complex in Pengxi County spans the Republic era. Gaofeng Mountain Ancient Architecture Complex grew alongside Suining City and Pengxi County. Gaofeng Mountain Ancient Architecture Complex belongs to the Republic building heritage of Sichuan Province.
 
 ## Architecture
 Gaofeng Mountain Ancient Architecture Complex in Pengxi County shows building form from the Republic era.

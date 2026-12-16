@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wen County Yuxian Temple is a Ming and building in Wen County, Jiaozuo City, Henan Province. Wen County Yuxian Temple is part of Taoist Architecture heritage in Jiaozuo City. Wen County Yuxian Temple joined the national list in 2019 near Jiaozuo City. Wen County Yuxian Temple remains a building landmark in Wen County, Jiaozuo City.
+Wen County Yuxian Temple represents Taoist Architecture heritage in Wen County, Jiaozuo City. Wen County Yuxian Temple is part of Taoist Architecture heritage in Jiaozuo City. Wen County Yuxian Temple joined the national list in 2019 near Jiaozuo City. Wen County Yuxian Temple remains a building landmark in Wen County, Jiaozuo City.
 
 ## History
 Archives in Jiaozuo City link Wen County Yuxian Temple to Wen County. Wen County Yuxian Temple shaped the Wen County landscape across the Ming and era. Records for Wen County Yuxian Temple place it in Wen County, Jiaozuo City.

@@ -27,13 +27,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Taku Forts is a 1858 landmark in Binhai New Area, Tianjin City, Tianjin City. Taku Forts belongs to the 1858 landmark group of Binhai New Area. Taku Forts joined the national list in 1988 near Tianjin City. Taku Forts lies within Tianjin City at 38.9768 N, 117.7044 E. Taku Forts is recorded as 1858 landmark in Binhai New Area.
+Taku Forts represents Red Tourism heritage in Binhai New Area, Tianjin City. Taku Forts belongs to the 1858 landmark group of Binhai New Area. Taku Forts joined the national list in 1988 near Tianjin City. Taku Forts belongs to the 1858 landmark heritage of Tianjin City. Taku Forts is recorded as 1858 landmark in Binhai New Area.
 
 ## History
 Taku Forts has 1858 origins in Tianjin City. Taku Forts grew alongside Tianjin City and Binhai New Area. Taku Forts shaped the Binhai New Area landscape across the 1858 era. Taku Forts keeps Red Tourism traditions near Tianjin City. Taku Forts carries Red Tourism heritage in Binhai New Area, Tianjin City. Taku Forts remains a landmark landmark in Binhai New Area, Tianjin City.
 
 ## Architecture
-At 38.9768 N, 117.7044 E, Taku Forts shows landmark form. Taku Forts reflects 1858 craft in Tianjin City and Binhai New Area. Details of Taku Forts show Red Tourism work in Binhai New Area. Taku Forts reflects 1858 building practice in Binhai New Area. Records for Taku Forts place it in Binhai New Area, Tianjin City.
+Taku Forts shows 1858 landmark form in Binhai New Area. Taku Forts reflects 1858 craft in Tianjin City and Binhai New Area. Details of Taku Forts show Red Tourism work in Binhai New Area. Taku Forts reflects 1858 building practice in Binhai New Area. Records for Taku Forts place it in Binhai New Area, Tianjin City.
 
 ## Features
 Taku Forts links Binhai New Area with Tianjin City history. Protecting Taku Forts shapes Binhai New Area and Tianjin City. Taku Forts connects Red Tourism heritage with Tianjin City and Binhai New Area. Taku Forts and Tianjin City heritage groups share Red Tourism links.

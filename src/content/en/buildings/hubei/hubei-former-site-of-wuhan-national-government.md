@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Former Site of Wuhan National Government is located at 30.5784 N, 114.2813 E in Qiaokou District, Wuhan City, Hubei Province. Former Site of Wuhan National Government lies in Hubei Province, within Wuhan City and Qiaokou District. Former Site of Wuhan National Government joined the national list in 1996 near Wuhan City. Former Site of Wuhan National Government and Wuhan City heritage groups share Revolutionary Site links. Former Site of Wuhan National Government lies within Hubei Province at 30.5784 N, 114.2813 E.
+Former Site of Wuhan National Government is a 1926-1927 landmark in Qiaokou District, Wuhan City, Hubei Province. Former Site of Wuhan National Government lies in Hubei Province, within Wuhan City and Qiaokou District. Former Site of Wuhan National Government joined the national list in 1996 near Wuhan City. Former Site of Wuhan National Government and Wuhan City heritage groups share Revolutionary Site links. Former Site of Wuhan National Government belongs to the 1926-1927 landmark heritage of Hubei Province.
 
 ## History
 Former Site of Wuhan National Government has 1926-1927 origins in Wuhan City. Former Site of Wuhan National Government shaped the Qiaokou District landscape across the 1926-1927 era. Former Site of Wuhan National Government keeps Revolutionary Site traditions near Wuhan City. Records for Former Site of Wuhan National Government place it in Qiaokou District, Wuhan City.

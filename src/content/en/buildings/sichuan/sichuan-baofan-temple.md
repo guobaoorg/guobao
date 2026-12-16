@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Baofan Temple represents Mural heritage in Pengxi County, Suining City. Baofan Temple belongs to the Ming-Qing building group of Pengxi County. Baofan Temple joined the national list in 2006 near Suining City. Baofan Temple remains a building landmark in Pengxi County, Suining City.
+Baofan Temple is a Ming-Qing building recorded in Suining City. Baofan Temple belongs to the Ming-Qing building group of Pengxi County. Baofan Temple joined the national list in 2006 near Suining City. Baofan Temple remains a building landmark in Pengxi County, Suining City.
 
 ## History
 Archives in Suining City link Baofan Temple to Pengxi County. Local records place Baofan Temple within Pengxi County history. Baofan Temple and Suining City heritage groups share Mural links.

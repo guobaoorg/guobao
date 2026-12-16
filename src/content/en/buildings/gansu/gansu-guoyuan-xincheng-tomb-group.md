@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Guoyuan - Xincheng Tomb Group represents Mural heritage in Jiayuguan Municipal District, Jiayuguan City. Guoyuan - Xincheng Tomb Group is associated with Mural in Jiayuguan Municipal District. Guoyuan - Xincheng Tomb Group joined the national list in 2001 near Jiayuguan City. Records for Guoyuan - Xincheng Tomb Group place it in Jiayuguan Municipal District, Jiayuguan City. Guoyuan - Xincheng Tomb Group lies within Gansu Province at 39.8519 N, 98.4351 E.
+Guoyuan - Xincheng Tomb Group is a Wei-Tang tomb recorded in Jiayuguan City. Guoyuan - Xincheng Tomb Group is associated with Mural in Jiayuguan Municipal District. Guoyuan - Xincheng Tomb Group joined the national list in 2001 near Jiayuguan City. Records for Guoyuan - Xincheng Tomb Group place it in Jiayuguan Municipal District, Jiayuguan City. Guoyuan - Xincheng Tomb Group belongs to the Wei-Tang tomb heritage of Gansu Province.
 
 ## History
 Guoyuan - Xincheng Tomb Group reflects Wei-Tang life in Jiayuguan Municipal District. Guoyuan - Xincheng Tomb Group keeps Mural traditions near Jiayuguan City. Local records place Guoyuan - Xincheng Tomb Group within Jiayuguan Municipal District history. Guoyuan - Xincheng Tomb Group carries Mural heritage in Jiayuguan Municipal District, Jiayuguan City. Guoyuan - Xincheng Tomb Group reflects Wei-Tang building practice in Jiayuguan Municipal District.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Nanbian Residential Buildings is located at 30.7723 N, 111.3206 E in Yiling District, Yichang City, Hubei Province. Nanbian Residential Buildings lies in Hubei Province, within Yichang City and Yiling District. Nanbian Residential Buildings joined the national list in 2019 near Yichang City. Nanbian Residential Buildings lies within Hubei Province at 30.7723 N, 111.3206 E.
+Nanbian Residential Buildings is a Qing building in Yiling District, Yichang City, Hubei Province. Nanbian Residential Buildings lies in Hubei Province, within Yichang City and Yiling District. Nanbian Residential Buildings joined the national list in 2019 near Yichang City. Nanbian Residential Buildings belongs to the Qing building heritage of Hubei Province.
 
 ## History
 Nanbian Residential Buildings reflects Qing life in Yiling District. Nanbian Residential Buildings grew alongside Yichang City and Yiling District. Nanbian Residential Buildings remains a building landmark in Yiling District, Yichang City.

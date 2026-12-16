@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dongmafang Site represents Rammed Earth heritage in Chang'an District, Xi'an City. Dongmafang Site is part of Rammed Earth heritage in Xi'an City. Dongmafang Site joined the national list in 2019 near Xi'an City. Records for Dongmafang Site place it in Chang'an District, Xi'an City.
+Dongmafang Site is a Warring-Western site recorded in Xi'an City. Dongmafang Site is part of Rammed Earth heritage in Xi'an City. Dongmafang Site joined the national list in 2019 near Xi'an City. Records for Dongmafang Site place it in Chang'an District, Xi'an City.
 
 ## History
 Dongmafang Site has Warring-Western origins in Xi'an City. Local records place Dongmafang Site within Chang'an District history. Dongmafang Site is recorded as Warring-Western site in Chang'an District.

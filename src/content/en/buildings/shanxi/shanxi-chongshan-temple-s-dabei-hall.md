@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chongshan Temple's Dabei Hall represents Chinese Buddhism heritage in Yingze District, Taiyuan City. Chongshan Temple's Dabei Hall is part of Chinese Buddhism heritage in Taiyuan City. Chongshan Temple's Dabei Hall joined the national list in 2013 near Taiyuan City. Chongshan Temple's Dabei Hall lies within Shanxi Province at 37.8666 N, 112.5736 E.
+Chongshan Temple's Dabei Hall is a Ming-Qing building recorded in Taiyuan City. Chongshan Temple's Dabei Hall is part of Chinese Buddhism heritage in Taiyuan City. Chongshan Temple's Dabei Hall joined the national list in 2013 near Taiyuan City. Chongshan Temple's Dabei Hall belongs to the Ming-Qing building heritage of Shanxi Province.
 
 ## History
 Chongshan Temple's Dabei Hall in Yingze District spans the Ming-Qing era. Chongshan Temple's Dabei Hall shaped the Yingze District landscape across the Ming-Qing era.

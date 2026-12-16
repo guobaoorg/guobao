@@ -31,7 +31,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the French Embassy and the Former Site of the French Military Command in Guangzhou Bay represents European Architecture heritage in Xiashan District, Zhanjiang City. Former Site of the French Embassy and the Former Site of the French Military Command in Guangzhou Bay lies in Guangdong Province, within Zhanjiang City and Xiashan District. Former Site of the French Embassy and the Former Site of the French Military Command in Guangzhou Bay joined the national list in 2013 near Zhanjiang City.
+Former Site of the French Embassy and the Former Site of the French Military Command in Guangzhou Bay is a 1903、1905 landmark recorded in Zhanjiang City. Former Site of the French Embassy and the Former Site of the French Military Command in Guangzhou Bay lies in Guangdong Province, within Zhanjiang City and Xiashan District. Former Site of the French Embassy and the Former Site of the French Military Command in Guangzhou Bay joined the national list in 2013 near Zhanjiang City.
 
 ## History
 Archives in Zhanjiang City link Former Site of the French Embassy and the Former Site of the French Military Command in Guangzhou Bay to Xiashan District.

@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Huangguo Ancient City is located at 32.1605 N, 114.9944 E in Huangchuan County, Xinyang City, Henan Province. Huangguo Ancient City preserves City Wall features in Huangchuan County. Huangguo Ancient City joined the national list in 2006 near Xinyang City. Huangguo Ancient City carries City Wall heritage in Huangchuan County, Xinyang City.
+Huangguo Ancient City is a Zhou site in Huangchuan County, Xinyang City, Henan Province. Huangguo Ancient City preserves City Wall features in Huangchuan County. Huangguo Ancient City joined the national list in 2006 near Xinyang City. Huangguo Ancient City carries City Wall heritage in Huangchuan County, Xinyang City.
 
 ## History
-Archives in Xinyang City link Huangguo Ancient City to Huangchuan County. Huangguo Ancient City keeps City Wall traditions near Xinyang City.
+Archives in Xinyang City link Huangguo Ancient City to Huangchuan County. Huangguo Ancient City keeps City Wall traditions near Xinyang City. Huangguo Ancient City remains a site landmark in Huangchuan County, Xinyang City.
 
 ## Architecture
 Huangguo Ancient City preserves City Wall details in Xinyang City. Details of Huangguo Ancient City show City Wall work in Huangchuan County.

@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Liling Qunli Porcelain Factory stands at 27.6733 N, 113.4785 E in Liling City, Zhuzhou City. Former Site of Liling Qunli Porcelain Factory is associated with Industrial Heritage in Liling City. Former Site of Liling Qunli Porcelain Factory joined the national list in 2019 near Zhuzhou City. Former Site of Liling Qunli Porcelain Factory carries Industrial Heritage heritage in Liling City, Zhuzhou City.
+Former Site of Liling Qunli Porcelain Factory belongs to the 1958 landmark group of Liling City. Former Site of Liling Qunli Porcelain Factory is associated with Industrial Heritage in Liling City. Former Site of Liling Qunli Porcelain Factory joined the national list in 2019 near Zhuzhou City. Former Site of Liling Qunli Porcelain Factory carries Industrial Heritage heritage in Liling City, Zhuzhou City.
 
 ## History
-Former Site of Liling Qunli Porcelain Factory reflects 1958 life in Liling City. Former Site of Liling Qunli Porcelain Factory lies within Hunan Province at 27.6733 N, 113.4785 E.
+Former Site of Liling Qunli Porcelain Factory reflects 1958 life in Liling City. Former Site of Liling Qunli Porcelain Factory belongs to the 1958 landmark heritage of Hunan Province.
 
 ## Architecture
 Former Site of Liling Qunli Porcelain Factory shows 1958 landmark features in Liling City.

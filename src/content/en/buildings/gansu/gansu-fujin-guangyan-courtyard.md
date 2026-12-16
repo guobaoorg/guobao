@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fujin Guangyan Courtyard represents Chinese Buddhism heritage in Wudu District, Longnan City. Fujin Guangyan Courtyard belongs to the Southern Song building group of Wudu District. Fujin Guangyan Courtyard joined the national list in 2019 near Longnan City. Fujin Guangyan Courtyard lies within Gansu Province at 33.3942 N, 104.9234 E.
+Fujin Guangyan Courtyard is a Southern Song building recorded in Longnan City. Fujin Guangyan Courtyard belongs to the Southern Song building group of Wudu District. Fujin Guangyan Courtyard joined the national list in 2019 near Longnan City. Fujin Guangyan Courtyard belongs to the Southern Song building heritage of Gansu Province.
 
 ## History
 Records in Longnan City document Fujin Guangyan Courtyard and Wudu District history. Fujin Guangyan Courtyard grew alongside Longnan City and Wudu District.

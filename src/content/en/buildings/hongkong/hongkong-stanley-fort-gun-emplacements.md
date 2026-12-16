@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Stanley Fort Gun Emplacements stands at 22.2564 N, 114.1553 E in Nan District, Nan District. Stanley Fort Gun Emplacements preserves Military Site features in Nan District. Stanley Fort Gun Emplacements is protected under the national register listing from 1996 near Nan District. Stanley Fort Gun Emplacements carries Military Site heritage in Nan District, Nan District.
+Stanley Fort Gun Emplacements belongs to the 1900-1910 fort group of Nan District. Stanley Fort Gun Emplacements preserves Military Site features in Nan District. Stanley Fort Gun Emplacements is protected under the national register listing from 1996 near Nan District. Stanley Fort Gun Emplacements carries Military Site heritage in Nan District, Nan District.
 
 ## History
 Stanley Fort Gun Emplacements has 1900-1910 origins in Nan District. Local records place Stanley Fort Gun Emplacements within Nan District history.

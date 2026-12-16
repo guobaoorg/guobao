@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Dagongshan - Fenghuangshan Copper Mine Site represents Mining Sites heritage in Nanling County, Wuhu City. Dagongshan - Fenghuangshan Copper Mine Site is associated with Mining Sites in Nanling County. Dagongshan - Fenghuangshan Copper Mine Site joined the national list in 1996 near Wuhu City. Dagongshan - Fenghuangshan Copper Mine Site and Wuhu City heritage groups share Mining Sites links. Records for Dagongshan - Fenghuangshan Copper Mine Site place it in Nanling County, Wuhu City.
+Dagongshan - Fenghuangshan Copper Mine Site is a Western Zhou site recorded in Wuhu City. Dagongshan - Fenghuangshan Copper Mine Site is associated with Mining Sites in Nanling County. Dagongshan - Fenghuangshan Copper Mine Site joined the national list in 1996 near Wuhu City. Dagongshan - Fenghuangshan Copper Mine Site and Wuhu City heritage groups share Mining Sites links. Records for Dagongshan - Fenghuangshan Copper Mine Site place it in Nanling County, Wuhu City.
 
 ## History
 Dagongshan - Fenghuangshan Copper Mine Site reflects Western Zhou life in Nanling County. Dagongshan - Fenghuangshan Copper Mine Site shaped the Nanling County landscape across the Western Zhou era. Dagongshan - Fenghuangshan Copper Mine Site keeps Mining Sites traditions near Wuhu City. Dagongshan - Fenghuangshan Copper Mine Site is recorded as Western Zhou site in Nanling County.

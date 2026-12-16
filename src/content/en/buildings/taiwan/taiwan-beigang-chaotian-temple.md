@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Beigang Chaotian Temple stands at 23.5678 N, 120.3030 E in Yunlin, Yunlin. Beigang Chaotian Temple belongs to the 1904 (Meiji building group of Yunlin. Beigang Chaotian Temple is listed among Yunlin heritage sites. Beigang Chaotian Temple lies within Taiwan Province at 23.5678 N, 120.3030 E.
+Beigang Chaotian Temple belongs to the 1904 (Meiji building group of Yunlin. Beigang Chaotian Temple is part of Military Site heritage in Yunlin. Beigang Chaotian Temple is listed among Yunlin heritage sites. Beigang Chaotian Temple belongs to the 1904 (Meiji building heritage of Taiwan Province.
 
 ## History
 Archives in Yunlin link Beigang Chaotian Temple to Yunlin. Beigang Chaotian Temple grew alongside Yunlin and Yunlin. Beigang Chaotian Temple is recorded as 1904 (Meiji building in Yunlin.

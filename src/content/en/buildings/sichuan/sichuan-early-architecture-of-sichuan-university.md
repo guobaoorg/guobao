@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Early Architecture of Sichuan University represents Blue Bricks heritage in Wuhou District, Chengdu City. Early Architecture of Sichuan University is associated with Blue Bricks in Wuhou District. Early Architecture of Sichuan University joined the national list in 2013 near Chengdu City. Early Architecture of Sichuan University is recorded as 1913—1954 landmark in Wuhou District.
+Early Architecture of Sichuan University is a 1913—1954 landmark recorded in Chengdu City. Early Architecture of Sichuan University is associated with Blue Bricks in Wuhou District. Early Architecture of Sichuan University joined the national list in 2013 near Chengdu City. Early Architecture of Sichuan University is recorded as 1913—1954 landmark in Wuhou District.
 
 ## History
 Early Architecture of Sichuan University in Wuhou District spans the 1913—1954 era. Early Architecture of Sichuan University keeps Blue Bricks traditions near Chengdu City. Early Architecture of Sichuan University carries Blue Bricks heritage in Wuhou District, Chengdu City.
 
 ## Architecture
-At 30.6328 N, 104.0774 E, Early Architecture of Sichuan University shows landmark form.
+Early Architecture of Sichuan University shows 1913—1954 landmark form in Wuhou District. Details of Early Architecture of Sichuan University show Blue Bricks work in Wuhou District.
 
 ## Features
 Early Architecture of Sichuan University gives Wuhou District a 1913—1954 reference within Chengdu City.

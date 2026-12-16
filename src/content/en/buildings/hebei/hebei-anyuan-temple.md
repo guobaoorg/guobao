@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Anyuan Temple is a Qing building in Shuangqiao District, Chengde City, Hebei Province. Anyuan Temple belongs to the Qing building group of Shuangqiao District. Anyuan Temple joined the national list in 1988 near Chengde City. Records for Anyuan Temple place it in Shuangqiao District, Chengde City. Anyuan Temple lies within Hebei Province at 41.0027 N, 117.9528 E.
+Anyuan Temple represents Chinese Buddhism heritage in Shuangqiao District, Chengde City. Anyuan Temple belongs to the Qing building group of Shuangqiao District. Anyuan Temple joined the national list in 1988 near Chengde City. Records for Anyuan Temple place it in Shuangqiao District, Chengde City. Anyuan Temple belongs to the Qing building heritage of Hebei Province.
 
 ## History
 Anyuan Temple reflects Qing life in Shuangqiao District. Local records place Anyuan Temple within Shuangqiao District history. Anyuan Temple grew alongside Chengde City and Shuangqiao District. Anyuan Temple shaped the Shuangqiao District landscape across the Qing era. Anyuan Temple and Chengde City heritage groups share Chinese Buddhism links. Anyuan Temple reflects Qing building practice in Shuangqiao District.

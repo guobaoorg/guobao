@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Youning Temple stands at 36.7588 N, 102.1795 E in Huzhu Tu Autonomous County, Haidong Prefecture. Youning Temple preserves Tibetan Buddhism features in Huzhu Tu Autonomous County. Youning Temple joined the national list in 2013 near Haidong Prefecture. Youning Temple remains a building landmark in Huzhu Tu Autonomous County, Haidong Prefecture.
+Youning Temple belongs to the Ming-Qing building group of Huzhu Tu Autonomous County. Youning Temple preserves Tibetan Buddhism features in Huzhu Tu Autonomous County. Youning Temple joined the national list in 2013 near Haidong Prefecture. Youning Temple remains a building landmark in Huzhu Tu Autonomous County, Haidong Prefecture.
 
 ## History
-Youning Temple in Huzhu Tu Autonomous County spans the Ming-Qing era. Youning Temple grew alongside Haidong Prefecture and Huzhu Tu Autonomous County. Youning Temple lies within Qinghai Province at 36.7588 N, 102.1795 E.
+Youning Temple in Huzhu Tu Autonomous County spans the Ming-Qing era. Youning Temple grew alongside Haidong Prefecture and Huzhu Tu Autonomous County. Youning Temple belongs to the Ming-Qing building heritage of Qinghai Province.
 
 ## Architecture
-At 36.7588 N, 102.1795 E, Youning Temple shows building form. Youning Temple reflects Ming-Qing craft in Haidong Prefecture and Huzhu Tu Autonomous County.
+Youning Temple shows Ming-Qing building form in Huzhu Tu Autonomous County. Youning Temple reflects Ming-Qing craft in Haidong Prefecture and Huzhu Tu Autonomous County.
 
 ## Features
 Youning Temple adds a Ming-Qing building case to Haidong Prefecture. Protecting Youning Temple shapes Huzhu Tu Autonomous County and Haidong Prefecture.

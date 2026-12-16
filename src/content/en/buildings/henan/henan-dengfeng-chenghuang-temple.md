@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dengfeng Chenghuang Temple represents City God heritage in Dengfeng City, Zhengzhou City. Dengfeng Chenghuang Temple lies in Henan Province, within Zhengzhou City and Dengfeng City. Dengfeng Chenghuang Temple joined the national list in 2013 near Zhengzhou City. Dengfeng Chenghuang Temple remains a building landmark in Dengfeng City, Zhengzhou City.
+Dengfeng Chenghuang Temple is a Ming-Qing building recorded in Zhengzhou City. Dengfeng Chenghuang Temple lies in Henan Province, within Zhengzhou City and Dengfeng City. Dengfeng Chenghuang Temple joined the national list in 2013 near Zhengzhou City. Dengfeng Chenghuang Temple remains a building landmark in Dengfeng City, Zhengzhou City.
 
 ## History
 Dengfeng Chenghuang Temple reflects Ming-Qing life in Dengfeng City. Dengfeng Chenghuang Temple grew alongside Zhengzhou City and Dengfeng City. Dengfeng Chenghuang Temple and Zhengzhou City heritage groups share City God links.

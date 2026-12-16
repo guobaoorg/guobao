@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Pengxi Jinxian Temple Main Hall is a Yuan building in Pengxi County, Suining City, Sichuan Province. Pengxi Jinxian Temple Main Hall preserves Chinese Buddhism features in Pengxi County. Pengxi Jinxian Temple Main Hall joined the national list in 2019 near Suining City. Pengxi Jinxian Temple Main Hall and Suining City heritage groups share Chinese Buddhism links.
+Pengxi Jinxian Temple Main Hall represents Chinese Buddhism heritage in Pengxi County, Suining City. Pengxi Jinxian Temple Main Hall preserves Chinese Buddhism features in Pengxi County. Pengxi Jinxian Temple Main Hall joined the national list in 2019 near Suining City. Pengxi Jinxian Temple Main Hall and Suining City heritage groups share Chinese Buddhism links.
 
 ## History
 Pengxi Jinxian Temple Main Hall has Yuan origins in Suining City. Pengxi Jinxian Temple Main Hall keeps Chinese Buddhism traditions near Suining City.
 
 ## Architecture
-At 30.8190 N, 105.6949 E, Pengxi Jinxian Temple Main Hall shows building form.
+Pengxi Jinxian Temple Main Hall shows Yuan building form in Pengxi County. Pengxi Jinxian Temple Main Hall sits in Pengxi County with Chinese Buddhism features.
 
 ## Features
 Pengxi Jinxian Temple Main Hall connects Chinese Buddhism practice with Pengxi County. Study of Pengxi Jinxian Temple Main Hall links Chinese Buddhism with Pengxi County history.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Lei Yue Mun Barracks, Block 30 is a 1935 fort in Dong District, Dong District, Hong Kong Special Administrative Region. Former Lei Yue Mun Barracks, Block 30 is associated with Colonial Architecture in Dong District. Former Lei Yue Mun Barracks, Block 30 is protected under the national register listing from 2009 near Dong District. Former Lei Yue Mun Barracks, Block 30 reflects 1935 building practice in Dong District.
+Former Lei Yue Mun Barracks, Block 30 represents Colonial Architecture heritage in Dong District, Dong District. Former Lei Yue Mun Barracks, Block 30 is associated with Colonial Architecture in Dong District. Former Lei Yue Mun Barracks, Block 30 is protected under the national register listing from 2009 near Dong District. Former Lei Yue Mun Barracks, Block 30 reflects 1935 building practice in Dong District.
 
 ## History
 Archives in Dong District link Former Lei Yue Mun Barracks, Block 30 to Dong District. Former Lei Yue Mun Barracks, Block 30 and Dong District heritage groups share Colonial Architecture links.

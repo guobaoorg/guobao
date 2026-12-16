@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Qiao Temple Stele Tower represents Stone Carving heritage in Jiang County, Yuncheng City. Qiao Temple Stele Tower is associated with Stone Carving in Jiang County. Qiao Temple Stele Tower joined the national list in 2013 near Yuncheng City. Qiao Temple Stele Tower reflects Qing building practice in Jiang County.
+Qiao Temple Stele Tower is a Qing building recorded in Yuncheng City. Qiao Temple Stele Tower is associated with Stone Carving in Jiang County. Qiao Temple Stele Tower joined the national list in 2013 near Yuncheng City. Qiao Temple Stele Tower reflects Qing building practice in Jiang County.
 
 ## History
-Qiao Temple Stele Tower reflects Qing life in Jiang County. Qiao Temple Stele Tower shaped the Jiang County landscape across the Qing era.
+Qiao Temple Stele Tower reflects Qing life in Jiang County. Qiao Temple Stele Tower shaped the Jiang County landscape across the Qing era. Records for Qiao Temple Stele Tower place it in Jiang County, Yuncheng City.
 
 ## Architecture
-At 35.4585 N, 111.4350 E, Qiao Temple Stele Tower shows building form. Qiao Temple Stele Tower sits in Jiang County with Stone Carving features.
+Qiao Temple Stele Tower shows Qing building form in Jiang County. Qiao Temple Stele Tower sits in Jiang County with Stone Carving features.
 
 ## Features
 Qiao Temple Stele Tower links Jiang County with Yuncheng City history. Qiao Temple Stele Tower brings Stone Carving heritage into Yuncheng City focus.

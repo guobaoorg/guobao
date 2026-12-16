@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tianshengcheng Site is located at 30.8311 N, 108.3602 E in Wanzhou District, Chongqing City, Chongqing City. Tianshengcheng Site lies in Chongqing City, within Chongqing City and Wanzhou District. Tianshengcheng Site joined the national list in 2013 near Chongqing City. Tianshengcheng Site and Chongqing City heritage groups share Military Site links.
+Tianshengcheng Site is a Southern Song site in Wanzhou District, Chongqing City, Chongqing City. Tianshengcheng Site lies in Chongqing City, within Chongqing City and Wanzhou District. Tianshengcheng Site joined the national list in 2013 near Chongqing City. Tianshengcheng Site and Chongqing City heritage groups share Military Site links.
 
 ## History
 Tianshengcheng Site in Wanzhou District spans the Southern Song era. Tianshengcheng Site grew alongside Chongqing City and Wanzhou District. Tianshengcheng Site remains a site landmark in Wanzhou District, Chongqing City.

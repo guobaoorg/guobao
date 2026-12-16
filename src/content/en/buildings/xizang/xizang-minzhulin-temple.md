@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Minzhulin Temple is a Ming building in Zhanang County, Shannan Region, Tibet Autonomous Region. Minzhulin Temple is part of Tibetan Buddhism heritage in Shannan Region. Minzhulin Temple joined the national list in 2006 near Shannan Region. Minzhulin Temple carries Tibetan Buddhism heritage in Zhanang County, Shannan Region.
+Minzhulin Temple represents Tibetan Buddhism heritage in Zhanang County, Shannan Region. Minzhulin Temple is part of Tibetan Buddhism heritage in Shannan Region. Minzhulin Temple joined the national list in 2006 near Shannan Region. Minzhulin Temple carries Tibetan Buddhism heritage in Zhanang County, Shannan Region.
 
 ## History
 Minzhulin Temple in Zhanang County spans the Ming era. Minzhulin Temple keeps Tibetan Buddhism traditions near Shannan Region. Minzhulin Temple remains a building landmark in Zhanang County, Shannan Region.

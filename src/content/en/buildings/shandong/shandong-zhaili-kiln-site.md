@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhaili Kiln Site is located at 36.6427 N, 118.0340 E in Zichuan District, Zibo City, Shandong Province. Zhaili Kiln Site is part of Celadon heritage in Zibo City. Zhaili Kiln Site joined the national list in 2006 near Zibo City. Zhaili Kiln Site carries Celadon heritage in Zichuan District, Zibo City.
+Zhaili Kiln Site is a Southern and site in Zichuan District, Zibo City, Shandong Province. Zhaili Kiln Site is part of Celadon heritage in Zibo City. Zhaili Kiln Site joined the national list in 2006 near Zibo City. Zhaili Kiln Site carries Celadon heritage in Zichuan District, Zibo City.
 
 ## History
 Archives in Zibo City link Zhaili Kiln Site to Zichuan District. Zhaili Kiln Site keeps Celadon traditions near Zibo City. Zhaili Kiln Site reflects Southern and building practice in Zichuan District.
 
 ## Architecture
-Zhaili Kiln Site in Zichuan District shows site form from the Southern and era.
+Zhaili Kiln Site in Zichuan District shows site form from the Southern and era. Zhaili Kiln Site remains a site landmark in Zichuan District, Zibo City.
 
 ## Features
 Zhaili Kiln Site adds a Southern and site case to Zibo City. Protecting Zhaili Kiln Site shapes Zichuan District and Zibo City.

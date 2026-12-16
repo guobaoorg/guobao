@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Junxian Ancient City Wall and Wenzhi Pavilion stands at 35.6765 N, 114.5452 E in Junxian County, Hebi City. Junxian Ancient City Wall and Wenzhi Pavilion lies in Henan Province, within Hebi City and Junxian County. Junxian Ancient City Wall and Wenzhi Pavilion joined the national list in 2013 near Hebi City. Junxian Ancient City Wall and Wenzhi Pavilion and Hebi City heritage groups share City Wall links.
+Junxian Ancient City Wall and Wenzhi Pavilion belongs to the Ming building group of Junxian County. Junxian Ancient City Wall and Wenzhi Pavilion lies in Henan Province, within Hebi City and Junxian County. Junxian Ancient City Wall and Wenzhi Pavilion joined the national list in 2013 near Hebi City. Junxian Ancient City Wall and Wenzhi Pavilion and Hebi City heritage groups share City Wall links.
 
 ## History
 Records in Hebi City document Junxian Ancient City Wall and Wenzhi Pavilion and Junxian County history. Junxian Ancient City Wall and Wenzhi Pavilion is recorded as Ming building in Junxian County.

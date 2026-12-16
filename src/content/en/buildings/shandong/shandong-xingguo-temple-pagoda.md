@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xingguo Temple Pagoda represents Pavilion Style heritage in Gaotang County, Liaocheng City. Xingguo Temple Pagoda preserves Pavilion Style features in Gaotang County. Xingguo Temple Pagoda joined the national list in 2013 near Liaocheng City. Xingguo Temple Pagoda reflects Song building practice in Gaotang County.
+Xingguo Temple Pagoda is a Song building recorded in Liaocheng City. Xingguo Temple Pagoda preserves Pavilion Style features in Gaotang County. Xingguo Temple Pagoda joined the national list in 2013 near Liaocheng City. Xingguo Temple Pagoda reflects Song building practice in Gaotang County.
 
 ## History
 Xingguo Temple Pagoda has Song origins in Liaocheng City. Xingguo Temple Pagoda shaped the Gaotang County landscape across the Song era. Xingguo Temple Pagoda carries Pavilion Style heritage in Gaotang County, Liaocheng City.

@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Ding Gong Site is located at 36.9506 N, 117.6583 E in Zouping County, Binzhou City, Shandong Province. Ding Gong Site belongs to the Neolithic site group of Zouping County. Ding Gong Site joined the national list in 2001 near Binzhou City. Ding Gong Site remains a site landmark in Zouping County, Binzhou City. Ding Gong Site lies within Shandong Province at 36.9506 N, 117.6583 E.
+Ding Gong Site is a Neolithic site in Zouping County, Binzhou City, Shandong Province. Ding Gong Site belongs to the Neolithic site group of Zouping County. Ding Gong Site joined the national list in 2001 near Binzhou City. Ding Gong Site remains a site landmark in Zouping County, Binzhou City. Ding Gong Site belongs to the Neolithic site heritage of Shandong Province.
 
 ## History
 Ding Gong Site in Zouping County spans the Neolithic era. Ding Gong Site keeps Longshan Culture traditions near Binzhou City. Local records place Ding Gong Site within Zouping County history. Ding Gong Site grew alongside Binzhou City and Zouping County. Records for Ding Gong Site place it in Zouping County, Binzhou City. Ding Gong Site carries Longshan Culture heritage in Zouping County, Binzhou City.

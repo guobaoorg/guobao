@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Ancient Tomb Group and Rock Painting Group of A Dun Qiao Lu Shi Zha stands at 44.9679 N, 81.0220 E in Wenquan County, Bortala Mongolian Autonomous Prefecture. Ancient Tomb Group and Rock Painting Group of A Dun Qiao Lu Shi Zha lies in Xinjiang Uygur Autonomous Region, within Bortala Mongolian Autonomous Prefecture and Wenquan County. Ancient Tomb Group and Rock Painting Group of A Dun Qiao Lu Shi Zha joined the national list in 2013 near Bortala Mongolian Autonomous Prefecture.
+Ancient Tomb Group and Rock Painting Group of A Dun Qiao Lu Shi Zha belongs to the Spring-Warring tomb group of Wenquan County. Ancient Tomb Group and Rock Painting Group of A Dun Qiao Lu Shi Zha lies in Xinjiang Uygur Autonomous Region, within Bortala Mongolian Autonomous Prefecture and Wenquan County. Ancient Tomb Group and Rock Painting Group of A Dun Qiao Lu Shi Zha joined the national list in 2013 near Bortala Mongolian Autonomous Prefecture.
 
 ## History
 Records in Bortala Mongolian Autonomous Prefecture document Ancient Tomb Group and Rock Painting Group of A Dun Qiao Lu Shi Zha and Wenquan County history.
 
 ## Architecture
-At 44.9679 N, 81.0220 E, Ancient Tomb Group and Rock Painting Group of A Dun Qiao Lu Shi Zha shows tomb form.
+Ancient Tomb Group and Rock Painting Group of A Dun Qiao Lu Shi Zha shows Spring-Warring tomb form in Wenquan County.
 
 ## Features
 Ancient Tomb Group and Rock Painting Group of A Dun Qiao Lu Shi Zha connects Tombs practice with Wenquan County.

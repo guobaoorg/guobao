@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xifang Temple Main Hall stands at 32.4008 N, 119.4260 E in Hanjiang District, Yangzhou City. Xifang Temple Main Hall is associated with Chinese Buddhism in Hanjiang District. Xifang Temple Main Hall joined the national list in 2019 near Yangzhou City. Records for Xifang Temple Main Hall place it in Hanjiang District, Yangzhou City.
+Xifang Temple Main Hall belongs to the Ming building group of Hanjiang District. Xifang Temple Main Hall is associated with Chinese Buddhism in Hanjiang District. Xifang Temple Main Hall joined the national list in 2019 near Yangzhou City. Records for Xifang Temple Main Hall place it in Hanjiang District, Yangzhou City.
 
 ## History
 Xifang Temple Main Hall reflects Ming life in Hanjiang District. Local records place Xifang Temple Main Hall within Hanjiang District history. Xifang Temple Main Hall and Yangzhou City heritage groups share Chinese Buddhism links.

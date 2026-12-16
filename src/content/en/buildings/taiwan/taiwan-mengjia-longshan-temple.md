@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Mengjia Longshan Temple is a 1913 (Taisho building in Taipei, Taipei, Taiwan Province. Mengjia Longshan Temple preserves Brick and features in Taipei. Mengjia Longshan Temple is listed among Taipei heritage sites. Mengjia Longshan Temple reflects 1913 (Taisho building practice in Taipei.
+Mengjia Longshan Temple represents Brick and heritage in Taipei, Taipei. Mengjia Longshan Temple preserves Brick and features in Taipei. Mengjia Longshan Temple is listed among Taipei heritage sites. Mengjia Longshan Temple reflects 1913 (Taisho building practice in Taipei.
 
 ## History
 Records in Taipei document Mengjia Longshan Temple and Taipei history. Mengjia Longshan Temple shaped the Taipei landscape across the 1913 (Taisho era. Mengjia Longshan Temple carries Brick and heritage in Taipei, Taipei.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Baofeng Silver Mine Site is a Song-Ming site in Zhouning County, Ningde City, Fujian Province. Baofeng Silver Mine Site lies in Fujian Province, within Ningde City and Zhouning County. Baofeng Silver Mine Site joined the national list in 2019 near Ningde City. Baofeng Silver Mine Site carries Industrial Heritage heritage in Zhouning County, Ningde City.
+Baofeng Silver Mine Site represents Industrial Heritage heritage in Zhouning County, Ningde City. Baofeng Silver Mine Site lies in Fujian Province, within Ningde City and Zhouning County. Baofeng Silver Mine Site joined the national list in 2019 near Ningde City. Baofeng Silver Mine Site carries Industrial Heritage heritage in Zhouning County, Ningde City.
 
 ## History
 Baofeng Silver Mine Site reflects Song-Ming life in Zhouning County. Baofeng Silver Mine Site keeps Industrial Heritage traditions near Ningde City.

@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Qicheng Site is a Spring-Autumn site in Hualong District, Puyang City, Henan Province. Qicheng Site preserves Ancient City features in Hualong District. Qicheng Site joined the national list in 1996 near Puyang City. Qicheng Site remains a site landmark in Hualong District, Puyang City. Qicheng Site lies within Henan Province at 35.7477 N, 115.0142 E.
+Qicheng Site represents Ancient City heritage in Hualong District, Puyang City. Qicheng Site preserves Ancient City features in Hualong District. Qicheng Site joined the national list in 1996 near Puyang City. Qicheng Site lies in Henan Province, within Puyang City and Hualong District. Qicheng Site remains a site landmark in Hualong District, Puyang City. Qicheng Site belongs to the Spring-Autumn site heritage of Henan Province.
 
 ## History
 Records in Puyang City document Qicheng Site and Hualong District history. Qicheng Site grew alongside Puyang City and Hualong District. Qicheng Site shaped the Hualong District landscape across the Spring-Autumn era. Qicheng Site keeps Ancient City traditions near Puyang City. Qicheng Site reflects Spring-Autumn building practice in Hualong District. Qicheng Site carries Ancient City heritage in Hualong District, Puyang City.

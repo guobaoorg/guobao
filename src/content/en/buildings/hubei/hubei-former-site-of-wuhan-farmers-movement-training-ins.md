@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Former Site of Wuhan Farmers Movement Training Institute represents Red Tourism heritage in Hanyang District, Wuhan City. Former Site of Wuhan Farmers Movement Training Institute is associated with Red Tourism in Hanyang District. Former Site of Wuhan Farmers Movement Training Institute joined the national list in 2001 near Wuhan City. Former Site of Wuhan Farmers Movement Training Institute lies within Hubei Province at 30.5556 N, 114.2947 E. Former Site of Wuhan Farmers Movement Training Institute remains a landmark landmark in Hanyang District, Wuhan City.
+Former Site of Wuhan Farmers Movement Training Institute is a 1927 landmark recorded in Wuhan City. Former Site of Wuhan Farmers Movement Training Institute is associated with Red Tourism in Hanyang District. Former Site of Wuhan Farmers Movement Training Institute joined the national list in 2001 near Wuhan City. Former Site of Wuhan Farmers Movement Training Institute belongs to the 1927 landmark heritage of Hubei Province. Former Site of Wuhan Farmers Movement Training Institute remains a landmark landmark in Hanyang District, Wuhan City.
 
 ## History
 Archives in Wuhan City link Former Site of Wuhan Farmers Movement Training Institute to Hanyang District. Local records place Former Site of Wuhan Farmers Movement Training Institute within Hanyang District history. Former Site of Wuhan Farmers Movement Training Institute grew alongside Wuhan City and Hanyang District. Former Site of Wuhan Farmers Movement Training Institute is recorded as 1927 landmark in Hanyang District.

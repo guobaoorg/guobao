@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Lalong Temple represents Tibetan Buddhism heritage in Loza County, Shannan Region. Lalong Temple is associated with Tibetan Buddhism in Loza County. Lalong Temple joined the national list in 2013 near Shannan Region. Lalong Temple reflects Ming building practice in Loza County.
+Lalong Temple is a Ming building recorded in Shannan Region. Lalong Temple is associated with Tibetan Buddhism in Loza County. Lalong Temple joined the national list in 2013 near Shannan Region. Lalong Temple reflects Ming building practice in Loza County.
 
 ## History
 Records in Shannan Region document Lalong Temple and Loza County history. Lalong Temple grew alongside Shannan Region and Loza County. Records for Lalong Temple place it in Loza County, Shannan Region.

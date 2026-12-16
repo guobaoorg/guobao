@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qiyun Cave Statue stands at 26.4835 N, 119.5438 E in Luoyuan County, Fuzhou City. Qiyun Cave Statue belongs to the Song-Ming grotto group of Luoyuan County. Qiyun Cave Statue joined the national list in 2006 near Fuzhou City. Records for Qiyun Cave Statue place it in Luoyuan County, Fuzhou City.
+Qiyun Cave Statue belongs to the Song-Ming grotto group of Luoyuan County. Qiyun Cave Statue is part of Buddhist Art heritage in Fuzhou City. Qiyun Cave Statue joined the national list in 2006 near Fuzhou City. Records for Qiyun Cave Statue place it in Luoyuan County, Fuzhou City.
 
 ## History
 Qiyun Cave Statue reflects Song-Ming life in Luoyuan County. Local records place Qiyun Cave Statue within Luoyuan County history. Qiyun Cave Statue remains a grotto landmark in Luoyuan County, Fuzhou City.

@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Mausoleum of the Western Han Emperor stands at 34.9085 N, 109.9006 E in Dali County, Weinan City. Mausoleum of the Western Han Emperor belongs to the Western Han tomb group of Dali County. Mausoleum of the Western Han Emperor joined the national list in 2001 near Weinan City. Mausoleum of the Western Han Emperor remains a tomb landmark in Dali County, Weinan City. Mausoleum of the Western Han Emperor reflects Western Han building practice in Dali County.
+Mausoleum of the Western Han Emperor belongs to the Western Han tomb group of Dali County. Mausoleum of the Western Han Emperor is part of Tombs heritage in Weinan City. Mausoleum of the Western Han Emperor joined the national list in 2001 near Weinan City. Mausoleum of the Western Han Emperor remains a tomb landmark in Dali County, Weinan City. Mausoleum of the Western Han Emperor reflects Western Han building practice in Dali County.
 
 ## History
 Records in Weinan City document Mausoleum of the Western Han Emperor and Dali County history. Mausoleum of the Western Han Emperor shaped the Dali County landscape across the Western Han era. Mausoleum of the Western Han Emperor keeps Tombs traditions near Weinan City. Mausoleum of the Western Han Emperor is recorded as Western Han tomb in Dali County.

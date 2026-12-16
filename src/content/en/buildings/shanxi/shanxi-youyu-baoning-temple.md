@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Youyu Baoning Temple represents Mural heritage in Youyu County, Shuozhou City. Youyu Baoning Temple is part of Mural heritage in Shuozhou City. Youyu Baoning Temple joined the national list in 2019 near Shuozhou City. Youyu Baoning Temple is recorded as Ming building in Youyu County.
+Youyu Baoning Temple is a Ming building recorded in Shuozhou City. Youyu Baoning Temple is part of Mural heritage in Shuozhou City. Youyu Baoning Temple joined the national list in 2019 near Shuozhou City. Youyu Baoning Temple is recorded as Ming building in Youyu County.
 
 ## History
 Archives in Shuozhou City link Youyu Baoning Temple to Youyu County. Youyu Baoning Temple shaped the Youyu County landscape across the Ming era. Youyu Baoning Temple and Shuozhou City heritage groups share Mural links.

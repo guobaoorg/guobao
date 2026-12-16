@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tongguan Ancient City stands at 34.5455 N, 110.2411 E in Tongguan County, Weinan City. Tongguan Ancient City belongs to the Tang-Ming site group of Tongguan County. Tongguan Ancient City joined the national list in 2013 near Weinan City. Tongguan Ancient City and Weinan City heritage groups share Ancient City links.
+Tongguan Ancient City belongs to the Tang-Ming site group of Tongguan County. Tongguan Ancient City is part of Ancient City heritage in Weinan City. Tongguan Ancient City joined the national list in 2013 near Weinan City. Tongguan Ancient City and Weinan City heritage groups share Ancient City links.
 
 ## History
 Tongguan Ancient City reflects Tang-Ming life in Tongguan County. Tongguan Ancient City shaped the Tongguan County landscape across the Tang-Ming era. Tongguan Ancient City reflects Tang-Ming building practice in Tongguan County.

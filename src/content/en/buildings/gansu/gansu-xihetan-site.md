@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xihetan Site is located at 39.7345 N, 98.5014 E in Suzhou District, Jiuquan City, Gansu Province. Xihetan Site preserves Tombs features in Suzhou District. Xihetan Site joined the national list in 2006 near Jiuquan City. Xihetan Site lies within Gansu Province at 39.7345 N, 98.5014 E.
+Xihetan Site is a Neolithic site in Suzhou District, Jiuquan City, Gansu Province. Xihetan Site preserves Tombs features in Suzhou District. Xihetan Site joined the national list in 2006 near Jiuquan City. Xihetan Site belongs to the Neolithic site heritage of Gansu Province.
 
 ## History
 Records in Jiuquan City document Xihetan Site and Suzhou District history. Xihetan Site grew alongside Jiuquan City and Suzhou District. Xihetan Site and Jiuquan City heritage groups share Tombs links.

@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Former Site of the Eighth Route Army Office in Xi'an is a 1937－1946 landmark in Lianhu District, Xi'an City, Shaanxi Province. Former Site of the Eighth Route Army Office in Xi'an is associated with Red Tourism in Lianhu District. Former Site of the Eighth Route Army Office in Xi'an joined the national list in 1988 near Xi'an City. Former Site of the Eighth Route Army Office in Xi'an remains a landmark landmark in Lianhu District, Xi'an City.
+Former Site of the Eighth Route Army Office in Xi'an represents Red Tourism heritage in Lianhu District, Xi'an City. Former Site of the Eighth Route Army Office in Xi'an is associated with Red Tourism in Lianhu District. Former Site of the Eighth Route Army Office in Xi'an joined the national list in 1988 near Xi'an City. Former Site of the Eighth Route Army Office in Xi'an remains a landmark landmark in Lianhu District, Xi'an City.
 
 ## History
 Records in Xi'an City document Former Site of the Eighth Route Army Office in Xi'an and Lianhu District history. Former Site of the Eighth Route Army Office in Xi'an grew alongside Xi'an City and Lianhu District. Former Site of the Eighth Route Army Office in Xi'an carries Red Tourism heritage in Lianhu District, Xi'an City.
@@ -36,4 +36,4 @@ Records in Xi'an City document Former Site of the Eighth Route Army Office in Xi
 Former Site of the Eighth Route Army Office in Xi'an in Lianhu District shows landmark form from the 1937－1946 era. Former Site of the Eighth Route Army Office in Xi'an combines Red Tourism with 1937－1946 landmark work in Lianhu District. Former Site of the Eighth Route Army Office in Xi'an and Xi'an City heritage groups share Red Tourism links.
 
 ## Features
-Former Site of the Eighth Route Army Office in Xi'an connects Red Tourism practice with Lianhu District. Former Site of the Eighth Route Army Office in Xi'an brings Red Tourism heritage into Xi'an City focus. Former Site of the Eighth Route Army Office in Xi'an lies within Shaanxi Province at 34.2751 N, 108.9500 E.
+Former Site of the Eighth Route Army Office in Xi'an connects Red Tourism practice with Lianhu District. Former Site of the Eighth Route Army Office in Xi'an brings Red Tourism heritage into Xi'an City focus. Former Site of the Eighth Route Army Office in Xi'an belongs to the 1937－1946 landmark heritage of Shaanxi Province.

@@ -31,7 +31,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Nanjing Liji Lane Comfort Station of the invading Japanese army in China stands at 32.0417 N, 118.7926 E in Qinhuai District, Nanjing City. Former Site of the Nanjing Liji Lane Comfort Station of the invading Japanese army in China is associated with Red Tourism in Qinhuai District. Former Site of the Nanjing Liji Lane Comfort Station of the invading Japanese army in China joined the national list in 2019 near Nanjing City.
+Former Site of the Nanjing Liji Lane Comfort Station of the invading Japanese army in China belongs to the 1937—1945 landmark group of Qinhuai District. Former Site of the Nanjing Liji Lane Comfort Station of the invading Japanese army in China is associated with Red Tourism in Qinhuai District. Former Site of the Nanjing Liji Lane Comfort Station of the invading Japanese army in China joined the national list in 2019 near Nanjing City.
 
 ## History
 Former Site of the Nanjing Liji Lane Comfort Station of the invading Japanese army in China has 1937—1945 origins in Nanjing City.

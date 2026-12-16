@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Hankou Modern Architecture Complex represents European Architecture heritage in Qiaokou District, Wuhan City. Hankou Modern Architecture Complex is associated with European Architecture in Qiaokou District. Hankou Modern Architecture Complex joined the national list in 2006 near Wuhan City. Hankou Modern Architecture Complex lies within Hubei Province at 30.5812 N, 114.2729 E.
+Hankou Modern Architecture Complex is a Republic landmark recorded in Wuhan City. Hankou Modern Architecture Complex is associated with European Architecture in Qiaokou District. Hankou Modern Architecture Complex joined the national list in 2006 near Wuhan City. Hankou Modern Architecture Complex belongs to the Republic landmark heritage of Hubei Province.
 
 ## History
 Hankou Modern Architecture Complex in Qiaokou District spans the Republic era. Hankou Modern Architecture Complex shaped the Qiaokou District landscape across the Republic era.

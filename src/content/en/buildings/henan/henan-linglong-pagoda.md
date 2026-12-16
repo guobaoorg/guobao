@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Linglong Pagoda is located at 35.0003 N, 113.7854 E in Yuanyang County, Xinxiang City, Henan Province. Linglong Pagoda preserves Pavilion Style features in Yuanyang County. Linglong Pagoda joined the national list in 2013 near Xinxiang City. Linglong Pagoda lies within Henan Province at 35.0003 N, 113.7854 E.
+Linglong Pagoda is a Song building in Yuanyang County, Xinxiang City, Henan Province. Linglong Pagoda preserves Pavilion Style features in Yuanyang County. Linglong Pagoda joined the national list in 2013 near Xinxiang City. Linglong Pagoda belongs to the Song building heritage of Henan Province.
 
 ## History
 Linglong Pagoda has Song origins in Xinxiang City. Local records place Linglong Pagoda within Yuanyang County history. Linglong Pagoda is recorded as Song building in Yuanyang County.

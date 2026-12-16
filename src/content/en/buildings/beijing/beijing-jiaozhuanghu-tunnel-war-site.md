@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiaozhuanghu Tunnel War Site is a 1943 landmark in Shunyi District, Beijing City, Beijing City. Jiaozhuanghu Tunnel War Site is part of Red Tourism heritage in Beijing City. Jiaozhuanghu Tunnel War Site joined the national list in 2013 near Beijing City. Jiaozhuanghu Tunnel War Site and Beijing City heritage groups share Red Tourism links.
+Jiaozhuanghu Tunnel War Site represents Red Tourism heritage in Shunyi District, Beijing City. Jiaozhuanghu Tunnel War Site is part of Red Tourism heritage in Beijing City. Jiaozhuanghu Tunnel War Site joined the national list in 2013 near Beijing City. Jiaozhuanghu Tunnel War Site and Beijing City heritage groups share Red Tourism links.
 
 ## History
 Records in Beijing City document Jiaozhuanghu Tunnel War Site and Shunyi District history. Records for Jiaozhuanghu Tunnel War Site place it in Shunyi District, Beijing City.

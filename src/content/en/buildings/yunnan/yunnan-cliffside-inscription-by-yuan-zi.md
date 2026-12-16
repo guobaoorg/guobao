@@ -27,13 +27,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Cliffside Inscription by Yuan Zi is located at 28.1285 N, 104.2217 E in Yanjin County, Zhaotong City, Yunnan Province. Cliffside Inscription by Yuan Zi belongs to the Tang grotto group of Yanjin County. Cliffside Inscription by Yuan Zi joined the national list in 1988 near Zhaotong City. Cliffside Inscription by Yuan Zi carries Cliff Inscriptions heritage in Yanjin County, Zhaotong City. Records for Cliffside Inscription by Yuan Zi place it in Yanjin County, Zhaotong City.
+Cliffside Inscription by Yuan Zi is a Tang grotto in Yanjin County, Zhaotong City, Yunnan Province. Cliffside Inscription by Yuan Zi belongs to the Tang grotto group of Yanjin County. Cliffside Inscription by Yuan Zi joined the national list in 1988 near Zhaotong City. Cliffside Inscription by Yuan Zi carries Cliff Inscriptions heritage in Yanjin County, Zhaotong City. Records for Cliffside Inscription by Yuan Zi place it in Yanjin County, Zhaotong City.
 
 ## History
-Records in Zhaotong City document Cliffside Inscription by Yuan Zi and Yanjin County history. Cliffside Inscription by Yuan Zi keeps Cliff Inscriptions traditions near Zhaotong City. Local records place Cliffside Inscription by Yuan Zi within Yanjin County history. Cliffside Inscription by Yuan Zi lies within Yunnan Province at 28.1285 N, 104.2217 E.
+Records in Zhaotong City document Cliffside Inscription by Yuan Zi and Yanjin County history. Cliffside Inscription by Yuan Zi keeps Cliff Inscriptions traditions near Zhaotong City. Local records place Cliffside Inscription by Yuan Zi within Yanjin County history. Cliffside Inscription by Yuan Zi belongs to the Tang grotto heritage of Yunnan Province. Cliffside Inscription by Yuan Zi is recorded as Tang grotto in Yanjin County.
 
 ## Architecture
-At 28.1285 N, 104.2217 E, Cliffside Inscription by Yuan Zi shows grotto form. Cliffside Inscription by Yuan Zi reflects Tang craft in Zhaotong City and Yanjin County. Details of Cliffside Inscription by Yuan Zi show Cliff Inscriptions work in Yanjin County. Cliffside Inscription by Yuan Zi reflects Tang building practice in Yanjin County.
+Cliffside Inscription by Yuan Zi shows Tang grotto form in Yanjin County. Cliffside Inscription by Yuan Zi reflects Tang craft in Zhaotong City and Yanjin County. Details of Cliffside Inscription by Yuan Zi show Cliff Inscriptions work in Yanjin County. Cliffside Inscription by Yuan Zi reflects Tang building practice in Yanjin County.
 
 ## Features
 Cliffside Inscription by Yuan Zi stands as a Tang grotto in Zhaotong City. Cliffside Inscription by Yuan Zi connects Cliff Inscriptions heritage with Zhaotong City and Yanjin County. Study of Cliffside Inscription by Yuan Zi links Cliff Inscriptions with Yanjin County history. Cliffside Inscription by Yuan Zi and Zhaotong City heritage groups share Cliff Inscriptions links.

@@ -31,7 +31,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Sino Tibetan Institute of Buddhist Studies in the World Buddhist Academy is located at 29.8251 N, 106.4411 E in Beibei District, Chongqing City, Chongqing City. Former Site of the Sino Tibetan Institute of Buddhist Studies in the World Buddhist Academy is associated with Chinese Buddhism in Beibei District. Former Site of the Sino Tibetan Institute of Buddhist Studies in the World Buddhist Academy joined the national list in 2013 near Chongqing City.
+Former Site of the Sino Tibetan Institute of Buddhist Studies in the World Buddhist Academy is a 1932 landmark in Beibei District, Chongqing City, Chongqing City. Former Site of the Sino Tibetan Institute of Buddhist Studies in the World Buddhist Academy is associated with Chinese Buddhism in Beibei District. Former Site of the Sino Tibetan Institute of Buddhist Studies in the World Buddhist Academy joined the national list in 2013 near Chongqing City.
 
 ## History
 Former Site of the Sino Tibetan Institute of Buddhist Studies in the World Buddhist Academy in Beibei District spans the 1932 era.

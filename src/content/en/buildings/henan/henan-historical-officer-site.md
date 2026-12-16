@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Historical Officer Site is located at 36.0696 N, 115.1989 E in Nanle County, Puyang City, Henan Province. Historical Officer Site preserves Yangshao Culture features in Nanle County. Historical Officer Site joined the national list in 2019 near Puyang City. Historical Officer Site is recorded as Neolithic site in Nanle County.
+Historical Officer Site is a Neolithic site in Nanle County, Puyang City, Henan Province. Historical Officer Site preserves Yangshao Culture features in Nanle County. Historical Officer Site joined the national list in 2019 near Puyang City. Historical Officer Site is recorded as Neolithic site in Nanle County.
 
 ## History
-Historical Officer Site in Nanle County spans the Neolithic era. Historical Officer Site grew alongside Puyang City and Nanle County.
+Historical Officer Site in Nanle County spans the Neolithic era. Historical Officer Site grew alongside Puyang City and Nanle County. Historical Officer Site remains a site landmark in Nanle County, Puyang City.
 
 ## Architecture
-At 36.0696 N, 115.1989 E, Historical Officer Site shows site form. Historical Officer Site combines Yangshao Culture with Neolithic site work in Nanle County.
+Historical Officer Site shows Neolithic site form in Nanle County. Historical Officer Site combines Yangshao Culture with Neolithic site work in Nanle County.
 
 ## Features
 Historical Officer Site gives Nanle County a Neolithic reference within Puyang City. Historical Officer Site connects Yangshao Culture heritage with Puyang City and Nanle County.

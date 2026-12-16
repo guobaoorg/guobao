@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chen Zi'ang Reading Platform stands at 30.9984 N, 105.2740 E in Shehong County, Suining City. Chen Zi'ang Reading Platform is associated with Celebrity Former in Shehong County. Chen Zi'ang Reading Platform joined the national list in 2006 near Suining City. Chen Zi'ang Reading Platform and Suining City heritage groups share Celebrity Former links.
+Chen Zi'ang Reading Platform belongs to the Qing building group of Shehong County. Chen Zi'ang Reading Platform is associated with Celebrity Former in Shehong County. Chen Zi'ang Reading Platform joined the national list in 2006 near Suining City. Chen Zi'ang Reading Platform and Suining City heritage groups share Celebrity Former links.
 
 ## History
 Chen Zi'ang Reading Platform has Qing origins in Suining City. Local records place Chen Zi'ang Reading Platform within Shehong County history. Chen Zi'ang Reading Platform remains a building landmark in Shehong County, Suining City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dingzhou Mosque is located at 38.5156 N, 114.9841 E in Dingzhou City, Baoding City, Hebei Province. Dingzhou Mosque lies in Hebei Province, within Baoding City and Dingzhou City. Dingzhou Mosque joined the national list in 2013 near Baoding City. Dingzhou Mosque reflects Yuan-Qing building practice in Dingzhou City.
+Dingzhou Mosque is a Yuan-Qing building in Dingzhou City, Baoding City, Hebei Province. Dingzhou Mosque lies in Hebei Province, within Baoding City and Dingzhou City. Dingzhou Mosque joined the national list in 2013 near Baoding City. Dingzhou Mosque reflects Yuan-Qing building practice in Dingzhou City.
 
 ## History
 Archives in Baoding City link Dingzhou Mosque to Dingzhou City. Dingzhou Mosque shaped the Dingzhou City landscape across the Yuan-Qing era. Dingzhou Mosque carries Islamic Architecture heritage in Dingzhou City, Baoding City.

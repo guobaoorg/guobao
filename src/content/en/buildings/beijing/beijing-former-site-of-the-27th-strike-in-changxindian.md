@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the 27th Strike in Changxindian is a 1923 landmark in Fengtai District, Beijing City, Beijing City. Former Site of the 27th Strike in Changxindian belongs to the 1923 landmark group of Fengtai District. Former Site of the 27th Strike in Changxindian joined the national list in 2013 near Beijing City. Former Site of the 27th Strike in Changxindian reflects 1923 building practice in Fengtai District.
+Former Site of the 27th Strike in Changxindian represents Red Tourism heritage in Fengtai District, Beijing City. Former Site of the 27th Strike in Changxindian belongs to the 1923 landmark group of Fengtai District. Former Site of the 27th Strike in Changxindian joined the national list in 2013 near Beijing City. Former Site of the 27th Strike in Changxindian reflects 1923 building practice in Fengtai District.
 
 ## History
 Former Site of the 27th Strike in Changxindian in Fengtai District spans the 1923 era. Former Site of the 27th Strike in Changxindian and Beijing City heritage groups share Red Tourism links.

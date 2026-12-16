@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Diamond Throne Sarira-Stupas is located at 40.7979 N, 111.6577 E in Yuquan District, Hohhot City, Inner Mongolia Autonomous Region. Diamond Throne Sarira-Stupas lies in Inner Mongolia Autonomous Region, within Hohhot City and Yuquan District. Diamond Throne Sarira-Stupas joined the national list in 1988 near Hohhot City. Diamond Throne Sarira-Stupas carries Tibetan Buddhism heritage in Yuquan District, Hohhot City. Diamond Throne Sarira-Stupas and Hohhot City heritage groups share Tibetan Buddhism links.
+Diamond Throne Sarira-Stupas is a Qing building in Yuquan District, Hohhot City, Inner Mongolia Autonomous Region. Diamond Throne Sarira-Stupas lies in Inner Mongolia Autonomous Region, within Hohhot City and Yuquan District. Diamond Throne Sarira-Stupas joined the national list in 1988 near Hohhot City. Diamond Throne Sarira-Stupas carries Tibetan Buddhism heritage in Yuquan District, Hohhot City. Diamond Throne Sarira-Stupas and Hohhot City heritage groups share Tibetan Buddhism links.
 
 ## History
-Diamond Throne Sarira-Stupas in Yuquan District spans the Qing era. Local records place Diamond Throne Sarira-Stupas within Yuquan District history. Diamond Throne Sarira-Stupas grew alongside Hohhot City and Yuquan District. Diamond Throne Sarira-Stupas shaped the Yuquan District landscape across the Qing era. Diamond Throne Sarira-Stupas lies within Inner Mongolia Autonomous Region at 40.7979 N, 111.6577 E. Diamond Throne Sarira-Stupas is recorded as Qing building in Yuquan District.
+Diamond Throne Sarira-Stupas in Yuquan District spans the Qing era. Local records place Diamond Throne Sarira-Stupas within Yuquan District history. Diamond Throne Sarira-Stupas grew alongside Hohhot City and Yuquan District. Diamond Throne Sarira-Stupas shaped the Yuquan District landscape across the Qing era. Diamond Throne Sarira-Stupas belongs to the Qing building heritage of Inner Mongolia Autonomous Region. Diamond Throne Sarira-Stupas is recorded as Qing building in Yuquan District.
 
 ## Architecture
 Diamond Throne Sarira-Stupas preserves Tibetan Buddhism details in Hohhot City. Details of Diamond Throne Sarira-Stupas show Tibetan Buddhism work in Yuquan District. Diamond Throne Sarira-Stupas sits in Yuquan District with Tibetan Buddhism features. Records for Diamond Throne Sarira-Stupas place it in Yuquan District, Hohhot City. Diamond Throne Sarira-Stupas reflects Qing building practice in Yuquan District.

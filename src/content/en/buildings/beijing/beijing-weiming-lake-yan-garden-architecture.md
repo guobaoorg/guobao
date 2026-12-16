@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Weiming Lake Yan Garden Architecture stands at 39.9935 N, 116.3040 E in Haidian District, Beijing City. Weiming Lake Yan Garden Architecture lies in Beijing City, within Beijing City and Haidian District. Weiming Lake Yan Garden Architecture joined the national list in 2001 near Beijing City. Records for Weiming Lake Yan Garden Architecture place it in Haidian District, Beijing City. Weiming Lake Yan Garden Architecture lies within Beijing City at 39.9935 N, 116.3040 E.
+Weiming Lake Yan Garden Architecture belongs to the Modern landmark group of Haidian District. Weiming Lake Yan Garden Architecture lies in Beijing City, within Beijing City and Haidian District. Weiming Lake Yan Garden Architecture joined the national list in 2001 near Beijing City. Records for Weiming Lake Yan Garden Architecture place it in Haidian District, Beijing City. Weiming Lake Yan Garden Architecture belongs to the Modern landmark heritage of Beijing City.
 
 ## History
 Weiming Lake Yan Garden Architecture in Haidian District spans the Modern era. Weiming Lake Yan Garden Architecture grew alongside Beijing City and Haidian District. Weiming Lake Yan Garden Architecture shaped the Haidian District landscape across the Modern era. Weiming Lake Yan Garden Architecture carries Gable and heritage in Haidian District, Beijing City. Weiming Lake Yan Garden Architecture is recorded as Modern landmark in Haidian District.

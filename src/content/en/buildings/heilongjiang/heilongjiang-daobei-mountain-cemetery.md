@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Daobei Mountain Cemetery is located at 45.3132 N, 130.9280 E in Jiguan District, Jixi City, Heilongjiang Province. Daobei Mountain Cemetery belongs to the Neolithic tomb group of Jiguan District. Daobei Mountain Cemetery joined the national list in 2006 near Jixi City. Daobei Mountain Cemetery and Jixi City heritage groups share Tombs links.
+Daobei Mountain Cemetery is a Neolithic tomb in Jiguan District, Jixi City, Heilongjiang Province. Daobei Mountain Cemetery belongs to the Neolithic tomb group of Jiguan District. Daobei Mountain Cemetery joined the national list in 2006 near Jixi City. Daobei Mountain Cemetery and Jixi City heritage groups share Tombs links.
 
 ## History
 Records in Jixi City document Daobei Mountain Cemetery and Jiguan District history. Local records place Daobei Mountain Cemetery within Jiguan District history. Daobei Mountain Cemetery remains a tomb landmark in Jiguan District, Jixi City.
 
 ## Architecture
-Daobei Mountain Cemetery in Jiguan District shows tomb form from the Neolithic era.
+Daobei Mountain Cemetery in Jiguan District shows tomb form from the Neolithic era. Records for Daobei Mountain Cemetery place it in Jiguan District, Jixi City.
 
 ## Features
 Daobei Mountain Cemetery links Jiguan District with Jixi City history. Study of Daobei Mountain Cemetery links Tombs with Jiguan District history.

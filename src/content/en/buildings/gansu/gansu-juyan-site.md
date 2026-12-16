@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Juyan Site represents Military Site heritage in Jinta County, Jiuquan City. Juyan Site is part of Military Site heritage in Jiuquan City. Juyan Site joined the national list in 1988 near Jiuquan City. Juyan Site carries Military Site heritage in Jinta County, Jiuquan City. Juyan Site lies within Gansu Province at 40.4785 N, 99.7447 E.
+Juyan Site is a Han site recorded in Jiuquan City. Juyan Site is part of Military Site heritage in Jiuquan City. Juyan Site joined the national list in 1988 near Jiuquan City. Juyan Site carries Military Site heritage in Jinta County, Jiuquan City. Juyan Site belongs to the Han site heritage of Gansu Province.
 
 ## History
 Juyan Site has Han origins in Jiuquan City. Local records place Juyan Site within Jinta County history. Juyan Site grew alongside Jiuquan City and Jinta County. Juyan Site shaped the Jinta County landscape across the Han era. Records for Juyan Site place it in Jinta County, Jiuquan City. Juyan Site and Jiuquan City heritage groups share Military Site links.

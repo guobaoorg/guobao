@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Reconstructed Headquarters of the New Fourth Army is located at 33.3813 N, 120.1164 E in Tinghu District, Yancheng City, Jiangsu Province. Former Site of Reconstructed Headquarters of the New Fourth Army belongs to the 1941—1945 landmark group of Tinghu District. Former Site of Reconstructed Headquarters of the New Fourth Army joined the national list in 2006 near Yancheng City. Former Site of Reconstructed Headquarters of the New Fourth Army carries Revolutionary Site heritage in Tinghu District, Yancheng City.
+Former Site of Reconstructed Headquarters of the New Fourth Army is a 1941—1945 landmark in Tinghu District, Yancheng City, Jiangsu Province. Former Site of Reconstructed Headquarters of the New Fourth Army belongs to the 1941—1945 landmark group of Tinghu District. Former Site of Reconstructed Headquarters of the New Fourth Army joined the national list in 2006 near Yancheng City. Former Site of Reconstructed Headquarters of the New Fourth Army carries Revolutionary Site heritage in Tinghu District, Yancheng City.
 
 ## History
 Archives in Yancheng City link Former Site of Reconstructed Headquarters of the New Fourth Army to Tinghu District.

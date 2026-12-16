@@ -31,7 +31,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the First Regiment Headquarters of the First Division of the First Army of the Workers and Peasants Revolutionary Army represents Revolutionary Site heritage in Xiushui County, Jiujiang City. Former Site of the First Regiment Headquarters of the First Division of the First Army of the Workers and Peasants Revolutionary Army is associated with Revolutionary Site in Xiushui County. Former Site of the First Regiment Headquarters of the First Division of the First Army of the Workers and Peasants Revolutionary Army joined the national list in 2019 near Jiujiang City.
+Former Site of the First Regiment Headquarters of the First Division of the First Army of the Workers and Peasants Revolutionary Army is a 1927 landmark recorded in Jiujiang City. Former Site of the First Regiment Headquarters of the First Division of the First Army of the Workers and Peasants Revolutionary Army is associated with Revolutionary Site in Xiushui County. Former Site of the First Regiment Headquarters of the First Division of the First Army of the Workers and Peasants Revolutionary Army joined the national list in 2019 near Jiujiang City.
 
 ## History
 Archives in Jiujiang City link Former Site of the First Regiment Headquarters of the First Division of the First Army of the Workers and Peasants Revolutionary Army to Xiushui County.

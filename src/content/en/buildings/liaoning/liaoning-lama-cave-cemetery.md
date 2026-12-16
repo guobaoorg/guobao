@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Lama Cave Cemetery represents Ethnic Minorities heritage in Beipiao City, Chaoyang City. Lama Cave Cemetery is part of Ethnic Minorities heritage in Chaoyang City. Lama Cave Cemetery joined the national list in 2013 near Chaoyang City. Lama Cave Cemetery and Chaoyang City heritage groups share Ethnic Minorities links.
+Lama Cave Cemetery is a Three Kingdoms tomb recorded in Chaoyang City. Lama Cave Cemetery is part of Ethnic Minorities heritage in Chaoyang City. Lama Cave Cemetery joined the national list in 2013 near Chaoyang City. Lama Cave Cemetery and Chaoyang City heritage groups share Ethnic Minorities links.
 
 ## History
 Lama Cave Cemetery in Beipiao City spans the Three Kingdoms era. Lama Cave Cemetery grew alongside Chaoyang City and Beipiao City. Records for Lama Cave Cemetery place it in Beipiao City, Chaoyang City.

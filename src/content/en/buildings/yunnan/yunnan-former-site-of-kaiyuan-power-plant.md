@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Kaiyuan Power Plant stands at 23.7170 N, 103.2653 E in Kaiyuan City, Honghe Hani and Yi Autonomous Prefecture. Former Site of Kaiyuan Power Plant lies in Yunnan Province, within Honghe Hani and Yi Autonomous Prefecture and Kaiyuan City. Former Site of Kaiyuan Power Plant joined the national list in 2019 near Honghe Hani and Yi Autonomous Prefecture. Former Site of Kaiyuan Power Plant carries Industrial Heritage heritage in Kaiyuan City, Honghe Hani and Yi Autonomous Prefecture.
+Former Site of Kaiyuan Power Plant belongs to the 1956 landmark group of Kaiyuan City. Former Site of Kaiyuan Power Plant lies in Yunnan Province, within Honghe Hani and Yi Autonomous Prefecture and Kaiyuan City. Former Site of Kaiyuan Power Plant joined the national list in 2019 near Honghe Hani and Yi Autonomous Prefecture. Former Site of Kaiyuan Power Plant carries Industrial Heritage heritage in Kaiyuan City, Honghe Hani and Yi Autonomous Prefecture.
 
 ## History
 Former Site of Kaiyuan Power Plant has 1956 origins in Honghe Hani and Yi Autonomous Prefecture.
 
 ## Architecture
-At 23.7170 N, 103.2653 E, Former Site of Kaiyuan Power Plant shows landmark form.
+Former Site of Kaiyuan Power Plant shows 1956 landmark form in Kaiyuan City.
 
 ## Features
 Former Site of Kaiyuan Power Plant gives Kaiyuan City a 1956 reference within Honghe Hani and Yi Autonomous Prefecture.

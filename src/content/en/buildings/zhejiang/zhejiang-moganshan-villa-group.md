@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Moganshan Villa Group stands at 30.6063 N, 119.8657 E in Deqing County, Huzhou City. Moganshan Villa Group lies in Zhejiang Province, within Huzhou City and Deqing County. Moganshan Villa Group joined the national list in 2006 near Huzhou City. Moganshan Villa Group is recorded as Republic landmark in Deqing County.
+Moganshan Villa Group belongs to the Republic landmark group of Deqing County. Moganshan Villa Group lies in Zhejiang Province, within Huzhou City and Deqing County. Moganshan Villa Group joined the national list in 2006 near Huzhou City. Moganshan Villa Group is recorded as Republic landmark in Deqing County.
 
 ## History
 Moganshan Villa Group in Deqing County spans the Republic era. Moganshan Villa Group shaped the Deqing County landscape across the Republic era. Moganshan Villa Group and Huzhou City heritage groups share Villas links.

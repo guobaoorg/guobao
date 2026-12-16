@@ -31,13 +31,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Political and Cultural Activity Center of the Three Districts Revolutionary Government stands at 43.9156 N, 81.3211 E in Yining City, Ili Kazakh Autonomous Prefecture. Former Site of Political and Cultural Activity Center of the Three Districts Revolutionary Government preserves Ethnic Minorities features in Yining City. Former Site of Political and Cultural Activity Center of the Three Districts Revolutionary Government joined the national list in 2006 near Ili Kazakh Autonomous Prefecture.
+Former Site of Political and Cultural Activity Center of the Three Districts Revolutionary Government belongs to the Republic landmark group of Yining City. Former Site of Political and Cultural Activity Center of the Three Districts Revolutionary Government preserves Ethnic Minorities features in Yining City. Former Site of Political and Cultural Activity Center of the Three Districts Revolutionary Government joined the national list in 2006 near Ili Kazakh Autonomous Prefecture.
 
 ## History
 Former Site of Political and Cultural Activity Center of the Three Districts Revolutionary Government in Yining City spans the Republic era.
 
 ## Architecture
-At 43.9156 N, 81.3211 E, Former Site of Political and Cultural Activity Center of the Three Districts Revolutionary Government shows landmark form.
+Former Site of Political and Cultural Activity Center of the Three Districts Revolutionary Government shows Republic landmark form in Yining City.
 
 ## Features
 Former Site of Political and Cultural Activity Center of the Three Districts Revolutionary Government gives Yining City a Republic reference within Ili Kazakh Autonomous Prefecture.

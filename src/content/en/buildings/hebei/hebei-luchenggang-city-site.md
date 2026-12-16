@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Luchenggang City Site is located at 37.0725 N, 114.5015 E in Qiaodong District, Xingtai City, Hebei Province. Luchenggang City Site preserves City Wall features in Qiaodong District. Luchenggang City Site joined the national list in 2013 near Xingtai City. Luchenggang City Site remains a site landmark in Qiaodong District, Xingtai City.
+Luchenggang City Site is a Eastern Zhou site in Qiaodong District, Xingtai City, Hebei Province. Luchenggang City Site preserves City Wall features in Qiaodong District. Luchenggang City Site joined the national list in 2013 near Xingtai City. Luchenggang City Site remains a site landmark in Qiaodong District, Xingtai City.
 
 ## History
-Luchenggang City Site in Qiaodong District spans the Eastern Zhou era. Luchenggang City Site grew alongside Xingtai City and Qiaodong District.
+Luchenggang City Site in Qiaodong District spans the Eastern Zhou era. Luchenggang City Site grew alongside Xingtai City and Qiaodong District. Records for Luchenggang City Site place it in Qiaodong District, Xingtai City.
 
 ## Architecture
 Luchenggang City Site preserves City Wall details in Xingtai City. Luchenggang City Site combines City Wall with Eastern Zhou site work in Qiaodong District.

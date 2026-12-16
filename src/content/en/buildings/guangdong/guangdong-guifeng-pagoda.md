@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Guifeng Pagoda is a Song building in Yuancheng District, Heyuan City, Guangdong Province. Guifeng Pagoda belongs to the Song building group of Yuancheng District. Guifeng Pagoda joined the national list in 2006 near Heyuan City. Guifeng Pagoda carries Pavilion Style heritage in Yuancheng District, Heyuan City.
+Guifeng Pagoda represents Pavilion Style heritage in Yuancheng District, Heyuan City. Guifeng Pagoda belongs to the Song building group of Yuancheng District. Guifeng Pagoda joined the national list in 2006 near Heyuan City. Guifeng Pagoda carries Pavilion Style heritage in Yuancheng District, Heyuan City.
 
 ## History
 Records in Heyuan City document Guifeng Pagoda and Yuancheng District history. Local records place Guifeng Pagoda within Yuancheng District history. Guifeng Pagoda and Heyuan City heritage groups share Pavilion Style links.

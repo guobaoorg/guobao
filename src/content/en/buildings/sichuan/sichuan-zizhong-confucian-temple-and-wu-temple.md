@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zizhong Confucian Temple and Wu Temple stands at 29.7833 N, 104.8492 E in Zizhong County, Neijiang City. Zizhong Confucian Temple and Wu Temple preserves Guandi Temple features in Zizhong County. Zizhong Confucian Temple and Wu Temple joined the national list in 2006 near Neijiang City. Zizhong Confucian Temple and Wu Temple reflects Qing building practice in Zizhong County.
+Zizhong Confucian Temple and Wu Temple belongs to the Qing building group of Zizhong County. Zizhong Confucian Temple and Wu Temple preserves Guandi Temple features in Zizhong County. Zizhong Confucian Temple and Wu Temple joined the national list in 2006 near Neijiang City. Zizhong Confucian Temple and Wu Temple reflects Qing building practice in Zizhong County.
 
 ## History
 Zizhong Confucian Temple and Wu Temple reflects Qing life in Zizhong County. Zizhong Confucian Temple and Wu Temple grew alongside Neijiang City and Zizhong County. Records for Zizhong Confucian Temple and Wu Temple place it in Zizhong County, Neijiang City.

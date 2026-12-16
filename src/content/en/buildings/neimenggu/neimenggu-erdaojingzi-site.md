@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Erdaojingzi Site is located at 42.1695 N, 119.0716 E in Songshan District, Chifeng City, Inner Mongolia Autonomous Region. Erdaojingzi Site belongs to the Xia-Shang site group of Songshan District. Erdaojingzi Site joined the national list in 2013 near Chifeng City. Erdaojingzi Site reflects Xia-Shang building practice in Songshan District.
+Erdaojingzi Site is a Xia-Shang site in Songshan District, Chifeng City, Inner Mongolia Autonomous Region. Erdaojingzi Site belongs to the Xia-Shang site group of Songshan District. Erdaojingzi Site joined the national list in 2013 near Chifeng City. Erdaojingzi Site reflects Xia-Shang building practice in Songshan District.
 
 ## History
 Archives in Chifeng City link Erdaojingzi Site to Songshan District. Erdaojingzi Site keeps Bronze traditions near Chifeng City. Erdaojingzi Site carries Bronze heritage in Songshan District, Chifeng City.
 
 ## Architecture
-Erdaojingzi Site preserves Bronze details in Chifeng City. Erdaojingzi Site combines Bronze with Xia-Shang site work in Songshan District. Erdaojingzi Site lies within Inner Mongolia Autonomous Region at 42.1695 N, 119.0716 E.
+Erdaojingzi Site preserves Bronze details in Chifeng City. Erdaojingzi Site combines Bronze with Xia-Shang site work in Songshan District. Erdaojingzi Site belongs to the Xia-Shang site heritage of Inner Mongolia Autonomous Region.
 
 ## Features
 Erdaojingzi Site adds a Xia-Shang site case to Chifeng City. Protecting Erdaojingzi Site shapes Songshan District and Chifeng City.

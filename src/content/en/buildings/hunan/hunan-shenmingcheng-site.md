@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Shenmingcheng Site is located at 29.4436 N, 111.6420 E in Linli County, Changde City, Hunan Province. Shenmingcheng Site is part of Chu Culture heritage in Changde City. Shenmingcheng Site joined the national list in 2013 near Changde City. Records for Shenmingcheng Site place it in Linli County, Changde City.
+Shenmingcheng Site is a Eastern Zhou site in Linli County, Changde City, Hunan Province. Shenmingcheng Site is part of Chu Culture heritage in Changde City. Shenmingcheng Site joined the national list in 2013 near Changde City. Records for Shenmingcheng Site place it in Linli County, Changde City.
 
 ## History
 Shenmingcheng Site in Linli County spans the Eastern Zhou era. Shenmingcheng Site grew alongside Changde City and Linli County. Shenmingcheng Site reflects Eastern Zhou building practice in Linli County.
 
 ## Architecture
-Shenmingcheng Site preserves Chu Culture details in Changde City. Shenmingcheng Site sits in Linli County with Chu Culture features. Shenmingcheng Site lies within Hunan Province at 29.4436 N, 111.6420 E.
+Shenmingcheng Site preserves Chu Culture details in Changde City. Shenmingcheng Site sits in Linli County with Chu Culture features. Shenmingcheng Site belongs to the Eastern Zhou site heritage of Hunan Province.
 
 ## Features
 Shenmingcheng Site connects Chu Culture practice with Linli County. Study of Shenmingcheng Site links Chu Culture with Linli County history.

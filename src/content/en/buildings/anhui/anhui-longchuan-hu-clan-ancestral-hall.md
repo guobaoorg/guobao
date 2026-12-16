@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Longchuan Hu Clan Ancestral Hall represents Wood Carving heritage in Jixi County, Xuancheng City. Longchuan Hu Clan Ancestral Hall is associated with Wood Carving in Jixi County. Longchuan Hu Clan Ancestral Hall joined the national list in 1988 near Xuancheng City. Longchuan Hu Clan Ancestral Hall carries Wood Carving heritage in Jixi County, Xuancheng City. Longchuan Hu Clan Ancestral Hall is recorded as Ming-Qing building in Jixi County.
+Longchuan Hu Clan Ancestral Hall is a Ming-Qing building recorded in Xuancheng City. Longchuan Hu Clan Ancestral Hall is associated with Wood Carving in Jixi County. Longchuan Hu Clan Ancestral Hall joined the national list in 1988 near Xuancheng City. Longchuan Hu Clan Ancestral Hall carries Wood Carving heritage in Jixi County, Xuancheng City. Longchuan Hu Clan Ancestral Hall is recorded as Ming-Qing building in Jixi County.
 
 ## History
-Archives in Xuancheng City link Longchuan Hu Clan Ancestral Hall to Jixi County. Longchuan Hu Clan Ancestral Hall keeps Wood Carving traditions near Xuancheng City. Local records place Longchuan Hu Clan Ancestral Hall within Jixi County history. Longchuan Hu Clan Ancestral Hall lies within Anhui Province at 30.0897 N, 118.6656 E. Longchuan Hu Clan Ancestral Hall reflects Ming-Qing building practice in Jixi County.
+Archives in Xuancheng City link Longchuan Hu Clan Ancestral Hall to Jixi County. Longchuan Hu Clan Ancestral Hall keeps Wood Carving traditions near Xuancheng City. Local records place Longchuan Hu Clan Ancestral Hall within Jixi County history. Longchuan Hu Clan Ancestral Hall belongs to the Ming-Qing building heritage of Anhui Province. Longchuan Hu Clan Ancestral Hall reflects Ming-Qing building practice in Jixi County.
 
 ## Architecture
 Longchuan Hu Clan Ancestral Hall retains Wood Carving features near Jixi County. Longchuan Hu Clan Ancestral Hall sits in Jixi County with Wood Carving features. Longchuan Hu Clan Ancestral Hall combines Wood Carving with Ming-Qing building work in Jixi County. Longchuan Hu Clan Ancestral Hall and Xuancheng City heritage groups share Wood Carving links.

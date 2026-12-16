@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Li Chongjun's Tomb stands at 34.7521 N, 109.1752 E in Fuping County, Weinan City. Li Chongjun's Tomb is part of Celebrity Tomb heritage in Weinan City. Li Chongjun's Tomb joined the national list in 2013 near Weinan City. Li Chongjun's Tomb remains a tomb landmark in Fuping County, Weinan City.
+Li Chongjun's Tomb belongs to the Tang tomb group of Fuping County. Li Chongjun's Tomb is part of Celebrity Tomb heritage in Weinan City. Li Chongjun's Tomb joined the national list in 2013 near Weinan City. Li Chongjun's Tomb remains a tomb landmark in Fuping County, Weinan City.
 
 ## History
 Li Chongjun's Tomb in Fuping County spans the Tang era. Li Chongjun's Tomb keeps Celebrity Tomb traditions near Weinan City. Li Chongjun's Tomb reflects Tang building practice in Fuping County.

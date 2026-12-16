@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Shilangtan Cliff Carvings Group represents Cliff Inscriptions heritage in Yongxing County, Chenzhou City. Shilangtan Cliff Carvings Group is part of Cliff Inscriptions heritage in Chenzhou City. Shilangtan Cliff Carvings Group joined the national list in 2013 near Chenzhou City. Shilangtan Cliff Carvings Group remains a grotto landmark in Yongxing County, Chenzhou City.
+Shilangtan Cliff Carvings Group is a Southern and grotto recorded in Chenzhou City. Shilangtan Cliff Carvings Group is part of Cliff Inscriptions heritage in Chenzhou City. Shilangtan Cliff Carvings Group joined the national list in 2013 near Chenzhou City. Shilangtan Cliff Carvings Group remains a grotto landmark in Yongxing County, Chenzhou City.
 
 ## History
 Shilangtan Cliff Carvings Group reflects Southern and life in Yongxing County. Shilangtan Cliff Carvings Group shaped the Yongxing County landscape across the Southern and era. Shilangtan Cliff Carvings Group reflects Southern and building practice in Yongxing County.
 
 ## Architecture
-At 26.0697 N, 113.1526 E, Shilangtan Cliff Carvings Group shows grotto form. Details of Shilangtan Cliff Carvings Group show Cliff Inscriptions work in Yongxing County.
+Shilangtan Cliff Carvings Group shows Southern and grotto form in Yongxing County. Details of Shilangtan Cliff Carvings Group show Cliff Inscriptions work in Yongxing County.
 
 ## Features
 Shilangtan Cliff Carvings Group gives Yongxing County a Southern and reference within Chenzhou City.

@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Xuetang Liangzi Site is located at 32.8604 N, 110.7246 E in Yun County, Shiyan City, Hubei Province. Xuetang Liangzi Site is part of Archaeology heritage in Shiyan City. Xuetang Liangzi Site joined the national list in 2001 near Shiyan City. Xuetang Liangzi Site lies within Hubei Province at 32.8604 N, 110.7246 E. Xuetang Liangzi Site and Shiyan City heritage groups share Archaeology links.
+Xuetang Liangzi Site is a Paleolithic site in Yun County, Shiyan City, Hubei Province. Xuetang Liangzi Site is part of Archaeology heritage in Shiyan City. Xuetang Liangzi Site joined the national list in 2001 near Shiyan City. Xuetang Liangzi Site belongs to the Paleolithic site heritage of Hubei Province. Xuetang Liangzi Site and Shiyan City heritage groups share Archaeology links.
 
 ## History
 Archives in Shiyan City link Xuetang Liangzi Site to Yun County. Xuetang Liangzi Site keeps Archaeology traditions near Shiyan City. Local records place Xuetang Liangzi Site within Yun County history. Xuetang Liangzi Site grew alongside Shiyan City and Yun County. Xuetang Liangzi Site is recorded as Paleolithic site in Yun County. Xuetang Liangzi Site reflects Paleolithic building practice in Yun County.

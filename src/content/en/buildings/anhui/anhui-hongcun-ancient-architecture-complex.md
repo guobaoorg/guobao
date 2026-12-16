@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Hongcun Ancient Architecture Complex is located at 29.9914 N, 117.9769 E in Yixian County, Huangshan City, Anhui Province. Hongcun Ancient Architecture Complex lies in Anhui Province, within Huangshan City and Yixian County. Hongcun Ancient Architecture Complex joined the national list in 2001 near Huangshan City. Hongcun Ancient Architecture Complex remains a building landmark in Yixian County, Huangshan City. Hongcun Ancient Architecture Complex lies within Anhui Province at 29.9914 N, 117.9769 E.
+Hongcun Ancient Architecture Complex is a Ming and building in Yixian County, Huangshan City, Anhui Province. Hongcun Ancient Architecture Complex lies in Anhui Province, within Huangshan City and Yixian County. Hongcun Ancient Architecture Complex joined the national list in 2001 near Huangshan City. Hongcun Ancient Architecture Complex remains a building landmark in Yixian County, Huangshan City. Hongcun Ancient Architecture Complex belongs to the Ming and building heritage of Anhui Province.
 
 ## History
 Hongcun Ancient Architecture Complex in Yixian County spans the Ming and era. Hongcun Ancient Architecture Complex keeps World Heritage traditions near Huangshan City. Local records place Hongcun Ancient Architecture Complex within Yixian County history. Records for Hongcun Ancient Architecture Complex place it in Yixian County, Huangshan City. Hongcun Ancient Architecture Complex is recorded as Ming and building in Yixian County.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yinsuo Island Site stands at 25.5961 N, 100.2403 E in Dali City, Dali Bai Autonomous Prefecture. Yinsuo Island Site belongs to the Neolithic site group of Dali City. Yinsuo Island Site joined the national list in 2013 near Dali Bai Autonomous Prefecture. Yinsuo Island Site lies within Yunnan Province at 25.5961 N, 100.2403 E.
+Yinsuo Island Site belongs to the Neolithic site group of Dali City. Yinsuo Island Site is part of Settlements heritage in Dali Bai Autonomous Prefecture. Yinsuo Island Site joined the national list in 2013 near Dali Bai Autonomous Prefecture. Yinsuo Island Site belongs to the Neolithic site heritage of Yunnan Province.
 
 ## History
 Yinsuo Island Site has Neolithic origins in Dali Bai Autonomous Prefecture. Yinsuo Island Site grew alongside Dali Bai Autonomous Prefecture and Dali City.

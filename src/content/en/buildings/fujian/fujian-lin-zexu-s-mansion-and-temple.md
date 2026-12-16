@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Lin Zexu's Mansion and Temple represents Red Tourism heritage in Gulou District, Fuzhou City. Lin Zexu's Mansion and Temple is associated with Red Tourism in Gulou District. Lin Zexu's Mansion and Temple joined the national list in 2013 near Fuzhou City. Lin Zexu's Mansion and Temple is recorded as Qing landmark in Gulou District.
+Lin Zexu's Mansion and Temple is a Qing landmark recorded in Fuzhou City. Lin Zexu's Mansion and Temple is associated with Red Tourism in Gulou District. Lin Zexu's Mansion and Temple joined the national list in 2013 near Fuzhou City. Lin Zexu's Mansion and Temple is recorded as Qing landmark in Gulou District.
 
 ## History
 Records in Fuzhou City document Lin Zexu's Mansion and Temple and Gulou District history. Records for Lin Zexu's Mansion and Temple place it in Gulou District, Fuzhou City.

@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Xinglongzhuang Railway Station Building is a 1915 landmark in Kaifeng County, Kaifeng City, Henan Province. Former Site of Xinglongzhuang Railway Station Building lies in Henan Province, within Kaifeng City and Kaifeng County. Former Site of Xinglongzhuang Railway Station Building joined the national list in 2019 near Kaifeng City. Former Site of Xinglongzhuang Railway Station Building remains a landmark landmark in Kaifeng County, Kaifeng City.
+Former Site of Xinglongzhuang Railway Station Building represents Industrial Heritage heritage in Kaifeng County, Kaifeng City. Former Site of Xinglongzhuang Railway Station Building lies in Henan Province, within Kaifeng City and Kaifeng County. Former Site of Xinglongzhuang Railway Station Building joined the national list in 2019 near Kaifeng City. Former Site of Xinglongzhuang Railway Station Building remains a landmark landmark in Kaifeng County, Kaifeng City.
 
 ## History
 Archives in Kaifeng City link Former Site of Xinglongzhuang Railway Station Building to Kaifeng County. Former Site of Xinglongzhuang Railway Station Building carries Industrial Heritage heritage in Kaifeng County, Kaifeng City.
 
 ## Architecture
-At 34.7578 N, 114.4354 E, Former Site of Xinglongzhuang Railway Station Building shows landmark form.
+Former Site of Xinglongzhuang Railway Station Building shows 1915 landmark form in Kaifeng County.
 
 ## Features
 Former Site of Xinglongzhuang Railway Station Building connects Industrial Heritage practice with Kaifeng County.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yudai Bridge stands at 25.1016 N, 115.0877 E in Xinfeng County, Ganzhou City. Yudai Bridge lies in Jiangxi Province, within Ganzhou City and Xinfeng County. Yudai Bridge joined the national list in 2013 near Ganzhou City. Records for Yudai Bridge place it in Xinfeng County, Ganzhou City.
+Yudai Bridge belongs to the Qing building group of Xinfeng County. Yudai Bridge lies in Jiangxi Province, within Ganzhou City and Xinfeng County. Yudai Bridge joined the national list in 2013 near Ganzhou City. Records for Yudai Bridge place it in Xinfeng County, Ganzhou City.
 
 ## History
 Archives in Ganzhou City link Yudai Bridge to Xinfeng County. Yudai Bridge keeps Bridge traditions near Ganzhou City. Yudai Bridge is recorded as Qing building in Xinfeng County.

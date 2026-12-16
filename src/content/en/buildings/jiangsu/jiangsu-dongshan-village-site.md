@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dongshan Village Site represents Songze Culture heritage in Zhangjiagang City, Suzhou City. Dongshan Village Site belongs to the Neolithic site group of Zhangjiagang City. Dongshan Village Site joined the national list in 2013 near Suzhou City. Dongshan Village Site remains a site landmark in Zhangjiagang City, Suzhou City.
+Dongshan Village Site is a Neolithic site recorded in Suzhou City. Dongshan Village Site belongs to the Neolithic site group of Zhangjiagang City. Dongshan Village Site joined the national list in 2013 near Suzhou City. Dongshan Village Site remains a site landmark in Zhangjiagang City, Suzhou City.
 
 ## History
 Dongshan Village Site has Neolithic origins in Suzhou City. Dongshan Village Site shaped the Zhangjiagang City landscape across the Neolithic era. Records for Dongshan Village Site place it in Zhangjiagang City, Suzhou City.

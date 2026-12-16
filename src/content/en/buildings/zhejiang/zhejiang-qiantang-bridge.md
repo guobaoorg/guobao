@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qiantang Bridge represents Bridge heritage in Xihu District, Hangzhou City. Qiantang Bridge belongs to the Republic landmark group of Xihu District. Qiantang Bridge joined the national list in 2006 near Hangzhou City. Qiantang Bridge reflects Republic building practice in Xihu District.
+Qiantang Bridge is a Republic landmark recorded in Hangzhou City. Qiantang Bridge belongs to the Republic landmark group of Xihu District. Qiantang Bridge joined the national list in 2006 near Hangzhou City. Qiantang Bridge reflects Republic building practice in Xihu District.
 
 ## History
 Archives in Hangzhou City link Qiantang Bridge to Xihu District. Qiantang Bridge shaped the Xihu District landscape across the Republic era. Records for Qiantang Bridge place it in Xihu District, Hangzhou City.

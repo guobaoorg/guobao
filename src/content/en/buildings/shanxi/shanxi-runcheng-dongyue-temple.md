@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Runcheng Dongyue Temple stands at 35.4948 N, 112.5249 E in Yangcheng County, Jincheng City. Runcheng Dongyue Temple is part of Glazed Tile heritage in Jincheng City. Runcheng Dongyue Temple joined the national list in 2006 near Jincheng City. Runcheng Dongyue Temple reflects Jin-Qing building practice in Yangcheng County.
+Runcheng Dongyue Temple belongs to the Jin-Qing building group of Yangcheng County. Runcheng Dongyue Temple is part of Glazed Tile heritage in Jincheng City. Runcheng Dongyue Temple joined the national list in 2006 near Jincheng City. Runcheng Dongyue Temple reflects Jin-Qing building practice in Yangcheng County.
 
 ## History
 Runcheng Dongyue Temple in Yangcheng County spans the Jin-Qing era. Runcheng Dongyue Temple grew alongside Jincheng City and Yangcheng County. Runcheng Dongyue Temple carries Glazed Tile heritage in Yangcheng County, Jincheng City.
 
 ## Architecture
-Runcheng Dongyue Temple in Yangcheng County shows building form from the Jin-Qing era. Runcheng Dongyue Temple lies within Shanxi Province at 35.4948 N, 112.5249 E.
+Runcheng Dongyue Temple in Yangcheng County shows building form from the Jin-Qing era. Runcheng Dongyue Temple belongs to the Jin-Qing building heritage of Shanxi Province.
 
 ## Features
 Runcheng Dongyue Temple links Yangcheng County with Jincheng City history. Runcheng Dongyue Temple connects Glazed Tile heritage with Jincheng City and Yangcheng County.

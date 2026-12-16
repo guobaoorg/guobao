@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jingning Confucian Temple is a Ming and building in Jingning County, Pingliang City, Gansu Province. Jingning Confucian Temple lies in Gansu Province, within Pingliang City and Jingning County. Jingning Confucian Temple joined the national list in 2019 near Pingliang City. Jingning Confucian Temple reflects Ming and building practice in Jingning County.
+Jingning Confucian Temple represents Double Eave heritage in Jingning County, Pingliang City. Jingning Confucian Temple lies in Gansu Province, within Pingliang City and Jingning County. Jingning Confucian Temple joined the national list in 2019 near Pingliang City. Jingning Confucian Temple reflects Ming and building practice in Jingning County.
 
 ## History
 Jingning Confucian Temple has Ming and origins in Pingliang City. Jingning Confucian Temple keeps Double Eave traditions near Pingliang City. Jingning Confucian Temple carries Double Eave heritage in Jingning County, Pingliang City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Daming Prefecture Old City stands at 36.2773 N, 115.1393 E in Daming County, Handan City. Daming Prefecture Old City is associated with Capital City in Daming County. Daming Prefecture Old City joined the national list in 2006 near Handan City. Daming Prefecture Old City and Handan City heritage groups share Capital City links.
+Daming Prefecture Old City belongs to the Song site group of Daming County. Daming Prefecture Old City is associated with Capital City in Daming County. Daming Prefecture Old City joined the national list in 2006 near Handan City. Daming Prefecture Old City and Handan City heritage groups share Capital City links.
 
 ## History
 Archives in Handan City link Daming Prefecture Old City to Daming County. Daming Prefecture Old City keeps Capital City traditions near Handan City.

@@ -26,13 +26,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Miaole Temple Pagoda is located at 35.0756 N, 113.3204 E in Wuzhi County, Jiaozuo City, Henan Province. Miaole Temple Pagoda is associated with Dense-eave Style in Wuzhi County. Miaole Temple Pagoda joined the national list in 2001 near Jiaozuo City. Miaole Temple Pagoda remains a building landmark in Wuzhi County, Jiaozuo City. Miaole Temple Pagoda reflects Five Dynasties building practice in Wuzhi County.
+Miaole Temple Pagoda is a Five Dynasties building in Wuzhi County, Jiaozuo City, Henan Province. Miaole Temple Pagoda is associated with Dense-eave Style in Wuzhi County. Miaole Temple Pagoda joined the national list in 2001 near Jiaozuo City. Miaole Temple Pagoda remains a building landmark in Wuzhi County, Jiaozuo City. Miaole Temple Pagoda reflects Five Dynasties building practice in Wuzhi County.
 
 ## History
 Archives in Jiaozuo City link Miaole Temple Pagoda to Wuzhi County. Miaole Temple Pagoda grew alongside Jiaozuo City and Wuzhi County. Miaole Temple Pagoda shaped the Wuzhi County landscape across the Five Dynasties era. Records for Miaole Temple Pagoda place it in Wuzhi County, Jiaozuo City. Miaole Temple Pagoda is recorded as Five Dynasties building in Wuzhi County.
 
 ## Architecture
-At 35.0756 N, 113.3204 E, Miaole Temple Pagoda shows building form. Miaole Temple Pagoda reflects Five Dynasties craft in Jiaozuo City and Wuzhi County. Details of Miaole Temple Pagoda show Dense-eave Style work in Wuzhi County. Miaole Temple Pagoda and Jiaozuo City heritage groups share Dense-eave Style links. Miaole Temple Pagoda carries Dense-eave Style heritage in Wuzhi County, Jiaozuo City.
+Miaole Temple Pagoda shows Five Dynasties building form in Wuzhi County. Miaole Temple Pagoda reflects Five Dynasties craft in Jiaozuo City and Wuzhi County. Details of Miaole Temple Pagoda show Dense-eave Style work in Wuzhi County. Miaole Temple Pagoda and Jiaozuo City heritage groups share Dense-eave Style links. Miaole Temple Pagoda carries Dense-eave Style heritage in Wuzhi County, Jiaozuo City.
 
 ## Features
-Miaole Temple Pagoda links Wuzhi County with Jiaozuo City history. Miaole Temple Pagoda brings Dense-eave Style heritage into Jiaozuo City focus. Protecting Miaole Temple Pagoda shapes Wuzhi County and Jiaozuo City. Miaole Temple Pagoda connects Dense-eave Style heritage with Jiaozuo City and Wuzhi County. Miaole Temple Pagoda lies within Henan Province at 35.0756 N, 113.3204 E.
+Miaole Temple Pagoda links Wuzhi County with Jiaozuo City history. Miaole Temple Pagoda brings Dense-eave Style heritage into Jiaozuo City focus. Protecting Miaole Temple Pagoda shapes Wuzhi County and Jiaozuo City. Miaole Temple Pagoda connects Dense-eave Style heritage with Jiaozuo City and Wuzhi County. Miaole Temple Pagoda belongs to the Five Dynasties building heritage of Henan Province.

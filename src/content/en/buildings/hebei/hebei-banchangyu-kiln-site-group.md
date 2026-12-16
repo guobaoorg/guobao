@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Banchangyu Kiln Site Group stands at 39.8880 N, 119.2296 E in Funing County, Qinhuangdao City. Banchangyu Kiln Site Group is part of Ceramics heritage in Qinhuangdao City. Banchangyu Kiln Site Group joined the national list in 2013 near Qinhuangdao City. Banchangyu Kiln Site Group carries Ceramics heritage in Funing County, Qinhuangdao City.
+Banchangyu Kiln Site Group belongs to the Ming site group of Funing County. Banchangyu Kiln Site Group is part of Ceramics heritage in Qinhuangdao City. Banchangyu Kiln Site Group joined the national list in 2013 near Qinhuangdao City. Banchangyu Kiln Site Group carries Ceramics heritage in Funing County, Qinhuangdao City.
 
 ## History
 Records in Qinhuangdao City document Banchangyu Kiln Site Group and Funing County history. Banchangyu Kiln Site Group and Qinhuangdao City heritage groups share Ceramics links.
 
 ## Architecture
-Banchangyu Kiln Site Group retains Ceramics features near Funing County. Banchangyu Kiln Site Group sits in Funing County with Ceramics features.
+Banchangyu Kiln Site Group retains Ceramics features near Funing County. Banchangyu Kiln Site Group sits in Funing County with Ceramics features. Banchangyu Kiln Site Group belongs to the Ming site heritage of Hebei Province.
 
 ## Features
 Banchangyu Kiln Site Group connects Ceramics practice with Funing County. Protecting Banchangyu Kiln Site Group shapes Funing County and Qinhuangdao City.

@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Roosevelt Library is a 1947 landmark in Yuzhong District, Chongqing City, Chongqing City. Former Site of Roosevelt Library is associated with Libraries in Yuzhong District. Former Site of Roosevelt Library joined the national list in 2019 near Chongqing City. Former Site of Roosevelt Library remains a landmark landmark in Yuzhong District, Chongqing City.
+Former Site of Roosevelt Library represents Libraries heritage in Yuzhong District, Chongqing City. Former Site of Roosevelt Library is associated with Libraries in Yuzhong District. Former Site of Roosevelt Library joined the national list in 2019 near Chongqing City. Former Site of Roosevelt Library remains a landmark landmark in Yuzhong District, Chongqing City.
 
 ## History
-Records in Chongqing City document Former Site of Roosevelt Library and Yuzhong District history. Former Site of Roosevelt Library carries Libraries heritage in Yuzhong District, Chongqing City.
+Records in Chongqing City document Former Site of Roosevelt Library and Yuzhong District history.
 
 ## Architecture
-At 29.5544 N, 106.5429 E, Former Site of Roosevelt Library shows landmark form.
+Former Site of Roosevelt Library shows 1947 landmark form in Yuzhong District. Former Site of Roosevelt Library combines Libraries with 1947 landmark work in Yuzhong District.
 
 ## Features
 Former Site of Roosevelt Library links Yuzhong District with Chongqing City history. Study of Former Site of Roosevelt Library links Libraries with Yuzhong District history.

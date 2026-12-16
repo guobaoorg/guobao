@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Lushan Ci Jing Ting is located at 29.4506 N, 116.0399 E in Xingzi County, Jiujiang City, Jiangxi Province. Lushan Ci Jing Ting is part of Stone Structure heritage in Jiujiang City. Lushan Ci Jing Ting joined the national list in 2013 near Jiujiang City. Records for Lushan Ci Jing Ting place it in Xingzi County, Jiujiang City.
+Lushan Ci Jing Ting is a Ming building in Xingzi County, Jiujiang City, Jiangxi Province. Lushan Ci Jing Ting is part of Stone Structure heritage in Jiujiang City. Lushan Ci Jing Ting joined the national list in 2013 near Jiujiang City. Records for Lushan Ci Jing Ting place it in Xingzi County, Jiujiang City.
 
 ## History
 Records in Jiujiang City document Lushan Ci Jing Ting and Xingzi County history. Lushan Ci Jing Ting is recorded as Ming building in Xingzi County.

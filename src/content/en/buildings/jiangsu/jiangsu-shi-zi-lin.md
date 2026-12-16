@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Shi Zi Lin is a Yuan building in Gusu District, Suzhou City, Jiangsu Province. Shi Zi Lin preserves Chinese Buddhism features in Gusu District. Shi Zi Lin joined the national list in 2006 near Suzhou City. Records for Shi Zi Lin place it in Gusu District, Suzhou City.
+Shi Zi Lin represents Chinese Buddhism heritage in Gusu District, Suzhou City. Shi Zi Lin preserves Chinese Buddhism features in Gusu District. Shi Zi Lin joined the national list in 2006 near Suzhou City. Records for Shi Zi Lin place it in Gusu District, Suzhou City.
 
 ## History
-Archives in Suzhou City link Shi Zi Lin to Gusu District. Local records place Shi Zi Lin within Gusu District history. Shi Zi Lin lies within Jiangsu Province at 31.3231 N, 120.6245 E.
+Archives in Suzhou City link Shi Zi Lin to Gusu District. Local records place Shi Zi Lin within Gusu District history. Shi Zi Lin belongs to the Yuan building heritage of Jiangsu Province.
 
 ## Architecture
-At 31.3231 N, 120.6245 E, Shi Zi Lin shows building form. Details of Shi Zi Lin show Chinese Buddhism work in Gusu District.
+Shi Zi Lin shows Yuan building form in Gusu District. Details of Shi Zi Lin show Chinese Buddhism work in Gusu District.
 
 ## Features
 Shi Zi Lin adds a Yuan building case to Suzhou City. Study of Shi Zi Lin links Chinese Buddhism with Gusu District history.

@@ -27,13 +27,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Nanfeng Ancient Stove and Gaozao Ceramic Kiln stands at 23.0077 N, 113.0720 E in Chancheng District, Foshan City. Nanfeng Ancient Stove and Gaozao Ceramic Kiln is associated with Kiln Site in Chancheng District. Nanfeng Ancient Stove and Gaozao Ceramic Kiln joined the national list in 2001 near Foshan City. Nanfeng Ancient Stove and Gaozao Ceramic Kiln remains a heritage site landmark in Chancheng District, Foshan City.
+Nanfeng Ancient Stove and Gaozao Ceramic Kiln belongs to the Ming heritage site group of Chancheng District. Nanfeng Ancient Stove and Gaozao Ceramic Kiln is associated with Kiln Site in Chancheng District. Nanfeng Ancient Stove and Gaozao Ceramic Kiln joined the national list in 2001 near Foshan City. Nanfeng Ancient Stove and Gaozao Ceramic Kiln remains a heritage site landmark in Chancheng District, Foshan City.
 
 ## History
 Records in Foshan City document Nanfeng Ancient Stove and Gaozao Ceramic Kiln and Chancheng District history. Local records place Nanfeng Ancient Stove and Gaozao Ceramic Kiln within Chancheng District history. Nanfeng Ancient Stove and Gaozao Ceramic Kiln grew alongside Foshan City and Chancheng District. Records for Nanfeng Ancient Stove and Gaozao Ceramic Kiln place it in Chancheng District, Foshan City.
 
 ## Architecture
-At 23.0077 N, 113.0720 E, Nanfeng Ancient Stove and Gaozao Ceramic Kiln shows heritage site form. Nanfeng Ancient Stove and Gaozao Ceramic Kiln reflects Ming craft in Foshan City and Chancheng District. Nanfeng Ancient Stove and Gaozao Ceramic Kiln reflects Ming building practice in Chancheng District.
+Nanfeng Ancient Stove and Gaozao Ceramic Kiln shows Ming heritage site form in Chancheng District. Nanfeng Ancient Stove and Gaozao Ceramic Kiln reflects Ming craft in Foshan City and Chancheng District. Details of Nanfeng Ancient Stove and Gaozao Ceramic Kiln show Kiln Site work in Chancheng District. Nanfeng Ancient Stove and Gaozao Ceramic Kiln reflects Ming building practice in Chancheng District.
 
 ## Features
-Nanfeng Ancient Stove and Gaozao Ceramic Kiln adds a Ming heritage site case to Foshan City. Protecting Nanfeng Ancient Stove and Gaozao Ceramic Kiln shapes Chancheng District and Foshan City. Nanfeng Ancient Stove and Gaozao Ceramic Kiln connects Kiln Site heritage with Foshan City and Chancheng District. Nanfeng Ancient Stove and Gaozao Ceramic Kiln lies within Guangdong Province at 23.0077 N, 113.0720 E.
+Nanfeng Ancient Stove and Gaozao Ceramic Kiln adds a Ming heritage site case to Foshan City. Protecting Nanfeng Ancient Stove and Gaozao Ceramic Kiln shapes Chancheng District and Foshan City. Nanfeng Ancient Stove and Gaozao Ceramic Kiln connects Kiln Site heritage with Foshan City and Chancheng District. Nanfeng Ancient Stove and Gaozao Ceramic Kiln belongs to the Ming heritage site heritage of Guangdong Province.

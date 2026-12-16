@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Haichun Pavilion Pagoda is a Tang building in Dongtai City, Yancheng City, Jiangsu Province. Haichun Pavilion Pagoda is associated with Octagonal in Dongtai City. Haichun Pavilion Pagoda joined the national list in 2013 near Yancheng City. Haichun Pavilion Pagoda carries Octagonal heritage in Dongtai City, Yancheng City.
+Haichun Pavilion Pagoda represents Octagonal heritage in Dongtai City, Yancheng City. Haichun Pavilion Pagoda is associated with Octagonal in Dongtai City. Haichun Pavilion Pagoda joined the national list in 2013 near Yancheng City. Haichun Pavilion Pagoda carries Octagonal heritage in Dongtai City, Yancheng City.
 
 ## History
 Haichun Pavilion Pagoda has Tang origins in Yancheng City. Haichun Pavilion Pagoda shaped the Dongtai City landscape across the Tang era. Haichun Pavilion Pagoda remains a building landmark in Dongtai City, Yancheng City.

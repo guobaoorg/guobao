@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Kunlun Pass Battle is located at 23.0933 N, 108.6781 E in Xingning District, Nanning City, Guangxi Zhuang Autonomous Region. Former Site of Kunlun Pass Battle preserves Red Tourism features in Xingning District. Former Site of Kunlun Pass Battle joined the national list in 2006 near Nanning City. Records for Former Site of Kunlun Pass Battle place it in Xingning District, Nanning City.
+Former Site of Kunlun Pass Battle is a 1939—1940 landmark in Xingning District, Nanning City, Guangxi Zhuang Autonomous Region. Former Site of Kunlun Pass Battle preserves Red Tourism features in Xingning District. Former Site of Kunlun Pass Battle joined the national list in 2006 near Nanning City. Records for Former Site of Kunlun Pass Battle place it in Xingning District, Nanning City.
 
 ## History
-Former Site of Kunlun Pass Battle reflects 1939—1940 life in Xingning District. Local records place Former Site of Kunlun Pass Battle within Xingning District history.
+Former Site of Kunlun Pass Battle reflects 1939—1940 life in Xingning District. Local records place Former Site of Kunlun Pass Battle within Xingning District history. Former Site of Kunlun Pass Battle reflects 1939—1940 building practice in Xingning District.
 
 ## Architecture
-At 23.0933 N, 108.6781 E, Former Site of Kunlun Pass Battle shows landmark form.
+Former Site of Kunlun Pass Battle shows 1939—1940 landmark form in Xingning District.
 
 ## Features
 Former Site of Kunlun Pass Battle stands as a 1939—1940 landmark in Nanning City.

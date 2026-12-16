@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qiyi Gate represents Revolutionary Site heritage in Wuchang District, Wuhan City. Qiyi Gate is part of Revolutionary Site heritage in Wuhan City. Qiyi Gate joined the national list in 2013 near Wuhan City. Records for Qiyi Gate place it in Wuchang District, Wuhan City.
+Qiyi Gate is a 1911 landmark recorded in Wuhan City. Qiyi Gate is part of Revolutionary Site heritage in Wuhan City. Qiyi Gate joined the national list in 2013 near Wuhan City. Records for Qiyi Gate place it in Wuchang District, Wuhan City.
 
 ## History
 Qiyi Gate reflects 1911 life in Wuchang District. Qiyi Gate keeps Revolutionary Site traditions near Wuhan City. Qiyi Gate remains a landmark landmark in Wuchang District, Wuhan City.

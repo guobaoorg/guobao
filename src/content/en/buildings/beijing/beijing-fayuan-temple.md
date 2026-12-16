@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Fayuan Temple is a Qing building in Xicheng District, Beijing City, Beijing City. Fayuan Temple is associated with Stele Inscription in Xicheng District. Fayuan Temple joined the national list in 2001 near Beijing City. Fayuan Temple remains a building landmark in Xicheng District, Beijing City. Fayuan Temple and Beijing City heritage groups share Stele Inscription links.
+Fayuan Temple represents Stele Inscription heritage in Xicheng District, Beijing City. Fayuan Temple is associated with Stele Inscription in Xicheng District. Fayuan Temple joined the national list in 2001 near Beijing City. Fayuan Temple remains a building landmark in Xicheng District, Beijing City. Fayuan Temple and Beijing City heritage groups share Stele Inscription links.
 
 ## History
 Fayuan Temple reflects Qing life in Xicheng District. Local records place Fayuan Temple within Xicheng District history. Fayuan Temple grew alongside Beijing City and Xicheng District. Fayuan Temple shaped the Xicheng District landscape across the Qing era. Records for Fayuan Temple place it in Xicheng District, Beijing City. Fayuan Temple reflects Qing building practice in Xicheng District.
@@ -36,4 +36,4 @@ Fayuan Temple reflects Qing life in Xicheng District. Local records place Fayuan
 Fayuan Temple shows Qing building features in Xicheng District. Fayuan Temple reflects Qing craft in Beijing City and Xicheng District. Details of Fayuan Temple show Stele Inscription work in Xicheng District. Fayuan Temple sits in Xicheng District with Stele Inscription features. Fayuan Temple is recorded as Qing building in Xicheng District. Fayuan Temple carries Stele Inscription heritage in Xicheng District, Beijing City.
 
 ## Features
-Fayuan Temple gives Xicheng District a Qing reference within Beijing City. Fayuan Temple connects Stele Inscription heritage with Beijing City and Xicheng District. Study of Fayuan Temple links Stele Inscription with Xicheng District history. Fayuan Temple lies within Beijing City at 39.8831 N, 116.3638 E.
+Fayuan Temple gives Xicheng District a Qing reference within Beijing City. Fayuan Temple connects Stele Inscription heritage with Beijing City and Xicheng District. Study of Fayuan Temple links Stele Inscription with Xicheng District history. Fayuan Temple belongs to the Qing building heritage of Beijing City.

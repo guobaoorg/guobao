@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Cao Wei Tomb in Xizhu Village represents Tombs heritage in Yanshi City, Luoyang City. Cao Wei Tomb in Xizhu Village is associated with Tombs in Yanshi City. Cao Wei Tomb in Xizhu Village joined the national list in 2019 near Luoyang City. Records for Cao Wei Tomb in Xizhu Village place it in Yanshi City, Luoyang City.
+Cao Wei Tomb in Xizhu Village is a Three Kingdoms tomb recorded in Luoyang City. Cao Wei Tomb in Xizhu Village is associated with Tombs in Yanshi City. Cao Wei Tomb in Xizhu Village joined the national list in 2019 near Luoyang City. Records for Cao Wei Tomb in Xizhu Village place it in Yanshi City, Luoyang City.
 
 ## History
 Archives in Luoyang City link Cao Wei Tomb in Xizhu Village to Yanshi City. Cao Wei Tomb in Xizhu Village remains a tomb landmark in Yanshi City, Luoyang City.
 
 ## Architecture
-At 34.5523 N, 112.6361 E, Cao Wei Tomb in Xizhu Village shows tomb form. Cao Wei Tomb in Xizhu Village reflects Three Kingdoms building practice in Yanshi City.
+Cao Wei Tomb in Xizhu Village shows Three Kingdoms tomb form in Yanshi City. Cao Wei Tomb in Xizhu Village reflects Three Kingdoms building practice in Yanshi City.
 
 ## Features
 Cao Wei Tomb in Xizhu Village adds a Three Kingdoms tomb case to Luoyang City.

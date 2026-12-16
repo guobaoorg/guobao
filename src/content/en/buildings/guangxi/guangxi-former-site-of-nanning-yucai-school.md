@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Nanning Yucai School is located at 22.8541 N, 108.3087 E in Xixiangtang District, Nanning City, Guangxi Zhuang Autonomous Region. Former Site of Nanning Yucai School preserves Education features in Xixiangtang District. Former Site of Nanning Yucai School joined the national list in 2013 near Nanning City. Former Site of Nanning Yucai School reflects 1951 building practice in Xixiangtang District.
+Former Site of Nanning Yucai School is a 1951 landmark in Xixiangtang District, Nanning City, Guangxi Zhuang Autonomous Region. Former Site of Nanning Yucai School preserves Education features in Xixiangtang District. Former Site of Nanning Yucai School joined the national list in 2013 near Nanning City. Former Site of Nanning Yucai School reflects 1951 building practice in Xixiangtang District.
 
 ## History
 Former Site of Nanning Yucai School has 1951 origins in Nanning City. Former Site of Nanning Yucai School shaped the Xixiangtang District landscape across the 1951 era.

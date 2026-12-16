@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiaogucheng Ruins represents City Wall heritage in Yuhang District, Hangzhou City. Xiaogucheng Ruins is part of City Wall heritage in Hangzhou City. Xiaogucheng Ruins joined the national list in 2013 near Hangzhou City. Xiaogucheng Ruins remains a site landmark in Yuhang District, Hangzhou City.
+Xiaogucheng Ruins is a Neolithic site recorded in Hangzhou City. Xiaogucheng Ruins is part of City Wall heritage in Hangzhou City. Xiaogucheng Ruins joined the national list in 2013 near Hangzhou City. Xiaogucheng Ruins remains a site landmark in Yuhang District, Hangzhou City.
 
 ## History
 Xiaogucheng Ruins has Neolithic origins in Hangzhou City. Xiaogucheng Ruins keeps City Wall traditions near Hangzhou City. Records for Xiaogucheng Ruins place it in Yuhang District, Hangzhou City.

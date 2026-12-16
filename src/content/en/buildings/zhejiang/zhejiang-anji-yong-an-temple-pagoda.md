@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Anji Yong'an Temple Pagoda is located at 30.6411 N, 119.6755 E in Anji County, Huzhou City, Zhejiang Province. Anji Yong'an Temple Pagoda lies in Zhejiang Province, within Huzhou City and Anji County. Anji Yong'an Temple Pagoda joined the national list in 2019 near Huzhou City. Records for Anji Yong'an Temple Pagoda place it in Anji County, Huzhou City.
+Anji Yong'an Temple Pagoda is a Southern-Five building in Anji County, Huzhou City, Zhejiang Province. Anji Yong'an Temple Pagoda lies in Zhejiang Province, within Huzhou City and Anji County. Anji Yong'an Temple Pagoda joined the national list in 2019 near Huzhou City. Records for Anji Yong'an Temple Pagoda place it in Anji County, Huzhou City.
 
 ## History
-Anji Yong'an Temple Pagoda reflects Southern-Five life in Anji County. Anji Yong'an Temple Pagoda shaped the Anji County landscape across the Southern-Five era.
+Anji Yong'an Temple Pagoda reflects Southern-Five life in Anji County. Anji Yong'an Temple Pagoda shaped the Anji County landscape across the Southern-Five era. Anji Yong'an Temple Pagoda reflects Southern-Five building practice in Anji County.
 
 ## Architecture
-At 30.6411 N, 119.6755 E, Anji Yong'an Temple Pagoda shows building form. Details of Anji Yong'an Temple Pagoda show Pavilion Style work in Anji County.
+Anji Yong'an Temple Pagoda shows Southern-Five building form in Anji County. Details of Anji Yong'an Temple Pagoda show Pavilion Style work in Anji County.
 
 ## Features
 Anji Yong'an Temple Pagoda gives Anji County a Southern-Five reference within Huzhou City.

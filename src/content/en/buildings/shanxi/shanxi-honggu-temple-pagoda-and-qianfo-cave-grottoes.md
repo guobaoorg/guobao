@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Honggu Temple Pagoda and Qianfo Cave Grottoes is a Southern and grotto in Pingshun County, Changzhi City, Shanxi Province. Honggu Temple Pagoda and Qianfo Cave Grottoes is part of Grottoes heritage in Changzhi City. Honggu Temple Pagoda and Qianfo Cave Grottoes joined the national list in 2013 near Changzhi City. Honggu Temple Pagoda and Qianfo Cave Grottoes is recorded as Southern and grotto in Pingshun County.
+Honggu Temple Pagoda and Qianfo Cave Grottoes represents Grottoes heritage in Pingshun County, Changzhi City. Honggu Temple Pagoda and Qianfo Cave Grottoes is part of Grottoes heritage in Changzhi City. Honggu Temple Pagoda and Qianfo Cave Grottoes joined the national list in 2013 near Changzhi City. Honggu Temple Pagoda and Qianfo Cave Grottoes is recorded as Southern and grotto in Pingshun County.
 
 ## History
 Records in Changzhi City document Honggu Temple Pagoda and Qianfo Cave Grottoes and Pingshun County history. Honggu Temple Pagoda and Qianfo Cave Grottoes and Changzhi City heritage groups share Grottoes links.

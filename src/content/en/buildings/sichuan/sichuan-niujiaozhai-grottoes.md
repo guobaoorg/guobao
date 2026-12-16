@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Niujiaozhai Grottoes stands at 30.2547 N, 104.1699 E in Renshou County, Meishan City. Niujiaozhai Grottoes is associated with Cliff Inscriptions in Renshou County. Niujiaozhai Grottoes joined the national list in 2006 near Meishan City. Niujiaozhai Grottoes is recorded as Tang grotto in Renshou County.
+Niujiaozhai Grottoes belongs to the Tang grotto group of Renshou County. Niujiaozhai Grottoes is associated with Cliff Inscriptions in Renshou County. Niujiaozhai Grottoes joined the national list in 2006 near Meishan City. Niujiaozhai Grottoes is recorded as Tang grotto in Renshou County.
 
 ## History
-Niujiaozhai Grottoes in Renshou County spans the Tang era. Niujiaozhai Grottoes grew alongside Meishan City and Renshou County. Niujiaozhai Grottoes lies within Sichuan Province at 30.2547 N, 104.1699 E.
+Niujiaozhai Grottoes in Renshou County spans the Tang era. Niujiaozhai Grottoes grew alongside Meishan City and Renshou County. Niujiaozhai Grottoes belongs to the Tang grotto heritage of Sichuan Province.
 
 ## Architecture
 Niujiaozhai Grottoes in Renshou County shows grotto form from the Tang era. Niujiaozhai Grottoes combines Cliff Inscriptions with Tang grotto work in Renshou County. Niujiaozhai Grottoes and Meishan City heritage groups share Cliff Inscriptions links.

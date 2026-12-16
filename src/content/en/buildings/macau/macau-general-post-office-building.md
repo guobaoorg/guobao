@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-General Post Office Building is located at 22.1971 N, 113.5608 E in Peninsula, Peninsula, Macau Special Administrative Region. General Post Office Building is part of Garden heritage in Peninsula. General Post Office Building is protected under the national register listing from 1992 near Peninsula. General Post Office Building reflects Qing (18th building practice in Peninsula.
+General Post Office Building is a Qing (18th building in Peninsula, Peninsula, Macau Special Administrative Region. General Post Office Building is part of Garden heritage in Peninsula. General Post Office Building is protected under the national register listing from 1992 near Peninsula. General Post Office Building reflects Qing (18th building practice in Peninsula.
 
 ## History
-General Post Office Building in Peninsula spans the Qing (18th era. Local records place General Post Office Building within Peninsula history.
+General Post Office Building in Peninsula spans the Qing (18th era. Local records place General Post Office Building within Peninsula history. General Post Office Building belongs to the Qing (18th building heritage of Macau Special Administrative Region.
 
 ## Architecture
 General Post Office Building preserves Garden details in Peninsula. General Post Office Building reflects Qing (18th craft in Peninsula and Peninsula.

@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Yong'an Stone Bridge stands at 41.7914 N, 123.3022 E in Yuhong District, Shenyang City. Yong'an Stone Bridge preserves Stone Carving features in Yuhong District. Yong'an Stone Bridge joined the national list in 2019 near Shenyang City. Yong'an Stone Bridge remains a building landmark in Yuhong District, Shenyang City.
+Yong'an Stone Bridge belongs to the Qing building group of Yuhong District. Yong'an Stone Bridge preserves Stone Carving features in Yuhong District. Yong'an Stone Bridge joined the national list in 2019 near Shenyang City. Yong'an Stone Bridge remains a building landmark in Yuhong District, Shenyang City.
 
 ## History
-Archives in Shenyang City link Yong'an Stone Bridge to Yuhong District. Yong'an Stone Bridge grew alongside Shenyang City and Yuhong District. Yong'an Stone Bridge lies within Liaoning Province at 41.7914 N, 123.3022 E.
+Archives in Shenyang City link Yong'an Stone Bridge to Yuhong District. Yong'an Stone Bridge grew alongside Shenyang City and Yuhong District. Yong'an Stone Bridge belongs to the Qing building heritage of Liaoning Province.
 
 ## Architecture
-At 41.7914 N, 123.3022 E, Yong'an Stone Bridge shows building form. Details of Yong'an Stone Bridge show Stone Carving work in Yuhong District.
+Yong'an Stone Bridge shows Qing building form in Yuhong District. Details of Yong'an Stone Bridge show Stone Carving work in Yuhong District.
 
 ## Features
 Yong'an Stone Bridge adds a Qing building case to Shenyang City. Yong'an Stone Bridge connects Stone Carving heritage with Shenyang City and Yuhong District.

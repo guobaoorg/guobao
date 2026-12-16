@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Sanzu Temple Pagoda is a Jin building in Dengfeng City, Zhengzhou City, Henan Province. Sanzu Temple Pagoda is part of Dense-eave Style heritage in Zhengzhou City. Sanzu Temple Pagoda joined the national list in 2019 near Zhengzhou City. Sanzu Temple Pagoda remains a building landmark in Dengfeng City, Zhengzhou City.
+Sanzu Temple Pagoda represents Dense-eave Style heritage in Dengfeng City, Zhengzhou City. Sanzu Temple Pagoda is part of Dense-eave Style heritage in Zhengzhou City. Sanzu Temple Pagoda joined the national list in 2019 near Zhengzhou City. Sanzu Temple Pagoda remains a building landmark in Dengfeng City, Zhengzhou City.
 
 ## History
 Sanzu Temple Pagoda in Dengfeng City spans the Jin era. Sanzu Temple Pagoda keeps Dense-eave Style traditions near Zhengzhou City. Sanzu Temple Pagoda is recorded as Jin building in Dengfeng City.

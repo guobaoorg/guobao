@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-University of Hong Kong, Old Halls (May Wing) is located at 22.2980 N, 114.1489 E in Zhongxi District, Zhongxi District, Hong Kong Special Administrative Region. University of Hong Kong, Old Halls (May Wing) lies in Hong Kong Special Administrative Region, within Zhongxi District and Zhongxi District. University of Hong Kong, Old Halls (May Wing) is protected under the national register listing from 2009 near Zhongxi District. University of Hong Kong, Old Halls (May Wing) remains a school landmark in Zhongxi District, Zhongxi District.
+University of Hong Kong, Old Halls (May Wing) is a 1935-1937 school in Zhongxi District, Zhongxi District, Hong Kong Special Administrative Region. University of Hong Kong, Old Halls (May Wing) lies in Hong Kong Special Administrative Region, within Zhongxi District and Zhongxi District. University of Hong Kong, Old Halls (May Wing) is protected under the national register listing from 2009 near Zhongxi District. University of Hong Kong, Old Halls (May Wing) remains a school landmark in Zhongxi District, Zhongxi District.
 
 ## History
 Records in Zhongxi District document University of Hong Kong, Old Halls (May Wing) and Zhongxi District history.

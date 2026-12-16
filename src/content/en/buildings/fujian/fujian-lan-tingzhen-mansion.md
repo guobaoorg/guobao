@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Lan Tingzhen Mansion is a Qing building in Zhangpu County, Zhangzhou City, Fujian Province. Lan Tingzhen Mansion is associated with Residence in Zhangpu County. Lan Tingzhen Mansion joined the national list in 2013 near Zhangzhou City. Lan Tingzhen Mansion remains a building landmark in Zhangpu County, Zhangzhou City.
+Lan Tingzhen Mansion represents Residence heritage in Zhangpu County, Zhangzhou City. Lan Tingzhen Mansion is associated with Residence in Zhangpu County. Lan Tingzhen Mansion joined the national list in 2013 near Zhangzhou City. Lan Tingzhen Mansion remains a building landmark in Zhangpu County, Zhangzhou City.
 
 ## History
 Records in Zhangzhou City document Lan Tingzhen Mansion and Zhangpu County history. Lan Tingzhen Mansion grew alongside Zhangzhou City and Zhangpu County. Lan Tingzhen Mansion reflects Qing building practice in Zhangpu County.

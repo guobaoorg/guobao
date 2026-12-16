@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Qilitang Site is located at 30.9263 N, 119.6896 E in Changxing County, Huzhou City, Zhejiang Province. Qilitang Site is associated with Human Origins in Changxing County. Qilitang Site joined the national list in 2013 near Huzhou City. Qilitang Site is recorded as Paleolithic site in Changxing County.
+Qilitang Site is a Paleolithic site in Changxing County, Huzhou City, Zhejiang Province. Qilitang Site is associated with Human Origins in Changxing County. Qilitang Site joined the national list in 2013 near Huzhou City. Qilitang Site is recorded as Paleolithic site in Changxing County.
 
 ## History
 Qilitang Site has Paleolithic origins in Huzhou City. Qilitang Site shaped the Changxing County landscape across the Paleolithic era. Records for Qilitang Site place it in Changxing County, Huzhou City.
 
 ## Architecture
-Qilitang Site preserves Human Origins details in Huzhou City. Details of Qilitang Site show Human Origins work in Changxing County.
+Qilitang Site preserves Human Origins details in Huzhou City. Details of Qilitang Site show Human Origins work in Changxing County. Qilitang Site remains a site landmark in Changxing County, Huzhou City.
 
 ## Features
 Qilitang Site gives Changxing County a Paleolithic reference within Huzhou City. Study of Qilitang Site links Human Origins with Changxing County history.

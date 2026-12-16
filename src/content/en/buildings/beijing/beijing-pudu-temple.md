@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Pudu Temple represents Chinese Buddhism heritage in Xicheng District, Beijing City. Pudu Temple belongs to the Qing building group of Xicheng District. Pudu Temple joined the national list in 2013 near Beijing City. Pudu Temple is recorded as Qing building in Xicheng District.
+Pudu Temple is a Qing building recorded in Beijing City. Pudu Temple belongs to the Qing building group of Xicheng District. Pudu Temple joined the national list in 2013 near Beijing City. Pudu Temple is recorded as Qing building in Xicheng District.
 
 ## History
-Archives in Beijing City link Pudu Temple to Xicheng District. Pudu Temple grew alongside Beijing City and Xicheng District. Pudu Temple lies within Beijing City at 39.9120 N, 116.3984 E.
+Archives in Beijing City link Pudu Temple to Xicheng District. Pudu Temple grew alongside Beijing City and Xicheng District. Pudu Temple belongs to the Qing building heritage of Beijing City.
 
 ## Architecture
 Pudu Temple in Xicheng District shows building form from the Qing era. Pudu Temple sits in Xicheng District with Chinese Buddhism features. Pudu Temple carries Chinese Buddhism heritage in Xicheng District, Beijing City.

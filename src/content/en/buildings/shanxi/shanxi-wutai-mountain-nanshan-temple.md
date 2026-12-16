@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wutai Mountain Nanshan Temple is located at 38.7276 N, 113.2485 E in Wutai County, Xinzhou City, Shanxi Province. Wutai Mountain Nanshan Temple lies in Shanxi Province, within Xinzhou City and Wutai County. Wutai Mountain Nanshan Temple joined the national list in 2019 near Xinzhou City. Wutai Mountain Nanshan Temple and Xinzhou City heritage groups share Chinese Buddhism links.
+Wutai Mountain Nanshan Temple is a Republic building in Wutai County, Xinzhou City, Shanxi Province. Wutai Mountain Nanshan Temple lies in Shanxi Province, within Xinzhou City and Wutai County. Wutai Mountain Nanshan Temple joined the national list in 2019 near Xinzhou City. Wutai Mountain Nanshan Temple and Xinzhou City heritage groups share Chinese Buddhism links.
 
 ## History
 Wutai Mountain Nanshan Temple has Republic origins in Xinzhou City. Wutai Mountain Nanshan Temple grew alongside Xinzhou City and Wutai County.

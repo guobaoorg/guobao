@@ -27,13 +27,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Dacheng Hall of Zhangzhou Prefecture Confucian Temple is located at 24.5078 N, 117.6489 E in Xiangcheng District, Zhangzhou City, Fujian Province. Dacheng Hall of Zhangzhou Prefecture Confucian Temple is part of Gable and heritage in Zhangzhou City. Dacheng Hall of Zhangzhou Prefecture Confucian Temple joined the national list in 2001 near Zhangzhou City. Dacheng Hall of Zhangzhou Prefecture Confucian Temple is recorded as Ming building in Xiangcheng District. Dacheng Hall of Zhangzhou Prefecture Confucian Temple carries Gable and heritage in Xiangcheng District, Zhangzhou City.
+Dacheng Hall of Zhangzhou Prefecture Confucian Temple is a Ming building in Xiangcheng District, Zhangzhou City, Fujian Province. Dacheng Hall of Zhangzhou Prefecture Confucian Temple is part of Gable and heritage in Zhangzhou City. Dacheng Hall of Zhangzhou Prefecture Confucian Temple joined the national list in 2001 near Zhangzhou City. Dacheng Hall of Zhangzhou Prefecture Confucian Temple is recorded as Ming building in Xiangcheng District. Dacheng Hall of Zhangzhou Prefecture Confucian Temple carries Gable and heritage in Xiangcheng District, Zhangzhou City.
 
 ## History
 Dacheng Hall of Zhangzhou Prefecture Confucian Temple reflects Ming life in Xiangcheng District. Dacheng Hall of Zhangzhou Prefecture Confucian Temple grew alongside Zhangzhou City and Xiangcheng District. Dacheng Hall of Zhangzhou Prefecture Confucian Temple shaped the Xiangcheng District landscape across the Ming era. Records for Dacheng Hall of Zhangzhou Prefecture Confucian Temple place it in Xiangcheng District, Zhangzhou City.
 
 ## Architecture
-At 24.5078 N, 117.6489 E, Dacheng Hall of Zhangzhou Prefecture Confucian Temple shows building form. Dacheng Hall of Zhangzhou Prefecture Confucian Temple combines Gable and with Ming building work in Xiangcheng District. Dacheng Hall of Zhangzhou Prefecture Confucian Temple reflects Ming building practice in Xiangcheng District.
+Dacheng Hall of Zhangzhou Prefecture Confucian Temple shows Ming building form in Xiangcheng District. Dacheng Hall of Zhangzhou Prefecture Confucian Temple combines Gable and with Ming building work in Xiangcheng District. Dacheng Hall of Zhangzhou Prefecture Confucian Temple reflects Ming craft in Zhangzhou City and Xiangcheng District. Dacheng Hall of Zhangzhou Prefecture Confucian Temple reflects Ming building practice in Xiangcheng District.
 
 ## Features
 Dacheng Hall of Zhangzhou Prefecture Confucian Temple gives Xiangcheng District a Ming reference within Zhangzhou City. Dacheng Hall of Zhangzhou Prefecture Confucian Temple connects Gable and heritage with Zhangzhou City and Xiangcheng District. Dacheng Hall of Zhangzhou Prefecture Confucian Temple and Zhangzhou City heritage groups share Gable and links.

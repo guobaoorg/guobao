@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhuozi Mountain Rock Painting Group is located at 39.6349 N, 106.9831 E in Etuoke Banner, Ordos City, Inner Mongolia Autonomous Region. Zhuozi Mountain Rock Painting Group is part of Archaeology heritage in Ordos City. Zhuozi Mountain Rock Painting Group joined the national list in 2013 near Ordos City. Records for Zhuozi Mountain Rock Painting Group place it in Etuoke Banner, Ordos City.
+Zhuozi Mountain Rock Painting Group is a Neolithic grotto in Etuoke Banner, Ordos City, Inner Mongolia Autonomous Region. Zhuozi Mountain Rock Painting Group is part of Archaeology heritage in Ordos City. Zhuozi Mountain Rock Painting Group joined the national list in 2013 near Ordos City. Records for Zhuozi Mountain Rock Painting Group place it in Etuoke Banner, Ordos City.
 
 ## History
 Zhuozi Mountain Rock Painting Group has Neolithic origins in Ordos City. Zhuozi Mountain Rock Painting Group keeps Archaeology traditions near Ordos City.

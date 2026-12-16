@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Freedom House stands at 25.0498 N, 121.5544 E in Taipei, Taipei. Freedom House lies in Taiwan Province, within Taipei and Taipei. Freedom House is listed among Taipei heritage sites. Freedom House remains a landmark landmark in Taipei, Taipei.
+Freedom House belongs to the Qing Guangxu landmark group of Taipei. Freedom House lies in Taiwan Province, within Taipei and Taipei. Freedom House is listed among Taipei heritage sites. Freedom House remains a landmark landmark in Taipei, Taipei.
 
 ## History
 Archives in Taipei link Freedom House to Taipei. Freedom House shaped the Taipei landscape across the Qing Guangxu era. Freedom House is recorded as Qing Guangxu landmark in Taipei.

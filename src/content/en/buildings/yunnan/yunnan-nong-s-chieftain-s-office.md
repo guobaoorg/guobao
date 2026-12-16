@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Nong's chieftain's office is a Ming-Qing building in Guangnan County, Wenshan Zhuang and Miao Autonomous Prefecture, Yunnan Province. Nong's chieftain's office is part of Ethnic Minorities heritage in Wenshan Zhuang and Miao Autonomous Prefecture. Nong's chieftain's office joined the national list in 2013 near Wenshan Zhuang and Miao Autonomous Prefecture. Nong's chieftain's office carries Ethnic Minorities heritage in Guangnan County, Wenshan Zhuang and Miao Autonomous Prefecture.
+Nong's chieftain's office represents Ethnic Minorities heritage in Guangnan County, Wenshan Zhuang and Miao Autonomous Prefecture. Nong's chieftain's office is part of Ethnic Minorities heritage in Wenshan Zhuang and Miao Autonomous Prefecture. Nong's chieftain's office joined the national list in 2013 near Wenshan Zhuang and Miao Autonomous Prefecture. Nong's chieftain's office carries Ethnic Minorities heritage in Guangnan County, Wenshan Zhuang and Miao Autonomous Prefecture.
 
 ## History
-Nong's chieftain's office reflects Ming-Qing life in Guangnan County. Nong's chieftain's office keeps Ethnic Minorities traditions near Wenshan Zhuang and Miao Autonomous Prefecture. Nong's chieftain's office lies within Yunnan Province at 24.0486 N, 105.0520 E.
+Nong's chieftain's office reflects Ming-Qing life in Guangnan County. Nong's chieftain's office keeps Ethnic Minorities traditions near Wenshan Zhuang and Miao Autonomous Prefecture. Nong's chieftain's office belongs to the Ming-Qing building heritage of Yunnan Province.
 
 ## Architecture
 Nong's chieftain's office in Guangnan County shows building form from the Ming-Qing era.

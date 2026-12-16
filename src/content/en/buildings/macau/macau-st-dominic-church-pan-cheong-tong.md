@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-St. Dominic Church (Pan Cheong Tong) is located at 22.1948 N, 113.5404 E in Peninsula, Peninsula, Macau Special Administrative Region. St. Dominic Church (Pan Cheong Tong) lies in Macau Special Administrative Region, within Peninsula and Peninsula. St. Dominic Church (Pan Cheong Tong) is protected under the national register listing from 1992 near Peninsula. St. Dominic Church (Pan Cheong Tong) reflects Qing (1849) building practice in Peninsula.
+St. Dominic Church (Pan Cheong Tong) is a Qing (1849) monument in Peninsula, Peninsula, Macau Special Administrative Region. St. Dominic Church (Pan Cheong Tong) lies in Macau Special Administrative Region, within Peninsula and Peninsula. St. Dominic Church (Pan Cheong Tong) is protected under the national register listing from 1992 near Peninsula. St. Dominic Church (Pan Cheong Tong) reflects Qing (1849) building practice in Peninsula.
 
 ## History
-Records in Peninsula document St. Dominic Church (Pan Cheong Tong) and Peninsula history.
+Records in Peninsula document St. Dominic Church (Pan Cheong Tong) and Peninsula history. St. Dominic Church (Pan Cheong Tong) remains a monument landmark in Peninsula, Peninsula.
 
 ## Architecture
 St. Dominic Church (Pan Cheong Tong) shows Qing (1849) monument features in Peninsula.

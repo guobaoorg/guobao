@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Gaozhou Baoguang Tower stands at 21.9152 N, 110.8402 E in Gaozhou City, Maoming City. Gaozhou Baoguang Tower preserves Pavilion Style features in Gaozhou City. Gaozhou Baoguang Tower joined the national list in 2019 near Maoming City. Gaozhou Baoguang Tower remains a building landmark in Gaozhou City, Maoming City.
+Gaozhou Baoguang Tower belongs to the Ming building group of Gaozhou City. Gaozhou Baoguang Tower preserves Pavilion Style features in Gaozhou City. Gaozhou Baoguang Tower joined the national list in 2019 near Maoming City. Gaozhou Baoguang Tower remains a building landmark in Gaozhou City, Maoming City.
 
 ## History
 Gaozhou Baoguang Tower has Ming origins in Maoming City. Local records place Gaozhou Baoguang Tower within Gaozhou City history. Gaozhou Baoguang Tower reflects Ming building practice in Gaozhou City.

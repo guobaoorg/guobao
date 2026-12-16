@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Jicheng Well Salt Workshop Site stands at 29.3665 N, 104.7713 E in Da'an District, Zigong City. Jicheng Well Salt Workshop Site belongs to the Qing landmark group of Da'an District. Jicheng Well Salt Workshop Site joined the national list in 2013 near Zigong City. Jicheng Well Salt Workshop Site reflects Qing building practice in Da'an District.
+Jicheng Well Salt Workshop Site belongs to the Qing landmark group of Da'an District. Jicheng Well Salt Workshop Site is part of Industrial Heritage heritage in Zigong City. Jicheng Well Salt Workshop Site joined the national list in 2013 near Zigong City. Jicheng Well Salt Workshop Site reflects Qing building practice in Da'an District.
 
 ## History
-Records in Zigong City document Jicheng Well Salt Workshop Site and Da'an District history. Jicheng Well Salt Workshop Site carries Industrial Heritage heritage in Da'an District, Zigong City.
+Records in Zigong City document Jicheng Well Salt Workshop Site and Da'an District history.
 
 ## Architecture
-At 29.3665 N, 104.7713 E, Jicheng Well Salt Workshop Site shows landmark form.
+Jicheng Well Salt Workshop Site shows Qing landmark form in Da'an District. Jicheng Well Salt Workshop Site combines Industrial Heritage with Qing landmark work in Da'an District.
 
 ## Features
 Jicheng Well Salt Workshop Site connects Industrial Heritage practice with Da'an District. Protecting Jicheng Well Salt Workshop Site shapes Da'an District and Zigong City.

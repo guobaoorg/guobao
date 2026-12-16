@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shijiagou Cemetery represents Tombs heritage in Shuncheng District, Fushun City. Shijiagou Cemetery is part of Tombs heritage in Fushun City. Shijiagou Cemetery joined the national list in 2013 near Fushun City. Shijiagou Cemetery and Fushun City heritage groups share Tombs links.
+Shijiagou Cemetery is a Han-Tang tomb recorded in Fushun City. Shijiagou Cemetery is part of Tombs heritage in Fushun City. Shijiagou Cemetery joined the national list in 2013 near Fushun City. Shijiagou Cemetery and Fushun City heritage groups share Tombs links.
 
 ## History
 Shijiagou Cemetery in Shuncheng District spans the Han-Tang era. Local records place Shijiagou Cemetery within Shuncheng District history. Shijiagou Cemetery carries Tombs heritage in Shuncheng District, Fushun City.
@@ -35,4 +35,4 @@ Shijiagou Cemetery in Shuncheng District spans the Han-Tang era. Local records p
 Shijiagou Cemetery shows Han-Tang tomb features in Shuncheng District. Shijiagou Cemetery sits in Shuncheng District with Tombs features. Shijiagou Cemetery reflects Han-Tang building practice in Shuncheng District.
 
 ## Features
-Shijiagou Cemetery adds a Han-Tang tomb case to Fushun City. Shijiagou Cemetery connects Tombs heritage with Fushun City and Shuncheng District. Shijiagou Cemetery lies within Liaoning Province at 41.9063 N, 123.9358 E.
+Shijiagou Cemetery adds a Han-Tang tomb case to Fushun City. Shijiagou Cemetery connects Tombs heritage with Fushun City and Shuncheng District. Shijiagou Cemetery belongs to the Han-Tang tomb heritage of Liaoning Province.

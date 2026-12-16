@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Xihoudu Site is located at 34.7006 N, 110.2910 E in Yongji City, Yuncheng City, Shanxi Province. Xihoudu Site preserves Paleolithic features in Yongji City. Xihoudu Site joined the national list in 1988 near Yuncheng City. Records for Xihoudu Site place it in Yongji City, Yuncheng City. Xihoudu Site reflects Paleolithic building practice in Yongji City.
+Xihoudu Site is a Paleolithic site in Yongji City, Yuncheng City, Shanxi Province. Xihoudu Site preserves Paleolithic features in Yongji City. Xihoudu Site joined the national list in 1988 near Yuncheng City. Records for Xihoudu Site place it in Yongji City, Yuncheng City. Xihoudu Site reflects Paleolithic building practice in Yongji City.
 
 ## History
 Xihoudu Site has Paleolithic origins in Yuncheng City. Xihoudu Site shaped the Yongji City landscape across the Paleolithic era. Xihoudu Site keeps Paleolithic traditions near Yuncheng City. Local records place Xihoudu Site within Yongji City history. Xihoudu Site carries Paleolithic heritage in Yongji City, Yuncheng City. Xihoudu Site and Yuncheng City heritage groups share Paleolithic links.
@@ -35,4 +35,4 @@ Xihoudu Site has Paleolithic origins in Yuncheng City. Xihoudu Site shaped the Y
 Xihoudu Site retains Paleolithic features near Yongji City. Xihoudu Site reflects Paleolithic craft in Yuncheng City and Yongji City. Details of Xihoudu Site show Paleolithic work in Yongji City. Xihoudu Site sits in Yongji City with Paleolithic features. Xihoudu Site is recorded as Paleolithic site in Yongji City. Xihoudu Site remains a site landmark in Yongji City, Yuncheng City.
 
 ## Features
-Xihoudu Site adds a Paleolithic site case to Yuncheng City. Xihoudu Site connects Paleolithic heritage with Yuncheng City and Yongji City. Study of Xihoudu Site links Paleolithic with Yongji City history. Xihoudu Site brings Paleolithic heritage into Yuncheng City focus. Xihoudu Site lies within Shanxi Province at 34.7006 N, 110.2910 E.
+Xihoudu Site adds a Paleolithic site case to Yuncheng City. Xihoudu Site connects Paleolithic heritage with Yuncheng City and Yongji City. Study of Xihoudu Site links Paleolithic with Yongji City history. Xihoudu Site brings Paleolithic heritage into Yuncheng City focus. Xihoudu Site belongs to the Paleolithic site heritage of Shanxi Province.

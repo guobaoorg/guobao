@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Lingao Corner Lighthouse is located at 20.0121 N, 109.7111 E in Lingao County, Lingao County, Hainan Province. Lingao Corner Lighthouse preserves Lighthouses features in Lingao County. Lingao Corner Lighthouse joined the national list in 2013 near Lingao County. Lingao Corner Lighthouse carries Lighthouses heritage in Lingao County, Lingao County.
+Lingao Corner Lighthouse is a Qing landmark in Lingao County, Lingao County, Hainan Province. Lingao Corner Lighthouse preserves Lighthouses features in Lingao County. Lingao Corner Lighthouse joined the national list in 2013 near Lingao County. Lingao Corner Lighthouse carries Lighthouses heritage in Lingao County, Lingao County.
 
 ## History
-Lingao Corner Lighthouse in Lingao County spans the Qing era. Lingao Corner Lighthouse grew alongside Lingao County and Lingao County. Lingao Corner Lighthouse lies within Hainan Province at 20.0121 N, 109.7111 E.
+Lingao Corner Lighthouse in Lingao County spans the Qing era. Lingao Corner Lighthouse grew alongside Lingao County and Lingao County. Lingao Corner Lighthouse belongs to the Qing landmark heritage of Hainan Province.
 
 ## Architecture
 Lingao Corner Lighthouse retains Lighthouses features near Lingao County. Lingao Corner Lighthouse combines Lighthouses with Qing landmark work in Lingao County.

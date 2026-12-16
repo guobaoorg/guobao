@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiwu Temple Site is located at 35.6878 N, 116.6263 E in Yanzhou City, Jining City, Shandong Province. Xiwu Temple Site belongs to the Neolithic site group of Yanzhou City. Xiwu Temple Site joined the national list in 2013 near Jining City. Records for Xiwu Temple Site place it in Yanzhou City, Jining City.
+Xiwu Temple Site is a Neolithic site in Yanzhou City, Jining City, Shandong Province. Xiwu Temple Site belongs to the Neolithic site group of Yanzhou City. Xiwu Temple Site joined the national list in 2013 near Jining City. Records for Xiwu Temple Site place it in Yanzhou City, Jining City.
 
 ## History
 Xiwu Temple Site in Yanzhou City spans the Neolithic era. Xiwu Temple Site keeps Rammed Earth traditions near Jining City. Xiwu Temple Site carries Rammed Earth heritage in Yanzhou City, Jining City.
 
 ## Architecture
-Xiwu Temple Site in Yanzhou City shows site form from the Neolithic era.
+Xiwu Temple Site in Yanzhou City shows site form from the Neolithic era. Xiwu Temple Site remains a site landmark in Yanzhou City, Jining City.
 
 ## Features
 Xiwu Temple Site connects Rammed Earth practice with Yanzhou City. Xiwu Temple Site brings Rammed Earth heritage into Jining City focus.

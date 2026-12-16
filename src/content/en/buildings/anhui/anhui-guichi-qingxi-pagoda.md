@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Guichi Qingxi Pagoda represents Pavilion Style heritage in Guichi District, Chizhou City. Guichi Qingxi Pagoda preserves Pavilion Style features in Guichi District. Guichi Qingxi Pagoda joined the national list in 2019 near Chizhou City. Guichi Qingxi Pagoda remains a building landmark in Guichi District, Chizhou City.
+Guichi Qingxi Pagoda is a Ming building recorded in Chizhou City. Guichi Qingxi Pagoda preserves Pavilion Style features in Guichi District. Guichi Qingxi Pagoda joined the national list in 2019 near Chizhou City. Guichi Qingxi Pagoda remains a building landmark in Guichi District, Chizhou City.
 
 ## History
 Guichi Qingxi Pagoda has Ming origins in Chizhou City. Local records place Guichi Qingxi Pagoda within Guichi District history. Guichi Qingxi Pagoda and Chizhou City heritage groups share Pavilion Style links.

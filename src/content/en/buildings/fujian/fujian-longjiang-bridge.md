@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Longjiang Bridge stands at 25.7239 N, 119.3794 E in Fuqing City, Fuzhou City. Longjiang Bridge preserves Bridge features in Fuqing City. Longjiang Bridge joined the national list in 2013 near Fuzhou City. Longjiang Bridge lies within Fujian Province at 25.7239 N, 119.3794 E.
+Longjiang Bridge belongs to the Song building group of Fuqing City. Longjiang Bridge preserves Bridge features in Fuqing City. Longjiang Bridge joined the national list in 2013 near Fuzhou City. Longjiang Bridge belongs to the Song building heritage of Fujian Province.
 
 ## History
 Archives in Fuzhou City link Longjiang Bridge to Fuqing City. Longjiang Bridge grew alongside Fuzhou City and Fuqing City. Longjiang Bridge is recorded as Song building in Fuqing City.

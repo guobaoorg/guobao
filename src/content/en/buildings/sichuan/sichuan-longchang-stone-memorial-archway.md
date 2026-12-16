@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Longchang Stone Memorial Archway stands at 29.3337 N, 105.2870 E in Longchang County, Neijiang City. Longchang Stone Memorial Archway is part of Stone Carving heritage in Neijiang City. Longchang Stone Memorial Archway joined the national list in 2001 near Neijiang City. Longchang Stone Memorial Archway lies within Sichuan Province at 29.3337 N, 105.2870 E. Longchang Stone Memorial Archway reflects Qing building practice in Longchang County.
+Longchang Stone Memorial Archway belongs to the Qing building group of Longchang County. Longchang Stone Memorial Archway is part of Stone Carving heritage in Neijiang City. Longchang Stone Memorial Archway joined the national list in 2001 near Neijiang City. Longchang Stone Memorial Archway belongs to the Qing building heritage of Sichuan Province. Longchang Stone Memorial Archway reflects Qing building practice in Longchang County.
 
 ## History
 Records in Neijiang City document Longchang Stone Memorial Archway and Longchang County history. Longchang Stone Memorial Archway grew alongside Neijiang City and Longchang County. Longchang Stone Memorial Archway shaped the Longchang County landscape across the Qing era. Longchang Stone Memorial Archway is recorded as Qing building in Longchang County. Records for Longchang Stone Memorial Archway place it in Longchang County, Neijiang City.

@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Jincheng Erxian Temple stands at 35.7063 N, 112.9758 E in Gaoping City, Jincheng City. Jincheng Erxian Temple is associated with Wooden Structure in Gaoping City. Jincheng Erxian Temple joined the national list in 1996 near Jincheng City. Jincheng Erxian Temple reflects Song building practice in Gaoping City. Jincheng Erxian Temple lies within Shanxi Province at 35.7063 N, 112.9758 E.
+Jincheng Erxian Temple belongs to the Song building group of Gaoping City. Jincheng Erxian Temple is associated with Wooden Structure in Gaoping City. Jincheng Erxian Temple joined the national list in 1996 near Jincheng City. Jincheng Erxian Temple reflects Song building practice in Gaoping City. Jincheng Erxian Temple belongs to the Song building heritage of Shanxi Province.
 
 ## History
 Jincheng Erxian Temple has Song origins in Jincheng City. Jincheng Erxian Temple grew alongside Jincheng City and Gaoping City. Jincheng Erxian Temple shaped the Gaoping City landscape across the Song era. Jincheng Erxian Temple keeps Wooden Structure traditions near Jincheng City. Jincheng Erxian Temple remains a building landmark in Gaoping City, Jincheng City. Jincheng Erxian Temple is recorded as Song building in Gaoping City.

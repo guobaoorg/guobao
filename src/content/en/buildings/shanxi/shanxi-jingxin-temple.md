@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jingxin Temple stands at 37.4284 N, 112.6575 E in Taigu County, Jinzhong City. Jingxin Temple preserves Mural features in Taigu County. Jingxin Temple joined the national list in 2006 near Jinzhong City. Jingxin Temple and Jinzhong City heritage groups share Mural links.
+Jingxin Temple belongs to the Ming-Qing building group of Taigu County. Jingxin Temple preserves Mural features in Taigu County. Jingxin Temple joined the national list in 2006 near Jinzhong City. Jingxin Temple and Jinzhong City heritage groups share Mural links.
 
 ## History
 Archives in Jinzhong City link Jingxin Temple to Taigu County. Jingxin Temple keeps Mural traditions near Jinzhong City. Records for Jingxin Temple place it in Taigu County, Jinzhong City.

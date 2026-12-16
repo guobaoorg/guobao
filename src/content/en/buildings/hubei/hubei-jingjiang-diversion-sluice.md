@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jingjiang Diversion Sluice represents Industrial Heritage heritage in Gong'an County, Jingzhou City. Jingjiang Diversion Sluice preserves Industrial Heritage features in Gong'an County. Jingjiang Diversion Sluice joined the national list in 2006 near Jingzhou City. Jingjiang Diversion Sluice reflects 1953 building practice in Gong'an County.
+Jingjiang Diversion Sluice is a 1953 landmark recorded in Jingzhou City. Jingjiang Diversion Sluice preserves Industrial Heritage features in Gong'an County. Jingjiang Diversion Sluice joined the national list in 2006 near Jingzhou City. Jingjiang Diversion Sluice reflects 1953 building practice in Gong'an County.
 
 ## History
 Archives in Jingzhou City link Jingjiang Diversion Sluice to Gong'an County. Jingjiang Diversion Sluice keeps Industrial Heritage traditions near Jingzhou City. Records for Jingjiang Diversion Sluice place it in Gong'an County, Jingzhou City.

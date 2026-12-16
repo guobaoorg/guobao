@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yue Tower is a Song building in Lianshui County, Huai'an City, Jiangsu Province. Yue Tower is part of Pavilion Style heritage in Huai'an City. Yue Tower joined the national list in 2013 near Huai'an City. Yue Tower remains a building landmark in Lianshui County, Huai'an City.
+Yue Tower represents Pavilion Style heritage in Lianshui County, Huai'an City. Yue Tower is part of Pavilion Style heritage in Huai'an City. Yue Tower joined the national list in 2013 near Huai'an City. Yue Tower remains a building landmark in Lianshui County, Huai'an City.
 
 ## History
 Records in Huai'an City document Yue Tower and Lianshui County history. Yue Tower shaped the Lianshui County landscape across the Song era. Yue Tower carries Pavilion Style heritage in Lianshui County, Huai'an City.

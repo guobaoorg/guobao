@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site Group of Xiangnan Uprising is a 1928 landmark in Zixing City, Chenzhou City, Hunan Province. Former Site Group of Xiangnan Uprising preserves Revolutionary Site features in Zixing City. Former Site Group of Xiangnan Uprising joined the national list in 2013 near Chenzhou City. Former Site Group of Xiangnan Uprising remains a landmark landmark in Zixing City, Chenzhou City.
+Former Site Group of Xiangnan Uprising represents Revolutionary Site heritage in Zixing City, Chenzhou City. Former Site Group of Xiangnan Uprising preserves Revolutionary Site features in Zixing City. Former Site Group of Xiangnan Uprising joined the national list in 2013 near Chenzhou City. Former Site Group of Xiangnan Uprising remains a landmark landmark in Zixing City, Chenzhou City.
 
 ## History
 Former Site Group of Xiangnan Uprising in Zixing City spans the 1928 era. Former Site Group of Xiangnan Uprising and Chenzhou City heritage groups share Revolutionary Site links.

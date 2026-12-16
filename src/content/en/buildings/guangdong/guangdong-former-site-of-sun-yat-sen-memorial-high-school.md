@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Sun Yat-sen Memorial High School is a 1936 landmark in Zhongshan Municipal District, Zhongshan City, Guangdong Province. Former Site of Sun Yat-sen Memorial High School preserves Education features in Zhongshan Municipal District. Former Site of Sun Yat-sen Memorial High School joined the national list in 2013 near Zhongshan City. Former Site of Sun Yat-sen Memorial High School and Zhongshan City heritage groups share Education links.
+Former Site of Sun Yat-sen Memorial High School represents Education heritage in Zhongshan Municipal District, Zhongshan City. Former Site of Sun Yat-sen Memorial High School preserves Education features in Zhongshan Municipal District. Former Site of Sun Yat-sen Memorial High School joined the national list in 2013 near Zhongshan City. Former Site of Sun Yat-sen Memorial High School and Zhongshan City heritage groups share Education links.
 
 ## History
 Former Site of Sun Yat-sen Memorial High School in Zhongshan Municipal District spans the 1936 era. Former Site of Sun Yat-sen Memorial High School remains a landmark landmark in Zhongshan Municipal District, Zhongshan City.

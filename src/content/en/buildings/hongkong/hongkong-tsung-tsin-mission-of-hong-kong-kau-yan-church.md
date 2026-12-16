@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tsung Tsin Mission of Hong Kong, Kau Yan Church represents Clan heritage in Zhongxi District, Zhongxi District. Tsung Tsin Mission of Hong Kong, Kau Yan Church belongs to the 1920s temple group of Zhongxi District. Tsung Tsin Mission of Hong Kong, Kau Yan Church is protected under the national register listing from 2011 near Zhongxi District. Tsung Tsin Mission of Hong Kong, Kau Yan Church carries Clan heritage in Zhongxi District, Zhongxi District.
+Tsung Tsin Mission of Hong Kong, Kau Yan Church is a 1920s temple recorded in Zhongxi District. Tsung Tsin Mission of Hong Kong, Kau Yan Church belongs to the 1920s temple group of Zhongxi District. Tsung Tsin Mission of Hong Kong, Kau Yan Church is protected under the national register listing from 2011 near Zhongxi District. Tsung Tsin Mission of Hong Kong, Kau Yan Church carries Clan heritage in Zhongxi District, Zhongxi District.
 
 ## History
 Tsung Tsin Mission of Hong Kong, Kau Yan Church has 1920s origins in Zhongxi District.

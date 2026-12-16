@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Qidaogou Martyrs Memorial Site is a 1938—1945 landmark in Tonghua County, Tonghua City, Jilin Province. Qidaogou Martyrs Memorial Site is part of Red Tourism heritage in Tonghua City. Qidaogou Martyrs Memorial Site joined the national list in 2019 near Tonghua City. Qidaogou Martyrs Memorial Site and Tonghua City heritage groups share Red Tourism links.
+Qidaogou Martyrs Memorial Site represents Red Tourism heritage in Tonghua County, Tonghua City. Qidaogou Martyrs Memorial Site is part of Red Tourism heritage in Tonghua City. Qidaogou Martyrs Memorial Site joined the national list in 2019 near Tonghua City. Qidaogou Martyrs Memorial Site and Tonghua City heritage groups share Red Tourism links.
 
 ## History
 Records in Tonghua City document Qidaogou Martyrs Memorial Site and Tonghua County history. Qidaogou Martyrs Memorial Site is recorded as 1938—1945 landmark in Tonghua County.
 
 ## Architecture
-At 41.5515 N, 126.2971 E, Qidaogou Martyrs Memorial Site shows landmark form. Qidaogou Martyrs Memorial Site reflects 1938—1945 craft in Tonghua City and Tonghua County.
+Qidaogou Martyrs Memorial Site shows 1938—1945 landmark form in Tonghua County. Qidaogou Martyrs Memorial Site reflects 1938—1945 craft in Tonghua City and Tonghua County.
 
 ## Features
 Qidaogou Martyrs Memorial Site connects Red Tourism practice with Tonghua County. Qidaogou Martyrs Memorial Site brings Red Tourism heritage into Tonghua City focus.

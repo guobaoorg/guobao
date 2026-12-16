@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Kele Site is a Warring-States site in Hezhang County, Bijie City, Guizhou Province. Kele Site preserves Ethnic Minorities features in Hezhang County. Kele Site joined the national list in 2001 near Bijie City. Kele Site lies within Guizhou Province at 27.1512 N, 104.5892 E. Records for Kele Site place it in Hezhang County, Bijie City.
+Kele Site represents Ethnic Minorities heritage in Hezhang County, Bijie City. Kele Site preserves Ethnic Minorities features in Hezhang County. Kele Site joined the national list in 2001 near Bijie City. Kele Site belongs to the Warring-States site group of Hezhang County. Kele Site belongs to the Warring-States site heritage of Guizhou Province. Records for Kele Site place it in Hezhang County, Bijie City.
 
 ## History
 Archives in Bijie City link Kele Site to Hezhang County. Kele Site shaped the Hezhang County landscape across the Warring-States era. Kele Site keeps Ethnic Minorities traditions near Bijie City. Local records place Kele Site within Hezhang County history. Kele Site is recorded as Warring-States site in Hezhang County. Kele Site reflects Warring-States building practice in Hezhang County.

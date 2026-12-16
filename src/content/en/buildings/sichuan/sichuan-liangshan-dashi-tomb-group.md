@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Liangshan Dashi Tomb Group stands at 27.3288 N, 102.1836 E in Dechang County, Liangshan Yi Autonomous Prefecture. Liangshan Dashi Tomb Group preserves Stone Structure features in Dechang County. Liangshan Dashi Tomb Group joined the national list in 2006 near Liangshan Yi Autonomous Prefecture. Liangshan Dashi Tomb Group carries Stone Structure heritage in Dechang County, Liangshan Yi Autonomous Prefecture.
+Liangshan Dashi Tomb Group belongs to the Warring-States tomb group of Dechang County. Liangshan Dashi Tomb Group preserves Stone Structure features in Dechang County. Liangshan Dashi Tomb Group joined the national list in 2006 near Liangshan Yi Autonomous Prefecture. Liangshan Dashi Tomb Group carries Stone Structure heritage in Dechang County, Liangshan Yi Autonomous Prefecture.
 
 ## History
-Archives in Liangshan Yi Autonomous Prefecture link Liangshan Dashi Tomb Group to Dechang County. Liangshan Dashi Tomb Group lies within Sichuan Province at 27.3288 N, 102.1836 E.
+Archives in Liangshan Yi Autonomous Prefecture link Liangshan Dashi Tomb Group to Dechang County. Liangshan Dashi Tomb Group belongs to the Warring-States tomb heritage of Sichuan Province.
 
 ## Architecture
 Liangshan Dashi Tomb Group retains Stone Structure features near Dechang County. Liangshan Dashi Tomb Group reflects Warring-States craft in Liangshan Yi Autonomous Prefecture and Dechang County.

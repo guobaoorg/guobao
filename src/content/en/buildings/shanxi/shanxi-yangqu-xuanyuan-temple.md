@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yangqu Xuanyuan Temple represents Ethnic Minorities heritage in Yangqu County, Taiyuan City. Yangqu Xuanyuan Temple belongs to the Ming and building group of Yangqu County. Yangqu Xuanyuan Temple joined the national list in 2019 near Taiyuan City. Yangqu Xuanyuan Temple remains a building landmark in Yangqu County, Taiyuan City.
+Yangqu Xuanyuan Temple is a Ming and building recorded in Taiyuan City. Yangqu Xuanyuan Temple belongs to the Ming and building group of Yangqu County. Yangqu Xuanyuan Temple joined the national list in 2019 near Taiyuan City. Yangqu Xuanyuan Temple remains a building landmark in Yangqu County, Taiyuan City.
 
 ## History
 Archives in Taiyuan City link Yangqu Xuanyuan Temple to Yangqu County. Local records place Yangqu Xuanyuan Temple within Yangqu County history. Records for Yangqu Xuanyuan Temple place it in Yangqu County, Taiyuan City.

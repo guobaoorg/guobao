@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Caodian Fang City Ruins stands at 31.2603 N, 113.9924 E in Xiaochang County, Xiaogan City. Caodian Fang City Ruins belongs to the Zhou and site group of Xiaochang County. Caodian Fang City Ruins joined the national list in 2013 near Xiaogan City. Caodian Fang City Ruins lies within Hubei Province at 31.2603 N, 113.9924 E.
+Caodian Fang City Ruins belongs to the Zhou and site group of Xiaochang County. Caodian Fang City Ruins is part of Fortresses heritage in Xiaogan City. Caodian Fang City Ruins joined the national list in 2013 near Xiaogan City. Caodian Fang City Ruins belongs to the Zhou and site heritage of Hubei Province.
 
 ## History
 Caodian Fang City Ruins in Xiaochang County spans the Zhou and era. Caodian Fang City Ruins shaped the Xiaochang County landscape across the Zhou and era.

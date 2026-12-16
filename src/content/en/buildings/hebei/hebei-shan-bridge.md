@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shan Bridge represents Bridge heritage in Xian County, Cangzhou City. Shan Bridge is associated with Bridge in Xian County. Shan Bridge joined the national list in 2006 near Cangzhou City. Shan Bridge and Cangzhou City heritage groups share Bridge links.
+Shan Bridge is a Ming building recorded in Cangzhou City. Shan Bridge is associated with Bridge in Xian County. Shan Bridge joined the national list in 2006 near Cangzhou City. Shan Bridge and Cangzhou City heritage groups share Bridge links.
 
 ## History
 Shan Bridge reflects Ming life in Xian County. Local records place Shan Bridge within Xian County history. Records for Shan Bridge place it in Xian County, Cangzhou City.

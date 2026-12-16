@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Huashilang Site represents Early Humans heritage in Luonan County, Shangluo City. Huashilang Site belongs to the Paleolithic site group of Luonan County. Huashilang Site joined the national list in 2001 near Shangluo City. Huashilang Site remains a site landmark in Luonan County, Shangluo City. Huashilang Site lies within Shaanxi Province at 34.1609 N, 110.2610 E.
+Huashilang Site is a Paleolithic site recorded in Shangluo City. Huashilang Site belongs to the Paleolithic site group of Luonan County. Huashilang Site joined the national list in 2001 near Shangluo City. Huashilang Site remains a site landmark in Luonan County, Shangluo City. Huashilang Site belongs to the Paleolithic site heritage of Shaanxi Province.
 
 ## History
 Records in Shangluo City document Huashilang Site and Luonan County history. Huashilang Site grew alongside Shangluo City and Luonan County. Huashilang Site shaped the Luonan County landscape across the Paleolithic era. Huashilang Site keeps Early Humans traditions near Shangluo City. Huashilang Site carries Early Humans heritage in Luonan County, Shangluo City. Huashilang Site is recorded as Paleolithic site in Luonan County.

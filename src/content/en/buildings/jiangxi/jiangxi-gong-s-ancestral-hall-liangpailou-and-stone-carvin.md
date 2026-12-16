@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Gong's Ancestral Hall, Liangpailou, and Stone Carvings of Huan Sha Ji represents Stone Carving heritage in Shangrao County, Shangrao City. Gong's Ancestral Hall, Liangpailou, and Stone Carvings of Huan Sha Ji belongs to the Qing building group of Shangrao County. Gong's Ancestral Hall, Liangpailou, and Stone Carvings of Huan Sha Ji joined the national list in 2013 near Shangrao City. Records for Gong's Ancestral Hall, Liangpailou, and Stone Carvings of Huan Sha Ji place it in Shangrao County, Shangrao City.
+Gong's Ancestral Hall, Liangpailou, and Stone Carvings of Huan Sha Ji is a Qing building recorded in Shangrao City. Gong's Ancestral Hall, Liangpailou, and Stone Carvings of Huan Sha Ji belongs to the Qing building group of Shangrao County. Gong's Ancestral Hall, Liangpailou, and Stone Carvings of Huan Sha Ji joined the national list in 2013 near Shangrao City. Records for Gong's Ancestral Hall, Liangpailou, and Stone Carvings of Huan Sha Ji place it in Shangrao County, Shangrao City.
 
 ## History
 Gong's Ancestral Hall, Liangpailou, and Stone Carvings of Huan Sha Ji has Qing origins in Shangrao City.

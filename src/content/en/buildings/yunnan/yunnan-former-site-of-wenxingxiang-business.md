@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Wenxingxiang Business stands at 24.3551 N, 102.5430 E in Hongta District, Yuxi City. Former Site of Wenxingxiang Business lies in Yunnan Province, within Yuxi City and Hongta District. Former Site of Wenxingxiang Business joined the national list in 2013 near Yuxi City. Former Site of Wenxingxiang Business and Yuxi City heritage groups share Residence links.
+Former Site of Wenxingxiang Business belongs to the 1934 landmark group of Hongta District. Former Site of Wenxingxiang Business lies in Yunnan Province, within Yuxi City and Hongta District. Former Site of Wenxingxiang Business joined the national list in 2013 near Yuxi City. Former Site of Wenxingxiang Business and Yuxi City heritage groups share Residence links.
 
 ## History
 Archives in Yuxi City link Former Site of Wenxingxiang Business to Hongta District. Former Site of Wenxingxiang Business reflects 1934 building practice in Hongta District.

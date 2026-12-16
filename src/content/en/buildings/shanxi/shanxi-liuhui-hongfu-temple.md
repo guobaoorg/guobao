@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Liuhui Hongfu Temple is located at 38.4731 N, 112.9507 E in Dingxiang County, Xinzhou City, Shanxi Province. Liuhui Hongfu Temple is associated with Chinese Buddhism in Dingxiang County. Liuhui Hongfu Temple joined the national list in 2019 near Xinzhou City. Liuhui Hongfu Temple carries Chinese Buddhism heritage in Dingxiang County, Xinzhou City.
+Liuhui Hongfu Temple is a Ming and building in Dingxiang County, Xinzhou City, Shanxi Province. Liuhui Hongfu Temple is associated with Chinese Buddhism in Dingxiang County. Liuhui Hongfu Temple joined the national list in 2019 near Xinzhou City. Liuhui Hongfu Temple carries Chinese Buddhism heritage in Dingxiang County, Xinzhou City.
 
 ## History
-Records in Xinzhou City document Liuhui Hongfu Temple and Dingxiang County history. Liuhui Hongfu Temple grew alongside Xinzhou City and Dingxiang County.
+Records in Xinzhou City document Liuhui Hongfu Temple and Dingxiang County history. Liuhui Hongfu Temple grew alongside Xinzhou City and Dingxiang County. Records for Liuhui Hongfu Temple place it in Dingxiang County, Xinzhou City.
 
 ## Architecture
 Liuhui Hongfu Temple retains Chinese Buddhism features near Dingxiang County. Liuhui Hongfu Temple sits in Dingxiang County with Chinese Buddhism features.

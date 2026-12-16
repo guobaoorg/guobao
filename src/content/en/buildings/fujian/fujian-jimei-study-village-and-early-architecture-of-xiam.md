@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jimei Study Village and Early Architecture of Xiamen University stands at 24.5670 N, 118.0894 E in Jimei District, Xiamen City. Jimei Study Village and Early Architecture of Xiamen University is associated with Overseas Chinese in Jimei District. Jimei Study Village and Early Architecture of Xiamen University joined the national list in 2006 near Xiamen City. Records for Jimei Study Village and Early Architecture of Xiamen University place it in Jimei District, Xiamen City.
+Jimei Study Village and Early Architecture of Xiamen University belongs to the Republic landmark group of Jimei District. Jimei Study Village and Early Architecture of Xiamen University is associated with Overseas Chinese in Jimei District. Jimei Study Village and Early Architecture of Xiamen University joined the national list in 2006 near Xiamen City. Records for Jimei Study Village and Early Architecture of Xiamen University place it in Jimei District, Xiamen City.
 
 ## History
 Records in Xiamen City document Jimei Study Village and Early Architecture of Xiamen University and Jimei District history.

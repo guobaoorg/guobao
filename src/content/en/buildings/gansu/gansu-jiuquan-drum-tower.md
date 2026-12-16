@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiuquan Drum Tower is a Qing building in Suzhou District, Jiuquan City, Gansu Province. Jiuquan Drum Tower preserves Wooden Structure features in Suzhou District. Jiuquan Drum Tower joined the national list in 2013 near Jiuquan City. Jiuquan Drum Tower is recorded as Qing building in Suzhou District.
+Jiuquan Drum Tower represents Wooden Structure heritage in Suzhou District, Jiuquan City. Jiuquan Drum Tower preserves Wooden Structure features in Suzhou District. Jiuquan Drum Tower joined the national list in 2013 near Jiuquan City. Jiuquan Drum Tower is recorded as Qing building in Suzhou District.
 
 ## History
 Jiuquan Drum Tower has Qing origins in Jiuquan City. Local records place Jiuquan Drum Tower within Suzhou District history. Jiuquan Drum Tower carries Wooden Structure heritage in Suzhou District, Jiuquan City.
 
 ## Architecture
-At 39.7438 N, 98.5098 E, Jiuquan Drum Tower shows building form. Jiuquan Drum Tower reflects Qing craft in Jiuquan City and Suzhou District.
+Jiuquan Drum Tower shows Qing building form in Suzhou District. Jiuquan Drum Tower reflects Qing craft in Jiuquan City and Suzhou District.
 
 ## Features
 Jiuquan Drum Tower adds a Qing building case to Jiuquan City. Protecting Jiuquan Drum Tower shapes Suzhou District and Jiuquan City.

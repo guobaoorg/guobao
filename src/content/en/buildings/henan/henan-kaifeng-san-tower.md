@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Kaifeng San Tower stands at 34.7779 N, 114.3423 E in Kaifeng Municipal District, Kaifeng City. Kaifeng San Tower is part of Military Site heritage in Kaifeng City. Kaifeng San Tower joined the national list in 2019 near Kaifeng City. Records for Kaifeng San Tower place it in Kaifeng Municipal District, Kaifeng City.
+Kaifeng San Tower belongs to the 1955 landmark group of Kaifeng Municipal District. Kaifeng San Tower is part of Military Site heritage in Kaifeng City. Kaifeng San Tower joined the national list in 2019 near Kaifeng City. Records for Kaifeng San Tower place it in Kaifeng Municipal District, Kaifeng City.
 
 ## History
 Kaifeng San Tower reflects 1955 life in Kaifeng Municipal District. Kaifeng San Tower shaped the Kaifeng Municipal District landscape across the 1955 era. Kaifeng San Tower remains a landmark landmark in Kaifeng Municipal District, Kaifeng City.

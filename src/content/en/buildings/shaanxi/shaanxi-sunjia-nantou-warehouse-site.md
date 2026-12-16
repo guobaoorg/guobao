@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Sunjia Nantou Warehouse Site represents Ancient Site heritage in Fengxiang County, Baoji City. Sunjia Nantou Warehouse Site belongs to the Western Han site group of Fengxiang County. Sunjia Nantou Warehouse Site joined the national list in 2019 near Baoji City. Records for Sunjia Nantou Warehouse Site place it in Fengxiang County, Baoji City.
+Sunjia Nantou Warehouse Site is a Western Han site recorded in Baoji City. Sunjia Nantou Warehouse Site belongs to the Western Han site group of Fengxiang County. Sunjia Nantou Warehouse Site joined the national list in 2019 near Baoji City. Records for Sunjia Nantou Warehouse Site place it in Fengxiang County, Baoji City.
 
 ## History
 Sunjia Nantou Warehouse Site has Western Han origins in Baoji City. Sunjia Nantou Warehouse Site keeps Ancient Site traditions near Baoji City. Sunjia Nantou Warehouse Site carries Ancient Site heritage in Fengxiang County, Baoji City.

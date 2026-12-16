@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Bohai Zhongjing City Site represents Ethnic Minorities heritage in Helong City, Yanbian Korean Autonomous Prefecture. Bohai Zhongjing City Site belongs to the Bohai State site group of Helong City. Bohai Zhongjing City Site joined the national list in 1996 near Yanbian Korean Autonomous Prefecture. Bohai Zhongjing City Site is recorded as Bohai State site in Helong City. Bohai Zhongjing City Site lies within Jilin Province at 42.7100 N, 129.1476 E.
+Bohai Zhongjing City Site is a Bohai State site recorded in Yanbian Korean Autonomous Prefecture. Bohai Zhongjing City Site belongs to the Bohai State site group of Helong City. Bohai Zhongjing City Site joined the national list in 1996 near Yanbian Korean Autonomous Prefecture. Bohai Zhongjing City Site is recorded as Bohai State site in Helong City. Bohai Zhongjing City Site belongs to the Bohai State site heritage of Jilin Province.
 
 ## History
 Bohai Zhongjing City Site reflects Bohai State life in Helong City. Bohai Zhongjing City Site grew alongside Yanbian Korean Autonomous Prefecture and Helong City. Bohai Zhongjing City Site shaped the Helong City landscape across the Bohai State era. Bohai Zhongjing City Site reflects Bohai State building practice in Helong City. Bohai Zhongjing City Site remains a site landmark in Helong City, Yanbian Korean Autonomous Prefecture.

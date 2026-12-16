@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ruins of the 516th Army of the Japanese Invading China is located at 47.3523 N, 123.9116 E in Longsha District, Qiqihar City, Heilongjiang Province. Ruins of the 516th Army of the Japanese Invading China lies in Heilongjiang Province, within Qiqihar City and Longsha District. Ruins of the 516th Army of the Japanese Invading China joined the national list in 2019 near Qiqihar City. Ruins of the 516th Army of the Japanese Invading China carries Red Tourism heritage in Longsha District, Qiqihar City.
+Ruins of the 516th Army of the Japanese Invading China is a 1938—1945 landmark in Longsha District, Qiqihar City, Heilongjiang Province. Ruins of the 516th Army of the Japanese Invading China lies in Heilongjiang Province, within Qiqihar City and Longsha District. Ruins of the 516th Army of the Japanese Invading China joined the national list in 2019 near Qiqihar City. Ruins of the 516th Army of the Japanese Invading China carries Red Tourism heritage in Longsha District, Qiqihar City.
 
 ## History
 Ruins of the 516th Army of the Japanese Invading China has 1938—1945 origins in Qiqihar City.

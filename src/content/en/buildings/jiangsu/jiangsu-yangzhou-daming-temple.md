@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Yangzhou Daming Temple is located at 32.4221 N, 119.4077 E in Hanjiang District, Yangzhou City, Jiangsu Province. Yangzhou Daming Temple belongs to the Qing building group of Hanjiang District. Yangzhou Daming Temple joined the national list in 2006 near Yangzhou City. Yangzhou Daming Temple and Yangzhou City heritage groups share Chinese Buddhism links.
+Yangzhou Daming Temple is a Qing building in Hanjiang District, Yangzhou City, Jiangsu Province. Yangzhou Daming Temple belongs to the Qing building group of Hanjiang District. Yangzhou Daming Temple joined the national list in 2006 near Yangzhou City. Yangzhou Daming Temple and Yangzhou City heritage groups share Chinese Buddhism links.
 
 ## History
-Yangzhou Daming Temple in Hanjiang District spans the Qing era. Local records place Yangzhou Daming Temple within Hanjiang District history.
+Yangzhou Daming Temple in Hanjiang District spans the Qing era. Local records place Yangzhou Daming Temple within Hanjiang District history. Yangzhou Daming Temple remains a building landmark in Hanjiang District, Yangzhou City.
 
 ## Architecture
-At 32.4221 N, 119.4077 E, Yangzhou Daming Temple shows building form. Details of Yangzhou Daming Temple show Chinese Buddhism work in Hanjiang District.
+Yangzhou Daming Temple shows Qing building form in Hanjiang District. Details of Yangzhou Daming Temple show Chinese Buddhism work in Hanjiang District.
 
 ## Features
 Yangzhou Daming Temple gives Hanjiang District a Qing reference within Yangzhou City. Protecting Yangzhou Daming Temple shapes Hanjiang District and Yangzhou City.

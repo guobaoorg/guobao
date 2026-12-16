@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Lingji Palace Stele represents Stele Inscription heritage in Minhou County, Fuzhou City. Lingji Palace Stele is associated with Stele Inscription in Minhou County. Lingji Palace Stele joined the national list in 2006 near Fuzhou City. Lingji Palace Stele is recorded as Ming grotto in Minhou County.
+Lingji Palace Stele is a Ming grotto recorded in Fuzhou City. Lingji Palace Stele is associated with Stele Inscription in Minhou County. Lingji Palace Stele joined the national list in 2006 near Fuzhou City. Lingji Palace Stele is recorded as Ming grotto in Minhou County.
 
 ## History
 Records in Fuzhou City document Lingji Palace Stele and Minhou County history. Lingji Palace Stele keeps Stele Inscription traditions near Fuzhou City. Lingji Palace Stele carries Stele Inscription heritage in Minhou County, Fuzhou City.

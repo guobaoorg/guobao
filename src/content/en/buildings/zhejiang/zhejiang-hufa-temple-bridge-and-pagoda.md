@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Hufa Temple Bridge and Pagoda stands at 27.4580 N, 120.5229 E in Cangnan County, Wenzhou City. Hufa Temple Bridge and Pagoda preserves Bridge features in Cangnan County. Hufa Temple Bridge and Pagoda joined the national list in 2013 near Wenzhou City. Hufa Temple Bridge and Pagoda reflects Song building practice in Cangnan County.
+Hufa Temple Bridge and Pagoda belongs to the Song building group of Cangnan County. Hufa Temple Bridge and Pagoda preserves Bridge features in Cangnan County. Hufa Temple Bridge and Pagoda joined the national list in 2013 near Wenzhou City. Hufa Temple Bridge and Pagoda reflects Song building practice in Cangnan County.
 
 ## History
 Hufa Temple Bridge and Pagoda in Cangnan County spans the Song era. Hufa Temple Bridge and Pagoda shaped the Cangnan County landscape across the Song era.

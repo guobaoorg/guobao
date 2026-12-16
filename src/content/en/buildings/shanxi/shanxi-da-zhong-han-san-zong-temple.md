@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Da Zhong Han San Zong Temple represents Taoist Architecture heritage in Changzi County, Changzhi City. Da Zhong Han San Zong Temple is part of Taoist Architecture heritage in Changzhi City. Da Zhong Han San Zong Temple joined the national list in 2013 near Changzhi City. Da Zhong Han San Zong Temple is recorded as Yuan and building in Changzi County.
+Da Zhong Han San Zong Temple is a Yuan and building recorded in Changzhi City. Da Zhong Han San Zong Temple is part of Taoist Architecture heritage in Changzhi City. Da Zhong Han San Zong Temple joined the national list in 2013 near Changzhi City. Da Zhong Han San Zong Temple is recorded as Yuan and building in Changzi County.
 
 ## History
 Records in Changzhi City document Da Zhong Han San Zong Temple and Changzi County history. Da Zhong Han San Zong Temple carries Taoist Architecture heritage in Changzi County, Changzhi City.

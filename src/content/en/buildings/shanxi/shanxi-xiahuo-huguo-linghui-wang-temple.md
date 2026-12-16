@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiahuo Huguo Linghui Wang Temple is a Jin and building in Changzi County, Changzhi City, Shanxi Province. Xiahuo Huguo Linghui Wang Temple is associated with City God in Changzi County. Xiahuo Huguo Linghui Wang Temple joined the national list in 2013 near Changzhi City. Xiahuo Huguo Linghui Wang Temple and Changzhi City heritage groups share City God links.
+Xiahuo Huguo Linghui Wang Temple represents City God heritage in Changzi County, Changzhi City. Xiahuo Huguo Linghui Wang Temple is associated with City God in Changzi County. Xiahuo Huguo Linghui Wang Temple joined the national list in 2013 near Changzhi City. Xiahuo Huguo Linghui Wang Temple and Changzhi City heritage groups share City God links.
 
 ## History
 Xiahuo Huguo Linghui Wang Temple has Jin and origins in Changzhi City. Local records place Xiahuo Huguo Linghui Wang Temple within Changzi County history.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shiping Confucian Temple Complex is located at 23.7165 N, 102.4917 E in Shiping County, Honghe Hani and Yi Autonomous Prefecture, Yunnan Province. Shiping Confucian Temple Complex belongs to the Republic building group of Shiping County. Shiping Confucian Temple Complex joined the national list in 2013 near Honghe Hani and Yi Autonomous Prefecture. Shiping Confucian Temple Complex carries Stone Carving heritage in Shiping County, Honghe Hani and Yi Autonomous Prefecture.
+Shiping Confucian Temple Complex is a Republic building in Shiping County, Honghe Hani and Yi Autonomous Prefecture, Yunnan Province. Shiping Confucian Temple Complex belongs to the Republic building group of Shiping County. Shiping Confucian Temple Complex joined the national list in 2013 near Honghe Hani and Yi Autonomous Prefecture. Shiping Confucian Temple Complex carries Stone Carving heritage in Shiping County, Honghe Hani and Yi Autonomous Prefecture.
 
 ## History
 Shiping Confucian Temple Complex has Republic origins in Honghe Hani and Yi Autonomous Prefecture. Shiping Confucian Temple Complex reflects Republic building practice in Shiping County.

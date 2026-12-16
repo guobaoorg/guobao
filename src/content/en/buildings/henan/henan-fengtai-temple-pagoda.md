@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fengtai Temple Pagoda is located at 34.3969 N, 113.7344 E in Xinzheng City, Zhengzhou City, Henan Province. Fengtai Temple Pagoda preserves Dense-eave Style features in Xinzheng City. Fengtai Temple Pagoda joined the national list in 2013 near Zhengzhou City. Fengtai Temple Pagoda lies within Henan Province at 34.3969 N, 113.7344 E.
+Fengtai Temple Pagoda is a Song building in Xinzheng City, Zhengzhou City, Henan Province. Fengtai Temple Pagoda preserves Dense-eave Style features in Xinzheng City. Fengtai Temple Pagoda joined the national list in 2013 near Zhengzhou City. Fengtai Temple Pagoda belongs to the Song building heritage of Henan Province.
 
 ## History
 Archives in Zhengzhou City link Fengtai Temple Pagoda to Xinzheng City. Fengtai Temple Pagoda keeps Dense-eave Style traditions near Zhengzhou City. Records for Fengtai Temple Pagoda place it in Xinzheng City, Zhengzhou City.

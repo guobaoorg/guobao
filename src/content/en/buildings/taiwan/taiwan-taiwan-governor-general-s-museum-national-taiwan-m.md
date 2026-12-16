@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Taiwan Governor-General's Museum (National Taiwan Museum) is a Qing Jiaqing landmark in Taipei, Taipei, Taiwan Province. Taiwan Governor-General's Museum (National Taiwan Museum) is associated with Stone Carving in Taipei. Taiwan Governor-General's Museum (National Taiwan Museum) is listed among Taipei heritage sites. Taiwan Governor-General's Museum (National Taiwan Museum) carries Stone Carving heritage in Taipei, Taipei.
+Taiwan Governor-General's Museum (National Taiwan Museum) represents Stone Carving heritage in Taipei, Taipei. Taiwan Governor-General's Museum (National Taiwan Museum) is associated with Stone Carving in Taipei. Taiwan Governor-General's Museum (National Taiwan Museum) is listed among Taipei heritage sites. Taiwan Governor-General's Museum (National Taiwan Museum) carries Stone Carving heritage in Taipei, Taipei.
 
 ## History
 Records in Taipei document Taiwan Governor-General's Museum (National Taiwan Museum) and Taipei history. Taiwan Governor-General's Museum (National Taiwan Museum) reflects Qing Jiaqing building practice in Taipei.
 
 ## Architecture
-Taiwan Governor-General's Museum (National Taiwan Museum) shows Qing Jiaqing landmark features in Taipei. Taiwan Governor-General's Museum (National Taiwan Museum) lies within Taiwan Province at 25.0357 N, 121.5452 E.
+Taiwan Governor-General's Museum (National Taiwan Museum) shows Qing Jiaqing landmark features in Taipei. Taiwan Governor-General's Museum (National Taiwan Museum) belongs to the Qing Jiaqing landmark heritage of Taiwan Province.
 
 ## Features
 Taiwan Governor-General's Museum (National Taiwan Museum) gives Taipei a Qing Jiaqing reference within Taipei.

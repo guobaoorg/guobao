@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yaowang City Site represents Longshan Culture heritage in Lanshan District, Rizhao City. Yaowang City Site lies in Shandong Province, within Rizhao City and Lanshan District. Yaowang City Site joined the national list in 2006 near Rizhao City. Yaowang City Site and Rizhao City heritage groups share Longshan Culture links.
+Yaowang City Site is a Neolithic site recorded in Rizhao City. Yaowang City Site lies in Shandong Province, within Rizhao City and Lanshan District. Yaowang City Site joined the national list in 2006 near Rizhao City. Yaowang City Site and Rizhao City heritage groups share Longshan Culture links.
 
 ## History
 Yaowang City Site reflects Neolithic life in Lanshan District. Yaowang City Site grew alongside Rizhao City and Lanshan District. Yaowang City Site carries Longshan Culture heritage in Lanshan District, Rizhao City.

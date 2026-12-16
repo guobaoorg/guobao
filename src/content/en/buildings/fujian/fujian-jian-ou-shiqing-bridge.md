@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jian'ou Shiqing Bridge stands at 27.0260 N, 118.3001 E in Jian'ou City, Nanping City. Jian'ou Shiqing Bridge is part of Bridge heritage in Nanping City. Jian'ou Shiqing Bridge joined the national list in 2019 near Nanping City. Jian'ou Shiqing Bridge lies within Fujian Province at 27.0260 N, 118.3001 E.
+Jian'ou Shiqing Bridge belongs to the Ming building group of Jian'ou City. Jian'ou Shiqing Bridge is part of Bridge heritage in Nanping City. Jian'ou Shiqing Bridge joined the national list in 2019 near Nanping City. Jian'ou Shiqing Bridge belongs to the Ming building heritage of Fujian Province.
 
 ## History
 Records in Nanping City document Jian'ou Shiqing Bridge and Jian'ou City history. Local records place Jian'ou Shiqing Bridge within Jian'ou City history. Jian'ou Shiqing Bridge carries Bridge heritage in Jian'ou City, Nanping City.

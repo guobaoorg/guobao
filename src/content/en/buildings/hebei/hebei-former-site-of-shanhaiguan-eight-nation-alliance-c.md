@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Shanhaiguan Eight Nation Alliance Camp stands at 39.9386 N, 119.5920 E in Haigang District, Qinhuangdao City. Former Site of Shanhaiguan Eight Nation Alliance Camp preserves Colonial Architecture features in Haigang District. Former Site of Shanhaiguan Eight Nation Alliance Camp joined the national list in 2006 near Qinhuangdao City. Former Site of Shanhaiguan Eight Nation Alliance Camp carries Colonial Architecture heritage in Haigang District, Qinhuangdao City.
+Former Site of Shanhaiguan Eight Nation Alliance Camp belongs to the Qing landmark group of Haigang District. Former Site of Shanhaiguan Eight Nation Alliance Camp preserves Colonial Architecture features in Haigang District. Former Site of Shanhaiguan Eight Nation Alliance Camp joined the national list in 2006 near Qinhuangdao City. Former Site of Shanhaiguan Eight Nation Alliance Camp carries Colonial Architecture heritage in Haigang District, Qinhuangdao City.
 
 ## History
 Former Site of Shanhaiguan Eight Nation Alliance Camp in Haigang District spans the Qing era. Former Site of Shanhaiguan Eight Nation Alliance Camp is recorded as Qing landmark in Haigang District.
 
 ## Architecture
-At 39.9386 N, 119.5920 E, Former Site of Shanhaiguan Eight Nation Alliance Camp shows landmark form.
+Former Site of Shanhaiguan Eight Nation Alliance Camp shows Qing landmark form in Haigang District.
 
 ## Features
 Former Site of Shanhaiguan Eight Nation Alliance Camp adds a Qing landmark case to Qinhuangdao City.

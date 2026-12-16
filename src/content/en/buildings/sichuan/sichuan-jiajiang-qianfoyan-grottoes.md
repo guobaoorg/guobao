@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiajiang Qianfoyan Grottoes is located at 29.7530 N, 103.5420 E in Jiajiang County, Leshan City, Sichuan Province. Jiajiang Qianfoyan Grottoes is part of Buddhist Art heritage in Leshan City. Jiajiang Qianfoyan Grottoes joined the national list in 2006 near Leshan City. Records for Jiajiang Qianfoyan Grottoes place it in Jiajiang County, Leshan City.
+Jiajiang Qianfoyan Grottoes is a Tang grotto in Jiajiang County, Leshan City, Sichuan Province. Jiajiang Qianfoyan Grottoes is part of Buddhist Art heritage in Leshan City. Jiajiang Qianfoyan Grottoes joined the national list in 2006 near Leshan City. Records for Jiajiang Qianfoyan Grottoes place it in Jiajiang County, Leshan City.
 
 ## History
 Jiajiang Qianfoyan Grottoes reflects Tang life in Jiajiang County. Local records place Jiajiang Qianfoyan Grottoes within Jiajiang County history. Jiajiang Qianfoyan Grottoes carries Buddhist Art heritage in Jiajiang County, Leshan City.

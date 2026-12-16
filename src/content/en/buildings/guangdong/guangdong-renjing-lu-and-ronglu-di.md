@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Renjing Lu and Ronglu Di is a 1881、1884 landmark in Meijiang District, Meizhou City, Guangdong Province. Renjing Lu and Ronglu Di lies in Guangdong Province, within Meizhou City and Meijiang District. Renjing Lu and Ronglu Di joined the national list in 2013 near Meizhou City. Renjing Lu and Ronglu Di is recorded as 1881、1884 landmark in Meijiang District.
+Renjing Lu and Ronglu Di represents Brick and heritage in Meijiang District, Meizhou City. Renjing Lu and Ronglu Di lies in Guangdong Province, within Meizhou City and Meijiang District. Renjing Lu and Ronglu Di joined the national list in 2013 near Meizhou City. Renjing Lu and Ronglu Di is recorded as 1881、1884 landmark in Meijiang District.
 
 ## History
 Renjing Lu and Ronglu Di in Meijiang District spans the 1881、1884 era. Local records place Renjing Lu and Ronglu Di within Meijiang District history.

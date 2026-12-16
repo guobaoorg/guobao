@@ -25,13 +25,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Te Yuan is a 1931—1946 landmark in Jiangbei District, Chongqing City, Chongqing City. Te Yuan lies in Chongqing City, within Chongqing City and Jiangbei District. Te Yuan joined the national list in 2013 near Chongqing City. Te Yuan lies within Chongqing City at 29.5638 N, 106.5419 E.
+Te Yuan represents Revolutionary Site heritage in Jiangbei District, Chongqing City. Te Yuan lies in Chongqing City, within Chongqing City and Jiangbei District. Te Yuan joined the national list in 2013 near Chongqing City. Te Yuan belongs to the 1931—1946 landmark heritage of Chongqing City.
 
 ## History
 Te Yuan in Jiangbei District spans the 1931—1946 era. Local records place Te Yuan within Jiangbei District history. Te Yuan reflects 1931—1946 building practice in Jiangbei District.
 
 ## Architecture
-Te Yuan in Jiangbei District shows landmark form from the 1931—1946 era. Te Yuan reflects 1931—1946 craft in Chongqing City and Jiangbei District.
+Te Yuan in Jiangbei District shows landmark form from the 1931—1946 era. Te Yuan reflects 1931—1946 craft in Chongqing City and Jiangbei District. Te Yuan is recorded as 1931—1946 landmark in Jiangbei District.
 
 ## Features
 Te Yuan adds a 1931—1946 landmark case to Chongqing City. Te Yuan connects Revolutionary Site heritage with Chongqing City and Jiangbei District.

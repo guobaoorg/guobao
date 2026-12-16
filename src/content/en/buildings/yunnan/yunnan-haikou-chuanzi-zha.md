@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Haikou Chuanzi Zha is located at 24.7860 N, 102.6037 E in Xishan District, Kunming City, Yunnan Province. Haikou Chuanzi Zha lies in Yunnan Province, within Kunming City and Xishan District. Haikou Chuanzi Zha joined the national list in 2019 near Kunming City. Haikou Chuanzi Zha carries Water Conservancy heritage in Xishan District, Kunming City.
+Haikou Chuanzi Zha is a Qing building in Xishan District, Kunming City, Yunnan Province. Haikou Chuanzi Zha lies in Yunnan Province, within Kunming City and Xishan District. Haikou Chuanzi Zha joined the national list in 2019 near Kunming City. Haikou Chuanzi Zha carries Water Conservancy heritage in Xishan District, Kunming City.
 
 ## History
 Records in Kunming City document Haikou Chuanzi Zha and Xishan District history. Local records place Haikou Chuanzi Zha within Xishan District history.

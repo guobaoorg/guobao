@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Sanyangzhuang Site stands at 35.7270 N, 114.7677 E in Neihuang County, Anyang City. Sanyangzhuang Site belongs to the Han site group of Neihuang County. Sanyangzhuang Site joined the national list in 2006 near Anyang City. Sanyangzhuang Site and Anyang City heritage groups share Settlements links.
+Sanyangzhuang Site belongs to the Han site group of Neihuang County. Sanyangzhuang Site is part of Settlements heritage in Anyang City. Sanyangzhuang Site joined the national list in 2006 near Anyang City. Sanyangzhuang Site and Anyang City heritage groups share Settlements links.
 
 ## History
 Records in Anyang City document Sanyangzhuang Site and Neihuang County history. Sanyangzhuang Site keeps Settlements traditions near Anyang City. Sanyangzhuang Site remains a site landmark in Neihuang County, Anyang City.

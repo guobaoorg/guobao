@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Changhua Confucius Temple is located at 24.0589 N, 120.5259 E in Changhua, Changhua, Taiwan Province. Changhua Confucius Temple lies in Taiwan Province, within Changhua and Changhua. Changhua Confucius Temple is listed among Changhua heritage sites. Changhua Confucius Temple reflects 1980 building practice in Changhua.
+Changhua Confucius Temple is a 1980 building in Changhua, Changhua, Taiwan Province. Changhua Confucius Temple lies in Taiwan Province, within Changhua and Changhua. Changhua Confucius Temple is listed among Changhua heritage sites. Changhua Confucius Temple reflects 1980 building practice in Changhua.
 
 ## History
 Archives in Changhua link Changhua Confucius Temple to Changhua. Changhua Confucius Temple keeps Glazed Tile traditions near Changhua. Changhua Confucius Temple remains a building landmark in Changhua, Changhua.
 
 ## Architecture
-Changhua Confucius Temple shows 1980 building features in Changhua. Changhua Confucius Temple sits in Changhua with Glazed Tile features. Changhua Confucius Temple lies within Taiwan Province at 24.0589 N, 120.5259 E.
+Changhua Confucius Temple shows 1980 building features in Changhua. Changhua Confucius Temple sits in Changhua with Glazed Tile features. Changhua Confucius Temple belongs to the 1980 building heritage of Taiwan Province.
 
 ## Features
 Changhua Confucius Temple connects Glazed Tile practice with Changhua. Changhua Confucius Temple connects Glazed Tile heritage with Changhua and Changhua.

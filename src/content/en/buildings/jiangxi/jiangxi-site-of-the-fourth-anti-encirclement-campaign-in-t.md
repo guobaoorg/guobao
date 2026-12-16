@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Site of the Fourth Anti Encirclement Campaign in the Central Soviet Area represents Revolutionary Site heritage in Jinxi County, Fuzhou City. Site of the Fourth Anti Encirclement Campaign in the Central Soviet Area belongs to the 1933 landmark group of Jinxi County. Site of the Fourth Anti Encirclement Campaign in the Central Soviet Area joined the national list in 2019 near Fuzhou City.
+Site of the Fourth Anti Encirclement Campaign in the Central Soviet Area is a 1933 landmark recorded in Fuzhou City. Site of the Fourth Anti Encirclement Campaign in the Central Soviet Area belongs to the 1933 landmark group of Jinxi County. Site of the Fourth Anti Encirclement Campaign in the Central Soviet Area joined the national list in 2019 near Fuzhou City.
 
 ## History
 Site of the Fourth Anti Encirclement Campaign in the Central Soviet Area reflects 1933 life in Jinxi County.
 
 ## Architecture
-At 27.9222 N, 116.7502 E, Site of the Fourth Anti Encirclement Campaign in the Central Soviet Area shows landmark form.
+Site of the Fourth Anti Encirclement Campaign in the Central Soviet Area shows 1933 landmark form in Jinxi County.
 
 ## Features
 Site of the Fourth Anti Encirclement Campaign in the Central Soviet Area links Jinxi County with Fuzhou City history.

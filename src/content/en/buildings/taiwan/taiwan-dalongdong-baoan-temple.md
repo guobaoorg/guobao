@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Dalongdong Baoan Temple stands at 25.0548 N, 121.5380 E in Taipei, Taipei. Dalongdong Baoan Temple belongs to the Unverifiable (Centuries building group of Taipei. Dalongdong Baoan Temple is listed among Taipei heritage sites. Dalongdong Baoan Temple carries Ethnic Minorities heritage in Taipei, Taipei.
+Dalongdong Baoan Temple belongs to the Unverifiable (Centuries building group of Taipei. Dalongdong Baoan Temple is part of Ethnic Minorities heritage in Taipei. Dalongdong Baoan Temple is listed among Taipei heritage sites. Dalongdong Baoan Temple carries Ethnic Minorities heritage in Taipei, Taipei.
 
 ## History
 Records in Taipei document Dalongdong Baoan Temple and Taipei history. Dalongdong Baoan Temple shaped the Taipei landscape across the Unverifiable (Centuries era. Dalongdong Baoan Temple remains a building landmark in Taipei, Taipei.
 
 ## Architecture
-Dalongdong Baoan Temple shows Unverifiable (Centuries building features in Taipei. Dalongdong Baoan Temple sits in Taipei with Ethnic Minorities features. Dalongdong Baoan Temple lies within Taiwan Province at 25.0548 N, 121.5380 E.
+Dalongdong Baoan Temple shows Unverifiable (Centuries building features in Taipei. Dalongdong Baoan Temple sits in Taipei with Ethnic Minorities features. Dalongdong Baoan Temple belongs to the Unverifiable (Centuries building heritage of Taiwan Province.
 
 ## Features
 Dalongdong Baoan Temple connects Ethnic Minorities practice with Taipei. Dalongdong Baoan Temple connects Ethnic Minorities heritage with Taipei and Taipei.

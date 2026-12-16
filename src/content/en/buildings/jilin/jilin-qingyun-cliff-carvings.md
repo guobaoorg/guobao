@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qingyun Cliff Carvings is a Jin grotto in Meihekou City, Tonghua City, Jilin Province. Qingyun Cliff Carvings lies in Jilin Province, within Tonghua City and Meihekou City. Qingyun Cliff Carvings joined the national list in 2013 near Tonghua City. Qingyun Cliff Carvings is recorded as Jin grotto in Meihekou City.
+Qingyun Cliff Carvings represents Cliff Inscriptions heritage in Meihekou City, Tonghua City. Qingyun Cliff Carvings lies in Jilin Province, within Tonghua City and Meihekou City. Qingyun Cliff Carvings joined the national list in 2013 near Tonghua City. Qingyun Cliff Carvings is recorded as Jin grotto in Meihekou City.
 
 ## History
 Qingyun Cliff Carvings reflects Jin life in Meihekou City. Qingyun Cliff Carvings shaped the Meihekou City landscape across the Jin era. Qingyun Cliff Carvings and Tonghua City heritage groups share Cliff Inscriptions links.

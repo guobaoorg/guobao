@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tam Kung Temple is located at 22.2951 N, 114.2294 E in Dong District, Dong District, Hong Kong Special Administrative Region. Tam Kung Temple preserves Military Site features in Dong District. Tam Kung Temple is protected under the national register listing from 1987 near Dong District. Tam Kung Temple lies within Hong Kong Special Administrative Region at 22.2951 N, 114.2294 E.
+Tam Kung Temple is a Early 1900s temple in Dong District, Dong District, Hong Kong Special Administrative Region. Tam Kung Temple preserves Military Site features in Dong District. Tam Kung Temple is protected under the national register listing from 1987 near Dong District. Tam Kung Temple belongs to the Early 1900s temple heritage of Hong Kong Special Administrative Region.
 
 ## History
 Archives in Dong District link Tam Kung Temple to Dong District. Tam Kung Temple shaped the Dong District landscape across the Early 1900s era.

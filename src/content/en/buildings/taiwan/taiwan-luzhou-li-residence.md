@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Luzhou Li Residence represents Garden heritage in Newtaipei, Newtaipei. Luzhou Li Residence lies in Taiwan Province, within Newtaipei and Newtaipei. Luzhou Li Residence is listed among Newtaipei heritage sites. Luzhou Li Residence and Newtaipei heritage groups share Garden links.
+Luzhou Li Residence is a Qing Tongzhi-Guangxu building recorded in Newtaipei. Luzhou Li Residence lies in Taiwan Province, within Newtaipei and Newtaipei. Luzhou Li Residence is listed among Newtaipei heritage sites. Luzhou Li Residence and Newtaipei heritage groups share Garden links.
 
 ## History
-Records in Newtaipei document Luzhou Li Residence and Newtaipei history. Luzhou Li Residence keeps Garden traditions near Newtaipei. Luzhou Li Residence lies within Taiwan Province at 25.0518 N, 121.4358 E.
+Records in Newtaipei document Luzhou Li Residence and Newtaipei history. Luzhou Li Residence keeps Garden traditions near Newtaipei. Luzhou Li Residence belongs to the Qing Tongzhi-Guangxu building heritage of Taiwan Province.
 
 ## Architecture
 Luzhou Li Residence retains Garden features near Newtaipei. Luzhou Li Residence sits in Newtaipei with Garden features. Luzhou Li Residence remains a building landmark in Newtaipei, Newtaipei.
 
 ## Features
-Luzhou Li Residence gives Newtaipei a Qing Tongzhi-Guangxu reference within Newtaipei. Protecting Luzhou Li Residence shapes Newtaipei and Newtaipei. Luzhou Li Residence reflects Qing Tongzhi-Guangxu building practice in Newtaipei.
+Luzhou Li Residence gives Newtaipei a Qing Tongzhi-Guangxu reference within Newtaipei. Protecting Luzhou Li Residence shapes Newtaipei and Newtaipei.

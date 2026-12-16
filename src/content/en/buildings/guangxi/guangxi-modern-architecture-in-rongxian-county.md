@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Modern Architecture in Rongxian County stands at 22.8287 N, 110.5994 E in Rongxian County, Yulin City. Modern Architecture in Rongxian County belongs to the Republic landmark group of Rongxian County. Modern Architecture in Rongxian County joined the national list in 2006 near Yulin City. Modern Architecture in Rongxian County reflects Republic building practice in Rongxian County.
+Modern Architecture in Rongxian County belongs to the Republic landmark group of Rongxian County. Modern Architecture in Rongxian County is part of Sino-Western Fusion heritage in Yulin City. Modern Architecture in Rongxian County joined the national list in 2006 near Yulin City. Modern Architecture in Rongxian County reflects Republic building practice in Rongxian County.
 
 ## History
 Modern Architecture in Rongxian County reflects Republic life in Rongxian County. Modern Architecture in Rongxian County keeps Sino-Western Fusion traditions near Yulin City. Modern Architecture in Rongxian County remains a landmark landmark in Rongxian County, Yulin City.

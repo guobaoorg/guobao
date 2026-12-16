@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-St. Paul's Convent is located at 22.2865 N, 114.1660 E in Wanzai District, Wanzai District, Hong Kong Special Administrative Region. St. Paul's Convent is part of Brick and heritage in Wanzai District. St. Paul's Convent is protected under the national register listing from 2011 near Wanzai District. St. Paul's Convent remains a temple landmark in Wanzai District, Wanzai District.
+St. Paul's Convent is a 1937 temple in Wanzai District, Wanzai District, Hong Kong Special Administrative Region. St. Paul's Convent is part of Brick and heritage in Wanzai District. St. Paul's Convent is protected under the national register listing from 2011 near Wanzai District. St. Paul's Convent remains a temple landmark in Wanzai District, Wanzai District.
 
 ## History
 Records in Wanzai District document St. Paul's Convent and Wanzai District history. St. Paul's Convent keeps Brick and traditions near Wanzai District.

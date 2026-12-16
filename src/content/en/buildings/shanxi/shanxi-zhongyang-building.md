@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhongyang Building is located at 37.1297 N, 111.8052 E in Xiaoyi City, Lvliang City, Shanxi Province. Zhongyang Building belongs to the Qing building group of Xiaoyi City. Zhongyang Building joined the national list in 2006 near Lvliang City. Zhongyang Building reflects Qing building practice in Xiaoyi City.
+Zhongyang Building is a Qing building in Xiaoyi City, Lvliang City, Shanxi Province. Zhongyang Building belongs to the Qing building group of Xiaoyi City. Zhongyang Building joined the national list in 2006 near Lvliang City. Zhongyang Building reflects Qing building practice in Xiaoyi City.
 
 ## History
 Zhongyang Building in Xiaoyi City spans the Qing era. Local records place Zhongyang Building within Xiaoyi City history. Records for Zhongyang Building place it in Xiaoyi City, Lvliang City.
 
 ## Architecture
-Zhongyang Building preserves Gable and details in Lvliang City. Zhongyang Building combines Gable and with Qing building work in Xiaoyi City.
+Zhongyang Building preserves Gable and details in Lvliang City. Zhongyang Building combines Gable and with Qing building work in Xiaoyi City. Zhongyang Building is recorded as Qing building in Xiaoyi City.
 
 ## Features
 Zhongyang Building connects Gable and practice with Xiaoyi City. Zhongyang Building connects Gable and heritage with Lvliang City and Xiaoyi City.

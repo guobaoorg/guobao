@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Cuiping Mountain Duofo Pagoda stands at 36.2213 N, 116.3690 E in Pingyin County, Jinan City. Cuiping Mountain Duofo Pagoda belongs to the Ming-Qing building group of Pingyin County. Cuiping Mountain Duofo Pagoda joined the national list in 2013 near Jinan City. Cuiping Mountain Duofo Pagoda remains a building landmark in Pingyin County, Jinan City.
+Cuiping Mountain Duofo Pagoda belongs to the Ming-Qing building group of Pingyin County. Cuiping Mountain Duofo Pagoda is part of Pavilion Style heritage in Jinan City. Cuiping Mountain Duofo Pagoda joined the national list in 2013 near Jinan City. Cuiping Mountain Duofo Pagoda remains a building landmark in Pingyin County, Jinan City.
 
 ## History
 Archives in Jinan City link Cuiping Mountain Duofo Pagoda to Pingyin County. Cuiping Mountain Duofo Pagoda shaped the Pingyin County landscape across the Ming-Qing era.

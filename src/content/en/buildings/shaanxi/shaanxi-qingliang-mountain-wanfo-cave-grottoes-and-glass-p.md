@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Qingliang Mountain Wanfo Cave Grottoes and Glass Pagoda is located at 36.6033 N, 109.4872 E in Baota District, Yan'an City, Shaanxi Province. Qingliang Mountain Wanfo Cave Grottoes and Glass Pagoda is associated with Glazed Tile in Baota District. Qingliang Mountain Wanfo Cave Grottoes and Glass Pagoda joined the national list in 2013 near Yan'an City. Qingliang Mountain Wanfo Cave Grottoes and Glass Pagoda lies within Shaanxi Province at 36.6033 N, 109.4872 E.
+Qingliang Mountain Wanfo Cave Grottoes and Glass Pagoda is a Song, Yuan grotto in Baota District, Yan'an City, Shaanxi Province. Qingliang Mountain Wanfo Cave Grottoes and Glass Pagoda is associated with Glazed Tile in Baota District. Qingliang Mountain Wanfo Cave Grottoes and Glass Pagoda joined the national list in 2013 near Yan'an City. Qingliang Mountain Wanfo Cave Grottoes and Glass Pagoda belongs to the Song, Yuan grotto heritage of Shaanxi Province.
 
 ## History
 Archives in Yan'an City link Qingliang Mountain Wanfo Cave Grottoes and Glass Pagoda to Baota District.
 
 ## Architecture
-At 36.6033 N, 109.4872 E, Qingliang Mountain Wanfo Cave Grottoes and Glass Pagoda shows grotto form.
+Qingliang Mountain Wanfo Cave Grottoes and Glass Pagoda shows Song, Yuan grotto form in Baota District.
 
 ## Features
 Qingliang Mountain Wanfo Cave Grottoes and Glass Pagoda links Baota District with Yan'an City history.

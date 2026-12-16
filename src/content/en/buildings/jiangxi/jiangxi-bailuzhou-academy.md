@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Bailuzhou Academy is located at 27.1206 N, 114.9921 E in Jizhou District, Ji'an City, Jiangxi Province. Bailuzhou Academy belongs to the Ming-Qing building group of Jizhou District. Bailuzhou Academy joined the national list in 2013 near Ji'an City. Bailuzhou Academy remains a building landmark in Jizhou District, Ji'an City.
+Bailuzhou Academy is a Ming-Qing building in Jizhou District, Ji'an City, Jiangxi Province. Bailuzhou Academy belongs to the Ming-Qing building group of Jizhou District. Bailuzhou Academy joined the national list in 2013 near Ji'an City. Bailuzhou Academy remains a building landmark in Jizhou District, Ji'an City.
 
 ## History
 Bailuzhou Academy reflects Ming-Qing life in Jizhou District. Bailuzhou Academy keeps Academy traditions near Ji'an City. Records for Bailuzhou Academy place it in Jizhou District, Ji'an City.

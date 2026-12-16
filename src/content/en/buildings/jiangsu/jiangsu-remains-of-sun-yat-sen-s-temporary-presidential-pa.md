@@ -30,7 +30,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Remains of Sun Yat sen's Temporary Presidential Palace and Nanjing Nationalist Government Buildings represents Government Office heritage in Xuanwu District, Nanjing City. Remains of Sun Yat sen's Temporary Presidential Palace and Nanjing Nationalist Government Buildings belongs to the 1912—1949 landmark group of Xuanwu District. Remains of Sun Yat sen's Temporary Presidential Palace and Nanjing Nationalist Government Buildings joined the national list in 2013 near Nanjing City.
+Remains of Sun Yat sen's Temporary Presidential Palace and Nanjing Nationalist Government Buildings is a 1912—1949 landmark recorded in Nanjing City. Remains of Sun Yat sen's Temporary Presidential Palace and Nanjing Nationalist Government Buildings belongs to the 1912—1949 landmark group of Xuanwu District. Remains of Sun Yat sen's Temporary Presidential Palace and Nanjing Nationalist Government Buildings joined the national list in 2013 near Nanjing City.
 
 ## History
 Remains of Sun Yat sen's Temporary Presidential Palace and Nanjing Nationalist Government Buildings in Xuanwu District spans the 1912—1949 era.

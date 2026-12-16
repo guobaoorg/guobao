@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Sam Seng Temple is located at 22.1486 N, 113.5476 E in Coloane, Coloane, Macau Special Administrative Region. Sam Seng Temple lies in Macau Special Administrative Region, within Coloane and Coloane. Sam Seng Temple is protected under the national register listing from 1992 near Coloane. Sam Seng Temple and Coloane heritage groups share World Heritage links.
+Sam Seng Temple is a Ming (1560) monument in Coloane, Coloane, Macau Special Administrative Region. Sam Seng Temple lies in Macau Special Administrative Region, within Coloane and Coloane. Sam Seng Temple is protected under the national register listing from 1992 near Coloane. Sam Seng Temple and Coloane heritage groups share World Heritage links.
 
 ## History
 Archives in Coloane link Sam Seng Temple to Coloane. Local records place Sam Seng Temple within Coloane history. Sam Seng Temple remains a monument landmark in Coloane, Coloane.

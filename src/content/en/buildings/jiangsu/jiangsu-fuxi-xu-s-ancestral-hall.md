@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Fuxi Xu's Ancestral Hall stands at 31.3427 N, 119.8185 E in Yixing City, Wuxi City. Fuxi Xu's Ancestral Hall preserves Wooden Structure features in Yixing City. Fuxi Xu's Ancestral Hall joined the national list in 2019 near Wuxi City. Fuxi Xu's Ancestral Hall carries Wooden Structure heritage in Yixing City, Wuxi City.
+Fuxi Xu's Ancestral Hall belongs to the Ming building group of Yixing City. Fuxi Xu's Ancestral Hall preserves Wooden Structure features in Yixing City. Fuxi Xu's Ancestral Hall joined the national list in 2019 near Wuxi City. Fuxi Xu's Ancestral Hall carries Wooden Structure heritage in Yixing City, Wuxi City.
 
 ## History
 Records in Wuxi City document Fuxi Xu's Ancestral Hall and Yixing City history. Fuxi Xu's Ancestral Hall reflects Ming building practice in Yixing City.
 
 ## Architecture
-Fuxi Xu's Ancestral Hall shows Ming building features in Yixing City. Details of Fuxi Xu's Ancestral Hall show Wooden Structure work in Yixing City. Fuxi Xu's Ancestral Hall lies within Jiangsu Province at 31.3427 N, 119.8185 E.
+Fuxi Xu's Ancestral Hall shows Ming building features in Yixing City. Details of Fuxi Xu's Ancestral Hall show Wooden Structure work in Yixing City. Fuxi Xu's Ancestral Hall belongs to the Ming building heritage of Jiangsu Province.
 
 ## Features
 Fuxi Xu's Ancestral Hall gives Yixing City a Ming reference within Wuxi City.

@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Wushan Shengshou Temple is a Republic building in Wushan County, Tianshui City, Gansu Province. Wushan Shengshou Temple is associated with Chinese Buddhism in Wushan County. Wushan Shengshou Temple joined the national list in 2019 near Tianshui City. Wushan Shengshou Temple carries Chinese Buddhism heritage in Wushan County, Tianshui City.
+Wushan Shengshou Temple represents Chinese Buddhism heritage in Wushan County, Tianshui City. Wushan Shengshou Temple is associated with Chinese Buddhism in Wushan County. Wushan Shengshou Temple joined the national list in 2019 near Tianshui City. Wushan Shengshou Temple carries Chinese Buddhism heritage in Wushan County, Tianshui City.
 
 ## History
-Archives in Tianshui City link Wushan Shengshou Temple to Wushan County. Local records place Wushan Shengshou Temple within Wushan County history. Wushan Shengshou Temple lies within Gansu Province at 34.7228 N, 104.8879 E.
+Archives in Tianshui City link Wushan Shengshou Temple to Wushan County. Local records place Wushan Shengshou Temple within Wushan County history. Wushan Shengshou Temple belongs to the Republic building heritage of Gansu Province.
 
 ## Architecture
 Wushan Shengshou Temple in Wushan County shows building form from the Republic era. Wushan Shengshou Temple is recorded as Republic building in Wushan County.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Near Garden stands at 31.7817 N, 119.9702 E in Tianning District, Changzhou City. Near Garden is associated with Garden in Tianning District. Near Garden joined the national list in 2013 near Changzhou City. Near Garden is recorded as Qing building in Tianning District.
+Near Garden belongs to the Qing building group of Tianning District. Near Garden is associated with Garden in Tianning District. Near Garden joined the national list in 2013 near Changzhou City. Near Garden is recorded as Qing building in Tianning District.
 
 ## History
 Records in Changzhou City document Near Garden and Tianning District history. Near Garden shaped the Tianning District landscape across the Qing era. Near Garden and Changzhou City heritage groups share Garden links.

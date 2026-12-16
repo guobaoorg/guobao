@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dasima Memorial Archway represents Memorial Archway heritage in Yihuang County, Fuzhou City. Dasima Memorial Archway is part of Memorial Archway heritage in Fuzhou City. Dasima Memorial Archway joined the national list in 2019 near Fuzhou City. Dasima Memorial Archway lies within Jiangxi Province at 27.6017 N, 116.2778 E.
+Dasima Memorial Archway is a Ming building recorded in Fuzhou City. Dasima Memorial Archway is part of Memorial Archway heritage in Fuzhou City. Dasima Memorial Archway joined the national list in 2019 near Fuzhou City. Dasima Memorial Archway belongs to the Ming building heritage of Jiangxi Province.
 
 ## History
 Records in Fuzhou City document Dasima Memorial Archway and Yihuang County history. Local records place Dasima Memorial Archway within Yihuang County history. Dasima Memorial Archway remains a building landmark in Yihuang County, Fuzhou City.

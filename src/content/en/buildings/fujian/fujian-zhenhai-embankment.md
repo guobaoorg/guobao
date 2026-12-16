@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhenhai Embankment is located at 25.4451 N, 119.0663 E in Licheng District, Putian City, Fujian Province. Zhenhai Embankment lies in Fujian Province, within Putian City and Licheng District. Zhenhai Embankment joined the national list in 2006 near Putian City. Zhenhai Embankment carries Water Conservancy heritage in Licheng District, Putian City.
+Zhenhai Embankment is a Tang-Qing building in Licheng District, Putian City, Fujian Province. Zhenhai Embankment lies in Fujian Province, within Putian City and Licheng District. Zhenhai Embankment joined the national list in 2006 near Putian City. Zhenhai Embankment carries Water Conservancy heritage in Licheng District, Putian City.
 
 ## History
-Archives in Putian City link Zhenhai Embankment to Licheng District. Local records place Zhenhai Embankment within Licheng District history. Zhenhai Embankment lies within Fujian Province at 25.4451 N, 119.0663 E.
+Archives in Putian City link Zhenhai Embankment to Licheng District. Local records place Zhenhai Embankment within Licheng District history. Zhenhai Embankment belongs to the Tang-Qing building heritage of Fujian Province.
 
 ## Architecture
-Zhenhai Embankment retains Water Conservancy features near Licheng District. Zhenhai Embankment sits in Licheng District with Water Conservancy features.
+Zhenhai Embankment retains Water Conservancy features near Licheng District. Zhenhai Embankment sits in Licheng District with Water Conservancy features. Zhenhai Embankment is recorded as Tang-Qing building in Licheng District.
 
 ## Features
 Zhenhai Embankment gives Licheng District a Tang-Qing reference within Putian City. Protecting Zhenhai Embankment shapes Licheng District and Putian City.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Liangxiang Duobao Buddha Pagoda stands at 39.7336 N, 116.1378 E in Fangshan District, Beijing City. Liangxiang Duobao Buddha Pagoda lies in Beijing City, within Beijing City and Fangshan District. Liangxiang Duobao Buddha Pagoda joined the national list in 2013 near Beijing City. Liangxiang Duobao Buddha Pagoda is recorded as Liao building in Fangshan District.
+Liangxiang Duobao Buddha Pagoda belongs to the Liao building group of Fangshan District. Liangxiang Duobao Buddha Pagoda lies in Beijing City, within Beijing City and Fangshan District. Liangxiang Duobao Buddha Pagoda joined the national list in 2013 near Beijing City. Liangxiang Duobao Buddha Pagoda is recorded as Liao building in Fangshan District.
 
 ## History
 Liangxiang Duobao Buddha Pagoda has Liao origins in Beijing City. Local records place Liangxiang Duobao Buddha Pagoda within Fangshan District history. Liangxiang Duobao Buddha Pagoda and Beijing City heritage groups share Military Site links.

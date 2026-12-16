@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yueyang Church School is located at 29.3722 N, 113.1619 E in Yueyanglou District, Yueyang City, Hunan Province. Yueyang Church School belongs to the 1910 landmark group of Yueyanglou District. Yueyang Church School joined the national list in 2013 near Yueyang City. Yueyang Church School remains a landmark landmark in Yueyanglou District, Yueyang City.
+Yueyang Church School is a 1910 landmark in Yueyanglou District, Yueyang City, Hunan Province. Yueyang Church School belongs to the 1910 landmark group of Yueyanglou District. Yueyang Church School joined the national list in 2013 near Yueyang City. Yueyang Church School remains a landmark landmark in Yueyanglou District, Yueyang City.
 
 ## History
 Archives in Yueyang City link Yueyang Church School to Yueyanglou District. Local records place Yueyang Church School within Yueyanglou District history. Yueyang Church School is recorded as 1910 landmark in Yueyanglou District.

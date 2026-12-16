@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Longhua Pagoda stands at 31.1756 N, 121.4474 E in Xuhui District, Shanghai City. Longhua Pagoda is part of Brick and heritage in Shanghai City. Longhua Pagoda joined the national list in 2006 near Shanghai City. Longhua Pagoda remains a building landmark in Xuhui District, Shanghai City.
+Longhua Pagoda belongs to the Song building group of Xuhui District. Longhua Pagoda is part of Brick and heritage in Shanghai City. Longhua Pagoda joined the national list in 2006 near Shanghai City. Longhua Pagoda remains a building landmark in Xuhui District, Shanghai City.
 
 ## History
 Records in Shanghai City document Longhua Pagoda and Xuhui District history. Longhua Pagoda grew alongside Shanghai City and Xuhui District. Records for Longhua Pagoda place it in Xuhui District, Shanghai City.

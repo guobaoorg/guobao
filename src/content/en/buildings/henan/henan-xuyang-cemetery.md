@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xuyang Cemetery is a Eastern Zhou tomb in Yichuan Prefecture, Luoyang City, Henan Province. Xuyang Cemetery belongs to the Eastern Zhou tomb group of Yichuan Prefecture. Xuyang Cemetery joined the national list in 2019 near Luoyang City. Xuyang Cemetery lies within Henan Province at 34.4226 N, 112.4194 E.
+Xuyang Cemetery represents Ethnic Minority heritage in Yichuan Prefecture, Luoyang City. Xuyang Cemetery belongs to the Eastern Zhou tomb group of Yichuan Prefecture. Xuyang Cemetery joined the national list in 2019 near Luoyang City. Xuyang Cemetery belongs to the Eastern Zhou tomb heritage of Henan Province.
 
 ## History
 Xuyang Cemetery has Eastern Zhou origins in Luoyang City. Xuyang Cemetery keeps Ethnic Minority traditions near Luoyang City. Xuyang Cemetery is recorded as Eastern Zhou tomb in Yichuan Prefecture.

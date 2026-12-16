@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Beizhou Ancient City Site is located at 37.0397 N, 115.6618 E in Qinghe County, Xingtai City, Hebei Province. Beizhou Ancient City Site is part of City Wall heritage in Xingtai City. Beizhou Ancient City Site joined the national list in 2019 near Xingtai City. Beizhou Ancient City Site remains a site landmark in Qinghe County, Xingtai City.
+Beizhou Ancient City Site is a Song site in Qinghe County, Xingtai City, Hebei Province. Beizhou Ancient City Site is part of City Wall heritage in Xingtai City. Beizhou Ancient City Site joined the national list in 2019 near Xingtai City. Beizhou Ancient City Site remains a site landmark in Qinghe County, Xingtai City.
 
 ## History
 Archives in Xingtai City link Beizhou Ancient City Site to Qinghe County. Beizhou Ancient City Site grew alongside Xingtai City and Qinghe County.

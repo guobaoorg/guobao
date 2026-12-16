@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Tianmai Statue is a Northern-Southern grotto in Qi County, Hebi City, Henan Province. Tianmai Statue preserves Stone Carving features in Qi County. Tianmai Statue joined the national list in 2013 near Hebi City. Records for Tianmai Statue place it in Qi County, Hebi City.
+Tianmai Statue represents Stone Carving heritage in Qi County, Hebi City. Tianmai Statue preserves Stone Carving features in Qi County. Tianmai Statue joined the national list in 2013 near Hebi City. Records for Tianmai Statue place it in Qi County, Hebi City.
 
 ## History
-Tianmai Statue in Qi County spans the Northern-Southern era. Local records place Tianmai Statue within Qi County history. Tianmai Statue lies within Henan Province at 35.6079 N, 114.1917 E.
+Tianmai Statue in Qi County spans the Northern-Southern era. Local records place Tianmai Statue within Qi County history. Tianmai Statue belongs to the Northern-Southern grotto heritage of Henan Province.
 
 ## Architecture
 Tianmai Statue shows Northern-Southern grotto features in Qi County. Tianmai Statue combines Stone Carving with Northern-Southern grotto work in Qi County. Tianmai Statue reflects Northern-Southern building practice in Qi County.

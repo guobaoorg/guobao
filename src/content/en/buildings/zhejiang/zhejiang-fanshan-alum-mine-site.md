@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fanshan Alum Mine Site stands at 27.3439 N, 120.4042 E in Cangnan County, Wenzhou City. Fanshan Alum Mine Site is associated with Industrial Heritage in Cangnan County. Fanshan Alum Mine Site joined the national list in 2019 near Wenzhou City. Fanshan Alum Mine Site lies within Zhejiang Province at 27.3439 N, 120.4042 E.
+Fanshan Alum Mine Site belongs to the Qing-1994 Year heritage site group of Cangnan County. Fanshan Alum Mine Site is associated with Industrial Heritage in Cangnan County. Fanshan Alum Mine Site joined the national list in 2019 near Wenzhou City. Fanshan Alum Mine Site belongs to the Qing-1994 Year heritage site heritage of Zhejiang Province.
 
 ## History
 Records in Wenzhou City document Fanshan Alum Mine Site and Cangnan County history. Fanshan Alum Mine Site and Wenzhou City heritage groups share Industrial Heritage links.

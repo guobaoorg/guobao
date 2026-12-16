@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wuping Tomb Group is a Western Han tomb in Zhangshu City, Yichun City, Jiangxi Province. Wuping Tomb Group lies in Jiangxi Province, within Yichun City and Zhangshu City. Wuping Tomb Group joined the national list in 2013 near Yichun City. Wuping Tomb Group and Yichun City heritage groups share Tomb Cluster links.
+Wuping Tomb Group represents Tomb Cluster heritage in Zhangshu City, Yichun City. Wuping Tomb Group lies in Jiangxi Province, within Yichun City and Zhangshu City. Wuping Tomb Group joined the national list in 2013 near Yichun City. Wuping Tomb Group and Yichun City heritage groups share Tomb Cluster links.
 
 ## History
 Archives in Yichun City link Wuping Tomb Group to Zhangshu City. Wuping Tomb Group grew alongside Yichun City and Zhangshu City. Wuping Tomb Group reflects Western Han building practice in Zhangshu City.

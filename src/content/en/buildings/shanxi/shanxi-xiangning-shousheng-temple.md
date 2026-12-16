@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiangning Shousheng Temple is located at 35.9197 N, 110.9319 E in Xiangning County, Linfen City, Shanxi Province. Xiangning Shousheng Temple is associated with Chinese Buddhism in Xiangning County. Xiangning Shousheng Temple joined the national list in 2006 near Linfen City. Xiangning Shousheng Temple reflects Jin-Ming building practice in Xiangning County.
+Xiangning Shousheng Temple is a Jin-Ming building in Xiangning County, Linfen City, Shanxi Province. Xiangning Shousheng Temple is associated with Chinese Buddhism in Xiangning County. Xiangning Shousheng Temple joined the national list in 2006 near Linfen City. Xiangning Shousheng Temple reflects Jin-Ming building practice in Xiangning County.
 
 ## History
 Xiangning Shousheng Temple in Xiangning County spans the Jin-Ming era. Xiangning Shousheng Temple grew alongside Linfen City and Xiangning County. Xiangning Shousheng Temple is recorded as Jin-Ming building in Xiangning County.

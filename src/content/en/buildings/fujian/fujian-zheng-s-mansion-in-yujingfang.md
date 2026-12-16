@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Zheng's Mansion in Yujingfang is a Qing building in Youxi County, Sanming City, Fujian Province. Zheng's Mansion in Yujingfang lies in Fujian Province, within Sanming City and Youxi County. Zheng's Mansion in Yujingfang joined the national list in 2013 near Sanming City. Zheng's Mansion in Yujingfang remains a building landmark in Youxi County, Sanming City.
+Zheng's Mansion in Yujingfang represents Residence heritage in Youxi County, Sanming City. Zheng's Mansion in Yujingfang lies in Fujian Province, within Sanming City and Youxi County. Zheng's Mansion in Yujingfang joined the national list in 2013 near Sanming City. Zheng's Mansion in Yujingfang remains a building landmark in Youxi County, Sanming City.
 
 ## History
 Archives in Sanming City link Zheng's Mansion in Yujingfang to Youxi County. Zheng's Mansion in Yujingfang shaped the Youxi County landscape across the Qing era.
 
 ## Architecture
-At 26.1733 N, 118.1855 E, Zheng's Mansion in Yujingfang shows building form. Zheng's Mansion in Yujingfang combines Residence with Qing building work in Youxi County.
+Zheng's Mansion in Yujingfang shows Qing building form in Youxi County. Zheng's Mansion in Yujingfang combines Residence with Qing building work in Youxi County.
 
 ## Features
 Zheng's Mansion in Yujingfang adds a Qing building case to Sanming City. Study of Zheng's Mansion in Yujingfang links Residence with Youxi County history.

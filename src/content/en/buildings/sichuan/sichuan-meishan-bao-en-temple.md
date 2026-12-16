@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Meishan Bao'en Temple is a Yuan-Qing building in Renshou County, Meishan City, Sichuan Province. Meishan Bao'en Temple is associated with Chinese Buddhism in Renshou County. Meishan Bao'en Temple joined the national list in 2006 near Meishan City. Meishan Bao'en Temple and Meishan City heritage groups share Chinese Buddhism links.
+Meishan Bao'en Temple represents Chinese Buddhism heritage in Renshou County, Meishan City. Meishan Bao'en Temple is associated with Chinese Buddhism in Renshou County. Meishan Bao'en Temple joined the national list in 2006 near Meishan City. Meishan Bao'en Temple and Meishan City heritage groups share Chinese Buddhism links.
 
 ## History
-Meishan Bao'en Temple has Yuan-Qing origins in Meishan City. Local records place Meishan Bao'en Temple within Renshou County history. Meishan Bao'en Temple lies within Sichuan Province at 30.2337 N, 104.0269 E.
+Meishan Bao'en Temple has Yuan-Qing origins in Meishan City. Local records place Meishan Bao'en Temple within Renshou County history. Meishan Bao'en Temple belongs to the Yuan-Qing building heritage of Sichuan Province.
 
 ## Architecture
 Meishan Bao'en Temple preserves Chinese Buddhism details in Meishan City. Meishan Bao'en Temple reflects Yuan-Qing craft in Meishan City and Renshou County.

@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Wujiazi City Site represents City Wall heritage in Gongzhuling City, Siping City. Wujiazi City Site belongs to the Jin site group of Gongzhuling City. Wujiazi City Site joined the national list in 2013 near Siping City. Wujiazi City Site carries City Wall heritage in Gongzhuling City, Siping City.
+Wujiazi City Site is a Jin site recorded in Siping City. Wujiazi City Site belongs to the Jin site group of Gongzhuling City. Wujiazi City Site joined the national list in 2013 near Siping City. Wujiazi City Site carries City Wall heritage in Gongzhuling City, Siping City.
 
 ## History
-Records in Siping City document Wujiazi City Site and Gongzhuling City history. Local records place Wujiazi City Site within Gongzhuling City history. Wujiazi City Site lies within Jilin Province at 43.7609 N, 125.0162 E.
+Records in Siping City document Wujiazi City Site and Gongzhuling City history. Local records place Wujiazi City Site within Gongzhuling City history. Wujiazi City Site belongs to the Jin site heritage of Jilin Province.
 
 ## Architecture
-At 43.7609 N, 125.0162 E, Wujiazi City Site shows site form. Details of Wujiazi City Site show City Wall work in Gongzhuling City.
+Wujiazi City Site shows Jin site form in Gongzhuling City. Details of Wujiazi City Site show City Wall work in Gongzhuling City.
 
 ## Features
 Wujiazi City Site gives Gongzhuling City a Jin reference within Siping City. Wujiazi City Site brings City Wall heritage into Siping City focus.

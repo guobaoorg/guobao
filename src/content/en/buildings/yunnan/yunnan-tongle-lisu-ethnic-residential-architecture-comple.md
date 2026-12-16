@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tongle Lisu Ethnic Residential Architecture Complex is a Republic building in Weixi Lisu Autonomous County, Diqing Tibetan Autonomous Prefecture, Yunnan Province. Tongle Lisu Ethnic Residential Architecture Complex is associated with Residence in Weixi Lisu Autonomous County. Tongle Lisu Ethnic Residential Architecture Complex joined the national list in 2019 near Diqing Tibetan Autonomous Prefecture. Tongle Lisu Ethnic Residential Architecture Complex is recorded as Republic building in Weixi Lisu Autonomous County.
+Tongle Lisu Ethnic Residential Architecture Complex represents Residence heritage in Weixi Lisu Autonomous County, Diqing Tibetan Autonomous Prefecture. Tongle Lisu Ethnic Residential Architecture Complex is associated with Residence in Weixi Lisu Autonomous County. Tongle Lisu Ethnic Residential Architecture Complex joined the national list in 2019 near Diqing Tibetan Autonomous Prefecture. Tongle Lisu Ethnic Residential Architecture Complex is recorded as Republic building in Weixi Lisu Autonomous County.
 
 ## History
 Tongle Lisu Ethnic Residential Architecture Complex in Weixi Lisu Autonomous County spans the Republic era.

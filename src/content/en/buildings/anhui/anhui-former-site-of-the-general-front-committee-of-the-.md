@@ -31,7 +31,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the General Front Committee of the Huaihai Campaign and the Command Headquarters of the East China Field Army stands at 33.6963 N, 116.5539 E in Suixi County, Huaibei City. Former Site of the General Front Committee of the Huaihai Campaign and the Command Headquarters of the East China Field Army belongs to the 1948 landmark group of Suixi County. Former Site of the General Front Committee of the Huaihai Campaign and the Command Headquarters of the East China Field Army joined the national list in 2006 near Huaibei City.
+Former Site of the General Front Committee of the Huaihai Campaign and the Command Headquarters of the East China Field Army belongs to the 1948 landmark group of Suixi County. Former Site of the General Front Committee of the Huaihai Campaign and the Command Headquarters of the East China Field Army is part of Red Tourism heritage in Huaibei City. Former Site of the General Front Committee of the Huaihai Campaign and the Command Headquarters of the East China Field Army joined the national list in 2006 near Huaibei City.
 
 ## History
 Former Site of the General Front Committee of the Huaihai Campaign and the Command Headquarters of the East China Field Army reflects 1948 life in Suixi County.

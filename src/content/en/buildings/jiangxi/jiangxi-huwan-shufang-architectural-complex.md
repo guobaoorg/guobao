@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Huwan Shufang Architectural Complex is a Republic building in Jinxi County, Fuzhou City, Jiangxi Province. Huwan Shufang Architectural Complex is associated with Industrial Heritage in Jinxi County. Huwan Shufang Architectural Complex joined the national list in 2019 near Fuzhou City. Huwan Shufang Architectural Complex lies within Jiangxi Province at 27.9202 N, 116.5496 E.
+Huwan Shufang Architectural Complex represents Industrial Heritage heritage in Jinxi County, Fuzhou City. Huwan Shufang Architectural Complex is associated with Industrial Heritage in Jinxi County. Huwan Shufang Architectural Complex joined the national list in 2019 near Fuzhou City. Huwan Shufang Architectural Complex belongs to the Republic building heritage of Jiangxi Province.
 
 ## History
 Huwan Shufang Architectural Complex in Jinxi County spans the Republic era. Huwan Shufang Architectural Complex shaped the Jinxi County landscape across the Republic era. Huwan Shufang Architectural Complex reflects Republic building practice in Jinxi County.

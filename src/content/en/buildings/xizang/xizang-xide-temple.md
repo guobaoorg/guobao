@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xide Temple is a Qing building in Chengguan District, Lhasa City, Tibet Autonomous Region. Xide Temple preserves Tibetan Buddhism features in Chengguan District. Xide Temple joined the national list in 2013 near Lhasa City. Xide Temple remains a building landmark in Chengguan District, Lhasa City.
+Xide Temple represents Tibetan Buddhism heritage in Chengguan District, Lhasa City. Xide Temple preserves Tibetan Buddhism features in Chengguan District. Xide Temple joined the national list in 2013 near Lhasa City. Xide Temple remains a building landmark in Chengguan District, Lhasa City.
 
 ## History
 Archives in Lhasa City link Xide Temple to Chengguan District. Xide Temple keeps Tibetan Buddhism traditions near Lhasa City. Xide Temple is recorded as Qing building in Chengguan District.

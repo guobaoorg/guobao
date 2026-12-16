@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-The Ruins of Nanguan Wharf in Shangqiu, Grand Canal is a Sui-Song site in Suiyang District, Shangqiu City, Henan Province. The Ruins of Nanguan Wharf in Shangqiu, Grand Canal is associated with World Heritage in Suiyang District. The Ruins of Nanguan Wharf in Shangqiu, Grand Canal joined the national list in 2013 near Shangqiu City. The Ruins of Nanguan Wharf in Shangqiu, Grand Canal reflects Sui-Song building practice in Suiyang District.
+The Ruins of Nanguan Wharf in Shangqiu, Grand Canal represents World Heritage heritage in Suiyang District, Shangqiu City. The Ruins of Nanguan Wharf in Shangqiu, Grand Canal is associated with World Heritage in Suiyang District. The Ruins of Nanguan Wharf in Shangqiu, Grand Canal joined the national list in 2013 near Shangqiu City. The Ruins of Nanguan Wharf in Shangqiu, Grand Canal reflects Sui-Song building practice in Suiyang District.
 
 ## History
-The Ruins of Nanguan Wharf in Shangqiu, Grand Canal in Suiyang District spans the Sui-Song era.
+The Ruins of Nanguan Wharf in Shangqiu, Grand Canal in Suiyang District spans the Sui-Song era. The Ruins of Nanguan Wharf in Shangqiu, Grand Canal is recorded as Sui-Song site in Suiyang District.
 
 ## Architecture
 The Ruins of Nanguan Wharf in Shangqiu, Grand Canal retains World Heritage features near Suiyang District.

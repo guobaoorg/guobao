@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Huang Daozhou Lecture Department represents Calligraphy heritage in Zhangpu County, Zhangzhou City. Huang Daozhou Lecture Department lies in Fujian Province, within Zhangzhou City and Zhangpu County. Huang Daozhou Lecture Department joined the national list in 2019 near Zhangzhou City. Huang Daozhou Lecture Department carries Calligraphy heritage in Zhangpu County, Zhangzhou City.
+Huang Daozhou Lecture Department is a Ming and building recorded in Zhangzhou City. Huang Daozhou Lecture Department lies in Fujian Province, within Zhangzhou City and Zhangpu County. Huang Daozhou Lecture Department joined the national list in 2019 near Zhangzhou City. Huang Daozhou Lecture Department carries Calligraphy heritage in Zhangpu County, Zhangzhou City.
 
 ## History
 Huang Daozhou Lecture Department in Zhangpu County spans the Ming and era. Huang Daozhou Lecture Department keeps Calligraphy traditions near Zhangzhou City. Huang Daozhou Lecture Department and Zhangzhou City heritage groups share Calligraphy links.

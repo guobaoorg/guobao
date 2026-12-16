@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiaqiong Temple represents Tibetan Buddhism heritage in Hualong Hui Autonomous County, Haidong Prefecture. Xiaqiong Temple is part of Tibetan Buddhism heritage in Haidong Prefecture. Xiaqiong Temple joined the national list in 2013 near Haidong Prefecture. Xiaqiong Temple remains a building landmark in Hualong Hui Autonomous County, Haidong Prefecture.
+Xiaqiong Temple is a Yuan-Qing building recorded in Haidong Prefecture. Xiaqiong Temple is part of Tibetan Buddhism heritage in Haidong Prefecture. Xiaqiong Temple joined the national list in 2013 near Haidong Prefecture. Xiaqiong Temple remains a building landmark in Hualong Hui Autonomous County, Haidong Prefecture.
 
 ## History
 Records in Haidong Prefecture document Xiaqiong Temple and Hualong Hui Autonomous County history. Records for Xiaqiong Temple place it in Hualong Hui Autonomous County, Haidong Prefecture.
 
 ## Architecture
-Xiaqiong Temple shows Yuan-Qing building features in Hualong Hui Autonomous County. Xiaqiong Temple reflects Yuan-Qing craft in Haidong Prefecture and Hualong Hui Autonomous County.
+Xiaqiong Temple shows Yuan-Qing building features in Hualong Hui Autonomous County. Xiaqiong Temple reflects Yuan-Qing craft in Haidong Prefecture and Hualong Hui Autonomous County. Xiaqiong Temple is recorded as Yuan-Qing building in Hualong Hui Autonomous County.
 
 ## Features
 Xiaqiong Temple connects Tibetan Buddhism practice with Hualong Hui Autonomous County. Xiaqiong Temple brings Tibetan Buddhism heritage into Haidong Prefecture focus.

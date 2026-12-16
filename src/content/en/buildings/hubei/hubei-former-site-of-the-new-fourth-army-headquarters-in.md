@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the New Fourth Army Headquarters in Hankou is a 1937—1938 landmark in Jiang'an District, Wuhan City, Hubei Province. Former Site of the New Fourth Army Headquarters in Hankou preserves Revolutionary Site features in Jiang'an District. Former Site of the New Fourth Army Headquarters in Hankou joined the national list in 2013 near Wuhan City. Former Site of the New Fourth Army Headquarters in Hankou lies within Hubei Province at 30.6089 N, 114.3056 E.
+Former Site of the New Fourth Army Headquarters in Hankou represents Revolutionary Site heritage in Jiang'an District, Wuhan City. Former Site of the New Fourth Army Headquarters in Hankou preserves Revolutionary Site features in Jiang'an District. Former Site of the New Fourth Army Headquarters in Hankou joined the national list in 2013 near Wuhan City. Former Site of the New Fourth Army Headquarters in Hankou belongs to the 1937—1938 landmark heritage of Hubei Province.
 
 ## History
 Former Site of the New Fourth Army Headquarters in Hankou has 1937—1938 origins in Wuhan City.

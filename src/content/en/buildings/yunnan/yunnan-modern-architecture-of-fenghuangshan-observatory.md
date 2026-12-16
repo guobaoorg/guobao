@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Modern Architecture of Fenghuangshan Observatory represents Brick and heritage in Guandu District, Kunming City. Modern Architecture of Fenghuangshan Observatory belongs to the 1939 landmark group of Guandu District. Modern Architecture of Fenghuangshan Observatory joined the national list in 2019 near Kunming City. Records for Modern Architecture of Fenghuangshan Observatory place it in Guandu District, Kunming City.
+Modern Architecture of Fenghuangshan Observatory is a 1939 landmark recorded in Kunming City. Modern Architecture of Fenghuangshan Observatory belongs to the 1939 landmark group of Guandu District. Modern Architecture of Fenghuangshan Observatory joined the national list in 2019 near Kunming City. Records for Modern Architecture of Fenghuangshan Observatory place it in Guandu District, Kunming City.
 
 ## History
 Archives in Kunming City link Modern Architecture of Fenghuangshan Observatory to Guandu District.

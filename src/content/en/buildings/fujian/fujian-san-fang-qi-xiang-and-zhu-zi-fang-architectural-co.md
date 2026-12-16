@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-San Fang Qi Xiang and Zhu Zi Fang Architectural Complex stands at 26.0843 N, 119.2983 E in Gulou District, Fuzhou City. San Fang Qi Xiang and Zhu Zi Fang Architectural Complex is associated with Celebrity Former in Gulou District. San Fang Qi Xiang and Zhu Zi Fang Architectural Complex joined the national list in 2006 near Fuzhou City. San Fang Qi Xiang and Zhu Zi Fang Architectural Complex carries Celebrity Former heritage in Gulou District, Fuzhou City.
+San Fang Qi Xiang and Zhu Zi Fang Architectural Complex belongs to the Republic building group of Gulou District. San Fang Qi Xiang and Zhu Zi Fang Architectural Complex is associated with Celebrity Former in Gulou District. San Fang Qi Xiang and Zhu Zi Fang Architectural Complex joined the national list in 2006 near Fuzhou City. San Fang Qi Xiang and Zhu Zi Fang Architectural Complex carries Celebrity Former heritage in Gulou District, Fuzhou City.
 
 ## History
 San Fang Qi Xiang and Zhu Zi Fang Architectural Complex has Republic origins in Fuzhou City.

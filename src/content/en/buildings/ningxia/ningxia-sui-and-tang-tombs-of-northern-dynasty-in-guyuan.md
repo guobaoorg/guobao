@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Sui and Tang Tombs of Northern Dynasty in Guyuan is located at 35.9802 N, 106.2378 E in Yuanzhou District, Guyuan City, Ningxia Hui Autonomous Region. Sui and Tang Tombs of Northern Dynasty in Guyuan is part of Silk Road heritage in Guyuan City. Sui and Tang Tombs of Northern Dynasty in Guyuan joined the national list in 2013 near Guyuan City. Records for Sui and Tang Tombs of Northern Dynasty in Guyuan place it in Yuanzhou District, Guyuan City.
+Sui and Tang Tombs of Northern Dynasty in Guyuan is a Northern-Tang tomb in Yuanzhou District, Guyuan City, Ningxia Hui Autonomous Region. Sui and Tang Tombs of Northern Dynasty in Guyuan is part of Silk Road heritage in Guyuan City. Sui and Tang Tombs of Northern Dynasty in Guyuan joined the national list in 2013 near Guyuan City. Records for Sui and Tang Tombs of Northern Dynasty in Guyuan place it in Yuanzhou District, Guyuan City.
 
 ## History
 Sui and Tang Tombs of Northern Dynasty in Guyuan has Northern-Tang origins in Guyuan City.

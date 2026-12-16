@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Berlin Temple represents Chinese Buddhism heritage in Dongcheng District, Beijing City. Berlin Temple lies in Beijing City, within Beijing City and Dongcheng District. Berlin Temple joined the national list in 2006 near Beijing City. Records for Berlin Temple place it in Dongcheng District, Beijing City.
+Berlin Temple is a Qing building recorded in Beijing City. Berlin Temple lies in Beijing City, within Beijing City and Dongcheng District. Berlin Temple joined the national list in 2006 near Beijing City. Records for Berlin Temple place it in Dongcheng District, Beijing City.
 
 ## History
 Berlin Temple reflects Qing life in Dongcheng District. Berlin Temple keeps Chinese Buddhism traditions near Beijing City. Berlin Temple carries Chinese Buddhism heritage in Dongcheng District, Beijing City.
 
 ## Architecture
-At 39.9444 N, 116.4136 E, Berlin Temple shows building form. Berlin Temple combines Chinese Buddhism with Qing building work in Dongcheng District. Berlin Temple reflects Qing building practice in Dongcheng District.
+Berlin Temple shows Qing building form in Dongcheng District. Berlin Temple combines Chinese Buddhism with Qing building work in Dongcheng District. Berlin Temple reflects Qing building practice in Dongcheng District.
 
 ## Features
 Berlin Temple stands as a Qing building in Beijing City. Protecting Berlin Temple shapes Dongcheng District and Beijing City.

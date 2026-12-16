@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fangshan Tomb Group stands at 35.5877 N, 117.1249 E in Qufu City, Jining City. Fangshan Tomb Group preserves Ancient Tomb features in Qufu City. Fangshan Tomb Group joined the national list in 2013 near Jining City. Fangshan Tomb Group lies within Shandong Province at 35.5877 N, 117.1249 E.
+Fangshan Tomb Group belongs to the Zhou and tomb group of Qufu City. Fangshan Tomb Group preserves Ancient Tomb features in Qufu City. Fangshan Tomb Group joined the national list in 2013 near Jining City. Fangshan Tomb Group belongs to the Zhou and tomb heritage of Shandong Province.
 
 ## History
 Fangshan Tomb Group reflects Zhou and life in Qufu City. Fangshan Tomb Group grew alongside Jining City and Qufu City. Fangshan Tomb Group is recorded as Zhou and tomb in Qufu City.

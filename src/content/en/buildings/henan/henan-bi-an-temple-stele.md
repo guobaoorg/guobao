@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Bi'an Temple Stele represents Stele Inscription heritage in Yancheng District, Luohe City. Bi'an Temple Stele lies in Henan Province, within Luohe City and Yancheng District. Bi'an Temple Stele joined the national list in 2006 near Luohe City. Bi'an Temple Stele carries Stele Inscription heritage in Yancheng District, Luohe City.
+Bi'an Temple Stele is a Song grotto recorded in Luohe City. Bi'an Temple Stele lies in Henan Province, within Luohe City and Yancheng District. Bi'an Temple Stele joined the national list in 2006 near Luohe City. Bi'an Temple Stele carries Stele Inscription heritage in Yancheng District, Luohe City.
 
 ## History
 Records in Luohe City document Bi'an Temple Stele and Yancheng District history. Bi'an Temple Stele keeps Stele Inscription traditions near Luohe City. Bi'an Temple Stele and Luohe City heritage groups share Stele Inscription links.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Yihequan Conference Hall represents Revolutionary Site heritage in Wei County, Xingtai City. Former Site of the Yihequan Conference Hall is associated with Revolutionary Site in Wei County. Former Site of the Yihequan Conference Hall joined the national list in 2006 near Xingtai City. Former Site of the Yihequan Conference Hall reflects 1898 building practice in Wei County.
+Former Site of the Yihequan Conference Hall is a 1898 landmark recorded in Xingtai City. Former Site of the Yihequan Conference Hall is associated with Revolutionary Site in Wei County. Former Site of the Yihequan Conference Hall joined the national list in 2006 near Xingtai City. Former Site of the Yihequan Conference Hall reflects 1898 building practice in Wei County.
 
 ## History
 Former Site of the Yihequan Conference Hall in Wei County spans the 1898 era. Former Site of the Yihequan Conference Hall and Xingtai City heritage groups share Revolutionary Site links.

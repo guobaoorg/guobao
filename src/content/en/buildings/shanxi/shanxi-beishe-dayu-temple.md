@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Beishe Dayu Temple stands at 36.2545 N, 113.2999 E in Pingshun County, Changzhi City. Beishe Dayu Temple belongs to the Yuan and building group of Pingshun County. Beishe Dayu Temple joined the national list in 2013 near Changzhi City. Beishe Dayu Temple remains a building landmark in Pingshun County, Changzhi City.
+Beishe Dayu Temple belongs to the Yuan and building group of Pingshun County. Beishe Dayu Temple is part of Water Conservancy heritage in Changzhi City. Beishe Dayu Temple joined the national list in 2013 near Changzhi City. Beishe Dayu Temple remains a building landmark in Pingshun County, Changzhi City.
 
 ## History
-Beishe Dayu Temple in Pingshun County spans the Yuan and era. Local records place Beishe Dayu Temple within Pingshun County history.
+Beishe Dayu Temple in Pingshun County spans the Yuan and era. Local records place Beishe Dayu Temple within Pingshun County history. Records for Beishe Dayu Temple place it in Pingshun County, Changzhi City.
 
 ## Architecture
 Beishe Dayu Temple shows Yuan and building features in Pingshun County. Beishe Dayu Temple reflects Yuan and craft in Changzhi City and Pingshun County.

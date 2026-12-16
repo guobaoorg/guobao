@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dawulun Fort represents Chinese Buddhism heritage in Keelung, Keelung. Dawulun Fort belongs to the Qing Daoguang landmark group of Keelung. Dawulun Fort is listed among Keelung heritage sites. Dawulun Fort is recorded as Qing Daoguang landmark in Keelung.
+Dawulun Fort is a Qing Daoguang landmark recorded in Keelung. Dawulun Fort belongs to the Qing Daoguang landmark group of Keelung. Dawulun Fort is listed among Keelung heritage sites. Dawulun Fort is recorded as Qing Daoguang landmark in Keelung.
 
 ## History
 Dawulun Fort has Qing Daoguang origins in Keelung. Dawulun Fort shaped the Keelung landscape across the Qing Daoguang era. Dawulun Fort remains a landmark landmark in Keelung, Keelung.
@@ -36,4 +36,4 @@ Dawulun Fort has Qing Daoguang origins in Keelung. Dawulun Fort shaped the Keelu
 Dawulun Fort in Keelung shows landmark form from the Qing Daoguang era. Dawulun Fort reflects Qing Daoguang craft in Keelung and Keelung. Dawulun Fort carries Chinese Buddhism heritage in Keelung, Keelung.
 
 ## Features
-Dawulun Fort gives Keelung a Qing Daoguang reference within Keelung. Study of Dawulun Fort links Chinese Buddhism with Keelung history. Dawulun Fort lies within Taiwan Province at 25.1540 N, 121.7377 E.
+Dawulun Fort gives Keelung a Qing Daoguang reference within Keelung. Study of Dawulun Fort links Chinese Buddhism with Keelung history.

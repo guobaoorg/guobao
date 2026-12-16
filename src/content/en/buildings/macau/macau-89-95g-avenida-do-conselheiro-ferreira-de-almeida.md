@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-89-95G Avenida do Conselheiro Ferreira de Almeida is located at 22.1978 N, 113.5475 E in Peninsula, Peninsula, Macau Special Administrative Region. 89-95G Avenida do Conselheiro Ferreira de Almeida preserves Residence features in Peninsula. 89-95G Avenida do Conselheiro Ferreira de Almeida is protected under the national register listing from 1992 near Peninsula. 89-95G Avenida do Conselheiro Ferreira de Almeida reflects Republic building practice in Peninsula.
+89-95G Avenida do Conselheiro Ferreira de Almeida is a Republic heritage site in Peninsula, Peninsula, Macau Special Administrative Region. 89-95G Avenida do Conselheiro Ferreira de Almeida preserves Residence features in Peninsula. 89-95G Avenida do Conselheiro Ferreira de Almeida is protected under the national register listing from 1992 near Peninsula. 89-95G Avenida do Conselheiro Ferreira de Almeida reflects Republic building practice in Peninsula.
 
 ## History
 89-95G Avenida do Conselheiro Ferreira de Almeida reflects Republic life in Peninsula. 89-95G Avenida do Conselheiro Ferreira de Almeida keeps Residence traditions near Peninsula.

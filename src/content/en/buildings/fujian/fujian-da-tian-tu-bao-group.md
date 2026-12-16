@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Da Tian Tu Bao Group is a Ming-Qing building in Datian County, Sanming City, Fujian Province. Da Tian Tu Bao Group is part of Fortresses heritage in Sanming City. Da Tian Tu Bao Group joined the national list in 2013 near Sanming City. Da Tian Tu Bao Group and Sanming City heritage groups share Fortresses links.
+Da Tian Tu Bao Group represents Fortresses heritage in Datian County, Sanming City. Da Tian Tu Bao Group is part of Fortresses heritage in Sanming City. Da Tian Tu Bao Group joined the national list in 2013 near Sanming City. Da Tian Tu Bao Group and Sanming City heritage groups share Fortresses links.
 
 ## History
 Records in Sanming City document Da Tian Tu Bao Group and Datian County history. Records for Da Tian Tu Bao Group place it in Datian County, Sanming City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yezhi Tusi Office is a Qing building in Weixi Lisu Autonomous County, Diqing Tibetan Autonomous Prefecture, Yunnan Province. Yezhi Tusi Office is associated with Ethnic Minorities in Weixi Lisu Autonomous County. Yezhi Tusi Office joined the national list in 2019 near Diqing Tibetan Autonomous Prefecture. Yezhi Tusi Office reflects Qing building practice in Weixi Lisu Autonomous County.
+Yezhi Tusi Office represents Ethnic Minorities heritage in Weixi Lisu Autonomous County, Diqing Tibetan Autonomous Prefecture. Yezhi Tusi Office is associated with Ethnic Minorities in Weixi Lisu Autonomous County. Yezhi Tusi Office joined the national list in 2019 near Diqing Tibetan Autonomous Prefecture. Yezhi Tusi Office reflects Qing building practice in Weixi Lisu Autonomous County.
 
 ## History
 Yezhi Tusi Office reflects Qing life in Weixi Lisu Autonomous County. Local records place Yezhi Tusi Office within Weixi Lisu Autonomous County history. Yezhi Tusi Office and Diqing Tibetan Autonomous Prefecture heritage groups share Ethnic Minorities links.

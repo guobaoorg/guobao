@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Baoding Bell Tower is located at 38.8578 N, 115.4946 E in Nanshi District, Baoding City, Hebei Province. Baoding Bell Tower is associated with Pavilion Style in Nanshi District. Baoding Bell Tower joined the national list in 2013 near Baoding City. Baoding Bell Tower carries Pavilion Style heritage in Nanshi District, Baoding City.
+Baoding Bell Tower is a Ming building in Nanshi District, Baoding City, Hebei Province. Baoding Bell Tower is associated with Pavilion Style in Nanshi District. Baoding Bell Tower joined the national list in 2013 near Baoding City. Baoding Bell Tower carries Pavilion Style heritage in Nanshi District, Baoding City.
 
 ## History
-Records in Baoding City document Baoding Bell Tower and Nanshi District history. Local records place Baoding Bell Tower within Nanshi District history. Baoding Bell Tower lies within Hebei Province at 38.8578 N, 115.4946 E.
+Records in Baoding City document Baoding Bell Tower and Nanshi District history. Local records place Baoding Bell Tower within Nanshi District history. Baoding Bell Tower belongs to the Ming building heritage of Hebei Province.
 
 ## Architecture
-Baoding Bell Tower in Nanshi District shows building form from the Ming era.
+Baoding Bell Tower in Nanshi District shows building form from the Ming era. Baoding Bell Tower reflects Ming building practice in Nanshi District.
 
 ## Features
 Baoding Bell Tower stands as a Ming building in Baoding City. Protecting Baoding Bell Tower shapes Nanshi District and Baoding City.

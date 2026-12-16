@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Shaanxi Gansu Ningxia Border Region High Court is located at 36.5862 N, 109.4890 E in Baota District, Yan'an City, Shaanxi Province. Former Site of Shaanxi Gansu Ningxia Border Region High Court preserves Revolutionary Site features in Baota District. Former Site of Shaanxi Gansu Ningxia Border Region High Court joined the national list in 2019 near Yan'an City. Former Site of Shaanxi Gansu Ningxia Border Region High Court carries Revolutionary Site heritage in Baota District, Yan'an City.
+Former Site of Shaanxi Gansu Ningxia Border Region High Court is a 1941—1949 landmark in Baota District, Yan'an City, Shaanxi Province. Former Site of Shaanxi Gansu Ningxia Border Region High Court preserves Revolutionary Site features in Baota District. Former Site of Shaanxi Gansu Ningxia Border Region High Court joined the national list in 2019 near Yan'an City. Former Site of Shaanxi Gansu Ningxia Border Region High Court carries Revolutionary Site heritage in Baota District, Yan'an City.
 
 ## History
 Former Site of Shaanxi Gansu Ningxia Border Region High Court in Baota District spans the 1941—1949 era.

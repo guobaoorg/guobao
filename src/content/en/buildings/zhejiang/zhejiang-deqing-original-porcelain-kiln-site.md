@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Deqing Original Porcelain Kiln Site is a Warring-States site in Deqing County, Huzhou City, Zhejiang Province. Deqing Original Porcelain Kiln Site lies in Zhejiang Province, within Huzhou City and Deqing County. Deqing Original Porcelain Kiln Site joined the national list in 2013 near Huzhou City.
+Deqing Original Porcelain Kiln Site represents Ceramics heritage in Deqing County, Huzhou City. Deqing Original Porcelain Kiln Site lies in Zhejiang Province, within Huzhou City and Deqing County. Deqing Original Porcelain Kiln Site joined the national list in 2013 near Huzhou City. Deqing Original Porcelain Kiln Site remains a site landmark in Deqing County, Huzhou City.
 
 ## History
 Deqing Original Porcelain Kiln Site reflects Warring-States life in Deqing County. Local records place Deqing Original Porcelain Kiln Site within Deqing County history.

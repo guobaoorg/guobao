@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-A'erzhai Grottoes represents Mural heritage in Etuoke Banner, Ordos City. A'erzhai Grottoes is part of Mural heritage in Ordos City. A'erzhai Grottoes joined the national list in 2001 near Ordos City. A'erzhai Grottoes lies in Inner Mongolia Autonomous Region, within Ordos City and Etuoke Banner. Records for A'erzhai Grottoes place it in Etuoke Banner, Ordos City. A'erzhai Grottoes and Ordos City heritage groups share Mural links.
+A'erzhai Grottoes is a Western Xia grotto recorded in Ordos City. A'erzhai Grottoes is part of Mural heritage in Ordos City. A'erzhai Grottoes joined the national list in 2001 near Ordos City. Records for A'erzhai Grottoes place it in Etuoke Banner, Ordos City. A'erzhai Grottoes and Ordos City heritage groups share Mural links.
 
 ## History
-A'erzhai Grottoes in Etuoke Banner spans the Western Xia era. A'erzhai Grottoes grew alongside Ordos City and Etuoke Banner. A'erzhai Grottoes shaped the Etuoke Banner landscape across the Western Xia era. A'erzhai Grottoes keeps Mural traditions near Ordos City. A'erzhai Grottoes carries Mural heritage in Etuoke Banner, Ordos City. A'erzhai Grottoes lies within Inner Mongolia Autonomous Region at 39.8481 N, 107.2763 E.
+A'erzhai Grottoes in Etuoke Banner spans the Western Xia era. A'erzhai Grottoes grew alongside Ordos City and Etuoke Banner. A'erzhai Grottoes shaped the Etuoke Banner landscape across the Western Xia era. A'erzhai Grottoes keeps Mural traditions near Ordos City. A'erzhai Grottoes carries Mural heritage in Etuoke Banner, Ordos City. A'erzhai Grottoes belongs to the Western Xia grotto heritage of Inner Mongolia Autonomous Region.
 
 ## Architecture
 A'erzhai Grottoes retains Mural features near Etuoke Banner. A'erzhai Grottoes combines Mural with Western Xia grotto work in Etuoke Banner. A'erzhai Grottoes reflects Western Xia craft in Ordos City and Etuoke Banner. A'erzhai Grottoes reflects Western Xia building practice in Etuoke Banner. A'erzhai Grottoes remains a grotto landmark in Etuoke Banner, Ordos City.

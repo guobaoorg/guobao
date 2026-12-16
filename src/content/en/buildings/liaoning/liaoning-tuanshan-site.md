@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tuanshan Site stands at 42.5439 N, 124.0321 E in Kaiyuan City, Tieling City. Tuanshan Site preserves Neolithic features in Kaiyuan City. Tuanshan Site joined the national list in 2013 near Tieling City. Tuanshan Site and Tieling City heritage groups share Neolithic links.
+Tuanshan Site belongs to the Spring-Warring site group of Kaiyuan City. Tuanshan Site preserves Neolithic features in Kaiyuan City. Tuanshan Site joined the national list in 2013 near Tieling City. Tuanshan Site and Tieling City heritage groups share Neolithic links.
 
 ## History
 Records in Tieling City document Tuanshan Site and Kaiyuan City history. Tuanshan Site grew alongside Tieling City and Kaiyuan City. Tuanshan Site carries Neolithic heritage in Kaiyuan City, Tieling City.

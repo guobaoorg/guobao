@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tung Yick Store represents Taoist Architecture heritage in Yuanlang District, Yuanlang District. Tung Yick Store is part of Taoist Architecture heritage in Yuanlang District. Tung Yick Store is protected under the national register listing from 2010 near Yuanlang District. Tung Yick Store remains a heritage site landmark in Yuanlang District, Yuanlang District.
+Tung Yick Store is a 1921 heritage site recorded in Yuanlang District. Tung Yick Store is part of Taoist Architecture heritage in Yuanlang District. Tung Yick Store is protected under the national register listing from 2010 near Yuanlang District. Tung Yick Store remains a heritage site landmark in Yuanlang District, Yuanlang District.
 
 ## History
 Tung Yick Store in Yuanlang District spans the 1921 era. Tung Yick Store keeps Taoist Architecture traditions near Yuanlang District. Tung Yick Store reflects 1921 building practice in Yuanlang District.

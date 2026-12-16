@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shengshui Temple is a Qing building in Xingcheng City, Huludao City, Liaoning Province. Shengshui Temple is associated with Chinese Buddhism in Xingcheng City. Shengshui Temple joined the national list in 2006 near Huludao City. Shengshui Temple reflects Qing building practice in Xingcheng City.
+Shengshui Temple represents Chinese Buddhism heritage in Xingcheng City, Huludao City. Shengshui Temple is associated with Chinese Buddhism in Xingcheng City. Shengshui Temple joined the national list in 2006 near Huludao City. Shengshui Temple reflects Qing building practice in Xingcheng City.
 
 ## History
 Shengshui Temple reflects Qing life in Xingcheng City. Shengshui Temple keeps Chinese Buddhism traditions near Huludao City. Shengshui Temple carries Chinese Buddhism heritage in Xingcheng City, Huludao City.

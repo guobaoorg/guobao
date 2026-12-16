@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Wangjiang Tower Ancient Architecture Complex stands at 30.6331 N, 104.0905 E in Wuhou District, Chengdu City. Wangjiang Tower Ancient Architecture Complex is associated with Garden in Wuhou District. Wangjiang Tower Ancient Architecture Complex joined the national list in 2006 near Chengdu City. Wangjiang Tower Ancient Architecture Complex reflects Qing building practice in Wuhou District.
+Wangjiang Tower Ancient Architecture Complex belongs to the Qing building group of Wuhou District. Wangjiang Tower Ancient Architecture Complex is associated with Garden in Wuhou District. Wangjiang Tower Ancient Architecture Complex joined the national list in 2006 near Chengdu City. Wangjiang Tower Ancient Architecture Complex reflects Qing building practice in Wuhou District.
 
 ## History
 Records in Chengdu City document Wangjiang Tower Ancient Architecture Complex and Wuhou District history. Wangjiang Tower Ancient Architecture Complex and Chengdu City heritage groups share Garden links.
 
 ## Architecture
-Wangjiang Tower Ancient Architecture Complex preserves Garden details in Chengdu City. Details of Wangjiang Tower Ancient Architecture Complex show Garden work in Wuhou District.
+Wangjiang Tower Ancient Architecture Complex preserves Garden details in Chengdu City. Details of Wangjiang Tower Ancient Architecture Complex show Garden work in Wuhou District. Wangjiang Tower Ancient Architecture Complex belongs to the Qing building heritage of Sichuan Province.
 
 ## Features
 Wangjiang Tower Ancient Architecture Complex stands as a Qing building in Chengdu City.

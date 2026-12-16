@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Han Kuangsi Family Cemetery represents Tombs heritage in Bahrain Left Banner, Chifeng City. Han Kuangsi Family Cemetery is associated with Tombs in Bahrain Left Banner. Han Kuangsi Family Cemetery joined the national list in 2006 near Chifeng City. Han Kuangsi Family Cemetery lies within Inner Mongolia Autonomous Region at 44.2534 N, 118.9618 E.
+Han Kuangsi Family Cemetery is a Liao tomb recorded in Chifeng City. Han Kuangsi Family Cemetery is associated with Tombs in Bahrain Left Banner. Han Kuangsi Family Cemetery joined the national list in 2006 near Chifeng City. Han Kuangsi Family Cemetery belongs to the Liao tomb heritage of Inner Mongolia Autonomous Region.
 
 ## History
 Han Kuangsi Family Cemetery in Bahrain Left Banner spans the Liao era. Han Kuangsi Family Cemetery shaped the Bahrain Left Banner landscape across the Liao era.
 
 ## Architecture
-At 44.2534 N, 118.9618 E, Han Kuangsi Family Cemetery shows tomb form. Han Kuangsi Family Cemetery reflects Liao craft in Chifeng City and Bahrain Left Banner.
+Han Kuangsi Family Cemetery shows Liao tomb form in Bahrain Left Banner. Han Kuangsi Family Cemetery reflects Liao craft in Chifeng City and Bahrain Left Banner.
 
 ## Features
 Han Kuangsi Family Cemetery stands as a Liao tomb in Chifeng City. Protecting Han Kuangsi Family Cemetery shapes Bahrain Left Banner and Chifeng City.

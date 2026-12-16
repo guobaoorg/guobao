@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Nambalangze stone carving is located at 29.6829 N, 98.5929 E in Mangkang County, Changdu Region, Tibet Autonomous Region. Nambalangze stone carving preserves Stone Carving features in Mangkang County. Nambalangze stone carving joined the national list in 2019 near Changdu Region. Nambalangze stone carving carries Stone Carving heritage in Mangkang County, Changdu Region.
+Nambalangze stone carving is a Tang grotto in Mangkang County, Changdu Region, Tibet Autonomous Region. Nambalangze stone carving preserves Stone Carving features in Mangkang County. Nambalangze stone carving joined the national list in 2019 near Changdu Region. Nambalangze stone carving carries Stone Carving heritage in Mangkang County, Changdu Region.
 
 ## History
-Nambalangze stone carving reflects Tang life in Mangkang County. Local records place Nambalangze stone carving within Mangkang County history. Nambalangze stone carving lies within Tibet Autonomous Region at 29.6829 N, 98.5929 E.
+Nambalangze stone carving reflects Tang life in Mangkang County. Local records place Nambalangze stone carving within Mangkang County history. Nambalangze stone carving belongs to the Tang grotto heritage of Tibet Autonomous Region.
 
 ## Architecture
-Nambalangze stone carving in Mangkang County shows grotto form from the Tang era.
+Nambalangze stone carving in Mangkang County shows grotto form from the Tang era. Nambalangze stone carving is recorded as Tang grotto in Mangkang County.
 
 ## Features
 Nambalangze stone carving gives Mangkang County a Tang reference within Changdu Region. Protecting Nambalangze stone carving shapes Mangkang County and Changdu Region.

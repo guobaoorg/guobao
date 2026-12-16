@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-St. Margaret's Church is a Circa 1773 temple in Wanzai District, Wanzai District, Hong Kong Special Administrative Region. St. Margaret's Church preserves Brick and features in Wanzai District. St. Margaret's Church is protected under the national register listing from 2010 near Wanzai District. Records for St. Margaret's Church place it in Wanzai District, Wanzai District.
+St. Margaret's Church represents Brick and heritage in Wanzai District, Wanzai District. St. Margaret's Church preserves Brick and features in Wanzai District. St. Margaret's Church is protected under the national register listing from 2010 near Wanzai District. Records for St. Margaret's Church place it in Wanzai District, Wanzai District.
 
 ## History
-St. Margaret's Church reflects Circa 1773 life in Wanzai District. St. Margaret's Church keeps Brick and traditions near Wanzai District.
+St. Margaret's Church reflects Circa 1773 life in Wanzai District. St. Margaret's Church keeps Brick and traditions near Wanzai District. St. Margaret's Church reflects Circa 1773 building practice in Wanzai District.
 
 ## Architecture
 St. Margaret's Church retains Brick and features near Wanzai District. Details of St. Margaret's Church show Brick and work in Wanzai District.

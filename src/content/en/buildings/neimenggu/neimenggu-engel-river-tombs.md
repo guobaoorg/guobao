@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Engel River Tombs is located at 44.3733 N, 112.3733 E in Sunite Left Banner, Xilingol League, Inner Mongolia Autonomous Region. Engel River Tombs lies in Inner Mongolia Autonomous Region, within Xilingol League and Sunite Left Banner. Engel River Tombs joined the national list in 2013 near Xilingol League. Engel River Tombs carries Tomb Cluster heritage in Sunite Left Banner, Xilingol League.
+Engel River Tombs is a Yuan tomb in Sunite Left Banner, Xilingol League, Inner Mongolia Autonomous Region. Engel River Tombs lies in Inner Mongolia Autonomous Region, within Xilingol League and Sunite Left Banner. Engel River Tombs joined the national list in 2013 near Xilingol League. Engel River Tombs carries Tomb Cluster heritage in Sunite Left Banner, Xilingol League.
 
 ## History
 Records in Xilingol League document Engel River Tombs and Sunite Left Banner history.

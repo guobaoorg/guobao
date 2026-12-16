@@ -30,7 +30,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Jin Sui Branch of the Central Committee of the Communist Party of China in Beipo stands at 38.4782 N, 111.0217 E in Xingxian County, Lvliang City. Former Site of the Jin Sui Branch of the Central Committee of the Communist Party of China in Beipo is part of Red Tourism heritage in Lvliang City. Former Site of the Jin Sui Branch of the Central Committee of the Communist Party of China in Beipo joined the national list in 2019 near Lvliang City.
+Former Site of the Jin Sui Branch of the Central Committee of the Communist Party of China in Beipo belongs to the 1942—1949 landmark group of Xingxian County. Former Site of the Jin Sui Branch of the Central Committee of the Communist Party of China in Beipo is part of Red Tourism heritage in Lvliang City. Former Site of the Jin Sui Branch of the Central Committee of the Communist Party of China in Beipo joined the national list in 2019 near Lvliang City.
 
 ## History
 Former Site of the Jin Sui Branch of the Central Committee of the Communist Party of China in Beipo has 1942—1949 origins in Lvliang City.

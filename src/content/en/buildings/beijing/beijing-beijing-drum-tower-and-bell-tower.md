@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Beijing Drum Tower and Bell Tower is located at 39.9394 N, 116.3897 E in Xicheng District, Beijing City, Beijing City. Beijing Drum Tower and Bell Tower belongs to the Ming and building group of Xicheng District. Beijing Drum Tower and Bell Tower joined the national list in 1996 near Beijing City. Beijing Drum Tower and Bell Tower carries Drum Towers heritage in Xicheng District, Beijing City. Beijing Drum Tower and Bell Tower lies within Beijing City at 39.9394 N, 116.3897 E.
+Beijing Drum Tower and Bell Tower is a Ming and building in Xicheng District, Beijing City, Beijing City. Beijing Drum Tower and Bell Tower belongs to the Ming and building group of Xicheng District. Beijing Drum Tower and Bell Tower joined the national list in 1996 near Beijing City. Beijing Drum Tower and Bell Tower carries Drum Towers heritage in Xicheng District, Beijing City. Beijing Drum Tower and Bell Tower belongs to the Ming and building heritage of Beijing City.
 
 ## History
 Archives in Beijing City link Beijing Drum Tower and Bell Tower to Xicheng District. Beijing Drum Tower and Bell Tower grew alongside Beijing City and Xicheng District. Beijing Drum Tower and Bell Tower shaped the Xicheng District landscape across the Ming and era. Records for Beijing Drum Tower and Bell Tower place it in Xicheng District, Beijing City.

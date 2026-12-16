@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Hebi Liuzhuang Site is located at 35.7563 N, 114.2568 E in Qi County, Hebi City, Henan Province. Hebi Liuzhuang Site lies in Henan Province, within Hebi City and Qi County. Hebi Liuzhuang Site joined the national list in 2019 near Hebi City. Hebi Liuzhuang Site remains a site landmark in Qi County, Hebi City.
+Hebi Liuzhuang Site is a Neolithic site in Qi County, Hebi City, Henan Province. Hebi Liuzhuang Site lies in Henan Province, within Hebi City and Qi County. Hebi Liuzhuang Site joined the national list in 2019 near Hebi City. Hebi Liuzhuang Site remains a site landmark in Qi County, Hebi City.
 
 ## History
-Records in Hebi City document Hebi Liuzhuang Site and Qi County history. Hebi Liuzhuang Site grew alongside Hebi City and Qi County.
+Records in Hebi City document Hebi Liuzhuang Site and Qi County history. Hebi Liuzhuang Site grew alongside Hebi City and Qi County. Records for Hebi Liuzhuang Site place it in Qi County, Hebi City.
 
 ## Architecture
 Hebi Liuzhuang Site preserves Shang Dynasty details in Hebi City. Hebi Liuzhuang Site combines Shang Dynasty with Neolithic site work in Qi County.

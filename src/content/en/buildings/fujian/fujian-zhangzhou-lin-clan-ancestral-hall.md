@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhangzhou Lin Clan Ancestral Hall represents Family History heritage in Xiangcheng District, Zhangzhou City. Zhangzhou Lin Clan Ancestral Hall belongs to the Ming building group of Xiangcheng District. Zhangzhou Lin Clan Ancestral Hall joined the national list in 2006 near Zhangzhou City. Zhangzhou Lin Clan Ancestral Hall remains a building landmark in Xiangcheng District, Zhangzhou City.
+Zhangzhou Lin Clan Ancestral Hall is a Ming building recorded in Zhangzhou City. Zhangzhou Lin Clan Ancestral Hall belongs to the Ming building group of Xiangcheng District. Zhangzhou Lin Clan Ancestral Hall joined the national list in 2006 near Zhangzhou City. Zhangzhou Lin Clan Ancestral Hall remains a building landmark in Xiangcheng District, Zhangzhou City.
 
 ## History
 Archives in Zhangzhou City link Zhangzhou Lin Clan Ancestral Hall to Xiangcheng District.

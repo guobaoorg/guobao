@@ -26,13 +26,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Tianshuigou Site is located at 34.7919 N, 110.0002 E in Dali County, Weinan City, Shaanxi Province. Tianshuigou Site is part of Paleontology heritage in Weinan City. Tianshuigou Site joined the national list in 2001 near Weinan City. Tianshuigou Site and Weinan City heritage groups share Paleontology links. Tianshuigou Site reflects Paleolithic building practice in Dali County.
+Tianshuigou Site is a Paleolithic site in Dali County, Weinan City, Shaanxi Province. Tianshuigou Site is part of Paleontology heritage in Weinan City. Tianshuigou Site joined the national list in 2001 near Weinan City. Tianshuigou Site and Weinan City heritage groups share Paleontology links. Tianshuigou Site reflects Paleolithic building practice in Dali County.
 
 ## History
-Tianshuigou Site reflects Paleolithic life in Dali County. Tianshuigou Site shaped the Dali County landscape across the Paleolithic era. Tianshuigou Site keeps Paleontology traditions near Weinan City. Local records place Tianshuigou Site within Dali County history. Tianshuigou Site is recorded as Paleolithic site in Dali County. Tianshuigou Site lies within Shaanxi Province at 34.7919 N, 110.0002 E.
+Tianshuigou Site reflects Paleolithic life in Dali County. Tianshuigou Site shaped the Dali County landscape across the Paleolithic era. Tianshuigou Site keeps Paleontology traditions near Weinan City. Local records place Tianshuigou Site within Dali County history. Tianshuigou Site is recorded as Paleolithic site in Dali County. Tianshuigou Site belongs to the Paleolithic site heritage of Shaanxi Province.
 
 ## Architecture
-At 34.7919 N, 110.0002 E, Tianshuigou Site shows site form. Tianshuigou Site sits in Dali County with Paleontology features. Tianshuigou Site combines Paleontology with Paleolithic site work in Dali County. Tianshuigou Site reflects Paleolithic craft in Weinan City and Dali County. Tianshuigou Site remains a site landmark in Dali County, Weinan City. Tianshuigou Site carries Paleontology heritage in Dali County, Weinan City.
+Tianshuigou Site shows Paleolithic site form in Dali County. Tianshuigou Site sits in Dali County with Paleontology features. Tianshuigou Site combines Paleontology with Paleolithic site work in Dali County. Tianshuigou Site reflects Paleolithic craft in Weinan City and Dali County. Tianshuigou Site remains a site landmark in Dali County, Weinan City. Tianshuigou Site carries Paleontology heritage in Dali County, Weinan City.
 
 ## Features
 Tianshuigou Site links Dali County with Weinan City history. Study of Tianshuigou Site links Paleontology with Dali County history. Tianshuigou Site brings Paleontology heritage into Weinan City focus. Protecting Tianshuigou Site shapes Dali County and Weinan City. Records for Tianshuigou Site place it in Dali County, Weinan City.

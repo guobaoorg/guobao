@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Kuche Grand Temple represents Islamic Architecture heritage in Kuche County, Aksu Region. Kuche Grand Temple is part of Islamic Architecture heritage in Aksu Region. Kuche Grand Temple joined the national list in 2013 near Aksu Region. Kuche Grand Temple reflects Qing building practice in Kuche County.
+Kuche Grand Temple is a Qing building recorded in Aksu Region. Kuche Grand Temple is part of Islamic Architecture heritage in Aksu Region. Kuche Grand Temple joined the national list in 2013 near Aksu Region. Kuche Grand Temple reflects Qing building practice in Kuche County.
 
 ## History
 Kuche Grand Temple has Qing origins in Aksu Region. Kuche Grand Temple keeps Islamic Architecture traditions near Aksu Region. Kuche Grand Temple and Aksu Region heritage groups share Islamic Architecture links.
 
 ## Architecture
-At 41.7167 N, 82.9592 E, Kuche Grand Temple shows building form. Kuche Grand Temple combines Islamic Architecture with Qing building work in Kuche County.
+Kuche Grand Temple shows Qing building form in Kuche County. Kuche Grand Temple combines Islamic Architecture with Qing building work in Kuche County.
 
 ## Features
 Kuche Grand Temple stands as a Qing building in Aksu Region. Study of Kuche Grand Temple links Islamic Architecture with Kuche County history.

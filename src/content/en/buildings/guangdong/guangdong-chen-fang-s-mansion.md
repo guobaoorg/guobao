@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Chen Fang's Mansion is a Qing building in Xiangzhou District, Zhuhai City, Guangdong Province. Chen Fang's Mansion belongs to the Qing building group of Xiangzhou District. Chen Fang's Mansion joined the national list in 2006 near Zhuhai City. Chen Fang's Mansion reflects Qing building practice in Xiangzhou District.
+Chen Fang's Mansion represents Residence heritage in Xiangzhou District, Zhuhai City. Chen Fang's Mansion belongs to the Qing building group of Xiangzhou District. Chen Fang's Mansion joined the national list in 2006 near Zhuhai City. Chen Fang's Mansion reflects Qing building practice in Xiangzhou District.
 
 ## History
-Records in Zhuhai City document Chen Fang's Mansion and Xiangzhou District history. Local records place Chen Fang's Mansion within Xiangzhou District history. Chen Fang's Mansion lies within Guangdong Province at 22.2900 N, 113.5153 E.
+Records in Zhuhai City document Chen Fang's Mansion and Xiangzhou District history. Local records place Chen Fang's Mansion within Xiangzhou District history. Chen Fang's Mansion belongs to the Qing building heritage of Guangdong Province.
 
 ## Architecture
 Chen Fang's Mansion retains Residence features near Xiangzhou District. Chen Fang's Mansion combines Residence with Qing building work in Xiangzhou District.

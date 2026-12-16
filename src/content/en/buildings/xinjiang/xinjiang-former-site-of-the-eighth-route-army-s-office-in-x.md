@@ -28,7 +28,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Eighth Route Army's Office in Xinjiang represents Red Tourism heritage in Tianshan District, Urumqi City. Former Site of the Eighth Route Army's Office in Xinjiang is part of Red Tourism heritage in Urumqi City. Former Site of the Eighth Route Army's Office in Xinjiang joined the national list in 2013 near Urumqi City. Former Site of the Eighth Route Army's Office in Xinjiang is recorded as 1937—1942 landmark in Tianshan District.
+Former Site of the Eighth Route Army's Office in Xinjiang is a 1937—1942 landmark recorded in Urumqi City. Former Site of the Eighth Route Army's Office in Xinjiang is part of Red Tourism heritage in Urumqi City. Former Site of the Eighth Route Army's Office in Xinjiang joined the national list in 2013 near Urumqi City. Former Site of the Eighth Route Army's Office in Xinjiang is recorded as 1937—1942 landmark in Tianshan District.
 
 ## History
 Archives in Urumqi City link Former Site of the Eighth Route Army's Office in Xinjiang to Tianshan District.

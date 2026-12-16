@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Yaozilun Chunqiu Tomb Group represents Tomb Cluster heritage in Taojiang County, Yiyang City. Yaozilun Chunqiu Tomb Group belongs to the Eastern Zhou tomb group of Taojiang County. Yaozilun Chunqiu Tomb Group joined the national list in 2013 near Yiyang City. Yaozilun Chunqiu Tomb Group carries Tomb Cluster heritage in Taojiang County, Yiyang City.
+Yaozilun Chunqiu Tomb Group is a Eastern Zhou tomb recorded in Yiyang City. Yaozilun Chunqiu Tomb Group belongs to the Eastern Zhou tomb group of Taojiang County. Yaozilun Chunqiu Tomb Group joined the national list in 2013 near Yiyang City. Yaozilun Chunqiu Tomb Group carries Tomb Cluster heritage in Taojiang County, Yiyang City.
 
 ## History
-Yaozilun Chunqiu Tomb Group has Eastern Zhou origins in Yiyang City. Yaozilun Chunqiu Tomb Group keeps Tomb Cluster traditions near Yiyang City. Yaozilun Chunqiu Tomb Group lies within Hunan Province at 28.4771 N, 112.1474 E.
+Yaozilun Chunqiu Tomb Group has Eastern Zhou origins in Yiyang City. Yaozilun Chunqiu Tomb Group keeps Tomb Cluster traditions near Yiyang City. Yaozilun Chunqiu Tomb Group belongs to the Eastern Zhou tomb heritage of Hunan Province.
 
 ## Architecture
 Yaozilun Chunqiu Tomb Group preserves Tomb Cluster details in Yiyang City. Yaozilun Chunqiu Tomb Group sits in Taojiang County with Tomb Cluster features.

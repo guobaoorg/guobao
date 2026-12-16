@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shundang Crematorium Group is located at 25.8886 N, 99.3700 E in Yunlong County, Dali Bai Autonomous Prefecture, Yunnan Province. Shundang Crematorium Group is part of Chinese Buddhism heritage in Dali Bai Autonomous Prefecture. Shundang Crematorium Group joined the national list in 2013 near Dali Bai Autonomous Prefecture. Shundang Crematorium Group lies within Yunnan Province at 25.8886 N, 99.3700 E.
+Shundang Crematorium Group is a Ming tomb in Yunlong County, Dali Bai Autonomous Prefecture, Yunnan Province. Shundang Crematorium Group is part of Chinese Buddhism heritage in Dali Bai Autonomous Prefecture. Shundang Crematorium Group joined the national list in 2013 near Dali Bai Autonomous Prefecture. Shundang Crematorium Group belongs to the Ming tomb heritage of Yunnan Province.
 
 ## History
 Records in Dali Bai Autonomous Prefecture document Shundang Crematorium Group and Yunlong County history. Shundang Crematorium Group carries Chinese Buddhism heritage in Yunlong County, Dali Bai Autonomous Prefecture.

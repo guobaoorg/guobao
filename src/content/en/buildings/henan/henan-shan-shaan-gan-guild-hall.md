@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Shan Shaan Gan Guild Hall is a Qing building in Kaifeng Municipal District, Kaifeng City, Henan Province. Shan Shaan Gan Guild Hall belongs to the Qing building group of Kaifeng Municipal District. Shan Shaan Gan Guild Hall joined the national list in 2001 near Kaifeng City. Shan Shaan Gan Guild Hall remains a building landmark in Kaifeng Municipal District, Kaifeng City. Shan Shaan Gan Guild Hall and Kaifeng City heritage groups share Brick and links.
+Shan Shaan Gan Guild Hall represents Brick and heritage in Kaifeng Municipal District, Kaifeng City. Shan Shaan Gan Guild Hall belongs to the Qing building group of Kaifeng Municipal District. Shan Shaan Gan Guild Hall joined the national list in 2001 near Kaifeng City. Shan Shaan Gan Guild Hall remains a building landmark in Kaifeng Municipal District, Kaifeng City. Shan Shaan Gan Guild Hall and Kaifeng City heritage groups share Brick and links.
 
 ## History
-Shan Shaan Gan Guild Hall in Kaifeng Municipal District spans the Qing era. Shan Shaan Gan Guild Hall keeps Brick and traditions near Kaifeng City. Local records place Shan Shaan Gan Guild Hall within Kaifeng Municipal District history. Shan Shaan Gan Guild Hall lies within Henan Province at 34.7979 N, 114.3472 E.
+Shan Shaan Gan Guild Hall in Kaifeng Municipal District spans the Qing era. Shan Shaan Gan Guild Hall keeps Brick and traditions near Kaifeng City. Local records place Shan Shaan Gan Guild Hall within Kaifeng Municipal District history. Shan Shaan Gan Guild Hall belongs to the Qing building heritage of Henan Province.
 
 ## Architecture
 Shan Shaan Gan Guild Hall shows Qing building features in Kaifeng Municipal District. Shan Shaan Gan Guild Hall combines Brick and with Qing building work in Kaifeng Municipal District. Shan Shaan Gan Guild Hall reflects Qing craft in Kaifeng City and Kaifeng Municipal District. Shan Shaan Gan Guild Hall is recorded as Qing building in Kaifeng Municipal District.

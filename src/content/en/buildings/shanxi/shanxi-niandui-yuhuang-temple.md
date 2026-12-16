@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Niandui Yuhuang Temple represents Taoist Architecture heritage in Yuanqu County, Yuncheng City. Niandui Yuhuang Temple belongs to the Yuan building group of Yuanqu County. Niandui Yuhuang Temple joined the national list in 2006 near Yuncheng City. Niandui Yuhuang Temple remains a building landmark in Yuanqu County, Yuncheng City.
+Niandui Yuhuang Temple is a Yuan building recorded in Yuncheng City. Niandui Yuhuang Temple belongs to the Yuan building group of Yuanqu County. Niandui Yuhuang Temple joined the national list in 2006 near Yuncheng City. Niandui Yuhuang Temple remains a building landmark in Yuanqu County, Yuncheng City.
 
 ## History
 Niandui Yuhuang Temple reflects Yuan life in Yuanqu County. Niandui Yuhuang Temple shaped the Yuanqu County landscape across the Yuan era. Niandui Yuhuang Temple carries Taoist Architecture heritage in Yuanqu County, Yuncheng City.

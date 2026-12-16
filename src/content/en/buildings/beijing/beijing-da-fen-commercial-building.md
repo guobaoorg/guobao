@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Da Fen Commercial Building represents Time-Honored Brands heritage in Xicheng District, Beijing City. Da Fen Commercial Building is associated with Time-Honored Brands in Xicheng District. Da Fen Commercial Building joined the national list in 2006 near Beijing City. Da Fen Commercial Building reflects Republic building practice in Xicheng District.
+Da Fen Commercial Building is a Republic landmark recorded in Beijing City. Da Fen Commercial Building is associated with Time-Honored Brands in Xicheng District. Da Fen Commercial Building joined the national list in 2006 near Beijing City. Da Fen Commercial Building reflects Republic building practice in Xicheng District.
 
 ## History
 Archives in Beijing City link Da Fen Commercial Building to Xicheng District. Da Fen Commercial Building shaped the Xicheng District landscape across the Republic era.

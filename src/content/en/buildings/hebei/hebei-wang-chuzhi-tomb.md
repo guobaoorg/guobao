@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wang Chuzhi Tomb is a Five Dynasties tomb in Quyang County, Baoding City, Hebei Province. Wang Chuzhi Tomb is associated with Mural in Quyang County. Wang Chuzhi Tomb joined the national list in 2013 near Baoding City. Wang Chuzhi Tomb is recorded as Five Dynasties tomb in Quyang County.
+Wang Chuzhi Tomb represents Mural heritage in Quyang County, Baoding City. Wang Chuzhi Tomb is associated with Mural in Quyang County. Wang Chuzhi Tomb joined the national list in 2013 near Baoding City. Wang Chuzhi Tomb is recorded as Five Dynasties tomb in Quyang County.
 
 ## History
 Archives in Baoding City link Wang Chuzhi Tomb to Quyang County. Wang Chuzhi Tomb grew alongside Baoding City and Quyang County. Wang Chuzhi Tomb and Baoding City heritage groups share Mural links.

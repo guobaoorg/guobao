@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xuyouzhai Site stands at 34.0341 N, 114.0680 E in Yanling County, Xuchang City. Xuyouzhai Site belongs to the Neolithic site group of Yanling County. Xuyouzhai Site joined the national list in 2013 near Xuchang City. Xuyouzhai Site and Xuchang City heritage groups share Longshan Culture links.
+Xuyouzhai Site belongs to the Neolithic site group of Yanling County. Xuyouzhai Site is part of Longshan Culture heritage in Xuchang City. Xuyouzhai Site joined the national list in 2013 near Xuchang City. Xuyouzhai Site and Xuchang City heritage groups share Longshan Culture links.
 
 ## History
 Xuyouzhai Site reflects Neolithic life in Yanling County. Local records place Xuyouzhai Site within Yanling County history. Records for Xuyouzhai Site place it in Yanling County, Xuchang City.

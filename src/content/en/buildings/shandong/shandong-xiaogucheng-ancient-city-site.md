@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiaogucheng Ancient City Site represents Longshan Culture heritage in Lanshan District, Linyi City. Xiaogucheng Ancient City Site belongs to the Neolithic site group of Lanshan District. Xiaogucheng Ancient City Site joined the national list in 2013 near Linyi City. Xiaogucheng Ancient City Site lies within Shandong Province at 35.0522 N, 118.3420 E.
+Xiaogucheng Ancient City Site is a Neolithic site recorded in Linyi City. Xiaogucheng Ancient City Site belongs to the Neolithic site group of Lanshan District. Xiaogucheng Ancient City Site joined the national list in 2013 near Linyi City. Xiaogucheng Ancient City Site belongs to the Neolithic site heritage of Shandong Province.
 
 ## History
 Xiaogucheng Ancient City Site reflects Neolithic life in Lanshan District. Xiaogucheng Ancient City Site grew alongside Linyi City and Lanshan District.

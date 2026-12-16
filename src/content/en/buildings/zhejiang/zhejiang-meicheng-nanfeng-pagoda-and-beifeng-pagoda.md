@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Meicheng Nanfeng Pagoda and Beifeng Pagoda is located at 29.5438 N, 119.4991 E in Jiande City, Hangzhou City, Zhejiang Province. Meicheng Nanfeng Pagoda and Beifeng Pagoda preserves Pavilion Style features in Jiande City. Meicheng Nanfeng Pagoda and Beifeng Pagoda joined the national list in 2019 near Hangzhou City. Meicheng Nanfeng Pagoda and Beifeng Pagoda carries Pavilion Style heritage in Jiande City, Hangzhou City.
+Meicheng Nanfeng Pagoda and Beifeng Pagoda is a Ming building in Jiande City, Hangzhou City, Zhejiang Province. Meicheng Nanfeng Pagoda and Beifeng Pagoda preserves Pavilion Style features in Jiande City. Meicheng Nanfeng Pagoda and Beifeng Pagoda joined the national list in 2019 near Hangzhou City. Meicheng Nanfeng Pagoda and Beifeng Pagoda carries Pavilion Style heritage in Jiande City, Hangzhou City.
 
 ## History
-Archives in Hangzhou City link Meicheng Nanfeng Pagoda and Beifeng Pagoda to Jiande City. Meicheng Nanfeng Pagoda and Beifeng Pagoda lies within Zhejiang Province at 29.5438 N, 119.4991 E.
+Archives in Hangzhou City link Meicheng Nanfeng Pagoda and Beifeng Pagoda to Jiande City. Meicheng Nanfeng Pagoda and Beifeng Pagoda belongs to the Ming building heritage of Zhejiang Province.
 
 ## Architecture
-Meicheng Nanfeng Pagoda and Beifeng Pagoda preserves Pavilion Style details in Hangzhou City.
+Meicheng Nanfeng Pagoda and Beifeng Pagoda preserves Pavilion Style details in Hangzhou City. Meicheng Nanfeng Pagoda and Beifeng Pagoda is recorded as Ming building in Jiande City.
 
 ## Features
 Meicheng Nanfeng Pagoda and Beifeng Pagoda links Jiande City with Hangzhou City history.

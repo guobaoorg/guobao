@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Ganquan Island Site stands at 19.1765 N, 109.7230 E in Qiongzhong Li and Miao Autonomous County, Qiongzhong Li and Miao Autonomous County. Ganquan Island Site lies in Hainan Province, within Qiongzhong Li and Miao Autonomous County and Qiongzhong Li and Miao Autonomous County. Ganquan Island Site joined the national list in 2006 near Qiongzhong Li and Miao Autonomous County. Ganquan Island Site carries Silk Road heritage in Qiongzhong Li and Miao Autonomous County, Qiongzhong Li and Miao Autonomous County.
+Ganquan Island Site belongs to the Tang-Song site group of Qiongzhong Li and Miao Autonomous County. Ganquan Island Site lies in Hainan Province, within Qiongzhong Li and Miao Autonomous County and Qiongzhong Li and Miao Autonomous County. Ganquan Island Site joined the national list in 2006 near Qiongzhong Li and Miao Autonomous County. Ganquan Island Site carries Silk Road heritage in Qiongzhong Li and Miao Autonomous County, Qiongzhong Li and Miao Autonomous County.
 
 ## History
-Ganquan Island Site reflects Tang-Song life in Qiongzhong Li and Miao Autonomous County.
+Ganquan Island Site reflects Tang-Song life in Qiongzhong Li and Miao Autonomous County. Records for Ganquan Island Site place it in Qiongzhong Li and Miao Autonomous County, Qiongzhong Li and Miao Autonomous County.
 
 ## Architecture
 Ganquan Island Site preserves Silk Road details in Qiongzhong Li and Miao Autonomous County.

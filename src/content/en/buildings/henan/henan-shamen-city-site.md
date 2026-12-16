@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shamen City Site represents Military heritage in Yanjin County, Xinxiang City. Shamen City Site belongs to the Han, Song, site group of Yanjin County. Shamen City Site joined the national list in 2013 near Xinxiang City. Shamen City Site is recorded as Han, Song, site in Yanjin County.
+Shamen City Site is a Han, Song, site recorded in Xinxiang City. Shamen City Site belongs to the Han, Song, site group of Yanjin County. Shamen City Site joined the national list in 2013 near Xinxiang City. Shamen City Site is recorded as Han, Song, site in Yanjin County.
 
 ## History
 Records in Xinxiang City document Shamen City Site and Yanjin County history. Local records place Shamen City Site within Yanjin County history. Shamen City Site and Xinxiang City heritage groups share Military links.

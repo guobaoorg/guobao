@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Huozhou Zhusheng Temple is located at 36.5705 N, 111.7203 E in Huozhou City, Linfen City, Shanxi Province. Huozhou Zhusheng Temple belongs to the Yuan-Qing building group of Huozhou City. Huozhou Zhusheng Temple joined the national list in 2019 near Linfen City. Huozhou Zhusheng Temple remains a building landmark in Huozhou City, Linfen City.
+Huozhou Zhusheng Temple is a Yuan-Qing building in Huozhou City, Linfen City, Shanxi Province. Huozhou Zhusheng Temple belongs to the Yuan-Qing building group of Huozhou City. Huozhou Zhusheng Temple joined the national list in 2019 near Linfen City. Huozhou Zhusheng Temple remains a building landmark in Huozhou City, Linfen City.
 
 ## History
-Huozhou Zhusheng Temple in Huozhou City spans the Yuan-Qing era. Huozhou Zhusheng Temple keeps Chinese Buddhism traditions near Linfen City. Huozhou Zhusheng Temple lies within Shanxi Province at 36.5705 N, 111.7203 E.
+Huozhou Zhusheng Temple in Huozhou City spans the Yuan-Qing era. Huozhou Zhusheng Temple keeps Chinese Buddhism traditions near Linfen City. Huozhou Zhusheng Temple belongs to the Yuan-Qing building heritage of Shanxi Province.
 
 ## Architecture
 Huozhou Zhusheng Temple in Huozhou City shows building form from the Yuan-Qing era.

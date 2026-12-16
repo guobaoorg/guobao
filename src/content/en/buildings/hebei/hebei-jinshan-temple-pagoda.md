@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jinshan Temple Pagoda represents Brick and heritage in Laishui County, Baoding City. Jinshan Temple Pagoda lies in Hebei Province, within Baoding City and Laishui County. Jinshan Temple Pagoda joined the national list in 2013 near Baoding City. Jinshan Temple Pagoda lies within Hebei Province at 39.3932 N, 115.7077 E.
+Jinshan Temple Pagoda is a Yuan building recorded in Baoding City. Jinshan Temple Pagoda lies in Hebei Province, within Baoding City and Laishui County. Jinshan Temple Pagoda joined the national list in 2013 near Baoding City. Jinshan Temple Pagoda belongs to the Yuan building heritage of Hebei Province.
 
 ## History
 Records in Baoding City document Jinshan Temple Pagoda and Laishui County history. Jinshan Temple Pagoda keeps Brick and traditions near Baoding City. Jinshan Temple Pagoda remains a building landmark in Laishui County, Baoding City.

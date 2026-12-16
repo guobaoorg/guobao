@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Kaiyuan Temple Pagoda is a Tang building in Fuxian County, Yan'an City, Shaanxi Province. Kaiyuan Temple Pagoda lies in Shaanxi Province, within Yan'an City and Fuxian County. Kaiyuan Temple Pagoda joined the national list in 2013 near Yan'an City. Kaiyuan Temple Pagoda is recorded as Tang building in Fuxian County.
+Kaiyuan Temple Pagoda represents Buddhist Pagodas heritage in Fuxian County, Yan'an City. Kaiyuan Temple Pagoda lies in Shaanxi Province, within Yan'an City and Fuxian County. Kaiyuan Temple Pagoda joined the national list in 2013 near Yan'an City. Kaiyuan Temple Pagoda is recorded as Tang building in Fuxian County.
 
 ## History
 Kaiyuan Temple Pagoda has Tang origins in Yan'an City. Kaiyuan Temple Pagoda grew alongside Yan'an City and Fuxian County. Kaiyuan Temple Pagoda and Yan'an City heritage groups share Buddhist Pagodas links.

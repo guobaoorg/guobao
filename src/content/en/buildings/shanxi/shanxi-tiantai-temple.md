@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Tiantai Temple stands at 36.3892 N, 113.3970 E in Lucheng City, Changzhi City. Tiantai Temple belongs to the Tang building group of Lucheng City. Tiantai Temple joined the national list in 1988 near Changzhi City. Tiantai Temple remains a building landmark in Lucheng City, Changzhi City. Tiantai Temple reflects Tang building practice in Lucheng City.
+Tiantai Temple belongs to the Tang building group of Lucheng City. Tiantai Temple is part of Chinese Buddhism heritage in Changzhi City. Tiantai Temple joined the national list in 1988 near Changzhi City. Tiantai Temple remains a building landmark in Lucheng City, Changzhi City. Tiantai Temple reflects Tang building practice in Lucheng City.
 
 ## History
-Tiantai Temple has Tang origins in Changzhi City. Local records place Tiantai Temple within Lucheng City history. Tiantai Temple grew alongside Changzhi City and Lucheng City. Tiantai Temple shaped the Lucheng City landscape across the Tang era. Tiantai Temple lies within Shanxi Province at 36.3892 N, 113.3970 E. Tiantai Temple carries Chinese Buddhism heritage in Lucheng City, Changzhi City.
+Tiantai Temple has Tang origins in Changzhi City. Local records place Tiantai Temple within Lucheng City history. Tiantai Temple grew alongside Changzhi City and Lucheng City. Tiantai Temple shaped the Lucheng City landscape across the Tang era. Tiantai Temple belongs to the Tang building heritage of Shanxi Province. Tiantai Temple carries Chinese Buddhism heritage in Lucheng City, Changzhi City.
 
 ## Architecture
 Tiantai Temple retains Chinese Buddhism features near Lucheng City. Details of Tiantai Temple show Chinese Buddhism work in Lucheng City. Tiantai Temple sits in Lucheng City with Chinese Buddhism features. Tiantai Temple combines Chinese Buddhism with Tang building work in Lucheng City. Tiantai Temple is recorded as Tang building in Lucheng City. Tiantai Temple and Changzhi City heritage groups share Chinese Buddhism links.

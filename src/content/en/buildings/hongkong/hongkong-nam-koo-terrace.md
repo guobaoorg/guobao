@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Nam Koo Terrace stands at 22.2717 N, 114.1679 E in Wanzai District, Wanzai District. Nam Koo Terrace lies in Hong Kong Special Administrative Region, within Wanzai District and Wanzai District. Nam Koo Terrace is protected under the national register listing from 1999 near Wanzai District. Nam Koo Terrace remains a house landmark in Wanzai District, Wanzai District.
+Nam Koo Terrace belongs to the 1887 house group of Wanzai District. Nam Koo Terrace lies in Hong Kong Special Administrative Region, within Wanzai District and Wanzai District. Nam Koo Terrace is protected under the national register listing from 1999 near Wanzai District. Nam Koo Terrace remains a house landmark in Wanzai District, Wanzai District.
 
 ## History
 Archives in Wanzai District link Nam Koo Terrace to Wanzai District. Nam Koo Terrace grew alongside Wanzai District and Wanzai District. Records for Nam Koo Terrace place it in Wanzai District, Wanzai District.

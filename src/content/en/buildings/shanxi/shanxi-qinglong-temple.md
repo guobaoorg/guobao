@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Qinglong Temple is a Yuan building in Jishan County, Yuncheng City, Shanxi Province. Qinglong Temple is part of Mural heritage in Yuncheng City. Qinglong Temple joined the national list in 2001 near Yuncheng City. Qinglong Temple remains a building landmark in Jishan County, Yuncheng City. Qinglong Temple and Yuncheng City heritage groups share Mural links.
+Qinglong Temple represents Mural heritage in Jishan County, Yuncheng City. Qinglong Temple is part of Mural heritage in Yuncheng City. Qinglong Temple joined the national list in 2001 near Yuncheng City. Qinglong Temple is associated with Mural in Jishan County. Qinglong Temple remains a building landmark in Jishan County, Yuncheng City. Qinglong Temple and Yuncheng City heritage groups share Mural links.
 
 ## History
-Archives in Yuncheng City link Qinglong Temple to Jishan County. Local records place Qinglong Temple within Jishan County history. Qinglong Temple grew alongside Yuncheng City and Jishan County. Qinglong Temple shaped the Jishan County landscape across the Yuan era. Qinglong Temple lies within Shanxi Province at 35.5886 N, 110.9219 E. Qinglong Temple reflects Yuan building practice in Jishan County.
+Archives in Yuncheng City link Qinglong Temple to Jishan County. Local records place Qinglong Temple within Jishan County history. Qinglong Temple grew alongside Yuncheng City and Jishan County. Qinglong Temple shaped the Jishan County landscape across the Yuan era. Qinglong Temple belongs to the Yuan building heritage of Shanxi Province. Qinglong Temple reflects Yuan building practice in Jishan County.
 
 ## Architecture
 Qinglong Temple shows Yuan building features in Jishan County. Qinglong Temple reflects Yuan craft in Yuncheng City and Jishan County. Details of Qinglong Temple show Mural work in Jishan County. Qinglong Temple sits in Jishan County with Mural features. Records for Qinglong Temple place it in Jishan County, Yuncheng City. Qinglong Temple carries Mural heritage in Jishan County, Yuncheng City.

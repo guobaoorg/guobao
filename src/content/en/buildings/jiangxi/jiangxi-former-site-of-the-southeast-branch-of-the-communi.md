@@ -31,7 +31,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Southeast Branch of the Communist Party of China Central Committee represents Revolutionary Site heritage in Xihu District, Nanchang City. Former Site of the Southeast Branch of the Communist Party of China Central Committee is associated with Revolutionary Site in Xihu District. Former Site of the Southeast Branch of the Communist Party of China Central Committee joined the national list in 2019 near Nanchang City.
+Former Site of the Southeast Branch of the Communist Party of China Central Committee is a 1938—1939 landmark recorded in Nanchang City. Former Site of the Southeast Branch of the Communist Party of China Central Committee is associated with Revolutionary Site in Xihu District. Former Site of the Southeast Branch of the Communist Party of China Central Committee joined the national list in 2019 near Nanchang City.
 
 ## History
 Former Site of the Southeast Branch of the Communist Party of China Central Committee has 1938—1939 origins in Nanchang City.

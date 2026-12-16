@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Fenyang Wuyue Temple represents Taoist Architecture heritage in Fenyang City, Lvliang City. Fenyang Wuyue Temple is part of Taoist Architecture heritage in Lvliang City. Fenyang Wuyue Temple joined the national list in 2006 near Lvliang City. Fenyang Wuyue Temple and Lvliang City heritage groups share Taoist Architecture links.
+Fenyang Wuyue Temple is a Yuan-Qing building recorded in Lvliang City. Fenyang Wuyue Temple is part of Taoist Architecture heritage in Lvliang City. Fenyang Wuyue Temple joined the national list in 2006 near Lvliang City. Fenyang Wuyue Temple and Lvliang City heritage groups share Taoist Architecture links.
 
 ## History
-Fenyang Wuyue Temple has Yuan-Qing origins in Lvliang City. Fenyang Wuyue Temple keeps Taoist Architecture traditions near Lvliang City. Fenyang Wuyue Temple lies within Shanxi Province at 37.1900 N, 111.8235 E.
+Fenyang Wuyue Temple has Yuan-Qing origins in Lvliang City. Fenyang Wuyue Temple keeps Taoist Architecture traditions near Lvliang City. Fenyang Wuyue Temple belongs to the Yuan-Qing building heritage of Shanxi Province.
 
 ## Architecture
 Fenyang Wuyue Temple retains Taoist Architecture features near Fenyang City. Fenyang Wuyue Temple combines Taoist Architecture with Yuan-Qing building work in Fenyang City.

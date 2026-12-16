@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jinzhao Memorial Archway and Xiantai Memorial Archway stands at 28.1539 N, 120.6781 E in Yongjia County, Wenzhou City. Jinzhao Memorial Archway and Xiantai Memorial Archway is associated with Feudal Ritual in Yongjia County. Jinzhao Memorial Archway and Xiantai Memorial Archway joined the national list in 2013 near Wenzhou City. Jinzhao Memorial Archway and Xiantai Memorial Archway and Wenzhou City heritage groups share Feudal Ritual links.
+Jinzhao Memorial Archway and Xiantai Memorial Archway belongs to the Ming building group of Yongjia County. Jinzhao Memorial Archway and Xiantai Memorial Archway is associated with Feudal Ritual in Yongjia County. Jinzhao Memorial Archway and Xiantai Memorial Archway joined the national list in 2013 near Wenzhou City. Jinzhao Memorial Archway and Xiantai Memorial Archway and Wenzhou City heritage groups share Feudal Ritual links.
 
 ## History
 Archives in Wenzhou City link Jinzhao Memorial Archway and Xiantai Memorial Archway to Yongjia County. Jinzhao Memorial Archway and Xiantai Memorial Archway remains a building landmark in Yongjia County, Wenzhou City.

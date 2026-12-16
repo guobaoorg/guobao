@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Frontline Command Headquarters in the Pingjin Campaign is located at 40.0446 N, 117.4016 E in Jixian County, Tianjin City, Tianjin City. Former Site of the Frontline Command Headquarters in the Pingjin Campaign lies in Tianjin City, within Tianjin City and Jixian County. Former Site of the Frontline Command Headquarters in the Pingjin Campaign joined the national list in 2019 near Tianjin City.
+Former Site of the Frontline Command Headquarters in the Pingjin Campaign is a 1948 landmark in Jixian County, Tianjin City, Tianjin City. Former Site of the Frontline Command Headquarters in the Pingjin Campaign lies in Tianjin City, within Tianjin City and Jixian County. Former Site of the Frontline Command Headquarters in the Pingjin Campaign joined the national list in 2019 near Tianjin City. Former Site of the Frontline Command Headquarters in the Pingjin Campaign carries Red Tourism heritage in Jixian County, Tianjin City.
 
 ## History
 Former Site of the Frontline Command Headquarters in the Pingjin Campaign reflects 1948 life in Jixian County.

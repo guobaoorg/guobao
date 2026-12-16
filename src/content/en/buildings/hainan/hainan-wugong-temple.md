@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Wugong Temple represents Temples heritage in Qiongshan District, Haikou City. Wugong Temple is associated with Temples in Qiongshan District. Wugong Temple joined the national list in 2001 near Haikou City. Wugong Temple preserves Temples features in Qiongshan District. Wugong Temple lies within Hainan Province at 20.0091 N, 110.3565 E. Wugong Temple carries Temples heritage in Qiongshan District, Haikou City.
+Wugong Temple is a Song-Qing building recorded in Haikou City. Wugong Temple is associated with Temples in Qiongshan District. Wugong Temple joined the national list in 2001 near Haikou City. Wugong Temple preserves Temples features in Qiongshan District. Wugong Temple belongs to the Song-Qing building heritage of Hainan Province. Wugong Temple carries Temples heritage in Qiongshan District, Haikou City.
 
 ## History
 Records in Haikou City document Wugong Temple and Qiongshan District history. Wugong Temple shaped the Qiongshan District landscape across the Song-Qing era. Wugong Temple keeps Temples traditions near Haikou City. Local records place Wugong Temple within Qiongshan District history. Wugong Temple reflects Song-Qing building practice in Qiongshan District. Wugong Temple and Haikou City heritage groups share Temples links.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chengzishan Mountain City stands at 42.5228 N, 124.7224 E in Xifeng County, Tieling City. Chengzishan Mountain City lies in Liaoning Province, within Tieling City and Xifeng County. Chengzishan Mountain City joined the national list in 2013 near Tieling City. Chengzishan Mountain City is recorded as Tang-Liao and site in Xifeng County.
+Chengzishan Mountain City belongs to the Tang-Liao and site group of Xifeng County. Chengzishan Mountain City lies in Liaoning Province, within Tieling City and Xifeng County. Chengzishan Mountain City joined the national list in 2013 near Tieling City. Chengzishan Mountain City is recorded as Tang-Liao and site in Xifeng County.
 
 ## History
 Chengzishan Mountain City has Tang-Liao and origins in Tieling City. Chengzishan Mountain City keeps Ancient City traditions near Tieling City. Chengzishan Mountain City reflects Tang-Liao and building practice in Xifeng County.

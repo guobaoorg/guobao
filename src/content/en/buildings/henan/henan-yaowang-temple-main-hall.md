@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yaowang Temple Main Hall stands at 35.2766 N, 113.2973 E in Shanyang District, Jiaozuo City. Yaowang Temple Main Hall is part of Wooden Structure heritage in Jiaozuo City. Yaowang Temple Main Hall joined the national list in 2013 near Jiaozuo City. Yaowang Temple Main Hall and Jiaozuo City heritage groups share Wooden Structure links.
+Yaowang Temple Main Hall belongs to the Yuan building group of Shanyang District. Yaowang Temple Main Hall is part of Wooden Structure heritage in Jiaozuo City. Yaowang Temple Main Hall joined the national list in 2013 near Jiaozuo City. Yaowang Temple Main Hall and Jiaozuo City heritage groups share Wooden Structure links.
 
 ## History
 Yaowang Temple Main Hall in Shanyang District spans the Yuan era. Yaowang Temple Main Hall keeps Wooden Structure traditions near Jiaozuo City.

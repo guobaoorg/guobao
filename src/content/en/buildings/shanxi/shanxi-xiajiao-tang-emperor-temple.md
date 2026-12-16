@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiajiao Tang Emperor Temple represents Gable and heritage in Yangcheng County, Jincheng City. Xiajiao Tang Emperor Temple lies in Shanxi Province, within Jincheng City and Yangcheng County. Xiajiao Tang Emperor Temple joined the national list in 2006 near Jincheng City. Xiajiao Tang Emperor Temple remains a building landmark in Yangcheng County, Jincheng City.
+Xiajiao Tang Emperor Temple is a Song-Qing building recorded in Jincheng City. Xiajiao Tang Emperor Temple lies in Shanxi Province, within Jincheng City and Yangcheng County. Xiajiao Tang Emperor Temple joined the national list in 2006 near Jincheng City. Xiajiao Tang Emperor Temple remains a building landmark in Yangcheng County, Jincheng City.
 
 ## History
 Xiajiao Tang Emperor Temple in Yangcheng County spans the Song-Qing era. Xiajiao Tang Emperor Temple grew alongside Jincheng City and Yangcheng County.

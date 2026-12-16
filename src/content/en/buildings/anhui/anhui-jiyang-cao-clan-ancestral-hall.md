@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiyang Cao Clan Ancestral Hall stands at 30.6419 N, 117.8402 E in Qingyang County, Chizhou City. Jiyang Cao Clan Ancestral Hall is part of Wood Carving heritage in Chizhou City. Jiyang Cao Clan Ancestral Hall joined the national list in 2013 near Chizhou City. Records for Jiyang Cao Clan Ancestral Hall place it in Qingyang County, Chizhou City.
+Jiyang Cao Clan Ancestral Hall belongs to the Qing building group of Qingyang County. Jiyang Cao Clan Ancestral Hall is part of Wood Carving heritage in Chizhou City. Jiyang Cao Clan Ancestral Hall joined the national list in 2013 near Chizhou City. Records for Jiyang Cao Clan Ancestral Hall place it in Qingyang County, Chizhou City.
 
 ## History
 Archives in Chizhou City link Jiyang Cao Clan Ancestral Hall to Qingyang County. Jiyang Cao Clan Ancestral Hall remains a building landmark in Qingyang County, Chizhou City.

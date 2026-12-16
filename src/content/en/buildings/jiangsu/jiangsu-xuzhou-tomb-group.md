@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Xuzhou Tomb Group is located at 34.2671 N, 117.1757 E in Quanshan District, Xuzhou City, Jiangsu Province. Xuzhou Tomb Group lies in Jiangsu Province, within Xuzhou City and Quanshan District. Xuzhou Tomb Group joined the national list in 2006 near Xuzhou City. Xuzhou Tomb Group reflects Han building practice in Quanshan District.
+Xuzhou Tomb Group is a Han tomb in Quanshan District, Xuzhou City, Jiangsu Province. Xuzhou Tomb Group lies in Jiangsu Province, within Xuzhou City and Quanshan District. Xuzhou Tomb Group joined the national list in 2006 near Xuzhou City. Xuzhou Tomb Group reflects Han building practice in Quanshan District.
 
 ## History
-Xuzhou Tomb Group has Han origins in Xuzhou City. Local records place Xuzhou Tomb Group within Quanshan District history.
+Xuzhou Tomb Group has Han origins in Xuzhou City. Local records place Xuzhou Tomb Group within Quanshan District history. Xuzhou Tomb Group carries Stone Structure heritage in Quanshan District, Xuzhou City.
 
 ## Architecture
-At 34.2671 N, 117.1757 E, Xuzhou Tomb Group shows tomb form. Xuzhou Tomb Group combines Stone Structure with Han tomb work in Quanshan District.
+Xuzhou Tomb Group shows Han tomb form in Quanshan District. Xuzhou Tomb Group combines Stone Structure with Han tomb work in Quanshan District.
 
 ## Features
 Xuzhou Tomb Group links Quanshan District with Xuzhou City history. Xuzhou Tomb Group connects Stone Structure heritage with Xuzhou City and Quanshan District.

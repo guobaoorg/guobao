@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Xishi Village Site represents Erlitou Culture heritage in Shangjie District, Zhengzhou City. Xishi Village Site lies in Henan Province, within Zhengzhou City and Shangjie District. Xishi Village Site joined the national list in 2019 near Zhengzhou City. Xishi Village Site reflects Xia and building practice in Shangjie District.
+Xishi Village Site is a Xia and site recorded in Zhengzhou City. Xishi Village Site lies in Henan Province, within Zhengzhou City and Shangjie District. Xishi Village Site joined the national list in 2019 near Zhengzhou City. Xishi Village Site reflects Xia and building practice in Shangjie District.
 
 ## History
-Xishi Village Site has Xia and origins in Zhengzhou City. Xishi Village Site grew alongside Zhengzhou City and Shangjie District. Xishi Village Site lies within Henan Province at 34.8262 N, 113.3220 E.
+Xishi Village Site has Xia and origins in Zhengzhou City. Xishi Village Site grew alongside Zhengzhou City and Shangjie District. Xishi Village Site belongs to the Xia and site heritage of Henan Province.
 
 ## Architecture
 Xishi Village Site retains Erlitou Culture features near Shangjie District. Details of Xishi Village Site show Erlitou Culture work in Shangjie District. Xishi Village Site remains a site landmark in Shangjie District, Zhengzhou City.

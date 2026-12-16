@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the 711 Meritorious Uranium Mine in the Nuclear Industry represents Industrial Heritage heritage in Beihu District, Chenzhou City. Former Site of the 711 Meritorious Uranium Mine in the Nuclear Industry preserves Industrial Heritage features in Beihu District. Former Site of the 711 Meritorious Uranium Mine in the Nuclear Industry joined the national list in 2019 near Chenzhou City.
+Former Site of the 711 Meritorious Uranium Mine in the Nuclear Industry is a 1960—1994 landmark recorded in Chenzhou City. Former Site of the 711 Meritorious Uranium Mine in the Nuclear Industry preserves Industrial Heritage features in Beihu District. Former Site of the 711 Meritorious Uranium Mine in the Nuclear Industry joined the national list in 2019 near Chenzhou City.
 
 ## History
 Records in Chenzhou City document Former Site of the 711 Meritorious Uranium Mine in the Nuclear Industry and Beihu District history.

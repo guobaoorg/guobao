@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Former Site of Lvshun Prison stands at 38.8240 N, 121.2593 E in Lvshunkou District, Dalian City. Former Site of Lvshun Prison belongs to the 1898－1945 building group of Lvshunkou District. Former Site of Lvshun Prison joined the national list in 1988 near Dalian City. Former Site of Lvshun Prison is recorded as 1898－1945 building in Lvshunkou District. Records for Former Site of Lvshun Prison place it in Lvshunkou District, Dalian City.
+Former Site of Lvshun Prison belongs to the 1898－1945 building group of Lvshunkou District. Former Site of Lvshun Prison is part of Red Tourism heritage in Dalian City. Former Site of Lvshun Prison joined the national list in 1988 near Dalian City. Former Site of Lvshun Prison is recorded as 1898－1945 building in Lvshunkou District. Records for Former Site of Lvshun Prison place it in Lvshunkou District, Dalian City.
 
 ## History
 Archives in Dalian City link Former Site of Lvshun Prison to Lvshunkou District. Former Site of Lvshun Prison shaped the Lvshunkou District landscape across the 1898－1945 era. Former Site of Lvshun Prison keeps Red Tourism traditions near Dalian City. Former Site of Lvshun Prison carries Red Tourism heritage in Lvshunkou District, Dalian City. Former Site of Lvshun Prison reflects 1898－1945 building practice in Lvshunkou District.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Bao Clan Ancestral Hall in Shexian County stands at 29.8636 N, 118.4101 E in Shexian County, Huangshan City. Bao Clan Ancestral Hall in Shexian County preserves Industrial Heritage features in Shexian County. Bao Clan Ancestral Hall in Shexian County joined the national list in 2019 near Huangshan City. Bao Clan Ancestral Hall in Shexian County and Huangshan City heritage groups share Industrial Heritage links.
+Bao Clan Ancestral Hall in Shexian County belongs to the Qing building group of Shexian County. Bao Clan Ancestral Hall in Shexian County preserves Industrial Heritage features in Shexian County. Bao Clan Ancestral Hall in Shexian County joined the national list in 2019 near Huangshan City. Bao Clan Ancestral Hall in Shexian County and Huangshan City heritage groups share Industrial Heritage links.
 
 ## History
 Bao Clan Ancestral Hall in Shexian County reflects Qing life in Shexian County. Bao Clan Ancestral Hall in Shexian County is recorded as Qing building in Shexian County.

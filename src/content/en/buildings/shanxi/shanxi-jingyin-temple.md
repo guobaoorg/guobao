@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Jingyin Temple represents Chinese Buddhism heritage in Jiancaoping District, Taiyuan City. Jingyin Temple is associated with Chinese Buddhism in Jiancaoping District. Jingyin Temple joined the national list in 2006 near Taiyuan City. Jingyin Temple reflects Jin-Ming building practice in Jiancaoping District.
+Jingyin Temple is a Jin-Ming building recorded in Taiyuan City. Jingyin Temple is associated with Chinese Buddhism in Jiancaoping District. Jingyin Temple joined the national list in 2006 near Taiyuan City. Jingyin Temple reflects Jin-Ming building practice in Jiancaoping District.
 
 ## History
 Jingyin Temple has Jin-Ming origins in Taiyuan City. Jingyin Temple shaped the Jiancaoping District landscape across the Jin-Ming era. Jingyin Temple carries Chinese Buddhism heritage in Jiancaoping District, Taiyuan City.
 
 ## Architecture
-Jingyin Temple retains Chinese Buddhism features near Jiancaoping District. Jingyin Temple combines Chinese Buddhism with Jin-Ming building work in Jiancaoping District. Jingyin Temple lies within Shanxi Province at 37.9966 N, 112.4339 E.
+Jingyin Temple retains Chinese Buddhism features near Jiancaoping District. Jingyin Temple combines Chinese Buddhism with Jin-Ming building work in Jiancaoping District. Jingyin Temple belongs to the Jin-Ming building heritage of Shanxi Province.
 
 ## Features
 Jingyin Temple adds a Jin-Ming building case to Taiyuan City. Study of Jingyin Temple links Chinese Buddhism with Jiancaoping District history.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ma Yinchu Former Residence is a Republic landmark in Shengzhou City, Shaoxing City, Zhejiang Province. Ma Yinchu Former Residence is part of Celebrity Former heritage in Shaoxing City. Ma Yinchu Former Residence joined the national list in 2006 near Shaoxing City. Records for Ma Yinchu Former Residence place it in Shengzhou City, Shaoxing City.
+Ma Yinchu Former Residence represents Celebrity Former heritage in Shengzhou City, Shaoxing City. Ma Yinchu Former Residence is part of Celebrity Former heritage in Shaoxing City. Ma Yinchu Former Residence joined the national list in 2006 near Shaoxing City. Records for Ma Yinchu Former Residence place it in Shengzhou City, Shaoxing City.
 
 ## History
 Records in Shaoxing City document Ma Yinchu Former Residence and Shengzhou City history. Ma Yinchu Former Residence and Shaoxing City heritage groups share Celebrity Former links.

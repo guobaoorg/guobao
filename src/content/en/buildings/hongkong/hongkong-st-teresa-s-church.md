@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-St. Teresa's Church represents Medicine heritage in Jiulongcheng District, Jiulongcheng District. St. Teresa's Church is part of Medicine heritage in Jiulongcheng District. St. Teresa's Church is protected under the national register listing from 2010 near Jiulongcheng District. St. Teresa's Church lies within Hong Kong Special Administrative Region at 22.3321 N, 114.1864 E.
+St. Teresa's Church is a 1934 temple recorded in Jiulongcheng District. St. Teresa's Church is part of Medicine heritage in Jiulongcheng District. St. Teresa's Church is protected under the national register listing from 2010 near Jiulongcheng District. St. Teresa's Church belongs to the 1934 temple heritage of Hong Kong Special Administrative Region.
 
 ## History
 St. Teresa's Church in Jiulongcheng District spans the 1934 era. St. Teresa's Church grew alongside Jiulongcheng District and Jiulongcheng District. St. Teresa's Church and Jiulongcheng District heritage groups share Medicine links.

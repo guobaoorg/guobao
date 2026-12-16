@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shikong Temple Grottoes stands at 35.6621 N, 107.2228 E in Zhenyuan County, Qingyang City. Shikong Temple Grottoes is part of Stone Carving heritage in Qingyang City. Shikong Temple Grottoes joined the national list in 2013 near Qingyang City. Shikong Temple Grottoes reflects Song-Ming building practice in Zhenyuan County.
+Shikong Temple Grottoes belongs to the Song-Ming grotto group of Zhenyuan County. Shikong Temple Grottoes is part of Stone Carving heritage in Qingyang City. Shikong Temple Grottoes joined the national list in 2013 near Qingyang City. Shikong Temple Grottoes reflects Song-Ming building practice in Zhenyuan County.
 
 ## History
 Shikong Temple Grottoes reflects Song-Ming life in Zhenyuan County. Shikong Temple Grottoes grew alongside Qingyang City and Zhenyuan County. Records for Shikong Temple Grottoes place it in Zhenyuan County, Qingyang City.

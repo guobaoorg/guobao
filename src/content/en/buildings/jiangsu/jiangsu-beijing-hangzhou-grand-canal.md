@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Beijing-Hangzhou Grand Canal is located at 31.7815 N, 119.9435 E in Zhonglou District, Changzhou City, Jiangsu Province. Beijing-Hangzhou Grand Canal belongs to the Spring-Autumn building group of Zhonglou District. Beijing-Hangzhou Grand Canal joined the national list in 2006 near Changzhou City. Beijing-Hangzhou Grand Canal and Changzhou City heritage groups share Water Conservancy links.
+Beijing-Hangzhou Grand Canal is a Spring-Autumn building in Zhonglou District, Changzhou City, Jiangsu Province. Beijing-Hangzhou Grand Canal belongs to the Spring-Autumn building group of Zhonglou District. Beijing-Hangzhou Grand Canal joined the national list in 2006 near Changzhou City. Beijing-Hangzhou Grand Canal and Changzhou City heritage groups share Water Conservancy links.
 
 ## History
-Beijing-Hangzhou Grand Canal reflects Spring-Autumn life in Zhonglou District. Beijing-Hangzhou Grand Canal shaped the Zhonglou District landscape across the Spring-Autumn era.
+Beijing-Hangzhou Grand Canal reflects Spring-Autumn life in Zhonglou District. Beijing-Hangzhou Grand Canal shaped the Zhonglou District landscape across the Spring-Autumn era. Beijing-Hangzhou Grand Canal belongs to the Spring-Autumn building heritage of Jiangsu Province.
 
 ## Architecture
 Beijing-Hangzhou Grand Canal shows Spring-Autumn building features in Zhonglou District. Beijing-Hangzhou Grand Canal reflects Spring-Autumn craft in Changzhou City and Zhonglou District.

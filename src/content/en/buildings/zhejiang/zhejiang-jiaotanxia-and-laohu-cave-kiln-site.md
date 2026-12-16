@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiaotanxia and Laohu Cave Kiln Site is located at 30.1531 N, 120.2333 E in Xiaoshan District, Hangzhou City, Zhejiang Province. Jiaotanxia and Laohu Cave Kiln Site preserves Ceramics features in Xiaoshan District. Jiaotanxia and Laohu Cave Kiln Site joined the national list in 2006 near Hangzhou City. Jiaotanxia and Laohu Cave Kiln Site reflects Song-Yuan building practice in Xiaoshan District.
+Jiaotanxia and Laohu Cave Kiln Site is a Song-Yuan site in Xiaoshan District, Hangzhou City, Zhejiang Province. Jiaotanxia and Laohu Cave Kiln Site preserves Ceramics features in Xiaoshan District. Jiaotanxia and Laohu Cave Kiln Site joined the national list in 2006 near Hangzhou City. Jiaotanxia and Laohu Cave Kiln Site reflects Song-Yuan building practice in Xiaoshan District.
 
 ## History
 Archives in Hangzhou City link Jiaotanxia and Laohu Cave Kiln Site to Xiaoshan District. Jiaotanxia and Laohu Cave Kiln Site carries Ceramics heritage in Xiaoshan District, Hangzhou City.
 
 ## Architecture
-At 30.1531 N, 120.2333 E, Jiaotanxia and Laohu Cave Kiln Site shows site form. Jiaotanxia and Laohu Cave Kiln Site lies within Zhejiang Province at 30.1531 N, 120.2333 E.
+Jiaotanxia and Laohu Cave Kiln Site shows Song-Yuan site form in Xiaoshan District. Jiaotanxia and Laohu Cave Kiln Site belongs to the Song-Yuan site heritage of Zhejiang Province.
 
 ## Features
 Jiaotanxia and Laohu Cave Kiln Site gives Xiaoshan District a Song-Yuan reference within Hangzhou City.

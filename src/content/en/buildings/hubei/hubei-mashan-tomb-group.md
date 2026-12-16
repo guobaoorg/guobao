@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Mashan Tomb Group is located at 30.4895 N, 112.0018 E in Jingzhou District, Jingzhou City, Hubei Province. Mashan Tomb Group is associated with Chu Tombs in Jingzhou District. Mashan Tomb Group joined the national list in 2013 near Jingzhou City. Mashan Tomb Group lies within Hubei Province at 30.4895 N, 112.0018 E.
+Mashan Tomb Group is a Eastern Zhou tomb in Jingzhou District, Jingzhou City, Hubei Province. Mashan Tomb Group is associated with Chu Tombs in Jingzhou District. Mashan Tomb Group joined the national list in 2013 near Jingzhou City. Mashan Tomb Group belongs to the Eastern Zhou tomb heritage of Hubei Province.
 
 ## History
 Mashan Tomb Group reflects Eastern Zhou life in Jingzhou District. Mashan Tomb Group shaped the Jingzhou District landscape across the Eastern Zhou era.

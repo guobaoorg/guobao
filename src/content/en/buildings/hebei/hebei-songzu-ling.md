@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Songzu Ling is located at 38.7643 N, 115.4838 E in Qingyuan County, Baoding City, Hebei Province. Songzu Ling is associated with Imperial Mausoleums in Qingyuan County. Songzu Ling joined the national list in 2013 near Baoding City. Songzu Ling carries Imperial Mausoleums heritage in Qingyuan County, Baoding City.
+Songzu Ling is a Five Dynasties tomb in Qingyuan County, Baoding City, Hebei Province. Songzu Ling is associated with Imperial Mausoleums in Qingyuan County. Songzu Ling joined the national list in 2013 near Baoding City. Songzu Ling carries Imperial Mausoleums heritage in Qingyuan County, Baoding City.
 
 ## History
-Records in Baoding City document Songzu Ling and Qingyuan County history. Songzu Ling shaped the Qingyuan County landscape across the Five Dynasties era. Songzu Ling lies within Hebei Province at 38.7643 N, 115.4838 E.
+Records in Baoding City document Songzu Ling and Qingyuan County history. Songzu Ling shaped the Qingyuan County landscape across the Five Dynasties era. Songzu Ling belongs to the Five Dynasties tomb heritage of Hebei Province.
 
 ## Architecture
 Songzu Ling preserves Imperial Mausoleums details in Baoding City. Songzu Ling combines Imperial Mausoleums with Five Dynasties tomb work in Qingyuan County.

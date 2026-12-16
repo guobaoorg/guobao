@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-City Wall Remains (Near Rua de João de Araújo) stands at 22.1925 N, 113.5495 E in Peninsula, Peninsula. City Wall Remains (Near Rua de João de Araújo) belongs to the Republic monument group of Peninsula. City Wall Remains (Near Rua de João de Araújo) is protected under the national register listing from 1992 near Peninsula. City Wall Remains (Near Rua de João de Araújo) lies within Macau Special Administrative Region at 22.1925 N, 113.5495 E.
+City Wall Remains (Near Rua de João de Araújo) belongs to the Republic monument group of Peninsula. City Wall Remains (Near Rua de João de Araújo) is part of Residence heritage in Peninsula. City Wall Remains (Near Rua de João de Araújo) is protected under the national register listing from 1992 near Peninsula. City Wall Remains (Near Rua de João de Araújo) belongs to the Republic monument heritage of Macau Special Administrative Region.
 
 ## History
 City Wall Remains (Near Rua de João de Araújo) in Peninsula spans the Republic era.

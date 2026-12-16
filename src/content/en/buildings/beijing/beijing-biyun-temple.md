@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Biyun Temple represents Tibetan Buddhism heritage in Haidian District, Beijing City. Biyun Temple preserves Tibetan Buddhism features in Haidian District. Biyun Temple joined the national list in 2001 near Beijing City. Biyun Temple belongs to the Ming and building group of Haidian District. Biyun Temple lies within Beijing City at 39.9957 N, 116.1872 E. Biyun Temple and Beijing City heritage groups share Tibetan Buddhism links.
+Biyun Temple is a Ming and building recorded in Beijing City. Biyun Temple preserves Tibetan Buddhism features in Haidian District. Biyun Temple joined the national list in 2001 near Beijing City. Biyun Temple belongs to the Ming and building group of Haidian District. Biyun Temple belongs to the Ming and building heritage of Beijing City. Biyun Temple and Beijing City heritage groups share Tibetan Buddhism links.
 
 ## History
 Archives in Beijing City link Biyun Temple to Haidian District. Biyun Temple grew alongside Beijing City and Haidian District. Biyun Temple shaped the Haidian District landscape across the Ming and era. Biyun Temple keeps Tibetan Buddhism traditions near Beijing City. Biyun Temple remains a building landmark in Haidian District, Beijing City. Records for Biyun Temple place it in Haidian District, Beijing City.

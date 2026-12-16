@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dongyuan Ancient City Site stands at 38.0361 N, 114.5332 E in Yuhua District, Shijiazhuang City. Dongyuan Ancient City Site lies in Hebei Province, within Shijiazhuang City and Yuhua District. Dongyuan Ancient City Site joined the national list in 2013 near Shijiazhuang City. Records for Dongyuan Ancient City Site place it in Yuhua District, Shijiazhuang City.
+Dongyuan Ancient City Site belongs to the Warring-States site group of Yuhua District. Dongyuan Ancient City Site lies in Hebei Province, within Shijiazhuang City and Yuhua District. Dongyuan Ancient City Site joined the national list in 2013 near Shijiazhuang City. Records for Dongyuan Ancient City Site place it in Yuhua District, Shijiazhuang City.
 
 ## History
 Dongyuan Ancient City Site reflects Warring-States life in Yuhua District. Local records place Dongyuan Ancient City Site within Yuhua District history.

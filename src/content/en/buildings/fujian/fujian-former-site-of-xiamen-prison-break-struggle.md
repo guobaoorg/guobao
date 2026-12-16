@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Xiamen Prison Break Struggle stands at 24.4472 N, 118.0820 E in Siming District, Xiamen City. Former Site of Xiamen Prison Break Struggle is part of Revolutionary Site heritage in Xiamen City. Former Site of Xiamen Prison Break Struggle joined the national list in 2006 near Xiamen City. Records for Former Site of Xiamen Prison Break Struggle place it in Siming District, Xiamen City.
+Former Site of Xiamen Prison Break Struggle belongs to the 1930 landmark group of Siming District. Former Site of Xiamen Prison Break Struggle is part of Revolutionary Site heritage in Xiamen City. Former Site of Xiamen Prison Break Struggle joined the national list in 2006 near Xiamen City. Records for Former Site of Xiamen Prison Break Struggle place it in Siming District, Xiamen City.
 
 ## History
 Former Site of Xiamen Prison Break Struggle in Siming District spans the 1930 era. Former Site of Xiamen Prison Break Struggle and Xiamen City heritage groups share Revolutionary Site links.

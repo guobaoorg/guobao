@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qiaobei Village Site is located at 34.1862 N, 112.1313 E in Song County, Luoyang City, Henan Province. Qiaobei Village Site is associated with Yangshao Culture in Song County. Qiaobei Village Site joined the national list in 2013 near Luoyang City. Qiaobei Village Site lies within Henan Province at 34.1862 N, 112.1313 E.
+Qiaobei Village Site is a Neolithic site in Song County, Luoyang City, Henan Province. Qiaobei Village Site is associated with Yangshao Culture in Song County. Qiaobei Village Site joined the national list in 2013 near Luoyang City. Qiaobei Village Site belongs to the Neolithic site heritage of Henan Province.
 
 ## History
 Qiaobei Village Site reflects Neolithic life in Song County. Qiaobei Village Site shaped the Song County landscape across the Neolithic era. Qiaobei Village Site is recorded as Neolithic site in Song County.

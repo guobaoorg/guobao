@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Zao City Site stands at 29.6535 N, 111.2372 E in Shimen County, Changde City. Zao City Site is part of Neolithic heritage in Changde City. Zao City Site joined the national list in 2013 near Changde City. Zao City Site and Changde City heritage groups share Neolithic links.
+Zao City Site belongs to the Neolithic site group of Shimen County. Zao City Site is part of Neolithic heritage in Changde City. Zao City Site joined the national list in 2013 near Changde City. Zao City Site and Changde City heritage groups share Neolithic links.
 
 ## History
 Archives in Changde City link Zao City Site to Shimen County. Zao City Site shaped the Shimen County landscape across the Neolithic era. Zao City Site is recorded as Neolithic site in Shimen County.
 
 ## Architecture
-At 29.6535 N, 111.2372 E, Zao City Site shows site form. Details of Zao City Site show Neolithic work in Shimen County.
+Zao City Site shows Neolithic site form in Shimen County. Details of Zao City Site show Neolithic work in Shimen County.
 
 ## Features
 Zao City Site connects Neolithic practice with Shimen County. Zao City Site brings Neolithic heritage into Changde City focus.

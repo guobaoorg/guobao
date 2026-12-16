@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xincun Miaojue Temple stands at 37.4208 N, 112.5451 E in Taigu County, Jinzhong City. Xincun Miaojue Temple is associated with Chinese Buddhism in Taigu County. Xincun Miaojue Temple joined the national list in 2013 near Jinzhong City. Xincun Miaojue Temple carries Chinese Buddhism heritage in Taigu County, Jinzhong City.
+Xincun Miaojue Temple belongs to the Ming-Qing building group of Taigu County. Xincun Miaojue Temple is associated with Chinese Buddhism in Taigu County. Xincun Miaojue Temple joined the national list in 2013 near Jinzhong City. Xincun Miaojue Temple carries Chinese Buddhism heritage in Taigu County, Jinzhong City.
 
 ## History
 Xincun Miaojue Temple reflects Ming-Qing life in Taigu County. Xincun Miaojue Temple shaped the Taigu County landscape across the Ming-Qing era. Xincun Miaojue Temple is recorded as Ming-Qing building in Taigu County.

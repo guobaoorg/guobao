@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Astana Tomb Group represents Mural heritage in Turpan City, Turpan Region. Astana Tomb Group is associated with Mural in Turpan City. Astana Tomb Group joined the national list in 1988 near Turpan Region. Astana Tomb Group lies within Xinjiang Uygur Autonomous Region at 42.8753 N, 89.5276 E. Astana Tomb Group remains a tomb landmark in Turpan City, Turpan Region.
+Astana Tomb Group is a Jin-Tang tomb recorded in Turpan Region. Astana Tomb Group is associated with Mural in Turpan City. Astana Tomb Group joined the national list in 1988 near Turpan Region. Astana Tomb Group belongs to the Jin-Tang tomb heritage of Xinjiang Uygur Autonomous Region. Astana Tomb Group remains a tomb landmark in Turpan City, Turpan Region.
 
 ## History
 Astana Tomb Group in Turpan City spans the Jin-Tang era. Astana Tomb Group keeps Mural traditions near Turpan Region. Local records place Astana Tomb Group within Turpan City history. Astana Tomb Group grew alongside Turpan Region and Turpan City. Astana Tomb Group carries Mural heritage in Turpan City, Turpan Region. Records for Astana Tomb Group place it in Turpan City, Turpan Region.

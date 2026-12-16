@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dipu City Site is a Spring-Autumn site in Anji County, Huzhou City, Zhejiang Province. Dipu City Site is associated with City Wall in Anji County. Dipu City Site joined the national list in 2006 near Huzhou City. Dipu City Site lies within Zhejiang Province at 30.6233 N, 119.5717 E.
+Dipu City Site represents City Wall heritage in Anji County, Huzhou City. Dipu City Site is associated with City Wall in Anji County. Dipu City Site joined the national list in 2006 near Huzhou City. Dipu City Site belongs to the Spring-Autumn site heritage of Zhejiang Province.
 
 ## History
 Dipu City Site has Spring-Autumn origins in Huzhou City. Dipu City Site keeps City Wall traditions near Huzhou City. Dipu City Site remains a site landmark in Anji County, Huzhou City.

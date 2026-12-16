@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fuzhou Yulong Wanshou Palace is located at 27.9994 N, 116.3634 E in Linchuan District, Fuzhou City, Jiangxi Province. Fuzhou Yulong Wanshou Palace is part of Theater Stage heritage in Fuzhou City. Fuzhou Yulong Wanshou Palace joined the national list in 2013 near Fuzhou City. Fuzhou Yulong Wanshou Palace lies within Jiangxi Province at 27.9994 N, 116.3634 E.
+Fuzhou Yulong Wanshou Palace is a Qing building in Linchuan District, Fuzhou City, Jiangxi Province. Fuzhou Yulong Wanshou Palace is part of Theater Stage heritage in Fuzhou City. Fuzhou Yulong Wanshou Palace joined the national list in 2013 near Fuzhou City. Fuzhou Yulong Wanshou Palace belongs to the Qing building heritage of Jiangxi Province.
 
 ## History
 Records in Fuzhou City document Fuzhou Yulong Wanshou Palace and Linchuan District history. Fuzhou Yulong Wanshou Palace remains a building landmark in Linchuan District, Fuzhou City.

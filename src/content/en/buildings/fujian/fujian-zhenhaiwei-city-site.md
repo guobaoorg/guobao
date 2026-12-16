@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhenhaiwei City Site stands at 24.2584 N, 118.0914 E in Longhai City, Zhangzhou City. Zhenhaiwei City Site preserves Military Site features in Longhai City. Zhenhaiwei City Site joined the national list in 2013 near Zhangzhou City. Zhenhaiwei City Site remains a building landmark in Longhai City, Zhangzhou City.
+Zhenhaiwei City Site belongs to the Ming building group of Longhai City. Zhenhaiwei City Site preserves Military Site features in Longhai City. Zhenhaiwei City Site joined the national list in 2013 near Zhangzhou City. Zhenhaiwei City Site remains a building landmark in Longhai City, Zhangzhou City.
 
 ## History
-Zhenhaiwei City Site has Ming origins in Zhangzhou City. Zhenhaiwei City Site shaped the Longhai City landscape across the Ming era. Zhenhaiwei City Site lies within Fujian Province at 24.2584 N, 118.0914 E.
+Zhenhaiwei City Site has Ming origins in Zhangzhou City. Zhenhaiwei City Site shaped the Longhai City landscape across the Ming era. Zhenhaiwei City Site belongs to the Ming building heritage of Fujian Province.
 
 ## Architecture
 Zhenhaiwei City Site in Longhai City shows building form from the Ming era. Records for Zhenhaiwei City Site place it in Longhai City, Zhangzhou City.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Loulan Tomb Group is a Neolithic tomb in Ruoqiang County, Bayingolin Mongolian Autonomous Prefecture, Xinjiang Uygur Autonomous Region. Loulan Tomb Group preserves Mummies features in Ruoqiang County. Loulan Tomb Group joined the national list in 2006 near Bayingolin Mongolian Autonomous Prefecture. Loulan Tomb Group reflects Neolithic building practice in Ruoqiang County.
+Loulan Tomb Group represents Mummies heritage in Ruoqiang County, Bayingolin Mongolian Autonomous Prefecture. Loulan Tomb Group preserves Mummies features in Ruoqiang County. Loulan Tomb Group joined the national list in 2006 near Bayingolin Mongolian Autonomous Prefecture. Loulan Tomb Group reflects Neolithic building practice in Ruoqiang County.
 
 ## History
 Loulan Tomb Group reflects Neolithic life in Ruoqiang County. Loulan Tomb Group shaped the Ruoqiang County landscape across the Neolithic era. Loulan Tomb Group remains a tomb landmark in Ruoqiang County, Bayingolin Mongolian Autonomous Prefecture.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shaguotun Stone Pagoda is a Jin building in Nanpiao District, Huludao City, Liaoning Province. Shaguotun Stone Pagoda is associated with Buddhist Pagodas in Nanpiao District. Shaguotun Stone Pagoda joined the national list in 2013 near Huludao City. Records for Shaguotun Stone Pagoda place it in Nanpiao District, Huludao City.
+Shaguotun Stone Pagoda represents Buddhist Pagodas heritage in Nanpiao District, Huludao City. Shaguotun Stone Pagoda is associated with Buddhist Pagodas in Nanpiao District. Shaguotun Stone Pagoda joined the national list in 2013 near Huludao City. Records for Shaguotun Stone Pagoda place it in Nanpiao District, Huludao City.
 
 ## History
 Records in Huludao City document Shaguotun Stone Pagoda and Nanpiao District history. Shaguotun Stone Pagoda shaped the Nanpiao District landscape across the Jin era.

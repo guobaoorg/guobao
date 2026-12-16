@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Gujing Gongjiu Brewing Site represents Industrial Heritage heritage in Qiaocheng District, Bozhou City. Gujing Gongjiu Brewing Site lies in Anhui Province, within Bozhou City and Qiaocheng District. Gujing Gongjiu Brewing Site joined the national list in 2013 near Bozhou City. Gujing Gongjiu Brewing Site reflects Song-Qing building practice in Qiaocheng District.
+Gujing Gongjiu Brewing Site is a Song-Qing site recorded in Bozhou City. Gujing Gongjiu Brewing Site lies in Anhui Province, within Bozhou City and Qiaocheng District. Gujing Gongjiu Brewing Site joined the national list in 2013 near Bozhou City. Gujing Gongjiu Brewing Site reflects Song-Qing building practice in Qiaocheng District.
 
 ## History
 Gujing Gongjiu Brewing Site in Qiaocheng District spans the Song-Qing era. Local records place Gujing Gongjiu Brewing Site within Qiaocheng District history.

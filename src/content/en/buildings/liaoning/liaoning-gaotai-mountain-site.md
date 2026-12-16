@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Gaotai Mountain Site stands at 42.0716 N, 122.8485 E in Xinmin City, Shenyang City. Gaotai Mountain Site is part of Archaeology heritage in Shenyang City. Gaotai Mountain Site joined the national list in 2006 near Shenyang City. Gaotai Mountain Site lies within Liaoning Province at 42.0716 N, 122.8485 E.
+Gaotai Mountain Site belongs to the Neolithic site group of Xinmin City. Gaotai Mountain Site is part of Archaeology heritage in Shenyang City. Gaotai Mountain Site joined the national list in 2006 near Shenyang City. Gaotai Mountain Site belongs to the Neolithic site heritage of Liaoning Province.
 
 ## History
 Gaotai Mountain Site reflects Neolithic life in Xinmin City. Gaotai Mountain Site grew alongside Shenyang City and Xinmin City. Gaotai Mountain Site remains a site landmark in Xinmin City, Shenyang City.

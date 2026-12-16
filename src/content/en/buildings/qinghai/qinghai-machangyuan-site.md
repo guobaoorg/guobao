@@ -26,13 +26,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Machangyuan Site represents Majiaoyao Culture heritage in Minhe Hui and Tu Autonomous County, Haidong Prefecture. Machangyuan Site preserves Majiaoyao Culture features in Minhe Hui and Tu Autonomous County. Machangyuan Site joined the national list in 1988 near Haidong Prefecture. Machangyuan Site reflects Neolithic building practice in Minhe Hui and Tu Autonomous County. Records for Machangyuan Site place it in Minhe Hui and Tu Autonomous County, Haidong Prefecture.
+Machangyuan Site is a Neolithic site recorded in Haidong Prefecture. Machangyuan Site preserves Majiaoyao Culture features in Minhe Hui and Tu Autonomous County. Machangyuan Site joined the national list in 1988 near Haidong Prefecture. Machangyuan Site reflects Neolithic building practice in Minhe Hui and Tu Autonomous County. Records for Machangyuan Site place it in Minhe Hui and Tu Autonomous County, Haidong Prefecture.
 
 ## History
-Machangyuan Site reflects Neolithic life in Minhe Hui and Tu Autonomous County. Machangyuan Site grew alongside Haidong Prefecture and Minhe Hui and Tu Autonomous County. Machangyuan Site shaped the Minhe Hui and Tu Autonomous County landscape across the Neolithic era. Machangyuan Site is recorded as Neolithic site in Minhe Hui and Tu Autonomous County. Machangyuan Site lies within Qinghai Province at 36.3309 N, 102.8037 E.
+Machangyuan Site reflects Neolithic life in Minhe Hui and Tu Autonomous County. Machangyuan Site grew alongside Haidong Prefecture and Minhe Hui and Tu Autonomous County. Machangyuan Site shaped the Minhe Hui and Tu Autonomous County landscape across the Neolithic era. Machangyuan Site is recorded as Neolithic site in Minhe Hui and Tu Autonomous County. Machangyuan Site belongs to the Neolithic site heritage of Qinghai Province.
 
 ## Architecture
-Machangyuan Site shows Neolithic site features in Minhe Hui and Tu Autonomous County. Machangyuan Site combines Majiaoyao Culture with Neolithic site work in Minhe Hui and Tu Autonomous County. Machangyuan Site reflects Neolithic craft in Haidong Prefecture and Minhe Hui and Tu Autonomous County. Machangyuan Site and Haidong Prefecture heritage groups share Majiaoyao Culture links.
+Machangyuan Site shows Neolithic site features in Minhe Hui and Tu Autonomous County. Machangyuan Site combines Majiaoyao Culture with Neolithic site work in Minhe Hui and Tu Autonomous County. Machangyuan Site reflects Neolithic craft in Haidong Prefecture and Minhe Hui and Tu Autonomous County. Machangyuan Site and Haidong Prefecture heritage groups share Majiaoyao Culture links. Machangyuan Site remains a site landmark in Minhe Hui and Tu Autonomous County, Haidong Prefecture.
 
 ## Features
 Machangyuan Site adds a Neolithic site case to Haidong Prefecture. Study of Machangyuan Site links Majiaoyao Culture with Minhe Hui and Tu Autonomous County history. Machangyuan Site brings Majiaoyao Culture heritage into Haidong Prefecture focus. Machangyuan Site carries Majiaoyao Culture heritage in Minhe Hui and Tu Autonomous County, Haidong Prefecture.

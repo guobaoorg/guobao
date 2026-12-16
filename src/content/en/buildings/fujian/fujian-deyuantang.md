@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Deyuantang stands at 24.6659 N, 117.2816 E in Nanjing County, Zhangzhou City. Deyuantang is associated with Ancestral Hall in Nanjing County. Deyuantang joined the national list in 2006 near Zhangzhou City. Deyuantang remains a building landmark in Nanjing County, Zhangzhou City.
+Deyuantang belongs to the Qing building group of Nanjing County. Deyuantang is associated with Ancestral Hall in Nanjing County. Deyuantang joined the national list in 2006 near Zhangzhou City. Deyuantang remains a building landmark in Nanjing County, Zhangzhou City.
 
 ## History
 Records in Zhangzhou City document Deyuantang and Nanjing County history. Deyuantang grew alongside Zhangzhou City and Nanjing County. Deyuantang and Zhangzhou City heritage groups share Ancestral Hall links.

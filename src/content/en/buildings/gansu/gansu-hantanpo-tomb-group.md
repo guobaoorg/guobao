@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Hantanpo Tomb Group is a Han-Jin tomb in Liangzhou District, Wuwei City, Gansu Province. Hantanpo Tomb Group is part of Mural heritage in Wuwei City. Hantanpo Tomb Group joined the national list in 2013 near Wuwei City. Hantanpo Tomb Group remains a tomb landmark in Liangzhou District, Wuwei City.
+Hantanpo Tomb Group represents Mural heritage in Liangzhou District, Wuwei City. Hantanpo Tomb Group is part of Mural heritage in Wuwei City. Hantanpo Tomb Group joined the national list in 2013 near Wuwei City. Hantanpo Tomb Group remains a tomb landmark in Liangzhou District, Wuwei City.
 
 ## History
 Records in Wuwei City document Hantanpo Tomb Group and Liangzhou District history. Hantanpo Tomb Group grew alongside Wuwei City and Liangzhou District. Hantanpo Tomb Group and Wuwei City heritage groups share Mural links.
 
 ## Architecture
-At 37.8202 N, 102.7279 E, Hantanpo Tomb Group shows tomb form. Hantanpo Tomb Group reflects Han-Jin craft in Wuwei City and Liangzhou District.
+Hantanpo Tomb Group shows Han-Jin tomb form in Liangzhou District. Hantanpo Tomb Group reflects Han-Jin craft in Wuwei City and Liangzhou District.
 
 ## Features
 Hantanpo Tomb Group stands as a Han-Jin tomb in Wuwei City. Protecting Hantanpo Tomb Group shapes Liangzhou District and Wuwei City.

@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Yinshan Homo sapiens Site represents Human Origins heritage in Chaohu City, Hefei City. Yinshan Homo sapiens Site is part of Human Origins heritage in Hefei City. Yinshan Homo sapiens Site joined the national list in 2013 near Hefei City. Yinshan Homo sapiens Site reflects Paleolithic building practice in Chaohu City.
+Yinshan Homo sapiens Site is a Paleolithic site recorded in Hefei City. Yinshan Homo sapiens Site is part of Human Origins heritage in Hefei City. Yinshan Homo sapiens Site joined the national list in 2013 near Hefei City. Yinshan Homo sapiens Site reflects Paleolithic building practice in Chaohu City.
 
 ## History
-Yinshan Homo sapiens Site in Chaohu City spans the Paleolithic era. Yinshan Homo sapiens Site shaped the Chaohu City landscape across the Paleolithic era. Yinshan Homo sapiens Site lies within Anhui Province at 31.6008 N, 117.8565 E.
+Yinshan Homo sapiens Site in Chaohu City spans the Paleolithic era. Yinshan Homo sapiens Site shaped the Chaohu City landscape across the Paleolithic era. Yinshan Homo sapiens Site belongs to the Paleolithic site heritage of Anhui Province.
 
 ## Architecture
-At 31.6008 N, 117.8565 E, Yinshan Homo sapiens Site shows site form. Yinshan Homo sapiens Site sits in Chaohu City with Human Origins features.
+Yinshan Homo sapiens Site shows Paleolithic site form in Chaohu City. Yinshan Homo sapiens Site sits in Chaohu City with Human Origins features.
 
 ## Features
 Yinshan Homo sapiens Site gives Chaohu City a Paleolithic reference within Hefei City.

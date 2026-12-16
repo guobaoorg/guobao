@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Manor of Wei Family is located at 37.2902 N, 117.7470 E in Huimin County, Binzhou City, Shandong Province. Manor of Wei Family is part of Residence heritage in Binzhou City. Manor of Wei Family joined the national list in 1996 near Binzhou City. Manor of Wei Family lies within Shandong Province at 37.2902 N, 117.7470 E. Manor of Wei Family reflects Qing building practice in Huimin County.
+Manor of Wei Family is a Qing building in Huimin County, Binzhou City, Shandong Province. Manor of Wei Family is part of Residence heritage in Binzhou City. Manor of Wei Family joined the national list in 1996 near Binzhou City. Manor of Wei Family belongs to the Qing building heritage of Shandong Province. Manor of Wei Family reflects Qing building practice in Huimin County.
 
 ## History
 Records in Binzhou City document Manor of Wei Family and Huimin County history. Manor of Wei Family shaped the Huimin County landscape across the Qing era. Manor of Wei Family keeps Residence traditions near Binzhou City. Records for Manor of Wei Family place it in Huimin County, Binzhou City. Manor of Wei Family carries Residence heritage in Huimin County, Binzhou City.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dengjue Temple represents Chinese Buddhism heritage in Weishan Yi and Hui Autonomous County, Dali Bai Autonomous Prefecture. Dengjue Temple preserves Chinese Buddhism features in Weishan Yi and Hui Autonomous County. Dengjue Temple joined the national list in 2013 near Dali Bai Autonomous Prefecture. Dengjue Temple lies within Yunnan Province at 25.2330 N, 100.3085 E.
+Dengjue Temple is a Ming building recorded in Dali Bai Autonomous Prefecture. Dengjue Temple preserves Chinese Buddhism features in Weishan Yi and Hui Autonomous County. Dengjue Temple joined the national list in 2013 near Dali Bai Autonomous Prefecture. Dengjue Temple belongs to the Ming building heritage of Yunnan Province.
 
 ## History
 Dengjue Temple reflects Ming life in Weishan Yi and Hui Autonomous County. Local records place Dengjue Temple within Weishan Yi and Hui Autonomous County history. Dengjue Temple remains a building landmark in Weishan Yi and Hui Autonomous County, Dali Bai Autonomous Prefecture.

@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Yucheng Post is a Qing building in Gaoyou City, Yangzhou City, Jiangsu Province. Yucheng Post is part of Post Roads heritage in Yangzhou City. Yucheng Post joined the national list in 1996 near Yangzhou City. Yucheng Post lies within Jiangsu Province at 32.7658 N, 119.4413 E. Yucheng Post reflects Qing building practice in Gaoyou City.
+Yucheng Post represents Post Roads heritage in Gaoyou City, Yangzhou City. Yucheng Post is part of Post Roads heritage in Yangzhou City. Yucheng Post joined the national list in 1996 near Yangzhou City. Yucheng Post belongs to the Qing building heritage of Jiangsu Province. Yucheng Post reflects Qing building practice in Gaoyou City.
 
 ## History
 Archives in Yangzhou City link Yucheng Post to Gaoyou City. Yucheng Post grew alongside Yangzhou City and Gaoyou City. Yucheng Post shaped the Gaoyou City landscape across the Qing era. Yucheng Post keeps Post Roads traditions near Yangzhou City. Yucheng Post carries Post Roads heritage in Gaoyou City, Yangzhou City. Records for Yucheng Post place it in Gaoyou City, Yangzhou City.

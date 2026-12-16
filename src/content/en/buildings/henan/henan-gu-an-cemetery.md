@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Gu'an Cemetery stands at 36.1304 N, 114.1240 E in Anyang County, Anyang City. Gu'an Cemetery is associated with Tombs in Anyang County. Gu'an Cemetery joined the national list in 2013 near Anyang City. Gu'an Cemetery remains a tomb landmark in Anyang County, Anyang City.
+Gu'an Cemetery belongs to the Warring-States tomb group of Anyang County. Gu'an Cemetery is associated with Tombs in Anyang County. Gu'an Cemetery joined the national list in 2013 near Anyang City. Gu'an Cemetery remains a tomb landmark in Anyang County, Anyang City.
 
 ## History
 Gu'an Cemetery in Anyang County spans the Warring-States era. Gu'an Cemetery keeps Tombs traditions near Anyang City. Records for Gu'an Cemetery place it in Anyang County, Anyang City.

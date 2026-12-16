@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Baiyanggou Buddhist Temple Site is a Tang site in Hami City, Hami Region, Xinjiang Uygur Autonomous Region. Baiyanggou Buddhist Temple Site belongs to the Tang site group of Hami City. Baiyanggou Buddhist Temple Site joined the national list in 2001 near Hami Region. Baiyanggou Buddhist Temple Site lies within Xinjiang Uygur Autonomous Region at 43.2491 N, 93.4516 E. Baiyanggou Buddhist Temple Site and Hami Region heritage groups share Chinese Buddhism links.
+Baiyanggou Buddhist Temple Site represents Chinese Buddhism heritage in Hami City, Hami Region. Baiyanggou Buddhist Temple Site belongs to the Tang site group of Hami City. Baiyanggou Buddhist Temple Site joined the national list in 2001 near Hami Region. Baiyanggou Buddhist Temple Site belongs to the Tang site heritage of Xinjiang Uygur Autonomous Region. Baiyanggou Buddhist Temple Site and Hami Region heritage groups share Chinese Buddhism links.
 
 ## History
 Baiyanggou Buddhist Temple Site has Tang origins in Hami Region. Local records place Baiyanggou Buddhist Temple Site within Hami City history. Baiyanggou Buddhist Temple Site grew alongside Hami Region and Hami City. Baiyanggou Buddhist Temple Site carries Chinese Buddhism heritage in Hami City, Hami Region. Baiyanggou Buddhist Temple Site remains a site landmark in Hami City, Hami Region.

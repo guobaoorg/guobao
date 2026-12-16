@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yushan Ancient Tea Plantation stands at 29.2082 N, 120.6748 E in Pan'an County, Jinhua City. Yushan Ancient Tea Plantation lies in Zhejiang Province, within Jinhua City and Pan'an County. Yushan Ancient Tea Plantation joined the national list in 2006 near Jinhua City. Yushan Ancient Tea Plantation remains a building landmark in Pan'an County, Jinhua City.
+Yushan Ancient Tea Plantation belongs to the Qing building group of Pan'an County. Yushan Ancient Tea Plantation lies in Zhejiang Province, within Jinhua City and Pan'an County. Yushan Ancient Tea Plantation joined the national list in 2006 near Jinhua City. Yushan Ancient Tea Plantation remains a building landmark in Pan'an County, Jinhua City.
 
 ## History
 Yushan Ancient Tea Plantation in Pan'an County spans the Qing era. Local records place Yushan Ancient Tea Plantation within Pan'an County history.

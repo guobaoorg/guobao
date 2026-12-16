@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Huotong Irrigation Project represents Water Conservancy heritage in Jiaocheng District, Ningde City. Huotong Irrigation Project is part of Water Conservancy heritage in Ningde City. Huotong Irrigation Project joined the national list in 2019 near Ningde City. Huotong Irrigation Project lies within Fujian Province at 26.8540 N, 119.4155 E.
+Huotong Irrigation Project is a Sui-PRC heritage site recorded in Ningde City. Huotong Irrigation Project is part of Water Conservancy heritage in Ningde City. Huotong Irrigation Project joined the national list in 2019 near Ningde City. Huotong Irrigation Project belongs to the Sui-PRC heritage site heritage of Fujian Province.
 
 ## History
 Records in Ningde City document Huotong Irrigation Project and Jiaocheng District history. Huotong Irrigation Project shaped the Jiaocheng District landscape across the Sui-PRC era.
 
 ## Architecture
-At 26.8540 N, 119.4155 E, Huotong Irrigation Project shows heritage site form. Huotong Irrigation Project combines Water Conservancy with Sui-PRC heritage site work in Jiaocheng District.
+Huotong Irrigation Project shows Sui-PRC heritage site form in Jiaocheng District. Huotong Irrigation Project combines Water Conservancy with Sui-PRC heritage site work in Jiaocheng District.
 
 ## Features
 Huotong Irrigation Project gives Jiaocheng District a Sui-PRC reference within Ningde City. Study of Huotong Irrigation Project links Water Conservancy with Jiaocheng District history.

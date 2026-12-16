@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Hengshui Anji Bridge is located at 37.7258 N, 115.6983 E in Taocheng District, Hengshui City, Hebei Province. Hengshui Anji Bridge is associated with Bridge in Taocheng District. Hengshui Anji Bridge joined the national list in 2013 near Hengshui City. Hengshui Anji Bridge lies within Hebei Province at 37.7258 N, 115.6983 E.
+Hengshui Anji Bridge is a Qing building in Taocheng District, Hengshui City, Hebei Province. Hengshui Anji Bridge is associated with Bridge in Taocheng District. Hengshui Anji Bridge joined the national list in 2013 near Hengshui City. Hengshui Anji Bridge belongs to the Qing building heritage of Hebei Province.
 
 ## History
 Records in Hengshui City document Hengshui Anji Bridge and Taocheng District history. Hengshui Anji Bridge grew alongside Hengshui City and Taocheng District. Hengshui Anji Bridge carries Bridge heritage in Taocheng District, Hengshui City.

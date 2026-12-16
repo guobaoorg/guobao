@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qianwanhu Tangwang Temple stands at 36.1503 N, 112.8852 E in Changzi County, Changzhi City. Qianwanhu Tangwang Temple belongs to the Yuan building group of Changzi County. Qianwanhu Tangwang Temple joined the national list in 2013 near Changzhi City. Qianwanhu Tangwang Temple carries Wooden Structure heritage in Changzi County, Changzhi City.
+Qianwanhu Tangwang Temple belongs to the Yuan building group of Changzi County. Qianwanhu Tangwang Temple is part of Wooden Structure heritage in Changzhi City. Qianwanhu Tangwang Temple joined the national list in 2013 near Changzhi City. Qianwanhu Tangwang Temple carries Wooden Structure heritage in Changzi County, Changzhi City.
 
 ## History
 Qianwanhu Tangwang Temple reflects Yuan life in Changzi County. Qianwanhu Tangwang Temple grew alongside Changzhi City and Changzi County. Qianwanhu Tangwang Temple reflects Yuan building practice in Changzi County.

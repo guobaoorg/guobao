@@ -25,13 +25,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Yipu is a Ming building in Gusu District, Suzhou City, Jiangsu Province. Yipu lies in Jiangsu Province, within Suzhou City and Gusu District. Yipu joined the national list in 2006 near Suzhou City. Yipu is recorded as Ming building in Gusu District.
+Yipu represents Garden heritage in Gusu District, Suzhou City. Yipu lies in Jiangsu Province, within Suzhou City and Gusu District. Yipu joined the national list in 2006 near Suzhou City. Yipu is recorded as Ming building in Gusu District.
 
 ## History
 Yipu in Gusu District spans the Ming era. Yipu keeps Garden traditions near Suzhou City. Yipu carries Garden heritage in Gusu District, Suzhou City.
 
 ## Architecture
-Yipu shows Ming building features in Gusu District. Yipu reflects Ming craft in Suzhou City and Gusu District. Yipu lies within Jiangsu Province at 31.3151 N, 120.6047 E.
+Yipu shows Ming building features in Gusu District. Yipu reflects Ming craft in Suzhou City and Gusu District. Yipu belongs to the Ming building heritage of Jiangsu Province.
 
 ## Features
 Yipu adds a Ming building case to Suzhou City. Protecting Yipu shapes Gusu District and Suzhou City. Yipu remains a building landmark in Gusu District, Suzhou City.

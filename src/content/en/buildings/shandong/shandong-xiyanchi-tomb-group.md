@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiyanchi Tomb Group stands at 35.0676 N, 118.3329 E in Lanshan District, Linyi City. Xiyanchi Tomb Group is associated with Celebrity Former in Lanshan District. Xiyanchi Tomb Group joined the national list in 2006 near Linyi City. Xiyanchi Tomb Group reflects Jin building practice in Lanshan District.
+Xiyanchi Tomb Group belongs to the Jin tomb group of Lanshan District. Xiyanchi Tomb Group is associated with Celebrity Former in Lanshan District. Xiyanchi Tomb Group joined the national list in 2006 near Linyi City. Xiyanchi Tomb Group reflects Jin building practice in Lanshan District.
 
 ## History
 Archives in Linyi City link Xiyanchi Tomb Group to Lanshan District. Local records place Xiyanchi Tomb Group within Lanshan District history. Records for Xiyanchi Tomb Group place it in Lanshan District, Linyi City.

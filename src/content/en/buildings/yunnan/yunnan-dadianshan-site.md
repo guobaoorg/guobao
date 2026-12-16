@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dadianshan Site represents Ethnic Minorities heritage in Changning County, Baoshan City. Dadianshan Site is associated with Ethnic Minorities in Changning County. Dadianshan Site joined the national list in 2019 near Baoshan City. Dadianshan Site and Baoshan City heritage groups share Ethnic Minorities links.
+Dadianshan Site is a Spring-Autumn site recorded in Baoshan City. Dadianshan Site is associated with Ethnic Minorities in Changning County. Dadianshan Site joined the national list in 2019 near Baoshan City. Dadianshan Site and Baoshan City heritage groups share Ethnic Minorities links.
 
 ## History
 Dadianshan Site in Changning County spans the Spring-Autumn era. Dadianshan Site grew alongside Baoshan City and Changning County. Dadianshan Site remains a site landmark in Changning County, Baoshan City.

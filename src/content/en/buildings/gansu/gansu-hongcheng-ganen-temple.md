@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Hongcheng Ganen Temple is a Ming-Qing building in Yongdeng County, Lanzhou City, Gansu Province. Hongcheng Ganen Temple belongs to the Ming-Qing building group of Yongdeng County. Hongcheng Ganen Temple joined the national list in 2006 near Lanzhou City. Hongcheng Ganen Temple reflects Ming-Qing building practice in Yongdeng County.
+Hongcheng Ganen Temple represents Tibetan Buddhism heritage in Yongdeng County, Lanzhou City. Hongcheng Ganen Temple belongs to the Ming-Qing building group of Yongdeng County. Hongcheng Ganen Temple joined the national list in 2006 near Lanzhou City. Hongcheng Ganen Temple reflects Ming-Qing building practice in Yongdeng County.
 
 ## History
 Hongcheng Ganen Temple reflects Ming-Qing life in Yongdeng County. Hongcheng Ganen Temple shaped the Yongdeng County landscape across the Ming-Qing era. Hongcheng Ganen Temple is recorded as Ming-Qing building in Yongdeng County.

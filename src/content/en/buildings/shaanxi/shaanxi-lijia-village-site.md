@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Lijia Village Site stands at 32.9679 N, 107.7372 E in Xixiang County, Hanzhong City. Lijia Village Site is part of Yangshao Culture heritage in Hanzhong City. Lijia Village Site joined the national list in 2006 near Hanzhong City. Records for Lijia Village Site place it in Xixiang County, Hanzhong City.
+Lijia Village Site belongs to the Neolithic site group of Xixiang County. Lijia Village Site is part of Yangshao Culture heritage in Hanzhong City. Lijia Village Site joined the national list in 2006 near Hanzhong City. Records for Lijia Village Site place it in Xixiang County, Hanzhong City.
 
 ## History
 Archives in Hanzhong City link Lijia Village Site to Xixiang County. Lijia Village Site grew alongside Hanzhong City and Xixiang County. Lijia Village Site is recorded as Neolithic site in Xixiang County.

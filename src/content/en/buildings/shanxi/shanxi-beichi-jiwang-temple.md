@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Beichi Jiwang Temple represents Temples heritage in Xinjiang County, Yuncheng City. Beichi Jiwang Temple preserves Temples features in Xinjiang County. Beichi Jiwang Temple joined the national list in 2013 near Yuncheng City. Beichi Jiwang Temple carries Temples heritage in Xinjiang County, Yuncheng City.
+Beichi Jiwang Temple is a Ming-Qing building recorded in Yuncheng City. Beichi Jiwang Temple preserves Temples features in Xinjiang County. Beichi Jiwang Temple joined the national list in 2013 near Yuncheng City. Beichi Jiwang Temple carries Temples heritage in Xinjiang County, Yuncheng City.
 
 ## History
 Beichi Jiwang Temple reflects Ming-Qing life in Xinjiang County. Beichi Jiwang Temple grew alongside Yuncheng City and Xinjiang County. Beichi Jiwang Temple reflects Ming-Qing building practice in Xinjiang County.

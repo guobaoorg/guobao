@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Baoben Temple Pagoda stands at 34.3337 N, 108.1060 E in Wugong County, Xianyang City. Baoben Temple Pagoda preserves Pavilion Style features in Wugong County. Baoben Temple Pagoda joined the national list in 2013 near Xianyang City. Baoben Temple Pagoda remains a building landmark in Wugong County, Xianyang City.
+Baoben Temple Pagoda belongs to the Song building group of Wugong County. Baoben Temple Pagoda preserves Pavilion Style features in Wugong County. Baoben Temple Pagoda joined the national list in 2013 near Xianyang City. Baoben Temple Pagoda remains a building landmark in Wugong County, Xianyang City.
 
 ## History
 Baoben Temple Pagoda reflects Song life in Wugong County. Baoben Temple Pagoda grew alongside Xianyang City and Wugong County. Baoben Temple Pagoda and Xianyang City heritage groups share Pavilion Style links.

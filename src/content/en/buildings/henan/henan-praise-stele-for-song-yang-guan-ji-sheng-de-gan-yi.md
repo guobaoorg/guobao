@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Praise Stele for Song Yang Guan Ji Sheng De Gan Ying is located at 34.4815 N, 113.0274 E in Dengfeng City, Zhengzhou City, Henan Province. Praise Stele for Song Yang Guan Ji Sheng De Gan Ying is part of Stele Inscription heritage in Zhengzhou City. Praise Stele for Song Yang Guan Ji Sheng De Gan Ying joined the national list in 2001 near Zhengzhou City. Praise Stele for Song Yang Guan Ji Sheng De Gan Ying lies within Henan Province at 34.4815 N, 113.0274 E.
+Praise Stele for Song Yang Guan Ji Sheng De Gan Ying is a Tang grotto in Dengfeng City, Zhengzhou City, Henan Province. Praise Stele for Song Yang Guan Ji Sheng De Gan Ying is part of Stele Inscription heritage in Zhengzhou City. Praise Stele for Song Yang Guan Ji Sheng De Gan Ying joined the national list in 2001 near Zhengzhou City. Praise Stele for Song Yang Guan Ji Sheng De Gan Ying belongs to the Tang grotto heritage of Henan Province.
 
 ## History
 Records in Zhengzhou City document Praise Stele for Song Yang Guan Ji Sheng De Gan Ying and Dengfeng City history. Praise Stele for Song Yang Guan Ji Sheng De Gan Ying keeps Stele Inscription traditions near Zhengzhou City. Praise Stele for Song Yang Guan Ji Sheng De Gan Ying is recorded as Tang grotto in Dengfeng City.

@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Qingfan Temple Pagoda represents Dense-eave Style heritage in Xingping City, Xianyang City. Qingfan Temple Pagoda is part of Dense-eave Style heritage in Xianyang City. Qingfan Temple Pagoda joined the national list in 2013 near Xianyang City. Qingfan Temple Pagoda carries Dense-eave Style heritage in Xingping City, Xianyang City.
+Qingfan Temple Pagoda is a Tang building recorded in Xianyang City. Qingfan Temple Pagoda is part of Dense-eave Style heritage in Xianyang City. Qingfan Temple Pagoda joined the national list in 2013 near Xianyang City. Qingfan Temple Pagoda carries Dense-eave Style heritage in Xingping City, Xianyang City.
 
 ## History
-Archives in Xianyang City link Qingfan Temple Pagoda to Xingping City. Qingfan Temple Pagoda keeps Dense-eave Style traditions near Xianyang City. Qingfan Temple Pagoda lies within Shaanxi Province at 34.3046 N, 108.4822 E.
+Archives in Xianyang City link Qingfan Temple Pagoda to Xingping City. Qingfan Temple Pagoda keeps Dense-eave Style traditions near Xianyang City. Qingfan Temple Pagoda belongs to the Tang building heritage of Shaanxi Province.
 
 ## Architecture
 Qingfan Temple Pagoda retains Dense-eave Style features near Xingping City. Details of Qingfan Temple Pagoda show Dense-eave Style work in Xingping City.

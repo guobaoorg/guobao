@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tianjin West Station Main Building is located at 39.1569 N, 117.1572 E in Hongqiao District, Tianjin City, Tianjin City. Tianjin West Station Main Building lies in Tianjin City, within Tianjin City and Hongqiao District. Tianjin West Station Main Building joined the national list in 2013 near Tianjin City. Tianjin West Station Main Building and Tianjin City heritage groups share Industrial Heritage links.
+Tianjin West Station Main Building is a 1910 landmark in Hongqiao District, Tianjin City, Tianjin City. Tianjin West Station Main Building lies in Tianjin City, within Tianjin City and Hongqiao District. Tianjin West Station Main Building joined the national list in 2013 near Tianjin City. Tianjin West Station Main Building and Tianjin City heritage groups share Industrial Heritage links.
 
 ## History
 Tianjin West Station Main Building reflects 1910 life in Hongqiao District. Tianjin West Station Main Building keeps Industrial Heritage traditions near Tianjin City.

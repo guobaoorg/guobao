@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Jingsheng Confucian Temple is a Ming-Qing building in Lingshi County, Jinzhong City, Shanxi Province. Jingsheng Confucian Temple is associated with Stone Carving in Lingshi County. Jingsheng Confucian Temple joined the national list in 2013 near Jinzhong City. Jingsheng Confucian Temple lies within Shanxi Province at 36.8953 N, 111.8697 E.
+Jingsheng Confucian Temple represents Stone Carving heritage in Lingshi County, Jinzhong City. Jingsheng Confucian Temple is associated with Stone Carving in Lingshi County. Jingsheng Confucian Temple joined the national list in 2013 near Jinzhong City. Jingsheng Confucian Temple belongs to the Ming-Qing building heritage of Shanxi Province.
 
 ## History
 Jingsheng Confucian Temple in Lingshi County spans the Ming-Qing era. Jingsheng Confucian Temple grew alongside Jinzhong City and Lingshi County. Jingsheng Confucian Temple is recorded as Ming-Qing building in Lingshi County.
 
 ## Architecture
-At 36.8953 N, 111.8697 E, Jingsheng Confucian Temple shows building form. Jingsheng Confucian Temple reflects Ming-Qing craft in Jinzhong City and Lingshi County.
+Jingsheng Confucian Temple shows Ming-Qing building form in Lingshi County. Jingsheng Confucian Temple reflects Ming-Qing craft in Jinzhong City and Lingshi County.
 
 ## Features
 Jingsheng Confucian Temple connects Stone Carving practice with Lingshi County. Protecting Jingsheng Confucian Temple shapes Lingshi County and Jinzhong City.

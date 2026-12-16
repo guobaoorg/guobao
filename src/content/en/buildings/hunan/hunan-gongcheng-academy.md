@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Gongcheng Academy stands at 26.3181 N, 109.6271 E in Tongdao Dong Autonomous County, Huaihua City. Gongcheng Academy is associated with Red Tourism in Tongdao Dong Autonomous County. Gongcheng Academy joined the national list in 2013 near Huaihua City. Gongcheng Academy reflects Qing building practice in Tongdao Dong Autonomous County.
+Gongcheng Academy belongs to the Qing building group of Tongdao Dong Autonomous County. Gongcheng Academy is associated with Red Tourism in Tongdao Dong Autonomous County. Gongcheng Academy joined the national list in 2013 near Huaihua City. Gongcheng Academy reflects Qing building practice in Tongdao Dong Autonomous County.
 
 ## History
-Records in Huaihua City document Gongcheng Academy and Tongdao Dong Autonomous County history. Gongcheng Academy lies within Hunan Province at 26.3181 N, 109.6271 E.
+Records in Huaihua City document Gongcheng Academy and Tongdao Dong Autonomous County history. Gongcheng Academy belongs to the Qing building heritage of Hunan Province.
 
 ## Architecture
-Gongcheng Academy shows Qing building features in Tongdao Dong Autonomous County. Details of Gongcheng Academy show Red Tourism work in Tongdao Dong Autonomous County.
+Gongcheng Academy shows Qing building features in Tongdao Dong Autonomous County. Details of Gongcheng Academy show Red Tourism work in Tongdao Dong Autonomous County. Records for Gongcheng Academy place it in Tongdao Dong Autonomous County, Huaihua City.
 
 ## Features
 Gongcheng Academy stands as a Qing building in Huaihua City. Protecting Gongcheng Academy shapes Tongdao Dong Autonomous County and Huaihua City.

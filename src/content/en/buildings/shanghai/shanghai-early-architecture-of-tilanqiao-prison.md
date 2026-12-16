@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Early Architecture of Tilanqiao Prison represents Colonial Architecture heritage in Hongkou District, Shanghai City. Early Architecture of Tilanqiao Prison is associated with Colonial Architecture in Hongkou District. Early Architecture of Tilanqiao Prison joined the national list in 2013 near Shanghai City. Early Architecture of Tilanqiao Prison lies within Shanghai City at 31.2592 N, 121.5061 E.
+Early Architecture of Tilanqiao Prison is a 1903 landmark recorded in Shanghai City. Early Architecture of Tilanqiao Prison is associated with Colonial Architecture in Hongkou District. Early Architecture of Tilanqiao Prison joined the national list in 2013 near Shanghai City. Early Architecture of Tilanqiao Prison belongs to the 1903 landmark heritage of Shanghai City.
 
 ## History
 Archives in Shanghai City link Early Architecture of Tilanqiao Prison to Hongkou District. Early Architecture of Tilanqiao Prison remains a landmark landmark in Hongkou District, Shanghai City.

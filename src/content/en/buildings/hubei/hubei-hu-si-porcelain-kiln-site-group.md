@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Hu Si Porcelain Kiln Site Group stands at 30.0070 N, 114.4682 E in Jiangxia District, Wuhan City. Hu Si Porcelain Kiln Site Group is part of Ceramics heritage in Wuhan City. Hu Si Porcelain Kiln Site Group joined the national list in 2001 near Wuhan City. Hu Si Porcelain Kiln Site Group reflects Five Dynasties building practice in Jiangxia District. Records for Hu Si Porcelain Kiln Site Group place it in Jiangxia District, Wuhan City.
+Hu Si Porcelain Kiln Site Group belongs to the Five Dynasties site group of Jiangxia District. Hu Si Porcelain Kiln Site Group is part of Ceramics heritage in Wuhan City. Hu Si Porcelain Kiln Site Group joined the national list in 2001 near Wuhan City. Hu Si Porcelain Kiln Site Group reflects Five Dynasties building practice in Jiangxia District. Records for Hu Si Porcelain Kiln Site Group place it in Jiangxia District, Wuhan City.
 
 ## History
 Hu Si Porcelain Kiln Site Group has Five Dynasties origins in Wuhan City. Hu Si Porcelain Kiln Site Group grew alongside Wuhan City and Jiangxia District. Hu Si Porcelain Kiln Site Group shaped the Jiangxia District landscape across the Five Dynasties era. Hu Si Porcelain Kiln Site Group carries Ceramics heritage in Jiangxia District, Wuhan City.

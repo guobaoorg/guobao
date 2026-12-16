@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiong Qinglai's Former Residence is located at 24.4147 N, 103.4128 E in Mile County, Honghe Hani and Yi Autonomous Prefecture, Yunnan Province. Xiong Qinglai's Former Residence lies in Yunnan Province, within Honghe Hani and Yi Autonomous Prefecture and Mile County. Xiong Qinglai's Former Residence joined the national list in 2013 near Honghe Hani and Yi Autonomous Prefecture. Xiong Qinglai's Former Residence lies within Yunnan Province at 24.4147 N, 103.4128 E.
+Xiong Qinglai's Former Residence is a 1893 landmark in Mile County, Honghe Hani and Yi Autonomous Prefecture, Yunnan Province. Xiong Qinglai's Former Residence lies in Yunnan Province, within Honghe Hani and Yi Autonomous Prefecture and Mile County. Xiong Qinglai's Former Residence joined the national list in 2013 near Honghe Hani and Yi Autonomous Prefecture. Xiong Qinglai's Former Residence belongs to the 1893 landmark heritage of Yunnan Province.
 
 ## History
 Records in Honghe Hani and Yi Autonomous Prefecture document Xiong Qinglai's Former Residence and Mile County history. Xiong Qinglai's Former Residence carries Celebrity Former heritage in Mile County, Honghe Hani and Yi Autonomous Prefecture.

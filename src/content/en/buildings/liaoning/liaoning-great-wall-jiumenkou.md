@@ -27,13 +27,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Great Wall - Jiumenkou stands at 40.1216 N, 124.3881 E in Zhenxing District, Dandong City. Great Wall - Jiumenkou lies in Liaoning Province, within Dandong City and Zhenxing District. Great Wall - Jiumenkou joined the national list in 1996 near Dandong City. Records for Great Wall - Jiumenkou place it in Zhenxing District, Dandong City. Great Wall - Jiumenkou and Dandong City heritage groups share Military Site links.
+Great Wall - Jiumenkou belongs to the Ming building group of Zhenxing District. Great Wall - Jiumenkou lies in Liaoning Province, within Dandong City and Zhenxing District. Great Wall - Jiumenkou joined the national list in 1996 near Dandong City. Records for Great Wall - Jiumenkou place it in Zhenxing District, Dandong City. Great Wall - Jiumenkou and Dandong City heritage groups share Military Site links.
 
 ## History
 Records in Dandong City document Great Wall - Jiumenkou and Zhenxing District history. Great Wall - Jiumenkou grew alongside Dandong City and Zhenxing District. Great Wall - Jiumenkou shaped the Zhenxing District landscape across the Ming era. Great Wall - Jiumenkou carries Military Site heritage in Zhenxing District, Dandong City. Great Wall - Jiumenkou reflects Ming building practice in Zhenxing District.
 
 ## Architecture
-Great Wall - Jiumenkou in Zhenxing District shows building form from the Ming era. Great Wall - Jiumenkou sits in Zhenxing District with Military Site features. Great Wall - Jiumenkou combines Military Site with Ming building work in Zhenxing District. Great Wall - Jiumenkou remains a building landmark in Zhenxing District, Dandong City. Great Wall - Jiumenkou lies within Liaoning Province at 40.1216 N, 124.3881 E.
+Great Wall - Jiumenkou in Zhenxing District shows building form from the Ming era. Great Wall - Jiumenkou sits in Zhenxing District with Military Site features. Great Wall - Jiumenkou combines Military Site with Ming building work in Zhenxing District. Great Wall - Jiumenkou remains a building landmark in Zhenxing District, Dandong City. Great Wall - Jiumenkou belongs to the Ming building heritage of Liaoning Province.
 
 ## Features
 Great Wall - Jiumenkou links Zhenxing District with Dandong City history. Great Wall - Jiumenkou brings Military Site heritage into Dandong City focus. Protecting Great Wall - Jiumenkou shapes Zhenxing District and Dandong City. Great Wall - Jiumenkou is recorded as Ming building in Zhenxing District.

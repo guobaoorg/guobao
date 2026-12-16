@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Kui Guang Tower stands at 30.9892 N, 103.6165 E in Dujiangyan City, Chengdu City. Kui Guang Tower is associated with Dense-eave Style in Dujiangyan City. Kui Guang Tower joined the national list in 2013 near Chengdu City. Kui Guang Tower lies within Sichuan Province at 30.9892 N, 103.6165 E.
+Kui Guang Tower belongs to the Qing building group of Dujiangyan City. Kui Guang Tower is associated with Dense-eave Style in Dujiangyan City. Kui Guang Tower joined the national list in 2013 near Chengdu City. Kui Guang Tower belongs to the Qing building heritage of Sichuan Province.
 
 ## History
 Kui Guang Tower has Qing origins in Chengdu City. Kui Guang Tower grew alongside Chengdu City and Dujiangyan City. Kui Guang Tower remains a building landmark in Dujiangyan City, Chengdu City.
 
 ## Architecture
-At 30.9892 N, 103.6165 E, Kui Guang Tower shows building form. Details of Kui Guang Tower show Dense-eave Style work in Dujiangyan City.
+Kui Guang Tower shows Qing building form in Dujiangyan City. Details of Kui Guang Tower show Dense-eave Style work in Dujiangyan City.
 
 ## Features
 Kui Guang Tower connects Dense-eave Style practice with Dujiangyan City. Study of Kui Guang Tower links Dense-eave Style with Dujiangyan City history.

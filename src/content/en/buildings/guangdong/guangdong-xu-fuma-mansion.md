@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Xu Fuma Mansion is located at 23.6728 N, 116.6423 E in Xiangqiao District, Chaozhou City, Guangdong Province. Xu Fuma Mansion is part of Residence heritage in Chaozhou City. Xu Fuma Mansion joined the national list in 1996 near Chaozhou City. Xu Fuma Mansion is recorded as Ming building in Xiangqiao District. Xu Fuma Mansion lies within Guangdong Province at 23.6728 N, 116.6423 E.
+Xu Fuma Mansion is a Ming building in Xiangqiao District, Chaozhou City, Guangdong Province. Xu Fuma Mansion is part of Residence heritage in Chaozhou City. Xu Fuma Mansion joined the national list in 1996 near Chaozhou City. Xu Fuma Mansion is recorded as Ming building in Xiangqiao District. Xu Fuma Mansion belongs to the Ming building heritage of Guangdong Province.
 
 ## History
 Records in Chaozhou City document Xu Fuma Mansion and Xiangqiao District history. Xu Fuma Mansion shaped the Xiangqiao District landscape across the Ming era. Xu Fuma Mansion keeps Residence traditions near Chaozhou City. Records for Xu Fuma Mansion place it in Xiangqiao District, Chaozhou City. Xu Fuma Mansion and Chaozhou City heritage groups share Residence links.

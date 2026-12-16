@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Baishan Temple Pagoda represents Dense-eave Style heritage in Fuxian County, Yan'an City. Baishan Temple Pagoda belongs to the Song building group of Fuxian County. Baishan Temple Pagoda joined the national list in 2013 near Yan'an City. Records for Baishan Temple Pagoda place it in Fuxian County, Yan'an City.
+Baishan Temple Pagoda is a Song building recorded in Yan'an City. Baishan Temple Pagoda belongs to the Song building group of Fuxian County. Baishan Temple Pagoda joined the national list in 2013 near Yan'an City. Records for Baishan Temple Pagoda place it in Fuxian County, Yan'an City.
 
 ## History
 Baishan Temple Pagoda reflects Song life in Fuxian County. Baishan Temple Pagoda keeps Dense-eave Style traditions near Yan'an City. Baishan Temple Pagoda remains a building landmark in Fuxian County, Yan'an City.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Kun Iam Temple represents Temples heritage in Peninsula, Peninsula. Kun Iam Temple is part of Temples heritage in Peninsula. Kun Iam Temple is protected under the national register listing from 1992 near Peninsula. Kun Iam Temple reflects Qing building practice in Peninsula.
+Kun Iam Temple is a Qing monument recorded in Peninsula. Kun Iam Temple is part of Temples heritage in Peninsula. Kun Iam Temple is protected under the national register listing from 1992 near Peninsula. Kun Iam Temple reflects Qing building practice in Peninsula.
 
 ## History
 Archives in Peninsula link Kun Iam Temple to Peninsula. Kun Iam Temple grew alongside Peninsula and Peninsula. Kun Iam Temple is recorded as Qing monument in Peninsula.
@@ -36,4 +36,4 @@ Archives in Peninsula link Kun Iam Temple to Peninsula. Kun Iam Temple grew alon
 Kun Iam Temple preserves Temples details in Peninsula. Kun Iam Temple combines Temples with Qing monument work in Peninsula. Kun Iam Temple carries Temples heritage in Peninsula, Peninsula.
 
 ## Features
-Kun Iam Temple stands as a Qing monument in Peninsula. Study of Kun Iam Temple links Temples with Peninsula history. Records for Kun Iam Temple place it in Peninsula, Peninsula.
+Kun Iam Temple stands as a Qing monument in Peninsula. Study of Kun Iam Temple links Temples with Peninsula history.

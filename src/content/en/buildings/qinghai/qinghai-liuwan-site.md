@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Liuwan Site is located at 36.4456 N, 102.5614 E in Ledu County, Haidong Prefecture, Qinghai Province. Liuwan Site is part of Tombs heritage in Haidong Prefecture. Liuwan Site joined the national list in 2006 near Haidong Prefecture. Records for Liuwan Site place it in Ledu County, Haidong Prefecture.
+Liuwan Site is a Neolithic site in Ledu County, Haidong Prefecture, Qinghai Province. Liuwan Site is part of Tombs heritage in Haidong Prefecture. Liuwan Site joined the national list in 2006 near Haidong Prefecture. Records for Liuwan Site place it in Ledu County, Haidong Prefecture.
 
 ## History
 Archives in Haidong Prefecture link Liuwan Site to Ledu County. Liuwan Site grew alongside Haidong Prefecture and Ledu County. Liuwan Site is recorded as Neolithic site in Ledu County.
 
 ## Architecture
-Liuwan Site in Ledu County shows site form from the Neolithic era. Liuwan Site combines Tombs with Neolithic site work in Ledu County.
+Liuwan Site in Ledu County shows site form from the Neolithic era. Liuwan Site combines Tombs with Neolithic site work in Ledu County. Liuwan Site and Haidong Prefecture heritage groups share Tombs links.
 
 ## Features
 Liuwan Site stands as a Neolithic site in Haidong Prefecture. Study of Liuwan Site links Tombs with Ledu County history.

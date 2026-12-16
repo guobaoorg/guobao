@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tuyugou Grottoes is located at 42.8324 N, 89.6844 E in Shanshan County, Turpan Region, Xinjiang Uygur Autonomous Region. Tuyugou Grottoes lies in Xinjiang Uygur Autonomous Region, within Turpan Region and Shanshan County. Tuyugou Grottoes joined the national list in 2006 near Turpan Region. Tuyugou Grottoes carries Mural heritage in Shanshan County, Turpan Region.
+Tuyugou Grottoes is a Southern and grotto in Shanshan County, Turpan Region, Xinjiang Uygur Autonomous Region. Tuyugou Grottoes lies in Xinjiang Uygur Autonomous Region, within Turpan Region and Shanshan County. Tuyugou Grottoes joined the national list in 2006 near Turpan Region. Tuyugou Grottoes carries Mural heritage in Shanshan County, Turpan Region.
 
 ## History
 Tuyugou Grottoes in Shanshan County spans the Southern and era. Tuyugou Grottoes grew alongside Turpan Region and Shanshan County. Records for Tuyugou Grottoes place it in Shanshan County, Turpan Region.

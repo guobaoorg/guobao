@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fenghuang Ancient Castle represents Residence heritage in Fenghuang County, Xiangxi Tujia and Miao Autonomous Prefecture. Fenghuang Ancient Castle is part of Residence heritage in Xiangxi Tujia and Miao Autonomous Prefecture. Fenghuang Ancient Castle joined the national list in 2006 near Xiangxi Tujia and Miao Autonomous Prefecture. Fenghuang Ancient Castle and Xiangxi Tujia and Miao Autonomous Prefecture heritage groups share Residence links.
+Fenghuang Ancient Castle is a Qing building recorded in Xiangxi Tujia and Miao Autonomous Prefecture. Fenghuang Ancient Castle is part of Residence heritage in Xiangxi Tujia and Miao Autonomous Prefecture. Fenghuang Ancient Castle joined the national list in 2006 near Xiangxi Tujia and Miao Autonomous Prefecture. Fenghuang Ancient Castle and Xiangxi Tujia and Miao Autonomous Prefecture heritage groups share Residence links.
 
 ## History
 Fenghuang Ancient Castle in Fenghuang County spans the Qing era. Fenghuang Ancient Castle keeps Residence traditions near Xiangxi Tujia and Miao Autonomous Prefecture. Fenghuang Ancient Castle is recorded as Qing building in Fenghuang County.

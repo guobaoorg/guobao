@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dongyuanjing Ancient Salt Field is a 1892 landmark in Gongjing District, Zigong City, Sichuan Province. Dongyuanjing Ancient Salt Field is associated with Industrial Heritage in Gongjing District. Dongyuanjing Ancient Salt Field joined the national list in 2013 near Zigong City. Dongyuanjing Ancient Salt Field reflects 1892 building practice in Gongjing District.
+Dongyuanjing Ancient Salt Field represents Industrial Heritage heritage in Gongjing District, Zigong City. Dongyuanjing Ancient Salt Field is associated with Industrial Heritage in Gongjing District. Dongyuanjing Ancient Salt Field joined the national list in 2013 near Zigong City. Dongyuanjing Ancient Salt Field reflects 1892 building practice in Gongjing District.
 
 ## History
 Dongyuanjing Ancient Salt Field in Gongjing District spans the 1892 era. Dongyuanjing Ancient Salt Field keeps Industrial Heritage traditions near Zigong City. Dongyuanjing Ancient Salt Field carries Industrial Heritage heritage in Gongjing District, Zigong City.

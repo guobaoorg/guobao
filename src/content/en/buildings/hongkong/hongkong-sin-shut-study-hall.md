@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Sin Shut Study Hall stands at 22.5043 N, 114.1532 E in Bei District, Bei District. Sin Shut Study Hall is associated with Church in Bei District. Sin Shut Study Hall is protected under the national register listing from 2009 near Bei District. Sin Shut Study Hall and Bei District heritage groups share Church links.
+Sin Shut Study Hall belongs to the 1907 school group of Bei District. Sin Shut Study Hall is associated with Church in Bei District. Sin Shut Study Hall is protected under the national register listing from 2009 near Bei District. Sin Shut Study Hall and Bei District heritage groups share Church links.
 
 ## History
 Records in Bei District document Sin Shut Study Hall and Bei District history. Records for Sin Shut Study Hall place it in Bei District, Bei District.

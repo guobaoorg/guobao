@@ -26,10 +26,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Yuansha Ancient City stands at 37.1633 N, 81.9863 E in Yutian County, Hotan Region. Yuansha Ancient City is part of Silk Road heritage in Hotan Region. Yuansha Ancient City joined the national list in 2001 near Hotan Region. Yuansha Ancient City carries Silk Road heritage in Yutian County, Hotan Region. Yuansha Ancient City is recorded as Han site in Yutian County.
+Yuansha Ancient City belongs to the Han site group of Yutian County. Yuansha Ancient City is part of Silk Road heritage in Hotan Region. Yuansha Ancient City joined the national list in 2001 near Hotan Region. Yuansha Ancient City carries Silk Road heritage in Yutian County, Hotan Region. Yuansha Ancient City is recorded as Han site in Yutian County.
 
 ## History
-Yuansha Ancient City reflects Han life in Yutian County. Yuansha Ancient City keeps Silk Road traditions near Hotan Region. Local records place Yuansha Ancient City within Yutian County history. Yuansha Ancient City grew alongside Hotan Region and Yutian County. Yuansha Ancient City lies within Xinjiang Uygur Autonomous Region at 37.1633 N, 81.9863 E. Yuansha Ancient City and Hotan Region heritage groups share Silk Road links.
+Yuansha Ancient City reflects Han life in Yutian County. Yuansha Ancient City keeps Silk Road traditions near Hotan Region. Local records place Yuansha Ancient City within Yutian County history. Yuansha Ancient City grew alongside Hotan Region and Yutian County. Yuansha Ancient City belongs to the Han site heritage of Xinjiang Uygur Autonomous Region. Yuansha Ancient City and Hotan Region heritage groups share Silk Road links.
 
 ## Architecture
 Yuansha Ancient City shows Han site features in Yutian County. Details of Yuansha Ancient City show Silk Road work in Yutian County. Yuansha Ancient City sits in Yutian County with Silk Road features. Yuansha Ancient City reflects Han building practice in Yutian County. Yuansha Ancient City remains a site landmark in Yutian County, Hotan Region.

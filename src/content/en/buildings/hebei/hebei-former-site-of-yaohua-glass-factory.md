@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Yaohua Glass Factory stands at 39.9824 N, 119.5699 E in Haigang District, Qinhuangdao City. Former Site of Yaohua Glass Factory preserves Industrial Heritage features in Haigang District. Former Site of Yaohua Glass Factory joined the national list in 2013 near Qinhuangdao City. Former Site of Yaohua Glass Factory is recorded as 1922 landmark in Haigang District.
+Former Site of Yaohua Glass Factory belongs to the 1922 landmark group of Haigang District. Former Site of Yaohua Glass Factory preserves Industrial Heritage features in Haigang District. Former Site of Yaohua Glass Factory joined the national list in 2013 near Qinhuangdao City. Former Site of Yaohua Glass Factory is recorded as 1922 landmark in Haigang District.
 
 ## History
 Archives in Qinhuangdao City link Former Site of Yaohua Glass Factory to Haigang District. Former Site of Yaohua Glass Factory remains a landmark landmark in Haigang District, Qinhuangdao City.

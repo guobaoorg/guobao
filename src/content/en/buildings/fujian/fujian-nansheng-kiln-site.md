@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Nansheng Kiln Site stands at 24.3215 N, 117.1893 E in Pinghe County, Zhangzhou City. Nansheng Kiln Site lies in Fujian Province, within Zhangzhou City and Pinghe County. Nansheng Kiln Site joined the national list in 2006 near Zhangzhou City. Nansheng Kiln Site lies within Fujian Province at 24.3215 N, 117.1893 E.
+Nansheng Kiln Site belongs to the Ming-Qing site group of Pinghe County. Nansheng Kiln Site lies in Fujian Province, within Zhangzhou City and Pinghe County. Nansheng Kiln Site joined the national list in 2006 near Zhangzhou City. Nansheng Kiln Site belongs to the Ming-Qing site heritage of Fujian Province.
 
 ## History
 Records in Zhangzhou City document Nansheng Kiln Site and Pinghe County history. Local records place Nansheng Kiln Site within Pinghe County history. Nansheng Kiln Site reflects Ming-Qing building practice in Pinghe County.

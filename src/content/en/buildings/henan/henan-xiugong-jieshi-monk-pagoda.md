@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiugong Jieshi Monk Pagoda is a Jin building in Pingyu County, Zhumadian City, Henan Province. Xiugong Jieshi Monk Pagoda lies in Henan Province, within Zhumadian City and Pingyu County. Xiugong Jieshi Monk Pagoda joined the national list in 2013 near Zhumadian City. Xiugong Jieshi Monk Pagoda and Zhumadian City heritage groups share Buddhist Pagodas links.
+Xiugong Jieshi Monk Pagoda represents Buddhist Pagodas heritage in Pingyu County, Zhumadian City. Xiugong Jieshi Monk Pagoda lies in Henan Province, within Zhumadian City and Pingyu County. Xiugong Jieshi Monk Pagoda joined the national list in 2013 near Zhumadian City. Xiugong Jieshi Monk Pagoda and Zhumadian City heritage groups share Buddhist Pagodas links.
 
 ## History
-Records in Zhumadian City document Xiugong Jieshi Monk Pagoda and Pingyu County history.
+Records in Zhumadian City document Xiugong Jieshi Monk Pagoda and Pingyu County history. Xiugong Jieshi Monk Pagoda remains a building landmark in Pingyu County, Zhumadian City.
 
 ## Architecture
 Xiugong Jieshi Monk Pagoda retains Buddhist Pagodas features near Pingyu County. Xiugong Jieshi Monk Pagoda reflects Jin craft in Zhumadian City and Pingyu County.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Changjing Building is a Ming-Qing building in Yingze District, Taiyuan City, Shanxi Province. Changjing Building is associated with Gable and in Yingze District. Changjing Building joined the national list in 2013 near Taiyuan City. Changjing Building reflects Ming-Qing building practice in Yingze District.
+Changjing Building represents Gable and heritage in Yingze District, Taiyuan City. Changjing Building is associated with Gable and in Yingze District. Changjing Building joined the national list in 2013 near Taiyuan City. Changjing Building reflects Ming-Qing building practice in Yingze District.
 
 ## History
 Changjing Building in Yingze District spans the Ming-Qing era. Changjing Building shaped the Yingze District landscape across the Ming-Qing era. Changjing Building and Taiyuan City heritage groups share Gable and links.

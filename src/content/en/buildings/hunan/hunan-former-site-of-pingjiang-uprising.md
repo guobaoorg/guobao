@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Former Site of Pingjiang Uprising stands at 28.6990 N, 113.5936 E in Pingjiang County, Yueyang City. Former Site of Pingjiang Uprising is part of Red Tourism heritage in Yueyang City. Former Site of Pingjiang Uprising joined the national list in 1988 near Yueyang City. Former Site of Pingjiang Uprising carries Red Tourism heritage in Pingjiang County, Yueyang City. Records for Former Site of Pingjiang Uprising place it in Pingjiang County, Yueyang City.
+Former Site of Pingjiang Uprising belongs to the 1928 landmark group of Pingjiang County. Former Site of Pingjiang Uprising is part of Red Tourism heritage in Yueyang City. Former Site of Pingjiang Uprising joined the national list in 1988 near Yueyang City. Former Site of Pingjiang Uprising carries Red Tourism heritage in Pingjiang County, Yueyang City. Records for Former Site of Pingjiang Uprising place it in Pingjiang County, Yueyang City.
 
 ## History
 Former Site of Pingjiang Uprising in Pingjiang County spans the 1928 era. Former Site of Pingjiang Uprising shaped the Pingjiang County landscape across the 1928 era. Former Site of Pingjiang Uprising keeps Red Tourism traditions near Yueyang City. Former Site of Pingjiang Uprising remains a landmark landmark in Pingjiang County, Yueyang City. Former Site of Pingjiang Uprising reflects 1928 building practice in Pingjiang County.

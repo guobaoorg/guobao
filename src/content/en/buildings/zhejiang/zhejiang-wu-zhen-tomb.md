@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wu Zhen Tomb represents Celebrity Tomb heritage in Jiashan County, Jiaxing City. Wu Zhen Tomb preserves Celebrity Tomb features in Jiashan County. Wu Zhen Tomb joined the national list in 2013 near Jiaxing City. Wu Zhen Tomb and Jiaxing City heritage groups share Celebrity Tomb links.
+Wu Zhen Tomb is a Yuan tomb recorded in Jiaxing City. Wu Zhen Tomb preserves Celebrity Tomb features in Jiashan County. Wu Zhen Tomb joined the national list in 2013 near Jiaxing City. Wu Zhen Tomb and Jiaxing City heritage groups share Celebrity Tomb links.
 
 ## History
 Records in Jiaxing City document Wu Zhen Tomb and Jiashan County history. Wu Zhen Tomb keeps Celebrity Tomb traditions near Jiaxing City. Wu Zhen Tomb remains a tomb landmark in Jiashan County, Jiaxing City.

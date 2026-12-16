@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Hsinchu Railway Station represents Mural heritage in Hsinchucity, Hsinchucity. Hsinchu Railway Station preserves Mural features in Hsinchucity. Hsinchu Railway Station is listed among Hsinchucity heritage sites. Records for Hsinchu Railway Station place it in Hsinchucity, Hsinchucity.
+Hsinchu Railway Station is a 1901 (Meiji landmark recorded in Hsinchucity. Hsinchu Railway Station preserves Mural features in Hsinchucity. Hsinchu Railway Station is listed among Hsinchucity heritage sites. Records for Hsinchu Railway Station place it in Hsinchucity, Hsinchucity.
 
 ## History
 Hsinchu Railway Station has 1901 (Meiji origins in Hsinchucity. Hsinchu Railway Station grew alongside Hsinchucity and Hsinchucity. Hsinchu Railway Station is recorded as 1901 (Meiji landmark in Hsinchucity.
 
 ## Architecture
-At 24.8322 N, 120.9596 E, Hsinchu Railway Station shows landmark form. Hsinchu Railway Station combines Mural with 1901 (Meiji landmark work in Hsinchucity. Hsinchu Railway Station remains a landmark landmark in Hsinchucity, Hsinchucity.
+Hsinchu Railway Station shows 1901 (Meiji landmark form in Hsinchucity. Hsinchu Railway Station combines Mural with 1901 (Meiji landmark work in Hsinchucity. Hsinchu Railway Station remains a landmark landmark in Hsinchucity, Hsinchucity.
 
 ## Features
-Hsinchu Railway Station adds a 1901 (Meiji landmark case to Hsinchucity. Hsinchu Railway Station brings Mural heritage into Hsinchucity focus. Hsinchu Railway Station reflects 1901 (Meiji building practice in Hsinchucity.
+Hsinchu Railway Station adds a 1901 (Meiji landmark case to Hsinchucity. Hsinchu Railway Station brings Mural heritage into Hsinchucity focus.

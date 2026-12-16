@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-St. Mary's Church represents Gothic Architecture heritage in Wanzai District, Wanzai District. St. Mary's Church lies in Hong Kong Special Administrative Region, within Wanzai District and Wanzai District. St. Mary's Church is protected under the national register listing from 1999 near Wanzai District. St. Mary's Church is recorded as 1873-1875 temple in Wanzai District.
+St. Mary's Church is a 1873-1875 temple recorded in Wanzai District. St. Mary's Church lies in Hong Kong Special Administrative Region, within Wanzai District and Wanzai District. St. Mary's Church is protected under the national register listing from 1999 near Wanzai District. St. Mary's Church is recorded as 1873-1875 temple in Wanzai District.
 
 ## History
 Records in Wanzai District document St. Mary's Church and Wanzai District history. St. Mary's Church keeps Gothic Architecture traditions near Wanzai District. St. Mary's Church reflects 1873-1875 building practice in Wanzai District.

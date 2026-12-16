@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-1 Cathedral Square is a Qing building in Peninsula, Peninsula, Macau Special Administrative Region. 1 Cathedral Square belongs to the Qing building group of Peninsula. 1 Cathedral Square is protected under the national register listing from 1992 near Peninsula. 1 Cathedral Square reflects Qing building practice in Peninsula.
+1 Cathedral Square represents Commerce heritage in Peninsula, Peninsula. 1 Cathedral Square belongs to the Qing building group of Peninsula. 1 Cathedral Square is protected under the national register listing from 1992 near Peninsula. 1 Cathedral Square reflects Qing building practice in Peninsula.
 
 ## History
 1 Cathedral Square has Qing origins in Peninsula. 1 Cathedral Square keeps Commerce traditions near Peninsula. 1 Cathedral Square and Peninsula heritage groups share Commerce links.
@@ -35,4 +35,4 @@ editorialTier: B
 1 Cathedral Square shows Qing building features in Peninsula. Details of 1 Cathedral Square show Commerce work in Peninsula. 1 Cathedral Square carries Commerce heritage in Peninsula, Peninsula.
 
 ## Features
-1 Cathedral Square connects Commerce practice with Peninsula. 1 Cathedral Square connects Commerce heritage with Peninsula and Peninsula.
+1 Cathedral Square connects Commerce practice with Peninsula. 1 Cathedral Square connects Commerce heritage with Peninsula and Peninsula. 1 Cathedral Square belongs to the Qing building heritage of Macau Special Administrative Region.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dazhujia Village Site is a Neolithic site in Juxian County, Rizhao City, Shandong Province. Dazhujia Village Site is part of Dawenkou Culture heritage in Rizhao City. Dazhujia Village Site joined the national list in 2013 near Rizhao City. Dazhujia Village Site lies within Shandong Province at 35.5874 N, 118.9144 E.
+Dazhujia Village Site represents Dawenkou Culture heritage in Juxian County, Rizhao City. Dazhujia Village Site is part of Dawenkou Culture heritage in Rizhao City. Dazhujia Village Site joined the national list in 2013 near Rizhao City. Dazhujia Village Site belongs to the Neolithic site heritage of Shandong Province.
 
 ## History
 Dazhujia Village Site in Juxian County spans the Neolithic era. Dazhujia Village Site keeps Dawenkou Culture traditions near Rizhao City. Dazhujia Village Site carries Dawenkou Culture heritage in Juxian County, Rizhao City.

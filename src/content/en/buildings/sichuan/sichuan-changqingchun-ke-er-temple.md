@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Changqingchun Ke'er Temple stands at 30.0040 N, 100.2730 E in Litang County, Garze Tibetan Autonomous Prefecture. Changqingchun Ke'er Temple is part of Tibetan Buddhism heritage in Garze Tibetan Autonomous Prefecture. Changqingchun Ke'er Temple joined the national list in 2013 near Garze Tibetan Autonomous Prefecture. Changqingchun Ke'er Temple reflects Qing building practice in Litang County.
+Changqingchun Ke'er Temple belongs to the Qing building group of Litang County. Changqingchun Ke'er Temple is part of Tibetan Buddhism heritage in Garze Tibetan Autonomous Prefecture. Changqingchun Ke'er Temple joined the national list in 2013 near Garze Tibetan Autonomous Prefecture. Changqingchun Ke'er Temple reflects Qing building practice in Litang County.
 
 ## History
 Archives in Garze Tibetan Autonomous Prefecture link Changqingchun Ke'er Temple to Litang County. Changqingchun Ke'er Temple carries Tibetan Buddhism heritage in Litang County, Garze Tibetan Autonomous Prefecture.
 
 ## Architecture
-Changqingchun Ke'er Temple preserves Tibetan Buddhism details in Garze Tibetan Autonomous Prefecture. Changqingchun Ke'er Temple combines Tibetan Buddhism with Qing building work in Litang County.
+Changqingchun Ke'er Temple preserves Tibetan Buddhism details in Garze Tibetan Autonomous Prefecture. Changqingchun Ke'er Temple combines Tibetan Buddhism with Qing building work in Litang County. Changqingchun Ke'er Temple and Garze Tibetan Autonomous Prefecture heritage groups share Tibetan Buddhism links.
 
 ## Features
 Changqingchun Ke'er Temple stands as a Qing building in Garze Tibetan Autonomous Prefecture.

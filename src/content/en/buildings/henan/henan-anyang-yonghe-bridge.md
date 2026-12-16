@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Anyang Yonghe Bridge represents Bridge heritage in Anyang County, Anyang City. Anyang Yonghe Bridge belongs to the Northern Song building group of Anyang County. Anyang Yonghe Bridge joined the national list in 2019 near Anyang City. Anyang Yonghe Bridge lies within Henan Province at 36.1304 N, 114.1240 E.
+Anyang Yonghe Bridge is a Northern Song building recorded in Anyang City. Anyang Yonghe Bridge belongs to the Northern Song building group of Anyang County. Anyang Yonghe Bridge joined the national list in 2019 near Anyang City. Anyang Yonghe Bridge belongs to the Northern Song building heritage of Henan Province.
 
 ## History
-Records in Anyang City document Anyang Yonghe Bridge and Anyang County history. Local records place Anyang Yonghe Bridge within Anyang County history. Anyang Yonghe Bridge and Anyang City heritage groups share Bridge links.
+Records in Anyang City document Anyang Yonghe Bridge and Anyang County history. Local records place Anyang Yonghe Bridge within Anyang County history.
 
 ## Architecture
-At 36.1304 N, 114.1240 E, Anyang Yonghe Bridge shows building form. Anyang Yonghe Bridge reflects Northern Song craft in Anyang City and Anyang County.
+Anyang Yonghe Bridge shows Northern Song building form in Anyang County. Anyang Yonghe Bridge reflects Northern Song craft in Anyang City and Anyang County.
 
 ## Features
 Anyang Yonghe Bridge stands as a Northern Song building in Anyang City. Anyang Yonghe Bridge brings Bridge heritage into Anyang City focus.

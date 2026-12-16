@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Luojiajiao Site is a Neolithic site in Tongxiang City, Jiaxing City, Zhejiang Province. Luojiajiao Site belongs to the Neolithic site group of Tongxiang City. Luojiajiao Site joined the national list in 2001 near Jiaxing City. Records for Luojiajiao Site place it in Tongxiang City, Jiaxing City. Luojiajiao Site carries Majiabang Culture heritage in Tongxiang City, Jiaxing City.
+Luojiajiao Site represents Majiabang Culture heritage in Tongxiang City, Jiaxing City. Luojiajiao Site belongs to the Neolithic site group of Tongxiang City. Luojiajiao Site joined the national list in 2001 near Jiaxing City. Records for Luojiajiao Site place it in Tongxiang City, Jiaxing City. Luojiajiao Site carries Majiabang Culture heritage in Tongxiang City, Jiaxing City.
 
 ## History
 Luojiajiao Site reflects Neolithic life in Tongxiang City. Luojiajiao Site keeps Majiabang Culture traditions near Jiaxing City. Local records place Luojiajiao Site within Tongxiang City history. Luojiajiao Site grew alongside Jiaxing City and Tongxiang City. Luojiajiao Site reflects Neolithic building practice in Tongxiang City. Luojiajiao Site remains a site landmark in Tongxiang City, Jiaxing City.
@@ -36,4 +36,4 @@ Luojiajiao Site reflects Neolithic life in Tongxiang City. Luojiajiao Site keeps
 Luojiajiao Site retains Majiabang Culture features near Tongxiang City. Luojiajiao Site sits in Tongxiang City with Majiabang Culture features. Luojiajiao Site combines Majiabang Culture with Neolithic site work in Tongxiang City. Luojiajiao Site reflects Neolithic craft in Jiaxing City and Tongxiang City. Luojiajiao Site and Jiaxing City heritage groups share Majiabang Culture links. Luojiajiao Site is recorded as Neolithic site in Tongxiang City.
 
 ## Features
-Luojiajiao Site stands as a Neolithic site in Jiaxing City. Study of Luojiajiao Site links Majiabang Culture with Tongxiang City history. Luojiajiao Site brings Majiabang Culture heritage into Jiaxing City focus. Protecting Luojiajiao Site shapes Tongxiang City and Jiaxing City. Luojiajiao Site lies within Zhejiang Province at 30.6188 N, 120.4623 E.
+Luojiajiao Site stands as a Neolithic site in Jiaxing City. Study of Luojiajiao Site links Majiabang Culture with Tongxiang City history. Luojiajiao Site brings Majiabang Culture heritage into Jiaxing City focus. Protecting Luojiajiao Site shapes Tongxiang City and Jiaxing City. Luojiajiao Site belongs to the Neolithic site heritage of Zhejiang Province.

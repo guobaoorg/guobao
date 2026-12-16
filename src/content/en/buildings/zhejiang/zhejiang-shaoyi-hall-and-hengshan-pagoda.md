@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Shaoyi Hall and Hengshan Pagoda is a Ming building in Longyou County, Quzhou City, Zhejiang Province. Shaoyi Hall and Hengshan Pagoda preserves Ancestral Hall features in Longyou County. Shaoyi Hall and Hengshan Pagoda joined the national list in 2013 near Quzhou City. Shaoyi Hall and Hengshan Pagoda remains a building landmark in Longyou County, Quzhou City.
+Shaoyi Hall and Hengshan Pagoda represents Ancestral Hall heritage in Longyou County, Quzhou City. Shaoyi Hall and Hengshan Pagoda preserves Ancestral Hall features in Longyou County. Shaoyi Hall and Hengshan Pagoda joined the national list in 2013 near Quzhou City. Shaoyi Hall and Hengshan Pagoda remains a building landmark in Longyou County, Quzhou City.
 
 ## History
 Shaoyi Hall and Hengshan Pagoda reflects Ming life in Longyou County. Shaoyi Hall and Hengshan Pagoda grew alongside Quzhou City and Longyou County. Records for Shaoyi Hall and Hengshan Pagoda place it in Longyou County, Quzhou City.
 
 ## Architecture
-At 29.0311 N, 119.1672 E, Shaoyi Hall and Hengshan Pagoda shows building form.
+Shaoyi Hall and Hengshan Pagoda shows Ming building form in Longyou County. Details of Shaoyi Hall and Hengshan Pagoda show Ancestral Hall work in Longyou County.
 
 ## Features
 Shaoyi Hall and Hengshan Pagoda stands as a Ming building in Quzhou City.

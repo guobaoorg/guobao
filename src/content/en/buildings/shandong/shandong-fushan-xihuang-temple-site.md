@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fushan Xihuang Temple Site represents Sacrificial Sites heritage in Zoucheng City, Jining City. Fushan Xihuang Temple Site is part of Sacrificial Sites heritage in Jining City. Fushan Xihuang Temple Site joined the national list in 2019 near Jining City. Fushan Xihuang Temple Site reflects Song-Qing building practice in Zoucheng City.
+Fushan Xihuang Temple Site is a Song-Qing site recorded in Jining City. Fushan Xihuang Temple Site is part of Sacrificial Sites heritage in Jining City. Fushan Xihuang Temple Site joined the national list in 2019 near Jining City. Fushan Xihuang Temple Site reflects Song-Qing building practice in Zoucheng City.
 
 ## History
 Fushan Xihuang Temple Site reflects Song-Qing life in Zoucheng City. Fushan Xihuang Temple Site keeps Sacrificial Sites traditions near Jining City.

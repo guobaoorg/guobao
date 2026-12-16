@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tianmu Kiln Site represents Ceramics heritage in Lin'an City, Hangzhou City. Tianmu Kiln Site lies in Zhejiang Province, within Hangzhou City and Lin'an City. Tianmu Kiln Site joined the national list in 2013 near Hangzhou City. Tianmu Kiln Site and Hangzhou City heritage groups share Ceramics links.
+Tianmu Kiln Site is a Song-Yuan site recorded in Hangzhou City. Tianmu Kiln Site lies in Zhejiang Province, within Hangzhou City and Lin'an City. Tianmu Kiln Site joined the national list in 2013 near Hangzhou City. Tianmu Kiln Site and Hangzhou City heritage groups share Ceramics links.
 
 ## History
 Archives in Hangzhou City link Tianmu Kiln Site to Lin'an City. Tianmu Kiln Site keeps Ceramics traditions near Hangzhou City. Tianmu Kiln Site remains a site landmark in Lin'an City, Hangzhou City.

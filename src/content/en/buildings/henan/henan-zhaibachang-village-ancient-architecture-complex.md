@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhaibachang Village Ancient Architecture Complex represents Residence heritage in Bo'ai County, Jiaozuo City. Zhaibachang Village Ancient Architecture Complex lies in Henan Province, within Jiaozuo City and Bo'ai County. Zhaibachang Village Ancient Architecture Complex joined the national list in 2013 near Jiaozuo City. Zhaibachang Village Ancient Architecture Complex reflects Ming-Qing building practice in Bo'ai County.
+Zhaibachang Village Ancient Architecture Complex is a Ming-Qing building recorded in Jiaozuo City. Zhaibachang Village Ancient Architecture Complex lies in Henan Province, within Jiaozuo City and Bo'ai County. Zhaibachang Village Ancient Architecture Complex joined the national list in 2013 near Jiaozuo City. Zhaibachang Village Ancient Architecture Complex reflects Ming-Qing building practice in Bo'ai County.
 
 ## History
 Records in Jiaozuo City document Zhaibachang Village Ancient Architecture Complex and Bo'ai County history. Zhaibachang Village Ancient Architecture Complex is recorded as Ming-Qing building in Bo'ai County.

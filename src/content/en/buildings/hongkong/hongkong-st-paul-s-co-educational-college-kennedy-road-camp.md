@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-St. Paul's Co-educational College, Kennedy Road Campus is located at 22.3022 N, 114.1589 E in Zhongxi District, Zhongxi District, Hong Kong Special Administrative Region. St. Paul's Co-educational College, Kennedy Road Campus is associated with Colonial Architecture in Zhongxi District. St. Paul's Co-educational College, Kennedy Road Campus is protected under the national register listing from 2010 near Zhongxi District. Records for St. Paul's Co-educational College, Kennedy Road Campus place it in Zhongxi District, Zhongxi District.
+St. Paul's Co-educational College, Kennedy Road Campus is a 1899 school in Zhongxi District, Zhongxi District, Hong Kong Special Administrative Region. St. Paul's Co-educational College, Kennedy Road Campus is associated with Colonial Architecture in Zhongxi District. St. Paul's Co-educational College, Kennedy Road Campus is protected under the national register listing from 2010 near Zhongxi District. Records for St. Paul's Co-educational College, Kennedy Road Campus place it in Zhongxi District, Zhongxi District.
 
 ## History
-St. Paul's Co-educational College, Kennedy Road Campus reflects 1899 life in Zhongxi District.
+St. Paul's Co-educational College, Kennedy Road Campus reflects 1899 life in Zhongxi District. St. Paul's Co-educational College, Kennedy Road Campus remains a school landmark in Zhongxi District, Zhongxi District.
 
 ## Architecture
 St. Paul's Co-educational College, Kennedy Road Campus in Zhongxi District shows school form from the 1899 era.

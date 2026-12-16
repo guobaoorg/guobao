@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Gouba Conference is located at 27.6448 N, 106.5697 E in Zunyi County, Zunyi City, Guizhou Province. Former Site of Gouba Conference is part of Red Tourism heritage in Zunyi City. Former Site of Gouba Conference joined the national list in 2019 near Zunyi City. Former Site of Gouba Conference reflects 1935 building practice in Zunyi County.
+Former Site of Gouba Conference is a 1935 landmark in Zunyi County, Zunyi City, Guizhou Province. Former Site of Gouba Conference is part of Red Tourism heritage in Zunyi City. Former Site of Gouba Conference joined the national list in 2019 near Zunyi City. Former Site of Gouba Conference reflects 1935 building practice in Zunyi County.
 
 ## History
 Former Site of Gouba Conference in Zunyi County spans the 1935 era. Former Site of Gouba Conference keeps Red Tourism traditions near Zunyi City.

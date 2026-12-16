@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Residence of Cai Hesen and Cai Chang is located at 27.4599 N, 112.1697 E in Shuangfeng County, Loudi City, Hunan Province. Former Residence of Cai Hesen and Cai Chang preserves Celebrity Former features in Shuangfeng County. Former Residence of Cai Hesen and Cai Chang joined the national list in 2013 near Loudi City. Former Residence of Cai Hesen and Cai Chang lies within Hunan Province at 27.4599 N, 112.1697 E.
+Former Residence of Cai Hesen and Cai Chang is a 1899 landmark in Shuangfeng County, Loudi City, Hunan Province. Former Residence of Cai Hesen and Cai Chang preserves Celebrity Former features in Shuangfeng County. Former Residence of Cai Hesen and Cai Chang joined the national list in 2013 near Loudi City. Former Residence of Cai Hesen and Cai Chang belongs to the 1899 landmark heritage of Hunan Province.
 
 ## History
 Records in Loudi City document Former Residence of Cai Hesen and Cai Chang and Shuangfeng County history.

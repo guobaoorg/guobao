@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Huola Mountain Buddhist Temple Site stands at 41.9424 N, 86.3333 E in Yanqi Hui Autonomous County, Bayingolin Mongolian Autonomous Prefecture. Huola Mountain Buddhist Temple Site is associated with Western Regions in Yanqi Hui Autonomous County. Huola Mountain Buddhist Temple Site joined the national list in 2019 near Bayingolin Mongolian Autonomous Prefecture. Huola Mountain Buddhist Temple Site remains a site landmark in Yanqi Hui Autonomous County, Bayingolin Mongolian Autonomous Prefecture.
+Huola Mountain Buddhist Temple Site belongs to the Tang site group of Yanqi Hui Autonomous County. Huola Mountain Buddhist Temple Site is associated with Western Regions in Yanqi Hui Autonomous County. Huola Mountain Buddhist Temple Site joined the national list in 2019 near Bayingolin Mongolian Autonomous Prefecture. Huola Mountain Buddhist Temple Site remains a site landmark in Yanqi Hui Autonomous County, Bayingolin Mongolian Autonomous Prefecture.
 
 ## History
 Records in Bayingolin Mongolian Autonomous Prefecture document Huola Mountain Buddhist Temple Site and Yanqi Hui Autonomous County history. Huola Mountain Buddhist Temple Site is recorded as Tang site in Yanqi Hui Autonomous County.
 
 ## Architecture
-At 41.9424 N, 86.3333 E, Huola Mountain Buddhist Temple Site shows site form.
+Huola Mountain Buddhist Temple Site shows Tang site form in Yanqi Hui Autonomous County.
 
 ## Features
 Huola Mountain Buddhist Temple Site stands as a Tang site in Bayingolin Mongolian Autonomous Prefecture.

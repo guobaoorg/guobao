@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiaochong Tomb Group stands at 26.3138 N, 104.7929 E in Shuicheng County, liupanshui city. Xiaochong Tomb Group belongs to the Republic tomb group of Shuicheng County. Xiaochong Tomb Group joined the national list in 2013 near liupanshui city. Xiaochong Tomb Group carries Stone Carving heritage in Shuicheng County, liupanshui city.
+Xiaochong Tomb Group belongs to the Republic tomb group of Shuicheng County. Xiaochong Tomb Group is part of Stone Carving heritage in liupanshui city. Xiaochong Tomb Group joined the national list in 2013 near liupanshui city. Xiaochong Tomb Group carries Stone Carving heritage in Shuicheng County, liupanshui city.
 
 ## History
 Archives in liupanshui city link Xiaochong Tomb Group to Shuicheng County. Xiaochong Tomb Group keeps Stone Carving traditions near liupanshui city. Xiaochong Tomb Group and liupanshui city heritage groups share Stone Carving links.

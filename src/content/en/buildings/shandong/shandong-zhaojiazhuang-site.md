@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhaojiazhuang Site is located at 36.1001 N, 119.8227 E in Jiaozhou City, Qingdao City, Shandong Province. Zhaojiazhuang Site belongs to the Neolithic-Eastern site group of Jiaozhou City. Zhaojiazhuang Site joined the national list in 2013 near Qingdao City. Zhaojiazhuang Site and Qingdao City heritage groups share Longshan Culture links.
+Zhaojiazhuang Site is a Neolithic-Eastern site in Jiaozhou City, Qingdao City, Shandong Province. Zhaojiazhuang Site belongs to the Neolithic-Eastern site group of Jiaozhou City. Zhaojiazhuang Site joined the national list in 2013 near Qingdao City. Zhaojiazhuang Site and Qingdao City heritage groups share Longshan Culture links.
 
 ## History
 Zhaojiazhuang Site reflects Neolithic-Eastern life in Jiaozhou City. Zhaojiazhuang Site keeps Longshan Culture traditions near Qingdao City. Zhaojiazhuang Site carries Longshan Culture heritage in Jiaozhou City, Qingdao City.

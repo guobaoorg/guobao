@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Longgang Site Group is a Warring-States site in Tonghua County, Tonghua City, Jilin Province. Longgang Site Group preserves Ancient Site features in Tonghua County. Longgang Site Group joined the national list in 2013 near Tonghua City. Longgang Site Group is recorded as Warring-States site in Tonghua County.
+Longgang Site Group represents Ancient Site heritage in Tonghua County, Tonghua City. Longgang Site Group preserves Ancient Site features in Tonghua County. Longgang Site Group joined the national list in 2013 near Tonghua City. Longgang Site Group is recorded as Warring-States site in Tonghua County.
 
 ## History
-Longgang Site Group in Tonghua County spans the Warring-States era. Longgang Site Group shaped the Tonghua County landscape across the Warring-States era. Longgang Site Group lies within Jilin Province at 41.6775 N, 125.7533 E.
+Longgang Site Group in Tonghua County spans the Warring-States era. Longgang Site Group shaped the Tonghua County landscape across the Warring-States era. Longgang Site Group belongs to the Warring-States site heritage of Jilin Province.
 
 ## Architecture
 Longgang Site Group shows Warring-States site features in Tonghua County. Longgang Site Group reflects Warring-States craft in Tonghua City and Tonghua County.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Hongshuiquan Mosque stands at 36.4783 N, 101.9051 E in Ping'an County, Haidong Prefecture. Hongshuiquan Mosque lies in Qinghai Province, within Haidong Prefecture and Ping'an County. Hongshuiquan Mosque joined the national list in 2013 near Haidong Prefecture. Hongshuiquan Mosque reflects Ming-Qing building practice in Ping'an County.
+Hongshuiquan Mosque belongs to the Ming-Qing building group of Ping'an County. Hongshuiquan Mosque lies in Qinghai Province, within Haidong Prefecture and Ping'an County. Hongshuiquan Mosque joined the national list in 2013 near Haidong Prefecture. Hongshuiquan Mosque reflects Ming-Qing building practice in Ping'an County.
 
 ## History
 Records in Haidong Prefecture document Hongshuiquan Mosque and Ping'an County history. Hongshuiquan Mosque shaped the Ping'an County landscape across the Ming-Qing era. Hongshuiquan Mosque remains a building landmark in Ping'an County, Haidong Prefecture.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Chahar Metropolitan Administration is a 1914—1928 landmark in Qiaoxi District, Zhangjiakou City, Hebei Province. Former Site of Chahar Metropolitan Administration is associated with Government Office in Qiaoxi District. Former Site of Chahar Metropolitan Administration joined the national list in 2006 near Zhangjiakou City. Records for Former Site of Chahar Metropolitan Administration place it in Qiaoxi District, Zhangjiakou City.
+Former Site of Chahar Metropolitan Administration represents Government Office heritage in Qiaoxi District, Zhangjiakou City. Former Site of Chahar Metropolitan Administration is associated with Government Office in Qiaoxi District. Former Site of Chahar Metropolitan Administration joined the national list in 2006 near Zhangjiakou City. Records for Former Site of Chahar Metropolitan Administration place it in Qiaoxi District, Zhangjiakou City.
 
 ## History
 Former Site of Chahar Metropolitan Administration has 1914—1928 origins in Zhangjiakou City. Former Site of Chahar Metropolitan Administration shaped the Qiaoxi District landscape across the 1914—1928 era. Former Site of Chahar Metropolitan Administration remains a landmark landmark in Qiaoxi District, Zhangjiakou City.

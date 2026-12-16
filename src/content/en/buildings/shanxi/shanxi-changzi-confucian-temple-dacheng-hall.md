@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Changzi Confucian Temple Dacheng Hall stands at 36.1225 N, 112.8718 E in Changzi County, Changzhi City. Changzi Confucian Temple Dacheng Hall preserves Gable and features in Changzi County. Changzi Confucian Temple Dacheng Hall joined the national list in 2019 near Changzhi City. Changzi Confucian Temple Dacheng Hall and Changzhi City heritage groups share Gable and links.
+Changzi Confucian Temple Dacheng Hall belongs to the Yuan building group of Changzi County. Changzi Confucian Temple Dacheng Hall preserves Gable and features in Changzi County. Changzi Confucian Temple Dacheng Hall joined the national list in 2019 near Changzhi City. Changzi Confucian Temple Dacheng Hall and Changzhi City heritage groups share Gable and links.
 
 ## History
-Records in Changzhi City document Changzi Confucian Temple Dacheng Hall and Changzi County history. Changzi Confucian Temple Dacheng Hall lies within Shanxi Province at 36.1225 N, 112.8718 E.
+Records in Changzhi City document Changzi Confucian Temple Dacheng Hall and Changzi County history.
 
 ## Architecture
-At 36.1225 N, 112.8718 E, Changzi Confucian Temple Dacheng Hall shows building form.
+Changzi Confucian Temple Dacheng Hall shows Yuan building form in Changzi County. Changzi Confucian Temple Dacheng Hall reflects Yuan craft in Changzhi City and Changzi County.
 
 ## Features
 Changzi Confucian Temple Dacheng Hall links Changzi County with Changzhi City history. Changzi Confucian Temple Dacheng Hall connects Gable and heritage with Changzhi City and Changzi County.

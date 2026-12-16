@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhaobi Mountain Copper Mine Site represents Bronze Culture heritage in Shapotou District, Zhongwei City. Zhaobi Mountain Copper Mine Site preserves Bronze Culture features in Shapotou District. Zhaobi Mountain Copper Mine Site joined the national list in 2006 near Zhongwei City. Zhaobi Mountain Copper Mine Site remains a site landmark in Shapotou District, Zhongwei City.
+Zhaobi Mountain Copper Mine Site is a Han site recorded in Zhongwei City. Zhaobi Mountain Copper Mine Site preserves Bronze Culture features in Shapotou District. Zhaobi Mountain Copper Mine Site joined the national list in 2006 near Zhongwei City. Zhaobi Mountain Copper Mine Site remains a site landmark in Shapotou District, Zhongwei City.
 
 ## History
 Zhaobi Mountain Copper Mine Site in Shapotou District spans the Han era. Zhaobi Mountain Copper Mine Site keeps Bronze Culture traditions near Zhongwei City. Zhaobi Mountain Copper Mine Site and Zhongwei City heritage groups share Bronze Culture links.

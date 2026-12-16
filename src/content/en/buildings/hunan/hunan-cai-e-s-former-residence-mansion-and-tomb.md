@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Cai E's Former Residence, Mansion, and Tomb stands at 27.1010 N, 110.5886 E in Dongkou County, Shaoyang City. Cai E's Former Residence, Mansion, and Tomb preserves Celebrity Former features in Dongkou County. Cai E's Former Residence, Mansion, and Tomb joined the national list in 2006 near Shaoyang City. Records for Cai E's Former Residence, Mansion, and Tomb place it in Dongkou County, Shaoyang City.
+Cai E's Former Residence, Mansion, and Tomb belongs to the Republic landmark group of Dongkou County. Cai E's Former Residence, Mansion, and Tomb preserves Celebrity Former features in Dongkou County. Cai E's Former Residence, Mansion, and Tomb joined the national list in 2006 near Shaoyang City. Records for Cai E's Former Residence, Mansion, and Tomb place it in Dongkou County, Shaoyang City.
 
 ## History
 Cai E's Former Residence, Mansion, and Tomb reflects Republic life in Dongkou County. Cai E's Former Residence, Mansion, and Tomb reflects Republic building practice in Dongkou County.
 
 ## Architecture
-At 27.1010 N, 110.5886 E, Cai E's Former Residence, Mansion, and Tomb shows landmark form.
+Cai E's Former Residence, Mansion, and Tomb shows Republic landmark form in Dongkou County. Cai E's Former Residence, Mansion, and Tomb carries Celebrity Former heritage in Dongkou County, Shaoyang City.
 
 ## Features
 Cai E's Former Residence, Mansion, and Tomb connects Celebrity Former practice with Dongkou County.

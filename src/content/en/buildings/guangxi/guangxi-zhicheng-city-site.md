@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhicheng City Site stands at 23.5187 N, 108.6355 E in Shanglin County, Nanning City. Zhicheng City Site preserves Zhuang features in Shanglin County. Zhicheng City Site joined the national list in 2006 near Nanning City. Zhicheng City Site remains a site landmark in Shanglin County, Nanning City.
+Zhicheng City Site belongs to the Tang site group of Shanglin County. Zhicheng City Site preserves Zhuang features in Shanglin County. Zhicheng City Site joined the national list in 2006 near Nanning City. Zhicheng City Site remains a site landmark in Shanglin County, Nanning City.
 
 ## History
 Records in Nanning City document Zhicheng City Site and Shanglin County history. Local records place Zhicheng City Site within Shanglin County history. Zhicheng City Site is recorded as Tang site in Shanglin County.
 
 ## Architecture
-At 23.5187 N, 108.6355 E, Zhicheng City Site shows site form. Zhicheng City Site sits in Shanglin County with Zhuang features.
+Zhicheng City Site shows Tang site form in Shanglin County. Zhicheng City Site sits in Shanglin County with Zhuang features.
 
 ## Features
 Zhicheng City Site gives Shanglin County a Tang reference within Nanning City. Protecting Zhicheng City Site shapes Shanglin County and Nanning City.

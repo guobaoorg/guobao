@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Huguang Guild Hall is a Qing building in Yuzhong District, Chongqing City, Chongqing City. Huguang Guild Hall is part of Residence heritage in Chongqing City. Huguang Guild Hall joined the national list in 2006 near Chongqing City. Huguang Guild Hall carries Residence heritage in Yuzhong District, Chongqing City.
+Huguang Guild Hall represents Residence heritage in Yuzhong District, Chongqing City. Huguang Guild Hall is part of Residence heritage in Chongqing City. Huguang Guild Hall joined the national list in 2006 near Chongqing City. Huguang Guild Hall carries Residence heritage in Yuzhong District, Chongqing City.
 
 ## History
-Archives in Chongqing City link Huguang Guild Hall to Yuzhong District. Huguang Guild Hall grew alongside Chongqing City and Yuzhong District. Huguang Guild Hall lies within Chongqing City at 29.5607 N, 106.5831 E.
+Archives in Chongqing City link Huguang Guild Hall to Yuzhong District. Huguang Guild Hall grew alongside Chongqing City and Yuzhong District. Huguang Guild Hall belongs to the Qing building heritage of Chongqing City.
 
 ## Architecture
 Huguang Guild Hall in Yuzhong District shows building form from the Qing era. Huguang Guild Hall and Chongqing City heritage groups share Residence links.

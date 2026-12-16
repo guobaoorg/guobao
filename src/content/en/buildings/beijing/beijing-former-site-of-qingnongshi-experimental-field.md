@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Qingnongshi Experimental Field stands at 39.9389 N, 116.3243 E in Haidian District, Beijing City. Former Site of Qingnongshi Experimental Field is associated with Sino-Western Fusion in Haidian District. Former Site of Qingnongshi Experimental Field joined the national list in 2006 near Beijing City. Former Site of Qingnongshi Experimental Field remains a landmark landmark in Haidian District, Beijing City.
+Former Site of Qingnongshi Experimental Field belongs to the Qing landmark group of Haidian District. Former Site of Qingnongshi Experimental Field is associated with Sino-Western Fusion in Haidian District. Former Site of Qingnongshi Experimental Field joined the national list in 2006 near Beijing City. Former Site of Qingnongshi Experimental Field remains a landmark landmark in Haidian District, Beijing City.
 
 ## History
 Former Site of Qingnongshi Experimental Field reflects Qing life in Haidian District. Former Site of Qingnongshi Experimental Field shaped the Haidian District landscape across the Qing era. Former Site of Qingnongshi Experimental Field carries Sino-Western Fusion heritage in Haidian District, Beijing City.

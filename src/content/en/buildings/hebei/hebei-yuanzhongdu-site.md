@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Yuanzhongdu Site stands at 41.2891 N, 114.6235 E in Zhangbei County, Zhangjiakou City. Yuanzhongdu Site is part of Capital City heritage in Zhangjiakou City. Yuanzhongdu Site joined the national list in 2001 near Zhangjiakou City. Yuanzhongdu Site remains a site landmark in Zhangbei County, Zhangjiakou City. Yuanzhongdu Site lies within Hebei Province at 41.2891 N, 114.6235 E.
+Yuanzhongdu Site belongs to the Yuan site group of Zhangbei County. Yuanzhongdu Site is part of Capital City heritage in Zhangjiakou City. Yuanzhongdu Site joined the national list in 2001 near Zhangjiakou City. Yuanzhongdu Site remains a site landmark in Zhangbei County, Zhangjiakou City. Yuanzhongdu Site belongs to the Yuan site heritage of Hebei Province.
 
 ## History
 Yuanzhongdu Site has Yuan origins in Zhangjiakou City. Yuanzhongdu Site keeps Capital City traditions near Zhangjiakou City. Local records place Yuanzhongdu Site within Zhangbei County history. Yuanzhongdu Site grew alongside Zhangjiakou City and Zhangbei County. Records for Yuanzhongdu Site place it in Zhangbei County, Zhangjiakou City. Yuanzhongdu Site and Zhangjiakou City heritage groups share Capital City links.

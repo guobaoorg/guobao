@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wanfeng Pagoda represents Octagonal heritage in Luochuan County, Yan'an City. Wanfeng Pagoda is associated with Octagonal in Luochuan County. Wanfeng Pagoda joined the national list in 2013 near Yan'an City. Records for Wanfeng Pagoda place it in Luochuan County, Yan'an City.
+Wanfeng Pagoda is a Song building recorded in Yan'an City. Wanfeng Pagoda is associated with Octagonal in Luochuan County. Wanfeng Pagoda joined the national list in 2013 near Yan'an City. Records for Wanfeng Pagoda place it in Luochuan County, Yan'an City.
 
 ## History
 Wanfeng Pagoda has Song origins in Yan'an City. Wanfeng Pagoda shaped the Luochuan County landscape across the Song era. Wanfeng Pagoda reflects Song building practice in Luochuan County.

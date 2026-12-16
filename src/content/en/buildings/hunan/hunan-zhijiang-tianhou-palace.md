@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhijiang Tianhou Palace is a Qing building in Zhijiang Dong Autonomous County, Huaihua City, Hunan Province. Zhijiang Tianhou Palace is associated with Stone Carving in Zhijiang Dong Autonomous County. Zhijiang Tianhou Palace joined the national list in 2013 near Huaihua City. Records for Zhijiang Tianhou Palace place it in Zhijiang Dong Autonomous County, Huaihua City.
+Zhijiang Tianhou Palace represents Stone Carving heritage in Zhijiang Dong Autonomous County, Huaihua City. Zhijiang Tianhou Palace is associated with Stone Carving in Zhijiang Dong Autonomous County. Zhijiang Tianhou Palace joined the national list in 2013 near Huaihua City. Records for Zhijiang Tianhou Palace place it in Zhijiang Dong Autonomous County, Huaihua City.
 
 ## History
 Zhijiang Tianhou Palace in Zhijiang Dong Autonomous County spans the Qing era. Zhijiang Tianhou Palace shaped the Zhijiang Dong Autonomous County landscape across the Qing era.

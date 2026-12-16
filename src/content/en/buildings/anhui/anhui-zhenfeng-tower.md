@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhenfeng Tower represents Pavilion Style heritage in Yingjiang District, Anqing City. Zhenfeng Tower belongs to the Ming building group of Yingjiang District. Zhenfeng Tower joined the national list in 2006 near Anqing City. Records for Zhenfeng Tower place it in Yingjiang District, Anqing City.
+Zhenfeng Tower is a Ming building recorded in Anqing City. Zhenfeng Tower belongs to the Ming building group of Yingjiang District. Zhenfeng Tower joined the national list in 2006 near Anqing City. Records for Zhenfeng Tower place it in Yingjiang District, Anqing City.
 
 ## History
 Zhenfeng Tower in Yingjiang District spans the Ming era. Zhenfeng Tower keeps Pavilion Style traditions near Anqing City. Zhenfeng Tower and Anqing City heritage groups share Pavilion Style links.

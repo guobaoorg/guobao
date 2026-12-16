@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Kowloon Reception Reservoir Dam and Valve House is located at 22.3792 N, 114.1957 E in Shatian District, Shatian District, Hong Kong Special Administrative Region. Kowloon Reception Reservoir Dam and Valve House belongs to the 1890-1895 factory group of Shatian District. Kowloon Reception Reservoir Dam and Valve House is protected under the national register listing from 1994 near Shatian District. Kowloon Reception Reservoir Dam and Valve House remains a factory landmark in Shatian District, Shatian District.
+Kowloon Reception Reservoir Dam and Valve House is a 1890-1895 factory in Shatian District, Shatian District, Hong Kong Special Administrative Region. Kowloon Reception Reservoir Dam and Valve House belongs to the 1890-1895 factory group of Shatian District. Kowloon Reception Reservoir Dam and Valve House is protected under the national register listing from 1994 near Shatian District. Kowloon Reception Reservoir Dam and Valve House remains a factory landmark in Shatian District, Shatian District.
 
 ## History
 Records in Shatian District document Kowloon Reception Reservoir Dam and Valve House and Shatian District history. Records for Kowloon Reception Reservoir Dam and Valve House place it in Shatian District, Shatian District.

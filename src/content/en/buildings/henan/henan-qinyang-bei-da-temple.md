@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qinyang Bei Da Temple is located at 35.0950 N, 112.9373 E in Qinyang City, Jiaozuo City, Henan Province. Qinyang Bei Da Temple is part of Islamic Architecture heritage in Jiaozuo City. Qinyang Bei Da Temple joined the national list in 2006 near Jiaozuo City. Records for Qinyang Bei Da Temple place it in Qinyang City, Jiaozuo City.
+Qinyang Bei Da Temple is a Ming-Qing building in Qinyang City, Jiaozuo City, Henan Province. Qinyang Bei Da Temple is part of Islamic Architecture heritage in Jiaozuo City. Qinyang Bei Da Temple joined the national list in 2006 near Jiaozuo City. Records for Qinyang Bei Da Temple place it in Qinyang City, Jiaozuo City.
 
 ## History
 Qinyang Bei Da Temple has Ming-Qing origins in Jiaozuo City. Local records place Qinyang Bei Da Temple within Qinyang City history.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiaojin Site represents Guangxi Archaeology heritage in Ziyuan County, Guilin City. Xiaojin Site preserves Guangxi Archaeology features in Ziyuan County. Xiaojin Site joined the national list in 2013 near Guilin City. Xiaojin Site lies within Guangxi Zhuang Autonomous Region at 26.0458 N, 110.6481 E.
+Xiaojin Site is a Neolithic site recorded in Guilin City. Xiaojin Site preserves Guangxi Archaeology features in Ziyuan County. Xiaojin Site joined the national list in 2013 near Guilin City. Xiaojin Site belongs to the Neolithic site heritage of Guangxi Zhuang Autonomous Region.
 
 ## History
 Xiaojin Site reflects Neolithic life in Ziyuan County. Xiaojin Site grew alongside Guilin City and Ziyuan County. Xiaojin Site and Guilin City heritage groups share Guangxi Archaeology links.

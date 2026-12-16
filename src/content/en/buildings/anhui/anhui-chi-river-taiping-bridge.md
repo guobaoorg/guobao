@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Chi River Taiping Bridge is located at 32.5225 N, 117.9405 E in Dingyuan County, Chuzhou City, Anhui Province. Chi River Taiping Bridge lies in Anhui Province, within Chuzhou City and Dingyuan County. Chi River Taiping Bridge joined the national list in 2019 near Chuzhou City. Chi River Taiping Bridge remains a building landmark in Dingyuan County, Chuzhou City.
+Chi River Taiping Bridge is a Ming and building in Dingyuan County, Chuzhou City, Anhui Province. Chi River Taiping Bridge lies in Anhui Province, within Chuzhou City and Dingyuan County. Chi River Taiping Bridge joined the national list in 2019 near Chuzhou City. Chi River Taiping Bridge remains a building landmark in Dingyuan County, Chuzhou City.
 
 ## History
-Chi River Taiping Bridge in Dingyuan County spans the Ming and era. Chi River Taiping Bridge grew alongside Chuzhou City and Dingyuan County.
+Chi River Taiping Bridge in Dingyuan County spans the Ming and era. Chi River Taiping Bridge grew alongside Chuzhou City and Dingyuan County. Records for Chi River Taiping Bridge place it in Dingyuan County, Chuzhou City.
 
 ## Architecture
 Chi River Taiping Bridge shows Ming and building features in Dingyuan County. Chi River Taiping Bridge sits in Dingyuan County with Bridge features.

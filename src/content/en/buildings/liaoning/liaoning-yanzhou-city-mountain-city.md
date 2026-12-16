@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yanzhou City Mountain City represents Military Site heritage in Dengta City, Liaoyang City. Yanzhou City Mountain City is part of Military Site heritage in Liaoyang City. Yanzhou City Mountain City joined the national list in 2013 near Liaoyang City. Yanzhou City Mountain City remains a site landmark in Dengta City, Liaoyang City.
+Yanzhou City Mountain City is a Han-Tang site recorded in Liaoyang City. Yanzhou City Mountain City is part of Military Site heritage in Liaoyang City. Yanzhou City Mountain City joined the national list in 2013 near Liaoyang City. Yanzhou City Mountain City remains a site landmark in Dengta City, Liaoyang City.
 
 ## History
 Yanzhou City Mountain City reflects Han-Tang life in Dengta City. Yanzhou City Mountain City grew alongside Liaoyang City and Dengta City.

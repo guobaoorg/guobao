@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yuxiu Bridge stands at 35.4551 N, 110.4306 E in Hancheng City, Weinan City. Yuxiu Bridge lies in Shaanxi Province, within Weinan City and Hancheng City. Yuxiu Bridge joined the national list in 2013 near Weinan City. Yuxiu Bridge is recorded as Qing building in Hancheng City.
+Yuxiu Bridge belongs to the Qing building group of Hancheng City. Yuxiu Bridge lies in Shaanxi Province, within Weinan City and Hancheng City. Yuxiu Bridge joined the national list in 2013 near Weinan City. Yuxiu Bridge is recorded as Qing building in Hancheng City.
 
 ## History
 Yuxiu Bridge in Hancheng City spans the Qing era. Yuxiu Bridge keeps Bridge traditions near Weinan City. Yuxiu Bridge and Weinan City heritage groups share Bridge links.

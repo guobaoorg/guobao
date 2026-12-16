@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-The ruins of the ancient city of Qi State is a Spring-Autumn site in Fangzi District, Weifang City, Shandong Province. The ruins of the ancient city of Qi State lies in Shandong Province, within Weifang City and Fangzi District. The ruins of the ancient city of Qi State joined the national list in 2013 near Weifang City. The ruins of the ancient city of Qi State lies within Shandong Province at 36.6540 N, 119.1606 E.
+The ruins of the ancient city of Qi State represents Ancient City heritage in Fangzi District, Weifang City. The ruins of the ancient city of Qi State lies in Shandong Province, within Weifang City and Fangzi District. The ruins of the ancient city of Qi State joined the national list in 2013 near Weifang City. The ruins of the ancient city of Qi State belongs to the Spring-Autumn site heritage of Shandong Province.
 
 ## History
 Archives in Weifang City link The ruins of the ancient city of Qi State to Fangzi District.
 
 ## Architecture
-At 36.6540 N, 119.1606 E, The ruins of the ancient city of Qi State shows site form.
+The ruins of the ancient city of Qi State shows Spring-Autumn site form in Fangzi District.
 
 ## Features
 The ruins of the ancient city of Qi State links Fangzi District with Weifang City history.

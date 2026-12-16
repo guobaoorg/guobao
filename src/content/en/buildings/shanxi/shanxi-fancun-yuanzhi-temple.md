@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fancun Yuanzhi Temple stands at 37.4811 N, 112.7875 E in Taigu County, Jinzhong City. Fancun Yuanzhi Temple belongs to the Ming-Qing building group of Taigu County. Fancun Yuanzhi Temple joined the national list in 2013 near Jinzhong City. Records for Fancun Yuanzhi Temple place it in Taigu County, Jinzhong City.
+Fancun Yuanzhi Temple belongs to the Ming-Qing building group of Taigu County. Fancun Yuanzhi Temple is part of Chinese Buddhism heritage in Jinzhong City. Fancun Yuanzhi Temple joined the national list in 2013 near Jinzhong City. Records for Fancun Yuanzhi Temple place it in Taigu County, Jinzhong City.
 
 ## History
 Fancun Yuanzhi Temple in Taigu County spans the Ming-Qing era. Fancun Yuanzhi Temple grew alongside Jinzhong City and Taigu County. Fancun Yuanzhi Temple reflects Ming-Qing building practice in Taigu County.

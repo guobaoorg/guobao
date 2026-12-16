@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhoucun Dongyue Temple is a Song-Qing building in Zezhou County, Jincheng City, Shanxi Province. Zhoucun Dongyue Temple belongs to the Song-Qing building group of Zezhou County. Zhoucun Dongyue Temple joined the national list in 2006 near Jincheng City. Zhoucun Dongyue Temple remains a building landmark in Zezhou County, Jincheng City.
+Zhoucun Dongyue Temple represents Theater Stage heritage in Zezhou County, Jincheng City. Zhoucun Dongyue Temple belongs to the Song-Qing building group of Zezhou County. Zhoucun Dongyue Temple joined the national list in 2006 near Jincheng City. Zhoucun Dongyue Temple remains a building landmark in Zezhou County, Jincheng City.
 
 ## History
 Zhoucun Dongyue Temple in Zezhou County spans the Song-Qing era. Local records place Zhoucun Dongyue Temple within Zezhou County history. Zhoucun Dongyue Temple is recorded as Song-Qing building in Zezhou County.

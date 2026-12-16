@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Changle Longwang Temple Main Hall stands at 36.6662 N, 113.5547 E in Shexian County, Handan City. Changle Longwang Temple Main Hall is associated with Ancient Architecture in Shexian County. Changle Longwang Temple Main Hall joined the national list in 2013 near Handan City. Changle Longwang Temple Main Hall and Handan City heritage groups share Ancient Architecture links.
+Changle Longwang Temple Main Hall belongs to the Yuan building group of Shexian County. Changle Longwang Temple Main Hall is associated with Ancient Architecture in Shexian County. Changle Longwang Temple Main Hall joined the national list in 2013 near Handan City. Changle Longwang Temple Main Hall and Handan City heritage groups share Ancient Architecture links.
 
 ## History
 Archives in Handan City link Changle Longwang Temple Main Hall to Shexian County. Changle Longwang Temple Main Hall remains a building landmark in Shexian County, Handan City.

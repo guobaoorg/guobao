@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Menglian Xuanfu Office is located at 22.3482 N, 99.5600 E in Menglian Dai Lahu Wa Autonomous County, Pu'er City, Yunnan Province. Menglian Xuanfu Office lies in Yunnan Province, within Pu'er City and Menglian Dai Lahu Wa Autonomous County. Menglian Xuanfu Office joined the national list in 2006 near Pu'er City. Menglian Xuanfu Office remains a building landmark in Menglian Dai Lahu Wa Autonomous County, Pu'er City.
+Menglian Xuanfu Office is a Qing building in Menglian Dai Lahu Wa Autonomous County, Pu'er City, Yunnan Province. Menglian Xuanfu Office lies in Yunnan Province, within Pu'er City and Menglian Dai Lahu Wa Autonomous County. Menglian Xuanfu Office joined the national list in 2006 near Pu'er City. Menglian Xuanfu Office remains a building landmark in Menglian Dai Lahu Wa Autonomous County, Pu'er City.
 
 ## History
-Archives in Pu'er City link Menglian Xuanfu Office to Menglian Dai Lahu Wa Autonomous County. Menglian Xuanfu Office lies within Yunnan Province at 22.3482 N, 99.5600 E.
+Archives in Pu'er City link Menglian Xuanfu Office to Menglian Dai Lahu Wa Autonomous County. Menglian Xuanfu Office belongs to the Qing building heritage of Yunnan Province.
 
 ## Architecture
 Menglian Xuanfu Office retains Wooden Structure features near Menglian Dai Lahu Wa Autonomous County.

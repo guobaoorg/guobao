@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wanshou Temple Sanfo Hall in Luxi is located at 24.5350 N, 103.7642 E in Luxi County, Honghe Hani and Yi Autonomous Prefecture, Yunnan Province. Wanshou Temple Sanfo Hall in Luxi preserves Chinese Buddhism features in Luxi County. Wanshou Temple Sanfo Hall in Luxi joined the national list in 2019 near Honghe Hani and Yi Autonomous Prefecture. Wanshou Temple Sanfo Hall in Luxi reflects Ming building practice in Luxi County.
+Wanshou Temple Sanfo Hall in Luxi is a Ming building in Luxi County, Honghe Hani and Yi Autonomous Prefecture, Yunnan Province. Wanshou Temple Sanfo Hall in Luxi preserves Chinese Buddhism features in Luxi County. Wanshou Temple Sanfo Hall in Luxi joined the national list in 2019 near Honghe Hani and Yi Autonomous Prefecture. Wanshou Temple Sanfo Hall in Luxi reflects Ming building practice in Luxi County.
 
 ## History
 Records in Honghe Hani and Yi Autonomous Prefecture document Wanshou Temple Sanfo Hall in Luxi and Luxi County history.

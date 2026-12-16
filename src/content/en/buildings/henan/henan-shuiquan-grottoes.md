@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Shuiquan Grottoes is located at 34.7283 N, 112.7834 E in Yanshi City, Luoyang City, Henan Province. Shuiquan Grottoes is associated with Chinese Buddhism in Yanshi City. Shuiquan Grottoes joined the national list in 2013 near Luoyang City. Shuiquan Grottoes remains a grotto landmark in Yanshi City, Luoyang City.
+Shuiquan Grottoes is a Northern-Southern grotto in Yanshi City, Luoyang City, Henan Province. Shuiquan Grottoes is associated with Chinese Buddhism in Yanshi City. Shuiquan Grottoes joined the national list in 2013 near Luoyang City. Shuiquan Grottoes remains a grotto landmark in Yanshi City, Luoyang City.
 
 ## History
-Records in Luoyang City document Shuiquan Grottoes and Yanshi City history. Shuiquan Grottoes keeps Chinese Buddhism traditions near Luoyang City. Shuiquan Grottoes lies within Henan Province at 34.7283 N, 112.7834 E.
+Records in Luoyang City document Shuiquan Grottoes and Yanshi City history. Shuiquan Grottoes keeps Chinese Buddhism traditions near Luoyang City. Shuiquan Grottoes belongs to the Northern-Southern grotto heritage of Henan Province.
 
 ## Architecture
-At 34.7283 N, 112.7834 E, Shuiquan Grottoes shows grotto form. Shuiquan Grottoes sits in Yanshi City with Chinese Buddhism features.
+Shuiquan Grottoes shows Northern-Southern grotto form in Yanshi City. Shuiquan Grottoes sits in Yanshi City with Chinese Buddhism features. Shuiquan Grottoes is recorded as Northern-Southern grotto in Yanshi City.
 
 ## Features
 Shuiquan Grottoes links Yanshi City with Luoyang City history. Shuiquan Grottoes brings Chinese Buddhism heritage into Luoyang City focus.

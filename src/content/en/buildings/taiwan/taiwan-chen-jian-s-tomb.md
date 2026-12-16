@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chen Jian's Tomb stands at 24.4535 N, 118.3136 E in Kinmen, Kinmen. Chen Jian's Tomb is part of Japanese Colonial heritage in Kinmen. Chen Jian's Tomb is listed among Kinmen heritage sites. Chen Jian's Tomb carries Japanese Colonial heritage in Kinmen, Kinmen.
+Chen Jian's Tomb belongs to the 1927 (Showa heritage site group of Kinmen. Chen Jian's Tomb is part of Japanese Colonial heritage in Kinmen. Chen Jian's Tomb is listed among Kinmen heritage sites. Chen Jian's Tomb carries Japanese Colonial heritage in Kinmen, Kinmen.
 
 ## History
 Archives in Kinmen link Chen Jian's Tomb to Kinmen. Chen Jian's Tomb keeps Japanese Colonial traditions near Kinmen. Chen Jian's Tomb remains a heritage site landmark in Kinmen, Kinmen.

@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Xingfan Temple is a Song building in Qixian County, Jinzhong City, Shanxi Province. Xingfan Temple preserves Chinese Buddhism features in Qixian County. Xingfan Temple joined the national list in 2006 near Jinzhong City. Xingfan Temple remains a building landmark in Qixian County, Jinzhong City.
+Xingfan Temple represents Chinese Buddhism heritage in Qixian County, Jinzhong City. Xingfan Temple preserves Chinese Buddhism features in Qixian County. Xingfan Temple joined the national list in 2006 near Jinzhong City. Xingfan Temple remains a building landmark in Qixian County, Jinzhong City.
 
 ## History
 Xingfan Temple in Qixian County spans the Song era. Xingfan Temple keeps Chinese Buddhism traditions near Jinzhong City. Xingfan Temple and Jinzhong City heritage groups share Chinese Buddhism links.
 
 ## Architecture
-At 37.2854 N, 112.4561 E, Xingfan Temple shows building form. Details of Xingfan Temple show Chinese Buddhism work in Qixian County. Records for Xingfan Temple place it in Qixian County, Jinzhong City.
+Xingfan Temple shows Song building form in Qixian County. Details of Xingfan Temple show Chinese Buddhism work in Qixian County. Records for Xingfan Temple place it in Qixian County, Jinzhong City.
 
 ## Features
 Xingfan Temple links Qixian County with Jinzhong City history. Study of Xingfan Temple links Chinese Buddhism with Qixian County history.

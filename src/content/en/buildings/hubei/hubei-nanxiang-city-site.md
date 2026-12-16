@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Nanxiang City Site represents City Wall heritage in Yuan'an County, Yichang City. Nanxiang City Site is associated with City Wall in Yuan'an County. Nanxiang City Site joined the national list in 2013 near Yichang City. Nanxiang City Site carries City Wall heritage in Yuan'an County, Yichang City.
+Nanxiang City Site is a Warring-States site recorded in Yichang City. Nanxiang City Site is associated with City Wall in Yuan'an County. Nanxiang City Site joined the national list in 2013 near Yichang City. Nanxiang City Site carries City Wall heritage in Yuan'an County, Yichang City.
 
 ## History
 Records in Yichang City document Nanxiang City Site and Yuan'an County history. Nanxiang City Site grew alongside Yichang City and Yuan'an County. Nanxiang City Site is recorded as Warring-States site in Yuan'an County.

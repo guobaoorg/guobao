@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Guangde Temple is a Song-Qing building in Chuanshan District, Suining City, Sichuan Province. Guangde Temple belongs to the Song-Qing building group of Chuanshan District. Guangde Temple joined the national list in 2006 near Suining City. Guangde Temple is recorded as Song-Qing building in Chuanshan District.
+Guangde Temple represents Chinese Buddhism heritage in Chuanshan District, Suining City. Guangde Temple belongs to the Song-Qing building group of Chuanshan District. Guangde Temple joined the national list in 2006 near Suining City. Guangde Temple is recorded as Song-Qing building in Chuanshan District.
 
 ## History
-Records in Suining City document Guangde Temple and Chuanshan District history. Local records place Guangde Temple within Chuanshan District history. Guangde Temple lies within Sichuan Province at 30.4957 N, 105.5648 E.
+Records in Suining City document Guangde Temple and Chuanshan District history. Local records place Guangde Temple within Chuanshan District history. Guangde Temple belongs to the Song-Qing building heritage of Sichuan Province.
 
 ## Architecture
 Guangde Temple preserves Chinese Buddhism details in Suining City. Guangde Temple sits in Chuanshan District with Chinese Buddhism features. Guangde Temple and Suining City heritage groups share Chinese Buddhism links.

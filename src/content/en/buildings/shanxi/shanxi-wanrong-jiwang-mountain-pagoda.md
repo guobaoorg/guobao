@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wanrong Jiwang Mountain Pagoda stands at 35.4157 N, 110.8325 E in Wanrong County, Yuncheng City. Wanrong Jiwang Mountain Pagoda is part of Dense-eave Style heritage in Yuncheng City. Wanrong Jiwang Mountain Pagoda joined the national list in 2013 near Yuncheng City. Wanrong Jiwang Mountain Pagoda and Yuncheng City heritage groups share Dense-eave Style links.
+Wanrong Jiwang Mountain Pagoda belongs to the Song building group of Wanrong County. Wanrong Jiwang Mountain Pagoda is part of Dense-eave Style heritage in Yuncheng City. Wanrong Jiwang Mountain Pagoda joined the national list in 2013 near Yuncheng City. Wanrong Jiwang Mountain Pagoda and Yuncheng City heritage groups share Dense-eave Style links.
 
 ## History
 Wanrong Jiwang Mountain Pagoda in Wanrong County spans the Song era. Wanrong Jiwang Mountain Pagoda grew alongside Yuncheng City and Wanrong County. Wanrong Jiwang Mountain Pagoda carries Dense-eave Style heritage in Wanrong County, Yuncheng City.

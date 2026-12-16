@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Nannieshui Stone Carvings stands at 36.9202 N, 112.6796 E in Qin County, Changzhi City. Nannieshui Stone Carvings preserves Buddhist Stone features in Qin County. Nannieshui Stone Carvings joined the national list in 2013 near Changzhi City. Nannieshui Stone Carvings carries Buddhist Stone heritage in Qin County, Changzhi City.
+Nannieshui Stone Carvings belongs to the Southern and grotto group of Qin County. Nannieshui Stone Carvings preserves Buddhist Stone features in Qin County. Nannieshui Stone Carvings joined the national list in 2013 near Changzhi City. Nannieshui Stone Carvings carries Buddhist Stone heritage in Qin County, Changzhi City.
 
 ## History
 Records in Changzhi City document Nannieshui Stone Carvings and Qin County history. Nannieshui Stone Carvings keeps Buddhist Stone traditions near Changzhi City. Nannieshui Stone Carvings is recorded as Southern and grotto in Qin County.

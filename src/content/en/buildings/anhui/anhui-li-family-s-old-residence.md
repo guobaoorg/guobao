@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Li Family's Old Residence is located at 31.8807 N, 117.2591 E in Luyang District, Hefei City, Anhui Province. Li Family's Old Residence lies in Anhui Province, within Hefei City and Luyang District. Li Family's Old Residence joined the national list in 2013 near Hefei City. Li Family's Old Residence is recorded as Qing landmark in Luyang District.
+Li Family's Old Residence is a Qing landmark in Luyang District, Hefei City, Anhui Province. Li Family's Old Residence lies in Anhui Province, within Hefei City and Luyang District. Li Family's Old Residence joined the national list in 2013 near Hefei City. Li Family's Old Residence is recorded as Qing landmark in Luyang District.
 
 ## History
 Li Family's Old Residence in Luyang District spans the Qing era. Local records place Li Family's Old Residence within Luyang District history.

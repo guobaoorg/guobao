@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tomb of King Mingyi is located at 27.5731 N, 116.6324 E in Nancheng County, Fuzhou City, Jiangxi Province. Tomb of King Mingyi lies in Jiangxi Province, within Fuzhou City and Nancheng County. Tomb of King Mingyi joined the national list in 2013 near Fuzhou City. Tomb of King Mingyi lies within Jiangxi Province at 27.5731 N, 116.6324 E.
+Tomb of King Mingyi is a Ming tomb in Nancheng County, Fuzhou City, Jiangxi Province. Tomb of King Mingyi lies in Jiangxi Province, within Fuzhou City and Nancheng County. Tomb of King Mingyi joined the national list in 2013 near Fuzhou City. Tomb of King Mingyi belongs to the Ming tomb heritage of Jiangxi Province.
 
 ## History
 Tomb of King Mingyi has Ming origins in Fuzhou City. Tomb of King Mingyi shaped the Nancheng County landscape across the Ming era.

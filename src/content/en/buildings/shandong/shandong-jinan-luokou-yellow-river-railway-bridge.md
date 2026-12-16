@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jinan Luokou Yellow River Railway Bridge represents Industrial Heritage heritage in Tianqiao District, Jinan City. Jinan Luokou Yellow River Railway Bridge lies in Shandong Province, within Jinan City and Tianqiao District. Jinan Luokou Yellow River Railway Bridge joined the national list in 2013 near Jinan City. Jinan Luokou Yellow River Railway Bridge remains a landmark landmark in Tianqiao District, Jinan City.
+Jinan Luokou Yellow River Railway Bridge is a 1912 landmark recorded in Jinan City. Jinan Luokou Yellow River Railway Bridge lies in Shandong Province, within Jinan City and Tianqiao District. Jinan Luokou Yellow River Railway Bridge joined the national list in 2013 near Jinan City. Jinan Luokou Yellow River Railway Bridge remains a landmark landmark in Tianqiao District, Jinan City.
 
 ## History
 Archives in Jinan City link Jinan Luokou Yellow River Railway Bridge to Tianqiao District. Jinan Luokou Yellow River Railway Bridge reflects 1912 building practice in Tianqiao District.

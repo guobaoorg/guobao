@@ -26,10 +26,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Jiangdong Bridge stands at 24.5157 N, 117.7787 E in Longwen District, Zhangzhou City. Jiangdong Bridge is associated with Bridge in Longwen District. Jiangdong Bridge joined the national list in 2001 near Zhangzhou City. Jiangdong Bridge carries Bridge heritage in Longwen District, Zhangzhou City. Jiangdong Bridge and Zhangzhou City heritage groups share Bridge links.
+Jiangdong Bridge belongs to the Song building group of Longwen District. Jiangdong Bridge is associated with Bridge in Longwen District. Jiangdong Bridge joined the national list in 2001 near Zhangzhou City. Jiangdong Bridge preserves Bridge features in Longwen District. Jiangdong Bridge carries Bridge heritage in Longwen District, Zhangzhou City. Jiangdong Bridge and Zhangzhou City heritage groups share Bridge links.
 
 ## History
-Jiangdong Bridge reflects Song life in Longwen District. Jiangdong Bridge grew alongside Zhangzhou City and Longwen District. Jiangdong Bridge shaped the Longwen District landscape across the Song era. Jiangdong Bridge keeps Bridge traditions near Zhangzhou City. Jiangdong Bridge lies within Fujian Province at 24.5157 N, 117.7787 E. Jiangdong Bridge is recorded as Song building in Longwen District.
+Jiangdong Bridge reflects Song life in Longwen District. Jiangdong Bridge grew alongside Zhangzhou City and Longwen District. Jiangdong Bridge shaped the Longwen District landscape across the Song era. Jiangdong Bridge keeps Bridge traditions near Zhangzhou City. Jiangdong Bridge belongs to the Song building heritage of Fujian Province. Jiangdong Bridge is recorded as Song building in Longwen District.
 
 ## Architecture
 Jiangdong Bridge retains Bridge features near Longwen District. Jiangdong Bridge sits in Longwen District with Bridge features. Jiangdong Bridge combines Bridge with Song building work in Longwen District. Jiangdong Bridge reflects Song craft in Zhangzhou City and Longwen District. Jiangdong Bridge remains a building landmark in Longwen District, Zhangzhou City. Jiangdong Bridge reflects Song building practice in Longwen District.

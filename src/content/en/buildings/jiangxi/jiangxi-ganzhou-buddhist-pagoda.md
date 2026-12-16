@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ganzhou Buddhist Pagoda represents Pavilion Style heritage in Shicheng County, Ganzhou City. Ganzhou Buddhist Pagoda preserves Pavilion Style features in Shicheng County. Ganzhou Buddhist Pagoda joined the national list in 2006 near Ganzhou City. Ganzhou Buddhist Pagoda reflects Song building practice in Shicheng County.
+Ganzhou Buddhist Pagoda is a Song building recorded in Ganzhou City. Ganzhou Buddhist Pagoda preserves Pavilion Style features in Shicheng County. Ganzhou Buddhist Pagoda joined the national list in 2006 near Ganzhou City. Ganzhou Buddhist Pagoda reflects Song building practice in Shicheng County.
 
 ## History
 Ganzhou Buddhist Pagoda has Song origins in Ganzhou City. Ganzhou Buddhist Pagoda grew alongside Ganzhou City and Shicheng County. Ganzhou Buddhist Pagoda is recorded as Song building in Shicheng County.

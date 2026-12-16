@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhijin Ancient Architecture Complex is a Yuan-Qing building in Zhijin County, Bijie City, Guizhou Province. Zhijin Ancient Architecture Complex preserves Mountain Architecture features in Zhijin County. Zhijin Ancient Architecture Complex joined the national list in 2006 near Bijie City. Zhijin Ancient Architecture Complex lies within Guizhou Province at 26.6126 N, 105.7222 E.
+Zhijin Ancient Architecture Complex represents Mountain Architecture heritage in Zhijin County, Bijie City. Zhijin Ancient Architecture Complex preserves Mountain Architecture features in Zhijin County. Zhijin Ancient Architecture Complex joined the national list in 2006 near Bijie City. Zhijin Ancient Architecture Complex belongs to the Yuan-Qing building heritage of Guizhou Province.
 
 ## History
 Archives in Bijie City link Zhijin Ancient Architecture Complex to Zhijin County. Local records place Zhijin Ancient Architecture Complex within Zhijin County history. Zhijin Ancient Architecture Complex remains a building landmark in Zhijin County, Bijie City.

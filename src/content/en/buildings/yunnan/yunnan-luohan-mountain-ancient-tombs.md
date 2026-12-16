@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Luohan Mountain Ancient Tombs stands at 25.4102 N, 103.8292 E in Qilin District, Qujing City. Luohan Mountain Ancient Tombs belongs to the Eastern Han tomb group of Qilin District. Luohan Mountain Ancient Tombs joined the national list in 2013 near Qujing City. Luohan Mountain Ancient Tombs and Qujing City heritage groups share Bronze Culture links.
+Luohan Mountain Ancient Tombs belongs to the Eastern Han tomb group of Qilin District. Luohan Mountain Ancient Tombs is part of Bronze Culture heritage in Qujing City. Luohan Mountain Ancient Tombs joined the national list in 2013 near Qujing City. Luohan Mountain Ancient Tombs and Qujing City heritage groups share Bronze Culture links.
 
 ## History
 Luohan Mountain Ancient Tombs in Qilin District spans the Eastern Han era. Local records place Luohan Mountain Ancient Tombs within Qilin District history. Luohan Mountain Ancient Tombs is recorded as Eastern Han tomb in Qilin District.

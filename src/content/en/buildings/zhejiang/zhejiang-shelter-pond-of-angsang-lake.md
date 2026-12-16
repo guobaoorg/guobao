@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shelter Pond of Angsang Lake is located at 30.1134 N, 120.5355 E in Shaoxing County, Shaoxing City, Zhejiang Province. Shelter Pond of Angsang Lake is associated with Water Conservancy in Shaoxing County. Shelter Pond of Angsang Lake joined the national list in 2013 near Shaoxing City. Shelter Pond of Angsang Lake remains a building landmark in Shaoxing County, Shaoxing City.
+Shelter Pond of Angsang Lake is a Ming-Qing building in Shaoxing County, Shaoxing City, Zhejiang Province. Shelter Pond of Angsang Lake is associated with Water Conservancy in Shaoxing County. Shelter Pond of Angsang Lake joined the national list in 2013 near Shaoxing City. Shelter Pond of Angsang Lake remains a building landmark in Shaoxing County, Shaoxing City.
 
 ## History
 Shelter Pond of Angsang Lake reflects Ming-Qing life in Shaoxing County. Shelter Pond of Angsang Lake keeps Water Conservancy traditions near Shaoxing City.

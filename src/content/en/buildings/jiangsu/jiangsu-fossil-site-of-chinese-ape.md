@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Fossil Site of Chinese Ape stands at 31.4188 N, 119.4790 E in Liyang City, Changzhou City. Fossil Site of Chinese Ape belongs to the Paleolithic site group of Liyang City. Fossil Site of Chinese Ape joined the national list in 2013 near Changzhou City. Records for Fossil Site of Chinese Ape place it in Liyang City, Changzhou City.
+Fossil Site of Chinese Ape belongs to the Paleolithic site group of Liyang City. Fossil Site of Chinese Ape is part of Paleontology heritage in Changzhou City. Fossil Site of Chinese Ape joined the national list in 2013 near Changzhou City. Records for Fossil Site of Chinese Ape place it in Liyang City, Changzhou City.
 
 ## History
 Fossil Site of Chinese Ape reflects Paleolithic life in Liyang City. Fossil Site of Chinese Ape shaped the Liyang City landscape across the Paleolithic era.
 
 ## Architecture
-At 31.4188 N, 119.4790 E, Fossil Site of Chinese Ape shows site form.
+Fossil Site of Chinese Ape shows Paleolithic site form in Liyang City. Fossil Site of Chinese Ape reflects Paleolithic craft in Changzhou City and Liyang City.
 
 ## Features
 Fossil Site of Chinese Ape links Liyang City with Changzhou City history. Fossil Site of Chinese Ape brings Paleontology heritage into Changzhou City focus.

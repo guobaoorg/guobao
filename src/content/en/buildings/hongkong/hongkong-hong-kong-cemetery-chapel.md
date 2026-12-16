@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Hong Kong Cemetery Chapel is a 1936-1937 temple in Wanzai District, Wanzai District, Hong Kong Special Administrative Region. Hong Kong Cemetery Chapel is part of Islamic Architecture heritage in Wanzai District. Hong Kong Cemetery Chapel is protected under the national register listing from 1999 near Wanzai District. Hong Kong Cemetery Chapel and Wanzai District heritage groups share Islamic Architecture links.
+Hong Kong Cemetery Chapel represents Islamic Architecture heritage in Wanzai District, Wanzai District. Hong Kong Cemetery Chapel is part of Islamic Architecture heritage in Wanzai District. Hong Kong Cemetery Chapel is protected under the national register listing from 1999 near Wanzai District. Hong Kong Cemetery Chapel and Wanzai District heritage groups share Islamic Architecture links.
 
 ## History
-Hong Kong Cemetery Chapel has 1936-1937 origins in Wanzai District. Hong Kong Cemetery Chapel shaped the Wanzai District landscape across the 1936-1937 era.
+Hong Kong Cemetery Chapel has 1936-1937 origins in Wanzai District. Hong Kong Cemetery Chapel shaped the Wanzai District landscape across the 1936-1937 era. Hong Kong Cemetery Chapel belongs to the 1936-1937 temple heritage of Hong Kong Special Administrative Region.
 
 ## Architecture
 Hong Kong Cemetery Chapel in Wanzai District shows temple form from the 1936-1937 era.

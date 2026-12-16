@@ -25,13 +25,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Maha An is located at 39.9281 N, 116.2878 E in Haidian District, Beijing City, Beijing City. Maha An belongs to the Ming building group of Haidian District. Maha An joined the national list in 2013 near Beijing City. Records for Maha An place it in Haidian District, Beijing City.
+Maha An is a Ming building in Haidian District, Beijing City, Beijing City. Maha An belongs to the Ming building group of Haidian District. Maha An joined the national list in 2013 near Beijing City. Records for Maha An place it in Haidian District, Beijing City.
 
 ## History
 Records in Beijing City document Maha An and Haidian District history. Maha An grew alongside Beijing City and Haidian District. Maha An remains a building landmark in Haidian District, Beijing City.
 
 ## Architecture
-At 39.9281 N, 116.2878 E, Maha An shows building form. Details of Maha An show Chinese Buddhism work in Haidian District.
+Maha An shows Ming building form in Haidian District. Details of Maha An show Chinese Buddhism work in Haidian District. Maha An carries Chinese Buddhism heritage in Haidian District, Beijing City.
 
 ## Features
 Maha An connects Chinese Buddhism practice with Haidian District. Protecting Maha An shapes Haidian District and Beijing City.

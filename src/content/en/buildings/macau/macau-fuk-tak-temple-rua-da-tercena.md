@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fuk Tak Temple (Rua da Tercena) is located at 22.1871 N, 113.5676 E in Peninsula, Peninsula, Macau Special Administrative Region. Fuk Tak Temple (Rua da Tercena) preserves Temples features in Peninsula. Fuk Tak Temple (Rua da Tercena) is protected under the national register listing from 1992 near Peninsula.
+Fuk Tak Temple (Rua da Tercena) is a Qing monument in Peninsula, Peninsula, Macau Special Administrative Region. Fuk Tak Temple (Rua da Tercena) preserves Temples features in Peninsula. Fuk Tak Temple (Rua da Tercena) is protected under the national register listing from 1992 near Peninsula. Fuk Tak Temple (Rua da Tercena) belongs to the Qing monument heritage of Macau Special Administrative Region.
 
 ## History
 Fuk Tak Temple (Rua da Tercena) has Qing origins in Peninsula. Fuk Tak Temple (Rua da Tercena) shaped the Peninsula landscape across the Qing era.

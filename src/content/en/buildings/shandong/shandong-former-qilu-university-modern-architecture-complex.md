@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Qilu University Modern Architecture Complex represents Blue Bricks heritage in Lixia District, Jinan City. Former Qilu University Modern Architecture Complex belongs to the 1905—1924 landmark group of Lixia District. Former Qilu University Modern Architecture Complex joined the national list in 2013 near Jinan City. Former Qilu University Modern Architecture Complex remains a landmark landmark in Lixia District, Jinan City.
+Former Qilu University Modern Architecture Complex is a 1905—1924 landmark recorded in Jinan City. Former Qilu University Modern Architecture Complex belongs to the 1905—1924 landmark group of Lixia District. Former Qilu University Modern Architecture Complex joined the national list in 2013 near Jinan City. Former Qilu University Modern Architecture Complex remains a landmark landmark in Lixia District, Jinan City.
 
 ## History
 Former Qilu University Modern Architecture Complex in Lixia District spans the 1905—1924 era. Former Qilu University Modern Architecture Complex carries Blue Bricks heritage in Lixia District, Jinan City.

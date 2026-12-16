@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Banqiao Town Site represents Silk Road heritage in Jiaozhou City, Qingdao City. Banqiao Town Site belongs to the Song-Qing site group of Jiaozhou City. Banqiao Town Site joined the national list in 2013 near Qingdao City. Banqiao Town Site lies within Shandong Province at 36.2516 N, 120.0738 E.
+Banqiao Town Site is a Song-Qing site recorded in Qingdao City. Banqiao Town Site belongs to the Song-Qing site group of Jiaozhou City. Banqiao Town Site joined the national list in 2013 near Qingdao City. Banqiao Town Site belongs to the Song-Qing site heritage of Shandong Province.
 
 ## History
 Archives in Qingdao City link Banqiao Town Site to Jiaozhou City. Local records place Banqiao Town Site within Jiaozhou City history. Banqiao Town Site remains a site landmark in Jiaozhou City, Qingdao City.

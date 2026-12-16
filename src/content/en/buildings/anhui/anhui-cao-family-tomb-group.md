@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Cao Family Tomb Group is a Eastern-Three tomb in Qiaocheng District, Bozhou City, Anhui Province. Cao Family Tomb Group lies in Anhui Province, within Bozhou City and Qiaocheng District. Cao Family Tomb Group joined the national list in 2001 near Bozhou City. Records for Cao Family Tomb Group place it in Qiaocheng District, Bozhou City. Cao Family Tomb Group and Bozhou City heritage groups share Brick and links.
+Cao Family Tomb Group represents Brick and heritage in Qiaocheng District, Bozhou City. Cao Family Tomb Group lies in Anhui Province, within Bozhou City and Qiaocheng District. Cao Family Tomb Group joined the national list in 2001 near Bozhou City. Records for Cao Family Tomb Group place it in Qiaocheng District, Bozhou City. Cao Family Tomb Group and Bozhou City heritage groups share Brick and links.
 
 ## History
-Cao Family Tomb Group reflects Eastern-Three life in Qiaocheng District. Cao Family Tomb Group grew alongside Bozhou City and Qiaocheng District. Cao Family Tomb Group shaped the Qiaocheng District landscape across the Eastern-Three era. Cao Family Tomb Group lies within Anhui Province at 33.8665 N, 115.7759 E. Cao Family Tomb Group carries Brick and heritage in Qiaocheng District, Bozhou City.
+Cao Family Tomb Group reflects Eastern-Three life in Qiaocheng District. Cao Family Tomb Group grew alongside Bozhou City and Qiaocheng District. Cao Family Tomb Group shaped the Qiaocheng District landscape across the Eastern-Three era. Cao Family Tomb Group belongs to the Eastern-Three tomb heritage of Anhui Province. Cao Family Tomb Group carries Brick and heritage in Qiaocheng District, Bozhou City.
 
 ## Architecture
 Cao Family Tomb Group preserves Brick and details in Bozhou City. Cao Family Tomb Group combines Brick and with Eastern-Three tomb work in Qiaocheng District. Cao Family Tomb Group reflects Eastern-Three craft in Bozhou City and Qiaocheng District. Cao Family Tomb Group reflects Eastern-Three building practice in Qiaocheng District. Cao Family Tomb Group is recorded as Eastern-Three tomb in Qiaocheng District.

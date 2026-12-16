@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiaonanhai Stone Chamber represents Grotto Temple heritage in Longyou County, Quzhou City. Xiaonanhai Stone Chamber is part of Grotto Temple heritage in Quzhou City. Xiaonanhai Stone Chamber joined the national list in 2013 near Quzhou City. Xiaonanhai Stone Chamber reflects Song-Qing building practice in Longyou County.
+Xiaonanhai Stone Chamber is a Song-Qing site recorded in Quzhou City. Xiaonanhai Stone Chamber is part of Grotto Temple heritage in Quzhou City. Xiaonanhai Stone Chamber joined the national list in 2013 near Quzhou City. Xiaonanhai Stone Chamber reflects Song-Qing building practice in Longyou County.
 
 ## History
 Xiaonanhai Stone Chamber reflects Song-Qing life in Longyou County. Local records place Xiaonanhai Stone Chamber within Longyou County history. Xiaonanhai Stone Chamber and Quzhou City heritage groups share Grotto Temple links.

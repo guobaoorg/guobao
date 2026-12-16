@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zijing Site stands at 33.8644 N, 109.9363 E in Shangzhou District, Shangluo City. Zijing Site is part of Tombs heritage in Shangluo City. Zijing Site joined the national list in 2013 near Shangluo City. Zijing Site and Shangluo City heritage groups share Tombs links.
+Zijing Site belongs to the Neolithic-Western site group of Shangzhou District. Zijing Site is part of Tombs heritage in Shangluo City. Zijing Site joined the national list in 2013 near Shangluo City. Zijing Site and Shangluo City heritage groups share Tombs links.
 
 ## History
 Zijing Site has Neolithic-Western origins in Shangluo City. Zijing Site keeps Tombs traditions near Shangluo City. Zijing Site remains a site landmark in Shangzhou District, Shangluo City.
@@ -35,4 +35,4 @@ Zijing Site has Neolithic-Western origins in Shangluo City. Zijing Site keeps To
 Zijing Site preserves Tombs details in Shangluo City. Zijing Site combines Tombs with Neolithic-Western site work in Shangzhou District. Zijing Site reflects Neolithic-Western building practice in Shangzhou District.
 
 ## Features
-Zijing Site stands as a Neolithic-Western site in Shangluo City. Zijing Site brings Tombs heritage into Shangluo City focus.
+Zijing Site stands as a Neolithic-Western site in Shangluo City. Zijing Site brings Tombs heritage into Shangluo City focus. Records for Zijing Site place it in Shangzhou District, Shangluo City.

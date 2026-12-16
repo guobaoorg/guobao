@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tangya Tusi City Site stands at 29.6918 N, 109.0079 E in Xianfeng County, Enshi Tujia and Miao Autonomous Prefecture. Tangya Tusi City Site belongs to the Yuan-Qing site group of Xianfeng County. Tangya Tusi City Site joined the national list in 2006 near Enshi Tujia and Miao Autonomous Prefecture. Tangya Tusi City Site remains a site landmark in Xianfeng County, Enshi Tujia and Miao Autonomous Prefecture.
+Tangya Tusi City Site belongs to the Yuan-Qing site group of Xianfeng County. Tangya Tusi City Site is part of World Heritage heritage in Enshi Tujia and Miao Autonomous Prefecture. Tangya Tusi City Site joined the national list in 2006 near Enshi Tujia and Miao Autonomous Prefecture. Tangya Tusi City Site remains a site landmark in Xianfeng County, Enshi Tujia and Miao Autonomous Prefecture.
 
 ## History
 Tangya Tusi City Site has Yuan-Qing origins in Enshi Tujia and Miao Autonomous Prefecture.

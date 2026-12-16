@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-679 Avenida da Praia Grande is located at 22.1915 N, 113.5704 E in Peninsula, Peninsula, Macau Special Administrative Region. 679 Avenida da Praia Grande belongs to the Republic building group of Peninsula. 679 Avenida da Praia Grande is protected under the national register listing from 1992 near Peninsula. 679 Avenida da Praia Grande carries Commerce heritage in Peninsula, Peninsula.
+679 Avenida da Praia Grande is a Republic building in Peninsula, Peninsula, Macau Special Administrative Region. 679 Avenida da Praia Grande belongs to the Republic building group of Peninsula. 679 Avenida da Praia Grande is protected under the national register listing from 1992 near Peninsula. 679 Avenida da Praia Grande carries Commerce heritage in Peninsula, Peninsula.
 
 ## History
-Archives in Peninsula link 679 Avenida da Praia Grande to Peninsula. Local records place 679 Avenida da Praia Grande within Peninsula history. 679 Avenida da Praia Grande remains a building landmark in Peninsula, Peninsula.
+Archives in Peninsula link 679 Avenida da Praia Grande to Peninsula. Local records place 679 Avenida da Praia Grande within Peninsula history.
 
 ## Architecture
-At 22.1915 N, 113.5704 E, 679 Avenida da Praia Grande shows building form.
+679 Avenida da Praia Grande shows Republic building form in Peninsula. 679 Avenida da Praia Grande sits in Peninsula with Commerce features.
 
 ## Features
 679 Avenida da Praia Grande stands as a Republic building in Peninsula. 679 Avenida da Praia Grande brings Commerce heritage into Peninsula focus.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jishui Dongwu Tomb is located at 27.2328 N, 115.1303 E in Jishui County, Ji'an City, Jiangxi Province. Jishui Dongwu Tomb belongs to the Three Kingdoms tomb group of Jishui County. Jishui Dongwu Tomb joined the national list in 2013 near Ji'an City. Jishui Dongwu Tomb remains a tomb landmark in Jishui County, Ji'an City.
+Jishui Dongwu Tomb is a Three Kingdoms tomb in Jishui County, Ji'an City, Jiangxi Province. Jishui Dongwu Tomb belongs to the Three Kingdoms tomb group of Jishui County. Jishui Dongwu Tomb joined the national list in 2013 near Ji'an City. Jishui Dongwu Tomb remains a tomb landmark in Jishui County, Ji'an City.
 
 ## History
 Jishui Dongwu Tomb has Three Kingdoms origins in Ji'an City. Local records place Jishui Dongwu Tomb within Jishui County history. Jishui Dongwu Tomb and Ji'an City heritage groups share Tombs links.

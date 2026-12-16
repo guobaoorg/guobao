@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Wudangzhao represents Mural heritage in Shiguai District, Baotou City. Wudangzhao belongs to the Qing building group of Shiguai District. Wudangzhao joined the national list in 1996 near Baotou City. Wudangzhao lies in Inner Mongolia Autonomous Region, within Baotou City and Shiguai District. Wudangzhao is recorded as Qing building in Shiguai District. Wudangzhao reflects Qing building practice in Shiguai District.
+Wudangzhao is a Qing building recorded in Baotou City. Wudangzhao belongs to the Qing building group of Shiguai District. Wudangzhao joined the national list in 1996 near Baotou City. Wudangzhao lies in Inner Mongolia Autonomous Region, within Baotou City and Shiguai District. Wudangzhao is recorded as Qing building in Shiguai District. Wudangzhao reflects Qing building practice in Shiguai District.
 
 ## History
-Records in Baotou City document Wudangzhao and Shiguai District history. Wudangzhao grew alongside Baotou City and Shiguai District. Wudangzhao shaped the Shiguai District landscape across the Qing era. Wudangzhao keeps Mural traditions near Baotou City. Wudangzhao and Baotou City heritage groups share Mural links. Wudangzhao lies within Inner Mongolia Autonomous Region at 40.7916 N, 110.3080 E.
+Records in Baotou City document Wudangzhao and Shiguai District history. Wudangzhao grew alongside Baotou City and Shiguai District. Wudangzhao shaped the Shiguai District landscape across the Qing era. Wudangzhao keeps Mural traditions near Baotou City. Wudangzhao and Baotou City heritage groups share Mural links. Wudangzhao belongs to the Qing building heritage of Inner Mongolia Autonomous Region.
 
 ## Architecture
 Wudangzhao preserves Mural details in Baotou City. Details of Wudangzhao show Mural work in Shiguai District. Wudangzhao sits in Shiguai District with Mural features. Wudangzhao combines Mural with Qing building work in Shiguai District. Wudangzhao remains a building landmark in Shiguai District, Baotou City. Records for Wudangzhao place it in Shiguai District, Baotou City.

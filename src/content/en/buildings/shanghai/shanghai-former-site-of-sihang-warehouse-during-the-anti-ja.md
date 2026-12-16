@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Sihang Warehouse during the Anti Japanese War is located at 31.2416 N, 121.4654 E in Jing'an District, Shanghai City, Shanghai City. Former Site of Sihang Warehouse during the Anti Japanese War preserves Red Tourism features in Jing'an District. Former Site of Sihang Warehouse during the Anti Japanese War joined the national list in 2019 near Shanghai City. Former Site of Sihang Warehouse during the Anti Japanese War remains a landmark landmark in Jing'an District, Shanghai City.
+Former Site of Sihang Warehouse during the Anti Japanese War is a 1937 landmark in Jing'an District, Shanghai City, Shanghai City. Former Site of Sihang Warehouse during the Anti Japanese War preserves Red Tourism features in Jing'an District. Former Site of Sihang Warehouse during the Anti Japanese War joined the national list in 2019 near Shanghai City. Former Site of Sihang Warehouse during the Anti Japanese War remains a landmark landmark in Jing'an District, Shanghai City.
 
 ## History
 Former Site of Sihang Warehouse during the Anti Japanese War has 1937 origins in Shanghai City.

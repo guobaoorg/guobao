@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wanrong Hanquan Pagoda represents Pavilion Style heritage in Wanrong County, Yuncheng City. Wanrong Hanquan Pagoda is part of Pavilion Style heritage in Yuncheng City. Wanrong Hanquan Pagoda joined the national list in 2013 near Yuncheng City. Wanrong Hanquan Pagoda remains a building landmark in Wanrong County, Yuncheng City.
+Wanrong Hanquan Pagoda is a Song building recorded in Yuncheng City. Wanrong Hanquan Pagoda is part of Pavilion Style heritage in Yuncheng City. Wanrong Hanquan Pagoda joined the national list in 2013 near Yuncheng City. Wanrong Hanquan Pagoda remains a building landmark in Wanrong County, Yuncheng City.
 
 ## History
 Wanrong Hanquan Pagoda reflects Song life in Wanrong County. Wanrong Hanquan Pagoda keeps Pavilion Style traditions near Yuncheng City. Wanrong Hanquan Pagoda is recorded as Song building in Wanrong County.

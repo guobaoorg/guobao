@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Red Building of Zhamu Central County Committee is located at 29.8659 N, 95.7633 E in Bomi County, Nyingchi Prefecture, Tibet Autonomous Region. Red Building of Zhamu Central County Committee lies in Tibet Autonomous Region, within Nyingchi Prefecture and Bomi County. Red Building of Zhamu Central County Committee joined the national list in 2013 near Nyingchi Prefecture. Red Building of Zhamu Central County Committee reflects 1953 building practice in Bomi County.
+Red Building of Zhamu Central County Committee is a 1953 landmark in Bomi County, Nyingchi Prefecture, Tibet Autonomous Region. Red Building of Zhamu Central County Committee lies in Tibet Autonomous Region, within Nyingchi Prefecture and Bomi County. Red Building of Zhamu Central County Committee joined the national list in 2013 near Nyingchi Prefecture. Red Building of Zhamu Central County Committee reflects 1953 building practice in Bomi County.
 
 ## History
 Red Building of Zhamu Central County Committee in Bomi County spans the 1953 era. Red Building of Zhamu Central County Committee remains a landmark landmark in Bomi County, Nyingchi Prefecture.

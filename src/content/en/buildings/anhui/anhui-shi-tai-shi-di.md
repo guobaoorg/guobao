@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shi Tai Shi Di is located at 30.5080 N, 117.0422 E in Yingjiang District, Anqing City, Anhui Province. Shi Tai Shi Di preserves Celebrity Former features in Yingjiang District. Shi Tai Shi Di joined the national list in 2006 near Anqing City. Shi Tai Shi Di reflects Qing building practice in Yingjiang District.
+Shi Tai Shi Di is a Qing building in Yingjiang District, Anqing City, Anhui Province. Shi Tai Shi Di preserves Celebrity Former features in Yingjiang District. Shi Tai Shi Di joined the national list in 2006 near Anqing City. Shi Tai Shi Di reflects Qing building practice in Yingjiang District.
 
 ## History
 Archives in Anqing City link Shi Tai Shi Di to Yingjiang District. Local records place Shi Tai Shi Di within Yingjiang District history. Shi Tai Shi Di carries Celebrity Former heritage in Yingjiang District, Anqing City.

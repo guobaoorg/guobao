@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Xinmin Society is located at 28.1968 N, 112.9470 E in Yuelu District, Changsha City, Hunan Province. Former Site of Xinmin Society is part of Revolutionary Site heritage in Changsha City. Former Site of Xinmin Society joined the national list in 2013 near Changsha City. Former Site of Xinmin Society carries Revolutionary Site heritage in Yuelu District, Changsha City.
+Former Site of Xinmin Society is a 1918 landmark in Yuelu District, Changsha City, Hunan Province. Former Site of Xinmin Society is part of Revolutionary Site heritage in Changsha City. Former Site of Xinmin Society joined the national list in 2013 near Changsha City. Former Site of Xinmin Society carries Revolutionary Site heritage in Yuelu District, Changsha City.
 
 ## History
 Former Site of Xinmin Society reflects 1918 life in Yuelu District. Former Site of Xinmin Society keeps Revolutionary Site traditions near Changsha City.

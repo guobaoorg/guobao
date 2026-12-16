@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Hong Family Mansion is a Qing landmark in Qimen County, Huangshan City, Anhui Province. Hong Family Mansion preserves Residence features in Qimen County. Hong Family Mansion joined the national list in 2013 near Huangshan City. Hong Family Mansion remains a landmark landmark in Qimen County, Huangshan City.
+Hong Family Mansion represents Residence heritage in Qimen County, Huangshan City. Hong Family Mansion preserves Residence features in Qimen County. Hong Family Mansion joined the national list in 2013 near Huangshan City. Hong Family Mansion remains a landmark landmark in Qimen County, Huangshan City.
 
 ## History
 Records in Huangshan City document Hong Family Mansion and Qimen County history. Local records place Hong Family Mansion within Qimen County history. Hong Family Mansion reflects Qing building practice in Qimen County.

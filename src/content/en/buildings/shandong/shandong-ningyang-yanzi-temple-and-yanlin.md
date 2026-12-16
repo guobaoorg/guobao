@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ningyang Yanzi Temple and Yanlin is located at 35.7589 N, 116.8002 E in Ningyang County, Tai'an City, Shandong Province. Ningyang Yanzi Temple and Yanlin lies in Shandong Province, within Tai'an City and Ningyang County. Ningyang Yanzi Temple and Yanlin joined the national list in 2013 near Tai'an City. Ningyang Yanzi Temple and Yanlin carries Confucian Architecture heritage in Ningyang County, Tai'an City.
+Ningyang Yanzi Temple and Yanlin is a Yuan building in Ningyang County, Tai'an City, Shandong Province. Ningyang Yanzi Temple and Yanlin lies in Shandong Province, within Tai'an City and Ningyang County. Ningyang Yanzi Temple and Yanlin joined the national list in 2013 near Tai'an City. Ningyang Yanzi Temple and Yanlin carries Confucian Architecture heritage in Ningyang County, Tai'an City.
 
 ## History
 Ningyang Yanzi Temple and Yanlin reflects Yuan life in Ningyang County. Local records place Ningyang Yanzi Temple and Yanlin within Ningyang County history.

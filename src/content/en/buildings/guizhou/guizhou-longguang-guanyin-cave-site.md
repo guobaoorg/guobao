@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Longguang Guanyin Cave Site is a Paleolithic-Neolithic site in Anlong County, Qianxinan Buyei and Miao Autonomous Prefecture, Guizhou Province. Longguang Guanyin Cave Site belongs to the Paleolithic-Neolithic site group of Anlong County. Longguang Guanyin Cave Site joined the national list in 2013 near Qianxinan Buyei and Miao Autonomous Prefecture. Longguang Guanyin Cave Site and Qianxinan Buyei and Miao Autonomous Prefecture heritage groups share Paleolithic links.
+Longguang Guanyin Cave Site represents Paleolithic heritage in Anlong County, Qianxinan Buyei and Miao Autonomous Prefecture. Longguang Guanyin Cave Site belongs to the Paleolithic-Neolithic site group of Anlong County. Longguang Guanyin Cave Site joined the national list in 2013 near Qianxinan Buyei and Miao Autonomous Prefecture. Longguang Guanyin Cave Site and Qianxinan Buyei and Miao Autonomous Prefecture heritage groups share Paleolithic links.
 
 ## History
 Longguang Guanyin Cave Site reflects Paleolithic-Neolithic life in Anlong County. Local records place Longguang Guanyin Cave Site within Anlong County history.

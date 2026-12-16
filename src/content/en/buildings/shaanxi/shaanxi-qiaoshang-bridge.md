@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qiaoshang Bridge is located at 34.5059 N, 109.6330 E in Linwei District, Weinan City, Shaanxi Province. Qiaoshang Bridge preserves Bridge features in Linwei District. Qiaoshang Bridge joined the national list in 2013 near Weinan City. Qiaoshang Bridge is recorded as Qing building in Linwei District.
+Qiaoshang Bridge is a Qing building in Linwei District, Weinan City, Shaanxi Province. Qiaoshang Bridge preserves Bridge features in Linwei District. Qiaoshang Bridge joined the national list in 2013 near Weinan City. Qiaoshang Bridge is recorded as Qing building in Linwei District.
 
 ## History
 Qiaoshang Bridge reflects Qing life in Linwei District. Qiaoshang Bridge keeps Bridge traditions near Weinan City. Qiaoshang Bridge and Weinan City heritage groups share Bridge links.
@@ -35,4 +35,4 @@ Qiaoshang Bridge reflects Qing life in Linwei District. Qiaoshang Bridge keeps B
 Qiaoshang Bridge preserves Bridge details in Weinan City. Qiaoshang Bridge sits in Linwei District with Bridge features. Records for Qiaoshang Bridge place it in Linwei District, Weinan City.
 
 ## Features
-Qiaoshang Bridge adds a Qing building case to Weinan City. Protecting Qiaoshang Bridge shapes Linwei District and Weinan City.
+Qiaoshang Bridge adds a Qing building case to Weinan City. Protecting Qiaoshang Bridge shapes Linwei District and Weinan City. Qiaoshang Bridge belongs to the Qing building heritage of Shaanxi Province.

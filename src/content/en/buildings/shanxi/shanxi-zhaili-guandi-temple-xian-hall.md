@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhaili Guandi Temple Xian Hall is a Yuan building in Yanhu District, Yuncheng City, Shanxi Province. Zhaili Guandi Temple Xian Hall lies in Shanxi Province, within Yuncheng City and Yanhu District. Zhaili Guandi Temple Xian Hall joined the national list in 2006 near Yuncheng City. Zhaili Guandi Temple Xian Hall carries Guandi Temple heritage in Yanhu District, Yuncheng City.
+Zhaili Guandi Temple Xian Hall represents Guandi Temple heritage in Yanhu District, Yuncheng City. Zhaili Guandi Temple Xian Hall lies in Shanxi Province, within Yuncheng City and Yanhu District. Zhaili Guandi Temple Xian Hall joined the national list in 2006 near Yuncheng City. Zhaili Guandi Temple Xian Hall carries Guandi Temple heritage in Yanhu District, Yuncheng City.
 
 ## History
 Zhaili Guandi Temple Xian Hall reflects Yuan life in Yanhu District. Local records place Zhaili Guandi Temple Xian Hall within Yanhu District history.

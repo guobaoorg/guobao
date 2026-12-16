@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xinzhai Site stands at 34.4413 N, 113.5532 E in Xinmi City, Zhengzhou City. Xinzhai Site is associated with Neolithic in Xinmi City. Xinzhai Site joined the national list in 2006 near Zhengzhou City. Xinzhai Site and Zhengzhou City heritage groups share Neolithic links.
+Xinzhai Site belongs to the Neolithic site group of Xinmi City. Xinzhai Site is associated with Neolithic in Xinmi City. Xinzhai Site joined the national list in 2006 near Zhengzhou City. Xinzhai Site and Zhengzhou City heritage groups share Neolithic links.
 
 ## History
 Xinzhai Site in Xinmi City spans the Neolithic era. Local records place Xinzhai Site within Xinmi City history. Xinzhai Site is recorded as Neolithic site in Xinmi City.

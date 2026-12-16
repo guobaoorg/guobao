@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Doushan Wu Family Ancestral Hall stands at 31.0621 N, 114.6762 E in Hong'an County, Huanggang City. Doushan Wu Family Ancestral Hall lies in Hubei Province, within Huanggang City and Hong'an County. Doushan Wu Family Ancestral Hall joined the national list in 2006 near Huanggang City. Records for Doushan Wu Family Ancestral Hall place it in Hong'an County, Huanggang City.
+Doushan Wu Family Ancestral Hall belongs to the Qing building group of Hong'an County. Doushan Wu Family Ancestral Hall lies in Hubei Province, within Huanggang City and Hong'an County. Doushan Wu Family Ancestral Hall joined the national list in 2006 near Huanggang City. Records for Doushan Wu Family Ancestral Hall place it in Hong'an County, Huanggang City.
 
 ## History
-Records in Huanggang City document Doushan Wu Family Ancestral Hall and Hong'an County history. Doushan Wu Family Ancestral Hall lies within Hubei Province at 31.0621 N, 114.6762 E.
+Records in Huanggang City document Doushan Wu Family Ancestral Hall and Hong'an County history. Doushan Wu Family Ancestral Hall belongs to the Qing building heritage of Hubei Province.
 
 ## Architecture
 Doushan Wu Family Ancestral Hall retains Wood Carving features near Hong'an County. Doushan Wu Family Ancestral Hall sits in Hong'an County with Wood Carving features.

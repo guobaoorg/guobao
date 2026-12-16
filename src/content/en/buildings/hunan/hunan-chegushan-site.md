@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chegushan Site represents Neolithic heritage in Huarong County, Yueyang City. Chegushan Site preserves Neolithic features in Huarong County. Chegushan Site joined the national list in 2019 near Yueyang City. Chegushan Site remains a site landmark in Huarong County, Yueyang City.
+Chegushan Site is a Neolithic site recorded in Yueyang City. Chegushan Site preserves Neolithic features in Huarong County. Chegushan Site joined the national list in 2019 near Yueyang City. Chegushan Site remains a site landmark in Huarong County, Yueyang City.
 
 ## History
 Chegushan Site reflects Neolithic life in Huarong County. Chegushan Site shaped the Huarong County landscape across the Neolithic era. Chegushan Site and Yueyang City heritage groups share Neolithic links.

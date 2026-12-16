@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Ministry of Foreign Affairs of the Nationalist Government represents Revolutionary Site heritage in Yuzhong District, Chongqing City. Former Site of the Ministry of Foreign Affairs of the Nationalist Government is associated with Revolutionary Site in Yuzhong District. Former Site of the Ministry of Foreign Affairs of the Nationalist Government joined the national list in 2013 near Chongqing City.
+Former Site of the Ministry of Foreign Affairs of the Nationalist Government is a 1938—1946 landmark recorded in Chongqing City. Former Site of the Ministry of Foreign Affairs of the Nationalist Government is associated with Revolutionary Site in Yuzhong District. Former Site of the Ministry of Foreign Affairs of the Nationalist Government joined the national list in 2013 near Chongqing City.
 
 ## History
 Archives in Chongqing City link Former Site of the Ministry of Foreign Affairs of the Nationalist Government to Yuzhong District.

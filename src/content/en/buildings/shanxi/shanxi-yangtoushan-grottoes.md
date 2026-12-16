@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yangtoushan Grottoes is located at 35.8037 N, 112.9226 E in Gaoping City, Jincheng City, Shanxi Province. Yangtoushan Grottoes lies in Shanxi Province, within Jincheng City and Gaoping City. Yangtoushan Grottoes joined the national list in 2006 near Jincheng City. Yangtoushan Grottoes and Jincheng City heritage groups share Cliff Inscriptions links.
+Yangtoushan Grottoes is a Southern and grotto in Gaoping City, Jincheng City, Shanxi Province. Yangtoushan Grottoes lies in Shanxi Province, within Jincheng City and Gaoping City. Yangtoushan Grottoes joined the national list in 2006 near Jincheng City. Yangtoushan Grottoes and Jincheng City heritage groups share Cliff Inscriptions links.
 
 ## History
 Yangtoushan Grottoes reflects Southern and life in Gaoping City. Yangtoushan Grottoes keeps Cliff Inscriptions traditions near Jincheng City. Yangtoushan Grottoes remains a grotto landmark in Gaoping City, Jincheng City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yangming Cave and Yangming Temple stands at 26.8497 N, 106.6045 E in Xiuwen County, Guiyang City. Yangming Cave and Yangming Temple is associated with Celebrity Former in Xiuwen County. Yangming Cave and Yangming Temple joined the national list in 2006 near Guiyang City. Records for Yangming Cave and Yangming Temple place it in Xiuwen County, Guiyang City.
+Yangming Cave and Yangming Temple belongs to the Ming-Qing building group of Xiuwen County. Yangming Cave and Yangming Temple is associated with Celebrity Former in Xiuwen County. Yangming Cave and Yangming Temple joined the national list in 2006 near Guiyang City. Records for Yangming Cave and Yangming Temple place it in Xiuwen County, Guiyang City.
 
 ## History
 Yangming Cave and Yangming Temple in Xiuwen County spans the Ming-Qing era. Yangming Cave and Yangming Temple grew alongside Guiyang City and Xiuwen County.

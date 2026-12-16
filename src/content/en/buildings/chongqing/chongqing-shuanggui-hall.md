@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shuanggui Hall stands at 30.6080 N, 107.7017 E in Liangping County, Chongqing City. Shuanggui Hall lies in Chongqing City, within Chongqing City and Liangping County. Shuanggui Hall joined the national list in 2013 near Chongqing City. Shuanggui Hall is recorded as Qing building in Liangping County.
+Shuanggui Hall belongs to the Qing building group of Liangping County. Shuanggui Hall lies in Chongqing City, within Chongqing City and Liangping County. Shuanggui Hall joined the national list in 2013 near Chongqing City. Shuanggui Hall is recorded as Qing building in Liangping County.
 
 ## History
 Archives in Chongqing City link Shuanggui Hall to Liangping County. Shuanggui Hall shaped the Liangping County landscape across the Qing era. Shuanggui Hall and Chongqing City heritage groups share Chinese Buddhism links.

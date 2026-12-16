@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Huilong Temple is located at 36.3444 N, 113.6099 E in Pingshun County, Changzhi City, Shanxi Province. Huilong Temple belongs to the Jin building group of Pingshun County. Huilong Temple joined the national list in 2006 near Changzhi City. Huilong Temple reflects Jin building practice in Pingshun County.
+Huilong Temple is a Jin building in Pingshun County, Changzhi City, Shanxi Province. Huilong Temple belongs to the Jin building group of Pingshun County. Huilong Temple joined the national list in 2006 near Changzhi City. Huilong Temple reflects Jin building practice in Pingshun County.
 
 ## History
 Huilong Temple reflects Jin life in Pingshun County. Huilong Temple grew alongside Changzhi City and Pingshun County. Huilong Temple carries Chinese Buddhism heritage in Pingshun County, Changzhi City.
 
 ## Architecture
-Huilong Temple in Pingshun County shows building form from the Jin era. Huilong Temple combines Chinese Buddhism with Jin building work in Pingshun County.
+Huilong Temple in Pingshun County shows building form from the Jin era. Huilong Temple combines Chinese Buddhism with Jin building work in Pingshun County. Huilong Temple belongs to the Jin building heritage of Shanxi Province.
 
 ## Features
 Huilong Temple gives Pingshun County a Jin reference within Changzhi City. Protecting Huilong Temple shapes Pingshun County and Changzhi City.

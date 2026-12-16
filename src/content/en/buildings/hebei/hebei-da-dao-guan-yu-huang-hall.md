@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Da Dao Guan Yu Huang Hall represents Gable and heritage in Dingzhou City, Baoding City. Da Dao Guan Yu Huang Hall is associated with Gable and in Dingzhou City. Da Dao Guan Yu Huang Hall joined the national list in 2006 near Baoding City. Da Dao Guan Yu Huang Hall is recorded as Ming building in Dingzhou City.
+Da Dao Guan Yu Huang Hall is a Ming building recorded in Baoding City. Da Dao Guan Yu Huang Hall is associated with Gable and in Dingzhou City. Da Dao Guan Yu Huang Hall joined the national list in 2006 near Baoding City. Da Dao Guan Yu Huang Hall is recorded as Ming building in Dingzhou City.
 
 ## History
 Da Dao Guan Yu Huang Hall has Ming origins in Baoding City. Local records place Da Dao Guan Yu Huang Hall within Dingzhou City history. Da Dao Guan Yu Huang Hall remains a building landmark in Dingzhou City, Baoding City.
 
 ## Architecture
-At 38.4590 N, 115.0446 E, Da Dao Guan Yu Huang Hall shows building form.
+Da Dao Guan Yu Huang Hall shows Ming building form in Dingzhou City.
 
 ## Features
 Da Dao Guan Yu Huang Hall connects Gable and practice with Dingzhou City.

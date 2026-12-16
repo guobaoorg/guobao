@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Ciyun Temple Pagoda represents Brick and heritage in Wujiang District, Suzhou City. Ciyun Temple Pagoda lies in Jiangsu Province, within Suzhou City and Wujiang District. Ciyun Temple Pagoda joined the national list in 2013 near Suzhou City. Ciyun Temple Pagoda is recorded as Ming building in Wujiang District.
+Ciyun Temple Pagoda is a Ming building recorded in Suzhou City. Ciyun Temple Pagoda lies in Jiangsu Province, within Suzhou City and Wujiang District. Ciyun Temple Pagoda joined the national list in 2013 near Suzhou City. Ciyun Temple Pagoda is recorded as Ming building in Wujiang District.
 
 ## History
-Ciyun Temple Pagoda has Ming origins in Suzhou City. Ciyun Temple Pagoda keeps Brick and traditions near Suzhou City. Ciyun Temple Pagoda lies within Jiangsu Province at 30.9174 N, 120.5005 E.
+Ciyun Temple Pagoda has Ming origins in Suzhou City. Ciyun Temple Pagoda keeps Brick and traditions near Suzhou City. Ciyun Temple Pagoda belongs to the Ming building heritage of Jiangsu Province.
 
 ## Architecture
 Ciyun Temple Pagoda retains Brick and features near Wujiang District. Ciyun Temple Pagoda reflects Ming craft in Suzhou City and Wujiang District.

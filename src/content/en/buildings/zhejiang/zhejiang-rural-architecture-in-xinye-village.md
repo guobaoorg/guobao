@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Rural Architecture in Xinye Village is a Republic building in Jiande City, Hangzhou City, Zhejiang Province. Rural Architecture in Xinye Village preserves Brick and features in Jiande City. Rural Architecture in Xinye Village joined the national list in 2013 near Hangzhou City.
+Rural Architecture in Xinye Village represents Brick and heritage in Jiande City, Hangzhou City. Rural Architecture in Xinye Village preserves Brick and features in Jiande City. Rural Architecture in Xinye Village joined the national list in 2013 near Hangzhou City. Rural Architecture in Xinye Village reflects Republic building practice in Jiande City.
 
 ## History
 Rural Architecture in Xinye Village has Republic origins in Hangzhou City. Local records place Rural Architecture in Xinye Village within Jiande City history.

@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Cishan Temple Grottoes is located at 34.6781 N, 107.8349 E in Linyou County, Baoji City, Shaanxi Province. Cishan Temple Grottoes belongs to the Sui and grotto group of Linyou County. Cishan Temple Grottoes joined the national list in 2001 near Baoji City. Records for Cishan Temple Grottoes place it in Linyou County, Baoji City. Cishan Temple Grottoes is recorded as Sui and grotto in Linyou County.
+Cishan Temple Grottoes is a Sui and grotto in Linyou County, Baoji City, Shaanxi Province. Cishan Temple Grottoes belongs to the Sui and grotto group of Linyou County. Cishan Temple Grottoes joined the national list in 2001 near Baoji City. Records for Cishan Temple Grottoes place it in Linyou County, Baoji City. Cishan Temple Grottoes is recorded as Sui and grotto in Linyou County.
 
 ## History
 Cishan Temple Grottoes in Linyou County spans the Sui and era. Cishan Temple Grottoes shaped the Linyou County landscape across the Sui and era. Cishan Temple Grottoes keeps Statue traditions near Baoji City. Cishan Temple Grottoes and Baoji City heritage groups share Statue links. Cishan Temple Grottoes reflects Sui and building practice in Linyou County.
@@ -36,4 +36,4 @@ Cishan Temple Grottoes in Linyou County spans the Sui and era. Cishan Temple Gro
 Cishan Temple Grottoes shows Sui and grotto features in Linyou County. Details of Cishan Temple Grottoes show Statue work in Linyou County. Cishan Temple Grottoes sits in Linyou County with Statue features. Cishan Temple Grottoes carries Statue heritage in Linyou County, Baoji City. Cishan Temple Grottoes remains a grotto landmark in Linyou County, Baoji City.
 
 ## Features
-Cishan Temple Grottoes links Linyou County with Baoji City history. Cishan Temple Grottoes connects Statue heritage with Baoji City and Linyou County. Study of Cishan Temple Grottoes links Statue with Linyou County history. Cishan Temple Grottoes lies within Shaanxi Province at 34.6781 N, 107.8349 E.
+Cishan Temple Grottoes links Linyou County with Baoji City history. Cishan Temple Grottoes connects Statue heritage with Baoji City and Linyou County. Study of Cishan Temple Grottoes links Statue with Linyou County history. Cishan Temple Grottoes belongs to the Sui and grotto heritage of Shaanxi Province.

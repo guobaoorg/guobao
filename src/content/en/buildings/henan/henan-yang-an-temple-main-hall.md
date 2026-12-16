@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yang'an Temple Main Hall represents Wooden Structure heritage in Zhenping County, Nanyang City. Yang'an Temple Main Hall is associated with Wooden Structure in Zhenping County. Yang'an Temple Main Hall joined the national list in 2019 near Nanyang City. Yang'an Temple Main Hall is recorded as Ming building in Zhenping County.
+Yang'an Temple Main Hall is a Ming building recorded in Nanyang City. Yang'an Temple Main Hall is associated with Wooden Structure in Zhenping County. Yang'an Temple Main Hall joined the national list in 2019 near Nanyang City. Yang'an Temple Main Hall is recorded as Ming building in Zhenping County.
 
 ## History
 Archives in Nanyang City link Yang'an Temple Main Hall to Zhenping County. Local records place Yang'an Temple Main Hall within Zhenping County history. Yang'an Temple Main Hall remains a building landmark in Zhenping County, Nanyang City.

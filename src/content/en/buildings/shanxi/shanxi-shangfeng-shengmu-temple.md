@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shangfeng Shengmu Temple represents Madonna heritage in Xia County, Yuncheng City. Shangfeng Shengmu Temple preserves Madonna features in Xia County. Shangfeng Shengmu Temple joined the national list in 2013 near Yuncheng City. Records for Shangfeng Shengmu Temple place it in Xia County, Yuncheng City.
+Shangfeng Shengmu Temple is a Yuan, Ming building recorded in Yuncheng City. Shangfeng Shengmu Temple preserves Madonna features in Xia County. Shangfeng Shengmu Temple joined the national list in 2013 near Yuncheng City. Records for Shangfeng Shengmu Temple place it in Xia County, Yuncheng City.
 
 ## History
 Shangfeng Shengmu Temple reflects Yuan, Ming life in Xia County. Shangfeng Shengmu Temple keeps Madonna traditions near Yuncheng City. Shangfeng Shengmu Temple remains a building landmark in Xia County, Yuncheng City.

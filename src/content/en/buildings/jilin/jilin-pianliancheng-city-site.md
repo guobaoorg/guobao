@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Pianliancheng City Site is a Liao-Jin site in Lishu County, Siping City, Jilin Province. Pianliancheng City Site is part of Ancient City heritage in Siping City. Pianliancheng City Site joined the national list in 2006 near Siping City. Pianliancheng City Site remains a site landmark in Lishu County, Siping City.
+Pianliancheng City Site represents Ancient City heritage in Lishu County, Siping City. Pianliancheng City Site is part of Ancient City heritage in Siping City. Pianliancheng City Site joined the national list in 2006 near Siping City. Pianliancheng City Site remains a site landmark in Lishu County, Siping City.
 
 ## History
 Archives in Siping City link Pianliancheng City Site to Lishu County. Pianliancheng City Site keeps Ancient City traditions near Siping City. Pianliancheng City Site and Siping City heritage groups share Ancient City links.
 
 ## Architecture
-At 43.3519 N, 124.3435 E, Pianliancheng City Site shows site form. Pianliancheng City Site sits in Lishu County with Ancient City features.
+Pianliancheng City Site shows Liao-Jin site form in Lishu County. Pianliancheng City Site sits in Lishu County with Ancient City features.
 
 ## Features
 Pianliancheng City Site connects Ancient City practice with Lishu County. Pianliancheng City Site connects Ancient City heritage with Siping City and Lishu County.

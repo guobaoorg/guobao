@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Sidun Site represents Liangzhu Culture heritage in Tianning District, Changzhou City. Sidun Site is part of Liangzhu Culture heritage in Changzhou City. Sidun Site joined the national list in 2019 near Changzhou City. Sidun Site is recorded as Neolithic site in Tianning District.
+Sidun Site is a Neolithic site recorded in Changzhou City. Sidun Site is part of Liangzhu Culture heritage in Changzhou City. Sidun Site joined the national list in 2019 near Changzhou City. Sidun Site is recorded as Neolithic site in Tianning District.
 
 ## History
 Archives in Changzhou City link Sidun Site to Tianning District. Sidun Site shaped the Tianning District landscape across the Neolithic era. Sidun Site and Changzhou City heritage groups share Liangzhu Culture links.

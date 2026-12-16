@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yuan Chonghuan's Tomb and Ancestral Hall represents Red Tourism heritage in Dongcheng District, Beijing City. Yuan Chonghuan's Tomb and Ancestral Hall belongs to the Republic tomb group of Dongcheng District. Yuan Chonghuan's Tomb and Ancestral Hall joined the national list in 2006 near Beijing City. Yuan Chonghuan's Tomb and Ancestral Hall and Beijing City heritage groups share Red Tourism links.
+Yuan Chonghuan's Tomb and Ancestral Hall is a Republic tomb recorded in Beijing City. Yuan Chonghuan's Tomb and Ancestral Hall belongs to the Republic tomb group of Dongcheng District. Yuan Chonghuan's Tomb and Ancestral Hall joined the national list in 2006 near Beijing City. Yuan Chonghuan's Tomb and Ancestral Hall and Beijing City heritage groups share Red Tourism links.
 
 ## History
 Archives in Beijing City link Yuan Chonghuan's Tomb and Ancestral Hall to Dongcheng District. Records for Yuan Chonghuan's Tomb and Ancestral Hall place it in Dongcheng District, Beijing City.

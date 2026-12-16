@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wan'an Zen Temple Grottoes is located at 35.6668 N, 108.9310 E in Huangling County, Yan'an City, Shaanxi Province. Wan'an Zen Temple Grottoes belongs to the Song grotto group of Huangling County. Wan'an Zen Temple Grottoes joined the national list in 2006 near Yan'an City. Wan'an Zen Temple Grottoes reflects Song building practice in Huangling County.
+Wan'an Zen Temple Grottoes is a Song grotto in Huangling County, Yan'an City, Shaanxi Province. Wan'an Zen Temple Grottoes belongs to the Song grotto group of Huangling County. Wan'an Zen Temple Grottoes joined the national list in 2006 near Yan'an City. Wan'an Zen Temple Grottoes reflects Song building practice in Huangling County.
 
 ## History
 Wan'an Zen Temple Grottoes reflects Song life in Huangling County. Wan'an Zen Temple Grottoes keeps Grottoes traditions near Yan'an City. Wan'an Zen Temple Grottoes carries Grottoes heritage in Huangling County, Yan'an City.

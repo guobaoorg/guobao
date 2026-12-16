@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ruins of Dagu Shipyard in Beiyang Navy stands at 38.9781 N, 117.6788 E in Binhai New Area, Tianjin City. Ruins of Dagu Shipyard in Beiyang Navy lies in Tianjin City, within Tianjin City and Binhai New Area. Ruins of Dagu Shipyard in Beiyang Navy joined the national list in 2013 near Tianjin City. Ruins of Dagu Shipyard in Beiyang Navy reflects Qing building practice in Binhai New Area.
+Ruins of Dagu Shipyard in Beiyang Navy belongs to the Qing landmark group of Binhai New Area. Ruins of Dagu Shipyard in Beiyang Navy lies in Tianjin City, within Tianjin City and Binhai New Area. Ruins of Dagu Shipyard in Beiyang Navy joined the national list in 2013 near Tianjin City. Ruins of Dagu Shipyard in Beiyang Navy reflects Qing building practice in Binhai New Area.
 
 ## History
 Ruins of Dagu Shipyard in Beiyang Navy reflects Qing life in Binhai New Area. Ruins of Dagu Shipyard in Beiyang Navy remains a landmark landmark in Binhai New Area, Tianjin City.

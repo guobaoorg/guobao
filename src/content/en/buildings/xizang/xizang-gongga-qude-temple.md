@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Gongga Qude Temple stands at 29.2678 N, 90.8126 E in Gongga County, Shannan Region. Gongga Qude Temple is associated with Tibetan Buddhism in Gongga County. Gongga Qude Temple joined the national list in 2013 near Shannan Region. Gongga Qude Temple carries Tibetan Buddhism heritage in Gongga County, Shannan Region.
+Gongga Qude Temple belongs to the Ming-Qing building group of Gongga County. Gongga Qude Temple is associated with Tibetan Buddhism in Gongga County. Gongga Qude Temple joined the national list in 2013 near Shannan Region. Gongga Qude Temple carries Tibetan Buddhism heritage in Gongga County, Shannan Region.
 
 ## History
 Records in Shannan Region document Gongga Qude Temple and Gongga County history. Gongga Qude Temple keeps Tibetan Buddhism traditions near Shannan Region. Gongga Qude Temple remains a building landmark in Gongga County, Shannan Region.

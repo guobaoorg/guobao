@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the "Erqi" Beitou Conference is located at 27.0853 N, 115.0098 E in Qingyuan District, Ji'an City, Jiangxi Province. Former Site of the "Erqi" Beitou Conference lies in Jiangxi Province, within Ji'an City and Qingyuan District. Former Site of the "Erqi" Beitou Conference joined the national list in 2013 near Ji'an City. Former Site of the "Erqi" Beitou Conference reflects 1930 building practice in Qingyuan District.
+Former Site of the "Erqi" Beitou Conference is a 1930 landmark in Qingyuan District, Ji'an City, Jiangxi Province. Former Site of the "Erqi" Beitou Conference lies in Jiangxi Province, within Ji'an City and Qingyuan District. Former Site of the "Erqi" Beitou Conference joined the national list in 2013 near Ji'an City. Former Site of the "Erqi" Beitou Conference reflects 1930 building practice in Qingyuan District.
 
 ## History
 Archives in Ji'an City link Former Site of the "Erqi" Beitou Conference to Qingyuan District. Former Site of the "Erqi" Beitou Conference is recorded as 1930 landmark in Qingyuan District.

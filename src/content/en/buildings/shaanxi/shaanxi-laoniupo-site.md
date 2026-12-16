@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Laoniupo Site represents Rammed Earth heritage in Huxian County, Xi'an City. Laoniupo Site preserves Rammed Earth features in Huxian County. Laoniupo Site joined the national list in 2001 near Xi'an City. Laoniupo Site belongs to the Neolithic site group of Huxian County. Laoniupo Site reflects Neolithic building practice in Huxian County. Laoniupo Site lies within Shaanxi Province at 34.0143 N, 108.5593 E.
+Laoniupo Site is a Neolithic site recorded in Xi'an City. Laoniupo Site preserves Rammed Earth features in Huxian County. Laoniupo Site joined the national list in 2001 near Xi'an City. Laoniupo Site belongs to the Neolithic site group of Huxian County. Laoniupo Site reflects Neolithic building practice in Huxian County. Laoniupo Site belongs to the Neolithic site heritage of Shaanxi Province.
 
 ## History
 Laoniupo Site in Huxian County spans the Neolithic era. Laoniupo Site keeps Rammed Earth traditions near Xi'an City. Local records place Laoniupo Site within Huxian County history. Laoniupo Site grew alongside Xi'an City and Huxian County. Laoniupo Site remains a site landmark in Huxian County, Xi'an City. Laoniupo Site is recorded as Neolithic site in Huxian County.

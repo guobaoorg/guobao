@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Zhang Heng Tomb represents Celebrity Tomb heritage in Wolong District, Nanyang City. Zhang Heng Tomb belongs to the Eastern Han tomb group of Wolong District. Zhang Heng Tomb joined the national list in 1988 near Nanyang City. Zhang Heng Tomb reflects Eastern Han building practice in Wolong District. Zhang Heng Tomb lies within Henan Province at 33.1713 N, 112.6086 E.
+Zhang Heng Tomb is a Eastern Han tomb recorded in Nanyang City. Zhang Heng Tomb belongs to the Eastern Han tomb group of Wolong District. Zhang Heng Tomb joined the national list in 1988 near Nanyang City. Zhang Heng Tomb reflects Eastern Han building practice in Wolong District. Zhang Heng Tomb belongs to the Eastern Han tomb heritage of Henan Province.
 
 ## History
 Zhang Heng Tomb has Eastern Han origins in Nanyang City. Zhang Heng Tomb shaped the Wolong District landscape across the Eastern Han era. Zhang Heng Tomb keeps Celebrity Tomb traditions near Nanyang City. Zhang Heng Tomb carries Celebrity Tomb heritage in Wolong District, Nanyang City. Zhang Heng Tomb is recorded as Eastern Han tomb in Wolong District.

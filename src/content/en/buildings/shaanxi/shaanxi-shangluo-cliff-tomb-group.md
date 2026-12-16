@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Shangluo Cliff Tomb Group represents Tombs heritage in Shanyang County, Shangluo City. Shangluo Cliff Tomb Group belongs to the Han-Qing tomb group of Shanyang County. Shangluo Cliff Tomb Group joined the national list in 2013 near Shangluo City. Shangluo Cliff Tomb Group carries Tombs heritage in Shanyang County, Shangluo City.
+Shangluo Cliff Tomb Group is a Han-Qing tomb recorded in Shangluo City. Shangluo Cliff Tomb Group belongs to the Han-Qing tomb group of Shanyang County. Shangluo Cliff Tomb Group joined the national list in 2013 near Shangluo City. Shangluo Cliff Tomb Group carries Tombs heritage in Shanyang County, Shangluo City.
 
 ## History
-Shangluo Cliff Tomb Group reflects Han-Qing life in Shanyang County. Shangluo Cliff Tomb Group keeps Tombs traditions near Shangluo City. Shangluo Cliff Tomb Group lies within Shaanxi Province at 33.5340 N, 109.8774 E.
+Shangluo Cliff Tomb Group reflects Han-Qing life in Shanyang County. Shangluo Cliff Tomb Group keeps Tombs traditions near Shangluo City. Shangluo Cliff Tomb Group belongs to the Han-Qing tomb heritage of Shaanxi Province.
 
 ## Architecture
 Shangluo Cliff Tomb Group shows Han-Qing tomb features in Shanyang County. Shangluo Cliff Tomb Group reflects Han-Qing craft in Shangluo City and Shanyang County.

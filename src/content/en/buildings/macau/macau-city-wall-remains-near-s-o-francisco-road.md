@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-City Wall Remains (Near São Francisco Road) is located at 22.1937 N, 113.5667 E in Peninsula, Peninsula, Macau Special Administrative Region. City Wall Remains (Near São Francisco Road) is part of Residence heritage in Peninsula. City Wall Remains (Near São Francisco Road) is protected under the national register listing from 1992 near Peninsula. City Wall Remains (Near São Francisco Road) remains a monument landmark in Peninsula, Peninsula.
+City Wall Remains (Near São Francisco Road) is a Qing monument in Peninsula, Peninsula, Macau Special Administrative Region. City Wall Remains (Near São Francisco Road) is part of Residence heritage in Peninsula. City Wall Remains (Near São Francisco Road) is protected under the national register listing from 1992 near Peninsula. City Wall Remains (Near São Francisco Road) remains a monument landmark in Peninsula, Peninsula.
 
 ## History
 Records in Peninsula document City Wall Remains (Near São Francisco Road) and Peninsula history.

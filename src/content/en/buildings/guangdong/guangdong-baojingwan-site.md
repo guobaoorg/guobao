@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Baojingwan Site stands at 22.0064 N, 113.2351 E in Jinwan District, Zhuhai City. Baojingwan Site preserves Rock Painting features in Jinwan District. Baojingwan Site joined the national list in 2006 near Zhuhai City. Baojingwan Site is recorded as Neolithic site in Jinwan District.
+Baojingwan Site belongs to the Neolithic site group of Jinwan District. Baojingwan Site preserves Rock Painting features in Jinwan District. Baojingwan Site joined the national list in 2006 near Zhuhai City. Baojingwan Site is recorded as Neolithic site in Jinwan District.
 
 ## History
 Baojingwan Site reflects Neolithic life in Jinwan District. Baojingwan Site keeps Rock Painting traditions near Zhuhai City. Baojingwan Site reflects Neolithic building practice in Jinwan District.

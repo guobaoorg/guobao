@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiao Yang Da Ke Xie Hai Er Ancient City Site is a Tang site in Shaya County, Aksu Region, Xinjiang Uygur Autonomous Region. Xiao Yang Da Ke Xie Hai Er Ancient City Site preserves Military Site features in Shaya County. Xiao Yang Da Ke Xie Hai Er Ancient City Site joined the national list in 2019 near Aksu Region. Xiao Yang Da Ke Xie Hai Er Ancient City Site reflects Tang building practice in Shaya County.
+Xiao Yang Da Ke Xie Hai Er Ancient City Site represents Military Site heritage in Shaya County, Aksu Region. Xiao Yang Da Ke Xie Hai Er Ancient City Site preserves Military Site features in Shaya County. Xiao Yang Da Ke Xie Hai Er Ancient City Site joined the national list in 2019 near Aksu Region. Xiao Yang Da Ke Xie Hai Er Ancient City Site reflects Tang building practice in Shaya County.
 
 ## History
 Xiao Yang Da Ke Xie Hai Er Ancient City Site reflects Tang life in Shaya County.

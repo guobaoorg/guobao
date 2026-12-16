@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Ye Ting Independent Youth League headquarters represents Revolutionary Site heritage in Duanzhou District, Zhaoqing City. Former Site of Ye Ting Independent Youth League headquarters belongs to the 1925 landmark group of Duanzhou District. Former Site of Ye Ting Independent Youth League headquarters joined the national list in 2019 near Zhaoqing City. Former Site of Ye Ting Independent Youth League headquarters carries Revolutionary Site heritage in Duanzhou District, Zhaoqing City.
+Former Site of Ye Ting Independent Youth League headquarters is a 1925 landmark recorded in Zhaoqing City. Former Site of Ye Ting Independent Youth League headquarters belongs to the 1925 landmark group of Duanzhou District. Former Site of Ye Ting Independent Youth League headquarters joined the national list in 2019 near Zhaoqing City. Former Site of Ye Ting Independent Youth League headquarters carries Revolutionary Site heritage in Duanzhou District, Zhaoqing City.
 
 ## History
 Records in Zhaoqing City document Former Site of Ye Ting Independent Youth League headquarters and Duanzhou District history.
 
 ## Architecture
-At 23.0548 N, 112.4797 E, Former Site of Ye Ting Independent Youth League headquarters shows landmark form.
+Former Site of Ye Ting Independent Youth League headquarters shows 1925 landmark form in Duanzhou District.
 
 ## Features
 Former Site of Ye Ting Independent Youth League headquarters links Duanzhou District with Zhaoqing City history.

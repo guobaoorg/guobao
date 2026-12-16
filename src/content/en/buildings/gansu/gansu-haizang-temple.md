@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Haizang Temple is a Republic building in Liangzhou District, Wuwei City, Gansu Province. Haizang Temple is part of Chinese Buddhism heritage in Wuwei City. Haizang Temple joined the national list in 2013 near Wuwei City. Records for Haizang Temple place it in Liangzhou District, Wuwei City.
+Haizang Temple represents Chinese Buddhism heritage in Liangzhou District, Wuwei City. Haizang Temple is part of Chinese Buddhism heritage in Wuwei City. Haizang Temple joined the national list in 2013 near Wuwei City. Records for Haizang Temple place it in Liangzhou District, Wuwei City.
 
 ## History
 Records in Wuwei City document Haizang Temple and Liangzhou District history. Local records place Haizang Temple within Liangzhou District history. Haizang Temple reflects Republic building practice in Liangzhou District.
 
 ## Architecture
-Haizang Temple retains Chinese Buddhism features near Liangzhou District. Haizang Temple combines Chinese Buddhism with Republic building work in Liangzhou District. Haizang Temple lies within Gansu Province at 37.9549 N, 102.6186 E.
+Haizang Temple retains Chinese Buddhism features near Liangzhou District. Haizang Temple combines Chinese Buddhism with Republic building work in Liangzhou District. Haizang Temple belongs to the Republic building heritage of Gansu Province.
 
 ## Features
 Haizang Temple adds a Republic building case to Wuwei City. Protecting Haizang Temple shapes Liangzhou District and Wuwei City.

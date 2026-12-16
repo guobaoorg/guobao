@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Guanshan Academy represents Academy heritage in Pingding County, Yangquan City. Guanshan Academy belongs to the Qing building group of Pingding County. Guanshan Academy joined the national list in 2013 near Yangquan City. Guanshan Academy and Yangquan City heritage groups share Academy links.
+Guanshan Academy is a Qing building recorded in Yangquan City. Guanshan Academy belongs to the Qing building group of Pingding County. Guanshan Academy joined the national list in 2013 near Yangquan City. Guanshan Academy and Yangquan City heritage groups share Academy links.
 
 ## History
 Guanshan Academy reflects Qing life in Pingding County. Guanshan Academy shaped the Pingding County landscape across the Qing era. Guanshan Academy is recorded as Qing building in Pingding County.

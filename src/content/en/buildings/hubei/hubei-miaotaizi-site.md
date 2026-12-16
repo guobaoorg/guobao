@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Miaotaizi Site is a Zhou site in Zengdu District, Suizhou City, Hubei Province. Miaotaizi Site belongs to the Zhou site group of Zengdu District. Miaotaizi Site joined the national list in 2019 near Suizhou City. Miaotaizi Site remains a site landmark in Zengdu District, Suizhou City.
+Miaotaizi Site represents Qujialing heritage in Zengdu District, Suizhou City. Miaotaizi Site belongs to the Zhou site group of Zengdu District. Miaotaizi Site joined the national list in 2019 near Suizhou City. Miaotaizi Site remains a site landmark in Zengdu District, Suizhou City.
 
 ## History
 Miaotaizi Site reflects Zhou life in Zengdu District. Local records place Miaotaizi Site within Zengdu District history. Miaotaizi Site and Suizhou City heritage groups share Qujialing links.
 
 ## Architecture
-Miaotaizi Site retains Qujialing features near Zengdu District. Miaotaizi Site sits in Zengdu District with Qujialing features. Miaotaizi Site lies within Hubei Province at 31.7182 N, 113.3649 E.
+Miaotaizi Site retains Qujialing features near Zengdu District. Miaotaizi Site sits in Zengdu District with Qujialing features. Miaotaizi Site belongs to the Zhou site heritage of Hubei Province.
 
 ## Features
 Miaotaizi Site gives Zengdu District a Zhou reference within Suizhou City. Study of Miaotaizi Site links Qujialing with Zengdu District history.

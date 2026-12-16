@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Nanzheng Longfu Temple is a Qing building in Pingyao County, Jinzhong City, Shanxi Province. Nanzheng Longfu Temple preserves Painted Sculpture features in Pingyao County. Nanzheng Longfu Temple joined the national list in 2013 near Jinzhong City. Nanzheng Longfu Temple remains a building landmark in Pingyao County, Jinzhong City.
+Nanzheng Longfu Temple represents Painted Sculpture heritage in Pingyao County, Jinzhong City. Nanzheng Longfu Temple preserves Painted Sculpture features in Pingyao County. Nanzheng Longfu Temple joined the national list in 2013 near Jinzhong City. Nanzheng Longfu Temple remains a building landmark in Pingyao County, Jinzhong City.
 
 ## History
-Records in Jinzhong City document Nanzheng Longfu Temple and Pingyao County history. Nanzheng Longfu Temple shaped the Pingyao County landscape across the Qing era.
+Records in Jinzhong City document Nanzheng Longfu Temple and Pingyao County history. Nanzheng Longfu Temple shaped the Pingyao County landscape across the Qing era. Nanzheng Longfu Temple and Jinzhong City heritage groups share Painted Sculpture links.
 
 ## Architecture
-At 37.2355 N, 112.1612 E, Nanzheng Longfu Temple shows building form. Details of Nanzheng Longfu Temple show Painted Sculpture work in Pingyao County.
+Nanzheng Longfu Temple shows Qing building form in Pingyao County. Details of Nanzheng Longfu Temple show Painted Sculpture work in Pingyao County.
 
 ## Features
 Nanzheng Longfu Temple connects Painted Sculpture practice with Pingyao County. Nanzheng Longfu Temple connects Painted Sculpture heritage with Jinzhong City and Pingyao County.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Huozhou Guanyin Temple stands at 36.6030 N, 111.8692 E in Huozhou City, Linfen City. Huozhou Guanyin Temple is associated with Chinese Buddhism in Huozhou City. Huozhou Guanyin Temple joined the national list in 2006 near Linfen City. Records for Huozhou Guanyin Temple place it in Huozhou City, Linfen City.
+Huozhou Guanyin Temple belongs to the Yuan-Qing building group of Huozhou City. Huozhou Guanyin Temple is associated with Chinese Buddhism in Huozhou City. Huozhou Guanyin Temple joined the national list in 2006 near Linfen City. Records for Huozhou Guanyin Temple place it in Huozhou City, Linfen City.
 
 ## History
 Huozhou Guanyin Temple in Huozhou City spans the Yuan-Qing era. Huozhou Guanyin Temple grew alongside Linfen City and Huozhou City. Huozhou Guanyin Temple is recorded as Yuan-Qing building in Huozhou City.

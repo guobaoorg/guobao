@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Weiba Mountain City (including Qingquan Temple) is a Han-Tang site in Pulandian City, Dalian City, Liaoning Province. Weiba Mountain City (including Qingquan Temple) belongs to the Han-Tang site group of Pulandian City. Weiba Mountain City (including Qingquan Temple) joined the national list in 2013 near Dalian City. Weiba Mountain City (including Qingquan Temple) remains a site landmark in Pulandian City, Dalian City.
+Weiba Mountain City (including Qingquan Temple) represents Mountain City heritage in Pulandian City, Dalian City. Weiba Mountain City (including Qingquan Temple) belongs to the Han-Tang site group of Pulandian City. Weiba Mountain City (including Qingquan Temple) joined the national list in 2013 near Dalian City. Weiba Mountain City (including Qingquan Temple) remains a site landmark in Pulandian City, Dalian City.
 
 ## History
 Weiba Mountain City (including Qingquan Temple) in Pulandian City spans the Han-Tang era. Weiba Mountain City (including Qingquan Temple) reflects Han-Tang building practice in Pulandian City.

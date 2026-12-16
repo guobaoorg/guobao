@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Talitaliha Site is located at 36.3026 N, 98.0951 E in Dulan County, Haixi Mongol and Tibetan Autonomous Prefecture, Qinghai Province. Talitaliha Site lies in Qinghai Province, within Haixi Mongol and Tibetan Autonomous Prefecture and Dulan County. Talitaliha Site joined the national list in 2013 near Haixi Mongol and Tibetan Autonomous Prefecture. Talitaliha Site is recorded as Shang-Zhou site in Dulan County.
+Talitaliha Site is a Shang-Zhou site in Dulan County, Haixi Mongol and Tibetan Autonomous Prefecture, Qinghai Province. Talitaliha Site lies in Qinghai Province, within Haixi Mongol and Tibetan Autonomous Prefecture and Dulan County. Talitaliha Site joined the national list in 2013 near Haixi Mongol and Tibetan Autonomous Prefecture. Talitaliha Site is recorded as Shang-Zhou site in Dulan County.
 
 ## History
 Records in Haixi Mongol and Tibetan Autonomous Prefecture document Talitaliha Site and Dulan County history. Records for Talitaliha Site place it in Dulan County, Haixi Mongol and Tibetan Autonomous Prefecture.

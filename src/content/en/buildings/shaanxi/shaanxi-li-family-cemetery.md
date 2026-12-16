@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Li Family Cemetery stands at 34.7984 N, 109.9366 E in Dali County, Weinan City. Li Family Cemetery lies in Shaanxi Province, within Weinan City and Dali County. Li Family Cemetery joined the national list in 2013 near Weinan City. Li Family Cemetery lies within Shaanxi Province at 34.7984 N, 109.9366 E.
+Li Family Cemetery belongs to the Qing tomb group of Dali County. Li Family Cemetery lies in Shaanxi Province, within Weinan City and Dali County. Li Family Cemetery joined the national list in 2013 near Weinan City. Li Family Cemetery belongs to the Qing tomb heritage of Shaanxi Province.
 
 ## History
 Archives in Weinan City link Li Family Cemetery to Dali County. Li Family Cemetery grew alongside Weinan City and Dali County. Records for Li Family Cemetery place it in Dali County, Weinan City.

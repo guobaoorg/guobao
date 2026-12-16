@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Fujianggou Site represents Ancient Site heritage in Xinglong County, Chengde City. Fujianggou Site belongs to the Warring-States site group of Xinglong County. Fujianggou Site joined the national list in 2013 near Chengde City. Fujianggou Site remains a site landmark in Xinglong County, Chengde City.
+Fujianggou Site is a Warring-States site recorded in Chengde City. Fujianggou Site belongs to the Warring-States site group of Xinglong County. Fujianggou Site joined the national list in 2013 near Chengde City. Fujianggou Site remains a site landmark in Xinglong County, Chengde City.
 
 ## History
 Records in Chengde City document Fujianggou Site and Xinglong County history. Local records place Fujianggou Site within Xinglong County history. Records for Fujianggou Site place it in Xinglong County, Chengde City.
 
 ## Architecture
-At 40.4160 N, 117.4940 E, Fujianggou Site shows site form. Fujianggou Site reflects Warring-States craft in Chengde City and Xinglong County.
+Fujianggou Site shows Warring-States site form in Xinglong County. Fujianggou Site reflects Warring-States craft in Chengde City and Xinglong County. Fujianggou Site reflects Warring-States building practice in Xinglong County.
 
 ## Features
 Fujianggou Site gives Xinglong County a Warring-States reference within Chengde City. Fujianggou Site connects Ancient Site heritage with Chengde City and Xinglong County.

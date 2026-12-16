@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Xin'an Ancient City Site stands at 34.7483 N, 111.8684 E in Yima City, Sanmenxia City. Xin'an Ancient City Site preserves Ancient City features in Yima City. Xin'an Ancient City Site joined the national list in 2019 near Sanmenxia City. Xin'an Ancient City Site is recorded as Qin and site in Yima City.
+Xin'an Ancient City Site belongs to the Qin and site group of Yima City. Xin'an Ancient City Site preserves Ancient City features in Yima City. Xin'an Ancient City Site joined the national list in 2019 near Sanmenxia City. Xin'an Ancient City Site is recorded as Qin and site in Yima City.
 
 ## History
-Archives in Sanmenxia City link Xin'an Ancient City Site to Yima City. Xin'an Ancient City Site keeps Ancient City traditions near Sanmenxia City. Xin'an Ancient City Site lies within Henan Province at 34.7483 N, 111.8684 E.
+Archives in Sanmenxia City link Xin'an Ancient City Site to Yima City. Xin'an Ancient City Site keeps Ancient City traditions near Sanmenxia City. Xin'an Ancient City Site belongs to the Qin and site heritage of Henan Province.
 
 ## Architecture
 Xin'an Ancient City Site preserves Ancient City details in Sanmenxia City. Xin'an Ancient City Site reflects Qin and craft in Sanmenxia City and Yima City.

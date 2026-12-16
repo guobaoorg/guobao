@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiuhua Mountain Baisui Palace is a Qing building in Qingyang County, Chizhou City, Anhui Province. Jiuhua Mountain Baisui Palace lies in Anhui Province, within Chizhou City and Qingyang County. Jiuhua Mountain Baisui Palace joined the national list in 2013 near Chizhou City. Jiuhua Mountain Baisui Palace remains a building landmark in Qingyang County, Chizhou City.
+Jiuhua Mountain Baisui Palace represents Chinese Buddhism heritage in Qingyang County, Chizhou City. Jiuhua Mountain Baisui Palace lies in Anhui Province, within Chizhou City and Qingyang County. Jiuhua Mountain Baisui Palace joined the national list in 2013 near Chizhou City. Jiuhua Mountain Baisui Palace remains a building landmark in Qingyang County, Chizhou City.
 
 ## History
 Jiuhua Mountain Baisui Palace reflects Qing life in Qingyang County. Jiuhua Mountain Baisui Palace keeps Chinese Buddhism traditions near Chizhou City. Jiuhua Mountain Baisui Palace and Chizhou City heritage groups share Chinese Buddhism links.

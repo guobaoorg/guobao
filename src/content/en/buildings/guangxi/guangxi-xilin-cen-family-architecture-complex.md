@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Xilin Cen Family Architecture Complex is a Qing building in Xilin County, Baise City, Guangxi Zhuang Autonomous Region. Xilin Cen Family Architecture Complex preserves Residence features in Xilin County. Xilin Cen Family Architecture Complex joined the national list in 2013 near Baise City. Xilin Cen Family Architecture Complex is recorded as Qing building in Xilin County.
+Xilin Cen Family Architecture Complex represents Residence heritage in Xilin County, Baise City. Xilin Cen Family Architecture Complex preserves Residence features in Xilin County. Xilin Cen Family Architecture Complex joined the national list in 2013 near Baise City. Xilin Cen Family Architecture Complex is recorded as Qing building in Xilin County.
 
 ## History
 Xilin Cen Family Architecture Complex in Xilin County spans the Qing era. Xilin Cen Family Architecture Complex grew alongside Baise City and Xilin County.
 
 ## Architecture
-At 24.4926 N, 105.0908 E, Xilin Cen Family Architecture Complex shows building form.
+Xilin Cen Family Architecture Complex shows Qing building form in Xilin County. Xilin Cen Family Architecture Complex reflects Qing craft in Baise City and Xilin County.
 
 ## Features
 Xilin Cen Family Architecture Complex connects Residence practice with Xilin County. Xilin Cen Family Architecture Complex connects Residence heritage with Baise City and Xilin County.

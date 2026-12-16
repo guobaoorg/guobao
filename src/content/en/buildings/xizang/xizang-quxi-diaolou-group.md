@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Quxi Diaolou Group represents Military Site heritage in Loza County, Shannan Region. Quxi Diaolou Group is associated with Military Site in Loza County. Quxi Diaolou Group joined the national list in 2019 near Shannan Region. Quxi Diaolou Group remains a building landmark in Loza County, Shannan Region.
+Quxi Diaolou Group is a Northern Song building recorded in Shannan Region. Quxi Diaolou Group is associated with Military Site in Loza County. Quxi Diaolou Group joined the national list in 2019 near Shannan Region. Quxi Diaolou Group remains a building landmark in Loza County, Shannan Region.
 
 ## History
 Records in Shannan Region document Quxi Diaolou Group and Loza County history. Quxi Diaolou Group grew alongside Shannan Region and Loza County. Quxi Diaolou Group is recorded as Northern Song building in Loza County.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Residence of General Ye Ting stands at 22.1936 N, 113.5668 E in Peninsula, Peninsula. Former Residence of General Ye Ting belongs to the Qing monument group of Peninsula. Former Residence of General Ye Ting is protected under the national register listing from 1992 near Peninsula. Former Residence of General Ye Ting reflects Qing building practice in Peninsula.
+Former Residence of General Ye Ting belongs to the Qing monument group of Peninsula. Former Residence of General Ye Ting is part of Chinese Buddhism heritage in Peninsula. Former Residence of General Ye Ting is protected under the national register listing from 1992 near Peninsula. Former Residence of General Ye Ting reflects Qing building practice in Peninsula.
 
 ## History
 Former Residence of General Ye Ting reflects Qing life in Peninsula. Former Residence of General Ye Ting keeps Chinese Buddhism traditions near Peninsula.

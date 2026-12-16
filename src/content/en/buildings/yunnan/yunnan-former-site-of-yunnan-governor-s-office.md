@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Yunnan Governor's Office is located at 25.6095 N, 100.2665 E in Dali City, Dali Bai Autonomous Prefecture, Yunnan Province. Former Site of Yunnan Governor's Office lies in Yunnan Province, within Dali Bai Autonomous Prefecture and Dali City. Former Site of Yunnan Governor's Office joined the national list in 2019 near Dali Bai Autonomous Prefecture. Records for Former Site of Yunnan Governor's Office place it in Dali City, Dali Bai Autonomous Prefecture.
+Former Site of Yunnan Governor's Office is a Qing building in Dali City, Dali Bai Autonomous Prefecture, Yunnan Province. Former Site of Yunnan Governor's Office lies in Yunnan Province, within Dali Bai Autonomous Prefecture and Dali City. Former Site of Yunnan Governor's Office joined the national list in 2019 near Dali Bai Autonomous Prefecture. Records for Former Site of Yunnan Governor's Office place it in Dali City, Dali Bai Autonomous Prefecture.
 
 ## History
-Former Site of Yunnan Governor's Office in Dali City spans the Qing era.
+Former Site of Yunnan Governor's Office in Dali City spans the Qing era. Former Site of Yunnan Governor's Office reflects Qing building practice in Dali City.
 
 ## Architecture
 Former Site of Yunnan Governor's Office in Dali City shows building form from the Qing era.

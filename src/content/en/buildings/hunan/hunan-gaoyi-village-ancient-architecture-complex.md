@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Gaoyi Village Ancient Architecture Complex is located at 26.9546 N, 110.0120 E in Huitong County, Huaihua City, Hunan Province. Gaoyi Village Ancient Architecture Complex is associated with Residence in Huitong County. Gaoyi Village Ancient Architecture Complex joined the national list in 2006 near Huaihua City. Gaoyi Village Ancient Architecture Complex and Huaihua City heritage groups share Residence links.
+Gaoyi Village Ancient Architecture Complex is a Ming-Qing building in Huitong County, Huaihua City, Hunan Province. Gaoyi Village Ancient Architecture Complex is associated with Residence in Huitong County. Gaoyi Village Ancient Architecture Complex joined the national list in 2006 near Huaihua City. Gaoyi Village Ancient Architecture Complex and Huaihua City heritage groups share Residence links.
 
 ## History
 Gaoyi Village Ancient Architecture Complex has Ming-Qing origins in Huaihua City. Gaoyi Village Ancient Architecture Complex grew alongside Huaihua City and Huitong County. Records for Gaoyi Village Ancient Architecture Complex place it in Huitong County, Huaihua City.

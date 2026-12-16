@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Sun Guohu City Site stands at 29.8872 N, 114.2575 E in Xian'an District, Xianning City. Sun Guohu City Site is associated with City Wall in Xian'an District. Sun Guohu City Site joined the national list in 2013 near Xianning City. Records for Sun Guohu City Site place it in Xian'an District, Xianning City.
+Sun Guohu City Site belongs to the Warring-States site group of Xian'an District. Sun Guohu City Site is associated with City Wall in Xian'an District. Sun Guohu City Site joined the national list in 2013 near Xianning City. Records for Sun Guohu City Site place it in Xian'an District, Xianning City.
 
 ## History
 Records in Xianning City document Sun Guohu City Site and Xian'an District history. Sun Guohu City Site reflects Warring-States building practice in Xian'an District.

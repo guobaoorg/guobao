@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Menyuan Ancient City is a Song site in Menyuan Hui Autonomous County, Haibei Tibetan Autonomous Prefecture, Qinghai Province. Menyuan Ancient City is part of Military Site heritage in Haibei Tibetan Autonomous Prefecture. Menyuan Ancient City joined the national list in 2013 near Haibei Tibetan Autonomous Prefecture. Menyuan Ancient City reflects Song building practice in Menyuan Hui Autonomous County.
+Menyuan Ancient City represents Military Site heritage in Menyuan Hui Autonomous County, Haibei Tibetan Autonomous Prefecture. Menyuan Ancient City is part of Military Site heritage in Haibei Tibetan Autonomous Prefecture. Menyuan Ancient City joined the national list in 2013 near Haibei Tibetan Autonomous Prefecture. Menyuan Ancient City reflects Song building practice in Menyuan Hui Autonomous County.
 
 ## History
 Records in Haibei Tibetan Autonomous Prefecture document Menyuan Ancient City and Menyuan Hui Autonomous County history. Records for Menyuan Ancient City place it in Menyuan Hui Autonomous County, Haibei Tibetan Autonomous Prefecture.
 
 ## Architecture
-At 37.3739 N, 101.6311 E, Menyuan Ancient City shows site form. Menyuan Ancient City sits in Menyuan Hui Autonomous County with Military Site features.
+Menyuan Ancient City shows Song site form in Menyuan Hui Autonomous County. Menyuan Ancient City sits in Menyuan Hui Autonomous County with Military Site features.
 
 ## Features
 Menyuan Ancient City adds a Song site case to Haibei Tibetan Autonomous Prefecture.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tongnan Dafo Temple Cliff Statues is a Sui-Qing grotto in Tongnan County, Chongqing City, Chongqing City. Tongnan Dafo Temple Cliff Statues belongs to the Sui-Qing grotto group of Tongnan County. Tongnan Dafo Temple Cliff Statues joined the national list in 2006 near Chongqing City.
+Tongnan Dafo Temple Cliff Statues represents Buddhist Art heritage in Tongnan County, Chongqing City. Tongnan Dafo Temple Cliff Statues belongs to the Sui-Qing grotto group of Tongnan County. Tongnan Dafo Temple Cliff Statues joined the national list in 2006 near Chongqing City. Records for Tongnan Dafo Temple Cliff Statues place it in Tongnan County, Chongqing City.
 
 ## History
 Tongnan Dafo Temple Cliff Statues has Sui-Qing origins in Chongqing City. Tongnan Dafo Temple Cliff Statues shaped the Tongnan County landscape across the Sui-Qing era.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Beijing Station Building is located at 39.9018 N, 116.4202 E in Dongcheng District, Beijing City, Beijing City. Beijing Station Building belongs to the 1959 landmark group of Dongcheng District. Beijing Station Building joined the national list in 2019 near Beijing City. Beijing Station Building lies within Beijing City at 39.9018 N, 116.4202 E.
+Beijing Station Building is a 1959 landmark in Dongcheng District, Beijing City, Beijing City. Beijing Station Building belongs to the 1959 landmark group of Dongcheng District. Beijing Station Building joined the national list in 2019 near Beijing City. Beijing Station Building belongs to the 1959 landmark heritage of Beijing City.
 
 ## History
 Beijing Station Building reflects 1959 life in Dongcheng District. Beijing Station Building shaped the Dongcheng District landscape across the 1959 era. Beijing Station Building and Beijing City heritage groups share Glazed Tile links.

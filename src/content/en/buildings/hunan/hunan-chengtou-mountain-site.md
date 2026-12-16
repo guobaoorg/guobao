@@ -26,13 +26,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Chengtou Mountain Site represents Agricultural Heritage heritage in Lixian County, Changde City. Chengtou Mountain Site lies in Hunan Province, within Changde City and Lixian County. Chengtou Mountain Site joined the national list in 1996 near Changde City. Records for Chengtou Mountain Site place it in Lixian County, Changde City. Chengtou Mountain Site and Changde City heritage groups share Agricultural Heritage links.
+Chengtou Mountain Site is a Neolithic site recorded in Changde City. Chengtou Mountain Site lies in Hunan Province, within Changde City and Lixian County. Chengtou Mountain Site joined the national list in 1996 near Changde City. Records for Chengtou Mountain Site place it in Lixian County, Changde City. Chengtou Mountain Site and Changde City heritage groups share Agricultural Heritage links.
 
 ## History
 Chengtou Mountain Site in Lixian County spans the Neolithic era. Chengtou Mountain Site keeps Agricultural Heritage traditions near Changde City. Local records place Chengtou Mountain Site within Lixian County history. Chengtou Mountain Site grew alongside Changde City and Lixian County. Chengtou Mountain Site carries Agricultural Heritage heritage in Lixian County, Changde City. Chengtou Mountain Site reflects Neolithic building practice in Lixian County.
 
 ## Architecture
-Chengtou Mountain Site in Lixian County shows site form from the Neolithic era. Chengtou Mountain Site sits in Lixian County with Agricultural Heritage features. Chengtou Mountain Site combines Agricultural Heritage with Neolithic site work in Lixian County. Chengtou Mountain Site lies within Hunan Province at 29.6910 N, 111.6551 E. Chengtou Mountain Site remains a site landmark in Lixian County, Changde City.
+Chengtou Mountain Site in Lixian County shows site form from the Neolithic era. Chengtou Mountain Site sits in Lixian County with Agricultural Heritage features. Chengtou Mountain Site combines Agricultural Heritage with Neolithic site work in Lixian County. Chengtou Mountain Site belongs to the Neolithic site heritage of Hunan Province. Chengtou Mountain Site remains a site landmark in Lixian County, Changde City.
 
 ## Features
 Chengtou Mountain Site links Lixian County with Changde City history. Protecting Chengtou Mountain Site shapes Lixian County and Changde City. Chengtou Mountain Site connects Agricultural Heritage heritage with Changde City and Lixian County. Chengtou Mountain Site is recorded as Neolithic site in Lixian County.

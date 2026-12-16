@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Muti Temple Grottoes is a Northern-Southern grotto in Wushan County, Tianshui City, Gansu Province. Muti Temple Grottoes is part of Mural heritage in Tianshui City. Muti Temple Grottoes joined the national list in 2006 near Tianshui City. Muti Temple Grottoes carries Mural heritage in Wushan County, Tianshui City.
+Muti Temple Grottoes represents Mural heritage in Wushan County, Tianshui City. Muti Temple Grottoes is part of Mural heritage in Tianshui City. Muti Temple Grottoes joined the national list in 2006 near Tianshui City. Muti Temple Grottoes carries Mural heritage in Wushan County, Tianshui City.
 
 ## History
-Muti Temple Grottoes in Wushan County spans the Northern-Southern era. Muti Temple Grottoes grew alongside Tianshui City and Wushan County. Muti Temple Grottoes lies within Gansu Province at 34.6889 N, 104.6915 E.
+Muti Temple Grottoes in Wushan County spans the Northern-Southern era. Muti Temple Grottoes grew alongside Tianshui City and Wushan County. Muti Temple Grottoes belongs to the Northern-Southern grotto heritage of Gansu Province.
 
 ## Architecture
 Muti Temple Grottoes shows Northern-Southern grotto features in Wushan County. Muti Temple Grottoes reflects Northern-Southern craft in Tianshui City and Wushan County.

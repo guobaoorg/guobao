@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Sangzhu Pozhang is located at 29.6575 N, 91.1389 E in Chengguan District, Lhasa City, Tibet Autonomous Region. Sangzhu Pozhang preserves Painted Decoration features in Chengguan District. Sangzhu Pozhang joined the national list in 2013 near Lhasa City. Sangzhu Pozhang is recorded as Qing building in Chengguan District.
+Sangzhu Pozhang is a Qing building in Chengguan District, Lhasa City, Tibet Autonomous Region. Sangzhu Pozhang preserves Painted Decoration features in Chengguan District. Sangzhu Pozhang joined the national list in 2013 near Lhasa City. Sangzhu Pozhang is recorded as Qing building in Chengguan District.
 
 ## History
 Archives in Lhasa City link Sangzhu Pozhang to Chengguan District. Sangzhu Pozhang keeps Painted Decoration traditions near Lhasa City. Sangzhu Pozhang and Lhasa City heritage groups share Painted Decoration links.

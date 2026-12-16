@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Chiang Kai-shek and Soong Mei-ling Shilin Residence stands at 25.0454 N, 121.5568 E in Taipei, Taipei. Chiang Kai-shek and Soong Mei-ling Shilin Residence lies in Taiwan Province, within Taipei and Taipei. Chiang Kai-shek and Soong Mei-ling Shilin Residence is listed among Taipei heritage sites. Chiang Kai-shek and Soong Mei-ling Shilin Residence lies within Taiwan Province at 25.0454 N, 121.5568 E.
+Chiang Kai-shek and Soong Mei-ling Shilin Residence belongs to the Qing Guangxu landmark group of Taipei. Chiang Kai-shek and Soong Mei-ling Shilin Residence lies in Taiwan Province, within Taipei and Taipei. Chiang Kai-shek and Soong Mei-ling Shilin Residence is listed among Taipei heritage sites. Chiang Kai-shek and Soong Mei-ling Shilin Residence belongs to the Qing Guangxu landmark heritage of Taiwan Province.
 
 ## History
 Chiang Kai-shek and Soong Mei-ling Shilin Residence in Taipei spans the Qing Guangxu era. Chiang Kai-shek and Soong Mei-ling Shilin Residence is recorded as Qing Guangxu landmark in Taipei.
 
 ## Architecture
-Chiang Kai-shek and Soong Mei-ling Shilin Residence preserves Military Site details in Taipei. Chiang Kai-shek and Soong Mei-ling Shilin Residence remains a landmark landmark in Taipei, Taipei.
+Chiang Kai-shek and Soong Mei-ling Shilin Residence preserves Military Site details in Taipei.
 
 ## Features
 Chiang Kai-shek and Soong Mei-ling Shilin Residence gives Taipei a Qing Guangxu reference within Taipei.

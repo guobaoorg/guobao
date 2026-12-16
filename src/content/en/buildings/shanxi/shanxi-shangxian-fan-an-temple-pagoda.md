@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shangxian Fan'an Temple Pagoda is a Song and building in Wenshui County, Lvliang City, Shanxi Province. Shangxian Fan'an Temple Pagoda is associated with Chinese Buddhism in Wenshui County. Shangxian Fan'an Temple Pagoda joined the national list in 2013 near Lvliang City. Shangxian Fan'an Temple Pagoda reflects Song and building practice in Wenshui County.
+Shangxian Fan'an Temple Pagoda represents Chinese Buddhism heritage in Wenshui County, Lvliang City. Shangxian Fan'an Temple Pagoda is associated with Chinese Buddhism in Wenshui County. Shangxian Fan'an Temple Pagoda joined the national list in 2013 near Lvliang City. Shangxian Fan'an Temple Pagoda reflects Song and building practice in Wenshui County.
 
 ## History
 Archives in Lvliang City link Shangxian Fan'an Temple Pagoda to Wenshui County. Shangxian Fan'an Temple Pagoda shaped the Wenshui County landscape across the Song and era.

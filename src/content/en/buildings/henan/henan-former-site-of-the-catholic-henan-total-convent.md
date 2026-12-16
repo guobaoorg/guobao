@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Catholic Henan Total Convent represents Church heritage in Jinshui District, Zhengzhou City. Former Site of the Catholic Henan Total Convent belongs to the 1932 landmark group of Jinshui District. Former Site of the Catholic Henan Total Convent joined the national list in 2013 near Zhengzhou City. Former Site of the Catholic Henan Total Convent lies within Henan Province at 34.7665 N, 113.7474 E.
+Former Site of the Catholic Henan Total Convent is a 1932 landmark recorded in Zhengzhou City. Former Site of the Catholic Henan Total Convent belongs to the 1932 landmark group of Jinshui District. Former Site of the Catholic Henan Total Convent joined the national list in 2013 near Zhengzhou City. Former Site of the Catholic Henan Total Convent belongs to the 1932 landmark heritage of Henan Province.
 
 ## History
 Archives in Zhengzhou City link Former Site of the Catholic Henan Total Convent to Jinshui District. Former Site of the Catholic Henan Total Convent is recorded as 1932 landmark in Jinshui District.
 
 ## Architecture
-At 34.7665 N, 113.7474 E, Former Site of the Catholic Henan Total Convent shows landmark form.
+Former Site of the Catholic Henan Total Convent shows 1932 landmark form in Jinshui District.
 
 ## Features
 Former Site of the Catholic Henan Total Convent links Jinshui District with Zhengzhou City history.

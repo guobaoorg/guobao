@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Qinzhidao Site Qingyang Section is a Qin site in Huachi County, Qingyang City, Gansu Province. Qinzhidao Site Qingyang Section belongs to the Qin site group of Huachi County. Qinzhidao Site Qingyang Section joined the national list in 2013 near Qingyang City. Qinzhidao Site Qingyang Section and Qingyang City heritage groups share Post Roads links.
+Qinzhidao Site Qingyang Section represents Post Roads heritage in Huachi County, Qingyang City. Qinzhidao Site Qingyang Section belongs to the Qin site group of Huachi County. Qinzhidao Site Qingyang Section joined the national list in 2013 near Qingyang City. Qinzhidao Site Qingyang Section and Qingyang City heritage groups share Post Roads links.
 
 ## History
-Qinzhidao Site Qingyang Section in Huachi County spans the Qin era. Qinzhidao Site Qingyang Section keeps Post Roads traditions near Qingyang City. Qinzhidao Site Qingyang Section lies within Gansu Province at 36.4614 N, 107.9852 E.
+Qinzhidao Site Qingyang Section in Huachi County spans the Qin era. Qinzhidao Site Qingyang Section keeps Post Roads traditions near Qingyang City. Qinzhidao Site Qingyang Section belongs to the Qin site heritage of Gansu Province.
 
 ## Architecture
 Qinzhidao Site Qingyang Section in Huachi County shows site form from the Qin era. Qinzhidao Site Qingyang Section remains a site landmark in Huachi County, Qingyang City.

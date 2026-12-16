@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ximen Street Ancient Architecture Complex stands at 26.5359 N, 99.9027 E in Jianchuan County, Dali Bai Autonomous Prefecture. Ximen Street Ancient Architecture Complex lies in Yunnan Province, within Dali Bai Autonomous Prefecture and Jianchuan County. Ximen Street Ancient Architecture Complex joined the national list in 2006 near Dali Bai Autonomous Prefecture. Ximen Street Ancient Architecture Complex carries Residence heritage in Jianchuan County, Dali Bai Autonomous Prefecture.
+Ximen Street Ancient Architecture Complex belongs to the Ming building group of Jianchuan County. Ximen Street Ancient Architecture Complex lies in Yunnan Province, within Dali Bai Autonomous Prefecture and Jianchuan County. Ximen Street Ancient Architecture Complex joined the national list in 2006 near Dali Bai Autonomous Prefecture. Ximen Street Ancient Architecture Complex carries Residence heritage in Jianchuan County, Dali Bai Autonomous Prefecture.
 
 ## History
 Archives in Dali Bai Autonomous Prefecture link Ximen Street Ancient Architecture Complex to Jianchuan County.

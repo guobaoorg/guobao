@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Hongdong Yuhuang Temple stands at 36.3046 N, 111.7816 E in Hongdong County, Linfen City. Hongdong Yuhuang Temple is part of Wooden Structure heritage in Linfen City. Hongdong Yuhuang Temple joined the national list in 2001 near Linfen City. Hongdong Yuhuang Temple lies within Shanxi Province at 36.3046 N, 111.7816 E. Hongdong Yuhuang Temple and Linfen City heritage groups share Wooden Structure links.
+Hongdong Yuhuang Temple belongs to the Yuan building group of Hongdong County. Hongdong Yuhuang Temple is part of Wooden Structure heritage in Linfen City. Hongdong Yuhuang Temple joined the national list in 2001 near Linfen City. Hongdong Yuhuang Temple belongs to the Yuan building heritage of Shanxi Province. Hongdong Yuhuang Temple and Linfen City heritage groups share Wooden Structure links.
 
 ## History
 Hongdong Yuhuang Temple has Yuan origins in Linfen City. Local records place Hongdong Yuhuang Temple within Hongdong County history. Hongdong Yuhuang Temple grew alongside Linfen City and Hongdong County. Hongdong Yuhuang Temple shaped the Hongdong County landscape across the Yuan era. Records for Hongdong Yuhuang Temple place it in Hongdong County, Linfen City. Hongdong Yuhuang Temple remains a building landmark in Hongdong County, Linfen City.

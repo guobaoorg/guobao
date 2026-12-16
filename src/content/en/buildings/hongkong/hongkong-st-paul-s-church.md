@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-St. Paul's Church is a 1926 temple in Zhongxi District, Zhongxi District, Hong Kong Special Administrative Region. St. Paul's Church lies in Hong Kong Special Administrative Region, within Zhongxi District and Zhongxi District. St. Paul's Church is protected under the national register listing from 2009 near Zhongxi District. St. Paul's Church is recorded as 1926 temple in Zhongxi District.
+St. Paul's Church represents Chinese Buddhism heritage in Zhongxi District, Zhongxi District. St. Paul's Church lies in Hong Kong Special Administrative Region, within Zhongxi District and Zhongxi District. St. Paul's Church is protected under the national register listing from 2009 near Zhongxi District. St. Paul's Church is recorded as 1926 temple in Zhongxi District.
 
 ## History
-St. Paul's Church reflects 1926 life in Zhongxi District. Local records place St. Paul's Church within Zhongxi District history.
+St. Paul's Church reflects 1926 life in Zhongxi District. Local records place St. Paul's Church within Zhongxi District history. St. Paul's Church reflects 1926 building practice in Zhongxi District.
 
 ## Architecture
 St. Paul's Church shows 1926 temple features in Zhongxi District. St. Paul's Church combines Chinese Buddhism with 1926 temple work in Zhongxi District.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tongcheng Confucian Temple represents Academy heritage in Tongcheng City, Anqing City. Tongcheng Confucian Temple is associated with Academy in Tongcheng City. Tongcheng Confucian Temple joined the national list in 2013 near Anqing City. Tongcheng Confucian Temple is recorded as Ming-Qing building in Tongcheng City.
+Tongcheng Confucian Temple is a Ming-Qing building recorded in Anqing City. Tongcheng Confucian Temple is associated with Academy in Tongcheng City. Tongcheng Confucian Temple joined the national list in 2013 near Anqing City. Tongcheng Confucian Temple is recorded as Ming-Qing building in Tongcheng City.
 
 ## History
 Tongcheng Confucian Temple has Ming-Qing origins in Anqing City. Tongcheng Confucian Temple shaped the Tongcheng City landscape across the Ming-Qing era. Tongcheng Confucian Temple and Anqing City heritage groups share Academy links.

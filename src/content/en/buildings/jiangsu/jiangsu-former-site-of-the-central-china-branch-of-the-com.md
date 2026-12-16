@@ -30,13 +30,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Central China Branch of the Communist Party of China in Huai'an stands at 33.5042 N, 119.1355 E in Huai'an District, Huai'an City. Former Site of the Central China Branch of the Communist Party of China in Huai'an is part of Revolutionary Site heritage in Huai'an City. Former Site of the Central China Branch of the Communist Party of China in Huai'an joined the national list in 2019 near Huai'an City.
+Former Site of the Central China Branch of the Communist Party of China in Huai'an belongs to the 1945—1946 landmark group of Huai'an District. Former Site of the Central China Branch of the Communist Party of China in Huai'an is part of Revolutionary Site heritage in Huai'an City. Former Site of the Central China Branch of the Communist Party of China in Huai'an joined the national list in 2019 near Huai'an City.
 
 ## History
 Archives in Huai'an City link Former Site of the Central China Branch of the Communist Party of China in Huai'an to Huai'an District.
 
 ## Architecture
-At 33.5042 N, 119.1355 E, Former Site of the Central China Branch of the Communist Party of China in Huai'an shows landmark form.
+Former Site of the Central China Branch of the Communist Party of China in Huai'an shows 1945—1946 landmark form in Huai'an District.
 
 ## Features
 Former Site of the Central China Branch of the Communist Party of China in Huai'an links Huai'an District with Huai'an City history.

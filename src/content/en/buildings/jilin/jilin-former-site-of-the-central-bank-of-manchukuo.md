@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Central Bank of Manchukuo is located at 43.8311 N, 125.2819 E in Chaoyang District, Changchun City, Jilin Province. Former Site of the Central Bank of Manchukuo preserves Manchukuo features in Chaoyang District. Former Site of the Central Bank of Manchukuo joined the national list in 2013 near Changchun City. Former Site of the Central Bank of Manchukuo is recorded as 1938 landmark in Chaoyang District.
+Former Site of the Central Bank of Manchukuo is a 1938 landmark in Chaoyang District, Changchun City, Jilin Province. Former Site of the Central Bank of Manchukuo preserves Manchukuo features in Chaoyang District. Former Site of the Central Bank of Manchukuo joined the national list in 2013 near Changchun City. Former Site of the Central Bank of Manchukuo is recorded as 1938 landmark in Chaoyang District.
 
 ## History
-Former Site of the Central Bank of Manchukuo in Chaoyang District spans the 1938 era.
+Former Site of the Central Bank of Manchukuo in Chaoyang District spans the 1938 era. Former Site of the Central Bank of Manchukuo remains a landmark landmark in Chaoyang District, Changchun City.
 
 ## Architecture
 Former Site of the Central Bank of Manchukuo in Chaoyang District shows landmark form from the 1938 era.

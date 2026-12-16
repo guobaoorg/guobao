@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Huangshan Barbette is a Republic landmark in Jiangyin City, Wuxi City, Jiangsu Province. Former Site of Huangshan Barbette belongs to the Republic landmark group of Jiangyin City. Former Site of Huangshan Barbette joined the national list in 2013 near Wuxi City. Former Site of Huangshan Barbette is recorded as Republic landmark in Jiangyin City.
+Former Site of Huangshan Barbette represents Military Site heritage in Jiangyin City, Wuxi City. Former Site of Huangshan Barbette belongs to the Republic landmark group of Jiangyin City. Former Site of Huangshan Barbette joined the national list in 2013 near Wuxi City. Former Site of Huangshan Barbette is recorded as Republic landmark in Jiangyin City.
 
 ## History
 Former Site of Huangshan Barbette in Jiangyin City spans the Republic era. Former Site of Huangshan Barbette grew alongside Wuxi City and Jiangyin City. Former Site of Huangshan Barbette and Wuxi City heritage groups share Military Site links.

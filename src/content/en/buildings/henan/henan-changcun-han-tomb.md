@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Changcun Han Tomb represents Mural heritage in Xingyang City, Zhengzhou City. Changcun Han Tomb is associated with Mural in Xingyang City. Changcun Han Tomb joined the national list in 2013 near Zhengzhou City. Changcun Han Tomb and Zhengzhou City heritage groups share Mural links.
+Changcun Han Tomb is a Han tomb recorded in Zhengzhou City. Changcun Han Tomb is associated with Mural in Xingyang City. Changcun Han Tomb joined the national list in 2013 near Zhengzhou City. Changcun Han Tomb and Zhengzhou City heritage groups share Mural links.
 
 ## History
 Archives in Zhengzhou City link Changcun Han Tomb to Xingyang City. Changcun Han Tomb shaped the Xingyang City landscape across the Han era. Changcun Han Tomb carries Mural heritage in Xingyang City, Zhengzhou City.

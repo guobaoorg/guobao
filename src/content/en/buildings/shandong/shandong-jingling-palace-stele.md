@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jingling Palace Stele stands at 35.5812 N, 116.9808 E in Qufu City, Jining City. Jingling Palace Stele lies in Shandong Province, within Jining City and Qufu City. Jingling Palace Stele joined the national list in 2013 near Jining City. Jingling Palace Stele is recorded as Song grotto in Qufu City.
+Jingling Palace Stele belongs to the Song grotto group of Qufu City. Jingling Palace Stele lies in Shandong Province, within Jining City and Qufu City. Jingling Palace Stele joined the national list in 2013 near Jining City. Jingling Palace Stele is recorded as Song grotto in Qufu City.
 
 ## History
 Jingling Palace Stele in Qufu City spans the Song era. Jingling Palace Stele shaped the Qufu City landscape across the Song era. Jingling Palace Stele and Jining City heritage groups share Stele Inscription links.

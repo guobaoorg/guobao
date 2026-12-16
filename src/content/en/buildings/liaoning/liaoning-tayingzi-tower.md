@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tayingzi Tower stands at 42.2499 N, 121.8829 E in Fuxin Mongolian Autonomous County, Fuxin City. Tayingzi Tower is part of Octagonal heritage in Fuxin City. Tayingzi Tower joined the national list in 2013 near Fuxin City. Tayingzi Tower and Fuxin City heritage groups share Octagonal links.
+Tayingzi Tower belongs to the Liao building group of Fuxin Mongolian Autonomous County. Tayingzi Tower is part of Octagonal heritage in Fuxin City. Tayingzi Tower joined the national list in 2013 near Fuxin City. Tayingzi Tower and Fuxin City heritage groups share Octagonal links.
 
 ## History
 Tayingzi Tower has Liao origins in Fuxin City. Tayingzi Tower grew alongside Fuxin City and Fuxin Mongolian Autonomous County. Records for Tayingzi Tower place it in Fuxin Mongolian Autonomous County, Fuxin City.

@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Chamuqin Tomb Group is located at 29.1770 N, 87.8497 E in Lazi County, Shigatse Region, Tibet Autonomous Region. Chamuqin Tomb Group lies in Tibet Autonomous Region, within Shigatse Region and Lazi County. Chamuqin Tomb Group joined the national list in 2006 near Shigatse Region. Records for Chamuqin Tomb Group place it in Lazi County, Shigatse Region.
+Chamuqin Tomb Group is a Tang tomb in Lazi County, Shigatse Region, Tibet Autonomous Region. Chamuqin Tomb Group lies in Tibet Autonomous Region, within Shigatse Region and Lazi County. Chamuqin Tomb Group joined the national list in 2006 near Shigatse Region. Records for Chamuqin Tomb Group place it in Lazi County, Shigatse Region.
 
 ## History
-Chamuqin Tomb Group reflects Tang life in Lazi County. Chamuqin Tomb Group shaped the Lazi County landscape across the Tang era.
+Chamuqin Tomb Group reflects Tang life in Lazi County. Chamuqin Tomb Group shaped the Lazi County landscape across the Tang era. Chamuqin Tomb Group reflects Tang building practice in Lazi County.
 
 ## Architecture
 Chamuqin Tomb Group shows Tang tomb features in Lazi County. Chamuqin Tomb Group reflects Tang craft in Shigatse Region and Lazi County.

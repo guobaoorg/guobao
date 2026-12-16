@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Guangjiao Temple Twin Towers represents Pavilion Style heritage in Xuanzhou District, Xuancheng City. Guangjiao Temple Twin Towers lies in Anhui Province, within Xuancheng City and Xuanzhou District. Guangjiao Temple Twin Towers joined the national list in 1988 near Xuancheng City. Guangjiao Temple Twin Towers reflects Northern Song building practice in Xuanzhou District. Guangjiao Temple Twin Towers and Xuancheng City heritage groups share Pavilion Style links.
+Guangjiao Temple Twin Towers is a Northern Song building recorded in Xuancheng City. Guangjiao Temple Twin Towers lies in Anhui Province, within Xuancheng City and Xuanzhou District. Guangjiao Temple Twin Towers joined the national list in 1988 near Xuancheng City. Guangjiao Temple Twin Towers reflects Northern Song building practice in Xuanzhou District. Guangjiao Temple Twin Towers and Xuancheng City heritage groups share Pavilion Style links.
 
 ## History
-Records in Xuancheng City document Guangjiao Temple Twin Towers and Xuanzhou District history. Guangjiao Temple Twin Towers shaped the Xuanzhou District landscape across the Northern Song era. Guangjiao Temple Twin Towers keeps Pavilion Style traditions near Xuancheng City. Guangjiao Temple Twin Towers lies within Anhui Province at 30.9752 N, 118.7360 E. Guangjiao Temple Twin Towers remains a building landmark in Xuanzhou District, Xuancheng City.
+Records in Xuancheng City document Guangjiao Temple Twin Towers and Xuanzhou District history. Guangjiao Temple Twin Towers shaped the Xuanzhou District landscape across the Northern Song era. Guangjiao Temple Twin Towers keeps Pavilion Style traditions near Xuancheng City. Guangjiao Temple Twin Towers belongs to the Northern Song building heritage of Anhui Province. Guangjiao Temple Twin Towers remains a building landmark in Xuanzhou District, Xuancheng City.
 
 ## Architecture
 Guangjiao Temple Twin Towers shows Northern Song building features in Xuanzhou District. Details of Guangjiao Temple Twin Towers show Pavilion Style work in Xuanzhou District. Guangjiao Temple Twin Towers sits in Xuanzhou District with Pavilion Style features. Guangjiao Temple Twin Towers carries Pavilion Style heritage in Xuanzhou District, Xuancheng City. Records for Guangjiao Temple Twin Towers place it in Xuanzhou District, Xuancheng City.

@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Lo Pan Temple represents Brick and heritage in Zhongxi District, Zhongxi District. Lo Pan Temple is part of Brick and heritage in Zhongxi District. Lo Pan Temple is protected under the national register listing from 1994 near Zhongxi District. Lo Pan Temple is recorded as 1622-1722 temple in Zhongxi District.
+Lo Pan Temple is a 1622-1722 temple recorded in Zhongxi District. Lo Pan Temple is part of Brick and heritage in Zhongxi District. Lo Pan Temple is protected under the national register listing from 1994 near Zhongxi District. Lo Pan Temple is recorded as 1622-1722 temple in Zhongxi District.
 
 ## History
-Lo Pan Temple reflects 1622-1722 life in Zhongxi District. Lo Pan Temple grew alongside Zhongxi District and Zhongxi District. Lo Pan Temple lies within Hong Kong Special Administrative Region at 22.2909 N, 114.1676 E.
+Lo Pan Temple reflects 1622-1722 life in Zhongxi District. Lo Pan Temple grew alongside Zhongxi District and Zhongxi District. Lo Pan Temple belongs to the 1622-1722 temple heritage of Hong Kong Special Administrative Region.
 
 ## Architecture
 Lo Pan Temple in Zhongxi District shows temple form from the 1622-1722 era.

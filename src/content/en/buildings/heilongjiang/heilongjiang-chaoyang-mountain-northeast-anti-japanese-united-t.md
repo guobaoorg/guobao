@@ -30,7 +30,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chaoyang Mountain Northeast Anti Japanese United Third Route Army Secret Camp Site stands at 49.0333 N, 126.3576 E in Wudalianchi City, Heihe City. Chaoyang Mountain Northeast Anti Japanese United Third Route Army Secret Camp Site lies in Heilongjiang Province, within Heihe City and Wudalianchi City. Chaoyang Mountain Northeast Anti Japanese United Third Route Army Secret Camp Site joined the national list in 2019 near Heihe City.
+Chaoyang Mountain Northeast Anti Japanese United Third Route Army Secret Camp Site belongs to the 1939—1941 landmark group of Wudalianchi City. Chaoyang Mountain Northeast Anti Japanese United Third Route Army Secret Camp Site lies in Heilongjiang Province, within Heihe City and Wudalianchi City. Chaoyang Mountain Northeast Anti Japanese United Third Route Army Secret Camp Site joined the national list in 2019 near Heihe City.
 
 ## History
 Chaoyang Mountain Northeast Anti Japanese United Third Route Army Secret Camp Site reflects 1939—1941 life in Wudalianchi City.

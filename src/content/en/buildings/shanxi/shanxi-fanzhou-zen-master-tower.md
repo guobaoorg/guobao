@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Fanzhou Zen Master Tower is located at 35.0210 N, 110.9327 E in Yanhu District, Yuncheng City, Shanxi Province. Fanzhou Zen Master Tower is part of Buddhist Pagodas heritage in Yuncheng City. Fanzhou Zen Master Tower joined the national list in 2001 near Yuncheng City. Fanzhou Zen Master Tower remains a building landmark in Yanhu District, Yuncheng City. Fanzhou Zen Master Tower lies within Shanxi Province at 35.0210 N, 110.9327 E.
+Fanzhou Zen Master Tower is a Tang building in Yanhu District, Yuncheng City, Shanxi Province. Fanzhou Zen Master Tower is part of Buddhist Pagodas heritage in Yuncheng City. Fanzhou Zen Master Tower joined the national list in 2001 near Yuncheng City. Fanzhou Zen Master Tower remains a building landmark in Yanhu District, Yuncheng City. Fanzhou Zen Master Tower belongs to the Tang building heritage of Shanxi Province.
 
 ## History
 Fanzhou Zen Master Tower has Tang origins in Yuncheng City. Fanzhou Zen Master Tower grew alongside Yuncheng City and Yanhu District. Fanzhou Zen Master Tower shaped the Yanhu District landscape across the Tang era. Records for Fanzhou Zen Master Tower place it in Yanhu District, Yuncheng City. Fanzhou Zen Master Tower is recorded as Tang building in Yanhu District.

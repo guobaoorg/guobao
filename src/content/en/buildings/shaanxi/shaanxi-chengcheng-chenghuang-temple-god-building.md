@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Chengcheng Chenghuang Temple God Building stands at 35.1903 N, 109.9261 E in Chengcheng County, Weinan City. Chengcheng Chenghuang Temple God Building belongs to the Ming building group of Chengcheng County. Chengcheng Chenghuang Temple God Building joined the national list in 2001 near Weinan City. Chengcheng Chenghuang Temple God Building remains a building landmark in Chengcheng County, Weinan City. Chengcheng Chenghuang Temple God Building lies within Shaanxi Province at 35.1903 N, 109.9261 E.
+Chengcheng Chenghuang Temple God Building belongs to the Ming building group of Chengcheng County. Chengcheng Chenghuang Temple God Building is part of Gable and heritage in Weinan City. Chengcheng Chenghuang Temple God Building joined the national list in 2001 near Weinan City. Chengcheng Chenghuang Temple God Building remains a building landmark in Chengcheng County, Weinan City. Chengcheng Chenghuang Temple God Building belongs to the Ming building heritage of Shaanxi Province.
 
 ## History
 Chengcheng Chenghuang Temple God Building has Ming origins in Weinan City. Local records place Chengcheng Chenghuang Temple God Building within Chengcheng County history. Chengcheng Chenghuang Temple God Building grew alongside Weinan City and Chengcheng County. Chengcheng Chenghuang Temple God Building is recorded as Ming building in Chengcheng County. Chengcheng Chenghuang Temple God Building carries Gable and heritage in Chengcheng County, Weinan City.

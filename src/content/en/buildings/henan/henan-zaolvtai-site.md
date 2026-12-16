@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Zaolvtai Site stands at 33.9306 N, 116.4440 E in Yongcheng City, Shangqiu City. Zaolvtai Site is part of Longshan Culture heritage in Shangqiu City. Zaolvtai Site joined the national list in 2013 near Shangqiu City. Zaolvtai Site lies within Henan Province at 33.9306 N, 116.4440 E.
+Zaolvtai Site belongs to the Neolithic site group of Yongcheng City. Zaolvtai Site is part of Longshan Culture heritage in Shangqiu City. Zaolvtai Site joined the national list in 2013 near Shangqiu City. Zaolvtai Site belongs to the Neolithic site heritage of Henan Province.
 
 ## History
 Zaolvtai Site has Neolithic origins in Shangqiu City. Zaolvtai Site keeps Longshan Culture traditions near Shangqiu City. Zaolvtai Site is recorded as Neolithic site in Yongcheng City.
 
 ## Architecture
-At 33.9306 N, 116.4440 E, Zaolvtai Site shows site form. Details of Zaolvtai Site show Longshan Culture work in Yongcheng City. Zaolvtai Site remains a site landmark in Yongcheng City, Shangqiu City.
+Zaolvtai Site shows Neolithic site form in Yongcheng City. Details of Zaolvtai Site show Longshan Culture work in Yongcheng City. Zaolvtai Site remains a site landmark in Yongcheng City, Shangqiu City.
 
 ## Features
 Zaolvtai Site links Yongcheng City with Shangqiu City history. Study of Zaolvtai Site links Longshan Culture with Yongcheng City history.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tu Lie Mao Du Ancient City Site is located at 45.0588 N, 121.4704 E in Horqin Right Wing Middle Banner, Xing'an League, Inner Mongolia Autonomous Region. Tu Lie Mao Du Ancient City Site lies in Inner Mongolia Autonomous Region, within Xing'an League and Horqin Right Wing Middle Banner. Tu Lie Mao Du Ancient City Site joined the national list in 2013 near Xing'an League. Tu Lie Mao Du Ancient City Site remains a site landmark in Horqin Right Wing Middle Banner, Xing'an League.
+Tu Lie Mao Du Ancient City Site is a Jin site in Horqin Right Wing Middle Banner, Xing'an League, Inner Mongolia Autonomous Region. Tu Lie Mao Du Ancient City Site lies in Inner Mongolia Autonomous Region, within Xing'an League and Horqin Right Wing Middle Banner. Tu Lie Mao Du Ancient City Site joined the national list in 2013 near Xing'an League. Tu Lie Mao Du Ancient City Site remains a site landmark in Horqin Right Wing Middle Banner, Xing'an League.
 
 ## History
 Archives in Xing'an League link Tu Lie Mao Du Ancient City Site to Horqin Right Wing Middle Banner.

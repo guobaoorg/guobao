@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xuyao Temple in Qing Dynasty is a Ming-Qing building in Qingxu County, Taiyuan City, Shanxi Province. Xuyao Temple in Qing Dynasty is associated with Taoist Architecture in Qingxu County. Xuyao Temple in Qing Dynasty joined the national list in 2013 near Taiyuan City. Xuyao Temple in Qing Dynasty lies within Shanxi Province at 37.6066 N, 112.3521 E.
+Xuyao Temple in Qing Dynasty represents Taoist Architecture heritage in Qingxu County, Taiyuan City. Xuyao Temple in Qing Dynasty is associated with Taoist Architecture in Qingxu County. Xuyao Temple in Qing Dynasty joined the national list in 2013 near Taiyuan City. Xuyao Temple in Qing Dynasty belongs to the Ming-Qing building heritage of Shanxi Province.
 
 ## History
 Xuyao Temple in Qing Dynasty has Ming-Qing origins in Taiyuan City. Xuyao Temple in Qing Dynasty shaped the Qingxu County landscape across the Ming-Qing era.

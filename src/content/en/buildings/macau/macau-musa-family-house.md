@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Musa Family House represents Residence heritage in Peninsula, Peninsula. Musa Family House lies in Macau Special Administrative Region, within Peninsula and Peninsula. Musa Family House is protected under the national register listing from 1992 near Peninsula. Musa Family House remains a building landmark in Peninsula, Peninsula.
+Musa Family House is a Republic building recorded in Peninsula. Musa Family House lies in Macau Special Administrative Region, within Peninsula and Peninsula. Musa Family House is protected under the national register listing from 1992 near Peninsula. Musa Family House remains a building landmark in Peninsula, Peninsula.
 
 ## History
-Musa Family House has Republic origins in Peninsula. Local records place Musa Family House within Peninsula history. Musa Family House lies within Macau Special Administrative Region at 22.1925 N, 113.5465 E.
+Musa Family House has Republic origins in Peninsula. Local records place Musa Family House within Peninsula history. Musa Family House belongs to the Republic building heritage of Macau Special Administrative Region.
 
 ## Architecture
 Musa Family House preserves Residence details in Peninsula. Musa Family House sits in Peninsula with Residence features. Musa Family House is recorded as Republic building in Peninsula.

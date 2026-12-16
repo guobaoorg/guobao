@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Red 28th Army Reconstruction Conference represents Red Tourism heritage in Jinzhai County, Lu'an City. Former Site of the Red 28th Army Reconstruction Conference lies in Anhui Province, within Lu'an City and Jinzhai County. Former Site of the Red 28th Army Reconstruction Conference joined the national list in 2019 near Lu'an City. Former Site of the Red 28th Army Reconstruction Conference and Lu'an City heritage groups share Red Tourism links.
+Former Site of the Red 28th Army Reconstruction Conference is a 1933 landmark recorded in Lu'an City. Former Site of the Red 28th Army Reconstruction Conference lies in Anhui Province, within Lu'an City and Jinzhai County. Former Site of the Red 28th Army Reconstruction Conference joined the national list in 2019 near Lu'an City. Former Site of the Red 28th Army Reconstruction Conference and Lu'an City heritage groups share Red Tourism links.
 
 ## History
 Records in Lu'an City document Former Site of the Red 28th Army Reconstruction Conference and Jinzhai County history.

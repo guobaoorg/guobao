@@ -26,10 +26,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Jiezhou Guandi Temple is a Qing building in Yanhu District, Yuncheng City, Shanxi Province. Jiezhou Guandi Temple is associated with Foremost Martial in Yanhu District. Jiezhou Guandi Temple joined the national list in 1988 near Yuncheng City. Jiezhou Guandi Temple carries Foremost Martial heritage in Yanhu District, Yuncheng City. Jiezhou Guandi Temple reflects Qing building practice in Yanhu District.
+Jiezhou Guandi Temple represents Foremost Martial heritage in Yanhu District, Yuncheng City. Jiezhou Guandi Temple is associated with Foremost Martial in Yanhu District. Jiezhou Guandi Temple joined the national list in 1988 near Yuncheng City. Jiezhou Guandi Temple carries Foremost Martial heritage in Yanhu District, Yuncheng City. Jiezhou Guandi Temple reflects Qing building practice in Yanhu District.
 
 ## History
-Records in Yuncheng City document Jiezhou Guandi Temple and Yanhu District history. Jiezhou Guandi Temple keeps Foremost Martial traditions near Yuncheng City. Local records place Jiezhou Guandi Temple within Yanhu District history. Jiezhou Guandi Temple remains a building landmark in Yanhu District, Yuncheng City. Jiezhou Guandi Temple lies within Shanxi Province at 34.9097 N, 110.8446 E.
+Records in Yuncheng City document Jiezhou Guandi Temple and Yanhu District history. Jiezhou Guandi Temple keeps Foremost Martial traditions near Yuncheng City. Local records place Jiezhou Guandi Temple within Yanhu District history. Jiezhou Guandi Temple remains a building landmark in Yanhu District, Yuncheng City. Jiezhou Guandi Temple belongs to the Qing building heritage of Shanxi Province.
 
 ## Architecture
 Jiezhou Guandi Temple retains Foremost Martial features near Yanhu District. Details of Jiezhou Guandi Temple show Foremost Martial work in Yanhu District. Jiezhou Guandi Temple sits in Yanhu District with Foremost Martial features. Jiezhou Guandi Temple is recorded as Qing building in Yanhu District. Records for Jiezhou Guandi Temple place it in Yanhu District, Yuncheng City.

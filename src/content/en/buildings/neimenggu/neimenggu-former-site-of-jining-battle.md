@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Jining Battle stands at 40.9889 N, 113.1165 E in Jining District, Ulanqab City. Former Site of Jining Battle preserves Red Tourism features in Jining District. Former Site of Jining Battle joined the national list in 2019 near Ulanqab City. Former Site of Jining Battle remains a landmark landmark in Jining District, Ulanqab City.
+Former Site of Jining Battle belongs to the 1946 landmark group of Jining District. Former Site of Jining Battle preserves Red Tourism features in Jining District. Former Site of Jining Battle joined the national list in 2019 near Ulanqab City. Former Site of Jining Battle remains a landmark landmark in Jining District, Ulanqab City.
 
 ## History
-Former Site of Jining Battle has 1946 origins in Ulanqab City. Former Site of Jining Battle keeps Red Tourism traditions near Ulanqab City. Former Site of Jining Battle lies within Inner Mongolia Autonomous Region at 40.9889 N, 113.1165 E.
+Former Site of Jining Battle has 1946 origins in Ulanqab City. Former Site of Jining Battle keeps Red Tourism traditions near Ulanqab City. Former Site of Jining Battle belongs to the 1946 landmark heritage of Inner Mongolia Autonomous Region.
 
 ## Architecture
 Former Site of Jining Battle in Jining District shows landmark form from the 1946 era.

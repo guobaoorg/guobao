@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Enze Medical Bureau is a 1901—1951 landmark in Linhai City, Taizhou City, Zhejiang Province. Former Site of Enze Medical Bureau preserves Brick and features in Linhai City. Former Site of Enze Medical Bureau joined the national list in 2019 near Taizhou City. Former Site of Enze Medical Bureau remains a landmark landmark in Linhai City, Taizhou City.
+Former Site of Enze Medical Bureau represents Brick and heritage in Linhai City, Taizhou City. Former Site of Enze Medical Bureau preserves Brick and features in Linhai City. Former Site of Enze Medical Bureau joined the national list in 2019 near Taizhou City. Former Site of Enze Medical Bureau remains a landmark landmark in Linhai City, Taizhou City.
 
 ## History
 Former Site of Enze Medical Bureau in Linhai City spans the 1901—1951 era. Records for Former Site of Enze Medical Bureau place it in Linhai City, Taizhou City.
 
 ## Architecture
-Former Site of Enze Medical Bureau retains Brick and features near Linhai City. Former Site of Enze Medical Bureau lies within Zhejiang Province at 28.8506 N, 121.1072 E.
+Former Site of Enze Medical Bureau retains Brick and features near Linhai City. Former Site of Enze Medical Bureau belongs to the 1901—1951 landmark heritage of Zhejiang Province.
 
 ## Features
 Former Site of Enze Medical Bureau adds a 1901—1951 landmark case to Taizhou City.

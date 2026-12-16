@@ -31,7 +31,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Seventh Army Command Post of the Chinese Workers and Peasants Red Army is a 1930 landmark in Suining County, Shaoyang City, Hunan Province. Former Site of the Seventh Army Command Post of the Chinese Workers and Peasants Red Army belongs to the 1930 landmark group of Suining County. Former Site of the Seventh Army Command Post of the Chinese Workers and Peasants Red Army joined the national list in 2013 near Shaoyang City.
+Former Site of the Seventh Army Command Post of the Chinese Workers and Peasants Red Army represents Red Tourism heritage in Suining County, Shaoyang City. Former Site of the Seventh Army Command Post of the Chinese Workers and Peasants Red Army belongs to the 1930 landmark group of Suining County. Former Site of the Seventh Army Command Post of the Chinese Workers and Peasants Red Army joined the national list in 2013 near Shaoyang City.
 
 ## History
 Former Site of the Seventh Army Command Post of the Chinese Workers and Peasants Red Army reflects 1930 life in Suining County.

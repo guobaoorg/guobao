@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fusheng Kiln Site is a Warring-States site in Shaoxing County, Shaoxing City, Zhejiang Province. Fusheng Kiln Site lies in Zhejiang Province, within Shaoxing City and Shaoxing County. Fusheng Kiln Site joined the national list in 2006 near Shaoxing City. Fusheng Kiln Site is recorded as Warring-States site in Shaoxing County.
+Fusheng Kiln Site represents Ceramics heritage in Shaoxing County, Shaoxing City. Fusheng Kiln Site lies in Zhejiang Province, within Shaoxing City and Shaoxing County. Fusheng Kiln Site joined the national list in 2006 near Shaoxing City. Fusheng Kiln Site is recorded as Warring-States site in Shaoxing County.
 
 ## History
 Records in Shaoxing City document Fusheng Kiln Site and Shaoxing County history. Fusheng Kiln Site grew alongside Shaoxing City and Shaoxing County. Fusheng Kiln Site remains a site landmark in Shaoxing County, Shaoxing City.

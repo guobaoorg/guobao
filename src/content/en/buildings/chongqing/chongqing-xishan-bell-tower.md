@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Xishan Bell Tower is located at 30.7524 N, 107.9651 E in Wanzhou District, Chongqing City, Chongqing City. Xishan Bell Tower is part of Stone Structure heritage in Chongqing City. Xishan Bell Tower joined the national list in 2019 near Chongqing City. Xishan Bell Tower remains a landmark landmark in Wanzhou District, Chongqing City.
+Xishan Bell Tower is a 1931 landmark in Wanzhou District, Chongqing City, Chongqing City. Xishan Bell Tower is part of Stone Structure heritage in Chongqing City. Xishan Bell Tower joined the national list in 2019 near Chongqing City. Xishan Bell Tower remains a landmark landmark in Wanzhou District, Chongqing City.
 
 ## History
 Records in Chongqing City document Xishan Bell Tower and Wanzhou District history. Xishan Bell Tower grew alongside Chongqing City and Wanzhou District.
 
 ## Architecture
-At 30.7524 N, 107.9651 E, Xishan Bell Tower shows landmark form. Xishan Bell Tower combines Stone Structure with 1931 landmark work in Wanzhou District.
+Xishan Bell Tower shows 1931 landmark form in Wanzhou District. Xishan Bell Tower combines Stone Structure with 1931 landmark work in Wanzhou District.
 
 ## Features
 Xishan Bell Tower links Wanzhou District with Chongqing City history. Xishan Bell Tower connects Stone Structure heritage with Chongqing City and Wanzhou District.

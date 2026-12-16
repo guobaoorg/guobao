@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xujiahui Catholic Church represents Brick and heritage in Xuhui District, Shanghai City. Xujiahui Catholic Church belongs to the 1910 landmark group of Xuhui District. Xujiahui Catholic Church joined the national list in 2013 near Shanghai City. Xujiahui Catholic Church reflects 1910 building practice in Xuhui District.
+Xujiahui Catholic Church is a 1910 landmark recorded in Shanghai City. Xujiahui Catholic Church belongs to the 1910 landmark group of Xuhui District. Xujiahui Catholic Church joined the national list in 2013 near Shanghai City. Xujiahui Catholic Church reflects 1910 building practice in Xuhui District.
 
 ## History
 Xujiahui Catholic Church has 1910 origins in Shanghai City. Xujiahui Catholic Church shaped the Xuhui District landscape across the 1910 era. Xujiahui Catholic Church is recorded as 1910 landmark in Xuhui District.

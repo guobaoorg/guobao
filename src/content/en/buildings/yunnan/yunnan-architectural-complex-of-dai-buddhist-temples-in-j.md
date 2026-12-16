@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Architectural Complex of Dai Buddhist Temples in Jinggu is located at 23.4998 N, 100.7018 E in Jinggu Dai and Yi Autonomous County, Pu'er City, Yunnan Province. Architectural Complex of Dai Buddhist Temples in Jinggu lies in Yunnan Province, within Pu'er City and Jinggu Dai and Yi Autonomous County. Architectural Complex of Dai Buddhist Temples in Jinggu joined the national list in 2013 near Pu'er City. Records for Architectural Complex of Dai Buddhist Temples in Jinggu place it in Jinggu Dai and Yi Autonomous County, Pu'er City.
+Architectural Complex of Dai Buddhist Temples in Jinggu is a Ming-Qing building in Jinggu Dai and Yi Autonomous County, Pu'er City, Yunnan Province. Architectural Complex of Dai Buddhist Temples in Jinggu lies in Yunnan Province, within Pu'er City and Jinggu Dai and Yi Autonomous County. Architectural Complex of Dai Buddhist Temples in Jinggu joined the national list in 2013 near Pu'er City. Records for Architectural Complex of Dai Buddhist Temples in Jinggu place it in Jinggu Dai and Yi Autonomous County, Pu'er City.
 
 ## History
 Architectural Complex of Dai Buddhist Temples in Jinggu has Ming-Qing origins in Pu'er City.

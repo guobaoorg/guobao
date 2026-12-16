@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xinchangchuan Palace represents Wood Carving heritage in Dayi County, Chengdu City. Xinchangchuan Palace is associated with Wood Carving in Dayi County. Xinchangchuan Palace joined the national list in 2013 near Chengdu City. Xinchangchuan Palace reflects 1926 building practice in Dayi County.
+Xinchangchuan Palace is a 1926 landmark recorded in Chengdu City. Xinchangchuan Palace is associated with Wood Carving in Dayi County. Xinchangchuan Palace joined the national list in 2013 near Chengdu City. Xinchangchuan Palace reflects 1926 building practice in Dayi County.
 
 ## History
 Xinchangchuan Palace reflects 1926 life in Dayi County. Xinchangchuan Palace shaped the Dayi County landscape across the 1926 era. Xinchangchuan Palace carries Wood Carving heritage in Dayi County, Chengdu City.

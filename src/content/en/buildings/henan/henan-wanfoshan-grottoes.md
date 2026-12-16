@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Wanfoshan Grottoes is a Northern-Southern grotto in Jili District, Luoyang City, Henan Province. Wanfoshan Grottoes is associated with Chinese Buddhism in Jili District. Wanfoshan Grottoes joined the national list in 2013 near Luoyang City. Wanfoshan Grottoes and Luoyang City heritage groups share Chinese Buddhism links.
+Wanfoshan Grottoes represents Chinese Buddhism heritage in Jili District, Luoyang City. Wanfoshan Grottoes is associated with Chinese Buddhism in Jili District. Wanfoshan Grottoes joined the national list in 2013 near Luoyang City. Wanfoshan Grottoes and Luoyang City heritage groups share Chinese Buddhism links.
 
 ## History
-Archives in Luoyang City link Wanfoshan Grottoes to Jili District. Wanfoshan Grottoes grew alongside Luoyang City and Jili District. Wanfoshan Grottoes lies within Henan Province at 34.9019 N, 112.5831 E.
+Archives in Luoyang City link Wanfoshan Grottoes to Jili District. Wanfoshan Grottoes grew alongside Luoyang City and Jili District. Wanfoshan Grottoes belongs to the Northern-Southern grotto heritage of Henan Province.
 
 ## Architecture
 Wanfoshan Grottoes preserves Chinese Buddhism details in Luoyang City. Wanfoshan Grottoes sits in Jili District with Chinese Buddhism features. Wanfoshan Grottoes reflects Northern-Southern building practice in Jili District.

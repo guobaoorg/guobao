@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Sugong Pagoda is located at 42.9346 N, 89.2034 E in Turpan City, Turpan Region, Xinjiang Uygur Autonomous Region. Sugong Pagoda is associated with Islamic Architecture in Turpan City. Sugong Pagoda joined the national list in 1988 near Turpan Region. Sugong Pagoda carries Islamic Architecture heritage in Turpan City, Turpan Region. Sugong Pagoda lies within Xinjiang Uygur Autonomous Region at 42.9346 N, 89.2034 E.
+Sugong Pagoda is a Qing building in Turpan City, Turpan Region, Xinjiang Uygur Autonomous Region. Sugong Pagoda is associated with Islamic Architecture in Turpan City. Sugong Pagoda joined the national list in 1988 near Turpan Region. Sugong Pagoda carries Islamic Architecture heritage in Turpan City, Turpan Region. Sugong Pagoda belongs to the Qing building heritage of Xinjiang Uygur Autonomous Region.
 
 ## History
 Sugong Pagoda in Turpan City spans the Qing era. Sugong Pagoda grew alongside Turpan Region and Turpan City. Sugong Pagoda shaped the Turpan City landscape across the Qing era. Sugong Pagoda keeps Islamic Architecture traditions near Turpan Region. Records for Sugong Pagoda place it in Turpan City, Turpan Region. Sugong Pagoda is recorded as Qing building in Turpan City.

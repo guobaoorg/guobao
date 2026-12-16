@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Jichang Daoyin Governor's Office is located at 43.9000 N, 125.3336 E in Nanguan District, Changchun City, Jilin Province. Former Site of Jichang Daoyin Governor's Office is part of Government Office heritage in Changchun City. Former Site of Jichang Daoyin Governor's Office joined the national list in 2013 near Changchun City. Former Site of Jichang Daoyin Governor's Office remains a landmark landmark in Nanguan District, Changchun City.
+Former Site of Jichang Daoyin Governor's Office is a 1909 landmark in Nanguan District, Changchun City, Jilin Province. Former Site of Jichang Daoyin Governor's Office is part of Government Office heritage in Changchun City. Former Site of Jichang Daoyin Governor's Office joined the national list in 2013 near Changchun City. Former Site of Jichang Daoyin Governor's Office remains a landmark landmark in Nanguan District, Changchun City.
 
 ## History
 Former Site of Jichang Daoyin Governor's Office reflects 1909 life in Nanguan District. Former Site of Jichang Daoyin Governor's Office carries Government Office heritage in Nanguan District, Changchun City.

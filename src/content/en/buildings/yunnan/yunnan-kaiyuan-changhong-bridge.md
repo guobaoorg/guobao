@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Kaiyuan Changhong Bridge is a 1961 landmark in Kaiyuan City, Honghe Hani and Yi Autonomous Prefecture, Yunnan Province. Kaiyuan Changhong Bridge is associated with Bridge in Kaiyuan City. Kaiyuan Changhong Bridge joined the national list in 2019 near Honghe Hani and Yi Autonomous Prefecture. Kaiyuan Changhong Bridge and Honghe Hani and Yi Autonomous Prefecture heritage groups share Bridge links.
+Kaiyuan Changhong Bridge represents Bridge heritage in Kaiyuan City, Honghe Hani and Yi Autonomous Prefecture. Kaiyuan Changhong Bridge is associated with Bridge in Kaiyuan City. Kaiyuan Changhong Bridge joined the national list in 2019 near Honghe Hani and Yi Autonomous Prefecture. Kaiyuan Changhong Bridge and Honghe Hani and Yi Autonomous Prefecture heritage groups share Bridge links.
 
 ## History
-Records in Honghe Hani and Yi Autonomous Prefecture document Kaiyuan Changhong Bridge and Kaiyuan City history. Kaiyuan Changhong Bridge lies within Yunnan Province at 23.7170 N, 103.2653 E.
+Records in Honghe Hani and Yi Autonomous Prefecture document Kaiyuan Changhong Bridge and Kaiyuan City history. Kaiyuan Changhong Bridge belongs to the 1961 landmark heritage of Yunnan Province.
 
 ## Architecture
 Kaiyuan Changhong Bridge preserves Bridge details in Honghe Hani and Yi Autonomous Prefecture. Kaiyuan Changhong Bridge is recorded as 1961 landmark in Kaiyuan City.

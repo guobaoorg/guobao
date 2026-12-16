@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Panjiayu Massacre Site is a 1941 landmark in Fengrun District, Tangshan City, Hebei Province. Panjiayu Massacre Site belongs to the 1941 landmark group of Fengrun District. Panjiayu Massacre Site joined the national list in 2006 near Tangshan City. Panjiayu Massacre Site and Tangshan City heritage groups share Red Tourism links.
+Panjiayu Massacre Site represents Red Tourism heritage in Fengrun District, Tangshan City. Panjiayu Massacre Site belongs to the 1941 landmark group of Fengrun District. Panjiayu Massacre Site joined the national list in 2006 near Tangshan City. Panjiayu Massacre Site and Tangshan City heritage groups share Red Tourism links.
 
 ## History
-Records in Tangshan City document Panjiayu Massacre Site and Fengrun District history. Panjiayu Massacre Site shaped the Fengrun District landscape across the 1941 era. Panjiayu Massacre Site lies within Hebei Province at 39.9905 N, 118.3097 E.
+Records in Tangshan City document Panjiayu Massacre Site and Fengrun District history. Panjiayu Massacre Site shaped the Fengrun District landscape across the 1941 era. Panjiayu Massacre Site belongs to the 1941 landmark heritage of Hebei Province.
 
 ## Architecture
 Panjiayu Massacre Site shows 1941 landmark features in Fengrun District. Panjiayu Massacre Site combines Red Tourism with 1941 landmark work in Fengrun District.

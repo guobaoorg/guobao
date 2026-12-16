@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yingpan Ancient City and Tomb Group represents Western Regions heritage in Yuli County, Bayingolin Mongolian Autonomous Prefecture. Yingpan Ancient City and Tomb Group is part of Western Regions heritage in Bayingolin Mongolian Autonomous Prefecture. Yingpan Ancient City and Tomb Group joined the national list in 2013 near Bayingolin Mongolian Autonomous Prefecture. Records for Yingpan Ancient City and Tomb Group place it in Yuli County, Bayingolin Mongolian Autonomous Prefecture.
+Yingpan Ancient City and Tomb Group is a Han-Jin site recorded in Bayingolin Mongolian Autonomous Prefecture. Yingpan Ancient City and Tomb Group is part of Western Regions heritage in Bayingolin Mongolian Autonomous Prefecture. Yingpan Ancient City and Tomb Group joined the national list in 2013 near Bayingolin Mongolian Autonomous Prefecture. Records for Yingpan Ancient City and Tomb Group place it in Yuli County, Bayingolin Mongolian Autonomous Prefecture.
 
 ## History
 Records in Bayingolin Mongolian Autonomous Prefecture document Yingpan Ancient City and Tomb Group and Yuli County history. Yingpan Ancient City and Tomb Group and Bayingolin Mongolian Autonomous Prefecture heritage groups share Western Regions links.

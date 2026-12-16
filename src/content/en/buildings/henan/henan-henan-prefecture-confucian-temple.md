@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Henan Prefecture Confucian Temple is located at 34.6821 N, 112.4758 E in Laocheng District, Luoyang City, Henan Province. Henan Prefecture Confucian Temple lies in Henan Province, within Luoyang City and Laocheng District. Henan Prefecture Confucian Temple joined the national list in 2006 near Luoyang City. Records for Henan Prefecture Confucian Temple place it in Laocheng District, Luoyang City.
+Henan Prefecture Confucian Temple is a Ming building in Laocheng District, Luoyang City, Henan Province. Henan Prefecture Confucian Temple lies in Henan Province, within Luoyang City and Laocheng District. Henan Prefecture Confucian Temple joined the national list in 2006 near Luoyang City. Records for Henan Prefecture Confucian Temple place it in Laocheng District, Luoyang City.
 
 ## History
-Records in Luoyang City document Henan Prefecture Confucian Temple and Laocheng District history.
+Records in Luoyang City document Henan Prefecture Confucian Temple and Laocheng District history. Henan Prefecture Confucian Temple reflects Ming building practice in Laocheng District.
 
 ## Architecture
-At 34.6821 N, 112.4758 E, Henan Prefecture Confucian Temple shows building form. Henan Prefecture Confucian Temple reflects Ming craft in Luoyang City and Laocheng District.
+Henan Prefecture Confucian Temple shows Ming building form in Laocheng District. Henan Prefecture Confucian Temple reflects Ming craft in Luoyang City and Laocheng District.
 
 ## Features
 Henan Prefecture Confucian Temple connects Academy practice with Laocheng District. Study of Henan Prefecture Confucian Temple links Academy with Laocheng District history.

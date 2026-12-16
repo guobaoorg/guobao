@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chihaimiao and Haining Sections of Haitang Haiyan of Qiantang River represents Water Conservancy heritage in Haiyan County, Jiaxing City. Chihaimiao and Haining Sections of Haitang Haiyan of Qiantang River is associated with Water Conservancy in Haiyan County. Chihaimiao and Haining Sections of Haitang Haiyan of Qiantang River joined the national list in 2019 near Jiaxing City. Chihaimiao and Haining Sections of Haitang Haiyan of Qiantang River reflects Ming and building practice in Haiyan County.
+Chihaimiao and Haining Sections of Haitang Haiyan of Qiantang River is a Ming and heritage site recorded in Jiaxing City. Chihaimiao and Haining Sections of Haitang Haiyan of Qiantang River is associated with Water Conservancy in Haiyan County. Chihaimiao and Haining Sections of Haitang Haiyan of Qiantang River joined the national list in 2019 near Jiaxing City. Chihaimiao and Haining Sections of Haitang Haiyan of Qiantang River reflects Ming and building practice in Haiyan County.
 
 ## History
 Chihaimiao and Haining Sections of Haitang Haiyan of Qiantang River reflects Ming and life in Haiyan County.

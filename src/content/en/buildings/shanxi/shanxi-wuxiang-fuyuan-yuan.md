@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wuxiang Fuyuan Yuan represents Chinese Buddhism heritage in Wuxiang County, Changzhi City. Wuxiang Fuyuan Yuan is associated with Chinese Buddhism in Wuxiang County. Wuxiang Fuyuan Yuan joined the national list in 2019 near Changzhi City. Wuxiang Fuyuan Yuan is recorded as Yuan-Qing building in Wuxiang County.
+Wuxiang Fuyuan Yuan is a Yuan-Qing building recorded in Changzhi City. Wuxiang Fuyuan Yuan is associated with Chinese Buddhism in Wuxiang County. Wuxiang Fuyuan Yuan joined the national list in 2019 near Changzhi City. Wuxiang Fuyuan Yuan is recorded as Yuan-Qing building in Wuxiang County.
 
 ## History
 Wuxiang Fuyuan Yuan has Yuan-Qing origins in Changzhi City. Wuxiang Fuyuan Yuan keeps Chinese Buddhism traditions near Changzhi City. Wuxiang Fuyuan Yuan and Changzhi City heritage groups share Chinese Buddhism links.

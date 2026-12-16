@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Nongan Pagoda in the Liao Dynasty represents Octagonal heritage in Nong'an County, Changchun City. Nongan Pagoda in the Liao Dynasty is part of Octagonal heritage in Changchun City. Nongan Pagoda in the Liao Dynasty joined the national list in 2013 near Changchun City. Nongan Pagoda in the Liao Dynasty lies within Jilin Province at 44.4308 N, 125.1782 E.
+Nongan Pagoda in the Liao Dynasty is a Liao building recorded in Changchun City. Nongan Pagoda in the Liao Dynasty is part of Octagonal heritage in Changchun City. Nongan Pagoda in the Liao Dynasty joined the national list in 2013 near Changchun City. Nongan Pagoda in the Liao Dynasty belongs to the Liao building heritage of Jilin Province.
 
 ## History
 Records in Changchun City document Nongan Pagoda in the Liao Dynasty and Nong'an County history. Nongan Pagoda in the Liao Dynasty is recorded as Liao building in Nong'an County.

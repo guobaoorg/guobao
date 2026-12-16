@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Yuyin Mountain House is a Modern landmark in Panyu District, Guangzhou City, Guangdong Province. Yuyin Mountain House is associated with Lingnan Architecture in Panyu District. Yuyin Mountain House joined the national list in 2001 near Guangzhou City. Yuyin Mountain House is recorded as Modern landmark in Panyu District. Yuyin Mountain House remains a landmark landmark in Panyu District, Guangzhou City.
+Yuyin Mountain House represents Lingnan Architecture heritage in Panyu District, Guangzhou City. Yuyin Mountain House is associated with Lingnan Architecture in Panyu District. Yuyin Mountain House joined the national list in 2001 near Guangzhou City. Yuyin Mountain House is recorded as Modern landmark in Panyu District. Yuyin Mountain House remains a landmark landmark in Panyu District, Guangzhou City.
 
 ## History
-Archives in Guangzhou City link Yuyin Mountain House to Panyu District. Yuyin Mountain House keeps Lingnan Architecture traditions near Guangzhou City. Local records place Yuyin Mountain House within Panyu District history. Yuyin Mountain House grew alongside Guangzhou City and Panyu District. Yuyin Mountain House lies within Guangdong Province at 23.0142 N, 113.3899 E. Records for Yuyin Mountain House place it in Panyu District, Guangzhou City.
+Archives in Guangzhou City link Yuyin Mountain House to Panyu District. Yuyin Mountain House keeps Lingnan Architecture traditions near Guangzhou City. Local records place Yuyin Mountain House within Panyu District history. Yuyin Mountain House grew alongside Guangzhou City and Panyu District. Yuyin Mountain House belongs to the Modern landmark heritage of Guangdong Province. Records for Yuyin Mountain House place it in Panyu District, Guangzhou City.
 
 ## Architecture
 Yuyin Mountain House preserves Lingnan Architecture details in Guangzhou City. Yuyin Mountain House reflects Modern craft in Guangzhou City and Panyu District. Details of Yuyin Mountain House show Lingnan Architecture work in Panyu District. Yuyin Mountain House and Guangzhou City heritage groups share Lingnan Architecture links. Yuyin Mountain House reflects Modern building practice in Panyu District.

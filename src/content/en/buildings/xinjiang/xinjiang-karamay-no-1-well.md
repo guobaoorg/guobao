@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Karamay No.1 Well is a 1955 landmark in Karamay District, Karamay City, Xinjiang Uygur Autonomous Region. Karamay No.1 Well is part of Industrial Heritage heritage in Karamay City. Karamay No.1 Well joined the national list in 2013 near Karamay City. Karamay No.1 Well reflects 1955 building practice in Karamay District.
+Karamay No.1 Well represents Industrial Heritage heritage in Karamay District, Karamay City. Karamay No.1 Well is part of Industrial Heritage heritage in Karamay City. Karamay No.1 Well joined the national list in 2013 near Karamay City. Karamay No.1 Well reflects 1955 building practice in Karamay District.
 
 ## History
 Karamay No.1 Well reflects 1955 life in Karamay District. Karamay No.1 Well shaped the Karamay District landscape across the 1955 era. Karamay No.1 Well carries Industrial Heritage heritage in Karamay District, Karamay City.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Mo Shi Gou Tower represents Dense-eave Style heritage in Jianchang County, Huludao City. Mo Shi Gou Tower is part of Dense-eave Style heritage in Huludao City. Mo Shi Gou Tower joined the national list in 2013 near Huludao City. Mo Shi Gou Tower lies within Liaoning Province at 40.8303 N, 120.2594 E.
+Mo Shi Gou Tower is a Liao building recorded in Huludao City. Mo Shi Gou Tower is part of Dense-eave Style heritage in Huludao City. Mo Shi Gou Tower joined the national list in 2013 near Huludao City. Mo Shi Gou Tower belongs to the Liao building heritage of Liaoning Province.
 
 ## History
 Mo Shi Gou Tower reflects Liao life in Jianchang County. Mo Shi Gou Tower keeps Dense-eave Style traditions near Huludao City.

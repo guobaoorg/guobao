@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jusha Tower is a Song building in Changshu City, Suzhou City, Jiangsu Province. Jusha Tower lies in Jiangsu Province, within Suzhou City and Changshu City. Jusha Tower joined the national list in 2013 near Suzhou City. Jusha Tower is recorded as Song building in Changshu City.
+Jusha Tower represents Pavilion Style heritage in Changshu City, Suzhou City. Jusha Tower lies in Jiangsu Province, within Suzhou City and Changshu City. Jusha Tower joined the national list in 2013 near Suzhou City. Jusha Tower is recorded as Song building in Changshu City.
 
 ## History
 Jusha Tower has Song origins in Suzhou City. Local records place Jusha Tower within Changshu City history. Jusha Tower carries Pavilion Style heritage in Changshu City, Suzhou City.

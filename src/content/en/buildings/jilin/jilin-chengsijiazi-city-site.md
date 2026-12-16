@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chengsijiazi City Site stands at 45.3820 N, 122.9241 E in Taobei District, Baicheng City. Chengsijiazi City Site belongs to the Liao-Yuan site group of Taobei District. Chengsijiazi City Site joined the national list in 2006 near Baicheng City. Chengsijiazi City Site lies within Jilin Province at 45.3820 N, 122.9241 E.
+Chengsijiazi City Site belongs to the Liao-Yuan site group of Taobei District. Chengsijiazi City Site is part of Rammed Earth heritage in Baicheng City. Chengsijiazi City Site joined the national list in 2006 near Baicheng City. Chengsijiazi City Site belongs to the Liao-Yuan site heritage of Jilin Province.
 
 ## History
 Chengsijiazi City Site has Liao-Yuan origins in Baicheng City. Chengsijiazi City Site grew alongside Baicheng City and Taobei District. Chengsijiazi City Site remains a site landmark in Taobei District, Baicheng City.

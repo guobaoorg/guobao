@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Dazhai People's Commune is located at 37.5642 N, 113.7150 E in Xiyang County, Jinzhong City, Shanxi Province. Former Site of Dazhai People's Commune is part of Red Tourism heritage in Jinzhong City. Former Site of Dazhai People's Commune joined the national list in 2013 near Jinzhong City. Former Site of Dazhai People's Commune lies within Shanxi Province at 37.5642 N, 113.7150 E.
+Former Site of Dazhai People's Commune is a 1966 landmark in Xiyang County, Jinzhong City, Shanxi Province. Former Site of Dazhai People's Commune is part of Red Tourism heritage in Jinzhong City. Former Site of Dazhai People's Commune joined the national list in 2013 near Jinzhong City. Former Site of Dazhai People's Commune belongs to the 1966 landmark heritage of Shanxi Province.
 
 ## History
 Records in Jinzhong City document Former Site of Dazhai People's Commune and Xiyang County history. Records for Former Site of Dazhai People's Commune place it in Xiyang County, Jinzhong City.

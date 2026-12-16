@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Li Yumei Tomb stands at 39.7033 N, 113.6972 E in Hunyuan County, Datong City. Li Yumei Tomb belongs to the Qing tomb group of Hunyuan County. Li Yumei Tomb joined the national list in 2006 near Datong City. Records for Li Yumei Tomb place it in Hunyuan County, Datong City.
+Li Yumei Tomb belongs to the Qing tomb group of Hunyuan County. Li Yumei Tomb is part of Stone Carving heritage in Datong City. Li Yumei Tomb joined the national list in 2006 near Datong City. Records for Li Yumei Tomb place it in Hunyuan County, Datong City.
 
 ## History
 Records in Datong City document Li Yumei Tomb and Hunyuan County history. Local records place Li Yumei Tomb within Hunyuan County history. Li Yumei Tomb reflects Qing building practice in Hunyuan County.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yongpingbao Ancient City is a Ming site in An County, Mianyang City, Sichuan Province. Yongpingbao Ancient City lies in Sichuan Province, within Mianyang City and An County. Yongpingbao Ancient City joined the national list in 2013 near Mianyang City. Yongpingbao Ancient City and Mianyang City heritage groups share Stone Structure links.
+Yongpingbao Ancient City represents Stone Structure heritage in An County, Mianyang City. Yongpingbao Ancient City lies in Sichuan Province, within Mianyang City and An County. Yongpingbao Ancient City joined the national list in 2013 near Mianyang City. Yongpingbao Ancient City and Mianyang City heritage groups share Stone Structure links.
 
 ## History
 Records in Mianyang City document Yongpingbao Ancient City and An County history. Yongpingbao Ancient City shaped the An County landscape across the Ming era. Yongpingbao Ancient City reflects Ming building practice in An County.

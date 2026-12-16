@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiangyuan Confucian Temple represents Confucian Architecture heritage in Xiangyuan County, Changzhi City. Xiangyuan Confucian Temple lies in Shanxi Province, within Changzhi City and Xiangyuan County. Xiangyuan Confucian Temple joined the national list in 2006 near Changzhi City. Xiangyuan Confucian Temple reflects Yuan-Qing building practice in Xiangyuan County.
+Xiangyuan Confucian Temple is a Yuan-Qing building recorded in Changzhi City. Xiangyuan Confucian Temple lies in Shanxi Province, within Changzhi City and Xiangyuan County. Xiangyuan Confucian Temple joined the national list in 2006 near Changzhi City. Xiangyuan Confucian Temple reflects Yuan-Qing building practice in Xiangyuan County.
 
 ## History
-Records in Changzhi City document Xiangyuan Confucian Temple and Xiangyuan County history. Xiangyuan Confucian Temple keeps Confucian Architecture traditions near Changzhi City. Xiangyuan Confucian Temple lies within Shanxi Province at 36.5303 N, 113.0424 E.
+Records in Changzhi City document Xiangyuan Confucian Temple and Xiangyuan County history. Xiangyuan Confucian Temple keeps Confucian Architecture traditions near Changzhi City. Xiangyuan Confucian Temple belongs to the Yuan-Qing building heritage of Shanxi Province.
 
 ## Architecture
-At 36.5303 N, 113.0424 E, Xiangyuan Confucian Temple shows building form. Details of Xiangyuan Confucian Temple show Confucian Architecture work in Xiangyuan County.
+Xiangyuan Confucian Temple shows Yuan-Qing building form in Xiangyuan County. Details of Xiangyuan Confucian Temple show Confucian Architecture work in Xiangyuan County.
 
 ## Features
 Xiangyuan Confucian Temple links Xiangyuan County with Changzhi City history. Xiangyuan Confucian Temple connects Confucian Architecture heritage with Changzhi City and Xiangyuan County.

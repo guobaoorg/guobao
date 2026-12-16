@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Wenchang Pavilion of Wulong Temple represents Taoist Architecture heritage in Langzhong City, Nanchong City. Wenchang Pavilion of Wulong Temple lies in Sichuan Province, within Nanchong City and Langzhong City. Wenchang Pavilion of Wulong Temple joined the national list in 2001 near Nanchong City. Wenchang Pavilion of Wulong Temple reflects Yuan building practice in Langzhong City. Wenchang Pavilion of Wulong Temple carries Taoist Architecture heritage in Langzhong City, Nanchong City.
+Wenchang Pavilion of Wulong Temple is a Yuan building recorded in Nanchong City. Wenchang Pavilion of Wulong Temple lies in Sichuan Province, within Nanchong City and Langzhong City. Wenchang Pavilion of Wulong Temple joined the national list in 2001 near Nanchong City. Wenchang Pavilion of Wulong Temple reflects Yuan building practice in Langzhong City. Wenchang Pavilion of Wulong Temple carries Taoist Architecture heritage in Langzhong City, Nanchong City.
 
 ## History
 Records in Nanchong City document Wenchang Pavilion of Wulong Temple and Langzhong City history. Wenchang Pavilion of Wulong Temple keeps Taoist Architecture traditions near Nanchong City. Local records place Wenchang Pavilion of Wulong Temple within Langzhong City history. Wenchang Pavilion of Wulong Temple remains a building landmark in Langzhong City, Nanchong City. Records for Wenchang Pavilion of Wulong Temple place it in Langzhong City, Nanchong City.
@@ -36,4 +36,4 @@ Records in Nanchong City document Wenchang Pavilion of Wulong Temple and Langzho
 Wenchang Pavilion of Wulong Temple retains Taoist Architecture features near Langzhong City. Wenchang Pavilion of Wulong Temple combines Taoist Architecture with Yuan building work in Langzhong City. Wenchang Pavilion of Wulong Temple reflects Yuan craft in Nanchong City and Langzhong City. Wenchang Pavilion of Wulong Temple and Nanchong City heritage groups share Taoist Architecture links.
 
 ## Features
-Wenchang Pavilion of Wulong Temple connects Taoist Architecture practice with Langzhong City. Study of Wenchang Pavilion of Wulong Temple links Taoist Architecture with Langzhong City history. Wenchang Pavilion of Wulong Temple brings Taoist Architecture heritage into Nanchong City focus. Wenchang Pavilion of Wulong Temple lies within Sichuan Province at 31.6648 N, 105.7258 E.
+Wenchang Pavilion of Wulong Temple connects Taoist Architecture practice with Langzhong City. Study of Wenchang Pavilion of Wulong Temple links Taoist Architecture with Langzhong City history. Wenchang Pavilion of Wulong Temple brings Taoist Architecture heritage into Nanchong City focus. Wenchang Pavilion of Wulong Temple belongs to the Yuan building heritage of Sichuan Province.

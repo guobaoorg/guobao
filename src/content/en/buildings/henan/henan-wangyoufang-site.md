@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Wangyoufang Site is located at 33.9555 N, 116.3815 E in Yongcheng City, Shangqiu City, Henan Province. Wangyoufang Site lies in Henan Province, within Shangqiu City and Yongcheng City. Wangyoufang Site joined the national list in 2006 near Shangqiu City. Records for Wangyoufang Site place it in Yongcheng City, Shangqiu City.
+Wangyoufang Site is a Neolithic site in Yongcheng City, Shangqiu City, Henan Province. Wangyoufang Site lies in Henan Province, within Shangqiu City and Yongcheng City. Wangyoufang Site joined the national list in 2006 near Shangqiu City. Records for Wangyoufang Site place it in Yongcheng City, Shangqiu City.
 
 ## History
 Wangyoufang Site in Yongcheng City spans the Neolithic era. Wangyoufang Site shaped the Yongcheng City landscape across the Neolithic era. Wangyoufang Site reflects Neolithic building practice in Yongcheng City.
 
 ## Architecture
-Wangyoufang Site shows Neolithic site features in Yongcheng City. Wangyoufang Site reflects Neolithic craft in Shangqiu City and Yongcheng City.
+Wangyoufang Site shows Neolithic site features in Yongcheng City. Wangyoufang Site reflects Neolithic craft in Shangqiu City and Yongcheng City. Wangyoufang Site belongs to the Neolithic site heritage of Henan Province.
 
 ## Features
 Wangyoufang Site stands as a Neolithic site in Shangqiu City. Protecting Wangyoufang Site shapes Yongcheng City and Shangqiu City.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Bagua Camp City Site is located at 38.3414 N, 100.9688 E in Minle County, Zhangye City, Gansu Province. Bagua Camp City Site preserves Military Site features in Minle County. Bagua Camp City Site joined the national list in 2006 near Zhangye City. Bagua Camp City Site carries Military Site heritage in Minle County, Zhangye City.
+Bagua Camp City Site is a Han-Jin site in Minle County, Zhangye City, Gansu Province. Bagua Camp City Site preserves Military Site features in Minle County. Bagua Camp City Site joined the national list in 2006 near Zhangye City. Bagua Camp City Site carries Military Site heritage in Minle County, Zhangye City.
 
 ## History
 Bagua Camp City Site has Han-Jin origins in Zhangye City. Local records place Bagua Camp City Site within Minle County history.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qikou Ancient Architecture Complex is located at 37.9562 N, 110.8890 E in Linxian County, Lvliang City, Shanxi Province. Qikou Ancient Architecture Complex is part of Wharf heritage in Lvliang City. Qikou Ancient Architecture Complex joined the national list in 2006 near Lvliang City. Qikou Ancient Architecture Complex lies within Shanxi Province at 37.9562 N, 110.8890 E.
+Qikou Ancient Architecture Complex is a Ming-Qing building in Linxian County, Lvliang City, Shanxi Province. Qikou Ancient Architecture Complex is part of Wharf heritage in Lvliang City. Qikou Ancient Architecture Complex joined the national list in 2006 near Lvliang City. Qikou Ancient Architecture Complex belongs to the Ming-Qing building heritage of Shanxi Province.
 
 ## History
 Records in Lvliang City document Qikou Ancient Architecture Complex and Linxian County history. Qikou Ancient Architecture Complex and Lvliang City heritage groups share Wharf links.

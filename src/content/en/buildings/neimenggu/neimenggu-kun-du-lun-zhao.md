@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Kun Du Lun Zhao stands at 40.6411 N, 109.8325 E in Kundulun District, Baotou City. Kun Du Lun Zhao is associated with Gable and in Kundulun District. Kun Du Lun Zhao joined the national list in 2019 near Baotou City. Kun Du Lun Zhao carries Gable and heritage in Kundulun District, Baotou City.
+Kun Du Lun Zhao belongs to the Qing building group of Kundulun District. Kun Du Lun Zhao is associated with Gable and in Kundulun District. Kun Du Lun Zhao joined the national list in 2019 near Baotou City. Kun Du Lun Zhao carries Gable and heritage in Kundulun District, Baotou City.
 
 ## History
 Archives in Baotou City link Kun Du Lun Zhao to Kundulun District. Kun Du Lun Zhao keeps Gable and traditions near Baotou City.

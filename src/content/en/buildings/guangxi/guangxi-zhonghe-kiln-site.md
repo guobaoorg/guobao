@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhonghe Kiln Site is located at 23.3778 N, 110.9103 E in Teng County, Wuzhou City, Guangxi Zhuang Autonomous Region. Zhonghe Kiln Site lies in Guangxi Zhuang Autonomous Region, within Wuzhou City and Teng County. Zhonghe Kiln Site joined the national list in 2013 near Wuzhou City. Zhonghe Kiln Site lies within Guangxi Zhuang Autonomous Region at 23.3778 N, 110.9103 E.
+Zhonghe Kiln Site is a Song site in Teng County, Wuzhou City, Guangxi Zhuang Autonomous Region. Zhonghe Kiln Site lies in Guangxi Zhuang Autonomous Region, within Wuzhou City and Teng County. Zhonghe Kiln Site joined the national list in 2013 near Wuzhou City. Zhonghe Kiln Site belongs to the Song site heritage of Guangxi Zhuang Autonomous Region.
 
 ## History
 Zhonghe Kiln Site in Teng County spans the Song era. Zhonghe Kiln Site keeps Art traditions near Wuzhou City.
 
 ## Architecture
-At 23.3778 N, 110.9103 E, Zhonghe Kiln Site shows site form. Zhonghe Kiln Site reflects Song craft in Wuzhou City and Teng County.
+Zhonghe Kiln Site shows Song site form in Teng County. Zhonghe Kiln Site reflects Song craft in Wuzhou City and Teng County.
 
 ## Features
 Zhonghe Kiln Site connects Art practice with Teng County. Study of Zhonghe Kiln Site links Art with Teng County history.

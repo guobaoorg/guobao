@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ziwei Mountain Residential Buildings represents Residence heritage in Dongyang City, Jinhua City. Ziwei Mountain Residential Buildings is part of Residence heritage in Jinhua City. Ziwei Mountain Residential Buildings joined the national list in 2019 near Jinhua City. Records for Ziwei Mountain Residential Buildings place it in Dongyang City, Jinhua City.
+Ziwei Mountain Residential Buildings is a Ming and building recorded in Jinhua City. Ziwei Mountain Residential Buildings is part of Residence heritage in Jinhua City. Ziwei Mountain Residential Buildings joined the national list in 2019 near Jinhua City. Records for Ziwei Mountain Residential Buildings place it in Dongyang City, Jinhua City.
 
 ## History
 Records in Jinhua City document Ziwei Mountain Residential Buildings and Dongyang City history. Ziwei Mountain Residential Buildings remains a building landmark in Dongyang City, Jinhua City.

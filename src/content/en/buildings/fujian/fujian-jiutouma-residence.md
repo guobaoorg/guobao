@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiutouma Residence stands at 25.9660 N, 119.5187 E in Changle City, Fuzhou City. Jiutouma Residence is associated with Stone Carving in Changle City. Jiutouma Residence joined the national list in 2013 near Fuzhou City. Records for Jiutouma Residence place it in Changle City, Fuzhou City.
+Jiutouma Residence belongs to the Qing building group of Changle City. Jiutouma Residence is associated with Stone Carving in Changle City. Jiutouma Residence joined the national list in 2013 near Fuzhou City. Records for Jiutouma Residence place it in Changle City, Fuzhou City.
 
 ## History
 Jiutouma Residence has Qing origins in Fuzhou City. Jiutouma Residence shaped the Changle City landscape across the Qing era. Jiutouma Residence is recorded as Qing building in Changle City.

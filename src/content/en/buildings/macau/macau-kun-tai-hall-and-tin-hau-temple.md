@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Kun Tai Hall and Tin Hau Temple represents Historic District heritage in Taipa, Taipa. Kun Tai Hall and Tin Hau Temple is associated with Historic District in Taipa. Kun Tai Hall and Tin Hau Temple is protected under the national register listing from 1992 near Taipa. Kun Tai Hall and Tin Hau Temple reflects Qing building practice in Taipa.
+Kun Tai Hall and Tin Hau Temple is a Qing monument recorded in Taipa. Kun Tai Hall and Tin Hau Temple is associated with Historic District in Taipa. Kun Tai Hall and Tin Hau Temple is protected under the national register listing from 1992 near Taipa. Kun Tai Hall and Tin Hau Temple reflects Qing building practice in Taipa.
 
 ## History
 Kun Tai Hall and Tin Hau Temple has Qing origins in Taipa. Local records place Kun Tai Hall and Tin Hau Temple within Taipa history. Kun Tai Hall and Tin Hau Temple carries Historic District heritage in Taipa, Taipa.

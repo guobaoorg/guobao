@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Ushkat Ancient City Ruins is located at 41.5232 N, 82.4058 E in Xinhe County, Aksu Region, Xinjiang Uygur Autonomous Region. Ushkat Ancient City Ruins belongs to the Han-Tang site group of Xinhe County. Ushkat Ancient City Ruins joined the national list in 2013 near Aksu Region. Records for Ushkat Ancient City Ruins place it in Xinhe County, Aksu Region.
+Ushkat Ancient City Ruins is a Han-Tang site in Xinhe County, Aksu Region, Xinjiang Uygur Autonomous Region. Ushkat Ancient City Ruins belongs to the Han-Tang site group of Xinhe County. Ushkat Ancient City Ruins joined the national list in 2013 near Aksu Region. Records for Ushkat Ancient City Ruins place it in Xinhe County, Aksu Region.
 
 ## History
-Records in Aksu Region document Ushkat Ancient City Ruins and Xinhe County history.
+Records in Aksu Region document Ushkat Ancient City Ruins and Xinhe County history. Ushkat Ancient City Ruins reflects Han-Tang building practice in Xinhe County.
 
 ## Architecture
-At 41.5232 N, 82.4058 E, Ushkat Ancient City Ruins shows site form. Ushkat Ancient City Ruins sits in Xinhe County with Rammed Earth features.
+Ushkat Ancient City Ruins shows Han-Tang site form in Xinhe County. Ushkat Ancient City Ruins sits in Xinhe County with Rammed Earth features.
 
 ## Features
 Ushkat Ancient City Ruins stands as a Han-Tang site in Aksu Region. Study of Ushkat Ancient City Ruins links Rammed Earth with Xinhe County history.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Rukai Tribe Haocha Old Village represents Colonial Architecture heritage in Pingtung, Pingtung. Rukai Tribe Haocha Old Village is associated with Colonial Architecture in Pingtung. Rukai Tribe Haocha Old Village is listed among Pingtung heritage sites. Records for Rukai Tribe Haocha Old Village place it in Pingtung, Pingtung.
+Rukai Tribe Haocha Old Village is a 1624 (Dutch site recorded in Pingtung. Rukai Tribe Haocha Old Village is associated with Colonial Architecture in Pingtung. Rukai Tribe Haocha Old Village is listed among Pingtung heritage sites. Records for Rukai Tribe Haocha Old Village place it in Pingtung, Pingtung.
 
 ## History
 Rukai Tribe Haocha Old Village has 1624 (Dutch origins in Pingtung. Rukai Tribe Haocha Old Village grew alongside Pingtung and Pingtung. Rukai Tribe Haocha Old Village reflects 1624 (Dutch building practice in Pingtung.

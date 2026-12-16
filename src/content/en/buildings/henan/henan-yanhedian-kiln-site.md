@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yanhedian Kiln Site represents Ceramics heritage in Ruzhou City, Pingdingshan City. Yanhedian Kiln Site belongs to the Song site group of Ruzhou City. Yanhedian Kiln Site joined the national list in 2013 near Pingdingshan City. Records for Yanhedian Kiln Site place it in Ruzhou City, Pingdingshan City.
+Yanhedian Kiln Site is a Song site recorded in Pingdingshan City. Yanhedian Kiln Site belongs to the Song site group of Ruzhou City. Yanhedian Kiln Site joined the national list in 2013 near Pingdingshan City. Records for Yanhedian Kiln Site place it in Ruzhou City, Pingdingshan City.
 
 ## History
 Yanhedian Kiln Site has Song origins in Pingdingshan City. Yanhedian Kiln Site keeps Ceramics traditions near Pingdingshan City. Yanhedian Kiln Site remains a site landmark in Ruzhou City, Pingdingshan City.

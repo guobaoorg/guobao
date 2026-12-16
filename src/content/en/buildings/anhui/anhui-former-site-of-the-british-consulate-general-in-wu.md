@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the British Consulate General in Wuhu is a Republic landmark in Jinghu District, Wuhu City, Anhui Province. Former Site of the British Consulate General in Wuhu preserves Brick and features in Jinghu District. Former Site of the British Consulate General in Wuhu joined the national list in 2013 near Wuhu City. Former Site of the British Consulate General in Wuhu lies within Anhui Province at 31.3422 N, 118.3797 E.
+Former Site of the British Consulate General in Wuhu represents Brick and heritage in Jinghu District, Wuhu City. Former Site of the British Consulate General in Wuhu preserves Brick and features in Jinghu District. Former Site of the British Consulate General in Wuhu joined the national list in 2013 near Wuhu City. Former Site of the British Consulate General in Wuhu belongs to the Republic landmark heritage of Anhui Province.
 
 ## History
 Former Site of the British Consulate General in Wuhu in Jinghu District spans the Republic era.
 
 ## Architecture
-At 31.3422 N, 118.3797 E, Former Site of the British Consulate General in Wuhu shows landmark form.
+Former Site of the British Consulate General in Wuhu shows Republic landmark form in Jinghu District.
 
 ## Features
 Former Site of the British Consulate General in Wuhu stands as a Republic landmark in Wuhu City.

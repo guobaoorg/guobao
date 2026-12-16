@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tianshou Temple Pagoda is located at 30.8947 N, 119.4184 E in Guangde County, Xuancheng City, Anhui Province. Tianshou Temple Pagoda lies in Anhui Province, within Xuancheng City and Guangde County. Tianshou Temple Pagoda joined the national list in 2013 near Xuancheng City. Tianshou Temple Pagoda carries Pavilion Style heritage in Guangde County, Xuancheng City.
+Tianshou Temple Pagoda is a Song building in Guangde County, Xuancheng City, Anhui Province. Tianshou Temple Pagoda lies in Anhui Province, within Xuancheng City and Guangde County. Tianshou Temple Pagoda joined the national list in 2013 near Xuancheng City. Tianshou Temple Pagoda carries Pavilion Style heritage in Guangde County, Xuancheng City.
 
 ## History
 Tianshou Temple Pagoda reflects Song life in Guangde County. Local records place Tianshou Temple Pagoda within Guangde County history. Tianshou Temple Pagoda and Xuancheng City heritage groups share Pavilion Style links.

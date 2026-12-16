@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Rua de Silva Mendes Mansion stands at 22.1913 N, 113.5642 E in Peninsula, Peninsula. Former Rua de Silva Mendes Mansion lies in Macau Special Administrative Region, within Peninsula and Peninsula. Former Rua de Silva Mendes Mansion is protected under the national register listing from 1992 near Peninsula. Former Rua de Silva Mendes Mansion and Peninsula heritage groups share European Architecture links.
+Former Rua de Silva Mendes Mansion belongs to the Republic building group of Peninsula. Former Rua de Silva Mendes Mansion lies in Macau Special Administrative Region, within Peninsula and Peninsula. Former Rua de Silva Mendes Mansion is protected under the national register listing from 1992 near Peninsula. Former Rua de Silva Mendes Mansion and Peninsula heritage groups share European Architecture links.
 
 ## History
-Former Rua de Silva Mendes Mansion in Peninsula spans the Republic era. Former Rua de Silva Mendes Mansion grew alongside Peninsula and Peninsula. Former Rua de Silva Mendes Mansion lies within Macau Special Administrative Region at 22.1913 N, 113.5642 E.
+Former Rua de Silva Mendes Mansion in Peninsula spans the Republic era. Former Rua de Silva Mendes Mansion grew alongside Peninsula and Peninsula.
 
 ## Architecture
-At 22.1913 N, 113.5642 E, Former Rua de Silva Mendes Mansion shows building form.
+Former Rua de Silva Mendes Mansion shows Republic building form in Peninsula. Former Rua de Silva Mendes Mansion combines European Architecture with Republic building work in Peninsula.
 
 ## Features
 Former Rua de Silva Mendes Mansion adds a Republic building case to Peninsula.

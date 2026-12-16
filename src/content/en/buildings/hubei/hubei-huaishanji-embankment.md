@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Huaishanji Embankment is located at 30.3782 N, 114.3161 E in Jiangxia District, Wuhan City, Hubei Province. Huaishanji Embankment is part of Stone Structure heritage in Wuhan City. Huaishanji Embankment joined the national list in 2013 near Wuhan City. Huaishanji Embankment lies within Hubei Province at 30.3782 N, 114.3161 E.
+Huaishanji Embankment is a Ming building in Jiangxia District, Wuhan City, Hubei Province. Huaishanji Embankment is part of Stone Structure heritage in Wuhan City. Huaishanji Embankment joined the national list in 2013 near Wuhan City. Huaishanji Embankment belongs to the Ming building heritage of Hubei Province.
 
 ## History
 Records in Wuhan City document Huaishanji Embankment and Jiangxia District history. Huaishanji Embankment shaped the Jiangxia District landscape across the Ming era. Huaishanji Embankment is recorded as Ming building in Jiangxia District.

@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiangou Site stands at 36.5802 N, 114.4845 E in Hanshan District, Handan City. Jiangou Site is associated with Ancient Site in Hanshan District. Jiangou Site joined the national list in 2013 near Handan City. Records for Jiangou Site place it in Hanshan District, Handan City.
+Jiangou Site belongs to the Neolithic site group of Hanshan District. Jiangou Site is associated with Ancient Site in Hanshan District. Jiangou Site joined the national list in 2013 near Handan City. Records for Jiangou Site place it in Hanshan District, Handan City.
 
 ## History
 Archives in Handan City link Jiangou Site to Hanshan District. Jiangou Site grew alongside Handan City and Hanshan District. Jiangou Site and Handan City heritage groups share Ancient Site links.
 
 ## Architecture
-Jiangou Site in Hanshan District shows site form from the Neolithic era. Details of Jiangou Site show Ancient Site work in Hanshan District.
+Jiangou Site in Hanshan District shows site form from the Neolithic era. Details of Jiangou Site show Ancient Site work in Hanshan District. Jiangou Site reflects Neolithic building practice in Hanshan District.
 
 ## Features
 Jiangou Site connects Ancient Site practice with Hanshan District. Study of Jiangou Site links Ancient Site with Hanshan District history.

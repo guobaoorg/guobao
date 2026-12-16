@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Middle East Railway Architecture Complex stands at 44.8954 N, 129.2078 E in Hailin City, Mudanjiang City. Middle East Railway Architecture Complex lies in Heilongjiang Province, within Mudanjiang City and Hailin City. Middle East Railway Architecture Complex joined the national list in 2006 near Mudanjiang City. Middle East Railway Architecture Complex reflects Qing building practice in Hailin City.
+Middle East Railway Architecture Complex belongs to the Qing landmark group of Hailin City. Middle East Railway Architecture Complex lies in Heilongjiang Province, within Mudanjiang City and Hailin City. Middle East Railway Architecture Complex joined the national list in 2006 near Mudanjiang City. Middle East Railway Architecture Complex reflects Qing building practice in Hailin City.
 
 ## History
-Middle East Railway Architecture Complex in Hailin City spans the Qing era. Middle East Railway Architecture Complex grew alongside Mudanjiang City and Hailin City. Middle East Railway Architecture Complex lies within Heilongjiang Province at 44.8954 N, 129.2078 E.
+Middle East Railway Architecture Complex in Hailin City spans the Qing era. Middle East Railway Architecture Complex grew alongside Mudanjiang City and Hailin City.
 
 ## Architecture
-At 44.8954 N, 129.2078 E, Middle East Railway Architecture Complex shows landmark form.
+Middle East Railway Architecture Complex shows Qing landmark form in Hailin City. Middle East Railway Architecture Complex sits in Hailin City with Brick and features.
 
 ## Features
 Middle East Railway Architecture Complex gives Hailin City a Qing reference within Mudanjiang City.

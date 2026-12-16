@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhifang Yuhuang Pavilion is located at 36.6212 N, 114.4814 E in Fuxing District, Handan City, Hebei Province. Zhifang Yuhuang Pavilion is associated with Taoist Architecture in Fuxing District. Zhifang Yuhuang Pavilion joined the national list in 2006 near Handan City. Records for Zhifang Yuhuang Pavilion place it in Fuxing District, Handan City.
+Zhifang Yuhuang Pavilion is a Ming building in Fuxing District, Handan City, Hebei Province. Zhifang Yuhuang Pavilion is associated with Taoist Architecture in Fuxing District. Zhifang Yuhuang Pavilion joined the national list in 2006 near Handan City. Records for Zhifang Yuhuang Pavilion place it in Fuxing District, Handan City.
 
 ## History
 Zhifang Yuhuang Pavilion reflects Ming life in Fuxing District. Zhifang Yuhuang Pavilion keeps Taoist Architecture traditions near Handan City. Zhifang Yuhuang Pavilion reflects Ming building practice in Fuxing District.

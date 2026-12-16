@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiaohongnahai Stone Man Tomb represents Stone Carving heritage in Zhaosu County, Ili Kazakh Autonomous Prefecture. Xiaohongnahai Stone Man Tomb is part of Stone Carving heritage in Ili Kazakh Autonomous Prefecture. Xiaohongnahai Stone Man Tomb joined the national list in 2013 near Ili Kazakh Autonomous Prefecture. Xiaohongnahai Stone Man Tomb carries Stone Carving heritage in Zhaosu County, Ili Kazakh Autonomous Prefecture.
+Xiaohongnahai Stone Man Tomb is a Sui and tomb recorded in Ili Kazakh Autonomous Prefecture. Xiaohongnahai Stone Man Tomb is part of Stone Carving heritage in Ili Kazakh Autonomous Prefecture. Xiaohongnahai Stone Man Tomb joined the national list in 2013 near Ili Kazakh Autonomous Prefecture. Xiaohongnahai Stone Man Tomb carries Stone Carving heritage in Zhaosu County, Ili Kazakh Autonomous Prefecture.
 
 ## History
 Xiaohongnahai Stone Man Tomb has Sui and origins in Ili Kazakh Autonomous Prefecture.
 
 ## Architecture
-At 43.1558 N, 81.1280 E, Xiaohongnahai Stone Man Tomb shows tomb form. Details of Xiaohongnahai Stone Man Tomb show Stone Carving work in Zhaosu County.
+Xiaohongnahai Stone Man Tomb shows Sui and tomb form in Zhaosu County. Details of Xiaohongnahai Stone Man Tomb show Stone Carving work in Zhaosu County.
 
 ## Features
 Xiaohongnahai Stone Man Tomb connects Stone Carving practice with Zhaosu County. Xiaohongnahai Stone Man Tomb connects Stone Carving heritage with Ili Kazakh Autonomous Prefecture and Zhaosu County.

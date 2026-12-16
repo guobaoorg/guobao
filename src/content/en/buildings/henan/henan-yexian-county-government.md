@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yexian County Government is located at 33.5468 N, 113.3377 E in Ye County, Pingdingshan City, Henan Province. Yexian County Government lies in Henan Province, within Pingdingshan City and Ye County. Yexian County Government joined the national list in 2006 near Pingdingshan City. Yexian County Government lies within Henan Province at 33.5468 N, 113.3377 E.
+Yexian County Government is a Ming-Qing building in Ye County, Pingdingshan City, Henan Province. Yexian County Government lies in Henan Province, within Pingdingshan City and Ye County. Yexian County Government joined the national list in 2006 near Pingdingshan City. Yexian County Government belongs to the Ming-Qing building heritage of Henan Province.
 
 ## History
 Yexian County Government has Ming-Qing origins in Pingdingshan City. Yexian County Government grew alongside Pingdingshan City and Ye County. Yexian County Government and Pingdingshan City heritage groups share Government Office links.

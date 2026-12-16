@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Revolutionary Government of the Three Districts represents Ethnic Minorities heritage in Yining City, Ili Kazakh Autonomous Prefecture. Former Site of the Revolutionary Government of the Three Districts is part of Ethnic Minorities heritage in Ili Kazakh Autonomous Prefecture. Former Site of the Revolutionary Government of the Three Districts joined the national list in 2013 near Ili Kazakh Autonomous Prefecture.
+Former Site of the Revolutionary Government of the Three Districts is a 1944—1949 landmark recorded in Ili Kazakh Autonomous Prefecture. Former Site of the Revolutionary Government of the Three Districts is part of Ethnic Minorities heritage in Ili Kazakh Autonomous Prefecture. Former Site of the Revolutionary Government of the Three Districts joined the national list in 2013 near Ili Kazakh Autonomous Prefecture. Former Site of the Revolutionary Government of the Three Districts carries Ethnic Minorities heritage in Yining City, Ili Kazakh Autonomous Prefecture.
 
 ## History
 Former Site of the Revolutionary Government of the Three Districts reflects 1944—1949 life in Yining City.

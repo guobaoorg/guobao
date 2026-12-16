@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wugong Chenghuang Temple represents Memorial Archway heritage in Wugong County, Xianyang City. Wugong Chenghuang Temple lies in Shaanxi Province, within Xianyang City and Wugong County. Wugong Chenghuang Temple joined the national list in 2013 near Xianyang City. Wugong Chenghuang Temple is recorded as Ming building in Wugong County.
+Wugong Chenghuang Temple is a Ming building recorded in Xianyang City. Wugong Chenghuang Temple lies in Shaanxi Province, within Xianyang City and Wugong County. Wugong Chenghuang Temple joined the national list in 2013 near Xianyang City. Wugong Chenghuang Temple is recorded as Ming building in Wugong County.
 
 ## History
 Wugong Chenghuang Temple reflects Ming life in Wugong County. Local records place Wugong Chenghuang Temple within Wugong County history. Wugong Chenghuang Temple reflects Ming building practice in Wugong County.

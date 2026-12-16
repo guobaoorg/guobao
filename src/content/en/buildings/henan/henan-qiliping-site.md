@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qiliping Site represents Paleolithic heritage in Luanchuan County, Luoyang City. Qiliping Site is part of Paleolithic heritage in Luoyang City. Qiliping Site joined the national list in 2013 near Luoyang City. Qiliping Site is recorded as Paleolithic site in Luanchuan County.
+Qiliping Site is a Paleolithic site recorded in Luoyang City. Qiliping Site is part of Paleolithic heritage in Luoyang City. Qiliping Site joined the national list in 2013 near Luoyang City. Qiliping Site is recorded as Paleolithic site in Luanchuan County.
 
 ## History
 Qiliping Site in Luanchuan County spans the Paleolithic era. Qiliping Site grew alongside Luoyang City and Luanchuan County. Qiliping Site remains a site landmark in Luanchuan County, Luoyang City.

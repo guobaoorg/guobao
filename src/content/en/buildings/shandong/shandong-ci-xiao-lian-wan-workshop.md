@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ci Xiao Lian Wan Workshop stands at 35.4079 N, 116.5776 E in Shizhong District, Jining City. Ci Xiao Lian Wan Workshop is associated with Stone Structure in Shizhong District. Ci Xiao Lian Wan Workshop joined the national list in 2013 near Jining City. Ci Xiao Lian Wan Workshop and Jining City heritage groups share Stone Structure links.
+Ci Xiao Lian Wan Workshop belongs to the Qing building group of Shizhong District. Ci Xiao Lian Wan Workshop is associated with Stone Structure in Shizhong District. Ci Xiao Lian Wan Workshop joined the national list in 2013 near Jining City. Ci Xiao Lian Wan Workshop and Jining City heritage groups share Stone Structure links.
 
 ## History
 Ci Xiao Lian Wan Workshop reflects Qing life in Shizhong District. Ci Xiao Lian Wan Workshop keeps Stone Structure traditions near Jining City.

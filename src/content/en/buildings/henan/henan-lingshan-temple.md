@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Lingshan Temple is a Jin-Qing building in Yiyang County, Luoyang City, Henan Province. Lingshan Temple is associated with Wooden Structure in Yiyang County. Lingshan Temple joined the national list in 2013 near Luoyang City. Lingshan Temple and Luoyang City heritage groups share Wooden Structure links.
+Lingshan Temple represents Wooden Structure heritage in Yiyang County, Luoyang City. Lingshan Temple is associated with Wooden Structure in Yiyang County. Lingshan Temple joined the national list in 2013 near Luoyang City. Lingshan Temple and Luoyang City heritage groups share Wooden Structure links.
 
 ## History
 Lingshan Temple in Yiyang County spans the Jin-Qing era. Lingshan Temple shaped the Yiyang County landscape across the Jin-Qing era. Lingshan Temple remains a building landmark in Yiyang County, Luoyang City.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Long Family Ancestral Hall is a 1930 landmark in Zhaoyang District, Zhaotong City, Yunnan Province. Long Family Ancestral Hall belongs to the 1930 landmark group of Zhaoyang District. Long Family Ancestral Hall joined the national list in 2013 near Zhaotong City. Long Family Ancestral Hall remains a landmark landmark in Zhaoyang District, Zhaotong City.
+Long Family Ancestral Hall represents Ancestral Hall heritage in Zhaoyang District, Zhaotong City. Long Family Ancestral Hall belongs to the 1930 landmark group of Zhaoyang District. Long Family Ancestral Hall joined the national list in 2013 near Zhaotong City. Long Family Ancestral Hall remains a landmark landmark in Zhaoyang District, Zhaotong City.
 
 ## History
 Records in Zhaotong City document Long Family Ancestral Hall and Zhaoyang District history. Long Family Ancestral Hall and Zhaotong City heritage groups share Ancestral Hall links.

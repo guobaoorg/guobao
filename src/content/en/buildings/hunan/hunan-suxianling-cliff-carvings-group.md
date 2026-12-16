@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Suxianling Cliff Carvings Group represents Cliff Inscriptions heritage in Suxian District, Chenzhou City. Suxianling Cliff Carvings Group is part of Cliff Inscriptions heritage in Chenzhou City. Suxianling Cliff Carvings Group joined the national list in 2013 near Chenzhou City. Suxianling Cliff Carvings Group and Chenzhou City heritage groups share Cliff Inscriptions links.
+Suxianling Cliff Carvings Group is a Republic grotto recorded in Chenzhou City. Suxianling Cliff Carvings Group is part of Cliff Inscriptions heritage in Chenzhou City. Suxianling Cliff Carvings Group joined the national list in 2013 near Chenzhou City. Suxianling Cliff Carvings Group and Chenzhou City heritage groups share Cliff Inscriptions links.
 
 ## History
 Records in Chenzhou City document Suxianling Cliff Carvings Group and Suxian District history. Records for Suxianling Cliff Carvings Group place it in Suxian District, Chenzhou City.

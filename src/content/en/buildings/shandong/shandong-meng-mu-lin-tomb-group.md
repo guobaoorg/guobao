@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Meng Mu Lin Tomb Group represents Confucianism heritage in Qufu City, Jining City. Meng Mu Lin Tomb Group is associated with Confucianism in Qufu City. Meng Mu Lin Tomb Group joined the national list in 2013 near Jining City. Records for Meng Mu Lin Tomb Group place it in Qufu City, Jining City.
+Meng Mu Lin Tomb Group is a Eastern Zhou tomb recorded in Jining City. Meng Mu Lin Tomb Group is associated with Confucianism in Qufu City. Meng Mu Lin Tomb Group joined the national list in 2013 near Jining City. Records for Meng Mu Lin Tomb Group place it in Qufu City, Jining City.
 
 ## History
 Archives in Jining City link Meng Mu Lin Tomb Group to Qufu City. Meng Mu Lin Tomb Group reflects Eastern Zhou building practice in Qufu City.
 
 ## Architecture
-At 35.4907 N, 116.9783 E, Meng Mu Lin Tomb Group shows tomb form. Meng Mu Lin Tomb Group carries Confucianism heritage in Qufu City, Jining City.
+Meng Mu Lin Tomb Group shows Eastern Zhou tomb form in Qufu City.
 
 ## Features
 Meng Mu Lin Tomb Group links Qufu City with Jining City history. Study of Meng Mu Lin Tomb Group links Confucianism with Qufu City history.

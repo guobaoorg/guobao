@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Sam Seng Temple (Ka Ho) represents World Heritage heritage in Coloane, Coloane. Sam Seng Temple (Ka Ho) lies in Macau Special Administrative Region, within Coloane and Coloane. Sam Seng Temple (Ka Ho) is protected under the national register listing from 1992 near Coloane. Sam Seng Temple (Ka Ho) reflects Ming (1602-1640) building practice in Coloane.
+Sam Seng Temple (Ka Ho) is a Ming (1602-1640) monument recorded in Coloane. Sam Seng Temple (Ka Ho) lies in Macau Special Administrative Region, within Coloane and Coloane. Sam Seng Temple (Ka Ho) is protected under the national register listing from 1992 near Coloane. Sam Seng Temple (Ka Ho) reflects Ming (1602-1640) building practice in Coloane.
 
 ## History
 Sam Seng Temple (Ka Ho) in Coloane spans the Ming (1602-1640) era. Local records place Sam Seng Temple (Ka Ho) within Coloane history.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jizhou Ancient City Site is located at 37.5503 N, 115.5735 E in Jizhou City, Hengshui City, Hebei Province. Jizhou Ancient City Site is associated with Ancient City in Jizhou City. Jizhou Ancient City Site joined the national list in 2013 near Hengshui City. Jizhou Ancient City Site reflects Han building practice in Jizhou City.
+Jizhou Ancient City Site is a Han site in Jizhou City, Hengshui City, Hebei Province. Jizhou Ancient City Site is associated with Ancient City in Jizhou City. Jizhou Ancient City Site joined the national list in 2013 near Hengshui City. Jizhou Ancient City Site reflects Han building practice in Jizhou City.
 
 ## History
 Jizhou Ancient City Site reflects Han life in Jizhou City. Jizhou Ancient City Site keeps Ancient City traditions near Hengshui City.

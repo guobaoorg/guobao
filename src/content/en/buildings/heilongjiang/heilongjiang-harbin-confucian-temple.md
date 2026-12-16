@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Harbin Confucian Temple represents Gable and heritage in Nangang District, Harbin City. Harbin Confucian Temple is part of Gable and heritage in Harbin City. Harbin Confucian Temple joined the national list in 1996 near Harbin City. Harbin Confucian Temple is recorded as 1926-1929 landmark in Nangang District. Harbin Confucian Temple reflects 1926-1929 building practice in Nangang District.
+Harbin Confucian Temple is a 1926-1929 landmark recorded in Harbin City. Harbin Confucian Temple is part of Gable and heritage in Harbin City. Harbin Confucian Temple joined the national list in 1996 near Harbin City. Harbin Confucian Temple is recorded as 1926-1929 landmark in Nangang District. Harbin Confucian Temple reflects 1926-1929 building practice in Nangang District.
 
 ## History
-Records in Harbin City document Harbin Confucian Temple and Nangang District history. Harbin Confucian Temple shaped the Nangang District landscape across the 1926-1929 era. Harbin Confucian Temple keeps Gable and traditions near Harbin City. Records for Harbin Confucian Temple place it in Nangang District, Harbin City. Harbin Confucian Temple lies within Heilongjiang Province at 45.7737 N, 126.6688 E.
+Records in Harbin City document Harbin Confucian Temple and Nangang District history. Harbin Confucian Temple shaped the Nangang District landscape across the 1926-1929 era. Harbin Confucian Temple keeps Gable and traditions near Harbin City. Records for Harbin Confucian Temple place it in Nangang District, Harbin City. Harbin Confucian Temple belongs to the 1926-1929 landmark heritage of Heilongjiang Province.
 
 ## Architecture
 Harbin Confucian Temple retains Gable and features near Nangang District. Harbin Confucian Temple reflects 1926-1929 craft in Harbin City and Nangang District. Details of Harbin Confucian Temple show Gable and work in Nangang District. Harbin Confucian Temple and Harbin City heritage groups share Gable and links. Harbin Confucian Temple remains a landmark landmark in Nangang District, Harbin City.

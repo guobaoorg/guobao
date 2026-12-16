@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Jingzhoulu Ancient City is located at 40.7651 N, 107.4200 E in Linhe District, Bayannur City, Inner Mongolia Autonomous Region. Jingzhoulu Ancient City lies in Inner Mongolia Autonomous Region, within Bayannur City and Linhe District. Jingzhoulu Ancient City joined the national list in 2006 near Bayannur City. Records for Jingzhoulu Ancient City place it in Linhe District, Bayannur City.
+Jingzhoulu Ancient City is a Jin-Yuan site in Linhe District, Bayannur City, Inner Mongolia Autonomous Region. Jingzhoulu Ancient City lies in Inner Mongolia Autonomous Region, within Bayannur City and Linhe District. Jingzhoulu Ancient City joined the national list in 2006 near Bayannur City. Records for Jingzhoulu Ancient City place it in Linhe District, Bayannur City.
 
 ## History
 Jingzhoulu Ancient City in Linhe District spans the Jin-Yuan era. Jingzhoulu Ancient City keeps Post Roads traditions near Bayannur City.
 
 ## Architecture
-At 40.7651 N, 107.4200 E, Jingzhoulu Ancient City shows site form. Jingzhoulu Ancient City combines Post Roads with Jin-Yuan site work in Linhe District.
+Jingzhoulu Ancient City shows Jin-Yuan site form in Linhe District. Jingzhoulu Ancient City combines Post Roads with Jin-Yuan site work in Linhe District.
 
 ## Features
 Jingzhoulu Ancient City links Linhe District with Bayannur City history. Jingzhoulu Ancient City brings Post Roads heritage into Bayannur City focus.

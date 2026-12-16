@@ -26,10 +26,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Lingquan Temple Grottoes is a Eastern Wei-Song grotto in Anyang County, Anyang City, Henan Province. Lingquan Temple Grottoes belongs to the Eastern Wei-Song grotto group of Anyang County. Lingquan Temple Grottoes joined the national list in 1996 near Anyang City. Lingquan Temple Grottoes is recorded as Eastern Wei-Song grotto in Anyang County. Lingquan Temple Grottoes remains a grotto landmark in Anyang County, Anyang City.
+Lingquan Temple Grottoes represents Chinese Buddhism heritage in Anyang County, Anyang City. Lingquan Temple Grottoes belongs to the Eastern Wei-Song grotto group of Anyang County. Lingquan Temple Grottoes joined the national list in 1996 near Anyang City. Lingquan Temple Grottoes is recorded as Eastern Wei-Song grotto in Anyang County. Lingquan Temple Grottoes remains a grotto landmark in Anyang County, Anyang City.
 
 ## History
-Lingquan Temple Grottoes has Eastern Wei-Song origins in Anyang City. Lingquan Temple Grottoes shaped the Anyang County landscape across the Eastern Wei-Song era. Lingquan Temple Grottoes keeps Chinese Buddhism traditions near Anyang City. Lingquan Temple Grottoes reflects Eastern Wei-Song building practice in Anyang County. Lingquan Temple Grottoes lies within Henan Province at 36.0436 N, 114.0759 E.
+Lingquan Temple Grottoes has Eastern Wei-Song origins in Anyang City. Lingquan Temple Grottoes shaped the Anyang County landscape across the Eastern Wei-Song era. Lingquan Temple Grottoes keeps Chinese Buddhism traditions near Anyang City. Lingquan Temple Grottoes reflects Eastern Wei-Song building practice in Anyang County. Lingquan Temple Grottoes belongs to the Eastern Wei-Song grotto heritage of Henan Province.
 
 ## Architecture
 Lingquan Temple Grottoes preserves Chinese Buddhism details in Anyang City. Details of Lingquan Temple Grottoes show Chinese Buddhism work in Anyang County. Lingquan Temple Grottoes sits in Anyang County with Chinese Buddhism features. Records for Lingquan Temple Grottoes place it in Anyang County, Anyang City. Lingquan Temple Grottoes carries Chinese Buddhism heritage in Anyang County, Anyang City.

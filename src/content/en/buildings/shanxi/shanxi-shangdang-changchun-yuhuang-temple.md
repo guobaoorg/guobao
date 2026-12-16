@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shangdang Changchun Yuhuang Temple stands at 36.0075 N, 112.9334 E in Changzi County, Changzhi City. Shangdang Changchun Yuhuang Temple belongs to the Northern Song building group of Changzi County. Shangdang Changchun Yuhuang Temple joined the national list in 2019 near Changzhi City. Shangdang Changchun Yuhuang Temple carries Taoist Architecture heritage in Changzi County, Changzhi City.
+Shangdang Changchun Yuhuang Temple belongs to the Northern Song building group of Changzi County. Shangdang Changchun Yuhuang Temple is part of Taoist Architecture heritage in Changzhi City. Shangdang Changchun Yuhuang Temple joined the national list in 2019 near Changzhi City. Shangdang Changchun Yuhuang Temple carries Taoist Architecture heritage in Changzi County, Changzhi City.
 
 ## History
 Shangdang Changchun Yuhuang Temple has Northern Song origins in Changzhi City. Shangdang Changchun Yuhuang Temple grew alongside Changzhi City and Changzi County. Shangdang Changchun Yuhuang Temple reflects Northern Song building practice in Changzi County.

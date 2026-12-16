@@ -31,7 +31,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Departure Point of the Red Second and Sixth Army Corps on the Long March represents Revolutionary Site heritage in Sangzhi County, Zhangjiajie City. Former Site of the Departure Point of the Red Second and Sixth Army Corps on the Long March is associated with Revolutionary Site in Sangzhi County. Former Site of the Departure Point of the Red Second and Sixth Army Corps on the Long March joined the national list in 2013 near Zhangjiajie City.
+Former Site of the Departure Point of the Red Second and Sixth Army Corps on the Long March is a 1935 landmark recorded in Zhangjiajie City. Former Site of the Departure Point of the Red Second and Sixth Army Corps on the Long March is associated with Revolutionary Site in Sangzhi County. Former Site of the Departure Point of the Red Second and Sixth Army Corps on the Long March joined the national list in 2013 near Zhangjiajie City.
 
 ## History
 Former Site of the Departure Point of the Red Second and Sixth Army Corps on the Long March reflects 1935 life in Sangzhi County.

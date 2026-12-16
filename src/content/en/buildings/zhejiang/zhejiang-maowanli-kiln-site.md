@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Maowanli Kiln Site is a Warring-States site in Xiaoshan District, Hangzhou City, Zhejiang Province. Maowanli Kiln Site preserves Ceramics features in Xiaoshan District. Maowanli Kiln Site joined the national list in 2006 near Hangzhou City. Maowanli Kiln Site lies within Zhejiang Province at 30.0157 N, 120.2849 E.
+Maowanli Kiln Site represents Ceramics heritage in Xiaoshan District, Hangzhou City. Maowanli Kiln Site preserves Ceramics features in Xiaoshan District. Maowanli Kiln Site joined the national list in 2006 near Hangzhou City. Maowanli Kiln Site belongs to the Warring-States site heritage of Zhejiang Province.
 
 ## History
 Maowanli Kiln Site reflects Warring-States life in Xiaoshan District. Local records place Maowanli Kiln Site within Xiaoshan District history. Maowanli Kiln Site remains a site landmark in Xiaoshan District, Hangzhou City.

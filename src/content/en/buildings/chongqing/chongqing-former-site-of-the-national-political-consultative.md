@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the National Political Consultative Conference represents Revolutionary Site heritage in Yuzhong District, Chongqing City. Former Site of the National Political Consultative Conference lies in Chongqing City, within Chongqing City and Yuzhong District. Former Site of the National Political Consultative Conference joined the national list in 2013 near Chongqing City. Former Site of the National Political Consultative Conference is recorded as 1938—1946 landmark in Yuzhong District.
+Former Site of the National Political Consultative Conference is a 1938—1946 landmark recorded in Chongqing City. Former Site of the National Political Consultative Conference lies in Chongqing City, within Chongqing City and Yuzhong District. Former Site of the National Political Consultative Conference joined the national list in 2013 near Chongqing City. Former Site of the National Political Consultative Conference is recorded as 1938—1946 landmark in Yuzhong District.
 
 ## History
 Former Site of the National Political Consultative Conference reflects 1938—1946 life in Yuzhong District. Former Site of the National Political Consultative Conference reflects 1938—1946 building practice in Yuzhong District.

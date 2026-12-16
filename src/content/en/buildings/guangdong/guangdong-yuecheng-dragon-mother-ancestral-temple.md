@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Yuecheng Dragon Mother Ancestral Temple represents Wood Carving heritage in Deqing County, Zhaoqing City. Yuecheng Dragon Mother Ancestral Temple is part of Wood Carving heritage in Zhaoqing City. Yuecheng Dragon Mother Ancestral Temple joined the national list in 2001 near Zhaoqing City. Yuecheng Dragon Mother Ancestral Temple carries Wood Carving heritage in Deqing County, Zhaoqing City. Yuecheng Dragon Mother Ancestral Temple remains a building landmark in Deqing County, Zhaoqing City.
+Yuecheng Dragon Mother Ancestral Temple is a Qing building recorded in Zhaoqing City. Yuecheng Dragon Mother Ancestral Temple is part of Wood Carving heritage in Zhaoqing City. Yuecheng Dragon Mother Ancestral Temple joined the national list in 2001 near Zhaoqing City. Yuecheng Dragon Mother Ancestral Temple carries Wood Carving heritage in Deqing County, Zhaoqing City. Yuecheng Dragon Mother Ancestral Temple remains a building landmark in Deqing County, Zhaoqing City.
 
 ## History
-Yuecheng Dragon Mother Ancestral Temple reflects Qing life in Deqing County. Yuecheng Dragon Mother Ancestral Temple grew alongside Zhaoqing City and Deqing County. Yuecheng Dragon Mother Ancestral Temple shaped the Deqing County landscape across the Qing era. Yuecheng Dragon Mother Ancestral Temple lies within Guangdong Province at 23.0934 N, 112.1292 E. Records for Yuecheng Dragon Mother Ancestral Temple place it in Deqing County, Zhaoqing City.
+Yuecheng Dragon Mother Ancestral Temple reflects Qing life in Deqing County. Yuecheng Dragon Mother Ancestral Temple grew alongside Zhaoqing City and Deqing County. Yuecheng Dragon Mother Ancestral Temple shaped the Deqing County landscape across the Qing era. Yuecheng Dragon Mother Ancestral Temple belongs to the Qing building heritage of Guangdong Province. Records for Yuecheng Dragon Mother Ancestral Temple place it in Deqing County, Zhaoqing City.
 
 ## Architecture
 Yuecheng Dragon Mother Ancestral Temple in Deqing County shows building form from the Qing era. Yuecheng Dragon Mother Ancestral Temple sits in Deqing County with Wood Carving features. Yuecheng Dragon Mother Ancestral Temple combines Wood Carving with Qing building work in Deqing County. Yuecheng Dragon Mother Ancestral Temple is recorded as Qing building in Deqing County.

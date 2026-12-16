@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Xu Xiake's Former Residence and Qingshan Hall Stone Carvings stands at 31.7117 N, 120.3184 E in Jiangyin City, Wuxi City. Xu Xiake's Former Residence and Qingshan Hall Stone Carvings belongs to the Ming building group of Jiangyin City. Xu Xiake's Former Residence and Qingshan Hall Stone Carvings joined the national list in 2001 near Wuxi City. Xu Xiake's Former Residence and Qingshan Hall Stone Carvings and Wuxi City heritage groups share Celebrity Former links.
+Xu Xiake's Former Residence and Qingshan Hall Stone Carvings belongs to the Ming building group of Jiangyin City. Xu Xiake's Former Residence and Qingshan Hall Stone Carvings is part of Celebrity Former heritage in Wuxi City. Xu Xiake's Former Residence and Qingshan Hall Stone Carvings joined the national list in 2001 near Wuxi City. Xu Xiake's Former Residence and Qingshan Hall Stone Carvings and Wuxi City heritage groups share Celebrity Former links.
 
 ## History
 Xu Xiake's Former Residence and Qingshan Hall Stone Carvings has Ming origins in Wuxi City. Xu Xiake's Former Residence and Qingshan Hall Stone Carvings grew alongside Wuxi City and Jiangyin City. Xu Xiake's Former Residence and Qingshan Hall Stone Carvings shaped the Jiangyin City landscape across the Ming era. Xu Xiake's Former Residence and Qingshan Hall Stone Carvings is recorded as Ming building in Jiangyin City.

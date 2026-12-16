@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qingshuiyan Temple stands at 25.1249 N, 118.1205 E in Anxi County, Quanzhou City. Qingshuiyan Temple belongs to the Qing building group of Anxi County. Qingshuiyan Temple joined the national list in 2013 near Quanzhou City. Qingshuiyan Temple carries Ancient Temples heritage in Anxi County, Quanzhou City.
+Qingshuiyan Temple belongs to the Qing building group of Anxi County. Qingshuiyan Temple is part of Ancient Temples heritage in Quanzhou City. Qingshuiyan Temple joined the national list in 2013 near Quanzhou City. Qingshuiyan Temple carries Ancient Temples heritage in Anxi County, Quanzhou City.
 
 ## History
 Qingshuiyan Temple has Qing origins in Quanzhou City. Local records place Qingshuiyan Temple within Anxi County history. Records for Qingshuiyan Temple place it in Anxi County, Quanzhou City.

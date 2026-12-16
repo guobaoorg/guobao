@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Kat Hing Wai, Ancestral Hall, Gate, Watchtower and Enclosure Wall represents Taoist Architecture heritage in Yuanlang District, Yuanlang District. Kat Hing Wai, Ancestral Hall, Gate, Watchtower and Enclosure Wall belongs to the Circa 1730 heritage site group of Yuanlang District. Kat Hing Wai, Ancestral Hall, Gate, Watchtower and Enclosure Wall is protected under the national register listing from 2010 near Yuanlang District. Kat Hing Wai, Ancestral Hall, Gate, Watchtower and Enclosure Wall lies within Hong Kong Special Administrative Region at 22.4415 N, 114.0317 E.
+Kat Hing Wai, Ancestral Hall, Gate, Watchtower and Enclosure Wall is a Circa 1730 heritage site recorded in Yuanlang District. Kat Hing Wai, Ancestral Hall, Gate, Watchtower and Enclosure Wall belongs to the Circa 1730 heritage site group of Yuanlang District. Kat Hing Wai, Ancestral Hall, Gate, Watchtower and Enclosure Wall is protected under the national register listing from 2010 near Yuanlang District. Kat Hing Wai, Ancestral Hall, Gate, Watchtower and Enclosure Wall belongs to the Circa 1730 heritage site heritage of Hong Kong Special Administrative Region.
 
 ## History
 Kat Hing Wai, Ancestral Hall, Gate, Watchtower and Enclosure Wall reflects Circa 1730 life in Yuanlang District.

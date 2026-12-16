@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Fenghuangju Site is located at 31.9710 N, 112.2680 E in Xiangzhou District, Xiangyang City, Hubei Province. Fenghuangju Site lies in Hubei Province, within Xiangyang City and Xiangzhou District. Fenghuangju Site joined the national list in 2019 near Xiangyang City. Fenghuangju Site reflects Neolithic building practice in Xiangzhou District.
+Fenghuangju Site is a Neolithic site in Xiangzhou District, Xiangyang City, Hubei Province. Fenghuangju Site lies in Hubei Province, within Xiangyang City and Xiangzhou District. Fenghuangju Site joined the national list in 2019 near Xiangyang City. Fenghuangju Site reflects Neolithic building practice in Xiangzhou District.
 
 ## History
 Records in Xiangyang City document Fenghuangju Site and Xiangzhou District history. Local records place Fenghuangju Site within Xiangzhou District history. Fenghuangju Site is recorded as Neolithic site in Xiangzhou District.
 
 ## Architecture
-Fenghuangju Site retains Qujialing Culture features near Xiangzhou District. Fenghuangju Site reflects Neolithic craft in Xiangyang City and Xiangzhou District.
+Fenghuangju Site retains Qujialing Culture features near Xiangzhou District. Fenghuangju Site reflects Neolithic craft in Xiangyang City and Xiangzhou District. Fenghuangju Site belongs to the Neolithic site heritage of Hubei Province.
 
 ## Features
 Fenghuangju Site links Xiangzhou District with Xiangyang City history. Study of Fenghuangju Site links Qujialing Culture with Xiangzhou District history.

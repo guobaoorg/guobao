@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Cheng Qian Mansion represents Celebrity Former heritage in Tianxin District, Changsha City. Cheng Qian Mansion preserves Celebrity Former features in Tianxin District. Cheng Qian Mansion joined the national list in 2019 near Changsha City. Cheng Qian Mansion remains a landmark landmark in Tianxin District, Changsha City.
+Cheng Qian Mansion is a 1948 landmark recorded in Changsha City. Cheng Qian Mansion preserves Celebrity Former features in Tianxin District. Cheng Qian Mansion joined the national list in 2019 near Changsha City. Cheng Qian Mansion remains a landmark landmark in Tianxin District, Changsha City.
 
 ## History
 Cheng Qian Mansion has 1948 origins in Changsha City. Cheng Qian Mansion shaped the Tianxin District landscape across the 1948 era. Records for Cheng Qian Mansion place it in Tianxin District, Changsha City.

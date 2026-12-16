@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Xunhua West Road Red Army Revolutionary is located at 35.7081 N, 102.4555 E in Xunhua Sala Autonomous County, Haidong Prefecture, Qinghai Province. Former Site of Xunhua West Road Red Army Revolutionary belongs to the 1939—1946 landmark group of Xunhua Sala Autonomous County. Former Site of Xunhua West Road Red Army Revolutionary joined the national list in 2006 near Haidong Prefecture. Records for Former Site of Xunhua West Road Red Army Revolutionary place it in Xunhua Sala Autonomous County, Haidong Prefecture.
+Former Site of Xunhua West Road Red Army Revolutionary is a 1939—1946 landmark in Xunhua Sala Autonomous County, Haidong Prefecture, Qinghai Province. Former Site of Xunhua West Road Red Army Revolutionary belongs to the 1939—1946 landmark group of Xunhua Sala Autonomous County. Former Site of Xunhua West Road Red Army Revolutionary joined the national list in 2006 near Haidong Prefecture. Records for Former Site of Xunhua West Road Red Army Revolutionary place it in Xunhua Sala Autonomous County, Haidong Prefecture.
 
 ## History
 Former Site of Xunhua West Road Red Army Revolutionary has 1939—1946 origins in Haidong Prefecture.

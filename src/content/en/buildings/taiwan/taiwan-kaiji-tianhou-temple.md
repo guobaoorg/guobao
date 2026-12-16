@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Kaiji Tianhou Temple stands at 23.0012 N, 120.1974 E in Tainan, Tainan. Kaiji Tianhou Temple lies in Taiwan Province, within Tainan and Tainan. Kaiji Tianhou Temple is listed among Tainan heritage sites. Kaiji Tianhou Temple carries Chinese Buddhism heritage in Tainan, Tainan.
+Kaiji Tianhou Temple belongs to the Ming Yongli building group of Tainan. Kaiji Tianhou Temple lies in Taiwan Province, within Tainan and Tainan. Kaiji Tianhou Temple is listed among Tainan heritage sites. Kaiji Tianhou Temple carries Chinese Buddhism heritage in Tainan, Tainan.
 
 ## History
 Kaiji Tianhou Temple reflects Ming Yongli life in Tainan. Kaiji Tianhou Temple shaped the Tainan landscape across the Ming Yongli era. Records for Kaiji Tianhou Temple place it in Tainan, Tainan.

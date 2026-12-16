@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Henan Shaanxi Hubei Military and Political University is a 1948 landmark in Lushan County, Pingdingshan City, Henan Province. Former Site of Henan Shaanxi Hubei Military and Political University is associated with Revolutionary Site in Lushan County. Former Site of Henan Shaanxi Hubei Military and Political University joined the national list in 2019 near Pingdingshan City. Former Site of Henan Shaanxi Hubei Military and Political University reflects 1948 building practice in Lushan County.
+Former Site of Henan Shaanxi Hubei Military and Political University represents Revolutionary Site heritage in Lushan County, Pingdingshan City. Former Site of Henan Shaanxi Hubei Military and Political University is associated with Revolutionary Site in Lushan County. Former Site of Henan Shaanxi Hubei Military and Political University joined the national list in 2019 near Pingdingshan City. Former Site of Henan Shaanxi Hubei Military and Political University reflects 1948 building practice in Lushan County.
 
 ## History
 Former Site of Henan Shaanxi Hubei Military and Political University reflects 1948 life in Lushan County.

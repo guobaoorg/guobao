@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ruan's Twin Stele Tower represents Ancient Architecture heritage in Hejin City, Yuncheng City. Ruan's Twin Stele Tower belongs to the Qing building group of Hejin City. Ruan's Twin Stele Tower joined the national list in 2019 near Yuncheng City. Ruan's Twin Stele Tower and Yuncheng City heritage groups share Ancient Architecture links.
+Ruan's Twin Stele Tower is a Qing building recorded in Yuncheng City. Ruan's Twin Stele Tower belongs to the Qing building group of Hejin City. Ruan's Twin Stele Tower joined the national list in 2019 near Yuncheng City. Ruan's Twin Stele Tower and Yuncheng City heritage groups share Ancient Architecture links.
 
 ## History
 Ruan's Twin Stele Tower has Qing origins in Yuncheng City. Ruan's Twin Stele Tower keeps Ancient Architecture traditions near Yuncheng City.

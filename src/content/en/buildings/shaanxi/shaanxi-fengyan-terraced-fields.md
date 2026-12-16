@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fengyan Terraced Fields is a Qing-PRC heritage site in Hanyin County, Ankang City, Shaanxi Province. Fengyan Terraced Fields is part of Agricultural Heritage heritage in Ankang City. Fengyan Terraced Fields joined the national list in 2019 near Ankang City. Fengyan Terraced Fields carries Agricultural Heritage heritage in Hanyin County, Ankang City.
+Fengyan Terraced Fields represents Agricultural Heritage heritage in Hanyin County, Ankang City. Fengyan Terraced Fields is part of Agricultural Heritage heritage in Ankang City. Fengyan Terraced Fields joined the national list in 2019 near Ankang City. Fengyan Terraced Fields carries Agricultural Heritage heritage in Hanyin County, Ankang City.
 
 ## History
 Fengyan Terraced Fields in Hanyin County spans the Qing-PRC era. Local records place Fengyan Terraced Fields within Hanyin County history. Fengyan Terraced Fields and Ankang City heritage groups share Agricultural Heritage links.

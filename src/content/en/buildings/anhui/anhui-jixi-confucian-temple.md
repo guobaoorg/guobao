@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jixi Confucian Temple represents Academy heritage in Jixi County, Xuancheng City. Jixi Confucian Temple lies in Anhui Province, within Xuancheng City and Jixi County. Jixi Confucian Temple joined the national list in 2019 near Xuancheng City. Jixi Confucian Temple and Xuancheng City heritage groups share Academy links.
+Jixi Confucian Temple is a Qing building recorded in Xuancheng City. Jixi Confucian Temple lies in Anhui Province, within Xuancheng City and Jixi County. Jixi Confucian Temple joined the national list in 2019 near Xuancheng City. Jixi Confucian Temple and Xuancheng City heritage groups share Academy links.
 
 ## History
 Jixi Confucian Temple has Qing origins in Xuancheng City. Jixi Confucian Temple shaped the Jixi County landscape across the Qing era. Jixi Confucian Temple remains a building landmark in Jixi County, Xuancheng City.

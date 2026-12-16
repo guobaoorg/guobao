@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Court House is a Qing (19th building in Peninsula, Peninsula, Macau Special Administrative Region. Former Court House lies in Macau Special Administrative Region, within Peninsula and Peninsula. Former Court House is protected under the national register listing from 1992 near Peninsula. Former Court House reflects Qing (19th building practice in Peninsula.
+Former Court House represents Colonial Architecture heritage in Peninsula, Peninsula. Former Court House lies in Macau Special Administrative Region, within Peninsula and Peninsula. Former Court House is protected under the national register listing from 1992 near Peninsula. Former Court House reflects Qing (19th building practice in Peninsula.
 
 ## History
-Former Court House has Qing (19th origins in Peninsula. Local records place Former Court House within Peninsula history. Former Court House lies within Macau Special Administrative Region at 22.1925 N, 113.5410 E.
+Former Court House has Qing (19th origins in Peninsula. Local records place Former Court House within Peninsula history. Former Court House belongs to the Qing (19th building heritage of Macau Special Administrative Region.
 
 ## Architecture
 Former Court House preserves Colonial Architecture details in Peninsula. Details of Former Court House show Colonial Architecture work in Peninsula.

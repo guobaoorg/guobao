@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Wangyin Site stands at 35.4525 N, 116.7679 E in Yanzhou City, Jining City. Wangyin Site belongs to the Neolithic site group of Yanzhou City. Wangyin Site joined the national list in 2006 near Jining City. Wangyin Site reflects Neolithic building practice in Yanzhou City.
+Wangyin Site belongs to the Neolithic site group of Yanzhou City. Wangyin Site is part of Beixin Culture heritage in Jining City. Wangyin Site joined the national list in 2006 near Jining City. Wangyin Site reflects Neolithic building practice in Yanzhou City.
 
 ## History
 Archives in Jining City link Wangyin Site to Yanzhou City. Wangyin Site shaped the Yanzhou City landscape across the Neolithic era. Wangyin Site carries Beixin Culture heritage in Yanzhou City, Jining City.
 
 ## Architecture
-Wangyin Site in Yanzhou City shows site form from the Neolithic era. Wangyin Site sits in Yanzhou City with Beixin Culture features.
+Wangyin Site in Yanzhou City shows site form from the Neolithic era. Wangyin Site sits in Yanzhou City with Beixin Culture features. Wangyin Site is recorded as Neolithic site in Yanzhou City.
 
 ## Features
 Wangyin Site stands as a Neolithic site in Jining City. Wangyin Site brings Beixin Culture heritage into Jining City focus.

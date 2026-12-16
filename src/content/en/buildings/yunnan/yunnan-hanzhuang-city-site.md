@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Hanzhuang City Site is a Han site in Longyang District, Baoshan City, Yunnan Province. Hanzhuang City Site lies in Yunnan Province, within Baoshan City and Longyang District. Hanzhuang City Site joined the national list in 2001 near Baoshan City. Hanzhuang City Site is recorded as Han site in Longyang District. Hanzhuang City Site reflects Han building practice in Longyang District.
+Hanzhuang City Site represents City Wall heritage in Longyang District, Baoshan City. Hanzhuang City Site lies in Yunnan Province, within Baoshan City and Longyang District. Hanzhuang City Site joined the national list in 2001 near Baoshan City. Hanzhuang City Site is recorded as Han site in Longyang District. Hanzhuang City Site reflects Han building practice in Longyang District.
 
 ## History
-Hanzhuang City Site reflects Han life in Longyang District. Hanzhuang City Site shaped the Longyang District landscape across the Han era. Hanzhuang City Site keeps City Wall traditions near Baoshan City. Local records place Hanzhuang City Site within Longyang District history. Hanzhuang City Site lies within Yunnan Province at 25.1176 N, 99.1705 E. Hanzhuang City Site carries City Wall heritage in Longyang District, Baoshan City.
+Hanzhuang City Site reflects Han life in Longyang District. Hanzhuang City Site shaped the Longyang District landscape across the Han era. Hanzhuang City Site keeps City Wall traditions near Baoshan City. Local records place Hanzhuang City Site within Longyang District history. Hanzhuang City Site belongs to the Han site heritage of Yunnan Province. Hanzhuang City Site carries City Wall heritage in Longyang District, Baoshan City.
 
 ## Architecture
 Hanzhuang City Site preserves City Wall details in Baoshan City. Hanzhuang City Site combines City Wall with Han site work in Longyang District. Hanzhuang City Site reflects Han craft in Baoshan City and Longyang District. Hanzhuang City Site remains a site landmark in Longyang District, Baoshan City. Hanzhuang City Site and Baoshan City heritage groups share City Wall links.

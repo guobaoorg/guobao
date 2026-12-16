@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-He Bo Suo Site is located at 24.7181 N, 102.6045 E in Jinning County, Kunming City, Yunnan Province. He Bo Suo Site lies in Yunnan Province, within Kunming City and Jinning County. He Bo Suo Site joined the national list in 2019 near Kunming City. He Bo Suo Site carries Stele Inscription heritage in Jinning County, Kunming City.
+He Bo Suo Site is a Warring-States site in Jinning County, Kunming City, Yunnan Province. He Bo Suo Site lies in Yunnan Province, within Kunming City and Jinning County. He Bo Suo Site joined the national list in 2019 near Kunming City. He Bo Suo Site carries Stele Inscription heritage in Jinning County, Kunming City.
 
 ## History
-He Bo Suo Site has Warring-States origins in Kunming City. He Bo Suo Site shaped the Jinning County landscape across the Warring-States era.
+He Bo Suo Site has Warring-States origins in Kunming City. He Bo Suo Site shaped the Jinning County landscape across the Warring-States era. Records for He Bo Suo Site place it in Jinning County, Kunming City.
 
 ## Architecture
 He Bo Suo Site shows Warring-States site features in Jinning County. Details of He Bo Suo Site show Stele Inscription work in Jinning County.

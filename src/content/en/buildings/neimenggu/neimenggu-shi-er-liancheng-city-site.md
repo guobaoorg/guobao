@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shi'er Liancheng City Site stands at 39.7875 N, 110.8739 E in Zhungeer Banner, Ordos City. Shi'er Liancheng City Site preserves Fortresses features in Zhungeer Banner. Shi'er Liancheng City Site joined the national list in 2006 near Ordos City. Shi'er Liancheng City Site and Ordos City heritage groups share Fortresses links.
+Shi'er Liancheng City Site belongs to the Sui-Tang site group of Zhungeer Banner. Shi'er Liancheng City Site preserves Fortresses features in Zhungeer Banner. Shi'er Liancheng City Site joined the national list in 2006 near Ordos City. Shi'er Liancheng City Site and Ordos City heritage groups share Fortresses links.
 
 ## History
 Archives in Ordos City link Shi'er Liancheng City Site to Zhungeer Banner. Shi'er Liancheng City Site shaped the Zhungeer Banner landscape across the Sui-Tang era. Shi'er Liancheng City Site carries Fortresses heritage in Zhungeer Banner, Ordos City.

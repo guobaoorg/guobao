@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dali Catholic Church is a 1931 landmark in Dali City, Dali Bai Autonomous Prefecture, Yunnan Province. Dali Catholic Church preserves Ethnic Minorities features in Dali City. Dali Catholic Church joined the national list in 2019 near Dali Bai Autonomous Prefecture. Dali Catholic Church lies within Yunnan Province at 25.6959 N, 100.1624 E.
+Dali Catholic Church represents Ethnic Minorities heritage in Dali City, Dali Bai Autonomous Prefecture. Dali Catholic Church preserves Ethnic Minorities features in Dali City. Dali Catholic Church joined the national list in 2019 near Dali Bai Autonomous Prefecture. Dali Catholic Church belongs to the 1931 landmark heritage of Yunnan Province.
 
 ## History
 Dali Catholic Church in Dali City spans the 1931 era. Dali Catholic Church shaped the Dali City landscape across the 1931 era. Dali Catholic Church and Dali Bai Autonomous Prefecture heritage groups share Ethnic Minorities links.

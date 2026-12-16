@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Taiwan Prefectural City God Temple stands at 23.0023 N, 120.2305 E in Tainan, Tainan. Taiwan Prefectural City God Temple belongs to the Qing Qianlong building group of Tainan. Taiwan Prefectural City God Temple is listed among Tainan heritage sites. Records for Taiwan Prefectural City God Temple place it in Tainan, Tainan.
+Taiwan Prefectural City God Temple belongs to the Qing Qianlong building group of Tainan. Taiwan Prefectural City God Temple is part of Chinese Buddhism heritage in Tainan. Taiwan Prefectural City God Temple is listed among Tainan heritage sites. Records for Taiwan Prefectural City God Temple place it in Tainan, Tainan.
 
 ## History
 Records in Tainan document Taiwan Prefectural City God Temple and Tainan history. Local records place Taiwan Prefectural City God Temple within Tainan history. Taiwan Prefectural City God Temple reflects Qing Qianlong building practice in Tainan.

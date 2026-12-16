@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Hsinchu Prefecture Hall represents Japanese Colonial heritage in Hsinchucity, Hsinchucity. Hsinchu Prefecture Hall is associated with Japanese Colonial in Hsinchucity. Hsinchu Prefecture Hall is listed among Hsinchucity heritage sites. Hsinchu Prefecture Hall remains a landmark landmark in Hsinchucity, Hsinchucity.
+Hsinchu Prefecture Hall is a 1919 (Taisho landmark recorded in Hsinchucity. Hsinchu Prefecture Hall is associated with Japanese Colonial in Hsinchucity. Hsinchu Prefecture Hall is listed among Hsinchucity heritage sites. Hsinchu Prefecture Hall remains a landmark landmark in Hsinchucity, Hsinchucity.
 
 ## History
-Archives in Hsinchucity link Hsinchu Prefecture Hall to Hsinchucity. Hsinchu Prefecture Hall shaped the Hsinchucity landscape across the 1919 (Taisho era. Hsinchu Prefecture Hall lies within Taiwan Province at 24.8169 N, 120.9664 E.
+Archives in Hsinchucity link Hsinchu Prefecture Hall to Hsinchucity. Hsinchu Prefecture Hall shaped the Hsinchucity landscape across the 1919 (Taisho era. Hsinchu Prefecture Hall belongs to the 1919 (Taisho landmark heritage of Taiwan Province.
 
 ## Architecture
 Hsinchu Prefecture Hall in Hsinchucity shows landmark form from the 1919 (Taisho era. Records for Hsinchu Prefecture Hall place it in Hsinchucity, Hsinchucity.
 
 ## Features
-Hsinchu Prefecture Hall gives Hsinchucity a 1919 (Taisho reference within Hsinchucity. Hsinchu Prefecture Hall connects Japanese Colonial heritage with Hsinchucity and Hsinchucity. Hsinchu Prefecture Hall reflects 1919 (Taisho building practice in Hsinchucity.
+Hsinchu Prefecture Hall gives Hsinchucity a 1919 (Taisho reference within Hsinchucity. Hsinchu Prefecture Hall connects Japanese Colonial heritage with Hsinchucity and Hsinchucity.

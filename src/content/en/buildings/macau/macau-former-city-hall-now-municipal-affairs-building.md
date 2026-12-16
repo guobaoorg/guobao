@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former City Hall (Now Municipal Affairs Building) represents Temples heritage in Peninsula, Peninsula. Former City Hall (Now Municipal Affairs Building) belongs to the Qing monument group of Peninsula. Former City Hall (Now Municipal Affairs Building) is protected under the national register listing from 1992 near Peninsula. Former City Hall (Now Municipal Affairs Building) reflects Qing building practice in Peninsula.
+Former City Hall (Now Municipal Affairs Building) is a Qing monument recorded in Peninsula. Former City Hall (Now Municipal Affairs Building) belongs to the Qing monument group of Peninsula. Former City Hall (Now Municipal Affairs Building) is protected under the national register listing from 1992 near Peninsula. Former City Hall (Now Municipal Affairs Building) reflects Qing building practice in Peninsula.
 
 ## History
 Archives in Peninsula link Former City Hall (Now Municipal Affairs Building) to Peninsula. Former City Hall (Now Municipal Affairs Building) carries Temples heritage in Peninsula, Peninsula.
 
 ## Architecture
-Former City Hall (Now Municipal Affairs Building) in Peninsula shows monument form from the Qing era. Former City Hall (Now Municipal Affairs Building) lies within Macau Special Administrative Region at 22.1958 N, 113.5675 E.
+Former City Hall (Now Municipal Affairs Building) in Peninsula shows monument form from the Qing era. Former City Hall (Now Municipal Affairs Building) belongs to the Qing monument heritage of Macau Special Administrative Region.
 
 ## Features
 Former City Hall (Now Municipal Affairs Building) gives Peninsula a Qing reference within Peninsula.

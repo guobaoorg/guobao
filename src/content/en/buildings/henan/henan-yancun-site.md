@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yancun Site represents Yangshao Culture heritage in Ruzhou City, Pingdingshan City. Yancun Site preserves Yangshao Culture features in Ruzhou City. Yancun Site joined the national list in 2019 near Pingdingshan City. Yancun Site and Pingdingshan City heritage groups share Yangshao Culture links.
+Yancun Site is a Neolithic site recorded in Pingdingshan City. Yancun Site preserves Yangshao Culture features in Ruzhou City. Yancun Site joined the national list in 2019 near Pingdingshan City. Yancun Site and Pingdingshan City heritage groups share Yangshao Culture links.
 
 ## History
 Yancun Site in Ruzhou City spans the Neolithic era. Yancun Site keeps Yangshao Culture traditions near Pingdingshan City. Records for Yancun Site place it in Ruzhou City, Pingdingshan City.

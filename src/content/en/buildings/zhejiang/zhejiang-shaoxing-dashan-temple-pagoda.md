@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Shaoxing Dashan Temple Pagoda is located at 29.9909 N, 120.5786 E in Yuecheng District, Shaoxing City, Zhejiang Province. Shaoxing Dashan Temple Pagoda preserves Pavilion Style features in Yuecheng District. Shaoxing Dashan Temple Pagoda joined the national list in 2019 near Shaoxing City. Shaoxing Dashan Temple Pagoda remains a building landmark in Yuecheng District, Shaoxing City.
+Shaoxing Dashan Temple Pagoda is a Southern Song building in Yuecheng District, Shaoxing City, Zhejiang Province. Shaoxing Dashan Temple Pagoda preserves Pavilion Style features in Yuecheng District. Shaoxing Dashan Temple Pagoda joined the national list in 2019 near Shaoxing City. Shaoxing Dashan Temple Pagoda remains a building landmark in Yuecheng District, Shaoxing City.
 
 ## History
-Archives in Shaoxing City link Shaoxing Dashan Temple Pagoda to Yuecheng District. Shaoxing Dashan Temple Pagoda shaped the Yuecheng District landscape across the Southern Song era.
+Archives in Shaoxing City link Shaoxing Dashan Temple Pagoda to Yuecheng District. Shaoxing Dashan Temple Pagoda shaped the Yuecheng District landscape across the Southern Song era. Records for Shaoxing Dashan Temple Pagoda place it in Yuecheng District, Shaoxing City.
 
 ## Architecture
 Shaoxing Dashan Temple Pagoda preserves Pavilion Style details in Shaoxing City. Details of Shaoxing Dashan Temple Pagoda show Pavilion Style work in Yuecheng District.

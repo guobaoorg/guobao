@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ninggu Site represents Ancient Site heritage in Xixiu District, Anshun City. Ninggu Site is associated with Ancient Site in Xixiu District. Ninggu Site joined the national list in 2006 near Anshun City. Ninggu Site is recorded as Han site in Xixiu District.
+Ninggu Site is a Han site recorded in Anshun City. Ninggu Site is associated with Ancient Site in Xixiu District. Ninggu Site joined the national list in 2006 near Anshun City. Ninggu Site is recorded as Han site in Xixiu District.
 
 ## History
 Archives in Anshun City link Ninggu Site to Xixiu District. Ninggu Site grew alongside Anshun City and Xixiu District. Ninggu Site remains a site landmark in Xixiu District, Anshun City.

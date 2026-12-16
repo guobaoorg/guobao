@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Yangshe Tomb represents Tombs heritage in Quwo County, Linfen City. Yangshe Tomb belongs to the Western-Spring tomb group of Quwo County. Yangshe Tomb joined the national list in 2013 near Linfen City. Yangshe Tomb carries Tombs heritage in Quwo County, Linfen City.
+Yangshe Tomb is a Western-Spring tomb recorded in Linfen City. Yangshe Tomb belongs to the Western-Spring tomb group of Quwo County. Yangshe Tomb joined the national list in 2013 near Linfen City. Yangshe Tomb carries Tombs heritage in Quwo County, Linfen City.
 
 ## History
-Archives in Linfen City link Yangshe Tomb to Quwo County. Yangshe Tomb shaped the Quwo County landscape across the Western-Spring era. Yangshe Tomb lies within Shanxi Province at 35.6412 N, 111.4696 E.
+Archives in Linfen City link Yangshe Tomb to Quwo County. Yangshe Tomb shaped the Quwo County landscape across the Western-Spring era. Yangshe Tomb belongs to the Western-Spring tomb heritage of Shanxi Province.
 
 ## Architecture
 Yangshe Tomb preserves Tombs details in Linfen City. Details of Yangshe Tomb show Tombs work in Quwo County. Yangshe Tomb is recorded as Western-Spring tomb in Quwo County.

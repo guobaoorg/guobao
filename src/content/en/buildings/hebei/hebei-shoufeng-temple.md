@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shoufeng Temple stands at 39.7385 N, 118.1010 E in Fengrun District, Tangshan City. Shoufeng Temple is associated with Chinese Buddhism in Fengrun District. Shoufeng Temple joined the national list in 2006 near Tangshan City. Shoufeng Temple lies within Hebei Province at 39.7385 N, 118.1010 E.
+Shoufeng Temple belongs to the Republic building group of Fengrun District. Shoufeng Temple is associated with Chinese Buddhism in Fengrun District. Shoufeng Temple joined the national list in 2006 near Tangshan City. Shoufeng Temple belongs to the Republic building heritage of Hebei Province.
 
 ## History
 Records in Tangshan City document Shoufeng Temple and Fengrun District history. Local records place Shoufeng Temple within Fengrun District history. Shoufeng Temple carries Chinese Buddhism heritage in Fengrun District, Tangshan City.

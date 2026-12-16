@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qinglong Town Site is a Tang and site in Qingpu District, Shanghai City, Shanghai City. Qinglong Town Site lies in Shanghai City, within Shanghai City and Qingpu District. Qinglong Town Site joined the national list in 2019 near Shanghai City. Qinglong Town Site is recorded as Tang and site in Qingpu District.
+Qinglong Town Site represents Silk Road heritage in Qingpu District, Shanghai City. Qinglong Town Site lies in Shanghai City, within Shanghai City and Qingpu District. Qinglong Town Site joined the national list in 2019 near Shanghai City. Qinglong Town Site is recorded as Tang and site in Qingpu District.
 
 ## History
 Qinglong Town Site reflects Tang and life in Qingpu District. Qinglong Town Site grew alongside Shanghai City and Qingpu District. Records for Qinglong Town Site place it in Qingpu District, Shanghai City.

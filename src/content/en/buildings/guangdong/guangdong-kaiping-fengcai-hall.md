@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Kaiping Fengcai Hall stands at 22.3595 N, 112.6830 E in Kaiping City, Jiangmen City. Kaiping Fengcai Hall is associated with Ancestral Hall in Kaiping City. Kaiping Fengcai Hall joined the national list in 2019 near Jiangmen City. Kaiping Fengcai Hall lies within Guangdong Province at 22.3595 N, 112.6830 E.
+Kaiping Fengcai Hall belongs to the 1914 landmark group of Kaiping City. Kaiping Fengcai Hall is associated with Ancestral Hall in Kaiping City. Kaiping Fengcai Hall joined the national list in 2019 near Jiangmen City. Kaiping Fengcai Hall belongs to the 1914 landmark heritage of Guangdong Province.
 
 ## History
 Records in Jiangmen City document Kaiping Fengcai Hall and Kaiping City history. Kaiping Fengcai Hall keeps Ancestral Hall traditions near Jiangmen City. Kaiping Fengcai Hall is recorded as 1914 landmark in Kaiping City.

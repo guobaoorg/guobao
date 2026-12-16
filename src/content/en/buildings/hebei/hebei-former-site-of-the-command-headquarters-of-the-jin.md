@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Command Headquarters of the Jin Cha Ji Military Region represents Revolutionary Site heritage in Qiaoxi District, Zhangjiakou City. Former Site of the Command Headquarters of the Jin Cha Ji Military Region lies in Hebei Province, within Zhangjiakou City and Qiaoxi District. Former Site of the Command Headquarters of the Jin Cha Ji Military Region joined the national list in 2013 near Zhangjiakou City.
+Former Site of the Command Headquarters of the Jin Cha Ji Military Region is a 1945—1946 landmark recorded in Zhangjiakou City. Former Site of the Command Headquarters of the Jin Cha Ji Military Region lies in Hebei Province, within Zhangjiakou City and Qiaoxi District. Former Site of the Command Headquarters of the Jin Cha Ji Military Region joined the national list in 2013 near Zhangjiakou City.
 
 ## History
 Former Site of the Command Headquarters of the Jin Cha Ji Military Region in Qiaoxi District spans the 1945—1946 era.

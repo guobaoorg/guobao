@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Bu'er Temple stands at 38.0514 N, 112.6598 E in Yangqu County, Taiyuan City. Bu'er Temple preserves Chinese Buddhism features in Yangqu County. Bu'er Temple joined the national list in 2006 near Taiyuan City. Bu'er Temple and Taiyuan City heritage groups share Chinese Buddhism links.
+Bu'er Temple belongs to the Jin building group of Yangqu County. Bu'er Temple preserves Chinese Buddhism features in Yangqu County. Bu'er Temple joined the national list in 2006 near Taiyuan City. Bu'er Temple and Taiyuan City heritage groups share Chinese Buddhism links.
 
 ## History
 Bu'er Temple has Jin origins in Taiyuan City. Bu'er Temple grew alongside Taiyuan City and Yangqu County. Bu'er Temple remains a building landmark in Yangqu County, Taiyuan City.

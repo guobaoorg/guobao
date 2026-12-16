@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qi Baishi's Former Residence is located at 27.4772 N, 112.8881 E in Xiangtan County, Xiangtan City, Hunan Province. Qi Baishi's Former Residence is part of Celebrity Former heritage in Xiangtan City. Qi Baishi's Former Residence joined the national list in 2006 near Xiangtan City. Qi Baishi's Former Residence and Xiangtan City heritage groups share Celebrity Former links.
+Qi Baishi's Former Residence is a Qing landmark in Xiangtan County, Xiangtan City, Hunan Province. Qi Baishi's Former Residence is part of Celebrity Former heritage in Xiangtan City. Qi Baishi's Former Residence joined the national list in 2006 near Xiangtan City. Qi Baishi's Former Residence and Xiangtan City heritage groups share Celebrity Former links.
 
 ## History
 Qi Baishi's Former Residence in Xiangtan County spans the Qing era. Local records place Qi Baishi's Former Residence within Xiangtan County history.

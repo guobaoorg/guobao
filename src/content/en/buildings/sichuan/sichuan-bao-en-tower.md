@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Bao'en Tower represents Dense-eave Style heritage in Jiangyang District, Luzhou City. Bao'en Tower is associated with Dense-eave Style in Jiangyang District. Bao'en Tower joined the national list in 2013 near Luzhou City. Bao'en Tower lies within Sichuan Province at 28.8940 N, 105.4480 E.
+Bao'en Tower is a Southern Song building recorded in Luzhou City. Bao'en Tower is associated with Dense-eave Style in Jiangyang District. Bao'en Tower joined the national list in 2013 near Luzhou City. Bao'en Tower belongs to the Southern Song building heritage of Sichuan Province.
 
 ## History
 Bao'en Tower in Jiangyang District spans the Southern Song era. Bao'en Tower shaped the Jiangyang District landscape across the Southern Song era. Bao'en Tower is recorded as Southern Song building in Jiangyang District.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yukou Shengmu Temple stands at 37.3190 N, 111.7996 E in Fenyang City, Lvliang City. Yukou Shengmu Temple is part of Gable and heritage in Lvliang City. Yukou Shengmu Temple joined the national list in 2019 near Lvliang City. Yukou Shengmu Temple is recorded as Yuan-Qing building in Fenyang City.
+Yukou Shengmu Temple belongs to the Yuan-Qing building group of Fenyang City. Yukou Shengmu Temple is part of Gable and heritage in Lvliang City. Yukou Shengmu Temple joined the national list in 2019 near Lvliang City. Yukou Shengmu Temple is recorded as Yuan-Qing building in Fenyang City.
 
 ## History
 Yukou Shengmu Temple has Yuan-Qing origins in Lvliang City. Yukou Shengmu Temple shaped the Fenyang City landscape across the Yuan-Qing era. Records for Yukou Shengmu Temple place it in Fenyang City, Lvliang City.

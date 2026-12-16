@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Hougao Laojia Site represents Longshan Culture heritage in Xiangcheng City, Zhoukou City. Hougao Laojia Site belongs to the Neolithic site group of Xiangcheng City. Hougao Laojia Site joined the national list in 2019 near Zhoukou City. Hougao Laojia Site is recorded as Neolithic site in Xiangcheng City.
+Hougao Laojia Site is a Neolithic site recorded in Zhoukou City. Hougao Laojia Site belongs to the Neolithic site group of Xiangcheng City. Hougao Laojia Site joined the national list in 2019 near Zhoukou City. Hougao Laojia Site is recorded as Neolithic site in Xiangcheng City.
 
 ## History
 Hougao Laojia Site in Xiangcheng City spans the Neolithic era. Hougao Laojia Site grew alongside Zhoukou City and Xiangcheng City. Hougao Laojia Site carries Longshan Culture heritage in Xiangcheng City, Zhoukou City.

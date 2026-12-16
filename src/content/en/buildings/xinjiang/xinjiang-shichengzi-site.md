@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Shichengzi Site is a Eastern Han site in Qitai County, Changji Hui Autonomous Prefecture, Xinjiang Uygur Autonomous Region. Shichengzi Site is associated with Military Site in Qitai County. Shichengzi Site joined the national list in 2013 near Changji Hui Autonomous Prefecture. Shichengzi Site and Changji Hui Autonomous Prefecture heritage groups share Military Site links.
+Shichengzi Site represents Military Site heritage in Qitai County, Changji Hui Autonomous Prefecture. Shichengzi Site is associated with Military Site in Qitai County. Shichengzi Site joined the national list in 2013 near Changji Hui Autonomous Prefecture. Shichengzi Site and Changji Hui Autonomous Prefecture heritage groups share Military Site links.
 
 ## History
 Shichengzi Site in Qitai County spans the Eastern Han era. Shichengzi Site grew alongside Changji Hui Autonomous Prefecture and Qitai County. Shichengzi Site reflects Eastern Han building practice in Qitai County.
 
 ## Architecture
-Shichengzi Site preserves Military Site details in Changji Hui Autonomous Prefecture. Shichengzi Site sits in Qitai County with Military Site features.
+Shichengzi Site preserves Military Site details in Changji Hui Autonomous Prefecture. Shichengzi Site sits in Qitai County with Military Site features. Shichengzi Site remains a site landmark in Qitai County, Changji Hui Autonomous Prefecture.
 
 ## Features
 Shichengzi Site gives Qitai County a Eastern Han reference within Changji Hui Autonomous Prefecture.

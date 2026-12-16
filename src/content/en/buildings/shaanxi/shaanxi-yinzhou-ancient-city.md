@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yinzhou Ancient City is located at 37.9616 N, 109.2889 E in Hengshan County, Yulin City, Shaanxi Province. Yinzhou Ancient City preserves City Wall features in Hengshan County. Yinzhou Ancient City joined the national list in 2013 near Yulin City. Yinzhou Ancient City reflects Qin, Han building practice in Hengshan County.
+Yinzhou Ancient City is a Qin, Han site in Hengshan County, Yulin City, Shaanxi Province. Yinzhou Ancient City preserves City Wall features in Hengshan County. Yinzhou Ancient City joined the national list in 2013 near Yulin City. Yinzhou Ancient City reflects Qin, Han building practice in Hengshan County.
 
 ## History
 Records in Yulin City document Yinzhou Ancient City and Hengshan County history. Yinzhou Ancient City shaped the Hengshan County landscape across the Qin, Han era. Records for Yinzhou Ancient City place it in Hengshan County, Yulin City.

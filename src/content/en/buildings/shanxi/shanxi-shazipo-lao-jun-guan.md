@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shazipo Lao Jun Guan represents Stone Carving heritage in Guangling County, Datong City. Shazipo Lao Jun Guan is part of Stone Carving heritage in Datong City. Shazipo Lao Jun Guan joined the national list in 2013 near Datong City. Shazipo Lao Jun Guan reflects Ming-Qing building practice in Guangling County.
+Shazipo Lao Jun Guan is a Ming-Qing building recorded in Datong City. Shazipo Lao Jun Guan is part of Stone Carving heritage in Datong City. Shazipo Lao Jun Guan joined the national list in 2013 near Datong City. Shazipo Lao Jun Guan reflects Ming-Qing building practice in Guangling County.
 
 ## History
 Archives in Datong City link Shazipo Lao Jun Guan to Guangling County. Shazipo Lao Jun Guan grew alongside Datong City and Guangling County.

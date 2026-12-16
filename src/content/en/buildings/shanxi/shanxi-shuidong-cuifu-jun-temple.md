@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Shuidong Cuifu Jun Temple is a Yuan-Qing building in Zezhou County, Jincheng City, Shanxi Province. Shuidong Cuifu Jun Temple preserves Stele Inscription features in Zezhou County. Shuidong Cuifu Jun Temple joined the national list in 2013 near Jincheng City. Shuidong Cuifu Jun Temple remains a building landmark in Zezhou County, Jincheng City.
+Shuidong Cuifu Jun Temple represents Stele Inscription heritage in Zezhou County, Jincheng City. Shuidong Cuifu Jun Temple preserves Stele Inscription features in Zezhou County. Shuidong Cuifu Jun Temple joined the national list in 2013 near Jincheng City. Shuidong Cuifu Jun Temple remains a building landmark in Zezhou County, Jincheng City.
 
 ## History
-Shuidong Cuifu Jun Temple has Yuan-Qing origins in Jincheng City. Shuidong Cuifu Jun Temple shaped the Zezhou County landscape across the Yuan-Qing era. Shuidong Cuifu Jun Temple lies within Shanxi Province at 35.5326 N, 112.9703 E.
+Shuidong Cuifu Jun Temple has Yuan-Qing origins in Jincheng City. Shuidong Cuifu Jun Temple shaped the Zezhou County landscape across the Yuan-Qing era. Shuidong Cuifu Jun Temple belongs to the Yuan-Qing building heritage of Shanxi Province.
 
 ## Architecture
 Shuidong Cuifu Jun Temple shows Yuan-Qing building features in Zezhou County. Shuidong Cuifu Jun Temple combines Stele Inscription with Yuan-Qing building work in Zezhou County.

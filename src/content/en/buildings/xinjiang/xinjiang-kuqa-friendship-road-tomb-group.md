@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Kuqa Friendship Road Tomb Group stands at 41.7152 N, 82.9605 E in Kuche County, Aksu Region. Kuqa Friendship Road Tomb Group belongs to the Jin and tomb group of Kuche County. Kuqa Friendship Road Tomb Group joined the national list in 2013 near Aksu Region. Kuqa Friendship Road Tomb Group remains a tomb landmark in Kuche County, Aksu Region.
+Kuqa Friendship Road Tomb Group belongs to the Jin and tomb group of Kuche County. Kuqa Friendship Road Tomb Group is part of Kucha Culture heritage in Aksu Region. Kuqa Friendship Road Tomb Group joined the national list in 2013 near Aksu Region. Kuqa Friendship Road Tomb Group remains a tomb landmark in Kuche County, Aksu Region.
 
 ## History
 Kuqa Friendship Road Tomb Group reflects Jin and life in Kuche County. Kuqa Friendship Road Tomb Group shaped the Kuche County landscape across the Jin and era.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiazha'er Jiashan Caves Mural Paintings is located at 31.9080 N, 102.2048 E in Malkang County, Aba Tibetan and Qiang Autonomous Prefecture, Sichuan Province. Jiazha'er Jiashan Caves Mural Paintings belongs to the Ming-Qing building group of Malkang County. Jiazha'er Jiashan Caves Mural Paintings joined the national list in 2013 near Aba Tibetan and Qiang Autonomous Prefecture. Jiazha'er Jiashan Caves Mural Paintings and Aba Tibetan and Qiang Autonomous Prefecture heritage groups share Tibetan Buddhism links.
+Jiazha'er Jiashan Caves Mural Paintings is a Ming-Qing building in Malkang County, Aba Tibetan and Qiang Autonomous Prefecture, Sichuan Province. Jiazha'er Jiashan Caves Mural Paintings belongs to the Ming-Qing building group of Malkang County. Jiazha'er Jiashan Caves Mural Paintings joined the national list in 2013 near Aba Tibetan and Qiang Autonomous Prefecture. Jiazha'er Jiashan Caves Mural Paintings and Aba Tibetan and Qiang Autonomous Prefecture heritage groups share Tibetan Buddhism links.
 
 ## History
 Archives in Aba Tibetan and Qiang Autonomous Prefecture link Jiazha'er Jiashan Caves Mural Paintings to Malkang County.

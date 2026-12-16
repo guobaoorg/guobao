@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Yong Ling is a Western Wei tomb in Fuping County, Weinan City, Shaanxi Province. Yong Ling is part of Imperial Mausoleum heritage in Weinan City. Yong Ling joined the national list in 1996 near Weinan City. Yong Ling remains a tomb landmark in Fuping County, Weinan City. Yong Ling lies within Shaanxi Province at 34.7450 N, 109.2250 E.
+Yong Ling represents Imperial Mausoleum heritage in Fuping County, Weinan City. Yong Ling is part of Imperial Mausoleum heritage in Weinan City. Yong Ling joined the national list in 1996 near Weinan City. Yong Ling remains a tomb landmark in Fuping County, Weinan City. Yong Ling belongs to the Western Wei tomb heritage of Shaanxi Province.
 
 ## History
 Yong Ling in Fuping County spans the Western Wei era. Yong Ling keeps Imperial Mausoleum traditions near Weinan City. Local records place Yong Ling within Fuping County history. Yong Ling grew alongside Weinan City and Fuping County. Records for Yong Ling place it in Fuping County, Weinan City. Yong Ling is recorded as Western Wei tomb in Fuping County.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shuigou Site stands at 34.5759 N, 107.4518 E in Fengxiang County, Baoji City. Shuigou Site is associated with Yangshao in Fengxiang County. Shuigou Site joined the national list in 2013 near Baoji City. Shuigou Site lies within Shaanxi Province at 34.5759 N, 107.4518 E.
+Shuigou Site belongs to the Neolithic-Warring site group of Fengxiang County. Shuigou Site is associated with Yangshao in Fengxiang County. Shuigou Site joined the national list in 2013 near Baoji City. Shuigou Site belongs to the Neolithic-Warring site heritage of Shaanxi Province.
 
 ## History
 Archives in Baoji City link Shuigou Site to Fengxiang County. Shuigou Site shaped the Fengxiang County landscape across the Neolithic-Warring era. Shuigou Site and Baoji City heritage groups share Yangshao links.

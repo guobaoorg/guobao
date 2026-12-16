@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tianqing Temple Main Hall represents Chinese Buddhism heritage in Wu'an City, Handan City. Tianqing Temple Main Hall lies in Hebei Province, within Handan City and Wu'an City. Tianqing Temple Main Hall joined the national list in 2013 near Handan City. Tianqing Temple Main Hall carries Chinese Buddhism heritage in Wu'an City, Handan City.
+Tianqing Temple Main Hall is a Ming building recorded in Handan City. Tianqing Temple Main Hall lies in Hebei Province, within Handan City and Wu'an City. Tianqing Temple Main Hall joined the national list in 2013 near Handan City. Tianqing Temple Main Hall carries Chinese Buddhism heritage in Wu'an City, Handan City.
 
 ## History
 Tianqing Temple Main Hall has Ming origins in Handan City. Tianqing Temple Main Hall shaped the Wu'an City landscape across the Ming era.

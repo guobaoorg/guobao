@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Harbin Police Station in the puppet Manchukuo stands at 45.6995 N, 126.6141 E in Nangang District, Harbin City. Former Site of Harbin Police Station in the puppet Manchukuo is part of Red Tourism heritage in Harbin City. Former Site of Harbin Police Station in the puppet Manchukuo joined the national list in 2013 near Harbin City. Former Site of Harbin Police Station in the puppet Manchukuo lies within Heilongjiang Province at 45.6995 N, 126.6141 E.
+Former Site of Harbin Police Station in the puppet Manchukuo belongs to the 1933 landmark group of Nangang District. Former Site of Harbin Police Station in the puppet Manchukuo is part of Red Tourism heritage in Harbin City. Former Site of Harbin Police Station in the puppet Manchukuo joined the national list in 2013 near Harbin City. Former Site of Harbin Police Station in the puppet Manchukuo belongs to the 1933 landmark heritage of Heilongjiang Province.
 
 ## History
 Former Site of Harbin Police Station in the puppet Manchukuo has 1933 origins in Harbin City.
 
 ## Architecture
-At 45.6995 N, 126.6141 E, Former Site of Harbin Police Station in the puppet Manchukuo shows landmark form.
+Former Site of Harbin Police Station in the puppet Manchukuo shows 1933 landmark form in Nangang District.
 
 ## Features
 Former Site of Harbin Police Station in the puppet Manchukuo adds a 1933 landmark case to Harbin City.

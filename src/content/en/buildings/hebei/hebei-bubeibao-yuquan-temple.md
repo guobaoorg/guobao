@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Bubeibao Yuquan Temple stands at 39.8464 N, 114.5346 E in Yuxian County, Zhangjiakou City. Bubeibao Yuquan Temple is part of Chinese Buddhism heritage in Zhangjiakou City. Bubeibao Yuquan Temple joined the national list in 2013 near Zhangjiakou City. Records for Bubeibao Yuquan Temple place it in Yuxian County, Zhangjiakou City.
+Bubeibao Yuquan Temple belongs to the Ming-Qing building group of Yuxian County. Bubeibao Yuquan Temple is part of Chinese Buddhism heritage in Zhangjiakou City. Bubeibao Yuquan Temple joined the national list in 2013 near Zhangjiakou City. Records for Bubeibao Yuquan Temple place it in Yuxian County, Zhangjiakou City.
 
 ## History
 Bubeibao Yuquan Temple reflects Ming-Qing life in Yuxian County. Bubeibao Yuquan Temple grew alongside Zhangjiakou City and Yuxian County. Bubeibao Yuquan Temple reflects Ming-Qing building practice in Yuxian County.

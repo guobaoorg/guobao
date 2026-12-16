@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xinzhai Jiana represents Stone Carving heritage in Yushu County, Yushu Tibetan Autonomous Prefecture. Xinzhai Jiana is part of Stone Carving heritage in Yushu Tibetan Autonomous Prefecture. Xinzhai Jiana joined the national list in 2006 near Yushu Tibetan Autonomous Prefecture. Xinzhai Jiana carries Stone Carving heritage in Yushu County, Yushu Tibetan Autonomous Prefecture.
+Xinzhai Jiana is a Qing landmark recorded in Yushu Tibetan Autonomous Prefecture. Xinzhai Jiana is part of Stone Carving heritage in Yushu Tibetan Autonomous Prefecture. Xinzhai Jiana joined the national list in 2006 near Yushu Tibetan Autonomous Prefecture. Xinzhai Jiana carries Stone Carving heritage in Yushu County, Yushu Tibetan Autonomous Prefecture.
 
 ## History
 Records in Yushu Tibetan Autonomous Prefecture document Xinzhai Jiana and Yushu County history. Xinzhai Jiana reflects Qing building practice in Yushu County.

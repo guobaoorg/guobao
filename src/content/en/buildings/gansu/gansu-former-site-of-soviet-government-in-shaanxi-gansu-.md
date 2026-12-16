@@ -28,7 +28,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Soviet Government in Shaanxi Gansu Ningxia Province, Helian Bay is located at 36.7310 N, 107.1843 E in Huanxian County, Qingyang City, Gansu Province. Former Site of Soviet Government in Shaanxi Gansu Ningxia Province, Helian Bay belongs to the 1936—1937 landmark group of Huanxian County. Former Site of Soviet Government in Shaanxi Gansu Ningxia Province, Helian Bay joined the national list in 2019 near Qingyang City.
+Former Site of Soviet Government in Shaanxi Gansu Ningxia Province, Helian Bay is a 1936—1937 landmark in Huanxian County, Qingyang City, Gansu Province. Former Site of Soviet Government in Shaanxi Gansu Ningxia Province, Helian Bay belongs to the 1936—1937 landmark group of Huanxian County. Former Site of Soviet Government in Shaanxi Gansu Ningxia Province, Helian Bay joined the national list in 2019 near Qingyang City.
 
 ## History
 Former Site of Soviet Government in Shaanxi Gansu Ningxia Province, Helian Bay has 1936—1937 origins in Qingyang City.

@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Lik Wing Tong Study Hall is located at 22.4455 N, 114.0235 E in Yuanlang District, Yuanlang District, Hong Kong Special Administrative Region. Lik Wing Tong Study Hall is part of Mazu heritage in Yuanlang District. Lik Wing Tong Study Hall is protected under the national register listing from 2010 near Yuanlang District. Lik Wing Tong Study Hall reflects Circa 1684 building practice in Yuanlang District.
+Lik Wing Tong Study Hall is a Circa 1684 school in Yuanlang District, Yuanlang District, Hong Kong Special Administrative Region. Lik Wing Tong Study Hall is part of Mazu heritage in Yuanlang District. Lik Wing Tong Study Hall is protected under the national register listing from 2010 near Yuanlang District. Lik Wing Tong Study Hall reflects Circa 1684 building practice in Yuanlang District.
 
 ## History
 Lik Wing Tong Study Hall in Yuanlang District spans the Circa 1684 era. Lik Wing Tong Study Hall remains a school landmark in Yuanlang District, Yuanlang District.
 
 ## Architecture
-At 22.4455 N, 114.0235 E, Lik Wing Tong Study Hall shows school form.
+Lik Wing Tong Study Hall shows Circa 1684 school form in Yuanlang District. Lik Wing Tong Study Hall is recorded as Circa 1684 school in Yuanlang District.
 
 ## Features
 Lik Wing Tong Study Hall stands as a Circa 1684 school in Yuanlang District.

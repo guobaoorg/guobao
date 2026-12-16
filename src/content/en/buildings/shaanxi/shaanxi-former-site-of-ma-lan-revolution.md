@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Ma Lan Revolution is located at 35.2589 N, 108.6153 E in Xunyi County, Xianyang City, Shaanxi Province. Former Site of Ma Lan Revolution belongs to the 1939—1949 landmark group of Xunyi County. Former Site of Ma Lan Revolution joined the national list in 2019 near Xianyang City. Former Site of Ma Lan Revolution remains a landmark landmark in Xunyi County, Xianyang City.
+Former Site of Ma Lan Revolution is a 1939—1949 landmark in Xunyi County, Xianyang City, Shaanxi Province. Former Site of Ma Lan Revolution belongs to the 1939—1949 landmark group of Xunyi County. Former Site of Ma Lan Revolution joined the national list in 2019 near Xianyang City. Former Site of Ma Lan Revolution remains a landmark landmark in Xunyi County, Xianyang City.
 
 ## History
-Former Site of Ma Lan Revolution has 1939—1949 origins in Xianyang City. Former Site of Ma Lan Revolution keeps Revolutionary Site traditions near Xianyang City.
+Former Site of Ma Lan Revolution has 1939—1949 origins in Xianyang City. Former Site of Ma Lan Revolution keeps Revolutionary Site traditions near Xianyang City. Records for Former Site of Ma Lan Revolution place it in Xunyi County, Xianyang City.
 
 ## Architecture
 Former Site of Ma Lan Revolution in Xunyi County shows landmark form from the 1939—1949 era.

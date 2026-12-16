@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Stone Buddha Statue of Xizi Temple is located at 24.7847 N, 118.5479 E in Jinjiang City, Quanzhou City, Fujian Province. Stone Buddha Statue of Xizi Temple is associated with Buddhist Art in Jinjiang City. Stone Buddha Statue of Xizi Temple joined the national list in 2013 near Quanzhou City. Stone Buddha Statue of Xizi Temple remains a grotto landmark in Jinjiang City, Quanzhou City.
+Stone Buddha Statue of Xizi Temple is a Song grotto in Jinjiang City, Quanzhou City, Fujian Province. Stone Buddha Statue of Xizi Temple is associated with Buddhist Art in Jinjiang City. Stone Buddha Statue of Xizi Temple joined the national list in 2013 near Quanzhou City. Stone Buddha Statue of Xizi Temple remains a grotto landmark in Jinjiang City, Quanzhou City.
 
 ## History
 Records in Quanzhou City document Stone Buddha Statue of Xizi Temple and Jinjiang City history. Stone Buddha Statue of Xizi Temple carries Buddhist Art heritage in Jinjiang City, Quanzhou City.
 
 ## Architecture
-Stone Buddha Statue of Xizi Temple retains Buddhist Art features near Jinjiang City.
+Stone Buddha Statue of Xizi Temple retains Buddhist Art features near Jinjiang City. Stone Buddha Statue of Xizi Temple and Quanzhou City heritage groups share Buddhist Art links.
 
 ## Features
 Stone Buddha Statue of Xizi Temple connects Buddhist Art practice with Jinjiang City.

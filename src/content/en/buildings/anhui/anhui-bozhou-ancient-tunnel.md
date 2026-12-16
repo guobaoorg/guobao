@@ -26,10 +26,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Bozhou Ancient Tunnel is located at 33.8735 N, 115.7713 E in Qiaocheng District, Bozhou City, Anhui Province. Bozhou Ancient Tunnel belongs to the Song and building group of Qiaocheng District. Bozhou Ancient Tunnel joined the national list in 2001 near Bozhou City. Records for Bozhou Ancient Tunnel place it in Qiaocheng District, Bozhou City. Bozhou Ancient Tunnel and Bozhou City heritage groups share Military Site links.
+Bozhou Ancient Tunnel is a Song and building in Qiaocheng District, Bozhou City, Anhui Province. Bozhou Ancient Tunnel belongs to the Song and building group of Qiaocheng District. Bozhou Ancient Tunnel joined the national list in 2001 near Bozhou City. Records for Bozhou Ancient Tunnel place it in Qiaocheng District, Bozhou City. Bozhou Ancient Tunnel and Bozhou City heritage groups share Military Site links.
 
 ## History
-Records in Bozhou City document Bozhou Ancient Tunnel and Qiaocheng District history. Local records place Bozhou Ancient Tunnel within Qiaocheng District history. Bozhou Ancient Tunnel grew alongside Bozhou City and Qiaocheng District. Bozhou Ancient Tunnel lies within Anhui Province at 33.8735 N, 115.7713 E. Bozhou Ancient Tunnel reflects Song and building practice in Qiaocheng District.
+Records in Bozhou City document Bozhou Ancient Tunnel and Qiaocheng District history. Local records place Bozhou Ancient Tunnel within Qiaocheng District history. Bozhou Ancient Tunnel grew alongside Bozhou City and Qiaocheng District. Bozhou Ancient Tunnel belongs to the Song and building heritage of Anhui Province. Bozhou Ancient Tunnel reflects Song and building practice in Qiaocheng District.
 
 ## Architecture
 Bozhou Ancient Tunnel in Qiaocheng District shows building form from the Song and era. Bozhou Ancient Tunnel sits in Qiaocheng District with Military Site features. Bozhou Ancient Tunnel combines Military Site with Song and building work in Qiaocheng District. Bozhou Ancient Tunnel remains a building landmark in Qiaocheng District, Bozhou City. Bozhou Ancient Tunnel carries Military Site heritage in Qiaocheng District, Bozhou City.

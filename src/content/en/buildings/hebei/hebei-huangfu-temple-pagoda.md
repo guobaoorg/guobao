@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Huangfu Temple Pagoda is a Jin-Ming building in Laishui County, Baoding City, Hebei Province. Huangfu Temple Pagoda is part of Dense-eave Style heritage in Baoding City. Huangfu Temple Pagoda joined the national list in 2013 near Baoding City. Records for Huangfu Temple Pagoda place it in Laishui County, Baoding City.
+Huangfu Temple Pagoda represents Dense-eave Style heritage in Laishui County, Baoding City. Huangfu Temple Pagoda is part of Dense-eave Style heritage in Baoding City. Huangfu Temple Pagoda joined the national list in 2013 near Baoding City. Records for Huangfu Temple Pagoda place it in Laishui County, Baoding City.
 
 ## History
-Records in Baoding City document Huangfu Temple Pagoda and Laishui County history. Huangfu Temple Pagoda keeps Dense-eave Style traditions near Baoding City. Huangfu Temple Pagoda lies within Hebei Province at 39.3994 N, 115.7923 E.
+Records in Baoding City document Huangfu Temple Pagoda and Laishui County history. Huangfu Temple Pagoda keeps Dense-eave Style traditions near Baoding City. Huangfu Temple Pagoda belongs to the Jin-Ming building heritage of Hebei Province.
 
 ## Architecture
 Huangfu Temple Pagoda shows Jin-Ming building features in Laishui County. Huangfu Temple Pagoda combines Dense-eave Style with Jin-Ming building work in Laishui County.

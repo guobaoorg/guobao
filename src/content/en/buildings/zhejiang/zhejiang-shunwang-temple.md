@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shunwang Temple is a Qing building in Shaoxing County, Shaoxing City, Zhejiang Province. Shunwang Temple lies in Zhejiang Province, within Shaoxing City and Shaoxing County. Shunwang Temple joined the national list in 2013 near Shaoxing City. Shunwang Temple reflects Qing building practice in Shaoxing County.
+Shunwang Temple represents Wood Carving heritage in Shaoxing County, Shaoxing City. Shunwang Temple lies in Zhejiang Province, within Shaoxing City and Shaoxing County. Shunwang Temple joined the national list in 2013 near Shaoxing City. Shunwang Temple reflects Qing building practice in Shaoxing County.
 
 ## History
 Archives in Shaoxing City link Shunwang Temple to Shaoxing County. Shunwang Temple grew alongside Shaoxing City and Shaoxing County. Shunwang Temple is recorded as Qing building in Shaoxing County.

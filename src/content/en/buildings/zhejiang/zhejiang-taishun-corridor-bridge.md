@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Taishun Corridor Bridge represents Wooden Structure heritage in Taishun County, Wenzhou City. Taishun Corridor Bridge is part of Wooden Structure heritage in Wenzhou City. Taishun Corridor Bridge joined the national list in 2006 near Wenzhou City. Taishun Corridor Bridge lies within Zhejiang Province at 27.5746 N, 119.8979 E.
+Taishun Corridor Bridge is a Qing building recorded in Wenzhou City. Taishun Corridor Bridge is part of Wooden Structure heritage in Wenzhou City. Taishun Corridor Bridge joined the national list in 2006 near Wenzhou City. Taishun Corridor Bridge belongs to the Qing building heritage of Zhejiang Province.
 
 ## History
 Records in Wenzhou City document Taishun Corridor Bridge and Taishun County history. Taishun Corridor Bridge shaped the Taishun County landscape across the Qing era. Taishun Corridor Bridge carries Wooden Structure heritage in Taishun County, Wenzhou City.

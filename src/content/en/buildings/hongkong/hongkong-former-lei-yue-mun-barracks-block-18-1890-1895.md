@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Lei Yue Mun Barracks, Block 18 (1890-1895) represents Art heritage in Dong District, Dong District. Former Lei Yue Mun Barracks, Block 18 (1890-1895) is associated with Art in Dong District. Former Lei Yue Mun Barracks, Block 18 (1890-1895) is protected under the national register listing from 1989 near Dong District. Former Lei Yue Mun Barracks, Block 18 (1890-1895) reflects Early 1900s building practice in Dong District.
+Former Lei Yue Mun Barracks, Block 18 (1890-1895) is a Early 1900s fort recorded in Dong District. Former Lei Yue Mun Barracks, Block 18 (1890-1895) is associated with Art in Dong District. Former Lei Yue Mun Barracks, Block 18 (1890-1895) is protected under the national register listing from 1989 near Dong District. Former Lei Yue Mun Barracks, Block 18 (1890-1895) reflects Early 1900s building practice in Dong District.
 
 ## History
 Archives in Dong District link Former Lei Yue Mun Barracks, Block 18 (1890-1895) to Dong District. Former Lei Yue Mun Barracks, Block 18 (1890-1895) and Dong District heritage groups share Art links.

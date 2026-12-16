@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Puqing Temple Stone Pagoda is located at 30.3651 N, 119.7527 E in Lin'an City, Hangzhou City, Zhejiang Province. Puqing Temple Stone Pagoda lies in Zhejiang Province, within Hangzhou City and Lin'an City. Puqing Temple Stone Pagoda joined the national list in 2013 near Hangzhou City. Puqing Temple Stone Pagoda is recorded as Yuan building in Lin'an City.
+Puqing Temple Stone Pagoda is a Yuan building in Lin'an City, Hangzhou City, Zhejiang Province. Puqing Temple Stone Pagoda lies in Zhejiang Province, within Hangzhou City and Lin'an City. Puqing Temple Stone Pagoda joined the national list in 2013 near Hangzhou City. Puqing Temple Stone Pagoda is recorded as Yuan building in Lin'an City.
 
 ## History
 Puqing Temple Stone Pagoda reflects Yuan life in Lin'an City. Local records place Puqing Temple Stone Pagoda within Lin'an City history. Puqing Temple Stone Pagoda carries Chinese Buddhism heritage in Lin'an City, Hangzhou City.

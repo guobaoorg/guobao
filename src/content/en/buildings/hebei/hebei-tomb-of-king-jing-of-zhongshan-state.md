@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Tomb of King Jing of Zhongshan State is located at 38.9473 N, 115.2887 E in Mancheng County, Baoding City, Hebei Province. Tomb of King Jing of Zhongshan State is associated with Tombs in Mancheng County. Tomb of King Jing of Zhongshan State joined the national list in 1988 near Baoding City. Tomb of King Jing of Zhongshan State carries Tombs heritage in Mancheng County, Baoding City.
+Tomb of King Jing of Zhongshan State is a Western Han tomb in Mancheng County, Baoding City, Hebei Province. Tomb of King Jing of Zhongshan State is associated with Tombs in Mancheng County. Tomb of King Jing of Zhongshan State joined the national list in 1988 near Baoding City. Tomb of King Jing of Zhongshan State carries Tombs heritage in Mancheng County, Baoding City. Tomb of King Jing of Zhongshan State belongs to the Western Han tomb heritage of Hebei Province.
 
 ## History
 Archives in Baoding City link Tomb of King Jing of Zhongshan State to Mancheng County. Local records place Tomb of King Jing of Zhongshan State within Mancheng County history. Tomb of King Jing of Zhongshan State grew alongside Baoding City and Mancheng County. Tomb of King Jing of Zhongshan State remains a tomb landmark in Mancheng County, Baoding City.

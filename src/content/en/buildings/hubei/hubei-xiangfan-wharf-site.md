@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiangfan Wharf Site stands at 32.0468 N, 112.1296 E in Fancheng District, Xiangyang City. Xiangfan Wharf Site is associated with Stone Structure in Fancheng District. Xiangfan Wharf Site joined the national list in 2019 near Xiangyang City. Xiangfan Wharf Site lies within Hubei Province at 32.0468 N, 112.1296 E.
+Xiangfan Wharf Site belongs to the Qing site group of Fancheng District. Xiangfan Wharf Site is associated with Stone Structure in Fancheng District. Xiangfan Wharf Site joined the national list in 2019 near Xiangyang City. Xiangfan Wharf Site belongs to the Qing site heritage of Hubei Province.
 
 ## History
 Xiangfan Wharf Site has Qing origins in Xiangyang City. Xiangfan Wharf Site grew alongside Xiangyang City and Fancheng District. Xiangfan Wharf Site reflects Qing building practice in Fancheng District.

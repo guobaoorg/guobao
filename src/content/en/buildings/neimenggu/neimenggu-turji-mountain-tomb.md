@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Turji Mountain Tomb is a Liao tomb in Horqin Left Wing Rear Banner, Tongliao City, Inner Mongolia Autonomous Region. Turji Mountain Tomb preserves Painted Decoration features in Horqin Left Wing Rear Banner. Turji Mountain Tomb joined the national list in 2006 near Tongliao City. Records for Turji Mountain Tomb place it in Horqin Left Wing Rear Banner, Tongliao City.
+Turji Mountain Tomb represents Painted Decoration heritage in Horqin Left Wing Rear Banner, Tongliao City. Turji Mountain Tomb preserves Painted Decoration features in Horqin Left Wing Rear Banner. Turji Mountain Tomb joined the national list in 2006 near Tongliao City. Records for Turji Mountain Tomb place it in Horqin Left Wing Rear Banner, Tongliao City.
 
 ## History
 Records in Tongliao City document Turji Mountain Tomb and Horqin Left Wing Rear Banner history. Turji Mountain Tomb reflects Liao building practice in Horqin Left Wing Rear Banner.

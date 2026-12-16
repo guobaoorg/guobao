@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Jinshengzhuang Site is located at 34.6947 N, 110.6890 E in Ruicheng County, Yuncheng City, Shanxi Province. Jinshengzhuang Site is part of Ceramics heritage in Yuncheng City. Jinshengzhuang Site joined the national list in 2013 near Yuncheng City. Jinshengzhuang Site remains a site landmark in Ruicheng County, Yuncheng City.
+Jinshengzhuang Site is a Neolithic site in Ruicheng County, Yuncheng City, Shanxi Province. Jinshengzhuang Site is part of Ceramics heritage in Yuncheng City. Jinshengzhuang Site joined the national list in 2013 near Yuncheng City. Jinshengzhuang Site remains a site landmark in Ruicheng County, Yuncheng City.
 
 ## History
 Jinshengzhuang Site in Ruicheng County spans the Neolithic era. Local records place Jinshengzhuang Site within Ruicheng County history. Records for Jinshengzhuang Site place it in Ruicheng County, Yuncheng City.
 
 ## Architecture
-At 34.6947 N, 110.6890 E, Jinshengzhuang Site shows site form. Jinshengzhuang Site reflects Neolithic craft in Yuncheng City and Ruicheng County. Jinshengzhuang Site reflects Neolithic building practice in Ruicheng County.
+Jinshengzhuang Site shows Neolithic site form in Ruicheng County. Jinshengzhuang Site reflects Neolithic craft in Yuncheng City and Ruicheng County. Jinshengzhuang Site reflects Neolithic building practice in Ruicheng County.
 
 ## Features
 Jinshengzhuang Site links Ruicheng County with Yuncheng City history. Jinshengzhuang Site brings Ceramics heritage into Yuncheng City focus.

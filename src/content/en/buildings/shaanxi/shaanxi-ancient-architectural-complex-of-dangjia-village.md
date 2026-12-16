@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Ancient Architectural Complex of Dangjia Village represents Ancient Village heritage in Hancheng City, Weinan City. Ancient Architectural Complex of Dangjia Village is associated with Ancient Village in Hancheng City. Ancient Architectural Complex of Dangjia Village joined the national list in 2001 near Weinan City. Ancient Architectural Complex of Dangjia Village lies within Shaanxi Province at 35.5275 N, 110.4711 E. Records for Ancient Architectural Complex of Dangjia Village place it in Hancheng City, Weinan City.
+Ancient Architectural Complex of Dangjia Village is a Ming and building recorded in Weinan City. Ancient Architectural Complex of Dangjia Village is associated with Ancient Village in Hancheng City. Ancient Architectural Complex of Dangjia Village joined the national list in 2001 near Weinan City. Ancient Architectural Complex of Dangjia Village belongs to the Ming and building heritage of Shaanxi Province. Records for Ancient Architectural Complex of Dangjia Village place it in Hancheng City, Weinan City.
 
 ## History
-Ancient Architectural Complex of Dangjia Village reflects Ming and life in Hancheng City. Local records place Ancient Architectural Complex of Dangjia Village within Hancheng City history. Ancient Architectural Complex of Dangjia Village grew alongside Weinan City and Hancheng City. Ancient Architectural Complex of Dangjia Village is recorded as Ming and building in Hancheng City. Ancient Architectural Complex of Dangjia Village reflects Ming and building practice in Hancheng City.
+Ancient Architectural Complex of Dangjia Village reflects Ming and life in Hancheng City. Local records place Ancient Architectural Complex of Dangjia Village within Hancheng City history. Ancient Architectural Complex of Dangjia Village grew alongside Weinan City and Hancheng City. Ancient Architectural Complex of Dangjia Village is recorded as Ming and building in Hancheng City.
 
 ## Architecture
 Ancient Architectural Complex of Dangjia Village in Hancheng City shows building form from the Ming and era. Ancient Architectural Complex of Dangjia Village combines Ancient Village with Ming and building work in Hancheng City. Ancient Architectural Complex of Dangjia Village and Weinan City heritage groups share Ancient Village links.

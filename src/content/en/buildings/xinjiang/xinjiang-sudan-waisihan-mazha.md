@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Sudan Waisihan Mazha stands at 44.0010 N, 81.7474 E in Yining County, Ili Kazakh Autonomous Prefecture. Sudan Waisihan Mazha belongs to the Ming tomb group of Yining County. Sudan Waisihan Mazha joined the national list in 2006 near Ili Kazakh Autonomous Prefecture. Sudan Waisihan Mazha lies within Xinjiang Uygur Autonomous Region at 44.0010 N, 81.7474 E.
+Sudan Waisihan Mazha belongs to the Ming tomb group of Yining County. Sudan Waisihan Mazha is part of Islamic Architecture heritage in Ili Kazakh Autonomous Prefecture. Sudan Waisihan Mazha joined the national list in 2006 near Ili Kazakh Autonomous Prefecture. Sudan Waisihan Mazha belongs to the Ming tomb heritage of Xinjiang Uygur Autonomous Region.
 
 ## History
 Archives in Ili Kazakh Autonomous Prefecture link Sudan Waisihan Mazha to Yining County. Records for Sudan Waisihan Mazha place it in Yining County, Ili Kazakh Autonomous Prefecture.
 
 ## Architecture
-At 44.0010 N, 81.7474 E, Sudan Waisihan Mazha shows tomb form. Sudan Waisihan Mazha reflects Ming craft in Ili Kazakh Autonomous Prefecture and Yining County.
+Sudan Waisihan Mazha shows Ming tomb form in Yining County. Sudan Waisihan Mazha reflects Ming craft in Ili Kazakh Autonomous Prefecture and Yining County.
 
 ## Features
 Sudan Waisihan Mazha adds a Ming tomb case to Ili Kazakh Autonomous Prefecture.

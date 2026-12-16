@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wuliangye Old Cellar Site is located at 28.7714 N, 104.6273 E in Cuiping District, Yibin City, Sichuan Province. Wuliangye Old Cellar Site is associated with Industrial Heritage in Cuiping District. Wuliangye Old Cellar Site joined the national list in 2013 near Yibin City. Wuliangye Old Cellar Site and Yibin City heritage groups share Industrial Heritage links.
+Wuliangye Old Cellar Site is a Ming-Qing site in Cuiping District, Yibin City, Sichuan Province. Wuliangye Old Cellar Site is associated with Industrial Heritage in Cuiping District. Wuliangye Old Cellar Site joined the national list in 2013 near Yibin City. Wuliangye Old Cellar Site and Yibin City heritage groups share Industrial Heritage links.
 
 ## History
 Wuliangye Old Cellar Site in Cuiping District spans the Ming-Qing era. Local records place Wuliangye Old Cellar Site within Cuiping District history. Records for Wuliangye Old Cellar Site place it in Cuiping District, Yibin City.

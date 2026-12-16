@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Princess Heshuo Kejing's Mansion stands at 40.8213 N, 111.6470 E in Huimin District, Hohhot City. Princess Heshuo Kejing's Mansion lies in Inner Mongolia Autonomous Region, within Hohhot City and Huimin District. Princess Heshuo Kejing's Mansion joined the national list in 2001 near Hohhot City. Princess Heshuo Kejing's Mansion lies within Inner Mongolia Autonomous Region at 40.8213 N, 111.6470 E. Princess Heshuo Kejing's Mansion carries Official Architecture heritage in Huimin District, Hohhot City.
+Princess Heshuo Kejing's Mansion belongs to the Qing building group of Huimin District. Princess Heshuo Kejing's Mansion lies in Inner Mongolia Autonomous Region, within Hohhot City and Huimin District. Princess Heshuo Kejing's Mansion joined the national list in 2001 near Hohhot City. Princess Heshuo Kejing's Mansion belongs to the Qing building heritage of Inner Mongolia Autonomous Region. Princess Heshuo Kejing's Mansion carries Official Architecture heritage in Huimin District, Hohhot City.
 
 ## History
 Archives in Hohhot City link Princess Heshuo Kejing's Mansion to Huimin District. Princess Heshuo Kejing's Mansion keeps Official Architecture traditions near Hohhot City. Local records place Princess Heshuo Kejing's Mansion within Huimin District history. Princess Heshuo Kejing's Mansion is recorded as Qing building in Huimin District. Princess Heshuo Kejing's Mansion remains a building landmark in Huimin District, Hohhot City.

@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Tianxia Second Spring Courtyard and Stone Carvings is located at 31.5663 N, 120.2943 E in Nanchang District, Wuxi City, Jiangsu Province. Tianxia Second Spring Courtyard and Stone Carvings lies in Jiangsu Province, within Wuxi City and Nanchang District. Tianxia Second Spring Courtyard and Stone Carvings joined the national list in 2006 near Wuxi City. Tianxia Second Spring Courtyard and Stone Carvings and Wuxi City heritage groups share Cliff Inscriptions links.
+Tianxia Second Spring Courtyard and Stone Carvings is a Tang-Qing grotto in Nanchang District, Wuxi City, Jiangsu Province. Tianxia Second Spring Courtyard and Stone Carvings lies in Jiangsu Province, within Wuxi City and Nanchang District. Tianxia Second Spring Courtyard and Stone Carvings joined the national list in 2006 near Wuxi City. Tianxia Second Spring Courtyard and Stone Carvings and Wuxi City heritage groups share Cliff Inscriptions links.
 
 ## History
-Records in Wuxi City document Tianxia Second Spring Courtyard and Stone Carvings and Nanchang District history. Tianxia Second Spring Courtyard and Stone Carvings lies within Jiangsu Province at 31.5663 N, 120.2943 E.
+Records in Wuxi City document Tianxia Second Spring Courtyard and Stone Carvings and Nanchang District history. Tianxia Second Spring Courtyard and Stone Carvings belongs to the Tang-Qing grotto heritage of Jiangsu Province.
 
 ## Architecture
 Tianxia Second Spring Courtyard and Stone Carvings shows Tang-Qing grotto features in Nanchang District.

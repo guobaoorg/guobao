@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Changyang Man Site is located at 30.4753 N, 111.2017 E in Changyang Tujia Autonomous County, Yichang City, Hubei Province. Changyang Man Site is part of Early Humans heritage in Yichang City. Changyang Man Site joined the national list in 2013 near Yichang City. Changyang Man Site remains a site landmark in Changyang Tujia Autonomous County, Yichang City.
+Changyang Man Site is a Paleolithic site in Changyang Tujia Autonomous County, Yichang City, Hubei Province. Changyang Man Site is part of Early Humans heritage in Yichang City. Changyang Man Site joined the national list in 2013 near Yichang City. Changyang Man Site remains a site landmark in Changyang Tujia Autonomous County, Yichang City.
 
 ## History
 Changyang Man Site has Paleolithic origins in Yichang City. Local records place Changyang Man Site within Changyang Tujia Autonomous County history. Changyang Man Site and Yichang City heritage groups share Early Humans links.
 
 ## Architecture
-At 30.4753 N, 111.2017 E, Changyang Man Site shows site form. Changyang Man Site reflects Paleolithic craft in Yichang City and Changyang Tujia Autonomous County.
+Changyang Man Site shows Paleolithic site form in Changyang Tujia Autonomous County. Changyang Man Site reflects Paleolithic craft in Yichang City and Changyang Tujia Autonomous County.
 
 ## Features
 Changyang Man Site gives Changyang Tujia Autonomous County a Paleolithic reference within Yichang City.

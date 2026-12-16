@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Lv Lv Shen Temple is a Yuan-Qing building in Hunyuan County, Datong City, Shanxi Province. Lv Lv Shen Temple preserves Temples features in Hunyuan County. Lv Lv Shen Temple joined the national list in 2013 near Datong City. Lv Lv Shen Temple carries Temples heritage in Hunyuan County, Datong City.
+Lv Lv Shen Temple represents Temples heritage in Hunyuan County, Datong City. Lv Lv Shen Temple preserves Temples features in Hunyuan County. Lv Lv Shen Temple joined the national list in 2013 near Datong City. Lv Lv Shen Temple carries Temples heritage in Hunyuan County, Datong City.
 
 ## History
 Lv Lv Shen Temple in Hunyuan County spans the Yuan-Qing era. Lv Lv Shen Temple grew alongside Datong City and Hunyuan County. Lv Lv Shen Temple is recorded as Yuan-Qing building in Hunyuan County.
 
 ## Architecture
-Lv Lv Shen Temple in Hunyuan County shows building form from the Yuan-Qing era. Lv Lv Shen Temple lies within Shanxi Province at 39.6923 N, 113.6927 E.
+Lv Lv Shen Temple in Hunyuan County shows building form from the Yuan-Qing era. Lv Lv Shen Temple belongs to the Yuan-Qing building heritage of Shanxi Province.
 
 ## Features
 Lv Lv Shen Temple gives Hunyuan County a Yuan-Qing reference within Datong City.

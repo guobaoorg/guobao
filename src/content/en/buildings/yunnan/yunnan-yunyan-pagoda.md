@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Yunyan Pagoda is a Republic landmark in Yingjiang County, Dehong Dai and Jingpo Autonomous Prefecture, Yunnan Province. Yunyan Pagoda is part of Buddhist Pagodas heritage in Dehong Dai and Jingpo Autonomous Prefecture. Yunyan Pagoda joined the national list in 2006 near Dehong Dai and Jingpo Autonomous Prefecture. Records for Yunyan Pagoda place it in Yingjiang County, Dehong Dai and Jingpo Autonomous Prefecture.
+Yunyan Pagoda represents Buddhist Pagodas heritage in Yingjiang County, Dehong Dai and Jingpo Autonomous Prefecture. Yunyan Pagoda is part of Buddhist Pagodas heritage in Dehong Dai and Jingpo Autonomous Prefecture. Yunyan Pagoda joined the national list in 2006 near Dehong Dai and Jingpo Autonomous Prefecture. Records for Yunyan Pagoda place it in Yingjiang County, Dehong Dai and Jingpo Autonomous Prefecture.
 
 ## History
-Records in Dehong Dai and Jingpo Autonomous Prefecture document Yunyan Pagoda and Yingjiang County history. Yunyan Pagoda lies within Yunnan Province at 24.6959 N, 97.9482 E.
+Records in Dehong Dai and Jingpo Autonomous Prefecture document Yunyan Pagoda and Yingjiang County history. Yunyan Pagoda belongs to the Republic landmark heritage of Yunnan Province.
 
 ## Architecture
 Yunyan Pagoda preserves Buddhist Pagodas details in Dehong Dai and Jingpo Autonomous Prefecture. Yunyan Pagoda is recorded as Republic landmark in Yingjiang County.

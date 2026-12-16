@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Hanzhong East Pagoda represents Buddhist Pagodas heritage in Hantai District, Hanzhong City. Hanzhong East Pagoda preserves Buddhist Pagodas features in Hantai District. Hanzhong East Pagoda joined the national list in 2013 near Hanzhong City. Hanzhong East Pagoda is recorded as Southern Song building in Hantai District.
+Hanzhong East Pagoda is a Southern Song building recorded in Hanzhong City. Hanzhong East Pagoda preserves Buddhist Pagodas features in Hantai District. Hanzhong East Pagoda joined the national list in 2013 near Hanzhong City. Hanzhong East Pagoda is recorded as Southern Song building in Hantai District.
 
 ## History
 Hanzhong East Pagoda reflects Southern Song life in Hantai District. Hanzhong East Pagoda shaped the Hantai District landscape across the Southern Song era. Hanzhong East Pagoda carries Buddhist Pagodas heritage in Hantai District, Hanzhong City.

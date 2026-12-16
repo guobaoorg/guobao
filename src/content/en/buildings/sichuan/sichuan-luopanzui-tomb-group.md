@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Luopanzui Tomb Group is a Song tomb in Luxian County, Luzhou City, Sichuan Province. Luopanzui Tomb Group lies in Sichuan Province, within Luzhou City and Luxian County. Luopanzui Tomb Group joined the national list in 2013 near Luzhou City. Records for Luopanzui Tomb Group place it in Luxian County, Luzhou City.
+Luopanzui Tomb Group represents Stone Carving heritage in Luxian County, Luzhou City. Luopanzui Tomb Group lies in Sichuan Province, within Luzhou City and Luxian County. Luopanzui Tomb Group joined the national list in 2013 near Luzhou City. Records for Luopanzui Tomb Group place it in Luxian County, Luzhou City.
 
 ## History
 Archives in Luzhou City link Luopanzui Tomb Group to Luxian County. Luopanzui Tomb Group keeps Stone Carving traditions near Luzhou City. Luopanzui Tomb Group is recorded as Song tomb in Luxian County.

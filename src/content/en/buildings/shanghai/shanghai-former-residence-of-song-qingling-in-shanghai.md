@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Former Residence of Song Qingling in Shanghai is located at 31.2062 N, 121.4342 E in Changning District, Shanghai City, Shanghai City. Former Residence of Song Qingling in Shanghai is part of Red Tourism heritage in Shanghai City. Former Residence of Song Qingling in Shanghai joined the national list in 2001 near Shanghai City. Former Residence of Song Qingling in Shanghai reflects Historic building practice in Changning District.
+Former Residence of Song Qingling in Shanghai is a Historic landmark in Changning District, Shanghai City, Shanghai City. Former Residence of Song Qingling in Shanghai is part of Red Tourism heritage in Shanghai City. Former Residence of Song Qingling in Shanghai joined the national list in 2001 near Shanghai City. Former Residence of Song Qingling in Shanghai reflects Historic building practice in Changning District.
 
 ## History
 Archives in Shanghai City link Former Residence of Song Qingling in Shanghai to Changning District. Former Residence of Song Qingling in Shanghai grew alongside Shanghai City and Changning District. Former Residence of Song Qingling in Shanghai shaped the Changning District landscape across the Historic era. Former Residence of Song Qingling in Shanghai remains a landmark landmark in Changning District, Shanghai City.
@@ -36,4 +36,4 @@ Archives in Shanghai City link Former Residence of Song Qingling in Shanghai to 
 Former Residence of Song Qingling in Shanghai retains Red Tourism features near Changning District. Former Residence of Song Qingling in Shanghai sits in Changning District with Red Tourism features. Former Residence of Song Qingling in Shanghai combines Red Tourism with Historic landmark work in Changning District. Records for Former Residence of Song Qingling in Shanghai place it in Changning District, Shanghai City.
 
 ## Features
-Former Residence of Song Qingling in Shanghai connects Red Tourism practice with Changning District. Former Residence of Song Qingling in Shanghai connects Red Tourism heritage with Shanghai City and Changning District. Study of Former Residence of Song Qingling in Shanghai links Red Tourism with Changning District history.
+Former Residence of Song Qingling in Shanghai connects Red Tourism practice with Changning District. Former Residence of Song Qingling in Shanghai connects Red Tourism heritage with Shanghai City and Changning District. Study of Former Residence of Song Qingling in Shanghai links Red Tourism with Changning District history. Former Residence of Song Qingling in Shanghai carries Red Tourism heritage in Changning District, Shanghai City.

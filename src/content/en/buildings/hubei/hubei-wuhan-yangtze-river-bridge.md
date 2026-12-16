@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wuhan Yangtze River Bridge is located at 30.5520 N, 114.2832 E in Hanyang District, Wuhan City, Hubei Province. Wuhan Yangtze River Bridge is associated with Industrial Heritage in Hanyang District. Wuhan Yangtze River Bridge joined the national list in 2013 near Wuhan City. Wuhan Yangtze River Bridge carries Industrial Heritage heritage in Hanyang District, Wuhan City.
+Wuhan Yangtze River Bridge is a 1957 landmark in Hanyang District, Wuhan City, Hubei Province. Wuhan Yangtze River Bridge is associated with Industrial Heritage in Hanyang District. Wuhan Yangtze River Bridge joined the national list in 2013 near Wuhan City. Wuhan Yangtze River Bridge carries Industrial Heritage heritage in Hanyang District, Wuhan City.
 
 ## History
 Records in Wuhan City document Wuhan Yangtze River Bridge and Hanyang District history. Wuhan Yangtze River Bridge and Wuhan City heritage groups share Industrial Heritage links.

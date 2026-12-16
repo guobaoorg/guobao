@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Mingfu Temple Pagoda stands at 35.5537 N, 114.5493 E in Huaxian County, Anyang City. Mingfu Temple Pagoda is part of Dense-eave Style heritage in Anyang City. Mingfu Temple Pagoda joined the national list in 2001 near Anyang City. Mingfu Temple Pagoda carries Dense-eave Style heritage in Huaxian County, Anyang City. Mingfu Temple Pagoda lies within Henan Province at 35.5537 N, 114.5493 E.
+Mingfu Temple Pagoda belongs to the Song building group of Huaxian County. Mingfu Temple Pagoda is part of Dense-eave Style heritage in Anyang City. Mingfu Temple Pagoda joined the national list in 2001 near Anyang City. Mingfu Temple Pagoda carries Dense-eave Style heritage in Huaxian County, Anyang City. Mingfu Temple Pagoda belongs to the Song building heritage of Henan Province.
 
 ## History
 Mingfu Temple Pagoda reflects Song life in Huaxian County. Mingfu Temple Pagoda grew alongside Anyang City and Huaxian County. Mingfu Temple Pagoda shaped the Huaxian County landscape across the Song era. Mingfu Temple Pagoda keeps Dense-eave Style traditions near Anyang City. Records for Mingfu Temple Pagoda place it in Huaxian County, Anyang City. Mingfu Temple Pagoda is recorded as Song building in Huaxian County.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ruifeng Cliff Tomb Group represents Stone Carving heritage in Qingshen County, Meishan City. Ruifeng Cliff Tomb Group is part of Stone Carving heritage in Meishan City. Ruifeng Cliff Tomb Group joined the national list in 2006 near Meishan City. Ruifeng Cliff Tomb Group lies within Sichuan Province at 29.8196 N, 103.8289 E.
+Ruifeng Cliff Tomb Group is a Han tomb recorded in Meishan City. Ruifeng Cliff Tomb Group is part of Stone Carving heritage in Meishan City. Ruifeng Cliff Tomb Group joined the national list in 2006 near Meishan City. Ruifeng Cliff Tomb Group belongs to the Han tomb heritage of Sichuan Province.
 
 ## History
 Ruifeng Cliff Tomb Group reflects Han life in Qingshen County. Ruifeng Cliff Tomb Group keeps Stone Carving traditions near Meishan City.

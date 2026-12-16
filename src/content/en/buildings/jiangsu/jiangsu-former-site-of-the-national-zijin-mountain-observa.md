@@ -26,13 +26,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Former Site of the National Zijin Mountain Observatory is a 1931 landmark in Xuanwu District, Nanjing City, Jiangsu Province. Former Site of the National Zijin Mountain Observatory lies in Jiangsu Province, within Nanjing City and Xuanwu District. Former Site of the National Zijin Mountain Observatory joined the national list in 1996 near Nanjing City. Records for Former Site of the National Zijin Mountain Observatory place it in Xuanwu District, Nanjing City.
+Former Site of the National Zijin Mountain Observatory represents Research Institutions heritage in Xuanwu District, Nanjing City. Former Site of the National Zijin Mountain Observatory lies in Jiangsu Province, within Nanjing City and Xuanwu District. Former Site of the National Zijin Mountain Observatory joined the national list in 1996 near Nanjing City. Records for Former Site of the National Zijin Mountain Observatory place it in Xuanwu District, Nanjing City.
 
 ## History
 Former Site of the National Zijin Mountain Observatory reflects 1931 life in Xuanwu District. Former Site of the National Zijin Mountain Observatory grew alongside Nanjing City and Xuanwu District. Former Site of the National Zijin Mountain Observatory shaped the Xuanwu District landscape across the 1931 era. Former Site of the National Zijin Mountain Observatory carries Research Institutions heritage in Xuanwu District, Nanjing City.
 
 ## Architecture
-At 32.0670 N, 118.8244 E, Former Site of the National Zijin Mountain Observatory shows landmark form. Former Site of the National Zijin Mountain Observatory combines Research Institutions with 1931 landmark work in Xuanwu District. Former Site of the National Zijin Mountain Observatory reflects 1931 building practice in Xuanwu District.
+Former Site of the National Zijin Mountain Observatory shows 1931 landmark form in Xuanwu District. Former Site of the National Zijin Mountain Observatory combines Research Institutions with 1931 landmark work in Xuanwu District. Former Site of the National Zijin Mountain Observatory reflects 1931 building practice in Xuanwu District.
 
 ## Features
-Former Site of the National Zijin Mountain Observatory connects Research Institutions practice with Xuanwu District. Former Site of the National Zijin Mountain Observatory brings Research Institutions heritage into Nanjing City focus. Protecting Former Site of the National Zijin Mountain Observatory shapes Xuanwu District and Nanjing City. Former Site of the National Zijin Mountain Observatory lies within Jiangsu Province at 32.0670 N, 118.8244 E.
+Former Site of the National Zijin Mountain Observatory connects Research Institutions practice with Xuanwu District. Former Site of the National Zijin Mountain Observatory brings Research Institutions heritage into Nanjing City focus. Protecting Former Site of the National Zijin Mountain Observatory shapes Xuanwu District and Nanjing City. Former Site of the National Zijin Mountain Observatory belongs to the 1931 landmark heritage of Jiangsu Province.

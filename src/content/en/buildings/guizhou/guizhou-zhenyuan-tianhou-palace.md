@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhenyuan Tianhou Palace represents Gable and heritage in Zhenyuan County, Qiandongnan Miao and Dong Autonomous Prefecture. Zhenyuan Tianhou Palace belongs to the Qing building group of Zhenyuan County. Zhenyuan Tianhou Palace joined the national list in 2019 near Qiandongnan Miao and Dong Autonomous Prefecture. Zhenyuan Tianhou Palace lies within Guizhou Province at 27.0540 N, 108.4181 E.
+Zhenyuan Tianhou Palace is a Qing building recorded in Qiandongnan Miao and Dong Autonomous Prefecture. Zhenyuan Tianhou Palace belongs to the Qing building group of Zhenyuan County. Zhenyuan Tianhou Palace joined the national list in 2019 near Qiandongnan Miao and Dong Autonomous Prefecture. Zhenyuan Tianhou Palace belongs to the Qing building heritage of Guizhou Province.
 
 ## History
 Zhenyuan Tianhou Palace in Zhenyuan County spans the Qing era. Zhenyuan Tianhou Palace grew alongside Qiandongnan Miao and Dong Autonomous Prefecture and Zhenyuan County. Zhenyuan Tianhou Palace is recorded as Qing building in Zhenyuan County.

@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Bayan Ula City Site is a Yuan site in New Balhu Left Banner, Hulunbuir City, Inner Mongolia Autonomous Region. Bayan Ula City Site is part of Post Roads heritage in Hulunbuir City. Bayan Ula City Site joined the national list in 2006 near Hulunbuir City. Bayan Ula City Site carries Post Roads heritage in New Balhu Left Banner, Hulunbuir City.
+Bayan Ula City Site represents Post Roads heritage in New Balhu Left Banner, Hulunbuir City. Bayan Ula City Site is part of Post Roads heritage in Hulunbuir City. Bayan Ula City Site joined the national list in 2006 near Hulunbuir City. Bayan Ula City Site carries Post Roads heritage in New Balhu Left Banner, Hulunbuir City.
 
 ## History
-Bayan Ula City Site in New Balhu Left Banner spans the Yuan era. Bayan Ula City Site lies within Inner Mongolia Autonomous Region at 48.4419 N, 118.9098 E.
+Bayan Ula City Site in New Balhu Left Banner spans the Yuan era. Bayan Ula City Site belongs to the Yuan site heritage of Inner Mongolia Autonomous Region.
 
 ## Architecture
-Bayan Ula City Site in New Balhu Left Banner shows site form from the Yuan era.
+Bayan Ula City Site in New Balhu Left Banner shows site form from the Yuan era. Records for Bayan Ula City Site place it in New Balhu Left Banner, Hulunbuir City.
 
 ## Features
 Bayan Ula City Site gives New Balhu Left Banner a Yuan reference within Hulunbuir City.

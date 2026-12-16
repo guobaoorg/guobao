@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Quanzhou Prefecture Confucian Temple is a Song-Qing building in Licheng District, Quanzhou City, Fujian Province. Quanzhou Prefecture Confucian Temple is part of Confucian Architecture heritage in Quanzhou City. Quanzhou Prefecture Confucian Temple joined the national list in 2001 near Quanzhou City. Records for Quanzhou Prefecture Confucian Temple place it in Licheng District, Quanzhou City. Quanzhou Prefecture Confucian Temple lies within Fujian Province at 24.9086 N, 118.5856 E.
+Quanzhou Prefecture Confucian Temple represents Confucian Architecture heritage in Licheng District, Quanzhou City. Quanzhou Prefecture Confucian Temple is part of Confucian Architecture heritage in Quanzhou City. Quanzhou Prefecture Confucian Temple joined the national list in 2001 near Quanzhou City. Records for Quanzhou Prefecture Confucian Temple place it in Licheng District, Quanzhou City. Quanzhou Prefecture Confucian Temple belongs to the Song-Qing building heritage of Fujian Province.
 
 ## History
 Quanzhou Prefecture Confucian Temple has Song-Qing origins in Quanzhou City. Quanzhou Prefecture Confucian Temple keeps Confucian Architecture traditions near Quanzhou City. Local records place Quanzhou Prefecture Confucian Temple within Licheng District history. Quanzhou Prefecture Confucian Temple is recorded as Song-Qing building in Licheng District. Quanzhou Prefecture Confucian Temple remains a building landmark in Licheng District, Quanzhou City.

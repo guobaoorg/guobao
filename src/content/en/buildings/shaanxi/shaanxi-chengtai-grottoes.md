@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chengtai Grottoes represents Grottoes heritage in Zhidan County, Yan'an City. Chengtai Grottoes preserves Grottoes features in Zhidan County. Chengtai Grottoes joined the national list in 2019 near Yan'an City. Chengtai Grottoes lies within Shaanxi Province at 36.8220 N, 108.7635 E.
+Chengtai Grottoes is a Song and grotto recorded in Yan'an City. Chengtai Grottoes preserves Grottoes features in Zhidan County. Chengtai Grottoes joined the national list in 2019 near Yan'an City. Chengtai Grottoes belongs to the Song and grotto heritage of Shaanxi Province.
 
 ## History
 Records in Yan'an City document Chengtai Grottoes and Zhidan County history. Chengtai Grottoes keeps Grottoes traditions near Yan'an City. Chengtai Grottoes is recorded as Song and grotto in Zhidan County.

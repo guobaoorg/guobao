@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Jiangzhou Lobby stands at 35.6405 N, 111.2162 E in Xinjiang County, Yuncheng City. Jiangzhou Lobby is part of Stele Inscription heritage in Yuncheng City. Jiangzhou Lobby joined the national list in 1996 near Yuncheng City. Jiangzhou Lobby lies within Shanxi Province at 35.6405 N, 111.2162 E. Records for Jiangzhou Lobby place it in Xinjiang County, Yuncheng City.
+Jiangzhou Lobby belongs to the Yuan building group of Xinjiang County. Jiangzhou Lobby is part of Stele Inscription heritage in Yuncheng City. Jiangzhou Lobby joined the national list in 1996 near Yuncheng City. Jiangzhou Lobby belongs to the Yuan building heritage of Shanxi Province. Records for Jiangzhou Lobby place it in Xinjiang County, Yuncheng City.
 
 ## History
 Jiangzhou Lobby in Xinjiang County spans the Yuan era. Local records place Jiangzhou Lobby within Xinjiang County history. Jiangzhou Lobby grew alongside Yuncheng City and Xinjiang County. Jiangzhou Lobby shaped the Xinjiang County landscape across the Yuan era. Jiangzhou Lobby is recorded as Yuan building in Xinjiang County. Jiangzhou Lobby remains a building landmark in Xinjiang County, Yuncheng City.

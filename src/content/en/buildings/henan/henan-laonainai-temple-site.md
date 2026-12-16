@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Laonainai Temple Site represents Paleolithic heritage in Erqi District, Zhengzhou City. Laonainai Temple Site is part of Paleolithic heritage in Zhengzhou City. Laonainai Temple Site joined the national list in 2019 near Zhengzhou City. Laonainai Temple Site lies within Henan Province at 34.7251 N, 113.6341 E.
+Laonainai Temple Site is a Paleolithic site recorded in Zhengzhou City. Laonainai Temple Site is part of Paleolithic heritage in Zhengzhou City. Laonainai Temple Site joined the national list in 2019 near Zhengzhou City. Laonainai Temple Site belongs to the Paleolithic site heritage of Henan Province.
 
 ## History
 Laonainai Temple Site reflects Paleolithic life in Erqi District. Laonainai Temple Site grew alongside Zhengzhou City and Erqi District. Laonainai Temple Site and Zhengzhou City heritage groups share Paleolithic links.

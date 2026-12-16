@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tangmo Tan Gan Yuan is located at 29.8297 N, 118.3315 E in Huizhou District, Huangshan City, Anhui Province. Tangmo Tan Gan Yuan is associated with Huizhou Architecture in Huizhou District. Tangmo Tan Gan Yuan joined the national list in 2019 near Huangshan City. Tangmo Tan Gan Yuan carries Huizhou Architecture heritage in Huizhou District, Huangshan City.
+Tangmo Tan Gan Yuan is a Qing building in Huizhou District, Huangshan City, Anhui Province. Tangmo Tan Gan Yuan is associated with Huizhou Architecture in Huizhou District. Tangmo Tan Gan Yuan joined the national list in 2019 near Huangshan City. Tangmo Tan Gan Yuan carries Huizhou Architecture heritage in Huizhou District, Huangshan City.
 
 ## History
 Archives in Huangshan City link Tangmo Tan Gan Yuan to Huizhou District. Tangmo Tan Gan Yuan shaped the Huizhou District landscape across the Qing era.

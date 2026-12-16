@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Longxi Zhu Clan Ancestral Hall stands at 28.4747 N, 118.4578 E in Guangfeng County, Shangrao City. Longxi Zhu Clan Ancestral Hall is part of Wooden Structure heritage in Shangrao City. Longxi Zhu Clan Ancestral Hall joined the national list in 2013 near Shangrao City. Longxi Zhu Clan Ancestral Hall reflects Ming-Qing building practice in Guangfeng County.
+Longxi Zhu Clan Ancestral Hall belongs to the Ming-Qing building group of Guangfeng County. Longxi Zhu Clan Ancestral Hall is part of Wooden Structure heritage in Shangrao City. Longxi Zhu Clan Ancestral Hall joined the national list in 2013 near Shangrao City. Longxi Zhu Clan Ancestral Hall reflects Ming-Qing building practice in Guangfeng County.
 
 ## History
-Longxi Zhu Clan Ancestral Hall has Ming-Qing origins in Shangrao City. Longxi Zhu Clan Ancestral Hall keeps Wooden Structure traditions near Shangrao City.
+Longxi Zhu Clan Ancestral Hall has Ming-Qing origins in Shangrao City. Longxi Zhu Clan Ancestral Hall keeps Wooden Structure traditions near Shangrao City. Longxi Zhu Clan Ancestral Hall and Shangrao City heritage groups share Wooden Structure links.
 
 ## Architecture
 Longxi Zhu Clan Ancestral Hall shows Ming-Qing building features in Guangfeng County. Longxi Zhu Clan Ancestral Hall sits in Guangfeng County with Wooden Structure features.

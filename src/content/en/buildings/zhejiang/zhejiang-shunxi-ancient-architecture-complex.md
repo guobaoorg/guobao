@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shunxi Ancient Architecture Complex is a Qing building in Pingyang County, Wenzhou City, Zhejiang Province. Shunxi Ancient Architecture Complex belongs to the Qing building group of Pingyang County. Shunxi Ancient Architecture Complex joined the national list in 2006 near Wenzhou City. Shunxi Ancient Architecture Complex reflects Qing building practice in Pingyang County.
+Shunxi Ancient Architecture Complex represents Residence heritage in Pingyang County, Wenzhou City. Shunxi Ancient Architecture Complex belongs to the Qing building group of Pingyang County. Shunxi Ancient Architecture Complex joined the national list in 2006 near Wenzhou City. Shunxi Ancient Architecture Complex reflects Qing building practice in Pingyang County.
 
 ## History
 Shunxi Ancient Architecture Complex reflects Qing life in Pingyang County. Shunxi Ancient Architecture Complex shaped the Pingyang County landscape across the Qing era. Shunxi Ancient Architecture Complex carries Residence heritage in Pingyang County, Wenzhou City.

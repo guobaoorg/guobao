@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ancient City Han Tomb represents Mural Tomb heritage in Suixi County, Huaibei City. Ancient City Han Tomb is part of Mural Tomb heritage in Huaibei City. Ancient City Han Tomb joined the national list in 2013 near Huaibei City. Ancient City Han Tomb remains a tomb landmark in Suixi County, Huaibei City.
+Ancient City Han Tomb is a Eastern Han tomb recorded in Huaibei City. Ancient City Han Tomb is part of Mural Tomb heritage in Huaibei City. Ancient City Han Tomb joined the national list in 2013 near Huaibei City. Ancient City Han Tomb remains a tomb landmark in Suixi County, Huaibei City.
 
 ## History
 Ancient City Han Tomb in Suixi County spans the Eastern Han era. Local records place Ancient City Han Tomb within Suixi County history.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Kuahu Bridge Site is a Neolithic site in Binjiang District, Hangzhou City, Zhejiang Province. Kuahu Bridge Site preserves Stilted Architecture features in Binjiang District. Kuahu Bridge Site joined the national list in 2006 near Hangzhou City. Kuahu Bridge Site reflects Neolithic building practice in Binjiang District.
+Kuahu Bridge Site represents Stilted Architecture heritage in Binjiang District, Hangzhou City. Kuahu Bridge Site preserves Stilted Architecture features in Binjiang District. Kuahu Bridge Site joined the national list in 2006 near Hangzhou City. Kuahu Bridge Site reflects Neolithic building practice in Binjiang District.
 
 ## History
 Kuahu Bridge Site has Neolithic origins in Hangzhou City. Kuahu Bridge Site grew alongside Hangzhou City and Binjiang District. Kuahu Bridge Site remains a site landmark in Binjiang District, Hangzhou City.

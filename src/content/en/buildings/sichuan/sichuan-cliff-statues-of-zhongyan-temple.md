@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Cliff Statues of Zhongyan Temple stands at 29.7637 N, 103.8380 E in Qingshen County, Meishan City. Cliff Statues of Zhongyan Temple preserves Buddhist Art features in Qingshen County. Cliff Statues of Zhongyan Temple joined the national list in 2013 near Meishan City. Cliff Statues of Zhongyan Temple lies within Sichuan Province at 29.7637 N, 103.8380 E.
+Cliff Statues of Zhongyan Temple belongs to the Tang-Qing grotto group of Qingshen County. Cliff Statues of Zhongyan Temple preserves Buddhist Art features in Qingshen County. Cliff Statues of Zhongyan Temple joined the national list in 2013 near Meishan City. Cliff Statues of Zhongyan Temple belongs to the Tang-Qing grotto heritage of Sichuan Province.
 
 ## History
 Cliff Statues of Zhongyan Temple reflects Tang-Qing life in Qingshen County. Cliff Statues of Zhongyan Temple shaped the Qingshen County landscape across the Tang-Qing era.

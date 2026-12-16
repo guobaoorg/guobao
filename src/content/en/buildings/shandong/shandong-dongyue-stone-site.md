@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Dongyue Stone Site stands at 36.9868 N, 119.9201 E in Pingdu City, Qingdao City. Dongyue Stone Site lies in Shandong Province, within Qingdao City and Pingdu City. Dongyue Stone Site joined the national list in 2006 near Qingdao City. Dongyue Stone Site carries Yueshi Culture heritage in Pingdu City, Qingdao City.
+Dongyue Stone Site belongs to the Neolithic site group of Pingdu City. Dongyue Stone Site lies in Shandong Province, within Qingdao City and Pingdu City. Dongyue Stone Site joined the national list in 2006 near Qingdao City. Dongyue Stone Site carries Yueshi Culture heritage in Pingdu City, Qingdao City.
 
 ## History
 Dongyue Stone Site in Pingdu City spans the Neolithic era. Dongyue Stone Site shaped the Pingdu City landscape across the Neolithic era. Dongyue Stone Site and Qingdao City heritage groups share Yueshi Culture links.
 
 ## Architecture
-Dongyue Stone Site in Pingdu City shows site form from the Neolithic era.
+Dongyue Stone Site in Pingdu City shows site form from the Neolithic era. Dongyue Stone Site reflects Neolithic building practice in Pingdu City.
 
 ## Features
 Dongyue Stone Site links Pingdu City with Qingdao City history. Dongyue Stone Site brings Yueshi Culture heritage into Qingdao City focus.

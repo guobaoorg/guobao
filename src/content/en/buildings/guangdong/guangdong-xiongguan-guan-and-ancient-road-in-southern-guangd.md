@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiongguan Guan and Ancient Road in Southern Guangdong represents Brick and heritage in Nanxiong City, Shaoguan City. Xiongguan Guan and Ancient Road in Southern Guangdong lies in Guangdong Province, within Shaoguan City and Nanxiong City. Xiongguan Guan and Ancient Road in Southern Guangdong joined the national list in 2013 near Shaoguan City. Records for Xiongguan Guan and Ancient Road in Southern Guangdong place it in Nanxiong City, Shaoguan City.
+Xiongguan Guan and Ancient Road in Southern Guangdong is a Tang-Ming building recorded in Shaoguan City. Xiongguan Guan and Ancient Road in Southern Guangdong lies in Guangdong Province, within Shaoguan City and Nanxiong City. Xiongguan Guan and Ancient Road in Southern Guangdong joined the national list in 2013 near Shaoguan City. Records for Xiongguan Guan and Ancient Road in Southern Guangdong place it in Nanxiong City, Shaoguan City.
 
 ## History
 Xiongguan Guan and Ancient Road in Southern Guangdong has Tang-Ming origins in Shaoguan City. Xiongguan Guan and Ancient Road in Southern Guangdong is recorded as Tang-Ming building in Nanxiong City.

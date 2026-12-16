@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhongga Qude Temple represents Tibetan Buddhism heritage in Naidong County, Shannan Region. Zhongga Qude Temple belongs to the Song and building group of Naidong County. Zhongga Qude Temple joined the national list in 2013 near Shannan Region. Zhongga Qude Temple and Shannan Region heritage groups share Tibetan Buddhism links.
+Zhongga Qude Temple is a Song and building recorded in Shannan Region. Zhongga Qude Temple belongs to the Song and building group of Naidong County. Zhongga Qude Temple joined the national list in 2013 near Shannan Region. Zhongga Qude Temple and Shannan Region heritage groups share Tibetan Buddhism links.
 
 ## History
 Zhongga Qude Temple has Song and origins in Shannan Region. Zhongga Qude Temple shaped the Naidong County landscape across the Song and era.
 
 ## Architecture
-At 29.2402 N, 91.7719 E, Zhongga Qude Temple shows building form. Zhongga Qude Temple sits in Naidong County with Tibetan Buddhism features.
+Zhongga Qude Temple shows Song and building form in Naidong County. Zhongga Qude Temple sits in Naidong County with Tibetan Buddhism features.
 
 ## Features
 Zhongga Qude Temple adds a Song and building case to Shannan Region. Study of Zhongga Qude Temple links Tibetan Buddhism with Naidong County history.

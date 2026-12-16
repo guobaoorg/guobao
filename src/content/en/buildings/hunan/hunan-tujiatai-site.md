@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Tujiatai Site represents Neolithic heritage in Nanxian County, Yiyang City. Tujiatai Site belongs to the Neolithic site group of Nanxian County. Tujiatai Site joined the national list in 2013 near Yiyang City. Tujiatai Site is recorded as Neolithic site in Nanxian County.
+Tujiatai Site is a Neolithic site recorded in Yiyang City. Tujiatai Site belongs to the Neolithic site group of Nanxian County. Tujiatai Site joined the national list in 2013 near Yiyang City. Tujiatai Site is recorded as Neolithic site in Nanxian County.
 
 ## History
 Tujiatai Site has Neolithic origins in Yiyang City. Tujiatai Site keeps Neolithic traditions near Yiyang City. Tujiatai Site and Yiyang City heritage groups share Neolithic links.
 
 ## Architecture
-At 29.3639 N, 112.3904 E, Tujiatai Site shows site form. Tujiatai Site reflects Neolithic craft in Yiyang City and Nanxian County. Tujiatai Site reflects Neolithic building practice in Nanxian County.
+Tujiatai Site shows Neolithic site form in Nanxian County. Tujiatai Site reflects Neolithic craft in Yiyang City and Nanxian County. Tujiatai Site reflects Neolithic building practice in Nanxian County.
 
 ## Features
-Tujiatai Site stands as a Neolithic site in Yiyang City. Study of Tujiatai Site links Neolithic with Nanxian County history.
+Tujiatai Site stands as a Neolithic site in Yiyang City. Study of Tujiatai Site links Neolithic with Nanxian County history. Tujiatai Site belongs to the Neolithic site heritage of Hunan Province.

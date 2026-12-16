@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-He Long's Former Residence is located at 29.4775 N, 110.1638 E in Sangzhi County, Zhangjiajie City, Hunan Province. He Long's Former Residence is part of Celebrity Former heritage in Zhangjiajie City. He Long's Former Residence joined the national list in 2006 near Zhangjiajie City. He Long's Former Residence and Zhangjiajie City heritage groups share Celebrity Former links.
+He Long's Former Residence is a Qing landmark in Sangzhi County, Zhangjiajie City, Hunan Province. He Long's Former Residence is part of Celebrity Former heritage in Zhangjiajie City. He Long's Former Residence joined the national list in 2006 near Zhangjiajie City. He Long's Former Residence and Zhangjiajie City heritage groups share Celebrity Former links.
 
 ## History
 He Long's Former Residence reflects Qing life in Sangzhi County. He Long's Former Residence shaped the Sangzhi County landscape across the Qing era. He Long's Former Residence remains a landmark landmark in Sangzhi County, Zhangjiajie City.

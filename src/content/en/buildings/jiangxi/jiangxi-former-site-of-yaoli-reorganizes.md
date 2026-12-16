@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Yaoli Reorganizes is a 1938 landmark in Fuliang County, Jingdezhen City, Jiangxi Province. Former Site of Yaoli Reorganizes belongs to the 1938 landmark group of Fuliang County. Former Site of Yaoli Reorganizes joined the national list in 2013 near Jingdezhen City. Records for Former Site of Yaoli Reorganizes place it in Fuliang County, Jingdezhen City.
+Former Site of Yaoli Reorganizes represents Revolutionary Site heritage in Fuliang County, Jingdezhen City. Former Site of Yaoli Reorganizes belongs to the 1938 landmark group of Fuliang County. Former Site of Yaoli Reorganizes joined the national list in 2013 near Jingdezhen City. Records for Former Site of Yaoli Reorganizes place it in Fuliang County, Jingdezhen City.
 
 ## History
 Archives in Jingdezhen City link Former Site of Yaoli Reorganizes to Fuliang County.

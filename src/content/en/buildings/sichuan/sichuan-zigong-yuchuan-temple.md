@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zigong Yuchuan Temple is located at 29.3403 N, 104.7745 E in Ziliujing District, Zigong City, Sichuan Province. Zigong Yuchuan Temple preserves Residence features in Ziliujing District. Zigong Yuchuan Temple joined the national list in 2019 near Zigong City. Zigong Yuchuan Temple lies within Sichuan Province at 29.3403 N, 104.7745 E.
+Zigong Yuchuan Temple is a Qing building in Ziliujing District, Zigong City, Sichuan Province. Zigong Yuchuan Temple preserves Residence features in Ziliujing District. Zigong Yuchuan Temple joined the national list in 2019 near Zigong City. Zigong Yuchuan Temple belongs to the Qing building heritage of Sichuan Province.
 
 ## History
 Records in Zigong City document Zigong Yuchuan Temple and Ziliujing District history. Zigong Yuchuan Temple shaped the Ziliujing District landscape across the Qing era. Zigong Yuchuan Temple is recorded as Qing building in Ziliujing District.

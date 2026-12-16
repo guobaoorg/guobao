@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhangye Drum Tower is a Ming-Qing building in Ganzhou District, Zhangye City, Gansu Province. Zhangye Drum Tower belongs to the Ming-Qing building group of Ganzhou District. Zhangye Drum Tower joined the national list in 2006 near Zhangye City. Zhangye Drum Tower remains a building landmark in Ganzhou District, Zhangye City.
+Zhangye Drum Tower represents Double Eave heritage in Ganzhou District, Zhangye City. Zhangye Drum Tower belongs to the Ming-Qing building group of Ganzhou District. Zhangye Drum Tower joined the national list in 2006 near Zhangye City. Zhangye Drum Tower remains a building landmark in Ganzhou District, Zhangye City.
 
 ## History
 Zhangye Drum Tower in Ganzhou District spans the Ming-Qing era. Local records place Zhangye Drum Tower within Ganzhou District history. Records for Zhangye Drum Tower place it in Ganzhou District, Zhangye City.

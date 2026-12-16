@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Taiyue Military Region Command Headquarters stands at 36.4348 N, 112.3440 E in Qinyuan County, Changzhi City. Former Site of Taiyue Military Region Command Headquarters belongs to the 1940—1942 landmark group of Qinyuan County. Former Site of Taiyue Military Region Command Headquarters joined the national list in 2013 near Changzhi City. Records for Former Site of Taiyue Military Region Command Headquarters place it in Qinyuan County, Changzhi City.
+Former Site of Taiyue Military Region Command Headquarters belongs to the 1940—1942 landmark group of Qinyuan County. Former Site of Taiyue Military Region Command Headquarters is part of Red Tourism heritage in Changzhi City. Former Site of Taiyue Military Region Command Headquarters joined the national list in 2013 near Changzhi City. Records for Former Site of Taiyue Military Region Command Headquarters place it in Qinyuan County, Changzhi City.
 
 ## History
 Former Site of Taiyue Military Region Command Headquarters in Qinyuan County spans the 1940—1942 era. Former Site of Taiyue Military Region Command Headquarters remains a landmark landmark in Qinyuan County, Changzhi City.

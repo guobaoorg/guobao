@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yuxi Kiln Site represents Crafts heritage in Hongta District, Yuxi City. Yuxi Kiln Site belongs to the Yuan-Ming site group of Hongta District. Yuxi Kiln Site joined the national list in 2013 near Yuxi City. Yuxi Kiln Site reflects Yuan-Ming building practice in Hongta District.
+Yuxi Kiln Site is a Yuan-Ming site recorded in Yuxi City. Yuxi Kiln Site belongs to the Yuan-Ming site group of Hongta District. Yuxi Kiln Site joined the national list in 2013 near Yuxi City. Yuxi Kiln Site reflects Yuan-Ming building practice in Hongta District.
 
 ## History
 Yuxi Kiln Site in Hongta District spans the Yuan-Ming era. Local records place Yuxi Kiln Site within Hongta District history. Yuxi Kiln Site carries Crafts heritage in Hongta District, Yuxi City.

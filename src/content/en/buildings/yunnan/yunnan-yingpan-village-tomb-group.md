@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yingpan Village Tomb Group represents Stone Tombs heritage in Yongsheng County, Lijiang City. Yingpan Village Tomb Group is part of Stone Tombs heritage in Lijiang City. Yingpan Village Tomb Group joined the national list in 2006 near Lijiang City. Yingpan Village Tomb Group reflects Ming-Qing building practice in Yongsheng County.
+Yingpan Village Tomb Group is a Ming-Qing tomb recorded in Lijiang City. Yingpan Village Tomb Group is part of Stone Tombs heritage in Lijiang City. Yingpan Village Tomb Group joined the national list in 2006 near Lijiang City. Yingpan Village Tomb Group reflects Ming-Qing building practice in Yongsheng County.
 
 ## History
 Yingpan Village Tomb Group in Yongsheng County spans the Ming-Qing era. Yingpan Village Tomb Group shaped the Yongsheng County landscape across the Ming-Qing era.

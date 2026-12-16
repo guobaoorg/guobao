@@ -27,13 +27,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Luo Bu Lin Ka stands at 29.6543 N, 91.0911 E in Chengguan District, Lhasa City. Luo Bu Lin Ka belongs to the Qing building group of Chengguan District. Luo Bu Lin Ka joined the national list in 1988 near Lhasa City. Luo Bu Lin Ka is recorded as Qing building in Chengguan District. Luo Bu Lin Ka reflects Qing building practice in Chengguan District.
+Luo Bu Lin Ka belongs to the Qing building group of Chengguan District. Luo Bu Lin Ka is part of World Heritage heritage in Lhasa City. Luo Bu Lin Ka joined the national list in 1988 near Lhasa City. Luo Bu Lin Ka is recorded as Qing building in Chengguan District. Luo Bu Lin Ka reflects Qing building practice in Chengguan District.
 
 ## History
 Luo Bu Lin Ka reflects Qing life in Chengguan District. Local records place Luo Bu Lin Ka within Chengguan District history. Luo Bu Lin Ka grew alongside Lhasa City and Chengguan District. Luo Bu Lin Ka remains a building landmark in Chengguan District, Lhasa City. Luo Bu Lin Ka carries World Heritage heritage in Chengguan District, Lhasa City.
 
 ## Architecture
-At 29.6543 N, 91.0911 E, Luo Bu Lin Ka shows building form. Luo Bu Lin Ka combines World Heritage with Qing building work in Chengguan District. Luo Bu Lin Ka reflects Qing craft in Lhasa City and Chengguan District. Records for Luo Bu Lin Ka place it in Chengguan District, Lhasa City. Luo Bu Lin Ka lies within Tibet Autonomous Region at 29.6543 N, 91.0911 E.
+Luo Bu Lin Ka shows Qing building form in Chengguan District. Luo Bu Lin Ka combines World Heritage with Qing building work in Chengguan District. Luo Bu Lin Ka reflects Qing craft in Lhasa City and Chengguan District. Records for Luo Bu Lin Ka place it in Chengguan District, Lhasa City. Luo Bu Lin Ka belongs to the Qing building heritage of Tibet Autonomous Region.
 
 ## Features
 Luo Bu Lin Ka connects World Heritage practice with Chengguan District. Study of Luo Bu Lin Ka links World Heritage with Chengguan District history. Luo Bu Lin Ka brings World Heritage heritage into Lhasa City focus. Luo Bu Lin Ka and Lhasa City heritage groups share World Heritage links.

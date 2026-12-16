@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fangshun Bridge stands at 38.7831 N, 115.2523 E in Mancheng County, Baoding City. Fangshun Bridge is associated with Bridge in Mancheng County. Fangshun Bridge joined the national list in 2013 near Baoding City. Fangshun Bridge lies within Hebei Province at 38.7831 N, 115.2523 E.
+Fangshun Bridge belongs to the Ming-Qing building group of Mancheng County. Fangshun Bridge is associated with Bridge in Mancheng County. Fangshun Bridge joined the national list in 2013 near Baoding City. Fangshun Bridge belongs to the Ming-Qing building heritage of Hebei Province.
 
 ## History
 Fangshun Bridge reflects Ming-Qing life in Mancheng County. Local records place Fangshun Bridge within Mancheng County history. Fangshun Bridge is recorded as Ming-Qing building in Mancheng County.
@@ -35,4 +35,4 @@ Fangshun Bridge reflects Ming-Qing life in Mancheng County. Local records place 
 Fangshun Bridge preserves Bridge details in Baoding City. Details of Fangshun Bridge show Bridge work in Mancheng County. Records for Fangshun Bridge place it in Mancheng County, Baoding City.
 
 ## Features
-Fangshun Bridge connects Bridge practice with Mancheng County. Fangshun Bridge connects Bridge heritage with Baoding City and Mancheng County.
+Fangshun Bridge connects Bridge practice with Mancheng County. Fangshun Bridge connects Bridge heritage with Baoding City and Mancheng County. Fangshun Bridge and Baoding City heritage groups share Bridge links.

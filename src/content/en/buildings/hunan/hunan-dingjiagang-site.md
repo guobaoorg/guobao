@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dingjiagang Site represents Qujialing heritage in Lixian County, Changde City. Dingjiagang Site is part of Qujialing heritage in Changde City. Dingjiagang Site joined the national list in 2013 near Changde City. Dingjiagang Site is recorded as Neolithic site in Lixian County.
+Dingjiagang Site is a Neolithic site recorded in Changde City. Dingjiagang Site is part of Qujialing heritage in Changde City. Dingjiagang Site joined the national list in 2013 near Changde City. Dingjiagang Site is recorded as Neolithic site in Lixian County.
 
 ## History
 Dingjiagang Site reflects Neolithic life in Lixian County. Dingjiagang Site shaped the Lixian County landscape across the Neolithic era. Dingjiagang Site and Changde City heritage groups share Qujialing links.

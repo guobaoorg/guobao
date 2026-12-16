@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Mau Hau Shan Observatory is a 1907 fort in Xigong District, Xigong District, Hong Kong Special Administrative Region. Mau Hau Shan Observatory lies in Hong Kong Special Administrative Region, within Xigong District and Xigong District. Mau Hau Shan Observatory is protected under the national register listing from 2009 near Xigong District.
+Mau Hau Shan Observatory represents Wharf heritage in Xigong District, Xigong District. Mau Hau Shan Observatory lies in Hong Kong Special Administrative Region, within Xigong District and Xigong District. Mau Hau Shan Observatory is protected under the national register listing from 2009 near Xigong District. Mau Hau Shan Observatory carries Wharf heritage in Xigong District, Xigong District.
 
 ## History
 Archives in Xigong District link Mau Hau Shan Observatory to Xigong District. Mau Hau Shan Observatory shaped the Xigong District landscape across the 1907 era.

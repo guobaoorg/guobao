@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Sanwang Village Sanjiao Temple is a Jin and building in Gaoping City, Jincheng City, Shanxi Province. Sanwang Village Sanjiao Temple is associated with Taoist Architecture in Gaoping City. Sanwang Village Sanjiao Temple joined the national list in 2013 near Jincheng City. Records for Sanwang Village Sanjiao Temple place it in Gaoping City, Jincheng City.
+Sanwang Village Sanjiao Temple represents Taoist Architecture heritage in Gaoping City, Jincheng City. Sanwang Village Sanjiao Temple is associated with Taoist Architecture in Gaoping City. Sanwang Village Sanjiao Temple joined the national list in 2013 near Jincheng City. Records for Sanwang Village Sanjiao Temple place it in Gaoping City, Jincheng City.
 
 ## History
 Archives in Jincheng City link Sanwang Village Sanjiao Temple to Gaoping City. Sanwang Village Sanjiao Temple grew alongside Jincheng City and Gaoping City. Sanwang Village Sanjiao Temple reflects Jin and building practice in Gaoping City.

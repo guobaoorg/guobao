@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Kangsong Sangkarin is a Qing building in Zhanang County, Shannan Region, Tibet Autonomous Region. Kangsong Sangkarin is part of Tibetan Buddhism heritage in Shannan Region. Kangsong Sangkarin joined the national list in 2006 near Shannan Region. Records for Kangsong Sangkarin place it in Zhanang County, Shannan Region.
+Kangsong Sangkarin represents Tibetan Buddhism heritage in Zhanang County, Shannan Region. Kangsong Sangkarin is part of Tibetan Buddhism heritage in Shannan Region. Kangsong Sangkarin joined the national list in 2006 near Shannan Region. Records for Kangsong Sangkarin place it in Zhanang County, Shannan Region.
 
 ## History
 Kangsong Sangkarin has Qing origins in Shannan Region. Local records place Kangsong Sangkarin within Zhanang County history. Kangsong Sangkarin and Shannan Region heritage groups share Tibetan Buddhism links.

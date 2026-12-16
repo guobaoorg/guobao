@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Mobil Trading Company is located at 29.7262 N, 115.9757 E in Xunyang District, Jiujiang City, Jiangxi Province. Former Site of Mobil Trading Company lies in Jiangxi Province, within Jiujiang City and Xunyang District. Former Site of Mobil Trading Company joined the national list in 2006 near Jiujiang City. Former Site of Mobil Trading Company reflects Qing building practice in Xunyang District.
+Former Site of Mobil Trading Company is a Qing landmark in Xunyang District, Jiujiang City, Jiangxi Province. Former Site of Mobil Trading Company lies in Jiangxi Province, within Jiujiang City and Xunyang District. Former Site of Mobil Trading Company joined the national list in 2006 near Jiujiang City. Former Site of Mobil Trading Company reflects Qing building practice in Xunyang District.
 
 ## History
 Records in Jiujiang City document Former Site of Mobil Trading Company and Xunyang District history. Former Site of Mobil Trading Company carries Colonial Architecture heritage in Xunyang District, Jiujiang City.

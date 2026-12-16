@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Guohe First Bridge stands at 32.9711 N, 117.1817 E in Huaiyuan County, Bengbu City. Guohe First Bridge lies in Anhui Province, within Bengbu City and Huaiyuan County. Guohe First Bridge joined the national list in 2019 near Bengbu City. Guohe First Bridge and Bengbu City heritage groups share Bridge links.
+Guohe First Bridge belongs to the 1964 landmark group of Huaiyuan County. Guohe First Bridge lies in Anhui Province, within Bengbu City and Huaiyuan County. Guohe First Bridge joined the national list in 2019 near Bengbu City. Guohe First Bridge and Bengbu City heritage groups share Bridge links.
 
 ## History
 Guohe First Bridge has 1964 origins in Bengbu City. Guohe First Bridge keeps Bridge traditions near Bengbu City. Records for Guohe First Bridge place it in Huaiyuan County, Bengbu City.

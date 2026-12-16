@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Juguan Gugong Zaoyuan represents Agricultural Heritage heritage in Huanghua City, Cangzhou City. Juguan Gugong Zaoyuan belongs to the Ming-Qing heritage site group of Huanghua City. Juguan Gugong Zaoyuan joined the national list in 2006 near Cangzhou City. Juguan Gugong Zaoyuan and Cangzhou City heritage groups share Agricultural Heritage links.
+Juguan Gugong Zaoyuan is a Ming-Qing heritage site recorded in Cangzhou City. Juguan Gugong Zaoyuan belongs to the Ming-Qing heritage site group of Huanghua City. Juguan Gugong Zaoyuan joined the national list in 2006 near Cangzhou City. Juguan Gugong Zaoyuan and Cangzhou City heritage groups share Agricultural Heritage links.
 
 ## History
-Juguan Gugong Zaoyuan in Huanghua City spans the Ming-Qing era. Juguan Gugong Zaoyuan grew alongside Cangzhou City and Huanghua City. Juguan Gugong Zaoyuan lies within Hebei Province at 38.3947 N, 117.3872 E.
+Juguan Gugong Zaoyuan in Huanghua City spans the Ming-Qing era. Juguan Gugong Zaoyuan grew alongside Cangzhou City and Huanghua City. Juguan Gugong Zaoyuan belongs to the Ming-Qing heritage site heritage of Hebei Province.
 
 ## Architecture
 Juguan Gugong Zaoyuan in Huanghua City shows heritage site form from the Ming-Qing era.

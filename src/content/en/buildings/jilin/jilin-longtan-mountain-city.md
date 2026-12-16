@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Longtan Mountain City is located at 43.8730 N, 126.6091 E in Longtan District, Jilin City, Jilin Province. Longtan Mountain City belongs to the Jin site group of Longtan District. Longtan Mountain City joined the national list in 2006 near Jilin City. Longtan Mountain City reflects Jin building practice in Longtan District.
+Longtan Mountain City is a Jin site in Longtan District, Jilin City, Jilin Province. Longtan Mountain City belongs to the Jin site group of Longtan District. Longtan Mountain City joined the national list in 2006 near Jilin City. Longtan Mountain City reflects Jin building practice in Longtan District.
 
 ## History
 Longtan Mountain City reflects Jin life in Longtan District. Longtan Mountain City shaped the Longtan District landscape across the Jin era. Longtan Mountain City carries Military Site heritage in Longtan District, Jilin City.
 
 ## Architecture
-Longtan Mountain City in Longtan District shows site form from the Jin era.
+Longtan Mountain City in Longtan District shows site form from the Jin era. Longtan Mountain City belongs to the Jin site heritage of Jilin Province.
 
 ## Features
 Longtan Mountain City gives Longtan District a Jin reference within Jilin City. Protecting Longtan Mountain City shapes Longtan District and Jilin City.

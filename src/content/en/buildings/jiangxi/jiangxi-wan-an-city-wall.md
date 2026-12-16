@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wan'an City Wall stands at 26.4617 N, 114.7813 E in Wan'an County, Ji'an City. Wan'an City Wall is part of Ancient City heritage in Ji'an City. Wan'an City Wall joined the national list in 2013 near Ji'an City. Wan'an City Wall is recorded as Song-Ming building in Wan'an County.
+Wan'an City Wall belongs to the Song-Ming building group of Wan'an County. Wan'an City Wall is part of Ancient City heritage in Ji'an City. Wan'an City Wall joined the national list in 2013 near Ji'an City. Wan'an City Wall is recorded as Song-Ming building in Wan'an County.
 
 ## History
 Wan'an City Wall in Wan'an County spans the Song-Ming era. Wan'an City Wall shaped the Wan'an County landscape across the Song-Ming era. Records for Wan'an City Wall place it in Wan'an County, Ji'an City.

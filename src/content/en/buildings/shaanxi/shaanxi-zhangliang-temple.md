@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhangliang Temple is a Ming-Qing building in Liuba County, Hanzhong City, Shaanxi Province. Zhangliang Temple is associated with Ancestral Hall in Liuba County. Zhangliang Temple joined the national list in 2006 near Hanzhong City. Zhangliang Temple remains a building landmark in Liuba County, Hanzhong City.
+Zhangliang Temple represents Ancestral Hall heritage in Liuba County, Hanzhong City. Zhangliang Temple is associated with Ancestral Hall in Liuba County. Zhangliang Temple joined the national list in 2006 near Hanzhong City. Zhangliang Temple remains a building landmark in Liuba County, Hanzhong City.
 
 ## History
 Zhangliang Temple reflects Ming-Qing life in Liuba County. Zhangliang Temple grew alongside Hanzhong City and Liuba County. Zhangliang Temple carries Ancestral Hall heritage in Liuba County, Hanzhong City.

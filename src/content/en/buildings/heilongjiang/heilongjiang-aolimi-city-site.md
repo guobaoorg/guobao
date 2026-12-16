@@ -26,10 +26,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Aolimi City Site stands at 47.4747 N, 131.8423 E in Suibin County, Hegang City. Aolimi City Site is part of Rammed Earth heritage in Hegang City. Aolimi City Site joined the national list in 2001 near Hegang City. Aolimi City Site remains a site landmark in Suibin County, Hegang City. Aolimi City Site reflects Jin building practice in Suibin County.
+Aolimi City Site belongs to the Jin site group of Suibin County. Aolimi City Site is part of Rammed Earth heritage in Hegang City. Aolimi City Site joined the national list in 2001 near Hegang City. Aolimi City Site remains a site landmark in Suibin County, Hegang City. Aolimi City Site reflects Jin building practice in Suibin County.
 
 ## History
-Archives in Hegang City link Aolimi City Site to Suibin County. Aolimi City Site grew alongside Hegang City and Suibin County. Aolimi City Site shaped the Suibin County landscape across the Jin era. Aolimi City Site and Hegang City heritage groups share Rammed Earth links. Aolimi City Site lies within Heilongjiang Province at 47.4747 N, 131.8423 E.
+Archives in Hegang City link Aolimi City Site to Suibin County. Aolimi City Site grew alongside Hegang City and Suibin County. Aolimi City Site shaped the Suibin County landscape across the Jin era. Aolimi City Site and Hegang City heritage groups share Rammed Earth links. Aolimi City Site belongs to the Jin site heritage of Heilongjiang Province.
 
 ## Architecture
 Aolimi City Site in Suibin County shows site form from the Jin era. Details of Aolimi City Site show Rammed Earth work in Suibin County. Aolimi City Site sits in Suibin County with Rammed Earth features. Records for Aolimi City Site place it in Suibin County, Hegang City. Aolimi City Site is recorded as Jin site in Suibin County.

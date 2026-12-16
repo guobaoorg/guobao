@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Haote Taohai City Site stands at 49.3176 N, 119.6215 E in Chen Balhu Banner, Hulunbuir City. Haote Taohai City Site is part of City Wall heritage in Hulunbuir City. Haote Taohai City Site joined the national list in 2013 near Hulunbuir City.
+Haote Taohai City Site belongs to the Liao site group of Chen Balhu Banner. Haote Taohai City Site is part of City Wall heritage in Hulunbuir City. Haote Taohai City Site joined the national list in 2013 near Hulunbuir City. Haote Taohai City Site remains a site landmark in Chen Balhu Banner, Hulunbuir City.
 
 ## History
 Haote Taohai City Site reflects Liao life in Chen Balhu Banner. Haote Taohai City Site keeps City Wall traditions near Hulunbuir City.

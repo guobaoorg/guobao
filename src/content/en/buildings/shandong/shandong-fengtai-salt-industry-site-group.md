@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fengtai Salt Industry Site Group represents Industrial Heritage heritage in Hanting District, Weifang City. Fengtai Salt Industry Site Group belongs to the Neolithic site group of Hanting District. Fengtai Salt Industry Site Group joined the national list in 2013 near Weifang City. Fengtai Salt Industry Site Group carries Industrial Heritage heritage in Hanting District, Weifang City.
+Fengtai Salt Industry Site Group is a Neolithic site recorded in Weifang City. Fengtai Salt Industry Site Group belongs to the Neolithic site group of Hanting District. Fengtai Salt Industry Site Group joined the national list in 2013 near Weifang City. Fengtai Salt Industry Site Group carries Industrial Heritage heritage in Hanting District, Weifang City.
 
 ## History
 Records in Weifang City document Fengtai Salt Industry Site Group and Hanting District history. Fengtai Salt Industry Site Group remains a site landmark in Hanting District, Weifang City.

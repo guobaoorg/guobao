@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Maoxin Flour Factory stands at 31.5718 N, 120.2883 E in Binhu District, Wuxi City. Former Site of Maoxin Flour Factory lies in Jiangsu Province, within Wuxi City and Binhu District. Former Site of Maoxin Flour Factory joined the national list in 2013 near Wuxi City. Former Site of Maoxin Flour Factory remains a landmark landmark in Binhu District, Wuxi City.
+Former Site of Maoxin Flour Factory belongs to the 1946 landmark group of Binhu District. Former Site of Maoxin Flour Factory lies in Jiangsu Province, within Wuxi City and Binhu District. Former Site of Maoxin Flour Factory joined the national list in 2013 near Wuxi City. Former Site of Maoxin Flour Factory remains a landmark landmark in Binhu District, Wuxi City.
 
 ## History
 Former Site of Maoxin Flour Factory has 1946 origins in Wuxi City. Local records place Former Site of Maoxin Flour Factory within Binhu District history. Former Site of Maoxin Flour Factory carries Industrial Heritage heritage in Binhu District, Wuxi City.

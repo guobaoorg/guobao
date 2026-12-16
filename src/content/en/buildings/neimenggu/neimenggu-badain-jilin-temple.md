@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Badain Jilin Temple is a Qing building in Alxa Right Banner, Alxa League, Inner Mongolia Autonomous Region. Badain Jilin Temple is associated with Tibetan Buddhism in Alxa Right Banner. Badain Jilin Temple joined the national list in 2013 near Alxa League. Records for Badain Jilin Temple place it in Alxa Right Banner, Alxa League.
+Badain Jilin Temple represents Tibetan Buddhism heritage in Alxa Right Banner, Alxa League. Badain Jilin Temple is associated with Tibetan Buddhism in Alxa Right Banner. Badain Jilin Temple joined the national list in 2013 near Alxa League. Records for Badain Jilin Temple place it in Alxa Right Banner, Alxa League.
 
 ## History
 Records in Alxa League document Badain Jilin Temple and Alxa Right Banner history. Badain Jilin Temple remains a building landmark in Alxa Right Banner, Alxa League.

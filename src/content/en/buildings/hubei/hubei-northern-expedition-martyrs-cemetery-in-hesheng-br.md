@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Northern Expedition Martyrs Cemetery in Hesheng Bridge represents Martyr Memorials heritage in Jiangxia District, Wuhan City. Northern Expedition Martyrs Cemetery in Hesheng Bridge belongs to the 1929 landmark group of Jiangxia District. Northern Expedition Martyrs Cemetery in Hesheng Bridge joined the national list in 2019 near Wuhan City. Northern Expedition Martyrs Cemetery in Hesheng Bridge reflects 1929 building practice in Jiangxia District.
+Northern Expedition Martyrs Cemetery in Hesheng Bridge is a 1929 landmark recorded in Wuhan City. Northern Expedition Martyrs Cemetery in Hesheng Bridge belongs to the 1929 landmark group of Jiangxia District. Northern Expedition Martyrs Cemetery in Hesheng Bridge joined the national list in 2019 near Wuhan City. Northern Expedition Martyrs Cemetery in Hesheng Bridge reflects 1929 building practice in Jiangxia District.
 
 ## History
-Records in Wuhan City document Northern Expedition Martyrs Cemetery in Hesheng Bridge and Jiangxia District history. Northern Expedition Martyrs Cemetery in Hesheng Bridge lies within Hubei Province at 30.0478 N, 114.3545 E.
+Records in Wuhan City document Northern Expedition Martyrs Cemetery in Hesheng Bridge and Jiangxia District history. Northern Expedition Martyrs Cemetery in Hesheng Bridge belongs to the 1929 landmark heritage of Hubei Province.
 
 ## Architecture
-At 30.0478 N, 114.3545 E, Northern Expedition Martyrs Cemetery in Hesheng Bridge shows landmark form.
+Northern Expedition Martyrs Cemetery in Hesheng Bridge shows 1929 landmark form in Jiangxia District.
 
 ## Features
 Northern Expedition Martyrs Cemetery in Hesheng Bridge adds a 1929 landmark case to Wuhan City.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yu Yue's Old Residence represents Celebrity Former heritage in Gusu District, Suzhou City. Yu Yue's Old Residence is part of Celebrity Former heritage in Suzhou City. Yu Yue's Old Residence joined the national list in 2006 near Suzhou City. Yu Yue's Old Residence remains a landmark landmark in Gusu District, Suzhou City.
+Yu Yue's Old Residence is a Qing landmark recorded in Suzhou City. Yu Yue's Old Residence is part of Celebrity Former heritage in Suzhou City. Yu Yue's Old Residence joined the national list in 2006 near Suzhou City. Yu Yue's Old Residence remains a landmark landmark in Gusu District, Suzhou City.
 
 ## History
 Yu Yue's Old Residence reflects Qing life in Gusu District. Local records place Yu Yue's Old Residence within Gusu District history.

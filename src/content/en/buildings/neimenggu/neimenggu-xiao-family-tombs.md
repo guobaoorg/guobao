@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiao Family Tombs is a Liao tomb in Naiman Banner, Tongliao City, Inner Mongolia Autonomous Region. Xiao Family Tombs belongs to the Liao tomb group of Naiman Banner. Xiao Family Tombs joined the national list in 2006 near Tongliao City. Xiao Family Tombs remains a tomb landmark in Naiman Banner, Tongliao City.
+Xiao Family Tombs represents Ancient Tomb heritage in Naiman Banner, Tongliao City. Xiao Family Tombs belongs to the Liao tomb group of Naiman Banner. Xiao Family Tombs joined the national list in 2006 near Tongliao City. Xiao Family Tombs remains a tomb landmark in Naiman Banner, Tongliao City.
 
 ## History
 Xiao Family Tombs in Naiman Banner spans the Liao era. Xiao Family Tombs grew alongside Tongliao City and Naiman Banner. Xiao Family Tombs reflects Liao building practice in Naiman Banner.

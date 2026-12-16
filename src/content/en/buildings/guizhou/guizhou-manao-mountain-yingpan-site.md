@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Manao Mountain Yingpan Site represents Military Site heritage in Fenggang County, Zunyi City. Manao Mountain Yingpan Site preserves Military Site features in Fenggang County. Manao Mountain Yingpan Site joined the national list in 2019 near Zunyi City. Manao Mountain Yingpan Site lies within Guizhou Province at 28.1201 N, 107.7667 E.
+Manao Mountain Yingpan Site is a 1857 landmark recorded in Zunyi City. Manao Mountain Yingpan Site preserves Military Site features in Fenggang County. Manao Mountain Yingpan Site joined the national list in 2019 near Zunyi City. Manao Mountain Yingpan Site belongs to the 1857 landmark heritage of Guizhou Province.
 
 ## History
 Records in Zunyi City document Manao Mountain Yingpan Site and Fenggang County history. Manao Mountain Yingpan Site reflects 1857 building practice in Fenggang County.

@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Dacheng Hall of Zhengning Confucian Temple is located at 35.4921 N, 108.3551 E in Zhengning County, Qingyang City, Gansu Province. Dacheng Hall of Zhengning Confucian Temple is part of Gable and heritage in Qingyang City. Dacheng Hall of Zhengning Confucian Temple joined the national list in 2019 near Qingyang City. Dacheng Hall of Zhengning Confucian Temple reflects Ming building practice in Zhengning County.
+Dacheng Hall of Zhengning Confucian Temple is a Ming building in Zhengning County, Qingyang City, Gansu Province. Dacheng Hall of Zhengning Confucian Temple is part of Gable and heritage in Qingyang City. Dacheng Hall of Zhengning Confucian Temple joined the national list in 2019 near Qingyang City. Dacheng Hall of Zhengning Confucian Temple reflects Ming building practice in Zhengning County.
 
 ## History
 Archives in Qingyang City link Dacheng Hall of Zhengning Confucian Temple to Zhengning County. Dacheng Hall of Zhengning Confucian Temple carries Gable and heritage in Zhengning County, Qingyang City.
 
 ## Architecture
-Dacheng Hall of Zhengning Confucian Temple preserves Gable and details in Qingyang City.
+Dacheng Hall of Zhengning Confucian Temple preserves Gable and details in Qingyang City. Records for Dacheng Hall of Zhengning Confucian Temple place it in Zhengning County, Qingyang City.
 
 ## Features
 Dacheng Hall of Zhengning Confucian Temple links Zhengning County with Qingyang City history.

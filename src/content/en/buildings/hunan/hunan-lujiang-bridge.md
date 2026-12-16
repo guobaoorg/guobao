@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Lujiang Bridge represents Bridge heritage in Liling City, Zhuzhou City. Lujiang Bridge is part of Bridge heritage in Zhuzhou City. Lujiang Bridge joined the national list in 2013 near Zhuzhou City. Lujiang Bridge remains a landmark landmark in Liling City, Zhuzhou City.
+Lujiang Bridge is a 1924 landmark recorded in Zhuzhou City. Lujiang Bridge is part of Bridge heritage in Zhuzhou City. Lujiang Bridge joined the national list in 2013 near Zhuzhou City. Lujiang Bridge remains a landmark landmark in Liling City, Zhuzhou City.
 
 ## History
 Lujiang Bridge reflects 1924 life in Liling City. Lujiang Bridge shaped the Liling City landscape across the 1924 era. Records for Lujiang Bridge place it in Liling City, Zhuzhou City.

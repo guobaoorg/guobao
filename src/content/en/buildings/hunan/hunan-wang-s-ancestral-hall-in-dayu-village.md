@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wang's Ancestral Hall in Dayu Village represents Dougong Brackets heritage in Hengnan County, Hengyang City. Wang's Ancestral Hall in Dayu Village is part of Dougong Brackets heritage in Hengyang City. Wang's Ancestral Hall in Dayu Village joined the national list in 2013 near Hengyang City. Wang's Ancestral Hall in Dayu Village is recorded as Ming-Qing building in Hengnan County.
+Wang's Ancestral Hall in Dayu Village is a Ming-Qing building recorded in Hengyang City. Wang's Ancestral Hall in Dayu Village is part of Dougong Brackets heritage in Hengyang City. Wang's Ancestral Hall in Dayu Village joined the national list in 2013 near Hengyang City. Wang's Ancestral Hall in Dayu Village is recorded as Ming-Qing building in Hengnan County.
 
 ## History
 Archives in Hengyang City link Wang's Ancestral Hall in Dayu Village to Hengnan County. Wang's Ancestral Hall in Dayu Village remains a building landmark in Hengnan County, Hengyang City.

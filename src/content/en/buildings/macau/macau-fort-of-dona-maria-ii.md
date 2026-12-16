@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fort of Dona Maria II stands at 22.1980 N, 113.5587 E in Peninsula, Peninsula. Fort of Dona Maria II is associated with Temples in Peninsula. Fort of Dona Maria II is protected under the national register listing from 1992 near Peninsula. Fort of Dona Maria II is recorded as Qing monument in Peninsula.
+Fort of Dona Maria II belongs to the Qing monument group of Peninsula. Fort of Dona Maria II is associated with Temples in Peninsula. Fort of Dona Maria II is protected under the national register listing from 1992 near Peninsula. Fort of Dona Maria II is recorded as Qing monument in Peninsula.
 
 ## History
 Records in Peninsula document Fort of Dona Maria II and Peninsula history. Fort of Dona Maria II grew alongside Peninsula and Peninsula.

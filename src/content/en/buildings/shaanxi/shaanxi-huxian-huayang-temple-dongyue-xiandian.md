@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Huxian Huayang Temple Dongyue Xiandian represents Wooden Structure heritage in Huxian County, Xi'an City. Huxian Huayang Temple Dongyue Xiandian preserves Wooden Structure features in Huxian County. Huxian Huayang Temple Dongyue Xiandian joined the national list in 2019 near Xi'an City. Huxian Huayang Temple Dongyue Xiandian lies within Shaanxi Province at 34.1103 N, 108.6006 E.
+Huxian Huayang Temple Dongyue Xiandian is a Yuan-Qing building recorded in Xi'an City. Huxian Huayang Temple Dongyue Xiandian preserves Wooden Structure features in Huxian County. Huxian Huayang Temple Dongyue Xiandian joined the national list in 2019 near Xi'an City. Huxian Huayang Temple Dongyue Xiandian belongs to the Yuan-Qing building heritage of Shaanxi Province.
 
 ## History
 Huxian Huayang Temple Dongyue Xiandian has Yuan-Qing origins in Xi'an City. Huxian Huayang Temple Dongyue Xiandian keeps Wooden Structure traditions near Xi'an City.

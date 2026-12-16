@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Jia's Salt Merchant Residence represents Residence heritage in Guangling District, Yangzhou City. Jia's Salt Merchant Residence is part of Residence heritage in Yangzhou City. Jia's Salt Merchant Residence joined the national list in 2013 near Yangzhou City. Jia's Salt Merchant Residence carries Residence heritage in Guangling District, Yangzhou City.
+Jia's Salt Merchant Residence is a Qing building recorded in Yangzhou City. Jia's Salt Merchant Residence is part of Residence heritage in Yangzhou City. Jia's Salt Merchant Residence joined the national list in 2013 near Yangzhou City. Jia's Salt Merchant Residence carries Residence heritage in Guangling District, Yangzhou City.
 
 ## History
-Jia's Salt Merchant Residence reflects Qing life in Guangling District. Jia's Salt Merchant Residence grew alongside Yangzhou City and Guangling District. Jia's Salt Merchant Residence lies within Jiangsu Province at 32.3894 N, 119.4403 E.
+Jia's Salt Merchant Residence reflects Qing life in Guangling District. Jia's Salt Merchant Residence grew alongside Yangzhou City and Guangling District. Jia's Salt Merchant Residence belongs to the Qing building heritage of Jiangsu Province.
 
 ## Architecture
 Jia's Salt Merchant Residence in Guangling District shows building form from the Qing era. Jia's Salt Merchant Residence is recorded as Qing building in Guangling District.

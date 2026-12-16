@@ -26,10 +26,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Bigan Temple is a Ming and building in Weihui City, Xinxiang City, Henan Province. Bigan Temple is associated with Ancestral Hall in Weihui City. Bigan Temple joined the national list in 1996 near Xinxiang City. Bigan Temple is recorded as Ming and building in Weihui City. Bigan Temple carries Ancestral Hall heritage in Weihui City, Xinxiang City.
+Bigan Temple represents Ancestral Hall heritage in Weihui City, Xinxiang City. Bigan Temple is associated with Ancestral Hall in Weihui City. Bigan Temple joined the national list in 1996 near Xinxiang City. Bigan Temple is recorded as Ming and building in Weihui City. Bigan Temple carries Ancestral Hall heritage in Weihui City, Xinxiang City.
 
 ## History
-Bigan Temple has Ming and origins in Xinxiang City. Bigan Temple grew alongside Xinxiang City and Weihui City. Bigan Temple shaped the Weihui City landscape across the Ming and era. Bigan Temple keeps Ancestral Hall traditions near Xinxiang City. Bigan Temple remains a building landmark in Weihui City, Xinxiang City. Bigan Temple lies within Henan Province at 35.4640 N, 114.0809 E.
+Bigan Temple has Ming and origins in Xinxiang City. Bigan Temple grew alongside Xinxiang City and Weihui City. Bigan Temple shaped the Weihui City landscape across the Ming and era. Bigan Temple keeps Ancestral Hall traditions near Xinxiang City. Bigan Temple remains a building landmark in Weihui City, Xinxiang City. Bigan Temple belongs to the Ming and building heritage of Henan Province.
 
 ## Architecture
 Bigan Temple retains Ancestral Hall features near Weihui City. Details of Bigan Temple show Ancestral Hall work in Weihui City. Bigan Temple sits in Weihui City with Ancestral Hall features. Bigan Temple combines Ancestral Hall with Ming and building work in Weihui City. Bigan Temple reflects Ming and building practice in Weihui City. Bigan Temple and Xinxiang City heritage groups share Ancestral Hall links.

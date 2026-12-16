@@ -28,7 +28,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Architectural Complex of Liu Yongfu and Feng Zicai's Former Residences represents Celebrity Former heritage in Qinnan District, Qinzhou City. Architectural Complex of Liu Yongfu and Feng Zicai's Former Residences is part of Celebrity Former heritage in Qinzhou City. Architectural Complex of Liu Yongfu and Feng Zicai's Former Residences joined the national list in 2001 near Qinzhou City. Architectural Complex of Liu Yongfu and Feng Zicai's Former Residences remains a landmark landmark in Qinnan District, Qinzhou City.
+Architectural Complex of Liu Yongfu and Feng Zicai's Former Residences is a Qing landmark recorded in Qinzhou City. Architectural Complex of Liu Yongfu and Feng Zicai's Former Residences is part of Celebrity Former heritage in Qinzhou City. Architectural Complex of Liu Yongfu and Feng Zicai's Former Residences joined the national list in 2001 near Qinzhou City. Architectural Complex of Liu Yongfu and Feng Zicai's Former Residences remains a landmark landmark in Qinnan District, Qinzhou City.
 
 ## History
 Records in Qinzhou City document Architectural Complex of Liu Yongfu and Feng Zicai's Former Residences and Qinnan District history. Architectural Complex of Liu Yongfu and Feng Zicai's Former Residences keeps Celebrity Former traditions near Qinzhou City. Architectural Complex of Liu Yongfu and Feng Zicai's Former Residences reflects Qing building practice in Qinnan District.

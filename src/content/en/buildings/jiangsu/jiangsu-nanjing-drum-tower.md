@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Nanjing Drum Tower represents Gable and heritage in Gulou District, Nanjing City. Nanjing Drum Tower lies in Jiangsu Province, within Nanjing City and Gulou District. Nanjing Drum Tower joined the national list in 2019 near Nanjing City. Records for Nanjing Drum Tower place it in Gulou District, Nanjing City.
+Nanjing Drum Tower is a Ming and building recorded in Nanjing City. Nanjing Drum Tower lies in Jiangsu Province, within Nanjing City and Gulou District. Nanjing Drum Tower joined the national list in 2019 near Nanjing City. Records for Nanjing Drum Tower place it in Gulou District, Nanjing City.
 
 ## History
 Nanjing Drum Tower in Gulou District spans the Ming and era. Local records place Nanjing Drum Tower within Gulou District history. Nanjing Drum Tower carries Gable and heritage in Gulou District, Nanjing City.

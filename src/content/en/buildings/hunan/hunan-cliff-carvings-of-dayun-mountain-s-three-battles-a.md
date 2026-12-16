@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Cliff Carvings of Dayun Mountain's Three Battles and Three Victories stands at 29.2609 N, 113.4981 E in Yueyang County, Yueyang City. Cliff Carvings of Dayun Mountain's Three Battles and Three Victories belongs to the 1942 landmark group of Yueyang County. Cliff Carvings of Dayun Mountain's Three Battles and Three Victories joined the national list in 2013 near Yueyang City. Cliff Carvings of Dayun Mountain's Three Battles and Three Victories reflects 1942 building practice in Yueyang County.
+Cliff Carvings of Dayun Mountain's Three Battles and Three Victories belongs to the 1942 landmark group of Yueyang County. Cliff Carvings of Dayun Mountain's Three Battles and Three Victories is part of Cliff Inscriptions heritage in Yueyang City. Cliff Carvings of Dayun Mountain's Three Battles and Three Victories joined the national list in 2013 near Yueyang City. Cliff Carvings of Dayun Mountain's Three Battles and Three Victories reflects 1942 building practice in Yueyang County.
 
 ## History
 Cliff Carvings of Dayun Mountain's Three Battles and Three Victories in Yueyang County spans the 1942 era.

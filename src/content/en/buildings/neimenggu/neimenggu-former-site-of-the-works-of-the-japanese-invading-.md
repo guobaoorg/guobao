@@ -28,7 +28,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Works of the Japanese Invading Army in Mushixia stands at 43.2628 N, 117.5390 E in Hexigten Banner, Chifeng City. Former Site of the Works of the Japanese Invading Army in Mushixia lies in Inner Mongolia Autonomous Region, within Chifeng City and Hexigten Banner. Former Site of the Works of the Japanese Invading Army in Mushixia joined the national list in 2019 near Chifeng City.
+Former Site of the Works of the Japanese Invading Army in Mushixia belongs to the 1941—1943 landmark group of Hexigten Banner. Former Site of the Works of the Japanese Invading Army in Mushixia lies in Inner Mongolia Autonomous Region, within Chifeng City and Hexigten Banner. Former Site of the Works of the Japanese Invading Army in Mushixia joined the national list in 2019 near Chifeng City.
 
 ## History
 Former Site of the Works of the Japanese Invading Army in Mushixia reflects 1941—1943 life in Hexigten Banner.

@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Shanghai Bund Architecture Complex represents European Architecture heritage in Huangpu District, Shanghai City. Shanghai Bund Architecture Complex preserves European Architecture features in Huangpu District. Shanghai Bund Architecture Complex joined the national list in 1996 near Shanghai City. Shanghai Bund Architecture Complex lies within Shanghai City at 31.2435 N, 121.4859 E. Shanghai Bund Architecture Complex is recorded as 1906-1937 landmark in Huangpu District.
+Shanghai Bund Architecture Complex is a 1906-1937 landmark recorded in Shanghai City. Shanghai Bund Architecture Complex preserves European Architecture features in Huangpu District. Shanghai Bund Architecture Complex joined the national list in 1996 near Shanghai City. Shanghai Bund Architecture Complex belongs to the 1906-1937 landmark heritage of Shanghai City. Shanghai Bund Architecture Complex is recorded as 1906-1937 landmark in Huangpu District.
 
 ## History
 Shanghai Bund Architecture Complex has 1906-1937 origins in Shanghai City. Shanghai Bund Architecture Complex keeps European Architecture traditions near Shanghai City. Local records place Shanghai Bund Architecture Complex within Huangpu District history. Shanghai Bund Architecture Complex carries European Architecture heritage in Huangpu District, Shanghai City. Shanghai Bund Architecture Complex remains a landmark landmark in Huangpu District, Shanghai City.

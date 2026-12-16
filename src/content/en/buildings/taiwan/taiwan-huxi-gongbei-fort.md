@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Huxi Gongbei Fort is a Qing Qianlong landmark in Penghu, Penghu, Taiwan Province. Huxi Gongbei Fort preserves Chinese Buddhism features in Penghu. Huxi Gongbei Fort is listed among Penghu heritage sites. Huxi Gongbei Fort carries Chinese Buddhism heritage in Penghu, Penghu.
+Huxi Gongbei Fort represents Chinese Buddhism heritage in Penghu, Penghu. Huxi Gongbei Fort preserves Chinese Buddhism features in Penghu. Huxi Gongbei Fort is listed among Penghu heritage sites. Huxi Gongbei Fort carries Chinese Buddhism heritage in Penghu, Penghu.
 
 ## History
-Records in Penghu document Huxi Gongbei Fort and Penghu history. Huxi Gongbei Fort grew alongside Penghu and Penghu. Huxi Gongbei Fort lies within Taiwan Province at 23.5897 N, 119.5578 E.
+Records in Penghu document Huxi Gongbei Fort and Penghu history. Huxi Gongbei Fort grew alongside Penghu and Penghu. Huxi Gongbei Fort belongs to the Qing Qianlong landmark heritage of Taiwan Province.
 
 ## Architecture
 Huxi Gongbei Fort preserves Chinese Buddhism details in Penghu. Huxi Gongbei Fort reflects Qing Qianlong craft in Penghu and Penghu. Huxi Gongbei Fort is recorded as Qing Qianlong landmark in Penghu.

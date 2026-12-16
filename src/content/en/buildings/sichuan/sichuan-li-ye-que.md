@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Li Ye Que represents Stone Gate heritage in Zitong County, Mianyang City. Li Ye Que lies in Sichuan Province, within Mianyang City and Zitong County. Li Ye Que joined the national list in 2006 near Mianyang City. Li Ye Que remains a building landmark in Zitong County, Mianyang City.
+Li Ye Que is a Han building recorded in Mianyang City. Li Ye Que lies in Sichuan Province, within Mianyang City and Zitong County. Li Ye Que joined the national list in 2006 near Mianyang City. Li Ye Que remains a building landmark in Zitong County, Mianyang City.
 
 ## History
 Archives in Mianyang City link Li Ye Que to Zitong County. Li Ye Que shaped the Zitong County landscape across the Han era. Records for Li Ye Que place it in Zitong County, Mianyang City.

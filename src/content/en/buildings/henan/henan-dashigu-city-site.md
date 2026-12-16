@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dashigu City Site is a Xia-Shang site in Xingyang City, Zhengzhou City, Henan Province. Dashigu City Site belongs to the Xia-Shang site group of Xingyang City. Dashigu City Site joined the national list in 2006 near Zhengzhou City. Records for Dashigu City Site place it in Xingyang City, Zhengzhou City.
+Dashigu City Site represents City Wall heritage in Xingyang City, Zhengzhou City. Dashigu City Site belongs to the Xia-Shang site group of Xingyang City. Dashigu City Site joined the national list in 2006 near Zhengzhou City. Records for Dashigu City Site place it in Xingyang City, Zhengzhou City.
 
 ## History
 Dashigu City Site has Xia-Shang origins in Zhengzhou City. Dashigu City Site grew alongside Zhengzhou City and Xingyang City. Dashigu City Site and Zhengzhou City heritage groups share City Wall links.

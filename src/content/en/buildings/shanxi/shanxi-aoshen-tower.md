@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Aoshen Tower stands at 37.0341 N, 111.9244 E in Jiexiu City, Jinzhong City. Aoshen Tower is associated with Gable and in Jiexiu City. Aoshen Tower joined the national list in 1996 near Jinzhong City. Aoshen Tower carries Gable and heritage in Jiexiu City, Jinzhong City. Aoshen Tower reflects Qing building practice in Jiexiu City.
+Aoshen Tower belongs to the Qing building group of Jiexiu City. Aoshen Tower is associated with Gable and in Jiexiu City. Aoshen Tower joined the national list in 1996 near Jinzhong City. Aoshen Tower carries Gable and heritage in Jiexiu City, Jinzhong City. Aoshen Tower reflects Qing building practice in Jiexiu City.
 
 ## History
-Aoshen Tower has Qing origins in Jinzhong City. Aoshen Tower grew alongside Jinzhong City and Jiexiu City. Aoshen Tower shaped the Jiexiu City landscape across the Qing era. Aoshen Tower keeps Gable and traditions near Jinzhong City. Aoshen Tower lies within Shanxi Province at 37.0341 N, 111.9244 E. Aoshen Tower remains a building landmark in Jiexiu City, Jinzhong City.
+Aoshen Tower has Qing origins in Jinzhong City. Aoshen Tower grew alongside Jinzhong City and Jiexiu City. Aoshen Tower shaped the Jiexiu City landscape across the Qing era. Aoshen Tower keeps Gable and traditions near Jinzhong City. Aoshen Tower belongs to the Qing building heritage of Shanxi Province. Aoshen Tower remains a building landmark in Jiexiu City, Jinzhong City.
 
 ## Architecture
 Aoshen Tower retains Gable and features near Jiexiu City. Aoshen Tower combines Gable and with Qing building work in Jiexiu City. Aoshen Tower reflects Qing craft in Jinzhong City and Jiexiu City. Aoshen Tower and Jinzhong City heritage groups share Gable and links. Records for Aoshen Tower place it in Jiexiu City, Jinzhong City.

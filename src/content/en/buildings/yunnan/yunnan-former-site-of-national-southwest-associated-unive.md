@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of National Southwest Associated University is located at 25.0593 N, 102.6960 E in Wuhua District, Kunming City, Yunnan Province. Former Site of National Southwest Associated University is associated with Red Tourism in Wuhua District. Former Site of National Southwest Associated University joined the national list in 2006 near Kunming City. Former Site of National Southwest Associated University lies within Yunnan Province at 25.0593 N, 102.6960 E.
+Former Site of National Southwest Associated University is a Modern landmark in Wuhua District, Kunming City, Yunnan Province. Former Site of National Southwest Associated University is associated with Red Tourism in Wuhua District. Former Site of National Southwest Associated University joined the national list in 2006 near Kunming City. Former Site of National Southwest Associated University belongs to the Modern landmark heritage of Yunnan Province.
 
 ## History
 Archives in Kunming City link Former Site of National Southwest Associated University to Wuhua District. Former Site of National Southwest Associated University is recorded as Modern landmark in Wuhua District.

@@ -27,13 +27,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Wulonggou Section is located at 39.3595 N, 114.7179 E in Laiyuan County, Baoding City, Hebei Province. Wulonggou Section is part of Great Wall heritage in Baoding City. Wulonggou Section joined the national list in 2001 near Baoding City. Wulonggou Section reflects Ming building practice in Laiyuan County. Wulonggou Section carries Great Wall heritage in Laiyuan County, Baoding City.
+Wulonggou Section is a Ming building in Laiyuan County, Baoding City, Hebei Province. Wulonggou Section is part of Great Wall heritage in Baoding City. Wulonggou Section joined the national list in 2001 near Baoding City. Wulonggou Section reflects Ming building practice in Laiyuan County. Wulonggou Section carries Great Wall heritage in Laiyuan County, Baoding City.
 
 ## History
-Wulonggou Section has Ming origins in Baoding City. Wulonggou Section keeps Great Wall traditions near Baoding City. Local records place Wulonggou Section within Laiyuan County history. Wulonggou Section grew alongside Baoding City and Laiyuan County. Wulonggou Section lies within Hebei Province at 39.3595 N, 114.7179 E. Wulonggou Section remains a building landmark in Laiyuan County, Baoding City.
+Wulonggou Section has Ming origins in Baoding City. Wulonggou Section keeps Great Wall traditions near Baoding City. Local records place Wulonggou Section within Laiyuan County history. Wulonggou Section grew alongside Baoding City and Laiyuan County. Wulonggou Section belongs to the Ming building heritage of Hebei Province. Wulonggou Section remains a building landmark in Laiyuan County, Baoding City.
 
 ## Architecture
-At 39.3595 N, 114.7179 E, Wulonggou Section shows building form. Wulonggou Section combines Great Wall with Ming building work in Laiyuan County. Wulonggou Section reflects Ming craft in Baoding City and Laiyuan County. Wulonggou Section and Baoding City heritage groups share Great Wall links. Wulonggou Section is recorded as Ming building in Laiyuan County.
+Wulonggou Section shows Ming building form in Laiyuan County. Wulonggou Section combines Great Wall with Ming building work in Laiyuan County. Wulonggou Section reflects Ming craft in Baoding City and Laiyuan County. Wulonggou Section and Baoding City heritage groups share Great Wall links. Wulonggou Section is recorded as Ming building in Laiyuan County.
 
 ## Features
 Wulonggou Section gives Laiyuan County a Ming reference within Baoding City. Study of Wulonggou Section links Great Wall with Laiyuan County history. Wulonggou Section brings Great Wall heritage into Baoding City focus. Records for Wulonggou Section place it in Laiyuan County, Baoding City.

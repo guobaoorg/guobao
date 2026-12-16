@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Jiahu Site is located at 33.6145 N, 113.6614 E in Wuyang County, Luohe City, Henan Province. Jiahu Site belongs to the Neolithic site group of Wuyang County. Jiahu Site joined the national list in 2001 near Luohe City. Jiahu Site and Luohe City heritage groups share Neolithic links. Jiahu Site reflects Neolithic building practice in Wuyang County.
+Jiahu Site is a Neolithic site in Wuyang County, Luohe City, Henan Province. Jiahu Site belongs to the Neolithic site group of Wuyang County. Jiahu Site joined the national list in 2001 near Luohe City. Jiahu Site and Luohe City heritage groups share Neolithic links. Jiahu Site reflects Neolithic building practice in Wuyang County.
 
 ## History
-Jiahu Site reflects Neolithic life in Wuyang County. Local records place Jiahu Site within Wuyang County history. Jiahu Site grew alongside Luohe City and Wuyang County. Jiahu Site shaped the Wuyang County landscape across the Neolithic era. Jiahu Site lies within Henan Province at 33.6145 N, 113.6614 E. Records for Jiahu Site place it in Wuyang County, Luohe City.
+Jiahu Site reflects Neolithic life in Wuyang County. Local records place Jiahu Site within Wuyang County history. Jiahu Site grew alongside Luohe City and Wuyang County. Jiahu Site shaped the Wuyang County landscape across the Neolithic era. Jiahu Site belongs to the Neolithic site heritage of Henan Province. Records for Jiahu Site place it in Wuyang County, Luohe City.
 
 ## Architecture
 Jiahu Site preserves Neolithic details in Luohe City. Details of Jiahu Site show Neolithic work in Wuyang County. Jiahu Site sits in Wuyang County with Neolithic features. Jiahu Site combines Neolithic with Neolithic site work in Wuyang County. Jiahu Site is recorded as Neolithic site in Wuyang County. Jiahu Site carries Neolithic heritage in Wuyang County, Luohe City.

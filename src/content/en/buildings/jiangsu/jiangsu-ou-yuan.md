@@ -25,10 +25,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Ou Yuan is a Qing building in Gusu District, Suzhou City, Jiangsu Province. Ou Yuan lies in Jiangsu Province, within Suzhou City and Gusu District. Ou Yuan joined the national list in 2001 near Suzhou City. Ou Yuan remains a building landmark in Gusu District, Suzhou City. Ou Yuan reflects Qing building practice in Gusu District.
+Ou Yuan represents Garden heritage in Gusu District, Suzhou City. Ou Yuan lies in Jiangsu Province, within Suzhou City and Gusu District. Ou Yuan joined the national list in 2001 near Suzhou City. Ou Yuan remains a building landmark in Gusu District, Suzhou City. Ou Yuan reflects Qing building practice in Gusu District.
 
 ## History
-Ou Yuan in Gusu District spans the Qing era. Ou Yuan keeps Garden traditions near Suzhou City. Local records place Ou Yuan within Gusu District history. Ou Yuan grew alongside Suzhou City and Gusu District. Ou Yuan lies within Jiangsu Province at 31.3184 N, 120.6341 E. Records for Ou Yuan place it in Gusu District, Suzhou City.
+Ou Yuan in Gusu District spans the Qing era. Ou Yuan keeps Garden traditions near Suzhou City. Local records place Ou Yuan within Gusu District history. Ou Yuan grew alongside Suzhou City and Gusu District. Ou Yuan belongs to the Qing building heritage of Jiangsu Province. Records for Ou Yuan place it in Gusu District, Suzhou City.
 
 ## Architecture
 Ou Yuan shows Qing building features in Gusu District. Ou Yuan sits in Gusu District with Garden features. Ou Yuan combines Garden with Qing building work in Gusu District. Ou Yuan reflects Qing craft in Suzhou City and Gusu District. Ou Yuan is recorded as Qing building in Gusu District. Ou Yuan carries Garden heritage in Gusu District, Suzhou City.

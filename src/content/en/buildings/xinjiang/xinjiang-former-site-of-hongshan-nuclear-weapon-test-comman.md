@@ -28,7 +28,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Hongshan Nuclear Weapon Test Command Center is a 1966 landmark in Heshuo County, Bayingolin Mongolian Autonomous Prefecture, Xinjiang Uygur Autonomous Region. Former Site of Hongshan Nuclear Weapon Test Command Center is associated with Revolutionary Site in Heshuo County. Former Site of Hongshan Nuclear Weapon Test Command Center joined the national list in 2013 near Bayingolin Mongolian Autonomous Prefecture. Former Site of Hongshan Nuclear Weapon Test Command Center lies within Xinjiang Uygur Autonomous Region at 42.2672 N, 86.8615 E.
+Former Site of Hongshan Nuclear Weapon Test Command Center represents Revolutionary Site heritage in Heshuo County, Bayingolin Mongolian Autonomous Prefecture. Former Site of Hongshan Nuclear Weapon Test Command Center is associated with Revolutionary Site in Heshuo County. Former Site of Hongshan Nuclear Weapon Test Command Center joined the national list in 2013 near Bayingolin Mongolian Autonomous Prefecture. Former Site of Hongshan Nuclear Weapon Test Command Center belongs to the 1966 landmark heritage of Xinjiang Uygur Autonomous Region.
 
 ## History
 Former Site of Hongshan Nuclear Weapon Test Command Center reflects 1966 life in Heshuo County.

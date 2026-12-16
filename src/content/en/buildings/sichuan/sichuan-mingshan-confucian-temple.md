@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Mingshan Confucian Temple is located at 30.0725 N, 103.1071 E in Mingshan District, Ya'an City, Sichuan Province. Mingshan Confucian Temple lies in Sichuan Province, within Ya'an City and Mingshan District. Mingshan Confucian Temple joined the national list in 2013 near Ya'an City. Mingshan Confucian Temple reflects Qing building practice in Mingshan District.
+Mingshan Confucian Temple is a Qing building in Mingshan District, Ya'an City, Sichuan Province. Mingshan Confucian Temple lies in Sichuan Province, within Ya'an City and Mingshan District. Mingshan Confucian Temple joined the national list in 2013 near Ya'an City. Mingshan Confucian Temple reflects Qing building practice in Mingshan District.
 
 ## History
-Records in Ya'an City document Mingshan Confucian Temple and Mingshan District history. Mingshan Confucian Temple grew alongside Ya'an City and Mingshan District.
+Records in Ya'an City document Mingshan Confucian Temple and Mingshan District history. Mingshan Confucian Temple grew alongside Ya'an City and Mingshan District. Mingshan Confucian Temple and Ya'an City heritage groups share Confucian Architecture links.
 
 ## Architecture
 Mingshan Confucian Temple retains Confucian Architecture features near Mingshan District. Mingshan Confucian Temple sits in Mingshan District with Confucian Architecture features.

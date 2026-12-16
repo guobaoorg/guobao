@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiulichu Tomb Group is located at 29.4436 N, 111.6420 E in Linli County, Changde City, Hunan Province. Jiulichu Tomb Group lies in Hunan Province, within Changde City and Linli County. Jiulichu Tomb Group joined the national list in 2013 near Changde City. Jiulichu Tomb Group and Changde City heritage groups share Chu Culture links.
+Jiulichu Tomb Group is a Warring-States tomb in Linli County, Changde City, Hunan Province. Jiulichu Tomb Group lies in Hunan Province, within Changde City and Linli County. Jiulichu Tomb Group joined the national list in 2013 near Changde City. Jiulichu Tomb Group and Changde City heritage groups share Chu Culture links.
 
 ## History
-Archives in Changde City link Jiulichu Tomb Group to Linli County. Jiulichu Tomb Group keeps Chu Culture traditions near Changde City.
+Archives in Changde City link Jiulichu Tomb Group to Linli County. Jiulichu Tomb Group keeps Chu Culture traditions near Changde City. Jiulichu Tomb Group belongs to the Warring-States tomb heritage of Hunan Province.
 
 ## Architecture
 Jiulichu Tomb Group preserves Chu Culture details in Changde City. Jiulichu Tomb Group combines Chu Culture with Warring-States tomb work in Linli County.

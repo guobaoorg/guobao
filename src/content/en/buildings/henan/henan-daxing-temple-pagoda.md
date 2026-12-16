@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Daxing Temple Pagoda represents Dense-eave Style heritage in Neihuang County, Anyang City. Daxing Temple Pagoda preserves Dense-eave Style features in Neihuang County. Daxing Temple Pagoda joined the national list in 2013 near Anyang City. Records for Daxing Temple Pagoda place it in Neihuang County, Anyang City.
+Daxing Temple Pagoda is a Song building recorded in Anyang City. Daxing Temple Pagoda preserves Dense-eave Style features in Neihuang County. Daxing Temple Pagoda joined the national list in 2013 near Anyang City. Records for Daxing Temple Pagoda place it in Neihuang County, Anyang City.
 
 ## History
 Records in Anyang City document Daxing Temple Pagoda and Neihuang County history. Local records place Daxing Temple Pagoda within Neihuang County history. Daxing Temple Pagoda reflects Song building practice in Neihuang County.

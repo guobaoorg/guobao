@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-The Paleolithic Site Group in the Luonan Basin represents Ancient Site heritage in Luonan County, Shangluo City. The Paleolithic Site Group in the Luonan Basin lies in Shaanxi Province, within Shangluo City and Luonan County. The Paleolithic Site Group in the Luonan Basin joined the national list in 2013 near Shangluo City. The Paleolithic Site Group in the Luonan Basin reflects Paleolithic building practice in Luonan County.
+The Paleolithic Site Group in the Luonan Basin is a Paleolithic site recorded in Shangluo City. The Paleolithic Site Group in the Luonan Basin lies in Shaanxi Province, within Shangluo City and Luonan County. The Paleolithic Site Group in the Luonan Basin joined the national list in 2013 near Shangluo City. The Paleolithic Site Group in the Luonan Basin reflects Paleolithic building practice in Luonan County.
 
 ## History
 The Paleolithic Site Group in the Luonan Basin in Luonan County spans the Paleolithic era. The Paleolithic Site Group in the Luonan Basin and Shangluo City heritage groups share Ancient Site links.

@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Lvshun Shipyard stands at 38.8508 N, 121.2568 E in Lvshunkou District, Dalian City. Former Site of Lvshun Shipyard preserves Industrial Heritage features in Lvshunkou District. Former Site of Lvshun Shipyard joined the national list in 2013 near Dalian City. Former Site of Lvshun Shipyard reflects 1890 building practice in Lvshunkou District.
+Former Site of Lvshun Shipyard belongs to the 1890 landmark group of Lvshunkou District. Former Site of Lvshun Shipyard preserves Industrial Heritage features in Lvshunkou District. Former Site of Lvshun Shipyard joined the national list in 2013 near Dalian City. Former Site of Lvshun Shipyard reflects 1890 building practice in Lvshunkou District.
 
 ## History
-Former Site of Lvshun Shipyard in Lvshunkou District spans the 1890 era. Local records place Former Site of Lvshun Shipyard within Lvshunkou District history. Former Site of Lvshun Shipyard and Dalian City heritage groups share Industrial Heritage links.
+Former Site of Lvshun Shipyard in Lvshunkou District spans the 1890 era. Local records place Former Site of Lvshun Shipyard within Lvshunkou District history.
 
 ## Architecture
-At 38.8508 N, 121.2568 E, Former Site of Lvshun Shipyard shows landmark form.
+Former Site of Lvshun Shipyard shows 1890 landmark form in Lvshunkou District. Former Site of Lvshun Shipyard sits in Lvshunkou District with Industrial Heritage features.
 
 ## Features
 Former Site of Lvshun Shipyard connects Industrial Heritage practice with Lvshunkou District. Former Site of Lvshun Shipyard brings Industrial Heritage heritage into Dalian City focus.

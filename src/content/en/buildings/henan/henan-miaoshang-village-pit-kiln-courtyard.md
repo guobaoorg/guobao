@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Miaoshang Village Pit Kiln Courtyard is located at 34.6151 N, 111.2069 E in Shaanxi County, Sanmenxia City, Henan Province. Miaoshang Village Pit Kiln Courtyard is associated with Residence in Shaanxi County. Miaoshang Village Pit Kiln Courtyard joined the national list in 2013 near Sanmenxia City. Miaoshang Village Pit Kiln Courtyard is recorded as Republic building in Shaanxi County.
+Miaoshang Village Pit Kiln Courtyard is a Republic building in Shaanxi County, Sanmenxia City, Henan Province. Miaoshang Village Pit Kiln Courtyard is associated with Residence in Shaanxi County. Miaoshang Village Pit Kiln Courtyard joined the national list in 2013 near Sanmenxia City. Miaoshang Village Pit Kiln Courtyard is recorded as Republic building in Shaanxi County.
 
 ## History
-Miaoshang Village Pit Kiln Courtyard in Shaanxi County spans the Republic era. Miaoshang Village Pit Kiln Courtyard shaped the Shaanxi County landscape across the Republic era. Miaoshang Village Pit Kiln Courtyard lies within Henan Province at 34.6151 N, 111.2069 E.
+Miaoshang Village Pit Kiln Courtyard in Shaanxi County spans the Republic era. Miaoshang Village Pit Kiln Courtyard shaped the Shaanxi County landscape across the Republic era. Miaoshang Village Pit Kiln Courtyard belongs to the Republic building heritage of Henan Province.
 
 ## Architecture
 Miaoshang Village Pit Kiln Courtyard in Shaanxi County shows building form from the Republic era.

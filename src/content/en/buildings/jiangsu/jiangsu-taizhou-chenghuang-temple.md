@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Taizhou Chenghuang Temple stands at 32.4924 N, 119.9179 E in Hailing District, Taizhou City. Taizhou Chenghuang Temple lies in Jiangsu Province, within Taizhou City and Hailing District. Taizhou Chenghuang Temple joined the national list in 2006 near Taizhou City. Taizhou Chenghuang Temple and Taizhou City heritage groups share Painted Decoration links.
+Taizhou Chenghuang Temple belongs to the Ming-Qing building group of Hailing District. Taizhou Chenghuang Temple lies in Jiangsu Province, within Taizhou City and Hailing District. Taizhou Chenghuang Temple joined the national list in 2006 near Taizhou City. Taizhou Chenghuang Temple and Taizhou City heritage groups share Painted Decoration links.
 
 ## History
 Taizhou Chenghuang Temple has Ming-Qing origins in Taizhou City. Taizhou Chenghuang Temple keeps Painted Decoration traditions near Taizhou City. Taizhou Chenghuang Temple reflects Ming-Qing building practice in Hailing District.

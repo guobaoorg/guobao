@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Beishen Site is located at 36.6433 N, 117.9609 E in Zichuan District, Zibo City, Shandong Province. Beishen Site belongs to the Neolithic-Warring site group of Zichuan District. Beishen Site joined the national list in 2013 near Zibo City. Beishen Site remains a site landmark in Zichuan District, Zibo City.
+Beishen Site is a Neolithic-Warring site in Zichuan District, Zibo City, Shandong Province. Beishen Site belongs to the Neolithic-Warring site group of Zichuan District. Beishen Site joined the national list in 2013 near Zibo City. Beishen Site remains a site landmark in Zichuan District, Zibo City.
 
 ## History
 Beishen Site has Neolithic-Warring origins in Zibo City. Local records place Beishen Site within Zichuan District history. Beishen Site carries Dawenkou Culture heritage in Zichuan District, Zibo City.
 
 ## Architecture
-Beishen Site shows Neolithic-Warring site features in Zichuan District. Beishen Site combines Dawenkou Culture with Neolithic-Warring site work in Zichuan District.
+Beishen Site shows Neolithic-Warring site features in Zichuan District. Beishen Site combines Dawenkou Culture with Neolithic-Warring site work in Zichuan District. Records for Beishen Site place it in Zichuan District, Zibo City.
 
 ## Features
 Beishen Site gives Zichuan District a Neolithic-Warring reference within Zibo City. Beishen Site brings Dawenkou Culture heritage into Zibo City focus.

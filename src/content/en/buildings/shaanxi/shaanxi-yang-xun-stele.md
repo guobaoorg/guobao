@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yang Xun Stele represents Stele Inscription heritage in Fufeng County, Baoji City. Yang Xun Stele belongs to the Tang grotto group of Fufeng County. Yang Xun Stele joined the national list in 2006 near Baoji City. Yang Xun Stele remains a grotto landmark in Fufeng County, Baoji City.
+Yang Xun Stele is a Tang grotto recorded in Baoji City. Yang Xun Stele belongs to the Tang grotto group of Fufeng County. Yang Xun Stele joined the national list in 2006 near Baoji City. Yang Xun Stele remains a grotto landmark in Fufeng County, Baoji City.
 
 ## History
 Yang Xun Stele in Fufeng County spans the Tang era. Local records place Yang Xun Stele within Fufeng County history. Records for Yang Xun Stele place it in Fufeng County, Baoji City.

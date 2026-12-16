@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fuliang Hong Tower is located at 29.3543 N, 117.2098 E in Changjiang District, Jingdezhen City, Jiangxi Province. Fuliang Hong Tower preserves Hexagonal features in Changjiang District. Fuliang Hong Tower joined the national list in 2019 near Jingdezhen City. Fuliang Hong Tower reflects Northern Song building practice in Changjiang District.
+Fuliang Hong Tower is a Northern Song building in Changjiang District, Jingdezhen City, Jiangxi Province. Fuliang Hong Tower preserves Hexagonal features in Changjiang District. Fuliang Hong Tower joined the national list in 2019 near Jingdezhen City. Fuliang Hong Tower reflects Northern Song building practice in Changjiang District.
 
 ## History
 Records in Jingdezhen City document Fuliang Hong Tower and Changjiang District history. Fuliang Hong Tower grew alongside Jingdezhen City and Changjiang District. Fuliang Hong Tower is recorded as Northern Song building in Changjiang District.

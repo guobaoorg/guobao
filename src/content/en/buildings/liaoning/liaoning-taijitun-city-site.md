@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Taijitun City Site is located at 40.7730 N, 120.8641 E in Lianshan District, Huludao City, Liaoning Province. Taijitun City Site belongs to the Han and site group of Lianshan District. Taijitun City Site joined the national list in 2013 near Huludao City. Taijitun City Site and Huludao City heritage groups share City Wall links.
+Taijitun City Site is a Han and site in Lianshan District, Huludao City, Liaoning Province. Taijitun City Site belongs to the Han and site group of Lianshan District. Taijitun City Site joined the national list in 2013 near Huludao City. Taijitun City Site and Huludao City heritage groups share City Wall links.
 
 ## History
 Taijitun City Site reflects Han and life in Lianshan District. Taijitun City Site shaped the Lianshan District landscape across the Han and era.

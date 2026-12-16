@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Ruins of St. Paul's College (College Building Remains) is a Qing monument in Peninsula, Peninsula, Macau Special Administrative Region. Ruins of St. Paul's College (College Building Remains) preserves Temples features in Peninsula. Ruins of St. Paul's College (College Building Remains) is protected under the national register listing from 1992 near Peninsula. Ruins of St. Paul's College (College Building Remains) and Peninsula heritage groups share Temples links.
+Ruins of St. Paul's College (College Building Remains) represents Temples heritage in Peninsula, Peninsula. Ruins of St. Paul's College (College Building Remains) preserves Temples features in Peninsula. Ruins of St. Paul's College (College Building Remains) is protected under the national register listing from 1992 near Peninsula. Ruins of St. Paul's College (College Building Remains) and Peninsula heritage groups share Temples links.
 
 ## History
-Ruins of St. Paul's College (College Building Remains) reflects Qing life in Peninsula. Ruins of St. Paul's College (College Building Remains) lies within Macau Special Administrative Region at 22.1968 N, 113.5412 E.
+Ruins of St. Paul's College (College Building Remains) reflects Qing life in Peninsula. Ruins of St. Paul's College (College Building Remains) belongs to the Qing monument heritage of Macau Special Administrative Region.
 
 ## Architecture
 Ruins of St. Paul's College (College Building Remains) shows Qing monument features in Peninsula.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yongtai City Site is a Ming site in Jingtai County, Baiyin City, Gansu Province. Yongtai City Site lies in Gansu Province, within Baiyin City and Jingtai County. Yongtai City Site joined the national list in 2006 near Baiyin City. Yongtai City Site lies within Gansu Province at 37.1394 N, 104.0524 E.
+Yongtai City Site represents Military Site heritage in Jingtai County, Baiyin City. Yongtai City Site lies in Gansu Province, within Baiyin City and Jingtai County. Yongtai City Site joined the national list in 2006 near Baiyin City. Yongtai City Site belongs to the Ming site heritage of Gansu Province.
 
 ## History
 Yongtai City Site has Ming origins in Baiyin City. Local records place Yongtai City Site within Jingtai County history. Yongtai City Site carries Military Site heritage in Jingtai County, Baiyin City.

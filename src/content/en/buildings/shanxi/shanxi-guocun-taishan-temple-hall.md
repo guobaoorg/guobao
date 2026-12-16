@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Guocun Taishan Temple Hall is a Yuan building in Yanhu District, Yuncheng City, Shanxi Province. Guocun Taishan Temple Hall lies in Shanxi Province, within Yuncheng City and Yanhu District. Guocun Taishan Temple Hall joined the national list in 2006 near Yuncheng City. Records for Guocun Taishan Temple Hall place it in Yanhu District, Yuncheng City.
+Guocun Taishan Temple Hall represents Wooden Structure heritage in Yanhu District, Yuncheng City. Guocun Taishan Temple Hall lies in Shanxi Province, within Yuncheng City and Yanhu District. Guocun Taishan Temple Hall joined the national list in 2006 near Yuncheng City. Records for Guocun Taishan Temple Hall place it in Yanhu District, Yuncheng City.
 
 ## History
 Guocun Taishan Temple Hall in Yanhu District spans the Yuan era. Guocun Taishan Temple Hall grew alongside Yuncheng City and Yanhu District.

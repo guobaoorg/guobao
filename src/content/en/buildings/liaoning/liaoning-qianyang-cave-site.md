@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qianyang Cave Site is located at 39.8615 N, 124.1469 E in Donggang City, Dandong City, Liaoning Province. Qianyang Cave Site preserves Paleolithic features in Donggang City. Qianyang Cave Site joined the national list in 2013 near Dandong City. Qianyang Cave Site remains a site landmark in Donggang City, Dandong City.
+Qianyang Cave Site is a Paleolithic site in Donggang City, Dandong City, Liaoning Province. Qianyang Cave Site preserves Paleolithic features in Donggang City. Qianyang Cave Site joined the national list in 2013 near Dandong City. Qianyang Cave Site remains a site landmark in Donggang City, Dandong City.
 
 ## History
 Qianyang Cave Site reflects Paleolithic life in Donggang City. Qianyang Cave Site shaped the Donggang City landscape across the Paleolithic era. Records for Qianyang Cave Site place it in Donggang City, Dandong City.

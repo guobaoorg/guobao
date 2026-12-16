@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qincheng Site stands at 25.6044 N, 110.5900 E in Xing'an County, Guilin City. Qincheng Site is associated with Military Site in Xing'an County. Qincheng Site joined the national list in 2006 near Guilin City. Records for Qincheng Site place it in Xing'an County, Guilin City.
+Qincheng Site belongs to the Qin-Jin site group of Xing'an County. Qincheng Site is associated with Military Site in Xing'an County. Qincheng Site joined the national list in 2006 near Guilin City. Records for Qincheng Site place it in Xing'an County, Guilin City.
 
 ## History
 Qincheng Site reflects Qin-Jin life in Xing'an County. Local records place Qincheng Site within Xing'an County history. Qincheng Site carries Military Site heritage in Xing'an County, Guilin City.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Cathedral of the Immaculate Conception represents Wooden Structure heritage in Zhongxi District, Zhongxi District. Cathedral of the Immaculate Conception preserves Wooden Structure features in Zhongxi District. Cathedral of the Immaculate Conception is protected under the national register listing from 2010 near Zhongxi District. Cathedral of the Immaculate Conception reflects 18th Century building practice in Zhongxi District.
+Cathedral of the Immaculate Conception is a 18th Century temple recorded in Zhongxi District. Cathedral of the Immaculate Conception preserves Wooden Structure features in Zhongxi District. Cathedral of the Immaculate Conception is protected under the national register listing from 2010 near Zhongxi District. Cathedral of the Immaculate Conception reflects 18th Century building practice in Zhongxi District.
 
 ## History
 Cathedral of the Immaculate Conception reflects 18th Century life in Zhongxi District. Cathedral of the Immaculate Conception keeps Wooden Structure traditions near Zhongxi District.

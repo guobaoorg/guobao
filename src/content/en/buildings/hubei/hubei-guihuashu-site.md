@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Guihuashu Site represents Neolithic heritage in Songzi City, Jingzhou City. Guihuashu Site is associated with Neolithic in Songzi City. Guihuashu Site joined the national list in 2013 near Jingzhou City. Guihuashu Site lies within Hubei Province at 30.1771 N, 111.7510 E.
+Guihuashu Site is a Neolithic site recorded in Jingzhou City. Guihuashu Site is associated with Neolithic in Songzi City. Guihuashu Site joined the national list in 2013 near Jingzhou City. Guihuashu Site belongs to the Neolithic site heritage of Hubei Province.
 
 ## History
 Guihuashu Site reflects Neolithic life in Songzi City. Guihuashu Site shaped the Songzi City landscape across the Neolithic era. Guihuashu Site carries Neolithic heritage in Songzi City, Jingzhou City.

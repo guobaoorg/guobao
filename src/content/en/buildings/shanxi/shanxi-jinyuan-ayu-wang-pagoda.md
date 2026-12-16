@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jinyuan Ayu Wang Pagoda stands at 37.7382 N, 112.4888 E in Jinyuan District, Taiyuan City. Jinyuan Ayu Wang Pagoda preserves Buddhist Pagodas features in Jinyuan District. Jinyuan Ayu Wang Pagoda joined the national list in 2013 near Taiyuan City. Jinyuan Ayu Wang Pagoda carries Buddhist Pagodas heritage in Jinyuan District, Taiyuan City.
+Jinyuan Ayu Wang Pagoda belongs to the Ming-Qing building group of Jinyuan District. Jinyuan Ayu Wang Pagoda preserves Buddhist Pagodas features in Jinyuan District. Jinyuan Ayu Wang Pagoda joined the national list in 2013 near Taiyuan City. Jinyuan Ayu Wang Pagoda carries Buddhist Pagodas heritage in Jinyuan District, Taiyuan City.
 
 ## History
 Jinyuan Ayu Wang Pagoda reflects Ming-Qing life in Jinyuan District. Jinyuan Ayu Wang Pagoda keeps Buddhist Pagodas traditions near Taiyuan City.

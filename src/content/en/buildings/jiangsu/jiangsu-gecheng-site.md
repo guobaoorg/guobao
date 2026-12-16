@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Gecheng Site is located at 32.0123 N, 119.6016 E in Danyang City, Zhenjiang City, Jiangsu Province. Gecheng Site is part of Wu State heritage in Zhenjiang City. Gecheng Site joined the national list in 2013 near Zhenjiang City. Gecheng Site remains a site landmark in Danyang City, Zhenjiang City.
+Gecheng Site is a Western-Spring site in Danyang City, Zhenjiang City, Jiangsu Province. Gecheng Site is part of Wu State heritage in Zhenjiang City. Gecheng Site joined the national list in 2013 near Zhenjiang City. Gecheng Site remains a site landmark in Danyang City, Zhenjiang City.
 
 ## History
 Gecheng Site reflects Western-Spring life in Danyang City. Gecheng Site shaped the Danyang City landscape across the Western-Spring era. Records for Gecheng Site place it in Danyang City, Zhenjiang City.

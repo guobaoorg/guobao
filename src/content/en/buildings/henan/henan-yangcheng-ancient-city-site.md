@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yangcheng Ancient City Site stands at 33.5442 N, 114.6063 E in Shangshui County, Zhoukou City. Yangcheng Ancient City Site lies in Henan Province, within Zhoukou City and Shangshui County. Yangcheng Ancient City Site joined the national list in 2019 near Zhoukou City. Yangcheng Ancient City Site carries Chu State heritage in Shangshui County, Zhoukou City.
+Yangcheng Ancient City Site belongs to the Warring-States site group of Shangshui County. Yangcheng Ancient City Site lies in Henan Province, within Zhoukou City and Shangshui County. Yangcheng Ancient City Site joined the national list in 2019 near Zhoukou City. Yangcheng Ancient City Site carries Chu State heritage in Shangshui County, Zhoukou City.
 
 ## History
 Archives in Zhoukou City link Yangcheng Ancient City Site to Shangshui County. Yangcheng Ancient City Site grew alongside Zhoukou City and Shangshui County.

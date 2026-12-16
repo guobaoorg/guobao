@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Sanhe Zhongshan Memorial Hall is a 1929 landmark in Dapu County, Meizhou City, Guangdong Province. Sanhe Zhongshan Memorial Hall is part of Sun Yat-sen heritage in Meizhou City. Sanhe Zhongshan Memorial Hall joined the national list in 2019 near Meizhou City. Sanhe Zhongshan Memorial Hall is recorded as 1929 landmark in Dapu County.
+Sanhe Zhongshan Memorial Hall represents Sun Yat-sen heritage in Dapu County, Meizhou City. Sanhe Zhongshan Memorial Hall is part of Sun Yat-sen heritage in Meizhou City. Sanhe Zhongshan Memorial Hall joined the national list in 2019 near Meizhou City. Sanhe Zhongshan Memorial Hall is recorded as 1929 landmark in Dapu County.
 
 ## History
 Sanhe Zhongshan Memorial Hall has 1929 origins in Meizhou City. Sanhe Zhongshan Memorial Hall keeps Sun Yat-sen traditions near Meizhou City.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Victory Memorial Hall of Anti Japanese War is a Republic landmark in Wuhua District, Kunming City, Yunnan Province. Victory Memorial Hall of Anti Japanese War belongs to the Republic landmark group of Wuhua District. Victory Memorial Hall of Anti Japanese War joined the national list in 2006 near Kunming City. Victory Memorial Hall of Anti Japanese War remains a landmark landmark in Wuhua District, Kunming City.
+Victory Memorial Hall of Anti Japanese War represents Gable and heritage in Wuhua District, Kunming City. Victory Memorial Hall of Anti Japanese War belongs to the Republic landmark group of Wuhua District. Victory Memorial Hall of Anti Japanese War joined the national list in 2006 near Kunming City. Victory Memorial Hall of Anti Japanese War remains a landmark landmark in Wuhua District, Kunming City.
 
 ## History
 Victory Memorial Hall of Anti Japanese War reflects Republic life in Wuhua District. Records for Victory Memorial Hall of Anti Japanese War place it in Wuhua District, Kunming City.

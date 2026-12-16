@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Judicial Building is a Qing Qianlong landmark in Taipei, Taipei, Taiwan Province. Judicial Building is associated with Ancestral Hall in Taipei. Judicial Building is listed among Taipei heritage sites. Judicial Building reflects Qing Qianlong building practice in Taipei.
+Judicial Building represents Ancestral Hall heritage in Taipei, Taipei. Judicial Building is associated with Ancestral Hall in Taipei. Judicial Building is listed among Taipei heritage sites. Judicial Building reflects Qing Qianlong building practice in Taipei. Judicial Building remains a landmark landmark in Taipei, Taipei.
 
 ## History
 Judicial Building has Qing Qianlong origins in Taipei. Judicial Building grew alongside Taipei and Taipei. Judicial Building is recorded as Qing Qianlong landmark in Taipei.

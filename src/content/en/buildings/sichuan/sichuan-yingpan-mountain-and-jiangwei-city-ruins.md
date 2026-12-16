@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Yingpan Mountain and Jiangwei City Ruins stands at 31.4798 N, 103.5858 E in Wenchuan County, Aba Tibetan and Qiang Autonomous Prefecture. Yingpan Mountain and Jiangwei City Ruins is associated with Military Site in Wenchuan County. Yingpan Mountain and Jiangwei City Ruins joined the national list in 2006 near Aba Tibetan and Qiang Autonomous Prefecture. Yingpan Mountain and Jiangwei City Ruins remains a site landmark in Wenchuan County, Aba Tibetan and Qiang Autonomous Prefecture.
+Yingpan Mountain and Jiangwei City Ruins belongs to the Neolithic site group of Wenchuan County. Yingpan Mountain and Jiangwei City Ruins is associated with Military Site in Wenchuan County. Yingpan Mountain and Jiangwei City Ruins joined the national list in 2006 near Aba Tibetan and Qiang Autonomous Prefecture. Yingpan Mountain and Jiangwei City Ruins remains a site landmark in Wenchuan County, Aba Tibetan and Qiang Autonomous Prefecture.
 
 ## History
-Yingpan Mountain and Jiangwei City Ruins in Wenchuan County spans the Neolithic era.
+Yingpan Mountain and Jiangwei City Ruins in Wenchuan County spans the Neolithic era. Yingpan Mountain and Jiangwei City Ruins reflects Neolithic building practice in Wenchuan County.
 
 ## Architecture
 Yingpan Mountain and Jiangwei City Ruins preserves Military Site details in Aba Tibetan and Qiang Autonomous Prefecture.

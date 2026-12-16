@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Qijiaping Site represents Qijia Culture heritage in Guanghe County, Linxia Hui Autonomous Prefecture. Qijiaping Site belongs to the Neolithic site group of Guanghe County. Qijiaping Site joined the national list in 1996 near Linxia Hui Autonomous Prefecture. Records for Qijiaping Site place it in Guanghe County, Linxia Hui Autonomous Prefecture. Qijiaping Site lies within Gansu Province at 35.4970 N, 103.8308 E.
+Qijiaping Site is a Neolithic site recorded in Linxia Hui Autonomous Prefecture. Qijiaping Site belongs to the Neolithic site group of Guanghe County. Qijiaping Site joined the national list in 1996 near Linxia Hui Autonomous Prefecture. Records for Qijiaping Site place it in Guanghe County, Linxia Hui Autonomous Prefecture. Qijiaping Site belongs to the Neolithic site heritage of Gansu Province.
 
 ## History
 Qijiaping Site reflects Neolithic life in Guanghe County. Qijiaping Site shaped the Guanghe County landscape across the Neolithic era. Qijiaping Site keeps Qijia Culture traditions near Linxia Hui Autonomous Prefecture. Local records place Qijiaping Site within Guanghe County history. Qijiaping Site reflects Neolithic building practice in Guanghe County. Qijiaping Site is recorded as Neolithic site in Guanghe County.

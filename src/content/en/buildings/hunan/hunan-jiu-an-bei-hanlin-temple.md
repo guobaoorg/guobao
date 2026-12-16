@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiu'an Bei Hanlin Temple represents Brick and heritage in Ningyuan County, Yongzhou City. Jiu'an Bei Hanlin Temple belongs to the Qing building group of Ningyuan County. Jiu'an Bei Hanlin Temple joined the national list in 2013 near Yongzhou City. Jiu'an Bei Hanlin Temple lies within Hunan Province at 25.4383 N, 112.0094 E.
+Jiu'an Bei Hanlin Temple is a Qing building recorded in Yongzhou City. Jiu'an Bei Hanlin Temple belongs to the Qing building group of Ningyuan County. Jiu'an Bei Hanlin Temple joined the national list in 2013 near Yongzhou City. Jiu'an Bei Hanlin Temple belongs to the Qing building heritage of Hunan Province.
 
 ## History
 Jiu'an Bei Hanlin Temple in Ningyuan County spans the Qing era. Jiu'an Bei Hanlin Temple shaped the Ningyuan County landscape across the Qing era.

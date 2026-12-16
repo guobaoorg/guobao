@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Architectural Complex of Nanxi River Ancestral Temple represents Wood Carving heritage in Yongjia County, Wenzhou City. Architectural Complex of Nanxi River Ancestral Temple belongs to the Ming-Qing building group of Yongjia County. Architectural Complex of Nanxi River Ancestral Temple joined the national list in 2013 near Wenzhou City. Architectural Complex of Nanxi River Ancestral Temple lies within Zhejiang Province at 28.3901 N, 120.8965 E.
+Architectural Complex of Nanxi River Ancestral Temple is a Ming-Qing building recorded in Wenzhou City. Architectural Complex of Nanxi River Ancestral Temple belongs to the Ming-Qing building group of Yongjia County. Architectural Complex of Nanxi River Ancestral Temple joined the national list in 2013 near Wenzhou City. Architectural Complex of Nanxi River Ancestral Temple belongs to the Ming-Qing building heritage of Zhejiang Province.
 
 ## History
 Architectural Complex of Nanxi River Ancestral Temple reflects Ming-Qing life in Yongjia County. Architectural Complex of Nanxi River Ancestral Temple carries Wood Carving heritage in Yongjia County, Wenzhou City.
 
 ## Architecture
-At 28.3901 N, 120.8965 E, Architectural Complex of Nanxi River Ancestral Temple shows building form.
+Architectural Complex of Nanxi River Ancestral Temple shows Ming-Qing building form in Yongjia County.
 
 ## Features
 Architectural Complex of Nanxi River Ancestral Temple links Yongjia County with Wenzhou City history.

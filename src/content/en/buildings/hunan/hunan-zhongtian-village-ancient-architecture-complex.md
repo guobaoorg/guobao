@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhongtian Village Ancient Architecture Complex represents Residence heritage in Changning City, Hengyang City. Zhongtian Village Ancient Architecture Complex belongs to the Republic building group of Changning City. Zhongtian Village Ancient Architecture Complex joined the national list in 2019 near Hengyang City. Zhongtian Village Ancient Architecture Complex lies within Hunan Province at 26.1746 N, 112.5157 E.
+Zhongtian Village Ancient Architecture Complex is a Republic building recorded in Hengyang City. Zhongtian Village Ancient Architecture Complex belongs to the Republic building group of Changning City. Zhongtian Village Ancient Architecture Complex joined the national list in 2019 near Hengyang City. Zhongtian Village Ancient Architecture Complex belongs to the Republic building heritage of Hunan Province.
 
 ## History
 Zhongtian Village Ancient Architecture Complex has Republic origins in Hengyang City. Zhongtian Village Ancient Architecture Complex shaped the Changning City landscape across the Republic era. Zhongtian Village Ancient Architecture Complex and Hengyang City heritage groups share Residence links.

@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Chengcun Hancheng Site is a Han site in Wuyishan City, Nanping City, Fujian Province. Chengcun Hancheng Site is part of Rammed Earth heritage in Nanping City. Chengcun Hancheng Site joined the national list in 1996 near Nanping City. Chengcun Hancheng Site remains a site landmark in Wuyishan City, Nanping City. Chengcun Hancheng Site lies within Fujian Province at 27.5471 N, 118.0480 E.
+Chengcun Hancheng Site represents Rammed Earth heritage in Wuyishan City, Nanping City. Chengcun Hancheng Site is part of Rammed Earth heritage in Nanping City. Chengcun Hancheng Site joined the national list in 1996 near Nanping City. Chengcun Hancheng Site remains a site landmark in Wuyishan City, Nanping City. Chengcun Hancheng Site belongs to the Han site heritage of Fujian Province.
 
 ## History
 Chengcun Hancheng Site in Wuyishan City spans the Han era. Local records place Chengcun Hancheng Site within Wuyishan City history. Chengcun Hancheng Site grew alongside Nanping City and Wuyishan City. Chengcun Hancheng Site shaped the Wuyishan City landscape across the Han era. Chengcun Hancheng Site carries Rammed Earth heritage in Wuyishan City, Nanping City. Chengcun Hancheng Site is recorded as Han site in Wuyishan City.

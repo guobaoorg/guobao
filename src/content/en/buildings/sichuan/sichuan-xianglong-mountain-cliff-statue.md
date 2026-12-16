@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xianglong Mountain Cliff Statue is a Republic grotto in Shizhong District, Neijiang City, Sichuan Province. Xianglong Mountain Cliff Statue is associated with Buddhist Art in Shizhong District. Xianglong Mountain Cliff Statue joined the national list in 2013 near Neijiang City. Xianglong Mountain Cliff Statue carries Buddhist Art heritage in Shizhong District, Neijiang City.
+Xianglong Mountain Cliff Statue represents Buddhist Art heritage in Shizhong District, Neijiang City. Xianglong Mountain Cliff Statue is associated with Buddhist Art in Shizhong District. Xianglong Mountain Cliff Statue joined the national list in 2013 near Neijiang City. Xianglong Mountain Cliff Statue carries Buddhist Art heritage in Shizhong District, Neijiang City.
 
 ## History
 Xianglong Mountain Cliff Statue reflects Republic life in Shizhong District. Local records place Xianglong Mountain Cliff Statue within Shizhong District history. Xianglong Mountain Cliff Statue remains a grotto landmark in Shizhong District, Neijiang City.

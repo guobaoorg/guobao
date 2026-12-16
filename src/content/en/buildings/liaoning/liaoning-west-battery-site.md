@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-West Battery Site represents Military Site heritage in Xishi District, Yingkou City. West Battery Site lies in Liaoning Province, within Yingkou City and Xishi District. West Battery Site joined the national list in 2006 near Yingkou City. West Battery Site lies within Liaoning Province at 40.6653 N, 122.1688 E.
+West Battery Site is a 1888 landmark recorded in Yingkou City. West Battery Site lies in Liaoning Province, within Yingkou City and Xishi District. West Battery Site joined the national list in 2006 near Yingkou City. West Battery Site belongs to the 1888 landmark heritage of Liaoning Province.
 
 ## History
 Archives in Yingkou City link West Battery Site to Xishi District. Local records place West Battery Site within Xishi District history. West Battery Site and Yingkou City heritage groups share Military Site links.

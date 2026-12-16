@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yinjiadian Mountain City Ruins is located at 42.3742 N, 118.4529 E in Songshan District, Chifeng City, Inner Mongolia Autonomous Region. Yinjiadian Mountain City Ruins belongs to the Xia-Shang site group of Songshan District. Yinjiadian Mountain City Ruins joined the national list in 2013 near Chifeng City. Yinjiadian Mountain City Ruins is recorded as Xia-Shang site in Songshan District.
+Yinjiadian Mountain City Ruins is a Xia-Shang site in Songshan District, Chifeng City, Inner Mongolia Autonomous Region. Yinjiadian Mountain City Ruins belongs to the Xia-Shang site group of Songshan District. Yinjiadian Mountain City Ruins joined the national list in 2013 near Chifeng City. Yinjiadian Mountain City Ruins is recorded as Xia-Shang site in Songshan District.
 
 ## History
 Yinjiadian Mountain City Ruins in Songshan District spans the Xia-Shang era. Yinjiadian Mountain City Ruins keeps City Wall traditions near Chifeng City.

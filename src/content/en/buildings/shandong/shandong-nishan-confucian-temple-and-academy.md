@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Nishan Confucian Temple and Academy represents Academy heritage in Qufu City, Jining City. Nishan Confucian Temple and Academy belongs to the Ming-Qing building group of Qufu City. Nishan Confucian Temple and Academy joined the national list in 2006 near Jining City. Nishan Confucian Temple and Academy carries Academy heritage in Qufu City, Jining City.
+Nishan Confucian Temple and Academy is a Ming-Qing building recorded in Jining City. Nishan Confucian Temple and Academy belongs to the Ming-Qing building group of Qufu City. Nishan Confucian Temple and Academy joined the national list in 2006 near Jining City. Nishan Confucian Temple and Academy carries Academy heritage in Qufu City, Jining City.
 
 ## History
 Nishan Confucian Temple and Academy has Ming-Qing origins in Jining City. Nishan Confucian Temple and Academy shaped the Qufu City landscape across the Ming-Qing era. Nishan Confucian Temple and Academy is recorded as Ming-Qing building in Qufu City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhengfeng Mining Industrial Building Complex is a Republic landmark in Qiaodong District, Shijiazhuang City, Hebei Province. Zhengfeng Mining Industrial Building Complex belongs to the Republic landmark group of Qiaodong District. Zhengfeng Mining Industrial Building Complex joined the national list in 2013 near Shijiazhuang City. Zhengfeng Mining Industrial Building Complex reflects Republic building practice in Qiaodong District.
+Zhengfeng Mining Industrial Building Complex represents Industrial Heritage heritage in Qiaodong District, Shijiazhuang City. Zhengfeng Mining Industrial Building Complex belongs to the Republic landmark group of Qiaodong District. Zhengfeng Mining Industrial Building Complex joined the national list in 2013 near Shijiazhuang City. Zhengfeng Mining Industrial Building Complex reflects Republic building practice in Qiaodong District.
 
 ## History
 Records in Shijiazhuang City document Zhengfeng Mining Industrial Building Complex and Qiaodong District history. Zhengfeng Mining Industrial Building Complex carries Industrial Heritage heritage in Qiaodong District, Shijiazhuang City.

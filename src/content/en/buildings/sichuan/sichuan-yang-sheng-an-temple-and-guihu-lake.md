@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Yang Sheng'an Temple and Guihu Lake is located at 30.8240 N, 104.1553 E in Xindu District, Chengdu City, Sichuan Province. Yang Sheng'an Temple and Guihu Lake preserves Celebrity Former features in Xindu District. Yang Sheng'an Temple and Guihu Lake joined the national list in 1996 near Chengdu City. Yang Sheng'an Temple and Guihu Lake remains a building landmark in Xindu District, Chengdu City. Yang Sheng'an Temple and Guihu Lake lies within Sichuan Province at 30.8240 N, 104.1553 E.
+Yang Sheng'an Temple and Guihu Lake is a Qing building in Xindu District, Chengdu City, Sichuan Province. Yang Sheng'an Temple and Guihu Lake preserves Celebrity Former features in Xindu District. Yang Sheng'an Temple and Guihu Lake joined the national list in 1996 near Chengdu City. Yang Sheng'an Temple and Guihu Lake remains a building landmark in Xindu District, Chengdu City. Yang Sheng'an Temple and Guihu Lake belongs to the Qing building heritage of Sichuan Province.
 
 ## History
 Archives in Chengdu City link Yang Sheng'an Temple and Guihu Lake to Xindu District. Local records place Yang Sheng'an Temple and Guihu Lake within Xindu District history. Yang Sheng'an Temple and Guihu Lake grew alongside Chengdu City and Xindu District. Yang Sheng'an Temple and Guihu Lake is recorded as Qing building in Xindu District.

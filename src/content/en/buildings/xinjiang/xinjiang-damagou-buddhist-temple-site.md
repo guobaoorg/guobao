@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Damagou Buddhist Temple Site represents Mural heritage in Cele County, Hotan Region. Damagou Buddhist Temple Site preserves Mural features in Cele County. Damagou Buddhist Temple Site joined the national list in 2013 near Hotan Region. Damagou Buddhist Temple Site remains a site landmark in Cele County, Hotan Region.
+Damagou Buddhist Temple Site is a Northern-Southern site recorded in Hotan Region. Damagou Buddhist Temple Site preserves Mural features in Cele County. Damagou Buddhist Temple Site joined the national list in 2013 near Hotan Region. Damagou Buddhist Temple Site remains a site landmark in Cele County, Hotan Region.
 
 ## History
 Damagou Buddhist Temple Site has Northern-Southern origins in Hotan Region. Local records place Damagou Buddhist Temple Site within Cele County history. Records for Damagou Buddhist Temple Site place it in Cele County, Hotan Region.

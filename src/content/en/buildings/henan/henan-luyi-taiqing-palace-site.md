@@ -26,13 +26,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Luyi Taiqing Palace Site is a Song and site in Luyi County, Zhoukou City, Henan Province. Luyi Taiqing Palace Site is associated with Imperial Architecture in Luyi County. Luyi Taiqing Palace Site joined the national list in 2001 near Zhoukou City. Luyi Taiqing Palace Site is recorded as Song and site in Luyi County. Records for Luyi Taiqing Palace Site place it in Luyi County, Zhoukou City.
+Luyi Taiqing Palace Site represents Imperial Architecture heritage in Luyi County, Zhoukou City. Luyi Taiqing Palace Site is associated with Imperial Architecture in Luyi County. Luyi Taiqing Palace Site joined the national list in 2001 near Zhoukou City. Luyi Taiqing Palace Site is recorded as Song and site in Luyi County. Records for Luyi Taiqing Palace Site place it in Luyi County, Zhoukou City.
 
 ## History
 Luyi Taiqing Palace Site reflects Song and life in Luyi County. Local records place Luyi Taiqing Palace Site within Luyi County history. Luyi Taiqing Palace Site grew alongside Zhoukou City and Luyi County. Luyi Taiqing Palace Site carries Imperial Architecture heritage in Luyi County, Zhoukou City. Luyi Taiqing Palace Site reflects Song and building practice in Luyi County.
 
 ## Architecture
-Luyi Taiqing Palace Site preserves Imperial Architecture details in Zhoukou City. Luyi Taiqing Palace Site combines Imperial Architecture with Song and site work in Luyi County. Luyi Taiqing Palace Site reflects Song and craft in Zhoukou City and Luyi County. Luyi Taiqing Palace Site and Zhoukou City heritage groups share Imperial Architecture links. Luyi Taiqing Palace Site lies within Henan Province at 33.8581 N, 115.5486 E.
+Luyi Taiqing Palace Site preserves Imperial Architecture details in Zhoukou City. Luyi Taiqing Palace Site combines Imperial Architecture with Song and site work in Luyi County. Luyi Taiqing Palace Site reflects Song and craft in Zhoukou City and Luyi County. Luyi Taiqing Palace Site and Zhoukou City heritage groups share Imperial Architecture links. Luyi Taiqing Palace Site belongs to the Song and site heritage of Henan Province.
 
 ## Features
 Luyi Taiqing Palace Site stands as a Song and site in Zhoukou City. Protecting Luyi Taiqing Palace Site shapes Luyi County and Zhoukou City. Luyi Taiqing Palace Site connects Imperial Architecture heritage with Zhoukou City and Luyi County. Luyi Taiqing Palace Site remains a site landmark in Luyi County, Zhoukou City.

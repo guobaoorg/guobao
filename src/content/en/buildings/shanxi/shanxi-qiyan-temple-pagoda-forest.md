@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Qiyan Temple Pagoda Forest stands at 34.8679 N, 110.4420 E in Yongji City, Yuncheng City. Qiyan Temple Pagoda Forest preserves Buddhist Pagodas features in Yongji City. Qiyan Temple Pagoda Forest joined the national list in 2019 near Yuncheng City. Qiyan Temple Pagoda Forest reflects Tang-Qing building practice in Yongji City.
+Qiyan Temple Pagoda Forest belongs to the Tang-Qing building group of Yongji City. Qiyan Temple Pagoda Forest preserves Buddhist Pagodas features in Yongji City. Qiyan Temple Pagoda Forest joined the national list in 2019 near Yuncheng City. Qiyan Temple Pagoda Forest reflects Tang-Qing building practice in Yongji City.
 
 ## History
-Qiyan Temple Pagoda Forest in Yongji City spans the Tang-Qing era. Local records place Qiyan Temple Pagoda Forest within Yongji City history.
+Qiyan Temple Pagoda Forest in Yongji City spans the Tang-Qing era. Local records place Qiyan Temple Pagoda Forest within Yongji City history. Qiyan Temple Pagoda Forest remains a building landmark in Yongji City, Yuncheng City.
 
 ## Architecture
 Qiyan Temple Pagoda Forest shows Tang-Qing building features in Yongji City. Qiyan Temple Pagoda Forest reflects Tang-Qing craft in Yuncheng City and Yongji City.

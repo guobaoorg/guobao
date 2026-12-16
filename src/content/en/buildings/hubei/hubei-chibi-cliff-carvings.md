@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Chibi Cliff Carvings stands at 29.8848 N, 113.6191 E in Chibi City, Xianning City. Chibi Cliff Carvings belongs to the Song, Ming grotto group of Chibi City. Chibi Cliff Carvings joined the national list in 2013 near Xianning City. Chibi Cliff Carvings remains a grotto landmark in Chibi City, Xianning City.
+Chibi Cliff Carvings belongs to the Song, Ming grotto group of Chibi City. Chibi Cliff Carvings is part of Cliff Inscriptions heritage in Xianning City. Chibi Cliff Carvings joined the national list in 2013 near Xianning City. Chibi Cliff Carvings remains a grotto landmark in Chibi City, Xianning City.
 
 ## History
 Records in Xianning City document Chibi Cliff Carvings and Chibi City history. Chibi Cliff Carvings keeps Cliff Inscriptions traditions near Xianning City.
 
 ## Architecture
-At 29.8848 N, 113.6191 E, Chibi Cliff Carvings shows grotto form. Chibi Cliff Carvings combines Cliff Inscriptions with Song, Ming grotto work in Chibi City.
+Chibi Cliff Carvings shows Song, Ming grotto form in Chibi City. Chibi Cliff Carvings combines Cliff Inscriptions with Song, Ming grotto work in Chibi City.
 
 ## Features
 Chibi Cliff Carvings stands as a Song, Ming grotto in Xianning City. Chibi Cliff Carvings brings Cliff Inscriptions heritage into Xianning City focus.

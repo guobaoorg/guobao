@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chahekou Site represents Regional Culture heritage in Zhungeer Banner, Ordos City. Chahekou Site lies in Inner Mongolia Autonomous Region, within Ordos City and Zhungeer Banner. Chahekou Site joined the national list in 2019 near Ordos City. Chahekou Site reflects Neolithic building practice in Zhungeer Banner.
+Chahekou Site is a Neolithic site recorded in Ordos City. Chahekou Site lies in Inner Mongolia Autonomous Region, within Ordos City and Zhungeer Banner. Chahekou Site joined the national list in 2019 near Ordos City. Chahekou Site reflects Neolithic building practice in Zhungeer Banner.
 
 ## History
 Chahekou Site in Zhungeer Banner spans the Neolithic era. Local records place Chahekou Site within Zhungeer Banner history. Chahekou Site carries Regional Culture heritage in Zhungeer Banner, Ordos City.

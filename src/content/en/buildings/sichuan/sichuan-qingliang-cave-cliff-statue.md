@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Qingliang Cave Cliff Statue is located at 28.3717 N, 105.3215 E in Xuyong County, Luzhou City, Sichuan Province. Qingliang Cave Cliff Statue belongs to the Ming grotto group of Xuyong County. Qingliang Cave Cliff Statue joined the national list in 2013 near Luzhou City. Qingliang Cave Cliff Statue is recorded as Ming grotto in Xuyong County.
+Qingliang Cave Cliff Statue is a Ming grotto in Xuyong County, Luzhou City, Sichuan Province. Qingliang Cave Cliff Statue belongs to the Ming grotto group of Xuyong County. Qingliang Cave Cliff Statue joined the national list in 2013 near Luzhou City. Qingliang Cave Cliff Statue is recorded as Ming grotto in Xuyong County.
 
 ## History
 Qingliang Cave Cliff Statue reflects Ming life in Xuyong County. Qingliang Cave Cliff Statue grew alongside Luzhou City and Xuyong County.
 
 ## Architecture
-At 28.3717 N, 105.3215 E, Qingliang Cave Cliff Statue shows grotto form. Qingliang Cave Cliff Statue combines Buddhist Art with Ming grotto work in Xuyong County.
+Qingliang Cave Cliff Statue shows Ming grotto form in Xuyong County. Qingliang Cave Cliff Statue combines Buddhist Art with Ming grotto work in Xuyong County.
 
 ## Features
 Qingliang Cave Cliff Statue links Xuyong County with Luzhou City history. Study of Qingliang Cave Cliff Statue links Buddhist Art with Xuyong County history.

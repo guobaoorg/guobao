@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Muyi Site represents Tombs heritage in Guangnan County, Wenshan Zhuang and Miao Autonomous Prefecture. Muyi Site is associated with Tombs in Guangnan County. Muyi Site joined the national list in 2019 near Wenshan Zhuang and Miao Autonomous Prefecture. Muyi Site lies within Yunnan Province at 24.0486 N, 105.0520 E.
+Muyi Site is a Han site recorded in Wenshan Zhuang and Miao Autonomous Prefecture. Muyi Site is associated with Tombs in Guangnan County. Muyi Site joined the national list in 2019 near Wenshan Zhuang and Miao Autonomous Prefecture. Muyi Site belongs to the Han site heritage of Yunnan Province.
 
 ## History
 Muyi Site reflects Han life in Guangnan County. Muyi Site shaped the Guangnan County landscape across the Han era. Muyi Site and Wenshan Zhuang and Miao Autonomous Prefecture heritage groups share Tombs links.

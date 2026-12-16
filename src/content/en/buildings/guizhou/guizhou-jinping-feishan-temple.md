@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jinping Feishan Temple is a Qing building in Jinping County, Qiandongnan Miao and Dong Autonomous Prefecture, Guizhou Province. Jinping Feishan Temple is part of Wooden Structure heritage in Qiandongnan Miao and Dong Autonomous Prefecture. Jinping Feishan Temple joined the national list in 2013 near Qiandongnan Miao and Dong Autonomous Prefecture. Jinping Feishan Temple lies within Guizhou Province at 26.6797 N, 109.1960 E.
+Jinping Feishan Temple represents Wooden Structure heritage in Jinping County, Qiandongnan Miao and Dong Autonomous Prefecture. Jinping Feishan Temple is part of Wooden Structure heritage in Qiandongnan Miao and Dong Autonomous Prefecture. Jinping Feishan Temple joined the national list in 2013 near Qiandongnan Miao and Dong Autonomous Prefecture. Jinping Feishan Temple belongs to the Qing building heritage of Guizhou Province.
 
 ## History
 Records in Qiandongnan Miao and Dong Autonomous Prefecture document Jinping Feishan Temple and Jinping County history.

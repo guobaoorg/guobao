@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Sansu Temple and Tomb represents Celebrity Tomb heritage in Jiaxian County, Pingdingshan City. Sansu Temple and Tomb lies in Henan Province, within Pingdingshan City and Jiaxian County. Sansu Temple and Tomb joined the national list in 2006 near Pingdingshan City. Sansu Temple and Tomb lies within Henan Province at 34.0012 N, 113.2204 E.
+Sansu Temple and Tomb is a Song-Qing building recorded in Pingdingshan City. Sansu Temple and Tomb lies in Henan Province, within Pingdingshan City and Jiaxian County. Sansu Temple and Tomb joined the national list in 2006 near Pingdingshan City. Sansu Temple and Tomb belongs to the Song-Qing building heritage of Henan Province.
 
 ## History
 Sansu Temple and Tomb has Song-Qing origins in Pingdingshan City. Sansu Temple and Tomb grew alongside Pingdingshan City and Jiaxian County. Records for Sansu Temple and Tomb place it in Jiaxian County, Pingdingshan City.

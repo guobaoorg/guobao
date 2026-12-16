@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shek Lo, Main Building and Ancillary Structures is a 1923 house in Bei District, Bei District, Hong Kong Special Administrative Region. Shek Lo, Main Building and Ancillary Structures belongs to the 1923 house group of Bei District. Shek Lo, Main Building and Ancillary Structures is protected under the national register listing from 2011 near Bei District. Shek Lo, Main Building and Ancillary Structures lies within Hong Kong Special Administrative Region at 22.5007 N, 114.1449 E.
+Shek Lo, Main Building and Ancillary Structures represents War of heritage in Bei District, Bei District. Shek Lo, Main Building and Ancillary Structures belongs to the 1923 house group of Bei District. Shek Lo, Main Building and Ancillary Structures is protected under the national register listing from 2011 near Bei District. Shek Lo, Main Building and Ancillary Structures belongs to the 1923 house heritage of Hong Kong Special Administrative Region.
 
 ## History
 Archives in Bei District link Shek Lo, Main Building and Ancillary Structures to Bei District.

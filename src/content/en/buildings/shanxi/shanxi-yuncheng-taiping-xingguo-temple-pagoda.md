@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yuncheng Taiping Xingguo Temple Pagoda represents Buddhist Pagodas heritage in Yanhu District, Yuncheng City. Yuncheng Taiping Xingguo Temple Pagoda is associated with Buddhist Pagodas in Yanhu District. Yuncheng Taiping Xingguo Temple Pagoda joined the national list in 2013 near Yuncheng City. Yuncheng Taiping Xingguo Temple Pagoda carries Buddhist Pagodas heritage in Yanhu District, Yuncheng City.
+Yuncheng Taiping Xingguo Temple Pagoda is a Song building recorded in Yuncheng City. Yuncheng Taiping Xingguo Temple Pagoda is associated with Buddhist Pagodas in Yanhu District. Yuncheng Taiping Xingguo Temple Pagoda joined the national list in 2013 near Yuncheng City. Yuncheng Taiping Xingguo Temple Pagoda carries Buddhist Pagodas heritage in Yanhu District, Yuncheng City.
 
 ## History
 Archives in Yuncheng City link Yuncheng Taiping Xingguo Temple Pagoda to Yanhu District. Records for Yuncheng Taiping Xingguo Temple Pagoda place it in Yanhu District, Yuncheng City.

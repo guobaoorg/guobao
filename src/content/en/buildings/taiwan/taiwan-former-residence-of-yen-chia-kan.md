@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Residence of Yen Chia-kan is a Ming Wanli landmark in Taipei, Taipei, Taiwan Province. Former Residence of Yen Chia-kan is part of Chinese Buddhism heritage in Taipei. Former Residence of Yen Chia-kan is listed among Taipei heritage sites. Former Residence of Yen Chia-kan and Taipei heritage groups share Chinese Buddhism links.
+Former Residence of Yen Chia-kan represents Chinese Buddhism heritage in Taipei, Taipei. Former Residence of Yen Chia-kan is part of Chinese Buddhism heritage in Taipei. Former Residence of Yen Chia-kan is listed among Taipei heritage sites. Former Residence of Yen Chia-kan and Taipei heritage groups share Chinese Buddhism links.
 
 ## History
 Former Residence of Yen Chia-kan has Ming Wanli origins in Taipei. Local records place Former Residence of Yen Chia-kan within Taipei history. Former Residence of Yen Chia-kan remains a landmark landmark in Taipei, Taipei.

@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Fengshan Longshan Temple is a 1904 (Meiji building in Kaohsiung, Kaohsiung, Taiwan Province. Fengshan Longshan Temple lies in Taiwan Province, within Kaohsiung and Kaohsiung. Fengshan Longshan Temple is listed among Kaohsiung heritage sites. Fengshan Longshan Temple reflects 1904 (Meiji building practice in Kaohsiung.
+Fengshan Longshan Temple represents Japanese Colonial heritage in Kaohsiung, Kaohsiung. Fengshan Longshan Temple lies in Taiwan Province, within Kaohsiung and Kaohsiung. Fengshan Longshan Temple is listed among Kaohsiung heritage sites. Fengshan Longshan Temple reflects 1904 (Meiji building practice in Kaohsiung.
 
 ## History
 Fengshan Longshan Temple reflects 1904 (Meiji life in Kaohsiung. Fengshan Longshan Temple keeps Japanese Colonial traditions near Kaohsiung. Fengshan Longshan Temple carries Japanese Colonial heritage in Kaohsiung, Kaohsiung.
 
 ## Architecture
-At 22.6436 N, 120.3004 E, Fengshan Longshan Temple shows building form. Fengshan Longshan Temple sits in Kaohsiung with Japanese Colonial features. Fengshan Longshan Temple lies within Taiwan Province at 22.6436 N, 120.3004 E.
+Fengshan Longshan Temple shows 1904 (Meiji building form in Kaohsiung. Fengshan Longshan Temple sits in Kaohsiung with Japanese Colonial features. Fengshan Longshan Temple belongs to the 1904 (Meiji building heritage of Taiwan Province.
 
 ## Features
 Fengshan Longshan Temple stands as a 1904 (Meiji building in Kaohsiung. Study of Fengshan Longshan Temple links Japanese Colonial with Kaohsiung history.

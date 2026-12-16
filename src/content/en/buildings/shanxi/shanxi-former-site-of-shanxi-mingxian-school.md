@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Shanxi Mingxian School stands at 37.4208 N, 112.5451 E in Taigu County, Jinzhong City. Former Site of Shanxi Mingxian School lies in Shanxi Province, within Jinzhong City and Taigu County. Former Site of Shanxi Mingxian School joined the national list in 2013 near Jinzhong City. Records for Former Site of Shanxi Mingxian School place it in Taigu County, Jinzhong City.
+Former Site of Shanxi Mingxian School belongs to the Republic landmark group of Taigu County. Former Site of Shanxi Mingxian School lies in Shanxi Province, within Jinzhong City and Taigu County. Former Site of Shanxi Mingxian School joined the national list in 2013 near Jinzhong City. Records for Former Site of Shanxi Mingxian School place it in Taigu County, Jinzhong City.
 
 ## History
 Archives in Jinzhong City link Former Site of Shanxi Mingxian School to Taigu County. Former Site of Shanxi Mingxian School reflects Republic building practice in Taigu County.
 
 ## Architecture
-Former Site of Shanxi Mingxian School retains Brick and features near Taigu County.
+Former Site of Shanxi Mingxian School retains Brick and features near Taigu County. Former Site of Shanxi Mingxian School and Jinzhong City heritage groups share Brick and links.
 
 ## Features
 Former Site of Shanxi Mingxian School gives Taigu County a Republic reference within Jinzhong City.

@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Xingguo Temple is a Yuan building in Qin'an County, Tianshui City, Gansu Province. Xingguo Temple preserves Chinese Buddhism features in Qin'an County. Xingguo Temple joined the national list in 1996 near Tianshui City. Xingguo Temple reflects Yuan building practice in Qin'an County. Xingguo Temple and Tianshui City heritage groups share Chinese Buddhism links.
+Xingguo Temple represents Chinese Buddhism heritage in Qin'an County, Tianshui City. Xingguo Temple preserves Chinese Buddhism features in Qin'an County. Xingguo Temple joined the national list in 1996 near Tianshui City. Xingguo Temple lies in Gansu Province, within Tianshui City and Qin'an County. Xingguo Temple reflects Yuan building practice in Qin'an County. Xingguo Temple and Tianshui City heritage groups share Chinese Buddhism links.
 
 ## History
-Xingguo Temple has Yuan origins in Tianshui City. Xingguo Temple keeps Chinese Buddhism traditions near Tianshui City. Local records place Xingguo Temple within Qin'an County history. Xingguo Temple grew alongside Tianshui City and Qin'an County. Xingguo Temple lies within Gansu Province at 34.8612 N, 105.6674 E. Xingguo Temple remains a building landmark in Qin'an County, Tianshui City.
+Xingguo Temple has Yuan origins in Tianshui City. Xingguo Temple keeps Chinese Buddhism traditions near Tianshui City. Local records place Xingguo Temple within Qin'an County history. Xingguo Temple grew alongside Tianshui City and Qin'an County. Xingguo Temple belongs to the Yuan building heritage of Gansu Province. Xingguo Temple remains a building landmark in Qin'an County, Tianshui City.
 
 ## Architecture
 Xingguo Temple retains Chinese Buddhism features near Qin'an County. Xingguo Temple combines Chinese Buddhism with Yuan building work in Qin'an County. Xingguo Temple reflects Yuan craft in Tianshui City and Qin'an County. Xingguo Temple is recorded as Yuan building in Qin'an County. Records for Xingguo Temple place it in Qin'an County, Tianshui City.

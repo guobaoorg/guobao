@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Huangliang Dream Lv Xian Temple is a Ming-Qing building in Handan County, Handan City, Hebei Province. Huangliang Dream Lv Xian Temple lies in Hebei Province, within Handan City and Handan County. Huangliang Dream Lv Xian Temple joined the national list in 2013 near Handan City. Huangliang Dream Lv Xian Temple reflects Ming-Qing building practice in Handan County.
+Huangliang Dream Lv Xian Temple represents Taoist Architecture heritage in Handan County, Handan City. Huangliang Dream Lv Xian Temple lies in Hebei Province, within Handan City and Handan County. Huangliang Dream Lv Xian Temple joined the national list in 2013 near Handan City. Huangliang Dream Lv Xian Temple reflects Ming-Qing building practice in Handan County.
 
 ## History
 Huangliang Dream Lv Xian Temple reflects Ming-Qing life in Handan County. Huangliang Dream Lv Xian Temple keeps Taoist Architecture traditions near Handan City.

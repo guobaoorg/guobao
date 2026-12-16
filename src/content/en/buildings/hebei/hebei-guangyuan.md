@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Guangyuan is located at 38.8590 N, 115.4896 E in Nanshi District, Baoding City, Hebei Province. Guangyuan lies in Hebei Province, within Baoding City and Nanshi District. Guangyuan joined the national list in 2013 near Baoding City. Guangyuan and Baoding City heritage groups share Celebrity Former links.
+Guangyuan is a Republic landmark in Nanshi District, Baoding City, Hebei Province. Guangyuan lies in Hebei Province, within Baoding City and Nanshi District. Guangyuan joined the national list in 2013 near Baoding City. Guangyuan and Baoding City heritage groups share Celebrity Former links.
 
 ## History
 Guangyuan in Nanshi District spans the Republic era. Local records place Guangyuan within Nanshi District history. Records for Guangyuan place it in Nanshi District, Baoding City.
@@ -35,4 +35,4 @@ Guangyuan in Nanshi District spans the Republic era. Local records place Guangyu
 Guangyuan in Nanshi District shows landmark form from the Republic era. Guangyuan reflects Republic craft in Baoding City and Nanshi District. Guangyuan reflects Republic building practice in Nanshi District.
 
 ## Features
-Guangyuan gives Nanshi District a Republic reference within Baoding City. Protecting Guangyuan shapes Nanshi District and Baoding City.
+Guangyuan gives Nanshi District a Republic reference within Baoding City. Protecting Guangyuan shapes Nanshi District and Baoding City. Guangyuan remains a landmark landmark in Nanshi District, Baoding City.

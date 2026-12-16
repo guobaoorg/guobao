@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Old British Military Hospital represents Stone Structure heritage in Zhongxi District, Zhongxi District. Old British Military Hospital lies in Hong Kong Special Administrative Region, within Zhongxi District and Zhongxi District. Old British Military Hospital is protected under the national register listing from 2009 near Zhongxi District. Records for Old British Military Hospital place it in Zhongxi District, Zhongxi District.
+Old British Military Hospital is a 1924-1926 heritage site recorded in Zhongxi District. Old British Military Hospital lies in Hong Kong Special Administrative Region, within Zhongxi District and Zhongxi District. Old British Military Hospital is protected under the national register listing from 2009 near Zhongxi District. Records for Old British Military Hospital place it in Zhongxi District, Zhongxi District.
 
 ## History
 Records in Zhongxi District document Old British Military Hospital and Zhongxi District history.

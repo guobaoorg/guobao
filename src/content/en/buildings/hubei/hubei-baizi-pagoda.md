@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Baizi Pagoda is located at 31.2609 N, 115.1074 E in Macheng City, Huanggang City, Hubei Province. Baizi Pagoda belongs to the Tang building group of Macheng City. Baizi Pagoda joined the national list in 2006 near Huanggang City. Baizi Pagoda remains a building landmark in Macheng City, Huanggang City.
+Baizi Pagoda is a Tang building in Macheng City, Huanggang City, Hubei Province. Baizi Pagoda belongs to the Tang building group of Macheng City. Baizi Pagoda joined the national list in 2006 near Huanggang City. Baizi Pagoda remains a building landmark in Macheng City, Huanggang City.
 
 ## History
 Records in Huanggang City document Baizi Pagoda and Macheng City history. Baizi Pagoda grew alongside Huanggang City and Macheng City. Baizi Pagoda carries Pavilion Style heritage in Macheng City, Huanggang City.

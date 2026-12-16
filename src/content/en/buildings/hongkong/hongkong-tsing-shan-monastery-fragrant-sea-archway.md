@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tsing Shan Monastery, Fragrant Sea Archway represents Guanyin heritage in Tunmen District, Tunmen District. Tsing Shan Monastery, Fragrant Sea Archway belongs to the 1863 temple group of Tunmen District. Tsing Shan Monastery, Fragrant Sea Archway is protected under the national register listing from 1985 near Tunmen District. Tsing Shan Monastery, Fragrant Sea Archway carries Guanyin heritage in Tunmen District, Tunmen District.
+Tsing Shan Monastery, Fragrant Sea Archway is a 1863 temple recorded in Tunmen District. Tsing Shan Monastery, Fragrant Sea Archway belongs to the 1863 temple group of Tunmen District. Tsing Shan Monastery, Fragrant Sea Archway is protected under the national register listing from 1985 near Tunmen District. Tsing Shan Monastery, Fragrant Sea Archway carries Guanyin heritage in Tunmen District, Tunmen District.
 
 ## History
 Records in Tunmen District document Tsing Shan Monastery, Fragrant Sea Archway and Tunmen District history. Tsing Shan Monastery, Fragrant Sea Archway remains a temple landmark in Tunmen District, Tunmen District.

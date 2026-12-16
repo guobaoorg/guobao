@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhuo Tong Well is a Song building in Daying County, Suining City, Sichuan Province. Zhuo Tong Well is part of Industrial Heritage heritage in Suining City. Zhuo Tong Well joined the national list in 2013 near Suining City. Zhuo Tong Well reflects Song building practice in Daying County.
+Zhuo Tong Well represents Industrial Heritage heritage in Daying County, Suining City. Zhuo Tong Well is part of Industrial Heritage heritage in Suining City. Zhuo Tong Well joined the national list in 2013 near Suining City. Zhuo Tong Well reflects Song building practice in Daying County.
 
 ## History
 Zhuo Tong Well in Daying County spans the Song era. Local records place Zhuo Tong Well within Daying County history. Zhuo Tong Well remains a building landmark in Daying County, Suining City.

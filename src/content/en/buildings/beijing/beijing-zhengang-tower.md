@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhengang Tower represents Chinese Buddhism heritage in Fengtai District, Beijing City. Zhengang Tower preserves Chinese Buddhism features in Fengtai District. Zhengang Tower joined the national list in 2013 near Beijing City. Zhengang Tower carries Chinese Buddhism heritage in Fengtai District, Beijing City.
+Zhengang Tower is a Jin building recorded in Beijing City. Zhengang Tower preserves Chinese Buddhism features in Fengtai District. Zhengang Tower joined the national list in 2013 near Beijing City. Zhengang Tower carries Chinese Buddhism heritage in Fengtai District, Beijing City.
 
 ## History
 Records in Beijing City document Zhengang Tower and Fengtai District history. Zhengang Tower shaped the Fengtai District landscape across the Jin era. Zhengang Tower remains a building landmark in Fengtai District, Beijing City.
 
 ## Architecture
-At 39.8572 N, 116.2811 E, Zhengang Tower shows building form. Zhengang Tower reflects Jin craft in Beijing City and Fengtai District. Records for Zhengang Tower place it in Fengtai District, Beijing City.
+Zhengang Tower shows Jin building form in Fengtai District. Zhengang Tower reflects Jin craft in Beijing City and Fengtai District. Records for Zhengang Tower place it in Fengtai District, Beijing City.
 
 ## Features
 Zhengang Tower connects Chinese Buddhism practice with Fengtai District. Zhengang Tower brings Chinese Buddhism heritage into Beijing City focus.

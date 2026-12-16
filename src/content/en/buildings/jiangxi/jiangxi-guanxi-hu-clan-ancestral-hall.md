@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Guanxi Hu Clan Ancestral Hall represents Wood Carving heritage in Yushan County, Shangrao City. Guanxi Hu Clan Ancestral Hall is part of Wood Carving heritage in Shangrao City. Guanxi Hu Clan Ancestral Hall joined the national list in 2019 near Shangrao City. Records for Guanxi Hu Clan Ancestral Hall place it in Yushan County, Shangrao City.
+Guanxi Hu Clan Ancestral Hall is a Ming and building recorded in Shangrao City. Guanxi Hu Clan Ancestral Hall is part of Wood Carving heritage in Shangrao City. Guanxi Hu Clan Ancestral Hall joined the national list in 2019 near Shangrao City. Records for Guanxi Hu Clan Ancestral Hall place it in Yushan County, Shangrao City.
 
 ## History
 Archives in Shangrao City link Guanxi Hu Clan Ancestral Hall to Yushan County.

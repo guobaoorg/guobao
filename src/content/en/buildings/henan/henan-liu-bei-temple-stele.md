@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Liu Bei Temple Stele is a Northern-Southern grotto in Dengfeng City, Zhengzhou City, Henan Province. Liu Bei Temple Stele is associated with Stele Inscription in Dengfeng City. Liu Bei Temple Stele joined the national list in 2006 near Zhengzhou City. Liu Bei Temple Stele lies within Henan Province at 34.4093 N, 113.1891 E.
+Liu Bei Temple Stele represents Stele Inscription heritage in Dengfeng City, Zhengzhou City. Liu Bei Temple Stele is associated with Stele Inscription in Dengfeng City. Liu Bei Temple Stele joined the national list in 2006 near Zhengzhou City. Liu Bei Temple Stele belongs to the Northern-Southern grotto heritage of Henan Province.
 
 ## History
 Archives in Zhengzhou City link Liu Bei Temple Stele to Dengfeng City. Liu Bei Temple Stele grew alongside Zhengzhou City and Dengfeng City. Liu Bei Temple Stele carries Stele Inscription heritage in Dengfeng City, Zhengzhou City.

@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Qianxiang Temple Statue is a Liao grotto in Jixian County, Tianjin City, Tianjin City. Qianxiang Temple Statue is associated with Buddhist Art in Jixian County. Qianxiang Temple Statue joined the national list in 2006 near Tianjin City. Qianxiang Temple Statue and Tianjin City heritage groups share Buddhist Art links.
+Qianxiang Temple Statue represents Buddhist Art heritage in Jixian County, Tianjin City. Qianxiang Temple Statue is associated with Buddhist Art in Jixian County. Qianxiang Temple Statue joined the national list in 2006 near Tianjin City. Qianxiang Temple Statue and Tianjin City heritage groups share Buddhist Art links.
 
 ## History
-Archives in Tianjin City link Qianxiang Temple Statue to Jixian County. Qianxiang Temple Statue shaped the Jixian County landscape across the Liao era. Qianxiang Temple Statue lies within Tianjin City at 40.0025 N, 117.4279 E.
+Archives in Tianjin City link Qianxiang Temple Statue to Jixian County. Qianxiang Temple Statue shaped the Jixian County landscape across the Liao era. Qianxiang Temple Statue belongs to the Liao grotto heritage of Tianjin City.
 
 ## Architecture
 Qianxiang Temple Statue preserves Buddhist Art details in Tianjin City. Details of Qianxiang Temple Statue show Buddhist Art work in Jixian County.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dom Pedro V Theatre is a Republic building in Peninsula, Peninsula, Macau Special Administrative Region. Dom Pedro V Theatre preserves Modernist Architecture features in Peninsula. Dom Pedro V Theatre is protected under the national register listing from 1992 near Peninsula. Dom Pedro V Theatre remains a building landmark in Peninsula, Peninsula.
+Dom Pedro V Theatre represents Modernist Architecture heritage in Peninsula, Peninsula. Dom Pedro V Theatre preserves Modernist Architecture features in Peninsula. Dom Pedro V Theatre is protected under the national register listing from 1992 near Peninsula. Dom Pedro V Theatre remains a building landmark in Peninsula, Peninsula.
 
 ## History
 Archives in Peninsula link Dom Pedro V Theatre to Peninsula. Dom Pedro V Theatre keeps Modernist Architecture traditions near Peninsula. Records for Dom Pedro V Theatre place it in Peninsula, Peninsula.

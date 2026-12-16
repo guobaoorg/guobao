@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Kalun Site of Qing Dynasty in Ili is a Qing site in Huocheng County, Ili Kazakh Autonomous Prefecture, Xinjiang Uygur Autonomous Region. Kalun Site of Qing Dynasty in Ili lies in Xinjiang Uygur Autonomous Region, within Ili Kazakh Autonomous Prefecture and Huocheng County. Kalun Site of Qing Dynasty in Ili joined the national list in 2013 near Ili Kazakh Autonomous Prefecture. Kalun Site of Qing Dynasty in Ili and Ili Kazakh Autonomous Prefecture heritage groups share Military Site links.
+Kalun Site of Qing Dynasty in Ili represents Military Site heritage in Huocheng County, Ili Kazakh Autonomous Prefecture. Kalun Site of Qing Dynasty in Ili lies in Xinjiang Uygur Autonomous Region, within Ili Kazakh Autonomous Prefecture and Huocheng County. Kalun Site of Qing Dynasty in Ili joined the national list in 2013 near Ili Kazakh Autonomous Prefecture. Kalun Site of Qing Dynasty in Ili and Ili Kazakh Autonomous Prefecture heritage groups share Military Site links.
 
 ## History
 Kalun Site of Qing Dynasty in Ili reflects Qing life in Huocheng County.
 
 ## Architecture
-At 44.0527 N, 80.8719 E, Kalun Site of Qing Dynasty in Ili shows site form.
+Kalun Site of Qing Dynasty in Ili shows Qing site form in Huocheng County.
 
 ## Features
 Kalun Site of Qing Dynasty in Ili stands as a Qing site in Ili Kazakh Autonomous Prefecture.

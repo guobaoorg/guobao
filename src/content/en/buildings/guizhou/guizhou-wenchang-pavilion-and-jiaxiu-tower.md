@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Wenchang Pavilion and Jiaxiu Tower is a Ming building in Nanming District, Guiyang City, Guizhou Province. Wenchang Pavilion and Jiaxiu Tower preserves Residence features in Nanming District. Wenchang Pavilion and Jiaxiu Tower joined the national list in 2006 near Guiyang City. Wenchang Pavilion and Jiaxiu Tower carries Residence heritage in Nanming District, Guiyang City.
+Wenchang Pavilion and Jiaxiu Tower represents Residence heritage in Nanming District, Guiyang City. Wenchang Pavilion and Jiaxiu Tower preserves Residence features in Nanming District. Wenchang Pavilion and Jiaxiu Tower joined the national list in 2006 near Guiyang City. Wenchang Pavilion and Jiaxiu Tower carries Residence heritage in Nanming District, Guiyang City.
 
 ## History
-Wenchang Pavilion and Jiaxiu Tower reflects Ming life in Nanming District. Local records place Wenchang Pavilion and Jiaxiu Tower within Nanming District history. Wenchang Pavilion and Jiaxiu Tower reflects Ming building practice in Nanming District.
+Wenchang Pavilion and Jiaxiu Tower reflects Ming life in Nanming District. Local records place Wenchang Pavilion and Jiaxiu Tower within Nanming District history.
 
 ## Architecture
-At 26.5748 N, 106.7159 E, Wenchang Pavilion and Jiaxiu Tower shows building form.
+Wenchang Pavilion and Jiaxiu Tower shows Ming building form in Nanming District. Wenchang Pavilion and Jiaxiu Tower combines Residence with Ming building work in Nanming District.
 
 ## Features
 Wenchang Pavilion and Jiaxiu Tower connects Residence practice with Nanming District. Protecting Wenchang Pavilion and Jiaxiu Tower shapes Nanming District and Guiyang City.

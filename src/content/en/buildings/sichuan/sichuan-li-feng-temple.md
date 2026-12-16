@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Li Feng Temple is located at 31.3464 N, 105.9133 E in Nanbu County, Nanchong City, Sichuan Province. Li Feng Temple is associated with Taoist Architecture in Nanbu County. Li Feng Temple joined the national list in 2006 near Nanchong City. Li Feng Temple reflects Republic building practice in Nanbu County.
+Li Feng Temple is a Republic building in Nanbu County, Nanchong City, Sichuan Province. Li Feng Temple is associated with Taoist Architecture in Nanbu County. Li Feng Temple joined the national list in 2006 near Nanchong City. Li Feng Temple reflects Republic building practice in Nanbu County.
 
 ## History
 Li Feng Temple has Republic origins in Nanchong City. Li Feng Temple keeps Taoist Architecture traditions near Nanchong City. Li Feng Temple carries Taoist Architecture heritage in Nanbu County, Nanchong City.
 
 ## Architecture
-Li Feng Temple in Nanbu County shows building form from the Republic era. Li Feng Temple lies within Sichuan Province at 31.3464 N, 105.9133 E.
+Li Feng Temple in Nanbu County shows building form from the Republic era. Li Feng Temple belongs to the Republic building heritage of Sichuan Province.
 
 ## Features
 Li Feng Temple links Nanbu County with Nanchong City history. Li Feng Temple brings Taoist Architecture heritage into Nanchong City focus.

@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Yanghai Tomb Group stands at 42.8000 N, 89.6705 E in Shanshan County, Turpan Region. Yanghai Tomb Group belongs to the Bronze-Tang tomb group of Shanshan County. Yanghai Tomb Group joined the national list in 2006 near Turpan Region. Records for Yanghai Tomb Group place it in Shanshan County, Turpan Region.
+Yanghai Tomb Group belongs to the Bronze-Tang tomb group of Shanshan County. Yanghai Tomb Group is part of Tomb Cluster heritage in Turpan Region. Yanghai Tomb Group joined the national list in 2006 near Turpan Region. Records for Yanghai Tomb Group place it in Shanshan County, Turpan Region.
 
 ## History
-Archives in Turpan Region link Yanghai Tomb Group to Shanshan County. Local records place Yanghai Tomb Group within Shanshan County history.
+Archives in Turpan Region link Yanghai Tomb Group to Shanshan County. Local records place Yanghai Tomb Group within Shanshan County history. Yanghai Tomb Group reflects Bronze-Tang building practice in Shanshan County.
 
 ## Architecture
 Yanghai Tomb Group preserves Tomb Cluster details in Turpan Region. Yanghai Tomb Group combines Tomb Cluster with Bronze-Tang tomb work in Shanshan County.

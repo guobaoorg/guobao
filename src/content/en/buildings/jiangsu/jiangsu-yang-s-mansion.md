@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yang's Mansion is located at 31.9018 N, 120.4745 E in Zhangjiagang City, Suzhou City, Jiangsu Province. Yang's Mansion lies in Jiangsu Province, within Suzhou City and Zhangjiagang City. Yang's Mansion joined the national list in 2013 near Suzhou City. Yang's Mansion and Suzhou City heritage groups share Residence links.
+Yang's Mansion is a Qing building in Zhangjiagang City, Suzhou City, Jiangsu Province. Yang's Mansion lies in Jiangsu Province, within Suzhou City and Zhangjiagang City. Yang's Mansion joined the national list in 2013 near Suzhou City. Yang's Mansion and Suzhou City heritage groups share Residence links.
 
 ## History
 Records in Suzhou City document Yang's Mansion and Zhangjiagang City history. Yang's Mansion keeps Residence traditions near Suzhou City. Yang's Mansion reflects Qing building practice in Zhangjiagang City.

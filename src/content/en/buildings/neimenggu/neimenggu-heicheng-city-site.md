@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Heicheng City Site is located at 41.3863 N, 118.8271 E in Ningcheng County, Chifeng City, Inner Mongolia Autonomous Region. Heicheng City Site preserves Rammed Earth features in Ningcheng County. Heicheng City Site joined the national list in 2006 near Chifeng City. Heicheng City Site carries Rammed Earth heritage in Ningcheng County, Chifeng City.
+Heicheng City Site is a Han site in Ningcheng County, Chifeng City, Inner Mongolia Autonomous Region. Heicheng City Site preserves Rammed Earth features in Ningcheng County. Heicheng City Site joined the national list in 2006 near Chifeng City. Heicheng City Site carries Rammed Earth heritage in Ningcheng County, Chifeng City.
 
 ## History
-Heicheng City Site has Han origins in Chifeng City. Heicheng City Site shaped the Ningcheng County landscape across the Han era.
+Heicheng City Site has Han origins in Chifeng City. Heicheng City Site shaped the Ningcheng County landscape across the Han era. Heicheng City Site and Chifeng City heritage groups share Rammed Earth links.
 
 ## Architecture
 Heicheng City Site retains Rammed Earth features near Ningcheng County. Heicheng City Site reflects Han craft in Chifeng City and Ningcheng County.

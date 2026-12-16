@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Allied Prisoner of War Camp in Liaoyuan during World War II stands at 42.9247 N, 125.1429 E in Xi'an District, Liaoyuan City. Former Site of Allied Prisoner of War Camp in Liaoyuan during World War II is part of Red Tourism heritage in Liaoyuan City. Former Site of Allied Prisoner of War Camp in Liaoyuan during World War II joined the national list in 2019 near Liaoyuan City.
+Former Site of Allied Prisoner of War Camp in Liaoyuan during World War II belongs to the 1944—1945 landmark group of Xi'an District. Former Site of Allied Prisoner of War Camp in Liaoyuan during World War II is part of Red Tourism heritage in Liaoyuan City. Former Site of Allied Prisoner of War Camp in Liaoyuan during World War II joined the national list in 2019 near Liaoyuan City.
 
 ## History
 Records in Liaoyuan City document Former Site of Allied Prisoner of War Camp in Liaoyuan during World War II and Xi'an District history.

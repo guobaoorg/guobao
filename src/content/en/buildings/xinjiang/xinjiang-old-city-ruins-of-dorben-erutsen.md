@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Old City Ruins of Dorben Erutsen is a Ming site in Hoboksar Mongol Autonomous County, Tacheng Area, Xinjiang Uygur Autonomous Region. Old City Ruins of Dorben Erutsen lies in Xinjiang Uygur Autonomous Region, within Tacheng Area and Hoboksar Mongol Autonomous County. Old City Ruins of Dorben Erutsen joined the national list in 2013 near Tacheng Area. Records for Old City Ruins of Dorben Erutsen place it in Hoboksar Mongol Autonomous County, Tacheng Area.
+Old City Ruins of Dorben Erutsen represents Ancient City heritage in Hoboksar Mongol Autonomous County, Tacheng Area. Old City Ruins of Dorben Erutsen lies in Xinjiang Uygur Autonomous Region, within Tacheng Area and Hoboksar Mongol Autonomous County. Old City Ruins of Dorben Erutsen joined the national list in 2013 near Tacheng Area. Records for Old City Ruins of Dorben Erutsen place it in Hoboksar Mongol Autonomous County, Tacheng Area.
 
 ## History
 Old City Ruins of Dorben Erutsen reflects Ming life in Hoboksar Mongol Autonomous County. Old City Ruins of Dorben Erutsen remains a site landmark in Hoboksar Mongol Autonomous County, Tacheng Area.

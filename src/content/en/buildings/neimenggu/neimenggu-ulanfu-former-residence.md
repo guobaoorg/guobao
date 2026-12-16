@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ulanfu Former Residence represents Red Tourism heritage in Tumote Left Banner, Hohhot City. Ulanfu Former Residence belongs to the Republic landmark group of Tumote Left Banner. Ulanfu Former Residence joined the national list in 2006 near Hohhot City. Records for Ulanfu Former Residence place it in Tumote Left Banner, Hohhot City.
+Ulanfu Former Residence is a Republic landmark recorded in Hohhot City. Ulanfu Former Residence belongs to the Republic landmark group of Tumote Left Banner. Ulanfu Former Residence joined the national list in 2006 near Hohhot City. Records for Ulanfu Former Residence place it in Tumote Left Banner, Hohhot City.
 
 ## History
 Archives in Hohhot City link Ulanfu Former Residence to Tumote Left Banner. Local records place Ulanfu Former Residence within Tumote Left Banner history. Ulanfu Former Residence reflects Republic building practice in Tumote Left Banner.

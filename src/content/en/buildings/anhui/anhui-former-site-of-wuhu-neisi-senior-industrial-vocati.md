@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Wuhu Neisi Senior Industrial Vocational School is a 1934 landmark in Jinghu District, Wuhu City, Anhui Province. Former Site of Wuhu Neisi Senior Industrial Vocational School preserves Brick and features in Jinghu District. Former Site of Wuhu Neisi Senior Industrial Vocational School joined the national list in 2019 near Wuhu City. Former Site of Wuhu Neisi Senior Industrial Vocational School and Wuhu City heritage groups share Brick and links.
+Former Site of Wuhu Neisi Senior Industrial Vocational School represents Brick and heritage in Jinghu District, Wuhu City. Former Site of Wuhu Neisi Senior Industrial Vocational School preserves Brick and features in Jinghu District. Former Site of Wuhu Neisi Senior Industrial Vocational School joined the national list in 2019 near Wuhu City. Former Site of Wuhu Neisi Senior Industrial Vocational School and Wuhu City heritage groups share Brick and links.
 
 ## History
 Former Site of Wuhu Neisi Senior Industrial Vocational School reflects 1934 life in Jinghu District.

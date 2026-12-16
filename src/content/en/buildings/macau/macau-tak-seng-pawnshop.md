@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tak Seng Pawnshop stands at 22.1950 N, 113.5382 E in Peninsula, Peninsula. Tak Seng Pawnshop is part of Residence heritage in Peninsula. Tak Seng Pawnshop is protected under the national register listing from 1992 near Peninsula. Tak Seng Pawnshop lies within Macau Special Administrative Region at 22.1950 N, 113.5382 E.
+Tak Seng Pawnshop belongs to the Republic building group of Peninsula. Tak Seng Pawnshop is part of Residence heritage in Peninsula. Tak Seng Pawnshop is protected under the national register listing from 1992 near Peninsula. Tak Seng Pawnshop belongs to the Republic building heritage of Macau Special Administrative Region.
 
 ## History
 Tak Seng Pawnshop reflects Republic life in Peninsula. Local records place Tak Seng Pawnshop within Peninsula history. Tak Seng Pawnshop is recorded as Republic building in Peninsula.

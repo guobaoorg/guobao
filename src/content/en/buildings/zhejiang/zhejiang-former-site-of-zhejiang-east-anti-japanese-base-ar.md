@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Zhejiang East Anti Japanese Base Area represents Revolutionary Site heritage in Yuyao City, Ningbo City. Former Site of Zhejiang East Anti Japanese Base Area belongs to the 1942—1945 landmark group of Yuyao City. Former Site of Zhejiang East Anti Japanese Base Area joined the national list in 2006 near Ningbo City. Former Site of Zhejiang East Anti Japanese Base Area reflects 1942—1945 building practice in Yuyao City.
+Former Site of Zhejiang East Anti Japanese Base Area is a 1942—1945 landmark recorded in Ningbo City. Former Site of Zhejiang East Anti Japanese Base Area belongs to the 1942—1945 landmark group of Yuyao City. Former Site of Zhejiang East Anti Japanese Base Area joined the national list in 2006 near Ningbo City. Former Site of Zhejiang East Anti Japanese Base Area reflects 1942—1945 building practice in Yuyao City.
 
 ## History
 Records in Ningbo City document Former Site of Zhejiang East Anti Japanese Base Area and Yuyao City history.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Early Buildings of Tsingtao Beer represents Industrial Heritage heritage in Shibei District, Qingdao City. Early Buildings of Tsingtao Beer lies in Shandong Province, within Qingdao City and Shibei District. Early Buildings of Tsingtao Beer joined the national list in 2006 near Qingdao City. Early Buildings of Tsingtao Beer lies within Shandong Province at 36.0794 N, 120.3416 E.
+Early Buildings of Tsingtao Beer is a Qing landmark recorded in Qingdao City. Early Buildings of Tsingtao Beer lies in Shandong Province, within Qingdao City and Shibei District. Early Buildings of Tsingtao Beer joined the national list in 2006 near Qingdao City. Early Buildings of Tsingtao Beer belongs to the Qing landmark heritage of Shandong Province.
 
 ## History
 Records in Qingdao City document Early Buildings of Tsingtao Beer and Shibei District history. Early Buildings of Tsingtao Beer is recorded as Qing landmark in Shibei District.

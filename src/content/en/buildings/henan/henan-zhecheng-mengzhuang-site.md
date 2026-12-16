@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhecheng Mengzhuang Site is a Shang site in Zhecheng County, Shangqiu City, Henan Province. Zhecheng Mengzhuang Site lies in Henan Province, within Shangqiu City and Zhecheng County. Zhecheng Mengzhuang Site joined the national list in 2013 near Shangqiu City. Zhecheng Mengzhuang Site lies within Henan Province at 34.0733 N, 115.2441 E.
+Zhecheng Mengzhuang Site represents Longshan Culture heritage in Zhecheng County, Shangqiu City. Zhecheng Mengzhuang Site lies in Henan Province, within Shangqiu City and Zhecheng County. Zhecheng Mengzhuang Site joined the national list in 2013 near Shangqiu City. Zhecheng Mengzhuang Site belongs to the Shang site heritage of Henan Province.
 
 ## History
 Zhecheng Mengzhuang Site has Shang origins in Shangqiu City. Local records place Zhecheng Mengzhuang Site within Zhecheng County history. Zhecheng Mengzhuang Site reflects Shang building practice in Zhecheng County.

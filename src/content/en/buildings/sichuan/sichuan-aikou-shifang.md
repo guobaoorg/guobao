@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Aikou Shifang represents Stone Carving heritage in Gongxian County, Yibin City. Aikou Shifang preserves Stone Carving features in Gongxian County. Aikou Shifang joined the national list in 2006 near Yibin City. Records for Aikou Shifang place it in Gongxian County, Yibin City.
+Aikou Shifang is a Qing building recorded in Yibin City. Aikou Shifang preserves Stone Carving features in Gongxian County. Aikou Shifang joined the national list in 2006 near Yibin City. Records for Aikou Shifang place it in Gongxian County, Yibin City.
 
 ## History
 Archives in Yibin City link Aikou Shifang to Gongxian County. Local records place Aikou Shifang within Gongxian County history. Aikou Shifang remains a building landmark in Gongxian County, Yibin City.
 
 ## Architecture
-At 28.2064 N, 104.8105 E, Aikou Shifang shows building form. Aikou Shifang sits in Gongxian County with Stone Carving features. Aikou Shifang reflects Qing building practice in Gongxian County.
+Aikou Shifang shows Qing building form in Gongxian County. Aikou Shifang sits in Gongxian County with Stone Carving features. Aikou Shifang reflects Qing building practice in Gongxian County.
 
 ## Features
-Aikou Shifang links Gongxian County with Yibin City history. Protecting Aikou Shifang shapes Gongxian County and Yibin City.
+Aikou Shifang links Gongxian County with Yibin City history. Protecting Aikou Shifang shapes Gongxian County and Yibin City. Aikou Shifang carries Stone Carving heritage in Gongxian County, Yibin City.

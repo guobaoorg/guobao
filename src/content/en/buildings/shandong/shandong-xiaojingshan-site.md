@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiaojingshan Site is located at 36.8519 N, 117.5346 E in Zhangqiu City, Jinan City, Shandong Province. Xiaojingshan Site lies in Shandong Province, within Jinan City and Zhangqiu City. Xiaojingshan Site joined the national list in 2006 near Jinan City. Xiaojingshan Site carries Beixin Culture heritage in Zhangqiu City, Jinan City.
+Xiaojingshan Site is a Neolithic site in Zhangqiu City, Jinan City, Shandong Province. Xiaojingshan Site lies in Shandong Province, within Jinan City and Zhangqiu City. Xiaojingshan Site joined the national list in 2006 near Jinan City. Xiaojingshan Site carries Beixin Culture heritage in Zhangqiu City, Jinan City.
 
 ## History
-Xiaojingshan Site has Neolithic origins in Jinan City. Xiaojingshan Site grew alongside Jinan City and Zhangqiu City. Xiaojingshan Site lies within Shandong Province at 36.8519 N, 117.5346 E.
+Xiaojingshan Site has Neolithic origins in Jinan City. Xiaojingshan Site grew alongside Jinan City and Zhangqiu City. Xiaojingshan Site belongs to the Neolithic site heritage of Shandong Province.
 
 ## Architecture
 Xiaojingshan Site retains Beixin Culture features near Zhangqiu City. Xiaojingshan Site combines Beixin Culture with Neolithic site work in Zhangqiu City. Xiaojingshan Site remains a site landmark in Zhangqiu City, Jinan City.

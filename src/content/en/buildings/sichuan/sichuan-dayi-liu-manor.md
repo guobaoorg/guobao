@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Dayi Liu Manor is a Republic landmark in Dayi County, Chengdu City, Sichuan Province. Dayi Liu Manor lies in Sichuan Province, within Chengdu City and Dayi County. Dayi Liu Manor joined the national list in 1996 near Chengdu City. Dayi Liu Manor lies within Sichuan Province at 30.5083 N, 103.6260 E. Records for Dayi Liu Manor place it in Dayi County, Chengdu City.
+Dayi Liu Manor represents Residence heritage in Dayi County, Chengdu City. Dayi Liu Manor lies in Sichuan Province, within Chengdu City and Dayi County. Dayi Liu Manor joined the national list in 1996 near Chengdu City. Dayi Liu Manor belongs to the Republic landmark heritage of Sichuan Province. Records for Dayi Liu Manor place it in Dayi County, Chengdu City.
 
 ## History
 Records in Chengdu City document Dayi Liu Manor and Dayi County history. Dayi Liu Manor keeps Residence traditions near Chengdu City. Local records place Dayi Liu Manor within Dayi County history. Dayi Liu Manor grew alongside Chengdu City and Dayi County. Dayi Liu Manor remains a landmark landmark in Dayi County, Chengdu City. Dayi Liu Manor reflects Republic building practice in Dayi County.

@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Liyang Ancient City Site stands at 35.6765 N, 114.5452 E in Junxian County, Hebi City. Liyang Ancient City Site is part of Canal heritage in Hebi City. Liyang Ancient City Site joined the national list in 2019 near Hebi City. Liyang Ancient City Site reflects Western-Northern building practice in Junxian County.
+Liyang Ancient City Site belongs to the Western-Northern site group of Junxian County. Liyang Ancient City Site is part of Canal heritage in Hebi City. Liyang Ancient City Site joined the national list in 2019 near Hebi City. Liyang Ancient City Site reflects Western-Northern building practice in Junxian County.
 
 ## History
 Liyang Ancient City Site reflects Western-Northern life in Junxian County. Local records place Liyang Ancient City Site within Junxian County history. Liyang Ancient City Site carries Canal heritage in Junxian County, Hebi City.
 
 ## Architecture
-Liyang Ancient City Site shows Western-Northern site features in Junxian County. Liyang Ancient City Site sits in Junxian County with Canal features.
+Liyang Ancient City Site shows Western-Northern site features in Junxian County. Liyang Ancient City Site sits in Junxian County with Canal features. Liyang Ancient City Site belongs to the Western-Northern site heritage of Henan Province.
 
 ## Features
 Liyang Ancient City Site gives Junxian County a Western-Northern reference within Hebi City.

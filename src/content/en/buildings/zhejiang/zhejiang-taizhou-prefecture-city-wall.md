@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Taizhou Prefecture City Wall is located at 28.8410 N, 121.1129 E in Linhai City, Taizhou City, Zhejiang Province. Taizhou Prefecture City Wall is associated with Brick and in Linhai City. Taizhou Prefecture City Wall joined the national list in 2001 near Taizhou City. Taizhou Prefecture City Wall reflects Song-Qing building practice in Linhai City. Taizhou Prefecture City Wall and Taizhou City heritage groups share Brick and links.
+Taizhou Prefecture City Wall is a Song-Qing building in Linhai City, Taizhou City, Zhejiang Province. Taizhou Prefecture City Wall is associated with Brick and in Linhai City. Taizhou Prefecture City Wall joined the national list in 2001 near Taizhou City. Taizhou Prefecture City Wall reflects Song-Qing building practice in Linhai City. Taizhou Prefecture City Wall and Taizhou City heritage groups share Brick and links.
 
 ## History
-Archives in Taizhou City link Taizhou Prefecture City Wall to Linhai City. Local records place Taizhou Prefecture City Wall within Linhai City history. Taizhou Prefecture City Wall grew alongside Taizhou City and Linhai City. Taizhou Prefecture City Wall lies within Zhejiang Province at 28.8410 N, 121.1129 E. Taizhou Prefecture City Wall remains a building landmark in Linhai City, Taizhou City.
+Archives in Taizhou City link Taizhou Prefecture City Wall to Linhai City. Local records place Taizhou Prefecture City Wall within Linhai City history. Taizhou Prefecture City Wall grew alongside Taizhou City and Linhai City. Taizhou Prefecture City Wall belongs to the Song-Qing building heritage of Zhejiang Province. Taizhou Prefecture City Wall remains a building landmark in Linhai City, Taizhou City.
 
 ## Architecture
 Taizhou Prefecture City Wall retains Brick and features near Linhai City. Taizhou Prefecture City Wall sits in Linhai City with Brick and features. Taizhou Prefecture City Wall combines Brick and with Song-Qing building work in Linhai City. Taizhou Prefecture City Wall carries Brick and heritage in Linhai City, Taizhou City. Records for Taizhou Prefecture City Wall place it in Linhai City, Taizhou City.

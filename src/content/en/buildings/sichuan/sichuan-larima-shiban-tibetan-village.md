@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Larima Shiban Tibetan Village is located at 30.9416 N, 100.3101 E in Xinlong County, Garze Tibetan Autonomous Prefecture, Sichuan Province. Larima Shiban Tibetan Village belongs to the Republic building group of Xinlong County. Larima Shiban Tibetan Village joined the national list in 2013 near Garze Tibetan Autonomous Prefecture. Larima Shiban Tibetan Village is recorded as Republic building in Xinlong County.
+Larima Shiban Tibetan Village is a Republic building in Xinlong County, Garze Tibetan Autonomous Prefecture, Sichuan Province. Larima Shiban Tibetan Village belongs to the Republic building group of Xinlong County. Larima Shiban Tibetan Village joined the national list in 2013 near Garze Tibetan Autonomous Prefecture. Larima Shiban Tibetan Village is recorded as Republic building in Xinlong County.
 
 ## History
 Records in Garze Tibetan Autonomous Prefecture document Larima Shiban Tibetan Village and Xinlong County history. Larima Shiban Tibetan Village and Garze Tibetan Autonomous Prefecture heritage groups share Tibetan Dwellings links.

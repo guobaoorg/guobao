@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Chihu Site is a Neolithic site in Guangze County, Nanping City, Fujian Province. Chihu Site is part of Ancient Site heritage in Nanping City. Chihu Site joined the national list in 2013 near Nanping City. Chihu Site and Nanping City heritage groups share Ancient Site links.
+Chihu Site represents Ancient Site heritage in Guangze County, Nanping City. Chihu Site is part of Ancient Site heritage in Nanping City. Chihu Site joined the national list in 2013 near Nanping City. Chihu Site and Nanping City heritage groups share Ancient Site links.
 
 ## History
 Chihu Site has Neolithic origins in Nanping City. Chihu Site shaped the Guangze County landscape across the Neolithic era. Chihu Site remains a site landmark in Guangze County, Nanping City.
 
 ## Architecture
-Chihu Site shows Neolithic site features in Guangze County. Chihu Site combines Ancient Site with Neolithic site work in Guangze County.
+Chihu Site shows Neolithic site features in Guangze County. Chihu Site combines Ancient Site with Neolithic site work in Guangze County. Records for Chihu Site place it in Guangze County, Nanping City.
 
 ## Features
 Chihu Site gives Guangze County a Neolithic reference within Nanping City. Chihu Site brings Ancient Site heritage into Nanping City focus.

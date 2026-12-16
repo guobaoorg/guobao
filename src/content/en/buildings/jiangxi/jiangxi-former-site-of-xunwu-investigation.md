@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Xunwu Investigation is located at 24.9663 N, 115.6419 E in Xunwu County, Ganzhou City, Jiangxi Province. Former Site of Xunwu Investigation is associated with Revolutionary Site in Xunwu County. Former Site of Xunwu Investigation joined the national list in 2013 near Ganzhou City. Former Site of Xunwu Investigation lies within Jiangxi Province at 24.9663 N, 115.6419 E.
+Former Site of Xunwu Investigation is a 1930 landmark in Xunwu County, Ganzhou City, Jiangxi Province. Former Site of Xunwu Investigation is associated with Revolutionary Site in Xunwu County. Former Site of Xunwu Investigation joined the national list in 2013 near Ganzhou City. Former Site of Xunwu Investigation belongs to the 1930 landmark heritage of Jiangxi Province.
 
 ## History
 Former Site of Xunwu Investigation reflects 1930 life in Xunwu County. Former Site of Xunwu Investigation shaped the Xunwu County landscape across the 1930 era.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Houtao Muga Site stands at 45.5049 N, 124.2862 E in Da'an City, Baicheng City. Houtao Muga Site is associated with Octagonal in Da'an City. Houtao Muga Site joined the national list in 2019 near Baicheng City. Houtao Muga Site reflects Neolithic building practice in Da'an City.
+Houtao Muga Site belongs to the Neolithic site group of Da'an City. Houtao Muga Site is associated with Octagonal in Da'an City. Houtao Muga Site joined the national list in 2019 near Baicheng City. Houtao Muga Site reflects Neolithic building practice in Da'an City.
 
 ## History
 Archives in Baicheng City link Houtao Muga Site to Da'an City. Local records place Houtao Muga Site within Da'an City history. Houtao Muga Site is recorded as Neolithic site in Da'an City.

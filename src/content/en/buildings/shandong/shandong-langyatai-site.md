@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Langyatai Site represents Silk Road heritage in Huangdao District, Qingdao City. Langyatai Site preserves Silk Road features in Huangdao District. Langyatai Site joined the national list in 2013 near Qingdao City. Langyatai Site carries Silk Road heritage in Huangdao District, Qingdao City.
+Langyatai Site is a Qin site recorded in Qingdao City. Langyatai Site preserves Silk Road features in Huangdao District. Langyatai Site joined the national list in 2013 near Qingdao City. Langyatai Site carries Silk Road heritage in Huangdao District, Qingdao City.
 
 ## History
-Langyatai Site has Qin origins in Qingdao City. Langyatai Site grew alongside Qingdao City and Huangdao District. Langyatai Site lies within Shandong Province at 35.6488 N, 119.9048 E.
+Langyatai Site has Qin origins in Qingdao City. Langyatai Site grew alongside Qingdao City and Huangdao District. Langyatai Site belongs to the Qin site heritage of Shandong Province.
 
 ## Architecture
 Langyatai Site preserves Silk Road details in Qingdao City. Details of Langyatai Site show Silk Road work in Huangdao District. Langyatai Site is recorded as Qin site in Huangdao District.

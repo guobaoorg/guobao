@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dingxiang Guan Wang Temple stands at 38.5098 N, 113.0224 E in Dingxiang County, Xinzhou City. Dingxiang Guan Wang Temple is associated with Brick and in Dingxiang County. Dingxiang Guan Wang Temple joined the national list in 2006 near Xinzhou City. Dingxiang Guan Wang Temple is recorded as Song building in Dingxiang County.
+Dingxiang Guan Wang Temple belongs to the Song building group of Dingxiang County. Dingxiang Guan Wang Temple is associated with Brick and in Dingxiang County. Dingxiang Guan Wang Temple joined the national list in 2006 near Xinzhou City. Dingxiang Guan Wang Temple is recorded as Song building in Dingxiang County.
 
 ## History
 Archives in Xinzhou City link Dingxiang Guan Wang Temple to Dingxiang County. Local records place Dingxiang Guan Wang Temple within Dingxiang County history. Dingxiang Guan Wang Temple remains a building landmark in Dingxiang County, Xinzhou City.

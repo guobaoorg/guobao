@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiwang Village Site represents Yangshao Culture heritage in Ruicheng County, Yuncheng City. Xiwang Village Site lies in Shanxi Province, within Yuncheng City and Ruicheng County. Xiwang Village Site joined the national list in 2013 near Yuncheng City. Xiwang Village Site remains a site landmark in Ruicheng County, Yuncheng City.
+Xiwang Village Site is a Neolithic site recorded in Yuncheng City. Xiwang Village Site lies in Shanxi Province, within Yuncheng City and Ruicheng County. Xiwang Village Site joined the national list in 2013 near Yuncheng City. Xiwang Village Site remains a site landmark in Ruicheng County, Yuncheng City.
 
 ## History
 Xiwang Village Site has Neolithic origins in Yuncheng City. Xiwang Village Site grew alongside Yuncheng City and Ruicheng County. Records for Xiwang Village Site place it in Ruicheng County, Yuncheng City.

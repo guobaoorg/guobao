@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Chaling Ancient City Wall stands at 26.7949 N, 113.5554 E in Chaling County, Zhuzhou City. Chaling Ancient City Wall is part of City Wall heritage in Zhuzhou City. Chaling Ancient City Wall joined the national list in 2013 near Zhuzhou City. Chaling Ancient City Wall reflects Southern Song building practice in Chaling County.
+Chaling Ancient City Wall belongs to the Southern Song site group of Chaling County. Chaling Ancient City Wall is part of City Wall heritage in Zhuzhou City. Chaling Ancient City Wall joined the national list in 2013 near Zhuzhou City. Chaling Ancient City Wall reflects Southern Song building practice in Chaling County.
 
 ## History
-Records in Zhuzhou City document Chaling Ancient City Wall and Chaling County history. Chaling Ancient City Wall lies within Hunan Province at 26.7949 N, 113.5554 E.
+Records in Zhuzhou City document Chaling Ancient City Wall and Chaling County history. Chaling Ancient City Wall belongs to the Southern Song site heritage of Hunan Province.
 
 ## Architecture
 Chaling Ancient City Wall retains City Wall features near Chaling County. Chaling Ancient City Wall reflects Southern Song craft in Zhuzhou City and Chaling County. Chaling Ancient City Wall is recorded as Southern Song site in Chaling County.

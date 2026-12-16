@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yaoba Town Ancient Architecture Complex represents Ancient Village heritage in Hejiang County, Luzhou City. Yaoba Town Ancient Architecture Complex lies in Sichuan Province, within Luzhou City and Hejiang County. Yaoba Town Ancient Architecture Complex joined the national list in 2013 near Luzhou City. Yaoba Town Ancient Architecture Complex reflects Ming-Qing building practice in Hejiang County.
+Yaoba Town Ancient Architecture Complex is a Ming-Qing building recorded in Luzhou City. Yaoba Town Ancient Architecture Complex lies in Sichuan Province, within Luzhou City and Hejiang County. Yaoba Town Ancient Architecture Complex joined the national list in 2013 near Luzhou City. Yaoba Town Ancient Architecture Complex reflects Ming-Qing building practice in Hejiang County.
 
 ## History
 Yaoba Town Ancient Architecture Complex has Ming-Qing origins in Luzhou City. Yaoba Town Ancient Architecture Complex keeps Ancient Village traditions near Luzhou City. Yaoba Town Ancient Architecture Complex remains a building landmark in Hejiang County, Luzhou City.

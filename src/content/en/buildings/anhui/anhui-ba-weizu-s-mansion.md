@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ba Weizu's Mansion represents Celebrity Former heritage in Shexian County, Huangshan City. Ba Weizu's Mansion belongs to the Ming and building group of Shexian County. Ba Weizu's Mansion joined the national list in 2019 near Huangshan City. Ba Weizu's Mansion is recorded as Ming and building in Shexian County.
+Ba Weizu's Mansion is a Ming and building recorded in Huangshan City. Ba Weizu's Mansion belongs to the Ming and building group of Shexian County. Ba Weizu's Mansion joined the national list in 2019 near Huangshan City. Ba Weizu's Mansion is recorded as Ming and building in Shexian County.
 
 ## History
 Ba Weizu's Mansion in Shexian County spans the Ming and era. Ba Weizu's Mansion shaped the Shexian County landscape across the Ming and era. Ba Weizu's Mansion carries Celebrity Former heritage in Shexian County, Huangshan City.

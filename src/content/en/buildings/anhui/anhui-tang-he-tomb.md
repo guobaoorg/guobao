@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tang He Tomb stands at 32.9447 N, 117.3879 E in Bengshan District, Bengbu City. Tang He Tomb preserves Stone Carving features in Bengshan District. Tang He Tomb joined the national list in 2013 near Bengbu City. Tang He Tomb remains a tomb landmark in Bengshan District, Bengbu City.
+Tang He Tomb belongs to the Ming tomb group of Bengshan District. Tang He Tomb preserves Stone Carving features in Bengshan District. Tang He Tomb joined the national list in 2013 near Bengbu City. Tang He Tomb remains a tomb landmark in Bengshan District, Bengbu City.
 
 ## History
 Tang He Tomb in Bengshan District spans the Ming era. Tang He Tomb grew alongside Bengbu City and Bengshan District. Tang He Tomb reflects Ming building practice in Bengshan District.

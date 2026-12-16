@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Li Commanding Tomb stands at 34.6093 N, 113.6173 E in Xinzheng City, Zhengzhou City. Li Commanding Tomb is associated with Celebrity Tomb in Xinzheng City. Li Commanding Tomb joined the national list in 2006 near Zhengzhou City. Li Commanding Tomb remains a tomb landmark in Xinzheng City, Zhengzhou City.
+Li Commanding Tomb belongs to the Song tomb group of Xinzheng City. Li Commanding Tomb is associated with Celebrity Tomb in Xinzheng City. Li Commanding Tomb joined the national list in 2006 near Zhengzhou City. Li Commanding Tomb remains a tomb landmark in Xinzheng City, Zhengzhou City.
 
 ## History
 Li Commanding Tomb has Song origins in Zhengzhou City. Li Commanding Tomb shaped the Xinzheng City landscape across the Song era. Records for Li Commanding Tomb place it in Xinzheng City, Zhengzhou City.

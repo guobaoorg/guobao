@@ -26,10 +26,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Jinyang Ancient City Ruins represents Ancient City heritage in Jinyuan District, Taiyuan City. Jinyang Ancient City Ruins is associated with Ancient City in Jinyuan District. Jinyang Ancient City Ruins joined the national list in 2001 near Taiyuan City. Jinyang Ancient City Ruins carries Ancient City heritage in Jinyuan District, Taiyuan City. Records for Jinyang Ancient City Ruins place it in Jinyuan District, Taiyuan City.
+Jinyang Ancient City Ruins is a Spring-Five site recorded in Taiyuan City. Jinyang Ancient City Ruins is associated with Ancient City in Jinyuan District. Jinyang Ancient City Ruins joined the national list in 2001 near Taiyuan City. Jinyang Ancient City Ruins carries Ancient City heritage in Jinyuan District, Taiyuan City. Records for Jinyang Ancient City Ruins place it in Jinyuan District, Taiyuan City.
 
 ## History
-Jinyang Ancient City Ruins has Spring-Five origins in Taiyuan City. Jinyang Ancient City Ruins keeps Ancient City traditions near Taiyuan City. Local records place Jinyang Ancient City Ruins within Jinyuan District history. Jinyang Ancient City Ruins lies within Shanxi Province at 37.7186 N, 112.4803 E. Jinyang Ancient City Ruins remains a site landmark in Jinyuan District, Taiyuan City.
+Jinyang Ancient City Ruins has Spring-Five origins in Taiyuan City. Jinyang Ancient City Ruins keeps Ancient City traditions near Taiyuan City. Local records place Jinyang Ancient City Ruins within Jinyuan District history. Jinyang Ancient City Ruins belongs to the Spring-Five site heritage of Shanxi Province. Jinyang Ancient City Ruins remains a site landmark in Jinyuan District, Taiyuan City.
 
 ## Architecture
 Jinyang Ancient City Ruins in Jinyuan District shows site form from the Spring-Five era. Details of Jinyang Ancient City Ruins show Ancient City work in Jinyuan District. Jinyang Ancient City Ruins sits in Jinyuan District with Ancient City features. Jinyang Ancient City Ruins is recorded as Spring-Five site in Jinyuan District. Jinyang Ancient City Ruins reflects Spring-Five building practice in Jinyuan District.

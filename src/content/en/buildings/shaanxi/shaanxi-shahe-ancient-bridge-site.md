@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shahe Ancient Bridge Site is a Qin and site in Qindu District, Xianyang City, Shaanxi Province. Shahe Ancient Bridge Site preserves Bridge features in Qindu District. Shahe Ancient Bridge Site joined the national list in 2013 near Xianyang City. Shahe Ancient Bridge Site lies within Shaanxi Province at 34.3310 N, 108.7016 E.
+Shahe Ancient Bridge Site represents Bridge heritage in Qindu District, Xianyang City. Shahe Ancient Bridge Site preserves Bridge features in Qindu District. Shahe Ancient Bridge Site joined the national list in 2013 near Xianyang City. Shahe Ancient Bridge Site belongs to the Qin and site heritage of Shaanxi Province.
 
 ## History
 Shahe Ancient Bridge Site in Qindu District spans the Qin and era. Shahe Ancient Bridge Site keeps Bridge traditions near Xianyang City. Shahe Ancient Bridge Site is recorded as Qin and site in Qindu District.

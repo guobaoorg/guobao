@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Dajing Ancient Architecture Complex is located at 30.2365 N, 108.8163 E in Lichuan City, Enshi Tujia and Miao Autonomous Prefecture, Hubei Province. Dajing Ancient Architecture Complex is part of Tujia Architecture heritage in Enshi Tujia and Miao Autonomous Prefecture. Dajing Ancient Architecture Complex joined the national list in 2001 near Enshi Tujia and Miao Autonomous Prefecture. Dajing Ancient Architecture Complex and Enshi Tujia and Miao Autonomous Prefecture heritage groups share Tujia Architecture links.
+Dajing Ancient Architecture Complex is a Qing building in Lichuan City, Enshi Tujia and Miao Autonomous Prefecture, Hubei Province. Dajing Ancient Architecture Complex is part of Tujia Architecture heritage in Enshi Tujia and Miao Autonomous Prefecture. Dajing Ancient Architecture Complex joined the national list in 2001 near Enshi Tujia and Miao Autonomous Prefecture. Dajing Ancient Architecture Complex and Enshi Tujia and Miao Autonomous Prefecture heritage groups share Tujia Architecture links.
 
 ## History
 Archives in Enshi Tujia and Miao Autonomous Prefecture link Dajing Ancient Architecture Complex to Lichuan City. Dajing Ancient Architecture Complex shaped the Lichuan City landscape across the Qing era. Dajing Ancient Architecture Complex keeps Tujia Architecture traditions near Enshi Tujia and Miao Autonomous Prefecture. Dajing Ancient Architecture Complex reflects Qing building practice in Lichuan City.
@@ -35,4 +35,4 @@ Archives in Enshi Tujia and Miao Autonomous Prefecture link Dajing Ancient Archi
 Dajing Ancient Architecture Complex retains Tujia Architecture features near Lichuan City. Details of Dajing Ancient Architecture Complex show Tujia Architecture work in Lichuan City. Dajing Ancient Architecture Complex sits in Lichuan City with Tujia Architecture features. Dajing Ancient Architecture Complex carries Tujia Architecture heritage in Lichuan City, Enshi Tujia and Miao Autonomous Prefecture.
 
 ## Features
-Dajing Ancient Architecture Complex stands as a Qing building in Enshi Tujia and Miao Autonomous Prefecture. Protecting Dajing Ancient Architecture Complex shapes Lichuan City and Enshi Tujia and Miao Autonomous Prefecture. Dajing Ancient Architecture Complex connects Tujia Architecture heritage with Enshi Tujia and Miao Autonomous Prefecture and Lichuan City. Dajing Ancient Architecture Complex lies within Hubei Province at 30.2365 N, 108.8163 E.
+Dajing Ancient Architecture Complex stands as a Qing building in Enshi Tujia and Miao Autonomous Prefecture. Protecting Dajing Ancient Architecture Complex shapes Lichuan City and Enshi Tujia and Miao Autonomous Prefecture. Dajing Ancient Architecture Complex connects Tujia Architecture heritage with Enshi Tujia and Miao Autonomous Prefecture and Lichuan City. Dajing Ancient Architecture Complex belongs to the Qing building heritage of Hubei Province.

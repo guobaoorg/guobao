@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Shangshui Shousheng Temple Pagoda stands at 33.7388 N, 114.2624 E in Xihua County, Zhoukou City. Shangshui Shousheng Temple Pagoda preserves Pavilion Style features in Xihua County. Shangshui Shousheng Temple Pagoda joined the national list in 2006 near Zhoukou City. Shangshui Shousheng Temple Pagoda lies within Henan Province at 33.7388 N, 114.2624 E.
+Shangshui Shousheng Temple Pagoda belongs to the Song-Ming building group of Xihua County. Shangshui Shousheng Temple Pagoda preserves Pavilion Style features in Xihua County. Shangshui Shousheng Temple Pagoda joined the national list in 2006 near Zhoukou City. Shangshui Shousheng Temple Pagoda belongs to the Song-Ming building heritage of Henan Province.
 
 ## History
 Records in Zhoukou City document Shangshui Shousheng Temple Pagoda and Xihua County history. Shangshui Shousheng Temple Pagoda carries Pavilion Style heritage in Xihua County, Zhoukou City.
 
 ## Architecture
-At 33.7388 N, 114.2624 E, Shangshui Shousheng Temple Pagoda shows building form. Shangshui Shousheng Temple Pagoda sits in Xihua County with Pavilion Style features.
+Shangshui Shousheng Temple Pagoda shows Song-Ming building form in Xihua County. Shangshui Shousheng Temple Pagoda sits in Xihua County with Pavilion Style features.
 
 ## Features
 Shangshui Shousheng Temple Pagoda adds a Song-Ming building case to Zhoukou City. Shangshui Shousheng Temple Pagoda brings Pavilion Style heritage into Zhoukou City focus.

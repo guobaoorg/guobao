@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Hengzhou Kiln is located at 26.8982 N, 112.6149 E in Yanfeng District, Hengyang City, Hunan Province. Hengzhou Kiln is associated with Industrial Heritage in Yanfeng District. Hengzhou Kiln joined the national list in 2013 near Hengyang City. Records for Hengzhou Kiln place it in Yanfeng District, Hengyang City.
+Hengzhou Kiln is a Tang-Song site in Yanfeng District, Hengyang City, Hunan Province. Hengzhou Kiln is associated with Industrial Heritage in Yanfeng District. Hengzhou Kiln joined the national list in 2013 near Hengyang City. Records for Hengzhou Kiln place it in Yanfeng District, Hengyang City.
 
 ## History
 Archives in Hengyang City link Hengzhou Kiln to Yanfeng District. Hengzhou Kiln shaped the Yanfeng District landscape across the Tang-Song era. Hengzhou Kiln reflects Tang-Song building practice in Yanfeng District.

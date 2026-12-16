@@ -31,7 +31,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jixi Section of Huizhou-Hangzhou Ancient Road and Langxi Section of East Line of Ancient Huizhou Road represents Post Station heritage in Jixi County, Xuancheng City. Jixi Section of Huizhou-Hangzhou Ancient Road and Langxi Section of East Line of Ancient Huizhou Road is part of Post Station heritage in Xuancheng City. Jixi Section of Huizhou-Hangzhou Ancient Road and Langxi Section of East Line of Ancient Huizhou Road joined the national list in 2013 near Xuancheng City.
+Jixi Section of Huizhou-Hangzhou Ancient Road and Langxi Section of East Line of Ancient Huizhou Road is a Republic site recorded in Xuancheng City. Jixi Section of Huizhou-Hangzhou Ancient Road and Langxi Section of East Line of Ancient Huizhou Road is part of Post Station heritage in Xuancheng City. Jixi Section of Huizhou-Hangzhou Ancient Road and Langxi Section of East Line of Ancient Huizhou Road joined the national list in 2013 near Xuancheng City.
 
 ## History
 Jixi Section of Huizhou-Hangzhou Ancient Road and Langxi Section of East Line of Ancient Huizhou Road in Jixi County spans the Republic era.

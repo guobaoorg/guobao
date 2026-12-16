@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Huangshan Mountain Ancient Climbing Path and Ancient Buildings is a Republic building in Huangshan District, Huangshan City, Anhui Province. Huangshan Mountain Ancient Climbing Path and Ancient Buildings preserves Post Station features in Huangshan District. Huangshan Mountain Ancient Climbing Path and Ancient Buildings joined the national list in 2013 near Huangshan City. Huangshan Mountain Ancient Climbing Path and Ancient Buildings lies within Anhui Province at 30.2753 N, 118.1362 E.
+Huangshan Mountain Ancient Climbing Path and Ancient Buildings represents Post Station heritage in Huangshan District, Huangshan City. Huangshan Mountain Ancient Climbing Path and Ancient Buildings preserves Post Station features in Huangshan District. Huangshan Mountain Ancient Climbing Path and Ancient Buildings joined the national list in 2013 near Huangshan City. Huangshan Mountain Ancient Climbing Path and Ancient Buildings belongs to the Republic building heritage of Anhui Province.
 
 ## History
 Huangshan Mountain Ancient Climbing Path and Ancient Buildings has Republic origins in Huangshan City. Huangshan Mountain Ancient Climbing Path and Ancient Buildings is recorded as Republic building in Huangshan District.

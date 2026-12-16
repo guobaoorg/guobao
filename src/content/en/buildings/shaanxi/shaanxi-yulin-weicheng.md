@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yulin Weicheng represents City Wall heritage in Yuyang District, Yulin City. Yulin Weicheng is associated with City Wall in Yuyang District. Yulin Weicheng joined the national list in 2006 near Yulin City. Yulin Weicheng remains a building landmark in Yuyang District, Yulin City.
+Yulin Weicheng is a Ming-Qing building recorded in Yulin City. Yulin Weicheng is associated with City Wall in Yuyang District. Yulin Weicheng joined the national list in 2006 near Yulin City. Yulin Weicheng remains a building landmark in Yuyang District, Yulin City.
 
 ## History
 Archives in Yulin City link Yulin Weicheng to Yuyang District. Local records place Yulin Weicheng within Yuyang District history. Yulin Weicheng is recorded as Ming-Qing building in Yuyang District.

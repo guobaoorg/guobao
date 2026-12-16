@@ -26,13 +26,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Shuzhuang Tower Tomb of Yuan Dynasty stands at 41.6539 N, 115.7674 E in Guyuan County, Zhangjiakou City. Shuzhuang Tower Tomb of Yuan Dynasty is associated with Dome in Guyuan County. Shuzhuang Tower Tomb of Yuan Dynasty joined the national list in 2001 near Zhangjiakou City. Shuzhuang Tower Tomb of Yuan Dynasty carries Dome heritage in Guyuan County, Zhangjiakou City. Shuzhuang Tower Tomb of Yuan Dynasty and Zhangjiakou City heritage groups share Dome links.
+Shuzhuang Tower Tomb of Yuan Dynasty belongs to the Yuan tomb group of Guyuan County. Shuzhuang Tower Tomb of Yuan Dynasty is associated with Dome in Guyuan County. Shuzhuang Tower Tomb of Yuan Dynasty joined the national list in 2001 near Zhangjiakou City. Shuzhuang Tower Tomb of Yuan Dynasty carries Dome heritage in Guyuan County, Zhangjiakou City. Shuzhuang Tower Tomb of Yuan Dynasty and Zhangjiakou City heritage groups share Dome links.
 
 ## History
 Shuzhuang Tower Tomb of Yuan Dynasty in Guyuan County spans the Yuan era. Shuzhuang Tower Tomb of Yuan Dynasty shaped the Guyuan County landscape across the Yuan era. Shuzhuang Tower Tomb of Yuan Dynasty keeps Dome traditions near Zhangjiakou City. Shuzhuang Tower Tomb of Yuan Dynasty reflects Yuan building practice in Guyuan County.
 
 ## Architecture
-At 41.6539 N, 115.7674 E, Shuzhuang Tower Tomb of Yuan Dynasty shows tomb form. Shuzhuang Tower Tomb of Yuan Dynasty combines Dome with Yuan tomb work in Guyuan County. Shuzhuang Tower Tomb of Yuan Dynasty reflects Yuan craft in Zhangjiakou City and Guyuan County. Shuzhuang Tower Tomb of Yuan Dynasty lies within Hebei Province at 41.6539 N, 115.7674 E.
+Shuzhuang Tower Tomb of Yuan Dynasty shows Yuan tomb form in Guyuan County. Shuzhuang Tower Tomb of Yuan Dynasty combines Dome with Yuan tomb work in Guyuan County. Shuzhuang Tower Tomb of Yuan Dynasty reflects Yuan craft in Zhangjiakou City and Guyuan County. Shuzhuang Tower Tomb of Yuan Dynasty belongs to the Yuan tomb heritage of Hebei Province.
 
 ## Features
 Shuzhuang Tower Tomb of Yuan Dynasty gives Guyuan County a Yuan reference within Zhangjiakou City. Shuzhuang Tower Tomb of Yuan Dynasty connects Dome heritage with Zhangjiakou City and Guyuan County. Study of Shuzhuang Tower Tomb of Yuan Dynasty links Dome with Guyuan County history. Shuzhuang Tower Tomb of Yuan Dynasty is recorded as Yuan tomb in Guyuan County.

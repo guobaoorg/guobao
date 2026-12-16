@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Bagua Bridge and Hexi Bridge stands at 27.7820 N, 120.6512 E in Rui'an City, Wenzhou City. Bagua Bridge and Hexi Bridge is associated with Bridge in Rui'an City. Bagua Bridge and Hexi Bridge joined the national list in 2013 near Wenzhou City. Records for Bagua Bridge and Hexi Bridge place it in Rui'an City, Wenzhou City.
+Bagua Bridge and Hexi Bridge belongs to the Song building group of Rui'an City. Bagua Bridge and Hexi Bridge is associated with Bridge in Rui'an City. Bagua Bridge and Hexi Bridge joined the national list in 2013 near Wenzhou City. Records for Bagua Bridge and Hexi Bridge place it in Rui'an City, Wenzhou City.
 
 ## History
 Records in Wenzhou City document Bagua Bridge and Hexi Bridge and Rui'an City history. Bagua Bridge and Hexi Bridge reflects Song building practice in Rui'an City.

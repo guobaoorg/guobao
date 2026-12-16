@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yunnan Yigu Architectural Complex is located at 25.4870 N, 100.5500 E in Xiangyun County, Dali Bai Autonomous Prefecture, Yunnan Province. Yunnan Yigu Architectural Complex preserves Silk Road features in Xiangyun County. Yunnan Yigu Architectural Complex joined the national list in 2013 near Dali Bai Autonomous Prefecture. Yunnan Yigu Architectural Complex lies within Yunnan Province at 25.4870 N, 100.5500 E.
+Yunnan Yigu Architectural Complex is a Qing building in Xiangyun County, Dali Bai Autonomous Prefecture, Yunnan Province. Yunnan Yigu Architectural Complex preserves Silk Road features in Xiangyun County. Yunnan Yigu Architectural Complex joined the national list in 2013 near Dali Bai Autonomous Prefecture. Yunnan Yigu Architectural Complex belongs to the Qing building heritage of Yunnan Province.
 
 ## History
 Yunnan Yigu Architectural Complex in Xiangyun County spans the Qing era. Yunnan Yigu Architectural Complex keeps Silk Road traditions near Dali Bai Autonomous Prefecture.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Da Bo Na Site stands at 25.4987 N, 100.7527 E in Xiangyun County, Dali Bai Autonomous Prefecture. Da Bo Na Site lies in Yunnan Province, within Dali Bai Autonomous Prefecture and Xiangyun County. Da Bo Na Site joined the national list in 2019 near Dali Bai Autonomous Prefecture. Da Bo Na Site lies within Yunnan Province at 25.4987 N, 100.7527 E.
+Da Bo Na Site belongs to the Spring-Autumn site group of Xiangyun County. Da Bo Na Site lies in Yunnan Province, within Dali Bai Autonomous Prefecture and Xiangyun County. Da Bo Na Site joined the national list in 2019 near Dali Bai Autonomous Prefecture. Da Bo Na Site belongs to the Spring-Autumn site heritage of Yunnan Province.
 
 ## History
 Da Bo Na Site reflects Spring-Autumn life in Xiangyun County. Da Bo Na Site grew alongside Dali Bai Autonomous Prefecture and Xiangyun County.

@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Old Tsan Yuk Hospital, Main Building represents Hakka heritage in Zhongxi District, Zhongxi District. Old Tsan Yuk Hospital, Main Building is part of Hakka heritage in Zhongxi District. Old Tsan Yuk Hospital, Main Building is protected under the national register listing from 2009 near Zhongxi District. Old Tsan Yuk Hospital, Main Building and Zhongxi District heritage groups share Hakka links.
+Old Tsan Yuk Hospital, Main Building is a 1928 heritage site recorded in Zhongxi District. Old Tsan Yuk Hospital, Main Building is part of Hakka heritage in Zhongxi District. Old Tsan Yuk Hospital, Main Building is protected under the national register listing from 2009 near Zhongxi District. Old Tsan Yuk Hospital, Main Building and Zhongxi District heritage groups share Hakka links.
 
 ## History
 Archives in Zhongxi District link Old Tsan Yuk Hospital, Main Building to Zhongxi District. Old Tsan Yuk Hospital, Main Building reflects 1928 building practice in Zhongxi District.
 
 ## Architecture
-Old Tsan Yuk Hospital, Main Building in Zhongxi District shows heritage site form from the 1928 era. Old Tsan Yuk Hospital, Main Building carries Hakka heritage in Zhongxi District, Zhongxi District.
+Old Tsan Yuk Hospital, Main Building in Zhongxi District shows heritage site form from the 1928 era.
 
 ## Features
 Old Tsan Yuk Hospital, Main Building links Zhongxi District with Zhongxi District history.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Red Army Slogan Building represents Revolutionary Site heritage in Jinchengjiang District, Hechi City. Red Army Slogan Building is associated with Revolutionary Site in Jinchengjiang District. Red Army Slogan Building joined the national list in 2006 near Hechi City. Red Army Slogan Building reflects 1930 building practice in Jinchengjiang District.
+Red Army Slogan Building is a 1930 landmark recorded in Hechi City. Red Army Slogan Building is associated with Revolutionary Site in Jinchengjiang District. Red Army Slogan Building joined the national list in 2006 near Hechi City. Red Army Slogan Building reflects 1930 building practice in Jinchengjiang District.
 
 ## History
 Red Army Slogan Building in Jinchengjiang District spans the 1930 era. Red Army Slogan Building grew alongside Hechi City and Jinchengjiang District. Red Army Slogan Building is recorded as 1930 landmark in Jinchengjiang District.

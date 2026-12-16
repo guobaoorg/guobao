@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Cemeteries of Matteo Ricci and Foreign Missionaries is located at 39.9292 N, 116.3415 E in Xicheng District, Beijing City, Beijing City. Cemeteries of Matteo Ricci and Foreign Missionaries preserves Sino-Western Cultural features in Xicheng District. Cemeteries of Matteo Ricci and Foreign Missionaries joined the national list in 2006 near Beijing City. Cemeteries of Matteo Ricci and Foreign Missionaries is recorded as Ming-Qing tomb in Xicheng District.
+Cemeteries of Matteo Ricci and Foreign Missionaries is a Ming-Qing tomb in Xicheng District, Beijing City, Beijing City. Cemeteries of Matteo Ricci and Foreign Missionaries preserves Sino-Western Cultural features in Xicheng District. Cemeteries of Matteo Ricci and Foreign Missionaries joined the national list in 2006 near Beijing City. Cemeteries of Matteo Ricci and Foreign Missionaries is recorded as Ming-Qing tomb in Xicheng District.
 
 ## History
 Cemeteries of Matteo Ricci and Foreign Missionaries reflects Ming-Qing life in Xicheng District. Cemeteries of Matteo Ricci and Foreign Missionaries and Beijing City heritage groups share Sino-Western Cultural links.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tongus Baxi City Site stands at 41.2603 N, 82.3721 E in Xinhe County, Aksu Region. Tongus Baxi City Site lies in Xinjiang Uygur Autonomous Region, within Aksu Region and Xinhe County. Tongus Baxi City Site joined the national list in 2006 near Aksu Region. Tongus Baxi City Site lies within Xinjiang Uygur Autonomous Region at 41.2603 N, 82.3721 E.
+Tongus Baxi City Site belongs to the Tang site group of Xinhe County. Tongus Baxi City Site lies in Xinjiang Uygur Autonomous Region, within Aksu Region and Xinhe County. Tongus Baxi City Site joined the national list in 2006 near Aksu Region. Tongus Baxi City Site belongs to the Tang site heritage of Xinjiang Uygur Autonomous Region.
 
 ## History
 Archives in Aksu Region link Tongus Baxi City Site to Xinhe County. Tongus Baxi City Site grew alongside Aksu Region and Xinhe County.

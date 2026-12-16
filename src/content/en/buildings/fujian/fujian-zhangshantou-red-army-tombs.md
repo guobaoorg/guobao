@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhangshantou Red Army Tombs represents Red Tourism heritage in Wuyishan City, Nanping City. Zhangshantou Red Army Tombs preserves Red Tourism features in Wuyishan City. Zhangshantou Red Army Tombs joined the national list in 2019 near Nanping City. Zhangshantou Red Army Tombs and Nanping City heritage groups share Red Tourism links.
+Zhangshantou Red Army Tombs is a 1928—1935 landmark recorded in Nanping City. Zhangshantou Red Army Tombs preserves Red Tourism features in Wuyishan City. Zhangshantou Red Army Tombs joined the national list in 2019 near Nanping City. Zhangshantou Red Army Tombs and Nanping City heritage groups share Red Tourism links.
 
 ## History
 Zhangshantou Red Army Tombs in Wuyishan City spans the 1928—1935 era. Zhangshantou Red Army Tombs keeps Red Tourism traditions near Nanping City.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shigong Temple Grottoes stands at 35.0848 N, 106.6517 E in Huating County, Pingliang City. Shigong Temple Grottoes is part of Mural heritage in Pingliang City. Shigong Temple Grottoes joined the national list in 2013 near Pingliang City. Shigong Temple Grottoes reflects Northern Wei-Sui building practice in Huating County.
+Shigong Temple Grottoes belongs to the Northern Wei-Sui grotto group of Huating County. Shigong Temple Grottoes is part of Mural heritage in Pingliang City. Shigong Temple Grottoes joined the national list in 2013 near Pingliang City. Shigong Temple Grottoes reflects Northern Wei-Sui building practice in Huating County.
 
 ## History
 Archives in Pingliang City link Shigong Temple Grottoes to Huating County. Shigong Temple Grottoes keeps Mural traditions near Pingliang City. Shigong Temple Grottoes carries Mural heritage in Huating County, Pingliang City.

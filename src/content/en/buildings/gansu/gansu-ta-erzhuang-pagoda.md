@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ta'erzhuang Pagoda is located at 35.5027 N, 107.9237 E in Ningxian County, Qingyang City, Gansu Province. Ta'erzhuang Pagoda is part of Hexagonal heritage in Qingyang City. Ta'erzhuang Pagoda joined the national list in 2013 near Qingyang City. Ta'erzhuang Pagoda lies within Gansu Province at 35.5027 N, 107.9237 E.
+Ta'erzhuang Pagoda is a Five Dynasties building in Ningxian County, Qingyang City, Gansu Province. Ta'erzhuang Pagoda is part of Hexagonal heritage in Qingyang City. Ta'erzhuang Pagoda joined the national list in 2013 near Qingyang City. Ta'erzhuang Pagoda belongs to the Five Dynasties building heritage of Gansu Province.
 
 ## History
 Ta'erzhuang Pagoda has Five Dynasties origins in Qingyang City. Ta'erzhuang Pagoda keeps Hexagonal traditions near Qingyang City. Ta'erzhuang Pagoda remains a building landmark in Ningxian County, Qingyang City.

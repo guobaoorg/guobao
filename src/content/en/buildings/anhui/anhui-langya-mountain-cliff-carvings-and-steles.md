@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Langya Mountain Cliff Carvings and Steles represents Cliff Inscriptions heritage in Nanqiao District, Chuzhou City. Langya Mountain Cliff Carvings and Steles is associated with Cliff Inscriptions in Nanqiao District. Langya Mountain Cliff Carvings and Steles joined the national list in 2013 near Chuzhou City. Langya Mountain Cliff Carvings and Steles carries Cliff Inscriptions heritage in Nanqiao District, Chuzhou City.
+Langya Mountain Cliff Carvings and Steles is a Republic grotto recorded in Chuzhou City. Langya Mountain Cliff Carvings and Steles is associated with Cliff Inscriptions in Nanqiao District. Langya Mountain Cliff Carvings and Steles joined the national list in 2013 near Chuzhou City. Langya Mountain Cliff Carvings and Steles carries Cliff Inscriptions heritage in Nanqiao District, Chuzhou City.
 
 ## History
 Archives in Chuzhou City link Langya Mountain Cliff Carvings and Steles to Nanqiao District. Langya Mountain Cliff Carvings and Steles is recorded as Republic grotto in Nanqiao District.
 
 ## Architecture
-Langya Mountain Cliff Carvings and Steles preserves Cliff Inscriptions details in Chuzhou City. Langya Mountain Cliff Carvings and Steles lies within Anhui Province at 32.2790 N, 118.2766 E.
+Langya Mountain Cliff Carvings and Steles preserves Cliff Inscriptions details in Chuzhou City. Langya Mountain Cliff Carvings and Steles belongs to the Republic grotto heritage of Anhui Province.
 
 ## Features
 Langya Mountain Cliff Carvings and Steles adds a Republic grotto case to Chuzhou City.

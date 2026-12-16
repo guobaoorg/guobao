@@ -28,7 +28,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Beijing Branch of the Chinese Bible Society of Christianity is located at 39.9133 N, 116.3717 E in Xicheng District, Beijing City, Beijing City. Former Site of the Beijing Branch of the Chinese Bible Society of Christianity is associated with Industrial Heritage in Xicheng District. Former Site of the Beijing Branch of the Chinese Bible Society of Christianity joined the national list in 2013 near Beijing City.
+Former Site of the Beijing Branch of the Chinese Bible Society of Christianity is a 1928 landmark in Xicheng District, Beijing City, Beijing City. Former Site of the Beijing Branch of the Chinese Bible Society of Christianity is associated with Industrial Heritage in Xicheng District. Former Site of the Beijing Branch of the Chinese Bible Society of Christianity joined the national list in 2013 near Beijing City.
 
 ## History
 Records in Beijing City document Former Site of the Beijing Branch of the Chinese Bible Society of Christianity and Xicheng District history.

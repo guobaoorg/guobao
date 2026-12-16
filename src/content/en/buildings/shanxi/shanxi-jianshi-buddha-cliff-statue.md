@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jianshi Buddha Cliff Statue is located at 37.5512 N, 112.1492 E in Jiaocheng County, Lvliang City, Shanxi Province. Jianshi Buddha Cliff Statue lies in Shanxi Province, within Lvliang City and Jiaocheng County. Jianshi Buddha Cliff Statue joined the national list in 2019 near Lvliang City.
+Jianshi Buddha Cliff Statue is a Northern Qi-Tang grotto in Jiaocheng County, Lvliang City, Shanxi Province. Jianshi Buddha Cliff Statue lies in Shanxi Province, within Lvliang City and Jiaocheng County. Jianshi Buddha Cliff Statue joined the national list in 2019 near Lvliang City.
 
 ## History
 Jianshi Buddha Cliff Statue in Jiaocheng County spans the Northern Qi-Tang era. Jianshi Buddha Cliff Statue shaped the Jiaocheng County landscape across the Northern Qi-Tang era.

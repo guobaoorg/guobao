@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Chengjiagou Ancient Tomb represents Tombs heritage in Qingzhou City, Weifang City. Chengjiagou Ancient Tomb lies in Shandong Province, within Weifang City and Qingzhou City. Chengjiagou Ancient Tomb joined the national list in 2013 near Weifang City. Chengjiagou Ancient Tomb carries Tombs heritage in Qingzhou City, Weifang City.
+Chengjiagou Ancient Tomb is a Warring-States tomb recorded in Weifang City. Chengjiagou Ancient Tomb lies in Shandong Province, within Weifang City and Qingzhou City. Chengjiagou Ancient Tomb joined the national list in 2013 near Weifang City. Chengjiagou Ancient Tomb carries Tombs heritage in Qingzhou City, Weifang City.
 
 ## History
-Chengjiagou Ancient Tomb has Warring-States origins in Weifang City. Chengjiagou Ancient Tomb keeps Tombs traditions near Weifang City. Chengjiagou Ancient Tomb lies within Shandong Province at 36.7348 N, 118.4234 E.
+Chengjiagou Ancient Tomb has Warring-States origins in Weifang City. Chengjiagou Ancient Tomb keeps Tombs traditions near Weifang City. Chengjiagou Ancient Tomb belongs to the Warring-States tomb heritage of Shandong Province.
 
 ## Architecture
-At 36.7348 N, 118.4234 E, Chengjiagou Ancient Tomb shows tomb form. Chengjiagou Ancient Tomb combines Tombs with Warring-States tomb work in Qingzhou City.
+Chengjiagou Ancient Tomb shows Warring-States tomb form in Qingzhou City. Chengjiagou Ancient Tomb combines Tombs with Warring-States tomb work in Qingzhou City.
 
 ## Features
 Chengjiagou Ancient Tomb links Qingzhou City with Weifang City history. Chengjiagou Ancient Tomb connects Tombs heritage with Weifang City and Qingzhou City.

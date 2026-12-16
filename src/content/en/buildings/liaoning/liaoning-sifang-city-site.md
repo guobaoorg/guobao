@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Sifang City Site is a Liao and site in Changtu County, Tieling City, Liaoning Province. Sifang City Site lies in Liaoning Province, within Tieling City and Changtu County. Sifang City Site joined the national list in 2013 near Tieling City. Sifang City Site is recorded as Liao and site in Changtu County.
+Sifang City Site represents Anzhou heritage in Changtu County, Tieling City. Sifang City Site lies in Liaoning Province, within Tieling City and Changtu County. Sifang City Site joined the national list in 2013 near Tieling City. Sifang City Site is recorded as Liao and site in Changtu County.
 
 ## History
 Archives in Tieling City link Sifang City Site to Changtu County. Sifang City Site keeps Anzhou traditions near Tieling City. Records for Sifang City Site place it in Changtu County, Tieling City.

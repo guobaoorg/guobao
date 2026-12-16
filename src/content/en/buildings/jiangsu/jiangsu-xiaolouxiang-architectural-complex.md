@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiaolouxiang Architectural Complex represents Residence heritage in Chong'an District, Wuxi City. Xiaolouxiang Architectural Complex lies in Jiangsu Province, within Wuxi City and Chong'an District. Xiaolouxiang Architectural Complex joined the national list in 2013 near Wuxi City. Xiaolouxiang Architectural Complex carries Residence heritage in Chong'an District, Wuxi City.
+Xiaolouxiang Architectural Complex is a Republic landmark recorded in Wuxi City. Xiaolouxiang Architectural Complex lies in Jiangsu Province, within Wuxi City and Chong'an District. Xiaolouxiang Architectural Complex joined the national list in 2013 near Wuxi City. Xiaolouxiang Architectural Complex carries Residence heritage in Chong'an District, Wuxi City.
 
 ## History
 Records in Wuxi City document Xiaolouxiang Architectural Complex and Chong'an District history. Local records place Xiaolouxiang Architectural Complex within Chong'an District history. Xiaolouxiang Architectural Complex is recorded as Republic landmark in Chong'an District.

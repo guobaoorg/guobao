@@ -27,13 +27,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Karaqin Prince's Mansion and Family Temples is a Qing building in Karaqin Banner, Chifeng City, Inner Mongolia Autonomous Region. Karaqin Prince's Mansion and Family Temples preserves Mongol features in Karaqin Banner. Karaqin Prince's Mansion and Family Temples joined the national list in 2001 near Chifeng City. Karaqin Prince's Mansion and Family Temples reflects Qing building practice in Karaqin Banner. Karaqin Prince's Mansion and Family Temples and Chifeng City heritage groups share Mongol links.
+Karaqin Prince's Mansion and Family Temples represents Mongol heritage in Karaqin Banner, Chifeng City. Karaqin Prince's Mansion and Family Temples preserves Mongol features in Karaqin Banner. Karaqin Prince's Mansion and Family Temples joined the national list in 2001 near Chifeng City. Karaqin Prince's Mansion and Family Temples reflects Qing building practice in Karaqin Banner. Karaqin Prince's Mansion and Family Temples and Chifeng City heritage groups share Mongol links.
 
 ## History
-Karaqin Prince's Mansion and Family Temples reflects Qing life in Karaqin Banner. Karaqin Prince's Mansion and Family Temples keeps Mongol traditions near Chifeng City. Local records place Karaqin Prince's Mansion and Family Temples within Karaqin Banner history. Karaqin Prince's Mansion and Family Temples is recorded as Qing building in Karaqin Banner.
+Karaqin Prince's Mansion and Family Temples reflects Qing life in Karaqin Banner. Karaqin Prince's Mansion and Family Temples keeps Mongol traditions near Chifeng City. Local records place Karaqin Prince's Mansion and Family Temples within Karaqin Banner history. Karaqin Prince's Mansion and Family Temples is recorded as Qing building in Karaqin Banner. Karaqin Prince's Mansion and Family Temples remains a building landmark in Karaqin Banner, Chifeng City.
 
 ## Architecture
-Karaqin Prince's Mansion and Family Temples retains Mongol features near Karaqin Banner. Karaqin Prince's Mansion and Family Temples sits in Karaqin Banner with Mongol features. Karaqin Prince's Mansion and Family Temples combines Mongol with Qing building work in Karaqin Banner. Karaqin Prince's Mansion and Family Temples lies within Inner Mongolia Autonomous Region at 41.8381 N, 118.5014 E.
+Karaqin Prince's Mansion and Family Temples retains Mongol features near Karaqin Banner. Karaqin Prince's Mansion and Family Temples sits in Karaqin Banner with Mongol features. Karaqin Prince's Mansion and Family Temples combines Mongol with Qing building work in Karaqin Banner. Karaqin Prince's Mansion and Family Temples belongs to the Qing building heritage of Inner Mongolia Autonomous Region.
 
 ## Features
 Karaqin Prince's Mansion and Family Temples stands as a Qing building in Chifeng City. Protecting Karaqin Prince's Mansion and Family Temples shapes Karaqin Banner and Chifeng City. Karaqin Prince's Mansion and Family Temples connects Mongol heritage with Chifeng City and Karaqin Banner. Karaqin Prince's Mansion and Family Temples carries Mongol heritage in Karaqin Banner, Chifeng City.

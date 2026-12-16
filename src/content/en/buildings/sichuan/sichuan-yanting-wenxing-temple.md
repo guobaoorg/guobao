@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yanting Wenxing Temple represents Temples heritage in Yanting County, Mianyang City. Yanting Wenxing Temple lies in Sichuan Province, within Mianyang City and Yanting County. Yanting Wenxing Temple joined the national list in 2019 near Mianyang City. Yanting Wenxing Temple and Mianyang City heritage groups share Temples links.
+Yanting Wenxing Temple is a Ming building recorded in Mianyang City. Yanting Wenxing Temple lies in Sichuan Province, within Mianyang City and Yanting County. Yanting Wenxing Temple joined the national list in 2019 near Mianyang City. Yanting Wenxing Temple and Mianyang City heritage groups share Temples links.
 
 ## History
 Yanting Wenxing Temple reflects Ming life in Yanting County. Yanting Wenxing Temple shaped the Yanting County landscape across the Ming era. Yanting Wenxing Temple remains a building landmark in Yanting County, Mianyang City.

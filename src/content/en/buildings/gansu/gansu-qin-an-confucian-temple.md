@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qin'an Confucian Temple is a Ming-Qing building in Qin'an County, Tianshui City, Gansu Province. Qin'an Confucian Temple is associated with Gable and in Qin'an County. Qin'an Confucian Temple joined the national list in 2006 near Tianshui City. Qin'an Confucian Temple remains a building landmark in Qin'an County, Tianshui City.
+Qin'an Confucian Temple represents Gable and heritage in Qin'an County, Tianshui City. Qin'an Confucian Temple is associated with Gable and in Qin'an County. Qin'an Confucian Temple joined the national list in 2006 near Tianshui City. Qin'an Confucian Temple remains a building landmark in Qin'an County, Tianshui City.
 
 ## History
 Qin'an Confucian Temple in Qin'an County spans the Ming-Qing era. Qin'an Confucian Temple shaped the Qin'an County landscape across the Ming-Qing era. Qin'an Confucian Temple reflects Ming-Qing building practice in Qin'an County.

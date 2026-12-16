@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Hongdao Academy is located at 34.6236 N, 108.9263 E in Sanyuan County, Xianyang City, Shaanxi Province. Hongdao Academy belongs to the 1938 landmark group of Sanyuan County. Hongdao Academy joined the national list in 2013 near Xianyang City. Hongdao Academy remains a landmark landmark in Sanyuan County, Xianyang City.
+Hongdao Academy is a 1938 landmark in Sanyuan County, Xianyang City, Shaanxi Province. Hongdao Academy belongs to the 1938 landmark group of Sanyuan County. Hongdao Academy joined the national list in 2013 near Xianyang City. Hongdao Academy remains a landmark landmark in Sanyuan County, Xianyang City.
 
 ## History
 Hongdao Academy in Sanyuan County spans the 1938 era. Local records place Hongdao Academy within Sanyuan County history. Records for Hongdao Academy place it in Sanyuan County, Xianyang City.

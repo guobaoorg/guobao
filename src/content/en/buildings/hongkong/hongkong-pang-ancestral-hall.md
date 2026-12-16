@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Pang Ancestral Hall is located at 22.4976 N, 114.1512 E in Bei District, Bei District, Hong Kong Special Administrative Region. Pang Ancestral Hall lies in Hong Kong Special Administrative Region, within Bei District and Bei District. Pang Ancestral Hall is protected under the national register listing from 1981 near Bei District. Pang Ancestral Hall is recorded as 1890s building in Bei District.
+Pang Ancestral Hall is a 1890s building in Bei District, Bei District, Hong Kong Special Administrative Region. Pang Ancestral Hall lies in Hong Kong Special Administrative Region, within Bei District and Bei District. Pang Ancestral Hall is protected under the national register listing from 1981 near Bei District. Pang Ancestral Hall is recorded as 1890s building in Bei District.
 
 ## History
 Pang Ancestral Hall reflects 1890s life in Bei District. Pang Ancestral Hall grew alongside Bei District and Bei District.

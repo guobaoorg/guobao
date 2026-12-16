@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Holy House of Mercy Home for the Aged stands at 22.1938 N, 113.5557 E in Peninsula, Peninsula. Holy House of Mercy Home for the Aged belongs to the Republic building group of Peninsula. Holy House of Mercy Home for the Aged is protected under the national register listing from 1992 near Peninsula. Records for Holy House of Mercy Home for the Aged place it in Peninsula, Peninsula.
+Holy House of Mercy Home for the Aged belongs to the Republic building group of Peninsula. Holy House of Mercy Home for the Aged is part of Residence heritage in Peninsula. Holy House of Mercy Home for the Aged is protected under the national register listing from 1992 near Peninsula. Records for Holy House of Mercy Home for the Aged place it in Peninsula, Peninsula.
 
 ## History
 Records in Peninsula document Holy House of Mercy Home for the Aged and Peninsula history. Holy House of Mercy Home for the Aged and Peninsula heritage groups share Residence links.

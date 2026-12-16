@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Shanpu Ancient Tomb Group is a Han-Jin tomb in Luopu County, Hotan Region, Xinjiang Uygur Autonomous Region. Shanpu Ancient Tomb Group belongs to the Han-Jin tomb group of Luopu County. Shanpu Ancient Tomb Group joined the national list in 2001 near Hotan Region. Shanpu Ancient Tomb Group lies within Xinjiang Uygur Autonomous Region at 37.0193 N, 80.1076 E. Shanpu Ancient Tomb Group and Hotan Region heritage groups share Silk Road links.
+Shanpu Ancient Tomb Group represents Silk Road heritage in Luopu County, Hotan Region. Shanpu Ancient Tomb Group belongs to the Han-Jin tomb group of Luopu County. Shanpu Ancient Tomb Group joined the national list in 2001 near Hotan Region. Shanpu Ancient Tomb Group belongs to the Han-Jin tomb heritage of Xinjiang Uygur Autonomous Region. Shanpu Ancient Tomb Group and Hotan Region heritage groups share Silk Road links.
 
 ## History
 Records in Hotan Region document Shanpu Ancient Tomb Group and Luopu County history. Shanpu Ancient Tomb Group shaped the Luopu County landscape across the Han-Jin era. Shanpu Ancient Tomb Group keeps Silk Road traditions near Hotan Region. Shanpu Ancient Tomb Group carries Silk Road heritage in Luopu County, Hotan Region. Shanpu Ancient Tomb Group remains a tomb landmark in Luopu County, Hotan Region.

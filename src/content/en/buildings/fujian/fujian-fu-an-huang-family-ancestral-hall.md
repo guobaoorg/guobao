@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fu'an Huang Family Ancestral Hall stands at 27.0587 N, 119.5204 E in Fu'an City, Ningde City. Fu'an Huang Family Ancestral Hall preserves Ancestral Hall features in Fu'an City. Fu'an Huang Family Ancestral Hall joined the national list in 2019 near Ningde City. Fu'an Huang Family Ancestral Hall reflects Qing building practice in Fu'an City.
+Fu'an Huang Family Ancestral Hall belongs to the Qing building group of Fu'an City. Fu'an Huang Family Ancestral Hall preserves Ancestral Hall features in Fu'an City. Fu'an Huang Family Ancestral Hall joined the national list in 2019 near Ningde City. Fu'an Huang Family Ancestral Hall reflects Qing building practice in Fu'an City.
 
 ## History
 Records in Ningde City document Fu'an Huang Family Ancestral Hall and Fu'an City history. Fu'an Huang Family Ancestral Hall carries Ancestral Hall heritage in Fu'an City, Ningde City.

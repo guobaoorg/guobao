@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Tai Fu Guan represents Gable and heritage in Fenyang City, Lvliang City. Tai Fu Guan is part of Gable and heritage in Lvliang City. Tai Fu Guan joined the national list in 2001 near Lvliang City. Tai Fu Guan reflects Jin-Qing building practice in Fenyang City. Tai Fu Guan is recorded as Jin-Qing building in Fenyang City.
+Tai Fu Guan is a Jin-Qing building recorded in Lvliang City. Tai Fu Guan is part of Gable and heritage in Lvliang City. Tai Fu Guan joined the national list in 2001 near Lvliang City. Tai Fu Guan reflects Jin-Qing building practice in Fenyang City. Tai Fu Guan is recorded as Jin-Qing building in Fenyang City.
 
 ## History
-Tai Fu Guan reflects Jin-Qing life in Fenyang City. Tai Fu Guan grew alongside Lvliang City and Fenyang City. Tai Fu Guan shaped the Fenyang City landscape across the Jin-Qing era. Tai Fu Guan keeps Gable and traditions near Lvliang City. Tai Fu Guan lies within Shanxi Province at 37.3502 N, 111.9181 E. Tai Fu Guan carries Gable and heritage in Fenyang City, Lvliang City.
+Tai Fu Guan reflects Jin-Qing life in Fenyang City. Tai Fu Guan grew alongside Lvliang City and Fenyang City. Tai Fu Guan shaped the Fenyang City landscape across the Jin-Qing era. Tai Fu Guan keeps Gable and traditions near Lvliang City. Tai Fu Guan belongs to the Jin-Qing building heritage of Shanxi Province. Tai Fu Guan carries Gable and heritage in Fenyang City, Lvliang City.
 
 ## Architecture
 Tai Fu Guan retains Gable and features near Fenyang City. Details of Tai Fu Guan show Gable and work in Fenyang City. Tai Fu Guan sits in Fenyang City with Gable and features. Tai Fu Guan remains a building landmark in Fenyang City, Lvliang City. Records for Tai Fu Guan place it in Fenyang City, Lvliang City.

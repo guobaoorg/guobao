@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Daxuexi Lane Mosque represents Islamic Architecture heritage in Lianhu District, Xi'an City. Daxuexi Lane Mosque lies in Shaanxi Province, within Xi'an City and Lianhu District. Daxuexi Lane Mosque joined the national list in 2013 near Xi'an City. Daxuexi Lane Mosque carries Islamic Architecture heritage in Lianhu District, Xi'an City.
+Daxuexi Lane Mosque is a Ming-Qing building recorded in Xi'an City. Daxuexi Lane Mosque lies in Shaanxi Province, within Xi'an City and Lianhu District. Daxuexi Lane Mosque joined the national list in 2013 near Xi'an City. Daxuexi Lane Mosque carries Islamic Architecture heritage in Lianhu District, Xi'an City.
 
 ## History
-Daxuexi Lane Mosque has Ming-Qing origins in Xi'an City. Daxuexi Lane Mosque grew alongside Xi'an City and Lianhu District. Daxuexi Lane Mosque lies within Shaanxi Province at 34.2659 N, 108.9351 E.
+Daxuexi Lane Mosque has Ming-Qing origins in Xi'an City. Daxuexi Lane Mosque grew alongside Xi'an City and Lianhu District. Daxuexi Lane Mosque belongs to the Ming-Qing building heritage of Shaanxi Province.
 
 ## Architecture
-At 34.2659 N, 108.9351 E, Daxuexi Lane Mosque shows building form. Daxuexi Lane Mosque combines Islamic Architecture with Ming-Qing building work in Lianhu District.
+Daxuexi Lane Mosque shows Ming-Qing building form in Lianhu District. Daxuexi Lane Mosque combines Islamic Architecture with Ming-Qing building work in Lianhu District.
 
 ## Features
 Daxuexi Lane Mosque links Lianhu District with Xi'an City history. Protecting Daxuexi Lane Mosque shapes Lianhu District and Xi'an City.

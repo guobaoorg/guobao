@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Wanquanyou Guard City represents Ancient City heritage in Wanquan County, Zhangjiakou City. Wanquanyou Guard City is part of Ancient City heritage in Zhangjiakou City. Wanquanyou Guard City joined the national list in 2006 near Zhangjiakou City. Wanquanyou Guard City carries Ancient City heritage in Wanquan County, Zhangjiakou City.
+Wanquanyou Guard City is a Ming building recorded in Zhangjiakou City. Wanquanyou Guard City is part of Ancient City heritage in Zhangjiakou City. Wanquanyou Guard City joined the national list in 2006 near Zhangjiakou City. Wanquanyou Guard City carries Ancient City heritage in Wanquan County, Zhangjiakou City.
 
 ## History
-Records in Zhangjiakou City document Wanquanyou Guard City and Wanquan County history. Wanquanyou Guard City grew alongside Zhangjiakou City and Wanquan County. Wanquanyou Guard City lies within Hebei Province at 40.8394 N, 114.5989 E.
+Records in Zhangjiakou City document Wanquanyou Guard City and Wanquan County history. Wanquanyou Guard City grew alongside Zhangjiakou City and Wanquan County. Wanquanyou Guard City belongs to the Ming building heritage of Hebei Province.
 
 ## Architecture
 Wanquanyou Guard City preserves Ancient City details in Zhangjiakou City. Wanquanyou Guard City reflects Ming craft in Zhangjiakou City and Wanquan County.

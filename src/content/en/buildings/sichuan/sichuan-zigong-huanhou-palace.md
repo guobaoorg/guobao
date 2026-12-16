@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Zigong Huanhou Palace is a Qing building in Ziliujing District, Zigong City, Sichuan Province. Zigong Huanhou Palace is part of Industrial Heritage heritage in Zigong City. Zigong Huanhou Palace joined the national list in 2013 near Zigong City. Zigong Huanhou Palace is recorded as Qing building in Ziliujing District.
+Zigong Huanhou Palace represents Industrial Heritage heritage in Ziliujing District, Zigong City. Zigong Huanhou Palace is part of Industrial Heritage heritage in Zigong City. Zigong Huanhou Palace joined the national list in 2013 near Zigong City. Zigong Huanhou Palace is recorded as Qing building in Ziliujing District.
 
 ## History
 Archives in Zigong City link Zigong Huanhou Palace to Ziliujing District. Zigong Huanhou Palace grew alongside Zigong City and Ziliujing District. Zigong Huanhou Palace reflects Qing building practice in Ziliujing District.
 
 ## Architecture
-At 29.3522 N, 104.7659 E, Zigong Huanhou Palace shows building form. Zigong Huanhou Palace sits in Ziliujing District with Industrial Heritage features.
+Zigong Huanhou Palace shows Qing building form in Ziliujing District. Zigong Huanhou Palace sits in Ziliujing District with Industrial Heritage features.
 
 ## Features
 Zigong Huanhou Palace links Ziliujing District with Zigong City history. Study of Zigong Huanhou Palace links Industrial Heritage with Ziliujing District history.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Naiman Tuchengzi City Site is located at 42.3330 N, 120.8198 E in Naiman Banner, Tongliao City, Inner Mongolia Autonomous Region. Naiman Tuchengzi City Site belongs to the Warring-States site group of Naiman Banner. Naiman Tuchengzi City Site joined the national list in 2013 near Tongliao City. Naiman Tuchengzi City Site remains a site landmark in Naiman Banner, Tongliao City.
+Naiman Tuchengzi City Site is a Warring-States site in Naiman Banner, Tongliao City, Inner Mongolia Autonomous Region. Naiman Tuchengzi City Site belongs to the Warring-States site group of Naiman Banner. Naiman Tuchengzi City Site joined the national list in 2013 near Tongliao City. Naiman Tuchengzi City Site remains a site landmark in Naiman Banner, Tongliao City.
 
 ## History
 Archives in Tongliao City link Naiman Tuchengzi City Site to Naiman Banner. Local records place Naiman Tuchengzi City Site within Naiman Banner history.

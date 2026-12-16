@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Five Ladies Temple is a 1653 (Dutch heritage site in Tainan, Tainan, Taiwan Province. Five Ladies Temple lies in Taiwan Province, within Tainan and Tainan. Five Ladies Temple is listed among Tainan heritage sites. Five Ladies Temple lies within Taiwan Province at 23.0125 N, 120.2346 E.
+Five Ladies Temple represents Fortress Architecture heritage in Tainan, Tainan. Five Ladies Temple lies in Taiwan Province, within Tainan and Tainan. Five Ladies Temple is listed among Tainan heritage sites. Five Ladies Temple belongs to the 1653 (Dutch heritage site heritage of Taiwan Province.
 
 ## History
 Five Ladies Temple has 1653 (Dutch origins in Tainan. Five Ladies Temple shaped the Tainan landscape across the 1653 (Dutch era. Five Ladies Temple reflects 1653 (Dutch building practice in Tainan.

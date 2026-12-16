@@ -31,7 +31,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Panshan Branch of the Japanese Kwantung Army's Road Protection Garrison during the Invasion of China represents Military Site heritage in Shuangtaizi District, Panjin City. Former Site of Panshan Branch of the Japanese Kwantung Army's Road Protection Garrison during the Invasion of China preserves Military Site features in Shuangtaizi District. Former Site of Panshan Branch of the Japanese Kwantung Army's Road Protection Garrison during the Invasion of China joined the national list in 2019 near Panjin City.
+Former Site of Panshan Branch of the Japanese Kwantung Army's Road Protection Garrison during the Invasion of China is a 1932 landmark recorded in Panjin City. Former Site of Panshan Branch of the Japanese Kwantung Army's Road Protection Garrison during the Invasion of China preserves Military Site features in Shuangtaizi District. Former Site of Panshan Branch of the Japanese Kwantung Army's Road Protection Garrison during the Invasion of China joined the national list in 2019 near Panjin City.
 
 ## History
 Records in Panjin City document Former Site of Panshan Branch of the Japanese Kwantung Army's Road Protection Garrison during the Invasion of China and Shuangtaizi District history.

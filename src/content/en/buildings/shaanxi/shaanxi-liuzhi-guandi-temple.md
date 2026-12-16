@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Liuzhi Guandi Temple stands at 35.5418 N, 110.4491 E in Hancheng City, Weinan City. Liuzhi Guandi Temple is part of Guandi Temple heritage in Weinan City. Liuzhi Guandi Temple joined the national list in 2019 near Weinan City. Liuzhi Guandi Temple remains a building landmark in Hancheng City, Weinan City.
+Liuzhi Guandi Temple belongs to the Ming and building group of Hancheng City. Liuzhi Guandi Temple is part of Guandi Temple heritage in Weinan City. Liuzhi Guandi Temple joined the national list in 2019 near Weinan City. Liuzhi Guandi Temple remains a building landmark in Hancheng City, Weinan City.
 
 ## History
 Liuzhi Guandi Temple reflects Ming and life in Hancheng City. Local records place Liuzhi Guandi Temple within Hancheng City history. Liuzhi Guandi Temple is recorded as Ming and building in Hancheng City.

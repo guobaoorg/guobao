@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xincun Tianqi King Temple represents Eastern Peak heritage in Licheng County, Changzhi City. Xincun Tianqi King Temple preserves Eastern Peak features in Licheng County. Xincun Tianqi King Temple joined the national list in 2013 near Changzhi City. Xincun Tianqi King Temple carries Eastern Peak heritage in Licheng County, Changzhi City.
+Xincun Tianqi King Temple is a Yuan, Ming building recorded in Changzhi City. Xincun Tianqi King Temple preserves Eastern Peak features in Licheng County. Xincun Tianqi King Temple joined the national list in 2013 near Changzhi City. Xincun Tianqi King Temple carries Eastern Peak heritage in Licheng County, Changzhi City.
 
 ## History
 Records in Changzhi City document Xincun Tianqi King Temple and Licheng County history. Xincun Tianqi King Temple reflects Yuan, Ming building practice in Licheng County.

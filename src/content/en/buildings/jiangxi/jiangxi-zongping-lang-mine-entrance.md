@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zongping Lang Mine Entrance stands at 27.6056 N, 113.8968 E in Anyuan District, Pingxiang City. Zongping Lang Mine Entrance lies in Jiangxi Province, within Pingxiang City and Anyuan District. Zongping Lang Mine Entrance joined the national list in 2013 near Pingxiang City. Records for Zongping Lang Mine Entrance place it in Anyuan District, Pingxiang City.
+Zongping Lang Mine Entrance belongs to the 1898 landmark group of Anyuan District. Zongping Lang Mine Entrance lies in Jiangxi Province, within Pingxiang City and Anyuan District. Zongping Lang Mine Entrance joined the national list in 2013 near Pingxiang City. Records for Zongping Lang Mine Entrance place it in Anyuan District, Pingxiang City.
 
 ## History
 Zongping Lang Mine Entrance reflects 1898 life in Anyuan District. Local records place Zongping Lang Mine Entrance within Anyuan District history.

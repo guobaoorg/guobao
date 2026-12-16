@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Duobao Pagoda of Guangde Temple stands at 32.0092 N, 112.0362 E in Xiangcheng District, Xiangyang City. Duobao Pagoda of Guangde Temple belongs to the Ming building group of Xiangcheng District. Duobao Pagoda of Guangde Temple joined the national list in 1988 near Xiangyang City. Duobao Pagoda of Guangde Temple is recorded as Ming building in Xiangcheng District. Duobao Pagoda of Guangde Temple carries Octagonal heritage in Xiangcheng District, Xiangyang City.
+Duobao Pagoda of Guangde Temple belongs to the Ming building group of Xiangcheng District. Duobao Pagoda of Guangde Temple is part of Octagonal heritage in Xiangyang City. Duobao Pagoda of Guangde Temple joined the national list in 1988 near Xiangyang City. Duobao Pagoda of Guangde Temple is recorded as Ming building in Xiangcheng District. Duobao Pagoda of Guangde Temple carries Octagonal heritage in Xiangcheng District, Xiangyang City.
 
 ## History
 Archives in Xiangyang City link Duobao Pagoda of Guangde Temple to Xiangcheng District. Duobao Pagoda of Guangde Temple shaped the Xiangcheng District landscape across the Ming era. Duobao Pagoda of Guangde Temple keeps Octagonal traditions near Xiangyang City. Duobao Pagoda of Guangde Temple reflects Ming building practice in Xiangcheng District. Records for Duobao Pagoda of Guangde Temple place it in Xiangcheng District, Xiangyang City.

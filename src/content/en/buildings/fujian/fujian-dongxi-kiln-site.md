@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dongxi Kiln Site represents Silk Road heritage in Nanjing County, Zhangzhou City. Dongxi Kiln Site belongs to the Ming and site group of Nanjing County. Dongxi Kiln Site joined the national list in 2019 near Zhangzhou City. Dongxi Kiln Site carries Silk Road heritage in Nanjing County, Zhangzhou City.
+Dongxi Kiln Site is a Ming and site recorded in Zhangzhou City. Dongxi Kiln Site belongs to the Ming and site group of Nanjing County. Dongxi Kiln Site joined the national list in 2019 near Zhangzhou City. Dongxi Kiln Site carries Silk Road heritage in Nanjing County, Zhangzhou City.
 
 ## History
 Dongxi Kiln Site reflects Ming and life in Nanjing County. Local records place Dongxi Kiln Site within Nanjing County history. Dongxi Kiln Site reflects Ming and building practice in Nanjing County.

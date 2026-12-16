@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wu’s Ancestral Hall stands at 29.0553 N, 118.9278 E in Qujiang District, Quzhou City. Wu’s Ancestral Hall belongs to the Ming-Qing building group of Qujiang District. Wu’s Ancestral Hall joined the national list in 2013 near Quzhou City. Wu’s Ancestral Hall reflects Ming-Qing building practice in Qujiang District.
+Wu’s Ancestral Hall belongs to the Ming-Qing building group of Qujiang District. Wu’s Ancestral Hall is part of Ancestral Hall heritage in Quzhou City. Wu’s Ancestral Hall joined the national list in 2013 near Quzhou City. Wu’s Ancestral Hall reflects Ming-Qing building practice in Qujiang District.
 
 ## History
 Archives in Quzhou City link Wu’s Ancestral Hall to Qujiang District. Wu’s Ancestral Hall shaped the Qujiang District landscape across the Ming-Qing era. Wu’s Ancestral Hall carries Ancestral Hall heritage in Qujiang District, Quzhou City.

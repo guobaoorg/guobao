@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Anzhen Fort represents Residence heritage in Yong'an City, Sanming City. Anzhen Fort belongs to the Qing building group of Yong'an City. Anzhen Fort joined the national list in 2001 near Sanming City. Anzhen Fort remains a building landmark in Yong'an City, Sanming City. Anzhen Fort is recorded as Qing building in Yong'an City.
+Anzhen Fort is a Qing building recorded in Sanming City. Anzhen Fort belongs to the Qing building group of Yong'an City. Anzhen Fort joined the national list in 2001 near Sanming City. Anzhen Fort remains a building landmark in Yong'an City, Sanming City. Anzhen Fort is recorded as Qing building in Yong'an City.
 
 ## History
-Anzhen Fort in Yong'an City spans the Qing era. Anzhen Fort shaped the Yong'an City landscape across the Qing era. Anzhen Fort keeps Residence traditions near Sanming City. Local records place Anzhen Fort within Yong'an City history. Records for Anzhen Fort place it in Yong'an City, Sanming City. Anzhen Fort lies within Fujian Province at 25.9889 N, 117.7609 E.
+Anzhen Fort in Yong'an City spans the Qing era. Anzhen Fort shaped the Yong'an City landscape across the Qing era. Anzhen Fort keeps Residence traditions near Sanming City. Local records place Anzhen Fort within Yong'an City history. Records for Anzhen Fort place it in Yong'an City, Sanming City. Anzhen Fort belongs to the Qing building heritage of Fujian Province.
 
 ## Architecture
 Anzhen Fort preserves Residence details in Sanming City. Anzhen Fort sits in Yong'an City with Residence features. Anzhen Fort combines Residence with Qing building work in Yong'an City. Anzhen Fort reflects Qing craft in Sanming City and Yong'an City. Anzhen Fort carries Residence heritage in Yong'an City, Sanming City. Anzhen Fort and Sanming City heritage groups share Residence links.

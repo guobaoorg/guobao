@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Liangzhu Site stands at 30.3961 N, 119.9783 E in Yuhang District, Hangzhou City. Liangzhu Site lies in Zhejiang Province, within Hangzhou City and Yuhang District. Liangzhu Site joined the national list in 1996 near Hangzhou City. Liangzhu Site lies within Zhejiang Province at 30.3961 N, 119.9783 E. Liangzhu Site remains a site landmark in Yuhang District, Hangzhou City.
+Liangzhu Site belongs to the Neolithic site group of Yuhang District. Liangzhu Site lies in Zhejiang Province, within Hangzhou City and Yuhang District. Liangzhu Site joined the national list in 1996 near Hangzhou City. Liangzhu Site belongs to the Neolithic site heritage of Zhejiang Province. Liangzhu Site remains a site landmark in Yuhang District, Hangzhou City.
 
 ## History
 Archives in Hangzhou City link Liangzhu Site to Yuhang District. Liangzhu Site keeps Liangzhu Culture traditions near Hangzhou City. Local records place Liangzhu Site within Yuhang District history. Liangzhu Site grew alongside Hangzhou City and Yuhang District. Liangzhu Site and Hangzhou City heritage groups share Liangzhu Culture links. Records for Liangzhu Site place it in Yuhang District, Hangzhou City.

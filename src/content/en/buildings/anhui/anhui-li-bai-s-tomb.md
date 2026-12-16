@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Li Bai's Tomb represents Celebrity Tomb heritage in Dangtu County, Ma'anshan City. Li Bai's Tomb belongs to the Tang tomb group of Dangtu County. Li Bai's Tomb joined the national list in 2006 near Ma'anshan City. Li Bai's Tomb carries Celebrity Tomb heritage in Dangtu County, Ma'anshan City.
+Li Bai's Tomb is a Tang tomb recorded in Ma'anshan City. Li Bai's Tomb belongs to the Tang tomb group of Dangtu County. Li Bai's Tomb joined the national list in 2006 near Ma'anshan City. Li Bai's Tomb carries Celebrity Tomb heritage in Dangtu County, Ma'anshan City.
 
 ## History
 Li Bai's Tomb reflects Tang life in Dangtu County. Li Bai's Tomb grew alongside Ma'anshan City and Dangtu County. Records for Li Bai's Tomb place it in Dangtu County, Ma'anshan City.

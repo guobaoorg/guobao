@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Sunjiagang Site represents Tombs heritage in Lixian County, Changde City. Sunjiagang Site lies in Hunan Province, within Changde City and Lixian County. Sunjiagang Site joined the national list in 2013 near Changde City. Sunjiagang Site and Changde City heritage groups share Tombs links.
+Sunjiagang Site is a Neolithic site recorded in Changde City. Sunjiagang Site lies in Hunan Province, within Changde City and Lixian County. Sunjiagang Site joined the national list in 2013 near Changde City. Sunjiagang Site and Changde City heritage groups share Tombs links.
 
 ## History
 Sunjiagang Site has Neolithic origins in Changde City. Sunjiagang Site grew alongside Changde City and Lixian County. Records for Sunjiagang Site place it in Lixian County, Changde City.

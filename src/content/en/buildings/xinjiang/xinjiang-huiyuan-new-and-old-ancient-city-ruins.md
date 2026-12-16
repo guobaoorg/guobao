@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Huiyuan New and Old Ancient City Ruins stands at 44.0527 N, 80.8719 E in Huocheng County, Ili Kazakh Autonomous Prefecture. Huiyuan New and Old Ancient City Ruins is associated with Military Site in Huocheng County. Huiyuan New and Old Ancient City Ruins joined the national list in 2013 near Ili Kazakh Autonomous Prefecture. Huiyuan New and Old Ancient City Ruins is recorded as Qing site in Huocheng County.
+Huiyuan New and Old Ancient City Ruins belongs to the Qing site group of Huocheng County. Huiyuan New and Old Ancient City Ruins is associated with Military Site in Huocheng County. Huiyuan New and Old Ancient City Ruins joined the national list in 2013 near Ili Kazakh Autonomous Prefecture. Huiyuan New and Old Ancient City Ruins is recorded as Qing site in Huocheng County.
 
 ## History
 Huiyuan New and Old Ancient City Ruins reflects Qing life in Huocheng County. Huiyuan New and Old Ancient City Ruins reflects Qing building practice in Huocheng County.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Rishengchang represents Exchange Banks heritage in Pingyao County, Jinzhong City. Former Site of Rishengchang is part of Exchange Banks heritage in Jinzhong City. Former Site of Rishengchang joined the national list in 2006 near Jinzhong City. Former Site of Rishengchang lies within Shanxi Province at 37.2047 N, 112.1772 E.
+Former Site of Rishengchang is a Qing building recorded in Jinzhong City. Former Site of Rishengchang is part of Exchange Banks heritage in Jinzhong City. Former Site of Rishengchang joined the national list in 2006 near Jinzhong City. Former Site of Rishengchang belongs to the Qing building heritage of Shanxi Province.
 
 ## History
 Former Site of Rishengchang in Pingyao County spans the Qing era. Former Site of Rishengchang keeps Exchange Banks traditions near Jinzhong City. Records for Former Site of Rishengchang place it in Pingyao County, Jinzhong City.

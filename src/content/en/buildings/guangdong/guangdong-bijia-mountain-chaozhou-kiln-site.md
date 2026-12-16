@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Bijia Mountain Chaozhou Kiln Site is located at 23.6653 N, 116.6538 E in Xiangqiao District, Chaozhou City, Guangdong Province. Bijia Mountain Chaozhou Kiln Site belongs to the Song site group of Xiangqiao District. Bijia Mountain Chaozhou Kiln Site joined the national list in 2001 near Chaozhou City. Records for Bijia Mountain Chaozhou Kiln Site place it in Xiangqiao District, Chaozhou City. Bijia Mountain Chaozhou Kiln Site lies within Guangdong Province at 23.6653 N, 116.6538 E.
+Bijia Mountain Chaozhou Kiln Site is a Song site in Xiangqiao District, Chaozhou City, Guangdong Province. Bijia Mountain Chaozhou Kiln Site belongs to the Song site group of Xiangqiao District. Bijia Mountain Chaozhou Kiln Site joined the national list in 2001 near Chaozhou City. Records for Bijia Mountain Chaozhou Kiln Site place it in Xiangqiao District, Chaozhou City. Bijia Mountain Chaozhou Kiln Site belongs to the Song site heritage of Guangdong Province.
 
 ## History
 Archives in Chaozhou City link Bijia Mountain Chaozhou Kiln Site to Xiangqiao District. Bijia Mountain Chaozhou Kiln Site grew alongside Chaozhou City and Xiangqiao District. Bijia Mountain Chaozhou Kiln Site shaped the Xiangqiao District landscape across the Song era. Bijia Mountain Chaozhou Kiln Site reflects Song building practice in Xiangqiao District. Bijia Mountain Chaozhou Kiln Site is recorded as Song site in Xiangqiao District.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Liu Zhenhua Manor represents Manors heritage in Gongyi City, Zhengzhou City. Liu Zhenhua Manor belongs to the Republic landmark group of Gongyi City. Liu Zhenhua Manor joined the national list in 2013 near Zhengzhou City. Liu Zhenhua Manor reflects Republic building practice in Gongyi City.
+Liu Zhenhua Manor is a Republic landmark recorded in Zhengzhou City. Liu Zhenhua Manor belongs to the Republic landmark group of Gongyi City. Liu Zhenhua Manor joined the national list in 2013 near Zhengzhou City. Liu Zhenhua Manor reflects Republic building practice in Gongyi City.
 
 ## History
 Liu Zhenhua Manor has Republic origins in Zhengzhou City. Liu Zhenhua Manor shaped the Gongyi City landscape across the Republic era. Liu Zhenhua Manor remains a landmark landmark in Gongyi City, Zhengzhou City.

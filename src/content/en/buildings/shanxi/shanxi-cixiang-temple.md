@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Cixiang Temple is located at 37.2396 N, 112.2830 E in Pingyao County, Jinzhong City, Shanxi Province. Cixiang Temple preserves Chinese Buddhism features in Pingyao County. Cixiang Temple joined the national list in 2001 near Jinzhong City. Cixiang Temple lies within Shanxi Province at 37.2396 N, 112.2830 E. Records for Cixiang Temple place it in Pingyao County, Jinzhong City.
+Cixiang Temple is a Northern Song building in Pingyao County, Jinzhong City, Shanxi Province. Cixiang Temple preserves Chinese Buddhism features in Pingyao County. Cixiang Temple joined the national list in 2001 near Jinzhong City. Cixiang Temple belongs to the Northern Song building heritage of Shanxi Province. Records for Cixiang Temple place it in Pingyao County, Jinzhong City.
 
 ## History
 Records in Jinzhong City document Cixiang Temple and Pingyao County history. Local records place Cixiang Temple within Pingyao County history. Cixiang Temple grew alongside Jinzhong City and Pingyao County. Cixiang Temple shaped the Pingyao County landscape across the Northern Song era. Cixiang Temple carries Chinese Buddhism heritage in Pingyao County, Jinzhong City. Cixiang Temple is recorded as Northern Song building in Pingyao County.

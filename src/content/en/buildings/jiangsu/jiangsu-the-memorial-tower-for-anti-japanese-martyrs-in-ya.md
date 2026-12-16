@@ -31,7 +31,7 @@ editorialTier: B
 ---
 
 ## Introduction
-The Memorial Tower for Anti Japanese Martyrs in Yanfu District of the New Fourth Army stands at 33.7608 N, 119.7974 E in Funing County, Yancheng City. The Memorial Tower for Anti Japanese Martyrs in Yanfu District of the New Fourth Army is part of Martyr Memorials heritage in Yancheng City. The Memorial Tower for Anti Japanese Martyrs in Yanfu District of the New Fourth Army joined the national list in 2019 near Yancheng City.
+The Memorial Tower for Anti Japanese Martyrs in Yanfu District of the New Fourth Army belongs to the 1943 landmark group of Funing County. The Memorial Tower for Anti Japanese Martyrs in Yanfu District of the New Fourth Army is part of Martyr Memorials heritage in Yancheng City. The Memorial Tower for Anti Japanese Martyrs in Yanfu District of the New Fourth Army joined the national list in 2019 near Yancheng City.
 
 ## History
 The Memorial Tower for Anti Japanese Martyrs in Yanfu District of the New Fourth Army in Funing County spans the 1943 era.

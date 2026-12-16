@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dongdazhangzi Ancient Tomb Group stands at 40.6331 N, 119.5922 E in Jianchang County, Huludao City. Dongdazhangzi Ancient Tomb Group is associated with Bronze Culture in Jianchang County. Dongdazhangzi Ancient Tomb Group joined the national list in 2013 near Huludao City. Dongdazhangzi Ancient Tomb Group lies within Liaoning Province at 40.6331 N, 119.5922 E.
+Dongdazhangzi Ancient Tomb Group belongs to the Warring-States tomb group of Jianchang County. Dongdazhangzi Ancient Tomb Group is associated with Bronze Culture in Jianchang County. Dongdazhangzi Ancient Tomb Group joined the national list in 2013 near Huludao City. Dongdazhangzi Ancient Tomb Group belongs to the Warring-States tomb heritage of Liaoning Province.
 
 ## History
 Dongdazhangzi Ancient Tomb Group reflects Warring-States life in Jianchang County. Dongdazhangzi Ancient Tomb Group grew alongside Huludao City and Jianchang County.

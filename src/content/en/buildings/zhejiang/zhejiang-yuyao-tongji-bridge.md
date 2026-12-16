@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yuyao Tongji Bridge is a Qing building in Yuyao City, Ningbo City, Zhejiang Province. Yuyao Tongji Bridge lies in Zhejiang Province, within Ningbo City and Yuyao City. Yuyao Tongji Bridge joined the national list in 2019 near Ningbo City. Yuyao Tongji Bridge lies within Zhejiang Province at 30.0494 N, 121.1529 E.
+Yuyao Tongji Bridge represents Bridge heritage in Yuyao City, Ningbo City. Yuyao Tongji Bridge lies in Zhejiang Province, within Ningbo City and Yuyao City. Yuyao Tongji Bridge joined the national list in 2019 near Ningbo City. Yuyao Tongji Bridge belongs to the Qing building heritage of Zhejiang Province.
 
 ## History
 Archives in Ningbo City link Yuyao Tongji Bridge to Yuyao City. Yuyao Tongji Bridge keeps Bridge traditions near Ningbo City. Yuyao Tongji Bridge reflects Qing building practice in Yuyao City.

@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Hengbei Guiguo Cemetery is a Western Zhou tomb in Jiang County, Yuncheng City, Shanxi Province. Hengbei Guiguo Cemetery preserves Tombs features in Jiang County. Hengbei Guiguo Cemetery joined the national list in 2013 near Yuncheng City. Records for Hengbei Guiguo Cemetery place it in Jiang County, Yuncheng City.
+Hengbei Guiguo Cemetery represents Tombs heritage in Jiang County, Yuncheng City. Hengbei Guiguo Cemetery preserves Tombs features in Jiang County. Hengbei Guiguo Cemetery joined the national list in 2013 near Yuncheng City. Records for Hengbei Guiguo Cemetery place it in Jiang County, Yuncheng City.
 
 ## History
 Hengbei Guiguo Cemetery reflects Western Zhou life in Jiang County. Hengbei Guiguo Cemetery keeps Tombs traditions near Yuncheng City. Hengbei Guiguo Cemetery carries Tombs heritage in Jiang County, Yuncheng City.
 
 ## Architecture
-Hengbei Guiguo Cemetery shows Western Zhou tomb features in Jiang County. Hengbei Guiguo Cemetery sits in Jiang County with Tombs features.
+Hengbei Guiguo Cemetery shows Western Zhou tomb features in Jiang County. Hengbei Guiguo Cemetery sits in Jiang County with Tombs features. Hengbei Guiguo Cemetery reflects Western Zhou building practice in Jiang County.
 
 ## Features
 Hengbei Guiguo Cemetery connects Tombs practice with Jiang County. Protecting Hengbei Guiguo Cemetery shapes Jiang County and Yuncheng City.

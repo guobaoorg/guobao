@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xianying Palace Clay Sculpture is a Ming-Qing grotto in Changle City, Fuzhou City, Fujian Province. Xianying Palace Clay Sculpture lies in Fujian Province, within Fuzhou City and Changle City. Xianying Palace Clay Sculpture joined the national list in 2006 near Fuzhou City. Records for Xianying Palace Clay Sculpture place it in Changle City, Fuzhou City.
+Xianying Palace Clay Sculpture represents Painted Decoration heritage in Changle City, Fuzhou City. Xianying Palace Clay Sculpture lies in Fujian Province, within Fuzhou City and Changle City. Xianying Palace Clay Sculpture joined the national list in 2006 near Fuzhou City. Records for Xianying Palace Clay Sculpture place it in Changle City, Fuzhou City.
 
 ## History
 Xianying Palace Clay Sculpture in Changle City spans the Ming-Qing era. Xianying Palace Clay Sculpture shaped the Changle City landscape across the Ming-Qing era.

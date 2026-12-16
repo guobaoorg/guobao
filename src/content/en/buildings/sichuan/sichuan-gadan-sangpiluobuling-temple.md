@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Gadan Sangpiluobuling Temple stands at 28.9402 N, 99.7935 E in Xiangcheng County, Garze Tibetan Autonomous Prefecture. Gadan Sangpiluobuling Temple preserves Tibetan Buddhism features in Xiangcheng County. Gadan Sangpiluobuling Temple joined the national list in 2013 near Garze Tibetan Autonomous Prefecture. Gadan Sangpiluobuling Temple carries Tibetan Buddhism heritage in Xiangcheng County, Garze Tibetan Autonomous Prefecture.
+Gadan Sangpiluobuling Temple belongs to the Qing building group of Xiangcheng County. Gadan Sangpiluobuling Temple preserves Tibetan Buddhism features in Xiangcheng County. Gadan Sangpiluobuling Temple joined the national list in 2013 near Garze Tibetan Autonomous Prefecture. Gadan Sangpiluobuling Temple carries Tibetan Buddhism heritage in Xiangcheng County, Garze Tibetan Autonomous Prefecture.
 
 ## History
-Archives in Garze Tibetan Autonomous Prefecture link Gadan Sangpiluobuling Temple to Xiangcheng County. Gadan Sangpiluobuling Temple lies within Sichuan Province at 28.9402 N, 99.7935 E.
+Archives in Garze Tibetan Autonomous Prefecture link Gadan Sangpiluobuling Temple to Xiangcheng County. Gadan Sangpiluobuling Temple belongs to the Qing building heritage of Sichuan Province.
 
 ## Architecture
 Gadan Sangpiluobuling Temple preserves Tibetan Buddhism details in Garze Tibetan Autonomous Prefecture. Gadan Sangpiluobuling Temple combines Tibetan Buddhism with Qing building work in Xiangcheng County.

@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Ancestral Teacher Temple is located at 34.1187 N, 111.3027 E in Lushi County, Sanmenxia City, Henan Province. Ancestral Teacher Temple lies in Henan Province, within Sanmenxia City and Lushi County. Ancestral Teacher Temple joined the national list in 2006 near Sanmenxia City. Ancestral Teacher Temple lies within Henan Province at 34.1187 N, 111.3027 E.
+Ancestral Teacher Temple is a Ming building in Lushi County, Sanmenxia City, Henan Province. Ancestral Teacher Temple lies in Henan Province, within Sanmenxia City and Lushi County. Ancestral Teacher Temple joined the national list in 2006 near Sanmenxia City. Ancestral Teacher Temple belongs to the Ming building heritage of Henan Province.
 
 ## History
-Ancestral Teacher Temple in Lushi County spans the Ming era. Ancestral Teacher Temple keeps Taoist Architecture traditions near Sanmenxia City.
+Ancestral Teacher Temple in Lushi County spans the Ming era. Ancestral Teacher Temple keeps Taoist Architecture traditions near Sanmenxia City. Ancestral Teacher Temple is recorded as Ming building in Lushi County.
 
 ## Architecture
 Ancestral Teacher Temple retains Taoist Architecture features near Lushi County. Ancestral Teacher Temple sits in Lushi County with Taoist Architecture features.

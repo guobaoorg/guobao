@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Baba Temple is located at 31.5918 N, 105.9739 E in Langzhong City, Nanchong City, Sichuan Province. Baba Temple is part of Islamic Architecture heritage in Nanchong City. Baba Temple joined the national list in 2013 near Nanchong City. Baba Temple remains a building landmark in Langzhong City, Nanchong City.
+Baba Temple is a Qing building in Langzhong City, Nanchong City, Sichuan Province. Baba Temple is part of Islamic Architecture heritage in Nanchong City. Baba Temple joined the national list in 2013 near Nanchong City. Baba Temple remains a building landmark in Langzhong City, Nanchong City.
 
 ## History
 Baba Temple has Qing origins in Nanchong City. Baba Temple keeps Islamic Architecture traditions near Nanchong City. Records for Baba Temple place it in Langzhong City, Nanchong City.

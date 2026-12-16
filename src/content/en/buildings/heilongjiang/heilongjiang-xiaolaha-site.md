@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiaolaha Site is located at 45.5170 N, 125.0714 E in Zhaoyuan County, Daqing City, Heilongjiang Province. Xiaolaha Site preserves Tombs features in Zhaoyuan County. Xiaolaha Site joined the national list in 2013 near Daqing City. Xiaolaha Site is recorded as Neolithic-Warring site in Zhaoyuan County.
+Xiaolaha Site is a Neolithic-Warring site in Zhaoyuan County, Daqing City, Heilongjiang Province. Xiaolaha Site preserves Tombs features in Zhaoyuan County. Xiaolaha Site joined the national list in 2013 near Daqing City. Xiaolaha Site is recorded as Neolithic-Warring site in Zhaoyuan County.
 
 ## History
 Records in Daqing City document Xiaolaha Site and Zhaoyuan County history. Xiaolaha Site keeps Tombs traditions near Daqing City. Xiaolaha Site and Daqing City heritage groups share Tombs links.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shangguo City Site and Qiujiazhuang Tomb Group is located at 35.3182 N, 111.2354 E in Wenxi County, Yuncheng City, Shanxi Province. Shangguo City Site and Qiujiazhuang Tomb Group preserves Archaeological Holy features in Wenxi County. Shangguo City Site and Qiujiazhuang Tomb Group joined the national list in 2006 near Yuncheng City. Shangguo City Site and Qiujiazhuang Tomb Group and Yuncheng City heritage groups share Archaeological Holy links.
+Shangguo City Site and Qiujiazhuang Tomb Group is a Zhou-Han site in Wenxi County, Yuncheng City, Shanxi Province. Shangguo City Site and Qiujiazhuang Tomb Group preserves Archaeological Holy features in Wenxi County. Shangguo City Site and Qiujiazhuang Tomb Group joined the national list in 2006 near Yuncheng City. Shangguo City Site and Qiujiazhuang Tomb Group and Yuncheng City heritage groups share Archaeological Holy links.
 
 ## History
 Archives in Yuncheng City link Shangguo City Site and Qiujiazhuang Tomb Group to Wenxi County. Records for Shangguo City Site and Qiujiazhuang Tomb Group place it in Wenxi County, Yuncheng City.

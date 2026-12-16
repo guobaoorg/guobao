@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fufeng Chenghuang Temple represents Wood Carving heritage in Fufeng County, Baoji City. Fufeng Chenghuang Temple preserves Wood Carving features in Fufeng County. Fufeng Chenghuang Temple joined the national list in 2006 near Baoji City. Fufeng Chenghuang Temple is recorded as Ming-Qing building in Fufeng County.
+Fufeng Chenghuang Temple is a Ming-Qing building recorded in Baoji City. Fufeng Chenghuang Temple preserves Wood Carving features in Fufeng County. Fufeng Chenghuang Temple joined the national list in 2006 near Baoji City. Fufeng Chenghuang Temple is recorded as Ming-Qing building in Fufeng County.
 
 ## History
 Fufeng Chenghuang Temple reflects Ming-Qing life in Fufeng County. Fufeng Chenghuang Temple keeps Wood Carving traditions near Baoji City. Fufeng Chenghuang Temple and Baoji City heritage groups share Wood Carving links.

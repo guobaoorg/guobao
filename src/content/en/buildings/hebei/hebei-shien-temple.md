@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shien Temple represents Chinese Buddhism heritage in Xuanhua District, Zhangjiakou City. Shien Temple is part of Chinese Buddhism heritage in Zhangjiakou City. Shien Temple joined the national list in 2006 near Zhangjiakou City. Shien Temple is recorded as Ming-Qing building in Xuanhua District.
+Shien Temple is a Ming-Qing building recorded in Zhangjiakou City. Shien Temple is part of Chinese Buddhism heritage in Zhangjiakou City. Shien Temple joined the national list in 2006 near Zhangjiakou City. Shien Temple is recorded as Ming-Qing building in Xuanhua District.
 
 ## History
 Archives in Zhangjiakou City link Shien Temple to Xuanhua District. Local records place Shien Temple within Xuanhua District history. Records for Shien Temple place it in Xuanhua District, Zhangjiakou City.

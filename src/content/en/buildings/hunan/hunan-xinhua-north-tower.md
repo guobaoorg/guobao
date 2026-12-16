@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xinhua North Tower represents Pavilion Style heritage in Xinhua County, Loudi City. Xinhua North Tower belongs to the Qing building group of Xinhua County. Xinhua North Tower joined the national list in 2013 near Loudi City. Records for Xinhua North Tower place it in Xinhua County, Loudi City.
+Xinhua North Tower is a Qing building recorded in Loudi City. Xinhua North Tower belongs to the Qing building group of Xinhua County. Xinhua North Tower joined the national list in 2013 near Loudi City. Records for Xinhua North Tower place it in Xinhua County, Loudi City.
 
 ## History
 Xinhua North Tower has Qing origins in Loudi City. Local records place Xinhua North Tower within Xinhua County history. Xinhua North Tower remains a building landmark in Xinhua County, Loudi City.

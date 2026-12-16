@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Bailian Cave Site stands at 24.2164 N, 109.4266 E in Yufeng District, Liuzhou City. Bailian Cave Site belongs to the Paleolithic-Neolithic site group of Yufeng District. Bailian Cave Site joined the national list in 2006 near Liuzhou City. Records for Bailian Cave Site place it in Yufeng District, Liuzhou City.
+Bailian Cave Site belongs to the Paleolithic-Neolithic site group of Yufeng District. Bailian Cave Site is part of Guangxi Archaeology heritage in Liuzhou City. Bailian Cave Site joined the national list in 2006 near Liuzhou City. Records for Bailian Cave Site place it in Yufeng District, Liuzhou City.
 
 ## History
 Records in Liuzhou City document Bailian Cave Site and Yufeng District history. Bailian Cave Site grew alongside Liuzhou City and Yufeng District. Bailian Cave Site reflects Paleolithic-Neolithic building practice in Yufeng District.

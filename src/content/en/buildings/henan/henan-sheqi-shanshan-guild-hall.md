@@ -26,10 +26,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Sheqi Shanshan Guild Hall stands at 33.0571 N, 112.9397 E in Sheqi County, Nanyang City. Sheqi Shanshan Guild Hall belongs to the Qing building group of Sheqi County. Sheqi Shanshan Guild Hall joined the national list in 1988 near Nanyang City. Records for Sheqi Shanshan Guild Hall place it in Sheqi County, Nanyang City. Sheqi Shanshan Guild Hall carries Guild Hall heritage in Sheqi County, Nanyang City.
+Sheqi Shanshan Guild Hall belongs to the Qing building group of Sheqi County. Sheqi Shanshan Guild Hall is part of Guild Hall heritage in Nanyang City. Sheqi Shanshan Guild Hall joined the national list in 1988 near Nanyang City. Records for Sheqi Shanshan Guild Hall place it in Sheqi County, Nanyang City. Sheqi Shanshan Guild Hall carries Guild Hall heritage in Sheqi County, Nanyang City.
 
 ## History
-Sheqi Shanshan Guild Hall reflects Qing life in Sheqi County. Sheqi Shanshan Guild Hall grew alongside Nanyang City and Sheqi County. Sheqi Shanshan Guild Hall shaped the Sheqi County landscape across the Qing era. Sheqi Shanshan Guild Hall reflects Qing building practice in Sheqi County. Sheqi Shanshan Guild Hall lies within Henan Province at 33.0571 N, 112.9397 E.
+Sheqi Shanshan Guild Hall reflects Qing life in Sheqi County. Sheqi Shanshan Guild Hall grew alongside Nanyang City and Sheqi County. Sheqi Shanshan Guild Hall shaped the Sheqi County landscape across the Qing era. Sheqi Shanshan Guild Hall reflects Qing building practice in Sheqi County. Sheqi Shanshan Guild Hall belongs to the Qing building heritage of Henan Province.
 
 ## Architecture
 Sheqi Shanshan Guild Hall preserves Guild Hall details in Nanyang City. Sheqi Shanshan Guild Hall combines Guild Hall with Qing building work in Sheqi County. Sheqi Shanshan Guild Hall reflects Qing craft in Nanyang City and Sheqi County. Sheqi Shanshan Guild Hall and Nanyang City heritage groups share Guild Hall links. Sheqi Shanshan Guild Hall is recorded as Qing building in Sheqi County.

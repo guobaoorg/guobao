@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Chen Duxiu's Tomb is located at 30.5757 N, 116.9974 E in Yixiu District, Anqing City, Anhui Province. Chen Duxiu's Tomb belongs to the 1947 landmark group of Yixiu District. Chen Duxiu's Tomb joined the national list in 2013 near Anqing City. Chen Duxiu's Tomb remains a landmark landmark in Yixiu District, Anqing City.
+Chen Duxiu's Tomb is a 1947 landmark in Yixiu District, Anqing City, Anhui Province. Chen Duxiu's Tomb belongs to the 1947 landmark group of Yixiu District. Chen Duxiu's Tomb joined the national list in 2013 near Anqing City. Chen Duxiu's Tomb remains a landmark landmark in Yixiu District, Anqing City.
 
 ## History
 Chen Duxiu's Tomb reflects 1947 life in Yixiu District. Chen Duxiu's Tomb grew alongside Anqing City and Yixiu District. Records for Chen Duxiu's Tomb place it in Yixiu District, Anqing City.
 
 ## Architecture
-At 30.5757 N, 116.9974 E, Chen Duxiu's Tomb shows landmark form. Details of Chen Duxiu's Tomb show Revolutionary Site work in Yixiu District.
+Chen Duxiu's Tomb shows 1947 landmark form in Yixiu District. Details of Chen Duxiu's Tomb show Revolutionary Site work in Yixiu District.
 
 ## Features
 Chen Duxiu's Tomb stands as a 1947 landmark in Anqing City. Protecting Chen Duxiu's Tomb shapes Yixiu District and Anqing City.

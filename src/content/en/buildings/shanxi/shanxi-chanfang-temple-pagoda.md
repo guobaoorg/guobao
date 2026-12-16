@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Chanfang Temple Pagoda is located at 40.1062 N, 113.2771 E in Nanjiao District, Datong City, Shanxi Province. Chanfang Temple Pagoda is associated with Chinese Buddhism in Nanjiao District. Chanfang Temple Pagoda joined the national list in 2006 near Datong City. Chanfang Temple Pagoda is recorded as Liao building in Nanjiao District.
+Chanfang Temple Pagoda is a Liao building in Nanjiao District, Datong City, Shanxi Province. Chanfang Temple Pagoda is associated with Chinese Buddhism in Nanjiao District. Chanfang Temple Pagoda joined the national list in 2006 near Datong City. Chanfang Temple Pagoda is recorded as Liao building in Nanjiao District.
 
 ## History
 Chanfang Temple Pagoda in Nanjiao District spans the Liao era. Chanfang Temple Pagoda grew alongside Datong City and Nanjiao District. Chanfang Temple Pagoda carries Chinese Buddhism heritage in Nanjiao District, Datong City.
 
 ## Architecture
-Chanfang Temple Pagoda in Nanjiao District shows building form from the Liao era.
+Chanfang Temple Pagoda in Nanjiao District shows building form from the Liao era. Chanfang Temple Pagoda reflects Liao building practice in Nanjiao District.
 
 ## Features
 Chanfang Temple Pagoda stands as a Liao building in Datong City. Study of Chanfang Temple Pagoda links Chinese Buddhism with Nanjiao District history.

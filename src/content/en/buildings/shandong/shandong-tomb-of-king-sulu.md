@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Tomb of King Sulu represents Imperial Mausoleums heritage in Decheng District, Dezhou City. Tomb of King Sulu lies in Shandong Province, within Dezhou City and Decheng District. Tomb of King Sulu joined the national list in 1988 near Dezhou City. Tomb of King Sulu lies within Shandong Province at 37.4707 N, 116.2889 E. Tomb of King Sulu reflects Ming building practice in Decheng District.
+Tomb of King Sulu is a Ming tomb recorded in Dezhou City. Tomb of King Sulu lies in Shandong Province, within Dezhou City and Decheng District. Tomb of King Sulu joined the national list in 1988 near Dezhou City. Tomb of King Sulu belongs to the Ming tomb heritage of Shandong Province. Tomb of King Sulu reflects Ming building practice in Decheng District.
 
 ## History
 Tomb of King Sulu reflects Ming life in Decheng District. Tomb of King Sulu grew alongside Dezhou City and Decheng District. Tomb of King Sulu shaped the Decheng District landscape across the Ming era. Tomb of King Sulu is recorded as Ming tomb in Decheng District. Tomb of King Sulu carries Imperial Mausoleums heritage in Decheng District, Dezhou City.

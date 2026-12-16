@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Langdu Power Plant is a 1944 landmark in Wanzhou District, Chongqing City, Chongqing City. Langdu Power Plant is part of Industrial Heritage heritage in Chongqing City. Langdu Power Plant joined the national list in 2019 near Chongqing City. Langdu Power Plant reflects 1944 building practice in Wanzhou District.
+Langdu Power Plant represents Industrial Heritage heritage in Wanzhou District, Chongqing City. Langdu Power Plant is part of Industrial Heritage heritage in Chongqing City. Langdu Power Plant joined the national list in 2019 near Chongqing City. Langdu Power Plant reflects 1944 building practice in Wanzhou District.
 
 ## History
 Archives in Chongqing City link Langdu Power Plant to Wanzhou District. Langdu Power Plant keeps Industrial Heritage traditions near Chongqing City. Records for Langdu Power Plant place it in Wanzhou District, Chongqing City.

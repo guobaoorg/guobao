@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ji Xiaolan's Cemetery is located at 38.2955 N, 116.8505 E in Yunhe District, Cangzhou City, Hebei Province. Ji Xiaolan's Cemetery belongs to the Qing tomb group of Yunhe District. Ji Xiaolan's Cemetery joined the national list in 2006 near Cangzhou City. Ji Xiaolan's Cemetery lies within Hebei Province at 38.2955 N, 116.8505 E.
+Ji Xiaolan's Cemetery is a Qing tomb in Yunhe District, Cangzhou City, Hebei Province. Ji Xiaolan's Cemetery belongs to the Qing tomb group of Yunhe District. Ji Xiaolan's Cemetery joined the national list in 2006 near Cangzhou City. Ji Xiaolan's Cemetery belongs to the Qing tomb heritage of Hebei Province.
 
 ## History
 Archives in Cangzhou City link Ji Xiaolan's Cemetery to Yunhe District. Ji Xiaolan's Cemetery grew alongside Cangzhou City and Yunhe District. Ji Xiaolan's Cemetery remains a tomb landmark in Yunhe District, Cangzhou City.

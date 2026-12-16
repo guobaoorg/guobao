@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Magong Jinguitou Fort represents Mazu heritage in Penghu, Penghu. Magong Jinguitou Fort is part of Mazu heritage in Penghu. Magong Jinguitou Fort is listed among Penghu heritage sites. Magong Jinguitou Fort carries Mazu heritage in Penghu, Penghu.
+Magong Jinguitou Fort is a Qing Jiaqing landmark recorded in Penghu. Magong Jinguitou Fort is part of Mazu heritage in Penghu. Magong Jinguitou Fort is listed among Penghu heritage sites. Magong Jinguitou Fort carries Mazu heritage in Penghu, Penghu.
 
 ## History
-Archives in Penghu link Magong Jinguitou Fort to Penghu. Magong Jinguitou Fort shaped the Penghu landscape across the Qing Jiaqing era. Magong Jinguitou Fort lies within Taiwan Province at 23.5888 N, 119.5661 E.
+Archives in Penghu link Magong Jinguitou Fort to Penghu. Magong Jinguitou Fort shaped the Penghu landscape across the Qing Jiaqing era. Magong Jinguitou Fort belongs to the Qing Jiaqing landmark heritage of Taiwan Province.
 
 ## Architecture
 Magong Jinguitou Fort retains Mazu features near Penghu. Magong Jinguitou Fort combines Mazu with Qing Jiaqing landmark work in Penghu. Magong Jinguitou Fort is recorded as Qing Jiaqing landmark in Penghu.

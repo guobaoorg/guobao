@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Wannian Bridge and Juxing Tower stands at 27.5880 N, 116.6515 E in Nancheng County, Fuzhou City. Wannian Bridge and Juxing Tower belongs to the Ming-Qing building group of Nancheng County. Wannian Bridge and Juxing Tower joined the national list in 2013 near Fuzhou City. Wannian Bridge and Juxing Tower carries Bridge heritage in Nancheng County, Fuzhou City.
+Wannian Bridge and Juxing Tower belongs to the Ming-Qing building group of Nancheng County. Wannian Bridge and Juxing Tower is part of Bridge heritage in Fuzhou City. Wannian Bridge and Juxing Tower joined the national list in 2013 near Fuzhou City. Wannian Bridge and Juxing Tower carries Bridge heritage in Nancheng County, Fuzhou City.
 
 ## History
-Archives in Fuzhou City link Wannian Bridge and Juxing Tower to Nancheng County.
+Archives in Fuzhou City link Wannian Bridge and Juxing Tower to Nancheng County. Wannian Bridge and Juxing Tower remains a building landmark in Nancheng County, Fuzhou City.
 
 ## Architecture
 Wannian Bridge and Juxing Tower preserves Bridge details in Fuzhou City. Wannian Bridge and Juxing Tower sits in Nancheng County with Bridge features.

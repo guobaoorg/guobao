@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Bijiang Ancient Bridge Group is located at 26.0837 N, 99.4384 E in Yunlong County, Dali Bai Autonomous Prefecture, Yunnan Province. Bijiang Ancient Bridge Group is part of Industrial Heritage heritage in Dali Bai Autonomous Prefecture. Bijiang Ancient Bridge Group joined the national list in 2013 near Dali Bai Autonomous Prefecture. Bijiang Ancient Bridge Group carries Industrial Heritage heritage in Yunlong County, Dali Bai Autonomous Prefecture.
+Bijiang Ancient Bridge Group is a Republic building in Yunlong County, Dali Bai Autonomous Prefecture, Yunnan Province. Bijiang Ancient Bridge Group is part of Industrial Heritage heritage in Dali Bai Autonomous Prefecture. Bijiang Ancient Bridge Group joined the national list in 2013 near Dali Bai Autonomous Prefecture. Bijiang Ancient Bridge Group carries Industrial Heritage heritage in Yunlong County, Dali Bai Autonomous Prefecture.
 
 ## History
-Bijiang Ancient Bridge Group reflects Republic life in Yunlong County. Bijiang Ancient Bridge Group shaped the Yunlong County landscape across the Republic era. Bijiang Ancient Bridge Group lies within Yunnan Province at 26.0837 N, 99.4384 E.
+Bijiang Ancient Bridge Group reflects Republic life in Yunlong County. Bijiang Ancient Bridge Group shaped the Yunlong County landscape across the Republic era. Bijiang Ancient Bridge Group belongs to the Republic building heritage of Yunnan Province.
 
 ## Architecture
 Bijiang Ancient Bridge Group in Yunlong County shows building form from the Republic era.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tangyue Ancient Residence is a Republic building in Shexian County, Huangshan City, Anhui Province. Tangyue Ancient Residence lies in Anhui Province, within Huangshan City and Shexian County. Tangyue Ancient Residence joined the national list in 2013 near Huangshan City. Records for Tangyue Ancient Residence place it in Shexian County, Huangshan City.
+Tangyue Ancient Residence represents Huizhou Architecture heritage in Shexian County, Huangshan City. Tangyue Ancient Residence lies in Anhui Province, within Huangshan City and Shexian County. Tangyue Ancient Residence joined the national list in 2013 near Huangshan City. Records for Tangyue Ancient Residence place it in Shexian County, Huangshan City.
 
 ## History
 Tangyue Ancient Residence in Shexian County spans the Republic era. Tangyue Ancient Residence keeps Huizhou Architecture traditions near Huangshan City. Tangyue Ancient Residence is recorded as Republic building in Shexian County.

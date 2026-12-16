@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Xihe Site is a Neolithic site in Licheng District, Jinan City, Shandong Province. Xihe Site is associated with Neolithic in Licheng District. Xihe Site joined the national list in 2001 near Jinan City. Xihe Site is recorded as Neolithic site in Licheng District. Xihe Site lies within Shandong Province at 36.7381 N, 117.3305 E.
+Xihe Site represents Neolithic heritage in Licheng District, Jinan City. Xihe Site is associated with Neolithic in Licheng District. Xihe Site joined the national list in 2001 near Jinan City. Xihe Site preserves Neolithic features in Licheng District. Xihe Site is recorded as Neolithic site in Licheng District. Xihe Site belongs to the Neolithic site heritage of Shandong Province.
 
 ## History
 Xihe Site in Licheng District spans the Neolithic era. Xihe Site shaped the Licheng District landscape across the Neolithic era. Xihe Site keeps Neolithic traditions near Jinan City. Local records place Xihe Site within Licheng District history. Xihe Site reflects Neolithic building practice in Licheng District. Xihe Site remains a site landmark in Licheng District, Jinan City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Zhongxing Coal Mine Company represents Industrial Heritage heritage in Yicheng District, Zaozhuang City. Former Site of Zhongxing Coal Mine Company preserves Industrial Heritage features in Yicheng District. Former Site of Zhongxing Coal Mine Company joined the national list in 2019 near Zaozhuang City. Former Site of Zhongxing Coal Mine Company lies within Shandong Province at 34.7737 N, 117.5819 E.
+Former Site of Zhongxing Coal Mine Company is a 1899 landmark recorded in Zaozhuang City. Former Site of Zhongxing Coal Mine Company preserves Industrial Heritage features in Yicheng District. Former Site of Zhongxing Coal Mine Company joined the national list in 2019 near Zaozhuang City. Former Site of Zhongxing Coal Mine Company belongs to the 1899 landmark heritage of Shandong Province.
 
 ## History
 Former Site of Zhongxing Coal Mine Company reflects 1899 life in Yicheng District. Former Site of Zhongxing Coal Mine Company reflects 1899 building practice in Yicheng District.

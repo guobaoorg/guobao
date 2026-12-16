@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xingyi Liu's Manor represents Military Site heritage in Xingyi City, Qianxinan Buyei and Miao Autonomous Prefecture. Xingyi Liu's Manor belongs to the Republic landmark group of Xingyi City. Xingyi Liu's Manor joined the national list in 2013 near Qianxinan Buyei and Miao Autonomous Prefecture. Xingyi Liu's Manor remains a landmark landmark in Xingyi City, Qianxinan Buyei and Miao Autonomous Prefecture.
+Xingyi Liu's Manor is a Republic landmark recorded in Qianxinan Buyei and Miao Autonomous Prefecture. Xingyi Liu's Manor belongs to the Republic landmark group of Xingyi City. Xingyi Liu's Manor joined the national list in 2013 near Qianxinan Buyei and Miao Autonomous Prefecture. Xingyi Liu's Manor remains a landmark landmark in Xingyi City, Qianxinan Buyei and Miao Autonomous Prefecture.
 
 ## History
 Xingyi Liu's Manor in Xingyi City spans the Republic era. Local records place Xingyi Liu's Manor within Xingyi City history. Xingyi Liu's Manor is recorded as Republic landmark in Xingyi City.

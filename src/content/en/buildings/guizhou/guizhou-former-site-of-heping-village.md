@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Heping Village is located at 27.0499 N, 108.4155 E in Zhenyuan County, Qiandongnan Miao and Dong Autonomous Prefecture, Guizhou Province. Former Site of Heping Village lies in Guizhou Province, within Qiandongnan Miao and Dong Autonomous Prefecture and Zhenyuan County. Former Site of Heping Village joined the national list in 2006 near Qiandongnan Miao and Dong Autonomous Prefecture.
+Former Site of Heping Village is a 1941—1944 landmark in Zhenyuan County, Qiandongnan Miao and Dong Autonomous Prefecture, Guizhou Province. Former Site of Heping Village lies in Guizhou Province, within Qiandongnan Miao and Dong Autonomous Prefecture and Zhenyuan County. Former Site of Heping Village joined the national list in 2006 near Qiandongnan Miao and Dong Autonomous Prefecture.
 
 ## History
 Archives in Qiandongnan Miao and Dong Autonomous Prefecture link Former Site of Heping Village to Zhenyuan County.
 
 ## Architecture
-At 27.0499 N, 108.4155 E, Former Site of Heping Village shows landmark form.
+Former Site of Heping Village shows 1941—1944 landmark form in Zhenyuan County. Former Site of Heping Village sits in Zhenyuan County with Red Tourism features.
 
 ## Features
 Former Site of Heping Village connects Red Tourism practice with Zhenyuan County. Former Site of Heping Village connects Red Tourism heritage with Qiandongnan Miao and Dong Autonomous Prefecture and Zhenyuan County.

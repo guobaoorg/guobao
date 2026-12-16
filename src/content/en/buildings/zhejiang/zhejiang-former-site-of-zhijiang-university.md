@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Zhijiang University represents Education heritage in Xihu District, Hangzhou City. Former Site of Zhijiang University preserves Education features in Xihu District. Former Site of Zhijiang University joined the national list in 2006 near Hangzhou City. Records for Former Site of Zhijiang University place it in Xihu District, Hangzhou City.
+Former Site of Zhijiang University is a Republic landmark recorded in Hangzhou City. Former Site of Zhijiang University preserves Education features in Xihu District. Former Site of Zhijiang University joined the national list in 2006 near Hangzhou City. Records for Former Site of Zhijiang University place it in Xihu District, Hangzhou City.
 
 ## History
 Archives in Hangzhou City link Former Site of Zhijiang University to Xihu District. Former Site of Zhijiang University carries Education heritage in Xihu District, Hangzhou City.

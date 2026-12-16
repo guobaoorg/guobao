@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chong'an Temple is a Yuan-Qing building in Lingchuan County, Jincheng City, Shanxi Province. Chong'an Temple is part of Chinese Buddhism heritage in Jincheng City. Chong'an Temple joined the national list in 2006 near Jincheng City. Chong'an Temple is recorded as Yuan-Qing building in Lingchuan County.
+Chong'an Temple represents Chinese Buddhism heritage in Lingchuan County, Jincheng City. Chong'an Temple is part of Chinese Buddhism heritage in Jincheng City. Chong'an Temple joined the national list in 2006 near Jincheng City. Chong'an Temple is recorded as Yuan-Qing building in Lingchuan County.
 
 ## History
 Chong'an Temple reflects Yuan-Qing life in Lingchuan County. Chong'an Temple shaped the Lingchuan County landscape across the Yuan-Qing era. Records for Chong'an Temple place it in Lingchuan County, Jincheng City.

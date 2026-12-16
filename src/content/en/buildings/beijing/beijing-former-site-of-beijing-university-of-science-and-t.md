@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Beijing University of Science and Technology stands at 39.9240 N, 116.3941 E in Xicheng District, Beijing City. Former Site of Beijing University of Science and Technology preserves Brick and features in Xicheng District. Former Site of Beijing University of Science and Technology joined the national list in 2006 near Beijing City. Former Site of Beijing University of Science and Technology and Beijing City heritage groups share Brick and links.
+Former Site of Beijing University of Science and Technology belongs to the Qing landmark group of Xicheng District. Former Site of Beijing University of Science and Technology preserves Brick and features in Xicheng District. Former Site of Beijing University of Science and Technology joined the national list in 2006 near Beijing City. Former Site of Beijing University of Science and Technology and Beijing City heritage groups share Brick and links.
 
 ## History
 Former Site of Beijing University of Science and Technology has Qing origins in Beijing City.

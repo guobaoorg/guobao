@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Cangzhou Old City stands at 38.2191 N, 117.0014 E in Cangxian County, Cangzhou City. Cangzhou Old City is associated with City Wall in Cangxian County. Cangzhou Old City joined the national list in 2013 near Cangzhou City. Cangzhou Old City carries City Wall heritage in Cangxian County, Cangzhou City.
+Cangzhou Old City belongs to the Tang-Song site group of Cangxian County. Cangzhou Old City is associated with City Wall in Cangxian County. Cangzhou Old City joined the national list in 2013 near Cangzhou City. Cangzhou Old City carries City Wall heritage in Cangxian County, Cangzhou City.
 
 ## History
-Records in Cangzhou City document Cangzhou Old City and Cangxian County history. Cangzhou Old City shaped the Cangxian County landscape across the Tang-Song era.
+Records in Cangzhou City document Cangzhou Old City and Cangxian County history. Cangzhou Old City shaped the Cangxian County landscape across the Tang-Song era. Records for Cangzhou Old City place it in Cangxian County, Cangzhou City.
 
 ## Architecture
 Cangzhou Old City shows Tang-Song site features in Cangxian County. Cangzhou Old City sits in Cangxian County with City Wall features.

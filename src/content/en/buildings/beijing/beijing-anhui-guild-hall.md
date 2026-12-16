@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Anhui Guild Hall is located at 39.8843 N, 116.3566 E in Xicheng District, Beijing City, Beijing City. Anhui Guild Hall belongs to the Qing building group of Xicheng District. Anhui Guild Hall joined the national list in 2006 near Beijing City. Anhui Guild Hall reflects Qing building practice in Xicheng District.
+Anhui Guild Hall is a Qing building in Xicheng District, Beijing City, Beijing City. Anhui Guild Hall belongs to the Qing building group of Xicheng District. Anhui Guild Hall joined the national list in 2006 near Beijing City. Anhui Guild Hall reflects Qing building practice in Xicheng District.
 
 ## History
-Anhui Guild Hall has Qing origins in Beijing City. Anhui Guild Hall shaped the Xicheng District landscape across the Qing era.
+Anhui Guild Hall has Qing origins in Beijing City. Anhui Guild Hall shaped the Xicheng District landscape across the Qing era. Anhui Guild Hall carries Theater Stage heritage in Xicheng District, Beijing City.
 
 ## Architecture
 Anhui Guild Hall preserves Theater Stage details in Beijing City. Anhui Guild Hall combines Theater Stage with Qing building work in Xicheng District.

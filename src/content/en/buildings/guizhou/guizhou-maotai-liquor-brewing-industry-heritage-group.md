@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Maotai Liquor Brewing Industry Heritage Group stands at 27.7262 N, 106.3669 E in Renhuai City, Zunyi City. Maotai Liquor Brewing Industry Heritage Group preserves Industrial Heritage features in Renhuai City. Maotai Liquor Brewing Industry Heritage Group joined the national list in 2013 near Zunyi City. Maotai Liquor Brewing Industry Heritage Group remains a landmark landmark in Renhuai City, Zunyi City.
+Maotai Liquor Brewing Industry Heritage Group belongs to the Republic landmark group of Renhuai City. Maotai Liquor Brewing Industry Heritage Group preserves Industrial Heritage features in Renhuai City. Maotai Liquor Brewing Industry Heritage Group joined the national list in 2013 near Zunyi City. Maotai Liquor Brewing Industry Heritage Group remains a landmark landmark in Renhuai City, Zunyi City.
 
 ## History
-Maotai Liquor Brewing Industry Heritage Group reflects Republic life in Renhuai City. Local records place Maotai Liquor Brewing Industry Heritage Group within Renhuai City history. Maotai Liquor Brewing Industry Heritage Group lies within Guizhou Province at 27.7262 N, 106.3669 E.
+Maotai Liquor Brewing Industry Heritage Group reflects Republic life in Renhuai City. Local records place Maotai Liquor Brewing Industry Heritage Group within Renhuai City history. Maotai Liquor Brewing Industry Heritage Group belongs to the Republic landmark heritage of Guizhou Province.
 
 ## Architecture
 Maotai Liquor Brewing Industry Heritage Group preserves Industrial Heritage details in Zunyi City.

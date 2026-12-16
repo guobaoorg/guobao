@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-The Guo Family Tombs in Baiqi represents Ethnic Minority heritage in Hui'an County, Quanzhou City. The Guo Family Tombs in Baiqi belongs to the Ming tomb group of Hui'an County. The Guo Family Tombs in Baiqi joined the national list in 2019 near Quanzhou City. Records for The Guo Family Tombs in Baiqi place it in Hui'an County, Quanzhou City.
+The Guo Family Tombs in Baiqi is a Ming tomb recorded in Quanzhou City. The Guo Family Tombs in Baiqi belongs to the Ming tomb group of Hui'an County. The Guo Family Tombs in Baiqi joined the national list in 2019 near Quanzhou City. Records for The Guo Family Tombs in Baiqi place it in Hui'an County, Quanzhou City.
 
 ## History
 The Guo Family Tombs in Baiqi in Hui'an County spans the Ming era. The Guo Family Tombs in Baiqi remains a tomb landmark in Hui'an County, Quanzhou City.

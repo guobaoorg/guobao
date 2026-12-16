@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Qionglai Grottoes represents Cliff Inscriptions heritage in Qionglai City, Chengdu City. Qionglai Grottoes preserves Cliff Inscriptions features in Qionglai City. Qionglai Grottoes joined the national list in 2006 near Chengdu City. Qionglai Grottoes carries Cliff Inscriptions heritage in Qionglai City, Chengdu City.
+Qionglai Grottoes is a Tang-Song grotto recorded in Chengdu City. Qionglai Grottoes preserves Cliff Inscriptions features in Qionglai City. Qionglai Grottoes joined the national list in 2006 near Chengdu City. Qionglai Grottoes carries Cliff Inscriptions heritage in Qionglai City, Chengdu City.
 
 ## History
-Records in Chengdu City document Qionglai Grottoes and Qionglai City history. Qionglai Grottoes shaped the Qionglai City landscape across the Tang-Song era. Qionglai Grottoes lies within Sichuan Province at 30.3855 N, 103.3676 E.
+Records in Chengdu City document Qionglai Grottoes and Qionglai City history. Qionglai Grottoes shaped the Qionglai City landscape across the Tang-Song era. Qionglai Grottoes belongs to the Tang-Song grotto heritage of Sichuan Province.
 
 ## Architecture
-Qionglai Grottoes in Qionglai City shows grotto form from the Tang-Song era. Qionglai Grottoes combines Cliff Inscriptions with Tang-Song grotto work in Qionglai City.
+Qionglai Grottoes in Qionglai City shows grotto form from the Tang-Song era. Qionglai Grottoes combines Cliff Inscriptions with Tang-Song grotto work in Qionglai City. Qionglai Grottoes and Chengdu City heritage groups share Cliff Inscriptions links.
 
 ## Features
 Qionglai Grottoes stands as a Tang-Song grotto in Chengdu City. Protecting Qionglai Grottoes shapes Qionglai City and Chengdu City.

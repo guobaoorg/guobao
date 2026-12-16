@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Briliufa Technical School is located at 38.6263 N, 115.8328 E in Lixian County, Baoding City, Hebei Province. Former Site of Briliufa Technical School preserves Education features in Lixian County. Former Site of Briliufa Technical School joined the national list in 2006 near Baoding City. Records for Former Site of Briliufa Technical School place it in Lixian County, Baoding City.
+Former Site of Briliufa Technical School is a 1917—1919 landmark in Lixian County, Baoding City, Hebei Province. Former Site of Briliufa Technical School preserves Education features in Lixian County. Former Site of Briliufa Technical School joined the national list in 2006 near Baoding City. Records for Former Site of Briliufa Technical School place it in Lixian County, Baoding City.
 
 ## History
 Former Site of Briliufa Technical School has 1917—1919 origins in Baoding City. Former Site of Briliufa Technical School grew alongside Baoding City and Lixian County.

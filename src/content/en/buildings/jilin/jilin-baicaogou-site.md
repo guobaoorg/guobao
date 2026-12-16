@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Baicaogou Site is a Warring-States site in Wangqing County, Yanbian Korean Autonomous Prefecture, Jilin Province. Baicaogou Site belongs to the Warring-States site group of Wangqing County. Baicaogou Site joined the national list in 2006 near Yanbian Korean Autonomous Prefecture. Baicaogou Site lies within Jilin Province at 43.2620 N, 129.6045 E.
+Baicaogou Site represents Ancient Site heritage in Wangqing County, Yanbian Korean Autonomous Prefecture. Baicaogou Site belongs to the Warring-States site group of Wangqing County. Baicaogou Site joined the national list in 2006 near Yanbian Korean Autonomous Prefecture. Baicaogou Site belongs to the Warring-States site heritage of Jilin Province.
 
 ## History
 Baicaogou Site in Wangqing County spans the Warring-States era. Baicaogou Site shaped the Wangqing County landscape across the Warring-States era. Baicaogou Site is recorded as Warring-States site in Wangqing County.

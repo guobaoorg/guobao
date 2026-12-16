@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Peiyang University represents Academy heritage in Hongqiao District, Tianjin City. Former Site of Peiyang University is associated with Academy in Hongqiao District. Former Site of Peiyang University joined the national list in 2013 near Tianjin City. Records for Former Site of Peiyang University place it in Hongqiao District, Tianjin City.
+Former Site of Peiyang University is a 1902 landmark recorded in Tianjin City. Former Site of Peiyang University is associated with Academy in Hongqiao District. Former Site of Peiyang University joined the national list in 2013 near Tianjin City. Records for Former Site of Peiyang University place it in Hongqiao District, Tianjin City.
 
 ## History
 Records in Tianjin City document Former Site of Peiyang University and Hongqiao District history. Former Site of Peiyang University reflects 1902 building practice in Hongqiao District.

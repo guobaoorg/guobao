@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Kuonaqilan Site is located at 40.5077 N, 79.0449 E in Keping County, Aksu Region, Xinjiang Uygur Autonomous Region. Kuonaqilan Site lies in Xinjiang Uygur Autonomous Region, within Aksu Region and Keping County. Kuonaqilan Site joined the national list in 2013 near Aksu Region. Kuonaqilan Site carries Rammed Earth heritage in Keping County, Aksu Region.
+Kuonaqilan Site is a Qing site in Keping County, Aksu Region, Xinjiang Uygur Autonomous Region. Kuonaqilan Site lies in Xinjiang Uygur Autonomous Region, within Aksu Region and Keping County. Kuonaqilan Site joined the national list in 2013 near Aksu Region. Kuonaqilan Site carries Rammed Earth heritage in Keping County, Aksu Region.
 
 ## History
 Records in Aksu Region document Kuonaqilan Site and Keping County history. Kuonaqilan Site keeps Rammed Earth traditions near Aksu Region. Kuonaqilan Site reflects Qing building practice in Keping County.
 
 ## Architecture
-At 40.5077 N, 79.0449 E, Kuonaqilan Site shows site form. Details of Kuonaqilan Site show Rammed Earth work in Keping County.
+Kuonaqilan Site shows Qing site form in Keping County. Details of Kuonaqilan Site show Rammed Earth work in Keping County.
 
 ## Features
 Kuonaqilan Site connects Rammed Earth practice with Keping County. Protecting Kuonaqilan Site shapes Keping County and Aksu Region.

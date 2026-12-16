@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Taihaoling Temple stands at 33.7533 N, 114.8839 E in Huaiyang County, Zhoukou City. Taihaoling Temple lies in Henan Province, within Zhoukou City and Huaiyang County. Taihaoling Temple joined the national list in 1996 near Zhoukou City. Taihaoling Temple lies within Henan Province at 33.7533 N, 114.8839 E. Taihaoling Temple and Zhoukou City heritage groups share Ancestral Hall links.
+Taihaoling Temple belongs to the Ming and building group of Huaiyang County. Taihaoling Temple lies in Henan Province, within Zhoukou City and Huaiyang County. Taihaoling Temple joined the national list in 1996 near Zhoukou City. Taihaoling Temple belongs to the Ming and building heritage of Henan Province. Taihaoling Temple and Zhoukou City heritage groups share Ancestral Hall links.
 
 ## History
 Taihaoling Temple has Ming and origins in Zhoukou City. Taihaoling Temple grew alongside Zhoukou City and Huaiyang County. Taihaoling Temple shaped the Huaiyang County landscape across the Ming and era. Taihaoling Temple keeps Ancestral Hall traditions near Zhoukou City. Taihaoling Temple is recorded as Ming and building in Huaiyang County. Taihaoling Temple remains a building landmark in Huaiyang County, Zhoukou City.

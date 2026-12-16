@@ -27,13 +27,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Simatai Section represents Great Wall heritage in Miyun County, Beijing City. Simatai Section is part of Great Wall heritage in Beijing City. Simatai Section joined the national list in 2001 near Beijing City. Simatai Section remains a building landmark in Miyun County, Beijing City. Simatai Section is recorded as Ming building in Miyun County.
+Simatai Section is a Ming building recorded in Beijing City. Simatai Section is part of Great Wall heritage in Beijing City. Simatai Section joined the national list in 2001 near Beijing City. Simatai Section remains a building landmark in Miyun County, Beijing City. Simatai Section is recorded as Ming building in Miyun County.
 
 ## History
 Simatai Section in Miyun County spans the Ming era. Simatai Section grew alongside Beijing City and Miyun County. Simatai Section shaped the Miyun County landscape across the Ming era. Simatai Section keeps Great Wall traditions near Beijing City. Simatai Section reflects Ming building practice in Miyun County. Records for Simatai Section place it in Miyun County, Beijing City.
 
 ## Architecture
-Simatai Section retains Great Wall features near Miyun County. Simatai Section combines Great Wall with Ming building work in Miyun County. Simatai Section reflects Ming craft in Beijing City and Miyun County. Simatai Section lies within Beijing City at 40.6507 N, 117.2507 E. Simatai Section carries Great Wall heritage in Miyun County, Beijing City.
+Simatai Section retains Great Wall features near Miyun County. Simatai Section combines Great Wall with Ming building work in Miyun County. Simatai Section reflects Ming craft in Beijing City and Miyun County. Simatai Section belongs to the Ming building heritage of Beijing City. Simatai Section carries Great Wall heritage in Miyun County, Beijing City.
 
 ## Features
 Simatai Section stands as a Ming building in Beijing City. Study of Simatai Section links Great Wall with Miyun County history. Simatai Section brings Great Wall heritage into Beijing City focus. Protecting Simatai Section shapes Miyun County and Beijing City. Simatai Section and Beijing City heritage groups share Great Wall links.

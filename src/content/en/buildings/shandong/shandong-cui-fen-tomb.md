@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Cui Fen Tomb is located at 36.3591 N, 118.5464 E in Linqu County, Weifang City, Shandong Province. Cui Fen Tomb is part of Mural Tomb heritage in Weifang City. Cui Fen Tomb joined the national list in 2006 near Weifang City. Cui Fen Tomb carries Mural Tomb heritage in Linqu County, Weifang City.
+Cui Fen Tomb is a Northern-Southern tomb in Linqu County, Weifang City, Shandong Province. Cui Fen Tomb is part of Mural Tomb heritage in Weifang City. Cui Fen Tomb joined the national list in 2006 near Weifang City. Cui Fen Tomb carries Mural Tomb heritage in Linqu County, Weifang City.
 
 ## History
 Cui Fen Tomb in Linqu County spans the Northern-Southern era. Local records place Cui Fen Tomb within Linqu County history. Records for Cui Fen Tomb place it in Linqu County, Weifang City.

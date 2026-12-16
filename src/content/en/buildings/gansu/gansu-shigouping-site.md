@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shigouping Site stands at 34.1908 N, 105.1751 E in Lixian County, Longnan City. Shigouping Site preserves Yangshao features in Lixian County. Shigouping Site joined the national list in 2013 near Longnan City. Shigouping Site lies within Gansu Province at 34.1908 N, 105.1751 E.
+Shigouping Site belongs to the Neolithic-Spring site group of Lixian County. Shigouping Site preserves Yangshao features in Lixian County. Shigouping Site joined the national list in 2013 near Longnan City. Shigouping Site belongs to the Neolithic-Spring site heritage of Gansu Province.
 
 ## History
 Shigouping Site in Lixian County spans the Neolithic-Spring era. Local records place Shigouping Site within Lixian County history. Records for Shigouping Site place it in Lixian County, Longnan City.

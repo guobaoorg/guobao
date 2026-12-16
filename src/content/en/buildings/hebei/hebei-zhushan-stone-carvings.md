@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhushan Stone Carvings represents Cliff Inscriptions heritage in Handan County, Handan City. Zhushan Stone Carvings belongs to the Han and grotto group of Handan County. Zhushan Stone Carvings joined the national list in 2013 near Handan City. Zhushan Stone Carvings is recorded as Han and grotto in Handan County.
+Zhushan Stone Carvings is a Han and grotto recorded in Handan City. Zhushan Stone Carvings belongs to the Han and grotto group of Handan County. Zhushan Stone Carvings joined the national list in 2013 near Handan City. Zhushan Stone Carvings is recorded as Han and grotto in Handan County.
 
 ## History
 Zhushan Stone Carvings reflects Han and life in Handan County. Zhushan Stone Carvings keeps Cliff Inscriptions traditions near Handan City.

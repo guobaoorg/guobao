@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Haiqing Temple Pagoda is located at 34.6503 N, 119.2555 E in Xinpu District, Lianyungang City, Jiangsu Province. Haiqing Temple Pagoda preserves Pavilion Style features in Xinpu District. Haiqing Temple Pagoda joined the national list in 2006 near Lianyungang City. Haiqing Temple Pagoda lies within Jiangsu Province at 34.6503 N, 119.2555 E.
+Haiqing Temple Pagoda is a Song building in Xinpu District, Lianyungang City, Jiangsu Province. Haiqing Temple Pagoda preserves Pavilion Style features in Xinpu District. Haiqing Temple Pagoda joined the national list in 2006 near Lianyungang City. Haiqing Temple Pagoda belongs to the Song building heritage of Jiangsu Province.
 
 ## History
-Records in Lianyungang City document Haiqing Temple Pagoda and Xinpu District history. Haiqing Temple Pagoda keeps Pavilion Style traditions near Lianyungang City.
+Records in Lianyungang City document Haiqing Temple Pagoda and Xinpu District history. Haiqing Temple Pagoda keeps Pavilion Style traditions near Lianyungang City. Haiqing Temple Pagoda and Lianyungang City heritage groups share Pavilion Style links.
 
 ## Architecture
 Haiqing Temple Pagoda preserves Pavilion Style details in Lianyungang City. Haiqing Temple Pagoda reflects Song craft in Lianyungang City and Xinpu District.

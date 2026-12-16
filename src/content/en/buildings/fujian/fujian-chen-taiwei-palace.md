@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Chen Taiwei Palace stands at 26.6022 N, 119.4228 E in Luoyuan County, Fuzhou City. Chen Taiwei Palace belongs to the Song-Qing building group of Luoyuan County. Chen Taiwei Palace joined the national list in 2001 near Fuzhou City. Chen Taiwei Palace is recorded as Song-Qing building in Luoyuan County. Chen Taiwei Palace lies within Fujian Province at 26.6022 N, 119.4228 E.
+Chen Taiwei Palace belongs to the Song-Qing building group of Luoyuan County. Chen Taiwei Palace is part of Temples heritage in Fuzhou City. Chen Taiwei Palace joined the national list in 2001 near Fuzhou City. Chen Taiwei Palace is recorded as Song-Qing building in Luoyuan County. Chen Taiwei Palace belongs to the Song-Qing building heritage of Fujian Province.
 
 ## History
 Chen Taiwei Palace reflects Song-Qing life in Luoyuan County. Local records place Chen Taiwei Palace within Luoyuan County history. Chen Taiwei Palace grew alongside Fuzhou City and Luoyuan County. Chen Taiwei Palace shaped the Luoyuan County landscape across the Song-Qing era. Chen Taiwei Palace carries Temples heritage in Luoyuan County, Fuzhou City. Records for Chen Taiwei Palace place it in Luoyuan County, Fuzhou City.

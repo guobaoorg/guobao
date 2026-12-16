@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhengzhou Erqi Strike Memorial Tower and Memorial Hall stands at 34.7534 N, 113.6604 E in Erqi District, Zhengzhou City. Zhengzhou Erqi Strike Memorial Tower and Memorial Hall is associated with Revolutionary Site in Erqi District. Zhengzhou Erqi Strike Memorial Tower and Memorial Hall joined the national list in 2006 near Zhengzhou City. Zhengzhou Erqi Strike Memorial Tower and Memorial Hall and Zhengzhou City heritage groups share Revolutionary Site links.
+Zhengzhou Erqi Strike Memorial Tower and Memorial Hall belongs to the 1971、1952 landmark group of Erqi District. Zhengzhou Erqi Strike Memorial Tower and Memorial Hall is associated with Revolutionary Site in Erqi District. Zhengzhou Erqi Strike Memorial Tower and Memorial Hall joined the national list in 2006 near Zhengzhou City. Zhengzhou Erqi Strike Memorial Tower and Memorial Hall and Zhengzhou City heritage groups share Revolutionary Site links.
 
 ## History
 Zhengzhou Erqi Strike Memorial Tower and Memorial Hall has 1971、1952 origins in Zhengzhou City. Zhengzhou Erqi Strike Memorial Tower and Memorial Hall is recorded as 1971、1952 landmark in Erqi District.

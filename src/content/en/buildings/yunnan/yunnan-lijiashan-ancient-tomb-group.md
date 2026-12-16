@@ -27,13 +27,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Lijiashan Ancient Tomb Group stands at 24.4097 N, 102.7451 E in Jiangchuan County, Yuxi City. Lijiashan Ancient Tomb Group is associated with Glazed Tile in Jiangchuan County. Lijiashan Ancient Tomb Group joined the national list in 2001 near Yuxi City. Lijiashan Ancient Tomb Group remains a tomb landmark in Jiangchuan County, Yuxi City. Lijiashan Ancient Tomb Group reflects Warring-States building practice in Jiangchuan County.
+Lijiashan Ancient Tomb Group belongs to the Warring-States tomb group of Jiangchuan County. Lijiashan Ancient Tomb Group is associated with Glazed Tile in Jiangchuan County. Lijiashan Ancient Tomb Group joined the national list in 2001 near Yuxi City. Lijiashan Ancient Tomb Group remains a tomb landmark in Jiangchuan County, Yuxi City. Lijiashan Ancient Tomb Group reflects Warring-States building practice in Jiangchuan County.
 
 ## History
 Records in Yuxi City document Lijiashan Ancient Tomb Group and Jiangchuan County history. Lijiashan Ancient Tomb Group keeps Glazed Tile traditions near Yuxi City. Local records place Lijiashan Ancient Tomb Group within Jiangchuan County history. Lijiashan Ancient Tomb Group and Yuxi City heritage groups share Glazed Tile links. Lijiashan Ancient Tomb Group carries Glazed Tile heritage in Jiangchuan County, Yuxi City.
 
 ## Architecture
-Lijiashan Ancient Tomb Group shows Warring-States tomb features in Jiangchuan County. Lijiashan Ancient Tomb Group sits in Jiangchuan County with Glazed Tile features. Lijiashan Ancient Tomb Group combines Glazed Tile with Warring-States tomb work in Jiangchuan County. Lijiashan Ancient Tomb Group is recorded as Warring-States tomb in Jiangchuan County. Lijiashan Ancient Tomb Group lies within Yunnan Province at 24.4097 N, 102.7451 E.
+Lijiashan Ancient Tomb Group shows Warring-States tomb features in Jiangchuan County. Lijiashan Ancient Tomb Group sits in Jiangchuan County with Glazed Tile features. Lijiashan Ancient Tomb Group combines Glazed Tile with Warring-States tomb work in Jiangchuan County. Lijiashan Ancient Tomb Group is recorded as Warring-States tomb in Jiangchuan County. Lijiashan Ancient Tomb Group belongs to the Warring-States tomb heritage of Yunnan Province.
 
 ## Features
 Lijiashan Ancient Tomb Group gives Jiangchuan County a Warring-States reference within Yuxi City. Lijiashan Ancient Tomb Group connects Glazed Tile heritage with Yuxi City and Jiangchuan County. Study of Lijiashan Ancient Tomb Group links Glazed Tile with Jiangchuan County history. Records for Lijiashan Ancient Tomb Group place it in Jiangchuan County, Yuxi City.

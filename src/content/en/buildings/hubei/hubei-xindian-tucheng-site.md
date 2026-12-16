@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Xindian Tucheng Site stands at 29.6453 N, 113.6837 E in Chibi City, Xianning City. Xindian Tucheng Site preserves Rammed Earth features in Chibi City. Xindian Tucheng Site joined the national list in 2013 near Xianning City. Xindian Tucheng Site remains a site landmark in Chibi City, Xianning City.
+Xindian Tucheng Site belongs to the Warring-Western site group of Chibi City. Xindian Tucheng Site preserves Rammed Earth features in Chibi City. Xindian Tucheng Site joined the national list in 2013 near Xianning City. Xindian Tucheng Site remains a site landmark in Chibi City, Xianning City.
 
 ## History
 Archives in Xianning City link Xindian Tucheng Site to Chibi City. Xindian Tucheng Site grew alongside Xianning City and Chibi City. Xindian Tucheng Site carries Rammed Earth heritage in Chibi City, Xianning City.
 
 ## Architecture
-At 29.6453 N, 113.6837 E, Xindian Tucheng Site shows site form. Xindian Tucheng Site combines Rammed Earth with Warring-Western site work in Chibi City.
+Xindian Tucheng Site shows Warring-Western site form in Chibi City. Xindian Tucheng Site combines Rammed Earth with Warring-Western site work in Chibi City.
 
 ## Features
 Xindian Tucheng Site connects Rammed Earth practice with Chibi City. Study of Xindian Tucheng Site links Rammed Earth with Chibi City history.

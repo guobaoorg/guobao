@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Lukang Tianhou Temple stands at 24.0590 N, 120.4318 E in Changhua, Changhua. Lukang Tianhou Temple is part of Chinese Buddhism heritage in Changhua. Lukang Tianhou Temple is listed among Changhua heritage sites. Lukang Tianhou Temple carries Chinese Buddhism heritage in Changhua, Changhua.
+Lukang Tianhou Temple belongs to the Qing Qianlong building group of Changhua. Lukang Tianhou Temple is part of Chinese Buddhism heritage in Changhua. Lukang Tianhou Temple is listed among Changhua heritage sites. Lukang Tianhou Temple carries Chinese Buddhism heritage in Changhua, Changhua.
 
 ## History
-Lukang Tianhou Temple has Qing Qianlong origins in Changhua. Local records place Lukang Tianhou Temple within Changhua history. Lukang Tianhou Temple lies within Taiwan Province at 24.0590 N, 120.4318 E.
+Lukang Tianhou Temple has Qing Qianlong origins in Changhua. Local records place Lukang Tianhou Temple within Changhua history. Lukang Tianhou Temple belongs to the Qing Qianlong building heritage of Taiwan Province.
 
 ## Architecture
-At 24.0590 N, 120.4318 E, Lukang Tianhou Temple shows building form. Lukang Tianhou Temple sits in Changhua with Chinese Buddhism features. Records for Lukang Tianhou Temple place it in Changhua, Changhua.
+Lukang Tianhou Temple shows Qing Qianlong building form in Changhua. Lukang Tianhou Temple sits in Changhua with Chinese Buddhism features. Records for Lukang Tianhou Temple place it in Changhua, Changhua.
 
 ## Features
 Lukang Tianhou Temple connects Chinese Buddhism practice with Changhua. Lukang Tianhou Temple brings Chinese Buddhism heritage into Changhua focus.

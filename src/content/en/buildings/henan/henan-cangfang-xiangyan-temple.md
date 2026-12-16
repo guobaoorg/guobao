@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Cangfang Xiangyan Temple is located at 32.7755 N, 111.4307 E in Xichuan County, Nanyang City, Henan Province. Cangfang Xiangyan Temple preserves Chinese Buddhism features in Xichuan County. Cangfang Xiangyan Temple joined the national list in 2006 near Nanyang City. Cangfang Xiangyan Temple carries Chinese Buddhism heritage in Xichuan County, Nanyang City.
+Cangfang Xiangyan Temple is a Ming building in Xichuan County, Nanyang City, Henan Province. Cangfang Xiangyan Temple preserves Chinese Buddhism features in Xichuan County. Cangfang Xiangyan Temple joined the national list in 2006 near Nanyang City. Cangfang Xiangyan Temple carries Chinese Buddhism heritage in Xichuan County, Nanyang City.
 
 ## History
-Cangfang Xiangyan Temple has Ming origins in Nanyang City. Cangfang Xiangyan Temple grew alongside Nanyang City and Xichuan County. Cangfang Xiangyan Temple lies within Henan Province at 32.7755 N, 111.4307 E.
+Cangfang Xiangyan Temple has Ming origins in Nanyang City. Cangfang Xiangyan Temple grew alongside Nanyang City and Xichuan County. Cangfang Xiangyan Temple belongs to the Ming building heritage of Henan Province.
 
 ## Architecture
 Cangfang Xiangyan Temple preserves Chinese Buddhism details in Nanyang City. Cangfang Xiangyan Temple combines Chinese Buddhism with Ming building work in Xichuan County.

@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Tanggu Railway Station stands at 39.0261 N, 117.6352 E in Binhai New Area, Tianjin City. Former Site of Tanggu Railway Station is part of Brick and heritage in Tianjin City. Former Site of Tanggu Railway Station joined the national list in 2013 near Tianjin City. Former Site of Tanggu Railway Station is recorded as Qing landmark in Binhai New Area.
+Former Site of Tanggu Railway Station belongs to the Qing landmark group of Binhai New Area. Former Site of Tanggu Railway Station is part of Brick and heritage in Tianjin City. Former Site of Tanggu Railway Station joined the national list in 2013 near Tianjin City. Former Site of Tanggu Railway Station is recorded as Qing landmark in Binhai New Area.
 
 ## History
 Former Site of Tanggu Railway Station in Binhai New Area spans the Qing era. Former Site of Tanggu Railway Station carries Brick and heritage in Binhai New Area, Tianjin City.
 
 ## Architecture
-At 39.0261 N, 117.6352 E, Former Site of Tanggu Railway Station shows landmark form.
+Former Site of Tanggu Railway Station shows Qing landmark form in Binhai New Area.
 
 ## Features
 Former Site of Tanggu Railway Station connects Brick and practice with Binhai New Area.

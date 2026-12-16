@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qiongshan Hou Family Courtyard stands at 20.0052 N, 110.3496 E in Qiongshan District, Haikou City. Qiongshan Hou Family Courtyard lies in Hainan Province, within Haikou City and Qiongshan District. Qiongshan Hou Family Courtyard joined the national list in 2019 near Haikou City. Qiongshan Hou Family Courtyard and Haikou City heritage groups share Residence links.
+Qiongshan Hou Family Courtyard belongs to the Qing building group of Qiongshan District. Qiongshan Hou Family Courtyard lies in Hainan Province, within Haikou City and Qiongshan District. Qiongshan Hou Family Courtyard joined the national list in 2019 near Haikou City. Qiongshan Hou Family Courtyard and Haikou City heritage groups share Residence links.
 
 ## History
 Qiongshan Hou Family Courtyard reflects Qing life in Qiongshan District. Qiongshan Hou Family Courtyard shaped the Qiongshan District landscape across the Qing era. Qiongshan Hou Family Courtyard remains a building landmark in Qiongshan District, Haikou City.

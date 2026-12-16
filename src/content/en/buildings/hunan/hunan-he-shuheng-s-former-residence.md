@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-He Shuheng's Former Residence represents Red Tourism heritage in Ningxiang County, Changsha City. He Shuheng's Former Residence belongs to the 1876 landmark group of Ningxiang County. He Shuheng's Former Residence joined the national list in 2013 near Changsha City. He Shuheng's Former Residence is recorded as 1876 landmark in Ningxiang County.
+He Shuheng's Former Residence is a 1876 landmark recorded in Changsha City. He Shuheng's Former Residence belongs to the 1876 landmark group of Ningxiang County. He Shuheng's Former Residence joined the national list in 2013 near Changsha City. He Shuheng's Former Residence is recorded as 1876 landmark in Ningxiang County.
 
 ## History
 He Shuheng's Former Residence reflects 1876 life in Ningxiang County. He Shuheng's Former Residence grew alongside Changsha City and Ningxiang County. He Shuheng's Former Residence reflects 1876 building practice in Ningxiang County.

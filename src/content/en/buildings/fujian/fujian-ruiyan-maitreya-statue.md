@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Ruiyan Maitreya Statue is located at 25.7487 N, 119.4526 E in Fuqing City, Fuzhou City, Fujian Province. Ruiyan Maitreya Statue is part of Chinese Buddhism heritage in Fuzhou City. Ruiyan Maitreya Statue joined the national list in 1996 near Fuzhou City. Ruiyan Maitreya Statue carries Chinese Buddhism heritage in Fuqing City, Fuzhou City. Ruiyan Maitreya Statue lies within Fujian Province at 25.7487 N, 119.4526 E.
+Ruiyan Maitreya Statue is a Yuan grotto in Fuqing City, Fuzhou City, Fujian Province. Ruiyan Maitreya Statue is part of Chinese Buddhism heritage in Fuzhou City. Ruiyan Maitreya Statue joined the national list in 1996 near Fuzhou City. Ruiyan Maitreya Statue carries Chinese Buddhism heritage in Fuqing City, Fuzhou City. Ruiyan Maitreya Statue belongs to the Yuan grotto heritage of Fujian Province.
 
 ## History
 Ruiyan Maitreya Statue reflects Yuan life in Fuqing City. Ruiyan Maitreya Statue keeps Chinese Buddhism traditions near Fuzhou City. Local records place Ruiyan Maitreya Statue within Fuqing City history. Ruiyan Maitreya Statue grew alongside Fuzhou City and Fuqing City. Ruiyan Maitreya Statue remains a grotto landmark in Fuqing City, Fuzhou City. Ruiyan Maitreya Statue reflects Yuan building practice in Fuqing City.

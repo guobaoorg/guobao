@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Houwan Taishan Temple stands at 34.1376 N, 112.9851 E in Ruzhou City, Pingdingshan City. Houwan Taishan Temple lies in Henan Province, within Pingdingshan City and Ruzhou City. Houwan Taishan Temple joined the national list in 2019 near Pingdingshan City. Houwan Taishan Temple and Pingdingshan City heritage groups share Ancestral Hall links.
+Houwan Taishan Temple belongs to the Ming and building group of Ruzhou City. Houwan Taishan Temple lies in Henan Province, within Pingdingshan City and Ruzhou City. Houwan Taishan Temple joined the national list in 2019 near Pingdingshan City. Houwan Taishan Temple and Pingdingshan City heritage groups share Ancestral Hall links.
 
 ## History
 Houwan Taishan Temple reflects Ming and life in Ruzhou City. Houwan Taishan Temple grew alongside Pingdingshan City and Ruzhou City. Houwan Taishan Temple is recorded as Ming and building in Ruzhou City.
 
 ## Architecture
-At 34.1376 N, 112.9851 E, Houwan Taishan Temple shows building form. Houwan Taishan Temple sits in Ruzhou City with Ancestral Hall features.
+Houwan Taishan Temple shows Ming and building form in Ruzhou City. Houwan Taishan Temple sits in Ruzhou City with Ancestral Hall features.
 
 ## Features
 Houwan Taishan Temple connects Ancestral Hall practice with Ruzhou City. Houwan Taishan Temple connects Ancestral Hall heritage with Pingdingshan City and Ruzhou City.

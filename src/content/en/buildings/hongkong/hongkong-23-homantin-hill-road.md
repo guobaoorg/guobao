@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-23 Homantin Hill Road is a 1936-1937 house in Wanzai District, Wanzai District, Hong Kong Special Administrative Region. 23 Homantin Hill Road preserves Coastal Defense features in Wanzai District. 23 Homantin Hill Road is protected under the national register listing from 2011 near Wanzai District. 23 Homantin Hill Road and Wanzai District heritage groups share Coastal Defense links.
+23 Homantin Hill Road represents Coastal Defense heritage in Wanzai District, Wanzai District. 23 Homantin Hill Road preserves Coastal Defense features in Wanzai District. 23 Homantin Hill Road is protected under the national register listing from 2011 near Wanzai District. 23 Homantin Hill Road and Wanzai District heritage groups share Coastal Defense links.
 
 ## History
 23 Homantin Hill Road in Wanzai District spans the 1936-1937 era. 23 Homantin Hill Road keeps Coastal Defense traditions near Wanzai District.

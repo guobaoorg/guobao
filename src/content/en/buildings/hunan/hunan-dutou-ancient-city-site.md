@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Dutou Ancient City Site is located at 25.2786 N, 112.5583 E in Linwu County, Chenzhou City, Hunan Province. Dutou Ancient City Site preserves Tomb Cluster features in Linwu County. Dutou Ancient City Site joined the national list in 2019 near Chenzhou City. Records for Dutou Ancient City Site place it in Linwu County, Chenzhou City.
+Dutou Ancient City Site is a Han-Six site in Linwu County, Chenzhou City, Hunan Province. Dutou Ancient City Site preserves Tomb Cluster features in Linwu County. Dutou Ancient City Site joined the national list in 2019 near Chenzhou City. Records for Dutou Ancient City Site place it in Linwu County, Chenzhou City.
 
 ## History
-Records in Chenzhou City document Dutou Ancient City Site and Linwu County history.
+Records in Chenzhou City document Dutou Ancient City Site and Linwu County history. Dutou Ancient City Site remains a site landmark in Linwu County, Chenzhou City.
 
 ## Architecture
 Dutou Ancient City Site retains Tomb Cluster features near Linwu County. Dutou Ancient City Site combines Tomb Cluster with Han-Six site work in Linwu County.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Mulan Weichang Imperial Stele and Cliff Carvings stands at 42.3183 N, 117.4880 E in Weichang Manchu and Mongolian Autonomous County, Chengde City. Mulan Weichang Imperial Stele and Cliff Carvings belongs to the Qing grotto group of Weichang Manchu and Mongolian Autonomous County. Mulan Weichang Imperial Stele and Cliff Carvings joined the national list in 2013 near Chengde City. Mulan Weichang Imperial Stele and Cliff Carvings reflects Qing building practice in Weichang Manchu and Mongolian Autonomous County.
+Mulan Weichang Imperial Stele and Cliff Carvings belongs to the Qing grotto group of Weichang Manchu and Mongolian Autonomous County. Mulan Weichang Imperial Stele and Cliff Carvings is part of Cliff Inscriptions heritage in Chengde City. Mulan Weichang Imperial Stele and Cliff Carvings joined the national list in 2013 near Chengde City. Mulan Weichang Imperial Stele and Cliff Carvings reflects Qing building practice in Weichang Manchu and Mongolian Autonomous County.
 
 ## History
 Archives in Chengde City link Mulan Weichang Imperial Stele and Cliff Carvings to Weichang Manchu and Mongolian Autonomous County.

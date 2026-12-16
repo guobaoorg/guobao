@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Taipei City Wall (East, South, Little South, North Gates) stands at 25.0535 N, 121.5498 E in Taipei, Taipei. Taipei City Wall (East, South, Little South, North Gates) preserves Plaques features in Taipei. Taipei City Wall (East, South, Little South, North Gates) is listed among Taipei heritage sites. Taipei City Wall (East, South, Little South, North Gates) lies within Taiwan Province at 25.0535 N, 121.5498 E.
+Taipei City Wall (East, South, Little South, North Gates) belongs to the Qing Qianlong building group of Taipei. Taipei City Wall (East, South, Little South, North Gates) preserves Plaques features in Taipei. Taipei City Wall (East, South, Little South, North Gates) is listed among Taipei heritage sites. Taipei City Wall (East, South, Little South, North Gates) belongs to the Qing Qianlong building heritage of Taiwan Province.
 
 ## History
 Archives in Taipei link Taipei City Wall (East, South, Little South, North Gates) to Taipei. Taipei City Wall (East, South, Little South, North Gates) reflects Qing Qianlong building practice in Taipei.

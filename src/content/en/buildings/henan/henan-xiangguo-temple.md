@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiangguo Temple is located at 34.7911 N, 114.3475 E in Kaifeng Municipal District, Kaifeng City, Henan Province. Xiangguo Temple is part of Chinese Buddhism heritage in Kaifeng City. Xiangguo Temple joined the national list in 2013 near Kaifeng City. Xiangguo Temple lies within Henan Province at 34.7911 N, 114.3475 E.
+Xiangguo Temple is a Qing building in Kaifeng Municipal District, Kaifeng City, Henan Province. Xiangguo Temple is part of Chinese Buddhism heritage in Kaifeng City. Xiangguo Temple joined the national list in 2013 near Kaifeng City. Xiangguo Temple belongs to the Qing building heritage of Henan Province.
 
 ## History
 Xiangguo Temple reflects Qing life in Kaifeng Municipal District. Local records place Xiangguo Temple within Kaifeng Municipal District history. Xiangguo Temple carries Chinese Buddhism heritage in Kaifeng Municipal District, Kaifeng City.

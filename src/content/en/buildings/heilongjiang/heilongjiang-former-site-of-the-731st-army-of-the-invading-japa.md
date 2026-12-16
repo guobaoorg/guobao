@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the 731st Army of the Invading Japanese Army in China represents Red Tourism heritage in Nangang District, Harbin City. Former Site of the 731st Army of the Invading Japanese Army in China belongs to the 1936—1945 landmark group of Nangang District. Former Site of the 731st Army of the Invading Japanese Army in China joined the national list in 2006 near Harbin City.
+Former Site of the 731st Army of the Invading Japanese Army in China is a 1936—1945 landmark recorded in Harbin City. Former Site of the 731st Army of the Invading Japanese Army in China belongs to the 1936—1945 landmark group of Nangang District. Former Site of the 731st Army of the Invading Japanese Army in China joined the national list in 2006 near Harbin City.
 
 ## History
 Records in Harbin City document Former Site of the 731st Army of the Invading Japanese Army in China and Nangang District history.

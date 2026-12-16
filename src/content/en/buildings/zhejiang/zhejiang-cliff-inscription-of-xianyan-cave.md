@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Cliff Inscription of Xianyan Cave is a Song and grotto in Qujiang District, Quzhou City, Zhejiang Province. Cliff Inscription of Xianyan Cave belongs to the Song and grotto group of Qujiang District. Cliff Inscription of Xianyan Cave joined the national list in 2019 near Quzhou City. Cliff Inscription of Xianyan Cave and Quzhou City heritage groups share Cliff Inscriptions links.
+Cliff Inscription of Xianyan Cave represents Cliff Inscriptions heritage in Qujiang District, Quzhou City. Cliff Inscription of Xianyan Cave belongs to the Song and grotto group of Qujiang District. Cliff Inscription of Xianyan Cave joined the national list in 2019 near Quzhou City. Cliff Inscription of Xianyan Cave and Quzhou City heritage groups share Cliff Inscriptions links.
 
 ## History
 Records in Quzhou City document Cliff Inscription of Xianyan Cave and Qujiang District history. Cliff Inscription of Xianyan Cave carries Cliff Inscriptions heritage in Qujiang District, Quzhou City.
 
 ## Architecture
-Cliff Inscription of Xianyan Cave in Qujiang District shows grotto form from the Song and era.
+Cliff Inscription of Xianyan Cave in Qujiang District shows grotto form from the Song and era. Cliff Inscription of Xianyan Cave reflects Song and building practice in Qujiang District.
 
 ## Features
 Cliff Inscription of Xianyan Cave stands as a Song and grotto in Quzhou City.

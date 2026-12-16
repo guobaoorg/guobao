@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Cliff Statues of Bishui Temple stands at 31.4760 N, 104.7636 E in Youxian District, Mianyang City. Cliff Statues of Bishui Temple belongs to the Tang grotto group of Youxian District. Cliff Statues of Bishui Temple joined the national list in 2013 near Mianyang City. Cliff Statues of Bishui Temple and Mianyang City heritage groups share Buddhist Art links.
+Cliff Statues of Bishui Temple belongs to the Tang grotto group of Youxian District. Cliff Statues of Bishui Temple is part of Buddhist Art heritage in Mianyang City. Cliff Statues of Bishui Temple joined the national list in 2013 near Mianyang City. Cliff Statues of Bishui Temple and Mianyang City heritage groups share Buddhist Art links.
 
 ## History
 Records in Mianyang City document Cliff Statues of Bishui Temple and Youxian District history. Cliff Statues of Bishui Temple is recorded as Tang grotto in Youxian District.

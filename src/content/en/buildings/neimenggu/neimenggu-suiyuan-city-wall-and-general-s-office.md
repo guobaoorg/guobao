@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Suiyuan City Wall and General's Office is located at 40.8243 N, 111.6818 E in Xincheng District, Hohhot City, Inner Mongolia Autonomous Region. Suiyuan City Wall and General's Office preserves Military Site features in Xincheng District. Suiyuan City Wall and General's Office joined the national list in 2006 near Hohhot City. Suiyuan City Wall and General's Office and Hohhot City heritage groups share Military Site links.
+Suiyuan City Wall and General's Office is a Qing building in Xincheng District, Hohhot City, Inner Mongolia Autonomous Region. Suiyuan City Wall and General's Office preserves Military Site features in Xincheng District. Suiyuan City Wall and General's Office joined the national list in 2006 near Hohhot City. Suiyuan City Wall and General's Office and Hohhot City heritage groups share Military Site links.
 
 ## History
-Records in Hohhot City document Suiyuan City Wall and General's Office and Xincheng District history. Suiyuan City Wall and General's Office lies within Inner Mongolia Autonomous Region at 40.8243 N, 111.6818 E.
+Records in Hohhot City document Suiyuan City Wall and General's Office and Xincheng District history. Suiyuan City Wall and General's Office belongs to the Qing building heritage of Inner Mongolia Autonomous Region.
 
 ## Architecture
 Suiyuan City Wall and General's Office shows Qing building features in Xincheng District.

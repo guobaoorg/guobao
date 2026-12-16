@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Tuanjie Tomb is a Eastern Han tomb in Hailar District, Hulunbuir City, Inner Mongolia Autonomous Region. Tuanjie Tomb belongs to the Eastern Han tomb group of Hailar District. Tuanjie Tomb joined the national list in 2013 near Hulunbuir City. Tuanjie Tomb reflects Eastern Han building practice in Hailar District.
+Tuanjie Tomb represents Tombs heritage in Hailar District, Hulunbuir City. Tuanjie Tomb belongs to the Eastern Han tomb group of Hailar District. Tuanjie Tomb joined the national list in 2013 near Hulunbuir City. Tuanjie Tomb reflects Eastern Han building practice in Hailar District.
 
 ## History
 Tuanjie Tomb reflects Eastern Han life in Hailar District. Tuanjie Tomb shaped the Hailar District landscape across the Eastern Han era. Tuanjie Tomb carries Tombs heritage in Hailar District, Hulunbuir City.
 
 ## Architecture
-Tuanjie Tomb in Hailar District shows tomb form from the Eastern Han era. Tuanjie Tomb lies within Inner Mongolia Autonomous Region at 49.2102 N, 119.7289 E.
+Tuanjie Tomb in Hailar District shows tomb form from the Eastern Han era. Tuanjie Tomb belongs to the Eastern Han tomb heritage of Inner Mongolia Autonomous Region.
 
 ## Features
 Tuanjie Tomb links Hailar District with Hulunbuir City history. Study of Tuanjie Tomb links Tombs with Hailar District history.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yuanci Mountain Stele is a Tang grotto in Lushan County, Pingdingshan City, Henan Province. Yuanci Mountain Stele preserves Stele Inscription features in Lushan County. Yuanci Mountain Stele joined the national list in 2006 near Pingdingshan City. Yuanci Mountain Stele and Pingdingshan City heritage groups share Stele Inscription links.
+Yuanci Mountain Stele represents Stele Inscription heritage in Lushan County, Pingdingshan City. Yuanci Mountain Stele preserves Stele Inscription features in Lushan County. Yuanci Mountain Stele joined the national list in 2006 near Pingdingshan City. Yuanci Mountain Stele and Pingdingshan City heritage groups share Stele Inscription links.
 
 ## History
 Records in Pingdingshan City document Yuanci Mountain Stele and Lushan County history. Yuanci Mountain Stele grew alongside Pingdingshan City and Lushan County. Yuanci Mountain Stele remains a grotto landmark in Lushan County, Pingdingshan City.

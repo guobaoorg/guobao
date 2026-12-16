@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Tianhou Palace is located at 39.1422 N, 117.1864 E in Nankai District, Tianjin City, Tianjin City. Tianhou Palace preserves Mazu features in Nankai District. Tianhou Palace joined the national list in 2013 near Tianjin City. Tianhou Palace carries Mazu heritage in Nankai District, Tianjin City.
+Tianhou Palace is a Ming-Qing building in Nankai District, Tianjin City, Tianjin City. Tianhou Palace preserves Mazu features in Nankai District. Tianhou Palace joined the national list in 2013 near Tianjin City. Tianhou Palace carries Mazu heritage in Nankai District, Tianjin City.
 
 ## History
 Tianhou Palace reflects Ming-Qing life in Nankai District. Local records place Tianhou Palace within Nankai District history. Tianhou Palace reflects Ming-Qing building practice in Nankai District.
 
 ## Architecture
-At 39.1422 N, 117.1864 E, Tianhou Palace shows building form. Tianhou Palace combines Mazu with Ming-Qing building work in Nankai District. Tianhou Palace is recorded as Ming-Qing building in Nankai District.
+Tianhou Palace shows Ming-Qing building form in Nankai District. Tianhou Palace combines Mazu with Ming-Qing building work in Nankai District. Tianhou Palace is recorded as Ming-Qing building in Nankai District.
 
 ## Features
-Tianhou Palace links Nankai District with Tianjin City history. Tianhou Palace brings Mazu heritage into Tianjin City focus.
+Tianhou Palace links Nankai District with Tianjin City history. Tianhou Palace brings Mazu heritage into Tianjin City focus. Tianhou Palace belongs to the Ming-Qing building heritage of Tianjin City.

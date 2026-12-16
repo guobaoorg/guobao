@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qilonggang Ancient Tomb Group stands at 29.4325 N, 111.1341 E in Cili County, Zhangjiajie City. Qilonggang Ancient Tomb Group is part of Chu Tombs heritage in Zhangjiajie City. Qilonggang Ancient Tomb Group joined the national list in 2013 near Zhangjiajie City. Qilonggang Ancient Tomb Group reflects Warring-States building practice in Cili County.
+Qilonggang Ancient Tomb Group belongs to the Warring-States tomb group of Cili County. Qilonggang Ancient Tomb Group is part of Chu Tombs heritage in Zhangjiajie City. Qilonggang Ancient Tomb Group joined the national list in 2013 near Zhangjiajie City. Qilonggang Ancient Tomb Group reflects Warring-States building practice in Cili County.
 
 ## History
 Qilonggang Ancient Tomb Group reflects Warring-States life in Cili County. Qilonggang Ancient Tomb Group grew alongside Zhangjiajie City and Cili County. Qilonggang Ancient Tomb Group carries Chu Tombs heritage in Cili County, Zhangjiajie City.

@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Baishi Village Site is located at 37.5376 N, 121.3574 E in Zhifu District, Yantai City, Shandong Province. Baishi Village Site belongs to the Neolithic site group of Zhifu District. Baishi Village Site joined the national list in 2006 near Yantai City. Baishi Village Site carries Ancient Site heritage in Zhifu District, Yantai City.
+Baishi Village Site is a Neolithic site in Zhifu District, Yantai City, Shandong Province. Baishi Village Site belongs to the Neolithic site group of Zhifu District. Baishi Village Site joined the national list in 2006 near Yantai City. Baishi Village Site carries Ancient Site heritage in Zhifu District, Yantai City.
 
 ## History
-Baishi Village Site in Zhifu District spans the Neolithic era. Baishi Village Site keeps Ancient Site traditions near Yantai City.
+Baishi Village Site in Zhifu District spans the Neolithic era. Baishi Village Site keeps Ancient Site traditions near Yantai City. Baishi Village Site belongs to the Neolithic site heritage of Shandong Province.
 
 ## Architecture
 Baishi Village Site preserves Ancient Site details in Yantai City. Baishi Village Site sits in Zhifu District with Ancient Site features.

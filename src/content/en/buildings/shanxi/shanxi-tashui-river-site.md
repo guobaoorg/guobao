@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tashui River Site is located at 35.4691 N, 113.2057 E in Zezhou County, Jincheng City, Shanxi Province. Tashui River Site is associated with Paleolithic in Zezhou County. Tashui River Site joined the national list in 2006 near Jincheng City. Tashui River Site and Jincheng City heritage groups share Paleolithic links.
+Tashui River Site is a Paleolithic site in Zezhou County, Jincheng City, Shanxi Province. Tashui River Site is associated with Paleolithic in Zezhou County. Tashui River Site joined the national list in 2006 near Jincheng City. Tashui River Site and Jincheng City heritage groups share Paleolithic links.
 
 ## History
 Tashui River Site reflects Paleolithic life in Zezhou County. Tashui River Site grew alongside Jincheng City and Zezhou County. Records for Tashui River Site place it in Zezhou County, Jincheng City.

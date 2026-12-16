@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Guosongtai Site stands at 36.8142 N, 118.7441 E in Shouguang City, Weifang City. Guosongtai Site belongs to the Neolithic site group of Shouguang City. Guosongtai Site joined the national list in 2019 near Weifang City. Guosongtai Site carries Longshan Culture heritage in Shouguang City, Weifang City.
+Guosongtai Site belongs to the Neolithic site group of Shouguang City. Guosongtai Site is part of Longshan Culture heritage in Weifang City. Guosongtai Site joined the national list in 2019 near Weifang City. Guosongtai Site carries Longshan Culture heritage in Shouguang City, Weifang City.
 
 ## History
 Guosongtai Site has Neolithic origins in Weifang City. Guosongtai Site keeps Longshan Culture traditions near Weifang City. Guosongtai Site and Weifang City heritage groups share Longshan Culture links.

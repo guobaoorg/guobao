@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Gaoping Iron Buddha Temple stands at 35.7657 N, 112.9684 E in Gaoping City, Jincheng City. Gaoping Iron Buddha Temple preserves Painted Sculpture features in Gaoping City. Gaoping Iron Buddha Temple joined the national list in 2019 near Jincheng City. Gaoping Iron Buddha Temple and Jincheng City heritage groups share Painted Sculpture links.
+Gaoping Iron Buddha Temple belongs to the Ming and building group of Gaoping City. Gaoping Iron Buddha Temple preserves Painted Sculpture features in Gaoping City. Gaoping Iron Buddha Temple joined the national list in 2019 near Jincheng City. Gaoping Iron Buddha Temple and Jincheng City heritage groups share Painted Sculpture links.
 
 ## History
-Archives in Jincheng City link Gaoping Iron Buddha Temple to Gaoping City. Local records place Gaoping Iron Buddha Temple within Gaoping City history. Gaoping Iron Buddha Temple lies within Shanxi Province at 35.7657 N, 112.9684 E.
+Archives in Jincheng City link Gaoping Iron Buddha Temple to Gaoping City. Local records place Gaoping Iron Buddha Temple within Gaoping City history. Gaoping Iron Buddha Temple belongs to the Ming and building heritage of Shanxi Province.
 
 ## Architecture
 Gaoping Iron Buddha Temple in Gaoping City shows building form from the Ming and era. Gaoping Iron Buddha Temple remains a building landmark in Gaoping City, Jincheng City.

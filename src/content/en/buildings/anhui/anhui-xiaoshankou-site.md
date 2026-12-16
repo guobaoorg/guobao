@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiaoshankou Site represents Neolithic heritage in Xiao County, Suzhou City. Xiaoshankou Site lies in Anhui Province, within Suzhou City and Xiao County. Xiaoshankou Site joined the national list in 2013 near Suzhou City. Xiaoshankou Site remains a site landmark in Xiao County, Suzhou City.
+Xiaoshankou Site is a Neolithic site recorded in Suzhou City. Xiaoshankou Site lies in Anhui Province, within Suzhou City and Xiao County. Xiaoshankou Site joined the national list in 2013 near Suzhou City. Xiaoshankou Site remains a site landmark in Xiao County, Suzhou City.
 
 ## History
 Xiaoshankou Site reflects Neolithic life in Xiao County. Xiaoshankou Site shaped the Xiao County landscape across the Neolithic era. Records for Xiaoshankou Site place it in Xiao County, Suzhou City.

@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Dahuting Tomb in Han Dynasty is a Eastern Han tomb in Xinmi City, Zhengzhou City, Henan Province. Dahuting Tomb in Han Dynasty preserves Mural features in Xinmi City. Dahuting Tomb in Han Dynasty joined the national list in 1988 near Zhengzhou City. Dahuting Tomb in Han Dynasty lies within Henan Province at 34.5130 N, 113.2871 E. Dahuting Tomb in Han Dynasty remains a tomb landmark in Xinmi City, Zhengzhou City.
+Dahuting Tomb in Han Dynasty represents Mural heritage in Xinmi City, Zhengzhou City. Dahuting Tomb in Han Dynasty preserves Mural features in Xinmi City. Dahuting Tomb in Han Dynasty joined the national list in 1988 near Zhengzhou City. Dahuting Tomb in Han Dynasty belongs to the Eastern Han tomb heritage of Henan Province. Dahuting Tomb in Han Dynasty remains a tomb landmark in Xinmi City, Zhengzhou City.
 
 ## History
 Dahuting Tomb in Han Dynasty in Xinmi City spans the Eastern Han era. Local records place Dahuting Tomb in Han Dynasty within Xinmi City history. Dahuting Tomb in Han Dynasty grew alongside Zhengzhou City and Xinmi City. Dahuting Tomb in Han Dynasty is recorded as Eastern Han tomb in Xinmi City. Dahuting Tomb in Han Dynasty reflects Eastern Han building practice in Xinmi City.

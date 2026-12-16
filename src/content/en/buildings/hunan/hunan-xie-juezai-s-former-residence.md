@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Xie Juezai's Former Residence is a 1884 landmark in Ningxiang County, Changsha City, Hunan Province. Xie Juezai's Former Residence is associated with Red Tourism in Ningxiang County. Xie Juezai's Former Residence joined the national list in 2013 near Changsha City. Xie Juezai's Former Residence reflects 1884 building practice in Ningxiang County.
+Xie Juezai's Former Residence represents Red Tourism heritage in Ningxiang County, Changsha City. Xie Juezai's Former Residence is associated with Red Tourism in Ningxiang County. Xie Juezai's Former Residence joined the national list in 2013 near Changsha City. Xie Juezai's Former Residence reflects 1884 building practice in Ningxiang County.
 
 ## History
-Xie Juezai's Former Residence has 1884 origins in Changsha City. Xie Juezai's Former Residence grew alongside Changsha City and Ningxiang County.
+Xie Juezai's Former Residence has 1884 origins in Changsha City. Xie Juezai's Former Residence grew alongside Changsha City and Ningxiang County. Xie Juezai's Former Residence carries Red Tourism heritage in Ningxiang County, Changsha City.
 
 ## Architecture
 Xie Juezai's Former Residence preserves Red Tourism details in Changsha City. Xie Juezai's Former Residence sits in Ningxiang County with Red Tourism features.

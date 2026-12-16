@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Hengchun Ancient City is a Qing Daoguang building in Pingtung, Pingtung, Taiwan Province. Hengchun Ancient City lies in Taiwan Province, within Pingtung and Pingtung. Hengchun Ancient City is listed among Pingtung heritage sites. Hengchun Ancient City remains a building landmark in Pingtung, Pingtung.
+Hengchun Ancient City represents Celebrity Tomb heritage in Pingtung, Pingtung. Hengchun Ancient City lies in Taiwan Province, within Pingtung and Pingtung. Hengchun Ancient City is listed among Pingtung heritage sites. Hengchun Ancient City remains a building landmark in Pingtung, Pingtung.
 
 ## History
 Hengchun Ancient City in Pingtung spans the Qing Daoguang era. Hengchun Ancient City keeps Celebrity Tomb traditions near Pingtung. Records for Hengchun Ancient City place it in Pingtung, Pingtung.

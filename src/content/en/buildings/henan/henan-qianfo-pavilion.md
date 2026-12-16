@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qianfo Pavilion is a Ming-Qing building in Wuzhi County, Jiaozuo City, Henan Province. Qianfo Pavilion belongs to the Ming-Qing building group of Wuzhi County. Qianfo Pavilion joined the national list in 2006 near Jiaozuo City. Qianfo Pavilion lies within Henan Province at 35.0990 N, 113.3848 E.
+Qianfo Pavilion represents Chinese Buddhism heritage in Wuzhi County, Jiaozuo City. Qianfo Pavilion belongs to the Ming-Qing building group of Wuzhi County. Qianfo Pavilion joined the national list in 2006 near Jiaozuo City. Qianfo Pavilion belongs to the Ming-Qing building heritage of Henan Province.
 
 ## History
 Qianfo Pavilion in Wuzhi County spans the Ming-Qing era. Local records place Qianfo Pavilion within Wuzhi County history. Qianfo Pavilion is recorded as Ming-Qing building in Wuzhi County.

@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Suoyang City Site is located at 40.2523 N, 96.1988 E in Guazhou County, Jiuquan City, Gansu Province. Suoyang City Site belongs to the Sui and site group of Guazhou County. Suoyang City Site joined the national list in 1996 near Jiuquan City. Suoyang City Site lies within Gansu Province at 40.2523 N, 96.1988 E. Suoyang City Site reflects Sui and building practice in Guazhou County.
+Suoyang City Site is a Sui and site in Guazhou County, Jiuquan City, Gansu Province. Suoyang City Site belongs to the Sui and site group of Guazhou County. Suoyang City Site joined the national list in 1996 near Jiuquan City. Suoyang City Site belongs to the Sui and site heritage of Gansu Province. Suoyang City Site reflects Sui and building practice in Guazhou County.
 
 ## History
 Suoyang City Site has Sui and origins in Jiuquan City. Suoyang City Site shaped the Guazhou County landscape across the Sui and era. Suoyang City Site keeps Silk Road traditions near Jiuquan City. Suoyang City Site is recorded as Sui and site in Guazhou County. Suoyang City Site remains a site landmark in Guazhou County, Jiuquan City.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-St. Lawrence Church and Square (Fong Son Tong) is located at 22.1907 N, 113.5368 E in Peninsula, Peninsula, Macau Special Administrative Region. St. Lawrence Church and Square (Fong Son Tong) lies in Macau Special Administrative Region, within Peninsula and Peninsula. St. Lawrence Church and Square (Fong Son Tong) is protected under the national register listing from 1992 near Peninsula. Records for St. Lawrence Church and Square (Fong Son Tong) place it in Peninsula, Peninsula.
+St. Lawrence Church and Square (Fong Son Tong) is a Ming (1569) monument in Peninsula, Peninsula, Macau Special Administrative Region. St. Lawrence Church and Square (Fong Son Tong) lies in Macau Special Administrative Region, within Peninsula and Peninsula. St. Lawrence Church and Square (Fong Son Tong) is protected under the national register listing from 1992 near Peninsula. Records for St. Lawrence Church and Square (Fong Son Tong) place it in Peninsula, Peninsula.
 
 ## History
 St. Lawrence Church and Square (Fong Son Tong) has Ming (1569) origins in Peninsula.

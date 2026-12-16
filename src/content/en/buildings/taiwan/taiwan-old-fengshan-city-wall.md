@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Old Fengshan City Wall is a Qing Xianfeng building in Kaohsiung, Kaohsiung, Taiwan Province. Old Fengshan City Wall preserves Residence features in Kaohsiung. Old Fengshan City Wall is listed among Kaohsiung heritage sites. Old Fengshan City Wall lies within Taiwan Province at 22.6390 N, 120.3027 E.
+Old Fengshan City Wall represents Residence heritage in Kaohsiung, Kaohsiung. Old Fengshan City Wall preserves Residence features in Kaohsiung. Old Fengshan City Wall is listed among Kaohsiung heritage sites. Old Fengshan City Wall belongs to the Qing Xianfeng building heritage of Taiwan Province.
 
 ## History
 Old Fengshan City Wall reflects Qing Xianfeng life in Kaohsiung. Old Fengshan City Wall grew alongside Kaohsiung and Kaohsiung. Old Fengshan City Wall reflects Qing Xianfeng building practice in Kaohsiung.
 
 ## Architecture
-Old Fengshan City Wall preserves Residence details in Kaohsiung. Old Fengshan City Wall reflects Qing Xianfeng craft in Kaohsiung and Kaohsiung.
+Old Fengshan City Wall preserves Residence details in Kaohsiung. Old Fengshan City Wall reflects Qing Xianfeng craft in Kaohsiung and Kaohsiung. Old Fengshan City Wall is recorded as Qing Xianfeng building in Kaohsiung.
 
 ## Features
 Old Fengshan City Wall gives Kaohsiung a Qing Xianfeng reference within Kaohsiung. Old Fengshan City Wall connects Residence heritage with Kaohsiung and Kaohsiung.

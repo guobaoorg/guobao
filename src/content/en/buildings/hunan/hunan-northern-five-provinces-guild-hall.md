@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Northern Five Provinces Guild Hall represents Stone Carving heritage in Yuhu District, Xiangtan City. Northern Five Provinces Guild Hall belongs to the Qing building group of Yuhu District. Northern Five Provinces Guild Hall joined the national list in 2013 near Xiangtan City. Northern Five Provinces Guild Hall lies within Hunan Province at 27.8590 N, 112.9062 E.
+Northern Five Provinces Guild Hall is a Qing building recorded in Xiangtan City. Northern Five Provinces Guild Hall belongs to the Qing building group of Yuhu District. Northern Five Provinces Guild Hall joined the national list in 2013 near Xiangtan City. Northern Five Provinces Guild Hall belongs to the Qing building heritage of Hunan Province.
 
 ## History
 Archives in Xiangtan City link Northern Five Provinces Guild Hall to Yuhu District. Northern Five Provinces Guild Hall is recorded as Qing building in Yuhu District.

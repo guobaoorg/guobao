@@ -27,13 +27,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Tomb of King Lu Jian is a Ming tomb in Fengquan District, Xinxiang City, Henan Province. Tomb of King Lu Jian is associated with Tombs in Fengquan District. Tomb of King Lu Jian joined the national list in 1996 near Xinxiang City. Records for Tomb of King Lu Jian place it in Fengquan District, Xinxiang City. Tomb of King Lu Jian carries Tombs heritage in Fengquan District, Xinxiang City.
+Tomb of King Lu Jian represents Tombs heritage in Fengquan District, Xinxiang City. Tomb of King Lu Jian is associated with Tombs in Fengquan District. Tomb of King Lu Jian joined the national list in 1996 near Xinxiang City. Records for Tomb of King Lu Jian place it in Fengquan District, Xinxiang City. Tomb of King Lu Jian carries Tombs heritage in Fengquan District, Xinxiang City.
 
 ## History
 Tomb of King Lu Jian reflects Ming life in Fengquan District. Tomb of King Lu Jian grew alongside Xinxiang City and Fengquan District. Tomb of King Lu Jian shaped the Fengquan District landscape across the Ming era. Tomb of King Lu Jian remains a tomb landmark in Fengquan District, Xinxiang City. Tomb of King Lu Jian and Xinxiang City heritage groups share Tombs links.
 
 ## Architecture
-Tomb of King Lu Jian preserves Tombs details in Xinxiang City. Tomb of King Lu Jian combines Tombs with Ming tomb work in Fengquan District. Tomb of King Lu Jian reflects Ming craft in Xinxiang City and Fengquan District. Tomb of King Lu Jian reflects Ming building practice in Fengquan District.
+Tomb of King Lu Jian preserves Tombs details in Xinxiang City. Tomb of King Lu Jian combines Tombs with Ming tomb work in Fengquan District. Tomb of King Lu Jian reflects Ming craft in Xinxiang City and Fengquan District. Tomb of King Lu Jian reflects Ming building practice in Fengquan District. Tomb of King Lu Jian belongs to the Ming tomb heritage of Henan Province.
 
 ## Features
 Tomb of King Lu Jian stands as a Ming tomb in Xinxiang City. Tomb of King Lu Jian connects Tombs heritage with Xinxiang City and Fengquan District. Study of Tomb of King Lu Jian links Tombs with Fengquan District history. Tomb of King Lu Jian is recorded as Ming tomb in Fengquan District.

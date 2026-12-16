@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qingcheng Wenchang Pavilion is located at 37.1705 N, 117.8210 E in Gaoqing County, Zibo City, Shandong Province. Qingcheng Wenchang Pavilion belongs to the Qing building group of Gaoqing County. Qingcheng Wenchang Pavilion joined the national list in 2013 near Zibo City. Qingcheng Wenchang Pavilion carries Gable and heritage in Gaoqing County, Zibo City.
+Qingcheng Wenchang Pavilion is a Qing building in Gaoqing County, Zibo City, Shandong Province. Qingcheng Wenchang Pavilion belongs to the Qing building group of Gaoqing County. Qingcheng Wenchang Pavilion joined the national list in 2013 near Zibo City. Qingcheng Wenchang Pavilion carries Gable and heritage in Gaoqing County, Zibo City.
 
 ## History
 Records in Zibo City document Qingcheng Wenchang Pavilion and Gaoqing County history. Qingcheng Wenchang Pavilion shaped the Gaoqing County landscape across the Qing era.

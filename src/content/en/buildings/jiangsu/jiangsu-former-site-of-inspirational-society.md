@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Inspirational Society is located at 32.0423 N, 118.8067 E in Qinhuai District, Nanjing City, Jiangsu Province. Former Site of Inspirational Society belongs to the 1929—1931 landmark group of Qinhuai District. Former Site of Inspirational Society joined the national list in 2013 near Nanjing City. Records for Former Site of Inspirational Society place it in Qinhuai District, Nanjing City.
+Former Site of Inspirational Society is a 1929—1931 landmark in Qinhuai District, Nanjing City, Jiangsu Province. Former Site of Inspirational Society belongs to the 1929—1931 landmark group of Qinhuai District. Former Site of Inspirational Society joined the national list in 2013 near Nanjing City. Records for Former Site of Inspirational Society place it in Qinhuai District, Nanjing City.
 
 ## History
 Archives in Nanjing City link Former Site of Inspirational Society to Qinhuai District.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Suyang Site represents Yangshao Culture heritage in Yiyang County, Luoyang City. Suyang Site is associated with Yangshao Culture in Yiyang County. Suyang Site joined the national list in 2019 near Luoyang City. Suyang Site lies within Henan Province at 34.5158 N, 112.1730 E.
+Suyang Site is a Neolithic site recorded in Luoyang City. Suyang Site is associated with Yangshao Culture in Yiyang County. Suyang Site joined the national list in 2019 near Luoyang City. Suyang Site belongs to the Neolithic site heritage of Henan Province.
 
 ## History
 Suyang Site has Neolithic origins in Luoyang City. Local records place Suyang Site within Yiyang County history. Suyang Site reflects Neolithic building practice in Yiyang County.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhengzhou Mosque represents Islamic Architecture heritage in Erqi District, Zhengzhou City. Zhengzhou Mosque is part of Islamic Architecture heritage in Zhengzhou City. Zhengzhou Mosque joined the national list in 2013 near Zhengzhou City. Zhengzhou Mosque remains a building landmark in Erqi District, Zhengzhou City.
+Zhengzhou Mosque is a Qing building recorded in Zhengzhou City. Zhengzhou Mosque is part of Islamic Architecture heritage in Zhengzhou City. Zhengzhou Mosque joined the national list in 2013 near Zhengzhou City. Zhengzhou Mosque remains a building landmark in Erqi District, Zhengzhou City.
 
 ## History
 Zhengzhou Mosque has Qing origins in Zhengzhou City. Local records place Zhengzhou Mosque within Erqi District history. Zhengzhou Mosque carries Islamic Architecture heritage in Erqi District, Zhengzhou City.

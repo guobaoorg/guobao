@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yongchang Beihaizi Pagoda is located at 38.2443 N, 101.9833 E in Yongchang County, Jinchang City, Gansu Province. Yongchang Beihaizi Pagoda is part of Pavilion Style heritage in Jinchang City. Yongchang Beihaizi Pagoda joined the national list in 2019 near Jinchang City. Yongchang Beihaizi Pagoda is recorded as Ming and building in Yongchang County.
+Yongchang Beihaizi Pagoda is a Ming and building in Yongchang County, Jinchang City, Gansu Province. Yongchang Beihaizi Pagoda is part of Pavilion Style heritage in Jinchang City. Yongchang Beihaizi Pagoda joined the national list in 2019 near Jinchang City. Yongchang Beihaizi Pagoda is recorded as Ming and building in Yongchang County.
 
 ## History
 Archives in Jinchang City link Yongchang Beihaizi Pagoda to Yongchang County. Yongchang Beihaizi Pagoda grew alongside Jinchang City and Yongchang County.

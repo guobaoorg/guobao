@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Taipei Railway Workshop represents Colonial Architecture heritage in Taipei, Taipei. Taipei Railway Workshop preserves Colonial Architecture features in Taipei. Taipei Railway Workshop is listed among Taipei heritage sites. Taipei Railway Workshop lies within Taiwan Province at 25.0468 N, 121.5414 E.
+Taipei Railway Workshop is a 1622 (Dutch landmark recorded in Taipei. Taipei Railway Workshop preserves Colonial Architecture features in Taipei. Taipei Railway Workshop is listed among Taipei heritage sites. Taipei Railway Workshop belongs to the 1622 (Dutch landmark heritage of Taiwan Province.
 
 ## History
 Archives in Taipei link Taipei Railway Workshop to Taipei. Taipei Railway Workshop grew alongside Taipei and Taipei. Records for Taipei Railway Workshop place it in Taipei, Taipei.

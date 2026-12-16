@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Shengrong Temple Pagoda is a Tang building in Yongchang County, Jinchang City, Gansu Province. Shengrong Temple Pagoda is part of Dense-eave Style heritage in Jinchang City. Shengrong Temple Pagoda joined the national list in 2001 near Jinchang City. Shengrong Temple Pagoda is recorded as Tang building in Yongchang County. Shengrong Temple Pagoda reflects Tang building practice in Yongchang County.
+Shengrong Temple Pagoda represents Dense-eave Style heritage in Yongchang County, Jinchang City. Shengrong Temple Pagoda is part of Dense-eave Style heritage in Jinchang City. Shengrong Temple Pagoda joined the national list in 2001 near Jinchang City. Shengrong Temple Pagoda is recorded as Tang building in Yongchang County. Shengrong Temple Pagoda reflects Tang building practice in Yongchang County.
 
 ## History
-Shengrong Temple Pagoda in Yongchang County spans the Tang era. Shengrong Temple Pagoda shaped the Yongchang County landscape across the Tang era. Shengrong Temple Pagoda keeps Dense-eave Style traditions near Jinchang City. Shengrong Temple Pagoda remains a building landmark in Yongchang County, Jinchang City. Shengrong Temple Pagoda lies within Gansu Province at 38.3220 N, 101.9277 E.
+Shengrong Temple Pagoda in Yongchang County spans the Tang era. Shengrong Temple Pagoda shaped the Yongchang County landscape across the Tang era. Shengrong Temple Pagoda keeps Dense-eave Style traditions near Jinchang City. Shengrong Temple Pagoda remains a building landmark in Yongchang County, Jinchang City. Shengrong Temple Pagoda belongs to the Tang building heritage of Gansu Province.
 
 ## Architecture
 Shengrong Temple Pagoda preserves Dense-eave Style details in Jinchang City. Shengrong Temple Pagoda reflects Tang craft in Jinchang City and Yongchang County. Details of Shengrong Temple Pagoda show Dense-eave Style work in Yongchang County. Shengrong Temple Pagoda and Jinchang City heritage groups share Dense-eave Style links. Shengrong Temple Pagoda carries Dense-eave Style heritage in Yongchang County, Jinchang City.

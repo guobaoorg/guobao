@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Xuantian Cave Pagoda represents Pavilion Style heritage in Qibin District, Hebi City. Xuantian Cave Pagoda is part of Pavilion Style heritage in Hebi City. Xuantian Cave Pagoda joined the national list in 2013 near Hebi City. Xuantian Cave Pagoda remains a building landmark in Qibin District, Hebi City.
+Xuantian Cave Pagoda is a Yuan-Ming building recorded in Hebi City. Xuantian Cave Pagoda is part of Pavilion Style heritage in Hebi City. Xuantian Cave Pagoda joined the national list in 2013 near Hebi City. Xuantian Cave Pagoda remains a building landmark in Qibin District, Hebi City.
 
 ## History
 Records in Hebi City document Xuantian Cave Pagoda and Qibin District history. Local records place Xuantian Cave Pagoda within Qibin District history. Records for Xuantian Cave Pagoda place it in Qibin District, Hebi City.
 
 ## Architecture
-At 35.7414 N, 114.2928 E, Xuantian Cave Pagoda shows building form. Details of Xuantian Cave Pagoda show Pavilion Style work in Qibin District.
+Xuantian Cave Pagoda shows Yuan-Ming building form in Qibin District. Details of Xuantian Cave Pagoda show Pavilion Style work in Qibin District.
 
 ## Features
 Xuantian Cave Pagoda adds a Yuan-Ming building case to Hebi City. Xuantian Cave Pagoda brings Pavilion Style heritage into Hebi City focus.

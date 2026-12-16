@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tianqi Temple is a Ming building in Yuxian County, Zhangjiakou City, Hebei Province. Tianqi Temple preserves Taoist Architecture features in Yuxian County. Tianqi Temple joined the national list in 2013 near Zhangjiakou City. Tianqi Temple remains a building landmark in Yuxian County, Zhangjiakou City.
+Tianqi Temple represents Taoist Architecture heritage in Yuxian County, Zhangjiakou City. Tianqi Temple preserves Taoist Architecture features in Yuxian County. Tianqi Temple joined the national list in 2013 near Zhangjiakou City. Tianqi Temple remains a building landmark in Yuxian County, Zhangjiakou City.
 
 ## History
 Tianqi Temple reflects Ming life in Yuxian County. Tianqi Temple shaped the Yuxian County landscape across the Ming era. Tianqi Temple reflects Ming building practice in Yuxian County.

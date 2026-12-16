@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-King Zhaoze Temple in Xiangyuan is a Yuan and building in Xiangyuan County, Changzhi City, Shanxi Province. King Zhaoze Temple in Xiangyuan lies in Shanxi Province, within Changzhi City and Xiangyuan County. King Zhaoze Temple in Xiangyuan joined the national list in 2013 near Changzhi City. King Zhaoze Temple in Xiangyuan and Changzhi City heritage groups share Overhanging Gable links.
+King Zhaoze Temple in Xiangyuan represents Overhanging Gable heritage in Xiangyuan County, Changzhi City. King Zhaoze Temple in Xiangyuan lies in Shanxi Province, within Changzhi City and Xiangyuan County. King Zhaoze Temple in Xiangyuan joined the national list in 2013 near Changzhi City. King Zhaoze Temple in Xiangyuan and Changzhi City heritage groups share Overhanging Gable links.
 
 ## History
 King Zhaoze Temple in Xiangyuan reflects Yuan and life in Xiangyuan County. King Zhaoze Temple in Xiangyuan shaped the Xiangyuan County landscape across the Yuan and era. King Zhaoze Temple in Xiangyuan remains a building landmark in Xiangyuan County, Changzhi City.

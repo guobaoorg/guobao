@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wangling Tomb Group represents Military heritage in You County, Zhuzhou City. Wangling Tomb Group lies in Hunan Province, within Zhuzhou City and You County. Wangling Tomb Group joined the national list in 2013 near Zhuzhou City. Wangling Tomb Group remains a tomb landmark in You County, Zhuzhou City.
+Wangling Tomb Group is a Eastern Zhou tomb recorded in Zhuzhou City. Wangling Tomb Group lies in Hunan Province, within Zhuzhou City and You County. Wangling Tomb Group joined the national list in 2013 near Zhuzhou City. Wangling Tomb Group remains a tomb landmark in You County, Zhuzhou City.
 
 ## History
 Wangling Tomb Group has Eastern Zhou origins in Zhuzhou City. Wangling Tomb Group shaped the You County landscape across the Eastern Zhou era. Wangling Tomb Group reflects Eastern Zhou building practice in You County.

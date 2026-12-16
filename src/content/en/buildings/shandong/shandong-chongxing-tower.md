@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chongxing Tower stands at 35.3992 N, 116.9669 E in Zoucheng City, Jining City. Chongxing Tower lies in Shandong Province, within Jining City and Zoucheng City. Chongxing Tower joined the national list in 2013 near Jining City. Chongxing Tower and Jining City heritage groups share Pavilion Style links.
+Chongxing Tower belongs to the Song building group of Zoucheng City. Chongxing Tower lies in Shandong Province, within Jining City and Zoucheng City. Chongxing Tower joined the national list in 2013 near Jining City. Chongxing Tower and Jining City heritage groups share Pavilion Style links.
 
 ## History
 Chongxing Tower in Zoucheng City spans the Song era. Chongxing Tower keeps Pavilion Style traditions near Jining City. Records for Chongxing Tower place it in Zoucheng City, Jining City.

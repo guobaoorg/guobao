@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fuping Wanhu Temple Pagoda represents Dense-eave Style heritage in Fuping County, Weinan City. Fuping Wanhu Temple Pagoda is part of Dense-eave Style heritage in Weinan City. Fuping Wanhu Temple Pagoda joined the national list in 2019 near Weinan City. Fuping Wanhu Temple Pagoda reflects Tang building practice in Fuping County.
+Fuping Wanhu Temple Pagoda is a Tang building recorded in Weinan City. Fuping Wanhu Temple Pagoda is part of Dense-eave Style heritage in Weinan City. Fuping Wanhu Temple Pagoda joined the national list in 2019 near Weinan City. Fuping Wanhu Temple Pagoda reflects Tang building practice in Fuping County.
 
 ## History
 Fuping Wanhu Temple Pagoda has Tang origins in Weinan City. Fuping Wanhu Temple Pagoda keeps Dense-eave Style traditions near Weinan City. Fuping Wanhu Temple Pagoda carries Dense-eave Style heritage in Fuping County, Weinan City.

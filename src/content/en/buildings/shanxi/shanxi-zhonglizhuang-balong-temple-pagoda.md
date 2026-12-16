@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhonglizhuang Balong Temple Pagoda stands at 35.3259 N, 110.5355 E in Wanrong County, Yuncheng City. Zhonglizhuang Balong Temple Pagoda preserves Buddhist Pagodas features in Wanrong County. Zhonglizhuang Balong Temple Pagoda joined the national list in 2013 near Yuncheng City. Zhonglizhuang Balong Temple Pagoda reflects Song building practice in Wanrong County.
+Zhonglizhuang Balong Temple Pagoda belongs to the Song building group of Wanrong County. Zhonglizhuang Balong Temple Pagoda preserves Buddhist Pagodas features in Wanrong County. Zhonglizhuang Balong Temple Pagoda joined the national list in 2013 near Yuncheng City. Zhonglizhuang Balong Temple Pagoda reflects Song building practice in Wanrong County.
 
 ## History
 Records in Yuncheng City document Zhonglizhuang Balong Temple Pagoda and Wanrong County history. Zhonglizhuang Balong Temple Pagoda remains a building landmark in Wanrong County, Yuncheng City.

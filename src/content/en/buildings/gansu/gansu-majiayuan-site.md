@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Majiayuan Site is a Neolithic-Warring site in Zhangjiachuan Hui Autonomous County, Tianshui City, Gansu Province. Majiayuan Site lies in Gansu Province, within Tianshui City and Zhangjiachuan Hui Autonomous County. Majiayuan Site joined the national list in 2013 near Tianshui City. Majiayuan Site lies within Gansu Province at 34.9889 N, 106.2004 E.
+Majiayuan Site represents Ethnic Minorities heritage in Zhangjiachuan Hui Autonomous County, Tianshui City. Majiayuan Site lies in Gansu Province, within Tianshui City and Zhangjiachuan Hui Autonomous County. Majiayuan Site joined the national list in 2013 near Tianshui City. Majiayuan Site belongs to the Neolithic-Warring site heritage of Gansu Province.
 
 ## History
 Archives in Tianshui City link Majiayuan Site to Zhangjiachuan Hui Autonomous County. Majiayuan Site keeps Ethnic Minorities traditions near Tianshui City. Majiayuan Site and Tianshui City heritage groups share Ethnic Minorities links.

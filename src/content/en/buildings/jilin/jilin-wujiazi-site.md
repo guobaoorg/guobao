@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Wujiazi Site is located at 43.3392 N, 125.9366 E in Shuangyang District, Changchun City, Jilin Province. Wujiazi Site is part of Xituanshan Culture heritage in Changchun City. Wujiazi Site joined the national list in 2013 near Changchun City. Wujiazi Site remains a site landmark in Shuangyang District, Changchun City.
+Wujiazi Site is a Eastern Zhou site in Shuangyang District, Changchun City, Jilin Province. Wujiazi Site is part of Xituanshan Culture heritage in Changchun City. Wujiazi Site joined the national list in 2013 near Changchun City. Wujiazi Site remains a site landmark in Shuangyang District, Changchun City.
 
 ## History
-Wujiazi Site in Shuangyang District spans the Eastern Zhou era. Wujiazi Site grew alongside Changchun City and Shuangyang District. Wujiazi Site lies within Jilin Province at 43.3392 N, 125.9366 E.
+Wujiazi Site in Shuangyang District spans the Eastern Zhou era. Wujiazi Site grew alongside Changchun City and Shuangyang District. Wujiazi Site belongs to the Eastern Zhou site heritage of Jilin Province.
 
 ## Architecture
 Wujiazi Site in Shuangyang District shows site form from the Eastern Zhou era. Wujiazi Site carries Xituanshan Culture heritage in Shuangyang District, Changchun City.

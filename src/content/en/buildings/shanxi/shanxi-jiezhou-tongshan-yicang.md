@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiezhou Tongshan Yicang is a Qing building in Yanhu District, Yuncheng City, Shanxi Province. Jiezhou Tongshan Yicang preserves Warehouses features in Yanhu District. Jiezhou Tongshan Yicang joined the national list in 2019 near Yuncheng City. Jiezhou Tongshan Yicang lies within Shanxi Province at 34.9098 N, 110.8508 E.
+Jiezhou Tongshan Yicang represents Warehouses heritage in Yanhu District, Yuncheng City. Jiezhou Tongshan Yicang preserves Warehouses features in Yanhu District. Jiezhou Tongshan Yicang joined the national list in 2019 near Yuncheng City. Jiezhou Tongshan Yicang belongs to the Qing building heritage of Shanxi Province.
 
 ## History
 Jiezhou Tongshan Yicang reflects Qing life in Yanhu District. Jiezhou Tongshan Yicang keeps Warehouses traditions near Yuncheng City. Jiezhou Tongshan Yicang carries Warehouses heritage in Yanhu District, Yuncheng City.
 
 ## Architecture
-Jiezhou Tongshan Yicang retains Warehouses features near Yanhu District. Jiezhou Tongshan Yicang combines Warehouses with Qing building work in Yanhu District.
+Jiezhou Tongshan Yicang retains Warehouses features near Yanhu District. Jiezhou Tongshan Yicang combines Warehouses with Qing building work in Yanhu District. Jiezhou Tongshan Yicang is recorded as Qing building in Yanhu District.
 
 ## Features
 Jiezhou Tongshan Yicang links Yanhu District with Yuncheng City history. Jiezhou Tongshan Yicang connects Warehouses heritage with Yuncheng City and Yanhu District.

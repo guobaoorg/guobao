@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jieliang Ancient City Site is a Eastern Zhou site in Yongji City, Yuncheng City, Shanxi Province. Jieliang Ancient City Site lies in Shanxi Province, within Yuncheng City and Yongji City. Jieliang Ancient City Site joined the national list in 2019 near Yuncheng City. Jieliang Ancient City Site and Yuncheng City heritage groups share City Wall links.
+Jieliang Ancient City Site represents City Wall heritage in Yongji City, Yuncheng City. Jieliang Ancient City Site lies in Shanxi Province, within Yuncheng City and Yongji City. Jieliang Ancient City Site joined the national list in 2019 near Yuncheng City. Jieliang Ancient City Site and Yuncheng City heritage groups share City Wall links.
 
 ## History
 Archives in Yuncheng City link Jieliang Ancient City Site to Yongji City. Local records place Jieliang Ancient City Site within Yongji City history.

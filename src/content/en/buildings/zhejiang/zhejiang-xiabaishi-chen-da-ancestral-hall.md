@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiabaishi Chen Da Ancestral Hall is a Qing building in Yongkang City, Jinhua City, Zhejiang Province. Xiabaishi Chen Da Ancestral Hall lies in Zhejiang Province, within Jinhua City and Yongkang City. Xiabaishi Chen Da Ancestral Hall joined the national list in 2019 near Jinhua City.
+Xiabaishi Chen Da Ancestral Hall represents Wood Carving heritage in Yongkang City, Jinhua City. Xiabaishi Chen Da Ancestral Hall lies in Zhejiang Province, within Jinhua City and Yongkang City. Xiabaishi Chen Da Ancestral Hall joined the national list in 2019 near Jinhua City.
 
 ## History
 Xiabaishi Chen Da Ancestral Hall reflects Qing life in Yongkang City. Xiabaishi Chen Da Ancestral Hall keeps Wood Carving traditions near Jinhua City.

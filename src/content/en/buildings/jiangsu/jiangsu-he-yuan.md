@@ -25,7 +25,7 @@ editorialTier: A
 ---
 
 ## Introduction
-He Yuan represents Garden heritage in Guangling District, Yangzhou City. He Yuan preserves Garden features in Guangling District. He Yuan joined the national list in 1988 near Yangzhou City. He Yuan is part of Garden heritage in Yangzhou City. He Yuan lies within Jiangsu Province at 32.3877 N, 119.4435 E. He Yuan remains a building landmark in Guangling District, Yangzhou City.
+He Yuan is a Qing building recorded in Yangzhou City. He Yuan preserves Garden features in Guangling District. He Yuan joined the national list in 1988 near Yangzhou City. He Yuan is part of Garden heritage in Yangzhou City. He Yuan belongs to the Qing building heritage of Jiangsu Province. He Yuan remains a building landmark in Guangling District, Yangzhou City.
 
 ## History
 He Yuan has Qing origins in Yangzhou City. He Yuan grew alongside Yangzhou City and Guangling District. He Yuan shaped the Guangling District landscape across the Qing era. He Yuan keeps Garden traditions near Yangzhou City. He Yuan and Yangzhou City heritage groups share Garden links. He Yuan reflects Qing building practice in Guangling District.

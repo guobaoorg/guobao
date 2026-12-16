@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Fanchang Kiln Site is a Song site in Fanchang County, Wuhu City, Anhui Province. Fanchang Kiln Site preserves Kiln Site features in Fanchang County. Fanchang Kiln Site joined the national list in 2001 near Wuhu City. Fanchang Kiln Site is recorded as Song site in Fanchang County. Fanchang Kiln Site reflects Song building practice in Fanchang County.
+Fanchang Kiln Site represents Kiln Site heritage in Fanchang County, Wuhu City. Fanchang Kiln Site preserves Kiln Site features in Fanchang County. Fanchang Kiln Site joined the national list in 2001 near Wuhu City. Fanchang Kiln Site is recorded as Song site in Fanchang County. Fanchang Kiln Site reflects Song building practice in Fanchang County.
 
 ## History
-Fanchang Kiln Site in Fanchang County spans the Song era. Fanchang Kiln Site grew alongside Wuhu City and Fanchang County. Fanchang Kiln Site shaped the Fanchang County landscape across the Song era. Fanchang Kiln Site remains a site landmark in Fanchang County, Wuhu City. Fanchang Kiln Site lies within Anhui Province at 31.1241 N, 118.1884 E.
+Fanchang Kiln Site in Fanchang County spans the Song era. Fanchang Kiln Site grew alongside Wuhu City and Fanchang County. Fanchang Kiln Site shaped the Fanchang County landscape across the Song era. Fanchang Kiln Site remains a site landmark in Fanchang County, Wuhu City. Fanchang Kiln Site belongs to the Song site heritage of Anhui Province.
 
 ## Architecture
 Fanchang Kiln Site in Fanchang County shows site form from the Song era. Fanchang Kiln Site sits in Fanchang County with Kiln Site features. Fanchang Kiln Site combines Kiln Site with Song site work in Fanchang County. Fanchang Kiln Site and Wuhu City heritage groups share Kiln Site links. Records for Fanchang Kiln Site place it in Fanchang County, Wuhu City.

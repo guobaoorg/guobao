@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Bei'an Corridor Bridge is a Qing building in Shexian County, Huangshan City, Anhui Province. Bei'an Corridor Bridge lies in Anhui Province, within Huangshan City and Shexian County. Bei'an Corridor Bridge joined the national list in 2013 near Huangshan City. Bei'an Corridor Bridge remains a building landmark in Shexian County, Huangshan City.
+Bei'an Corridor Bridge represents Bridge heritage in Shexian County, Huangshan City. Bei'an Corridor Bridge lies in Anhui Province, within Huangshan City and Shexian County. Bei'an Corridor Bridge joined the national list in 2013 near Huangshan City. Bei'an Corridor Bridge remains a building landmark in Shexian County, Huangshan City.
 
 ## History
 Bei'an Corridor Bridge has Qing origins in Huangshan City. Bei'an Corridor Bridge grew alongside Huangshan City and Shexian County. Records for Bei'an Corridor Bridge place it in Shexian County, Huangshan City.

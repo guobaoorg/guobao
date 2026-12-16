@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhucheng City Wall, Yingxi Gate is located at 24.8038 N, 120.9705 E in Hsinchucity, Hsinchucity, Taiwan Province. Zhucheng City Wall, Yingxi Gate lies in Taiwan Province, within Hsinchucity and Hsinchucity. Zhucheng City Wall, Yingxi Gate is listed among Hsinchucity heritage sites. Records for Zhucheng City Wall, Yingxi Gate place it in Hsinchucity, Hsinchucity.
+Zhucheng City Wall, Yingxi Gate is a 1915 (Taisho building in Hsinchucity, Hsinchucity, Taiwan Province. Zhucheng City Wall, Yingxi Gate lies in Taiwan Province, within Hsinchucity and Hsinchucity. Zhucheng City Wall, Yingxi Gate is listed among Hsinchucity heritage sites. Records for Zhucheng City Wall, Yingxi Gate place it in Hsinchucity, Hsinchucity.
 
 ## History
 Records in Hsinchucity document Zhucheng City Wall, Yingxi Gate and Hsinchucity history. Local records place Zhucheng City Wall, Yingxi Gate within Hsinchucity history.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Longquan Tower is a Ming building in Tengzhou City, Zaozhuang City, Shandong Province. Longquan Tower is part of Pavilion Style heritage in Zaozhuang City. Longquan Tower joined the national list in 2013 near Zaozhuang City. Longquan Tower is recorded as Ming building in Tengzhou City.
+Longquan Tower represents Pavilion Style heritage in Tengzhou City, Zaozhuang City. Longquan Tower is part of Pavilion Style heritage in Zaozhuang City. Longquan Tower joined the national list in 2013 near Zaozhuang City. Longquan Tower is recorded as Ming building in Tengzhou City.
 
 ## History
 Longquan Tower reflects Ming life in Tengzhou City. Longquan Tower keeps Pavilion Style traditions near Zaozhuang City. Longquan Tower and Zaozhuang City heritage groups share Pavilion Style links.

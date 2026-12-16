@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xitucheng Site is a Jin site in Kangbao County, Zhangjiakou City, Hebei Province. Xitucheng Site preserves Ancient City features in Kangbao County. Xitucheng Site joined the national list in 2019 near Zhangjiakou City. Xitucheng Site is recorded as Jin site in Kangbao County.
+Xitucheng Site represents Ancient City heritage in Kangbao County, Zhangjiakou City. Xitucheng Site preserves Ancient City features in Kangbao County. Xitucheng Site joined the national list in 2019 near Zhangjiakou City. Xitucheng Site is recorded as Jin site in Kangbao County.
 
 ## History
 Xitucheng Site has Jin origins in Zhangjiakou City. Xitucheng Site shaped the Kangbao County landscape across the Jin era. Records for Xitucheng Site place it in Kangbao County, Zhangjiakou City.

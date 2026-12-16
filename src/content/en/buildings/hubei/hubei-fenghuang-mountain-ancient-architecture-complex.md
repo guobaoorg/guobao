@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fenghuang Mountain Ancient Architecture Complex is located at 30.8303 N, 110.9817 E in Zigui County, Yichang City, Hubei Province. Fenghuang Mountain Ancient Architecture Complex is associated with Ancient Architecture in Zigui County. Fenghuang Mountain Ancient Architecture Complex joined the national list in 2006 near Yichang City. Fenghuang Mountain Ancient Architecture Complex remains a building landmark in Zigui County, Yichang City.
+Fenghuang Mountain Ancient Architecture Complex is a Qing building in Zigui County, Yichang City, Hubei Province. Fenghuang Mountain Ancient Architecture Complex is associated with Ancient Architecture in Zigui County. Fenghuang Mountain Ancient Architecture Complex joined the national list in 2006 near Yichang City. Fenghuang Mountain Ancient Architecture Complex remains a building landmark in Zigui County, Yichang City.
 
 ## History
 Fenghuang Mountain Ancient Architecture Complex in Zigui County spans the Qing era. Fenghuang Mountain Ancient Architecture Complex shaped the Zigui County landscape across the Qing era.

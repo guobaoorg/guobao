@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wufo Tower of Qizhen Temple is located at 27.6653 N, 120.5619 E in Pingyang County, Wenzhou City, Zhejiang Province. Wufo Tower of Qizhen Temple is associated with Chinese Buddhism in Pingyang County. Wufo Tower of Qizhen Temple joined the national list in 2013 near Wenzhou City. Wufo Tower of Qizhen Temple is recorded as Song building in Pingyang County.
+Wufo Tower of Qizhen Temple is a Song building in Pingyang County, Wenzhou City, Zhejiang Province. Wufo Tower of Qizhen Temple is associated with Chinese Buddhism in Pingyang County. Wufo Tower of Qizhen Temple joined the national list in 2013 near Wenzhou City. Wufo Tower of Qizhen Temple is recorded as Song building in Pingyang County.
 
 ## History
 Wufo Tower of Qizhen Temple reflects Song life in Pingyang County. Wufo Tower of Qizhen Temple grew alongside Wenzhou City and Pingyang County. Wufo Tower of Qizhen Temple reflects Song building practice in Pingyang County.

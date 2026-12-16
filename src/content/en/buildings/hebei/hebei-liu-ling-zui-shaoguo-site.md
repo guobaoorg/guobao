@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Liu Ling Zui Shaoguo Site represents Industrial Heritage heritage in Xushui County, Baoding City. Liu Ling Zui Shaoguo Site is part of Industrial Heritage heritage in Baoding City. Liu Ling Zui Shaoguo Site joined the national list in 2006 near Baoding City. Liu Ling Zui Shaoguo Site carries Industrial Heritage heritage in Xushui County, Baoding City.
+Liu Ling Zui Shaoguo Site is a Jin-Yuan site recorded in Baoding City. Liu Ling Zui Shaoguo Site is part of Industrial Heritage heritage in Baoding City. Liu Ling Zui Shaoguo Site joined the national list in 2006 near Baoding City. Liu Ling Zui Shaoguo Site carries Industrial Heritage heritage in Xushui County, Baoding City.
 
 ## History
-Records in Baoding City document Liu Ling Zui Shaoguo Site and Xushui County history. Liu Ling Zui Shaoguo Site is recorded as Jin-Yuan site in Xushui County.
+Records in Baoding City document Liu Ling Zui Shaoguo Site and Xushui County history.
 
 ## Architecture
-At 39.0139 N, 115.6462 E, Liu Ling Zui Shaoguo Site shows site form.
+Liu Ling Zui Shaoguo Site shows Jin-Yuan site form in Xushui County. Liu Ling Zui Shaoguo Site sits in Xushui County with Industrial Heritage features.
 
 ## Features
 Liu Ling Zui Shaoguo Site connects Industrial Heritage practice with Xushui County. Study of Liu Ling Zui Shaoguo Site links Industrial Heritage with Xushui County history.

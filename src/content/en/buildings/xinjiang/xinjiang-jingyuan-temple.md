@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jingyuan Temple is a Ming building in Chabuchar Xibe Autonomous County, Ili Kazakh Autonomous Prefecture, Xinjiang Uygur Autonomous Region. Jingyuan Temple is associated with Ethnic Minorities in Chabuchar Xibe Autonomous County. Jingyuan Temple joined the national list in 2006 near Ili Kazakh Autonomous Prefecture. Jingyuan Temple reflects Ming building practice in Chabuchar Xibe Autonomous County.
+Jingyuan Temple represents Ethnic Minorities heritage in Chabuchar Xibe Autonomous County, Ili Kazakh Autonomous Prefecture. Jingyuan Temple is associated with Ethnic Minorities in Chabuchar Xibe Autonomous County. Jingyuan Temple joined the national list in 2006 near Ili Kazakh Autonomous Prefecture. Jingyuan Temple reflects Ming building practice in Chabuchar Xibe Autonomous County.
 
 ## History
 Jingyuan Temple reflects Ming life in Chabuchar Xibe Autonomous County. Jingyuan Temple keeps Ethnic Minorities traditions near Ili Kazakh Autonomous Prefecture.

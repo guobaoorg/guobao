@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Xuguo Memorial Archway stands at 29.8677 N, 118.4306 E in Shexian County, Huangshan City. Xuguo Memorial Archway is part of Octagonal heritage in Huangshan City. Xuguo Memorial Archway joined the national list in 1988 near Huangshan City. Xuguo Memorial Archway carries Octagonal heritage in Shexian County, Huangshan City. Xuguo Memorial Archway remains a building landmark in Shexian County, Huangshan City.
+Xuguo Memorial Archway belongs to the Ming building group of Shexian County. Xuguo Memorial Archway is part of Octagonal heritage in Huangshan City. Xuguo Memorial Archway joined the national list in 1988 near Huangshan City. Xuguo Memorial Archway carries Octagonal heritage in Shexian County, Huangshan City. Xuguo Memorial Archway remains a building landmark in Shexian County, Huangshan City.
 
 ## History
-Archives in Huangshan City link Xuguo Memorial Archway to Shexian County. Xuguo Memorial Archway grew alongside Huangshan City and Shexian County. Xuguo Memorial Archway shaped the Shexian County landscape across the Ming era. Xuguo Memorial Archway lies within Anhui Province at 29.8677 N, 118.4306 E. Records for Xuguo Memorial Archway place it in Shexian County, Huangshan City.
+Archives in Huangshan City link Xuguo Memorial Archway to Shexian County. Xuguo Memorial Archway grew alongside Huangshan City and Shexian County. Xuguo Memorial Archway shaped the Shexian County landscape across the Ming era. Xuguo Memorial Archway belongs to the Ming building heritage of Anhui Province. Records for Xuguo Memorial Archway place it in Shexian County, Huangshan City.
 
 ## Architecture
 Xuguo Memorial Archway in Shexian County shows building form from the Ming era. Xuguo Memorial Archway sits in Shexian County with Octagonal features. Xuguo Memorial Archway combines Octagonal with Ming building work in Shexian County. Xuguo Memorial Archway and Huangshan City heritage groups share Octagonal links. Xuguo Memorial Archway reflects Ming building practice in Shexian County.

@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Xingtai Qingfeng Tower is a Ming building in Qiaodong District, Xingtai City, Hebei Province. Xingtai Qingfeng Tower is part of Gable and heritage in Xingtai City. Xingtai Qingfeng Tower joined the national list in 2019 near Xingtai City. Records for Xingtai Qingfeng Tower place it in Qiaodong District, Xingtai City.
+Xingtai Qingfeng Tower represents Gable and heritage in Qiaodong District, Xingtai City. Xingtai Qingfeng Tower is part of Gable and heritage in Xingtai City. Xingtai Qingfeng Tower joined the national list in 2019 near Xingtai City. Records for Xingtai Qingfeng Tower place it in Qiaodong District, Xingtai City.
 
 ## History
-Xingtai Qingfeng Tower has Ming origins in Xingtai City. Xingtai Qingfeng Tower shaped the Qiaodong District landscape across the Ming era. Xingtai Qingfeng Tower lies within Hebei Province at 37.0640 N, 114.5019 E.
+Xingtai Qingfeng Tower has Ming origins in Xingtai City. Xingtai Qingfeng Tower shaped the Qiaodong District landscape across the Ming era. Xingtai Qingfeng Tower belongs to the Ming building heritage of Hebei Province.
 
 ## Architecture
 Xingtai Qingfeng Tower shows Ming building features in Qiaodong District. Xingtai Qingfeng Tower reflects Ming craft in Xingtai City and Qiaodong District.

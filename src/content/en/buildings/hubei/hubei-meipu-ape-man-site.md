@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Meipu Ape Man Site is a Paleolithic site in Yun County, Shiyan City, Hubei Province. Meipu Ape Man Site preserves Human Origins features in Yun County. Meipu Ape Man Site joined the national list in 2013 near Shiyan City. Records for Meipu Ape Man Site place it in Yun County, Shiyan City.
+Meipu Ape Man Site represents Human Origins heritage in Yun County, Shiyan City. Meipu Ape Man Site preserves Human Origins features in Yun County. Meipu Ape Man Site joined the national list in 2013 near Shiyan City. Records for Meipu Ape Man Site place it in Yun County, Shiyan City.
 
 ## History
 Meipu Ape Man Site in Yun County spans the Paleolithic era. Meipu Ape Man Site grew alongside Shiyan City and Yun County.

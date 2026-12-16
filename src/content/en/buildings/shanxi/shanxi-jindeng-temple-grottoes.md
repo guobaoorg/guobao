@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Jindeng Temple Grottoes represents Buddhist Art heritage in Pingshun County, Changzhi City. Jindeng Temple Grottoes is associated with Buddhist Art in Pingshun County. Jindeng Temple Grottoes joined the national list in 2006 near Changzhi City. Jindeng Temple Grottoes carries Buddhist Art heritage in Pingshun County, Changzhi City.
+Jindeng Temple Grottoes is a Ming grotto recorded in Changzhi City. Jindeng Temple Grottoes is associated with Buddhist Art in Pingshun County. Jindeng Temple Grottoes joined the national list in 2006 near Changzhi City. Jindeng Temple Grottoes carries Buddhist Art heritage in Pingshun County, Changzhi City.
 
 ## History
-Records in Changzhi City document Jindeng Temple Grottoes and Pingshun County history. Jindeng Temple Grottoes shaped the Pingshun County landscape across the Ming era. Jindeng Temple Grottoes lies within Shanxi Province at 36.0201 N, 113.6856 E.
+Records in Changzhi City document Jindeng Temple Grottoes and Pingshun County history. Jindeng Temple Grottoes shaped the Pingshun County landscape across the Ming era. Jindeng Temple Grottoes belongs to the Ming grotto heritage of Shanxi Province.
 
 ## Architecture
 Jindeng Temple Grottoes in Pingshun County shows grotto form from the Ming era.

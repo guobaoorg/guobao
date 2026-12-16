@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Weizhou Lingyan Temple is located at 39.8433 N, 114.5623 E in Yuxian County, Zhangjiakou City, Hebei Province. Weizhou Lingyan Temple is associated with Chinese Buddhism in Yuxian County. Weizhou Lingyan Temple joined the national list in 2006 near Zhangjiakou City. Records for Weizhou Lingyan Temple place it in Yuxian County, Zhangjiakou City.
+Weizhou Lingyan Temple is a Ming building in Yuxian County, Zhangjiakou City, Hebei Province. Weizhou Lingyan Temple is associated with Chinese Buddhism in Yuxian County. Weizhou Lingyan Temple joined the national list in 2006 near Zhangjiakou City. Records for Weizhou Lingyan Temple place it in Yuxian County, Zhangjiakou City.
 
 ## History
 Weizhou Lingyan Temple in Yuxian County spans the Ming era. Weizhou Lingyan Temple grew alongside Zhangjiakou City and Yuxian County. Weizhou Lingyan Temple is recorded as Ming building in Yuxian County.

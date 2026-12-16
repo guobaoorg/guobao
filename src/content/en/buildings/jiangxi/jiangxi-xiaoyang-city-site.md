@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiaoyang City Site represents Ancient City heritage in Duchang County, Jiujiang City. Xiaoyang City Site belongs to the Han site group of Duchang County. Xiaoyang City Site joined the national list in 2013 near Jiujiang City. Xiaoyang City Site is recorded as Han site in Duchang County.
+Xiaoyang City Site is a Han site recorded in Jiujiang City. Xiaoyang City Site belongs to the Han site group of Duchang County. Xiaoyang City Site joined the national list in 2013 near Jiujiang City. Xiaoyang City Site is recorded as Han site in Duchang County.
 
 ## History
 Records in Jiujiang City document Xiaoyang City Site and Duchang County history. Xiaoyang City Site grew alongside Jiujiang City and Duchang County. Records for Xiaoyang City Site place it in Duchang County, Jiujiang City.

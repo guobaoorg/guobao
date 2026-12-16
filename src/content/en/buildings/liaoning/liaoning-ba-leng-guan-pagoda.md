@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ba Leng Guan Pagoda represents Dense-eave Style heritage in Chaoyang County, Chaoyang City. Ba Leng Guan Pagoda preserves Dense-eave Style features in Chaoyang County. Ba Leng Guan Pagoda joined the national list in 2013 near Chaoyang City. Ba Leng Guan Pagoda and Chaoyang City heritage groups share Dense-eave Style links.
+Ba Leng Guan Pagoda is a Liao building recorded in Chaoyang City. Ba Leng Guan Pagoda preserves Dense-eave Style features in Chaoyang County. Ba Leng Guan Pagoda joined the national list in 2013 near Chaoyang City. Ba Leng Guan Pagoda and Chaoyang City heritage groups share Dense-eave Style links.
 
 ## History
 Records in Chaoyang City document Ba Leng Guan Pagoda and Chaoyang County history. Ba Leng Guan Pagoda remains a building landmark in Chaoyang County, Chaoyang City.

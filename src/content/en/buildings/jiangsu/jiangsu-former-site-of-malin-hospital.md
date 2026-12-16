@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Malin Hospital stands at 32.0590 N, 118.7780 E in Gulou District, Nanjing City. Former Site of Malin Hospital belongs to the 1892—1914 landmark group of Gulou District. Former Site of Malin Hospital joined the national list in 2019 near Nanjing City. Former Site of Malin Hospital and Nanjing City heritage groups share Brick and links.
+Former Site of Malin Hospital belongs to the 1892—1914 landmark group of Gulou District. Former Site of Malin Hospital is part of Brick and heritage in Nanjing City. Former Site of Malin Hospital joined the national list in 2019 near Nanjing City. Former Site of Malin Hospital and Nanjing City heritage groups share Brick and links.
 
 ## History
 Records in Nanjing City document Former Site of Malin Hospital and Gulou District history. Former Site of Malin Hospital reflects 1892—1914 building practice in Gulou District.
 
 ## Architecture
-At 32.0590 N, 118.7780 E, Former Site of Malin Hospital shows landmark form. Former Site of Malin Hospital remains a landmark landmark in Gulou District, Nanjing City.
+Former Site of Malin Hospital shows 1892—1914 landmark form in Gulou District. Former Site of Malin Hospital combines Brick and with 1892—1914 landmark work in Gulou District.
 
 ## Features
 Former Site of Malin Hospital adds a 1892—1914 landmark case to Nanjing City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Daxiang Temple Pagoda is located at 35.1929 N, 110.2138 E in Heyang County, Weinan City, Shaanxi Province. Daxiang Temple Pagoda is part of Dense-eave Style heritage in Weinan City. Daxiang Temple Pagoda joined the national list in 2013 near Weinan City. Daxiang Temple Pagoda carries Dense-eave Style heritage in Heyang County, Weinan City.
+Daxiang Temple Pagoda is a Song building in Heyang County, Weinan City, Shaanxi Province. Daxiang Temple Pagoda is part of Dense-eave Style heritage in Weinan City. Daxiang Temple Pagoda joined the national list in 2013 near Weinan City. Daxiang Temple Pagoda carries Dense-eave Style heritage in Heyang County, Weinan City.
 
 ## History
 Archives in Weinan City link Daxiang Temple Pagoda to Heyang County. Daxiang Temple Pagoda shaped the Heyang County landscape across the Song era.

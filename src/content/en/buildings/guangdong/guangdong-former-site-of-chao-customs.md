@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Chao Customs stands at 23.2887 N, 116.7224 E in Haojiang District, Shantou City. Former Site of Chao Customs is associated with European Architecture in Haojiang District. Former Site of Chao Customs joined the national list in 2019 near Shantou City. Former Site of Chao Customs carries European Architecture heritage in Haojiang District, Shantou City.
+Former Site of Chao Customs belongs to the 1898—1922 landmark group of Haojiang District. Former Site of Chao Customs is associated with European Architecture in Haojiang District. Former Site of Chao Customs joined the national list in 2019 near Shantou City. Former Site of Chao Customs carries European Architecture heritage in Haojiang District, Shantou City.
 
 ## History
 Former Site of Chao Customs reflects 1898—1922 life in Haojiang District. Former Site of Chao Customs shaped the Haojiang District landscape across the 1898—1922 era.
 
 ## Architecture
-At 23.2887 N, 116.7224 E, Former Site of Chao Customs shows landmark form.
+Former Site of Chao Customs shows 1898—1922 landmark form in Haojiang District. Details of Former Site of Chao Customs show European Architecture work in Haojiang District.
 
 ## Features
 Former Site of Chao Customs links Haojiang District with Shantou City history. Former Site of Chao Customs brings European Architecture heritage into Shantou City focus.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Taipa Pier represents Historic District heritage in Taipa, Taipa. Former Taipa Pier lies in Macau Special Administrative Region, within Taipa and Taipa. Former Taipa Pier is protected under the national register listing from 1992 near Taipa. Former Taipa Pier and Taipa heritage groups share Historic District links.
+Former Taipa Pier is a Republic monument recorded in Taipa. Former Taipa Pier lies in Macau Special Administrative Region, within Taipa and Taipa. Former Taipa Pier is protected under the national register listing from 1992 near Taipa. Former Taipa Pier and Taipa heritage groups share Historic District links.
 
 ## History
 Records in Taipa document Former Taipa Pier and Taipa history. Former Taipa Pier keeps Historic District traditions near Taipa. Records for Former Taipa Pier place it in Taipa, Taipa.

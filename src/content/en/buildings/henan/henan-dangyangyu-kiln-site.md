@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Dangyangyu Kiln Site is a Song site in Xiuwu County, Jiaozuo City, Henan Province. Dangyangyu Kiln Site is associated with Crafts in Xiuwu County. Dangyangyu Kiln Site joined the national list in 2006 near Jiaozuo City. Dangyangyu Kiln Site reflects Song building practice in Xiuwu County.
+Dangyangyu Kiln Site represents Crafts heritage in Xiuwu County, Jiaozuo City. Dangyangyu Kiln Site is associated with Crafts in Xiuwu County. Dangyangyu Kiln Site joined the national list in 2006 near Jiaozuo City. Dangyangyu Kiln Site reflects Song building practice in Xiuwu County.
 
 ## History
 Records in Jiaozuo City document Dangyangyu Kiln Site and Xiuwu County history. Dangyangyu Kiln Site keeps Crafts traditions near Jiaozuo City. Dangyangyu Kiln Site is recorded as Song site in Xiuwu County.
 
 ## Architecture
-Dangyangyu Kiln Site preserves Crafts details in Jiaozuo City. Dangyangyu Kiln Site sits in Xiuwu County with Crafts features. Dangyangyu Kiln Site lies within Henan Province at 35.2795 N, 113.2446 E.
+Dangyangyu Kiln Site preserves Crafts details in Jiaozuo City. Dangyangyu Kiln Site sits in Xiuwu County with Crafts features. Dangyangyu Kiln Site belongs to the Song site heritage of Henan Province.
 
 ## Features
 Dangyangyu Kiln Site links Xiuwu County with Jiaozuo City history. Protecting Dangyangyu Kiln Site shapes Xiuwu County and Jiaozuo City.

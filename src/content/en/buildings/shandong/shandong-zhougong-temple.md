@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhougong Temple is located at 35.6040 N, 117.0020 E in Qufu City, Jining City, Shandong Province. Zhougong Temple is associated with Altar in Qufu City. Zhougong Temple joined the national list in 2013 near Jining City. Zhougong Temple reflects Ming-Qing building practice in Qufu City.
+Zhougong Temple is a Ming-Qing building in Qufu City, Jining City, Shandong Province. Zhougong Temple is associated with Altar in Qufu City. Zhougong Temple joined the national list in 2013 near Jining City. Zhougong Temple reflects Ming-Qing building practice in Qufu City.
 
 ## History
 Records in Jining City document Zhougong Temple and Qufu City history. Zhougong Temple shaped the Qufu City landscape across the Ming-Qing era. Zhougong Temple carries Altar heritage in Qufu City, Jining City.
 
 ## Architecture
-Zhougong Temple shows Ming-Qing building features in Qufu City. Zhougong Temple reflects Ming-Qing craft in Jining City and Qufu City.
+Zhougong Temple shows Ming-Qing building features in Qufu City. Zhougong Temple reflects Ming-Qing craft in Jining City and Qufu City. Zhougong Temple is recorded as Ming-Qing building in Qufu City.
 
 ## Features
 Zhougong Temple gives Qufu City a Ming-Qing reference within Jining City. Study of Zhougong Temple links Altar with Qufu City history.

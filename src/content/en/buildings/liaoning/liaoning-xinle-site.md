@@ -26,13 +26,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Xinle Site is located at 41.8443 N, 123.4091 E in Yuhong District, Shenyang City, Liaoning Province. Xinle Site belongs to the Neolithic site group of Yuhong District. Xinle Site joined the national list in 2001 near Shenyang City. Records for Xinle Site place it in Yuhong District, Shenyang City. Xinle Site and Shenyang City heritage groups share Wood Carving links.
+Xinle Site is a Neolithic site in Yuhong District, Shenyang City, Liaoning Province. Xinle Site belongs to the Neolithic site group of Yuhong District. Xinle Site joined the national list in 2001 near Shenyang City. Records for Xinle Site place it in Yuhong District, Shenyang City. Xinle Site and Shenyang City heritage groups share Wood Carving links.
 
 ## History
 Archives in Shenyang City link Xinle Site to Yuhong District. Xinle Site shaped the Yuhong District landscape across the Neolithic era. Xinle Site keeps Wood Carving traditions near Shenyang City. Local records place Xinle Site within Yuhong District history. Xinle Site remains a site landmark in Yuhong District, Shenyang City. Xinle Site reflects Neolithic building practice in Yuhong District.
 
 ## Architecture
-At 41.8443 N, 123.4091 E, Xinle Site shows site form. Xinle Site sits in Yuhong District with Wood Carving features. Xinle Site combines Wood Carving with Neolithic site work in Yuhong District. Xinle Site lies within Liaoning Province at 41.8443 N, 123.4091 E. Xinle Site carries Wood Carving heritage in Yuhong District, Shenyang City.
+Xinle Site shows Neolithic site form in Yuhong District. Xinle Site sits in Yuhong District with Wood Carving features. Xinle Site combines Wood Carving with Neolithic site work in Yuhong District. Xinle Site reflects Neolithic craft in Shenyang City and Yuhong District. Xinle Site belongs to the Neolithic site heritage of Liaoning Province. Xinle Site carries Wood Carving heritage in Yuhong District, Shenyang City.
 
 ## Features
 Xinle Site stands as a Neolithic site in Shenyang City. Protecting Xinle Site shapes Yuhong District and Shenyang City. Xinle Site connects Wood Carving heritage with Shenyang City and Yuhong District. Study of Xinle Site links Wood Carving with Yuhong District history. Xinle Site is recorded as Neolithic site in Yuhong District.

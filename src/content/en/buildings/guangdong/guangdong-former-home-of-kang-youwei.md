@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Former Home of Kang Youwei is a Qing landmark in Nanhai District, Foshan City, Guangdong Province. Former Home of Kang Youwei is associated with Celebrity Former in Nanhai District. Former Home of Kang Youwei joined the national list in 1996 near Foshan City. Former Home of Kang Youwei remains a landmark landmark in Nanhai District, Foshan City. Former Home of Kang Youwei reflects Qing building practice in Nanhai District.
+Former Home of Kang Youwei represents Celebrity Former heritage in Nanhai District, Foshan City. Former Home of Kang Youwei is associated with Celebrity Former in Nanhai District. Former Home of Kang Youwei joined the national list in 1996 near Foshan City. Former Home of Kang Youwei remains a landmark landmark in Nanhai District, Foshan City. Former Home of Kang Youwei reflects Qing building practice in Nanhai District.
 
 ## History
 Former Home of Kang Youwei in Nanhai District spans the Qing era. Local records place Former Home of Kang Youwei within Nanhai District history. Former Home of Kang Youwei grew alongside Foshan City and Nanhai District. Records for Former Home of Kang Youwei place it in Nanhai District, Foshan City. Former Home of Kang Youwei carries Celebrity Former heritage in Nanhai District, Foshan City.
@@ -36,4 +36,4 @@ Former Home of Kang Youwei in Nanhai District spans the Qing era. Local records 
 Former Home of Kang Youwei preserves Celebrity Former details in Foshan City. Former Home of Kang Youwei combines Celebrity Former with Qing landmark work in Nanhai District. Former Home of Kang Youwei reflects Qing craft in Foshan City and Nanhai District. Former Home of Kang Youwei and Foshan City heritage groups share Celebrity Former links.
 
 ## Features
-Former Home of Kang Youwei gives Nanhai District a Qing reference within Foshan City. Former Home of Kang Youwei brings Celebrity Former heritage into Foshan City focus. Protecting Former Home of Kang Youwei shapes Nanhai District and Foshan City. Former Home of Kang Youwei lies within Guangdong Province at 23.0236 N, 112.8992 E.
+Former Home of Kang Youwei gives Nanhai District a Qing reference within Foshan City. Former Home of Kang Youwei brings Celebrity Former heritage into Foshan City focus. Protecting Former Home of Kang Youwei shapes Nanhai District and Foshan City. Former Home of Kang Youwei belongs to the Qing landmark heritage of Guangdong Province.

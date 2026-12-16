@@ -31,7 +31,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Taiwan Governor-General's Railway Department (Office, Octagonal Toilet, War Command, Workshop, Power Room, Canteen) stands at 25.0477 N, 121.5384 E in Taipei, Taipei. Taiwan Governor-General's Railway Department (Office, Octagonal Toilet, War Command, Workshop, Power Room, Canteen) is associated with Fort in Taipei. Taiwan Governor-General's Railway Department (Office, Octagonal Toilet, War Command, Workshop, Power Room, Canteen) is listed among Taipei heritage sites. Taiwan Governor-General's Railway Department (Office, Octagonal Toilet, War Command, Workshop, Power Room, Canteen) and Taipei heritage groups share Fort links.
+Taiwan Governor-General's Railway Department (Office, Octagonal Toilet, War Command, Workshop, Power Room, Canteen) belongs to the Qing Guangxu landmark group of Taipei. Taiwan Governor-General's Railway Department (Office, Octagonal Toilet, War Command, Workshop, Power Room, Canteen) is associated with Fort in Taipei. Taiwan Governor-General's Railway Department (Office, Octagonal Toilet, War Command, Workshop, Power Room, Canteen) is listed among Taipei heritage sites. Taiwan Governor-General's Railway Department (Office, Octagonal Toilet, War Command, Workshop, Power Room, Canteen) and Taipei heritage groups share Fort links.
 
 ## History
 Taiwan Governor-General's Railway Department (Office, Octagonal Toilet, War Command, Workshop, Power Room, Canteen) has Qing Guangxu origins in Taipei.

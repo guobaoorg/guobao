@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qiu Fengjia's Former Residence represents Residence heritage in Jiaoling County, Meizhou City. Qiu Fengjia's Former Residence belongs to the Qing landmark group of Jiaoling County. Qiu Fengjia's Former Residence joined the national list in 2006 near Meizhou City. Qiu Fengjia's Former Residence lies within Guangdong Province at 24.7414 N, 116.1612 E.
+Qiu Fengjia's Former Residence is a Qing landmark recorded in Meizhou City. Qiu Fengjia's Former Residence belongs to the Qing landmark group of Jiaoling County. Qiu Fengjia's Former Residence joined the national list in 2006 near Meizhou City. Qiu Fengjia's Former Residence belongs to the Qing landmark heritage of Guangdong Province.
 
 ## History
 Qiu Fengjia's Former Residence has Qing origins in Meizhou City. Qiu Fengjia's Former Residence keeps Residence traditions near Meizhou City. Qiu Fengjia's Former Residence carries Residence heritage in Jiaoling County, Meizhou City.

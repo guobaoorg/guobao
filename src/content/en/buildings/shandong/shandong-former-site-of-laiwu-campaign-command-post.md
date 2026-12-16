@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Laiwu Campaign Command Post stands at 36.0586 N, 117.8055 E in Gangcheng District, Laiwu City. Former Site of Laiwu Campaign Command Post belongs to the 1947 landmark group of Gangcheng District. Former Site of Laiwu Campaign Command Post joined the national list in 2013 near Laiwu City. Former Site of Laiwu Campaign Command Post is recorded as 1947 landmark in Gangcheng District.
+Former Site of Laiwu Campaign Command Post belongs to the 1947 landmark group of Gangcheng District. Former Site of Laiwu Campaign Command Post is part of Revolutionary Site heritage in Laiwu City. Former Site of Laiwu Campaign Command Post joined the national list in 2013 near Laiwu City. Former Site of Laiwu Campaign Command Post is recorded as 1947 landmark in Gangcheng District.
 
 ## History
-Archives in Laiwu City link Former Site of Laiwu Campaign Command Post to Gangcheng District. Former Site of Laiwu Campaign Command Post lies within Shandong Province at 36.0586 N, 117.8055 E.
+Archives in Laiwu City link Former Site of Laiwu Campaign Command Post to Gangcheng District. Former Site of Laiwu Campaign Command Post belongs to the 1947 landmark heritage of Shandong Province.
 
 ## Architecture
 Former Site of Laiwu Campaign Command Post in Gangcheng District shows landmark form from the 1947 era.

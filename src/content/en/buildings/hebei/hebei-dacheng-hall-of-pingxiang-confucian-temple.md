@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Dacheng Hall of Pingxiang Confucian Temple is located at 37.0626 N, 115.0240 E in Pingxiang County, Xingtai City, Hebei Province. Dacheng Hall of Pingxiang Confucian Temple is part of Confucian Culture heritage in Xingtai City. Dacheng Hall of Pingxiang Confucian Temple joined the national list in 2013 near Xingtai City. Dacheng Hall of Pingxiang Confucian Temple reflects Yuan-Ming building practice in Pingxiang County.
+Dacheng Hall of Pingxiang Confucian Temple is a Yuan-Ming building in Pingxiang County, Xingtai City, Hebei Province. Dacheng Hall of Pingxiang Confucian Temple is part of Confucian Culture heritage in Xingtai City. Dacheng Hall of Pingxiang Confucian Temple joined the national list in 2013 near Xingtai City. Dacheng Hall of Pingxiang Confucian Temple reflects Yuan-Ming building practice in Pingxiang County.
 
 ## History
 Archives in Xingtai City link Dacheng Hall of Pingxiang Confucian Temple to Pingxiang County. Dacheng Hall of Pingxiang Confucian Temple carries Confucian Culture heritage in Pingxiang County, Xingtai City.
 
 ## Architecture
-At 37.0626 N, 115.0240 E, Dacheng Hall of Pingxiang Confucian Temple shows building form.
+Dacheng Hall of Pingxiang Confucian Temple shows Yuan-Ming building form in Pingxiang County. Dacheng Hall of Pingxiang Confucian Temple belongs to the Yuan-Ming building heritage of Hebei Province.
 
 ## Features
 Dacheng Hall of Pingxiang Confucian Temple connects Confucian Culture practice with Pingxiang County.

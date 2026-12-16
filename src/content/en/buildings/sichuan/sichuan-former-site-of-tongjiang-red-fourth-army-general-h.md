@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Tongjiang Red Fourth Army General Hospital is located at 31.9139 N, 107.2405 E in Tongjiang County, Bazhong City, Sichuan Province. Former Site of Tongjiang Red Fourth Army General Hospital is associated with Red Tourism in Tongjiang County. Former Site of Tongjiang Red Fourth Army General Hospital joined the national list in 2019 near Bazhong City. Former Site of Tongjiang Red Fourth Army General Hospital reflects 1934—1935 building practice in Tongjiang County.
+Former Site of Tongjiang Red Fourth Army General Hospital is a 1934—1935 landmark in Tongjiang County, Bazhong City, Sichuan Province. Former Site of Tongjiang Red Fourth Army General Hospital is associated with Red Tourism in Tongjiang County. Former Site of Tongjiang Red Fourth Army General Hospital joined the national list in 2019 near Bazhong City. Former Site of Tongjiang Red Fourth Army General Hospital reflects 1934—1935 building practice in Tongjiang County.
 
 ## History
 Former Site of Tongjiang Red Fourth Army General Hospital has 1934—1935 origins in Bazhong City.
 
 ## Architecture
-At 31.9139 N, 107.2405 E, Former Site of Tongjiang Red Fourth Army General Hospital shows landmark form.
+Former Site of Tongjiang Red Fourth Army General Hospital shows 1934—1935 landmark form in Tongjiang County.
 
 ## Features
 Former Site of Tongjiang Red Fourth Army General Hospital stands as a 1934—1935 landmark in Bazhong City.

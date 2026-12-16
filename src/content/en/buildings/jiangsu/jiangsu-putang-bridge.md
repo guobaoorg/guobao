@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Putang Bridge is located at 31.5622 N, 118.9884 E in Lishui District, Nanjing City, Jiangsu Province. Putang Bridge lies in Jiangsu Province, within Nanjing City and Lishui District. Putang Bridge joined the national list in 2013 near Nanjing City. Records for Putang Bridge place it in Lishui District, Nanjing City.
+Putang Bridge is a Ming building in Lishui District, Nanjing City, Jiangsu Province. Putang Bridge lies in Jiangsu Province, within Nanjing City and Lishui District. Putang Bridge joined the national list in 2013 near Nanjing City. Records for Putang Bridge place it in Lishui District, Nanjing City.
 
 ## History
 Putang Bridge in Lishui District spans the Ming era. Putang Bridge shaped the Lishui District landscape across the Ming era. Putang Bridge remains a building landmark in Lishui District, Nanjing City.
 
 ## Architecture
-At 31.5622 N, 118.9884 E, Putang Bridge shows building form. Putang Bridge combines Bridge with Ming building work in Lishui District.
+Putang Bridge shows Ming building form in Lishui District. Putang Bridge combines Bridge with Ming building work in Lishui District. Putang Bridge belongs to the Ming building heritage of Jiangsu Province.
 
 ## Features
 Putang Bridge stands as a Ming building in Nanjing City. Protecting Putang Bridge shapes Lishui District and Nanjing City.

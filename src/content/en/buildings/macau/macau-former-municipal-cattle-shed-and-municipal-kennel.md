@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Municipal Cattle Shed and Municipal Kennel stands at 22.2070 N, 113.5500 E in Peninsula, Peninsula. Former Municipal Cattle Shed and Municipal Kennel is part of Pawnshop Architecture heritage in Peninsula. Former Municipal Cattle Shed and Municipal Kennel is protected under the national register listing from 1992 near Peninsula. Records for Former Municipal Cattle Shed and Municipal Kennel place it in Peninsula, Peninsula.
+Former Municipal Cattle Shed and Municipal Kennel belongs to the Qing building group of Peninsula. Former Municipal Cattle Shed and Municipal Kennel is part of Pawnshop Architecture heritage in Peninsula. Former Municipal Cattle Shed and Municipal Kennel is protected under the national register listing from 1992 near Peninsula. Records for Former Municipal Cattle Shed and Municipal Kennel place it in Peninsula, Peninsula.
 
 ## History
 Archives in Peninsula link Former Municipal Cattle Shed and Municipal Kennel to Peninsula. Former Municipal Cattle Shed and Municipal Kennel and Peninsula heritage groups share Pawnshop Architecture links.
 
 ## Architecture
-Former Municipal Cattle Shed and Municipal Kennel retains Pawnshop Architecture features near Peninsula.
+Former Municipal Cattle Shed and Municipal Kennel retains Pawnshop Architecture features near Peninsula. Former Municipal Cattle Shed and Municipal Kennel belongs to the Qing building heritage of Macau Special Administrative Region.
 
 ## Features
 Former Municipal Cattle Shed and Municipal Kennel gives Peninsula a Qing reference within Peninsula.

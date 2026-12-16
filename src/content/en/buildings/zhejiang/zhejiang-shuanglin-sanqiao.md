@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shuanglin Sanqiao represents Bridge heritage in Nanxun District, Huzhou City. Shuanglin Sanqiao is part of Bridge heritage in Huzhou City. Shuanglin Sanqiao joined the national list in 2013 near Huzhou City. Shuanglin Sanqiao is recorded as Qing building in Nanxun District.
+Shuanglin Sanqiao is a Qing building recorded in Huzhou City. Shuanglin Sanqiao is part of Bridge heritage in Huzhou City. Shuanglin Sanqiao joined the national list in 2013 near Huzhou City. Shuanglin Sanqiao is recorded as Qing building in Nanxun District.
 
 ## History
 Archives in Huzhou City link Shuanglin Sanqiao to Nanxun District. Shuanglin Sanqiao grew alongside Huzhou City and Nanxun District. Shuanglin Sanqiao carries Bridge heritage in Nanxun District, Huzhou City.

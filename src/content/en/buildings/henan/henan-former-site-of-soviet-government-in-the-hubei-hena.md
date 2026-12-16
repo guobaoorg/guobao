@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Soviet government in the Hubei Henan Anhui Border Special Zone is a 1930 landmark in Xinxian County, Xinyang City, Henan Province. Former Site of Soviet government in the Hubei Henan Anhui Border Special Zone preserves Revolutionary Site features in Xinxian County. Former Site of Soviet government in the Hubei Henan Anhui Border Special Zone joined the national list in 2019 near Xinyang City.
+Former Site of Soviet government in the Hubei Henan Anhui Border Special Zone represents Revolutionary Site heritage in Xinxian County, Xinyang City. Former Site of Soviet government in the Hubei Henan Anhui Border Special Zone preserves Revolutionary Site features in Xinxian County. Former Site of Soviet government in the Hubei Henan Anhui Border Special Zone joined the national list in 2019 near Xinyang City.
 
 ## History
 Former Site of Soviet government in the Hubei Henan Anhui Border Special Zone reflects 1930 life in Xinxian County.

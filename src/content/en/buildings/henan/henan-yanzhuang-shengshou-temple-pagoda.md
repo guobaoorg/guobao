@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Yanzhuang Shengshou Temple Pagoda is located at 34.3144 N, 114.8916 E in Suixian County, Shangqiu City, Henan Province. Yanzhuang Shengshou Temple Pagoda belongs to the Song building group of Suixian County. Yanzhuang Shengshou Temple Pagoda joined the national list in 2006 near Shangqiu City. Yanzhuang Shengshou Temple Pagoda remains a building landmark in Suixian County, Shangqiu City.
+Yanzhuang Shengshou Temple Pagoda is a Song building in Suixian County, Shangqiu City, Henan Province. Yanzhuang Shengshou Temple Pagoda belongs to the Song building group of Suixian County. Yanzhuang Shengshou Temple Pagoda joined the national list in 2006 near Shangqiu City. Yanzhuang Shengshou Temple Pagoda remains a building landmark in Suixian County, Shangqiu City.
 
 ## History
-Archives in Shangqiu City link Yanzhuang Shengshou Temple Pagoda to Suixian County. Yanzhuang Shengshou Temple Pagoda shaped the Suixian County landscape across the Song era.
+Archives in Shangqiu City link Yanzhuang Shengshou Temple Pagoda to Suixian County. Yanzhuang Shengshou Temple Pagoda shaped the Suixian County landscape across the Song era. Records for Yanzhuang Shengshou Temple Pagoda place it in Suixian County, Shangqiu City.
 
 ## Architecture
 Yanzhuang Shengshou Temple Pagoda retains Dense-eave Style features near Suixian County. Yanzhuang Shengshou Temple Pagoda sits in Suixian County with Dense-eave Style features.

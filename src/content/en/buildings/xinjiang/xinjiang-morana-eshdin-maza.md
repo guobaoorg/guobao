@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Morana Eshdin Maza stands at 41.7182 N, 82.9501 E in Kuche County, Aksu Region. Morana Eshdin Maza is associated with Dome in Kuche County. Morana Eshdin Maza joined the national list in 2013 near Aksu Region. Morana Eshdin Maza lies within Xinjiang Uygur Autonomous Region at 41.7182 N, 82.9501 E.
+Morana Eshdin Maza belongs to the Ming tomb group of Kuche County. Morana Eshdin Maza is associated with Dome in Kuche County. Morana Eshdin Maza joined the national list in 2013 near Aksu Region. Morana Eshdin Maza belongs to the Ming tomb heritage of Xinjiang Uygur Autonomous Region.
 
 ## History
 Records in Aksu Region document Morana Eshdin Maza and Kuche County history. Local records place Morana Eshdin Maza within Kuche County history. Morana Eshdin Maza is recorded as Ming tomb in Kuche County.

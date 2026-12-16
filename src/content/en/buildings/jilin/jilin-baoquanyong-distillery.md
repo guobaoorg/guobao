@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Baoquanyong Distillery represents Industrial Heritage heritage in Tonghua County, Tonghua City. Baoquanyong Distillery is associated with Industrial Heritage in Tonghua County. Baoquanyong Distillery joined the national list in 2013 near Tonghua City. Baoquanyong Distillery and Tonghua City heritage groups share Industrial Heritage links.
+Baoquanyong Distillery is a Qing landmark recorded in Tonghua City. Baoquanyong Distillery is associated with Industrial Heritage in Tonghua County. Baoquanyong Distillery joined the national list in 2013 near Tonghua City. Baoquanyong Distillery and Tonghua City heritage groups share Industrial Heritage links.
 
 ## History
 Baoquanyong Distillery has Qing origins in Tonghua City. Local records place Baoquanyong Distillery within Tonghua County history. Baoquanyong Distillery carries Industrial Heritage heritage in Tonghua County, Tonghua City.
 
 ## Architecture
-At 41.6775 N, 125.7533 E, Baoquanyong Distillery shows landmark form. Baoquanyong Distillery combines Industrial Heritage with Qing landmark work in Tonghua County. Records for Baoquanyong Distillery place it in Tonghua County, Tonghua City.
+Baoquanyong Distillery shows Qing landmark form in Tonghua County. Baoquanyong Distillery combines Industrial Heritage with Qing landmark work in Tonghua County. Records for Baoquanyong Distillery place it in Tonghua County, Tonghua City.
 
 ## Features
 Baoquanyong Distillery stands as a Qing landmark in Tonghua City. Baoquanyong Distillery brings Industrial Heritage heritage into Tonghua City focus.

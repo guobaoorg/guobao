@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Nanbao Ligaotu Ancient Cemetery is a Neolithic tomb in Zhalute Banner, Tongliao City, Inner Mongolia Autonomous Region. Nanbao Ligaotu Ancient Cemetery belongs to the Neolithic tomb group of Zhalute Banner. Nanbao Ligaotu Ancient Cemetery joined the national list in 2013 near Tongliao City. Records for Nanbao Ligaotu Ancient Cemetery place it in Zhalute Banner, Tongliao City.
+Nanbao Ligaotu Ancient Cemetery represents Tombs heritage in Zhalute Banner, Tongliao City. Nanbao Ligaotu Ancient Cemetery belongs to the Neolithic tomb group of Zhalute Banner. Nanbao Ligaotu Ancient Cemetery joined the national list in 2013 near Tongliao City. Records for Nanbao Ligaotu Ancient Cemetery place it in Zhalute Banner, Tongliao City.
 
 ## History
 Records in Tongliao City document Nanbao Ligaotu Ancient Cemetery and Zhalute Banner history. Nanbao Ligaotu Ancient Cemetery carries Tombs heritage in Zhalute Banner, Tongliao City.

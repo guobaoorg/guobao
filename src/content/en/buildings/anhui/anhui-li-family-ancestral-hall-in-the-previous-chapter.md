@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Li Family Ancestral Hall in the Previous Chapter represents Ancestral Hall heritage in Qingyang County, Chizhou City. Li Family Ancestral Hall in the Previous Chapter preserves Ancestral Hall features in Qingyang County. Li Family Ancestral Hall in the Previous Chapter joined the national list in 2013 near Chizhou City. Records for Li Family Ancestral Hall in the Previous Chapter place it in Qingyang County, Chizhou City.
+Li Family Ancestral Hall in the Previous Chapter is a Qing building recorded in Chizhou City. Li Family Ancestral Hall in the Previous Chapter preserves Ancestral Hall features in Qingyang County. Li Family Ancestral Hall in the Previous Chapter joined the national list in 2013 near Chizhou City. Records for Li Family Ancestral Hall in the Previous Chapter place it in Qingyang County, Chizhou City.
 
 ## History
 Li Family Ancestral Hall in the Previous Chapter reflects Qing life in Qingyang County. Li Family Ancestral Hall in the Previous Chapter reflects Qing building practice in Qingyang County.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-The Shirenzigou Site Group is a Han site in Barikun Kazakh Autonomous County, Hami Region, Xinjiang Uygur Autonomous Region. The Shirenzigou Site Group belongs to the Han site group of Barikun Kazakh Autonomous County. The Shirenzigou Site Group joined the national list in 2013 near Hami Region. Records for The Shirenzigou Site Group place it in Barikun Kazakh Autonomous County, Hami Region.
+The Shirenzigou Site Group represents Rock Painting heritage in Barikun Kazakh Autonomous County, Hami Region. The Shirenzigou Site Group belongs to the Han site group of Barikun Kazakh Autonomous County. The Shirenzigou Site Group joined the national list in 2013 near Hami Region. Records for The Shirenzigou Site Group place it in Barikun Kazakh Autonomous County, Hami Region.
 
 ## History
 The Shirenzigou Site Group reflects Han life in Barikun Kazakh Autonomous County. Local records place The Shirenzigou Site Group within Barikun Kazakh Autonomous County history.

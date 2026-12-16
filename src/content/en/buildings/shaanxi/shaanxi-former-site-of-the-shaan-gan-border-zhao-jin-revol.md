@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Shaan Gan Border Zhao Jin Revolutionary Base stands at 34.9099 N, 108.9757 E in Yaozhou District, Tongchuan City. Former Site of the Shaan Gan Border Zhao Jin Revolutionary Base preserves Revolutionary Site features in Yaozhou District. Former Site of the Shaan Gan Border Zhao Jin Revolutionary Base joined the national list in 2013 near Tongchuan City. Former Site of the Shaan Gan Border Zhao Jin Revolutionary Base carries Revolutionary Site heritage in Yaozhou District, Tongchuan City.
+Former Site of the Shaan Gan Border Zhao Jin Revolutionary Base belongs to the 1932 landmark group of Yaozhou District. Former Site of the Shaan Gan Border Zhao Jin Revolutionary Base preserves Revolutionary Site features in Yaozhou District. Former Site of the Shaan Gan Border Zhao Jin Revolutionary Base joined the national list in 2013 near Tongchuan City. Former Site of the Shaan Gan Border Zhao Jin Revolutionary Base carries Revolutionary Site heritage in Yaozhou District, Tongchuan City.
 
 ## History
 Former Site of the Shaan Gan Border Zhao Jin Revolutionary Base has 1932 origins in Tongchuan City.

@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Tashan Site stands at 29.4818 N, 121.8789 E in Xiangshan County, Ningbo City. Tashan Site lies in Zhejiang Province, within Ningbo City and Xiangshan County. Tashan Site joined the national list in 2013 near Ningbo City. Tashan Site is recorded as Neolithic site in Xiangshan County.
+Tashan Site belongs to the Neolithic site group of Xiangshan County. Tashan Site lies in Zhejiang Province, within Ningbo City and Xiangshan County. Tashan Site joined the national list in 2013 near Ningbo City. Tashan Site is recorded as Neolithic site in Xiangshan County.
 
 ## History
-Tashan Site in Xiangshan County spans the Neolithic era. Tashan Site shaped the Xiangshan County landscape across the Neolithic era. Tashan Site lies within Zhejiang Province at 29.4818 N, 121.8789 E.
+Tashan Site in Xiangshan County spans the Neolithic era. Tashan Site shaped the Xiangshan County landscape across the Neolithic era. Tashan Site belongs to the Neolithic site heritage of Zhejiang Province.
 
 ## Architecture
 Tashan Site retains Islands features near Xiangshan County. Details of Tashan Site show Islands work in Xiangshan County. Tashan Site reflects Neolithic building practice in Xiangshan County.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Confucius Family Temple in Juxi stands at 28.9335 N, 120.5291 E in Pan'an County, Jinhua City. Confucius Family Temple in Juxi preserves Ancestral Hall features in Pan'an County. Confucius Family Temple in Juxi joined the national list in 2006 near Jinhua City. Confucius Family Temple in Juxi is recorded as Qing building in Pan'an County.
+Confucius Family Temple in Juxi belongs to the Qing building group of Pan'an County. Confucius Family Temple in Juxi preserves Ancestral Hall features in Pan'an County. Confucius Family Temple in Juxi joined the national list in 2006 near Jinhua City. Confucius Family Temple in Juxi is recorded as Qing building in Pan'an County.
 
 ## History
 Archives in Jinhua City link Confucius Family Temple in Juxi to Pan'an County. Confucius Family Temple in Juxi and Jinhua City heritage groups share Ancestral Hall links.

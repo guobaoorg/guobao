@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Lei Yue Mun Barracks, Block 31 is a 1931-1932 fort in Dong District, Dong District, Hong Kong Special Administrative Region. Former Lei Yue Mun Barracks, Block 31 belongs to the 1931-1932 fort group of Dong District. Former Lei Yue Mun Barracks, Block 31 is protected under the national register listing from 2009 near Dong District. Former Lei Yue Mun Barracks, Block 31 and Dong District heritage groups share Brick and links.
+Former Lei Yue Mun Barracks, Block 31 represents Brick and heritage in Dong District, Dong District. Former Lei Yue Mun Barracks, Block 31 belongs to the 1931-1932 fort group of Dong District. Former Lei Yue Mun Barracks, Block 31 is protected under the national register listing from 2009 near Dong District. Former Lei Yue Mun Barracks, Block 31 and Dong District heritage groups share Brick and links.
 
 ## History
-Archives in Dong District link Former Lei Yue Mun Barracks, Block 31 to Dong District.
+Archives in Dong District link Former Lei Yue Mun Barracks, Block 31 to Dong District. Former Lei Yue Mun Barracks, Block 31 belongs to the 1931-1932 fort heritage of Hong Kong Special Administrative Region.
 
 ## Architecture
 Former Lei Yue Mun Barracks, Block 31 in Dong District shows fort form from the 1931-1932 era.

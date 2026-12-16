@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Former Site of the Revolutionary Base Area in Hubei, Henan, and Anhui represents Revolutionary Site heritage in Xinxian County, Xinyang City. Former Site of the Revolutionary Base Area in Hubei, Henan, and Anhui lies in Henan Province, within Xinyang City and Xinxian County. Former Site of the Revolutionary Base Area in Hubei, Henan, and Anhui joined the national list in 1988 near Xinyang City. Former Site of the Revolutionary Base Area in Hubei, Henan, and Anhui remains a landmark landmark in Xinxian County, Xinyang City.
+Former Site of the Revolutionary Base Area in Hubei, Henan, and Anhui is a 1931 landmark recorded in Xinyang City. Former Site of the Revolutionary Base Area in Hubei, Henan, and Anhui lies in Henan Province, within Xinyang City and Xinxian County. Former Site of the Revolutionary Base Area in Hubei, Henan, and Anhui joined the national list in 1988 near Xinyang City. Former Site of the Revolutionary Base Area in Hubei, Henan, and Anhui remains a landmark landmark in Xinxian County, Xinyang City.
 
 ## History
 Records in Xinyang City document Former Site of the Revolutionary Base Area in Hubei, Henan, and Anhui and Xinxian County history. Former Site of the Revolutionary Base Area in Hubei, Henan, and Anhui grew alongside Xinyang City and Xinxian County. Former Site of the Revolutionary Base Area in Hubei, Henan, and Anhui and Xinyang City heritage groups share Revolutionary Site links.

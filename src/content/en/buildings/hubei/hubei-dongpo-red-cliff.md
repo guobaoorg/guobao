@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dongpo Red Cliff is a Republic grotto in Huangzhou District, Huanggang City, Hubei Province. Dongpo Red Cliff lies in Hubei Province, within Huanggang City and Huangzhou District. Dongpo Red Cliff joined the national list in 2006 near Huanggang City. Dongpo Red Cliff lies within Hubei Province at 30.4547 N, 114.8619 E.
+Dongpo Red Cliff represents Stele Inscription heritage in Huangzhou District, Huanggang City. Dongpo Red Cliff lies in Hubei Province, within Huanggang City and Huangzhou District. Dongpo Red Cliff joined the national list in 2006 near Huanggang City. Dongpo Red Cliff belongs to the Republic grotto heritage of Hubei Province.
 
 ## History
 Dongpo Red Cliff has Republic origins in Huanggang City. Dongpo Red Cliff grew alongside Huanggang City and Huangzhou District. Dongpo Red Cliff reflects Republic building practice in Huangzhou District.

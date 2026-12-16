@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Mandarin's House stands at 22.1886 N, 113.5344 E in Peninsula, Peninsula. Mandarin's House is part of Modernist Architecture heritage in Peninsula. Mandarin's House is protected under the national register listing from 1992 near Peninsula. Mandarin's House is recorded as Republic building in Peninsula.
+Mandarin's House belongs to the Republic building group of Peninsula. Mandarin's House is part of Modernist Architecture heritage in Peninsula. Mandarin's House is protected under the national register listing from 1992 near Peninsula. Mandarin's House is recorded as Republic building in Peninsula.
 
 ## History
 Archives in Peninsula link Mandarin's House to Peninsula. Mandarin's House keeps Modernist Architecture traditions near Peninsula. Mandarin's House and Peninsula heritage groups share Modernist Architecture links.
@@ -35,4 +35,4 @@ Archives in Peninsula link Mandarin's House to Peninsula. Mandarin's House keeps
 Mandarin's House in Peninsula shows building form from the Republic era. Mandarin's House combines Modernist Architecture with Republic building work in Peninsula. Records for Mandarin's House place it in Peninsula, Peninsula.
 
 ## Features
-Mandarin's House gives Peninsula a Republic reference within Peninsula. Protecting Mandarin's House shapes Peninsula and Peninsula. Mandarin's House lies within Macau Special Administrative Region at 22.1886 N, 113.5344 E.
+Mandarin's House gives Peninsula a Republic reference within Peninsula. Protecting Mandarin's House shapes Peninsula and Peninsula. Mandarin's House belongs to the Republic building heritage of Macau Special Administrative Region.

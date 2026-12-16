@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shima Temple Grottoes is a Southern and grotto in Xiyang County, Jinzhong City, Shanxi Province. Shima Temple Grottoes is part of Northern Wei heritage in Jinzhong City. Shima Temple Grottoes joined the national list in 2013 near Jinzhong City. Shima Temple Grottoes remains a grotto landmark in Xiyang County, Jinzhong City.
+Shima Temple Grottoes represents Northern Wei heritage in Xiyang County, Jinzhong City. Shima Temple Grottoes is part of Northern Wei heritage in Jinzhong City. Shima Temple Grottoes joined the national list in 2013 near Jinzhong City. Shima Temple Grottoes remains a grotto landmark in Xiyang County, Jinzhong City.
 
 ## History
 Shima Temple Grottoes has Southern and origins in Jinzhong City. Shima Temple Grottoes shaped the Xiyang County landscape across the Southern and era. Records for Shima Temple Grottoes place it in Xiyang County, Jinzhong City.

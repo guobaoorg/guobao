@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Maidi Engraved Stone in Yuannian of Han Dynasty stands at 29.9909 N, 120.5786 E in Yuecheng District, Shaoxing City. Maidi Engraved Stone in Yuannian of Han Dynasty preserves Archaeology features in Yuecheng District. Maidi Engraved Stone in Yuannian of Han Dynasty joined the national list in 2019 near Shaoxing City. Maidi Engraved Stone in Yuannian of Han Dynasty reflects Eastern Han building practice in Yuecheng District.
+Maidi Engraved Stone in Yuannian of Han Dynasty belongs to the Eastern Han grotto group of Yuecheng District. Maidi Engraved Stone in Yuannian of Han Dynasty preserves Archaeology features in Yuecheng District. Maidi Engraved Stone in Yuannian of Han Dynasty joined the national list in 2019 near Shaoxing City. Maidi Engraved Stone in Yuannian of Han Dynasty reflects Eastern Han building practice in Yuecheng District.
 
 ## History
 Maidi Engraved Stone in Yuannian of Han Dynasty in Yuecheng District spans the Eastern Han era. Maidi Engraved Stone in Yuannian of Han Dynasty and Shaoxing City heritage groups share Archaeology links.

@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Fuhou Hall represents Celebrity Former heritage in Shuangfeng County, Loudi City. Fuhou Hall preserves Celebrity Former features in Shuangfeng County. Fuhou Hall joined the national list in 2006 near Loudi City. Fuhou Hall lies within Hunan Province at 27.4125 N, 112.4542 E.
+Fuhou Hall is a Qing landmark recorded in Loudi City. Fuhou Hall preserves Celebrity Former features in Shuangfeng County. Fuhou Hall joined the national list in 2006 near Loudi City. Fuhou Hall belongs to the Qing landmark heritage of Hunan Province.
 
 ## History
 Fuhou Hall in Shuangfeng County spans the Qing era. Fuhou Hall keeps Celebrity Former traditions near Loudi City. Fuhou Hall reflects Qing building practice in Shuangfeng County.
 
 ## Architecture
-At 27.4125 N, 112.4542 E, Fuhou Hall shows landmark form. Details of Fuhou Hall show Celebrity Former work in Shuangfeng County. Fuhou Hall carries Celebrity Former heritage in Shuangfeng County, Loudi City.
+Fuhou Hall shows Qing landmark form in Shuangfeng County. Details of Fuhou Hall show Celebrity Former work in Shuangfeng County. Fuhou Hall carries Celebrity Former heritage in Shuangfeng County, Loudi City.
 
 ## Features
 Fuhou Hall connects Celebrity Former practice with Shuangfeng County. Fuhou Hall connects Celebrity Former heritage with Loudi City and Shuangfeng County.

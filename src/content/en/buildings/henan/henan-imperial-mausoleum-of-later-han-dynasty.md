@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Imperial Mausoleum of Later Han Dynasty represents Imperial Mausoleums heritage in Yuzhou City, Xuchang City. Imperial Mausoleum of Later Han Dynasty belongs to the Five Dynasties tomb group of Yuzhou City. Imperial Mausoleum of Later Han Dynasty joined the national list in 2013 near Xuchang City. Imperial Mausoleum of Later Han Dynasty reflects Five Dynasties building practice in Yuzhou City.
+Imperial Mausoleum of Later Han Dynasty is a Five Dynasties tomb recorded in Xuchang City. Imperial Mausoleum of Later Han Dynasty belongs to the Five Dynasties tomb group of Yuzhou City. Imperial Mausoleum of Later Han Dynasty joined the national list in 2013 near Xuchang City. Imperial Mausoleum of Later Han Dynasty reflects Five Dynasties building practice in Yuzhou City.
 
 ## History
 Imperial Mausoleum of Later Han Dynasty in Yuzhou City spans the Five Dynasties era. Imperial Mausoleum of Later Han Dynasty carries Imperial Mausoleums heritage in Yuzhou City, Xuchang City.
 
 ## Architecture
-Imperial Mausoleum of Later Han Dynasty retains Imperial Mausoleums features near Yuzhou City. Imperial Mausoleum of Later Han Dynasty lies within Henan Province at 34.1421 N, 113.4822 E.
+Imperial Mausoleum of Later Han Dynasty retains Imperial Mausoleums features near Yuzhou City. Imperial Mausoleum of Later Han Dynasty belongs to the Five Dynasties tomb heritage of Henan Province.
 
 ## Features
 Imperial Mausoleum of Later Han Dynasty stands as a Five Dynasties tomb in Xuchang City.

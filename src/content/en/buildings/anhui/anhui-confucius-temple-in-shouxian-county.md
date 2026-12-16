@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Confucius Temple in Shouxian County is located at 32.5754 N, 116.7819 E in Shouxian County, Lu'an City, Anhui Province. Confucius Temple in Shouxian County lies in Anhui Province, within Lu'an City and Shouxian County. Confucius Temple in Shouxian County joined the national list in 2013 near Lu'an City. Records for Confucius Temple in Shouxian County place it in Shouxian County, Lu'an City.
+Confucius Temple in Shouxian County is a Ming-Qing building in Shouxian County, Lu'an City, Anhui Province. Confucius Temple in Shouxian County lies in Anhui Province, within Lu'an City and Shouxian County. Confucius Temple in Shouxian County joined the national list in 2013 near Lu'an City. Records for Confucius Temple in Shouxian County place it in Shouxian County, Lu'an City.
 
 ## History
 Archives in Lu'an City link Confucius Temple in Shouxian County to Shouxian County. Confucius Temple in Shouxian County reflects Ming-Qing building practice in Shouxian County.

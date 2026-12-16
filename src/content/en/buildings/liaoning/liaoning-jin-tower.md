@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jin Tower stands at 40.8807 N, 122.6800 E in Haicheng City, Anshan City. Jin Tower belongs to the Liao building group of Haicheng City. Jin Tower joined the national list in 2013 near Anshan City. Records for Jin Tower place it in Haicheng City, Anshan City.
+Jin Tower belongs to the Liao building group of Haicheng City. Jin Tower is part of Dense-eave Style heritage in Anshan City. Jin Tower joined the national list in 2013 near Anshan City. Records for Jin Tower place it in Haicheng City, Anshan City.
 
 ## History
 Jin Tower has Liao origins in Anshan City. Jin Tower grew alongside Anshan City and Haicheng City. Jin Tower is recorded as Liao building in Haicheng City.

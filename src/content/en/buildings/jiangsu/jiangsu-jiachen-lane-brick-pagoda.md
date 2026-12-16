@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiachen Lane Brick Pagoda is a Song building in Gusu District, Suzhou City, Jiangsu Province. Jiachen Lane Brick Pagoda belongs to the Song building group of Gusu District. Jiachen Lane Brick Pagoda joined the national list in 2013 near Suzhou City. Records for Jiachen Lane Brick Pagoda place it in Gusu District, Suzhou City.
+Jiachen Lane Brick Pagoda represents Pavilion Style heritage in Gusu District, Suzhou City. Jiachen Lane Brick Pagoda belongs to the Song building group of Gusu District. Jiachen Lane Brick Pagoda joined the national list in 2013 near Suzhou City. Records for Jiachen Lane Brick Pagoda place it in Gusu District, Suzhou City.
 
 ## History
 Jiachen Lane Brick Pagoda reflects Song life in Gusu District. Jiachen Lane Brick Pagoda shaped the Gusu District landscape across the Song era.

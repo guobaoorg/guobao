@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tangxia Fang Da Ancestral Hall is a Qing building in Yiwu City, Jinhua City, Zhejiang Province. Tangxia Fang Da Ancestral Hall lies in Zhejiang Province, within Jinhua City and Yiwu City. Tangxia Fang Da Ancestral Hall joined the national list in 2019 near Jinhua City. Tangxia Fang Da Ancestral Hall carries Ancestral Hall heritage in Yiwu City, Jinhua City.
+Tangxia Fang Da Ancestral Hall represents Ancestral Hall heritage in Yiwu City, Jinhua City. Tangxia Fang Da Ancestral Hall lies in Zhejiang Province, within Jinhua City and Yiwu City. Tangxia Fang Da Ancestral Hall joined the national list in 2019 near Jinhua City. Tangxia Fang Da Ancestral Hall carries Ancestral Hall heritage in Yiwu City, Jinhua City.
 
 ## History
 Archives in Jinhua City link Tangxia Fang Da Ancestral Hall to Yiwu City. Tangxia Fang Da Ancestral Hall remains a building landmark in Yiwu City, Jinhua City.

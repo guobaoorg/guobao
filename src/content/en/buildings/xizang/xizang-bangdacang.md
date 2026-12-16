@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Bangdacang stands at 29.6515 N, 91.1331 E in Chengguan District, Lhasa City. Bangdacang lies in Tibet Autonomous Region, within Lhasa City and Chengguan District. Bangdacang joined the national list in 2013 near Lhasa City. Bangdacang remains a building landmark in Chengguan District, Lhasa City.
+Bangdacang belongs to the Ming-Qing building group of Chengguan District. Bangdacang lies in Tibet Autonomous Region, within Lhasa City and Chengguan District. Bangdacang joined the national list in 2013 near Lhasa City. Bangdacang remains a building landmark in Chengguan District, Lhasa City.
 
 ## History
 Archives in Lhasa City link Bangdacang to Chengguan District. Bangdacang keeps Residence traditions near Lhasa City. Records for Bangdacang place it in Chengguan District, Lhasa City.
 
 ## Architecture
-Bangdacang preserves Residence details in Lhasa City. Bangdacang sits in Chengguan District with Residence features. Bangdacang lies within Tibet Autonomous Region at 29.6515 N, 91.1331 E.
+Bangdacang preserves Residence details in Lhasa City. Bangdacang sits in Chengguan District with Residence features. Bangdacang belongs to the Ming-Qing building heritage of Tibet Autonomous Region.
 
 ## Features
 Bangdacang stands as a Ming-Qing building in Lhasa City. Bangdacang brings Residence heritage into Lhasa City focus. Bangdacang carries Residence heritage in Chengguan District, Lhasa City.

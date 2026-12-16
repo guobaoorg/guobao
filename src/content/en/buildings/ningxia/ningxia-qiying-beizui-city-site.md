@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Qiying Beizui City Site is a Song-Ming site in Haiyuan County, Zhongwei City, Ningxia Hui Autonomous Region. Qiying Beizui City Site preserves Military Site features in Haiyuan County. Qiying Beizui City Site joined the national list in 2013 near Zhongwei City. Qiying Beizui City Site is recorded as Song-Ming site in Haiyuan County.
+Qiying Beizui City Site represents Military Site heritage in Haiyuan County, Zhongwei City. Qiying Beizui City Site preserves Military Site features in Haiyuan County. Qiying Beizui City Site joined the national list in 2013 near Zhongwei City. Qiying Beizui City Site is recorded as Song-Ming site in Haiyuan County.
 
 ## History
 Qiying Beizui City Site has Song-Ming origins in Zhongwei City. Qiying Beizui City Site shaped the Haiyuan County landscape across the Song-Ming era.
 
 ## Architecture
-At 36.5055 N, 106.1515 E, Qiying Beizui City Site shows site form. Details of Qiying Beizui City Site show Military Site work in Haiyuan County.
+Qiying Beizui City Site shows Song-Ming site form in Haiyuan County. Details of Qiying Beizui City Site show Military Site work in Haiyuan County.
 
 ## Features
 Qiying Beizui City Site connects Military Site practice with Haiyuan County. Study of Qiying Beizui City Site links Military Site with Haiyuan County history.

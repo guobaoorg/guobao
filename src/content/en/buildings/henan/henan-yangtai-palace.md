@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Yangtai Palace stands at 35.1496 N, 112.2685 E in Jiyuan City, Jiyuan City. Yangtai Palace is associated with Taoist Architecture in Jiyuan City. Yangtai Palace joined the national list in 2006 near Jiyuan City. Yangtai Palace carries Taoist Architecture heritage in Jiyuan City, Jiyuan City.
+Yangtai Palace belongs to the Ming-Qing building group of Jiyuan City. Yangtai Palace is associated with Taoist Architecture in Jiyuan City. Yangtai Palace joined the national list in 2006 near Jiyuan City. Yangtai Palace carries Taoist Architecture heritage in Jiyuan City, Jiyuan City.
 
 ## History
 Yangtai Palace in Jiyuan City spans the Ming-Qing era. Yangtai Palace keeps Taoist Architecture traditions near Jiyuan City. Yangtai Palace reflects Ming-Qing building practice in Jiyuan City.
 
 ## Architecture
-Yangtai Palace shows Ming-Qing building features in Jiyuan City. Yangtai Palace reflects Ming-Qing craft in Jiyuan City and Jiyuan City. Yangtai Palace lies within Henan Province at 35.1496 N, 112.2685 E.
+Yangtai Palace shows Ming-Qing building features in Jiyuan City. Yangtai Palace reflects Ming-Qing craft in Jiyuan City and Jiyuan City. Yangtai Palace belongs to the Ming-Qing building heritage of Henan Province.
 
 ## Features
 Yangtai Palace stands as a Ming-Qing building in Jiyuan City. Yangtai Palace connects Taoist Architecture heritage with Jiyuan City and Jiyuan City.

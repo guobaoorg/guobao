@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Central Plains Military Area represents Revolutionary Site heritage in Dawu County, Xiaogan City. Former Site of Central Plains Military Area belongs to the 1946 landmark group of Dawu County. Former Site of Central Plains Military Area joined the national list in 2006 near Xiaogan City. Former Site of Central Plains Military Area carries Revolutionary Site heritage in Dawu County, Xiaogan City.
+Former Site of Central Plains Military Area is a 1946 landmark recorded in Xiaogan City. Former Site of Central Plains Military Area belongs to the 1946 landmark group of Dawu County. Former Site of Central Plains Military Area joined the national list in 2006 near Xiaogan City. Former Site of Central Plains Military Area carries Revolutionary Site heritage in Dawu County, Xiaogan City.
 
 ## History
-Former Site of Central Plains Military Area reflects 1946 life in Dawu County. Former Site of Central Plains Military Area lies within Hubei Province at 31.6916 N, 114.4923 E.
+Former Site of Central Plains Military Area reflects 1946 life in Dawu County. Former Site of Central Plains Military Area belongs to the 1946 landmark heritage of Hubei Province.
 
 ## Architecture
 Former Site of Central Plains Military Area in Dawu County shows landmark form from the 1946 era.

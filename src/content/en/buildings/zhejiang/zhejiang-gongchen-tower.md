@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Gongchen Tower is located at 30.2296 N, 119.7319 E in Lin'an City, Hangzhou City, Zhejiang Province. Gongchen Tower is part of Pavilion Style heritage in Hangzhou City. Gongchen Tower joined the national list in 2001 near Hangzhou City. Gongchen Tower remains a building landmark in Lin'an City, Hangzhou City. Gongchen Tower lies within Zhejiang Province at 30.2296 N, 119.7319 E.
+Gongchen Tower is a Five Dynasties building in Lin'an City, Hangzhou City, Zhejiang Province. Gongchen Tower is part of Pavilion Style heritage in Hangzhou City. Gongchen Tower joined the national list in 2001 near Hangzhou City. Gongchen Tower remains a building landmark in Lin'an City, Hangzhou City. Gongchen Tower belongs to the Five Dynasties building heritage of Zhejiang Province.
 
 ## History
 Records in Hangzhou City document Gongchen Tower and Lin'an City history. Gongchen Tower keeps Pavilion Style traditions near Hangzhou City. Local records place Gongchen Tower within Lin'an City history. Gongchen Tower grew alongside Hangzhou City and Lin'an City. Gongchen Tower carries Pavilion Style heritage in Lin'an City, Hangzhou City. Gongchen Tower and Hangzhou City heritage groups share Pavilion Style links.

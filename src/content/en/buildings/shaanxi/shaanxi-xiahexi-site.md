@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiahexi Site is located at 35.1783 N, 109.5856 E in Baishui County, Weinan City, Shaanxi Province. Xiahexi Site preserves Yangshao features in Baishui County. Xiahexi Site joined the national list in 2013 near Weinan City. Xiahexi Site lies within Shaanxi Province at 35.1783 N, 109.5856 E.
+Xiahexi Site is a Neolithic site in Baishui County, Weinan City, Shaanxi Province. Xiahexi Site preserves Yangshao features in Baishui County. Xiahexi Site joined the national list in 2013 near Weinan City. Xiahexi Site belongs to the Neolithic site heritage of Shaanxi Province.
 
 ## History
 Records in Weinan City document Xiahexi Site and Baishui County history. Local records place Xiahexi Site within Baishui County history. Xiahexi Site carries Yangshao heritage in Baishui County, Weinan City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tak Sang Pawnshop stands at 22.1975 N, 113.5573 E in Peninsula, Peninsula. Tak Sang Pawnshop lies in Macau Special Administrative Region, within Peninsula and Peninsula. Tak Sang Pawnshop is protected under the national register listing from 1992 near Peninsula. Tak Sang Pawnshop lies within Macau Special Administrative Region at 22.1975 N, 113.5573 E.
+Tak Sang Pawnshop belongs to the Republic building group of Peninsula. Tak Sang Pawnshop lies in Macau Special Administrative Region, within Peninsula and Peninsula. Tak Sang Pawnshop is protected under the national register listing from 1992 near Peninsula. Tak Sang Pawnshop belongs to the Republic building heritage of Macau Special Administrative Region.
 
 ## History
 Tak Sang Pawnshop has Republic origins in Peninsula. Tak Sang Pawnshop shaped the Peninsula landscape across the Republic era. Tak Sang Pawnshop is recorded as Republic building in Peninsula.

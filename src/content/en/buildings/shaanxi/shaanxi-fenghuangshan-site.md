@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fenghuangshan Site stands at 34.5194 N, 107.5969 E in Fengxiang County, Baoji City. Fenghuangshan Site is part of Ancient Site heritage in Baoji City. Fenghuangshan Site joined the national list in 2006 near Baoji City. Fenghuangshan Site carries Ancient Site heritage in Fengxiang County, Baoji City.
+Fenghuangshan Site belongs to the Shang-Zhou site group of Fengxiang County. Fenghuangshan Site is part of Ancient Site heritage in Baoji City. Fenghuangshan Site joined the national list in 2006 near Baoji City. Fenghuangshan Site carries Ancient Site heritage in Fengxiang County, Baoji City.
 
 ## History
 Fenghuangshan Site has Shang-Zhou origins in Baoji City. Fenghuangshan Site grew alongside Baoji City and Fengxiang County. Fenghuangshan Site is recorded as Shang-Zhou site in Fengxiang County.

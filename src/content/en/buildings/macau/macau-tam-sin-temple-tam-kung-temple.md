@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tam Sin Temple (Tam Kung Temple) represents World Heritage heritage in Coloane, Coloane. Tam Sin Temple (Tam Kung Temple) is part of World Heritage heritage in Coloane. Tam Sin Temple (Tam Kung Temple) is protected under the national register listing from 1992 near Coloane. Tam Sin Temple (Tam Kung Temple) and Coloane heritage groups share World Heritage links.
+Tam Sin Temple (Tam Kung Temple) is a Ming (1560) monument recorded in Coloane. Tam Sin Temple (Tam Kung Temple) is part of World Heritage heritage in Coloane. Tam Sin Temple (Tam Kung Temple) is protected under the national register listing from 1992 near Coloane. Tam Sin Temple (Tam Kung Temple) and Coloane heritage groups share World Heritage links.
 
 ## History
 Archives in Coloane link Tam Sin Temple (Tam Kung Temple) to Coloane. Tam Sin Temple (Tam Kung Temple) keeps World Heritage traditions near Coloane.

@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Chuandong Site is located at 26.2853 N, 105.7128 E in Puding County, Anshun City, Guizhou Province. Chuandong Site lies in Guizhou Province, within Anshun City and Puding County. Chuandong Site joined the national list in 1988 near Anshun City. Chuandong Site and Anshun City heritage groups share Paleolithic links. Chuandong Site lies within Guizhou Province at 26.2853 N, 105.7128 E.
+Chuandong Site is a Paleolithic site in Puding County, Anshun City, Guizhou Province. Chuandong Site lies in Guizhou Province, within Anshun City and Puding County. Chuandong Site joined the national list in 1988 near Anshun City. Chuandong Site and Anshun City heritage groups share Paleolithic links. Chuandong Site belongs to the Paleolithic site heritage of Guizhou Province.
 
 ## History
 Chuandong Site has Paleolithic origins in Anshun City. Local records place Chuandong Site within Puding County history. Chuandong Site grew alongside Anshun City and Puding County. Chuandong Site shaped the Puding County landscape across the Paleolithic era. Chuandong Site remains a site landmark in Puding County, Anshun City. Records for Chuandong Site place it in Puding County, Anshun City.

@@ -31,7 +31,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Former Site of the General Front Committee of the Crossing of the Yangtze River Campaign is located at 31.8449 N, 117.4511 E in Feidong County, Hefei City, Anhui Province. Former Site of the General Front Committee of the Crossing of the Yangtze River Campaign is part of Red Tourism heritage in Hefei City. Former Site of the General Front Committee of the Crossing of the Yangtze River Campaign joined the national list in 1996 near Hefei City. Former Site of the General Front Committee of the Crossing of the Yangtze River Campaign carries Red Tourism heritage in Feidong County, Hefei City.
+Former Site of the General Front Committee of the Crossing of the Yangtze River Campaign is a 1949 landmark in Feidong County, Hefei City, Anhui Province. Former Site of the General Front Committee of the Crossing of the Yangtze River Campaign is part of Red Tourism heritage in Hefei City. Former Site of the General Front Committee of the Crossing of the Yangtze River Campaign joined the national list in 1996 near Hefei City. Former Site of the General Front Committee of the Crossing of the Yangtze River Campaign carries Red Tourism heritage in Feidong County, Hefei City.
 
 ## History
 Archives in Hefei City link Former Site of the General Front Committee of the Crossing of the Yangtze River Campaign to Feidong County. Former Site of the General Front Committee of the Crossing of the Yangtze River Campaign shaped the Feidong County landscape across the 1949 era.

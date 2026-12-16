@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dabei Guanyin Pagoda and Inscription of Xiangshan Temple stands at 33.8176 N, 113.1871 E in Xinhua District, Pingdingshan City. Dabei Guanyin Pagoda and Inscription of Xiangshan Temple preserves Pavilion Style features in Xinhua District. Dabei Guanyin Pagoda and Inscription of Xiangshan Temple joined the national list in 2013 near Pingdingshan City. Dabei Guanyin Pagoda and Inscription of Xiangshan Temple and Pingdingshan City heritage groups share Pavilion Style links.
+Dabei Guanyin Pagoda and Inscription of Xiangshan Temple belongs to the Song-Qing building group of Xinhua District. Dabei Guanyin Pagoda and Inscription of Xiangshan Temple preserves Pavilion Style features in Xinhua District. Dabei Guanyin Pagoda and Inscription of Xiangshan Temple joined the national list in 2013 near Pingdingshan City. Dabei Guanyin Pagoda and Inscription of Xiangshan Temple and Pingdingshan City heritage groups share Pavilion Style links.
 
 ## History
 Dabei Guanyin Pagoda and Inscription of Xiangshan Temple has Song-Qing origins in Pingdingshan City. Records for Dabei Guanyin Pagoda and Inscription of Xiangshan Temple place it in Xinhua District, Pingdingshan City.

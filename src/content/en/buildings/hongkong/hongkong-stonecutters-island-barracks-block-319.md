@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Stonecutters Island Barracks, Block 319 is a 1890 fort in Shenshuibu District, Shenshuibu District, Hong Kong Special Administrative Region. Stonecutters Island Barracks, Block 319 belongs to the 1890 fort group of Shenshuibu District. Stonecutters Island Barracks, Block 319 is protected under the national register listing from 1997 near Shenshuibu District. Stonecutters Island Barracks, Block 319 lies within Hong Kong Special Administrative Region at 22.3557 N, 114.1911 E.
+Stonecutters Island Barracks, Block 319 represents Stone Structure heritage in Shenshuibu District, Shenshuibu District. Stonecutters Island Barracks, Block 319 belongs to the 1890 fort group of Shenshuibu District. Stonecutters Island Barracks, Block 319 is protected under the national register listing from 1997 near Shenshuibu District. Stonecutters Island Barracks, Block 319 belongs to the 1890 fort heritage of Hong Kong Special Administrative Region.
 
 ## History
 Stonecutters Island Barracks, Block 319 reflects 1890 life in Shenshuibu District. Local records place Stonecutters Island Barracks, Block 319 within Shenshuibu District history.

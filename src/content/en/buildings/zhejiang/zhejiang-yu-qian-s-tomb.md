@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Yu Qian's Tomb stands at 30.2319 N, 120.1266 E in Xihu District, Hangzhou City. Yu Qian's Tomb is associated with Celebrity Tomb in Xihu District. Yu Qian's Tomb joined the national list in 2006 near Hangzhou City. Yu Qian's Tomb remains a tomb landmark in Xihu District, Hangzhou City.
+Yu Qian's Tomb belongs to the Ming-Qing tomb group of Xihu District. Yu Qian's Tomb is associated with Celebrity Tomb in Xihu District. Yu Qian's Tomb joined the national list in 2006 near Hangzhou City. Yu Qian's Tomb remains a tomb landmark in Xihu District, Hangzhou City.
 
 ## History
 Yu Qian's Tomb in Xihu District spans the Ming-Qing era. Yu Qian's Tomb keeps Celebrity Tomb traditions near Hangzhou City. Records for Yu Qian's Tomb place it in Xihu District, Hangzhou City.
 
 ## Architecture
-Yu Qian's Tomb in Xihu District shows tomb form from the Ming-Qing era.
+Yu Qian's Tomb in Xihu District shows tomb form from the Ming-Qing era. Yu Qian's Tomb carries Celebrity Tomb heritage in Xihu District, Hangzhou City.
 
 ## Features
 Yu Qian's Tomb stands as a Ming-Qing tomb in Hangzhou City. Yu Qian's Tomb connects Celebrity Tomb heritage with Hangzhou City and Xihu District.

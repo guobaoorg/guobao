@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shunshanji Site represents Neolithic heritage in Sihong County, Suqian City. Shunshanji Site is associated with Neolithic in Sihong County. Shunshanji Site joined the national list in 2019 near Suqian City. Records for Shunshanji Site place it in Sihong County, Suqian City.
+Shunshanji Site is a Neolithic site recorded in Suqian City. Shunshanji Site is associated with Neolithic in Sihong County. Shunshanji Site joined the national list in 2019 near Suqian City. Records for Shunshanji Site place it in Sihong County, Suqian City.
 
 ## History
 Shunshanji Site reflects Neolithic life in Sihong County. Local records place Shunshanji Site within Sihong County history. Shunshanji Site reflects Neolithic building practice in Sihong County.

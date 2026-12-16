@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wenquan Cliff Carvings Group stands at 24.9591 N, 102.4524 E in Anning City, Kunming City. Wenquan Cliff Carvings Group is part of Cliff Inscriptions heritage in Kunming City. Wenquan Cliff Carvings Group joined the national list in 2019 near Kunming City. Wenquan Cliff Carvings Group lies within Yunnan Province at 24.9591 N, 102.4524 E.
+Wenquan Cliff Carvings Group belongs to the Republic grotto group of Anning City. Wenquan Cliff Carvings Group is part of Cliff Inscriptions heritage in Kunming City. Wenquan Cliff Carvings Group joined the national list in 2019 near Kunming City. Wenquan Cliff Carvings Group belongs to the Republic grotto heritage of Yunnan Province.
 
 ## History
 Archives in Kunming City link Wenquan Cliff Carvings Group to Anning City. Wenquan Cliff Carvings Group shaped the Anning City landscape across the Republic era. Records for Wenquan Cliff Carvings Group place it in Anning City, Kunming City.

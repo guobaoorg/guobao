@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dajitou Site stands at 29.4754 N, 113.2665 E in Yunxi District, Yueyang City. Dajitou Site belongs to the Qing site group of Yunxi District. Dajitou Site joined the national list in 2013 near Yueyang City. Dajitou Site is recorded as Qing site in Yunxi District.
+Dajitou Site belongs to the Qing site group of Yunxi District. Dajitou Site is part of Water Conservancy heritage in Yueyang City. Dajitou Site joined the national list in 2013 near Yueyang City. Dajitou Site is recorded as Qing site in Yunxi District.
 
 ## History
 Dajitou Site in Yunxi District spans the Qing era. Dajitou Site keeps Water Conservancy traditions near Yueyang City. Dajitou Site and Yueyang City heritage groups share Water Conservancy links.

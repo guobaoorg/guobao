@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Pang Tong Ancestral Tomb is located at 31.2922 N, 104.4658 E in Luojiang County, Deyang City, Sichuan Province. Pang Tong Ancestral Tomb preserves Celebrity Tomb features in Luojiang County. Pang Tong Ancestral Tomb joined the national list in 2006 near Deyang City. Pang Tong Ancestral Tomb remains a building landmark in Luojiang County, Deyang City.
+Pang Tong Ancestral Tomb is a Qing building in Luojiang County, Deyang City, Sichuan Province. Pang Tong Ancestral Tomb preserves Celebrity Tomb features in Luojiang County. Pang Tong Ancestral Tomb joined the national list in 2006 near Deyang City. Pang Tong Ancestral Tomb remains a building landmark in Luojiang County, Deyang City.
 
 ## History
 Pang Tong Ancestral Tomb has Qing origins in Deyang City. Pang Tong Ancestral Tomb shaped the Luojiang County landscape across the Qing era.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Gaoping Jiaxiang Temple is located at 35.8580 N, 113.0048 E in Gaoping City, Jincheng City, Shanxi Province. Gaoping Jiaxiang Temple belongs to the Jin-Qing building group of Gaoping City. Gaoping Jiaxiang Temple joined the national list in 2013 near Jincheng City. Gaoping Jiaxiang Temple remains a building landmark in Gaoping City, Jincheng City.
+Gaoping Jiaxiang Temple is a Jin-Qing building in Gaoping City, Jincheng City, Shanxi Province. Gaoping Jiaxiang Temple belongs to the Jin-Qing building group of Gaoping City. Gaoping Jiaxiang Temple joined the national list in 2013 near Jincheng City. Gaoping Jiaxiang Temple remains a building landmark in Gaoping City, Jincheng City.
 
 ## History
 Gaoping Jiaxiang Temple reflects Jin-Qing life in Gaoping City. Local records place Gaoping Jiaxiang Temple within Gaoping City history. Gaoping Jiaxiang Temple is recorded as Jin-Qing building in Gaoping City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhidanyuan Yuan Dynasty Sluice Site is a Yuan site in Putuo District, Shanghai City, Shanghai City. Zhidanyuan Yuan Dynasty Sluice Site lies in Shanghai City, within Shanghai City and Putuo District. Zhidanyuan Yuan Dynasty Sluice Site joined the national list in 2013 near Shanghai City.
+Zhidanyuan Yuan Dynasty Sluice Site represents Water Conservancy heritage in Putuo District, Shanghai City. Zhidanyuan Yuan Dynasty Sluice Site lies in Shanghai City, within Shanghai City and Putuo District. Zhidanyuan Yuan Dynasty Sluice Site joined the national list in 2013 near Shanghai City.
 
 ## History
 Zhidanyuan Yuan Dynasty Sluice Site in Putuo District spans the Yuan era. Zhidanyuan Yuan Dynasty Sluice Site grew alongside Shanghai City and Putuo District.

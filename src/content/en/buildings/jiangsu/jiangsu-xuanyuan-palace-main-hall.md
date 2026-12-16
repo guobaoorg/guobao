@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xuanyuan Palace Main Hall represents Gable and heritage in Wuzhong District, Suzhou City. Xuanyuan Palace Main Hall is associated with Gable and in Wuzhong District. Xuanyuan Palace Main Hall joined the national list in 2006 near Suzhou City. Records for Xuanyuan Palace Main Hall place it in Wuzhong District, Suzhou City.
+Xuanyuan Palace Main Hall is a Yuan building recorded in Suzhou City. Xuanyuan Palace Main Hall is associated with Gable and in Wuzhong District. Xuanyuan Palace Main Hall joined the national list in 2006 near Suzhou City. Records for Xuanyuan Palace Main Hall place it in Wuzhong District, Suzhou City.
 
 ## History
 Records in Suzhou City document Xuanyuan Palace Main Hall and Wuzhong District history. Xuanyuan Palace Main Hall is recorded as Yuan building in Wuzhong District.

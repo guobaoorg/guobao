@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Beishe Sanjiao Temple stands at 36.2551 N, 113.2998 E in Pingshun County, Changzhi City. Beishe Sanjiao Temple preserves Taoist Architecture features in Pingshun County. Beishe Sanjiao Temple joined the national list in 2013 near Changzhi City. Beishe Sanjiao Temple lies within Shanxi Province at 36.2551 N, 113.2998 E.
+Beishe Sanjiao Temple belongs to the Yuan and building group of Pingshun County. Beishe Sanjiao Temple preserves Taoist Architecture features in Pingshun County. Beishe Sanjiao Temple joined the national list in 2013 near Changzhi City. Beishe Sanjiao Temple belongs to the Yuan and building heritage of Shanxi Province.
 
 ## History
 Archives in Changzhi City link Beishe Sanjiao Temple to Pingshun County. Beishe Sanjiao Temple keeps Taoist Architecture traditions near Changzhi City. Records for Beishe Sanjiao Temple place it in Pingshun County, Changzhi City.

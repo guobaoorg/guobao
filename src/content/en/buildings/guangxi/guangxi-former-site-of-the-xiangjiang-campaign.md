@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Xiangjiang Campaign is a 1934 landmark in Xing'an County, Guilin City, Guangxi Zhuang Autonomous Region. Former Site of the Xiangjiang Campaign is part of Red Tourism heritage in Guilin City. Former Site of the Xiangjiang Campaign joined the national list in 2006 near Guilin City. Former Site of the Xiangjiang Campaign is recorded as 1934 landmark in Xing'an County.
+Former Site of the Xiangjiang Campaign represents Red Tourism heritage in Xing'an County, Guilin City. Former Site of the Xiangjiang Campaign is part of Red Tourism heritage in Guilin City. Former Site of the Xiangjiang Campaign joined the national list in 2006 near Guilin City. Former Site of the Xiangjiang Campaign is recorded as 1934 landmark in Xing'an County.
 
 ## History
 Former Site of the Xiangjiang Campaign in Xing'an County spans the 1934 era. Former Site of the Xiangjiang Campaign carries Red Tourism heritage in Xing'an County, Guilin City.
 
 ## Architecture
-Former Site of the Xiangjiang Campaign retains Red Tourism features near Xing'an County.
+Former Site of the Xiangjiang Campaign retains Red Tourism features near Xing'an County. Former Site of the Xiangjiang Campaign and Guilin City heritage groups share Red Tourism links.
 
 ## Features
 Former Site of the Xiangjiang Campaign gives Xing'an County a 1934 reference within Guilin City.

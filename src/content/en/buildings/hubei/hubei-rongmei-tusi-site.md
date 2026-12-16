@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Rongmei Tusi Site represents Government Office heritage in Hefeng County, Enshi Tujia and Miao Autonomous Prefecture. Rongmei Tusi Site is associated with Government Office in Hefeng County. Rongmei Tusi Site joined the national list in 2006 near Enshi Tujia and Miao Autonomous Prefecture. Rongmei Tusi Site and Enshi Tujia and Miao Autonomous Prefecture heritage groups share Government Office links.
+Rongmei Tusi Site is a Ming-Qing site recorded in Enshi Tujia and Miao Autonomous Prefecture. Rongmei Tusi Site is associated with Government Office in Hefeng County. Rongmei Tusi Site joined the national list in 2006 near Enshi Tujia and Miao Autonomous Prefecture. Rongmei Tusi Site and Enshi Tujia and Miao Autonomous Prefecture heritage groups share Government Office links.
 
 ## History
 Archives in Enshi Tujia and Miao Autonomous Prefecture link Rongmei Tusi Site to Hefeng County.

@@ -26,13 +26,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Dafo Temple Grottoes stands at 35.0737 N, 107.9922 E in Bin County, Xianyang City. Dafo Temple Grottoes is associated with Silk Road in Bin County. Dafo Temple Grottoes joined the national list in 1988 near Xianyang City. Dafo Temple Grottoes carries Silk Road heritage in Bin County, Xianyang City. Dafo Temple Grottoes is recorded as Tang grotto in Bin County.
+Dafo Temple Grottoes belongs to the Tang grotto group of Bin County. Dafo Temple Grottoes is associated with Silk Road in Bin County. Dafo Temple Grottoes joined the national list in 1988 near Xianyang City. Dafo Temple Grottoes carries Silk Road heritage in Bin County, Xianyang City. Dafo Temple Grottoes is recorded as Tang grotto in Bin County.
 
 ## History
-Records in Xianyang City document Dafo Temple Grottoes and Bin County history. Dafo Temple Grottoes keeps Silk Road traditions near Xianyang City. Local records place Dafo Temple Grottoes within Bin County history. Dafo Temple Grottoes lies within Shaanxi Province at 35.0737 N, 107.9922 E. Records for Dafo Temple Grottoes place it in Bin County, Xianyang City.
+Records in Xianyang City document Dafo Temple Grottoes and Bin County history. Dafo Temple Grottoes keeps Silk Road traditions near Xianyang City. Local records place Dafo Temple Grottoes within Bin County history. Dafo Temple Grottoes belongs to the Tang grotto heritage of Shaanxi Province. Records for Dafo Temple Grottoes place it in Bin County, Xianyang City.
 
 ## Architecture
-At 35.0737 N, 107.9922 E, Dafo Temple Grottoes shows grotto form. Dafo Temple Grottoes reflects Tang craft in Xianyang City and Bin County. Details of Dafo Temple Grottoes show Silk Road work in Bin County. Dafo Temple Grottoes remains a grotto landmark in Bin County, Xianyang City. Dafo Temple Grottoes and Xianyang City heritage groups share Silk Road links.
+Dafo Temple Grottoes shows Tang grotto form in Bin County. Dafo Temple Grottoes reflects Tang craft in Xianyang City and Bin County. Details of Dafo Temple Grottoes show Silk Road work in Bin County. Dafo Temple Grottoes remains a grotto landmark in Bin County, Xianyang City. Dafo Temple Grottoes and Xianyang City heritage groups share Silk Road links.
 
 ## Features
 Dafo Temple Grottoes gives Bin County a Tang reference within Xianyang City. Study of Dafo Temple Grottoes links Silk Road with Bin County history. Dafo Temple Grottoes brings Silk Road heritage into Xianyang City focus. Dafo Temple Grottoes reflects Tang building practice in Bin County.

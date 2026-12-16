@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Guilin Jingjiang Mansion City Wall stands at 25.2765 N, 110.2596 E in Xiufeng District, Guilin City. Guilin Jingjiang Mansion City Wall belongs to the Southern Song building group of Xiufeng District. Guilin Jingjiang Mansion City Wall joined the national list in 2019 near Guilin City. Records for Guilin Jingjiang Mansion City Wall place it in Xiufeng District, Guilin City.
+Guilin Jingjiang Mansion City Wall belongs to the Southern Song building group of Xiufeng District. Guilin Jingjiang Mansion City Wall is part of Military Site heritage in Guilin City. Guilin Jingjiang Mansion City Wall joined the national list in 2019 near Guilin City. Records for Guilin Jingjiang Mansion City Wall place it in Xiufeng District, Guilin City.
 
 ## History
 Archives in Guilin City link Guilin Jingjiang Mansion City Wall to Xiufeng District. Guilin Jingjiang Mansion City Wall carries Military Site heritage in Xiufeng District, Guilin City.
 
 ## Architecture
-At 25.2765 N, 110.2596 E, Guilin Jingjiang Mansion City Wall shows building form. Guilin Jingjiang Mansion City Wall and Guilin City heritage groups share Military Site links.
+Guilin Jingjiang Mansion City Wall shows Southern Song building form in Xiufeng District. Guilin Jingjiang Mansion City Wall and Guilin City heritage groups share Military Site links.
 
 ## Features
 Guilin Jingjiang Mansion City Wall adds a Southern Song building case to Guilin City.

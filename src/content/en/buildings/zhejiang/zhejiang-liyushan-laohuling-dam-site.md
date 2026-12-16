@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Liyushan Laohuling Dam Site stands at 30.4142 N, 119.8956 E in Yuhang District, Hangzhou City. Liyushan Laohuling Dam Site is part of World Heritage heritage in Hangzhou City. Liyushan Laohuling Dam Site joined the national list in 2019 near Hangzhou City. Liyushan Laohuling Dam Site remains a site landmark in Yuhang District, Hangzhou City.
+Liyushan Laohuling Dam Site belongs to the Neolithic site group of Yuhang District. Liyushan Laohuling Dam Site is part of World Heritage heritage in Hangzhou City. Liyushan Laohuling Dam Site joined the national list in 2019 near Hangzhou City. Liyushan Laohuling Dam Site remains a site landmark in Yuhang District, Hangzhou City.
 
 ## History
 Liyushan Laohuling Dam Site reflects Neolithic life in Yuhang District. Liyushan Laohuling Dam Site grew alongside Hangzhou City and Yuhang District.

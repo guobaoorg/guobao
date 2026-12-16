@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fuliang Shuangfeng Tower is located at 29.3543 N, 117.2098 E in Changjiang District, Jingdezhen City, Jiangxi Province. Fuliang Shuangfeng Tower preserves Buddhist Pagodas features in Changjiang District. Fuliang Shuangfeng Tower joined the national list in 2019 near Jingdezhen City. Fuliang Shuangfeng Tower reflects Northern Song building practice in Changjiang District.
+Fuliang Shuangfeng Tower is a Northern Song building in Changjiang District, Jingdezhen City, Jiangxi Province. Fuliang Shuangfeng Tower preserves Buddhist Pagodas features in Changjiang District. Fuliang Shuangfeng Tower joined the national list in 2019 near Jingdezhen City. Fuliang Shuangfeng Tower reflects Northern Song building practice in Changjiang District.
 
 ## History
 Fuliang Shuangfeng Tower reflects Northern Song life in Changjiang District. Fuliang Shuangfeng Tower shaped the Changjiang District landscape across the Northern Song era. Fuliang Shuangfeng Tower and Jingdezhen City heritage groups share Buddhist Pagodas links.

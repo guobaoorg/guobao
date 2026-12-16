@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Mazhuang Huayan Temple is located at 35.5960 N, 110.5095 E in Hancheng City, Weinan City, Shaanxi Province. Mazhuang Huayan Temple belongs to the Republic building group of Hancheng City. Mazhuang Huayan Temple joined the national list in 2019 near Weinan City. Mazhuang Huayan Temple carries Chinese Buddhism heritage in Hancheng City, Weinan City.
+Mazhuang Huayan Temple is a Republic building in Hancheng City, Weinan City, Shaanxi Province. Mazhuang Huayan Temple belongs to the Republic building group of Hancheng City. Mazhuang Huayan Temple joined the national list in 2019 near Weinan City. Mazhuang Huayan Temple carries Chinese Buddhism heritage in Hancheng City, Weinan City.
 
 ## History
 Mazhuang Huayan Temple reflects Republic life in Hancheng City. Local records place Mazhuang Huayan Temple within Hancheng City history. Mazhuang Huayan Temple reflects Republic building practice in Hancheng City.

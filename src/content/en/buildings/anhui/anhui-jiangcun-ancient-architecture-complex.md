@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiangcun Ancient Architecture Complex is located at 30.2176 N, 118.3886 E in Jingde County, Xuancheng City, Anhui Province. Jiangcun Ancient Architecture Complex preserves Ancient Village features in Jingde County. Jiangcun Ancient Architecture Complex joined the national list in 2006 near Xuancheng City. Jiangcun Ancient Architecture Complex carries Ancient Village heritage in Jingde County, Xuancheng City.
+Jiangcun Ancient Architecture Complex is a Ming-Qing building in Jingde County, Xuancheng City, Anhui Province. Jiangcun Ancient Architecture Complex preserves Ancient Village features in Jingde County. Jiangcun Ancient Architecture Complex joined the national list in 2006 near Xuancheng City. Jiangcun Ancient Architecture Complex carries Ancient Village heritage in Jingde County, Xuancheng City.
 
 ## History
 Jiangcun Ancient Architecture Complex has Ming-Qing origins in Xuancheng City. Jiangcun Ancient Architecture Complex grew alongside Xuancheng City and Jingde County. Jiangcun Ancient Architecture Complex reflects Ming-Qing building practice in Jingde County.

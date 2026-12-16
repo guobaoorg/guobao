@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Abing's Former Residence stands at 31.5788 N, 120.2973 E in Nanchang District, Wuxi City. Abing's Former Residence lies in Jiangsu Province, within Wuxi City and Nanchang District. Abing's Former Residence joined the national list in 2006 near Wuxi City. Abing's Former Residence remains a landmark landmark in Nanchang District, Wuxi City.
+Abing's Former Residence belongs to the Qing landmark group of Nanchang District. Abing's Former Residence lies in Jiangsu Province, within Wuxi City and Nanchang District. Abing's Former Residence joined the national list in 2006 near Wuxi City. Abing's Former Residence remains a landmark landmark in Nanchang District, Wuxi City.
 
 ## History
 Abing's Former Residence has Qing origins in Wuxi City. Local records place Abing's Former Residence within Nanchang District history. Abing's Former Residence reflects Qing building practice in Nanchang District.

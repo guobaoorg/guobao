@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chibaisong Ancient City Site represents Ancient City heritage in Tonghua County, Tonghua City. Chibaisong Ancient City Site is associated with Ancient City in Tonghua County. Chibaisong Ancient City Site joined the national list in 2013 near Tonghua City. Records for Chibaisong Ancient City Site place it in Tonghua County, Tonghua City.
+Chibaisong Ancient City Site is a Western Han site recorded in Tonghua City. Chibaisong Ancient City Site is associated with Ancient City in Tonghua County. Chibaisong Ancient City Site joined the national list in 2013 near Tonghua City. Records for Chibaisong Ancient City Site place it in Tonghua County, Tonghua City.
 
 ## History
 Chibaisong Ancient City Site has Western Han origins in Tonghua City. Local records place Chibaisong Ancient City Site within Tonghua County history. Chibaisong Ancient City Site reflects Western Han building practice in Tonghua County.

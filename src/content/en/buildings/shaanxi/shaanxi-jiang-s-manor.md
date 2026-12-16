@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiang's Manor represents Cave Dwelling heritage in Mizhi County, Yulin City. Jiang's Manor belongs to the Qing building group of Mizhi County. Jiang's Manor joined the national list in 2006 near Yulin City. Jiang's Manor reflects Qing building practice in Mizhi County.
+Jiang's Manor is a Qing building recorded in Yulin City. Jiang's Manor belongs to the Qing building group of Mizhi County. Jiang's Manor joined the national list in 2006 near Yulin City. Jiang's Manor reflects Qing building practice in Mizhi County.
 
 ## History
-Jiang's Manor in Mizhi County spans the Qing era. Jiang's Manor shaped the Mizhi County landscape across the Qing era. Jiang's Manor lies within Shaanxi Province at 37.8217 N, 110.1748 E.
+Jiang's Manor in Mizhi County spans the Qing era. Jiang's Manor shaped the Mizhi County landscape across the Qing era. Jiang's Manor belongs to the Qing building heritage of Shaanxi Province.
 
 ## Architecture
 Jiang's Manor retains Cave Dwelling features near Mizhi County. Jiang's Manor reflects Qing craft in Yulin City and Mizhi County. Jiang's Manor and Yulin City heritage groups share Cave Dwelling links.

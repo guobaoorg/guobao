@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Soochow University is located at 31.3052 N, 120.6367 E in Gusu District, Suzhou City, Jiangsu Province. Former Site of Soochow University lies in Jiangsu Province, within Suzhou City and Gusu District. Former Site of Soochow University joined the national list in 2013 near Suzhou City. Former Site of Soochow University carries Bell Towers heritage in Gusu District, Suzhou City.
+Former Site of Soochow University is a Republic landmark in Gusu District, Suzhou City, Jiangsu Province. Former Site of Soochow University lies in Jiangsu Province, within Suzhou City and Gusu District. Former Site of Soochow University joined the national list in 2013 near Suzhou City. Former Site of Soochow University carries Bell Towers heritage in Gusu District, Suzhou City.
 
 ## History
 Archives in Suzhou City link Former Site of Soochow University to Gusu District. Former Site of Soochow University reflects Republic building practice in Gusu District.

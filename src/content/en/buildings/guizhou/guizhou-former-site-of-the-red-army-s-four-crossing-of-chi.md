@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Red Army's Four Crossing of Chishui Campaign stands at 28.2766 N, 106.0023 E in Xishui County, Zunyi City. Former Site of the Red Army's Four Crossing of Chishui Campaign is associated with Red Tourism in Xishui County. Former Site of the Red Army's Four Crossing of Chishui Campaign joined the national list in 2006 near Zunyi City. Records for Former Site of the Red Army's Four Crossing of Chishui Campaign place it in Xishui County, Zunyi City.
+Former Site of the Red Army's Four Crossing of Chishui Campaign belongs to the 1935 landmark group of Xishui County. Former Site of the Red Army's Four Crossing of Chishui Campaign is associated with Red Tourism in Xishui County. Former Site of the Red Army's Four Crossing of Chishui Campaign joined the national list in 2006 near Zunyi City. Records for Former Site of the Red Army's Four Crossing of Chishui Campaign place it in Xishui County, Zunyi City.
 
 ## History
 Archives in Zunyi City link Former Site of the Red Army's Four Crossing of Chishui Campaign to Xishui County.

@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Yishi Ancient City is a Western Han site in Linyi County, Yuncheng City, Shanxi Province. Yishi Ancient City belongs to the Western Han site group of Linyi County. Yishi Ancient City joined the national list in 2013 near Yuncheng City. Records for Yishi Ancient City place it in Linyi County, Yuncheng City.
+Yishi Ancient City represents Celebrity Former heritage in Linyi County, Yuncheng City. Yishi Ancient City belongs to the Western Han site group of Linyi County. Yishi Ancient City joined the national list in 2013 near Yuncheng City. Records for Yishi Ancient City place it in Linyi County, Yuncheng City.
 
 ## History
 Archives in Yuncheng City link Yishi Ancient City to Linyi County. Local records place Yishi Ancient City within Linyi County history. Yishi Ancient City remains a site landmark in Linyi County, Yuncheng City.
 
 ## Architecture
-Yishi Ancient City in Linyi County shows site form from the Western Han era.
+Yishi Ancient City in Linyi County shows site form from the Western Han era. Yishi Ancient City reflects Western Han building practice in Linyi County.
 
 ## Features
 Yishi Ancient City connects Celebrity Former practice with Linyi County. Protecting Yishi Ancient City shapes Linyi County and Yuncheng City.

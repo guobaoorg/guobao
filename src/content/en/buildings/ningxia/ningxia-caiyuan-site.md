@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Caiyuan Site represents Cave Dwelling heritage in Haiyuan County, Zhongwei City. Caiyuan Site preserves Cave Dwelling features in Haiyuan County. Caiyuan Site joined the national list in 2006 near Zhongwei City. Caiyuan Site carries Cave Dwelling heritage in Haiyuan County, Zhongwei City.
+Caiyuan Site is a Neolithic site recorded in Zhongwei City. Caiyuan Site preserves Cave Dwelling features in Haiyuan County. Caiyuan Site joined the national list in 2006 near Zhongwei City. Caiyuan Site carries Cave Dwelling heritage in Haiyuan County, Zhongwei City.
 
 ## History
 Caiyuan Site in Haiyuan County spans the Neolithic era. Local records place Caiyuan Site within Haiyuan County history. Caiyuan Site remains a site landmark in Haiyuan County, Zhongwei City.

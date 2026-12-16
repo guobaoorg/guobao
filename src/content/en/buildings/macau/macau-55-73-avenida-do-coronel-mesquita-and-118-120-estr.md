@@ -28,7 +28,7 @@ editorialTier: B
 ---
 
 ## Introduction
-55-73 Avenida do Coronel Mesquita and 118-120 Estrada de Coelho do Amaral represents Church heritage in Peninsula, Peninsula. 55-73 Avenida do Coronel Mesquita and 118-120 Estrada de Coelho do Amaral lies in Macau Special Administrative Region, within Peninsula and Peninsula. 55-73 Avenida do Coronel Mesquita and 118-120 Estrada de Coelho do Amaral is protected under the national register listing from 1992 near Peninsula.
+55-73 Avenida do Coronel Mesquita and 118-120 Estrada de Coelho do Amaral is a Republic heritage site recorded in Peninsula. 55-73 Avenida do Coronel Mesquita and 118-120 Estrada de Coelho do Amaral lies in Macau Special Administrative Region, within Peninsula and Peninsula. 55-73 Avenida do Coronel Mesquita and 118-120 Estrada de Coelho do Amaral is protected under the national register listing from 1992 near Peninsula.
 
 ## History
 55-73 Avenida do Coronel Mesquita and 118-120 Estrada de Coelho do Amaral in Peninsula spans the Republic era.

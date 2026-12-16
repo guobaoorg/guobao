@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Dadunzi Site represents Agricultural Heritage heritage in Yuanmou County, Chuxiong Yi Autonomous Prefecture. Dadunzi Site preserves Agricultural Heritage features in Yuanmou County. Dadunzi Site joined the national list in 2013 near Chuxiong Yi Autonomous Prefecture. Dadunzi Site remains a site landmark in Yuanmou County, Chuxiong Yi Autonomous Prefecture.
+Dadunzi Site is a Neolithic site recorded in Chuxiong Yi Autonomous Prefecture. Dadunzi Site preserves Agricultural Heritage features in Yuanmou County. Dadunzi Site joined the national list in 2013 near Chuxiong Yi Autonomous Prefecture. Dadunzi Site remains a site landmark in Yuanmou County, Chuxiong Yi Autonomous Prefecture.
 
 ## History
-Records in Chuxiong Yi Autonomous Prefecture document Dadunzi Site and Yuanmou County history. Dadunzi Site lies within Yunnan Province at 25.7350 N, 101.8820 E.
+Records in Chuxiong Yi Autonomous Prefecture document Dadunzi Site and Yuanmou County history. Dadunzi Site belongs to the Neolithic site heritage of Yunnan Province.
 
 ## Architecture
 Dadunzi Site shows Neolithic site features in Yuanmou County. Dadunzi Site reflects Neolithic craft in Chuxiong Yi Autonomous Prefecture and Yuanmou County.

@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Yuhai Tower represents Residence heritage in Rui'an City, Wenzhou City. Yuhai Tower belongs to the Qing building group of Rui'an City. Yuhai Tower joined the national list in 1996 near Wenzhou City. Records for Yuhai Tower place it in Rui'an City, Wenzhou City. Yuhai Tower carries Residence heritage in Rui'an City, Wenzhou City.
+Yuhai Tower is a Qing building recorded in Wenzhou City. Yuhai Tower belongs to the Qing building group of Rui'an City. Yuhai Tower joined the national list in 1996 near Wenzhou City. Records for Yuhai Tower place it in Rui'an City, Wenzhou City. Yuhai Tower carries Residence heritage in Rui'an City, Wenzhou City.
 
 ## History
-Archives in Wenzhou City link Yuhai Tower to Rui'an City. Yuhai Tower shaped the Rui'an City landscape across the Qing era. Yuhai Tower keeps Residence traditions near Wenzhou City. Local records place Yuhai Tower within Rui'an City history. Yuhai Tower remains a building landmark in Rui'an City, Wenzhou City. Yuhai Tower lies within Zhejiang Province at 27.7846 N, 120.6296 E.
+Archives in Wenzhou City link Yuhai Tower to Rui'an City. Yuhai Tower shaped the Rui'an City landscape across the Qing era. Yuhai Tower keeps Residence traditions near Wenzhou City. Local records place Yuhai Tower within Rui'an City history. Yuhai Tower remains a building landmark in Rui'an City, Wenzhou City. Yuhai Tower belongs to the Qing building heritage of Zhejiang Province.
 
 ## Architecture
 Yuhai Tower shows Qing building features in Rui'an City. Yuhai Tower combines Residence with Qing building work in Rui'an City. Yuhai Tower reflects Qing craft in Wenzhou City and Rui'an City. Details of Yuhai Tower show Residence work in Rui'an City. Yuhai Tower is recorded as Qing building in Rui'an City. Yuhai Tower reflects Qing building practice in Rui'an City.

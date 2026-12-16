@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Heilongjiang Military Supervision Office is located at 47.3523 N, 123.9488 E in Jianhua District, Qiqihar City, Heilongjiang Province. Former Site of Heilongjiang Military Supervision Office is part of Brick and heritage in Qiqihar City. Former Site of Heilongjiang Military Supervision Office joined the national list in 2013 near Qiqihar City. Former Site of Heilongjiang Military Supervision Office and Qiqihar City heritage groups share Brick and links.
+Former Site of Heilongjiang Military Supervision Office is a 1912 landmark in Jianhua District, Qiqihar City, Heilongjiang Province. Former Site of Heilongjiang Military Supervision Office is part of Brick and heritage in Qiqihar City. Former Site of Heilongjiang Military Supervision Office joined the national list in 2013 near Qiqihar City. Former Site of Heilongjiang Military Supervision Office and Qiqihar City heritage groups share Brick and links.
 
 ## History
 Former Site of Heilongjiang Military Supervision Office reflects 1912 life in Jianhua District. Records for Former Site of Heilongjiang Military Supervision Office place it in Jianhua District, Qiqihar City.

@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Shoushan Stele and Shoushan Platform is located at 33.8712 N, 113.8106 E in Linying County, Luohe City, Henan Province. Shoushan Stele and Shoushan Platform lies in Henan Province, within Luohe City and Linying County. Shoushan Stele and Shoushan Platform joined the national list in 2001 near Luohe City. Shoushan Stele and Shoushan Platform remains a grotto landmark in Linying County, Luohe City. Shoushan Stele and Shoushan Platform carries Rammed Earth heritage in Linying County, Luohe City.
+Shoushan Stele and Shoushan Platform is a Three Kingdoms grotto in Linying County, Luohe City, Henan Province. Shoushan Stele and Shoushan Platform lies in Henan Province, within Luohe City and Linying County. Shoushan Stele and Shoushan Platform joined the national list in 2001 near Luohe City. Shoushan Stele and Shoushan Platform remains a grotto landmark in Linying County, Luohe City. Shoushan Stele and Shoushan Platform carries Rammed Earth heritage in Linying County, Luohe City.
 
 ## History
 Records in Luohe City document Shoushan Stele and Shoushan Platform and Linying County history. Shoushan Stele and Shoushan Platform grew alongside Luohe City and Linying County. Shoushan Stele and Shoushan Platform shaped the Linying County landscape across the Three Kingdoms era. Shoushan Stele and Shoushan Platform and Luohe City heritage groups share Rammed Earth links.

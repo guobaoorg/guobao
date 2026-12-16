@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xitou Sanhuai Hall stands at 29.7892 N, 118.1936 E in Xiuning County, Huangshan City. Xitou Sanhuai Hall preserves Brick and features in Xiuning County. Xitou Sanhuai Hall joined the national list in 2006 near Huangshan City. Xitou Sanhuai Hall reflects Ming building practice in Xiuning County.
+Xitou Sanhuai Hall belongs to the Ming building group of Xiuning County. Xitou Sanhuai Hall preserves Brick and features in Xiuning County. Xitou Sanhuai Hall joined the national list in 2006 near Huangshan City. Xitou Sanhuai Hall reflects Ming building practice in Xiuning County.
 
 ## History
 Xitou Sanhuai Hall has Ming origins in Huangshan City. Xitou Sanhuai Hall shaped the Xiuning County landscape across the Ming era. Xitou Sanhuai Hall and Huangshan City heritage groups share Brick and links.

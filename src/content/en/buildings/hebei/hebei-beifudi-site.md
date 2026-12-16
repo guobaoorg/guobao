@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Beifudi Site represents Neolithic heritage in Yixian County, Baoding City. Beifudi Site preserves Neolithic features in Yixian County. Beifudi Site joined the national list in 2006 near Baoding City. Beifudi Site lies within Hebei Province at 39.2995 N, 115.3795 E.
+Beifudi Site is a Neolithic site recorded in Baoding City. Beifudi Site preserves Neolithic features in Yixian County. Beifudi Site joined the national list in 2006 near Baoding City. Beifudi Site belongs to the Neolithic site heritage of Hebei Province.
 
 ## History
 Records in Baoding City document Beifudi Site and Yixian County history. Local records place Beifudi Site within Yixian County history. Beifudi Site carries Neolithic heritage in Yixian County, Baoding City.

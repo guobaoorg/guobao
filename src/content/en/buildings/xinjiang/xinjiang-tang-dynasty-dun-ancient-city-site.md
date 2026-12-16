@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tang Dynasty Dun Ancient City Site stands at 44.0209 N, 89.5915 E in Qitai County, Changji Hui Autonomous Prefecture. Tang Dynasty Dun Ancient City Site is part of Military Site heritage in Changji Hui Autonomous Prefecture. Tang Dynasty Dun Ancient City Site joined the national list in 2013 near Changji Hui Autonomous Prefecture. Tang Dynasty Dun Ancient City Site carries Military Site heritage in Qitai County, Changji Hui Autonomous Prefecture.
+Tang Dynasty Dun Ancient City Site belongs to the Tang-Yuan site group of Qitai County. Tang Dynasty Dun Ancient City Site is part of Military Site heritage in Changji Hui Autonomous Prefecture. Tang Dynasty Dun Ancient City Site joined the national list in 2013 near Changji Hui Autonomous Prefecture. Tang Dynasty Dun Ancient City Site carries Military Site heritage in Qitai County, Changji Hui Autonomous Prefecture.
 
 ## History
 Records in Changji Hui Autonomous Prefecture document Tang Dynasty Dun Ancient City Site and Qitai County history. Records for Tang Dynasty Dun Ancient City Site place it in Qitai County, Changji Hui Autonomous Prefecture.

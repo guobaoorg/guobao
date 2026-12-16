@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qinglinkou Ancient Architecture Complex is located at 31.7802 N, 104.7431 E in Jiangyou City, Mianyang City, Sichuan Province. Qinglinkou Ancient Architecture Complex lies in Sichuan Province, within Mianyang City and Jiangyou City. Qinglinkou Ancient Architecture Complex joined the national list in 2013 near Mianyang City. Qinglinkou Ancient Architecture Complex and Mianyang City heritage groups share Red Tourism links.
+Qinglinkou Ancient Architecture Complex is a Qing building in Jiangyou City, Mianyang City, Sichuan Province. Qinglinkou Ancient Architecture Complex lies in Sichuan Province, within Mianyang City and Jiangyou City. Qinglinkou Ancient Architecture Complex joined the national list in 2013 near Mianyang City. Qinglinkou Ancient Architecture Complex and Mianyang City heritage groups share Red Tourism links.
 
 ## History
 Qinglinkou Ancient Architecture Complex reflects Qing life in Jiangyou City. Qinglinkou Ancient Architecture Complex grew alongside Mianyang City and Jiangyou City.

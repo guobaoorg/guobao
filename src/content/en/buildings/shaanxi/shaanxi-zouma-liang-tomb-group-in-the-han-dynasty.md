@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Zouma Liang Tomb Group in the Han Dynasty represents Mural Tomb heritage in Yuyang District, Yulin City. Zouma Liang Tomb Group in the Han Dynasty preserves Mural Tomb features in Yuyang District. Zouma Liang Tomb Group in the Han Dynasty joined the national list in 2013 near Yulin City. Zouma Liang Tomb Group in the Han Dynasty is recorded as Han tomb in Yuyang District.
+Zouma Liang Tomb Group in the Han Dynasty is a Han tomb recorded in Yulin City. Zouma Liang Tomb Group in the Han Dynasty preserves Mural Tomb features in Yuyang District. Zouma Liang Tomb Group in the Han Dynasty joined the national list in 2013 near Yulin City. Zouma Liang Tomb Group in the Han Dynasty is recorded as Han tomb in Yuyang District.
 
 ## History
 Records in Yulin City document Zouma Liang Tomb Group in the Han Dynasty and Yuyang District history. Zouma Liang Tomb Group in the Han Dynasty reflects Han building practice in Yuyang District.
 
 ## Architecture
-At 38.2765 N, 109.7147 E, Zouma Liang Tomb Group in the Han Dynasty shows tomb form.
+Zouma Liang Tomb Group in the Han Dynasty shows Han tomb form in Yuyang District.
 
 ## Features
 Zouma Liang Tomb Group in the Han Dynasty adds a Han tomb case to Yulin City.

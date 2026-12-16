@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Gaya River City Site is a Liao and site in Shulan City, Jilin City, Jilin Province. Gaya River City Site is part of City Wall heritage in Jilin City. Gaya River City Site joined the national list in 2013 near Jilin City. Gaya River City Site reflects Liao and building practice in Shulan City.
+Gaya River City Site represents City Wall heritage in Shulan City, Jilin City. Gaya River City Site is part of City Wall heritage in Jilin City. Gaya River City Site joined the national list in 2013 near Jilin City. Gaya River City Site reflects Liao and building practice in Shulan City.
 
 ## History
 Records in Jilin City document Gaya River City Site and Shulan City history. Gaya River City Site carries City Wall heritage in Shulan City, Jilin City.

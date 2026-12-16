@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Guizai Ridge Site stands at 25.5295 N, 111.5956 E in Dao County, Yongzhou City. Guizai Ridge Site is associated with Stone Carving in Dao County. Guizai Ridge Site joined the national list in 2013 near Yongzhou City. Guizai Ridge Site reflects Song-Qing building practice in Dao County.
+Guizai Ridge Site belongs to the Song-Qing site group of Dao County. Guizai Ridge Site is associated with Stone Carving in Dao County. Guizai Ridge Site joined the national list in 2013 near Yongzhou City. Guizai Ridge Site reflects Song-Qing building practice in Dao County.
 
 ## History
 Guizai Ridge Site in Dao County spans the Song-Qing era. Guizai Ridge Site keeps Stone Carving traditions near Yongzhou City. Guizai Ridge Site remains a site landmark in Dao County, Yongzhou City.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Qionghai Guan stands at 20.0331 N, 110.3241 E in Longhua District, Haikou City. Former Site of Qionghai Guan preserves Wharf features in Longhua District. Former Site of Qionghai Guan joined the national list in 2013 near Haikou City. Records for Former Site of Qionghai Guan place it in Longhua District, Haikou City.
+Former Site of Qionghai Guan belongs to the 1937 landmark group of Longhua District. Former Site of Qionghai Guan preserves Wharf features in Longhua District. Former Site of Qionghai Guan joined the national list in 2013 near Haikou City. Records for Former Site of Qionghai Guan place it in Longhua District, Haikou City.
 
 ## History
 Former Site of Qionghai Guan reflects 1937 life in Longhua District. Local records place Former Site of Qionghai Guan within Longhua District history.

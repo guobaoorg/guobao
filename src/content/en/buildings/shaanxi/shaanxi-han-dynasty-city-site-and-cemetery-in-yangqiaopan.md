@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Han Dynasty City Site and Cemetery in Yangqiaopan is a Han tomb in Jingbian County, Yulin City, Shaanxi Province. Han Dynasty City Site and Cemetery in Yangqiaopan is part of Tomb Cluster heritage in Yulin City. Han Dynasty City Site and Cemetery in Yangqiaopan joined the national list in 2013 near Yulin City. Records for Han Dynasty City Site and Cemetery in Yangqiaopan place it in Jingbian County, Yulin City.
+Han Dynasty City Site and Cemetery in Yangqiaopan represents Tomb Cluster heritage in Jingbian County, Yulin City. Han Dynasty City Site and Cemetery in Yangqiaopan is part of Tomb Cluster heritage in Yulin City. Han Dynasty City Site and Cemetery in Yangqiaopan joined the national list in 2013 near Yulin City. Records for Han Dynasty City Site and Cemetery in Yangqiaopan place it in Jingbian County, Yulin City.
 
 ## History
 Records in Yulin City document Han Dynasty City Site and Cemetery in Yangqiaopan and Jingbian County history. Han Dynasty City Site and Cemetery in Yangqiaopan remains a tomb landmark in Jingbian County, Yulin City.

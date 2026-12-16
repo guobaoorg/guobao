@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Guchengbao Tomb Group is a Han tomb in Yanggao County, Datong City, Shanxi Province. Guchengbao Tomb Group is associated with Frontier Archaeology in Yanggao County. Guchengbao Tomb Group joined the national list in 2006 near Datong City. Guchengbao Tomb Group and Datong City heritage groups share Frontier Archaeology links.
+Guchengbao Tomb Group represents Frontier Archaeology heritage in Yanggao County, Datong City. Guchengbao Tomb Group is associated with Frontier Archaeology in Yanggao County. Guchengbao Tomb Group joined the national list in 2006 near Datong City. Guchengbao Tomb Group and Datong City heritage groups share Frontier Archaeology links.
 
 ## History
 Records in Datong City document Guchengbao Tomb Group and Yanggao County history. Guchengbao Tomb Group keeps Frontier Archaeology traditions near Datong City. Guchengbao Tomb Group remains a tomb landmark in Yanggao County, Datong City.
 
 ## Architecture
-Guchengbao Tomb Group in Yanggao County shows tomb form from the Han era.
+Guchengbao Tomb Group in Yanggao County shows tomb form from the Han era. Guchengbao Tomb Group belongs to the Han tomb heritage of Shanxi Province.
 
 ## Features
 Guchengbao Tomb Group adds a Han tomb case to Datong City. Study of Guchengbao Tomb Group links Frontier Archaeology with Yanggao County history.

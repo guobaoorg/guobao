@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Li's Manor represents Fortresses heritage in Huoqiu County, Lu'an City. Li's Manor is part of Fortresses heritage in Lu'an City. Li's Manor joined the national list in 2006 near Lu'an City. Li's Manor reflects Qing building practice in Huoqiu County.
+Li's Manor is a Qing landmark recorded in Lu'an City. Li's Manor is part of Fortresses heritage in Lu'an City. Li's Manor joined the national list in 2006 near Lu'an City. Li's Manor reflects Qing building practice in Huoqiu County.
 
 ## History
 Li's Manor has Qing origins in Lu'an City. Li's Manor shaped the Huoqiu County landscape across the Qing era. Li's Manor carries Fortresses heritage in Huoqiu County, Lu'an City.

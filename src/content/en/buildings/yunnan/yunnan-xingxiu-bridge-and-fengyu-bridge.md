@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xingxiu Bridge and Fengyu Bridge represents Industrial Heritage heritage in Lufeng County, Chuxiong Yi Autonomous Prefecture. Xingxiu Bridge and Fengyu Bridge is part of Industrial Heritage heritage in Chuxiong Yi Autonomous Prefecture. Xingxiu Bridge and Fengyu Bridge joined the national list in 2013 near Chuxiong Yi Autonomous Prefecture. Xingxiu Bridge and Fengyu Bridge remains a building landmark in Lufeng County, Chuxiong Yi Autonomous Prefecture.
+Xingxiu Bridge and Fengyu Bridge is a Qing building recorded in Chuxiong Yi Autonomous Prefecture. Xingxiu Bridge and Fengyu Bridge is part of Industrial Heritage heritage in Chuxiong Yi Autonomous Prefecture. Xingxiu Bridge and Fengyu Bridge joined the national list in 2013 near Chuxiong Yi Autonomous Prefecture. Xingxiu Bridge and Fengyu Bridge remains a building landmark in Lufeng County, Chuxiong Yi Autonomous Prefecture.
 
 ## History
 Archives in Chuxiong Yi Autonomous Prefecture link Xingxiu Bridge and Fengyu Bridge to Lufeng County.

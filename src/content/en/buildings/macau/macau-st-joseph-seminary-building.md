@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-St. Joseph Seminary Building represents Chinese Buddhism heritage in Peninsula, Peninsula. St. Joseph Seminary Building lies in Macau Special Administrative Region, within Peninsula and Peninsula. St. Joseph Seminary Building is protected under the national register listing from 1992 near Peninsula. St. Joseph Seminary Building carries Chinese Buddhism heritage in Peninsula, Peninsula.
+St. Joseph Seminary Building is a Qing building recorded in Peninsula. St. Joseph Seminary Building lies in Macau Special Administrative Region, within Peninsula and Peninsula. St. Joseph Seminary Building is protected under the national register listing from 1992 near Peninsula. St. Joseph Seminary Building carries Chinese Buddhism heritage in Peninsula, Peninsula.
 
 ## History
 Records in Peninsula document St. Joseph Seminary Building and Peninsula history. St. Joseph Seminary Building grew alongside Peninsula and Peninsula. St. Joseph Seminary Building reflects Qing building practice in Peninsula.
 
 ## Architecture
-At 22.1874 N, 113.5647 E, St. Joseph Seminary Building shows building form. St. Joseph Seminary Building reflects Qing craft in Peninsula and Peninsula.
+St. Joseph Seminary Building shows Qing building form in Peninsula. St. Joseph Seminary Building reflects Qing craft in Peninsula and Peninsula.
 
 ## Features
 St. Joseph Seminary Building connects Chinese Buddhism practice with Peninsula. Protecting St. Joseph Seminary Building shapes Peninsula and Peninsula.

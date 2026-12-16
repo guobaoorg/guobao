@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yanguo Ancient City is a Eastern Zhou site in Yanling County, Xuchang City, Henan Province. Yanguo Ancient City lies in Henan Province, within Xuchang City and Yanling County. Yanguo Ancient City joined the national list in 2013 near Xuchang City. Yanguo Ancient City reflects Eastern Zhou building practice in Yanling County.
+Yanguo Ancient City represents Ancient City heritage in Yanling County, Xuchang City. Yanguo Ancient City lies in Henan Province, within Xuchang City and Yanling County. Yanguo Ancient City joined the national list in 2013 near Xuchang City. Yanguo Ancient City reflects Eastern Zhou building practice in Yanling County.
 
 ## History
 Records in Xuchang City document Yanguo Ancient City and Yanling County history. Local records place Yanguo Ancient City within Yanling County history. Yanguo Ancient City carries Ancient City heritage in Yanling County, Xuchang City.

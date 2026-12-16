@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Han Ba Er Wang City stands at 34.8012 N, 113.3387 E in Xingyang City, Zhengzhou City. Han Ba Er Wang City preserves Chu-Han features in Xingyang City. Han Ba Er Wang City joined the national list in 2013 near Zhengzhou City. Han Ba Er Wang City reflects Qin building practice in Xingyang City.
+Han Ba Er Wang City belongs to the Qin site group of Xingyang City. Han Ba Er Wang City preserves Chu-Han features in Xingyang City. Han Ba Er Wang City joined the national list in 2013 near Zhengzhou City. Han Ba Er Wang City reflects Qin building practice in Xingyang City.
 
 ## History
 Han Ba Er Wang City has Qin origins in Zhengzhou City. Local records place Han Ba Er Wang City within Xingyang City history. Han Ba Er Wang City remains a site landmark in Xingyang City, Zhengzhou City.
 
 ## Architecture
-Han Ba Er Wang City in Xingyang City shows site form from the Qin era.
+Han Ba Er Wang City in Xingyang City shows site form from the Qin era. Han Ba Er Wang City is recorded as Qin site in Xingyang City.
 
 ## Features
 Han Ba Er Wang City gives Xingyang City a Qin reference within Zhengzhou City.

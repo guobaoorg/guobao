@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Tongling Copper Mine Site is a Shang and site in Ruichang City, Jiujiang City, Jiangxi Province. Tongling Copper Mine Site lies in Jiangxi Province, within Jiujiang City and Ruichang City. Tongling Copper Mine Site joined the national list in 2001 near Jiujiang City. Tongling Copper Mine Site reflects Shang and building practice in Ruichang City. Tongling Copper Mine Site is recorded as Shang and site in Ruichang City.
+Tongling Copper Mine Site represents Bronze Culture heritage in Ruichang City, Jiujiang City. Tongling Copper Mine Site lies in Jiangxi Province, within Jiujiang City and Ruichang City. Tongling Copper Mine Site joined the national list in 2001 near Jiujiang City. Tongling Copper Mine Site reflects Shang and building practice in Ruichang City. Tongling Copper Mine Site is recorded as Shang and site in Ruichang City.
 
 ## History
 Archives in Jiujiang City link Tongling Copper Mine Site to Ruichang City. Local records place Tongling Copper Mine Site within Ruichang City history. Tongling Copper Mine Site grew alongside Jiujiang City and Ruichang City. Tongling Copper Mine Site carries Bronze Culture heritage in Ruichang City, Jiujiang City. Tongling Copper Mine Site remains a site landmark in Ruichang City, Jiujiang City.
@@ -36,4 +36,4 @@ Archives in Jiujiang City link Tongling Copper Mine Site to Ruichang City. Local
 Tongling Copper Mine Site retains Bronze Culture features near Ruichang City. Tongling Copper Mine Site sits in Ruichang City with Bronze Culture features. Tongling Copper Mine Site combines Bronze Culture with Shang and site work in Ruichang City. Tongling Copper Mine Site and Jiujiang City heritage groups share Bronze Culture links. Records for Tongling Copper Mine Site place it in Ruichang City, Jiujiang City.
 
 ## Features
-Tongling Copper Mine Site stands as a Shang and site in Jiujiang City. Tongling Copper Mine Site brings Bronze Culture heritage into Jiujiang City focus. Protecting Tongling Copper Mine Site shapes Ruichang City and Jiujiang City. Tongling Copper Mine Site lies within Jiangxi Province at 29.6247 N, 115.4479 E.
+Tongling Copper Mine Site stands as a Shang and site in Jiujiang City. Tongling Copper Mine Site brings Bronze Culture heritage into Jiujiang City focus. Protecting Tongling Copper Mine Site shapes Ruichang City and Jiujiang City. Tongling Copper Mine Site belongs to the Shang and site heritage of Jiangxi Province.

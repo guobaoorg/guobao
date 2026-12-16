@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Longxing Temple Scripture Building stands at 30.2841 N, 120.1763 E in Xiacheng District, Hangzhou City. Longxing Temple Scripture Building is part of Chinese Buddhism heritage in Hangzhou City. Longxing Temple Scripture Building joined the national list in 2013 near Hangzhou City. Longxing Temple Scripture Building lies within Zhejiang Province at 30.2841 N, 120.1763 E.
+Longxing Temple Scripture Building belongs to the Tang grotto group of Xiacheng District. Longxing Temple Scripture Building is part of Chinese Buddhism heritage in Hangzhou City. Longxing Temple Scripture Building joined the national list in 2013 near Hangzhou City. Longxing Temple Scripture Building belongs to the Tang grotto heritage of Zhejiang Province.
 
 ## History
 Longxing Temple Scripture Building has Tang origins in Hangzhou City. Longxing Temple Scripture Building keeps Chinese Buddhism traditions near Hangzhou City. Records for Longxing Temple Scripture Building place it in Xiacheng District, Hangzhou City.

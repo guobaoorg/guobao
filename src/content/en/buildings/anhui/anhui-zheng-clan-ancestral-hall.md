@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Zheng Clan Ancestral Hall represents Stone Carving heritage in Shexian County, Huangshan City. Zheng Clan Ancestral Hall preserves Stone Carving features in Shexian County. Zheng Clan Ancestral Hall joined the national list in 2006 near Huangshan City. Records for Zheng Clan Ancestral Hall place it in Shexian County, Huangshan City.
+Zheng Clan Ancestral Hall is a Ming building recorded in Huangshan City. Zheng Clan Ancestral Hall preserves Stone Carving features in Shexian County. Zheng Clan Ancestral Hall joined the national list in 2006 near Huangshan City. Records for Zheng Clan Ancestral Hall place it in Shexian County, Huangshan City.
 
 ## History
-Records in Huangshan City document Zheng Clan Ancestral Hall and Shexian County history. Zheng Clan Ancestral Hall lies within Anhui Province at 29.8582 N, 118.3762 E.
+Records in Huangshan City document Zheng Clan Ancestral Hall and Shexian County history. Zheng Clan Ancestral Hall belongs to the Ming building heritage of Anhui Province.
 
 ## Architecture
 Zheng Clan Ancestral Hall shows Ming building features in Shexian County. Zheng Clan Ancestral Hall combines Stone Carving with Ming building work in Shexian County. Zheng Clan Ancestral Hall reflects Ming building practice in Shexian County.

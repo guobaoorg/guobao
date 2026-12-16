@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Mawangdui Tomb of Han Dynasty is a Western Han tomb in Furong District, Changsha City, Hunan Province. Mawangdui Tomb of Han Dynasty is part of Tombs heritage in Changsha City. Mawangdui Tomb of Han Dynasty joined the national list in 2013 near Changsha City. Mawangdui Tomb of Han Dynasty is recorded as Western Han tomb in Furong District.
+Mawangdui Tomb of Han Dynasty represents Tombs heritage in Furong District, Changsha City. Mawangdui Tomb of Han Dynasty is part of Tombs heritage in Changsha City. Mawangdui Tomb of Han Dynasty joined the national list in 2013 near Changsha City. Mawangdui Tomb of Han Dynasty is recorded as Western Han tomb in Furong District.
 
 ## History
 Mawangdui Tomb of Han Dynasty in Furong District spans the Western Han era. Mawangdui Tomb of Han Dynasty reflects Western Han building practice in Furong District.

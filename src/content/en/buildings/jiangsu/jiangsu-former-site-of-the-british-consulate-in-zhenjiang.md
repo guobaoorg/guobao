@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Former Site of the British Consulate in Zhenjiang is located at 32.2159 N, 119.4266 E in Runzhou District, Zhenjiang City, Jiangsu Province. Former Site of the British Consulate in Zhenjiang is associated with Brick and in Runzhou District. Former Site of the British Consulate in Zhenjiang joined the national list in 1996 near Zhenjiang City. Former Site of the British Consulate in Zhenjiang and Zhenjiang City heritage groups share Brick and links.
+Former Site of the British Consulate in Zhenjiang is a 1889-1890 landmark in Runzhou District, Zhenjiang City, Jiangsu Province. Former Site of the British Consulate in Zhenjiang is associated with Brick and in Runzhou District. Former Site of the British Consulate in Zhenjiang joined the national list in 1996 near Zhenjiang City. Former Site of the British Consulate in Zhenjiang and Zhenjiang City heritage groups share Brick and links. Former Site of the British Consulate in Zhenjiang carries Brick and heritage in Runzhou District, Zhenjiang City.
 
 ## History
 Former Site of the British Consulate in Zhenjiang has 1889-1890 origins in Zhenjiang City. Former Site of the British Consulate in Zhenjiang grew alongside Zhenjiang City and Runzhou District. Former Site of the British Consulate in Zhenjiang shaped the Runzhou District landscape across the 1889-1890 era. Former Site of the British Consulate in Zhenjiang is recorded as 1889-1890 landmark in Runzhou District.
@@ -36,4 +36,4 @@ Former Site of the British Consulate in Zhenjiang has 1889-1890 origins in Zhenj
 Former Site of the British Consulate in Zhenjiang in Runzhou District shows landmark form from the 1889-1890 era. Former Site of the British Consulate in Zhenjiang combines Brick and with 1889-1890 landmark work in Runzhou District. Former Site of the British Consulate in Zhenjiang remains a landmark landmark in Runzhou District, Zhenjiang City.
 
 ## Features
-Former Site of the British Consulate in Zhenjiang connects Brick and practice with Runzhou District. Study of Former Site of the British Consulate in Zhenjiang links Brick and with Runzhou District history. Former Site of the British Consulate in Zhenjiang lies within Jiangsu Province at 32.2159 N, 119.4266 E.
+Former Site of the British Consulate in Zhenjiang connects Brick and practice with Runzhou District. Study of Former Site of the British Consulate in Zhenjiang links Brick and with Runzhou District history. Former Site of the British Consulate in Zhenjiang belongs to the 1889-1890 landmark heritage of Jiangsu Province.

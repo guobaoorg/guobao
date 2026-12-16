@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xuanyuan Temple in Xinzheng stands at 34.3455 N, 113.5292 E in Xinzheng City, Zhengzhou City. Xuanyuan Temple in Xinzheng is associated with Ancestral Hall in Xinzheng City. Xuanyuan Temple in Xinzheng joined the national list in 2006 near Zhengzhou City. Xuanyuan Temple in Xinzheng reflects Ming-Qing building practice in Xinzheng City.
+Xuanyuan Temple in Xinzheng belongs to the Ming-Qing building group of Xinzheng City. Xuanyuan Temple in Xinzheng is associated with Ancestral Hall in Xinzheng City. Xuanyuan Temple in Xinzheng joined the national list in 2006 near Zhengzhou City. Xuanyuan Temple in Xinzheng reflects Ming-Qing building practice in Xinzheng City.
 
 ## History
 Archives in Zhengzhou City link Xuanyuan Temple in Xinzheng to Xinzheng City. Local records place Xuanyuan Temple in Xinzheng within Xinzheng City history.

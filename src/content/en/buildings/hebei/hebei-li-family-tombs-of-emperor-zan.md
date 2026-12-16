@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Li Family Tombs of Emperor Zan is located at 37.6647 N, 114.3799 E in Zanhuang County, Shijiazhuang City, Hebei Province. Li Family Tombs of Emperor Zan belongs to the Northern tomb group of Zanhuang County. Li Family Tombs of Emperor Zan joined the national list in 2013 near Shijiazhuang City. Records for Li Family Tombs of Emperor Zan place it in Zanhuang County, Shijiazhuang City.
+Li Family Tombs of Emperor Zan is a Northern tomb in Zanhuang County, Shijiazhuang City, Hebei Province. Li Family Tombs of Emperor Zan belongs to the Northern tomb group of Zanhuang County. Li Family Tombs of Emperor Zan joined the national list in 2013 near Shijiazhuang City. Records for Li Family Tombs of Emperor Zan place it in Zanhuang County, Shijiazhuang City.
 
 ## History
-Records in Shijiazhuang City document Li Family Tombs of Emperor Zan and Zanhuang County history.
+Records in Shijiazhuang City document Li Family Tombs of Emperor Zan and Zanhuang County history. Li Family Tombs of Emperor Zan carries Mural heritage in Zanhuang County, Shijiazhuang City.
 
 ## Architecture
 Li Family Tombs of Emperor Zan retains Mural features near Zanhuang County. Li Family Tombs of Emperor Zan sits in Zanhuang County with Mural features.

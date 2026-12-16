@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Meicheng Wenwu Temple Ancient Architectural Complex is located at 28.1410 N, 111.6456 E in Anhua County, Yiyang City, Hunan Province. Meicheng Wenwu Temple Ancient Architectural Complex is part of Confucian Temple heritage in Yiyang City. Meicheng Wenwu Temple Ancient Architectural Complex joined the national list in 2019 near Yiyang City. Meicheng Wenwu Temple Ancient Architectural Complex remains a building landmark in Anhua County, Yiyang City.
+Meicheng Wenwu Temple Ancient Architectural Complex is a Republic building in Anhua County, Yiyang City, Hunan Province. Meicheng Wenwu Temple Ancient Architectural Complex is part of Confucian Temple heritage in Yiyang City. Meicheng Wenwu Temple Ancient Architectural Complex joined the national list in 2019 near Yiyang City. Meicheng Wenwu Temple Ancient Architectural Complex remains a building landmark in Anhua County, Yiyang City.
 
 ## History
 Archives in Yiyang City link Meicheng Wenwu Temple Ancient Architectural Complex to Anhua County. Meicheng Wenwu Temple Ancient Architectural Complex and Yiyang City heritage groups share Confucian Temple links.

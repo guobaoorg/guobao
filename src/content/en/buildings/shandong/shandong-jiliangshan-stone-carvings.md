@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiliangshan Stone Carvings is located at 35.9370 N, 116.4646 E in Dongping County, Tai'an City, Shandong Province. Jiliangshan Stone Carvings belongs to the Southern and grotto group of Dongping County. Jiliangshan Stone Carvings joined the national list in 2013 near Tai'an City. Jiliangshan Stone Carvings lies within Shandong Province at 35.9370 N, 116.4646 E.
+Jiliangshan Stone Carvings is a Southern and grotto in Dongping County, Tai'an City, Shandong Province. Jiliangshan Stone Carvings belongs to the Southern and grotto group of Dongping County. Jiliangshan Stone Carvings joined the national list in 2013 near Tai'an City. Jiliangshan Stone Carvings belongs to the Southern and grotto heritage of Shandong Province.
 
 ## History
 Archives in Tai'an City link Jiliangshan Stone Carvings to Dongping County. Jiliangshan Stone Carvings shaped the Dongping County landscape across the Southern and era.

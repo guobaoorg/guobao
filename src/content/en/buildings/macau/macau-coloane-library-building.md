@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Coloane Library Building represents Military Site heritage in Coloane, Coloane. Coloane Library Building is part of Military Site heritage in Coloane. Coloane Library Building is protected under the national register listing from 1992 near Coloane. Coloane Library Building remains a building landmark in Coloane, Coloane.
+Coloane Library Building is a Ming (17th building recorded in Coloane. Coloane Library Building is part of Military Site heritage in Coloane. Coloane Library Building is protected under the national register listing from 1992 near Coloane. Coloane Library Building remains a building landmark in Coloane, Coloane.
 
 ## History
 Coloane Library Building reflects Ming (17th life in Coloane. Coloane Library Building grew alongside Coloane and Coloane. Coloane Library Building is recorded as Ming (17th building in Coloane.

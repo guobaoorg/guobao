@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Faxing Temple Pagoda is a Tang-Song building in Ruzhou City, Pingdingshan City, Henan Province. Faxing Temple Pagoda preserves Dense-eave Style features in Ruzhou City. Faxing Temple Pagoda joined the national list in 2006 near Pingdingshan City. Faxing Temple Pagoda remains a building landmark in Ruzhou City, Pingdingshan City.
+Faxing Temple Pagoda represents Dense-eave Style heritage in Ruzhou City, Pingdingshan City. Faxing Temple Pagoda preserves Dense-eave Style features in Ruzhou City. Faxing Temple Pagoda joined the national list in 2006 near Pingdingshan City. Faxing Temple Pagoda remains a building landmark in Ruzhou City, Pingdingshan City.
 
 ## History
 Archives in Pingdingshan City link Faxing Temple Pagoda to Ruzhou City. Faxing Temple Pagoda grew alongside Pingdingshan City and Ruzhou City. Faxing Temple Pagoda is recorded as Tang-Song building in Ruzhou City.
 
 ## Architecture
-At 34.1654 N, 112.8443 E, Faxing Temple Pagoda shows building form. Faxing Temple Pagoda combines Dense-eave Style with Tang-Song building work in Ruzhou City.
+Faxing Temple Pagoda shows Tang-Song building form in Ruzhou City. Faxing Temple Pagoda combines Dense-eave Style with Tang-Song building work in Ruzhou City.
 
 ## Features
 Faxing Temple Pagoda gives Ruzhou City a Tang-Song reference within Pingdingshan City. Faxing Temple Pagoda brings Dense-eave Style heritage into Pingdingshan City focus.

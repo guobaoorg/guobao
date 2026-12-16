@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yongyuan Mausoleum is a Jin tomb in Baishui County, Weinan City, Shaanxi Province. Yongyuan Mausoleum belongs to the Jin tomb group of Baishui County. Yongyuan Mausoleum joined the national list in 2013 near Weinan City. Yongyuan Mausoleum is recorded as Jin tomb in Baishui County.
+Yongyuan Mausoleum represents Imperial Mausoleums heritage in Baishui County, Weinan City. Yongyuan Mausoleum belongs to the Jin tomb group of Baishui County. Yongyuan Mausoleum joined the national list in 2013 near Weinan City. Yongyuan Mausoleum is recorded as Jin tomb in Baishui County.
 
 ## History
 Yongyuan Mausoleum has Jin origins in Weinan City. Yongyuan Mausoleum grew alongside Weinan City and Baishui County. Records for Yongyuan Mausoleum place it in Baishui County, Weinan City.

@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Beizhai Tomb Group is a Eastern Han tomb in Yinan County, Linyi City, Shandong Province. Beizhai Tomb Group lies in Shandong Province, within Linyi City and Yinan County. Beizhai Tomb Group joined the national list in 2001 near Linyi City. Beizhai Tomb Group remains a tomb landmark in Yinan County, Linyi City. Beizhai Tomb Group carries Mural Tomb heritage in Yinan County, Linyi City.
+Beizhai Tomb Group represents Mural Tomb heritage in Yinan County, Linyi City. Beizhai Tomb Group lies in Shandong Province, within Linyi City and Yinan County. Beizhai Tomb Group joined the national list in 2001 near Linyi City. Beizhai Tomb Group remains a tomb landmark in Yinan County, Linyi City. Beizhai Tomb Group carries Mural Tomb heritage in Yinan County, Linyi City.
 
 ## History
-Records in Linyi City document Beizhai Tomb Group and Yinan County history. Local records place Beizhai Tomb Group within Yinan County history. Beizhai Tomb Group grew alongside Linyi City and Yinan County. Records for Beizhai Tomb Group place it in Yinan County, Linyi City. Beizhai Tomb Group lies within Shandong Province at 35.5449 N, 118.4181 E.
+Records in Linyi City document Beizhai Tomb Group and Yinan County history. Local records place Beizhai Tomb Group within Yinan County history. Beizhai Tomb Group grew alongside Linyi City and Yinan County. Records for Beizhai Tomb Group place it in Yinan County, Linyi City. Beizhai Tomb Group belongs to the Eastern Han tomb heritage of Shandong Province.
 
 ## Architecture
 Beizhai Tomb Group preserves Mural Tomb details in Linyi City. Beizhai Tomb Group sits in Yinan County with Mural Tomb features. Beizhai Tomb Group combines Mural Tomb with Eastern Han tomb work in Yinan County. Beizhai Tomb Group reflects Eastern Han building practice in Yinan County. Beizhai Tomb Group and Linyi City heritage groups share Mural Tomb links.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Banjie Tower represents Buddhist Pagodas heritage in Weichang Manchu and Mongolian Autonomous County, Chengde City. Banjie Tower is part of Buddhist Pagodas heritage in Chengde City. Banjie Tower joined the national list in 2013 near Chengde City. Banjie Tower lies within Hebei Province at 41.9177 N, 117.4609 E.
+Banjie Tower is a Yuan building recorded in Chengde City. Banjie Tower is part of Buddhist Pagodas heritage in Chengde City. Banjie Tower joined the national list in 2013 near Chengde City. Banjie Tower belongs to the Yuan building heritage of Hebei Province.
 
 ## History
 Records in Chengde City document Banjie Tower and Weichang Manchu and Mongolian Autonomous County history. Banjie Tower is recorded as Yuan building in Weichang Manchu and Mongolian Autonomous County.

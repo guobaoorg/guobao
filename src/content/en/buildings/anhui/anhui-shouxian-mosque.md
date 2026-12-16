@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Shouxian Mosque is located at 32.5748 N, 116.7760 E in Shouxian County, Lu'an City, Anhui Province. Shouxian Mosque preserves Islamic Architecture features in Shouxian County. Shouxian Mosque joined the national list in 2013 near Lu'an City. Records for Shouxian Mosque place it in Shouxian County, Lu'an City.
+Shouxian Mosque is a Ming-Qing building in Shouxian County, Lu'an City, Anhui Province. Shouxian Mosque preserves Islamic Architecture features in Shouxian County. Shouxian Mosque joined the national list in 2013 near Lu'an City. Records for Shouxian Mosque place it in Shouxian County, Lu'an City.
 
 ## History
-Shouxian Mosque reflects Ming-Qing life in Shouxian County. Shouxian Mosque keeps Islamic Architecture traditions near Lu'an City. Shouxian Mosque lies within Anhui Province at 32.5748 N, 116.7760 E.
+Shouxian Mosque reflects Ming-Qing life in Shouxian County. Shouxian Mosque keeps Islamic Architecture traditions near Lu'an City. Shouxian Mosque belongs to the Ming-Qing building heritage of Anhui Province.
 
 ## Architecture
 Shouxian Mosque retains Islamic Architecture features near Shouxian County. Shouxian Mosque sits in Shouxian County with Islamic Architecture features. Shouxian Mosque and Lu'an City heritage groups share Islamic Architecture links.

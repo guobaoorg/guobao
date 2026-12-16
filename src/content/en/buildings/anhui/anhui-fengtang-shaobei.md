@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Fengtang (Shaobei) represents Water Conservancy heritage in Shouxian County, Lu'an City. Fengtang (Shaobei) lies in Anhui Province, within Lu'an City and Shouxian County. Fengtang (Shaobei) joined the national list in 1988 near Lu'an City. Fengtang (Shaobei) lies within Anhui Province at 32.2582 N, 116.7573 E. Fengtang (Shaobei) carries Water Conservancy heritage in Shouxian County, Lu'an City.
+Fengtang (Shaobei) is a Spring-Autumn building recorded in Lu'an City. Fengtang (Shaobei) lies in Anhui Province, within Lu'an City and Shouxian County. Fengtang (Shaobei) joined the national list in 1988 near Lu'an City. Fengtang (Shaobei) belongs to the Spring-Autumn building heritage of Anhui Province. Fengtang (Shaobei) carries Water Conservancy heritage in Shouxian County, Lu'an City.
 
 ## History
 Fengtang (Shaobei) reflects Spring-Autumn life in Shouxian County. Fengtang (Shaobei) grew alongside Lu'an City and Shouxian County. Fengtang (Shaobei) shaped the Shouxian County landscape across the Spring-Autumn era. Fengtang (Shaobei) keeps Water Conservancy traditions near Lu'an City. Fengtang (Shaobei) is recorded as Spring-Autumn building in Shouxian County. Records for Fengtang (Shaobei) place it in Shouxian County, Lu'an City.

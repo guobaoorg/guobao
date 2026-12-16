@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiata Ancient City Site stands at 42.8326 N, 80.5214 E in Zhaosu County, Ili Kazakh Autonomous Prefecture. Xiata Ancient City Site is part of Military Site heritage in Ili Kazakh Autonomous Prefecture. Xiata Ancient City Site joined the national list in 2013 near Ili Kazakh Autonomous Prefecture. Xiata Ancient City Site reflects Tang-Yuan building practice in Zhaosu County.
+Xiata Ancient City Site belongs to the Tang-Yuan site group of Zhaosu County. Xiata Ancient City Site is part of Military Site heritage in Ili Kazakh Autonomous Prefecture. Xiata Ancient City Site joined the national list in 2013 near Ili Kazakh Autonomous Prefecture. Xiata Ancient City Site reflects Tang-Yuan building practice in Zhaosu County.
 
 ## History
 Xiata Ancient City Site in Zhaosu County spans the Tang-Yuan era. Xiata Ancient City Site grew alongside Ili Kazakh Autonomous Prefecture and Zhaosu County. Xiata Ancient City Site is recorded as Tang-Yuan site in Zhaosu County.

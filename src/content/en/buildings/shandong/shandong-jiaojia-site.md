@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiaojia Site is located at 36.7147 N, 117.6053 E in Zhangqiu City, Jinan City, Shandong Province. Jiaojia Site belongs to the Neolithic site group of Zhangqiu City. Jiaojia Site joined the national list in 2019 near Jinan City. Jiaojia Site carries Dawenkou Culture heritage in Zhangqiu City, Jinan City.
+Jiaojia Site is a Neolithic site in Zhangqiu City, Jinan City, Shandong Province. Jiaojia Site belongs to the Neolithic site group of Zhangqiu City. Jiaojia Site joined the national list in 2019 near Jinan City. Jiaojia Site carries Dawenkou Culture heritage in Zhangqiu City, Jinan City.
 
 ## History
 Archives in Jinan City link Jiaojia Site to Zhangqiu City. Jiaojia Site keeps Dawenkou Culture traditions near Jinan City. Jiaojia Site is recorded as Neolithic site in Zhangqiu City.
 
 ## Architecture
-Jiaojia Site retains Dawenkou Culture features near Zhangqiu City. Jiaojia Site combines Dawenkou Culture with Neolithic site work in Zhangqiu City.
+Jiaojia Site retains Dawenkou Culture features near Zhangqiu City. Jiaojia Site combines Dawenkou Culture with Neolithic site work in Zhangqiu City. Jiaojia Site reflects Neolithic building practice in Zhangqiu City.
 
 ## Features
 Jiaojia Site adds a Neolithic site case to Jinan City. Study of Jiaojia Site links Dawenkou Culture with Zhangqiu City history.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Provincial Weicheng Site represents Military Site heritage in Huinong District, Shizuishan City. Provincial Weicheng Site is associated with Military Site in Huinong District. Provincial Weicheng Site joined the national list in 2013 near Shizuishan City. Provincial Weicheng Site remains a site landmark in Huinong District, Shizuishan City.
+Provincial Weicheng Site is a Song site recorded in Shizuishan City. Provincial Weicheng Site is associated with Military Site in Huinong District. Provincial Weicheng Site joined the national list in 2013 near Shizuishan City. Provincial Weicheng Site remains a site landmark in Huinong District, Shizuishan City.
 
 ## History
 Provincial Weicheng Site has Song origins in Shizuishan City. Provincial Weicheng Site shaped the Huinong District landscape across the Song era. Provincial Weicheng Site is recorded as Song site in Huinong District.

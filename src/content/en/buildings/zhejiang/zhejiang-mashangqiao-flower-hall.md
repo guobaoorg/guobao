@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Mashangqiao Flower Hall is located at 29.1842 N, 120.3823 E in Dongyang City, Jinhua City, Zhejiang Province. Mashangqiao Flower Hall is part of Sculpture heritage in Jinhua City. Mashangqiao Flower Hall joined the national list in 2013 near Jinhua City. Mashangqiao Flower Hall is recorded as Qing building in Dongyang City.
+Mashangqiao Flower Hall is a Qing building in Dongyang City, Jinhua City, Zhejiang Province. Mashangqiao Flower Hall is part of Sculpture heritage in Jinhua City. Mashangqiao Flower Hall joined the national list in 2013 near Jinhua City. Mashangqiao Flower Hall is recorded as Qing building in Dongyang City.
 
 ## History
 Mashangqiao Flower Hall in Dongyang City spans the Qing era. Mashangqiao Flower Hall keeps Sculpture traditions near Jinhua City. Mashangqiao Flower Hall and Jinhua City heritage groups share Sculpture links.

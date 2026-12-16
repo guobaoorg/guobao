@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jingju Temple Grottoes is a Tang grotto in Jingle County, Xinzhou City, Shanxi Province. Jingju Temple Grottoes is part of Buddhist Art heritage in Xinzhou City. Jingju Temple Grottoes joined the national list in 2019 near Xinzhou City. Jingju Temple Grottoes lies within Shanxi Province at 38.2354 N, 111.8670 E.
+Jingju Temple Grottoes represents Buddhist Art heritage in Jingle County, Xinzhou City. Jingju Temple Grottoes is part of Buddhist Art heritage in Xinzhou City. Jingju Temple Grottoes joined the national list in 2019 near Xinzhou City. Jingju Temple Grottoes belongs to the Tang grotto heritage of Shanxi Province.
 
 ## History
 Jingju Temple Grottoes has Tang origins in Xinzhou City. Jingju Temple Grottoes grew alongside Xinzhou City and Jingle County. Jingju Temple Grottoes and Xinzhou City heritage groups share Buddhist Art links.

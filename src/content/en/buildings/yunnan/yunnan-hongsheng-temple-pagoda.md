@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Hongsheng Temple Pagoda stands at 25.6885 N, 100.1565 E in Dali City, Dali Bai Autonomous Prefecture. Hongsheng Temple Pagoda is part of Dense-eave Style heritage in Dali Bai Autonomous Prefecture. Hongsheng Temple Pagoda joined the national list in 2013 near Dali Bai Autonomous Prefecture. Hongsheng Temple Pagoda reflects Tang-Song building practice in Dali City.
+Hongsheng Temple Pagoda belongs to the Tang-Song building group of Dali City. Hongsheng Temple Pagoda is part of Dense-eave Style heritage in Dali Bai Autonomous Prefecture. Hongsheng Temple Pagoda joined the national list in 2013 near Dali Bai Autonomous Prefecture. Hongsheng Temple Pagoda reflects Tang-Song building practice in Dali City.
 
 ## History
-Records in Dali Bai Autonomous Prefecture document Hongsheng Temple Pagoda and Dali City history. Hongsheng Temple Pagoda lies within Yunnan Province at 25.6885 N, 100.1565 E.
+Records in Dali Bai Autonomous Prefecture document Hongsheng Temple Pagoda and Dali City history. Hongsheng Temple Pagoda belongs to the Tang-Song building heritage of Yunnan Province.
 
 ## Architecture
 Hongsheng Temple Pagoda retains Dense-eave Style features near Dali City. Hongsheng Temple Pagoda sits in Dali City with Dense-eave Style features. Records for Hongsheng Temple Pagoda place it in Dali City, Dali Bai Autonomous Prefecture.

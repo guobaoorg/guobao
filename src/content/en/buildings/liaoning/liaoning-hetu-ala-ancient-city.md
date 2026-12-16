@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Hetu Ala Ancient City is located at 41.7027 N, 124.8557 E in Xinbin Manchu Autonomous County, Fushun City, Liaoning Province. Hetu Ala Ancient City is associated with Ancient City in Xinbin Manchu Autonomous County. Hetu Ala Ancient City joined the national list in 2006 near Fushun City. Hetu Ala Ancient City reflects Ming building practice in Xinbin Manchu Autonomous County.
+Hetu Ala Ancient City is a Ming site in Xinbin Manchu Autonomous County, Fushun City, Liaoning Province. Hetu Ala Ancient City is associated with Ancient City in Xinbin Manchu Autonomous County. Hetu Ala Ancient City joined the national list in 2006 near Fushun City. Hetu Ala Ancient City reflects Ming building practice in Xinbin Manchu Autonomous County.
 
 ## History
 Archives in Fushun City link Hetu Ala Ancient City to Xinbin Manchu Autonomous County. Hetu Ala Ancient City remains a site landmark in Xinbin Manchu Autonomous County, Fushun City.

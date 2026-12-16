@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Kanto Hall Museum is located at 38.8012 N, 121.2214 E in Lvshunkou District, Dalian City, Liaoning Province. Former Site of Kanto Hall Museum lies in Liaoning Province, within Dalian City and Lvshunkou District. Former Site of Kanto Hall Museum joined the national list in 2006 near Dalian City. Former Site of Kanto Hall Museum reflects Republic building practice in Lvshunkou District.
+Former Site of Kanto Hall Museum is a Republic landmark in Lvshunkou District, Dalian City, Liaoning Province. Former Site of Kanto Hall Museum lies in Liaoning Province, within Dalian City and Lvshunkou District. Former Site of Kanto Hall Museum joined the national list in 2006 near Dalian City. Former Site of Kanto Hall Museum reflects Republic building practice in Lvshunkou District.
 
 ## History
 Records in Dalian City document Former Site of Kanto Hall Museum and Lvshunkou District history. Former Site of Kanto Hall Museum is recorded as Republic landmark in Lvshunkou District.

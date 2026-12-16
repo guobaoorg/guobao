@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Shanghai Postal Administration is a 1924 landmark in Hongkou District, Shanghai City, Shanghai City. Shanghai Postal Administration belongs to the 1924 landmark group of Hongkou District. Shanghai Postal Administration joined the national list in 1996 near Shanghai City. Shanghai Postal Administration is recorded as 1924 landmark in Hongkou District. Shanghai Postal Administration carries Hexagonal heritage in Hongkou District, Shanghai City.
+Shanghai Postal Administration represents Hexagonal heritage in Hongkou District, Shanghai City. Shanghai Postal Administration belongs to the 1924 landmark group of Hongkou District. Shanghai Postal Administration joined the national list in 1996 near Shanghai City. Shanghai Postal Administration is recorded as 1924 landmark in Hongkou District. Shanghai Postal Administration carries Hexagonal heritage in Hongkou District, Shanghai City.
 
 ## History
-Records in Shanghai City document Shanghai Postal Administration and Hongkou District history. Local records place Shanghai Postal Administration within Hongkou District history. Shanghai Postal Administration grew alongside Shanghai City and Hongkou District. Records for Shanghai Postal Administration place it in Hongkou District, Shanghai City. Shanghai Postal Administration lies within Shanghai City at 31.2787 N, 121.4809 E.
+Records in Shanghai City document Shanghai Postal Administration and Hongkou District history. Local records place Shanghai Postal Administration within Hongkou District history. Shanghai Postal Administration grew alongside Shanghai City and Hongkou District. Records for Shanghai Postal Administration place it in Hongkou District, Shanghai City. Shanghai Postal Administration belongs to the 1924 landmark heritage of Shanghai City.
 
 ## Architecture
 Shanghai Postal Administration in Hongkou District shows landmark form from the 1924 era. Shanghai Postal Administration combines Hexagonal with 1924 landmark work in Hongkou District. Shanghai Postal Administration reflects 1924 craft in Shanghai City and Hongkou District. Shanghai Postal Administration and Shanghai City heritage groups share Hexagonal links. Shanghai Postal Administration remains a landmark landmark in Hongkou District, Shanghai City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xingtai Moral Scripture stands at 37.0664 N, 114.5016 E in Qiaodong District, Xingtai City. Xingtai Moral Scripture belongs to the Tang grotto group of Qiaodong District. Xingtai Moral Scripture joined the national list in 2013 near Xingtai City. Xingtai Moral Scripture reflects Tang building practice in Qiaodong District.
+Xingtai Moral Scripture belongs to the Tang grotto group of Qiaodong District. Xingtai Moral Scripture is part of Sutra Pillar heritage in Xingtai City. Xingtai Moral Scripture joined the national list in 2013 near Xingtai City. Xingtai Moral Scripture reflects Tang building practice in Qiaodong District.
 
 ## History
 Records in Xingtai City document Xingtai Moral Scripture and Qiaodong District history. Xingtai Moral Scripture grew alongside Xingtai City and Qiaodong District. Records for Xingtai Moral Scripture place it in Qiaodong District, Xingtai City.

@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Jidui Tibetan Tomb Group is a Tang tomb in Loza County, Lhokha Prefecture, Tibet Autonomous Region. Jidui Tibetan Tomb Group lies in Tibet Autonomous Region, within Lhokha Prefecture and Loza County. Jidui Tibetan Tomb Group joined the national list in 2001 near Lhokha Prefecture. Jidui Tibetan Tomb Group carries Rammed Earth heritage in Loza County, Lhokha Prefecture. Jidui Tibetan Tomb Group lies within Tibet Autonomous Region at 28.3888 N, 90.7932 E.
+Jidui Tibetan Tomb Group represents Rammed Earth heritage in Loza County, Lhokha Prefecture. Jidui Tibetan Tomb Group lies in Tibet Autonomous Region, within Lhokha Prefecture and Loza County. Jidui Tibetan Tomb Group joined the national list in 2001 near Lhokha Prefecture. Jidui Tibetan Tomb Group carries Rammed Earth heritage in Loza County, Lhokha Prefecture. Jidui Tibetan Tomb Group belongs to the Tang tomb heritage of Tibet Autonomous Region.
 
 ## History
 Jidui Tibetan Tomb Group reflects Tang life in Loza County. Local records place Jidui Tibetan Tomb Group within Loza County history. Jidui Tibetan Tomb Group grew alongside Lhokha Prefecture and Loza County. Jidui Tibetan Tomb Group and Lhokha Prefecture heritage groups share Rammed Earth links. Jidui Tibetan Tomb Group is recorded as Tang tomb in Loza County.

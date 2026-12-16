@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiaxing Wensheng Monastery and Catholic Church is a 1903、1930 landmark in Nanhu District, Jiaxing City, Zhejiang Province. Jiaxing Wensheng Monastery and Catholic Church preserves Church features in Nanhu District. Jiaxing Wensheng Monastery and Catholic Church joined the national list in 2013 near Jiaxing City. Jiaxing Wensheng Monastery and Catholic Church lies within Zhejiang Province at 30.7789 N, 120.7525 E.
+Jiaxing Wensheng Monastery and Catholic Church represents Church heritage in Nanhu District, Jiaxing City. Jiaxing Wensheng Monastery and Catholic Church preserves Church features in Nanhu District. Jiaxing Wensheng Monastery and Catholic Church joined the national list in 2013 near Jiaxing City. Jiaxing Wensheng Monastery and Catholic Church belongs to the 1903、1930 landmark heritage of Zhejiang Province.
 
 ## History
 Jiaxing Wensheng Monastery and Catholic Church has 1903、1930 origins in Jiaxing City. Jiaxing Wensheng Monastery and Catholic Church keeps Church traditions near Jiaxing City.

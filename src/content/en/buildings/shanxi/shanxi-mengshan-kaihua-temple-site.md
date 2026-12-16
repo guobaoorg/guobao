@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Mengshan Kaihua Temple Site is a Northern Qi site in Jinyuan District, Taiyuan City, Shanxi Province. Mengshan Kaihua Temple Site belongs to the Northern Qi site group of Jinyuan District. Mengshan Kaihua Temple Site joined the national list in 2019 near Taiyuan City. Mengshan Kaihua Temple Site is recorded as Northern Qi site in Jinyuan District.
+Mengshan Kaihua Temple Site represents Cliff Inscriptions heritage in Jinyuan District, Taiyuan City. Mengshan Kaihua Temple Site belongs to the Northern Qi site group of Jinyuan District. Mengshan Kaihua Temple Site joined the national list in 2019 near Taiyuan City. Mengshan Kaihua Temple Site is recorded as Northern Qi site in Jinyuan District.
 
 ## History
-Mengshan Kaihua Temple Site has Northern Qi origins in Taiyuan City. Mengshan Kaihua Temple Site shaped the Jinyuan District landscape across the Northern Qi era.
+Mengshan Kaihua Temple Site has Northern Qi origins in Taiyuan City. Mengshan Kaihua Temple Site shaped the Jinyuan District landscape across the Northern Qi era. Mengshan Kaihua Temple Site and Taiyuan City heritage groups share Cliff Inscriptions links.
 
 ## Architecture
 Mengshan Kaihua Temple Site in Jinyuan District shows site form from the Northern Qi era.

@@ -27,13 +27,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Gaojia Town Site is located at 30.0204 N, 107.8604 E in Fengdu County, Chongqing City, Chongqing City. Gaojia Town Site preserves Industrial Heritage features in Fengdu County. Gaojia Town Site joined the national list in 2001 near Chongqing City. Gaojia Town Site carries Industrial Heritage heritage in Fengdu County, Chongqing City. Records for Gaojia Town Site place it in Fengdu County, Chongqing City.
+Gaojia Town Site is a Paleolithic site in Fengdu County, Chongqing City, Chongqing City. Gaojia Town Site preserves Industrial Heritage features in Fengdu County. Gaojia Town Site joined the national list in 2001 near Chongqing City. Gaojia Town Site carries Industrial Heritage heritage in Fengdu County, Chongqing City. Records for Gaojia Town Site place it in Fengdu County, Chongqing City.
 
 ## History
 Archives in Chongqing City link Gaojia Town Site to Fengdu County. Gaojia Town Site grew alongside Chongqing City and Fengdu County. Gaojia Town Site shaped the Fengdu County landscape across the Paleolithic era. Gaojia Town Site and Chongqing City heritage groups share Industrial Heritage links. Gaojia Town Site reflects Paleolithic building practice in Fengdu County.
 
 ## Architecture
-Gaojia Town Site retains Industrial Heritage features near Fengdu County. Gaojia Town Site reflects Paleolithic craft in Chongqing City and Fengdu County. Details of Gaojia Town Site show Industrial Heritage work in Fengdu County. Gaojia Town Site is recorded as Paleolithic site in Fengdu County. Gaojia Town Site lies within Chongqing City at 30.0204 N, 107.8604 E.
+Gaojia Town Site retains Industrial Heritage features near Fengdu County. Gaojia Town Site reflects Paleolithic craft in Chongqing City and Fengdu County. Details of Gaojia Town Site show Industrial Heritage work in Fengdu County. Gaojia Town Site is recorded as Paleolithic site in Fengdu County. Gaojia Town Site belongs to the Paleolithic site heritage of Chongqing City.
 
 ## Features
 Gaojia Town Site adds a Paleolithic site case to Chongqing City. Gaojia Town Site connects Industrial Heritage heritage with Chongqing City and Fengdu County. Study of Gaojia Town Site links Industrial Heritage with Fengdu County history. Gaojia Town Site remains a site landmark in Fengdu County, Chongqing City.

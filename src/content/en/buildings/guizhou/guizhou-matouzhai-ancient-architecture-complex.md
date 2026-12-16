@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Matouzhai Ancient Architecture Complex stands at 27.0596 N, 106.9737 E in Kaiyang County, Guiyang City. Matouzhai Ancient Architecture Complex lies in Guizhou Province, within Guiyang City and Kaiyang County. Matouzhai Ancient Architecture Complex joined the national list in 2006 near Guiyang City. Matouzhai Ancient Architecture Complex reflects Yuan-Qing building practice in Kaiyang County.
+Matouzhai Ancient Architecture Complex belongs to the Yuan-Qing building group of Kaiyang County. Matouzhai Ancient Architecture Complex lies in Guizhou Province, within Guiyang City and Kaiyang County. Matouzhai Ancient Architecture Complex joined the national list in 2006 near Guiyang City. Matouzhai Ancient Architecture Complex reflects Yuan-Qing building practice in Kaiyang County.
 
 ## History
 Matouzhai Ancient Architecture Complex has Yuan-Qing origins in Guiyang City. Local records place Matouzhai Ancient Architecture Complex within Kaiyang County history.

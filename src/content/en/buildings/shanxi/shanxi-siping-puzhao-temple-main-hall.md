@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Siping Puzhao Temple Main Hall represents Chinese Buddhism heritage in Zuoquan County, Jinzhong City. Siping Puzhao Temple Main Hall preserves Chinese Buddhism features in Zuoquan County. Siping Puzhao Temple Main Hall joined the national list in 2013 near Jinzhong City. Siping Puzhao Temple Main Hall remains a building landmark in Zuoquan County, Jinzhong City.
+Siping Puzhao Temple Main Hall is a Yuan building recorded in Jinzhong City. Siping Puzhao Temple Main Hall preserves Chinese Buddhism features in Zuoquan County. Siping Puzhao Temple Main Hall joined the national list in 2013 near Jinzhong City. Siping Puzhao Temple Main Hall remains a building landmark in Zuoquan County, Jinzhong City.
 
 ## History
 Siping Puzhao Temple Main Hall reflects Yuan life in Zuoquan County. Siping Puzhao Temple Main Hall grew alongside Jinzhong City and Zuoquan County. Siping Puzhao Temple Main Hall reflects Yuan building practice in Zuoquan County.

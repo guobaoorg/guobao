@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shanji Pagoda of Tianwang Temple represents Pavilion Style heritage in Huixian County, Xinxiang City. Shanji Pagoda of Tianwang Temple is associated with Pavilion Style in Huixian County. Shanji Pagoda of Tianwang Temple joined the national list in 2013 near Xinxiang City. Shanji Pagoda of Tianwang Temple reflects Yuan building practice in Huixian County.
+Shanji Pagoda of Tianwang Temple is a Yuan building recorded in Xinxiang City. Shanji Pagoda of Tianwang Temple is associated with Pavilion Style in Huixian County. Shanji Pagoda of Tianwang Temple joined the national list in 2013 near Xinxiang City. Shanji Pagoda of Tianwang Temple reflects Yuan building practice in Huixian County.
 
 ## History
 Records in Xinxiang City document Shanji Pagoda of Tianwang Temple and Huixian County history. Shanji Pagoda of Tianwang Temple is recorded as Yuan building in Huixian County.

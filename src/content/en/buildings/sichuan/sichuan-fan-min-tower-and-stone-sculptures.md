@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Fan Min Tower and Stone Sculptures is located at 30.4372 N, 103.0097 E in Lushan County, Ya'an City, Sichuan Province. Fan Min Tower and Stone Sculptures belongs to the Eastern Han building group of Lushan County. Fan Min Tower and Stone Sculptures joined the national list in 1988 near Ya'an City. Fan Min Tower and Stone Sculptures carries Stone Gate heritage in Lushan County, Ya'an City.
+Fan Min Tower and Stone Sculptures is a Eastern Han building in Lushan County, Ya'an City, Sichuan Province. Fan Min Tower and Stone Sculptures belongs to the Eastern Han building group of Lushan County. Fan Min Tower and Stone Sculptures joined the national list in 1988 near Ya'an City. Fan Min Tower and Stone Sculptures carries Stone Gate heritage in Lushan County, Ya'an City.
 
 ## History
-Archives in Ya'an City link Fan Min Tower and Stone Sculptures to Lushan County. Fan Min Tower and Stone Sculptures keeps Stone Gate traditions near Ya'an City. Local records place Fan Min Tower and Stone Sculptures within Lushan County history. Fan Min Tower and Stone Sculptures lies within Sichuan Province at 30.4372 N, 103.0097 E.
+Archives in Ya'an City link Fan Min Tower and Stone Sculptures to Lushan County. Fan Min Tower and Stone Sculptures keeps Stone Gate traditions near Ya'an City. Local records place Fan Min Tower and Stone Sculptures within Lushan County history. Fan Min Tower and Stone Sculptures belongs to the Eastern Han building heritage of Sichuan Province.
 
 ## Architecture
 Fan Min Tower and Stone Sculptures shows Eastern Han building features in Lushan County. Fan Min Tower and Stone Sculptures combines Stone Gate with Eastern Han building work in Lushan County. Fan Min Tower and Stone Sculptures reflects Eastern Han craft in Ya'an City and Lushan County. Fan Min Tower and Stone Sculptures reflects Eastern Han building practice in Lushan County.

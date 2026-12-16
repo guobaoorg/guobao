@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jian'ou Dongyue Temple represents Taoist Architecture heritage in Jian'ou City, Nanping City. Jian'ou Dongyue Temple preserves Taoist Architecture features in Jian'ou City. Jian'ou Dongyue Temple joined the national list in 2006 near Nanping City. Jian'ou Dongyue Temple remains a building landmark in Jian'ou City, Nanping City.
+Jian'ou Dongyue Temple is a Qing building recorded in Nanping City. Jian'ou Dongyue Temple preserves Taoist Architecture features in Jian'ou City. Jian'ou Dongyue Temple joined the national list in 2006 near Nanping City. Jian'ou Dongyue Temple remains a building landmark in Jian'ou City, Nanping City.
 
 ## History
 Jian'ou Dongyue Temple in Jian'ou City spans the Qing era. Local records place Jian'ou Dongyue Temple within Jian'ou City history. Records for Jian'ou Dongyue Temple place it in Jian'ou City, Nanping City.

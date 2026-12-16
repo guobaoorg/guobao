@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiexiu Wuyue Temple represents Imperial Architecture heritage in Jiexiu City, Jinzhong City. Jiexiu Wuyue Temple preserves Imperial Architecture features in Jiexiu City. Jiexiu Wuyue Temple joined the national list in 2006 near Jinzhong City. Jiexiu Wuyue Temple carries Imperial Architecture heritage in Jiexiu City, Jinzhong City.
+Jiexiu Wuyue Temple is a Qing building recorded in Jinzhong City. Jiexiu Wuyue Temple preserves Imperial Architecture features in Jiexiu City. Jiexiu Wuyue Temple joined the national list in 2006 near Jinzhong City. Jiexiu Wuyue Temple carries Imperial Architecture heritage in Jiexiu City, Jinzhong City.
 
 ## History
 Jiexiu Wuyue Temple reflects Qing life in Jiexiu City. Local records place Jiexiu Wuyue Temple within Jiexiu City history. Records for Jiexiu Wuyue Temple place it in Jiexiu City, Jinzhong City.
 
 ## Architecture
-Jiexiu Wuyue Temple in Jiexiu City shows building form from the Qing era. Jiexiu Wuyue Temple lies within Shanxi Province at 37.0267 N, 111.9182 E.
+Jiexiu Wuyue Temple in Jiexiu City shows building form from the Qing era. Jiexiu Wuyue Temple belongs to the Qing building heritage of Shanxi Province.
 
 ## Features
 Jiexiu Wuyue Temple adds a Qing building case to Jinzhong City. Jiexiu Wuyue Temple brings Imperial Architecture heritage into Jinzhong City focus.

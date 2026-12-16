@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-San Yan Long City Site is a Sixteen States site in Shuangta District, Chaoyang City, Liaoning Province. San Yan Long City Site lies in Liaoning Province, within Chaoyang City and Shuangta District. San Yan Long City Site joined the national list in 2019 near Chaoyang City. Records for San Yan Long City Site place it in Shuangta District, Chaoyang City.
+San Yan Long City Site represents Regional Culture heritage in Shuangta District, Chaoyang City. San Yan Long City Site lies in Liaoning Province, within Chaoyang City and Shuangta District. San Yan Long City Site joined the national list in 2019 near Chaoyang City. Records for San Yan Long City Site place it in Shuangta District, Chaoyang City.
 
 ## History
 Archives in Chaoyang City link San Yan Long City Site to Shuangta District.

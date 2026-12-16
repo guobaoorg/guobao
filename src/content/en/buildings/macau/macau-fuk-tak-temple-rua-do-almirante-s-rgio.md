@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Fuk Tak Temple (Rua do Almirante Sérgio) is a Ming (16th-17th monument in Peninsula, Peninsula, Macau Special Administrative Region. Fuk Tak Temple (Rua do Almirante Sérgio) lies in Macau Special Administrative Region, within Peninsula and Peninsula. Fuk Tak Temple (Rua do Almirante Sérgio) is protected under the national register listing from 1992 near Peninsula. Fuk Tak Temple (Rua do Almirante Sérgio) remains a monument landmark in Peninsula, Peninsula.
+Fuk Tak Temple (Rua do Almirante Sérgio) represents Rammed Earth heritage in Peninsula, Peninsula. Fuk Tak Temple (Rua do Almirante Sérgio) lies in Macau Special Administrative Region, within Peninsula and Peninsula. Fuk Tak Temple (Rua do Almirante Sérgio) is protected under the national register listing from 1992 near Peninsula. Fuk Tak Temple (Rua do Almirante Sérgio) remains a monument landmark in Peninsula, Peninsula.
 
 ## History
-Fuk Tak Temple (Rua do Almirante Sérgio) in Peninsula spans the Ming (16th-17th era. Fuk Tak Temple (Rua do Almirante Sérgio) lies within Macau Special Administrative Region at 22.1910 N, 113.5684 E.
+Fuk Tak Temple (Rua do Almirante Sérgio) in Peninsula spans the Ming (16th-17th era. Fuk Tak Temple (Rua do Almirante Sérgio) belongs to the Ming (16th-17th monument heritage of Macau Special Administrative Region.
 
 ## Architecture
 Fuk Tak Temple (Rua do Almirante Sérgio) preserves Rammed Earth details in Peninsula.

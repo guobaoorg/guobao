@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qi Jiguang Temple and Qi Jiguang Tomb is located at 37.8098 N, 120.7539 E in Penglai City, Yantai City, Shandong Province. Qi Jiguang Temple and Qi Jiguang Tomb belongs to the Ming-Qing building group of Penglai City. Qi Jiguang Temple and Qi Jiguang Tomb joined the national list in 2013 near Yantai City. Records for Qi Jiguang Temple and Qi Jiguang Tomb place it in Penglai City, Yantai City.
+Qi Jiguang Temple and Qi Jiguang Tomb is a Ming-Qing building in Penglai City, Yantai City, Shandong Province. Qi Jiguang Temple and Qi Jiguang Tomb belongs to the Ming-Qing building group of Penglai City. Qi Jiguang Temple and Qi Jiguang Tomb joined the national list in 2013 near Yantai City. Records for Qi Jiguang Temple and Qi Jiguang Tomb place it in Penglai City, Yantai City.
 
 ## History
 Archives in Yantai City link Qi Jiguang Temple and Qi Jiguang Tomb to Penglai City. Qi Jiguang Temple and Qi Jiguang Tomb remains a building landmark in Penglai City, Yantai City.

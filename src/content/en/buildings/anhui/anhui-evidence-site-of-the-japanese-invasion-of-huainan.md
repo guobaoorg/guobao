@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Evidence Site of the Japanese Invasion of Huainan is a 1938—1943 landmark in Datong District, Huainan City, Anhui Province. Evidence Site of the Japanese Invasion of Huainan is associated with Red Tourism in Datong District. Evidence Site of the Japanese Invasion of Huainan joined the national list in 2013 near Huainan City. Evidence Site of the Japanese Invasion of Huainan lies within Anhui Province at 32.6334 N, 117.0476 E.
+Evidence Site of the Japanese Invasion of Huainan represents Red Tourism heritage in Datong District, Huainan City. Evidence Site of the Japanese Invasion of Huainan is associated with Red Tourism in Datong District. Evidence Site of the Japanese Invasion of Huainan joined the national list in 2013 near Huainan City. Evidence Site of the Japanese Invasion of Huainan belongs to the 1938—1943 landmark heritage of Anhui Province.
 
 ## History
 Evidence Site of the Japanese Invasion of Huainan reflects 1938—1943 life in Datong District. Evidence Site of the Japanese Invasion of Huainan is recorded as 1938—1943 landmark in Datong District.
 
 ## Architecture
-At 32.6334 N, 117.0476 E, Evidence Site of the Japanese Invasion of Huainan shows landmark form.
+Evidence Site of the Japanese Invasion of Huainan shows 1938—1943 landmark form in Datong District.
 
 ## Features
 Evidence Site of the Japanese Invasion of Huainan stands as a 1938—1943 landmark in Huainan City.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiedun Zhuzong Site is located at 28.3895 N, 90.8588 E in Loza County, Shannan Region, Tibet Autonomous Region. Jiedun Zhuzong Site belongs to the Yuan and site group of Loza County. Jiedun Zhuzong Site joined the national list in 2019 near Shannan Region. Jiedun Zhuzong Site remains a site landmark in Loza County, Shannan Region.
+Jiedun Zhuzong Site is a Yuan and site in Loza County, Shannan Region, Tibet Autonomous Region. Jiedun Zhuzong Site belongs to the Yuan and site group of Loza County. Jiedun Zhuzong Site joined the national list in 2019 near Shannan Region. Jiedun Zhuzong Site remains a site landmark in Loza County, Shannan Region.
 
 ## History
 Records in Shannan Region document Jiedun Zhuzong Site and Loza County history. Jiedun Zhuzong Site grew alongside Shannan Region and Loza County.

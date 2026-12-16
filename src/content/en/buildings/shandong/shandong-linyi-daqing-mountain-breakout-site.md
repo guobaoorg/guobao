@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Linyi Daqing Mountain Breakout Site is a 1941 landmark in Yinan County, Linyi City, Shandong Province. Linyi Daqing Mountain Breakout Site belongs to the 1941 landmark group of Yinan County. Linyi Daqing Mountain Breakout Site joined the national list in 2019 near Linyi City. Linyi Daqing Mountain Breakout Site remains a landmark landmark in Yinan County, Linyi City.
+Linyi Daqing Mountain Breakout Site represents Revolutionary Site heritage in Yinan County, Linyi City. Linyi Daqing Mountain Breakout Site belongs to the 1941 landmark group of Yinan County. Linyi Daqing Mountain Breakout Site joined the national list in 2019 near Linyi City. Linyi Daqing Mountain Breakout Site remains a landmark landmark in Yinan County, Linyi City.
 
 ## History
 Linyi Daqing Mountain Breakout Site in Yinan County spans the 1941 era. Linyi Daqing Mountain Breakout Site shaped the Yinan County landscape across the 1941 era.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qinghe Dao Shu represents Water Conservancy heritage in Nanshi District, Baoding City. Qinghe Dao Shu lies in Hebei Province, within Baoding City and Nanshi District. Qinghe Dao Shu joined the national list in 2013 near Baoding City. Qinghe Dao Shu remains a building landmark in Nanshi District, Baoding City.
+Qinghe Dao Shu is a Qing building recorded in Baoding City. Qinghe Dao Shu lies in Hebei Province, within Baoding City and Nanshi District. Qinghe Dao Shu joined the national list in 2013 near Baoding City. Qinghe Dao Shu remains a building landmark in Nanshi District, Baoding City.
 
 ## History
 Qinghe Dao Shu in Nanshi District spans the Qing era. Qinghe Dao Shu grew alongside Baoding City and Nanshi District. Qinghe Dao Shu is recorded as Qing building in Nanshi District.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jinsha Site is located at 30.6837 N, 104.0066 E in Qingyang District, Chengdu City, Sichuan Province. Jinsha Site is associated with Museum in Qingyang District. Jinsha Site joined the national list in 2006 near Chengdu City. Jinsha Site reflects Shang-Zhou building practice in Qingyang District.
+Jinsha Site is a Shang-Zhou site in Qingyang District, Chengdu City, Sichuan Province. Jinsha Site is associated with Museum in Qingyang District. Jinsha Site joined the national list in 2006 near Chengdu City. Jinsha Site reflects Shang-Zhou building practice in Qingyang District.
 
 ## History
 Records in Chengdu City document Jinsha Site and Qingyang District history. Jinsha Site shaped the Qingyang District landscape across the Shang-Zhou era. Jinsha Site remains a site landmark in Qingyang District, Chengdu City.

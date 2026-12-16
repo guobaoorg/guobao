@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Kaifeng Dongda Temple stands at 34.7948 N, 114.3587 E in Kaifeng Municipal District, Kaifeng City. Kaifeng Dongda Temple belongs to the Qing building group of Kaifeng Municipal District. Kaifeng Dongda Temple joined the national list in 2006 near Kaifeng City. Kaifeng Dongda Temple remains a building landmark in Kaifeng Municipal District, Kaifeng City.
+Kaifeng Dongda Temple belongs to the Qing building group of Kaifeng Municipal District. Kaifeng Dongda Temple is part of Islamic Architecture heritage in Kaifeng City. Kaifeng Dongda Temple joined the national list in 2006 near Kaifeng City. Kaifeng Dongda Temple remains a building landmark in Kaifeng Municipal District, Kaifeng City.
 
 ## History
-Records in Kaifeng City document Kaifeng Dongda Temple and Kaifeng Municipal District history. Kaifeng Dongda Temple lies within Henan Province at 34.7948 N, 114.3587 E.
+Records in Kaifeng City document Kaifeng Dongda Temple and Kaifeng Municipal District history. Kaifeng Dongda Temple belongs to the Qing building heritage of Henan Province.
 
 ## Architecture
 Kaifeng Dongda Temple in Kaifeng Municipal District shows building form from the Qing era. Records for Kaifeng Dongda Temple place it in Kaifeng Municipal District, Kaifeng City.

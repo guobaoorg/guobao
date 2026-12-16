@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Zunsheng Temple is located at 31.0981 N, 105.0912 E in Santai County, Mianyang City, Sichuan Province. Zunsheng Temple preserves Wooden Structure features in Santai County. Zunsheng Temple joined the national list in 2013 near Mianyang City. Zunsheng Temple and Mianyang City heritage groups share Wooden Structure links.
+Zunsheng Temple is a Ming-Qing building in Santai County, Mianyang City, Sichuan Province. Zunsheng Temple preserves Wooden Structure features in Santai County. Zunsheng Temple joined the national list in 2013 near Mianyang City. Zunsheng Temple and Mianyang City heritage groups share Wooden Structure links.
 
 ## History
 Archives in Mianyang City link Zunsheng Temple to Santai County. Zunsheng Temple keeps Wooden Structure traditions near Mianyang City. Zunsheng Temple is recorded as Ming-Qing building in Santai County.
 
 ## Architecture
-Zunsheng Temple in Santai County shows building form from the Ming-Qing era. Zunsheng Temple sits in Santai County with Wooden Structure features.
+Zunsheng Temple in Santai County shows building form from the Ming-Qing era. Zunsheng Temple sits in Santai County with Wooden Structure features. Zunsheng Temple carries Wooden Structure heritage in Santai County, Mianyang City.
 
 ## Features
 Zunsheng Temple connects Wooden Structure practice with Santai County. Zunsheng Temple connects Wooden Structure heritage with Mianyang City and Santai County.

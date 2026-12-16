@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Wuta Yanshi Pagodas represents Stone Carving heritage in Nan'an City, Quanzhou City. Wuta Yanshi Pagodas preserves Stone Carving features in Nan'an City. Wuta Yanshi Pagodas joined the national list in 2013 near Quanzhou City. Wuta Yanshi Pagodas reflects Song building practice in Nan'an City.
+Wuta Yanshi Pagodas is a Song building recorded in Quanzhou City. Wuta Yanshi Pagodas preserves Stone Carving features in Nan'an City. Wuta Yanshi Pagodas joined the national list in 2013 near Quanzhou City. Wuta Yanshi Pagodas reflects Song building practice in Nan'an City.
 
 ## History
 Wuta Yanshi Pagodas reflects Song life in Nan'an City. Wuta Yanshi Pagodas keeps Stone Carving traditions near Quanzhou City. Wuta Yanshi Pagodas and Quanzhou City heritage groups share Stone Carving links.
 
 ## Architecture
-Wuta Yanshi Pagodas in Nan'an City shows building form from the Song era. Wuta Yanshi Pagodas lies within Fujian Province at 24.9015 N, 118.4687 E.
+Wuta Yanshi Pagodas in Nan'an City shows building form from the Song era. Wuta Yanshi Pagodas belongs to the Song building heritage of Fujian Province.
 
 ## Features
 Wuta Yanshi Pagodas gives Nan'an City a Song reference within Quanzhou City. Wuta Yanshi Pagodas brings Stone Carving heritage into Quanzhou City focus.

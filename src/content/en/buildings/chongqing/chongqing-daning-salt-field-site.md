@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Daning Salt Field Site represents Industrial Heritage heritage in Wuxi County, Chongqing City. Daning Salt Field Site belongs to the Republic site group of Wuxi County. Daning Salt Field Site joined the national list in 2019 near Chongqing City. Daning Salt Field Site reflects Republic building practice in Wuxi County.
+Daning Salt Field Site is a Republic site recorded in Chongqing City. Daning Salt Field Site belongs to the Republic site group of Wuxi County. Daning Salt Field Site joined the national list in 2019 near Chongqing City. Daning Salt Field Site reflects Republic building practice in Wuxi County.
 
 ## History
 Archives in Chongqing City link Daning Salt Field Site to Wuxi County. Daning Salt Field Site grew alongside Chongqing City and Wuxi County.

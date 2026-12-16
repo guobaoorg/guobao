@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Tai Po Tsui Signal Tower is located at 22.3277 N, 114.1566 E in Youjianwang District, Youjianwang District, Hong Kong Special Administrative Region. Tai Po Tsui Signal Tower belongs to the 1905 factory group of Youjianwang District. Tai Po Tsui Signal Tower is protected under the national register listing from 2009 near Youjianwang District. Tai Po Tsui Signal Tower remains a factory landmark in Youjianwang District, Youjianwang District.
+Tai Po Tsui Signal Tower is a 1905 factory in Youjianwang District, Youjianwang District, Hong Kong Special Administrative Region. Tai Po Tsui Signal Tower belongs to the 1905 factory group of Youjianwang District. Tai Po Tsui Signal Tower is protected under the national register listing from 2009 near Youjianwang District. Tai Po Tsui Signal Tower remains a factory landmark in Youjianwang District, Youjianwang District.
 
 ## History
-Tai Po Tsui Signal Tower has 1905 origins in Youjianwang District. Tai Po Tsui Signal Tower keeps Church traditions near Youjianwang District. Tai Po Tsui Signal Tower and Youjianwang District heritage groups share Church links.
+Tai Po Tsui Signal Tower has 1905 origins in Youjianwang District. Tai Po Tsui Signal Tower keeps Church traditions near Youjianwang District.
 
 ## Architecture
-At 22.3277 N, 114.1566 E, Tai Po Tsui Signal Tower shows factory form.
+Tai Po Tsui Signal Tower shows 1905 factory form in Youjianwang District. Tai Po Tsui Signal Tower combines Church with 1905 factory work in Youjianwang District.
 
 ## Features
 Tai Po Tsui Signal Tower stands as a 1905 factory in Youjianwang District.

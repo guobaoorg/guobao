@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Pu Jiu Temple Pagoda represents Buddhist Pagodas heritage in Yongji City, Yuncheng City. Pu Jiu Temple Pagoda is part of Buddhist Pagodas heritage in Yuncheng City. Pu Jiu Temple Pagoda joined the national list in 2019 near Yuncheng City. Pu Jiu Temple Pagoda remains a building landmark in Yongji City, Yuncheng City.
+Pu Jiu Temple Pagoda is a Ming building recorded in Yuncheng City. Pu Jiu Temple Pagoda is part of Buddhist Pagodas heritage in Yuncheng City. Pu Jiu Temple Pagoda joined the national list in 2019 near Yuncheng City. Pu Jiu Temple Pagoda remains a building landmark in Yongji City, Yuncheng City.
 
 ## History
 Pu Jiu Temple Pagoda reflects Ming life in Yongji City. Pu Jiu Temple Pagoda grew alongside Yuncheng City and Yongji City.

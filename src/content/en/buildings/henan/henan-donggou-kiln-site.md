@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Donggou Kiln Site represents Kiln Site heritage in Ruzhou City, Pingdingshan City. Donggou Kiln Site is part of Kiln Site heritage in Pingdingshan City. Donggou Kiln Site joined the national list in 2019 near Pingdingshan City. Donggou Kiln Site carries Kiln Site heritage in Ruzhou City, Pingdingshan City.
+Donggou Kiln Site is a Jin and site recorded in Pingdingshan City. Donggou Kiln Site is part of Kiln Site heritage in Pingdingshan City. Donggou Kiln Site joined the national list in 2019 near Pingdingshan City. Donggou Kiln Site carries Kiln Site heritage in Ruzhou City, Pingdingshan City.
 
 ## History
-Donggou Kiln Site has Jin and origins in Pingdingshan City. Donggou Kiln Site keeps Kiln Site traditions near Pingdingshan City. Donggou Kiln Site lies within Henan Province at 34.1686 N, 112.8385 E.
+Donggou Kiln Site has Jin and origins in Pingdingshan City. Donggou Kiln Site keeps Kiln Site traditions near Pingdingshan City. Donggou Kiln Site belongs to the Jin and site heritage of Henan Province.
 
 ## Architecture
 Donggou Kiln Site in Ruzhou City shows site form from the Jin and era.

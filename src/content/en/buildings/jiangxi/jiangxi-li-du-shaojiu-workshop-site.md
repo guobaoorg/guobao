@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Li Du Shaojiu Workshop Site is located at 28.2272 N, 116.1645 E in Jinxian County, Nanchang City, Jiangxi Province. Li Du Shaojiu Workshop Site preserves Industrial Heritage features in Jinxian County. Li Du Shaojiu Workshop Site joined the national list in 2006 near Nanchang City. Li Du Shaojiu Workshop Site lies within Jiangxi Province at 28.2272 N, 116.1645 E.
+Li Du Shaojiu Workshop Site is a Yuan-Qing site in Jinxian County, Nanchang City, Jiangxi Province. Li Du Shaojiu Workshop Site preserves Industrial Heritage features in Jinxian County. Li Du Shaojiu Workshop Site joined the national list in 2006 near Nanchang City. Li Du Shaojiu Workshop Site belongs to the Yuan-Qing site heritage of Jiangxi Province.
 
 ## History
 Li Du Shaojiu Workshop Site has Yuan-Qing origins in Nanchang City. Local records place Li Du Shaojiu Workshop Site within Jinxian County history.

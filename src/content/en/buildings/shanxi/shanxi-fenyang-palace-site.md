@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fenyang Palace Site is located at 39.0007 N, 112.2981 E in Ningwu County, Xinzhou City, Shanxi Province. Fenyang Palace Site lies in Shanxi Province, within Xinzhou City and Ningwu County. Fenyang Palace Site joined the national list in 2019 near Xinzhou City. Fenyang Palace Site is recorded as Sui site in Ningwu County.
+Fenyang Palace Site is a Sui site in Ningwu County, Xinzhou City, Shanxi Province. Fenyang Palace Site lies in Shanxi Province, within Xinzhou City and Ningwu County. Fenyang Palace Site joined the national list in 2019 near Xinzhou City. Fenyang Palace Site is recorded as Sui site in Ningwu County.
 
 ## History
 Fenyang Palace Site reflects Sui life in Ningwu County. Fenyang Palace Site shaped the Ningwu County landscape across the Sui era.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fan Zhongyan Tomb represents Celebrity Tomb heritage in Yichuan Prefecture, Luoyang City. Fan Zhongyan Tomb belongs to the Song tomb group of Yichuan Prefecture. Fan Zhongyan Tomb joined the national list in 2006 near Luoyang City. Fan Zhongyan Tomb lies within Henan Province at 34.4935 N, 112.5421 E.
+Fan Zhongyan Tomb is a Song tomb recorded in Luoyang City. Fan Zhongyan Tomb belongs to the Song tomb group of Yichuan Prefecture. Fan Zhongyan Tomb joined the national list in 2006 near Luoyang City. Fan Zhongyan Tomb belongs to the Song tomb heritage of Henan Province.
 
 ## History
 Records in Luoyang City document Fan Zhongyan Tomb and Yichuan Prefecture history. Local records place Fan Zhongyan Tomb within Yichuan Prefecture history. Fan Zhongyan Tomb reflects Song building practice in Yichuan Prefecture.

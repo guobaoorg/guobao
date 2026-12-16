@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shaoxing Noble Tombs of Yue State stands at 30.0844 N, 120.4907 E in Shaoxing County, Shaoxing City. Shaoxing Noble Tombs of Yue State lies in Zhejiang Province, within Shaoxing City and Shaoxing County. Shaoxing Noble Tombs of Yue State joined the national list in 2013 near Shaoxing City. Shaoxing Noble Tombs of Yue State reflects Spring-Warring building practice in Shaoxing County.
+Shaoxing Noble Tombs of Yue State belongs to the Spring-Warring tomb group of Shaoxing County. Shaoxing Noble Tombs of Yue State lies in Zhejiang Province, within Shaoxing City and Shaoxing County. Shaoxing Noble Tombs of Yue State joined the national list in 2013 near Shaoxing City. Shaoxing Noble Tombs of Yue State reflects Spring-Warring building practice in Shaoxing County.
 
 ## History
 Records in Shaoxing City document Shaoxing Noble Tombs of Yue State and Shaoxing County history. Shaoxing Noble Tombs of Yue State and Shaoxing City heritage groups share Ancient Tomb links.

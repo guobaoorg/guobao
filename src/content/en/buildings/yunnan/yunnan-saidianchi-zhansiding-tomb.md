@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Saidianchi Zhansiding Tomb is a Republic tomb in Guandu District, Kunming City, Yunnan Province. Saidianchi Zhansiding Tomb belongs to the Republic tomb group of Guandu District. Saidianchi Zhansiding Tomb joined the national list in 2019 near Kunming City. Saidianchi Zhansiding Tomb reflects Republic building practice in Guandu District.
+Saidianchi Zhansiding Tomb represents Stone Structure heritage in Guandu District, Kunming City. Saidianchi Zhansiding Tomb belongs to the Republic tomb group of Guandu District. Saidianchi Zhansiding Tomb joined the national list in 2019 near Kunming City. Saidianchi Zhansiding Tomb reflects Republic building practice in Guandu District.
 
 ## History
-Records in Kunming City document Saidianchi Zhansiding Tomb and Guandu District history. Saidianchi Zhansiding Tomb shaped the Guandu District landscape across the Republic era. Saidianchi Zhansiding Tomb lies within Yunnan Province at 25.0181 N, 102.7423 E.
+Records in Kunming City document Saidianchi Zhansiding Tomb and Guandu District history. Saidianchi Zhansiding Tomb shaped the Guandu District landscape across the Republic era. Saidianchi Zhansiding Tomb belongs to the Republic tomb heritage of Yunnan Province.
 
 ## Architecture
 Saidianchi Zhansiding Tomb preserves Stone Structure details in Kunming City. Saidianchi Zhansiding Tomb combines Stone Structure with Republic tomb work in Guandu District.

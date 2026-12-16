@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xishan Bridge is a Southern Song building in Jiande City, Hangzhou City, Zhejiang Province. Xishan Bridge is part of Bridge heritage in Hangzhou City. Xishan Bridge joined the national list in 2013 near Hangzhou City. Xishan Bridge lies within Zhejiang Province at 29.4774 N, 119.2762 E.
+Xishan Bridge represents Bridge heritage in Jiande City, Hangzhou City. Xishan Bridge is part of Bridge heritage in Hangzhou City. Xishan Bridge joined the national list in 2013 near Hangzhou City. Xishan Bridge belongs to the Southern Song building heritage of Zhejiang Province.
 
 ## History
 Xishan Bridge reflects Southern Song life in Jiande City. Xishan Bridge keeps Bridge traditions near Hangzhou City. Xishan Bridge is recorded as Southern Song building in Jiande City.

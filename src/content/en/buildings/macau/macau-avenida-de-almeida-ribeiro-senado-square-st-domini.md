@@ -28,7 +28,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Avenida de Almeida Ribeiro / Senado Square / St. Dominic's Square is located at 22.1937 N, 113.5399 E in Peninsula, Peninsula, Macau Special Administrative Region. Avenida de Almeida Ribeiro / Senado Square / St. Dominic's Square is part of Residence heritage in Peninsula. Avenida de Almeida Ribeiro / Senado Square / St. Dominic's Square is protected under the national register listing from 1992 near Peninsula.
+Avenida de Almeida Ribeiro / Senado Square / St. Dominic's Square is a Qing heritage site in Peninsula, Peninsula, Macau Special Administrative Region. Avenida de Almeida Ribeiro / Senado Square / St. Dominic's Square is part of Residence heritage in Peninsula. Avenida de Almeida Ribeiro / Senado Square / St. Dominic's Square is protected under the national register listing from 1992 near Peninsula.
 
 ## History
 Avenida de Almeida Ribeiro / Senado Square / St. Dominic's Square reflects Qing life in Peninsula.

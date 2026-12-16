@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chenzhuang Tangkou Site is located at 37.1705 N, 117.8210 E in Gaoqing County, Zibo City, Shandong Province. Chenzhuang Tangkou Site is associated with Tombs in Gaoqing County. Chenzhuang Tangkou Site joined the national list in 2013 near Zibo City. Chenzhuang Tangkou Site carries Tombs heritage in Gaoqing County, Zibo City.
+Chenzhuang Tangkou Site is a Western-Warring site in Gaoqing County, Zibo City, Shandong Province. Chenzhuang Tangkou Site is associated with Tombs in Gaoqing County. Chenzhuang Tangkou Site joined the national list in 2013 near Zibo City. Chenzhuang Tangkou Site carries Tombs heritage in Gaoqing County, Zibo City.
 
 ## History
 Chenzhuang Tangkou Site has Western-Warring origins in Zibo City. Chenzhuang Tangkou Site shaped the Gaoqing County landscape across the Western-Warring era. Chenzhuang Tangkou Site remains a site landmark in Gaoqing County, Zibo City.

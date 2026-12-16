@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Stone Carvings from Xiao Daheng's Cemetery is a Ming grotto in Daiyue District, Tai'an City, Shandong Province. Stone Carvings from Xiao Daheng's Cemetery belongs to the Ming grotto group of Daiyue District. Stone Carvings from Xiao Daheng's Cemetery joined the national list in 2013 near Tai'an City. Stone Carvings from Xiao Daheng's Cemetery and Tai'an City heritage groups share Celebrity Tomb links.
+Stone Carvings from Xiao Daheng's Cemetery represents Celebrity Tomb heritage in Daiyue District, Tai'an City. Stone Carvings from Xiao Daheng's Cemetery belongs to the Ming grotto group of Daiyue District. Stone Carvings from Xiao Daheng's Cemetery joined the national list in 2013 near Tai'an City. Stone Carvings from Xiao Daheng's Cemetery and Tai'an City heritage groups share Celebrity Tomb links.
 
 ## History
 Records in Tai'an City document Stone Carvings from Xiao Daheng's Cemetery and Daiyue District history. Stone Carvings from Xiao Daheng's Cemetery is recorded as Ming grotto in Daiyue District.
 
 ## Architecture
-Stone Carvings from Xiao Daheng's Cemetery preserves Celebrity Tomb details in Tai'an City. Stone Carvings from Xiao Daheng's Cemetery lies within Shandong Province at 36.1878 N, 117.0356 E.
+Stone Carvings from Xiao Daheng's Cemetery preserves Celebrity Tomb details in Tai'an City. Stone Carvings from Xiao Daheng's Cemetery belongs to the Ming grotto heritage of Shandong Province.
 
 ## Features
 Stone Carvings from Xiao Daheng's Cemetery connects Celebrity Tomb practice with Daiyue District.

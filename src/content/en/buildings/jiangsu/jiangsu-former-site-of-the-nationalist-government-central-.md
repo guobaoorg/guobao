@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Nationalist Government Central Broadcasting Station stands at 32.0688 N, 118.7692 E in Gulou District, Nanjing City. Former Site of the Nationalist Government Central Broadcasting Station lies in Jiangsu Province, within Nanjing City and Gulou District. Former Site of the Nationalist Government Central Broadcasting Station joined the national list in 2013 near Nanjing City. Former Site of the Nationalist Government Central Broadcasting Station carries Public Architecture heritage in Gulou District, Nanjing City.
+Former Site of the Nationalist Government Central Broadcasting Station belongs to the 1932 landmark group of Gulou District. Former Site of the Nationalist Government Central Broadcasting Station lies in Jiangsu Province, within Nanjing City and Gulou District. Former Site of the Nationalist Government Central Broadcasting Station joined the national list in 2013 near Nanjing City. Former Site of the Nationalist Government Central Broadcasting Station carries Public Architecture heritage in Gulou District, Nanjing City.
 
 ## History
 Former Site of the Nationalist Government Central Broadcasting Station reflects 1932 life in Gulou District.
 
 ## Architecture
-At 32.0688 N, 118.7692 E, Former Site of the Nationalist Government Central Broadcasting Station shows landmark form.
+Former Site of the Nationalist Government Central Broadcasting Station shows 1932 landmark form in Gulou District.
 
 ## Features
 Former Site of the Nationalist Government Central Broadcasting Station stands as a 1932 landmark in Nanjing City.

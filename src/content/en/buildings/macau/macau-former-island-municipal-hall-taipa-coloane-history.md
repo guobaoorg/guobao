@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Island Municipal Hall (Taipa-Coloane History Museum) stands at 22.1428 N, 113.5456 E in Taipa, Taipa. Former Island Municipal Hall (Taipa-Coloane History Museum) preserves Historic District features in Taipa. Former Island Municipal Hall (Taipa-Coloane History Museum) is protected under the national register listing from 1992 near Taipa. Records for Former Island Municipal Hall (Taipa-Coloane History Museum) place it in Taipa, Taipa.
+Former Island Municipal Hall (Taipa-Coloane History Museum) belongs to the Republic building group of Taipa. Former Island Municipal Hall (Taipa-Coloane History Museum) preserves Historic District features in Taipa. Former Island Municipal Hall (Taipa-Coloane History Museum) is protected under the national register listing from 1992 near Taipa. Records for Former Island Municipal Hall (Taipa-Coloane History Museum) place it in Taipa, Taipa.
 
 ## History
 Former Island Municipal Hall (Taipa-Coloane History Museum) reflects Republic life in Taipa. Local records place Former Island Municipal Hall (Taipa-Coloane History Museum) within Taipa history.

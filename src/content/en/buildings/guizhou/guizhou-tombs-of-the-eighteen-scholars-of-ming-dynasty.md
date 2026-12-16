@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tombs of the Eighteen Scholars of Ming Dynasty represents Cliff Inscriptions heritage in Anlong County, Qianxinan Buyei and Miao Autonomous Prefecture. Tombs of the Eighteen Scholars of Ming Dynasty is associated with Cliff Inscriptions in Anlong County. Tombs of the Eighteen Scholars of Ming Dynasty joined the national list in 2013 near Qianxinan Buyei and Miao Autonomous Prefecture. Tombs of the Eighteen Scholars of Ming Dynasty reflects Qing building practice in Anlong County.
+Tombs of the Eighteen Scholars of Ming Dynasty is a Qing tomb recorded in Qianxinan Buyei and Miao Autonomous Prefecture. Tombs of the Eighteen Scholars of Ming Dynasty is associated with Cliff Inscriptions in Anlong County. Tombs of the Eighteen Scholars of Ming Dynasty joined the national list in 2013 near Qianxinan Buyei and Miao Autonomous Prefecture. Tombs of the Eighteen Scholars of Ming Dynasty reflects Qing building practice in Anlong County.
 
 ## History
 Archives in Qianxinan Buyei and Miao Autonomous Prefecture link Tombs of the Eighteen Scholars of Ming Dynasty to Anlong County.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dayang Taishan Temple represents Eastern Peak heritage in Xia County, Yuncheng City. Dayang Taishan Temple lies in Shanxi Province, within Yuncheng City and Xia County. Dayang Taishan Temple joined the national list in 2006 near Yuncheng City. Dayang Taishan Temple and Yuncheng City heritage groups share Eastern Peak links.
+Dayang Taishan Temple is a Yuan building recorded in Yuncheng City. Dayang Taishan Temple lies in Shanxi Province, within Yuncheng City and Xia County. Dayang Taishan Temple joined the national list in 2006 near Yuncheng City. Dayang Taishan Temple and Yuncheng City heritage groups share Eastern Peak links.
 
 ## History
 Archives in Yuncheng City link Dayang Taishan Temple to Xia County. Dayang Taishan Temple keeps Eastern Peak traditions near Yuncheng City. Dayang Taishan Temple reflects Yuan building practice in Xia County.

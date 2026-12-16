@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Yuncheng Guanyin Temple Pagoda stands at 35.6029 N, 115.9385 E in Yuncheng County, Heze City. Yuncheng Guanyin Temple Pagoda lies in Shandong Province, within Heze City and Yuncheng County. Yuncheng Guanyin Temple Pagoda joined the national list in 2019 near Heze City. Yuncheng Guanyin Temple Pagoda carries Pavilion Style heritage in Yuncheng County, Heze City.
+Yuncheng Guanyin Temple Pagoda belongs to the Five Dynasties building group of Yuncheng County. Yuncheng Guanyin Temple Pagoda lies in Shandong Province, within Heze City and Yuncheng County. Yuncheng Guanyin Temple Pagoda joined the national list in 2019 near Heze City. Yuncheng Guanyin Temple Pagoda carries Pavilion Style heritage in Yuncheng County, Heze City.
 
 ## History
-Yuncheng Guanyin Temple Pagoda in Yuncheng County spans the Five Dynasties era. Yuncheng Guanyin Temple Pagoda keeps Pavilion Style traditions near Heze City. Yuncheng Guanyin Temple Pagoda lies within Shandong Province at 35.6029 N, 115.9385 E.
+Yuncheng Guanyin Temple Pagoda in Yuncheng County spans the Five Dynasties era. Yuncheng Guanyin Temple Pagoda keeps Pavilion Style traditions near Heze City. Yuncheng Guanyin Temple Pagoda belongs to the Five Dynasties building heritage of Shandong Province.
 
 ## Architecture
 Yuncheng Guanyin Temple Pagoda retains Pavilion Style features near Yuncheng County. Yuncheng Guanyin Temple Pagoda combines Pavilion Style with Five Dynasties building work in Yuncheng County.

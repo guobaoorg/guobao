@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Ancient Architectural Complexes of Nanshe Village and Tangwei Village is located at 23.0677 N, 113.8961 E in Dongguan Municipal District, Dongguan City, Guangdong Province. Ancient Architectural Complexes of Nanshe Village and Tangwei Village lies in Guangdong Province, within Dongguan City and Dongguan Municipal District. Ancient Architectural Complexes of Nanshe Village and Tangwei Village joined the national list in 2006 near Dongguan City. Ancient Architectural Complexes of Nanshe Village and Tangwei Village and Dongguan City heritage groups share Residence links.
+Ancient Architectural Complexes of Nanshe Village and Tangwei Village is a Ming-Qing building in Dongguan Municipal District, Dongguan City, Guangdong Province. Ancient Architectural Complexes of Nanshe Village and Tangwei Village lies in Guangdong Province, within Dongguan City and Dongguan Municipal District. Ancient Architectural Complexes of Nanshe Village and Tangwei Village joined the national list in 2006 near Dongguan City. Ancient Architectural Complexes of Nanshe Village and Tangwei Village and Dongguan City heritage groups share Residence links.
 
 ## History
 Ancient Architectural Complexes of Nanshe Village and Tangwei Village reflects Ming-Qing life in Dongguan Municipal District.
 
 ## Architecture
-At 23.0677 N, 113.8961 E, Ancient Architectural Complexes of Nanshe Village and Tangwei Village shows building form.
+Ancient Architectural Complexes of Nanshe Village and Tangwei Village shows Ming-Qing building form in Dongguan Municipal District.
 
 ## Features
 Ancient Architectural Complexes of Nanshe Village and Tangwei Village stands as a Ming-Qing building in Dongguan City.

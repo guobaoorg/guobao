@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chen's Memorial Archway is a Ming building in Jinxian County, Nanchang City, Jiangxi Province. Chen's Memorial Archway preserves Carving Art features in Jinxian County. Chen's Memorial Archway joined the national list in 2006 near Nanchang City. Records for Chen's Memorial Archway place it in Jinxian County, Nanchang City.
+Chen's Memorial Archway represents Carving Art heritage in Jinxian County, Nanchang City. Chen's Memorial Archway preserves Carving Art features in Jinxian County. Chen's Memorial Archway joined the national list in 2006 near Nanchang City. Records for Chen's Memorial Archway place it in Jinxian County, Nanchang City.
 
 ## History
 Records in Nanchang City document Chen's Memorial Archway and Jinxian County history. Chen's Memorial Archway keeps Carving Art traditions near Nanchang City. Chen's Memorial Archway carries Carving Art heritage in Jinxian County, Nanchang City.

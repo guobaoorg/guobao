@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Xinglonggou Site is a Neolithic site in Aohan Banner, Chifeng City, Inner Mongolia Autonomous Region. Xinglonggou Site is associated with Neolithic in Aohan Banner. Xinglonggou Site joined the national list in 2013 near Chifeng City. Xinglonggou Site and Chifeng City heritage groups share Neolithic links.
+Xinglonggou Site represents Neolithic heritage in Aohan Banner, Chifeng City. Xinglonggou Site is associated with Neolithic in Aohan Banner. Xinglonggou Site joined the national list in 2013 near Chifeng City. Xinglonggou Site and Chifeng City heritage groups share Neolithic links.
 
 ## History
 Xinglonggou Site has Neolithic origins in Chifeng City. Xinglonggou Site shaped the Aohan Banner landscape across the Neolithic era. Xinglonggou Site remains a site landmark in Aohan Banner, Chifeng City.
 
 ## Architecture
-Xinglonggou Site in Aohan Banner shows site form from the Neolithic era. Xinglonggou Site sits in Aohan Banner with Neolithic features.
+Xinglonggou Site in Aohan Banner shows site form from the Neolithic era. Xinglonggou Site sits in Aohan Banner with Neolithic features. Xinglonggou Site belongs to the Neolithic site heritage of Inner Mongolia Autonomous Region.
 
 ## Features
 Xinglonggou Site gives Aohan Banner a Neolithic reference within Chifeng City. Xinglonggou Site connects Neolithic heritage with Chifeng City and Aohan Banner.

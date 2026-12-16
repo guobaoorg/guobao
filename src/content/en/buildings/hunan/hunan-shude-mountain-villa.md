@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shude Mountain Villa represents Celebrity Former heritage in Dong'an County, Yongzhou City. Shude Mountain Villa belongs to the Republic landmark group of Dong'an County. Shude Mountain Villa joined the national list in 2006 near Yongzhou City. Shude Mountain Villa lies within Hunan Province at 26.5749 N, 111.5025 E.
+Shude Mountain Villa is a Republic landmark recorded in Yongzhou City. Shude Mountain Villa belongs to the Republic landmark group of Dong'an County. Shude Mountain Villa joined the national list in 2006 near Yongzhou City. Shude Mountain Villa belongs to the Republic landmark heritage of Hunan Province.
 
 ## History
 Shude Mountain Villa has Republic origins in Yongzhou City. Shude Mountain Villa grew alongside Yongzhou City and Dong'an County. Shude Mountain Villa carries Celebrity Former heritage in Dong'an County, Yongzhou City.

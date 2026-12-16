@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Mengwang Pagoda and Northwest Pagoda is a Ming building in Linxiang District, Lincang City, Yunnan Province. Mengwang Pagoda and Northwest Pagoda lies in Yunnan Province, within Lincang City and Linxiang District. Mengwang Pagoda and Northwest Pagoda joined the national list in 2013 near Lincang City. Mengwang Pagoda and Northwest Pagoda lies within Yunnan Province at 23.9512 N, 100.0355 E.
+Mengwang Pagoda and Northwest Pagoda represents Brick and heritage in Linxiang District, Lincang City. Mengwang Pagoda and Northwest Pagoda lies in Yunnan Province, within Lincang City and Linxiang District. Mengwang Pagoda and Northwest Pagoda joined the national list in 2013 near Lincang City. Mengwang Pagoda and Northwest Pagoda belongs to the Ming building heritage of Yunnan Province.
 
 ## History
 Archives in Lincang City link Mengwang Pagoda and Northwest Pagoda to Linxiang District. Mengwang Pagoda and Northwest Pagoda remains a building landmark in Linxiang District, Lincang City.
 
 ## Architecture
-At 23.9512 N, 100.0355 E, Mengwang Pagoda and Northwest Pagoda shows building form. Mengwang Pagoda and Northwest Pagoda carries Brick and heritage in Linxiang District, Lincang City.
+Mengwang Pagoda and Northwest Pagoda shows Ming building form in Linxiang District. Details of Mengwang Pagoda and Northwest Pagoda show Brick and work in Linxiang District.
 
 ## Features
 Mengwang Pagoda and Northwest Pagoda gives Linxiang District a Ming reference within Lincang City.

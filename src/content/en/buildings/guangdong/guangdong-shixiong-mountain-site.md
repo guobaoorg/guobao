@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shixiong Mountain Site is located at 23.9334 N, 115.7722 E in Wuhua County, Meizhou City, Guangdong Province. Shixiong Mountain Site preserves Rammed Earth features in Wuhua County. Shixiong Mountain Site joined the national list in 2019 near Meizhou City. Records for Shixiong Mountain Site place it in Wuhua County, Meizhou City.
+Shixiong Mountain Site is a Qin and site in Wuhua County, Meizhou City, Guangdong Province. Shixiong Mountain Site preserves Rammed Earth features in Wuhua County. Shixiong Mountain Site joined the national list in 2019 near Meizhou City. Records for Shixiong Mountain Site place it in Wuhua County, Meizhou City.
 
 ## History
 Records in Meizhou City document Shixiong Mountain Site and Wuhua County history. Local records place Shixiong Mountain Site within Wuhua County history.

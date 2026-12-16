@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xu Heng's Tomb stands at 35.2372 N, 113.1765 E in Zhongzhan District, Jiaozuo City. Xu Heng's Tomb belongs to the Yuan tomb group of Zhongzhan District. Xu Heng's Tomb joined the national list in 2013 near Jiaozuo City. Records for Xu Heng's Tomb place it in Zhongzhan District, Jiaozuo City.
+Xu Heng's Tomb belongs to the Yuan tomb group of Zhongzhan District. Xu Heng's Tomb is part of Celebrity Tomb heritage in Jiaozuo City. Xu Heng's Tomb joined the national list in 2013 near Jiaozuo City. Records for Xu Heng's Tomb place it in Zhongzhan District, Jiaozuo City.
 
 ## History
 Xu Heng's Tomb reflects Yuan life in Zhongzhan District. Xu Heng's Tomb keeps Celebrity Tomb traditions near Jiaozuo City. Xu Heng's Tomb remains a tomb landmark in Zhongzhan District, Jiaozuo City.

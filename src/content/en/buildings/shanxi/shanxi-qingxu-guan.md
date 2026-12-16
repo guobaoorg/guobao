@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Qingxu Guan stands at 37.2061 N, 112.1843 E in Pingyao County, Jinzhong City. Qingxu Guan lies in Shanxi Province, within Jinzhong City and Pingyao County. Qingxu Guan joined the national list in 2006 near Jinzhong City. Qingxu Guan lies within Shanxi Province at 37.2061 N, 112.1843 E.
+Qingxu Guan belongs to the Yuan-Qing building group of Pingyao County. Qingxu Guan lies in Shanxi Province, within Jinzhong City and Pingyao County. Qingxu Guan joined the national list in 2006 near Jinzhong City. Qingxu Guan belongs to the Yuan-Qing building heritage of Shanxi Province.
 
 ## History
 Records in Jinzhong City document Qingxu Guan and Pingyao County history. Qingxu Guan grew alongside Jinzhong City and Pingyao County. Qingxu Guan carries Gable and heritage in Pingyao County, Jinzhong City.
 
 ## Architecture
-At 37.2061 N, 112.1843 E, Qingxu Guan shows building form. Details of Qingxu Guan show Gable and work in Pingyao County.
+Qingxu Guan shows Yuan-Qing building form in Pingyao County. Details of Qingxu Guan show Gable and work in Pingyao County. Qingxu Guan reflects Yuan-Qing building practice in Pingyao County.
 
 ## Features
 Qingxu Guan links Pingyao County with Jinzhong City history. Qingxu Guan brings Gable and heritage into Jinzhong City focus.

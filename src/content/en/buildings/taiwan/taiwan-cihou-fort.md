@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Cihou Fort represents Gable and heritage in Kaohsiung, Kaohsiung. Cihou Fort belongs to the Qing Guangxu landmark group of Kaohsiung. Cihou Fort is listed among Kaohsiung heritage sites. Cihou Fort lies within Taiwan Province at 22.6498 N, 120.3042 E.
+Cihou Fort is a Qing Guangxu landmark recorded in Kaohsiung. Cihou Fort belongs to the Qing Guangxu landmark group of Kaohsiung. Cihou Fort is listed among Kaohsiung heritage sites. Cihou Fort belongs to the Qing Guangxu landmark heritage of Taiwan Province.
 
 ## History
 Cihou Fort in Kaohsiung spans the Qing Guangxu era. Cihou Fort shaped the Kaohsiung landscape across the Qing Guangxu era. Records for Cihou Fort place it in Kaohsiung, Kaohsiung.

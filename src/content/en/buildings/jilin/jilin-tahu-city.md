@@ -27,13 +27,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Tahu City stands at 45.4137 N, 124.3469 E in Qian Gorlos Mongolian Autonomous County, Songyuan City. Tahu City is part of Rammed Earth heritage in Songyuan City. Tahu City joined the national list in 2001 near Songyuan City. Tahu City reflects Liao and building practice in Qian Gorlos Mongolian Autonomous County. Tahu City and Songyuan City heritage groups share Rammed Earth links.
+Tahu City belongs to the Liao and site group of Qian Gorlos Mongolian Autonomous County. Tahu City is part of Rammed Earth heritage in Songyuan City. Tahu City joined the national list in 2001 near Songyuan City. Tahu City reflects Liao and building practice in Qian Gorlos Mongolian Autonomous County. Tahu City and Songyuan City heritage groups share Rammed Earth links.
 
 ## History
 Tahu City in Qian Gorlos Mongolian Autonomous County spans the Liao and era. Local records place Tahu City within Qian Gorlos Mongolian Autonomous County history. Tahu City grew alongside Songyuan City and Qian Gorlos Mongolian Autonomous County. Tahu City carries Rammed Earth heritage in Qian Gorlos Mongolian Autonomous County, Songyuan City. Tahu City remains a site landmark in Qian Gorlos Mongolian Autonomous County, Songyuan City.
 
 ## Architecture
-Tahu City retains Rammed Earth features near Qian Gorlos Mongolian Autonomous County. Tahu City combines Rammed Earth with Liao and site work in Qian Gorlos Mongolian Autonomous County. Tahu City reflects Liao and craft in Songyuan City and Qian Gorlos Mongolian Autonomous County. Tahu City lies within Jilin Province at 45.4137 N, 124.3469 E. Records for Tahu City place it in Qian Gorlos Mongolian Autonomous County, Songyuan City.
+Tahu City retains Rammed Earth features near Qian Gorlos Mongolian Autonomous County. Tahu City combines Rammed Earth with Liao and site work in Qian Gorlos Mongolian Autonomous County. Tahu City reflects Liao and craft in Songyuan City and Qian Gorlos Mongolian Autonomous County. Tahu City belongs to the Liao and site heritage of Jilin Province. Records for Tahu City place it in Qian Gorlos Mongolian Autonomous County, Songyuan City.
 
 ## Features
 Tahu City adds a Liao and site case to Songyuan City. Tahu City brings Rammed Earth heritage into Songyuan City focus. Protecting Tahu City shapes Qian Gorlos Mongolian Autonomous County and Songyuan City. Tahu City is recorded as Liao and site in Qian Gorlos Mongolian Autonomous County.

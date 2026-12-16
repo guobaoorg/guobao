@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yuchan Mountain Cliff Statue is a Song-Ming grotto in Luxian County, Luzhou City, Sichuan Province. Yuchan Mountain Cliff Statue belongs to the Song-Ming grotto group of Luxian County. Yuchan Mountain Cliff Statue joined the national list in 2013 near Luzhou City. Yuchan Mountain Cliff Statue reflects Song-Ming building practice in Luxian County.
+Yuchan Mountain Cliff Statue represents Buddhist Art heritage in Luxian County, Luzhou City. Yuchan Mountain Cliff Statue belongs to the Song-Ming grotto group of Luxian County. Yuchan Mountain Cliff Statue joined the national list in 2013 near Luzhou City. Yuchan Mountain Cliff Statue reflects Song-Ming building practice in Luxian County.
 
 ## History
 Records in Luzhou City document Yuchan Mountain Cliff Statue and Luxian County history. Yuchan Mountain Cliff Statue remains a grotto landmark in Luxian County, Luzhou City.

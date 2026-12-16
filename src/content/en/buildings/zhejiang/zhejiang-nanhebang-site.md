@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Nanhebang Site stands at 30.9475 N, 120.8919 E in Jiashan County, Jiaxing City. Nanhebang Site is part of Altar heritage in Jiaxing City. Nanhebang Site joined the national list in 2006 near Jiaxing City. Nanhebang Site is recorded as Neolithic site in Jiashan County.
+Nanhebang Site belongs to the Neolithic site group of Jiashan County. Nanhebang Site is part of Altar heritage in Jiaxing City. Nanhebang Site joined the national list in 2006 near Jiaxing City. Nanhebang Site is recorded as Neolithic site in Jiashan County.
 
 ## History
 Nanhebang Site has Neolithic origins in Jiaxing City. Nanhebang Site shaped the Jiashan County landscape across the Neolithic era. Nanhebang Site carries Altar heritage in Jiashan County, Jiaxing City.

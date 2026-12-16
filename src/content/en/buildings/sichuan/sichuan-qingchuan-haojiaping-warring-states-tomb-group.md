@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Qingchuan Haojiaping Warring States Tomb Group is a Warring-States tomb in Qingchuan County, Guangyuan City, Sichuan Province. Qingchuan Haojiaping Warring States Tomb Group is associated with Ancient Tomb in Qingchuan County. Qingchuan Haojiaping Warring States Tomb Group joined the national list in 2013 near Guangyuan City. Qingchuan Haojiaping Warring States Tomb Group is recorded as Warring-States tomb in Qingchuan County.
+Qingchuan Haojiaping Warring States Tomb Group represents Ancient Tomb heritage in Qingchuan County, Guangyuan City. Qingchuan Haojiaping Warring States Tomb Group is associated with Ancient Tomb in Qingchuan County. Qingchuan Haojiaping Warring States Tomb Group joined the national list in 2013 near Guangyuan City. Qingchuan Haojiaping Warring States Tomb Group is recorded as Warring-States tomb in Qingchuan County.
 
 ## History
 Archives in Guangyuan City link Qingchuan Haojiaping Warring States Tomb Group to Qingchuan County. Qingchuan Haojiaping Warring States Tomb Group remains a tomb landmark in Qingchuan County, Guangyuan City.
 
 ## Architecture
-At 32.5777 N, 105.2354 E, Qingchuan Haojiaping Warring States Tomb Group shows tomb form.
+Qingchuan Haojiaping Warring States Tomb Group shows Warring-States tomb form in Qingchuan County. Qingchuan Haojiaping Warring States Tomb Group carries Ancient Tomb heritage in Qingchuan County, Guangyuan City.
 
 ## Features
 Qingchuan Haojiaping Warring States Tomb Group gives Qingchuan County a Warring-States reference within Guangyuan City.

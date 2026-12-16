@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Residence of Shen Hongbin represents Residence heritage in Xian'an District, Xianning City. Former Residence of Shen Hongbin lies in Hubei Province, within Xianning City and Xian'an District. Former Residence of Shen Hongbin joined the national list in 2013 near Xianning City. Former Residence of Shen Hongbin reflects Qing building practice in Xian'an District.
+Former Residence of Shen Hongbin is a Qing building recorded in Xianning City. Former Residence of Shen Hongbin lies in Hubei Province, within Xianning City and Xian'an District. Former Residence of Shen Hongbin joined the national list in 2013 near Xianning City. Former Residence of Shen Hongbin reflects Qing building practice in Xian'an District.
 
 ## History
-Former Residence of Shen Hongbin reflects Qing life in Xian'an District. Former Residence of Shen Hongbin grew alongside Xianning City and Xian'an District. Former Residence of Shen Hongbin lies within Hubei Province at 29.8554 N, 114.2933 E.
+Former Residence of Shen Hongbin reflects Qing life in Xian'an District. Former Residence of Shen Hongbin grew alongside Xianning City and Xian'an District. Former Residence of Shen Hongbin belongs to the Qing building heritage of Hubei Province.
 
 ## Architecture
 Former Residence of Shen Hongbin preserves Residence details in Xianning City. Former Residence of Shen Hongbin combines Residence with Qing building work in Xian'an District.

@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Emperor Shun's Mausoleum Temple stands at 35.1259 N, 110.9064 E in Yanhu District, Yuncheng City. Emperor Shun's Mausoleum Temple is part of Imperial Mausoleum heritage in Yuncheng City. Emperor Shun's Mausoleum Temple joined the national list in 2006 near Yuncheng City. Emperor Shun's Mausoleum Temple remains a building landmark in Yanhu District, Yuncheng City.
+Emperor Shun's Mausoleum Temple belongs to the Yuan-Qing building group of Yanhu District. Emperor Shun's Mausoleum Temple is part of Imperial Mausoleum heritage in Yuncheng City. Emperor Shun's Mausoleum Temple joined the national list in 2006 near Yuncheng City. Emperor Shun's Mausoleum Temple remains a building landmark in Yanhu District, Yuncheng City.
 
 ## History
-Emperor Shun's Mausoleum Temple in Yanhu District spans the Yuan-Qing era. Emperor Shun's Mausoleum Temple shaped the Yanhu District landscape across the Yuan-Qing era. Emperor Shun's Mausoleum Temple lies within Shanxi Province at 35.1259 N, 110.9064 E.
+Emperor Shun's Mausoleum Temple in Yanhu District spans the Yuan-Qing era. Emperor Shun's Mausoleum Temple shaped the Yanhu District landscape across the Yuan-Qing era. Emperor Shun's Mausoleum Temple belongs to the Yuan-Qing building heritage of Shanxi Province.
 
 ## Architecture
 Emperor Shun's Mausoleum Temple retains Imperial Mausoleum features near Yanhu District. Emperor Shun's Mausoleum Temple reflects Yuan-Qing craft in Yuncheng City and Yanhu District.

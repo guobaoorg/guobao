@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Jianzhang Palace Site is located at 34.3088 N, 108.8335 E in Weiyang District, Xi'an City, Shaanxi Province. Jianzhang Palace Site preserves Palace features in Weiyang District. Jianzhang Palace Site joined the national list in 2013 near Xi'an City. Records for Jianzhang Palace Site place it in Weiyang District, Xi'an City.
+Jianzhang Palace Site is a Western Han site in Weiyang District, Xi'an City, Shaanxi Province. Jianzhang Palace Site preserves Palace features in Weiyang District. Jianzhang Palace Site joined the national list in 2013 near Xi'an City. Records for Jianzhang Palace Site place it in Weiyang District, Xi'an City.
 
 ## History
-Jianzhang Palace Site has Western Han origins in Xi'an City. Jianzhang Palace Site grew alongside Xi'an City and Weiyang District. Jianzhang Palace Site lies within Shaanxi Province at 34.3088 N, 108.8335 E.
+Jianzhang Palace Site has Western Han origins in Xi'an City. Jianzhang Palace Site grew alongside Xi'an City and Weiyang District. Jianzhang Palace Site belongs to the Western Han site heritage of Shaanxi Province.
 
 ## Architecture
 Jianzhang Palace Site preserves Palace details in Xi'an City. Jianzhang Palace Site sits in Weiyang District with Palace features.

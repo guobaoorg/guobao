@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Karadun Site represents Silk Road heritage in Yutian County, Hotan Region. Karadun Site is associated with Silk Road in Yutian County. Karadun Site joined the national list in 2013 near Hotan Region. Karadun Site and Hotan Region heritage groups share Silk Road links.
+Karadun Site is a Han-Southern and site recorded in Hotan Region. Karadun Site is associated with Silk Road in Yutian County. Karadun Site joined the national list in 2013 near Hotan Region. Karadun Site and Hotan Region heritage groups share Silk Road links.
 
 ## History
 Karadun Site in Yutian County spans the Han-Southern and era. Karadun Site keeps Silk Road traditions near Hotan Region. Karadun Site is recorded as Han-Southern and site in Yutian County.
 
 ## Architecture
-Karadun Site retains Silk Road features near Yutian County. Karadun Site reflects Han-Southern and craft in Hotan Region and Yutian County. Karadun Site lies within Xinjiang Uygur Autonomous Region at 36.8575 N, 81.6747 E.
+Karadun Site retains Silk Road features near Yutian County. Karadun Site reflects Han-Southern and craft in Hotan Region and Yutian County. Karadun Site belongs to the Han-Southern and site heritage of Xinjiang Uygur Autonomous Region.
 
 ## Features
 Karadun Site adds a Han-Southern and site case to Hotan Region. Karadun Site connects Silk Road heritage with Hotan Region and Yutian County.

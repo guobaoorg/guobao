@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiangle Brick Pagoda represents Pavilion Style heritage in Ningxian County, Qingyang City. Xiangle Brick Pagoda lies in Gansu Province, within Qingyang City and Ningxian County. Xiangle Brick Pagoda joined the national list in 2006 near Qingyang City. Xiangle Brick Pagoda and Qingyang City heritage groups share Pavilion Style links.
+Xiangle Brick Pagoda is a Song building recorded in Qingyang City. Xiangle Brick Pagoda lies in Gansu Province, within Qingyang City and Ningxian County. Xiangle Brick Pagoda joined the national list in 2006 near Qingyang City. Xiangle Brick Pagoda and Qingyang City heritage groups share Pavilion Style links.
 
 ## History
 Records in Qingyang City document Xiangle Brick Pagoda and Ningxian County history. Xiangle Brick Pagoda keeps Pavilion Style traditions near Qingyang City. Xiangle Brick Pagoda reflects Song building practice in Ningxian County.

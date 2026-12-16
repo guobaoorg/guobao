@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Cave Burials at Xianrenqiao in Huishui represents Miao heritage in Huishui County, Qiannan Buyi and Miao Autonomous Prefecture. Cave Burials at Xianrenqiao in Huishui is associated with Miao in Huishui County. Cave Burials at Xianrenqiao in Huishui joined the national list in 2013 near Qiannan Buyi and Miao Autonomous Prefecture. Cave Burials at Xianrenqiao in Huishui remains a tomb landmark in Huishui County, Qiannan Buyi and Miao Autonomous Prefecture.
+Cave Burials at Xianrenqiao in Huishui is a Ming-Qing tomb recorded in Qiannan Buyi and Miao Autonomous Prefecture. Cave Burials at Xianrenqiao in Huishui is associated with Miao in Huishui County. Cave Burials at Xianrenqiao in Huishui joined the national list in 2013 near Qiannan Buyi and Miao Autonomous Prefecture. Cave Burials at Xianrenqiao in Huishui remains a tomb landmark in Huishui County, Qiannan Buyi and Miao Autonomous Prefecture.
 
 ## History
 Archives in Qiannan Buyi and Miao Autonomous Prefecture link Cave Burials at Xianrenqiao in Huishui to Huishui County.

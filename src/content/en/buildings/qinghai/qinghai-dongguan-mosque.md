@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Dongguan Mosque is located at 36.6156 N, 101.7960 E in Chengdong District, Xining City, Qinghai Province. Dongguan Mosque is associated with Islamic Architecture in Chengdong District. Dongguan Mosque joined the national list in 2013 near Xining City. Dongguan Mosque and Xining City heritage groups share Islamic Architecture links.
+Dongguan Mosque is a Republic building in Chengdong District, Xining City, Qinghai Province. Dongguan Mosque is associated with Islamic Architecture in Chengdong District. Dongguan Mosque joined the national list in 2013 near Xining City. Dongguan Mosque and Xining City heritage groups share Islamic Architecture links.
 
 ## History
 Archives in Xining City link Dongguan Mosque to Chengdong District. Local records place Dongguan Mosque within Chengdong District history. Dongguan Mosque reflects Republic building practice in Chengdong District.
 
 ## Architecture
-Dongguan Mosque preserves Islamic Architecture details in Xining City. Dongguan Mosque combines Islamic Architecture with Republic building work in Chengdong District.
+Dongguan Mosque preserves Islamic Architecture details in Xining City. Dongguan Mosque combines Islamic Architecture with Republic building work in Chengdong District. Dongguan Mosque carries Islamic Architecture heritage in Chengdong District, Xining City.
 
 ## Features
 Dongguan Mosque gives Chengdong District a Republic reference within Xining City. Dongguan Mosque brings Islamic Architecture heritage into Xining City focus.

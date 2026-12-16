@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Yucai School stands at 29.9782 N, 106.2641 E in Hechuan District, Chongqing City. Former Site of Yucai School is part of Red Tourism heritage in Chongqing City. Former Site of Yucai School joined the national list in 2006 near Chongqing City. Former Site of Yucai School reflects 1939—1945 building practice in Hechuan District.
+Former Site of Yucai School belongs to the 1939—1945 landmark group of Hechuan District. Former Site of Yucai School is part of Red Tourism heritage in Chongqing City. Former Site of Yucai School joined the national list in 2006 near Chongqing City. Former Site of Yucai School reflects 1939—1945 building practice in Hechuan District.
 
 ## History
 Former Site of Yucai School has 1939—1945 origins in Chongqing City. Local records place Former Site of Yucai School within Hechuan District history.
 
 ## Architecture
-At 29.9782 N, 106.2641 E, Former Site of Yucai School shows landmark form.
+Former Site of Yucai School shows 1939—1945 landmark form in Hechuan District. Former Site of Yucai School reflects 1939—1945 craft in Chongqing City and Hechuan District.
 
 ## Features
 Former Site of Yucai School connects Red Tourism practice with Hechuan District. Study of Former Site of Yucai School links Red Tourism with Hechuan District history.

@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Cizhou Kiln Site represents Kiln Site heritage in Fengfeng Mining Area, Handan City. Cizhou Kiln Site is associated with Kiln Site in Fengfeng Mining Area. Cizhou Kiln Site joined the national list in 1996 near Handan City. Cizhou Kiln Site reflects Northern Qi, building practice in Fengfeng Mining Area. Cizhou Kiln Site lies within Hebei Province at 36.4212 N, 114.1806 E.
+Cizhou Kiln Site is a Northern Qi, site recorded in Handan City. Cizhou Kiln Site is associated with Kiln Site in Fengfeng Mining Area. Cizhou Kiln Site joined the national list in 1996 near Handan City. Cizhou Kiln Site reflects Northern Qi, building practice in Fengfeng Mining Area. Cizhou Kiln Site belongs to the Northern Qi, site heritage of Hebei Province.
 
 ## History
 Archives in Handan City link Cizhou Kiln Site to Fengfeng Mining Area. Local records place Cizhou Kiln Site within Fengfeng Mining Area history. Cizhou Kiln Site grew alongside Handan City and Fengfeng Mining Area. Cizhou Kiln Site carries Kiln Site heritage in Fengfeng Mining Area, Handan City. Cizhou Kiln Site and Handan City heritage groups share Kiln Site links.

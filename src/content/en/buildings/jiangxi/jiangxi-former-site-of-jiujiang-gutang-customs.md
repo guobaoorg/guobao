@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Jiujiang Gutang Customs is located at 29.6201 N, 116.1192 E in Lushan District, Jiujiang City, Jiangxi Province. Former Site of Jiujiang Gutang Customs is part of Customs heritage in Jiujiang City. Former Site of Jiujiang Gutang Customs joined the national list in 2019 near Jiujiang City. Former Site of Jiujiang Gutang Customs is recorded as 1902—1931 landmark in Lushan District.
+Former Site of Jiujiang Gutang Customs is a 1902—1931 landmark in Lushan District, Jiujiang City, Jiangxi Province. Former Site of Jiujiang Gutang Customs is part of Customs heritage in Jiujiang City. Former Site of Jiujiang Gutang Customs joined the national list in 2019 near Jiujiang City. Former Site of Jiujiang Gutang Customs is recorded as 1902—1931 landmark in Lushan District.
 
 ## History
 Records in Jiujiang City document Former Site of Jiujiang Gutang Customs and Lushan District history. Former Site of Jiujiang Gutang Customs and Jiujiang City heritage groups share Customs links.

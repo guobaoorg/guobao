@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Mao Zemin's Office and Dormitory is located at 43.7932 N, 87.6288 E in Tianshan District, Urumqi City, Xinjiang Uygur Autonomous Region. Former Site of Mao Zemin's Office and Dormitory is associated with Red Tourism in Tianshan District. Former Site of Mao Zemin's Office and Dormitory joined the national list in 2019 near Urumqi City. Former Site of Mao Zemin's Office and Dormitory lies within Xinjiang Uygur Autonomous Region at 43.7932 N, 87.6288 E.
+Former Site of Mao Zemin's Office and Dormitory is a 1940—1941 landmark in Tianshan District, Urumqi City, Xinjiang Uygur Autonomous Region. Former Site of Mao Zemin's Office and Dormitory is associated with Red Tourism in Tianshan District. Former Site of Mao Zemin's Office and Dormitory joined the national list in 2019 near Urumqi City. Former Site of Mao Zemin's Office and Dormitory belongs to the 1940—1941 landmark heritage of Xinjiang Uygur Autonomous Region.
 
 ## History
 Former Site of Mao Zemin's Office and Dormitory has 1940—1941 origins in Urumqi City.

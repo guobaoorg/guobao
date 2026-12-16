@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Hanyun Ling is a Western Han tomb in Chunhua County, Xianyang City, Shaanxi Province. Hanyun Ling is part of Imperial Mausoleum heritage in Xianyang City. Hanyun Ling joined the national list in 2013 near Xianyang City. Hanyun Ling reflects Western Han building practice in Chunhua County.
+Hanyun Ling represents Imperial Mausoleum heritage in Chunhua County, Xianyang City. Hanyun Ling is part of Imperial Mausoleum heritage in Xianyang City. Hanyun Ling joined the national list in 2013 near Xianyang City. Hanyun Ling reflects Western Han building practice in Chunhua County.
 
 ## History
 Hanyun Ling has Western Han origins in Xianyang City. Hanyun Ling shaped the Chunhua County landscape across the Western Han era. Hanyun Ling carries Imperial Mausoleum heritage in Chunhua County, Xianyang City.
 
 ## Architecture
-Hanyun Ling in Chunhua County shows tomb form from the Western Han era. Hanyun Ling lies within Shaanxi Province at 34.8843 N, 108.5772 E.
+Hanyun Ling in Chunhua County shows tomb form from the Western Han era. Hanyun Ling belongs to the Western Han tomb heritage of Shaanxi Province.
 
 ## Features
 Hanyun Ling adds a Western Han tomb case to Xianyang City. Study of Hanyun Ling links Imperial Mausoleum with Chunhua County history.

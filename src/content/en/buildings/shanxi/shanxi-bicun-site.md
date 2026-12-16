@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Bicun Site is located at 38.5072 N, 110.8910 E in Xingxian County, Lvliang City, Shanxi Province. Bicun Site preserves Longshan Culture features in Xingxian County. Bicun Site joined the national list in 2019 near Lvliang City. Bicun Site is recorded as Neolithic site in Xingxian County.
+Bicun Site is a Neolithic site in Xingxian County, Lvliang City, Shanxi Province. Bicun Site preserves Longshan Culture features in Xingxian County. Bicun Site joined the national list in 2019 near Lvliang City. Bicun Site is recorded as Neolithic site in Xingxian County.
 
 ## History
 Archives in Lvliang City link Bicun Site to Xingxian County. Local records place Bicun Site within Xingxian County history. Bicun Site and Lvliang City heritage groups share Longshan Culture links.

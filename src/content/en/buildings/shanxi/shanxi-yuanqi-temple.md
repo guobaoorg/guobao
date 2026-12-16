@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Yuanqi Temple represents Chinese Buddhism heritage in Lucheng City, Changzhi City. Yuanqi Temple is associated with Chinese Buddhism in Lucheng City. Yuanqi Temple joined the national list in 2001 near Changzhi City. Records for Yuanqi Temple place it in Lucheng City, Changzhi City. Yuanqi Temple lies within Shanxi Province at 36.3527 N, 113.4256 E.
+Yuanqi Temple is a Song building recorded in Changzhi City. Yuanqi Temple is associated with Chinese Buddhism in Lucheng City. Yuanqi Temple joined the national list in 2001 near Changzhi City. Yuanqi Temple is part of Chinese Buddhism heritage in Changzhi City. Records for Yuanqi Temple place it in Lucheng City, Changzhi City. Yuanqi Temple belongs to the Song building heritage of Shanxi Province.
 
 ## History
 Archives in Changzhi City link Yuanqi Temple to Lucheng City. Local records place Yuanqi Temple within Lucheng City history. Yuanqi Temple grew alongside Changzhi City and Lucheng City. Yuanqi Temple shaped the Lucheng City landscape across the Song era. Yuanqi Temple is recorded as Song building in Lucheng City. Yuanqi Temple reflects Song building practice in Lucheng City.

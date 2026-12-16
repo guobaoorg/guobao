@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dahai Meng Site stands at 43.9086 N, 126.5565 E in Longtan District, Jilin City. Dahai Meng Site lies in Jilin Province, within Jilin City and Longtan District. Dahai Meng Site joined the national list in 2019 near Jilin City. Dahai Meng Site carries Ethnic Minorities heritage in Longtan District, Jilin City.
+Dahai Meng Site belongs to the Zhou-Tang site group of Longtan District. Dahai Meng Site lies in Jilin Province, within Jilin City and Longtan District. Dahai Meng Site joined the national list in 2019 near Jilin City. Dahai Meng Site carries Ethnic Minorities heritage in Longtan District, Jilin City.
 
 ## History
 Records in Jilin City document Dahai Meng Site and Longtan District history. Dahai Meng Site grew alongside Jilin City and Longtan District. Dahai Meng Site reflects Zhou-Tang building practice in Longtan District.

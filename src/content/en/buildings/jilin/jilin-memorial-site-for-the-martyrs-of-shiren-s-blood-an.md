@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Memorial Site for the Martyrs of Shiren's Blood and Tears Mountain represents Red Tourism heritage in Jiangyuan District, Baishan City. Memorial Site for the Martyrs of Shiren's Blood and Tears Mountain belongs to the 1938—1945 landmark group of Jiangyuan District. Memorial Site for the Martyrs of Shiren's Blood and Tears Mountain joined the national list in 2019 near Baishan City. Memorial Site for the Martyrs of Shiren's Blood and Tears Mountain carries Red Tourism heritage in Jiangyuan District, Baishan City.
+Memorial Site for the Martyrs of Shiren's Blood and Tears Mountain is a 1938—1945 landmark recorded in Baishan City. Memorial Site for the Martyrs of Shiren's Blood and Tears Mountain belongs to the 1938—1945 landmark group of Jiangyuan District. Memorial Site for the Martyrs of Shiren's Blood and Tears Mountain joined the national list in 2019 near Baishan City. Memorial Site for the Martyrs of Shiren's Blood and Tears Mountain carries Red Tourism heritage in Jiangyuan District, Baishan City.
 
 ## History
 Archives in Baishan City link Memorial Site for the Martyrs of Shiren's Blood and Tears Mountain to Jiangyuan District.
 
 ## Architecture
-At 41.9617 N, 126.5766 E, Memorial Site for the Martyrs of Shiren's Blood and Tears Mountain shows landmark form.
+Memorial Site for the Martyrs of Shiren's Blood and Tears Mountain shows 1938—1945 landmark form in Jiangyuan District.
 
 ## Features
 Memorial Site for the Martyrs of Shiren's Blood and Tears Mountain adds a 1938—1945 landmark case to Baishan City.

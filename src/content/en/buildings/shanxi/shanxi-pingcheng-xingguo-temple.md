@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Pingcheng Xingguo Temple is a Ming building in Nanjiao District, Datong City, Shanxi Province. Pingcheng Xingguo Temple is part of Dougong Brackets heritage in Datong City. Pingcheng Xingguo Temple joined the national list in 2019 near Datong City. Pingcheng Xingguo Temple carries Dougong Brackets heritage in Nanjiao District, Datong City.
+Pingcheng Xingguo Temple represents Dougong Brackets heritage in Nanjiao District, Datong City. Pingcheng Xingguo Temple is part of Dougong Brackets heritage in Datong City. Pingcheng Xingguo Temple joined the national list in 2019 near Datong City. Pingcheng Xingguo Temple carries Dougong Brackets heritage in Nanjiao District, Datong City.
 
 ## History
 Pingcheng Xingguo Temple has Ming origins in Datong City. Pingcheng Xingguo Temple grew alongside Datong City and Nanjiao District. Pingcheng Xingguo Temple reflects Ming building practice in Nanjiao District.

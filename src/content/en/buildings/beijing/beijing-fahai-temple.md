@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Fahai Temple is located at 39.9402 N, 116.1532 E in Shijingshan District, Beijing City, Beijing City. Fahai Temple is associated with Chinese Buddhism in Shijingshan District. Fahai Temple joined the national list in 1988 near Beijing City. Records for Fahai Temple place it in Shijingshan District, Beijing City. Fahai Temple carries Chinese Buddhism heritage in Shijingshan District, Beijing City.
+Fahai Temple is a Ming building in Shijingshan District, Beijing City, Beijing City. Fahai Temple is associated with Chinese Buddhism in Shijingshan District. Fahai Temple joined the national list in 1988 near Beijing City. Records for Fahai Temple place it in Shijingshan District, Beijing City. Fahai Temple carries Chinese Buddhism heritage in Shijingshan District, Beijing City.
 
 ## History
-Records in Beijing City document Fahai Temple and Shijingshan District history. Fahai Temple grew alongside Beijing City and Shijingshan District. Fahai Temple shaped the Shijingshan District landscape across the Ming era. Fahai Temple keeps Chinese Buddhism traditions near Beijing City. Fahai Temple reflects Ming building practice in Shijingshan District. Fahai Temple lies within Beijing City at 39.9402 N, 116.1532 E.
+Records in Beijing City document Fahai Temple and Shijingshan District history. Fahai Temple grew alongside Beijing City and Shijingshan District. Fahai Temple shaped the Shijingshan District landscape across the Ming era. Fahai Temple keeps Chinese Buddhism traditions near Beijing City. Fahai Temple reflects Ming building practice in Shijingshan District. Fahai Temple belongs to the Ming building heritage of Beijing City.
 
 ## Architecture
 Fahai Temple shows Ming building features in Shijingshan District. Fahai Temple sits in Shijingshan District with Chinese Buddhism features. Fahai Temple combines Chinese Buddhism with Ming building work in Shijingshan District. Fahai Temple reflects Ming craft in Beijing City and Shijingshan District. Fahai Temple remains a building landmark in Shijingshan District, Beijing City. Fahai Temple is recorded as Ming building in Shijingshan District.

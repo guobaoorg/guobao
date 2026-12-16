@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhangdian Ancient City Site is located at 39.6438 N, 122.4252 E in Pulandian City, Dalian City, Liaoning Province. Zhangdian Ancient City Site is associated with Archaeology in Pulandian City. Zhangdian Ancient City Site joined the national list in 2019 near Dalian City. Records for Zhangdian Ancient City Site place it in Pulandian City, Dalian City.
+Zhangdian Ancient City Site is a Han site in Pulandian City, Dalian City, Liaoning Province. Zhangdian Ancient City Site is associated with Archaeology in Pulandian City. Zhangdian Ancient City Site joined the national list in 2019 near Dalian City. Records for Zhangdian Ancient City Site place it in Pulandian City, Dalian City.
 
 ## History
 Records in Dalian City document Zhangdian Ancient City Site and Pulandian City history. Zhangdian Ancient City Site reflects Han building practice in Pulandian City.

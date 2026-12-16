@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Canossa St. Mary's College is a 1932 school in Youjianwang District, Youjianwang District, Hong Kong Special Administrative Region. Canossa St. Mary's College is part of Arcade Buildings heritage in Youjianwang District. Canossa St. Mary's College is protected under the national register listing from 2010 near Youjianwang District. Canossa St. Mary's College and Youjianwang District heritage groups share Arcade Buildings links.
+Canossa St. Mary's College represents Arcade Buildings heritage in Youjianwang District, Youjianwang District. Canossa St. Mary's College is part of Arcade Buildings heritage in Youjianwang District. Canossa St. Mary's College is protected under the national register listing from 2010 near Youjianwang District. Canossa St. Mary's College and Youjianwang District heritage groups share Arcade Buildings links.
 
 ## History
 Canossa St. Mary's College has 1932 origins in Youjianwang District. Canossa St. Mary's College keeps Arcade Buildings traditions near Youjianwang District.

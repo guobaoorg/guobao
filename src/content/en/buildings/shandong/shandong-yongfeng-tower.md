@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yongfeng Tower is a Song building in Juye County, Heze City, Shandong Province. Yongfeng Tower preserves Pavilion Style features in Juye County. Yongfeng Tower joined the national list in 2013 near Heze City. Yongfeng Tower carries Pavilion Style heritage in Juye County, Heze City.
+Yongfeng Tower represents Pavilion Style heritage in Juye County, Heze City. Yongfeng Tower preserves Pavilion Style features in Juye County. Yongfeng Tower joined the national list in 2013 near Heze City. Yongfeng Tower carries Pavilion Style heritage in Juye County, Heze City.
 
 ## History
 Archives in Heze City link Yongfeng Tower to Juye County. Yongfeng Tower shaped the Juye County landscape across the Song era. Yongfeng Tower and Heze City heritage groups share Pavilion Style links.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Li Cheng Bao En Temple Pagoda is a Northern Song building in Chengxiang District, Putian City, Fujian Province. Li Cheng Bao En Temple Pagoda is associated with Stone Structure in Chengxiang District. Li Cheng Bao En Temple Pagoda joined the national list in 2019 near Putian City. Records for Li Cheng Bao En Temple Pagoda place it in Chengxiang District, Putian City.
+Li Cheng Bao En Temple Pagoda represents Stone Structure heritage in Chengxiang District, Putian City. Li Cheng Bao En Temple Pagoda is associated with Stone Structure in Chengxiang District. Li Cheng Bao En Temple Pagoda joined the national list in 2019 near Putian City. Records for Li Cheng Bao En Temple Pagoda place it in Chengxiang District, Putian City.
 
 ## History
 Archives in Putian City link Li Cheng Bao En Temple Pagoda to Chengxiang District. Li Cheng Bao En Temple Pagoda and Putian City heritage groups share Stone Structure links.

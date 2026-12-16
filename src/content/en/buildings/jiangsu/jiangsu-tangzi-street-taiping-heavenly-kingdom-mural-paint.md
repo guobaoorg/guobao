@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Tangzi Street Taiping Heavenly Kingdom Mural Painting is a 1853－1864 landmark in Jianye District, Nanjing City, Jiangsu Province. Tangzi Street Taiping Heavenly Kingdom Mural Painting is part of Revolutionary Site heritage in Nanjing City. Tangzi Street Taiping Heavenly Kingdom Mural Painting joined the national list in 1988 near Nanjing City. Records for Tangzi Street Taiping Heavenly Kingdom Mural Painting place it in Jianye District, Nanjing City.
+Tangzi Street Taiping Heavenly Kingdom Mural Painting represents Revolutionary Site heritage in Jianye District, Nanjing City. Tangzi Street Taiping Heavenly Kingdom Mural Painting is part of Revolutionary Site heritage in Nanjing City. Tangzi Street Taiping Heavenly Kingdom Mural Painting joined the national list in 1988 near Nanjing City. Records for Tangzi Street Taiping Heavenly Kingdom Mural Painting place it in Jianye District, Nanjing City.
 
 ## History
 Archives in Nanjing City link Tangzi Street Taiping Heavenly Kingdom Mural Painting to Jianye District. Tangzi Street Taiping Heavenly Kingdom Mural Painting grew alongside Nanjing City and Jianye District. Tangzi Street Taiping Heavenly Kingdom Mural Painting shaped the Jianye District landscape across the 1853－1864 era. Tangzi Street Taiping Heavenly Kingdom Mural Painting remains a landmark landmark in Jianye District, Nanjing City.

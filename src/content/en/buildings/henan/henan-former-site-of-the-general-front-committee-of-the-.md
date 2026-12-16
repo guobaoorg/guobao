@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the General Front Committee of the Huaihai Campaign in Shangqiu stands at 34.3898 N, 115.6478 E in Suiyang District, Shangqiu City. Former Site of the General Front Committee of the Huaihai Campaign in Shangqiu lies in Henan Province, within Shangqiu City and Suiyang District. Former Site of the General Front Committee of the Huaihai Campaign in Shangqiu joined the national list in 2013 near Shangqiu City.
+Former Site of the General Front Committee of the Huaihai Campaign in Shangqiu belongs to the 1948 landmark group of Suiyang District. Former Site of the General Front Committee of the Huaihai Campaign in Shangqiu lies in Henan Province, within Shangqiu City and Suiyang District. Former Site of the General Front Committee of the Huaihai Campaign in Shangqiu joined the national list in 2013 near Shangqiu City.
 
 ## History
 Records in Shangqiu City document Former Site of the General Front Committee of the Huaihai Campaign in Shangqiu and Suiyang District history.

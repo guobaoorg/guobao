@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Miaodigou Site is located at 34.7771 N, 111.1530 E in Shaanxi County, Sanmenxia City, Henan Province. Miaodigou Site lies in Henan Province, within Sanmenxia City and Shaanxi County. Miaodigou Site joined the national list in 2001 near Sanmenxia City. Miaodigou Site and Sanmenxia City heritage groups share Neolithic links. Miaodigou Site is recorded as Neolithic site in Shaanxi County.
+Miaodigou Site is a Neolithic site in Shaanxi County, Sanmenxia City, Henan Province. Miaodigou Site lies in Henan Province, within Sanmenxia City and Shaanxi County. Miaodigou Site joined the national list in 2001 near Sanmenxia City. Miaodigou Site and Sanmenxia City heritage groups share Neolithic links. Miaodigou Site is recorded as Neolithic site in Shaanxi County.
 
 ## History
-Miaodigou Site has Neolithic origins in Sanmenxia City. Miaodigou Site keeps Neolithic traditions near Sanmenxia City. Local records place Miaodigou Site within Shaanxi County history. Miaodigou Site grew alongside Sanmenxia City and Shaanxi County. Miaodigou Site lies within Henan Province at 34.7771 N, 111.1530 E. Records for Miaodigou Site place it in Shaanxi County, Sanmenxia City.
+Miaodigou Site has Neolithic origins in Sanmenxia City. Miaodigou Site keeps Neolithic traditions near Sanmenxia City. Local records place Miaodigou Site within Shaanxi County history. Miaodigou Site grew alongside Sanmenxia City and Shaanxi County. Miaodigou Site belongs to the Neolithic site heritage of Henan Province. Records for Miaodigou Site place it in Shaanxi County, Sanmenxia City.
 
 ## Architecture
 Miaodigou Site preserves Neolithic details in Sanmenxia City. Miaodigou Site combines Neolithic with Neolithic site work in Shaanxi County. Miaodigou Site reflects Neolithic craft in Sanmenxia City and Shaanxi County. Details of Miaodigou Site show Neolithic work in Shaanxi County. Miaodigou Site carries Neolithic heritage in Shaanxi County, Sanmenxia City. Miaodigou Site reflects Neolithic building practice in Shaanxi County.

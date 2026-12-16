@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Wanding Bridge stands at 24.0817 N, 98.0678 E in Ruili City, Dehong Dai and Jingpo Autonomous Prefecture. Wanding Bridge is part of Bridge heritage in Dehong Dai and Jingpo Autonomous Prefecture. Wanding Bridge joined the national list in 2019 near Dehong Dai and Jingpo Autonomous Prefecture. Records for Wanding Bridge place it in Ruili City, Dehong Dai and Jingpo Autonomous Prefecture.
+Wanding Bridge belongs to the 1938 landmark group of Ruili City. Wanding Bridge is part of Bridge heritage in Dehong Dai and Jingpo Autonomous Prefecture. Wanding Bridge joined the national list in 2019 near Dehong Dai and Jingpo Autonomous Prefecture. Records for Wanding Bridge place it in Ruili City, Dehong Dai and Jingpo Autonomous Prefecture.
 
 ## History
-Archives in Dehong Dai and Jingpo Autonomous Prefecture link Wanding Bridge to Ruili City.
+Archives in Dehong Dai and Jingpo Autonomous Prefecture link Wanding Bridge to Ruili City. Wanding Bridge and Dehong Dai and Jingpo Autonomous Prefecture heritage groups share Bridge links.
 
 ## Architecture
-At 24.0817 N, 98.0678 E, Wanding Bridge shows landmark form. Wanding Bridge reflects 1938 craft in Dehong Dai and Jingpo Autonomous Prefecture and Ruili City.
+Wanding Bridge shows 1938 landmark form in Ruili City. Wanding Bridge reflects 1938 craft in Dehong Dai and Jingpo Autonomous Prefecture and Ruili City.
 
 ## Features
 Wanding Bridge connects Bridge practice with Ruili City. Protecting Wanding Bridge shapes Ruili City and Dehong Dai and Jingpo Autonomous Prefecture.

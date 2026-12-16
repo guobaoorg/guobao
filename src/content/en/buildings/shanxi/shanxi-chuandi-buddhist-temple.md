@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chuandi Buddhist Temple is located at 35.5266 N, 112.6759 E in Zezhou County, Jincheng City, Shanxi Province. Chuandi Buddhist Temple belongs to the Yuan-Qing building group of Zezhou County. Chuandi Buddhist Temple joined the national list in 2013 near Jincheng City. Records for Chuandi Buddhist Temple place it in Zezhou County, Jincheng City.
+Chuandi Buddhist Temple is a Yuan-Qing building in Zezhou County, Jincheng City, Shanxi Province. Chuandi Buddhist Temple belongs to the Yuan-Qing building group of Zezhou County. Chuandi Buddhist Temple joined the national list in 2013 near Jincheng City. Records for Chuandi Buddhist Temple place it in Zezhou County, Jincheng City.
 
 ## History
 Records in Jincheng City document Chuandi Buddhist Temple and Zezhou County history. Chuandi Buddhist Temple keeps Chinese Buddhism traditions near Jincheng City. Chuandi Buddhist Temple remains a building landmark in Zezhou County, Jincheng City.

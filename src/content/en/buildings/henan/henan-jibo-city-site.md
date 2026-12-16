@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jibo City Site represents Ancient City heritage in Jinshui District, Zhengzhou City. Jibo City Site is part of Ancient City heritage in Zhengzhou City. Jibo City Site joined the national list in 2013 near Zhengzhou City. Jibo City Site remains a site landmark in Jinshui District, Zhengzhou City.
+Jibo City Site is a Zhou site recorded in Zhengzhou City. Jibo City Site is part of Ancient City heritage in Zhengzhou City. Jibo City Site joined the national list in 2013 near Zhengzhou City. Jibo City Site remains a site landmark in Jinshui District, Zhengzhou City.
 
 ## History
 Archives in Zhengzhou City link Jibo City Site to Jinshui District. Jibo City Site grew alongside Zhengzhou City and Jinshui District. Jibo City Site is recorded as Zhou site in Jinshui District.

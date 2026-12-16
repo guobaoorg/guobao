@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yongxing Temple in Songcun represents Chinese Buddhism heritage in Yuanqu County, Yuncheng City. Yongxing Temple in Songcun is part of Chinese Buddhism heritage in Yuncheng City. Yongxing Temple in Songcun joined the national list in 2013 near Yuncheng City. Yongxing Temple in Songcun remains a building landmark in Yuanqu County, Yuncheng City.
+Yongxing Temple in Songcun is a Jin and building recorded in Yuncheng City. Yongxing Temple in Songcun is part of Chinese Buddhism heritage in Yuncheng City. Yongxing Temple in Songcun joined the national list in 2013 near Yuncheng City. Yongxing Temple in Songcun remains a building landmark in Yuanqu County, Yuncheng City.
 
 ## History
 Yongxing Temple in Songcun reflects Jin and life in Yuanqu County. Yongxing Temple in Songcun shaped the Yuanqu County landscape across the Jin and era. Yongxing Temple in Songcun and Yuncheng City heritage groups share Chinese Buddhism links.

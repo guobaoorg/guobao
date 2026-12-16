@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Fengxue Temple and Pagoda Forest represents Chinese Buddhism heritage in Ruzhou City, Pingdingshan City. Fengxue Temple and Pagoda Forest lies in Henan Province, within Pingdingshan City and Ruzhou City. Fengxue Temple and Pagoda Forest joined the national list in 1988 near Pingdingshan City. Fengxue Temple and Pagoda Forest and Pingdingshan City heritage groups share Chinese Buddhism links. Fengxue Temple and Pagoda Forest reflects Tang-Qing building practice in Ruzhou City.
+Fengxue Temple and Pagoda Forest is a Tang-Qing building recorded in Pingdingshan City. Fengxue Temple and Pagoda Forest lies in Henan Province, within Pingdingshan City and Ruzhou City. Fengxue Temple and Pagoda Forest joined the national list in 1988 near Pingdingshan City. Fengxue Temple and Pagoda Forest and Pingdingshan City heritage groups share Chinese Buddhism links. Fengxue Temple and Pagoda Forest reflects Tang-Qing building practice in Ruzhou City.
 
 ## History
 Fengxue Temple and Pagoda Forest in Ruzhou City spans the Tang-Qing era. Fengxue Temple and Pagoda Forest keeps Chinese Buddhism traditions near Pingdingshan City. Local records place Fengxue Temple and Pagoda Forest within Ruzhou City history. Fengxue Temple and Pagoda Forest carries Chinese Buddhism heritage in Ruzhou City, Pingdingshan City. Fengxue Temple and Pagoda Forest is recorded as Tang-Qing building in Ruzhou City.

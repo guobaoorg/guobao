@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wohua Tower is a Tang building in Chengwu County, Heze City, Shandong Province. Wohua Tower is associated with Stone Structure in Chengwu County. Wohua Tower joined the national list in 2019 near Heze City. Wohua Tower lies within Shandong Province at 34.9534 N, 115.8844 E.
+Wohua Tower represents Stone Structure heritage in Chengwu County, Heze City. Wohua Tower is associated with Stone Structure in Chengwu County. Wohua Tower joined the national list in 2019 near Heze City. Wohua Tower belongs to the Tang building heritage of Shandong Province.
 
 ## History
 Wohua Tower has Tang origins in Heze City. Local records place Wohua Tower within Chengwu County history. Wohua Tower carries Stone Structure heritage in Chengwu County, Heze City.

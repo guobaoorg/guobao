@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shilongba Hydropower Station is located at 24.9211 N, 102.8235 E in Chenggong District, Kunming City, Yunnan Province. Shilongba Hydropower Station belongs to the Qing landmark group of Chenggong District. Shilongba Hydropower Station joined the national list in 2006 near Kunming City. Shilongba Hydropower Station reflects Qing building practice in Chenggong District.
+Shilongba Hydropower Station is a Qing landmark in Chenggong District, Kunming City, Yunnan Province. Shilongba Hydropower Station belongs to the Qing landmark group of Chenggong District. Shilongba Hydropower Station joined the national list in 2006 near Kunming City. Shilongba Hydropower Station reflects Qing building practice in Chenggong District.
 
 ## History
 Records in Kunming City document Shilongba Hydropower Station and Chenggong District history. Shilongba Hydropower Station shaped the Chenggong District landscape across the Qing era.

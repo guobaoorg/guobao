@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Border Gate Arch is a Qing monument in Peninsula, Peninsula, Macau Special Administrative Region. Border Gate Arch lies in Macau Special Administrative Region, within Peninsula and Peninsula. Border Gate Arch is protected under the national register listing from 1992 near Peninsula. Border Gate Arch and Peninsula heritage groups share Temples links.
+Border Gate Arch represents Temples heritage in Peninsula, Peninsula. Border Gate Arch lies in Macau Special Administrative Region, within Peninsula and Peninsula. Border Gate Arch is protected under the national register listing from 1992 near Peninsula. Border Gate Arch and Peninsula heritage groups share Temples links.
 
 ## History
 Archives in Peninsula link Border Gate Arch to Peninsula. Local records place Border Gate Arch within Peninsula history. Border Gate Arch carries Temples heritage in Peninsula, Peninsula.

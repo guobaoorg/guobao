@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Peking Union Medical College represents Glazed Tile heritage in Dongcheng District, Beijing City. Former Site of Peking Union Medical College is part of Glazed Tile heritage in Beijing City. Former Site of Peking Union Medical College joined the national list in 2006 near Beijing City. Former Site of Peking Union Medical College and Beijing City heritage groups share Glazed Tile links.
+Former Site of Peking Union Medical College is a Republic landmark recorded in Beijing City. Former Site of Peking Union Medical College is part of Glazed Tile heritage in Beijing City. Former Site of Peking Union Medical College joined the national list in 2006 near Beijing City. Former Site of Peking Union Medical College and Beijing City heritage groups share Glazed Tile links.
 
 ## History
-Former Site of Peking Union Medical College reflects Republic life in Dongcheng District. Former Site of Peking Union Medical College lies within Beijing City at 39.9094 N, 116.4087 E.
+Former Site of Peking Union Medical College reflects Republic life in Dongcheng District. Former Site of Peking Union Medical College belongs to the Republic landmark heritage of Beijing City.
 
 ## Architecture
 Former Site of Peking Union Medical College shows Republic landmark features in Dongcheng District.

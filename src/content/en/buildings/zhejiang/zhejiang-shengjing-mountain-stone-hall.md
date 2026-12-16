@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shengjing Mountain Stone Hall represents Stone Structure heritage in Rui'an City, Wenzhou City. Shengjing Mountain Stone Hall belongs to the Ming-Qing building group of Rui'an City. Shengjing Mountain Stone Hall joined the national list in 2006 near Wenzhou City. Shengjing Mountain Stone Hall reflects Ming-Qing building practice in Rui'an City.
+Shengjing Mountain Stone Hall is a Ming-Qing building recorded in Wenzhou City. Shengjing Mountain Stone Hall belongs to the Ming-Qing building group of Rui'an City. Shengjing Mountain Stone Hall joined the national list in 2006 near Wenzhou City. Shengjing Mountain Stone Hall reflects Ming-Qing building practice in Rui'an City.
 
 ## History
 Shengjing Mountain Stone Hall reflects Ming-Qing life in Rui'an City. Shengjing Mountain Stone Hall keeps Stone Structure traditions near Wenzhou City. Shengjing Mountain Stone Hall carries Stone Structure heritage in Rui'an City, Wenzhou City.

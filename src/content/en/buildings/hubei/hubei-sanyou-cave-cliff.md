@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Sanyou Cave Cliff is located at 30.7679 N, 111.2595 E in Dianjun District, Yichang City, Hubei Province. Sanyou Cave Cliff is part of Inscriptions heritage in Yichang City. Sanyou Cave Cliff joined the national list in 2006 near Yichang City. Sanyou Cave Cliff remains a grotto landmark in Dianjun District, Yichang City.
+Sanyou Cave Cliff is a Republic grotto in Dianjun District, Yichang City, Hubei Province. Sanyou Cave Cliff is part of Inscriptions heritage in Yichang City. Sanyou Cave Cliff joined the national list in 2006 near Yichang City. Sanyou Cave Cliff remains a grotto landmark in Dianjun District, Yichang City.
 
 ## History
 Records in Yichang City document Sanyou Cave Cliff and Dianjun District history. Sanyou Cave Cliff keeps Inscriptions traditions near Yichang City. Sanyou Cave Cliff and Yichang City heritage groups share Inscriptions links.
 
 ## Architecture
-At 30.7679 N, 111.2595 E, Sanyou Cave Cliff shows grotto form. Sanyou Cave Cliff sits in Dianjun District with Inscriptions features.
+Sanyou Cave Cliff shows Republic grotto form in Dianjun District. Sanyou Cave Cliff sits in Dianjun District with Inscriptions features.
 
 ## Features
 Sanyou Cave Cliff gives Dianjun District a Republic reference within Yichang City. Sanyou Cave Cliff brings Inscriptions heritage into Yichang City focus.

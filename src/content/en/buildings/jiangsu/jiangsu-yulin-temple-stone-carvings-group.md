@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yulin Temple Stone Carvings Group is a Tang-Qing grotto in Xinpu District, Lianyungang City, Jiangsu Province. Yulin Temple Stone Carvings Group is part of Cliff Inscriptions heritage in Lianyungang City. Yulin Temple Stone Carvings Group joined the national list in 2013 near Lianyungang City. Records for Yulin Temple Stone Carvings Group place it in Xinpu District, Lianyungang City.
+Yulin Temple Stone Carvings Group represents Cliff Inscriptions heritage in Xinpu District, Lianyungang City. Yulin Temple Stone Carvings Group is part of Cliff Inscriptions heritage in Lianyungang City. Yulin Temple Stone Carvings Group joined the national list in 2013 near Lianyungang City. Records for Yulin Temple Stone Carvings Group place it in Xinpu District, Lianyungang City.
 
 ## History
 Yulin Temple Stone Carvings Group reflects Tang-Qing life in Xinpu District. Yulin Temple Stone Carvings Group keeps Cliff Inscriptions traditions near Lianyungang City.

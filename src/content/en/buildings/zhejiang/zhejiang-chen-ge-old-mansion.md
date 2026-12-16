@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Chen Ge Old Mansion stands at 30.4090 N, 120.5410 E in Haining City, Jiaxing City. Chen Ge Old Mansion is associated with Residence in Haining City. Chen Ge Old Mansion joined the national list in 2013 near Jiaxing City. Chen Ge Old Mansion remains a building landmark in Haining City, Jiaxing City.
+Chen Ge Old Mansion belongs to the Qing building group of Haining City. Chen Ge Old Mansion is associated with Residence in Haining City. Chen Ge Old Mansion joined the national list in 2013 near Jiaxing City. Chen Ge Old Mansion remains a building landmark in Haining City, Jiaxing City.
 
 ## History
-Chen Ge Old Mansion has Qing origins in Jiaxing City. Local records place Chen Ge Old Mansion within Haining City history. Chen Ge Old Mansion lies within Zhejiang Province at 30.4090 N, 120.5410 E.
+Chen Ge Old Mansion has Qing origins in Jiaxing City. Local records place Chen Ge Old Mansion within Haining City history. Chen Ge Old Mansion belongs to the Qing building heritage of Zhejiang Province.
 
 ## Architecture
 Chen Ge Old Mansion preserves Residence details in Jiaxing City. Chen Ge Old Mansion sits in Haining City with Residence features.

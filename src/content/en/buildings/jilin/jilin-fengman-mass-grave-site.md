@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Fengman Mass Grave Site is located at 43.7478 N, 126.6796 E in Fengman District, Jilin City, Jilin Province. Fengman Mass Grave Site preserves Red Tourism features in Fengman District. Fengman Mass Grave Site joined the national list in 2019 near Jilin City. Fengman Mass Grave Site and Jilin City heritage groups share Red Tourism links.
+Fengman Mass Grave Site is a 1937—1943 landmark in Fengman District, Jilin City, Jilin Province. Fengman Mass Grave Site preserves Red Tourism features in Fengman District. Fengman Mass Grave Site joined the national list in 2019 near Jilin City. Fengman Mass Grave Site and Jilin City heritage groups share Red Tourism links.
 
 ## History
-Archives in Jilin City link Fengman Mass Grave Site to Fengman District. Fengman Mass Grave Site shaped the Fengman District landscape across the 1937—1943 era.
+Archives in Jilin City link Fengman Mass Grave Site to Fengman District. Fengman Mass Grave Site shaped the Fengman District landscape across the 1937—1943 era. Fengman Mass Grave Site remains a landmark landmark in Fengman District, Jilin City.
 
 ## Architecture
 Fengman Mass Grave Site in Fengman District shows landmark form from the 1937—1943 era.

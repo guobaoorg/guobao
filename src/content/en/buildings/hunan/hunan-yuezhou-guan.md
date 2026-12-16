@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Yuezhou Guan is a 1901 landmark in Yueyanglou District, Yueyang City, Hunan Province. Yuezhou Guan lies in Hunan Province, within Yueyang City and Yueyanglou District. Yuezhou Guan joined the national list in 2013 near Yueyang City. Yuezhou Guan is recorded as 1901 landmark in Yueyanglou District.
+Yuezhou Guan represents Customs Buildings heritage in Yueyanglou District, Yueyang City. Yuezhou Guan lies in Hunan Province, within Yueyang City and Yueyanglou District. Yuezhou Guan joined the national list in 2013 near Yueyang City. Yuezhou Guan is recorded as 1901 landmark in Yueyanglou District.
 
 ## History
 Yuezhou Guan has 1901 origins in Yueyang City. Yuezhou Guan keeps Customs Buildings traditions near Yueyang City. Yuezhou Guan carries Customs Buildings heritage in Yueyanglou District, Yueyang City.
 
 ## Architecture
-Yuezhou Guan retains Customs Buildings features near Yueyanglou District. Details of Yuezhou Guan show Customs Buildings work in Yueyanglou District. Yuezhou Guan lies within Hunan Province at 29.3745 N, 113.1237 E.
+Yuezhou Guan retains Customs Buildings features near Yueyanglou District. Details of Yuezhou Guan show Customs Buildings work in Yueyanglou District. Yuezhou Guan belongs to the 1901 landmark heritage of Hunan Province.
 
 ## Features
 Yuezhou Guan connects Customs Buildings practice with Yueyanglou District. Protecting Yuezhou Guan shapes Yueyanglou District and Yueyang City.

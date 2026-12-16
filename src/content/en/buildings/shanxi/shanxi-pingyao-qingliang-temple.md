@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Pingyao Qingliang Temple represents Chinese Buddhism heritage in Pingyao County, Jinzhong City. Pingyao Qingliang Temple lies in Shanxi Province, within Jinzhong City and Pingyao County. Pingyao Qingliang Temple joined the national list in 2006 near Jinzhong City. Pingyao Qingliang Temple reflects Ming-Qing building practice in Pingyao County.
+Pingyao Qingliang Temple is a Ming-Qing building recorded in Jinzhong City. Pingyao Qingliang Temple lies in Shanxi Province, within Jinzhong City and Pingyao County. Pingyao Qingliang Temple joined the national list in 2006 near Jinzhong City. Pingyao Qingliang Temple reflects Ming-Qing building practice in Pingyao County.
 
 ## History
 Pingyao Qingliang Temple reflects Ming-Qing life in Pingyao County. Pingyao Qingliang Temple shaped the Pingyao County landscape across the Ming-Qing era. Pingyao Qingliang Temple remains a building landmark in Pingyao County, Jinzhong City.

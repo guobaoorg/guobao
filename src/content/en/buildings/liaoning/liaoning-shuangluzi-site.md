@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shuangluzi Site is a Neolithic site in Ganjingzi District, Dalian City, Liaoning Province. Shuangluzi Site preserves Bronze features in Ganjingzi District. Shuangluzi Site joined the national list in 2013 near Dalian City. Shuangluzi Site remains a site landmark in Ganjingzi District, Dalian City.
+Shuangluzi Site represents Bronze heritage in Ganjingzi District, Dalian City. Shuangluzi Site preserves Bronze features in Ganjingzi District. Shuangluzi Site joined the national list in 2013 near Dalian City. Shuangluzi Site remains a site landmark in Ganjingzi District, Dalian City.
 
 ## History
 Shuangluzi Site has Neolithic origins in Dalian City. Shuangluzi Site grew alongside Dalian City and Ganjingzi District. Shuangluzi Site and Dalian City heritage groups share Bronze links.

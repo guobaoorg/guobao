@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Luofang Conference and Xingguo Investigation Association is located at 27.8196 N, 114.9358 E in Yushui District, Xinyu City, Jiangxi Province. Former Site of Luofang Conference and Xingguo Investigation Association lies in Jiangxi Province, within Xinyu City and Yushui District. Former Site of Luofang Conference and Xingguo Investigation Association joined the national list in 2006 near Xinyu City. Former Site of Luofang Conference and Xingguo Investigation Association is recorded as 1930 landmark in Yushui District.
+Former Site of Luofang Conference and Xingguo Investigation Association is a 1930 landmark in Yushui District, Xinyu City, Jiangxi Province. Former Site of Luofang Conference and Xingguo Investigation Association lies in Jiangxi Province, within Xinyu City and Yushui District. Former Site of Luofang Conference and Xingguo Investigation Association joined the national list in 2006 near Xinyu City. Former Site of Luofang Conference and Xingguo Investigation Association is recorded as 1930 landmark in Yushui District.
 
 ## History
 Archives in Xinyu City link Former Site of Luofang Conference and Xingguo Investigation Association to Yushui District.

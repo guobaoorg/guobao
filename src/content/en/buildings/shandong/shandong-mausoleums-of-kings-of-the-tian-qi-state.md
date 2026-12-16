@@ -26,10 +26,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Mausoleums of Kings of the Tian Qi State is located at 36.7933 N, 118.3459 E in Linzi District, Zibo City, Shandong Province. Mausoleums of Kings of the Tian Qi State lies in Shandong Province, within Zibo City and Linzi District. Mausoleums of Kings of the Tian Qi State joined the national list in 1988 near Zibo City. Mausoleums of Kings of the Tian Qi State carries Tombs heritage in Linzi District, Zibo City.
+Mausoleums of Kings of the Tian Qi State is a Warring-States tomb in Linzi District, Zibo City, Shandong Province. Mausoleums of Kings of the Tian Qi State lies in Shandong Province, within Zibo City and Linzi District. Mausoleums of Kings of the Tian Qi State joined the national list in 1988 near Zibo City. Mausoleums of Kings of the Tian Qi State carries Tombs heritage in Linzi District, Zibo City.
 
 ## History
-Mausoleums of Kings of the Tian Qi State in Linzi District spans the Warring-States era. Mausoleums of Kings of the Tian Qi State grew alongside Zibo City and Linzi District. Mausoleums of Kings of the Tian Qi State shaped the Linzi District landscape across the Warring-States era. Mausoleums of Kings of the Tian Qi State lies within Shandong Province at 36.7933 N, 118.3459 E.
+Mausoleums of Kings of the Tian Qi State in Linzi District spans the Warring-States era. Mausoleums of Kings of the Tian Qi State grew alongside Zibo City and Linzi District. Mausoleums of Kings of the Tian Qi State shaped the Linzi District landscape across the Warring-States era. Mausoleums of Kings of the Tian Qi State belongs to the Warring-States tomb heritage of Shandong Province.
 
 ## Architecture
 Mausoleums of Kings of the Tian Qi State retains Tombs features near Linzi District. Mausoleums of Kings of the Tian Qi State sits in Linzi District with Tombs features. Mausoleums of Kings of the Tian Qi State combines Tombs with Warring-States tomb work in Linzi District. Mausoleums of Kings of the Tian Qi State is recorded as Warring-States tomb in Linzi District.

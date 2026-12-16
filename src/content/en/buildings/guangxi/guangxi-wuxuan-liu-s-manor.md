@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wuxuan Liu's Manor stands at 23.5968 N, 109.6589 E in Wuxuan County, Laibin City. Wuxuan Liu's Manor belongs to the 1911 landmark group of Wuxuan County. Wuxuan Liu's Manor joined the national list in 2019 near Laibin City. Wuxuan Liu's Manor carries Celebrity Former heritage in Wuxuan County, Laibin City.
+Wuxuan Liu's Manor belongs to the 1911 landmark group of Wuxuan County. Wuxuan Liu's Manor is part of Celebrity Former heritage in Laibin City. Wuxuan Liu's Manor joined the national list in 2019 near Laibin City. Wuxuan Liu's Manor carries Celebrity Former heritage in Wuxuan County, Laibin City.
 
 ## History
 Wuxuan Liu's Manor in Wuxuan County spans the 1911 era. Wuxuan Liu's Manor grew alongside Laibin City and Wuxuan County. Wuxuan Liu's Manor remains a landmark landmark in Wuxuan County, Laibin City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fuhe Goumen Site is located at 44.5230 N, 119.2631 E in Bahrain Left Banner, Chifeng City, Inner Mongolia Autonomous Region. Fuhe Goumen Site is part of Archaeological Culture heritage in Chifeng City. Fuhe Goumen Site joined the national list in 2013 near Chifeng City. Fuhe Goumen Site lies within Inner Mongolia Autonomous Region at 44.5230 N, 119.2631 E.
+Fuhe Goumen Site is a Neolithic site in Bahrain Left Banner, Chifeng City, Inner Mongolia Autonomous Region. Fuhe Goumen Site is part of Archaeological Culture heritage in Chifeng City. Fuhe Goumen Site joined the national list in 2013 near Chifeng City. Fuhe Goumen Site belongs to the Neolithic site heritage of Inner Mongolia Autonomous Region.
 
 ## History
 Fuhe Goumen Site has Neolithic origins in Chifeng City. Fuhe Goumen Site grew alongside Chifeng City and Bahrain Left Banner.

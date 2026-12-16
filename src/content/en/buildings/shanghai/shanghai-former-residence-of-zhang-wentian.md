@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Former Residence of Zhang Wentian stands at 31.1337 N, 121.7581 E in Pudong New Area, Shanghai City. Former Residence of Zhang Wentian lies in Shanghai City, within Shanghai City and Pudong New Area. Former Residence of Zhang Wentian joined the national list in 2001 near Shanghai City. Former Residence of Zhang Wentian lies within Shanghai City at 31.1337 N, 121.7581 E. Former Residence of Zhang Wentian remains a landmark landmark in Pudong New Area, Shanghai City.
+Former Residence of Zhang Wentian belongs to the Modern landmark group of Pudong New Area. Former Residence of Zhang Wentian lies in Shanghai City, within Shanghai City and Pudong New Area. Former Residence of Zhang Wentian joined the national list in 2001 near Shanghai City. Former Residence of Zhang Wentian belongs to the Modern landmark heritage of Shanghai City. Former Residence of Zhang Wentian remains a landmark landmark in Pudong New Area, Shanghai City.
 
 ## History
 Former Residence of Zhang Wentian reflects Modern life in Pudong New Area. Former Residence of Zhang Wentian keeps Red Tourism traditions near Shanghai City. Local records place Former Residence of Zhang Wentian within Pudong New Area history. Records for Former Residence of Zhang Wentian place it in Pudong New Area, Shanghai City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wuren Bridge represents Bridge heritage in Anguo City, Baoding City. Wuren Bridge belongs to the Ming building group of Anguo City. Wuren Bridge joined the national list in 2006 near Baoding City. Wuren Bridge reflects Ming building practice in Anguo City.
+Wuren Bridge is a Ming building recorded in Baoding City. Wuren Bridge belongs to the Ming building group of Anguo City. Wuren Bridge joined the national list in 2006 near Baoding City. Wuren Bridge reflects Ming building practice in Anguo City.
 
 ## History
 Wuren Bridge has Ming origins in Baoding City. Wuren Bridge grew alongside Baoding City and Anguo City. Wuren Bridge carries Bridge heritage in Anguo City, Baoding City.

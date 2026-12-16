@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Weijiazhai Ancient City Ruins stands at 28.7889 N, 109.2942 E in Longshan County, Xiangxi Tujia and Miao Autonomous Prefecture. Weijiazhai Ancient City Ruins is associated with Ancient City in Longshan County. Weijiazhai Ancient City Ruins joined the national list in 2013 near Xiangxi Tujia and Miao Autonomous Prefecture. Weijiazhai Ancient City Ruins carries Ancient City heritage in Longshan County, Xiangxi Tujia and Miao Autonomous Prefecture.
+Weijiazhai Ancient City Ruins belongs to the Han site group of Longshan County. Weijiazhai Ancient City Ruins is associated with Ancient City in Longshan County. Weijiazhai Ancient City Ruins joined the national list in 2013 near Xiangxi Tujia and Miao Autonomous Prefecture. Weijiazhai Ancient City Ruins carries Ancient City heritage in Longshan County, Xiangxi Tujia and Miao Autonomous Prefecture.
 
 ## History
 Records in Xiangxi Tujia and Miao Autonomous Prefecture document Weijiazhai Ancient City Ruins and Longshan County history. Weijiazhai Ancient City Ruins is recorded as Han site in Longshan County.

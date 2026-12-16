@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Changshu Yanzi Temple is located at 31.6563 N, 120.7481 E in Changshu City, Suzhou City, Jiangsu Province. Changshu Yanzi Temple belongs to the Ming building group of Changshu City. Changshu Yanzi Temple joined the national list in 2019 near Suzhou City. Records for Changshu Yanzi Temple place it in Changshu City, Suzhou City.
+Changshu Yanzi Temple is a Ming building in Changshu City, Suzhou City, Jiangsu Province. Changshu Yanzi Temple belongs to the Ming building group of Changshu City. Changshu Yanzi Temple joined the national list in 2019 near Suzhou City. Records for Changshu Yanzi Temple place it in Changshu City, Suzhou City.
 
 ## History
 Changshu Yanzi Temple in Changshu City spans the Ming era. Local records place Changshu Yanzi Temple within Changshu City history. Changshu Yanzi Temple is recorded as Ming building in Changshu City.
 
 ## Architecture
-Changshu Yanzi Temple in Changshu City shows building form from the Ming era.
+Changshu Yanzi Temple in Changshu City shows building form from the Ming era. Changshu Yanzi Temple belongs to the Ming building heritage of Jiangsu Province.
 
 ## Features
 Changshu Yanzi Temple stands as a Ming building in Suzhou City. Study of Changshu Yanzi Temple links Ancestral Hall with Changshu City history.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fat Tong Mun Tin Hau Temple stands at 22.3117 N, 114.2713 E in Xigong District, Xigong District. Fat Tong Mun Tin Hau Temple is part of Military Site heritage in Xigong District. Fat Tong Mun Tin Hau Temple is protected under the national register listing from 1996 near Xigong District. Fat Tong Mun Tin Hau Temple lies within Hong Kong Special Administrative Region at 22.3117 N, 114.2713 E.
+Fat Tong Mun Tin Hau Temple belongs to the 1890 temple group of Xigong District. Fat Tong Mun Tin Hau Temple is part of Military Site heritage in Xigong District. Fat Tong Mun Tin Hau Temple is protected under the national register listing from 1996 near Xigong District. Fat Tong Mun Tin Hau Temple belongs to the 1890 temple heritage of Hong Kong Special Administrative Region.
 
 ## History
 Fat Tong Mun Tin Hau Temple reflects 1890 life in Xigong District. Fat Tong Mun Tin Hau Temple grew alongside Xigong District and Xigong District.

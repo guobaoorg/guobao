@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiushan Ancient Architecture Complex represents Taoist Architecture heritage in Tonghai County, Yuxi City. Xiushan Ancient Architecture Complex belongs to the Republic building group of Tonghai County. Xiushan Ancient Architecture Complex joined the national list in 2006 near Yuxi City. Xiushan Ancient Architecture Complex and Yuxi City heritage groups share Taoist Architecture links.
+Xiushan Ancient Architecture Complex is a Republic building recorded in Yuxi City. Xiushan Ancient Architecture Complex belongs to the Republic building group of Tonghai County. Xiushan Ancient Architecture Complex joined the national list in 2006 near Yuxi City. Xiushan Ancient Architecture Complex and Yuxi City heritage groups share Taoist Architecture links.
 
 ## History
 Xiushan Ancient Architecture Complex reflects Republic life in Tonghai County. Xiushan Ancient Architecture Complex keeps Taoist Architecture traditions near Yuxi City. Xiushan Ancient Architecture Complex carries Taoist Architecture heritage in Tonghai County, Yuxi City.

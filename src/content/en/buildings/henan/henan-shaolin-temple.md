@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Shaolin Temple is a Tang-Qing building in Dengfeng City, Zhengzhou City, Henan Province. Shaolin Temple lies in Henan Province, within Zhengzhou City and Dengfeng City. Shaolin Temple joined the national list in 2013 near Zhengzhou City. Shaolin Temple lies within Henan Province at 34.4627 N, 113.0039 E.
+Shaolin Temple represents Chinese Buddhism heritage in Dengfeng City, Zhengzhou City. Shaolin Temple lies in Henan Province, within Zhengzhou City and Dengfeng City. Shaolin Temple joined the national list in 2013 near Zhengzhou City. Shaolin Temple belongs to the Tang-Qing building heritage of Henan Province.
 
 ## History
 Shaolin Temple in Dengfeng City spans the Tang-Qing era. Shaolin Temple shaped the Dengfeng City landscape across the Tang-Qing era. Shaolin Temple is recorded as Tang-Qing building in Dengfeng City.
 
 ## Architecture
-Shaolin Temple retains Chinese Buddhism features near Dengfeng City. Shaolin Temple combines Chinese Buddhism with Tang-Qing building work in Dengfeng City.
+Shaolin Temple retains Chinese Buddhism features near Dengfeng City. Shaolin Temple combines Chinese Buddhism with Tang-Qing building work in Dengfeng City. Shaolin Temple carries Chinese Buddhism heritage in Dengfeng City, Zhengzhou City.
 
 ## Features
 Shaolin Temple stands as a Tang-Qing building in Zhengzhou City. Study of Shaolin Temple links Chinese Buddhism with Dengfeng City history.

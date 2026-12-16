@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Jinzhuang Confucian Temple is located at 37.2016 N, 112.1838 E in Pingyao County, Jinzhong City, Shanxi Province. Jinzhuang Confucian Temple is part of Gable and heritage in Jinzhong City. Jinzhuang Confucian Temple joined the national list in 2006 near Jinzhong City. Jinzhuang Confucian Temple lies within Shanxi Province at 37.2016 N, 112.1838 E.
+Jinzhuang Confucian Temple is a Yuan-Qing building in Pingyao County, Jinzhong City, Shanxi Province. Jinzhuang Confucian Temple is part of Gable and heritage in Jinzhong City. Jinzhuang Confucian Temple joined the national list in 2006 near Jinzhong City. Jinzhuang Confucian Temple belongs to the Yuan-Qing building heritage of Shanxi Province.
 
 ## History
-Jinzhuang Confucian Temple reflects Yuan-Qing life in Pingyao County. Local records place Jinzhuang Confucian Temple within Pingyao County history.
+Jinzhuang Confucian Temple reflects Yuan-Qing life in Pingyao County. Local records place Jinzhuang Confucian Temple within Pingyao County history. Jinzhuang Confucian Temple is recorded as Yuan-Qing building in Pingyao County.
 
 ## Architecture
 Jinzhuang Confucian Temple preserves Gable and details in Jinzhong City. Jinzhuang Confucian Temple reflects Yuan-Qing craft in Jinzhong City and Pingyao County.

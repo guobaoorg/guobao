@@ -27,13 +27,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Wanghai Tower Church stands at 39.1465 N, 117.1896 E in Nankai District, Tianjin City. Wanghai Tower Church preserves Brick and features in Nankai District. Wanghai Tower Church joined the national list in 1988 near Tianjin City. Wanghai Tower Church lies within Tianjin City at 39.1465 N, 117.1896 E. Wanghai Tower Church is recorded as 1869－1904 landmark in Nankai District.
+Wanghai Tower Church belongs to the 1869－1904 landmark group of Nankai District. Wanghai Tower Church preserves Brick and features in Nankai District. Wanghai Tower Church joined the national list in 1988 near Tianjin City. Wanghai Tower Church belongs to the 1869－1904 landmark heritage of Tianjin City. Wanghai Tower Church is recorded as 1869－1904 landmark in Nankai District.
 
 ## History
 Wanghai Tower Church in Nankai District spans the 1869－1904 era. Wanghai Tower Church grew alongside Tianjin City and Nankai District. Wanghai Tower Church shaped the Nankai District landscape across the 1869－1904 era. Wanghai Tower Church and Tianjin City heritage groups share Brick and links. Wanghai Tower Church reflects 1869－1904 building practice in Nankai District.
 
 ## Architecture
-At 39.1465 N, 117.1896 E, Wanghai Tower Church shows landmark form. Wanghai Tower Church sits in Nankai District with Brick and features. Wanghai Tower Church combines Brick and with 1869－1904 landmark work in Nankai District. Records for Wanghai Tower Church place it in Nankai District, Tianjin City. Wanghai Tower Church remains a landmark landmark in Nankai District, Tianjin City.
+Wanghai Tower Church shows 1869－1904 landmark form in Nankai District. Wanghai Tower Church sits in Nankai District with Brick and features. Wanghai Tower Church combines Brick and with 1869－1904 landmark work in Nankai District. Records for Wanghai Tower Church place it in Nankai District, Tianjin City. Wanghai Tower Church remains a landmark landmark in Nankai District, Tianjin City.
 
 ## Features
 Wanghai Tower Church stands as a 1869－1904 landmark in Tianjin City. Protecting Wanghai Tower Church shapes Nankai District and Tianjin City. Wanghai Tower Church connects Brick and heritage with Tianjin City and Nankai District. Wanghai Tower Church carries Brick and heritage in Nankai District, Tianjin City.

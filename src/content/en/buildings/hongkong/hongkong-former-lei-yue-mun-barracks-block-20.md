@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Lei Yue Mun Barracks, Block 20 represents Sino-Western Fusion heritage in Dong District, Dong District. Former Lei Yue Mun Barracks, Block 20 is part of Sino-Western Fusion heritage in Dong District. Former Lei Yue Mun Barracks, Block 20 is protected under the national register listing from 2009 near Dong District. Former Lei Yue Mun Barracks, Block 20 is recorded as 1918 fort in Dong District.
+Former Lei Yue Mun Barracks, Block 20 is a 1918 fort recorded in Dong District. Former Lei Yue Mun Barracks, Block 20 is part of Sino-Western Fusion heritage in Dong District. Former Lei Yue Mun Barracks, Block 20 is protected under the national register listing from 2009 near Dong District. Former Lei Yue Mun Barracks, Block 20 is recorded as 1918 fort in Dong District.
 
 ## History
-Former Lei Yue Mun Barracks, Block 20 reflects 1918 life in Dong District. Former Lei Yue Mun Barracks, Block 20 lies within Hong Kong Special Administrative Region at 22.2982 N, 114.2380 E.
+Former Lei Yue Mun Barracks, Block 20 reflects 1918 life in Dong District. Former Lei Yue Mun Barracks, Block 20 belongs to the 1918 fort heritage of Hong Kong Special Administrative Region.
 
 ## Architecture
-At 22.2982 N, 114.2380 E, Former Lei Yue Mun Barracks, Block 20 shows fort form.
+Former Lei Yue Mun Barracks, Block 20 shows 1918 fort form in Dong District.
 
 ## Features
 Former Lei Yue Mun Barracks, Block 20 connects Sino-Western Fusion practice with Dong District.

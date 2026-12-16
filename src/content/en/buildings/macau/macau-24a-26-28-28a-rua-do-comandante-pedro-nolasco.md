@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-24A, 26, 28, 28A Rua do Comandante Pedro Nolasco is a Qing (1889) building in Peninsula, Peninsula, Macau Special Administrative Region. 24A, 26, 28, 28A Rua do Comandante Pedro Nolasco preserves Residence features in Peninsula. 24A, 26, 28, 28A Rua do Comandante Pedro Nolasco is protected under the national register listing from 1992 near Peninsula. Records for 24A, 26, 28, 28A Rua do Comandante Pedro Nolasco place it in Peninsula, Peninsula.
+24A, 26, 28, 28A Rua do Comandante Pedro Nolasco represents Residence heritage in Peninsula, Peninsula. 24A, 26, 28, 28A Rua do Comandante Pedro Nolasco preserves Residence features in Peninsula. 24A, 26, 28, 28A Rua do Comandante Pedro Nolasco is protected under the national register listing from 1992 near Peninsula. Records for 24A, 26, 28, 28A Rua do Comandante Pedro Nolasco place it in Peninsula, Peninsula.
 
 ## History
-Records in Peninsula document 24A, 26, 28, 28A Rua do Comandante Pedro Nolasco and Peninsula history.
+Records in Peninsula document 24A, 26, 28, 28A Rua do Comandante Pedro Nolasco and Peninsula history. 24A, 26, 28, 28A Rua do Comandante Pedro Nolasco carries Residence heritage in Peninsula, Peninsula.
 
 ## Architecture
 24A, 26, 28, 28A Rua do Comandante Pedro Nolasco in Peninsula shows building form from the Qing (1889) era.

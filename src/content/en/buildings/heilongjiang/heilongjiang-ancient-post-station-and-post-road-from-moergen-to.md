@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ancient Post Station and Post Road from Moergen to Mohe stands at 52.9708 N, 122.5316 E in Mohe County, Da Hinggan Ling Region. Ancient Post Station and Post Road from Moergen to Mohe is associated with Transportation Sites in Mohe County. Ancient Post Station and Post Road from Moergen to Mohe joined the national list in 2013 near Da Hinggan Ling Region.
+Ancient Post Station and Post Road from Moergen to Mohe belongs to the Qing site group of Mohe County. Ancient Post Station and Post Road from Moergen to Mohe is associated with Transportation Sites in Mohe County. Ancient Post Station and Post Road from Moergen to Mohe joined the national list in 2013 near Da Hinggan Ling Region. Ancient Post Station and Post Road from Moergen to Mohe reflects Qing building practice in Mohe County.
 
 ## History
 Archives in Da Hinggan Ling Region link Ancient Post Station and Post Road from Moergen to Mohe to Mohe County.

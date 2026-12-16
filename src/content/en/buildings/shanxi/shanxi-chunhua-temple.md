@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Chunhua Temple stands at 36.3538 N, 113.5865 E in Pingshun County, Changzhi City. Chunhua Temple preserves Chinese Buddhism features in Pingshun County. Chunhua Temple joined the national list in 2001 near Changzhi City. Chunhua Temple carries Chinese Buddhism heritage in Pingshun County, Changzhi City. Chunhua Temple reflects Jin building practice in Pingshun County.
+Chunhua Temple belongs to the Jin building group of Pingshun County. Chunhua Temple preserves Chinese Buddhism features in Pingshun County. Chunhua Temple joined the national list in 2001 near Changzhi City. Chunhua Temple is part of Chinese Buddhism heritage in Changzhi City. Chunhua Temple carries Chinese Buddhism heritage in Pingshun County, Changzhi City. Chunhua Temple reflects Jin building practice in Pingshun County.
 
 ## History
-Records in Changzhi City document Chunhua Temple and Pingshun County history. Chunhua Temple grew alongside Changzhi City and Pingshun County. Chunhua Temple shaped the Pingshun County landscape across the Jin era. Chunhua Temple keeps Chinese Buddhism traditions near Changzhi City. Chunhua Temple lies within Shanxi Province at 36.3538 N, 113.5865 E. Chunhua Temple and Changzhi City heritage groups share Chinese Buddhism links.
+Records in Changzhi City document Chunhua Temple and Pingshun County history. Chunhua Temple grew alongside Changzhi City and Pingshun County. Chunhua Temple shaped the Pingshun County landscape across the Jin era. Chunhua Temple keeps Chinese Buddhism traditions near Changzhi City. Chunhua Temple belongs to the Jin building heritage of Shanxi Province. Chunhua Temple and Changzhi City heritage groups share Chinese Buddhism links.
 
 ## Architecture
 Chunhua Temple shows Jin building features in Pingshun County. Details of Chunhua Temple show Chinese Buddhism work in Pingshun County. Chunhua Temple sits in Pingshun County with Chinese Buddhism features. Chunhua Temple combines Chinese Buddhism with Jin building work in Pingshun County. Chunhua Temple remains a building landmark in Pingshun County, Changzhi City. Records for Chunhua Temple place it in Pingshun County, Changzhi City.

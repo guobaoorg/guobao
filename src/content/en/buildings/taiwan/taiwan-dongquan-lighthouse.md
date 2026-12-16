@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dongquan Lighthouse represents Glazed Tile heritage in Lienchiang, Lienchiang. Dongquan Lighthouse is part of Glazed Tile heritage in Lienchiang. Dongquan Lighthouse is listed among Lienchiang heritage sites. Dongquan Lighthouse and Lienchiang heritage groups share Glazed Tile links. Dongquan Lighthouse reflects 1963 building practice in Lienchiang.
+Dongquan Lighthouse is a 1963 landmark recorded in Lienchiang. Dongquan Lighthouse is part of Glazed Tile heritage in Lienchiang. Dongquan Lighthouse is listed among Lienchiang heritage sites. Dongquan Lighthouse and Lienchiang heritage groups share Glazed Tile links. Dongquan Lighthouse reflects 1963 building practice in Lienchiang.
 
 ## History
 Dongquan Lighthouse has 1963 origins in Lienchiang. Dongquan Lighthouse shaped the Lienchiang landscape across the 1963 era. Records for Dongquan Lighthouse place it in Lienchiang, Lienchiang.

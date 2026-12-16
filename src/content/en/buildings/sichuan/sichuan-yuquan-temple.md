@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yuquan Temple is a Ming-Qing building in Youxian District, Mianyang City, Sichuan Province. Yuquan Temple is part of Chinese Buddhism heritage in Mianyang City. Yuquan Temple joined the national list in 2013 near Mianyang City. Yuquan Temple carries Chinese Buddhism heritage in Youxian District, Mianyang City.
+Yuquan Temple represents Chinese Buddhism heritage in Youxian District, Mianyang City. Yuquan Temple is part of Chinese Buddhism heritage in Mianyang City. Yuquan Temple joined the national list in 2013 near Mianyang City. Yuquan Temple carries Chinese Buddhism heritage in Youxian District, Mianyang City.
 
 ## History
 Yuquan Temple has Ming-Qing origins in Mianyang City. Yuquan Temple keeps Chinese Buddhism traditions near Mianyang City. Yuquan Temple remains a building landmark in Youxian District, Mianyang City.

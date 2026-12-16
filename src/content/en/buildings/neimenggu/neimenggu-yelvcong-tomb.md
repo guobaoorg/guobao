@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Yelvcong Tomb is located at 41.9253 N, 118.6956 E in Karaqin Banner, Chifeng City, Inner Mongolia Autonomous Region. Yelvcong Tomb lies in Inner Mongolia Autonomous Region, within Chifeng City and Karaqin Banner. Yelvcong Tomb joined the national list in 2013 near Chifeng City. Yelvcong Tomb remains a tomb landmark in Karaqin Banner, Chifeng City.
+Yelvcong Tomb is a Liao tomb in Karaqin Banner, Chifeng City, Inner Mongolia Autonomous Region. Yelvcong Tomb lies in Inner Mongolia Autonomous Region, within Chifeng City and Karaqin Banner. Yelvcong Tomb joined the national list in 2013 near Chifeng City. Yelvcong Tomb remains a tomb landmark in Karaqin Banner, Chifeng City.
 
 ## History
-Yelvcong Tomb has Liao origins in Chifeng City. Local records place Yelvcong Tomb within Karaqin Banner history. Yelvcong Tomb lies within Inner Mongolia Autonomous Region at 41.9253 N, 118.6956 E.
+Yelvcong Tomb has Liao origins in Chifeng City. Local records place Yelvcong Tomb within Karaqin Banner history. Yelvcong Tomb belongs to the Liao tomb heritage of Inner Mongolia Autonomous Region.
 
 ## Architecture
 Yelvcong Tomb retains Ancient Tomb features near Karaqin Banner. Details of Yelvcong Tomb show Ancient Tomb work in Karaqin Banner.

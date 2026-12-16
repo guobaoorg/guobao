@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Huangpu Military Academy Second Branch stands at 26.7302 N, 110.6273 E in Wugang City, Shaoyang City. Former Site of Huangpu Military Academy Second Branch lies in Hunan Province, within Shaoyang City and Wugang City. Former Site of Huangpu Military Academy Second Branch joined the national list in 2013 near Shaoyang City. Records for Former Site of Huangpu Military Academy Second Branch place it in Wugang City, Shaoyang City.
+Former Site of Huangpu Military Academy Second Branch belongs to the 1938 landmark group of Wugang City. Former Site of Huangpu Military Academy Second Branch lies in Hunan Province, within Shaoyang City and Wugang City. Former Site of Huangpu Military Academy Second Branch joined the national list in 2013 near Shaoyang City. Records for Former Site of Huangpu Military Academy Second Branch place it in Wugang City, Shaoyang City.
 
 ## History
-Archives in Shaoyang City link Former Site of Huangpu Military Academy Second Branch to Wugang City.
+Archives in Shaoyang City link Former Site of Huangpu Military Academy Second Branch to Wugang City. Former Site of Huangpu Military Academy Second Branch reflects 1938 building practice in Wugang City.
 
 ## Architecture
 Former Site of Huangpu Military Academy Second Branch preserves Military Site details in Shaoyang City.

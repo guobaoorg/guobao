@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Suoyao Village Mural Tomb is located at 38.7135 N, 115.1502 E in Wangdu County, Baoding City, Hebei Province. Suoyao Village Mural Tomb preserves Mural features in Wangdu County. Suoyao Village Mural Tomb joined the national list in 2006 near Baoding City. Suoyao Village Mural Tomb carries Mural heritage in Wangdu County, Baoding City.
+Suoyao Village Mural Tomb is a Han tomb in Wangdu County, Baoding City, Hebei Province. Suoyao Village Mural Tomb preserves Mural features in Wangdu County. Suoyao Village Mural Tomb joined the national list in 2006 near Baoding City. Suoyao Village Mural Tomb carries Mural heritage in Wangdu County, Baoding City.
 
 ## History
 Records in Baoding City document Suoyao Village Mural Tomb and Wangdu County history. Records for Suoyao Village Mural Tomb place it in Wangdu County, Baoding City.

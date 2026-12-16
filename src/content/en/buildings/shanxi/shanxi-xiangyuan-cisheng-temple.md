@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiangyuan Cisheng Temple stands at 37.2723 N, 112.2890 E in Pingyao County, Jinzhong City. Xiangyuan Cisheng Temple belongs to the Ming-Qing building group of Pingyao County. Xiangyuan Cisheng Temple joined the national list in 2013 near Jinzhong City. Xiangyuan Cisheng Temple is recorded as Ming-Qing building in Pingyao County.
+Xiangyuan Cisheng Temple belongs to the Ming-Qing building group of Pingyao County. Xiangyuan Cisheng Temple is part of Painted Decoration heritage in Jinzhong City. Xiangyuan Cisheng Temple joined the national list in 2013 near Jinzhong City. Xiangyuan Cisheng Temple is recorded as Ming-Qing building in Pingyao County.
 
 ## History
 Archives in Jinzhong City link Xiangyuan Cisheng Temple to Pingyao County. Xiangyuan Cisheng Temple shaped the Pingyao County landscape across the Ming-Qing era. Xiangyuan Cisheng Temple reflects Ming-Qing building practice in Pingyao County.

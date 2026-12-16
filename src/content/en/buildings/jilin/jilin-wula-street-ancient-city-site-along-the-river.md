@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wula Street Ancient City Site along the River is a Jin, Ming site in Longtan District, Jilin City, Jilin Province. Wula Street Ancient City Site along the River belongs to the Jin, Ming site group of Longtan District. Wula Street Ancient City Site along the River joined the national list in 2013 near Jilin City. Wula Street Ancient City Site along the River is recorded as Jin, Ming site in Longtan District.
+Wula Street Ancient City Site along the River represents Ancient City heritage in Longtan District, Jilin City. Wula Street Ancient City Site along the River belongs to the Jin, Ming site group of Longtan District. Wula Street Ancient City Site along the River joined the national list in 2013 near Jilin City. Wula Street Ancient City Site along the River is recorded as Jin, Ming site in Longtan District.
 
 ## History
 Records in Jilin City document Wula Street Ancient City Site along the River and Longtan District history.

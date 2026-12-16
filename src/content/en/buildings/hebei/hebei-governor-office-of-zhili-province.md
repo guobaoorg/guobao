@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Governor Office of Zhili Province represents Government Office heritage in Nanshi District, Baoding City. Governor Office of Zhili Province belongs to the Qing building group of Nanshi District. Governor Office of Zhili Province joined the national list in 1988 near Baoding City. Governor Office of Zhili Province lies within Hebei Province at 38.8584 N, 115.4908 E. Governor Office of Zhili Province is recorded as Qing building in Nanshi District.
+Governor Office of Zhili Province is a Qing building recorded in Baoding City. Governor Office of Zhili Province belongs to the Qing building group of Nanshi District. Governor Office of Zhili Province joined the national list in 1988 near Baoding City. Governor Office of Zhili Province belongs to the Qing building heritage of Hebei Province. Governor Office of Zhili Province is recorded as Qing building in Nanshi District.
 
 ## History
 Governor Office of Zhili Province in Nanshi District spans the Qing era. Governor Office of Zhili Province keeps Government Office traditions near Baoding City. Local records place Governor Office of Zhili Province within Nanshi District history. Records for Governor Office of Zhili Province place it in Nanshi District, Baoding City. Governor Office of Zhili Province and Baoding City heritage groups share Government Office links.

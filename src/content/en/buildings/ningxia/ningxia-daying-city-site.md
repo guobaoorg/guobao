@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Daying City Site is a Song-Ming site in Yuanzhou District, Guyuan City, Ningxia Hui Autonomous Region. Daying City Site is associated with Ancient City in Yuanzhou District. Daying City Site joined the national list in 2013 near Guyuan City. Daying City Site is recorded as Song-Ming site in Yuanzhou District.
+Daying City Site represents Ancient City heritage in Yuanzhou District, Guyuan City. Daying City Site is associated with Ancient City in Yuanzhou District. Daying City Site joined the national list in 2013 near Guyuan City. Daying City Site is recorded as Song-Ming site in Yuanzhou District.
 
 ## History
-Records in Guyuan City document Daying City Site and Yuanzhou District history. Daying City Site keeps Ancient City traditions near Guyuan City.
+Records in Guyuan City document Daying City Site and Yuanzhou District history. Daying City Site keeps Ancient City traditions near Guyuan City. Daying City Site and Guyuan City heritage groups share Ancient City links.
 
 ## Architecture
 Daying City Site shows Song-Ming site features in Yuanzhou District. Daying City Site sits in Yuanzhou District with Ancient City features.

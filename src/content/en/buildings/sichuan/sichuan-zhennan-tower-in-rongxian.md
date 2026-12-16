@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhennan Tower in Rongxian is located at 29.4480 N, 104.4148 E in Rongxian County, Zigong City, Sichuan Province. Zhennan Tower in Rongxian lies in Sichuan Province, within Zigong City and Rongxian County. Zhennan Tower in Rongxian joined the national list in 2013 near Zigong City. Zhennan Tower in Rongxian and Zigong City heritage groups share Dense-eave Style links.
+Zhennan Tower in Rongxian is a Song building in Rongxian County, Zigong City, Sichuan Province. Zhennan Tower in Rongxian lies in Sichuan Province, within Zigong City and Rongxian County. Zhennan Tower in Rongxian joined the national list in 2013 near Zigong City. Zhennan Tower in Rongxian and Zigong City heritage groups share Dense-eave Style links.
 
 ## History
-Records in Zigong City document Zhennan Tower in Rongxian and Rongxian County history.
+Records in Zigong City document Zhennan Tower in Rongxian and Rongxian County history. Records for Zhennan Tower in Rongxian place it in Rongxian County, Zigong City.
 
 ## Architecture
-At 29.4480 N, 104.4148 E, Zhennan Tower in Rongxian shows building form. Zhennan Tower in Rongxian reflects Song craft in Zigong City and Rongxian County.
+Zhennan Tower in Rongxian shows Song building form in Rongxian County. Zhennan Tower in Rongxian reflects Song craft in Zigong City and Rongxian County.
 
 ## Features
 Zhennan Tower in Rongxian connects Dense-eave Style practice with Rongxian County. Zhennan Tower in Rongxian connects Dense-eave Style heritage with Zigong City and Rongxian County.

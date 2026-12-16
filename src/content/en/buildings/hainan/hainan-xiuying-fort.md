@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiuying Fort is a Qing landmark in Longhua District, Haikou City, Hainan Province. Xiuying Fort is part of Red Tourism heritage in Haikou City. Xiuying Fort joined the national list in 2006 near Haikou City. Records for Xiuying Fort place it in Longhua District, Haikou City.
+Xiuying Fort represents Red Tourism heritage in Longhua District, Haikou City. Xiuying Fort is part of Red Tourism heritage in Haikou City. Xiuying Fort joined the national list in 2006 near Haikou City. Records for Xiuying Fort place it in Longhua District, Haikou City.
 
 ## History
 Records in Haikou City document Xiuying Fort and Longhua District history. Xiuying Fort grew alongside Haikou City and Longhua District. Xiuying Fort is recorded as Qing landmark in Longhua District.

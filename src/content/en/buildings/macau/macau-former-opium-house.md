@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Opium House represents Consulate Buildings heritage in Peninsula, Peninsula. Former Opium House is part of Consulate Buildings heritage in Peninsula. Former Opium House is protected under the national register listing from 1992 near Peninsula. Former Opium House lies within Macau Special Administrative Region at 22.1882 N, 113.5350 E.
+Former Opium House is a Qing (18th building recorded in Peninsula. Former Opium House is part of Consulate Buildings heritage in Peninsula. Former Opium House is protected under the national register listing from 1992 near Peninsula. Former Opium House belongs to the Qing (18th building heritage of Macau Special Administrative Region.
 
 ## History
 Former Opium House has Qing (18th origins in Peninsula. Former Opium House keeps Consulate Buildings traditions near Peninsula. Former Opium House carries Consulate Buildings heritage in Peninsula, Peninsula.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qianzhou Confucian Temple is a Qing building in Jishou City, Xiangxi Tujia and Miao Autonomous Prefecture, Hunan Province. Qianzhou Confucian Temple lies in Hunan Province, within Xiangxi Tujia and Miao Autonomous Prefecture and Jishou City. Qianzhou Confucian Temple joined the national list in 2013 near Xiangxi Tujia and Miao Autonomous Prefecture. Qianzhou Confucian Temple lies within Hunan Province at 28.3008 N, 109.9222 E.
+Qianzhou Confucian Temple represents Altar heritage in Jishou City, Xiangxi Tujia and Miao Autonomous Prefecture. Qianzhou Confucian Temple lies in Hunan Province, within Xiangxi Tujia and Miao Autonomous Prefecture and Jishou City. Qianzhou Confucian Temple joined the national list in 2013 near Xiangxi Tujia and Miao Autonomous Prefecture. Qianzhou Confucian Temple belongs to the Qing building heritage of Hunan Province.
 
 ## History
 Qianzhou Confucian Temple in Jishou City spans the Qing era. Qianzhou Confucian Temple keeps Altar traditions near Xiangxi Tujia and Miao Autonomous Prefecture.

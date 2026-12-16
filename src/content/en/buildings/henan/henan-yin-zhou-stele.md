@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yin Zhou Stele stands at 34.1036 N, 114.1715 E in Yanling County, Xuchang City. Yin Zhou Stele lies in Henan Province, within Xuchang City and Yanling County. Yin Zhou Stele joined the national list in 2019 near Xuchang City. Records for Yin Zhou Stele place it in Yanling County, Xuchang City.
+Yin Zhou Stele belongs to the Eastern Han grotto group of Yanling County. Yin Zhou Stele lies in Henan Province, within Xuchang City and Yanling County. Yin Zhou Stele joined the national list in 2019 near Xuchang City. Records for Yin Zhou Stele place it in Yanling County, Xuchang City.
 
 ## History
 Yin Zhou Stele reflects Eastern Han life in Yanling County. Yin Zhou Stele keeps Stele Inscription traditions near Xuchang City. Yin Zhou Stele and Xuchang City heritage groups share Stele Inscription links.

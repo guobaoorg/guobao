@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Mi County Porcelain Kiln Site is a Tang and site in Xinmi City, Zhengzhou City, Henan Province. Mi County Porcelain Kiln Site belongs to the Tang and site group of Xinmi City. Mi County Porcelain Kiln Site joined the national list in 2013 near Zhengzhou City. Records for Mi County Porcelain Kiln Site place it in Xinmi City, Zhengzhou City.
+Mi County Porcelain Kiln Site represents Kiln Site heritage in Xinmi City, Zhengzhou City. Mi County Porcelain Kiln Site belongs to the Tang and site group of Xinmi City. Mi County Porcelain Kiln Site joined the national list in 2013 near Zhengzhou City. Records for Mi County Porcelain Kiln Site place it in Xinmi City, Zhengzhou City.
 
 ## History
 Mi County Porcelain Kiln Site reflects Tang and life in Xinmi City. Local records place Mi County Porcelain Kiln Site within Xinmi City history.

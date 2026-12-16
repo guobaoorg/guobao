@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiming City Site is located at 29.9539 N, 112.1412 E in Gong'an County, Jingzhou City, Hubei Province. Jiming City Site is associated with Qujialing Culture in Gong'an County. Jiming City Site joined the national list in 2006 near Jingzhou City. Records for Jiming City Site place it in Gong'an County, Jingzhou City.
+Jiming City Site is a Neolithic site in Gong'an County, Jingzhou City, Hubei Province. Jiming City Site is associated with Qujialing Culture in Gong'an County. Jiming City Site joined the national list in 2006 near Jingzhou City. Records for Jiming City Site place it in Gong'an County, Jingzhou City.
 
 ## History
 Archives in Jingzhou City link Jiming City Site to Gong'an County. Local records place Jiming City Site within Gong'an County history. Jiming City Site reflects Neolithic building practice in Gong'an County.
 
 ## Architecture
-At 29.9539 N, 112.1412 E, Jiming City Site shows site form. Jiming City Site sits in Gong'an County with Qujialing Culture features.
+Jiming City Site shows Neolithic site form in Gong'an County. Jiming City Site sits in Gong'an County with Qujialing Culture features.
 
 ## Features
 Jiming City Site connects Qujialing Culture practice with Gong'an County. Study of Jiming City Site links Qujialing Culture with Gong'an County history.

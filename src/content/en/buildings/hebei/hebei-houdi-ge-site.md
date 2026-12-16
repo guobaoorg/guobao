@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Houdi Ge Site is a Northern-Tang site in Nangong City, Xingtai City, Hebei Province. Houdi Ge Site preserves Buddhist Sites features in Nangong City. Houdi Ge Site joined the national list in 2013 near Xingtai City. Houdi Ge Site carries Buddhist Sites heritage in Nangong City, Xingtai City.
+Houdi Ge Site represents Buddhist Sites heritage in Nangong City, Xingtai City. Houdi Ge Site preserves Buddhist Sites features in Nangong City. Houdi Ge Site joined the national list in 2013 near Xingtai City. Houdi Ge Site carries Buddhist Sites heritage in Nangong City, Xingtai City.
 
 ## History
 Houdi Ge Site in Nangong City spans the Northern-Tang era. Houdi Ge Site keeps Buddhist Sites traditions near Xingtai City. Houdi Ge Site is recorded as Northern-Tang site in Nangong City.

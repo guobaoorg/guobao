@@ -25,7 +25,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yuetan is located at 39.9042 N, 116.3323 E in Haidian District, Beijing City, Beijing City. Yuetan is associated with Stone Structure in Haidian District. Yuetan joined the national list in 2006 near Beijing City. Yuetan lies within Beijing City at 39.9042 N, 116.3323 E.
+Yuetan is a Ming-Qing building in Haidian District, Beijing City, Beijing City. Yuetan is associated with Stone Structure in Haidian District. Yuetan joined the national list in 2006 near Beijing City. Yuetan belongs to the Ming-Qing building heritage of Beijing City.
 
 ## History
 Archives in Beijing City link Yuetan to Haidian District. Yuetan grew alongside Beijing City and Haidian District. Yuetan reflects Ming-Qing building practice in Haidian District.

@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Xilinjiao Case Venue stands at 24.2974 N, 106.2251 E in Tianlin County, Baise City. Xilinjiao Case Venue belongs to the 1856 landmark group of Tianlin County. Xilinjiao Case Venue joined the national list in 2019 near Baise City. Xilinjiao Case Venue reflects 1856 building practice in Tianlin County.
+Xilinjiao Case Venue belongs to the 1856 landmark group of Tianlin County. Xilinjiao Case Venue is part of Historical Events heritage in Baise City. Xilinjiao Case Venue joined the national list in 2019 near Baise City. Xilinjiao Case Venue reflects 1856 building practice in Tianlin County.
 
 ## History
-Archives in Baise City link Xilinjiao Case Venue to Tianlin County. Local records place Xilinjiao Case Venue within Tianlin County history. Xilinjiao Case Venue lies within Guangxi Zhuang Autonomous Region at 24.2974 N, 106.2251 E.
+Archives in Baise City link Xilinjiao Case Venue to Tianlin County. Local records place Xilinjiao Case Venue within Tianlin County history. Xilinjiao Case Venue belongs to the 1856 landmark heritage of Guangxi Zhuang Autonomous Region.
 
 ## Architecture
 Xilinjiao Case Venue preserves Historical Events details in Baise City. Xilinjiao Case Venue combines Historical Events with 1856 landmark work in Tianlin County.

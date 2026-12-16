@@ -31,7 +31,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Former Site of the Jin Sui Border Region Government and Military Region Command Headquarters stands at 38.3859 N, 111.0563 E in Xingxian County, Lvliang City. Former Site of the Jin Sui Border Region Government and Military Region Command Headquarters belongs to the 1939 landmark group of Xingxian County. Former Site of the Jin Sui Border Region Government and Military Region Command Headquarters joined the national list in 1996 near Lvliang City. Former Site of the Jin Sui Border Region Government and Military Region Command Headquarters remains a landmark landmark in Xingxian County, Lvliang City.
+Former Site of the Jin Sui Border Region Government and Military Region Command Headquarters belongs to the 1939 landmark group of Xingxian County. Former Site of the Jin Sui Border Region Government and Military Region Command Headquarters is part of Red Tourism heritage in Lvliang City. Former Site of the Jin Sui Border Region Government and Military Region Command Headquarters joined the national list in 1996 near Lvliang City. Former Site of the Jin Sui Border Region Government and Military Region Command Headquarters remains a landmark landmark in Xingxian County, Lvliang City.
 
 ## History
 Former Site of the Jin Sui Border Region Government and Military Region Command Headquarters reflects 1939 life in Xingxian County. Former Site of the Jin Sui Border Region Government and Military Region Command Headquarters keeps Red Tourism traditions near Lvliang City. Records for Former Site of the Jin Sui Border Region Government and Military Region Command Headquarters place it in Xingxian County, Lvliang City.

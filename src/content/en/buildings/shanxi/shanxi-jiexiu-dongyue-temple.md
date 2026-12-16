@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiexiu Dongyue Temple represents Glazed Tile heritage in Jiexiu City, Jinzhong City. Jiexiu Dongyue Temple is associated with Glazed Tile in Jiexiu City. Jiexiu Dongyue Temple joined the national list in 2006 near Jinzhong City. Jiexiu Dongyue Temple and Jinzhong City heritage groups share Glazed Tile links.
+Jiexiu Dongyue Temple is a Yuan-Qing building recorded in Jinzhong City. Jiexiu Dongyue Temple is associated with Glazed Tile in Jiexiu City. Jiexiu Dongyue Temple joined the national list in 2006 near Jinzhong City. Jiexiu Dongyue Temple and Jinzhong City heritage groups share Glazed Tile links.
 
 ## History
 Jiexiu Dongyue Temple in Jiexiu City spans the Yuan-Qing era. Jiexiu Dongyue Temple grew alongside Jinzhong City and Jiexiu City. Jiexiu Dongyue Temple remains a building landmark in Jiexiu City, Jinzhong City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Luoyang Shanshan Guild Hall is a Qing building in Laocheng District, Luoyang City, Henan Province. Luoyang Shanshan Guild Hall preserves Guild Hall features in Laocheng District. Luoyang Shanshan Guild Hall joined the national list in 2006 near Luoyang City. Luoyang Shanshan Guild Hall is recorded as Qing building in Laocheng District.
+Luoyang Shanshan Guild Hall represents Guild Hall heritage in Laocheng District, Luoyang City. Luoyang Shanshan Guild Hall preserves Guild Hall features in Laocheng District. Luoyang Shanshan Guild Hall joined the national list in 2006 near Luoyang City. Luoyang Shanshan Guild Hall is recorded as Qing building in Laocheng District.
 
 ## History
 Luoyang Shanshan Guild Hall reflects Qing life in Laocheng District. Luoyang Shanshan Guild Hall keeps Guild Hall traditions near Luoyang City.

@@ -30,7 +30,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Modern Architecture Complex of Jinan Station on the Former Jiaozhou Jinan Railway is located at 36.6778 N, 116.9817 E in Tianqiao District, Jinan City, Shandong Province. Modern Architecture Complex of Jinan Station on the Former Jiaozhou Jinan Railway preserves Industrial Heritage features in Tianqiao District. Modern Architecture Complex of Jinan Station on the Former Jiaozhou Jinan Railway joined the national list in 2013 near Jinan City.
+Modern Architecture Complex of Jinan Station on the Former Jiaozhou Jinan Railway is a 1904—1915 landmark in Tianqiao District, Jinan City, Shandong Province. Modern Architecture Complex of Jinan Station on the Former Jiaozhou Jinan Railway preserves Industrial Heritage features in Tianqiao District. Modern Architecture Complex of Jinan Station on the Former Jiaozhou Jinan Railway joined the national list in 2013 near Jinan City.
 
 ## History
 Archives in Jinan City link Modern Architecture Complex of Jinan Station on the Former Jiaozhou Jinan Railway to Tianqiao District.

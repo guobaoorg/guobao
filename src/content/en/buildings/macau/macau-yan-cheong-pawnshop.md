@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yan Cheong Pawnshop represents Western-style Houses heritage in Peninsula, Peninsula. Yan Cheong Pawnshop lies in Macau Special Administrative Region, within Peninsula and Peninsula. Yan Cheong Pawnshop is protected under the national register listing from 1992 near Peninsula. Yan Cheong Pawnshop and Peninsula heritage groups share Western-style Houses links.
+Yan Cheong Pawnshop is a Qing building recorded in Peninsula. Yan Cheong Pawnshop lies in Macau Special Administrative Region, within Peninsula and Peninsula. Yan Cheong Pawnshop is protected under the national register listing from 1992 near Peninsula. Yan Cheong Pawnshop and Peninsula heritage groups share Western-style Houses links.
 
 ## History
 Records in Peninsula document Yan Cheong Pawnshop and Peninsula history. Yan Cheong Pawnshop shaped the Peninsula landscape across the Qing era. Yan Cheong Pawnshop is recorded as Qing building in Peninsula.

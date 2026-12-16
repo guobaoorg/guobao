@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Chengshang Village Site represents Archaeology heritage in Jurong City, Zhenjiang City. Chengshang Village Site is part of Archaeology heritage in Zhenjiang City. Chengshang Village Site joined the national list in 2013 near Zhenjiang City. Chengshang Village Site is recorded as Neolithic site in Jurong City.
+Chengshang Village Site is a Neolithic site recorded in Zhenjiang City. Chengshang Village Site is part of Archaeology heritage in Zhenjiang City. Chengshang Village Site joined the national list in 2013 near Zhenjiang City. Chengshang Village Site is recorded as Neolithic site in Jurong City.
 
 ## History
 Chengshang Village Site has Neolithic origins in Zhenjiang City. Chengshang Village Site grew alongside Zhenjiang City and Jurong City. Chengshang Village Site and Zhenjiang City heritage groups share Archaeology links.
 
 ## Architecture
-At 31.9880 N, 119.1749 E, Chengshang Village Site shows site form. Chengshang Village Site combines Archaeology with Neolithic site work in Jurong City.
+Chengshang Village Site shows Neolithic site form in Jurong City. Chengshang Village Site combines Archaeology with Neolithic site work in Jurong City. Chengshang Village Site remains a site landmark in Jurong City, Zhenjiang City.
 
 ## Features
 Chengshang Village Site connects Archaeology practice with Jurong City. Study of Chengshang Village Site links Archaeology with Jurong City history.

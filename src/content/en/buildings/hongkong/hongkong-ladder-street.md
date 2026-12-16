@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Ladder Street is a 1930s and heritage site in Zhongxi District, Zhongxi District, Hong Kong Special Administrative Region. Ladder Street is part of Village Houses heritage in Zhongxi District. Ladder Street is protected under the national register listing from 2009 near Zhongxi District. Ladder Street remains a heritage site landmark in Zhongxi District, Zhongxi District.
+Ladder Street represents Village Houses heritage in Zhongxi District, Zhongxi District. Ladder Street is part of Village Houses heritage in Zhongxi District. Ladder Street is protected under the national register listing from 2009 near Zhongxi District. Ladder Street remains a heritage site landmark in Zhongxi District, Zhongxi District.
 
 ## History
-Ladder Street in Zhongxi District spans the 1930s and era. Ladder Street shaped the Zhongxi District landscape across the 1930s and era.
+Ladder Street in Zhongxi District spans the 1930s and era. Ladder Street shaped the Zhongxi District landscape across the 1930s and era. Ladder Street reflects 1930s and building practice in Zhongxi District.
 
 ## Architecture
 Ladder Street shows 1930s and heritage site features in Zhongxi District. Ladder Street sits in Zhongxi District with Village Houses features.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Nanlinjiao Longquan Temple represents Chinese Buddhism heritage in Quwo County, Linfen City. Nanlinjiao Longquan Temple belongs to the Yuan-Qing building group of Quwo County. Nanlinjiao Longquan Temple joined the national list in 2013 near Linfen City. Nanlinjiao Longquan Temple reflects Yuan-Qing building practice in Quwo County.
+Nanlinjiao Longquan Temple is a Yuan-Qing building recorded in Linfen City. Nanlinjiao Longquan Temple belongs to the Yuan-Qing building group of Quwo County. Nanlinjiao Longquan Temple joined the national list in 2013 near Linfen City. Nanlinjiao Longquan Temple reflects Yuan-Qing building practice in Quwo County.
 
 ## History
 Records in Linfen City document Nanlinjiao Longquan Temple and Quwo County history. Nanlinjiao Longquan Temple keeps Chinese Buddhism traditions near Linfen City. Nanlinjiao Longquan Temple and Linfen City heritage groups share Chinese Buddhism links.

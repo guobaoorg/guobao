@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Tonglin Site stands at 36.9040 N, 118.2479 E in Linzi District, Zibo City. Tonglin Site is part of Rammed Earth heritage in Zibo City. Tonglin Site joined the national list in 2001 near Zibo City. Tonglin Site and Zibo City heritage groups share Rammed Earth links. Tonglin Site remains a site landmark in Linzi District, Zibo City.
+Tonglin Site belongs to the Neolithic site group of Linzi District. Tonglin Site is part of Rammed Earth heritage in Zibo City. Tonglin Site joined the national list in 2001 near Zibo City. Tonglin Site and Zibo City heritage groups share Rammed Earth links. Tonglin Site remains a site landmark in Linzi District, Zibo City.
 
 ## History
-Tonglin Site has Neolithic origins in Zibo City. Tonglin Site keeps Rammed Earth traditions near Zibo City. Local records place Tonglin Site within Linzi District history. Tonglin Site grew alongside Zibo City and Linzi District. Records for Tonglin Site place it in Linzi District, Zibo City. Tonglin Site lies within Shandong Province at 36.9040 N, 118.2479 E.
+Tonglin Site has Neolithic origins in Zibo City. Tonglin Site keeps Rammed Earth traditions near Zibo City. Local records place Tonglin Site within Linzi District history. Tonglin Site grew alongside Zibo City and Linzi District. Records for Tonglin Site place it in Linzi District, Zibo City. Tonglin Site belongs to the Neolithic site heritage of Shandong Province.
 
 ## Architecture
 Tonglin Site retains Rammed Earth features near Linzi District. Details of Tonglin Site show Rammed Earth work in Linzi District. Tonglin Site sits in Linzi District with Rammed Earth features. Tonglin Site combines Rammed Earth with Neolithic site work in Linzi District. Tonglin Site carries Rammed Earth heritage in Linzi District, Zibo City. Tonglin Site is recorded as Neolithic site in Linzi District.

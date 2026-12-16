@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Coloane Pier represents Military Site heritage in Coloane, Coloane. Coloane Pier lies in Macau Special Administrative Region, within Coloane and Coloane. Coloane Pier is protected under the national register listing from 1992 near Coloane. Coloane Pier reflects Qing (1849) building practice in Coloane.
+Coloane Pier is a Qing (1849) monument recorded in Coloane. Coloane Pier lies in Macau Special Administrative Region, within Coloane and Coloane. Coloane Pier is protected under the national register listing from 1992 near Coloane. Coloane Pier reflects Qing (1849) building practice in Coloane.
 
 ## History
 Coloane Pier reflects Qing (1849) life in Coloane. Coloane Pier shaped the Coloane landscape across the Qing (1849) era. Coloane Pier is recorded as Qing (1849) monument in Coloane.

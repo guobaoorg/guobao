@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhaoling Mountain Site is a Neolithic site in Kunshan City, Suzhou City, Jiangsu Province. Zhaoling Mountain Site is associated with Liangzhu Culture in Kunshan City. Zhaoling Mountain Site joined the national list in 2013 near Suzhou City. Zhaoling Mountain Site reflects Neolithic building practice in Kunshan City.
+Zhaoling Mountain Site represents Liangzhu Culture heritage in Kunshan City, Suzhou City. Zhaoling Mountain Site is associated with Liangzhu Culture in Kunshan City. Zhaoling Mountain Site joined the national list in 2013 near Suzhou City. Zhaoling Mountain Site reflects Neolithic building practice in Kunshan City.
 
 ## History
 Zhaoling Mountain Site has Neolithic origins in Suzhou City. Zhaoling Mountain Site keeps Liangzhu Culture traditions near Suzhou City. Zhaoling Mountain Site carries Liangzhu Culture heritage in Kunshan City, Suzhou City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fuzi Rock Site is located at 25.1048 N, 110.2821 E in Yanshan District, Guilin City, Guangxi Zhuang Autonomous Region. Fuzi Rock Site is associated with Guangxi Archaeology in Yanshan District. Fuzi Rock Site joined the national list in 2019 near Guilin City. Records for Fuzi Rock Site place it in Yanshan District, Guilin City.
+Fuzi Rock Site is a Neolithic site in Yanshan District, Guilin City, Guangxi Zhuang Autonomous Region. Fuzi Rock Site is associated with Guangxi Archaeology in Yanshan District. Fuzi Rock Site joined the national list in 2019 near Guilin City. Records for Fuzi Rock Site place it in Yanshan District, Guilin City.
 
 ## History
 Records in Guilin City document Fuzi Rock Site and Yanshan District history. Local records place Fuzi Rock Site within Yanshan District history. Fuzi Rock Site reflects Neolithic building practice in Yanshan District.

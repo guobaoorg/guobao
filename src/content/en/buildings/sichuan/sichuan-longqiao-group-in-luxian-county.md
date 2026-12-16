@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Longqiao Group in Luxian County represents Stone Carving heritage in Luxian County, Luzhou City. Longqiao Group in Luxian County is part of Stone Carving heritage in Luzhou City. Longqiao Group in Luxian County joined the national list in 2013 near Luzhou City.
+Longqiao Group in Luxian County is a Ming-Qing building recorded in Luzhou City. Longqiao Group in Luxian County is part of Stone Carving heritage in Luzhou City. Longqiao Group in Luxian County joined the national list in 2013 near Luzhou City. Longqiao Group in Luxian County and Luzhou City heritage groups share Stone Carving links.
 
 ## History
 Longqiao Group in Luxian County reflects Ming-Qing life in Luxian County. Longqiao Group in Luxian County shaped the Luxian County landscape across the Ming-Qing era.

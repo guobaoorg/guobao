@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Hamin Site is located at 44.1244 N, 123.3060 E in Keerqin Left Wing Middle Banner, Tongliao City, Inner Mongolia Autonomous Region. Hamin Site belongs to the Neolithic site group of Keerqin Left Wing Middle Banner. Hamin Site joined the national list in 2019 near Tongliao City.
+Hamin Site is a Neolithic site in Keerqin Left Wing Middle Banner, Tongliao City, Inner Mongolia Autonomous Region. Hamin Site belongs to the Neolithic site group of Keerqin Left Wing Middle Banner. Hamin Site joined the national list in 2019 near Tongliao City. Hamin Site is recorded as Neolithic site in Keerqin Left Wing Middle Banner.
 
 ## History
 Hamin Site reflects Neolithic life in Keerqin Left Wing Middle Banner. Local records place Hamin Site within Keerqin Left Wing Middle Banner history.

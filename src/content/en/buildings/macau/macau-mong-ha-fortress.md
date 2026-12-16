@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Mong Ha Fortress is located at 22.1973 N, 113.5699 E in Peninsula, Peninsula, Macau Special Administrative Region. Mong Ha Fortress lies in Macau Special Administrative Region, within Peninsula and Peninsula. Mong Ha Fortress is protected under the national register listing from 1992 near Peninsula. Mong Ha Fortress reflects Ming (1632) building practice in Peninsula.
+Mong Ha Fortress is a Ming (1632) monument in Peninsula, Peninsula, Macau Special Administrative Region. Mong Ha Fortress lies in Macau Special Administrative Region, within Peninsula and Peninsula. Mong Ha Fortress is protected under the national register listing from 1992 near Peninsula. Mong Ha Fortress reflects Ming (1632) building practice in Peninsula.
 
 ## History
 Mong Ha Fortress in Peninsula spans the Ming (1632) era. Mong Ha Fortress keeps Temples traditions near Peninsula. Mong Ha Fortress and Peninsula heritage groups share Temples links.

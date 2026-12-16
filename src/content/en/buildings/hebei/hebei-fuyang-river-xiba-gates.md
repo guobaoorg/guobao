@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fuyang River Xiba Gates stands at 36.3497 N, 114.3627 E in Cixian County, Handan City. Fuyang River Xiba Gates is associated with Water Conservancy in Cixian County. Fuyang River Xiba Gates joined the national list in 2013 near Handan City. Fuyang River Xiba Gates carries Water Conservancy heritage in Cixian County, Handan City.
+Fuyang River Xiba Gates belongs to the Ming building group of Cixian County. Fuyang River Xiba Gates is associated with Water Conservancy in Cixian County. Fuyang River Xiba Gates joined the national list in 2013 near Handan City. Fuyang River Xiba Gates carries Water Conservancy heritage in Cixian County, Handan City.
 
 ## History
 Records in Handan City document Fuyang River Xiba Gates and Cixian County history. Records for Fuyang River Xiba Gates place it in Cixian County, Handan City.

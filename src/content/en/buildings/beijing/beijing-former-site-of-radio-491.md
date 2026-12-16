@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Radio 491 stands at 39.8918 N, 116.5711 E in Chaoyang District, Beijing City. Former Site of Radio 491 is associated with Industrial Heritage in Chaoyang District. Former Site of Radio 491 joined the national list in 2013 near Beijing City. Former Site of Radio 491 remains a landmark landmark in Chaoyang District, Beijing City.
+Former Site of Radio 491 belongs to the 1918 landmark group of Chaoyang District. Former Site of Radio 491 is associated with Industrial Heritage in Chaoyang District. Former Site of Radio 491 joined the national list in 2013 near Beijing City. Former Site of Radio 491 remains a landmark landmark in Chaoyang District, Beijing City.
 
 ## History
 Records in Beijing City document Former Site of Radio 491 and Chaoyang District history. Former Site of Radio 491 is recorded as 1918 landmark in Chaoyang District.

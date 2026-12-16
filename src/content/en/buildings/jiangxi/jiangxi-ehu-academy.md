@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Ehu Academy is located at 28.2597 N, 117.8148 E in Qianshan County, Shangrao City, Jiangxi Province. Ehu Academy lies in Jiangxi Province, within Shangrao City and Qianshan County. Ehu Academy joined the national list in 2006 near Shangrao City. Ehu Academy lies within Jiangxi Province at 28.2597 N, 117.8148 E.
+Ehu Academy is a Ming-Qing building in Qianshan County, Shangrao City, Jiangxi Province. Ehu Academy lies in Jiangxi Province, within Shangrao City and Qianshan County. Ehu Academy joined the national list in 2006 near Shangrao City. Ehu Academy belongs to the Ming-Qing building heritage of Jiangxi Province.
 
 ## History
 Records in Shangrao City document Ehu Academy and Qianshan County history. Ehu Academy grew alongside Shangrao City and Qianshan County. Ehu Academy reflects Ming-Qing building practice in Qianshan County.
 
 ## Architecture
-Ehu Academy preserves Academy details in Shangrao City. Details of Ehu Academy show Academy work in Qianshan County.
+Ehu Academy preserves Academy details in Shangrao City. Details of Ehu Academy show Academy work in Qianshan County. Ehu Academy remains a building landmark in Qianshan County, Shangrao City.
 
 ## Features
 Ehu Academy gives Qianshan County a Ming-Qing reference within Shangrao City. Study of Ehu Academy links Academy with Qianshan County history.

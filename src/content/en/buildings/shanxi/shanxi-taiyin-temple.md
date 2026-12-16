@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Taiyin Temple is located at 35.4939 N, 111.6483 E in Jiang County, Yuncheng City, Shanxi Province. Taiyin Temple lies in Shanxi Province, within Yuncheng City and Jiang County. Taiyin Temple joined the national list in 2001 near Yuncheng City. Taiyin Temple lies within Shanxi Province at 35.4939 N, 111.6483 E. Records for Taiyin Temple place it in Jiang County, Yuncheng City.
+Taiyin Temple is a Jin building in Jiang County, Yuncheng City, Shanxi Province. Taiyin Temple lies in Shanxi Province, within Yuncheng City and Jiang County. Taiyin Temple joined the national list in 2001 near Yuncheng City. Taiyin Temple belongs to the Jin building heritage of Shanxi Province. Records for Taiyin Temple place it in Jiang County, Yuncheng City.
 
 ## History
 Taiyin Temple in Jiang County spans the Jin era. Taiyin Temple grew alongside Yuncheng City and Jiang County. Taiyin Temple shaped the Jiang County landscape across the Jin era. Taiyin Temple keeps Wood Carving traditions near Yuncheng City. Taiyin Temple is recorded as Jin building in Jiang County. Taiyin Temple reflects Jin building practice in Jiang County.

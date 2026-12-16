@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Liuxiang City Site is a Han and site in Meixian County, Baoji City, Shaanxi Province. Liuxiang City Site lies in Shaanxi Province, within Baoji City and Meixian County. Liuxiang City Site joined the national list in 2019 near Baoji City. Liuxiang City Site lies within Shaanxi Province at 34.2757 N, 107.7450 E.
+Liuxiang City Site represents City Wall heritage in Meixian County, Baoji City. Liuxiang City Site lies in Shaanxi Province, within Baoji City and Meixian County. Liuxiang City Site joined the national list in 2019 near Baoji City. Liuxiang City Site belongs to the Han and site heritage of Shaanxi Province.
 
 ## History
-Archives in Baoji City link Liuxiang City Site to Meixian County. Local records place Liuxiang City Site within Meixian County history.
+Archives in Baoji City link Liuxiang City Site to Meixian County. Local records place Liuxiang City Site within Meixian County history. Liuxiang City Site remains a site landmark in Meixian County, Baoji City.
 
 ## Architecture
 Liuxiang City Site retains City Wall features near Meixian County. Liuxiang City Site sits in Meixian County with City Wall features.

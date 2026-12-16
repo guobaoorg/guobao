@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Yangcheng Shousheng Temple and Glass Pagoda is a Ming and building in Yangcheng County, Jincheng City, Shanxi Province. Yangcheng Shousheng Temple and Glass Pagoda belongs to the Ming and building group of Yangcheng County. Yangcheng Shousheng Temple and Glass Pagoda joined the national list in 2019 near Jincheng City. Yangcheng Shousheng Temple and Glass Pagoda lies within Shanxi Province at 35.6050 N, 112.3125 E.
+Yangcheng Shousheng Temple and Glass Pagoda represents Chinese Buddhism heritage in Yangcheng County, Jincheng City. Yangcheng Shousheng Temple and Glass Pagoda belongs to the Ming and building group of Yangcheng County. Yangcheng Shousheng Temple and Glass Pagoda joined the national list in 2019 near Jincheng City. Yangcheng Shousheng Temple and Glass Pagoda belongs to the Ming and building heritage of Shanxi Province.
 
 ## History
 Yangcheng Shousheng Temple and Glass Pagoda reflects Ming and life in Yangcheng County. Yangcheng Shousheng Temple and Glass Pagoda carries Chinese Buddhism heritage in Yangcheng County, Jincheng City.
 
 ## Architecture
-At 35.6050 N, 112.3125 E, Yangcheng Shousheng Temple and Glass Pagoda shows building form.
+Yangcheng Shousheng Temple and Glass Pagoda shows Ming and building form in Yangcheng County. Yangcheng Shousheng Temple and Glass Pagoda is recorded as Ming and building in Yangcheng County.
 
 ## Features
 Yangcheng Shousheng Temple and Glass Pagoda links Yangcheng County with Jincheng City history.

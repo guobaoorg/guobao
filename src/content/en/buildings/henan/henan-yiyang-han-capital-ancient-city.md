@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yiyang Han Capital Ancient City is located at 34.5158 N, 112.1730 E in Yiyang County, Luoyang City, Henan Province. Yiyang Han Capital Ancient City belongs to the Warring-States site group of Yiyang County. Yiyang Han Capital Ancient City joined the national list in 2013 near Luoyang City. Yiyang Han Capital Ancient City reflects Warring-States building practice in Yiyang County.
+Yiyang Han Capital Ancient City is a Warring-States site in Yiyang County, Luoyang City, Henan Province. Yiyang Han Capital Ancient City belongs to the Warring-States site group of Yiyang County. Yiyang Han Capital Ancient City joined the national list in 2013 near Luoyang City. Yiyang Han Capital Ancient City reflects Warring-States building practice in Yiyang County.
 
 ## History
 Yiyang Han Capital Ancient City in Yiyang County spans the Warring-States era. Yiyang Han Capital Ancient City shaped the Yiyang County landscape across the Warring-States era.

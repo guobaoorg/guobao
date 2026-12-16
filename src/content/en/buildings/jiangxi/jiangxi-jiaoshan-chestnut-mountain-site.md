@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiaoshan Chestnut Mountain Site stands at 28.2423 N, 117.0320 E in Yuehu District, Yingtan City. Jiaoshan Chestnut Mountain Site belongs to the Shang site group of Yuehu District. Jiaoshan Chestnut Mountain Site joined the national list in 2013 near Yingtan City. Jiaoshan Chestnut Mountain Site remains a site landmark in Yuehu District, Yingtan City.
+Jiaoshan Chestnut Mountain Site belongs to the Shang site group of Yuehu District. Jiaoshan Chestnut Mountain Site is part of Ceramics heritage in Yingtan City. Jiaoshan Chestnut Mountain Site joined the national list in 2013 near Yingtan City. Jiaoshan Chestnut Mountain Site remains a site landmark in Yuehu District, Yingtan City.
 
 ## History
 Archives in Yingtan City link Jiaoshan Chestnut Mountain Site to Yuehu District. Jiaoshan Chestnut Mountain Site shaped the Yuehu District landscape across the Shang era.

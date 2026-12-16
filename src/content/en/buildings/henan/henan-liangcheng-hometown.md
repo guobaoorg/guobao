@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Liangcheng Hometown represents Celebrity Former heritage in Song County, Luoyang City. Liangcheng Hometown belongs to the Song-Ming building group of Song County. Liangcheng Hometown joined the national list in 2006 near Luoyang City. Liangcheng Hometown carries Celebrity Former heritage in Song County, Luoyang City.
+Liangcheng Hometown is a Song-Ming building recorded in Luoyang City. Liangcheng Hometown belongs to the Song-Ming building group of Song County. Liangcheng Hometown joined the national list in 2006 near Luoyang City. Liangcheng Hometown carries Celebrity Former heritage in Song County, Luoyang City.
 
 ## History
 Archives in Luoyang City link Liangcheng Hometown to Song County. Local records place Liangcheng Hometown within Song County history. Liangcheng Hometown remains a building landmark in Song County, Luoyang City.

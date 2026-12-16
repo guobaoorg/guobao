@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiangcheng City Wall is located at 33.8679 N, 113.4826 E in Xiangcheng County, Xuchang City, Henan Province. Xiangcheng City Wall is associated with Brick and in Xiangcheng County. Xiangcheng City Wall joined the national list in 2013 near Xuchang City. Xiangcheng City Wall and Xuchang City heritage groups share Brick and links.
+Xiangcheng City Wall is a Ming building in Xiangcheng County, Xuchang City, Henan Province. Xiangcheng City Wall is associated with Brick and in Xiangcheng County. Xiangcheng City Wall joined the national list in 2013 near Xuchang City. Xiangcheng City Wall and Xuchang City heritage groups share Brick and links.
 
 ## History
 Xiangcheng City Wall reflects Ming life in Xiangcheng County. Xiangcheng City Wall keeps Brick and traditions near Xuchang City. Xiangcheng City Wall is recorded as Ming building in Xiangcheng County.

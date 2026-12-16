@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shanyang Ancient City represents City Wall heritage in Shanyang District, Jiaozuo City. Shanyang Ancient City belongs to the Han site group of Shanyang District. Shanyang Ancient City joined the national list in 2006 near Jiaozuo City. Shanyang Ancient City remains a site landmark in Shanyang District, Jiaozuo City.
+Shanyang Ancient City is a Han site recorded in Jiaozuo City. Shanyang Ancient City belongs to the Han site group of Shanyang District. Shanyang Ancient City joined the national list in 2006 near Jiaozuo City. Shanyang Ancient City remains a site landmark in Shanyang District, Jiaozuo City.
 
 ## History
 Archives in Jiaozuo City link Shanyang Ancient City to Shanyang District. Shanyang Ancient City grew alongside Jiaozuo City and Shanyang District. Shanyang Ancient City reflects Han building practice in Shanyang District.

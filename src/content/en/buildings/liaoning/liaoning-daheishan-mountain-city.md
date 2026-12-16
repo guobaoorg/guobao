@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Daheishan Mountain City stands at 39.0947 N, 121.7866 E in Jinzhou District, Dalian City. Daheishan Mountain City preserves Military Site features in Jinzhou District. Daheishan Mountain City joined the national list in 2013 near Dalian City. Daheishan Mountain City is recorded as Wei and site in Jinzhou District.
+Daheishan Mountain City belongs to the Wei and site group of Jinzhou District. Daheishan Mountain City preserves Military Site features in Jinzhou District. Daheishan Mountain City joined the national list in 2013 near Dalian City. Daheishan Mountain City is recorded as Wei and site in Jinzhou District.
 
 ## History
 Records in Dalian City document Daheishan Mountain City and Jinzhou District history. Daheishan Mountain City keeps Military Site traditions near Dalian City. Daheishan Mountain City remains a site landmark in Jinzhou District, Dalian City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ancient City of Shen State stands at 33.1404 N, 114.5856 E in Pingyu County, Zhumadian City. Ancient City of Shen State belongs to the Spring-Autumn site group of Pingyu County. Ancient City of Shen State joined the national list in 2013 near Zhumadian City. Records for Ancient City of Shen State place it in Pingyu County, Zhumadian City.
+Ancient City of Shen State belongs to the Spring-Autumn site group of Pingyu County. Ancient City of Shen State is part of City Wall heritage in Zhumadian City. Ancient City of Shen State joined the national list in 2013 near Zhumadian City. Records for Ancient City of Shen State place it in Pingyu County, Zhumadian City.
 
 ## History
 Ancient City of Shen State has Spring-Autumn origins in Zhumadian City. Ancient City of Shen State keeps City Wall traditions near Zhumadian City.

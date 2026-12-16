@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Niaowo Tower is located at 26.0373 N, 111.1493 E in Quanzhou County, Guilin City, Guangxi Zhuang Autonomous Region. Niaowo Tower lies in Guangxi Zhuang Autonomous Region, within Guilin City and Quanzhou County. Niaowo Tower joined the national list in 2006 near Guilin City. Records for Niaowo Tower place it in Quanzhou County, Guilin City.
+Niaowo Tower is a Ming-Qing building in Quanzhou County, Guilin City, Guangxi Zhuang Autonomous Region. Niaowo Tower lies in Guangxi Zhuang Autonomous Region, within Guilin City and Quanzhou County. Niaowo Tower joined the national list in 2006 near Guilin City. Records for Niaowo Tower place it in Quanzhou County, Guilin City.
 
 ## History
 Niaowo Tower in Quanzhou County spans the Ming-Qing era. Niaowo Tower shaped the Quanzhou County landscape across the Ming-Qing era. Niaowo Tower reflects Ming-Qing building practice in Quanzhou County.

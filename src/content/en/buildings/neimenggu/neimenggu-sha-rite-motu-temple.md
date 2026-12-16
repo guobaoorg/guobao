@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Sha Rite Motu Temple represents Mural heritage in Hangjin Banner, Ordos City. Sha Rite Motu Temple lies in Inner Mongolia Autonomous Region, within Ordos City and Hangjin Banner. Sha Rite Motu Temple joined the national list in 2013 near Ordos City. Sha Rite Motu Temple carries Mural heritage in Hangjin Banner, Ordos City.
+Sha Rite Motu Temple is a Qing building recorded in Ordos City. Sha Rite Motu Temple lies in Inner Mongolia Autonomous Region, within Ordos City and Hangjin Banner. Sha Rite Motu Temple joined the national list in 2013 near Ordos City. Sha Rite Motu Temple carries Mural heritage in Hangjin Banner, Ordos City.
 
 ## History
 Sha Rite Motu Temple reflects Qing life in Hangjin Banner. Sha Rite Motu Temple keeps Mural traditions near Ordos City.

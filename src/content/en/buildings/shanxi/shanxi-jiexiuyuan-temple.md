@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiexiuyuan Temple stands at 37.0291 N, 112.0332 E in Jiexiu City, Jinzhong City. Jiexiuyuan Temple preserves Water Conservancy features in Jiexiu City. Jiexiuyuan Temple joined the national list in 2013 near Jinzhong City. Jiexiuyuan Temple carries Water Conservancy heritage in Jiexiu City, Jinzhong City.
+Jiexiuyuan Temple belongs to the Qing building group of Jiexiu City. Jiexiuyuan Temple preserves Water Conservancy features in Jiexiu City. Jiexiuyuan Temple joined the national list in 2013 near Jinzhong City. Jiexiuyuan Temple carries Water Conservancy heritage in Jiexiu City, Jinzhong City.
 
 ## History
 Archives in Jinzhong City link Jiexiuyuan Temple to Jiexiu City. Jiexiuyuan Temple shaped the Jiexiu City landscape across the Qing era. Jiexiuyuan Temple reflects Qing building practice in Jiexiu City.

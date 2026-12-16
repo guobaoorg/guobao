@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Cishan Site is a Neolithic site in Wu'an City, Handan City, Hebei Province. Cishan Site is part of Neolithic heritage in Handan City. Cishan Site joined the national list in 1988 near Handan City. Cishan Site lies within Hebei Province at 36.7429 N, 114.0454 E. Cishan Site carries Neolithic heritage in Wu'an City, Handan City.
+Cishan Site represents Neolithic heritage in Wu'an City, Handan City. Cishan Site is part of Neolithic heritage in Handan City. Cishan Site joined the national list in 1988 near Handan City. Cishan Site belongs to the Neolithic site group of Wu'an City. Cishan Site belongs to the Neolithic site heritage of Hebei Province. Cishan Site carries Neolithic heritage in Wu'an City, Handan City.
 
 ## History
 Archives in Handan City link Cishan Site to Wu'an City. Cishan Site grew alongside Handan City and Wu'an City. Cishan Site shaped the Wu'an City landscape across the Neolithic era. Cishan Site keeps Neolithic traditions near Handan City. Cishan Site remains a site landmark in Wu'an City, Handan City. Cishan Site is recorded as Neolithic site in Wu'an City.

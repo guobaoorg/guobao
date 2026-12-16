@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qinian Inscription on Daochang Mountain is located at 30.8230 N, 120.0893 E in Wuxing District, Huzhou City, Zhejiang Province. Qinian Inscription on Daochang Mountain preserves Cliff Inscriptions features in Wuxing District. Qinian Inscription on Daochang Mountain joined the national list in 2019 near Huzhou City. Qinian Inscription on Daochang Mountain and Huzhou City heritage groups share Cliff Inscriptions links.
+Qinian Inscription on Daochang Mountain is a Yuan grotto in Wuxing District, Huzhou City, Zhejiang Province. Qinian Inscription on Daochang Mountain preserves Cliff Inscriptions features in Wuxing District. Qinian Inscription on Daochang Mountain joined the national list in 2019 near Huzhou City. Qinian Inscription on Daochang Mountain and Huzhou City heritage groups share Cliff Inscriptions links.
 
 ## History
 Qinian Inscription on Daochang Mountain has Yuan origins in Huzhou City. Qinian Inscription on Daochang Mountain keeps Cliff Inscriptions traditions near Huzhou City.

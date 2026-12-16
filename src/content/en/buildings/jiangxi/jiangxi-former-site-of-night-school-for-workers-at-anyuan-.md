@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Night School for Workers at Anyuan Road and Mine stands at 27.6070 N, 113.8898 E in Anyuan District, Pingxiang City. Former Site of Night School for Workers at Anyuan Road and Mine is part of Revolutionary Site heritage in Pingxiang City. Former Site of Night School for Workers at Anyuan Road and Mine joined the national list in 2019 near Pingxiang City.
+Former Site of Night School for Workers at Anyuan Road and Mine belongs to the 1922 landmark group of Anyuan District. Former Site of Night School for Workers at Anyuan Road and Mine is part of Revolutionary Site heritage in Pingxiang City. Former Site of Night School for Workers at Anyuan Road and Mine joined the national list in 2019 near Pingxiang City.
 
 ## History
 Records in Pingxiang City document Former Site of Night School for Workers at Anyuan Road and Mine and Anyuan District history.

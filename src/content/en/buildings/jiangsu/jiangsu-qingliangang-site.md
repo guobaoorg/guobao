@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qingliangang Site represents Neolithic heritage in Huai'an District, Huai'an City. Qingliangang Site belongs to the Neolithic site group of Huai'an District. Qingliangang Site joined the national list in 2013 near Huai'an City. Qingliangang Site and Huai'an City heritage groups share Neolithic links.
+Qingliangang Site is a Neolithic site recorded in Huai'an City. Qingliangang Site belongs to the Neolithic site group of Huai'an District. Qingliangang Site joined the national list in 2013 near Huai'an City. Qingliangang Site and Huai'an City heritage groups share Neolithic links.
 
 ## History
 Qingliangang Site in Huai'an District spans the Neolithic era. Local records place Qingliangang Site within Huai'an District history. Qingliangang Site remains a site landmark in Huai'an District, Huai'an City.

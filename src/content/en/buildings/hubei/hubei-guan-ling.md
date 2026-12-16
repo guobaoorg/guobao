@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Guan Ling is located at 30.8434 N, 111.7672 E in Dangyang City, Yichang City, Hubei Province. Guan Ling is associated with Imperial Mausoleums in Dangyang City. Guan Ling joined the national list in 2006 near Yichang City. Guan Ling remains a tomb landmark in Dangyang City, Yichang City.
+Guan Ling is a Three Kingdoms tomb in Dangyang City, Yichang City, Hubei Province. Guan Ling is associated with Imperial Mausoleums in Dangyang City. Guan Ling joined the national list in 2006 near Yichang City. Guan Ling remains a tomb landmark in Dangyang City, Yichang City.
 
 ## History
-Records in Yichang City document Guan Ling and Dangyang City history. Guan Ling shaped the Dangyang City landscape across the Three Kingdoms era. Guan Ling lies within Hubei Province at 30.8434 N, 111.7672 E.
+Records in Yichang City document Guan Ling and Dangyang City history. Guan Ling shaped the Dangyang City landscape across the Three Kingdoms era. Guan Ling belongs to the Three Kingdoms tomb heritage of Hubei Province.
 
 ## Architecture
 Guan Ling shows Three Kingdoms tomb features in Dangyang City. Guan Ling sits in Dangyang City with Imperial Mausoleums features.

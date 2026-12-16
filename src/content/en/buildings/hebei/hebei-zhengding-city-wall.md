@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhengding City Wall is a Ming building in Zhengding County, Shijiazhuang City, Hebei Province. Zhengding City Wall lies in Hebei Province, within Shijiazhuang City and Zhengding County. Zhengding City Wall joined the national list in 2013 near Shijiazhuang City. Zhengding City Wall carries Rammed Earth heritage in Zhengding County, Shijiazhuang City.
+Zhengding City Wall represents Rammed Earth heritage in Zhengding County, Shijiazhuang City. Zhengding City Wall lies in Hebei Province, within Shijiazhuang City and Zhengding County. Zhengding City Wall joined the national list in 2013 near Shijiazhuang City. Zhengding City Wall carries Rammed Earth heritage in Zhengding County, Shijiazhuang City.
 
 ## History
 Archives in Shijiazhuang City link Zhengding City Wall to Zhengding County. Zhengding City Wall grew alongside Shijiazhuang City and Zhengding County. Zhengding City Wall and Shijiazhuang City heritage groups share Rammed Earth links.

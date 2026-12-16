@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Miaohoushan Site is located at 41.2156 N, 124.1424 E in Benxi Manchu Autonomous County, Benxi City, Liaoning Province. Miaohoushan Site is part of Paleolithic heritage in Benxi City. Miaohoushan Site joined the national list in 2006 near Benxi City. Miaohoushan Site lies within Liaoning Province at 41.2156 N, 124.1424 E.
+Miaohoushan Site is a Paleolithic site in Benxi Manchu Autonomous County, Benxi City, Liaoning Province. Miaohoushan Site is part of Paleolithic heritage in Benxi City. Miaohoushan Site joined the national list in 2006 near Benxi City. Miaohoushan Site belongs to the Paleolithic site heritage of Liaoning Province.
 
 ## History
 Records in Benxi City document Miaohoushan Site and Benxi Manchu Autonomous County history. Miaohoushan Site is recorded as Paleolithic site in Benxi Manchu Autonomous County.
@@ -35,4 +35,4 @@ Records in Benxi City document Miaohoushan Site and Benxi Manchu Autonomous Coun
 Miaohoushan Site shows Paleolithic site features in Benxi Manchu Autonomous County. Miaohoushan Site sits in Benxi Manchu Autonomous County with Paleolithic features. Miaohoushan Site and Benxi City heritage groups share Paleolithic links.
 
 ## Features
-Miaohoushan Site gives Benxi Manchu Autonomous County a Paleolithic reference within Benxi City.
+Miaohoushan Site gives Benxi Manchu Autonomous County a Paleolithic reference within Benxi City. Miaohoushan Site remains a site landmark in Benxi Manchu Autonomous County, Benxi City.

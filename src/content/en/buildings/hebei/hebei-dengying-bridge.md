@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Dengying Bridge is a Ming-Qing building in Cangxian County, Cangzhou City, Hebei Province. Dengying Bridge lies in Hebei Province, within Cangzhou City and Cangxian County. Dengying Bridge joined the national list in 2013 near Cangzhou City. Dengying Bridge is recorded as Ming-Qing building in Cangxian County.
+Dengying Bridge represents Bridge heritage in Cangxian County, Cangzhou City. Dengying Bridge lies in Hebei Province, within Cangzhou City and Cangxian County. Dengying Bridge joined the national list in 2013 near Cangzhou City. Dengying Bridge is recorded as Ming-Qing building in Cangxian County.
 
 ## History
 Dengying Bridge has Ming-Qing origins in Cangzhou City. Dengying Bridge grew alongside Cangzhou City and Cangxian County. Dengying Bridge reflects Ming-Qing building practice in Cangxian County.
 
 ## Architecture
-At 38.3390 N, 116.7294 E, Dengying Bridge shows building form. Dengying Bridge reflects Ming-Qing craft in Cangzhou City and Cangxian County. Dengying Bridge and Cangzhou City heritage groups share Bridge links.
+Dengying Bridge shows Ming-Qing building form in Cangxian County. Dengying Bridge reflects Ming-Qing craft in Cangzhou City and Cangxian County. Dengying Bridge and Cangzhou City heritage groups share Bridge links.
 
 ## Features
 Dengying Bridge adds a Ming-Qing building case to Cangzhou City. Study of Dengying Bridge links Bridge with Cangxian County history.

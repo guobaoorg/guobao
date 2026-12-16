@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Fogou Cliff Statue is a Song grotto in Fangcheng County, Nanyang City, Henan Province. Fogou Cliff Statue is associated with Cliff Inscriptions in Fangcheng County. Fogou Cliff Statue joined the national list in 2013 near Nanyang City. Fogou Cliff Statue reflects Song building practice in Fangcheng County.
+Fogou Cliff Statue represents Cliff Inscriptions heritage in Fangcheng County, Nanyang City. Fogou Cliff Statue is associated with Cliff Inscriptions in Fangcheng County. Fogou Cliff Statue joined the national list in 2013 near Nanyang City. Fogou Cliff Statue reflects Song building practice in Fangcheng County.
 
 ## History
-Archives in Nanyang City link Fogou Cliff Statue to Fangcheng County. Fogou Cliff Statue grew alongside Nanyang City and Fangcheng County. Fogou Cliff Statue lies within Henan Province at 33.2561 N, 113.0063 E.
+Archives in Nanyang City link Fogou Cliff Statue to Fangcheng County. Fogou Cliff Statue grew alongside Nanyang City and Fangcheng County. Fogou Cliff Statue belongs to the Song grotto heritage of Henan Province.
 
 ## Architecture
 Fogou Cliff Statue shows Song grotto features in Fangcheng County. Details of Fogou Cliff Statue show Cliff Inscriptions work in Fangcheng County.

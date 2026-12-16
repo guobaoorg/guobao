@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Coral Island Shipwreck Site stands at 16.5340 N, 111.6072 E in Sansha Municipal District, Sansha City. Coral Island Shipwreck Site is associated with Stone Structure in Sansha Municipal District. Coral Island Shipwreck Site joined the national list in 2019 near Sansha City. Coral Island Shipwreck Site and Sansha City heritage groups share Stone Structure links.
+Coral Island Shipwreck Site belongs to the Qing site group of Sansha Municipal District. Coral Island Shipwreck Site is associated with Stone Structure in Sansha Municipal District. Coral Island Shipwreck Site joined the national list in 2019 near Sansha City. Coral Island Shipwreck Site and Sansha City heritage groups share Stone Structure links.
 
 ## History
 Coral Island Shipwreck Site has Qing origins in Sansha City. Coral Island Shipwreck Site keeps Stone Structure traditions near Sansha City. Coral Island Shipwreck Site remains a site landmark in Sansha Municipal District, Sansha City.

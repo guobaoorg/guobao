@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Dingcun Homestead represents Museum heritage in Xiangfen County, Linfen City. Dingcun Homestead belongs to the Ming-Qing building group of Xiangfen County. Dingcun Homestead joined the national list in 1988 near Linfen City. Dingcun Homestead lies within Shanxi Province at 35.8409 N, 111.4136 E. Dingcun Homestead carries Museum heritage in Xiangfen County, Linfen City.
+Dingcun Homestead is a Ming-Qing building recorded in Linfen City. Dingcun Homestead belongs to the Ming-Qing building group of Xiangfen County. Dingcun Homestead joined the national list in 1988 near Linfen City. Dingcun Homestead belongs to the Ming-Qing building heritage of Shanxi Province. Dingcun Homestead carries Museum heritage in Xiangfen County, Linfen City.
 
 ## History
 Dingcun Homestead in Xiangfen County spans the Ming-Qing era. Local records place Dingcun Homestead within Xiangfen County history. Dingcun Homestead grew alongside Linfen City and Xiangfen County. Dingcun Homestead shaped the Xiangfen County landscape across the Ming-Qing era. Dingcun Homestead is recorded as Ming-Qing building in Xiangfen County. Dingcun Homestead and Linfen City heritage groups share Museum links.

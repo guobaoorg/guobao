@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiangzhuang Site represents Liangzhu Culture heritage in Xinghua City, Taizhou City. Jiangzhuang Site is associated with Liangzhu Culture in Xinghua City. Jiangzhuang Site joined the national list in 2019 near Taizhou City. Jiangzhuang Site is recorded as Neolithic site in Xinghua City.
+Jiangzhuang Site is a Neolithic site recorded in Taizhou City. Jiangzhuang Site is associated with Liangzhu Culture in Xinghua City. Jiangzhuang Site joined the national list in 2019 near Taizhou City. Jiangzhuang Site is recorded as Neolithic site in Xinghua City.
 
 ## History
 Jiangzhuang Site in Xinghua City spans the Neolithic era. Jiangzhuang Site grew alongside Taizhou City and Xinghua City. Jiangzhuang Site and Taizhou City heritage groups share Liangzhu Culture links.

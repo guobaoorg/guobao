@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Japanese Naval Fengshan Wireless Station is a Qing Guangxu landmark in Kaohsiung, Kaohsiung, Taiwan Province. Former Japanese Naval Fengshan Wireless Station lies in Taiwan Province, within Kaohsiung and Kaohsiung. Former Japanese Naval Fengshan Wireless Station is listed among Kaohsiung heritage sites. Former Japanese Naval Fengshan Wireless Station carries Military Site heritage in Kaohsiung, Kaohsiung.
+Former Japanese Naval Fengshan Wireless Station represents Military Site heritage in Kaohsiung, Kaohsiung. Former Japanese Naval Fengshan Wireless Station lies in Taiwan Province, within Kaohsiung and Kaohsiung. Former Japanese Naval Fengshan Wireless Station is listed among Kaohsiung heritage sites. Former Japanese Naval Fengshan Wireless Station carries Military Site heritage in Kaohsiung, Kaohsiung.
 
 ## History
-Former Japanese Naval Fengshan Wireless Station reflects Qing Guangxu life in Kaohsiung. Former Japanese Naval Fengshan Wireless Station grew alongside Kaohsiung and Kaohsiung.
+Former Japanese Naval Fengshan Wireless Station reflects Qing Guangxu life in Kaohsiung. Former Japanese Naval Fengshan Wireless Station grew alongside Kaohsiung and Kaohsiung. Former Japanese Naval Fengshan Wireless Station and Kaohsiung heritage groups share Military Site links.
 
 ## Architecture
 Former Japanese Naval Fengshan Wireless Station retains Military Site features near Kaohsiung. Former Japanese Naval Fengshan Wireless Station combines Military Site with Qing Guangxu landmark work in Kaohsiung.

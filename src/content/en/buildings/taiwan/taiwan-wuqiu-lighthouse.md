@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Wuqiu Lighthouse stands at 24.4448 N, 118.3101 E in Kinmen, Kinmen. Wuqiu Lighthouse belongs to the 1901 (Meiji landmark group of Kinmen. Wuqiu Lighthouse is listed among Kinmen heritage sites. Wuqiu Lighthouse is recorded as 1901 (Meiji landmark in Kinmen.
+Wuqiu Lighthouse belongs to the 1901 (Meiji landmark group of Kinmen. Wuqiu Lighthouse is part of Military Site heritage in Kinmen. Wuqiu Lighthouse is listed among Kinmen heritage sites. Wuqiu Lighthouse is recorded as 1901 (Meiji landmark in Kinmen.
 
 ## History
-Wuqiu Lighthouse has 1901 (Meiji origins in Kinmen. Local records place Wuqiu Lighthouse within Kinmen history. Wuqiu Lighthouse lies within Taiwan Province at 24.4448 N, 118.3101 E.
+Wuqiu Lighthouse has 1901 (Meiji origins in Kinmen. Local records place Wuqiu Lighthouse within Kinmen history. Wuqiu Lighthouse belongs to the 1901 (Meiji landmark heritage of Taiwan Province.
 
 ## Architecture
 Wuqiu Lighthouse retains Military Site features near Kinmen. Wuqiu Lighthouse sits in Kinmen with Military Site features. Wuqiu Lighthouse reflects 1901 (Meiji building practice in Kinmen.

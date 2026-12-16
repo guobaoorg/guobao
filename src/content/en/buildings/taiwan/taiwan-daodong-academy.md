@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Daodong Academy is located at 24.0723 N, 120.5310 E in Changhua, Changhua, Taiwan Province. Daodong Academy preserves Chinese Buddhism features in Changhua. Daodong Academy is listed among Changhua heritage sites. Records for Daodong Academy place it in Changhua, Changhua.
+Daodong Academy is a Qing Qianlong building in Changhua, Changhua, Taiwan Province. Daodong Academy preserves Chinese Buddhism features in Changhua. Daodong Academy is listed among Changhua heritage sites. Records for Daodong Academy place it in Changhua, Changhua.
 
 ## History
 Archives in Changhua link Daodong Academy to Changhua. Daodong Academy keeps Chinese Buddhism traditions near Changhua. Daodong Academy and Changhua heritage groups share Chinese Buddhism links.

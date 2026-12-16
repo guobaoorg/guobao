@@ -26,13 +26,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Qianfoya Grottoes and Ming Zheng Jun Stele is a Six and grotto in Jianye District, Nanjing City, Jiangsu Province. Qianfoya Grottoes and Ming Zheng Jun Stele belongs to the Six and grotto group of Jianye District. Qianfoya Grottoes and Ming Zheng Jun Stele joined the national list in 2001 near Nanjing City. Qianfoya Grottoes and Ming Zheng Jun Stele lies within Jiangsu Province at 32.0110 N, 118.7423 E. Qianfoya Grottoes and Ming Zheng Jun Stele remains a grotto landmark in Jianye District, Nanjing City.
+Qianfoya Grottoes and Ming Zheng Jun Stele represents Buddhist Stone heritage in Jianye District, Nanjing City. Qianfoya Grottoes and Ming Zheng Jun Stele belongs to the Six and grotto group of Jianye District. Qianfoya Grottoes and Ming Zheng Jun Stele joined the national list in 2001 near Nanjing City. Qianfoya Grottoes and Ming Zheng Jun Stele belongs to the Six and grotto heritage of Jiangsu Province. Qianfoya Grottoes and Ming Zheng Jun Stele remains a grotto landmark in Jianye District, Nanjing City.
 
 ## History
 Records in Nanjing City document Qianfoya Grottoes and Ming Zheng Jun Stele and Jianye District history. Qianfoya Grottoes and Ming Zheng Jun Stele grew alongside Nanjing City and Jianye District. Qianfoya Grottoes and Ming Zheng Jun Stele shaped the Jianye District landscape across the Six and era. Qianfoya Grottoes and Ming Zheng Jun Stele is recorded as Six and grotto in Jianye District.
 
 ## Architecture
-At 32.0110 N, 118.7423 E, Qianfoya Grottoes and Ming Zheng Jun Stele shows grotto form. Qianfoya Grottoes and Ming Zheng Jun Stele reflects Six and craft in Nanjing City and Jianye District. Qianfoya Grottoes and Ming Zheng Jun Stele reflects Six and building practice in Jianye District.
+Qianfoya Grottoes and Ming Zheng Jun Stele shows Six and grotto form in Jianye District. Qianfoya Grottoes and Ming Zheng Jun Stele reflects Six and craft in Nanjing City and Jianye District. Qianfoya Grottoes and Ming Zheng Jun Stele reflects Six and building practice in Jianye District.
 
 ## Features
 Qianfoya Grottoes and Ming Zheng Jun Stele stands as a Six and grotto in Nanjing City. Qianfoya Grottoes and Ming Zheng Jun Stele connects Buddhist Stone heritage with Nanjing City and Jianye District. Qianfoya Grottoes and Ming Zheng Jun Stele and Nanjing City heritage groups share Buddhist Stone links.

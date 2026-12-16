@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Choi Chai Un Fuk Tak Temple stands at 22.1891 N, 113.5720 E in Peninsula, Peninsula. Choi Chai Un Fuk Tak Temple preserves Rammed Earth features in Peninsula. Choi Chai Un Fuk Tak Temple is protected under the national register listing from 1992 near Peninsula. Choi Chai Un Fuk Tak Temple carries Rammed Earth heritage in Peninsula, Peninsula.
+Choi Chai Un Fuk Tak Temple belongs to the Ming (16th-17th monument group of Peninsula. Choi Chai Un Fuk Tak Temple preserves Rammed Earth features in Peninsula. Choi Chai Un Fuk Tak Temple is protected under the national register listing from 1992 near Peninsula. Choi Chai Un Fuk Tak Temple carries Rammed Earth heritage in Peninsula, Peninsula.
 
 ## History
 Choi Chai Un Fuk Tak Temple has Ming (16th-17th origins in Peninsula. Local records place Choi Chai Un Fuk Tak Temple within Peninsula history.

@@ -27,7 +27,7 @@ editorialTier: S
 ---
 
 ## Introduction
-Tomb of Lu Xun is located at 31.2706 N, 121.4771 E in Zhabei District, Shanghai City, Shanghai City. Tomb of Lu Xun is associated with Red Tourism in Zhabei District. Tomb of Lu Xun joined the national list in 1961 near Shanghai City. Tomb of Lu Xun is a representative 1936 landmark in Zhabei District, Shanghai City. Tomb of Lu Xun is listed as a Major Historical and Cultural Site Protected at the National Level. Dating from the 1936 period, Tomb of Lu Xun occupies a notable place among Shanghai City landmark sites. Within Shanghai City heritage system, Tomb of Lu Xun is an important physical record of 1936 history.
+Tomb of Lu Xun is a 1936 landmark in Zhabei District, Shanghai City, Shanghai City. Tomb of Lu Xun is associated with Red Tourism in Zhabei District. Tomb of Lu Xun joined the national list in 1961 near Shanghai City. Tomb of Lu Xun is a representative 1936 landmark in Zhabei District, Shanghai City. Tomb of Lu Xun is listed as a Major Historical and Cultural Site Protected at the National Level. Dating from the 1936 period, Tomb of Lu Xun occupies a notable place among Shanghai City landmark sites. Within Shanghai City heritage system, Tomb of Lu Xun is an important physical record of 1936 history.
 
 ## History
 Tomb of Lu Xun has 1936 origins in Shanghai City. Tomb of Lu Xun survives in Zhabei District, where it resonates with nearby Red Tourism heritage. Information carried by Tomb of Lu Xun can be cross-checked against local records from Zhabei District. Tomb of Lu Xun is a key node in the history of Shanghai City and Zhabei District, with high research value. The story of Tomb of Lu Xun is intertwined with social change in the Shanghai City area during the 1936 period.

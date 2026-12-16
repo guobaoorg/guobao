@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Huangjin Tower represents Pavilion Style heritage in Wuwei County, Wuhu City. Huangjin Tower is associated with Pavilion Style in Wuwei County. Huangjin Tower joined the national list in 2013 near Wuhu City. Huangjin Tower remains a building landmark in Wuwei County, Wuhu City.
+Huangjin Tower is a Song building recorded in Wuhu City. Huangjin Tower is associated with Pavilion Style in Wuwei County. Huangjin Tower joined the national list in 2013 near Wuhu City. Huangjin Tower remains a building landmark in Wuwei County, Wuhu City.
 
 ## History
 Archives in Wuhu City link Huangjin Tower to Wuwei County. Huangjin Tower grew alongside Wuhu City and Wuwei County. Huangjin Tower and Wuhu City heritage groups share Pavilion Style links.

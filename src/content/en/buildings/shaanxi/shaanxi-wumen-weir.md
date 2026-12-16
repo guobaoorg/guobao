@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wumen Weir represents Water Conservancy heritage in Chenggu County, Hanzhong City. Wumen Weir preserves Water Conservancy features in Chenggu County. Wumen Weir joined the national list in 2006 near Hanzhong City. Wumen Weir lies within Shaanxi Province at 33.2465 N, 107.2463 E.
+Wumen Weir is a Yuan building recorded in Hanzhong City. Wumen Weir preserves Water Conservancy features in Chenggu County. Wumen Weir joined the national list in 2006 near Hanzhong City. Wumen Weir belongs to the Yuan building heritage of Shaanxi Province.
 
 ## History
 Wumen Weir has Yuan origins in Hanzhong City. Local records place Wumen Weir within Chenggu County history. Wumen Weir reflects Yuan building practice in Chenggu County.

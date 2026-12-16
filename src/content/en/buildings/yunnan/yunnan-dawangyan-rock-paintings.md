@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Dawangyan Rock Paintings represents Mural heritage in Malipo County, Wenshan Zhuang and Miao Autonomous Prefecture. Dawangyan Rock Paintings preserves Mural features in Malipo County. Dawangyan Rock Paintings joined the national list in 2013 near Wenshan Zhuang and Miao Autonomous Prefecture. Dawangyan Rock Paintings remains a grotto landmark in Malipo County, Wenshan Zhuang and Miao Autonomous Prefecture.
+Dawangyan Rock Paintings is a Neolithic grotto recorded in Wenshan Zhuang and Miao Autonomous Prefecture. Dawangyan Rock Paintings preserves Mural features in Malipo County. Dawangyan Rock Paintings joined the national list in 2013 near Wenshan Zhuang and Miao Autonomous Prefecture. Dawangyan Rock Paintings remains a grotto landmark in Malipo County, Wenshan Zhuang and Miao Autonomous Prefecture.
 
 ## History
-Dawangyan Rock Paintings in Malipo County spans the Neolithic era. Dawangyan Rock Paintings shaped the Malipo County landscape across the Neolithic era. Dawangyan Rock Paintings lies within Yunnan Province at 23.1285 N, 104.7005 E.
+Dawangyan Rock Paintings in Malipo County spans the Neolithic era. Dawangyan Rock Paintings shaped the Malipo County landscape across the Neolithic era. Dawangyan Rock Paintings belongs to the Neolithic grotto heritage of Yunnan Province.
 
 ## Architecture
 Dawangyan Rock Paintings preserves Mural details in Wenshan Zhuang and Miao Autonomous Prefecture.

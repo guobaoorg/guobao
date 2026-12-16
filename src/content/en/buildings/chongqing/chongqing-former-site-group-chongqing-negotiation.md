@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site Group Chongqing Negotiation is a 1945 landmark in Yuzhong District, Chongqing City, Chongqing City. Former Site Group Chongqing Negotiation lies in Chongqing City, within Chongqing City and Yuzhong District. Former Site Group Chongqing Negotiation joined the national list in 2013 near Chongqing City. Former Site Group Chongqing Negotiation is recorded as 1945 landmark in Yuzhong District.
+Former Site Group Chongqing Negotiation represents Red Tourism heritage in Yuzhong District, Chongqing City. Former Site Group Chongqing Negotiation lies in Chongqing City, within Chongqing City and Yuzhong District. Former Site Group Chongqing Negotiation joined the national list in 2013 near Chongqing City. Former Site Group Chongqing Negotiation is recorded as 1945 landmark in Yuzhong District.
 
 ## History
 Archives in Chongqing City link Former Site Group Chongqing Negotiation to Yuzhong District. Former Site Group Chongqing Negotiation reflects 1945 building practice in Yuzhong District.

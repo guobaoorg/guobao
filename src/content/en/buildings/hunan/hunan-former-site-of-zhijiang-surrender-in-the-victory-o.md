@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Zhijiang Surrender in the Victory of the Anti Japanese War is a 1945 landmark in Zhijiang Dong Autonomous County, Huaihua City, Hunan Province. Former Site of Zhijiang Surrender in the Victory of the Anti Japanese War belongs to the 1945 landmark group of Zhijiang Dong Autonomous County. Former Site of Zhijiang Surrender in the Victory of the Anti Japanese War joined the national list in 2006 near Huaihua City.
+Former Site of Zhijiang Surrender in the Victory of the Anti Japanese War represents Red Tourism heritage in Zhijiang Dong Autonomous County, Huaihua City. Former Site of Zhijiang Surrender in the Victory of the Anti Japanese War belongs to the 1945 landmark group of Zhijiang Dong Autonomous County. Former Site of Zhijiang Surrender in the Victory of the Anti Japanese War joined the national list in 2006 near Huaihua City.
 
 ## History
 Archives in Huaihua City link Former Site of Zhijiang Surrender in the Victory of the Anti Japanese War to Zhijiang Dong Autonomous County.

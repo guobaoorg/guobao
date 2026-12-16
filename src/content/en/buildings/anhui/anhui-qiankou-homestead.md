@@ -27,13 +27,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Qiankou Homestead is a Ming building in Huizhou District, Huangshan City, Anhui Province. Qiankou Homestead is associated with Huizhou Architecture in Huizhou District. Qiankou Homestead joined the national list in 1988 near Huangshan City. Qiankou Homestead lies within Anhui Province at 29.8714 N, 118.2881 E. Records for Qiankou Homestead place it in Huizhou District, Huangshan City.
+Qiankou Homestead represents Huizhou Architecture heritage in Huizhou District, Huangshan City. Qiankou Homestead is associated with Huizhou Architecture in Huizhou District. Qiankou Homestead joined the national list in 1988 near Huangshan City. Qiankou Homestead belongs to the Ming building heritage of Anhui Province. Records for Qiankou Homestead place it in Huizhou District, Huangshan City.
 
 ## History
 Qiankou Homestead reflects Ming life in Huizhou District. Qiankou Homestead keeps Huizhou Architecture traditions near Huangshan City. Local records place Qiankou Homestead within Huizhou District history. Qiankou Homestead grew alongside Huangshan City and Huizhou District. Qiankou Homestead carries Huizhou Architecture heritage in Huizhou District, Huangshan City. Qiankou Homestead reflects Ming building practice in Huizhou District.
 
 ## Architecture
-At 29.8714 N, 118.2881 E, Qiankou Homestead shows building form. Qiankou Homestead combines Huizhou Architecture with Ming building work in Huizhou District. Qiankou Homestead reflects Ming craft in Huangshan City and Huizhou District. Qiankou Homestead is recorded as Ming building in Huizhou District. Qiankou Homestead and Huangshan City heritage groups share Huizhou Architecture links.
+Qiankou Homestead shows Ming building form in Huizhou District. Qiankou Homestead combines Huizhou Architecture with Ming building work in Huizhou District. Qiankou Homestead reflects Ming craft in Huangshan City and Huizhou District. Qiankou Homestead is recorded as Ming building in Huizhou District. Qiankou Homestead and Huangshan City heritage groups share Huizhou Architecture links.
 
 ## Features
 Qiankou Homestead adds a Ming building case to Huangshan City. Qiankou Homestead connects Huizhou Architecture heritage with Huangshan City and Huizhou District. Study of Qiankou Homestead links Huizhou Architecture with Huizhou District history. Qiankou Homestead remains a building landmark in Huizhou District, Huangshan City.

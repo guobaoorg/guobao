@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Jueyuan Temple is a Ming building in Jiange County, Guangyuan City, Sichuan Province. Jueyuan Temple belongs to the Ming building group of Jiange County. Jueyuan Temple joined the national list in 2001 near Guangyuan City. Jueyuan Temple and Guangyuan City heritage groups share Mural links. Jueyuan Temple is recorded as Ming building in Jiange County.
+Jueyuan Temple represents Mural heritage in Jiange County, Guangyuan City. Jueyuan Temple belongs to the Ming building group of Jiange County. Jueyuan Temple joined the national list in 2001 near Guangyuan City. Jueyuan Temple and Guangyuan City heritage groups share Mural links. Jueyuan Temple is recorded as Ming building in Jiange County.
 
 ## History
-Records in Guangyuan City document Jueyuan Temple and Jiange County history. Jueyuan Temple keeps Mural traditions near Guangyuan City. Local records place Jueyuan Temple within Jiange County history. Jueyuan Temple grew alongside Guangyuan City and Jiange County. Jueyuan Temple lies within Sichuan Province at 31.8864 N, 105.2740 E. Jueyuan Temple carries Mural heritage in Jiange County, Guangyuan City.
+Records in Guangyuan City document Jueyuan Temple and Jiange County history. Jueyuan Temple keeps Mural traditions near Guangyuan City. Local records place Jueyuan Temple within Jiange County history. Jueyuan Temple grew alongside Guangyuan City and Jiange County. Jueyuan Temple belongs to the Ming building heritage of Sichuan Province. Jueyuan Temple carries Mural heritage in Jiange County, Guangyuan City.
 
 ## Architecture
 Jueyuan Temple shows Ming building features in Jiange County. Jueyuan Temple combines Mural with Ming building work in Jiange County. Jueyuan Temple reflects Ming craft in Guangyuan City and Jiange County. Details of Jueyuan Temple show Mural work in Jiange County. Jueyuan Temple reflects Ming building practice in Jiange County. Jueyuan Temple remains a building landmark in Jiange County, Guangyuan City.

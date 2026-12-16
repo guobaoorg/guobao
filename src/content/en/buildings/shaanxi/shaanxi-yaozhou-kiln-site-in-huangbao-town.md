@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Yaozhou Kiln Site in Huangbao Town is located at 35.0054 N, 109.0258 E in Wangyi District, Tongchuan City, Shaanxi Province. Yaozhou Kiln Site in Huangbao Town lies in Shaanxi Province, within Tongchuan City and Wangyi District. Yaozhou Kiln Site in Huangbao Town joined the national list in 1988 near Tongchuan City. Yaozhou Kiln Site in Huangbao Town and Tongchuan City heritage groups share Celadon links. Yaozhou Kiln Site in Huangbao Town reflects Tang-Yuan building practice in Wangyi District.
+Yaozhou Kiln Site in Huangbao Town is a Tang-Yuan site in Wangyi District, Tongchuan City, Shaanxi Province. Yaozhou Kiln Site in Huangbao Town lies in Shaanxi Province, within Tongchuan City and Wangyi District. Yaozhou Kiln Site in Huangbao Town joined the national list in 1988 near Tongchuan City. Yaozhou Kiln Site in Huangbao Town and Tongchuan City heritage groups share Celadon links. Yaozhou Kiln Site in Huangbao Town reflects Tang-Yuan building practice in Wangyi District.
 
 ## History
 Yaozhou Kiln Site in Huangbao Town in Wangyi District spans the Tang-Yuan era. Yaozhou Kiln Site in Huangbao Town keeps Celadon traditions near Tongchuan City. Local records place Yaozhou Kiln Site in Huangbao Town within Wangyi District history. Yaozhou Kiln Site in Huangbao Town remains a site landmark in Wangyi District, Tongchuan City.

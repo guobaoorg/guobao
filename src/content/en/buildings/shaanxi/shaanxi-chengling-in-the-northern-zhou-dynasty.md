@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chengling in the Northern Zhou Dynasty stands at 34.7521 N, 109.1752 E in Fuping County, Weinan City. Chengling in the Northern Zhou Dynasty belongs to the Northern-Southern tomb group of Fuping County. Chengling in the Northern Zhou Dynasty joined the national list in 2013 near Weinan City. Chengling in the Northern Zhou Dynasty carries Imperial Mausoleums heritage in Fuping County, Weinan City.
+Chengling in the Northern Zhou Dynasty belongs to the Northern-Southern tomb group of Fuping County. Chengling in the Northern Zhou Dynasty is part of Imperial Mausoleums heritage in Weinan City. Chengling in the Northern Zhou Dynasty joined the national list in 2013 near Weinan City. Chengling in the Northern Zhou Dynasty carries Imperial Mausoleums heritage in Fuping County, Weinan City.
 
 ## History
 Chengling in the Northern Zhou Dynasty in Fuping County spans the Northern-Southern era. Records for Chengling in the Northern Zhou Dynasty place it in Fuping County, Weinan City.

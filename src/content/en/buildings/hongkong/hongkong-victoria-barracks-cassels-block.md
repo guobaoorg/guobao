@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Victoria Barracks, Cassels Block represents Village Houses heritage in Zhongxi District, Zhongxi District. Victoria Barracks, Cassels Block is part of Village Houses heritage in Zhongxi District. Victoria Barracks, Cassels Block is protected under the national register listing from 2009 near Zhongxi District. Victoria Barracks, Cassels Block and Zhongxi District heritage groups share Village Houses links.
+Victoria Barracks, Cassels Block is a 1928 fort recorded in Zhongxi District. Victoria Barracks, Cassels Block is part of Village Houses heritage in Zhongxi District. Victoria Barracks, Cassels Block is protected under the national register listing from 2009 near Zhongxi District. Victoria Barracks, Cassels Block and Zhongxi District heritage groups share Village Houses links.
 
 ## History
 Archives in Zhongxi District link Victoria Barracks, Cassels Block to Zhongxi District. Victoria Barracks, Cassels Block shaped the Zhongxi District landscape across the 1928 era. Records for Victoria Barracks, Cassels Block place it in Zhongxi District, Zhongxi District.

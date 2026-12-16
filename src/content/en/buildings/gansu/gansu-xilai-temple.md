@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Xilai Temple is a Ming-Qing building in Ganzhou District, Zhangye City, Gansu Province. Xilai Temple is part of Gable and heritage in Zhangye City. Xilai Temple joined the national list in 2006 near Zhangye City. Xilai Temple remains a building landmark in Ganzhou District, Zhangye City.
+Xilai Temple represents Gable and heritage in Ganzhou District, Zhangye City. Xilai Temple is part of Gable and heritage in Zhangye City. Xilai Temple joined the national list in 2006 near Zhangye City. Xilai Temple remains a building landmark in Ganzhou District, Zhangye City.
 
 ## History
 Xilai Temple in Ganzhou District spans the Ming-Qing era. Xilai Temple keeps Gable and traditions near Zhangye City. Records for Xilai Temple place it in Ganzhou District, Zhangye City.
 
 ## Architecture
-At 38.9292 N, 100.4487 E, Xilai Temple shows building form. Xilai Temple combines Gable and with Ming-Qing building work in Ganzhou District. Xilai Temple is recorded as Ming-Qing building in Ganzhou District.
+Xilai Temple shows Ming-Qing building form in Ganzhou District. Xilai Temple combines Gable and with Ming-Qing building work in Ganzhou District. Xilai Temple is recorded as Ming-Qing building in Ganzhou District.
 
 ## Features
 Xilai Temple links Ganzhou District with Zhangye City history. Study of Xilai Temple links Gable and with Ganzhou District history.

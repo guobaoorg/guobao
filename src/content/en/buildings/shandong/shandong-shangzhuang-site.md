@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shangzhuang Site represents Dawenkou Culture heritage in Chiping County, Liaocheng City. Shangzhuang Site belongs to the Neolithic site group of Chiping County. Shangzhuang Site joined the national list in 2013 near Liaocheng City. Shangzhuang Site lies within Shandong Province at 36.4793 N, 116.2651 E.
+Shangzhuang Site is a Neolithic site recorded in Liaocheng City. Shangzhuang Site belongs to the Neolithic site group of Chiping County. Shangzhuang Site joined the national list in 2013 near Liaocheng City. Shangzhuang Site belongs to the Neolithic site heritage of Shandong Province.
 
 ## History
 Shangzhuang Site has Neolithic origins in Liaocheng City. Shangzhuang Site shaped the Chiping County landscape across the Neolithic era. Shangzhuang Site is recorded as Neolithic site in Chiping County.

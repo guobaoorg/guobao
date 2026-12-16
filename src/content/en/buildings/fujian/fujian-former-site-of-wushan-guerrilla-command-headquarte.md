@@ -31,7 +31,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Wushan Guerrilla Command Headquarters in Waizuizhai, Fujian Guangdong Border Region represents Revolutionary Site heritage in Zhao'an County, Zhangzhou City. Former Site of Wushan Guerrilla Command Headquarters in Waizuizhai, Fujian Guangdong Border Region lies in Fujian Province, within Zhangzhou City and Zhao'an County. Former Site of Wushan Guerrilla Command Headquarters in Waizuizhai, Fujian Guangdong Border Region joined the national list in 2019 near Zhangzhou City.
+Former Site of Wushan Guerrilla Command Headquarters in Waizuizhai, Fujian Guangdong Border Region is a 1929—1937 landmark recorded in Zhangzhou City. Former Site of Wushan Guerrilla Command Headquarters in Waizuizhai, Fujian Guangdong Border Region lies in Fujian Province, within Zhangzhou City and Zhao'an County. Former Site of Wushan Guerrilla Command Headquarters in Waizuizhai, Fujian Guangdong Border Region joined the national list in 2019 near Zhangzhou City.
 
 ## History
 Archives in Zhangzhou City link Former Site of Wushan Guerrilla Command Headquarters in Waizuizhai, Fujian Guangdong Border Region to Zhao'an County.

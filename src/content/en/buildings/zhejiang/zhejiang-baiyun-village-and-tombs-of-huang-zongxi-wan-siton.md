@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Baiyun Village and Tombs of Huang Zongxi, Wan Sitong, and Quan Zuwang is located at 30.0370 N, 121.1563 E in Yuyao City, Ningbo City, Zhejiang Province. Baiyun Village and Tombs of Huang Zongxi, Wan Sitong, and Quan Zuwang lies in Zhejiang Province, within Ningbo City and Yuyao City. Baiyun Village and Tombs of Huang Zongxi, Wan Sitong, and Quan Zuwang joined the national list in 2006 near Ningbo City.
+Baiyun Village and Tombs of Huang Zongxi, Wan Sitong, and Quan Zuwang is a Republic building in Yuyao City, Ningbo City, Zhejiang Province. Baiyun Village and Tombs of Huang Zongxi, Wan Sitong, and Quan Zuwang lies in Zhejiang Province, within Ningbo City and Yuyao City. Baiyun Village and Tombs of Huang Zongxi, Wan Sitong, and Quan Zuwang joined the national list in 2006 near Ningbo City.
 
 ## History
 Records in Ningbo City document Baiyun Village and Tombs of Huang Zongxi, Wan Sitong, and Quan Zuwang and Yuyao City history.

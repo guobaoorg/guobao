@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Longgang Qian Monument stands at 27.0950 N, 115.5815 E in Yongfeng County, Ji'an City. Longgang Qian Monument preserves Stele Inscription features in Yongfeng County. Longgang Qian Monument joined the national list in 2006 near Ji'an City. Longgang Qian Monument is recorded as Song grotto in Yongfeng County.
+Longgang Qian Monument belongs to the Song grotto group of Yongfeng County. Longgang Qian Monument preserves Stele Inscription features in Yongfeng County. Longgang Qian Monument joined the national list in 2006 near Ji'an City. Longgang Qian Monument is recorded as Song grotto in Yongfeng County.
 
 ## History
 Archives in Ji'an City link Longgang Qian Monument to Yongfeng County. Longgang Qian Monument grew alongside Ji'an City and Yongfeng County. Longgang Qian Monument reflects Song building practice in Yongfeng County.

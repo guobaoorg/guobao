@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Anti Japanese Armed Uprising in Culai Mountain represents Red heritage in Daiyue District, Tai'an City. Former Site of the Anti Japanese Armed Uprising in Culai Mountain is associated with Red in Daiyue District. Former Site of the Anti Japanese Armed Uprising in Culai Mountain joined the national list in 2013 near Tai'an City. Former Site of the Anti Japanese Armed Uprising in Culai Mountain lies within Shandong Province at 36.0403 N, 117.2313 E.
+Former Site of the Anti Japanese Armed Uprising in Culai Mountain is a 1938 landmark recorded in Tai'an City. Former Site of the Anti Japanese Armed Uprising in Culai Mountain is associated with Red in Daiyue District. Former Site of the Anti Japanese Armed Uprising in Culai Mountain joined the national list in 2013 near Tai'an City. Former Site of the Anti Japanese Armed Uprising in Culai Mountain belongs to the 1938 landmark heritage of Shandong Province.
 
 ## History
 Records in Tai'an City document Former Site of the Anti Japanese Armed Uprising in Culai Mountain and Daiyue District history.

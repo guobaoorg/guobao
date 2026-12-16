@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Residence of the Liu Brothers is located at 31.9059 N, 120.2593 E in Jiangyin City, Wuxi City, Jiangsu Province. Former Residence of the Liu Brothers is associated with Celebrity Former in Jiangyin City. Former Residence of the Liu Brothers joined the national list in 2013 near Wuxi City. Former Residence of the Liu Brothers and Wuxi City heritage groups share Celebrity Former links.
+Former Residence of the Liu Brothers is a Qing landmark in Jiangyin City, Wuxi City, Jiangsu Province. Former Residence of the Liu Brothers is associated with Celebrity Former in Jiangyin City. Former Residence of the Liu Brothers joined the national list in 2013 near Wuxi City. Former Residence of the Liu Brothers and Wuxi City heritage groups share Celebrity Former links.
 
 ## History
 Records in Wuxi City document Former Residence of the Liu Brothers and Jiangyin City history. Records for Former Residence of the Liu Brothers place it in Jiangyin City, Wuxi City.

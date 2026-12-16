@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Xuanluo Hall is a Ming building in Nanxi District, Yibin City, Sichuan Province. Xuanluo Hall lies in Sichuan Province, within Yibin City and Nanxi District. Xuanluo Hall joined the national list in 2006 near Yibin City. Xuanluo Hall reflects Ming building practice in Nanxi District.
+Xuanluo Hall represents Octagonal heritage in Nanxi District, Yibin City. Xuanluo Hall lies in Sichuan Province, within Yibin City and Nanxi District. Xuanluo Hall joined the national list in 2006 near Yibin City. Xuanluo Hall reflects Ming building practice in Nanxi District.
 
 ## History
 Xuanluo Hall has Ming origins in Yibin City. Xuanluo Hall grew alongside Yibin City and Nanxi District. Xuanluo Hall remains a building landmark in Nanxi District, Yibin City.
 
 ## Architecture
-At 28.8091 N, 104.9422 E, Xuanluo Hall shows building form. Xuanluo Hall sits in Nanxi District with Octagonal features. Xuanluo Hall and Yibin City heritage groups share Octagonal links.
+Xuanluo Hall shows Ming building form in Nanxi District. Xuanluo Hall sits in Nanxi District with Octagonal features. Xuanluo Hall and Yibin City heritage groups share Octagonal links.
 
 ## Features
-Xuanluo Hall connects Octagonal practice with Nanxi District. Study of Xuanluo Hall links Octagonal with Nanxi District history.
+Xuanluo Hall connects Octagonal practice with Nanxi District. Study of Xuanluo Hall links Octagonal with Nanxi District history. Records for Xuanluo Hall place it in Nanxi District, Yibin City.

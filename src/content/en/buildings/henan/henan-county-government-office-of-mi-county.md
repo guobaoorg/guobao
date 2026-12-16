@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-County Government Office of Mi County stands at 34.5151 N, 113.3615 E in Xinmi City, Zhengzhou City. County Government Office of Mi County is part of Government Office heritage in Zhengzhou City. County Government Office of Mi County joined the national list in 2013 near Zhengzhou City. County Government Office of Mi County lies within Henan Province at 34.5151 N, 113.3615 E.
+County Government Office of Mi County belongs to the Qing building group of Xinmi City. County Government Office of Mi County is part of Government Office heritage in Zhengzhou City. County Government Office of Mi County joined the national list in 2013 near Zhengzhou City. County Government Office of Mi County belongs to the Qing building heritage of Henan Province.
 
 ## History
 County Government Office of Mi County reflects Qing life in Xinmi City. County Government Office of Mi County keeps Government Office traditions near Zhengzhou City. County Government Office of Mi County and Zhengzhou City heritage groups share Government Office links.

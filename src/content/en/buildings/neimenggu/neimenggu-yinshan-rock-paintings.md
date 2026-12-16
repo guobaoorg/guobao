@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yinshan Rock Paintings represents World Heritage heritage in Linhe District, Bayannur City. Yinshan Rock Paintings preserves World Heritage features in Linhe District. Yinshan Rock Paintings joined the national list in 2006 near Bayannur City. Yinshan Rock Paintings lies within Inner Mongolia Autonomous Region at 40.7615 N, 107.4118 E.
+Yinshan Rock Paintings is a Neolithic grotto recorded in Bayannur City. Yinshan Rock Paintings preserves World Heritage features in Linhe District. Yinshan Rock Paintings joined the national list in 2006 near Bayannur City. Yinshan Rock Paintings belongs to the Neolithic grotto heritage of Inner Mongolia Autonomous Region.
 
 ## History
 Yinshan Rock Paintings in Linhe District spans the Neolithic era. Yinshan Rock Paintings grew alongside Bayannur City and Linhe District. Yinshan Rock Paintings is recorded as Neolithic grotto in Linhe District.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Lianxi Hometown Ancient Architecture Complex represents Celebrity Former heritage in Dao County, Yongzhou City. Lianxi Hometown Ancient Architecture Complex is associated with Celebrity Former in Dao County. Lianxi Hometown Ancient Architecture Complex joined the national list in 2013 near Yongzhou City. Lianxi Hometown Ancient Architecture Complex reflects Ming-Qing building practice in Dao County.
+Lianxi Hometown Ancient Architecture Complex is a Ming-Qing building recorded in Yongzhou City. Lianxi Hometown Ancient Architecture Complex is associated with Celebrity Former in Dao County. Lianxi Hometown Ancient Architecture Complex joined the national list in 2013 near Yongzhou City. Lianxi Hometown Ancient Architecture Complex reflects Ming-Qing building practice in Dao County.
 
 ## History
 Lianxi Hometown Ancient Architecture Complex has Ming-Qing origins in Yongzhou City. Lianxi Hometown Ancient Architecture Complex shaped the Dao County landscape across the Ming-Qing era.

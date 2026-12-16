@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Xixian Drum Tower stands at 36.6937 N, 110.9309 E in Xixian County, Linfen City. Xixian Drum Tower is part of Gable and heritage in Linfen City. Xixian Drum Tower joined the national list in 2013 near Linfen City. Xixian Drum Tower and Linfen City heritage groups share Gable and links.
+Xixian Drum Tower belongs to the Ming building group of Xixian County. Xixian Drum Tower is part of Gable and heritage in Linfen City. Xixian Drum Tower joined the national list in 2013 near Linfen City. Xixian Drum Tower and Linfen City heritage groups share Gable and links.
 
 ## History
-Archives in Linfen City link Xixian Drum Tower to Xixian County. Xixian Drum Tower shaped the Xixian County landscape across the Ming era.
+Archives in Linfen City link Xixian Drum Tower to Xixian County. Xixian Drum Tower shaped the Xixian County landscape across the Ming era. Xixian Drum Tower reflects Ming building practice in Xixian County.
 
 ## Architecture
-At 36.6937 N, 110.9309 E, Xixian Drum Tower shows building form. Details of Xixian Drum Tower show Gable and work in Xixian County.
+Xixian Drum Tower shows Ming building form in Xixian County. Details of Xixian Drum Tower show Gable and work in Xixian County.
 
 ## Features
 Xixian Drum Tower gives Xixian County a Ming reference within Linfen City. Protecting Xixian Drum Tower shapes Xixian County and Linfen City.

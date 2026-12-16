@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Dapu Zhaoqing Hall is located at 24.2960 N, 116.7670 E in Dapu County, Meizhou City, Guangdong Province. Dapu Zhaoqing Hall belongs to the 1917 landmark group of Dapu County. Dapu Zhaoqing Hall joined the national list in 2019 near Meizhou City. Dapu Zhaoqing Hall lies within Guangdong Province at 24.2960 N, 116.7670 E.
+Dapu Zhaoqing Hall is a 1917 landmark in Dapu County, Meizhou City, Guangdong Province. Dapu Zhaoqing Hall belongs to the 1917 landmark group of Dapu County. Dapu Zhaoqing Hall joined the national list in 2019 near Meizhou City. Dapu Zhaoqing Hall belongs to the 1917 landmark heritage of Guangdong Province.
 
 ## History
 Dapu Zhaoqing Hall reflects 1917 life in Dapu County. Dapu Zhaoqing Hall keeps Residence traditions near Meizhou City. Dapu Zhaoqing Hall reflects 1917 building practice in Dapu County.
 
 ## Architecture
-At 24.2960 N, 116.7670 E, Dapu Zhaoqing Hall shows landmark form. Dapu Zhaoqing Hall reflects 1917 craft in Meizhou City and Dapu County.
+Dapu Zhaoqing Hall shows 1917 landmark form in Dapu County. Dapu Zhaoqing Hall reflects 1917 craft in Meizhou City and Dapu County.
 
 ## Features
 Dapu Zhaoqing Hall links Dapu County with Meizhou City history. Dapu Zhaoqing Hall connects Residence heritage with Meizhou City and Dapu County.

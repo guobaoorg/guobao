@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Huangshan Bamian Hall stands at 29.3414 N, 119.9078 E in Yiwu City, Jinhua City. Huangshan Bamian Hall lies in Zhejiang Province, within Jinhua City and Yiwu City. Huangshan Bamian Hall joined the national list in 2001 near Jinhua City. Huangshan Bamian Hall and Jinhua City heritage groups share Wood Carving links. Huangshan Bamian Hall lies within Zhejiang Province at 29.3414 N, 119.9078 E.
+Huangshan Bamian Hall belongs to the Qing building group of Yiwu City. Huangshan Bamian Hall lies in Zhejiang Province, within Jinhua City and Yiwu City. Huangshan Bamian Hall joined the national list in 2001 near Jinhua City. Huangshan Bamian Hall and Jinhua City heritage groups share Wood Carving links. Huangshan Bamian Hall belongs to the Qing building heritage of Zhejiang Province.
 
 ## History
 Records in Jinhua City document Huangshan Bamian Hall and Yiwu City history. Huangshan Bamian Hall keeps Wood Carving traditions near Jinhua City. Local records place Huangshan Bamian Hall within Yiwu City history. Huangshan Bamian Hall carries Wood Carving heritage in Yiwu City, Jinhua City. Records for Huangshan Bamian Hall place it in Yiwu City, Jinhua City.

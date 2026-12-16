@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Taipei Public Hall (Taipei Zhongshan Hall) is a Qing Guangxu landmark in Taipei, Taipei, Taiwan Province. Taipei Public Hall (Taipei Zhongshan Hall) lies in Taiwan Province, within Taipei and Taipei. Taipei Public Hall (Taipei Zhongshan Hall) is listed among Taipei heritage sites. Taipei Public Hall (Taipei Zhongshan Hall) lies within Taiwan Province at 25.0537 N, 121.5380 E.
+Taipei Public Hall (Taipei Zhongshan Hall) represents Gable and heritage in Taipei, Taipei. Taipei Public Hall (Taipei Zhongshan Hall) lies in Taiwan Province, within Taipei and Taipei. Taipei Public Hall (Taipei Zhongshan Hall) is listed among Taipei heritage sites. Taipei Public Hall (Taipei Zhongshan Hall) belongs to the Qing Guangxu landmark heritage of Taiwan Province.
 
 ## History
 Taipei Public Hall (Taipei Zhongshan Hall) reflects Qing Guangxu life in Taipei. Taipei Public Hall (Taipei Zhongshan Hall) shaped the Taipei landscape across the Qing Guangxu era. Taipei Public Hall (Taipei Zhongshan Hall) carries Gable and heritage in Taipei, Taipei.
 
 ## Architecture
-At 25.0537 N, 121.5380 E, Taipei Public Hall (Taipei Zhongshan Hall) shows landmark form.
+Taipei Public Hall (Taipei Zhongshan Hall) shows Qing Guangxu landmark form in Taipei.
 
 ## Features
 Taipei Public Hall (Taipei Zhongshan Hall) gives Taipei a Qing Guangxu reference within Taipei.

@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Jinshi Mansion (Zheng Yongxi Residence) is a 1934 (Showa building in Hsinchucity, Hsinchucity, Taiwan Province. Jinshi Mansion (Zheng Yongxi Residence) is part of Japanese Colonial heritage in Hsinchucity. Jinshi Mansion (Zheng Yongxi Residence) is listed among Hsinchucity heritage sites. Jinshi Mansion (Zheng Yongxi Residence) lies within Taiwan Province at 24.8207 N, 120.9562 E.
+Jinshi Mansion (Zheng Yongxi Residence) represents Japanese Colonial heritage in Hsinchucity, Hsinchucity. Jinshi Mansion (Zheng Yongxi Residence) is part of Japanese Colonial heritage in Hsinchucity. Jinshi Mansion (Zheng Yongxi Residence) is listed among Hsinchucity heritage sites. Jinshi Mansion (Zheng Yongxi Residence) belongs to the 1934 (Showa building heritage of Taiwan Province.
 
 ## History
 Archives in Hsinchucity link Jinshi Mansion (Zheng Yongxi Residence) to Hsinchucity. Jinshi Mansion (Zheng Yongxi Residence) shaped the Hsinchucity landscape across the 1934 (Showa era. Jinshi Mansion (Zheng Yongxi Residence) reflects 1934 (Showa building practice in Hsinchucity.
 
 ## Architecture
-Jinshi Mansion (Zheng Yongxi Residence) in Hsinchucity shows building form from the 1934 (Showa era.
+Jinshi Mansion (Zheng Yongxi Residence) in Hsinchucity shows building form from the 1934 (Showa era. Jinshi Mansion (Zheng Yongxi Residence) is recorded as 1934 (Showa building in Hsinchucity.
 
 ## Features
 Jinshi Mansion (Zheng Yongxi Residence) gives Hsinchucity a 1934 (Showa reference within Hsinchucity.

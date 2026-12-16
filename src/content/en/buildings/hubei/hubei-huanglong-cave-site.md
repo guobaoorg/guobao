@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Huanglong Cave Site represents Paleolithic heritage in Yunxi County, Shiyan City. Huanglong Cave Site preserves Paleolithic features in Yunxi County. Huanglong Cave Site joined the national list in 2013 near Shiyan City. Huanglong Cave Site lies within Hubei Province at 33.1870 N, 109.4821 E.
+Huanglong Cave Site is a Paleolithic site recorded in Shiyan City. Huanglong Cave Site preserves Paleolithic features in Yunxi County. Huanglong Cave Site joined the national list in 2013 near Shiyan City. Huanglong Cave Site belongs to the Paleolithic site heritage of Hubei Province.
 
 ## History
 Huanglong Cave Site has Paleolithic origins in Shiyan City. Huanglong Cave Site shaped the Yunxi County landscape across the Paleolithic era. Huanglong Cave Site and Shiyan City heritage groups share Paleolithic links.

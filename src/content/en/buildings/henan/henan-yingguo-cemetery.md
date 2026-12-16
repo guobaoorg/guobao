@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yingguo Cemetery stands at 33.7723 N, 113.1244 E in Xinhua District, Pingdingshan City. Yingguo Cemetery is associated with Tombs in Xinhua District. Yingguo Cemetery joined the national list in 2006 near Pingdingshan City. Records for Yingguo Cemetery place it in Xinhua District, Pingdingshan City.
+Yingguo Cemetery belongs to the Zhou-Han tomb group of Xinhua District. Yingguo Cemetery is associated with Tombs in Xinhua District. Yingguo Cemetery joined the national list in 2006 near Pingdingshan City. Records for Yingguo Cemetery place it in Xinhua District, Pingdingshan City.
 
 ## History
 Records in Pingdingshan City document Yingguo Cemetery and Xinhua District history. Local records place Yingguo Cemetery within Xinhua District history. Yingguo Cemetery reflects Zhou-Han building practice in Xinhua District.

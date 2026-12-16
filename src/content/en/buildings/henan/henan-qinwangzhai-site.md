@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Qinwangzhai Site is located at 34.9464 N, 113.3434 E in Xingyang City, Zhengzhou City, Henan Province. Qinwangzhai Site belongs to the Neolithic site group of Xingyang City. Qinwangzhai Site joined the national list in 2013 near Zhengzhou City. Qinwangzhai Site lies within Henan Province at 34.9464 N, 113.3434 E.
+Qinwangzhai Site is a Neolithic site in Xingyang City, Zhengzhou City, Henan Province. Qinwangzhai Site belongs to the Neolithic site group of Xingyang City. Qinwangzhai Site joined the national list in 2013 near Zhengzhou City. Qinwangzhai Site belongs to the Neolithic site heritage of Henan Province.
 
 ## History
 Qinwangzhai Site reflects Neolithic life in Xingyang City. Qinwangzhai Site grew alongside Zhengzhou City and Xingyang City. Qinwangzhai Site remains a site landmark in Xingyang City, Zhengzhou City.
 
 ## Architecture
-Qinwangzhai Site retains Yangshao Culture features near Xingyang City. Qinwangzhai Site combines Yangshao Culture with Neolithic site work in Xingyang City.
+Qinwangzhai Site retains Yangshao Culture features near Xingyang City. Qinwangzhai Site combines Yangshao Culture with Neolithic site work in Xingyang City. Qinwangzhai Site carries Yangshao Culture heritage in Xingyang City, Zhengzhou City.
 
 ## Features
 Qinwangzhai Site stands as a Neolithic site in Zhengzhou City. Study of Qinwangzhai Site links Yangshao Culture with Xingyang City history.

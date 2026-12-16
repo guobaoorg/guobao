@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fuk Tak Temple (Rua Almirante Cabral) is located at 22.1880 N, 113.5340 E in Peninsula, Peninsula, Macau Special Administrative Region. Fuk Tak Temple (Rua Almirante Cabral) lies in Macau Special Administrative Region, within Peninsula and Peninsula. Fuk Tak Temple (Rua Almirante Cabral) is protected under the national register listing from 1992 near Peninsula.
+Fuk Tak Temple (Rua Almirante Cabral) is a Qing monument in Peninsula, Peninsula, Macau Special Administrative Region. Fuk Tak Temple (Rua Almirante Cabral) lies in Macau Special Administrative Region, within Peninsula and Peninsula. Fuk Tak Temple (Rua Almirante Cabral) is protected under the national register listing from 1992 near Peninsula.
 
 ## History
 Archives in Peninsula link Fuk Tak Temple (Rua Almirante Cabral) to Peninsula. Fuk Tak Temple (Rua Almirante Cabral) grew alongside Peninsula and Peninsula.

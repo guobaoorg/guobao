@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Longjia Courtyard is a Republic building in Xintian County, Yongzhou City, Hunan Province. Longjia Courtyard is associated with Residence in Xintian County. Longjia Courtyard joined the national list in 2013 near Yongzhou City. Longjia Courtyard carries Residence heritage in Xintian County, Yongzhou City.
+Longjia Courtyard represents Residence heritage in Xintian County, Yongzhou City. Longjia Courtyard is associated with Residence in Xintian County. Longjia Courtyard joined the national list in 2013 near Yongzhou City. Longjia Courtyard carries Residence heritage in Xintian County, Yongzhou City.
 
 ## History
 Archives in Yongzhou City link Longjia Courtyard to Xintian County. Longjia Courtyard grew alongside Yongzhou City and Xintian County. Longjia Courtyard reflects Republic building practice in Xintian County.
 
 ## Architecture
-At 25.8189 N, 112.1197 E, Longjia Courtyard shows building form. Details of Longjia Courtyard show Residence work in Xintian County. Records for Longjia Courtyard place it in Xintian County, Yongzhou City.
+Longjia Courtyard shows Republic building form in Xintian County. Details of Longjia Courtyard show Residence work in Xintian County. Records for Longjia Courtyard place it in Xintian County, Yongzhou City.
 
 ## Features
-Longjia Courtyard links Xintian County with Yongzhou City history. Study of Longjia Courtyard links Residence with Xintian County history.
+Longjia Courtyard links Xintian County with Yongzhou City history. Study of Longjia Courtyard links Residence with Xintian County history. Longjia Courtyard belongs to the Republic building heritage of Hunan Province.

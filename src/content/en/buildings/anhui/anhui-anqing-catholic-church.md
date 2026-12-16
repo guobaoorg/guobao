@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Anqing Catholic Church is located at 30.5089 N, 117.0430 E in Yingjiang District, Anqing City, Anhui Province. Anqing Catholic Church is associated with Brick and in Yingjiang District. Anqing Catholic Church joined the national list in 2013 near Anqing City. Anqing Catholic Church reflects 1893 building practice in Yingjiang District.
+Anqing Catholic Church is a 1893 landmark in Yingjiang District, Anqing City, Anhui Province. Anqing Catholic Church is associated with Brick and in Yingjiang District. Anqing Catholic Church joined the national list in 2013 near Anqing City. Anqing Catholic Church reflects 1893 building practice in Yingjiang District.
 
 ## History
 Anqing Catholic Church in Yingjiang District spans the 1893 era. Anqing Catholic Church keeps Brick and traditions near Anqing City. Anqing Catholic Church remains a landmark landmark in Yingjiang District, Anqing City.

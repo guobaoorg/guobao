@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Zhuran Family Cemetery represents Tombs heritage in Yushan District, Ma'anshan City. Zhuran Family Cemetery belongs to the Three Kingdoms tomb group of Yushan District. Zhuran Family Cemetery joined the national list in 2001 near Ma'anshan City. Zhuran Family Cemetery reflects Three Kingdoms building practice in Yushan District. Zhuran Family Cemetery lies within Anhui Province at 31.6706 N, 118.4900 E.
+Zhuran Family Cemetery is a Three Kingdoms tomb recorded in Ma'anshan City. Zhuran Family Cemetery belongs to the Three Kingdoms tomb group of Yushan District. Zhuran Family Cemetery joined the national list in 2001 near Ma'anshan City. Zhuran Family Cemetery reflects Three Kingdoms building practice in Yushan District. Zhuran Family Cemetery belongs to the Three Kingdoms tomb heritage of Anhui Province.
 
 ## History
 Zhuran Family Cemetery reflects Three Kingdoms life in Yushan District. Zhuran Family Cemetery shaped the Yushan District landscape across the Three Kingdoms era. Zhuran Family Cemetery keeps Tombs traditions near Ma'anshan City. Zhuran Family Cemetery is recorded as Three Kingdoms tomb in Yushan District. Zhuran Family Cemetery remains a tomb landmark in Yushan District, Ma'anshan City.

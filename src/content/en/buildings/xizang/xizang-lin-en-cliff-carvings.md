@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Lin'en Cliff Carvings stands at 29.2979 N, 87.2336 E in Angren County, Shigatse Region. Lin'en Cliff Carvings preserves Buddhist Art features in Angren County. Lin'en Cliff Carvings joined the national list in 2019 near Shigatse Region. Lin'en Cliff Carvings reflects Ming building practice in Angren County.
+Lin'en Cliff Carvings belongs to the Ming grotto group of Angren County. Lin'en Cliff Carvings preserves Buddhist Art features in Angren County. Lin'en Cliff Carvings joined the national list in 2019 near Shigatse Region. Lin'en Cliff Carvings reflects Ming building practice in Angren County.
 
 ## History
 Lin'en Cliff Carvings has Ming origins in Shigatse Region. Lin'en Cliff Carvings keeps Buddhist Art traditions near Shigatse Region. Lin'en Cliff Carvings remains a grotto landmark in Angren County, Shigatse Region.

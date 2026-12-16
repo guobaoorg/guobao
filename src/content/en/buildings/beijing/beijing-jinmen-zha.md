@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Jinmen Zha is located at 39.8114 N, 116.2066 E in Fengtai District, Beijing City, Beijing City. Jinmen Zha is associated with Stone Structure in Fengtai District. Jinmen Zha joined the national list in 2006 near Beijing City. Jinmen Zha remains a building landmark in Fengtai District, Beijing City.
+Jinmen Zha is a Qing building in Fengtai District, Beijing City, Beijing City. Jinmen Zha is associated with Stone Structure in Fengtai District. Jinmen Zha joined the national list in 2006 near Beijing City. Jinmen Zha remains a building landmark in Fengtai District, Beijing City.
 
 ## History
 Jinmen Zha reflects Qing life in Fengtai District. Local records place Jinmen Zha within Fengtai District history. Records for Jinmen Zha place it in Fengtai District, Beijing City.
 
 ## Architecture
-At 39.8114 N, 116.2066 E, Jinmen Zha shows building form. Jinmen Zha sits in Fengtai District with Stone Structure features. Jinmen Zha reflects Qing building practice in Fengtai District.
+Jinmen Zha shows Qing building form in Fengtai District. Jinmen Zha sits in Fengtai District with Stone Structure features. Jinmen Zha reflects Qing building practice in Fengtai District.
 
 ## Features
 Jinmen Zha stands as a Qing building in Beijing City. Jinmen Zha brings Stone Structure heritage into Beijing City focus.

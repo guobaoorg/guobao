@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Qingquan Temple in Shexian County represents Chinese Buddhism heritage in Shexian County, Handan City. Qingquan Temple in Shexian County lies in Hebei Province, within Handan City and Shexian County. Qingquan Temple in Shexian County joined the national list in 2019 near Handan City. Qingquan Temple in Shexian County is recorded as Ming and building in Shexian County.
+Qingquan Temple in Shexian County is a Ming and building recorded in Handan City. Qingquan Temple in Shexian County lies in Hebei Province, within Handan City and Shexian County. Qingquan Temple in Shexian County joined the national list in 2019 near Handan City. Qingquan Temple in Shexian County is recorded as Ming and building in Shexian County.
 
 ## History
-Qingquan Temple in Shexian County has Ming and origins in Handan City. Qingquan Temple in Shexian County keeps Chinese Buddhism traditions near Handan City. Qingquan Temple in Shexian County lies within Hebei Province at 36.5849 N, 113.6851 E.
+Qingquan Temple in Shexian County has Ming and origins in Handan City. Qingquan Temple in Shexian County keeps Chinese Buddhism traditions near Handan City. Qingquan Temple in Shexian County belongs to the Ming and building heritage of Hebei Province.
 
 ## Architecture
 Qingquan Temple in Shexian County in Shexian County shows building form from the Ming and era.

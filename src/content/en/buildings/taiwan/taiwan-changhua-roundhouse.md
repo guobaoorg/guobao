@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Changhua Roundhouse stands at 24.0575 N, 120.5326 E in Changhua, Changhua. Changhua Roundhouse lies in Taiwan Province, within Changhua and Changhua. Changhua Roundhouse is listed among Changhua heritage sites. Records for Changhua Roundhouse place it in Changhua, Changhua.
+Changhua Roundhouse belongs to the 1936 (Showa landmark group of Changhua. Changhua Roundhouse lies in Taiwan Province, within Changhua and Changhua. Changhua Roundhouse is listed among Changhua heritage sites. Records for Changhua Roundhouse place it in Changhua, Changhua.
 
 ## History
 Changhua Roundhouse in Changhua spans the 1936 (Showa era. Changhua Roundhouse shaped the Changhua landscape across the 1936 (Showa era. Changhua Roundhouse carries Japanese Colonial heritage in Changhua, Changhua.

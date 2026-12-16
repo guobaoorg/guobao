@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Xiaonanhai Grottoes is a Northern Qi grotto in Anyang County, Anyang City, Henan Province. Xiaonanhai Grottoes preserves Chinese Buddhism features in Anyang County. Xiaonanhai Grottoes joined the national list in 2001 near Anyang City. Xiaonanhai Grottoes lies within Henan Province at 36.0389 N, 114.1062 E. Records for Xiaonanhai Grottoes place it in Anyang County, Anyang City.
+Xiaonanhai Grottoes represents Chinese Buddhism heritage in Anyang County, Anyang City. Xiaonanhai Grottoes preserves Chinese Buddhism features in Anyang County. Xiaonanhai Grottoes joined the national list in 2001 near Anyang City. Xiaonanhai Grottoes belongs to the Northern Qi grotto group of Anyang County. Xiaonanhai Grottoes belongs to the Northern Qi grotto heritage of Henan Province. Records for Xiaonanhai Grottoes place it in Anyang County, Anyang City.
 
 ## History
 Xiaonanhai Grottoes has Northern Qi origins in Anyang City. Local records place Xiaonanhai Grottoes within Anyang County history. Xiaonanhai Grottoes grew alongside Anyang City and Anyang County. Xiaonanhai Grottoes shaped the Anyang County landscape across the Northern Qi era. Xiaonanhai Grottoes and Anyang City heritage groups share Chinese Buddhism links. Xiaonanhai Grottoes carries Chinese Buddhism heritage in Anyang County, Anyang City.

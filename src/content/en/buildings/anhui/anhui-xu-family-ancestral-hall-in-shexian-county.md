@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xu Family Ancestral Hall in Shexian County is a Republic building in Shexian County, Huangshan City, Anhui Province. Xu Family Ancestral Hall in Shexian County is associated with Wood Carving in Shexian County. Xu Family Ancestral Hall in Shexian County joined the national list in 2019 near Huangshan City. Records for Xu Family Ancestral Hall in Shexian County place it in Shexian County, Huangshan City.
+Xu Family Ancestral Hall in Shexian County represents Wood Carving heritage in Shexian County, Huangshan City. Xu Family Ancestral Hall in Shexian County is associated with Wood Carving in Shexian County. Xu Family Ancestral Hall in Shexian County joined the national list in 2019 near Huangshan City. Records for Xu Family Ancestral Hall in Shexian County place it in Shexian County, Huangshan City.
 
 ## History
 Xu Family Ancestral Hall in Shexian County in Shexian County spans the Republic era. Xu Family Ancestral Hall in Shexian County reflects Republic building practice in Shexian County.

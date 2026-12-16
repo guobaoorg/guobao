@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Weigou Beishoucheng Site represents Ancient Site heritage in Yicheng County, Linfen City. Weigou Beishoucheng Site belongs to the Zhou site group of Yicheng County. Weigou Beishoucheng Site joined the national list in 2019 near Linfen City. Weigou Beishoucheng Site carries Ancient Site heritage in Yicheng County, Linfen City.
+Weigou Beishoucheng Site is a Zhou site recorded in Linfen City. Weigou Beishoucheng Site belongs to the Zhou site group of Yicheng County. Weigou Beishoucheng Site joined the national list in 2019 near Linfen City. Weigou Beishoucheng Site carries Ancient Site heritage in Yicheng County, Linfen City.
 
 ## History
 Weigou Beishoucheng Site in Yicheng County spans the Zhou era. Weigou Beishoucheng Site keeps Ancient Site traditions near Linfen City. Weigou Beishoucheng Site remains a site landmark in Yicheng County, Linfen City.

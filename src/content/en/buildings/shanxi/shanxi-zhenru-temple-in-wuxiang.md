@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhenru Temple in Wuxiang is located at 36.8375 N, 112.8583 E in Wuxiang County, Changzhi City, Shanxi Province. Zhenru Temple in Wuxiang is part of Dougong Brackets heritage in Changzhi City. Zhenru Temple in Wuxiang joined the national list in 2013 near Changzhi City. Zhenru Temple in Wuxiang carries Dougong Brackets heritage in Wuxiang County, Changzhi City.
+Zhenru Temple in Wuxiang is a Yuan-Qing building in Wuxiang County, Changzhi City, Shanxi Province. Zhenru Temple in Wuxiang is part of Dougong Brackets heritage in Changzhi City. Zhenru Temple in Wuxiang joined the national list in 2013 near Changzhi City. Zhenru Temple in Wuxiang carries Dougong Brackets heritage in Wuxiang County, Changzhi City.
 
 ## History
 Zhenru Temple in Wuxiang in Wuxiang County spans the Yuan-Qing era. Zhenru Temple in Wuxiang grew alongside Changzhi City and Wuxiang County.

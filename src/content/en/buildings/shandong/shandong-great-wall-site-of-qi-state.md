@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Great Wall Site of Qi State represents Regional Culture heritage in Boshan District, Zibo City. Great Wall Site of Qi State lies in Shandong Province, within Zibo City and Boshan District. Great Wall Site of Qi State joined the national list in 2001 near Zibo City. Great Wall Site of Qi State reflects Spring-Warring building practice in Boshan District. Great Wall Site of Qi State lies within Shandong Province at 36.4821 N, 117.8324 E.
+Great Wall Site of Qi State is a Spring-Warring building recorded in Zibo City. Great Wall Site of Qi State lies in Shandong Province, within Zibo City and Boshan District. Great Wall Site of Qi State joined the national list in 2001 near Zibo City. Great Wall Site of Qi State reflects Spring-Warring building practice in Boshan District. Great Wall Site of Qi State belongs to the Spring-Warring building heritage of Shandong Province.
 
 ## History
 Archives in Zibo City link Great Wall Site of Qi State to Boshan District. Great Wall Site of Qi State grew alongside Zibo City and Boshan District. Great Wall Site of Qi State shaped the Boshan District landscape across the Spring-Warring era. Great Wall Site of Qi State carries Regional Culture heritage in Boshan District, Zibo City.

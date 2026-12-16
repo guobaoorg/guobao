@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wanfo Stone Pagoda represents Stone Structure heritage in Huqiu District, Suzhou City. Wanfo Stone Pagoda preserves Stone Structure features in Huqiu District. Wanfo Stone Pagoda joined the national list in 2013 near Suzhou City. Wanfo Stone Pagoda and Suzhou City heritage groups share Stone Structure links.
+Wanfo Stone Pagoda is a Yuan building recorded in Suzhou City. Wanfo Stone Pagoda preserves Stone Structure features in Huqiu District. Wanfo Stone Pagoda joined the national list in 2013 near Suzhou City. Wanfo Stone Pagoda and Suzhou City heritage groups share Stone Structure links.
 
 ## History
 Archives in Suzhou City link Wanfo Stone Pagoda to Huqiu District. Wanfo Stone Pagoda grew alongside Suzhou City and Huqiu District. Wanfo Stone Pagoda carries Stone Structure heritage in Huqiu District, Suzhou City.

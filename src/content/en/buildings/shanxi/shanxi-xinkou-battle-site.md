@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xinkou Battle Site stands at 38.4037 N, 112.7395 E in Xinfu District, Xinzhou City. Xinkou Battle Site belongs to the 1937 landmark group of Xinfu District. Xinkou Battle Site joined the national list in 2019 near Xinzhou City. Xinkou Battle Site is recorded as 1937 landmark in Xinfu District.
+Xinkou Battle Site belongs to the 1937 landmark group of Xinfu District. Xinkou Battle Site is part of Red Tourism heritage in Xinzhou City. Xinkou Battle Site joined the national list in 2019 near Xinzhou City. Xinkou Battle Site is recorded as 1937 landmark in Xinfu District.
 
 ## History
 Xinkou Battle Site reflects 1937 life in Xinfu District. Local records place Xinkou Battle Site within Xinfu District history. Records for Xinkou Battle Site place it in Xinfu District, Xinzhou City.

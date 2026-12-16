@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Tea-Horse Ancient Road is located at 30.6541 N, 104.0734 E in Jinjiang District, Chengdu City, Sichuan Province. Tea-Horse Ancient Road preserves Post Station features in Jinjiang District. Tea-Horse Ancient Road joined the national list in 2013 near Chengdu City. Tea-Horse Ancient Road and Chengdu City heritage groups share Post Station links.
+Tea-Horse Ancient Road is a Republic site in Jinjiang District, Chengdu City, Sichuan Province. Tea-Horse Ancient Road preserves Post Station features in Jinjiang District. Tea-Horse Ancient Road joined the national list in 2013 near Chengdu City. Tea-Horse Ancient Road and Chengdu City heritage groups share Post Station links.
 
 ## History
 Tea-Horse Ancient Road in Jinjiang District spans the Republic era. Tea-Horse Ancient Road keeps Post Station traditions near Chengdu City. Records for Tea-Horse Ancient Road place it in Jinjiang District, Chengdu City.
 
 ## Architecture
-At 30.6541 N, 104.0734 E, Tea-Horse Ancient Road shows site form. Details of Tea-Horse Ancient Road show Post Station work in Jinjiang District.
+Tea-Horse Ancient Road shows Republic site form in Jinjiang District. Details of Tea-Horse Ancient Road show Post Station work in Jinjiang District.
 
 ## Features
 Tea-Horse Ancient Road stands as a Republic site in Chengdu City. Protecting Tea-Horse Ancient Road shapes Jinjiang District and Chengdu City.

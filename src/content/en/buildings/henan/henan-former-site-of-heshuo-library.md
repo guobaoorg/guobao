@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Heshuo Library is located at 35.3027 N, 113.8598 E in Weibin District, Xinxiang City, Henan Province. Former Site of Heshuo Library belongs to the 1935 landmark group of Weibin District. Former Site of Heshuo Library joined the national list in 2013 near Xinxiang City. Records for Former Site of Heshuo Library place it in Weibin District, Xinxiang City.
+Former Site of Heshuo Library is a 1935 landmark in Weibin District, Xinxiang City, Henan Province. Former Site of Heshuo Library belongs to the 1935 landmark group of Weibin District. Former Site of Heshuo Library joined the national list in 2013 near Xinxiang City. Records for Former Site of Heshuo Library place it in Weibin District, Xinxiang City.
 
 ## History
-Former Site of Heshuo Library in Weibin District spans the 1935 era. Former Site of Heshuo Library shaped the Weibin District landscape across the 1935 era. Former Site of Heshuo Library remains a landmark landmark in Weibin District, Xinxiang City.
+Former Site of Heshuo Library in Weibin District spans the 1935 era. Former Site of Heshuo Library shaped the Weibin District landscape across the 1935 era.
 
 ## Architecture
-At 35.3027 N, 113.8598 E, Former Site of Heshuo Library shows landmark form.
+Former Site of Heshuo Library shows 1935 landmark form in Weibin District. Former Site of Heshuo Library combines Palace with 1935 landmark work in Weibin District.
 
 ## Features
 Former Site of Heshuo Library stands as a 1935 landmark in Xinxiang City.

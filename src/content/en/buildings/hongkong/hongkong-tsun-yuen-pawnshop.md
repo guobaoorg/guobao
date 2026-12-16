@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tsun Yuen Pawnshop stands at 22.4440 N, 114.0252 E in Yuanlang District, Yuanlang District. Tsun Yuen Pawnshop preserves Imperial Architecture features in Yuanlang District. Tsun Yuen Pawnshop is protected under the national register listing from 2010 near Yuanlang District. Tsun Yuen Pawnshop carries Imperial Architecture heritage in Yuanlang District, Yuanlang District.
+Tsun Yuen Pawnshop belongs to the 1934 heritage site group of Yuanlang District. Tsun Yuen Pawnshop preserves Imperial Architecture features in Yuanlang District. Tsun Yuen Pawnshop is protected under the national register listing from 2010 near Yuanlang District. Tsun Yuen Pawnshop carries Imperial Architecture heritage in Yuanlang District, Yuanlang District.
 
 ## History
 Archives in Yuanlang District link Tsun Yuen Pawnshop to Yuanlang District. Tsun Yuen Pawnshop shaped the Yuanlang District landscape across the 1934 era. Records for Tsun Yuen Pawnshop place it in Yuanlang District, Yuanlang District.

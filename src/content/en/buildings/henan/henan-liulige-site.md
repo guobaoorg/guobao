@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Liulige Site represents Glazed Tile heritage in Huixian County, Xinxiang City. Liulige Site is part of Glazed Tile heritage in Xinxiang City. Liulige Site joined the national list in 2013 near Xinxiang City. Liulige Site is recorded as Shang and site in Huixian County.
+Liulige Site is a Shang and site recorded in Xinxiang City. Liulige Site is part of Glazed Tile heritage in Xinxiang City. Liulige Site joined the national list in 2013 near Xinxiang City. Liulige Site is recorded as Shang and site in Huixian County.
 
 ## History
 Records in Xinxiang City document Liulige Site and Huixian County history. Local records place Liulige Site within Huixian County history. Liulige Site reflects Shang and building practice in Huixian County.

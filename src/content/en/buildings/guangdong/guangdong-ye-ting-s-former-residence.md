@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Ye Ting's Former Residence stands at 22.8587 N, 114.4167 E in Huiyang District, Huizhou City. Ye Ting's Former Residence is associated with Residence in Huiyang District. Ye Ting's Former Residence joined the national list in 2006 near Huizhou City. Ye Ting's Former Residence reflects Qing building practice in Huiyang District.
+Ye Ting's Former Residence belongs to the Qing landmark group of Huiyang District. Ye Ting's Former Residence is associated with Residence in Huiyang District. Ye Ting's Former Residence joined the national list in 2006 near Huizhou City. Ye Ting's Former Residence reflects Qing building practice in Huiyang District.
 
 ## History
-Ye Ting's Former Residence has Qing origins in Huizhou City. Ye Ting's Former Residence shaped the Huiyang District landscape across the Qing era. Ye Ting's Former Residence lies within Guangdong Province at 22.8587 N, 114.4167 E.
+Ye Ting's Former Residence has Qing origins in Huizhou City. Ye Ting's Former Residence shaped the Huiyang District landscape across the Qing era. Ye Ting's Former Residence belongs to the Qing landmark heritage of Guangdong Province.
 
 ## Architecture
 Ye Ting's Former Residence preserves Residence details in Huizhou City. Ye Ting's Former Residence sits in Huiyang District with Residence features.

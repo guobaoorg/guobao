@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiqingtang is a Ming-Qing building in Lanxi City, Jinhua City, Zhejiang Province. Jiqingtang belongs to the Ming-Qing building group of Lanxi City. Jiqingtang joined the national list in 2013 near Jinhua City. Jiqingtang reflects Ming-Qing building practice in Lanxi City.
+Jiqingtang represents Ancient Architecture heritage in Lanxi City, Jinhua City. Jiqingtang belongs to the Ming-Qing building group of Lanxi City. Jiqingtang joined the national list in 2013 near Jinhua City. Jiqingtang reflects Ming-Qing building practice in Lanxi City.
 
 ## History
-Archives in Jinhua City link Jiqingtang to Lanxi City. Local records place Jiqingtang within Lanxi City history. Jiqingtang lies within Zhejiang Province at 29.2115 N, 119.4554 E.
+Archives in Jinhua City link Jiqingtang to Lanxi City. Local records place Jiqingtang within Lanxi City history. Jiqingtang belongs to the Ming-Qing building heritage of Zhejiang Province.
 
 ## Architecture
-At 29.2115 N, 119.4554 E, Jiqingtang shows building form. Jiqingtang sits in Lanxi City with Ancient Architecture features. Records for Jiqingtang place it in Lanxi City, Jinhua City.
+Jiqingtang shows Ming-Qing building form in Lanxi City. Jiqingtang sits in Lanxi City with Ancient Architecture features. Records for Jiqingtang place it in Lanxi City, Jinhua City.
 
 ## Features
 Jiqingtang connects Ancient Architecture practice with Lanxi City. Jiqingtang connects Ancient Architecture heritage with Jinhua City and Lanxi City. Jiqingtang is recorded as Ming-Qing building in Lanxi City.

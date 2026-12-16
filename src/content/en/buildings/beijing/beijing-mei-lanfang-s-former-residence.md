@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Mei Lanfang's Former Residence stands at 39.9109 N, 116.3597 E in Xicheng District, Beijing City. Mei Lanfang's Former Residence is part of Residence heritage in Beijing City. Mei Lanfang's Former Residence joined the national list in 2013 near Beijing City. Records for Mei Lanfang's Former Residence place it in Xicheng District, Beijing City.
+Mei Lanfang's Former Residence belongs to the 1951—1961 landmark group of Xicheng District. Mei Lanfang's Former Residence is part of Residence heritage in Beijing City. Mei Lanfang's Former Residence joined the national list in 2013 near Beijing City. Records for Mei Lanfang's Former Residence place it in Xicheng District, Beijing City.
 
 ## History
-Mei Lanfang's Former Residence reflects 1951—1961 life in Xicheng District. Mei Lanfang's Former Residence grew alongside Beijing City and Xicheng District.
+Mei Lanfang's Former Residence reflects 1951—1961 life in Xicheng District. Mei Lanfang's Former Residence grew alongside Beijing City and Xicheng District. Mei Lanfang's Former Residence remains a landmark landmark in Xicheng District, Beijing City.
 
 ## Architecture
 Mei Lanfang's Former Residence preserves Residence details in Beijing City. Mei Lanfang's Former Residence reflects 1951—1961 craft in Beijing City and Xicheng District.

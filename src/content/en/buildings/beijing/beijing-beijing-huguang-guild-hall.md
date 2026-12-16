@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Beijing Huguang Guild Hall represents Theater Stage heritage in Xicheng District, Beijing City. Beijing Huguang Guild Hall preserves Theater Stage features in Xicheng District. Beijing Huguang Guild Hall joined the national list in 2019 near Beijing City. Beijing Huguang Guild Hall reflects Republic building practice in Xicheng District.
+Beijing Huguang Guild Hall is a Republic building recorded in Beijing City. Beijing Huguang Guild Hall preserves Theater Stage features in Xicheng District. Beijing Huguang Guild Hall joined the national list in 2019 near Beijing City. Beijing Huguang Guild Hall reflects Republic building practice in Xicheng District.
 
 ## History
 Records in Beijing City document Beijing Huguang Guild Hall and Xicheng District history. Records for Beijing Huguang Guild Hall place it in Xicheng District, Beijing City.

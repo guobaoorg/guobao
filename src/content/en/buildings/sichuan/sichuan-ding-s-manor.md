@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ding's Manor is located at 31.4590 N, 106.5915 E in Yilong County, Nanchong City, Sichuan Province. Ding's Manor is associated with Residence in Yilong County. Ding's Manor joined the national list in 2013 near Nanchong City. Ding's Manor and Nanchong City heritage groups share Residence links.
+Ding's Manor is a Qing landmark in Yilong County, Nanchong City, Sichuan Province. Ding's Manor is associated with Residence in Yilong County. Ding's Manor joined the national list in 2013 near Nanchong City. Ding's Manor and Nanchong City heritage groups share Residence links.
 
 ## History
 Records in Nanchong City document Ding's Manor and Yilong County history. Ding's Manor shaped the Yilong County landscape across the Qing era. Ding's Manor is recorded as Qing landmark in Yilong County.

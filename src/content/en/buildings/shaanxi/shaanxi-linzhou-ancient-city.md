@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Linzhou Ancient City stands at 38.8225 N, 110.3189 E in Shenmu County, Yulin City. Linzhou Ancient City lies in Shaanxi Province, within Yulin City and Shenmu County. Linzhou Ancient City joined the national list in 2006 near Yulin City. Linzhou Ancient City remains a site landmark in Shenmu County, Yulin City.
+Linzhou Ancient City belongs to the Tang-Ming site group of Shenmu County. Linzhou Ancient City lies in Shaanxi Province, within Yulin City and Shenmu County. Linzhou Ancient City joined the national list in 2006 near Yulin City. Linzhou Ancient City remains a site landmark in Shenmu County, Yulin City.
 
 ## History
 Archives in Yulin City link Linzhou Ancient City to Shenmu County. Linzhou Ancient City grew alongside Yulin City and Shenmu County. Linzhou Ancient City and Yulin City heritage groups share City Wall links.

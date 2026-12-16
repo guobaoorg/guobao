@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xingyang Zen Temple Pagoda is located at 36.1304 N, 114.1240 E in Anyang County, Anyang City, Henan Province. Xingyang Zen Temple Pagoda is part of Pavilion Style heritage in Anyang City. Xingyang Zen Temple Pagoda joined the national list in 2013 near Anyang City. Xingyang Zen Temple Pagoda reflects Song building practice in Anyang County.
+Xingyang Zen Temple Pagoda is a Song building in Anyang County, Anyang City, Henan Province. Xingyang Zen Temple Pagoda is part of Pavilion Style heritage in Anyang City. Xingyang Zen Temple Pagoda joined the national list in 2013 near Anyang City. Xingyang Zen Temple Pagoda reflects Song building practice in Anyang County.
 
 ## History
 Archives in Anyang City link Xingyang Zen Temple Pagoda to Anyang County. Xingyang Zen Temple Pagoda shaped the Anyang County landscape across the Song era.

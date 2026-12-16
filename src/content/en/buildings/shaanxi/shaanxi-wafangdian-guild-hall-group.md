@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wafangdian Guild Hall Group is a Qing building in Ziyang County, Ankang City, Shaanxi Province. Wafangdian Guild Hall Group is associated with Post Station in Ziyang County. Wafangdian Guild Hall Group joined the national list in 2013 near Ankang City. Wafangdian Guild Hall Group remains a building landmark in Ziyang County, Ankang City.
+Wafangdian Guild Hall Group represents Post Station heritage in Ziyang County, Ankang City. Wafangdian Guild Hall Group is associated with Post Station in Ziyang County. Wafangdian Guild Hall Group joined the national list in 2013 near Ankang City. Wafangdian Guild Hall Group remains a building landmark in Ziyang County, Ankang City.
 
 ## History
 Wafangdian Guild Hall Group has Qing origins in Ankang City. Wafangdian Guild Hall Group grew alongside Ankang City and Ziyang County.

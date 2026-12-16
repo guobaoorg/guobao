@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Bei Er Lan Shi Ancestral Hall stands at 28.9716 N, 118.8666 E in Kecheng District, Quzhou City. Bei Er Lan Shi Ancestral Hall lies in Zhejiang Province, within Quzhou City and Kecheng District. Bei Er Lan Shi Ancestral Hall joined the national list in 2013 near Quzhou City. Bei Er Lan Shi Ancestral Hall carries Ancestral Hall heritage in Kecheng District, Quzhou City.
+Bei Er Lan Shi Ancestral Hall belongs to the Qing building group of Kecheng District. Bei Er Lan Shi Ancestral Hall lies in Zhejiang Province, within Quzhou City and Kecheng District. Bei Er Lan Shi Ancestral Hall joined the national list in 2013 near Quzhou City. Bei Er Lan Shi Ancestral Hall carries Ancestral Hall heritage in Kecheng District, Quzhou City.
 
 ## History
 Archives in Quzhou City link Bei Er Lan Shi Ancestral Hall to Kecheng District. Bei Er Lan Shi Ancestral Hall and Quzhou City heritage groups share Ancestral Hall links.
 
 ## Architecture
-Bei Er Lan Shi Ancestral Hall preserves Ancestral Hall details in Quzhou City.
+Bei Er Lan Shi Ancestral Hall preserves Ancestral Hall details in Quzhou City. Bei Er Lan Shi Ancestral Hall remains a building landmark in Kecheng District, Quzhou City.
 
 ## Features
 Bei Er Lan Shi Ancestral Hall connects Ancestral Hall practice with Kecheng District.

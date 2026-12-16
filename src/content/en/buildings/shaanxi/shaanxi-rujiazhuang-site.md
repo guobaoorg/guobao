@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Rujiazhuang Site stands at 34.3346 N, 107.1098 E in Weibin District, Baoji City. Rujiazhuang Site is associated with Tombs in Weibin District. Rujiazhuang Site joined the national list in 2013 near Baoji City. Rujiazhuang Site lies within Shaanxi Province at 34.3346 N, 107.1098 E.
+Rujiazhuang Site belongs to the Western Zhou site group of Weibin District. Rujiazhuang Site is associated with Tombs in Weibin District. Rujiazhuang Site joined the national list in 2013 near Baoji City. Rujiazhuang Site belongs to the Western Zhou site heritage of Shaanxi Province.
 
 ## History
 Rujiazhuang Site has Western Zhou origins in Baoji City. Rujiazhuang Site grew alongside Baoji City and Weibin District. Records for Rujiazhuang Site place it in Weibin District, Baoji City.

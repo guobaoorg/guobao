@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhenru Temple Pagoda Forest represents Chinese Buddhism heritage in Yongxiu County, Jiujiang City. Zhenru Temple Pagoda Forest is part of Chinese Buddhism heritage in Jiujiang City. Zhenru Temple Pagoda Forest joined the national list in 2006 near Jiujiang City. Records for Zhenru Temple Pagoda Forest place it in Yongxiu County, Jiujiang City.
+Zhenru Temple Pagoda Forest is a Tang-Yuan building recorded in Jiujiang City. Zhenru Temple Pagoda Forest is part of Chinese Buddhism heritage in Jiujiang City. Zhenru Temple Pagoda Forest joined the national list in 2006 near Jiujiang City. Records for Zhenru Temple Pagoda Forest place it in Yongxiu County, Jiujiang City.
 
 ## History
-Records in Jiujiang City document Zhenru Temple Pagoda Forest and Yongxiu County history. Zhenru Temple Pagoda Forest lies within Jiangxi Province at 29.0970 N, 115.5735 E.
+Records in Jiujiang City document Zhenru Temple Pagoda Forest and Yongxiu County history. Zhenru Temple Pagoda Forest belongs to the Tang-Yuan building heritage of Jiangxi Province.
 
 ## Architecture
 Zhenru Temple Pagoda Forest shows Tang-Yuan building features in Yongxiu County. Zhenru Temple Pagoda Forest combines Chinese Buddhism with Tang-Yuan building work in Yongxiu County.

@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Guangji Temple Ancient Architecture Complex is located at 41.1086 N, 121.1190 E in Taihe District, Jinzhou City, Liaoning Province. Guangji Temple Ancient Architecture Complex lies in Liaoning Province, within Jinzhou City and Taihe District. Guangji Temple Ancient Architecture Complex joined the national list in 2001 near Jinzhou City. Guangji Temple Ancient Architecture Complex lies within Liaoning Province at 41.1086 N, 121.1190 E. Guangji Temple Ancient Architecture Complex remains a building landmark in Taihe District, Jinzhou City.
+Guangji Temple Ancient Architecture Complex is a Liao-Qing building in Taihe District, Jinzhou City, Liaoning Province. Guangji Temple Ancient Architecture Complex lies in Liaoning Province, within Jinzhou City and Taihe District. Guangji Temple Ancient Architecture Complex joined the national list in 2001 near Jinzhou City. Guangji Temple Ancient Architecture Complex belongs to the Liao-Qing building heritage of Liaoning Province. Guangji Temple Ancient Architecture Complex remains a building landmark in Taihe District, Jinzhou City.
 
 ## History
-Archives in Jinzhou City link Guangji Temple Ancient Architecture Complex to Taihe District. Guangji Temple Ancient Architecture Complex grew alongside Jinzhou City and Taihe District. Guangji Temple Ancient Architecture Complex shaped the Taihe District landscape across the Liao-Qing era. Guangji Temple Ancient Architecture Complex is recorded as Liao-Qing building in Taihe District.
+Archives in Jinzhou City link Guangji Temple Ancient Architecture Complex to Taihe District. Guangji Temple Ancient Architecture Complex grew alongside Jinzhou City and Taihe District. Guangji Temple Ancient Architecture Complex shaped the Taihe District landscape across the Liao-Qing era. Guangji Temple Ancient Architecture Complex is recorded as Liao-Qing building in Taihe District. Guangji Temple Ancient Architecture Complex reflects Liao-Qing building practice in Taihe District.
 
 ## Architecture
 Guangji Temple Ancient Architecture Complex in Taihe District shows building form from the Liao-Qing era. Details of Guangji Temple Ancient Architecture Complex show Chinese Buddhism work in Taihe District. Guangji Temple Ancient Architecture Complex sits in Taihe District with Chinese Buddhism features. Records for Guangji Temple Ancient Architecture Complex place it in Taihe District, Jinzhou City.

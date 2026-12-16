@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Li Zengbo Ji Gong Ming represents Stele Inscription heritage in Xiangcheng District, Xiangyang City. Li Zengbo Ji Gong Ming preserves Stele Inscription features in Xiangcheng District. Li Zengbo Ji Gong Ming joined the national list in 2013 near Xiangyang City. Records for Li Zengbo Ji Gong Ming place it in Xiangcheng District, Xiangyang City.
+Li Zengbo Ji Gong Ming is a Southern Song grotto recorded in Xiangyang City. Li Zengbo Ji Gong Ming preserves Stele Inscription features in Xiangcheng District. Li Zengbo Ji Gong Ming joined the national list in 2013 near Xiangyang City. Records for Li Zengbo Ji Gong Ming place it in Xiangcheng District, Xiangyang City.
 
 ## History
 Li Zengbo Ji Gong Ming has Southern Song origins in Xiangyang City. Li Zengbo Ji Gong Ming shaped the Xiangcheng District landscape across the Southern Song era.

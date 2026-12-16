@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Residence of Shen Congwen is a Qing landmark in Fenghuang County, Xiangxi Tujia and Miao Autonomous Prefecture, Hunan Province. Former Residence of Shen Congwen is part of Celebrity Former heritage in Xiangxi Tujia and Miao Autonomous Prefecture. Former Residence of Shen Congwen joined the national list in 2006 near Xiangxi Tujia and Miao Autonomous Prefecture. Records for Former Residence of Shen Congwen place it in Fenghuang County, Xiangxi Tujia and Miao Autonomous Prefecture.
+Former Residence of Shen Congwen represents Celebrity Former heritage in Fenghuang County, Xiangxi Tujia and Miao Autonomous Prefecture. Former Residence of Shen Congwen is part of Celebrity Former heritage in Xiangxi Tujia and Miao Autonomous Prefecture. Former Residence of Shen Congwen joined the national list in 2006 near Xiangxi Tujia and Miao Autonomous Prefecture. Records for Former Residence of Shen Congwen place it in Fenghuang County, Xiangxi Tujia and Miao Autonomous Prefecture.
 
 ## History
 Former Residence of Shen Congwen in Fenghuang County spans the Qing era. Former Residence of Shen Congwen grew alongside Xiangxi Tujia and Miao Autonomous Prefecture and Fenghuang County.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shuangfeng Village is located at 25.0818 N, 113.5777 E in Renhua County, Shaoguan City, Guangdong Province. Shuangfeng Village lies in Guangdong Province, within Shaoguan City and Renhua County. Shuangfeng Village joined the national list in 2006 near Shaoguan City. Records for Shuangfeng Village place it in Renhua County, Shaoguan City.
+Shuangfeng Village is a Qing landmark in Renhua County, Shaoguan City, Guangdong Province. Shuangfeng Village lies in Guangdong Province, within Shaoguan City and Renhua County. Shuangfeng Village joined the national list in 2006 near Shaoguan City. Records for Shuangfeng Village place it in Renhua County, Shaoguan City.
 
 ## History
 Records in Shaoguan City document Shuangfeng Village and Renhua County history. Shuangfeng Village keeps Red Tourism traditions near Shaoguan City. Shuangfeng Village carries Red Tourism heritage in Renhua County, Shaoguan City.

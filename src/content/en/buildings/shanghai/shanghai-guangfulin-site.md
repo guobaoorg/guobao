@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Guangfulin Site stands at 31.0675 N, 121.1948 E in Songjiang District, Shanghai City. Guangfulin Site belongs to the Neolithic-Eastern site group of Songjiang District. Guangfulin Site joined the national list in 2013 near Shanghai City. Guangfulin Site remains a site landmark in Songjiang District, Shanghai City.
+Guangfulin Site belongs to the Neolithic-Eastern site group of Songjiang District. Guangfulin Site is part of Liangzhu Culture heritage in Shanghai City. Guangfulin Site joined the national list in 2013 near Shanghai City. Guangfulin Site remains a site landmark in Songjiang District, Shanghai City.
 
 ## History
 Guangfulin Site reflects Neolithic-Eastern life in Songjiang District. Guangfulin Site grew alongside Shanghai City and Songjiang District. Guangfulin Site reflects Neolithic-Eastern building practice in Songjiang District.

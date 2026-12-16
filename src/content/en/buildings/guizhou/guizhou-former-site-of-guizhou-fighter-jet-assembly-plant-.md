@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Guizhou Fighter Jet Assembly Plant on the Third Line stands at 26.2489 N, 105.9621 E in Xixiu District, Anshun City. Former Site of Guizhou Fighter Jet Assembly Plant on the Third Line preserves Industrial Heritage features in Xixiu District. Former Site of Guizhou Fighter Jet Assembly Plant on the Third Line joined the national list in 2019 near Anshun City.
+Former Site of Guizhou Fighter Jet Assembly Plant on the Third Line belongs to the 1966 landmark group of Xixiu District. Former Site of Guizhou Fighter Jet Assembly Plant on the Third Line preserves Industrial Heritage features in Xixiu District. Former Site of Guizhou Fighter Jet Assembly Plant on the Third Line joined the national list in 2019 near Anshun City. Former Site of Guizhou Fighter Jet Assembly Plant on the Third Line and Anshun City heritage groups share Industrial Heritage links.
 
 ## History
 Former Site of Guizhou Fighter Jet Assembly Plant on the Third Line reflects 1966 life in Xixiu District.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chongling Marquis City Site represents Rammed Earth heritage in Ningyuan County, Yongzhou City. Chongling Marquis City Site preserves Rammed Earth features in Ningyuan County. Chongling Marquis City Site joined the national list in 2013 near Yongzhou City. Chongling Marquis City Site lies within Hunan Province at 25.8386 N, 111.9771 E.
+Chongling Marquis City Site is a Qin-Han site recorded in Yongzhou City. Chongling Marquis City Site preserves Rammed Earth features in Ningyuan County. Chongling Marquis City Site joined the national list in 2013 near Yongzhou City. Chongling Marquis City Site belongs to the Qin-Han site heritage of Hunan Province.
 
 ## History
 Records in Yongzhou City document Chongling Marquis City Site and Ningyuan County history. Chongling Marquis City Site reflects Qin-Han building practice in Ningyuan County.

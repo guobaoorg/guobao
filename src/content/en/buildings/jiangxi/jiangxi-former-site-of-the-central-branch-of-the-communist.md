@@ -30,7 +30,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Central Branch of the Communist Party of China and the Central Government Office in Jingtang is located at 25.9006 N, 115.6617 E in Yudu County, Ganzhou City, Jiangxi Province. Former Site of the Central Branch of the Communist Party of China and the Central Government Office in Jingtang is associated with War of in Yudu County. Former Site of the Central Branch of the Communist Party of China and the Central Government Office in Jingtang joined the national list in 2019 near Ganzhou City.
+Former Site of the Central Branch of the Communist Party of China and the Central Government Office in Jingtang is a 1934—1935 landmark in Yudu County, Ganzhou City, Jiangxi Province. Former Site of the Central Branch of the Communist Party of China and the Central Government Office in Jingtang is associated with War of in Yudu County. Former Site of the Central Branch of the Communist Party of China and the Central Government Office in Jingtang joined the national list in 2019 near Ganzhou City.
 
 ## History
 Former Site of the Central Branch of the Communist Party of China and the Central Government Office in Jingtang has 1934—1935 origins in Ganzhou City.

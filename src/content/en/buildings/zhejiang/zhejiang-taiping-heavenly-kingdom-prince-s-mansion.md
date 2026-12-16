@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Taiping Heavenly Kingdom Prince's Mansion is located at 29.1048 N, 119.6605 E in Wucheng District, Jinhua City, Zhejiang Province. Taiping Heavenly Kingdom Prince's Mansion preserves Mural features in Wucheng District. Taiping Heavenly Kingdom Prince's Mansion joined the national list in 1988 near Jinhua City. Taiping Heavenly Kingdom Prince's Mansion carries Mural heritage in Wucheng District, Jinhua City. Taiping Heavenly Kingdom Prince's Mansion lies within Zhejiang Province at 29.1048 N, 119.6605 E.
+Taiping Heavenly Kingdom Prince's Mansion is a 1861 landmark in Wucheng District, Jinhua City, Zhejiang Province. Taiping Heavenly Kingdom Prince's Mansion preserves Mural features in Wucheng District. Taiping Heavenly Kingdom Prince's Mansion joined the national list in 1988 near Jinhua City. Taiping Heavenly Kingdom Prince's Mansion carries Mural heritage in Wucheng District, Jinhua City. Taiping Heavenly Kingdom Prince's Mansion belongs to the 1861 landmark heritage of Zhejiang Province.
 
 ## History
 Archives in Jinhua City link Taiping Heavenly Kingdom Prince's Mansion to Wucheng District. Local records place Taiping Heavenly Kingdom Prince's Mansion within Wucheng District history. Taiping Heavenly Kingdom Prince's Mansion grew alongside Jinhua City and Wucheng District. Taiping Heavenly Kingdom Prince's Mansion remains a landmark landmark in Wucheng District, Jinhua City. Taiping Heavenly Kingdom Prince's Mansion reflects 1861 building practice in Wucheng District.

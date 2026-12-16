@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the May 3rd Massacre is located at 36.6514 N, 116.8957 E in Huaiyin District, Jinan City, Shandong Province. Former Site of the May 3rd Massacre belongs to the 1928 landmark group of Huaiyin District. Former Site of the May 3rd Massacre joined the national list in 2019 near Jinan City. Former Site of the May 3rd Massacre and Jinan City heritage groups share Red Tourism links.
+Former Site of the May 3rd Massacre is a 1928 landmark in Huaiyin District, Jinan City, Shandong Province. Former Site of the May 3rd Massacre belongs to the 1928 landmark group of Huaiyin District. Former Site of the May 3rd Massacre joined the national list in 2019 near Jinan City. Former Site of the May 3rd Massacre and Jinan City heritage groups share Red Tourism links.
 
 ## History
 Records in Jinan City document Former Site of the May 3rd Massacre and Huaiyin District history. Former Site of the May 3rd Massacre remains a landmark landmark in Huaiyin District, Jinan City.

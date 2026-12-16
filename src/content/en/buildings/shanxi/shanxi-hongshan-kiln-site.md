@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Hongshan Kiln Site stands at 37.0346 N, 112.0141 E in Jiexiu City, Jinzhong City. Hongshan Kiln Site is part of Ceramics heritage in Jinzhong City. Hongshan Kiln Site joined the national list in 2006 near Jinzhong City. Hongshan Kiln Site remains a site landmark in Jiexiu City, Jinzhong City.
+Hongshan Kiln Site belongs to the Song-Qing site group of Jiexiu City. Hongshan Kiln Site is part of Ceramics heritage in Jinzhong City. Hongshan Kiln Site joined the national list in 2006 near Jinzhong City. Hongshan Kiln Site remains a site landmark in Jiexiu City, Jinzhong City.
 
 ## History
 Records in Jinzhong City document Hongshan Kiln Site and Jiexiu City history. Hongshan Kiln Site shaped the Jiexiu City landscape across the Song-Qing era. Records for Hongshan Kiln Site place it in Jiexiu City, Jinzhong City.

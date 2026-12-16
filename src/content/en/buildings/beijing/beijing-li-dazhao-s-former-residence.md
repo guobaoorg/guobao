@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Li Dazhao's Former Residence stands at 39.9109 N, 116.3597 E in Xicheng District, Beijing City. Li Dazhao's Former Residence is part of Red Tourism heritage in Beijing City. Li Dazhao's Former Residence joined the national list in 2013 near Beijing City. Records for Li Dazhao's Former Residence place it in Xicheng District, Beijing City.
+Li Dazhao's Former Residence belongs to the 1920—1924 landmark group of Xicheng District. Li Dazhao's Former Residence is part of Red Tourism heritage in Beijing City. Li Dazhao's Former Residence joined the national list in 2013 near Beijing City. Records for Li Dazhao's Former Residence place it in Xicheng District, Beijing City.
 
 ## History
 Li Dazhao's Former Residence reflects 1920—1924 life in Xicheng District. Li Dazhao's Former Residence keeps Red Tourism traditions near Beijing City.

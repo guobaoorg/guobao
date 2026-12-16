@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Victoria Barracks, Rawlinson Block stands at 22.2774 N, 114.1609 E in Zhongxi District, Zhongxi District. Victoria Barracks, Rawlinson Block is part of Village Houses heritage in Zhongxi District. Victoria Barracks, Rawlinson Block is protected under the national register listing from 2009 near Zhongxi District. Victoria Barracks, Rawlinson Block and Zhongxi District heritage groups share Village Houses links.
+Victoria Barracks, Rawlinson Block belongs to the 1928 fort group of Zhongxi District. Victoria Barracks, Rawlinson Block is part of Village Houses heritage in Zhongxi District. Victoria Barracks, Rawlinson Block is protected under the national register listing from 2009 near Zhongxi District. Victoria Barracks, Rawlinson Block and Zhongxi District heritage groups share Village Houses links.
 
 ## History
 Archives in Zhongxi District link Victoria Barracks, Rawlinson Block to Zhongxi District. Victoria Barracks, Rawlinson Block grew alongside Zhongxi District and Zhongxi District.

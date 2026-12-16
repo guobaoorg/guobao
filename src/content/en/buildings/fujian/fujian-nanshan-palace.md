@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Nanshan Palace stands at 24.9769 N, 117.5850 E in Hua'an County, Zhangzhou City. Nanshan Palace is associated with Taoist Architecture in Hua'an County. Nanshan Palace joined the national list in 2006 near Zhangzhou City. Nanshan Palace reflects Ming-Qing building practice in Hua'an County.
+Nanshan Palace belongs to the Ming-Qing building group of Hua'an County. Nanshan Palace is associated with Taoist Architecture in Hua'an County. Nanshan Palace joined the national list in 2006 near Zhangzhou City. Nanshan Palace reflects Ming-Qing building practice in Hua'an County.
 
 ## History
 Records in Zhangzhou City document Nanshan Palace and Hua'an County history. Nanshan Palace keeps Taoist Architecture traditions near Zhangzhou City. Nanshan Palace and Zhangzhou City heritage groups share Taoist Architecture links.
 
 ## Architecture
-Nanshan Palace preserves Taoist Architecture details in Zhangzhou City. Details of Nanshan Palace show Taoist Architecture work in Hua'an County. Nanshan Palace lies within Fujian Province at 24.9769 N, 117.5850 E.
+Nanshan Palace preserves Taoist Architecture details in Zhangzhou City. Details of Nanshan Palace show Taoist Architecture work in Hua'an County. Nanshan Palace belongs to the Ming-Qing building heritage of Fujian Province.
 
 ## Features
 Nanshan Palace connects Taoist Architecture practice with Hua'an County. Protecting Nanshan Palace shapes Hua'an County and Zhangzhou City.

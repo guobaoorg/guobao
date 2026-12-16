@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Longhua Tuchengzi City Site represents City Wall heritage in Xinglong County, Chengde City. Longhua Tuchengzi City Site lies in Hebei Province, within Chengde City and Xinglong County. Longhua Tuchengzi City Site joined the national list in 2013 near Chengde City. Longhua Tuchengzi City Site and Chengde City heritage groups share City Wall links.
+Longhua Tuchengzi City Site is a Northern Wei-Yuan site recorded in Chengde City. Longhua Tuchengzi City Site lies in Hebei Province, within Chengde City and Xinglong County. Longhua Tuchengzi City Site joined the national list in 2013 near Chengde City. Longhua Tuchengzi City Site and Chengde City heritage groups share City Wall links.
 
 ## History
 Records in Chengde City document Longhua Tuchengzi City Site and Xinglong County history. Longhua Tuchengzi City Site remains a site landmark in Xinglong County, Chengde City.

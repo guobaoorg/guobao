@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Longli Ancient Architecture Complex stands at 26.4168 N, 109.1029 E in Jinping County, Qiandongnan Miao and Dong Autonomous Prefecture. Longli Ancient Architecture Complex preserves Academy features in Jinping County. Longli Ancient Architecture Complex joined the national list in 2013 near Qiandongnan Miao and Dong Autonomous Prefecture. Longli Ancient Architecture Complex lies within Guizhou Province at 26.4168 N, 109.1029 E.
+Longli Ancient Architecture Complex belongs to the Ming-Qing building group of Jinping County. Longli Ancient Architecture Complex preserves Academy features in Jinping County. Longli Ancient Architecture Complex joined the national list in 2013 near Qiandongnan Miao and Dong Autonomous Prefecture. Longli Ancient Architecture Complex belongs to the Ming-Qing building heritage of Guizhou Province.
 
 ## History
-Longli Ancient Architecture Complex in Jinping County spans the Ming-Qing era. Longli Ancient Architecture Complex keeps Academy traditions near Qiandongnan Miao and Dong Autonomous Prefecture.
+Longli Ancient Architecture Complex in Jinping County spans the Ming-Qing era. Longli Ancient Architecture Complex keeps Academy traditions near Qiandongnan Miao and Dong Autonomous Prefecture. Longli Ancient Architecture Complex is recorded as Ming-Qing building in Jinping County.
 
 ## Architecture
-At 26.4168 N, 109.1029 E, Longli Ancient Architecture Complex shows building form. Details of Longli Ancient Architecture Complex show Academy work in Jinping County.
+Longli Ancient Architecture Complex shows Ming-Qing building form in Jinping County. Details of Longli Ancient Architecture Complex show Academy work in Jinping County.
 
 ## Features
 Longli Ancient Architecture Complex stands as a Ming-Qing building in Qiandongnan Miao and Dong Autonomous Prefecture.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Mengzi Yuhuang Pavilion stands at 23.3707 N, 103.4011 E in Mengzi City, Honghe Hani and Yi Autonomous Prefecture. Mengzi Yuhuang Pavilion lies in Yunnan Province, within Honghe Hani and Yi Autonomous Prefecture and Mengzi City. Mengzi Yuhuang Pavilion joined the national list in 2019 near Honghe Hani and Yi Autonomous Prefecture. Mengzi Yuhuang Pavilion and Honghe Hani and Yi Autonomous Prefecture heritage groups share Gable and links.
+Mengzi Yuhuang Pavilion belongs to the Ming and building group of Mengzi City. Mengzi Yuhuang Pavilion lies in Yunnan Province, within Honghe Hani and Yi Autonomous Prefecture and Mengzi City. Mengzi Yuhuang Pavilion joined the national list in 2019 near Honghe Hani and Yi Autonomous Prefecture. Mengzi Yuhuang Pavilion and Honghe Hani and Yi Autonomous Prefecture heritage groups share Gable and links.
 
 ## History
 Mengzi Yuhuang Pavilion reflects Ming and life in Mengzi City. Mengzi Yuhuang Pavilion shaped the Mengzi City landscape across the Ming and era.

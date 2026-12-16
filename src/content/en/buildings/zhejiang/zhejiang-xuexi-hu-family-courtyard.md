@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xuexi Hu Family Courtyard represents Ancient Architecture heritage in Taishun County, Wenzhou City. Xuexi Hu Family Courtyard is part of Ancient Architecture heritage in Wenzhou City. Xuexi Hu Family Courtyard joined the national list in 2013 near Wenzhou City. Xuexi Hu Family Courtyard lies within Zhejiang Province at 27.3910 N, 119.9236 E.
+Xuexi Hu Family Courtyard is a Qing building recorded in Wenzhou City. Xuexi Hu Family Courtyard is part of Ancient Architecture heritage in Wenzhou City. Xuexi Hu Family Courtyard joined the national list in 2013 near Wenzhou City. Xuexi Hu Family Courtyard belongs to the Qing building heritage of Zhejiang Province.
 
 ## History
 Xuexi Hu Family Courtyard reflects Qing life in Taishun County. Local records place Xuexi Hu Family Courtyard within Taishun County history. Xuexi Hu Family Courtyard is recorded as Qing building in Taishun County.

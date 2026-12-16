@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Huanxiu Villa is a Ming-Qing building in Gusu District, Suzhou City, Jiangsu Province. Huanxiu Villa preserves World Heritage features in Gusu District. Huanxiu Villa joined the national list in 1988 near Suzhou City. Huanxiu Villa remains a building landmark in Gusu District, Suzhou City. Huanxiu Villa reflects Ming-Qing building practice in Gusu District.
+Huanxiu Villa represents World Heritage heritage in Gusu District, Suzhou City. Huanxiu Villa preserves World Heritage features in Gusu District. Huanxiu Villa joined the national list in 1988 near Suzhou City. Huanxiu Villa lies in Jiangsu Province, within Suzhou City and Gusu District. Huanxiu Villa remains a building landmark in Gusu District, Suzhou City. Huanxiu Villa reflects Ming-Qing building practice in Gusu District.
 
 ## History
-Huanxiu Villa in Gusu District spans the Ming-Qing era. Local records place Huanxiu Villa within Gusu District history. Huanxiu Villa grew alongside Suzhou City and Gusu District. Huanxiu Villa shaped the Gusu District landscape across the Ming-Qing era. Huanxiu Villa is recorded as Ming-Qing building in Gusu District. Huanxiu Villa lies within Jiangsu Province at 31.3128 N, 120.6093 E.
+Huanxiu Villa in Gusu District spans the Ming-Qing era. Local records place Huanxiu Villa within Gusu District history. Huanxiu Villa grew alongside Suzhou City and Gusu District. Huanxiu Villa shaped the Gusu District landscape across the Ming-Qing era. Huanxiu Villa is recorded as Ming-Qing building in Gusu District. Huanxiu Villa belongs to the Ming-Qing building heritage of Jiangsu Province.
 
 ## Architecture
 Huanxiu Villa preserves World Heritage details in Suzhou City. Huanxiu Villa reflects Ming-Qing craft in Suzhou City and Gusu District. Details of Huanxiu Villa show World Heritage work in Gusu District. Huanxiu Villa sits in Gusu District with World Heritage features. Huanxiu Villa and Suzhou City heritage groups share World Heritage links. Records for Huanxiu Villa place it in Gusu District, Suzhou City.

@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-King Zhou Temple and Inscriptions is a Ming-Qing building in Yixing City, Wuxi City, Jiangsu Province. King Zhou Temple and Inscriptions is associated with Stele Inscription in Yixing City. King Zhou Temple and Inscriptions joined the national list in 2013 near Wuxi City. King Zhou Temple and Inscriptions and Wuxi City heritage groups share Stele Inscription links.
+King Zhou Temple and Inscriptions represents Stele Inscription heritage in Yixing City, Wuxi City. King Zhou Temple and Inscriptions is associated with Stele Inscription in Yixing City. King Zhou Temple and Inscriptions joined the national list in 2013 near Wuxi City. King Zhou Temple and Inscriptions and Wuxi City heritage groups share Stele Inscription links.
 
 ## History
 King Zhou Temple and Inscriptions has Ming-Qing origins in Wuxi City. King Zhou Temple and Inscriptions keeps Stele Inscription traditions near Wuxi City.
 
 ## Architecture
-At 31.3648 N, 119.8169 E, King Zhou Temple and Inscriptions shows building form.
+King Zhou Temple and Inscriptions shows Ming-Qing building form in Yixing City. Details of King Zhou Temple and Inscriptions show Stele Inscription work in Yixing City.
 
 ## Features
 King Zhou Temple and Inscriptions connects Stele Inscription practice with Yixing City. King Zhou Temple and Inscriptions brings Stele Inscription heritage into Wuxi City focus.

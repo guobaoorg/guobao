@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Cheng Guang Zen Master Pagoda and Zhen Shu Zen Master Pagoda is located at 27.8836 N, 113.7898 E in Shangli County, Pingxiang City, Jiangxi Province. Cheng Guang Zen Master Pagoda and Zhen Shu Zen Master Pagoda preserves Chinese Buddhism features in Shangli County. Cheng Guang Zen Master Pagoda and Zhen Shu Zen Master Pagoda joined the national list in 2013 near Pingxiang City.
+Cheng Guang Zen Master Pagoda and Zhen Shu Zen Master Pagoda is a Tang building in Shangli County, Pingxiang City, Jiangxi Province. Cheng Guang Zen Master Pagoda and Zhen Shu Zen Master Pagoda preserves Chinese Buddhism features in Shangli County. Cheng Guang Zen Master Pagoda and Zhen Shu Zen Master Pagoda joined the national list in 2013 near Pingxiang City. Cheng Guang Zen Master Pagoda and Zhen Shu Zen Master Pagoda belongs to the Tang building heritage of Jiangxi Province.
 
 ## History
 Records in Pingxiang City document Cheng Guang Zen Master Pagoda and Zhen Shu Zen Master Pagoda and Shangli County history.

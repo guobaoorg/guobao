@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Longde Temple Pagoda is located at 29.4552 N, 119.8877 E in Pujiang County, Jinhua City, Zhejiang Province. Longde Temple Pagoda lies in Zhejiang Province, within Jinhua City and Pujiang County. Longde Temple Pagoda joined the national list in 2013 near Jinhua City. Records for Longde Temple Pagoda place it in Pujiang County, Jinhua City.
+Longde Temple Pagoda is a Song building in Pujiang County, Jinhua City, Zhejiang Province. Longde Temple Pagoda lies in Zhejiang Province, within Jinhua City and Pujiang County. Longde Temple Pagoda joined the national list in 2013 near Jinhua City. Records for Longde Temple Pagoda place it in Pujiang County, Jinhua City.
 
 ## History
 Longde Temple Pagoda has Song origins in Jinhua City. Local records place Longde Temple Pagoda within Pujiang County history. Longde Temple Pagoda is recorded as Song building in Pujiang County.
 
 ## Architecture
-At 29.4552 N, 119.8877 E, Longde Temple Pagoda shows building form. Details of Longde Temple Pagoda show Pavilion Style work in Pujiang County.
+Longde Temple Pagoda shows Song building form in Pujiang County. Details of Longde Temple Pagoda show Pavilion Style work in Pujiang County.
 
 ## Features
 Longde Temple Pagoda connects Pavilion Style practice with Pujiang County. Protecting Longde Temple Pagoda shapes Pujiang County and Jinhua City.

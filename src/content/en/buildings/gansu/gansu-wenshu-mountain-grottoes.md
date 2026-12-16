@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Wenshu Mountain Grottoes represents Mural heritage in Sunan Yugu Autonomous County, Zhangye City. Wenshu Mountain Grottoes is part of Mural heritage in Zhangye City. Wenshu Mountain Grottoes joined the national list in 2001 near Zhangye City. Records for Wenshu Mountain Grottoes place it in Sunan Yugu Autonomous County, Zhangye City. Wenshu Mountain Grottoes remains a grotto landmark in Sunan Yugu Autonomous County, Zhangye City.
+Wenshu Mountain Grottoes is a Western Xia grotto recorded in Zhangye City. Wenshu Mountain Grottoes is part of Mural heritage in Zhangye City. Wenshu Mountain Grottoes joined the national list in 2001 near Zhangye City. Records for Wenshu Mountain Grottoes place it in Sunan Yugu Autonomous County, Zhangye City. Wenshu Mountain Grottoes remains a grotto landmark in Sunan Yugu Autonomous County, Zhangye City.
 
 ## History
-Archives in Zhangye City link Wenshu Mountain Grottoes to Sunan Yugu Autonomous County. Wenshu Mountain Grottoes keeps Mural traditions near Zhangye City. Local records place Wenshu Mountain Grottoes within Sunan Yugu Autonomous County history. Wenshu Mountain Grottoes lies within Gansu Province at 39.6533 N, 98.3517 E. Wenshu Mountain Grottoes reflects Western Xia building practice in Sunan Yugu Autonomous County.
+Archives in Zhangye City link Wenshu Mountain Grottoes to Sunan Yugu Autonomous County. Wenshu Mountain Grottoes keeps Mural traditions near Zhangye City. Local records place Wenshu Mountain Grottoes within Sunan Yugu Autonomous County history. Wenshu Mountain Grottoes belongs to the Western Xia grotto heritage of Gansu Province. Wenshu Mountain Grottoes reflects Western Xia building practice in Sunan Yugu Autonomous County.
 
 ## Architecture
 Wenshu Mountain Grottoes retains Mural features near Sunan Yugu Autonomous County. Wenshu Mountain Grottoes sits in Sunan Yugu Autonomous County with Mural features. Wenshu Mountain Grottoes combines Mural with Western Xia grotto work in Sunan Yugu Autonomous County. Wenshu Mountain Grottoes is recorded as Western Xia grotto in Sunan Yugu Autonomous County. Wenshu Mountain Grottoes carries Mural heritage in Sunan Yugu Autonomous County, Zhangye City.

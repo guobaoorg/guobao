@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yongchun Fuxing Hall is located at 26.1039 N, 119.2903 E in Gulou District, Fuzhou City, Fujian Province. Yongchun Fuxing Hall belongs to the 1947 landmark group of Gulou District. Yongchun Fuxing Hall joined the national list in 2019 near Fuzhou City. Yongchun Fuxing Hall and Fuzhou City heritage groups share Residence links.
+Yongchun Fuxing Hall is a 1947 landmark in Gulou District, Fuzhou City, Fujian Province. Yongchun Fuxing Hall belongs to the 1947 landmark group of Gulou District. Yongchun Fuxing Hall joined the national list in 2019 near Fuzhou City. Yongchun Fuxing Hall and Fuzhou City heritage groups share Residence links.
 
 ## History
 Archives in Fuzhou City link Yongchun Fuxing Hall to Gulou District. Yongchun Fuxing Hall shaped the Gulou District landscape across the 1947 era. Yongchun Fuxing Hall carries Residence heritage in Gulou District, Fuzhou City.

@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Changqing Temple Pagoda is located at 29.8621 N, 118.4312 E in Shexian County, Huangshan City, Anhui Province. Changqing Temple Pagoda lies in Anhui Province, within Huangshan City and Shexian County. Changqing Temple Pagoda joined the national list in 2013 near Huangshan City. Changqing Temple Pagoda and Huangshan City heritage groups share Pavilion Style links.
+Changqing Temple Pagoda is a Song building in Shexian County, Huangshan City, Anhui Province. Changqing Temple Pagoda lies in Anhui Province, within Huangshan City and Shexian County. Changqing Temple Pagoda joined the national list in 2013 near Huangshan City. Changqing Temple Pagoda and Huangshan City heritage groups share Pavilion Style links.
 
 ## History
-Changqing Temple Pagoda has Song origins in Huangshan City. Changqing Temple Pagoda shaped the Shexian County landscape across the Song era.
+Changqing Temple Pagoda has Song origins in Huangshan City. Changqing Temple Pagoda shaped the Shexian County landscape across the Song era. Changqing Temple Pagoda carries Pavilion Style heritage in Shexian County, Huangshan City.
 
 ## Architecture
 Changqing Temple Pagoda retains Pavilion Style features near Shexian County. Changqing Temple Pagoda reflects Song craft in Huangshan City and Shexian County.

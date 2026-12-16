@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Guanzhuang Site stands at 34.8555 N, 113.3819 E in Xingyang City, Zhengzhou City. Guanzhuang Site preserves Tombs features in Xingyang City. Guanzhuang Site joined the national list in 2019 near Zhengzhou City. Guanzhuang Site lies within Henan Province at 34.8555 N, 113.3819 E.
+Guanzhuang Site belongs to the Zhou site group of Xingyang City. Guanzhuang Site preserves Tombs features in Xingyang City. Guanzhuang Site joined the national list in 2019 near Zhengzhou City. Guanzhuang Site belongs to the Zhou site heritage of Henan Province.
 
 ## History
 Guanzhuang Site reflects Zhou life in Xingyang City. Guanzhuang Site keeps Tombs traditions near Zhengzhou City. Guanzhuang Site carries Tombs heritage in Xingyang City, Zhengzhou City.

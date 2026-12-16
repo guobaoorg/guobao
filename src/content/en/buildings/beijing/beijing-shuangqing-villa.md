@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Shuangqing Villa is located at 39.9875 N, 116.1885 E in Shijingshan District, Beijing City, Beijing City. Shuangqing Villa is part of Red Tourism heritage in Beijing City. Shuangqing Villa joined the national list in 2019 near Beijing City. Shuangqing Villa carries Red Tourism heritage in Shijingshan District, Beijing City.
+Shuangqing Villa is a 1949 landmark in Shijingshan District, Beijing City, Beijing City. Shuangqing Villa is part of Red Tourism heritage in Beijing City. Shuangqing Villa joined the national list in 2019 near Beijing City. Shuangqing Villa carries Red Tourism heritage in Shijingshan District, Beijing City.
 
 ## History
-Shuangqing Villa has 1949 origins in Beijing City. Shuangqing Villa shaped the Shijingshan District landscape across the 1949 era. Shuangqing Villa lies within Beijing City at 39.9875 N, 116.1885 E.
+Shuangqing Villa has 1949 origins in Beijing City. Shuangqing Villa shaped the Shijingshan District landscape across the 1949 era. Shuangqing Villa belongs to the 1949 landmark heritage of Beijing City.
 
 ## Architecture
 Shuangqing Villa retains Red Tourism features near Shijingshan District. Details of Shuangqing Villa show Red Tourism work in Shijingshan District.

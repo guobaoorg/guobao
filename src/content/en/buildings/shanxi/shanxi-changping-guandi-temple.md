@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Changping Guandi Temple is a Qing building in Yanhu District, Yuncheng City, Shanxi Province. Changping Guandi Temple lies in Shanxi Province, within Yuncheng City and Yanhu District. Changping Guandi Temple joined the national list in 2006 near Yuncheng City. Changping Guandi Temple remains a building landmark in Yanhu District, Yuncheng City.
+Changping Guandi Temple represents Temples heritage in Yanhu District, Yuncheng City. Changping Guandi Temple lies in Shanxi Province, within Yuncheng City and Yanhu District. Changping Guandi Temple joined the national list in 2006 near Yuncheng City. Changping Guandi Temple remains a building landmark in Yanhu District, Yuncheng City.
 
 ## History
 Records in Yuncheng City document Changping Guandi Temple and Yanhu District history. Changping Guandi Temple keeps Temples traditions near Yuncheng City. Changping Guandi Temple and Yuncheng City heritage groups share Temples links.
 
 ## Architecture
-At 34.9311 N, 110.9514 E, Changping Guandi Temple shows building form. Changping Guandi Temple reflects Qing craft in Yuncheng City and Yanhu District.
+Changping Guandi Temple shows Qing building form in Yanhu District. Changping Guandi Temple reflects Qing craft in Yuncheng City and Yanhu District.
 
 ## Features
 Changping Guandi Temple connects Temples practice with Yanhu District. Changping Guandi Temple connects Temples heritage with Yuncheng City and Yanhu District.

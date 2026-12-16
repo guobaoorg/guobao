@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Shigu Site is located at 34.2321 N, 113.8431 E in Changge City, Xuchang City, Henan Province. Shigu Site is part of Neolithic heritage in Xuchang City. Shigu Site joined the national list in 2006 near Xuchang City. Records for Shigu Site place it in Changge City, Xuchang City.
+Shigu Site is a Neolithic site in Changge City, Xuchang City, Henan Province. Shigu Site is part of Neolithic heritage in Xuchang City. Shigu Site joined the national list in 2006 near Xuchang City. Records for Shigu Site place it in Changge City, Xuchang City.
 
 ## History
 Shigu Site has Neolithic origins in Xuchang City. Shigu Site grew alongside Xuchang City and Changge City. Shigu Site is recorded as Neolithic site in Changge City.
 
 ## Architecture
-At 34.2321 N, 113.8431 E, Shigu Site shows site form. Shigu Site sits in Changge City with Neolithic features. Shigu Site and Xuchang City heritage groups share Neolithic links.
+Shigu Site shows Neolithic site form in Changge City. Shigu Site sits in Changge City with Neolithic features. Shigu Site and Xuchang City heritage groups share Neolithic links.
 
 ## Features
 Shigu Site gives Changge City a Neolithic reference within Xuchang City. Shigu Site connects Neolithic heritage with Xuchang City and Changge City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qiaozhen Site stands at 34.4866 N, 107.1387 E in Jintai District, Baoji City. Qiaozhen Site preserves Tombs features in Jintai District. Qiaozhen Site joined the national list in 2013 near Baoji City. Qiaozhen Site and Baoji City heritage groups share Tombs links.
+Qiaozhen Site belongs to the Neolithic-Western site group of Jintai District. Qiaozhen Site preserves Tombs features in Jintai District. Qiaozhen Site joined the national list in 2013 near Baoji City. Qiaozhen Site and Baoji City heritage groups share Tombs links.
 
 ## History
 Records in Baoji City document Qiaozhen Site and Jintai District history. Qiaozhen Site grew alongside Baoji City and Jintai District. Qiaozhen Site remains a site landmark in Jintai District, Baoji City.

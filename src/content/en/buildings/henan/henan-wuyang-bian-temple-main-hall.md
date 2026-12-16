@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Wuyang Bian Temple Main Hall is a Yuan-Qing building in Wuyang County, Luohe City, Henan Province. Wuyang Bian Temple Main Hall is associated with Chinese Buddhism in Wuyang County. Wuyang Bian Temple Main Hall joined the national list in 2019 near Luohe City. Wuyang Bian Temple Main Hall carries Chinese Buddhism heritage in Wuyang County, Luohe City.
+Wuyang Bian Temple Main Hall represents Chinese Buddhism heritage in Wuyang County, Luohe City. Wuyang Bian Temple Main Hall is associated with Chinese Buddhism in Wuyang County. Wuyang Bian Temple Main Hall joined the national list in 2019 near Luohe City. Wuyang Bian Temple Main Hall carries Chinese Buddhism heritage in Wuyang County, Luohe City.
 
 ## History
-Records in Luohe City document Wuyang Bian Temple Main Hall and Wuyang County history. Wuyang Bian Temple Main Hall lies within Henan Province at 33.4397 N, 113.6034 E.
+Records in Luohe City document Wuyang Bian Temple Main Hall and Wuyang County history. Wuyang Bian Temple Main Hall belongs to the Yuan-Qing building heritage of Henan Province.
 
 ## Architecture
 Wuyang Bian Temple Main Hall preserves Chinese Buddhism details in Luohe City. Wuyang Bian Temple Main Hall reflects Yuan-Qing craft in Luohe City and Wuyang County.

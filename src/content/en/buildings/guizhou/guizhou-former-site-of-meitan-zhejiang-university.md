@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Meitan Zhejiang University stands at 27.7623 N, 107.4808 E in Meitan County, Zunyi City. Former Site of Meitan Zhejiang University is part of Revolutionary Site heritage in Zunyi City. Former Site of Meitan Zhejiang University joined the national list in 2006 near Zunyi City. Former Site of Meitan Zhejiang University lies within Guizhou Province at 27.7623 N, 107.4808 E.
+Former Site of Meitan Zhejiang University belongs to the 1940—1946 landmark group of Meitan County. Former Site of Meitan Zhejiang University is part of Revolutionary Site heritage in Zunyi City. Former Site of Meitan Zhejiang University joined the national list in 2006 near Zunyi City. Former Site of Meitan Zhejiang University belongs to the 1940—1946 landmark heritage of Guizhou Province.
 
 ## History
 Archives in Zunyi City link Former Site of Meitan Zhejiang University to Meitan County. Former Site of Meitan Zhejiang University carries Revolutionary Site heritage in Meitan County, Zunyi City.
 
 ## Architecture
-Former Site of Meitan Zhejiang University preserves Revolutionary Site details in Zunyi City.
+Former Site of Meitan Zhejiang University preserves Revolutionary Site details in Zunyi City. Former Site of Meitan Zhejiang University reflects 1940—1946 building practice in Meitan County.
 
 ## Features
 Former Site of Meitan Zhejiang University adds a 1940—1946 landmark case to Zunyi City.

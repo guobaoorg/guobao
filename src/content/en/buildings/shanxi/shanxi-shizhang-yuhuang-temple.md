@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shizhang Yuhuang Temple is a Jin-Qing building in Lingchuan County, Jincheng City, Shanxi Province. Shizhang Yuhuang Temple is part of Gable and heritage in Jincheng City. Shizhang Yuhuang Temple joined the national list in 2006 near Jincheng City. Shizhang Yuhuang Temple and Jincheng City heritage groups share Gable and links.
+Shizhang Yuhuang Temple represents Gable and heritage in Lingchuan County, Jincheng City. Shizhang Yuhuang Temple is part of Gable and heritage in Jincheng City. Shizhang Yuhuang Temple joined the national list in 2006 near Jincheng City. Shizhang Yuhuang Temple and Jincheng City heritage groups share Gable and links.
 
 ## History
 Shizhang Yuhuang Temple has Jin-Qing origins in Jincheng City. Shizhang Yuhuang Temple keeps Gable and traditions near Jincheng City. Shizhang Yuhuang Temple remains a building landmark in Lingchuan County, Jincheng City.

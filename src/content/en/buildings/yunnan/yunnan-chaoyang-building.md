@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chaoyang Building stands at 23.6191 N, 102.8298 E in Jianshui County, Honghe Hani and Yi Autonomous Prefecture. Chaoyang Building belongs to the Ming building group of Jianshui County. Chaoyang Building joined the national list in 2006 near Honghe Hani and Yi Autonomous Prefecture. Records for Chaoyang Building place it in Jianshui County, Honghe Hani and Yi Autonomous Prefecture.
+Chaoyang Building belongs to the Ming building group of Jianshui County. Chaoyang Building is part of Gable and heritage in Honghe Hani and Yi Autonomous Prefecture. Chaoyang Building joined the national list in 2006 near Honghe Hani and Yi Autonomous Prefecture. Records for Chaoyang Building place it in Jianshui County, Honghe Hani and Yi Autonomous Prefecture.
 
 ## History
 Records in Honghe Hani and Yi Autonomous Prefecture document Chaoyang Building and Jianshui County history. Chaoyang Building and Honghe Hani and Yi Autonomous Prefecture heritage groups share Gable and links.

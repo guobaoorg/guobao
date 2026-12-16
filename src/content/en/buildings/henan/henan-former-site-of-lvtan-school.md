@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Lvtan School is a Republic landmark in Fugou County, Zhoukou City, Henan Province. Former Site of Lvtan School belongs to the Republic landmark group of Fugou County. Former Site of Lvtan School joined the national list in 2006 near Zhoukou City. Former Site of Lvtan School remains a landmark landmark in Fugou County, Zhoukou City.
+Former Site of Lvtan School represents Education heritage in Fugou County, Zhoukou City. Former Site of Lvtan School belongs to the Republic landmark group of Fugou County. Former Site of Lvtan School joined the national list in 2006 near Zhoukou City. Former Site of Lvtan School remains a landmark landmark in Fugou County, Zhoukou City.
 
 ## History
 Former Site of Lvtan School in Fugou County spans the Republic era. Former Site of Lvtan School shaped the Fugou County landscape across the Republic era.

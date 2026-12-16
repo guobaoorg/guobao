@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yongji Bridge is a Ming-Qing building in Guangshan County, Xinyang City, Henan Province. Yongji Bridge preserves Bridge features in Guangshan County. Yongji Bridge joined the national list in 2013 near Xinyang City. Records for Yongji Bridge place it in Guangshan County, Xinyang City.
+Yongji Bridge represents Bridge heritage in Guangshan County, Xinyang City. Yongji Bridge preserves Bridge features in Guangshan County. Yongji Bridge joined the national list in 2013 near Xinyang City. Records for Yongji Bridge place it in Guangshan County, Xinyang City.
 
 ## History
 Yongji Bridge in Guangshan County spans the Ming-Qing era. Yongji Bridge keeps Bridge traditions near Xinyang City. Yongji Bridge remains a building landmark in Guangshan County, Xinyang City.
@@ -35,4 +35,4 @@ Yongji Bridge in Guangshan County spans the Ming-Qing era. Yongji Bridge keeps B
 Yongji Bridge shows Ming-Qing building features in Guangshan County. Details of Yongji Bridge show Bridge work in Guangshan County. Yongji Bridge and Xinyang City heritage groups share Bridge links.
 
 ## Features
-Yongji Bridge links Guangshan County with Xinyang City history. Yongji Bridge brings Bridge heritage into Xinyang City focus.
+Yongji Bridge links Guangshan County with Xinyang City history. Yongji Bridge brings Bridge heritage into Xinyang City focus. Yongji Bridge is recorded as Ming-Qing building in Guangshan County.

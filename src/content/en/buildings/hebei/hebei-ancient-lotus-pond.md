@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Ancient Lotus Pond is a Jin-Qing building in Nanshi District, Baoding City, Hebei Province. Ancient Lotus Pond is part of Garden heritage in Baoding City. Ancient Lotus Pond joined the national list in 2001 near Baoding City. Records for Ancient Lotus Pond place it in Nanshi District, Baoding City. Ancient Lotus Pond carries Garden heritage in Nanshi District, Baoding City.
+Ancient Lotus Pond represents Garden heritage in Nanshi District, Baoding City. Ancient Lotus Pond is part of Garden heritage in Baoding City. Ancient Lotus Pond joined the national list in 2001 near Baoding City. Records for Ancient Lotus Pond place it in Nanshi District, Baoding City. Ancient Lotus Pond carries Garden heritage in Nanshi District, Baoding City.
 
 ## History
-Archives in Baoding City link Ancient Lotus Pond to Nanshi District. Ancient Lotus Pond shaped the Nanshi District landscape across the Jin-Qing era. Ancient Lotus Pond keeps Garden traditions near Baoding City. Ancient Lotus Pond and Baoding City heritage groups share Garden links. Ancient Lotus Pond lies within Hebei Province at 38.8567 N, 115.4927 E.
+Archives in Baoding City link Ancient Lotus Pond to Nanshi District. Ancient Lotus Pond shaped the Nanshi District landscape across the Jin-Qing era. Ancient Lotus Pond keeps Garden traditions near Baoding City. Ancient Lotus Pond and Baoding City heritage groups share Garden links. Ancient Lotus Pond belongs to the Jin-Qing building heritage of Hebei Province.
 
 ## Architecture
 Ancient Lotus Pond shows Jin-Qing building features in Nanshi District. Ancient Lotus Pond reflects Jin-Qing craft in Baoding City and Nanshi District. Details of Ancient Lotus Pond show Garden work in Nanshi District. Ancient Lotus Pond reflects Jin-Qing building practice in Nanshi District. Ancient Lotus Pond is recorded as Jin-Qing building in Nanshi District.

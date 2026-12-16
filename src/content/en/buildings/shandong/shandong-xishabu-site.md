@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xishabu Site is a Warring-States site in Laixi City, Qingdao City, Shandong Province. Xishabu Site is associated with City Wall in Laixi City. Xishabu Site joined the national list in 2013 near Qingdao City. Xishabu Site is recorded as Warring-States site in Laixi City.
+Xishabu Site represents City Wall heritage in Laixi City, Qingdao City. Xishabu Site is associated with City Wall in Laixi City. Xishabu Site joined the national list in 2013 near Qingdao City. Xishabu Site is recorded as Warring-States site in Laixi City.
 
 ## History
 Records in Qingdao City document Xishabu Site and Laixi City history. Xishabu Site grew alongside Qingdao City and Laixi City. Xishabu Site and Qingdao City heritage groups share City Wall links.

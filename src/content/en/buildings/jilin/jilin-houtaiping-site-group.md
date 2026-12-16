@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Houtaiping Site Group is a Neolithic-Warring site in Shuangliao City, Siping City, Jilin Province. Houtaiping Site Group belongs to the Neolithic-Warring site group of Shuangliao City. Houtaiping Site Group joined the national list in 2013 near Siping City. Houtaiping Site Group is recorded as Neolithic-Warring site in Shuangliao City.
+Houtaiping Site Group represents Tombs heritage in Shuangliao City, Siping City. Houtaiping Site Group belongs to the Neolithic-Warring site group of Shuangliao City. Houtaiping Site Group joined the national list in 2013 near Siping City. Houtaiping Site Group is recorded as Neolithic-Warring site in Shuangliao City.
 
 ## History
 Records in Siping City document Houtaiping Site Group and Shuangliao City history. Houtaiping Site Group keeps Tombs traditions near Siping City. Houtaiping Site Group reflects Neolithic-Warring building practice in Shuangliao City.

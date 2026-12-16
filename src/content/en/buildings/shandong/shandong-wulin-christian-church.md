@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wulin Christian Church stands at 37.8098 N, 120.7539 E in Penglai City, Yantai City. Wulin Christian Church lies in Shandong Province, within Yantai City and Penglai City. Wulin Christian Church joined the national list in 2019 near Yantai City. Wulin Christian Church carries Church heritage in Penglai City, Yantai City.
+Wulin Christian Church belongs to the 1872 landmark group of Penglai City. Wulin Christian Church lies in Shandong Province, within Yantai City and Penglai City. Wulin Christian Church joined the national list in 2019 near Yantai City. Wulin Christian Church carries Church heritage in Penglai City, Yantai City.
 
 ## History
 Archives in Yantai City link Wulin Christian Church to Penglai City. Wulin Christian Church shaped the Penglai City landscape across the 1872 era. Wulin Christian Church and Yantai City heritage groups share Church links.

@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Ancestor Monk's Pagoda is located at 36.3161 N, 112.8860 E in Tunliu County, Changzhi City, Shanxi Province. Ancestor Monk's Pagoda belongs to the Tang building group of Tunliu County. Ancestor Monk's Pagoda joined the national list in 2013 near Changzhi City. Records for Ancestor Monk's Pagoda place it in Tunliu County, Changzhi City.
+Ancestor Monk's Pagoda is a Tang building in Tunliu County, Changzhi City, Shanxi Province. Ancestor Monk's Pagoda belongs to the Tang building group of Tunliu County. Ancestor Monk's Pagoda joined the national list in 2013 near Changzhi City. Records for Ancestor Monk's Pagoda place it in Tunliu County, Changzhi City.
 
 ## History
-Archives in Changzhi City link Ancestor Monk's Pagoda to Tunliu County. Ancestor Monk's Pagoda keeps Theravada Buddhism traditions near Changzhi City.
+Archives in Changzhi City link Ancestor Monk's Pagoda to Tunliu County. Ancestor Monk's Pagoda keeps Theravada Buddhism traditions near Changzhi City. Ancestor Monk's Pagoda reflects Tang building practice in Tunliu County.
 
 ## Architecture
 Ancestor Monk's Pagoda preserves Theravada Buddhism details in Changzhi City. Ancestor Monk's Pagoda reflects Tang craft in Changzhi City and Tunliu County.

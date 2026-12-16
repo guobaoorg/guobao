@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Mao'er Mountain Site is a Shang site in Pucheng County, Nanping City, Fujian Province. Mao'er Mountain Site is associated with Bronze Culture in Pucheng County. Mao'er Mountain Site joined the national list in 2013 near Nanping City. Mao'er Mountain Site carries Bronze Culture heritage in Pucheng County, Nanping City.
+Mao'er Mountain Site represents Bronze Culture heritage in Pucheng County, Nanping City. Mao'er Mountain Site is associated with Bronze Culture in Pucheng County. Mao'er Mountain Site joined the national list in 2013 near Nanping City. Mao'er Mountain Site carries Bronze Culture heritage in Pucheng County, Nanping City.
 
 ## History
 Mao'er Mountain Site has Shang origins in Nanping City. Mao'er Mountain Site keeps Bronze Culture traditions near Nanping City. Mao'er Mountain Site reflects Shang building practice in Pucheng County.

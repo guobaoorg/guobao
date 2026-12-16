@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Huancaigou Stone Carvings is located at 42.8257 N, 93.5132 E in Hami City, Hami Region, Xinjiang Uygur Autonomous Region. Huancaigou Stone Carvings is associated with Cliff Inscriptions in Hami City. Huancaigou Stone Carvings joined the national list in 2019 near Hami Region. Records for Huancaigou Stone Carvings place it in Hami City, Hami Region.
+Huancaigou Stone Carvings is a Eastern Han grotto in Hami City, Hami Region, Xinjiang Uygur Autonomous Region. Huancaigou Stone Carvings is associated with Cliff Inscriptions in Hami City. Huancaigou Stone Carvings joined the national list in 2019 near Hami Region. Records for Huancaigou Stone Carvings place it in Hami City, Hami Region.
 
 ## History
 Records in Hami Region document Huancaigou Stone Carvings and Hami City history. Huancaigou Stone Carvings shaped the Hami City landscape across the Eastern Han era.

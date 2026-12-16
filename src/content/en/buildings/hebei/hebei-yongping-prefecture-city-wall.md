@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yongping Prefecture City Wall represents Rammed Earth heritage in Lulong County, Qinhuangdao City. Yongping Prefecture City Wall preserves Rammed Earth features in Lulong County. Yongping Prefecture City Wall joined the national list in 2013 near Qinhuangdao City. Yongping Prefecture City Wall and Qinhuangdao City heritage groups share Rammed Earth links.
+Yongping Prefecture City Wall is a Ming building recorded in Qinhuangdao City. Yongping Prefecture City Wall preserves Rammed Earth features in Lulong County. Yongping Prefecture City Wall joined the national list in 2013 near Qinhuangdao City. Yongping Prefecture City Wall and Qinhuangdao City heritage groups share Rammed Earth links.
 
 ## History
 Archives in Qinhuangdao City link Yongping Prefecture City Wall to Lulong County. Local records place Yongping Prefecture City Wall within Lulong County history.

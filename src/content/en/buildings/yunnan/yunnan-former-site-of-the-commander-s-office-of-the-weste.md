@@ -31,7 +31,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Commander's Office of the Western Yunnan Army and the Collection of Carvings in the Dieyuan Garden stands at 25.0361 N, 98.4850 E in Tengchong County, Baoshan City. Former Site of the Commander's Office of the Western Yunnan Army and the Collection of Carvings in the Dieyuan Garden is part of Stele Inscription heritage in Baoshan City. Former Site of the Commander's Office of the Western Yunnan Army and the Collection of Carvings in the Dieyuan Garden joined the national list in 2013 near Baoshan City.
+Former Site of the Commander's Office of the Western Yunnan Army and the Collection of Carvings in the Dieyuan Garden belongs to the 1911 landmark group of Tengchong County. Former Site of the Commander's Office of the Western Yunnan Army and the Collection of Carvings in the Dieyuan Garden is part of Stele Inscription heritage in Baoshan City. Former Site of the Commander's Office of the Western Yunnan Army and the Collection of Carvings in the Dieyuan Garden joined the national list in 2013 near Baoshan City.
 
 ## History
 Former Site of the Commander's Office of the Western Yunnan Army and the Collection of Carvings in the Dieyuan Garden has 1911 origins in Baoshan City.

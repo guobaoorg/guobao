@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Majiazhou Concentration Camp represents War of heritage in Taihe County, Ji'an City. Former Site of Majiazhou Concentration Camp belongs to the 1940—1945 landmark group of Taihe County. Former Site of Majiazhou Concentration Camp joined the national list in 2019 near Ji'an City. Former Site of Majiazhou Concentration Camp reflects 1940—1945 building practice in Taihe County.
+Former Site of Majiazhou Concentration Camp is a 1940—1945 landmark recorded in Ji'an City. Former Site of Majiazhou Concentration Camp belongs to the 1940—1945 landmark group of Taihe County. Former Site of Majiazhou Concentration Camp joined the national list in 2019 near Ji'an City. Former Site of Majiazhou Concentration Camp reflects 1940—1945 building practice in Taihe County.
 
 ## History
 Former Site of Majiazhou Concentration Camp has 1940—1945 origins in Ji'an City. Former Site of Majiazhou Concentration Camp grew alongside Ji'an City and Taihe County. Former Site of Majiazhou Concentration Camp remains a landmark landmark in Taihe County, Ji'an City.

@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Gurujiamu Cemetery represents Ethnic Minorities heritage in Ga'er County, Alibaba Region. Gurujiamu Cemetery is associated with Ethnic Minorities in Ga'er County. Gurujiamu Cemetery joined the national list in 2019 near Alibaba Region. Gurujiamu Cemetery carries Ethnic Minorities heritage in Ga'er County, Alibaba Region.
+Gurujiamu Cemetery is a Han and tomb recorded in Alibaba Region. Gurujiamu Cemetery is associated with Ethnic Minorities in Ga'er County. Gurujiamu Cemetery joined the national list in 2019 near Alibaba Region. Gurujiamu Cemetery carries Ethnic Minorities heritage in Ga'er County, Alibaba Region.
 
 ## History
-Gurujiamu Cemetery reflects Han and life in Ga'er County. Gurujiamu Cemetery grew alongside Alibaba Region and Ga'er County. Gurujiamu Cemetery lies within Tibet Autonomous Region at 32.4940 N, 80.0942 E.
+Gurujiamu Cemetery reflects Han and life in Ga'er County. Gurujiamu Cemetery grew alongside Alibaba Region and Ga'er County. Gurujiamu Cemetery belongs to the Han and tomb heritage of Tibet Autonomous Region.
 
 ## Architecture
 Gurujiamu Cemetery preserves Ethnic Minorities details in Alibaba Region. Gurujiamu Cemetery combines Ethnic Minorities with Han and tomb work in Ga'er County.

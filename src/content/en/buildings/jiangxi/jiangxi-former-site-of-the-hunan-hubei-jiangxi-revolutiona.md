@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Hunan Hubei Jiangxi Revolutionary Base Area is located at 28.2067 N, 114.3244 E in Wanzai County, Yichun City, Jiangxi Province. Former Site of the Hunan Hubei Jiangxi Revolutionary Base Area preserves Revolutionary Site features in Wanzai County. Former Site of the Hunan Hubei Jiangxi Revolutionary Base Area joined the national list in 2006 near Yichun City. Former Site of the Hunan Hubei Jiangxi Revolutionary Base Area is recorded as 1932—1934 landmark in Wanzai County.
+Former Site of the Hunan Hubei Jiangxi Revolutionary Base Area is a 1932—1934 landmark in Wanzai County, Yichun City, Jiangxi Province. Former Site of the Hunan Hubei Jiangxi Revolutionary Base Area preserves Revolutionary Site features in Wanzai County. Former Site of the Hunan Hubei Jiangxi Revolutionary Base Area joined the national list in 2006 near Yichun City. Former Site of the Hunan Hubei Jiangxi Revolutionary Base Area is recorded as 1932—1934 landmark in Wanzai County.
 
 ## History
 Former Site of the Hunan Hubei Jiangxi Revolutionary Base Area has 1932—1934 origins in Yichun City.
 
 ## Architecture
-At 28.2067 N, 114.3244 E, Former Site of the Hunan Hubei Jiangxi Revolutionary Base Area shows landmark form.
+Former Site of the Hunan Hubei Jiangxi Revolutionary Base Area shows 1932—1934 landmark form in Wanzai County.
 
 ## Features
 Former Site of the Hunan Hubei Jiangxi Revolutionary Base Area adds a 1932—1934 landmark case to Yichun City.

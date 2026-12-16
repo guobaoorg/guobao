@@ -26,13 +26,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Dingfang Que - Wuming Que represents Stone Carving heritage in Zhongxian County, Chongqing City. Dingfang Que - Wuming Que is part of Stone Carving heritage in Chongqing City. Dingfang Que - Wuming Que joined the national list in 2001 near Chongqing City. Dingfang Que - Wuming Que and Chongqing City heritage groups share Stone Carving links. Dingfang Que - Wuming Que is recorded as Eastern Han building in Zhongxian County.
+Dingfang Que - Wuming Que is a Eastern Han building recorded in Chongqing City. Dingfang Que - Wuming Que is part of Stone Carving heritage in Chongqing City. Dingfang Que - Wuming Que joined the national list in 2001 near Chongqing City. Dingfang Que - Wuming Que and Chongqing City heritage groups share Stone Carving links. Dingfang Que - Wuming Que is recorded as Eastern Han building in Zhongxian County.
 
 ## History
 Dingfang Que - Wuming Que has Eastern Han origins in Chongqing City. Local records place Dingfang Que - Wuming Que within Zhongxian County history. Dingfang Que - Wuming Que grew alongside Chongqing City and Zhongxian County. Dingfang Que - Wuming Que carries Stone Carving heritage in Zhongxian County, Chongqing City. Records for Dingfang Que - Wuming Que place it in Zhongxian County, Chongqing City.
 
 ## Architecture
-At 30.3389 N, 107.9110 E, Dingfang Que - Wuming Que shows building form. Dingfang Que - Wuming Que reflects Eastern Han craft in Chongqing City and Zhongxian County. Details of Dingfang Que - Wuming Que show Stone Carving work in Zhongxian County. Dingfang Que - Wuming Que lies within Chongqing City at 30.3389 N, 107.9110 E.
+Dingfang Que - Wuming Que shows Eastern Han building form in Zhongxian County. Dingfang Que - Wuming Que reflects Eastern Han craft in Chongqing City and Zhongxian County. Details of Dingfang Que - Wuming Que show Stone Carving work in Zhongxian County. Dingfang Que - Wuming Que belongs to the Eastern Han building heritage of Chongqing City.
 
 ## Features
 Dingfang Que - Wuming Que connects Stone Carving practice with Zhongxian County. Dingfang Que - Wuming Que connects Stone Carving heritage with Chongqing City and Zhongxian County. Study of Dingfang Que - Wuming Que links Stone Carving with Zhongxian County history. Dingfang Que - Wuming Que remains a building landmark in Zhongxian County, Chongqing City.

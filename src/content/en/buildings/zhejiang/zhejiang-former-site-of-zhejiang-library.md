@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Zhejiang Library is a 1909—1936 landmark in Shangcheng District, Hangzhou City, Zhejiang Province. Former Site of Zhejiang Library is associated with Dome in Shangcheng District. Former Site of Zhejiang Library joined the national list in 2019 near Hangzhou City. Former Site of Zhejiang Library reflects 1909—1936 building practice in Shangcheng District.
+Former Site of Zhejiang Library represents Dome heritage in Shangcheng District, Hangzhou City. Former Site of Zhejiang Library is associated with Dome in Shangcheng District. Former Site of Zhejiang Library joined the national list in 2019 near Hangzhou City. Former Site of Zhejiang Library reflects 1909—1936 building practice in Shangcheng District.
 
 ## History
 Former Site of Zhejiang Library in Shangcheng District spans the 1909—1936 era. Former Site of Zhejiang Library keeps Dome traditions near Hangzhou City. Former Site of Zhejiang Library carries Dome heritage in Shangcheng District, Hangzhou City.

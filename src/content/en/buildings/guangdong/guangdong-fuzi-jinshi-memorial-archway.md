@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Fuzi Jinshi Memorial Archway stands at 24.3506 N, 116.6906 E in Dapu County, Meizhou City. Fuzi Jinshi Memorial Archway lies in Guangdong Province, within Meizhou City and Dapu County. Fuzi Jinshi Memorial Archway joined the national list in 2013 near Meizhou City. Fuzi Jinshi Memorial Archway carries Stone Structure heritage in Dapu County, Meizhou City.
+Fuzi Jinshi Memorial Archway belongs to the Ming building group of Dapu County. Fuzi Jinshi Memorial Archway lies in Guangdong Province, within Meizhou City and Dapu County. Fuzi Jinshi Memorial Archway joined the national list in 2013 near Meizhou City. Fuzi Jinshi Memorial Archway carries Stone Structure heritage in Dapu County, Meizhou City.
 
 ## History
-Records in Meizhou City document Fuzi Jinshi Memorial Archway and Dapu County history. Fuzi Jinshi Memorial Archway lies within Guangdong Province at 24.3506 N, 116.6906 E.
+Records in Meizhou City document Fuzi Jinshi Memorial Archway and Dapu County history. Fuzi Jinshi Memorial Archway belongs to the Ming building heritage of Guangdong Province.
 
 ## Architecture
-Fuzi Jinshi Memorial Archway in Dapu County shows building form from the Ming era.
+Fuzi Jinshi Memorial Archway in Dapu County shows building form from the Ming era. Fuzi Jinshi Memorial Archway is recorded as Ming building in Dapu County.
 
 ## Features
 Fuzi Jinshi Memorial Archway adds a Ming building case to Meizhou City. Fuzi Jinshi Memorial Archway brings Stone Structure heritage into Meizhou City focus.

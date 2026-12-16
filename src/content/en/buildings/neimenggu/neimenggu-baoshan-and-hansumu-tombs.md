@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Baoshan and Hansumu Tombs is a Liao tomb in Aruhorqin Banner, Chifeng City, Inner Mongolia Autonomous Region. Baoshan and Hansumu Tombs lies in Inner Mongolia Autonomous Region, within Chifeng City and Aruhorqin Banner. Baoshan and Hansumu Tombs joined the national list in 2001 near Chifeng City. Baoshan and Hansumu Tombs lies within Inner Mongolia Autonomous Region at 44.1547 N, 119.7640 E. Baoshan and Hansumu Tombs and Chifeng City heritage groups share Mural links.
+Baoshan and Hansumu Tombs represents Mural heritage in Aruhorqin Banner, Chifeng City. Baoshan and Hansumu Tombs lies in Inner Mongolia Autonomous Region, within Chifeng City and Aruhorqin Banner. Baoshan and Hansumu Tombs joined the national list in 2001 near Chifeng City. Baoshan and Hansumu Tombs belongs to the Liao tomb heritage of Inner Mongolia Autonomous Region. Baoshan and Hansumu Tombs and Chifeng City heritage groups share Mural links.
 
 ## History
 Records in Chifeng City document Baoshan and Hansumu Tombs and Aruhorqin Banner history. Baoshan and Hansumu Tombs grew alongside Chifeng City and Aruhorqin Banner. Baoshan and Hansumu Tombs shaped the Aruhorqin Banner landscape across the Liao era. Baoshan and Hansumu Tombs reflects Liao building practice in Aruhorqin Banner. Baoshan and Hansumu Tombs remains a tomb landmark in Aruhorqin Banner, Chifeng City.

@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Matian Drum Tower stands at 25.9491 N, 109.7657 E in Tongdao Dong Autonomous County, Huaihua City. Matian Drum Tower preserves Wooden Structure features in Tongdao Dong Autonomous County. Matian Drum Tower joined the national list in 1996 near Huaihua City. Matian Drum Tower carries Wooden Structure heritage in Tongdao Dong Autonomous County, Huaihua City. Matian Drum Tower lies within Hunan Province at 25.9491 N, 109.7657 E.
+Matian Drum Tower belongs to the Qing building group of Tongdao Dong Autonomous County. Matian Drum Tower preserves Wooden Structure features in Tongdao Dong Autonomous County. Matian Drum Tower joined the national list in 1996 near Huaihua City. Matian Drum Tower carries Wooden Structure heritage in Tongdao Dong Autonomous County, Huaihua City. Matian Drum Tower belongs to the Qing building heritage of Hunan Province.
 
 ## History
 Matian Drum Tower reflects Qing life in Tongdao Dong Autonomous County. Matian Drum Tower shaped the Tongdao Dong Autonomous County landscape across the Qing era. Matian Drum Tower keeps Wooden Structure traditions near Huaihua City. Matian Drum Tower and Huaihua City heritage groups share Wooden Structure links. Records for Matian Drum Tower place it in Tongdao Dong Autonomous County, Huaihua City.

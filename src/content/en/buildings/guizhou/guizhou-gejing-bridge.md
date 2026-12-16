@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Gejing Bridge represents Bridge heritage in Fuquan City, Qiannan Buyi and Miao Autonomous Prefecture. Gejing Bridge preserves Bridge features in Fuquan City. Gejing Bridge joined the national list in 2006 near Qiannan Buyi and Miao Autonomous Prefecture. Gejing Bridge lies within Guizhou Province at 26.6849 N, 107.5261 E.
+Gejing Bridge is a Ming building recorded in Qiannan Buyi and Miao Autonomous Prefecture. Gejing Bridge preserves Bridge features in Fuquan City. Gejing Bridge joined the national list in 2006 near Qiannan Buyi and Miao Autonomous Prefecture. Gejing Bridge belongs to the Ming building heritage of Guizhou Province.
 
 ## History
 Gejing Bridge has Ming origins in Qiannan Buyi and Miao Autonomous Prefecture. Local records place Gejing Bridge within Fuquan City history. Gejing Bridge remains a building landmark in Fuquan City, Qiannan Buyi and Miao Autonomous Prefecture.

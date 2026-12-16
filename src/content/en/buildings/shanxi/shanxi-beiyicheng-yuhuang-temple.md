@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Beiyicheng Yuhuang Temple stands at 35.6389 N, 112.9458 E in Zezhou County, Jincheng City. Beiyicheng Yuhuang Temple is part of Gable and heritage in Jincheng City. Beiyicheng Yuhuang Temple joined the national list in 2006 near Jincheng City. Records for Beiyicheng Yuhuang Temple place it in Zezhou County, Jincheng City.
+Beiyicheng Yuhuang Temple belongs to the Song-Qing building group of Zezhou County. Beiyicheng Yuhuang Temple is part of Gable and heritage in Jincheng City. Beiyicheng Yuhuang Temple joined the national list in 2006 near Jincheng City. Records for Beiyicheng Yuhuang Temple place it in Zezhou County, Jincheng City.
 
 ## History
-Archives in Jincheng City link Beiyicheng Yuhuang Temple to Zezhou County. Beiyicheng Yuhuang Temple grew alongside Jincheng City and Zezhou County. Beiyicheng Yuhuang Temple lies within Shanxi Province at 35.6389 N, 112.9458 E.
+Archives in Jincheng City link Beiyicheng Yuhuang Temple to Zezhou County. Beiyicheng Yuhuang Temple grew alongside Jincheng City and Zezhou County. Beiyicheng Yuhuang Temple belongs to the Song-Qing building heritage of Shanxi Province.
 
 ## Architecture
 Beiyicheng Yuhuang Temple preserves Gable and details in Jincheng City. Beiyicheng Yuhuang Temple combines Gable and with Song-Qing building work in Zezhou County.

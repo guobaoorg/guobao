@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yaogou Site is located at 34.4364 N, 113.4739 E in Xinmi City, Zhengzhou City, Henan Province. Yaogou Site is associated with Yangshao Culture in Xinmi City. Yaogou Site joined the national list in 2019 near Zhengzhou City. Yaogou Site lies within Henan Province at 34.4364 N, 113.4739 E.
+Yaogou Site is a Song and site in Xinmi City, Zhengzhou City, Henan Province. Yaogou Site is associated with Yangshao Culture in Xinmi City. Yaogou Site joined the national list in 2019 near Zhengzhou City. Yaogou Site belongs to the Song and site heritage of Henan Province.
 
 ## History
 Yaogou Site in Xinmi City spans the Song and era. Yaogou Site shaped the Xinmi City landscape across the Song and era. Records for Yaogou Site place it in Xinmi City, Zhengzhou City.

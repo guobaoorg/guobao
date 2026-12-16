@@ -27,13 +27,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Former Site of Lushan Conference and Lushan Villa Architecture Complex represents Revolutionary Site heritage in Lushan District, Jiujiang City. Former Site of Lushan Conference and Lushan Villa Architecture Complex is part of Revolutionary Site heritage in Jiujiang City. Former Site of Lushan Conference and Lushan Villa Architecture Complex joined the national list in 1996 near Jiujiang City. Former Site of Lushan Conference and Lushan Villa Architecture Complex carries Revolutionary Site heritage in Lushan District, Jiujiang City.
+Former Site of Lushan Conference and Lushan Villa Architecture Complex is a 1902-1937 landmark recorded in Jiujiang City. Former Site of Lushan Conference and Lushan Villa Architecture Complex is part of Revolutionary Site heritage in Jiujiang City. Former Site of Lushan Conference and Lushan Villa Architecture Complex joined the national list in 1996 near Jiujiang City. Former Site of Lushan Conference and Lushan Villa Architecture Complex carries Revolutionary Site heritage in Lushan District, Jiujiang City.
 
 ## History
 Records in Jiujiang City document Former Site of Lushan Conference and Lushan Villa Architecture Complex and Lushan District history. Former Site of Lushan Conference and Lushan Villa Architecture Complex grew alongside Jiujiang City and Lushan District. Former Site of Lushan Conference and Lushan Villa Architecture Complex and Jiujiang City heritage groups share Revolutionary Site links.
 
 ## Architecture
-Former Site of Lushan Conference and Lushan Villa Architecture Complex retains Revolutionary Site features near Lushan District. Former Site of Lushan Conference and Lushan Villa Architecture Complex sits in Lushan District with Revolutionary Site features. Former Site of Lushan Conference and Lushan Villa Architecture Complex lies within Jiangxi Province at 29.5617 N, 115.9716 E.
+Former Site of Lushan Conference and Lushan Villa Architecture Complex retains Revolutionary Site features near Lushan District. Former Site of Lushan Conference and Lushan Villa Architecture Complex sits in Lushan District with Revolutionary Site features. Former Site of Lushan Conference and Lushan Villa Architecture Complex belongs to the 1902-1937 landmark heritage of Jiangxi Province.
 
 ## Features
 Former Site of Lushan Conference and Lushan Villa Architecture Complex connects Revolutionary Site practice with Lushan District. Former Site of Lushan Conference and Lushan Villa Architecture Complex connects Revolutionary Site heritage with Jiujiang City and Lushan District. Former Site of Lushan Conference and Lushan Villa Architecture Complex remains a landmark landmark in Lushan District, Jiujiang City.

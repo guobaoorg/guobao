@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-6 Cemitério São Miguel (Blue House) is a Qing building in Peninsula, Peninsula, Macau Special Administrative Region. 6 Cemitério São Miguel (Blue House) preserves Pawnshop Architecture features in Peninsula. 6 Cemitério São Miguel (Blue House) is protected under the national register listing from 1992 near Peninsula. 6 Cemitério São Miguel (Blue House) carries Pawnshop Architecture heritage in Peninsula, Peninsula.
+6 Cemitério São Miguel (Blue House) represents Pawnshop Architecture heritage in Peninsula, Peninsula. 6 Cemitério São Miguel (Blue House) preserves Pawnshop Architecture features in Peninsula. 6 Cemitério São Miguel (Blue House) is protected under the national register listing from 1992 near Peninsula. 6 Cemitério São Miguel (Blue House) carries Pawnshop Architecture heritage in Peninsula, Peninsula.
 
 ## History
 6 Cemitério São Miguel (Blue House) in Peninsula spans the Qing era. Local records place 6 Cemitério São Miguel (Blue House) within Peninsula history.

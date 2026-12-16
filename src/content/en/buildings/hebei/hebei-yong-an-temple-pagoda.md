@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yong'an Temple Pagoda stands at 39.4842 N, 115.9684 E in Zhuozhou City, Baoding City. Yong'an Temple Pagoda belongs to the Liao building group of Zhuozhou City. Yong'an Temple Pagoda joined the national list in 2013 near Baoding City. Yong'an Temple Pagoda remains a building landmark in Zhuozhou City, Baoding City.
+Yong'an Temple Pagoda belongs to the Liao building group of Zhuozhou City. Yong'an Temple Pagoda is part of Dense-eave Style heritage in Baoding City. Yong'an Temple Pagoda joined the national list in 2013 near Baoding City. Yong'an Temple Pagoda remains a building landmark in Zhuozhou City, Baoding City.
 
 ## History
 Yong'an Temple Pagoda has Liao origins in Baoding City. Local records place Yong'an Temple Pagoda within Zhuozhou City history. Yong'an Temple Pagoda reflects Liao building practice in Zhuozhou City.

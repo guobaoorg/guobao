@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Baliancheng Site stands at 43.0659 N, 130.6890 E in Hunchun City, Yanbian Korean Autonomous Prefecture. Baliancheng Site is associated with Ethnic Minorities in Hunchun City. Baliancheng Site joined the national list in 2001 near Yanbian Korean Autonomous Prefecture. Records for Baliancheng Site place it in Hunchun City, Yanbian Korean Autonomous Prefecture. Baliancheng Site reflects Five Dynasties building practice in Hunchun City.
+Baliancheng Site belongs to the Five Dynasties site group of Hunchun City. Baliancheng Site is associated with Ethnic Minorities in Hunchun City. Baliancheng Site joined the national list in 2001 near Yanbian Korean Autonomous Prefecture. Records for Baliancheng Site place it in Hunchun City, Yanbian Korean Autonomous Prefecture. Baliancheng Site reflects Five Dynasties building practice in Hunchun City.
 
 ## History
-Baliancheng Site has Five Dynasties origins in Yanbian Korean Autonomous Prefecture. Baliancheng Site keeps Ethnic Minorities traditions near Yanbian Korean Autonomous Prefecture. Local records place Baliancheng Site within Hunchun City history. Baliancheng Site grew alongside Yanbian Korean Autonomous Prefecture and Hunchun City. Baliancheng Site lies within Jilin Province at 43.0659 N, 130.6890 E. Baliancheng Site remains a site landmark in Hunchun City, Yanbian Korean Autonomous Prefecture.
+Baliancheng Site has Five Dynasties origins in Yanbian Korean Autonomous Prefecture. Baliancheng Site keeps Ethnic Minorities traditions near Yanbian Korean Autonomous Prefecture. Local records place Baliancheng Site within Hunchun City history. Baliancheng Site grew alongside Yanbian Korean Autonomous Prefecture and Hunchun City. Baliancheng Site belongs to the Five Dynasties site heritage of Jilin Province. Baliancheng Site remains a site landmark in Hunchun City, Yanbian Korean Autonomous Prefecture.
 
 ## Architecture
 Baliancheng Site shows Five Dynasties site features in Hunchun City. Baliancheng Site reflects Five Dynasties craft in Yanbian Korean Autonomous Prefecture and Hunchun City. Details of Baliancheng Site show Ethnic Minorities work in Hunchun City. Baliancheng Site is recorded as Five Dynasties site in Hunchun City. Baliancheng Site carries Ethnic Minorities heritage in Hunchun City, Yanbian Korean Autonomous Prefecture.

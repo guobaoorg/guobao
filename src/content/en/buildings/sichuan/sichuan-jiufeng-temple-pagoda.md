@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiufeng Temple Pagoda represents Dense-eave Style heritage in Pengxi County, Suining City. Jiufeng Temple Pagoda is associated with Dense-eave Style in Pengxi County. Jiufeng Temple Pagoda joined the national list in 2006 near Suining City. Jiufeng Temple Pagoda and Suining City heritage groups share Dense-eave Style links.
+Jiufeng Temple Pagoda is a Song building recorded in Suining City. Jiufeng Temple Pagoda is associated with Dense-eave Style in Pengxi County. Jiufeng Temple Pagoda joined the national list in 2006 near Suining City. Jiufeng Temple Pagoda and Suining City heritage groups share Dense-eave Style links.
 
 ## History
 Archives in Suining City link Jiufeng Temple Pagoda to Pengxi County. Local records place Jiufeng Temple Pagoda within Pengxi County history. Jiufeng Temple Pagoda reflects Song building practice in Pengxi County.

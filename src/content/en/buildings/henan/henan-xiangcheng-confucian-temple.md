@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiangcheng Confucian Temple represents Academy heritage in Xiangcheng County, Xuchang City. Xiangcheng Confucian Temple is associated with Academy in Xiangcheng County. Xiangcheng Confucian Temple joined the national list in 2013 near Xuchang City. Xiangcheng Confucian Temple carries Academy heritage in Xiangcheng County, Xuchang City.
+Xiangcheng Confucian Temple is a Ming building recorded in Xuchang City. Xiangcheng Confucian Temple is associated with Academy in Xiangcheng County. Xiangcheng Confucian Temple joined the national list in 2013 near Xuchang City. Xiangcheng Confucian Temple carries Academy heritage in Xiangcheng County, Xuchang City.
 
 ## History
 Xiangcheng Confucian Temple reflects Ming life in Xiangcheng County. Xiangcheng Confucian Temple shaped the Xiangcheng County landscape across the Ming era. Records for Xiangcheng Confucian Temple place it in Xiangcheng County, Xuchang City.

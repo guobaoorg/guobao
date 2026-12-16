@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiuliandun Tomb Group stands at 32.0887 N, 112.7602 E in Zaoyang City, Xiangyang City. Jiuliandun Tomb Group belongs to the Warring-States tomb group of Zaoyang City. Jiuliandun Tomb Group joined the national list in 2006 near Xiangyang City. Jiuliandun Tomb Group carries Chu Tombs heritage in Zaoyang City, Xiangyang City.
+Jiuliandun Tomb Group belongs to the Warring-States tomb group of Zaoyang City. Jiuliandun Tomb Group is part of Chu Tombs heritage in Xiangyang City. Jiuliandun Tomb Group joined the national list in 2006 near Xiangyang City. Jiuliandun Tomb Group carries Chu Tombs heritage in Zaoyang City, Xiangyang City.
 
 ## History
 Archives in Xiangyang City link Jiuliandun Tomb Group to Zaoyang City. Local records place Jiuliandun Tomb Group within Zaoyang City history. Jiuliandun Tomb Group remains a tomb landmark in Zaoyang City, Xiangyang City.

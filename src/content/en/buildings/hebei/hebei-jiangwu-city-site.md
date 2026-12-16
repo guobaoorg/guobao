@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiangwu City Site stands at 36.2806 N, 114.3411 E in Cixian County, Handan City. Jiangwu City Site lies in Hebei Province, within Handan City and Cixian County. Jiangwu City Site joined the national list in 2006 near Handan City. Jiangwu City Site carries Rammed Earth heritage in Cixian County, Handan City.
+Jiangwu City Site belongs to the Warring-States site group of Cixian County. Jiangwu City Site lies in Hebei Province, within Handan City and Cixian County. Jiangwu City Site joined the national list in 2006 near Handan City. Jiangwu City Site carries Rammed Earth heritage in Cixian County, Handan City.
 
 ## History
 Records in Handan City document Jiangwu City Site and Cixian County history. Jiangwu City Site grew alongside Handan City and Cixian County. Records for Jiangwu City Site place it in Cixian County, Handan City.
 
 ## Architecture
-At 36.2806 N, 114.3411 E, Jiangwu City Site shows site form. Jiangwu City Site combines Rammed Earth with Warring-States site work in Cixian County.
+Jiangwu City Site shows Warring-States site form in Cixian County. Jiangwu City Site combines Rammed Earth with Warring-States site work in Cixian County.
 
 ## Features
 Jiangwu City Site connects Rammed Earth practice with Cixian County. Protecting Jiangwu City Site shapes Cixian County and Handan City.

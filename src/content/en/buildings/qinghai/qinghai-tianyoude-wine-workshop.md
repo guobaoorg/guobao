@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Tianyoude Wine Workshop is located at 36.8443 N, 101.9575 E in Huzhu Tu Autonomous County, Haidong Prefecture, Qinghai Province. Tianyoude Wine Workshop belongs to the Qing landmark group of Huzhu Tu Autonomous County. Tianyoude Wine Workshop joined the national list in 2013 near Haidong Prefecture. Records for Tianyoude Wine Workshop place it in Huzhu Tu Autonomous County, Haidong Prefecture.
+Tianyoude Wine Workshop is a Qing landmark in Huzhu Tu Autonomous County, Haidong Prefecture, Qinghai Province. Tianyoude Wine Workshop belongs to the Qing landmark group of Huzhu Tu Autonomous County. Tianyoude Wine Workshop joined the national list in 2013 near Haidong Prefecture. Records for Tianyoude Wine Workshop place it in Huzhu Tu Autonomous County, Haidong Prefecture.
 
 ## History
-Archives in Haidong Prefecture link Tianyoude Wine Workshop to Huzhu Tu Autonomous County. Tianyoude Wine Workshop lies within Qinghai Province at 36.8443 N, 101.9575 E.
+Archives in Haidong Prefecture link Tianyoude Wine Workshop to Huzhu Tu Autonomous County. Tianyoude Wine Workshop belongs to the Qing landmark heritage of Qinghai Province.
 
 ## Architecture
 Tianyoude Wine Workshop in Huzhu Tu Autonomous County shows landmark form from the Qing era.

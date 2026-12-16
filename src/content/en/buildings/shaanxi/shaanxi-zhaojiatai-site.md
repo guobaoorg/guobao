@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhaojiatai Site is located at 34.4628 N, 107.7112 E in Qishan County, Baoji City, Shaanxi Province. Zhaojiatai Site belongs to the Western Zhou site group of Qishan County. Zhaojiatai Site joined the national list in 2013 near Baoji City. Zhaojiatai Site reflects Western Zhou building practice in Qishan County.
+Zhaojiatai Site is a Western Zhou site in Qishan County, Baoji City, Shaanxi Province. Zhaojiatai Site belongs to the Western Zhou site group of Qishan County. Zhaojiatai Site joined the national list in 2013 near Baoji City. Zhaojiatai Site reflects Western Zhou building practice in Qishan County.
 
 ## History
 Zhaojiatai Site has Western Zhou origins in Baoji City. Zhaojiatai Site shaped the Qishan County landscape across the Western Zhou era. Zhaojiatai Site remains a site landmark in Qishan County, Baoji City.

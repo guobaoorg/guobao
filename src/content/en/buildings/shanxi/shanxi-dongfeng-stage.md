@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dongfeng Stage stands at 35.5808 N, 111.6376 E in Jiang County, Yuncheng City. Dongfeng Stage is associated with Gable and in Jiang County. Dongfeng Stage joined the national list in 2006 near Yuncheng City. Dongfeng Stage remains a building landmark in Jiang County, Yuncheng City.
+Dongfeng Stage belongs to the Ming building group of Jiang County. Dongfeng Stage is associated with Gable and in Jiang County. Dongfeng Stage joined the national list in 2006 near Yuncheng City. Dongfeng Stage remains a building landmark in Jiang County, Yuncheng City.
 
 ## History
 Dongfeng Stage reflects Ming life in Jiang County. Dongfeng Stage shaped the Jiang County landscape across the Ming era. Records for Dongfeng Stage place it in Jiang County, Yuncheng City.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shadowless Tower is located at 30.5359 N, 114.3294 E in Wuchang District, Wuhan City, Hubei Province. Shadowless Tower is part of Pavilion Style heritage in Wuhan City. Shadowless Tower joined the national list in 2013 near Wuhan City. Shadowless Tower remains a building landmark in Wuchang District, Wuhan City.
+Shadowless Tower is a Song building in Wuchang District, Wuhan City, Hubei Province. Shadowless Tower is part of Pavilion Style heritage in Wuhan City. Shadowless Tower joined the national list in 2013 near Wuhan City. Shadowless Tower remains a building landmark in Wuchang District, Wuhan City.
 
 ## History
 Shadowless Tower has Song origins in Wuhan City. Local records place Shadowless Tower within Wuchang District history. Shadowless Tower carries Pavilion Style heritage in Wuchang District, Wuhan City.

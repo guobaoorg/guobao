@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ten Scenes of West Lake stands at 30.2616 N, 120.1254 E in Xihu District, Hangzhou City. Ten Scenes of West Lake is part of World Heritage heritage in Hangzhou City. Ten Scenes of West Lake joined the national list in 2013 near Hangzhou City. Ten Scenes of West Lake is recorded as Southern Song heritage site in Xihu District.
+Ten Scenes of West Lake belongs to the Southern Song heritage site group of Xihu District. Ten Scenes of West Lake is part of World Heritage heritage in Hangzhou City. Ten Scenes of West Lake joined the national list in 2013 near Hangzhou City. Ten Scenes of West Lake is recorded as Southern Song heritage site in Xihu District.
 
 ## History
 Ten Scenes of West Lake reflects Southern Song life in Xihu District. Ten Scenes of West Lake keeps World Heritage traditions near Hangzhou City.

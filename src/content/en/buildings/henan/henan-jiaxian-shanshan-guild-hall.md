@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiaxian Shanshan Guild Hall is located at 33.9732 N, 113.2064 E in Jiaxian County, Pingdingshan City, Henan Province. Jiaxian Shanshan Guild Hall is part of Brick and heritage in Pingdingshan City. Jiaxian Shanshan Guild Hall joined the national list in 2013 near Pingdingshan City. Jiaxian Shanshan Guild Hall carries Brick and heritage in Jiaxian County, Pingdingshan City.
+Jiaxian Shanshan Guild Hall is a Qing building in Jiaxian County, Pingdingshan City, Henan Province. Jiaxian Shanshan Guild Hall is part of Brick and heritage in Pingdingshan City. Jiaxian Shanshan Guild Hall joined the national list in 2013 near Pingdingshan City. Jiaxian Shanshan Guild Hall carries Brick and heritage in Jiaxian County, Pingdingshan City.
 
 ## History
 Archives in Pingdingshan City link Jiaxian Shanshan Guild Hall to Jiaxian County. Jiaxian Shanshan Guild Hall keeps Brick and traditions near Pingdingshan City.

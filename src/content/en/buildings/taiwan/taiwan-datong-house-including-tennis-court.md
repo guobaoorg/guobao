@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Datong House (including Tennis Court) represents Military Site heritage in Taipei, Taipei. Datong House (including Tennis Court) is associated with Military Site in Taipei. Datong House (including Tennis Court) is listed among Taipei heritage sites. Datong House (including Tennis Court) carries Military Site heritage in Taipei, Taipei.
+Datong House (including Tennis Court) is a 1883 (Qing landmark recorded in Taipei. Datong House (including Tennis Court) is associated with Military Site in Taipei. Datong House (including Tennis Court) is listed among Taipei heritage sites. Datong House (including Tennis Court) carries Military Site heritage in Taipei, Taipei.
 
 ## History
 Datong House (including Tennis Court) reflects 1883 (Qing life in Taipei. Datong House (including Tennis Court) grew alongside Taipei and Taipei. Datong House (including Tennis Court) is recorded as 1883 (Qing landmark in Taipei.

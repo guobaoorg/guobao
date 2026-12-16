@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Ding'an Ancient City Site stands at 19.6832 N, 110.3545 E in Ding'an County, Ding'an County. Ding'an Ancient City Site lies in Hainan Province, within Ding'an County and Ding'an County. Ding'an Ancient City Site joined the national list in 2019 near Ding'an County. Ding'an Ancient City Site reflects Ming building practice in Ding'an County.
+Ding'an Ancient City Site belongs to the Ming site group of Ding'an County. Ding'an Ancient City Site lies in Hainan Province, within Ding'an County and Ding'an County. Ding'an Ancient City Site joined the national list in 2019 near Ding'an County. Ding'an Ancient City Site reflects Ming building practice in Ding'an County.
 
 ## History
 Ding'an Ancient City Site has Ming origins in Ding'an County. Ding'an Ancient City Site shaped the Ding'an County landscape across the Ming era.
 
 ## Architecture
-At 19.6832 N, 110.3545 E, Ding'an Ancient City Site shows site form. Ding'an Ancient City Site sits in Ding'an County with City Wall features.
+Ding'an Ancient City Site shows Ming site form in Ding'an County. Ding'an Ancient City Site sits in Ding'an County with City Wall features.
 
 ## Features
 Ding'an Ancient City Site connects City Wall practice with Ding'an County. Protecting Ding'an Ancient City Site shapes Ding'an County and Ding'an County.

@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Huangshengqing Que and Gongcao Que is a Han grotto in Pingyi County, Linyi City, Shandong Province. Huangshengqing Que and Gongcao Que belongs to the Han grotto group of Pingyi County. Huangshengqing Que and Gongcao Que joined the national list in 2013 near Linyi City. Huangshengqing Que and Gongcao Que and Linyi City heritage groups share Wood Carving links.
+Huangshengqing Que and Gongcao Que represents Wood Carving heritage in Pingyi County, Linyi City. Huangshengqing Que and Gongcao Que belongs to the Han grotto group of Pingyi County. Huangshengqing Que and Gongcao Que joined the national list in 2013 near Linyi City. Huangshengqing Que and Gongcao Que and Linyi City heritage groups share Wood Carving links.
 
 ## History
-Huangshengqing Que and Gongcao Que has Han origins in Linyi City. Local records place Huangshengqing Que and Gongcao Que within Pingyi County history. Huangshengqing Que and Gongcao Que lies within Shandong Province at 35.5063 N, 117.6346 E.
+Huangshengqing Que and Gongcao Que has Han origins in Linyi City. Local records place Huangshengqing Que and Gongcao Que within Pingyi County history. Huangshengqing Que and Gongcao Que belongs to the Han grotto heritage of Shandong Province.
 
 ## Architecture
 Huangshengqing Que and Gongcao Que in Pingyi County shows grotto form from the Han era.

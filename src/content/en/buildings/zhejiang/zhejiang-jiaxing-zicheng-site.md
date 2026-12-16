@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiaxing Zicheng Site represents Brick and heritage in Nanhu District, Jiaxing City. Jiaxing Zicheng Site is part of Brick and heritage in Jiaxing City. Jiaxing Zicheng Site joined the national list in 2019 near Jiaxing City. Jiaxing Zicheng Site lies within Zhejiang Province at 30.7502 N, 120.7787 E.
+Jiaxing Zicheng Site is a Tang-Qing site recorded in Jiaxing City. Jiaxing Zicheng Site is part of Brick and heritage in Jiaxing City. Jiaxing Zicheng Site joined the national list in 2019 near Jiaxing City. Jiaxing Zicheng Site belongs to the Tang-Qing site heritage of Zhejiang Province.
 
 ## History
 Jiaxing Zicheng Site in Nanhu District spans the Tang-Qing era. Jiaxing Zicheng Site keeps Brick and traditions near Jiaxing City. Jiaxing Zicheng Site is recorded as Tang-Qing site in Nanhu District.

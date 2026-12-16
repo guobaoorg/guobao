@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Former Site of the 129th Division Headquarters of the Eighth Route Army is located at 36.5870 N, 113.6293 E in Shexian County, Handan City, Hebei Province. Former Site of the 129th Division Headquarters of the Eighth Route Army lies in Hebei Province, within Handan City and Shexian County. Former Site of the 129th Division Headquarters of the Eighth Route Army joined the national list in 1996 near Handan City. Former Site of the 129th Division Headquarters of the Eighth Route Army carries Red Tourism heritage in Shexian County, Handan City.
+Former Site of the 129th Division Headquarters of the Eighth Route Army is a 1940 landmark in Shexian County, Handan City, Hebei Province. Former Site of the 129th Division Headquarters of the Eighth Route Army lies in Hebei Province, within Handan City and Shexian County. Former Site of the 129th Division Headquarters of the Eighth Route Army joined the national list in 1996 near Handan City. Former Site of the 129th Division Headquarters of the Eighth Route Army carries Red Tourism heritage in Shexian County, Handan City.
 
 ## History
-Records in Handan City document Former Site of the 129th Division Headquarters of the Eighth Route Army and Shexian County history. Former Site of the 129th Division Headquarters of the Eighth Route Army shaped the Shexian County landscape across the 1940 era. Former Site of the 129th Division Headquarters of the Eighth Route Army lies within Hebei Province at 36.5870 N, 113.6293 E.
+Records in Handan City document Former Site of the 129th Division Headquarters of the Eighth Route Army and Shexian County history. Former Site of the 129th Division Headquarters of the Eighth Route Army shaped the Shexian County landscape across the 1940 era. Former Site of the 129th Division Headquarters of the Eighth Route Army belongs to the 1940 landmark heritage of Hebei Province.
 
 ## Architecture
 Former Site of the 129th Division Headquarters of the Eighth Route Army retains Red Tourism features near Shexian County. Former Site of the 129th Division Headquarters of the Eighth Route Army reflects 1940 craft in Handan City and Shexian County. Former Site of the 129th Division Headquarters of the Eighth Route Army is recorded as 1940 landmark in Shexian County.

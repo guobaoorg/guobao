@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Beima Yuhuang Temple represents Imperial Architecture heritage in Lingchuan County, Jincheng City. Beima Yuhuang Temple preserves Imperial Architecture features in Lingchuan County. Beima Yuhuang Temple joined the national list in 2013 near Jincheng City. Beima Yuhuang Temple lies within Shanxi Province at 35.7758 N, 113.2742 E.
+Beima Yuhuang Temple is a Jin and building recorded in Jincheng City. Beima Yuhuang Temple preserves Imperial Architecture features in Lingchuan County. Beima Yuhuang Temple joined the national list in 2013 near Jincheng City. Beima Yuhuang Temple belongs to the Jin and building heritage of Shanxi Province.
 
 ## History
 Beima Yuhuang Temple reflects Jin and life in Lingchuan County. Local records place Beima Yuhuang Temple within Lingchuan County history. Records for Beima Yuhuang Temple place it in Lingchuan County, Jincheng City.

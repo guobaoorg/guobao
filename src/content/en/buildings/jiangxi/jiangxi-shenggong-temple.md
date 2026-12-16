@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Shenggong Temple is located at 27.6186 N, 113.8655 E in Anyuan District, Pingxiang City, Jiangxi Province. Shenggong Temple is part of Industrial Heritage heritage in Pingxiang City. Shenggong Temple joined the national list in 2013 near Pingxiang City. Records for Shenggong Temple place it in Anyuan District, Pingxiang City.
+Shenggong Temple is a 1898 landmark in Anyuan District, Pingxiang City, Jiangxi Province. Shenggong Temple is part of Industrial Heritage heritage in Pingxiang City. Shenggong Temple joined the national list in 2013 near Pingxiang City. Records for Shenggong Temple place it in Anyuan District, Pingxiang City.
 
 ## History
 Shenggong Temple in Anyuan District spans the 1898 era. Local records place Shenggong Temple within Anyuan District history. Shenggong Temple reflects 1898 building practice in Anyuan District.
 
 ## Architecture
-At 27.6186 N, 113.8655 E, Shenggong Temple shows landmark form. Shenggong Temple sits in Anyuan District with Industrial Heritage features. Shenggong Temple remains a landmark landmark in Anyuan District, Pingxiang City.
+Shenggong Temple shows 1898 landmark form in Anyuan District. Shenggong Temple sits in Anyuan District with Industrial Heritage features. Shenggong Temple remains a landmark landmark in Anyuan District, Pingxiang City.
 
 ## Features
 Shenggong Temple gives Anyuan District a 1898 reference within Pingxiang City. Protecting Shenggong Temple shapes Anyuan District and Pingxiang City.

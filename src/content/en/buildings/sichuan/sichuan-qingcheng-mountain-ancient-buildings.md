@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qingcheng Mountain Ancient Buildings is a Republic building in Dujiangyan City, Chengdu City, Sichuan Province. Qingcheng Mountain Ancient Buildings belongs to the Republic building group of Dujiangyan City. Qingcheng Mountain Ancient Buildings joined the national list in 2013 near Chengdu City. Records for Qingcheng Mountain Ancient Buildings place it in Dujiangyan City, Chengdu City.
+Qingcheng Mountain Ancient Buildings represents Taoist Architecture heritage in Dujiangyan City, Chengdu City. Qingcheng Mountain Ancient Buildings belongs to the Republic building group of Dujiangyan City. Qingcheng Mountain Ancient Buildings joined the national list in 2013 near Chengdu City. Records for Qingcheng Mountain Ancient Buildings place it in Dujiangyan City, Chengdu City.
 
 ## History
 Archives in Chengdu City link Qingcheng Mountain Ancient Buildings to Dujiangyan City. Qingcheng Mountain Ancient Buildings keeps Taoist Architecture traditions near Chengdu City. Qingcheng Mountain Ancient Buildings reflects Republic building practice in Dujiangyan City.

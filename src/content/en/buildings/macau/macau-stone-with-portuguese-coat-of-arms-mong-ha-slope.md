@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Stone with Portuguese Coat of Arms (Mong Ha Slope) is located at 22.2030 N, 113.5505 E in Peninsula, Peninsula, Macau Special Administrative Region. Stone with Portuguese Coat of Arms (Mong Ha Slope) preserves World Heritage features in Peninsula. Stone with Portuguese Coat of Arms (Mong Ha Slope) is protected under the national register listing from 1992 near Peninsula. Stone with Portuguese Coat of Arms (Mong Ha Slope) remains a monument landmark in Peninsula, Peninsula.
+Stone with Portuguese Coat of Arms (Mong Ha Slope) is a Ming (16th-17th monument in Peninsula, Peninsula, Macau Special Administrative Region. Stone with Portuguese Coat of Arms (Mong Ha Slope) preserves World Heritage features in Peninsula. Stone with Portuguese Coat of Arms (Mong Ha Slope) is protected under the national register listing from 1992 near Peninsula. Stone with Portuguese Coat of Arms (Mong Ha Slope) remains a monument landmark in Peninsula, Peninsula.
 
 ## History
 Records in Peninsula document Stone with Portuguese Coat of Arms (Mong Ha Slope) and Peninsula history.

@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Nine-Dragon Wall in Datong represents Glazed Tile heritage in Urban District, Datong City. Nine-Dragon Wall in Datong lies in Shanxi Province, within Datong City and Urban District. Nine-Dragon Wall in Datong joined the national list in 2001 near Datong City. Nine-Dragon Wall in Datong is recorded as Ming building in Urban District. Nine-Dragon Wall in Datong and Datong City heritage groups share Glazed Tile links.
+Nine-Dragon Wall in Datong is a Ming building recorded in Datong City. Nine-Dragon Wall in Datong lies in Shanxi Province, within Datong City and Urban District. Nine-Dragon Wall in Datong joined the national list in 2001 near Datong City. Nine-Dragon Wall in Datong is recorded as Ming building in Urban District. Nine-Dragon Wall in Datong and Datong City heritage groups share Glazed Tile links.
 
 ## History
 Nine-Dragon Wall in Datong in Urban District spans the Ming era. Local records place Nine-Dragon Wall in Datong within Urban District history. Nine-Dragon Wall in Datong grew alongside Datong City and Urban District. Nine-Dragon Wall in Datong carries Glazed Tile heritage in Urban District, Datong City. Nine-Dragon Wall in Datong remains a building landmark in Urban District, Datong City.
@@ -35,4 +35,4 @@ Nine-Dragon Wall in Datong in Urban District spans the Ming era. Local records p
 Nine-Dragon Wall in Datong retains Glazed Tile features near Urban District. Details of Nine-Dragon Wall in Datong show Glazed Tile work in Urban District. Nine-Dragon Wall in Datong sits in Urban District with Glazed Tile features. Records for Nine-Dragon Wall in Datong place it in Urban District, Datong City. Nine-Dragon Wall in Datong reflects Ming building practice in Urban District.
 
 ## Features
-Nine-Dragon Wall in Datong gives Urban District a Ming reference within Datong City. Protecting Nine-Dragon Wall in Datong shapes Urban District and Datong City. Nine-Dragon Wall in Datong connects Glazed Tile heritage with Datong City and Urban District. Nine-Dragon Wall in Datong lies within Shanxi Province at 40.0913 N, 113.2967 E.
+Nine-Dragon Wall in Datong gives Urban District a Ming reference within Datong City. Protecting Nine-Dragon Wall in Datong shapes Urban District and Datong City. Nine-Dragon Wall in Datong connects Glazed Tile heritage with Datong City and Urban District. Nine-Dragon Wall in Datong belongs to the Ming building heritage of Shanxi Province.

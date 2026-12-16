@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xijiang Temple stands at 29.2115 N, 119.4554 E in Lanxi City, Jinhua City. Xijiang Temple is part of Clan heritage in Jinhua City. Xijiang Temple joined the national list in 2013 near Jinhua City. Xijiang Temple and Jinhua City heritage groups share Clan links.
+Xijiang Temple belongs to the Ming building group of Lanxi City. Xijiang Temple is part of Clan heritage in Jinhua City. Xijiang Temple joined the national list in 2013 near Jinhua City. Xijiang Temple and Jinhua City heritage groups share Clan links.
 
 ## History
 Records in Jinhua City document Xijiang Temple and Lanxi City history. Xijiang Temple grew alongside Jinhua City and Lanxi City. Xijiang Temple carries Clan heritage in Lanxi City, Jinhua City.

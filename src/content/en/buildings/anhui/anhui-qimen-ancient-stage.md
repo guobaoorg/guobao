@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qimen Ancient Stage stands at 29.8701 N, 117.5890 E in Qimen County, Huangshan City. Qimen Ancient Stage preserves Wood Carving features in Qimen County. Qimen Ancient Stage joined the national list in 2006 near Huangshan City. Qimen Ancient Stage remains a building landmark in Qimen County, Huangshan City.
+Qimen Ancient Stage belongs to the Ming-Qing building group of Qimen County. Qimen Ancient Stage preserves Wood Carving features in Qimen County. Qimen Ancient Stage joined the national list in 2006 near Huangshan City. Qimen Ancient Stage remains a building landmark in Qimen County, Huangshan City.
 
 ## History
 Records in Huangshan City document Qimen Ancient Stage and Qimen County history. Qimen Ancient Stage keeps Wood Carving traditions near Huangshan City. Records for Qimen Ancient Stage place it in Qimen County, Huangshan City.

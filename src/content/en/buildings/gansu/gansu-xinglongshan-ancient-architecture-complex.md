@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xinglongshan Ancient Architecture Complex stands at 36.5684 N, 107.3035 E in Huanxian County, Qingyang City. Xinglongshan Ancient Architecture Complex belongs to the Ming-Qing building group of Huanxian County. Xinglongshan Ancient Architecture Complex joined the national list in 2013 near Qingyang City. Xinglongshan Ancient Architecture Complex reflects Ming-Qing building practice in Huanxian County.
+Xinglongshan Ancient Architecture Complex belongs to the Ming-Qing building group of Huanxian County. Xinglongshan Ancient Architecture Complex is part of Chinese Buddhism heritage in Qingyang City. Xinglongshan Ancient Architecture Complex joined the national list in 2013 near Qingyang City. Xinglongshan Ancient Architecture Complex reflects Ming-Qing building practice in Huanxian County.
 
 ## History
 Records in Qingyang City document Xinglongshan Ancient Architecture Complex and Huanxian County history. Records for Xinglongshan Ancient Architecture Complex place it in Huanxian County, Qingyang City.

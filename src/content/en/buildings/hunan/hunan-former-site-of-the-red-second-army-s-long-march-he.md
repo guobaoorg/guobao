@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Red Second Army's Long March Headquarters stands at 27.7297 N, 111.3219 E in Xinhua County, Loudi City. Former Site of the Red Second Army's Long March Headquarters lies in Hunan Province, within Loudi City and Xinhua County. Former Site of the Red Second Army's Long March Headquarters joined the national list in 2013 near Loudi City. Former Site of the Red Second Army's Long March Headquarters is recorded as 1935 landmark in Xinhua County.
+Former Site of the Red Second Army's Long March Headquarters belongs to the 1935 landmark group of Xinhua County. Former Site of the Red Second Army's Long March Headquarters lies in Hunan Province, within Loudi City and Xinhua County. Former Site of the Red Second Army's Long March Headquarters joined the national list in 2013 near Loudi City. Former Site of the Red Second Army's Long March Headquarters is recorded as 1935 landmark in Xinhua County.
 
 ## History
 Former Site of the Red Second Army's Long March Headquarters reflects 1935 life in Xinhua County.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Nang La Qian Hu Yuan is located at 35.9385 N, 102.0292 E in Jianzha County, Huangnan Tibetan Autonomous Prefecture, Qinghai Province. Nang La Qian Hu Yuan lies in Qinghai Province, within Huangnan Tibetan Autonomous Prefecture and Jianzha County. Nang La Qian Hu Yuan joined the national list in 2019 near Huangnan Tibetan Autonomous Prefecture.
+Nang La Qian Hu Yuan is a 1948—1950 landmark in Jianzha County, Huangnan Tibetan Autonomous Prefecture, Qinghai Province. Nang La Qian Hu Yuan lies in Qinghai Province, within Huangnan Tibetan Autonomous Prefecture and Jianzha County. Nang La Qian Hu Yuan joined the national list in 2019 near Huangnan Tibetan Autonomous Prefecture.
 
 ## History
 Nang La Qian Hu Yuan reflects 1948—1950 life in Jianzha County. Nang La Qian Hu Yuan grew alongside Huangnan Tibetan Autonomous Prefecture and Jianzha County.

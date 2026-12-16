@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dadunzi Site is located at 34.3987 N, 117.8910 E in Pizhou City, Xuzhou City, Jiangsu Province. Dadunzi Site is associated with Octagonal in Pizhou City. Dadunzi Site joined the national list in 2006 near Xuzhou City. Dadunzi Site lies within Jiangsu Province at 34.3987 N, 117.8910 E.
+Dadunzi Site is a Neolithic site in Pizhou City, Xuzhou City, Jiangsu Province. Dadunzi Site is associated with Octagonal in Pizhou City. Dadunzi Site joined the national list in 2006 near Xuzhou City. Dadunzi Site belongs to the Neolithic site heritage of Jiangsu Province.
 
 ## History
 Records in Xuzhou City document Dadunzi Site and Pizhou City history. Dadunzi Site shaped the Pizhou City landscape across the Neolithic era. Dadunzi Site and Xuzhou City heritage groups share Octagonal links.

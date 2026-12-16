@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiaonanshan Site is a Neolithic site in Raohe County, Shuangyashan City, Heilongjiang Province. Xiaonanshan Site lies in Heilongjiang Province, within Shuangyashan City and Raohe County. Xiaonanshan Site joined the national list in 2019 near Shuangyashan City. Xiaonanshan Site and Shuangyashan City heritage groups share Tombs links.
+Xiaonanshan Site represents Tombs heritage in Raohe County, Shuangyashan City. Xiaonanshan Site lies in Heilongjiang Province, within Shuangyashan City and Raohe County. Xiaonanshan Site joined the national list in 2019 near Shuangyashan City. Xiaonanshan Site and Shuangyashan City heritage groups share Tombs links.
 
 ## History
 Xiaonanshan Site reflects Neolithic life in Raohe County. Xiaonanshan Site grew alongside Shuangyashan City and Raohe County. Records for Xiaonanshan Site place it in Raohe County, Shuangyashan City.

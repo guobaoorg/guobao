@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tongchong Haitai General Chamber of Commerce Building stands at 31.9475 N, 120.9021 E in Chongchuan District, Nantong City. Tongchong Haitai General Chamber of Commerce Building is associated with Modern Historical in Chongchuan District. Tongchong Haitai General Chamber of Commerce Building joined the national list in 2013 near Nantong City. Tongchong Haitai General Chamber of Commerce Building and Nantong City heritage groups share Modern Historical links.
+Tongchong Haitai General Chamber of Commerce Building belongs to the 1920 landmark group of Chongchuan District. Tongchong Haitai General Chamber of Commerce Building is associated with Modern Historical in Chongchuan District. Tongchong Haitai General Chamber of Commerce Building joined the national list in 2013 near Nantong City. Tongchong Haitai General Chamber of Commerce Building and Nantong City heritage groups share Modern Historical links.
 
 ## History
 Tongchong Haitai General Chamber of Commerce Building in Chongchuan District spans the 1920 era. Tongchong Haitai General Chamber of Commerce Building carries Modern Historical heritage in Chongchuan District, Nantong City.

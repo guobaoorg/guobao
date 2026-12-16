@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yiwulv Mountain and Liaoling Mausoleum is a Liao tomb in Beizhen City, Jinzhou City, Liaoning Province. Yiwulv Mountain and Liaoling Mausoleum is part of Imperial Mausoleums heritage in Jinzhou City. Yiwulv Mountain and Liaoling Mausoleum joined the national list in 2019 near Jinzhou City.
+Yiwulv Mountain and Liaoling Mausoleum represents Imperial Mausoleums heritage in Beizhen City, Jinzhou City. Yiwulv Mountain and Liaoling Mausoleum is part of Imperial Mausoleums heritage in Jinzhou City. Yiwulv Mountain and Liaoling Mausoleum joined the national list in 2019 near Jinzhou City. Yiwulv Mountain and Liaoling Mausoleum belongs to the Liao tomb heritage of Liaoning Province.
 
 ## History
 Yiwulv Mountain and Liaoling Mausoleum reflects Liao life in Beizhen City. Local records place Yiwulv Mountain and Liaoling Mausoleum within Beizhen City history.

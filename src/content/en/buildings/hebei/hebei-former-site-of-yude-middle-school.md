@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Yude Middle School is located at 38.8605 N, 115.4810 E in Nanshi District, Baoding City, Hebei Province. Former Site of Yude Middle School lies in Hebei Province, within Baoding City and Nanshi District. Former Site of Yude Middle School joined the national list in 2006 near Baoding City. Records for Former Site of Yude Middle School place it in Nanshi District, Baoding City.
+Former Site of Yude Middle School is a 1907—1937 landmark in Nanshi District, Baoding City, Hebei Province. Former Site of Yude Middle School lies in Hebei Province, within Baoding City and Nanshi District. Former Site of Yude Middle School joined the national list in 2006 near Baoding City. Records for Former Site of Yude Middle School place it in Nanshi District, Baoding City.
 
 ## History
 Former Site of Yude Middle School has 1907—1937 origins in Baoding City. Local records place Former Site of Yude Middle School within Nanshi District history. Former Site of Yude Middle School remains a landmark landmark in Nanshi District, Baoding City.

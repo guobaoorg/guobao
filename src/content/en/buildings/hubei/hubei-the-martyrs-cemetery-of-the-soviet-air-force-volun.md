@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-The Martyrs Cemetery of the Soviet Air Force Volunteer Corps is located at 30.6117 N, 114.2953 E in Jiang'an District, Wuhan City, Hubei Province. The Martyrs Cemetery of the Soviet Air Force Volunteer Corps preserves Martyr Memorials features in Jiang'an District. The Martyrs Cemetery of the Soviet Air Force Volunteer Corps joined the national list in 2019 near Wuhan City. The Martyrs Cemetery of the Soviet Air Force Volunteer Corps reflects 1956 building practice in Jiang'an District.
+The Martyrs Cemetery of the Soviet Air Force Volunteer Corps is a 1956 landmark in Jiang'an District, Wuhan City, Hubei Province. The Martyrs Cemetery of the Soviet Air Force Volunteer Corps preserves Martyr Memorials features in Jiang'an District. The Martyrs Cemetery of the Soviet Air Force Volunteer Corps joined the national list in 2019 near Wuhan City. The Martyrs Cemetery of the Soviet Air Force Volunteer Corps reflects 1956 building practice in Jiang'an District.
 
 ## History
 Records in Wuhan City document The Martyrs Cemetery of the Soviet Air Force Volunteer Corps and Jiang'an District history.

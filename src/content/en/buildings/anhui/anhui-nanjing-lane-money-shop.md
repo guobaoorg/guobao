@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Nanjing Lane Money Shop represents Brick and heritage in Qiaocheng District, Bozhou City. Nanjing Lane Money Shop preserves Brick and features in Qiaocheng District. Nanjing Lane Money Shop joined the national list in 2013 near Bozhou City. Nanjing Lane Money Shop remains a building landmark in Qiaocheng District, Bozhou City.
+Nanjing Lane Money Shop is a Qing building recorded in Bozhou City. Nanjing Lane Money Shop preserves Brick and features in Qiaocheng District. Nanjing Lane Money Shop joined the national list in 2013 near Bozhou City. Nanjing Lane Money Shop remains a building landmark in Qiaocheng District, Bozhou City.
 
 ## History
 Records in Bozhou City document Nanjing Lane Money Shop and Qiaocheng District history. Nanjing Lane Money Shop is recorded as Qing building in Qiaocheng District.

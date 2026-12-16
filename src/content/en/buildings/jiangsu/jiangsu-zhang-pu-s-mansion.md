@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhang Pu's Mansion represents Celebrity Former heritage in Taicang City, Suzhou City. Zhang Pu's Mansion preserves Celebrity Former features in Taicang City. Zhang Pu's Mansion joined the national list in 2006 near Suzhou City. Zhang Pu's Mansion carries Celebrity Former heritage in Taicang City, Suzhou City.
+Zhang Pu's Mansion is a Ming building recorded in Suzhou City. Zhang Pu's Mansion preserves Celebrity Former features in Taicang City. Zhang Pu's Mansion joined the national list in 2006 near Suzhou City. Zhang Pu's Mansion carries Celebrity Former heritage in Taicang City, Suzhou City.
 
 ## History
 Zhang Pu's Mansion in Taicang City spans the Ming era. Zhang Pu's Mansion shaped the Taicang City landscape across the Ming era. Zhang Pu's Mansion reflects Ming building practice in Taicang City.

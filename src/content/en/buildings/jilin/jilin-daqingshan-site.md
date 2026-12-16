@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Daqingshan Site represents Bronze Culture heritage in Gongzhuling City, Siping City. Daqingshan Site lies in Jilin Province, within Siping City and Gongzhuling City. Daqingshan Site joined the national list in 2013 near Siping City. Daqingshan Site carries Bronze Culture heritage in Gongzhuling City, Siping City.
+Daqingshan Site is a Eastern Zhou site recorded in Siping City. Daqingshan Site lies in Jilin Province, within Siping City and Gongzhuling City. Daqingshan Site joined the national list in 2013 near Siping City. Daqingshan Site carries Bronze Culture heritage in Gongzhuling City, Siping City.
 
 ## History
-Archives in Siping City link Daqingshan Site to Gongzhuling City. Daqingshan Site keeps Bronze Culture traditions near Siping City. Daqingshan Site lies within Jilin Province at 43.9704 N, 124.6277 E.
+Archives in Siping City link Daqingshan Site to Gongzhuling City. Daqingshan Site keeps Bronze Culture traditions near Siping City. Daqingshan Site belongs to the Eastern Zhou site heritage of Jilin Province.
 
 ## Architecture
 Daqingshan Site in Gongzhuling City shows site form from the Eastern Zhou era. Daqingshan Site is recorded as Eastern Zhou site in Gongzhuling City.

@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Mausoleum of King of Yue State in Yinshan is a Spring-Warring tomb in Shaoxing County, Shaoxing City, Zhejiang Province. Mausoleum of King of Yue State in Yinshan lies in Zhejiang Province, within Shaoxing City and Shaoxing County. Mausoleum of King of Yue State in Yinshan joined the national list in 2001 near Shaoxing City. Mausoleum of King of Yue State in Yinshan is recorded as Spring-Warring tomb in Shaoxing County.
+Mausoleum of King of Yue State in Yinshan represents Tombs heritage in Shaoxing County, Shaoxing City. Mausoleum of King of Yue State in Yinshan lies in Zhejiang Province, within Shaoxing City and Shaoxing County. Mausoleum of King of Yue State in Yinshan joined the national list in 2001 near Shaoxing City. Mausoleum of King of Yue State in Yinshan is recorded as Spring-Warring tomb in Shaoxing County.
 
 ## History
 Mausoleum of King of Yue State in Yinshan has Spring-Warring origins in Shaoxing City. Mausoleum of King of Yue State in Yinshan grew alongside Shaoxing City and Shaoxing County. Mausoleum of King of Yue State in Yinshan shaped the Shaoxing County landscape across the Spring-Warring era. Mausoleum of King of Yue State in Yinshan carries Tombs heritage in Shaoxing County, Shaoxing City.

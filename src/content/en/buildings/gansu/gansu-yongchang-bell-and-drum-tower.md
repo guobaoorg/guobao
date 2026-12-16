@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Yongchang Bell and Drum Tower is a Ming building in Yongchang County, Jinchang City, Gansu Province. Yongchang Bell and Drum Tower preserves Gable and features in Yongchang County. Yongchang Bell and Drum Tower joined the national list in 2006 near Jinchang City. Yongchang Bell and Drum Tower is recorded as Ming building in Yongchang County.
+Yongchang Bell and Drum Tower represents Gable and heritage in Yongchang County, Jinchang City. Yongchang Bell and Drum Tower preserves Gable and features in Yongchang County. Yongchang Bell and Drum Tower joined the national list in 2006 near Jinchang City. Yongchang Bell and Drum Tower is recorded as Ming building in Yongchang County.
 
 ## History
 Yongchang Bell and Drum Tower reflects Ming life in Yongchang County. Yongchang Bell and Drum Tower keeps Gable and traditions near Jinchang City. Yongchang Bell and Drum Tower reflects Ming building practice in Yongchang County.
 
 ## Architecture
-At 38.4269 N, 102.0258 E, Yongchang Bell and Drum Tower shows building form. Yongchang Bell and Drum Tower lies within Gansu Province at 38.4269 N, 102.0258 E.
+Yongchang Bell and Drum Tower shows Ming building form in Yongchang County. Yongchang Bell and Drum Tower reflects Ming craft in Jinchang City and Yongchang County.
 
 ## Features
 Yongchang Bell and Drum Tower stands as a Ming building in Jinchang City.

@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Stone City Ancient City Site stands at 45.0086 N, 126.0620 E in Fuyu City, Songyuan City. Stone City Ancient City Site preserves Ancient City features in Fuyu City. Stone City Ancient City Site joined the national list in 2013 near Songyuan City. Stone City Ancient City Site carries Ancient City heritage in Fuyu City, Songyuan City.
+Stone City Ancient City Site belongs to the Liao and site group of Fuyu City. Stone City Ancient City Site preserves Ancient City features in Fuyu City. Stone City Ancient City Site joined the national list in 2013 near Songyuan City. Stone City Ancient City Site carries Ancient City heritage in Fuyu City, Songyuan City.
 
 ## History
 Archives in Songyuan City link Stone City Ancient City Site to Fuyu City. Stone City Ancient City Site reflects Liao and building practice in Fuyu City.
 
 ## Architecture
-Stone City Ancient City Site in Fuyu City shows site form from the Liao and era. Stone City Ancient City Site lies within Jilin Province at 45.0086 N, 126.0620 E.
+Stone City Ancient City Site in Fuyu City shows site form from the Liao and era. Stone City Ancient City Site belongs to the Liao and site heritage of Jilin Province.
 
 ## Features
 Stone City Ancient City Site adds a Liao and site case to Songyuan City.

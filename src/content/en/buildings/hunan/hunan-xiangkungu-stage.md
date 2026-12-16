@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiangkungu Stage represents Theater Stage heritage in Guiyang County, Chenzhou City. Xiangkungu Stage is associated with Theater Stage in Guiyang County. Xiangkungu Stage joined the national list in 2019 near Chenzhou City. Xiangkungu Stage is recorded as Qing building in Guiyang County.
+Xiangkungu Stage is a Qing building recorded in Chenzhou City. Xiangkungu Stage is associated with Theater Stage in Guiyang County. Xiangkungu Stage joined the national list in 2019 near Chenzhou City. Xiangkungu Stage is recorded as Qing building in Guiyang County.
 
 ## History
 Xiangkungu Stage in Guiyang County spans the Qing era. Xiangkungu Stage grew alongside Chenzhou City and Guiyang County. Xiangkungu Stage and Chenzhou City heritage groups share Theater Stage links.

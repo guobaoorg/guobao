@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Kiln Site in Qili Town is located at 25.8529 N, 114.9883 E in Zhanggong District, Ganzhou City, Jiangxi Province. Kiln Site in Qili Town preserves Kiln Site features in Zhanggong District. Kiln Site in Qili Town joined the national list in 2013 near Ganzhou City. Records for Kiln Site in Qili Town place it in Zhanggong District, Ganzhou City.
+Kiln Site in Qili Town is a Tang-Ming site in Zhanggong District, Ganzhou City, Jiangxi Province. Kiln Site in Qili Town preserves Kiln Site features in Zhanggong District. Kiln Site in Qili Town joined the national list in 2013 near Ganzhou City. Records for Kiln Site in Qili Town place it in Zhanggong District, Ganzhou City.
 
 ## History
-Records in Ganzhou City document Kiln Site in Qili Town and Zhanggong District history. Kiln Site in Qili Town lies within Jiangxi Province at 25.8529 N, 114.9883 E.
+Records in Ganzhou City document Kiln Site in Qili Town and Zhanggong District history. Kiln Site in Qili Town belongs to the Tang-Ming site heritage of Jiangxi Province.
 
 ## Architecture
 Kiln Site in Qili Town retains Kiln Site features near Zhanggong District. Kiln Site in Qili Town combines Kiln Site with Tang-Ming site work in Zhanggong District.

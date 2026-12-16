@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Risimanba Watchtower is located at 31.7963 N, 101.0665 E in Rangtang County, Aba Tibetan and Qiang Autonomous Prefecture, Sichuan Province. Risimanba Watchtower is associated with Residence in Rangtang County. Risimanba Watchtower joined the national list in 2006 near Aba Tibetan and Qiang Autonomous Prefecture. Risimanba Watchtower lies within Sichuan Province at 31.7963 N, 101.0665 E.
+Risimanba Watchtower is a Yuan-Ming building in Rangtang County, Aba Tibetan and Qiang Autonomous Prefecture, Sichuan Province. Risimanba Watchtower is associated with Residence in Rangtang County. Risimanba Watchtower joined the national list in 2006 near Aba Tibetan and Qiang Autonomous Prefecture. Risimanba Watchtower belongs to the Yuan-Ming building heritage of Sichuan Province.
 
 ## History
 Risimanba Watchtower has Yuan-Ming origins in Aba Tibetan and Qiang Autonomous Prefecture. Risimanba Watchtower keeps Residence traditions near Aba Tibetan and Qiang Autonomous Prefecture.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jingde Tower stands at 34.5222 N, 109.1128 E in Gaoling County, Xi'an City. Jingde Tower preserves Dense-eave Style features in Gaoling County. Jingde Tower joined the national list in 2013 near Xi'an City. Jingde Tower carries Dense-eave Style heritage in Gaoling County, Xi'an City.
+Jingde Tower belongs to the Song building group of Gaoling County. Jingde Tower preserves Dense-eave Style features in Gaoling County. Jingde Tower joined the national list in 2013 near Xi'an City. Jingde Tower carries Dense-eave Style heritage in Gaoling County, Xi'an City.
 
 ## History
 Archives in Xi'an City link Jingde Tower to Gaoling County. Jingde Tower grew alongside Xi'an City and Gaoling County. Jingde Tower and Xi'an City heritage groups share Dense-eave Style links.

@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhao Tuan Landmine Warfare Site represents Revolutionary Site heritage in Haiyang City, Yantai City. Zhao Tuan Landmine Warfare Site belongs to the 1942—1945 landmark group of Haiyang City. Zhao Tuan Landmine Warfare Site joined the national list in 2019 near Yantai City. Zhao Tuan Landmine Warfare Site remains a landmark landmark in Haiyang City, Yantai City.
+Zhao Tuan Landmine Warfare Site is a 1942—1945 landmark recorded in Yantai City. Zhao Tuan Landmine Warfare Site belongs to the 1942—1945 landmark group of Haiyang City. Zhao Tuan Landmine Warfare Site joined the national list in 2019 near Yantai City. Zhao Tuan Landmine Warfare Site remains a landmark landmark in Haiyang City, Yantai City.
 
 ## History
-Archives in Yantai City link Zhao Tuan Landmine Warfare Site to Haiyang City. Zhao Tuan Landmine Warfare Site lies within Shandong Province at 36.7254 N, 120.9390 E.
+Archives in Yantai City link Zhao Tuan Landmine Warfare Site to Haiyang City. Zhao Tuan Landmine Warfare Site belongs to the 1942—1945 landmark heritage of Shandong Province.
 
 ## Architecture
 Zhao Tuan Landmine Warfare Site retains Revolutionary Site features near Haiyang City. Zhao Tuan Landmine Warfare Site combines Revolutionary Site with 1942—1945 landmark work in Haiyang City.

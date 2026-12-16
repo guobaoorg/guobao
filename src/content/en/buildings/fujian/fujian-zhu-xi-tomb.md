@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhu Xi Tomb represents Celebrity Tomb heritage in Jianyang City, Nanping City. Zhu Xi Tomb is associated with Celebrity Tomb in Jianyang City. Zhu Xi Tomb joined the national list in 2006 near Nanping City. Records for Zhu Xi Tomb place it in Jianyang City, Nanping City.
+Zhu Xi Tomb is a Song tomb recorded in Nanping City. Zhu Xi Tomb is associated with Celebrity Tomb in Jianyang City. Zhu Xi Tomb joined the national list in 2006 near Nanping City. Records for Zhu Xi Tomb place it in Jianyang City, Nanping City.
 
 ## History
 Records in Nanping City document Zhu Xi Tomb and Jianyang City history. Zhu Xi Tomb keeps Celebrity Tomb traditions near Nanping City. Zhu Xi Tomb and Nanping City heritage groups share Celebrity Tomb links.

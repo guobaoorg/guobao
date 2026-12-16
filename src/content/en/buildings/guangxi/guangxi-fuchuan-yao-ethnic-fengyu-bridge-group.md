@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fuchuan Yao Ethnic Fengyu Bridge Group is located at 24.8196 N, 111.2683 E in Fuchuan Yao Autonomous County, Hezhou City, Guangxi Zhuang Autonomous Region. Fuchuan Yao Ethnic Fengyu Bridge Group preserves Wooden Structure features in Fuchuan Yao Autonomous County. Fuchuan Yao Ethnic Fengyu Bridge Group joined the national list in 2013 near Hezhou City. Fuchuan Yao Ethnic Fengyu Bridge Group remains a building landmark in Fuchuan Yao Autonomous County, Hezhou City.
+Fuchuan Yao Ethnic Fengyu Bridge Group is a Ming-Qing building in Fuchuan Yao Autonomous County, Hezhou City, Guangxi Zhuang Autonomous Region. Fuchuan Yao Ethnic Fengyu Bridge Group preserves Wooden Structure features in Fuchuan Yao Autonomous County. Fuchuan Yao Ethnic Fengyu Bridge Group joined the national list in 2013 near Hezhou City. Fuchuan Yao Ethnic Fengyu Bridge Group remains a building landmark in Fuchuan Yao Autonomous County, Hezhou City.
 
 ## History
 Archives in Hezhou City link Fuchuan Yao Ethnic Fengyu Bridge Group to Fuchuan Yao Autonomous County. Fuchuan Yao Ethnic Fengyu Bridge Group is recorded as Ming-Qing building in Fuchuan Yao Autonomous County.

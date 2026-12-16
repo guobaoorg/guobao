@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Early Buildings of Xiangya Hospital and Medical College is a 1914—1947 landmark in Kaifu District, Changsha City, Hunan Province. Early Buildings of Xiangya Hospital and Medical College lies in Hunan Province, within Changsha City and Kaifu District. Early Buildings of Xiangya Hospital and Medical College joined the national list in 2019 near Changsha City. Early Buildings of Xiangya Hospital and Medical College and Changsha City heritage groups share Library Buildings links.
+Early Buildings of Xiangya Hospital and Medical College represents Library Buildings heritage in Kaifu District, Changsha City. Early Buildings of Xiangya Hospital and Medical College lies in Hunan Province, within Changsha City and Kaifu District. Early Buildings of Xiangya Hospital and Medical College joined the national list in 2019 near Changsha City. Early Buildings of Xiangya Hospital and Medical College and Changsha City heritage groups share Library Buildings links.
 
 ## History
 Records in Changsha City document Early Buildings of Xiangya Hospital and Medical College and Kaifu District history.

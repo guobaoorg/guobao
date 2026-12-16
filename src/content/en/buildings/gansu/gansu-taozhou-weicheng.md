@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Taozhou Weicheng represents Military Site heritage in Lintan County, Gannan Tibetan Autonomous Prefecture. Taozhou Weicheng is associated with Military Site in Lintan County. Taozhou Weicheng joined the national list in 2013 near Gannan Tibetan Autonomous Prefecture. Taozhou Weicheng and Gannan Tibetan Autonomous Prefecture heritage groups share Military Site links.
+Taozhou Weicheng is a Ming-Qing building recorded in Gannan Tibetan Autonomous Prefecture. Taozhou Weicheng is associated with Military Site in Lintan County. Taozhou Weicheng joined the national list in 2013 near Gannan Tibetan Autonomous Prefecture. Taozhou Weicheng and Gannan Tibetan Autonomous Prefecture heritage groups share Military Site links.
 
 ## History
 Taozhou Weicheng in Lintan County spans the Ming-Qing era. Taozhou Weicheng grew alongside Gannan Tibetan Autonomous Prefecture and Lintan County. Taozhou Weicheng reflects Ming-Qing building practice in Lintan County.

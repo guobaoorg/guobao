@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhiguo Ancient City stands at 35.1000 N, 112.3923 E in Jiyuan City, Jiyuan City. Zhiguo Ancient City belongs to the Zhou site group of Jiyuan City. Zhiguo Ancient City joined the national list in 2006 near Jiyuan City. Zhiguo Ancient City carries City Wall heritage in Jiyuan City, Jiyuan City.
+Zhiguo Ancient City belongs to the Zhou site group of Jiyuan City. Zhiguo Ancient City is part of City Wall heritage in Jiyuan City. Zhiguo Ancient City joined the national list in 2006 near Jiyuan City. Zhiguo Ancient City carries City Wall heritage in Jiyuan City, Jiyuan City.
 
 ## History
 Records in Jiyuan City document Zhiguo Ancient City and Jiyuan City history. Zhiguo Ancient City keeps City Wall traditions near Jiyuan City. Zhiguo Ancient City and Jiyuan City heritage groups share City Wall links.

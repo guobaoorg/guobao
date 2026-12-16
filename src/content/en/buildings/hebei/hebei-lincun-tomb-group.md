@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Lincun Tomb Group stands at 36.5802 N, 114.4845 E in Hanshan District, Handan City. Lincun Tomb Group belongs to the Warring-States tomb group of Hanshan District. Lincun Tomb Group joined the national list in 2013 near Handan City. Records for Lincun Tomb Group place it in Hanshan District, Handan City.
+Lincun Tomb Group belongs to the Warring-States tomb group of Hanshan District. Lincun Tomb Group is part of Tomb Cluster heritage in Handan City. Lincun Tomb Group joined the national list in 2013 near Handan City. Records for Lincun Tomb Group place it in Hanshan District, Handan City.
 
 ## History
 Archives in Handan City link Lincun Tomb Group to Hanshan District. Lincun Tomb Group shaped the Hanshan District landscape across the Warring-States era. Lincun Tomb Group and Handan City heritage groups share Tomb Cluster links.

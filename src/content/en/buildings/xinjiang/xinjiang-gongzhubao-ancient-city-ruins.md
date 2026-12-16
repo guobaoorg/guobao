@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Gongzhubao Ancient City Ruins represents Military Site heritage in Tashkurgan Tajik Autonomous County, Kashgar Region. Gongzhubao Ancient City Ruins belongs to the Tang site group of Tashkurgan Tajik Autonomous County. Gongzhubao Ancient City Ruins joined the national list in 2019 near Kashgar Region. Gongzhubao Ancient City Ruins is recorded as Tang site in Tashkurgan Tajik Autonomous County.
+Gongzhubao Ancient City Ruins is a Tang site recorded in Kashgar Region. Gongzhubao Ancient City Ruins belongs to the Tang site group of Tashkurgan Tajik Autonomous County. Gongzhubao Ancient City Ruins joined the national list in 2019 near Kashgar Region. Gongzhubao Ancient City Ruins is recorded as Tang site in Tashkurgan Tajik Autonomous County.
 
 ## History
 Archives in Kashgar Region link Gongzhubao Ancient City Ruins to Tashkurgan Tajik Autonomous County. Gongzhubao Ancient City Ruins carries Military Site heritage in Tashkurgan Tajik Autonomous County, Kashgar Region.

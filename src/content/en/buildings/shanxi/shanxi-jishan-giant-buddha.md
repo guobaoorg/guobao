@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jishan Giant Buddha represents Stone Carving heritage in Jishan County, Yuncheng City. Jishan Giant Buddha belongs to the Jin and heritage site group of Jishan County. Jishan Giant Buddha joined the national list in 2013 near Yuncheng City. Jishan Giant Buddha remains a heritage site landmark in Jishan County, Yuncheng City.
+Jishan Giant Buddha is a Jin and heritage site recorded in Yuncheng City. Jishan Giant Buddha belongs to the Jin and heritage site group of Jishan County. Jishan Giant Buddha joined the national list in 2013 near Yuncheng City. Jishan Giant Buddha remains a heritage site landmark in Jishan County, Yuncheng City.
 
 ## History
 Jishan Giant Buddha in Jishan County spans the Jin and era. Jishan Giant Buddha shaped the Jishan County landscape across the Jin and era. Records for Jishan Giant Buddha place it in Jishan County, Yuncheng City.

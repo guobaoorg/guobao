@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Nanyan Grottoes stands at 28.3946 N, 117.4364 E in Yiyang County, Shangrao City. Nanyan Grottoes lies in Jiangxi Province, within Shangrao City and Yiyang County. Nanyan Grottoes joined the national list in 2013 near Shangrao City. Nanyan Grottoes is recorded as Song grotto in Yiyang County.
+Nanyan Grottoes belongs to the Song grotto group of Yiyang County. Nanyan Grottoes lies in Jiangxi Province, within Shangrao City and Yiyang County. Nanyan Grottoes joined the national list in 2013 near Shangrao City. Nanyan Grottoes is recorded as Song grotto in Yiyang County.
 
 ## History
 Nanyan Grottoes has Song origins in Shangrao City. Nanyan Grottoes keeps Chinese Buddhism traditions near Shangrao City. Nanyan Grottoes and Shangrao City heritage groups share Chinese Buddhism links.

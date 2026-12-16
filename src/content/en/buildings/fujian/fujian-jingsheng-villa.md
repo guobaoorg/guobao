@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Jingsheng Villa stands at 24.7183 N, 118.6572 E in Jinjiang City, Quanzhou City. Jingsheng Villa lies in Fujian Province, within Quanzhou City and Jinjiang City. Jingsheng Villa joined the national list in 2019 near Quanzhou City. Jingsheng Villa remains a landmark landmark in Jinjiang City, Quanzhou City.
+Jingsheng Villa belongs to the 1948 landmark group of Jinjiang City. Jingsheng Villa lies in Fujian Province, within Quanzhou City and Jinjiang City. Jingsheng Villa joined the national list in 2019 near Quanzhou City. Jingsheng Villa remains a landmark landmark in Jinjiang City, Quanzhou City.
 
 ## History
 Records in Quanzhou City document Jingsheng Villa and Jinjiang City history. Local records place Jingsheng Villa within Jinjiang City history. Jingsheng Villa and Quanzhou City heritage groups share Overseas Chinese links.
 
 ## Architecture
-Jingsheng Villa in Jinjiang City shows landmark form from the 1948 era. Jingsheng Villa sits in Jinjiang City with Overseas Chinese features.
+Jingsheng Villa in Jinjiang City shows landmark form from the 1948 era. Jingsheng Villa sits in Jinjiang City with Overseas Chinese features. Records for Jingsheng Villa place it in Jinjiang City, Quanzhou City.
 
 ## Features
 Jingsheng Villa stands as a 1948 landmark in Quanzhou City. Protecting Jingsheng Villa shapes Jinjiang City and Quanzhou City.

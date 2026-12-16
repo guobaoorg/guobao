@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Renzi Cave Site represents Human Origins heritage in Fanchang County, Wuhu City. Renzi Cave Site is part of Human Origins heritage in Wuhu City. Renzi Cave Site joined the national list in 2006 near Wuhu City. Records for Renzi Cave Site place it in Fanchang County, Wuhu City.
+Renzi Cave Site is a Paleolithic site recorded in Wuhu City. Renzi Cave Site is part of Human Origins heritage in Wuhu City. Renzi Cave Site joined the national list in 2006 near Wuhu City. Records for Renzi Cave Site place it in Fanchang County, Wuhu City.
 
 ## History
 Records in Wuhu City document Renzi Cave Site and Fanchang County history. Renzi Cave Site keeps Human Origins traditions near Wuhu City. Renzi Cave Site reflects Paleolithic building practice in Fanchang County.
 
 ## Architecture
-At 31.0637 N, 118.0946 E, Renzi Cave Site shows site form. Details of Renzi Cave Site show Human Origins work in Fanchang County.
+Renzi Cave Site shows Paleolithic site form in Fanchang County. Details of Renzi Cave Site show Human Origins work in Fanchang County.
 
 ## Features
 Renzi Cave Site links Fanchang County with Wuhu City history. Study of Renzi Cave Site links Human Origins with Fanchang County history.

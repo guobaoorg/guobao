@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Border Tunnel Site is a Song site in Yongqing County, Langfang City, Hebei Province. Border Tunnel Site preserves Revolutionary Site features in Yongqing County. Border Tunnel Site joined the national list in 2006 near Langfang City. Border Tunnel Site and Langfang City heritage groups share Revolutionary Site links.
+Border Tunnel Site represents Revolutionary Site heritage in Yongqing County, Langfang City. Border Tunnel Site preserves Revolutionary Site features in Yongqing County. Border Tunnel Site joined the national list in 2006 near Langfang City. Border Tunnel Site and Langfang City heritage groups share Revolutionary Site links.
 
 ## History
 Archives in Langfang City link Border Tunnel Site to Yongqing County. Border Tunnel Site grew alongside Langfang City and Yongqing County. Border Tunnel Site remains a site landmark in Yongqing County, Langfang City.
 
 ## Architecture
-At 39.2960 N, 116.5483 E, Border Tunnel Site shows site form. Border Tunnel Site reflects Song craft in Langfang City and Yongqing County.
+Border Tunnel Site shows Song site form in Yongqing County. Border Tunnel Site reflects Song craft in Langfang City and Yongqing County.
 
 ## Features
 Border Tunnel Site stands as a Song site in Langfang City. Study of Border Tunnel Site links Revolutionary Site with Yongqing County history.

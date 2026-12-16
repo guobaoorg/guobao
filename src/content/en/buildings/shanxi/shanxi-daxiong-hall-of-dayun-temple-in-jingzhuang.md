@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Daxiong Hall of Dayun Temple in Jingzhuang stands at 39.6577 N, 113.6113 E in Hunyuan County, Datong City. Daxiong Hall of Dayun Temple in Jingzhuang belongs to the Jin building group of Hunyuan County. Daxiong Hall of Dayun Temple in Jingzhuang joined the national list in 2001 near Datong City. Daxiong Hall of Dayun Temple in Jingzhuang and Datong City heritage groups share Chinese Buddhism links.
+Daxiong Hall of Dayun Temple in Jingzhuang belongs to the Jin building group of Hunyuan County. Daxiong Hall of Dayun Temple in Jingzhuang is part of Chinese Buddhism heritage in Datong City. Daxiong Hall of Dayun Temple in Jingzhuang joined the national list in 2001 near Datong City. Daxiong Hall of Dayun Temple in Jingzhuang and Datong City heritage groups share Chinese Buddhism links.
 
 ## History
 Daxiong Hall of Dayun Temple in Jingzhuang has Jin origins in Datong City. Local records place Daxiong Hall of Dayun Temple in Jingzhuang within Hunyuan County history. Daxiong Hall of Dayun Temple in Jingzhuang grew alongside Datong City and Hunyuan County. Daxiong Hall of Dayun Temple in Jingzhuang reflects Jin building practice in Hunyuan County.

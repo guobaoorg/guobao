@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xian Ge Tai represents Ancestral Hall heritage in Huaiyang County, Zhoukou City. Xian Ge Tai is part of Ancestral Hall heritage in Zhoukou City. Xian Ge Tai joined the national list in 2019 near Zhoukou City. Xian Ge Tai is recorded as Ming and building in Huaiyang County.
+Xian Ge Tai is a Ming and building recorded in Zhoukou City. Xian Ge Tai is part of Ancestral Hall heritage in Zhoukou City. Xian Ge Tai joined the national list in 2019 near Zhoukou City. Xian Ge Tai is recorded as Ming and building in Huaiyang County.
 
 ## History
 Xian Ge Tai reflects Ming and life in Huaiyang County. Xian Ge Tai grew alongside Zhoukou City and Huaiyang County. Xian Ge Tai reflects Ming and building practice in Huaiyang County.

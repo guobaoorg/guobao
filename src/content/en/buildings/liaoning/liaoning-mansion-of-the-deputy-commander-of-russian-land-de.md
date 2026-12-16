@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Mansion of the Deputy Commander of Russian Land Defense in Lvshun is a 1900 landmark in Lvshunkou District, Dalian City, Liaoning Province. Mansion of the Deputy Commander of Russian Land Defense in Lvshun is associated with Colonial Architecture in Lvshunkou District. Mansion of the Deputy Commander of Russian Land Defense in Lvshun joined the national list in 2019 near Dalian City. Mansion of the Deputy Commander of Russian Land Defense in Lvshun is recorded as 1900 landmark in Lvshunkou District.
+Mansion of the Deputy Commander of Russian Land Defense in Lvshun represents Colonial Architecture heritage in Lvshunkou District, Dalian City. Mansion of the Deputy Commander of Russian Land Defense in Lvshun is associated with Colonial Architecture in Lvshunkou District. Mansion of the Deputy Commander of Russian Land Defense in Lvshun joined the national list in 2019 near Dalian City. Mansion of the Deputy Commander of Russian Land Defense in Lvshun is recorded as 1900 landmark in Lvshunkou District.
 
 ## History
 Archives in Dalian City link Mansion of the Deputy Commander of Russian Land Defense in Lvshun to Lvshunkou District.

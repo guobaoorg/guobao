@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site Group of Mao Zedong's Investigation in Caixi Township is a 1933 landmark in Shanghang County, Longyan City, Fujian Province. Former Site Group of Mao Zedong's Investigation in Caixi Township lies in Fujian Province, within Longyan City and Shanghang County. Former Site Group of Mao Zedong's Investigation in Caixi Township joined the national list in 2013 near Longyan City. Former Site Group of Mao Zedong's Investigation in Caixi Township reflects 1933 building practice in Shanghang County.
+Former Site Group of Mao Zedong's Investigation in Caixi Township represents Revolutionary Site heritage in Shanghang County, Longyan City. Former Site Group of Mao Zedong's Investigation in Caixi Township lies in Fujian Province, within Longyan City and Shanghang County. Former Site Group of Mao Zedong's Investigation in Caixi Township joined the national list in 2013 near Longyan City. Former Site Group of Mao Zedong's Investigation in Caixi Township reflects 1933 building practice in Shanghang County.
 
 ## History
 Archives in Longyan City link Former Site Group of Mao Zedong's Investigation in Caixi Township to Shanghang County.

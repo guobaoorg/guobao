@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Heung Yuen Wai, 4-5 and No. 4 Watchtower represents Brick and heritage in Bei District, Bei District. Heung Yuen Wai, 4-5 and No. 4 Watchtower preserves Brick and features in Bei District. Heung Yuen Wai, 4-5 and No. 4 Watchtower is protected under the national register listing from 2009 near Bei District. Heung Yuen Wai, 4-5 and No. 4 Watchtower lies within Hong Kong Special Administrative Region at 22.4860 N, 114.1531 E.
+Heung Yuen Wai, 4-5 and No. 4 Watchtower is a 1890s house recorded in Bei District. Heung Yuen Wai, 4-5 and No. 4 Watchtower preserves Brick and features in Bei District. Heung Yuen Wai, 4-5 and No. 4 Watchtower is protected under the national register listing from 2009 near Bei District. Heung Yuen Wai, 4-5 and No. 4 Watchtower belongs to the 1890s house heritage of Hong Kong Special Administrative Region.
 
 ## History
 Records in Bei District document Heung Yuen Wai, 4-5 and No. 4 Watchtower and Bei District history.

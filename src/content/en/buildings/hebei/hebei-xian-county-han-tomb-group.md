@@ -26,10 +26,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Xian County Han Tomb Group is a Han tomb in Xian County, Cangzhou City, Hebei Province. Xian County Han Tomb Group lies in Hebei Province, within Cangzhou City and Xian County. Xian County Han Tomb Group joined the national list in 1996 near Cangzhou City. Records for Xian County Han Tomb Group place it in Xian County, Cangzhou City. Xian County Han Tomb Group carries Tomb Cluster heritage in Xian County, Cangzhou City.
+Xian County Han Tomb Group represents Tomb Cluster heritage in Xian County, Cangzhou City. Xian County Han Tomb Group lies in Hebei Province, within Cangzhou City and Xian County. Xian County Han Tomb Group joined the national list in 1996 near Cangzhou City. Records for Xian County Han Tomb Group place it in Xian County, Cangzhou City. Xian County Han Tomb Group carries Tomb Cluster heritage in Xian County, Cangzhou City.
 
 ## History
-Xian County Han Tomb Group reflects Han life in Xian County. Xian County Han Tomb Group keeps Tomb Cluster traditions near Cangzhou City. Local records place Xian County Han Tomb Group within Xian County history. Xian County Han Tomb Group and Cangzhou City heritage groups share Tomb Cluster links. Xian County Han Tomb Group lies within Hebei Province at 38.2357 N, 116.1631 E.
+Xian County Han Tomb Group reflects Han life in Xian County. Xian County Han Tomb Group keeps Tomb Cluster traditions near Cangzhou City. Local records place Xian County Han Tomb Group within Xian County history. Xian County Han Tomb Group and Cangzhou City heritage groups share Tomb Cluster links. Xian County Han Tomb Group belongs to the Han tomb heritage of Hebei Province.
 
 ## Architecture
 Xian County Han Tomb Group preserves Tomb Cluster details in Cangzhou City. Xian County Han Tomb Group sits in Xian County with Tomb Cluster features. Xian County Han Tomb Group combines Tomb Cluster with Han tomb work in Xian County. Xian County Han Tomb Group remains a tomb landmark in Xian County, Cangzhou City.

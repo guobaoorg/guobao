@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Zibo Mining Group Deri Building Complex stands at 36.6298 N, 117.9852 E in Zichuan District, Zibo City. Zibo Mining Group Deri Building Complex belongs to the Republic landmark group of Zichuan District. Zibo Mining Group Deri Building Complex joined the national list in 2013 near Zibo City. Zibo Mining Group Deri Building Complex and Zibo City heritage groups share Industrial Heritage links.
+Zibo Mining Group Deri Building Complex belongs to the Republic landmark group of Zichuan District. Zibo Mining Group Deri Building Complex is part of Industrial Heritage heritage in Zibo City. Zibo Mining Group Deri Building Complex joined the national list in 2013 near Zibo City. Zibo Mining Group Deri Building Complex and Zibo City heritage groups share Industrial Heritage links.
 
 ## History
 Zibo Mining Group Deri Building Complex has Republic origins in Zibo City. Zibo Mining Group Deri Building Complex grew alongside Zibo City and Zichuan District. Zibo Mining Group Deri Building Complex is recorded as Republic landmark in Zichuan District.
 
 ## Architecture
-At 36.6298 N, 117.9852 E, Zibo Mining Group Deri Building Complex shows landmark form.
+Zibo Mining Group Deri Building Complex shows Republic landmark form in Zichuan District.
 
 ## Features
 Zibo Mining Group Deri Building Complex adds a Republic landmark case to Zibo City.

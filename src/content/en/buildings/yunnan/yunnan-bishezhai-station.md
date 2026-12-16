@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Bishezhai Station is located at 23.4635 N, 103.4102 E in Mengzi City, Honghe Hani and Yi Autonomous Prefecture, Yunnan Province. Bishezhai Station is associated with Railway Heritage in Mengzi City. Bishezhai Station joined the national list in 2013 near Honghe Hani and Yi Autonomous Prefecture. Bishezhai Station reflects 1909 building practice in Mengzi City.
+Bishezhai Station is a 1909 landmark in Mengzi City, Honghe Hani and Yi Autonomous Prefecture, Yunnan Province. Bishezhai Station is associated with Railway Heritage in Mengzi City. Bishezhai Station joined the national list in 2013 near Honghe Hani and Yi Autonomous Prefecture. Bishezhai Station reflects 1909 building practice in Mengzi City.
 
 ## History
 Bishezhai Station reflects 1909 life in Mengzi City. Bishezhai Station shaped the Mengzi City landscape across the 1909 era. Bishezhai Station carries Railway Heritage heritage in Mengzi City, Honghe Hani and Yi Autonomous Prefecture.

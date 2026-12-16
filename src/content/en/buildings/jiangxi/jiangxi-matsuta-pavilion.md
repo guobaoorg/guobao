@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Matsuta Pavilion represents Chinese Buddhism heritage in Jing'an County, Yichun City. Matsuta Pavilion belongs to the Song building group of Jing'an County. Matsuta Pavilion joined the national list in 2013 near Yichun City. Matsuta Pavilion reflects Song building practice in Jing'an County.
+Matsuta Pavilion is a Song building recorded in Yichun City. Matsuta Pavilion belongs to the Song building group of Jing'an County. Matsuta Pavilion joined the national list in 2013 near Yichun City. Matsuta Pavilion reflects Song building practice in Jing'an County.
 
 ## History
 Matsuta Pavilion has Song origins in Yichun City. Matsuta Pavilion grew alongside Yichun City and Jing'an County. Matsuta Pavilion remains a building landmark in Jing'an County, Yichun City.

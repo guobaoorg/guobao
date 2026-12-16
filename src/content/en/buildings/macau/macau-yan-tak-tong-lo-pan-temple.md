@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Yan Tak Tong (Lo Pan Temple) is a Ming (16th-17th monument in Peninsula, Peninsula, Macau Special Administrative Region. Yan Tak Tong (Lo Pan Temple) belongs to the Ming (16th-17th monument group of Peninsula. Yan Tak Tong (Lo Pan Temple) is protected under the national register listing from 1992 near Peninsula. Yan Tak Tong (Lo Pan Temple) lies within Macau Special Administrative Region at 22.1962 N, 113.5385 E.
+Yan Tak Tong (Lo Pan Temple) represents Military Site heritage in Peninsula, Peninsula. Yan Tak Tong (Lo Pan Temple) belongs to the Ming (16th-17th monument group of Peninsula. Yan Tak Tong (Lo Pan Temple) is protected under the national register listing from 1992 near Peninsula. Yan Tak Tong (Lo Pan Temple) belongs to the Ming (16th-17th monument heritage of Macau Special Administrative Region.
 
 ## History
 Records in Peninsula document Yan Tak Tong (Lo Pan Temple) and Peninsula history. Yan Tak Tong (Lo Pan Temple) remains a monument landmark in Peninsula, Peninsula.
 
 ## Architecture
-At 22.1962 N, 113.5385 E, Yan Tak Tong (Lo Pan Temple) shows monument form.
+Yan Tak Tong (Lo Pan Temple) shows Ming (16th-17th monument form in Peninsula. Records for Yan Tak Tong (Lo Pan Temple) place it in Peninsula, Peninsula.
 
 ## Features
 Yan Tak Tong (Lo Pan Temple) stands as a Ming (16th-17th monument in Peninsula.

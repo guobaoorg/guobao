@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Ya'an Mingde Middle School stands at 30.0081 N, 103.0311 E in Yucheng District, Ya'an City. Former Site of Ya'an Mingde Middle School preserves Missionary Schools features in Yucheng District. Former Site of Ya'an Mingde Middle School joined the national list in 2019 near Ya'an City. Former Site of Ya'an Mingde Middle School and Ya'an City heritage groups share Missionary Schools links.
+Former Site of Ya'an Mingde Middle School belongs to the 1922 landmark group of Yucheng District. Former Site of Ya'an Mingde Middle School preserves Missionary Schools features in Yucheng District. Former Site of Ya'an Mingde Middle School joined the national list in 2019 near Ya'an City. Former Site of Ya'an Mingde Middle School and Ya'an City heritage groups share Missionary Schools links.
 
 ## History
 Former Site of Ya'an Mingde Middle School in Yucheng District spans the 1922 era. Former Site of Ya'an Mingde Middle School remains a landmark landmark in Yucheng District, Ya'an City.

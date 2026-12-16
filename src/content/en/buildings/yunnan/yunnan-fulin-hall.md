@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fulin Hall is located at 25.0379 N, 102.7084 E in Xishan District, Kunming City, Yunnan Province. Fulin Hall is associated with Time-Honored Brands in Xishan District. Fulin Hall joined the national list in 2013 near Kunming City. Fulin Hall and Kunming City heritage groups share Time-Honored Brands links.
+Fulin Hall is a 1857 landmark in Xishan District, Kunming City, Yunnan Province. Fulin Hall is associated with Time-Honored Brands in Xishan District. Fulin Hall joined the national list in 2013 near Kunming City. Fulin Hall and Kunming City heritage groups share Time-Honored Brands links.
 
 ## History
 Fulin Hall in Xishan District spans the 1857 era. Local records place Fulin Hall within Xishan District history. Fulin Hall reflects 1857 building practice in Xishan District.

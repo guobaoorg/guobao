@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Baitai Temple is a Jin-Qing building in Jishan County, Yuncheng City, Shanxi Province. Baitai Temple is associated with Chinese Buddhism in Jishan County. Baitai Temple joined the national list in 2006 near Yuncheng City. Records for Baitai Temple place it in Jishan County, Yuncheng City.
+Baitai Temple represents Chinese Buddhism heritage in Jishan County, Yuncheng City. Baitai Temple is associated with Chinese Buddhism in Jishan County. Baitai Temple joined the national list in 2006 near Yuncheng City. Records for Baitai Temple place it in Jishan County, Yuncheng City.
 
 ## History
 Archives in Yuncheng City link Baitai Temple to Jishan County. Baitai Temple shaped the Jishan County landscape across the Jin-Qing era. Baitai Temple and Yuncheng City heritage groups share Chinese Buddhism links.

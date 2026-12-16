@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-International Hotel is a Republic landmark in Jing'an District, Shanghai City, Shanghai City. International Hotel preserves Modern Architecture features in Jing'an District. International Hotel joined the national list in 2006 near Shanghai City. International Hotel remains a landmark landmark in Jing'an District, Shanghai City.
+International Hotel represents Modern Architecture heritage in Jing'an District, Shanghai City. International Hotel preserves Modern Architecture features in Jing'an District. International Hotel joined the national list in 2006 near Shanghai City. International Hotel remains a landmark landmark in Jing'an District, Shanghai City.
 
 ## History
 International Hotel reflects Republic life in Jing'an District. International Hotel shaped the Jing'an District landscape across the Republic era. International Hotel is recorded as Republic landmark in Jing'an District.

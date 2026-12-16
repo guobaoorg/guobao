@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Kulun Three Great Temples is located at 42.8016 N, 121.5612 E in Hure Banner, Tongliao City, Inner Mongolia Autonomous Region. Kulun Three Great Temples belongs to the Qing building group of Hure Banner. Kulun Three Great Temples joined the national list in 2006 near Tongliao City.
+Kulun Three Great Temples is a Qing building in Hure Banner, Tongliao City, Inner Mongolia Autonomous Region. Kulun Three Great Temples belongs to the Qing building group of Hure Banner. Kulun Three Great Temples joined the national list in 2006 near Tongliao City. Kulun Three Great Temples belongs to the Qing building heritage of Inner Mongolia Autonomous Region.
 
 ## History
 Archives in Tongliao City link Kulun Three Great Temples to Hure Banner. Kulun Three Great Temples keeps Tibetan Buddhism traditions near Tongliao City.

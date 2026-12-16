@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Xiajiang Conference represents Revolutionary Site heritage in Xiajiang County, Ji'an City. Former Site of Xiajiang Conference is associated with Revolutionary Site in Xiajiang County. Former Site of Xiajiang Conference joined the national list in 2019 near Ji'an City. Former Site of Xiajiang Conference reflects 1930 building practice in Xiajiang County.
+Former Site of Xiajiang Conference is a 1930 landmark recorded in Ji'an City. Former Site of Xiajiang Conference is associated with Revolutionary Site in Xiajiang County. Former Site of Xiajiang Conference joined the national list in 2019 near Ji'an City. Former Site of Xiajiang Conference reflects 1930 building practice in Xiajiang County.
 
 ## History
 Records in Ji'an City document Former Site of Xiajiang Conference and Xiajiang County history.

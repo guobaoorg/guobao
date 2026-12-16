@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Quejin Pavilion Stele stands at 23.0519 N, 113.7444 E in Dongguan Municipal District, Dongguan City. Quejin Pavilion Stele is associated with Stele Inscription in Dongguan Municipal District. Quejin Pavilion Stele joined the national list in 2006 near Dongguan City. Quejin Pavilion Stele remains a grotto landmark in Dongguan Municipal District, Dongguan City.
+Quejin Pavilion Stele belongs to the Ming grotto group of Dongguan Municipal District. Quejin Pavilion Stele is associated with Stele Inscription in Dongguan Municipal District. Quejin Pavilion Stele joined the national list in 2006 near Dongguan City. Quejin Pavilion Stele remains a grotto landmark in Dongguan Municipal District, Dongguan City.
 
 ## History
 Quejin Pavilion Stele in Dongguan Municipal District spans the Ming era. Quejin Pavilion Stele grew alongside Dongguan City and Dongguan Municipal District.
 
 ## Architecture
-At 23.0519 N, 113.7444 E, Quejin Pavilion Stele shows grotto form. Details of Quejin Pavilion Stele show Stele Inscription work in Dongguan Municipal District.
+Quejin Pavilion Stele shows Ming grotto form in Dongguan Municipal District. Details of Quejin Pavilion Stele show Stele Inscription work in Dongguan Municipal District.
 
 ## Features
 Quejin Pavilion Stele links Dongguan Municipal District with Dongguan City history. Protecting Quejin Pavilion Stele shapes Dongguan Municipal District and Dongguan City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shangzhai Site is a Neolithic site in Pinggu District, Beijing City, Beijing City. Shangzhai Site is associated with Agricultural Heritage in Pinggu District. Shangzhai Site joined the national list in 2019 near Beijing City. Shangzhai Site is recorded as Neolithic site in Pinggu District.
+Shangzhai Site represents Agricultural Heritage heritage in Pinggu District, Beijing City. Shangzhai Site is associated with Agricultural Heritage in Pinggu District. Shangzhai Site joined the national list in 2019 near Beijing City. Shangzhai Site is recorded as Neolithic site in Pinggu District.
 
 ## History
 Records in Beijing City document Shangzhai Site and Pinggu District history. Shangzhai Site grew alongside Beijing City and Pinggu District. Shangzhai Site carries Agricultural Heritage heritage in Pinggu District, Beijing City.

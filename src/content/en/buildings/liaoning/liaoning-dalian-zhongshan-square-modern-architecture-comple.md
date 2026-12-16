@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Dalian Zhongshan Square Modern Architecture Complex stands at 38.9209 N, 121.6390 E in Zhongshan District, Dalian City. Dalian Zhongshan Square Modern Architecture Complex lies in Liaoning Province, within Dalian City and Zhongshan District. Dalian Zhongshan Square Modern Architecture Complex joined the national list in 2001 near Dalian City. Dalian Zhongshan Square Modern Architecture Complex is recorded as Modern landmark in Zhongshan District. Dalian Zhongshan Square Modern Architecture Complex lies within Liaoning Province at 38.9209 N, 121.6390 E.
+Dalian Zhongshan Square Modern Architecture Complex belongs to the Modern landmark group of Zhongshan District. Dalian Zhongshan Square Modern Architecture Complex lies in Liaoning Province, within Dalian City and Zhongshan District. Dalian Zhongshan Square Modern Architecture Complex joined the national list in 2001 near Dalian City. Dalian Zhongshan Square Modern Architecture Complex is recorded as Modern landmark in Zhongshan District. Dalian Zhongshan Square Modern Architecture Complex belongs to the Modern landmark heritage of Liaoning Province.
 
 ## History
 Records in Dalian City document Dalian Zhongshan Square Modern Architecture Complex and Zhongshan District history. Dalian Zhongshan Square Modern Architecture Complex keeps Colonial Architecture traditions near Dalian City. Local records place Dalian Zhongshan Square Modern Architecture Complex within Zhongshan District history. Dalian Zhongshan Square Modern Architecture Complex reflects Modern building practice in Zhongshan District.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Pingba Guancai Cave stands at 26.4941 N, 106.1613 E in Pingba County, Anshun City. Pingba Guancai Cave preserves Cliff Tombs features in Pingba County. Pingba Guancai Cave joined the national list in 2013 near Anshun City. Pingba Guancai Cave carries Cliff Tombs heritage in Pingba County, Anshun City.
+Pingba Guancai Cave belongs to the Republic tomb group of Pingba County. Pingba Guancai Cave preserves Cliff Tombs features in Pingba County. Pingba Guancai Cave joined the national list in 2013 near Anshun City. Pingba Guancai Cave carries Cliff Tombs heritage in Pingba County, Anshun City.
 
 ## History
 Pingba Guancai Cave reflects Republic life in Pingba County. Pingba Guancai Cave grew alongside Anshun City and Pingba County. Pingba Guancai Cave remains a tomb landmark in Pingba County, Anshun City.

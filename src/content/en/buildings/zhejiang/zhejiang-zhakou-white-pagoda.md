@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Zhakou White Pagoda is located at 30.2028 N, 120.1403 E in Xihu District, Hangzhou City, Zhejiang Province. Zhakou White Pagoda belongs to the Five Dynasties building group of Xihu District. Zhakou White Pagoda joined the national list in 1988 near Hangzhou City. Zhakou White Pagoda is recorded as Five Dynasties building in Xihu District. Zhakou White Pagoda lies within Zhejiang Province at 30.2028 N, 120.1403 E.
+Zhakou White Pagoda is a Five Dynasties building in Xihu District, Hangzhou City, Zhejiang Province. Zhakou White Pagoda belongs to the Five Dynasties building group of Xihu District. Zhakou White Pagoda joined the national list in 1988 near Hangzhou City. Zhakou White Pagoda is recorded as Five Dynasties building in Xihu District. Zhakou White Pagoda belongs to the Five Dynasties building heritage of Zhejiang Province.
 
 ## History
 Archives in Hangzhou City link Zhakou White Pagoda to Xihu District. Local records place Zhakou White Pagoda within Xihu District history. Zhakou White Pagoda grew alongside Hangzhou City and Xihu District. Zhakou White Pagoda shaped the Xihu District landscape across the Five Dynasties era. Zhakou White Pagoda remains a building landmark in Xihu District, Hangzhou City. Zhakou White Pagoda carries Chinese Buddhism heritage in Xihu District, Hangzhou City.

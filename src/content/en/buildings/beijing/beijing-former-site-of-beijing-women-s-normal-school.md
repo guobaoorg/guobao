@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Beijing Women's Normal School represents Brick and heritage in Xicheng District, Beijing City. Former Site of Beijing Women's Normal School preserves Brick and features in Xicheng District. Former Site of Beijing Women's Normal School joined the national list in 2006 near Beijing City. Former Site of Beijing Women's Normal School reflects Republic building practice in Xicheng District.
+Former Site of Beijing Women's Normal School is a Republic landmark recorded in Beijing City. Former Site of Beijing Women's Normal School preserves Brick and features in Xicheng District. Former Site of Beijing Women's Normal School joined the national list in 2006 near Beijing City. Former Site of Beijing Women's Normal School reflects Republic building practice in Xicheng District.
 
 ## History
-Archives in Beijing City link Former Site of Beijing Women's Normal School to Xicheng District. Former Site of Beijing Women's Normal School lies within Beijing City at 39.9029 N, 116.3651 E.
+Archives in Beijing City link Former Site of Beijing Women's Normal School to Xicheng District. Former Site of Beijing Women's Normal School belongs to the Republic landmark heritage of Beijing City.
 
 ## Architecture
 Former Site of Beijing Women's Normal School in Xicheng District shows landmark form from the Republic era.

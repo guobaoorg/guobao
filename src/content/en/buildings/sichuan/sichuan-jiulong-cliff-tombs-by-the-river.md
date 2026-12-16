@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiulong Cliff Tombs by the River is a Han tomb in Fucheng District, Mianyang City, Sichuan Province. Jiulong Cliff Tombs by the River is part of Painted Decoration heritage in Mianyang City. Jiulong Cliff Tombs by the River joined the national list in 2013 near Mianyang City. Jiulong Cliff Tombs by the River carries Painted Decoration heritage in Fucheng District, Mianyang City.
+Jiulong Cliff Tombs by the River represents Painted Decoration heritage in Fucheng District, Mianyang City. Jiulong Cliff Tombs by the River is part of Painted Decoration heritage in Mianyang City. Jiulong Cliff Tombs by the River joined the national list in 2013 near Mianyang City. Jiulong Cliff Tombs by the River carries Painted Decoration heritage in Fucheng District, Mianyang City.
 
 ## History
 Jiulong Cliff Tombs by the River in Fucheng District spans the Han era. Jiulong Cliff Tombs by the River and Mianyang City heritage groups share Painted Decoration links.
 
 ## Architecture
-Jiulong Cliff Tombs by the River preserves Painted Decoration details in Mianyang City. Jiulong Cliff Tombs by the River lies within Sichuan Province at 31.4730 N, 104.7474 E.
+Jiulong Cliff Tombs by the River preserves Painted Decoration details in Mianyang City. Jiulong Cliff Tombs by the River belongs to the Han tomb heritage of Sichuan Province.
 
 ## Features
 Jiulong Cliff Tombs by the River adds a Han tomb case to Mianyang City.

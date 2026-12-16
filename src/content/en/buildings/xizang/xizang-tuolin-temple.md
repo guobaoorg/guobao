@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Tuolin Temple stands at 31.4868 N, 79.7970 E in Zhada County, Alibaba Region. Tuolin Temple belongs to the Song building group of Zhada County. Tuolin Temple joined the national list in 1996 near Alibaba Region. Records for Tuolin Temple place it in Zhada County, Alibaba Region. Tuolin Temple lies within Tibet Autonomous Region at 31.4868 N, 79.7970 E.
+Tuolin Temple belongs to the Song building group of Zhada County. Tuolin Temple is part of Mural heritage in Alibaba Region. Tuolin Temple joined the national list in 1996 near Alibaba Region. Records for Tuolin Temple place it in Zhada County, Alibaba Region. Tuolin Temple belongs to the Song building heritage of Tibet Autonomous Region.
 
 ## History
 Archives in Alibaba Region link Tuolin Temple to Zhada County. Local records place Tuolin Temple within Zhada County history. Tuolin Temple grew alongside Alibaba Region and Zhada County. Tuolin Temple shaped the Zhada County landscape across the Song era. Tuolin Temple remains a building landmark in Zhada County, Alibaba Region. Tuolin Temple is recorded as Song building in Zhada County.

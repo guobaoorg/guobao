@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Langzhai Brick Pagoda represents Dense-eave Style heritage in Anze County, Linfen City. Langzhai Brick Pagoda is associated with Dense-eave Style in Anze County. Langzhai Brick Pagoda joined the national list in 2013 near Linfen City. Langzhai Brick Pagoda lies within Shanxi Province at 36.1478 N, 112.2439 E.
+Langzhai Brick Pagoda is a Tang building recorded in Linfen City. Langzhai Brick Pagoda is associated with Dense-eave Style in Anze County. Langzhai Brick Pagoda joined the national list in 2013 near Linfen City. Langzhai Brick Pagoda belongs to the Tang building heritage of Shanxi Province.
 
 ## History
 Records in Linfen City document Langzhai Brick Pagoda and Anze County history. Langzhai Brick Pagoda grew alongside Linfen City and Anze County. Langzhai Brick Pagoda is recorded as Tang building in Anze County.

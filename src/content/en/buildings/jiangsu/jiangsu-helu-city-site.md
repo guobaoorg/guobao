@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Helu City Site is a Spring-Autumn site in Binhu District, Wuxi City, Jiangsu Province. Helu City Site is associated with Wu State in Binhu District. Helu City Site joined the national list in 2013 near Wuxi City. Helu City Site and Wuxi City heritage groups share Wu State links.
+Helu City Site represents Wu State heritage in Binhu District, Wuxi City. Helu City Site is associated with Wu State in Binhu District. Helu City Site joined the national list in 2013 near Wuxi City. Helu City Site and Wuxi City heritage groups share Wu State links.
 
 ## History
 Helu City Site in Binhu District spans the Spring-Autumn era. Helu City Site keeps Wu State traditions near Wuxi City. Helu City Site carries Wu State heritage in Binhu District, Wuxi City.

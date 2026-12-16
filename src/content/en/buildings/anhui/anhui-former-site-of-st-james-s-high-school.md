@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of St. James's High School is a 1910—1936 landmark in Jinghu District, Wuhu City, Anhui Province. Former Site of St. James's High School is associated with Brick and in Jinghu District. Former Site of St. James's High School joined the national list in 2013 near Wuhu City. Records for Former Site of St. James's High School place it in Jinghu District, Wuhu City.
+Former Site of St. James's High School represents Brick and heritage in Jinghu District, Wuhu City. Former Site of St. James's High School is associated with Brick and in Jinghu District. Former Site of St. James's High School joined the national list in 2013 near Wuhu City. Records for Former Site of St. James's High School place it in Jinghu District, Wuhu City.
 
 ## History
 Records in Wuhu City document Former Site of St. James's High School and Jinghu District history. Former Site of St. James's High School remains a landmark landmark in Jinghu District, Wuhu City.
 
 ## Architecture
-At 31.3422 N, 118.3797 E, Former Site of St. James's High School shows landmark form.
+Former Site of St. James's High School shows 1910—1936 landmark form in Jinghu District.
 
 ## Features
 Former Site of St. James's High School connects Brick and practice with Jinghu District.

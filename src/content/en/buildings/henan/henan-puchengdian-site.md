@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Puchengdian Site represents Rammed Earth heritage in Weidong District, Pingdingshan City. Puchengdian Site preserves Rammed Earth features in Weidong District. Puchengdian Site joined the national list in 2006 near Pingdingshan City. Puchengdian Site is recorded as Neolithic site in Weidong District.
+Puchengdian Site is a Neolithic site recorded in Pingdingshan City. Puchengdian Site preserves Rammed Earth features in Weidong District. Puchengdian Site joined the national list in 2006 near Pingdingshan City. Puchengdian Site is recorded as Neolithic site in Weidong District.
 
 ## History
 Puchengdian Site in Weidong District spans the Neolithic era. Puchengdian Site keeps Rammed Earth traditions near Pingdingshan City. Puchengdian Site reflects Neolithic building practice in Weidong District.
 
 ## Architecture
-At 33.7313 N, 113.4334 E, Puchengdian Site shows site form. Puchengdian Site sits in Weidong District with Rammed Earth features. Puchengdian Site remains a site landmark in Weidong District, Pingdingshan City.
+Puchengdian Site shows Neolithic site form in Weidong District. Puchengdian Site sits in Weidong District with Rammed Earth features. Puchengdian Site remains a site landmark in Weidong District, Pingdingshan City.
 
 ## Features
-Puchengdian Site adds a Neolithic site case to Pingdingshan City. Protecting Puchengdian Site shapes Weidong District and Pingdingshan City.
+Puchengdian Site adds a Neolithic site case to Pingdingshan City. Protecting Puchengdian Site shapes Weidong District and Pingdingshan City. Puchengdian Site carries Rammed Earth heritage in Weidong District, Pingdingshan City.

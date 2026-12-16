@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yang Zhen Family Cemetery stands at 34.5455 N, 110.2411 E in Tongguan County, Weinan City. Yang Zhen Family Cemetery preserves Celebrity Tomb features in Tongguan County. Yang Zhen Family Cemetery joined the national list in 2019 near Weinan City. Yang Zhen Family Cemetery is recorded as Eastern Han tomb in Tongguan County.
+Yang Zhen Family Cemetery belongs to the Eastern Han tomb group of Tongguan County. Yang Zhen Family Cemetery preserves Celebrity Tomb features in Tongguan County. Yang Zhen Family Cemetery joined the national list in 2019 near Weinan City. Yang Zhen Family Cemetery is recorded as Eastern Han tomb in Tongguan County.
 
 ## History
 Archives in Weinan City link Yang Zhen Family Cemetery to Tongguan County. Yang Zhen Family Cemetery grew alongside Weinan City and Tongguan County. Yang Zhen Family Cemetery remains a tomb landmark in Tongguan County, Weinan City.

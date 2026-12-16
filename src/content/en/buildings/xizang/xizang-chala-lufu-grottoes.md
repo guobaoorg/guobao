@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Chala Lufu Grottoes is a Tang and grotto in Chengguan District, Lhasa City, Tibet Autonomous Region. Chala Lufu Grottoes belongs to the Tang and grotto group of Chengguan District. Chala Lufu Grottoes joined the national list in 2019 near Lhasa City. Records for Chala Lufu Grottoes place it in Chengguan District, Lhasa City.
+Chala Lufu Grottoes represents Mural heritage in Chengguan District, Lhasa City. Chala Lufu Grottoes belongs to the Tang and grotto group of Chengguan District. Chala Lufu Grottoes joined the national list in 2019 near Lhasa City. Records for Chala Lufu Grottoes place it in Chengguan District, Lhasa City.
 
 ## History
-Chala Lufu Grottoes reflects Tang and life in Chengguan District. Local records place Chala Lufu Grottoes within Chengguan District history.
+Chala Lufu Grottoes reflects Tang and life in Chengguan District. Local records place Chala Lufu Grottoes within Chengguan District history. Chala Lufu Grottoes is recorded as Tang and grotto in Chengguan District.
 
 ## Architecture
 Chala Lufu Grottoes shows Tang and grotto features in Chengguan District. Chala Lufu Grottoes reflects Tang and craft in Lhasa City and Chengguan District.

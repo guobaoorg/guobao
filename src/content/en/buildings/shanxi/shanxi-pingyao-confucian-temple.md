@@ -26,13 +26,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Pingyao Confucian Temple is located at 37.1997 N, 112.1840 E in Pingyao County, Jinzhong City, Shanxi Province. Pingyao Confucian Temple is associated with Gable and in Pingyao County. Pingyao Confucian Temple joined the national list in 2001 near Jinzhong City. Pingyao Confucian Temple lies within Shanxi Province at 37.1997 N, 112.1840 E. Pingyao Confucian Temple carries Gable and heritage in Pingyao County, Jinzhong City.
+Pingyao Confucian Temple is a Jin-Qing building in Pingyao County, Jinzhong City, Shanxi Province. Pingyao Confucian Temple is associated with Gable and in Pingyao County. Pingyao Confucian Temple joined the national list in 2001 near Jinzhong City. Pingyao Confucian Temple belongs to the Jin-Qing building heritage of Shanxi Province. Pingyao Confucian Temple carries Gable and heritage in Pingyao County, Jinzhong City.
 
 ## History
 Records in Jinzhong City document Pingyao Confucian Temple and Pingyao County history. Local records place Pingyao Confucian Temple within Pingyao County history. Pingyao Confucian Temple grew alongside Jinzhong City and Pingyao County. Pingyao Confucian Temple reflects Jin-Qing building practice in Pingyao County. Records for Pingyao Confucian Temple place it in Pingyao County, Jinzhong City.
 
 ## Architecture
-At 37.1997 N, 112.1840 E, Pingyao Confucian Temple shows building form. Pingyao Confucian Temple combines Gable and with Jin-Qing building work in Pingyao County. Pingyao Confucian Temple reflects Jin-Qing craft in Jinzhong City and Pingyao County. Pingyao Confucian Temple remains a building landmark in Pingyao County, Jinzhong City. Pingyao Confucian Temple and Jinzhong City heritage groups share Gable and links.
+Pingyao Confucian Temple shows Jin-Qing building form in Pingyao County. Pingyao Confucian Temple combines Gable and with Jin-Qing building work in Pingyao County. Pingyao Confucian Temple reflects Jin-Qing craft in Jinzhong City and Pingyao County. Pingyao Confucian Temple remains a building landmark in Pingyao County, Jinzhong City. Pingyao Confucian Temple and Jinzhong City heritage groups share Gable and links.
 
 ## Features
 Pingyao Confucian Temple links Pingyao County with Jinzhong City history. Pingyao Confucian Temple connects Gable and heritage with Jinzhong City and Pingyao County. Study of Pingyao Confucian Temple links Gable and with Pingyao County history. Pingyao Confucian Temple is recorded as Jin-Qing building in Pingyao County.

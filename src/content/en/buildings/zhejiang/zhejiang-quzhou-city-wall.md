@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Quzhou City Wall represents City Wall heritage in Kecheng District, Quzhou City. Quzhou City Wall lies in Zhejiang Province, within Quzhou City and Kecheng District. Quzhou City Wall joined the national list in 2006 near Quzhou City. Records for Quzhou City Wall place it in Kecheng District, Quzhou City.
+Quzhou City Wall is a Ming-Qing building recorded in Quzhou City. Quzhou City Wall lies in Zhejiang Province, within Quzhou City and Kecheng District. Quzhou City Wall joined the national list in 2006 near Quzhou City. Records for Quzhou City Wall place it in Kecheng District, Quzhou City.
 
 ## History
 Quzhou City Wall in Kecheng District spans the Ming-Qing era. Quzhou City Wall grew alongside Quzhou City and Kecheng District. Quzhou City Wall carries City Wall heritage in Kecheng District, Quzhou City.

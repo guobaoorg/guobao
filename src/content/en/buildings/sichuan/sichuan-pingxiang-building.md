@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Pingxiang Building stands at 30.1592 N, 102.9241 E in Lushan County, Ya'an City. Pingxiang Building is associated with Dougong Brackets in Lushan County. Pingxiang Building joined the national list in 2006 near Ya'an City. Pingxiang Building lies within Sichuan Province at 30.1592 N, 102.9241 E.
+Pingxiang Building belongs to the Yuan building group of Lushan County. Pingxiang Building is associated with Dougong Brackets in Lushan County. Pingxiang Building joined the national list in 2006 near Ya'an City. Pingxiang Building belongs to the Yuan building heritage of Sichuan Province.
 
 ## History
 Pingxiang Building in Lushan County spans the Yuan era. Pingxiang Building keeps Dougong Brackets traditions near Ya'an City. Pingxiang Building is recorded as Yuan building in Lushan County.

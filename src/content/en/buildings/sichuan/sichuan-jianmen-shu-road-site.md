@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Jianmen Shu Road Site represents Military Site heritage in Jiange County, Guangyuan City. Jianmen Shu Road Site lies in Sichuan Province, within Guangyuan City and Jiange County. Jianmen Shu Road Site joined the national list in 2006 near Guangyuan City. Jianmen Shu Road Site reflects Warring-States building practice in Jiange County.
+Jianmen Shu Road Site is a Warring-States site recorded in Guangyuan City. Jianmen Shu Road Site lies in Sichuan Province, within Guangyuan City and Jiange County. Jianmen Shu Road Site joined the national list in 2006 near Guangyuan City. Jianmen Shu Road Site reflects Warring-States building practice in Jiange County.
 
 ## History
-Jianmen Shu Road Site has Warring-States origins in Guangyuan City. Local records place Jianmen Shu Road Site within Jiange County history.
+Jianmen Shu Road Site has Warring-States origins in Guangyuan City. Local records place Jianmen Shu Road Site within Jiange County history. Jianmen Shu Road Site belongs to the Warring-States site heritage of Sichuan Province.
 
 ## Architecture
-At 32.2133 N, 105.5637 E, Jianmen Shu Road Site shows site form. Jianmen Shu Road Site sits in Jiange County with Military Site features.
+Jianmen Shu Road Site shows Warring-States site form in Jiange County. Jianmen Shu Road Site sits in Jiange County with Military Site features.
 
 ## Features
 Jianmen Shu Road Site stands as a Warring-States site in Guangyuan City. Protecting Jianmen Shu Road Site shapes Jiange County and Guangyuan City.

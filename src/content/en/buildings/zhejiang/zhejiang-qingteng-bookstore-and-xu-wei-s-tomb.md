@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qingteng Bookstore and Xu Wei's Tomb is a Ming building in Yuecheng District, Shaoxing City, Zhejiang Province. Qingteng Bookstore and Xu Wei's Tomb is associated with Celebrity Former in Yuecheng District. Qingteng Bookstore and Xu Wei's Tomb joined the national list in 2006 near Shaoxing City. Qingteng Bookstore and Xu Wei's Tomb lies within Zhejiang Province at 29.9976 N, 120.5746 E.
+Qingteng Bookstore and Xu Wei's Tomb represents Celebrity Former heritage in Yuecheng District, Shaoxing City. Qingteng Bookstore and Xu Wei's Tomb is associated with Celebrity Former in Yuecheng District. Qingteng Bookstore and Xu Wei's Tomb joined the national list in 2006 near Shaoxing City. Qingteng Bookstore and Xu Wei's Tomb belongs to the Ming building heritage of Zhejiang Province.
 
 ## History
 Qingteng Bookstore and Xu Wei's Tomb has Ming origins in Shaoxing City. Qingteng Bookstore and Xu Wei's Tomb grew alongside Shaoxing City and Yuecheng District. Qingteng Bookstore and Xu Wei's Tomb is recorded as Ming building in Yuecheng District.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Pingyao City Building stands at 37.1890 N, 112.1698 E in Pingyao County, Jinzhong City. Pingyao City Building preserves Gable and features in Pingyao County. Pingyao City Building joined the national list in 2013 near Jinzhong City. Pingyao City Building lies within Shanxi Province at 37.1890 N, 112.1698 E.
+Pingyao City Building belongs to the Qing building group of Pingyao County. Pingyao City Building preserves Gable and features in Pingyao County. Pingyao City Building joined the national list in 2013 near Jinzhong City. Pingyao City Building belongs to the Qing building heritage of Shanxi Province.
 
 ## History
 Pingyao City Building in Pingyao County spans the Qing era. Pingyao City Building keeps Gable and traditions near Jinzhong City. Pingyao City Building remains a building landmark in Pingyao County, Jinzhong City.

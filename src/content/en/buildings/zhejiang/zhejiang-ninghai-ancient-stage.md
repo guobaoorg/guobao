@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Ninghai Ancient Stage represents Wood Carving heritage in Ninghai County, Ningbo City. Ninghai Ancient Stage belongs to the Republic building group of Ninghai County. Ninghai Ancient Stage joined the national list in 2006 near Ningbo City. Ninghai Ancient Stage reflects Republic building practice in Ninghai County.
+Ninghai Ancient Stage is a Republic building recorded in Ningbo City. Ninghai Ancient Stage belongs to the Republic building group of Ninghai County. Ninghai Ancient Stage joined the national list in 2006 near Ningbo City. Ninghai Ancient Stage reflects Republic building practice in Ninghai County.
 
 ## History
-Records in Ningbo City document Ninghai Ancient Stage and Ninghai County history. Ninghai Ancient Stage shaped the Ninghai County landscape across the Republic era. Ninghai Ancient Stage lies within Zhejiang Province at 29.3745 N, 121.2753 E.
+Records in Ningbo City document Ninghai Ancient Stage and Ninghai County history. Ninghai Ancient Stage shaped the Ninghai County landscape across the Republic era. Ninghai Ancient Stage belongs to the Republic building heritage of Zhejiang Province.
 
 ## Architecture
 Ninghai Ancient Stage preserves Wood Carving details in Ningbo City. Ninghai Ancient Stage combines Wood Carving with Republic building work in Ninghai County.

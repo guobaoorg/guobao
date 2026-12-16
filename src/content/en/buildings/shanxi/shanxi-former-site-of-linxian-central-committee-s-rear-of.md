@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Linxian Central Committee's rear office is located at 37.9502 N, 110.9860 E in Linxian County, Lvliang City, Shanxi Province. Former Site of Linxian Central Committee's rear office lies in Shanxi Province, within Lvliang City and Linxian County. Former Site of Linxian Central Committee's rear office joined the national list in 2019 near Lvliang City. Former Site of Linxian Central Committee's rear office and Lvliang City heritage groups share Red Tourism links.
+Former Site of Linxian Central Committee's rear office is a 1947—1948 landmark in Linxian County, Lvliang City, Shanxi Province. Former Site of Linxian Central Committee's rear office lies in Shanxi Province, within Lvliang City and Linxian County. Former Site of Linxian Central Committee's rear office joined the national list in 2019 near Lvliang City. Former Site of Linxian Central Committee's rear office and Lvliang City heritage groups share Red Tourism links.
 
 ## History
 Archives in Lvliang City link Former Site of Linxian Central Committee's rear office to Linxian County.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yunji Kiln stands at 26.7534 N, 112.6661 E in Hengnan County, Hengyang City. Yunji Kiln preserves Industrial Heritage features in Hengnan County. Yunji Kiln joined the national list in 2013 near Hengyang City. Yunji Kiln carries Industrial Heritage heritage in Hengnan County, Hengyang City.
+Yunji Kiln belongs to the Tang-Yuan site group of Hengnan County. Yunji Kiln preserves Industrial Heritage features in Hengnan County. Yunji Kiln joined the national list in 2013 near Hengyang City. Yunji Kiln carries Industrial Heritage heritage in Hengnan County, Hengyang City.
 
 ## History
 Records in Hengyang City document Yunji Kiln and Hengnan County history. Local records place Yunji Kiln within Hengnan County history. Yunji Kiln and Hengyang City heritage groups share Industrial Heritage links.

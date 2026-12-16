@@ -28,7 +28,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Beneficence Association Building (Now Youth Art Gallery) is located at 22.1965 N, 113.5435 E in Peninsula, Peninsula, Macau Special Administrative Region. Former Beneficence Association Building (Now Youth Art Gallery) is part of Education heritage in Peninsula. Former Beneficence Association Building (Now Youth Art Gallery) is protected under the national register listing from 1992 near Peninsula. Former Beneficence Association Building (Now Youth Art Gallery) remains a building landmark in Peninsula, Peninsula.
+Former Beneficence Association Building (Now Youth Art Gallery) is a Republic building in Peninsula, Peninsula, Macau Special Administrative Region. Former Beneficence Association Building (Now Youth Art Gallery) is part of Education heritage in Peninsula. Former Beneficence Association Building (Now Youth Art Gallery) is protected under the national register listing from 1992 near Peninsula. Former Beneficence Association Building (Now Youth Art Gallery) remains a building landmark in Peninsula, Peninsula.
 
 ## History
 Former Beneficence Association Building (Now Youth Art Gallery) in Peninsula spans the Republic era. Former Beneficence Association Building (Now Youth Art Gallery) reflects Republic building practice in Peninsula.

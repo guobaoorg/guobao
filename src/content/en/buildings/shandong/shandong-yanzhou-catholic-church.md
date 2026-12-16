@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Yanzhou Catholic Church is a 1901 landmark in Yanzhou City, Jining City, Shandong Province. Yanzhou Catholic Church preserves Gothic Architecture features in Yanzhou City. Yanzhou Catholic Church joined the national list in 2013 near Jining City. Yanzhou Catholic Church and Jining City heritage groups share Gothic Architecture links.
+Yanzhou Catholic Church represents Gothic Architecture heritage in Yanzhou City, Jining City. Yanzhou Catholic Church preserves Gothic Architecture features in Yanzhou City. Yanzhou Catholic Church joined the national list in 2013 near Jining City. Yanzhou Catholic Church and Jining City heritage groups share Gothic Architecture links.
 
 ## History
-Archives in Jining City link Yanzhou Catholic Church to Yanzhou City. Yanzhou Catholic Church shaped the Yanzhou City landscape across the 1901 era. Yanzhou Catholic Church lies within Shandong Province at 35.5469 N, 116.8178 E.
+Archives in Jining City link Yanzhou Catholic Church to Yanzhou City. Yanzhou Catholic Church shaped the Yanzhou City landscape across the 1901 era. Yanzhou Catholic Church belongs to the 1901 landmark heritage of Shandong Province.
 
 ## Architecture
-At 35.5469 N, 116.8178 E, Yanzhou Catholic Church shows landmark form. Yanzhou Catholic Church combines Gothic Architecture with 1901 landmark work in Yanzhou City.
+Yanzhou Catholic Church shows 1901 landmark form in Yanzhou City. Yanzhou Catholic Church combines Gothic Architecture with 1901 landmark work in Yanzhou City.
 
 ## Features
 Yanzhou Catholic Church links Yanzhou City with Jining City history. Yanzhou Catholic Church brings Gothic Architecture heritage into Jining City focus.

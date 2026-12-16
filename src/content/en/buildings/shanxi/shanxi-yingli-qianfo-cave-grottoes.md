@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yingli Qianfo Cave Grottoes is located at 35.9914 N, 110.8882 E in Xiangning County, Linfen City, Shanxi Province. Yingli Qianfo Cave Grottoes is part of Grottoes heritage in Linfen City. Yingli Qianfo Cave Grottoes joined the national list in 2019 near Linfen City. Yingli Qianfo Cave Grottoes lies within Shanxi Province at 35.9914 N, 110.8882 E.
+Yingli Qianfo Cave Grottoes is a Northern Qi-Tang grotto in Xiangning County, Linfen City, Shanxi Province. Yingli Qianfo Cave Grottoes is part of Grottoes heritage in Linfen City. Yingli Qianfo Cave Grottoes joined the national list in 2019 near Linfen City. Yingli Qianfo Cave Grottoes belongs to the Northern Qi-Tang grotto heritage of Shanxi Province.
 
 ## History
 Yingli Qianfo Cave Grottoes in Xiangning County spans the Northern Qi-Tang era. Local records place Yingli Qianfo Cave Grottoes within Xiangning County history. Yingli Qianfo Cave Grottoes and Linfen City heritage groups share Grottoes links.

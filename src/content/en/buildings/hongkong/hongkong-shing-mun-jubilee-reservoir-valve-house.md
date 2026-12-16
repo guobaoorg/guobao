@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shing Mun (Jubilee) Reservoir Valve House is a 1843-1847 factory in Kuiqing District, Kuiqing District, Hong Kong Special Administrative Region. Shing Mun (Jubilee) Reservoir Valve House lies in Hong Kong Special Administrative Region, within Kuiqing District and Kuiqing District. Shing Mun (Jubilee) Reservoir Valve House is protected under the national register listing from 1994 near Kuiqing District. Shing Mun (Jubilee) Reservoir Valve House and Kuiqing District heritage groups share Brick and links.
+Shing Mun (Jubilee) Reservoir Valve House represents Brick and heritage in Kuiqing District, Kuiqing District. Shing Mun (Jubilee) Reservoir Valve House lies in Hong Kong Special Administrative Region, within Kuiqing District and Kuiqing District. Shing Mun (Jubilee) Reservoir Valve House is protected under the national register listing from 1994 near Kuiqing District. Shing Mun (Jubilee) Reservoir Valve House and Kuiqing District heritage groups share Brick and links.
 
 ## History
 Shing Mun (Jubilee) Reservoir Valve House has 1843-1847 origins in Kuiqing District. Local records place Shing Mun (Jubilee) Reservoir Valve House within Kuiqing District history.

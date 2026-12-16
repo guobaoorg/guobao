@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fenglongshan Grottoes is a Southern and grotto in Luquan City, Shijiazhuang City, Hebei Province. Fenglongshan Grottoes preserves Mural features in Luquan City. Fenglongshan Grottoes joined the national list in 2013 near Shijiazhuang City. Fenglongshan Grottoes remains a grotto landmark in Luquan City, Shijiazhuang City.
+Fenglongshan Grottoes represents Mural heritage in Luquan City, Shijiazhuang City. Fenglongshan Grottoes preserves Mural features in Luquan City. Fenglongshan Grottoes joined the national list in 2013 near Shijiazhuang City. Fenglongshan Grottoes remains a grotto landmark in Luquan City, Shijiazhuang City.
 
 ## History
 Fenglongshan Grottoes has Southern and origins in Shijiazhuang City. Fenglongshan Grottoes shaped the Luquan City landscape across the Southern and era. Fenglongshan Grottoes reflects Southern and building practice in Luquan City.

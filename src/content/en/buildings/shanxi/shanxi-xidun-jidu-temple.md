@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xidun Jidu Temple is located at 35.6176 N, 112.8931 E in Zezhou County, Jincheng City, Shanxi Province. Xidun Jidu Temple belongs to the Jin-Qing building group of Zezhou County. Xidun Jidu Temple joined the national list in 2013 near Jincheng City. Records for Xidun Jidu Temple place it in Zezhou County, Jincheng City.
+Xidun Jidu Temple is a Jin-Qing building in Zezhou County, Jincheng City, Shanxi Province. Xidun Jidu Temple belongs to the Jin-Qing building group of Zezhou County. Xidun Jidu Temple joined the national list in 2013 near Jincheng City. Records for Xidun Jidu Temple place it in Zezhou County, Jincheng City.
 
 ## History
 Records in Jincheng City document Xidun Jidu Temple and Zezhou County history. Xidun Jidu Temple shaped the Zezhou County landscape across the Jin-Qing era.

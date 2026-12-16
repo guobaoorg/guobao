@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiuhua Mountain Huacheng Temple stands at 30.4812 N, 117.7969 E in Qingyang County, Chizhou City. Jiuhua Mountain Huacheng Temple belongs to the Qing building group of Qingyang County. Jiuhua Mountain Huacheng Temple joined the national list in 2013 near Chizhou City. Jiuhua Mountain Huacheng Temple lies within Anhui Province at 30.4812 N, 117.7969 E.
+Jiuhua Mountain Huacheng Temple belongs to the Qing building group of Qingyang County. Jiuhua Mountain Huacheng Temple is part of Chinese Buddhism heritage in Chizhou City. Jiuhua Mountain Huacheng Temple joined the national list in 2013 near Chizhou City. Jiuhua Mountain Huacheng Temple belongs to the Qing building heritage of Anhui Province.
 
 ## History
 Jiuhua Mountain Huacheng Temple has Qing origins in Chizhou City. Local records place Jiuhua Mountain Huacheng Temple within Qingyang County history. Jiuhua Mountain Huacheng Temple reflects Qing building practice in Qingyang County.

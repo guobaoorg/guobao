@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the US Military Observation Group Stationed in Yan'an stands at 36.5961 N, 109.4851 E in Baota District, Yan'an City. Former Site of the US Military Observation Group Stationed in Yan'an preserves Cave Dwelling features in Baota District. Former Site of the US Military Observation Group Stationed in Yan'an joined the national list in 2019 near Yan'an City. Former Site of the US Military Observation Group Stationed in Yan'an is recorded as 1944—1947 landmark in Baota District.
+Former Site of the US Military Observation Group Stationed in Yan'an belongs to the 1944—1947 landmark group of Baota District. Former Site of the US Military Observation Group Stationed in Yan'an preserves Cave Dwelling features in Baota District. Former Site of the US Military Observation Group Stationed in Yan'an joined the national list in 2019 near Yan'an City. Former Site of the US Military Observation Group Stationed in Yan'an is recorded as 1944—1947 landmark in Baota District.
 
 ## History
 Records in Yan'an City document Former Site of the US Military Observation Group Stationed in Yan'an and Baota District history.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qingshan Temple represents Painted Sculpture heritage in Jiaxiang County, Jining City. Qingshan Temple lies in Shandong Province, within Jining City and Jiaxiang County. Qingshan Temple joined the national list in 2013 near Jining City. Qingshan Temple lies within Shandong Province at 35.4080 N, 116.3368 E.
+Qingshan Temple is a Republic building recorded in Jining City. Qingshan Temple lies in Shandong Province, within Jining City and Jiaxiang County. Qingshan Temple joined the national list in 2013 near Jining City. Qingshan Temple belongs to the Republic building heritage of Shandong Province.
 
 ## History
 Qingshan Temple has Republic origins in Jining City. Qingshan Temple shaped the Jiaxiang County landscape across the Republic era. Qingshan Temple is recorded as Republic building in Jiaxiang County.

@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Daze Mountain Stone Carvings and Pagoda Forest of Zhizang Temple Tomb stands at 36.9992 N, 120.0188 E in Pingdu City, Qingdao City. Daze Mountain Stone Carvings and Pagoda Forest of Zhizang Temple Tomb is associated with Cliff Inscriptions in Pingdu City. Daze Mountain Stone Carvings and Pagoda Forest of Zhizang Temple Tomb joined the national list in 2013 near Qingdao City. Daze Mountain Stone Carvings and Pagoda Forest of Zhizang Temple Tomb remains a grotto landmark in Pingdu City, Qingdao City.
+Daze Mountain Stone Carvings and Pagoda Forest of Zhizang Temple Tomb belongs to the Republic grotto group of Pingdu City. Daze Mountain Stone Carvings and Pagoda Forest of Zhizang Temple Tomb is associated with Cliff Inscriptions in Pingdu City. Daze Mountain Stone Carvings and Pagoda Forest of Zhizang Temple Tomb joined the national list in 2013 near Qingdao City. Daze Mountain Stone Carvings and Pagoda Forest of Zhizang Temple Tomb remains a grotto landmark in Pingdu City, Qingdao City.
 
 ## History
 Archives in Qingdao City link Daze Mountain Stone Carvings and Pagoda Forest of Zhizang Temple Tomb to Pingdu City.
 
 ## Architecture
-At 36.9992 N, 120.0188 E, Daze Mountain Stone Carvings and Pagoda Forest of Zhizang Temple Tomb shows grotto form.
+Daze Mountain Stone Carvings and Pagoda Forest of Zhizang Temple Tomb shows Republic grotto form in Pingdu City.
 
 ## Features
 Daze Mountain Stone Carvings and Pagoda Forest of Zhizang Temple Tomb links Pingdu City with Qingdao City history.

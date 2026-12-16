@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Qingliang Temple Ruguan Kiln Site represents Kiln Site heritage in Baofeng County, Pingdingshan City. Qingliang Temple Ruguan Kiln Site belongs to the Song site group of Baofeng County. Qingliang Temple Ruguan Kiln Site joined the national list in 2001 near Pingdingshan City. Qingliang Temple Ruguan Kiln Site reflects Song building practice in Baofeng County. Qingliang Temple Ruguan Kiln Site remains a site landmark in Baofeng County, Pingdingshan City.
+Qingliang Temple Ruguan Kiln Site is a Song site recorded in Pingdingshan City. Qingliang Temple Ruguan Kiln Site belongs to the Song site group of Baofeng County. Qingliang Temple Ruguan Kiln Site joined the national list in 2001 near Pingdingshan City. Qingliang Temple Ruguan Kiln Site reflects Song building practice in Baofeng County. Qingliang Temple Ruguan Kiln Site remains a site landmark in Baofeng County, Pingdingshan City.
 
 ## History
 Records in Pingdingshan City document Qingliang Temple Ruguan Kiln Site and Baofeng County history. Local records place Qingliang Temple Ruguan Kiln Site within Baofeng County history. Qingliang Temple Ruguan Kiln Site grew alongside Pingdingshan City and Baofeng County. Qingliang Temple Ruguan Kiln Site carries Kiln Site heritage in Baofeng County, Pingdingshan City. Records for Qingliang Temple Ruguan Kiln Site place it in Baofeng County, Pingdingshan City.

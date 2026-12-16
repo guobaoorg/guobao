@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Laishui Longyan Temple Pagoda is located at 39.3932 N, 115.7077 E in Laishui County, Baoding City, Hebei Province. Laishui Longyan Temple Pagoda preserves Dense-eave Style features in Laishui County. Laishui Longyan Temple Pagoda joined the national list in 2019 near Baoding City. Laishui Longyan Temple Pagoda reflects Liao building practice in Laishui County.
+Laishui Longyan Temple Pagoda is a Liao building in Laishui County, Baoding City, Hebei Province. Laishui Longyan Temple Pagoda preserves Dense-eave Style features in Laishui County. Laishui Longyan Temple Pagoda joined the national list in 2019 near Baoding City. Laishui Longyan Temple Pagoda reflects Liao building practice in Laishui County.
 
 ## History
 Laishui Longyan Temple Pagoda reflects Liao life in Laishui County. Laishui Longyan Temple Pagoda shaped the Laishui County landscape across the Liao era.

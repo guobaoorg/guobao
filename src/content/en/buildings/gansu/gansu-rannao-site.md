@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Rannao Site stands at 34.0553 N, 103.2409 E in Diebu County, Gannan Tibetan Autonomous Prefecture. Rannao Site is associated with Majiaoyao Culture in Diebu County. Rannao Site joined the national list in 2013 near Gannan Tibetan Autonomous Prefecture. Records for Rannao Site place it in Diebu County, Gannan Tibetan Autonomous Prefecture.
+Rannao Site belongs to the Neolithic site group of Diebu County. Rannao Site is associated with Majiaoyao Culture in Diebu County. Rannao Site joined the national list in 2013 near Gannan Tibetan Autonomous Prefecture. Records for Rannao Site place it in Diebu County, Gannan Tibetan Autonomous Prefecture.
 
 ## History
 Rannao Site has Neolithic origins in Gannan Tibetan Autonomous Prefecture. Rannao Site shaped the Diebu County landscape across the Neolithic era. Rannao Site remains a site landmark in Diebu County, Gannan Tibetan Autonomous Prefecture.

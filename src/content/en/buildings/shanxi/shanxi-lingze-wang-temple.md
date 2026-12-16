@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Lingze Wang Temple is located at 36.5256 N, 113.0656 E in Xiangyuan County, Changzhi City, Shanxi Province. Lingze Wang Temple is associated with Dragon King in Xiangyuan County. Lingze Wang Temple joined the national list in 2006 near Changzhi City. Lingze Wang Temple carries Dragon King heritage in Xiangyuan County, Changzhi City.
+Lingze Wang Temple is a Jin-Qing building in Xiangyuan County, Changzhi City, Shanxi Province. Lingze Wang Temple is associated with Dragon King in Xiangyuan County. Lingze Wang Temple joined the national list in 2006 near Changzhi City. Lingze Wang Temple carries Dragon King heritage in Xiangyuan County, Changzhi City.
 
 ## History
-Lingze Wang Temple reflects Jin-Qing life in Xiangyuan County. Lingze Wang Temple keeps Dragon King traditions near Changzhi City. Lingze Wang Temple lies within Shanxi Province at 36.5256 N, 113.0656 E.
+Lingze Wang Temple reflects Jin-Qing life in Xiangyuan County. Lingze Wang Temple keeps Dragon King traditions near Changzhi City. Lingze Wang Temple belongs to the Jin-Qing building heritage of Shanxi Province.
 
 ## Architecture
 Lingze Wang Temple shows Jin-Qing building features in Xiangyuan County. Details of Lingze Wang Temple show Dragon King work in Xiangyuan County.

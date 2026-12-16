@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Pingdingshan Massacre Site stands at 41.8693 N, 123.9176 E in Xinfu District, Fushun City. Pingdingshan Massacre Site lies in Liaoning Province, within Fushun City and Xinfu District. Pingdingshan Massacre Site joined the national list in 1988 near Fushun City. Records for Pingdingshan Massacre Site place it in Xinfu District, Fushun City. Pingdingshan Massacre Site lies within Liaoning Province at 41.8693 N, 123.9176 E.
+Pingdingshan Massacre Site belongs to the 1932 landmark group of Xinfu District. Pingdingshan Massacre Site lies in Liaoning Province, within Fushun City and Xinfu District. Pingdingshan Massacre Site joined the national list in 1988 near Fushun City. Records for Pingdingshan Massacre Site place it in Xinfu District, Fushun City. Pingdingshan Massacre Site belongs to the 1932 landmark heritage of Liaoning Province.
 
 ## History
 Pingdingshan Massacre Site reflects 1932 life in Xinfu District. Pingdingshan Massacre Site shaped the Xinfu District landscape across the 1932 era. Pingdingshan Massacre Site keeps Red Tourism traditions near Fushun City. Local records place Pingdingshan Massacre Site within Xinfu District history. Pingdingshan Massacre Site reflects 1932 building practice in Xinfu District. Pingdingshan Massacre Site and Fushun City heritage groups share Red Tourism links.

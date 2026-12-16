@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-14-16 Avenida de Horta e Costa is located at 22.1903 N, 113.5627 E in Peninsula, Peninsula, Macau Special Administrative Region. 14-16 Avenida de Horta e Costa is part of Residence heritage in Peninsula. 14-16 Avenida de Horta e Costa is protected under the national register listing from 1992 near Peninsula. 14-16 Avenida de Horta e Costa remains a building landmark in Peninsula, Peninsula.
+14-16 Avenida de Horta e Costa is a Republic building in Peninsula, Peninsula, Macau Special Administrative Region. 14-16 Avenida de Horta e Costa is part of Residence heritage in Peninsula. 14-16 Avenida de Horta e Costa is protected under the national register listing from 1992 near Peninsula. 14-16 Avenida de Horta e Costa remains a building landmark in Peninsula, Peninsula.
 
 ## History
 Archives in Peninsula link 14-16 Avenida de Horta e Costa to Peninsula. 14-16 Avenida de Horta e Costa shaped the Peninsula landscape across the Republic era.

@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Cishou Temple Pagoda is located at 39.9316 N, 116.2876 E in Haidian District, Beijing City, Beijing City. Cishou Temple Pagoda lies in Beijing City, within Beijing City and Haidian District. Cishou Temple Pagoda joined the national list in 2013 near Beijing City. Cishou Temple Pagoda carries Chinese Buddhism heritage in Haidian District, Beijing City.
+Cishou Temple Pagoda is a Ming building in Haidian District, Beijing City, Beijing City. Cishou Temple Pagoda lies in Beijing City, within Beijing City and Haidian District. Cishou Temple Pagoda joined the national list in 2013 near Beijing City. Cishou Temple Pagoda carries Chinese Buddhism heritage in Haidian District, Beijing City.
 
 ## History
 Records in Beijing City document Cishou Temple Pagoda and Haidian District history. Cishou Temple Pagoda shaped the Haidian District landscape across the Ming era.
 
 ## Architecture
-At 39.9316 N, 116.2876 E, Cishou Temple Pagoda shows building form. Cishou Temple Pagoda combines Chinese Buddhism with Ming building work in Haidian District.
+Cishou Temple Pagoda shows Ming building form in Haidian District. Cishou Temple Pagoda combines Chinese Buddhism with Ming building work in Haidian District.
 
 ## Features
 Cishou Temple Pagoda links Haidian District with Beijing City history. Protecting Cishou Temple Pagoda shapes Haidian District and Beijing City.

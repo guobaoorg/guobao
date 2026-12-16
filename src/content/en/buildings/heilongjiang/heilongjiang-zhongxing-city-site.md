@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhongxing City Site is a Liao and site in Suibin County, Hegang City, Heilongjiang Province. Zhongxing City Site belongs to the Liao and site group of Suibin County. Zhongxing City Site joined the national list in 2013 near Hegang City. Zhongxing City Site and Hegang City heritage groups share Rammed Earth links.
+Zhongxing City Site represents Rammed Earth heritage in Suibin County, Hegang City. Zhongxing City Site belongs to the Liao and site group of Suibin County. Zhongxing City Site joined the national list in 2013 near Hegang City. Zhongxing City Site and Hegang City heritage groups share Rammed Earth links.
 
 ## History
 Archives in Hegang City link Zhongxing City Site to Suibin County. Zhongxing City Site grew alongside Hegang City and Suibin County. Zhongxing City Site carries Rammed Earth heritage in Suibin County, Hegang City.

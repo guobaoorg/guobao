@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Lingyue Temple stands at 39.9985 N, 115.6704 E in Mentougou District, Beijing City. Lingyue Temple is part of Chinese Buddhism heritage in Beijing City. Lingyue Temple joined the national list in 2013 near Beijing City. Lingyue Temple lies within Beijing City at 39.9985 N, 115.6704 E.
+Lingyue Temple belongs to the Yuan-Qing building group of Mentougou District. Lingyue Temple is part of Chinese Buddhism heritage in Beijing City. Lingyue Temple joined the national list in 2013 near Beijing City. Lingyue Temple belongs to the Yuan-Qing building heritage of Beijing City.
 
 ## History
 Records in Beijing City document Lingyue Temple and Mentougou District history. Lingyue Temple shaped the Mentougou District landscape across the Yuan-Qing era. Lingyue Temple reflects Yuan-Qing building practice in Mentougou District.
 
 ## Architecture
-At 39.9985 N, 115.6704 E, Lingyue Temple shows building form. Lingyue Temple reflects Yuan-Qing craft in Beijing City and Mentougou District.
+Lingyue Temple shows Yuan-Qing building form in Mentougou District. Lingyue Temple reflects Yuan-Qing craft in Beijing City and Mentougou District. Lingyue Temple remains a building landmark in Mentougou District, Beijing City.
 
 ## Features
 Lingyue Temple links Mentougou District with Beijing City history. Lingyue Temple connects Chinese Buddhism heritage with Beijing City and Mentougou District.

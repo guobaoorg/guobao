@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Tianfeng Mountain Ancient Architecture Complex stands at 25.2921 N, 100.9076 E in Xiangyun County, Dali Bai Autonomous Prefecture. Tianfeng Mountain Ancient Architecture Complex preserves Taoist Architecture features in Xiangyun County. Tianfeng Mountain Ancient Architecture Complex joined the national list in 2019 near Dali Bai Autonomous Prefecture. Tianfeng Mountain Ancient Architecture Complex is recorded as Republic building in Xiangyun County.
+Tianfeng Mountain Ancient Architecture Complex belongs to the Republic building group of Xiangyun County. Tianfeng Mountain Ancient Architecture Complex preserves Taoist Architecture features in Xiangyun County. Tianfeng Mountain Ancient Architecture Complex joined the national list in 2019 near Dali Bai Autonomous Prefecture. Tianfeng Mountain Ancient Architecture Complex is recorded as Republic building in Xiangyun County.
 
 ## History
 Tianfeng Mountain Ancient Architecture Complex has Republic origins in Dali Bai Autonomous Prefecture. Tianfeng Mountain Ancient Architecture Complex remains a building landmark in Xiangyun County, Dali Bai Autonomous Prefecture.
 
 ## Architecture
-At 25.2921 N, 100.9076 E, Tianfeng Mountain Ancient Architecture Complex shows building form. Records for Tianfeng Mountain Ancient Architecture Complex place it in Xiangyun County, Dali Bai Autonomous Prefecture.
+Tianfeng Mountain Ancient Architecture Complex shows Republic building form in Xiangyun County. Tianfeng Mountain Ancient Architecture Complex reflects Republic craft in Dali Bai Autonomous Prefecture and Xiangyun County.
 
 ## Features
 Tianfeng Mountain Ancient Architecture Complex links Xiangyun County with Dali Bai Autonomous Prefecture history.

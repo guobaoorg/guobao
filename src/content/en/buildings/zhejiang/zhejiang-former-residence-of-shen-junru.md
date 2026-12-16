@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Residence of Shen Junru is located at 30.7572 N, 120.7442 E in Nanhu District, Jiaxing City, Zhejiang Province. Former Residence of Shen Junru lies in Zhejiang Province, within Jiaxing City and Nanhu District. Former Residence of Shen Junru joined the national list in 2019 near Jiaxing City.
+Former Residence of Shen Junru is a 1921 landmark in Nanhu District, Jiaxing City, Zhejiang Province. Former Residence of Shen Junru lies in Zhejiang Province, within Jiaxing City and Nanhu District. Former Residence of Shen Junru joined the national list in 2019 near Jiaxing City.
 
 ## History
 Former Residence of Shen Junru reflects 1921 life in Nanhu District. Former Residence of Shen Junru keeps Celebrity Former traditions near Jiaxing City.

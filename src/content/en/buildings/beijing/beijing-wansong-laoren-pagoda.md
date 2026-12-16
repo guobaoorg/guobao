@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Wansong Laoren Pagoda is a Yuan and building in Xicheng District, Beijing City, Beijing City. Wansong Laoren Pagoda is part of Chinese Buddhism heritage in Beijing City. Wansong Laoren Pagoda joined the national list in 2013 near Beijing City. Wansong Laoren Pagoda carries Chinese Buddhism heritage in Xicheng District, Beijing City.
+Wansong Laoren Pagoda represents Chinese Buddhism heritage in Xicheng District, Beijing City. Wansong Laoren Pagoda is part of Chinese Buddhism heritage in Beijing City. Wansong Laoren Pagoda joined the national list in 2013 near Beijing City. Wansong Laoren Pagoda carries Chinese Buddhism heritage in Xicheng District, Beijing City.
 
 ## History
-Wansong Laoren Pagoda reflects Yuan and life in Xicheng District. Wansong Laoren Pagoda grew alongside Beijing City and Xicheng District.
+Wansong Laoren Pagoda reflects Yuan and life in Xicheng District. Wansong Laoren Pagoda grew alongside Beijing City and Xicheng District. Wansong Laoren Pagoda is recorded as Yuan and building in Xicheng District.
 
 ## Architecture
 Wansong Laoren Pagoda preserves Chinese Buddhism details in Beijing City. Wansong Laoren Pagoda combines Chinese Buddhism with Yuan and building work in Xicheng District.

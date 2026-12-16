@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Baili Temple stands at 32.0258 N, 99.7549 E in Ganzi County, Garze Tibetan Autonomous Prefecture. Baili Temple preserves Tibetan Buddhism features in Ganzi County. Baili Temple joined the national list in 2006 near Garze Tibetan Autonomous Prefecture. Baili Temple remains a landmark landmark in Ganzi County, Garze Tibetan Autonomous Prefecture.
+Baili Temple belongs to the 1936—1950 landmark group of Ganzi County. Baili Temple preserves Tibetan Buddhism features in Ganzi County. Baili Temple joined the national list in 2006 near Garze Tibetan Autonomous Prefecture. Baili Temple remains a landmark landmark in Ganzi County, Garze Tibetan Autonomous Prefecture.
 
 ## History
 Archives in Garze Tibetan Autonomous Prefecture link Baili Temple to Ganzi County. Baili Temple grew alongside Garze Tibetan Autonomous Prefecture and Ganzi County. Baili Temple carries Tibetan Buddhism heritage in Ganzi County, Garze Tibetan Autonomous Prefecture.

@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Changqing Lianhua Cave Grottoes Statues represents Grottoes heritage in Changqing District, Jinan City. Changqing Lianhua Cave Grottoes Statues is part of Grottoes heritage in Jinan City. Changqing Lianhua Cave Grottoes Statues joined the national list in 2013 near Jinan City. Changqing Lianhua Cave Grottoes Statues and Jinan City heritage groups share Grottoes links.
+Changqing Lianhua Cave Grottoes Statues is a Southern and grotto recorded in Jinan City. Changqing Lianhua Cave Grottoes Statues is part of Grottoes heritage in Jinan City. Changqing Lianhua Cave Grottoes Statues joined the national list in 2013 near Jinan City. Changqing Lianhua Cave Grottoes Statues and Jinan City heritage groups share Grottoes links.
 
 ## History
 Changqing Lianhua Cave Grottoes Statues has Southern and origins in Jinan City. Local records place Changqing Lianhua Cave Grottoes Statues within Changqing District history. Changqing Lianhua Cave Grottoes Statues reflects Southern and building practice in Changqing District.
 
 ## Architecture
-At 36.4637 N, 116.9461 E, Changqing Lianhua Cave Grottoes Statues shows grotto form.
+Changqing Lianhua Cave Grottoes Statues shows Southern and grotto form in Changqing District.
 
 ## Features
 Changqing Lianhua Cave Grottoes Statues connects Grottoes practice with Changqing District. Study of Changqing Lianhua Cave Grottoes Statues links Grottoes with Changqing District history.

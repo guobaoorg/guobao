@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Qishan Cliff Carvings is located at 30.6897 N, 117.5621 E in Guichi District, Chizhou City, Anhui Province. Qishan Cliff Carvings preserves Cliff Inscriptions features in Guichi District. Qishan Cliff Carvings joined the national list in 2013 near Chizhou City. Qishan Cliff Carvings is recorded as Republic grotto in Guichi District.
+Qishan Cliff Carvings is a Republic grotto in Guichi District, Chizhou City, Anhui Province. Qishan Cliff Carvings preserves Cliff Inscriptions features in Guichi District. Qishan Cliff Carvings joined the national list in 2013 near Chizhou City. Qishan Cliff Carvings is recorded as Republic grotto in Guichi District.
 
 ## History
 Records in Chizhou City document Qishan Cliff Carvings and Guichi District history. Qishan Cliff Carvings grew alongside Chizhou City and Guichi District. Qishan Cliff Carvings carries Cliff Inscriptions heritage in Guichi District, Chizhou City.

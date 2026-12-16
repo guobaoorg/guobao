@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Salazu Mosque Ancient Architecture Complex is a Qing building in Xunhua Sala Autonomous County, Haidong Prefecture, Qinghai Province. Salazu Mosque Ancient Architecture Complex is part of Wood Carving heritage in Haidong Prefecture. Salazu Mosque Ancient Architecture Complex joined the national list in 2013 near Haidong Prefecture. Salazu Mosque Ancient Architecture Complex reflects Qing building practice in Xunhua Sala Autonomous County.
+Salazu Mosque Ancient Architecture Complex represents Wood Carving heritage in Xunhua Sala Autonomous County, Haidong Prefecture. Salazu Mosque Ancient Architecture Complex is part of Wood Carving heritage in Haidong Prefecture. Salazu Mosque Ancient Architecture Complex joined the national list in 2013 near Haidong Prefecture. Salazu Mosque Ancient Architecture Complex reflects Qing building practice in Xunhua Sala Autonomous County.
 
 ## History
 Salazu Mosque Ancient Architecture Complex reflects Qing life in Xunhua Sala Autonomous County. Salazu Mosque Ancient Architecture Complex is recorded as Qing building in Xunhua Sala Autonomous County.

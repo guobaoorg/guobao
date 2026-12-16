@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Diji City is located at 35.4970 N, 112.5211 E in Yangcheng County, Jincheng City, Shanxi Province. Diji City is part of City Wall heritage in Jincheng City. Diji City joined the national list in 2006 near Jincheng City. Diji City lies within Shanxi Province at 35.4970 N, 112.5211 E.
+Diji City is a Ming building in Yangcheng County, Jincheng City, Shanxi Province. Diji City is part of City Wall heritage in Jincheng City. Diji City joined the national list in 2006 near Jincheng City. Diji City belongs to the Ming building heritage of Shanxi Province.
 
 ## History
 Archives in Jincheng City link Diji City to Yangcheng County. Local records place Diji City within Yangcheng County history. Diji City carries City Wall heritage in Yangcheng County, Jincheng City.

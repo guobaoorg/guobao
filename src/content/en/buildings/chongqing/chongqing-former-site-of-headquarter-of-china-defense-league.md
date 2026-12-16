@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Headquarter of China Defense League is located at 29.5570 N, 106.5451 E in Yuzhong District, Chongqing City, Chongqing City. Former Site of Headquarter of China Defense League lies in Chongqing City, within Chongqing City and Yuzhong District. Former Site of Headquarter of China Defense League joined the national list in 2013 near Chongqing City. Former Site of Headquarter of China Defense League remains a landmark landmark in Yuzhong District, Chongqing City.
+Former Site of Headquarter of China Defense League is a 1942—1945 landmark in Yuzhong District, Chongqing City, Chongqing City. Former Site of Headquarter of China Defense League lies in Chongqing City, within Chongqing City and Yuzhong District. Former Site of Headquarter of China Defense League joined the national list in 2013 near Chongqing City. Former Site of Headquarter of China Defense League remains a landmark landmark in Yuzhong District, Chongqing City.
 
 ## History
 Records in Chongqing City document Former Site of Headquarter of China Defense League and Yuzhong District history.

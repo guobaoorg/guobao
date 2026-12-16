@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xinjiang People's Theater stands at 43.7898 N, 87.6185 E in Tianshan District, Urumqi City. Xinjiang People's Theater is part of Red Tourism heritage in Urumqi City. Xinjiang People's Theater joined the national list in 2013 near Urumqi City. Xinjiang People's Theater reflects 1956 building practice in Tianshan District.
+Xinjiang People's Theater belongs to the 1956 landmark group of Tianshan District. Xinjiang People's Theater is part of Red Tourism heritage in Urumqi City. Xinjiang People's Theater joined the national list in 2013 near Urumqi City. Xinjiang People's Theater reflects 1956 building practice in Tianshan District.
 
 ## History
 Archives in Urumqi City link Xinjiang People's Theater to Tianshan District. Xinjiang People's Theater grew alongside Urumqi City and Tianshan District. Xinjiang People's Theater is recorded as 1956 landmark in Tianshan District.

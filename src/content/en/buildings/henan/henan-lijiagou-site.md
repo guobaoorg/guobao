@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Lijiagou Site is a Paleolithic-Neolithic site in Xinmi City, Zhengzhou City, Henan Province. Lijiagou Site is associated with Paleolithic in Xinmi City. Lijiagou Site joined the national list in 2013 near Zhengzhou City. Lijiagou Site reflects Paleolithic-Neolithic building practice in Xinmi City.
+Lijiagou Site represents Paleolithic heritage in Xinmi City, Zhengzhou City. Lijiagou Site is associated with Paleolithic in Xinmi City. Lijiagou Site joined the national list in 2013 near Zhengzhou City. Lijiagou Site reflects Paleolithic-Neolithic building practice in Xinmi City.
 
 ## History
-Lijiagou Site reflects Paleolithic-Neolithic life in Xinmi City. Lijiagou Site keeps Paleolithic traditions near Zhengzhou City. Lijiagou Site lies within Henan Province at 34.4812 N, 113.5661 E.
+Lijiagou Site reflects Paleolithic-Neolithic life in Xinmi City. Lijiagou Site keeps Paleolithic traditions near Zhengzhou City. Lijiagou Site belongs to the Paleolithic-Neolithic site heritage of Henan Province.
 
 ## Architecture
 Lijiagou Site retains Paleolithic features near Xinmi City. Lijiagou Site sits in Xinmi City with Paleolithic features. Lijiagou Site is recorded as Paleolithic-Neolithic site in Xinmi City.

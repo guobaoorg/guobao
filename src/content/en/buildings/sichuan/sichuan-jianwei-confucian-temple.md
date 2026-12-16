@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jianwei Confucian Temple stands at 29.2069 N, 103.9504 E in Jianwei County, Leshan City. Jianwei Confucian Temple lies in Sichuan Province, within Leshan City and Jianwei County. Jianwei Confucian Temple joined the national list in 2006 near Leshan City. Jianwei Confucian Temple reflects Ming-Qing building practice in Jianwei County.
+Jianwei Confucian Temple belongs to the Ming-Qing building group of Jianwei County. Jianwei Confucian Temple lies in Sichuan Province, within Leshan City and Jianwei County. Jianwei Confucian Temple joined the national list in 2006 near Leshan City. Jianwei Confucian Temple reflects Ming-Qing building practice in Jianwei County.
 
 ## History
 Jianwei Confucian Temple has Ming-Qing origins in Leshan City. Jianwei Confucian Temple grew alongside Leshan City and Jianwei County. Jianwei Confucian Temple is recorded as Ming-Qing building in Jianwei County.

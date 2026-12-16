@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of South Magazine is located at 38.8508 N, 121.2568 E in Lvshunkou District, Dalian City, Liaoning Province. Former Site of South Magazine belongs to the 1884 landmark group of Lvshunkou District. Former Site of South Magazine joined the national list in 2013 near Dalian City. Former Site of South Magazine and Dalian City heritage groups share Military Site links.
+Former Site of South Magazine is a 1884 landmark in Lvshunkou District, Dalian City, Liaoning Province. Former Site of South Magazine belongs to the 1884 landmark group of Lvshunkou District. Former Site of South Magazine joined the national list in 2013 near Dalian City. Former Site of South Magazine and Dalian City heritage groups share Military Site links.
 
 ## History
 Records in Dalian City document Former Site of South Magazine and Lvshunkou District history. Former Site of South Magazine carries Military Site heritage in Lvshunkou District, Dalian City.

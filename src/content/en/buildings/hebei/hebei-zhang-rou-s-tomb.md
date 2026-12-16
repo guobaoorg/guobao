@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhang Rou's Tomb stands at 39.0274 N, 115.3089 E in Mancheng County, Baoding City. Zhang Rou's Tomb preserves Celebrity Tomb features in Mancheng County. Zhang Rou's Tomb joined the national list in 2006 near Baoding City. Zhang Rou's Tomb is recorded as Yuan tomb in Mancheng County.
+Zhang Rou's Tomb belongs to the Yuan tomb group of Mancheng County. Zhang Rou's Tomb preserves Celebrity Tomb features in Mancheng County. Zhang Rou's Tomb joined the national list in 2006 near Baoding City. Zhang Rou's Tomb is recorded as Yuan tomb in Mancheng County.
 
 ## History
-Archives in Baoding City link Zhang Rou's Tomb to Mancheng County. Zhang Rou's Tomb keeps Celebrity Tomb traditions near Baoding City. Zhang Rou's Tomb lies within Hebei Province at 39.0274 N, 115.3089 E.
+Archives in Baoding City link Zhang Rou's Tomb to Mancheng County. Zhang Rou's Tomb keeps Celebrity Tomb traditions near Baoding City. Zhang Rou's Tomb belongs to the Yuan tomb heritage of Hebei Province.
 
 ## Architecture
 Zhang Rou's Tomb in Mancheng County shows tomb form from the Yuan era. Zhang Rou's Tomb remains a tomb landmark in Mancheng County, Baoding City.

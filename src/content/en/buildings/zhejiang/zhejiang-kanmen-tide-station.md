@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Kanmen Tide Station is a 1929 landmark in Yuhuan County, Taizhou City, Zhejiang Province. Kanmen Tide Station is part of Modern Historical heritage in Taizhou City. Kanmen Tide Station joined the national list in 2013 near Taizhou City. Kanmen Tide Station carries Modern Historical heritage in Yuhuan County, Taizhou City.
+Kanmen Tide Station represents Modern Historical heritage in Yuhuan County, Taizhou City. Kanmen Tide Station is part of Modern Historical heritage in Taizhou City. Kanmen Tide Station joined the national list in 2013 near Taizhou City. Kanmen Tide Station carries Modern Historical heritage in Yuhuan County, Taizhou City.
 
 ## History
 Kanmen Tide Station in Yuhuan County spans the 1929 era. Kanmen Tide Station keeps Modern Historical traditions near Taizhou City. Kanmen Tide Station reflects 1929 building practice in Yuhuan County.

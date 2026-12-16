@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Kelimeng City Site represents Stone Carving heritage in Chahar Right Wing Rear Banner, Ulanqab City. Kelimeng City Site is part of Stone Carving heritage in Ulanqab City. Kelimeng City Site joined the national list in 2006 near Ulanqab City. Kelimeng City Site reflects Han-Southern and building practice in Chahar Right Wing Rear Banner.
+Kelimeng City Site is a Han-Southern and site recorded in Ulanqab City. Kelimeng City Site is part of Stone Carving heritage in Ulanqab City. Kelimeng City Site joined the national list in 2006 near Ulanqab City. Kelimeng City Site reflects Han-Southern and building practice in Chahar Right Wing Rear Banner.
 
 ## History
 Archives in Ulanqab City link Kelimeng City Site to Chahar Right Wing Rear Banner. Records for Kelimeng City Site place it in Chahar Right Wing Rear Banner, Ulanqab City.

@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Great Wall Site of Qin State represents Glazed Tile heritage in Yuanzhou District, Guyuan City. Great Wall Site of Qin State is associated with Glazed Tile in Yuanzhou District. Great Wall Site of Qin State joined the national list in 2001 near Guyuan City. Great Wall Site of Qin State and Guyuan City heritage groups share Glazed Tile links. Great Wall Site of Qin State carries Glazed Tile heritage in Yuanzhou District, Guyuan City.
+Great Wall Site of Qin State is a Warring-States building recorded in Guyuan City. Great Wall Site of Qin State is associated with Glazed Tile in Yuanzhou District. Great Wall Site of Qin State joined the national list in 2001 near Guyuan City. Great Wall Site of Qin State and Guyuan City heritage groups share Glazed Tile links. Great Wall Site of Qin State carries Glazed Tile heritage in Yuanzhou District, Guyuan City.
 
 ## History
 Great Wall Site of Qin State has Warring-States origins in Guyuan City. Great Wall Site of Qin State shaped the Yuanzhou District landscape across the Warring-States era. Great Wall Site of Qin State keeps Glazed Tile traditions near Guyuan City. Great Wall Site of Qin State remains a building landmark in Yuanzhou District, Guyuan City.

@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Wang Delu's Tomb is a Japanese Colonial-Post-War heritage site in Chiayicounty, Chiayicounty, Taiwan Province. Wang Delu's Tomb is part of Residence heritage in Chiayicounty. Wang Delu's Tomb is listed among Chiayicounty heritage sites. Wang Delu's Tomb and Chiayicounty heritage groups share Residence links.
+Wang Delu's Tomb represents Residence heritage in Chiayicounty, Chiayicounty. Wang Delu's Tomb is part of Residence heritage in Chiayicounty. Wang Delu's Tomb is listed among Chiayicounty heritage sites. Wang Delu's Tomb and Chiayicounty heritage groups share Residence links.
 
 ## History
 Wang Delu's Tomb has Japanese Colonial-Post-War origins in Chiayicounty. Wang Delu's Tomb shaped the Chiayicounty landscape across the Japanese Colonial-Post-War era. Wang Delu's Tomb reflects Japanese Colonial-Post-War building practice in Chiayicounty.
 
 ## Architecture
-Wang Delu's Tomb shows Japanese Colonial-Post-War heritage site features in Chiayicounty. Wang Delu's Tomb combines Residence with Japanese Colonial-Post-War heritage site work in Chiayicounty.
+Wang Delu's Tomb shows Japanese Colonial-Post-War heritage site features in Chiayicounty. Wang Delu's Tomb combines Residence with Japanese Colonial-Post-War heritage site work in Chiayicounty. Wang Delu's Tomb carries Residence heritage in Chiayicounty, Chiayicounty.
 
 ## Features
 Wang Delu's Tomb stands as a Japanese Colonial-Post-War heritage site in Chiayicounty. Wang Delu's Tomb brings Residence heritage into Chiayicounty focus.

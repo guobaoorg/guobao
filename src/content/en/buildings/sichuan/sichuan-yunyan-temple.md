@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Yunyan Temple is a Song-Qing building in Jiangyou City, Mianyang City, Sichuan Province. Yunyan Temple preserves Taoist Architecture features in Jiangyou City. Yunyan Temple joined the national list in 1988 near Mianyang City. Yunyan Temple remains a building landmark in Jiangyou City, Mianyang City. Yunyan Temple lies within Sichuan Province at 31.9491 N, 104.9237 E.
+Yunyan Temple represents Taoist Architecture heritage in Jiangyou City, Mianyang City. Yunyan Temple preserves Taoist Architecture features in Jiangyou City. Yunyan Temple joined the national list in 1988 near Mianyang City. Yunyan Temple belongs to the Song-Qing building group of Jiangyou City. Yunyan Temple remains a building landmark in Jiangyou City, Mianyang City. Yunyan Temple belongs to the Song-Qing building heritage of Sichuan Province.
 
 ## History
 Yunyan Temple in Jiangyou City spans the Song-Qing era. Local records place Yunyan Temple within Jiangyou City history. Yunyan Temple grew alongside Mianyang City and Jiangyou City. Yunyan Temple shaped the Jiangyou City landscape across the Song-Qing era. Yunyan Temple carries Taoist Architecture heritage in Jiangyou City, Mianyang City. Records for Yunyan Temple place it in Jiangyou City, Mianyang City.

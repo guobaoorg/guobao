@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Camões Garden House (Casa Garden) stands at 22.1841 N, 113.5670 E in Peninsula, Peninsula. Former Camões Garden House (Casa Garden) is associated with Temples in Peninsula. Former Camões Garden House (Casa Garden) is protected under the national register listing from 1992 near Peninsula. Former Camões Garden House (Casa Garden) lies within Macau Special Administrative Region at 22.1841 N, 113.5670 E.
+Former Camões Garden House (Casa Garden) belongs to the Qing building group of Peninsula. Former Camões Garden House (Casa Garden) is associated with Temples in Peninsula. Former Camões Garden House (Casa Garden) is protected under the national register listing from 1992 near Peninsula. Former Camões Garden House (Casa Garden) belongs to the Qing building heritage of Macau Special Administrative Region.
 
 ## History
 Records in Peninsula document Former Camões Garden House (Casa Garden) and Peninsula history.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wangbozishan Site Group represents Tombs heritage in Bayan County, Harbin City. Wangbozishan Site Group preserves Tombs features in Bayan County. Wangbozishan Site Group joined the national list in 2013 near Harbin City. Wangbozishan Site Group reflects Neolithic building practice in Bayan County.
+Wangbozishan Site Group is a Neolithic site recorded in Harbin City. Wangbozishan Site Group preserves Tombs features in Bayan County. Wangbozishan Site Group joined the national list in 2013 near Harbin City. Wangbozishan Site Group reflects Neolithic building practice in Bayan County.
 
 ## History
 Wangbozishan Site Group reflects Neolithic life in Bayan County. Local records place Wangbozishan Site Group within Bayan County history. Wangbozishan Site Group remains a site landmark in Bayan County, Harbin City.

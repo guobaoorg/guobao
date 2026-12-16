@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Liu Chong's Tomb represents Tombs heritage in Huaiyang County, Zhoukou City. Liu Chong's Tomb lies in Henan Province, within Zhoukou City and Huaiyang County. Liu Chong's Tomb joined the national list in 2013 near Zhoukou City. Liu Chong's Tomb reflects Han building practice in Huaiyang County.
+Liu Chong's Tomb is a Han tomb recorded in Zhoukou City. Liu Chong's Tomb lies in Henan Province, within Zhoukou City and Huaiyang County. Liu Chong's Tomb joined the national list in 2013 near Zhoukou City. Liu Chong's Tomb reflects Han building practice in Huaiyang County.
 
 ## History
 Liu Chong's Tomb reflects Han life in Huaiyang County. Liu Chong's Tomb grew alongside Zhoukou City and Huaiyang County. Liu Chong's Tomb carries Tombs heritage in Huaiyang County, Zhoukou City.
 
 ## Architecture
-Liu Chong's Tomb in Huaiyang County shows tomb form from the Han era. Liu Chong's Tomb lies within Henan Province at 33.7332 N, 114.8808 E.
+Liu Chong's Tomb in Huaiyang County shows tomb form from the Han era. Liu Chong's Tomb belongs to the Han tomb heritage of Henan Province.
 
 ## Features
 Liu Chong's Tomb connects Tombs practice with Huaiyang County. Protecting Liu Chong's Tomb shapes Huaiyang County and Zhoukou City.

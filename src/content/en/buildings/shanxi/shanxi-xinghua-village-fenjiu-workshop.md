@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xinghua Village Fenjiu Workshop stands at 37.3373 N, 111.8992 E in Fenyang City, Lvliang City. Xinghua Village Fenjiu Workshop is associated with Industrial Heritage in Fenyang City. Xinghua Village Fenjiu Workshop joined the national list in 2006 near Lvliang City. Xinghua Village Fenjiu Workshop and Lvliang City heritage groups share Industrial Heritage links.
+Xinghua Village Fenjiu Workshop belongs to the Qing building group of Fenyang City. Xinghua Village Fenjiu Workshop is associated with Industrial Heritage in Fenyang City. Xinghua Village Fenjiu Workshop joined the national list in 2006 near Lvliang City. Xinghua Village Fenjiu Workshop and Lvliang City heritage groups share Industrial Heritage links.
 
 ## History
 Xinghua Village Fenjiu Workshop reflects Qing life in Fenyang City. Xinghua Village Fenjiu Workshop shaped the Fenyang City landscape across the Qing era. Xinghua Village Fenjiu Workshop is recorded as Qing building in Fenyang City.

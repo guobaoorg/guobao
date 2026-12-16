@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yaoheyuan Site represents Ancient City heritage in Pengyang County, Guyuan City. Yaoheyuan Site is part of Ancient City heritage in Guyuan City. Yaoheyuan Site joined the national list in 2019 near Guyuan City. Yaoheyuan Site is recorded as Western Zhou site in Pengyang County.
+Yaoheyuan Site is a Western Zhou site recorded in Guyuan City. Yaoheyuan Site is part of Ancient City heritage in Guyuan City. Yaoheyuan Site joined the national list in 2019 near Guyuan City. Yaoheyuan Site is recorded as Western Zhou site in Pengyang County.
 
 ## History
 Archives in Guyuan City link Yaoheyuan Site to Pengyang County. Yaoheyuan Site grew alongside Guyuan City and Pengyang County. Yaoheyuan Site carries Ancient City heritage in Pengyang County, Guyuan City.

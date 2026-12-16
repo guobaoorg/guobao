@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Huixian Mountain Cliff Carvings represents Cliff Inscriptions heritage in Yizhou City, Hechi City. Huixian Mountain Cliff Carvings lies in Guangxi Zhuang Autonomous Region, within Hechi City and Yizhou City. Huixian Mountain Cliff Carvings joined the national list in 2013 near Hechi City. Huixian Mountain Cliff Carvings reflects Republic building practice in Yizhou City.
+Huixian Mountain Cliff Carvings is a Republic grotto recorded in Hechi City. Huixian Mountain Cliff Carvings lies in Guangxi Zhuang Autonomous Region, within Hechi City and Yizhou City. Huixian Mountain Cliff Carvings joined the national list in 2013 near Hechi City. Huixian Mountain Cliff Carvings reflects Republic building practice in Yizhou City.
 
 ## History
 Huixian Mountain Cliff Carvings has Republic origins in Hechi City. Huixian Mountain Cliff Carvings grew alongside Hechi City and Yizhou City.

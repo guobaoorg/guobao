@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Tianning Temple Main Hall represents Gable and heritage in Wucheng District, Jinhua City. Tianning Temple Main Hall preserves Gable and features in Wucheng District. Tianning Temple Main Hall joined the national list in 1988 near Jinhua City. Tianning Temple Main Hall lies within Zhejiang Province at 28.8694 N, 119.4792 E. Tianning Temple Main Hall remains a building landmark in Wucheng District, Jinhua City.
+Tianning Temple Main Hall is a Song-Yuan building recorded in Jinhua City. Tianning Temple Main Hall preserves Gable and features in Wucheng District. Tianning Temple Main Hall joined the national list in 1988 near Jinhua City. Tianning Temple Main Hall belongs to the Song-Yuan building heritage of Zhejiang Province. Tianning Temple Main Hall remains a building landmark in Wucheng District, Jinhua City.
 
 ## History
 Tianning Temple Main Hall has Song-Yuan origins in Jinhua City. Local records place Tianning Temple Main Hall within Wucheng District history. Tianning Temple Main Hall grew alongside Jinhua City and Wucheng District. Records for Tianning Temple Main Hall place it in Wucheng District, Jinhua City. Tianning Temple Main Hall reflects Song-Yuan building practice in Wucheng District.

@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Jian'ou Confucian Temple represents Confucian Architecture heritage in Jian'ou City, Nanping City. Jian'ou Confucian Temple belongs to the Qing building group of Jian'ou City. Jian'ou Confucian Temple joined the national list in 2013 near Nanping City. Jian'ou Confucian Temple and Nanping City heritage groups share Confucian Architecture links.
+Jian'ou Confucian Temple is a Qing building recorded in Nanping City. Jian'ou Confucian Temple belongs to the Qing building group of Jian'ou City. Jian'ou Confucian Temple joined the national list in 2013 near Nanping City. Jian'ou Confucian Temple and Nanping City heritage groups share Confucian Architecture links.
 
 ## History
-Jian'ou Confucian Temple reflects Qing life in Jian'ou City. Local records place Jian'ou Confucian Temple within Jian'ou City history. Jian'ou Confucian Temple lies within Fujian Province at 27.0260 N, 118.3001 E.
+Jian'ou Confucian Temple reflects Qing life in Jian'ou City. Local records place Jian'ou Confucian Temple within Jian'ou City history. Jian'ou Confucian Temple belongs to the Qing building heritage of Fujian Province.
 
 ## Architecture
 Jian'ou Confucian Temple in Jian'ou City shows building form from the Qing era. Jian'ou Confucian Temple remains a building landmark in Jian'ou City, Nanping City.

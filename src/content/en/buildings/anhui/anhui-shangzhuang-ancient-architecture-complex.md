@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shangzhuang Ancient Architecture Complex represents Celebrity Former heritage in Jixi County, Xuancheng City. Shangzhuang Ancient Architecture Complex is associated with Celebrity Former in Jixi County. Shangzhuang Ancient Architecture Complex joined the national list in 2013 near Xuancheng City. Shangzhuang Ancient Architecture Complex reflects Republic building practice in Jixi County.
+Shangzhuang Ancient Architecture Complex is a Republic building recorded in Xuancheng City. Shangzhuang Ancient Architecture Complex is associated with Celebrity Former in Jixi County. Shangzhuang Ancient Architecture Complex joined the national list in 2013 near Xuancheng City. Shangzhuang Ancient Architecture Complex reflects Republic building practice in Jixi County.
 
 ## History
 Shangzhuang Ancient Architecture Complex in Jixi County spans the Republic era. Shangzhuang Ancient Architecture Complex keeps Celebrity Former traditions near Xuancheng City.

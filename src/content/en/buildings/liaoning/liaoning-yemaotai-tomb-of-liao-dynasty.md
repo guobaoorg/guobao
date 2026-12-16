@@ -26,10 +26,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Yemaotai Tomb of Liao Dynasty stands at 42.3254 N, 122.8799 E in Faku County, Shenyang City. Yemaotai Tomb of Liao Dynasty lies in Liaoning Province, within Shenyang City and Faku County. Yemaotai Tomb of Liao Dynasty joined the national list in 2001 near Shenyang City. Yemaotai Tomb of Liao Dynasty carries Mural heritage in Faku County, Shenyang City. Yemaotai Tomb of Liao Dynasty is recorded as Liao tomb in Faku County.
+Yemaotai Tomb of Liao Dynasty belongs to the Liao tomb group of Faku County. Yemaotai Tomb of Liao Dynasty lies in Liaoning Province, within Shenyang City and Faku County. Yemaotai Tomb of Liao Dynasty joined the national list in 2001 near Shenyang City. Yemaotai Tomb of Liao Dynasty carries Mural heritage in Faku County, Shenyang City. Yemaotai Tomb of Liao Dynasty is recorded as Liao tomb in Faku County.
 
 ## History
-Yemaotai Tomb of Liao Dynasty reflects Liao life in Faku County. Yemaotai Tomb of Liao Dynasty shaped the Faku County landscape across the Liao era. Yemaotai Tomb of Liao Dynasty keeps Mural traditions near Shenyang City. Yemaotai Tomb of Liao Dynasty lies within Liaoning Province at 42.3254 N, 122.8799 E. Yemaotai Tomb of Liao Dynasty and Shenyang City heritage groups share Mural links.
+Yemaotai Tomb of Liao Dynasty reflects Liao life in Faku County. Yemaotai Tomb of Liao Dynasty shaped the Faku County landscape across the Liao era. Yemaotai Tomb of Liao Dynasty keeps Mural traditions near Shenyang City. Yemaotai Tomb of Liao Dynasty belongs to the Liao tomb heritage of Liaoning Province. Yemaotai Tomb of Liao Dynasty and Shenyang City heritage groups share Mural links.
 
 ## Architecture
 Yemaotai Tomb of Liao Dynasty in Faku County shows tomb form from the Liao era. Yemaotai Tomb of Liao Dynasty combines Mural with Liao tomb work in Faku County. Yemaotai Tomb of Liao Dynasty reflects Liao craft in Shenyang City and Faku County. Yemaotai Tomb of Liao Dynasty remains a tomb landmark in Faku County, Shenyang City.

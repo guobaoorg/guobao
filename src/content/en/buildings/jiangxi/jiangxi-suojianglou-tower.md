@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Suojianglou Tower is located at 29.7394 N, 116.0028 E in Xunyang District, Jiujiang City, Jiangxi Province. Suojianglou Tower preserves Pavilion Style features in Xunyang District. Suojianglou Tower joined the national list in 2013 near Jiujiang City. Suojianglou Tower remains a building landmark in Xunyang District, Jiujiang City.
+Suojianglou Tower is a Ming building in Xunyang District, Jiujiang City, Jiangxi Province. Suojianglou Tower preserves Pavilion Style features in Xunyang District. Suojianglou Tower joined the national list in 2013 near Jiujiang City. Suojianglou Tower remains a building landmark in Xunyang District, Jiujiang City.
 
 ## History
 Records in Jiujiang City document Suojianglou Tower and Xunyang District history. Suojianglou Tower grew alongside Jiujiang City and Xunyang District. Records for Suojianglou Tower place it in Xunyang District, Jiujiang City.

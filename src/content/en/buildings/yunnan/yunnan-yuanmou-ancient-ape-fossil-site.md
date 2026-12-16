@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Yuanmou Ancient Ape Fossil Site stands at 25.7076 N, 101.8732 E in Yuanmou County, Chuxiong Yi Autonomous Prefecture. Yuanmou Ancient Ape Fossil Site is associated with Paleontology in Yuanmou County. Yuanmou Ancient Ape Fossil Site joined the national list in 2013 near Chuxiong Yi Autonomous Prefecture. Yuanmou Ancient Ape Fossil Site and Chuxiong Yi Autonomous Prefecture heritage groups share Paleontology links.
+Yuanmou Ancient Ape Fossil Site belongs to the Paleolithic site group of Yuanmou County. Yuanmou Ancient Ape Fossil Site is associated with Paleontology in Yuanmou County. Yuanmou Ancient Ape Fossil Site joined the national list in 2013 near Chuxiong Yi Autonomous Prefecture. Yuanmou Ancient Ape Fossil Site and Chuxiong Yi Autonomous Prefecture heritage groups share Paleontology links.
 
 ## History
-Archives in Chuxiong Yi Autonomous Prefecture link Yuanmou Ancient Ape Fossil Site to Yuanmou County. Yuanmou Ancient Ape Fossil Site lies within Yunnan Province at 25.7076 N, 101.8732 E.
+Archives in Chuxiong Yi Autonomous Prefecture link Yuanmou Ancient Ape Fossil Site to Yuanmou County. Yuanmou Ancient Ape Fossil Site belongs to the Paleolithic site heritage of Yunnan Province.
 
 ## Architecture
-At 25.7076 N, 101.8732 E, Yuanmou Ancient Ape Fossil Site shows site form.
+Yuanmou Ancient Ape Fossil Site shows Paleolithic site form in Yuanmou County. Yuanmou Ancient Ape Fossil Site combines Paleontology with Paleolithic site work in Yuanmou County.
 
 ## Features
 Yuanmou Ancient Ape Fossil Site stands as a Paleolithic site in Chuxiong Yi Autonomous Prefecture.

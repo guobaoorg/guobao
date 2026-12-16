@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Beiyang City Brick Pagoda is located at 35.5244 N, 111.0558 E in Jishan County, Yuncheng City, Shanxi Province. Beiyang City Brick Pagoda is associated with Octagonal in Jishan County. Beiyang City Brick Pagoda joined the national list in 2013 near Yuncheng City. Beiyang City Brick Pagoda reflects Song building practice in Jishan County.
+Beiyang City Brick Pagoda is a Song building in Jishan County, Yuncheng City, Shanxi Province. Beiyang City Brick Pagoda is associated with Octagonal in Jishan County. Beiyang City Brick Pagoda joined the national list in 2013 near Yuncheng City. Beiyang City Brick Pagoda reflects Song building practice in Jishan County.
 
 ## History
 Beiyang City Brick Pagoda reflects Song life in Jishan County. Beiyang City Brick Pagoda grew alongside Yuncheng City and Jishan County.

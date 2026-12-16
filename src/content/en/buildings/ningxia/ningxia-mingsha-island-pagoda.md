@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Mingsha Island Pagoda is a Ming building in Zhongning County, Zhongwei City, Ningxia Hui Autonomous Region. Mingsha Island Pagoda preserves Pavilion Style features in Zhongning County. Mingsha Island Pagoda joined the national list in 2013 near Zhongwei City. Records for Mingsha Island Pagoda place it in Zhongning County, Zhongwei City.
+Mingsha Island Pagoda represents Pavilion Style heritage in Zhongning County, Zhongwei City. Mingsha Island Pagoda preserves Pavilion Style features in Zhongning County. Mingsha Island Pagoda joined the national list in 2013 near Zhongwei City. Records for Mingsha Island Pagoda place it in Zhongning County, Zhongwei City.
 
 ## History
 Archives in Zhongwei City link Mingsha Island Pagoda to Zhongning County. Mingsha Island Pagoda keeps Pavilion Style traditions near Zhongwei City. Mingsha Island Pagoda is recorded as Ming building in Zhongning County.

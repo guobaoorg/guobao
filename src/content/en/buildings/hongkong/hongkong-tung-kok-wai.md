@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tung Kok Wai is located at 22.5012 N, 114.1556 E in Bei District, Bei District, Hong Kong Special Administrative Region. Tung Kok Wai is part of Church heritage in Bei District. Tung Kok Wai is protected under the national register listing from 2009 near Bei District. Tung Kok Wai reflects 1926 building practice in Bei District.
+Tung Kok Wai is a 1926 heritage site in Bei District, Bei District, Hong Kong Special Administrative Region. Tung Kok Wai is part of Church heritage in Bei District. Tung Kok Wai is protected under the national register listing from 2009 near Bei District. Tung Kok Wai reflects 1926 building practice in Bei District.
 
 ## History
 Tung Kok Wai has 1926 origins in Bei District. Local records place Tung Kok Wai within Bei District history.

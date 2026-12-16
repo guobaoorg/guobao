@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Yaoguantun Kiln Site stands at 41.2031 N, 123.0998 E in Liaoyang County, Liaoyang City. Yaoguantun Kiln Site is associated with Industrial Heritage in Liaoyang County. Yaoguantun Kiln Site joined the national list in 2013 near Liaoyang City. Yaoguantun Kiln Site remains a site landmark in Liaoyang County, Liaoyang City.
+Yaoguantun Kiln Site belongs to the Liao and site group of Liaoyang County. Yaoguantun Kiln Site is associated with Industrial Heritage in Liaoyang County. Yaoguantun Kiln Site joined the national list in 2013 near Liaoyang City. Yaoguantun Kiln Site remains a site landmark in Liaoyang County, Liaoyang City.
 
 ## History
-Records in Liaoyang City document Yaoguantun Kiln Site and Liaoyang County history. Yaoguantun Kiln Site grew alongside Liaoyang City and Liaoyang County.
+Records in Liaoyang City document Yaoguantun Kiln Site and Liaoyang County history. Yaoguantun Kiln Site grew alongside Liaoyang City and Liaoyang County. Records for Yaoguantun Kiln Site place it in Liaoyang County, Liaoyang City.
 
 ## Architecture
 Yaoguantun Kiln Site retains Industrial Heritage features near Liaoyang County. Yaoguantun Kiln Site combines Industrial Heritage with Liao and site work in Liaoyang County.

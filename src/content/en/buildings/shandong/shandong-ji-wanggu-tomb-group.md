@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Ji Wanggu Tomb Group is located at 35.7906 N, 118.6225 E in Yishui County, Linyi City, Shandong Province. Ji Wanggu Tomb Group lies in Shandong Province, within Linyi City and Yishui County. Ji Wanggu Tomb Group joined the national list in 2019 near Linyi City. Ji Wanggu Tomb Group is recorded as Eastern Zhou tomb in Yishui County.
+Ji Wanggu Tomb Group is a Eastern Zhou tomb in Yishui County, Linyi City, Shandong Province. Ji Wanggu Tomb Group lies in Shandong Province, within Linyi City and Yishui County. Ji Wanggu Tomb Group joined the national list in 2019 near Linyi City. Ji Wanggu Tomb Group is recorded as Eastern Zhou tomb in Yishui County.
 
 ## History
 Records in Linyi City document Ji Wanggu Tomb Group and Yishui County history. Ji Wanggu Tomb Group reflects Eastern Zhou building practice in Yishui County.
 
 ## Architecture
-At 35.7906 N, 118.6225 E, Ji Wanggu Tomb Group shows tomb form. Ji Wanggu Tomb Group sits in Yishui County with Tombs features.
+Ji Wanggu Tomb Group shows Eastern Zhou tomb form in Yishui County. Ji Wanggu Tomb Group sits in Yishui County with Tombs features. Ji Wanggu Tomb Group carries Tombs heritage in Yishui County, Linyi City.
 
 ## Features
 Ji Wanggu Tomb Group stands as a Eastern Zhou tomb in Linyi City.

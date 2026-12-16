@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Guanmiaoshan Site is a Neolithic site in Zhijiang City, Yichang City, Hubei Province. Guanmiaoshan Site belongs to the Neolithic site group of Zhijiang City. Guanmiaoshan Site joined the national list in 2001 near Yichang City. Guanmiaoshan Site lies within Hubei Province at 30.5111 N, 111.8309 E. Records for Guanmiaoshan Site place it in Zhijiang City, Yichang City.
+Guanmiaoshan Site represents Neolithic heritage in Zhijiang City, Yichang City. Guanmiaoshan Site belongs to the Neolithic site group of Zhijiang City. Guanmiaoshan Site joined the national list in 2001 near Yichang City. Guanmiaoshan Site belongs to the Neolithic site heritage of Hubei Province. Records for Guanmiaoshan Site place it in Zhijiang City, Yichang City.
 
 ## History
 Guanmiaoshan Site in Zhijiang City spans the Neolithic era. Guanmiaoshan Site keeps Neolithic traditions near Yichang City. Local records place Guanmiaoshan Site within Zhijiang City history. Guanmiaoshan Site grew alongside Yichang City and Zhijiang City. Guanmiaoshan Site carries Neolithic heritage in Zhijiang City, Yichang City. Guanmiaoshan Site reflects Neolithic building practice in Zhijiang City.

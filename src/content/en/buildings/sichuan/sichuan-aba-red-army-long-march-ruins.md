@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Aba Red Army Long March Ruins stands at 31.9018 N, 102.2205 E in Malkang County, Aba Tibetan and Qiang Autonomous Prefecture. Aba Red Army Long March Ruins lies in Sichuan Province, within Aba Tibetan and Qiang Autonomous Prefecture and Malkang County. Aba Red Army Long March Ruins joined the national list in 2006 near Aba Tibetan and Qiang Autonomous Prefecture. Records for Aba Red Army Long March Ruins place it in Malkang County, Aba Tibetan and Qiang Autonomous Prefecture.
+Aba Red Army Long March Ruins belongs to the 1935 landmark group of Malkang County. Aba Red Army Long March Ruins lies in Sichuan Province, within Aba Tibetan and Qiang Autonomous Prefecture and Malkang County. Aba Red Army Long March Ruins joined the national list in 2006 near Aba Tibetan and Qiang Autonomous Prefecture. Records for Aba Red Army Long March Ruins place it in Malkang County, Aba Tibetan and Qiang Autonomous Prefecture.
 
 ## History
 Archives in Aba Tibetan and Qiang Autonomous Prefecture link Aba Red Army Long March Ruins to Malkang County.

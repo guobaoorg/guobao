@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yutai Mountain Stone Pagoda represents Pavilion Style heritage in Langzhong City, Nanchong City. Yutai Mountain Stone Pagoda belongs to the Tang building group of Langzhong City. Yutai Mountain Stone Pagoda joined the national list in 2006 near Nanchong City. Yutai Mountain Stone Pagoda remains a building landmark in Langzhong City, Nanchong City.
+Yutai Mountain Stone Pagoda is a Tang building recorded in Nanchong City. Yutai Mountain Stone Pagoda belongs to the Tang building group of Langzhong City. Yutai Mountain Stone Pagoda joined the national list in 2006 near Nanchong City. Yutai Mountain Stone Pagoda remains a building landmark in Langzhong City, Nanchong City.
 
 ## History
 Records in Nanchong City document Yutai Mountain Stone Pagoda and Langzhong City history. Records for Yutai Mountain Stone Pagoda place it in Langzhong City, Nanchong City.

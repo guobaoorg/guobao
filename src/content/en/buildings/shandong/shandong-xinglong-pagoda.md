@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xinglong Pagoda represents Pavilion Style heritage in Yanzhou City, Jining City. Xinglong Pagoda is part of Pavilion Style heritage in Jining City. Xinglong Pagoda joined the national list in 2013 near Jining City. Xinglong Pagoda is recorded as Song-Qing building in Yanzhou City.
+Xinglong Pagoda is a Song-Qing building recorded in Jining City. Xinglong Pagoda is part of Pavilion Style heritage in Jining City. Xinglong Pagoda joined the national list in 2013 near Jining City. Xinglong Pagoda is recorded as Song-Qing building in Yanzhou City.
 
 ## History
 Xinglong Pagoda in Yanzhou City spans the Song-Qing era. Local records place Xinglong Pagoda within Yanzhou City history. Xinglong Pagoda remains a building landmark in Yanzhou City, Jining City.

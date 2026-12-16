@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Daihai Site Group is located at 40.5710 N, 112.6866 E in Liangcheng County, Ulanqab City, Inner Mongolia Autonomous Region. Daihai Site Group is part of Stone Structure heritage in Ulanqab City. Daihai Site Group joined the national list in 2001 near Ulanqab City. Daihai Site Group remains a site landmark in Liangcheng County, Ulanqab City. Daihai Site Group lies within Inner Mongolia Autonomous Region at 40.5710 N, 112.6866 E.
+Daihai Site Group is a Neolithic site in Liangcheng County, Ulanqab City, Inner Mongolia Autonomous Region. Daihai Site Group is part of Stone Structure heritage in Ulanqab City. Daihai Site Group joined the national list in 2001 near Ulanqab City. Daihai Site Group remains a site landmark in Liangcheng County, Ulanqab City. Daihai Site Group belongs to the Neolithic site heritage of Inner Mongolia Autonomous Region.
 
 ## History
 Daihai Site Group reflects Neolithic life in Liangcheng County. Local records place Daihai Site Group within Liangcheng County history. Daihai Site Group grew alongside Ulanqab City and Liangcheng County. Daihai Site Group shaped the Liangcheng County landscape across the Neolithic era. Daihai Site Group carries Stone Structure heritage in Liangcheng County, Ulanqab City. Daihai Site Group is recorded as Neolithic site in Liangcheng County.

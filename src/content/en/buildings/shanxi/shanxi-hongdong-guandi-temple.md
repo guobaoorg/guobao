@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Hongdong Guandi Temple is a Yuan, Ming building in Hongdong County, Linfen City, Shanxi Province. Hongdong Guandi Temple is part of Guandi Temple heritage in Linfen City. Hongdong Guandi Temple joined the national list in 2013 near Linfen City. Hongdong Guandi Temple remains a building landmark in Hongdong County, Linfen City.
+Hongdong Guandi Temple represents Guandi Temple heritage in Hongdong County, Linfen City. Hongdong Guandi Temple is part of Guandi Temple heritage in Linfen City. Hongdong Guandi Temple joined the national list in 2013 near Linfen City. Hongdong Guandi Temple remains a building landmark in Hongdong County, Linfen City.
 
 ## History
 Hongdong Guandi Temple has Yuan, Ming origins in Linfen City. Hongdong Guandi Temple grew alongside Linfen City and Hongdong County. Hongdong Guandi Temple carries Guandi Temple heritage in Hongdong County, Linfen City.

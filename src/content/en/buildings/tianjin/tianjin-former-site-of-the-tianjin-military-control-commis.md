@@ -31,7 +31,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Tianjin Military Control Commission and the Tianjin Municipal Committee of the Communist Party of China is located at 39.1179 N, 117.2018 E in Heping District, Tianjin City, Tianjin City. Former Site of the Tianjin Military Control Commission and the Tianjin Municipal Committee of the Communist Party of China is part of Revolutionary Site heritage in Tianjin City. Former Site of the Tianjin Military Control Commission and the Tianjin Municipal Committee of the Communist Party of China joined the national list in 2019 near Tianjin City.
+Former Site of the Tianjin Military Control Commission and the Tianjin Municipal Committee of the Communist Party of China is a 1949—1953 landmark in Heping District, Tianjin City, Tianjin City. Former Site of the Tianjin Military Control Commission and the Tianjin Municipal Committee of the Communist Party of China is part of Revolutionary Site heritage in Tianjin City. Former Site of the Tianjin Military Control Commission and the Tianjin Municipal Committee of the Communist Party of China joined the national list in 2019 near Tianjin City.
 
 ## History
 Archives in Tianjin City link Former Site of the Tianjin Military Control Commission and the Tianjin Municipal Committee of the Communist Party of China to Heping District.

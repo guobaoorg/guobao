@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Baoshan Stone City is located at 27.4753 N, 100.4296 E in Yulong Naxi Autonomous County, Lijiang City, Yunnan Province. Baoshan Stone City is associated with Military Site in Yulong Naxi Autonomous County. Baoshan Stone City joined the national list in 2006 near Lijiang City. Baoshan Stone City is recorded as Yuan building in Yulong Naxi Autonomous County.
+Baoshan Stone City is a Yuan building in Yulong Naxi Autonomous County, Lijiang City, Yunnan Province. Baoshan Stone City is associated with Military Site in Yulong Naxi Autonomous County. Baoshan Stone City joined the national list in 2006 near Lijiang City. Baoshan Stone City is recorded as Yuan building in Yulong Naxi Autonomous County.
 
 ## History
 Archives in Lijiang City link Baoshan Stone City to Yulong Naxi Autonomous County. Baoshan Stone City carries Military Site heritage in Yulong Naxi Autonomous County, Lijiang City.

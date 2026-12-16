@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Heyang Qianjin Pagoda represents Buddhist Pagodas heritage in Heyang County, Weinan City. Heyang Qianjin Pagoda is part of Buddhist Pagodas heritage in Weinan City. Heyang Qianjin Pagoda joined the national list in 2019 near Weinan City. Heyang Qianjin Pagoda remains a building landmark in Heyang County, Weinan City.
+Heyang Qianjin Pagoda is a Ming building recorded in Weinan City. Heyang Qianjin Pagoda is part of Buddhist Pagodas heritage in Weinan City. Heyang Qianjin Pagoda joined the national list in 2019 near Weinan City. Heyang Qianjin Pagoda remains a building landmark in Heyang County, Weinan City.
 
 ## History
 Heyang Qianjin Pagoda in Heyang County spans the Ming era. Heyang Qianjin Pagoda keeps Buddhist Pagodas traditions near Weinan City. Records for Heyang Qianjin Pagoda place it in Heyang County, Weinan City.

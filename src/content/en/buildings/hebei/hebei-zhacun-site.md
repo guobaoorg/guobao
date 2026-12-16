@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhacun Site stands at 39.9470 N, 118.7143 E in Qian'an City, Tangshan City. Zhacun Site belongs to the Paleolithic site group of Qian'an City. Zhacun Site joined the national list in 2006 near Tangshan City. Zhacun Site remains a site landmark in Qian'an City, Tangshan City.
+Zhacun Site belongs to the Paleolithic site group of Qian'an City. Zhacun Site is part of Human Origins heritage in Tangshan City. Zhacun Site joined the national list in 2006 near Tangshan City. Zhacun Site remains a site landmark in Qian'an City, Tangshan City.
 
 ## History
 Archives in Tangshan City link Zhacun Site to Qian'an City. Zhacun Site grew alongside Tangshan City and Qian'an City. Zhacun Site reflects Paleolithic building practice in Qian'an City.
 
 ## Architecture
-Zhacun Site in Qian'an City shows site form from the Paleolithic era. Details of Zhacun Site show Human Origins work in Qian'an City. Zhacun Site lies within Hebei Province at 39.9470 N, 118.7143 E.
+Zhacun Site in Qian'an City shows site form from the Paleolithic era. Details of Zhacun Site show Human Origins work in Qian'an City. Zhacun Site belongs to the Paleolithic site heritage of Hebei Province.
 
 ## Features
 Zhacun Site gives Qian'an City a Paleolithic reference within Tangshan City. Protecting Zhacun Site shapes Qian'an City and Tangshan City.

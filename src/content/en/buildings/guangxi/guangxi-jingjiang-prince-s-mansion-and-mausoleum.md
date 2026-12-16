@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Jingjiang Prince's Mansion and Mausoleum is a Ming building in Xiufeng District, Guilin City, Guangxi Zhuang Autonomous Region. Jingjiang Prince's Mansion and Mausoleum lies in Guangxi Zhuang Autonomous Region, within Guilin City and Xiufeng District. Jingjiang Prince's Mansion and Mausoleum joined the national list in 1996 near Guilin City. Jingjiang Prince's Mansion and Mausoleum carries Imperial Mausoleums heritage in Xiufeng District, Guilin City. Jingjiang Prince's Mansion and Mausoleum and Guilin City heritage groups share Imperial Mausoleums links.
+Jingjiang Prince's Mansion and Mausoleum represents Imperial Mausoleums heritage in Xiufeng District, Guilin City. Jingjiang Prince's Mansion and Mausoleum lies in Guangxi Zhuang Autonomous Region, within Guilin City and Xiufeng District. Jingjiang Prince's Mansion and Mausoleum joined the national list in 1996 near Guilin City. Jingjiang Prince's Mansion and Mausoleum carries Imperial Mausoleums heritage in Xiufeng District, Guilin City. Jingjiang Prince's Mansion and Mausoleum and Guilin City heritage groups share Imperial Mausoleums links.
 
 ## History
 Jingjiang Prince's Mansion and Mausoleum reflects Ming life in Xiufeng District. Jingjiang Prince's Mansion and Mausoleum grew alongside Guilin City and Xiufeng District. Jingjiang Prince's Mansion and Mausoleum shaped the Xiufeng District landscape across the Ming era. Jingjiang Prince's Mansion and Mausoleum remains a building landmark in Xiufeng District, Guilin City.
@@ -35,4 +35,4 @@ Jingjiang Prince's Mansion and Mausoleum reflects Ming life in Xiufeng District.
 Jingjiang Prince's Mansion and Mausoleum in Xiufeng District shows building form from the Ming era. Jingjiang Prince's Mansion and Mausoleum combines Imperial Mausoleums with Ming building work in Xiufeng District. Jingjiang Prince's Mansion and Mausoleum reflects Ming craft in Guilin City and Xiufeng District. Jingjiang Prince's Mansion and Mausoleum is recorded as Ming building in Xiufeng District.
 
 ## Features
-Jingjiang Prince's Mansion and Mausoleum stands as a Ming building in Guilin City. Study of Jingjiang Prince's Mansion and Mausoleum links Imperial Mausoleums with Xiufeng District history. Jingjiang Prince's Mansion and Mausoleum brings Imperial Mausoleums heritage into Guilin City focus. Jingjiang Prince's Mansion and Mausoleum lies within Guangxi Zhuang Autonomous Region at 25.2832 N, 110.2944 E.
+Jingjiang Prince's Mansion and Mausoleum stands as a Ming building in Guilin City. Study of Jingjiang Prince's Mansion and Mausoleum links Imperial Mausoleums with Xiufeng District history. Jingjiang Prince's Mansion and Mausoleum brings Imperial Mausoleums heritage into Guilin City focus. Jingjiang Prince's Mansion and Mausoleum belongs to the Ming building heritage of Guangxi Zhuang Autonomous Region.

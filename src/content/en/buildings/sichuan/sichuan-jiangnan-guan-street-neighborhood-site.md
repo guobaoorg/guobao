@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiangnan Guan Street Neighborhood Site stands at 30.6563 N, 104.0778 E in Jinjiang District, Chengdu City. Jiangnan Guan Street Neighborhood Site is part of Ancient City heritage in Chengdu City. Jiangnan Guan Street Neighborhood Site joined the national list in 2013 near Chengdu City. Records for Jiangnan Guan Street Neighborhood Site place it in Jinjiang District, Chengdu City.
+Jiangnan Guan Street Neighborhood Site belongs to the Tang-Song site group of Jinjiang District. Jiangnan Guan Street Neighborhood Site is part of Ancient City heritage in Chengdu City. Jiangnan Guan Street Neighborhood Site joined the national list in 2013 near Chengdu City. Records for Jiangnan Guan Street Neighborhood Site place it in Jinjiang District, Chengdu City.
 
 ## History
 Archives in Chengdu City link Jiangnan Guan Street Neighborhood Site to Jinjiang District.

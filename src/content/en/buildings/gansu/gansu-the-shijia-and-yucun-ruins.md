@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-The Shijia and Yucun Ruins is located at 35.3705 N, 108.0888 E in Zhengning County, Qingyang City, Gansu Province. The Shijia and Yucun Ruins lies in Gansu Province, within Qingyang City and Zhengning County. The Shijia and Yucun Ruins joined the national list in 2019 near Qingyang City. The Shijia and Yucun Ruins remains a site landmark in Zhengning County, Qingyang City.
+The Shijia and Yucun Ruins is a Zhou site in Zhengning County, Qingyang City, Gansu Province. The Shijia and Yucun Ruins lies in Gansu Province, within Qingyang City and Zhengning County. The Shijia and Yucun Ruins joined the national list in 2019 near Qingyang City. The Shijia and Yucun Ruins remains a site landmark in Zhengning County, Qingyang City.
 
 ## History
 Archives in Qingyang City link The Shijia and Yucun Ruins to Zhengning County.

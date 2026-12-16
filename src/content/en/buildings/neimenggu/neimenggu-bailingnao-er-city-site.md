@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Bailingnao'er City Site is a Northern-Southern site in Guyang County, Baotou City, Inner Mongolia Autonomous Region. Bailingnao'er City Site belongs to the Northern-Southern site group of Guyang County. Bailingnao'er City Site joined the national list in 2006 near Baotou City. Bailingnao'er City Site is recorded as Northern-Southern site in Guyang County.
+Bailingnao'er City Site represents Ancient City heritage in Guyang County, Baotou City. Bailingnao'er City Site belongs to the Northern-Southern site group of Guyang County. Bailingnao'er City Site joined the national list in 2006 near Baotou City. Bailingnao'er City Site is recorded as Northern-Southern site in Guyang County.
 
 ## History
-Records in Baotou City document Bailingnao'er City Site and Guyang County history. Bailingnao'er City Site grew alongside Baotou City and Guyang County.
+Records in Baotou City document Bailingnao'er City Site and Guyang County history. Bailingnao'er City Site grew alongside Baotou City and Guyang County. Records for Bailingnao'er City Site place it in Guyang County, Baotou City.
 
 ## Architecture
 Bailingnao'er City Site preserves Ancient City details in Baotou City. Bailingnao'er City Site combines Ancient City with Northern-Southern site work in Guyang County.

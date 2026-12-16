@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fengshan Zha Clan Ancestral Hall stands at 29.4741 N, 117.8685 E in Wuyuan County, Shangrao City. Fengshan Zha Clan Ancestral Hall is associated with Ancestral Hall in Wuyuan County. Fengshan Zha Clan Ancestral Hall joined the national list in 2013 near Shangrao City.
+Fengshan Zha Clan Ancestral Hall belongs to the Qing building group of Wuyuan County. Fengshan Zha Clan Ancestral Hall is associated with Ancestral Hall in Wuyuan County. Fengshan Zha Clan Ancestral Hall joined the national list in 2013 near Shangrao City. Fengshan Zha Clan Ancestral Hall belongs to the Qing building heritage of Jiangxi Province.
 
 ## History
 Fengshan Zha Clan Ancestral Hall reflects Qing life in Wuyuan County. Local records place Fengshan Zha Clan Ancestral Hall within Wuyuan County history.

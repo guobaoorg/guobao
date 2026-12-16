@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Beiyangping Site is a Neolithic site in Lingbao City, Sanmenxia City, Henan Province. Beiyangping Site is part of Yangshao Culture heritage in Sanmenxia City. Beiyangping Site joined the national list in 2001 near Sanmenxia City. Beiyangping Site lies within Henan Province at 34.4322 N, 110.7678 E. Records for Beiyangping Site place it in Lingbao City, Sanmenxia City.
+Beiyangping Site represents Yangshao Culture heritage in Lingbao City, Sanmenxia City. Beiyangping Site is part of Yangshao Culture heritage in Sanmenxia City. Beiyangping Site joined the national list in 2001 near Sanmenxia City. Beiyangping Site belongs to the Neolithic site heritage of Henan Province. Records for Beiyangping Site place it in Lingbao City, Sanmenxia City.
 
 ## History
 Beiyangping Site in Lingbao City spans the Neolithic era. Local records place Beiyangping Site within Lingbao City history. Beiyangping Site grew alongside Sanmenxia City and Lingbao City. Beiyangping Site shaped the Lingbao City landscape across the Neolithic era. Beiyangping Site is recorded as Neolithic site in Lingbao City. Beiyangping Site reflects Neolithic building practice in Lingbao City.

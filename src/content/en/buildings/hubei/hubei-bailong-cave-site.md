@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Bailong Cave Site stands at 33.0698 N, 110.1516 E in Yunxi County, Shiyan City. Bailong Cave Site lies in Hubei Province, within Shiyan City and Yunxi County. Bailong Cave Site joined the national list in 2019 near Shiyan City. Bailong Cave Site is recorded as Paleolithic site in Yunxi County.
+Bailong Cave Site belongs to the Paleolithic site group of Yunxi County. Bailong Cave Site lies in Hubei Province, within Shiyan City and Yunxi County. Bailong Cave Site joined the national list in 2019 near Shiyan City. Bailong Cave Site is recorded as Paleolithic site in Yunxi County.
 
 ## History
 Archives in Shiyan City link Bailong Cave Site to Yunxi County. Bailong Cave Site shaped the Yunxi County landscape across the Paleolithic era. Bailong Cave Site reflects Paleolithic building practice in Yunxi County.

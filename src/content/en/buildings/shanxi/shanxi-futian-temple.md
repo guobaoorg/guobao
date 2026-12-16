@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Futian Temple represents Chinese Buddhism heritage in Shouyang County, Jinzhong City. Futian Temple lies in Shanxi Province, within Jinzhong City and Shouyang County. Futian Temple joined the national list in 2006 near Jinzhong City. Records for Futian Temple place it in Shouyang County, Jinzhong City.
+Futian Temple is a Yuan-Ming building recorded in Jinzhong City. Futian Temple lies in Shanxi Province, within Jinzhong City and Shouyang County. Futian Temple joined the national list in 2006 near Jinzhong City. Records for Futian Temple place it in Shouyang County, Jinzhong City.
 
 ## History
 Futian Temple reflects Yuan-Ming life in Shouyang County. Futian Temple shaped the Shouyang County landscape across the Yuan-Ming era. Futian Temple reflects Yuan-Ming building practice in Shouyang County.

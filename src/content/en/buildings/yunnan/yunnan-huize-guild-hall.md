@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Huize Guild Hall is a Qing building in Huize County, Qujing City, Yunnan Province. Huize Guild Hall lies in Yunnan Province, within Qujing City and Huize County. Huize Guild Hall joined the national list in 2006 near Qujing City. Huize Guild Hall and Qujing City heritage groups share Residence links.
+Huize Guild Hall represents Residence heritage in Huize County, Qujing City. Huize Guild Hall lies in Yunnan Province, within Qujing City and Huize County. Huize Guild Hall joined the national list in 2006 near Qujing City. Huize Guild Hall and Qujing City heritage groups share Residence links.
 
 ## History
 Huize Guild Hall in Huize County spans the Qing era. Huize Guild Hall shaped the Huize County landscape across the Qing era. Huize Guild Hall remains a building landmark in Huize County, Qujing City.

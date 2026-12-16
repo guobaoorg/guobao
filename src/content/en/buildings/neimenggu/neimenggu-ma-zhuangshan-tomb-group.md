@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ma Zhuangshan Tomb Group represents Tomb Cluster heritage in Urad Middle Banner, Bayannur City. Ma Zhuangshan Tomb Group is associated with Tomb Cluster in Urad Middle Banner. Ma Zhuangshan Tomb Group joined the national list in 2019 near Bayannur City. Ma Zhuangshan Tomb Group is recorded as Shang and tomb in Urad Middle Banner.
+Ma Zhuangshan Tomb Group is a Shang and tomb recorded in Bayannur City. Ma Zhuangshan Tomb Group is associated with Tomb Cluster in Urad Middle Banner. Ma Zhuangshan Tomb Group joined the national list in 2019 near Bayannur City. Ma Zhuangshan Tomb Group is recorded as Shang and tomb in Urad Middle Banner.
 
 ## History
 Ma Zhuangshan Tomb Group has Shang and origins in Bayannur City. Local records place Ma Zhuangshan Tomb Group within Urad Middle Banner history. Records for Ma Zhuangshan Tomb Group place it in Urad Middle Banner, Bayannur City.

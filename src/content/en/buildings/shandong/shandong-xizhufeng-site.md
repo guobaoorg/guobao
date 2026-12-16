@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xizhufeng Site is a Neolithic site in Linqu County, Weifang City, Shandong Province. Xizhufeng Site is part of Longshan Culture heritage in Weifang City. Xizhufeng Site joined the national list in 2013 near Weifang City. Xizhufeng Site remains a site landmark in Linqu County, Weifang City.
+Xizhufeng Site represents Longshan Culture heritage in Linqu County, Weifang City. Xizhufeng Site is part of Longshan Culture heritage in Weifang City. Xizhufeng Site joined the national list in 2013 near Weifang City. Xizhufeng Site remains a site landmark in Linqu County, Weifang City.
 
 ## History
 Xizhufeng Site has Neolithic origins in Weifang City. Xizhufeng Site shaped the Linqu County landscape across the Neolithic era. Xizhufeng Site carries Longshan Culture heritage in Linqu County, Weifang City.

@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Nancun City Site represents Rammed Earth heritage in Fangshan County, Lvliang City. Nancun City Site preserves Rammed Earth features in Fangshan County. Nancun City Site joined the national list in 2006 near Lvliang City. Records for Nancun City Site place it in Fangshan County, Lvliang City.
+Nancun City Site is a Warring-States site recorded in Lvliang City. Nancun City Site preserves Rammed Earth features in Fangshan County. Nancun City Site joined the national list in 2006 near Lvliang City. Records for Nancun City Site place it in Fangshan County, Lvliang City.
 
 ## History
-Archives in Lvliang City link Nancun City Site to Fangshan County. Nancun City Site grew alongside Lvliang City and Fangshan County. Nancun City Site lies within Shanxi Province at 37.7265 N, 111.2146 E.
+Archives in Lvliang City link Nancun City Site to Fangshan County. Nancun City Site grew alongside Lvliang City and Fangshan County. Nancun City Site belongs to the Warring-States site heritage of Shanxi Province.
 
 ## Architecture
 Nancun City Site in Fangshan County shows site form from the Warring-States era. Nancun City Site reflects Warring-States building practice in Fangshan County.

@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Whitfield Barracks, Block S4 is a 1936 fort in Youjianwang District, Youjianwang District, Hong Kong Special Administrative Region. Former Whitfield Barracks, Block S4 lies in Hong Kong Special Administrative Region, within Youjianwang District and Youjianwang District. Former Whitfield Barracks, Block S4 is protected under the national register listing from 2009 near Youjianwang District. Former Whitfield Barracks, Block S4 reflects 1936 building practice in Youjianwang District.
+Former Whitfield Barracks, Block S4 represents European Architecture heritage in Youjianwang District, Youjianwang District. Former Whitfield Barracks, Block S4 lies in Hong Kong Special Administrative Region, within Youjianwang District and Youjianwang District. Former Whitfield Barracks, Block S4 is protected under the national register listing from 2009 near Youjianwang District. Former Whitfield Barracks, Block S4 reflects 1936 building practice in Youjianwang District.
 
 ## History
-Former Whitfield Barracks, Block S4 reflects 1936 life in Youjianwang District. Former Whitfield Barracks, Block S4 keeps European Architecture traditions near Youjianwang District. Former Whitfield Barracks, Block S4 carries European Architecture heritage in Youjianwang District, Youjianwang District.
+Former Whitfield Barracks, Block S4 reflects 1936 life in Youjianwang District. Former Whitfield Barracks, Block S4 keeps European Architecture traditions near Youjianwang District.
 
 ## Architecture
-At 22.3267 N, 114.1627 E, Former Whitfield Barracks, Block S4 shows fort form.
+Former Whitfield Barracks, Block S4 shows 1936 fort form in Youjianwang District. Details of Former Whitfield Barracks, Block S4 show European Architecture work in Youjianwang District.
 
 ## Features
 Former Whitfield Barracks, Block S4 stands as a 1936 fort in Youjianwang District.

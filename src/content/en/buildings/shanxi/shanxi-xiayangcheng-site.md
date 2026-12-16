@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiayangcheng Site stands at 34.8302 N, 111.1881 E in Pinglu County, Yuncheng City. Xiayangcheng Site preserves Ancient City features in Pinglu County. Xiayangcheng Site joined the national list in 2013 near Yuncheng City. Xiayangcheng Site lies within Shanxi Province at 34.8302 N, 111.1881 E.
+Xiayangcheng Site belongs to the Zhou site group of Pinglu County. Xiayangcheng Site preserves Ancient City features in Pinglu County. Xiayangcheng Site joined the national list in 2013 near Yuncheng City. Xiayangcheng Site belongs to the Zhou site heritage of Shanxi Province.
 
 ## History
 Records in Yuncheng City document Xiayangcheng Site and Pinglu County history. Xiayangcheng Site keeps Ancient City traditions near Yuncheng City. Records for Xiayangcheng Site place it in Pinglu County, Yuncheng City.
 
 ## Architecture
-Xiayangcheng Site preserves Ancient City details in Yuncheng City. Xiayangcheng Site combines Ancient City with Zhou site work in Pinglu County.
+Xiayangcheng Site preserves Ancient City details in Yuncheng City. Xiayangcheng Site combines Ancient City with Zhou site work in Pinglu County. Xiayangcheng Site carries Ancient City heritage in Pinglu County, Yuncheng City.
 
 ## Features
 Xiayangcheng Site stands as a Zhou site in Yuncheng City. Xiayangcheng Site connects Ancient City heritage with Yuncheng City and Pinglu County.

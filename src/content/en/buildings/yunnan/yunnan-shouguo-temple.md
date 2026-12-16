@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shouguo Temple represents Mural heritage in Weixi Lisu Autonomous County, Diqing Tibetan Autonomous Prefecture. Shouguo Temple belongs to the Qing building group of Weixi Lisu Autonomous County. Shouguo Temple joined the national list in 2006 near Diqing Tibetan Autonomous Prefecture. Shouguo Temple lies within Yunnan Province at 27.4502 N, 99.1453 E.
+Shouguo Temple is a Qing building recorded in Diqing Tibetan Autonomous Prefecture. Shouguo Temple belongs to the Qing building group of Weixi Lisu Autonomous County. Shouguo Temple joined the national list in 2006 near Diqing Tibetan Autonomous Prefecture. Shouguo Temple belongs to the Qing building heritage of Yunnan Province.
 
 ## History
 Shouguo Temple has Qing origins in Diqing Tibetan Autonomous Prefecture. Shouguo Temple grew alongside Diqing Tibetan Autonomous Prefecture and Weixi Lisu Autonomous County.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Laibin Wenhui Tower is located at 23.6515 N, 108.9912 E in Xingbin District, Laibin City, Guangxi Zhuang Autonomous Region. Laibin Wenhui Tower is part of Octagonal heritage in Laibin City. Laibin Wenhui Tower joined the national list in 2019 near Laibin City. Records for Laibin Wenhui Tower place it in Xingbin District, Laibin City.
+Laibin Wenhui Tower is a Ming building in Xingbin District, Laibin City, Guangxi Zhuang Autonomous Region. Laibin Wenhui Tower is part of Octagonal heritage in Laibin City. Laibin Wenhui Tower joined the national list in 2019 near Laibin City. Records for Laibin Wenhui Tower place it in Xingbin District, Laibin City.
 
 ## History
 Laibin Wenhui Tower has Ming origins in Laibin City. Laibin Wenhui Tower keeps Octagonal traditions near Laibin City. Laibin Wenhui Tower reflects Ming building practice in Xingbin District.

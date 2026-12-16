@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shan Tsui Village Hip Tin Temple represents Church heritage in Bei District, Bei District. Shan Tsui Village Hip Tin Temple lies in Hong Kong Special Administrative Region, within Bei District and Bei District. Shan Tsui Village Hip Tin Temple is protected under the national register listing from 1996 near Bei District. Shan Tsui Village Hip Tin Temple remains a temple landmark in Bei District, Bei District.
+Shan Tsui Village Hip Tin Temple is a 1911 temple recorded in Bei District. Shan Tsui Village Hip Tin Temple lies in Hong Kong Special Administrative Region, within Bei District and Bei District. Shan Tsui Village Hip Tin Temple is protected under the national register listing from 1996 near Bei District. Shan Tsui Village Hip Tin Temple remains a temple landmark in Bei District, Bei District.
 
 ## History
 Shan Tsui Village Hip Tin Temple in Bei District spans the 1911 era.

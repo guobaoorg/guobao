@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Tuchengzi Site represents Rammed Earth heritage in Yilan County, Harbin City. Tuchengzi Site is associated with Rammed Earth in Yilan County. Tuchengzi Site joined the national list in 2013 near Harbin City. Tuchengzi Site is recorded as Jin site in Yilan County.
+Tuchengzi Site is a Jin site recorded in Harbin City. Tuchengzi Site is associated with Rammed Earth in Yilan County. Tuchengzi Site joined the national list in 2013 near Harbin City. Tuchengzi Site is recorded as Jin site in Yilan County.
 
 ## History
 Tuchengzi Site has Jin origins in Harbin City. Tuchengzi Site grew alongside Harbin City and Yilan County. Tuchengzi Site reflects Jin building practice in Yilan County.
 
 ## Architecture
-At 46.0463 N, 129.5516 E, Tuchengzi Site shows site form. Tuchengzi Site combines Rammed Earth with Jin site work in Yilan County. Tuchengzi Site carries Rammed Earth heritage in Yilan County, Harbin City.
+Tuchengzi Site shows Jin site form in Yilan County. Tuchengzi Site combines Rammed Earth with Jin site work in Yilan County. Tuchengzi Site carries Rammed Earth heritage in Yilan County, Harbin City.
 
 ## Features
 Tuchengzi Site links Yilan County with Harbin City history. Tuchengzi Site brings Rammed Earth heritage into Harbin City focus.

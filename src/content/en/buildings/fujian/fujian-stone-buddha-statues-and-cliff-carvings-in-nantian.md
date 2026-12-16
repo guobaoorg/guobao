@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Stone Buddha Statues and Cliff Carvings in Nantian Temple is located at 24.6846 N, 118.4939 E in Jinjiang City, Quanzhou City, Fujian Province. Stone Buddha Statues and Cliff Carvings in Nantian Temple preserves Buddhist Art features in Jinjiang City. Stone Buddha Statues and Cliff Carvings in Nantian Temple joined the national list in 2013 near Quanzhou City. Stone Buddha Statues and Cliff Carvings in Nantian Temple carries Buddhist Art heritage in Jinjiang City, Quanzhou City.
+Stone Buddha Statues and Cliff Carvings in Nantian Temple is a Song and grotto in Jinjiang City, Quanzhou City, Fujian Province. Stone Buddha Statues and Cliff Carvings in Nantian Temple preserves Buddhist Art features in Jinjiang City. Stone Buddha Statues and Cliff Carvings in Nantian Temple joined the national list in 2013 near Quanzhou City. Stone Buddha Statues and Cliff Carvings in Nantian Temple carries Buddhist Art heritage in Jinjiang City, Quanzhou City.
 
 ## History
 Stone Buddha Statues and Cliff Carvings in Nantian Temple in Jinjiang City spans the Song and era.

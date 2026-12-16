@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yunjie Temple Pagoda is a Liao building in Shuangta District, Chaoyang City, Liaoning Province. Yunjie Temple Pagoda is associated with Octagonal in Shuangta District. Yunjie Temple Pagoda joined the national list in 2006 near Chaoyang City. Yunjie Temple Pagoda remains a building landmark in Shuangta District, Chaoyang City.
+Yunjie Temple Pagoda represents Octagonal heritage in Shuangta District, Chaoyang City. Yunjie Temple Pagoda is associated with Octagonal in Shuangta District. Yunjie Temple Pagoda joined the national list in 2006 near Chaoyang City. Yunjie Temple Pagoda remains a building landmark in Shuangta District, Chaoyang City.
 
 ## History
 Yunjie Temple Pagoda in Shuangta District spans the Liao era. Yunjie Temple Pagoda shaped the Shuangta District landscape across the Liao era. Yunjie Temple Pagoda carries Octagonal heritage in Shuangta District, Chaoyang City.

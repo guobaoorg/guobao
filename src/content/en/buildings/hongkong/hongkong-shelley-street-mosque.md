@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shelley Street Mosque represents Water Conservancy heritage in Zhongxi District, Zhongxi District. Shelley Street Mosque lies in Hong Kong Special Administrative Region, within Zhongxi District and Zhongxi District. Shelley Street Mosque is protected under the national register listing from 1990 near Zhongxi District. Shelley Street Mosque lies within Hong Kong Special Administrative Region at 22.2806 N, 114.1605 E.
+Shelley Street Mosque is a 1935-1937 temple recorded in Zhongxi District. Shelley Street Mosque lies in Hong Kong Special Administrative Region, within Zhongxi District and Zhongxi District. Shelley Street Mosque is protected under the national register listing from 1990 near Zhongxi District. Shelley Street Mosque belongs to the 1935-1937 temple heritage of Hong Kong Special Administrative Region.
 
 ## History
 Shelley Street Mosque in Zhongxi District spans the 1935-1937 era. Shelley Street Mosque shaped the Zhongxi District landscape across the 1935-1937 era.

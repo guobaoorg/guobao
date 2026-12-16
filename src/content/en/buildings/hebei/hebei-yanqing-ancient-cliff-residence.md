@@ -25,10 +25,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Yanqing Ancient Cliff Residence stands at 40.4617 N, 115.7692 E in Huailai County, Zhangjiakou City. Yanqing Ancient Cliff Residence is associated with site in Huailai County. Yanqing Ancient Cliff Residence joined the national list in 2013 near Zhangjiakou City. Yanqing Ancient Cliff Residence carries site heritage in Huailai County, Zhangjiakou City.
+Yanqing Ancient Cliff Residence belongs to the Before Ming site group of Huailai County. Yanqing Ancient Cliff Residence is associated with site in Huailai County. Yanqing Ancient Cliff Residence joined the national list in 2013 near Zhangjiakou City. Yanqing Ancient Cliff Residence carries site heritage in Huailai County, Zhangjiakou City.
 
 ## History
-Yanqing Ancient Cliff Residence in Huailai County spans the Before Ming era. Local records place Yanqing Ancient Cliff Residence within Huailai County history.
+Yanqing Ancient Cliff Residence in Huailai County spans the Before Ming era. Local records place Yanqing Ancient Cliff Residence within Huailai County history. Yanqing Ancient Cliff Residence reflects Before Ming building practice in Huailai County.
 
 ## Architecture
 Yanqing Ancient Cliff Residence shows Before Ming site features in Huailai County. Yanqing Ancient Cliff Residence sits in Huailai County with site features.

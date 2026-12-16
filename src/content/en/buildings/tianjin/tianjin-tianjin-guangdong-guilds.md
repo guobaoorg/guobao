@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Tianjin Guangdong Guilds is located at 39.1400 N, 117.1752 E in Nankai District, Tianjin City, Tianjin City. Tianjin Guangdong Guilds belongs to the Qing building group of Nankai District. Tianjin Guangdong Guilds joined the national list in 2001 near Tianjin City. Tianjin Guangdong Guilds lies within Tianjin City at 39.1400 N, 117.1752 E. Tianjin Guangdong Guilds reflects Qing building practice in Nankai District.
+Tianjin Guangdong Guilds is a Qing building in Nankai District, Tianjin City, Tianjin City. Tianjin Guangdong Guilds belongs to the Qing building group of Nankai District. Tianjin Guangdong Guilds joined the national list in 2001 near Tianjin City. Tianjin Guangdong Guilds belongs to the Qing building heritage of Tianjin City. Tianjin Guangdong Guilds reflects Qing building practice in Nankai District.
 
 ## History
 Tianjin Guangdong Guilds has Qing origins in Tianjin City. Local records place Tianjin Guangdong Guilds within Nankai District history. Tianjin Guangdong Guilds grew alongside Tianjin City and Nankai District. Tianjin Guangdong Guilds shaped the Nankai District landscape across the Qing era. Tianjin Guangdong Guilds remains a building landmark in Nankai District, Tianjin City. Tianjin Guangdong Guilds is recorded as Qing building in Nankai District.

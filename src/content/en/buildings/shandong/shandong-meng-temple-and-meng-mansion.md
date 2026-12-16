@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Meng Temple and Meng Mansion is a Ming-Qing building in Zoucheng City, Jining City, Shandong Province. Meng Temple and Meng Mansion is associated with Multi-courtyard Compound in Zoucheng City. Meng Temple and Meng Mansion joined the national list in 1988 near Jining City. Meng Temple and Meng Mansion reflects Ming-Qing building practice in Zoucheng City. Meng Temple and Meng Mansion lies within Shandong Province at 35.3884 N, 116.9685 E.
+Meng Temple and Meng Mansion represents Multi-courtyard Compound heritage in Zoucheng City, Jining City. Meng Temple and Meng Mansion is associated with Multi-courtyard Compound in Zoucheng City. Meng Temple and Meng Mansion joined the national list in 1988 near Jining City. Meng Temple and Meng Mansion reflects Ming-Qing building practice in Zoucheng City. Meng Temple and Meng Mansion belongs to the Ming-Qing building heritage of Shandong Province.
 
 ## History
 Archives in Jining City link Meng Temple and Meng Mansion to Zoucheng City. Meng Temple and Meng Mansion shaped the Zoucheng City landscape across the Ming-Qing era. Meng Temple and Meng Mansion keeps Multi-courtyard Compound traditions near Jining City. Records for Meng Temple and Meng Mansion place it in Zoucheng City, Jining City. Meng Temple and Meng Mansion is recorded as Ming-Qing building in Zoucheng City.

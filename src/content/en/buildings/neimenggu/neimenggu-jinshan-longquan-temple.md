@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jinshan Longquan Temple is located at 41.9339 N, 118.6641 E in Karaqin Banner, Chifeng City, Inner Mongolia Autonomous Region. Jinshan Longquan Temple lies in Inner Mongolia Autonomous Region, within Chifeng City and Karaqin Banner. Jinshan Longquan Temple joined the national list in 2006 near Chifeng City. Jinshan Longquan Temple and Chifeng City heritage groups share Chinese Buddhism links.
+Jinshan Longquan Temple is a Republic building in Karaqin Banner, Chifeng City, Inner Mongolia Autonomous Region. Jinshan Longquan Temple lies in Inner Mongolia Autonomous Region, within Chifeng City and Karaqin Banner. Jinshan Longquan Temple joined the national list in 2006 near Chifeng City. Jinshan Longquan Temple and Chifeng City heritage groups share Chinese Buddhism links.
 
 ## History
 Jinshan Longquan Temple in Karaqin Banner spans the Republic era. Jinshan Longquan Temple keeps Chinese Buddhism traditions near Chifeng City.

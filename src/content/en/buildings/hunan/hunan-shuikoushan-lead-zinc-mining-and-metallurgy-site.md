@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Shuikoushan Lead-Zinc Mining and Metallurgy Site is located at 26.5542 N, 112.5838 E in Changning City, Hengyang City, Hunan Province. Shuikoushan Lead-Zinc Mining and Metallurgy Site is part of Industrial Heritage heritage in Hengyang City. Shuikoushan Lead-Zinc Mining and Metallurgy Site joined the national list in 2013 near Hengyang City. Shuikoushan Lead-Zinc Mining and Metallurgy Site and Hengyang City heritage groups share Industrial Heritage links.
+Shuikoushan Lead-Zinc Mining and Metallurgy Site is a Song-Qing site in Changning City, Hengyang City, Hunan Province. Shuikoushan Lead-Zinc Mining and Metallurgy Site is part of Industrial Heritage heritage in Hengyang City. Shuikoushan Lead-Zinc Mining and Metallurgy Site joined the national list in 2013 near Hengyang City. Shuikoushan Lead-Zinc Mining and Metallurgy Site and Hengyang City heritage groups share Industrial Heritage links.
 
 ## History
 Records in Hengyang City document Shuikoushan Lead-Zinc Mining and Metallurgy Site and Changning City history. Shuikoushan Lead-Zinc Mining and Metallurgy Site remains a site landmark in Changning City, Hengyang City.
 
 ## Architecture
-At 26.5542 N, 112.5838 E, Shuikoushan Lead-Zinc Mining and Metallurgy Site shows site form.
+Shuikoushan Lead-Zinc Mining and Metallurgy Site shows Song-Qing site form in Changning City.
 
 ## Features
 Shuikoushan Lead-Zinc Mining and Metallurgy Site links Changning City with Hengyang City history.

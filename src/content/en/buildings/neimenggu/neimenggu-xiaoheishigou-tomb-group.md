@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiaoheishigou Tomb Group stands at 41.3739 N, 118.8714 E in Ningcheng County, Chifeng City. Xiaoheishigou Tomb Group belongs to the Western-Warring tomb group of Ningcheng County. Xiaoheishigou Tomb Group joined the national list in 2013 near Chifeng City. Xiaoheishigou Tomb Group carries Great Wall heritage in Ningcheng County, Chifeng City.
+Xiaoheishigou Tomb Group belongs to the Western-Warring tomb group of Ningcheng County. Xiaoheishigou Tomb Group is part of Great Wall heritage in Chifeng City. Xiaoheishigou Tomb Group joined the national list in 2013 near Chifeng City. Xiaoheishigou Tomb Group carries Great Wall heritage in Ningcheng County, Chifeng City.
 
 ## History
 Xiaoheishigou Tomb Group has Western-Warring origins in Chifeng City. Xiaoheishigou Tomb Group grew alongside Chifeng City and Ningcheng County. Xiaoheishigou Tomb Group and Chifeng City heritage groups share Great Wall links.

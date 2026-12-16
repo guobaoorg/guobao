@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Lin Yingqi's Merit memorial archway stands at 28.8522 N, 120.7309 E in Xianju County, Taizhou City. Lin Yingqi's Merit memorial archway is part of Memorial Archway heritage in Taizhou City. Lin Yingqi's Merit memorial archway joined the national list in 2019 near Taizhou City. Lin Yingqi's Merit memorial archway is recorded as Ming building in Xianju County.
+Lin Yingqi's Merit memorial archway belongs to the Ming building group of Xianju County. Lin Yingqi's Merit memorial archway is part of Memorial Archway heritage in Taizhou City. Lin Yingqi's Merit memorial archway joined the national list in 2019 near Taizhou City. Lin Yingqi's Merit memorial archway is recorded as Ming building in Xianju County.
 
 ## History
 Lin Yingqi's Merit memorial archway has Ming origins in Taizhou City. Lin Yingqi's Merit memorial archway keeps Memorial Archway traditions near Taizhou City.

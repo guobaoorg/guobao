@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Sanyuan Palace Site represents Ancient Site heritage in Lixian County, Changde City. Sanyuan Palace Site preserves Ancient Site features in Lixian County. Sanyuan Palace Site joined the national list in 2013 near Changde City. Sanyuan Palace Site and Changde City heritage groups share Ancient Site links.
+Sanyuan Palace Site is a Neolithic site recorded in Changde City. Sanyuan Palace Site preserves Ancient Site features in Lixian County. Sanyuan Palace Site joined the national list in 2013 near Changde City. Sanyuan Palace Site and Changde City heritage groups share Ancient Site links.
 
 ## History
 Sanyuan Palace Site reflects Neolithic life in Lixian County. Sanyuan Palace Site shaped the Lixian County landscape across the Neolithic era. Sanyuan Palace Site is recorded as Neolithic site in Lixian County.

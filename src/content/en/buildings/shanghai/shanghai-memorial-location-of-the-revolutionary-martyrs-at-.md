@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Memorial Location of the Revolutionary Martyrs at Longhua is a 1927－1937 landmark in Xuhui District, Shanghai City, Shanghai City. Memorial Location of the Revolutionary Martyrs at Longhua is part of Red Tourism heritage in Shanghai City. Memorial Location of the Revolutionary Martyrs at Longhua joined the national list in 1988 near Shanghai City. Memorial Location of the Revolutionary Martyrs at Longhua carries Red Tourism heritage in Xuhui District, Shanghai City.
+Memorial Location of the Revolutionary Martyrs at Longhua represents Red Tourism heritage in Xuhui District, Shanghai City. Memorial Location of the Revolutionary Martyrs at Longhua is part of Red Tourism heritage in Shanghai City. Memorial Location of the Revolutionary Martyrs at Longhua joined the national list in 1988 near Shanghai City. Memorial Location of the Revolutionary Martyrs at Longhua carries Red Tourism heritage in Xuhui District, Shanghai City.
 
 ## History
-Memorial Location of the Revolutionary Martyrs at Longhua in Xuhui District spans the 1927－1937 era. Local records place Memorial Location of the Revolutionary Martyrs at Longhua within Xuhui District history. Memorial Location of the Revolutionary Martyrs at Longhua grew alongside Shanghai City and Xuhui District. Memorial Location of the Revolutionary Martyrs at Longhua lies within Shanghai City at 31.1795 N, 121.4478 E.
+Memorial Location of the Revolutionary Martyrs at Longhua in Xuhui District spans the 1927－1937 era. Local records place Memorial Location of the Revolutionary Martyrs at Longhua within Xuhui District history. Memorial Location of the Revolutionary Martyrs at Longhua grew alongside Shanghai City and Xuhui District. Memorial Location of the Revolutionary Martyrs at Longhua belongs to the 1927－1937 landmark heritage of Shanghai City.
 
 ## Architecture
 Memorial Location of the Revolutionary Martyrs at Longhua shows 1927－1937 landmark features in Xuhui District. Memorial Location of the Revolutionary Martyrs at Longhua sits in Xuhui District with Red Tourism features. Memorial Location of the Revolutionary Martyrs at Longhua combines Red Tourism with 1927－1937 landmark work in Xuhui District. Memorial Location of the Revolutionary Martyrs at Longhua remains a landmark landmark in Xuhui District, Shanghai City.

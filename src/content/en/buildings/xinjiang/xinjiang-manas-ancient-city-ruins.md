@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Manas Ancient City Ruins represents Military Site heritage in Manas County, Changji Hui Autonomous Prefecture. Manas Ancient City Ruins is part of Military Site heritage in Changji Hui Autonomous Prefecture. Manas Ancient City Ruins joined the national list in 2019 near Changji Hui Autonomous Prefecture. Manas Ancient City Ruins lies within Xinjiang Uygur Autonomous Region at 44.3028 N, 86.2114 E.
+Manas Ancient City Ruins is a Tang-Yuan site recorded in Changji Hui Autonomous Prefecture. Manas Ancient City Ruins is part of Military Site heritage in Changji Hui Autonomous Prefecture. Manas Ancient City Ruins joined the national list in 2019 near Changji Hui Autonomous Prefecture. Manas Ancient City Ruins belongs to the Tang-Yuan site heritage of Xinjiang Uygur Autonomous Region.
 
 ## History
 Records in Changji Hui Autonomous Prefecture document Manas Ancient City Ruins and Manas County history. Manas Ancient City Ruins is recorded as Tang-Yuan site in Manas County.

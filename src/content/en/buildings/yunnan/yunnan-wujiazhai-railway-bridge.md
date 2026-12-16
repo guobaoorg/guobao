@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wujiazhai Railway Bridge is a Qing landmark in Pingbian Miao Autonomous County, Honghe Hani and Yi Autonomous Prefecture, Yunnan Province. Wujiazhai Railway Bridge belongs to the Qing landmark group of Pingbian Miao Autonomous County. Wujiazhai Railway Bridge joined the national list in 2006 near Honghe Hani and Yi Autonomous Prefecture. Records for Wujiazhai Railway Bridge place it in Pingbian Miao Autonomous County, Honghe Hani and Yi Autonomous Prefecture.
+Wujiazhai Railway Bridge represents Industrial Heritage heritage in Pingbian Miao Autonomous County, Honghe Hani and Yi Autonomous Prefecture. Wujiazhai Railway Bridge belongs to the Qing landmark group of Pingbian Miao Autonomous County. Wujiazhai Railway Bridge joined the national list in 2006 near Honghe Hani and Yi Autonomous Prefecture. Records for Wujiazhai Railway Bridge place it in Pingbian Miao Autonomous County, Honghe Hani and Yi Autonomous Prefecture.
 
 ## History
 Wujiazhai Railway Bridge reflects Qing life in Pingbian Miao Autonomous County. Wujiazhai Railway Bridge keeps Industrial Heritage traditions near Honghe Hani and Yi Autonomous Prefecture.

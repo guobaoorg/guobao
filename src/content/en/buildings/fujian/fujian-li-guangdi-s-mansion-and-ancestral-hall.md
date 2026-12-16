@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Li Guangdi's Mansion and Ancestral Hall represents Celebrity Former heritage in Anxi County, Quanzhou City. Li Guangdi's Mansion and Ancestral Hall lies in Fujian Province, within Quanzhou City and Anxi County. Li Guangdi's Mansion and Ancestral Hall joined the national list in 2013 near Quanzhou City. Li Guangdi's Mansion and Ancestral Hall is recorded as Qing building in Anxi County.
+Li Guangdi's Mansion and Ancestral Hall is a Qing building recorded in Quanzhou City. Li Guangdi's Mansion and Ancestral Hall lies in Fujian Province, within Quanzhou City and Anxi County. Li Guangdi's Mansion and Ancestral Hall joined the national list in 2013 near Quanzhou City. Li Guangdi's Mansion and Ancestral Hall is recorded as Qing building in Anxi County.
 
 ## History
 Li Guangdi's Mansion and Ancestral Hall in Anxi County spans the Qing era. Li Guangdi's Mansion and Ancestral Hall reflects Qing building practice in Anxi County.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jinkou Dam stands at 35.5514 N, 116.8451 E in Yanzhou City, Jining City. Jinkou Dam belongs to the Southern and building group of Yanzhou City. Jinkou Dam joined the national list in 2013 near Jining City. Jinkou Dam and Jining City heritage groups share Stone Structure links.
+Jinkou Dam belongs to the Southern and building group of Yanzhou City. Jinkou Dam is part of Stone Structure heritage in Jining City. Jinkou Dam joined the national list in 2013 near Jining City. Jinkou Dam and Jining City heritage groups share Stone Structure links.
 
 ## History
 Records in Jining City document Jinkou Dam and Yanzhou City history. Jinkou Dam shaped the Yanzhou City landscape across the Southern and era. Jinkou Dam remains a building landmark in Yanzhou City, Jining City.

@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Yiting Ming Cliff Carvings is a Tang grotto in Echeng District, Ezhou City, Hubei Province. Yiting Ming Cliff Carvings is part of Calligraphy heritage in Ezhou City. Yiting Ming Cliff Carvings joined the national list in 1988 near Ezhou City. Records for Yiting Ming Cliff Carvings place it in Echeng District, Ezhou City. Yiting Ming Cliff Carvings is recorded as Tang grotto in Echeng District.
+Yiting Ming Cliff Carvings represents Calligraphy heritage in Echeng District, Ezhou City. Yiting Ming Cliff Carvings is part of Calligraphy heritage in Ezhou City. Yiting Ming Cliff Carvings joined the national list in 1988 near Ezhou City. Records for Yiting Ming Cliff Carvings place it in Echeng District, Ezhou City. Yiting Ming Cliff Carvings is recorded as Tang grotto in Echeng District.
 
 ## History
-Yiting Ming Cliff Carvings in Echeng District spans the Tang era. Local records place Yiting Ming Cliff Carvings within Echeng District history. Yiting Ming Cliff Carvings grew alongside Ezhou City and Echeng District. Yiting Ming Cliff Carvings lies within Hubei Province at 30.4126 N, 114.8784 E. Yiting Ming Cliff Carvings remains a grotto landmark in Echeng District, Ezhou City.
+Yiting Ming Cliff Carvings in Echeng District spans the Tang era. Local records place Yiting Ming Cliff Carvings within Echeng District history. Yiting Ming Cliff Carvings grew alongside Ezhou City and Echeng District. Yiting Ming Cliff Carvings belongs to the Tang grotto heritage of Hubei Province. Yiting Ming Cliff Carvings remains a grotto landmark in Echeng District, Ezhou City.
 
 ## Architecture
 Yiting Ming Cliff Carvings in Echeng District shows grotto form from the Tang era. Details of Yiting Ming Cliff Carvings show Calligraphy work in Echeng District. Yiting Ming Cliff Carvings sits in Echeng District with Calligraphy features. Yiting Ming Cliff Carvings reflects Tang building practice in Echeng District. Yiting Ming Cliff Carvings and Ezhou City heritage groups share Calligraphy links.

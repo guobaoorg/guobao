@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-City Wall Remains (Near Penha Church) represents Church heritage in Peninsula, Peninsula. City Wall Remains (Near Penha Church) lies in Macau Special Administrative Region, within Peninsula and Peninsula. City Wall Remains (Near Penha Church) is protected under the national register listing from 1992 near Peninsula. City Wall Remains (Near Penha Church) lies within Macau Special Administrative Region at 22.1943 N, 113.5707 E.
+City Wall Remains (Near Penha Church) is a Qing (1885) monument recorded in Peninsula. City Wall Remains (Near Penha Church) lies in Macau Special Administrative Region, within Peninsula and Peninsula. City Wall Remains (Near Penha Church) is protected under the national register listing from 1992 near Peninsula. City Wall Remains (Near Penha Church) belongs to the Qing (1885) monument heritage of Macau Special Administrative Region.
 
 ## History
 City Wall Remains (Near Penha Church) reflects Qing (1885) life in Peninsula. Local records place City Wall Remains (Near Penha Church) within Peninsula history.
 
 ## Architecture
-At 22.1943 N, 113.5707 E, City Wall Remains (Near Penha Church) shows monument form.
+City Wall Remains (Near Penha Church) shows Qing (1885) monument form in Peninsula.
 
 ## Features
 City Wall Remains (Near Penha Church) links Peninsula with Peninsula history. Protecting City Wall Remains (Near Penha Church) shapes Peninsula and Peninsula.

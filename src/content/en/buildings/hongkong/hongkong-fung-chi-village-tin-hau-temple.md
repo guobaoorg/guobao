@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fung Chi Village Tin Hau Temple stands at 22.4466 N, 114.0281 E in Yuanlang District, Yuanlang District. Fung Chi Village Tin Hau Temple belongs to the 1874 temple group of Yuanlang District. Fung Chi Village Tin Hau Temple is protected under the national register listing from 1994 near Yuanlang District. Fung Chi Village Tin Hau Temple lies within Hong Kong Special Administrative Region at 22.4466 N, 114.0281 E.
+Fung Chi Village Tin Hau Temple belongs to the 1874 temple group of Yuanlang District. Fung Chi Village Tin Hau Temple is part of Mural heritage in Yuanlang District. Fung Chi Village Tin Hau Temple is protected under the national register listing from 1994 near Yuanlang District. Fung Chi Village Tin Hau Temple belongs to the 1874 temple heritage of Hong Kong Special Administrative Region.
 
 ## History
 Records in Yuanlang District document Fung Chi Village Tin Hau Temple and Yuanlang District history.

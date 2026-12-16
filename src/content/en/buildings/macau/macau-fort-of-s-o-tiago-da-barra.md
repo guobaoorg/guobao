@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fort of São Tiago da Barra stands at 22.1917 N, 113.5692 E in Peninsula, Peninsula. Fort of São Tiago da Barra is associated with Temples in Peninsula. Fort of São Tiago da Barra is protected under the national register listing from 1992 near Peninsula. Fort of São Tiago da Barra lies within Macau Special Administrative Region at 22.1917 N, 113.5692 E.
+Fort of São Tiago da Barra belongs to the Ming (1592) monument group of Peninsula. Fort of São Tiago da Barra is associated with Temples in Peninsula. Fort of São Tiago da Barra is protected under the national register listing from 1992 near Peninsula. Fort of São Tiago da Barra belongs to the Ming (1592) monument heritage of Macau Special Administrative Region.
 
 ## History
 Archives in Peninsula link Fort of São Tiago da Barra to Peninsula. Fort of São Tiago da Barra keeps Temples traditions near Peninsula.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chongtang Temple Statue is located at 34.4799 N, 113.0227 E in Dengfeng City, Zhengzhou City, Henan Province. Chongtang Temple Statue is associated with Taoist Architecture in Dengfeng City. Chongtang Temple Statue joined the national list in 2006 near Zhengzhou City. Chongtang Temple Statue is recorded as Tang grotto in Dengfeng City.
+Chongtang Temple Statue is a Tang grotto in Dengfeng City, Zhengzhou City, Henan Province. Chongtang Temple Statue is associated with Taoist Architecture in Dengfeng City. Chongtang Temple Statue joined the national list in 2006 near Zhengzhou City. Chongtang Temple Statue is recorded as Tang grotto in Dengfeng City.
 
 ## History
 Chongtang Temple Statue has Tang origins in Zhengzhou City. Local records place Chongtang Temple Statue within Dengfeng City history. Records for Chongtang Temple Statue place it in Dengfeng City, Zhengzhou City.

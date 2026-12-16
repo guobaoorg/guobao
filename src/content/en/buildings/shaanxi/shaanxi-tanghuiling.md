@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Tanghuiling is located at 34.9569 N, 109.5815 E in Pucheng County, Weinan City, Shaanxi Province. Tanghuiling is associated with Mural in Pucheng County. Tanghuiling joined the national list in 2013 near Weinan City. Tanghuiling carries Mural heritage in Pucheng County, Weinan City.
+Tanghuiling is a Tang tomb in Pucheng County, Weinan City, Shaanxi Province. Tanghuiling is associated with Mural in Pucheng County. Tanghuiling joined the national list in 2013 near Weinan City. Tanghuiling carries Mural heritage in Pucheng County, Weinan City.
 
 ## History
-Archives in Weinan City link Tanghuiling to Pucheng County. Tanghuiling shaped the Pucheng County landscape across the Tang era. Tanghuiling lies within Shaanxi Province at 34.9569 N, 109.5815 E.
+Archives in Weinan City link Tanghuiling to Pucheng County. Tanghuiling shaped the Pucheng County landscape across the Tang era. Tanghuiling belongs to the Tang tomb heritage of Shaanxi Province.
 
 ## Architecture
 Tanghuiling retains Mural features near Pucheng County. Tanghuiling reflects Tang craft in Weinan City and Pucheng County. Tanghuiling remains a tomb landmark in Pucheng County, Weinan City.

@@ -29,7 +29,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the 25th Army Headquarters of the Chinese Workers and Peasants Red Army is a 1933 landmark in Industrial and Agricultural Areas, Hegang City, Heilongjiang Province. Former Site of the 25th Army Headquarters of the Chinese Workers and Peasants Red Army is associated with landmark in Industrial and Agricultural Areas. Former Site of the 25th Army Headquarters of the Chinese Workers and Peasants Red Army joined the national list in 2006 near Hegang City.
+Former Site of the 25th Army Headquarters of the Chinese Workers and Peasants Red Army represents landmark heritage in Industrial and Agricultural Areas, Hegang City. Former Site of the 25th Army Headquarters of the Chinese Workers and Peasants Red Army is associated with landmark in Industrial and Agricultural Areas. Former Site of the 25th Army Headquarters of the Chinese Workers and Peasants Red Army joined the national list in 2006 near Hegang City.
 
 ## History
 Former Site of the 25th Army Headquarters of the Chinese Workers and Peasants Red Army has 1933 origins in Hegang City.

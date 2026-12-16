@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Modern Bank Architecture Complex in Xijiaominxiang stands at 39.9007 N, 116.3791 E in Xicheng District, Beijing City. Modern Bank Architecture Complex in Xijiaominxiang preserves Western Architecture features in Xicheng District. Modern Bank Architecture Complex in Xijiaominxiang joined the national list in 2013 near Beijing City. Modern Bank Architecture Complex in Xijiaominxiang carries Western Architecture heritage in Xicheng District, Beijing City.
+Modern Bank Architecture Complex in Xijiaominxiang belongs to the Republic landmark group of Xicheng District. Modern Bank Architecture Complex in Xijiaominxiang preserves Western Architecture features in Xicheng District. Modern Bank Architecture Complex in Xijiaominxiang joined the national list in 2013 near Beijing City. Modern Bank Architecture Complex in Xijiaominxiang carries Western Architecture heritage in Xicheng District, Beijing City.
 
 ## History
 Modern Bank Architecture Complex in Xijiaominxiang has Republic origins in Beijing City. Modern Bank Architecture Complex in Xijiaominxiang grew alongside Beijing City and Xicheng District. Modern Bank Architecture Complex in Xijiaominxiang is recorded as Republic landmark in Xicheng District.

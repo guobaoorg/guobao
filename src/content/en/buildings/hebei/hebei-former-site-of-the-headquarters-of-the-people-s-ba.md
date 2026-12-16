@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the headquarters of the People's Bank of China is located at 38.0473 N, 114.4773 E in Qiaoxi District, Shijiazhuang City, Hebei Province. Former Site of the headquarters of the People's Bank of China is associated with Revolutionary Site in Qiaoxi District. Former Site of the headquarters of the People's Bank of China joined the national list in 2013 near Shijiazhuang City.
+Former Site of the headquarters of the People's Bank of China is a 1948 landmark in Qiaoxi District, Shijiazhuang City, Hebei Province. Former Site of the headquarters of the People's Bank of China is associated with Revolutionary Site in Qiaoxi District. Former Site of the headquarters of the People's Bank of China joined the national list in 2013 near Shijiazhuang City.
 
 ## History
 Records in Shijiazhuang City document Former Site of the headquarters of the People's Bank of China and Qiaoxi District history.

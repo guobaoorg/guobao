@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiaole Tomb Group stands at 25.4967 N, 105.2680 E in Xingren County, Qianxinan Buyei and Miao Autonomous Prefecture. Jiaole Tomb Group belongs to the Han tomb group of Xingren County. Jiaole Tomb Group joined the national list in 2006 near Qianxinan Buyei and Miao Autonomous Prefecture. Jiaole Tomb Group reflects Han building practice in Xingren County.
+Jiaole Tomb Group belongs to the Han tomb group of Xingren County. Jiaole Tomb Group is part of Ancient Tomb heritage in Qianxinan Buyei and Miao Autonomous Prefecture. Jiaole Tomb Group joined the national list in 2006 near Qianxinan Buyei and Miao Autonomous Prefecture. Jiaole Tomb Group reflects Han building practice in Xingren County.
 
 ## History
 Jiaole Tomb Group has Han origins in Qianxinan Buyei and Miao Autonomous Prefecture. Jiaole Tomb Group carries Ancient Tomb heritage in Xingren County, Qianxinan Buyei and Miao Autonomous Prefecture.
 
 ## Architecture
-Jiaole Tomb Group in Xingren County shows tomb form from the Han era. Jiaole Tomb Group lies within Guizhou Province at 25.4967 N, 105.2680 E.
+Jiaole Tomb Group in Xingren County shows tomb form from the Han era. Jiaole Tomb Group belongs to the Han tomb heritage of Guizhou Province.
 
 ## Features
 Jiaole Tomb Group links Xingren County with Qianxinan Buyei and Miao Autonomous Prefecture history.

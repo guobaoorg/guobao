@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Majiazi Site stands at 41.9760 N, 119.0615 E in Karaqin Banner, Chifeng City. Majiazi Site belongs to the Neolithic site group of Karaqin Banner. Majiazi Site joined the national list in 2013 near Chifeng City. Majiazi Site reflects Neolithic building practice in Karaqin Banner.
+Majiazi Site belongs to the Neolithic site group of Karaqin Banner. Majiazi Site is part of Neolithic heritage in Chifeng City. Majiazi Site joined the national list in 2013 near Chifeng City. Majiazi Site reflects Neolithic building practice in Karaqin Banner.
 
 ## History
 Majiazi Site in Karaqin Banner spans the Neolithic era. Majiazi Site grew alongside Chifeng City and Karaqin Banner. Majiazi Site remains a site landmark in Karaqin Banner, Chifeng City.

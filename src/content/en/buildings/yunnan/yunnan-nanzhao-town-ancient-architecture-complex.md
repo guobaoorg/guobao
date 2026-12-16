@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Nanzhao Town Ancient Architecture Complex represents Residence heritage in Weishan Yi and Hui Autonomous County, Dali Bai Autonomous Prefecture. Nanzhao Town Ancient Architecture Complex lies in Yunnan Province, within Dali Bai Autonomous Prefecture and Weishan Yi and Hui Autonomous County. Nanzhao Town Ancient Architecture Complex joined the national list in 2013 near Dali Bai Autonomous Prefecture. Nanzhao Town Ancient Architecture Complex carries Residence heritage in Weishan Yi and Hui Autonomous County, Dali Bai Autonomous Prefecture.
+Nanzhao Town Ancient Architecture Complex is a Qing building recorded in Dali Bai Autonomous Prefecture. Nanzhao Town Ancient Architecture Complex lies in Yunnan Province, within Dali Bai Autonomous Prefecture and Weishan Yi and Hui Autonomous County. Nanzhao Town Ancient Architecture Complex joined the national list in 2013 near Dali Bai Autonomous Prefecture. Nanzhao Town Ancient Architecture Complex carries Residence heritage in Weishan Yi and Hui Autonomous County, Dali Bai Autonomous Prefecture.
 
 ## History
 Nanzhao Town Ancient Architecture Complex in Weishan Yi and Hui Autonomous County spans the Qing era.

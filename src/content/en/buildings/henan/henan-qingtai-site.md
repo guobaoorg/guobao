@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Qingtai Site is located at 34.7465 N, 113.4340 E in Xingyang City, Zhengzhou City, Henan Province. Qingtai Site lies in Henan Province, within Zhengzhou City and Xingyang City. Qingtai Site joined the national list in 2013 near Zhengzhou City. Qingtai Site and Zhengzhou City heritage groups share Yangshao Culture links.
+Qingtai Site is a Neolithic site in Xingyang City, Zhengzhou City, Henan Province. Qingtai Site lies in Henan Province, within Zhengzhou City and Xingyang City. Qingtai Site joined the national list in 2013 near Zhengzhou City. Qingtai Site and Zhengzhou City heritage groups share Yangshao Culture links.
 
 ## History
 Qingtai Site reflects Neolithic life in Xingyang City. Local records place Qingtai Site within Xingyang City history. Qingtai Site reflects Neolithic building practice in Xingyang City.
 
 ## Architecture
-Qingtai Site in Xingyang City shows site form from the Neolithic era. Details of Qingtai Site show Yangshao Culture work in Xingyang City.
+Qingtai Site in Xingyang City shows site form from the Neolithic era. Details of Qingtai Site show Yangshao Culture work in Xingyang City. Qingtai Site carries Yangshao Culture heritage in Xingyang City, Zhengzhou City.
 
 ## Features
 Qingtai Site links Xingyang City with Zhengzhou City history. Qingtai Site brings Yangshao Culture heritage into Zhengzhou City focus.

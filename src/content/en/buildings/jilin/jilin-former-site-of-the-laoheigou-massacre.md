@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Laoheigou Massacre represents Evidence of heritage in Shulan City, Jilin City. Former Site of the Laoheigou Massacre is associated with Evidence of in Shulan City. Former Site of the Laoheigou Massacre joined the national list in 2019 near Jilin City. Records for Former Site of the Laoheigou Massacre place it in Shulan City, Jilin City.
+Former Site of the Laoheigou Massacre is a 1935 landmark recorded in Jilin City. Former Site of the Laoheigou Massacre is associated with Evidence of in Shulan City. Former Site of the Laoheigou Massacre joined the national list in 2019 near Jilin City. Records for Former Site of the Laoheigou Massacre place it in Shulan City, Jilin City.
 
 ## History
 Former Site of the Laoheigou Massacre reflects 1935 life in Shulan City. Former Site of the Laoheigou Massacre grew alongside Jilin City and Shulan City. Former Site of the Laoheigou Massacre and Jilin City heritage groups share Evidence of links.

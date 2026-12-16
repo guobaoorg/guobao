@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ka Ho Village of Our Lady (Our Lady of Sorrows Chapel) represents Military Site heritage in Coloane, Coloane. Ka Ho Village of Our Lady (Our Lady of Sorrows Chapel) is part of Military Site heritage in Coloane. Ka Ho Village of Our Lady (Our Lady of Sorrows Chapel) is protected under the national register listing from 1992 near Coloane. Ka Ho Village of Our Lady (Our Lady of Sorrows Chapel) lies within Macau Special Administrative Region at 22.1452 N, 113.5514 E.
+Ka Ho Village of Our Lady (Our Lady of Sorrows Chapel) is a Ming-Qing (17th-19th building recorded in Coloane. Ka Ho Village of Our Lady (Our Lady of Sorrows Chapel) is part of Military Site heritage in Coloane. Ka Ho Village of Our Lady (Our Lady of Sorrows Chapel) is protected under the national register listing from 1992 near Coloane. Ka Ho Village of Our Lady (Our Lady of Sorrows Chapel) belongs to the Ming-Qing (17th-19th building heritage of Macau Special Administrative Region.
 
 ## History
 Records in Coloane document Ka Ho Village of Our Lady (Our Lady of Sorrows Chapel) and Coloane history.

@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Cliff Inscriptions of Shimen Cave stands at 28.2804 N, 120.1071 E in Qingtian County, Lishui City. Cliff Inscriptions of Shimen Cave is part of Cliff Inscriptions heritage in Lishui City. Cliff Inscriptions of Shimen Cave joined the national list in 2013 near Lishui City. Cliff Inscriptions of Shimen Cave lies within Zhejiang Province at 28.2804 N, 120.1071 E.
+Cliff Inscriptions of Shimen Cave belongs to the Republic grotto group of Qingtian County. Cliff Inscriptions of Shimen Cave is part of Cliff Inscriptions heritage in Lishui City. Cliff Inscriptions of Shimen Cave joined the national list in 2013 near Lishui City. Cliff Inscriptions of Shimen Cave belongs to the Republic grotto heritage of Zhejiang Province.
 
 ## History
-Records in Lishui City document Cliff Inscriptions of Shimen Cave and Qingtian County history. Cliff Inscriptions of Shimen Cave remains a grotto landmark in Qingtian County, Lishui City.
+Records in Lishui City document Cliff Inscriptions of Shimen Cave and Qingtian County history.
 
 ## Architecture
-At 28.2804 N, 120.1071 E, Cliff Inscriptions of Shimen Cave shows grotto form.
+Cliff Inscriptions of Shimen Cave shows Republic grotto form in Qingtian County. Cliff Inscriptions of Shimen Cave reflects Republic craft in Lishui City and Qingtian County.
 
 ## Features
 Cliff Inscriptions of Shimen Cave connects Cliff Inscriptions practice with Qingtian County. Protecting Cliff Inscriptions of Shimen Cave shapes Qingtian County and Lishui City.

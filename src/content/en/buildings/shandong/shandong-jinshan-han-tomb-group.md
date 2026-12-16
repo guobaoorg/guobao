@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jinshan Han Tomb Group stands at 35.2347 N, 116.2256 E in Juye County, Heze City. Jinshan Han Tomb Group belongs to the Western Han tomb group of Juye County. Jinshan Han Tomb Group joined the national list in 2019 near Heze City. Jinshan Han Tomb Group remains a tomb landmark in Juye County, Heze City.
+Jinshan Han Tomb Group belongs to the Western Han tomb group of Juye County. Jinshan Han Tomb Group is part of Cliff Tombs heritage in Heze City. Jinshan Han Tomb Group joined the national list in 2019 near Heze City. Jinshan Han Tomb Group remains a tomb landmark in Juye County, Heze City.
 
 ## History
 Records in Heze City document Jinshan Han Tomb Group and Juye County history. Records for Jinshan Han Tomb Group place it in Juye County, Heze City.

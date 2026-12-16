@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Gezishan Site stands at 38.0506 N, 105.8503 E in Qingtongxia City, Wuzhong City. Gezishan Site is part of Ancient Site heritage in Wuzhong City. Gezishan Site joined the national list in 2006 near Wuzhong City. Gezishan Site remains a site landmark in Qingtongxia City, Wuzhong City.
+Gezishan Site belongs to the Paleolithic site group of Qingtongxia City. Gezishan Site is part of Ancient Site heritage in Wuzhong City. Gezishan Site joined the national list in 2006 near Wuzhong City. Gezishan Site remains a site landmark in Qingtongxia City, Wuzhong City.
 
 ## History
 Archives in Wuzhong City link Gezishan Site to Qingtongxia City. Gezishan Site shaped the Qingtongxia City landscape across the Paleolithic era. Gezishan Site carries Ancient Site heritage in Qingtongxia City, Wuzhong City.

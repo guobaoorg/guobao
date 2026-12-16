@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Early Architecture Complex of Hunan University is located at 28.1996 N, 112.9257 E in Yuelu District, Changsha City, Hunan Province. Early Architecture Complex of Hunan University preserves Eclecticism features in Yuelu District. Early Architecture Complex of Hunan University joined the national list in 2013 near Changsha City. Early Architecture Complex of Hunan University remains a landmark landmark in Yuelu District, Changsha City.
+Early Architecture Complex of Hunan University is a 1920—1950 landmark in Yuelu District, Changsha City, Hunan Province. Early Architecture Complex of Hunan University preserves Eclecticism features in Yuelu District. Early Architecture Complex of Hunan University joined the national list in 2013 near Changsha City. Early Architecture Complex of Hunan University remains a landmark landmark in Yuelu District, Changsha City.
 
 ## History
 Early Architecture Complex of Hunan University has 1920—1950 origins in Changsha City. Early Architecture Complex of Hunan University keeps Eclecticism traditions near Changsha City.

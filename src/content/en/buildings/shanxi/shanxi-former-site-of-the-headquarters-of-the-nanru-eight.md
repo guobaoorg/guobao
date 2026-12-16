@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Headquarters of the Nanru Eighth Route Army is a 1937 landmark in Wutai County, Xinzhou City, Shanxi Province. Former Site of the Headquarters of the Nanru Eighth Route Army lies in Shanxi Province, within Xinzhou City and Wutai County. Former Site of the Headquarters of the Nanru Eighth Route Army joined the national list in 2013 near Xinzhou City.
+Former Site of the Headquarters of the Nanru Eighth Route Army represents Red Tourism heritage in Wutai County, Xinzhou City. Former Site of the Headquarters of the Nanru Eighth Route Army lies in Shanxi Province, within Xinzhou City and Wutai County. Former Site of the Headquarters of the Nanru Eighth Route Army joined the national list in 2013 near Xinzhou City. Former Site of the Headquarters of the Nanru Eighth Route Army and Xinzhou City heritage groups share Red Tourism links.
 
 ## History
 Archives in Xinzhou City link Former Site of the Headquarters of the Nanru Eighth Route Army to Wutai County.

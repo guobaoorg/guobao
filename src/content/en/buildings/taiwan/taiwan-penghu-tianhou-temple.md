@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Penghu Tianhou Temple is a Qing Qianlong building in Penghu, Penghu, Taiwan Province. Penghu Tianhou Temple belongs to the Qing Qianlong building group of Penghu. Penghu Tianhou Temple is listed among Penghu heritage sites. Penghu Tianhou Temple reflects Qing Qianlong building practice in Penghu.
+Penghu Tianhou Temple represents Chinese Buddhism heritage in Penghu, Penghu. Penghu Tianhou Temple belongs to the Qing Qianlong building group of Penghu. Penghu Tianhou Temple is listed among Penghu heritage sites. Penghu Tianhou Temple reflects Qing Qianlong building practice in Penghu.
 
 ## History
 Penghu Tianhou Temple in Penghu spans the Qing Qianlong era. Local records place Penghu Tianhou Temple within Penghu history. Penghu Tianhou Temple is recorded as Qing Qianlong building in Penghu.
 
 ## Architecture
-Penghu Tianhou Temple preserves Chinese Buddhism details in Penghu. Penghu Tianhou Temple combines Chinese Buddhism with Qing Qianlong building work in Penghu.
+Penghu Tianhou Temple preserves Chinese Buddhism details in Penghu. Penghu Tianhou Temple combines Chinese Buddhism with Qing Qianlong building work in Penghu. Penghu Tianhou Temple remains a building landmark in Penghu, Penghu.
 
 ## Features
 Penghu Tianhou Temple adds a Qing Qianlong building case to Penghu. Penghu Tianhou Temple connects Chinese Buddhism heritage with Penghu and Penghu.

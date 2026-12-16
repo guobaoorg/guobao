@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Yushu Ancient Tomb Group stands at 33.3710 N, 97.1102 E in Chengduo County, Yushu Tibetan Autonomous Prefecture. Yushu Ancient Tomb Group is part of Ethnic Minority heritage in Yushu Tibetan Autonomous Prefecture. Yushu Ancient Tomb Group joined the national list in 2013 near Yushu Tibetan Autonomous Prefecture. Yushu Ancient Tomb Group reflects Tang building practice in Chengduo County.
+Yushu Ancient Tomb Group belongs to the Tang tomb group of Chengduo County. Yushu Ancient Tomb Group is part of Ethnic Minority heritage in Yushu Tibetan Autonomous Prefecture. Yushu Ancient Tomb Group joined the national list in 2013 near Yushu Tibetan Autonomous Prefecture. Yushu Ancient Tomb Group reflects Tang building practice in Chengduo County.
 
 ## History
-Yushu Ancient Tomb Group reflects Tang life in Chengduo County. Yushu Ancient Tomb Group shaped the Chengduo County landscape across the Tang era.
+Yushu Ancient Tomb Group reflects Tang life in Chengduo County. Yushu Ancient Tomb Group shaped the Chengduo County landscape across the Tang era. Yushu Ancient Tomb Group carries Ethnic Minority heritage in Chengduo County, Yushu Tibetan Autonomous Prefecture.
 
 ## Architecture
-At 33.3710 N, 97.1102 E, Yushu Ancient Tomb Group shows tomb form. Yushu Ancient Tomb Group sits in Chengduo County with Ethnic Minority features.
+Yushu Ancient Tomb Group shows Tang tomb form in Chengduo County. Yushu Ancient Tomb Group sits in Chengduo County with Ethnic Minority features.
 
 ## Features
 Yushu Ancient Tomb Group links Chengduo County with Yushu Tibetan Autonomous Prefecture history.

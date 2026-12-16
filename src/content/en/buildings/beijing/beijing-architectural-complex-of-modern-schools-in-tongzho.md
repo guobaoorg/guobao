@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Architectural Complex of Modern Schools in Tongzhou is a Republic landmark in Tongzhou District, Beijing City, Beijing City. Architectural Complex of Modern Schools in Tongzhou is part of Brick and heritage in Beijing City. Architectural Complex of Modern Schools in Tongzhou joined the national list in 2013 near Beijing City. Architectural Complex of Modern Schools in Tongzhou lies within Beijing City at 39.9088 N, 116.6505 E.
+Architectural Complex of Modern Schools in Tongzhou represents Brick and heritage in Tongzhou District, Beijing City. Architectural Complex of Modern Schools in Tongzhou is part of Brick and heritage in Beijing City. Architectural Complex of Modern Schools in Tongzhou joined the national list in 2013 near Beijing City. Architectural Complex of Modern Schools in Tongzhou belongs to the Republic landmark heritage of Beijing City.
 
 ## History
 Records in Beijing City document Architectural Complex of Modern Schools in Tongzhou and Tongzhou District history. Architectural Complex of Modern Schools in Tongzhou is recorded as Republic landmark in Tongzhou District.

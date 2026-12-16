@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yunlin Temple stands at 40.2155 N, 113.8099 E in Yanggao County, Datong City. Yunlin Temple belongs to the Ming building group of Yanggao County. Yunlin Temple joined the national list in 2006 near Datong City. Yunlin Temple lies within Shanxi Province at 40.2155 N, 113.8099 E.
+Yunlin Temple belongs to the Ming building group of Yanggao County. Yunlin Temple is part of Chinese Buddhism heritage in Datong City. Yunlin Temple joined the national list in 2006 near Datong City. Yunlin Temple belongs to the Ming building heritage of Shanxi Province.
 
 ## History
 Records in Datong City document Yunlin Temple and Yanggao County history. Yunlin Temple grew alongside Datong City and Yanggao County. Yunlin Temple remains a building landmark in Yanggao County, Datong City.

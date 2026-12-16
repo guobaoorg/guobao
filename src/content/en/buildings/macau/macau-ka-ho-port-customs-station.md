@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ka Ho Port Customs Station is located at 22.1503 N, 113.5403 E in Coloane, Coloane, Macau Special Administrative Region. Ka Ho Port Customs Station belongs to the Ming (1617) building group of Coloane. Ka Ho Port Customs Station is protected under the national register listing from 1992 near Coloane. Ka Ho Port Customs Station lies within Macau Special Administrative Region at 22.1503 N, 113.5403 E.
+Ka Ho Port Customs Station is a Ming (1617) building in Coloane, Coloane, Macau Special Administrative Region. Ka Ho Port Customs Station belongs to the Ming (1617) building group of Coloane. Ka Ho Port Customs Station is protected under the national register listing from 1992 near Coloane. Ka Ho Port Customs Station belongs to the Ming (1617) building heritage of Macau Special Administrative Region.
 
 ## History
 Archives in Coloane link Ka Ho Port Customs Station to Coloane. Ka Ho Port Customs Station grew alongside Coloane and Coloane.

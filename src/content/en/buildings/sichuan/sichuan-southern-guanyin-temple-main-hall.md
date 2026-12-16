@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Southern Guanyin Temple Main Hall stands at 31.3496 N, 106.0326 E in Nanbu County, Nanchong City. Southern Guanyin Temple Main Hall preserves Dougong Brackets features in Nanbu County. Southern Guanyin Temple Main Hall joined the national list in 2019 near Nanchong City. Southern Guanyin Temple Main Hall remains a building landmark in Nanbu County, Nanchong City.
+Southern Guanyin Temple Main Hall belongs to the Ming and building group of Nanbu County. Southern Guanyin Temple Main Hall preserves Dougong Brackets features in Nanbu County. Southern Guanyin Temple Main Hall joined the national list in 2019 near Nanchong City. Southern Guanyin Temple Main Hall remains a building landmark in Nanbu County, Nanchong City.
 
 ## History
 Records in Nanchong City document Southern Guanyin Temple Main Hall and Nanbu County history. Records for Southern Guanyin Temple Main Hall place it in Nanbu County, Nanchong City.

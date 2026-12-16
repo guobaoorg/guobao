@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Fubao Ancient Architecture Complex stands at 28.8145 N, 105.8276 E in Hejiang County, Luzhou City. Fubao Ancient Architecture Complex is associated with Residence in Hejiang County. Fubao Ancient Architecture Complex joined the national list in 2019 near Luzhou City. Fubao Ancient Architecture Complex and Luzhou City heritage groups share Residence links.
+Fubao Ancient Architecture Complex belongs to the Ming and building group of Hejiang County. Fubao Ancient Architecture Complex is associated with Residence in Hejiang County. Fubao Ancient Architecture Complex joined the national list in 2019 near Luzhou City. Fubao Ancient Architecture Complex and Luzhou City heritage groups share Residence links.
 
 ## History
 Fubao Ancient Architecture Complex reflects Ming and life in Hejiang County. Fubao Ancient Architecture Complex grew alongside Luzhou City and Hejiang County. Fubao Ancient Architecture Complex reflects Ming and building practice in Hejiang County.

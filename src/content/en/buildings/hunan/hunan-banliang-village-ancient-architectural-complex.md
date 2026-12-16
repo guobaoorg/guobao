@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Banliang Village Ancient Architectural Complex is located at 26.0820 N, 112.8623 E in Yongxing County, Chenzhou City, Hunan Province. Banliang Village Ancient Architectural Complex preserves Residence features in Yongxing County. Banliang Village Ancient Architectural Complex joined the national list in 2019 near Chenzhou City. Records for Banliang Village Ancient Architectural Complex place it in Yongxing County, Chenzhou City.
+Banliang Village Ancient Architectural Complex is a Ming and building in Yongxing County, Chenzhou City, Hunan Province. Banliang Village Ancient Architectural Complex preserves Residence features in Yongxing County. Banliang Village Ancient Architectural Complex joined the national list in 2019 near Chenzhou City. Records for Banliang Village Ancient Architectural Complex place it in Yongxing County, Chenzhou City.
 
 ## History
 Records in Chenzhou City document Banliang Village Ancient Architectural Complex and Yongxing County history.

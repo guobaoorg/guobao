@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Qiqiao Weng represents Bridge heritage in Qinhuai District, Nanjing City. Qiqiao Weng belongs to the Ming building group of Qinhuai District. Qiqiao Weng joined the national list in 2013 near Nanjing City. Qiqiao Weng reflects Ming building practice in Qinhuai District.
+Qiqiao Weng is a Ming building recorded in Nanjing City. Qiqiao Weng belongs to the Ming building group of Qinhuai District. Qiqiao Weng joined the national list in 2013 near Nanjing City. Qiqiao Weng reflects Ming building practice in Qinhuai District.
 
 ## History
 Records in Nanjing City document Qiqiao Weng and Qinhuai District history. Local records place Qiqiao Weng within Qinhuai District history. Qiqiao Weng carries Bridge heritage in Qinhuai District, Nanjing City.
 
 ## Architecture
-Qiqiao Weng retains Bridge features near Qinhuai District. Qiqiao Weng sits in Qinhuai District with Bridge features. Qiqiao Weng lies within Jiangsu Province at 32.0059 N, 118.8202 E.
+Qiqiao Weng retains Bridge features near Qinhuai District. Qiqiao Weng sits in Qinhuai District with Bridge features. Qiqiao Weng belongs to the Ming building heritage of Jiangsu Province.
 
 ## Features
 Qiqiao Weng stands as a Ming building in Nanjing City. Protecting Qiqiao Weng shapes Qinhuai District and Nanjing City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiaowangzhuang Tomb Group represents Tombs heritage in Rencheng District, Jining City. Xiaowangzhuang Tomb Group belongs to the Han tomb group of Rencheng District. Xiaowangzhuang Tomb Group joined the national list in 2006 near Jining City. Xiaowangzhuang Tomb Group carries Tombs heritage in Rencheng District, Jining City.
+Xiaowangzhuang Tomb Group is a Han tomb recorded in Jining City. Xiaowangzhuang Tomb Group belongs to the Han tomb group of Rencheng District. Xiaowangzhuang Tomb Group joined the national list in 2006 near Jining City. Xiaowangzhuang Tomb Group carries Tombs heritage in Rencheng District, Jining City.
 
 ## History
 Xiaowangzhuang Tomb Group in Rencheng District spans the Han era. Local records place Xiaowangzhuang Tomb Group within Rencheng District history. Records for Xiaowangzhuang Tomb Group place it in Rencheng District, Jining City.

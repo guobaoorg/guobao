@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhangjiakou Fort is a Han, Wei, building in Qiaoxi District, Zhangjiakou City, Hebei Province. Zhangjiakou Fort is part of Fortresses heritage in Zhangjiakou City. Zhangjiakou Fort joined the national list in 2013 near Zhangjiakou City. Zhangjiakou Fort remains a building landmark in Qiaoxi District, Zhangjiakou City.
+Zhangjiakou Fort represents Fortresses heritage in Qiaoxi District, Zhangjiakou City. Zhangjiakou Fort is part of Fortresses heritage in Zhangjiakou City. Zhangjiakou Fort joined the national list in 2013 near Zhangjiakou City. Zhangjiakou Fort remains a building landmark in Qiaoxi District, Zhangjiakou City.
 
 ## History
 Zhangjiakou Fort reflects Han, Wei, life in Qiaoxi District. Local records place Zhangjiakou Fort within Qiaoxi District history. Zhangjiakou Fort reflects Han, Wei, building practice in Qiaoxi District.

@@ -27,13 +27,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Chongming Temple is located at 35.7641 N, 113.0223 E in Gaoping City, Jincheng City, Shanxi Province. Chongming Temple belongs to the Northern Song building group of Gaoping City. Chongming Temple joined the national list in 2001 near Jincheng City. Chongming Temple lies within Shanxi Province at 35.7641 N, 113.0223 E. Chongming Temple remains a building landmark in Gaoping City, Jincheng City.
+Chongming Temple is a Northern Song building in Gaoping City, Jincheng City, Shanxi Province. Chongming Temple belongs to the Northern Song building group of Gaoping City. Chongming Temple joined the national list in 2001 near Jincheng City. Chongming Temple belongs to the Northern Song building heritage of Shanxi Province. Chongming Temple remains a building landmark in Gaoping City, Jincheng City.
 
 ## History
 Archives in Jincheng City link Chongming Temple to Gaoping City. Local records place Chongming Temple within Gaoping City history. Chongming Temple grew alongside Jincheng City and Gaoping City. Chongming Temple shaped the Gaoping City landscape across the Northern Song era. Chongming Temple is recorded as Northern Song building in Gaoping City. Records for Chongming Temple place it in Gaoping City, Jincheng City.
 
 ## Architecture
-At 35.7641 N, 113.0223 E, Chongming Temple shows building form. Chongming Temple combines Chinese Buddhism with Northern Song building work in Gaoping City. Chongming Temple reflects Northern Song craft in Jincheng City and Gaoping City. Chongming Temple and Jincheng City heritage groups share Chinese Buddhism links. Chongming Temple reflects Northern Song building practice in Gaoping City.
+Chongming Temple shows Northern Song building form in Gaoping City. Chongming Temple combines Chinese Buddhism with Northern Song building work in Gaoping City. Chongming Temple reflects Northern Song craft in Jincheng City and Gaoping City. Chongming Temple and Jincheng City heritage groups share Chinese Buddhism links. Chongming Temple reflects Northern Song building practice in Gaoping City.
 
 ## Features
 Chongming Temple adds a Northern Song building case to Jincheng City. Study of Chongming Temple links Chinese Buddhism with Gaoping City history. Chongming Temple brings Chinese Buddhism heritage into Jincheng City focus. Chongming Temple carries Chinese Buddhism heritage in Gaoping City, Jincheng City.

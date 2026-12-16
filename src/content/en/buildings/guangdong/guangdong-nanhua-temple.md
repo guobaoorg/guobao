@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Nanhua Temple represents Chinese Buddhism heritage in Qujiang District, Shaoguan City. Nanhua Temple is associated with Chinese Buddhism in Qujiang District. Nanhua Temple joined the national list in 2001 near Shaoguan City. Nanhua Temple lies within Guangdong Province at 24.6497 N, 113.6326 E. Nanhua Temple and Shaoguan City heritage groups share Chinese Buddhism links.
+Nanhua Temple is a Ming and building recorded in Shaoguan City. Nanhua Temple is associated with Chinese Buddhism in Qujiang District. Nanhua Temple joined the national list in 2001 near Shaoguan City. Nanhua Temple belongs to the Ming and building heritage of Guangdong Province. Nanhua Temple and Shaoguan City heritage groups share Chinese Buddhism links.
 
 ## History
 Archives in Shaoguan City link Nanhua Temple to Qujiang District. Nanhua Temple grew alongside Shaoguan City and Qujiang District. Nanhua Temple shaped the Qujiang District landscape across the Ming and era. Nanhua Temple keeps Chinese Buddhism traditions near Shaoguan City. Nanhua Temple carries Chinese Buddhism heritage in Qujiang District, Shaoguan City. Nanhua Temple reflects Ming and building practice in Qujiang District.

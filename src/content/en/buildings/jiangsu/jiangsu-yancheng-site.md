@@ -26,10 +26,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Yancheng Site stands at 31.7048 N, 119.9228 E in Wujin District, Changzhou City. Yancheng Site is associated with Ancient City in Wujin District. Yancheng Site joined the national list in 1988 near Changzhou City. Records for Yancheng Site place it in Wujin District, Changzhou City. Yancheng Site remains a site landmark in Wujin District, Changzhou City.
+Yancheng Site belongs to the Eastern Zhou site group of Wujin District. Yancheng Site is associated with Ancient City in Wujin District. Yancheng Site joined the national list in 1988 near Changzhou City. Records for Yancheng Site place it in Wujin District, Changzhou City. Yancheng Site remains a site landmark in Wujin District, Changzhou City.
 
 ## History
-Yancheng Site has Eastern Zhou origins in Changzhou City. Local records place Yancheng Site within Wujin District history. Yancheng Site grew alongside Changzhou City and Wujin District. Yancheng Site shaped the Wujin District landscape across the Eastern Zhou era. Yancheng Site reflects Eastern Zhou building practice in Wujin District. Yancheng Site lies within Jiangsu Province at 31.7048 N, 119.9228 E.
+Yancheng Site has Eastern Zhou origins in Changzhou City. Local records place Yancheng Site within Wujin District history. Yancheng Site grew alongside Changzhou City and Wujin District. Yancheng Site shaped the Wujin District landscape across the Eastern Zhou era. Yancheng Site reflects Eastern Zhou building practice in Wujin District. Yancheng Site belongs to the Eastern Zhou site heritage of Jiangsu Province.
 
 ## Architecture
 Yancheng Site in Wujin District shows site form from the Eastern Zhou era. Yancheng Site combines Ancient City with Eastern Zhou site work in Wujin District. Yancheng Site reflects Eastern Zhou craft in Changzhou City and Wujin District. Yancheng Site carries Ancient City heritage in Wujin District, Changzhou City. Yancheng Site and Changzhou City heritage groups share Ancient City links.

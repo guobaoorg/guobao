@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chunnabo Site Group is located at 45.0017 N, 124.0346 E in Qian'an County, Songyuan City, Jilin Province. Chunnabo Site Group belongs to the Liao site group of Qian'an County. Chunnabo Site Group joined the national list in 2013 near Songyuan City. Chunnabo Site Group lies within Jilin Province at 45.0017 N, 124.0346 E.
+Chunnabo Site Group is a Liao site in Qian'an County, Songyuan City, Jilin Province. Chunnabo Site Group belongs to the Liao site group of Qian'an County. Chunnabo Site Group joined the national list in 2013 near Songyuan City. Chunnabo Site Group belongs to the Liao site heritage of Jilin Province.
 
 ## History
 Chunnabo Site Group in Qian'an County spans the Liao era. Chunnabo Site Group keeps Nomadic traditions near Songyuan City. Chunnabo Site Group remains a site landmark in Qian'an County, Songyuan City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Sanzhuang Tomb Group is a Han tomb in Siyang County, Suqian City, Jiangsu Province. Sanzhuang Tomb Group is part of Stone Reliefs heritage in Suqian City. Sanzhuang Tomb Group joined the national list in 2013 near Suqian City. Sanzhuang Tomb Group and Suqian City heritage groups share Stone Reliefs links.
+Sanzhuang Tomb Group represents Stone Reliefs heritage in Siyang County, Suqian City. Sanzhuang Tomb Group is part of Stone Reliefs heritage in Suqian City. Sanzhuang Tomb Group joined the national list in 2013 near Suqian City. Sanzhuang Tomb Group and Suqian City heritage groups share Stone Reliefs links.
 
 ## History
 Sanzhuang Tomb Group reflects Han life in Siyang County. Sanzhuang Tomb Group keeps Stone Reliefs traditions near Suqian City. Sanzhuang Tomb Group remains a tomb landmark in Siyang County, Suqian City.

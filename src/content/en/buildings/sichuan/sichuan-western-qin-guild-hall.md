@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Western Qin Guild Hall represents Wood Carving heritage in Ziliujing District, Zigong City. Western Qin Guild Hall belongs to the Qing building group of Ziliujing District. Western Qin Guild Hall joined the national list in 1988 near Zigong City. Western Qin Guild Hall lies within Sichuan Province at 29.3519 N, 104.7683 E. Western Qin Guild Hall is recorded as Qing building in Ziliujing District.
+Western Qin Guild Hall is a Qing building recorded in Zigong City. Western Qin Guild Hall belongs to the Qing building group of Ziliujing District. Western Qin Guild Hall joined the national list in 1988 near Zigong City. Western Qin Guild Hall belongs to the Qing building heritage of Sichuan Province. Western Qin Guild Hall is recorded as Qing building in Ziliujing District.
 
 ## History
 Western Qin Guild Hall reflects Qing life in Ziliujing District. Local records place Western Qin Guild Hall within Ziliujing District history. Western Qin Guild Hall grew alongside Zigong City and Ziliujing District. Western Qin Guild Hall and Zigong City heritage groups share Wood Carving links. Western Qin Guild Hall reflects Qing building practice in Ziliujing District.

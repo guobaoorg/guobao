@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chonglong Mountain Cliff Statue is located at 29.7775 N, 104.8534 E in Zizhong County, Neijiang City, Sichuan Province. Chonglong Mountain Cliff Statue is associated with Cliff Inscriptions in Zizhong County. Chonglong Mountain Cliff Statue joined the national list in 2019 near Neijiang City. Chonglong Mountain Cliff Statue lies within Sichuan Province at 29.7775 N, 104.8534 E.
+Chonglong Mountain Cliff Statue is a Republic grotto in Zizhong County, Neijiang City, Sichuan Province. Chonglong Mountain Cliff Statue is associated with Cliff Inscriptions in Zizhong County. Chonglong Mountain Cliff Statue joined the national list in 2019 near Neijiang City. Chonglong Mountain Cliff Statue belongs to the Republic grotto heritage of Sichuan Province.
 
 ## History
 Chonglong Mountain Cliff Statue reflects Republic life in Zizhong County. Local records place Chonglong Mountain Cliff Statue within Zizhong County history.

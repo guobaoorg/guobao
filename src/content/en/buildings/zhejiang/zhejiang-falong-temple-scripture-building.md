@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Falong Temple Scripture Building is located at 29.0909 N, 119.6580 E in Wucheng District, Jinhua City, Zhejiang Province. Falong Temple Scripture Building is part of Chinese Buddhism heritage in Jinhua City. Falong Temple Scripture Building joined the national list in 2006 near Jinhua City. Falong Temple Scripture Building remains a grotto landmark in Wucheng District, Jinhua City.
+Falong Temple Scripture Building is a Tang grotto in Wucheng District, Jinhua City, Zhejiang Province. Falong Temple Scripture Building is part of Chinese Buddhism heritage in Jinhua City. Falong Temple Scripture Building joined the national list in 2006 near Jinhua City. Falong Temple Scripture Building remains a grotto landmark in Wucheng District, Jinhua City.
 
 ## History
 Falong Temple Scripture Building in Wucheng District spans the Tang era. Falong Temple Scripture Building grew alongside Jinhua City and Wucheng District.

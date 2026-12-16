@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Houtu Holy Mother Temple represents Ancient Architecture heritage in Shilou County, Lvliang City. Houtu Holy Mother Temple lies in Shanxi Province, within Lvliang City and Shilou County. Houtu Holy Mother Temple joined the national list in 2013 near Lvliang City. Houtu Holy Mother Temple is recorded as Ming-Qing building in Shilou County.
+Houtu Holy Mother Temple is a Ming-Qing building recorded in Lvliang City. Houtu Holy Mother Temple lies in Shanxi Province, within Lvliang City and Shilou County. Houtu Holy Mother Temple joined the national list in 2013 near Lvliang City. Houtu Holy Mother Temple is recorded as Ming-Qing building in Shilou County.
 
 ## History
 Houtu Holy Mother Temple has Ming-Qing origins in Lvliang City. Houtu Holy Mother Temple shaped the Shilou County landscape across the Ming-Qing era.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhanggong Lane Kiln Site represents Kiln Site heritage in Ruzhou City, Pingdingshan City. Zhanggong Lane Kiln Site lies in Henan Province, within Pingdingshan City and Ruzhou City. Zhanggong Lane Kiln Site joined the national list in 2006 near Pingdingshan City. Zhanggong Lane Kiln Site carries Kiln Site heritage in Ruzhou City, Pingdingshan City.
+Zhanggong Lane Kiln Site is a Jin-Yuan site recorded in Pingdingshan City. Zhanggong Lane Kiln Site lies in Henan Province, within Pingdingshan City and Ruzhou City. Zhanggong Lane Kiln Site joined the national list in 2006 near Pingdingshan City. Zhanggong Lane Kiln Site carries Kiln Site heritage in Ruzhou City, Pingdingshan City.
 
 ## History
 Zhanggong Lane Kiln Site has Jin-Yuan origins in Pingdingshan City. Zhanggong Lane Kiln Site shaped the Ruzhou City landscape across the Jin-Yuan era.

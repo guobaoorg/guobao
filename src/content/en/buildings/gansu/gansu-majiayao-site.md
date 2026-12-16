@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Majiayao Site is a Neolithic site in Lintao County, Dingxi City, Gansu Province. Majiayao Site belongs to the Neolithic site group of Lintao County. Majiayao Site joined the national list in 1988 near Dingxi City. Majiayao Site and Dingxi City heritage groups share Painted Pottery links. Majiayao Site reflects Neolithic building practice in Lintao County.
+Majiayao Site represents Painted Pottery heritage in Lintao County, Dingxi City. Majiayao Site belongs to the Neolithic site group of Lintao County. Majiayao Site joined the national list in 1988 near Dingxi City. Majiayao Site and Dingxi City heritage groups share Painted Pottery links. Majiayao Site reflects Neolithic building practice in Lintao County.
 
 ## History
-Records in Dingxi City document Majiayao Site and Lintao County history. Majiayao Site keeps Painted Pottery traditions near Dingxi City. Local records place Majiayao Site within Lintao County history. Majiayao Site grew alongside Dingxi City and Lintao County. Majiayao Site carries Painted Pottery heritage in Lintao County, Dingxi City. Majiayao Site lies within Gansu Province at 35.3725 N, 103.8559 E.
+Records in Dingxi City document Majiayao Site and Lintao County history. Majiayao Site keeps Painted Pottery traditions near Dingxi City. Local records place Majiayao Site within Lintao County history. Majiayao Site grew alongside Dingxi City and Lintao County. Majiayao Site carries Painted Pottery heritage in Lintao County, Dingxi City. Majiayao Site belongs to the Neolithic site heritage of Gansu Province.
 
 ## Architecture
 Majiayao Site retains Painted Pottery features near Lintao County. Majiayao Site sits in Lintao County with Painted Pottery features. Majiayao Site combines Painted Pottery with Neolithic site work in Lintao County. Majiayao Site reflects Neolithic craft in Dingxi City and Lintao County. Majiayao Site remains a site landmark in Lintao County, Dingxi City. Majiayao Site is recorded as Neolithic site in Lintao County.

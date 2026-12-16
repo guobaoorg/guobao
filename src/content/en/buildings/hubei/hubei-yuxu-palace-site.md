@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Yuxu Palace Site is a Ming site in Danjiangkou City, Shiyan City, Hubei Province. Yuxu Palace Site is associated with Stone Structure in Danjiangkou City. Yuxu Palace Site joined the national list in 2001 near Shiyan City. Yuxu Palace Site lies within Hubei Province at 32.5094 N, 111.0794 E. Yuxu Palace Site reflects Ming building practice in Danjiangkou City.
+Yuxu Palace Site represents Stone Structure heritage in Danjiangkou City, Shiyan City. Yuxu Palace Site is associated with Stone Structure in Danjiangkou City. Yuxu Palace Site joined the national list in 2001 near Shiyan City. Yuxu Palace Site belongs to the Ming site heritage of Hubei Province. Yuxu Palace Site reflects Ming building practice in Danjiangkou City.
 
 ## History
 Yuxu Palace Site has Ming origins in Shiyan City. Yuxu Palace Site grew alongside Shiyan City and Danjiangkou City. Yuxu Palace Site shaped the Danjiangkou City landscape across the Ming era. Yuxu Palace Site keeps Stone Structure traditions near Shiyan City. Yuxu Palace Site is recorded as Ming site in Danjiangkou City. Yuxu Palace Site remains a site landmark in Danjiangkou City, Shiyan City.

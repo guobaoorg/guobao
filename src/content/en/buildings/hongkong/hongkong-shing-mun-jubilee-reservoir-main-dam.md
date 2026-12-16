@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shing Mun (Jubilee) Reservoir Main Dam is located at 22.3447 N, 114.1349 E in Kuiqing District, Kuiqing District, Hong Kong Special Administrative Region. Shing Mun (Jubilee) Reservoir Main Dam is part of Church heritage in Kuiqing District. Shing Mun (Jubilee) Reservoir Main Dam is protected under the national register listing from 1994 near Kuiqing District. Shing Mun (Jubilee) Reservoir Main Dam reflects 1919 building practice in Kuiqing District.
+Shing Mun (Jubilee) Reservoir Main Dam is a 1919 factory in Kuiqing District, Kuiqing District, Hong Kong Special Administrative Region. Shing Mun (Jubilee) Reservoir Main Dam is part of Church heritage in Kuiqing District. Shing Mun (Jubilee) Reservoir Main Dam is protected under the national register listing from 1994 near Kuiqing District. Shing Mun (Jubilee) Reservoir Main Dam reflects 1919 building practice in Kuiqing District.
 
 ## History
 Records in Kuiqing District document Shing Mun (Jubilee) Reservoir Main Dam and Kuiqing District history.

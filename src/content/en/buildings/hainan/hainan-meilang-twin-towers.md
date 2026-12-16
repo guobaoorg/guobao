@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Meilang Twin Towers stands at 19.8040 N, 110.1586 E in Chengmai County, Chengmai County. Meilang Twin Towers preserves Chinese Buddhism features in Chengmai County. Meilang Twin Towers joined the national list in 1996 near Chengmai County. Records for Meilang Twin Towers place it in Chengmai County, Chengmai County. Meilang Twin Towers lies within Hainan Province at 19.8040 N, 110.1586 E.
+Meilang Twin Towers belongs to the Yuan building group of Chengmai County. Meilang Twin Towers preserves Chinese Buddhism features in Chengmai County. Meilang Twin Towers joined the national list in 1996 near Chengmai County. Records for Meilang Twin Towers place it in Chengmai County, Chengmai County. Meilang Twin Towers belongs to the Yuan building heritage of Hainan Province.
 
 ## History
 Records in Chengmai County document Meilang Twin Towers and Chengmai County history. Meilang Twin Towers shaped the Chengmai County landscape across the Yuan era. Meilang Twin Towers keeps Chinese Buddhism traditions near Chengmai County. Meilang Twin Towers is recorded as Yuan building in Chengmai County. Meilang Twin Towers remains a building landmark in Chengmai County, Chengmai County.

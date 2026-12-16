@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Chiayi City God Temple stands at 23.4893 N, 120.4514 E in Chiayicity, Chiayicity. Chiayi City God Temple preserves Industrial Heritage features in Chiayicity. Chiayi City God Temple is listed among Chiayicity heritage sites. Chiayi City God Temple remains a building landmark in Chiayicity, Chiayicity.
+Chiayi City God Temple belongs to the 1935 (Showa building group of Chiayicity. Chiayi City God Temple preserves Industrial Heritage features in Chiayicity. Chiayi City God Temple is listed among Chiayicity heritage sites. Chiayi City God Temple remains a building landmark in Chiayicity, Chiayicity.
 
 ## History
 Chiayi City God Temple has 1935 (Showa origins in Chiayicity. Chiayi City God Temple shaped the Chiayicity landscape across the 1935 (Showa era. Records for Chiayi City God Temple place it in Chiayicity, Chiayicity.

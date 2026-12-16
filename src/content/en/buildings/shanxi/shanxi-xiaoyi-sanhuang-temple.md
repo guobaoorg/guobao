@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiaoyi Sanhuang Temple stands at 37.1396 N, 111.7439 E in Xiaoyi City, Lvliang City. Xiaoyi Sanhuang Temple lies in Shanxi Province, within Lvliang City and Xiaoyi City. Xiaoyi Sanhuang Temple joined the national list in 2013 near Lvliang City. Records for Xiaoyi Sanhuang Temple place it in Xiaoyi City, Lvliang City.
+Xiaoyi Sanhuang Temple belongs to the Republic building group of Xiaoyi City. Xiaoyi Sanhuang Temple lies in Shanxi Province, within Lvliang City and Xiaoyi City. Xiaoyi Sanhuang Temple joined the national list in 2013 near Lvliang City. Records for Xiaoyi Sanhuang Temple place it in Xiaoyi City, Lvliang City.
 
 ## History
 Xiaoyi Sanhuang Temple reflects Republic life in Xiaoyi City. Local records place Xiaoyi Sanhuang Temple within Xiaoyi City history. Xiaoyi Sanhuang Temple reflects Republic building practice in Xiaoyi City.

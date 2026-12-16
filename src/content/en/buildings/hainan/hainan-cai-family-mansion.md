@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Cai Family Mansion is a Republic landmark in Qionghai City, Qionghai City, Hainan Province. Cai Family Mansion belongs to the Republic landmark group of Qionghai City. Cai Family Mansion joined the national list in 2006 near Qionghai City. Cai Family Mansion is recorded as Republic landmark in Qionghai City.
+Cai Family Mansion represents Celebrity Former heritage in Qionghai City, Qionghai City. Cai Family Mansion belongs to the Republic landmark group of Qionghai City. Cai Family Mansion joined the national list in 2006 near Qionghai City. Cai Family Mansion is recorded as Republic landmark in Qionghai City.
 
 ## History
 Cai Family Mansion reflects Republic life in Qionghai City. Cai Family Mansion keeps Celebrity Former traditions near Qionghai City. Cai Family Mansion and Qionghai City heritage groups share Celebrity Former links.

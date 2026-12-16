@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Luyuantou Yongxing Temple Pagoda is a Song building in Linyi County, Yuncheng City, Shanxi Province. Luyuantou Yongxing Temple Pagoda lies in Shanxi Province, within Yuncheng City and Linyi County. Luyuantou Yongxing Temple Pagoda joined the national list in 2013 near Yuncheng City. Luyuantou Yongxing Temple Pagoda remains a building landmark in Linyi County, Yuncheng City.
+Luyuantou Yongxing Temple Pagoda represents Buddhist Pagodas heritage in Linyi County, Yuncheng City. Luyuantou Yongxing Temple Pagoda lies in Shanxi Province, within Yuncheng City and Linyi County. Luyuantou Yongxing Temple Pagoda joined the national list in 2013 near Yuncheng City. Luyuantou Yongxing Temple Pagoda remains a building landmark in Linyi County, Yuncheng City.
 
 ## History
 Luyuantou Yongxing Temple Pagoda in Linyi County spans the Song era. Local records place Luyuantou Yongxing Temple Pagoda within Linyi County history. Records for Luyuantou Yongxing Temple Pagoda place it in Linyi County, Yuncheng City.

@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Huozhou Kiln Site is a Song-Yuan site in Huozhou City, Linfen City, Shanxi Province. Huozhou Kiln Site lies in Shanxi Province, within Linfen City and Huozhou City. Huozhou Kiln Site joined the national list in 2006 near Linfen City. Huozhou Kiln Site carries Ceramics heritage in Huozhou City, Linfen City.
+Huozhou Kiln Site represents Ceramics heritage in Huozhou City, Linfen City. Huozhou Kiln Site lies in Shanxi Province, within Linfen City and Huozhou City. Huozhou Kiln Site joined the national list in 2006 near Linfen City. Huozhou Kiln Site carries Ceramics heritage in Huozhou City, Linfen City.
 
 ## History
-Huozhou Kiln Site reflects Song-Yuan life in Huozhou City. Huozhou Kiln Site shaped the Huozhou City landscape across the Song-Yuan era. Huozhou Kiln Site lies within Shanxi Province at 36.5382 N, 111.6850 E.
+Huozhou Kiln Site reflects Song-Yuan life in Huozhou City. Huozhou Kiln Site shaped the Huozhou City landscape across the Song-Yuan era. Huozhou Kiln Site belongs to the Song-Yuan site heritage of Shanxi Province.
 
 ## Architecture
 Huozhou Kiln Site retains Ceramics features near Huozhou City. Huozhou Kiln Site sits in Huozhou City with Ceramics features.

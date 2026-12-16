@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Banco Nacional Ultramarino Building is located at 22.1932 N, 113.5390 E in Peninsula, Peninsula, Macau Special Administrative Region. Banco Nacional Ultramarino Building belongs to the Qing (1874) building group of Peninsula. Banco Nacional Ultramarino Building is protected under the national register listing from 1992 near Peninsula. Records for Banco Nacional Ultramarino Building place it in Peninsula, Peninsula.
+Banco Nacional Ultramarino Building is a Qing (1874) building in Peninsula, Peninsula, Macau Special Administrative Region. Banco Nacional Ultramarino Building belongs to the Qing (1874) building group of Peninsula. Banco Nacional Ultramarino Building is protected under the national register listing from 1992 near Peninsula. Records for Banco Nacional Ultramarino Building place it in Peninsula, Peninsula.
 
 ## History
-Records in Peninsula document Banco Nacional Ultramarino Building and Peninsula history. Banco Nacional Ultramarino Building keeps Military Site traditions near Peninsula. Banco Nacional Ultramarino Building lies within Macau Special Administrative Region at 22.1932 N, 113.5390 E.
+Records in Peninsula document Banco Nacional Ultramarino Building and Peninsula history. Banco Nacional Ultramarino Building keeps Military Site traditions near Peninsula. Banco Nacional Ultramarino Building belongs to the Qing (1874) building heritage of Macau Special Administrative Region.
 
 ## Architecture
 Banco Nacional Ultramarino Building in Peninsula shows building form from the Qing (1874) era.

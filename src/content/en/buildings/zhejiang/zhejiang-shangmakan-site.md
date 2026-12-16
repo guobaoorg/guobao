@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shangmakan Site stands at 30.7566 N, 119.7598 E in Anji County, Huzhou City. Shangmakan Site is associated with Archaeological Culture in Anji County. Shangmakan Site joined the national list in 2013 near Huzhou City. Shangmakan Site and Huzhou City heritage groups share Archaeological Culture links.
+Shangmakan Site belongs to the Paleolithic site group of Anji County. Shangmakan Site is associated with Archaeological Culture in Anji County. Shangmakan Site joined the national list in 2013 near Huzhou City. Shangmakan Site and Huzhou City heritage groups share Archaeological Culture links.
 
 ## History
 Records in Huzhou City document Shangmakan Site and Anji County history. Shangmakan Site keeps Archaeological Culture traditions near Huzhou City. Shangmakan Site reflects Paleolithic building practice in Anji County.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Harbin Jewish Activity Site Group is a 1909—1949 landmark in Nangang District, Harbin City, Heilongjiang Province. Harbin Jewish Activity Site Group lies in Heilongjiang Province, within Harbin City and Nangang District. Harbin Jewish Activity Site Group joined the national list in 2013 near Harbin City. Harbin Jewish Activity Site Group and Harbin City heritage groups share Industrial Heritage links.
+Harbin Jewish Activity Site Group represents Industrial Heritage heritage in Nangang District, Harbin City. Harbin Jewish Activity Site Group lies in Heilongjiang Province, within Harbin City and Nangang District. Harbin Jewish Activity Site Group joined the national list in 2013 near Harbin City. Harbin Jewish Activity Site Group and Harbin City heritage groups share Industrial Heritage links.
 
 ## History
 Harbin Jewish Activity Site Group reflects 1909—1949 life in Nangang District. Local records place Harbin Jewish Activity Site Group within Nangang District history.

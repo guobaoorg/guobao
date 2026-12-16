@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Runing Stone Bridge is located at 33.0085 N, 114.3566 E in Runan County, Zhumadian City, Henan Province. Runing Stone Bridge is associated with Bridge in Runan County. Runing Stone Bridge joined the national list in 2019 near Zhumadian City. Runing Stone Bridge remains a building landmark in Runan County, Zhumadian City.
+Runing Stone Bridge is a Ming building in Runan County, Zhumadian City, Henan Province. Runing Stone Bridge is associated with Bridge in Runan County. Runing Stone Bridge joined the national list in 2019 near Zhumadian City. Runing Stone Bridge remains a building landmark in Runan County, Zhumadian City.
 
 ## History
 Records in Zhumadian City document Runing Stone Bridge and Runan County history. Runing Stone Bridge grew alongside Zhumadian City and Runan County. Records for Runing Stone Bridge place it in Runan County, Zhumadian City.

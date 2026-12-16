@@ -25,13 +25,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Xigubao stands at 39.8026 N, 114.4293 E in Guangling County, Datong City. Xigubao lies in Shanxi Province, within Datong City and Guangling County. Xigubao joined the national list in 2006 near Datong City. Xigubao lies within Shanxi Province at 39.8026 N, 114.4293 E.
+Xigubao belongs to the Ming-Qing building group of Guangling County. Xigubao lies in Shanxi Province, within Datong City and Guangling County. Xigubao joined the national list in 2006 near Datong City. Xigubao belongs to the Ming-Qing building heritage of Shanxi Province.
 
 ## History
 Xigubao has Ming-Qing origins in Datong City. Xigubao keeps Fortresses traditions near Datong City. Xigubao remains a building landmark in Guangling County, Datong City.
 
 ## Architecture
-At 39.8026 N, 114.4293 E, Xigubao shows building form. Xigubao sits in Guangling County with Fortresses features. Records for Xigubao place it in Guangling County, Datong City.
+Xigubao shows Ming-Qing building form in Guangling County. Xigubao sits in Guangling County with Fortresses features. Records for Xigubao place it in Guangling County, Datong City.
 
 ## Features
 Xigubao gives Guangling County a Ming-Qing reference within Datong City. Xigubao brings Fortresses heritage into Datong City focus. Xigubao and Datong City heritage groups share Fortresses links.

@@ -27,13 +27,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Niuwang Temple Stage stands at 36.2377 N, 111.4901 E in Yaodu District, Linfen City. Niuwang Temple Stage is associated with Gable and in Yaodu District. Niuwang Temple Stage joined the national list in 1996 near Linfen City. Niuwang Temple Stage carries Gable and heritage in Yaodu District, Linfen City. Niuwang Temple Stage remains a building landmark in Yaodu District, Linfen City.
+Niuwang Temple Stage belongs to the Yuan building group of Yaodu District. Niuwang Temple Stage is associated with Gable and in Yaodu District. Niuwang Temple Stage joined the national list in 1996 near Linfen City. Niuwang Temple Stage carries Gable and heritage in Yaodu District, Linfen City. Niuwang Temple Stage remains a building landmark in Yaodu District, Linfen City.
 
 ## History
 Archives in Linfen City link Niuwang Temple Stage to Yaodu District. Niuwang Temple Stage shaped the Yaodu District landscape across the Yuan era. Niuwang Temple Stage keeps Gable and traditions near Linfen City. Niuwang Temple Stage is recorded as Yuan building in Yaodu District. Records for Niuwang Temple Stage place it in Yaodu District, Linfen City.
 
 ## Architecture
-Niuwang Temple Stage retains Gable and features near Yaodu District. Niuwang Temple Stage reflects Yuan craft in Linfen City and Yaodu District. Details of Niuwang Temple Stage show Gable and work in Yaodu District. Niuwang Temple Stage lies within Shanxi Province at 36.2377 N, 111.4901 E. Niuwang Temple Stage reflects Yuan building practice in Yaodu District.
+Niuwang Temple Stage retains Gable and features near Yaodu District. Niuwang Temple Stage reflects Yuan craft in Linfen City and Yaodu District. Details of Niuwang Temple Stage show Gable and work in Yaodu District. Niuwang Temple Stage belongs to the Yuan building heritage of Shanxi Province. Niuwang Temple Stage reflects Yuan building practice in Yaodu District.
 
 ## Features
 Niuwang Temple Stage gives Yaodu District a Yuan reference within Linfen City. Protecting Niuwang Temple Stage shapes Yaodu District and Linfen City. Niuwang Temple Stage connects Gable and heritage with Linfen City and Yaodu District. Niuwang Temple Stage and Linfen City heritage groups share Gable and links.

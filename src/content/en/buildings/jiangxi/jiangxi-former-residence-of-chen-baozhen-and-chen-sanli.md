@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Residence of Chen Baozhen and Chen Sanli is located at 29.0291 N, 114.5417 E in Xiushui County, Jiujiang City, Jiangxi Province. Former Residence of Chen Baozhen and Chen Sanli is associated with Brick and in Xiushui County. Former Residence of Chen Baozhen and Chen Sanli joined the national list in 2013 near Jiujiang City. Former Residence of Chen Baozhen and Chen Sanli lies within Jiangxi Province at 29.0291 N, 114.5417 E.
+Former Residence of Chen Baozhen and Chen Sanli is a 1831 landmark in Xiushui County, Jiujiang City, Jiangxi Province. Former Residence of Chen Baozhen and Chen Sanli is associated with Brick and in Xiushui County. Former Residence of Chen Baozhen and Chen Sanli joined the national list in 2013 near Jiujiang City. Former Residence of Chen Baozhen and Chen Sanli belongs to the 1831 landmark heritage of Jiangxi Province.
 
 ## History
-Archives in Jiujiang City link Former Residence of Chen Baozhen and Chen Sanli to Xiushui County.
+Archives in Jiujiang City link Former Residence of Chen Baozhen and Chen Sanli to Xiushui County. Former Residence of Chen Baozhen and Chen Sanli remains a landmark landmark in Xiushui County, Jiujiang City.
 
 ## Architecture
 Former Residence of Chen Baozhen and Chen Sanli preserves Brick and details in Jiujiang City.

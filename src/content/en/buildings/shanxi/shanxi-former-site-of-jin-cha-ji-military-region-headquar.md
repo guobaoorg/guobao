@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Jin Cha Ji Military Region Headquarters in Jingangku Village is a 1938 landmark in Wutai County, Xinzhou City, Shanxi Province. Former Site of Jin Cha Ji Military Region Headquarters in Jingangku Village is part of Red Tourism heritage in Xinzhou City. Former Site of Jin Cha Ji Military Region Headquarters in Jingangku Village joined the national list in 2019 near Xinzhou City.
+Former Site of Jin Cha Ji Military Region Headquarters in Jingangku Village represents Red Tourism heritage in Wutai County, Xinzhou City. Former Site of Jin Cha Ji Military Region Headquarters in Jingangku Village is part of Red Tourism heritage in Xinzhou City. Former Site of Jin Cha Ji Military Region Headquarters in Jingangku Village joined the national list in 2019 near Xinzhou City.
 
 ## History
 Former Site of Jin Cha Ji Military Region Headquarters in Jingangku Village has 1938 origins in Xinzhou City.

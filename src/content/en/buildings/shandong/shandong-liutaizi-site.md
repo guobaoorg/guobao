@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Liutaizi Site stands at 36.9780 N, 117.1674 E in Jiyang County, Jinan City. Liutaizi Site preserves Ancient City features in Jiyang County. Liutaizi Site joined the national list in 2019 near Jinan City. Liutaizi Site remains a site landmark in Jiyang County, Jinan City.
+Liutaizi Site belongs to the Western Zhou site group of Jiyang County. Liutaizi Site preserves Ancient City features in Jiyang County. Liutaizi Site joined the national list in 2019 near Jinan City. Liutaizi Site remains a site landmark in Jiyang County, Jinan City.
 
 ## History
-Liutaizi Site reflects Western Zhou life in Jiyang County. Local records place Liutaizi Site within Jiyang County history. Liutaizi Site lies within Shandong Province at 36.9780 N, 117.1674 E.
+Liutaizi Site reflects Western Zhou life in Jiyang County. Local records place Liutaizi Site within Jiyang County history. Liutaizi Site belongs to the Western Zhou site heritage of Shandong Province.
 
 ## Architecture
-At 36.9780 N, 117.1674 E, Liutaizi Site shows site form. Liutaizi Site reflects Western Zhou craft in Jinan City and Jiyang County. Liutaizi Site carries Ancient City heritage in Jiyang County, Jinan City.
+Liutaizi Site shows Western Zhou site form in Jiyang County. Liutaizi Site reflects Western Zhou craft in Jinan City and Jiyang County. Liutaizi Site carries Ancient City heritage in Jiyang County, Jinan City.
 
 ## Features
 Liutaizi Site adds a Western Zhou site case to Jinan City. Study of Liutaizi Site links Ancient City with Jiyang County history.

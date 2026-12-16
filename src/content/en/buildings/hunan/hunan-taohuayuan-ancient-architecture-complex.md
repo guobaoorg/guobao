@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Taohuayuan Ancient Architecture Complex is a Ming-Qing building in Taoyuan County, Changde City, Hunan Province. Taohuayuan Ancient Architecture Complex is part of Memorial Archway heritage in Changde City. Taohuayuan Ancient Architecture Complex joined the national list in 2006 near Changde City. Records for Taohuayuan Ancient Architecture Complex place it in Taoyuan County, Changde City.
+Taohuayuan Ancient Architecture Complex represents Memorial Archway heritage in Taoyuan County, Changde City. Taohuayuan Ancient Architecture Complex is part of Memorial Archway heritage in Changde City. Taohuayuan Ancient Architecture Complex joined the national list in 2006 near Changde City. Records for Taohuayuan Ancient Architecture Complex place it in Taoyuan County, Changde City.
 
 ## History
 Records in Changde City document Taohuayuan Ancient Architecture Complex and Taoyuan County history. Taohuayuan Ancient Architecture Complex reflects Ming-Qing building practice in Taoyuan County.
 
 ## Architecture
-At 28.7953 N, 111.4368 E, Taohuayuan Ancient Architecture Complex shows building form. Taohuayuan Ancient Architecture Complex sits in Taoyuan County with Memorial Archway features.
+Taohuayuan Ancient Architecture Complex shows Ming-Qing building form in Taoyuan County. Taohuayuan Ancient Architecture Complex sits in Taoyuan County with Memorial Archway features.
 
 ## Features
 Taohuayuan Ancient Architecture Complex links Taoyuan County with Changde City history. Protecting Taohuayuan Ancient Architecture Complex shapes Taoyuan County and Changde City.

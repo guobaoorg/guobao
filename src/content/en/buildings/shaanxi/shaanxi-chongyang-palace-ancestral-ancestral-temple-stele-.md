@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Chongyang Palace Ancestral Ancestral Temple Stele Forest represents Taoist Architecture heritage in Huxian County, Xi'an City. Chongyang Palace Ancestral Ancestral Temple Stele Forest is associated with Taoist Architecture in Huxian County. Chongyang Palace Ancestral Ancestral Temple Stele Forest joined the national list in 2001 near Xi'an City. Chongyang Palace Ancestral Ancestral Temple Stele Forest and Xi'an City heritage groups share Taoist Architecture links. Chongyang Palace Ancestral Ancestral Temple Stele Forest lies within Shaanxi Province at 34.1082 N, 108.4897 E.
+Chongyang Palace Ancestral Ancestral Temple Stele Forest is a Yuan-Qing grotto recorded in Xi'an City. Chongyang Palace Ancestral Ancestral Temple Stele Forest is associated with Taoist Architecture in Huxian County. Chongyang Palace Ancestral Ancestral Temple Stele Forest joined the national list in 2001 near Xi'an City. Chongyang Palace Ancestral Ancestral Temple Stele Forest and Xi'an City heritage groups share Taoist Architecture links. Chongyang Palace Ancestral Ancestral Temple Stele Forest belongs to the Yuan-Qing grotto heritage of Shaanxi Province.
 
 ## History
 Chongyang Palace Ancestral Ancestral Temple Stele Forest reflects Yuan-Qing life in Huxian County. Local records place Chongyang Palace Ancestral Ancestral Temple Stele Forest within Huxian County history. Chongyang Palace Ancestral Ancestral Temple Stele Forest grew alongside Xi'an City and Huxian County. Chongyang Palace Ancestral Ancestral Temple Stele Forest carries Taoist Architecture heritage in Huxian County, Xi'an City.

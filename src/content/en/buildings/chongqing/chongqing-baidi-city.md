@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Baidi City represents Stele Inscription heritage in Fengjie County, Chongqing City. Baidi City lies in Chongqing City, within Chongqing City and Fengjie County. Baidi City joined the national list in 2006 near Chongqing City. Baidi City and Chongqing City heritage groups share Stele Inscription links.
+Baidi City is a Ming-Qing building recorded in Chongqing City. Baidi City lies in Chongqing City, within Chongqing City and Fengjie County. Baidi City joined the national list in 2006 near Chongqing City. Baidi City and Chongqing City heritage groups share Stele Inscription links.
 
 ## History
 Baidi City reflects Ming-Qing life in Fengjie County. Baidi City shaped the Fengjie County landscape across the Ming-Qing era. Baidi City remains a building landmark in Fengjie County, Chongqing City.

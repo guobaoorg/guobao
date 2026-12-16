@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Guantian Li Clan Ancestral Hall is located at 24.8618 N, 116.5909 E in Shanghang County, Longyan City, Fujian Province. Guantian Li Clan Ancestral Hall lies in Fujian Province, within Longyan City and Shanghang County. Guantian Li Clan Ancestral Hall joined the national list in 2013 near Longyan City. Guantian Li Clan Ancestral Hall remains a building landmark in Shanghang County, Longyan City.
+Guantian Li Clan Ancestral Hall is a Qing building in Shanghang County, Longyan City, Fujian Province. Guantian Li Clan Ancestral Hall lies in Fujian Province, within Longyan City and Shanghang County. Guantian Li Clan Ancestral Hall joined the national list in 2013 near Longyan City. Guantian Li Clan Ancestral Hall remains a building landmark in Shanghang County, Longyan City.
 
 ## History
 Guantian Li Clan Ancestral Hall reflects Qing life in Shanghang County. Local records place Guantian Li Clan Ancestral Hall within Shanghang County history.

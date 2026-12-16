@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xuandi Temple represents Taoist Architecture heritage in Hejin City, Yuncheng City. Xuandi Temple lies in Shanxi Province, within Yuncheng City and Hejin City. Xuandi Temple joined the national list in 2013 near Yuncheng City. Xuandi Temple and Yuncheng City heritage groups share Taoist Architecture links.
+Xuandi Temple is a Ming-Qing building recorded in Yuncheng City. Xuandi Temple lies in Shanxi Province, within Yuncheng City and Hejin City. Xuandi Temple joined the national list in 2013 near Yuncheng City. Xuandi Temple and Yuncheng City heritage groups share Taoist Architecture links.
 
 ## History
 Xuandi Temple has Ming-Qing origins in Yuncheng City. Xuandi Temple keeps Taoist Architecture traditions near Yuncheng City. Xuandi Temple carries Taoist Architecture heritage in Hejin City, Yuncheng City.

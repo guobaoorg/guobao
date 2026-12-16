@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Niangniangzhai Site is a Neolithic site in Xingyang City, Zhengzhou City, Henan Province. Niangniangzhai Site preserves Yangshao Culture features in Xingyang City. Niangniangzhai Site joined the national list in 2013 near Zhengzhou City. Niangniangzhai Site is recorded as Neolithic site in Xingyang City.
+Niangniangzhai Site represents Yangshao Culture heritage in Xingyang City, Zhengzhou City. Niangniangzhai Site preserves Yangshao Culture features in Xingyang City. Niangniangzhai Site joined the national list in 2013 near Zhengzhou City. Niangniangzhai Site is recorded as Neolithic site in Xingyang City.
 
 ## History
 Niangniangzhai Site has Neolithic origins in Zhengzhou City. Local records place Niangniangzhai Site within Xingyang City history. Niangniangzhai Site reflects Neolithic building practice in Xingyang City.

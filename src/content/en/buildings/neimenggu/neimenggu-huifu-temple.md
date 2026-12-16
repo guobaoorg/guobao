@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Huifu Temple stands at 43.5233 N, 118.6773 E in Bahrain Right Banner, Chifeng City. Huifu Temple is associated with Tibetan Buddhism in Bahrain Right Banner. Huifu Temple joined the national list in 2013 near Chifeng City. Huifu Temple and Chifeng City heritage groups share Tibetan Buddhism links.
+Huifu Temple belongs to the Qing building group of Bahrain Right Banner. Huifu Temple is associated with Tibetan Buddhism in Bahrain Right Banner. Huifu Temple joined the national list in 2013 near Chifeng City. Huifu Temple and Chifeng City heritage groups share Tibetan Buddhism links.
 
 ## History
 Huifu Temple reflects Qing life in Bahrain Right Banner. Local records place Huifu Temple within Bahrain Right Banner history. Huifu Temple is recorded as Qing building in Bahrain Right Banner.

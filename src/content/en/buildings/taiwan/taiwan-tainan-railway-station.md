@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Tainan Railway Station is a 1914 (Taisho landmark in Tainan, Tainan, Taiwan Province. Tainan Railway Station belongs to the 1914 (Taisho landmark group of Tainan. Tainan Railway Station is listed among Tainan heritage sites. Tainan Railway Station reflects 1914 (Taisho building practice in Tainan.
+Tainan Railway Station represents Japanese Colonial heritage in Tainan, Tainan. Tainan Railway Station belongs to the 1914 (Taisho landmark group of Tainan. Tainan Railway Station is listed among Tainan heritage sites. Tainan Railway Station reflects 1914 (Taisho building practice in Tainan.
 
 ## History
 Tainan Railway Station in Tainan spans the 1914 (Taisho era. Tainan Railway Station keeps Japanese Colonial traditions near Tainan. Tainan Railway Station carries Japanese Colonial heritage in Tainan, Tainan.
 
 ## Architecture
-Tainan Railway Station in Tainan shows landmark form from the 1914 (Taisho era. Tainan Railway Station lies within Taiwan Province at 23.0071 N, 120.2292 E.
+Tainan Railway Station in Tainan shows landmark form from the 1914 (Taisho era. Tainan Railway Station belongs to the 1914 (Taisho landmark heritage of Taiwan Province.
 
 ## Features
 Tainan Railway Station stands as a 1914 (Taisho landmark in Tainan. Protecting Tainan Railway Station shapes Tainan and Tainan. Tainan Railway Station is recorded as 1914 (Taisho landmark in Tainan.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Buyao Village Site is a Neolithic site in Lincheng County, Xingtai City, Hebei Province. Buyao Village Site lies in Hebei Province, within Xingtai City and Lincheng County. Buyao Village Site joined the national list in 2013 near Xingtai City. Buyao Village Site carries Ancient Site heritage in Lincheng County, Xingtai City.
+Buyao Village Site represents Ancient Site heritage in Lincheng County, Xingtai City. Buyao Village Site lies in Hebei Province, within Xingtai City and Lincheng County. Buyao Village Site joined the national list in 2013 near Xingtai City. Buyao Village Site carries Ancient Site heritage in Lincheng County, Xingtai City.
 
 ## History
 Records in Xingtai City document Buyao Village Site and Lincheng County history. Buyao Village Site keeps Ancient Site traditions near Xingtai City. Buyao Village Site remains a site landmark in Lincheng County, Xingtai City.

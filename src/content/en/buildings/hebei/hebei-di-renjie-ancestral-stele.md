@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Di Renjie Ancestral Stele represents Stele Inscription heritage in Daming County, Handan City. Di Renjie Ancestral Stele is associated with Stele Inscription in Daming County. Di Renjie Ancestral Stele joined the national list in 2019 near Handan City. Di Renjie Ancestral Stele reflects Tang building practice in Daming County.
+Di Renjie Ancestral Stele is a Tang grotto recorded in Handan City. Di Renjie Ancestral Stele is associated with Stele Inscription in Daming County. Di Renjie Ancestral Stele joined the national list in 2019 near Handan City. Di Renjie Ancestral Stele reflects Tang building practice in Daming County.
 
 ## History
 Di Renjie Ancestral Stele has Tang origins in Handan City. Di Renjie Ancestral Stele grew alongside Handan City and Daming County.

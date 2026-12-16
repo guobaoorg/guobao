@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Silang City Ancient City stands at 42.2396 N, 115.9861 E in Zhenglan Banner, Xilingol League. Silang City Ancient City is part of Post Roads heritage in Xilingol League. Silang City Ancient City joined the national list in 2013 near Xilingol League. Silang City Ancient City and Xilingol League heritage groups share Post Roads links.
+Silang City Ancient City belongs to the Jin, Yuan site group of Zhenglan Banner. Silang City Ancient City is part of Post Roads heritage in Xilingol League. Silang City Ancient City joined the national list in 2013 near Xilingol League. Silang City Ancient City and Xilingol League heritage groups share Post Roads links.
 
 ## History
 Silang City Ancient City has Jin, Yuan origins in Xilingol League. Local records place Silang City Ancient City within Zhenglan Banner history.

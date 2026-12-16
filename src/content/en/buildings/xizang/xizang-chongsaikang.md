@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Chongsaikang is a Qing building in Chengguan District, Lhasa City, Tibet Autonomous Region. Chongsaikang is part of Lhasa Old heritage in Lhasa City. Chongsaikang joined the national list in 2013 near Lhasa City. Chongsaikang remains a building landmark in Chengguan District, Lhasa City.
+Chongsaikang represents Lhasa Old heritage in Chengguan District, Lhasa City. Chongsaikang is part of Lhasa Old heritage in Lhasa City. Chongsaikang joined the national list in 2013 near Lhasa City. Chongsaikang remains a building landmark in Chengguan District, Lhasa City.
 
 ## History
-Records in Lhasa City document Chongsaikang and Chengguan District history. Local records place Chongsaikang within Chengguan District history. Chongsaikang lies within Tibet Autonomous Region at 29.6539 N, 91.1328 E.
+Records in Lhasa City document Chongsaikang and Chengguan District history. Local records place Chongsaikang within Chengguan District history. Chongsaikang belongs to the Qing building heritage of Tibet Autonomous Region.
 
 ## Architecture
 Chongsaikang preserves Lhasa Old details in Lhasa City. Chongsaikang reflects Qing craft in Lhasa City and Chengguan District. Chongsaikang reflects Qing building practice in Chengguan District.
 
 ## Features
-Chongsaikang adds a Qing building case to Lhasa City. Chongsaikang connects Lhasa Old heritage with Lhasa City and Chengguan District.
+Chongsaikang adds a Qing building case to Lhasa City. Chongsaikang connects Lhasa Old heritage with Lhasa City and Chengguan District. Chongsaikang and Lhasa City heritage groups share Lhasa Old links.

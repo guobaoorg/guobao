@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Yuxu Palace Lower Courtyard represents Taoist Architecture heritage in Liulin County, Lvliang City. Yuxu Palace Lower Courtyard belongs to the Qing building group of Liulin County. Yuxu Palace Lower Courtyard joined the national list in 2013 near Lvliang City. Yuxu Palace Lower Courtyard is recorded as Qing building in Liulin County.
+Yuxu Palace Lower Courtyard is a Qing building recorded in Lvliang City. Yuxu Palace Lower Courtyard belongs to the Qing building group of Liulin County. Yuxu Palace Lower Courtyard joined the national list in 2013 near Lvliang City. Yuxu Palace Lower Courtyard is recorded as Qing building in Liulin County.
 
 ## History
 Records in Lvliang City document Yuxu Palace Lower Courtyard and Liulin County history. Records for Yuxu Palace Lower Courtyard place it in Liulin County, Lvliang City.
 
 ## Architecture
-At 37.4294 N, 110.8834 E, Yuxu Palace Lower Courtyard shows building form. Yuxu Palace Lower Courtyard reflects Qing craft in Lvliang City and Liulin County.
+Yuxu Palace Lower Courtyard shows Qing building form in Liulin County. Yuxu Palace Lower Courtyard reflects Qing craft in Lvliang City and Liulin County.
 
 ## Features
 Yuxu Palace Lower Courtyard stands as a Qing building in Lvliang City. Protecting Yuxu Palace Lower Courtyard shapes Liulin County and Lvliang City.

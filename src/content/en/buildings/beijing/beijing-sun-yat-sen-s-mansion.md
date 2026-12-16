@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Sun Yat-sen's Mansion is a 1924—1925 landmark in Xicheng District, Beijing City, Beijing City. Sun Yat-sen's Mansion preserves Revolutionary Site features in Xicheng District. Sun Yat-sen's Mansion joined the national list in 2006 near Beijing City. Records for Sun Yat-sen's Mansion place it in Xicheng District, Beijing City.
+Sun Yat-sen's Mansion represents Revolutionary Site heritage in Xicheng District, Beijing City. Sun Yat-sen's Mansion preserves Revolutionary Site features in Xicheng District. Sun Yat-sen's Mansion joined the national list in 2006 near Beijing City. Records for Sun Yat-sen's Mansion place it in Xicheng District, Beijing City.
 
 ## History
 Archives in Beijing City link Sun Yat-sen's Mansion to Xicheng District. Sun Yat-sen's Mansion keeps Revolutionary Site traditions near Beijing City. Sun Yat-sen's Mansion carries Revolutionary Site heritage in Xicheng District, Beijing City.

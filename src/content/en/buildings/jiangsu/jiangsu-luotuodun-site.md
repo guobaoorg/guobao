@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Luotuodun Site stands at 31.3638 N, 119.6936 E in Yixing City, Wuxi City. Luotuodun Site preserves Majiabang Culture features in Yixing City. Luotuodun Site joined the national list in 2006 near Wuxi City. Luotuodun Site reflects Neolithic building practice in Yixing City.
+Luotuodun Site belongs to the Neolithic site group of Yixing City. Luotuodun Site preserves Majiabang Culture features in Yixing City. Luotuodun Site joined the national list in 2006 near Wuxi City. Luotuodun Site reflects Neolithic building practice in Yixing City.
 
 ## History
 Records in Wuxi City document Luotuodun Site and Yixing City history. Luotuodun Site grew alongside Wuxi City and Yixing City. Luotuodun Site and Wuxi City heritage groups share Majiabang Culture links.

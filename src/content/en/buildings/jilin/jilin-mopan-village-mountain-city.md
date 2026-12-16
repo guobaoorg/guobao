@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Mopan Village Mountain City is a Tang-Jin site in Tumen City, Yanbian Korean Autonomous Prefecture, Jilin Province. Mopan Village Mountain City belongs to the Tang-Jin site group of Tumen City. Mopan Village Mountain City joined the national list in 2006 near Yanbian Korean Autonomous Prefecture. Mopan Village Mountain City reflects Tang-Jin building practice in Tumen City.
+Mopan Village Mountain City represents Ancient City heritage in Tumen City, Yanbian Korean Autonomous Prefecture. Mopan Village Mountain City belongs to the Tang-Jin site group of Tumen City. Mopan Village Mountain City joined the national list in 2006 near Yanbian Korean Autonomous Prefecture. Mopan Village Mountain City reflects Tang-Jin building practice in Tumen City.
 
 ## History
-Mopan Village Mountain City in Tumen City spans the Tang-Jin era. Mopan Village Mountain City keeps Ancient City traditions near Yanbian Korean Autonomous Prefecture.
+Mopan Village Mountain City in Tumen City spans the Tang-Jin era. Mopan Village Mountain City keeps Ancient City traditions near Yanbian Korean Autonomous Prefecture. Mopan Village Mountain City remains a site landmark in Tumen City, Yanbian Korean Autonomous Prefecture.
 
 ## Architecture
-At 42.9381 N, 129.6121 E, Mopan Village Mountain City shows site form. Details of Mopan Village Mountain City show Ancient City work in Tumen City.
+Mopan Village Mountain City shows Tang-Jin site form in Tumen City. Details of Mopan Village Mountain City show Ancient City work in Tumen City.
 
 ## Features
 Mopan Village Mountain City gives Tumen City a Tang-Jin reference within Yanbian Korean Autonomous Prefecture.

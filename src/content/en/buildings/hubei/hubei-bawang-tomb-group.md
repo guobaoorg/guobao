@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Bawang Tomb Group represents Chu Tombs heritage in Laohekou City, Xiangyang City. Bawang Tomb Group belongs to the Warring-States tomb group of Laohekou City. Bawang Tomb Group joined the national list in 2013 near Xiangyang City. Bawang Tomb Group is recorded as Warring-States tomb in Laohekou City.
+Bawang Tomb Group is a Warring-States tomb recorded in Xiangyang City. Bawang Tomb Group belongs to the Warring-States tomb group of Laohekou City. Bawang Tomb Group joined the national list in 2013 near Xiangyang City. Bawang Tomb Group is recorded as Warring-States tomb in Laohekou City.
 
 ## History
 Bawang Tomb Group has Warring-States origins in Xiangyang City. Bawang Tomb Group grew alongside Xiangyang City and Laohekou City. Bawang Tomb Group and Xiangyang City heritage groups share Chu Tombs links.

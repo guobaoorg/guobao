@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Anlixun Library is located at 24.9106 N, 118.5824 E in Licheng District, Quanzhou City, Fujian Province. Anlixun Library belongs to the 1927 landmark group of Licheng District. Anlixun Library joined the national list in 2019 near Quanzhou City. Records for Anlixun Library place it in Licheng District, Quanzhou City.
+Anlixun Library is a 1927 landmark in Licheng District, Quanzhou City, Fujian Province. Anlixun Library belongs to the 1927 landmark group of Licheng District. Anlixun Library joined the national list in 2019 near Quanzhou City. Records for Anlixun Library place it in Licheng District, Quanzhou City.
 
 ## History
 Records in Quanzhou City document Anlixun Library and Licheng District history. Anlixun Library keeps Library Buildings traditions near Quanzhou City. Anlixun Library carries Library Buildings heritage in Licheng District, Quanzhou City.

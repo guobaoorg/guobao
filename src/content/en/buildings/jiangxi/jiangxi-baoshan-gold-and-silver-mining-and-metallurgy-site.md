@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Baoshan Gold and Silver Mining and Metallurgy Site stands at 27.9222 N, 116.7502 E in Jinxi County, Fuzhou City. Baoshan Gold and Silver Mining and Metallurgy Site belongs to the Tang site group of Jinxi County. Baoshan Gold and Silver Mining and Metallurgy Site joined the national list in 2013 near Fuzhou City. Records for Baoshan Gold and Silver Mining and Metallurgy Site place it in Jinxi County, Fuzhou City.
+Baoshan Gold and Silver Mining and Metallurgy Site belongs to the Tang site group of Jinxi County. Baoshan Gold and Silver Mining and Metallurgy Site is part of Industrial Heritage heritage in Fuzhou City. Baoshan Gold and Silver Mining and Metallurgy Site joined the national list in 2013 near Fuzhou City. Records for Baoshan Gold and Silver Mining and Metallurgy Site place it in Jinxi County, Fuzhou City.
 
 ## History
 Baoshan Gold and Silver Mining and Metallurgy Site reflects Tang life in Jinxi County. Baoshan Gold and Silver Mining and Metallurgy Site and Fuzhou City heritage groups share Industrial Heritage links.
 
 ## Architecture
-At 27.9222 N, 116.7502 E, Baoshan Gold and Silver Mining and Metallurgy Site shows site form.
+Baoshan Gold and Silver Mining and Metallurgy Site shows Tang site form in Jinxi County.
 
 ## Features
 Baoshan Gold and Silver Mining and Metallurgy Site gives Jinxi County a Tang reference within Fuzhou City.

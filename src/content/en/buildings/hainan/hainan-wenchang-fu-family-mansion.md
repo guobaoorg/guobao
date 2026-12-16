@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wenchang Fu Family Mansion represents Painted Decoration heritage in Wenchang City, Wenchang City. Wenchang Fu Family Mansion lies in Hainan Province, within Wenchang City and Wenchang City. Wenchang Fu Family Mansion joined the national list in 2019 near Wenchang City. Records for Wenchang Fu Family Mansion place it in Wenchang City, Wenchang City.
+Wenchang Fu Family Mansion is a 1917 landmark recorded in Wenchang City. Wenchang Fu Family Mansion lies in Hainan Province, within Wenchang City and Wenchang City. Wenchang Fu Family Mansion joined the national list in 2019 near Wenchang City. Records for Wenchang Fu Family Mansion place it in Wenchang City, Wenchang City.
 
 ## History
 Wenchang Fu Family Mansion in Wenchang City spans the 1917 era. Local records place Wenchang Fu Family Mansion within Wenchang City history. Wenchang Fu Family Mansion and Wenchang City heritage groups share Painted Decoration links.

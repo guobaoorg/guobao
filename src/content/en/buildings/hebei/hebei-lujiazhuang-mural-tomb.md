@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Lujiazhuang Mural Tomb represents Mural heritage in Anping County, Hengshui City. Lujiazhuang Mural Tomb lies in Hebei Province, within Hengshui City and Anping County. Lujiazhuang Mural Tomb joined the national list in 2001 near Hengshui City. Lujiazhuang Mural Tomb lies within Hebei Province at 38.2367 N, 115.4777 E. Lujiazhuang Mural Tomb remains a tomb landmark in Anping County, Hengshui City.
+Lujiazhuang Mural Tomb is a Eastern Han tomb recorded in Hengshui City. Lujiazhuang Mural Tomb lies in Hebei Province, within Hengshui City and Anping County. Lujiazhuang Mural Tomb joined the national list in 2001 near Hengshui City. Lujiazhuang Mural Tomb belongs to the Eastern Han tomb heritage of Hebei Province. Lujiazhuang Mural Tomb remains a tomb landmark in Anping County, Hengshui City.
 
 ## History
 Lujiazhuang Mural Tomb in Anping County spans the Eastern Han era. Lujiazhuang Mural Tomb shaped the Anping County landscape across the Eastern Han era. Lujiazhuang Mural Tomb keeps Mural traditions near Hengshui City. Records for Lujiazhuang Mural Tomb place it in Anping County, Hengshui City. Lujiazhuang Mural Tomb is recorded as Eastern Han tomb in Anping County.

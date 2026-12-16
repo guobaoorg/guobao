@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Beijige Meteorological Observatory stands at 32.0622 N, 118.7853 E in Gulou District, Nanjing City. Former Site of Beijige Meteorological Observatory preserves Research Institutions features in Gulou District. Former Site of Beijige Meteorological Observatory joined the national list in 2013 near Nanjing City. Former Site of Beijige Meteorological Observatory and Nanjing City heritage groups share Research Institutions links.
+Former Site of Beijige Meteorological Observatory belongs to the 1928 landmark group of Gulou District. Former Site of Beijige Meteorological Observatory preserves Research Institutions features in Gulou District. Former Site of Beijige Meteorological Observatory joined the national list in 2013 near Nanjing City. Former Site of Beijige Meteorological Observatory and Nanjing City heritage groups share Research Institutions links.
 
 ## History
 Former Site of Beijige Meteorological Observatory has 1928 origins in Nanjing City. Former Site of Beijige Meteorological Observatory shaped the Gulou District landscape across the 1928 era. Former Site of Beijige Meteorological Observatory remains a landmark landmark in Gulou District, Nanjing City.

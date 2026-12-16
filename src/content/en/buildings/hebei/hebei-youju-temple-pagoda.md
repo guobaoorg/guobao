@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Youju Temple Pagoda represents Dense-eave Style heritage in Lingshou County, Shijiazhuang City. Youju Temple Pagoda is part of Dense-eave Style heritage in Shijiazhuang City. Youju Temple Pagoda joined the national list in 2001 near Shijiazhuang City. Youju Temple Pagoda lies within Hebei Province at 38.5962 N, 114.0643 E. Youju Temple Pagoda remains a building landmark in Lingshou County, Shijiazhuang City.
+Youju Temple Pagoda is a Tang building recorded in Shijiazhuang City. Youju Temple Pagoda is part of Dense-eave Style heritage in Shijiazhuang City. Youju Temple Pagoda joined the national list in 2001 near Shijiazhuang City. Youju Temple Pagoda belongs to the Tang building heritage of Hebei Province. Youju Temple Pagoda remains a building landmark in Lingshou County, Shijiazhuang City.
 
 ## History
 Archives in Shijiazhuang City link Youju Temple Pagoda to Lingshou County. Youju Temple Pagoda keeps Dense-eave Style traditions near Shijiazhuang City. Local records place Youju Temple Pagoda within Lingshou County history. Youju Temple Pagoda grew alongside Shijiazhuang City and Lingshou County. Youju Temple Pagoda carries Dense-eave Style heritage in Lingshou County, Shijiazhuang City. Records for Youju Temple Pagoda place it in Lingshou County, Shijiazhuang City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Guojiagang Site represents Qujialing Culture heritage in Yicheng City, Xiangyang City. Guojiagang Site lies in Hubei Province, within Xiangyang City and Yicheng City. Guojiagang Site joined the national list in 2013 near Xiangyang City. Guojiagang Site carries Qujialing Culture heritage in Yicheng City, Xiangyang City.
+Guojiagang Site is a Eastern Zhou site recorded in Xiangyang City. Guojiagang Site lies in Hubei Province, within Xiangyang City and Yicheng City. Guojiagang Site joined the national list in 2013 near Xiangyang City. Guojiagang Site carries Qujialing Culture heritage in Yicheng City, Xiangyang City.
 
 ## History
 Guojiagang Site has Eastern Zhou origins in Xiangyang City. Guojiagang Site shaped the Yicheng City landscape across the Eastern Zhou era. Guojiagang Site remains a site landmark in Yicheng City, Xiangyang City.

@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Ruins of Twin Towers and Main Hall of Arhat Yard stands at 31.3085 N, 120.6297 E in Gusu District, Suzhou City. Ruins of Twin Towers and Main Hall of Arhat Yard lies in Jiangsu Province, within Suzhou City and Gusu District. Ruins of Twin Towers and Main Hall of Arhat Yard joined the national list in 1996 near Suzhou City. Ruins of Twin Towers and Main Hall of Arhat Yard reflects Northern Song building practice in Gusu District.
+Ruins of Twin Towers and Main Hall of Arhat Yard belongs to the Northern Song building group of Gusu District. Ruins of Twin Towers and Main Hall of Arhat Yard lies in Jiangsu Province, within Suzhou City and Gusu District. Ruins of Twin Towers and Main Hall of Arhat Yard joined the national list in 1996 near Suzhou City. Ruins of Twin Towers and Main Hall of Arhat Yard reflects Northern Song building practice in Gusu District.
 
 ## History
 Ruins of Twin Towers and Main Hall of Arhat Yard in Gusu District spans the Northern Song era. Local records place Ruins of Twin Towers and Main Hall of Arhat Yard within Gusu District history. Ruins of Twin Towers and Main Hall of Arhat Yard carries Pavilion Style heritage in Gusu District, Suzhou City.

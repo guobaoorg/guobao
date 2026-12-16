@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dongyong Lighthouse (Dongyin Island Lighthouse) represents Stele Inscription heritage in Lienchiang, Lienchiang. Dongyong Lighthouse (Dongyin Island Lighthouse) is associated with Stele Inscription in Lienchiang. Dongyong Lighthouse (Dongyin Island Lighthouse) is listed among Lienchiang heritage sites. Dongyong Lighthouse (Dongyin Island Lighthouse) reflects Qing Daoguang building practice in Lienchiang.
+Dongyong Lighthouse (Dongyin Island Lighthouse) is a Qing Daoguang landmark recorded in Lienchiang. Dongyong Lighthouse (Dongyin Island Lighthouse) is associated with Stele Inscription in Lienchiang. Dongyong Lighthouse (Dongyin Island Lighthouse) is listed among Lienchiang heritage sites. Dongyong Lighthouse (Dongyin Island Lighthouse) reflects Qing Daoguang building practice in Lienchiang.
 
 ## History
 Records in Lienchiang document Dongyong Lighthouse (Dongyin Island Lighthouse) and Lienchiang history. Local records place Dongyong Lighthouse (Dongyin Island Lighthouse) within Lienchiang history. Records for Dongyong Lighthouse (Dongyin Island Lighthouse) place it in Lienchiang, Lienchiang.

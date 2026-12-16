@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Da Xin Ge Stone Pagoda is a Liao building in Yongqing County, Langfang City, Hebei Province. Da Xin Ge Stone Pagoda preserves Stone Structure features in Yongqing County. Da Xin Ge Stone Pagoda joined the national list in 2013 near Langfang City.
+Da Xin Ge Stone Pagoda represents Stone Structure heritage in Yongqing County, Langfang City. Da Xin Ge Stone Pagoda preserves Stone Structure features in Yongqing County. Da Xin Ge Stone Pagoda joined the national list in 2013 near Langfang City. Da Xin Ge Stone Pagoda carries Stone Structure heritage in Yongqing County, Langfang City.
 
 ## History
 Da Xin Ge Stone Pagoda reflects Liao life in Yongqing County. Da Xin Ge Stone Pagoda keeps Stone Structure traditions near Langfang City.

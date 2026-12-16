@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Hongshan Tomb Group represents Wu-Yue heritage in Xishan District, Wuxi City. Hongshan Tomb Group is associated with Wu-Yue in Xishan District. Hongshan Tomb Group joined the national list in 2006 near Wuxi City. Records for Hongshan Tomb Group place it in Xishan District, Wuxi City.
+Hongshan Tomb Group is a Zhou tomb recorded in Wuxi City. Hongshan Tomb Group is associated with Wu-Yue in Xishan District. Hongshan Tomb Group joined the national list in 2006 near Wuxi City. Records for Hongshan Tomb Group place it in Xishan District, Wuxi City.
 
 ## History
 Hongshan Tomb Group in Xishan District spans the Zhou era. Hongshan Tomb Group shaped the Xishan District landscape across the Zhou era. Hongshan Tomb Group carries Wu-Yue heritage in Xishan District, Wuxi City.

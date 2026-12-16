@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Erlang Temple is a Jin-Qing building in Gaoping City, Jincheng City, Shanxi Province. Erlang Temple is part of Gable and heritage in Jincheng City. Erlang Temple joined the national list in 2006 near Jincheng City. Erlang Temple is recorded as Jin-Qing building in Gaoping City.
+Erlang Temple represents Gable and heritage in Gaoping City, Jincheng City. Erlang Temple is part of Gable and heritage in Jincheng City. Erlang Temple joined the national list in 2006 near Jincheng City. Erlang Temple is recorded as Jin-Qing building in Gaoping City.
 
 ## History
 Archives in Jincheng City link Erlang Temple to Gaoping City. Local records place Erlang Temple within Gaoping City history. Erlang Temple carries Gable and heritage in Gaoping City, Jincheng City.
 
 ## Architecture
-At 35.8638 N, 112.8548 E, Erlang Temple shows building form. Erlang Temple combines Gable and with Jin-Qing building work in Gaoping City. Erlang Temple lies within Shanxi Province at 35.8638 N, 112.8548 E.
+Erlang Temple shows Jin-Qing building form in Gaoping City. Erlang Temple combines Gable and with Jin-Qing building work in Gaoping City. Erlang Temple belongs to the Jin-Qing building heritage of Shanxi Province.
 
 ## Features
 Erlang Temple stands as a Jin-Qing building in Jincheng City. Protecting Erlang Temple shapes Gaoping City and Jincheng City.

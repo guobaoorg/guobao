@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Jimo Ancient City Site represents Ancient City heritage in Pingdu City, Qingdao City. Jimo Ancient City Site preserves Ancient City features in Pingdu City. Jimo Ancient City Site joined the national list in 2001 near Qingdao City. Jimo Ancient City Site and Qingdao City heritage groups share Ancient City links. Jimo Ancient City Site remains a site landmark in Pingdu City, Qingdao City.
+Jimo Ancient City Site is a Eastern Zhou site recorded in Qingdao City. Jimo Ancient City Site preserves Ancient City features in Pingdu City. Jimo Ancient City Site joined the national list in 2001 near Qingdao City. Jimo Ancient City Site and Qingdao City heritage groups share Ancient City links. Jimo Ancient City Site remains a site landmark in Pingdu City, Qingdao City.
 
 ## History
-Jimo Ancient City Site in Pingdu City spans the Eastern Zhou era. Jimo Ancient City Site shaped the Pingdu City landscape across the Eastern Zhou era. Jimo Ancient City Site keeps Ancient City traditions near Qingdao City. Jimo Ancient City Site lies within Shandong Province at 36.7257 N, 120.2388 E. Jimo Ancient City Site carries Ancient City heritage in Pingdu City, Qingdao City.
+Jimo Ancient City Site in Pingdu City spans the Eastern Zhou era. Jimo Ancient City Site shaped the Pingdu City landscape across the Eastern Zhou era. Jimo Ancient City Site keeps Ancient City traditions near Qingdao City. Jimo Ancient City Site belongs to the Eastern Zhou site heritage of Shandong Province. Jimo Ancient City Site carries Ancient City heritage in Pingdu City, Qingdao City.
 
 ## Architecture
 Jimo Ancient City Site preserves Ancient City details in Qingdao City. Details of Jimo Ancient City Site show Ancient City work in Pingdu City. Jimo Ancient City Site sits in Pingdu City with Ancient City features. Jimo Ancient City Site reflects Eastern Zhou building practice in Pingdu City. Jimo Ancient City Site is recorded as Eastern Zhou site in Pingdu City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Hui'an Qingshan Palace is located at 24.9100 N, 118.8676 E in Hui'an County, Quanzhou City, Fujian Province. Hui'an Qingshan Palace is associated with Temples in Hui'an County. Hui'an Qingshan Palace joined the national list in 2013 near Quanzhou City. Hui'an Qingshan Palace lies within Fujian Province at 24.9100 N, 118.8676 E.
+Hui'an Qingshan Palace is a Ming-Qing building in Hui'an County, Quanzhou City, Fujian Province. Hui'an Qingshan Palace is associated with Temples in Hui'an County. Hui'an Qingshan Palace joined the national list in 2013 near Quanzhou City. Hui'an Qingshan Palace belongs to the Ming-Qing building heritage of Fujian Province.
 
 ## History
 Archives in Quanzhou City link Hui'an Qingshan Palace to Hui'an County. Hui'an Qingshan Palace keeps Temples traditions near Quanzhou City. Hui'an Qingshan Palace is recorded as Ming-Qing building in Hui'an County.

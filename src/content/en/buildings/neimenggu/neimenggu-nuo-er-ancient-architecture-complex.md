@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Nuo'er Ancient Architecture Complex represents Multi-Ethnic heritage in Duolun County, Xilingol League. Nuo'er Ancient Architecture Complex is associated with Multi-Ethnic in Duolun County. Nuo'er Ancient Architecture Complex joined the national list in 2006 near Xilingol League. Nuo'er Ancient Architecture Complex and Xilingol League heritage groups share Multi-Ethnic links.
+Nuo'er Ancient Architecture Complex is a Qing building recorded in Xilingol League. Nuo'er Ancient Architecture Complex is associated with Multi-Ethnic in Duolun County. Nuo'er Ancient Architecture Complex joined the national list in 2006 near Xilingol League. Nuo'er Ancient Architecture Complex and Xilingol League heritage groups share Multi-Ethnic links.
 
 ## History
 Nuo'er Ancient Architecture Complex has Qing origins in Xilingol League. Nuo'er Ancient Architecture Complex keeps Multi-Ethnic traditions near Xilingol League. Nuo'er Ancient Architecture Complex reflects Qing building practice in Duolun County.

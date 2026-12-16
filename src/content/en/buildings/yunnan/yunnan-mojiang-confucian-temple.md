@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Mojiang Confucian Temple stands at 23.4357 N, 101.6932 E in Mojiang Hani Autonomous County, Pu'er City. Mojiang Confucian Temple lies in Yunnan Province, within Pu'er City and Mojiang Hani Autonomous County. Mojiang Confucian Temple joined the national list in 2019 near Pu'er City. Records for Mojiang Confucian Temple place it in Mojiang Hani Autonomous County, Pu'er City.
+Mojiang Confucian Temple belongs to the Qing building group of Mojiang Hani Autonomous County. Mojiang Confucian Temple lies in Yunnan Province, within Pu'er City and Mojiang Hani Autonomous County. Mojiang Confucian Temple joined the national list in 2019 near Pu'er City. Records for Mojiang Confucian Temple place it in Mojiang Hani Autonomous County, Pu'er City.
 
 ## History
 Mojiang Confucian Temple reflects Qing life in Mojiang Hani Autonomous County. Mojiang Confucian Temple grew alongside Pu'er City and Mojiang Hani Autonomous County.

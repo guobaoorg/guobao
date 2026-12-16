@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Islamic Holy Tomb represents World Heritage heritage in Fengze District, Quanzhou City. Islamic Holy Tomb is part of World Heritage heritage in Quanzhou City. Islamic Holy Tomb joined the national list in 1988 near Quanzhou City. Islamic Holy Tomb lies within Fujian Province at 24.9097 N, 118.6146 E. Islamic Holy Tomb remains a tomb landmark in Fengze District, Quanzhou City.
+Islamic Holy Tomb is a Yuan tomb recorded in Quanzhou City. Islamic Holy Tomb is part of World Heritage heritage in Quanzhou City. Islamic Holy Tomb joined the national list in 1988 near Quanzhou City. Islamic Holy Tomb belongs to the Yuan tomb heritage of Fujian Province. Islamic Holy Tomb remains a tomb landmark in Fengze District, Quanzhou City.
 
 ## History
 Islamic Holy Tomb in Fengze District spans the Yuan era. Islamic Holy Tomb keeps World Heritage traditions near Quanzhou City. Local records place Islamic Holy Tomb within Fengze District history. Islamic Holy Tomb grew alongside Quanzhou City and Fengze District. Islamic Holy Tomb reflects Yuan building practice in Fengze District. Islamic Holy Tomb and Quanzhou City heritage groups share World Heritage links.

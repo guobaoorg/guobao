@@ -29,13 +29,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Communist Party of China's Henan Hubei Border Region Committee stands at 30.3377 N, 112.2340 E in Shashi District, Jingzhou City. Former Site of the Communist Party of China's Henan Hubei Border Region Committee preserves Revolutionary Site features in Shashi District. Former Site of the Communist Party of China's Henan Hubei Border Region Committee joined the national list in 2013 near Jingzhou City.
+Former Site of the Communist Party of China's Henan Hubei Border Region Committee belongs to the 1940—1942 landmark group of Shashi District. Former Site of the Communist Party of China's Henan Hubei Border Region Committee preserves Revolutionary Site features in Shashi District. Former Site of the Communist Party of China's Henan Hubei Border Region Committee joined the national list in 2013 near Jingzhou City.
 
 ## History
 Records in Jingzhou City document Former Site of the Communist Party of China's Henan Hubei Border Region Committee and Shashi District history.
 
 ## Architecture
-At 30.3377 N, 112.2340 E, Former Site of the Communist Party of China's Henan Hubei Border Region Committee shows landmark form.
+Former Site of the Communist Party of China's Henan Hubei Border Region Committee shows 1940—1942 landmark form in Shashi District.
 
 ## Features
 Former Site of the Communist Party of China's Henan Hubei Border Region Committee adds a 1940—1942 landmark case to Jingzhou City.

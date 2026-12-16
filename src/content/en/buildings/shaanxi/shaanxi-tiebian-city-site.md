@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Tiebian City Site stands at 36.9822 N, 107.8703 E in Wuqi County, Yan'an City. Tiebian City Site preserves Rammed Earth features in Wuqi County. Tiebian City Site joined the national list in 2013 near Yan'an City. Tiebian City Site and Yan'an City heritage groups share Rammed Earth links.
+Tiebian City Site belongs to the Northern Song site group of Wuqi County. Tiebian City Site preserves Rammed Earth features in Wuqi County. Tiebian City Site joined the national list in 2013 near Yan'an City. Tiebian City Site and Yan'an City heritage groups share Rammed Earth links.
 
 ## History
-Archives in Yan'an City link Tiebian City Site to Wuqi County. Tiebian City Site shaped the Wuqi County landscape across the Northern Song era.
+Archives in Yan'an City link Tiebian City Site to Wuqi County. Tiebian City Site shaped the Wuqi County landscape across the Northern Song era. Tiebian City Site remains a site landmark in Wuqi County, Yan'an City.
 
 ## Architecture
 Tiebian City Site preserves Rammed Earth details in Yan'an City. Tiebian City Site combines Rammed Earth with Northern Song site work in Wuqi County.

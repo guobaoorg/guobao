@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dayao Road Kiln Group Ruins stands at 31.5601 N, 120.3112 E in Nanchang District, Wuxi City. Dayao Road Kiln Group Ruins lies in Jiangsu Province, within Wuxi City and Nanchang District. Dayao Road Kiln Group Ruins joined the national list in 2013 near Wuxi City. Dayao Road Kiln Group Ruins and Wuxi City heritage groups share Imperial Architecture links.
+Dayao Road Kiln Group Ruins belongs to the Ming-Qing site group of Nanchang District. Dayao Road Kiln Group Ruins lies in Jiangsu Province, within Wuxi City and Nanchang District. Dayao Road Kiln Group Ruins joined the national list in 2013 near Wuxi City. Dayao Road Kiln Group Ruins and Wuxi City heritage groups share Imperial Architecture links.
 
 ## History
 Dayao Road Kiln Group Ruins in Nanchang District spans the Ming-Qing era. Local records place Dayao Road Kiln Group Ruins within Nanchang District history.

@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Early Buildings of Shunde Sugar Factory is a 1934 landmark in Shunde District, Foshan City, Guangdong Province. Early Buildings of Shunde Sugar Factory belongs to the 1934 landmark group of Shunde District. Early Buildings of Shunde Sugar Factory joined the national list in 2013 near Foshan City. Records for Early Buildings of Shunde Sugar Factory place it in Shunde District, Foshan City.
+Early Buildings of Shunde Sugar Factory represents Industrial Heritage heritage in Shunde District, Foshan City. Early Buildings of Shunde Sugar Factory belongs to the 1934 landmark group of Shunde District. Early Buildings of Shunde Sugar Factory joined the national list in 2013 near Foshan City. Records for Early Buildings of Shunde Sugar Factory place it in Shunde District, Foshan City.
 
 ## History
 Archives in Foshan City link Early Buildings of Shunde Sugar Factory to Shunde District. Early Buildings of Shunde Sugar Factory and Foshan City heritage groups share Industrial Heritage links.
 
 ## Architecture
-At 22.7892 N, 113.2654 E, Early Buildings of Shunde Sugar Factory shows landmark form.
+Early Buildings of Shunde Sugar Factory shows 1934 landmark form in Shunde District. Early Buildings of Shunde Sugar Factory reflects 1934 building practice in Shunde District.
 
 ## Features
 Early Buildings of Shunde Sugar Factory adds a 1934 landmark case to Foshan City.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Kaiyuan Chongshou Temple Pagoda is located at 42.5985 N, 124.0730 E in Kaiyuan City, Tieling City, Liaoning Province. Kaiyuan Chongshou Temple Pagoda preserves Octagonal features in Kaiyuan City. Kaiyuan Chongshou Temple Pagoda joined the national list in 2019 near Tieling City. Kaiyuan Chongshou Temple Pagoda lies within Liaoning Province at 42.5985 N, 124.0730 E.
+Kaiyuan Chongshou Temple Pagoda is a Liao and building in Kaiyuan City, Tieling City, Liaoning Province. Kaiyuan Chongshou Temple Pagoda preserves Octagonal features in Kaiyuan City. Kaiyuan Chongshou Temple Pagoda joined the national list in 2019 near Tieling City. Kaiyuan Chongshou Temple Pagoda belongs to the Liao and building heritage of Liaoning Province.
 
 ## History
 Kaiyuan Chongshou Temple Pagoda reflects Liao and life in Kaiyuan City. Local records place Kaiyuan Chongshou Temple Pagoda within Kaiyuan City history. Kaiyuan Chongshou Temple Pagoda is recorded as Liao and building in Kaiyuan City.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the CPC Delegation Office in Shanghai stands at 31.2318 N, 121.4647 E in Jing'an District, Shanghai City. Former Site of the CPC Delegation Office in Shanghai is associated with Red Tourism in Jing'an District. Former Site of the CPC Delegation Office in Shanghai joined the national list in 2019 near Shanghai City. Former Site of the CPC Delegation Office in Shanghai lies within Shanghai City at 31.2318 N, 121.4647 E.
+Former Site of the CPC Delegation Office in Shanghai belongs to the 1946—1947 landmark group of Jing'an District. Former Site of the CPC Delegation Office in Shanghai is associated with Red Tourism in Jing'an District. Former Site of the CPC Delegation Office in Shanghai joined the national list in 2019 near Shanghai City. Former Site of the CPC Delegation Office in Shanghai belongs to the 1946—1947 landmark heritage of Shanghai City.
 
 ## History
 Former Site of the CPC Delegation Office in Shanghai reflects 1946—1947 life in Jing'an District.

@@ -27,10 +27,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Gaoqian Drum Tower stands at 25.7562 N, 108.9013 E in Congjiang County, Qiandongnan Miao and Dong Autonomous Prefecture. Gaoqian Drum Tower lies in Guizhou Province, within Qiandongnan Miao and Dong Autonomous Prefecture and Congjiang County. Gaoqian Drum Tower joined the national list in 2013 near Qiandongnan Miao and Dong Autonomous Prefecture. Gaoqian Drum Tower remains a building landmark in Congjiang County, Qiandongnan Miao and Dong Autonomous Prefecture.
+Gaoqian Drum Tower belongs to the Qing building group of Congjiang County. Gaoqian Drum Tower lies in Guizhou Province, within Qiandongnan Miao and Dong Autonomous Prefecture and Congjiang County. Gaoqian Drum Tower joined the national list in 2013 near Qiandongnan Miao and Dong Autonomous Prefecture. Gaoqian Drum Tower remains a building landmark in Congjiang County, Qiandongnan Miao and Dong Autonomous Prefecture.
 
 ## History
-Archives in Qiandongnan Miao and Dong Autonomous Prefecture link Gaoqian Drum Tower to Congjiang County.
+Archives in Qiandongnan Miao and Dong Autonomous Prefecture link Gaoqian Drum Tower to Congjiang County. Gaoqian Drum Tower and Qiandongnan Miao and Dong Autonomous Prefecture heritage groups share Wooden Structure links.
 
 ## Architecture
 Gaoqian Drum Tower shows Qing building features in Congjiang County. Details of Gaoqian Drum Tower show Wooden Structure work in Congjiang County.

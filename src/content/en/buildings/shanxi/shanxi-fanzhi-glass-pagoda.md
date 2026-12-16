@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Fanzhi Glass Pagoda stands at 39.1879 N, 113.2587 E in Fanzhi County, Xinzhou City. Fanzhi Glass Pagoda is part of Pavilion Style heritage in Xinzhou City. Fanzhi Glass Pagoda joined the national list in 2019 near Xinzhou City. Fanzhi Glass Pagoda remains a building landmark in Fanzhi County, Xinzhou City.
+Fanzhi Glass Pagoda belongs to the Ming building group of Fanzhi County. Fanzhi Glass Pagoda is part of Pavilion Style heritage in Xinzhou City. Fanzhi Glass Pagoda joined the national list in 2019 near Xinzhou City. Fanzhi Glass Pagoda remains a building landmark in Fanzhi County, Xinzhou City.
 
 ## History
 Fanzhi Glass Pagoda in Fanzhi County spans the Ming era. Fanzhi Glass Pagoda shaped the Fanzhi County landscape across the Ming era. Records for Fanzhi Glass Pagoda place it in Fanzhi County, Xinzhou City.
 
 ## Architecture
-Fanzhi Glass Pagoda in Fanzhi County shows building form from the Ming era.
+Fanzhi Glass Pagoda in Fanzhi County shows building form from the Ming era. Fanzhi Glass Pagoda carries Pavilion Style heritage in Fanzhi County, Xinzhou City.
 
 ## Features
 Fanzhi Glass Pagoda stands as a Ming building in Xinzhou City. Protecting Fanzhi Glass Pagoda shapes Fanzhi County and Xinzhou City.

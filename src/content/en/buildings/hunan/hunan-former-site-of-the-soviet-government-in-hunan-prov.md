@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Soviet Government in Hunan Province represents Red Tourism heritage in Liuyang City, Changsha City. Former Site of the Soviet Government in Hunan Province is associated with Red Tourism in Liuyang City. Former Site of the Soviet Government in Hunan Province joined the national list in 2013 near Changsha City. Former Site of the Soviet Government in Hunan Province remains a landmark landmark in Liuyang City, Changsha City.
+Former Site of the Soviet Government in Hunan Province is a 1930 landmark recorded in Changsha City. Former Site of the Soviet Government in Hunan Province is associated with Red Tourism in Liuyang City. Former Site of the Soviet Government in Hunan Province joined the national list in 2013 near Changsha City. Former Site of the Soviet Government in Hunan Province remains a landmark landmark in Liuyang City, Changsha City.
 
 ## History
 Former Site of the Soviet Government in Hunan Province reflects 1930 life in Liuyang City.

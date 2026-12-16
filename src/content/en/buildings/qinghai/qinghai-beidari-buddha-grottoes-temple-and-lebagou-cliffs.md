@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Beidari Buddha Grottoes Temple and Lebagou Cliffs is located at 32.8999 N, 97.0740 E in Yushu County, Yushu Tibetan Autonomous Prefecture, Qinghai Province. Beidari Buddha Grottoes Temple and Lebagou Cliffs is part of Buddhist Art heritage in Yushu Tibetan Autonomous Prefecture. Beidari Buddha Grottoes Temple and Lebagou Cliffs joined the national list in 2006 near Yushu Tibetan Autonomous Prefecture. Beidari Buddha Grottoes Temple and Lebagou Cliffs remains a grotto landmark in Yushu County, Yushu Tibetan Autonomous Prefecture.
+Beidari Buddha Grottoes Temple and Lebagou Cliffs is a Tang grotto in Yushu County, Yushu Tibetan Autonomous Prefecture, Qinghai Province. Beidari Buddha Grottoes Temple and Lebagou Cliffs is part of Buddhist Art heritage in Yushu Tibetan Autonomous Prefecture. Beidari Buddha Grottoes Temple and Lebagou Cliffs joined the national list in 2006 near Yushu Tibetan Autonomous Prefecture. Beidari Buddha Grottoes Temple and Lebagou Cliffs remains a grotto landmark in Yushu County, Yushu Tibetan Autonomous Prefecture.
 
 ## History
 Archives in Yushu Tibetan Autonomous Prefecture link Beidari Buddha Grottoes Temple and Lebagou Cliffs to Yushu County.

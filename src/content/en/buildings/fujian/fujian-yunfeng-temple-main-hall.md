@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Yunfeng Temple Main Hall stands at 27.9206 N, 118.5365 E in Pucheng County, Nanping City. Yunfeng Temple Main Hall lies in Fujian Province, within Nanping City and Pucheng County. Yunfeng Temple Main Hall joined the national list in 2013 near Nanping City. Yunfeng Temple Main Hall lies within Fujian Province at 27.9206 N, 118.5365 E.
+Yunfeng Temple Main Hall belongs to the Ming building group of Pucheng County. Yunfeng Temple Main Hall lies in Fujian Province, within Nanping City and Pucheng County. Yunfeng Temple Main Hall joined the national list in 2013 near Nanping City. Yunfeng Temple Main Hall belongs to the Ming building heritage of Fujian Province.
 
 ## History
 Archives in Nanping City link Yunfeng Temple Main Hall to Pucheng County. Yunfeng Temple Main Hall grew alongside Nanping City and Pucheng County.
 
 ## Architecture
-At 27.9206 N, 118.5365 E, Yunfeng Temple Main Hall shows building form. Yunfeng Temple Main Hall combines Chinese Buddhism with Ming building work in Pucheng County.
+Yunfeng Temple Main Hall shows Ming building form in Pucheng County. Yunfeng Temple Main Hall combines Chinese Buddhism with Ming building work in Pucheng County.
 
 ## Features
 Yunfeng Temple Main Hall connects Chinese Buddhism practice with Pucheng County. Protecting Yunfeng Temple Main Hall shapes Pucheng County and Nanping City.

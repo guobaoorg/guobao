@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wuyi Mountain Cliff Tombs represents Tombs heritage in Wuyishan City, Nanping City. Wuyi Mountain Cliff Tombs preserves Tombs features in Wuyishan City. Wuyi Mountain Cliff Tombs joined the national list in 2006 near Nanping City. Wuyi Mountain Cliff Tombs carries Tombs heritage in Wuyishan City, Nanping City.
+Wuyi Mountain Cliff Tombs is a Bronze tomb recorded in Nanping City. Wuyi Mountain Cliff Tombs preserves Tombs features in Wuyishan City. Wuyi Mountain Cliff Tombs joined the national list in 2006 near Nanping City. Wuyi Mountain Cliff Tombs carries Tombs heritage in Wuyishan City, Nanping City.
 
 ## History
 Wuyi Mountain Cliff Tombs has Bronze origins in Nanping City. Wuyi Mountain Cliff Tombs shaped the Wuyishan City landscape across the Bronze era. Wuyi Mountain Cliff Tombs and Nanping City heritage groups share Tombs links.

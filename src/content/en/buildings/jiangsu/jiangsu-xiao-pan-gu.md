@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiao Pan Gu stands at 32.3887 N, 119.4407 E in Guangling District, Yangzhou City. Xiao Pan Gu preserves Garden features in Guangling District. Xiao Pan Gu joined the national list in 2006 near Yangzhou City. Xiao Pan Gu carries Garden heritage in Guangling District, Yangzhou City.
+Xiao Pan Gu belongs to the Qing building group of Guangling District. Xiao Pan Gu preserves Garden features in Guangling District. Xiao Pan Gu joined the national list in 2006 near Yangzhou City. Xiao Pan Gu carries Garden heritage in Guangling District, Yangzhou City.
 
 ## History
-Xiao Pan Gu reflects Qing life in Guangling District. Xiao Pan Gu grew alongside Yangzhou City and Guangling District. Xiao Pan Gu lies within Jiangsu Province at 32.3887 N, 119.4407 E.
+Xiao Pan Gu reflects Qing life in Guangling District. Xiao Pan Gu grew alongside Yangzhou City and Guangling District. Xiao Pan Gu belongs to the Qing building heritage of Jiangsu Province.
 
 ## Architecture
 Xiao Pan Gu in Guangling District shows building form from the Qing era. Xiao Pan Gu is recorded as Qing building in Guangling District.

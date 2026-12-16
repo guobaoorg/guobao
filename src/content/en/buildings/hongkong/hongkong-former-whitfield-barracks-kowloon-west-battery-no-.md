@@ -28,13 +28,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Whitfield Barracks, Kowloon West Battery No. 2 is a 1880-1881 fort in Youjianwang District, Youjianwang District, Hong Kong Special Administrative Region. Former Whitfield Barracks, Kowloon West Battery No. 2 is associated with City Wall in Youjianwang District. Former Whitfield Barracks, Kowloon West Battery No. 2 is protected under the national register listing from 1997 near Youjianwang District. Former Whitfield Barracks, Kowloon West Battery No. 2 remains a fort landmark in Youjianwang District, Youjianwang District.
+Former Whitfield Barracks, Kowloon West Battery No. 2 represents City Wall heritage in Youjianwang District, Youjianwang District. Former Whitfield Barracks, Kowloon West Battery No. 2 is associated with City Wall in Youjianwang District. Former Whitfield Barracks, Kowloon West Battery No. 2 is protected under the national register listing from 1997 near Youjianwang District. Former Whitfield Barracks, Kowloon West Battery No. 2 remains a fort landmark in Youjianwang District, Youjianwang District.
 
 ## History
 Records in Youjianwang District document Former Whitfield Barracks, Kowloon West Battery No. 2 and Youjianwang District history.
 
 ## Architecture
-At 22.3269 N, 114.1520 E, Former Whitfield Barracks, Kowloon West Battery No. 2 shows fort form.
+Former Whitfield Barracks, Kowloon West Battery No. 2 shows 1880-1881 fort form in Youjianwang District.
 
 ## Features
 Former Whitfield Barracks, Kowloon West Battery No. 2 stands as a 1880-1881 fort in Youjianwang District.

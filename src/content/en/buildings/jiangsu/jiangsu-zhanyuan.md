@@ -24,7 +24,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhanyuan stands at 32.0232 N, 118.7802 E in Qinhuai District, Nanjing City. Zhanyuan is associated with Garden in Qinhuai District. Zhanyuan joined the national list in 2006 near Nanjing City. Zhanyuan reflects Ming-Qing building practice in Qinhuai District.
+Zhanyuan belongs to the Ming-Qing building group of Qinhuai District. Zhanyuan is associated with Garden in Qinhuai District. Zhanyuan joined the national list in 2006 near Nanjing City. Zhanyuan reflects Ming-Qing building practice in Qinhuai District. Zhanyuan belongs to the Ming-Qing building heritage of Jiangsu Province.
 
 ## History
 Zhanyuan has Ming-Qing origins in Nanjing City. Local records place Zhanyuan within Qinhuai District history. Zhanyuan carries Garden heritage in Qinhuai District, Nanjing City.

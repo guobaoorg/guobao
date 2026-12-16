@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Guandi Temple in Liaohetou is a Yuan-Qing building in Lucheng City, Changzhi City, Shanxi Province. Guandi Temple in Liaohetou is associated with Guandi Temple in Lucheng City. Guandi Temple in Liaohetou joined the national list in 2019 near Changzhi City. Guandi Temple in Liaohetou is recorded as Yuan-Qing building in Lucheng City.
+Guandi Temple in Liaohetou represents Guandi Temple heritage in Lucheng City, Changzhi City. Guandi Temple in Liaohetou is associated with Guandi Temple in Lucheng City. Guandi Temple in Liaohetou joined the national list in 2019 near Changzhi City. Guandi Temple in Liaohetou is recorded as Yuan-Qing building in Lucheng City.
 
 ## History
-Guandi Temple in Liaohetou reflects Yuan-Qing life in Lucheng City. Local records place Guandi Temple in Liaohetou within Lucheng City history.
+Guandi Temple in Liaohetou reflects Yuan-Qing life in Lucheng City. Local records place Guandi Temple in Liaohetou within Lucheng City history. Guandi Temple in Liaohetou and Changzhi City heritage groups share Guandi Temple links.
 
 ## Architecture
 Guandi Temple in Liaohetou shows Yuan-Qing building features in Lucheng City. Guandi Temple in Liaohetou sits in Lucheng City with Guandi Temple features.

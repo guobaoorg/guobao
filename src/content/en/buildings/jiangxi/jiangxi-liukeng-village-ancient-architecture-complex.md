@@ -27,10 +27,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Liukeng Village Ancient Architecture Complex is a Ming and building in Le'an County, Fuzhou City, Jiangxi Province. Liukeng Village Ancient Architecture Complex belongs to the Ming and building group of Le'an County. Liukeng Village Ancient Architecture Complex joined the national list in 2001 near Fuzhou City. Liukeng Village Ancient Architecture Complex carries Wood Carving heritage in Le'an County, Fuzhou City. Records for Liukeng Village Ancient Architecture Complex place it in Le'an County, Fuzhou City.
+Liukeng Village Ancient Architecture Complex represents Wood Carving heritage in Le'an County, Fuzhou City. Liukeng Village Ancient Architecture Complex belongs to the Ming and building group of Le'an County. Liukeng Village Ancient Architecture Complex joined the national list in 2001 near Fuzhou City. Liukeng Village Ancient Architecture Complex carries Wood Carving heritage in Le'an County, Fuzhou City. Records for Liukeng Village Ancient Architecture Complex place it in Le'an County, Fuzhou City.
 
 ## History
-Archives in Fuzhou City link Liukeng Village Ancient Architecture Complex to Le'an County. Local records place Liukeng Village Ancient Architecture Complex within Le'an County history. Liukeng Village Ancient Architecture Complex grew alongside Fuzhou City and Le'an County. Liukeng Village Ancient Architecture Complex lies within Jiangxi Province at 27.2660 N, 115.7705 E.
+Archives in Fuzhou City link Liukeng Village Ancient Architecture Complex to Le'an County. Local records place Liukeng Village Ancient Architecture Complex within Le'an County history. Liukeng Village Ancient Architecture Complex grew alongside Fuzhou City and Le'an County. Liukeng Village Ancient Architecture Complex belongs to the Ming and building heritage of Jiangxi Province.
 
 ## Architecture
 Liukeng Village Ancient Architecture Complex in Le'an County shows building form from the Ming and era. Liukeng Village Ancient Architecture Complex reflects Ming and craft in Fuzhou City and Le'an County. Details of Liukeng Village Ancient Architecture Complex show Wood Carving work in Le'an County. Liukeng Village Ancient Architecture Complex is recorded as Ming and building in Le'an County.

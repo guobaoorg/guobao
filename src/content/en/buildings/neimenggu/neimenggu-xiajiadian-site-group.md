@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xiajiadian Site Group is located at 42.3207 N, 119.1054 E in Hongshan District, Chifeng City, Inner Mongolia Autonomous Region. Xiajiadian Site Group belongs to the Neolithic-Warring site group of Hongshan District. Xiajiadian Site Group joined the national list in 2006 near Chifeng City. Records for Xiajiadian Site Group place it in Hongshan District, Chifeng City.
+Xiajiadian Site Group is a Neolithic-Warring site in Hongshan District, Chifeng City, Inner Mongolia Autonomous Region. Xiajiadian Site Group belongs to the Neolithic-Warring site group of Hongshan District. Xiajiadian Site Group joined the national list in 2006 near Chifeng City. Records for Xiajiadian Site Group place it in Hongshan District, Chifeng City.
 
 ## History
 Xiajiadian Site Group has Neolithic-Warring origins in Chifeng City. Xiajiadian Site Group keeps Type Site traditions near Chifeng City. Xiajiadian Site Group remains a site landmark in Hongshan District, Chifeng City.

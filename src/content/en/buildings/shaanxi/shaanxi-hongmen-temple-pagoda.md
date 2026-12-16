@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Hongmen Temple Pagoda represents Dense-eave Style heritage in Hengshan County, Yulin City. Hongmen Temple Pagoda is part of Dense-eave Style heritage in Yulin City. Hongmen Temple Pagoda joined the national list in 2013 near Yulin City. Hongmen Temple Pagoda is recorded as Yuan building in Hengshan County.
+Hongmen Temple Pagoda is a Yuan building recorded in Yulin City. Hongmen Temple Pagoda is part of Dense-eave Style heritage in Yulin City. Hongmen Temple Pagoda joined the national list in 2013 near Yulin City. Hongmen Temple Pagoda is recorded as Yuan building in Hengshan County.
 
 ## History
 Archives in Yulin City link Hongmen Temple Pagoda to Hengshan County. Hongmen Temple Pagoda grew alongside Yulin City and Hengshan County. Hongmen Temple Pagoda remains a building landmark in Hengshan County, Yulin City.

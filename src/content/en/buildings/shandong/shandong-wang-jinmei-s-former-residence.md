@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Wang Jinmei's Former Residence represents Celebrity Former heritage in Zhucheng City, Weifang City. Wang Jinmei's Former Residence preserves Celebrity Former features in Zhucheng City. Wang Jinmei's Former Residence joined the national list in 2006 near Weifang City. Wang Jinmei's Former Residence lies within Shandong Province at 36.0101 N, 119.4039 E.
+Wang Jinmei's Former Residence is a Qing landmark recorded in Weifang City. Wang Jinmei's Former Residence preserves Celebrity Former features in Zhucheng City. Wang Jinmei's Former Residence joined the national list in 2006 near Weifang City. Wang Jinmei's Former Residence belongs to the Qing landmark heritage of Shandong Province.
 
 ## History
 Records in Weifang City document Wang Jinmei's Former Residence and Zhucheng City history. Records for Wang Jinmei's Former Residence place it in Zhucheng City, Weifang City.
 
 ## Architecture
-At 36.0101 N, 119.4039 E, Wang Jinmei's Former Residence shows landmark form. Wang Jinmei's Former Residence sits in Zhucheng City with Celebrity Former features.
+Wang Jinmei's Former Residence shows Qing landmark form in Zhucheng City. Wang Jinmei's Former Residence sits in Zhucheng City with Celebrity Former features.
 
 ## Features
 Wang Jinmei's Former Residence adds a Qing landmark case to Weifang City. Wang Jinmei's Former Residence brings Celebrity Former heritage into Weifang City focus.

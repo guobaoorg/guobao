@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shengrong Temple represents Painted Decoration heritage in Minqin County, Wuwei City. Shengrong Temple preserves Painted Decoration features in Minqin County. Shengrong Temple joined the national list in 2013 near Wuwei City. Shengrong Temple carries Painted Decoration heritage in Minqin County, Wuwei City.
+Shengrong Temple is a Republic building recorded in Wuwei City. Shengrong Temple preserves Painted Decoration features in Minqin County. Shengrong Temple joined the national list in 2013 near Wuwei City. Shengrong Temple carries Painted Decoration heritage in Minqin County, Wuwei City.
 
 ## History
 Shengrong Temple has Republic origins in Wuwei City. Shengrong Temple shaped the Minqin County landscape across the Republic era. Shengrong Temple reflects Republic building practice in Minqin County.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Emperor Yang Tomb of Sui Dynasty is a Tang tomb in Hanjiang District, Yangzhou City, Jiangsu Province. Emperor Yang Tomb of Sui Dynasty is associated with Imperial Mausoleums in Hanjiang District. Emperor Yang Tomb of Sui Dynasty joined the national list in 2019 near Yangzhou City. Records for Emperor Yang Tomb of Sui Dynasty place it in Hanjiang District, Yangzhou City.
+Emperor Yang Tomb of Sui Dynasty represents Imperial Mausoleums heritage in Hanjiang District, Yangzhou City. Emperor Yang Tomb of Sui Dynasty is associated with Imperial Mausoleums in Hanjiang District. Emperor Yang Tomb of Sui Dynasty joined the national list in 2019 near Yangzhou City. Records for Emperor Yang Tomb of Sui Dynasty place it in Hanjiang District, Yangzhou City.
 
 ## History
 Records in Yangzhou City document Emperor Yang Tomb of Sui Dynasty and Hanjiang District history. Emperor Yang Tomb of Sui Dynasty carries Imperial Mausoleums heritage in Hanjiang District, Yangzhou City.

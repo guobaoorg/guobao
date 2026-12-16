@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Rongjiang Dali Village Ancient Architecture Complex is located at 26.0411 N, 108.6386 E in Rongjiang County, Qiandongnan Miao and Dong Autonomous Prefecture, Guizhou Province. Rongjiang Dali Village Ancient Architecture Complex lies in Guizhou Province, within Qiandongnan Miao and Dong Autonomous Prefecture and Rongjiang County. Rongjiang Dali Village Ancient Architecture Complex joined the national list in 2013 near Qiandongnan Miao and Dong Autonomous Prefecture.
+Rongjiang Dali Village Ancient Architecture Complex is a Ming-Qing building in Rongjiang County, Qiandongnan Miao and Dong Autonomous Prefecture, Guizhou Province. Rongjiang Dali Village Ancient Architecture Complex lies in Guizhou Province, within Qiandongnan Miao and Dong Autonomous Prefecture and Rongjiang County. Rongjiang Dali Village Ancient Architecture Complex joined the national list in 2013 near Qiandongnan Miao and Dong Autonomous Prefecture.
 
 ## History
 Records in Qiandongnan Miao and Dong Autonomous Prefecture document Rongjiang Dali Village Ancient Architecture Complex and Rongjiang County history.

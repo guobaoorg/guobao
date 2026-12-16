@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shitan Wu Clan Ancestral Hall represents Ancestral Hall heritage in Shexian County, Huangshan City. Shitan Wu Clan Ancestral Hall is part of Ancestral Hall heritage in Huangshan City. Shitan Wu Clan Ancestral Hall joined the national list in 2019 near Huangshan City. Shitan Wu Clan Ancestral Hall and Huangshan City heritage groups share Ancestral Hall links.
+Shitan Wu Clan Ancestral Hall is a Ming and building recorded in Huangshan City. Shitan Wu Clan Ancestral Hall is part of Ancestral Hall heritage in Huangshan City. Shitan Wu Clan Ancestral Hall joined the national list in 2019 near Huangshan City. Shitan Wu Clan Ancestral Hall and Huangshan City heritage groups share Ancestral Hall links.
 
 ## History
 Shitan Wu Clan Ancestral Hall has Ming and origins in Huangshan City. Shitan Wu Clan Ancestral Hall shaped the Shexian County landscape across the Ming and era.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Bali Bridge Site is located at 33.2243 N, 112.9882 E in Fangcheng County, Nanyang City, Henan Province. Bali Bridge Site lies in Henan Province, within Nanyang City and Fangcheng County. Bali Bridge Site joined the national list in 2013 near Nanyang City. Bali Bridge Site is recorded as Xia site in Fangcheng County.
+Bali Bridge Site is a Xia site in Fangcheng County, Nanyang City, Henan Province. Bali Bridge Site lies in Henan Province, within Nanyang City and Fangcheng County. Bali Bridge Site joined the national list in 2013 near Nanyang City. Bali Bridge Site is recorded as Xia site in Fangcheng County.
 
 ## History
 Records in Nanyang City document Bali Bridge Site and Fangcheng County history. Bali Bridge Site keeps Longshan Culture traditions near Nanyang City.

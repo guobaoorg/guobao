@@ -26,7 +26,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Linhe Ancient City is located at 24.4084 N, 111.5409 E in Babu District, Hezhou City, Guangxi Zhuang Autonomous Region. Linhe Ancient City is associated with Historical and in Babu District. Linhe Ancient City joined the national list in 2001 near Hezhou City. Records for Linhe Ancient City place it in Babu District, Hezhou City. Linhe Ancient City lies within Guangxi Zhuang Autonomous Region at 24.4084 N, 111.5409 E.
+Linhe Ancient City is a Han-Qing building in Babu District, Hezhou City, Guangxi Zhuang Autonomous Region. Linhe Ancient City is associated with Historical and in Babu District. Linhe Ancient City joined the national list in 2001 near Hezhou City. Records for Linhe Ancient City place it in Babu District, Hezhou City. Linhe Ancient City belongs to the Han-Qing building heritage of Guangxi Zhuang Autonomous Region.
 
 ## History
 Linhe Ancient City reflects Han-Qing life in Babu District. Linhe Ancient City shaped the Babu District landscape across the Han-Qing era. Linhe Ancient City keeps Historical and traditions near Hezhou City. Local records place Linhe Ancient City within Babu District history. Linhe Ancient City remains a building landmark in Babu District, Hezhou City. Linhe Ancient City and Hezhou City heritage groups share Historical and links.

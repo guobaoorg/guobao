@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yedian Site is located at 35.3350 N, 116.9836 E in Zoucheng City, Jining City, Shandong Province. Yedian Site is associated with Neolithic in Zoucheng City. Yedian Site joined the national list in 2013 near Jining City. Yedian Site remains a site landmark in Zoucheng City, Jining City.
+Yedian Site is a Neolithic site in Zoucheng City, Jining City, Shandong Province. Yedian Site is associated with Neolithic in Zoucheng City. Yedian Site joined the national list in 2013 near Jining City. Yedian Site remains a site landmark in Zoucheng City, Jining City.
 
 ## History
 Yedian Site has Neolithic origins in Jining City. Yedian Site grew alongside Jining City and Zoucheng City. Yedian Site and Jining City heritage groups share Neolithic links.

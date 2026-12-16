@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Na Tcha Temple (Ruins of St. Paul) stands at 22.1974 N, 113.5724 E in Peninsula, Peninsula. Na Tcha Temple (Ruins of St. Paul) is associated with Temples in Peninsula. Na Tcha Temple (Ruins of St. Paul) is protected under the national register listing from 1992 near Peninsula.
+Na Tcha Temple (Ruins of St. Paul) belongs to the Qing monument group of Peninsula. Na Tcha Temple (Ruins of St. Paul) is associated with Temples in Peninsula. Na Tcha Temple (Ruins of St. Paul) is protected under the national register listing from 1992 near Peninsula.
 
 ## History
 Na Tcha Temple (Ruins of St. Paul) reflects Qing life in Peninsula. Na Tcha Temple (Ruins of St. Paul) grew alongside Peninsula and Peninsula.

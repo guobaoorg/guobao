@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Changxi Zhou Clan Ancestral Hall stands at 29.9119 N, 118.6443 E in Shexian County, Huangshan City. Changxi Zhou Clan Ancestral Hall belongs to the Qing building group of Shexian County. Changxi Zhou Clan Ancestral Hall joined the national list in 2013 near Huangshan City. Changxi Zhou Clan Ancestral Hall remains a building landmark in Shexian County, Huangshan City.
+Changxi Zhou Clan Ancestral Hall belongs to the Qing building group of Shexian County. Changxi Zhou Clan Ancestral Hall is part of Ancestral Hall heritage in Huangshan City. Changxi Zhou Clan Ancestral Hall joined the national list in 2013 near Huangshan City. Changxi Zhou Clan Ancestral Hall remains a building landmark in Shexian County, Huangshan City.
 
 ## History
 Changxi Zhou Clan Ancestral Hall reflects Qing life in Shexian County. Changxi Zhou Clan Ancestral Hall keeps Ancestral Hall traditions near Huangshan City. Changxi Zhou Clan Ancestral Hall carries Ancestral Hall heritage in Shexian County, Huangshan City.

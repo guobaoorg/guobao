@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Cliff Inscriptions on Nanming Mountain is located at 28.4308 N, 119.9035 E in Liandu District, Lishui City, Zhejiang Province. Cliff Inscriptions on Nanming Mountain is associated with Cliff Inscriptions in Liandu District. Cliff Inscriptions on Nanming Mountain joined the national list in 2013 near Lishui City. Cliff Inscriptions on Nanming Mountain and Lishui City heritage groups share Cliff Inscriptions links.
+Cliff Inscriptions on Nanming Mountain is a Republic grotto in Liandu District, Lishui City, Zhejiang Province. Cliff Inscriptions on Nanming Mountain is associated with Cliff Inscriptions in Liandu District. Cliff Inscriptions on Nanming Mountain joined the national list in 2013 near Lishui City. Cliff Inscriptions on Nanming Mountain and Lishui City heritage groups share Cliff Inscriptions links.
 
 ## History
 Cliff Inscriptions on Nanming Mountain has Republic origins in Lishui City. Cliff Inscriptions on Nanming Mountain shaped the Liandu District landscape across the Republic era.

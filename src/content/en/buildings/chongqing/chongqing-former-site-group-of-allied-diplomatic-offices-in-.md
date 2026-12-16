@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site Group of Allied Diplomatic Offices in Chongqing is located at 29.5556 N, 106.5652 E in Yuzhong District, Chongqing City, Chongqing City. Former Site Group of Allied Diplomatic Offices in Chongqing lies in Chongqing City, within Chongqing City and Yuzhong District. Former Site Group of Allied Diplomatic Offices in Chongqing joined the national list in 2013 near Chongqing City. Former Site Group of Allied Diplomatic Offices in Chongqing reflects 1938—1946 building practice in Yuzhong District.
+Former Site Group of Allied Diplomatic Offices in Chongqing is a 1938—1946 landmark in Yuzhong District, Chongqing City, Chongqing City. Former Site Group of Allied Diplomatic Offices in Chongqing lies in Chongqing City, within Chongqing City and Yuzhong District. Former Site Group of Allied Diplomatic Offices in Chongqing joined the national list in 2013 near Chongqing City. Former Site Group of Allied Diplomatic Offices in Chongqing reflects 1938—1946 building practice in Yuzhong District.
 
 ## History
 Archives in Chongqing City link Former Site Group of Allied Diplomatic Offices in Chongqing to Yuzhong District.

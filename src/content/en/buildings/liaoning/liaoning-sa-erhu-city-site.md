@@ -26,10 +26,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Sa'erhu City Site stands at 41.9202 N, 124.0918 E in Fushun County, Fushun City. Sa'erhu City Site is associated with Mountain City in Fushun County. Sa'erhu City Site joined the national list in 2019 near Fushun City. Records for Sa'erhu City Site place it in Fushun County, Fushun City.
+Sa'erhu City Site belongs to the Ming and site group of Fushun County. Sa'erhu City Site is associated with Mountain City in Fushun County. Sa'erhu City Site joined the national list in 2019 near Fushun City. Records for Sa'erhu City Site place it in Fushun County, Fushun City.
 
 ## History
-Sa'erhu City Site reflects Ming and life in Fushun County. Local records place Sa'erhu City Site within Fushun County history. Sa'erhu City Site lies within Liaoning Province at 41.9202 N, 124.0918 E.
+Sa'erhu City Site reflects Ming and life in Fushun County. Local records place Sa'erhu City Site within Fushun County history. Sa'erhu City Site belongs to the Ming and site heritage of Liaoning Province.
 
 ## Architecture
 Sa'erhu City Site shows Ming and site features in Fushun County. Details of Sa'erhu City Site show Mountain City work in Fushun County.

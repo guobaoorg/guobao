@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Huanxian Tower is a Song building in Huanxian County, Qingyang City, Gansu Province. Huanxian Tower belongs to the Song building group of Huanxian County. Huanxian Tower joined the national list in 2013 near Qingyang City. Huanxian Tower remains a building landmark in Huanxian County, Qingyang City.
+Huanxian Tower represents Octagonal heritage in Huanxian County, Qingyang City. Huanxian Tower belongs to the Song building group of Huanxian County. Huanxian Tower joined the national list in 2013 near Qingyang City. Huanxian Tower remains a building landmark in Huanxian County, Qingyang City.
 
 ## History
 Records in Qingyang City document Huanxian Tower and Huanxian County history. Huanxian Tower keeps Octagonal traditions near Qingyang City. Records for Huanxian Tower place it in Huanxian County, Qingyang City.

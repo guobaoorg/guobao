@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tai O Yeung Hau Temple stands at 22.2760 N, 113.9570 E in Lidao District, Lidao District. Tai O Yeung Hau Temple preserves Water Conservancy features in Lidao District. Tai O Yeung Hau Temple is protected under the national register listing from 1981 near Lidao District. Tai O Yeung Hau Temple reflects 1914-1919 building practice in Lidao District.
+Tai O Yeung Hau Temple belongs to the 1914-1919 temple group of Lidao District. Tai O Yeung Hau Temple preserves Water Conservancy features in Lidao District. Tai O Yeung Hau Temple is protected under the national register listing from 1981 near Lidao District. Tai O Yeung Hau Temple reflects 1914-1919 building practice in Lidao District.
 
 ## History
 Archives in Lidao District link Tai O Yeung Hau Temple to Lidao District. Tai O Yeung Hau Temple carries Water Conservancy heritage in Lidao District, Lidao District.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of Revolutionary Base in the Hebei Shandong Henan Border Region represents Revolutionary Site heritage in Qingfeng County, Puyang City. Former Site of Revolutionary Base in the Hebei Shandong Henan Border Region is associated with Revolutionary Site in Qingfeng County. Former Site of Revolutionary Base in the Hebei Shandong Henan Border Region joined the national list in 2006 near Puyang City.
+Former Site of Revolutionary Base in the Hebei Shandong Henan Border Region is a 1941—1946 landmark recorded in Puyang City. Former Site of Revolutionary Base in the Hebei Shandong Henan Border Region is associated with Revolutionary Site in Qingfeng County. Former Site of Revolutionary Base in the Hebei Shandong Henan Border Region joined the national list in 2006 near Puyang City.
 
 ## History
 Archives in Puyang City link Former Site of Revolutionary Base in the Hebei Shandong Henan Border Region to Qingfeng County.

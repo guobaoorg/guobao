@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Majiang Naval Battle Battery, Martyrs' Tomb, and Zhaozhong Temple is located at 25.9877 N, 119.4475 E in Cangshan District, Fuzhou City, Fujian Province. Majiang Naval Battle Battery, Martyrs' Tomb, and Zhaozhong Temple is part of Red Tourism heritage in Fuzhou City. Majiang Naval Battle Battery, Martyrs' Tomb, and Zhaozhong Temple joined the national list in 1996 near Fuzhou City. Majiang Naval Battle Battery, Martyrs' Tomb, and Zhaozhong Temple lies within Fujian Province at 25.9877 N, 119.4475 E.
+Majiang Naval Battle Battery, Martyrs' Tomb, and Zhaozhong Temple is a Qing landmark in Cangshan District, Fuzhou City, Fujian Province. Majiang Naval Battle Battery, Martyrs' Tomb, and Zhaozhong Temple is part of Red Tourism heritage in Fuzhou City. Majiang Naval Battle Battery, Martyrs' Tomb, and Zhaozhong Temple joined the national list in 1996 near Fuzhou City. Majiang Naval Battle Battery, Martyrs' Tomb, and Zhaozhong Temple belongs to the Qing landmark heritage of Fujian Province.
 
 ## History
 Majiang Naval Battle Battery, Martyrs' Tomb, and Zhaozhong Temple reflects Qing life in Cangshan District. Majiang Naval Battle Battery, Martyrs' Tomb, and Zhaozhong Temple keeps Red Tourism traditions near Fuzhou City. Local records place Majiang Naval Battle Battery, Martyrs' Tomb, and Zhaozhong Temple within Cangshan District history. Majiang Naval Battle Battery, Martyrs' Tomb, and Zhaozhong Temple remains a landmark landmark in Cangshan District, Fuzhou City.

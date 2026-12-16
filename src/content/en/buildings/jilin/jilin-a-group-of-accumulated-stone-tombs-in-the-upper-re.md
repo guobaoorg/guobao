@@ -26,13 +26,13 @@ editorialTier: B
 ---
 
 ## Introduction
-A Group of Accumulated Stone Tombs in the Upper Reaches of the Yalu River is a Han-Tang tomb in Changbai Korean Autonomous County, Baishan City, Jilin Province. A Group of Accumulated Stone Tombs in the Upper Reaches of the Yalu River belongs to the Han-Tang tomb group of Changbai Korean Autonomous County. A Group of Accumulated Stone Tombs in the Upper Reaches of the Yalu River joined the national list in 2013 near Baishan City.
+A Group of Accumulated Stone Tombs in the Upper Reaches of the Yalu River represents Ethnic Minorities heritage in Changbai Korean Autonomous County, Baishan City. A Group of Accumulated Stone Tombs in the Upper Reaches of the Yalu River belongs to the Han-Tang tomb group of Changbai Korean Autonomous County. A Group of Accumulated Stone Tombs in the Upper Reaches of the Yalu River joined the national list in 2013 near Baishan City.
 
 ## History
 Archives in Baishan City link A Group of Accumulated Stone Tombs in the Upper Reaches of the Yalu River to Changbai Korean Autonomous County.
 
 ## Architecture
-At 41.4125 N, 128.1879 E, A Group of Accumulated Stone Tombs in the Upper Reaches of the Yalu River shows tomb form.
+A Group of Accumulated Stone Tombs in the Upper Reaches of the Yalu River shows Han-Tang tomb form in Changbai Korean Autonomous County.
 
 ## Features
 A Group of Accumulated Stone Tombs in the Upper Reaches of the Yalu River adds a Han-Tang tomb case to Baishan City.

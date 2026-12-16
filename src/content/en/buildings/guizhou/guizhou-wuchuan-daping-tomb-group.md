@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wuchuan Daping Tomb Group is located at 28.5820 N, 107.9327 E in Wuchuan Gelao and Miao Autonomous County, Zunyi City, Guizhou Province. Wuchuan Daping Tomb Group is part of Mining Sites heritage in Zunyi City. Wuchuan Daping Tomb Group joined the national list in 2013 near Zunyi City.
+Wuchuan Daping Tomb Group is a Han tomb in Wuchuan Gelao and Miao Autonomous County, Zunyi City, Guizhou Province. Wuchuan Daping Tomb Group is part of Mining Sites heritage in Zunyi City. Wuchuan Daping Tomb Group joined the national list in 2013 near Zunyi City.
 
 ## History
 Wuchuan Daping Tomb Group has Han origins in Zunyi City. Wuchuan Daping Tomb Group grew alongside Zunyi City and Wuchuan Gelao and Miao Autonomous County.

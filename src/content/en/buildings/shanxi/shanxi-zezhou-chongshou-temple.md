@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zezhou Chongshou Temple stands at 35.6777 N, 112.8599 E in Zezhou County, Jincheng City. Zezhou Chongshou Temple is associated with Calligraphy in Zezhou County. Zezhou Chongshou Temple joined the national list in 2019 near Jincheng City. Zezhou Chongshou Temple carries Calligraphy heritage in Zezhou County, Jincheng City.
+Zezhou Chongshou Temple belongs to the Northern Song building group of Zezhou County. Zezhou Chongshou Temple is associated with Calligraphy in Zezhou County. Zezhou Chongshou Temple joined the national list in 2019 near Jincheng City. Zezhou Chongshou Temple carries Calligraphy heritage in Zezhou County, Jincheng City.
 
 ## History
 Archives in Jincheng City link Zezhou Chongshou Temple to Zezhou County. Zezhou Chongshou Temple grew alongside Jincheng City and Zezhou County. Zezhou Chongshou Temple reflects Northern Song building practice in Zezhou County.

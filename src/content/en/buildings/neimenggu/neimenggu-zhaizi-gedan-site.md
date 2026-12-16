@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Zhaizi Gedan Site stands at 39.8633 N, 111.2336 E in Zhungeer Banner, Ordos City. Zhaizi Gedan Site belongs to the Neolithic site group of Zhungeer Banner. Zhaizi Gedan Site joined the national list in 2013 near Ordos City. Zhaizi Gedan Site carries City Wall heritage in Zhungeer Banner, Ordos City.
+Zhaizi Gedan Site belongs to the Neolithic site group of Zhungeer Banner. Zhaizi Gedan Site is part of City Wall heritage in Ordos City. Zhaizi Gedan Site joined the national list in 2013 near Ordos City. Zhaizi Gedan Site carries City Wall heritage in Zhungeer Banner, Ordos City.
 
 ## History
 Zhaizi Gedan Site in Zhungeer Banner spans the Neolithic era. Zhaizi Gedan Site keeps City Wall traditions near Ordos City. Zhaizi Gedan Site remains a site landmark in Zhungeer Banner, Ordos City.

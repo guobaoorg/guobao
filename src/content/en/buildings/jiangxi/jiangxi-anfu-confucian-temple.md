@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Anfu Confucian Temple stands at 27.3963 N, 114.6151 E in Anfu County, Ji'an City. Anfu Confucian Temple lies in Jiangxi Province, within Ji'an City and Anfu County. Anfu Confucian Temple joined the national list in 2013 near Ji'an City. Anfu Confucian Temple reflects Qing building practice in Anfu County.
+Anfu Confucian Temple belongs to the Qing building group of Anfu County. Anfu Confucian Temple lies in Jiangxi Province, within Ji'an City and Anfu County. Anfu Confucian Temple joined the national list in 2013 near Ji'an City. Anfu Confucian Temple reflects Qing building practice in Anfu County.
 
 ## History
 Anfu Confucian Temple reflects Qing life in Anfu County. Local records place Anfu Confucian Temple within Anfu County history. Records for Anfu Confucian Temple place it in Anfu County, Ji'an City.

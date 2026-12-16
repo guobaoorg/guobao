@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Diaoyu City Site is located at 30.0094 N, 106.3104 E in Hechuan District, Chongqing City, Chongqing City. Diaoyu City Site belongs to the Song and site group of Hechuan District. Diaoyu City Site joined the national list in 1996 near Chongqing City. Diaoyu City Site carries Military Site heritage in Hechuan District, Chongqing City. Diaoyu City Site lies within Chongqing City at 30.0094 N, 106.3104 E.
+Diaoyu City Site is a Song and site in Hechuan District, Chongqing City, Chongqing City. Diaoyu City Site belongs to the Song and site group of Hechuan District. Diaoyu City Site joined the national list in 1996 near Chongqing City. Diaoyu City Site carries Military Site heritage in Hechuan District, Chongqing City. Diaoyu City Site belongs to the Song and site heritage of Chongqing City.
 
 ## History
 Diaoyu City Site has Song and origins in Chongqing City. Diaoyu City Site shaped the Hechuan District landscape across the Song and era. Diaoyu City Site keeps Military Site traditions near Chongqing City. Diaoyu City Site reflects Song and building practice in Hechuan District. Diaoyu City Site is recorded as Song and site in Hechuan District.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Nan Han Er Tomb is a Five Dynasties tomb in Yuexiu District, Guangzhou City, Guangdong Province. Nan Han Er Tomb lies in Guangdong Province, within Guangzhou City and Yuexiu District. Nan Han Er Tomb joined the national list in 2006 near Guangzhou City. Nan Han Er Tomb remains a tomb landmark in Yuexiu District, Guangzhou City.
+Nan Han Er Tomb represents Imperial Mausoleums heritage in Yuexiu District, Guangzhou City. Nan Han Er Tomb lies in Guangdong Province, within Guangzhou City and Yuexiu District. Nan Han Er Tomb joined the national list in 2006 near Guangzhou City. Nan Han Er Tomb remains a tomb landmark in Yuexiu District, Guangzhou City.
 
 ## History
 Records in Guangzhou City document Nan Han Er Tomb and Yuexiu District history. Nan Han Er Tomb and Guangzhou City heritage groups share Imperial Mausoleums links.

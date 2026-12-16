@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Caixi Temple stands at 25.7135 N, 116.7497 E in Liancheng County, Longyan City. Caixi Temple lies in Fujian Province, within Longyan City and Liancheng County. Caixi Temple joined the national list in 2019 near Longyan City. Caixi Temple and Longyan City heritage groups share Ancestral Hall links.
+Caixi Temple belongs to the Qing building group of Liancheng County. Caixi Temple lies in Fujian Province, within Longyan City and Liancheng County. Caixi Temple joined the national list in 2019 near Longyan City. Caixi Temple and Longyan City heritage groups share Ancestral Hall links.
 
 ## History
 Records in Longyan City document Caixi Temple and Liancheng County history. Caixi Temple shaped the Liancheng County landscape across the Qing era. Caixi Temple remains a building landmark in Liancheng County, Longyan City.

@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Fifth National Congress of the CPC stands at 30.5533 N, 114.2933 E in Hanyang District, Wuhan City. Former Site of the Fifth National Congress of the CPC preserves Red Tourism features in Hanyang District. Former Site of the Fifth National Congress of the CPC joined the national list in 2013 near Wuhan City. Former Site of the Fifth National Congress of the CPC is recorded as 1927 landmark in Hanyang District.
+Former Site of the Fifth National Congress of the CPC belongs to the 1927 landmark group of Hanyang District. Former Site of the Fifth National Congress of the CPC preserves Red Tourism features in Hanyang District. Former Site of the Fifth National Congress of the CPC joined the national list in 2013 near Wuhan City. Former Site of the Fifth National Congress of the CPC is recorded as 1927 landmark in Hanyang District.
 
 ## History
 Records in Wuhan City document Former Site of the Fifth National Congress of the CPC and Hanyang District history.
 
 ## Architecture
-At 30.5533 N, 114.2933 E, Former Site of the Fifth National Congress of the CPC shows landmark form.
+Former Site of the Fifth National Congress of the CPC shows 1927 landmark form in Hanyang District.
 
 ## Features
 Former Site of the Fifth National Congress of the CPC adds a 1927 landmark case to Wuhan City.

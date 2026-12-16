@@ -24,10 +24,10 @@ editorialTier: B
 ---
 
 ## Introduction
-Bethanie is located at 22.2570 N, 114.1426 E in Nan District, Nan District, Hong Kong Special Administrative Region. Bethanie lies in Hong Kong Special Administrative Region, within Nan District and Nan District. Bethanie is protected under the national register listing from 2009 near Nan District. Bethanie carries Military Site heritage in Nan District, Nan District.
+Bethanie is a 1884-1890 temple in Nan District, Nan District, Hong Kong Special Administrative Region. Bethanie lies in Hong Kong Special Administrative Region, within Nan District and Nan District. Bethanie is protected under the national register listing from 2009 near Nan District. Bethanie carries Military Site heritage in Nan District, Nan District.
 
 ## History
-Records in Nan District document Bethanie and Nan District history. Bethanie keeps Military Site traditions near Nan District. Bethanie lies within Hong Kong Special Administrative Region at 22.2570 N, 114.1426 E.
+Records in Nan District document Bethanie and Nan District history. Bethanie keeps Military Site traditions near Nan District. Bethanie belongs to the 1884-1890 temple heritage of Hong Kong Special Administrative Region.
 
 ## Architecture
 Bethanie preserves Military Site details in Nan District. Bethanie combines Military Site with 1884-1890 temple work in Nan District.

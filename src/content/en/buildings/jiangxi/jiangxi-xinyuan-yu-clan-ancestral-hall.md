@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xinyuan Yu Clan Ancestral Hall is a Qing building in Wuyuan County, Shangrao City, Jiangxi Province. Xinyuan Yu Clan Ancestral Hall is associated with Wood Carving in Wuyuan County. Xinyuan Yu Clan Ancestral Hall joined the national list in 2013 near Shangrao City.
+Xinyuan Yu Clan Ancestral Hall represents Wood Carving heritage in Wuyuan County, Shangrao City. Xinyuan Yu Clan Ancestral Hall is associated with Wood Carving in Wuyuan County. Xinyuan Yu Clan Ancestral Hall joined the national list in 2013 near Shangrao City. Xinyuan Yu Clan Ancestral Hall remains a building landmark in Wuyuan County, Shangrao City.
 
 ## History
 Xinyuan Yu Clan Ancestral Hall reflects Qing life in Wuyuan County. Xinyuan Yu Clan Ancestral Hall keeps Wood Carving traditions near Shangrao City.

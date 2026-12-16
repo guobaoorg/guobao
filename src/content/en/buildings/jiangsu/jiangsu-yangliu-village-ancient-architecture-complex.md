@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Yangliu Village Ancient Architecture Complex is located at 31.8604 N, 118.9229 E in Jiangning District, Nanjing City, Jiangsu Province. Yangliu Village Ancient Architecture Complex is associated with Residence in Jiangning District. Yangliu Village Ancient Architecture Complex joined the national list in 2013 near Nanjing City. Yangliu Village Ancient Architecture Complex carries Residence heritage in Jiangning District, Nanjing City.
+Yangliu Village Ancient Architecture Complex is a Qing building in Jiangning District, Nanjing City, Jiangsu Province. Yangliu Village Ancient Architecture Complex is associated with Residence in Jiangning District. Yangliu Village Ancient Architecture Complex joined the national list in 2013 near Nanjing City. Yangliu Village Ancient Architecture Complex carries Residence heritage in Jiangning District, Nanjing City.
 
 ## History
 Records in Nanjing City document Yangliu Village Ancient Architecture Complex and Jiangning District history.

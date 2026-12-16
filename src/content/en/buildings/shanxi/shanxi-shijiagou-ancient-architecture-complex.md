@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shijiagou Ancient Architecture Complex is located at 36.6362 N, 111.4703 E in Fenxi County, Linfen City, Shanxi Province. Shijiagou Ancient Architecture Complex is associated with Mountain Architecture in Fenxi County. Shijiagou Ancient Architecture Complex joined the national list in 2006 near Linfen City. Shijiagou Ancient Architecture Complex remains a building landmark in Fenxi County, Linfen City.
+Shijiagou Ancient Architecture Complex is a Qing building in Fenxi County, Linfen City, Shanxi Province. Shijiagou Ancient Architecture Complex is associated with Mountain Architecture in Fenxi County. Shijiagou Ancient Architecture Complex joined the national list in 2006 near Linfen City. Shijiagou Ancient Architecture Complex remains a building landmark in Fenxi County, Linfen City.
 
 ## History
 Shijiagou Ancient Architecture Complex reflects Qing life in Fenxi County. Local records place Shijiagou Ancient Architecture Complex within Fenxi County history. Shijiagou Ancient Architecture Complex is recorded as Qing building in Fenxi County.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Han Dynasty King's Tomb Cemetery in Lu'an represents Ancient City heritage in Jin'an District, Lu'an City. Han Dynasty King's Tomb Cemetery in Lu'an belongs to the Western Han tomb group of Jin'an District. Han Dynasty King's Tomb Cemetery in Lu'an joined the national list in 2013 near Lu'an City. Han Dynasty King's Tomb Cemetery in Lu'an reflects Western Han building practice in Jin'an District.
+Han Dynasty King's Tomb Cemetery in Lu'an is a Western Han tomb recorded in Lu'an City. Han Dynasty King's Tomb Cemetery in Lu'an belongs to the Western Han tomb group of Jin'an District. Han Dynasty King's Tomb Cemetery in Lu'an joined the national list in 2013 near Lu'an City. Han Dynasty King's Tomb Cemetery in Lu'an reflects Western Han building practice in Jin'an District.
 
 ## History
 Han Dynasty King's Tomb Cemetery in Lu'an reflects Western Han life in Jin'an District. Han Dynasty King's Tomb Cemetery in Lu'an remains a tomb landmark in Jin'an District, Lu'an City.

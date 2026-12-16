@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Jiangxia Tidal Test Power Station is a 1979 landmark in Wenling City, Taizhou City, Zhejiang Province. Jiangxia Tidal Test Power Station is associated with Industrial Heritage in Wenling City. Jiangxia Tidal Test Power Station joined the national list in 2019 near Taizhou City. Jiangxia Tidal Test Power Station carries Industrial Heritage heritage in Wenling City, Taizhou City.
+Jiangxia Tidal Test Power Station represents Industrial Heritage heritage in Wenling City, Taizhou City. Jiangxia Tidal Test Power Station is associated with Industrial Heritage in Wenling City. Jiangxia Tidal Test Power Station joined the national list in 2019 near Taizhou City. Jiangxia Tidal Test Power Station carries Industrial Heritage heritage in Wenling City, Taizhou City.
 
 ## History
 Records in Taizhou City document Jiangxia Tidal Test Power Station and Wenling City history.

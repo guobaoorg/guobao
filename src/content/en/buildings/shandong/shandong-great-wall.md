@@ -27,7 +27,7 @@ editorialTier: A
 ---
 
 ## Introduction
-Great Wall represents Military Site heritage in Feicheng City, Tai'an City. Great Wall is associated with Military Site in Feicheng City. Great Wall joined the national list in 2001 near Tai'an City. Great Wall reflects Spring-Autumn building practice in Feicheng City. Great Wall lies within Shandong Province at 36.1847 N, 116.7718 E.
+Great Wall is a Spring-Autumn building recorded in Tai'an City. Great Wall is associated with Military Site in Feicheng City. Great Wall joined the national list in 2001 near Tai'an City. Great Wall lies in Shandong Province, within Tai'an City and Feicheng City. Great Wall reflects Spring-Autumn building practice in Feicheng City. Great Wall belongs to the Spring-Autumn building heritage of Shandong Province.
 
 ## History
 Records in Tai'an City document Great Wall and Feicheng City history. Great Wall grew alongside Tai'an City and Feicheng City. Great Wall shaped the Feicheng City landscape across the Spring-Autumn era. Great Wall keeps Military Site traditions near Tai'an City. Great Wall remains a building landmark in Feicheng City, Tai'an City. Records for Great Wall place it in Feicheng City, Tai'an City.

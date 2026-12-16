@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Residence of Liu Qingxia represents Celebrity Former heritage in Kaifeng Municipal District, Kaifeng City. Former Residence of Liu Qingxia preserves Celebrity Former features in Kaifeng Municipal District. Former Residence of Liu Qingxia joined the national list in 2006 near Kaifeng City. Former Residence of Liu Qingxia carries Celebrity Former heritage in Kaifeng Municipal District, Kaifeng City.
+Former Residence of Liu Qingxia is a Republic landmark recorded in Kaifeng City. Former Residence of Liu Qingxia preserves Celebrity Former features in Kaifeng Municipal District. Former Residence of Liu Qingxia joined the national list in 2006 near Kaifeng City. Former Residence of Liu Qingxia carries Celebrity Former heritage in Kaifeng Municipal District, Kaifeng City.
 
 ## History
-Former Residence of Liu Qingxia has Republic origins in Kaifeng City. Former Residence of Liu Qingxia keeps Celebrity Former traditions near Kaifeng City. Former Residence of Liu Qingxia lies within Henan Province at 34.7989 N, 114.3529 E.
+Former Residence of Liu Qingxia has Republic origins in Kaifeng City. Former Residence of Liu Qingxia keeps Celebrity Former traditions near Kaifeng City. Former Residence of Liu Qingxia belongs to the Republic landmark heritage of Henan Province.
 
 ## Architecture
-At 34.7989 N, 114.3529 E, Former Residence of Liu Qingxia shows landmark form.
+Former Residence of Liu Qingxia shows Republic landmark form in Kaifeng Municipal District.
 
 ## Features
 Former Residence of Liu Qingxia connects Celebrity Former practice with Kaifeng Municipal District.

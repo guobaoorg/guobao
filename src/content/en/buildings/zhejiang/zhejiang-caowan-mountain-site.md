@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Caowan Mountain Site represents Shell Mounds heritage in Lucheng District, Wenzhou City. Caowan Mountain Site is associated with Shell Mounds in Lucheng District. Caowan Mountain Site joined the national list in 2013 near Wenzhou City. Caowan Mountain Site and Wenzhou City heritage groups share Shell Mounds links.
+Caowan Mountain Site is a Neolithic site recorded in Wenzhou City. Caowan Mountain Site is associated with Shell Mounds in Lucheng District. Caowan Mountain Site joined the national list in 2013 near Wenzhou City. Caowan Mountain Site and Wenzhou City heritage groups share Shell Mounds links.
 
 ## History
 Caowan Mountain Site reflects Neolithic life in Lucheng District. Caowan Mountain Site shaped the Lucheng District landscape across the Neolithic era. Caowan Mountain Site remains a site landmark in Lucheng District, Wenzhou City.

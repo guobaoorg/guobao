@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wangwan Site represents Yangshao Culture heritage in Xigong District, Luoyang City. Wangwan Site preserves Yangshao Culture features in Xigong District. Wangwan Site joined the national list in 2006 near Luoyang City. Wangwan Site remains a site landmark in Xigong District, Luoyang City.
+Wangwan Site is a Neolithic site recorded in Luoyang City. Wangwan Site preserves Yangshao Culture features in Xigong District. Wangwan Site joined the national list in 2006 near Luoyang City. Wangwan Site remains a site landmark in Xigong District, Luoyang City.
 
 ## History
 Wangwan Site in Xigong District spans the Neolithic era. Wangwan Site keeps Yangshao Culture traditions near Luoyang City. Records for Wangwan Site place it in Xigong District, Luoyang City.

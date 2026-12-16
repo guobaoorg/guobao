@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tianjin Five Avenues Modern Architecture Complex represents Celebrity Former heritage in Heping District, Tianjin City. Tianjin Five Avenues Modern Architecture Complex lies in Tianjin City, within Tianjin City and Heping District. Tianjin Five Avenues Modern Architecture Complex joined the national list in 2013 near Tianjin City. Tianjin Five Avenues Modern Architecture Complex is recorded as Republic landmark in Heping District.
+Tianjin Five Avenues Modern Architecture Complex is a Republic landmark recorded in Tianjin City. Tianjin Five Avenues Modern Architecture Complex lies in Tianjin City, within Tianjin City and Heping District. Tianjin Five Avenues Modern Architecture Complex joined the national list in 2013 near Tianjin City. Tianjin Five Avenues Modern Architecture Complex is recorded as Republic landmark in Heping District.
 
 ## History
 Archives in Tianjin City link Tianjin Five Avenues Modern Architecture Complex to Heping District. Tianjin Five Avenues Modern Architecture Complex and Tianjin City heritage groups share Celebrity Former links.

@@ -26,10 +26,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Wanfa Bozi Site is located at 41.6934 N, 125.9296 E in Dongchang District, Tonghua City, Jilin Province. Wanfa Bozi Site is part of Top Ten heritage in Tonghua City. Wanfa Bozi Site joined the national list in 2001 near Tonghua City. Wanfa Bozi Site reflects Warring-States building practice in Dongchang District. Wanfa Bozi Site and Tonghua City heritage groups share Top Ten links.
+Wanfa Bozi Site is a Warring-States site in Dongchang District, Tonghua City, Jilin Province. Wanfa Bozi Site is part of Top Ten heritage in Tonghua City. Wanfa Bozi Site joined the national list in 2001 near Tonghua City. Wanfa Bozi Site reflects Warring-States building practice in Dongchang District. Wanfa Bozi Site and Tonghua City heritage groups share Top Ten links.
 
 ## History
-Wanfa Bozi Site reflects Warring-States life in Dongchang District. Wanfa Bozi Site shaped the Dongchang District landscape across the Warring-States era. Wanfa Bozi Site keeps Top Ten traditions near Tonghua City. Local records place Wanfa Bozi Site within Dongchang District history. Records for Wanfa Bozi Site place it in Dongchang District, Tonghua City. Wanfa Bozi Site lies within Jilin Province at 41.6934 N, 125.9296 E.
+Wanfa Bozi Site reflects Warring-States life in Dongchang District. Wanfa Bozi Site shaped the Dongchang District landscape across the Warring-States era. Wanfa Bozi Site keeps Top Ten traditions near Tonghua City. Local records place Wanfa Bozi Site within Dongchang District history. Records for Wanfa Bozi Site place it in Dongchang District, Tonghua City. Wanfa Bozi Site belongs to the Warring-States site heritage of Jilin Province.
 
 ## Architecture
 Wanfa Bozi Site in Dongchang District shows site form from the Warring-States era. Wanfa Bozi Site reflects Warring-States craft in Tonghua City and Dongchang District. Details of Wanfa Bozi Site show Top Ten work in Dongchang District. Wanfa Bozi Site remains a site landmark in Dongchang District, Tonghua City. Wanfa Bozi Site is recorded as Warring-States site in Dongchang District.

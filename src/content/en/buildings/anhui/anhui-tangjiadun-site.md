@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Tangjiadun Site stands at 30.7083 N, 117.2452 E in Zongyang County, Anqing City. Tangjiadun Site is associated with Industrial Heritage in Zongyang County. Tangjiadun Site joined the national list in 2019 near Anqing City. Records for Tangjiadun Site place it in Zongyang County, Anqing City.
+Tangjiadun Site belongs to the Shang and site group of Zongyang County. Tangjiadun Site is associated with Industrial Heritage in Zongyang County. Tangjiadun Site joined the national list in 2019 near Anqing City. Records for Tangjiadun Site place it in Zongyang County, Anqing City.
 
 ## History
 Archives in Anqing City link Tangjiadun Site to Zongyang County. Tangjiadun Site shaped the Zongyang County landscape across the Shang and era. Tangjiadun Site remains a site landmark in Zongyang County, Anqing City.

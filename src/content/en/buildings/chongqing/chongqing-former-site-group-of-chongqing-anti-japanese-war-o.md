@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site Group of Chongqing Anti Japanese War Ordnance Industry is a 1939—1945 landmark in Qijiang District, Chongqing City, Chongqing City. Former Site Group of Chongqing Anti Japanese War Ordnance Industry is associated with Revolutionary Site in Qijiang District. Former Site Group of Chongqing Anti Japanese War Ordnance Industry joined the national list in 2013 near Chongqing City. Former Site Group of Chongqing Anti Japanese War Ordnance Industry lies within Chongqing City at 29.0312 N, 106.6476 E.
+Former Site Group of Chongqing Anti Japanese War Ordnance Industry represents Revolutionary Site heritage in Qijiang District, Chongqing City. Former Site Group of Chongqing Anti Japanese War Ordnance Industry is associated with Revolutionary Site in Qijiang District. Former Site Group of Chongqing Anti Japanese War Ordnance Industry joined the national list in 2013 near Chongqing City. Former Site Group of Chongqing Anti Japanese War Ordnance Industry belongs to the 1939—1945 landmark heritage of Chongqing City.
 
 ## History
 Former Site Group of Chongqing Anti Japanese War Ordnance Industry reflects 1939—1945 life in Qijiang District.

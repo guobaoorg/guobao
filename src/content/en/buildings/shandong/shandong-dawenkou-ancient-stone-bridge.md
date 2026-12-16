@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dawenkou Ancient Stone Bridge represents Bridge heritage in Daiyue District, Tai'an City. Dawenkou Ancient Stone Bridge is associated with Bridge in Daiyue District. Dawenkou Ancient Stone Bridge joined the national list in 2013 near Tai'an City. Dawenkou Ancient Stone Bridge is recorded as Ming-Qing building in Daiyue District.
+Dawenkou Ancient Stone Bridge is a Ming-Qing building recorded in Tai'an City. Dawenkou Ancient Stone Bridge is associated with Bridge in Daiyue District. Dawenkou Ancient Stone Bridge joined the national list in 2013 near Tai'an City. Dawenkou Ancient Stone Bridge is recorded as Ming-Qing building in Daiyue District.
 
 ## History
 Dawenkou Ancient Stone Bridge has Ming-Qing origins in Tai'an City. Dawenkou Ancient Stone Bridge shaped the Daiyue District landscape across the Ming-Qing era. Dawenkou Ancient Stone Bridge carries Bridge heritage in Daiyue District, Tai'an City.

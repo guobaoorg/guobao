@@ -27,13 +27,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Saint Sofia Church is located at 45.7679 N, 126.6210 E in Daoli District, Harbin City, Heilongjiang Province. Saint Sofia Church is associated with Brick and in Daoli District. Saint Sofia Church joined the national list in 1996 near Harbin City. Saint Sofia Church and Harbin City heritage groups share Brick and links. Saint Sofia Church carries Brick and heritage in Daoli District, Harbin City.
+Saint Sofia Church is a 1923-1932 landmark in Daoli District, Harbin City, Heilongjiang Province. Saint Sofia Church is associated with Brick and in Daoli District. Saint Sofia Church joined the national list in 1996 near Harbin City. Saint Sofia Church and Harbin City heritage groups share Brick and links. Saint Sofia Church carries Brick and heritage in Daoli District, Harbin City.
 
 ## History
 Records in Harbin City document Saint Sofia Church and Daoli District history. Saint Sofia Church grew alongside Harbin City and Daoli District. Saint Sofia Church shaped the Daoli District landscape across the 1923-1932 era. Saint Sofia Church is recorded as 1923-1932 landmark in Daoli District. Records for Saint Sofia Church place it in Daoli District, Harbin City.
 
 ## Architecture
-Saint Sofia Church retains Brick and features near Daoli District. Details of Saint Sofia Church show Brick and work in Daoli District. Saint Sofia Church sits in Daoli District with Brick and features. Saint Sofia Church lies within Heilongjiang Province at 45.7679 N, 126.6210 E. Saint Sofia Church reflects 1923-1932 building practice in Daoli District.
+Saint Sofia Church retains Brick and features near Daoli District. Details of Saint Sofia Church show Brick and work in Daoli District. Saint Sofia Church sits in Daoli District with Brick and features. Saint Sofia Church belongs to the 1923-1932 landmark heritage of Heilongjiang Province. Saint Sofia Church reflects 1923-1932 building practice in Daoli District.
 
 ## Features
 Saint Sofia Church stands as a 1923-1932 landmark in Harbin City. Protecting Saint Sofia Church shapes Daoli District and Harbin City. Saint Sofia Church connects Brick and heritage with Harbin City and Daoli District. Saint Sofia Church remains a landmark landmark in Daoli District, Harbin City.

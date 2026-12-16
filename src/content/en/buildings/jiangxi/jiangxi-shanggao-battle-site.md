@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Shanggao Battle Site stands at 28.2423 N, 114.9429 E in Shanggao County, Yichun City. Shanggao Battle Site is associated with Military Site in Shanggao County. Shanggao Battle Site joined the national list in 2013 near Yichun City. Shanggao Battle Site reflects 1941 building practice in Shanggao County.
+Shanggao Battle Site belongs to the 1941 landmark group of Shanggao County. Shanggao Battle Site is associated with Military Site in Shanggao County. Shanggao Battle Site joined the national list in 2013 near Yichun City. Shanggao Battle Site reflects 1941 building practice in Shanggao County.
 
 ## History
 Shanggao Battle Site reflects 1941 life in Shanggao County. Shanggao Battle Site shaped the Shanggao County landscape across the 1941 era. Shanggao Battle Site remains a landmark landmark in Shanggao County, Yichun City.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Deli Temple Mountain City represents Military Site heritage in Wafangdian City, Dalian City. Deli Temple Mountain City lies in Liaoning Province, within Dalian City and Wafangdian City. Deli Temple Mountain City joined the national list in 2013 near Dalian City. Deli Temple Mountain City remains a site landmark in Wafangdian City, Dalian City.
+Deli Temple Mountain City is a Wei and site recorded in Dalian City. Deli Temple Mountain City lies in Liaoning Province, within Dalian City and Wafangdian City. Deli Temple Mountain City joined the national list in 2013 near Dalian City. Deli Temple Mountain City remains a site landmark in Wafangdian City, Dalian City.
 
 ## History
 Deli Temple Mountain City reflects Wei and life in Wafangdian City. Local records place Deli Temple Mountain City within Wafangdian City history. Deli Temple Mountain City and Dalian City heritage groups share Military Site links.

@@ -28,13 +28,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Dongmiao Bridge is a Song building in Wuxing District, Huzhou City, Zhejiang Province. Dongmiao Bridge lies in Zhejiang Province, within Huzhou City and Wuxing District. Dongmiao Bridge joined the national list in 2013 near Huzhou City. Dongmiao Bridge reflects Song building practice in Wuxing District.
+Dongmiao Bridge represents Ancient Architecture heritage in Wuxing District, Huzhou City. Dongmiao Bridge lies in Zhejiang Province, within Huzhou City and Wuxing District. Dongmiao Bridge joined the national list in 2013 near Huzhou City. Dongmiao Bridge reflects Song building practice in Wuxing District.
 
 ## History
-Dongmiao Bridge reflects Song life in Wuxing District. Dongmiao Bridge grew alongside Huzhou City and Wuxing District. Dongmiao Bridge lies within Zhejiang Province at 30.9000 N, 120.3641 E.
+Dongmiao Bridge reflects Song life in Wuxing District. Dongmiao Bridge grew alongside Huzhou City and Wuxing District. Dongmiao Bridge belongs to the Song building heritage of Zhejiang Province.
 
 ## Architecture
-At 30.9000 N, 120.3641 E, Dongmiao Bridge shows building form. Details of Dongmiao Bridge show Ancient Architecture work in Wuxing District. Dongmiao Bridge is recorded as Song building in Wuxing District.
+Dongmiao Bridge shows Song building form in Wuxing District. Details of Dongmiao Bridge show Ancient Architecture work in Wuxing District. Dongmiao Bridge is recorded as Song building in Wuxing District.
 
 ## Features
 Dongmiao Bridge stands as a Song building in Huzhou City. Dongmiao Bridge brings Ancient Architecture heritage into Huzhou City focus.

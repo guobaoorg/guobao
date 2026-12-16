@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Longyao Tang Zuling represents Imperial Mausoleums heritage in Longyao County, Xingtai City. Longyao Tang Zuling preserves Imperial Mausoleums features in Longyao County. Longyao Tang Zuling joined the national list in 2006 near Xingtai City. Longyao Tang Zuling and Xingtai City heritage groups share Imperial Mausoleums links.
+Longyao Tang Zuling is a Tang tomb recorded in Xingtai City. Longyao Tang Zuling preserves Imperial Mausoleums features in Longyao County. Longyao Tang Zuling joined the national list in 2006 near Xingtai City. Longyao Tang Zuling and Xingtai City heritage groups share Imperial Mausoleums links.
 
 ## History
 Records in Xingtai City document Longyao Tang Zuling and Longyao County history. Longyao Tang Zuling keeps Imperial Mausoleums traditions near Xingtai City. Longyao Tang Zuling remains a tomb landmark in Longyao County, Xingtai City.

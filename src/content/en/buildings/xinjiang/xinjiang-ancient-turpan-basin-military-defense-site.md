@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Ancient Turpan Basin Military Defense Site represents Military Site heritage in Tianshan District, Urumqi City. Ancient Turpan Basin Military Defense Site is associated with Military Site in Tianshan District. Ancient Turpan Basin Military Defense Site joined the national list in 2013 near Urumqi City. Ancient Turpan Basin Military Defense Site remains a site landmark in Tianshan District, Urumqi City.
+Ancient Turpan Basin Military Defense Site is a Tang-Qing site recorded in Urumqi City. Ancient Turpan Basin Military Defense Site is associated with Military Site in Tianshan District. Ancient Turpan Basin Military Defense Site joined the national list in 2013 near Urumqi City. Ancient Turpan Basin Military Defense Site remains a site landmark in Tianshan District, Urumqi City.
 
 ## History
 Records in Urumqi City document Ancient Turpan Basin Military Defense Site and Tianshan District history. Ancient Turpan Basin Military Defense Site carries Military Site heritage in Tianshan District, Urumqi City.

@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Xixiazhuang Zhaozewang Temple represents Dougong Brackets heritage in Licheng County, Changzhi City. Xixiazhuang Zhaozewang Temple is associated with Dougong Brackets in Licheng County. Xixiazhuang Zhaozewang Temple joined the national list in 2019 near Changzhi City. Xixiazhuang Zhaozewang Temple and Changzhi City heritage groups share Dougong Brackets links.
+Xixiazhuang Zhaozewang Temple is a Yuan-Qing building recorded in Changzhi City. Xixiazhuang Zhaozewang Temple is associated with Dougong Brackets in Licheng County. Xixiazhuang Zhaozewang Temple joined the national list in 2019 near Changzhi City. Xixiazhuang Zhaozewang Temple and Changzhi City heritage groups share Dougong Brackets links.
 
 ## History
 Xixiazhuang Zhaozewang Temple in Licheng County spans the Yuan-Qing era. Xixiazhuang Zhaozewang Temple grew alongside Changzhi City and Licheng County. Xixiazhuang Zhaozewang Temple remains a building landmark in Licheng County, Changzhi City.

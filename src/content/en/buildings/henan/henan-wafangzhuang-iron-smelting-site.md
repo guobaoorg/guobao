@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wafangzhuang Iron Smelting Site is located at 33.0073 N, 112.5305 E in Wolong District, Nanyang City, Henan Province. Wafangzhuang Iron Smelting Site lies in Henan Province, within Nanyang City and Wolong District. Wafangzhuang Iron Smelting Site joined the national list in 2006 near Nanyang City. Wafangzhuang Iron Smelting Site reflects Han building practice in Wolong District.
+Wafangzhuang Iron Smelting Site is a Han site in Wolong District, Nanyang City, Henan Province. Wafangzhuang Iron Smelting Site lies in Henan Province, within Nanyang City and Wolong District. Wafangzhuang Iron Smelting Site joined the national list in 2006 near Nanyang City. Wafangzhuang Iron Smelting Site reflects Han building practice in Wolong District.
 
 ## History
 Archives in Nanyang City link Wafangzhuang Iron Smelting Site to Wolong District. Wafangzhuang Iron Smelting Site keeps Kiln Site traditions near Nanyang City.

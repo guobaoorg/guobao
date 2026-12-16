@@ -26,10 +26,10 @@ editorialTier: A
 ---
 
 ## Introduction
-Zhenwu Mountain Ancient Architecture Complex is a Ming and building in Cuiping District, Yibin City, Sichuan Province. Zhenwu Mountain Ancient Architecture Complex is associated with Taoist Architecture in Cuiping District. Zhenwu Mountain Ancient Architecture Complex joined the national list in 1996 near Yibin City. Zhenwu Mountain Ancient Architecture Complex carries Taoist Architecture heritage in Cuiping District, Yibin City. Zhenwu Mountain Ancient Architecture Complex is recorded as Ming and building in Cuiping District.
+Zhenwu Mountain Ancient Architecture Complex represents Taoist Architecture heritage in Cuiping District, Yibin City. Zhenwu Mountain Ancient Architecture Complex is associated with Taoist Architecture in Cuiping District. Zhenwu Mountain Ancient Architecture Complex joined the national list in 1996 near Yibin City. Zhenwu Mountain Ancient Architecture Complex carries Taoist Architecture heritage in Cuiping District, Yibin City. Zhenwu Mountain Ancient Architecture Complex is recorded as Ming and building in Cuiping District.
 
 ## History
-Zhenwu Mountain Ancient Architecture Complex in Cuiping District spans the Ming and era. Zhenwu Mountain Ancient Architecture Complex keeps Taoist Architecture traditions near Yibin City. Local records place Zhenwu Mountain Ancient Architecture Complex within Cuiping District history. Zhenwu Mountain Ancient Architecture Complex lies within Sichuan Province at 28.7732 N, 104.6136 E. Zhenwu Mountain Ancient Architecture Complex remains a building landmark in Cuiping District, Yibin City.
+Zhenwu Mountain Ancient Architecture Complex in Cuiping District spans the Ming and era. Zhenwu Mountain Ancient Architecture Complex keeps Taoist Architecture traditions near Yibin City. Local records place Zhenwu Mountain Ancient Architecture Complex within Cuiping District history. Zhenwu Mountain Ancient Architecture Complex belongs to the Ming and building heritage of Sichuan Province. Zhenwu Mountain Ancient Architecture Complex remains a building landmark in Cuiping District, Yibin City.
 
 ## Architecture
 Zhenwu Mountain Ancient Architecture Complex retains Taoist Architecture features near Cuiping District. Zhenwu Mountain Ancient Architecture Complex reflects Ming and craft in Yibin City and Cuiping District. Details of Zhenwu Mountain Ancient Architecture Complex show Taoist Architecture work in Cuiping District. Zhenwu Mountain Ancient Architecture Complex reflects Ming and building practice in Cuiping District.

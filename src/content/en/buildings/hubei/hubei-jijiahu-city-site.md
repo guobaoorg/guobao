@@ -26,13 +26,13 @@ editorialTier: A
 ---
 
 ## Introduction
-Jijiahu City Site is a Eastern Zhou site in Xiling District, Yichang City, Hubei Province. Jijiahu City Site is associated with Chu Culture in Xiling District. Jijiahu City Site joined the national list in 2001 near Yichang City. Jijiahu City Site and Yichang City heritage groups share Chu Culture links. Jijiahu City Site lies within Hubei Province at 30.7295 N, 111.2987 E.
+Jijiahu City Site represents Chu Culture heritage in Xiling District, Yichang City. Jijiahu City Site is associated with Chu Culture in Xiling District. Jijiahu City Site joined the national list in 2001 near Yichang City. Jijiahu City Site and Yichang City heritage groups share Chu Culture links. Jijiahu City Site belongs to the Eastern Zhou site heritage of Hubei Province.
 
 ## History
 Jijiahu City Site has Eastern Zhou origins in Yichang City. Local records place Jijiahu City Site within Xiling District history. Jijiahu City Site grew alongside Yichang City and Xiling District. Jijiahu City Site shaped the Xiling District landscape across the Eastern Zhou era. Jijiahu City Site carries Chu Culture heritage in Xiling District, Yichang City. Records for Jijiahu City Site place it in Xiling District, Yichang City.
 
 ## Architecture
-At 30.7295 N, 111.2987 E, Jijiahu City Site shows site form. Jijiahu City Site reflects Eastern Zhou craft in Yichang City and Xiling District. Details of Jijiahu City Site show Chu Culture work in Xiling District. Jijiahu City Site remains a site landmark in Xiling District, Yichang City. Jijiahu City Site reflects Eastern Zhou building practice in Xiling District.
+Jijiahu City Site shows Eastern Zhou site form in Xiling District. Jijiahu City Site reflects Eastern Zhou craft in Yichang City and Xiling District. Details of Jijiahu City Site show Chu Culture work in Xiling District. Jijiahu City Site remains a site landmark in Xiling District, Yichang City. Jijiahu City Site reflects Eastern Zhou building practice in Xiling District.
 
 ## Features
 Jijiahu City Site stands as a Eastern Zhou site in Yichang City. Protecting Jijiahu City Site shapes Xiling District and Yichang City. Jijiahu City Site connects Chu Culture heritage with Yichang City and Xiling District. Jijiahu City Site is recorded as Eastern Zhou site in Xiling District.

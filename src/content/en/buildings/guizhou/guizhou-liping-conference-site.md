@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Liping Conference Site is located at 26.2346 N, 109.1349 E in Liping County, Qiandongnan Miao and Dong Autonomous Prefecture, Guizhou Province. Liping Conference Site is part of Red Tourism heritage in Qiandongnan Miao and Dong Autonomous Prefecture. Liping Conference Site joined the national list in 2006 near Qiandongnan Miao and Dong Autonomous Prefecture. Liping Conference Site remains a landmark landmark in Liping County, Qiandongnan Miao and Dong Autonomous Prefecture.
+Liping Conference Site is a 1934 landmark in Liping County, Qiandongnan Miao and Dong Autonomous Prefecture, Guizhou Province. Liping Conference Site is part of Red Tourism heritage in Qiandongnan Miao and Dong Autonomous Prefecture. Liping Conference Site joined the national list in 2006 near Qiandongnan Miao and Dong Autonomous Prefecture. Liping Conference Site remains a landmark landmark in Liping County, Qiandongnan Miao and Dong Autonomous Prefecture.
 
 ## History
 Archives in Qiandongnan Miao and Dong Autonomous Prefecture link Liping Conference Site to Liping County.

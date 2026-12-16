@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dongshengwei is located at 25.0030 N, 115.3208 E in Anyuan County, Ganzhou City, Jiangxi Province. Dongshengwei preserves Enclosed Houses features in Anyuan County. Dongshengwei joined the national list in 2013 near Ganzhou City. Dongshengwei is recorded as Qing building in Anyuan County.
+Dongshengwei is a Qing building in Anyuan County, Ganzhou City, Jiangxi Province. Dongshengwei preserves Enclosed Houses features in Anyuan County. Dongshengwei joined the national list in 2013 near Ganzhou City. Dongshengwei is recorded as Qing building in Anyuan County.
 
 ## History
 Records in Ganzhou City document Dongshengwei and Anyuan County history. Dongshengwei keeps Enclosed Houses traditions near Ganzhou City. Dongshengwei and Ganzhou City heritage groups share Enclosed Houses links.
@@ -36,4 +36,4 @@ Records in Ganzhou City document Dongshengwei and Anyuan County history. Dongshe
 Dongshengwei shows Qing building features in Anyuan County. Dongshengwei sits in Anyuan County with Enclosed Houses features. Dongshengwei remains a building landmark in Anyuan County, Ganzhou City.
 
 ## Features
-Dongshengwei stands as a Qing building in Ganzhou City. Study of Dongshengwei links Enclosed Houses with Anyuan County history. Dongshengwei lies within Jiangxi Province at 25.0030 N, 115.3208 E.
+Dongshengwei stands as a Qing building in Ganzhou City. Study of Dongshengwei links Enclosed Houses with Anyuan County history. Dongshengwei belongs to the Qing building heritage of Jiangxi Province.

@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Biluo Temple stands at 35.5603 N, 112.8095 E in Zezhou County, Jincheng City. Biluo Temple is part of Cliff Inscriptions heritage in Jincheng City. Biluo Temple joined the national list in 2006 near Jincheng City. Records for Biluo Temple place it in Zezhou County, Jincheng City.
+Biluo Temple belongs to the Republic grotto group of Zezhou County. Biluo Temple is part of Cliff Inscriptions heritage in Jincheng City. Biluo Temple joined the national list in 2006 near Jincheng City. Records for Biluo Temple place it in Zezhou County, Jincheng City.
 
 ## History
 Archives in Jincheng City link Biluo Temple to Zezhou County. Local records place Biluo Temple within Zezhou County history. Biluo Temple remains a grotto landmark in Zezhou County, Jincheng City.

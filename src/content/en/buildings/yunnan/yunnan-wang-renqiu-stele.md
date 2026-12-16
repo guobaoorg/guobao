@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Wang Renqiu Stele stands at 24.7518 N, 102.4083 E in Anning City, Kunming City. Wang Renqiu Stele lies in Yunnan Province, within Kunming City and Anning City. Wang Renqiu Stele joined the national list in 2006 near Kunming City. Wang Renqiu Stele and Kunming City heritage groups share Calligraphy links.
+Wang Renqiu Stele belongs to the Tang grotto group of Anning City. Wang Renqiu Stele lies in Yunnan Province, within Kunming City and Anning City. Wang Renqiu Stele joined the national list in 2006 near Kunming City. Wang Renqiu Stele and Kunming City heritage groups share Calligraphy links.
 
 ## History
 Archives in Kunming City link Wang Renqiu Stele to Anning City. Wang Renqiu Stele keeps Calligraphy traditions near Kunming City. Wang Renqiu Stele is recorded as Tang grotto in Anning City.

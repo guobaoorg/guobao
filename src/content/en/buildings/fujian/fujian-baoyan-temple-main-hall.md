@@ -27,7 +27,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Baoyan Temple Main Hall is a Ming building in Shaowu City, Nanping City, Fujian Province. Baoyan Temple Main Hall belongs to the Ming building group of Shaowu City. Baoyan Temple Main Hall joined the national list in 2006 near Nanping City. Baoyan Temple Main Hall lies within Fujian Province at 27.2321 N, 117.4689 E.
+Baoyan Temple Main Hall represents Wooden Structure heritage in Shaowu City, Nanping City. Baoyan Temple Main Hall belongs to the Ming building group of Shaowu City. Baoyan Temple Main Hall joined the national list in 2006 near Nanping City. Baoyan Temple Main Hall belongs to the Ming building heritage of Fujian Province.
 
 ## History
 Baoyan Temple Main Hall has Ming origins in Nanping City. Local records place Baoyan Temple Main Hall within Shaowu City history. Baoyan Temple Main Hall reflects Ming building practice in Shaowu City.

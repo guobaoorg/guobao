@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Former Site of the 359th Brigade of the Eighth Route Army in Jinpenwan is located at 36.3714 N, 109.7481 E in Baota District, Yan'an City, Shaanxi Province. Former Site of the 359th Brigade of the Eighth Route Army in Jinpenwan preserves Revolutionary Site features in Baota District. Former Site of the 359th Brigade of the Eighth Route Army in Jinpenwan joined the national list in 2019 near Yan'an City.
+Former Site of the 359th Brigade of the Eighth Route Army in Jinpenwan is a 1941—1944 landmark in Baota District, Yan'an City, Shaanxi Province. Former Site of the 359th Brigade of the Eighth Route Army in Jinpenwan preserves Revolutionary Site features in Baota District. Former Site of the 359th Brigade of the Eighth Route Army in Jinpenwan joined the national list in 2019 near Yan'an City.
 
 ## History
 Former Site of the 359th Brigade of the Eighth Route Army in Jinpenwan has 1941—1944 origins in Yan'an City.
 
 ## Architecture
-At 36.3714 N, 109.7481 E, Former Site of the 359th Brigade of the Eighth Route Army in Jinpenwan shows landmark form.
+Former Site of the 359th Brigade of the Eighth Route Army in Jinpenwan shows 1941—1944 landmark form in Baota District.
 
 ## Features
 Former Site of the 359th Brigade of the Eighth Route Army in Jinpenwan links Baota District with Yan'an City history.

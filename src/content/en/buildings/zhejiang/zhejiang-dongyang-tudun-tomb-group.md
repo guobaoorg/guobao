@@ -26,7 +26,7 @@ editorialTier: B
 ---
 
 ## Introduction
-Dongyang Tudun Tomb Group represents Ceramics heritage in Lin'an City, Hangzhou City. Dongyang Tudun Tomb Group belongs to the Zhou tomb group of Lin'an City. Dongyang Tudun Tomb Group joined the national list in 2006 near Hangzhou City. Records for Dongyang Tudun Tomb Group place it in Lin'an City, Hangzhou City.
+Dongyang Tudun Tomb Group is a Zhou tomb recorded in Hangzhou City. Dongyang Tudun Tomb Group belongs to the Zhou tomb group of Lin'an City. Dongyang Tudun Tomb Group joined the national list in 2006 near Hangzhou City. Records for Dongyang Tudun Tomb Group place it in Lin'an City, Hangzhou City.
 
 ## History
 Records in Hangzhou City document Dongyang Tudun Tomb Group and Lin'an City history. Dongyang Tudun Tomb Group is recorded as Zhou tomb in Lin'an City.

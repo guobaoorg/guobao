@@ -27,13 +27,13 @@ editorialTier: B
 ---
 
 ## Introduction
-Wang's Small Garden represents Residence heritage in Guangling District, Yangzhou City. Wang's Small Garden belongs to the Republic building group of Guangling District. Wang's Small Garden joined the national list in 2013 near Yangzhou City. Wang's Small Garden is recorded as Republic building in Guangling District.
+Wang's Small Garden is a Republic building recorded in Yangzhou City. Wang's Small Garden belongs to the Republic building group of Guangling District. Wang's Small Garden joined the national list in 2013 near Yangzhou City. Wang's Small Garden is recorded as Republic building in Guangling District.
 
 ## History
 Records in Yangzhou City document Wang's Small Garden and Guangling District history. Local records place Wang's Small Garden within Guangling District history. Wang's Small Garden reflects Republic building practice in Guangling District.
 
 ## Architecture
-At 32.3977 N, 119.4415 E, Wang's Small Garden shows building form. Wang's Small Garden sits in Guangling District with Residence features.
+Wang's Small Garden shows Republic building form in Guangling District. Wang's Small Garden sits in Guangling District with Residence features.
 
 ## Features
 Wang's Small Garden adds a Republic building case to Yangzhou City. Study of Wang's Small Garden links Residence with Guangling District history.
