@@ -132,7 +132,7 @@
       "province": "tianjin",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "vermilion-lacquered-wooden-bowl",
@@ -144,7 +144,7 @@
       "province": "zhejiang",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "pottery-stove",
@@ -156,7 +156,7 @@
       "province": "zhejiang",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "king-of-cong-jade",
@@ -168,7 +168,7 @@
       "province": "zhejiang",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "warring-states-crystal-cup",
@@ -180,7 +180,7 @@
       "province": "zhejiang",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "bronze-jin-table",

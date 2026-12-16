@@ -8,21 +8,21 @@ province: zhejiang
 provinceName: "浙江省"
 batch: 1
 protection: "Grade I"
-excavation: ""
+excavation: "Unearthed in 1990 at Shitang, Banshan, Hangzhou, Zhejiang"
 tags: ["Jade", "Warring States", "Forbidden from Export"]
 confidence: "high"
-contentStatus: draft
-sources: ["国家文物局禁止出国(境)展览文物名录", "杭州市博物馆官网藏品信息", "学术图录交叉验证"]
+contentStatus: published
+sources: ["National Cultural Heritage Administration, 'First Batch of Cultural Relics Prohibited from Overseas Exhibition' (2002)", "Hangzhou Museum, 'Warring States Crystal Cup' collection page", "Hangzhou Institute of Cultural Relics and Archaeology, excavation materials from the Banshan Shitang Warring States tomb"]
 ---
 
 ## Introduction
-Warring States Crystal Cup is a Warring States jade and one of the 195 relics forbidden from export (Batch 1), currently housed in 杭州市博物馆. As a representative jade of the Warring States, it holds exceptional historical, artistic, and scientific value as a tangible testament to Chinese civilization.
+The Warring States Crystal Cup is a late Warring States drinking vessel carved from natural rock crystal, unearthed in 1990 from a tomb at Shitang in Banshan, Hangzhou, Zhejiang, and now in the Hangzhou Museum. It is 15.4 centimetres high, 7.9 centimetres across the mouth and 5.4 centimetres across the base. With a straight mouth, flat lip, rounded belly and slightly splayed ring foot, and with no surface ornament, it closely resembles a modern glass tumbler. Hollowed and polished from a single block of high-purity crystal, it is among the largest early Chinese crystal objects known. In 2002 it entered the first list of relics barred from overseas exhibition.
 
 ## History
-Warring States Crystal Cup dates to the Warring States. The Warring States was a period of remarkable achievement in craftsmanship and aesthetics. Surviving intact for over a millennium, it attests to the continuity of Chinese civilization.
+In 1990 the Hangzhou Institute of Cultural Relics and Archaeology excavated a Warring States tomb at Shitang in Banshan. The grave yielded the crystal cup along with jades and primitive celadon wares. The cup lay near the coffin platform, its walls thin and transparent, and archaeologists at first took it for a modern glass tumbler before analysis confirmed natural crystal. Crystal has a Mohs hardness of about 7, harder and more brittle than jade; without high-speed metal rotary tools the craftsmen of the pre-Qin period had to use abrasive sand and simple implements through stages of roughing out, hollowing, grinding and polishing, consuming enormous time and effort. The tomb lies in the old territory of Yue, and although the occupant cannot be identified, the presence of such a fine crystal vessel points to high family status. In 2002 the cup was listed among the first batch of relics prohibited from exhibition abroad.
 
 ## Body
-As a Warring States jade, Warring States Crystal Cup embodies the pinnacle of jade craftsmanship of its time. Its refined technique, distinctive form, and elegant decoration embody the superb skill and aesthetic pursuit of ancient artisans.
+The cup is made of clear natural rock crystal with a slight tea tint and a few natural cloudy inclusions. Its mouth is straight and flat with a rounded lip; the thin walls swell gently into a rounded belly that ends in a low ring foot flaring slightly outward. It carries neither pattern nor inscription, relying entirely on the transparent material and even contour. Hollowing was the greatest challenge: working through the narrow mouth, the craftsman had to grind away the interior bit by bit while keeping the wall thickness uniform to prevent cracking from uneven stress. Both inside and outside were finely polished, and although hairline cracks and staining appeared during burial, the vessel survives essentially complete. Its resemblance to a modern tumbler never fails to surprise visitors.
 
 ## Value
-Warring States Crystal Cup is among the relics forbidden from export, representing irreplaceable historical, artistic, and scientific value. As a precious relic, it is vital material evidence for studying Warring States history, culture, and technology. The list of 195 relics forbidden from export represents China's highest level of cultural relic protection — Warring States Crystal Cup truly deserves the title of "national treasure among national treasures."
+The cup is extremely rare among pre-Qin finds: crystal is hard and brittle and far harder to work than ordinary jade, yet a vessel over fifteen centimetres high with thin, transparent walls was produced, showing mature grinding skill and ample labour. Its plain form, free of the complex ornament of ritual vessels, reflects the Warring States shift from ceremonial display toward objects of daily use and offers distinctive material for the study of craft, material life and burial custom in the Jiangnan region. Fragile and impossible to replicate, it is a treasure of the Hangzhou Museum and a permanently protected national relic.

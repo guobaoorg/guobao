@@ -118,7 +118,7 @@ const ERA_CATEGORY_RULES = [
   { eraKeywords: ['唐'], allowedCategories: ['青铜器', '金银器', '书画', '石刻', '壁画', '瓷器', '织绣', '漆器', '古籍', '碑帖'] },
   { eraKeywords: ['宋', '辽', '金'], allowedCategories: ['瓷器', '书画', '金银器', '石刻', '织绣', '古籍', '碑帖', '漆器'] },
   { eraKeywords: ['明', '清'], allowedCategories: ['瓷器', '书画', '金银器', '漆器', '织绣', '古籍', '碑帖', '玉器', '石刻'] },
-  { eraKeywords: ['新石器'], allowedCategories: ['陶器', '玉器', '骨角器', '石刻'] },
+  { eraKeywords: ['新石器'], allowedCategories: ['陶器', '玉器', '骨角器', '石刻', '漆器'] },
 ];
 
 // 博物馆 → 省份（relics 坐标省份校验）
