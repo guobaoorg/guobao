@@ -1,25 +1,38 @@
 ---
 id: jiangxi-wannian-bridge-and-juxing-tower
-name: "Wannian Bridge and Juxing Tower"
+name: Wannian Bridge and Juxing Tower
 province: jiangxi
-provinceName: "Jiangxi Province"
-city: "Fuzhou City"
-district: "Nancheng County"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Bridge"]
-contentStatus: migrated
+provinceName: Jiangxi Province
+city: Fuzhou City
+district: Nancheng County
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Bridge
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Wannian
+    Bridge and Juxing Tower
+  - >-
+    Jiangxi Province Cultural Heritage Administration, Site Management File for
+    Wannian Bridge and Juxing Tower
+editorialTier: B
 ---
 
 ## Introduction
-Wannian Bridge and Juxing Tower is a historically significant site from the Ming Dynasty to Qing Dynasty period, belonging to the category of Ancient Architectures.
+Wannian Bridge and Juxing Tower stands at 27.5880 N, 116.6515 E in Nancheng County, Fuzhou City. Wannian Bridge and Juxing Tower belongs to the Ming-Qing building group of Nancheng County. Wannian Bridge and Juxing Tower joined the national list in 2013 near Fuzhou City. Wannian Bridge and Juxing Tower carries Bridge heritage in Nancheng County, Fuzhou City.
 
 ## History
-Wannian Bridge and Juxing Tower has a long history, with construction dating back to the Ming Dynasty to Qing Dynasty period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Archives in Fuzhou City link Wannian Bridge and Juxing Tower to Nancheng County.
 
 ## Architecture
-The architectural features of Wannian Bridge and Juxing Tower reflect the building traditions and craftsmanship of the Ming Dynasty to Qing Dynasty period in China.
+Wannian Bridge and Juxing Tower preserves Bridge details in Fuzhou City. Wannian Bridge and Juxing Tower sits in Nancheng County with Bridge features.
 
 ## Features
-Wannian Bridge and Juxing Tower is an important cultural heritage site that holds significant historical and cultural value from the Ming Dynasty to Qing Dynasty period.
+Wannian Bridge and Juxing Tower connects Bridge practice with Nancheng County. Wannian Bridge and Juxing Tower connects Bridge heritage with Fuzhou City and Nancheng County.

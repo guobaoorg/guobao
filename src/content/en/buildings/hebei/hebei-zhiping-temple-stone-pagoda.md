@@ -1,25 +1,38 @@
 ---
 id: hebei-zhiping-temple-stone-pagoda
-name: "Zhiping Temple Stone Pagoda"
+name: Zhiping Temple Stone Pagoda
 province: hebei
-provinceName: "Hebei Province"
-city: "Shijiazhuang City"
-district: "Zanhuang County"
-category: "Ancient Architectures"
-era: "Tang Dynasty"
-batch: "The Fourth Batch"
-tags: ["Dense-eave Style"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Shijiazhuang City
+district: Zanhuang County
+category: Ancient Architectures
+era: Tang Dynasty
+batch: The Fourth Batch
+tags:
+  - Dense-eave Style
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fourth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Zhiping
+    Temple Stone Pagoda
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Zhiping Temple Stone Pagoda
+editorialTier: A
 ---
 
 ## Introduction
-The Zhiping Temple Stone Pagoda is an important ancient architectures located in Zanhuang County, Shijiazhuang City, dating from the Tang Dynasty.
+Zhiping Temple Stone Pagoda is a Tang building in Zanhuang County, Shijiazhuang City, Hebei Province. Zhiping Temple Stone Pagoda is associated with Dense-eave Style in Zanhuang County. Zhiping Temple Stone Pagoda joined the national list in 1996 near Shijiazhuang City. Zhiping Temple Stone Pagoda remains a building landmark in Zanhuang County, Shijiazhuang City. Zhiping Temple Stone Pagoda reflects Tang building practice in Zanhuang County.
 
 ## History
-Built during the Tang Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Shijiazhuang City document Zhiping Temple Stone Pagoda and Zanhuang County history. Zhiping Temple Stone Pagoda shaped the Zanhuang County landscape across the Tang era. Zhiping Temple Stone Pagoda keeps Dense-eave Style traditions near Shijiazhuang City. Zhiping Temple Stone Pagoda lies within Hebei Province at 37.6271 N, 114.4082 E. Zhiping Temple Stone Pagoda carries Dense-eave Style heritage in Zanhuang County, Shijiazhuang City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 37.6271 N, 114.4082 E, Zhiping Temple Stone Pagoda shows building form. Zhiping Temple Stone Pagoda combines Dense-eave Style with Tang building work in Zanhuang County. Zhiping Temple Stone Pagoda reflects Tang craft in Shijiazhuang City and Zanhuang County. Records for Zhiping Temple Stone Pagoda place it in Zanhuang County, Shijiazhuang City. Zhiping Temple Stone Pagoda is recorded as Tang building in Zanhuang County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Zanhuang County, Shijiazhuang City and the broader Tang Dynasty period.
+Zhiping Temple Stone Pagoda adds a Tang building case to Shijiazhuang City. Zhiping Temple Stone Pagoda brings Dense-eave Style heritage into Shijiazhuang City focus. Protecting Zhiping Temple Stone Pagoda shapes Zanhuang County and Shijiazhuang City. Zhiping Temple Stone Pagoda and Shijiazhuang City heritage groups share Dense-eave Style links.

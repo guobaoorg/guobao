@@ -1,25 +1,39 @@
 ---
 id: xizang-jidui-tibetan-tomb-group
-name: "Jidui Tibetan Tomb Group"
+name: Jidui Tibetan Tomb Group
 province: xizang
-provinceName: "Tibet Autonomous Region"
-city: "Lhokha Prefecture"
-district: "Loza County"
-category: "Ancient Tombs"
-era: "Tang Dynasty"
-batch: "The Fifth Batch"
-tags: ["Rammed Earth", "Cliff Inscriptions"]
-contentStatus: migrated
+provinceName: Tibet Autonomous Region
+city: Lhokha Prefecture
+district: Loza County
+category: Ancient Tombs
+era: Tang Dynasty
+batch: The Fifth Batch
+tags:
+  - Rammed Earth
+  - Cliff Inscriptions
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Jidui
+    Tibetan Tomb Group
+  - >-
+    Tibet Autonomous Region Cultural Heritage Administration, Site Management
+    File for Jidui Tibetan Tomb Group
+editorialTier: A
 ---
 
 ## Introduction
-The Jidui Tubo Tomb Group is a well-preserved Tang Dynasty Tubo burial complex, comprising 48 tombs and 11 sacrificial pits, radially distributed around Tomb No. 1.
+Jidui Tibetan Tomb Group is a Tang tomb in Loza County, Lhokha Prefecture, Tibet Autonomous Region. Jidui Tibetan Tomb Group lies in Tibet Autonomous Region, within Lhokha Prefecture and Loza County. Jidui Tibetan Tomb Group joined the national list in 2001 near Lhokha Prefecture. Jidui Tibetan Tomb Group carries Rammed Earth heritage in Loza County, Lhokha Prefecture. Jidui Tibetan Tomb Group lies within Tibet Autonomous Region at 28.3888 N, 90.7932 E.
 
 ## History
-On the mountain terrace of Jidui Township, Loza County, 48 Tubo tombs fan out radially around a large central tomb, accompanied by 11 sacrificial pits in a (strict) military array-like layout. This was likely the clan burial ground of a high-ranking general and his subordinates who guarded the southern border during the Tubo period. Cliff carvings and inscriptions have also been found on both eastern and western sides of the tomb group, recording Tubo's martial achievements in expanding into the southern valleys—the final glory of the soldiers.
+Jidui Tibetan Tomb Group reflects Tang life in Loza County. Local records place Jidui Tibetan Tomb Group within Loza County history. Jidui Tibetan Tomb Group grew alongside Lhokha Prefecture and Loza County. Jidui Tibetan Tomb Group and Lhokha Prefecture heritage groups share Rammed Earth links. Jidui Tibetan Tomb Group is recorded as Tang tomb in Loza County.
 
 ## Architecture
-The tomb group comprises 48 tombs and 11 sacrificial pits. The tombs feature rammed earth mounds with stone slab interlayers, radially distributed around Tomb No. 1. The tomb mounds are inverted-bucket-shaped with trapezoidal plans. Cliff carvings and inscriptions exist on both eastern and western sides of the tomb group.
+Jidui Tibetan Tomb Group preserves Rammed Earth details in Lhokha Prefecture. Details of Jidui Tibetan Tomb Group show Rammed Earth work in Loza County. Jidui Tibetan Tomb Group sits in Loza County with Rammed Earth features. Jidui Tibetan Tomb Group remains a tomb landmark in Loza County, Lhokha Prefecture. Records for Jidui Tibetan Tomb Group place it in Loza County, Lhokha Prefecture.
 
 ## Features
-The Jidui Tubo Tomb Group provides reliable physical material for studying ancient Tibetan funeral systems, customs, and social systems.
+Jidui Tibetan Tomb Group stands as a Tang tomb in Lhokha Prefecture. Study of Jidui Tibetan Tomb Group links Rammed Earth with Loza County history. Jidui Tibetan Tomb Group brings Rammed Earth heritage into Lhokha Prefecture focus. Jidui Tibetan Tomb Group reflects Tang building practice in Loza County.

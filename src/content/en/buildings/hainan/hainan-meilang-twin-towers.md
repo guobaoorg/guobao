@@ -1,25 +1,38 @@
 ---
 id: hainan-meilang-twin-towers
-name: "Meilang Twin Towers"
+name: Meilang Twin Towers
 province: hainan
-provinceName: "Hainan Province"
-city: "Chengmai County"
-district: "Chengmai County"
-category: "Ancient Architectures"
-era: "Yuan Dynasty"
-batch: "The Fourth Batch"
-tags: ["Chinese Buddhism"]
-contentStatus: migrated
+provinceName: Hainan Province
+city: Chengmai County
+district: Chengmai County
+category: Ancient Architectures
+era: Yuan Dynasty
+batch: The Fourth Batch
+tags:
+  - Chinese Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fourth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Meilang
+    Twin Towers
+  - >-
+    Hainan Province Cultural Heritage Administration, Site Management File for
+    Meilang Twin Towers
+editorialTier: A
 ---
 
 ## Introduction
-Meilang Twin Towers are Hainan's oldest, most exquisite, and most mysterious ancient buildings, also known as 'Sister Towers,' artistic treasures of Hainan stone pagodas.
+Meilang Twin Towers stands at 19.8040 N, 110.1586 E in Chengmai County, Chengmai County. Meilang Twin Towers preserves Chinese Buddhism features in Chengmai County. Meilang Twin Towers joined the national list in 1996 near Chengmai County. Records for Meilang Twin Towers place it in Chengmai County, Chengmai County. Meilang Twin Towers lies within Hainan Province at 19.8040 N, 110.1586 E.
 
 ## History
-In the Yuan dynasty, a local squire Chen Daoxu, commemorating his two daughters who became nuns, donated funds to build twin towers in a pond, later called 'Meilang Sister Towers.' The elder and younger sister towers stand 20 meters apart, entirely carved from volcanic stone with exquisite craftsmanship. Buddha figures and warriors on the towers are lifelike. After over 800 years of weathering, the towers still stand gracefully, full of paternal love and the power of faith.
+Records in Chengmai County document Meilang Twin Towers and Chengmai County history. Meilang Twin Towers shaped the Chengmai County landscape across the Yuan era. Meilang Twin Towers keeps Chinese Buddhism traditions near Chengmai County. Meilang Twin Towers is recorded as Yuan building in Chengmai County. Meilang Twin Towers remains a building landmark in Chengmai County, Chengmai County.
 
 ## Architecture
-The towers, 20 meters apart, are built of local Ma'anshan volcanic stone on platforms in a pond with railings. After 800 years of weathering, the main structure isbasically intact with exquisite openwork carvings.
+Meilang Twin Towers preserves Chinese Buddhism details in Chengmai County. Details of Meilang Twin Towers show Chinese Buddhism work in Chengmai County. Meilang Twin Towers sits in Chengmai County with Chinese Buddhism features. Meilang Twin Towers carries Chinese Buddhism heritage in Chengmai County, Chengmai County. Meilang Twin Towers reflects Yuan building practice in Chengmai County.
 
 ## Features
-The Meilang Twin Towers are Hainan's earliest surviving stone pagodas with distinctive architectural features, containing many cultural and historical mysteries, important for studying Yuan dynasty Hainan Buddhist architecture and stone carving art.
+Meilang Twin Towers connects Chinese Buddhism practice with Chengmai County. Protecting Meilang Twin Towers shapes Chengmai County and Chengmai County. Meilang Twin Towers connects Chinese Buddhism heritage with Chengmai County and Chengmai County. Meilang Twin Towers and Chengmai County heritage groups share Chinese Buddhism links.

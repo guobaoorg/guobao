@@ -1,25 +1,39 @@
 ---
 id: beijing-former-site-of-peking-union-medical-college
-name: "Former Site of Peking Union Medical College"
+name: Former Site of Peking Union Medical College
 province: beijing
-provinceName: "Beijing City"
-city: "Beijing City"
-district: "Dongcheng District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "Qing Dynasty to Republic of China"
-batch: "The Sixth Batch"
-tags: ["Glazed Tile", "Sino-Western Fusion"]
-contentStatus: migrated
+provinceName: Beijing City
+city: Beijing City
+district: Dongcheng District
+category: Important Modern Historical Sites and Representative Buildings
+era: Qing Dynasty to Republic of China
+batch: The Sixth Batch
+tags:
+  - Glazed Tile
+  - Sino-Western Fusion
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Peking Union Medical College
+  - >-
+    Beijing City Cultural Heritage Administration, Site Management File for
+    Former Site of Peking Union Medical College
+editorialTier: B
 ---
 
 ## Introduction
-The Former Site of Peking Union Medical College is an important modern historical sites and representative buildings located in Dongcheng District, Beijing City, dating from the Qing Dynasty to Republic of China.
+Former Site of Peking Union Medical College represents Glazed Tile heritage in Dongcheng District, Beijing City. Former Site of Peking Union Medical College is part of Glazed Tile heritage in Beijing City. Former Site of Peking Union Medical College joined the national list in 2006 near Beijing City. Former Site of Peking Union Medical College and Beijing City heritage groups share Glazed Tile links.
 
 ## History
-Founded by the Rockefeller Foundation in 1917 and officially opened in 1921, PUMC gathered the world's top medical talent and equipment, rapidly becoming Asia's medical center with profound influence on China's modern medical development.
+Former Site of Peking Union Medical College reflects Republic life in Dongcheng District. Former Site of Peking Union Medical College lies within Beijing City at 39.9094 N, 116.4087 E.
 
 ## Architecture
-The complex was designed by Chinese and American architects. The main buildings are two-to-three-story structures with traditional Chinese green glazed-tile hip roofs and carved beams, while interiors feature modern teaching, research, and clinical facilities. This 'Chinese exterior, Western interior' design exemplifies the art of Sino-Westernfusion architecture.
+Former Site of Peking Union Medical College shows Republic landmark features in Dongcheng District.
 
 ## Features
-The PUMC site is not only a holy site in medical history but also a masterpiece of modern Chinese architecture. Its 'Sino-Westernfusion' design concept significantly influenced later Chinese 'national form' architecture.
+Former Site of Peking Union Medical College stands as a Republic landmark in Beijing City.

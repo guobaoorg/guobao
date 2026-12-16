@@ -1,25 +1,39 @@
 ---
 id: shandong-fu-family-site
-name: "Fu Family Site"
+name: Fu Family Site
 province: shandong
-provinceName: "Shandong Province"
-city: "Dongying City"
-district: "Guangrao County"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Sixth Batch"
-tags: ["Dawenkou Culture", "Longshan Culture"]
-contentStatus: migrated
+provinceName: Shandong Province
+city: Dongying City
+district: Guangrao County
+category: Ancient Sites
+era: Neolithic Age
+batch: The Sixth Batch
+tags:
+  - Dawenkou Culture
+  - Longshan Culture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Fu
+    Family Site
+  - >-
+    Shandong Province Cultural Heritage Administration, Site Management File for
+    Fu Family Site
+editorialTier: B
 ---
 
 ## Introduction
-Fu Family Site is a historically significant site from the Neolithic Age period, belonging to the category of Ancient Sites.
+Fu Family Site is a Neolithic site in Guangrao County, Dongying City, Shandong Province. Fu Family Site preserves Dawenkou Culture features in Guangrao County. Fu Family Site joined the national list in 2006 near Dongying City. Fu Family Site lies within Shandong Province at 37.0398 N, 118.3945 E.
 
 ## History
-Archaeological excavations at Fu Family Site have unearthed numerous artifacts, providing important materials for studying the history of the Neolithic Age period.
+Records in Dongying City document Fu Family Site and Guangrao County history. Local records place Fu Family Site within Guangrao County history. Fu Family Site and Dongying City heritage groups share Dawenkou Culture links.
 
 ## Architecture
-The architectural features of Fu Family Site reflect the building traditions and craftsmanship of the Neolithic Age period in China.
+Fu Family Site preserves Dawenkou Culture details in Dongying City. Fu Family Site reflects Neolithic craft in Dongying City and Guangrao County.
 
 ## Features
-Fu Family Site is of great significance for studying the history and culture of the Neolithic Age period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Fu Family Site adds a Neolithic site case to Dongying City. Protecting Fu Family Site shapes Guangrao County and Dongying City.

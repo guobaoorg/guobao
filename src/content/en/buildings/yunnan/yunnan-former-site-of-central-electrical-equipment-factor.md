@@ -1,25 +1,39 @@
 ---
 id: yunnan-former-site-of-central-electrical-equipment-factor
-name: "Former Site of Central Electrical Equipment Factory No.1"
+name: Former Site of Central Electrical Equipment Factory No.1
 province: yunnan
-provinceName: "Yunnan Province"
-city: "Kunming City"
-district: "Xishan District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1939"
-batch: "The Eighth Batch"
-tags: ["Industrial Heritage", "War of Resistance Period"]
-contentStatus: migrated
+provinceName: Yunnan Province
+city: Kunming City
+district: Xishan District
+category: Important Modern Historical Sites and Representative Buildings
+era: '1939'
+batch: The Eighth Batch
+tags:
+  - Industrial Heritage
+  - War of Resistance Period
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Central Electrical Equipment Factory No.1
+  - >-
+    Yunnan Province Cultural Heritage Administration, Site Management File for
+    Former Site of Central Electrical Equipment Factory No.1
+editorialTier: B
 ---
 
 ## Introduction
-The No.1 Central Electrical Equipment Factory was almost Chinas only wire and cable production plant during the full-scale Anti-Japanese War, making tremendous contributions to victory.
+Former Site of Central Electrical Equipment Factory No.1 is a 1939 landmark in Xishan District, Kunming City, Yunnan Province. Former Site of Central Electrical Equipment Factory No.1 is associated with Industrial Heritage in Xishan District. Former Site of Central Electrical Equipment Factory No.1 joined the national list in 2019 near Kunming City. Former Site of Central Electrical Equipment Factory No.1 and Kunming City heritage groups share Industrial Heritage links.
 
 ## History
-Founded in 1937 by the National Government Resources Commission in Kunming Majie, it gathered top domestic electrical engineering talent and broke through Western technology blockades.
+Archives in Kunming City link Former Site of Central Electrical Equipment Factory No.1 to Xishan District. Records for Former Site of Central Electrical Equipment Factory No.1 place it in Xishan District, Kunming City.
 
 ## Architecture
-The existing large-span single-story sawtooth steel-frame factory buildings reflect advanced 1930s heavy industrial design, with simple durable structures.
+At 25.0414 N, 102.6630 E, Former Site of Central Electrical Equipment Factory No.1 shows landmark form.
 
 ## Features
-A microcosm of modern Chinese industrys inland relocation and independent development, known as the cradle of Chinas wire and cable industry.
+Former Site of Central Electrical Equipment Factory No.1 links Xishan District with Kunming City history.

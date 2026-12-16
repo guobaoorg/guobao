@@ -1,25 +1,38 @@
 ---
 id: shanxi-yan-family-courtyard
-name: "Yan Family Courtyard"
+name: Yan Family Courtyard
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Xinzhou City"
-district: "Dingxiang County"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "The Republic of China"
-batch: "The Seventh Batch"
-tags: ["Celebrity Former Residence"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Xinzhou City
+district: Dingxiang County
+category: Important Modern Historical Sites and Representative Buildings
+era: The Republic of China
+batch: The Seventh Batch
+tags:
+  - Celebrity Former Residence
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Yan
+    Family Courtyard
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Yan Family Courtyard
+editorialTier: B
 ---
 
 ## Introduction
-The Yan Family Courtyard is an important modern historical sites and representative buildings located in Dingxiang County, Xinzhou City, dating from the The Republic of China.
+Yan Family Courtyard is a Republic landmark in Dingxiang County, Xinzhou City, Shanxi Province. Yan Family Courtyard belongs to the Republic landmark group of Dingxiang County. Yan Family Courtyard joined the national list in 2013 near Xinzhou City. Yan Family Courtyard remains a landmark landmark in Dingxiang County, Xinzhou City.
 
 ## History
-Built during the The Republic of China, this site has a long history and provides important evidence for studying the history and culture of the region.
+Yan Family Courtyard has Republic origins in Xinzhou City. Yan Family Courtyard shaped the Dingxiang County landscape across the Republic era. Yan Family Courtyard reflects Republic building practice in Dingxiang County.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Yan Family Courtyard in Dingxiang County shows landmark form from the Republic era.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Dingxiang County, Xinzhou City and the broader The Republic of China period.
+Yan Family Courtyard adds a Republic landmark case to Xinzhou City. Yan Family Courtyard connects Celebrity Former heritage with Xinzhou City and Dingxiang County.

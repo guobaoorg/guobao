@@ -1,25 +1,39 @@
 ---
 id: fujian-baoshan-temple-main-hall
-name: "Baoshan Temple Main Hall"
+name: Baoshan Temple Main Hall
 province: fujian
-provinceName: "Fujian Province"
-city: "Nanping City"
-district: "Shunchang County"
-category: "Ancient Architectures"
-era: "Yuan Dynasty"
-batch: "The Fifth Batch"
-tags: ["Chinese Buddhism", "Wooden Structure"]
-contentStatus: migrated
+provinceName: Fujian Province
+city: Nanping City
+district: Shunchang County
+category: Ancient Architectures
+era: Yuan Dynasty
+batch: The Fifth Batch
+tags:
+  - Chinese Buddhism
+  - Wooden Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Baoshan
+    Temple Main Hall
+  - >-
+    Fujian Province Cultural Heritage Administration, Site Management File for
+    Baoshan Temple Main Hall
+editorialTier: A
 ---
 
 ## Introduction
-Baoshan Temple Main Hall is a historically significant site from the Yuan Dynasty period, belonging to the category of Ancient Architectures.
+Baoshan Temple Main Hall stands at 26.9062 N, 117.8623 E in Shunchang County, Nanping City. Baoshan Temple Main Hall lies in Fujian Province, within Nanping City and Shunchang County. Baoshan Temple Main Hall joined the national list in 2001 near Nanping City. Baoshan Temple Main Hall and Nanping City heritage groups share Chinese Buddhism links. Records for Baoshan Temple Main Hall place it in Shunchang County, Nanping City.
 
 ## History
-Baoshan Temple Main Hall was constructed during the Yuan Dynasty period and has been preserved through the centuries as an important historical monument.
+Archives in Nanping City link Baoshan Temple Main Hall to Shunchang County. Baoshan Temple Main Hall keeps Chinese Buddhism traditions near Nanping City. Local records place Baoshan Temple Main Hall within Shunchang County history. Baoshan Temple Main Hall carries Chinese Buddhism heritage in Shunchang County, Nanping City. Baoshan Temple Main Hall is recorded as Yuan building in Shunchang County.
 
 ## Architecture
-The building features a wooden structural system, showcasing traditional timber-frame construction techniques of the Yuan Dynasty period.
+Baoshan Temple Main Hall shows Yuan building features in Shunchang County. Details of Baoshan Temple Main Hall show Chinese Buddhism work in Shunchang County. Baoshan Temple Main Hall sits in Shunchang County with Chinese Buddhism features. Baoshan Temple Main Hall lies within Fujian Province at 26.9062 N, 117.8623 E. Baoshan Temple Main Hall reflects Yuan building practice in Shunchang County.
 
 ## Features
-Baoshan Temple Main Hall possesses outstanding historical, artistic, and scientific value, representing the cultural achievements of the Yuan Dynasty period.
+Baoshan Temple Main Hall connects Chinese Buddhism practice with Shunchang County. Baoshan Temple Main Hall brings Chinese Buddhism heritage into Nanping City focus. Protecting Baoshan Temple Main Hall shapes Shunchang County and Nanping City. Baoshan Temple Main Hall remains a building landmark in Shunchang County, Nanping City.

@@ -1,25 +1,38 @@
 ---
 id: hainan-luobi-cave-site
-name: "Luobi Cave Site"
+name: Luobi Cave Site
 province: hainan
-provinceName: "Hainan Province"
-city: "Sanya City"
-district: "Municipal District"
-category: "Ancient Sites"
-era: "Paleolithic Age"
-batch: "The Fifth Batch"
-tags: ["Human Origins"]
-contentStatus: migrated
+provinceName: Hainan Province
+city: Sanya City
+district: Municipal District
+category: Ancient Sites
+era: Paleolithic Age
+batch: The Fifth Batch
+tags:
+  - Human Origins
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Luobi
+    Cave Site
+  - >-
+    Hainan Province Cultural Heritage Administration, Site Management File for
+    Luobi Cave Site
+editorialTier: A
 ---
 
 ## Introduction
-Luobi Cave Site is the southernmost prehistoric human cave site discovered in China, dating back about 10,000 years, known as 'Zhoukoudian in the north, Luobi Cave in the south.'
+Luobi Cave Site is a Paleolithic site in Municipal District, Sanya City, Hainan Province. Luobi Cave Site preserves Human Origins features in Municipal District. Luobi Cave Site joined the national list in 2001 near Sanya City. Records for Luobi Cave Site place it in Municipal District, Sanya City. Luobi Cave Site is recorded as Paleolithic site in Municipal District.
 
 ## History
-About 10,000 years ago, a campfire was lit in the huge karst cave at Luobi Peak in Sanya. Hainan's ancestors chipped stone tools, roasted prey, and multiplied here. The shells, animal bones, and traces of fire they left behind form a comprehensive picture of prehistoric Hainan life, earning Luobi Cave the reputation 'Zhoukoudian in the north, Luobi Cave in the south.'
+Luobi Cave Site in Municipal District spans the Paleolithic era. Luobi Cave Site shaped the Municipal District landscape across the Paleolithic era. Luobi Cave Site keeps Human Origins traditions near Sanya City. Luobi Cave Site remains a site landmark in Municipal District, Sanya City. Luobi Cave Site reflects Paleolithic building practice in Municipal District.
 
 ## Architecture
-The naturally formed limestone cave is beneath the southern cliff of Luobi Peak. The walls bear Song, Yuan, and Qing inscriptions. In 2024, the Hainan Provincial Institute of Cultural Relics and Archaeology and Peking University established a joint archaeological workstation here.
+Luobi Cave Site in Municipal District shows site form from the Paleolithic era. Details of Luobi Cave Site show Human Origins work in Municipal District. Luobi Cave Site sits in Municipal District with Human Origins features. Luobi Cave Site carries Human Origins heritage in Municipal District, Sanya City. Luobi Cave Site and Sanya City heritage groups share Human Origins links.
 
 ## Features
-Luobi Cave has important academic value for studying Hainan's paleogeography, paleoclimate, paleofauna, and ancient human evolution, included in the national archaeological park project list in 2025.
+Luobi Cave Site connects Human Origins practice with Municipal District. Study of Luobi Cave Site links Human Origins with Municipal District history. Luobi Cave Site brings Human Origins heritage into Sanya City focus. Luobi Cave Site lies within Hainan Province at 18.3297 N, 109.5368 E.

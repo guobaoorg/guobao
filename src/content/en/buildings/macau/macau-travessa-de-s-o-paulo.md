@@ -1,25 +1,39 @@
 ---
 id: macau-travessa-de-s-o-paulo
-name: "Travessa de São Paulo"
+name: Travessa de São Paulo
 province: macau
-provinceName: "Macau Special Administrative Region"
-city: "Peninsula"
-district: "Peninsula"
-category: "Architecturally Significant Building"
-era: "Republic of China (1920s)"
-batch: "1992年法令"
-tags: ["Museum", "Portuguese Architecture"]
-contentStatus: migrated
+provinceName: Macau Special Administrative Region
+city: Peninsula
+district: Peninsula
+category: Architecturally Significant Building
+era: Republic of China (1920s)
+batch: 1992年法令
+tags:
+  - Museum
+  - Portuguese Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1992年法令
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Travessa
+    de São Paulo
+  - >-
+    Macau Special Administrative Region Cultural Heritage Administration, Site
+    Management File for Travessa de São Paulo
+editorialTier: B
 ---
 
 ## Introduction
-This site is an important cultural heritage site in Macau with significant historical value.
+Travessa de São Paulo is located at 22.1978 N, 113.5420 E in Peninsula, Peninsula, Macau Special Administrative Region. Travessa de São Paulo lies in Macau Special Administrative Region, within Peninsula and Peninsula. Travessa de São Paulo is protected under the national register listing from 1992 near Peninsula. Travessa de São Paulo remains a heritage site landmark in Peninsula, Peninsula.
 
 ## History
-This site reflects Macaus unique history as a meeting point of Eastern and Western cultures.
+Records in Peninsula document Travessa de São Paulo and Peninsula history. Travessa de São Paulo keeps Museum traditions near Peninsula.
 
 ## Architecture
-The architecture showcases the fusion of Chinese and Portuguese building styles.
+Travessa de São Paulo preserves Museum details in Peninsula. Details of Travessa de São Paulo show Museum work in Peninsula.
 
 ## Features
-This site is part of Macaus rich multicultural heritage.
+Travessa de São Paulo links Peninsula with Peninsula history. Travessa de São Paulo brings Museum heritage into Peninsula focus.

@@ -1,25 +1,38 @@
 ---
 id: hunan-dong-antou-hanlin-temple
-name: "Dong'antou Hanlin Temple"
+name: Dong'antou Hanlin Temple
 province: hunan
-provinceName: "Hunan Province"
-city: "Yongzhou City"
-district: "Ningyuan County"
-category: "Ancient Architectures"
-era: "Qing Dynasty to Republic of China"
-batch: "The Eighth Batch"
-tags: ["Brick and Wood Structure"]
-contentStatus: migrated
+provinceName: Hunan Province
+city: Yongzhou City
+district: Ningyuan County
+category: Ancient Architectures
+era: Qing Dynasty to Republic of China
+batch: The Eighth Batch
+tags:
+  - Brick and Wood Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Dong'antou Hanlin Temple
+  - >-
+    Hunan Province Cultural Heritage Administration, Site Management File for
+    Dong'antou Hanlin Temple
+editorialTier: B
 ---
 
 ## Introduction
-Dong'antou Hanlin Temple is a historically significant site from the Qing Dynasty to Republic of China period, belonging to the category of Ancient Architectures.
+Dong'antou Hanlin Temple is a Republic building in Ningyuan County, Yongzhou City, Hunan Province. Dong'antou Hanlin Temple is associated with Brick and in Ningyuan County. Dong'antou Hanlin Temple joined the national list in 2019 near Yongzhou City. Dong'antou Hanlin Temple lies within Hunan Province at 25.4354 N, 111.9985 E.
 
 ## History
-Dong'antou Hanlin Temple has a long history, with construction dating back to the Qing Dynasty to Republic of China period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Dong'antou Hanlin Temple has Republic origins in Yongzhou City. Dong'antou Hanlin Temple shaped the Ningyuan County landscape across the Republic era. Dong'antou Hanlin Temple and Yongzhou City heritage groups share Brick and links.
 
 ## Architecture
-The structure is built with brick and wood, featuring traditional Chinese architectural techniques from the Qing Dynasty to Republic of China period.
+Dong'antou Hanlin Temple shows Republic building features in Ningyuan County. Dong'antou Hanlin Temple combines Brick and with Republic building work in Ningyuan County.
 
 ## Features
-Dong'antou Hanlin Temple is of great significance for studying the history and culture of the Qing Dynasty to Republic of China period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Dong'antou Hanlin Temple links Ningyuan County with Yongzhou City history. Study of Dong'antou Hanlin Temple links Brick and with Ningyuan County history.

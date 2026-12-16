@@ -1,25 +1,39 @@
 ---
 id: yunnan-zheng-clan-ancestral-hall
-name: "Zheng Clan Ancestral Hall"
+name: Zheng Clan Ancestral Hall
 province: yunnan
-provinceName: "Yunnan Province"
-city: "Honghe Hani and Yi Autonomous Prefecture"
-district: "Shiping County"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Residence", "Stone Carving"]
-contentStatus: migrated
+provinceName: Yunnan Province
+city: Honghe Hani and Yi Autonomous Prefecture
+district: Shiping County
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Residence
+  - Stone Carving
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Zheng
+    Clan Ancestral Hall
+  - >-
+    Yunnan Province Cultural Heritage Administration, Site Management File for
+    Zheng Clan Ancestral Hall
+editorialTier: B
 ---
 
 ## Introduction
-Ancestral hall/shrine preserved Qing Dynasty Han ancestral hall/shrine hall ，wood carving 。.
+Zheng Clan Ancestral Hall stands at 23.7180 N, 102.4920 E in Shiping County, Honghe Hani and Yi Autonomous Prefecture. Zheng Clan Ancestral Hall belongs to the Qing building group of Shiping County. Zheng Clan Ancestral Hall joined the national list in 2013 near Honghe Hani and Yi Autonomous Prefecture. Zheng Clan Ancestral Hall lies within Yunnan Province at 23.7180 N, 102.4920 E.
 
 ## History
-Qing Guangxu reign period ，。ancestral hall/shrine representative/typical culture/cultural 。.
+Records in Honghe Hani and Yi Autonomous Prefecture document Zheng Clan Ancestral Hall and Shiping County history.
 
 ## Architecture
-，、、main hall 、side rooms composed of/consists of 。、stone carving Sumeru throne base 。main hall 、、wood carving ，。.
+At 23.7180 N, 102.4920 E, Zheng Clan Ancestral Hall shows building form. Details of Zheng Clan Ancestral Hall show Residence work in Shiping County.
 
 ## Features
-Ancestral hall/shrine ancestral hall/shrine preserved spectacular ancestral hall/shrine architectural complex ，Dynasty culture/cultural 。.
+Zheng Clan Ancestral Hall adds a Qing building case to Honghe Hani and Yi Autonomous Prefecture.

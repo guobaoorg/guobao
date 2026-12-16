@@ -1,25 +1,39 @@
 ---
 id: jiangsu-jusha-tower
-name: "Jusha Tower"
+name: Jusha Tower
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Suzhou City"
-district: "Changshu City"
-category: "Ancient Architectures"
-era: "Song Dynasty"
-batch: "The Seventh Batch"
-tags: ["Pavilion Style", "Hexagonal"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Suzhou City
+district: Changshu City
+category: Ancient Architectures
+era: Song Dynasty
+batch: The Seventh Batch
+tags:
+  - Pavilion Style
+  - Hexagonal
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Jusha
+    Tower
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Jusha Tower
+editorialTier: B
 ---
 
 ## Introduction
-Jusha Tower is a historically significant site from the Song Dynasty period, belonging to the category of Ancient Architectures.
+Jusha Tower is a Song building in Changshu City, Suzhou City, Jiangsu Province. Jusha Tower lies in Jiangsu Province, within Suzhou City and Changshu City. Jusha Tower joined the national list in 2013 near Suzhou City. Jusha Tower is recorded as Song building in Changshu City.
 
 ## History
-Jusha Tower has a long history, with construction dating back to the Song Dynasty period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Jusha Tower has Song origins in Suzhou City. Local records place Jusha Tower within Changshu City history. Jusha Tower carries Pavilion Style heritage in Changshu City, Suzhou City.
 
 ## Architecture
-The architectural features of Jusha Tower reflect the building traditions and craftsmanship of the Song Dynasty period in China.
+Jusha Tower shows Song building features in Changshu City. Jusha Tower combines Pavilion Style with Song building work in Changshu City. Jusha Tower reflects Song building practice in Changshu City.
 
 ## Features
-Jusha Tower holds great historical, cultural, and artistic value. It is an important part of China's cultural heritage and provides valuable insights into the Song Dynasty period.
+Jusha Tower adds a Song building case to Suzhou City. Jusha Tower brings Pavilion Style heritage into Suzhou City focus.

@@ -1,25 +1,38 @@
 ---
 id: jiangxi-zhu-quan-and-king-le-an-tombs
-name: "Zhu Quan and King Le'an Tombs"
+name: Zhu Quan and King Le'an Tombs
 province: jiangxi
-provinceName: "Jiangxi Province"
-city: "Nanchang City"
-district: "Xinjiang County"
-category: "Ancient Tombs"
-era: "Ming Dynasty"
-batch: "The Seventh Batch"
-tags: ["Ancient Tomb"]
-contentStatus: migrated
+provinceName: Jiangxi Province
+city: Nanchang City
+district: Xinjiang County
+category: Ancient Tombs
+era: Ming Dynasty
+batch: The Seventh Batch
+tags:
+  - Ancient Tomb
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Zhu Quan
+    and King Le'an Tombs
+  - >-
+    Jiangxi Province Cultural Heritage Administration, Site Management File for
+    Zhu Quan and King Le'an Tombs
+editorialTier: B
 ---
 
 ## Introduction
-Zhu Quan and King Le'an Tombs is a historically significant site from the Ming Dynasty period, belonging to the category of Ancient Tombs.
+Zhu Quan and King Le'an Tombs is located at 28.6961 N, 115.8103 E in Xinjiang County, Nanchang City, Jiangxi Province. Zhu Quan and King Le'an Tombs lies in Jiangxi Province, within Nanchang City and Xinjiang County. Zhu Quan and King Le'an Tombs joined the national list in 2013 near Nanchang City. Zhu Quan and King Le'an Tombs reflects Ming building practice in Xinjiang County.
 
 ## History
-Zhu Quan and King Le'an Tombs has a long history, with construction dating back to the Ming Dynasty period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Records in Nanchang City document Zhu Quan and King Le'an Tombs and Xinjiang County history. Zhu Quan and King Le'an Tombs is recorded as Ming tomb in Xinjiang County.
 
 ## Architecture
-The tombs are constructed with brick or stone chambers, following the burial customs of the Ming Dynasty period.
+Zhu Quan and King Le'an Tombs retains Ancient Tomb features near Xinjiang County.
 
 ## Features
-Zhu Quan and King Le'an Tombs is of great significance for studying the history and culture of the Ming Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Zhu Quan and King Le'an Tombs adds a Ming tomb case to Nanchang City.

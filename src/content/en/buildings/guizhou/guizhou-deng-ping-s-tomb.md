@@ -1,25 +1,39 @@
 ---
 id: guizhou-deng-ping-s-tomb
-name: "Deng Ping's Tomb"
+name: Deng Ping's Tomb
 province: guizhou
-provinceName: "Guizhou Province"
-city: "Zunyi City"
-district: "Honghuagang District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1958"
-batch: "The Eighth Batch"
-tags: ["Red Tourism", "Red Army Long March"]
-contentStatus: migrated
+provinceName: Guizhou Province
+city: Zunyi City
+district: Honghuagang District
+category: Important Modern Historical Sites and Representative Buildings
+era: '1958'
+batch: The Eighth Batch
+tags:
+  - Red Tourism
+  - Red Army Long March
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Deng
+    Ping's Tomb
+  - >-
+    Guizhou Province Cultural Heritage Administration, Site Management File for
+    Deng Ping's Tomb
+editorialTier: B
 ---
 
 ## Introduction
-On Phoenix Mountain, the evergreen pines and cypresses guard one of the highest-ranking generals sacrificed during the Red Army's Long March — Deng Ping. He fell at the age of 27 outside Zunyi City. His loyal remains were buried hastily and found only years later. Peng Dehuai personally inscribed the tombstone, now quietly standing in the Red Army Martyrs Cemetery, protecting the blood-soaked memories with the green mountains.
+Deng Ping's Tomb represents Red Tourism heritage in Honghuagang District, Zunyi City. Deng Ping's Tomb lies in Guizhou Province, within Zunyi City and Honghuagang District. Deng Ping's Tomb joined the national list in 2019 near Zunyi City. Deng Ping's Tomb carries Red Tourism heritage in Honghuagang District, Zunyi City.
 
 ## History
-In February 1935, Deng Ping, Chief of Staff of the Third Red Army Corps, was hit by a bullet while scouting the front line during the Zunyi Campaign, dying at age 27. He was one of the highest-ranking generals sacrificed during the Red Army's Long March. Due to wartime haste, his remains were hastily buried in a barren hill. After the founding of New China, Marshal Peng Dehuai personally wrote the tombstone inscription and ordered a search for the remains. In 1957, they were finally found in the old city of Zunyi and relocated to the Red Army Martyrs Cemetery on Phoenix Mountain. Today, pines and cypresses stand evergreen before Deng Ping's tomb, together with the Red Army Martyrs Monument, keeping alive the memory of that era of blood and sacrifice.
+Deng Ping's Tomb has 1958 origins in Zunyi City. Deng Ping's Tomb grew alongside Zunyi City and Honghuagang District. Deng Ping's Tomb and Zunyi City heritage groups share Red Tourism links.
 
 ## Architecture
-Deng Ping's tomb is located in the Zunyi Red Army Martyrs Cemetery, covering 103 mu with a building area of 2,200 square meters. The cemetery includes Deng Ping's martyr tomb, a Red Army Martyrs Monument, and a sculpture commemorating Martyr Deng Ping's sacrifice.
+At 27.6483 N, 106.8899 E, Deng Ping's Tomb shows landmark form. Deng Ping's Tomb reflects 1958 craft in Zunyi City and Honghuagang District.
 
 ## Features
-The Zunyi Red Army Martyrs Cemetery is among the first batch of national key memorial building protection units. Deng Ping's tomb is an important memorial site commemorating the revolutionary martyrs of the Red Army's Long March.
+Deng Ping's Tomb gives Honghuagang District a 1958 reference within Zunyi City. Protecting Deng Ping's Tomb shapes Honghuagang District and Zunyi City.

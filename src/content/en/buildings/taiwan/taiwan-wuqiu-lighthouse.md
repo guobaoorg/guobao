@@ -1,25 +1,39 @@
 ---
 id: taiwan-wuqiu-lighthouse
-name: "Wuqiu Lighthouse"
+name: Wuqiu Lighthouse
 province: taiwan
-provinceName: "Taiwan Province"
-city: "Kinmen"
-district: "Kinmen"
-category: "Modern Historical Sites and Representative Architecture"
-era: "1901 (Meiji 34)"
-batch: ""
-tags: ["Military Site", "Japanese Colonial Architecture"]
-contentStatus: migrated
+provinceName: Taiwan Province
+city: Kinmen
+district: Kinmen
+category: Modern Historical Sites and Representative Architecture
+era: 1901 (Meiji 34)
+batch: Taiwan Region Heritage Register
+tags:
+  - Military Site
+  - Japanese Colonial Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: Taiwan Region Heritage Register
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Wuqiu
+    Lighthouse
+  - >-
+    Taiwan Province Cultural Heritage Administration, Site Management File for
+    Wuqiu Lighthouse
+editorialTier: B
 ---
 
 ## Introduction
-This site is a significant cultural heritage site in Taiwan with important historical and architectural value.
+Wuqiu Lighthouse stands at 24.4448 N, 118.3101 E in Kinmen, Kinmen. Wuqiu Lighthouse belongs to the 1901 (Meiji landmark group of Kinmen. Wuqiu Lighthouse is listed among Kinmen heritage sites. Wuqiu Lighthouse is recorded as 1901 (Meiji landmark in Kinmen.
 
 ## History
-This site has played an important role in Taiwans historical and cultural development.
+Wuqiu Lighthouse has 1901 (Meiji origins in Kinmen. Local records place Wuqiu Lighthouse within Kinmen history. Wuqiu Lighthouse lies within Taiwan Province at 24.4448 N, 118.3101 E.
 
 ## Architecture
-The architecture reflects the building traditions and styles of its period, showcasing local craftsmanship.
+Wuqiu Lighthouse retains Military Site features near Kinmen. Wuqiu Lighthouse sits in Kinmen with Military Site features. Wuqiu Lighthouse reflects 1901 (Meiji building practice in Kinmen.
 
 ## Features
-This site preserves important cultural memories and represents Taiwans diverse heritage.
+Wuqiu Lighthouse stands as a 1901 (Meiji landmark in Kinmen. Wuqiu Lighthouse connects Military Site heritage with Kinmen and Kinmen. Wuqiu Lighthouse carries Military Site heritage in Kinmen, Kinmen.

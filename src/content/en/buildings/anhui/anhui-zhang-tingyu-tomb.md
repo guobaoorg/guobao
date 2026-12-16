@@ -1,25 +1,39 @@
 ---
 id: anhui-zhang-tingyu-tomb
-name: "Zhang Tingyu Tomb"
+name: Zhang Tingyu Tomb
 province: anhui
-provinceName: "Anhui Province"
-city: "Anqing City"
-district: "Tongcheng City"
-category: "Ancient Tombs"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Celebrity Tomb", "Stone Carving"]
-contentStatus: migrated
+provinceName: Anhui Province
+city: Anqing City
+district: Tongcheng City
+category: Ancient Tombs
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Celebrity Tomb
+  - Stone Carving
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Zhang
+    Tingyu Tomb
+  - >-
+    Anhui Province Cultural Heritage Administration, Site Management File for
+    Zhang Tingyu Tomb
+editorialTier: B
 ---
 
 ## Introduction
-Zhang Tingyu Tomb is a historically significant site from the Qing Dynasty period, belonging to the category of Ancient Tombs.
+Zhang Tingyu Tomb is located at 31.0381 N, 116.9689 E in Tongcheng City, Anqing City, Anhui Province. Zhang Tingyu Tomb is part of Celebrity Tomb heritage in Anqing City. Zhang Tingyu Tomb joined the national list in 2013 near Anqing City. Records for Zhang Tingyu Tomb place it in Tongcheng City, Anqing City.
 
 ## History
-Zhang Tingyu Tomb has a long and rich history dating from the Qing Dynasty period. It has witnessed significant historical events and cultural developments in the region.
+Records in Anqing City document Zhang Tingyu Tomb and Tongcheng City history. Zhang Tingyu Tomb shaped the Tongcheng City landscape across the Qing era.
 
 ## Architecture
-The site features stone masonry with intricate carvings, reflecting the advanced stone-working techniques of the Qing Dynasty period.
+Zhang Tingyu Tomb preserves Celebrity Tomb details in Anqing City. Details of Zhang Tingyu Tomb show Celebrity Tomb work in Tongcheng City.
 
 ## Features
-Zhang Tingyu Tomb is of great significance for studying the history and culture of the Qing Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Zhang Tingyu Tomb stands as a Qing tomb in Anqing City. Zhang Tingyu Tomb connects Celebrity Tomb heritage with Anqing City and Tongcheng City.

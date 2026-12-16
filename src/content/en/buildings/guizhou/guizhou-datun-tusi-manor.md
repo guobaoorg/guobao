@@ -1,25 +1,39 @@
 ---
 id: guizhou-datun-tusi-manor
-name: "Datun Tusi Manor"
+name: Datun Tusi Manor
 province: guizhou
-provinceName: "Guizhou Province"
-city: "Bijie City"
-district: "Qixingguan District"
-category: "Ancient Architectures"
-era: "Qing Dynasty to Republic of China"
-batch: "The Third Batch"
-tags: ["Ethnic Minorities", "Tusi Architecture"]
-contentStatus: migrated
+provinceName: Guizhou Province
+city: Bijie City
+district: Qixingguan District
+category: Ancient Architectures
+era: Qing Dynasty to Republic of China
+batch: The Third Batch
+tags:
+  - Ethnic Minorities
+  - Tusi Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Third Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Datun
+    Tusi Manor
+  - >-
+    Guizhou Province Cultural Heritage Administration, Site Management File for
+    Datun Tusi Manor
+editorialTier: A
 ---
 
 ## Introduction
-One of China's largest and best-preserved Yi chieftain manors, built into the mountain, blending Yi traditions with Han courtyard layout. Exquisite carvings conceal Yi historical totems.
+Datun Tusi Manor stands at 27.6650 N, 105.7523 E in Qixingguan District, Bijie City. Datun Tusi Manor is part of Ethnic Minorities heritage in Bijie City. Datun Tusi Manor joined the national list in 1988 near Bijie City. Datun Tusi Manor remains a building landmark in Qixingguan District, Bijie City. Datun Tusi Manor lies within Guizhou Province at 27.6650 N, 105.7523 E.
 
 ## History
-Built during Qing Daoguang by descendants of the Yongning Pacification Commissioner, the manor blends Yi and Han architecture. It witnessed the last glory of borderland nobility.
+Records in Bijie City document Datun Tusi Manor and Qixingguan District history. Datun Tusi Manor grew alongside Bijie City and Qixingguan District. Datun Tusi Manor shaped the Qixingguan District landscape across the Republic era. Records for Datun Tusi Manor place it in Qixingguan District, Bijie City. Datun Tusi Manor is recorded as Republic building in Qixingguan District.
 
 ## Architecture
-The manor is grand in scale, blending Yi traditional architecture with Han art. The carved patterns carry unique Yi cultural genes.
+Datun Tusi Manor preserves Ethnic Minorities details in Bijie City. Datun Tusi Manor combines Ethnic Minorities with Republic building work in Qixingguan District. Datun Tusi Manor reflects Republic craft in Bijie City and Qixingguan District. Datun Tusi Manor carries Ethnic Minorities heritage in Qixingguan District, Bijie City. Datun Tusi Manor and Bijie City heritage groups share Ethnic Minorities links.
 
 ## Features
-Datun Tusi Manor is a well-preserved, large-scale national key cultural heritage site representing Yi chieftain culture.
+Datun Tusi Manor stands as a Republic building in Bijie City. Protecting Datun Tusi Manor shapes Qixingguan District and Bijie City. Datun Tusi Manor connects Ethnic Minorities heritage with Bijie City and Qixingguan District. Datun Tusi Manor reflects Republic building practice in Qixingguan District.

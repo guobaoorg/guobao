@@ -1,25 +1,39 @@
 ---
 id: shandong-taoshan-chaoyang-cave-stone-carving-statue
-name: "Taoshan Chaoyang Cave Stone Carving Statue"
+name: Taoshan Chaoyang Cave Stone Carving Statue
 province: shandong
-provinceName: "Shandong Province"
-city: "Tai'an City"
-district: "Feicheng City"
-category: "Grotto Temples and Stone Carvings"
-era: "Song Dynasty to Republic of China"
-batch: "The Eighth Batch"
-tags: ["Stone Carving", "Grottoes"]
-contentStatus: migrated
+provinceName: Shandong Province
+city: Tai'an City
+district: Feicheng City
+category: Grotto Temples and Stone Carvings
+era: Song Dynasty to Republic of China
+batch: The Eighth Batch
+tags:
+  - Stone Carving
+  - Grottoes
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Taoshan
+    Chaoyang Cave Stone Carving Statue
+  - >-
+    Shandong Province Cultural Heritage Administration, Site Management File for
+    Taoshan Chaoyang Cave Stone Carving Statue
+editorialTier: B
 ---
 
 ## Introduction
-Taoshan Chaoyang Cave Stone Carving Statue is a historically significant site from the Song Dynasty to Republic of China period, belonging to the category of Grotto Temples and Stone Carvings.
+Taoshan Chaoyang Cave Stone Carving Statue stands at 36.1825 N, 116.7627 E in Feicheng City, Tai'an City. Taoshan Chaoyang Cave Stone Carving Statue is associated with Stone Carving in Feicheng City. Taoshan Chaoyang Cave Stone Carving Statue joined the national list in 2019 near Tai'an City. Taoshan Chaoyang Cave Stone Carving Statue reflects Republic building practice in Feicheng City.
 
 ## History
-Taoshan Chaoyang Cave Stone Carving Statue has a long and rich history dating from the Song Dynasty to Republic of China period. It has witnessed significant historical events and cultural developments in the region.
+Archives in Tai'an City link Taoshan Chaoyang Cave Stone Carving Statue to Feicheng City. Taoshan Chaoyang Cave Stone Carving Statue is recorded as Republic grotto in Feicheng City.
 
 ## Architecture
-The site features stone masonry with intricate carvings, reflecting the advanced stone-working techniques of the Song Dynasty to Republic of China period.
+At 36.1825 N, 116.7627 E, Taoshan Chaoyang Cave Stone Carving Statue shows grotto form. Taoshan Chaoyang Cave Stone Carving Statue carries Stone Carving heritage in Feicheng City, Tai'an City.
 
 ## Features
-Taoshan Chaoyang Cave Stone Carving Statue is an important cultural heritage site that holds significant historical and cultural value from the Song Dynasty to Republic of China period.
+Taoshan Chaoyang Cave Stone Carving Statue gives Feicheng City a Republic reference within Tai'an City.

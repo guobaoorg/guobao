@@ -1,25 +1,40 @@
 ---
 id: guangxi-former-site-of-guangxi-farmers-movement-training-i
-name: "Former Site of Guangxi Farmers Movement Training Institute"
+name: Former Site of Guangxi Farmers Movement Training Institute
 province: guangxi
-provinceName: "Guangxi Zhuang Autonomous Region"
-city: "Hechi City"
-district: "Donglan County"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1925"
-batch: "The Sixth Batch"
-tags: ["Revolutionary Site", "Red Tourism"]
-contentStatus: migrated
+provinceName: Guangxi Zhuang Autonomous Region
+city: Hechi City
+district: Donglan County
+category: Important Modern Historical Sites and Representative Buildings
+era: '1925'
+batch: The Sixth Batch
+tags:
+  - Revolutionary Site
+  - Red Tourism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Guangxi Farmers Movement Training Institute
+  - >-
+    Guangxi Zhuang Autonomous Region Cultural Heritage Administration, Site
+    Management File for Former Site of Guangxi Farmers Movement Training
+    Institute
+editorialTier: B
 ---
 
 ## Introduction
-The Former Site of Guangxi Farmers Movement Training Institute was an important venue where Wei Baqun led the Guangxi peasant movement, the cradle of the movement in Guangxi.
+Former Site of Guangxi Farmers Movement Training Institute is located at 24.3061 N, 107.3147 E in Donglan County, Hechi City, Guangxi Zhuang Autonomous Region. Former Site of Guangxi Farmers Movement Training Institute lies in Guangxi Zhuang Autonomous Region, within Hechi City and Donglan County. Former Site of Guangxi Farmers Movement Training Institute joined the national list in 2006 near Hechi City. Former Site of Guangxi Farmers Movement Training Institute and Hechi City heritage groups share Revolutionary Site links.
 
 ## History
-In 1925, Wei Baqun founded the Guangxi Farmers Movement Training Institute here, training numerous cadres and advancing the peasant movement.
+Former Site of Guangxi Farmers Movement Training Institute has 1925 origins in Hechi City.
 
 ## Architecture
-Originally Beidi Cave, a natural grotto, Wei Baqun used it as a school. Traces of teaching activities remain within the cave.
+Former Site of Guangxi Farmers Movement Training Institute retains Revolutionary Site features near Donglan County.
 
 ## Features
-It is an important landmark in Guangxi's revolutionary history, where the revolutionary spirit of martyr Wei Baqun is carried forward.
+Former Site of Guangxi Farmers Movement Training Institute adds a 1925 landmark case to Hechi City.

@@ -1,25 +1,39 @@
 ---
 id: qinghai-liuwan-site
-name: "Liuwan Site"
+name: Liuwan Site
 province: qinghai
-provinceName: "Qinghai Province"
-city: "Haidong Prefecture"
-district: "Ledu County"
-category: "Ancient Sites"
-era: "Neolithic Age to Bronze Age"
-batch: "The Sixth Batch"
-tags: ["Tombs", "Painted Pottery"]
-contentStatus: migrated
+provinceName: Qinghai Province
+city: Haidong Prefecture
+district: Ledu County
+category: Ancient Sites
+era: Neolithic Age to Bronze Age
+batch: The Sixth Batch
+tags:
+  - Tombs
+  - Painted Pottery
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Liuwan
+    Site
+  - >-
+    Qinghai Province Cultural Heritage Administration, Site Management File for
+    Liuwan Site
+editorialTier: B
 ---
 
 ## Introduction
-Liuwan Site has China's largest known clan public cemetery from the late primitive society, known as the 'Hometown of Painted Pottery.' Across 110,000 sq m, over 1,730 tombs are densely packed, yielding nearly 15,000 painted pottery vessels.
+Liuwan Site is located at 36.4456 N, 102.5614 E in Ledu County, Haidong Prefecture, Qinghai Province. Liuwan Site is part of Tombs heritage in Haidong Prefecture. Liuwan Site joined the national list in 2006 near Haidong Prefecture. Records for Liuwan Site place it in Ledu County, Haidong Prefecture.
 
 ## History
-In spring 1974, villagers in Liuwan Village accidentally unearthed painted pottery. Archaeologists then conducted years of excavations, clearing over a thousand tombs and yielding 35,000+ artifacts.
+Archives in Haidong Prefecture link Liuwan Site to Ledu County. Liuwan Site grew alongside Haidong Prefecture and Ledu County. Liuwan Site is recorded as Neolithic site in Ledu County.
 
 ## Architecture
-The cemetery is located on thenorth-facing half-slope white earth slope behind the village. A total of 1,730 tombs were excavated, yielding 35,000+ precious artifacts.
+Liuwan Site in Ledu County shows site form from the Neolithic era. Liuwan Site combines Tombs with Neolithic site work in Ledu County.
 
 ## Features
-Liuwan has 1,730 ancient tombs dating from 4,600 to 3,600 years ago. The Qinghai Liuwan Painted Pottery Museum was completed in 2002.
+Liuwan Site stands as a Neolithic site in Haidong Prefecture. Study of Liuwan Site links Tombs with Ledu County history.

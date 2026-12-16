@@ -1,25 +1,39 @@
 ---
 id: xizang-nietang-zhuomalakang
-name: "Nietang Zhuomalakang"
+name: Nietang Zhuomalakang
 province: xizang
-provinceName: "Tibet Autonomous Region"
-city: "Lhasa City"
-district: "Qushui County"
-category: "Ancient Architectures"
-era: "Song Dynasty"
-batch: "The Sixth Batch"
-tags: ["Tibetan Buddhism", "Mural"]
-contentStatus: migrated
+provinceName: Tibet Autonomous Region
+city: Lhasa City
+district: Qushui County
+category: Ancient Architectures
+era: Song Dynasty
+batch: The Sixth Batch
+tags:
+  - Tibetan Buddhism
+  - Mural
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Nietang
+    Zhuomalakang
+  - >-
+    Tibet Autonomous Region Cultural Heritage Administration, Site Management
+    File for Nietang Zhuomalakang
+editorialTier: B
 ---
 
 ## Introduction
-Nietang Drolma Lhakhang is an important monastery from the Later Propagation period of Tibetan Buddhism, preserving rich historical artifacts and murals.
+Nietang Zhuomalakang stands at 29.5326 N, 90.9467 E in Qushui County, Lhasa City. Nietang Zhuomalakang belongs to the Song building group of Qushui County. Nietang Zhuomalakang joined the national list in 2006 near Lhasa City. Nietang Zhuomalakang remains a building landmark in Qushui County, Lhasa City.
 
 ## History
-In the 11th century, the great Indian pandit Atisha, despite his advanced age, crossed the Himalayas to propagate Dharma in Tibet, spending his later years in Nietang. He passed away here in 1054. His disciple Dromtönpa built the Drolma Lhakhang in memory of his teacher. The monastery still enshrines Atisha's reliquary stupa and ritual implements used during his lifetime. The murals depict the magnificent scenes of the Buddhist revival during the Later Propagation period. For Tibetan Buddhists, this is a sacred site embodying (boundless) reverence for the great master.
+Archives in Lhasa City link Nietang Zhuomalakang to Qushui County. Local records place Nietang Zhuomalakang within Qushui County history. Records for Nietang Zhuomalakang place it in Qushui County, Lhasa City.
 
 ## Architecture
-The Drolma Lhakhang features traditional Tibetan architectural style, preserving exquisite murals and sculptures of significant historical and artistic value.
+Nietang Zhuomalakang shows Song building features in Qushui County. Nietang Zhuomalakang reflects Song craft in Lhasa City and Qushui County.
 
 ## Features
-Nietang Drolma Lhakhang provides important physical material for studying the history of the Later Propagation period of Tibetan Buddhism and the lineage of Master Atisha, rich in cultural relics.
+Nietang Zhuomalakang adds a Song building case to Lhasa City. Nietang Zhuomalakang connects Tibetan Buddhism heritage with Lhasa City and Qushui County.

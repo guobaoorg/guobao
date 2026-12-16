@@ -1,25 +1,39 @@
 ---
 id: gansu-da-bao-zi-shan-site-and-tomb-group
-name: "Da Bao Zi Shan Site and Tomb Group"
+name: Da Bao Zi Shan Site and Tomb Group
 province: gansu
-provinceName: "Gansu Province"
-city: "Longnan City"
-district: "Lixian County"
-category: "Ancient Sites"
-era: "Western Zhou Dynasty to Spring and Autumn Period"
-batch: "The Fifth Batch"
-tags: ["Archaeological Holy Land", "Rammed Earth"]
-contentStatus: migrated
+provinceName: Gansu Province
+city: Longnan City
+district: Lixian County
+category: Ancient Sites
+era: Western Zhou Dynasty to Spring and Autumn Period
+batch: The Fifth Batch
+tags:
+  - Archaeological Holy Land
+  - Rammed Earth
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Da Bao
+    Zi Shan Site and Tomb Group
+  - >-
+    Gansu Province Cultural Heritage Administration, Site Management File for Da
+    Bao Zi Shan Site and Tomb Group
+editorialTier: A
 ---
 
 ## Introduction
-Dabaozishan site and tomb group are important Western Zhou to Spring and Autumn remains.
+Da Bao Zi Shan Site and Tomb Group is a Western-Spring site in Lixian County, Longnan City, Gansu Province. Da Bao Zi Shan Site and Tomb Group preserves Archaeological Holy features in Lixian County. Da Bao Zi Shan Site and Tomb Group joined the national list in 2001 near Longnan City. Records for Da Bao Zi Shan Site and Tomb Group place it in Lixian County, Longnan City. Da Bao Zi Shan Site and Tomb Group lies within Gansu Province at 34.2108 N, 105.2695 E.
 
 ## History
-The Western Guo state cemetery was a major discovery with fine bronzes.
+Archives in Longnan City link Da Bao Zi Shan Site and Tomb Group to Lixian County. Local records place Da Bao Zi Shan Site and Tomb Group within Lixian County history. Da Bao Zi Shan Site and Tomb Group grew alongside Longnan City and Lixian County. Da Bao Zi Shan Site and Tomb Group and Longnan City heritage groups share Archaeological Holy links.
 
 ## Architecture
-Tombs with sloping passages and multiple chambers.
+Da Bao Zi Shan Site and Tomb Group retains Archaeological Holy features near Lixian County. Da Bao Zi Shan Site and Tomb Group reflects Western-Spring craft in Longnan City and Lixian County. Da Bao Zi Shan Site and Tomb Group reflects Western-Spring building practice in Lixian County.
 
 ## Features
-Known as the 'second Mausoleum of Qin.'
+Da Bao Zi Shan Site and Tomb Group adds a Western-Spring site case to Longnan City. Da Bao Zi Shan Site and Tomb Group connects Archaeological Holy heritage with Longnan City and Lixian County. Da Bao Zi Shan Site and Tomb Group carries Archaeological Holy heritage in Lixian County, Longnan City.

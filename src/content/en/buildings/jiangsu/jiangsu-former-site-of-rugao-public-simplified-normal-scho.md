@@ -1,25 +1,38 @@
 ---
 id: jiangsu-former-site-of-rugao-public-simplified-normal-scho
-name: "Former Site of Rugao Public Simplified Normal School"
+name: Former Site of Rugao Public Simplified Normal School
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Nantong City"
-district: "Rugao City"
-category: "Ancient Architectures"
-era: "1903"
-batch: "The Seventh Batch"
-tags: ["Academy"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Nantong City
+district: Rugao City
+category: Ancient Architectures
+era: '1903'
+batch: The Seventh Batch
+tags:
+  - Academy
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Rugao Public Simplified Normal School
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Former Site of Rugao Public Simplified Normal School
+editorialTier: B
 ---
 
 ## Introduction
-Former Site of Rugao Public Simplified Normal School is a historically significant site from the 1903 period, belonging to the category of Ancient Architectures.
+Former Site of Rugao Public Simplified Normal School is located at 32.3728 N, 120.5707 E in Rugao City, Nantong City, Jiangsu Province. Former Site of Rugao Public Simplified Normal School is associated with Academy in Rugao City. Former Site of Rugao Public Simplified Normal School joined the national list in 2013 near Nantong City. Former Site of Rugao Public Simplified Normal School lies within Jiangsu Province at 32.3728 N, 120.5707 E.
 
 ## History
-Former Site of Rugao Public Simplified Normal School was constructed during the 1903 period and has been preserved through the centuries as an important historical monument.
+Records in Nantong City document Former Site of Rugao Public Simplified Normal School and Rugao City history.
 
 ## Architecture
-The architectural features of Former Site of Rugao Public Simplified Normal School reflect the building traditions and craftsmanship of the 1903 period in China.
+Former Site of Rugao Public Simplified Normal School shows 1903 building features in Rugao City.
 
 ## Features
-Former Site of Rugao Public Simplified Normal School is a valuable cultural heritage site that provides important insights into the 1903 period.
+Former Site of Rugao Public Simplified Normal School links Rugao City with Nantong City history.

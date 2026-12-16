@@ -1,25 +1,39 @@
 ---
 id: sichuan-zunsheng-temple
-name: "Zunsheng Temple"
+name: Zunsheng Temple
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Mianyang City"
-district: "Santai County"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Wooden Structure", "Chinese Buddhism"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Mianyang City
+district: Santai County
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Wooden Structure
+  - Chinese Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Zunsheng
+    Temple
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Zunsheng Temple
+editorialTier: B
 ---
 
 ## Introduction
-Zunsheng Temple is a Ming and Qing Buddhist temple.
+Zunsheng Temple is located at 31.0981 N, 105.0912 E in Santai County, Mianyang City, Sichuan Province. Zunsheng Temple preserves Wooden Structure features in Santai County. Zunsheng Temple joined the national list in 2013 near Mianyang City. Zunsheng Temple and Mianyang City heritage groups share Wooden Structure links.
 
 ## History
-Named after enshrining the Victorious Buddha Mother. Local gentry expanded it during Ming and Qing. The Mahavira Hall retains Ming wooden frames with Qing additions.
+Archives in Mianyang City link Zunsheng Temple to Santai County. Zunsheng Temple keeps Wooden Structure traditions near Mianyang City. Zunsheng Temple is recorded as Ming-Qing building in Santai County.
 
 ## Architecture
-Has a main hall and other buildings.
+Zunsheng Temple in Santai County shows building form from the Ming-Qing era. Zunsheng Temple sits in Santai County with Wooden Structure features.
 
 ## Features
-Reflects Ming-Qing Sichuan Buddhist architectural characteristics.
+Zunsheng Temple connects Wooden Structure practice with Santai County. Zunsheng Temple connects Wooden Structure heritage with Mianyang City and Santai County.

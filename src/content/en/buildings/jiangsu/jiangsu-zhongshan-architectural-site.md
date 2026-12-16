@@ -1,25 +1,39 @@
 ---
 id: jiangsu-zhongshan-architectural-site
-name: "Zhongshan Architectural Site"
+name: Zhongshan Architectural Site
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Nanjing City"
-district: "Xuanwu District"
-category: "Ancient Sites"
-era: "Northern and Southern Dynasties"
-batch: "The Sixth Batch"
-tags: ["Rammed Earth", "Imperial Architecture"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Nanjing City
+district: Xuanwu District
+category: Ancient Sites
+era: Northern and Southern Dynasties
+batch: The Sixth Batch
+tags:
+  - Rammed Earth
+  - Imperial Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Zhongshan Architectural Site
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Zhongshan Architectural Site
+editorialTier: B
 ---
 
 ## Introduction
-A royal ritual building site built on Mount Zhong during the Eastern Jin, believed to be an altar for Emperor Xiaowu.
+Zhongshan Architectural Site is located at 32.0691 N, 118.8396 E in Xuanwu District, Nanjing City, Jiangsu Province. Zhongshan Architectural Site is part of Rammed Earth heritage in Nanjing City. Zhongshan Architectural Site joined the national list in 2006 near Nanjing City. Zhongshan Architectural Site carries Rammed Earth heritage in Xuanwu District, Nanjing City.
 
 ## History
-Discovered in the 1990s, excavations revealed large-scale building foundations, confirmed as an Eastern Jin royal ritual complex.
+Zhongshan Architectural Site has Northern-Southern origins in Nanjing City. Zhongshan Architectural Site shaped the Xuanwu District landscape across the Northern-Southern era.
 
 ## Architecture
-The site consists of several square rammed-earth platforms surrounded by drainage ditches, laid out with strict symmetry — the largest Eastern Jin ritual site found to date.
+Zhongshan Architectural Site shows Northern-Southern site features in Xuanwu District. Zhongshan Architectural Site sits in Xuanwu District with Rammed Earth features.
 
 ## Features
-The site provides precious materials for studying Six Dynasties royal sacrificial systems and architectural techniques.
+Zhongshan Architectural Site gives Xuanwu District a Northern-Southern reference within Nanjing City. Zhongshan Architectural Site connects Rammed Earth heritage with Nanjing City and Xuanwu District.

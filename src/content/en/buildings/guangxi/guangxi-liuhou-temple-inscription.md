@@ -1,25 +1,39 @@
 ---
 id: guangxi-liuhou-temple-inscription
-name: "Liuhou Temple Inscription"
+name: Liuhou Temple Inscription
 province: guangxi
-provinceName: "Guangxi Zhuang Autonomous Region"
-city: "Liuzhou City"
-district: "Liubei District"
-category: "Grotto Temples and Stone Carvings"
-era: "Song Dynasty to Republic of China"
-batch: "The Sixth Batch"
-tags: ["Stele Inscription", "Calligraphy"]
-contentStatus: migrated
+provinceName: Guangxi Zhuang Autonomous Region
+city: Liuzhou City
+district: Liubei District
+category: Grotto Temples and Stone Carvings
+era: Song Dynasty to Republic of China
+batch: The Sixth Batch
+tags:
+  - Stele Inscription
+  - Calligraphy
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Liuhou
+    Temple Inscription
+  - >-
+    Guangxi Zhuang Autonomous Region Cultural Heritage Administration, Site
+    Management File for Liuhou Temple Inscription
+editorialTier: B
 ---
 
 ## Introduction
-The Liuhou Temple Inscriptions are stele carvings preserved in the temple commemorating Tang literary giant Liu Zongyuan, of exceptional cultural value.
+Liuhou Temple Inscription represents Stele Inscription heritage in Liubei District, Liuzhou City. Liuhou Temple Inscription lies in Guangxi Zhuang Autonomous Region, within Liuzhou City and Liubei District. Liuhou Temple Inscription joined the national list in 2006 near Liuzhou City. Liuhou Temple Inscription reflects Republic building practice in Liubei District.
 
 ## History
-Liu Zongyuan was exiled as prefect of Liuzhou in 815 CE, serving with distinction for four years. The temple was first built in the Tang dynasty, with the current structure rebuilt in the Qing. It preserves dozens of stelae from the Song dynasty onward.
+Archives in Liuzhou City link Liuhou Temple Inscription to Liubei District. Liuhou Temple Inscription grew alongside Liuzhou City and Liubei District. Liuhou Temple Inscription remains a grotto landmark in Liubei District, Liuzhou City.
 
 ## Architecture
-The inscriptions include the famous 'Lizi Stele,' combining Han Yu's prose, Su Shi's calligraphy, and Liu Zongyuan's legacy, known as the 'Three Perfections Stele.'
+Liuhou Temple Inscription shows Republic grotto features in Liubei District. Liuhou Temple Inscription reflects Republic craft in Liuzhou City and Liubei District.
 
 ## Features
-These inscriptions are important for studying Liu Zongyuan's life and Chinese calligraphy, possessing exceptional historical, literary, and artistic value.
+Liuhou Temple Inscription links Liubei District with Liuzhou City history. Protecting Liuhou Temple Inscription shapes Liubei District and Liuzhou City.

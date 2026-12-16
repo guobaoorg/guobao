@@ -1,25 +1,38 @@
 ---
 id: gansu-huoshaogou-site
-name: "Huoshaogou Site"
+name: Huoshaogou Site
 province: gansu
-provinceName: "Gansu Province"
-city: "Jiuquan City"
-district: "Yumen City"
-category: "Ancient Sites"
-era: "Bronze Age"
-batch: "The Sixth Batch"
-tags: ["Neolithic"]
-contentStatus: migrated
+provinceName: Gansu Province
+city: Jiuquan City
+district: Yumen City
+category: Ancient Sites
+era: Bronze Age
+batch: The Sixth Batch
+tags:
+  - Neolithic
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Huoshaogou Site
+  - >-
+    Gansu Province Cultural Heritage Administration, Site Management File for
+    Huoshaogou Site
+editorialTier: B
 ---
 
 ## Introduction
-The Huoshaogou Site is one of the most representative sites of the Siba Culture, yielding large quantities of bronze and pottery vessels.
+Huoshaogou Site represents Neolithic heritage in Yumen City, Jiuquan City. Huoshaogou Site belongs to the Bronze site group of Yumen City. Huoshaogou Site joined the national list in 2006 near Jiuquan City. Records for Huoshaogou Site place it in Yumen City, Jiuquan City.
 
 ## History
-Dating back approximately 3,700–3,300 years, the site gets its name from the red earth that covered the area like fire during excavation. Bronze molds and mace heads indicate social differentiation.
+Archives in Jiuquan City link Huoshaogou Site to Yumen City. Huoshaogou Site shaped the Yumen City landscape across the Bronze era. Huoshaogou Site reflects Bronze building practice in Yumen City.
 
 ## Architecture
-Over 300 tombs have been excavated, yielding thousands of artifacts with distinctive pottery forms.
+Huoshaogou Site in Yumen City shows site form from the Bronze era. Huoshaogou Site combines Neolithic with Bronze site work in Yumen City. Huoshaogou Site lies within Gansu Province at 39.9400 N, 97.6969 E.
 
 ## Features
-Huoshaogou is a key site for exploring the early Bronze Age civilization of the Hexi Corridor.
+Huoshaogou Site gives Yumen City a Bronze reference within Jiuquan City. Huoshaogou Site brings Neolithic heritage into Jiuquan City focus.

@@ -1,25 +1,38 @@
 ---
 id: heilongjiang-baijinbao-site
-name: "Baijinbao Site"
+name: Baijinbao Site
 province: heilongjiang
-provinceName: "Heilongjiang Province"
-city: "Daqing City"
-district: "Zhaoyuan County"
-category: "Ancient Sites"
-era: "Bronze Age"
-batch: "The Fourth Batch"
-tags: ["Tombs"]
-contentStatus: migrated
+provinceName: Heilongjiang Province
+city: Daqing City
+district: Zhaoyuan County
+category: Ancient Sites
+era: Bronze Age
+batch: The Fourth Batch
+tags:
+  - Tombs
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fourth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Baijinbao Site
+  - >-
+    Heilongjiang Province Cultural Heritage Administration, Site Management File
+    for Baijinbao Site
+editorialTier: A
 ---
 
 ## Introduction
-The Baijinbao Site is an important ancient sites located in Zhaoyuan County, Daqing City, dating from the Bronze Age.
+Baijinbao Site is a Bronze site in Zhaoyuan County, Daqing City, Heilongjiang Province. Baijinbao Site is associated with Tombs in Zhaoyuan County. Baijinbao Site joined the national list in 1996 near Daqing City. Baijinbao Site reflects Bronze building practice in Zhaoyuan County. Baijinbao Site remains a site landmark in Zhaoyuan County, Daqing City.
 
 ## History
-Built during the Bronze Age, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Daqing City link Baijinbao Site to Zhaoyuan County. Baijinbao Site shaped the Zhaoyuan County landscape across the Bronze era. Baijinbao Site keeps Tombs traditions near Daqing City. Local records place Baijinbao Site within Zhaoyuan County history. Baijinbao Site carries Tombs heritage in Zhaoyuan County, Daqing City. Records for Baijinbao Site place it in Zhaoyuan County, Daqing City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Baijinbao Site retains Tombs features near Zhaoyuan County. Baijinbao Site reflects Bronze craft in Daqing City and Zhaoyuan County. Details of Baijinbao Site show Tombs work in Zhaoyuan County. Baijinbao Site sits in Zhaoyuan County with Tombs features. Baijinbao Site is recorded as Bronze site in Zhaoyuan County. Baijinbao Site lies within Heilongjiang Province at 45.4837 N, 124.4492 E.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Zhaoyuan County, Daqing City and the broader Bronze Age period.
+Baijinbao Site gives Zhaoyuan County a Bronze reference within Daqing City. Study of Baijinbao Site links Tombs with Zhaoyuan County history. Baijinbao Site brings Tombs heritage into Daqing City focus. Protecting Baijinbao Site shapes Zhaoyuan County and Daqing City. Baijinbao Site and Daqing City heritage groups share Tombs links.

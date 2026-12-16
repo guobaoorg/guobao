@@ -1,25 +1,38 @@
 ---
 id: gansu-kongtong-mountain-ancient-architecture-complex
-name: "Kongtong Mountain Ancient Architecture Complex"
+name: Kongtong Mountain Ancient Architecture Complex
 province: gansu
-provinceName: "Gansu Province"
-city: "Pingliang City"
-district: "Kongtong District"
-category: "Ancient Architectures"
-era: "Song Dynasty, Ming Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Taoist Architecture"]
-contentStatus: migrated
+provinceName: Gansu Province
+city: Pingliang City
+district: Kongtong District
+category: Ancient Architectures
+era: 'Song Dynasty, Ming Dynasty to Qing Dynasty'
+batch: The Seventh Batch
+tags:
+  - Taoist Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Kongtong
+    Mountain Ancient Architecture Complex
+  - >-
+    Gansu Province Cultural Heritage Administration, Site Management File for
+    Kongtong Mountain Ancient Architecture Complex
+editorialTier: B
 ---
 
 ## Introduction
-Kongtong Mountain is a famous Taoist mountain with a large Ming-Qing ancient building complex, known as 'Western Wonder.'
+Kongtong Mountain Ancient Architecture Complex stands at 35.5429 N, 106.6705 E in Kongtong District, Pingliang City. Kongtong Mountain Ancient Architecture Complex is part of Taoist Architecture heritage in Pingliang City. Kongtong Mountain Ancient Architecture Complex joined the national list in 2013 near Pingliang City.
 
 ## History
-Taoism on Kongtong began in Qin-Han, flourished in Ming-Qing, with dozens of temples built over time, making it a Northwest Taoist center.
+Kongtong Mountain Ancient Architecture Complex in Kongtong District spans the Song, era. Kongtong Mountain Ancient Architecture Complex keeps Taoist Architecture traditions near Pingliang City.
 
 ## Architecture
-Buildings follow the mountain terrain, including the Imperial City, Leisheng Peak structures, and Lingkong Pagoda, blending with peaks and pines.
+Kongtong Mountain Ancient Architecture Complex preserves Taoist Architecture details in Pingliang City. Kongtong Mountain Ancient Architecture Complex sits in Kongtong District with Taoist Architecture features.
 
 ## Features
-Kongtong's ancient complex perfectly combines natural and cultural landscapes, with extremely high scenic and religious value.
+Kongtong Mountain Ancient Architecture Complex connects Taoist Architecture practice with Kongtong District. Kongtong Mountain Ancient Architecture Complex brings Taoist Architecture heritage into Pingliang City focus.

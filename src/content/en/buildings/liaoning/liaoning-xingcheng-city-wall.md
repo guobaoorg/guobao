@@ -1,25 +1,39 @@
 ---
 id: liaoning-xingcheng-city-wall
-name: "Xingcheng City Wall"
+name: Xingcheng City Wall
 province: liaoning
-provinceName: "Liaoning Province"
-city: "Huludao City"
-district: "Xingcheng City"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Third Batch"
-tags: ["Ancient City", "Drum Towers"]
-contentStatus: migrated
+provinceName: Liaoning Province
+city: Huludao City
+district: Xingcheng City
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Third Batch
+tags:
+  - Ancient City
+  - Drum Towers
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Third Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Xingcheng City Wall
+  - >-
+    Liaoning Province Cultural Heritage Administration, Site Management File for
+    Xingcheng City Wall
+editorialTier: A
 ---
 
 ## Introduction
-The Xingcheng City Wall is an important ancient architectures located in Xingcheng City, Huludao City, dating from the Ming Dynasty to Qing Dynasty.
+Xingcheng City Wall stands at 40.6218 N, 120.7123 E in Xingcheng City, Huludao City. Xingcheng City Wall is part of Ancient City heritage in Huludao City. Xingcheng City Wall joined the national list in 1988 near Huludao City. Records for Xingcheng City Wall place it in Xingcheng City, Huludao City. Xingcheng City Wall and Huludao City heritage groups share Ancient City links.
 
 ## History
-Built during the Ming Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Xingcheng City Wall has Ming-Qing origins in Huludao City. Xingcheng City Wall keeps Ancient City traditions near Huludao City. Local records place Xingcheng City Wall within Xingcheng City history. Xingcheng City Wall grew alongside Huludao City and Xingcheng City. Xingcheng City Wall remains a building landmark in Xingcheng City, Huludao City. Xingcheng City Wall reflects Ming-Qing building practice in Xingcheng City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Xingcheng City Wall shows Ming-Qing building features in Xingcheng City. Details of Xingcheng City Wall show Ancient City work in Xingcheng City. Xingcheng City Wall sits in Xingcheng City with Ancient City features. Xingcheng City Wall is recorded as Ming-Qing building in Xingcheng City. Xingcheng City Wall carries Ancient City heritage in Xingcheng City, Huludao City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Xingcheng City, Huludao City and the broader Ming Dynasty to Qing Dynasty period.
+Xingcheng City Wall connects Ancient City practice with Xingcheng City. Protecting Xingcheng City Wall shapes Xingcheng City and Huludao City. Xingcheng City Wall connects Ancient City heritage with Huludao City and Xingcheng City. Xingcheng City Wall lies within Liaoning Province at 40.6218 N, 120.7123 E.

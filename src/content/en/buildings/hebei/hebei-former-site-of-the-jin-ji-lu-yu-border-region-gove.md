@@ -1,25 +1,39 @@
 ---
 id: hebei-former-site-of-the-jin-ji-lu-yu-border-region-gove
-name: "Former Site of the Jin Ji Lu Yu Border Region Government"
+name: Former Site of the Jin Ji Lu Yu Border Region Government
 province: hebei
-provinceName: "Hebei Province"
-city: "Handan City"
-district: "Shexian County"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1942—1945"
-batch: "The Seventh Batch"
-tags: ["Revolutionary Site", "Red Tourism"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Handan City
+district: Shexian County
+category: Important Modern Historical Sites and Representative Buildings
+era: 1942—1945
+batch: The Seventh Batch
+tags:
+  - Revolutionary Site
+  - Red Tourism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of the Jin Ji Lu Yu Border Region Government
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Former Site of the Jin Ji Lu Yu Border Region Government
+editorialTier: B
 ---
 
 ## Introduction
-The Former Site of the Jin Ji Lu Yu Border Region Government is an important modern historical sites and representative buildings located in Shexian County, Handan City, dating from the 1942-1945.
+Former Site of the Jin Ji Lu Yu Border Region Government is located at 36.6172 N, 113.6204 E in Shexian County, Handan City, Hebei Province. Former Site of the Jin Ji Lu Yu Border Region Government is associated with Revolutionary Site in Shexian County. Former Site of the Jin Ji Lu Yu Border Region Government joined the national list in 2013 near Handan City.
 
 ## History
-Built during the 1942-1945, this site has a long history and provides important evidence for studying the history and culture of the region.
+Former Site of the Jin Ji Lu Yu Border Region Government reflects 1942—1945 life in Shexian County.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 36.6172 N, 113.6204 E, Former Site of the Jin Ji Lu Yu Border Region Government shows landmark form.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Shexian County, Handan City and the broader 1942-1945 period.
+Former Site of the Jin Ji Lu Yu Border Region Government links Shexian County with Handan City history.

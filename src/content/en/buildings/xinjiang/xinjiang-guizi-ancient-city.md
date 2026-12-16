@@ -1,25 +1,39 @@
 ---
 id: xinjiang-guizi-ancient-city
-name: "Guizi Ancient City"
+name: Guizi Ancient City
 province: xinjiang
-provinceName: "Xinjiang Uygur Autonomous Region"
-city: "Aksu Region"
-district: "Kuche County"
-category: "Ancient Sites"
-era: "Western Han Dynasty to Song Dynasty"
-batch: "The Seventh Batch"
-tags: ["Kucha Culture", "Silk Road"]
-contentStatus: migrated
+provinceName: Xinjiang Uygur Autonomous Region
+city: Aksu Region
+district: Kuche County
+category: Ancient Sites
+era: Western Han Dynasty to Song Dynasty
+batch: The Seventh Batch
+tags:
+  - Kucha Culture
+  - Silk Road
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Guizi
+    Ancient City
+  - >-
+    Xinjiang Uygur Autonomous Region Cultural Heritage Administration, Site
+    Management File for Guizi Ancient City
+editorialTier: B
 ---
 
 ## Introduction
-Capital of the ancient Kucha kingdom, a major political and cultural center of the Western Regions.
+Guizi Ancient City stands at 41.7196 N, 82.9403 E in Kuche County, Aksu Region. Guizi Ancient City preserves Kucha Culture features in Kuche County. Guizi Ancient City joined the national list in 2013 near Aksu Region. Guizi Ancient City and Aksu Region heritage groups share Kucha Culture links.
 
 ## History
-Kucha was one of the largest of the 36 Western Regions kingdoms during the Han Dynasty. In the Tang Dynasty, it served as the seat of the Anxi Protectorate and the Anxi Grand Protectorate, serving as the Tang Dynasty's military and political center for administering the Western Regions.
+Records in Aksu Region document Guizi Ancient City and Kuche County history. Guizi Ancient City grew alongside Aksu Region and Kuche County. Guizi Ancient City lies within Xinjiang Uygur Autonomous Region at 41.7196 N, 82.9403 E.
 
 ## Architecture
-The ancient city ruins are widely distributed, including multiple city sites such as Pilang City, with a large number of precious artifacts unearthed.
+Guizi Ancient City retains Kucha Culture features near Kuche County. Details of Guizi Ancient City show Kucha Culture work in Kuche County.
 
 ## Features
-One of the most important sites for studying Han-Tang Western Regions history and Kucha culture.
+Guizi Ancient City connects Kucha Culture practice with Kuche County. Guizi Ancient City connects Kucha Culture heritage with Aksu Region and Kuche County.

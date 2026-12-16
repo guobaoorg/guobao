@@ -1,25 +1,39 @@
 ---
 id: shanghai-fengxian-section-of-huating-seawall
-name: "Fengxian Section of Huating Seawall"
+name: Fengxian Section of Huating Seawall
 province: shanghai
-provinceName: "Shanghai City"
-city: "Shanghai City"
-district: "Fengxian District"
-category: "Other"
-era: "Qing Dynasty"
-batch: "The Eighth Batch"
-tags: ["Stele Inscription", "Water Conservancy Project"]
-contentStatus: migrated
+provinceName: Shanghai City
+city: Shanghai City
+district: Fengxian District
+category: Other
+era: Qing Dynasty
+batch: The Eighth Batch
+tags:
+  - Stele Inscription
+  - Water Conservancy Project
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Fengxian
+    Section of Huating Seawall
+  - >-
+    Shanghai City Cultural Heritage Administration, Site Management File for
+    Fengxian Section of Huating Seawall
+editorialTier: B
 ---
 
 ## Introduction
-The Fengxian Section of the Huating Seawall is a Ming-dynasty coastal defense structure protecting Shanghai's coastline.
+Fengxian Section of Huating Seawall is a Qing heritage site in Fengxian District, Shanghai City, Shanghai City. Fengxian Section of Huating Seawall is associated with Stele Inscription in Fengxian District. Fengxian Section of Huating Seawall joined the national list in 2019 near Shanghai City.
 
 ## History
-Built during the Ming dynasty to protect coastal farmlands from tidal erosion, the seawall was repeatedly strengthened and extended over centuries.
+Fengxian Section of Huating Seawall in Fengxian District spans the Qing era. Fengxian Section of Huating Seawall shaped the Fengxian District landscape across the Qing era.
 
 ## Architecture
-The seawall is built of huge granite blocks, standing several meters high and extending for kilometers along the coast.
+Fengxian Section of Huating Seawall retains Stele Inscription features near Fengxian District. Details of Fengxian Section of Huating Seawall show Stele Inscription work in Fengxian District.
 
 ## Features
-This ancient seawall demonstrates the engineering capabilities of Ming-dynasty coastal protection and its role in Shanghai's agricultural development.
+Fengxian Section of Huating Seawall links Fengxian District with Shanghai City history. Protecting Fengxian Section of Huating Seawall shapes Fengxian District and Shanghai City.

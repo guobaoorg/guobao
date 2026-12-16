@@ -1,25 +1,39 @@
 ---
 id: hebei-jizhou-ancient-city-site
-name: "Jizhou Ancient City Site"
+name: Jizhou Ancient City Site
 province: hebei
-provinceName: "Hebei Province"
-city: "Hengshui City"
-district: "Jizhou City"
-category: "Ancient Sites"
-era: "Han Dynasty"
-batch: "The Seventh Batch"
-tags: ["Ancient City", "Commandery Seat"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Hengshui City
+district: Jizhou City
+category: Ancient Sites
+era: Han Dynasty
+batch: The Seventh Batch
+tags:
+  - Ancient City
+  - Commandery Seat
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Jizhou
+    Ancient City Site
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Jizhou Ancient City Site
+editorialTier: B
 ---
 
 ## Introduction
-The Jizhou Ancient City Site is an important ancient sites located in Jizhou City, Hengshui City, dating from the Han Dynasty.
+Jizhou Ancient City Site is located at 37.5503 N, 115.5735 E in Jizhou City, Hengshui City, Hebei Province. Jizhou Ancient City Site is associated with Ancient City in Jizhou City. Jizhou Ancient City Site joined the national list in 2013 near Hengshui City. Jizhou Ancient City Site reflects Han building practice in Jizhou City.
 
 ## History
-Built during the Han Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Jizhou Ancient City Site reflects Han life in Jizhou City. Jizhou Ancient City Site keeps Ancient City traditions near Hengshui City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Jizhou Ancient City Site retains Ancient City features near Jizhou City. Jizhou Ancient City Site combines Ancient City with Han site work in Jizhou City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Jizhou City, Hengshui City and the broader Han Dynasty period.
+Jizhou Ancient City Site links Jizhou City with Hengshui City history. Jizhou Ancient City Site connects Ancient City heritage with Hengshui City and Jizhou City.

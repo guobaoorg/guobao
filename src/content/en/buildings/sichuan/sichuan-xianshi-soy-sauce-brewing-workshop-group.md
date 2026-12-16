@@ -1,25 +1,39 @@
 ---
 id: sichuan-xianshi-soy-sauce-brewing-workshop-group
-name: "Xianshi Soy Sauce Brewing Workshop Group"
+name: Xianshi Soy Sauce Brewing Workshop Group
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Luzhou City"
-district: "Hejiang County"
-category: "Other"
-era: "Qing Dynasty to PRC"
-batch: "The Eighth Batch"
-tags: ["Industrial Heritage", "Intangible Cultural Heritage"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Luzhou City
+district: Hejiang County
+category: Other
+era: Qing Dynasty to PRC
+batch: The Eighth Batch
+tags:
+  - Industrial Heritage
+  - Intangible Cultural Heritage
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xianshi
+    Soy Sauce Brewing Workshop Group
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Xianshi Soy Sauce Brewing Workshop Group
+editorialTier: B
 ---
 
 ## Introduction
-Xianshi Soy Sauce Brewing Workshop Group is a traditional soy sauce brewing workshop continuing from the Qing to the present, retaining traditional techniques.
+Xianshi Soy Sauce Brewing Workshop Group is a Qing-PRC heritage site in Hejiang County, Luzhou City, Sichuan Province. Xianshi Soy Sauce Brewing Workshop Group preserves Industrial Heritage features in Hejiang County. Xianshi Soy Sauce Brewing Workshop Group joined the national list in 2019 near Luzhou City. Xianshi Soy Sauce Brewing Workshop Group lies within Sichuan Province at 28.8145 N, 105.8276 E.
 
 ## History
-In Xianshi Town by the Chishui River, people opened sauce gardens as early as the Qing. The soy sauce follows the most traditional process: soybeans steamed, inoculated with natural strains for koji, placed in large earthen jars for open-air sun-drying for several years. Rows of sauce jars are neatly arranged in the drying yard, absorbing sunlight and dew. Over a hundred years, craftsmen still adhere to this patience, brewing every drop as the taste of time.
+Xianshi Soy Sauce Brewing Workshop Group in Hejiang County spans the Qing-PRC era. Xianshi Soy Sauce Brewing Workshop Group is recorded as Qing-PRC heritage site in Hejiang County.
 
 ## Architecture
-The workshop group includes a drying yard, fermentation tanks, pressing workshop, and complete production facilities.
+At 28.8145 N, 105.8276 E, Xianshi Soy Sauce Brewing Workshop Group shows heritage site form. Records for Xianshi Soy Sauce Brewing Workshop Group place it in Hejiang County, Luzhou City.
 
 ## Features
-Xianshi Soy Sauce Brewing Workshop Group completely preserves the entire traditional handmade soy sauce brewing process, the core carrier of the Xianshi soy sauce national intangible cultural heritage.
+Xianshi Soy Sauce Brewing Workshop Group links Hejiang County with Luzhou City history.

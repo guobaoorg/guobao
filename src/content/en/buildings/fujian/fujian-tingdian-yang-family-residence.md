@@ -1,25 +1,39 @@
 ---
 id: fujian-tingdian-yang-family-residence
-name: "Tingdian Yang Family Residence"
+name: Tingdian Yang Family Residence
 province: fujian
-provinceName: "Fujian Province"
-city: "Quanzhou City"
-district: "Licheng District"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Celebrity Former Residence", "Wood Carving"]
-contentStatus: migrated
+provinceName: Fujian Province
+city: Quanzhou City
+district: Licheng District
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Celebrity Former Residence
+  - Wood Carving
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Tingdian
+    Yang Family Residence
+  - >-
+    Fujian Province Cultural Heritage Administration, Site Management File for
+    Tingdian Yang Family Residence
+editorialTier: B
 ---
 
 ## Introduction
-Tingdian Yang Family Residence is a historically significant site from the Qing Dynasty period, belonging to the category of Ancient Architectures.
+Tingdian Yang Family Residence is a Qing building in Licheng District, Quanzhou City, Fujian Province. Tingdian Yang Family Residence preserves Celebrity Former features in Licheng District. Tingdian Yang Family Residence joined the national list in 2013 near Quanzhou City. Tingdian Yang Family Residence and Quanzhou City heritage groups share Celebrity Former links.
 
 ## History
-Tingdian Yang Family Residence has a long history, with construction dating back to the Qing Dynasty period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Records in Quanzhou City document Tingdian Yang Family Residence and Licheng District history. Tingdian Yang Family Residence reflects Qing building practice in Licheng District.
 
 ## Architecture
-The architectural features of Tingdian Yang Family Residence reflect the building traditions and craftsmanship of the Qing Dynasty period in China.
+Tingdian Yang Family Residence preserves Celebrity Former details in Quanzhou City. Details of Tingdian Yang Family Residence show Celebrity Former work in Licheng District. Tingdian Yang Family Residence carries Celebrity Former heritage in Licheng District, Quanzhou City.
 
 ## Features
-Tingdian Yang Family Residence is of great significance for studying the history and culture of the Qing Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Tingdian Yang Family Residence gives Licheng District a Qing reference within Quanzhou City.

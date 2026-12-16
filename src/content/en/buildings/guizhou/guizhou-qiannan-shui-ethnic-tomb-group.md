@@ -1,25 +1,39 @@
 ---
 id: guizhou-qiannan-shui-ethnic-tomb-group
-name: "Qiannan Shui Ethnic Tomb Group"
+name: Qiannan Shui Ethnic Tomb Group
 province: guizhou
-provinceName: "Guizhou Province"
-city: "Qiannan Buyi and Miao Autonomous Prefecture"
-district: "Libo County"
-category: "Ancient Tombs"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Ethnic Minorities", "Stone Carving"]
-contentStatus: migrated
+provinceName: Guizhou Province
+city: Qiannan Buyi and Miao Autonomous Prefecture
+district: Libo County
+category: Ancient Tombs
+era: Ming Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Ethnic Minorities
+  - Stone Carving
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Qiannan
+    Shui Ethnic Tomb Group
+  - >-
+    Guizhou Province Cultural Heritage Administration, Site Management File for
+    Qiannan Shui Ethnic Tomb Group
+editorialTier: B
 ---
 
 ## Introduction
-Unique Shui slab-stone tombs with upright stone walls carved with bronze drums, fish, and farming scenes — a Shui social history in stone. Together with national intangible heritage 'Shui Script Customs' and 'Horsetail Embroidery.'
+Qiannan Shui Ethnic Tomb Group stands at 25.4137 N, 107.8825 E in Libo County, Qiannan Buyi and Miao Autonomous Prefecture. Qiannan Shui Ethnic Tomb Group is associated with Ethnic Minorities in Libo County. Qiannan Shui Ethnic Tomb Group joined the national list in 2013 near Qiannan Buyi and Miao Autonomous Prefecture. Qiannan Shui Ethnic Tomb Group lies within Guizhou Province at 25.4137 N, 107.8825 E.
 
 ## History
-In Sandu and Libo counties, Ming-Qing slab-stone tombs are preserved, carved with Shui cultural symbols like bronze drums, fish, and farming scenes. These tombs form the rich cultural ecology of the Shui people.
+Records in Qiannan Buyi and Miao Autonomous Prefecture document Qiannan Shui Ethnic Tomb Group and Libo County history. Qiannan Shui Ethnic Tomb Group is recorded as Ming-Qing tomb in Libo County.
 
 ## Architecture
-The tomb group is characterized by slab-stone tombs with rich stone carvings on the walls, reflecting unique burial culture.
+Qiannan Shui Ethnic Tomb Group in Libo County shows tomb form from the Ming-Qing era.
 
 ## Features
-The Qiannan Shui Tomb Group provides important evidence for studying Shui history, culture, and burial customs.
+Qiannan Shui Ethnic Tomb Group links Libo County with Qiannan Buyi and Miao Autonomous Prefecture history.

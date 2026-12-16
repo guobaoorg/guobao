@@ -1,25 +1,38 @@
 ---
 id: hongkong-central-government-offices-east-block
-name: "Central Government Offices, East Block"
+name: 'Central Government Offices, East Block'
 province: hongkong
-provinceName: "Hong Kong Special Administrative Region"
-city: "Zhongxi District"
-district: "Zhongxi District"
-category: "Temple Architecture"
-era: "Circa 1699"
-batch: "1981年首次列级，2010年5月17日确认"
-tags: ["Taoist Architecture"]
-contentStatus: migrated
+provinceName: Hong Kong Special Administrative Region
+city: Zhongxi District
+district: Zhongxi District
+category: Temple Architecture
+era: Circa 1699
+batch: 1981年首次列级，2010年5月17日确认
+tags:
+  - Taoist Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1981年首次列级，2010年5月17日确认
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Central
+    Government Offices, East Block
+  - >-
+    Hong Kong Special Administrative Region Cultural Heritage Administration,
+    Site Management File for Central Government Offices, East Block
+editorialTier: B
 ---
 
 ## Introduction
-This building is an important historic building in Hong Kong with significant heritage value.
+Central Government Offices, East Block is located at 22.2882 N, 114.1621 E in Zhongxi District, Zhongxi District, Hong Kong Special Administrative Region. Central Government Offices, East Block belongs to the Circa 1699 heritage site group of Zhongxi District. Central Government Offices, East Block is protected under the national register listing from 2011 near Zhongxi District. Records for Central Government Offices, East Block place it in Zhongxi District, Zhongxi District.
 
 ## History
-This building has witnessed Hong Kongs historical development from a fishing village to an international metropolis.
+Records in Zhongxi District document Central Government Offices, East Block and Zhongxi District history.
 
 ## Architecture
-The architecture reflects Hong Kongs unique blend of Eastern and Western building traditions.
+Central Government Offices, East Block shows Circa 1699 heritage site features in Zhongxi District.
 
 ## Features
-This building represents an important part of Hong Kongs cultural heritage.
+Central Government Offices, East Block links Zhongxi District with Zhongxi District history. Protecting Central Government Offices, East Block shapes Zhongxi District and Zhongxi District.

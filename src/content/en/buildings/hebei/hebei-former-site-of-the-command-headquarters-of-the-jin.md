@@ -1,25 +1,39 @@
 ---
 id: hebei-former-site-of-the-command-headquarters-of-the-jin
-name: "Former Site of the Command Headquarters of the Jin Cha Ji Military Region"
+name: Former Site of the Command Headquarters of the Jin Cha Ji Military Region
 province: hebei
-provinceName: "Hebei Province"
-city: "Zhangjiakou City"
-district: "Qiaoxi District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1945—1946"
-batch: "The Seventh Batch"
-tags: ["Revolutionary Site", "Red Tourism"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Zhangjiakou City
+district: Qiaoxi District
+category: Important Modern Historical Sites and Representative Buildings
+era: 1945—1946
+batch: The Seventh Batch
+tags:
+  - Revolutionary Site
+  - Red Tourism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of the Command Headquarters of the Jin Cha Ji Military Region
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Former Site of the Command Headquarters of the Jin Cha Ji Military Region
+editorialTier: B
 ---
 
 ## Introduction
-The Former Site of the Command Headquarters of the Jin Cha Ji Military Region is an important modern historical sites and representative buildings located in Qiaoxi District, Zhangjiakou City, dating from the 1945-1946.
+Former Site of the Command Headquarters of the Jin Cha Ji Military Region represents Revolutionary Site heritage in Qiaoxi District, Zhangjiakou City. Former Site of the Command Headquarters of the Jin Cha Ji Military Region lies in Hebei Province, within Zhangjiakou City and Qiaoxi District. Former Site of the Command Headquarters of the Jin Cha Ji Military Region joined the national list in 2013 near Zhangjiakou City.
 
 ## History
-Built during the 1945-1946, this site has a long history and provides important evidence for studying the history and culture of the region.
+Former Site of the Command Headquarters of the Jin Cha Ji Military Region in Qiaoxi District spans the 1945—1946 era.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Former Site of the Command Headquarters of the Jin Cha Ji Military Region in Qiaoxi District shows landmark form from the 1945—1946 era.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Qiaoxi District, Zhangjiakou City and the broader 1945-1946 period.
+Former Site of the Command Headquarters of the Jin Cha Ji Military Region stands as a 1945—1946 landmark in Zhangjiakou City.

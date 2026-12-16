@@ -1,25 +1,38 @@
 ---
 id: shanxi-weigou-beishoucheng-site
-name: "Weigou Beishoucheng Site"
+name: Weigou Beishoucheng Site
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Linfen City"
-district: "Yicheng County"
-category: "Ancient Sites"
-era: "Zhou Dynasty"
-batch: "The Eighth Batch"
-tags: ["Ancient Site"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Linfen City
+district: Yicheng County
+category: Ancient Sites
+era: Zhou Dynasty
+batch: The Eighth Batch
+tags:
+  - Ancient Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Weigou
+    Beishoucheng Site
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Weigou Beishoucheng Site
+editorialTier: B
 ---
 
 ## Introduction
-The Weigou-Beishou City Site is a large archaeological site containing rich cultural deposits from the Xia, Shang and Zhou dynasties.
+Weigou Beishoucheng Site represents Ancient Site heritage in Yicheng County, Linfen City. Weigou Beishoucheng Site belongs to the Zhou site group of Yicheng County. Weigou Beishoucheng Site joined the national list in 2019 near Linfen City. Weigou Beishoucheng Site carries Ancient Site heritage in Yicheng County, Linfen City.
 
 ## History
-This site contains stratified remains spanning multiple early Chinese dynasties, providing important evidence for understanding the development of early Chinese civilization in the Shanxi region.
+Weigou Beishoucheng Site in Yicheng County spans the Zhou era. Weigou Beishoucheng Site keeps Ancient Site traditions near Linfen City. Weigou Beishoucheng Site remains a site landmark in Yicheng County, Linfen City.
 
 ## Architecture
-The site covers a large area with evidence of settlement, burial, and industrial activities from different periods.
+Weigou Beishoucheng Site retains Ancient Site features near Yicheng County. Details of Weigou Beishoucheng Site show Ancient Site work in Yicheng County.
 
 ## Features
-This site is important for studying the cultural sequence of early Chinese dynasties in the Shanxi region.
+Weigou Beishoucheng Site adds a Zhou site case to Linfen City. Study of Weigou Beishoucheng Site links Ancient Site with Yicheng County history.

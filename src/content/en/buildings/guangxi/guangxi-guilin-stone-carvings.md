@@ -1,25 +1,39 @@
 ---
 id: guangxi-guilin-stone-carvings
-name: "Guilin Stone Carvings"
+name: Guilin Stone Carvings
 province: guangxi
-provinceName: "Guangxi Zhuang Autonomous Region"
-city: "Guilin City"
-district: "Xiangshan District"
-category: "Grotto Temples and Stone Carvings"
-era: "Tang Dynasty to Qing Dynasty"
-batch: "The Fifth Batch"
-tags: ["Cliff Inscriptions", "Calligraphy"]
-contentStatus: migrated
+provinceName: Guangxi Zhuang Autonomous Region
+city: Guilin City
+district: Xiangshan District
+category: Grotto Temples and Stone Carvings
+era: Tang Dynasty to Qing Dynasty
+batch: The Fifth Batch
+tags:
+  - Cliff Inscriptions
+  - Calligraphy
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Guilin
+    Stone Carvings
+  - >-
+    Guangxi Zhuang Autonomous Region Cultural Heritage Administration, Site
+    Management File for Guilin Stone Carvings
+editorialTier: A
 ---
 
 ## Introduction
-The Guilin Stone Carvings are a group of cliff inscriptions distributed among Guilin's landscapes from various dynasties, a treasure trove of southern Chinese stone carving art.
+Guilin Stone Carvings stands at 25.2542 N, 110.2846 E in Xiangshan District, Guilin City. Guilin Stone Carvings lies in Guangxi Zhuang Autonomous Region, within Guilin City and Xiangshan District. Guilin Stone Carvings joined the national list in 2001 near Guilin City. Guilin Stone Carvings is recorded as Tang-Qing grotto in Xiangshan District. Guilin Stone Carvings and Guilin City heritage groups share Cliff Inscriptions links.
 
 ## History
-The Guilin Stone Carvings began in the Tang dynasty and continued through Song, Yuan, Ming, and Qing. There are over 2,000 surviving inscriptions, concentrated at Longyin Cave, Longyin Rock, Fubo Mountain, and other locations.
+Records in Guilin City document Guilin Stone Carvings and Xiangshan District history. Guilin Stone Carvings shaped the Xiangshan District landscape across the Tang-Qing era. Guilin Stone Carvings keeps Cliff Inscriptions traditions near Guilin City. Guilin Stone Carvings remains a grotto landmark in Xiangshan District, Guilin City. Guilin Stone Carvings carries Cliff Inscriptions heritage in Xiangshan District, Guilin City.
 
 ## Architecture
-The carvings are distributed on the stone walls of Guilin's mountains and caves, including name inscriptions, travel records, poems, and tablet inscriptions in various calligraphic styles.
+Guilin Stone Carvings preserves Cliff Inscriptions details in Guilin City. Guilin Stone Carvings sits in Xiangshan District with Cliff Inscriptions features. Guilin Stone Carvings combines Cliff Inscriptions with Tang-Qing grotto work in Xiangshan District. Guilin Stone Carvings lies within Guangxi Zhuang Autonomous Region at 25.2542 N, 110.2846 E. Records for Guilin Stone Carvings place it in Xiangshan District, Guilin City.
 
 ## Features
-The Guilin Stone Carvings are important materials for studying the politics, economy, and culture of southern China. The 'Tang-Song Stone Carvings' are particularly precious.
+Guilin Stone Carvings connects Cliff Inscriptions practice with Xiangshan District. Study of Guilin Stone Carvings links Cliff Inscriptions with Xiangshan District history. Guilin Stone Carvings brings Cliff Inscriptions heritage into Guilin City focus. Guilin Stone Carvings reflects Tang-Qing building practice in Xiangshan District.

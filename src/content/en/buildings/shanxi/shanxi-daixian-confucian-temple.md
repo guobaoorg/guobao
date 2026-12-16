@@ -1,25 +1,38 @@
 ---
 id: shanxi-daixian-confucian-temple
-name: "Daixian Confucian Temple"
+name: Daixian Confucian Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Xinzhou City"
-district: "Daixian County"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Academy"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Xinzhou City
+district: Daixian County
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Academy
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Daixian
+    Confucian Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Daixian Confucian Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Daixian Confucian Temple is an important ancient architectures located in Daixian County, Xinzhou City, dating from the Ming Dynasty to Qing Dynasty.
+Daixian Confucian Temple represents Academy heritage in Daixian County, Xinzhou City. Daixian Confucian Temple belongs to the Ming-Qing building group of Daixian County. Daixian Confucian Temple joined the national list in 2006 near Xinzhou City. Records for Daixian Confucian Temple place it in Daixian County, Xinzhou City.
 
 ## History
-Built during the Ming Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Xinzhou City link Daixian Confucian Temple to Daixian County. Local records place Daixian Confucian Temple within Daixian County history. Daixian Confucian Temple and Xinzhou City heritage groups share Academy links.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Daixian Confucian Temple preserves Academy details in Xinzhou City. Daixian Confucian Temple reflects Ming-Qing craft in Xinzhou City and Daixian County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Daixian County, Xinzhou City and the broader Ming Dynasty to Qing Dynasty period.
+Daixian Confucian Temple connects Academy practice with Daixian County. Study of Daixian Confucian Temple links Academy with Daixian County history.

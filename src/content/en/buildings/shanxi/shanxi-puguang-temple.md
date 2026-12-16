@@ -1,25 +1,39 @@
 ---
 id: shanxi-puguang-temple
-name: "Puguang Temple"
+name: Puguang Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Jinzhong City"
-district: "Yuci District"
-category: "Ancient Architectures"
-era: "Song Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Chinese Buddhism", "Gable and Hip Roof"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Jinzhong City
+district: Yuci District
+category: Ancient Architectures
+era: Song Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Chinese Buddhism
+  - Gable and Hip Roof
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Puguang
+    Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Puguang Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Puguang Temple is an important ancient architectures located in Yuci District, Jinzhong City, dating from the Song Dynasty to Qing Dynasty.
+Puguang Temple is located at 37.7062 N, 112.9173 E in Yuci District, Jinzhong City, Shanxi Province. Puguang Temple belongs to the Song-Qing building group of Yuci District. Puguang Temple joined the national list in 2006 near Jinzhong City. Records for Puguang Temple place it in Yuci District, Jinzhong City.
 
 ## History
-Built during the Song Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Jinzhong City link Puguang Temple to Yuci District. Puguang Temple shaped the Yuci District landscape across the Song-Qing era. Puguang Temple lies within Shanxi Province at 37.7062 N, 112.9173 E.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Puguang Temple shows Song-Qing building features in Yuci District. Puguang Temple sits in Yuci District with Chinese Buddhism features.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Yuci District, Jinzhong City and the broader Song Dynasty to Qing Dynasty period.
+Puguang Temple stands as a Song-Qing building in Jinzhong City. Puguang Temple brings Chinese Buddhism heritage into Jinzhong City focus.

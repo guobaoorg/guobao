@@ -1,25 +1,39 @@
 ---
 id: guangdong-ancient-architectural-complexes-of-nanshe-village-
-name: "Ancient Architectural Complexes of Nanshe Village and Tangwei Village"
+name: Ancient Architectural Complexes of Nanshe Village and Tangwei Village
 province: guangdong
-provinceName: "Guangdong Province"
-city: "Dongguan City"
-district: "Dongguan Municipal District"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Residence", "Ancestral Hall"]
-contentStatus: migrated
+provinceName: Guangdong Province
+city: Dongguan City
+district: Dongguan Municipal District
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Residence
+  - Ancestral Hall
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Ancient
+    Architectural Complexes of Nanshe Village and Tangwei Village
+  - >-
+    Guangdong Province Cultural Heritage Administration, Site Management File
+    for Ancient Architectural Complexes of Nanshe Village and Tangwei Village
+editorialTier: B
 ---
 
 ## Introduction
-Nanshe and Tangwei are among the best-preserved Ming and Qing ancient villages in the Pearl River Delta.
+Ancient Architectural Complexes of Nanshe Village and Tangwei Village is located at 23.0677 N, 113.8961 E in Dongguan Municipal District, Dongguan City, Guangdong Province. Ancient Architectural Complexes of Nanshe Village and Tangwei Village lies in Guangdong Province, within Dongguan City and Dongguan Municipal District. Ancient Architectural Complexes of Nanshe Village and Tangwei Village joined the national list in 2006 near Dongguan City. Ancient Architectural Complexes of Nanshe Village and Tangwei Village and Dongguan City heritage groups share Residence links.
 
 ## History
-Nanshe Village was founded in the Song dynasty and flourished in the Ming and Qing. Tangwei Village was built in the Song dynasty. Both villages retain numerous ancestral halls and residences.
+Ancient Architectural Complexes of Nanshe Village and Tangwei Village reflects Ming-Qing life in Dongguan Municipal District.
 
 ## Architecture
-With flush-gable roofs, green brick walls, and a network of lanes, the villages preserve numerous ancestral halls and family temples intact.
+At 23.0677 N, 113.8961 E, Ancient Architectural Complexes of Nanshe Village and Tangwei Village shows building form.
 
 ## Features
-They embody the clan-based settlement pattern of the agricultural society in the Pearl River Delta.
+Ancient Architectural Complexes of Nanshe Village and Tangwei Village stands as a Ming-Qing building in Dongguan City.

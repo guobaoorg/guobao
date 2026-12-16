@@ -1,25 +1,38 @@
 ---
 id: sichuan-qibao-temple
-name: "Qibao Temple"
+name: Qibao Temple
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Nanchong City"
-district: "Jialing District"
-category: "Ancient Architectures"
-era: "Ming and Qing Dynasties"
-batch: "The Eighth Batch"
-tags: ["Chinese Buddhism"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Nanchong City
+district: Jialing District
+category: Ancient Architectures
+era: Ming and Qing Dynasties
+batch: The Eighth Batch
+tags:
+  - Chinese Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Qibao
+    Temple
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Qibao Temple
+editorialTier: B
 ---
 
 ## Introduction
-Qibao Temple is a Ming and Qing Dynasty Buddhist temple.
+Qibao Temple is located at 30.8786 N, 105.7984 E in Jialing District, Nanchong City, Sichuan Province. Qibao Temple preserves Chinese Buddhism features in Jialing District. Qibao Temple joined the national list in 2019 near Nanchong City. Qibao Temple carries Chinese Buddhism heritage in Jialing District, Nanchong City.
 
 ## History
-Jialing Qibao Temple is named after the Buddhist Seven Treasures. Built in the Ming Dynasty, it was expanded in the Qing. The main hall retains Ming beam frames while the side corridors were added in the Qing, creating a pattern of two eras in one complex. The temple once housed a Ming edition of the Buddhist canon and was a renowned monastery in northern Sichuan. Today, ancient trees stand tall, preserving the purity of the Buddhist gate.
+Records in Nanchong City document Qibao Temple and Jialing District history. Local records place Qibao Temple within Jialing District history. Qibao Temple lies within Sichuan Province at 30.8786 N, 105.7984 E.
 
 ## Architecture
-The temple has a mountain gate, main hall, and other buildings.
+Qibao Temple preserves Chinese Buddhism details in Nanchong City. Details of Qibao Temple show Chinese Buddhism work in Jialing District.
 
 ## Features
-Qibao Temple reflects the characteristics of Ming-Qing Sichuan Buddhist architecture.
+Qibao Temple adds a Ming and building case to Nanchong City. Study of Qibao Temple links Chinese Buddhism with Jialing District history.

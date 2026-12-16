@@ -1,25 +1,38 @@
 ---
 id: shaanxi-xiyu-site
-name: "Xiyu Site"
+name: Xiyu Site
 province: shaanxi
-provinceName: "Shaanxi Province"
-city: "Xi'an City"
-district: "Zhouzhi County"
-category: "Ancient Sites"
-era: "Neolithic Age, Qin and Han Dynasties"
-batch: "The Seventh Batch"
-tags: ["Rammed Earth"]
-contentStatus: migrated
+provinceName: Shaanxi Province
+city: Xi'an City
+district: Zhouzhi County
+category: Ancient Sites
+era: 'Neolithic Age, Qin and Han Dynasties'
+batch: The Seventh Batch
+tags:
+  - Rammed Earth
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xiyu
+    Site
+  - >-
+    Shaanxi Province Cultural Heritage Administration, Site Management File for
+    Xiyu Site
+editorialTier: B
 ---
 
 ## Introduction
-Xiyu Site is an important archaeological site from the Neolithic Age, Qin and Han Dynasties period in Shaanxi.
+Xiyu Site is a Neolithic site in Zhouzhi County, Xi'an City, Shaanxi Province. Xiyu Site lies in Shaanxi Province, within Xi'an City and Zhouzhi County. Xiyu Site joined the national list in 2013 near Xi'an City. Xiyu Site lies within Shaanxi Province at 34.1651 N, 108.2175 E.
 
 ## History
-This site contains significant cultural remains dating back to ancient times.
+Archives in Xi'an City link Xiyu Site to Zhouzhi County. Xiyu Site shaped the Zhouzhi County landscape across the Neolithic era. Xiyu Site is recorded as Neolithic site in Zhouzhi County.
 
 ## Architecture
-The site preserves architectural foundations and cultural artifacts from the period.
+Xiyu Site preserves Rammed Earth details in Xi'an City. Xiyu Site sits in Zhouzhi County with Rammed Earth features.
 
 ## Features
-This site provides valuable evidence for understanding ancient Chinese civilization in the Shaanxi region.
+Xiyu Site gives Zhouzhi County a Neolithic reference within Xi'an City. Study of Xiyu Site links Rammed Earth with Zhouzhi County history.

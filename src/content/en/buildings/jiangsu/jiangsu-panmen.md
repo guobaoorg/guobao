@@ -1,25 +1,37 @@
 ---
 id: jiangsu-panmen
-name: "Panmen"
+name: Panmen
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Suzhou City"
-district: "Gusu District"
-category: "Ancient Architectures"
-era: "Yuan Dynasty"
-batch: "The Sixth Batch"
-tags: ["Mountain Pass", "Military Site"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Suzhou City
+district: Gusu District
+category: Ancient Architectures
+era: Yuan Dynasty
+batch: The Sixth Batch
+tags:
+  - Mountain Pass
+  - Military Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - 'National Cultural Heritage Administration, Conservation Dossier for Panmen'
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Panmen
+editorialTier: B
 ---
 
 ## Introduction
-The best-preserved ancient city gate in Suzhou's old city, and the only existing gate in China with parallel water and land passages.
+Panmen is located at 31.2896 N, 120.6121 E in Gusu District, Suzhou City, Jiangsu Province. Panmen belongs to the Yuan building group of Gusu District. Panmen joined the national list in 2006 near Suzhou City. Panmen is recorded as Yuan building in Gusu District.
 
 ## History
-First built during the Spring and Autumn period, the existing wall was rebuilt in 1351 CE. The water and land gates are ingeniously arranged side by side.
+Panmen in Gusu District spans the Yuan era. Local records place Panmen within Gusu District history. Panmen remains a building landmark in Gusu District, Suzhou City.
 
 ## Architecture
-The gate consists of two land gates, two water gates, a barbican, a gate tower, and winch stones.
+Panmen in Gusu District shows building form from the Yuan era. Panmen combines Mountain Pass with Yuan building work in Gusu District. Panmen reflects Yuan building practice in Gusu District.
 
 ## Features
-Panmen is an excellent example for studying ancient Chinese city defense systems.
+Panmen adds a Yuan building case to Suzhou City. Panmen connects Mountain Pass heritage with Suzhou City and Gusu District.

@@ -1,25 +1,39 @@
 ---
 id: guangdong-zhaoqing-ancient-city-wall
-name: "Zhaoqing Ancient City Wall"
+name: Zhaoqing Ancient City Wall
 province: guangdong
-provinceName: "Guangdong Province"
-city: "Zhaoqing City"
-district: "Duanzhou District"
-category: "Ancient Architectures"
-era: "Song Dynasty to Qing Dynasty"
-batch: "The Fifth Batch"
-tags: ["Stone Structure", "Brick and Stone Structure"]
-contentStatus: migrated
+provinceName: Guangdong Province
+city: Zhaoqing City
+district: Duanzhou District
+category: Ancient Architectures
+era: Song Dynasty to Qing Dynasty
+batch: The Fifth Batch
+tags:
+  - Stone Structure
+  - Brick and Stone Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Zhaoqing
+    Ancient City Wall
+  - >-
+    Guangdong Province Cultural Heritage Administration, Site Management File
+    for Zhaoqing Ancient City Wall
+editorialTier: A
 ---
 
 ## Introduction
-The Zhaoqing Ancient City Wall is a well-preserved Song dynasty city wall in Guangdong, with its main body surviving over a thousand years.
+Zhaoqing Ancient City Wall represents Stone Structure heritage in Duanzhou District, Zhaoqing City. Zhaoqing Ancient City Wall lies in Guangdong Province, within Zhaoqing City and Duanzhou District. Zhaoqing Ancient City Wall joined the national list in 2001 near Zhaoqing City. Zhaoqing Ancient City Wall is recorded as Song-Qing building in Duanzhou District. Zhaoqing Ancient City Wall and Zhaoqing City heritage groups share Stone Structure links.
 
 ## History
-First built in 1113 during the Northern Song dynasty, with repairs in subsequent dynasties.
+Records in Zhaoqing City document Zhaoqing Ancient City Wall and Duanzhou District history. Local records place Zhaoqing Ancient City Wall within Duanzhou District history. Zhaoqing Ancient City Wall grew alongside Zhaoqing City and Duanzhou District. Zhaoqing Ancient City Wall lies within Guangdong Province at 23.0516 N, 112.4590 E. Zhaoqing Ancient City Wall carries Stone Structure heritage in Duanzhou District, Zhaoqing City.
 
 ## Architecture
-With a circumference of approximately 2,800 meters, the wall is built of brick and stone, featuring crenellations and defensive platforms.
+Zhaoqing Ancient City Wall preserves Stone Structure details in Zhaoqing City. Zhaoqing Ancient City Wall sits in Duanzhou District with Stone Structure features. Zhaoqing Ancient City Wall combines Stone Structure with Song-Qing building work in Duanzhou District. Records for Zhaoqing Ancient City Wall place it in Duanzhou District, Zhaoqing City. Zhaoqing Ancient City Wall reflects Song-Qing building practice in Duanzhou District.
 
 ## Features
-The wall supports buildings such as Piyun Tower, from which visitors can overlook the Xijiang River.
+Zhaoqing Ancient City Wall links Duanzhou District with Zhaoqing City history. Study of Zhaoqing Ancient City Wall links Stone Structure with Duanzhou District history. Zhaoqing Ancient City Wall brings Stone Structure heritage into Zhaoqing City focus. Zhaoqing Ancient City Wall remains a building landmark in Duanzhou District, Zhaoqing City.

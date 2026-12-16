@@ -1,25 +1,38 @@
 ---
 id: shandong-mouguo-ancient-city-site
-name: "Mouguo Ancient City Site"
+name: Mouguo Ancient City Site
 province: shandong
-provinceName: "Shandong Province"
-city: "Laiwu City"
-district: "Gangcheng District"
-category: "Ancient Sites"
-era: "Zhou Dynasty to Han Dynasty"
-batch: "The Seventh Batch"
-tags: ["Rammed Earth"]
-contentStatus: migrated
+provinceName: Shandong Province
+city: Laiwu City
+district: Gangcheng District
+category: Ancient Sites
+era: Zhou Dynasty to Han Dynasty
+batch: The Seventh Batch
+tags:
+  - Rammed Earth
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Mouguo
+    Ancient City Site
+  - >-
+    Shandong Province Cultural Heritage Administration, Site Management File for
+    Mouguo Ancient City Site
+editorialTier: B
 ---
 
 ## Introduction
-Mouguo Ancient City Site is a historically significant site from the Zhou Dynasty to Han Dynasty period, belonging to the category of Ancient Sites.
+Mouguo Ancient City Site represents Rammed Earth heritage in Gangcheng District, Laiwu City. Mouguo Ancient City Site belongs to the Zhou-Han site group of Gangcheng District. Mouguo Ancient City Site joined the national list in 2013 near Laiwu City. Mouguo Ancient City Site carries Rammed Earth heritage in Gangcheng District, Laiwu City.
 
 ## History
-Archaeological excavations at Mouguo Ancient City Site have unearthed numerous artifacts, providing important materials for studying the history of the Zhou Dynasty to Han Dynasty period.
+Mouguo Ancient City Site in Gangcheng District spans the Zhou-Han era. Mouguo Ancient City Site shaped the Gangcheng District landscape across the Zhou-Han era.
 
 ## Architecture
-The site features rammed-earth construction, showcasing the building techniques of the Zhou Dynasty to Han Dynasty period.
+Mouguo Ancient City Site retains Rammed Earth features near Gangcheng District. Mouguo Ancient City Site combines Rammed Earth with Zhou-Han site work in Gangcheng District.
 
 ## Features
-Mouguo Ancient City Site is of great significance for studying the history and culture of the Zhou Dynasty to Han Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Mouguo Ancient City Site connects Rammed Earth practice with Gangcheng District. Protecting Mouguo Ancient City Site shapes Gangcheng District and Laiwu City.

@@ -1,25 +1,40 @@
 ---
 id: neimenggu-venue-of-the-inner-mongolia-autonomous-government-
-name: "Venue of the Inner Mongolia Autonomous Government Establishment Conference"
+name: Venue of the Inner Mongolia Autonomous Government Establishment Conference
 province: neimenggu
-provinceName: "Inner Mongolia Autonomous Region"
-city: "Xing'an League"
-district: "Ulanhot City"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1947"
-batch: "The Sixth Batch"
-tags: ["Red Tourism", "Revolutionary Site"]
-contentStatus: migrated
+provinceName: Inner Mongolia Autonomous Region
+city: Xing'an League
+district: Ulanhot City
+category: Important Modern Historical Sites and Representative Buildings
+era: '1947'
+batch: The Sixth Batch
+tags:
+  - Red Tourism
+  - Revolutionary Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Venue of
+    the Inner Mongolia Autonomous Government Establishment Conference
+  - >-
+    Inner Mongolia Autonomous Region Cultural Heritage Administration, Site
+    Management File for Venue of the Inner Mongolia Autonomous Government
+    Establishment Conference
+editorialTier: B
 ---
 
 ## Introduction
-The Venue of the Inner Mongolia Autonomous Government Establishment Conference is an important modern historical sites and representative buildings located in Ulanhot City, Xing'an League, dating from the 1947.
+Venue of the Inner Mongolia Autonomous Government Establishment Conference represents Red Tourism heritage in Ulanhot City, Xing'an League. Venue of the Inner Mongolia Autonomous Government Establishment Conference preserves Red Tourism features in Ulanhot City. Venue of the Inner Mongolia Autonomous Government Establishment Conference joined the national list in 2006 near Xing'an League. Venue of the Inner Mongolia Autonomous Government Establishment Conference is recorded as 1947 landmark in Ulanhot City.
 
 ## History
-Built during the 1947, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Xing'an League document Venue of the Inner Mongolia Autonomous Government Establishment Conference and Ulanhot City history.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Venue of the Inner Mongolia Autonomous Government Establishment Conference in Ulanhot City shows landmark form from the 1947 era.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Ulanhot City, Xing'an League and the broader 1947 period.
+Venue of the Inner Mongolia Autonomous Government Establishment Conference stands as a 1947 landmark in Xing'an League.

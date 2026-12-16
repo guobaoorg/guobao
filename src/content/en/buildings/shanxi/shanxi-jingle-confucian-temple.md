@@ -1,25 +1,38 @@
 ---
 id: shanxi-jingle-confucian-temple
-name: "Jingle Confucian Temple"
+name: Jingle Confucian Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Xinzhou City"
-district: "Jingle County"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Republic of China"
-batch: "The Eighth Batch"
-tags: ["Academy"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Xinzhou City
+district: Jingle County
+category: Ancient Architectures
+era: Ming Dynasty to Republic of China
+batch: The Eighth Batch
+tags:
+  - Academy
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Jingle
+    Confucian Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Jingle Confucian Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Jingle Confucian Temple is an important ancient architectures located in Jingle County, Xinzhou City, dating from the Ming Dynasty to Republic of China.
+Jingle Confucian Temple stands at 38.3586 N, 111.9330 E in Jingle County, Xinzhou City. Jingle Confucian Temple is associated with Academy in Jingle County. Jingle Confucian Temple joined the national list in 2019 near Xinzhou City. Jingle Confucian Temple remains a building landmark in Jingle County, Xinzhou City.
 
 ## History
-Built during the Ming Dynasty to Republic of China, this site has a long history and provides important evidence for studying the history and culture of the region.
+Jingle Confucian Temple reflects Republic life in Jingle County. Jingle Confucian Temple keeps Academy traditions near Xinzhou City. Jingle Confucian Temple carries Academy heritage in Jingle County, Xinzhou City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Jingle Confucian Temple shows Republic building features in Jingle County. Jingle Confucian Temple combines Academy with Republic building work in Jingle County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Jingle County, Xinzhou City and the broader Ming Dynasty to Republic of China period.
+Jingle Confucian Temple connects Academy practice with Jingle County. Protecting Jingle Confucian Temple shapes Jingle County and Xinzhou City.

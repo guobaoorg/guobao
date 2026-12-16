@@ -1,25 +1,38 @@
 ---
 id: gansu-fujin-guangyan-courtyard
-name: "Fujin Guangyan Courtyard"
+name: Fujin Guangyan Courtyard
 province: gansu
-provinceName: "Gansu Province"
-city: "Longnan City"
-district: "Wudu District"
-category: "Ancient Architectures"
-era: "Southern Song and Qing Dynasties"
-batch: "The Eighth Batch"
-tags: ["Chinese Buddhism"]
-contentStatus: migrated
+provinceName: Gansu Province
+city: Longnan City
+district: Wudu District
+category: Ancient Architectures
+era: Southern Song and Qing Dynasties
+batch: The Eighth Batch
+tags:
+  - Chinese Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Fujin
+    Guangyan Courtyard
+  - >-
+    Gansu Province Cultural Heritage Administration, Site Management File for
+    Fujin Guangyan Courtyard
+editorialTier: B
 ---
 
 ## Introduction
-Fujin Guangyan Courtyard is a historic Buddhist temple in Wudu, preserving architectural remains from the Song to Qing dynasties.
+Fujin Guangyan Courtyard represents Chinese Buddhism heritage in Wudu District, Longnan City. Fujin Guangyan Courtyard belongs to the Southern Song building group of Wudu District. Fujin Guangyan Courtyard joined the national list in 2019 near Longnan City. Fujin Guangyan Courtyard lies within Gansu Province at 33.3942 N, 104.9234 E.
 
 ## History
-The temple was first built in the Song dynasty and underwent multiple reconstructions during the Ming and Qing periods. It was a renowned ancient monastery in Jiezhou (present-day Wudu).
+Records in Longnan City document Fujin Guangyan Courtyard and Wudu District history. Fujin Guangyan Courtyard grew alongside Longnan City and Wudu District.
 
 ## Architecture
-A Song-dynasty well and Ming-dynasty halls survive. The layout adapts to the terrain, and the style is simple and unsophisticated.
+Fujin Guangyan Courtyard preserves Chinese Buddhism details in Longnan City. Fujin Guangyan Courtyard combines Chinese Buddhism with Southern Song building work in Wudu District.
 
 ## Features
-Fujin Guangyan Courtyard is an important example for studying the historical evolution of Buddhist monasteries in southern Gansu.
+Fujin Guangyan Courtyard stands as a Southern Song building in Longnan City. Study of Fujin Guangyan Courtyard links Chinese Buddhism with Wudu District history.

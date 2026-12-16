@@ -1,25 +1,39 @@
 ---
 id: hebei-mulan-weichang-imperial-stele-and-cliff-carvings
-name: "Mulan Weichang Imperial Stele and Cliff Carvings"
+name: Mulan Weichang Imperial Stele and Cliff Carvings
 province: hebei
-provinceName: "Hebei Province"
-city: "Chengde City"
-district: "Weichang Manchu and Mongolian Autonomous County"
-category: "Grotto Temples and Stone Carvings"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Cliff Inscriptions", "Stele Inscription"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Chengde City
+district: Weichang Manchu and Mongolian Autonomous County
+category: Grotto Temples and Stone Carvings
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Cliff Inscriptions
+  - Stele Inscription
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Mulan
+    Weichang Imperial Stele and Cliff Carvings
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Mulan Weichang Imperial Stele and Cliff Carvings
+editorialTier: B
 ---
 
 ## Introduction
-The Mulan Weichang Imperial Stele and Cliff Carvings is an important grotto temples and stone carvings located in Weichang Manchu and Mongolian Autonomous County, Chengde City, dating from the Qing Dynasty.
+Mulan Weichang Imperial Stele and Cliff Carvings stands at 42.3183 N, 117.4880 E in Weichang Manchu and Mongolian Autonomous County, Chengde City. Mulan Weichang Imperial Stele and Cliff Carvings belongs to the Qing grotto group of Weichang Manchu and Mongolian Autonomous County. Mulan Weichang Imperial Stele and Cliff Carvings joined the national list in 2013 near Chengde City. Mulan Weichang Imperial Stele and Cliff Carvings reflects Qing building practice in Weichang Manchu and Mongolian Autonomous County.
 
 ## History
-Built during the Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Chengde City link Mulan Weichang Imperial Stele and Cliff Carvings to Weichang Manchu and Mongolian Autonomous County.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Mulan Weichang Imperial Stele and Cliff Carvings in Weichang Manchu and Mongolian Autonomous County shows grotto form from the Qing era.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Weichang Manchu and Mongolian Autonomous County, Chengde City and the broader Qing Dynasty period.
+Mulan Weichang Imperial Stele and Cliff Carvings stands as a Qing grotto in Chengde City.

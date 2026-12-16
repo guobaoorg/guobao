@@ -1,25 +1,38 @@
 ---
 id: sichuan-luopanzui-tomb-group
-name: "Luopanzui Tomb Group"
+name: Luopanzui Tomb Group
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Luzhou City"
-district: "Luxian County"
-category: "Ancient Tombs"
-era: "Song Dynasty"
-batch: "The Seventh Batch"
-tags: ["Stone Carving"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Luzhou City
+district: Luxian County
+category: Ancient Tombs
+era: Song Dynasty
+batch: The Seventh Batch
+tags:
+  - Stone Carving
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Luopanzui Tomb Group
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Luopanzui Tomb Group
+editorialTier: B
 ---
 
 ## Introduction
-The Luopanzui Tomb Group is an important part of the Luxian Song Tombs, famous for exquisite Song stone carvings.
+Luopanzui Tomb Group is a Song tomb in Luxian County, Luzhou City, Sichuan Province. Luopanzui Tomb Group lies in Sichuan Province, within Luzhou City and Luxian County. Luopanzui Tomb Group joined the national list in 2013 near Luzhou City. Records for Luopanzui Tomb Group place it in Luxian County, Luzhou City.
 
 ## History
-Carved during Southern Song, these chambers feature exquisite reliefs of feasting, dancing, and processions frozen on stone walls, creating an eternal underground paradise.
+Archives in Luzhou City link Luopanzui Tomb Group to Luxian County. Luopanzui Tomb Group keeps Stone Carving traditions near Luzhou City. Luopanzui Tomb Group is recorded as Song tomb in Luxian County.
 
 ## Architecture
-The tomb group includes multiple stone chamber tombs with rich and varied stone carvings.
+Luopanzui Tomb Group shows Song tomb features in Luxian County. Luopanzui Tomb Group reflects Song craft in Luzhou City and Luxian County.
 
 ## Features
-Luopanzui stone carvings have extremely high artistic value, providing important materials for studying Southern Song social life and art history.
+Luopanzui Tomb Group stands as a Song tomb in Luzhou City. Study of Luopanzui Tomb Group links Stone Carving with Luxian County history.

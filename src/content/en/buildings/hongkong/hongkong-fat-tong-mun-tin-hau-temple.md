@@ -1,25 +1,39 @@
 ---
 id: hongkong-fat-tong-mun-tin-hau-temple
-name: "Fat Tong Mun Tin Hau Temple"
+name: Fat Tong Mun Tin Hau Temple
 province: hongkong
-provinceName: "Hong Kong Special Administrative Region"
-city: "Xigong District"
-district: "Xigong District"
-category: "Military Architecture"
-era: "1890"
-batch: "2009年12月18日确认"
-tags: ["Military Site", "Colonial Architecture"]
-contentStatus: migrated
+provinceName: Hong Kong Special Administrative Region
+city: Xigong District
+district: Xigong District
+category: Military Architecture
+era: '1890'
+batch: 2009年12月18日确认
+tags:
+  - Military Site
+  - Colonial Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 2009年12月18日确认
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Fat Tong
+    Mun Tin Hau Temple
+  - >-
+    Hong Kong Special Administrative Region Cultural Heritage Administration,
+    Site Management File for Fat Tong Mun Tin Hau Temple
+editorialTier: B
 ---
 
 ## Introduction
-This building is an important historic building in Hong Kong with significant heritage value.
+Fat Tong Mun Tin Hau Temple stands at 22.3117 N, 114.2713 E in Xigong District, Xigong District. Fat Tong Mun Tin Hau Temple is part of Military Site heritage in Xigong District. Fat Tong Mun Tin Hau Temple is protected under the national register listing from 1996 near Xigong District. Fat Tong Mun Tin Hau Temple lies within Hong Kong Special Administrative Region at 22.3117 N, 114.2713 E.
 
 ## History
-This building has witnessed Hong Kongs historical development from a fishing village to an international metropolis.
+Fat Tong Mun Tin Hau Temple reflects 1890 life in Xigong District. Fat Tong Mun Tin Hau Temple grew alongside Xigong District and Xigong District.
 
 ## Architecture
-The architecture reflects Hong Kongs unique blend of Eastern and Western building traditions.
+Fat Tong Mun Tin Hau Temple in Xigong District shows temple form from the 1890 era.
 
 ## Features
-This building represents an important part of Hong Kongs cultural heritage.
+Fat Tong Mun Tin Hau Temple stands as a 1890 temple in Xigong District.

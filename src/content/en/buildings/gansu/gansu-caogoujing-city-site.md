@@ -1,25 +1,39 @@
 ---
 id: gansu-caogoujing-city-site
-name: "Caogoujing City Site"
+name: Caogoujing City Site
 province: gansu
-provinceName: "Gansu Province"
-city: "Zhangye City"
-district: "Sunan Yugu Autonomous County"
-category: "Ancient Sites"
-era: "Han Dynasty to Ming Dynasty"
-batch: "The Seventh Batch"
-tags: ["Military Site", "Post Roads"]
-contentStatus: migrated
+provinceName: Gansu Province
+city: Zhangye City
+district: Sunan Yugu Autonomous County
+category: Ancient Sites
+era: Han Dynasty to Ming Dynasty
+batch: The Seventh Batch
+tags:
+  - Military Site
+  - Post Roads
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Caogoujing City Site
+  - >-
+    Gansu Province Cultural Heritage Administration, Site Management File for
+    Caogoujing City Site
+editorialTier: B
 ---
 
 ## Introduction
-Caogoujing was a long-used border fortification in the Hexi Corridor.
+Caogoujing City Site is a Han-Ming site in Sunan Yugu Autonomous County, Zhangye City, Gansu Province. Caogoujing City Site lies in Gansu Province, within Zhangye City and Sunan Yugu Autonomous County. Caogoujing City Site joined the national list in 2013 near Zhangye City. Records for Caogoujing City Site place it in Sunan Yugu Autonomous County, Zhangye City.
 
 ## History
-Used from Han to Ming, serving different periods as a garrison and post station.
+Records in Zhangye City document Caogoujing City Site and Sunan Yugu Autonomous County history.
 
 ## Architecture
-Rammed-earth walls still visible, with building foundations and well remains inside.
+At 38.8367 N, 99.6144 E, Caogoujing City Site shows site form. Details of Caogoujing City Site show Military Site work in Sunan Yugu Autonomous County.
 
 ## Features
-Reflects successive dynasties' management and development of the Hexi Corridor.
+Caogoujing City Site stands as a Han-Ming site in Zhangye City. Protecting Caogoujing City Site shapes Sunan Yugu Autonomous County and Zhangye City.

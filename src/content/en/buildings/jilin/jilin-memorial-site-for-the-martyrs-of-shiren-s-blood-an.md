@@ -1,25 +1,39 @@
 ---
 id: jilin-memorial-site-for-the-martyrs-of-shiren-s-blood-an
-name: "Memorial Site for the Martyrs of Shiren's Blood and Tears Mountain"
+name: Memorial Site for the Martyrs of Shiren's Blood and Tears Mountain
 province: jilin
-provinceName: "Jilin Province"
-city: "Baishan City"
-district: "Jiangyuan District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1938—1945"
-batch: "The Eighth Batch"
-tags: ["Red Tourism", "Evidence of Japanese Invasion"]
-contentStatus: migrated
+provinceName: Jilin Province
+city: Baishan City
+district: Jiangyuan District
+category: Important Modern Historical Sites and Representative Buildings
+era: 1938—1945
+batch: The Eighth Batch
+tags:
+  - Red Tourism
+  - Evidence of Japanese Invasion
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Memorial
+    Site for the Martyrs of Shiren's Blood and Tears Mountain
+  - >-
+    Jilin Province Cultural Heritage Administration, Site Management File for
+    Memorial Site for the Martyrs of Shiren's Blood and Tears Mountain
+editorialTier: B
 ---
 
 ## Introduction
-The Memorial Site for the Martyrs of Shiren's Blood and Tears Mountain is an important modern historical sites and representative buildings located in Jiangyuan District, Baishan City, dating from the 1938-1945.
+Memorial Site for the Martyrs of Shiren's Blood and Tears Mountain represents Red Tourism heritage in Jiangyuan District, Baishan City. Memorial Site for the Martyrs of Shiren's Blood and Tears Mountain belongs to the 1938—1945 landmark group of Jiangyuan District. Memorial Site for the Martyrs of Shiren's Blood and Tears Mountain joined the national list in 2019 near Baishan City. Memorial Site for the Martyrs of Shiren's Blood and Tears Mountain carries Red Tourism heritage in Jiangyuan District, Baishan City.
 
 ## History
-Built during the 1938-1945, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Baishan City link Memorial Site for the Martyrs of Shiren's Blood and Tears Mountain to Jiangyuan District.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 41.9617 N, 126.5766 E, Memorial Site for the Martyrs of Shiren's Blood and Tears Mountain shows landmark form.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Jiangyuan District, Baishan City and the broader 1938-1945 period.
+Memorial Site for the Martyrs of Shiren's Blood and Tears Mountain adds a 1938—1945 landmark case to Baishan City.

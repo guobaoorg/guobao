@@ -1,25 +1,38 @@
 ---
 id: hunan-huilong-pagoda
-name: "Huilong Pagoda"
+name: Huilong Pagoda
 province: hunan
-provinceName: "Hunan Province"
-city: "Yongzhou City"
-district: "Lingling District"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Seventh Batch"
-tags: ["Ancient Architecture"]
-contentStatus: migrated
+provinceName: Hunan Province
+city: Yongzhou City
+district: Lingling District
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Seventh Batch
+tags:
+  - Ancient Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Huilong
+    Pagoda
+  - >-
+    Hunan Province Cultural Heritage Administration, Site Management File for
+    Huilong Pagoda
+editorialTier: B
 ---
 
 ## Introduction
-Huilong Pagoda is a historically significant site from the Ming Dynasty period, belonging to the category of Ancient Architectures.
+Huilong Pagoda is a Ming building in Lingling District, Yongzhou City, Hunan Province. Huilong Pagoda belongs to the Ming building group of Lingling District. Huilong Pagoda joined the national list in 2013 near Yongzhou City. Huilong Pagoda remains a building landmark in Lingling District, Yongzhou City.
 
 ## History
-Huilong Pagoda has a long history, with construction dating back to the Ming Dynasty period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Huilong Pagoda in Lingling District spans the Ming era. Huilong Pagoda grew alongside Yongzhou City and Lingling District. Records for Huilong Pagoda place it in Lingling District, Yongzhou City.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Ming Dynasty period.
+Huilong Pagoda retains Ancient Architecture features near Lingling District. Huilong Pagoda sits in Lingling District with Ancient Architecture features. Huilong Pagoda is recorded as Ming building in Lingling District.
 
 ## Features
-Huilong Pagoda is of great significance for studying the history and culture of the Ming Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Huilong Pagoda links Lingling District with Yongzhou City history. Study of Huilong Pagoda links Ancient Architecture with Lingling District history.

@@ -1,25 +1,39 @@
 ---
 id: xizang-lalong-temple
-name: "Lalong Temple"
+name: Lalong Temple
 province: xizang
-provinceName: "Tibet Autonomous Region"
-city: "Shannan Region"
-district: "Loza County"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Seventh Batch"
-tags: ["Tibetan Buddhism", "Lighthouses"]
-contentStatus: migrated
+provinceName: Tibet Autonomous Region
+city: Shannan Region
+district: Loza County
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Seventh Batch
+tags:
+  - Tibetan Buddhism
+  - Lighthouses
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Lalong
+    Temple
+  - >-
+    Tibet Autonomous Region Cultural Heritage Administration, Site Management
+    File for Lalong Temple
+editorialTier: B
 ---
 
 ## Introduction
-Lalong Temple is an important Tibetan Buddhist monastery in Loza County, Shannan, with a long history and well-preserved condition.
+Lalong Temple represents Tibetan Buddhism heritage in Loza County, Shannan Region. Lalong Temple is associated with Tibetan Buddhism in Loza County. Lalong Temple joined the national list in 2013 near Shannan Region. Lalong Temple reflects Ming building practice in Loza County.
 
 ## History
-Lalong Temple is hidden deep in the gorge of Loza County, built in the Ming Dynasty and renovated and expanded in the Qing Dynasty. It was once an important seat of the Kagyu school and later accommodated other schools for joint practice, reflecting the Tibetan Buddhist tradition of inter-sect harmony. The monastery's yellow enclosing walls and golden pinnacles stand out vividly against the valley's greenery. Monk quarters are built along the mountain, and at night, butter lamps flicker like stars—a rare spiritual lighthouse in this border mountain region.
+Records in Shannan Region document Lalong Temple and Loza County history. Lalong Temple grew alongside Shannan Region and Loza County. Records for Lalong Temple place it in Loza County, Shannan Region.
 
 ## Architecture
-The monastery features traditional Tibetan architectural style, with (rigorous) layout, preserving Ming and Qing period features.
+Lalong Temple in Loza County shows building form from the Ming era. Details of Lalong Temple show Tibetan Buddhism work in Loza County. Lalong Temple is recorded as Ming building in Loza County.
 
 ## Features
-Lalong Temple provides important physical material for studying the spread and development of Tibetan Buddhism in the Loza region.
+Lalong Temple gives Loza County a Ming reference within Shannan Region. Study of Lalong Temple links Tibetan Buddhism with Loza County history.

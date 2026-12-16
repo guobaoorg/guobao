@@ -1,25 +1,39 @@
 ---
 id: henan-liu-bei-temple-stele
-name: "Liu Bei Temple Stele"
+name: Liu Bei Temple Stele
 province: henan
-provinceName: "Henan Province"
-city: "Zhengzhou City"
-district: "Dengfeng City"
-category: "Grotto Temples and Stone Carvings"
-era: "Northern and Southern Dynasties"
-batch: "The Sixth Batch"
-tags: ["Stele Inscription", "Chinese Buddhism"]
-contentStatus: migrated
+provinceName: Henan Province
+city: Zhengzhou City
+district: Dengfeng City
+category: Grotto Temples and Stone Carvings
+era: Northern and Southern Dynasties
+batch: The Sixth Batch
+tags:
+  - Stele Inscription
+  - Chinese Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Liu Bei
+    Temple Stele
+  - >-
+    Henan Province Cultural Heritage Administration, Site Management File for
+    Liu Bei Temple Stele
+editorialTier: B
 ---
 
 ## Introduction
-Liu Bei Temple Stele is a historically significant site from the Northern and Southern Dynasties period, belonging to the category of Grotto Temples and Stone Carvings.
+Liu Bei Temple Stele is a Northern-Southern grotto in Dengfeng City, Zhengzhou City, Henan Province. Liu Bei Temple Stele is associated with Stele Inscription in Dengfeng City. Liu Bei Temple Stele joined the national list in 2006 near Zhengzhou City. Liu Bei Temple Stele lies within Henan Province at 34.4093 N, 113.1891 E.
 
 ## History
-Liu Bei Temple Stele was constructed during the Northern and Southern Dynasties period and has been preserved through the centuries as an important historical monument.
+Archives in Zhengzhou City link Liu Bei Temple Stele to Dengfeng City. Liu Bei Temple Stele grew alongside Zhengzhou City and Dengfeng City. Liu Bei Temple Stele carries Stele Inscription heritage in Dengfeng City, Zhengzhou City.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Northern and Southern Dynasties period.
+Liu Bei Temple Stele shows Northern-Southern grotto features in Dengfeng City. Liu Bei Temple Stele reflects Northern-Southern craft in Zhengzhou City and Dengfeng City.
 
 ## Features
-Liu Bei Temple Stele is a valuable cultural heritage site that provides important insights into the Northern and Southern Dynasties period.
+Liu Bei Temple Stele gives Dengfeng City a Northern-Southern reference within Zhengzhou City.

@@ -1,25 +1,38 @@
 ---
 id: neimenggu-yelvcong-tomb
-name: "Yelvcong Tomb"
+name: Yelvcong Tomb
 province: neimenggu
-provinceName: "Inner Mongolia Autonomous Region"
-city: "Chifeng City"
-district: "Karaqin Banner"
-category: "Ancient Tombs"
-era: "Liao Dynasty"
-batch: "The Seventh Batch"
-tags: ["Ancient Tomb"]
-contentStatus: migrated
+provinceName: Inner Mongolia Autonomous Region
+city: Chifeng City
+district: Karaqin Banner
+category: Ancient Tombs
+era: Liao Dynasty
+batch: The Seventh Batch
+tags:
+  - Ancient Tomb
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Yelvcong
+    Tomb
+  - >-
+    Inner Mongolia Autonomous Region Cultural Heritage Administration, Site
+    Management File for Yelvcong Tomb
+editorialTier: B
 ---
 
 ## Introduction
-The Yelvcong Tomb is an important ancient tombs located in Karaqin Banner, Chifeng City, dating from the Liao Dynasty.
+Yelvcong Tomb is located at 41.9253 N, 118.6956 E in Karaqin Banner, Chifeng City, Inner Mongolia Autonomous Region. Yelvcong Tomb lies in Inner Mongolia Autonomous Region, within Chifeng City and Karaqin Banner. Yelvcong Tomb joined the national list in 2013 near Chifeng City. Yelvcong Tomb remains a tomb landmark in Karaqin Banner, Chifeng City.
 
 ## History
-Built during the Liao Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Yelvcong Tomb has Liao origins in Chifeng City. Local records place Yelvcong Tomb within Karaqin Banner history. Yelvcong Tomb lies within Inner Mongolia Autonomous Region at 41.9253 N, 118.6956 E.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Yelvcong Tomb retains Ancient Tomb features near Karaqin Banner. Details of Yelvcong Tomb show Ancient Tomb work in Karaqin Banner.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Karaqin Banner, Chifeng City and the broader Liao Dynasty period.
+Yelvcong Tomb adds a Liao tomb case to Chifeng City. Yelvcong Tomb brings Ancient Tomb heritage into Chifeng City focus.

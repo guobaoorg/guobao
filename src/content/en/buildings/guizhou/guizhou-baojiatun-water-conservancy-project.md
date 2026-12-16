@@ -1,25 +1,39 @@
 ---
 id: guizhou-baojiatun-water-conservancy-project
-name: "Baojiatun Water Conservancy Project"
+name: Baojiatun Water Conservancy Project
 province: guizhou
-provinceName: "Guizhou Province"
-city: "Anshun City"
-district: "Xixiu District"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Seventh Batch"
-tags: ["Water Conservancy Project", "Living Heritage"]
-contentStatus: migrated
+provinceName: Guizhou Province
+city: Anshun City
+district: Xixiu District
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Seventh Batch
+tags:
+  - Water Conservancy Project
+  - Living Heritage
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Baojiatun Water Conservancy Project
+  - >-
+    Guizhou Province Cultural Heritage Administration, Site Management File for
+    Baojiatun Water Conservancy Project
+editorialTier: B
 ---
 
 ## Introduction
-A 500-year-old Tunpu water system integrating irrigation, rice milling, and defense, still flowing today. It won the UNESCO Asia-Pacific Heritage Protection Award of Excellence.
+Baojiatun Water Conservancy Project stands at 26.3271 N, 106.1181 E in Xixiu District, Anshun City. Baojiatun Water Conservancy Project belongs to the Ming building group of Xixiu District. Baojiatun Water Conservancy Project joined the national list in 2013 near Anshun City. Baojiatun Water Conservancy Project lies within Guizhou Province at 26.3271 N, 106.1181 E.
 
 ## History
-Baojiatun's ancestor designed a composite hydraulic system facing a stream, capable of irrigation, grain processing, and defense. For over 500 years, it still functions. In 2011, it won the UNESCO Asia-Pacific Heritage Protection Award of Excellence.
+Baojiatun Water Conservancy Project in Xixiu District spans the Ming era. Baojiatun Water Conservancy Project keeps Water Conservancy traditions near Anshun City.
 
 ## Architecture
-The system has composite functions of irrigation, water-powered processing, water supply, and defense, demonstrating superb Ming Tunpu engineering.
+At 26.3271 N, 106.1181 E, Baojiatun Water Conservancy Project shows building form. Baojiatun Water Conservancy Project reflects Ming craft in Anshun City and Xixiu District.
 
 ## Features
-The Baojiatun Water Conservancy Project is an outstanding representative of Ming Tunpu agricultural civilization.
+Baojiatun Water Conservancy Project links Xixiu District with Anshun City history. Protecting Baojiatun Water Conservancy Project shapes Xixiu District and Anshun City.

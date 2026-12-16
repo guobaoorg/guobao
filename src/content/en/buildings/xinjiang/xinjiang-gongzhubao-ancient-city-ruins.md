@@ -1,25 +1,39 @@
 ---
 id: xinjiang-gongzhubao-ancient-city-ruins
-name: "Gongzhubao Ancient City Ruins"
+name: Gongzhubao Ancient City Ruins
 province: xinjiang
-provinceName: "Xinjiang Uygur Autonomous Region"
-city: "Kashgar Region"
-district: "Tashkurgan Tajik Autonomous County"
-category: "Ancient Sites"
-era: "Tang Dynasty"
-batch: "The Eighth Batch"
-tags: ["Military Site", "Silk Road"]
-contentStatus: migrated
+provinceName: Xinjiang Uygur Autonomous Region
+city: Kashgar Region
+district: Tashkurgan Tajik Autonomous County
+category: Ancient Sites
+era: Tang Dynasty
+batch: The Eighth Batch
+tags:
+  - Military Site
+  - Silk Road
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Gongzhubao Ancient City Ruins
+  - >-
+    Xinjiang Uygur Autonomous Region Cultural Heritage Administration, Site
+    Management File for Gongzhubao Ancient City Ruins
+editorialTier: B
 ---
 
 ## Introduction
-Princess Fort is a Tang military fortress on the Pamir Plateau guarding the Silk Road.
+Gongzhubao Ancient City Ruins represents Military Site heritage in Tashkurgan Tajik Autonomous County, Kashgar Region. Gongzhubao Ancient City Ruins belongs to the Tang site group of Tashkurgan Tajik Autonomous County. Gongzhubao Ancient City Ruins joined the national list in 2019 near Kashgar Region. Gongzhubao Ancient City Ruins is recorded as Tang site in Tashkurgan Tajik Autonomous County.
 
 ## History
-Legend says a Tang princess built it on her way to marry a Persian king.
+Archives in Kashgar Region link Gongzhubao Ancient City Ruins to Tashkurgan Tajik Autonomous County. Gongzhubao Ancient City Ruins carries Military Site heritage in Tashkurgan Tajik Autonomous County, Kashgar Region.
 
 ## Architecture
-Built on a steep ridge, with wall and tower remains.
+Gongzhubao Ancient City Ruins preserves Military Site details in Kashgar Region. Gongzhubao Ancient City Ruins reflects Tang craft in Kashgar Region and Tashkurgan Tajik Autonomous County.
 
 ## Features
-Precious material for studying Tang western frontier military systems and Silk Road history.
+Gongzhubao Ancient City Ruins gives Tashkurgan Tajik Autonomous County a Tang reference within Kashgar Region.

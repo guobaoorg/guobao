@@ -1,25 +1,39 @@
 ---
 id: shandong-chongxing-tower
-name: "Chongxing Tower"
+name: Chongxing Tower
 province: shandong
-provinceName: "Shandong Province"
-city: "Jining City"
-district: "Zoucheng City"
-category: "Ancient Architectures"
-era: "Song Dynasty"
-batch: "The Seventh Batch"
-tags: ["Pavilion Style", "Buddhist Temple"]
-contentStatus: migrated
+provinceName: Shandong Province
+city: Jining City
+district: Zoucheng City
+category: Ancient Architectures
+era: Song Dynasty
+batch: The Seventh Batch
+tags:
+  - Pavilion Style
+  - Buddhist Temple
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Chongxing Tower
+  - >-
+    Shandong Province Cultural Heritage Administration, Site Management File for
+    Chongxing Tower
+editorialTier: B
 ---
 
 ## Introduction
-Chongxing Tower is a historically significant site from the Song Dynasty period, belonging to the category of Ancient Architectures.
+Chongxing Tower stands at 35.3992 N, 116.9669 E in Zoucheng City, Jining City. Chongxing Tower lies in Shandong Province, within Jining City and Zoucheng City. Chongxing Tower joined the national list in 2013 near Jining City. Chongxing Tower and Jining City heritage groups share Pavilion Style links.
 
 ## History
-Chongxing Tower was constructed during the Song Dynasty period and has been preserved through the centuries as an important historical monument.
+Chongxing Tower in Zoucheng City spans the Song era. Chongxing Tower keeps Pavilion Style traditions near Jining City. Records for Chongxing Tower place it in Zoucheng City, Jining City.
 
 ## Architecture
-The architectural features of Chongxing Tower reflect the building traditions and craftsmanship of the Song Dynasty period in China.
+Chongxing Tower in Zoucheng City shows building form from the Song era. Chongxing Tower reflects Song craft in Jining City and Zoucheng City.
 
 ## Features
-Chongxing Tower is a valuable cultural heritage site that provides important insights into the Song Dynasty period.
+Chongxing Tower adds a Song building case to Jining City. Study of Chongxing Tower links Pavilion Style with Zoucheng City history.

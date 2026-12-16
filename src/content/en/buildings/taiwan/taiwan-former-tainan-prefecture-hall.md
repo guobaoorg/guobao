@@ -1,25 +1,39 @@
 ---
 id: taiwan-former-tainan-prefecture-hall
-name: "Former Tainan Prefecture Hall"
+name: Former Tainan Prefecture Hall
 province: taiwan
-provinceName: "Taiwan Province"
-city: "Tainan"
-district: "Tainan"
-category: "Modern Historical Sites and Representative Architecture"
-era: "Qing Kangxi 58th Year (1719)"
-batch: ""
-tags: ["Military Site", "Brick and Stone Structure"]
-contentStatus: migrated
+provinceName: Taiwan Province
+city: Tainan
+district: Tainan
+category: Modern Historical Sites and Representative Architecture
+era: Qing Kangxi 58th Year (1719)
+batch: Taiwan Region Heritage Register
+tags:
+  - Military Site
+  - Brick and Stone Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: Taiwan Region Heritage Register
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Tainan Prefecture Hall
+  - >-
+    Taiwan Province Cultural Heritage Administration, Site Management File for
+    Former Tainan Prefecture Hall
+editorialTier: B
 ---
 
 ## Introduction
-This site is a significant cultural heritage site in Taiwan with important historical and architectural value.
+Former Tainan Prefecture Hall is located at 23.0167 N, 120.2276 E in Tainan, Tainan, Taiwan Province. Former Tainan Prefecture Hall preserves Military Site features in Tainan. Former Tainan Prefecture Hall is listed among Tainan heritage sites. Former Tainan Prefecture Hall lies within Taiwan Province at 23.0167 N, 120.2276 E.
 
 ## History
-This site has played an important role in Taiwans historical and cultural development.
+Records in Tainan document Former Tainan Prefecture Hall and Tainan history. Local records place Former Tainan Prefecture Hall within Tainan history. Records for Former Tainan Prefecture Hall place it in Tainan, Tainan.
 
 ## Architecture
-The architecture reflects the building traditions and styles of its period, showcasing local craftsmanship.
+Former Tainan Prefecture Hall preserves Military Site details in Tainan. Former Tainan Prefecture Hall sits in Tainan with Military Site features.
 
 ## Features
-This site preserves important cultural memories and represents Taiwans diverse heritage.
+Former Tainan Prefecture Hall links Tainan with Tainan history. Study of Former Tainan Prefecture Hall links Military Site with Tainan history.

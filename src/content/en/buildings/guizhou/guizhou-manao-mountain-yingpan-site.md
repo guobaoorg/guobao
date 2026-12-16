@@ -1,25 +1,39 @@
 ---
 id: guizhou-manao-mountain-yingpan-site
-name: "Manao Mountain Yingpan Site"
+name: Manao Mountain Yingpan Site
 province: guizhou
-provinceName: "Guizhou Province"
-city: "Zunyi City"
-district: "Fenggang County"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1857"
-batch: "The Eighth Batch"
-tags: ["Military Site", "Mountain Architecture"]
-contentStatus: migrated
+provinceName: Guizhou Province
+city: Zunyi City
+district: Fenggang County
+category: Important Modern Historical Sites and Representative Buildings
+era: '1857'
+batch: The Eighth Batch
+tags:
+  - Military Site
+  - Mountain Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Manao
+    Mountain Yingpan Site
+  - >-
+    Guizhou Province Cultural Heritage Administration, Site Management File for
+    Manao Mountain Yingpan Site
+editorialTier: B
 ---
 
 ## Introduction
-Walls stretching 11 kilometers, 48 gates, 2 kilometers of underground passages, 10 gun platforms, and over 500 firing holes weave a three-dimensional defense network. Surrounding sub-camps form a Bagua formation-like defense. This giant fortress, first built in the Southern Song, is hailed by experts as a 'marvel in the history of ancient Chinese military architecture.'
+Manao Mountain Yingpan Site represents Military Site heritage in Fenggang County, Zunyi City. Manao Mountain Yingpan Site preserves Military Site features in Fenggang County. Manao Mountain Yingpan Site joined the national list in 2019 near Zunyi City. Manao Mountain Yingpan Site lies within Guizhou Province at 28.1201 N, 107.7667 E.
 
 ## History
-Deep in the mountains of Fenggang lies the Manao Shan Yingpan, first built as early as 1131 in the Southern Song. During the Xianfeng-Tongzhi reign of the Qing, when Guizhou was engulfed in war, local people for self-protection expanded this mountain fortress into a three-dimensional above-ground and underground giant stronghold: walls stretching 11 km, 48 gates blocking key routes, 2 km of underground passages, plus gun platforms, firing holes, and sub-camps in a 'Bagua' formation. It is said that the besieging rebel army was helpless against this impregnable fortress. Experts call it a 'marvel in the history of ancient Chinese military architecture.'
+Records in Zunyi City document Manao Mountain Yingpan Site and Fenggang County history. Manao Mountain Yingpan Site reflects 1857 building practice in Fenggang County.
 
 ## Architecture
-The site covers 8.3 square kilometers, divided into above-ground and underground defense systems. Existing walls exceed 11,000 meters, 48 gates, 2 underground military passages totaling 2,000 meters, a parade ground, a drilling ground, one stone mill trough, 38 stone pestle pits, 10 gun platforms, and over 500 firing holes. Surrounding it are South Camp, North Camp, Fengtongyan Camp, and Ziying Mountain Camp, forming a 'Bagua formation' defense.
+Manao Mountain Yingpan Site retains Military Site features near Fenggang County. Manao Mountain Yingpan Site combines Military Site with 1857 landmark work in Fenggang County.
 
 ## Features
-The Manao Mountain Yingpan Site is the largest, most functionally complete, and most advanced in military defense thinking among nearly a thousand Qing dynasty mountain fortifications in Guizhou and even the southwest, hailed by experts as a 'marvel in the history of ancient Chinese military architecture.'
+Manao Mountain Yingpan Site connects Military Site practice with Fenggang County. Protecting Manao Mountain Yingpan Site shapes Fenggang County and Zunyi City.

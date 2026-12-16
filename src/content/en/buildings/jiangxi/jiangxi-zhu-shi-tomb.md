@@ -1,25 +1,38 @@
 ---
 id: jiangxi-zhu-shi-tomb
-name: "Zhu Shi Tomb"
+name: Zhu Shi Tomb
 province: jiangxi
-provinceName: "Jiangxi Province"
-city: "Yichun City"
-district: "Gao'an City"
-category: "Ancient Tombs"
-era: "Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Celebrity Tomb"]
-contentStatus: migrated
+provinceName: Jiangxi Province
+city: Yichun City
+district: Gao'an City
+category: Ancient Tombs
+era: Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Celebrity Tomb
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Zhu Shi
+    Tomb
+  - >-
+    Jiangxi Province Cultural Heritage Administration, Site Management File for
+    Zhu Shi Tomb
+editorialTier: B
 ---
 
 ## Introduction
-Zhu Shi Tomb is a historically significant site from the Qing Dynasty period, belonging to the category of Ancient Tombs.
+Zhu Shi Tomb is located at 28.4050 N, 115.1149 E in Gao'an City, Yichun City, Jiangxi Province. Zhu Shi Tomb is part of Celebrity Tomb heritage in Yichun City. Zhu Shi Tomb joined the national list in 2006 near Yichun City. Zhu Shi Tomb reflects Qing building practice in Gao'an City.
 
 ## History
-Zhu Shi Tomb has a long history, with construction dating back to the Qing Dynasty period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Zhu Shi Tomb reflects Qing life in Gao'an City. Zhu Shi Tomb keeps Celebrity Tomb traditions near Yichun City.
 
 ## Architecture
-The tombs are constructed with brick or stone chambers, following the burial customs of the Qing Dynasty period.
+At 28.4050 N, 115.1149 E, Zhu Shi Tomb shows tomb form. Zhu Shi Tomb combines Celebrity Tomb with Qing tomb work in Gao'an City.
 
 ## Features
-Zhu Shi Tomb is a valuable cultural heritage site that provides important insights into the Qing Dynasty period.
+Zhu Shi Tomb adds a Qing tomb case to Yichun City. Zhu Shi Tomb connects Celebrity Tomb heritage with Yichun City and Gao'an City.

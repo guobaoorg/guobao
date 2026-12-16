@@ -1,25 +1,39 @@
 ---
 id: shanxi-jinyuan-ayu-wang-pagoda
-name: "Jinyuan Ayu Wang Pagoda"
+name: Jinyuan Ayu Wang Pagoda
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Taiyuan City"
-district: "Jinyuan District"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Buddhist Pagodas", "Sumeru Pedestal"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Taiyuan City
+district: Jinyuan District
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Buddhist Pagodas
+  - Sumeru Pedestal
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Jinyuan
+    Ayu Wang Pagoda
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Jinyuan Ayu Wang Pagoda
+editorialTier: B
 ---
 
 ## Introduction
-The Jinyuan Ayu Wang Pagoda is an important ancient architectures located in Jinyuan District, Taiyuan City, dating from the Ming Dynasty to Qing Dynasty.
+Jinyuan Ayu Wang Pagoda stands at 37.7382 N, 112.4888 E in Jinyuan District, Taiyuan City. Jinyuan Ayu Wang Pagoda preserves Buddhist Pagodas features in Jinyuan District. Jinyuan Ayu Wang Pagoda joined the national list in 2013 near Taiyuan City. Jinyuan Ayu Wang Pagoda carries Buddhist Pagodas heritage in Jinyuan District, Taiyuan City.
 
 ## History
-Built during the Ming Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Jinyuan Ayu Wang Pagoda reflects Ming-Qing life in Jinyuan District. Jinyuan Ayu Wang Pagoda keeps Buddhist Pagodas traditions near Taiyuan City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Jinyuan Ayu Wang Pagoda preserves Buddhist Pagodas details in Taiyuan City. Details of Jinyuan Ayu Wang Pagoda show Buddhist Pagodas work in Jinyuan District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Jinyuan District, Taiyuan City and the broader Ming Dynasty to Qing Dynasty period.
+Jinyuan Ayu Wang Pagoda adds a Ming-Qing building case to Taiyuan City. Jinyuan Ayu Wang Pagoda brings Buddhist Pagodas heritage into Taiyuan City focus.

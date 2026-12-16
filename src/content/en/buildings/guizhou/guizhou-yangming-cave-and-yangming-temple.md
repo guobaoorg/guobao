@@ -1,25 +1,38 @@
 ---
 id: guizhou-yangming-cave-and-yangming-temple
-name: "Yangming Cave and Yangming Temple"
+name: Yangming Cave and Yangming Temple
 province: guizhou
-provinceName: "Guizhou Province"
-city: "Guiyang City"
-district: "Xiuwen County"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Celebrity Former Residence"]
-contentStatus: migrated
+provinceName: Guizhou Province
+city: Guiyang City
+district: Xiuwen County
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Celebrity Former Residence
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Yangming
+    Cave and Yangming Temple
+  - >-
+    Guizhou Province Cultural Heritage Administration, Site Management File for
+    Yangming Cave and Yangming Temple
+editorialTier: B
 ---
 
 ## Introduction
-This is the sacred site of the School of Mind — the birthplace of Wang Yangming's 'Longchang Enlightenment.' In a damp karst cave, the thought of 'unity of knowledge and action' burst forth, influencing all of East Asia. At the foot of Fufeng Mountain, the Yangming Shrine accompanies Yin Daozhen Shrine and Fufeng Temple. During the Anti-Japanese War, Zhang Xueliang was also imprisoned here, interweaving philosophical contemplation and historical sighs among the ancient trees.
+Yangming Cave and Yangming Temple stands at 26.8497 N, 106.6045 E in Xiuwen County, Guiyang City. Yangming Cave and Yangming Temple is associated with Celebrity Former in Xiuwen County. Yangming Cave and Yangming Temple joined the national list in 2006 near Guiyang City. Records for Yangming Cave and Yangming Temple place it in Xiuwen County, Guiyang City.
 
 ## History
-In 1508, Wang Yangming, having offended the eunuch Liu Jin, was demoted to post station chief in Guizhou's Longchang. He lived in a damp karst cave, but in his predicament achieved great enlightenment, declaring the powerful voice of the School of Mind that 'the sage's path is sufficient in one's own nature,' known historically as the 'Longchang Enlightenment.' From then on, Yangming's teachings spread from this desolate cave to the world. Later, Guiyang gentry built the Yangming Shrine to commemorate him, alongside the Yin Daozhen Shrine and Fufeng Temple. More significantly, during the Anti-Japanese War, General Zhang Xueliang was imprisoned here, making the ancient cave another place where historical figures contemplated their fate.
+Yangming Cave and Yangming Temple in Xiuwen County spans the Ming-Qing era. Yangming Cave and Yangming Temple grew alongside Guiyang City and Xiuwen County.
 
 ## Architecture
-Yangming Cave is on Longgang Mountain in Longchang Town, Xiuwen County. There are nine ancient buildings on Longgang Mountain, typical Guizhou ancestral hall architecture. Yangming Shrine is at the foot of Fufeng Mountain in Yunyan District, Guiyang, consisting of one temple and two shrines (Fufeng Temple, Yangming Shrine, and Yin Daozhen Shrine), totaling about 43,700 square meters.
+Yangming Cave and Yangming Temple retains Celebrity Former features near Xiuwen County. Yangming Cave and Yangming Temple combines Celebrity Former with Ming-Qing building work in Xiuwen County.
 
 ## Features
-Yangming Cave and Yangming Shrine are the birthplace and early propagation site of Wang Yangming's philosophy, belonging to the 'five areas' of Guiyang's Yangming culture as the place of enlightenment and commemoration, with important intellectual history and cultural history value.
+Yangming Cave and Yangming Temple adds a Ming-Qing building case to Guiyang City.

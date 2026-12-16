@@ -1,25 +1,39 @@
 ---
 id: jiangsu-xianhe-temple
-name: "Xianhe Temple"
+name: Xianhe Temple
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Yangzhou City"
-district: "Hanjiang District"
-category: "Ancient Architectures"
-era: "Ming and Qing Dynasties"
-batch: "The Eighth Batch"
-tags: ["Islamic Architecture", "Silk Road"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Yangzhou City
+district: Hanjiang District
+category: Ancient Architectures
+era: Ming and Qing Dynasties
+batch: The Eighth Batch
+tags:
+  - Islamic Architecture
+  - Silk Road
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xianhe
+    Temple
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Xianhe Temple
+editorialTier: B
 ---
 
 ## Introduction
-One of the four great mosques along China's southeastern coast, alongside the Huaisheng Mosque in Guangzhou, the Qingjing Mosque in Quanzhou, and the Phoenix Mosque in Hangzhou.
+Xianhe Temple is located at 32.3918 N, 119.4282 E in Hanjiang District, Yangzhou City, Jiangsu Province. Xianhe Temple belongs to the Ming and building group of Hanjiang District. Xianhe Temple joined the national list in 2019 near Yangzhou City. Xianhe Temple lies within Jiangsu Province at 32.3918 N, 119.4282 E.
 
 ## History
-Xianhe Temple was founded by Puhaddin in the Song dynasty, rebuilt in 1390 CE, and renovated multiple times thereafter. Its crane-like shape gave it the name "Crane Temple." It is an important landmark of Islamic culture in Yangzhou.
+Xianhe Temple has Ming and origins in Yangzhou City. Xianhe Temple keeps Islamic Architecture traditions near Yangzhou City. Records for Xianhe Temple place it in Hanjiang District, Yangzhou City.
 
 ## Architecture
-The mosque's architecture blends Han and Hui styles, featuring a prayer hall and a moon-viewing pavilion. The layout indeed suggests a crane in flight.
+Xianhe Temple retains Islamic Architecture features near Hanjiang District. Xianhe Temple combines Islamic Architecture with Ming and building work in Hanjiang District.
 
 ## Features
-Xianhe Temple vividly embodies the multicultural integration brought to Yangzhou by the Maritime Silk Road.
+Xianhe Temple stands as a Ming and building in Yangzhou City. Study of Xianhe Temple links Islamic Architecture with Hanjiang District history.

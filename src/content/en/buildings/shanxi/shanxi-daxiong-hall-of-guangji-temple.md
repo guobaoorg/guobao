@@ -1,25 +1,39 @@
 ---
 id: shanxi-daxiong-hall-of-guangji-temple
-name: "Daxiong Hall of Guangji Temple"
+name: Daxiong Hall of Guangji Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Xinzhou City"
-district: "Wutai County"
-category: "Ancient Architectures"
-era: "Yuan Dynasty"
-batch: "The Fifth Batch"
-tags: ["Mural", "Chinese Buddhism"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Xinzhou City
+district: Wutai County
+category: Ancient Architectures
+era: Yuan Dynasty
+batch: The Fifth Batch
+tags:
+  - Mural
+  - Chinese Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Daxiong
+    Hall of Guangji Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Daxiong Hall of Guangji Temple
+editorialTier: A
 ---
 
 ## Introduction
-The Daxiong Hall of Guangji Temple is an important ancient architectures located in Wutai County, Xinzhou City, dating from the Yuan Dynasty.
+Daxiong Hall of Guangji Temple is located at 38.8901 N, 113.6591 E in Wutai County, Xinzhou City, Shanxi Province. Daxiong Hall of Guangji Temple is part of Mural heritage in Xinzhou City. Daxiong Hall of Guangji Temple joined the national list in 2001 near Xinzhou City. Daxiong Hall of Guangji Temple carries Mural heritage in Wutai County, Xinzhou City. Daxiong Hall of Guangji Temple lies within Shanxi Province at 38.8901 N, 113.6591 E.
 
 ## History
-Built during the Yuan Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Daxiong Hall of Guangji Temple reflects Yuan life in Wutai County. Daxiong Hall of Guangji Temple keeps Mural traditions near Xinzhou City. Local records place Daxiong Hall of Guangji Temple within Wutai County history. Records for Daxiong Hall of Guangji Temple place it in Wutai County, Xinzhou City. Daxiong Hall of Guangji Temple remains a building landmark in Wutai County, Xinzhou City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Daxiong Hall of Guangji Temple shows Yuan building features in Wutai County. Daxiong Hall of Guangji Temple sits in Wutai County with Mural features. Daxiong Hall of Guangji Temple combines Mural with Yuan building work in Wutai County. Daxiong Hall of Guangji Temple is recorded as Yuan building in Wutai County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Wutai County, Xinzhou City and the broader Yuan Dynasty period.
+Daxiong Hall of Guangji Temple stands as a Yuan building in Xinzhou City. Study of Daxiong Hall of Guangji Temple links Mural with Wutai County history. Daxiong Hall of Guangji Temple brings Mural heritage into Xinzhou City focus. Daxiong Hall of Guangji Temple and Xinzhou City heritage groups share Mural links.

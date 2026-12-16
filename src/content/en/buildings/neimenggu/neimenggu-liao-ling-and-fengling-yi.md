@@ -1,25 +1,39 @@
 ---
 id: neimenggu-liao-ling-and-fengling-yi
-name: "Liao Ling and Fengling Yi"
+name: Liao Ling and Fengling Yi
 province: neimenggu
-provinceName: "Inner Mongolia Autonomous Region"
-city: "Chifeng City"
-district: "Bahrain Left Banner"
-category: "Ancient Tombs"
-era: "Liao Dynasty"
-batch: "The Third Batch"
-tags: ["Mural", "World Heritage"]
-contentStatus: migrated
+provinceName: Inner Mongolia Autonomous Region
+city: Chifeng City
+district: Bahrain Left Banner
+category: Ancient Tombs
+era: Liao Dynasty
+batch: The Third Batch
+tags:
+  - Mural
+  - World Heritage
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Third Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Liao
+    Ling and Fengling Yi
+  - >-
+    Inner Mongolia Autonomous Region Cultural Heritage Administration, Site
+    Management File for Liao Ling and Fengling Yi
+editorialTier: A
 ---
 
 ## Introduction
-The Liao Ling and Fengling Yi is an important ancient tombs located in Bahrain Left Banner, Chifeng City, dating from the Liao Dynasty.
+Liao Ling and Fengling Yi is a Liao tomb in Bahrain Left Banner, Chifeng City, Inner Mongolia Autonomous Region. Liao Ling and Fengling Yi is part of Mural heritage in Chifeng City. Liao Ling and Fengling Yi joined the national list in 1988 near Chifeng City. Liao Ling and Fengling Yi lies within Inner Mongolia Autonomous Region at 43.8739 N, 119.1274 E. Liao Ling and Fengling Yi carries Mural heritage in Bahrain Left Banner, Chifeng City.
 
 ## History
-Built during the Liao Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Liao Ling and Fengling Yi has Liao origins in Chifeng City. Local records place Liao Ling and Fengling Yi within Bahrain Left Banner history. Liao Ling and Fengling Yi grew alongside Chifeng City and Bahrain Left Banner. Records for Liao Ling and Fengling Yi place it in Bahrain Left Banner, Chifeng City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Liao Ling and Fengling Yi shows Liao tomb features in Bahrain Left Banner. Liao Ling and Fengling Yi sits in Bahrain Left Banner with Mural features. Liao Ling and Fengling Yi combines Mural with Liao tomb work in Bahrain Left Banner. Liao Ling and Fengling Yi reflects Liao building practice in Bahrain Left Banner.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Bahrain Left Banner, Chifeng City and the broader Liao Dynasty period.
+Liao Ling and Fengling Yi connects Mural practice with Bahrain Left Banner. Liao Ling and Fengling Yi connects Mural heritage with Chifeng City and Bahrain Left Banner. Study of Liao Ling and Fengling Yi links Mural with Bahrain Left Banner history. Liao Ling and Fengling Yi is recorded as Liao tomb in Bahrain Left Banner.

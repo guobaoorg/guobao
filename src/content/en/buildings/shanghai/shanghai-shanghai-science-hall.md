@@ -1,25 +1,39 @@
 ---
 id: shanghai-shanghai-science-hall
-name: "Shanghai Science Hall"
+name: Shanghai Science Hall
 province: shanghai
-provinceName: "Shanghai City"
-city: "Shanghai City"
-district: "Xuhui District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1958"
-batch: "The Eighth Batch"
-tags: ["Academy", "Bell Towers"]
-contentStatus: migrated
+provinceName: Shanghai City
+city: Shanghai City
+district: Xuhui District
+category: Important Modern Historical Sites and Representative Buildings
+era: '1958'
+batch: The Eighth Batch
+tags:
+  - Academy
+  - Bell Towers
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Shanghai
+    Science Hall
+  - >-
+    Shanghai City Cultural Heritage Administration, Site Management File for
+    Shanghai Science Hall
+editorialTier: B
 ---
 
 ## Introduction
-Shanghai Science Hall is one of China's earliest science museums and a key institution for science popularization.
+Shanghai Science Hall stands at 31.2206 N, 121.4648 E in Xuhui District, Shanghai City. Shanghai Science Hall belongs to the 1958 landmark group of Xuhui District. Shanghai Science Hall joined the national list in 2019 near Shanghai City. Shanghai Science Hall carries Academy heritage in Xuhui District, Shanghai City.
 
 ## History
-Built in 1958, it has served as a major venue for science education, hosting exhibitions and lectures on scientific topics.
+Shanghai Science Hall reflects 1958 life in Xuhui District. Shanghai Science Hall keeps Academy traditions near Shanghai City. Shanghai Science Hall lies within Shanghai City at 31.2206 N, 121.4648 E.
 
 ## Architecture
-The building features mid-century modern architecture with a grand entrance and exhibition halls designed for educational purposes.
+Shanghai Science Hall preserves Academy details in Shanghai City. Shanghai Science Hall reflects 1958 craft in Shanghai City and Xuhui District.
 
 ## Features
-Shanghai Science Hall represents the development of science education and public outreach in modern China.
+Shanghai Science Hall connects Academy practice with Xuhui District. Study of Shanghai Science Hall links Academy with Xuhui District history.

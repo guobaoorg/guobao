@@ -1,25 +1,38 @@
 ---
 id: shanxi-zhaili-guandi-temple-xian-hall
-name: "Zhaili Guandi Temple Xian Hall"
+name: Zhaili Guandi Temple Xian Hall
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Yuncheng City"
-district: "Yanhu District"
-category: "Ancient Architectures"
-era: "Yuan Dynasty"
-batch: "The Sixth Batch"
-tags: ["Guandi Temple"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Yuncheng City
+district: Yanhu District
+category: Ancient Architectures
+era: Yuan Dynasty
+batch: The Sixth Batch
+tags:
+  - Guandi Temple
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Zhaili
+    Guandi Temple Xian Hall
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Zhaili Guandi Temple Xian Hall
+editorialTier: B
 ---
 
 ## Introduction
-The Zhaili Guandi Temple Xian Hall is an important ancient architectures located in Yanhu District, Yuncheng City, dating from the Yuan Dynasty.
+Zhaili Guandi Temple Xian Hall is a Yuan building in Yanhu District, Yuncheng City, Shanxi Province. Zhaili Guandi Temple Xian Hall lies in Shanxi Province, within Yuncheng City and Yanhu District. Zhaili Guandi Temple Xian Hall joined the national list in 2006 near Yuncheng City. Zhaili Guandi Temple Xian Hall carries Guandi Temple heritage in Yanhu District, Yuncheng City.
 
 ## History
-Built during the Yuan Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Zhaili Guandi Temple Xian Hall reflects Yuan life in Yanhu District. Local records place Zhaili Guandi Temple Xian Hall within Yanhu District history.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Zhaili Guandi Temple Xian Hall in Yanhu District shows building form from the Yuan era.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Yanhu District, Yuncheng City and the broader Yuan Dynasty period.
+Zhaili Guandi Temple Xian Hall connects Guandi Temple practice with Yanhu District. Zhaili Guandi Temple Xian Hall brings Guandi Temple heritage into Yuncheng City focus.

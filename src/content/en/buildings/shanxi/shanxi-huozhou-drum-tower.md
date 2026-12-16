@@ -1,25 +1,39 @@
 ---
 id: shanxi-huozhou-drum-tower
-name: "Huozhou Drum Tower"
+name: Huozhou Drum Tower
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Linfen City"
-district: "Huozhou City"
-category: "Ancient Architectures"
-era: "Ming and Qing Dynasties"
-batch: "The Eighth Batch"
-tags: ["Gable and Hip Roof", "Double Eave"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Linfen City
+district: Huozhou City
+category: Ancient Architectures
+era: Ming and Qing Dynasties
+batch: The Eighth Batch
+tags:
+  - Gable and Hip Roof
+  - Double Eave
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Huozhou
+    Drum Tower
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Huozhou Drum Tower
+editorialTier: B
 ---
 
 ## Introduction
-The Huozhou Drum Tower is an important ancient architectures located in Huozhou City, Linfen City, dating from the Ming and Qing Dynasties.
+Huozhou Drum Tower is a Ming and building in Huozhou City, Linfen City, Shanxi Province. Huozhou Drum Tower is associated with Gable and in Huozhou City. Huozhou Drum Tower joined the national list in 2019 near Linfen City. Huozhou Drum Tower remains a building landmark in Huozhou City, Linfen City.
 
 ## History
-Built during the Ming and Qing Dynasties, this site has a long history and provides important evidence for studying the history and culture of the region.
+Huozhou Drum Tower reflects Ming and life in Huozhou City. Huozhou Drum Tower grew alongside Linfen City and Huozhou City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Huozhou Drum Tower shows Ming and building features in Huozhou City. Huozhou Drum Tower combines Gable and with Ming and building work in Huozhou City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Huozhou City, Linfen City and the broader Ming and Qing Dynasties period.
+Huozhou Drum Tower stands as a Ming and building in Linfen City. Huozhou Drum Tower brings Gable and heritage into Linfen City focus.

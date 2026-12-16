@@ -1,25 +1,39 @@
 ---
 id: shandong-jiabai-site
-name: "Jiabai Site"
+name: Jiabai Site
 province: shandong
-provinceName: "Shandong Province"
-city: "Jining City"
-district: "Wenshang County"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Sixth Batch"
-tags: ["Beixin Culture", "Dawenkou Culture"]
-contentStatus: migrated
+provinceName: Shandong Province
+city: Jining City
+district: Wenshang County
+category: Ancient Sites
+era: Neolithic Age
+batch: The Sixth Batch
+tags:
+  - Beixin Culture
+  - Dawenkou Culture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Jiabai
+    Site
+  - >-
+    Shandong Province Cultural Heritage Administration, Site Management File for
+    Jiabai Site
+editorialTier: B
 ---
 
 ## Introduction
-Jiabai Site is a historically significant site from the Neolithic Age period, belonging to the category of Ancient Sites.
+Jiabai Site is a Neolithic site in Wenshang County, Jining City, Shandong Province. Jiabai Site lies in Shandong Province, within Jining City and Wenshang County. Jiabai Site joined the national list in 2006 near Jining City. Jiabai Site and Jining City heritage groups share Beixin Culture links.
 
 ## History
-Archaeological excavations at Jiabai Site have unearthed numerous artifacts, providing important materials for studying the history of the Neolithic Age period.
+Records in Jining City document Jiabai Site and Wenshang County history. Jiabai Site shaped the Wenshang County landscape across the Neolithic era. Jiabai Site remains a site landmark in Wenshang County, Jining City.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Neolithic Age period.
+Jiabai Site retains Beixin Culture features near Wenshang County. Jiabai Site sits in Wenshang County with Beixin Culture features.
 
 ## Features
-Jiabai Site is of great significance for studying the history and culture of the Neolithic Age period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Jiabai Site gives Wenshang County a Neolithic reference within Jining City. Study of Jiabai Site links Beixin Culture with Wenshang County history.

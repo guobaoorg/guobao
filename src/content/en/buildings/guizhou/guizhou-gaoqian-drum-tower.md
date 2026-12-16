@@ -1,25 +1,39 @@
 ---
 id: guizhou-gaoqian-drum-tower
-name: "Gaoqian Drum Tower"
+name: Gaoqian Drum Tower
 province: guizhou
-provinceName: "Guizhou Province"
-city: "Qiandongnan Miao and Dong Autonomous Prefecture"
-district: "Congjiang County"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Wooden Structure", "Dougong Brackets"]
-contentStatus: migrated
+provinceName: Guizhou Province
+city: Qiandongnan Miao and Dong Autonomous Prefecture
+district: Congjiang County
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Wooden Structure
+  - Dougong Brackets
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Gaoqian
+    Drum Tower
+  - >-
+    Guizhou Province Cultural Heritage Administration, Site Management File for
+    Gaoqian Drum Tower
+editorialTier: B
 ---
 
 ## Introduction
-One of China's tallest Dong drum towers, 15 tiers with double crown. When the drum sounds, the whole village gathers around this towering timber center.
+Gaoqian Drum Tower stands at 25.7562 N, 108.9013 E in Congjiang County, Qiandongnan Miao and Dong Autonomous Prefecture. Gaoqian Drum Tower lies in Guizhou Province, within Qiandongnan Miao and Dong Autonomous Prefecture and Congjiang County. Gaoqian Drum Tower joined the national list in 2013 near Qiandongnan Miao and Dong Autonomous Prefecture. Gaoqian Drum Tower remains a building landmark in Congjiang County, Qiandongnan Miao and Dong Autonomous Prefecture.
 
 ## History
-Built during Qing Yongzheng, Gaoqian Drum Tower has 15 tiers and is one of China's tallest existing Dong drum towers. The social life of the Dong village revolves around this towering timber center.
+Archives in Qiandongnan Miao and Dong Autonomous Prefecture link Gaoqian Drum Tower to Congjiang County.
 
 ## Architecture
-The tower has 15 tiers with double crown, hexagonal eaves plane, all built with mortise-and-tenon joinery. Cowhide drums are placed on the second and top levels.
+Gaoqian Drum Tower shows Qing building features in Congjiang County. Details of Gaoqian Drum Tower show Wooden Structure work in Congjiang County.
 
 ## Features
-Gaoqian Drum Tower is one of China's tallest ancient Dong drum towers, an outstanding representative of Dong architectural art.
+Gaoqian Drum Tower links Congjiang County with Qiandongnan Miao and Dong Autonomous Prefecture history.

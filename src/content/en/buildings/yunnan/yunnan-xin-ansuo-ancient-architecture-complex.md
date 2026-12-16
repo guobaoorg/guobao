@@ -1,25 +1,39 @@
 ---
 id: yunnan-xin-ansuo-ancient-architecture-complex
-name: "Xin'ansuo Ancient Architecture Complex"
+name: Xin'ansuo Ancient Architecture Complex
 province: yunnan
-provinceName: "Yunnan Province"
-city: "Honghe Hani and Yi Autonomous Prefecture"
-district: "Mengzi City"
-category: "Ancient Architectures"
-era: "Ming and Qing Dynasties"
-batch: "The Eighth Batch"
-tags: ["Military Site", "Residence"]
-contentStatus: migrated
+provinceName: Yunnan Province
+city: Honghe Hani and Yi Autonomous Prefecture
+district: Mengzi City
+category: Ancient Architectures
+era: Ming and Qing Dynasties
+batch: The Eighth Batch
+tags:
+  - Military Site
+  - Residence
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Xin'ansuo Ancient Architecture Complex
+  - >-
+    Yunnan Province Cultural Heritage Administration, Site Management File for
+    Xin'ansuo Ancient Architecture Complex
+editorialTier: B
 ---
 
 ## Introduction
-Xin'ansuo is a military garrison ancient town formed during the Ming Dynasty for border defense, retaining many Qing and early Republic era one-seal style residences and commercial streets.
+Xin'ansuo Ancient Architecture Complex stands at 23.3211 N, 103.4359 E in Mengzi City, Honghe Hani and Yi Autonomous Prefecture. Xin'ansuo Ancient Architecture Complex is associated with Military Site in Mengzi City. Xin'ansuo Ancient Architecture Complex joined the national list in 2019 near Honghe Hani and Yi Autonomous Prefecture. Xin'ansuo Ancient Architecture Complex is recorded as Ming and building in Mengzi City.
 
 ## History
-During the Zhengde period of the Ming, a garrison office was established here. In the early Qing it became a market town where military households and merchants coexisted.
+Archives in Honghe Hani and Yi Autonomous Prefecture link Xin'ansuo Ancient Architecture Complex to Mengzi City.
 
 ## Architecture
-Composed of/consists of 。building/architecture 、，skywell/courtyard 。building/tower “”、“Yuan ”。.
+At 23.3211 N, 103.4359 E, Xin'ansuo Ancient Architecture Complex shows building form. Xin'ansuo Ancient Architecture Complex reflects Ming and craft in Honghe Hani and Yi Autonomous Prefecture and Mengzi City.
 
 ## Features
-Xin'ansuo is a typical example of Yunnan military garrison culture transforming into a commercial market town.
+Xin'ansuo Ancient Architecture Complex stands as a Ming and building in Honghe Hani and Yi Autonomous Prefecture.

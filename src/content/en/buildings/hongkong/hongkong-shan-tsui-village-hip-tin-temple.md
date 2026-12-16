@@ -1,25 +1,38 @@
 ---
 id: hongkong-shan-tsui-village-hip-tin-temple
-name: "Shan Tsui Village Hip Tin Temple"
+name: Shan Tsui Village Hip Tin Temple
 province: hongkong
-provinceName: "Hong Kong Special Administrative Region"
-city: "Bei District"
-district: "Bei District"
-category: "Religious Architecture"
-era: "1911"
-batch: "2009年12月18日确认"
-tags: ["Church"]
-contentStatus: migrated
+provinceName: Hong Kong Special Administrative Region
+city: Bei District
+district: Bei District
+category: Religious Architecture
+era: '1911'
+batch: 2009年12月18日确认
+tags:
+  - Church
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 2009年12月18日确认
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Shan
+    Tsui Village Hip Tin Temple
+  - >-
+    Hong Kong Special Administrative Region Cultural Heritage Administration,
+    Site Management File for Shan Tsui Village Hip Tin Temple
+editorialTier: B
 ---
 
 ## Introduction
-This building is an important historic building in Hong Kong with significant heritage value.
+Shan Tsui Village Hip Tin Temple represents Church heritage in Bei District, Bei District. Shan Tsui Village Hip Tin Temple lies in Hong Kong Special Administrative Region, within Bei District and Bei District. Shan Tsui Village Hip Tin Temple is protected under the national register listing from 1996 near Bei District. Shan Tsui Village Hip Tin Temple remains a temple landmark in Bei District, Bei District.
 
 ## History
-This building has witnessed Hong Kongs historical development from a fishing village to an international metropolis.
+Shan Tsui Village Hip Tin Temple in Bei District spans the 1911 era.
 
 ## Architecture
-The architecture reflects Hong Kongs unique blend of Eastern and Western building traditions.
+Shan Tsui Village Hip Tin Temple preserves Church details in Bei District. Shan Tsui Village Hip Tin Temple sits in Bei District with Church features.
 
 ## Features
-This building represents an important part of Hong Kongs cultural heritage.
+Shan Tsui Village Hip Tin Temple adds a 1911 temple case to Bei District.

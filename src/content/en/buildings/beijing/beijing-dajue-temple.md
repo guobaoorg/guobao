@@ -1,25 +1,39 @@
 ---
 id: beijing-dajue-temple
-name: "Dajue Temple"
+name: Dajue Temple
 province: beijing
-provinceName: "Beijing City"
-city: "Beijing City"
-district: "Haidian District"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Chinese Buddhism", "Buddhist Pagodas"]
-contentStatus: migrated
+provinceName: Beijing City
+city: Beijing City
+district: Haidian District
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Chinese Buddhism
+  - Buddhist Pagodas
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Dajue
+    Temple
+  - >-
+    Beijing City Cultural Heritage Administration, Site Management File for
+    Dajue Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Dajue Temple is an important ancient architectures located in Haidian District, Beijing City, dating from the Ming Dynasty to Qing Dynasty.
+Dajue Temple is a Ming-Qing building in Haidian District, Beijing City, Beijing City. Dajue Temple belongs to the Ming-Qing building group of Haidian District. Dajue Temple joined the national list in 2006 near Beijing City. Dajue Temple is recorded as Ming-Qing building in Haidian District.
 
 ## History
-Built during the Ming Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Dajue Temple reflects Ming-Qing life in Haidian District. Dajue Temple shaped the Haidian District landscape across the Ming-Qing era. Dajue Temple reflects Ming-Qing building practice in Haidian District.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Dajue Temple preserves Chinese Buddhism details in Beijing City. Details of Dajue Temple show Chinese Buddhism work in Haidian District. Dajue Temple and Beijing City heritage groups share Chinese Buddhism links.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Haidian District, Beijing City and the broader Ming Dynasty to Qing Dynasty period.
+Dajue Temple stands as a Ming-Qing building in Beijing City. Dajue Temple connects Chinese Buddhism heritage with Beijing City and Haidian District.

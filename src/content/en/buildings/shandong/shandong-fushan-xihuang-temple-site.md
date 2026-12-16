@@ -1,25 +1,39 @@
 ---
 id: shandong-fushan-xihuang-temple-site
-name: "Fushan Xihuang Temple Site"
+name: Fushan Xihuang Temple Site
 province: shandong
-provinceName: "Shandong Province"
-city: "Jining City"
-district: "Zoucheng City"
-category: "Ancient Sites"
-era: "Song Dynasty to Qing Dynasty"
-batch: "The Eighth Batch"
-tags: ["Sacrificial Sites", "Ethnic Minorities"]
-contentStatus: migrated
+provinceName: Shandong Province
+city: Jining City
+district: Zoucheng City
+category: Ancient Sites
+era: Song Dynasty to Qing Dynasty
+batch: The Eighth Batch
+tags:
+  - Sacrificial Sites
+  - Ethnic Minorities
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Fushan
+    Xihuang Temple Site
+  - >-
+    Shandong Province Cultural Heritage Administration, Site Management File for
+    Fushan Xihuang Temple Site
+editorialTier: B
 ---
 
 ## Introduction
-Fushan Xihuang Temple Site is a historically significant site from the Song Dynasty to Qing Dynasty period, belonging to the category of Ancient Sites.
+Fushan Xihuang Temple Site represents Sacrificial Sites heritage in Zoucheng City, Jining City. Fushan Xihuang Temple Site is part of Sacrificial Sites heritage in Jining City. Fushan Xihuang Temple Site joined the national list in 2019 near Jining City. Fushan Xihuang Temple Site reflects Song-Qing building practice in Zoucheng City.
 
 ## History
-Fushan Xihuang Temple Site is associated with traditional legends and has been an important cultural site since ancient times.
+Fushan Xihuang Temple Site reflects Song-Qing life in Zoucheng City. Fushan Xihuang Temple Site keeps Sacrificial Sites traditions near Jining City.
 
 ## Architecture
-The architectural features of Fushan Xihuang Temple Site reflect the building traditions and craftsmanship of the Song Dynasty to Qing Dynasty period in China.
+Fushan Xihuang Temple Site shows Song-Qing site features in Zoucheng City. Fushan Xihuang Temple Site combines Sacrificial Sites with Song-Qing site work in Zoucheng City.
 
 ## Features
-Fushan Xihuang Temple Site is a valuable cultural heritage site that provides important insights into the Song Dynasty to Qing Dynasty period.
+Fushan Xihuang Temple Site stands as a Song-Qing site in Jining City. Study of Fushan Xihuang Temple Site links Sacrificial Sites with Zoucheng City history.

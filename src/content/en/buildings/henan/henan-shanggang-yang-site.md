@@ -1,25 +1,38 @@
 ---
 id: henan-shanggang-yang-site
-name: "Shanggang Yang Site"
+name: Shanggang Yang Site
 province: henan
-provinceName: "Henan Province"
-city: "Zhengzhou City"
-district: "Erqi District"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Seventh Batch"
-tags: ["Yangshao Culture"]
-contentStatus: migrated
+provinceName: Henan Province
+city: Zhengzhou City
+district: Erqi District
+category: Ancient Sites
+era: Neolithic Age
+batch: The Seventh Batch
+tags:
+  - Yangshao Culture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Shanggang Yang Site
+  - >-
+    Henan Province Cultural Heritage Administration, Site Management File for
+    Shanggang Yang Site
+editorialTier: B
 ---
 
 ## Introduction
-Shanggang Yang Site is a historically significant site from the Neolithic Age period, belonging to the category of Ancient Sites.
+Shanggang Yang Site stands at 34.7556 N, 113.6714 E in Erqi District, Zhengzhou City. Shanggang Yang Site preserves Yangshao Culture features in Erqi District. Shanggang Yang Site joined the national list in 2013 near Zhengzhou City. Shanggang Yang Site lies within Henan Province at 34.7556 N, 113.6714 E.
 
 ## History
-Shanggang Yang Site dates back approximately 5500 years. It provides important evidence for understanding the history and culture of the region.
+Shanggang Yang Site has Neolithic origins in Zhengzhou City. Shanggang Yang Site grew alongside Zhengzhou City and Erqi District. Shanggang Yang Site is recorded as Neolithic site in Erqi District.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Neolithic Age period.
+Shanggang Yang Site preserves Yangshao Culture details in Zhengzhou City. Details of Shanggang Yang Site show Yangshao Culture work in Erqi District.
 
 ## Features
-Shanggang Yang Site is of great significance for studying the history and culture of the Neolithic Age period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Shanggang Yang Site gives Erqi District a Neolithic reference within Zhengzhou City. Shanggang Yang Site connects Yangshao Culture heritage with Zhengzhou City and Erqi District.

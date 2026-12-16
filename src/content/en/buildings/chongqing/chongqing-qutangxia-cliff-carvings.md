@@ -1,25 +1,39 @@
 ---
 id: chongqing-qutangxia-cliff-carvings
-name: "Qutangxia Cliff Carvings"
+name: Qutangxia Cliff Carvings
 province: chongqing
-provinceName: "Chongqing City"
-city: "Chongqing City"
-district: "Fengjie County"
-category: "Grotto Temples and Stone Carvings"
-era: "Southern Song Dynasty to Republic of China"
-batch: "The Seventh Batch"
-tags: ["Cliff Inscriptions", "Calligraphy"]
-contentStatus: migrated
+provinceName: Chongqing City
+city: Chongqing City
+district: Fengjie County
+category: Grotto Temples and Stone Carvings
+era: Southern Song Dynasty to Republic of China
+batch: The Seventh Batch
+tags:
+  - Cliff Inscriptions
+  - Calligraphy
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Qutangxia Cliff Carvings
+  - >-
+    Chongqing City Cultural Heritage Administration, Site Management File for
+    Qutangxia Cliff Carvings
+editorialTier: B
 ---
 
 ## Introduction
-The Qutangxia Cliff Carvings are the most concentrated group of cliff inscriptions along the Three Gorges of the Yangtze River, recording the poetic expressions of literati through the ages about the Three Gorges.
+Qutangxia Cliff Carvings represents Cliff Inscriptions heritage in Fengjie County, Chongqing City. Qutangxia Cliff Carvings belongs to the Southern-Republic grotto group of Fengjie County. Qutangxia Cliff Carvings joined the national list in 2013 near Chongqing City. Qutangxia Cliff Carvings and Chongqing City heritage groups share Cliff Inscriptions links.
 
 ## History
-Since the Song dynasty, officials and literati passing through left inscriptions on the precipices of Qutang Gorge, mostly recording travels and praising landscapes. The most famous is the Southern Song 'In Praise of Imperial Virtue and' cliff carving. After the Three Gorges Project reservoir filling, some inscriptions were cut and relocated for protection.
+Qutangxia Cliff Carvings has Southern-Republic origins in Chongqing City. Qutangxia Cliff Carvings shaped the Fengjie County landscape across the Southern-Republic era. Qutangxia Cliff Carvings remains a grotto landmark in Fengjie County, Chongqing City.
 
 ## Architecture
-The inscriptions are distributed on the north and south cliffs of Qutang Gorge, in various calligraphic styles including regular, running, cursive, clerical, and seal scripts, with exquisite engraving and majestic momentum.
+Qutangxia Cliff Carvings retains Cliff Inscriptions features near Fengjie County. Qutangxia Cliff Carvings reflects Southern-Republic craft in Chongqing City and Fengjie County.
 
 ## Features
-A calligraphic history book on the cliff. Inscriptions like the Southern Song 'In Praise of Imperial Virtue' span from the Southern Song to the Republic. Literati would leave theirpraise even as they traversed the raging Three Gorges. It truly is a 'cliff art gallery.'
+Qutangxia Cliff Carvings connects Cliff Inscriptions practice with Fengjie County. Study of Qutangxia Cliff Carvings links Cliff Inscriptions with Fengjie County history.

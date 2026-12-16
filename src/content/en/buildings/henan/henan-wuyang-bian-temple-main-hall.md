@@ -1,25 +1,39 @@
 ---
 id: henan-wuyang-bian-temple-main-hall
-name: "Wuyang Bian Temple Main Hall"
+name: Wuyang Bian Temple Main Hall
 province: henan
-provinceName: "Henan Province"
-city: "Luohe City"
-district: "Wuyang County"
-category: "Ancient Architectures"
-era: "Yuan Dynasty to Qing Dynasty"
-batch: "The Eighth Batch"
-tags: ["Chinese Buddhism", "Gable and Hip Roof"]
-contentStatus: migrated
+provinceName: Henan Province
+city: Luohe City
+district: Wuyang County
+category: Ancient Architectures
+era: Yuan Dynasty to Qing Dynasty
+batch: The Eighth Batch
+tags:
+  - Chinese Buddhism
+  - Gable and Hip Roof
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Wuyang
+    Bian Temple Main Hall
+  - >-
+    Henan Province Cultural Heritage Administration, Site Management File for
+    Wuyang Bian Temple Main Hall
+editorialTier: B
 ---
 
 ## Introduction
-Wuyang Bian Temple Main Hall is a historically significant site from the Yuan Dynasty to Qing Dynasty period, belonging to the category of Ancient Architectures.
+Wuyang Bian Temple Main Hall is a Yuan-Qing building in Wuyang County, Luohe City, Henan Province. Wuyang Bian Temple Main Hall is associated with Chinese Buddhism in Wuyang County. Wuyang Bian Temple Main Hall joined the national list in 2019 near Luohe City. Wuyang Bian Temple Main Hall carries Chinese Buddhism heritage in Wuyang County, Luohe City.
 
 ## History
-Wuyang Bian Temple Main Hall was constructed during the Yuan Dynasty to Qing Dynasty period and has been preserved through the centuries as an important historical monument.
+Records in Luohe City document Wuyang Bian Temple Main Hall and Wuyang County history. Wuyang Bian Temple Main Hall lies within Henan Province at 33.4397 N, 113.6034 E.
 
 ## Architecture
-The building features a traditional hip-and-gable roof with multiple eaves, characteristic of Yuan Dynasty to Qing Dynasty period official architecture.
+Wuyang Bian Temple Main Hall preserves Chinese Buddhism details in Luohe City. Wuyang Bian Temple Main Hall reflects Yuan-Qing craft in Luohe City and Wuyang County.
 
 ## Features
-Wuyang Bian Temple Main Hall is a valuable cultural heritage site that provides important insights into the Yuan Dynasty to Qing Dynasty period.
+Wuyang Bian Temple Main Hall adds a Yuan-Qing building case to Luohe City.

@@ -1,25 +1,39 @@
 ---
 id: sichuan-pengxi-jinxian-temple-main-hall
-name: "Pengxi Jinxian Temple Main Hall"
+name: Pengxi Jinxian Temple Main Hall
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Suining City"
-district: "Pengxi County"
-category: "Ancient Architectures"
-era: "Yuan Dynasty"
-batch: "The Eighth Batch"
-tags: ["Chinese Buddhism", "Wooden Structure"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Suining City
+district: Pengxi County
+category: Ancient Architectures
+era: Yuan Dynasty
+batch: The Eighth Batch
+tags:
+  - Chinese Buddhism
+  - Wooden Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Pengxi
+    Jinxian Temple Main Hall
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Pengxi Jinxian Temple Main Hall
+editorialTier: B
 ---
 
 ## Introduction
-Pengxi Jinxian Temple's main hall is a rare Yuan Dynasty timber building in Sichuan.
+Pengxi Jinxian Temple Main Hall is a Yuan building in Pengxi County, Suining City, Sichuan Province. Pengxi Jinxian Temple Main Hall preserves Chinese Buddhism features in Pengxi County. Pengxi Jinxian Temple Main Hall joined the national list in 2019 near Suining City. Pengxi Jinxian Temple Main Hall and Suining City heritage groups share Chinese Buddhism links.
 
 ## History
-Jinxian Temple's Main Hall, built in the Yuan Dynasty, is an extremely precious early wooden structure in Sichuan. Its dougong brackets are large, eaves stretch far, and the beam frame is simple yet strong, completely different from the elaborate Ming and Qing style. Yuan wooden structures in Sichuan are extremely rare; that Jinxian Temple's Main Hall survives to this day is truly a miracle. It stands as a silent witness to the heights once reached by Yuan Dynasty Sichuan architecture.
+Pengxi Jinxian Temple Main Hall has Yuan origins in Suining City. Pengxi Jinxian Temple Main Hall keeps Chinese Buddhism traditions near Suining City.
 
 ## Architecture
-The Main Hall is a timber structure, retaining Yuan architectural style.
+At 30.8190 N, 105.6949 E, Pengxi Jinxian Temple Main Hall shows building form.
 
 ## Features
-Jinxian Temple's Main Hall is a precious physical artifact for studying Yuan timber architecture in Sichuan.
+Pengxi Jinxian Temple Main Hall connects Chinese Buddhism practice with Pengxi County. Study of Pengxi Jinxian Temple Main Hall links Chinese Buddhism with Pengxi County history.

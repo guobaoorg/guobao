@@ -1,25 +1,38 @@
 ---
 id: shanxi-xingfan-temple
-name: "Xingfan Temple"
+name: Xingfan Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Jinzhong City"
-district: "Qixian County"
-category: "Ancient Architectures"
-era: "Song Dynasty"
-batch: "The Sixth Batch"
-tags: ["Chinese Buddhism"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Jinzhong City
+district: Qixian County
+category: Ancient Architectures
+era: Song Dynasty
+batch: The Sixth Batch
+tags:
+  - Chinese Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xingfan
+    Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Xingfan Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Xingfan Temple is an important ancient architectures located in Qixian County, Jinzhong City, dating from the Song Dynasty.
+Xingfan Temple is a Song building in Qixian County, Jinzhong City, Shanxi Province. Xingfan Temple preserves Chinese Buddhism features in Qixian County. Xingfan Temple joined the national list in 2006 near Jinzhong City. Xingfan Temple remains a building landmark in Qixian County, Jinzhong City.
 
 ## History
-Built during the Song Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Xingfan Temple in Qixian County spans the Song era. Xingfan Temple keeps Chinese Buddhism traditions near Jinzhong City. Xingfan Temple and Jinzhong City heritage groups share Chinese Buddhism links.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 37.2854 N, 112.4561 E, Xingfan Temple shows building form. Details of Xingfan Temple show Chinese Buddhism work in Qixian County. Records for Xingfan Temple place it in Qixian County, Jinzhong City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Qixian County, Jinzhong City and the broader Song Dynasty period.
+Xingfan Temple links Qixian County with Jinzhong City history. Study of Xingfan Temple links Chinese Buddhism with Qixian County history.

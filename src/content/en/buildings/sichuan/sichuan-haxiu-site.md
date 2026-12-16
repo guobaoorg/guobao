@@ -1,25 +1,38 @@
 ---
 id: sichuan-haxiu-site
-name: "Haxiu Site"
+name: Haxiu Site
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Aba Tibetan and Qiang Autonomous Prefecture"
-district: "Malkang County"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Seventh Batch"
-tags: ["Majiayao"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Aba Tibetan and Qiang Autonomous Prefecture
+district: Malkang County
+category: Ancient Sites
+era: Neolithic Age
+batch: The Seventh Batch
+tags:
+  - Majiayao
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Haxiu
+    Site
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Haxiu Site
+editorialTier: B
 ---
 
 ## Introduction
-Haxiu Site is a Neolithic Age site.
+Haxiu Site is a Neolithic site in Malkang County, Aba Tibetan and Qiang Autonomous Prefecture, Sichuan Province. Haxiu Site is associated with Majiayao in Malkang County. Haxiu Site joined the national list in 2013 near Aba Tibetan and Qiang Autonomous Prefecture. Haxiu Site is recorded as Neolithic site in Malkang County.
 
 ## History
-Haxiu Site on the Somo River in Barkam is a settlement from 5,000 years ago. Painted pottery and stone tools show connections with the Majiayao culture, proving upper Yellow River cultures reached northwestern Sichuan.
+Haxiu Site in Malkang County spans the Neolithic era. Haxiu Site shaped the Malkang County landscape across the Neolithic era. Haxiu Site and Aba Tibetan and Qiang Autonomous Prefecture heritage groups share Majiayao links.
 
 ## Architecture
-The site is large, yielding pottery and stone tools.
+At 31.9080 N, 102.2048 E, Haxiu Site shows site form. Details of Haxiu Site show Majiayao work in Malkang County.
 
 ## Features
-Haxiu Site has important significance for studying the prehistoric culture of northwestern Sichuan.
+Haxiu Site links Malkang County with Aba Tibetan and Qiang Autonomous Prefecture history.

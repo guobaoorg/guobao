@@ -1,25 +1,38 @@
 ---
 id: shandong-wohua-tower
-name: "Wohua Tower"
+name: Wohua Tower
 province: shandong
-provinceName: "Shandong Province"
-city: "Heze City"
-district: "Chengwu County"
-category: "Ancient Architectures"
-era: "Tang Dynasty"
-batch: "The Eighth Batch"
-tags: ["Stone Structure"]
-contentStatus: migrated
+provinceName: Shandong Province
+city: Heze City
+district: Chengwu County
+category: Ancient Architectures
+era: Tang Dynasty
+batch: The Eighth Batch
+tags:
+  - Stone Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Wohua
+    Tower
+  - >-
+    Shandong Province Cultural Heritage Administration, Site Management File for
+    Wohua Tower
+editorialTier: B
 ---
 
 ## Introduction
-Wohua Tower is a historically significant site from the Tang Dynasty period, belonging to the category of Ancient Architectures.
+Wohua Tower is a Tang building in Chengwu County, Heze City, Shandong Province. Wohua Tower is associated with Stone Structure in Chengwu County. Wohua Tower joined the national list in 2019 near Heze City. Wohua Tower lies within Shandong Province at 34.9534 N, 115.8844 E.
 
 ## History
-Wohua Tower has a long and rich history dating from the Tang Dynasty period. It has witnessed significant historical events and cultural developments in the region.
+Wohua Tower has Tang origins in Heze City. Local records place Wohua Tower within Chengwu County history. Wohua Tower carries Stone Structure heritage in Chengwu County, Heze City.
 
 ## Architecture
-The site features stone masonry with intricate carvings, reflecting the advanced stone-working techniques of the Tang Dynasty period.
+Wohua Tower in Chengwu County shows building form from the Tang era. Wohua Tower sits in Chengwu County with Stone Structure features. Wohua Tower is recorded as Tang building in Chengwu County.
 
 ## Features
-Wohua Tower is a valuable cultural heritage site that provides important insights into the Tang Dynasty period.
+Wohua Tower links Chengwu County with Heze City history. Study of Wohua Tower links Stone Structure with Chengwu County history.

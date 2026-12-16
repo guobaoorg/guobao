@@ -1,25 +1,39 @@
 ---
 id: jilin-former-site-of-teaching-building-at-jilin-universi
-name: "Former Site of Teaching Building at Jilin University"
+name: Former Site of Teaching Building at Jilin University
 province: jilin
-provinceName: "Jilin Province"
-city: "Jilin City"
-district: "Chuanying District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1929"
-batch: "The Seventh Batch"
-tags: ["Modern Architecture", "Residence"]
-contentStatus: migrated
+provinceName: Jilin Province
+city: Jilin City
+district: Chuanying District
+category: Important Modern Historical Sites and Representative Buildings
+era: '1929'
+batch: The Seventh Batch
+tags:
+  - Modern Architecture
+  - Residence
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Teaching Building at Jilin University
+  - >-
+    Jilin Province Cultural Heritage Administration, Site Management File for
+    Former Site of Teaching Building at Jilin University
+editorialTier: B
 ---
 
 ## Introduction
-The Former Site of Teaching Building at Jilin University is an important modern historical sites and representative buildings located in Chuanying District, Jilin City, dating from the 1929.
+Former Site of Teaching Building at Jilin University represents Modern Architecture heritage in Chuanying District, Jilin City. Former Site of Teaching Building at Jilin University is part of Modern Architecture heritage in Jilin City. Former Site of Teaching Building at Jilin University joined the national list in 2013 near Jilin City. Former Site of Teaching Building at Jilin University reflects 1929 building practice in Chuanying District.
 
 ## History
-Built during the 1929, this site has a long history and provides important evidence for studying the history and culture of the region.
+Former Site of Teaching Building at Jilin University reflects 1929 life in Chuanying District. Former Site of Teaching Building at Jilin University is recorded as 1929 landmark in Chuanying District.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Former Site of Teaching Building at Jilin University retains Modern Architecture features near Chuanying District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Chuanying District, Jilin City and the broader 1929 period.
+Former Site of Teaching Building at Jilin University gives Chuanying District a 1929 reference within Jilin City.

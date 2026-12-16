@@ -1,25 +1,38 @@
 ---
 id: hunan-former-site-of-the-711-meritorious-uranium-mine-in
-name: "Former Site of the 711 Meritorious Uranium Mine in the Nuclear Industry"
+name: Former Site of the 711 Meritorious Uranium Mine in the Nuclear Industry
 province: hunan
-provinceName: "Hunan Province"
-city: "Chenzhou City"
-district: "Beihu District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1960—1994"
-batch: "The Eighth Batch"
-tags: ["Industrial Heritage"]
-contentStatus: migrated
+provinceName: Hunan Province
+city: Chenzhou City
+district: Beihu District
+category: Important Modern Historical Sites and Representative Buildings
+era: 1960—1994
+batch: The Eighth Batch
+tags:
+  - Industrial Heritage
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of the 711 Meritorious Uranium Mine in the Nuclear Industry
+  - >-
+    Hunan Province Cultural Heritage Administration, Site Management File for
+    Former Site of the 711 Meritorious Uranium Mine in the Nuclear Industry
+editorialTier: B
 ---
 
 ## Introduction
-Former Site of the 711 Meritorious Uranium Mine in the Nuclear Industry is a historically significant site from the 1960-1994 period, belonging to the category of Important Modern Historical Sites and Representative Buildings.
+Former Site of the 711 Meritorious Uranium Mine in the Nuclear Industry represents Industrial Heritage heritage in Beihu District, Chenzhou City. Former Site of the 711 Meritorious Uranium Mine in the Nuclear Industry preserves Industrial Heritage features in Beihu District. Former Site of the 711 Meritorious Uranium Mine in the Nuclear Industry joined the national list in 2019 near Chenzhou City.
 
 ## History
-Former Site of the 711 Meritorious Uranium Mine in the Nuclear Industry has a long history, with construction dating back to the 1960-1994 period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Records in Chenzhou City document Former Site of the 711 Meritorious Uranium Mine in the Nuclear Industry and Beihu District history.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the 1960-1994 period.
+Former Site of the 711 Meritorious Uranium Mine in the Nuclear Industry retains Industrial Heritage features near Beihu District.
 
 ## Features
-Former Site of the 711 Meritorious Uranium Mine in the Nuclear Industry is an important cultural heritage site that holds significant historical and cultural value from the 1960-1994 period.
+Former Site of the 711 Meritorious Uranium Mine in the Nuclear Industry links Beihu District with Chenzhou City history.

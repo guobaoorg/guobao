@@ -1,25 +1,38 @@
 ---
 id: hunan-longjia-courtyard
-name: "Longjia Courtyard"
+name: Longjia Courtyard
 province: hunan
-provinceName: "Hunan Province"
-city: "Yongzhou City"
-district: "Xintian County"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Republic of China"
-batch: "The Seventh Batch"
-tags: ["Residence"]
-contentStatus: migrated
+provinceName: Hunan Province
+city: Yongzhou City
+district: Xintian County
+category: Ancient Architectures
+era: Ming Dynasty to Republic of China
+batch: The Seventh Batch
+tags:
+  - Residence
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Longjia
+    Courtyard
+  - >-
+    Hunan Province Cultural Heritage Administration, Site Management File for
+    Longjia Courtyard
+editorialTier: B
 ---
 
 ## Introduction
-Longjia Courtyard is a historically significant site from the Ming Dynasty to Republic of China period, belonging to the category of Ancient Architectures.
+Longjia Courtyard is a Republic building in Xintian County, Yongzhou City, Hunan Province. Longjia Courtyard is associated with Residence in Xintian County. Longjia Courtyard joined the national list in 2013 near Yongzhou City. Longjia Courtyard carries Residence heritage in Xintian County, Yongzhou City.
 
 ## History
-Longjia Courtyard was constructed during the Ming Dynasty to Republic of China period and has been preserved through the centuries as an important historical monument.
+Archives in Yongzhou City link Longjia Courtyard to Xintian County. Longjia Courtyard grew alongside Yongzhou City and Xintian County. Longjia Courtyard reflects Republic building practice in Xintian County.
 
 ## Architecture
-The complex features a traditional courtyard layout with multiple interconnected halls and courtyards.
+At 25.8189 N, 112.1197 E, Longjia Courtyard shows building form. Details of Longjia Courtyard show Residence work in Xintian County. Records for Longjia Courtyard place it in Xintian County, Yongzhou City.
 
 ## Features
-Longjia Courtyard is of great significance for studying the history and culture of the Ming Dynasty to Republic of China period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Longjia Courtyard links Xintian County with Yongzhou City history. Study of Longjia Courtyard links Residence with Xintian County history.

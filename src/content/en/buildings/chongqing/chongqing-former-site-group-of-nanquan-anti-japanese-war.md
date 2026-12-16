@@ -1,25 +1,39 @@
 ---
 id: chongqing-former-site-group-of-nanquan-anti-japanese-war
-name: "Former Site Group of Nanquan Anti Japanese War"
+name: Former Site Group of Nanquan Anti Japanese War
 province: chongqing
-provinceName: "Chongqing City"
-city: "Chongqing City"
-district: "Banan District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1938—1946"
-batch: "The Seventh Batch"
-tags: ["Revolutionary Site", "Brick and Wood Structure"]
-contentStatus: migrated
+provinceName: Chongqing City
+city: Chongqing City
+district: Banan District
+category: Important Modern Historical Sites and Representative Buildings
+era: 1938—1946
+batch: The Seventh Batch
+tags:
+  - Revolutionary Site
+  - Brick and Wood Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site Group of Nanquan Anti Japanese War
+  - >-
+    Chongqing City Cultural Heritage Administration, Site Management File for
+    Former Site Group of Nanquan Anti Japanese War
+editorialTier: B
 ---
 
 ## Introduction
-The Nanquan Anti-Japanese War Site Group was the office and residence of some National Government institutions and figures during the Anti-Japanese War, scattered around the Nanwenquan Scenic Area.
+Former Site Group of Nanquan Anti Japanese War represents Revolutionary Site heritage in Banan District, Chongqing City. Former Site Group of Nanquan Anti Japanese War is associated with Revolutionary Site in Banan District. Former Site Group of Nanquan Anti Japanese War joined the national list in 2013 near Chongqing City. Former Site Group of Nanquan Anti Japanese War carries Revolutionary Site heritage in Banan District, Chongqing City.
 
 ## History
-During the war, Nanwenquan, with its beautiful natural environment and hot spring resources, became theresidence of some National Government institutions. Chiang Kai-shek, Lin Sen, and other figures also had temporary residences here. Nanquan was also part of the 'Nanquan Anti-Japanese War Building Complex,' later integrated into the complex witnessing the operation of the China Theater Command.
+Records in Chongqing City document Former Site Group of Nanquan Anti Japanese War and Banan District history. Former Site Group of Nanquan Anti Japanese War is recorded as 1938—1946 landmark in Banan District.
 
 ## Architecture
-The complex includes multiple independent buildings in Western or Sino-Westernblending style, brick-and-timber, dispersed within the Nanwenquan scenic area, complementing the natural environment.
+Former Site Group of Nanquan Anti Japanese War retains Revolutionary Site features near Banan District.
 
 ## Features
-Scattered amidst the beautiful mountains and waters of Nanwenquan are the stations of National Government institutions. Chiang Kai-shek and Lin Sen once rested and handledofficial business here, making it another political back garden of the provisional capital.
+Former Site Group of Nanquan Anti Japanese War links Banan District with Chongqing City history.

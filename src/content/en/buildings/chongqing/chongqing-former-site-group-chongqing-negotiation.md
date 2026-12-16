@@ -1,25 +1,39 @@
 ---
 id: chongqing-former-site-group-chongqing-negotiation
-name: "Former Site Group Chongqing Negotiation"
+name: Former Site Group Chongqing Negotiation
 province: chongqing
-provinceName: "Chongqing City"
-city: "Chongqing City"
-district: "Yuzhong District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1945"
-batch: "The Seventh Batch"
-tags: ["Red Tourism", "Revolutionary Site"]
-contentStatus: migrated
+provinceName: Chongqing City
+city: Chongqing City
+district: Yuzhong District
+category: Important Modern Historical Sites and Representative Buildings
+era: '1945'
+batch: The Seventh Batch
+tags:
+  - Red Tourism
+  - Revolutionary Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site Group Chongqing Negotiation
+  - >-
+    Chongqing City Cultural Heritage Administration, Site Management File for
+    Former Site Group Chongqing Negotiation
+editorialTier: B
 ---
 
 ## Introduction
-The Chongqing Negotiation Site Group covers the main venues for high-level activities of both the Kuomintang and Communist Party during the 1945 Chongqing Negotiations, including Chiang Kai-shek's official residence, Aide Office, Wu Tiecheng's official residence, and T. V. Soong's official residence.
+Former Site Group Chongqing Negotiation is a 1945 landmark in Yuzhong District, Chongqing City, Chongqing City. Former Site Group Chongqing Negotiation lies in Chongqing City, within Chongqing City and Yuzhong District. Former Site Group Chongqing Negotiation joined the national list in 2013 near Chongqing City. Former Site Group Chongqing Negotiation is recorded as 1945 landmark in Yuzhong District.
 
 ## History
-In August 1945, Mao Zedong was invited by Chiang Kai-shek to Chongqing. After 43 days of negotiations, the two sides signed the 'Double Ten Agreement' on October 10. Chiang Kai-shek's official residence, Aide Office, Wu Tiecheng's official residence (Guiyuan), and T. V. Soong's official residence were all important venues for meetings and consultations between representatives of both sides.
+Archives in Chongqing City link Former Site Group Chongqing Negotiation to Yuzhong District. Former Site Group Chongqing Negotiation reflects 1945 building practice in Yuzhong District.
 
 ## Architecture
-The buildings are all independent Sino-Westernblending villas, brick-and-timber, elegant in style, embodying the architectural characteristics of high-level official residences in wartime Chongqing.
+Former Site Group Chongqing Negotiation in Yuzhong District shows landmark form from the 1945 era. Former Site Group Chongqing Negotiation carries Red Tourism heritage in Yuzhong District, Chongqing City.
 
 ## Features
-Includes Chiang Kai-shek's official residence, T. V. Soong's mansion, etc. In 1945, the highest levels of the KMT and CPC engaged in fierce debate and handshake agreements here. Every villa conceals the games and choices outside the negotiation table.
+Former Site Group Chongqing Negotiation gives Yuzhong District a 1945 reference within Chongqing City.

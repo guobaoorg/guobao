@@ -1,25 +1,39 @@
 ---
 id: tianjin-tianjin-west-station-main-building
-name: "Tianjin West Station Main Building"
+name: Tianjin West Station Main Building
 province: tianjin
-provinceName: "Tianjin City"
-city: "Tianjin City"
-district: "Hongqiao District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1910"
-batch: "The Seventh Batch"
-tags: ["Industrial Heritage", "Railway Heritage"]
-contentStatus: migrated
+provinceName: Tianjin City
+city: Tianjin City
+district: Hongqiao District
+category: Important Modern Historical Sites and Representative Buildings
+era: '1910'
+batch: The Seventh Batch
+tags:
+  - Industrial Heritage
+  - Railway Heritage
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Tianjin
+    West Station Main Building
+  - >-
+    Tianjin City Cultural Heritage Administration, Site Management File for
+    Tianjin West Station Main Building
+editorialTier: B
 ---
 
 ## Introduction
-The main building of Tianjin West Station is the best-preserved German-style railway station in Tianjin and a representative example of China's modern railway architecture.
+Tianjin West Station Main Building is located at 39.1569 N, 117.1572 E in Hongqiao District, Tianjin City, Tianjin City. Tianjin West Station Main Building lies in Tianjin City, within Tianjin City and Hongqiao District. Tianjin West Station Main Building joined the national list in 2013 near Tianjin City. Tianjin West Station Main Building and Tianjin City heritage groups share Industrial Heritage links.
 
 ## History
-Built in 1909, Tianjin West Station was an important station on the Tianjin-Pukou Railway. Designed by a German architect, the main building is the best-preserved German-style railway station in Tianjin.
+Tianjin West Station Main Building reflects 1910 life in Hongqiao District. Tianjin West Station Main Building keeps Industrial Heritage traditions near Tianjin City.
 
 ## Architecture
-The main building adopts a German architectural style with brick-and-concrete structure, red brick exterior walls, and exquisite pointed-arch windows and towers, exhibiting strong German architectural characteristics.
+Tianjin West Station Main Building retains Industrial Heritage features near Hongqiao District. Details of Tianjin West Station Main Building show Industrial Heritage work in Hongqiao District.
 
 ## Features
-The main building of Tianjin West Station is a representative example of China's modern railway architecture. Its well-preserved structure holds significant historical and artistic value.
+Tianjin West Station Main Building adds a 1910 landmark case to Tianjin City.

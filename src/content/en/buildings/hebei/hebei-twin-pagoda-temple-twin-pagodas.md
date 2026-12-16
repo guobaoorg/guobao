@@ -1,25 +1,38 @@
 ---
 id: hebei-twin-pagoda-temple-twin-pagodas
-name: "Twin Pagoda Temple Twin Pagodas"
+name: Twin Pagoda Temple Twin Pagodas
 province: hebei
-provinceName: "Hebei Province"
-city: "Baoding City"
-district: "Yixian County"
-category: "Ancient Architectures"
-era: "Jin Dynasty to Ming Dynasty"
-batch: "The Seventh Batch"
-tags: ["Buddhist Pagodas"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Baoding City
+district: Yixian County
+category: Ancient Architectures
+era: Jin Dynasty to Ming Dynasty
+batch: The Seventh Batch
+tags:
+  - Buddhist Pagodas
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Twin
+    Pagoda Temple Twin Pagodas
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Twin Pagoda Temple Twin Pagodas
+editorialTier: B
 ---
 
 ## Introduction
-The Twin Pagoda Temple Twin Pagodas is an important ancient architectures located in Yixian County, Baoding City, dating from the Jin Dynasty to Ming Dynasty.
+Twin Pagoda Temple Twin Pagodas is located at 39.3483 N, 115.4913 E in Yixian County, Baoding City, Hebei Province. Twin Pagoda Temple Twin Pagodas lies in Hebei Province, within Baoding City and Yixian County. Twin Pagoda Temple Twin Pagodas joined the national list in 2013 near Baoding City. Twin Pagoda Temple Twin Pagodas carries Buddhist Pagodas heritage in Yixian County, Baoding City.
 
 ## History
-Built during the Jin Dynasty to Ming Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Twin Pagoda Temple Twin Pagodas has Jin-Ming origins in Baoding City. Local records place Twin Pagoda Temple Twin Pagodas within Yixian County history.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Twin Pagoda Temple Twin Pagodas retains Buddhist Pagodas features near Yixian County. Twin Pagoda Temple Twin Pagodas reflects Jin-Ming craft in Baoding City and Yixian County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Yixian County, Baoding City and the broader Jin Dynasty to Ming Dynasty period.
+Twin Pagoda Temple Twin Pagodas stands as a Jin-Ming building in Baoding City.

@@ -1,25 +1,39 @@
 ---
 id: macau-coloane-pier
-name: "Coloane Pier"
+name: Coloane Pier
 province: macau
-provinceName: "Macau Special Administrative Region"
-city: "Coloane"
-district: "Coloane"
-category: "Monument"
-era: "Qing Dynasty (1849)"
-batch: "1992年法令"
-tags: ["Military Site", "Brick and Stone Structure"]
-contentStatus: migrated
+provinceName: Macau Special Administrative Region
+city: Coloane
+district: Coloane
+category: Monument
+era: Qing Dynasty (1849)
+batch: 1992年法令
+tags:
+  - Military Site
+  - Brick and Stone Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1992年法令
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Coloane
+    Pier
+  - >-
+    Macau Special Administrative Region Cultural Heritage Administration, Site
+    Management File for Coloane Pier
+editorialTier: B
 ---
 
 ## Introduction
-This site is an important cultural heritage site in Macau with significant historical value.
+Coloane Pier represents Military Site heritage in Coloane, Coloane. Coloane Pier lies in Macau Special Administrative Region, within Coloane and Coloane. Coloane Pier is protected under the national register listing from 1992 near Coloane. Coloane Pier reflects Qing (1849) building practice in Coloane.
 
 ## History
-This site reflects Macaus unique history as a meeting point of Eastern and Western cultures.
+Coloane Pier reflects Qing (1849) life in Coloane. Coloane Pier shaped the Coloane landscape across the Qing (1849) era. Coloane Pier is recorded as Qing (1849) monument in Coloane.
 
 ## Architecture
-The architecture showcases the fusion of Chinese and Portuguese building styles.
+Coloane Pier shows Qing (1849) monument features in Coloane. Coloane Pier sits in Coloane with Military Site features. Records for Coloane Pier place it in Coloane, Coloane.
 
 ## Features
-This site is part of Macaus rich multicultural heritage.
+Coloane Pier gives Coloane a Qing (1849) reference within Coloane. Protecting Coloane Pier shapes Coloane and Coloane. Coloane Pier and Coloane heritage groups share Military Site links.

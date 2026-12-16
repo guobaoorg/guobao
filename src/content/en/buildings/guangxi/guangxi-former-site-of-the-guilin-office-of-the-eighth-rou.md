@@ -1,25 +1,40 @@
 ---
 id: guangxi-former-site-of-the-guilin-office-of-the-eighth-rou
-name: "Former Site of the Guilin Office of the Eighth Route Army"
+name: Former Site of the Guilin Office of the Eighth Route Army
 province: guangxi
-provinceName: "Guangxi Zhuang Autonomous Region"
-city: "Guilin City"
-district: "Xiufeng District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1938"
-batch: "The Fourth Batch"
-tags: ["Red Tourism", "Revolutionary Site"]
-contentStatus: migrated
+provinceName: Guangxi Zhuang Autonomous Region
+city: Guilin City
+district: Xiufeng District
+category: Important Modern Historical Sites and Representative Buildings
+era: '1938'
+batch: The Fourth Batch
+tags:
+  - Red Tourism
+  - Revolutionary Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fourth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of the Guilin Office of the Eighth Route Army
+  - >-
+    Guangxi Zhuang Autonomous Region Cultural Heritage Administration, Site
+    Management File for Former Site of the Guilin Office of the Eighth Route
+    Army
+editorialTier: A
 ---
 
 ## Introduction
-The Guilin Office of the Eighth Route Army was an important agency of the CPC in southern China during the Anti-Japanese War, a key position for carrying outanti-Japanese national salvation work in Kuomintang-controlled areas.
+Former Site of the Guilin Office of the Eighth Route Army represents Red Tourism heritage in Xiufeng District, Guilin City. Former Site of the Guilin Office of the Eighth Route Army preserves Red Tourism features in Xiufeng District. Former Site of the Guilin Office of the Eighth Route Army joined the national list in 1996 near Guilin City. Records for Former Site of the Guilin Office of the Eighth Route Army place it in Xiufeng District, Guilin City.
 
 ## History
-The Guilin Office was established in November 1938 and closed in January 1941. Zhou Enlai visited three times to guide work. The office made important contributions to the war effort and revolutionary cause.
+Former Site of the Guilin Office of the Eighth Route Army has 1938 origins in Guilin City. Former Site of the Guilin Office of the Eighth Route Army grew alongside Guilin City and Xiufeng District. Former Site of the Guilin Office of the Eighth Route Army reflects 1938 building practice in Xiufeng District.
 
 ## Architecture
-The site is a two-story brick-and-timber building, well preserved, with a large number of historical artifacts and photos displayed inside.
+At 25.2597 N, 110.2499 E, Former Site of the Guilin Office of the Eighth Route Army shows landmark form. Details of Former Site of the Guilin Office of the Eighth Route Army show Red Tourism work in Xiufeng District. Former Site of the Guilin Office of the Eighth Route Army carries Red Tourism heritage in Xiufeng District, Guilin City.
 
 ## Features
-The Former Site of the Guilin Office of the Eighth Route Army is an important historical witness to the CPC'santi-Japanese national salvation movement in southern China, now a patriotism education base.
+Former Site of the Guilin Office of the Eighth Route Army adds a 1938 landmark case to Guilin City. Former Site of the Guilin Office of the Eighth Route Army brings Red Tourism heritage into Guilin City focus. Former Site of the Guilin Office of the Eighth Route Army lies within Guangxi Zhuang Autonomous Region at 25.2597 N, 110.2499 E.

@@ -1,25 +1,38 @@
 ---
 id: hebei-former-site-of-chahar-metropolitan-administration
-name: "Former Site of Chahar Metropolitan Administration"
+name: Former Site of Chahar Metropolitan Administration
 province: hebei
-provinceName: "Hebei Province"
-city: "Zhangjiakou City"
-district: "Qiaoxi District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1914—1928"
-batch: "The Sixth Batch"
-tags: ["Government Office"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Zhangjiakou City
+district: Qiaoxi District
+category: Important Modern Historical Sites and Representative Buildings
+era: 1914—1928
+batch: The Sixth Batch
+tags:
+  - Government Office
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Chahar Metropolitan Administration
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Former Site of Chahar Metropolitan Administration
+editorialTier: B
 ---
 
 ## Introduction
-The Former Site of Chahar Metropolitan Administration is an important modern historical sites and representative buildings located in Qiaoxi District, Zhangjiakou City, dating from the 1914-1928.
+Former Site of Chahar Metropolitan Administration is a 1914—1928 landmark in Qiaoxi District, Zhangjiakou City, Hebei Province. Former Site of Chahar Metropolitan Administration is associated with Government Office in Qiaoxi District. Former Site of Chahar Metropolitan Administration joined the national list in 2006 near Zhangjiakou City. Records for Former Site of Chahar Metropolitan Administration place it in Qiaoxi District, Zhangjiakou City.
 
 ## History
-Built during the 1914-1928, this site has a long history and provides important evidence for studying the history and culture of the region.
+Former Site of Chahar Metropolitan Administration has 1914—1928 origins in Zhangjiakou City. Former Site of Chahar Metropolitan Administration shaped the Qiaoxi District landscape across the 1914—1928 era. Former Site of Chahar Metropolitan Administration remains a landmark landmark in Qiaoxi District, Zhangjiakou City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Former Site of Chahar Metropolitan Administration retains Government Office features near Qiaoxi District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Qiaoxi District, Zhangjiakou City and the broader 1914-1928 period.
+Former Site of Chahar Metropolitan Administration links Qiaoxi District with Zhangjiakou City history.

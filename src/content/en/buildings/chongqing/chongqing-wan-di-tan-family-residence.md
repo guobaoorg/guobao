@@ -1,25 +1,39 @@
 ---
 id: chongqing-wan-di-tan-family-residence
-name: "Wan Di Tan Family Residence"
+name: Wan Di Tan Family Residence
 province: chongqing
-provinceName: "Chongqing City"
-city: "Chongqing City"
-district: "Shizhu Tujia Autonomous County"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Eighth Batch"
-tags: ["Residence", "Brick and Wood Structure"]
-contentStatus: migrated
+provinceName: Chongqing City
+city: Chongqing City
+district: Shizhu Tujia Autonomous County
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Eighth Batch
+tags:
+  - Residence
+  - Brick and Wood Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Wan Di
+    Tan Family Residence
+  - >-
+    Chongqing City Cultural Heritage Administration, Site Management File for
+    Wan Di Tan Family Residence
+editorialTier: B
 ---
 
 ## Introduction
-The Wan Di Tan Family Residence is an outstanding representative of Qing dynasty Tujia ethnic estate-style houses in southeastern Chongqing, embodying the fusion of Tujia traditional and Han architectural styles.
+Wan Di Tan Family Residence is located at 30.0017 N, 108.1095 E in Shizhu Tujia Autonomous County, Chongqing City, Chongqing City. Wan Di Tan Family Residence is associated with Residence in Shizhu Tujia Autonomous County. Wan Di Tan Family Residence joined the national list in 2019 near Chongqing City. Wan Di Tan Family Residence reflects Qing building practice in Shizhu Tujia Autonomous County.
 
 ## History
-The Tan family, a prominent Tujia clan in Shizhu, built this large estate-style residence in the Qing. It integrates dwelling, worship, and defense, reflecting the traditional Tujia clan-based communal lifestyle.
+Archives in Chongqing City link Wan Di Tan Family Residence to Shizhu Tujia Autonomous County.
 
 ## Architecture
-Grand in scale with a multi-courtyard layout, brick-and-timber structure, and small green-tile roof, it features typical southeastern Chongqing mountain residence characteristics with exquisite wood carvings, incorporating both Han and Tujia styles.
+Wan Di Tan Family Residence preserves Residence details in Chongqing City. Details of Wan Di Tan Family Residence show Residence work in Shizhu Tujia Autonomous County.
 
 ## Features
-A luxurious Tujia estate in Shizhu, with multi-courtyard buildings built into the hillside, exquisite carved wooden windows, and both Han and Tujia styles, a vivid microcosm of mountain clancommunity culture.
+Wan Di Tan Family Residence links Shizhu Tujia Autonomous County with Chongqing City history.

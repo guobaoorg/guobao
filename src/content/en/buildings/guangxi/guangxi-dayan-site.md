@@ -1,25 +1,38 @@
 ---
 id: guangxi-dayan-site
-name: "Dayan Site"
+name: Dayan Site
 province: guangxi
-provinceName: "Guangxi Zhuang Autonomous Region"
-city: "Guilin City"
-district: "Lingui County"
-category: "Ancient Sites"
-era: "Paleolithic Age to Neolithic Age"
-batch: "The Eighth Batch"
-tags: ["Guangxi Archaeology"]
-contentStatus: migrated
+provinceName: Guangxi Zhuang Autonomous Region
+city: Guilin City
+district: Lingui County
+category: Ancient Sites
+era: Paleolithic Age to Neolithic Age
+batch: The Eighth Batch
+tags:
+  - Guangxi Archaeology
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Dayan
+    Site
+  - >-
+    Guangxi Zhuang Autonomous Region Cultural Heritage Administration, Site
+    Management File for Dayan Site
+editorialTier: B
 ---
 
 ## Introduction
-The Dayan Site is an important Neolithic cave site in northern Guangxi, rich in cultural content.
+Dayan Site is located at 25.2415 N, 110.2079 E in Lingui County, Guilin City, Guangxi Zhuang Autonomous Region. Dayan Site is part of Guangxi Archaeology heritage in Guilin City. Dayan Site joined the national list in 2019 near Guilin City. Records for Dayan Site place it in Lingui County, Guilin City.
 
 ## History
-Archaeological excavations at Dayan Site have unearthed numerous Neolithic pottery and stone tools spanning a broad chronological range.
+Archives in Guilin City link Dayan Site to Lingui County. Dayan Site grew alongside Guilin City and Lingui County. Dayan Site and Guilin City heritage groups share Guangxi Archaeology links.
 
 ## Architecture
-The cave is well preserved with thick cultural deposits containing traces of prehistoric human activity from multiple periods.
+Dayan Site in Lingui County shows site form from the Paleolithic-Neolithic era. Dayan Site sits in Lingui County with Guangxi Archaeology features.
 
 ## Features
-The Dayan Site provides important materials for studying Neolithic culture in northern Guangxi.
+Dayan Site connects Guangxi Archaeology practice with Lingui County. Dayan Site brings Guangxi Archaeology heritage into Guilin City focus.

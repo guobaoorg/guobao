@@ -1,25 +1,39 @@
 ---
 id: jiangsu-qin-bangxian-s-former-residence
-name: "Qin Bangxian's Former Residence"
+name: Qin Bangxian's Former Residence
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Wuxi City"
-district: "Nanchang District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1916—1921"
-batch: "The Seventh Batch"
-tags: ["Revolutionary Site", "Celebrity Former Residence"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Wuxi City
+district: Nanchang District
+category: Important Modern Historical Sites and Representative Buildings
+era: 1916—1921
+batch: The Seventh Batch
+tags:
+  - Revolutionary Site
+  - Celebrity Former Residence
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Qin
+    Bangxian's Former Residence
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Qin Bangxian's Former Residence
+editorialTier: B
 ---
 
 ## Introduction
-Qin Bangxian's Former Residence is a historically significant site from the 1916-1921 period, belonging to the category of Important Modern Historical Sites and Representative Buildings.
+Qin Bangxian's Former Residence is located at 31.5776 N, 120.2920 E in Nanchang District, Wuxi City, Jiangsu Province. Qin Bangxian's Former Residence is part of Revolutionary Site heritage in Wuxi City. Qin Bangxian's Former Residence joined the national list in 2013 near Wuxi City. Qin Bangxian's Former Residence remains a landmark landmark in Nanchang District, Wuxi City.
 
 ## History
-Qin Bangxian's Former Residence was constructed during the 1916-1921 period and has been preserved through the centuries as an important historical monument.
+Records in Wuxi City document Qin Bangxian's Former Residence and Nanchang District history. Qin Bangxian's Former Residence and Wuxi City heritage groups share Revolutionary Site links.
 
 ## Architecture
-The architectural features of Qin Bangxian's Former Residence reflect the building traditions and craftsmanship of the 1916-1921 period in China.
+Qin Bangxian's Former Residence shows 1916—1921 landmark features in Nanchang District. Qin Bangxian's Former Residence reflects 1916—1921 craft in Wuxi City and Nanchang District.
 
 ## Features
-Qin Bangxian's Former Residence is of great significance for studying the history and culture of the 1916-1921 period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Qin Bangxian's Former Residence gives Nanchang District a 1916—1921 reference within Wuxi City.

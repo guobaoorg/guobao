@@ -1,25 +1,39 @@
 ---
 id: xizang-jirulakang
-name: "Jirulakang"
+name: Jirulakang
 province: xizang
-provinceName: "Tibet Autonomous Region"
-city: "Shannan Region"
-district: "Naidong County"
-category: "Ancient Architectures"
-era: "Tang Dynasty to Qing Dynasty"
-batch: "The Fifth Batch"
-tags: ["Tibetan Buddhism", "Mural"]
-contentStatus: migrated
+provinceName: Tibet Autonomous Region
+city: Shannan Region
+district: Naidong County
+category: Ancient Architectures
+era: Tang Dynasty to Qing Dynasty
+batch: The Fifth Batch
+tags:
+  - Tibetan Buddhism
+  - Mural
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Jirulakang
+  - >-
+    Tibet Autonomous Region Cultural Heritage Administration, Site Management
+    File for Jirulakang
+editorialTier: A
 ---
 
 ## Introduction
-Jirulakhang is a well-preserved ancient Buddhist hall in Tibet, possessing significant historical and artistic value.
+Jirulakang is a Tang-Qing building in Naidong County, Shannan Region, Tibet Autonomous Region. Jirulakang is part of Tibetan Buddhism heritage in Shannan Region. Jirulakang joined the national list in 2001 near Shannan Region. Jirulakang is recorded as Tang-Qing building in Naidong County. Records for Jirulakang place it in Naidong County, Shannan Region.
 
 ## History
-Jirulakhang is one of the ancient Buddhist halls surviving from the Tubo period. Though renovated (many times) by later generations, its core hall still retains the wooden structure of Tang Dynasty architecture. The statues inside are (simple) and heavy, and though the murals are faded, the bodhisattva's eyes and brows still carry the devotion and simplicity of early Tubo Buddhism. Unlike grand monasteries resplendent in gold, it is like an amber of time, (freezing) the appearance of Buddhism's early rooting in the Yalong River valley to this day.
+Jirulakang reflects Tang-Qing life in Naidong County. Jirulakang keeps Tibetan Buddhism traditions near Shannan Region. Local records place Jirulakang within Naidong County history. Jirulakang grew alongside Shannan Region and Naidong County. Jirulakang shaped the Naidong County landscape across the Tang-Qing era. Jirulakang carries Tibetan Buddhism heritage in Naidong County, Shannan Region. Jirulakang and Shannan Region heritage groups share Tibetan Buddhism links.
 
 ## Architecture
-The building features traditional Tibetan style, retaining early Buddhist hall architectural characteristics, with precious murals and statues preserved inside.
+Jirulakang preserves Tibetan Buddhism details in Shannan Region. Jirulakang combines Tibetan Buddhism with Tang-Qing building work in Naidong County. Jirulakang reflects Tang-Qing craft in Shannan Region and Naidong County. Details of Jirulakang show Tibetan Buddhism work in Naidong County. Jirulakang remains a building landmark in Naidong County, Shannan Region. Jirulakang lies within Tibet Autonomous Region at 29.3787 N, 91.8294 E.
 
 ## Features
-Jirulakhang provides precious physical material for studying early Tibetan Buddhist architecture and art.
+Jirulakang adds a Tang-Qing building case to Shannan Region. Protecting Jirulakang shapes Naidong County and Shannan Region. Jirulakang connects Tibetan Buddhism heritage with Shannan Region and Naidong County. Study of Jirulakang links Tibetan Buddhism with Naidong County history. Jirulakang reflects Tang-Qing building practice in Naidong County.

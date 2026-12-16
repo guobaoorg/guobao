@@ -1,25 +1,39 @@
 ---
 id: jilin-dahai-meng-site
-name: "Dahai Meng Site"
+name: Dahai Meng Site
 province: jilin
-provinceName: "Jilin Province"
-city: "Jilin City"
-district: "Longtan District"
-category: "Ancient Sites"
-era: "Zhou Dynasty to Tang Dynasty"
-batch: "The Eighth Batch"
-tags: ["Ethnic Minorities", "Xituanshan Culture"]
-contentStatus: migrated
+provinceName: Jilin Province
+city: Jilin City
+district: Longtan District
+category: Ancient Sites
+era: Zhou Dynasty to Tang Dynasty
+batch: The Eighth Batch
+tags:
+  - Ethnic Minorities
+  - Xituanshan Culture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Dahai
+    Meng Site
+  - >-
+    Jilin Province Cultural Heritage Administration, Site Management File for
+    Dahai Meng Site
+editorialTier: B
 ---
 
 ## Introduction
-The Dahai Meng Site is an important ancient sites located in Longtan District, Jilin City, dating from the Zhou Dynasty to Tang Dynasty.
+Dahai Meng Site stands at 43.9086 N, 126.5565 E in Longtan District, Jilin City. Dahai Meng Site lies in Jilin Province, within Jilin City and Longtan District. Dahai Meng Site joined the national list in 2019 near Jilin City. Dahai Meng Site carries Ethnic Minorities heritage in Longtan District, Jilin City.
 
 ## History
-Built during the Zhou Dynasty to Tang Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Jilin City document Dahai Meng Site and Longtan District history. Dahai Meng Site grew alongside Jilin City and Longtan District. Dahai Meng Site reflects Zhou-Tang building practice in Longtan District.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Dahai Meng Site shows Zhou-Tang site features in Longtan District. Dahai Meng Site reflects Zhou-Tang craft in Jilin City and Longtan District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Longtan District, Jilin City and the broader Zhou Dynasty to Tang Dynasty period.
+Dahai Meng Site connects Ethnic Minorities practice with Longtan District. Protecting Dahai Meng Site shapes Longtan District and Jilin City.

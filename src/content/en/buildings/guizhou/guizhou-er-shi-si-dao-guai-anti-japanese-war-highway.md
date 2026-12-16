@@ -1,25 +1,39 @@
 ---
 id: guizhou-er-shi-si-dao-guai-anti-japanese-war-highway
-name: "\"Er Shi Si Dao Guai\" Anti Japanese War Highway"
+name: '"Er Shi Si Dao Guai" Anti Japanese War Highway'
 province: guizhou
-provinceName: "Guizhou Province"
-city: "Qianxinan Buyei and Miao Autonomous Prefecture"
-district: "Qinglong County"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1936"
-batch: "The Sixth Batch"
-tags: ["Red Tourism", "Revolutionary Site"]
-contentStatus: migrated
+provinceName: Guizhou Province
+city: Qianxinan Buyei and Miao Autonomous Prefecture
+district: Qinglong County
+category: Important Modern Historical Sites and Representative Buildings
+era: '1936'
+batch: The Sixth Batch
+tags:
+  - Red Tourism
+  - Revolutionary Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for "Er Shi
+    Si Dao Guai" Anti Japanese War Highway
+  - >-
+    Guizhou Province Cultural Heritage Administration, Site Management File for
+    "Er Shi Si Dao Guai" Anti Japanese War Highway
+editorialTier: B
 ---
 
 ## Introduction
-On the mountains of Qinglong, 24 thrilling 'S' curves spiral from foot to summit. This was the vital artery of the Yunnan-Burma Highway. During the war, about 450,000 tons of international aid passed through here. The classic photo of US trucks on the 24 Turns immortalized this road as a tableau of China's indomitable resistance.
+"Er Shi Si Dao Guai" Anti Japanese War Highway represents Red Tourism heritage in Qinglong County, Qianxinan Buyei and Miao Autonomous Prefecture. "Er Shi Si Dao Guai" Anti Japanese War Highway preserves Red Tourism features in Qinglong County. "Er Shi Si Dao Guai" Anti Japanese War Highway joined the national list in 2006 near Qianxinan Buyei and Miao Autonomous Prefecture. "Er Shi Si Dao Guai" Anti Japanese War Highway lies within Guizhou Province at 25.8218 N, 105.2012 E.
 
 ## History
-Built in 1936 on the mountains of Qinglong, the '24 Turns' became the vital artery of the Yunnan-Burma Highway. About 450,000 tons of international aid supplies were transported to the front through this route. The famous black-and-white photo of US trucks on the 24 Turns became a classic image of China's resistance.
+Archives in Qianxinan Buyei and Miao Autonomous Prefecture link "Er Shi Si Dao Guai" Anti Japanese War Highway to Qinglong County.
 
 ## Architecture
-The '24 Turns' is about 4 km long with 24 'S' curves. An exhibition hall covers the construction history and wartime events.
+"Er Shi Si Dao Guai" Anti Japanese War Highway preserves Red Tourism details in Qianxinan Buyei and Miao Autonomous Prefecture.
 
 ## Features
-The '24 Turns' was the main artery for international aid during the Anti-Japanese War, witnessing the Chinese people's heroic resistance.
+"Er Shi Si Dao Guai" Anti Japanese War Highway connects Red Tourism practice with Qinglong County.

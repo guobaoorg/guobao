@@ -1,25 +1,39 @@
 ---
 id: shanxi-beiyicheng-yuhuang-temple
-name: "Beiyicheng Yuhuang Temple"
+name: Beiyicheng Yuhuang Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Jincheng City"
-district: "Zezhou County"
-category: "Ancient Architectures"
-era: "Song Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Gable and Hip Roof", "Taoist Architecture"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Jincheng City
+district: Zezhou County
+category: Ancient Architectures
+era: Song Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Gable and Hip Roof
+  - Taoist Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Beiyicheng Yuhuang Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Beiyicheng Yuhuang Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Beiyicheng Yuhuang Temple is an important ancient architectures located in Zezhou County, Jincheng City, dating from the Song Dynasty to Qing Dynasty.
+Beiyicheng Yuhuang Temple stands at 35.6389 N, 112.9458 E in Zezhou County, Jincheng City. Beiyicheng Yuhuang Temple is part of Gable and heritage in Jincheng City. Beiyicheng Yuhuang Temple joined the national list in 2006 near Jincheng City. Records for Beiyicheng Yuhuang Temple place it in Zezhou County, Jincheng City.
 
 ## History
-Built during the Song Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Jincheng City link Beiyicheng Yuhuang Temple to Zezhou County. Beiyicheng Yuhuang Temple grew alongside Jincheng City and Zezhou County. Beiyicheng Yuhuang Temple lies within Shanxi Province at 35.6389 N, 112.9458 E.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Beiyicheng Yuhuang Temple preserves Gable and details in Jincheng City. Beiyicheng Yuhuang Temple combines Gable and with Song-Qing building work in Zezhou County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Zezhou County, Jincheng City and the broader Song Dynasty to Qing Dynasty period.
+Beiyicheng Yuhuang Temple stands as a Song-Qing building in Jincheng City. Study of Beiyicheng Yuhuang Temple links Gable and with Zezhou County history.

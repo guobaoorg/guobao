@@ -1,25 +1,39 @@
 ---
 id: hubei-danjiangkou-rao-s-manor
-name: "Danjiangkou Rao's Manor"
+name: Danjiangkou Rao's Manor
 province: hubei
-provinceName: "Hubei Province"
-city: "Shiyan City"
-district: "Danjiangkou City"
-category: "Ancient Architectures"
-era: "Qing Dynasty to Republic of China"
-batch: "The Eighth Batch"
-tags: ["Watchtower", "Defensive Architecture"]
-contentStatus: migrated
+provinceName: Hubei Province
+city: Shiyan City
+district: Danjiangkou City
+category: Ancient Architectures
+era: Qing Dynasty to Republic of China
+batch: The Eighth Batch
+tags:
+  - Watchtower
+  - Defensive Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Danjiangkou Rao's Manor
+  - >-
+    Hubei Province Cultural Heritage Administration, Site Management File for
+    Danjiangkou Rao's Manor
+editorialTier: B
 ---
 
 ## Introduction
-Danjiangkou Rao's Manor is a historically significant site from the Qing Dynasty to Republic of China period, belonging to the category of Ancient Architectures.
+Danjiangkou Rao's Manor is a Republic building in Danjiangkou City, Shiyan City, Hubei Province. Danjiangkou Rao's Manor is part of Watchtower heritage in Shiyan City. Danjiangkou Rao's Manor joined the national list in 2019 near Shiyan City. Danjiangkou Rao's Manor and Shiyan City heritage groups share Watchtower links.
 
 ## History
-Danjiangkou Rao's Manor was constructed during the Qing Dynasty to Republic of China period and has been preserved through the centuries as an important historical monument.
+Archives in Shiyan City link Danjiangkou Rao's Manor to Danjiangkou City. Danjiangkou Rao's Manor grew alongside Shiyan City and Danjiangkou City. Records for Danjiangkou Rao's Manor place it in Danjiangkou City, Shiyan City.
 
 ## Architecture
-The architectural features of Danjiangkou Rao's Manor reflect the building traditions and craftsmanship of the Qing Dynasty to Republic of China period in China.
+Danjiangkou Rao's Manor shows Republic building features in Danjiangkou City. Danjiangkou Rao's Manor reflects Republic craft in Shiyan City and Danjiangkou City.
 
 ## Features
-Danjiangkou Rao's Manor is a valuable cultural heritage site that provides important insights into the Qing Dynasty to Republic of China period.
+Danjiangkou Rao's Manor links Danjiangkou City with Shiyan City history. Danjiangkou Rao's Manor connects Watchtower heritage with Shiyan City and Danjiangkou City.

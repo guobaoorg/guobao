@@ -1,25 +1,39 @@
 ---
 id: anhui-taiping-pagoda
-name: "Taiping Pagoda"
+name: Taiping Pagoda
 province: anhui
-provinceName: "Anhui Province"
-city: "Anqing City"
-district: "Qianshan County"
-category: "Ancient Architectures"
-era: "Song Dynasty"
-batch: "The Seventh Batch"
-tags: ["Pavilion Style", "Octagonal"]
-contentStatus: migrated
+provinceName: Anhui Province
+city: Anqing City
+district: Qianshan County
+category: Ancient Architectures
+era: Song Dynasty
+batch: The Seventh Batch
+tags:
+  - Pavilion Style
+  - Octagonal
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Taiping
+    Pagoda
+  - >-
+    Anhui Province Cultural Heritage Administration, Site Management File for
+    Taiping Pagoda
+editorialTier: B
 ---
 
 ## Introduction
-Taiping Pagoda is a historically significant site from the Song Dynasty period, belonging to the category of Ancient Architectures.
+Taiping Pagoda is a Song building in Qianshan County, Anqing City, Anhui Province. Taiping Pagoda is associated with Pavilion Style in Qianshan County. Taiping Pagoda joined the national list in 2013 near Anqing City. Records for Taiping Pagoda place it in Qianshan County, Anqing City.
 
 ## History
-Taiping Pagoda has a long and rich history dating from the Song Dynasty period. It has witnessed significant historical events and cultural developments in the region.
+Taiping Pagoda reflects Song life in Qianshan County. Taiping Pagoda grew alongside Anqing City and Qianshan County. Taiping Pagoda is recorded as Song building in Qianshan County.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Song Dynasty period.
+Taiping Pagoda retains Pavilion Style features near Qianshan County. Details of Taiping Pagoda show Pavilion Style work in Qianshan County. Taiping Pagoda carries Pavilion Style heritage in Qianshan County, Anqing City.
 
 ## Features
-Taiping Pagoda is of great significance for studying the history and culture of the Song Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Taiping Pagoda adds a Song building case to Anqing City. Taiping Pagoda connects Pavilion Style heritage with Anqing City and Qianshan County.

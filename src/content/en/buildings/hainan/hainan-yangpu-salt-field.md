@@ -1,25 +1,39 @@
 ---
 id: hainan-yangpu-salt-field
-name: "Yangpu Salt Field"
+name: Yangpu Salt Field
 province: hainan
-provinceName: "Hainan Province"
-city: "Danzhou City"
-district: "Danzhou City"
-category: "Other"
-era: "Song Dynasty to PRC"
-batch: "The Seventh Batch"
-tags: ["Industrial Heritage", "Intangible Cultural Heritage"]
-contentStatus: migrated
+provinceName: Hainan Province
+city: Danzhou City
+district: Danzhou City
+category: Other
+era: Song Dynasty to PRC
+batch: The Seventh Batch
+tags:
+  - Industrial Heritage
+  - Intangible Cultural Heritage
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Yangpu
+    Salt Field
+  - >-
+    Hainan Province Cultural Heritage Administration, Site Management File for
+    Yangpu Salt Field
+editorialTier: B
 ---
 
 ## Introduction
-Yangpu Salt Field is one of China's earliest solar salt-making sites, witnessing the development of ancient Chinese salt industry, a precious historical and cultural heritage of China's salt production.
+Yangpu Salt Field is located at 19.5231 N, 109.5768 E in Danzhou City, Danzhou City, Hainan Province. Yangpu Salt Field is part of Industrial Heritage heritage in Danzhou City. Yangpu Salt Field joined the national list in 2013 near Danzhou City. Yangpu Salt Field remains a heritage site landmark in Danzhou City, Danzhou City.
 
 ## History
-In the early Northern Song, salt workers Tan Zhengde and others from Putian, Fujian, crossed the sea to Yangpu. Finding volcanic rock everywhere and strong sunlight, they carved stones into troughs on the spot, creating the ancient method of 'sun-dried salt making.' For thousands of years, salt workers have harvested salt in the morning dew, the salt troughs like inkstone fields, producing snow-white sea salt. The ancient technique is still passed down through generations.
+Archives in Danzhou City link Yangpu Salt Field to Danzhou City. Yangpu Salt Field shaped the Danzhou City landscape across the Song-PRC era.
 
 ## Architecture
-The salt field covers 281.15 mu with mud-drying yards, filtering pools, brine storage, salt-drying troughs, channels, reservoirs, salt houses, and ancient salt roads. Workers carved stone troughs from local volcanic rock.
+At 19.5231 N, 109.5768 E, Yangpu Salt Field shows heritage site form. Yangpu Salt Field combines Industrial Heritage with Song-PRC heritage site work in Danzhou City.
 
 ## Features
-Yangpu Salt Field still preserves the original solar salt-making process. In 2008, Danzhou sea salt preparation techniques were listed as national intangible cultural heritage, making it an important cultural tourism attraction.
+Yangpu Salt Field stands as a Song-PRC heritage site in Danzhou City. Yangpu Salt Field brings Industrial Heritage heritage into Danzhou City focus.

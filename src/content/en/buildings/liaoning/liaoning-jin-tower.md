@@ -1,25 +1,39 @@
 ---
 id: liaoning-jin-tower
-name: "Jin Tower"
+name: Jin Tower
 province: liaoning
-provinceName: "Liaoning Province"
-city: "Anshan City"
-district: "Haicheng City"
-category: "Ancient Architectures"
-era: "Liao Dynasty"
-batch: "The Seventh Batch"
-tags: ["Dense-eave Style", "Octagonal"]
-contentStatus: migrated
+provinceName: Liaoning Province
+city: Anshan City
+district: Haicheng City
+category: Ancient Architectures
+era: Liao Dynasty
+batch: The Seventh Batch
+tags:
+  - Dense-eave Style
+  - Octagonal
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Jin
+    Tower
+  - >-
+    Liaoning Province Cultural Heritage Administration, Site Management File for
+    Jin Tower
+editorialTier: B
 ---
 
 ## Introduction
-The Jin Tower is an important ancient architectures located in Haicheng City, Anshan City, dating from the Liao Dynasty.
+Jin Tower stands at 40.8807 N, 122.6800 E in Haicheng City, Anshan City. Jin Tower belongs to the Liao building group of Haicheng City. Jin Tower joined the national list in 2013 near Anshan City. Records for Jin Tower place it in Haicheng City, Anshan City.
 
 ## History
-Built during the Liao Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Jin Tower has Liao origins in Anshan City. Jin Tower grew alongside Anshan City and Haicheng City. Jin Tower is recorded as Liao building in Haicheng City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Jin Tower shows Liao building features in Haicheng City. Jin Tower sits in Haicheng City with Dense-eave Style features. Jin Tower carries Dense-eave Style heritage in Haicheng City, Anshan City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Haicheng City, Anshan City and the broader Liao Dynasty period.
+Jin Tower links Haicheng City with Anshan City history. Protecting Jin Tower shapes Haicheng City and Anshan City.

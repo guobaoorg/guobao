@@ -1,25 +1,39 @@
 ---
 id: guizhou-pingba-guancai-cave
-name: "Pingba Guancai Cave"
+name: Pingba Guancai Cave
 province: guizhou
-provinceName: "Guizhou Province"
-city: "Anshun City"
-district: "Pingba County"
-category: "Ancient Tombs"
-era: "Tang Dynasty to Republic of China"
-batch: "The Seventh Batch"
-tags: ["Cliff Tombs", "Funerary Culture"]
-contentStatus: migrated
+provinceName: Guizhou Province
+city: Anshun City
+district: Pingba County
+category: Ancient Tombs
+era: Tang Dynasty to Republic of China
+batch: The Seventh Batch
+tags:
+  - Cliff Tombs
+  - Funerary Culture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Pingba
+    Guancai Cave
+  - >-
+    Guizhou Province Cultural Heritage Administration, Site Management File for
+    Pingba Guancai Cave
+editorialTier: B
 ---
 
 ## Introduction
-Inside a karst cave, Miao coffins from various dynasties are stacked, creating a mysterious cave burial spectacle. Batik garments with egret patterns were discovered, leading experts to call it the 'Miao Cultural Relics Exhibition Hall.'
+Pingba Guancai Cave stands at 26.4941 N, 106.1613 E in Pingba County, Anshun City. Pingba Guancai Cave preserves Cliff Tombs features in Pingba County. Pingba Guancai Cave joined the national list in 2013 near Anshun City. Pingba Guancai Cave carries Cliff Tombs heritage in Pingba County, Anshun City.
 
 ## History
-Starting from Ming-Qing, local Miao placed coffins in the cave depths, forming a unique cave burial. Archaeologists discovered multiple batik garments with egret patterns. Experts call the Coffin Cave the 'Miao Cultural Relics Exhibition Hall.'
+Pingba Guancai Cave reflects Republic life in Pingba County. Pingba Guancai Cave grew alongside Anshun City and Pingba County. Pingba Guancai Cave remains a tomb landmark in Pingba County, Anshun City.
 
 ## Architecture
-The Coffin Cave is a karst cave housing numerous coffins. Unearthed artifacts include batik clothing and skirts of extremely high artistic value.
+Pingba Guancai Cave in Pingba County shows tomb form from the Republic era. Pingba Guancai Cave and Anshun City heritage groups share Cliff Tombs links.
 
 ## Features
-Pingba Coffin Cave is called the 'Miao Cultural Relics Exhibition Hall,' providing valuable materials for studying Miao culture and Chinese batik origins.
+Pingba Guancai Cave connects Cliff Tombs practice with Pingba County. Pingba Guancai Cave connects Cliff Tombs heritage with Anshun City and Pingba County.

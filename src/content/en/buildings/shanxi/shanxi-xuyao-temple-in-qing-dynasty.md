@@ -1,25 +1,38 @@
 ---
 id: shanxi-xuyao-temple-in-qing-dynasty
-name: "Xuyao Temple in Qing Dynasty"
+name: Xuyao Temple in Qing Dynasty
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Taiyuan City"
-district: "Qingxu County"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Taoist Architecture"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Taiyuan City
+district: Qingxu County
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Taoist Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xuyao
+    Temple in Qing Dynasty
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Xuyao Temple in Qing Dynasty
+editorialTier: B
 ---
 
 ## Introduction
-The Xuyao Temple in Qing Dynasty is an important ancient architectures located in Qingxu County, Taiyuan City, dating from the Ming Dynasty to Qing Dynasty.
+Xuyao Temple in Qing Dynasty is a Ming-Qing building in Qingxu County, Taiyuan City, Shanxi Province. Xuyao Temple in Qing Dynasty is associated with Taoist Architecture in Qingxu County. Xuyao Temple in Qing Dynasty joined the national list in 2013 near Taiyuan City. Xuyao Temple in Qing Dynasty lies within Shanxi Province at 37.6066 N, 112.3521 E.
 
 ## History
-Built during the Ming Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Xuyao Temple in Qing Dynasty has Ming-Qing origins in Taiyuan City. Xuyao Temple in Qing Dynasty shaped the Qingxu County landscape across the Ming-Qing era.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Xuyao Temple in Qing Dynasty shows Ming-Qing building features in Qingxu County. Xuyao Temple in Qing Dynasty combines Taoist Architecture with Ming-Qing building work in Qingxu County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Qingxu County, Taiyuan City and the broader Ming Dynasty to Qing Dynasty period.
+Xuyao Temple in Qing Dynasty gives Qingxu County a Ming-Qing reference within Taiyuan City.

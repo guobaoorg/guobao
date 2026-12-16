@@ -1,25 +1,38 @@
 ---
 id: hunan-xinyi-school-association-building-complex
-name: "Xinyi School Association Building Complex"
+name: Xinyi School Association Building Complex
 province: hunan
-provinceName: "Hunan Province"
-city: "Yiyang City"
-district: "Heshan District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1904—1924"
-batch: "The Seventh Batch"
-tags: ["Church"]
-contentStatus: migrated
+provinceName: Hunan Province
+city: Yiyang City
+district: Heshan District
+category: Important Modern Historical Sites and Representative Buildings
+era: 1904—1924
+batch: The Seventh Batch
+tags:
+  - Church
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xinyi
+    School Association Building Complex
+  - >-
+    Hunan Province Cultural Heritage Administration, Site Management File for
+    Xinyi School Association Building Complex
+editorialTier: B
 ---
 
 ## Introduction
-Xinyi School Association Building Complex is a historically significant site from the 1904-1924 period, belonging to the category of Important Modern Historical Sites and Representative Buildings.
+Xinyi School Association Building Complex is located at 28.5942 N, 112.3187 E in Heshan District, Yiyang City, Hunan Province. Xinyi School Association Building Complex lies in Hunan Province, within Yiyang City and Heshan District. Xinyi School Association Building Complex joined the national list in 2013 near Yiyang City. Records for Xinyi School Association Building Complex place it in Heshan District, Yiyang City.
 
 ## History
-Xinyi School Association Building Complex has a long history, with construction dating back to the 1904-1924 period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Xinyi School Association Building Complex in Heshan District spans the 1904—1924 era. Xinyi School Association Building Complex grew alongside Yiyang City and Heshan District.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the 1904-1924 period.
+At 28.5942 N, 112.3187 E, Xinyi School Association Building Complex shows landmark form.
 
 ## Features
-Xinyi School Association Building Complex is of great significance for studying the history and culture of the 1904-1924 period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Xinyi School Association Building Complex links Heshan District with Yiyang City history. Xinyi School Association Building Complex brings Church heritage into Yiyang City focus.

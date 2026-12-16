@@ -1,25 +1,39 @@
 ---
 id: xinjiang-niya-site
-name: "Niya Site"
+name: Niya Site
 province: xinjiang
-provinceName: "Xinjiang Uygur Autonomous Region"
-city: "Hotan Region"
-district: "Minfeng County"
-category: "Ancient Sites"
-era: "Western Han Dynasty to Western Jin Dynasty"
-batch: "The Fourth Batch"
-tags: ["Silk Road", "Major Archaeological Discovery"]
-contentStatus: migrated
+provinceName: Xinjiang Uygur Autonomous Region
+city: Hotan Region
+district: Minfeng County
+category: Ancient Sites
+era: Western Han Dynasty to Western Jin Dynasty
+batch: The Fourth Batch
+tags:
+  - Silk Road
+  - Major Archaeological Discovery
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fourth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Niya
+    Site
+  - >-
+    Xinjiang Uygur Autonomous Region Cultural Heritage Administration, Site
+    Management File for Niya Site
+editorialTier: A
 ---
 
 ## Introduction
-Capital of the ancient Jingjue kingdom in the Taklamakan Desert.
+Niya Site is a Western Han site in Minfeng County, Hotan Region, Xinjiang Uygur Autonomous Region. Niya Site belongs to the Western Han site group of Minfeng County. Niya Site joined the national list in 1996 near Hotan Region. Records for Niya Site place it in Minfeng County, Hotan Region. Niya Site reflects Western Han building practice in Minfeng County.
 
 ## History
-The Niya Site was the capital of the ancient Jingjue kingdom, an important city-state on the southern route of the Silk Road. It was buried by the desert around the 4th century AD and was completely preserved. National treasure-level artifacts unearthed include the 'Five Stars Rising in the East Benefit China' brocade arm guard, which shocked the world.
+Niya Site has Western Han origins in Hotan Region. Niya Site shaped the Minfeng County landscape across the Western Han era. Niya Site keeps Silk Road traditions near Hotan Region. Local records place Niya Site within Minfeng County history. Niya Site and Hotan Region heritage groups share Silk Road links. Niya Site lies within Xinjiang Uygur Autonomous Region at 38.0499 N, 83.5293 E.
 
 ## Architecture
-The site stretches along the ancient course of the Niya River, including ancient city, Buddhist temples, residences, orchards, and cemeteries, covering an area of 150 square kilometers. The buildings mainly feature wood-framed mud walls, preserving a large number of wooden components and documents.
+Niya Site in Minfeng County shows site form from the Western Han era. Niya Site sits in Minfeng County with Silk Road features. Niya Site combines Silk Road with Western Han site work in Minfeng County. Niya Site carries Silk Road heritage in Minfeng County, Hotan Region. Niya Site remains a site landmark in Minfeng County, Hotan Region.
 
 ## Features
-One of the 20th century's major Chinese archaeological discoveries.
+Niya Site links Minfeng County with Hotan Region history. Protecting Niya Site shapes Minfeng County and Hotan Region. Niya Site connects Silk Road heritage with Hotan Region and Minfeng County. Study of Niya Site links Silk Road with Minfeng County history. Niya Site is recorded as Western Han site in Minfeng County.

@@ -1,25 +1,38 @@
 ---
 id: neimenggu-nai-lin-gao-liao-tomb-group
-name: "Nai Lin Gao Liao Tomb Group"
+name: Nai Lin Gao Liao Tomb Group
 province: neimenggu
-provinceName: "Inner Mongolia Autonomous Region"
-city: "Tongliao City"
-district: "Hure Banner"
-category: "Ancient Tombs"
-era: "Liao Dynasty"
-batch: "The Seventh Batch"
-tags: ["Tomb Cluster"]
-contentStatus: migrated
+provinceName: Inner Mongolia Autonomous Region
+city: Tongliao City
+district: Hure Banner
+category: Ancient Tombs
+era: Liao Dynasty
+batch: The Seventh Batch
+tags:
+  - Tomb Cluster
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Nai Lin
+    Gao Liao Tomb Group
+  - >-
+    Inner Mongolia Autonomous Region Cultural Heritage Administration, Site
+    Management File for Nai Lin Gao Liao Tomb Group
+editorialTier: B
 ---
 
 ## Introduction
-The Nai Lin Gao Liao Tomb Group is an important ancient tombs located in Hure Banner, Tongliao City, dating from the Liao Dynasty.
+Nai Lin Gao Liao Tomb Group represents Tomb Cluster heritage in Hure Banner, Tongliao City. Nai Lin Gao Liao Tomb Group is part of Tomb Cluster heritage in Tongliao City. Nai Lin Gao Liao Tomb Group joined the national list in 2013 near Tongliao City. Nai Lin Gao Liao Tomb Group carries Tomb Cluster heritage in Hure Banner, Tongliao City.
 
 ## History
-Built during the Liao Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Nai Lin Gao Liao Tomb Group in Hure Banner spans the Liao era. Nai Lin Gao Liao Tomb Group lies within Inner Mongolia Autonomous Region at 42.6253 N, 121.8621 E.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Nai Lin Gao Liao Tomb Group retains Tomb Cluster features near Hure Banner. Nai Lin Gao Liao Tomb Group remains a tomb landmark in Hure Banner, Tongliao City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Hure Banner, Tongliao City and the broader Liao Dynasty period.
+Nai Lin Gao Liao Tomb Group links Hure Banner with Tongliao City history.

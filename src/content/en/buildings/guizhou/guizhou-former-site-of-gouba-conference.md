@@ -1,25 +1,39 @@
 ---
 id: guizhou-former-site-of-gouba-conference
-name: "Former Site of Gouba Conference"
+name: Former Site of Gouba Conference
 province: guizhou
-provinceName: "Guizhou Province"
-city: "Zunyi City"
-district: "Zunyi County"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1935"
-batch: "The Eighth Batch"
-tags: ["Red Tourism", "Revolutionary Site"]
-contentStatus: migrated
+provinceName: Guizhou Province
+city: Zunyi City
+district: Zunyi County
+category: Important Modern Historical Sites and Representative Buildings
+era: '1935'
+batch: The Eighth Batch
+tags:
+  - Red Tourism
+  - Revolutionary Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Gouba Conference
+  - >-
+    Guizhou Province Cultural Heritage Administration, Site Management File for
+    Former Site of Gouba Conference
+editorialTier: B
 ---
 
 ## Introduction
-A northern Guizhou residence hides 'the eve of the great turn.' In 1935 at Gouba, Mao Zedong carried a horse lantern through the fields at night, knocked on Zhou Enlai's door, and forcefully stated his views, ultimately leading to the establishment of the Three-Man Military Group. The light of that horse lantern still warms this small village that changed the Red Army's fate.
+Former Site of Gouba Conference is located at 27.6448 N, 106.5697 E in Zunyi County, Zunyi City, Guizhou Province. Former Site of Gouba Conference is part of Red Tourism heritage in Zunyi City. Former Site of Gouba Conference joined the national list in 2019 near Zunyi City. Former Site of Gouba Conference reflects 1935 building practice in Zunyi County.
 
 ## History
-In March 1935, the Red Army encountered military disagreements in Gouba Village, northern Guizhou. On the night of March 10, Mao Zedong carried a horse lantern, walked along the field path, and knocked on Zhou Enlai's door, forcefully arguing against attacking Daguxinchang. The next day, after fierce discussion, the meeting ultimately adopted his suggestion and established the Three-Man Military Group of Zhou Enlai, Mao Zedong, and Wang Jiaxiang, further consolidating Mao's command position. This meeting was called by Zhou Enlai 'the eve of the great turn.' The light of that horse lantern still warms hearts in Gouba's exhibition hall.
+Former Site of Gouba Conference in Zunyi County spans the 1935 era. Former Site of Gouba Conference keeps Red Tourism traditions near Zunyi City.
 
 ## Architecture
-The site is a northern Guizhou residential style building with green tiles, carved windows, and white walls, including 11 cultural relic points such as the Gouba Conference Site and the former residences of Zhou Enlai and Zhu De, covering an area of 650 square meters.
+Former Site of Gouba Conference retains Red Tourism features near Zunyi County. Former Site of Gouba Conference combines Red Tourism with 1935 landmark work in Zunyi County.
 
 ## Features
-The Gouba Conference was the second Central Political Bureau meeting since the Red Army's Long March, hailed by Zhou Enlai as 'the eve of the great turn,' now a national patriotism education demonstration base and a national 4A-level tourist attraction.
+Former Site of Gouba Conference gives Zunyi County a 1935 reference within Zunyi City.

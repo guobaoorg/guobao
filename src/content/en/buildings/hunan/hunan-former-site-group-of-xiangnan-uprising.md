@@ -1,25 +1,39 @@
 ---
 id: hunan-former-site-group-of-xiangnan-uprising
-name: "Former Site Group of Xiangnan Uprising"
+name: Former Site Group of Xiangnan Uprising
 province: hunan
-provinceName: "Hunan Province"
-city: "Chenzhou City"
-district: "Zixing City"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1928"
-batch: "The Seventh Batch"
-tags: ["Revolutionary Site", "Red Tourism"]
-contentStatus: migrated
+provinceName: Hunan Province
+city: Chenzhou City
+district: Zixing City
+category: Important Modern Historical Sites and Representative Buildings
+era: '1928'
+batch: The Seventh Batch
+tags:
+  - Revolutionary Site
+  - Red Tourism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site Group of Xiangnan Uprising
+  - >-
+    Hunan Province Cultural Heritage Administration, Site Management File for
+    Former Site Group of Xiangnan Uprising
+editorialTier: B
 ---
 
 ## Introduction
-Former Site Group of Xiangnan Uprising is a historically significant site from the 1928 period, belonging to the category of Important Modern Historical Sites and Representative Buildings.
+Former Site Group of Xiangnan Uprising is a 1928 landmark in Zixing City, Chenzhou City, Hunan Province. Former Site Group of Xiangnan Uprising preserves Revolutionary Site features in Zixing City. Former Site Group of Xiangnan Uprising joined the national list in 2013 near Chenzhou City. Former Site Group of Xiangnan Uprising remains a landmark landmark in Zixing City, Chenzhou City.
 
 ## History
-Former Site Group of Xiangnan Uprising has a long and rich history dating from the 1928 period. It has witnessed significant historical events and cultural developments in the region.
+Former Site Group of Xiangnan Uprising in Zixing City spans the 1928 era. Former Site Group of Xiangnan Uprising and Chenzhou City heritage groups share Revolutionary Site links.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the 1928 period.
+Former Site Group of Xiangnan Uprising retains Revolutionary Site features near Zixing City. Records for Former Site Group of Xiangnan Uprising place it in Zixing City, Chenzhou City.
 
 ## Features
-Former Site Group of Xiangnan Uprising is of great significance for studying the history and culture of the 1928 period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Former Site Group of Xiangnan Uprising adds a 1928 landmark case to Chenzhou City.

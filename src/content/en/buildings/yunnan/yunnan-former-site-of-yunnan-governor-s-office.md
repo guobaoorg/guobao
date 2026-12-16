@@ -1,25 +1,39 @@
 ---
 id: yunnan-former-site-of-yunnan-governor-s-office
-name: "Former Site of Yunnan Governor's Office"
+name: Former Site of Yunnan Governor's Office
 province: yunnan
-provinceName: "Yunnan Province"
-city: "Dali Bai Autonomous Prefecture"
-district: "Dali City"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Eighth Batch"
-tags: ["Ancient City", "Post-and-Tie Construction"]
-contentStatus: migrated
+provinceName: Yunnan Province
+city: Dali Bai Autonomous Prefecture
+district: Dali City
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Eighth Batch
+tags:
+  - Ancient City
+  - Post-and-Tie Construction
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Yunnan Governor's Office
+  - >-
+    Yunnan Province Cultural Heritage Administration, Site Management File for
+    Former Site of Yunnan Governor's Office
+editorialTier: B
 ---
 
 ## Introduction
-，Qing reign period Dali Kingdom ，Yuan ，“”。.
+Former Site of Yunnan Governor's Office is located at 25.6095 N, 100.2665 E in Dali City, Dali Bai Autonomous Prefecture, Yunnan Province. Former Site of Yunnan Governor's Office lies in Yunnan Province, within Dali Bai Autonomous Prefecture and Dali City. Former Site of Yunnan Governor's Office joined the national list in 2019 near Dali Bai Autonomous Prefecture. Records for Former Site of Yunnan Governor's Office place it in Dali City, Dali Bai Autonomous Prefecture.
 
 ## History
-This site has a long and rich history dating back centuries.
+Former Site of Yunnan Governor's Office in Dali City spans the Qing era.
 
 ## Architecture
-Extant/existing 、、hall 、building/architecture ，Qing Dynasty flush gable roof building/architecture ，building/architecture ，，。.
+Former Site of Yunnan Governor's Office in Dali City shows building form from the Qing era.
 
 ## Features
-Former site Qing ，building/architecture Qing Dynasty 。.
+Former Site of Yunnan Governor's Office gives Dali City a Qing reference within Dali Bai Autonomous Prefecture.

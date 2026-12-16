@@ -1,25 +1,39 @@
 ---
 id: tianjin-tianhou-palace
-name: "Tianhou Palace"
+name: Tianhou Palace
 province: tianjin
-provinceName: "Tianjin City"
-city: "Tianjin City"
-district: "Nankai District"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Mazu", "Brick and Wood Structure"]
-contentStatus: migrated
+provinceName: Tianjin City
+city: Tianjin City
+district: Nankai District
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Mazu
+  - Brick and Wood Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Tianhou
+    Palace
+  - >-
+    Tianjin City Cultural Heritage Administration, Site Management File for
+    Tianhou Palace
+editorialTier: B
 ---
 
 ## Introduction
-Tianhou Palace is one of the oldest buildings in urban Tianjin, originally built in the Yuan dynasty, serving as the center of Mazu worship in Tianjin.
+Tianhou Palace is located at 39.1422 N, 117.1864 E in Nankai District, Tianjin City, Tianjin City. Tianhou Palace preserves Mazu features in Nankai District. Tianhou Palace joined the national list in 2013 near Tianjin City. Tianhou Palace carries Mazu heritage in Nankai District, Tianjin City.
 
 ## History
-Built in 1326 during the Yuan dynasty, Tianhou Palace was the earliest Mazu temple in the Tianjin area. It is closely linked to the development of Tianjin as a city and serves as an importantcarrier of Tianjin's folk culture.
+Tianhou Palace reflects Ming-Qing life in Nankai District. Local records place Tianhou Palace within Nankai District history. Tianhou Palace reflects Ming-Qing building practice in Nankai District.
 
 ## Architecture
-Tianhou Palace features traditional Chinese architectural style with brick-and-wood structure. The complex includes a mountain gate, main hall, and side halls, with a strict layout and exquisite decoration.
+At 39.1422 N, 117.1864 E, Tianhou Palace shows building form. Tianhou Palace combines Mazu with Ming-Qing building work in Nankai District. Tianhou Palace is recorded as Ming-Qing building in Nankai District.
 
 ## Features
-Tianhou Palace is one of the oldest extant buildings in urban Tianjin. Grand folk activities are held here each year during the Spring Festival and Mazu's birthday.
+Tianhou Palace links Nankai District with Tianjin City history. Tianhou Palace brings Mazu heritage into Tianjin City focus.

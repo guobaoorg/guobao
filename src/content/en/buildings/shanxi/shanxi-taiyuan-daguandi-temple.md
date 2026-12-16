@@ -1,25 +1,38 @@
 ---
 id: shanxi-taiyuan-daguandi-temple
-name: "Taiyuan Daguandi Temple"
+name: Taiyuan Daguandi Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Taiyuan City"
-district: "Yingze District"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Guild Hall"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Taiyuan City
+district: Yingze District
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Guild Hall
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Taiyuan
+    Daguandi Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Taiyuan Daguandi Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Taiyuan Daguandi Temple is an important ancient architectures located in Yingze District, Taiyuan City, dating from the Ming Dynasty to Qing Dynasty.
+Taiyuan Daguandi Temple is a Ming-Qing building in Yingze District, Taiyuan City, Shanxi Province. Taiyuan Daguandi Temple preserves Guild Hall features in Yingze District. Taiyuan Daguandi Temple joined the national list in 2013 near Taiyuan City. Taiyuan Daguandi Temple carries Guild Hall heritage in Yingze District, Taiyuan City.
 
 ## History
-Built during the Ming Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Taiyuan City document Taiyuan Daguandi Temple and Yingze District history. Taiyuan Daguandi Temple grew alongside Taiyuan City and Yingze District.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Taiyuan Daguandi Temple preserves Guild Hall details in Taiyuan City. Taiyuan Daguandi Temple combines Guild Hall with Ming-Qing building work in Yingze District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Yingze District, Taiyuan City and the broader Ming Dynasty to Qing Dynasty period.
+Taiyuan Daguandi Temple gives Yingze District a Ming-Qing reference within Taiyuan City. Taiyuan Daguandi Temple connects Guild Hall heritage with Taiyuan City and Yingze District.

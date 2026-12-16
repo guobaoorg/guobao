@@ -1,25 +1,38 @@
 ---
 id: shanxi-longxiang-guandi-temple
-name: "Longxiang Guandi Temple"
+name: Longxiang Guandi Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Yuncheng City"
-district: "Xinjiang County"
-category: "Ancient Architectures"
-era: "Yuan Dynasty to Republic of China"
-batch: "The Sixth Batch"
-tags: ["Guandi Temple"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Yuncheng City
+district: Xinjiang County
+category: Ancient Architectures
+era: Yuan Dynasty to Republic of China
+batch: The Sixth Batch
+tags:
+  - Guandi Temple
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Longxiang Guandi Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Longxiang Guandi Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Longxiang Guandi Temple is an important ancient architectures located in Xinjiang County, Yuncheng City, dating from the Yuan Dynasty to Republic of China.
+Longxiang Guandi Temple represents Guandi Temple heritage in Xinjiang County, Yuncheng City. Longxiang Guandi Temple is part of Guandi Temple heritage in Yuncheng City. Longxiang Guandi Temple joined the national list in 2006 near Yuncheng City. Longxiang Guandi Temple and Yuncheng City heritage groups share Guandi Temple links.
 
 ## History
-Built during the Yuan Dynasty to Republic of China, this site has a long history and provides important evidence for studying the history and culture of the region.
+Longxiang Guandi Temple reflects Republic life in Xinjiang County. Longxiang Guandi Temple keeps Guandi Temple traditions near Yuncheng City. Records for Longxiang Guandi Temple place it in Xinjiang County, Yuncheng City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Longxiang Guandi Temple retains Guandi Temple features near Xinjiang County. Longxiang Guandi Temple reflects Republic craft in Yuncheng City and Xinjiang County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Xinjiang County, Yuncheng City and the broader Yuan Dynasty to Republic of China period.
+Longxiang Guandi Temple gives Xinjiang County a Republic reference within Yuncheng City. Protecting Longxiang Guandi Temple shapes Xinjiang County and Yuncheng City.

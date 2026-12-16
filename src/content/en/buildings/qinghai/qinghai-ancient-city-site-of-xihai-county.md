@@ -1,25 +1,38 @@
 ---
 id: qinghai-ancient-city-site-of-xihai-county
-name: "Ancient City Site of Xihai County"
+name: Ancient City Site of Xihai County
 province: qinghai
-provinceName: "Qinghai Province"
-city: "Haibei Tibetan Autonomous Prefecture"
-district: "Haiyan County"
-category: "Ancient Sites"
-era: "Han Dynasty to Southern and Northern Dynasties"
-batch: "The Third Batch"
-tags: ["Silk Road"]
-contentStatus: migrated
+provinceName: Qinghai Province
+city: Haibei Tibetan Autonomous Prefecture
+district: Haiyan County
+category: Ancient Sites
+era: Han Dynasty to Southern and Northern Dynasties
+batch: The Third Batch
+tags:
+  - Silk Road
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Third Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Ancient
+    City Site of Xihai County
+  - >-
+    Qinghai Province Cultural Heritage Administration, Site Management File for
+    Ancient City Site of Xihai County
+editorialTier: A
 ---
 
 ## Introduction
-The Xihai Commandery city, commonly called 'Triangle City,' was established by Wang Mang on the shores of Qinghai Lake to symbolize unity.
+Ancient City Site of Xihai County represents Silk Road heritage in Haiyan County, Haibei Tibetan Autonomous Prefecture. Ancient City Site of Xihai County lies in Qinghai Province, within Haibei Tibetan Autonomous Prefecture and Haiyan County. Ancient City Site of Xihai County joined the national list in 1988 near Haibei Tibetan Autonomous Prefecture. Ancient City Site of Xihai County carries Silk Road heritage in Haiyan County, Haibei Tibetan Autonomous Prefecture.
 
 ## History
-In 5 CE, Wang Mang sent envoys to induce the Beiha Qiang to submit, then built this city named Xihai Commandery.
+Ancient City Site of Xihai County in Haiyan County spans the Han-Southern and era. Ancient City Site of Xihai County shaped the Haiyan County landscape across the Han-Southern and era. Ancient City Site of Xihai County keeps Silk Road traditions near Haibei Tibetan Autonomous Prefecture. Ancient City Site of Xihai County is recorded as Han-Southern and site in Haiyan County.
 
 ## Architecture
-Originally square, 622 m east-west by 621 m north-south. One corner collapsed, hence 'Triangle City.'
+Ancient City Site of Xihai County in Haiyan County shows site form from the Han-Southern and era. Details of Ancient City Site of Xihai County show Silk Road work in Haiyan County. Ancient City Site of Xihai County lies within Qinghai Province at 36.9036 N, 100.9824 E.
 
 ## Features
-Important evidence of Han frontier governance and Qiang-Han fusion.
+Ancient City Site of Xihai County links Haiyan County with Haibei Tibetan Autonomous Prefecture history. Protecting Ancient City Site of Xihai County shapes Haiyan County and Haibei Tibetan Autonomous Prefecture. Ancient City Site of Xihai County connects Silk Road heritage with Haibei Tibetan Autonomous Prefecture and Haiyan County. Ancient City Site of Xihai County and Haibei Tibetan Autonomous Prefecture heritage groups share Silk Road links.

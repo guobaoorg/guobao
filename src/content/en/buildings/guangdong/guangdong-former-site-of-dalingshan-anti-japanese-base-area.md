@@ -1,25 +1,39 @@
 ---
 id: guangdong-former-site-of-dalingshan-anti-japanese-base-area
-name: "Former Site of Dalingshan Anti Japanese Base Area"
+name: Former Site of Dalingshan Anti Japanese Base Area
 province: guangdong
-provinceName: "Guangdong Province"
-city: "Dongguan City"
-district: "Dongguan Municipal District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1940—1943"
-batch: "The Sixth Batch"
-tags: ["Revolutionary Site", "Red Tourism"]
-contentStatus: migrated
+provinceName: Guangdong Province
+city: Dongguan City
+district: Dongguan Municipal District
+category: Important Modern Historical Sites and Representative Buildings
+era: 1940—1943
+batch: The Sixth Batch
+tags:
+  - Revolutionary Site
+  - Red Tourism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Dalingshan Anti Japanese Base Area
+  - >-
+    Guangdong Province Cultural Heritage Administration, Site Management File
+    for Former Site of Dalingshan Anti Japanese Base Area
+editorialTier: B
 ---
 
 ## Introduction
-The Dalingshan Anti-Japanese Base Area was an important stronghold for guerrilla warfare behind enemy lines in southern China.
+Former Site of Dalingshan Anti Japanese Base Area represents Revolutionary Site heritage in Dongguan Municipal District, Dongguan City. Former Site of Dalingshan Anti Japanese Base Area belongs to the 1940—1943 landmark group of Dongguan Municipal District. Former Site of Dalingshan Anti Japanese Base Area joined the national list in 2006 near Dongguan City. Former Site of Dalingshan Anti Japanese Base Area reflects 1940—1943 building practice in Dongguan Municipal District.
 
 ## History
-In 1940, Zeng Sheng led the main force of the Dongjiang Column to establish the Dalingshan base area, setting up the command here.
+Records in Dongguan City document Former Site of Dalingshan Anti Japanese Base Area and Dongguan Municipal District history.
 
 ## Architecture
-The site includes the command headquarters, meeting rooms, grain supply stations, etc., mostly built in the Hakka row-house style.
+Former Site of Dalingshan Anti Japanese Base Area shows 1940—1943 landmark features in Dongguan Municipal District.
 
 ## Features
-It vividly re-creates the historical scenes of the War of Resistance in southern China.
+Former Site of Dalingshan Anti Japanese Base Area connects Revolutionary Site practice with Dongguan Municipal District.

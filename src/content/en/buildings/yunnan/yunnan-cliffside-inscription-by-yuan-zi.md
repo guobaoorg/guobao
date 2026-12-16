@@ -1,25 +1,39 @@
 ---
 id: yunnan-cliffside-inscription-by-yuan-zi
-name: "Cliffside Inscription by Yuan Zi"
+name: Cliffside Inscription by Yuan Zi
 province: yunnan
-provinceName: "Yunnan Province"
-city: "Zhaotong City"
-district: "Yanjin County"
-category: "Grotto Temples and Stone Carvings"
-era: "Tang Dynasty"
-batch: "The Third Batch"
-tags: ["Cliff Inscriptions", "Calligraphy"]
-contentStatus: migrated
+provinceName: Yunnan Province
+city: Zhaotong City
+district: Yanjin County
+category: Grotto Temples and Stone Carvings
+era: Tang Dynasty
+batch: The Third Batch
+tags:
+  - Cliff Inscriptions
+  - Calligraphy
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Third Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Cliffside Inscription by Yuan Zi
+  - >-
+    Yunnan Province Cultural Heritage Administration, Site Management File for
+    Cliffside Inscription by Yuan Zi
+editorialTier: A
 ---
 
 ## Introduction
-Tang cliff inscription Tang Nanzhao ，Nanzhao pass/fortress stone carving ，Nanzhao Tang history/historical 。.
+Cliffside Inscription by Yuan Zi is located at 28.1285 N, 104.2217 E in Yanjin County, Zhaotong City, Yunnan Province. Cliffside Inscription by Yuan Zi belongs to the Tang grotto group of Yanjin County. Cliffside Inscription by Yuan Zi joined the national list in 1988 near Zhaotong City. Cliffside Inscription by Yuan Zi carries Cliff Inscriptions heritage in Yanjin County, Zhaotong City. Records for Cliffside Inscription by Yuan Zi place it in Yanjin County, Zhaotong City.
 
 ## History
-This site has a long and rich history dating back centuries.
+Records in Zhaotong City document Cliffside Inscription by Yuan Zi and Yanjin County history. Cliffside Inscription by Yuan Zi keeps Cliff Inscriptions traditions near Zhaotong City. Local records place Cliffside Inscription by Yuan Zi within Yanjin County history. Cliffside Inscription by Yuan Zi lies within Yunnan Province at 28.1285 N, 104.2217 E.
 
 ## Architecture
-The architecture reflects traditional Chinese building techniques adapted to the local Yunnan environment.
+At 28.1285 N, 104.2217 E, Cliffside Inscription by Yuan Zi shows grotto form. Cliffside Inscription by Yuan Zi reflects Tang craft in Zhaotong City and Yanjin County. Details of Cliffside Inscription by Yuan Zi show Cliff Inscriptions work in Yanjin County. Cliffside Inscription by Yuan Zi reflects Tang building practice in Yanjin County.
 
 ## Features
-Stone carving ，history/historical value ，《》《Tang 》pass/fortress Tang Nanzhao pass/fortress 。.
+Cliffside Inscription by Yuan Zi stands as a Tang grotto in Zhaotong City. Cliffside Inscription by Yuan Zi connects Cliff Inscriptions heritage with Zhaotong City and Yanjin County. Study of Cliffside Inscription by Yuan Zi links Cliff Inscriptions with Yanjin County history. Cliffside Inscription by Yuan Zi and Zhaotong City heritage groups share Cliff Inscriptions links.

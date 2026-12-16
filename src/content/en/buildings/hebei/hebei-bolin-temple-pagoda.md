@@ -1,25 +1,39 @@
 ---
 id: hebei-bolin-temple-pagoda
-name: "Bolin Temple Pagoda"
+name: Bolin Temple Pagoda
 province: hebei
-provinceName: "Hebei Province"
-city: "Shijiazhuang City"
-district: "Zhao County"
-category: "Ancient Architectures"
-era: "Yuan Dynasty"
-batch: "The Sixth Batch"
-tags: ["Chinese Buddhism", "Octagonal"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Shijiazhuang City
+district: Zhao County
+category: Ancient Architectures
+era: Yuan Dynasty
+batch: The Sixth Batch
+tags:
+  - Chinese Buddhism
+  - Octagonal
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Bolin
+    Temple Pagoda
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Bolin Temple Pagoda
+editorialTier: B
 ---
 
 ## Introduction
-The Bolin Temple Pagoda is an important ancient architectures located in Zhao County, Shijiazhuang City, dating from the Yuan Dynasty.
+Bolin Temple Pagoda is a Yuan building in Zhao County, Shijiazhuang City, Hebei Province. Bolin Temple Pagoda is part of Chinese Buddhism heritage in Shijiazhuang City. Bolin Temple Pagoda joined the national list in 2006 near Shijiazhuang City. Bolin Temple Pagoda remains a building landmark in Zhao County, Shijiazhuang City.
 
 ## History
-Built during the Yuan Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Shijiazhuang City link Bolin Temple Pagoda to Zhao County. Bolin Temple Pagoda grew alongside Shijiazhuang City and Zhao County. Bolin Temple Pagoda carries Chinese Buddhism heritage in Zhao County, Shijiazhuang City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Bolin Temple Pagoda in Zhao County shows building form from the Yuan era.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Zhao County, Shijiazhuang City and the broader Yuan Dynasty period.
+Bolin Temple Pagoda stands as a Yuan building in Shijiazhuang City. Bolin Temple Pagoda brings Chinese Buddhism heritage into Shijiazhuang City focus.

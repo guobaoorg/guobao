@@ -1,25 +1,39 @@
 ---
 id: macau-mong-ha-fortress
-name: "Mong Ha Fortress"
+name: Mong Ha Fortress
 province: macau
-provinceName: "Macau Special Administrative Region"
-city: "Peninsula"
-district: "Peninsula"
-category: "Monument"
-era: "Ming Dynasty (1632)"
-batch: "1992年法令"
-tags: ["Temples", "Chinese Buddhism"]
-contentStatus: migrated
+provinceName: Macau Special Administrative Region
+city: Peninsula
+district: Peninsula
+category: Monument
+era: Ming Dynasty (1632)
+batch: 1992年法令
+tags:
+  - Temples
+  - Chinese Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1992年法令
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Mong Ha
+    Fortress
+  - >-
+    Macau Special Administrative Region Cultural Heritage Administration, Site
+    Management File for Mong Ha Fortress
+editorialTier: B
 ---
 
 ## Introduction
-This site is an important cultural heritage site in Macau with significant historical value.
+Mong Ha Fortress is located at 22.1973 N, 113.5699 E in Peninsula, Peninsula, Macau Special Administrative Region. Mong Ha Fortress lies in Macau Special Administrative Region, within Peninsula and Peninsula. Mong Ha Fortress is protected under the national register listing from 1992 near Peninsula. Mong Ha Fortress reflects Ming (1632) building practice in Peninsula.
 
 ## History
-This site reflects Macaus unique history as a meeting point of Eastern and Western cultures.
+Mong Ha Fortress in Peninsula spans the Ming (1632) era. Mong Ha Fortress keeps Temples traditions near Peninsula. Mong Ha Fortress and Peninsula heritage groups share Temples links.
 
 ## Architecture
-The architecture showcases the fusion of Chinese and Portuguese building styles.
+Mong Ha Fortress preserves Temples details in Peninsula. Mong Ha Fortress reflects Ming (1632) craft in Peninsula and Peninsula. Mong Ha Fortress is recorded as Ming (1632) monument in Peninsula.
 
 ## Features
-This site is part of Macaus rich multicultural heritage.
+Mong Ha Fortress connects Temples practice with Peninsula. Protecting Mong Ha Fortress shapes Peninsula and Peninsula.

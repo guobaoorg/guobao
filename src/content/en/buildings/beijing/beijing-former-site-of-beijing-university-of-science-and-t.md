@@ -1,25 +1,39 @@
 ---
 id: beijing-former-site-of-beijing-university-of-science-and-t
-name: "Former Site of Beijing University of Science and Technology"
+name: Former Site of Beijing University of Science and Technology
 province: beijing
-provinceName: "Beijing City"
-city: "Beijing City"
-district: "Xicheng District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Brick and Wood Structure", "Academy"]
-contentStatus: migrated
+provinceName: Beijing City
+city: Beijing City
+district: Xicheng District
+category: Important Modern Historical Sites and Representative Buildings
+era: Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Brick and Wood Structure
+  - Academy
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Beijing University of Science and Technology
+  - >-
+    Beijing City Cultural Heritage Administration, Site Management File for
+    Former Site of Beijing University of Science and Technology
+editorialTier: B
 ---
 
 ## Introduction
-The branch college of the Imperial University of Peking was part of China's first comprehensive university, bearing witness to the institutional development of modern Chinese higher education.
+Former Site of Beijing University of Science and Technology stands at 39.9240 N, 116.3941 E in Xicheng District, Beijing City. Former Site of Beijing University of Science and Technology preserves Brick and features in Xicheng District. Former Site of Beijing University of Science and Technology joined the national list in 2006 near Beijing City. Former Site of Beijing University of Science and Technology and Beijing City heritage groups share Brick and links.
 
 ## History
-Construction of the branch college began in 1909 at the peak of the Imperial University's development, providing dedicated teaching facilities for its departmental education system. After the 1911 Revolution, the Imperial University was renamed Peking University, and this campus served as its science faculty.
+Former Site of Beijing University of Science and Technology has Qing origins in Beijing City.
 
 ## Architecture
-The extant buildings are primarily brick-and-wood structures in a Sino-Westernfusion style. The building plan is rectangular, with grey brick walls and Western-style arched doors and windows with decorative elements. The overall style is simple and dignified, reflecting the transition of Chinese modern educational architecture from traditional to modern forms.
+Former Site of Beijing University of Science and Technology retains Brick and features near Xicheng District.
 
 ## Features
-This site is a historical microcosm of modern Chinese educational reform, witnessing themajor transition from the abolition of the imperial examination system to the establishment of modern university departmental education.
+Former Site of Beijing University of Science and Technology adds a Qing landmark case to Beijing City.

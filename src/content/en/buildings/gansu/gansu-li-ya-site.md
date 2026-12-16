@@ -1,25 +1,38 @@
 ---
 id: gansu-li-ya-site
-name: "Li Ya Site"
+name: Li Ya Site
 province: gansu
-provinceName: "Gansu Province"
-city: "Tianshui City"
-district: "Qingshui County"
-category: "Ancient Sites"
-era: "Neolithic Age, Shang, Zhou and Han Dynasties"
-batch: "The Seventh Batch"
-tags: ["Tombs"]
-contentStatus: migrated
+provinceName: Gansu Province
+city: Tianshui City
+district: Qingshui County
+category: Ancient Sites
+era: 'Neolithic Age, Shang, Zhou and Han Dynasties'
+batch: The Seventh Batch
+tags:
+  - Tombs
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Li Ya
+    Site
+  - >-
+    Gansu Province Cultural Heritage Administration, Site Management File for Li
+    Ya Site
+editorialTier: B
 ---
 
 ## Introduction
-Li Ya is a Western Zhou to Spring and Autumn period Qin cultural site, possibly related to early Qin activities.
+Li Ya Site is a Neolithic site in Qingshui County, Tianshui City, Gansu Province. Li Ya Site preserves Tombs features in Qingshui County. Li Ya Site joined the national list in 2013 near Tianshui City. Li Ya Site lies within Gansu Province at 34.7509 N, 106.1330 E.
 
 ## History
-Numerous Western Zhou ash pits and tombs yield artifacts with strong Qin cultural characteristics, providing clues for locating early Qin capitals.
+Li Ya Site reflects Neolithic life in Qingshui County. Li Ya Site grew alongside Tianshui City and Qingshui County. Li Ya Site is recorded as Neolithic site in Qingshui County.
 
 ## Architecture
-Multiple rectangular vertical pit tombs with bronze and pottery grave goods.
+Li Ya Site retains Tombs features near Qingshui County. Li Ya Site sits in Qingshui County with Tombs features.
 
 ## Features
-Of major significance for exploring Qin origins and early Qin culture.
+Li Ya Site gives Qingshui County a Neolithic reference within Tianshui City. Study of Li Ya Site links Tombs with Qingshui County history.

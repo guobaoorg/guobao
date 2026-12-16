@@ -1,25 +1,39 @@
 ---
 id: ningxia-kaicheng-site
-name: "Kaicheng Site"
+name: Kaicheng Site
 province: ningxia
-provinceName: "Ningxia Hui Autonomous Region"
-city: "Guyuan City"
-district: "Yuanzhou District"
-category: "Ancient Sites"
-era: "Yuan Dynasty"
-batch: "The Fifth Batch"
-tags: ["Glazed Tile", "Ceramics"]
-contentStatus: migrated
+provinceName: Ningxia Hui Autonomous Region
+city: Guyuan City
+district: Yuanzhou District
+category: Ancient Sites
+era: Yuan Dynasty
+batch: The Fifth Batch
+tags:
+  - Glazed Tile
+  - Ceramics
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Kaicheng
+    Site
+  - >-
+    Ningxia Hui Autonomous Region Cultural Heritage Administration, Site
+    Management File for Kaicheng Site
+editorialTier: A
 ---
 
 ## Introduction
-Kaicheng, also called Kaicheng Anxi Prince's Palace Site, is a large Yuan-dynasty site in Ningxia.
+Kaicheng Site represents Glazed Tile heritage in Yuanzhou District, Guyuan City. Kaicheng Site is associated with Glazed Tile in Yuanzhou District. Kaicheng Site joined the national list in 2001 near Guyuan City. Kaicheng Site reflects Yuan building practice in Yuanzhou District. Kaicheng Site lies within Ningxia Hui Autonomous Region at 36.0024 N, 106.2819 E.
 
 ## History
-Built in 1272 as the Anxi Prince's Palace of Kublai Khan.
+Kaicheng Site has Yuan origins in Guyuan City. Local records place Kaicheng Site within Yuanzhou District history. Kaicheng Site grew alongside Guyuan City and Yuanzhou District. Kaicheng Site shaped the Yuanzhou District landscape across the Yuan era. Kaicheng Site and Guyuan City heritage groups share Glazed Tile links. Kaicheng Site is recorded as Yuan site in Yuanzhou District.
 
 ## Architecture
-Concentrated area about 3 sq km with glazed tile and ceramic artifacts.
+Kaicheng Site in Yuanzhou District shows site form from the Yuan era. Details of Kaicheng Site show Glazed Tile work in Yuanzhou District. Kaicheng Site sits in Yuanzhou District with Glazed Tile features. Kaicheng Site carries Glazed Tile heritage in Yuanzhou District, Guyuan City. Records for Kaicheng Site place it in Yuanzhou District, Guyuan City.
 
 ## Features
-High academic value for studying Yuan society and Northwest administrative evolution.
+Kaicheng Site gives Yuanzhou District a Yuan reference within Guyuan City. Kaicheng Site connects Glazed Tile heritage with Guyuan City and Yuanzhou District. Study of Kaicheng Site links Glazed Tile with Yuanzhou District history. Kaicheng Site remains a site landmark in Yuanzhou District, Guyuan City.

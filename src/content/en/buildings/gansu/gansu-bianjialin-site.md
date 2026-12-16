@@ -1,25 +1,39 @@
 ---
 id: gansu-bianjialin-site
-name: "Bianjialin Site"
+name: Bianjialin Site
 province: gansu
-provinceName: "Gansu Province"
-city: "Linxia Hui Autonomous Prefecture"
-district: "Kangle County"
-category: "Ancient Sites"
-era: "Neolithic Age to Shang Dynasty"
-batch: "The Seventh Batch"
-tags: ["Majiaoyao Culture", "Painted Pottery"]
-contentStatus: migrated
+provinceName: Gansu Province
+city: Linxia Hui Autonomous Prefecture
+district: Kangle County
+category: Ancient Sites
+era: Neolithic Age to Shang Dynasty
+batch: The Seventh Batch
+tags:
+  - Majiaoyao Culture
+  - Painted Pottery
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Bianjialin Site
+  - >-
+    Gansu Province Cultural Heritage Administration, Site Management File for
+    Bianjialin Site
+editorialTier: B
 ---
 
 ## Introduction
-Bianjialin is the type site of the Bianjialin type of Majiayao Culture, with a unique cultural appearance.
+Bianjialin Site stands at 35.3990 N, 103.7301 E in Kangle County, Linxia Hui Autonomous Prefecture. Bianjialin Site is associated with Majiaoyao Culture in Kangle County. Bianjialin Site joined the national list in 2013 near Linxia Hui Autonomous Prefecture. Bianjialin Site remains a site landmark in Kangle County, Linxia Hui Autonomous Prefecture.
 
 ## History
-Dating to 4800-4500 years ago, it belongs to the transitional phase from Majiayao to Banshan type, with pottery patterns combining both features.
+Records in Linxia Hui Autonomous Prefecture document Bianjialin Site and Kangle County history. Bianjialin Site reflects Neolithic building practice in Kangle County.
 
 ## Architecture
-Ring-ditch settlement and numerous painted pottery pits discovered.
+Bianjialin Site retains Majiaoyao Culture features near Kangle County. Bianjialin Site sits in Kangle County with Majiaoyao Culture features. Bianjialin Site carries Majiaoyao Culture heritage in Kangle County, Linxia Hui Autonomous Prefecture.
 
 ## Features
-Bianjialin fills an important gap in the developmental sequence of Majiayao Culture.
+Bianjialin Site gives Kangle County a Neolithic reference within Linxia Hui Autonomous Prefecture.

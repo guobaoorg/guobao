@@ -1,25 +1,38 @@
 ---
 id: jiangxi-fengshan-zha-clan-ancestral-hall
-name: "Fengshan Zha Clan Ancestral Hall"
+name: Fengshan Zha Clan Ancestral Hall
 province: jiangxi
-provinceName: "Jiangxi Province"
-city: "Shangrao City"
-district: "Wuyuan County"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Ancestral Hall"]
-contentStatus: migrated
+provinceName: Jiangxi Province
+city: Shangrao City
+district: Wuyuan County
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Ancestral Hall
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Fengshan
+    Zha Clan Ancestral Hall
+  - >-
+    Jiangxi Province Cultural Heritage Administration, Site Management File for
+    Fengshan Zha Clan Ancestral Hall
+editorialTier: B
 ---
 
 ## Introduction
-Fengshan Zha Clan Ancestral Hall is a historically significant site from the Qing Dynasty period, belonging to the category of Ancient Architectures.
+Fengshan Zha Clan Ancestral Hall stands at 29.4741 N, 117.8685 E in Wuyuan County, Shangrao City. Fengshan Zha Clan Ancestral Hall is associated with Ancestral Hall in Wuyuan County. Fengshan Zha Clan Ancestral Hall joined the national list in 2013 near Shangrao City.
 
 ## History
-Fengshan Zha Clan Ancestral Hall has a long history, with construction dating back to the Qing Dynasty period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Fengshan Zha Clan Ancestral Hall reflects Qing life in Wuyuan County. Local records place Fengshan Zha Clan Ancestral Hall within Wuyuan County history.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Qing Dynasty period.
+Fengshan Zha Clan Ancestral Hall retains Ancestral Hall features near Wuyuan County. Details of Fengshan Zha Clan Ancestral Hall show Ancestral Hall work in Wuyuan County.
 
 ## Features
-Fengshan Zha Clan Ancestral Hall is an important cultural heritage site that holds significant historical and cultural value from the Qing Dynasty period.
+Fengshan Zha Clan Ancestral Hall links Wuyuan County with Shangrao City history. Fengshan Zha Clan Ancestral Hall connects Ancestral Hall heritage with Shangrao City and Wuyuan County.

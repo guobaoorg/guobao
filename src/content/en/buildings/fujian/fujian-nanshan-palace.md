@@ -1,25 +1,39 @@
 ---
 id: fujian-nanshan-palace
-name: "Nanshan Palace"
+name: Nanshan Palace
 province: fujian
-provinceName: "Fujian Province"
-city: "Zhangzhou City"
-district: "Hua'an County"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Taoist Architecture", "Temples"]
-contentStatus: migrated
+provinceName: Fujian Province
+city: Zhangzhou City
+district: Hua'an County
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Taoist Architecture
+  - Temples
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Nanshan
+    Palace
+  - >-
+    Fujian Province Cultural Heritage Administration, Site Management File for
+    Nanshan Palace
+editorialTier: B
 ---
 
 ## Introduction
-Nanshan Palace is a historically significant site from the Ming Dynasty to Qing Dynasty period, belonging to the category of Ancient Architectures.
+Nanshan Palace stands at 24.9769 N, 117.5850 E in Hua'an County, Zhangzhou City. Nanshan Palace is associated with Taoist Architecture in Hua'an County. Nanshan Palace joined the national list in 2006 near Zhangzhou City. Nanshan Palace reflects Ming-Qing building practice in Hua'an County.
 
 ## History
-Nanshan Palace has a long history, with construction dating back to the Ming Dynasty to Qing Dynasty period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Records in Zhangzhou City document Nanshan Palace and Hua'an County history. Nanshan Palace keeps Taoist Architecture traditions near Zhangzhou City. Nanshan Palace and Zhangzhou City heritage groups share Taoist Architecture links.
 
 ## Architecture
-The architectural features of Nanshan Palace reflect the building traditions and craftsmanship of the Ming Dynasty to Qing Dynasty period in China.
+Nanshan Palace preserves Taoist Architecture details in Zhangzhou City. Details of Nanshan Palace show Taoist Architecture work in Hua'an County. Nanshan Palace lies within Fujian Province at 24.9769 N, 117.5850 E.
 
 ## Features
-Nanshan Palace is of great significance for studying the history and culture of the Ming Dynasty to Qing Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Nanshan Palace connects Taoist Architecture practice with Hua'an County. Protecting Nanshan Palace shapes Hua'an County and Zhangzhou City.

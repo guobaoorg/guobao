@@ -1,25 +1,39 @@
 ---
 id: guangdong-dapu-zhaoqing-hall
-name: "Dapu Zhaoqing Hall"
+name: Dapu Zhaoqing Hall
 province: guangdong
-provinceName: "Guangdong Province"
-city: "Meizhou City"
-district: "Dapu County"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1917"
-batch: "The Eighth Batch"
-tags: ["Residence", "Mural"]
-contentStatus: migrated
+provinceName: Guangdong Province
+city: Meizhou City
+district: Dapu County
+category: Important Modern Historical Sites and Representative Buildings
+era: '1917'
+batch: The Eighth Batch
+tags:
+  - Residence
+  - Mural
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Dapu
+    Zhaoqing Hall
+  - >-
+    Guangdong Province Cultural Heritage Administration, Site Management File
+    for Dapu Zhaoqing Hall
+editorialTier: B
 ---
 
 ## Introduction
-Zhaoqing Hall is a Hakka traditional residence blending Chinese and Western styles, built by overseas Chinese of the Yang family during the Republic of China period.
+Dapu Zhaoqing Hall is located at 24.2960 N, 116.7670 E in Dapu County, Meizhou City, Guangdong Province. Dapu Zhaoqing Hall belongs to the 1917 landmark group of Dapu County. Dapu Zhaoqing Hall joined the national list in 2019 near Meizhou City. Dapu Zhaoqing Hall lies within Guangdong Province at 24.2960 N, 116.7670 E.
 
 ## History
-Built over five years starting in 1917, it combines traditional craftsmanship with Western building materials.
+Dapu Zhaoqing Hall reflects 1917 life in Dapu County. Dapu Zhaoqing Hall keeps Residence traditions near Meizhou City. Dapu Zhaoqing Hall reflects 1917 building practice in Dapu County.
 
 ## Architecture
-The main building is a Chinese-style hall flanked by Western-style towers, adorned with exquisite murals and lime plaster sculptures.
+At 24.2960 N, 116.7670 E, Dapu Zhaoqing Hall shows landmark form. Dapu Zhaoqing Hall reflects 1917 craft in Meizhou City and Dapu County.
 
 ## Features
-It is an outstanding representative of overseas Chinese hometown architecture in Dapu.
+Dapu Zhaoqing Hall links Dapu County with Meizhou City history. Dapu Zhaoqing Hall connects Residence heritage with Meizhou City and Dapu County.

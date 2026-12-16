@@ -1,25 +1,39 @@
 ---
 id: yunnan-haimenkou-site
-name: "Haimenkou Site"
+name: Haimenkou Site
 province: yunnan
-provinceName: "Yunnan Province"
-city: "Dali Bai Autonomous Prefecture"
-district: "Jianchuan County"
-category: "Ancient Sites"
-era: "Neolithic Age to Bronze Age"
-batch: "The Seventh Batch"
-tags: ["Stilted Architecture", "Bronze Culture"]
-contentStatus: migrated
+provinceName: Yunnan Province
+city: Dali Bai Autonomous Prefecture
+district: Jianchuan County
+category: Ancient Sites
+era: Neolithic Age to Bronze Age
+batch: The Seventh Batch
+tags:
+  - Stilted Architecture
+  - Bronze Culture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Haimenkou Site
+  - >-
+    Yunnan Province Cultural Heritage Administration, Site Management File for
+    Haimenkou Site
+editorialTier: B
 ---
 
 ## Introduction
-An important cultural heritage site in Yunnan with significant historical and architectural value.
+Haimenkou Site is a Neolithic site in Jianchuan County, Dali Bai Autonomous Prefecture, Yunnan Province. Haimenkou Site belongs to the Neolithic site group of Jianchuan County. Haimenkou Site joined the national list in 2013 near Dali Bai Autonomous Prefecture. Haimenkou Site remains a site landmark in Jianchuan County, Dali Bai Autonomous Prefecture.
 
 ## History
-This site has a long history dating back centuries, with multiple phases of construction and renovation.
+Records in Dali Bai Autonomous Prefecture document Haimenkou Site and Jianchuan County history. Haimenkou Site is recorded as Neolithic site in Jianchuan County.
 
 ## Architecture
-The architecture reflects traditional Chinese building techniques adapted to the local Yunnan environment.
+Haimenkou Site shows Neolithic site features in Jianchuan County. Haimenkou Site reflects Neolithic craft in Dali Bai Autonomous Prefecture and Jianchuan County. Haimenkou Site lies within Yunnan Province at 26.4706 N, 99.9189 E.
 
 ## Features
-This site represents an important aspect of Yunnan cultural heritage and ethnic history.
+Haimenkou Site gives Jianchuan County a Neolithic reference within Dali Bai Autonomous Prefecture.

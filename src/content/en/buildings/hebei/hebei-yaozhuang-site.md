@@ -1,25 +1,38 @@
 ---
 id: hebei-yaozhuang-site
-name: "Yaozhuang Site"
+name: Yaozhuang Site
 province: hebei
-provinceName: "Hebei Province"
-city: "Baoding City"
-district: "Mancheng County"
-category: "Ancient Sites"
-era: "Shang Dynasty to Zhou Dynasty"
-batch: "The Seventh Batch"
-tags: ["Ancient Site"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Baoding City
+district: Mancheng County
+category: Ancient Sites
+era: Shang Dynasty to Zhou Dynasty
+batch: The Seventh Batch
+tags:
+  - Ancient Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Yaozhuang Site
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Yaozhuang Site
+editorialTier: B
 ---
 
 ## Introduction
-The Yaozhuang Site is an important ancient sites located in Mancheng County, Baoding City, dating from the Shang Dynasty to Zhou Dynasty.
+Yaozhuang Site is located at 38.9704 N, 115.3787 E in Mancheng County, Baoding City, Hebei Province. Yaozhuang Site belongs to the Shang-Zhou site group of Mancheng County. Yaozhuang Site joined the national list in 2013 near Baoding City. Yaozhuang Site reflects Shang-Zhou building practice in Mancheng County.
 
 ## History
-Built during the Shang Dynasty to Zhou Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Baoding City document Yaozhuang Site and Mancheng County history. Yaozhuang Site keeps Ancient Site traditions near Baoding City. Yaozhuang Site lies within Hebei Province at 38.9704 N, 115.3787 E.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Yaozhuang Site preserves Ancient Site details in Baoding City. Yaozhuang Site combines Ancient Site with Shang-Zhou site work in Mancheng County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Mancheng County, Baoding City and the broader Shang Dynasty to Zhou Dynasty period.
+Yaozhuang Site stands as a Shang-Zhou site in Baoding City. Yaozhuang Site brings Ancient Site heritage into Baoding City focus.

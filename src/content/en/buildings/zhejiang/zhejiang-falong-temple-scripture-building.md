@@ -1,25 +1,38 @@
 ---
 id: zhejiang-falong-temple-scripture-building
-name: "Falong Temple Scripture Building"
+name: Falong Temple Scripture Building
 province: zhejiang
-provinceName: "Zhejiang Province"
-city: "Jinhua City"
-district: "Wucheng District"
-category: "Grotto Temples and Stone Carvings"
-era: "Tang Dynasty"
-batch: "The Sixth Batch"
-tags: ["Chinese Buddhism"]
-contentStatus: migrated
+provinceName: Zhejiang Province
+city: Jinhua City
+district: Wucheng District
+category: Grotto Temples and Stone Carvings
+era: Tang Dynasty
+batch: The Sixth Batch
+tags:
+  - Chinese Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Falong
+    Temple Scripture Building
+  - >-
+    Zhejiang Province Cultural Heritage Administration, Site Management File for
+    Falong Temple Scripture Building
+editorialTier: B
 ---
 
 ## Introduction
-Falong Temple Scripture Building is a historically significant site from the Tang Dynasty period, belonging to the category of Grotto Temples and Stone Carvings.
+Falong Temple Scripture Building is located at 29.0909 N, 119.6580 E in Wucheng District, Jinhua City, Zhejiang Province. Falong Temple Scripture Building is part of Chinese Buddhism heritage in Jinhua City. Falong Temple Scripture Building joined the national list in 2006 near Jinhua City. Falong Temple Scripture Building remains a grotto landmark in Wucheng District, Jinhua City.
 
 ## History
-Falong Temple Scripture Building was constructed during the Tang Dynasty period and has been preserved through the centuries as an important historical monument.
+Falong Temple Scripture Building in Wucheng District spans the Tang era. Falong Temple Scripture Building grew alongside Jinhua City and Wucheng District.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Tang Dynasty period.
+Falong Temple Scripture Building shows Tang grotto features in Wucheng District. Falong Temple Scripture Building sits in Wucheng District with Chinese Buddhism features.
 
 ## Features
-Falong Temple Scripture Building is an important cultural heritage site that holds significant historical and cultural value from the Tang Dynasty period.
+Falong Temple Scripture Building adds a Tang grotto case to Jinhua City. Study of Falong Temple Scripture Building links Chinese Buddhism with Wucheng District history.

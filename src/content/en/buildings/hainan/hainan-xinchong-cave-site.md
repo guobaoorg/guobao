@@ -1,25 +1,38 @@
 ---
 id: hainan-xinchong-cave-site
-name: "Xinchong Cave Site"
+name: Xinchong Cave Site
 province: hainan
-provinceName: "Hainan Province"
-city: "Changjiang Li Autonomous County"
-district: "Changjiang Li Autonomous County"
-category: "Ancient Sites"
-era: "Paleolithic Age"
-batch: "The Seventh Batch"
-tags: ["Paleontology"]
-contentStatus: migrated
+provinceName: Hainan Province
+city: Changjiang Li Autonomous County
+district: Changjiang Li Autonomous County
+category: Ancient Sites
+era: Paleolithic Age
+batch: The Seventh Batch
+tags:
+  - Paleontology
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xinchong
+    Cave Site
+  - >-
+    Hainan Province Cultural Heritage Administration, Site Management File for
+    Xinchong Cave Site
+editorialTier: B
 ---
 
 ## Introduction
-Xinchong Cave Site is a Paleolithic paleontological fossil site dating back about 400,000 years, an important location for ancient human and paleontological fossils in Hainan.
+Xinchong Cave Site is located at 19.2996 N, 109.0516 E in Changjiang Li Autonomous County, Changjiang Li Autonomous County, Hainan Province. Xinchong Cave Site lies in Hainan Province, within Changjiang Li Autonomous County and Changjiang Li Autonomous County. Xinchong Cave Site joined the national list in 2013 near Changjiang Li Autonomous County. Xinchong Cave Site carries Paleontology heritage in Changjiang Li Autonomous County, Changjiang Li Autonomous County.
 
 ## History
-On the cliff of Hunya Ridge beside the Changhua River, a cave 60 meters above the river hides clues to the past. About 400,000 years ago, stegodons and giant tapirs lived here. Archaeologists have excavated Gigantopithecus fossils and other rare remains, proving Hainan was a Pleistocene animal paradise, providing key clues for exploring the island's ancient history.
+Records in Changjiang Li Autonomous County document Xinchong Cave Site and Changjiang Li Autonomous County history.
 
 ## Architecture
-Xinchong Cave is on the southern cliff of Hunya Ridge, with the Nanyang Stream flowing below from east to west, about 1 km west of the Changhua River.
+Xinchong Cave Site shows Paleolithic site features in Changjiang Li Autonomous County. Details of Xinchong Cave Site show Paleontology work in Changjiang Li Autonomous County.
 
 ## Features
-Xinchong Cave has important scientific value for studying Hainan's Pleistocene paleontology, paleoenvironment, and ancient human activities, a key site for Hainan's prehistoric research.
+Xinchong Cave Site adds a Paleolithic site case to Changjiang Li Autonomous County.

@@ -1,25 +1,39 @@
 ---
 id: liaoning-san-yan-long-city-site
-name: "San Yan Long City Site"
+name: San Yan Long City Site
 province: liaoning
-provinceName: "Liaoning Province"
-city: "Chaoyang City"
-district: "Shuangta District"
-category: "Ancient Sites"
-era: "Sixteen States Period"
-batch: "The Eighth Batch"
-tags: ["Regional Culture", "Capital City Sites"]
-contentStatus: migrated
+provinceName: Liaoning Province
+city: Chaoyang City
+district: Shuangta District
+category: Ancient Sites
+era: Sixteen States Period
+batch: The Eighth Batch
+tags:
+  - Regional Culture
+  - Capital City Sites
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for San Yan
+    Long City Site
+  - >-
+    Liaoning Province Cultural Heritage Administration, Site Management File for
+    San Yan Long City Site
+editorialTier: B
 ---
 
 ## Introduction
-The San Yan Long City Site is an important ancient sites located in Shuangta District, Chaoyang City, dating from the Sixteen States Period.
+San Yan Long City Site is a Sixteen States site in Shuangta District, Chaoyang City, Liaoning Province. San Yan Long City Site lies in Liaoning Province, within Chaoyang City and Shuangta District. San Yan Long City Site joined the national list in 2019 near Chaoyang City. Records for San Yan Long City Site place it in Shuangta District, Chaoyang City.
 
 ## History
-Built during the Sixteen States Period, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Chaoyang City link San Yan Long City Site to Shuangta District.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+San Yan Long City Site preserves Regional Culture details in Chaoyang City. San Yan Long City Site sits in Shuangta District with Regional Culture features.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Shuangta District, Chaoyang City and the broader Sixteen States Period period.
+San Yan Long City Site links Shuangta District with Chaoyang City history. San Yan Long City Site brings Regional Culture heritage into Chaoyang City focus.

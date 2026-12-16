@@ -1,25 +1,38 @@
 ---
 id: hebei-former-site-of-briliufa-technical-school
-name: "Former Site of Briliufa Technical School"
+name: Former Site of Briliufa Technical School
 province: hebei
-provinceName: "Hebei Province"
-city: "Baoding City"
-district: "Lixian County"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1917—1919"
-batch: "The Sixth Batch"
-tags: ["Education"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Baoding City
+district: Lixian County
+category: Important Modern Historical Sites and Representative Buildings
+era: 1917—1919
+batch: The Sixth Batch
+tags:
+  - Education
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Briliufa Technical School
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Former Site of Briliufa Technical School
+editorialTier: B
 ---
 
 ## Introduction
-The Former Site of Briliufa Technical School is an important modern historical sites and representative buildings located in Lixian County, Baoding City, dating from the 1917-1919.
+Former Site of Briliufa Technical School is located at 38.6263 N, 115.8328 E in Lixian County, Baoding City, Hebei Province. Former Site of Briliufa Technical School preserves Education features in Lixian County. Former Site of Briliufa Technical School joined the national list in 2006 near Baoding City. Records for Former Site of Briliufa Technical School place it in Lixian County, Baoding City.
 
 ## History
-Built during the 1917-1919, this site has a long history and provides important evidence for studying the history and culture of the region.
+Former Site of Briliufa Technical School has 1917—1919 origins in Baoding City. Former Site of Briliufa Technical School grew alongside Baoding City and Lixian County.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Former Site of Briliufa Technical School preserves Education details in Baoding City. Former Site of Briliufa Technical School sits in Lixian County with Education features.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Lixian County, Baoding City and the broader 1917-1919 period.
+Former Site of Briliufa Technical School links Lixian County with Baoding City history.

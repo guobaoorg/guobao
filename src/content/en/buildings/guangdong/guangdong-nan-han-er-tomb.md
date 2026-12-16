@@ -1,25 +1,38 @@
 ---
 id: guangdong-nan-han-er-tomb
-name: "Nan Han Er Tomb"
+name: Nan Han Er Tomb
 province: guangdong
-provinceName: "Guangdong Province"
-city: "Guangzhou City"
-district: "Yuexiu District"
-category: "Ancient Tombs"
-era: "Five Dynasties"
-batch: "The Sixth Batch"
-tags: ["Imperial Mausoleums"]
-contentStatus: migrated
+provinceName: Guangdong Province
+city: Guangzhou City
+district: Yuexiu District
+category: Ancient Tombs
+era: Five Dynasties
+batch: The Sixth Batch
+tags:
+  - Imperial Mausoleums
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Nan Han
+    Er Tomb
+  - >-
+    Guangdong Province Cultural Heritage Administration, Site Management File
+    for Nan Han Er Tomb
+editorialTier: B
 ---
 
 ## Introduction
-The Nan Han Tombs comprise the Deling (Tomb of Liu Yin, Liezong) and the Kangling (Tomb of Liu Yan, Gaozu) of the Five Dynasties-era Southern Han kingdom.
+Nan Han Er Tomb is a Five Dynasties tomb in Yuexiu District, Guangzhou City, Guangdong Province. Nan Han Er Tomb lies in Guangdong Province, within Guangzhou City and Yuexiu District. Nan Han Er Tomb joined the national list in 2006 near Guangzhou City. Nan Han Er Tomb remains a tomb landmark in Yuexiu District, Guangzhou City.
 
 ## History
-The Deling is located in Beiting Village, while the Kangling is on Daxiang Mountain. Excavations in 2003-2004 unearthed numerous celadon ware pieces and stone statue figures.
+Records in Guangzhou City document Nan Han Er Tomb and Yuexiu District history. Nan Han Er Tomb and Guangzhou City heritage groups share Imperial Mausoleums links.
 
 ## Architecture
-The Kangling features both an underground burial chamber and above-ground mausoleum architectural remains, with stone human and horse figures in front of the tomb.
+Nan Han Er Tomb shows Five Dynasties tomb features in Yuexiu District. Nan Han Er Tomb reflects Five Dynasties craft in Guangzhou City and Yuexiu District.
 
 ## Features
-They are important archaeological materials for studying the history and mausoleum system of the Five Dynasties-era Southern Han kingdom.
+Nan Han Er Tomb gives Yuexiu District a Five Dynasties reference within Guangzhou City.

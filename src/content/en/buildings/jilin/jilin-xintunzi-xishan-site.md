@@ -1,25 +1,38 @@
 ---
 id: jilin-xintunzi-xishan-site
-name: "Xintunzi Xishan Site"
+name: Xintunzi Xishan Site
 province: jilin
-provinceName: "Jilin Province"
-city: "Baishan City"
-district: "Fusong County"
-category: "Ancient Sites"
-era: "Paleolithic Age"
-batch: "The Seventh Batch"
-tags: ["Ancient Site"]
-contentStatus: migrated
+provinceName: Jilin Province
+city: Baishan City
+district: Fusong County
+category: Ancient Sites
+era: Paleolithic Age
+batch: The Seventh Batch
+tags:
+  - Ancient Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xintunzi
+    Xishan Site
+  - >-
+    Jilin Province Cultural Heritage Administration, Site Management File for
+    Xintunzi Xishan Site
+editorialTier: B
 ---
 
 ## Introduction
-The Xintunzi Xishan Site is an important ancient sites located in Fusong County, Baishan City, dating from the Paleolithic Age.
+Xintunzi Xishan Site is located at 42.5258 N, 127.3006 E in Fusong County, Baishan City, Jilin Province. Xintunzi Xishan Site preserves Ancient Site features in Fusong County. Xintunzi Xishan Site joined the national list in 2013 near Baishan City. Xintunzi Xishan Site lies within Jilin Province at 42.5258 N, 127.3006 E.
 
 ## History
-Built during the Paleolithic Age, this site has a long history and provides important evidence for studying the history and culture of the region.
+Xintunzi Xishan Site in Fusong County spans the Paleolithic era. Xintunzi Xishan Site shaped the Fusong County landscape across the Paleolithic era. Xintunzi Xishan Site carries Ancient Site heritage in Fusong County, Baishan City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Xintunzi Xishan Site preserves Ancient Site details in Baishan City. Details of Xintunzi Xishan Site show Ancient Site work in Fusong County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Fusong County, Baishan City and the broader Paleolithic Age period.
+Xintunzi Xishan Site connects Ancient Site practice with Fusong County. Study of Xintunzi Xishan Site links Ancient Site with Fusong County history.

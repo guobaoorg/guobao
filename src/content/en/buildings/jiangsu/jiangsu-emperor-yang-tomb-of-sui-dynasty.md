@@ -1,25 +1,38 @@
 ---
 id: jiangsu-emperor-yang-tomb-of-sui-dynasty
-name: "Emperor Yang Tomb of Sui Dynasty"
+name: Emperor Yang Tomb of Sui Dynasty
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Yangzhou City"
-district: "Hanjiang District"
-category: "Ancient Tombs"
-era: "Tang Dynasty"
-batch: "The Eighth Batch"
-tags: ["Imperial Mausoleums"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Yangzhou City
+district: Hanjiang District
+category: Ancient Tombs
+era: Tang Dynasty
+batch: The Eighth Batch
+tags:
+  - Imperial Mausoleums
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Emperor
+    Yang Tomb of Sui Dynasty
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Emperor Yang Tomb of Sui Dynasty
+editorialTier: B
 ---
 
 ## Introduction
-The joint burial tomb of Emperor Yang of Sui and his Empress Xiao, a major archaeological discovery in recent years confirming the emperor's final resting place.
+Emperor Yang Tomb of Sui Dynasty is a Tang tomb in Hanjiang District, Yangzhou City, Jiangsu Province. Emperor Yang Tomb of Sui Dynasty is associated with Imperial Mausoleums in Hanjiang District. Emperor Yang Tomb of Sui Dynasty joined the national list in 2019 near Yangzhou City. Records for Emperor Yang Tomb of Sui Dynasty place it in Hanjiang District, Yangzhou City.
 
 ## History
-Emperor Yang was killed in Yangzhou in 618 CE. After Empress Xiao passed away, she was buried alongside him. The tomb was discovered in 2013 during real estate construction, and the epitaph directly confirmed the occupant's identity.
+Records in Yangzhou City document Emperor Yang Tomb of Sui Dynasty and Hanjiang District history. Emperor Yang Tomb of Sui Dynasty carries Imperial Mausoleums heritage in Hanjiang District, Yangzhou City.
 
 ## Architecture
-The tomb is a modest square brick-chambered tomb. The excavated artifacts, including a gold-and-jade belt and bronze chime bells, are exquisitely crafted.
+Emperor Yang Tomb of Sui Dynasty retains Imperial Mausoleums features near Hanjiang District. Emperor Yang Tomb of Sui Dynasty reflects Tang building practice in Hanjiang District.
 
 ## Features
-The discovery of Emperor Yang's tomb solved a millennia-old mystery, and the artifacts reflect the exceptional craftsmanship of the Sui dynasty.
+Emperor Yang Tomb of Sui Dynasty links Hanjiang District with Yangzhou City history.

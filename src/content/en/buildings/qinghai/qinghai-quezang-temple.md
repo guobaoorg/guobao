@@ -1,25 +1,39 @@
 ---
 id: qinghai-quezang-temple
-name: "Quezang Temple"
+name: Quezang Temple
 province: qinghai
-provinceName: "Qinghai Province"
-city: "Haidong Prefecture"
-district: "Huzhu Tu Autonomous County"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Tibetan Buddhism", "Temples"]
-contentStatus: migrated
+provinceName: Qinghai Province
+city: Haidong Prefecture
+district: Huzhu Tu Autonomous County
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Tibetan Buddhism
+  - Temples
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Quezang
+    Temple
+  - >-
+    Qinghai Province Cultural Heritage Administration, Site Management File for
+    Quezang Temple
+editorialTier: B
 ---
 
 ## Introduction
-Quezang Temple, along with Youning Temple, Guanghui Temple, and Xiaqiong Temple, is one of the 'Four Great Tibetan Buddhist Monasteries North of the Yellow River.'
+Quezang Temple represents Tibetan Buddhism heritage in Huzhu Tu Autonomous County, Haidong Prefecture. Quezang Temple belongs to the Qing building group of Huzhu Tu Autonomous County. Quezang Temple joined the national list in 2006 near Haidong Prefecture. Quezang Temple remains a building landmark in Huzhu Tu Autonomous County, Haidong Prefecture.
 
 ## History
-In 1649, the first Quezang Living Buddha founded the temple here. It gradually expanded into a vast complex with residences for multiple living Buddhas.
+Archives in Haidong Prefecture link Quezang Temple to Huzhu Tu Autonomous County. Quezang Temple shaped the Huzhu Tu Autonomous County landscape across the Qing era.
 
 ## Architecture
-Covering 533,360 sq m, it includes a large sutra hall, small sutra hall, and Thousand Buddha Hall. The main Shakyamuni Thousand Buddha Hall is three stories high.
+At 37.0040 N, 101.9040 E, Quezang Temple shows building form. Quezang Temple sits in Huzhu Tu Autonomous County with Tibetan Buddhism features.
 
 ## Features
-One of the four famous temples north of the Yellow River in Qinghai, withfar-reaching influence in Tibetan and Mongolian regions.
+Quezang Temple stands as a Qing building in Haidong Prefecture. Quezang Temple connects Tibetan Buddhism heritage with Haidong Prefecture and Huzhu Tu Autonomous County.

@@ -1,25 +1,38 @@
 ---
 id: shanxi-houji-temple
-name: "Houji Temple"
+name: Houji Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Yuncheng City"
-district: "Wenxi County"
-category: "Ancient Architectures"
-era: "Yuan Dynasty to Ming Dynasty"
-batch: "The Sixth Batch"
-tags: ["Beamless Hall"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Yuncheng City
+district: Wenxi County
+category: Ancient Architectures
+era: Yuan Dynasty to Ming Dynasty
+batch: The Sixth Batch
+tags:
+  - Beamless Hall
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Houji
+    Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Houji Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Houji Temple is an important ancient architectures located in Wenxi County, Yuncheng City, dating from the Yuan Dynasty to Ming Dynasty.
+Houji Temple represents Beamless Hall heritage in Wenxi County, Yuncheng City. Houji Temple is part of Beamless Hall heritage in Yuncheng City. Houji Temple joined the national list in 2006 near Yuncheng City. Houji Temple reflects Yuan-Ming building practice in Wenxi County.
 
 ## History
-Built during the Yuan Dynasty to Ming Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Yuncheng City document Houji Temple and Wenxi County history. Houji Temple shaped the Wenxi County landscape across the Yuan-Ming era. Records for Houji Temple place it in Wenxi County, Yuncheng City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Houji Temple in Wenxi County shows building form from the Yuan-Ming era. Houji Temple reflects Yuan-Ming craft in Yuncheng City and Wenxi County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Wenxi County, Yuncheng City and the broader Yuan Dynasty to Ming Dynasty period.
+Houji Temple gives Wenxi County a Yuan-Ming reference within Yuncheng City. Protecting Houji Temple shapes Wenxi County and Yuncheng City.

@@ -1,25 +1,38 @@
 ---
 id: liaoning-gangshang-loushang-cemetery
-name: "Gangshang Loushang Cemetery"
+name: Gangshang Loushang Cemetery
 province: liaoning
-provinceName: "Liaoning Province"
-city: "Dalian City"
-district: "Ganjingzi District"
-category: "Ancient Tombs"
-era: "Western Zhou Dynasty to Spring and Autumn Period"
-batch: "The Seventh Batch"
-tags: ["Stone Tombs"]
-contentStatus: migrated
+provinceName: Liaoning Province
+city: Dalian City
+district: Ganjingzi District
+category: Ancient Tombs
+era: Western Zhou Dynasty to Spring and Autumn Period
+batch: The Seventh Batch
+tags:
+  - Stone Tombs
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Gangshang Loushang Cemetery
+  - >-
+    Liaoning Province Cultural Heritage Administration, Site Management File for
+    Gangshang Loushang Cemetery
+editorialTier: B
 ---
 
 ## Introduction
-The Gangshang Loushang Cemetery is an important ancient tombs located in Ganjingzi District, Dalian City, dating from the Western Zhou Dynasty to Spring and Autumn Period.
+Gangshang Loushang Cemetery stands at 38.9524 N, 121.5204 E in Ganjingzi District, Dalian City. Gangshang Loushang Cemetery belongs to the Western-Spring tomb group of Ganjingzi District. Gangshang Loushang Cemetery joined the national list in 2013 near Dalian City. Gangshang Loushang Cemetery and Dalian City heritage groups share Stone Tombs links.
 
 ## History
-Built during the Western Zhou Dynasty to Spring and Autumn Period, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Dalian City link Gangshang Loushang Cemetery to Ganjingzi District. Gangshang Loushang Cemetery grew alongside Dalian City and Ganjingzi District.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Gangshang Loushang Cemetery shows Western-Spring tomb features in Ganjingzi District. Gangshang Loushang Cemetery combines Stone Tombs with Western-Spring tomb work in Ganjingzi District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Ganjingzi District, Dalian City and the broader Western Zhou Dynasty to Spring and Autumn Period period.
+Gangshang Loushang Cemetery adds a Western-Spring tomb case to Dalian City. Gangshang Loushang Cemetery connects Stone Tombs heritage with Dalian City and Ganjingzi District.

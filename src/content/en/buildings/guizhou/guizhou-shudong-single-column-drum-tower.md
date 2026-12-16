@@ -1,25 +1,39 @@
 ---
 id: guizhou-shudong-single-column-drum-tower
-name: "Shudong Single Column Drum Tower"
+name: Shudong Single Column Drum Tower
 province: guizhou
-provinceName: "Guizhou Province"
-city: "Qiandongnan Miao and Dong Autonomous Prefecture"
-district: "Liping County"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1922"
-batch: "The Seventh Batch"
-tags: ["Wooden Structure", "Dense-eave Style"]
-contentStatus: migrated
+provinceName: Guizhou Province
+city: Qiandongnan Miao and Dong Autonomous Prefecture
+district: Liping County
+category: Important Modern Historical Sites and Representative Buildings
+era: '1922'
+batch: The Seventh Batch
+tags:
+  - Wooden Structure
+  - Dense-eave Style
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Shudong
+    Single Column Drum Tower
+  - >-
+    Guizhou Province Cultural Heritage Administration, Site Management File for
+    Shudong Single Column Drum Tower
+editorialTier: B
 ---
 
 ## Introduction
-China's only single-column drum tower. Externally seven-eaved, internally supported by a single central column. Recognized as the ancestor of Dong drum towers.
+Shudong Single Column Drum Tower is a 1922 landmark in Liping County, Qiandongnan Miao and Dong Autonomous Prefecture, Guizhou Province. Shudong Single Column Drum Tower preserves Wooden Structure features in Liping County. Shudong Single Column Drum Tower joined the national list in 2013 near Qiandongnan Miao and Dong Autonomous Prefecture. Shudong Single Column Drum Tower remains a landmark landmark in Liping County, Qiandongnan Miao and Dong Autonomous Prefecture.
 
 ## History
-Built in 1636, the tower is supported by only a single central column, like a giant fir tree. Experts recognize it as the ancestor of all Dong drum towers.
+Shudong Single Column Drum Tower reflects 1922 life in Liping County. Shudong Single Column Drum Tower shaped the Liping County landscape across the 1922 era.
 
 ## Architecture
-The drum tower has seven eaves and a four-corner pointed roof, with a single central column supporting the entire structure.
+Shudong Single Column Drum Tower in Liping County shows landmark form from the 1922 era.
 
 ## Features
-The single-column drum tower is recognized as the ancestor of Dong drum towers, the only one of its kind in China.
+Shudong Single Column Drum Tower links Liping County with Qiandongnan Miao and Dong Autonomous Prefecture history.

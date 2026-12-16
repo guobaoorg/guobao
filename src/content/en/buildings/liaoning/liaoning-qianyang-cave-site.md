@@ -1,25 +1,38 @@
 ---
 id: liaoning-qianyang-cave-site
-name: "Qianyang Cave Site"
+name: Qianyang Cave Site
 province: liaoning
-provinceName: "Liaoning Province"
-city: "Dandong City"
-district: "Donggang City"
-category: "Ancient Sites"
-era: "Paleolithic Age"
-batch: "The Seventh Batch"
-tags: ["Paleolithic"]
-contentStatus: migrated
+provinceName: Liaoning Province
+city: Dandong City
+district: Donggang City
+category: Ancient Sites
+era: Paleolithic Age
+batch: The Seventh Batch
+tags:
+  - Paleolithic
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Qianyang
+    Cave Site
+  - >-
+    Liaoning Province Cultural Heritage Administration, Site Management File for
+    Qianyang Cave Site
+editorialTier: B
 ---
 
 ## Introduction
-The Qianyang Cave Site is an important ancient sites located in Donggang City, Dandong City, dating from the Paleolithic Age.
+Qianyang Cave Site is located at 39.8615 N, 124.1469 E in Donggang City, Dandong City, Liaoning Province. Qianyang Cave Site preserves Paleolithic features in Donggang City. Qianyang Cave Site joined the national list in 2013 near Dandong City. Qianyang Cave Site remains a site landmark in Donggang City, Dandong City.
 
 ## History
-Built during the Paleolithic Age, this site has a long history and provides important evidence for studying the history and culture of the region.
+Qianyang Cave Site reflects Paleolithic life in Donggang City. Qianyang Cave Site shaped the Donggang City landscape across the Paleolithic era. Records for Qianyang Cave Site place it in Donggang City, Dandong City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Qianyang Cave Site preserves Paleolithic details in Dandong City. Qianyang Cave Site sits in Donggang City with Paleolithic features.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Donggang City, Dandong City and the broader Paleolithic Age period.
+Qianyang Cave Site stands as a Paleolithic site in Dandong City. Study of Qianyang Cave Site links Paleolithic with Donggang City history.

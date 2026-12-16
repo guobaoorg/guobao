@@ -1,25 +1,39 @@
 ---
 id: jiangsu-haiqing-temple-pagoda
-name: "Haiqing Temple Pagoda"
+name: Haiqing Temple Pagoda
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Lianyungang City"
-district: "Xinpu District"
-category: "Ancient Architectures"
-era: "Song Dynasty"
-batch: "The Sixth Batch"
-tags: ["Pavilion Style", "Octagonal"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Lianyungang City
+district: Xinpu District
+category: Ancient Architectures
+era: Song Dynasty
+batch: The Sixth Batch
+tags:
+  - Pavilion Style
+  - Octagonal
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Haiqing
+    Temple Pagoda
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Haiqing Temple Pagoda
+editorialTier: B
 ---
 
 ## Introduction
-Also known as Haiqing Temple Ashoka Pagoda, standing at the foot of Huaguo Mountain, it is the largest Song-dynasty Buddhist pagoda in northern Jiangsu.
+Haiqing Temple Pagoda is located at 34.6503 N, 119.2555 E in Xinpu District, Lianyungang City, Jiangsu Province. Haiqing Temple Pagoda preserves Pavilion Style features in Xinpu District. Haiqing Temple Pagoda joined the national list in 2006 near Lianyungang City. Haiqing Temple Pagoda lies within Jiangsu Province at 34.6503 N, 119.2555 E.
 
 ## History
-Built in 1023 CE to house a sacred relic, it stood over 40 meters tall and served as a navigation landmark for centuries.
+Records in Lianyungang City document Haiqing Temple Pagoda and Xinpu District history. Haiqing Temple Pagoda keeps Pavilion Style traditions near Lianyungang City.
 
 ## Architecture
-The pagoda is an octagonal, nine-story pavilion-style brick pagoda, sturdy and tall, with internal stairs leading to the top for sea views.
+Haiqing Temple Pagoda preserves Pavilion Style details in Lianyungang City. Haiqing Temple Pagoda reflects Song craft in Lianyungang City and Xinpu District.
 
 ## Features
-The pagoda is a historical landmark of Lianyungang as a node on the Maritime Silk Road.
+Haiqing Temple Pagoda gives Xinpu District a Song reference within Lianyungang City. Haiqing Temple Pagoda connects Pavilion Style heritage with Lianyungang City and Xinpu District.

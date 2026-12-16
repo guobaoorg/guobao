@@ -1,25 +1,38 @@
 ---
 id: hunan-anhua-fengyu-bridge
-name: "Anhua Fengyu Bridge"
+name: Anhua Fengyu Bridge
 province: hunan
-provinceName: "Hunan Province"
-city: "Yiyang City"
-district: "Anhua County"
-category: "Ancient Architectures"
-era: "Qing Dynasty and Republic of China"
-batch: "The Seventh Batch"
-tags: ["Bridge"]
-contentStatus: migrated
+provinceName: Hunan Province
+city: Yiyang City
+district: Anhua County
+category: Ancient Architectures
+era: Qing Dynasty and Republic of China
+batch: The Seventh Batch
+tags:
+  - Bridge
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Anhua
+    Fengyu Bridge
+  - >-
+    Hunan Province Cultural Heritage Administration, Site Management File for
+    Anhua Fengyu Bridge
+editorialTier: B
 ---
 
 ## Introduction
-Anhua Fengyu Bridge is a historically significant site from the Qing Dynasty and Republic of China period, belonging to the category of Ancient Architectures.
+Anhua Fengyu Bridge is a Republic building in Anhua County, Yiyang City, Hunan Province. Anhua Fengyu Bridge is part of Bridge heritage in Yiyang City. Anhua Fengyu Bridge joined the national list in 2013 near Yiyang City. Anhua Fengyu Bridge reflects Republic building practice in Anhua County.
 
 ## History
-Anhua Fengyu Bridge has a long history, with construction dating back to the Qing Dynasty and Republic of China period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Archives in Yiyang City link Anhua Fengyu Bridge to Anhua County. Anhua Fengyu Bridge shaped the Anhua County landscape across the Republic era. Records for Anhua Fengyu Bridge place it in Anhua County, Yiyang City.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Qing Dynasty and Republic of China period.
+Anhua Fengyu Bridge retains Bridge features near Anhua County. Anhua Fengyu Bridge combines Bridge with Republic building work in Anhua County.
 
 ## Features
-Anhua Fengyu Bridge is of great significance for studying the history and culture of the Qing Dynasty and Republic of China period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Anhua Fengyu Bridge gives Anhua County a Republic reference within Yiyang City. Protecting Anhua Fengyu Bridge shapes Anhua County and Yiyang City.

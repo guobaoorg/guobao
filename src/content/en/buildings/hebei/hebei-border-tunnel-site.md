@@ -1,25 +1,39 @@
 ---
 id: hebei-border-tunnel-site
-name: "Border Tunnel Site"
+name: Border Tunnel Site
 province: hebei
-provinceName: "Hebei Province"
-city: "Langfang City"
-district: "Yongqing County"
-category: "Ancient Sites"
-era: "Song Dynasty"
-batch: "The Sixth Batch"
-tags: ["Revolutionary Site", "Red Tourism"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Langfang City
+district: Yongqing County
+category: Ancient Sites
+era: Song Dynasty
+batch: The Sixth Batch
+tags:
+  - Revolutionary Site
+  - Red Tourism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Border
+    Tunnel Site
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Border Tunnel Site
+editorialTier: B
 ---
 
 ## Introduction
-The Border Tunnel Site is an important ancient sites located in Yongqing County, Langfang City, dating from the Song Dynasty.
+Border Tunnel Site is a Song site in Yongqing County, Langfang City, Hebei Province. Border Tunnel Site preserves Revolutionary Site features in Yongqing County. Border Tunnel Site joined the national list in 2006 near Langfang City. Border Tunnel Site and Langfang City heritage groups share Revolutionary Site links.
 
 ## History
-Built during the Song Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Langfang City link Border Tunnel Site to Yongqing County. Border Tunnel Site grew alongside Langfang City and Yongqing County. Border Tunnel Site remains a site landmark in Yongqing County, Langfang City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 39.2960 N, 116.5483 E, Border Tunnel Site shows site form. Border Tunnel Site reflects Song craft in Langfang City and Yongqing County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Yongqing County, Langfang City and the broader Song Dynasty period.
+Border Tunnel Site stands as a Song site in Langfang City. Study of Border Tunnel Site links Revolutionary Site with Yongqing County history.

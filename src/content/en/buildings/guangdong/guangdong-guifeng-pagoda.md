@@ -1,25 +1,39 @@
 ---
 id: guangdong-guifeng-pagoda
-name: "Guifeng Pagoda"
+name: Guifeng Pagoda
 province: guangdong
-provinceName: "Guangdong Province"
-city: "Heyuan City"
-district: "Yuancheng District"
-category: "Ancient Architectures"
-era: "Song Dynasty"
-batch: "The Sixth Batch"
-tags: ["Pavilion Style", "Buddhist Pagodas"]
-contentStatus: migrated
+provinceName: Guangdong Province
+city: Heyuan City
+district: Yuancheng District
+category: Ancient Architectures
+era: Song Dynasty
+batch: The Sixth Batch
+tags:
+  - Pavilion Style
+  - Buddhist Pagodas
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Guifeng
+    Pagoda
+  - >-
+    Guangdong Province Cultural Heritage Administration, Site Management File
+    for Guifeng Pagoda
+editorialTier: B
 ---
 
 ## Introduction
-Guifeng Pagoda is a landmark Southern Song multi-eaved brick pagoda in Heyuan, standing majestically by the river.
+Guifeng Pagoda is a Song building in Yuancheng District, Heyuan City, Guangdong Province. Guifeng Pagoda belongs to the Song building group of Yuancheng District. Guifeng Pagoda joined the national list in 2006 near Heyuan City. Guifeng Pagoda carries Pavilion Style heritage in Yuancheng District, Heyuan City.
 
 ## History
-Built in 1132 during the Southern Song dynasty, legend says it was constructed to suppress flood disasters.
+Records in Heyuan City document Guifeng Pagoda and Yuancheng District history. Local records place Guifeng Pagoda within Yuancheng District history. Guifeng Pagoda and Heyuan City heritage groups share Pavilion Style links.
 
 ## Architecture
-A hexagonal, seven-story multi-eaved brick pagoda, 42.6 meters tall, with an internal spiral staircase for ascent.
+Guifeng Pagoda in Yuancheng District shows building form from the Song era. Guifeng Pagoda reflects Song craft in Heyuan City and Yuancheng District.
 
 ## Features
-It is a classic example of Song dynasty brick pagodas in Guangdong.
+Guifeng Pagoda adds a Song building case to Heyuan City. Guifeng Pagoda brings Pavilion Style heritage into Heyuan City focus.

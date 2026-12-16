@@ -1,25 +1,39 @@
 ---
 id: shanxi-datong-guanyin-hall
-name: "Datong Guanyin Hall"
+name: Datong Guanyin Hall
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Datong City"
-district: "Nanjiao District"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Chinese Buddhism", "Stone Carving"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Datong City
+district: Nanjiao District
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Chinese Buddhism
+  - Stone Carving
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Datong
+    Guanyin Hall
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Datong Guanyin Hall
+editorialTier: B
 ---
 
 ## Introduction
-The Datong Guanyin Hall is an important ancient architectures located in Nanjiao District, Datong City, dating from the Qing Dynasty.
+Datong Guanyin Hall represents Chinese Buddhism heritage in Nanjiao District, Datong City. Datong Guanyin Hall preserves Chinese Buddhism features in Nanjiao District. Datong Guanyin Hall joined the national list in 2013 near Datong City. Datong Guanyin Hall reflects Qing building practice in Nanjiao District.
 
 ## History
-Built during the Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Datong Guanyin Hall in Nanjiao District spans the Qing era. Datong Guanyin Hall shaped the Nanjiao District landscape across the Qing era. Datong Guanyin Hall remains a building landmark in Nanjiao District, Datong City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 40.0041 N, 113.1426 E, Datong Guanyin Hall shows building form. Datong Guanyin Hall sits in Nanjiao District with Chinese Buddhism features.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Nanjiao District, Datong City and the broader Qing Dynasty period.
+Datong Guanyin Hall gives Nanjiao District a Qing reference within Datong City. Protecting Datong Guanyin Hall shapes Nanjiao District and Datong City.

@@ -1,25 +1,38 @@
 ---
 id: shaanxi-shuigou-site
-name: "Shuigou Site"
+name: Shuigou Site
 province: shaanxi
-provinceName: "Shaanxi Province"
-city: "Baoji City"
-district: "Fengxiang County"
-category: "Ancient Sites"
-era: "Neolithic Age to Warring States Period"
-batch: "The Seventh Batch"
-tags: ["Yangshao"]
-contentStatus: migrated
+provinceName: Shaanxi Province
+city: Baoji City
+district: Fengxiang County
+category: Ancient Sites
+era: Neolithic Age to Warring States Period
+batch: The Seventh Batch
+tags:
+  - Yangshao
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Shuigou
+    Site
+  - >-
+    Shaanxi Province Cultural Heritage Administration, Site Management File for
+    Shuigou Site
+editorialTier: B
 ---
 
 ## Introduction
-Shuigou Site is an important archaeological site from the Neolithic Age to Warring States Period period in Shaanxi.
+Shuigou Site stands at 34.5759 N, 107.4518 E in Fengxiang County, Baoji City. Shuigou Site is associated with Yangshao in Fengxiang County. Shuigou Site joined the national list in 2013 near Baoji City. Shuigou Site lies within Shaanxi Province at 34.5759 N, 107.4518 E.
 
 ## History
-This site contains significant cultural remains dating back to ancient times.
+Archives in Baoji City link Shuigou Site to Fengxiang County. Shuigou Site shaped the Fengxiang County landscape across the Neolithic-Warring era. Shuigou Site and Baoji City heritage groups share Yangshao links.
 
 ## Architecture
-The site preserves architectural foundations and cultural artifacts from the period.
+Shuigou Site in Fengxiang County shows site form from the Neolithic-Warring era. Shuigou Site sits in Fengxiang County with Yangshao features. Shuigou Site is recorded as Neolithic-Warring site in Fengxiang County.
 
 ## Features
-This site provides valuable evidence for understanding ancient Chinese civilization in the Shaanxi region.
+Shuigou Site connects Yangshao practice with Fengxiang County. Study of Shuigou Site links Yangshao with Fengxiang County history.

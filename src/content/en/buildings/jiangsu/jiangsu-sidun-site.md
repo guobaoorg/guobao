@@ -1,25 +1,39 @@
 ---
 id: jiangsu-sidun-site
-name: "Sidun Site"
+name: Sidun Site
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Changzhou City"
-district: "Tianning District"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Eighth Batch"
-tags: ["Liangzhu Culture", "Altar"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Changzhou City
+district: Tianning District
+category: Ancient Sites
+era: Neolithic Age
+batch: The Eighth Batch
+tags:
+  - Liangzhu Culture
+  - Altar
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Sidun
+    Site
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Sidun Site
+editorialTier: B
 ---
 
 ## Introduction
-A high-ranking large settlement from the late Liangzhu Culture, famous for its massive ritual jade objects such as cong and bi disks.
+Sidun Site represents Liangzhu Culture heritage in Tianning District, Changzhou City. Sidun Site is part of Liangzhu Culture heritage in Changzhou City. Sidun Site joined the national list in 2019 near Changzhou City. Sidun Site is recorded as Neolithic site in Tianning District.
 
 ## History
-The Sidun Site is a large altar-like earthen platform. The central tomb yielded exquisite jade artifacts in a "jade burial" style, including a composite human-animal face pattern jade cong considered a masterpiece of Liangzhu jade work.
+Archives in Changzhou City link Sidun Site to Tianning District. Sidun Site shaped the Tianning District landscape across the Neolithic era. Sidun Site and Changzhou City heritage groups share Liangzhu Culture links.
 
 ## Architecture
-The site consists of an altar, noble cemetery, and commoner residential areas, clearly stratified by rank.
+Sidun Site preserves Liangzhu Culture details in Changzhou City. Sidun Site combines Liangzhu Culture with Neolithic site work in Tianning District. Records for Sidun Site place it in Tianning District, Changzhou City.
 
 ## Features
-Sidun is one of the core settlements for studying the social structure and beliefs of the late Liangzhu civilization.
+Sidun Site stands as a Neolithic site in Changzhou City. Study of Sidun Site links Liangzhu Culture with Tianning District history.

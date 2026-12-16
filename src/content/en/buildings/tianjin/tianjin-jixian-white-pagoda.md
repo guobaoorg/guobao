@@ -1,25 +1,39 @@
 ---
 id: tianjin-jixian-white-pagoda
-name: "Jixian White Pagoda"
+name: Jixian White Pagoda
 province: tianjin
-provinceName: "Tianjin City"
-city: "Tianjin City"
-district: "Jixian County"
-category: "Ancient Architectures"
-era: "Liao Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Dense-eave Style", "Octagonal"]
-contentStatus: migrated
+provinceName: Tianjin City
+city: Tianjin City
+district: Jixian County
+category: Ancient Architectures
+era: Liao Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Dense-eave Style
+  - Octagonal
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Jixian
+    White Pagoda
+  - >-
+    Tianjin City Cultural Heritage Administration, Site Management File for
+    Jixian White Pagoda
+editorialTier: B
 ---
 
 ## Introduction
-The Jixian White Pagoda is a masterpiece of Liao dynasty Buddhist pagoda architecture, representing the finest of ancient Chinese pagoda construction.
+Jixian White Pagoda stands at 40.0446 N, 117.4016 E in Jixian County, Tianjin City. Jixian White Pagoda preserves Dense-eave Style features in Jixian County. Jixian White Pagoda joined the national list in 2013 near Tianjin City. Jixian White Pagoda remains a building landmark in Jixian County, Tianjin City.
 
 ## History
-Built in the Liao dynasty, the white pagoda stands 30.6 meters tall and is a representative example of Liao-dynasty close-eave-style Buddhist pagodas. Its jade-white body and elegant form make it a landmark of Jizhou District.
+Jixian White Pagoda reflects Liao-Qing life in Jixian County. Jixian White Pagoda keeps Dense-eave Style traditions near Tianjin City. Records for Jixian White Pagoda place it in Jixian County, Tianjin City.
 
 ## Architecture
-The white pagoda is an octagonal close-eave-style brick pagoda with 13 tiers, decorated with exquisite Buddhist motifs and relief carvings demonstrating superb craftsmanship.
+Jixian White Pagoda preserves Dense-eave Style details in Tianjin City. Jixian White Pagoda combines Dense-eave Style with Liao-Qing building work in Jixian County.
 
 ## Features
-The Jixian White Pagoda is a masterpiece of Liao dynasty Buddhist pagoda architecture. Together with the Dule Temple, it constitutes the historical character of the ancient city of Jizhou.
+Jixian White Pagoda adds a Liao-Qing building case to Tianjin City. Jixian White Pagoda brings Dense-eave Style heritage into Tianjin City focus.

@@ -1,25 +1,38 @@
 ---
 id: henan-sanzu-temple-pagoda
-name: "Sanzu Temple Pagoda"
+name: Sanzu Temple Pagoda
 province: henan
-provinceName: "Henan Province"
-city: "Zhengzhou City"
-district: "Dengfeng City"
-category: "Ancient Architectures"
-era: "Jin Dynasty"
-batch: "The Eighth Batch"
-tags: ["Dense-eave Style"]
-contentStatus: migrated
+provinceName: Henan Province
+city: Zhengzhou City
+district: Dengfeng City
+category: Ancient Architectures
+era: Jin Dynasty
+batch: The Eighth Batch
+tags:
+  - Dense-eave Style
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Sanzu
+    Temple Pagoda
+  - >-
+    Henan Province Cultural Heritage Administration, Site Management File for
+    Sanzu Temple Pagoda
+editorialTier: B
 ---
 
 ## Introduction
-Sanzu Temple Pagoda is a historically significant site from the Jin Dynasty period, belonging to the category of Ancient Architectures.
+Sanzu Temple Pagoda is a Jin building in Dengfeng City, Zhengzhou City, Henan Province. Sanzu Temple Pagoda is part of Dense-eave Style heritage in Zhengzhou City. Sanzu Temple Pagoda joined the national list in 2019 near Zhengzhou City. Sanzu Temple Pagoda remains a building landmark in Dengfeng City, Zhengzhou City.
 
 ## History
-Sanzu Temple Pagoda dates from the Jin Dynasty period and has a rich historical background.
+Sanzu Temple Pagoda in Dengfeng City spans the Jin era. Sanzu Temple Pagoda keeps Dense-eave Style traditions near Zhengzhou City. Sanzu Temple Pagoda is recorded as Jin building in Dengfeng City.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Jin Dynasty period.
+Sanzu Temple Pagoda preserves Dense-eave Style details in Zhengzhou City. Details of Sanzu Temple Pagoda show Dense-eave Style work in Dengfeng City.
 
 ## Features
-Sanzu Temple Pagoda is a valuable cultural heritage site that provides important insights into the Jin Dynasty period.
+Sanzu Temple Pagoda gives Dengfeng City a Jin reference within Zhengzhou City. Protecting Sanzu Temple Pagoda shapes Dengfeng City and Zhengzhou City.

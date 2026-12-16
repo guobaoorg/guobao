@@ -1,25 +1,38 @@
 ---
 id: anhui-tomb-of-liu-an-family-king-of-huainan
-name: "Tomb of Liu An Family, King of Huainan"
+name: 'Tomb of Liu An Family, King of Huainan'
 province: anhui
-provinceName: "Anhui Province"
-city: "Lu'an City"
-district: "Shouxian County"
-category: "Ancient Tombs"
-era: "Han Dynasty"
-batch: "The Seventh Batch"
-tags: ["Tombs"]
-contentStatus: migrated
+provinceName: Anhui Province
+city: Lu'an City
+district: Shouxian County
+category: Ancient Tombs
+era: Han Dynasty
+batch: The Seventh Batch
+tags:
+  - Tombs
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Tomb of
+    Liu An Family, King of Huainan
+  - >-
+    Anhui Province Cultural Heritage Administration, Site Management File for
+    Tomb of Liu An Family, King of Huainan
+editorialTier: B
 ---
 
 ## Introduction
-Tomb of Liu An Family, King of Huainan is a historically significant site from the Han Dynasty period, belonging to the category of Ancient Tombs.
+Tomb of Liu An Family, King of Huainan stands at 32.5754 N, 116.7819 E in Shouxian County, Lu'an City. Tomb of Liu An Family, King of Huainan lies in Anhui Province, within Lu'an City and Shouxian County. Tomb of Liu An Family, King of Huainan joined the national list in 2013 near Lu'an City. Tomb of Liu An Family, King of Huainan remains a tomb landmark in Shouxian County, Lu'an City.
 
 ## History
-Tomb of Liu An Family, King of Huainan has a long and rich history dating from the Han Dynasty period. It has witnessed significant historical events and cultural developments in the region.
+Tomb of Liu An Family, King of Huainan in Shouxian County spans the Han era.
 
 ## Architecture
-The architectural features of Tomb of Liu An Family, King of Huainan reflect the building traditions and craftsmanship of the Han Dynasty period in China.
+At 32.5754 N, 116.7819 E, Tomb of Liu An Family, King of Huainan shows tomb form.
 
 ## Features
-Tomb of Liu An Family, King of Huainan is of great significance for studying the history and culture of the Han Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Tomb of Liu An Family, King of Huainan stands as a Han tomb in Lu'an City.

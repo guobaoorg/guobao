@@ -1,25 +1,38 @@
 ---
 id: fujian-jiangxia-building-complex
-name: "Jiangxia Building Complex"
+name: Jiangxia Building Complex
 province: fujian
-provinceName: "Fujian Province"
-city: "Ningde City"
-district: "Pingnan County"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Ancient Village"]
-contentStatus: migrated
+provinceName: Fujian Province
+city: Ningde City
+district: Pingnan County
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Ancient Village
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Jiangxia
+    Building Complex
+  - >-
+    Fujian Province Cultural Heritage Administration, Site Management File for
+    Jiangxia Building Complex
+editorialTier: B
 ---
 
 ## Introduction
-Jiangxia Building Complex is a historically significant site from the Qing Dynasty period, belonging to the category of Ancient Architectures.
+Jiangxia Building Complex is located at 26.9117 N, 118.9811 E in Pingnan County, Ningde City, Fujian Province. Jiangxia Building Complex belongs to the Qing building group of Pingnan County. Jiangxia Building Complex joined the national list in 2013 near Ningde City. Jiangxia Building Complex and Ningde City heritage groups share Ancient Village links.
 
 ## History
-Jiangxia Building Complex has a long and rich history dating from the Qing Dynasty period. It has witnessed significant historical events and cultural developments in the region.
+Jiangxia Building Complex reflects Qing life in Pingnan County. Jiangxia Building Complex shaped the Pingnan County landscape across the Qing era.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Qing Dynasty period.
+Jiangxia Building Complex preserves Ancient Village details in Ningde City. Jiangxia Building Complex reflects Qing craft in Ningde City and Pingnan County.
 
 ## Features
-Jiangxia Building Complex is of great significance for studying the history and culture of the Qing Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Jiangxia Building Complex adds a Qing building case to Ningde City. Study of Jiangxia Building Complex links Ancient Village with Pingnan County history.

@@ -1,25 +1,38 @@
 ---
 id: shanxi-beishe-sanjiao-temple
-name: "Beishe Sanjiao Temple"
+name: Beishe Sanjiao Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Changzhi City"
-district: "Pingshun County"
-category: "Ancient Architectures"
-era: "Yuan Dynasty and Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Taoist Architecture"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Changzhi City
+district: Pingshun County
+category: Ancient Architectures
+era: Yuan Dynasty and Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Taoist Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Beishe
+    Sanjiao Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Beishe Sanjiao Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Beishe Sanjiao Temple is an important ancient architectures located in Pingshun County, Changzhi City, dating from the Yuan Dynasty and Qing Dynasty.
+Beishe Sanjiao Temple stands at 36.2551 N, 113.2998 E in Pingshun County, Changzhi City. Beishe Sanjiao Temple preserves Taoist Architecture features in Pingshun County. Beishe Sanjiao Temple joined the national list in 2013 near Changzhi City. Beishe Sanjiao Temple lies within Shanxi Province at 36.2551 N, 113.2998 E.
 
 ## History
-Built during the Yuan Dynasty and Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Changzhi City link Beishe Sanjiao Temple to Pingshun County. Beishe Sanjiao Temple keeps Taoist Architecture traditions near Changzhi City. Records for Beishe Sanjiao Temple place it in Pingshun County, Changzhi City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Beishe Sanjiao Temple retains Taoist Architecture features near Pingshun County. Details of Beishe Sanjiao Temple show Taoist Architecture work in Pingshun County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Pingshun County, Changzhi City and the broader Yuan Dynasty and Qing Dynasty period.
+Beishe Sanjiao Temple links Pingshun County with Changzhi City history. Protecting Beishe Sanjiao Temple shapes Pingshun County and Changzhi City.

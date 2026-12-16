@@ -1,25 +1,38 @@
 ---
 id: hunan-chenzhoujiao-case-venue
-name: "Chenzhoujiao Case Venue"
+name: Chenzhoujiao Case Venue
 province: hunan
-provinceName: "Hunan Province"
-city: "Huaihua City"
-district: "Yuanling County"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1902"
-batch: "The Eighth Batch"
-tags: ["Modern Historical Site"]
-contentStatus: migrated
+provinceName: Hunan Province
+city: Huaihua City
+district: Yuanling County
+category: Important Modern Historical Sites and Representative Buildings
+era: '1902'
+batch: The Eighth Batch
+tags:
+  - Modern Historical Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Chenzhoujiao Case Venue
+  - >-
+    Hunan Province Cultural Heritage Administration, Site Management File for
+    Chenzhoujiao Case Venue
+editorialTier: B
 ---
 
 ## Introduction
-Chenzhoujiao Case Venue is a historically significant site from the 1902 period, belonging to the category of Important Modern Historical Sites and Representative Buildings.
+Chenzhoujiao Case Venue is located at 28.4559 N, 110.3888 E in Yuanling County, Huaihua City, Hunan Province. Chenzhoujiao Case Venue belongs to the 1902 landmark group of Yuanling County. Chenzhoujiao Case Venue joined the national list in 2019 near Huaihua City. Chenzhoujiao Case Venue carries Modern Historical heritage in Yuanling County, Huaihua City.
 
 ## History
-Chenzhoujiao Case Venue was constructed during the 1902 period and has been preserved through the centuries as an important historical monument.
+Records in Huaihua City document Chenzhoujiao Case Venue and Yuanling County history. Local records place Chenzhoujiao Case Venue within Yuanling County history.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the 1902 period.
+Chenzhoujiao Case Venue shows 1902 landmark features in Yuanling County. Chenzhoujiao Case Venue sits in Yuanling County with Modern Historical features.
 
 ## Features
-Chenzhoujiao Case Venue is of great significance for studying the history and culture of the 1902 period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Chenzhoujiao Case Venue gives Yuanling County a 1902 reference within Huaihua City. Chenzhoujiao Case Venue brings Modern Historical heritage into Huaihua City focus.

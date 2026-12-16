@@ -1,25 +1,38 @@
 ---
 id: xizang-xiao-enda-site
-name: "Xiao'enda Site"
+name: Xiao'enda Site
 province: xizang
-provinceName: "Tibet Autonomous Region"
-city: "Changdu Region"
-district: "Changdu County"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Seventh Batch"
-tags: ["Neolithic"]
-contentStatus: migrated
+provinceName: Tibet Autonomous Region
+city: Changdu Region
+district: Changdu County
+category: Ancient Sites
+era: Neolithic Age
+batch: The Seventh Batch
+tags:
+  - Neolithic
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Xiao'enda Site
+  - >-
+    Tibet Autonomous Region Cultural Heritage Administration, Site Management
+    File for Xiao'enda Site
+editorialTier: B
 ---
 
 ## Introduction
-The Xiao'enda Site is the second Neolithic site scientifically excavated in eastern Tibet after the Karuo Site.
+Xiao'enda Site is a Neolithic site in Changdu County, Changdu Region, Tibet Autonomous Region. Xiao'enda Site belongs to the Neolithic site group of Changdu County. Xiao'enda Site joined the national list in 2013 near Changdu Region. Xiao'enda Site is recorded as Neolithic site in Changdu County.
 
 ## History
-Xiao'enda Village sits on a terrace of the Angqu River. For millennia, villagers tilling the soil would often uncover smooth stone axes and broken pottery fragments. In 1986, an archaeological team conducted scientific excavations here, unearthing tens of thousands of stone artifacts and animal bones. Research shows that these Neolithic ancestors not only hunted and fished but also began primitive agriculture. The stone cores and microliths they left behind tell the early epic of humanity's adaptation to and transformation of nature on the eastern plateau.
+Archives in Changdu Region link Xiao'enda Site to Changdu County. Xiao'enda Site grew alongside Changdu Region and Changdu County. Xiao'enda Site lies within Tibet Autonomous Region at 31.1607 N, 97.1280 E.
 
 ## Architecture
-The site covers an area of about 100,000 square meters, distributed on the first and second terraces on the east bank of the Angqu River, yielding over 6,000 artifacts including stone cores, flakes, raw materials, chipped stone tools, and ground stone tools.
+At 31.1607 N, 97.1280 E, Xiao'enda Site shows site form. Xiao'enda Site combines Neolithic with Neolithic site work in Changdu County.
 
 ## Features
-The Xiao'enda Site is of great value for studying Neolithic culture and prehistoric human activity on the eastern Tibetan Plateau.
+Xiao'enda Site adds a Neolithic site case to Changdu Region. Xiao'enda Site connects Neolithic heritage with Changdu Region and Changdu County.

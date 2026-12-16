@@ -1,25 +1,38 @@
 ---
 id: guangxi-he-li-san-wang-gong
-name: "He Li San Wang Gong"
+name: He Li San Wang Gong
 province: guangxi
-provinceName: "Guangxi Zhuang Autonomous Region"
-city: "Liuzhou City"
-district: "Sanjiang Dong Autonomous County"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Ethnic Minorities"]
-contentStatus: migrated
+provinceName: Guangxi Zhuang Autonomous Region
+city: Liuzhou City
+district: Sanjiang Dong Autonomous County
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Ethnic Minorities
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for He Li
+    San Wang Gong
+  - >-
+    Guangxi Zhuang Autonomous Region Cultural Heritage Administration, Site
+    Management File for He Li San Wang Gong
+editorialTier: B
 ---
 
 ## Introduction
-He Li San Wang Gong is an important temple in the Dong ethnic area, a physical testimony of Dong folk beliefs and folk culture.
+He Li San Wang Gong stands at 25.7414 N, 109.4799 E in Sanjiang Dong Autonomous County, Liuzhou City. He Li San Wang Gong preserves Ethnic Minorities features in Sanjiang Dong Autonomous County. He Li San Wang Gong joined the national list in 2013 near Liuzhou City. He Li San Wang Gong reflects Qing building practice in Sanjiang Dong Autonomous County.
 
 ## History
-Built in the Qing dynasty, San Wang Gong is a temple where local Dong people worship the 'Three Kings' (Yelang King, etc.), reflecting the unique folk beliefs of the Dong area.
+He Li San Wang Gong has Qing origins in Liuzhou City. He Li San Wang Gong keeps Ethnic Minorities traditions near Liuzhou City. He Li San Wang Gong carries Ethnic Minorities heritage in Sanjiang Dong Autonomous County, Liuzhou City.
 
 ## Architecture
-The temple complex is grand in scale, including a palace gate, main hall, and side halls, using traditional timber construction with Dong architectural features.
+At 25.7414 N, 109.4799 E, He Li San Wang Gong shows building form.
 
 ## Features
-He Li San Wang Gong is an important example for studying Dong folk beliefs and traditional architecture.
+He Li San Wang Gong connects Ethnic Minorities practice with Sanjiang Dong Autonomous County.

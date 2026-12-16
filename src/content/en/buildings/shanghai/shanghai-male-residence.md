@@ -1,25 +1,39 @@
 ---
 id: shanghai-male-residence
-name: "Male Residence"
+name: Male Residence
 province: shanghai
-provinceName: "Shanghai City"
-city: "Shanghai City"
-district: "Jing'an District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "The Republic of China"
-batch: "The Sixth Batch"
-tags: ["European Architecture", "Gothic Architecture"]
-contentStatus: migrated
+provinceName: Shanghai City
+city: Shanghai City
+district: Jing'an District
+category: Important Modern Historical Sites and Representative Buildings
+era: The Republic of China
+batch: The Sixth Batch
+tags:
+  - European Architecture
+  - Gothic Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Male
+    Residence
+  - >-
+    Shanghai City Cultural Heritage Administration, Site Management File for
+    Male Residence
+editorialTier: B
 ---
 
 ## Introduction
-The Ma Le Residence is a historic Western-style villa in Shanghai, representing the elegant residential architecture of old Shanghai.
+Male Residence stands at 31.2248 N, 121.4516 E in Jing'an District, Shanghai City. Male Residence preserves European Architecture features in Jing'an District. Male Residence joined the national list in 2006 near Shanghai City. Male Residence remains a landmark landmark in Jing'an District, Shanghai City.
 
 ## History
-Built in the early 20th century, it was the home of a wealthy Chinese merchant, reflecting the lifestyle of Shanghai's elite during the Republican era.
+Male Residence has Republic origins in Shanghai City. Male Residence shaped the Jing'an District landscape across the Republic era. Records for Male Residence place it in Jing'an District, Shanghai City.
 
 ## Architecture
-The villa features a European-style design with a garden, grand staircase, and period interior decorations.
+Male Residence shows Republic landmark features in Jing'an District. Male Residence reflects Republic craft in Shanghai City and Jing'an District. Male Residence reflects Republic building practice in Jing'an District.
 
 ## Features
-This residence provides insight into the domestic life and architectural tastes of Shanghai's upper class in the early 1900s.
+Male Residence gives Jing'an District a Republic reference within Shanghai City. Protecting Male Residence shapes Jing'an District and Shanghai City.

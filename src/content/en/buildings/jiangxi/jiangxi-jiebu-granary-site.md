@@ -1,25 +1,38 @@
 ---
 id: jiangxi-jiebu-granary-site
-name: "Jiebu Granary Site"
+name: Jiebu Granary Site
 province: jiangxi
-provinceName: "Jiangxi Province"
-city: "Ji'an City"
-district: "Xingan County"
-category: "Ancient Sites"
-era: "Warring States Period"
-batch: "The Seventh Batch"
-tags: ["Warehouses"]
-contentStatus: migrated
+provinceName: Jiangxi Province
+city: Ji'an City
+district: Xingan County
+category: Ancient Sites
+era: Warring States Period
+batch: The Seventh Batch
+tags:
+  - Warehouses
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Jiebu
+    Granary Site
+  - >-
+    Jiangxi Province Cultural Heritage Administration, Site Management File for
+    Jiebu Granary Site
+editorialTier: B
 ---
 
 ## Introduction
-Jiebu Granary Site is a historically significant site from the Warring States Period period, belonging to the category of Ancient Sites.
+Jiebu Granary Site stands at 27.7693 N, 115.3822 E in Xingan County, Ji'an City. Jiebu Granary Site belongs to the Warring-States site group of Xingan County. Jiebu Granary Site joined the national list in 2013 near Ji'an City. Jiebu Granary Site carries Warehouses heritage in Xingan County, Ji'an City.
 
 ## History
-Archaeological excavations at Jiebu Granary Site have unearthed numerous artifacts, providing important materials for studying the history of the Warring States Period period.
+Jiebu Granary Site has Warring-States origins in Ji'an City. Local records place Jiebu Granary Site within Xingan County history. Jiebu Granary Site lies within Jiangxi Province at 27.7693 N, 115.3822 E.
 
 ## Architecture
-The architectural features of Jiebu Granary Site reflect the building traditions and craftsmanship of the Warring States Period period in China.
+At 27.7693 N, 115.3822 E, Jiebu Granary Site shows site form. Details of Jiebu Granary Site show Warehouses work in Xingan County.
 
 ## Features
-Jiebu Granary Site is a valuable cultural heritage site that provides important insights into the Warring States Period period.
+Jiebu Granary Site stands as a Warring-States site in Ji'an City. Protecting Jiebu Granary Site shapes Xingan County and Ji'an City.

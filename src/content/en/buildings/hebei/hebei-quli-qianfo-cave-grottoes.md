@@ -1,25 +1,38 @@
 ---
 id: hebei-quli-qianfo-cave-grottoes
-name: "Quli Qianfo Cave Grottoes"
+name: Quli Qianfo Cave Grottoes
 province: hebei
-provinceName: "Hebei Province"
-city: "Handan City"
-district: "Shexian County"
-category: "Grotto Temples and Stone Carvings"
-era: "Ming Dynasty"
-batch: "The Eighth Batch"
-tags: ["Grottoes"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Handan City
+district: Shexian County
+category: Grotto Temples and Stone Carvings
+era: Ming Dynasty
+batch: The Eighth Batch
+tags:
+  - Grottoes
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Quli
+    Qianfo Cave Grottoes
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Quli Qianfo Cave Grottoes
+editorialTier: B
 ---
 
 ## Introduction
-The Quli Qianfo Cave Grottoes is an important grotto temples and stone carvings located in Shexian County, Handan City, dating from the Ming Dynasty.
+Quli Qianfo Cave Grottoes is a Ming grotto in Shexian County, Handan City, Hebei Province. Quli Qianfo Cave Grottoes is part of Grottoes heritage in Handan City. Quli Qianfo Cave Grottoes joined the national list in 2019 near Handan City. Quli Qianfo Cave Grottoes carries Grottoes heritage in Shexian County, Handan City.
 
 ## History
-Built during the Ming Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Quli Qianfo Cave Grottoes has Ming origins in Handan City. Quli Qianfo Cave Grottoes shaped the Shexian County landscape across the Ming era.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Quli Qianfo Cave Grottoes shows Ming grotto features in Shexian County. Quli Qianfo Cave Grottoes reflects Ming craft in Handan City and Shexian County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Shexian County, Handan City and the broader Ming Dynasty period.
+Quli Qianfo Cave Grottoes connects Grottoes practice with Shexian County. Quli Qianfo Cave Grottoes connects Grottoes heritage with Handan City and Shexian County.

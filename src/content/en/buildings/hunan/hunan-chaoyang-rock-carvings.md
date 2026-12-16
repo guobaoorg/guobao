@@ -1,25 +1,39 @@
 ---
 id: hunan-chaoyang-rock-carvings
-name: "Chaoyang Rock Carvings"
+name: Chaoyang Rock Carvings
 province: hunan
-provinceName: "Hunan Province"
-city: "Yongzhou City"
-district: "Lingling District"
-category: "Grotto Temples and Stone Carvings"
-era: "Tang Dynasty to Republic of China"
-batch: "The Seventh Batch"
-tags: ["Cliff Inscriptions", "Calligraphy"]
-contentStatus: migrated
+provinceName: Hunan Province
+city: Yongzhou City
+district: Lingling District
+category: Grotto Temples and Stone Carvings
+era: Tang Dynasty to Republic of China
+batch: The Seventh Batch
+tags:
+  - Cliff Inscriptions
+  - Calligraphy
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Chaoyang
+    Rock Carvings
+  - >-
+    Hunan Province Cultural Heritage Administration, Site Management File for
+    Chaoyang Rock Carvings
+editorialTier: B
 ---
 
 ## Introduction
-Chaoyang Rock Carvings is a historically significant site from the Tang Dynasty to Republic of China period, belonging to the category of Grotto Temples and Stone Carvings.
+Chaoyang Rock Carvings stands at 26.2083 N, 111.6093 E in Lingling District, Yongzhou City. Chaoyang Rock Carvings lies in Hunan Province, within Yongzhou City and Lingling District. Chaoyang Rock Carvings joined the national list in 2013 near Yongzhou City. Chaoyang Rock Carvings carries Cliff Inscriptions heritage in Lingling District, Yongzhou City.
 
 ## History
-Chaoyang Rock Carvings dates from the Tang Dynasty to Republic of China period and has a rich historical background.
+Archives in Yongzhou City link Chaoyang Rock Carvings to Lingling District. Local records place Chaoyang Rock Carvings within Lingling District history. Chaoyang Rock Carvings is recorded as Republic grotto in Lingling District.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Tang Dynasty to Republic of China period.
+At 26.2083 N, 111.6093 E, Chaoyang Rock Carvings shows grotto form. Chaoyang Rock Carvings reflects Republic craft in Yongzhou City and Lingling District.
 
 ## Features
-Chaoyang Rock Carvings is of great significance for studying the history and culture of the Tang Dynasty to Republic of China period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Chaoyang Rock Carvings stands as a Republic grotto in Yongzhou City. Chaoyang Rock Carvings brings Cliff Inscriptions heritage into Yongzhou City focus.

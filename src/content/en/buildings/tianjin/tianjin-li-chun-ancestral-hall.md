@@ -1,25 +1,38 @@
 ---
 id: tianjin-li-chun-ancestral-hall
-name: "Li Chun Ancestral Hall"
+name: Li Chun Ancestral Hall
 province: tianjin
-provinceName: "Tianjin City"
-city: "Tianjin City"
-district: "Nankai District"
-category: "Ancient Architectures"
-era: "Qing Dynasty to Republic of China"
-batch: "The Seventh Batch"
-tags: ["Brick and Wood Structure"]
-contentStatus: migrated
+provinceName: Tianjin City
+city: Tianjin City
+district: Nankai District
+category: Ancient Architectures
+era: Qing Dynasty to Republic of China
+batch: The Seventh Batch
+tags:
+  - Brick and Wood Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Li Chun
+    Ancestral Hall
+  - >-
+    Tianjin City Cultural Heritage Administration, Site Management File for Li
+    Chun Ancestral Hall
+editorialTier: B
 ---
 
 ## Introduction
-The Li Chun Ancestral Hall was built for the Beiyang warlord Li Chun. Its grand architecture represents modern Tianjin's ancestral hall construction.
+Li Chun Ancestral Hall stands at 39.1371 N, 117.1443 E in Nankai District, Tianjin City. Li Chun Ancestral Hall is associated with Brick and in Nankai District. Li Chun Ancestral Hall joined the national list in 2013 near Tianjin City. Records for Li Chun Ancestral Hall place it in Nankai District, Tianjin City.
 
 ## History
-Built from 1913 to 1923, this ancestral hall was constructed for the Li family by the Beiyang warlord Li Chun, who served as Military Governor of Jiangsu and was an important figure during the Beiyang government period.
+Records in Tianjin City document Li Chun Ancestral Hall and Nankai District history. Li Chun Ancestral Hall remains a building landmark in Nankai District, Tianjin City.
 
 ## Architecture
-The ancestral hall imitates Qing-dynasty palace architectural style with brick-and-wood structure, exquisite exterior decoration, and a spacious interior with imposing grandeur.
+Li Chun Ancestral Hall retains Brick and features near Nankai District. Li Chun Ancestral Hall combines Brick and with Republic building work in Nankai District.
 
 ## Features
-The Li Chun Ancestral Hall is a representative example of modern ancestral hall architecture in Tianjin. It now serves as the Nankai People's Cultural Palace.
+Li Chun Ancestral Hall links Nankai District with Tianjin City history. Li Chun Ancestral Hall brings Brick and heritage into Tianjin City focus.

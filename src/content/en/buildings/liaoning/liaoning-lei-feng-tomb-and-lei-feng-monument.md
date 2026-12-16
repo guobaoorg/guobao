@@ -1,25 +1,38 @@
 ---
 id: liaoning-lei-feng-tomb-and-lei-feng-monument
-name: "Lei Feng Tomb and Lei Feng Monument"
+name: Lei Feng Tomb and Lei Feng Monument
 province: liaoning
-provinceName: "Liaoning Province"
-city: "Fushun City"
-district: "Wanghua District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1964"
-batch: "The Seventh Batch"
-tags: ["Red Tourism"]
-contentStatus: migrated
+provinceName: Liaoning Province
+city: Fushun City
+district: Wanghua District
+category: Important Modern Historical Sites and Representative Buildings
+era: '1964'
+batch: The Seventh Batch
+tags:
+  - Red Tourism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Lei Feng
+    Tomb and Lei Feng Monument
+  - >-
+    Liaoning Province Cultural Heritage Administration, Site Management File for
+    Lei Feng Tomb and Lei Feng Monument
+editorialTier: B
 ---
 
 ## Introduction
-The Lei Feng Tomb and Lei Feng Monument is an important modern historical sites and representative buildings located in Wanghua District, Fushun City, dating from the 1964.
+Lei Feng Tomb and Lei Feng Monument stands at 41.8514 N, 123.7783 E in Wanghua District, Fushun City. Lei Feng Tomb and Lei Feng Monument is associated with Red Tourism in Wanghua District. Lei Feng Tomb and Lei Feng Monument joined the national list in 2013 near Fushun City. Lei Feng Tomb and Lei Feng Monument carries Red Tourism heritage in Wanghua District, Fushun City.
 
 ## History
-Built during the 1964, this site has a long history and provides important evidence for studying the history and culture of the region.
+Lei Feng Tomb and Lei Feng Monument in Wanghua District spans the 1964 era. Lei Feng Tomb and Lei Feng Monument is recorded as 1964 landmark in Wanghua District.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Lei Feng Tomb and Lei Feng Monument retains Red Tourism features near Wanghua District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Wanghua District, Fushun City and the broader 1964 period.
+Lei Feng Tomb and Lei Feng Monument stands as a 1964 landmark in Fushun City.

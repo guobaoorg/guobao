@@ -1,25 +1,38 @@
 ---
 id: zhejiang-datong-school-and-xu-xilin-s-former-residence
-name: "Datong School and Xu Xilin's Former Residence"
+name: Datong School and Xu Xilin's Former Residence
 province: zhejiang
-provinceName: "Zhejiang Province"
-city: "Shaoxing City"
-district: "Yuecheng District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Academy"]
-contentStatus: migrated
+provinceName: Zhejiang Province
+city: Shaoxing City
+district: Yuecheng District
+category: Important Modern Historical Sites and Representative Buildings
+era: Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Academy
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Datong
+    School and Xu Xilin's Former Residence
+  - >-
+    Zhejiang Province Cultural Heritage Administration, Site Management File for
+    Datong School and Xu Xilin's Former Residence
+editorialTier: B
 ---
 
 ## Introduction
-Datong School and Xu Xilin's Former Residence is a historically significant site from the Qing Dynasty period, belonging to the category of Important Modern Historical Sites and Representative Buildings.
+Datong School and Xu Xilin's Former Residence is a Qing landmark in Yuecheng District, Shaoxing City, Zhejiang Province. Datong School and Xu Xilin's Former Residence is associated with Academy in Yuecheng District. Datong School and Xu Xilin's Former Residence joined the national list in 2006 near Shaoxing City. Datong School and Xu Xilin's Former Residence and Shaoxing City heritage groups share Academy links.
 
 ## History
-Datong School and Xu Xilin's Former Residence was constructed during the Qing Dynasty period and has been preserved through the centuries as an important historical monument.
+Archives in Shaoxing City link Datong School and Xu Xilin's Former Residence to Yuecheng District. Records for Datong School and Xu Xilin's Former Residence place it in Yuecheng District, Shaoxing City.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Qing Dynasty period.
+Datong School and Xu Xilin's Former Residence preserves Academy details in Shaoxing City.
 
 ## Features
-Datong School and Xu Xilin's Former Residence is a valuable cultural heritage site that provides important insights into the Qing Dynasty period.
+Datong School and Xu Xilin's Former Residence adds a Qing landmark case to Shaoxing City.

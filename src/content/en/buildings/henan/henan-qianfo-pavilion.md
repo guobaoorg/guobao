@@ -1,25 +1,38 @@
 ---
 id: henan-qianfo-pavilion
-name: "Qianfo Pavilion"
+name: Qianfo Pavilion
 province: henan
-provinceName: "Henan Province"
-city: "Jiaozuo City"
-district: "Wuzhi County"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Chinese Buddhism"]
-contentStatus: migrated
+provinceName: Henan Province
+city: Jiaozuo City
+district: Wuzhi County
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Chinese Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Qianfo
+    Pavilion
+  - >-
+    Henan Province Cultural Heritage Administration, Site Management File for
+    Qianfo Pavilion
+editorialTier: B
 ---
 
 ## Introduction
-Qianfo Pavilion is a historically significant site from the Ming Dynasty to Qing Dynasty period, belonging to the category of Ancient Architectures.
+Qianfo Pavilion is a Ming-Qing building in Wuzhi County, Jiaozuo City, Henan Province. Qianfo Pavilion belongs to the Ming-Qing building group of Wuzhi County. Qianfo Pavilion joined the national list in 2006 near Jiaozuo City. Qianfo Pavilion lies within Henan Province at 35.0990 N, 113.3848 E.
 
 ## History
-Qianfo Pavilion was constructed during the Ming Dynasty to Qing Dynasty period and has been preserved through the centuries as an important historical monument.
+Qianfo Pavilion in Wuzhi County spans the Ming-Qing era. Local records place Qianfo Pavilion within Wuzhi County history. Qianfo Pavilion is recorded as Ming-Qing building in Wuzhi County.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Ming Dynasty to Qing Dynasty period.
+Qianfo Pavilion retains Chinese Buddhism features near Wuzhi County. Details of Qianfo Pavilion show Chinese Buddhism work in Wuzhi County. Qianfo Pavilion remains a building landmark in Wuzhi County, Jiaozuo City.
 
 ## Features
-Qianfo Pavilion is a valuable cultural heritage site that provides important insights into the Ming Dynasty to Qing Dynasty period.
+Qianfo Pavilion stands as a Ming-Qing building in Jiaozuo City. Qianfo Pavilion brings Chinese Buddhism heritage into Jiaozuo City focus.

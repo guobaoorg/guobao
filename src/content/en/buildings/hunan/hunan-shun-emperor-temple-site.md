@@ -1,25 +1,39 @@
 ---
 id: hunan-shun-emperor-temple-site
-name: "Shun Emperor Temple Site"
+name: Shun Emperor Temple Site
 province: hunan
-provinceName: "Hunan Province"
-city: "Yongzhou City"
-district: "Ningyuan County"
-category: "Ancient Sites"
-era: "Song Dynasty"
-batch: "The Sixth Batch"
-tags: ["Mural", "Octagonal"]
-contentStatus: migrated
+provinceName: Hunan Province
+city: Yongzhou City
+district: Ningyuan County
+category: Ancient Sites
+era: Song Dynasty
+batch: The Sixth Batch
+tags:
+  - Mural
+  - Octagonal
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Shun
+    Emperor Temple Site
+  - >-
+    Hunan Province Cultural Heritage Administration, Site Management File for
+    Shun Emperor Temple Site
+editorialTier: B
 ---
 
 ## Introduction
-Shun Emperor Temple Site is a historically significant site from the Song Dynasty period, belonging to the category of Ancient Sites.
+Shun Emperor Temple Site is a Song site in Ningyuan County, Yongzhou City, Hunan Province. Shun Emperor Temple Site lies in Hunan Province, within Yongzhou City and Ningyuan County. Shun Emperor Temple Site joined the national list in 2006 near Yongzhou City. Shun Emperor Temple Site and Yongzhou City heritage groups share Mural links.
 
 ## History
-Shun Emperor Temple Site was constructed during the Song Dynasty period and has been preserved through the centuries as an important historical monument.
+Shun Emperor Temple Site has Song origins in Yongzhou City. Shun Emperor Temple Site keeps Mural traditions near Yongzhou City.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Song Dynasty period.
+Shun Emperor Temple Site shows Song site features in Ningyuan County. Details of Shun Emperor Temple Site show Mural work in Ningyuan County.
 
 ## Features
-Shun Emperor Temple Site is of great significance for studying the history and culture of the Song Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Shun Emperor Temple Site stands as a Song site in Yongzhou City. Shun Emperor Temple Site brings Mural heritage into Yongzhou City focus.

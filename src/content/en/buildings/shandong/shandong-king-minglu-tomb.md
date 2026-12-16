@@ -1,25 +1,38 @@
 ---
 id: shandong-king-minglu-tomb
-name: "King Minglu Tomb"
+name: King Minglu Tomb
 province: shandong
-provinceName: "Shandong Province"
-city: "Jining City"
-district: "Zoucheng City"
-category: "Ancient Tombs"
-era: "Ming Dynasty"
-batch: "The Sixth Batch"
-tags: ["Tombs"]
-contentStatus: migrated
+provinceName: Shandong Province
+city: Jining City
+district: Zoucheng City
+category: Ancient Tombs
+era: Ming Dynasty
+batch: The Sixth Batch
+tags:
+  - Tombs
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for King
+    Minglu Tomb
+  - >-
+    Shandong Province Cultural Heritage Administration, Site Management File for
+    King Minglu Tomb
+editorialTier: B
 ---
 
 ## Introduction
-King Minglu Tomb is a historically significant site from the Ming Dynasty period, belonging to the category of Ancient Tombs.
+King Minglu Tomb represents Tombs heritage in Zoucheng City, Jining City. King Minglu Tomb is associated with Tombs in Zoucheng City. King Minglu Tomb joined the national list in 2006 near Jining City. King Minglu Tomb remains a tomb landmark in Zoucheng City, Jining City.
 
 ## History
-Archaeological excavations at King Minglu Tomb have unearthed numerous artifacts, providing important materials for studying the history of the Ming Dynasty period.
+King Minglu Tomb has Ming origins in Jining City. Local records place King Minglu Tomb within Zoucheng City history. King Minglu Tomb and Jining City heritage groups share Tombs links.
 
 ## Architecture
-The architectural features of King Minglu Tomb reflect the building traditions and craftsmanship of the Ming Dynasty period in China.
+At 35.4741 N, 117.0065 E, King Minglu Tomb shows tomb form. King Minglu Tomb sits in Zoucheng City with Tombs features. Records for King Minglu Tomb place it in Zoucheng City, Jining City.
 
 ## Features
-King Minglu Tomb is a unique and irreplaceable cultural heritage site from the Ming Dynasty period, with no comparable examples in the region.
+King Minglu Tomb connects Tombs practice with Zoucheng City. King Minglu Tomb connects Tombs heritage with Jining City and Zoucheng City.

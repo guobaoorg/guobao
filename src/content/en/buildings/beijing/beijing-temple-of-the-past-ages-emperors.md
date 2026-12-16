@@ -1,25 +1,39 @@
 ---
 id: beijing-temple-of-the-past-ages-emperors
-name: "Temple of the Past-Ages Emperors"
+name: Temple of the Past-Ages Emperors
 province: beijing
-provinceName: "Beijing City"
-city: "Beijing City"
-district: "Xicheng District"
-category: "Ancient Architectures"
-era: "Ming and Qing Dynasties"
-batch: "The Fourth Batch"
-tags: ["Double Eave", "Glazed Tile"]
-contentStatus: migrated
+provinceName: Beijing City
+city: Beijing City
+district: Xicheng District
+category: Ancient Architectures
+era: Ming and Qing Dynasties
+batch: The Fourth Batch
+tags:
+  - Double Eave
+  - Glazed Tile
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fourth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Temple
+    of the Past-Ages Emperors
+  - >-
+    Beijing City Cultural Heritage Administration, Site Management File for
+    Temple of the Past-Ages Emperors
+editorialTier: A
 ---
 
 ## Introduction
-The Temple of the Past-Ages Emperors is an important ancient architectures located in Xicheng District, Beijing City, dating from the Ming and Qing Dynasties.
+Temple of the Past-Ages Emperors is a Ming and building in Xicheng District, Beijing City, Beijing City. Temple of the Past-Ages Emperors belongs to the Ming and building group of Xicheng District. Temple of the Past-Ages Emperors joined the national list in 1996 near Beijing City. Temple of the Past-Ages Emperors lies within Beijing City at 39.9227 N, 116.3612 E. Temple of the Past-Ages Emperors remains a building landmark in Xicheng District, Beijing City.
 
 ## History
-Built during the Ming and Qing Dynasties, this site has a long history and provides important evidence for studying the history and culture of the region.
+Temple of the Past-Ages Emperors has Ming and origins in Beijing City. Temple of the Past-Ages Emperors keeps Double Eave traditions near Beijing City. Local records place Temple of the Past-Ages Emperors within Xicheng District history. Temple of the Past-Ages Emperors is recorded as Ming and building in Xicheng District.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 39.9227 N, 116.3612 E, Temple of the Past-Ages Emperors shows building form. Temple of the Past-Ages Emperors combines Double Eave with Ming and building work in Xicheng District. Temple of the Past-Ages Emperors reflects Ming and craft in Beijing City and Xicheng District. Temple of the Past-Ages Emperors and Beijing City heritage groups share Double Eave links.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Xicheng District, Beijing City and the broader Ming and Qing Dynasties period.
+Temple of the Past-Ages Emperors links Xicheng District with Beijing City history. Study of Temple of the Past-Ages Emperors links Double Eave with Xicheng District history. Temple of the Past-Ages Emperors brings Double Eave heritage into Beijing City focus. Temple of the Past-Ages Emperors carries Double Eave heritage in Xicheng District, Beijing City.

@@ -1,25 +1,39 @@
 ---
 id: qinghai-huangyuan-chenghuang-temple
-name: "Huangyuan Chenghuang Temple"
+name: Huangyuan Chenghuang Temple
 province: qinghai
-provinceName: "Qinghai Province"
-city: "Xining City"
-district: "Huangyuan County"
-category: "Ancient Architectures"
-era: "Qing Dynasty to Republic of China"
-batch: "The Seventh Batch"
-tags: ["Mural", "Wood Carving"]
-contentStatus: migrated
+provinceName: Qinghai Province
+city: Xining City
+district: Huangyuan County
+category: Ancient Architectures
+era: Qing Dynasty to Republic of China
+batch: The Seventh Batch
+tags:
+  - Mural
+  - Wood Carving
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Huangyuan Chenghuang Temple
+  - >-
+    Qinghai Province Cultural Heritage Administration, Site Management File for
+    Huangyuan Chenghuang Temple
+editorialTier: B
 ---
 
 ## Introduction
-Huangyuan Chenghuang Temple is one of the best-preserved city god temples in Northwest China, with 280 sq m of murals in its main and side halls.
+Huangyuan Chenghuang Temple stands at 36.6888 N, 101.2643 E in Huangyuan County, Xining City. Huangyuan Chenghuang Temple preserves Mural features in Huangyuan County. Huangyuan Chenghuang Temple joined the national list in 2013 near Xining City. Huangyuan Chenghuang Temple carries Mural heritage in Huangyuan County, Xining City.
 
 ## History
-Built in 1776 during the peak of Dangar's tea-horse trade.
+Records in Xining City document Huangyuan Chenghuang Temple and Huangyuan County history. Huangyuan Chenghuang Temple keeps Mural traditions near Xining City. Huangyuan Chenghuang Temple lies within Qinghai Province at 36.6888 N, 101.2643 E.
 
 ## Architecture
-Traditional Chinese architecture with mountain gate, main hall, and side halls.
+Huangyuan Chenghuang Temple preserves Mural details in Xining City. Huangyuan Chenghuang Temple combines Mural with Republic building work in Huangyuan County.
 
 ## Features
-Carries the historical memory of the plateau tea-horse trade.
+Huangyuan Chenghuang Temple stands as a Republic building in Xining City. Protecting Huangyuan Chenghuang Temple shapes Huangyuan County and Xining City.

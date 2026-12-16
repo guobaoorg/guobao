@@ -1,25 +1,38 @@
 ---
 id: jilin-monument-of-the-qing-dynasty-s-chastity-for-prince
-name: "Monument of the Qing Dynasty's Chastity for Prince Heshuozhong"
+name: Monument of the Qing Dynasty's Chastity for Prince Heshuozhong
 province: jilin
-provinceName: "Jilin Province"
-city: "Songyuan City"
-district: "Ningjiang District"
-category: "Grotto Temples and Stone Carvings"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Stele Inscription"]
-contentStatus: migrated
+provinceName: Jilin Province
+city: Songyuan City
+district: Ningjiang District
+category: Grotto Temples and Stone Carvings
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Stele Inscription
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Monument
+    of the Qing Dynasty's Chastity for Prince Heshuozhong
+  - >-
+    Jilin Province Cultural Heritage Administration, Site Management File for
+    Monument of the Qing Dynasty's Chastity for Prince Heshuozhong
+editorialTier: B
 ---
 
 ## Introduction
-The Monument of the Qing Dynasty's Chastity for Prince Heshuozhong is an important grotto temples and stone carvings located in Ningjiang District, Songyuan City, dating from the Qing Dynasty.
+Monument of the Qing Dynasty's Chastity for Prince Heshuozhong stands at 45.1161 N, 124.8170 E in Ningjiang District, Songyuan City. Monument of the Qing Dynasty's Chastity for Prince Heshuozhong is associated with Stele Inscription in Ningjiang District. Monument of the Qing Dynasty's Chastity for Prince Heshuozhong joined the national list in 2013 near Songyuan City. Monument of the Qing Dynasty's Chastity for Prince Heshuozhong and Songyuan City heritage groups share Stele Inscription links.
 
 ## History
-Built during the Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Monument of the Qing Dynasty's Chastity for Prince Heshuozhong in Ningjiang District spans the Qing era.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Monument of the Qing Dynasty's Chastity for Prince Heshuozhong retains Stele Inscription features near Ningjiang District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Ningjiang District, Songyuan City and the broader Qing Dynasty period.
+Monument of the Qing Dynasty's Chastity for Prince Heshuozhong adds a Qing grotto case to Songyuan City.

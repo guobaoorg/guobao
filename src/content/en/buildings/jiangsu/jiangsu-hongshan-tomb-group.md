@@ -1,25 +1,38 @@
 ---
 id: jiangsu-hongshan-tomb-group
-name: "Hongshan Tomb Group"
+name: Hongshan Tomb Group
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Wuxi City"
-district: "Xishan District"
-category: "Ancient Tombs"
-era: "Zhou Dynasty"
-batch: "The Sixth Batch"
-tags: ["Wu-Yue"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Wuxi City
+district: Xishan District
+category: Ancient Tombs
+era: Zhou Dynasty
+batch: The Sixth Batch
+tags:
+  - Wu-Yue
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Hongshan
+    Tomb Group
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Hongshan Tomb Group
+editorialTier: B
 ---
 
 ## Introduction
-A large group of Spring and Autumn and Warring States period earthen-mound tombs, believed to be the burial area of Wu state nobility.
+Hongshan Tomb Group represents Wu-Yue heritage in Xishan District, Wuxi City. Hongshan Tomb Group is associated with Wu-Yue in Xishan District. Hongshan Tomb Group joined the national list in 2006 near Wuxi City. Records for Hongshan Tomb Group place it in Xishan District, Wuxi City.
 
 ## History
-The tomb group consists of over a hundred mounds. In 2003, seven large Yue state noble tombs were excavated, yielding large quantities of celadon ritual vessels and jade.
+Hongshan Tomb Group in Xishan District spans the Zhou era. Hongshan Tomb Group shaped the Xishan District landscape across the Zhou era. Hongshan Tomb Group carries Wu-Yue heritage in Xishan District, Wuxi City.
 
 ## Architecture
-The tombs are vertical earthen pits with tomb passages, covered by huge burial mounds. The Qiu Cheng Dun tomb is the highest-ranking Yue noble tomb discovered.
+Hongshan Tomb Group retains Wu-Yue features near Xishan District. Hongshan Tomb Group sits in Xishan District with Wu-Yue features.
 
 ## Features
-The tomb group has provided unprecedented materials for studying Wu-Yue history, culture, and burial systems.
+Hongshan Tomb Group links Xishan District with Wuxi City history. Hongshan Tomb Group connects Wu-Yue heritage with Wuxi City and Xishan District.

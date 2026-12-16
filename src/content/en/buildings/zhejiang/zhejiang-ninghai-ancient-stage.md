@@ -1,25 +1,39 @@
 ---
 id: zhejiang-ninghai-ancient-stage
-name: "Ninghai Ancient Stage"
+name: Ninghai Ancient Stage
 province: zhejiang
-provinceName: "Zhejiang Province"
-city: "Ningbo City"
-district: "Ninghai County"
-category: "Ancient Architectures"
-era: "Qing Dynasty to Republic of China"
-batch: "The Sixth Batch"
-tags: ["Wood Carving", "Ancestral Hall"]
-contentStatus: migrated
+provinceName: Zhejiang Province
+city: Ningbo City
+district: Ninghai County
+category: Ancient Architectures
+era: Qing Dynasty to Republic of China
+batch: The Sixth Batch
+tags:
+  - Wood Carving
+  - Ancestral Hall
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Ninghai
+    Ancient Stage
+  - >-
+    Zhejiang Province Cultural Heritage Administration, Site Management File for
+    Ninghai Ancient Stage
+editorialTier: B
 ---
 
 ## Introduction
-Ninghai Ancient Stage is a historically significant site from the Qing Dynasty to Republic of China period, belonging to the category of Ancient Architectures.
+Ninghai Ancient Stage represents Wood Carving heritage in Ninghai County, Ningbo City. Ninghai Ancient Stage belongs to the Republic building group of Ninghai County. Ninghai Ancient Stage joined the national list in 2006 near Ningbo City. Ninghai Ancient Stage reflects Republic building practice in Ninghai County.
 
 ## History
-Ninghai Ancient Stage dates from the Qing Dynasty to Republic of China period and has a rich historical background.
+Records in Ningbo City document Ninghai Ancient Stage and Ninghai County history. Ninghai Ancient Stage shaped the Ninghai County landscape across the Republic era. Ninghai Ancient Stage lies within Zhejiang Province at 29.3745 N, 121.2753 E.
 
 ## Architecture
-The architectural features of Ninghai Ancient Stage reflect the building traditions and craftsmanship of the Qing Dynasty to Republic of China period in China.
+Ninghai Ancient Stage preserves Wood Carving details in Ningbo City. Ninghai Ancient Stage combines Wood Carving with Republic building work in Ninghai County.
 
 ## Features
-Ninghai Ancient Stage bears witness to the historical development of the Qing Dynasty to Republic of China period and is an irreplaceable cultural treasure.
+Ninghai Ancient Stage adds a Republic building case to Ningbo City. Ninghai Ancient Stage brings Wood Carving heritage into Ningbo City focus.

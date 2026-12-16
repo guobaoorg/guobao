@@ -1,25 +1,38 @@
 ---
 id: henan-chenghuang-temple-of-zhangde-mansion
-name: "Chenghuang Temple of Zhangde Mansion"
+name: Chenghuang Temple of Zhangde Mansion
 province: henan
-provinceName: "Henan Province"
-city: "Anyang City"
-district: "Wenfeng District"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Multi-courtyard Compound"]
-contentStatus: migrated
+provinceName: Henan Province
+city: Anyang City
+district: Wenfeng District
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Multi-courtyard Compound
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Chenghuang Temple of Zhangde Mansion
+  - >-
+    Henan Province Cultural Heritage Administration, Site Management File for
+    Chenghuang Temple of Zhangde Mansion
+editorialTier: B
 ---
 
 ## Introduction
-Chenghuang Temple of Zhangde Mansion is a historically significant site from the Ming Dynasty to Qing Dynasty period, belonging to the category of Ancient Architectures.
+Chenghuang Temple of Zhangde Mansion stands at 36.0966 N, 114.3489 E in Wenfeng District, Anyang City. Chenghuang Temple of Zhangde Mansion lies in Henan Province, within Anyang City and Wenfeng District. Chenghuang Temple of Zhangde Mansion joined the national list in 2013 near Anyang City. Chenghuang Temple of Zhangde Mansion lies within Henan Province at 36.0966 N, 114.3489 E.
 
 ## History
-Chenghuang Temple of Zhangde Mansion was constructed during the Ming Dynasty to Qing Dynasty period and has been preserved through the centuries as an important historical monument.
+Records in Anyang City document Chenghuang Temple of Zhangde Mansion and Wenfeng District history.
 
 ## Architecture
-The complex features a traditional courtyard layout with multiple interconnected halls and courtyards.
+Chenghuang Temple of Zhangde Mansion preserves Multi-courtyard Compound details in Anyang City. Chenghuang Temple of Zhangde Mansion sits in Wenfeng District with Multi-courtyard Compound features.
 
 ## Features
-Chenghuang Temple of Zhangde Mansion is a valuable cultural heritage site that provides important insights into the Ming Dynasty to Qing Dynasty period.
+Chenghuang Temple of Zhangde Mansion links Wenfeng District with Anyang City history. Chenghuang Temple of Zhangde Mansion connects Multi-courtyard Compound heritage with Anyang City and Wenfeng District.

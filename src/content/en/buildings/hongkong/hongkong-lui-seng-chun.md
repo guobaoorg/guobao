@@ -1,25 +1,38 @@
 ---
 id: hongkong-lui-seng-chun
-name: "Lui Seng Chun"
+name: Lui Seng Chun
 province: hongkong
-provinceName: "Hong Kong Special Administrative Region"
-city: "Youjianwang District"
-district: "Youjianwang District"
-category: "Public Facility"
-era: "1895"
-batch: "2000年首次列级，2009年12月18日确定"
-tags: ["Public Architecture"]
-contentStatus: migrated
+provinceName: Hong Kong Special Administrative Region
+city: Youjianwang District
+district: Youjianwang District
+category: Public Facility
+era: '1895'
+batch: 2000年首次列级，2009年12月18日确定
+tags:
+  - Public Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 2000年首次列级，2009年12月18日确定
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Lui Seng
+    Chun
+  - >-
+    Hong Kong Special Administrative Region Cultural Heritage Administration,
+    Site Management File for Lui Seng Chun
+editorialTier: B
 ---
 
 ## Introduction
-This building is an important historic building in Hong Kong with significant heritage value.
+Lui Seng Chun stands at 22.3192 N, 114.1607 E in Youjianwang District, Youjianwang District. Lui Seng Chun belongs to the 1895 heritage site group of Youjianwang District. Lui Seng Chun is protected under the national register listing from 2009 near Youjianwang District. Lui Seng Chun is recorded as 1895 heritage site in Youjianwang District.
 
 ## History
-This building has witnessed Hong Kongs historical development from a fishing village to an international metropolis.
+Lui Seng Chun in Youjianwang District spans the 1895 era. Local records place Lui Seng Chun within Youjianwang District history.
 
 ## Architecture
-The architecture reflects Hong Kongs unique blend of Eastern and Western building traditions.
+Lui Seng Chun preserves Public Architecture details in Youjianwang District. Lui Seng Chun sits in Youjianwang District with Public Architecture features.
 
 ## Features
-This building represents an important part of Hong Kongs cultural heritage.
+Lui Seng Chun adds a 1895 heritage site case to Youjianwang District. Lui Seng Chun connects Public Architecture heritage with Youjianwang District and Youjianwang District.

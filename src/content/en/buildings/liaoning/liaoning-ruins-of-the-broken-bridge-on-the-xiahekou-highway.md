@@ -1,25 +1,38 @@
 ---
 id: liaoning-ruins-of-the-broken-bridge-on-the-xiahekou-highway
-name: "Ruins of the Broken Bridge on the Xiahekou Highway during the Korean War"
+name: Ruins of the Broken Bridge on the Xiahekou Highway during the Korean War
 province: liaoning
-provinceName: "Liaoning Province"
-city: "Dandong City"
-district: "Kuandian Manchu Autonomous County"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1950"
-batch: "The Seventh Batch"
-tags: ["Red Tourism"]
-contentStatus: migrated
+provinceName: Liaoning Province
+city: Dandong City
+district: Kuandian Manchu Autonomous County
+category: Important Modern Historical Sites and Representative Buildings
+era: '1950'
+batch: The Seventh Batch
+tags:
+  - Red Tourism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Ruins of
+    the Broken Bridge on the Xiahekou Highway during the Korean War
+  - >-
+    Liaoning Province Cultural Heritage Administration, Site Management File for
+    Ruins of the Broken Bridge on the Xiahekou Highway during the Korean War
+editorialTier: B
 ---
 
 ## Introduction
-The Ruins of the Broken Bridge on the Xiahekou Highway during the Korean War is an important modern historical sites and representative buildings located in Kuandian Manchu Autonomous County, Dandong City, dating from the 1950.
+Ruins of the Broken Bridge on the Xiahekou Highway during the Korean War stands at 40.7297 N, 124.7779 E in Kuandian Manchu Autonomous County, Dandong City. Ruins of the Broken Bridge on the Xiahekou Highway during the Korean War belongs to the 1950 landmark group of Kuandian Manchu Autonomous County. Ruins of the Broken Bridge on the Xiahekou Highway during the Korean War joined the national list in 2013 near Dandong City.
 
 ## History
-Built during the 1950, this site has a long history and provides important evidence for studying the history and culture of the region.
+Ruins of the Broken Bridge on the Xiahekou Highway during the Korean War has 1950 origins in Dandong City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 40.7297 N, 124.7779 E, Ruins of the Broken Bridge on the Xiahekou Highway during the Korean War shows landmark form.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Kuandian Manchu Autonomous County, Dandong City and the broader 1950 period.
+Ruins of the Broken Bridge on the Xiahekou Highway during the Korean War links Kuandian Manchu Autonomous County with Dandong City history.

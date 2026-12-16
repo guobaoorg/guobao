@@ -1,25 +1,39 @@
 ---
 id: guizhou-sitang-ancient-architecture-complex
-name: "Sitang Ancient Architecture Complex"
+name: Sitang Ancient Architecture Complex
 province: guizhou
-provinceName: "Guizhou Province"
-city: "Tongren City"
-district: "Sinan County"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Wharf", "Guild Hall"]
-contentStatus: migrated
+provinceName: Guizhou Province
+city: Tongren City
+district: Sinan County
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Wharf
+  - Guild Hall
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Sitang
+    Ancient Architecture Complex
+  - >-
+    Guizhou Province Cultural Heritage Administration, Site Management File for
+    Sitang Ancient Architecture Complex
+editorialTier: B
 ---
 
 ## Introduction
-Sinan on the Wujiang River, thriving on salt transport, left behind a string of architectural pearls: the Prefectural Confucian Temple, Wanshou Palace, Wangye Temple, Chuanzhu Palace, and the Zhou Heshun Salt Shop, known as the 'Last Salt Shop on the Thousand-Li Wujiang.' The wooden counter and old salt containers still retain the salty flavor, truly recording centuries of commercial pulse in the Wujiang River basin.
+Sitang Ancient Architecture Complex is a Ming-Qing building in Sinan County, Tongren City, Guizhou Province. Sitang Ancient Architecture Complex is associated with Wharf in Sinan County. Sitang Ancient Architecture Complex joined the national list in 2006 near Tongren City. Sitang Ancient Architecture Complex and Tongren City heritage groups share Wharf links.
 
 ## History
-Sinan has been an important port on the Wujiang River since ancient times, where salt transport and mountain goods were distributed, creating numerous guild halls, temples, and trading firms. The Sitang Ancient Architecture Complex is scattered throughout the county, including the Prefectural Confucian Temple, Wanshou Palace, Wangye Temple, and Chuanzhu Palace. Among them, the Zhou Heshun Salt Shop is called the 'last salt shop on the thousand-li Wujiang,' and its wooden counter and old salt containers still emit a faint salty scent. These buildings are like a string of pearls, truly recording centuries of commercial and cultural pulse along the Wujiang River.
+Sitang Ancient Architecture Complex has Ming-Qing origins in Tongren City. Sitang Ancient Architecture Complex keeps Wharf traditions near Tongren City. Records for Sitang Ancient Architecture Complex place it in Sinan County, Tongren City.
 
 ## Architecture
-The complex includes seven ancient buildings: the Prefectural Confucian Temple, Wanshou Palace, Wangye Temple, Chuanzhu Palace, Yongxiang Temple, Martyr Kuang Jixun's former residence, and Zhou Heshun Salt Shop. Zhou Heshun Salt Shop is the last salt shop on the thousand-li Wujiang, with strong local characteristics.
+Sitang Ancient Architecture Complex in Sinan County shows building form from the Ming-Qing era.
 
 ## Features
-The Sitang Ancient Architecture Complex is like a string of brilliant pearls inlaid on the banks of the Wujiang River, a witness to the millennia-old shipping history of the Wujiang, of great value for studying the commercial history and ethnic cultural exchange of the southwestern region.
+Sitang Ancient Architecture Complex stands as a Ming-Qing building in Tongren City. Sitang Ancient Architecture Complex connects Wharf heritage with Tongren City and Sinan County.

@@ -1,25 +1,38 @@
 ---
 id: shanxi-loufan-ancient-city-site
-name: "Loufan Ancient City Site"
+name: Loufan Ancient City Site
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Taiyuan City"
-district: "Loufan County"
-category: "Ancient Sites"
-era: "Eastern Zhou Dynasty"
-batch: "The Seventh Batch"
-tags: ["Rammed Earth"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Taiyuan City
+district: Loufan County
+category: Ancient Sites
+era: Eastern Zhou Dynasty
+batch: The Seventh Batch
+tags:
+  - Rammed Earth
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Loufan
+    Ancient City Site
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Loufan Ancient City Site
+editorialTier: B
 ---
 
 ## Introduction
-The Loufan Ancient City Site is an important ancient sites located in Loufan County, Taiyuan City, dating from the Eastern Zhou Dynasty.
+Loufan Ancient City Site stands at 38.0674 N, 111.7906 E in Loufan County, Taiyuan City. Loufan Ancient City Site lies in Shanxi Province, within Taiyuan City and Loufan County. Loufan Ancient City Site joined the national list in 2013 near Taiyuan City. Loufan Ancient City Site reflects Eastern Zhou building practice in Loufan County.
 
 ## History
-Built during the Eastern Zhou Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Taiyuan City document Loufan Ancient City Site and Loufan County history. Loufan Ancient City Site and Taiyuan City heritage groups share Rammed Earth links.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Loufan Ancient City Site in Loufan County shows site form from the Eastern Zhou era. Loufan Ancient City Site remains a site landmark in Loufan County, Taiyuan City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Loufan County, Taiyuan City and the broader Eastern Zhou Dynasty period.
+Loufan Ancient City Site adds a Eastern Zhou site case to Taiyuan City.

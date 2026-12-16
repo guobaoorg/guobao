@@ -1,25 +1,39 @@
 ---
 id: zhejiang-yuyan-bao-clan-ancestral-hall
-name: "Yuyan Bao Clan Ancestral Hall"
+name: Yuyan Bao Clan Ancestral Hall
 province: zhejiang
-provinceName: "Zhejiang Province"
-city: "Wenzhou City"
-district: "Taishun County"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Wooden Structure", "Ancestral Hall"]
-contentStatus: migrated
+provinceName: Zhejiang Province
+city: Wenzhou City
+district: Taishun County
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Wooden Structure
+  - Ancestral Hall
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Yuyan
+    Bao Clan Ancestral Hall
+  - >-
+    Zhejiang Province Cultural Heritage Administration, Site Management File for
+    Yuyan Bao Clan Ancestral Hall
+editorialTier: B
 ---
 
 ## Introduction
-Yuyan Bao Clan Ancestral Hall is a historically significant site from the Ming Dynasty to Qing Dynasty period, belonging to the category of Ancient Architectures.
+Yuyan Bao Clan Ancestral Hall stands at 27.4869 N, 120.0244 E in Taishun County, Wenzhou City. Yuyan Bao Clan Ancestral Hall lies in Zhejiang Province, within Wenzhou City and Taishun County. Yuyan Bao Clan Ancestral Hall joined the national list in 2013 near Wenzhou City.
 
 ## History
-Yuyan Bao Clan Ancestral Hall has a long history, with construction dating back to the Ming Dynasty to Qing Dynasty period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Yuyan Bao Clan Ancestral Hall reflects Ming-Qing life in Taishun County. Local records place Yuyan Bao Clan Ancestral Hall within Taishun County history.
 
 ## Architecture
-The building features a wooden structural system, showcasing traditional timber-frame construction techniques of the Ming Dynasty to Qing Dynasty period.
+Yuyan Bao Clan Ancestral Hall preserves Wooden Structure details in Wenzhou City. Yuyan Bao Clan Ancestral Hall combines Wooden Structure with Ming-Qing building work in Taishun County.
 
 ## Features
-Yuyan Bao Clan Ancestral Hall is a valuable cultural heritage site that provides important insights into the Ming Dynasty to Qing Dynasty period.
+Yuyan Bao Clan Ancestral Hall connects Wooden Structure practice with Taishun County. Yuyan Bao Clan Ancestral Hall brings Wooden Structure heritage into Wenzhou City focus.

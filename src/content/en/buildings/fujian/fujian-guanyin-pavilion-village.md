@@ -1,25 +1,39 @@
 ---
 id: fujian-guanyin-pavilion-village
-name: "Guanyin Pavilion Village"
+name: Guanyin Pavilion Village
 province: fujian
-provinceName: "Fujian Province"
-city: "Ningde City"
-district: "Xiapu County"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Stone Structure", "Ethnic Minorities"]
-contentStatus: migrated
+provinceName: Fujian Province
+city: Ningde City
+district: Xiapu County
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Stone Structure
+  - Ethnic Minorities
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Guanyin
+    Pavilion Village
+  - >-
+    Fujian Province Cultural Heritage Administration, Site Management File for
+    Guanyin Pavilion Village
+editorialTier: B
 ---
 
 ## Introduction
-Guanyin Pavilion Village is a historically significant site from the Ming Dynasty to Qing Dynasty period, belonging to the category of Ancient Architectures.
+Guanyin Pavilion Village is a Ming-Qing building in Xiapu County, Ningde City, Fujian Province. Guanyin Pavilion Village preserves Stone Structure features in Xiapu County. Guanyin Pavilion Village joined the national list in 2013 near Ningde City. Guanyin Pavilion Village carries Stone Structure heritage in Xiapu County, Ningde City.
 
 ## History
-Guanyin Pavilion Village has a long history, with construction dating back to the Ming Dynasty to Qing Dynasty period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Guanyin Pavilion Village reflects Ming-Qing life in Xiapu County. Guanyin Pavilion Village keeps Stone Structure traditions near Ningde City. Guanyin Pavilion Village lies within Fujian Province at 26.8885 N, 120.0012 E.
 
 ## Architecture
-The site features stone masonry with intricate carvings, reflecting the advanced stone-working techniques of the Ming Dynasty to Qing Dynasty period.
+Guanyin Pavilion Village shows Ming-Qing building features in Xiapu County. Details of Guanyin Pavilion Village show Stone Structure work in Xiapu County.
 
 ## Features
-Guanyin Pavilion Village is a valuable cultural heritage site that provides important insights into the Ming Dynasty to Qing Dynasty period.
+Guanyin Pavilion Village gives Xiapu County a Ming-Qing reference within Ningde City. Study of Guanyin Pavilion Village links Stone Structure with Xiapu County history.

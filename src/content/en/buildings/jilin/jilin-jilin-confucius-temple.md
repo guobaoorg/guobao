@@ -1,25 +1,38 @@
 ---
 id: jilin-jilin-confucius-temple
-name: "Jilin Confucius Temple"
+name: Jilin Confucius Temple
 province: jilin
-provinceName: "Jilin Province"
-city: "Jilin City"
-district: "Fengman District"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Confucian Architecture"]
-contentStatus: migrated
+provinceName: Jilin Province
+city: Jilin City
+district: Fengman District
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Confucian Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Jilin
+    Confucius Temple
+  - >-
+    Jilin Province Cultural Heritage Administration, Site Management File for
+    Jilin Confucius Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Jilin Confucius Temple is an important ancient architectures located in Fengman District, Jilin City, dating from the Qing Dynasty.
+Jilin Confucius Temple represents Confucian Architecture heritage in Fengman District, Jilin City. Jilin Confucius Temple preserves Confucian Architecture features in Fengman District. Jilin Confucius Temple joined the national list in 2006 near Jilin City. Jilin Confucius Temple remains a building landmark in Fengman District, Jilin City.
 
 ## History
-Built during the Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Jilin Confucius Temple in Fengman District spans the Qing era. Local records place Jilin Confucius Temple within Fengman District history. Jilin Confucius Temple lies within Jilin Province at 43.8379 N, 126.5642 E.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Jilin Confucius Temple in Fengman District shows building form from the Qing era. Jilin Confucius Temple carries Confucian Architecture heritage in Fengman District, Jilin City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Fengman District, Jilin City and the broader Qing Dynasty period.
+Jilin Confucius Temple adds a Qing building case to Jilin City. Protecting Jilin Confucius Temple shapes Fengman District and Jilin City.

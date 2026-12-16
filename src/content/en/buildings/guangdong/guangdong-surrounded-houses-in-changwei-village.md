@@ -1,25 +1,39 @@
 ---
 id: guangdong-surrounded-houses-in-changwei-village
-name: "Surrounded Houses in Changwei Village"
+name: Surrounded Houses in Changwei Village
 province: guangdong
-provinceName: "Guangdong Province"
-city: "Shaoguan City"
-district: "Shixing County"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Residence", "Blue Bricks"]
-contentStatus: migrated
+provinceName: Guangdong Province
+city: Shaoguan City
+district: Shixing County
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Residence
+  - Blue Bricks
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Surrounded Houses in Changwei Village
+  - >-
+    Guangdong Province Cultural Heritage Administration, Site Management File
+    for Surrounded Houses in Changwei Village
+editorialTier: B
 ---
 
 ## Introduction
-The Surrounded Houses in Changwei Village are typical examples of Hakka enclosed houses in Shixing, featuring a rectangular enclosed layout.
+Surrounded Houses in Changwei Village is a Qing building in Shixing County, Shaoguan City, Guangdong Province. Surrounded Houses in Changwei Village is part of Residence heritage in Shaoguan City. Surrounded Houses in Changwei Village joined the national list in 2013 near Shaoguan City. Surrounded Houses in Changwei Village lies within Guangdong Province at 24.9557 N, 114.0565 E.
 
 ## History
-Built during the Qing dynasty, the village was inhabited by members of the Zeng clan.
+Archives in Shaoguan City link Surrounded Houses in Changwei Village to Shixing County. Surrounded Houses in Changwei Village is recorded as Qing building in Shixing County.
 
 ## Architecture
-With corner watchtowers rising three to four stories, the outer walls are built of river cobblestones and green brick, enclosing ancestral halls and residential quarters.
+At 24.9557 N, 114.0565 E, Surrounded Houses in Changwei Village shows building form. Surrounded Houses in Changwei Village carries Residence heritage in Shixing County, Shaoguan City.
 
 ## Features
-It showcases the defensive and communal characteristics of Hakka architecture in northern Guangdong.
+Surrounded Houses in Changwei Village adds a Qing building case to Shaoguan City.

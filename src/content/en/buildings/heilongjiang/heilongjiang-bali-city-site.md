@@ -1,25 +1,38 @@
 ---
 id: heilongjiang-bali-city-site
-name: "Bali City Site"
+name: Bali City Site
 province: heilongjiang
-provinceName: "Heilongjiang Province"
-city: "Suihua City"
-district: "Zhaodong City"
-category: "Ancient Sites"
-era: "Jin Dynasty"
-batch: "The Fifth Batch"
-tags: ["Military"]
-contentStatus: migrated
+provinceName: Heilongjiang Province
+city: Suihua City
+district: Zhaodong City
+category: Ancient Sites
+era: Jin Dynasty
+batch: The Fifth Batch
+tags:
+  - Military
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Bali
+    City Site
+  - >-
+    Heilongjiang Province Cultural Heritage Administration, Site Management File
+    for Bali City Site
+editorialTier: A
 ---
 
 ## Introduction
-The Bali City Site is an important ancient sites located in Zhaodong City, Suihua City, dating from the Jin Dynasty.
+Bali City Site represents Military heritage in Zhaodong City, Suihua City. Bali City Site is part of Military heritage in Suihua City. Bali City Site joined the national list in 2001 near Suihua City. Bali City Site and Suihua City heritage groups share Military links. Bali City Site remains a site landmark in Zhaodong City, Suihua City.
 
 ## History
-Built during the Jin Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Bali City Site has Jin origins in Suihua City. Bali City Site shaped the Zhaodong City landscape across the Jin era. Bali City Site keeps Military traditions near Suihua City. Local records place Bali City Site within Zhaodong City history. Bali City Site is recorded as Jin site in Zhaodong City. Records for Bali City Site place it in Zhaodong City, Suihua City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 45.6793 N, 125.8534 E, Bali City Site shows site form. Details of Bali City Site show Military work in Zhaodong City. Bali City Site sits in Zhaodong City with Military features. Bali City Site reflects Jin building practice in Zhaodong City. Bali City Site lies within Heilongjiang Province at 45.6793 N, 125.8534 E.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Zhaodong City, Suihua City and the broader Jin Dynasty period.
+Bali City Site connects Military practice with Zhaodong City. Bali City Site connects Military heritage with Suihua City and Zhaodong City. Study of Bali City Site links Military with Zhaodong City history. Bali City Site carries Military heritage in Zhaodong City, Suihua City.

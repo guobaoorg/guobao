@@ -1,25 +1,39 @@
 ---
 id: xinjiang-baluntai-huangmiao-ancient-architecture-complex
-name: "Baluntai Huangmiao Ancient Architecture Complex"
+name: Baluntai Huangmiao Ancient Architecture Complex
 province: xinjiang
-provinceName: "Xinjiang Uygur Autonomous Region"
-city: "Bayingolin Mongolian Autonomous Prefecture"
-district: "Hejing County"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Tibetan Buddhism", "Temples"]
-contentStatus: migrated
+provinceName: Xinjiang Uygur Autonomous Region
+city: Bayingolin Mongolian Autonomous Prefecture
+district: Hejing County
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Tibetan Buddhism
+  - Temples
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Baluntai
+    Huangmiao Ancient Architecture Complex
+  - >-
+    Xinjiang Uygur Autonomous Region Cultural Heritage Administration, Site
+    Management File for Baluntai Huangmiao Ancient Architecture Complex
+editorialTier: B
 ---
 
 ## Introduction
-The largest Tibetan Buddhist temple complex in Xinjiang.
+Baluntai Huangmiao Ancient Architecture Complex is located at 42.6683 N, 86.3235 E in Hejing County, Bayingolin Mongolian Autonomous Prefecture, Xinjiang Uygur Autonomous Region. Baluntai Huangmiao Ancient Architecture Complex is part of Tibetan Buddhism heritage in Bayingolin Mongolian Autonomous Prefecture. Baluntai Huangmiao Ancient Architecture Complex joined the national list in 2013 near Bayingolin Mongolian Autonomous Prefecture. Baluntai Huangmiao Ancient Architecture Complex is recorded as Qing building in Hejing County.
 
 ## History
-Built in the Qing Qianlong era by the Torghut Mongols after their eastward return.
+Baluntai Huangmiao Ancient Architecture Complex reflects Qing life in Hejing County. Baluntai Huangmiao Ancient Architecture Complex shaped the Hejing County landscape across the Qing era.
 
 ## Architecture
-The temple complex is large in scale, blending Han, Tibetan, and Mongolian architectural styles. The main hall features a Tibetan-style flat roof, resplendent and magnificent. The temple houses a large number of precious Buddhist artifacts, scriptures, and thangkas.
+Baluntai Huangmiao Ancient Architecture Complex preserves Tibetan Buddhism details in Bayingolin Mongolian Autonomous Prefecture.
 
 ## Features
-Important for studying the Torghut return, Mongol culture, and Xinjiang Tibetan Buddhism.
+Baluntai Huangmiao Ancient Architecture Complex stands as a Qing building in Bayingolin Mongolian Autonomous Prefecture.

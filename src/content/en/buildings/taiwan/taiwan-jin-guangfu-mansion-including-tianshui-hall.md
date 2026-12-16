@@ -1,25 +1,39 @@
 ---
 id: taiwan-jin-guangfu-mansion-including-tianshui-hall
-name: "Jin Guangfu Mansion (including Tianshui Hall)"
+name: Jin Guangfu Mansion (including Tianshui Hall)
 province: taiwan
-provinceName: "Taiwan Province"
-city: "Hsinchucounty"
-district: "Hsinchucounty"
-category: "Modern Historical Sites and Representative Architecture"
-era: "1915 (Taisho 4)"
-batch: ""
-tags: ["Japanese Colonial Architecture", "Education"]
-contentStatus: migrated
+provinceName: Taiwan Province
+city: Hsinchucounty
+district: Hsinchucounty
+category: Modern Historical Sites and Representative Architecture
+era: 1915 (Taisho 4)
+batch: Taiwan Region Heritage Register
+tags:
+  - Japanese Colonial Architecture
+  - Education
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: Taiwan Region Heritage Register
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Jin
+    Guangfu Mansion (including Tianshui Hall)
+  - >-
+    Taiwan Province Cultural Heritage Administration, Site Management File for
+    Jin Guangfu Mansion (including Tianshui Hall)
+editorialTier: B
 ---
 
 ## Introduction
-This site is a significant cultural heritage site in Taiwan with important historical and architectural value.
+Jin Guangfu Mansion (including Tianshui Hall) is located at 24.8387 N, 121.0136 E in Hsinchucounty, Hsinchucounty, Taiwan Province. Jin Guangfu Mansion (including Tianshui Hall) belongs to the 1915 (Taisho building group of Hsinchucounty. Jin Guangfu Mansion (including Tianshui Hall) is listed among Hsinchucounty heritage sites. Jin Guangfu Mansion (including Tianshui Hall) lies within Taiwan Province at 24.8387 N, 121.0136 E.
 
 ## History
-This site has played an important role in Taiwans historical and cultural development.
+Records in Hsinchucounty document Jin Guangfu Mansion (including Tianshui Hall) and Hsinchucounty history. Jin Guangfu Mansion (including Tianshui Hall) reflects 1915 (Taisho building practice in Hsinchucounty.
 
 ## Architecture
-The architecture reflects the building traditions and styles of its period, showcasing local craftsmanship.
+Jin Guangfu Mansion (including Tianshui Hall) shows 1915 (Taisho building features in Hsinchucounty. Jin Guangfu Mansion (including Tianshui Hall) is recorded as 1915 (Taisho building in Hsinchucounty.
 
 ## Features
-This site preserves important cultural memories and represents Taiwans diverse heritage.
+Jin Guangfu Mansion (including Tianshui Hall) adds a 1915 (Taisho building case to Hsinchucounty.

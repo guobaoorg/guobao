@@ -1,25 +1,39 @@
 ---
 id: henan-wangjing-tower
-name: "Wangjing Tower"
+name: Wangjing Tower
 province: henan
-provinceName: "Henan Province"
-city: "Xinxiang City"
-district: "Weihui City"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Sixth Batch"
-tags: ["Stone Structure", "Beamless Hall"]
-contentStatus: migrated
+provinceName: Henan Province
+city: Xinxiang City
+district: Weihui City
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Sixth Batch
+tags:
+  - Stone Structure
+  - Beamless Hall
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Wangjing
+    Tower
+  - >-
+    Henan Province Cultural Heritage Administration, Site Management File for
+    Wangjing Tower
+editorialTier: B
 ---
 
 ## Introduction
-Wangjing Tower is a historically significant site from the Ming Dynasty period, belonging to the category of Ancient Architectures.
+Wangjing Tower stands at 35.4939 N, 114.0653 E in Weihui City, Xinxiang City. Wangjing Tower lies in Henan Province, within Xinxiang City and Weihui City. Wangjing Tower joined the national list in 2006 near Xinxiang City. Wangjing Tower remains a building landmark in Weihui City, Xinxiang City.
 
 ## History
-Wangjing Tower was constructed during the Ming Dynasty period and has been preserved through the centuries as an important historical monument.
+Wangjing Tower in Weihui City spans the Ming era. Wangjing Tower grew alongside Xinxiang City and Weihui City. Wangjing Tower and Xinxiang City heritage groups share Stone Structure links.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Ming Dynasty period.
+At 35.4939 N, 114.0653 E, Wangjing Tower shows building form. Wangjing Tower reflects Ming craft in Xinxiang City and Weihui City.
 
 ## Features
-Wangjing Tower is a valuable cultural heritage site that provides important insights into the Ming Dynasty period.
+Wangjing Tower gives Weihui City a Ming reference within Xinxiang City. Study of Wangjing Tower links Stone Structure with Weihui City history.

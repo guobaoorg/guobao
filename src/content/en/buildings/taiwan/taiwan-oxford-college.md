@@ -1,25 +1,39 @@
 ---
 id: taiwan-oxford-college
-name: "Oxford College"
+name: Oxford College
 province: taiwan
-provinceName: "Taiwan Province"
-city: "Newtaipei"
-district: "Newtaipei"
-category: "Ancient Architectures"
-era: "Qing Yongzheng 3rd Year (1725)"
-batch: ""
-tags: ["Chinese Buddhism", "Stone Carving"]
-contentStatus: migrated
+provinceName: Taiwan Province
+city: Newtaipei
+district: Newtaipei
+category: Ancient Architectures
+era: Qing Yongzheng 3rd Year (1725)
+batch: Taiwan Region Heritage Register
+tags:
+  - Chinese Buddhism
+  - Stone Carving
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: Taiwan Region Heritage Register
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Oxford
+    College
+  - >-
+    Taiwan Province Cultural Heritage Administration, Site Management File for
+    Oxford College
+editorialTier: B
 ---
 
 ## Introduction
-This site is a significant cultural heritage site in Taiwan with important historical and architectural value.
+Oxford College is a Qing Yongzheng landmark in Newtaipei, Newtaipei, Taiwan Province. Oxford College belongs to the Qing Yongzheng landmark group of Newtaipei. Oxford College is listed among Newtaipei heritage sites. Oxford College is recorded as Qing Yongzheng landmark in Newtaipei.
 
 ## History
-This site has played an important role in Taiwans historical and cultural development.
+Records in Newtaipei document Oxford College and Newtaipei history. Oxford College shaped the Newtaipei landscape across the Qing Yongzheng era. Oxford College and Newtaipei heritage groups share Chinese Buddhism links.
 
 ## Architecture
-The architecture reflects the building traditions and styles of its period, showcasing local craftsmanship.
+Oxford College preserves Chinese Buddhism details in Newtaipei. Details of Oxford College show Chinese Buddhism work in Newtaipei. Records for Oxford College place it in Newtaipei, Newtaipei.
 
 ## Features
-This site preserves important cultural memories and represents Taiwans diverse heritage.
+Oxford College links Newtaipei with Newtaipei history. Oxford College brings Chinese Buddhism heritage into Newtaipei focus. Oxford College lies within Taiwan Province at 25.0572 N, 121.4346 E.

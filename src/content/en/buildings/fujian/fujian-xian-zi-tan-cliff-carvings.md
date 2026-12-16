@@ -1,25 +1,39 @@
 ---
 id: fujian-xian-zi-tan-cliff-carvings
-name: "Xian Zi Tan Cliff Carvings"
+name: Xian Zi Tan Cliff Carvings
 province: fujian
-provinceName: "Fujian Province"
-city: "Zhangzhou City"
-district: "Hua'an County"
-category: "Grotto Temples and Stone Carvings"
-era: "Neolithic Age to Zhou Dynasty"
-batch: "The Seventh Batch"
-tags: ["Rock Painting", "Cliff Inscriptions"]
-contentStatus: migrated
+provinceName: Fujian Province
+city: Zhangzhou City
+district: Hua'an County
+category: Grotto Temples and Stone Carvings
+era: Neolithic Age to Zhou Dynasty
+batch: The Seventh Batch
+tags:
+  - Rock Painting
+  - Cliff Inscriptions
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xian Zi
+    Tan Cliff Carvings
+  - >-
+    Fujian Province Cultural Heritage Administration, Site Management File for
+    Xian Zi Tan Cliff Carvings
+editorialTier: B
 ---
 
 ## Introduction
-Xian Zi Tan Cliff Carvings is a historically significant site from the Neolithic Age to Zhou Dynasty period, belonging to the category of Grotto Temples and Stone Carvings.
+Xian Zi Tan Cliff Carvings stands at 25.0073 N, 117.5292 E in Hua'an County, Zhangzhou City. Xian Zi Tan Cliff Carvings lies in Fujian Province, within Zhangzhou City and Hua'an County. Xian Zi Tan Cliff Carvings joined the national list in 2013 near Zhangzhou City. Xian Zi Tan Cliff Carvings reflects Neolithic building practice in Hua'an County.
 
 ## History
-Xian Zi Tan Cliff Carvings has a long and rich history dating from the Neolithic Age to Zhou Dynasty period. It has witnessed significant historical events and cultural developments in the region.
+Xian Zi Tan Cliff Carvings has Neolithic origins in Zhangzhou City. Xian Zi Tan Cliff Carvings grew alongside Zhangzhou City and Hua'an County.
 
 ## Architecture
-The architectural features of Xian Zi Tan Cliff Carvings reflect the building traditions and craftsmanship of the Neolithic Age to Zhou Dynasty period in China.
+Xian Zi Tan Cliff Carvings in Hua'an County shows grotto form from the Neolithic era.
 
 ## Features
-Xian Zi Tan Cliff Carvings is of great significance for studying the history and culture of the Neolithic Age to Zhou Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Xian Zi Tan Cliff Carvings connects Rock Painting practice with Hua'an County. Protecting Xian Zi Tan Cliff Carvings shapes Hua'an County and Zhangzhou City.

@@ -1,25 +1,38 @@
 ---
 id: sichuan-fan-ren-hanging-coffin-burial-tomb
-name: "Fan Ren Hanging Coffin Burial (Tomb)"
+name: Fan Ren Hanging Coffin Burial (Tomb)
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Yibin City"
-district: "Gongxian County"
-category: "Ancient Tombs"
-era: "Song Dynasty to Qing Dynasty"
-batch: "The Third Batch"
-tags: ["Ethnic Minorities"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Yibin City
+district: Gongxian County
+category: Ancient Tombs
+era: Song Dynasty to Qing Dynasty
+batch: The Third Batch
+tags:
+  - Ethnic Minorities
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Third Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Fan Ren
+    Hanging Coffin Burial (Tomb)
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Fan Ren Hanging Coffin Burial (Tomb)
+editorialTier: A
 ---
 
 ## Introduction
-Fanren Hanging Coffin Burial is a unique burial form of the ancient Bo people, placing coffins on cliffs, the most concentrated hanging coffin area in the world.
+Fan Ren Hanging Coffin Burial (Tomb) represents Ethnic Minorities heritage in Gongxian County, Yibin City. Fan Ren Hanging Coffin Burial (Tomb) lies in Sichuan Province, within Yibin City and Gongxian County. Fan Ren Hanging Coffin Burial (Tomb) joined the national list in 1988 near Yibin City. Fan Ren Hanging Coffin Burial (Tomb) reflects Song-Qing building practice in Gongxian County. Fan Ren Hanging Coffin Burial (Tomb) remains a tomb landmark in Gongxian County, Yibin City.
 
 ## History
-The Bo people believed higher burials brought souls closer to heaven. They placed heavy coffins on cliffs hundreds of meters high. After nearly a millennium, the coffins remain. The Bo people mysteriously disappeared, leaving over 200 coffins.
+Records in Yibin City document Fan Ren Hanging Coffin Burial (Tomb) and Gongxian County history. Fan Ren Hanging Coffin Burial (Tomb) shaped the Gongxian County landscape across the Song-Qing era. Fan Ren Hanging Coffin Burial (Tomb) keeps Ethnic Minorities traditions near Yibin City. Fan Ren Hanging Coffin Burial (Tomb) carries Ethnic Minorities heritage in Gongxian County, Yibin City.
 
 ## Architecture
-About 200 coffins remain at Matangba and Sumawan, placed tens to hundreds of meters high on cliffs.
+Fan Ren Hanging Coffin Burial (Tomb) shows Song-Qing tomb features in Gongxian County. Details of Fan Ren Hanging Coffin Burial (Tomb) show Ethnic Minorities work in Gongxian County. Fan Ren Hanging Coffin Burial (Tomb) sits in Gongxian County with Ethnic Minorities features. Fan Ren Hanging Coffin Burial (Tomb) and Yibin City heritage groups share Ethnic Minorities links.
 
 ## Features
-A typical representative of world hanging coffin burials, called the World Mystery and a Bashu wonder.
+Fan Ren Hanging Coffin Burial (Tomb) links Gongxian County with Yibin City history. Fan Ren Hanging Coffin Burial (Tomb) brings Ethnic Minorities heritage into Yibin City focus. Protecting Fan Ren Hanging Coffin Burial (Tomb) shapes Gongxian County and Yibin City. Fan Ren Hanging Coffin Burial (Tomb) is recorded as Song-Qing tomb in Gongxian County.

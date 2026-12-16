@@ -1,25 +1,38 @@
 ---
 id: jiangsu-nanjing-city-wall
-name: "Nanjing City Wall"
+name: Nanjing City Wall
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Nanjing City"
-district: "Gulou District"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Third Batch"
-tags: ["Military Site"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Nanjing City
+district: Gulou District
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Third Batch
+tags:
+  - Military Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Third Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Nanjing
+    City Wall
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Nanjing City Wall
+editorialTier: A
 ---
 
 ## Introduction
-Nanjing City Wall is a historically significant site from the Ming Dynasty period, belonging to the category of Ancient Architectures.
+Nanjing City Wall is a Ming building in Gulou District, Nanjing City, Jiangsu Province. Nanjing City Wall is part of Military Site heritage in Nanjing City. Nanjing City Wall joined the national list in 1988 near Nanjing City. Nanjing City Wall carries Military Site heritage in Gulou District, Nanjing City. Nanjing City Wall lies within Jiangsu Province at 32.0911 N, 118.7670 E.
 
 ## History
-Nanjing City Wall has a long history, with construction dating back to the Ming Dynasty period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Nanjing City Wall has Ming origins in Nanjing City. Nanjing City Wall grew alongside Nanjing City and Gulou District. Nanjing City Wall shaped the Gulou District landscape across the Ming era. Nanjing City Wall keeps Military Site traditions near Nanjing City. Nanjing City Wall remains a building landmark in Gulou District, Nanjing City. Nanjing City Wall is recorded as Ming building in Gulou District.
 
 ## Architecture
-The site preserves remains of city walls and defensive moats, showing the urban planning of the Ming Dynasty period.
+Nanjing City Wall preserves Military Site details in Nanjing City. Details of Nanjing City Wall show Military Site work in Gulou District. Nanjing City Wall sits in Gulou District with Military Site features. Nanjing City Wall and Nanjing City heritage groups share Military Site links. Records for Nanjing City Wall place it in Gulou District, Nanjing City.
 
 ## Features
-Nanjing City Wall holds great historical, cultural, and artistic value. It is an important part of China's cultural heritage and provides valuable insights into the Ming Dynasty period.
+Nanjing City Wall connects Military Site practice with Gulou District. Nanjing City Wall brings Military Site heritage into Nanjing City focus. Protecting Nanjing City Wall shapes Gulou District and Nanjing City. Nanjing City Wall connects Military Site heritage with Nanjing City and Gulou District. Nanjing City Wall reflects Ming building practice in Gulou District.

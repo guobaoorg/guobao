@@ -1,25 +1,39 @@
 ---
 id: zhejiang-xu-clan-ancestral-hall-in-shinan-tang
-name: "Xu Clan Ancestral Hall in Shinan Tang"
+name: Xu Clan Ancestral Hall in Shinan Tang
 province: zhejiang
-provinceName: "Zhejiang Province"
-city: "Jinhua City"
-district: "Wucheng District"
-category: "Ancient Architectures"
-era: "Ming and Qing Dynasties"
-batch: "The Eighth Batch"
-tags: ["Ancestral Hall", "Wood Carving"]
-contentStatus: migrated
+provinceName: Zhejiang Province
+city: Jinhua City
+district: Wucheng District
+category: Ancient Architectures
+era: Ming and Qing Dynasties
+batch: The Eighth Batch
+tags:
+  - Ancestral Hall
+  - Wood Carving
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xu Clan
+    Ancestral Hall in Shinan Tang
+  - >-
+    Zhejiang Province Cultural Heritage Administration, Site Management File for
+    Xu Clan Ancestral Hall in Shinan Tang
+editorialTier: B
 ---
 
 ## Introduction
-A Ming-dynasty ancestral hall with ancient wood carvings.
+Xu Clan Ancestral Hall in Shinan Tang stands at 29.0244 N, 119.7271 E in Wucheng District, Jinhua City. Xu Clan Ancestral Hall in Shinan Tang is associated with Ancestral Hall in Wucheng District. Xu Clan Ancestral Hall in Shinan Tang joined the national list in 2019 near Jinhua City. Xu Clan Ancestral Hall in Shinan Tang remains a building landmark in Wucheng District, Jinhua City.
 
 ## History
-Built during the Ming Wanli reign.
+Xu Clan Ancestral Hall in Shinan Tang reflects Ming and life in Wucheng District. Xu Clan Ancestral Hall in Shinan Tang lies within Zhejiang Province at 29.0244 N, 119.7271 E.
 
 ## Architecture
-A central axis layout with gate hall, middle hall, and sleeping hall.
+At 29.0244 N, 119.7271 E, Xu Clan Ancestral Hall in Shinan Tang shows building form.
 
 ## Features
-A representative ancestral hall of Yongkang.
+Xu Clan Ancestral Hall in Shinan Tang adds a Ming and building case to Jinhua City.

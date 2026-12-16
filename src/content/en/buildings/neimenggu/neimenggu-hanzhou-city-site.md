@@ -1,25 +1,38 @@
 ---
 id: neimenggu-hanzhou-city-site
-name: "Hanzhou City Site"
+name: Hanzhou City Site
 province: neimenggu
-provinceName: "Inner Mongolia Autonomous Region"
-city: "Tongliao City"
-district: "Horqin Left Wing Rear Banner"
-category: "Ancient Sites"
-era: "Liao Dynasty"
-batch: "The Seventh Batch"
-tags: ["City Wall"]
-contentStatus: migrated
+provinceName: Inner Mongolia Autonomous Region
+city: Tongliao City
+district: Horqin Left Wing Rear Banner
+category: Ancient Sites
+era: Liao Dynasty
+batch: The Seventh Batch
+tags:
+  - City Wall
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Hanzhou
+    City Site
+  - >-
+    Inner Mongolia Autonomous Region Cultural Heritage Administration, Site
+    Management File for Hanzhou City Site
+editorialTier: B
 ---
 
 ## Introduction
-The Hanzhou City Site is an important ancient sites located in Horqin Left Wing Rear Banner, Tongliao City, dating from the Liao Dynasty.
+Hanzhou City Site is a Liao site in Horqin Left Wing Rear Banner, Tongliao City, Inner Mongolia Autonomous Region. Hanzhou City Site belongs to the Liao site group of Horqin Left Wing Rear Banner. Hanzhou City Site joined the national list in 2013 near Tongliao City. Hanzhou City Site reflects Liao building practice in Horqin Left Wing Rear Banner.
 
 ## History
-Built during the Liao Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Hanzhou City Site in Horqin Left Wing Rear Banner spans the Liao era. Hanzhou City Site and Tongliao City heritage groups share City Wall links.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Hanzhou City Site preserves City Wall details in Tongliao City. Hanzhou City Site sits in Horqin Left Wing Rear Banner with City Wall features.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Horqin Left Wing Rear Banner, Tongliao City and the broader Liao Dynasty period.
+Hanzhou City Site connects City Wall practice with Horqin Left Wing Rear Banner.

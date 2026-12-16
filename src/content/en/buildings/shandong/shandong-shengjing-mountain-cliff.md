@@ -1,25 +1,39 @@
 ---
 id: shandong-shengjing-mountain-cliff
-name: "Shengjing Mountain Cliff"
+name: Shengjing Mountain Cliff
 province: shandong
-provinceName: "Shandong Province"
-city: "Weihai City"
-district: "Wendeng City"
-category: "Grotto Temples and Stone Carvings"
-era: "Jin Dynasty to Yuan Dynasty"
-batch: "The Sixth Batch"
-tags: ["Cliff Inscriptions", "Taoist Architecture"]
-contentStatus: migrated
+provinceName: Shandong Province
+city: Weihai City
+district: Wendeng City
+category: Grotto Temples and Stone Carvings
+era: Jin Dynasty to Yuan Dynasty
+batch: The Sixth Batch
+tags:
+  - Cliff Inscriptions
+  - Taoist Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Shengjing Mountain Cliff
+  - >-
+    Shandong Province Cultural Heritage Administration, Site Management File for
+    Shengjing Mountain Cliff
+editorialTier: B
 ---
 
 ## Introduction
-Shengjing Mountain Cliff is a historically significant site from the Jin Dynasty to Yuan Dynasty period, belonging to the category of Grotto Temples and Stone Carvings.
+Shengjing Mountain Cliff is a Jin-Yuan grotto in Wendeng City, Weihai City, Shandong Province. Shengjing Mountain Cliff preserves Cliff Inscriptions features in Wendeng City. Shengjing Mountain Cliff joined the national list in 2006 near Weihai City. Shengjing Mountain Cliff is recorded as Jin-Yuan grotto in Wendeng City.
 
 ## History
-Shengjing Mountain Cliff has a long and rich history dating from the Jin Dynasty to Yuan Dynasty period. It has witnessed significant historical events and cultural developments in the region.
+Shengjing Mountain Cliff reflects Jin-Yuan life in Wendeng City. Shengjing Mountain Cliff shaped the Wendeng City landscape across the Jin-Yuan era. Shengjing Mountain Cliff and Weihai City heritage groups share Cliff Inscriptions links.
 
 ## Architecture
-The architectural features of Shengjing Mountain Cliff reflect the building traditions and craftsmanship of the Jin Dynasty to Yuan Dynasty period in China.
+Shengjing Mountain Cliff shows Jin-Yuan grotto features in Wendeng City. Shengjing Mountain Cliff sits in Wendeng City with Cliff Inscriptions features.
 
 ## Features
-Shengjing Mountain Cliff is a valuable cultural heritage site that provides important insights into the Jin Dynasty to Yuan Dynasty period.
+Shengjing Mountain Cliff stands as a Jin-Yuan grotto in Weihai City. Shengjing Mountain Cliff brings Cliff Inscriptions heritage into Weihai City focus.

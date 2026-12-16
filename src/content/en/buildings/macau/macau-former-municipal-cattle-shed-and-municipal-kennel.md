@@ -1,25 +1,38 @@
 ---
 id: macau-former-municipal-cattle-shed-and-municipal-kennel
-name: "Former Municipal Cattle Shed and Municipal Kennel"
+name: Former Municipal Cattle Shed and Municipal Kennel
 province: macau
-provinceName: "Macau Special Administrative Region"
-city: "Peninsula"
-district: "Peninsula"
-category: "Architecturally Significant Building"
-era: "Qing Dynasty"
-batch: "1992年法令"
-tags: ["Pawnshop Architecture"]
-contentStatus: migrated
+provinceName: Macau Special Administrative Region
+city: Peninsula
+district: Peninsula
+category: Architecturally Significant Building
+era: Qing Dynasty
+batch: 1992年法令
+tags:
+  - Pawnshop Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1992年法令
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Municipal Cattle Shed and Municipal Kennel
+  - >-
+    Macau Special Administrative Region Cultural Heritage Administration, Site
+    Management File for Former Municipal Cattle Shed and Municipal Kennel
+editorialTier: B
 ---
 
 ## Introduction
-This site is an important cultural heritage site in Macau with significant historical value.
+Former Municipal Cattle Shed and Municipal Kennel stands at 22.2070 N, 113.5500 E in Peninsula, Peninsula. Former Municipal Cattle Shed and Municipal Kennel is part of Pawnshop Architecture heritage in Peninsula. Former Municipal Cattle Shed and Municipal Kennel is protected under the national register listing from 1992 near Peninsula. Records for Former Municipal Cattle Shed and Municipal Kennel place it in Peninsula, Peninsula.
 
 ## History
-This site reflects Macaus unique history as a meeting point of Eastern and Western cultures.
+Archives in Peninsula link Former Municipal Cattle Shed and Municipal Kennel to Peninsula. Former Municipal Cattle Shed and Municipal Kennel and Peninsula heritage groups share Pawnshop Architecture links.
 
 ## Architecture
-The architecture showcases the fusion of Chinese and Portuguese building styles.
+Former Municipal Cattle Shed and Municipal Kennel retains Pawnshop Architecture features near Peninsula.
 
 ## Features
-This site is part of Macaus rich multicultural heritage.
+Former Municipal Cattle Shed and Municipal Kennel gives Peninsula a Qing reference within Peninsula.

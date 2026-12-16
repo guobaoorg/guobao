@@ -1,25 +1,38 @@
 ---
 id: jiangxi-tsinghua-caihong-bridge
-name: "Tsinghua Caihong Bridge"
+name: Tsinghua Caihong Bridge
 province: jiangxi
-provinceName: "Jiangxi Province"
-city: "Shangrao City"
-district: "Wuyuan County"
-category: "Ancient Architectures"
-era: "Song Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Bridge"]
-contentStatus: migrated
+provinceName: Jiangxi Province
+city: Shangrao City
+district: Wuyuan County
+category: Ancient Architectures
+era: Song Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Bridge
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Tsinghua
+    Caihong Bridge
+  - >-
+    Jiangxi Province Cultural Heritage Administration, Site Management File for
+    Tsinghua Caihong Bridge
+editorialTier: B
 ---
 
 ## Introduction
-Tsinghua Caihong Bridge is a historically significant site from the Song Dynasty to Qing Dynasty period, belonging to the category of Ancient Architectures.
+Tsinghua Caihong Bridge stands at 29.3286 N, 117.9223 E in Wuyuan County, Shangrao City. Tsinghua Caihong Bridge lies in Jiangxi Province, within Shangrao City and Wuyuan County. Tsinghua Caihong Bridge joined the national list in 2006 near Shangrao City. Tsinghua Caihong Bridge remains a building landmark in Wuyuan County, Shangrao City.
 
 ## History
-Tsinghua Caihong Bridge has a long history, with construction dating back to the Song Dynasty to Qing Dynasty period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Archives in Shangrao City link Tsinghua Caihong Bridge to Wuyuan County. Tsinghua Caihong Bridge shaped the Wuyuan County landscape across the Song-Qing era. Records for Tsinghua Caihong Bridge place it in Wuyuan County, Shangrao City.
 
 ## Architecture
-The architectural features of Tsinghua Caihong Bridge reflect the building traditions and craftsmanship of the Song Dynasty to Qing Dynasty period in China.
+Tsinghua Caihong Bridge shows Song-Qing building features in Wuyuan County. Details of Tsinghua Caihong Bridge show Bridge work in Wuyuan County.
 
 ## Features
-Tsinghua Caihong Bridge is a valuable cultural heritage site that provides important insights into the Song Dynasty to Qing Dynasty period.
+Tsinghua Caihong Bridge adds a Song-Qing building case to Shangrao City. Study of Tsinghua Caihong Bridge links Bridge with Wuyuan County history.

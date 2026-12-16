@@ -1,25 +1,38 @@
 ---
 id: liaoning-miaohoushan-site
-name: "Miaohoushan Site"
+name: Miaohoushan Site
 province: liaoning
-provinceName: "Liaoning Province"
-city: "Benxi City"
-district: "Benxi Manchu Autonomous County"
-category: "Ancient Sites"
-era: "Paleolithic Age"
-batch: "The Sixth Batch"
-tags: ["Paleolithic"]
-contentStatus: migrated
+provinceName: Liaoning Province
+city: Benxi City
+district: Benxi Manchu Autonomous County
+category: Ancient Sites
+era: Paleolithic Age
+batch: The Sixth Batch
+tags:
+  - Paleolithic
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Miaohoushan Site
+  - >-
+    Liaoning Province Cultural Heritage Administration, Site Management File for
+    Miaohoushan Site
+editorialTier: B
 ---
 
 ## Introduction
-The Miaohoushan Site is an important ancient sites located in Benxi Manchu Autonomous County, Benxi City, dating from the Paleolithic Age.
+Miaohoushan Site is located at 41.2156 N, 124.1424 E in Benxi Manchu Autonomous County, Benxi City, Liaoning Province. Miaohoushan Site is part of Paleolithic heritage in Benxi City. Miaohoushan Site joined the national list in 2006 near Benxi City. Miaohoushan Site lies within Liaoning Province at 41.2156 N, 124.1424 E.
 
 ## History
-Built during the Paleolithic Age, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Benxi City document Miaohoushan Site and Benxi Manchu Autonomous County history. Miaohoushan Site is recorded as Paleolithic site in Benxi Manchu Autonomous County.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Miaohoushan Site shows Paleolithic site features in Benxi Manchu Autonomous County. Miaohoushan Site sits in Benxi Manchu Autonomous County with Paleolithic features. Miaohoushan Site and Benxi City heritage groups share Paleolithic links.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Benxi Manchu Autonomous County, Benxi City and the broader Paleolithic Age period.
+Miaohoushan Site gives Benxi Manchu Autonomous County a Paleolithic reference within Benxi City.

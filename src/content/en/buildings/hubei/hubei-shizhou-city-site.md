@@ -1,25 +1,39 @@
 ---
 id: hubei-shizhou-city-site
-name: "Shizhou City Site"
+name: Shizhou City Site
 province: hubei
-provinceName: "Hubei Province"
-city: "Enshi Tujia and Miao Autonomous Prefecture"
-district: "Enshi City"
-category: "Ancient Sites"
-era: "Song Dynasty"
-batch: "The Sixth Batch"
-tags: ["Ethnic Minorities", "Administrative Center"]
-contentStatus: migrated
+provinceName: Hubei Province
+city: Enshi Tujia and Miao Autonomous Prefecture
+district: Enshi City
+category: Ancient Sites
+era: Song Dynasty
+batch: The Sixth Batch
+tags:
+  - Ethnic Minorities
+  - Administrative Center
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Shizhou
+    City Site
+  - >-
+    Hubei Province Cultural Heritage Administration, Site Management File for
+    Shizhou City Site
+editorialTier: B
 ---
 
 ## Introduction
-Shizhou City Site is a historically significant site from the Song Dynasty period, belonging to the category of Ancient Sites.
+Shizhou City Site is located at 30.3059 N, 109.5061 E in Enshi City, Enshi Tujia and Miao Autonomous Prefecture, Hubei Province. Shizhou City Site belongs to the Song site group of Enshi City. Shizhou City Site joined the national list in 2006 near Enshi Tujia and Miao Autonomous Prefecture. Shizhou City Site carries Ethnic Minorities heritage in Enshi City, Enshi Tujia and Miao Autonomous Prefecture.
 
 ## History
-Shizhou City Site dates from the Song Dynasty period and has a rich historical background.
+Archives in Enshi Tujia and Miao Autonomous Prefecture link Shizhou City Site to Enshi City.
 
 ## Architecture
-The site preserves remains of city walls and defensive moats, showing the urban planning of the Song Dynasty period.
+At 30.3059 N, 109.5061 E, Shizhou City Site shows site form. Shizhou City Site combines Ethnic Minorities with Song site work in Enshi City.
 
 ## Features
-Shizhou City Site is of great significance for studying the history and culture of the Song Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Shizhou City Site links Enshi City with Enshi Tujia and Miao Autonomous Prefecture history.

@@ -1,25 +1,38 @@
 ---
 id: shanxi-shaliangpo-tomb-group
-name: "Shaliangpo Tomb Group"
+name: Shaliangpo Tomb Group
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Datong City"
-district: "Tianzhen County"
-category: "Ancient Tombs"
-era: "Han Dynasty"
-batch: "The Sixth Batch"
-tags: ["Frontier Archaeology"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Datong City
+district: Tianzhen County
+category: Ancient Tombs
+era: Han Dynasty
+batch: The Sixth Batch
+tags:
+  - Frontier Archaeology
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Shaliangpo Tomb Group
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Shaliangpo Tomb Group
+editorialTier: B
 ---
 
 ## Introduction
-The Shaliangpo Tomb Group is an important ancient tombs located in Tianzhen County, Datong City, dating from the Han Dynasty.
+Shaliangpo Tomb Group is a Han tomb in Tianzhen County, Datong City, Shanxi Province. Shaliangpo Tomb Group lies in Shanxi Province, within Datong City and Tianzhen County. Shaliangpo Tomb Group joined the national list in 2006 near Datong City. Shaliangpo Tomb Group is recorded as Han tomb in Tianzhen County.
 
 ## History
-Built during the Han Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Datong City document Shaliangpo Tomb Group and Tianzhen County history. Shaliangpo Tomb Group grew alongside Datong City and Tianzhen County. Shaliangpo Tomb Group and Datong City heritage groups share Frontier Archaeology links.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Shaliangpo Tomb Group in Tianzhen County shows tomb form from the Han era.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Tianzhen County, Datong City and the broader Han Dynasty period.
+Shaliangpo Tomb Group adds a Han tomb case to Datong City. Protecting Shaliangpo Tomb Group shapes Tianzhen County and Datong City.

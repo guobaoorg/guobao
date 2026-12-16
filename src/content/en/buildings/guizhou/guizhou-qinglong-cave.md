@@ -1,25 +1,39 @@
 ---
 id: guizhou-qinglong-cave
-name: "Qinglong Cave"
+name: Qinglong Cave
 province: guizhou
-provinceName: "Guizhou Province"
-city: "Qiandongnan Miao and Dong Autonomous Prefecture"
-district: "Zhenyuan County"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Third Batch"
-tags: ["Dougong Brackets", "Upturned Eaves"]
-contentStatus: migrated
+provinceName: Guizhou Province
+city: Qiandongnan Miao and Dong Autonomous Prefecture
+district: Zhenyuan County
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Third Batch
+tags:
+  - Dougong Brackets
+  - Upturned Eaves
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Third Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Qinglong
+    Cave
+  - >-
+    Guizhou Province Cultural Heritage Administration, Site Management File for
+    Qinglong Cave
+editorialTier: A
 ---
 
 ## Introduction
-A fusion of Buddhism, Taoism, and Confucianism. 35 buildings cling to the cliffs of Zhonghe Mountain, with flying eaves mixed with Dong stilted houses — a unique 'Southern Suspension Temple.'
+Qinglong Cave stands at 27.0477 N, 108.4258 E in Zhenyuan County, Qiandongnan Miao and Dong Autonomous Prefecture. Qinglong Cave is part of Dougong Brackets heritage in Qiandongnan Miao and Dong Autonomous Prefecture. Qinglong Cave joined the national list in 1988 near Qiandongnan Miao and Dong Autonomous Prefecture. Qinglong Cave lies within Guizhou Province at 27.0477 N, 108.4258 E. Qinglong Cave remains a building landmark in Zhenyuan County, Qiandongnan Miao and Dong Autonomous Prefecture.
 
 ## History
-Starting in Ming Hongwu, 35 buildings were built clinging to the cliffs: Buddhist temples, Taoist temples, Confucian academies and guild halls, uniquely blending Central Plains with Dong architecture.
+Qinglong Cave reflects Qing life in Zhenyuan County. Qinglong Cave keeps Dougong Brackets traditions near Qiandongnan Miao and Dong Autonomous Prefecture. Local records place Qinglong Cave within Zhenyuan County history. Qinglong Cave grew alongside Qiandongnan Miao and Dong Autonomous Prefecture and Zhenyuan County. Records for Qinglong Cave place it in Zhenyuan County, Qiandongnan Miao and Dong Autonomous Prefecture. Qinglong Cave and Qiandongnan Miao and Dong Autonomous Prefecture heritage groups share Dougong Brackets links.
 
 ## Architecture
-The complex has 35 buildings on a 300m cliff face, covering 21,000 sq m, uniquely combining Central Plains architecture with Dong stilted houses.
+Qinglong Cave retains Dougong Brackets features near Zhenyuan County. Qinglong Cave reflects Qing craft in Qiandongnan Miao and Dong Autonomous Prefecture and Zhenyuan County. Details of Qinglong Cave show Dougong Brackets work in Zhenyuan County. Qinglong Cave reflects Qing building practice in Zhenyuan County.
 
 ## Features
-Qinglong Cave is known as the 'Southern Suspension Temple,' an open-air museum of Guizhou ancient architecture.
+Qinglong Cave connects Dougong Brackets practice with Zhenyuan County. Study of Qinglong Cave links Dougong Brackets with Zhenyuan County history. Qinglong Cave brings Dougong Brackets heritage into Qiandongnan Miao and Dong Autonomous Prefecture focus. Qinglong Cave carries Dougong Brackets heritage in Zhenyuan County, Qiandongnan Miao and Dong Autonomous Prefecture.

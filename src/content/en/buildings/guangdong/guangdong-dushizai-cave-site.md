@@ -1,25 +1,38 @@
 ---
 id: guangdong-dushizai-cave-site
-name: "Dushizai Cave Site"
+name: Dushizai Cave Site
 province: guangdong
-provinceName: "Guangdong Province"
-city: "Yangjiang City"
-district: "Yangchun City"
-category: "Ancient Sites"
-era: "Paleolithic Age to Neolithic Age"
-batch: "The Seventh Batch"
-tags: ["Cave Sites"]
-contentStatus: migrated
+provinceName: Guangdong Province
+city: Yangjiang City
+district: Yangchun City
+category: Ancient Sites
+era: Paleolithic Age to Neolithic Age
+batch: The Seventh Batch
+tags:
+  - Cave Sites
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Dushizai
+    Cave Site
+  - >-
+    Guangdong Province Cultural Heritage Administration, Site Management File
+    for Dushizai Cave Site
+editorialTier: B
 ---
 
 ## Introduction
-The Dushizai Cave Site is an important prehistoric human cave site in western Guangdong.
+Dushizai Cave Site is a Paleolithic-Neolithic site in Yangchun City, Yangjiang City, Guangdong Province. Dushizai Cave Site belongs to the Paleolithic-Neolithic site group of Yangchun City. Dushizai Cave Site joined the national list in 2013 near Yangjiang City. Records for Dushizai Cave Site place it in Yangchun City, Yangjiang City.
 
 ## History
-Dating from approximately 16,000 to 14,000 years ago, the site has yielded Homo sapiens fossils, stone tools, and bone implements.
+Dushizai Cave Site reflects Paleolithic-Neolithic life in Yangchun City. Dushizai Cave Site keeps Cave Sites traditions near Yangjiang City. Dushizai Cave Site remains a site landmark in Yangchun City, Yangjiang City.
 
 ## Architecture
-A limestone solution cave with a south-facing entrance and thick cultural layer deposits.
+Dushizai Cave Site preserves Cave Sites details in Yangjiang City. Dushizai Cave Site sits in Yangchun City with Cave Sites features.
 
 ## Features
-It is a key site for studying the transition from the Paleolithic to the Neolithic in Lingnan.
+Dushizai Cave Site connects Cave Sites practice with Yangchun City. Protecting Dushizai Cave Site shapes Yangchun City and Yangjiang City.

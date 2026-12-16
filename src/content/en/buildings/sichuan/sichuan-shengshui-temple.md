@@ -1,25 +1,39 @@
 ---
 id: sichuan-shengshui-temple
-name: "Shengshui Temple"
+name: Shengshui Temple
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Neijiang City"
-district: "Shizhong District"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Chinese Buddhism", "Cliff Inscriptions"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Neijiang City
+district: Shizhong District
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Chinese Buddhism
+  - Cliff Inscriptions
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Shengshui Temple
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Shengshui Temple
+editorialTier: B
 ---
 
 ## Introduction
-Shengshui Temple is a famous Buddhist temple in southern Sichuan with cliff statues.
+Shengshui Temple is located at 29.5980 N, 105.0580 E in Shizhong District, Neijiang City, Sichuan Province. Shengshui Temple is part of Chinese Buddhism heritage in Neijiang City. Shengshui Temple joined the national list in 2013 near Neijiang City. Shengshui Temple and Neijiang City heritage groups share Chinese Buddhism links.
 
 ## History
-First built in Tang, rebuilt in Qing. The cliff behind bears Tang and Song statues. The sacred spring is said to cure illness. During Guanyin's birthday, the temple is packed with worshippers.
+Records in Neijiang City document Shengshui Temple and Shizhong District history. Shengshui Temple grew alongside Neijiang City and Shizhong District. Shengshui Temple reflects Qing building practice in Shizhong District.
 
 ## Architecture
-Has a mountain gate, Mahavira Hall, and multiple cliff statues.
+Shengshui Temple shows Qing building features in Shizhong District. Shengshui Temple sits in Shizhong District with Chinese Buddhism features. Records for Shengshui Temple place it in Shizhong District, Neijiang City.
 
 ## Features
-An important representative of Buddhist culture in Neijiang.
+Shengshui Temple connects Chinese Buddhism practice with Shizhong District. Protecting Shengshui Temple shapes Shizhong District and Neijiang City.

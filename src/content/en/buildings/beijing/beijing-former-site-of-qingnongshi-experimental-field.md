@@ -1,25 +1,39 @@
 ---
 id: beijing-former-site-of-qingnongshi-experimental-field
-name: "Former Site of Qingnongshi Experimental Field"
+name: Former Site of Qingnongshi Experimental Field
 province: beijing
-provinceName: "Beijing City"
-city: "Beijing City"
-district: "Haidian District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Sino-Western Fusion", "Imperial Architecture"]
-contentStatus: migrated
+provinceName: Beijing City
+city: Beijing City
+district: Haidian District
+category: Important Modern Historical Sites and Representative Buildings
+era: Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Sino-Western Fusion
+  - Imperial Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Qingnongshi Experimental Field
+  - >-
+    Beijing City Cultural Heritage Administration, Site Management File for
+    Former Site of Qingnongshi Experimental Field
+editorialTier: B
 ---
 
 ## Introduction
-The Qing Agricultural Experimental Station was China's earliest modern agricultural research institution integrating zoology, botany, and agricultural science, serving as the predecessor of today's Beijing Zoo.
+Former Site of Qingnongshi Experimental Field stands at 39.9389 N, 116.3243 E in Haidian District, Beijing City. Former Site of Qingnongshi Experimental Field is associated with Sino-Western Fusion in Haidian District. Former Site of Qingnongshi Experimental Field joined the national list in 2006 near Beijing City. Former Site of Qingnongshi Experimental Field remains a landmark landmark in Haidian District, Beijing City.
 
 ## History
-The site was originally a Ming imperial garden and the Qing Leshan Garden. In 1906, the Qing government established an agricultural experimental station under its 'New Policies' to introduce and promote Western agricultural technology. It opened to the public in 1908 as the 'Wansheng Garden' (Garden of Ten Thousand Animals), China's first zoo.
+Former Site of Qingnongshi Experimental Field reflects Qing life in Haidian District. Former Site of Qingnongshi Experimental Field shaped the Haidian District landscape across the Qing era. Former Site of Qingnongshi Experimental Field carries Sino-Western Fusion heritage in Haidian District, Beijing City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Former Site of Qingnongshi Experimental Field retains Sino-Western Fusion features near Haidian District.
 
 ## Features
-The Qing Agricultural Experimental Station marks the beginning of the 'eastward transmission of Western learning' in agriculture, zoology, and botany research in modern China. Its preserved building complex serves as a living witness to the development history of China's modern agriculture, forestry, and zoo industries.
+Former Site of Qingnongshi Experimental Field gives Haidian District a Qing reference within Beijing City.

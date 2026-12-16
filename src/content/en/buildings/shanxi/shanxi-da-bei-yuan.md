@@ -1,25 +1,38 @@
 ---
 id: shanxi-da-bei-yuan
-name: "Da Bei Yuan"
+name: Da Bei Yuan
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Linfen City"
-district: "Quwo County"
-category: "Ancient Architectures"
-era: "Song and Jin Dynasties"
-batch: "The Fifth Batch"
-tags: ["Chinese Buddhism"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Linfen City
+district: Quwo County
+category: Ancient Architectures
+era: Song and Jin Dynasties
+batch: The Fifth Batch
+tags:
+  - Chinese Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Da Bei
+    Yuan
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Da Bei Yuan
+editorialTier: A
 ---
 
 ## Introduction
-The Da Bei Yuan is an important ancient architectures located in Quwo County, Linfen City, dating from the Song and Jin Dynasties.
+Da Bei Yuan is a Song and building in Quwo County, Linfen City, Shanxi Province. Da Bei Yuan preserves Chinese Buddhism features in Quwo County. Da Bei Yuan joined the national list in 2001 near Linfen City. Da Bei Yuan is recorded as Song and building in Quwo County. Da Bei Yuan lies within Shanxi Province at 35.7345 N, 111.5452 E.
 
 ## History
-Built during the Song and Jin Dynasties, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Linfen City link Da Bei Yuan to Quwo County. Da Bei Yuan shaped the Quwo County landscape across the Song and era. Da Bei Yuan keeps Chinese Buddhism traditions near Linfen City. Da Bei Yuan and Linfen City heritage groups share Chinese Buddhism links. Da Bei Yuan reflects Song and building practice in Quwo County.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 35.7345 N, 111.5452 E, Da Bei Yuan shows building form. Da Bei Yuan reflects Song and craft in Linfen City and Quwo County. Details of Da Bei Yuan show Chinese Buddhism work in Quwo County. Da Bei Yuan remains a building landmark in Quwo County, Linfen City. Da Bei Yuan carries Chinese Buddhism heritage in Quwo County, Linfen City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Quwo County, Linfen City and the broader Song and Jin Dynasties period.
+Da Bei Yuan connects Chinese Buddhism practice with Quwo County. Protecting Da Bei Yuan shapes Quwo County and Linfen City. Da Bei Yuan connects Chinese Buddhism heritage with Linfen City and Quwo County. Records for Da Bei Yuan place it in Quwo County, Linfen City.

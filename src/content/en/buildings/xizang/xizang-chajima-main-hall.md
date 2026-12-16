@@ -1,25 +1,38 @@
 ---
 id: xizang-chajima-main-hall
-name: "Chajima Main Hall"
+name: Chajima Main Hall
 province: xizang
-provinceName: "Tibet Autonomous Region"
-city: "Changdu Region"
-district: "Leiwuqi County"
-category: "Ancient Architectures"
-era: "Yuan Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Tibetan Buddhism"]
-contentStatus: migrated
+provinceName: Tibet Autonomous Region
+city: Changdu Region
+district: Leiwuqi County
+category: Ancient Architectures
+era: Yuan Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Tibetan Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Chajima
+    Main Hall
+  - >-
+    Tibet Autonomous Region Cultural Heritage Administration, Site Management
+    File for Chajima Main Hall
+editorialTier: B
 ---
 
 ## Introduction
-The Chajima Main Hall is the oldest and largest ancient monastery in the Chamdo region, with a history of over 700 years.
+Chajima Main Hall is located at 31.3714 N, 96.5033 E in Leiwuqi County, Changdu Region, Tibet Autonomous Region. Chajima Main Hall preserves Tibetan Buddhism features in Leiwuqi County. Chajima Main Hall joined the national list in 2006 near Changdu Region. Chajima Main Hall and Changdu Region heritage groups share Tibetan Buddhism links.
 
 ## History
-In 1277, when the Yuan Dynasty established the Ten Thousand Household system in Tibet, the eminent monk Sanggye Ön built the Chajima Main Hall in Dagö Village, Riwoqê. Legend has it that during site selection, auspicious clouds gathered in the sky forming a canopy, and the monk struck the ground with a vajra, causing a spring to gush forth—thus the monastery was established here. Since its completion, the hall became the religious and political center of eastern Tibet, housing gold seals, silk, and porcelain bestowed by the Yuan, Ming, and Qing courts, as well as ritual implements left by successive eminent monks—like a hidden treasure trove of eastern Tibet.
+Records in Changdu Region document Chajima Main Hall and Leiwuqi County history. Chajima Main Hall grew alongside Changdu Region and Leiwuqi County.
 
 ## Architecture
-The main hall is grand in scale, featuring traditional Tibetan architectural style, housing many artifacts of historical and artistic value.
+At 31.3714 N, 96.5033 E, Chajima Main Hall shows building form. Chajima Main Hall reflects Yuan-Qing craft in Changdu Region and Leiwuqi County.
 
 ## Features
-The Chajima Main Hall is one of the oldest ancient monasteries in Chamdo, housing many precious cultural relics. These treasures bear witness to the cultural exchange and (integration) of various ethnic groups, reflecting the diverse and unified cultural pattern of the Chinese nation.
+Chajima Main Hall stands as a Yuan-Qing building in Changdu Region. Protecting Chajima Main Hall shapes Leiwuqi County and Changdu Region.

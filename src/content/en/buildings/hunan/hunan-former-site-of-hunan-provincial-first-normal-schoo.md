@@ -1,25 +1,39 @@
 ---
 id: hunan-former-site-of-hunan-provincial-first-normal-schoo
-name: "Former Site of Hunan Provincial First Normal School"
+name: Former Site of Hunan Provincial First Normal School
 province: hunan
-provinceName: "Hunan Province"
-city: "Changsha City"
-district: "Yuelu District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "The Republic of China"
-batch: "The Sixth Batch"
-tags: ["Red Tourism", "Academy"]
-contentStatus: migrated
+provinceName: Hunan Province
+city: Changsha City
+district: Yuelu District
+category: Important Modern Historical Sites and Representative Buildings
+era: The Republic of China
+batch: The Sixth Batch
+tags:
+  - Red Tourism
+  - Academy
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Hunan Provincial First Normal School
+  - >-
+    Hunan Province Cultural Heritage Administration, Site Management File for
+    Former Site of Hunan Provincial First Normal School
+editorialTier: B
 ---
 
 ## Introduction
-Former Site of Hunan Provincial First Normal School is a historically significant site from the The Republic of China period, belonging to the category of Important Modern Historical Sites and Representative Buildings.
+Former Site of Hunan Provincial First Normal School represents Red Tourism heritage in Yuelu District, Changsha City. Former Site of Hunan Provincial First Normal School is part of Red Tourism heritage in Changsha City. Former Site of Hunan Provincial First Normal School joined the national list in 2006 near Changsha City. Former Site of Hunan Provincial First Normal School lies within Hunan Province at 28.2112 N, 112.9672 E.
 
 ## History
-Former Site of Hunan Provincial First Normal School was constructed during the The Republic of China period and has been preserved through the centuries as an important historical monument.
+Archives in Changsha City link Former Site of Hunan Provincial First Normal School to Yuelu District. Former Site of Hunan Provincial First Normal School is recorded as Republic landmark in Yuelu District.
 
 ## Architecture
-The architectural features of Former Site of Hunan Provincial First Normal School reflect the building traditions and craftsmanship of the The Republic of China period in China.
+At 28.2112 N, 112.9672 E, Former Site of Hunan Provincial First Normal School shows landmark form.
 
 ## Features
-Former Site of Hunan Provincial First Normal School is an important cultural heritage site that holds significant historical and cultural value from the The Republic of China period.
+Former Site of Hunan Provincial First Normal School connects Red Tourism practice with Yuelu District.

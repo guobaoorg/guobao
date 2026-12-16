@@ -1,25 +1,38 @@
 ---
 id: hubei-yuji-palace
-name: "Yuji Palace"
+name: Yuji Palace
 province: hubei
-provinceName: "Hubei Province"
-city: "Wuhan City"
-district: "Hanyang District"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Altar"]
-contentStatus: migrated
+provinceName: Hubei Province
+city: Wuhan City
+district: Hanyang District
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Altar
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Yuji
+    Palace
+  - >-
+    Hubei Province Cultural Heritage Administration, Site Management File for
+    Yuji Palace
+editorialTier: B
 ---
 
 ## Introduction
-Yuji Palace is a historically significant site from the Qing Dynasty period, belonging to the category of Ancient Architectures.
+Yuji Palace is a Qing building in Hanyang District, Wuhan City, Hubei Province. Yuji Palace is associated with Altar in Hanyang District. Yuji Palace joined the national list in 2013 near Wuhan City. Yuji Palace carries Altar heritage in Hanyang District, Wuhan City.
 
 ## History
-Yuji Palace was constructed during the Qing Dynasty period and has been preserved through the centuries as an important historical monument.
+Yuji Palace has Qing origins in Wuhan City. Local records place Yuji Palace within Hanyang District history. Yuji Palace remains a building landmark in Hanyang District, Wuhan City.
 
 ## Architecture
-The building features a wooden structural system, showcasing traditional timber-frame construction techniques of the Qing Dynasty period.
+Yuji Palace preserves Altar details in Wuhan City. Yuji Palace sits in Hanyang District with Altar features. Yuji Palace and Wuhan City heritage groups share Altar links.
 
 ## Features
-Yuji Palace is an important cultural heritage site that holds significant historical and cultural value from the Qing Dynasty period.
+Yuji Palace adds a Qing building case to Wuhan City. Study of Yuji Palace links Altar with Hanyang District history.

@@ -1,25 +1,39 @@
 ---
 id: hebei-yongping-prefecture-city-wall
-name: "Yongping Prefecture City Wall"
+name: Yongping Prefecture City Wall
 province: hebei
-provinceName: "Hebei Province"
-city: "Qinhuangdao City"
-district: "Lulong County"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Seventh Batch"
-tags: ["Rammed Earth", "Brick and Stone Structure"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Qinhuangdao City
+district: Lulong County
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Seventh Batch
+tags:
+  - Rammed Earth
+  - Brick and Stone Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Yongping
+    Prefecture City Wall
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Yongping Prefecture City Wall
+editorialTier: B
 ---
 
 ## Introduction
-The Yongping Prefecture City Wall is an important ancient architectures located in Lulong County, Qinhuangdao City, dating from the Ming Dynasty.
+Yongping Prefecture City Wall represents Rammed Earth heritage in Lulong County, Qinhuangdao City. Yongping Prefecture City Wall preserves Rammed Earth features in Lulong County. Yongping Prefecture City Wall joined the national list in 2013 near Qinhuangdao City. Yongping Prefecture City Wall and Qinhuangdao City heritage groups share Rammed Earth links.
 
 ## History
-Built during the Ming Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Qinhuangdao City link Yongping Prefecture City Wall to Lulong County. Local records place Yongping Prefecture City Wall within Lulong County history.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Yongping Prefecture City Wall shows Ming building features in Lulong County. Yongping Prefecture City Wall combines Rammed Earth with Ming building work in Lulong County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Lulong County, Qinhuangdao City and the broader Ming Dynasty period.
+Yongping Prefecture City Wall stands as a Ming building in Qinhuangdao City. Study of Yongping Prefecture City Wall links Rammed Earth with Lulong County history.

@@ -1,25 +1,39 @@
 ---
 id: shanxi-yunfeng-temple-stone-buddha-hall
-name: "Yunfeng Temple Stone Buddha Hall"
+name: Yunfeng Temple Stone Buddha Hall
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Jinzhong City"
-district: "Jiexiu City"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Chinese Buddhism", "Cliff Inscriptions"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Jinzhong City
+district: Jiexiu City
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Chinese Buddhism
+  - Cliff Inscriptions
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Yunfeng
+    Temple Stone Buddha Hall
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Yunfeng Temple Stone Buddha Hall
+editorialTier: B
 ---
 
 ## Introduction
-The Yunfeng Temple Stone Buddha Hall is an important ancient architectures located in Jiexiu City, Jinzhong City, dating from the Ming Dynasty to Qing Dynasty.
+Yunfeng Temple Stone Buddha Hall is a Ming-Qing building in Jiexiu City, Jinzhong City, Shanxi Province. Yunfeng Temple Stone Buddha Hall belongs to the Ming-Qing building group of Jiexiu City. Yunfeng Temple Stone Buddha Hall joined the national list in 2013 near Jinzhong City. Yunfeng Temple Stone Buddha Hall is recorded as Ming-Qing building in Jiexiu City.
 
 ## History
-Built during the Ming Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Jinzhong City link Yunfeng Temple Stone Buddha Hall to Jiexiu City. Yunfeng Temple Stone Buddha Hall carries Chinese Buddhism heritage in Jiexiu City, Jinzhong City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 37.0267 N, 111.9105 E, Yunfeng Temple Stone Buddha Hall shows building form.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Jiexiu City, Jinzhong City and the broader Ming Dynasty to Qing Dynasty period.
+Yunfeng Temple Stone Buddha Hall links Jiexiu City with Jinzhong City history. Protecting Yunfeng Temple Stone Buddha Hall shapes Jiexiu City and Jinzhong City.

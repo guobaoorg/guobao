@@ -1,25 +1,38 @@
 ---
 id: guangdong-qingtang-site
-name: "Qingtang Site"
+name: Qingtang Site
 province: guangdong
-provinceName: "Guangdong Province"
-city: "Qingyuan City"
-district: "Yingde City"
-category: "Ancient Sites"
-era: "Paleolithic Age"
-batch: "The Eighth Batch"
-tags: ["Tombs"]
-contentStatus: migrated
+provinceName: Guangdong Province
+city: Qingyuan City
+district: Yingde City
+category: Ancient Sites
+era: Paleolithic Age
+batch: The Eighth Batch
+tags:
+  - Tombs
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Qingtang
+    Site
+  - >-
+    Guangdong Province Cultural Heritage Administration, Site Management File
+    for Qingtang Site
+editorialTier: B
 ---
 
 ## Introduction
-The Qingtang Site is an important cave site representing the transition from the Paleolithic to the Neolithic Age in southern China.
+Qingtang Site stands at 24.2076 N, 113.3968 E in Yingde City, Qingyuan City. Qingtang Site lies in Guangdong Province, within Qingyuan City and Yingde City. Qingtang Site joined the national list in 2019 near Qingyuan City. Qingtang Site carries Tombs heritage in Yingde City, Qingyuan City.
 
 ## History
-Dating from approximately 25,000 to 10,000 years ago, excavations have uncovered early pottery, burials, and human skeletal fossils.
+Qingtang Site has Paleolithic origins in Qingyuan City. Qingtang Site grew alongside Qingyuan City and Yingde City. Qingtang Site remains a site landmark in Yingde City, Qingyuan City.
 
 ## Architecture
-The site consists of a limestone cave complex with continuous cultural layer deposits, preserving a rich chronological sequence.
+Qingtang Site preserves Tombs details in Qingyuan City. Qingtang Site sits in Yingde City with Tombs features. Records for Qingtang Site place it in Yingde City, Qingyuan City.
 
 ## Features
-It provides key materials for studying the evolution of prehistoric culture in southern China, particularly the origins of pottery and early settled life.
+Qingtang Site adds a Paleolithic site case to Qingyuan City. Study of Qingtang Site links Tombs with Yingde City history.

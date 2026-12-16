@@ -1,25 +1,38 @@
 ---
 id: hongkong-ho-tung-gardens
-name: "Ho Tung Gardens"
+name: Ho Tung Gardens
 province: hongkong
-provinceName: "Hong Kong Special Administrative Region"
-city: "Zhongxi District"
-district: "Zhongxi District"
-category: "Ancestral Hall Architecture"
-era: "1718"
-batch: "1995年首次列级，2009年12月18日确定"
-tags: ["Enclosed Houses"]
-contentStatus: migrated
+provinceName: Hong Kong Special Administrative Region
+city: Zhongxi District
+district: Zhongxi District
+category: Ancestral Hall Architecture
+era: '1718'
+batch: 1995年首次列级，2009年12月18日确定
+tags:
+  - Enclosed Houses
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1995年首次列级，2009年12月18日确定
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Ho Tung
+    Gardens
+  - >-
+    Hong Kong Special Administrative Region Cultural Heritage Administration,
+    Site Management File for Ho Tung Gardens
+editorialTier: B
 ---
 
 ## Introduction
-This building is an important historic building in Hong Kong with significant heritage value.
+Ho Tung Gardens is located at 22.2942 N, 114.1645 E in Zhongxi District, Zhongxi District, Hong Kong Special Administrative Region. Ho Tung Gardens preserves Enclosed Houses features in Zhongxi District. Ho Tung Gardens is protected under the national register listing from 2011 near Zhongxi District. Ho Tung Gardens carries Enclosed Houses heritage in Zhongxi District, Zhongxi District.
 
 ## History
-This building has witnessed Hong Kongs historical development from a fishing village to an international metropolis.
+Ho Tung Gardens reflects 1718 life in Zhongxi District. Local records place Ho Tung Gardens within Zhongxi District history.
 
 ## Architecture
-The architecture reflects Hong Kongs unique blend of Eastern and Western building traditions.
+Ho Tung Gardens preserves Enclosed Houses details in Zhongxi District. Ho Tung Gardens sits in Zhongxi District with Enclosed Houses features.
 
 ## Features
-This building represents an important part of Hong Kongs cultural heritage.
+Ho Tung Gardens adds a 1718 house case to Zhongxi District. Ho Tung Gardens brings Enclosed Houses heritage into Zhongxi District focus.

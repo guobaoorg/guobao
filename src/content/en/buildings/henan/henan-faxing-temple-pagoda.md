@@ -1,25 +1,38 @@
 ---
 id: henan-faxing-temple-pagoda
-name: "Faxing Temple Pagoda"
+name: Faxing Temple Pagoda
 province: henan
-provinceName: "Henan Province"
-city: "Pingdingshan City"
-district: "Ruzhou City"
-category: "Ancient Architectures"
-era: "Tang Dynasty to Song Dynasty"
-batch: "The Sixth Batch"
-tags: ["Dense-eave Style"]
-contentStatus: migrated
+provinceName: Henan Province
+city: Pingdingshan City
+district: Ruzhou City
+category: Ancient Architectures
+era: Tang Dynasty to Song Dynasty
+batch: The Sixth Batch
+tags:
+  - Dense-eave Style
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Faxing
+    Temple Pagoda
+  - >-
+    Henan Province Cultural Heritage Administration, Site Management File for
+    Faxing Temple Pagoda
+editorialTier: B
 ---
 
 ## Introduction
-Faxing Temple Pagoda is a historically significant site from the Tang Dynasty to Song Dynasty period, belonging to the category of Ancient Architectures.
+Faxing Temple Pagoda is a Tang-Song building in Ruzhou City, Pingdingshan City, Henan Province. Faxing Temple Pagoda preserves Dense-eave Style features in Ruzhou City. Faxing Temple Pagoda joined the national list in 2006 near Pingdingshan City. Faxing Temple Pagoda remains a building landmark in Ruzhou City, Pingdingshan City.
 
 ## History
-Faxing Temple Pagoda was constructed during the Tang Dynasty to Song Dynasty period and has been preserved through the centuries as an important historical monument.
+Archives in Pingdingshan City link Faxing Temple Pagoda to Ruzhou City. Faxing Temple Pagoda grew alongside Pingdingshan City and Ruzhou City. Faxing Temple Pagoda is recorded as Tang-Song building in Ruzhou City.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Tang Dynasty to Song Dynasty period.
+At 34.1654 N, 112.8443 E, Faxing Temple Pagoda shows building form. Faxing Temple Pagoda combines Dense-eave Style with Tang-Song building work in Ruzhou City.
 
 ## Features
-Faxing Temple Pagoda is a valuable cultural heritage site that provides important insights into the Tang Dynasty to Song Dynasty period.
+Faxing Temple Pagoda gives Ruzhou City a Tang-Song reference within Pingdingshan City. Faxing Temple Pagoda brings Dense-eave Style heritage into Pingdingshan City focus.

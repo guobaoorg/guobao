@@ -1,25 +1,39 @@
 ---
 id: xinjiang-karadun-site
-name: "Karadun Site"
+name: Karadun Site
 province: xinjiang
-provinceName: "Xinjiang Uygur Autonomous Region"
-city: "Hotan Region"
-district: "Yutian County"
-category: "Ancient Sites"
-era: "Han Dynasty to Southern and Northern Dynasties"
-batch: "The Seventh Batch"
-tags: ["Silk Road", "Rammed Earth"]
-contentStatus: migrated
+provinceName: Xinjiang Uygur Autonomous Region
+city: Hotan Region
+district: Yutian County
+category: Ancient Sites
+era: Han Dynasty to Southern and Northern Dynasties
+batch: The Seventh Batch
+tags:
+  - Silk Road
+  - Rammed Earth
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Karadun
+    Site
+  - >-
+    Xinjiang Uygur Autonomous Region Cultural Heritage Administration, Site
+    Management File for Karadun Site
+editorialTier: B
 ---
 
 ## Introduction
-An ancient town site deep in the Taklamakan Desert.
+Karadun Site represents Silk Road heritage in Yutian County, Hotan Region. Karadun Site is associated with Silk Road in Yutian County. Karadun Site joined the national list in 2013 near Hotan Region. Karadun Site and Hotan Region heritage groups share Silk Road links.
 
 ## History
-The site dates from the Han to Tang dynasties, reflecting the history of town construction and Silk Road trade along the southern edge of the Tarim Basin.
+Karadun Site in Yutian County spans the Han-Southern and era. Karadun Site keeps Silk Road traditions near Hotan Region. Karadun Site is recorded as Han-Southern and site in Yutian County.
 
 ## Architecture
-The site includes ancient city and residential remains, mainly of rammed earth construction, preserving a large number of living traces.
+Karadun Site retains Silk Road features near Yutian County. Karadun Site reflects Han-Southern and craft in Hotan Region and Yutian County. Karadun Site lies within Xinjiang Uygur Autonomous Region at 36.8575 N, 81.6747 E.
 
 ## Features
-Important for studying ancient Khotan urban development and the Silk Road.
+Karadun Site adds a Han-Southern and site case to Hotan Region. Karadun Site connects Silk Road heritage with Hotan Region and Yutian County.

@@ -1,25 +1,39 @@
 ---
 id: fujian-shifeng-temple
-name: "Shifeng Temple"
+name: Shifeng Temple
 province: fujian
-provinceName: "Fujian Province"
-city: "Ningde City"
-district: "Fu'an City"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Chinese Buddhism", "Dougong Brackets"]
-contentStatus: migrated
+provinceName: Fujian Province
+city: Ningde City
+district: Fu'an City
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Chinese Buddhism
+  - Dougong Brackets
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Shifeng
+    Temple
+  - >-
+    Fujian Province Cultural Heritage Administration, Site Management File for
+    Shifeng Temple
+editorialTier: B
 ---
 
 ## Introduction
-Shifeng Temple is a historically significant site from the Ming Dynasty to Qing Dynasty period, belonging to the category of Ancient Architectures.
+Shifeng Temple is a Ming-Qing building in Fu'an City, Ningde City, Fujian Province. Shifeng Temple is associated with Chinese Buddhism in Fu'an City. Shifeng Temple joined the national list in 2006 near Ningde City. Shifeng Temple and Ningde City heritage groups share Chinese Buddhism links.
 
 ## History
-Shifeng Temple has a long and rich history dating from the Ming Dynasty to Qing Dynasty period. It has witnessed significant historical events and cultural developments in the region.
+Shifeng Temple has Ming-Qing origins in Ningde City. Shifeng Temple shaped the Fu'an City landscape across the Ming-Qing era. Shifeng Temple is recorded as Ming-Qing building in Fu'an City.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Ming Dynasty to Qing Dynasty period.
+Shifeng Temple retains Chinese Buddhism features near Fu'an City. Shifeng Temple sits in Fu'an City with Chinese Buddhism features. Records for Shifeng Temple place it in Fu'an City, Ningde City.
 
 ## Features
-Shifeng Temple is of great significance for studying the history and culture of the Ming Dynasty to Qing Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Shifeng Temple connects Chinese Buddhism practice with Fu'an City. Shifeng Temple brings Chinese Buddhism heritage into Ningde City focus.

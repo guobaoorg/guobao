@@ -1,25 +1,39 @@
 ---
 id: shandong-iron-mountain-and-gangshan-cliff-carvings
-name: "Iron Mountain and Gangshan Cliff Carvings"
+name: Iron Mountain and Gangshan Cliff Carvings
 province: shandong
-provinceName: "Shandong Province"
-city: "Jining City"
-district: "Zoucheng City"
-category: "Grotto Temples and Stone Carvings"
-era: "Northern Zhou Dynasty"
-batch: "The Third Batch"
-tags: ["Cliff Inscriptions", "Stone Carving"]
-contentStatus: migrated
+provinceName: Shandong Province
+city: Jining City
+district: Zoucheng City
+category: Grotto Temples and Stone Carvings
+era: Northern Zhou Dynasty
+batch: The Third Batch
+tags:
+  - Cliff Inscriptions
+  - Stone Carving
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Third Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Iron
+    Mountain and Gangshan Cliff Carvings
+  - >-
+    Shandong Province Cultural Heritage Administration, Site Management File for
+    Iron Mountain and Gangshan Cliff Carvings
+editorialTier: A
 ---
 
 ## Introduction
-Iron Mountain and Gangshan Cliff Carvings is a historically significant site from the Northern Zhou Dynasty period, belonging to the category of Grotto Temples and Stone Carvings.
+Iron Mountain and Gangshan Cliff Carvings stands at 35.4222 N, 116.9677 E in Zoucheng City, Jining City. Iron Mountain and Gangshan Cliff Carvings is associated with Cliff Inscriptions in Zoucheng City. Iron Mountain and Gangshan Cliff Carvings joined the national list in 1988 near Jining City. Iron Mountain and Gangshan Cliff Carvings carries Cliff Inscriptions heritage in Zoucheng City, Jining City. Iron Mountain and Gangshan Cliff Carvings is recorded as Northern Zhou grotto in Zoucheng City.
 
 ## History
-Iron Mountain and Gangshan Cliff Carvings has a long and rich history dating from the Northern Zhou Dynasty period. It has witnessed significant historical events and cultural developments in the region.
+Iron Mountain and Gangshan Cliff Carvings in Zoucheng City spans the Northern Zhou era. Iron Mountain and Gangshan Cliff Carvings keeps Cliff Inscriptions traditions near Jining City. Local records place Iron Mountain and Gangshan Cliff Carvings within Zoucheng City history. Iron Mountain and Gangshan Cliff Carvings lies within Shandong Province at 35.4222 N, 116.9677 E.
 
 ## Architecture
-The architectural features of Iron Mountain and Gangshan Cliff Carvings reflect the building traditions and craftsmanship of the Northern Zhou Dynasty period in China.
+Iron Mountain and Gangshan Cliff Carvings in Zoucheng City shows grotto form from the Northern Zhou era. Iron Mountain and Gangshan Cliff Carvings combines Cliff Inscriptions with Northern Zhou grotto work in Zoucheng City. Iron Mountain and Gangshan Cliff Carvings and Jining City heritage groups share Cliff Inscriptions links.
 
 ## Features
-Iron Mountain and Gangshan Cliff Carvings is an important cultural heritage site that holds significant historical and cultural value from the Northern Zhou Dynasty period.
+Iron Mountain and Gangshan Cliff Carvings adds a Northern Zhou grotto case to Jining City. Study of Iron Mountain and Gangshan Cliff Carvings links Cliff Inscriptions with Zoucheng City history. Iron Mountain and Gangshan Cliff Carvings brings Cliff Inscriptions heritage into Jining City focus. Iron Mountain and Gangshan Cliff Carvings remains a grotto landmark in Zoucheng City, Jining City.

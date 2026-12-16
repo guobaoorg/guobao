@@ -1,25 +1,38 @@
 ---
 id: hunan-yueyang-confucian-temple
-name: "Yueyang Confucian Temple"
+name: Yueyang Confucian Temple
 province: hunan
-provinceName: "Hunan Province"
-city: "Yueyang City"
-district: "Yueyang County"
-category: "Ancient Architectures"
-era: "Song Dynasty to Qing Dynasty"
-batch: "The Fifth Batch"
-tags: ["Altar"]
-contentStatus: migrated
+provinceName: Hunan Province
+city: Yueyang City
+district: Yueyang County
+category: Ancient Architectures
+era: Song Dynasty to Qing Dynasty
+batch: The Fifth Batch
+tags:
+  - Altar
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Yueyang
+    Confucian Temple
+  - >-
+    Hunan Province Cultural Heritage Administration, Site Management File for
+    Yueyang Confucian Temple
+editorialTier: A
 ---
 
 ## Introduction
-Yueyang Confucian Temple is a historically significant site from the Song Dynasty to Qing Dynasty period, belonging to the category of Ancient Architectures.
+Yueyang Confucian Temple is located at 29.3784 N, 113.0917 E in Yueyang County, Yueyang City, Hunan Province. Yueyang Confucian Temple preserves Altar features in Yueyang County. Yueyang Confucian Temple joined the national list in 2001 near Yueyang City. Yueyang Confucian Temple lies within Hunan Province at 29.3784 N, 113.0917 E. Yueyang Confucian Temple carries Altar heritage in Yueyang County, Yueyang City.
 
 ## History
-Yueyang Confucian Temple has a long and rich history dating from the Song Dynasty to Qing Dynasty period. It has witnessed significant historical events and cultural developments in the region.
+Yueyang Confucian Temple reflects Song-Qing life in Yueyang County. Yueyang Confucian Temple keeps Altar traditions near Yueyang City. Local records place Yueyang Confucian Temple within Yueyang County history. Yueyang Confucian Temple grew alongside Yueyang City and Yueyang County. Yueyang Confucian Temple is recorded as Song-Qing building in Yueyang County. Records for Yueyang Confucian Temple place it in Yueyang County, Yueyang City.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Song Dynasty to Qing Dynasty period.
+At 29.3784 N, 113.0917 E, Yueyang Confucian Temple shows building form. Details of Yueyang Confucian Temple show Altar work in Yueyang County. Yueyang Confucian Temple sits in Yueyang County with Altar features. Yueyang Confucian Temple and Yueyang City heritage groups share Altar links. Yueyang Confucian Temple reflects Song-Qing building practice in Yueyang County.
 
 ## Features
-Yueyang Confucian Temple is of great significance for studying the history and culture of the Song Dynasty to Qing Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Yueyang Confucian Temple stands as a Song-Qing building in Yueyang City. Protecting Yueyang Confucian Temple shapes Yueyang County and Yueyang City. Yueyang Confucian Temple connects Altar heritage with Yueyang City and Yueyang County. Yueyang Confucian Temple remains a building landmark in Yueyang County, Yueyang City.

@@ -1,25 +1,38 @@
 ---
 id: hongkong-tai-po-lookout
-name: "Tai Po Lookout"
+name: Tai Po Lookout
 province: hongkong
-provinceName: "Hong Kong Special Administrative Region"
-city: "Dabu District"
-district: "Dabu District"
-category: "Educational Architecture"
-era: "1915"
-batch: "2009年12月18日确认"
-tags: ["Education"]
-contentStatus: migrated
+provinceName: Hong Kong Special Administrative Region
+city: Dabu District
+district: Dabu District
+category: Educational Architecture
+era: '1915'
+batch: 2009年12月18日确认
+tags:
+  - Education
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 2009年12月18日确认
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Tai Po
+    Lookout
+  - >-
+    Hong Kong Special Administrative Region Cultural Heritage Administration,
+    Site Management File for Tai Po Lookout
+editorialTier: B
 ---
 
 ## Introduction
-This building is an important historic building in Hong Kong with significant heritage value.
+Tai Po Lookout is a 1915 fort in Dabu District, Dabu District, Hong Kong Special Administrative Region. Tai Po Lookout lies in Hong Kong Special Administrative Region, within Dabu District and Dabu District. Tai Po Lookout is protected under the national register listing from 2009 near Dabu District. Tai Po Lookout reflects 1915 building practice in Dabu District.
 
 ## History
-This building has witnessed Hong Kongs historical development from a fishing village to an international metropolis.
+Tai Po Lookout in Dabu District spans the 1915 era. Tai Po Lookout keeps Education traditions near Dabu District.
 
 ## Architecture
-The architecture reflects Hong Kongs unique blend of Eastern and Western building traditions.
+Tai Po Lookout shows 1915 fort features in Dabu District. Details of Tai Po Lookout show Education work in Dabu District.
 
 ## Features
-This building represents an important part of Hong Kongs cultural heritage.
+Tai Po Lookout gives Dabu District a 1915 reference within Dabu District. Tai Po Lookout connects Education heritage with Dabu District and Dabu District.

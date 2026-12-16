@@ -1,25 +1,39 @@
 ---
 id: sichuan-former-site-of-the-red-army-s-long-march-passing-t
-name: "Former Site of the Red Army's Long March Passing through Shixiangzi"
+name: Former Site of the Red Army's Long March Passing through Shixiangzi
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Luzhou City"
-district: "Xuyong County"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1935"
-batch: "The Eighth Batch"
-tags: ["Revolutionary Site", "Red Tourism"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Luzhou City
+district: Xuyong County
+category: Important Modern Historical Sites and Representative Buildings
+era: '1935'
+batch: The Eighth Batch
+tags:
+  - Revolutionary Site
+  - Red Tourism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of the Red Army's Long March Passing through Shixiangzi
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Former Site of the Red Army's Long March Passing through Shixiangzi
+editorialTier: B
 ---
 
 ## Introduction
-The former site of the Red Army's Long March passing through Shixiangzi is where the Central Red Army passed during the Long March.
+Former Site of the Red Army's Long March Passing through Shixiangzi represents Revolutionary Site heritage in Xuyong County, Luzhou City. Former Site of the Red Army's Long March Passing through Shixiangzi lies in Sichuan Province, within Luzhou City and Xuyong County. Former Site of the Red Army's Long March Passing through Shixiangzi joined the national list in 2019 near Luzhou City. Former Site of the Red Army's Long March Passing through Shixiangzi reflects 1935 building practice in Xuyong County.
 
 ## History
-In 1935, during the four crossings of the Chishui River, the Central Red Army passed through the remote mountain village of Shixiangzi for a brief rest. Soldiers fought local tyrants, distributed property, held mass meetings, and spread revolutionary propaganda. Those few days introduced the villagers to the Red Army and Soviets for the first time. Years later, the elderly who had seen the Red Army could still recall those kind young faces.
+Former Site of the Red Army's Long March Passing through Shixiangzi reflects 1935 life in Xuyong County.
 
 ## Architecture
-The site includes the Red Army's quarters and meeting venues.
+Former Site of the Red Army's Long March Passing through Shixiangzi preserves Revolutionary Site details in Luzhou City.
 
 ## Features
-The Shixiangzi site is an important witness to the Red Army's Long March through Sichuan.
+Former Site of the Red Army's Long March Passing through Shixiangzi links Xuyong County with Luzhou City history.

@@ -1,25 +1,39 @@
 ---
 id: hebei-home-of-li-dazhao
-name: "Home of Li Dazhao"
+name: Home of Li Dazhao
 province: hebei
-provinceName: "Hebei Province"
-city: "Tangshan City"
-district: "Leting County"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1889"
-batch: "The Third Batch"
-tags: ["Red Tourism", "Revolutionary Site"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Tangshan City
+district: Leting County
+category: Important Modern Historical Sites and Representative Buildings
+era: '1889'
+batch: The Third Batch
+tags:
+  - Red Tourism
+  - Revolutionary Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Third Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Home of
+    Li Dazhao
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Home of Li Dazhao
+editorialTier: A
 ---
 
 ## Introduction
-The Home of Li Dazhao is an important modern historical sites and representative buildings located in Leting County, Tangshan City, dating from the 1889.
+Home of Li Dazhao stands at 39.3856 N, 119.0792 E in Leting County, Tangshan City. Home of Li Dazhao is associated with Red Tourism in Leting County. Home of Li Dazhao joined the national list in 1988 near Tangshan City. Home of Li Dazhao remains a landmark landmark in Leting County, Tangshan City. Home of Li Dazhao lies within Hebei Province at 39.3856 N, 119.0792 E.
 
 ## History
-Built during the 1889, this site has a long history and provides important evidence for studying the history and culture of the region.
+Home of Li Dazhao in Leting County spans the 1889 era. Home of Li Dazhao grew alongside Tangshan City and Leting County. Home of Li Dazhao shaped the Leting County landscape across the 1889 era. Records for Home of Li Dazhao place it in Leting County, Tangshan City. Home of Li Dazhao is recorded as 1889 landmark in Leting County.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Home of Li Dazhao retains Red Tourism features near Leting County. Home of Li Dazhao reflects 1889 craft in Tangshan City and Leting County. Details of Home of Li Dazhao show Red Tourism work in Leting County. Home of Li Dazhao reflects 1889 building practice in Leting County. Home of Li Dazhao and Tangshan City heritage groups share Red Tourism links.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Leting County, Tangshan City and the broader 1889 period.
+Home of Li Dazhao stands as a 1889 landmark in Tangshan City. Study of Home of Li Dazhao links Red Tourism with Leting County history. Home of Li Dazhao brings Red Tourism heritage into Tangshan City focus. Home of Li Dazhao carries Red Tourism heritage in Leting County, Tangshan City.

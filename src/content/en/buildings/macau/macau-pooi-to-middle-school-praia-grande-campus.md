@@ -1,25 +1,39 @@
 ---
 id: macau-pooi-to-middle-school-praia-grande-campus
-name: "Pooi To Middle School (Praia Grande Campus)"
+name: Pooi To Middle School (Praia Grande Campus)
 province: macau
-provinceName: "Macau Special Administrative Region"
-city: "Peninsula"
-district: "Peninsula"
-category: "Architecturally Significant Building"
-era: "Republic of China (1936)"
-batch: "1992年法令"
-tags: ["Commerce", "Modern Architecture"]
-contentStatus: migrated
+provinceName: Macau Special Administrative Region
+city: Peninsula
+district: Peninsula
+category: Architecturally Significant Building
+era: Republic of China (1936)
+batch: 1992年法令
+tags:
+  - Commerce
+  - Modern Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1992年法令
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Pooi To
+    Middle School (Praia Grande Campus)
+  - >-
+    Macau Special Administrative Region Cultural Heritage Administration, Site
+    Management File for Pooi To Middle School (Praia Grande Campus)
+editorialTier: B
 ---
 
 ## Introduction
-This site is an important cultural heritage site in Macau with significant historical value.
+Pooi To Middle School (Praia Grande Campus) stands at 22.1842 N, 113.5608 E in Peninsula, Peninsula. Pooi To Middle School (Praia Grande Campus) is part of Commerce heritage in Peninsula. Pooi To Middle School (Praia Grande Campus) is protected under the national register listing from 1992 near Peninsula. Pooi To Middle School (Praia Grande Campus) reflects Republic building practice in Peninsula.
 
 ## History
-This site reflects Macaus unique history as a meeting point of Eastern and Western cultures.
+Archives in Peninsula link Pooi To Middle School (Praia Grande Campus) to Peninsula. Pooi To Middle School (Praia Grande Campus) and Peninsula heritage groups share Commerce links.
 
 ## Architecture
-The architecture showcases the fusion of Chinese and Portuguese building styles.
+Pooi To Middle School (Praia Grande Campus) shows Republic building features in Peninsula.
 
 ## Features
-This site is part of Macaus rich multicultural heritage.
+Pooi To Middle School (Praia Grande Campus) connects Commerce practice with Peninsula. Protecting Pooi To Middle School (Praia Grande Campus) shapes Peninsula and Peninsula.

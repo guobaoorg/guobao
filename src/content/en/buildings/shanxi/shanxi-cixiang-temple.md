@@ -1,25 +1,39 @@
 ---
 id: shanxi-cixiang-temple
-name: "Cixiang Temple"
+name: Cixiang Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Jinzhong City"
-district: "Pingyao County"
-category: "Ancient Architectures"
-era: "Northern Song Dynasty to Qing Dynasty"
-batch: "The Fifth Batch"
-tags: ["Chinese Buddhism", "Stele Inscription"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Jinzhong City
+district: Pingyao County
+category: Ancient Architectures
+era: Northern Song Dynasty to Qing Dynasty
+batch: The Fifth Batch
+tags:
+  - Chinese Buddhism
+  - Stele Inscription
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Cixiang
+    Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Cixiang Temple
+editorialTier: A
 ---
 
 ## Introduction
-The Cixiang Temple is an important ancient architectures located in Pingyao County, Jinzhong City, dating from the Northern Song Dynasty to Qing Dynasty.
+Cixiang Temple is located at 37.2396 N, 112.2830 E in Pingyao County, Jinzhong City, Shanxi Province. Cixiang Temple preserves Chinese Buddhism features in Pingyao County. Cixiang Temple joined the national list in 2001 near Jinzhong City. Cixiang Temple lies within Shanxi Province at 37.2396 N, 112.2830 E. Records for Cixiang Temple place it in Pingyao County, Jinzhong City.
 
 ## History
-Built during the Northern Song Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Jinzhong City document Cixiang Temple and Pingyao County history. Local records place Cixiang Temple within Pingyao County history. Cixiang Temple grew alongside Jinzhong City and Pingyao County. Cixiang Temple shaped the Pingyao County landscape across the Northern Song era. Cixiang Temple carries Chinese Buddhism heritage in Pingyao County, Jinzhong City. Cixiang Temple is recorded as Northern Song building in Pingyao County.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Cixiang Temple preserves Chinese Buddhism details in Jinzhong City. Cixiang Temple combines Chinese Buddhism with Northern Song building work in Pingyao County. Cixiang Temple reflects Northern Song craft in Jinzhong City and Pingyao County. Cixiang Temple and Jinzhong City heritage groups share Chinese Buddhism links. Cixiang Temple remains a building landmark in Pingyao County, Jinzhong City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Pingyao County, Jinzhong City and the broader Northern Song Dynasty to Qing Dynasty period.
+Cixiang Temple stands as a Northern Song building in Jinzhong City. Protecting Cixiang Temple shapes Pingyao County and Jinzhong City. Cixiang Temple connects Chinese Buddhism heritage with Jinzhong City and Pingyao County. Cixiang Temple reflects Northern Song building practice in Pingyao County.

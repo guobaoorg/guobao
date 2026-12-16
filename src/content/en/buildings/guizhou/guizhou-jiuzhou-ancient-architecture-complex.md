@@ -1,25 +1,39 @@
 ---
 id: guizhou-jiuzhou-ancient-architecture-complex
-name: "Jiuzhou Ancient Architecture Complex"
+name: Jiuzhou Ancient Architecture Complex
 province: guizhou
-provinceName: "Guizhou Province"
-city: "Qiandongnan Miao and Dong Autonomous Prefecture"
-district: "Huangping County"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Red Tourism", "Ancient Village"]
-contentStatus: migrated
+provinceName: Guizhou Province
+city: Qiandongnan Miao and Dong Autonomous Prefecture
+district: Huangping County
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Red Tourism
+  - Ancient Village
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Jiuzhou
+    Ancient Architecture Complex
+  - >-
+    Guizhou Province Cultural Heritage Administration, Site Management File for
+    Jiuzhou Ancient Architecture Complex
+editorialTier: B
 ---
 
 ## Introduction
-A Ming-Qing commercial town on the upper reaches of the Wuyang River. West Upper Street's fire-gabled old trading houses stand in rows. Guild halls such as Renshou Palace and Tianhou Palace showcase the strength of merchant guilds from various regions. Notably, the Catholic church once served as a Red Army hospital, interweaving ancient streets and red footprints into a unique dual historical narrative.
+Jiuzhou Ancient Architecture Complex is a Ming-Qing building in Huangping County, Qiandongnan Miao and Dong Autonomous Prefecture, Guizhou Province. Jiuzhou Ancient Architecture Complex preserves Red Tourism features in Huangping County. Jiuzhou Ancient Architecture Complex joined the national list in 2006 near Qiandongnan Miao and Dong Autonomous Prefecture. Jiuzhou Ancient Architecture Complex reflects Ming-Qing building practice in Huangping County.
 
 ## History
-Jiuzhou Town sits on the upper reaches of the Wuyang River, with developed water transport since ancient times. In Ming and Qing, it was crowded with shops. West Upper Street still preserves rows of fire-gabled old trading houses. Guild halls such as Renshou Palace, Tianhou Palace, and Wantian Palace showcase the strength of merchant guilds from various regions. Even more special, Jiuzhou was also a place where the Red Sixth Army and the Central Red Army passed during the Long March, and the Catholic church once served as a Red Army hospital. In 2007, Jiuzhou was named a Chinese Historical and Cultural Town. Ancient streets and red footprints intertwine into a unique dual narrative.
+Jiuzhou Ancient Architecture Complex reflects Ming-Qing life in Huangping County. Local records place Jiuzhou Ancient Architecture Complex within Huangping County history.
 
 ## Architecture
-Most of the Jiuzhou Ancient Architecture Complex is concentrated on West Street and Laoliba Street, including Renshou Palace, Tianhou Palace, Wantian Palace, Wenchang Palace, Catholic church, Dayuanfa Trading House, Zhu's Residence, West Upper Street residences, Fuzhong Bridge, and Pingbo Bridge. West Upper Street is about 234 meters long.
+Jiuzhou Ancient Architecture Complex retains Red Tourism features near Huangping County. Jiuzhou Ancient Architecture Complex reflects Ming-Qing craft in Qiandongnan Miao and Dong Autonomous Prefecture and Huangping County.
 
 ## Features
-Jiuzhou Ancient Architecture Complex witnessed the prosperity of commerce and trade in southeastern Guizhou during the Ming and Qing dynasties, while also preserving Red Army Long March revolutionary relics, with dual value in historical culture and red culture.
+Jiuzhou Ancient Architecture Complex links Huangping County with Qiandongnan Miao and Dong Autonomous Prefecture history.

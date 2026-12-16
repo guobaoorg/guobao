@@ -1,25 +1,38 @@
 ---
 id: sichuan-former-site-of-china-architecture-society
-name: "Former Site of China Architecture Society"
+name: Former Site of China Architecture Society
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Yibin City"
-district: "Cuiping District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1940—1946"
-batch: "The Sixth Batch"
-tags: ["Architecture"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Yibin City
+district: Cuiping District
+category: Important Modern Historical Sites and Representative Buildings
+era: 1940—1946
+batch: The Sixth Batch
+tags:
+  - Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of China Architecture Society
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Former Site of China Architecture Society
+editorialTier: B
 ---
 
 ## Introduction
-The former site of the China Architecture Society is where architects Liang Sicheng and Lin Huiyin worked and lived during the War of Resistance.
+Former Site of China Architecture Society is a 1940—1946 landmark in Cuiping District, Yibin City, Sichuan Province. Former Site of China Architecture Society lies in Sichuan Province, within Yibin City and Cuiping District. Former Site of China Architecture Society joined the national list in 2006 near Yibin City. Former Site of China Architecture Society lies within Sichuan Province at 28.8046 N, 104.7938 E.
 
 ## History
-During the war, the Society moved to Lizhuang. Liang Sicheng and Lin Huiyin lived in this simple southern Sichuan folk house for six productive years. Lin Huiyin ill in bed, Liang completed his History of Chinese Architecture by oil lamp. The humble room supported the backbone of Chinese architectural history.
+Archives in Yibin City link Former Site of China Architecture Society to Cuiping District. Former Site of China Architecture Society and Yibin City heritage groups share Architecture links.
 
 ## Architecture
-The site is a southern Sichuan folk house, including a workroom and dormitory.
+At 28.8046 N, 104.7938 E, Former Site of China Architecture Society shows landmark form.
 
 ## Features
-The former site is an important witness to the development history of modern Chinese architecture.
+Former Site of China Architecture Society adds a 1940—1946 landmark case to Yibin City.

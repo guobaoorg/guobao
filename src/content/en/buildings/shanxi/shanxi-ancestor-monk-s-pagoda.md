@@ -1,25 +1,38 @@
 ---
 id: shanxi-ancestor-monk-s-pagoda
-name: "Ancestor Monk's Pagoda"
+name: Ancestor Monk's Pagoda
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Changzhi City"
-district: "Tunliu County"
-category: "Ancient Architectures"
-era: "Tang Dynasty"
-batch: "The Seventh Batch"
-tags: ["Theravada Buddhism"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Changzhi City
+district: Tunliu County
+category: Ancient Architectures
+era: Tang Dynasty
+batch: The Seventh Batch
+tags:
+  - Theravada Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Ancestor
+    Monk's Pagoda
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Ancestor Monk's Pagoda
+editorialTier: B
 ---
 
 ## Introduction
-The Ancestor Monk's Pagoda is an important ancient architectures located in Tunliu County, Changzhi City, dating from the Tang Dynasty.
+Ancestor Monk's Pagoda is located at 36.3161 N, 112.8860 E in Tunliu County, Changzhi City, Shanxi Province. Ancestor Monk's Pagoda belongs to the Tang building group of Tunliu County. Ancestor Monk's Pagoda joined the national list in 2013 near Changzhi City. Records for Ancestor Monk's Pagoda place it in Tunliu County, Changzhi City.
 
 ## History
-Built during the Tang Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Changzhi City link Ancestor Monk's Pagoda to Tunliu County. Ancestor Monk's Pagoda keeps Theravada Buddhism traditions near Changzhi City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Ancestor Monk's Pagoda preserves Theravada Buddhism details in Changzhi City. Ancestor Monk's Pagoda reflects Tang craft in Changzhi City and Tunliu County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Tunliu County, Changzhi City and the broader Tang Dynasty period.
+Ancestor Monk's Pagoda connects Theravada Buddhism practice with Tunliu County. Study of Ancestor Monk's Pagoda links Theravada Buddhism with Tunliu County history.

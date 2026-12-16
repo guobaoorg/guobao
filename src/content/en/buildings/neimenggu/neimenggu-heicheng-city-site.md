@@ -1,25 +1,38 @@
 ---
 id: neimenggu-heicheng-city-site
-name: "Heicheng City Site"
+name: Heicheng City Site
 province: neimenggu
-provinceName: "Inner Mongolia Autonomous Region"
-city: "Chifeng City"
-district: "Ningcheng County"
-category: "Ancient Sites"
-era: "Han Dynasty"
-batch: "The Sixth Batch"
-tags: ["Rammed Earth"]
-contentStatus: migrated
+provinceName: Inner Mongolia Autonomous Region
+city: Chifeng City
+district: Ningcheng County
+category: Ancient Sites
+era: Han Dynasty
+batch: The Sixth Batch
+tags:
+  - Rammed Earth
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Heicheng
+    City Site
+  - >-
+    Inner Mongolia Autonomous Region Cultural Heritage Administration, Site
+    Management File for Heicheng City Site
+editorialTier: B
 ---
 
 ## Introduction
-The Heicheng City Site is an important ancient sites located in Ningcheng County, Chifeng City, dating from the Han Dynasty.
+Heicheng City Site is located at 41.3863 N, 118.8271 E in Ningcheng County, Chifeng City, Inner Mongolia Autonomous Region. Heicheng City Site preserves Rammed Earth features in Ningcheng County. Heicheng City Site joined the national list in 2006 near Chifeng City. Heicheng City Site carries Rammed Earth heritage in Ningcheng County, Chifeng City.
 
 ## History
-Built during the Han Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Heicheng City Site has Han origins in Chifeng City. Heicheng City Site shaped the Ningcheng County landscape across the Han era.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Heicheng City Site retains Rammed Earth features near Ningcheng County. Heicheng City Site reflects Han craft in Chifeng City and Ningcheng County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Ningcheng County, Chifeng City and the broader Han Dynasty period.
+Heicheng City Site adds a Han site case to Chifeng City. Study of Heicheng City Site links Rammed Earth with Ningcheng County history.

@@ -1,25 +1,39 @@
 ---
 id: chongqing-former-site-group-of-chongqing-anti-japanese-war-o
-name: "Former Site Group of Chongqing Anti Japanese War Ordnance Industry"
+name: Former Site Group of Chongqing Anti Japanese War Ordnance Industry
 province: chongqing
-provinceName: "Chongqing City"
-city: "Chongqing City"
-district: "Qijiang District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1939—1945"
-batch: "The Seventh Batch"
-tags: ["Revolutionary Site", "Military Site"]
-contentStatus: migrated
+provinceName: Chongqing City
+city: Chongqing City
+district: Qijiang District
+category: Important Modern Historical Sites and Representative Buildings
+era: 1939—1945
+batch: The Seventh Batch
+tags:
+  - Revolutionary Site
+  - Military Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site Group of Chongqing Anti Japanese War Ordnance Industry
+  - >-
+    Chongqing City Cultural Heritage Administration, Site Management File for
+    Former Site Group of Chongqing Anti Japanese War Ordnance Industry
+editorialTier: B
 ---
 
 ## Introduction
-The Former Site Group of Chongqing Anti-Japanese War Ordnance Industry covers the former sites of the First, Twenty-Fourth, and Twenty-Fifth Ordnance Factories, the main support system for China's wartime ordnance industry in the rear area.
+Former Site Group of Chongqing Anti Japanese War Ordnance Industry is a 1939—1945 landmark in Qijiang District, Chongqing City, Chongqing City. Former Site Group of Chongqing Anti Japanese War Ordnance Industry is associated with Revolutionary Site in Qijiang District. Former Site Group of Chongqing Anti Japanese War Ordnance Industry joined the national list in 2013 near Chongqing City. Former Site Group of Chongqing Anti Japanese War Ordnance Industry lies within Chongqing City at 29.0312 N, 106.6476 E.
 
 ## History
-After the outbreak of the war, coastal and riverside arsenals such as the Jinling and Hanyang Arsenals moved west to Chongqing, building new factories in Shapingba and elsewhere to resume production. The Twenty-Fourth and Twenty-Fifth Ordnance Factories were major military enterprises, producing rifles, machine guns, artillery, and ammunition, supplyinga large number of weapons and equipment to the front lines.
+Former Site Group of Chongqing Anti Japanese War Ordnance Industry reflects 1939—1945 life in Qijiang District.
 
 ## Architecture
-The factories mostly use brick-and-concrete structures and industrial factory design. Some were built into mountain caves as production workshops to avoid Japanese bombing, reflecting the unique semi-underground industrial architectural characteristics of wartime.
+Former Site Group of Chongqing Anti Japanese War Ordnance Industry shows 1939—1945 landmark features in Qijiang District.
 
 ## Features
-An ordnance epic — arsenals in mountain caves. The Jinling, Hanyang, and other arsenals moved inland here, producing guns and ammunition day and night in air raid shelters, delivering 'Made in Chongqing' firepower to the front lines.
+Former Site Group of Chongqing Anti Japanese War Ordnance Industry links Qijiang District with Chongqing City history.

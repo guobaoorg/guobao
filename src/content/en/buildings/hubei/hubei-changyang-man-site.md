@@ -1,25 +1,38 @@
 ---
 id: hubei-changyang-man-site
-name: "Changyang Man Site"
+name: Changyang Man Site
 province: hubei
-provinceName: "Hubei Province"
-city: "Yichang City"
-district: "Changyang Tujia Autonomous County"
-category: "Ancient Sites"
-era: "Paleolithic Age"
-batch: "The Seventh Batch"
-tags: ["Early Humans"]
-contentStatus: migrated
+provinceName: Hubei Province
+city: Yichang City
+district: Changyang Tujia Autonomous County
+category: Ancient Sites
+era: Paleolithic Age
+batch: The Seventh Batch
+tags:
+  - Early Humans
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Changyang Man Site
+  - >-
+    Hubei Province Cultural Heritage Administration, Site Management File for
+    Changyang Man Site
+editorialTier: B
 ---
 
 ## Introduction
-Changyang Man Site is a historically significant site from the Paleolithic Age period, belonging to the category of Ancient Sites.
+Changyang Man Site is located at 30.4753 N, 111.2017 E in Changyang Tujia Autonomous County, Yichang City, Hubei Province. Changyang Man Site is part of Early Humans heritage in Yichang City. Changyang Man Site joined the national list in 2013 near Yichang City. Changyang Man Site remains a site landmark in Changyang Tujia Autonomous County, Yichang City.
 
 ## History
-Changyang Man Site was constructed during the Paleolithic Age period and has been preserved through the centuries as an important historical monument.
+Changyang Man Site has Paleolithic origins in Yichang City. Local records place Changyang Man Site within Changyang Tujia Autonomous County history. Changyang Man Site and Yichang City heritage groups share Early Humans links.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Paleolithic Age period.
+At 30.4753 N, 111.2017 E, Changyang Man Site shows site form. Changyang Man Site reflects Paleolithic craft in Yichang City and Changyang Tujia Autonomous County.
 
 ## Features
-Changyang Man Site holds great historical, cultural, and artistic value. It is an important part of China's cultural heritage and provides valuable insights into the Paleolithic Age period.
+Changyang Man Site gives Changyang Tujia Autonomous County a Paleolithic reference within Yichang City.

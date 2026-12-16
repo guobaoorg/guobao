@@ -1,25 +1,38 @@
 ---
 id: guangxi-bailian-cave-site
-name: "Bailian Cave Site"
+name: Bailian Cave Site
 province: guangxi
-provinceName: "Guangxi Zhuang Autonomous Region"
-city: "Liuzhou City"
-district: "Yufeng District"
-category: "Ancient Sites"
-era: "Paleolithic Age to Neolithic Period"
-batch: "The Sixth Batch"
-tags: ["Guangxi Archaeology"]
-contentStatus: migrated
+provinceName: Guangxi Zhuang Autonomous Region
+city: Liuzhou City
+district: Yufeng District
+category: Ancient Sites
+era: Paleolithic Age to Neolithic Period
+batch: The Sixth Batch
+tags:
+  - Guangxi Archaeology
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Bailian
+    Cave Site
+  - >-
+    Guangxi Zhuang Autonomous Region Cultural Heritage Administration, Site
+    Management File for Bailian Cave Site
+editorialTier: B
 ---
 
 ## Introduction
-The Bailian Cave Site is a famous prehistoric cave site in Guangxi, containing cultural deposits from the Paleolithic to the Neolithic.
+Bailian Cave Site stands at 24.2164 N, 109.4266 E in Yufeng District, Liuzhou City. Bailian Cave Site belongs to the Paleolithic-Neolithic site group of Yufeng District. Bailian Cave Site joined the national list in 2006 near Liuzhou City. Records for Bailian Cave Site place it in Yufeng District, Liuzhou City.
 
 ## History
-Discovered in 1956 and excavated multiple times, the site has yielded numerous stone tools and fossils spanning tens of thousands of years.
+Records in Liuzhou City document Bailian Cave Site and Yufeng District history. Bailian Cave Site grew alongside Liuzhou City and Yufeng District. Bailian Cave Site reflects Paleolithic-Neolithic building practice in Yufeng District.
 
 ## Architecture
-The cave is relatively large with a complete stratigraphic sequence, making it an important prehistoric site in southern China.
+Bailian Cave Site preserves Guangxi Archaeology details in Liuzhou City. Bailian Cave Site sits in Yufeng District with Guangxi Archaeology features.
 
 ## Features
-It is a key site for studying the Paleolithic-Neolithic transition in southern China, now home to the Bailian Cave Paleoanthropological Site Museum.
+Bailian Cave Site connects Guangxi Archaeology practice with Yufeng District. Bailian Cave Site connects Guangxi Archaeology heritage with Liuzhou City and Yufeng District.

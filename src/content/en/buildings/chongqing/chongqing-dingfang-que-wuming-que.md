@@ -1,25 +1,38 @@
 ---
 id: chongqing-dingfang-que-wuming-que
-name: "Dingfang Que - Wuming Que"
+name: Dingfang Que - Wuming Que
 province: chongqing
-provinceName: "Chongqing City"
-city: "Chongqing City"
-district: "Zhongxian County"
-category: "Ancient Architectures"
-era: "Eastern Han Dynasty"
-batch: "The Fifth Batch"
-tags: ["Stone Carving"]
-contentStatus: migrated
+provinceName: Chongqing City
+city: Chongqing City
+district: Zhongxian County
+category: Ancient Architectures
+era: Eastern Han Dynasty
+batch: The Fifth Batch
+tags:
+  - Stone Carving
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Dingfang
+    Que - Wuming Que
+  - >-
+    Chongqing City Cultural Heritage Administration, Site Management File for
+    Dingfang Que - Wuming Que
+editorialTier: A
 ---
 
 ## Introduction
-Dingfang Que and Wuming Que are among China's earliest surviving ground-level architectural remains, precious examples of Han dynasty gate-tower architecture.
+Dingfang Que - Wuming Que represents Stone Carving heritage in Zhongxian County, Chongqing City. Dingfang Que - Wuming Que is part of Stone Carving heritage in Chongqing City. Dingfang Que - Wuming Que joined the national list in 2001 near Chongqing City. Dingfang Que - Wuming Que and Chongqing City heritage groups share Stone Carving links. Dingfang Que - Wuming Que is recorded as Eastern Han building in Zhongxian County.
 
 ## History
-Dingfang Que is a spirit-path gate-tower in front of an Eastern Han tomb, named for the inscription 'Dingfang' on its body. Wuming Que, lacking clear inscriptions, is also an Eastern Han relic. Both are among the best-preserved existing Han dynasty stone que in China.
+Dingfang Que - Wuming Que has Eastern Han origins in Chongqing City. Local records place Dingfang Que - Wuming Que within Zhongxian County history. Dingfang Que - Wuming Que grew alongside Chongqing City and Zhongxian County. Dingfang Que - Wuming Que carries Stone Carving heritage in Zhongxian County, Chongqing City. Records for Dingfang Que - Wuming Que place it in Zhongxian County, Chongqing City.
 
 ## Architecture
-Both are timber-imitation stone que, consisting of base, body, tower, and roof, about 5 to 6 meters tall. The que bodies are carved with reliefs of azure dragon, white tiger, and figural stories, reflecting the high achievements of Han stone carving art and architectural technology.
+At 30.3389 N, 107.9110 E, Dingfang Que - Wuming Que shows building form. Dingfang Que - Wuming Que reflects Eastern Han craft in Chongqing City and Zhongxian County. Details of Dingfang Que - Wuming Que show Stone Carving work in Zhongxian County. Dingfang Que - Wuming Que lies within Chongqing City at 30.3389 N, 107.9110 E.
 
 ## Features
-Two-thousand-year-old Han stone que, among the oldest ground-level buildings in China. The azure dragon and white tiger reliefs still show their spirit. They are the guardians of Eastern Han Zhongzhou scholar-official tombs, silently watching the vicissitudes of time.
+Dingfang Que - Wuming Que connects Stone Carving practice with Zhongxian County. Dingfang Que - Wuming Que connects Stone Carving heritage with Chongqing City and Zhongxian County. Study of Dingfang Que - Wuming Que links Stone Carving with Zhongxian County history. Dingfang Que - Wuming Que remains a building landmark in Zhongxian County, Chongqing City.

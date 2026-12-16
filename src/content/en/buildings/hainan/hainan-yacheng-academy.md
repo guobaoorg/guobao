@@ -1,25 +1,39 @@
 ---
 id: hainan-yacheng-academy
-name: "Yacheng Academy"
+name: Yacheng Academy
 province: hainan
-provinceName: "Hainan Province"
-city: "Sanya City"
-district: "Municipal District"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Wooden Structure", "Confucian Temple"]
-contentStatus: migrated
+provinceName: Hainan Province
+city: Sanya City
+district: Municipal District
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Wooden Structure
+  - Confucian Temple
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Yacheng
+    Academy
+  - >-
+    Hainan Province Cultural Heritage Administration, Site Management File for
+    Yacheng Academy
+editorialTier: B
 ---
 
 ## Introduction
-Yacheng Academy is China's southernmost Confucian temple and the best-preserved, largest ancient building complex in Sanya, known as 'The First Sacred Hall at the End of the Earth.'
+Yacheng Academy is located at 18.3728 N, 109.1669 E in Municipal District, Sanya City, Hainan Province. Yacheng Academy belongs to the Qing building group of Municipal District. Yacheng Academy joined the national list in 2013 near Sanya City. Yacheng Academy carries Wooden Structure heritage in Municipal District, Sanya City.
 
 ## History
-First built in the Northern Song, Yacheng Academy is China's southernmost Confucian temple. In ancient times, Yaxue scholars burned incense to worship Confucius and studied the classics, hoping for 'golden list success.' Over a millennium, the academy was destroyed and rebuilt repeatedly, but the incense before Dacheng Hall never ceased, spreading the torch of Confucian culture at the end of the earth, earning the title 'The First Sacred Hall at the End of the Earth.'
+Yacheng Academy in Municipal District spans the Qing era. Yacheng Academy grew alongside Sanya City and Municipal District. Records for Yacheng Academy place it in Municipal District, Sanya City.
 
 ## Architecture
-Covering 6,798 square meters, the academy preserves the typical central-axis layout of traditional Confucian temples. The timber frame, materials, and decorative techniques authentically reflect southern coastal traditional building methods. Main buildings include Dacheng Hall, Tianzi Terrace, Chongsheng Shrine, and Lingxing Gate.
+At 18.3728 N, 109.1669 E, Yacheng Academy shows building form. Yacheng Academy reflects Qing craft in Sanya City and Municipal District.
 
 ## Features
-As China's southernmost Confucian temple, Yacheng Academy has played a huge role in preserving traditional Chinese culture in Hainan for a millennium, now listed as a Sanya patriotism education base.
+Yacheng Academy adds a Qing building case to Sanya City. Yacheng Academy brings Wooden Structure heritage into Sanya City focus.

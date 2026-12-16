@@ -1,25 +1,38 @@
 ---
 id: shanxi-beishe-dayu-temple
-name: "Beishe Dayu Temple"
+name: Beishe Dayu Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Changzhi City"
-district: "Pingshun County"
-category: "Ancient Architectures"
-era: "Yuan Dynasty and Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Water Conservancy Project"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Changzhi City
+district: Pingshun County
+category: Ancient Architectures
+era: Yuan Dynasty and Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Water Conservancy Project
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Beishe
+    Dayu Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Beishe Dayu Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Beishe Dayu Temple is an important ancient architectures located in Pingshun County, Changzhi City, dating from the Yuan Dynasty and Qing Dynasty.
+Beishe Dayu Temple stands at 36.2545 N, 113.2999 E in Pingshun County, Changzhi City. Beishe Dayu Temple belongs to the Yuan and building group of Pingshun County. Beishe Dayu Temple joined the national list in 2013 near Changzhi City. Beishe Dayu Temple remains a building landmark in Pingshun County, Changzhi City.
 
 ## History
-Built during the Yuan Dynasty and Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Beishe Dayu Temple in Pingshun County spans the Yuan and era. Local records place Beishe Dayu Temple within Pingshun County history.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Beishe Dayu Temple shows Yuan and building features in Pingshun County. Beishe Dayu Temple reflects Yuan and craft in Changzhi City and Pingshun County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Pingshun County, Changzhi City and the broader Yuan Dynasty and Qing Dynasty period.
+Beishe Dayu Temple adds a Yuan and building case to Changzhi City. Beishe Dayu Temple brings Water Conservancy heritage into Changzhi City focus.

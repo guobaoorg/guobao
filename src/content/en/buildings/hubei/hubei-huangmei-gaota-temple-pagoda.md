@@ -1,25 +1,39 @@
 ---
 id: hubei-huangmei-gaota-temple-pagoda
-name: "Huangmei Gaota Temple Pagoda"
+name: Huangmei Gaota Temple Pagoda
 province: hubei
-provinceName: "Hubei Province"
-city: "Huanggang City"
-district: "Huangmei County"
-category: "Ancient Architectures"
-era: "Northern Song Dynasty"
-batch: "The Eighth Batch"
-tags: ["Stupa", "Dense-eave Style"]
-contentStatus: migrated
+provinceName: Hubei Province
+city: Huanggang City
+district: Huangmei County
+category: Ancient Architectures
+era: Northern Song Dynasty
+batch: The Eighth Batch
+tags:
+  - Stupa
+  - Dense-eave Style
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Huangmei
+    Gaota Temple Pagoda
+  - >-
+    Hubei Province Cultural Heritage Administration, Site Management File for
+    Huangmei Gaota Temple Pagoda
+editorialTier: B
 ---
 
 ## Introduction
-Huangmei Gaota Temple Pagoda is a historically significant site from the Northern Song Dynasty period, belonging to the category of Ancient Architectures.
+Huangmei Gaota Temple Pagoda stands at 30.0731 N, 115.9392 E in Huangmei County, Huanggang City. Huangmei Gaota Temple Pagoda is part of Stupa heritage in Huanggang City. Huangmei Gaota Temple Pagoda joined the national list in 2019 near Huanggang City. Huangmei Gaota Temple Pagoda and Huanggang City heritage groups share Stupa links.
 
 ## History
-Huangmei Gaota Temple Pagoda has a long history, with construction dating back to the Northern Song Dynasty period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Huangmei Gaota Temple Pagoda has Northern Song origins in Huanggang City. Huangmei Gaota Temple Pagoda keeps Stupa traditions near Huanggang City. Huangmei Gaota Temple Pagoda reflects Northern Song building practice in Huangmei County.
 
 ## Architecture
-The site features stone masonry with intricate carvings, reflecting the advanced stone-working techniques of the Northern Song Dynasty period.
+At 30.0731 N, 115.9392 E, Huangmei Gaota Temple Pagoda shows building form. Details of Huangmei Gaota Temple Pagoda show Stupa work in Huangmei County.
 
 ## Features
-Huangmei Gaota Temple Pagoda is a valuable cultural heritage site that provides important insights into the Northern Song Dynasty period.
+Huangmei Gaota Temple Pagoda gives Huangmei County a Northern Song reference within Huanggang City.

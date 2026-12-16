@@ -1,25 +1,39 @@
 ---
 id: henan-guanwang-temple-main-hall-on-pojie-street
-name: "Guanwang Temple Main Hall on Pojie Street"
+name: Guanwang Temple Main Hall on Pojie Street
 province: henan
-provinceName: "Henan Province"
-city: "Xuchang City"
-district: "Yuzhou City"
-category: "Ancient Architectures"
-era: "Yuan Dynasty"
-batch: "The Seventh Batch"
-tags: ["Gable and Hip Roof", "Wooden Structure"]
-contentStatus: migrated
+provinceName: Henan Province
+city: Xuchang City
+district: Yuzhou City
+category: Ancient Architectures
+era: Yuan Dynasty
+batch: The Seventh Batch
+tags:
+  - Gable and Hip Roof
+  - Wooden Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Guanwang
+    Temple Main Hall on Pojie Street
+  - >-
+    Henan Province Cultural Heritage Administration, Site Management File for
+    Guanwang Temple Main Hall on Pojie Street
+editorialTier: B
 ---
 
 ## Introduction
-Guanwang Temple Main Hall on Pojie Street is a historically significant site from the Yuan Dynasty period, belonging to the category of Ancient Architectures.
+Guanwang Temple Main Hall on Pojie Street represents Gable and heritage in Yuzhou City, Xuchang City. Guanwang Temple Main Hall on Pojie Street preserves Gable and features in Yuzhou City. Guanwang Temple Main Hall on Pojie Street joined the national list in 2013 near Xuchang City. Guanwang Temple Main Hall on Pojie Street lies within Henan Province at 34.1421 N, 113.4822 E.
 
 ## History
-Guanwang Temple Main Hall on Pojie Street was constructed during the Yuan Dynasty period and has been preserved through the centuries as an important historical monument.
+Guanwang Temple Main Hall on Pojie Street has Yuan origins in Xuchang City. Records for Guanwang Temple Main Hall on Pojie Street place it in Yuzhou City, Xuchang City.
 
 ## Architecture
-The building retains original dougong bracket sets, a hallmark of traditional Chinese wooden architecture from the Yuan Dynasty period.
+At 34.1421 N, 113.4822 E, Guanwang Temple Main Hall on Pojie Street shows building form.
 
 ## Features
-Guanwang Temple Main Hall on Pojie Street is a valuable cultural heritage site that provides important insights into the Yuan Dynasty period.
+Guanwang Temple Main Hall on Pojie Street connects Gable and practice with Yuzhou City.

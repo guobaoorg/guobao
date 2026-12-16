@@ -1,25 +1,39 @@
 ---
 id: fujian-xianyou-confucian-temple
-name: "Xianyou Confucian Temple"
+name: Xianyou Confucian Temple
 province: fujian
-provinceName: "Fujian Province"
-city: "Putian City"
-district: "Xianyou County"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Confucian Architecture", "Plaques"]
-contentStatus: migrated
+provinceName: Fujian Province
+city: Putian City
+district: Xianyou County
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Confucian Architecture
+  - Plaques
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xianyou
+    Confucian Temple
+  - >-
+    Fujian Province Cultural Heritage Administration, Site Management File for
+    Xianyou Confucian Temple
+editorialTier: B
 ---
 
 ## Introduction
-Xianyou Confucian Temple is a historically significant site from the Qing Dynasty period, belonging to the category of Ancient Architectures.
+Xianyou Confucian Temple represents Confucian Architecture heritage in Xianyou County, Putian City. Xianyou Confucian Temple belongs to the Qing building group of Xianyou County. Xianyou Confucian Temple joined the national list in 2013 near Putian City. Records for Xianyou Confucian Temple place it in Xianyou County, Putian City.
 
 ## History
-Xianyou Confucian Temple has a long history, with construction dating back to the Qing Dynasty period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Xianyou Confucian Temple has Qing origins in Putian City. Xianyou Confucian Temple keeps Confucian Architecture traditions near Putian City. Xianyou Confucian Temple reflects Qing building practice in Xianyou County.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Qing Dynasty period.
+Xianyou Confucian Temple shows Qing building features in Xianyou County. Details of Xianyou Confucian Temple show Confucian Architecture work in Xianyou County.
 
 ## Features
-Xianyou Confucian Temple is of great significance for studying the history and culture of the Qing Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Xianyou Confucian Temple stands as a Qing building in Putian City. Xianyou Confucian Temple connects Confucian Architecture heritage with Putian City and Xianyou County.

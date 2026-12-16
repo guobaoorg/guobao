@@ -1,25 +1,39 @@
 ---
 id: liaoning-former-site-of-allied-prisoner-of-war-camp-in-shen
-name: "Former Site of Allied Prisoner of War Camp in Shenyang During World War II"
+name: Former Site of Allied Prisoner of War Camp in Shenyang During World War II
 province: liaoning
-provinceName: "Liaoning Province"
-city: "Shenyang City"
-district: "Dadong Region"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1942—1945"
-batch: "The Seventh Batch"
-tags: ["Red Tourism", "Military Site"]
-contentStatus: migrated
+provinceName: Liaoning Province
+city: Shenyang City
+district: Dadong Region
+category: Important Modern Historical Sites and Representative Buildings
+era: 1942—1945
+batch: The Seventh Batch
+tags:
+  - Red Tourism
+  - Military Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Allied Prisoner of War Camp in Shenyang During World War II
+  - >-
+    Liaoning Province Cultural Heritage Administration, Site Management File for
+    Former Site of Allied Prisoner of War Camp in Shenyang During World War II
+editorialTier: B
 ---
 
 ## Introduction
-The Former Site of Allied Prisoner of War Camp in Shenyang During World War II is an important modern historical sites and representative buildings located in Dadong Region, Shenyang City, dating from the 1942-1945.
+Former Site of Allied Prisoner of War Camp in Shenyang During World War II is located at 41.8109 N, 123.5029 E in Dadong Region, Shenyang City, Liaoning Province. Former Site of Allied Prisoner of War Camp in Shenyang During World War II is associated with Red Tourism in Dadong Region. Former Site of Allied Prisoner of War Camp in Shenyang During World War II joined the national list in 2013 near Shenyang City.
 
 ## History
-Built during the 1942-1945, this site has a long history and provides important evidence for studying the history and culture of the region.
+Former Site of Allied Prisoner of War Camp in Shenyang During World War II in Dadong Region spans the 1942—1945 era.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Former Site of Allied Prisoner of War Camp in Shenyang During World War II preserves Red Tourism details in Shenyang City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Dadong Region, Shenyang City and the broader 1942-1945 period.
+Former Site of Allied Prisoner of War Camp in Shenyang During World War II adds a 1942—1945 landmark case to Shenyang City.

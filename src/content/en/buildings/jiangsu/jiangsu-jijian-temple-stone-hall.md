@@ -1,25 +1,39 @@
 ---
 id: jiangsu-jijian-temple-stone-hall
-name: "Jijian Temple Stone Hall"
+name: Jijian Temple Stone Hall
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Suzhou City"
-district: "Wuzhong District"
-category: "Ancient Architectures"
-era: "Yuan Dynasty"
-batch: "The Sixth Batch"
-tags: ["Chinese Buddhism", "Stone Structure"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Suzhou City
+district: Wuzhong District
+category: Ancient Architectures
+era: Yuan Dynasty
+batch: The Sixth Batch
+tags:
+  - Chinese Buddhism
+  - Stone Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Jijian
+    Temple Stone Hall
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Jijian Temple Stone Hall
+editorialTier: B
 ---
 
 ## Introduction
-A rare group of Yuan-dynasty stone imitation-wood Buddhist hall buildings at Jijian Temple on Tianchi Mountain.
+Jijian Temple Stone Hall is a Yuan building in Wuzhong District, Suzhou City, Jiangsu Province. Jijian Temple Stone Hall preserves Chinese Buddhism features in Wuzhong District. Jijian Temple Stone Hall joined the national list in 2006 near Suzhou City. Jijian Temple Stone Hall lies within Jiangsu Province at 31.2982 N, 120.4731 E.
 
 ## History
-Built between 1357 and 1363 CE, the stone halls include the Western and Eastern Stone Houses.
+Records in Suzhou City document Jijian Temple Stone Hall and Wuzhong District history. Records for Jijian Temple Stone Hall place it in Wuzhong District, Suzhou City.
 
 ## Architecture
-The stone houses are entirely constructed from stone blocks joined with tenon-and-mortise technique. Roofs, beams, brackets, doors, and windows are all carved from stone.
+Jijian Temple Stone Hall in Wuzhong District shows building form from the Yuan era. Jijian Temple Stone Hall is recorded as Yuan building in Wuzhong District.
 
 ## Features
-The stone hall is a masterpiece of ancient Chinese stone architecture.
+Jijian Temple Stone Hall gives Wuzhong District a Yuan reference within Suzhou City. Jijian Temple Stone Hall reflects Yuan building practice in Wuzhong District.

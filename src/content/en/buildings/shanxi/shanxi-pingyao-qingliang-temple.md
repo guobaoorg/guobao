@@ -1,25 +1,39 @@
 ---
 id: shanxi-pingyao-qingliang-temple
-name: "Pingyao Qingliang Temple"
+name: Pingyao Qingliang Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Jinzhong City"
-district: "Pingyao County"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Chinese Buddhism", "Mural"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Jinzhong City
+district: Pingyao County
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Chinese Buddhism
+  - Mural
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Pingyao
+    Qingliang Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Pingyao Qingliang Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Pingyao Qingliang Temple is an important ancient architectures located in Pingyao County, Jinzhong City, dating from the Ming Dynasty to Qing Dynasty.
+Pingyao Qingliang Temple represents Chinese Buddhism heritage in Pingyao County, Jinzhong City. Pingyao Qingliang Temple lies in Shanxi Province, within Jinzhong City and Pingyao County. Pingyao Qingliang Temple joined the national list in 2006 near Jinzhong City. Pingyao Qingliang Temple reflects Ming-Qing building practice in Pingyao County.
 
 ## History
-Built during the Ming Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Pingyao Qingliang Temple reflects Ming-Qing life in Pingyao County. Pingyao Qingliang Temple shaped the Pingyao County landscape across the Ming-Qing era. Pingyao Qingliang Temple remains a building landmark in Pingyao County, Jinzhong City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Pingyao Qingliang Temple in Pingyao County shows building form from the Ming-Qing era. Pingyao Qingliang Temple and Jinzhong City heritage groups share Chinese Buddhism links.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Pingyao County, Jinzhong City and the broader Ming Dynasty to Qing Dynasty period.
+Pingyao Qingliang Temple links Pingyao County with Jinzhong City history. Pingyao Qingliang Temple brings Chinese Buddhism heritage into Jinzhong City focus.

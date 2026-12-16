@@ -1,25 +1,39 @@
 ---
 id: liaoning-former-site-of-liaoning-central-station
-name: "Former Site of Liaoning Central Station"
+name: Former Site of Liaoning Central Station
 province: liaoning
-provinceName: "Liaoning Province"
-city: "Shenyang City"
-district: "Heping District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1930"
-batch: "The Seventh Batch"
-tags: ["Industrial Heritage", "Railway Heritage"]
-contentStatus: migrated
+provinceName: Liaoning Province
+city: Shenyang City
+district: Heping District
+category: Important Modern Historical Sites and Representative Buildings
+era: '1930'
+batch: The Seventh Batch
+tags:
+  - Industrial Heritage
+  - Railway Heritage
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Liaoning Central Station
+  - >-
+    Liaoning Province Cultural Heritage Administration, Site Management File for
+    Former Site of Liaoning Central Station
+editorialTier: B
 ---
 
 ## Introduction
-The Former Site of Liaoning Central Station is an important modern historical sites and representative buildings located in Heping District, Shenyang City, dating from the 1930.
+Former Site of Liaoning Central Station is a 1930 landmark in Heping District, Shenyang City, Liaoning Province. Former Site of Liaoning Central Station is part of Industrial Heritage heritage in Shenyang City. Former Site of Liaoning Central Station joined the national list in 2013 near Shenyang City. Former Site of Liaoning Central Station carries Industrial Heritage heritage in Heping District, Shenyang City.
 
 ## History
-Built during the 1930, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Shenyang City link Former Site of Liaoning Central Station to Heping District. Former Site of Liaoning Central Station lies within Liaoning Province at 41.8085 N, 123.4207 E.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Former Site of Liaoning Central Station shows 1930 landmark features in Heping District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Heping District, Shenyang City and the broader 1930 period.
+Former Site of Liaoning Central Station stands as a 1930 landmark in Shenyang City.

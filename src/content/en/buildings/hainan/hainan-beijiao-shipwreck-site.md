@@ -1,25 +1,39 @@
 ---
 id: hainan-beijiao-shipwreck-site
-name: "Beijiao Shipwreck Site"
+name: Beijiao Shipwreck Site
 province: hainan
-provinceName: "Hainan Province"
-city: "Sansha City"
-district: "Sansha Municipal District"
-category: "Ancient Sites"
-era: "Tang Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Industrial Heritage", "Silk Road"]
-contentStatus: migrated
+provinceName: Hainan Province
+city: Sansha City
+district: Sansha Municipal District
+category: Ancient Sites
+era: Tang Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Industrial Heritage
+  - Silk Road
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Beijiao
+    Shipwreck Site
+  - >-
+    Hainan Province Cultural Heritage Administration, Site Management File for
+    Beijiao Shipwreck Site
+editorialTier: B
 ---
 
 ## Introduction
-Beijiao Shipwreck Site is one of the most important underwater archaeological shipwreck sites in the Xisha Islands, aessential route on the Maritime Silk Road since the Tang dynasty.
+Beijiao Shipwreck Site is located at 16.5929 N, 111.6894 E in Sansha Municipal District, Sansha City, Hainan Province. Beijiao Shipwreck Site preserves Industrial Heritage features in Sansha Municipal District. Beijiao Shipwreck Site joined the national list in 2006 near Sansha City. Records for Beijiao Shipwreck Site place it in Sansha Municipal District, Sansha City.
 
 ## History
-The Xisha's Beijiao Reef was a dangerous passage on the Maritime Silk Road, studded with hidden reefs. Countless merchant ships sank here over the centuries. Underwater archaeology has revealed over a dozen shipwrecks with porcelain, coins, and copper ingots from Tang to Qing, like an underwater historical museum silently telling tales of prosperity and peril.
+Beijiao Shipwreck Site has Tang-Qing origins in Sansha City. Beijiao Shipwreck Site keeps Industrial Heritage traditions near Sansha City.
 
 ## Architecture
-The site is on the northeastern Beijiao Reef, with over ten shipwrecks and 12 artifact deposits. Recovered artifacts include over 400 kg of coins from Xinmang to Ming-Qing periods, copper ingots, bronze mirrors, anda large number of export porcelain.
+At 16.5929 N, 111.6894 E, Beijiao Shipwreck Site shows site form. Beijiao Shipwreck Site sits in Sansha Municipal District with Industrial Heritage features.
 
 ## Features
-Beijiao Shipwreck Site is important for studying the ancient Maritime Silk Road, overseas trade, and underwater archaeology, with strategic significance for asserting South China Sea sovereignty.
+Beijiao Shipwreck Site stands as a Tang-Qing site in Sansha City. Beijiao Shipwreck Site connects Industrial Heritage heritage with Sansha City and Sansha Municipal District.

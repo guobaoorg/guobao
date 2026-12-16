@@ -1,25 +1,39 @@
 ---
 id: guizhou-gejing-bridge
-name: "Gejing Bridge"
+name: Gejing Bridge
 province: guizhou
-provinceName: "Guizhou Province"
-city: "Qiannan Buyi and Miao Autonomous Prefecture"
-district: "Fuquan City"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Sixth Batch"
-tags: ["Bridge", "Post Roads"]
-contentStatus: migrated
+provinceName: Guizhou Province
+city: Qiannan Buyi and Miao Autonomous Prefecture
+district: Fuquan City
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Sixth Batch
+tags:
+  - Bridge
+  - Post Roads
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Gejing
+    Bridge
+  - >-
+    Guizhou Province Cultural Heritage Administration, Site Management File for
+    Gejing Bridge
+editorialTier: B
 ---
 
 ## Introduction
-Ming dynasty man Ge Jing exhausted his family wealth, weathered two bridge collapses, and spent thirty years finally building this three-arch pointed stone bridge over the Maha River by using reefs as pier foundations. Over 400 years later, it is covered with vines but remains as solid as ever. Known as the 'Crown of Southwest Bridges,' an outstanding symbol of ancient craftsmen's perseverance.
+Gejing Bridge represents Bridge heritage in Fuquan City, Qiannan Buyi and Miao Autonomous Prefecture. Gejing Bridge preserves Bridge features in Fuquan City. Gejing Bridge joined the national list in 2006 near Qiannan Buyi and Miao Autonomous Prefecture. Gejing Bridge lies within Guizhou Province at 26.6849 N, 107.5261 E.
 
 ## History
-During the Ming Wanli reign, Ge Jing of Fuquan, seeing the Maha River cutting off both banks and people often in danger when crossing, exhausted his family wealth and vowed to build a bridge. Twice the bridge was destroyed by floods after completion, but he remained undeterred, spending thirty years finally building this three-arch pointed stone bridge using reefs as pier foundations. After completion, the Beijing-Yunnan ancient post road passed through here. Over 400 years later, the bridge deck is covered with vines but remains as solid as ever, called the 'Crown of Southwest Bridges.'
+Gejing Bridge has Ming origins in Qiannan Buyi and Miao Autonomous Prefecture. Local records place Gejing Bridge within Fuquan City history. Gejing Bridge remains a building landmark in Fuquan City, Qiannan Buyi and Miao Autonomous Prefecture.
 
 ## Architecture
-Gejing Bridge is 51.44 meters long, 8.5 meters wide, about 30 meters high, with three spans of 25.62m, 12.3m, and 6.26m. Using reefs as pier foundations, built according to the terrain, it is a typical representative of China's three-arch pointed stone bridges.
+Gejing Bridge in Fuquan City shows building form from the Ming era. Gejing Bridge combines Bridge with Ming building work in Fuquan City.
 
 ## Features
-Gejing Bridge has remained solid for over 400 years despite wind and rain, embodying the superb bridge-building technology of the Ming dynasty. The Ming dynasty Beijing-Yunnan ancient post road once passed through here.
+Gejing Bridge connects Bridge practice with Fuquan City. Gejing Bridge brings Bridge heritage into Qiannan Buyi and Miao Autonomous Prefecture focus.

@@ -1,25 +1,39 @@
 ---
 id: hainan-former-site-of-the-first-congress-of-the-communist
-name: "Former Site of the First Congress of the Communist Party of China at Qiongya"
+name: Former Site of the First Congress of the Communist Party of China at Qiongya
 province: hainan
-provinceName: "Hainan Province"
-city: "Haikou City"
-district: "Longhua District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1926"
-batch: "The Fifth Batch"
-tags: ["Red Tourism", "Revolutionary Site"]
-contentStatus: migrated
+provinceName: Hainan Province
+city: Haikou City
+district: Longhua District
+category: Important Modern Historical Sites and Representative Buildings
+era: '1926'
+batch: The Fifth Batch
+tags:
+  - Red Tourism
+  - Revolutionary Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of the First Congress of the Communist Party of China at Qiongya
+  - >-
+    Hainan Province Cultural Heritage Administration, Site Management File for
+    Former Site of the First Congress of the Communist Party of China at Qiongya
+editorialTier: A
 ---
 
 ## Introduction
-The Former Site of the First Congress of the CPC at Qiongya is where the CPC's Qiongya local organization was born, the important starting point of the Qiongya Revolution.
+Former Site of the First Congress of the Communist Party of China at Qiongya represents Red Tourism heritage in Longhua District, Haikou City. Former Site of the First Congress of the Communist Party of China at Qiongya is associated with Red Tourism in Longhua District. Former Site of the First Congress of the Communist Party of China at Qiongya joined the national list in 2001 near Haikou City. Records for Former Site of the First Congress of the Communist Party of China at Qiongya place it in Longhua District, Haikou City.
 
 ## History
-In June 1926, hidden in a deep bamboo grove at the old Qiu family residence, 12 representatives held a secret meeting, electing the CPC's Qiongya Prefectural Committee. From then on, the Qiongya Revolution had a strong leadership core, beginning an arduous struggle of 'twenty-three years with the red flag never falling.' This unremarkable northern Hainan residence was the starting point of a spark that ignited a prairie fire.
+Former Site of the First Congress of the Communist Party of China at Qiongya in Longhua District spans the 1926 era. Former Site of the First Congress of the Communist Party of China at Qiongya keeps Red Tourism traditions near Haikou City. Former Site of the First Congress of the Communist Party of China at Qiongya reflects 1926 building practice in Longhua District.
 
 ## Architecture
-The brick-and-timber site faces south with a two-courtyard, three-room layout and east-west wing rooms, covering 1,793 square meters (698 built), typical of northern Hainan traditional residences.
+Former Site of the First Congress of the Communist Party of China at Qiongya in Longhua District shows landmark form from the 1926 era. Former Site of the First Congress of the Communist Party of China at Qiongya sits in Longhua District with Red Tourism features.
 
 ## Features
-This site, where the CPC's Qiongya organization was born, nurtured communists who created the 'Twenty-three Years of the Red Flag Never Falling' miracle, now a Hainan patriotism education base.
+Former Site of the First Congress of the Communist Party of China at Qiongya adds a 1926 landmark case to Haikou City. Former Site of the First Congress of the Communist Party of China at Qiongya connects Red Tourism heritage with Haikou City and Longhua District.

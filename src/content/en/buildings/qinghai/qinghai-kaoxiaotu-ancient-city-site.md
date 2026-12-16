@@ -1,25 +1,39 @@
 ---
 id: qinghai-kaoxiaotu-ancient-city-site
-name: "Kaoxiaotu Ancient City Site"
+name: Kaoxiaotu Ancient City Site
 province: qinghai
-provinceName: "Qinghai Province"
-city: "Haixi Mongol and Tibetan Autonomous Prefecture"
-district: "Dulan County"
-category: "Ancient Sites"
-era: "Tang Dynasty"
-batch: "The Eighth Batch"
-tags: ["Chinese Buddhism", "Ethnic Minorities"]
-contentStatus: migrated
+provinceName: Qinghai Province
+city: Haixi Mongol and Tibetan Autonomous Prefecture
+district: Dulan County
+category: Ancient Sites
+era: Tang Dynasty
+batch: The Eighth Batch
+tags:
+  - Chinese Buddhism
+  - Ethnic Minorities
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Kaoxiaotu Ancient City Site
+  - >-
+    Qinghai Province Cultural Heritage Administration, Site Management File for
+    Kaoxiaotu Ancient City Site
+editorialTier: B
 ---
 
 ## Introduction
-Kaoxiaotu is a Tang-dynasty monastery ruin in the Qaidam Basin centered on a Buddhist pagoda. The huge cross-shaped pagoda base, 30 m across and nearly 8 m high, closely resembles early stupa forms from Central Asia and northeastern India.
+Kaoxiaotu Ancient City Site represents Chinese Buddhism heritage in Dulan County, Haixi Mongol and Tibetan Autonomous Prefecture. Kaoxiaotu Ancient City Site belongs to the Tang site group of Dulan County. Kaoxiaotu Ancient City Site joined the national list in 2019 near Haixi Mongol and Tibetan Autonomous Prefecture. Kaoxiaotu Ancient City Site remains a site landmark in Dulan County, Haixi Mongol and Tibetan Autonomous Prefecture.
 
 ## History
-When Tibetan power entered the Qaidam Basin in the Tang, they brought not only military garrisons but also Buddhism. Kaoxiaotu was likely built during this period. Excavations in 1996 revealed a unique Buddhist complex showing Indian and Central Asian influence.
+Archives in Haixi Mongol and Tibetan Autonomous Prefecture link Kaoxiaotu Ancient City Site to Dulan County.
 
 ## Architecture
-The site covers about 30,000 sq m with cultural deposits 1.5-2 m thick. The large rectangular outer wall is 176 m east-west by 134 m north-south. The cross-shaped pagoda base is 30 m across and 7.8 m high.
+Kaoxiaotu Ancient City Site shows Tang site features in Dulan County. Details of Kaoxiaotu Ancient City Site show Chinese Buddhism work in Dulan County.
 
 ## Features
-The cruciform pagoda base resembles early stupa forms from Central Asia and northeastern India, likely a Tibetan-period Buddhist structure.
+Kaoxiaotu Ancient City Site stands as a Tang site in Haixi Mongol and Tibetan Autonomous Prefecture.

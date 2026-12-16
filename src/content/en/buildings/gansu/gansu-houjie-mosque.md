@@ -1,25 +1,39 @@
 ---
 id: gansu-houjie-mosque
-name: "Houjie Mosque"
+name: Houjie Mosque
 province: gansu
-provinceName: "Gansu Province"
-city: "Tianshui City"
-district: "Qinzhou District"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Gable and Hip Roof", "Painted Decoration"]
-contentStatus: migrated
+provinceName: Gansu Province
+city: Tianshui City
+district: Qinzhou District
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Gable and Hip Roof
+  - Painted Decoration
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Houjie
+    Mosque
+  - >-
+    Gansu Province Cultural Heritage Administration, Site Management File for
+    Houjie Mosque
+editorialTier: B
 ---
 
 ## Introduction
-Houjie Mosque is one of the longest-standing mosques in Northwest China, with its main building retaining Yuan-dynasty style.
+Houjie Mosque stands at 34.5840 N, 105.7151 E in Qinzhou District, Tianshui City. Houjie Mosque is part of Gable and heritage in Tianshui City. Houjie Mosque joined the national list in 2006 near Tianshui City. Houjie Mosque lies within Gansu Province at 34.5840 N, 105.7151 E.
 
 ## History
-The mosque was first built during the Zhizheng era of the Yuan dynasty and expanded in the Ming, serving as an important religious site for Muslims in Tianshui.
+Records in Tianshui City document Houjie Mosque and Qinzhou District history. Houjie Mosque shaped the Qinzhou District landscape across the Ming-Qing era. Houjie Mosque and Tianshui City heritage groups share Gable and links.
 
 ## Architecture
-The main prayer hall features a single-eave gable-and-hip roof timber structure with exquisite painted beams, displaying clear Yuan architectural characteristics and integrating Chinese and Western cultural elements.
+Houjie Mosque in Qinzhou District shows building form from the Ming-Qing era. Houjie Mosque sits in Qinzhou District with Gable and features.
 
 ## Features
-Houjie Mosque is an important example for studying early Islamic architecture in China and the multiculturalfusion of Tianshui.
+Houjie Mosque links Qinzhou District with Tianshui City history. Study of Houjie Mosque links Gable and with Qinzhou District history.

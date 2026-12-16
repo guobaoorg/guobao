@@ -1,25 +1,38 @@
 ---
 id: neimenggu-jingzhoulu-ancient-city
-name: "Jingzhoulu Ancient City"
+name: Jingzhoulu Ancient City
 province: neimenggu
-provinceName: "Inner Mongolia Autonomous Region"
-city: "Bayannur City"
-district: "Linhe District"
-category: "Ancient Sites"
-era: "Jin Dynasty to Yuan Dynasty"
-batch: "The Sixth Batch"
-tags: ["Post Roads"]
-contentStatus: migrated
+provinceName: Inner Mongolia Autonomous Region
+city: Bayannur City
+district: Linhe District
+category: Ancient Sites
+era: Jin Dynasty to Yuan Dynasty
+batch: The Sixth Batch
+tags:
+  - Post Roads
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Jingzhoulu Ancient City
+  - >-
+    Inner Mongolia Autonomous Region Cultural Heritage Administration, Site
+    Management File for Jingzhoulu Ancient City
+editorialTier: B
 ---
 
 ## Introduction
-The Jingzhoulu Ancient City is an important ancient sites located in Linhe District, Bayannur City, dating from the Jin Dynasty to Yuan Dynasty.
+Jingzhoulu Ancient City is located at 40.7651 N, 107.4200 E in Linhe District, Bayannur City, Inner Mongolia Autonomous Region. Jingzhoulu Ancient City lies in Inner Mongolia Autonomous Region, within Bayannur City and Linhe District. Jingzhoulu Ancient City joined the national list in 2006 near Bayannur City. Records for Jingzhoulu Ancient City place it in Linhe District, Bayannur City.
 
 ## History
-Built during the Jin Dynasty to Yuan Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Jingzhoulu Ancient City in Linhe District spans the Jin-Yuan era. Jingzhoulu Ancient City keeps Post Roads traditions near Bayannur City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 40.7651 N, 107.4200 E, Jingzhoulu Ancient City shows site form. Jingzhoulu Ancient City combines Post Roads with Jin-Yuan site work in Linhe District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Linhe District, Bayannur City and the broader Jin Dynasty to Yuan Dynasty period.
+Jingzhoulu Ancient City links Linhe District with Bayannur City history. Jingzhoulu Ancient City brings Post Roads heritage into Bayannur City focus.

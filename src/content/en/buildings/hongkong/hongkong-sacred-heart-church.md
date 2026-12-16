@@ -1,25 +1,39 @@
 ---
 id: hongkong-sacred-heart-church
-name: "Sacred Heart Church"
+name: Sacred Heart Church
 province: hongkong
-provinceName: "Hong Kong Special Administrative Region"
-city: "Zhongxi District"
-district: "Zhongxi District"
-category: "Temple Architecture"
-era: "1929"
-batch: "1985年首次列级，2010年8月31日确定"
-tags: ["Stone Structure", "Memorial Archway"]
-contentStatus: migrated
+provinceName: Hong Kong Special Administrative Region
+city: Zhongxi District
+district: Zhongxi District
+category: Temple Architecture
+era: '1929'
+batch: 1985年首次列级，2010年8月31日确定
+tags:
+  - Stone Structure
+  - Memorial Archway
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1985年首次列级，2010年8月31日确定
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Sacred
+    Heart Church
+  - >-
+    Hong Kong Special Administrative Region Cultural Heritage Administration,
+    Site Management File for Sacred Heart Church
+editorialTier: B
 ---
 
 ## Introduction
-This building is an important historic building in Hong Kong with significant heritage value.
+Sacred Heart Church is a 1929 temple in Zhongxi District, Zhongxi District, Hong Kong Special Administrative Region. Sacred Heart Church is associated with Stone Structure in Zhongxi District. Sacred Heart Church is protected under the national register listing from 2009 near Zhongxi District. Records for Sacred Heart Church place it in Zhongxi District, Zhongxi District.
 
 ## History
-This building has witnessed Hong Kongs historical development from a fishing village to an international metropolis.
+Records in Zhongxi District document Sacred Heart Church and Zhongxi District history. Sacred Heart Church keeps Stone Structure traditions near Zhongxi District.
 
 ## Architecture
-The architecture reflects Hong Kongs unique blend of Eastern and Western building traditions.
+Sacred Heart Church preserves Stone Structure details in Zhongxi District. Sacred Heart Church reflects 1929 craft in Zhongxi District and Zhongxi District.
 
 ## Features
-This building represents an important part of Hong Kongs cultural heritage.
+Sacred Heart Church links Zhongxi District with Zhongxi District history. Sacred Heart Church connects Stone Structure heritage with Zhongxi District and Zhongxi District.

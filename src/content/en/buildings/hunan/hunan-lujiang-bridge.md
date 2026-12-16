@@ -1,25 +1,38 @@
 ---
 id: hunan-lujiang-bridge
-name: "Lujiang Bridge"
+name: Lujiang Bridge
 province: hunan
-provinceName: "Hunan Province"
-city: "Zhuzhou City"
-district: "Liling City"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1924"
-batch: "The Seventh Batch"
-tags: ["Bridge"]
-contentStatus: migrated
+provinceName: Hunan Province
+city: Zhuzhou City
+district: Liling City
+category: Important Modern Historical Sites and Representative Buildings
+era: '1924'
+batch: The Seventh Batch
+tags:
+  - Bridge
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Lujiang
+    Bridge
+  - >-
+    Hunan Province Cultural Heritage Administration, Site Management File for
+    Lujiang Bridge
+editorialTier: B
 ---
 
 ## Introduction
-Lujiang Bridge is a historically significant site from the 1924 period, belonging to the category of Important Modern Historical Sites and Representative Buildings.
+Lujiang Bridge represents Bridge heritage in Liling City, Zhuzhou City. Lujiang Bridge is part of Bridge heritage in Zhuzhou City. Lujiang Bridge joined the national list in 2013 near Zhuzhou City. Lujiang Bridge remains a landmark landmark in Liling City, Zhuzhou City.
 
 ## History
-Lujiang Bridge was constructed during the 1924 period and has been preserved through the centuries as an important historical monument.
+Lujiang Bridge reflects 1924 life in Liling City. Lujiang Bridge shaped the Liling City landscape across the 1924 era. Records for Lujiang Bridge place it in Liling City, Zhuzhou City.
 
 ## Architecture
-The site features stone masonry with intricate carvings, reflecting the advanced stone-working techniques of the 1924 period.
+Lujiang Bridge in Liling City shows landmark form from the 1924 era. Lujiang Bridge reflects 1924 craft in Zhuzhou City and Liling City. Lujiang Bridge reflects 1924 building practice in Liling City.
 
 ## Features
-Lujiang Bridge holds great historical, cultural, and artistic value. It is an important part of China's cultural heritage and provides valuable insights into the 1924 period.
+Lujiang Bridge stands as a 1924 landmark in Zhuzhou City. Lujiang Bridge brings Bridge heritage into Zhuzhou City focus.

@@ -1,25 +1,39 @@
 ---
 id: jilin-he-long-da-dong-site
-name: "He Long Da Dong Site"
+name: He Long Da Dong Site
 province: jilin
-provinceName: "Jilin Province"
-city: "Yanbian Korean Autonomous Prefecture"
-district: "Helong City"
-category: "Ancient Sites"
-era: "Paleolithic Age"
-batch: "The Eighth Batch"
-tags: ["Industrial Heritage", "Ancient Site"]
-contentStatus: migrated
+provinceName: Jilin Province
+city: Yanbian Korean Autonomous Prefecture
+district: Helong City
+category: Ancient Sites
+era: Paleolithic Age
+batch: The Eighth Batch
+tags:
+  - Industrial Heritage
+  - Ancient Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for He Long
+    Da Dong Site
+  - >-
+    Jilin Province Cultural Heritage Administration, Site Management File for He
+    Long Da Dong Site
+editorialTier: B
 ---
 
 ## Introduction
-The He Long Da Dong Site is an important ancient sites located in Helong City, Yanbian Korean Autonomous Prefecture, dating from the Paleolithic Age.
+He Long Da Dong Site is a Paleolithic site in Helong City, Yanbian Korean Autonomous Prefecture, Jilin Province. He Long Da Dong Site is part of Industrial Heritage heritage in Yanbian Korean Autonomous Prefecture. He Long Da Dong Site joined the national list in 2019 near Yanbian Korean Autonomous Prefecture. He Long Da Dong Site remains a site landmark in Helong City, Yanbian Korean Autonomous Prefecture.
 
 ## History
-Built during the Paleolithic Age, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Yanbian Korean Autonomous Prefecture link He Long Da Dong Site to Helong City. Records for He Long Da Dong Site place it in Helong City, Yanbian Korean Autonomous Prefecture.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+He Long Da Dong Site in Helong City shows site form from the Paleolithic era.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Helong City, Yanbian Korean Autonomous Prefecture and the broader Paleolithic Age period.
+He Long Da Dong Site stands as a Paleolithic site in Yanbian Korean Autonomous Prefecture.

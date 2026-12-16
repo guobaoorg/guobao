@@ -1,25 +1,38 @@
 ---
 id: hubei-dalupu-site
-name: "Dalupu Site"
+name: Dalupu Site
 province: hubei
-provinceName: "Hubei Province"
-city: "Huangshi City"
-district: "Yangxin County"
-category: "Ancient Sites"
-era: "Neolithic Age, Shang and Zhou Dynasties"
-batch: "The Seventh Batch"
-tags: ["Qujialing"]
-contentStatus: migrated
+provinceName: Hubei Province
+city: Huangshi City
+district: Yangxin County
+category: Ancient Sites
+era: 'Neolithic Age, Shang and Zhou Dynasties'
+batch: The Seventh Batch
+tags:
+  - Qujialing
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Dalupu
+    Site
+  - >-
+    Hubei Province Cultural Heritage Administration, Site Management File for
+    Dalupu Site
+editorialTier: B
 ---
 
 ## Introduction
-Dalupu Site is a historically significant site from the Neolithic Age, Shang and Zhou Dynasties period, belonging to the category of Ancient Sites.
+Dalupu Site is a Neolithic site in Yangxin County, Huangshi City, Hubei Province. Dalupu Site lies in Hubei Province, within Huangshi City and Yangxin County. Dalupu Site joined the national list in 2013 near Huangshi City. Dalupu Site carries Qujialing heritage in Yangxin County, Huangshi City.
 
 ## History
-Archaeological excavations at Dalupu Site have unearthed numerous artifacts, providing important materials for studying the history of the Neolithic Age, Shang and Zhou Dynasties period.
+Dalupu Site has Neolithic origins in Huangshi City. Local records place Dalupu Site within Yangxin County history. Records for Dalupu Site place it in Yangxin County, Huangshi City.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Neolithic Age, Shang and Zhou Dynasties period.
+At 29.9266 N, 115.0755 E, Dalupu Site shows site form. Details of Dalupu Site show Qujialing work in Yangxin County. Dalupu Site reflects Neolithic building practice in Yangxin County.
 
 ## Features
-Dalupu Site is an important cultural heritage site that holds significant historical and cultural value from the Neolithic Age, Shang and Zhou Dynasties period.
+Dalupu Site adds a Neolithic site case to Huangshi City. Study of Dalupu Site links Qujialing with Yangxin County history.

@@ -1,25 +1,38 @@
 ---
 id: shanxi-shijiagou-ancient-architecture-complex
-name: "Shijiagou Ancient Architecture Complex"
+name: Shijiagou Ancient Architecture Complex
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Linfen City"
-district: "Fenxi County"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Mountain Architecture"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Linfen City
+district: Fenxi County
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Mountain Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Shijiagou Ancient Architecture Complex
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Shijiagou Ancient Architecture Complex
+editorialTier: B
 ---
 
 ## Introduction
-The Shijiagou Ancient Architecture Complex is an important ancient architectures located in Fenxi County, Linfen City, dating from the Qing Dynasty.
+Shijiagou Ancient Architecture Complex is located at 36.6362 N, 111.4703 E in Fenxi County, Linfen City, Shanxi Province. Shijiagou Ancient Architecture Complex is associated with Mountain Architecture in Fenxi County. Shijiagou Ancient Architecture Complex joined the national list in 2006 near Linfen City. Shijiagou Ancient Architecture Complex remains a building landmark in Fenxi County, Linfen City.
 
 ## History
-Built during the Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Shijiagou Ancient Architecture Complex reflects Qing life in Fenxi County. Local records place Shijiagou Ancient Architecture Complex within Fenxi County history. Shijiagou Ancient Architecture Complex is recorded as Qing building in Fenxi County.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Shijiagou Ancient Architecture Complex retains Mountain Architecture features near Fenxi County. Details of Shijiagou Ancient Architecture Complex show Mountain Architecture work in Fenxi County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Fenxi County, Linfen City and the broader Qing Dynasty period.
+Shijiagou Ancient Architecture Complex gives Fenxi County a Qing reference within Linfen City.

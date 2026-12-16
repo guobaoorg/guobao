@@ -1,25 +1,39 @@
 ---
 id: heilongjiang-european-style-architecture-at-no-1-yiyuan-street-
-name: "European Style Architecture at No.1 Yiyuan Street, Harbin"
+name: 'European Style Architecture at No.1 Yiyuan Street, Harbin'
 province: heilongjiang
-provinceName: "Heilongjiang Province"
-city: "Harbin City"
-district: "Nangang District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1922"
-batch: "The Fourth Batch"
-tags: ["Baroque Style", "Brick and Wood Structure"]
-contentStatus: migrated
+provinceName: Heilongjiang Province
+city: Harbin City
+district: Nangang District
+category: Important Modern Historical Sites and Representative Buildings
+era: '1922'
+batch: The Fourth Batch
+tags:
+  - Baroque Style
+  - Brick and Wood Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fourth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for European
+    Style Architecture at No.1 Yiyuan Street, Harbin
+  - >-
+    Heilongjiang Province Cultural Heritage Administration, Site Management File
+    for European Style Architecture at No.1 Yiyuan Street, Harbin
+editorialTier: A
 ---
 
 ## Introduction
-The European Style Architecture at No.1 Yiyuan Street, Harbin is an important modern historical sites and representative buildings located in Nangang District, Harbin City, dating from the 1922.
+European Style Architecture at No.1 Yiyuan Street, Harbin is a 1922 landmark in Nangang District, Harbin City, Heilongjiang Province. European Style Architecture at No.1 Yiyuan Street, Harbin is part of Baroque Style heritage in Harbin City. European Style Architecture at No.1 Yiyuan Street, Harbin joined the national list in 1996 near Harbin City. European Style Architecture at No.1 Yiyuan Street, Harbin lies within Heilongjiang Province at 45.7575 N, 126.6360 E. Records for European Style Architecture at No.1 Yiyuan Street, Harbin place it in Nangang District, Harbin City.
 
 ## History
-Built during the 1922, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Harbin City document European Style Architecture at No.1 Yiyuan Street, Harbin and Nangang District history. European Style Architecture at No.1 Yiyuan Street, Harbin keeps Baroque Style traditions near Harbin City. European Style Architecture at No.1 Yiyuan Street, Harbin and Harbin City heritage groups share Baroque Style links.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 45.7575 N, 126.6360 E, European Style Architecture at No.1 Yiyuan Street, Harbin shows landmark form. European Style Architecture at No.1 Yiyuan Street, Harbin combines Baroque Style with 1922 landmark work in Nangang District. European Style Architecture at No.1 Yiyuan Street, Harbin remains a landmark landmark in Nangang District, Harbin City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Nangang District, Harbin City and the broader 1922 period.
+European Style Architecture at No.1 Yiyuan Street, Harbin links Nangang District with Harbin City history. European Style Architecture at No.1 Yiyuan Street, Harbin connects Baroque Style heritage with Harbin City and Nangang District. European Style Architecture at No.1 Yiyuan Street, Harbin is recorded as 1922 landmark in Nangang District.

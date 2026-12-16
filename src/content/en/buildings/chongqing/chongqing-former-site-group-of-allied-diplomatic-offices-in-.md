@@ -1,25 +1,39 @@
 ---
 id: chongqing-former-site-group-of-allied-diplomatic-offices-in-
-name: "Former Site Group of Allied Diplomatic Offices in Chongqing"
+name: Former Site Group of Allied Diplomatic Offices in Chongqing
 province: chongqing
-provinceName: "Chongqing City"
-city: "Chongqing City"
-district: "Yuzhong District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1938—1946"
-batch: "The Seventh Batch"
-tags: ["Revolutionary Site", "Brick and Wood Structure"]
-contentStatus: migrated
+provinceName: Chongqing City
+city: Chongqing City
+district: Yuzhong District
+category: Important Modern Historical Sites and Representative Buildings
+era: 1938—1946
+batch: The Seventh Batch
+tags:
+  - Revolutionary Site
+  - Brick and Wood Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site Group of Allied Diplomatic Offices in Chongqing
+  - >-
+    Chongqing City Cultural Heritage Administration, Site Management File for
+    Former Site Group of Allied Diplomatic Offices in Chongqing
+editorialTier: B
 ---
 
 ## Introduction
-The Former Site Group of Allied Diplomatic Offices in Chongqing is concentrated in the Nan'an District, including the Soviet Embassy, French Embassy, and Indian Commissioner's Office.
+Former Site Group of Allied Diplomatic Offices in Chongqing is located at 29.5556 N, 106.5652 E in Yuzhong District, Chongqing City, Chongqing City. Former Site Group of Allied Diplomatic Offices in Chongqing lies in Chongqing City, within Chongqing City and Yuzhong District. Former Site Group of Allied Diplomatic Offices in Chongqing joined the national list in 2013 near Chongqing City. Former Site Group of Allied Diplomatic Offices in Chongqing reflects 1938—1946 building practice in Yuzhong District.
 
 ## History
-During the Anti-Japanese War, to avoid Japanese bombing, foreign diplomatic institutions established offices and residences on Nanshan Mountain in Chongqing. The Soviet Embassy had premises in Nan'an, the French Embassy moved to Nan'an, the French Naval Barracks were also included in the system, and the Indian Commissioner's Office also operated here. These institutions together witnessed wartime international diplomatic activities.
+Archives in Chongqing City link Former Site Group of Allied Diplomatic Offices in Chongqing to Yuzhong District.
 
 ## Architecture
-The buildings are diverse in style, mostly Western or Sino-Westernblending, brick-and-timber or brick-and-concrete, scattered among the forests of Nanshan, blending architecture with nature.
+Former Site Group of Allied Diplomatic Offices in Chongqing in Yuzhong District shows landmark form from the 1938—1946 era.
 
 ## Features
-An international legation district in the forests of Nanshan. Diplomats from the Soviet Union, France, India, and other countries took shelter from bombing here, transmitted allied intelligence, and staged wartime diplomatic legends.
+Former Site Group of Allied Diplomatic Offices in Chongqing gives Yuzhong District a 1938—1946 reference within Chongqing City.

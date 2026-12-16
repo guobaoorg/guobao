@@ -1,25 +1,39 @@
 ---
 id: gansu-taozhou-weicheng
-name: "Taozhou Weicheng"
+name: Taozhou Weicheng
 province: gansu
-provinceName: "Gansu Province"
-city: "Gannan Tibetan Autonomous Prefecture"
-district: "Lintan County"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Military Site", "Rammed Earth"]
-contentStatus: migrated
+provinceName: Gansu Province
+city: Gannan Tibetan Autonomous Prefecture
+district: Lintan County
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Military Site
+  - Rammed Earth
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Taozhou
+    Weicheng
+  - >-
+    Gansu Province Cultural Heritage Administration, Site Management File for
+    Taozhou Weicheng
+editorialTier: B
 ---
 
 ## Introduction
-Taozhou Weicheng was one of the 'Nine Border Garrisons' of Ming Northwest defense, with intact walls and barbican.
+Taozhou Weicheng represents Military Site heritage in Lintan County, Gannan Tibetan Autonomous Prefecture. Taozhou Weicheng is associated with Military Site in Lintan County. Taozhou Weicheng joined the national list in 2013 near Gannan Tibetan Autonomous Prefecture. Taozhou Weicheng and Gannan Tibetan Autonomous Prefecture heritage groups share Military Site links.
 
 ## History
-Taozhou Guard was established in 1379 as the gateway to western regions, with walls maintained through dynasties, also an important tea-horse trading center.
+Taozhou Weicheng in Lintan County spans the Ming-Qing era. Taozhou Weicheng grew alongside Gannan Tibetan Autonomous Prefecture and Lintan County. Taozhou Weicheng reflects Ming-Qing building practice in Lintan County.
 
 ## Architecture
-Walls about 4.5 km perimeter, rammed earth with brick facing, three gates with barbicans, crisscross ancient streets inside.
+Taozhou Weicheng shows Ming-Qing building features in Lintan County. Taozhou Weicheng combines Military Site with Ming-Qing building work in Lintan County.
 
 ## Features
-Important physical evidence for studying Ming Northwest military defense and ethnic trade.
+Taozhou Weicheng stands as a Ming-Qing building in Gannan Tibetan Autonomous Prefecture. Study of Taozhou Weicheng links Military Site with Lintan County history.

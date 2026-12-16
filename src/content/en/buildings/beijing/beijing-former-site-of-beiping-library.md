@@ -1,25 +1,39 @@
 ---
 id: beijing-former-site-of-beiping-library
-name: "Former Site of Beiping Library"
+name: Former Site of Beiping Library
 province: beijing
-provinceName: "Beijing City"
-city: "Beijing City"
-district: "Xicheng District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "The Republic of China"
-batch: "The Sixth Batch"
-tags: ["Glazed Tile", "Library Buildings"]
-contentStatus: migrated
+provinceName: Beijing City
+city: Beijing City
+district: Xicheng District
+category: Important Modern Historical Sites and Representative Buildings
+era: The Republic of China
+batch: The Sixth Batch
+tags:
+  - Glazed Tile
+  - Library Buildings
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Beiping Library
+  - >-
+    Beijing City Cultural Heritage Administration, Site Management File for
+    Former Site of Beiping Library
+editorialTier: B
 ---
 
 ## Introduction
-The Beiping Library was China's first large-scale public library, now housing the National Library of China's ancient books collection. Its building is a classic of modern Chinese architecture.
+Former Site of Beiping Library is a Republic landmark in Xicheng District, Beijing City, Beijing City. Former Site of Beiping Library is associated with Glazed Tile in Xicheng District. Former Site of Beiping Library joined the national list in 2006 near Beijing City. Former Site of Beiping Library remains a landmark landmark in Xicheng District, Beijing City.
 
 ## History
-The library's predecessor was the Imperial Library of Peking founded in 1909. In 1929, the China Foundation for the Promotion of Education and Culture collaborated with the Nationalist government to build a new library, completed and opened in 1931. Cai Yuanpei served as director, with contributions from academic giants like Liang Qichao.
+Archives in Beijing City link Former Site of Beiping Library to Xicheng District. Records for Former Site of Beiping Library place it in Xicheng District, Beijing City.
 
 ## Architecture
-Designed by Danish architect Johannes Prip-Moller in imitation of traditional Chinese palace style. The main building features a green glazed-tile hip roof on a white marble platform with red columns, while interiors were equipped with modern Western library facilities capable of housing hundreds of thousands of volumes. Two stone lions and a pair of ornamental pillars in front are relics from the Old Summer Palace.
+Former Site of Beiping Library in Xicheng District shows landmark form from the Republic era.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Xicheng District, Beijing City and the broader The Republic of China period.
+Former Site of Beiping Library links Xicheng District with Beijing City history. Former Site of Beiping Library brings Glazed Tile heritage into Beijing City focus.

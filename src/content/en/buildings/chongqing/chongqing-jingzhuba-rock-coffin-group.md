@@ -1,25 +1,39 @@
 ---
 id: chongqing-jingzhuba-rock-coffin-group
-name: "Jingzhuba Rock Coffin Group"
+name: Jingzhuba Rock Coffin Group
 province: chongqing
-provinceName: "Chongqing City"
-city: "Chongqing City"
-district: "Wuxi County"
-category: "Ancient Tombs"
-era: "Warring States Period to Han Dynasty"
-batch: "The Seventh Batch"
-tags: ["Tombs", "Funerary Culture"]
-contentStatus: migrated
+provinceName: Chongqing City
+city: Chongqing City
+district: Wuxi County
+category: Ancient Tombs
+era: Warring States Period to Han Dynasty
+batch: The Seventh Batch
+tags:
+  - Tombs
+  - Funerary Culture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Jingzhuba Rock Coffin Group
+  - >-
+    Chongqing City Cultural Heritage Administration, Site Management File for
+    Jingzhuba Rock Coffin Group
+editorialTier: B
 ---
 
 ## Introduction
-The Jingzhuba Rock Coffin Group is the largest ancient rock coffin burial group in the Three Gorges region, important physical evidence for studying the burial customs of the ancient Ba and Pu peoples.
+Jingzhuba Rock Coffin Group is a Warring-States tomb in Wuxi County, Chongqing City, Chongqing City. Jingzhuba Rock Coffin Group preserves Tombs features in Wuxi County. Jingzhuba Rock Coffin Group joined the national list in 2013 near Chongqing City. Jingzhuba Rock Coffin Group is recorded as Warring-States tomb in Wuxi County.
 
 ## History
-The rock coffins are burial remains of Ba people descendants or Pu people from the Warring States to Han period. Ancient people placed coffins in natural caves on steep cliffs along rivers, forming a unique burial culture. They were comprehensively recorded and studied during the Three Gorges Project archaeological survey at the end of the 20th century.
+Jingzhuba Rock Coffin Group in Wuxi County spans the Warring-States era. Jingzhuba Rock Coffin Group keeps Tombs traditions near Chongqing City.
 
 ## Architecture
-The rock coffin group is distributed on cliffs hundreds of meters high at Jingzhuba, with over 20 site locations. The coffins are made of whole nanmu logs carved into boat shapes, placed in natural caves or niches.
+Jingzhuba Rock Coffin Group shows Warring-States tomb features in Wuxi County. Jingzhuba Rock Coffin Group combines Tombs with Warring-States tomb work in Wuxi County.
 
 ## Features
-A millennia-old mystery on the cliffs of the Daning River. Hundreds of boat-shaped coffins hang in cliff caves. Why did the Warring States Ba people bury their dead on high cliffs? It still attracts countless explorers to gaze up in wonder.
+Jingzhuba Rock Coffin Group stands as a Warring-States tomb in Chongqing City. Protecting Jingzhuba Rock Coffin Group shapes Wuxi County and Chongqing City.

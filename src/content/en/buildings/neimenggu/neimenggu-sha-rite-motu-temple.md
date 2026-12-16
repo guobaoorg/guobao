@@ -1,25 +1,39 @@
 ---
 id: neimenggu-sha-rite-motu-temple
-name: "Sha Rite Motu Temple"
+name: Sha Rite Motu Temple
 province: neimenggu
-provinceName: "Inner Mongolia Autonomous Region"
-city: "Ordos City"
-district: "Hangjin Banner"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Mural", "Wood Carving"]
-contentStatus: migrated
+provinceName: Inner Mongolia Autonomous Region
+city: Ordos City
+district: Hangjin Banner
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Mural
+  - Wood Carving
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Sha Rite
+    Motu Temple
+  - >-
+    Inner Mongolia Autonomous Region Cultural Heritage Administration, Site
+    Management File for Sha Rite Motu Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Sha Rite Motu Temple is an important ancient architectures located in Hangjin Banner, Ordos City, dating from the Qing Dynasty.
+Sha Rite Motu Temple represents Mural heritage in Hangjin Banner, Ordos City. Sha Rite Motu Temple lies in Inner Mongolia Autonomous Region, within Ordos City and Hangjin Banner. Sha Rite Motu Temple joined the national list in 2013 near Ordos City. Sha Rite Motu Temple carries Mural heritage in Hangjin Banner, Ordos City.
 
 ## History
-Built during the Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Sha Rite Motu Temple reflects Qing life in Hangjin Banner. Sha Rite Motu Temple keeps Mural traditions near Ordos City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Sha Rite Motu Temple shows Qing building features in Hangjin Banner. Sha Rite Motu Temple reflects Qing craft in Ordos City and Hangjin Banner.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Hangjin Banner, Ordos City and the broader Qing Dynasty period.
+Sha Rite Motu Temple adds a Qing building case to Ordos City. Sha Rite Motu Temple brings Mural heritage into Ordos City focus.

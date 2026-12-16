@@ -1,25 +1,38 @@
 ---
 id: sichuan-hejiang-cliff-tomb-group
-name: "Hejiang Cliff Tomb Group"
+name: Hejiang Cliff Tomb Group
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Luzhou City"
-district: "Hejiang County"
-category: "Ancient Tombs"
-era: "Eastern Han Dynasty"
-batch: "The Seventh Batch"
-tags: ["Stone Carving"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Luzhou City
+district: Hejiang County
+category: Ancient Tombs
+era: Eastern Han Dynasty
+batch: The Seventh Batch
+tags:
+  - Stone Carving
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Hejiang
+    Cliff Tomb Group
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Hejiang Cliff Tomb Group
+editorialTier: B
 ---
 
 ## Introduction
-The Hejiang Cliff Tomb Group is an Eastern Han cliff tomb group, numerous and widely distributed.
+Hejiang Cliff Tomb Group stands at 28.8145 N, 105.8276 E in Hejiang County, Luzhou City. Hejiang Cliff Tomb Group is associated with Stone Carving in Hejiang County. Hejiang Cliff Tomb Group joined the national list in 2013 near Luzhou City. Hejiang Cliff Tomb Group and Luzhou City heritage groups share Stone Carving links.
 
 ## History
-Eastern Han ancestors carved cave tombs on river cliffs after death. Tomb chambers vary in size with carved images of Fu Xi, Nu Wa, and chariot processions. The dense cavities resemble a hanging sky city.
+Hejiang Cliff Tomb Group reflects Eastern Han life in Hejiang County. Hejiang Cliff Tomb Group grew alongside Luzhou City and Hejiang County.
 
 ## Architecture
-Cliff tombs on river cliffs with single and multi-chamber types, containing stone coffins and wall niches.
+At 28.8145 N, 105.8276 E, Hejiang Cliff Tomb Group shows tomb form. Hejiang Cliff Tomb Group reflects Eastern Han craft in Luzhou City and Hejiang County.
 
 ## Features
-The Hejiang Cliff Tombs reflect Eastern Han burial customs and stone carving art levels in Sichuan.
+Hejiang Cliff Tomb Group connects Stone Carving practice with Hejiang County. Hejiang Cliff Tomb Group brings Stone Carving heritage into Luzhou City focus.

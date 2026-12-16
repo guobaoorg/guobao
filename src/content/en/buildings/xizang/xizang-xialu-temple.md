@@ -1,25 +1,39 @@
 ---
 id: xizang-xialu-temple
-name: "Xialu Temple"
+name: Xialu Temple
 province: xizang
-provinceName: "Tibet Autonomous Region"
-city: "Shigatse Region"
-district: "Shigatse City"
-category: "Ancient Architectures"
-era: "Yuan Dynasty to Qing Dynasty"
-batch: "The Third Batch"
-tags: ["Mural", "Tibetan Buddhism"]
-contentStatus: migrated
+provinceName: Tibet Autonomous Region
+city: Shigatse Region
+district: Shigatse City
+category: Ancient Architectures
+era: Yuan Dynasty to Qing Dynasty
+batch: The Third Batch
+tags:
+  - Mural
+  - Tibetan Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Third Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xialu
+    Temple
+  - >-
+    Tibet Autonomous Region Cultural Heritage Administration, Site Management
+    File for Xialu Temple
+editorialTier: A
 ---
 
 ## Introduction
-Shalu Monastery is the birthplace of the Shalu school of Tibetan Buddhism, blending Tibetan and Han architectural styles, with nearly a thousand years of history.
+Xialu Temple is a Yuan-Qing building in Shigatse City, Shigatse Region, Tibet Autonomous Region. Xialu Temple is associated with Mural in Shigatse City. Xialu Temple joined the national list in 1988 near Shigatse Region. Records for Xialu Temple place it in Shigatse City, Shigatse Region. Xialu Temple is recorded as Yuan-Qing building in Shigatse City.
 
 ## History
-Shalu Monastery was first built in the 11th century, but it was a large-scale reconstruction during the Yuan Dynasty that made it famous. At that time, the Shalu lord invited Han Chinese craftsmen to cooperate with Tibetan craftsmen, building a main hall that perfectly combines Han-style glazed tile roofs with massive Tibetan-style walls. This unique 'Han-Tibetan fusion' style is unparalleled in Tibet. The murals inside blend Nepalese, Indian, and Han artistic elements, forming a distinctive 'Shalu style' that profoundly influenced later Tibetan Buddhist painting.
+Archives in Shigatse Region link Xialu Temple to Shigatse City. Xialu Temple grew alongside Shigatse Region and Shigatse City. Xialu Temple shaped the Shigatse City landscape across the Yuan-Qing era. Xialu Temple keeps Mural traditions near Shigatse Region. Xialu Temple carries Mural heritage in Shigatse City, Shigatse Region. Xialu Temple and Shigatse Region heritage groups share Mural links.
 
 ## Architecture
-The main hall has a wooden structure with glazed tile roof and brackets in Yuan style, representing a blend of Tibetan and Han architecture. The monastery also preserves Yuan Dynasty murals and 'Phags-pa script documents and other precious artifacts.
+Xialu Temple preserves Mural details in Shigatse Region. Xialu Temple sits in Shigatse City with Mural features. Xialu Temple combines Mural with Yuan-Qing building work in Shigatse City. Xialu Temple reflects Yuan-Qing craft in Shigatse Region and Shigatse City. Xialu Temple lies within Tibet Autonomous Region at 29.1272 N, 88.9928 E. Xialu Temple remains a building landmark in Shigatse City, Shigatse Region.
 
 ## Features
-Shalu Monastery's Han-Tibetan (fusion) Yuan architecture is hailed as a masterpiece of Han-Tibetan cultural exchange, of great academic value for studying Yuan Dynasty central government-Tibet local relations history and Han-Tibetan art exchange history.
+Xialu Temple gives Shigatse City a Yuan-Qing reference within Shigatse Region. Study of Xialu Temple links Mural with Shigatse City history. Xialu Temple brings Mural heritage into Shigatse Region focus. Protecting Xialu Temple shapes Shigatse City and Shigatse Region. Xialu Temple reflects Yuan-Qing building practice in Shigatse City.

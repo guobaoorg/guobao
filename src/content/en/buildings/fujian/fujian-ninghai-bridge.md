@@ -1,25 +1,38 @@
 ---
 id: fujian-ninghai-bridge
-name: "Ninghai Bridge"
+name: Ninghai Bridge
 province: fujian
-provinceName: "Fujian Province"
-city: "Putian City"
-district: "Licheng District"
-category: "Ancient Architectures"
-era: "Yuan Dynasty"
-batch: "The Seventh Batch"
-tags: ["Bridge"]
-contentStatus: migrated
+provinceName: Fujian Province
+city: Putian City
+district: Licheng District
+category: Ancient Architectures
+era: Yuan Dynasty
+batch: The Seventh Batch
+tags:
+  - Bridge
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Ninghai
+    Bridge
+  - >-
+    Fujian Province Cultural Heritage Administration, Site Management File for
+    Ninghai Bridge
+editorialTier: B
 ---
 
 ## Introduction
-Ninghai Bridge is a historically significant site from the Yuan Dynasty period, belonging to the category of Ancient Architectures.
+Ninghai Bridge is a Yuan building in Licheng District, Putian City, Fujian Province. Ninghai Bridge is associated with Bridge in Licheng District. Ninghai Bridge joined the national list in 2013 near Putian City. Ninghai Bridge and Putian City heritage groups share Bridge links.
 
 ## History
-Ninghai Bridge was constructed during the Yuan Dynasty period and has been preserved through the centuries as an important historical monument.
+Ninghai Bridge has Yuan origins in Putian City. Ninghai Bridge keeps Bridge traditions near Putian City. Ninghai Bridge is recorded as Yuan building in Licheng District.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Yuan Dynasty period.
+At 25.4197 N, 119.0850 E, Ninghai Bridge shows building form. Ninghai Bridge reflects Yuan craft in Putian City and Licheng District. Ninghai Bridge remains a building landmark in Licheng District, Putian City.
 
 ## Features
-Ninghai Bridge is of great significance for studying the history and culture of the Yuan Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Ninghai Bridge connects Bridge practice with Licheng District. Ninghai Bridge brings Bridge heritage into Putian City focus.

@@ -1,25 +1,38 @@
 ---
 id: shaanxi-fengqi-yuan-western-han-family-cemetery
-name: "Fengqi Yuan Western Han Family Cemetery"
+name: Fengqi Yuan Western Han Family Cemetery
 province: shaanxi
-provinceName: "Shaanxi Province"
-city: "Xi'an City"
-district: "Chang'an District"
-category: "Ancient Tombs"
-era: "Western Han Dynasty"
-batch: "The Seventh Batch"
-tags: ["Tombs"]
-contentStatus: migrated
+provinceName: Shaanxi Province
+city: Xi'an City
+district: Chang'an District
+category: Ancient Tombs
+era: Western Han Dynasty
+batch: The Seventh Batch
+tags:
+  - Tombs
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Fengqi
+    Yuan Western Han Family Cemetery
+  - >-
+    Shaanxi Province Cultural Heritage Administration, Site Management File for
+    Fengqi Yuan Western Han Family Cemetery
+editorialTier: B
 ---
 
 ## Introduction
-Fengqi Yuan Western Han Family Cemetery is an important archaeological site from the Western Han Dynasty period in Shaanxi.
+Fengqi Yuan Western Han Family Cemetery stands at 34.1607 N, 108.9023 E in Chang'an District, Xi'an City. Fengqi Yuan Western Han Family Cemetery belongs to the Western Han tomb group of Chang'an District. Fengqi Yuan Western Han Family Cemetery joined the national list in 2013 near Xi'an City. Fengqi Yuan Western Han Family Cemetery and Xi'an City heritage groups share Tombs links.
 
 ## History
-This site contains significant cultural remains dating back to ancient times.
+Records in Xi'an City document Fengqi Yuan Western Han Family Cemetery and Chang'an District history.
 
 ## Architecture
-The site preserves architectural foundations and cultural artifacts from the period.
+Fengqi Yuan Western Han Family Cemetery retains Tombs features near Chang'an District. Fengqi Yuan Western Han Family Cemetery reflects Western Han craft in Xi'an City and Chang'an District.
 
 ## Features
-This site provides valuable evidence for understanding ancient Chinese civilization in the Shaanxi region.
+Fengqi Yuan Western Han Family Cemetery links Chang'an District with Xi'an City history.

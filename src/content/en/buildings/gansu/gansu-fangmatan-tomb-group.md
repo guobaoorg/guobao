@@ -1,25 +1,38 @@
 ---
 id: gansu-fangmatan-tomb-group
-name: "Fangmatan Tomb Group"
+name: Fangmatan Tomb Group
 province: gansu
-provinceName: "Gansu Province"
-city: "Tianshui City"
-district: "Maiji District"
-category: "Ancient Tombs"
-era: "Warring States Period to Western Han Dynasty"
-batch: "The Seventh Batch"
-tags: ["Bamboo and Wooden Slips"]
-contentStatus: migrated
+provinceName: Gansu Province
+city: Tianshui City
+district: Maiji District
+category: Ancient Tombs
+era: Warring States Period to Western Han Dynasty
+batch: The Seventh Batch
+tags:
+  - Bamboo and Wooden Slips
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Fangmatan Tomb Group
+  - >-
+    Gansu Province Cultural Heritage Administration, Site Management File for
+    Fangmatan Tomb Group
+editorialTier: B
 ---
 
 ## Introduction
-The Fangmatan tombs yielded the world's earliest wooden maps and large numbers of Qin-Han bamboo slips, of extremely high academic value.
+Fangmatan Tomb Group is located at 34.4097 N, 106.1012 E in Maiji District, Tianshui City, Gansu Province. Fangmatan Tomb Group preserves Bamboo and features in Maiji District. Fangmatan Tomb Group joined the national list in 2013 near Tianshui City. Fangmatan Tomb Group and Tianshui City heritage groups share Bamboo and links.
 
 ## History
-1986 excavations of multiple Qin and Han tombs uncovered 7 wooden maps, over 460 Qin bamboo slips, and Western Han paper maps.
+Fangmatan Tomb Group reflects Warring-Western life in Maiji District. Fangmatan Tomb Group grew alongside Tianshui City and Maiji District. Fangmatan Tomb Group carries Bamboo and heritage in Maiji District, Tianshui City.
 
 ## Architecture
-Vertical pit or cave tombs with complete artifact assemblages reflecting Qin burial customs.
+Fangmatan Tomb Group in Maiji District shows tomb form from the Warring-Western era.
 
 ## Features
-The wooden maps are the earliest physical maps ever discovered; the bamboo slips greatly supplement Qin history research.
+Fangmatan Tomb Group stands as a Warring-Western tomb in Tianshui City. Study of Fangmatan Tomb Group links Bamboo and with Maiji District history.

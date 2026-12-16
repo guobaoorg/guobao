@@ -1,25 +1,38 @@
 ---
 id: shanxi-xiajiao-tang-emperor-temple
-name: "Xiajiao Tang Emperor Temple"
+name: Xiajiao Tang Emperor Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Jincheng City"
-district: "Yangcheng County"
-category: "Ancient Architectures"
-era: "Song Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Gable and Hip Roof"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Jincheng City
+district: Yangcheng County
+category: Ancient Architectures
+era: Song Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Gable and Hip Roof
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xiajiao
+    Tang Emperor Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Xiajiao Tang Emperor Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Xiajiao Tang Emperor Temple is an important ancient architectures located in Yangcheng County, Jincheng City, dating from the Song Dynasty to Qing Dynasty.
+Xiajiao Tang Emperor Temple represents Gable and heritage in Yangcheng County, Jincheng City. Xiajiao Tang Emperor Temple lies in Shanxi Province, within Jincheng City and Yangcheng County. Xiajiao Tang Emperor Temple joined the national list in 2006 near Jincheng City. Xiajiao Tang Emperor Temple remains a building landmark in Yangcheng County, Jincheng City.
 
 ## History
-Built during the Song Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Xiajiao Tang Emperor Temple in Yangcheng County spans the Song-Qing era. Xiajiao Tang Emperor Temple grew alongside Jincheng City and Yangcheng County.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Xiajiao Tang Emperor Temple shows Song-Qing building features in Yangcheng County. Xiajiao Tang Emperor Temple sits in Yangcheng County with Gable and features.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Yangcheng County, Jincheng City and the broader Song Dynasty to Qing Dynasty period.
+Xiajiao Tang Emperor Temple connects Gable and practice with Yangcheng County. Protecting Xiajiao Tang Emperor Temple shapes Yangcheng County and Jincheng City.

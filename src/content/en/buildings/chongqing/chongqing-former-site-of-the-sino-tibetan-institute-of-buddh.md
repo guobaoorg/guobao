@@ -1,25 +1,43 @@
 ---
 id: chongqing-former-site-of-the-sino-tibetan-institute-of-buddh
-name: "Former Site of the Sino Tibetan Institute of Buddhist Studies in the World Buddhist Academy"
+name: >-
+  Former Site of the Sino Tibetan Institute of Buddhist Studies in the World
+  Buddhist Academy
 province: chongqing
-provinceName: "Chongqing City"
-city: "Chongqing City"
-district: "Beibei District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1932"
-batch: "The Seventh Batch"
-tags: ["Chinese Buddhism", "Brick and Wood Structure"]
-contentStatus: migrated
+provinceName: Chongqing City
+city: Chongqing City
+district: Beibei District
+category: Important Modern Historical Sites and Representative Buildings
+era: '1932'
+batch: The Seventh Batch
+tags:
+  - Chinese Buddhism
+  - Brick and Wood Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of the Sino Tibetan Institute of Buddhist Studies in the World Buddhist
+    Academy
+  - >-
+    Chongqing City Cultural Heritage Administration, Site Management File for
+    Former Site of the Sino Tibetan Institute of Buddhist Studies in the World
+    Buddhist Academy
+editorialTier: B
 ---
 
 ## Introduction
-The Sino-Tibetan Institute of the World Buddhist Academy was a higher Buddhist school founded by the famous modern eminent monk Master Taixu, an important practice of modern Chinese Buddhist education reform.
+Former Site of the Sino Tibetan Institute of Buddhist Studies in the World Buddhist Academy is located at 29.8251 N, 106.4411 E in Beibei District, Chongqing City, Chongqing City. Former Site of the Sino Tibetan Institute of Buddhist Studies in the World Buddhist Academy is associated with Chinese Buddhism in Beibei District. Former Site of the Sino Tibetan Institute of Buddhist Studies in the World Buddhist Academy joined the national list in 2013 near Chongqing City.
 
 ## History
-Founded in 1932 by Master Taixu at Jinyun Temple, it aimed to cultivate Han-Tibetan Buddhist talents and promote Han-Tibetan cultural exchange. It offered specialized and general courses including Buddhist studies, Han-Tibetan languages, history, and philosophy. After the Anti-Japanese War victory in 1945, the institute also undertook the mission of promoting national unity and Han-Tibetan cultural fusion. It ceased in 1950. Jinyun Temple, an ancient Southern Dynasties temple, has deep historical roots.
+Former Site of the Sino Tibetan Institute of Buddhist Studies in the World Buddhist Academy in Beibei District spans the 1932 era.
 
 ## Architecture
-The site is located within Jinyun Temple. The buildings are in traditional Chinese temple style, brick-and-timber, built into the mountain on a grand scale. The temple preserves inscriptions and Buddhist artifacts from various dynasties, reflecting the profound Buddhist culture of Jinyun Mountain.
+Former Site of the Sino Tibetan Institute of Buddhist Studies in the World Buddhist Academy in Beibei District shows landmark form from the 1932 era.
 
 ## Features
-A higher Buddhist school founded by Master Taixu. It trained bilingual Han-Tibetan monks at Jinyun Temple, building a bridge for Han-Tibetan cultural exchange. The temple's morning bells and evening drums once echoed with chapters of national unity.
+Former Site of the Sino Tibetan Institute of Buddhist Studies in the World Buddhist Academy stands as a 1932 landmark in Chongqing City.

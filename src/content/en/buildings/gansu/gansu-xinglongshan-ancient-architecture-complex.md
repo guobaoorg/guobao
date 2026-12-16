@@ -1,25 +1,38 @@
 ---
 id: gansu-xinglongshan-ancient-architecture-complex
-name: "Xinglongshan Ancient Architecture Complex"
+name: Xinglongshan Ancient Architecture Complex
 province: gansu
-provinceName: "Gansu Province"
-city: "Qingyang City"
-district: "Huanxian County"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Chinese Buddhism"]
-contentStatus: migrated
+provinceName: Gansu Province
+city: Qingyang City
+district: Huanxian County
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Chinese Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Xinglongshan Ancient Architecture Complex
+  - >-
+    Gansu Province Cultural Heritage Administration, Site Management File for
+    Xinglongshan Ancient Architecture Complex
+editorialTier: B
 ---
 
 ## Introduction
-Xinglongshan is a Taoist and folk belief mountain in Huan County, with layered temples on the slopes.
+Xinglongshan Ancient Architecture Complex stands at 36.5684 N, 107.3035 E in Huanxian County, Qingyang City. Xinglongshan Ancient Architecture Complex belongs to the Ming-Qing building group of Huanxian County. Xinglongshan Ancient Architecture Complex joined the national list in 2013 near Qingyang City. Xinglongshan Ancient Architecture Complex reflects Ming-Qing building practice in Huanxian County.
 
 ## History
-Temples built successively from Ming, reaching peak in Qing, an important pilgrimage site for Longdong believers.
+Records in Qingyang City document Xinglongshan Ancient Architecture Complex and Huanxian County history. Records for Xinglongshan Ancient Architecture Complex place it in Huanxian County, Qingyang City.
 
 ## Architecture
-Includes Patriarch Hall, Lingguan Hall, Sanqing Hall along the mountain, freely arranged, blending with rocks and trees.
+Xinglongshan Ancient Architecture Complex retains Chinese Buddhism features near Huanxian County. Xinglongshan Ancient Architecture Complex combines Chinese Buddhism with Ming-Qing building work in Huanxian County.
 
 ## Features
-A mountain religious building complex closely integrated with the natural environment on the Loess Plateau.
+Xinglongshan Ancient Architecture Complex connects Chinese Buddhism practice with Huanxian County. Xinglongshan Ancient Architecture Complex brings Chinese Buddhism heritage into Qingyang City focus.

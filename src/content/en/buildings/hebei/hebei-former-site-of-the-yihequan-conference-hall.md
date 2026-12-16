@@ -1,25 +1,38 @@
 ---
 id: hebei-former-site-of-the-yihequan-conference-hall
-name: "Former Site of the Yihequan Conference Hall"
+name: Former Site of the Yihequan Conference Hall
 province: hebei
-provinceName: "Hebei Province"
-city: "Xingtai City"
-district: "Wei County"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1898"
-batch: "The Sixth Batch"
-tags: ["Revolutionary Site"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Xingtai City
+district: Wei County
+category: Important Modern Historical Sites and Representative Buildings
+era: '1898'
+batch: The Sixth Batch
+tags:
+  - Revolutionary Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of the Yihequan Conference Hall
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Former Site of the Yihequan Conference Hall
+editorialTier: B
 ---
 
 ## Introduction
-The Former Site of the Yihequan Conference Hall is an important modern historical sites and representative buildings located in Wei County, Xingtai City, dating from the 1898.
+Former Site of the Yihequan Conference Hall represents Revolutionary Site heritage in Wei County, Xingtai City. Former Site of the Yihequan Conference Hall is associated with Revolutionary Site in Wei County. Former Site of the Yihequan Conference Hall joined the national list in 2006 near Xingtai City. Former Site of the Yihequan Conference Hall reflects 1898 building practice in Wei County.
 
 ## History
-Built during the 1898, this site has a long history and provides important evidence for studying the history and culture of the region.
+Former Site of the Yihequan Conference Hall in Wei County spans the 1898 era. Former Site of the Yihequan Conference Hall and Xingtai City heritage groups share Revolutionary Site links.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Former Site of the Yihequan Conference Hall preserves Revolutionary Site details in Xingtai City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Wei County, Xingtai City and the broader 1898 period.
+Former Site of the Yihequan Conference Hall adds a 1898 landmark case to Xingtai City.

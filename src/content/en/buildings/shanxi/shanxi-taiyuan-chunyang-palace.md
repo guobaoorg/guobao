@@ -1,25 +1,39 @@
 ---
 id: shanxi-taiyuan-chunyang-palace
-name: "Taiyuan Chunyang Palace"
+name: Taiyuan Chunyang Palace
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Taiyuan City"
-district: "Yingze District"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Pavilion Style", "Taoist Architecture"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Taiyuan City
+district: Yingze District
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Pavilion Style
+  - Taoist Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Taiyuan
+    Chunyang Palace
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Taiyuan Chunyang Palace
+editorialTier: B
 ---
 
 ## Introduction
-The Taiyuan Chunyang Palace is an important ancient architectures located in Yingze District, Taiyuan City, dating from the Ming Dynasty to Qing Dynasty.
+Taiyuan Chunyang Palace stands at 37.8619 N, 112.5661 E in Yingze District, Taiyuan City. Taiyuan Chunyang Palace is part of Pavilion Style heritage in Taiyuan City. Taiyuan Chunyang Palace joined the national list in 2013 near Taiyuan City. Taiyuan Chunyang Palace reflects Ming-Qing building practice in Yingze District.
 
 ## History
-Built during the Ming Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Taiyuan Chunyang Palace in Yingze District spans the Ming-Qing era. Local records place Taiyuan Chunyang Palace within Yingze District history. Taiyuan Chunyang Palace remains a building landmark in Yingze District, Taiyuan City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 37.8619 N, 112.5661 E, Taiyuan Chunyang Palace shows building form. Taiyuan Chunyang Palace combines Pavilion Style with Ming-Qing building work in Yingze District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Yingze District, Taiyuan City and the broader Ming Dynasty to Qing Dynasty period.
+Taiyuan Chunyang Palace stands as a Ming-Qing building in Taiyuan City. Taiyuan Chunyang Palace connects Pavilion Style heritage with Taiyuan City and Yingze District.

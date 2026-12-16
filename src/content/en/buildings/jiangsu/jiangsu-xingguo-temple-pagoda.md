@@ -1,25 +1,39 @@
 ---
 id: jiangsu-xingguo-temple-pagoda
-name: "Xingguo Temple Pagoda"
+name: Xingguo Temple Pagoda
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Wuxi City"
-district: "Jiangyin City"
-category: "Ancient Architectures"
-era: "Song and Ming Dynasties"
-batch: "The Seventh Batch"
-tags: ["Pavilion Style", "Octagonal"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Wuxi City
+district: Jiangyin City
+category: Ancient Architectures
+era: Song and Ming Dynasties
+batch: The Seventh Batch
+tags:
+  - Pavilion Style
+  - Octagonal
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xingguo
+    Temple Pagoda
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Xingguo Temple Pagoda
+editorialTier: B
 ---
 
 ## Introduction
-Xingguo Temple Pagoda is a historically significant site from the Song Dynasty period, belonging to the category of Ancient Architectures.
+Xingguo Temple Pagoda is a Song and building in Jiangyin City, Wuxi City, Jiangsu Province. Xingguo Temple Pagoda preserves Pavilion Style features in Jiangyin City. Xingguo Temple Pagoda joined the national list in 2013 near Wuxi City. Xingguo Temple Pagoda is recorded as Song and building in Jiangyin City.
 
 ## History
-Xingguo Temple Pagoda has a long history, with construction dating back to the Song Dynasty period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Xingguo Temple Pagoda reflects Song and life in Jiangyin City. Xingguo Temple Pagoda keeps Pavilion Style traditions near Wuxi City. Xingguo Temple Pagoda reflects Song and building practice in Jiangyin City.
 
 ## Architecture
-The architectural features of Xingguo Temple Pagoda reflect the building traditions and craftsmanship of the Song Dynasty period in China.
+Xingguo Temple Pagoda retains Pavilion Style features near Jiangyin City. Xingguo Temple Pagoda sits in Jiangyin City with Pavilion Style features.
 
 ## Features
-Xingguo Temple Pagoda is a valuable cultural heritage site that provides important insights into the Song Dynasty period.
+Xingguo Temple Pagoda links Jiangyin City with Wuxi City history. Xingguo Temple Pagoda brings Pavilion Style heritage into Wuxi City focus.

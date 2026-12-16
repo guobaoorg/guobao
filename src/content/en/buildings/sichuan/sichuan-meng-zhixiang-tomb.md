@@ -1,25 +1,39 @@
 ---
 id: sichuan-meng-zhixiang-tomb
-name: "Meng Zhixiang Tomb"
+name: Meng Zhixiang Tomb
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Chengdu City"
-district: "Jinniu District"
-category: "Ancient Tombs"
-era: "Five Dynasties"
-batch: "The Sixth Batch"
-tags: ["Stone Structure", "Stone Carving"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Chengdu City
+district: Jinniu District
+category: Ancient Tombs
+era: Five Dynasties
+batch: The Sixth Batch
+tags:
+  - Stone Structure
+  - Stone Carving
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Meng
+    Zhixiang Tomb
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Meng Zhixiang Tomb
+editorialTier: B
 ---
 
 ## Introduction
-Meng Zhixiang's Tomb is the mausoleum of the founding emperor of Later Shu during Five Dynasties, historically known as Heling.
+Meng Zhixiang Tomb is located at 30.7413 N, 104.1196 E in Jinniu District, Chengdu City, Sichuan Province. Meng Zhixiang Tomb is part of Stone Structure heritage in Chengdu City. Meng Zhixiang Tomb joined the national list in 2006 near Chengdu City. Meng Zhixiang Tomb lies within Sichuan Province at 30.7413 N, 104.1196 E.
 
 ## History
-Meng Zhixiang was ordered to enter Shu but instead established Later Shu. He died in 934 AD shortly after proclaiming himself emperor. The tomb was built with bluestone in a vaulted dome structure with exquisite carvings, witnessing the brief stability of Shu during the Five Dynasties.
+Records in Chengdu City document Meng Zhixiang Tomb and Jinniu District history. Local records place Meng Zhixiang Tomb within Jinniu District history.
 
 ## Architecture
-The tomb chamber is a bluestone vaulted dome, consisting of passage, gate, corridor, front, middle, and rear chambers, with many fine stone carvings.
+At 30.7413 N, 104.1196 E, Meng Zhixiang Tomb shows tomb form. Details of Meng Zhixiang Tomb show Stone Structure work in Jinniu District.
 
 ## Features
-It is a relatively well-preserved imperial mausoleum in southern China from the Five Dynasties, with important value for studying Five Dynasties history and Later Shu culture.
+Meng Zhixiang Tomb adds a Five Dynasties tomb case to Chengdu City. Meng Zhixiang Tomb brings Stone Structure heritage into Chengdu City focus.

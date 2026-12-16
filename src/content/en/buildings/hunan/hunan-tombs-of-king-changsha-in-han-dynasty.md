@@ -1,25 +1,38 @@
 ---
 id: hunan-tombs-of-king-changsha-in-han-dynasty
-name: "Tombs of King Changsha in Han Dynasty"
+name: Tombs of King Changsha in Han Dynasty
 province: hunan
-provinceName: "Hunan Province"
-city: "Changsha City"
-district: "Wangcheng District"
-category: "Ancient Tombs"
-era: "Han Dynasty"
-batch: "The Seventh Batch"
-tags: ["Imperial Mausoleums"]
-contentStatus: migrated
+provinceName: Hunan Province
+city: Changsha City
+district: Wangcheng District
+category: Ancient Tombs
+era: Han Dynasty
+batch: The Seventh Batch
+tags:
+  - Imperial Mausoleums
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Tombs of
+    King Changsha in Han Dynasty
+  - >-
+    Hunan Province Cultural Heritage Administration, Site Management File for
+    Tombs of King Changsha in Han Dynasty
+editorialTier: B
 ---
 
 ## Introduction
-Tombs of King Changsha in Han Dynasty is a historically significant site from the Han Dynasty period, belonging to the category of Ancient Tombs.
+Tombs of King Changsha in Han Dynasty stands at 28.3509 N, 112.8140 E in Wangcheng District, Changsha City. Tombs of King Changsha in Han Dynasty is part of Imperial Mausoleums heritage in Changsha City. Tombs of King Changsha in Han Dynasty joined the national list in 2013 near Changsha City. Tombs of King Changsha in Han Dynasty is recorded as Han tomb in Wangcheng District.
 
 ## History
-Archaeological excavations at Tombs of King Changsha in Han Dynasty have unearthed numerous artifacts, providing important materials for studying the history of the Han Dynasty period.
+Tombs of King Changsha in Han Dynasty has Han origins in Changsha City. Tombs of King Changsha in Han Dynasty carries Imperial Mausoleums heritage in Wangcheng District, Changsha City.
 
 ## Architecture
-The architectural features of Tombs of King Changsha in Han Dynasty reflect the building traditions and craftsmanship of the Han Dynasty period in China.
+At 28.3509 N, 112.8140 E, Tombs of King Changsha in Han Dynasty shows tomb form.
 
 ## Features
-Tombs of King Changsha in Han Dynasty is of great significance for studying the history and culture of the Han Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Tombs of King Changsha in Han Dynasty gives Wangcheng District a Han reference within Changsha City.

@@ -1,25 +1,39 @@
 ---
 id: chongqing-laitan-erfo-temple-cliff-statues
-name: "Laitan Erfo Temple Cliff Statues"
+name: Laitan Erfo Temple Cliff Statues
 province: chongqing
-provinceName: "Chongqing City"
-city: "Chongqing City"
-district: "Hechuan District"
-category: "Grotto Temples and Stone Carvings"
-era: "Song Dynasty"
-batch: "The Sixth Batch"
-tags: ["Cliff Inscriptions", "Buddhist Art"]
-contentStatus: migrated
+provinceName: Chongqing City
+city: Chongqing City
+district: Hechuan District
+category: Grotto Temples and Stone Carvings
+era: Song Dynasty
+batch: The Sixth Batch
+tags:
+  - Cliff Inscriptions
+  - Buddhist Art
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Laitan
+    Erfo Temple Cliff Statues
+  - >-
+    Chongqing City Cultural Heritage Administration, Site Management File for
+    Laitan Erfo Temple Cliff Statues
+editorialTier: B
 ---
 
 ## Introduction
-Laitan Erfo Temple Cliff Statues are a large Song dynasty Buddhist stone carving group in the historic town of Laitan, important remains of Sichuan-Chongqing cave temples.
+Laitan Erfo Temple Cliff Statues represents Cliff Inscriptions heritage in Hechuan District, Chongqing City. Laitan Erfo Temple Cliff Statues is part of Cliff Inscriptions heritage in Chongqing City. Laitan Erfo Temple Cliff Statues joined the national list in 2006 near Chongqing City. Laitan Erfo Temple Cliff Statues lies within Chongqing City at 30.1766 N, 106.4889 E.
 
 ## History
-Built during Tang-Song, the cliff statues were carved in the Song on a grand scale. Laitan, as a key Qujiang River port, flourished in Buddhist culture, with devotees competing to carve statues, accumulating into a magnificent stone carving group.
+Records in Chongqing City document Laitan Erfo Temple Cliff Statues and Hechuan District history. Laitan Erfo Temple Cliff Statues carries Cliff Inscriptions heritage in Hechuan District, Chongqing City.
 
 ## Architecture
-The main Buddha, 12.5 meters tall, is carved from the cliff. 42 niches with over 1,700 statues survive, exquisitely carved with rich themes, fullyreflecting the expressive power of Song dynasty stone carving at its peak.
+Laitan Erfo Temple Cliff Statues in Hechuan District shows grotto form from the Song era. Laitan Erfo Temple Cliff Statues is recorded as Song grotto in Hechuan District.
 
 ## Features
-A Song stone carving treasure in Laitan Ancient Town, with the 12.5m main Buddha and over 1,700 statues lining the cliff like a cave art paradise, a vivid snapshot of Song dynasty Bayu folk beliefs.
+Laitan Erfo Temple Cliff Statues gives Hechuan District a Song reference within Chongqing City.

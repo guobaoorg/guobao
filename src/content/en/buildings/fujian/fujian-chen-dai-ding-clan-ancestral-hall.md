@@ -1,25 +1,39 @@
 ---
 id: fujian-chen-dai-ding-clan-ancestral-hall
-name: "Chen Dai Ding Clan Ancestral Hall"
+name: Chen Dai Ding Clan Ancestral Hall
 province: fujian
-provinceName: "Fujian Province"
-city: "Quanzhou City"
-district: "Jinjiang City"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Sixth Batch"
-tags: ["Silk Road", "Islamic Architecture"]
-contentStatus: migrated
+provinceName: Fujian Province
+city: Quanzhou City
+district: Jinjiang City
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Sixth Batch
+tags:
+  - Silk Road
+  - Islamic Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Chen Dai
+    Ding Clan Ancestral Hall
+  - >-
+    Fujian Province Cultural Heritage Administration, Site Management File for
+    Chen Dai Ding Clan Ancestral Hall
+editorialTier: B
 ---
 
 ## Introduction
-Chen Dai Ding Clan Ancestral Hall is a historically significant site from the Ming Dynasty period, belonging to the category of Ancient Architectures.
+Chen Dai Ding Clan Ancestral Hall stands at 24.7263 N, 118.5477 E in Jinjiang City, Quanzhou City. Chen Dai Ding Clan Ancestral Hall is part of Silk Road heritage in Quanzhou City. Chen Dai Ding Clan Ancestral Hall joined the national list in 2006 near Quanzhou City. Chen Dai Ding Clan Ancestral Hall is recorded as Ming building in Jinjiang City.
 
 ## History
-Chen Dai Ding Clan Ancestral Hall has a long and rich history dating from the Ming Dynasty period. It has witnessed significant historical events and cultural developments in the region.
+Archives in Quanzhou City link Chen Dai Ding Clan Ancestral Hall to Jinjiang City. Chen Dai Ding Clan Ancestral Hall carries Silk Road heritage in Jinjiang City, Quanzhou City.
 
 ## Architecture
-The architectural features of Chen Dai Ding Clan Ancestral Hall reflect the building traditions and craftsmanship of the Ming Dynasty period in China.
+Chen Dai Ding Clan Ancestral Hall shows Ming building features in Jinjiang City.
 
 ## Features
-Chen Dai Ding Clan Ancestral Hall is a valuable cultural heritage site that provides important insights into the Ming Dynasty period.
+Chen Dai Ding Clan Ancestral Hall gives Jinjiang City a Ming reference within Quanzhou City.

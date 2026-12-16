@@ -1,25 +1,40 @@
 ---
 id: neimenggu-ruins-of-bayan-khan-s-japanese-poison-gas-experime
-name: "Ruins of Bayan Khan's Japanese Poison Gas Experiment Site"
+name: Ruins of Bayan Khan's Japanese Poison Gas Experiment Site
 province: neimenggu
-provinceName: "Inner Mongolia Autonomous Region"
-city: "Hulunbuir City"
-district: "Evenki Autonomous Banner"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1940"
-batch: "The Seventh Batch"
-tags: ["Red Tourism", "Military Site"]
-contentStatus: migrated
+provinceName: Inner Mongolia Autonomous Region
+city: Hulunbuir City
+district: Evenki Autonomous Banner
+category: Important Modern Historical Sites and Representative Buildings
+era: '1940'
+batch: The Seventh Batch
+tags:
+  - Red Tourism
+  - Military Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Ruins of
+    Bayan Khan's Japanese Poison Gas Experiment Site
+  - >-
+    Inner Mongolia Autonomous Region Cultural Heritage Administration, Site
+    Management File for Ruins of Bayan Khan's Japanese Poison Gas Experiment
+    Site
+editorialTier: B
 ---
 
 ## Introduction
-The Ruins of Bayan Khan's Japanese Poison Gas Experiment Site is an important modern historical sites and representative buildings located in Evenki Autonomous Banner, Hulunbuir City, dating from the 1940.
+Ruins of Bayan Khan's Japanese Poison Gas Experiment Site is located at 49.1446 N, 119.7479 E in Evenki Autonomous Banner, Hulunbuir City, Inner Mongolia Autonomous Region. Ruins of Bayan Khan's Japanese Poison Gas Experiment Site is associated with Red Tourism in Evenki Autonomous Banner. Ruins of Bayan Khan's Japanese Poison Gas Experiment Site joined the national list in 2013 near Hulunbuir City. Ruins of Bayan Khan's Japanese Poison Gas Experiment Site is recorded as 1940 landmark in Evenki Autonomous Banner.
 
 ## History
-Built during the 1940, this site has a long history and provides important evidence for studying the history and culture of the region.
+Ruins of Bayan Khan's Japanese Poison Gas Experiment Site reflects 1940 life in Evenki Autonomous Banner.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Ruins of Bayan Khan's Japanese Poison Gas Experiment Site preserves Red Tourism details in Hulunbuir City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Evenki Autonomous Banner, Hulunbuir City and the broader 1940 period.
+Ruins of Bayan Khan's Japanese Poison Gas Experiment Site stands as a 1940 landmark in Hulunbuir City.

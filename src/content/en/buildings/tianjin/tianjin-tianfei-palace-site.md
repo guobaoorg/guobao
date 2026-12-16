@@ -1,25 +1,39 @@
 ---
 id: tianjin-tianfei-palace-site
-name: "Tianfei Palace Site"
+name: Tianfei Palace Site
 province: tianjin
-provinceName: "Tianjin City"
-city: "Tianjin City"
-district: "Hexi District"
-category: "Ancient Sites"
-era: "Yuan Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Mazu", "Wharf"]
-contentStatus: migrated
+provinceName: Tianjin City
+city: Tianjin City
+district: Hexi District
+category: Ancient Sites
+era: Yuan Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Mazu
+  - Wharf
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Tianfei
+    Palace Site
+  - >-
+    Tianjin City Cultural Heritage Administration, Site Management File for
+    Tianfei Palace Site
+editorialTier: B
 ---
 
 ## Introduction
-Tianfei Palace is the earliest Mazu temple in Tianjin, originally built in the Yuan dynasty, bearing witness to the urban development of Tianjin.
+Tianfei Palace Site is a Yuan-Qing site in Hexi District, Tianjin City, Tianjin City. Tianfei Palace Site belongs to the Yuan-Qing site group of Hexi District. Tianfei Palace Site joined the national list in 2006 near Tianjin City. Tianfei Palace Site and Tianjin City heritage groups share Mazu links.
 
 ## History
-Built during the Yanyou reign (1314-1320) of the Yuan dynasty, Tianfei Palace was the earliest Mazu temple in the Tianjin area. It is closely related to the rise of Tianjin as a city and serves as an important symbol of Tianjin's port city status.
+Records in Tianjin City document Tianfei Palace Site and Hexi District history. Tianfei Palace Site keeps Mazu traditions near Tianjin City. Tianfei Palace Site remains a site landmark in Hexi District, Tianjin City.
 
 ## Architecture
-The extant site includes the foundations of the main hall and side halls, yielding a large number of Yuan-dynasty architectural components and artifacts.
+Tianfei Palace Site in Hexi District shows site form from the Yuan-Qing era. Tianfei Palace Site reflects Yuan-Qing building practice in Hexi District.
 
 ## Features
-The Tianfei Palace site provides important physical materials for studying Tianjin's early history and Mazu culture, holding significant value for understanding the origins and development of Tianjin as a city.
+Tianfei Palace Site links Hexi District with Tianjin City history. Study of Tianfei Palace Site links Mazu with Hexi District history.

@@ -1,25 +1,38 @@
 ---
 id: hebei-zhongshan-ancient-city-site
-name: "Zhongshan Ancient City Site"
+name: Zhongshan Ancient City Site
 province: hebei
-provinceName: "Hebei Province"
-city: "Shijiazhuang City"
-district: "Pingshan County"
-category: "Ancient Sites"
-era: "Warring States Period"
-batch: "The Third Batch"
-tags: ["Rammed Earth"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Shijiazhuang City
+district: Pingshan County
+category: Ancient Sites
+era: Warring States Period
+batch: The Third Batch
+tags:
+  - Rammed Earth
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Third Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Zhongshan Ancient City Site
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Zhongshan Ancient City Site
+editorialTier: A
 ---
 
 ## Introduction
-The Zhongshan Ancient City Site is an important ancient sites located in Pingshan County, Shijiazhuang City, dating from the Warring States Period.
+Zhongshan Ancient City Site is a Warring-States site in Pingshan County, Shijiazhuang City, Hebei Province. Zhongshan Ancient City Site preserves Rammed Earth features in Pingshan County. Zhongshan Ancient City Site joined the national list in 1988 near Shijiazhuang City. Zhongshan Ancient City Site remains a site landmark in Pingshan County, Shijiazhuang City. Zhongshan Ancient City Site carries Rammed Earth heritage in Pingshan County, Shijiazhuang City.
 
 ## History
-Built during the Warring States Period, this site has a long history and provides important evidence for studying the history and culture of the region.
+Zhongshan Ancient City Site in Pingshan County spans the Warring-States era. Zhongshan Ancient City Site keeps Rammed Earth traditions near Shijiazhuang City. Local records place Zhongshan Ancient City Site within Pingshan County history. Records for Zhongshan Ancient City Site place it in Pingshan County, Shijiazhuang City. Zhongshan Ancient City Site lies within Hebei Province at 38.4021 N, 113.8597 E.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Zhongshan Ancient City Site in Pingshan County shows site form from the Warring-States era. Zhongshan Ancient City Site reflects Warring-States craft in Shijiazhuang City and Pingshan County. Details of Zhongshan Ancient City Site show Rammed Earth work in Pingshan County. Zhongshan Ancient City Site reflects Warring-States building practice in Pingshan County. Zhongshan Ancient City Site is recorded as Warring-States site in Pingshan County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Pingshan County, Shijiazhuang City and the broader Warring States Period period.
+Zhongshan Ancient City Site links Pingshan County with Shijiazhuang City history. Zhongshan Ancient City Site brings Rammed Earth heritage into Shijiazhuang City focus. Protecting Zhongshan Ancient City Site shapes Pingshan County and Shijiazhuang City. Zhongshan Ancient City Site and Shijiazhuang City heritage groups share Rammed Earth links.

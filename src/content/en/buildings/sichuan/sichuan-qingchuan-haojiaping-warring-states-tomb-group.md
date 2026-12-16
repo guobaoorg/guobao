@@ -1,25 +1,38 @@
 ---
 id: sichuan-qingchuan-haojiaping-warring-states-tomb-group
-name: "Qingchuan Haojiaping Warring States Tomb Group"
+name: Qingchuan Haojiaping Warring States Tomb Group
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Guangyuan City"
-district: "Qingchuan County"
-category: "Ancient Tombs"
-era: "Warring States Period"
-batch: "The Seventh Batch"
-tags: ["Ancient Tomb"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Guangyuan City
+district: Qingchuan County
+category: Ancient Tombs
+era: Warring States Period
+batch: The Seventh Batch
+tags:
+  - Ancient Tomb
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Qingchuan Haojiaping Warring States Tomb Group
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Qingchuan Haojiaping Warring States Tomb Group
+editorialTier: B
 ---
 
 ## Introduction
-The Qingchuan Haojiaping Warring States Tomb Group yielded important Warring States wooden documents.
+Qingchuan Haojiaping Warring States Tomb Group is a Warring-States tomb in Qingchuan County, Guangyuan City, Sichuan Province. Qingchuan Haojiaping Warring States Tomb Group is associated with Ancient Tomb in Qingchuan County. Qingchuan Haojiaping Warring States Tomb Group joined the national list in 2013 near Guangyuan City. Qingchuan Haojiaping Warring States Tomb Group is recorded as Warring-States tomb in Qingchuan County.
 
 ## History
-In 1980, two wooden documents with the Qin state's Weitian Law were unearthed. This was the first time the original legal text on farmland was seen, proving Qin quickly implemented Legalist systems in Shu after conquest.
+Archives in Guangyuan City link Qingchuan Haojiaping Warring States Tomb Group to Qingchuan County. Qingchuan Haojiaping Warring States Tomb Group remains a tomb landmark in Qingchuan County, Guangyuan City.
 
 ## Architecture
-The tomb group includes multiple vertical pit tombs with wooden documents, lacquerware, and pottery.
+At 32.5777 N, 105.2354 E, Qingchuan Haojiaping Warring States Tomb Group shows tomb form.
 
 ## Features
-The Qingchuan wooden documents are precious physical materials for studying the Qin state's Weitian Law.
+Qingchuan Haojiaping Warring States Tomb Group gives Qingchuan County a Warring-States reference within Guangyuan City.

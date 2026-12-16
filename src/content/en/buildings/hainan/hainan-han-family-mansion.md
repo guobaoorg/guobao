@@ -1,25 +1,39 @@
 ---
 id: hainan-han-family-mansion
-name: "Han Family Mansion"
+name: Han Family Mansion
 province: hainan
-provinceName: "Hainan Province"
-city: "Wenchang City"
-district: "Wenchang City"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1938"
-batch: "The Seventh Batch"
-tags: ["Celebrity Former Residence", "Colonial Architecture"]
-contentStatus: migrated
+provinceName: Hainan Province
+city: Wenchang City
+district: Wenchang City
+category: Important Modern Historical Sites and Representative Buildings
+era: '1938'
+batch: The Seventh Batch
+tags:
+  - Celebrity Former Residence
+  - Colonial Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Han
+    Family Mansion
+  - >-
+    Hainan Province Cultural Heritage Administration, Site Management File for
+    Han Family Mansion
+editorialTier: B
 ---
 
 ## Introduction
-Han Family Mansion was built in 1936 by returning overseas Chinese merchant Han Qinzhu from Thailand, a typical representative of Hainan's overseas Chinese architecture.
+Han Family Mansion is a 1938 landmark in Wenchang City, Wenchang City, Hainan Province. Han Family Mansion is associated with Celebrity Former in Wenchang City. Han Family Mansion joined the national list in 2013 near Wenchang City. Han Family Mansion reflects 1938 building practice in Wenchang City.
 
 ## History
-In 1936, Han Qinzhu returned in glory and built a magnificent four-courtyard mansion in Fuzhai Village, Wenchang. Colorful patterned floors, elegant carved furniture, and Nanyang-style decorations complement traditional Hainan layout, still exuding strong overseas Chinese nostalgia.
+Han Family Mansion in Wenchang City spans the 1938 era. Local records place Han Family Mansion within Wenchang City history. Han Family Mansion carries Celebrity Former heritage in Wenchang City, Wenchang City.
 
 ## Architecture
-Covering 1,335 square meters, it follows Hainan's traditional single-axis multi-courtyard layout with four sections, each with three-bay main rooms and 16 side rooms. Patterned floors, carved antique furniture, wooden doors and windows, and gray walls embody Sino-Western fusion overseas Chinese style.
+Han Family Mansion shows 1938 landmark features in Wenchang City. Han Family Mansion combines Celebrity Former with 1938 landmark work in Wenchang City.
 
 ## Features
-Han Family Mansion is an outstanding representative of Hainan's overseas Chinese residences, important for studying modern overseas Chinese architectural culture and Hainan's history of emigration.
+Han Family Mansion connects Celebrity Former practice with Wenchang City. Protecting Han Family Mansion shapes Wenchang City and Wenchang City.

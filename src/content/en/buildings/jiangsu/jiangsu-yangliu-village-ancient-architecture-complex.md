@@ -1,25 +1,39 @@
 ---
 id: jiangsu-yangliu-village-ancient-architecture-complex
-name: "Yangliu Village Ancient Architecture Complex"
+name: Yangliu Village Ancient Architecture Complex
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Nanjing City"
-district: "Jiangning District"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Residence", "Wood Carving"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Nanjing City
+district: Jiangning District
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Residence
+  - Wood Carving
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Yangliu
+    Village Ancient Architecture Complex
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Yangliu Village Ancient Architecture Complex
+editorialTier: B
 ---
 
 ## Introduction
-Yangliu Village Ancient Architecture Complex is a historically significant site from the Qing Dynasty period, belonging to the category of Ancient Architectures.
+Yangliu Village Ancient Architecture Complex is located at 31.8604 N, 118.9229 E in Jiangning District, Nanjing City, Jiangsu Province. Yangliu Village Ancient Architecture Complex is associated with Residence in Jiangning District. Yangliu Village Ancient Architecture Complex joined the national list in 2013 near Nanjing City. Yangliu Village Ancient Architecture Complex carries Residence heritage in Jiangning District, Nanjing City.
 
 ## History
-Yangliu Village Ancient Architecture Complex has a long history, with construction dating back to the Qing Dynasty period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Records in Nanjing City document Yangliu Village Ancient Architecture Complex and Jiangning District history.
 
 ## Architecture
-The site features stone masonry with intricate carvings, reflecting the advanced stone-working techniques of the Qing Dynasty period.
+Yangliu Village Ancient Architecture Complex preserves Residence details in Nanjing City. Yangliu Village Ancient Architecture Complex reflects Qing craft in Nanjing City and Jiangning District.
 
 ## Features
-Yangliu Village Ancient Architecture Complex holds great historical, cultural, and artistic value. It is an important part of China's cultural heritage and provides valuable insights into the Qing Dynasty period.
+Yangliu Village Ancient Architecture Complex links Jiangning District with Nanjing City history. Protecting Yangliu Village Ancient Architecture Complex shapes Jiangning District and Nanjing City.

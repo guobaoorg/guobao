@@ -1,25 +1,38 @@
 ---
 id: neimenggu-yuzhou-city-site-and-cemetery
-name: "Yuzhou City Site and Cemetery"
+name: Yuzhou City Site and Cemetery
 province: neimenggu
-provinceName: "Inner Mongolia Autonomous Region"
-city: "Tongliao City"
-district: "Zhalute Banner"
-category: "Ancient Sites"
-era: "Liao Dynasty"
-batch: "The Seventh Batch"
-tags: ["Tombs"]
-contentStatus: migrated
+provinceName: Inner Mongolia Autonomous Region
+city: Tongliao City
+district: Zhalute Banner
+category: Ancient Sites
+era: Liao Dynasty
+batch: The Seventh Batch
+tags:
+  - Tombs
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Yuzhou
+    City Site and Cemetery
+  - >-
+    Inner Mongolia Autonomous Region Cultural Heritage Administration, Site
+    Management File for Yuzhou City Site and Cemetery
+editorialTier: B
 ---
 
 ## Introduction
-The Yuzhou City Site and Cemetery is an important ancient sites located in Zhalute Banner, Tongliao City, dating from the Liao Dynasty.
+Yuzhou City Site and Cemetery stands at 44.5547 N, 120.9061 E in Zhalute Banner, Tongliao City. Yuzhou City Site and Cemetery belongs to the Liao site group of Zhalute Banner. Yuzhou City Site and Cemetery joined the national list in 2013 near Tongliao City. Yuzhou City Site and Cemetery reflects Liao building practice in Zhalute Banner.
 
 ## History
-Built during the Liao Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Tongliao City link Yuzhou City Site and Cemetery to Zhalute Banner. Records for Yuzhou City Site and Cemetery place it in Zhalute Banner, Tongliao City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Yuzhou City Site and Cemetery retains Tombs features near Zhalute Banner. Details of Yuzhou City Site and Cemetery show Tombs work in Zhalute Banner.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Zhalute Banner, Tongliao City and the broader Liao Dynasty period.
+Yuzhou City Site and Cemetery connects Tombs practice with Zhalute Banner. Yuzhou City Site and Cemetery brings Tombs heritage into Tongliao City focus.

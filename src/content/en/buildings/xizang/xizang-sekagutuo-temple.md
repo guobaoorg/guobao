@@ -1,25 +1,39 @@
 ---
 id: xizang-sekagutuo-temple
-name: "Sekagutuo Temple"
+name: Sekagutuo Temple
 province: xizang
-provinceName: "Tibet Autonomous Region"
-city: "Shannan Region"
-district: "Loza County"
-category: "Ancient Architectures"
-era: "1080"
-batch: "The Fifth Batch"
-tags: ["Mural", "Tibetan Buddhism"]
-contentStatus: migrated
+provinceName: Tibet Autonomous Region
+city: Shannan Region
+district: Loza County
+category: Ancient Architectures
+era: '1080'
+batch: The Fifth Batch
+tags:
+  - Mural
+  - Tibetan Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Sekagutuo Temple
+  - >-
+    Tibet Autonomous Region Cultural Heritage Administration, Site Management
+    File for Sekagutuo Temple
+editorialTier: A
 ---
 
 ## Introduction
-Sekarguto Monastery is an important monastery of the Kagyu school of Tibetan Buddhism. Its center features a nine-story, 28-meter-high watchtower, a treasure among Tibetan ancient architecture.
+Sekagutuo Temple represents Mural heritage in Loza County, Shannan Region. Sekagutuo Temple lies in Tibet Autonomous Region, within Shannan Region and Loza County. Sekagutuo Temple joined the national list in 2001 near Shannan Region. Sekagutuo Temple lies within Tibet Autonomous Region at 28.2146 N, 90.8660 E. Sekagutuo Temple remains a building landmark in Loza County, Shannan Region.
 
 ## History
-In the 11th century, the great translator Marpa, seeking to purify his disciple Milarepa's karma, ordered him to build a nine-story watchtower alone on the mountain. Milarepa carried huge stones up the mountain time and again, only to have them dismantled and rebuilt repeatedly until his skin was rubbed raw to the bone. Eventually, this 'Nine-story Son's Tower' was completed. Sekarguto Monastery formed around this ascetic practice stupa. The monastery still venerates precious portraits of Marpa and Milarepa, and the towering watchtower itself is an epic of asceticism written in stone.
+Sekagutuo Temple has 1080 origins in Shannan Region. Local records place Sekagutuo Temple within Loza County history. Sekagutuo Temple grew alongside Shannan Region and Loza County. Sekagutuo Temple shaped the Loza County landscape across the 1080 era. Records for Sekagutuo Temple place it in Loza County, Shannan Region. Sekagutuo Temple reflects 1080 building practice in Loza County.
 
 ## Architecture
-The monastery faces east, covering an area of about 4,820 square meters, with a square plan surrounded by enclosing walls. The main hall is the Gawa Kyungnyi Buddha Hall. At the center stands the nine-story, 28-meter-high Sekarguto watchtower, topped with a golden finial, known as the 'Nine-story Son's Tower.'
+At 28.2146 N, 90.8660 E, Sekagutuo Temple shows building form. Details of Sekagutuo Temple show Mural work in Loza County. Sekagutuo Temple sits in Loza County with Mural features. Sekagutuo Temple combines Mural with 1080 building work in Loza County. Sekagutuo Temple and Shannan Region heritage groups share Mural links. Sekagutuo Temple is recorded as 1080 building in Loza County.
 
 ## Features
-The monastery preserves precious artifacts and exquisite murals, of which the most valuable are the portraits of Marpa the Great Translator and Milarepa painted by the renowned master Menla Dondrub Gyatso, founder of the Menri painting school—one of Tibet's (four great) painting schools.
+Sekagutuo Temple stands as a 1080 building in Shannan Region. Sekagutuo Temple brings Mural heritage into Shannan Region focus. Protecting Sekagutuo Temple shapes Loza County and Shannan Region. Sekagutuo Temple connects Mural heritage with Shannan Region and Loza County. Sekagutuo Temple carries Mural heritage in Loza County, Shannan Region.

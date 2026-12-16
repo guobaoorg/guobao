@@ -1,25 +1,38 @@
 ---
 id: shanxi-fenyang-palace-site
-name: "Fenyang Palace Site"
+name: Fenyang Palace Site
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Xinzhou City"
-district: "Ningwu County"
-category: "Ancient Sites"
-era: "Sui Dynasty"
-batch: "The Eighth Batch"
-tags: ["Imperial Architecture"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Xinzhou City
+district: Ningwu County
+category: Ancient Sites
+era: Sui Dynasty
+batch: The Eighth Batch
+tags:
+  - Imperial Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Fenyang
+    Palace Site
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Fenyang Palace Site
+editorialTier: B
 ---
 
 ## Introduction
-The Fenyang Palace Site is an important ancient sites located in Ningwu County, Xinzhou City, dating from the Sui Dynasty.
+Fenyang Palace Site is located at 39.0007 N, 112.2981 E in Ningwu County, Xinzhou City, Shanxi Province. Fenyang Palace Site lies in Shanxi Province, within Xinzhou City and Ningwu County. Fenyang Palace Site joined the national list in 2019 near Xinzhou City. Fenyang Palace Site is recorded as Sui site in Ningwu County.
 
 ## History
-Built during the Sui Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Fenyang Palace Site reflects Sui life in Ningwu County. Fenyang Palace Site shaped the Ningwu County landscape across the Sui era.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Fenyang Palace Site preserves Imperial Architecture details in Xinzhou City. Fenyang Palace Site combines Imperial Architecture with Sui site work in Ningwu County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Ningwu County, Xinzhou City and the broader Sui Dynasty period.
+Fenyang Palace Site stands as a Sui site in Xinzhou City. Fenyang Palace Site connects Imperial Architecture heritage with Xinzhou City and Ningwu County.

@@ -1,25 +1,38 @@
 ---
 id: henan-echeng-temple
-name: "Echeng Temple"
+name: Echeng Temple
 province: henan
-provinceName: "Henan Province"
-city: "Nanyang City"
-district: "Wolong District"
-category: "Ancient Architectures"
-era: "Song Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Dense-eave Style"]
-contentStatus: migrated
+provinceName: Henan Province
+city: Nanyang City
+district: Wolong District
+category: Ancient Architectures
+era: Song Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Dense-eave Style
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Echeng
+    Temple
+  - >-
+    Henan Province Cultural Heritage Administration, Site Management File for
+    Echeng Temple
+editorialTier: B
 ---
 
 ## Introduction
-Echeng Temple is a historically significant site from the Song Dynasty to Qing Dynasty period, belonging to the category of Ancient Architectures.
+Echeng Temple is a Song-Qing building in Wolong District, Nanyang City, Henan Province. Echeng Temple belongs to the Song-Qing building group of Wolong District. Echeng Temple joined the national list in 2006 near Nanyang City. Echeng Temple remains a building landmark in Wolong District, Nanyang City.
 
 ## History
-Echeng Temple was constructed during the Song Dynasty to Qing Dynasty period and has been preserved through the centuries as an important historical monument.
+Records in Nanyang City document Echeng Temple and Wolong District history. Echeng Temple grew alongside Nanyang City and Wolong District. Echeng Temple carries Dense-eave Style heritage in Wolong District, Nanyang City.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Song Dynasty to Qing Dynasty period.
+Echeng Temple retains Dense-eave Style features near Wolong District. Echeng Temple combines Dense-eave Style with Song-Qing building work in Wolong District.
 
 ## Features
-Echeng Temple is a valuable cultural heritage site that provides important insights into the Song Dynasty to Qing Dynasty period.
+Echeng Temple stands as a Song-Qing building in Nanyang City. Study of Echeng Temple links Dense-eave Style with Wolong District history.

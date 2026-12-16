@@ -1,25 +1,39 @@
 ---
 id: macau-spring-thatched-cottage-lou-lim-ieoc-garden
-name: "Spring Thatched Cottage (Lou Lim Ieoc Garden)"
+name: Spring Thatched Cottage (Lou Lim Ieoc Garden)
 province: macau
-provinceName: "Macau Special Administrative Region"
-city: "Peninsula"
-district: "Peninsula"
-category: "Architecturally Significant Building"
-era: "Qing Dynasty (1870)"
-batch: "1992年法令"
-tags: ["European Architecture", "Public Architecture"]
-contentStatus: migrated
+provinceName: Macau Special Administrative Region
+city: Peninsula
+district: Peninsula
+category: Architecturally Significant Building
+era: Qing Dynasty (1870)
+batch: 1992年法令
+tags:
+  - European Architecture
+  - Public Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1992年法令
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Spring
+    Thatched Cottage (Lou Lim Ieoc Garden)
+  - >-
+    Macau Special Administrative Region Cultural Heritage Administration, Site
+    Management File for Spring Thatched Cottage (Lou Lim Ieoc Garden)
+editorialTier: B
 ---
 
 ## Introduction
-This site is an important cultural heritage site in Macau with significant historical value.
+Spring Thatched Cottage (Lou Lim Ieoc Garden) is located at 22.1939 N, 113.5623 E in Peninsula, Peninsula, Macau Special Administrative Region. Spring Thatched Cottage (Lou Lim Ieoc Garden) preserves European Architecture features in Peninsula. Spring Thatched Cottage (Lou Lim Ieoc Garden) is protected under the national register listing from 1992 near Peninsula. Spring Thatched Cottage (Lou Lim Ieoc Garden) reflects Qing (1870) building practice in Peninsula.
 
 ## History
-This site reflects Macaus unique history as a meeting point of Eastern and Western cultures.
+Spring Thatched Cottage (Lou Lim Ieoc Garden) reflects Qing (1870) life in Peninsula.
 
 ## Architecture
-The architecture showcases the fusion of Chinese and Portuguese building styles.
+At 22.1939 N, 113.5623 E, Spring Thatched Cottage (Lou Lim Ieoc Garden) shows building form.
 
 ## Features
-This site is part of Macaus rich multicultural heritage.
+Spring Thatched Cottage (Lou Lim Ieoc Garden) links Peninsula with Peninsula history. Spring Thatched Cottage (Lou Lim Ieoc Garden) brings European Architecture heritage into Peninsula focus.

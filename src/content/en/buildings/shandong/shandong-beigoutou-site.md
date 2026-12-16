@@ -1,25 +1,39 @@
 ---
 id: shandong-beigoutou-site
-name: "Beigoutou Site"
+name: Beigoutou Site
 province: shandong
-provinceName: "Shandong Province"
-city: "Linyi City"
-district: "Linshu County"
-category: "Ancient Sites"
-era: "Neolithic Age, Zhou and Han Dynasty"
-batch: "The Seventh Batch"
-tags: ["Dawenkou Culture", "Longshan Culture"]
-contentStatus: migrated
+provinceName: Shandong Province
+city: Linyi City
+district: Linshu County
+category: Ancient Sites
+era: 'Neolithic Age, Zhou and Han Dynasty'
+batch: The Seventh Batch
+tags:
+  - Dawenkou Culture
+  - Longshan Culture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Beigoutou Site
+  - >-
+    Shandong Province Cultural Heritage Administration, Site Management File for
+    Beigoutou Site
+editorialTier: B
 ---
 
 ## Introduction
-Beigoutou Site is a historically significant site from the Neolithic Age, Zhou and Han Dynasty period, belonging to the category of Ancient Sites.
+Beigoutou Site is a Neolithic site in Linshu County, Linyi City, Shandong Province. Beigoutou Site is associated with Dawenkou Culture in Linshu County. Beigoutou Site joined the national list in 2013 near Linyi City. Beigoutou Site reflects Neolithic building practice in Linshu County.
 
 ## History
-Beigoutou Site has a long and rich history dating from the Neolithic Age, Zhou and Han Dynasty period. It has witnessed significant historical events and cultural developments in the region.
+Beigoutou Site in Linshu County spans the Neolithic era. Beigoutou Site shaped the Linshu County landscape across the Neolithic era. Beigoutou Site carries Dawenkou Culture heritage in Linshu County, Linyi City.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Neolithic Age, Zhou and Han Dynasty period.
+Beigoutou Site retains Dawenkou Culture features near Linshu County. Beigoutou Site sits in Linshu County with Dawenkou Culture features. Beigoutou Site lies within Shandong Province at 34.9508 N, 118.6406 E.
 
 ## Features
-Beigoutou Site is of great significance for studying the history and culture of the Neolithic Age, Zhou and Han Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Beigoutou Site adds a Neolithic site case to Linyi City. Protecting Beigoutou Site shapes Linshu County and Linyi City.

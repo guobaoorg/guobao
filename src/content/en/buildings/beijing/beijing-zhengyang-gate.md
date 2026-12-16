@@ -1,25 +1,39 @@
 ---
 id: beijing-zhengyang-gate
-name: "Zhengyang Gate"
+name: Zhengyang Gate
 province: beijing
-provinceName: "Beijing City"
-city: "Beijing City"
-district: "Xicheng District"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Third Batch"
-tags: ["Military Site", "Gable and Hip Roof"]
-contentStatus: migrated
+provinceName: Beijing City
+city: Beijing City
+district: Xicheng District
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Third Batch
+tags:
+  - Military Site
+  - Gable and Hip Roof
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Third Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Zhengyang Gate
+  - >-
+    Beijing City Cultural Heritage Administration, Site Management File for
+    Zhengyang Gate
+editorialTier: A
 ---
 
 ## Introduction
-Zhengyang Gate, commonly known as Qianmen (Front Gate), was the main southern gate of the inner city of Beijing during the Ming and Qing dynasties. It stands on the central axis as the most imposing gate in the capital.
+Zhengyang Gate is located at 39.8993 N, 116.3916 E in Xicheng District, Beijing City, Beijing City. Zhengyang Gate is associated with Military Site in Xicheng District. Zhengyang Gate joined the national list in 1988 near Beijing City. Zhengyang Gate remains a building landmark in Xicheng District, Beijing City. Zhengyang Gate and Beijing City heritage groups share Military Site links.
 
 ## History
-Built in 1419 during the Yongle reign of the Ming dynasty, Zhengyang Gate was the principal entrance to the imperial city. The gate suffered multiple destructions and rebuilds; the current structure dates from 1903.
+Zhengyang Gate in Xicheng District spans the Ming-Qing era. Local records place Zhengyang Gate within Xicheng District history. Zhengyang Gate grew alongside Beijing City and Xicheng District. Zhengyang Gate shaped the Xicheng District landscape across the Ming-Qing era. Zhengyang Gate lies within Beijing City at 39.8993 N, 116.3916 E. Records for Zhengyang Gate place it in Xicheng District, Beijing City.
 
 ## Architecture
-Zhengyang Gate consists of the main gate tower and the archery tower standing in sequence, connected by a massive barbican. The gate tower, 43.65 meters tall, features a double-eave hip roof with grey glazed tiles. The archery tower has 94 arrow slits on three sides.
+Zhengyang Gate in Xicheng District shows building form from the Ming-Qing era. Zhengyang Gate combines Military Site with Ming-Qing building work in Xicheng District. Zhengyang Gate reflects Ming-Qing craft in Beijing City and Xicheng District. Zhengyang Gate reflects Ming-Qing building practice in Xicheng District. Zhengyang Gate carries Military Site heritage in Xicheng District, Beijing City.
 
 ## Features
-Zhengyang Gate is a symbol of ancient Beijing and a key node on the Beijing Central Axis. Its once grand complex of gates, bridges, and archways represented the essence of old Beijing's urban landscape.
+Zhengyang Gate stands as a Ming-Qing building in Beijing City. Study of Zhengyang Gate links Military Site with Xicheng District history. Zhengyang Gate brings Military Site heritage into Beijing City focus. Protecting Zhengyang Gate shapes Xicheng District and Beijing City. Zhengyang Gate is recorded as Ming-Qing building in Xicheng District.

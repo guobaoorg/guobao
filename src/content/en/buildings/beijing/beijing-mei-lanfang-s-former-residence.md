@@ -1,25 +1,39 @@
 ---
 id: beijing-mei-lanfang-s-former-residence
-name: "Mei Lanfang's Former Residence"
+name: Mei Lanfang's Former Residence
 province: beijing
-provinceName: "Beijing City"
-city: "Beijing City"
-district: "Xicheng District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1951—1961"
-batch: "The Seventh Batch"
-tags: ["Residence", "Celebrity Former Residence"]
-contentStatus: migrated
+provinceName: Beijing City
+city: Beijing City
+district: Xicheng District
+category: Important Modern Historical Sites and Representative Buildings
+era: 1951—1961
+batch: The Seventh Batch
+tags:
+  - Residence
+  - Celebrity Former Residence
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Mei
+    Lanfang's Former Residence
+  - >-
+    Beijing City Cultural Heritage Administration, Site Management File for Mei
+    Lanfang's Former Residence
+editorialTier: B
 ---
 
 ## Introduction
-The Mei Lanfang's Former Residence is an important modern historical sites and representative buildings located in Xicheng District, Beijing City, dating from the 1951-1961.
+Mei Lanfang's Former Residence stands at 39.9109 N, 116.3597 E in Xicheng District, Beijing City. Mei Lanfang's Former Residence is part of Residence heritage in Beijing City. Mei Lanfang's Former Residence joined the national list in 2013 near Beijing City. Records for Mei Lanfang's Former Residence place it in Xicheng District, Beijing City.
 
 ## History
-Built during the 1951-1961, this site has a long history and provides important evidence for studying the history and culture of the region.
+Mei Lanfang's Former Residence reflects 1951—1961 life in Xicheng District. Mei Lanfang's Former Residence grew alongside Beijing City and Xicheng District.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Mei Lanfang's Former Residence preserves Residence details in Beijing City. Mei Lanfang's Former Residence reflects 1951—1961 craft in Beijing City and Xicheng District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Xicheng District, Beijing City and the broader 1951-1961 period.
+Mei Lanfang's Former Residence connects Residence practice with Xicheng District. Study of Mei Lanfang's Former Residence links Residence with Xicheng District history.

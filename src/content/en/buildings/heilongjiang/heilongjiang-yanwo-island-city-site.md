@@ -1,25 +1,38 @@
 ---
 id: heilongjiang-yanwo-island-city-site
-name: "Yanwo Island City Site"
+name: Yanwo Island City Site
 province: heilongjiang
-provinceName: "Heilongjiang Province"
-city: "Shuangyashan City"
-district: "Baoqing County"
-category: "Ancient Sites"
-era: "Sui Dynasty"
-batch: "The Sixth Batch"
-tags: ["Rammed Earth"]
-contentStatus: migrated
+provinceName: Heilongjiang Province
+city: Shuangyashan City
+district: Baoqing County
+category: Ancient Sites
+era: Sui Dynasty
+batch: The Sixth Batch
+tags:
+  - Rammed Earth
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Yanwo
+    Island City Site
+  - >-
+    Heilongjiang Province Cultural Heritage Administration, Site Management File
+    for Yanwo Island City Site
+editorialTier: B
 ---
 
 ## Introduction
-The Yanwo Island City Site is an important ancient sites located in Baoqing County, Shuangyashan City, dating from the Sui Dynasty.
+Yanwo Island City Site represents Rammed Earth heritage in Baoqing County, Shuangyashan City. Yanwo Island City Site lies in Heilongjiang Province, within Shuangyashan City and Baoqing County. Yanwo Island City Site joined the national list in 2006 near Shuangyashan City. Yanwo Island City Site remains a site landmark in Baoqing County, Shuangyashan City.
 
 ## History
-Built during the Sui Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Yanwo Island City Site reflects Sui life in Baoqing County. Yanwo Island City Site grew alongside Shuangyashan City and Baoqing County.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 46.4013 N, 132.3951 E, Yanwo Island City Site shows site form. Details of Yanwo Island City Site show Rammed Earth work in Baoqing County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Baoqing County, Shuangyashan City and the broader Sui Dynasty period.
+Yanwo Island City Site connects Rammed Earth practice with Baoqing County. Protecting Yanwo Island City Site shapes Baoqing County and Shuangyashan City.

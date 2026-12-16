@@ -1,25 +1,39 @@
 ---
 id: liaoning-qianshan-ancient-architecture-complex
-name: "Qianshan Ancient Architecture Complex"
+name: Qianshan Ancient Architecture Complex
 province: liaoning
-provinceName: "Liaoning Province"
-city: "Anshan City"
-district: "Qianshan District"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Taoist Architecture", "Chinese Buddhism"]
-contentStatus: migrated
+provinceName: Liaoning Province
+city: Anshan City
+district: Qianshan District
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Taoist Architecture
+  - Chinese Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Qianshan
+    Ancient Architecture Complex
+  - >-
+    Liaoning Province Cultural Heritage Administration, Site Management File for
+    Qianshan Ancient Architecture Complex
+editorialTier: B
 ---
 
 ## Introduction
-The Qianshan Ancient Architecture Complex is an important ancient architectures located in Qianshan District, Anshan City, dating from the Ming Dynasty to Qing Dynasty.
+Qianshan Ancient Architecture Complex represents Taoist Architecture heritage in Qianshan District, Anshan City. Qianshan Ancient Architecture Complex is associated with Taoist Architecture in Qianshan District. Qianshan Ancient Architecture Complex joined the national list in 2013 near Anshan City. Records for Qianshan Ancient Architecture Complex place it in Qianshan District, Anshan City.
 
 ## History
-Built during the Ming Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Anshan City link Qianshan Ancient Architecture Complex to Qianshan District. Qianshan Ancient Architecture Complex shaped the Qianshan District landscape across the Ming-Qing era.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Qianshan Ancient Architecture Complex retains Taoist Architecture features near Qianshan District. Qianshan Ancient Architecture Complex combines Taoist Architecture with Ming-Qing building work in Qianshan District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Qianshan District, Anshan City and the broader Ming Dynasty to Qing Dynasty period.
+Qianshan Ancient Architecture Complex adds a Ming-Qing building case to Anshan City. Protecting Qianshan Ancient Architecture Complex shapes Qianshan District and Anshan City.

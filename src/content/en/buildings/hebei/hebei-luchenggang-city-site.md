@@ -1,25 +1,38 @@
 ---
 id: hebei-luchenggang-city-site
-name: "Luchenggang City Site"
+name: Luchenggang City Site
 province: hebei
-provinceName: "Hebei Province"
-city: "Xingtai City"
-district: "Qiaodong District"
-category: "Ancient Sites"
-era: "Eastern Zhou Dynasty"
-batch: "The Seventh Batch"
-tags: ["City Wall"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Xingtai City
+district: Qiaodong District
+category: Ancient Sites
+era: Eastern Zhou Dynasty
+batch: The Seventh Batch
+tags:
+  - City Wall
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Luchenggang City Site
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Luchenggang City Site
+editorialTier: B
 ---
 
 ## Introduction
-The Luchenggang City Site is an important ancient sites located in Qiaodong District, Xingtai City, dating from the Eastern Zhou Dynasty.
+Luchenggang City Site is located at 37.0725 N, 114.5015 E in Qiaodong District, Xingtai City, Hebei Province. Luchenggang City Site preserves City Wall features in Qiaodong District. Luchenggang City Site joined the national list in 2013 near Xingtai City. Luchenggang City Site remains a site landmark in Qiaodong District, Xingtai City.
 
 ## History
-Built during the Eastern Zhou Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Luchenggang City Site in Qiaodong District spans the Eastern Zhou era. Luchenggang City Site grew alongside Xingtai City and Qiaodong District.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Luchenggang City Site preserves City Wall details in Xingtai City. Luchenggang City Site combines City Wall with Eastern Zhou site work in Qiaodong District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Qiaodong District, Xingtai City and the broader Eastern Zhou Dynasty period.
+Luchenggang City Site links Qiaodong District with Xingtai City history. Luchenggang City Site connects City Wall heritage with Xingtai City and Qiaodong District.

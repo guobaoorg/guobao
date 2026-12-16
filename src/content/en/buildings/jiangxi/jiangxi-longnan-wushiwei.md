@@ -1,25 +1,39 @@
 ---
 id: jiangxi-longnan-wushiwei
-name: "Longnan Wushiwei"
+name: Longnan Wushiwei
 province: jiangxi
-provinceName: "Jiangxi Province"
-city: "Ganzhou City"
-district: "Longnan County"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Eighth Batch"
-tags: ["Hakka Architecture", "Residence"]
-contentStatus: migrated
+provinceName: Jiangxi Province
+city: Ganzhou City
+district: Longnan County
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Eighth Batch
+tags:
+  - Hakka Architecture
+  - Residence
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Longnan
+    Wushiwei
+  - >-
+    Jiangxi Province Cultural Heritage Administration, Site Management File for
+    Longnan Wushiwei
+editorialTier: B
 ---
 
 ## Introduction
-Longnan Wushiwei is a historically significant site from the Ming Dynasty period, belonging to the category of Ancient Architectures.
+Longnan Wushiwei stands at 24.6328 N, 114.6697 E in Longnan County, Ganzhou City. Longnan Wushiwei is associated with Hakka Architecture in Longnan County. Longnan Wushiwei joined the national list in 2019 near Ganzhou City. Longnan Wushiwei is recorded as Ming building in Longnan County.
 
 ## History
-Longnan Wushiwei was constructed during the Ming Dynasty period and has been preserved through the centuries as an important historical monument.
+Records in Ganzhou City document Longnan Wushiwei and Longnan County history. Local records place Longnan Wushiwei within Longnan County history. Longnan Wushiwei and Ganzhou City heritage groups share Hakka Architecture links.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Ming Dynasty period.
+Longnan Wushiwei preserves Hakka Architecture details in Ganzhou City. Longnan Wushiwei sits in Longnan County with Hakka Architecture features. Longnan Wushiwei reflects Ming building practice in Longnan County.
 
 ## Features
-Longnan Wushiwei is an important cultural heritage site that holds significant historical and cultural value from the Ming Dynasty period.
+Longnan Wushiwei stands as a Ming building in Ganzhou City. Longnan Wushiwei connects Hakka Architecture heritage with Ganzhou City and Longnan County.

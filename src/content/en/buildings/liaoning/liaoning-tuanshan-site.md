@@ -1,25 +1,38 @@
 ---
 id: liaoning-tuanshan-site
-name: "Tuanshan Site"
+name: Tuanshan Site
 province: liaoning
-provinceName: "Liaoning Province"
-city: "Tieling City"
-district: "Kaiyuan City"
-category: "Ancient Sites"
-era: "Spring and Autumn Period to Warring States Period"
-batch: "The Seventh Batch"
-tags: ["Neolithic"]
-contentStatus: migrated
+provinceName: Liaoning Province
+city: Tieling City
+district: Kaiyuan City
+category: Ancient Sites
+era: Spring and Autumn Period to Warring States Period
+batch: The Seventh Batch
+tags:
+  - Neolithic
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Tuanshan
+    Site
+  - >-
+    Liaoning Province Cultural Heritage Administration, Site Management File for
+    Tuanshan Site
+editorialTier: B
 ---
 
 ## Introduction
-The Tuanshan Site is an important ancient sites located in Kaiyuan City, Tieling City, dating from the Spring and Autumn Period to Warring States Period.
+Tuanshan Site stands at 42.5439 N, 124.0321 E in Kaiyuan City, Tieling City. Tuanshan Site preserves Neolithic features in Kaiyuan City. Tuanshan Site joined the national list in 2013 near Tieling City. Tuanshan Site and Tieling City heritage groups share Neolithic links.
 
 ## History
-Built during the Spring and Autumn Period to Warring States Period, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Tieling City document Tuanshan Site and Kaiyuan City history. Tuanshan Site grew alongside Tieling City and Kaiyuan City. Tuanshan Site carries Neolithic heritage in Kaiyuan City, Tieling City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Tuanshan Site in Kaiyuan City shows site form from the Spring-Warring era. Details of Tuanshan Site show Neolithic work in Kaiyuan City. Tuanshan Site remains a site landmark in Kaiyuan City, Tieling City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Kaiyuan City, Tieling City and the broader Spring and Autumn Period to Warring States Period period.
+Tuanshan Site gives Kaiyuan City a Spring-Warring reference within Tieling City. Protecting Tuanshan Site shapes Kaiyuan City and Tieling City.

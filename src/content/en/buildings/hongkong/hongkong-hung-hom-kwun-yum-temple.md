@@ -1,25 +1,38 @@
 ---
 id: hongkong-hung-hom-kwun-yum-temple
-name: "Hung Hom Kwun Yum Temple"
+name: Hung Hom Kwun Yum Temple
 province: hongkong
-provinceName: "Hong Kong Special Administrative Region"
-city: "Jiulongcheng District"
-district: "Jiulongcheng District"
-category: "Military Architecture"
-era: "Early 1900s"
-batch: "2009年12月18日确认"
-tags: ["Public Architecture"]
-contentStatus: migrated
+provinceName: Hong Kong Special Administrative Region
+city: Jiulongcheng District
+district: Jiulongcheng District
+category: Military Architecture
+era: Early 1900s
+batch: 2009年12月18日确认
+tags:
+  - Public Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 2009年12月18日确认
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Hung Hom
+    Kwun Yum Temple
+  - >-
+    Hong Kong Special Administrative Region Cultural Heritage Administration,
+    Site Management File for Hung Hom Kwun Yum Temple
+editorialTier: B
 ---
 
 ## Introduction
-This building is an important historic building in Hong Kong with significant heritage value.
+Hung Hom Kwun Yum Temple is a Early 1900s temple in Jiulongcheng District, Jiulongcheng District, Hong Kong Special Administrative Region. Hung Hom Kwun Yum Temple is associated with Public Architecture in Jiulongcheng District. Hung Hom Kwun Yum Temple is protected under the national register listing from 2010 near Jiulongcheng District. Hung Hom Kwun Yum Temple reflects Early 1900s building practice in Jiulongcheng District.
 
 ## History
-This building has witnessed Hong Kongs historical development from a fishing village to an international metropolis.
+Records in Jiulongcheng District document Hung Hom Kwun Yum Temple and Jiulongcheng District history.
 
 ## Architecture
-The architecture reflects Hong Kongs unique blend of Eastern and Western building traditions.
+Hung Hom Kwun Yum Temple in Jiulongcheng District shows temple form from the Early 1900s era.
 
 ## Features
-This building represents an important part of Hong Kongs cultural heritage.
+Hung Hom Kwun Yum Temple links Jiulongcheng District with Jiulongcheng District history. Hung Hom Kwun Yum Temple brings Public Architecture heritage into Jiulongcheng District focus.

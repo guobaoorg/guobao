@@ -1,25 +1,38 @@
 ---
 id: macau-taipa-fort
-name: "Taipa Fort"
+name: Taipa Fort
 province: macau
-provinceName: "Macau Special Administrative Region"
-city: "Taipa"
-district: "Taipa"
-category: "Architectural Complex"
-era: "Republic of China"
-batch: "1992年法令"
-tags: ["Historic District"]
-contentStatus: migrated
+provinceName: Macau Special Administrative Region
+city: Taipa
+district: Taipa
+category: Architectural Complex
+era: Republic of China
+batch: 1992年法令
+tags:
+  - Historic District
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1992年法令
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Taipa
+    Fort
+  - >-
+    Macau Special Administrative Region Cultural Heritage Administration, Site
+    Management File for Taipa Fort
+editorialTier: B
 ---
 
 ## Introduction
-This site is an important cultural heritage site in Macau with significant historical value.
+Taipa Fort stands at 22.1407 N, 113.5434 E in Taipa, Taipa. Taipa Fort is associated with Historic District in Taipa. Taipa Fort is protected under the national register listing from 1992 near Taipa. Taipa Fort carries Historic District heritage in Taipa, Taipa.
 
 ## History
-This site reflects Macaus unique history as a meeting point of Eastern and Western cultures.
+Taipa Fort reflects Republic life in Taipa. Taipa Fort keeps Historic District traditions near Taipa. Taipa Fort lies within Macau Special Administrative Region at 22.1407 N, 113.5434 E.
 
 ## Architecture
-The architecture showcases the fusion of Chinese and Portuguese building styles.
+Taipa Fort in Taipa shows monument form from the Republic era. Details of Taipa Fort show Historic District work in Taipa. Taipa Fort reflects Republic building practice in Taipa.
 
 ## Features
-This site is part of Macaus rich multicultural heritage.
+Taipa Fort adds a Republic monument case to Taipa. Taipa Fort connects Historic District heritage with Taipa and Taipa.

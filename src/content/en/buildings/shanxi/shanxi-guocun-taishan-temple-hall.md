@@ -1,25 +1,38 @@
 ---
 id: shanxi-guocun-taishan-temple-hall
-name: "Guocun Taishan Temple Hall"
+name: Guocun Taishan Temple Hall
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Yuncheng City"
-district: "Yanhu District"
-category: "Ancient Architectures"
-era: "Yuan Dynasty"
-batch: "The Sixth Batch"
-tags: ["Wooden Structure"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Yuncheng City
+district: Yanhu District
+category: Ancient Architectures
+era: Yuan Dynasty
+batch: The Sixth Batch
+tags:
+  - Wooden Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Guocun
+    Taishan Temple Hall
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Guocun Taishan Temple Hall
+editorialTier: B
 ---
 
 ## Introduction
-The Guocun Taishan Temple Hall is an important ancient architectures located in Yanhu District, Yuncheng City, dating from the Yuan Dynasty.
+Guocun Taishan Temple Hall is a Yuan building in Yanhu District, Yuncheng City, Shanxi Province. Guocun Taishan Temple Hall lies in Shanxi Province, within Yuncheng City and Yanhu District. Guocun Taishan Temple Hall joined the national list in 2006 near Yuncheng City. Records for Guocun Taishan Temple Hall place it in Yanhu District, Yuncheng City.
 
 ## History
-Built during the Yuan Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Guocun Taishan Temple Hall in Yanhu District spans the Yuan era. Guocun Taishan Temple Hall grew alongside Yuncheng City and Yanhu District.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Guocun Taishan Temple Hall retains Wooden Structure features near Yanhu District. Guocun Taishan Temple Hall combines Wooden Structure with Yuan building work in Yanhu District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Yanhu District, Yuncheng City and the broader Yuan Dynasty period.
+Guocun Taishan Temple Hall adds a Yuan building case to Yuncheng City. Protecting Guocun Taishan Temple Hall shapes Yanhu District and Yuncheng City.

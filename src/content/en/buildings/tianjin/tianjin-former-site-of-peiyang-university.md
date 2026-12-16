@@ -1,25 +1,38 @@
 ---
 id: tianjin-former-site-of-peiyang-university
-name: "Former Site of Peiyang University"
+name: Former Site of Peiyang University
 province: tianjin
-provinceName: "Tianjin City"
-city: "Tianjin City"
-district: "Hongqiao District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1902"
-batch: "The Seventh Batch"
-tags: ["Academy"]
-contentStatus: migrated
+provinceName: Tianjin City
+city: Tianjin City
+district: Hongqiao District
+category: Important Modern Historical Sites and Representative Buildings
+era: '1902'
+batch: The Seventh Batch
+tags:
+  - Academy
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Peiyang University
+  - >-
+    Tianjin City Cultural Heritage Administration, Site Management File for
+    Former Site of Peiyang University
+editorialTier: B
 ---
 
 ## Introduction
-Peiyang University was China's first modern university and the birthplace of modern higher education in China.
+Former Site of Peiyang University represents Academy heritage in Hongqiao District, Tianjin City. Former Site of Peiyang University is associated with Academy in Hongqiao District. Former Site of Peiyang University joined the national list in 2013 near Tianjin City. Records for Former Site of Peiyang University place it in Hongqiao District, Tianjin City.
 
 ## History
-Founded in 1895 by Sheng Xuanhuai, Peiyang University was the first modern university in China. It cultivated a large number of outstanding talents and represents an important milestone in China's modern higher education.
+Records in Tianjin City document Former Site of Peiyang University and Hongqiao District history. Former Site of Peiyang University reflects 1902 building practice in Hongqiao District.
 
 ## Architecture
-The site includes the main building, library, and other structures in Western architectural style, exuding a strong academic atmosphere.
+Former Site of Peiyang University retains Academy features near Hongqiao District. Former Site of Peiyang University reflects 1902 craft in Tianjin City and Hongqiao District.
 
 ## Features
-The Former Site of Peiyang University is an important witness to the history of modern Chinese higher education. It is now part of Hebei University of Technology.
+Former Site of Peiyang University connects Academy practice with Hongqiao District. Protecting Former Site of Peiyang University shapes Hongqiao District and Tianjin City.

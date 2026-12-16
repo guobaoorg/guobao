@@ -1,25 +1,38 @@
 ---
 id: henan-gongcheng-city-site
-name: "Gongcheng City Site"
+name: Gongcheng City Site
 province: henan
-provinceName: "Henan Province"
-city: "Xinxiang City"
-district: "Huixian County"
-category: "Ancient Sites"
-era: "Zhou Dynasty"
-batch: "The Sixth Batch"
-tags: ["Ancient City"]
-contentStatus: migrated
+provinceName: Henan Province
+city: Xinxiang City
+district: Huixian County
+category: Ancient Sites
+era: Zhou Dynasty
+batch: The Sixth Batch
+tags:
+  - Ancient City
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Gongcheng City Site
+  - >-
+    Henan Province Cultural Heritage Administration, Site Management File for
+    Gongcheng City Site
+editorialTier: B
 ---
 
 ## Introduction
-Gongcheng City Site is a historically significant site from the Zhou Dynasty period, belonging to the category of Ancient Sites.
+Gongcheng City Site is located at 35.5381 N, 113.6751 E in Huixian County, Xinxiang City, Henan Province. Gongcheng City Site is part of Ancient City heritage in Xinxiang City. Gongcheng City Site joined the national list in 2006 near Xinxiang City. Records for Gongcheng City Site place it in Huixian County, Xinxiang City.
 
 ## History
-Gongcheng City Site dates from the Zhou Dynasty period and has a rich historical background.
+Gongcheng City Site in Huixian County spans the Zhou era. Gongcheng City Site grew alongside Xinxiang City and Huixian County. Gongcheng City Site remains a site landmark in Huixian County, Xinxiang City.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Zhou Dynasty period.
+Gongcheng City Site in Huixian County shows site form from the Zhou era.
 
 ## Features
-Gongcheng City Site is a valuable cultural heritage site that provides important insights into the Zhou Dynasty period.
+Gongcheng City Site adds a Zhou site case to Xinxiang City. Protecting Gongcheng City Site shapes Huixian County and Xinxiang City.

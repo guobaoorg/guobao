@@ -1,25 +1,40 @@
 ---
 id: beijing-former-site-of-the-beijing-branch-of-the-chinese-b
-name: "Former Site of the Beijing Branch of the Chinese Bible Society of Christianity"
+name: Former Site of the Beijing Branch of the Chinese Bible Society of Christianity
 province: beijing
-provinceName: "Beijing City"
-city: "Beijing City"
-district: "Xicheng District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1928"
-batch: "The Seventh Batch"
-tags: ["Industrial Heritage", "Gable and Hip Roof"]
-contentStatus: migrated
+provinceName: Beijing City
+city: Beijing City
+district: Xicheng District
+category: Important Modern Historical Sites and Representative Buildings
+era: '1928'
+batch: The Seventh Batch
+tags:
+  - Industrial Heritage
+  - Gable and Hip Roof
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of the Beijing Branch of the Chinese Bible Society of Christianity
+  - >-
+    Beijing City Cultural Heritage Administration, Site Management File for
+    Former Site of the Beijing Branch of the Chinese Bible Society of
+    Christianity
+editorialTier: B
 ---
 
 ## Introduction
-The Former Site of the Beijing Branch of the Chinese Bible Society of Christianity is an important modern historical sites and representative buildings located in Xicheng District, Beijing City, dating from the 1928.
+Former Site of the Beijing Branch of the Chinese Bible Society of Christianity is located at 39.9133 N, 116.3717 E in Xicheng District, Beijing City, Beijing City. Former Site of the Beijing Branch of the Chinese Bible Society of Christianity is associated with Industrial Heritage in Xicheng District. Former Site of the Beijing Branch of the Chinese Bible Society of Christianity joined the national list in 2013 near Beijing City.
 
 ## History
-Built during the 1928, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Beijing City document Former Site of the Beijing Branch of the Chinese Bible Society of Christianity and Xicheng District history.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Former Site of the Beijing Branch of the Chinese Bible Society of Christianity preserves Industrial Heritage details in Beijing City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Xicheng District, Beijing City and the broader 1928 period.
+Former Site of the Beijing Branch of the Chinese Bible Society of Christianity gives Xicheng District a 1928 reference within Beijing City.

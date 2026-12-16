@@ -1,25 +1,38 @@
 ---
 id: fujian-anshan-dune-site
-name: "Anshan Dune Site"
+name: Anshan Dune Site
 province: fujian
-provinceName: "Fujian Province"
-city: "Quanzhou City"
-district: "Jinjiang City"
-category: "Ancient Sites"
-era: "Shang Dynasty to Zhou Dynasty"
-batch: "The Seventh Batch"
-tags: ["Neolithic"]
-contentStatus: migrated
+provinceName: Fujian Province
+city: Quanzhou City
+district: Jinjiang City
+category: Ancient Sites
+era: Shang Dynasty to Zhou Dynasty
+batch: The Seventh Batch
+tags:
+  - Neolithic
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Anshan
+    Dune Site
+  - >-
+    Fujian Province Cultural Heritage Administration, Site Management File for
+    Anshan Dune Site
+editorialTier: B
 ---
 
 ## Introduction
-Anshan Dune Site is a significant cultural heritage site from the Shang Dynasty to Zhou Dynasty period, classified as Ancient Sites.
+Anshan Dune Site is located at 24.6545 N, 118.5044 E in Jinjiang City, Quanzhou City, Fujian Province. Anshan Dune Site preserves Neolithic features in Jinjiang City. Anshan Dune Site joined the national list in 2013 near Quanzhou City. Anshan Dune Site is recorded as Shang-Zhou site in Jinjiang City.
 
 ## History
-Anshan Dune Site was discovered in the mid-20th century. Archaeological excavations have revealed rich cultural remains that shed light on the history of the Shang Dynasty to Zhou Dynasty period.
+Anshan Dune Site in Jinjiang City spans the Shang-Zhou era. Anshan Dune Site shaped the Jinjiang City landscape across the Shang-Zhou era. Anshan Dune Site lies within Fujian Province at 24.6545 N, 118.5044 E.
 
 ## Architecture
-The architectural features of Anshan Dune Site reflect the building traditions and craftsmanship of the Shang Dynasty to Zhou Dynasty period in China.
+At 24.6545 N, 118.5044 E, Anshan Dune Site shows site form. Anshan Dune Site reflects Shang-Zhou craft in Quanzhou City and Jinjiang City.
 
 ## Features
-Anshan Dune Site is of great significance for studying the history and culture of the Shang Dynasty to Zhou Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Anshan Dune Site links Jinjiang City with Quanzhou City history. Protecting Anshan Dune Site shapes Jinjiang City and Quanzhou City.

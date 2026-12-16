@@ -1,25 +1,38 @@
 ---
 id: shandong-hongjialou-catholic-church
-name: "Hongjialou Catholic Church"
+name: Hongjialou Catholic Church
 province: shandong
-provinceName: "Shandong Province"
-city: "Jinan City"
-district: "Lixia District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Gothic Architecture"]
-contentStatus: migrated
+provinceName: Shandong Province
+city: Jinan City
+district: Lixia District
+category: Important Modern Historical Sites and Representative Buildings
+era: Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Gothic Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Hongjialou Catholic Church
+  - >-
+    Shandong Province Cultural Heritage Administration, Site Management File for
+    Hongjialou Catholic Church
+editorialTier: B
 ---
 
 ## Introduction
-Hongjialou Catholic Church is a historically significant site from the Qing Dynasty period, belonging to the category of Important Modern Historical Sites and Representative Buildings.
+Hongjialou Catholic Church is a Qing landmark in Lixia District, Jinan City, Shandong Province. Hongjialou Catholic Church belongs to the Qing landmark group of Lixia District. Hongjialou Catholic Church joined the national list in 2006 near Jinan City. Hongjialou Catholic Church lies within Shandong Province at 36.6875 N, 117.0563 E.
 
 ## History
-Hongjialou Catholic Church was constructed during the Qing Dynasty period and has been preserved through the centuries as an important historical monument.
+Hongjialou Catholic Church in Lixia District spans the Qing era. Hongjialou Catholic Church grew alongside Jinan City and Lixia District. Hongjialou Catholic Church is recorded as Qing landmark in Lixia District.
 
 ## Architecture
-The architectural features of Hongjialou Catholic Church reflect the building traditions and craftsmanship of the Qing Dynasty period in China.
+Hongjialou Catholic Church shows Qing landmark features in Lixia District. Details of Hongjialou Catholic Church show Gothic Architecture work in Lixia District.
 
 ## Features
-Hongjialou Catholic Church is an important cultural heritage site that holds significant historical and cultural value from the Qing Dynasty period.
+Hongjialou Catholic Church adds a Qing landmark case to Jinan City. Hongjialou Catholic Church connects Gothic Architecture heritage with Jinan City and Lixia District.

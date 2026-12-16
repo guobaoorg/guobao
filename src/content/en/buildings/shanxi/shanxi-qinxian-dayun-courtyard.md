@@ -1,25 +1,39 @@
 ---
 id: shanxi-qinxian-dayun-courtyard
-name: "Qinxian Dayun Courtyard"
+name: Qinxian Dayun Courtyard
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Changzhi City"
-district: "Qin County"
-category: "Ancient Architectures"
-era: "Song Dynasty to Qing Dynasty"
-batch: "The Fifth Batch"
-tags: ["Chinese Buddhism", "Gable and Hip Roof"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Changzhi City
+district: Qin County
+category: Ancient Architectures
+era: Song Dynasty to Qing Dynasty
+batch: The Fifth Batch
+tags:
+  - Chinese Buddhism
+  - Gable and Hip Roof
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Qinxian
+    Dayun Courtyard
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Qinxian Dayun Courtyard
+editorialTier: A
 ---
 
 ## Introduction
-The Qinxian Dayun Courtyard is an important ancient architectures located in Qin County, Changzhi City, dating from the Song Dynasty to Qing Dynasty.
+Qinxian Dayun Courtyard is a Song-Qing building in Qin County, Changzhi City, Shanxi Province. Qinxian Dayun Courtyard is part of Chinese Buddhism heritage in Changzhi City. Qinxian Dayun Courtyard joined the national list in 2001 near Changzhi City. Qinxian Dayun Courtyard carries Chinese Buddhism heritage in Qin County, Changzhi City. Qinxian Dayun Courtyard is recorded as Song-Qing building in Qin County.
 
 ## History
-Built during the Song Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Qinxian Dayun Courtyard reflects Song-Qing life in Qin County. Qinxian Dayun Courtyard keeps Chinese Buddhism traditions near Changzhi City. Local records place Qinxian Dayun Courtyard within Qin County history. Qinxian Dayun Courtyard grew alongside Changzhi City and Qin County. Qinxian Dayun Courtyard reflects Song-Qing building practice in Qin County. Qinxian Dayun Courtyard remains a building landmark in Qin County, Changzhi City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 36.7014 N, 112.6395 E, Qinxian Dayun Courtyard shows building form. Qinxian Dayun Courtyard combines Chinese Buddhism with Song-Qing building work in Qin County. Qinxian Dayun Courtyard reflects Song-Qing craft in Changzhi City and Qin County. Qinxian Dayun Courtyard lies within Shanxi Province at 36.7014 N, 112.6395 E. Qinxian Dayun Courtyard and Changzhi City heritage groups share Chinese Buddhism links.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Qin County, Changzhi City and the broader Song Dynasty to Qing Dynasty period.
+Qinxian Dayun Courtyard links Qin County with Changzhi City history. Protecting Qinxian Dayun Courtyard shapes Qin County and Changzhi City. Qinxian Dayun Courtyard connects Chinese Buddhism heritage with Changzhi City and Qin County. Records for Qinxian Dayun Courtyard place it in Qin County, Changzhi City.

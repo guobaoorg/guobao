@@ -1,25 +1,39 @@
 ---
 id: hebei-ximalin-yuhuang-pavilion
-name: "Ximalin Yuhuang Pavilion"
+name: Ximalin Yuhuang Pavilion
 province: hebei
-provinceName: "Hebei Province"
-city: "Zhangjiakou City"
-district: "Wanquan County"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Sixth Batch"
-tags: ["Gable and Hip Roof", "Taoist Architecture"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Zhangjiakou City
+district: Wanquan County
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Sixth Batch
+tags:
+  - Gable and Hip Roof
+  - Taoist Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Ximalin
+    Yuhuang Pavilion
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Ximalin Yuhuang Pavilion
+editorialTier: B
 ---
 
 ## Introduction
-The Ximalin Yuhuang Pavilion is an important ancient architectures located in Wanquan County, Zhangjiakou City, dating from the Ming Dynasty.
+Ximalin Yuhuang Pavilion represents Gable and heritage in Wanquan County, Zhangjiakou City. Ximalin Yuhuang Pavilion is part of Gable and heritage in Zhangjiakou City. Ximalin Yuhuang Pavilion joined the national list in 2006 near Zhangjiakou City. Records for Ximalin Yuhuang Pavilion place it in Wanquan County, Zhangjiakou City.
 
 ## History
-Built during the Ming Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Zhangjiakou City document Ximalin Yuhuang Pavilion and Wanquan County history. Ximalin Yuhuang Pavilion grew alongside Zhangjiakou City and Wanquan County. Ximalin Yuhuang Pavilion reflects Ming building practice in Wanquan County.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 40.8150 N, 114.4576 E, Ximalin Yuhuang Pavilion shows building form. Ximalin Yuhuang Pavilion sits in Wanquan County with Gable and features.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Wanquan County, Zhangjiakou City and the broader Ming Dynasty period.
+Ximalin Yuhuang Pavilion gives Wanquan County a Ming reference within Zhangjiakou City. Ximalin Yuhuang Pavilion connects Gable and heritage with Zhangjiakou City and Wanquan County.

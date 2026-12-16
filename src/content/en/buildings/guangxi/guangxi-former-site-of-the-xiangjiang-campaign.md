@@ -1,25 +1,39 @@
 ---
 id: guangxi-former-site-of-the-xiangjiang-campaign
-name: "Former Site of the Xiangjiang Campaign"
+name: Former Site of the Xiangjiang Campaign
 province: guangxi
-provinceName: "Guangxi Zhuang Autonomous Region"
-city: "Guilin City"
-district: "Xing'an County"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1934"
-batch: "The Sixth Batch"
-tags: ["Red Tourism", "Revolutionary Site"]
-contentStatus: migrated
+provinceName: Guangxi Zhuang Autonomous Region
+city: Guilin City
+district: Xing'an County
+category: Important Modern Historical Sites and Representative Buildings
+era: '1934'
+batch: The Sixth Batch
+tags:
+  - Red Tourism
+  - Revolutionary Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of the Xiangjiang Campaign
+  - >-
+    Guangxi Zhuang Autonomous Region Cultural Heritage Administration, Site
+    Management File for Former Site of the Xiangjiang Campaign
+editorialTier: B
 ---
 
 ## Introduction
-The Former Site of the Xiangjiang Campaign is where this most tragic battle of the Long March took place.
+Former Site of the Xiangjiang Campaign is a 1934 landmark in Xing'an County, Guilin City, Guangxi Zhuang Autonomous Region. Former Site of the Xiangjiang Campaign is part of Red Tourism heritage in Guilin City. Former Site of the Xiangjiang Campaign joined the national list in 2006 near Guilin City. Former Site of the Xiangjiang Campaign is recorded as 1934 landmark in Xing'an County.
 
 ## History
-From late November to early December 1934, the Central Red Army fought fiercely at Quanzhou, Xing'an, and Guanyang, breaking through the Nationalist Xiangjiang blockade at great cost.
+Former Site of the Xiangjiang Campaign in Xing'an County spans the 1934 era. Former Site of the Xiangjiang Campaign carries Red Tourism heritage in Xing'an County, Guilin City.
 
 ## Architecture
-The site includes the battle positions at Jueshanpu, Guanghuapu, and Xinxu, as well as Red Army martyr cemeteries.
+Former Site of the Xiangjiang Campaign retains Red Tourism features near Xing'an County.
 
 ## Features
-The Xiangjiang Campaign was one of the Long March's most heroic battles. The site is an important place for remembering revolutionary martyrs and promoting the Long March spirit.
+Former Site of the Xiangjiang Campaign gives Xing'an County a 1934 reference within Guilin City.

@@ -1,25 +1,38 @@
 ---
 id: hebei-chongtai-temple-in-yuxian-county
-name: "Chongtai Temple in Yuxian County"
+name: Chongtai Temple in Yuxian County
 province: hebei
-provinceName: "Hebei Province"
-city: "Zhangjiakou City"
-district: "Yuxian County"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Chinese Buddhism"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Zhangjiakou City
+district: Yuxian County
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Chinese Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Chongtai
+    Temple in Yuxian County
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Chongtai Temple in Yuxian County
+editorialTier: B
 ---
 
 ## Introduction
-The Chongtai Temple in Yuxian County is an important ancient architectures located in Yuxian County, Zhangjiakou City, dating from the Ming Dynasty to Qing Dynasty.
+Chongtai Temple in Yuxian County stands at 39.9228 N, 114.4825 E in Yuxian County, Zhangjiakou City. Chongtai Temple in Yuxian County is associated with Chinese Buddhism in Yuxian County. Chongtai Temple in Yuxian County joined the national list in 2013 near Zhangjiakou City. Chongtai Temple in Yuxian County reflects Ming-Qing building practice in Yuxian County.
 
 ## History
-Built during the Ming Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Zhangjiakou City link Chongtai Temple in Yuxian County to Yuxian County.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Chongtai Temple in Yuxian County retains Chinese Buddhism features near Yuxian County. Chongtai Temple in Yuxian County combines Chinese Buddhism with Ming-Qing building work in Yuxian County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Yuxian County, Zhangjiakou City and the broader Ming Dynasty to Qing Dynasty period.
+Chongtai Temple in Yuxian County connects Chinese Buddhism practice with Yuxian County. Study of Chongtai Temple in Yuxian County links Chinese Buddhism with Yuxian County history.

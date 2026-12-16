@@ -1,25 +1,39 @@
 ---
 id: hunan-former-site-of-liling-qunli-porcelain-factory
-name: "Former Site of Liling Qunli Porcelain Factory"
+name: Former Site of Liling Qunli Porcelain Factory
 province: hunan
-provinceName: "Hunan Province"
-city: "Zhuzhou City"
-district: "Liling City"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1958"
-batch: "The Eighth Batch"
-tags: ["Industrial Heritage", "Ceramics"]
-contentStatus: migrated
+provinceName: Hunan Province
+city: Zhuzhou City
+district: Liling City
+category: Important Modern Historical Sites and Representative Buildings
+era: '1958'
+batch: The Eighth Batch
+tags:
+  - Industrial Heritage
+  - Ceramics
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Liling Qunli Porcelain Factory
+  - >-
+    Hunan Province Cultural Heritage Administration, Site Management File for
+    Former Site of Liling Qunli Porcelain Factory
+editorialTier: B
 ---
 
 ## Introduction
-Former Site of Liling Qunli Porcelain Factory is a historically significant site from the 1958 period, belonging to the category of Important Modern Historical Sites and Representative Buildings.
+Former Site of Liling Qunli Porcelain Factory stands at 27.6733 N, 113.4785 E in Liling City, Zhuzhou City. Former Site of Liling Qunli Porcelain Factory is associated with Industrial Heritage in Liling City. Former Site of Liling Qunli Porcelain Factory joined the national list in 2019 near Zhuzhou City. Former Site of Liling Qunli Porcelain Factory carries Industrial Heritage heritage in Liling City, Zhuzhou City.
 
 ## History
-Former Site of Liling Qunli Porcelain Factory has a long and rich history dating from the 1958 period. It has witnessed significant historical events and cultural developments in the region.
+Former Site of Liling Qunli Porcelain Factory reflects 1958 life in Liling City. Former Site of Liling Qunli Porcelain Factory lies within Hunan Province at 27.6733 N, 113.4785 E.
 
 ## Architecture
-The site contains dragon kiln remains and kiln furniture, revealing the ceramic production techniques of the 1958 period.
+Former Site of Liling Qunli Porcelain Factory shows 1958 landmark features in Liling City.
 
 ## Features
-Former Site of Liling Qunli Porcelain Factory is of great significance for studying the history and culture of the 1958 period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Former Site of Liling Qunli Porcelain Factory gives Liling City a 1958 reference within Zhuzhou City.

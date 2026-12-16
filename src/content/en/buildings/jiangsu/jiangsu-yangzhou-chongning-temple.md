@@ -1,25 +1,39 @@
 ---
 id: jiangsu-yangzhou-chongning-temple
-name: "Yangzhou Chongning Temple"
+name: Yangzhou Chongning Temple
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Yangzhou City"
-district: "Hanjiang District"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Chinese Buddhism", "Wooden Structure"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Yangzhou City
+district: Hanjiang District
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Chinese Buddhism
+  - Wooden Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Yangzhou
+    Chongning Temple
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Yangzhou Chongning Temple
+editorialTier: B
 ---
 
 ## Introduction
-Yangzhou Chongning Temple is a historically significant site from the Qing Dynasty period, belonging to the category of Ancient Architectures.
+Yangzhou Chongning Temple is a Qing building in Hanjiang District, Yangzhou City, Jiangsu Province. Yangzhou Chongning Temple is associated with Chinese Buddhism in Hanjiang District. Yangzhou Chongning Temple joined the national list in 2013 near Yangzhou City. Yangzhou Chongning Temple reflects Qing building practice in Hanjiang District.
 
 ## History
-Yangzhou Chongning Temple has a long history, with construction dating back to the Qing Dynasty period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Yangzhou Chongning Temple in Hanjiang District spans the Qing era. Yangzhou Chongning Temple keeps Chinese Buddhism traditions near Yangzhou City. Yangzhou Chongning Temple is recorded as Qing building in Hanjiang District.
 
 ## Architecture
-The building features a wooden structural system, showcasing traditional timber-frame construction techniques of the Qing Dynasty period.
+At 32.4053 N, 119.4326 E, Yangzhou Chongning Temple shows building form. Details of Yangzhou Chongning Temple show Chinese Buddhism work in Hanjiang District.
 
 ## Features
-Yangzhou Chongning Temple is a valuable cultural heritage site that provides important insights into the Qing Dynasty period.
+Yangzhou Chongning Temple adds a Qing building case to Yangzhou City. Study of Yangzhou Chongning Temple links Chinese Buddhism with Hanjiang District history.

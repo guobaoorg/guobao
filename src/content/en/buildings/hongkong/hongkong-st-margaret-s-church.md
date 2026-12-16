@@ -1,25 +1,38 @@
 ---
 id: hongkong-st-margaret-s-church
-name: "St. Margaret's Church"
+name: St. Margaret's Church
 province: hongkong
-provinceName: "Hong Kong Special Administrative Region"
-city: "Wanzai District"
-district: "Wanzai District"
-category: "Temple Architecture"
-era: "Circa 1773"
-batch: "2010年5月17日确认"
-tags: ["Brick and Wood Structure"]
-contentStatus: migrated
+provinceName: Hong Kong Special Administrative Region
+city: Wanzai District
+district: Wanzai District
+category: Temple Architecture
+era: Circa 1773
+batch: 2010年5月17日确认
+tags:
+  - Brick and Wood Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 2010年5月17日确认
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for St.
+    Margaret's Church
+  - >-
+    Hong Kong Special Administrative Region Cultural Heritage Administration,
+    Site Management File for St. Margaret's Church
+editorialTier: B
 ---
 
 ## Introduction
-This building is an important historic building in Hong Kong with significant heritage value.
+St. Margaret's Church is a Circa 1773 temple in Wanzai District, Wanzai District, Hong Kong Special Administrative Region. St. Margaret's Church preserves Brick and features in Wanzai District. St. Margaret's Church is protected under the national register listing from 2010 near Wanzai District. Records for St. Margaret's Church place it in Wanzai District, Wanzai District.
 
 ## History
-This building has witnessed Hong Kongs historical development from a fishing village to an international metropolis.
+St. Margaret's Church reflects Circa 1773 life in Wanzai District. St. Margaret's Church keeps Brick and traditions near Wanzai District.
 
 ## Architecture
-The architecture reflects Hong Kongs unique blend of Eastern and Western building traditions.
+St. Margaret's Church retains Brick and features near Wanzai District. Details of St. Margaret's Church show Brick and work in Wanzai District.
 
 ## Features
-This building represents an important part of Hong Kongs cultural heritage.
+St. Margaret's Church connects Brick and practice with Wanzai District. St. Margaret's Church brings Brick and heritage into Wanzai District focus.

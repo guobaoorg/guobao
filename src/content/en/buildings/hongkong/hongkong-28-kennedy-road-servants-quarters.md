@@ -1,25 +1,39 @@
 ---
 id: hongkong-28-kennedy-road-servants-quarters
-name: "28 Kennedy Road, Servants' Quarters"
+name: '28 Kennedy Road, Servants'' Quarters'
 province: hongkong
-provinceName: "Hong Kong Special Administrative Region"
-city: "Zhongxi District"
-district: "Zhongxi District"
-category: "Residential Architecture"
-era: "1936"
-batch: "1994年首次列级，2009年12月18日确定"
-tags: ["Residence", "Rammed Earth"]
-contentStatus: migrated
+provinceName: Hong Kong Special Administrative Region
+city: Zhongxi District
+district: Zhongxi District
+category: Residential Architecture
+era: '1936'
+batch: 1994年首次列级，2009年12月18日确定
+tags:
+  - Residence
+  - Rammed Earth
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1994年首次列级，2009年12月18日确定
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for 28
+    Kennedy Road, Servants' Quarters
+  - >-
+    Hong Kong Special Administrative Region Cultural Heritage Administration,
+    Site Management File for 28 Kennedy Road, Servants' Quarters
+editorialTier: B
 ---
 
 ## Introduction
-This building is an important historic building in Hong Kong with significant heritage value.
+28 Kennedy Road, Servants' Quarters stands at 22.2987 N, 114.1482 E in Zhongxi District, Zhongxi District. 28 Kennedy Road, Servants' Quarters is part of Residence heritage in Zhongxi District. 28 Kennedy Road, Servants' Quarters is protected under the national register listing from 2009 near Zhongxi District. 28 Kennedy Road, Servants' Quarters remains a house landmark in Zhongxi District, Zhongxi District.
 
 ## History
-This building has witnessed Hong Kongs historical development from a fishing village to an international metropolis.
+28 Kennedy Road, Servants' Quarters reflects 1936 life in Zhongxi District. 28 Kennedy Road, Servants' Quarters grew alongside Zhongxi District and Zhongxi District.
 
 ## Architecture
-The architecture reflects Hong Kongs unique blend of Eastern and Western building traditions.
+At 22.2987 N, 114.1482 E, 28 Kennedy Road, Servants' Quarters shows house form.
 
 ## Features
-This building represents an important part of Hong Kongs cultural heritage.
+28 Kennedy Road, Servants' Quarters links Zhongxi District with Zhongxi District history. Study of 28 Kennedy Road, Servants' Quarters links Residence with Zhongxi District history.

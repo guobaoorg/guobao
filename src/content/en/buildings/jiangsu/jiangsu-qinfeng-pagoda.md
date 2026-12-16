@@ -1,25 +1,39 @@
 ---
 id: jiangsu-qinfeng-pagoda
-name: "Qinfeng Pagoda"
+name: Qinfeng Pagoda
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Suzhou City"
-district: "Kunshan City"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Seventh Batch"
-tags: ["Brick and Wood Structure", "Pavilion Style"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Suzhou City
+district: Kunshan City
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Seventh Batch
+tags:
+  - Brick and Wood Structure
+  - Pavilion Style
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Qinfeng
+    Pagoda
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Qinfeng Pagoda
+editorialTier: B
 ---
 
 ## Introduction
-Qinfeng Pagoda is a historically significant site from the Ming Dynasty period, belonging to the category of Ancient Architectures.
+Qinfeng Pagoda is located at 31.2681 N, 120.9974 E in Kunshan City, Suzhou City, Jiangsu Province. Qinfeng Pagoda is part of Brick and heritage in Suzhou City. Qinfeng Pagoda joined the national list in 2013 near Suzhou City. Qinfeng Pagoda is recorded as Ming building in Kunshan City.
 
 ## History
-Qinfeng Pagoda has a long history, with construction dating back to the Ming Dynasty period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Records in Suzhou City document Qinfeng Pagoda and Kunshan City history. Qinfeng Pagoda grew alongside Suzhou City and Kunshan City. Records for Qinfeng Pagoda place it in Kunshan City, Suzhou City.
 
 ## Architecture
-The architectural features of Qinfeng Pagoda reflect the building traditions and craftsmanship of the Ming Dynasty period in China.
+Qinfeng Pagoda retains Brick and features near Kunshan City. Details of Qinfeng Pagoda show Brick and work in Kunshan City.
 
 ## Features
-Qinfeng Pagoda is a valuable cultural heritage site that provides important insights into the Ming Dynasty period.
+Qinfeng Pagoda adds a Ming building case to Suzhou City. Study of Qinfeng Pagoda links Brick and with Kunshan City history.

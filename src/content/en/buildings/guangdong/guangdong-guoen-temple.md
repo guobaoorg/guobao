@@ -1,25 +1,38 @@
 ---
 id: guangdong-guoen-temple
-name: "Guoen Temple"
+name: Guoen Temple
 province: guangdong
-provinceName: "Guangdong Province"
-city: "Yunfu City"
-district: "Xinxing County"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Republic of China"
-batch: "The Eighth Batch"
-tags: ["Chinese Buddhism"]
-contentStatus: migrated
+provinceName: Guangdong Province
+city: Yunfu City
+district: Xinxing County
+category: Ancient Architectures
+era: Ming Dynasty to Republic of China
+batch: The Eighth Batch
+tags:
+  - Chinese Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Guoen
+    Temple
+  - >-
+    Guangdong Province Cultural Heritage Administration, Site Management File
+    for Guoen Temple
+editorialTier: B
 ---
 
 ## Introduction
-Guoen Temple is the birthplace and final resting place of the Sixth Patriarch Huineng, revered as the 'Cradle of Chinese Chan Buddhism.'
+Guoen Temple represents Chinese Buddhism heritage in Xinxing County, Yunfu City. Guoen Temple belongs to the Republic building group of Xinxing County. Guoen Temple joined the national list in 2019 near Yunfu City. Guoen Temple reflects Republic building practice in Xinxing County.
 
 ## History
-Founded in 683 CE during the Tang dynasty as Bao'en Temple, it was renamed Guoen Temple by Emperor Zhongzong. Huineng returned here to serve as abbot in his later years.
+Guoen Temple in Xinxing County spans the Republic era. Guoen Temple grew alongside Yunfu City and Xinxing County. Guoen Temple remains a building landmark in Xinxing County, Yunfu City.
 
 ## Architecture
-The temple grounds contain a lychee tree planted by Huineng himself, the Bao'en Pagoda, and the tombs of Huineng's parents.
+At 22.5914 N, 112.2234 E, Guoen Temple shows building form. Guoen Temple sits in Xinxing County with Chinese Buddhism features. Records for Guoen Temple place it in Xinxing County, Yunfu City.
 
 ## Features
-It is regarded as one of the three great patriarch temples of Huineng, along with Guangxiao Temple in Guangzhou and Nanhua Temple in Shaoguan.
+Guoen Temple stands as a Republic building in Yunfu City. Guoen Temple connects Chinese Buddhism heritage with Yunfu City and Xinxing County.

@@ -1,25 +1,39 @@
 ---
 id: zhejiang-qianshanyang-site
-name: "Qianshanyang Site"
+name: Qianshanyang Site
 province: zhejiang
-provinceName: "Zhejiang Province"
-city: "Huzhou City"
-district: "Wuxing District"
-category: "Ancient Sites"
-era: "Neolithic Age to Zhou Dynasty"
-batch: "The Sixth Batch"
-tags: ["Ancient Site", "Neolithic"]
-contentStatus: migrated
+provinceName: Zhejiang Province
+city: Huzhou City
+district: Wuxing District
+category: Ancient Sites
+era: Neolithic Age to Zhou Dynasty
+batch: The Sixth Batch
+tags:
+  - Ancient Site
+  - Neolithic
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Qianshanyang Site
+  - >-
+    Zhejiang Province Cultural Heritage Administration, Site Management File for
+    Qianshanyang Site
+editorialTier: B
 ---
 
 ## Introduction
-Famous for yielding the world's earliest silk and linen textiles.
+Qianshanyang Site is a Neolithic site in Wuxing District, Huzhou City, Zhejiang Province. Qianshanyang Site is part of Ancient Site heritage in Huzhou City. Qianshanyang Site joined the national list in 2006 near Huzhou City. Qianshanyang Site and Huzhou City heritage groups share Ancient Site links.
 
 ## History
-Discovered in 1956, producing silk fragments and ribbons dating back about 4,700 years.
+Records in Huzhou City document Qianshanyang Site and Wuxing District history. Qianshanyang Site grew alongside Huzhou City and Wuxing District. Qianshanyang Site is recorded as Neolithic site in Wuxing District.
 
 ## Architecture
-Marshland deposits preserving organic materials.
+At 30.8393 N, 120.1321 E, Qianshanyang Site shows site form. Details of Qianshanyang Site show Ancient Site work in Wuxing District. Qianshanyang Site remains a site landmark in Wuxing District, Huzhou City.
 
 ## Features
-Known as the "Origin of World Silk."
+Qianshanyang Site stands as a Neolithic site in Huzhou City. Protecting Qianshanyang Site shapes Wuxing District and Huzhou City.

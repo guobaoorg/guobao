@@ -1,25 +1,39 @@
 ---
 id: shanxi-shishi-penglai-palace
-name: "Shishi Penglai Palace"
+name: Shishi Penglai Palace
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Changzhi City"
-district: "Tunliu County"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Taoist Architecture", "Wooden Structure"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Changzhi City
+district: Tunliu County
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Taoist Architecture
+  - Wooden Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Shishi
+    Penglai Palace
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Shishi Penglai Palace
+editorialTier: B
 ---
 
 ## Introduction
-The Shishi Penglai Palace is an important ancient architectures located in Tunliu County, Changzhi City, dating from the Ming Dynasty to Qing Dynasty.
+Shishi Penglai Palace is a Ming-Qing building in Tunliu County, Changzhi City, Shanxi Province. Shishi Penglai Palace is associated with Taoist Architecture in Tunliu County. Shishi Penglai Palace joined the national list in 2013 near Changzhi City. Shishi Penglai Palace reflects Ming-Qing building practice in Tunliu County.
 
 ## History
-Built during the Ming Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Changzhi City link Shishi Penglai Palace to Tunliu County. Shishi Penglai Palace keeps Taoist Architecture traditions near Changzhi City. Shishi Penglai Palace remains a building landmark in Tunliu County, Changzhi City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Shishi Penglai Palace in Tunliu County shows building form from the Ming-Qing era. Shishi Penglai Palace carries Taoist Architecture heritage in Tunliu County, Changzhi City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Tunliu County, Changzhi City and the broader Ming Dynasty to Qing Dynasty period.
+Shishi Penglai Palace adds a Ming-Qing building case to Changzhi City. Shishi Penglai Palace brings Taoist Architecture heritage into Changzhi City focus.

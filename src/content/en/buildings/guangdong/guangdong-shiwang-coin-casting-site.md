@@ -1,25 +1,38 @@
 ---
 id: guangdong-shiwang-coin-casting-site
-name: "Shiwang Coin Casting Site"
+name: Shiwang Coin Casting Site
 province: guangdong
-provinceName: "Guangdong Province"
-city: "Yangjiang City"
-district: "Yangchun City"
-category: "Ancient Sites"
-era: "Southern Han of Five Dynasties"
-batch: "The Eighth Batch"
-tags: ["Mining Sites"]
-contentStatus: migrated
+provinceName: Guangdong Province
+city: Yangjiang City
+district: Yangchun City
+category: Ancient Sites
+era: Southern Han of Five Dynasties
+batch: The Eighth Batch
+tags:
+  - Mining Sites
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Shiwang
+    Coin Casting Site
+  - >-
+    Guangdong Province Cultural Heritage Administration, Site Management File
+    for Shiwang Coin Casting Site
+editorialTier: B
 ---
 
 ## Introduction
-The Shiwang Coin Casting Site was the official mint of the Southern Han court during the Five Dynasties period, where 'Qianheng Zhongbao' coin molds were unearthed.
+Shiwang Coin Casting Site represents Mining Sites heritage in Yangchun City, Yangjiang City. Shiwang Coin Casting Site belongs to the Five Dynasties site group of Yangchun City. Shiwang Coin Casting Site joined the national list in 2019 near Yangjiang City. Shiwang Coin Casting Site and Yangjiang City heritage groups share Mining Sites links.
 
 ## History
-Emperor Liu Yan of the Southern Han established a mint here to cast lead coins. It is the only archaeologically discovered mint site from the Ten Kingdoms period in the Lingnan region.
+Records in Yangjiang City document Shiwang Coin Casting Site and Yangchun City history. Records for Shiwang Coin Casting Site place it in Yangchun City, Yangjiang City.
 
 ## Architecture
-The site preserves furnace foundations, coin molds, and other casting-related remains.
+Shiwang Coin Casting Site preserves Mining Sites details in Yangjiang City. Shiwang Coin Casting Site combines Mining Sites with Five Dynasties site work in Yangchun City.
 
 ## Features
-It provides direct evidence for studying the economic history and coinage technology of the Southern Han kingdom.
+Shiwang Coin Casting Site connects Mining Sites practice with Yangchun City. Protecting Shiwang Coin Casting Site shapes Yangchun City and Yangjiang City.

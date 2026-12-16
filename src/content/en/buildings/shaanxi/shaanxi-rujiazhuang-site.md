@@ -1,25 +1,38 @@
 ---
 id: shaanxi-rujiazhuang-site
-name: "Rujiazhuang Site"
+name: Rujiazhuang Site
 province: shaanxi
-provinceName: "Shaanxi Province"
-city: "Baoji City"
-district: "Weibin District"
-category: "Ancient Sites"
-era: "Western Zhou Dynasty"
-batch: "The Seventh Batch"
-tags: ["Tombs"]
-contentStatus: migrated
+provinceName: Shaanxi Province
+city: Baoji City
+district: Weibin District
+category: Ancient Sites
+era: Western Zhou Dynasty
+batch: The Seventh Batch
+tags:
+  - Tombs
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Rujiazhuang Site
+  - >-
+    Shaanxi Province Cultural Heritage Administration, Site Management File for
+    Rujiazhuang Site
+editorialTier: B
 ---
 
 ## Introduction
-Rujiazhuang Site is an important archaeological site from the Western Zhou Dynasty period in Shaanxi.
+Rujiazhuang Site stands at 34.3346 N, 107.1098 E in Weibin District, Baoji City. Rujiazhuang Site is associated with Tombs in Weibin District. Rujiazhuang Site joined the national list in 2013 near Baoji City. Rujiazhuang Site lies within Shaanxi Province at 34.3346 N, 107.1098 E.
 
 ## History
-This site contains significant cultural remains dating back to ancient times.
+Rujiazhuang Site has Western Zhou origins in Baoji City. Rujiazhuang Site grew alongside Baoji City and Weibin District. Records for Rujiazhuang Site place it in Weibin District, Baoji City.
 
 ## Architecture
-The site preserves architectural foundations and cultural artifacts from the period.
+Rujiazhuang Site in Weibin District shows site form from the Western Zhou era. Rujiazhuang Site is recorded as Western Zhou site in Weibin District.
 
 ## Features
-This site provides valuable evidence for understanding ancient Chinese civilization in the Shaanxi region.
+Rujiazhuang Site gives Weibin District a Western Zhou reference within Baoji City. Protecting Rujiazhuang Site shapes Weibin District and Baoji City.

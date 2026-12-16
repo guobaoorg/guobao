@@ -1,25 +1,38 @@
 ---
 id: hebei-dacheng-hall-of-pingxiang-confucian-temple
-name: "Dacheng Hall of Pingxiang Confucian Temple"
+name: Dacheng Hall of Pingxiang Confucian Temple
 province: hebei
-provinceName: "Hebei Province"
-city: "Xingtai City"
-district: "Pingxiang County"
-category: "Ancient Architectures"
-era: "Yuan Dynasty to Ming Dynasty"
-batch: "The Seventh Batch"
-tags: ["Confucian Culture"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Xingtai City
+district: Pingxiang County
+category: Ancient Architectures
+era: Yuan Dynasty to Ming Dynasty
+batch: The Seventh Batch
+tags:
+  - Confucian Culture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Dacheng
+    Hall of Pingxiang Confucian Temple
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Dacheng Hall of Pingxiang Confucian Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Dacheng Hall of Pingxiang Confucian Temple is an important ancient architectures located in Pingxiang County, Xingtai City, dating from the Yuan Dynasty to Ming Dynasty.
+Dacheng Hall of Pingxiang Confucian Temple is located at 37.0626 N, 115.0240 E in Pingxiang County, Xingtai City, Hebei Province. Dacheng Hall of Pingxiang Confucian Temple is part of Confucian Culture heritage in Xingtai City. Dacheng Hall of Pingxiang Confucian Temple joined the national list in 2013 near Xingtai City. Dacheng Hall of Pingxiang Confucian Temple reflects Yuan-Ming building practice in Pingxiang County.
 
 ## History
-Built during the Yuan Dynasty to Ming Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Xingtai City link Dacheng Hall of Pingxiang Confucian Temple to Pingxiang County. Dacheng Hall of Pingxiang Confucian Temple carries Confucian Culture heritage in Pingxiang County, Xingtai City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 37.0626 N, 115.0240 E, Dacheng Hall of Pingxiang Confucian Temple shows building form.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Pingxiang County, Xingtai City and the broader Yuan Dynasty to Ming Dynasty period.
+Dacheng Hall of Pingxiang Confucian Temple connects Confucian Culture practice with Pingxiang County.

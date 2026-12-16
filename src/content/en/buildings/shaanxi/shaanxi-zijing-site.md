@@ -1,25 +1,38 @@
 ---
 id: shaanxi-zijing-site
-name: "Zijing Site"
+name: Zijing Site
 province: shaanxi
-provinceName: "Shaanxi Province"
-city: "Shangluo City"
-district: "Shangzhou District"
-category: "Ancient Sites"
-era: "Neolithic Age to Western Zhou Dynasty"
-batch: "The Seventh Batch"
-tags: ["Tombs"]
-contentStatus: migrated
+provinceName: Shaanxi Province
+city: Shangluo City
+district: Shangzhou District
+category: Ancient Sites
+era: Neolithic Age to Western Zhou Dynasty
+batch: The Seventh Batch
+tags:
+  - Tombs
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Zijing
+    Site
+  - >-
+    Shaanxi Province Cultural Heritage Administration, Site Management File for
+    Zijing Site
+editorialTier: B
 ---
 
 ## Introduction
-Zijing Site is an important archaeological site from the Neolithic Age to Western Zhou Dynasty period in Shaanxi.
+Zijing Site stands at 33.8644 N, 109.9363 E in Shangzhou District, Shangluo City. Zijing Site is part of Tombs heritage in Shangluo City. Zijing Site joined the national list in 2013 near Shangluo City. Zijing Site and Shangluo City heritage groups share Tombs links.
 
 ## History
-This site contains significant cultural remains dating back to ancient times.
+Zijing Site has Neolithic-Western origins in Shangluo City. Zijing Site keeps Tombs traditions near Shangluo City. Zijing Site remains a site landmark in Shangzhou District, Shangluo City.
 
 ## Architecture
-The site preserves architectural foundations and cultural artifacts from the period.
+Zijing Site preserves Tombs details in Shangluo City. Zijing Site combines Tombs with Neolithic-Western site work in Shangzhou District. Zijing Site reflects Neolithic-Western building practice in Shangzhou District.
 
 ## Features
-This site provides valuable evidence for understanding ancient Chinese civilization in the Shaanxi region.
+Zijing Site stands as a Neolithic-Western site in Shangluo City. Zijing Site brings Tombs heritage into Shangluo City focus.

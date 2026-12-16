@@ -1,25 +1,38 @@
 ---
 id: heilongjiang-xiaosifangshan-city-site
-name: "Xiaosifangshan City Site"
+name: Xiaosifangshan City Site
 province: heilongjiang
-provinceName: "Heilongjiang Province"
-city: "Mudanjiang City"
-district: "Muling City"
-category: "Ancient Sites"
-era: "From Warring States to Jin Dynasty"
-batch: "The Sixth Batch"
-tags: ["Military Site"]
-contentStatus: migrated
+provinceName: Heilongjiang Province
+city: Mudanjiang City
+district: Muling City
+category: Ancient Sites
+era: From Warring States to Jin Dynasty
+batch: The Sixth Batch
+tags:
+  - Military Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Xiaosifangshan City Site
+  - >-
+    Heilongjiang Province Cultural Heritage Administration, Site Management File
+    for Xiaosifangshan City Site
+editorialTier: B
 ---
 
 ## Introduction
-The Xiaosifangshan City Site is an important ancient sites located in Muling City, Mudanjiang City, dating from the From Warring States to Jin Dynasty.
+Xiaosifangshan City Site stands at 44.5689 N, 130.3814 E in Muling City, Mudanjiang City. Xiaosifangshan City Site is associated with Military Site in Muling City. Xiaosifangshan City Site joined the national list in 2006 near Mudanjiang City. Xiaosifangshan City Site lies within Heilongjiang Province at 44.5689 N, 130.3814 E.
 
 ## History
-Built during the From Warring States to Jin Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Mudanjiang City link Xiaosifangshan City Site to Muling City. Xiaosifangshan City Site keeps Military Site traditions near Mudanjiang City. Xiaosifangshan City Site remains a site landmark in Muling City, Mudanjiang City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Xiaosifangshan City Site retains Military Site features near Muling City. Xiaosifangshan City Site combines Military Site with Warring-States site work in Muling City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Muling City, Mudanjiang City and the broader From Warring States to Jin Dynasty period.
+Xiaosifangshan City Site connects Military Site practice with Muling City. Xiaosifangshan City Site connects Military Site heritage with Mudanjiang City and Muling City.

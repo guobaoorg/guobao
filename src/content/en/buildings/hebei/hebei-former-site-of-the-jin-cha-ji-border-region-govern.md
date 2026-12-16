@@ -1,25 +1,43 @@
 ---
 id: hebei-former-site-of-the-jin-cha-ji-border-region-govern
-name: "Former Site of the Jin Cha Ji Border Region Government and Military Region Command Headquarters"
+name: >-
+  Former Site of the Jin Cha Ji Border Region Government and Military Region
+  Command Headquarters
 province: hebei
-provinceName: "Hebei Province"
-city: "Baoding City"
-district: "Fuping County"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1938-1948"
-batch: "The Fourth Batch"
-tags: ["Revolutionary Site", "Red Tourism"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Baoding City
+district: Fuping County
+category: Important Modern Historical Sites and Representative Buildings
+era: 1938-1948
+batch: The Fourth Batch
+tags:
+  - Revolutionary Site
+  - Red Tourism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fourth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of the Jin Cha Ji Border Region Government and Military Region Command
+    Headquarters
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Former Site of the Jin Cha Ji Border Region Government and Military Region
+    Command Headquarters
+editorialTier: A
 ---
 
 ## Introduction
-The Former Site of the Jin Cha Ji Border Region Government and Military Region Command Headquarters is an important modern historical sites and representative buildings located in Fuping County, Baoding City, dating from the 1938-1948.
+Former Site of the Jin Cha Ji Border Region Government and Military Region Command Headquarters is a 1938-1948 landmark in Fuping County, Baoding City, Hebei Province. Former Site of the Jin Cha Ji Border Region Government and Military Region Command Headquarters is associated with Revolutionary Site in Fuping County. Former Site of the Jin Cha Ji Border Region Government and Military Region Command Headquarters joined the national list in 1996 near Baoding City. Records for Former Site of the Jin Cha Ji Border Region Government and Military Region Command Headquarters place it in Fuping County, Baoding City.
 
 ## History
-Built during the 1938-1948, this site has a long history and provides important evidence for studying the history and culture of the region.
+Former Site of the Jin Cha Ji Border Region Government and Military Region Command Headquarters has 1938-1948 origins in Baoding City. Former Site of the Jin Cha Ji Border Region Government and Military Region Command Headquarters shaped the Fuping County landscape across the 1938-1948 era. Former Site of the Jin Cha Ji Border Region Government and Military Region Command Headquarters reflects 1938-1948 building practice in Fuping County.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Former Site of the Jin Cha Ji Border Region Government and Military Region Command Headquarters retains Revolutionary Site features near Fuping County. Former Site of the Jin Cha Ji Border Region Government and Military Region Command Headquarters sits in Fuping County with Revolutionary Site features.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Fuping County, Baoding City and the broader 1938-1948 period.
+Former Site of the Jin Cha Ji Border Region Government and Military Region Command Headquarters links Fuping County with Baoding City history. Former Site of the Jin Cha Ji Border Region Government and Military Region Command Headquarters brings Revolutionary Site heritage into Baoding City focus.

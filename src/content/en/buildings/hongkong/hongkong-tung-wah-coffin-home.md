@@ -1,25 +1,38 @@
 ---
 id: hongkong-tung-wah-coffin-home
-name: "Tung Wah Coffin Home"
+name: Tung Wah Coffin Home
 province: hongkong
-provinceName: "Hong Kong Special Administrative Region"
-city: "Nan District"
-district: "Nan District"
-category: "Military Architecture"
-era: "1900 to 1910"
-batch: "1989年首次列级，2010年12月18日确定"
-tags: ["Military Site"]
-contentStatus: migrated
+provinceName: Hong Kong Special Administrative Region
+city: Nan District
+district: Nan District
+category: Military Architecture
+era: 1900 to 1910
+batch: 1989年首次列级，2010年12月18日确定
+tags:
+  - Military Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1989年首次列级，2010年12月18日确定
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Tung Wah
+    Coffin Home
+  - >-
+    Hong Kong Special Administrative Region Cultural Heritage Administration,
+    Site Management File for Tung Wah Coffin Home
+editorialTier: B
 ---
 
 ## Introduction
-This building is an important historic building in Hong Kong with significant heritage value.
+Tung Wah Coffin Home is located at 22.2708 N, 114.1446 E in Nan District, Nan District, Hong Kong Special Administrative Region. Tung Wah Coffin Home lies in Hong Kong Special Administrative Region, within Nan District and Nan District. Tung Wah Coffin Home is protected under the national register listing from 2010 near Nan District. Tung Wah Coffin Home carries Military Site heritage in Nan District, Nan District.
 
 ## History
-This building has witnessed Hong Kongs historical development from a fishing village to an international metropolis.
+Tung Wah Coffin Home reflects 1900-1910 life in Nan District. Local records place Tung Wah Coffin Home within Nan District history.
 
 ## Architecture
-The architecture reflects Hong Kongs unique blend of Eastern and Western building traditions.
+Tung Wah Coffin Home preserves Military Site details in Nan District. Details of Tung Wah Coffin Home show Military Site work in Nan District.
 
 ## Features
-This building represents an important part of Hong Kongs cultural heritage.
+Tung Wah Coffin Home adds a 1900-1910 heritage site case to Nan District.

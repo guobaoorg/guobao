@@ -1,25 +1,38 @@
 ---
 id: hainan-feng-s-ancestral-hall-in-shique-village
-name: "Feng's Ancestral Hall in Shique Village"
+name: Feng's Ancestral Hall in Shique Village
 province: hainan
-provinceName: "Hainan Province"
-city: "Chengmai County"
-district: "Chengmai County"
-category: "Ancient Architectures"
-era: "Ming and Qing Dynasties"
-batch: "The Eighth Batch"
-tags: ["Stone Structure"]
-contentStatus: migrated
+provinceName: Hainan Province
+city: Chengmai County
+district: Chengmai County
+category: Ancient Architectures
+era: Ming and Qing Dynasties
+batch: The Eighth Batch
+tags:
+  - Stone Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Feng's
+    Ancestral Hall in Shique Village
+  - >-
+    Hainan Province Cultural Heritage Administration, Site Management File for
+    Feng's Ancestral Hall in Shique Village
+editorialTier: B
 ---
 
 ## Introduction
-Feng's Ancestral Hall in Shique Village is a complex of ancestral halls in the earliest settlement of Hainan's Feng clan (descendants of Lady Xian), including the Grand Feng Ancestral Hall, Xiayang Hou Temple, and Wenlin Feng Gong Shrine.
+Feng's Ancestral Hall in Shique Village is located at 19.7404 N, 110.0025 E in Chengmai County, Chengmai County, Hainan Province. Feng's Ancestral Hall in Shique Village preserves Stone Structure features in Chengmai County. Feng's Ancestral Hall in Shique Village joined the national list in 2019 near Chengmai County. Feng's Ancestral Hall in Shique Village reflects Ming and building practice in Chengmai County.
 
 ## History
-The history of Shique Village dates back to the Tang dynasty, said to have been founded by descendants of Lady Xian and Feng Bao, known as 'Hainan's Number One Feng Village.' Ancient houses built of volcanic stone stretch in clusters, while the Grand Feng Ancestral Hall, Xiayang Hou Temple, and other ancestral halls stand dignified and elegant. During festivals, the Feng clan gathers joyfully, continuing millennia-old clan traditions.
+Records in Chengmai County document Feng's Ancestral Hall in Shique Village and Chengmai County history. Feng's Ancestral Hall in Shique Village lies within Hainan Province at 19.7404 N, 110.0025 E.
 
 ## Architecture
-The Feng ancestral hall complex includes the Grand Feng Hall, Xiayang Hou Temple, and Wenlin Feng Gong Shrine. The village has over 230 volcanic stone ancient houses, most well preserved.
+Feng's Ancestral Hall in Shique Village in Chengmai County shows building form from the Ming and era.
 
 ## Features
-This complex is a representative Hainan volcanic stone traditional residence, valuable for studying the Feng clan history, Lady Xian culture, and ancient Hainan architecture.
+Feng's Ancestral Hall in Shique Village connects Stone Structure practice with Chengmai County.

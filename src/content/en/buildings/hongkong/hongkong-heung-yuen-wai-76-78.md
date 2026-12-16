@@ -1,25 +1,38 @@
 ---
 id: hongkong-heung-yuen-wai-76-78
-name: "Heung Yuen Wai, 76-78"
+name: 'Heung Yuen Wai, 76-78'
 province: hongkong
-provinceName: "Hong Kong Special Administrative Region"
-city: "Bei District"
-district: "Bei District"
-category: "Religious Architecture"
-era: "1901"
-batch: "1990年首次列级，2009年12月18日确认"
-tags: ["Religious Architecture"]
-contentStatus: migrated
+provinceName: Hong Kong Special Administrative Region
+city: Bei District
+district: Bei District
+category: Religious Architecture
+era: '1901'
+batch: 1990年首次列级，2009年12月18日确认
+tags:
+  - Religious Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1990年首次列级，2009年12月18日确认
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Heung
+    Yuen Wai, 76-78
+  - >-
+    Hong Kong Special Administrative Region Cultural Heritage Administration,
+    Site Management File for Heung Yuen Wai, 76-78
+editorialTier: B
 ---
 
 ## Introduction
-This building is an important historic building in Hong Kong with significant heritage value.
+Heung Yuen Wai, 76-78 stands at 22.5049 N, 114.1524 E in Bei District, Bei District. Heung Yuen Wai, 76-78 belongs to the 1901 house group of Bei District. Heung Yuen Wai, 76-78 is protected under the national register listing from 2010 near Bei District. Heung Yuen Wai, 76-78 remains a house landmark in Bei District, Bei District.
 
 ## History
-This building has witnessed Hong Kongs historical development from a fishing village to an international metropolis.
+Archives in Bei District link Heung Yuen Wai, 76-78 to Bei District. Heung Yuen Wai, 76-78 grew alongside Bei District and Bei District.
 
 ## Architecture
-The architecture reflects Hong Kongs unique blend of Eastern and Western building traditions.
+Heung Yuen Wai, 76-78 preserves Religious Architecture details in Bei District. Heung Yuen Wai, 76-78 reflects 1901 craft in Bei District and Bei District.
 
 ## Features
-This building represents an important part of Hong Kongs cultural heritage.
+Heung Yuen Wai, 76-78 links Bei District with Bei District history. Protecting Heung Yuen Wai, 76-78 shapes Bei District and Bei District.

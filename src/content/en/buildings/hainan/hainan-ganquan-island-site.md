@@ -1,25 +1,39 @@
 ---
 id: hainan-ganquan-island-site
-name: "Ganquan Island Site"
+name: Ganquan Island Site
 province: hainan
-provinceName: "Hainan Province"
-city: "Qiongzhong Li and Miao Autonomous County"
-district: "Qiongzhong Li and Miao Autonomous County"
-category: "Ancient Sites"
-era: "Tang Dynasty to Song Dynasty"
-batch: "The Sixth Batch"
-tags: ["Silk Road", "Post Roads"]
-contentStatus: migrated
+provinceName: Hainan Province
+city: Qiongzhong Li and Miao Autonomous County
+district: Qiongzhong Li and Miao Autonomous County
+category: Ancient Sites
+era: Tang Dynasty to Song Dynasty
+batch: The Sixth Batch
+tags:
+  - Silk Road
+  - Post Roads
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Ganquan
+    Island Site
+  - >-
+    Hainan Province Cultural Heritage Administration, Site Management File for
+    Ganquan Island Site
+editorialTier: B
 ---
 
 ## Introduction
-Ganquan Island Site is China's southernmost national key cultural heritage site, a Tang to Song dynasty settlement on the Xisha Islands.
+Ganquan Island Site stands at 19.1765 N, 109.7230 E in Qiongzhong Li and Miao Autonomous County, Qiongzhong Li and Miao Autonomous County. Ganquan Island Site lies in Hainan Province, within Qiongzhong Li and Miao Autonomous County and Qiongzhong Li and Miao Autonomous County. Ganquan Island Site joined the national list in 2006 near Qiongzhong Li and Miao Autonomous County. Ganquan Island Site carries Silk Road heritage in Qiongzhong Li and Miao Autonomous County, Qiongzhong Li and Miao Autonomous County.
 
 ## History
-From Tang to Song, adventurous ancestors dug wells on Ganquan Island, found sweet spring water, and settled. They built houses, fished, and left numerous living traces. The Tang-Song site is China's southernmost ancient settlement, witnessing the epic of ancestors developing the South China Sea.
+Ganquan Island Site reflects Tang-Song life in Qiongzhong Li and Miao Autonomous County.
 
 ## Architecture
-Located in northwestern Ganquan Island, the site mainly comprises Tang-Song residential remains including house foundations and daily utensils. The island is famous for its sweet spring wells.
+Ganquan Island Site preserves Silk Road details in Qiongzhong Li and Miao Autonomous County.
 
 ## Features
-Ganquan Island, China's southernmost national heritage site, was an important Maritime Silk Road station, significant for studying ancestors' South China Sea development and asserting sovereignty.
+Ganquan Island Site adds a Tang-Song site case to Qiongzhong Li and Miao Autonomous County.

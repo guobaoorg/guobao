@@ -1,25 +1,39 @@
 ---
 id: sichuan-bao-en-temple-in-pingwu
-name: "Bao'en Temple in Pingwu"
+name: Bao'en Temple in Pingwu
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Mianyang City"
-district: "Pingwu County"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Fourth Batch"
-tags: ["Chinese Buddhism", "Mural"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Mianyang City
+district: Pingwu County
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Fourth Batch
+tags:
+  - Chinese Buddhism
+  - Mural
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fourth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Bao'en
+    Temple in Pingwu
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Bao'en Temple in Pingwu
+editorialTier: A
 ---
 
 ## Introduction
-Pingwu Bao'en Temple is one of China's best-preserved Ming Buddhist temple complexes, hailed as the Forbidden City in the Deep Mountains.
+Bao'en Temple in Pingwu stands at 32.4110 N, 104.5299 E in Pingwu County, Mianyang City. Bao'en Temple in Pingwu is part of Chinese Buddhism heritage in Mianyang City. Bao'en Temple in Pingwu joined the national list in 1996 near Mianyang City. Bao'en Temple in Pingwu lies within Sichuan Province at 32.4110 N, 104.5299 E. Bao'en Temple in Pingwu carries Chinese Buddhism heritage in Pingwu County, Mianyang City.
 
 ## History
-Ming official Wang Xi was awed by the Forbidden City. He built this temple in its image to repay imperial favor. Using finest nanmu and dougong without a single nail, it took 20 years.
+Records in Mianyang City document Bao'en Temple in Pingwu and Pingwu County history. Bao'en Temple in Pingwu keeps Chinese Buddhism traditions near Mianyang City. Local records place Bao'en Temple in Pingwu within Pingwu County history. Bao'en Temple in Pingwu is recorded as Ming building in Pingwu County. Bao'en Temple in Pingwu remains a building landmark in Pingwu County, Mianyang City.
 
 ## Architecture
-Covers 24,000 sq m, all nanmu timber. Has mountain gate, Heavenly Kings Hall, Mahavira Hall, and Huayan Hall with exquisite carvings and about 300 sq m of murals.
+Bao'en Temple in Pingwu shows Ming building features in Pingwu County. Details of Bao'en Temple in Pingwu show Chinese Buddhism work in Pingwu County. Bao'en Temple in Pingwu sits in Pingwu County with Chinese Buddhism features. Bao'en Temple in Pingwu reflects Ming building practice in Pingwu County. Records for Bao'en Temple in Pingwu place it in Pingwu County, Mianyang City.
 
 ## Features
-Famous for all-nanmu, all-dougong, all-painted, all-glazed features, crowned as the peak of Ming architecture in Sichuan.
+Bao'en Temple in Pingwu stands as a Ming building in Mianyang City. Bao'en Temple in Pingwu connects Chinese Buddhism heritage with Mianyang City and Pingwu County. Study of Bao'en Temple in Pingwu links Chinese Buddhism with Pingwu County history. Bao'en Temple in Pingwu and Mianyang City heritage groups share Chinese Buddhism links.

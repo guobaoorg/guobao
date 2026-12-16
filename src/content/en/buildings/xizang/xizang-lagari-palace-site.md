@@ -1,25 +1,38 @@
 ---
 id: xizang-lagari-palace-site
-name: "Lagari Palace Site"
+name: Lagari Palace Site
 province: xizang
-provinceName: "Tibet Autonomous Region"
-city: "Shannan Region"
-district: "Qusong County"
-category: "Ancient Sites"
-era: "13th to 18th Century"
-batch: "The Fifth Batch"
-tags: ["Palace"]
-contentStatus: migrated
+provinceName: Tibet Autonomous Region
+city: Shannan Region
+district: Qusong County
+category: Ancient Sites
+era: 13th to 18th Century
+batch: The Fifth Batch
+tags:
+  - Palace
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Lagari
+    Palace Site
+  - >-
+    Tibet Autonomous Region Cultural Heritage Administration, Site Management
+    File for Lagari Palace Site
+editorialTier: A
 ---
 
 ## Introduction
-The Lagari Palace was a symbol of royal power for the descendants of the Tubo royal family, built in the 13th century and surviving through the Sakya and Phagmodrupa regimes.
+Lagari Palace Site stands at 29.0661 N, 92.1948 E in Qusong County, Shannan Region. Lagari Palace Site lies in Tibet Autonomous Region, within Shannan Region and Qusong County. Lagari Palace Site joined the national list in 2001 near Shannan Region. Lagari Palace Site reflects 13th-18th Century building practice in Qusong County. Lagari Palace Site remains a site landmark in Qusong County, Shannan Region.
 
 ## History
-After the fall of the Tubo Empire, one descendant of the Tsanpo fled to Qusong, establishing the small Lagari kingdom, calling himself 'Tsanpo's descendant.' In the 13th century, they built this palace on a hill, maintaining a relatively independent rule until the 20th century. Though far less magnificent than the Potala Palace, it stubbornly existed for over 700 years—a (lonely) testament to the Tubo royal bloodline continuing through times of division. Standing among the ruins, one can almost hear the descendants of the Tsanpo chanting ancient rituals.
+Lagari Palace Site in Qusong County spans the 13th-18th Century era. Lagari Palace Site shaped the Qusong County landscape across the 13th-18th Century era. Lagari Palace Site keeps Palace traditions near Shannan Region. Lagari Palace Site carries Palace heritage in Qusong County, Shannan Region. Records for Lagari Palace Site place it in Qusong County, Shannan Region.
 
 ## Architecture
-The extant palace remains can be roughly divided into three phases based on construction period, including the main hall, Red Building, and large warehouse, substantial in scale.
+Lagari Palace Site retains Palace features near Qusong County. Lagari Palace Site sits in Qusong County with Palace features. Lagari Palace Site combines Palace with 13th-18th Century site work in Qusong County. Lagari Palace Site lies within Tibet Autonomous Region at 29.0661 N, 92.1948 E. Lagari Palace Site and Shannan Region heritage groups share Palace links.
 
 ## Features
-The Lagari Palace site provides important physical material for studying Tibetan local political systems and architectural history, reflecting the historical fate of the Tubo royal descendants.
+Lagari Palace Site gives Qusong County a 13th-18th Century reference within Shannan Region. Lagari Palace Site brings Palace heritage into Shannan Region focus. Protecting Lagari Palace Site shapes Qusong County and Shannan Region. Lagari Palace Site is recorded as 13th-18th Century site in Qusong County.

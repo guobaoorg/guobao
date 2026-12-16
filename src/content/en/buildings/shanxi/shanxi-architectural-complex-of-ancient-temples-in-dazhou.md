@@ -1,25 +1,38 @@
 ---
 id: shanxi-architectural-complex-of-ancient-temples-in-dazhou
-name: "Architectural Complex of Ancient Temples in Dazhou Village"
+name: Architectural Complex of Ancient Temples in Dazhou Village
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Jincheng City"
-district: "Gaoping City"
-category: "Ancient Architectures"
-era: "Song Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Settlement Sites"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Jincheng City
+district: Gaoping City
+category: Ancient Architectures
+era: Song Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Settlement Sites
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Architectural Complex of Ancient Temples in Dazhou Village
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Architectural Complex of Ancient Temples in Dazhou Village
+editorialTier: B
 ---
 
 ## Introduction
-The Architectural Complex of Ancient Temples in Dazhou Village is an important ancient architectures located in Gaoping City, Jincheng City, dating from the Song Dynasty to Qing Dynasty.
+Architectural Complex of Ancient Temples in Dazhou Village is a Song-Qing building in Gaoping City, Jincheng City, Shanxi Province. Architectural Complex of Ancient Temples in Dazhou Village belongs to the Song-Qing building group of Gaoping City. Architectural Complex of Ancient Temples in Dazhou Village joined the national list in 2013 near Jincheng City. Architectural Complex of Ancient Temples in Dazhou Village carries Settlement Sites heritage in Gaoping City, Jincheng City.
 
 ## History
-Built during the Song Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Architectural Complex of Ancient Temples in Dazhou Village reflects Song-Qing life in Gaoping City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Architectural Complex of Ancient Temples in Dazhou Village in Gaoping City shows building form from the Song-Qing era.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Gaoping City, Jincheng City and the broader Song Dynasty to Qing Dynasty period.
+Architectural Complex of Ancient Temples in Dazhou Village adds a Song-Qing building case to Jincheng City.

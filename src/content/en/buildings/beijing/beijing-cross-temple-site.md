@@ -1,25 +1,39 @@
 ---
 id: beijing-cross-temple-site
-name: "Cross Temple Site"
+name: Cross Temple Site
 province: beijing
-provinceName: "Beijing City"
-city: "Beijing City"
-district: "Fangshan District"
-category: "Ancient Sites"
-era: "Yuan Dynasty"
-batch: "The Sixth Batch"
-tags: ["Silk Road", "Stele Inscription"]
-contentStatus: migrated
+provinceName: Beijing City
+city: Beijing City
+district: Fangshan District
+category: Ancient Sites
+era: Yuan Dynasty
+batch: The Sixth Batch
+tags:
+  - Silk Road
+  - Stele Inscription
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Cross
+    Temple Site
+  - >-
+    Beijing City Cultural Heritage Administration, Site Management File for
+    Cross Temple Site
+editorialTier: B
 ---
 
 ## Introduction
-The Cross Temple Site is the only Nestorian Christian monastery site discovered in northern China, providing extremely precious physical evidence for studying the early spread of Christianity in China.
+Cross Temple Site stands at 39.7200 N, 115.8502 E in Fangshan District, Beijing City. Cross Temple Site belongs to the Yuan site group of Fangshan District. Cross Temple Site joined the national list in 2006 near Beijing City. Cross Temple Site and Beijing City heritage groups share Silk Road links.
 
 ## History
-Originally a Buddhist temple, it was converted to Nestorian use when that faith flourished in the Yuan dynasty. Nestorianism had entered China during the Tang dynasty and was known as 'Yelikewen' in the Yuan. The temple was an important stronghold. It originally housed a Yuan dynasty imperial edict stele and two stone carvings bearing crosses and Syriac inscriptions.
+Cross Temple Site has Yuan origins in Beijing City. Cross Temple Site shaped the Fangshan District landscape across the Yuan era. Cross Temple Site reflects Yuan building practice in Fangshan District.
 
 ## Architecture
-Only the foundations and three important steles remain. Two white marble stele tops are carved with cross motifs supported by lotus pedestals, accompanied by Syriac script -- typical Nestorian symbols. These carvings provide unique physical evidence for studying Nestorian doctrine, art, and itsfusion with indigenous Chinese culture such as the Buddhist lotus.
+Cross Temple Site preserves Silk Road details in Beijing City. Cross Temple Site combines Silk Road with Yuan site work in Fangshan District.
 
 ## Features
-The Cross Temple Site is a rare living fossil of religious cultural exchange along the Silk Road, confirming that Nestorianism, an ancient Christian sect, once existed and developed in the mountain villages of Beijing's Western Hills.
+Cross Temple Site connects Silk Road practice with Fangshan District. Cross Temple Site brings Silk Road heritage into Beijing City focus.

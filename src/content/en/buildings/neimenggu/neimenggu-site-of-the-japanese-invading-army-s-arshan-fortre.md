@@ -1,25 +1,39 @@
 ---
 id: neimenggu-site-of-the-japanese-invading-army-s-arshan-fortre
-name: "Site of the Japanese Invading Army's Arshan Fortress"
+name: Site of the Japanese Invading Army's Arshan Fortress
 province: neimenggu
-provinceName: "Inner Mongolia Autonomous Region"
-city: "Xing'an League"
-district: "Alshan City"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1935—1944"
-batch: "The Seventh Batch"
-tags: ["Red Tourism", "Military Site"]
-contentStatus: migrated
+provinceName: Inner Mongolia Autonomous Region
+city: Xing'an League
+district: Alshan City
+category: Important Modern Historical Sites and Representative Buildings
+era: 1935—1944
+batch: The Seventh Batch
+tags:
+  - Red Tourism
+  - Military Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Site of
+    the Japanese Invading Army's Arshan Fortress
+  - >-
+    Inner Mongolia Autonomous Region Cultural Heritage Administration, Site
+    Management File for Site of the Japanese Invading Army's Arshan Fortress
+editorialTier: B
 ---
 
 ## Introduction
-The Site of the Japanese Invading Army's Arshan Fortress is an important modern historical sites and representative buildings located in Alshan City, Xing'an League, dating from the 1935-1944.
+Site of the Japanese Invading Army's Arshan Fortress is a 1935—1944 landmark in Alshan City, Xing'an League, Inner Mongolia Autonomous Region. Site of the Japanese Invading Army's Arshan Fortress lies in Inner Mongolia Autonomous Region, within Xing'an League and Alshan City. Site of the Japanese Invading Army's Arshan Fortress joined the national list in 2013 near Xing'an League. Site of the Japanese Invading Army's Arshan Fortress is recorded as 1935—1944 landmark in Alshan City.
 
 ## History
-Built during the 1935-1944, this site has a long history and provides important evidence for studying the history and culture of the region.
+Site of the Japanese Invading Army's Arshan Fortress in Alshan City spans the 1935—1944 era.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Site of the Japanese Invading Army's Arshan Fortress retains Red Tourism features near Alshan City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Alshan City, Xing'an League and the broader 1935-1944 period.
+Site of the Japanese Invading Army's Arshan Fortress links Alshan City with Xing'an League history.

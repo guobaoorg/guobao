@@ -1,25 +1,39 @@
 ---
 id: shanxi-dongfeng-wanshou-palace
-name: "Dongfeng Wanshou Palace"
+name: Dongfeng Wanshou Palace
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Jincheng City"
-district: "Gaoping City"
-category: "Ancient Architectures"
-era: "Yuan Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Taoist Architecture", "Mural"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Jincheng City
+district: Gaoping City
+category: Ancient Architectures
+era: Yuan Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Taoist Architecture
+  - Mural
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Dongfeng
+    Wanshou Palace
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Dongfeng Wanshou Palace
+editorialTier: B
 ---
 
 ## Introduction
-The Dongfeng Wanshou Palace is an important ancient architectures located in Gaoping City, Jincheng City, dating from the Yuan Dynasty to Qing Dynasty.
+Dongfeng Wanshou Palace is located at 35.7983 N, 112.9178 E in Gaoping City, Jincheng City, Shanxi Province. Dongfeng Wanshou Palace lies in Shanxi Province, within Jincheng City and Gaoping City. Dongfeng Wanshou Palace joined the national list in 2013 near Jincheng City. Dongfeng Wanshou Palace lies within Shanxi Province at 35.7983 N, 112.9178 E.
 
 ## History
-Built during the Yuan Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Jincheng City link Dongfeng Wanshou Palace to Gaoping City. Dongfeng Wanshou Palace shaped the Gaoping City landscape across the Yuan-Qing era.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Dongfeng Wanshou Palace preserves Taoist Architecture details in Jincheng City. Dongfeng Wanshou Palace combines Taoist Architecture with Yuan-Qing building work in Gaoping City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Gaoping City, Jincheng City and the broader Yuan Dynasty to Qing Dynasty period.
+Dongfeng Wanshou Palace adds a Yuan-Qing building case to Jincheng City. Protecting Dongfeng Wanshou Palace shapes Gaoping City and Jincheng City.

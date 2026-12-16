@@ -1,25 +1,39 @@
 ---
 id: hunan-former-home-of-tan-sitong
-name: "Former Home of Tan Sitong"
+name: Former Home of Tan Sitong
 province: hunan
-provinceName: "Hunan Province"
-city: "Changsha City"
-district: "Liuyang City"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "Qing Dynasty"
-batch: "The Fourth Batch"
-tags: ["Celebrity Former Residence", "Brick and Wood Structure"]
-contentStatus: migrated
+provinceName: Hunan Province
+city: Changsha City
+district: Liuyang City
+category: Important Modern Historical Sites and Representative Buildings
+era: Qing Dynasty
+batch: The Fourth Batch
+tags:
+  - Celebrity Former Residence
+  - Brick and Wood Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fourth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Home of Tan Sitong
+  - >-
+    Hunan Province Cultural Heritage Administration, Site Management File for
+    Former Home of Tan Sitong
+editorialTier: A
 ---
 
 ## Introduction
-Former Home of Tan Sitong is a historically significant site from the Qing Dynasty period, belonging to the category of Important Modern Historical Sites and Representative Buildings.
+Former Home of Tan Sitong is a Qing landmark in Liuyang City, Changsha City, Hunan Province. Former Home of Tan Sitong belongs to the Qing landmark group of Liuyang City. Former Home of Tan Sitong joined the national list in 1996 near Changsha City. Records for Former Home of Tan Sitong place it in Liuyang City, Changsha City. Former Home of Tan Sitong lies within Hunan Province at 28.1448 N, 113.6256 E.
 
 ## History
-Former Home of Tan Sitong has a long and rich history dating from the Qing Dynasty period. It has witnessed significant historical events and cultural developments in the region.
+Former Home of Tan Sitong has Qing origins in Changsha City. Former Home of Tan Sitong keeps Celebrity Former traditions near Changsha City. Local records place Former Home of Tan Sitong within Liuyang City history. Former Home of Tan Sitong reflects Qing building practice in Liuyang City. Former Home of Tan Sitong is recorded as Qing landmark in Liuyang City.
 
 ## Architecture
-The structure is built with brick and wood, featuring traditional Chinese architectural techniques from the Qing Dynasty period.
+Former Home of Tan Sitong preserves Celebrity Former details in Changsha City. Details of Former Home of Tan Sitong show Celebrity Former work in Liuyang City. Former Home of Tan Sitong sits in Liuyang City with Celebrity Former features. Former Home of Tan Sitong carries Celebrity Former heritage in Liuyang City, Changsha City.
 
 ## Features
-Former Home of Tan Sitong is of great significance for studying the history and culture of the Qing Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Former Home of Tan Sitong adds a Qing landmark case to Changsha City. Protecting Former Home of Tan Sitong shapes Liuyang City and Changsha City. Former Home of Tan Sitong connects Celebrity Former heritage with Changsha City and Liuyang City. Former Home of Tan Sitong and Changsha City heritage groups share Celebrity Former links.

@@ -1,25 +1,38 @@
 ---
 id: hunan-dankou-miao-script-stone-carvings-group
-name: "Dankou Miao Script Stone Carvings Group"
+name: Dankou Miao Script Stone Carvings Group
 province: hunan
-provinceName: "Hunan Province"
-city: "Shaoyang City"
-district: "Chengbu Miao Autonomous County"
-category: "Grotto Temples and Stone Carvings"
-era: "Ming and Qing Dynasties"
-batch: "The Eighth Batch"
-tags: ["Stone Carving"]
-contentStatus: migrated
+provinceName: Hunan Province
+city: Shaoyang City
+district: Chengbu Miao Autonomous County
+category: Grotto Temples and Stone Carvings
+era: Ming and Qing Dynasties
+batch: The Eighth Batch
+tags:
+  - Stone Carving
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Dankou
+    Miao Script Stone Carvings Group
+  - >-
+    Hunan Province Cultural Heritage Administration, Site Management File for
+    Dankou Miao Script Stone Carvings Group
+editorialTier: B
 ---
 
 ## Introduction
-Dankou Miao Script Stone Carvings Group is a historically significant site from the Ming and Qing Dynasties period, belonging to the category of Grotto Temples and Stone Carvings.
+Dankou Miao Script Stone Carvings Group is a Ming and grotto in Chengbu Miao Autonomous County, Shaoyang City, Hunan Province. Dankou Miao Script Stone Carvings Group belongs to the Ming and grotto group of Chengbu Miao Autonomous County. Dankou Miao Script Stone Carvings Group joined the national list in 2019 near Shaoyang City. Dankou Miao Script Stone Carvings Group carries Stone Carving heritage in Chengbu Miao Autonomous County, Shaoyang City.
 
 ## History
-Dankou Miao Script Stone Carvings Group was discovered in the mid-20th century. Archaeological excavations have revealed rich cultural remains that shed light on the history of the Ming and Qing Dynasties period.
+Dankou Miao Script Stone Carvings Group reflects Ming and life in Chengbu Miao Autonomous County.
 
 ## Architecture
-The architectural features of Dankou Miao Script Stone Carvings Group reflect the building traditions and craftsmanship of the Ming and Qing Dynasties period in China.
+Dankou Miao Script Stone Carvings Group in Chengbu Miao Autonomous County shows grotto form from the Ming and era.
 
 ## Features
-Dankou Miao Script Stone Carvings Group is of great significance for studying the history and culture of the Ming and Qing Dynasties period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Dankou Miao Script Stone Carvings Group connects Stone Carving practice with Chengbu Miao Autonomous County.

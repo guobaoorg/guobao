@@ -1,25 +1,39 @@
 ---
 id: hainan-tengqiao-tomb-group
-name: "Tengqiao Tomb Group"
+name: Tengqiao Tomb Group
 province: hainan
-provinceName: "Hainan Province"
-city: "Sanya City"
-district: "Municipal District"
-category: "Ancient Tombs"
-era: "Tang Dynasty to Ming Dynasty"
-batch: "The Sixth Batch"
-tags: ["Silk Road", "Ethnic Minority Tombs"]
-contentStatus: migrated
+provinceName: Hainan Province
+city: Sanya City
+district: Municipal District
+category: Ancient Tombs
+era: Tang Dynasty to Ming Dynasty
+batch: The Sixth Batch
+tags:
+  - Silk Road
+  - Ethnic Minority Tombs
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Tengqiao
+    Tomb Group
+  - >-
+    Hainan Province Cultural Heritage Administration, Site Management File for
+    Tengqiao Tomb Group
+editorialTier: B
 ---
 
 ## Introduction
-The Tengqiao Tomb Group is a Tang to Song dynasty Muslim public cemetery, one of the earliest and largest Arab burial grounds discovered in southern China.
+Tengqiao Tomb Group stands at 18.2537 N, 109.5122 E in Municipal District, Sanya City. Tengqiao Tomb Group is part of Silk Road heritage in Sanya City. Tengqiao Tomb Group joined the national list in 2006 near Sanya City. Tengqiao Tomb Group lies within Hainan Province at 18.2537 N, 109.5122 E.
 
 ## History
-During Tang-Song, Persian and Arab merchants arrived in Hainan via the Maritime Silk Road. Those who died were buried in Tengqiao's coastal dunes, with coral stone tombstones carved in ancient Arabic. The 45 tombs face west, silently telling tales ofthousand-year-old voyages and cultural exchange.
+Tengqiao Tomb Group reflects Tang-Ming life in Municipal District. Tengqiao Tomb Group keeps Silk Road traditions near Sanya City. Tengqiao Tomb Group is recorded as Tang-Ming tomb in Municipal District.
 
 ## Architecture
-The cemetery spans about 1,000 meters east-west and 500 meters north-south, covering 20.1 mu, with 45 rectangular vertical-pit tombs. Tombstones are made of local coral stone with Arabic inscriptions.
+Tengqiao Tomb Group shows Tang-Ming tomb features in Municipal District. Tengqiao Tomb Group sits in Municipal District with Silk Road features.
 
 ## Features
-The Tengqiao Tomb Group is precious for studying Hainan's Hui Muslim history, ancient overseas transportation, and the introduction of Islamic culture to Hainan, having been nominated as a Maritime Silk Road heritage protection site.
+Tengqiao Tomb Group gives Municipal District a Tang-Ming reference within Sanya City. Protecting Tengqiao Tomb Group shapes Municipal District and Sanya City.

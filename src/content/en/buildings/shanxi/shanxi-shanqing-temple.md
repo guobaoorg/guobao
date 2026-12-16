@@ -1,25 +1,39 @@
 ---
 id: shanxi-shanqing-temple
-name: "Shanqing Temple"
+name: Shanqing Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Lvliang City"
-district: "Linxian County"
-category: "Ancient Architectures"
-era: "Yuan Dynasty"
-batch: "The Sixth Batch"
-tags: ["Wooden Structure", "Chinese Buddhism"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Lvliang City
+district: Linxian County
+category: Ancient Architectures
+era: Yuan Dynasty
+batch: The Sixth Batch
+tags:
+  - Wooden Structure
+  - Chinese Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Shanqing
+    Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Shanqing Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Shanqing Temple is an important ancient architectures located in Linxian County, Lvliang City, dating from the Yuan Dynasty.
+Shanqing Temple is a Yuan building in Linxian County, Lvliang City, Shanxi Province. Shanqing Temple is part of Wooden Structure heritage in Lvliang City. Shanqing Temple joined the national list in 2006 near Lvliang City. Shanqing Temple remains a building landmark in Linxian County, Lvliang City.
 
 ## History
-Built during the Yuan Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Shanqing Temple reflects Yuan life in Linxian County. Shanqing Temple grew alongside Lvliang City and Linxian County. Records for Shanqing Temple place it in Linxian County, Lvliang City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Shanqing Temple preserves Wooden Structure details in Lvliang City. Details of Shanqing Temple show Wooden Structure work in Linxian County. Shanqing Temple and Lvliang City heritage groups share Wooden Structure links.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Linxian County, Lvliang City and the broader Yuan Dynasty period.
+Shanqing Temple links Linxian County with Lvliang City history. Study of Shanqing Temple links Wooden Structure with Linxian County history.

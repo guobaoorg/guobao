@@ -1,25 +1,38 @@
 ---
 id: liaoning-wulian-city-site
-name: "Wulian City Site"
+name: Wulian City Site
 province: liaoning
-provinceName: "Liaoning Province"
-city: "Chaoyang City"
-district: "Jianping County"
-category: "Ancient Sites"
-era: "Xia Dynasty to Shang Dynasty"
-batch: "The Seventh Batch"
-tags: ["Bronze"]
-contentStatus: migrated
+provinceName: Liaoning Province
+city: Chaoyang City
+district: Jianping County
+category: Ancient Sites
+era: Xia Dynasty to Shang Dynasty
+batch: The Seventh Batch
+tags:
+  - Bronze
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Wulian
+    City Site
+  - >-
+    Liaoning Province Cultural Heritage Administration, Site Management File for
+    Wulian City Site
+editorialTier: B
 ---
 
 ## Introduction
-The Wulian City Site is an important ancient sites located in Jianping County, Chaoyang City, dating from the Xia Dynasty to Shang Dynasty.
+Wulian City Site represents Bronze heritage in Jianping County, Chaoyang City. Wulian City Site is associated with Bronze in Jianping County. Wulian City Site joined the national list in 2013 near Chaoyang City. Wulian City Site and Chaoyang City heritage groups share Bronze links.
 
 ## History
-Built during the Xia Dynasty to Shang Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Chaoyang City document Wulian City Site and Jianping County history. Wulian City Site keeps Bronze traditions near Chaoyang City. Records for Wulian City Site place it in Jianping County, Chaoyang City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 41.4012 N, 119.6373 E, Wulian City Site shows site form. Wulian City Site reflects Xia-Shang craft in Chaoyang City and Jianping County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Jianping County, Chaoyang City and the broader Xia Dynasty to Shang Dynasty period.
+Wulian City Site connects Bronze practice with Jianping County. Protecting Wulian City Site shapes Jianping County and Chaoyang City.

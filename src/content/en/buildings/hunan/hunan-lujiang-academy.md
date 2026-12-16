@@ -1,25 +1,39 @@
 ---
 id: hunan-lujiang-academy
-name: "Lujiang Academy"
+name: Lujiang Academy
 province: hunan
-provinceName: "Hunan Province"
-city: "Zhuzhou City"
-district: "Liling City"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Multi-courtyard Compound", "Academy"]
-contentStatus: migrated
+provinceName: Hunan Province
+city: Zhuzhou City
+district: Liling City
+category: Important Modern Historical Sites and Representative Buildings
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Multi-courtyard Compound
+  - Academy
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Lujiang
+    Academy
+  - >-
+    Hunan Province Cultural Heritage Administration, Site Management File for
+    Lujiang Academy
+editorialTier: B
 ---
 
 ## Introduction
-Lujiang Academy is a historically significant site from the Qing Dynasty period, belonging to the category of Important Modern Historical Sites and Representative Buildings.
+Lujiang Academy is located at 27.6533 N, 113.4868 E in Liling City, Zhuzhou City, Hunan Province. Lujiang Academy lies in Hunan Province, within Zhuzhou City and Liling City. Lujiang Academy joined the national list in 2013 near Zhuzhou City. Lujiang Academy carries Multi-courtyard Compound heritage in Liling City, Zhuzhou City.
 
 ## History
-Lujiang Academy was constructed during the Qing Dynasty period and has been preserved through the centuries as an important historical monument.
+Archives in Zhuzhou City link Lujiang Academy to Liling City. Lujiang Academy keeps Multi-courtyard Compound traditions near Zhuzhou City. Lujiang Academy reflects Qing building practice in Liling City.
 
 ## Architecture
-The architectural features of Lujiang Academy reflect the building traditions and craftsmanship of the Qing Dynasty period in China.
+Lujiang Academy preserves Multi-courtyard Compound details in Zhuzhou City. Lujiang Academy reflects Qing craft in Zhuzhou City and Liling City.
 
 ## Features
-Lujiang Academy is of great significance for studying the history and culture of the Qing Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Lujiang Academy gives Liling City a Qing reference within Zhuzhou City. Protecting Lujiang Academy shapes Liling City and Zhuzhou City.

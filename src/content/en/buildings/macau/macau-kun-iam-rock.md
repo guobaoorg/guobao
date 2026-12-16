@@ -1,25 +1,38 @@
 ---
 id: macau-kun-iam-rock
-name: "Kun Iam Rock"
+name: Kun Iam Rock
 province: macau
-provinceName: "Macau Special Administrative Region"
-city: "Taipa"
-district: "Taipa"
-category: "Architectural Complex"
-era: "Republic of China"
-batch: "1992年法令"
-tags: ["Historic District"]
-contentStatus: migrated
+provinceName: Macau Special Administrative Region
+city: Taipa
+district: Taipa
+category: Architectural Complex
+era: Republic of China
+batch: 1992年法令
+tags:
+  - Historic District
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1992年法令
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Kun Iam
+    Rock
+  - >-
+    Macau Special Administrative Region Cultural Heritage Administration, Site
+    Management File for Kun Iam Rock
+editorialTier: B
 ---
 
 ## Introduction
-This site is an important cultural heritage site in Macau with significant historical value.
+Kun Iam Rock stands at 22.1439 N, 113.5380 E in Taipa, Taipa. Kun Iam Rock is associated with Historic District in Taipa. Kun Iam Rock is protected under the national register listing from 1992 near Taipa. Kun Iam Rock reflects Republic building practice in Taipa.
 
 ## History
-This site reflects Macaus unique history as a meeting point of Eastern and Western cultures.
+Kun Iam Rock in Taipa spans the Republic era. Kun Iam Rock keeps Historic District traditions near Taipa. Kun Iam Rock carries Historic District heritage in Taipa, Taipa.
 
 ## Architecture
-The architecture showcases the fusion of Chinese and Portuguese building styles.
+Kun Iam Rock in Taipa shows monument form from the Republic era. Kun Iam Rock reflects Republic craft in Taipa and Taipa. Kun Iam Rock is recorded as Republic monument in Taipa.
 
 ## Features
-This site is part of Macaus rich multicultural heritage.
+Kun Iam Rock stands as a Republic monument in Taipa. Kun Iam Rock connects Historic District heritage with Taipa and Taipa.

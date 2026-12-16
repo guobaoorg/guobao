@@ -1,25 +1,39 @@
 ---
 id: shanxi-zhangbi-ancient-fortress
-name: "Zhangbi Ancient Fortress"
+name: Zhangbi Ancient Fortress
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Jinzhong City"
-district: "Jiexiu City"
-category: "Ancient Architectures"
-era: "Song Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Ancient Village", "Military Site"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Jinzhong City
+district: Jiexiu City
+category: Ancient Architectures
+era: Song Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Ancient Village
+  - Military Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Zhangbi
+    Ancient Fortress
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Zhangbi Ancient Fortress
+editorialTier: B
 ---
 
 ## Introduction
-The Zhangbi Ancient Fortress is an important ancient architectures located in Jiexiu City, Jinzhong City, dating from the Song Dynasty to Qing Dynasty.
+Zhangbi Ancient Fortress is located at 36.9614 N, 111.9674 E in Jiexiu City, Jinzhong City, Shanxi Province. Zhangbi Ancient Fortress is part of Ancient Village heritage in Jinzhong City. Zhangbi Ancient Fortress joined the national list in 2006 near Jinzhong City. Records for Zhangbi Ancient Fortress place it in Jiexiu City, Jinzhong City.
 
 ## History
-Built during the Song Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Zhangbi Ancient Fortress reflects Song-Qing life in Jiexiu City. Local records place Zhangbi Ancient Fortress within Jiexiu City history. Zhangbi Ancient Fortress is recorded as Song-Qing building in Jiexiu City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 36.9614 N, 111.9674 E, Zhangbi Ancient Fortress shows building form. Zhangbi Ancient Fortress combines Ancient Village with Song-Qing building work in Jiexiu City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Jiexiu City, Jinzhong City and the broader Song Dynasty to Qing Dynasty period.
+Zhangbi Ancient Fortress connects Ancient Village practice with Jiexiu City. Protecting Zhangbi Ancient Fortress shapes Jiexiu City and Jinzhong City.

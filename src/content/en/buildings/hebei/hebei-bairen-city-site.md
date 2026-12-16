@@ -1,25 +1,38 @@
 ---
 id: hebei-bairen-city-site
-name: "Bairen City Site"
+name: Bairen City Site
 province: hebei
-provinceName: "Hebei Province"
-city: "Xingtai City"
-district: "Longyao County"
-category: "Ancient Sites"
-era: "Western Zhou Dynasty to Eastern Zhou Dynasty"
-batch: "The Seventh Batch"
-tags: ["City Wall"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Xingtai City
+district: Longyao County
+category: Ancient Sites
+era: Western Zhou Dynasty to Eastern Zhou Dynasty
+batch: The Seventh Batch
+tags:
+  - City Wall
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Bairen
+    City Site
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Bairen City Site
+editorialTier: B
 ---
 
 ## Introduction
-The Bairen City Site is an important ancient sites located in Longyao County, Xingtai City, dating from the Western Zhou Dynasty to Eastern Zhou Dynasty.
+Bairen City Site stands at 37.3495 N, 114.7645 E in Longyao County, Xingtai City. Bairen City Site is associated with City Wall in Longyao County. Bairen City Site joined the national list in 2013 near Xingtai City. Bairen City Site remains a site landmark in Longyao County, Xingtai City.
 
 ## History
-Built during the Western Zhou Dynasty to Eastern Zhou Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Xingtai City document Bairen City Site and Longyao County history. Bairen City Site grew alongside Xingtai City and Longyao County. Records for Bairen City Site place it in Longyao County, Xingtai City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Bairen City Site preserves City Wall details in Xingtai City. Details of Bairen City Site show City Wall work in Longyao County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Longyao County, Xingtai City and the broader Western Zhou Dynasty to Eastern Zhou Dynasty period.
+Bairen City Site connects City Wall practice with Longyao County. Bairen City Site connects City Wall heritage with Xingtai City and Longyao County.

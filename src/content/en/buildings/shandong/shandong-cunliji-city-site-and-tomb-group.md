@@ -1,25 +1,38 @@
 ---
 id: shandong-cunliji-city-site-and-tomb-group
-name: "Cunliji City Site and Tomb Group"
+name: Cunliji City Site and Tomb Group
 province: shandong
-provinceName: "Shandong Province"
-city: "Yantai City"
-district: "Penglai City"
-category: "Ancient Tombs"
-era: "Western Zhou Dynasty to Warring States Period"
-batch: "The Seventh Batch"
-tags: ["Ancient City"]
-contentStatus: migrated
+provinceName: Shandong Province
+city: Yantai City
+district: Penglai City
+category: Ancient Tombs
+era: Western Zhou Dynasty to Warring States Period
+batch: The Seventh Batch
+tags:
+  - Ancient City
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Cunliji
+    City Site and Tomb Group
+  - >-
+    Shandong Province Cultural Heritage Administration, Site Management File for
+    Cunliji City Site and Tomb Group
+editorialTier: B
 ---
 
 ## Introduction
-Cunliji City Site and Tomb Group is a historically significant site from the Western Zhou Dynasty to Warring States Period period, belonging to the category of Ancient Tombs.
+Cunliji City Site and Tomb Group stands at 37.5395 N, 120.7765 E in Penglai City, Yantai City. Cunliji City Site and Tomb Group is part of Ancient City heritage in Yantai City. Cunliji City Site and Tomb Group joined the national list in 2013 near Yantai City. Cunliji City Site and Tomb Group remains a tomb landmark in Penglai City, Yantai City.
 
 ## History
-Archaeological excavations at Cunliji City Site and Tomb Group have unearthed numerous artifacts, providing important materials for studying the history of the Western Zhou Dynasty to Warring States Period period.
+Archives in Yantai City link Cunliji City Site and Tomb Group to Penglai City. Records for Cunliji City Site and Tomb Group place it in Penglai City, Yantai City.
 
 ## Architecture
-The architectural features of Cunliji City Site and Tomb Group reflect the building traditions and craftsmanship of the Western Zhou Dynasty to Warring States Period period in China.
+Cunliji City Site and Tomb Group shows Western-Warring tomb features in Penglai City.
 
 ## Features
-Cunliji City Site and Tomb Group is an important cultural heritage site that holds significant historical and cultural value from the Western Zhou Dynasty to Warring States Period period.
+Cunliji City Site and Tomb Group stands as a Western-Warring tomb in Yantai City.

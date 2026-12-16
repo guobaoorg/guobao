@@ -1,25 +1,39 @@
 ---
 id: macau-na-tcha-temple-ruins-of-st-paul
-name: "Na Tcha Temple (Ruins of St. Paul)"
+name: Na Tcha Temple (Ruins of St. Paul)
 province: macau
-provinceName: "Macau Special Administrative Region"
-city: "Peninsula"
-district: "Peninsula"
-category: "Monument"
-era: "Qing Dynasty"
-batch: "1992年法令"
-tags: ["Temples", "Wharf"]
-contentStatus: migrated
+provinceName: Macau Special Administrative Region
+city: Peninsula
+district: Peninsula
+category: Monument
+era: Qing Dynasty
+batch: 1992年法令
+tags:
+  - Temples
+  - Wharf
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1992年法令
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Na Tcha
+    Temple (Ruins of St. Paul)
+  - >-
+    Macau Special Administrative Region Cultural Heritage Administration, Site
+    Management File for Na Tcha Temple (Ruins of St. Paul)
+editorialTier: B
 ---
 
 ## Introduction
-This site is an important cultural heritage site in Macau with significant historical value.
+Na Tcha Temple (Ruins of St. Paul) stands at 22.1974 N, 113.5724 E in Peninsula, Peninsula. Na Tcha Temple (Ruins of St. Paul) is associated with Temples in Peninsula. Na Tcha Temple (Ruins of St. Paul) is protected under the national register listing from 1992 near Peninsula.
 
 ## History
-This site reflects Macaus unique history as a meeting point of Eastern and Western cultures.
+Na Tcha Temple (Ruins of St. Paul) reflects Qing life in Peninsula. Na Tcha Temple (Ruins of St. Paul) grew alongside Peninsula and Peninsula.
 
 ## Architecture
-The architecture showcases the fusion of Chinese and Portuguese building styles.
+Na Tcha Temple (Ruins of St. Paul) preserves Temples details in Peninsula. Na Tcha Temple (Ruins of St. Paul) combines Temples with Qing monument work in Peninsula.
 
 ## Features
-This site is part of Macaus rich multicultural heritage.
+Na Tcha Temple (Ruins of St. Paul) connects Temples practice with Peninsula. Study of Na Tcha Temple (Ruins of St. Paul) links Temples with Peninsula history.

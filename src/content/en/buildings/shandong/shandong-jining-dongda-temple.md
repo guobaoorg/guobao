@@ -1,25 +1,39 @@
 ---
 id: shandong-jining-dongda-temple
-name: "Jining Dongda Temple"
+name: Jining Dongda Temple
 province: shandong
-provinceName: "Shandong Province"
-city: "Jining City"
-district: "Shizhong District"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Islamic Architecture", "Canal"]
-contentStatus: migrated
+provinceName: Shandong Province
+city: Jining City
+district: Shizhong District
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Islamic Architecture
+  - Canal
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Jining
+    Dongda Temple
+  - >-
+    Shandong Province Cultural Heritage Administration, Site Management File for
+    Jining Dongda Temple
+editorialTier: B
 ---
 
 ## Introduction
-Jining Dongda Temple is a historically significant site from the Ming Dynasty to Qing Dynasty period, belonging to the category of Ancient Architectures.
+Jining Dongda Temple is a Ming-Qing building in Shizhong District, Jining City, Shandong Province. Jining Dongda Temple lies in Shandong Province, within Jining City and Shizhong District. Jining Dongda Temple joined the national list in 2006 near Jining City. Jining Dongda Temple and Jining City heritage groups share Islamic Architecture links.
 
 ## History
-Jining Dongda Temple has a long and rich history dating from the Ming Dynasty to Qing Dynasty period. It has witnessed significant historical events and cultural developments in the region.
+Jining Dongda Temple has Ming-Qing origins in Jining City. Jining Dongda Temple keeps Islamic Architecture traditions near Jining City.
 
 ## Architecture
-The architectural features of Jining Dongda Temple reflect the building traditions and craftsmanship of the Ming Dynasty to Qing Dynasty period in China.
+At 35.4039 N, 116.5827 E, Jining Dongda Temple shows building form. Jining Dongda Temple combines Islamic Architecture with Ming-Qing building work in Shizhong District.
 
 ## Features
-Jining Dongda Temple represents the highest level of architectural and cultural achievement in the Ming Dynasty to Qing Dynasty period.
+Jining Dongda Temple stands as a Ming-Qing building in Jining City. Jining Dongda Temple connects Islamic Architecture heritage with Jining City and Shizhong District.

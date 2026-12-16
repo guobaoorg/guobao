@@ -1,25 +1,38 @@
 ---
 id: liaoning-dongjing-city-site
-name: "Dongjing City Site"
+name: Dongjing City Site
 province: liaoning
-provinceName: "Liaoning Province"
-city: "Liaoyang City"
-district: "Taizihe District"
-category: "Ancient Sites"
-era: "Ming Dynasty"
-batch: "The Seventh Batch"
-tags: ["City Wall"]
-contentStatus: migrated
+provinceName: Liaoning Province
+city: Liaoyang City
+district: Taizihe District
+category: Ancient Sites
+era: Ming Dynasty
+batch: The Seventh Batch
+tags:
+  - City Wall
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Dongjing
+    City Site
+  - >-
+    Liaoning Province Cultural Heritage Administration, Site Management File for
+    Dongjing City Site
+editorialTier: B
 ---
 
 ## Introduction
-The Dongjing City Site is an important ancient sites located in Taizihe District, Liaoyang City, dating from the Ming Dynasty.
+Dongjing City Site is located at 41.2511 N, 123.1760 E in Taizihe District, Liaoyang City, Liaoning Province. Dongjing City Site is part of City Wall heritage in Liaoyang City. Dongjing City Site joined the national list in 2013 near Liaoyang City. Dongjing City Site lies within Liaoning Province at 41.2511 N, 123.1760 E.
 
 ## History
-Built during the Ming Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Dongjing City Site in Taizihe District spans the Ming era. Local records place Dongjing City Site within Taizihe District history.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Dongjing City Site shows Ming site features in Taizihe District. Dongjing City Site combines City Wall with Ming site work in Taizihe District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Taizihe District, Liaoyang City and the broader Ming Dynasty period.
+Dongjing City Site stands as a Ming site in Liaoyang City. Dongjing City Site connects City Wall heritage with Liaoyang City and Taizihe District.

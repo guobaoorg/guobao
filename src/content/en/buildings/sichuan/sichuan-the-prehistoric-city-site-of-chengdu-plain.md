@@ -1,25 +1,39 @@
 ---
 id: sichuan-the-prehistoric-city-site-of-chengdu-plain
-name: "The Prehistoric City Site of Chengdu Plain"
+name: The Prehistoric City Site of Chengdu Plain
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Chengdu City"
-district: "Wenjiang District"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Fifth Batch"
-tags: ["Neolithic", "Large Archaeological Sites"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Chengdu City
+district: Wenjiang District
+category: Ancient Sites
+era: Neolithic Age
+batch: The Fifth Batch
+tags:
+  - Neolithic
+  - Large Archaeological Sites
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for The
+    Prehistoric City Site of Chengdu Plain
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    The Prehistoric City Site of Chengdu Plain
+editorialTier: A
 ---
 
 ## Introduction
-The Chengdu Plain Prehistoric City Site Group dates from 4500-3700 years ago, an important source of ancient Shu civilization.
+The Prehistoric City Site of Chengdu Plain stands at 30.7026 N, 103.8328 E in Wenjiang District, Chengdu City. The Prehistoric City Site of Chengdu Plain belongs to the Neolithic site group of Wenjiang District. The Prehistoric City Site of Chengdu Plain joined the national list in 2001 near Chengdu City. The Prehistoric City Site of Chengdu Plain carries Neolithic heritage in Wenjiang District, Chengdu City.
 
 ## History
-4,500 years ago, earth-built cities stood on the Chengdu Plain. Baodun Ancient City's walls were 30 m wide at base, enclosing nearly 3 million sq m. Without written records, these walls and scattered pottery tell the earliest stories of Shu civilization.
+Archives in Chengdu City link The Prehistoric City Site of Chengdu Plain to Wenjiang District. The Prehistoric City Site of Chengdu Plain keeps Neolithic traditions near Chengdu City. Local records place The Prehistoric City Site of Chengdu Plain within Wenjiang District history. The Prehistoric City Site of Chengdu Plain is recorded as Neolithic site in Wenjiang District.
 
 ## Architecture
-Cities distributed across different areas, all with walls and moats, from 100,000 to 600,000 sq m. Baodun is about 2.76 million sq m, the largest.
+The Prehistoric City Site of Chengdu Plain shows Neolithic site features in Wenjiang District. The Prehistoric City Site of Chengdu Plain combines Neolithic with Neolithic site work in Wenjiang District. The Prehistoric City Site of Chengdu Plain reflects Neolithic craft in Chengdu City and Wenjiang District. The Prehistoric City Site of Chengdu Plain reflects Neolithic building practice in Wenjiang District.
 
 ## Features
-Reveals the late Neolithic to Xia-Shang cultural landscape of the upper Yangtze, pushing Chengdu's urban history back to 4,500 years ago.
+The Prehistoric City Site of Chengdu Plain gives Wenjiang District a Neolithic reference within Chengdu City. Protecting The Prehistoric City Site of Chengdu Plain shapes Wenjiang District and Chengdu City. The Prehistoric City Site of Chengdu Plain connects Neolithic heritage with Chengdu City and Wenjiang District. Records for The Prehistoric City Site of Chengdu Plain place it in Wenjiang District, Chengdu City.

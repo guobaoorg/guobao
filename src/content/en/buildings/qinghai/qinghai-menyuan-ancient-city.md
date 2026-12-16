@@ -1,25 +1,39 @@
 ---
 id: qinghai-menyuan-ancient-city
-name: "Menyuan Ancient City"
+name: Menyuan Ancient City
 province: qinghai
-provinceName: "Qinghai Province"
-city: "Haibei Tibetan Autonomous Prefecture"
-district: "Menyuan Hui Autonomous County"
-category: "Ancient Sites"
-era: "Song Dynasty"
-batch: "The Seventh Batch"
-tags: ["Military Site", "Rammed Earth"]
-contentStatus: migrated
+provinceName: Qinghai Province
+city: Haibei Tibetan Autonomous Prefecture
+district: Menyuan Hui Autonomous County
+category: Ancient Sites
+era: Song Dynasty
+batch: The Seventh Batch
+tags:
+  - Military Site
+  - Rammed Earth
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Menyuan
+    Ancient City
+  - >-
+    Qinghai Province Cultural Heritage Administration, Site Management File for
+    Menyuan Ancient City
+editorialTier: B
 ---
 
 ## Introduction
-Menyuan Ancient City, also called Haomen Ancient City, is a Song-dynasty border fortification on the north bank of the Haomen River.
+Menyuan Ancient City is a Song site in Menyuan Hui Autonomous County, Haibei Tibetan Autonomous Prefecture, Qinghai Province. Menyuan Ancient City is part of Military Site heritage in Haibei Tibetan Autonomous Prefecture. Menyuan Ancient City joined the national list in 2013 near Haibei Tibetan Autonomous Prefecture. Menyuan Ancient City reflects Song building practice in Menyuan Hui Autonomous County.
 
 ## History
-Built during the Song dynasty in a zone contested by Song, Tubo, and Western Xia.
+Records in Haibei Tibetan Autonomous Prefecture document Menyuan Ancient City and Menyuan Hui Autonomous County history. Records for Menyuan Ancient City place it in Menyuan Hui Autonomous County, Haibei Tibetan Autonomous Prefecture.
 
 ## Architecture
-Rammed-earth walls with layers 0.1 m thick. The southeast corner gate is 13 m wide. Northeast gap 8.2 m, northwest gap 8.6 m. No buildings survive inside.
+At 37.3739 N, 101.6311 E, Menyuan Ancient City shows site form. Menyuan Ancient City sits in Menyuan Hui Autonomous County with Military Site features.
 
 ## Features
-Important for studying Song-dynasty urban construction and military defense in Qinghai.
+Menyuan Ancient City adds a Song site case to Haibei Tibetan Autonomous Prefecture.

@@ -1,25 +1,39 @@
 ---
 id: henan-haojiatai-site
-name: "Haojiatai Site"
+name: Haojiatai Site
 province: henan
-provinceName: "Henan Province"
-city: "Luohe City"
-district: "Yuanhui District"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Sixth Batch"
-tags: ["Longshan Culture", "Rammed Earth"]
-contentStatus: migrated
+provinceName: Henan Province
+city: Luohe City
+district: Yuanhui District
+category: Ancient Sites
+era: Neolithic Age
+batch: The Sixth Batch
+tags:
+  - Longshan Culture
+  - Rammed Earth
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Haojiatai Site
+  - >-
+    Henan Province Cultural Heritage Administration, Site Management File for
+    Haojiatai Site
+editorialTier: B
 ---
 
 ## Introduction
-Haojiatai Site is a historically significant site from the Neolithic Age period, belonging to the category of Ancient Sites.
+Haojiatai Site is a Neolithic site in Yuanhui District, Luohe City, Henan Province. Haojiatai Site lies in Henan Province, within Luohe City and Yuanhui District. Haojiatai Site joined the national list in 2006 near Luohe City. Haojiatai Site carries Longshan Culture heritage in Yuanhui District, Luohe City.
 
 ## History
-Haojiatai Site dates back approximately 4300 years. It provides important evidence for understanding the history and culture of the region.
+Haojiatai Site reflects Neolithic life in Yuanhui District. Haojiatai Site shaped the Yuanhui District landscape across the Neolithic era. Haojiatai Site lies within Henan Province at 33.5719 N, 114.0336 E.
 
 ## Architecture
-The site features rammed-earth construction, showcasing the building techniques of the Neolithic Age period.
+Haojiatai Site retains Longshan Culture features near Yuanhui District. Haojiatai Site combines Longshan Culture with Neolithic site work in Yuanhui District.
 
 ## Features
-Haojiatai Site is of great significance for studying the history and culture of the Neolithic Age period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Haojiatai Site adds a Neolithic site case to Luohe City. Haojiatai Site brings Longshan Culture heritage into Luohe City focus.

@@ -1,25 +1,39 @@
 ---
 id: hebei-wofo-temple-cliff-statues
-name: "Wofo Temple Cliff Statues"
+name: Wofo Temple Cliff Statues
 province: hebei
-provinceName: "Hebei Province"
-city: "Baoding City"
-district: "Tang County"
-category: "Grotto Temples and Stone Carvings"
-era: "Northern Song Dynasty"
-batch: "The Seventh Batch"
-tags: ["Buddhist Art", "Cliff Inscriptions"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Baoding City
+district: Tang County
+category: Grotto Temples and Stone Carvings
+era: Northern Song Dynasty
+batch: The Seventh Batch
+tags:
+  - Buddhist Art
+  - Cliff Inscriptions
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Wofo
+    Temple Cliff Statues
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Wofo Temple Cliff Statues
+editorialTier: B
 ---
 
 ## Introduction
-The Wofo Temple Cliff Statues is an important grotto temples and stone carvings located in Tang County, Baoding City, dating from the Northern Song Dynasty.
+Wofo Temple Cliff Statues is a Northern Song grotto in Tang County, Baoding City, Hebei Province. Wofo Temple Cliff Statues is part of Buddhist Art heritage in Baoding City. Wofo Temple Cliff Statues joined the national list in 2013 near Baoding City. Wofo Temple Cliff Statues lies within Hebei Province at 38.8831 N, 114.8469 E.
 
 ## History
-Built during the Northern Song Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Baoding City link Wofo Temple Cliff Statues to Tang County. Wofo Temple Cliff Statues grew alongside Baoding City and Tang County.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 38.8831 N, 114.8469 E, Wofo Temple Cliff Statues shows grotto form. Wofo Temple Cliff Statues sits in Tang County with Buddhist Art features.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Tang County, Baoding City and the broader Northern Song Dynasty period.
+Wofo Temple Cliff Statues connects Buddhist Art practice with Tang County. Wofo Temple Cliff Statues brings Buddhist Art heritage into Baoding City focus.

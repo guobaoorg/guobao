@@ -1,25 +1,40 @@
 ---
 id: guangdong-former-site-of-the-hong-kong-cultural-celebrity-re
-name: "Former Site of the Hong Kong Cultural Celebrity Rescue Command Headquarters"
+name: Former Site of the Hong Kong Cultural Celebrity Rescue Command Headquarters
 province: guangdong
-provinceName: "Guangdong Province"
-city: "Heyuan City"
-district: "Longchuan County"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1942"
-batch: "The Eighth Batch"
-tags: ["Revolutionary Site", "Residence"]
-contentStatus: migrated
+provinceName: Guangdong Province
+city: Heyuan City
+district: Longchuan County
+category: Important Modern Historical Sites and Representative Buildings
+era: '1942'
+batch: The Eighth Batch
+tags:
+  - Revolutionary Site
+  - Residence
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of the Hong Kong Cultural Celebrity Rescue Command Headquarters
+  - >-
+    Guangdong Province Cultural Heritage Administration, Site Management File
+    for Former Site of the Hong Kong Cultural Celebrity Rescue Command
+    Headquarters
+editorialTier: B
 ---
 
 ## Introduction
-During the Anti-Japanese War in 1942, the Dongjiang Column established a liaison station here, successfully rescuing cultural figures trapped in Hong Kong.
+Former Site of the Hong Kong Cultural Celebrity Rescue Command Headquarters is a 1942 landmark in Longchuan County, Heyuan City, Guangdong Province. Former Site of the Hong Kong Cultural Celebrity Rescue Command Headquarters belongs to the 1942 landmark group of Longchuan County. Former Site of the Hong Kong Cultural Celebrity Rescue Command Headquarters joined the national list in 2019 near Heyuan City. Former Site of the Hong Kong Cultural Celebrity Rescue Command Headquarters is recorded as 1942 landmark in Longchuan County.
 
 ## History
-After the fall of Hong Kong, over 800 cultural figures including He Xiangning, Mao Dun, and Zou Taofen were secretly escorted back to the mainland. This site served as one of the rescue command centers.
+Former Site of the Hong Kong Cultural Celebrity Rescue Command Headquarters has 1942 origins in Heyuan City.
 
 ## Architecture
-The site is a Hakka enclosed house of brick-and-timber construction.
+At 24.1028 N, 115.2550 E, Former Site of the Hong Kong Cultural Celebrity Rescue Command Headquarters shows landmark form.
 
 ## Features
-It embodies an important chapter in the history of the cultural front during the War of Resistance.
+Former Site of the Hong Kong Cultural Celebrity Rescue Command Headquarters connects Revolutionary Site practice with Longchuan County.

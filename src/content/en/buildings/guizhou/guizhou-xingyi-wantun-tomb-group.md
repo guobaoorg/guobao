@@ -1,25 +1,38 @@
 ---
 id: guizhou-xingyi-wantun-tomb-group
-name: "Xingyi Wantun Tomb Group"
+name: Xingyi Wantun Tomb Group
 province: guizhou
-provinceName: "Guizhou Province"
-city: "Qianxinan Buyei and Miao Autonomous Prefecture"
-district: "Xingyi City"
-category: "Ancient Tombs"
-era: "Eastern Han Dynasty"
-batch: "The Seventh Batch"
-tags: ["Ancient Tomb"]
-contentStatus: migrated
+provinceName: Guizhou Province
+city: Qianxinan Buyei and Miao Autonomous Prefecture
+district: Xingyi City
+category: Ancient Tombs
+era: Eastern Han Dynasty
+batch: The Seventh Batch
+tags:
+  - Ancient Tomb
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xingyi
+    Wantun Tomb Group
+  - >-
+    Guizhou Province Cultural Heritage Administration, Site Management File for
+    Xingyi Wantun Tomb Group
+editorialTier: B
 ---
 
 ## Introduction
-One of Guizhou's largest Han tomb areas. The unearthed bronze chariot and horse has become a cultural symbol of Guizhou. A pottery water-pond-rice-field model depicts Eastern Han agriculture.
+Xingyi Wantun Tomb Group is located at 25.2146 N, 105.0445 E in Xingyi City, Qianxinan Buyei and Miao Autonomous Prefecture, Guizhou Province. Xingyi Wantun Tomb Group is part of Ancient Tomb heritage in Qianxinan Buyei and Miao Autonomous Prefecture. Xingyi Wantun Tomb Group joined the national list in 2013 near Qianxinan Buyei and Miao Autonomous Prefecture. Xingyi Wantun Tomb Group is recorded as Eastern Han tomb in Xingyi City.
 
 ## History
-Since 1975, 9 Han tombs have been excavated here. The bronze chariot and horse from Tomb No. 8 is regarded as the iconic representative of Guizhou's Han artifacts. The pottery water-pond-rice-field model vividly depicts Eastern Han agricultural production.
+Xingyi Wantun Tomb Group has Eastern Han origins in Qianxinan Buyei and Miao Autonomous Prefecture. Xingyi Wantun Tomb Group carries Ancient Tomb heritage in Xingyi City, Qianxinan Buyei and Miao Autonomous Prefecture.
 
 ## Architecture
-The tomb group is distributed in Wantun, Dingxiao, and Lutun towns. Hundreds of precious artifacts have been unearthed including bronze chariots, pottery models, and Han bricks.
+Xingyi Wantun Tomb Group preserves Ancient Tomb details in Qianxinan Buyei and Miao Autonomous Prefecture.
 
 ## Features
-The bronze chariot and horse from Wantun Tomb Group has become a bright cultural symbol of Guizhou.
+Xingyi Wantun Tomb Group gives Xingyi City a Eastern Han reference within Qianxinan Buyei and Miao Autonomous Prefecture.

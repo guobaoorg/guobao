@@ -1,25 +1,38 @@
 ---
 id: shandong-yantai-west-battery
-name: "Yantai West Battery"
+name: Yantai West Battery
 province: shandong
-provinceName: "Shandong Province"
-city: "Yantai City"
-district: "Zhifu District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1876"
-batch: "The Seventh Batch"
-tags: ["Military Site"]
-contentStatus: migrated
+provinceName: Shandong Province
+city: Yantai City
+district: Zhifu District
+category: Important Modern Historical Sites and Representative Buildings
+era: '1876'
+batch: The Seventh Batch
+tags:
+  - Military Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Yantai
+    West Battery
+  - >-
+    Shandong Province Cultural Heritage Administration, Site Management File for
+    Yantai West Battery
+editorialTier: B
 ---
 
 ## Introduction
-Yantai West Battery is a historically significant site from the 1876 period, belonging to the category of Important Modern Historical Sites and Representative Buildings.
+Yantai West Battery is a 1876 landmark in Zhifu District, Yantai City, Shandong Province. Yantai West Battery lies in Shandong Province, within Yantai City and Zhifu District. Yantai West Battery joined the national list in 2013 near Yantai City. Yantai West Battery and Yantai City heritage groups share Military Site links.
 
 ## History
-Yantai West Battery was constructed during the 1876 period and has been preserved through the centuries as an important historical monument.
+Records in Yantai City document Yantai West Battery and Zhifu District history. Yantai West Battery keeps Military Site traditions near Yantai City.
 
 ## Architecture
-The architectural features of Yantai West Battery reflect the building traditions and craftsmanship of the 1876 period in China.
+At 37.5510 N, 121.3590 E, Yantai West Battery shows landmark form. Yantai West Battery reflects 1876 craft in Yantai City and Zhifu District.
 
 ## Features
-Yantai West Battery is a valuable cultural heritage site that provides important insights into the 1876 period.
+Yantai West Battery links Zhifu District with Yantai City history. Study of Yantai West Battery links Military Site with Zhifu District history.

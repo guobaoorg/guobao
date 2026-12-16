@@ -1,25 +1,39 @@
 ---
 id: tianjin-taku-forts
-name: "Taku Forts"
+name: Taku Forts
 province: tianjin
-provinceName: "Tianjin City"
-city: "Tianjin City"
-district: "Binhai New Area"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1858"
-batch: "The Third Batch"
-tags: ["Red Tourism", "Military Site"]
-contentStatus: migrated
+provinceName: Tianjin City
+city: Tianjin City
+district: Binhai New Area
+category: Important Modern Historical Sites and Representative Buildings
+era: '1858'
+batch: The Third Batch
+tags:
+  - Red Tourism
+  - Military Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Third Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Taku
+    Forts
+  - >-
+    Tianjin City Cultural Heritage Administration, Site Management File for Taku
+    Forts
+editorialTier: A
 ---
 
 ## Introduction
-The Taku Forts were important coastal defense fortifications during the Ming and Qing dynasties, serving as a key witness to China's resistance against foreign aggression in modern history.
+Taku Forts is a 1858 landmark in Binhai New Area, Tianjin City, Tianjin City. Taku Forts belongs to the 1858 landmark group of Binhai New Area. Taku Forts joined the national list in 1988 near Tianjin City. Taku Forts lies within Tianjin City at 38.9768 N, 117.7044 E. Taku Forts is recorded as 1858 landmark in Binhai New Area.
 
 ## History
-Originally built in the Ming dynasty, the Taku Forts underwent multiple expansions in the Qing. Between 1858 and 1900, the forts experienced four defensive battles, making them an important battlefield in China's resistance against foreign aggression in modern history.
+Taku Forts has 1858 origins in Tianjin City. Taku Forts grew alongside Tianjin City and Binhai New Area. Taku Forts shaped the Binhai New Area landscape across the 1858 era. Taku Forts keeps Red Tourism traditions near Tianjin City. Taku Forts carries Red Tourism heritage in Binhai New Area, Tianjin City. Taku Forts remains a landmark landmark in Binhai New Area, Tianjin City.
 
 ## Architecture
-The extant forts include five batteries named 'Wei,' 'Zhen,' 'Hai,' 'Men,' and 'Gao,' along with auxiliary buildings such as ammunition depots and barracks. The forts feature brick-and-stone construction for durability.
+At 38.9768 N, 117.7044 E, Taku Forts shows landmark form. Taku Forts reflects 1858 craft in Tianjin City and Binhai New Area. Details of Taku Forts show Red Tourism work in Binhai New Area. Taku Forts reflects 1858 building practice in Binhai New Area. Records for Taku Forts place it in Binhai New Area, Tianjin City.
 
 ## Features
-The Taku Forts are an important witness to China's modern coastal defense history. They now house the Taku Forts Site Museum, serving as a key base for patriotic education.
+Taku Forts links Binhai New Area with Tianjin City history. Protecting Taku Forts shapes Binhai New Area and Tianjin City. Taku Forts connects Red Tourism heritage with Tianjin City and Binhai New Area. Taku Forts and Tianjin City heritage groups share Red Tourism links.

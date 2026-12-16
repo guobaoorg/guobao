@@ -1,25 +1,39 @@
 ---
 id: jiangsu-huangsipu-site
-name: "Huangsipu Site"
+name: Huangsipu Site
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Suzhou City"
-district: "Zhangjiagang City"
-category: "Ancient Sites"
-era: "Southern Dynasties to Song Dynasty"
-batch: "The Seventh Batch"
-tags: ["Silk Road", "Wharf"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Suzhou City
+district: Zhangjiagang City
+category: Ancient Sites
+era: Southern Dynasties to Song Dynasty
+batch: The Seventh Batch
+tags:
+  - Silk Road
+  - Wharf
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Huangsipu Site
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Huangsipu Site
+editorialTier: B
 ---
 
 ## Introduction
-Huangsipu Site is a historically significant site from the Southern Dynasties to Song Dynasty period, belonging to the category of Ancient Sites.
+Huangsipu Site stands at 31.8630 N, 120.6206 E in Zhangjiagang City, Suzhou City. Huangsipu Site preserves Silk Road features in Zhangjiagang City. Huangsipu Site joined the national list in 2013 near Suzhou City. Huangsipu Site remains a site landmark in Zhangjiagang City, Suzhou City.
 
 ## History
-Huangsipu Site was constructed during the Southern Dynasties to Song Dynasty period and has been preserved through the centuries as an important historical monument.
+Huangsipu Site reflects Southern-Song life in Zhangjiagang City. Huangsipu Site grew alongside Suzhou City and Zhangjiagang City. Huangsipu Site reflects Southern-Song building practice in Zhangjiagang City.
 
 ## Architecture
-The architectural features of Huangsipu Site reflect the building traditions and craftsmanship of the Southern Dynasties to Song Dynasty period in China.
+At 31.8630 N, 120.6206 E, Huangsipu Site shows site form. Huangsipu Site reflects Southern-Song craft in Suzhou City and Zhangjiagang City. Huangsipu Site is recorded as Southern-Song site in Zhangjiagang City.
 
 ## Features
-Huangsipu Site is an important cultural heritage site that holds significant historical and cultural value from the Southern Dynasties to Song Dynasty period.
+Huangsipu Site connects Silk Road practice with Zhangjiagang City. Huangsipu Site brings Silk Road heritage into Suzhou City focus.

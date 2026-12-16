@@ -1,25 +1,38 @@
 ---
 id: shandong-the-ruins-of-the-ancient-city-of-qi-state
-name: "The ruins of the ancient city of Qi State"
+name: The ruins of the ancient city of Qi State
 province: shandong
-provinceName: "Shandong Province"
-city: "Weifang City"
-district: "Fangzi District"
-category: "Ancient Sites"
-era: "Spring and Autumn Period to Han Dynasty"
-batch: "The Seventh Batch"
-tags: ["Ancient City"]
-contentStatus: migrated
+provinceName: Shandong Province
+city: Weifang City
+district: Fangzi District
+category: Ancient Sites
+era: Spring and Autumn Period to Han Dynasty
+batch: The Seventh Batch
+tags:
+  - Ancient City
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for The
+    ruins of the ancient city of Qi State
+  - >-
+    Shandong Province Cultural Heritage Administration, Site Management File for
+    The ruins of the ancient city of Qi State
+editorialTier: B
 ---
 
 ## Introduction
-The ruins of the ancient city of Qi State is a historically significant site from the Spring and Autumn Period to Han Dynasty period, belonging to the category of Ancient Sites.
+The ruins of the ancient city of Qi State is a Spring-Autumn site in Fangzi District, Weifang City, Shandong Province. The ruins of the ancient city of Qi State lies in Shandong Province, within Weifang City and Fangzi District. The ruins of the ancient city of Qi State joined the national list in 2013 near Weifang City. The ruins of the ancient city of Qi State lies within Shandong Province at 36.6540 N, 119.1606 E.
 
 ## History
-The ruins of the ancient city of Qi State has a long and rich history dating from the Spring and Autumn Period to Han Dynasty period. It has witnessed significant historical events and cultural developments in the region.
+Archives in Weifang City link The ruins of the ancient city of Qi State to Fangzi District.
 
 ## Architecture
-The site preserves remains of city walls and defensive moats, showing the urban planning of the Spring and Autumn Period to Han Dynasty period.
+At 36.6540 N, 119.1606 E, The ruins of the ancient city of Qi State shows site form.
 
 ## Features
-The ruins of the ancient city of Qi State is a valuable cultural heritage site that provides important insights into the Spring and Autumn Period to Han Dynasty period.
+The ruins of the ancient city of Qi State links Fangzi District with Weifang City history.

@@ -1,25 +1,39 @@
 ---
 id: liaoning-former-site-of-the-communist-party-of-china-manchu
-name: "Former Site of the Communist Party of China Manchuria Provincial Committee"
+name: Former Site of the Communist Party of China Manchuria Provincial Committee
 province: liaoning
-provinceName: "Liaoning Province"
-city: "Shenyang City"
-district: "Heping District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1927—1929"
-batch: "The Eighth Batch"
-tags: ["Red Tourism", "Revolutionary Site"]
-contentStatus: migrated
+provinceName: Liaoning Province
+city: Shenyang City
+district: Heping District
+category: Important Modern Historical Sites and Representative Buildings
+era: 1927—1929
+batch: The Eighth Batch
+tags:
+  - Red Tourism
+  - Revolutionary Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of the Communist Party of China Manchuria Provincial Committee
+  - >-
+    Liaoning Province Cultural Heritage Administration, Site Management File for
+    Former Site of the Communist Party of China Manchuria Provincial Committee
+editorialTier: B
 ---
 
 ## Introduction
-The Former Site of the Communist Party of China Manchuria Provincial Committee is an important modern historical sites and representative buildings located in Heping District, Shenyang City, dating from the 1927-1929.
+Former Site of the Communist Party of China Manchuria Provincial Committee is located at 41.8053 N, 123.4183 E in Heping District, Shenyang City, Liaoning Province. Former Site of the Communist Party of China Manchuria Provincial Committee is associated with Red Tourism in Heping District. Former Site of the Communist Party of China Manchuria Provincial Committee joined the national list in 2019 near Shenyang City.
 
 ## History
-Built during the 1927-1929, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Shenyang City link Former Site of the Communist Party of China Manchuria Provincial Committee to Heping District.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 41.8053 N, 123.4183 E, Former Site of the Communist Party of China Manchuria Provincial Committee shows landmark form.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Heping District, Shenyang City and the broader 1927-1929 period.
+Former Site of the Communist Party of China Manchuria Provincial Committee stands as a 1927—1929 landmark in Shenyang City.

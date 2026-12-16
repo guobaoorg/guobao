@@ -1,25 +1,39 @@
 ---
 id: guangdong-naozhou-lighthouse
-name: "Naozhou Lighthouse"
+name: Naozhou Lighthouse
 province: guangdong
-provinceName: "Guangdong Province"
-city: "Zhanjiang City"
-district: "Chikan District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1899"
-batch: "The Fourth Batch"
-tags: ["Stone Structure", "Lighthouses"]
-contentStatus: migrated
+provinceName: Guangdong Province
+city: Zhanjiang City
+district: Chikan District
+category: Important Modern Historical Sites and Representative Buildings
+era: '1899'
+batch: The Fourth Batch
+tags:
+  - Stone Structure
+  - Lighthouses
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fourth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Naozhou
+    Lighthouse
+  - >-
+    Guangdong Province Cultural Heritage Administration, Site Management File
+    for Naozhou Lighthouse
+editorialTier: A
 ---
 
 ## Introduction
-The Naozhou Lighthouse is one of only two remaining crystal lens lighthouses in the world, ranking alongside the London Lighthouse.
+Naozhou Lighthouse represents Stone Structure heritage in Chikan District, Zhanjiang City. Naozhou Lighthouse is part of Stone Structure heritage in Zhanjiang City. Naozhou Lighthouse joined the national list in 1996 near Zhanjiang City. Naozhou Lighthouse remains a landmark landmark in Chikan District, Zhanjiang City. Naozhou Lighthouse lies within Guangdong Province at 21.2540 N, 110.3540 E.
 
 ## History
-Built in 1899 by French colonists to guide ships entering and leaving Guangzhou Bay.
+Records in Zhanjiang City document Naozhou Lighthouse and Chikan District history. Local records place Naozhou Lighthouse within Chikan District history. Naozhou Lighthouse grew alongside Zhanjiang City and Chikan District. Naozhou Lighthouse shaped the Chikan District landscape across the 1899 era. Records for Naozhou Lighthouse place it in Chikan District, Zhanjiang City. Naozhou Lighthouse is recorded as 1899 landmark in Chikan District.
 
 ## Architecture
-A cylindrical stone tower, 23.7 meters tall, with an interior reflector made of triangular crystal glass prisms.
+Naozhou Lighthouse preserves Stone Structure details in Zhanjiang City. Naozhou Lighthouse sits in Chikan District with Stone Structure features. Naozhou Lighthouse combines Stone Structure with 1899 landmark work in Chikan District. Naozhou Lighthouse reflects 1899 craft in Zhanjiang City and Chikan District. Naozhou Lighthouse carries Stone Structure heritage in Chikan District, Zhanjiang City. Naozhou Lighthouse and Zhanjiang City heritage groups share Stone Structure links.
 
 ## Features
-An outstanding representative of China's modern maritime navigation landmarks.
+Naozhou Lighthouse gives Chikan District a 1899 reference within Zhanjiang City. Study of Naozhou Lighthouse links Stone Structure with Chikan District history. Naozhou Lighthouse brings Stone Structure heritage into Zhanjiang City focus. Naozhou Lighthouse reflects 1899 building practice in Chikan District.

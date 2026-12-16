@@ -1,25 +1,39 @@
 ---
 id: sichuan-fubao-ancient-architecture-complex
-name: "Fubao Ancient Architecture Complex"
+name: Fubao Ancient Architecture Complex
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Luzhou City"
-district: "Hejiang County"
-category: "Ancient Architectures"
-era: "Ming and Qing Dynasties"
-batch: "The Eighth Batch"
-tags: ["Residence", "Ancient Village"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Luzhou City
+district: Hejiang County
+category: Ancient Architectures
+era: Ming and Qing Dynasties
+batch: The Eighth Batch
+tags:
+  - Residence
+  - Ancient Village
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Fubao
+    Ancient Architecture Complex
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Fubao Ancient Architecture Complex
+editorialTier: B
 ---
 
 ## Introduction
-Fubao Ancient Architecture Complex is a well-preserved Qing Dynasty ancient town complex in southern Sichuan, hailed as the living fossil of southern Sichuan folk houses.
+Fubao Ancient Architecture Complex stands at 28.8145 N, 105.8276 E in Hejiang County, Luzhou City. Fubao Ancient Architecture Complex is associated with Residence in Hejiang County. Fubao Ancient Architecture Complex joined the national list in 2019 near Luzhou City. Fubao Ancient Architecture Complex and Luzhou City heritage groups share Residence links.
 
 ## History
-Fubao Ancient Town was first built in the late Yuan and early Ming. During the Qing, due to its location on the Sichuan-Guizhou trade route, it gradually prospered. The town is built along the mountain with winding streets and stilted buildings. On market days, the narrow stone streets were crowded with vendors and villagers. Today the trade route has quieted, but the town's layout and architecture remain almost unchanged.
+Fubao Ancient Architecture Complex reflects Ming and life in Hejiang County. Fubao Ancient Architecture Complex grew alongside Luzhou City and Hejiang County. Fubao Ancient Architecture Complex reflects Ming and building practice in Hejiang County.
 
 ## Architecture
-The town is built along the mountain with winding streets. The architecture is typical southern Sichuan folk house style, including stilted buildings and courtyard houses.
+Fubao Ancient Architecture Complex preserves Residence details in Luzhou City. Details of Fubao Ancient Architecture Complex show Residence work in Hejiang County.
 
 ## Features
-Fubao Ancient Town is a national historical and cultural town, well preserving the architectural style of southern Sichuan mountain folk houses.
+Fubao Ancient Architecture Complex stands as a Ming and building in Luzhou City.

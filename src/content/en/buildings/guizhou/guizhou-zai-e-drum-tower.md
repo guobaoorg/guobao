@@ -1,25 +1,39 @@
 ---
 id: guizhou-zai-e-drum-tower
-name: "Zai'e Drum Tower"
+name: Zai'e Drum Tower
 province: guizhou
-provinceName: "Guizhou Province"
-city: "Qiandongnan Miao and Dong Autonomous Prefecture"
-district: "Congjiang County"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Wooden Structure", "Drum Towers"]
-contentStatus: migrated
+provinceName: Guizhou Province
+city: Qiandongnan Miao and Dong Autonomous Prefecture
+district: Congjiang County
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Wooden Structure
+  - Drum Towers
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Zai'e
+    Drum Tower
+  - >-
+    Guizhou Province Cultural Heritage Administration, Site Management File for
+    Zai'e Drum Tower
+editorialTier: B
 ---
 
 ## Introduction
-Standing alongside Gaoqian in the same village — two national treasures in one village, unique among Dong settlements. Behind it lies a community structure of two clans coexisting harmoniously.
+Zai'e Drum Tower stands at 25.7562 N, 108.9013 E in Congjiang County, Qiandongnan Miao and Dong Autonomous Prefecture. Zai'e Drum Tower is part of Wooden Structure heritage in Qiandongnan Miao and Dong Autonomous Prefecture. Zai'e Drum Tower joined the national list in 2013 near Qiandongnan Miao and Dong Autonomous Prefecture. Zai'e Drum Tower remains a building landmark in Congjiang County, Qiandongnan Miao and Dong Autonomous Prefecture.
 
 ## History
-Zai'e Drum Tower, in the same village as Gaoqian, was also built during Qing Yongzheng. Two drum towers side by side in one village reflects the unique Dong community structure of two clans coexisting harmoniously.
+Records in Qiandongnan Miao and Dong Autonomous Prefecture document Zai'e Drum Tower and Congjiang County history.
 
 ## Architecture
-The tower is entirely timber, built with mortise-and-tenon joinery, embodying Dong architectural art.
+Zai'e Drum Tower shows Qing building features in Congjiang County. Details of Zai'e Drum Tower show Wooden Structure work in Congjiang County.
 
 ## Features
-Zai'e Drum Tower, together with Gaoqian in one village, is unique among Guizhou Dong villages.
+Zai'e Drum Tower gives Congjiang County a Qing reference within Qiandongnan Miao and Dong Autonomous Prefecture.

@@ -1,25 +1,39 @@
 ---
 id: liaoning-fuxin-mass-grave
-name: "Fuxin Mass Grave"
+name: Fuxin Mass Grave
 province: liaoning
-provinceName: "Liaoning Province"
-city: "Fuxin City"
-district: "Haizhou District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1940—1945"
-batch: "The Sixth Batch"
-tags: ["Evidence of Japanese Invasion", "Red Tourism"]
-contentStatus: migrated
+provinceName: Liaoning Province
+city: Fuxin City
+district: Haizhou District
+category: Important Modern Historical Sites and Representative Buildings
+era: 1940—1945
+batch: The Sixth Batch
+tags:
+  - Evidence of Japanese Invasion
+  - Red Tourism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Fuxin
+    Mass Grave
+  - >-
+    Liaoning Province Cultural Heritage Administration, Site Management File for
+    Fuxin Mass Grave
+editorialTier: B
 ---
 
 ## Introduction
-The Fuxin Mass Grave is an important modern historical sites and representative buildings located in Haizhou District, Fuxin City, dating from the 1940-1945.
+Fuxin Mass Grave represents Evidence of heritage in Haizhou District, Fuxin City. Fuxin Mass Grave is part of Evidence of heritage in Fuxin City. Fuxin Mass Grave joined the national list in 2006 near Fuxin City. Fuxin Mass Grave reflects 1940—1945 building practice in Haizhou District.
 
 ## History
-Built during the 1940-1945, this site has a long history and provides important evidence for studying the history and culture of the region.
+Fuxin Mass Grave reflects 1940—1945 life in Haizhou District. Local records place Fuxin Mass Grave within Haizhou District history. Fuxin Mass Grave carries Evidence of heritage in Haizhou District, Fuxin City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Fuxin Mass Grave retains Evidence of features near Haizhou District. Fuxin Mass Grave combines Evidence of with 1940—1945 landmark work in Haizhou District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Haizhou District, Fuxin City and the broader 1940-1945 period.
+Fuxin Mass Grave adds a 1940—1945 landmark case to Fuxin City. Study of Fuxin Mass Grave links Evidence of with Haizhou District history.

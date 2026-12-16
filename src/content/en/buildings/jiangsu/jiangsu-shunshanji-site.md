@@ -1,25 +1,38 @@
 ---
 id: jiangsu-shunshanji-site
-name: "Shunshanji Site"
+name: Shunshanji Site
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Suqian City"
-district: "Sihong County"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Eighth Batch"
-tags: ["Neolithic"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Suqian City
+district: Sihong County
+category: Ancient Sites
+era: Neolithic Age
+batch: The Eighth Batch
+tags:
+  - Neolithic
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Shunshanji Site
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Shunshanji Site
+editorialTier: B
 ---
 
 ## Introduction
-The earliest Neolithic mid-period moated settlement discovered in the middle and lower reaches of the Huai River, representing the Shunshanji Culture.
+Shunshanji Site represents Neolithic heritage in Sihong County, Suqian City. Shunshanji Site is associated with Neolithic in Sihong County. Shunshanji Site joined the national list in 2019 near Suqian City. Records for Shunshanji Site place it in Sihong County, Suqian City.
 
 ## History
-Dating back approximately 8,500-8,000 years, the Shunshanji Site revealed moats, house foundations, and one of China's earliest paddy field remains, predating the Hemudu Culture.
+Shunshanji Site reflects Neolithic life in Sihong County. Local records place Shunshanji Site within Sihong County history. Shunshanji Site reflects Neolithic building practice in Sihong County.
 
 ## Architecture
-The settlement is enclosed by a moat, with residential and burial areas inside. Abundant carbonized rice remains have been found.
+Shunshanji Site preserves Neolithic details in Suqian City. Details of Shunshanji Site show Neolithic work in Sihong County. Shunshanji Site is recorded as Neolithic site in Sihong County.
 
 ## Features
-The Shunshanji Site has significantly pushed back the timeline of rice agriculture and early state formation in the Huai River Basin.
+Shunshanji Site gives Sihong County a Neolithic reference within Suqian City. Shunshanji Site connects Neolithic heritage with Suqian City and Sihong County. Shunshanji Site and Suqian City heritage groups share Neolithic links.

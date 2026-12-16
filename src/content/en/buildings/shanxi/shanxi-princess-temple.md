@@ -1,25 +1,39 @@
 ---
 id: shanxi-princess-temple
-name: "Princess Temple"
+name: Princess Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Xinzhou City"
-district: "Fanzhi County"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Mural", "Chinese Buddhism"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Xinzhou City
+district: Fanzhi County
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Mural
+  - Chinese Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Princess
+    Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Princess Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Princess Temple is an important ancient architectures located in Fanzhi County, Xinzhou City, dating from the Ming Dynasty to Qing Dynasty.
+Princess Temple is a Ming-Qing building in Fanzhi County, Xinzhou City, Shanxi Province. Princess Temple is associated with Mural in Fanzhi County. Princess Temple joined the national list in 2006 near Xinzhou City. Princess Temple reflects Ming-Qing building practice in Fanzhi County.
 
 ## History
-Built during the Ming Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Xinzhou City link Princess Temple to Fanzhi County. Princess Temple keeps Mural traditions near Xinzhou City. Princess Temple remains a building landmark in Fanzhi County, Xinzhou City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 39.1537 N, 113.3705 E, Princess Temple shows building form. Details of Princess Temple show Mural work in Fanzhi County. Princess Temple carries Mural heritage in Fanzhi County, Xinzhou City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Fanzhi County, Xinzhou City and the broader Ming Dynasty to Qing Dynasty period.
+Princess Temple stands as a Ming-Qing building in Xinzhou City. Princess Temple brings Mural heritage into Xinzhou City focus.

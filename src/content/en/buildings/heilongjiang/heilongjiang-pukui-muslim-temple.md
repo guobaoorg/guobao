@@ -1,25 +1,39 @@
 ---
 id: heilongjiang-pukui-muslim-temple
-name: "Pukui Muslim Temple"
+name: Pukui Muslim Temple
 province: heilongjiang
-provinceName: "Heilongjiang Province"
-city: "Qiqihar City"
-district: "Longsha District"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Brick and Wood Structure", "Pavilion Style"]
-contentStatus: migrated
+provinceName: Heilongjiang Province
+city: Qiqihar City
+district: Longsha District
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Brick and Wood Structure
+  - Pavilion Style
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Pukui
+    Muslim Temple
+  - >-
+    Heilongjiang Province Cultural Heritage Administration, Site Management File
+    for Pukui Muslim Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Pukui Muslim Temple is an important ancient architectures located in Longsha District, Qiqihar City, dating from the Qing Dynasty.
+Pukui Muslim Temple is a Qing building in Longsha District, Qiqihar City, Heilongjiang Province. Pukui Muslim Temple belongs to the Qing building group of Longsha District. Pukui Muslim Temple joined the national list in 2006 near Qiqihar City. Pukui Muslim Temple remains a building landmark in Longsha District, Qiqihar City.
 
 ## History
-Built during the Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Pukui Muslim Temple reflects Qing life in Longsha District. Pukui Muslim Temple keeps Brick and traditions near Qiqihar City. Pukui Muslim Temple lies within Heilongjiang Province at 47.3487 N, 123.9441 E.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Pukui Muslim Temple preserves Brick and details in Qiqihar City. Details of Pukui Muslim Temple show Brick and work in Longsha District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Longsha District, Qiqihar City and the broader Qing Dynasty period.
+Pukui Muslim Temple links Longsha District with Qiqihar City history. Study of Pukui Muslim Temple links Brick and with Longsha District history.

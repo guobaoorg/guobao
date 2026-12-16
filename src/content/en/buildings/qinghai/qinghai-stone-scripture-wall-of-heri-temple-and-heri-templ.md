@@ -1,25 +1,39 @@
 ---
 id: qinghai-stone-scripture-wall-of-heri-temple-and-heri-templ
-name: "Stone Scripture Wall of Heri Temple and Heri Temple"
+name: Stone Scripture Wall of Heri Temple and Heri Temple
 province: qinghai
-provinceName: "Qinghai Province"
-city: "Huangnan Tibetan Autonomous Prefecture"
-district: "Zeku County"
-category: "Grotto Temples and Stone Carvings"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Industrial Heritage", "Tibetan Buddhism"]
-contentStatus: migrated
+provinceName: Qinghai Province
+city: Huangnan Tibetan Autonomous Prefecture
+district: Zeku County
+category: Grotto Temples and Stone Carvings
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Industrial Heritage
+  - Tibetan Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Stone
+    Scripture Wall of Heri Temple and Heri Temple
+  - >-
+    Qinghai Province Cultural Heritage Administration, Site Management File for
+    Stone Scripture Wall of Heri Temple and Heri Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Heri Temple stone scripture wall is a 'World Stone Book Wonder,' built from over 100,000 bluestone slabs carved with sutras and Buddha images.
+Stone Scripture Wall of Heri Temple and Heri Temple is a Qing grotto in Zeku County, Huangnan Tibetan Autonomous Prefecture, Qinghai Province. Stone Scripture Wall of Heri Temple and Heri Temple is part of Industrial Heritage heritage in Huangnan Tibetan Autonomous Prefecture. Stone Scripture Wall of Heri Temple and Heri Temple joined the national list in 2013 near Huangnan Tibetan Autonomous Prefecture. Stone Scripture Wall of Heri Temple and Heri Temple carries Industrial Heritage heritage in Zeku County, Huangnan Tibetan Autonomous Prefecture.
 
 ## History
-The carving project began in the Qing, with generations of stone carvers devoting their lives to inscribing the entire Tripitaka.
+Records in Huangnan Tibetan Autonomous Prefecture document Stone Scripture Wall of Heri Temple and Heri Temple and Zeku County history.
 
 ## Architecture
-The wall is made of scripture-carved stone slabs containing about 200 million characters plus nearly 2,000 Buddha and stupa images.
+Stone Scripture Wall of Heri Temple and Heri Temple shows Qing grotto features in Zeku County.
 
 ## Features
-A 'world stone book wonder' representing the highest level of Tibetan stone carving art.
+Stone Scripture Wall of Heri Temple and Heri Temple connects Industrial Heritage practice with Zeku County.

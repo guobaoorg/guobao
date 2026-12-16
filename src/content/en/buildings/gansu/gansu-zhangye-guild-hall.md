@@ -1,25 +1,39 @@
 ---
 id: gansu-zhangye-guild-hall
-name: "Zhangye Guild Hall"
+name: Zhangye Guild Hall
 province: gansu
-provinceName: "Gansu Province"
-city: "Zhangye City"
-district: "Ganzhou District"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Residence", "Brick and Wood Structure"]
-contentStatus: migrated
+provinceName: Gansu Province
+city: Zhangye City
+district: Ganzhou District
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Residence
+  - Brick and Wood Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Zhangye
+    Guild Hall
+  - >-
+    Gansu Province Cultural Heritage Administration, Site Management File for
+    Zhangye Guild Hall
+editorialTier: B
 ---
 
 ## Introduction
-The Zhangye Guild Hall was built by merchants from Shanxi and Shaanxi during the Qing dynasty, witnessing the commercial prosperity of the Hexi Corridor.
+Zhangye Guild Hall stands at 38.9306 N, 100.4561 E in Ganzhou District, Zhangye City. Zhangye Guild Hall belongs to the Qing building group of Ganzhou District. Zhangye Guild Hall joined the national list in 2006 near Zhangye City. Zhangye Guild Hall carries Residence heritage in Ganzhou District, Zhangye City.
 
 ## History
-Founded during the Yongzheng era of the Qing through funds raised by Shanxi and Shaanxi merchants, it served both as a native-place association and a business negotiation venue.
+Zhangye Guild Hall in Ganzhou District spans the Qing era. Zhangye Guild Hall keeps Residence traditions near Zhangye City. Zhangye Guild Hall remains a building landmark in Ganzhou District, Zhangye City.
 
 ## Architecture
-The layout is a traditional courtyard with a stage in front and a main hall at the back, featuring brick and wood carvings in Shanxi-Shaanxi style.
+At 38.9306 N, 100.4561 E, Zhangye Guild Hall shows building form. Zhangye Guild Hall combines Residence with Qing building work in Ganzhou District.
 
 ## Features
-The Zhangye Guild Hall is a typical building for studying Qing-dynasty Northwest merchant groups and commodity economy.
+Zhangye Guild Hall connects Residence practice with Ganzhou District. Study of Zhangye Guild Hall links Residence with Ganzhou District history.

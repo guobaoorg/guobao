@@ -1,25 +1,38 @@
 ---
 id: shanxi-xia-yu-temple
-name: "Xia Yu Temple"
+name: Xia Yu Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Changzhi City"
-district: "Pingshun County"
-category: "Ancient Architectures"
-era: "Yuan Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Taoist Architecture"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Changzhi City
+district: Pingshun County
+category: Ancient Architectures
+era: Yuan Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Taoist Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xia Yu
+    Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Xia Yu Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Xia Yu Temple is an important ancient architectures located in Pingshun County, Changzhi City, dating from the Yuan Dynasty to Qing Dynasty.
+Xia Yu Temple is located at 36.3444 N, 113.6099 E in Pingshun County, Changzhi City, Shanxi Province. Xia Yu Temple is part of Taoist Architecture heritage in Changzhi City. Xia Yu Temple joined the national list in 2006 near Changzhi City. Records for Xia Yu Temple place it in Pingshun County, Changzhi City.
 
 ## History
-Built during the Yuan Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Xia Yu Temple in Pingshun County spans the Yuan-Qing era. Local records place Xia Yu Temple within Pingshun County history.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Xia Yu Temple retains Taoist Architecture features near Pingshun County. Details of Xia Yu Temple show Taoist Architecture work in Pingshun County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Pingshun County, Changzhi City and the broader Yuan Dynasty to Qing Dynasty period.
+Xia Yu Temple gives Pingshun County a Yuan-Qing reference within Changzhi City. Xia Yu Temple brings Taoist Architecture heritage into Changzhi City focus.

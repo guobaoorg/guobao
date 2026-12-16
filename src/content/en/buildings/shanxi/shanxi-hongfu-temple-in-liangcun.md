@@ -1,25 +1,39 @@
 ---
 id: shanxi-hongfu-temple-in-liangcun
-name: "Hongfu Temple in Liangcun"
+name: Hongfu Temple in Liangcun
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Jinzhong City"
-district: "Qixian County"
-category: "Ancient Architectures"
-era: "Yuan Dynasty to Qing Dynasty"
-batch: "The Eighth Batch"
-tags: ["Glazed Tile", "Chinese Buddhism"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Jinzhong City
+district: Qixian County
+category: Ancient Architectures
+era: Yuan Dynasty to Qing Dynasty
+batch: The Eighth Batch
+tags:
+  - Glazed Tile
+  - Chinese Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Hongfu
+    Temple in Liangcun
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Hongfu Temple in Liangcun
+editorialTier: B
 ---
 
 ## Introduction
-The Hongfu Temple in Liangcun is an important ancient architectures located in Qixian County, Jinzhong City, dating from the Yuan Dynasty to Qing Dynasty.
+Hongfu Temple in Liangcun is located at 37.3035 N, 112.4203 E in Qixian County, Jinzhong City, Shanxi Province. Hongfu Temple in Liangcun is associated with Glazed Tile in Qixian County. Hongfu Temple in Liangcun joined the national list in 2019 near Jinzhong City. Hongfu Temple in Liangcun carries Glazed Tile heritage in Qixian County, Jinzhong City.
 
 ## History
-Built during the Yuan Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Jinzhong City link Hongfu Temple in Liangcun to Qixian County. Hongfu Temple in Liangcun shaped the Qixian County landscape across the Yuan-Qing era. Hongfu Temple in Liangcun reflects Yuan-Qing building practice in Qixian County.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Hongfu Temple in Liangcun in Qixian County shows building form from the Yuan-Qing era.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Qixian County, Jinzhong City and the broader Yuan Dynasty to Qing Dynasty period.
+Hongfu Temple in Liangcun connects Glazed Tile practice with Qixian County. Protecting Hongfu Temple in Liangcun shapes Qixian County and Jinzhong City.

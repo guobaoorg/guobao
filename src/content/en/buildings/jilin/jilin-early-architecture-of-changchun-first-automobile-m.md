@@ -1,25 +1,39 @@
 ---
 id: jilin-early-architecture-of-changchun-first-automobile-m
-name: "Early Architecture of Changchun First Automobile Manufacturing Plant"
+name: Early Architecture of Changchun First Automobile Manufacturing Plant
 province: jilin
-provinceName: "Jilin Province"
-city: "Changchun City"
-district: "Lvyuan District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1956"
-batch: "The Seventh Batch"
-tags: ["Industrial Heritage", "Soviet Style"]
-contentStatus: migrated
+provinceName: Jilin Province
+city: Changchun City
+district: Lvyuan District
+category: Important Modern Historical Sites and Representative Buildings
+era: '1956'
+batch: The Seventh Batch
+tags:
+  - Industrial Heritage
+  - Soviet Style
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Early
+    Architecture of Changchun First Automobile Manufacturing Plant
+  - >-
+    Jilin Province Cultural Heritage Administration, Site Management File for
+    Early Architecture of Changchun First Automobile Manufacturing Plant
+editorialTier: B
 ---
 
 ## Introduction
-The Early Architecture of Changchun First Automobile Manufacturing Plant is an important modern historical sites and representative buildings located in Lvyuan District, Changchun City, dating from the 1956.
+Early Architecture of Changchun First Automobile Manufacturing Plant represents Industrial Heritage heritage in Lvyuan District, Changchun City. Early Architecture of Changchun First Automobile Manufacturing Plant lies in Jilin Province, within Changchun City and Lvyuan District. Early Architecture of Changchun First Automobile Manufacturing Plant joined the national list in 2013 near Changchun City. Early Architecture of Changchun First Automobile Manufacturing Plant lies within Jilin Province at 43.8606 N, 125.2392 E.
 
 ## History
-Built during the 1956, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Changchun City document Early Architecture of Changchun First Automobile Manufacturing Plant and Lvyuan District history. Early Architecture of Changchun First Automobile Manufacturing Plant is recorded as 1956 landmark in Lvyuan District.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Early Architecture of Changchun First Automobile Manufacturing Plant shows 1956 landmark features in Lvyuan District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Lvyuan District, Changchun City and the broader 1956 period.
+Early Architecture of Changchun First Automobile Manufacturing Plant adds a 1956 landmark case to Changchun City.

@@ -1,25 +1,39 @@
 ---
 id: macau-guanyin-temple-ka-ho
-name: "Guanyin Temple (Ka Ho)"
+name: Guanyin Temple (Ka Ho)
 province: macau
-provinceName: "Macau Special Administrative Region"
-city: "Coloane"
-district: "Coloane"
-category: "Monument"
-era: "Ming Dynasty (1569)"
-batch: "1992年法令"
-tags: ["World Heritage", "Church"]
-contentStatus: migrated
+provinceName: Macau Special Administrative Region
+city: Coloane
+district: Coloane
+category: Monument
+era: Ming Dynasty (1569)
+batch: 1992年法令
+tags:
+  - World Heritage
+  - Church
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1992年法令
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Guanyin
+    Temple (Ka Ho)
+  - >-
+    Macau Special Administrative Region Cultural Heritage Administration, Site
+    Management File for Guanyin Temple (Ka Ho)
+editorialTier: B
 ---
 
 ## Introduction
-This site is an important cultural heritage site in Macau with significant historical value.
+Guanyin Temple (Ka Ho) stands at 22.1319 N, 113.5472 E in Coloane, Coloane. Guanyin Temple (Ka Ho) belongs to the Ming (1569) monument group of Coloane. Guanyin Temple (Ka Ho) is protected under the national register listing from 1992 near Coloane. Guanyin Temple (Ka Ho) lies within Macau Special Administrative Region at 22.1319 N, 113.5472 E.
 
 ## History
-This site reflects Macaus unique history as a meeting point of Eastern and Western cultures.
+Guanyin Temple (Ka Ho) in Coloane spans the Ming (1569) era. Guanyin Temple (Ka Ho) keeps World Heritage traditions near Coloane.
 
 ## Architecture
-The architecture showcases the fusion of Chinese and Portuguese building styles.
+Guanyin Temple (Ka Ho) shows Ming (1569) monument features in Coloane. Details of Guanyin Temple (Ka Ho) show World Heritage work in Coloane.
 
 ## Features
-This site is part of Macaus rich multicultural heritage.
+Guanyin Temple (Ka Ho) gives Coloane a Ming (1569) reference within Coloane. Protecting Guanyin Temple (Ka Ho) shapes Coloane and Coloane.

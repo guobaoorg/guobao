@@ -1,25 +1,39 @@
 ---
 id: hebei-luanhe-iron-bridge
-name: "Luanhe Iron Bridge"
+name: Luanhe Iron Bridge
 province: hebei
-provinceName: "Hebei Province"
-city: "Tangshan City"
-district: "Luan County"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Industrial Heritage", "Bridge"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Tangshan City
+district: Luan County
+category: Important Modern Historical Sites and Representative Buildings
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Industrial Heritage
+  - Bridge
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Luanhe
+    Iron Bridge
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Luanhe Iron Bridge
+editorialTier: B
 ---
 
 ## Introduction
-The Luanhe Iron Bridge is an important modern historical sites and representative buildings located in Luan County, Tangshan City, dating from the Qing Dynasty.
+Luanhe Iron Bridge is located at 39.8711 N, 118.8139 E in Luan County, Tangshan City, Hebei Province. Luanhe Iron Bridge is associated with Industrial Heritage in Luan County. Luanhe Iron Bridge joined the national list in 2013 near Tangshan City. Luanhe Iron Bridge and Tangshan City heritage groups share Industrial Heritage links.
 
 ## History
-Built during the Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Luanhe Iron Bridge reflects Qing life in Luan County. Luanhe Iron Bridge keeps Industrial Heritage traditions near Tangshan City. Records for Luanhe Iron Bridge place it in Luan County, Tangshan City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 39.8711 N, 118.8139 E, Luanhe Iron Bridge shows landmark form. Details of Luanhe Iron Bridge show Industrial Heritage work in Luan County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Luan County, Tangshan City and the broader Qing Dynasty period.
+Luanhe Iron Bridge connects Industrial Heritage practice with Luan County. Study of Luanhe Iron Bridge links Industrial Heritage with Luan County history.

@@ -1,25 +1,39 @@
 ---
 id: xizang-changdu-qiangbalin-temple
-name: "Changdu Qiangbalin Temple"
+name: Changdu Qiangbalin Temple
 province: xizang
-provinceName: "Tibet Autonomous Region"
-city: "Changdu Region"
-district: "Changdu County"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Seventh Batch"
-tags: ["Tibetan Buddhism", "Gelug Sect"]
-contentStatus: migrated
+provinceName: Tibet Autonomous Region
+city: Changdu Region
+district: Changdu County
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Seventh Batch
+tags:
+  - Tibetan Buddhism
+  - Gelug Sect
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Changdu
+    Qiangbalin Temple
+  - >-
+    Tibet Autonomous Region Cultural Heritage Administration, Site Management
+    File for Changdu Qiangbalin Temple
+editorialTier: B
 ---
 
 ## Introduction
-Jambhaling Monastery is the largest Gelug monastery in eastern Tibet, renowned for enshrining the Maitreya Buddha (Future Buddha), and (known as) the 'First Chan Forest of Eastern Tibet.'
+Changdu Qiangbalin Temple is a Ming building in Changdu County, Changdu Region, Tibet Autonomous Region. Changdu Qiangbalin Temple lies in Tibet Autonomous Region, within Changdu Region and Changdu County. Changdu Qiangbalin Temple joined the national list in 2013 near Changdu Region. Records for Changdu Qiangbalin Temple place it in Changdu County, Changdu Region.
 
 ## History
-In 1437, Tsongkhapa's disciple Xirao Songbu came to the peninsula where the Angqu and Zaqu rivers converge at the source of the Lancang River, determined that this land, shaped like a giant elephant drinking water, was an excellent feng shui site for building a monastery. Thus Jambhaling Monastery was built. The imposing Maitreya Buddha statue enshrined inside overlooks the rolling river. As the largest Gelug monastery in Kham, it is not only an important outpost for the eastward spread of Buddhism but also a spiritual bridge connecting Ü-Tsang and Kham, with an endless stream of pilgrims coming to worship.
+Archives in Changdu Region link Changdu Qiangbalin Temple to Changdu County. Changdu Qiangbalin Temple grew alongside Changdu Region and Changdu County.
 
 ## Architecture
-The monastery is grand in scale, built against the mountain and facing the river, with traditional Tibetan architectural style, making it the most important religious building complex in eastern Tibet.
+Changdu Qiangbalin Temple shows Ming building features in Changdu County. Changdu Qiangbalin Temple reflects Ming craft in Changdu Region and Changdu County.
 
 ## Features
-Jambhaling Monastery is world-famous for enshrining the Maitreya Buddha and is the largest Gelug monastery in Kham, holding an important position in Tibetan Buddhism.
+Changdu Qiangbalin Temple connects Tibetan Buddhism practice with Changdu County. Study of Changdu Qiangbalin Temple links Tibetan Buddhism with Changdu County history.

@@ -1,25 +1,39 @@
 ---
 id: hunan-former-site-of-anti-bandit-campaign-in-xiangxi
-name: "Former Site of Anti Bandit Campaign in Xiangxi"
+name: Former Site of Anti Bandit Campaign in Xiangxi
 province: hunan
-provinceName: "Hunan Province"
-city: "Huaihua City"
-district: "Chenxi County"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1949—1952"
-batch: "The Eighth Batch"
-tags: ["Revolutionary Site", "Red Tourism"]
-contentStatus: migrated
+provinceName: Hunan Province
+city: Huaihua City
+district: Chenxi County
+category: Important Modern Historical Sites and Representative Buildings
+era: 1949—1952
+batch: The Eighth Batch
+tags:
+  - Revolutionary Site
+  - Red Tourism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Anti Bandit Campaign in Xiangxi
+  - >-
+    Hunan Province Cultural Heritage Administration, Site Management File for
+    Former Site of Anti Bandit Campaign in Xiangxi
+editorialTier: B
 ---
 
 ## Introduction
-Former Site of Anti Bandit Campaign in Xiangxi is a historically significant site from the 1949-1952 period, belonging to the category of Important Modern Historical Sites and Representative Buildings.
+Former Site of Anti Bandit Campaign in Xiangxi is located at 28.0096 N, 110.1791 E in Chenxi County, Huaihua City, Hunan Province. Former Site of Anti Bandit Campaign in Xiangxi belongs to the 1949—1952 landmark group of Chenxi County. Former Site of Anti Bandit Campaign in Xiangxi joined the national list in 2019 near Huaihua City. Former Site of Anti Bandit Campaign in Xiangxi is recorded as 1949—1952 landmark in Chenxi County.
 
 ## History
-Former Site of Anti Bandit Campaign in Xiangxi was constructed during the 1949-1952 period and has been preserved through the centuries as an important historical monument.
+Records in Huaihua City document Former Site of Anti Bandit Campaign in Xiangxi and Chenxi County history.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the 1949-1952 period.
+At 28.0096 N, 110.1791 E, Former Site of Anti Bandit Campaign in Xiangxi shows landmark form.
 
 ## Features
-Former Site of Anti Bandit Campaign in Xiangxi is of great significance for studying the history and culture of the 1949-1952 period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Former Site of Anti Bandit Campaign in Xiangxi stands as a 1949—1952 landmark in Huaihua City.

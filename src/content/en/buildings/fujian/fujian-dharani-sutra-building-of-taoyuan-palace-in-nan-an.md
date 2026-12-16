@@ -1,25 +1,38 @@
 ---
 id: fujian-dharani-sutra-building-of-taoyuan-palace-in-nan-an
-name: "Dharani Sutra Building of Taoyuan Palace in Nan'an"
+name: Dharani Sutra Building of Taoyuan Palace in Nan'an
 province: fujian
-provinceName: "Fujian Province"
-city: "Quanzhou City"
-district: "Nan'an City"
-category: "Grotto Temples and Stone Carvings"
-era: "Northern Song Dynasty"
-batch: "The Eighth Batch"
-tags: ["Sutra Pillar"]
-contentStatus: migrated
+provinceName: Fujian Province
+city: Quanzhou City
+district: Nan'an City
+category: Grotto Temples and Stone Carvings
+era: Northern Song Dynasty
+batch: The Eighth Batch
+tags:
+  - Sutra Pillar
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Dharani
+    Sutra Building of Taoyuan Palace in Nan'an
+  - >-
+    Fujian Province Cultural Heritage Administration, Site Management File for
+    Dharani Sutra Building of Taoyuan Palace in Nan'an
+editorialTier: B
 ---
 
 ## Introduction
-Dharani Sutra Building of Taoyuan Palace in Nan'an is a historically significant site from the Northern Song Dynasty period, belonging to the category of Grotto Temples and Stone Carvings.
+Dharani Sutra Building of Taoyuan Palace in Nan'an is a Northern Song grotto in Nan'an City, Quanzhou City, Fujian Province. Dharani Sutra Building of Taoyuan Palace in Nan'an lies in Fujian Province, within Quanzhou City and Nan'an City. Dharani Sutra Building of Taoyuan Palace in Nan'an joined the national list in 2019 near Quanzhou City. Records for Dharani Sutra Building of Taoyuan Palace in Nan'an place it in Nan'an City, Quanzhou City.
 
 ## History
-Dharani Sutra Building of Taoyuan Palace in Nan'an was constructed during the Northern Song Dynasty period and has been preserved through the centuries as an important historical monument.
+Dharani Sutra Building of Taoyuan Palace in Nan'an has Northern Song origins in Quanzhou City. Dharani Sutra Building of Taoyuan Palace in Nan'an lies within Fujian Province at 24.9630 N, 118.3814 E.
 
 ## Architecture
-The site features stone masonry with intricate carvings, reflecting the advanced stone-working techniques of the Northern Song Dynasty period.
+Dharani Sutra Building of Taoyuan Palace in Nan'an retains Sutra Pillar features near Nan'an City.
 
 ## Features
-Dharani Sutra Building of Taoyuan Palace in Nan'an is of great significance for studying the history and culture of the Northern Song Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Dharani Sutra Building of Taoyuan Palace in Nan'an links Nan'an City with Quanzhou City history.

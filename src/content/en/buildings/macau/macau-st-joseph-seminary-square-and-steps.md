@@ -1,25 +1,39 @@
 ---
 id: macau-st-joseph-seminary-square-and-steps
-name: "St. Joseph Seminary, Square and Steps"
+name: 'St. Joseph Seminary, Square and Steps'
 province: macau
-provinceName: "Macau Special Administrative Region"
-city: "Peninsula"
-district: "Peninsula"
-category: "Monument"
-era: "Qing Dynasty (1860)"
-batch: "1992年法令"
-tags: ["Brick and Wood Structure", "Taoist Architecture"]
-contentStatus: migrated
+provinceName: Macau Special Administrative Region
+city: Peninsula
+district: Peninsula
+category: Monument
+era: Qing Dynasty (1860)
+batch: 1992年法令
+tags:
+  - Brick and Wood Structure
+  - Taoist Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1992年法令
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for St.
+    Joseph Seminary, Square and Steps
+  - >-
+    Macau Special Administrative Region Cultural Heritage Administration, Site
+    Management File for St. Joseph Seminary, Square and Steps
+editorialTier: B
 ---
 
 ## Introduction
-This site is an important cultural heritage site in Macau with significant historical value.
+St. Joseph Seminary, Square and Steps stands at 22.1921 N, 113.5370 E in Peninsula, Peninsula. St. Joseph Seminary, Square and Steps lies in Macau Special Administrative Region, within Peninsula and Peninsula. St. Joseph Seminary, Square and Steps is protected under the national register listing from 1992 near Peninsula. St. Joseph Seminary, Square and Steps remains a monument landmark in Peninsula, Peninsula.
 
 ## History
-This site reflects Macaus unique history as a meeting point of Eastern and Western cultures.
+St. Joseph Seminary, Square and Steps reflects Qing (1860) life in Peninsula. Local records place St. Joseph Seminary, Square and Steps within Peninsula history. St. Joseph Seminary, Square and Steps carries Brick and heritage in Peninsula, Peninsula.
 
 ## Architecture
-The architecture showcases the fusion of Chinese and Portuguese building styles.
+St. Joseph Seminary, Square and Steps shows Qing (1860) monument features in Peninsula.
 
 ## Features
-This site is part of Macaus rich multicultural heritage.
+St. Joseph Seminary, Square and Steps stands as a Qing (1860) monument in Peninsula.

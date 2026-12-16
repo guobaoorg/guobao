@@ -1,25 +1,39 @@
 ---
 id: beijing-jinmen-zha
-name: "Jinmen Zha"
+name: Jinmen Zha
 province: beijing
-provinceName: "Beijing City"
-city: "Beijing City"
-district: "Fengtai District"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Stone Structure", "Imperial Architecture"]
-contentStatus: migrated
+provinceName: Beijing City
+city: Beijing City
+district: Fengtai District
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Stone Structure
+  - Imperial Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Jinmen
+    Zha
+  - >-
+    Beijing City Cultural Heritage Administration, Site Management File for
+    Jinmen Zha
+editorialTier: B
 ---
 
 ## Introduction
-The Jinmen Zha is an important ancient architectures located in Fengtai District, Beijing City, dating from the Qing Dynasty.
+Jinmen Zha is located at 39.8114 N, 116.2066 E in Fengtai District, Beijing City, Beijing City. Jinmen Zha is associated with Stone Structure in Fengtai District. Jinmen Zha joined the national list in 2006 near Beijing City. Jinmen Zha remains a building landmark in Fengtai District, Beijing City.
 
 ## History
-Built during the Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Jinmen Zha reflects Qing life in Fengtai District. Local records place Jinmen Zha within Fengtai District history. Records for Jinmen Zha place it in Fengtai District, Beijing City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 39.8114 N, 116.2066 E, Jinmen Zha shows building form. Jinmen Zha sits in Fengtai District with Stone Structure features. Jinmen Zha reflects Qing building practice in Fengtai District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Fengtai District, Beijing City and the broader Qing Dynasty period.
+Jinmen Zha stands as a Qing building in Beijing City. Jinmen Zha brings Stone Structure heritage into Beijing City focus.

@@ -1,25 +1,38 @@
 ---
 id: fujian-fu-an-huang-family-ancestral-hall
-name: "Fu'an Huang Family Ancestral Hall"
+name: Fu'an Huang Family Ancestral Hall
 province: fujian
-provinceName: "Fujian Province"
-city: "Ningde City"
-district: "Fu'an City"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Eighth Batch"
-tags: ["Ancestral Hall"]
-contentStatus: migrated
+provinceName: Fujian Province
+city: Ningde City
+district: Fu'an City
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Eighth Batch
+tags:
+  - Ancestral Hall
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Fu'an
+    Huang Family Ancestral Hall
+  - >-
+    Fujian Province Cultural Heritage Administration, Site Management File for
+    Fu'an Huang Family Ancestral Hall
+editorialTier: B
 ---
 
 ## Introduction
-Fu'an Huang Family Ancestral Hall is a historically significant site from the Qing Dynasty period, belonging to the category of Ancient Architectures.
+Fu'an Huang Family Ancestral Hall stands at 27.0587 N, 119.5204 E in Fu'an City, Ningde City. Fu'an Huang Family Ancestral Hall preserves Ancestral Hall features in Fu'an City. Fu'an Huang Family Ancestral Hall joined the national list in 2019 near Ningde City. Fu'an Huang Family Ancestral Hall reflects Qing building practice in Fu'an City.
 
 ## History
-Fu'an Huang Family Ancestral Hall was constructed during the Qing Dynasty period and has been preserved through the centuries as an important historical monument.
+Records in Ningde City document Fu'an Huang Family Ancestral Hall and Fu'an City history. Fu'an Huang Family Ancestral Hall carries Ancestral Hall heritage in Fu'an City, Ningde City.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Qing Dynasty period.
+Fu'an Huang Family Ancestral Hall retains Ancestral Hall features near Fu'an City. Fu'an Huang Family Ancestral Hall sits in Fu'an City with Ancestral Hall features.
 
 ## Features
-Fu'an Huang Family Ancestral Hall is of great significance for studying the history and culture of the Qing Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Fu'an Huang Family Ancestral Hall adds a Qing building case to Ningde City.

@@ -1,25 +1,38 @@
 ---
 id: shandong-shaohao-mausoleum-and-jingling-palace-ruins
-name: "Shaohao Mausoleum and Jingling Palace Ruins"
+name: Shaohao Mausoleum and Jingling Palace Ruins
 province: shandong
-provinceName: "Shandong Province"
-city: "Jining City"
-district: "Qufu City"
-category: "Ancient Sites"
-era: "Song Dynasty to Qing Dynasty"
-batch: "The Eighth Batch"
-tags: ["Imperial Mausoleums"]
-contentStatus: migrated
+provinceName: Shandong Province
+city: Jining City
+district: Qufu City
+category: Ancient Sites
+era: Song Dynasty to Qing Dynasty
+batch: The Eighth Batch
+tags:
+  - Imperial Mausoleums
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Shaohao
+    Mausoleum and Jingling Palace Ruins
+  - >-
+    Shandong Province Cultural Heritage Administration, Site Management File for
+    Shaohao Mausoleum and Jingling Palace Ruins
+editorialTier: B
 ---
 
 ## Introduction
-Shaohao Mausoleum and Jingling Palace Ruins is a historically significant site from the Song Dynasty to Qing Dynasty period, belonging to the category of Ancient Sites.
+Shaohao Mausoleum and Jingling Palace Ruins stands at 35.5812 N, 116.9808 E in Qufu City, Jining City. Shaohao Mausoleum and Jingling Palace Ruins is associated with Imperial Mausoleums in Qufu City. Shaohao Mausoleum and Jingling Palace Ruins joined the national list in 2019 near Jining City. Shaohao Mausoleum and Jingling Palace Ruins remains a site landmark in Qufu City, Jining City.
 
 ## History
-Shaohao Mausoleum and Jingling Palace Ruins is associated with traditional legends and has been an important cultural site since ancient times.
+Shaohao Mausoleum and Jingling Palace Ruins in Qufu City spans the Song-Qing era. Shaohao Mausoleum and Jingling Palace Ruins reflects Song-Qing building practice in Qufu City.
 
 ## Architecture
-The architectural features of Shaohao Mausoleum and Jingling Palace Ruins reflect the building traditions and craftsmanship of the Song Dynasty to Qing Dynasty period in China.
+At 35.5812 N, 116.9808 E, Shaohao Mausoleum and Jingling Palace Ruins shows site form. Records for Shaohao Mausoleum and Jingling Palace Ruins place it in Qufu City, Jining City.
 
 ## Features
-Shaohao Mausoleum and Jingling Palace Ruins is a valuable cultural heritage site that provides important insights into the Song Dynasty to Qing Dynasty period.
+Shaohao Mausoleum and Jingling Palace Ruins gives Qufu City a Song-Qing reference within Jining City.

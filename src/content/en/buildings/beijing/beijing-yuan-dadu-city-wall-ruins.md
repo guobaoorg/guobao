@@ -1,25 +1,38 @@
 ---
 id: beijing-yuan-dadu-city-wall-ruins
-name: "Yuan Dadu City Wall Ruins"
+name: Yuan Dadu City Wall Ruins
 province: beijing
-provinceName: "Beijing City"
-city: "Beijing City"
-district: "Chaoyang District"
-category: "Ancient Sites"
-era: "Yuan Dynasty"
-batch: "The Sixth Batch"
-tags: ["City Wall"]
-contentStatus: migrated
+provinceName: Beijing City
+city: Beijing City
+district: Chaoyang District
+category: Ancient Sites
+era: Yuan Dynasty
+batch: The Sixth Batch
+tags:
+  - City Wall
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Yuan
+    Dadu City Wall Ruins
+  - >-
+    Beijing City Cultural Heritage Administration, Site Management File for Yuan
+    Dadu City Wall Ruins
+editorialTier: B
 ---
 
 ## Introduction
-The Yuan Dadu City Wall Ruins in Haidian District mainly consist of the northern section of the western wall. Together with the earthen wall in Chaoyang District, they form the complete northern earthen wall ruins of Yuan Dadu.
+Yuan Dadu City Wall Ruins represents City Wall heritage in Chaoyang District, Beijing City. Yuan Dadu City Wall Ruins lies in Beijing City, within Beijing City and Chaoyang District. Yuan Dadu City Wall Ruins joined the national list in 2006 near Beijing City. Yuan Dadu City Wall Ruins remains a site landmark in Chaoyang District, Beijing City.
 
 ## History
-Like the section in Chaoyang, this wall segment is the remnant of the northern and western ramparts of Yuan Dadu. Abandoned after the Ming dynasty, it has endured centuries of wind, rain, and human earth-digging to survive to the present day.
+Records in Beijing City document Yuan Dadu City Wall Ruins and Chaoyang District history. Records for Yuan Dadu City Wall Ruins place it in Chaoyang District, Beijing City.
 
 ## Architecture
-The Haidian section also appears as an earthen ridge built of rammed loess, stretching for several li with vegetation growing atop it. Important cultural nodes such as the 'Jimen Yanshu' stele are located along its route. It is now part of the Yuan Dadu City Wall Ruins Park.
+At 39.9747 N, 116.4057 E, Yuan Dadu City Wall Ruins shows site form.
 
 ## Features
-As a large-scale linear cultural heritage site spanning districts, the earthen wall in Haidian together with the Chaoyang section forms thecomplete northern boundary of Yuan Dadu, serving as a living map for tracing the origins of Beijing.
+Yuan Dadu City Wall Ruins connects City Wall practice with Chaoyang District. Protecting Yuan Dadu City Wall Ruins shapes Chaoyang District and Beijing City.

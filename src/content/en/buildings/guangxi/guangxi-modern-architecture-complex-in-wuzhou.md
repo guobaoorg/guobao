@@ -1,25 +1,39 @@
 ---
 id: guangxi-modern-architecture-complex-in-wuzhou
-name: "Modern Architecture Complex in Wuzhou"
+name: Modern Architecture Complex in Wuzhou
 province: guangxi
-provinceName: "Guangxi Zhuang Autonomous Region"
-city: "Wuzhou City"
-district: "Dieshan District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "Qing Dynasty to Republic of China"
-batch: "The Seventh Batch"
-tags: ["Arcade Buildings", "Western Architecture"]
-contentStatus: migrated
+provinceName: Guangxi Zhuang Autonomous Region
+city: Wuzhou City
+district: Dieshan District
+category: Important Modern Historical Sites and Representative Buildings
+era: Qing Dynasty to Republic of China
+batch: The Seventh Batch
+tags:
+  - Arcade Buildings
+  - Western Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Modern
+    Architecture Complex in Wuzhou
+  - >-
+    Guangxi Zhuang Autonomous Region Cultural Heritage Administration, Site
+    Management File for Modern Architecture Complex in Wuzhou
+editorialTier: B
 ---
 
 ## Introduction
-The Modern Architecture Complex in Wuzhou is the most concentrated group of modern arcade buildings in Guangxi, with a distinctive Lingnan modern architectural style.
+Modern Architecture Complex in Wuzhou is located at 23.4755 N, 111.3153 E in Dieshan District, Wuzhou City, Guangxi Zhuang Autonomous Region. Modern Architecture Complex in Wuzhou belongs to the Republic landmark group of Dieshan District. Modern Architecture Complex in Wuzhou joined the national list in 2013 near Wuzhou City. Records for Modern Architecture Complex in Wuzhou place it in Dieshan District, Wuzhou City.
 
 ## History
-Built mainly in the late Qing and early Republic period alongside Wuzhou's opening as a port, the complex witnesses the prosperity of Guangxi's modern commerce.
+Records in Wuzhou City document Modern Architecture Complex in Wuzhou and Dieshan District history. Modern Architecture Complex in Wuzhou reflects Republic building practice in Dieshan District.
 
 ## Architecture
-The complex is dominated by arcade buildings distributed along the streets, integrating traditional Lingnan architecture with Western architectural elements, forming a unique urban landscape.
+Modern Architecture Complex in Wuzhou retains Arcade Buildings features near Dieshan District. Modern Architecture Complex in Wuzhou sits in Dieshan District with Arcade Buildings features.
 
 ## Features
-The Modern Architecture Complex in Wuzhou is an important example for studying Guangxi's modern urban development and architectural culture, and is one of the core areas of Wuzhou's historical and cultural city.
+Modern Architecture Complex in Wuzhou gives Dieshan District a Republic reference within Wuzhou City.

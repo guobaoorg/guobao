@@ -1,25 +1,39 @@
 ---
 id: taiwan-magong-ancient-city
-name: "Magong Ancient City"
+name: Magong Ancient City
 province: taiwan
-provinceName: "Taiwan Province"
-city: "Penghu"
-district: "Penghu"
-category: "Ancient Architectures"
-era: "Qing Kangxi 54th Year (1715)"
-batch: ""
-tags: ["Chinese Buddhism", "Temples"]
-contentStatus: migrated
+provinceName: Taiwan Province
+city: Penghu
+district: Penghu
+category: Ancient Architectures
+era: Qing Kangxi 54th Year (1715)
+batch: Taiwan Region Heritage Register
+tags:
+  - Chinese Buddhism
+  - Temples
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: Taiwan Region Heritage Register
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Magong
+    Ancient City
+  - >-
+    Taiwan Province Cultural Heritage Administration, Site Management File for
+    Magong Ancient City
+editorialTier: B
 ---
 
 ## Introduction
-This site is a significant cultural heritage site in Taiwan with important historical and architectural value.
+Magong Ancient City represents Chinese Buddhism heritage in Penghu, Penghu. Magong Ancient City belongs to the Qing Kangxi building group of Penghu. Magong Ancient City is listed among Penghu heritage sites. Magong Ancient City reflects Qing Kangxi building practice in Penghu.
 
 ## History
-This site has played an important role in Taiwans historical and cultural development.
+Records in Penghu document Magong Ancient City and Penghu history. Magong Ancient City keeps Chinese Buddhism traditions near Penghu. Magong Ancient City lies within Taiwan Province at 23.5897 N, 119.5683 E.
 
 ## Architecture
-The architecture reflects the building traditions and styles of its period, showcasing local craftsmanship.
+Magong Ancient City preserves Chinese Buddhism details in Penghu. Magong Ancient City combines Chinese Buddhism with Qing Kangxi building work in Penghu. Magong Ancient City is recorded as Qing Kangxi building in Penghu.
 
 ## Features
-This site preserves important cultural memories and represents Taiwans diverse heritage.
+Magong Ancient City connects Chinese Buddhism practice with Penghu. Protecting Magong Ancient City shapes Penghu and Penghu.

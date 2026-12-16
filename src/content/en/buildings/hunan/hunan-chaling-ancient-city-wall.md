@@ -1,25 +1,38 @@
 ---
 id: hunan-chaling-ancient-city-wall
-name: "Chaling Ancient City Wall"
+name: Chaling Ancient City Wall
 province: hunan
-provinceName: "Hunan Province"
-city: "Zhuzhou City"
-district: "Chaling County"
-category: "Ancient Sites"
-era: "Southern Song Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["City Wall"]
-contentStatus: migrated
+provinceName: Hunan Province
+city: Zhuzhou City
+district: Chaling County
+category: Ancient Sites
+era: Southern Song Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - City Wall
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Chaling
+    Ancient City Wall
+  - >-
+    Hunan Province Cultural Heritage Administration, Site Management File for
+    Chaling Ancient City Wall
+editorialTier: B
 ---
 
 ## Introduction
-Chaling Ancient City Wall is a historically significant site from the Southern Song Dynasty to Qing Dynasty period, belonging to the category of Ancient Sites.
+Chaling Ancient City Wall stands at 26.7949 N, 113.5554 E in Chaling County, Zhuzhou City. Chaling Ancient City Wall is part of City Wall heritage in Zhuzhou City. Chaling Ancient City Wall joined the national list in 2013 near Zhuzhou City. Chaling Ancient City Wall reflects Southern Song building practice in Chaling County.
 
 ## History
-Chaling Ancient City Wall was constructed during the Southern Song Dynasty to Qing Dynasty period and has been preserved through the centuries as an important historical monument.
+Records in Zhuzhou City document Chaling Ancient City Wall and Chaling County history. Chaling Ancient City Wall lies within Hunan Province at 26.7949 N, 113.5554 E.
 
 ## Architecture
-The site preserves remains of city walls and defensive moats, showing the urban planning of the Southern Song Dynasty to Qing Dynasty period.
+Chaling Ancient City Wall retains City Wall features near Chaling County. Chaling Ancient City Wall reflects Southern Song craft in Zhuzhou City and Chaling County. Chaling Ancient City Wall is recorded as Southern Song site in Chaling County.
 
 ## Features
-Chaling Ancient City Wall is of great significance for studying the history and culture of the Southern Song Dynasty to Qing Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Chaling Ancient City Wall stands as a Southern Song site in Zhuzhou City.

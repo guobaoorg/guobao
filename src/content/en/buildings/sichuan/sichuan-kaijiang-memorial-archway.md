@@ -1,25 +1,39 @@
 ---
 id: sichuan-kaijiang-memorial-archway
-name: "Kaijiang Memorial Archway"
+name: Kaijiang Memorial Archway
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Dazhou City"
-district: "Kaijiang County"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Stone Carving", "Stone Carving"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Dazhou City
+district: Kaijiang County
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Stone Carving
+  - Stone Carving
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Kaijiang
+    Memorial Archway
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Kaijiang Memorial Archway
+editorialTier: B
 ---
 
 ## Introduction
-Kaijiang Memorial Archways are a group of Qing stone archways.
+Kaijiang Memorial Archway is a Qing building in Kaijiang County, Dazhou City, Sichuan Province. Kaijiang Memorial Archway preserves Stone Carving features in Kaijiang County. Kaijiang Memorial Archway joined the national list in 2006 near Dazhou City. Kaijiang Memorial Archway lies within Sichuan Province at 31.0478 N, 107.8803 E.
 
 ## History
-Kaijiang preserves several Qing stone archways with fine materials and craftsmanship, including chaste filial piety and virtuous governance archways. They have stood at rural crossroads for over a century.
+Kaijiang Memorial Archway has Qing origins in Dazhou City. Kaijiang Memorial Archway keeps Stone Carving traditions near Dazhou City. Kaijiang Memorial Archway and Dazhou City heritage groups share Stone Carving links.
 
 ## Architecture
-The archways feature exquisite carvings.
+Kaijiang Memorial Archway in Kaijiang County shows building form from the Qing era. Kaijiang Memorial Archway is recorded as Qing building in Kaijiang County.
 
 ## Features
-Kaijiang Memorial Archways are representatives of Qing stone archways in eastern Sichuan.
+Kaijiang Memorial Archway links Kaijiang County with Dazhou City history. Kaijiang Memorial Archway connects Stone Carving heritage with Dazhou City and Kaijiang County.

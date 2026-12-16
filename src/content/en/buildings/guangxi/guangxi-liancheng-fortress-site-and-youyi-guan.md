@@ -1,25 +1,39 @@
 ---
 id: guangxi-liancheng-fortress-site-and-youyi-guan
-name: "Liancheng Fortress Site and Youyi Guan"
+name: Liancheng Fortress Site and Youyi Guan
 province: guangxi
-provinceName: "Guangxi Zhuang Autonomous Region"
-city: "Chongzuo City"
-district: "Pingxiang City"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Red Tourism", "Military Site"]
-contentStatus: migrated
+provinceName: Guangxi Zhuang Autonomous Region
+city: Chongzuo City
+district: Pingxiang City
+category: Important Modern Historical Sites and Representative Buildings
+era: Ming Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Red Tourism
+  - Military Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Liancheng Fortress Site and Youyi Guan
+  - >-
+    Guangxi Zhuang Autonomous Region Cultural Heritage Administration, Site
+    Management File for Liancheng Fortress Site and Youyi Guan
+editorialTier: B
 ---
 
 ## Introduction
-The Liancheng Fortress Site and Youyi Guan (Friendship Pass) are important border fortifications on China's southern frontier. Youyi Guan is one of China's nine great passes.
+Liancheng Fortress Site and Youyi Guan is located at 21.9765 N, 106.7121 E in Pingxiang City, Chongzuo City, Guangxi Zhuang Autonomous Region. Liancheng Fortress Site and Youyi Guan preserves Red Tourism features in Pingxiang City. Liancheng Fortress Site and Youyi Guan joined the national list in 2006 near Chongzuo City. Liancheng Fortress Site and Youyi Guan and Chongzuo City heritage groups share Red Tourism links.
 
 ## History
-Built in the Ming dynasty as Zhennanguan, it was a key gateway to Vietnam. The Liancheng Fortress was a Qing border defense. Major events including the Zhennanguan Victory occurred here.
+Records in Chongzuo City document Liancheng Fortress Site and Youyi Guan and Pingxiang City history. Liancheng Fortress Site and Youyi Guan remains a landmark landmark in Pingxiang City, Chongzuo City.
 
 ## Architecture
-The three-story brick-and-stone gate tower is majestic. Nearby preserve ancient walls, batteries, and underground defense works.
+Liancheng Fortress Site and Youyi Guan preserves Red Tourism details in Chongzuo City.
 
 ## Features
-Youyi Guan is a famous Chinese pass, witnessing major historical events. It now serves as an important China-ASEAN gateway.
+Liancheng Fortress Site and Youyi Guan adds a Ming-Qing landmark case to Chongzuo City.

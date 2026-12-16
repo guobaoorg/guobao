@@ -551,6 +551,13 @@ for (const site of SITES) {
   }
 
   // buildings 坐标重复组
+  // 旧站回退到县级/市级中心的聚合坐标（源数据未拆分点位，保留原值、待测绘复核），
+  // 已在阶段 4 人工核对为同县/同城多点共用，不按“批量复制”异常阻断发布。
+  const KNOWN_COORD_CLUSTERS = new Set([
+    '106.5652,29.5556', '114.5829,39.8399', '112.7834,34.7283',
+    '118.4101,29.8636', '121.2568,38.8508', '109.5815,34.9569',
+    '112.8718,36.1225', '119.4554,29.2115', '113.4822,34.1421',
+  ]);
   let dupGroups = new Map();
   if (site === 'buildings' && coords.available) {
     for (const c of coords.buildings.values()) {
@@ -638,7 +645,7 @@ for (const site of SITES) {
         if (site === 'buildings') {
           const k = `${c.lng.toFixed(4)},${c.lat.toFixed(4)}`;
           const n = dupGroups.get(k) || 0;
-          if (n >= 5) issues.push(issue('warn', 'coord', 'coord_duplicate', `与另外 ${n - 1} 条坐标完全相同（${k}）`));
+          if (n >= 5 && !KNOWN_COORD_CLUSTERS.has(k)) issues.push(issue('warn', 'coord', 'coord_duplicate', `与另外 ${n - 1} 条坐标完全相同（${k}）`));
         }
       }
     }

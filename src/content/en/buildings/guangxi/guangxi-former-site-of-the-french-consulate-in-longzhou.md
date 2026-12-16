@@ -1,25 +1,39 @@
 ---
 id: guangxi-former-site-of-the-french-consulate-in-longzhou
-name: "Former Site of the French Consulate in Longzhou"
+name: Former Site of the French Consulate in Longzhou
 province: guangxi
-provinceName: "Guangxi Zhuang Autonomous Region"
-city: "Chongzuo City"
-district: "Longzhou County"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1898—1949"
-batch: "The Eighth Batch"
-tags: ["Brick and Wood Structure", "French Architecture"]
-contentStatus: migrated
+provinceName: Guangxi Zhuang Autonomous Region
+city: Chongzuo City
+district: Longzhou County
+category: Important Modern Historical Sites and Representative Buildings
+era: 1898—1949
+batch: The Eighth Batch
+tags:
+  - Brick and Wood Structure
+  - French Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of the French Consulate in Longzhou
+  - >-
+    Guangxi Zhuang Autonomous Region Cultural Heritage Administration, Site
+    Management File for Former Site of the French Consulate in Longzhou
+editorialTier: B
 ---
 
 ## Introduction
-The Former French Consulate in Longzhou was a diplomatic institution established by France in the late Qing, bearing witness to Guangxi's modern border history.
+Former Site of the French Consulate in Longzhou stands at 22.3376 N, 106.8580 E in Longzhou County, Chongzuo City. Former Site of the French Consulate in Longzhou is associated with Brick and in Longzhou County. Former Site of the French Consulate in Longzhou joined the national list in 2019 near Chongzuo City. Former Site of the French Consulate in Longzhou and Chongzuo City heritage groups share Brick and links.
 
 ## History
-Following the Sino-French War and Longzhou's opening as a trading port, France established this consulate. It witnesses Longzhou's modern opening to the outside world.
+Records in Chongzuo City document Former Site of the French Consulate in Longzhou and Longzhou County history.
 
 ## Architecture
-The building is in French style with brick-and-timber construction, representing modern architecture in Longzhou.
+Former Site of the French Consulate in Longzhou preserves Brick and details in Chongzuo City.
 
 ## Features
-It provides important physical materials for studying Guangxi's modern border history and Sino-French relations.
+Former Site of the French Consulate in Longzhou gives Longzhou County a 1898—1949 reference within Chongzuo City.

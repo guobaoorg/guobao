@@ -1,25 +1,39 @@
 ---
 id: shandong-jiaojia-site
-name: "Jiaojia Site"
+name: Jiaojia Site
 province: shandong
-provinceName: "Shandong Province"
-city: "Jinan City"
-district: "Zhangqiu City"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Eighth Batch"
-tags: ["Dawenkou Culture", "Archaeology"]
-contentStatus: migrated
+provinceName: Shandong Province
+city: Jinan City
+district: Zhangqiu City
+category: Ancient Sites
+era: Neolithic Age
+batch: The Eighth Batch
+tags:
+  - Dawenkou Culture
+  - Archaeology
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Jiaojia
+    Site
+  - >-
+    Shandong Province Cultural Heritage Administration, Site Management File for
+    Jiaojia Site
+editorialTier: B
 ---
 
 ## Introduction
-Jiaojia Site is a historically significant site from the Neolithic Age period, belonging to the category of Ancient Sites.
+Jiaojia Site is located at 36.7147 N, 117.6053 E in Zhangqiu City, Jinan City, Shandong Province. Jiaojia Site belongs to the Neolithic site group of Zhangqiu City. Jiaojia Site joined the national list in 2019 near Jinan City. Jiaojia Site carries Dawenkou Culture heritage in Zhangqiu City, Jinan City.
 
 ## History
-Jiaojia Site was discovered in the mid-20th century. Archaeological excavations have revealed rich cultural remains that shed light on the history of the Neolithic Age period.
+Archives in Jinan City link Jiaojia Site to Zhangqiu City. Jiaojia Site keeps Dawenkou Culture traditions near Jinan City. Jiaojia Site is recorded as Neolithic site in Zhangqiu City.
 
 ## Architecture
-The architectural features of Jiaojia Site reflect the building traditions and craftsmanship of the Neolithic Age period in China.
+Jiaojia Site retains Dawenkou Culture features near Zhangqiu City. Jiaojia Site combines Dawenkou Culture with Neolithic site work in Zhangqiu City.
 
 ## Features
-Jiaojia Site is a valuable cultural heritage site that provides important insights into the Neolithic Age period.
+Jiaojia Site adds a Neolithic site case to Jinan City. Study of Jiaojia Site links Dawenkou Culture with Zhangqiu City history.

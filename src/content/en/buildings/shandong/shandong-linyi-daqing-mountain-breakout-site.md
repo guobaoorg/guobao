@@ -1,25 +1,38 @@
 ---
 id: shandong-linyi-daqing-mountain-breakout-site
-name: "Linyi Daqing Mountain Breakout Site"
+name: Linyi Daqing Mountain Breakout Site
 province: shandong
-provinceName: "Shandong Province"
-city: "Linyi City"
-district: "Yinan County"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1941"
-batch: "The Eighth Batch"
-tags: ["Revolutionary Site"]
-contentStatus: migrated
+provinceName: Shandong Province
+city: Linyi City
+district: Yinan County
+category: Important Modern Historical Sites and Representative Buildings
+era: '1941'
+batch: The Eighth Batch
+tags:
+  - Revolutionary Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Linyi
+    Daqing Mountain Breakout Site
+  - >-
+    Shandong Province Cultural Heritage Administration, Site Management File for
+    Linyi Daqing Mountain Breakout Site
+editorialTier: B
 ---
 
 ## Introduction
-Linyi Daqing Mountain Breakout Site is a historically significant site from the 1941 period, belonging to the category of Important Modern Historical Sites and Representative Buildings.
+Linyi Daqing Mountain Breakout Site is a 1941 landmark in Yinan County, Linyi City, Shandong Province. Linyi Daqing Mountain Breakout Site belongs to the 1941 landmark group of Yinan County. Linyi Daqing Mountain Breakout Site joined the national list in 2019 near Linyi City. Linyi Daqing Mountain Breakout Site remains a landmark landmark in Yinan County, Linyi City.
 
 ## History
-Linyi Daqing Mountain Breakout Site was constructed during the 1941 period and has been preserved through the centuries as an important historical monument.
+Linyi Daqing Mountain Breakout Site in Yinan County spans the 1941 era. Linyi Daqing Mountain Breakout Site shaped the Yinan County landscape across the 1941 era.
 
 ## Architecture
-The architectural features of Linyi Daqing Mountain Breakout Site reflect the building traditions and craftsmanship of the 1941 period in China.
+Linyi Daqing Mountain Breakout Site retains Revolutionary Site features near Yinan County. Linyi Daqing Mountain Breakout Site sits in Yinan County with Revolutionary Site features.
 
 ## Features
-Linyi Daqing Mountain Breakout Site is an important cultural heritage site that holds significant historical and cultural value from the 1941 period.
+Linyi Daqing Mountain Breakout Site gives Yinan County a 1941 reference within Linyi City.

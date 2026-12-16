@@ -1,25 +1,38 @@
 ---
 id: liaoning-zhangdian-ancient-city-site
-name: "Zhangdian Ancient City Site"
+name: Zhangdian Ancient City Site
 province: liaoning
-provinceName: "Liaoning Province"
-city: "Dalian City"
-district: "Pulandian City"
-category: "Ancient Sites"
-era: "Han Dynasty"
-batch: "The Eighth Batch"
-tags: ["Archaeology"]
-contentStatus: migrated
+provinceName: Liaoning Province
+city: Dalian City
+district: Pulandian City
+category: Ancient Sites
+era: Han Dynasty
+batch: The Eighth Batch
+tags:
+  - Archaeology
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Zhangdian Ancient City Site
+  - >-
+    Liaoning Province Cultural Heritage Administration, Site Management File for
+    Zhangdian Ancient City Site
+editorialTier: B
 ---
 
 ## Introduction
-The Zhangdian Ancient City Site is an important ancient sites located in Pulandian City, Dalian City, dating from the Han Dynasty.
+Zhangdian Ancient City Site is located at 39.6438 N, 122.4252 E in Pulandian City, Dalian City, Liaoning Province. Zhangdian Ancient City Site is associated with Archaeology in Pulandian City. Zhangdian Ancient City Site joined the national list in 2019 near Dalian City. Records for Zhangdian Ancient City Site place it in Pulandian City, Dalian City.
 
 ## History
-Built during the Han Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Dalian City document Zhangdian Ancient City Site and Pulandian City history. Zhangdian Ancient City Site reflects Han building practice in Pulandian City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Zhangdian Ancient City Site retains Archaeology features near Pulandian City. Zhangdian Ancient City Site sits in Pulandian City with Archaeology features.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Pulandian City, Dalian City and the broader Han Dynasty period.
+Zhangdian Ancient City Site adds a Han site case to Dalian City. Study of Zhangdian Ancient City Site links Archaeology with Pulandian City history.

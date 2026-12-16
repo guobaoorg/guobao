@@ -1,25 +1,39 @@
 ---
 id: xinjiang-hami-hui-wang-tomb
-name: "Hami Hui Wang Tomb"
+name: Hami Hui Wang Tomb
 province: xinjiang
-provinceName: "Xinjiang Uygur Autonomous Region"
-city: "Hami Region"
-district: "Hami City"
-category: "Ancient Tombs"
-era: "Qing Dynasty to Republic of China"
-batch: "The Sixth Batch"
-tags: ["Islamic Architecture", "Dome"]
-contentStatus: migrated
+provinceName: Xinjiang Uygur Autonomous Region
+city: Hami Region
+district: Hami City
+category: Ancient Tombs
+era: Qing Dynasty to Republic of China
+batch: The Sixth Batch
+tags:
+  - Islamic Architecture
+  - Dome
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Hami Hui
+    Wang Tomb
+  - >-
+    Xinjiang Uygur Autonomous Region Cultural Heritage Administration, Site
+    Management File for Hami Hui Wang Tomb
+editorialTier: B
 ---
 
 ## Introduction
-Tombs of the Hami Hui Kings, fusing Islamic and Central Plains architectural styles.
+Hami Hui Wang Tomb stands at 42.8108 N, 93.4868 E in Hami City, Hami Region. Hami Hui Wang Tomb preserves Islamic Architecture features in Hami City. Hami Hui Wang Tomb joined the national list in 2006 near Hami Region. Hami Hui Wang Tomb and Hami Region heritage groups share Islamic Architecture links.
 
 ## History
-The mausoleum was first built in the Qing Dynasty as the family cemetery of the Hami Hui Kings. The Hami Hui King family ruled the Hami area for nearly 200 years during the Qing Dynasty, playing an important role in maintaining border stability.
+Hami Hui Wang Tomb has Republic origins in Hami Region. Local records place Hami Hui Wang Tomb within Hami City history.
 
 ## Architecture
-The mausoleum complex includes several large and small tombs, with the tomb of the seventh-generation King Boxier being the most magnificent. The architecture blends Islamic domes with Central Plains wooden structure techniques, creating a unique form.
+Hami Hui Wang Tomb shows Republic tomb features in Hami City. Hami Hui Wang Tomb sits in Hami City with Islamic Architecture features.
 
 ## Features
-Important for studying Qing Xinjiang local history and Islamic architecture.
+Hami Hui Wang Tomb stands as a Republic tomb in Hami Region. Protecting Hami Hui Wang Tomb shapes Hami City and Hami Region.

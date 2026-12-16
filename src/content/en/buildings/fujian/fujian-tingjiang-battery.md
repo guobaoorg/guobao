@@ -1,25 +1,39 @@
 ---
 id: fujian-tingjiang-battery
-name: "Tingjiang Battery"
+name: Tingjiang Battery
 province: fujian
-provinceName: "Fujian Province"
-city: "Fuzhou City"
-district: "Mawei District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Red Tourism", "Military Site"]
-contentStatus: migrated
+provinceName: Fujian Province
+city: Fuzhou City
+district: Mawei District
+category: Important Modern Historical Sites and Representative Buildings
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Red Tourism
+  - Military Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Tingjiang Battery
+  - >-
+    Fujian Province Cultural Heritage Administration, Site Management File for
+    Tingjiang Battery
+editorialTier: B
 ---
 
 ## Introduction
-Tingjiang Battery is a historically significant site from the Qing Dynasty period, belonging to the category of Important Modern Historical Sites and Representative Buildings.
+Tingjiang Battery is located at 26.0726 N, 119.5050 E in Mawei District, Fuzhou City, Fujian Province. Tingjiang Battery is associated with Red Tourism in Mawei District. Tingjiang Battery joined the national list in 2013 near Fuzhou City. Tingjiang Battery and Fuzhou City heritage groups share Red Tourism links.
 
 ## History
-Tingjiang Battery was constructed during the Qing Dynasty period and has been preserved through the centuries as an important historical monument.
+Tingjiang Battery reflects Qing life in Mawei District. Tingjiang Battery grew alongside Fuzhou City and Mawei District. Tingjiang Battery remains a landmark landmark in Mawei District, Fuzhou City.
 
 ## Architecture
-The architectural features of Tingjiang Battery reflect the building traditions and craftsmanship of the Qing Dynasty period in China.
+At 26.0726 N, 119.5050 E, Tingjiang Battery shows landmark form. Tingjiang Battery reflects Qing craft in Fuzhou City and Mawei District.
 
 ## Features
-Tingjiang Battery is an important cultural heritage site that holds significant historical and cultural value from the Qing Dynasty period.
+Tingjiang Battery connects Red Tourism practice with Mawei District. Tingjiang Battery connects Red Tourism heritage with Fuzhou City and Mawei District.

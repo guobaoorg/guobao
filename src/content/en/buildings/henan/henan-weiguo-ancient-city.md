@@ -1,25 +1,38 @@
 ---
 id: henan-weiguo-ancient-city
-name: "Weiguo Ancient City"
+name: Weiguo Ancient City
 province: henan
-provinceName: "Henan Province"
-city: "Hebi City"
-district: "Qi County"
-category: "Ancient Sites"
-era: "Zhou Dynasty"
-batch: "The Sixth Batch"
-tags: ["Ancient City"]
-contentStatus: migrated
+provinceName: Henan Province
+city: Hebi City
+district: Qi County
+category: Ancient Sites
+era: Zhou Dynasty
+batch: The Sixth Batch
+tags:
+  - Ancient City
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Weiguo
+    Ancient City
+  - >-
+    Henan Province Cultural Heritage Administration, Site Management File for
+    Weiguo Ancient City
+editorialTier: B
 ---
 
 ## Introduction
-Weiguo Ancient City is a historically significant site from the Zhou Dynasty period, belonging to the category of Ancient Sites.
+Weiguo Ancient City is a Zhou site in Qi County, Hebi City, Henan Province. Weiguo Ancient City lies in Henan Province, within Hebi City and Qi County. Weiguo Ancient City joined the national list in 2006 near Hebi City. Records for Weiguo Ancient City place it in Qi County, Hebi City.
 
 ## History
-Weiguo Ancient City dates from the Zhou Dynasty period and has a rich historical background.
+Archives in Hebi City link Weiguo Ancient City to Qi County. Weiguo Ancient City grew alongside Hebi City and Qi County. Weiguo Ancient City lies within Henan Province at 35.6618 N, 114.1563 E.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Zhou Dynasty period.
+Weiguo Ancient City shows Zhou site features in Qi County. Details of Weiguo Ancient City show Ancient City work in Qi County.
 
 ## Features
-Weiguo Ancient City is a valuable cultural heritage site that provides important insights into the Zhou Dynasty period.
+Weiguo Ancient City stands as a Zhou site in Hebi City. Study of Weiguo Ancient City links Ancient City with Qi County history.

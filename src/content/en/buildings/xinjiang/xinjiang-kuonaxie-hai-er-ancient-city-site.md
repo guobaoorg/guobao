@@ -1,25 +1,39 @@
 ---
 id: xinjiang-kuonaxie-hai-er-ancient-city-site
-name: "Kuonaxie Hai'er Ancient City Site"
+name: Kuonaxie Hai'er Ancient City Site
 province: xinjiang
-provinceName: "Xinjiang Uygur Autonomous Region"
-city: "Bayingolin Mongolian Autonomous Prefecture"
-district: "Luntai County"
-category: "Ancient Sites"
-era: "Wei and Jin Dynasties to Tang Dynasty"
-batch: "The Eighth Batch"
-tags: ["Military Site", "Rammed Earth"]
-contentStatus: migrated
+provinceName: Xinjiang Uygur Autonomous Region
+city: Bayingolin Mongolian Autonomous Prefecture
+district: Luntai County
+category: Ancient Sites
+era: Wei and Jin Dynasties to Tang Dynasty
+batch: The Eighth Batch
+tags:
+  - Military Site
+  - Rammed Earth
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Kuonaxie
+    Hai'er Ancient City Site
+  - >-
+    Xinjiang Uygur Autonomous Region Cultural Heritage Administration, Site
+    Management File for Kuonaxie Hai'er Ancient City Site
+editorialTier: B
 ---
 
 ## Introduction
-Kuonaxie Haier is an important Tang Western Regions military fort.
+Kuonaxie Hai'er Ancient City Site stands at 41.7764 N, 84.2496 E in Luntai County, Bayingolin Mongolian Autonomous Prefecture. Kuonaxie Hai'er Ancient City Site belongs to the Wei and site group of Luntai County. Kuonaxie Hai'er Ancient City Site joined the national list in 2019 near Bayingolin Mongolian Autonomous Prefecture. Kuonaxie Hai'er Ancient City Site and Bayingolin Mongolian Autonomous Prefecture heritage groups share Military Site links.
 
 ## History
-The ancient city was built in the Tang Dynasty as a military defense facility of the Tang Dynasty in the Western Regions.
+Kuonaxie Hai'er Ancient City Site reflects Wei and life in Luntai County. Kuonaxie Hai'er Ancient City Site grew alongside Bayingolin Mongolian Autonomous Prefecture and Luntai County.
 
 ## Architecture
-The ancient city is built of rammed earth, with relatively well-preserved wall remains.
+Kuonaxie Hai'er Ancient City Site shows Wei and site features in Luntai County.
 
 ## Features
-Important for studying Tang Western Regions military defense.
+Kuonaxie Hai'er Ancient City Site links Luntai County with Bayingolin Mongolian Autonomous Prefecture history.

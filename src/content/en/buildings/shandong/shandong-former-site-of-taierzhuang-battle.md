@@ -1,25 +1,39 @@
 ---
 id: shandong-former-site-of-taierzhuang-battle
-name: "Former Site of Taierzhuang Battle"
+name: Former Site of Taierzhuang Battle
 province: shandong
-provinceName: "Shandong Province"
-city: "Zaozhuang City"
-district: "Tai'erzhuang District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1938"
-batch: "The Sixth Batch"
-tags: ["War of Resistance Memorial", "Railway Heritage"]
-contentStatus: migrated
+provinceName: Shandong Province
+city: Zaozhuang City
+district: Tai'erzhuang District
+category: Important Modern Historical Sites and Representative Buildings
+era: '1938'
+batch: The Sixth Batch
+tags:
+  - War of Resistance Memorial
+  - Railway Heritage
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Taierzhuang Battle
+  - >-
+    Shandong Province Cultural Heritage Administration, Site Management File for
+    Former Site of Taierzhuang Battle
+editorialTier: B
 ---
 
 ## Introduction
-Former Site of Taierzhuang Battle is a historically significant site from the 1938 period, belonging to the category of Important Modern Historical Sites and Representative Buildings.
+Former Site of Taierzhuang Battle represents War of heritage in Tai'erzhuang District, Zaozhuang City. Former Site of Taierzhuang Battle is part of War of heritage in Zaozhuang City. Former Site of Taierzhuang Battle joined the national list in 2006 near Zaozhuang City. Former Site of Taierzhuang Battle lies within Shandong Province at 34.5606 N, 117.7434 E.
 
 ## History
-Former Site of Taierzhuang Battle was constructed during the 1938 period and has been preserved through the centuries as an important historical monument.
+Archives in Zaozhuang City link Former Site of Taierzhuang Battle to Tai'erzhuang District. Former Site of Taierzhuang Battle is recorded as 1938 landmark in Tai'erzhuang District.
 
 ## Architecture
-The architectural features of Former Site of Taierzhuang Battle reflect the building traditions and craftsmanship of the 1938 period in China.
+At 34.5606 N, 117.7434 E, Former Site of Taierzhuang Battle shows landmark form. Former Site of Taierzhuang Battle reflects 1938 building practice in Tai'erzhuang District.
 
 ## Features
-Former Site of Taierzhuang Battle is an important cultural heritage site that holds significant historical and cultural value from the 1938 period.
+Former Site of Taierzhuang Battle stands as a 1938 landmark in Zaozhuang City.

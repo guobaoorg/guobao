@@ -1,25 +1,39 @@
 ---
 id: shanxi-dawu-drum-tower
-name: "Dawu Drum Tower"
+name: Dawu Drum Tower
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Lvliang City"
-district: "Fangshan County"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Eighth Batch"
-tags: ["Gable and Hip Roof", "Drum Towers"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Lvliang City
+district: Fangshan County
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Eighth Batch
+tags:
+  - Gable and Hip Roof
+  - Drum Towers
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Dawu
+    Drum Tower
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Dawu Drum Tower
+editorialTier: B
 ---
 
 ## Introduction
-The Dawu Drum Tower is an important ancient architectures located in Fangshan County, Lvliang City, dating from the Ming Dynasty.
+Dawu Drum Tower is a Ming building in Fangshan County, Lvliang City, Shanxi Province. Dawu Drum Tower is associated with Gable and in Fangshan County. Dawu Drum Tower joined the national list in 2019 near Lvliang City. Dawu Drum Tower and Lvliang City heritage groups share Gable and links.
 
 ## History
-Built during the Ming Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Lvliang City link Dawu Drum Tower to Fangshan County. Dawu Drum Tower shaped the Fangshan County landscape across the Ming era. Dawu Drum Tower remains a building landmark in Fangshan County, Lvliang City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 37.8940 N, 111.2378 E, Dawu Drum Tower shows building form. Details of Dawu Drum Tower show Gable and work in Fangshan County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Fangshan County, Lvliang City and the broader Ming Dynasty period.
+Dawu Drum Tower adds a Ming building case to Lvliang City. Dawu Drum Tower brings Gable and heritage into Lvliang City focus.

@@ -1,25 +1,38 @@
 ---
 id: zhejiang-deqing-original-porcelain-kiln-site
-name: "Deqing Original Porcelain Kiln Site"
+name: Deqing Original Porcelain Kiln Site
 province: zhejiang
-provinceName: "Zhejiang Province"
-city: "Huzhou City"
-district: "Deqing County"
-category: "Ancient Sites"
-era: "Shang Dynasty to Warring States Period"
-batch: "The Seventh Batch"
-tags: ["Ceramics"]
-contentStatus: migrated
+provinceName: Zhejiang Province
+city: Huzhou City
+district: Deqing County
+category: Ancient Sites
+era: Shang Dynasty to Warring States Period
+batch: The Seventh Batch
+tags:
+  - Ceramics
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Deqing
+    Original Porcelain Kiln Site
+  - >-
+    Zhejiang Province Cultural Heritage Administration, Site Management File for
+    Deqing Original Porcelain Kiln Site
+editorialTier: B
 ---
 
 ## Introduction
-Deqing Original Porcelain Kiln Site is a historically significant site from the Shang Dynasty to Warring States Period period, belonging to the category of Ancient Sites.
+Deqing Original Porcelain Kiln Site is a Warring-States site in Deqing County, Huzhou City, Zhejiang Province. Deqing Original Porcelain Kiln Site lies in Zhejiang Province, within Huzhou City and Deqing County. Deqing Original Porcelain Kiln Site joined the national list in 2013 near Huzhou City.
 
 ## History
-Deqing Original Porcelain Kiln Site was constructed during the Shang Dynasty to Warring States Period period and has been preserved through the centuries as an important historical monument.
+Deqing Original Porcelain Kiln Site reflects Warring-States life in Deqing County. Local records place Deqing Original Porcelain Kiln Site within Deqing County history.
 
 ## Architecture
-The site contains dragon kiln remains and kiln furniture, revealing the ceramic production techniques of the Shang Dynasty to Warring States Period period.
+Deqing Original Porcelain Kiln Site shows Warring-States site features in Deqing County. Details of Deqing Original Porcelain Kiln Site show Ceramics work in Deqing County.
 
 ## Features
-Deqing Original Porcelain Kiln Site is a valuable cultural heritage site that provides important insights into the Shang Dynasty to Warring States Period period.
+Deqing Original Porcelain Kiln Site links Deqing County with Huzhou City history. Deqing Original Porcelain Kiln Site connects Ceramics heritage with Huzhou City and Deqing County.

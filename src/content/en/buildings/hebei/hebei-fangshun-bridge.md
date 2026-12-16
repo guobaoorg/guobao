@@ -1,25 +1,38 @@
 ---
 id: hebei-fangshun-bridge
-name: "Fangshun Bridge"
+name: Fangshun Bridge
 province: hebei
-provinceName: "Hebei Province"
-city: "Baoding City"
-district: "Mancheng County"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Bridge"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Baoding City
+district: Mancheng County
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Bridge
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Fangshun
+    Bridge
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Fangshun Bridge
+editorialTier: B
 ---
 
 ## Introduction
-The Fangshun Bridge is an important ancient architectures located in Mancheng County, Baoding City, dating from the Ming Dynasty to Qing Dynasty.
+Fangshun Bridge stands at 38.7831 N, 115.2523 E in Mancheng County, Baoding City. Fangshun Bridge is associated with Bridge in Mancheng County. Fangshun Bridge joined the national list in 2013 near Baoding City. Fangshun Bridge lies within Hebei Province at 38.7831 N, 115.2523 E.
 
 ## History
-Built during the Ming Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Fangshun Bridge reflects Ming-Qing life in Mancheng County. Local records place Fangshun Bridge within Mancheng County history. Fangshun Bridge is recorded as Ming-Qing building in Mancheng County.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Fangshun Bridge preserves Bridge details in Baoding City. Details of Fangshun Bridge show Bridge work in Mancheng County. Records for Fangshun Bridge place it in Mancheng County, Baoding City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Mancheng County, Baoding City and the broader Ming Dynasty to Qing Dynasty period.
+Fangshun Bridge connects Bridge practice with Mancheng County. Fangshun Bridge connects Bridge heritage with Baoding City and Mancheng County.

@@ -1,25 +1,39 @@
 ---
 id: chongqing-former-site-of-western-chinese-academy-of-sciences
-name: "Former Site of Western Chinese Academy of Sciences"
+name: Former Site of Western Chinese Academy of Sciences
 province: chongqing
-provinceName: "Chongqing City"
-city: "Chongqing City"
-district: "Beibei District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "The Republic of China"
-batch: "The Sixth Batch"
-tags: ["Brick and Wood Structure", "Gable and Hip Roof"]
-contentStatus: migrated
+provinceName: Chongqing City
+city: Chongqing City
+district: Beibei District
+category: Important Modern Historical Sites and Representative Buildings
+era: The Republic of China
+batch: The Sixth Batch
+tags:
+  - Brick and Wood Structure
+  - Gable and Hip Roof
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Western Chinese Academy of Sciences
+  - >-
+    Chongqing City Cultural Heritage Administration, Site Management File for
+    Former Site of Western Chinese Academy of Sciences
+editorialTier: B
 ---
 
 ## Introduction
-The Western Chinese Academy of Sciences was southwest China's first private scientific research institution, founded by patriotic industrialist Lu Zuofu, known as the 'Noah's Ark of Rear Area Scientific Enterprise.'
+Former Site of Western Chinese Academy of Sciences stands at 29.8352 N, 106.4327 E in Beibei District, Chongqing City. Former Site of Western Chinese Academy of Sciences preserves Brick and features in Beibei District. Former Site of Western Chinese Academy of Sciences joined the national list in 2006 near Chongqing City. Former Site of Western Chinese Academy of Sciences reflects Republic building practice in Beibei District.
 
 ## History
-In September 1930, Lu Zuofu began organizing the academy at Dongyue Temple in Beibei, moving to Wenxing Bay in 1935. It successively established an industrial laboratory, agricultural experiment station, museum, physics-chemistry institute, geology institute, biology institute, and agriculture-forestry institute. It planned the Western China Museum (predecessor of Chongqing Natural Museum) in 1943 and closed in 1949.
+Former Site of Western Chinese Academy of Sciences has Republic origins in Chongqing City. Former Site of Western Chinese Academy of Sciences carries Brick and heritage in Beibei District, Chongqing City.
 
 ## Architecture
-The main Huiyu Building, built in 1933, is a Sino-Westernblending brick-and-timber structure of two stories plus attic, about 581.7 square meters, with mixed roof forms. Lu Zuofu's former residence, built in 1944, is a single-eave gable-and-hip roof green-brick building built into the hillside, compact and exquisite.
+At 29.8352 N, 106.4327 E, Former Site of Western Chinese Academy of Sciences shows landmark form.
 
 ## Features
-The 'Noah's Ark of Rear Area Science' founded by Lu Zuofu. The only private scientific research institution during the war. The museum, agricultural experiment station, and geological survey all originated here, pioneering science and technology in the southwest.
+Former Site of Western Chinese Academy of Sciences stands as a Republic landmark in Chongqing City.

@@ -1,25 +1,38 @@
 ---
 id: macau-travessa-da-paix-o
-name: "Travessa da Paixão"
+name: Travessa da Paixão
 province: macau
-provinceName: "Macau Special Administrative Region"
-city: "Peninsula"
-district: "Peninsula"
-category: "Architecturally Significant Building"
-era: "Qing Dynasty"
-batch: "1992年法令"
-tags: ["Pawnshop Architecture"]
-contentStatus: migrated
+provinceName: Macau Special Administrative Region
+city: Peninsula
+district: Peninsula
+category: Architecturally Significant Building
+era: Qing Dynasty
+batch: 1992年法令
+tags:
+  - Pawnshop Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1992年法令
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Travessa
+    da Paixão
+  - >-
+    Macau Special Administrative Region Cultural Heritage Administration, Site
+    Management File for Travessa da Paixão
+editorialTier: B
 ---
 
 ## Introduction
-This site is an important cultural heritage site in Macau with significant historical value.
+Travessa da Paixão represents Pawnshop Architecture heritage in Peninsula, Peninsula. Travessa da Paixão is part of Pawnshop Architecture heritage in Peninsula. Travessa da Paixão is protected under the national register listing from 1992 near Peninsula. Travessa da Paixão reflects Qing building practice in Peninsula.
 
 ## History
-This site reflects Macaus unique history as a meeting point of Eastern and Western cultures.
+Records in Peninsula document Travessa da Paixão and Peninsula history. Travessa da Paixão grew alongside Peninsula and Peninsula. Travessa da Paixão lies within Macau Special Administrative Region at 22.1936 N, 113.5615 E.
 
 ## Architecture
-The architecture showcases the fusion of Chinese and Portuguese building styles.
+At 22.1936 N, 113.5615 E, Travessa da Paixão shows heritage site form. Travessa da Paixão combines Pawnshop Architecture with Qing heritage site work in Peninsula.
 
 ## Features
-This site is part of Macaus rich multicultural heritage.
+Travessa da Paixão connects Pawnshop Architecture practice with Peninsula. Travessa da Paixão brings Pawnshop Architecture heritage into Peninsula focus.

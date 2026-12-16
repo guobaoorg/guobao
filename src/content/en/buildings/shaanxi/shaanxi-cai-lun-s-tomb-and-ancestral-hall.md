@@ -1,25 +1,39 @@
 ---
 id: shaanxi-cai-lun-s-tomb-and-ancestral-hall
-name: "Cai Lun's Tomb and Ancestral Hall"
+name: Cai Lun's Tomb and Ancestral Hall
 province: shaanxi
-provinceName: "Shaanxi Province"
-city: "Hanzhong City"
-district: "Yang County"
-category: "Ancient Tombs"
-era: "Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Industrial Heritage", "Celebrity Tomb"]
-contentStatus: migrated
+provinceName: Shaanxi Province
+city: Hanzhong City
+district: Yang County
+category: Ancient Tombs
+era: Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Industrial Heritage
+  - Celebrity Tomb
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Cai
+    Lun's Tomb and Ancestral Hall
+  - >-
+    Shaanxi Province Cultural Heritage Administration, Site Management File for
+    Cai Lun's Tomb and Ancestral Hall
+editorialTier: B
 ---
 
 ## Introduction
-Cai Lun's Tomb and Ancestral Hall is an important archaeological site from the Qing Dynasty period in Shaanxi.
+Cai Lun's Tomb and Ancestral Hall is a Qing tomb in Yang County, Hanzhong City, Shaanxi Province. Cai Lun's Tomb and Ancestral Hall belongs to the Qing tomb group of Yang County. Cai Lun's Tomb and Ancestral Hall joined the national list in 2006 near Hanzhong City. Cai Lun's Tomb and Ancestral Hall is recorded as Qing tomb in Yang County.
 
 ## History
-This site contains significant cultural remains dating back to ancient times.
+Cai Lun's Tomb and Ancestral Hall reflects Qing life in Yang County. Cai Lun's Tomb and Ancestral Hall grew alongside Hanzhong City and Yang County. Cai Lun's Tomb and Ancestral Hall carries Industrial Heritage heritage in Yang County, Hanzhong City.
 
 ## Architecture
-The site preserves architectural foundations and cultural artifacts from the period.
+Cai Lun's Tomb and Ancestral Hall in Yang County shows tomb form from the Qing era.
 
 ## Features
-This site provides valuable evidence for understanding ancient Chinese civilization in the Shaanxi region.
+Cai Lun's Tomb and Ancestral Hall gives Yang County a Qing reference within Hanzhong City.

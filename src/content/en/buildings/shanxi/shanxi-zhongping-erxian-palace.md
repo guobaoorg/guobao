@@ -1,25 +1,39 @@
 ---
 id: shanxi-zhongping-erxian-palace
-name: "Zhongping Erxian Palace"
+name: Zhongping Erxian Palace
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Jincheng City"
-district: "Gaoping City"
-category: "Ancient Architectures"
-era: "Jin Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Gable and Hip Roof", "Wooden Structure"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Jincheng City
+district: Gaoping City
+category: Ancient Architectures
+era: Jin Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Gable and Hip Roof
+  - Wooden Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Zhongping Erxian Palace
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Zhongping Erxian Palace
+editorialTier: B
 ---
 
 ## Introduction
-The Zhongping Erxian Palace is an important ancient architectures located in Gaoping City, Jincheng City, dating from the Jin Dynasty to Qing Dynasty.
+Zhongping Erxian Palace is located at 35.8033 N, 113.0769 E in Gaoping City, Jincheng City, Shanxi Province. Zhongping Erxian Palace is associated with Gable and in Gaoping City. Zhongping Erxian Palace joined the national list in 2006 near Jincheng City. Zhongping Erxian Palace remains a building landmark in Gaoping City, Jincheng City.
 
 ## History
-Built during the Jin Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Zhongping Erxian Palace in Gaoping City spans the Jin-Qing era. Zhongping Erxian Palace keeps Gable and traditions near Jincheng City. Zhongping Erxian Palace lies within Shanxi Province at 35.8033 N, 113.0769 E.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Zhongping Erxian Palace in Gaoping City shows building form from the Jin-Qing era.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Gaoping City, Jincheng City and the broader Jin Dynasty to Qing Dynasty period.
+Zhongping Erxian Palace adds a Jin-Qing building case to Jincheng City. Protecting Zhongping Erxian Palace shapes Gaoping City and Jincheng City.

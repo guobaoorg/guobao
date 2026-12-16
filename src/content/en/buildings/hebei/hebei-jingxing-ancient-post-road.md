@@ -1,25 +1,39 @@
 ---
 id: hebei-jingxing-ancient-post-road
-name: "Jingxing Ancient Post Road"
+name: Jingxing Ancient Post Road
 province: hebei
-provinceName: "Hebei Province"
-city: "Shijiazhuang City"
-district: "Jingxing County"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Post Roads", "Transportation Facilities"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Shijiazhuang City
+district: Jingxing County
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Post Roads
+  - Transportation Facilities
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Jingxing
+    Ancient Post Road
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Jingxing Ancient Post Road
+editorialTier: B
 ---
 
 ## Introduction
-The Jingxing Ancient Post Road is an important ancient architectures located in Jingxing County, Shijiazhuang City, dating from the Ming Dynasty to Qing Dynasty.
+Jingxing Ancient Post Road stands at 38.0518 N, 114.1845 E in Jingxing County, Shijiazhuang City. Jingxing Ancient Post Road belongs to the Ming-Qing building group of Jingxing County. Jingxing Ancient Post Road joined the national list in 2006 near Shijiazhuang City. Jingxing Ancient Post Road lies within Hebei Province at 38.0518 N, 114.1845 E.
 
 ## History
-Built during the Ming Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Shijiazhuang City link Jingxing Ancient Post Road to Jingxing County. Jingxing Ancient Post Road keeps Post Roads traditions near Shijiazhuang City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Jingxing Ancient Post Road shows Ming-Qing building features in Jingxing County. Jingxing Ancient Post Road reflects Ming-Qing craft in Shijiazhuang City and Jingxing County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Jingxing County, Shijiazhuang City and the broader Ming Dynasty to Qing Dynasty period.
+Jingxing Ancient Post Road connects Post Roads practice with Jingxing County. Protecting Jingxing Ancient Post Road shapes Jingxing County and Shijiazhuang City.

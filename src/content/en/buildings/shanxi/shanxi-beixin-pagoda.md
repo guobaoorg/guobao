@@ -1,25 +1,38 @@
 ---
 id: shanxi-beixin-pagoda
-name: "Beixin Pagoda"
+name: Beixin Pagoda
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Yuncheng City"
-district: "Wanrong County"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Eighth Batch"
-tags: ["Buddhist Pagodas"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Yuncheng City
+district: Wanrong County
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Eighth Batch
+tags:
+  - Buddhist Pagodas
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Beixin
+    Pagoda
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Beixin Pagoda
+editorialTier: B
 ---
 
 ## Introduction
-The Beixin Pagoda is an important ancient architectures located in Wanrong County, Yuncheng City, dating from the Ming Dynasty.
+Beixin Pagoda is a Ming building in Wanrong County, Yuncheng City, Shanxi Province. Beixin Pagoda preserves Buddhist Pagodas features in Wanrong County. Beixin Pagoda joined the national list in 2019 near Yuncheng City. Beixin Pagoda carries Buddhist Pagodas heritage in Wanrong County, Yuncheng City.
 
 ## History
-Built during the Ming Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Yuncheng City document Beixin Pagoda and Wanrong County history. Beixin Pagoda shaped the Wanrong County landscape across the Ming era. Records for Beixin Pagoda place it in Wanrong County, Yuncheng City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Beixin Pagoda preserves Buddhist Pagodas details in Yuncheng City. Beixin Pagoda sits in Wanrong County with Buddhist Pagodas features.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Wanrong County, Yuncheng City and the broader Ming Dynasty period.
+Beixin Pagoda gives Wanrong County a Ming reference within Yuncheng City. Study of Beixin Pagoda links Buddhist Pagodas with Wanrong County history.

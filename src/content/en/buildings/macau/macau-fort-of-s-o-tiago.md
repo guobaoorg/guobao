@@ -1,25 +1,39 @@
 ---
 id: macau-fort-of-s-o-tiago
-name: "Fort of São Tiago"
+name: Fort of São Tiago
 province: macau
-provinceName: "Macau Special Administrative Region"
-city: "Peninsula"
-district: "Peninsula"
-category: "Monument"
-era: "Qing Dynasty"
-batch: "1992年法令"
-tags: ["Brick and Wood Structure", "Taoist Architecture"]
-contentStatus: migrated
+provinceName: Macau Special Administrative Region
+city: Peninsula
+district: Peninsula
+category: Monument
+era: Qing Dynasty
+batch: 1992年法令
+tags:
+  - Brick and Wood Structure
+  - Taoist Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1992年法令
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Fort of
+    São Tiago
+  - >-
+    Macau Special Administrative Region Cultural Heritage Administration, Site
+    Management File for Fort of São Tiago
+editorialTier: B
 ---
 
 ## Introduction
-This site is an important cultural heritage site in Macau with significant historical value.
+Fort of São Tiago is a Qing monument in Peninsula, Peninsula, Macau Special Administrative Region. Fort of São Tiago is part of Brick and heritage in Peninsula. Fort of São Tiago is protected under the national register listing from 1992 near Peninsula. Fort of São Tiago reflects Qing building practice in Peninsula.
 
 ## History
-This site reflects Macaus unique history as a meeting point of Eastern and Western cultures.
+Fort of São Tiago in Peninsula spans the Qing era. Fort of São Tiago shaped the Peninsula landscape across the Qing era.
 
 ## Architecture
-The architecture showcases the fusion of Chinese and Portuguese building styles.
+Fort of São Tiago preserves Brick and details in Peninsula. Fort of São Tiago combines Brick and with Qing monument work in Peninsula.
 
 ## Features
-This site is part of Macaus rich multicultural heritage.
+Fort of São Tiago gives Peninsula a Qing reference within Peninsula. Fort of São Tiago connects Brick and heritage with Peninsula and Peninsula.

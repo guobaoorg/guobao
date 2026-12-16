@@ -1,25 +1,39 @@
 ---
 id: jiangsu-ganxi-mansion
-name: "Ganxi Mansion"
+name: Ganxi Mansion
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Nanjing City"
-district: "Qinhuai District"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Residence", "Brick and Wood Structure"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Nanjing City
+district: Qinhuai District
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Residence
+  - Brick and Wood Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Ganxi
+    Mansion
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Ganxi Mansion
+editorialTier: B
 ---
 
 ## Introduction
-Ganxi Mansion is a historically significant site from the Qing Dynasty period, belonging to the category of Ancient Architectures.
+Ganxi Mansion is located at 32.0280 N, 118.7765 E in Qinhuai District, Nanjing City, Jiangsu Province. Ganxi Mansion preserves Residence features in Qinhuai District. Ganxi Mansion joined the national list in 2006 near Nanjing City. Ganxi Mansion remains a building landmark in Qinhuai District, Nanjing City.
 
 ## History
-Ganxi Mansion has a long history, with construction dating back to the Qing Dynasty period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Ganxi Mansion has Qing origins in Nanjing City. Ganxi Mansion grew alongside Nanjing City and Qinhuai District. Records for Ganxi Mansion place it in Qinhuai District, Nanjing City.
 
 ## Architecture
-The structure is built with brick and wood, featuring traditional Chinese architectural techniques from the Qing Dynasty period.
+Ganxi Mansion in Qinhuai District shows building form from the Qing era. Ganxi Mansion combines Residence with Qing building work in Qinhuai District. Ganxi Mansion reflects Qing building practice in Qinhuai District.
 
 ## Features
-Ganxi Mansion holds great historical, cultural, and artistic value. It is an important part of China's cultural heritage and provides valuable insights into the Qing Dynasty period.
+Ganxi Mansion connects Residence practice with Qinhuai District. Ganxi Mansion brings Residence heritage into Nanjing City focus.

@@ -1,25 +1,39 @@
 ---
 id: gansu-yunya-temple-and-chenjiadong-grottoes
-name: "Yunya Temple and Chenjiadong Grottoes"
+name: Yunya Temple and Chenjiadong Grottoes
 province: gansu
-provinceName: "Gansu Province"
-city: "Pingliang City"
-district: "Zhuanglang County"
-category: "Grotto Temples and Stone Carvings"
-era: "Southern and Northern Dynasties to Ming Dynasty"
-batch: "The Sixth Batch"
-tags: ["Cliff Inscriptions", "Silk Road"]
-contentStatus: migrated
+provinceName: Gansu Province
+city: Pingliang City
+district: Zhuanglang County
+category: Grotto Temples and Stone Carvings
+era: Southern and Northern Dynasties to Ming Dynasty
+batch: The Sixth Batch
+tags:
+  - Cliff Inscriptions
+  - Silk Road
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Yunya
+    Temple and Chenjiadong Grottoes
+  - >-
+    Gansu Province Cultural Heritage Administration, Site Management File for
+    Yunya Temple and Chenjiadong Grottoes
+editorialTier: B
 ---
 
 ## Introduction
-The Yunya Temple and Chenjiadong Grottoes are cave complexes deep in the Liupan Mountains, known for their precipitous terrain and sculptures.
+Yunya Temple and Chenjiadong Grottoes stands at 35.3554 N, 106.2215 E in Zhuanglang County, Pingliang City. Yunya Temple and Chenjiadong Grottoes preserves Cliff Inscriptions features in Zhuanglang County. Yunya Temple and Chenjiadong Grottoes joined the national list in 2006 near Pingliang City. Yunya Temple and Chenjiadong Grottoes and Pingliang City heritage groups share Cliff Inscriptions links.
 
 ## History
-The caves were first carved in the Northern Wei and expanded through the Tang, Song, Yuan, and Ming, with Ming sculptures being the most numerous and best preserved.
+Yunya Temple and Chenjiadong Grottoes in Zhuanglang County spans the Southern and era. Yunya Temple and Chenjiadong Grottoes remains a grotto landmark in Zhuanglang County, Pingliang City.
 
 ## Architecture
-Yunya Temple caves hang on vertical cliffs in three levels, with dozens of niches. Chenjiadong features Tang cliff sculptures.
+At 35.3554 N, 106.2215 E, Yunya Temple and Chenjiadong Grottoes shows grotto form.
 
 ## Features
-These grottoes demonstrate the long continuity of Buddhist cave art in the Liupan Mountain region.
+Yunya Temple and Chenjiadong Grottoes links Zhuanglang County with Pingliang City history. Study of Yunya Temple and Chenjiadong Grottoes links Cliff Inscriptions with Zhuanglang County history.

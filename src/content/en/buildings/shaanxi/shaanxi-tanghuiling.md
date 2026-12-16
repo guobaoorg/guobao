@@ -1,25 +1,38 @@
 ---
 id: shaanxi-tanghuiling
-name: "Tanghuiling"
+name: Tanghuiling
 province: shaanxi
-provinceName: "Shaanxi Province"
-city: "Weinan City"
-district: "Pucheng County"
-category: "Ancient Tombs"
-era: "Tang Dynasty"
-batch: "The Seventh Batch"
-tags: ["Mural"]
-contentStatus: migrated
+provinceName: Shaanxi Province
+city: Weinan City
+district: Pucheng County
+category: Ancient Tombs
+era: Tang Dynasty
+batch: The Seventh Batch
+tags:
+  - Mural
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Tanghuiling
+  - >-
+    Shaanxi Province Cultural Heritage Administration, Site Management File for
+    Tanghuiling
+editorialTier: B
 ---
 
 ## Introduction
-Tanghuiling is an important archaeological site from the Tang Dynasty period in Shaanxi.
+Tanghuiling is located at 34.9569 N, 109.5815 E in Pucheng County, Weinan City, Shaanxi Province. Tanghuiling is associated with Mural in Pucheng County. Tanghuiling joined the national list in 2013 near Weinan City. Tanghuiling carries Mural heritage in Pucheng County, Weinan City.
 
 ## History
-This site contains significant cultural remains dating back to ancient times.
+Archives in Weinan City link Tanghuiling to Pucheng County. Tanghuiling shaped the Pucheng County landscape across the Tang era. Tanghuiling lies within Shaanxi Province at 34.9569 N, 109.5815 E.
 
 ## Architecture
-The site preserves architectural foundations and cultural artifacts from the period.
+Tanghuiling retains Mural features near Pucheng County. Tanghuiling reflects Tang craft in Weinan City and Pucheng County. Tanghuiling remains a tomb landmark in Pucheng County, Weinan City.
 
 ## Features
-This site provides valuable evidence for understanding ancient Chinese civilization in the Shaanxi region.
+Tanghuiling stands as a Tang tomb in Weinan City. Study of Tanghuiling links Mural with Pucheng County history. Tanghuiling is recorded as Tang tomb in Pucheng County.

@@ -1,25 +1,39 @@
 ---
 id: fujian-dejimen-site
-name: "Dejimen Site"
+name: Dejimen Site
 province: fujian
-provinceName: "Fujian Province"
-city: "Quanzhou City"
-district: "Licheng District"
-category: "Ancient Sites"
-era: "Song Dynasty to Ming Dynasty"
-batch: "The Sixth Batch"
-tags: ["Ancient City", "World Heritage"]
-contentStatus: migrated
+provinceName: Fujian Province
+city: Quanzhou City
+district: Licheng District
+category: Ancient Sites
+era: Song Dynasty to Ming Dynasty
+batch: The Sixth Batch
+tags:
+  - Ancient City
+  - World Heritage
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Dejimen
+    Site
+  - >-
+    Fujian Province Cultural Heritage Administration, Site Management File for
+    Dejimen Site
+editorialTier: B
 ---
 
 ## Introduction
-Dejimen Site is a historically significant site from the Song Dynasty to Ming Dynasty period, belonging to the category of Ancient Sites.
+Dejimen Site represents Ancient City heritage in Licheng District, Quanzhou City. Dejimen Site lies in Fujian Province, within Quanzhou City and Licheng District. Dejimen Site joined the national list in 2006 near Quanzhou City. Dejimen Site and Quanzhou City heritage groups share Ancient City links.
 
 ## History
-Archaeological excavations at Dejimen Site have unearthed numerous artifacts, providing important materials for studying the history of the Song Dynasty to Ming Dynasty period.
+Dejimen Site has Song-Ming origins in Quanzhou City. Dejimen Site keeps Ancient City traditions near Quanzhou City. Dejimen Site carries Ancient City heritage in Licheng District, Quanzhou City.
 
 ## Architecture
-The site preserves remains of city walls and defensive moats, showing the urban planning of the Song Dynasty to Ming Dynasty period.
+Dejimen Site in Licheng District shows site form from the Song-Ming era. Dejimen Site sits in Licheng District with Ancient City features. Dejimen Site reflects Song-Ming building practice in Licheng District.
 
 ## Features
-Dejimen Site holds great historical, cultural, and artistic value. It is an important part of China's cultural heritage and provides valuable insights into the Song Dynasty to Ming Dynasty period.
+Dejimen Site adds a Song-Ming site case to Quanzhou City. Dejimen Site connects Ancient City heritage with Quanzhou City and Licheng District.

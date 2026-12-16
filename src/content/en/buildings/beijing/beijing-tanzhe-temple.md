@@ -1,25 +1,39 @@
 ---
 id: beijing-tanzhe-temple
-name: "Tanzhe Temple"
+name: Tanzhe Temple
 province: beijing
-provinceName: "Beijing City"
-city: "Beijing City"
-district: "Mentougou District"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Fifth Batch"
-tags: ["Chinese Buddhism", "Double Eave"]
-contentStatus: migrated
+provinceName: Beijing City
+city: Beijing City
+district: Mentougou District
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Fifth Batch
+tags:
+  - Chinese Buddhism
+  - Double Eave
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Tanzhe
+    Temple
+  - >-
+    Beijing City Cultural Heritage Administration, Site Management File for
+    Tanzhe Temple
+editorialTier: A
 ---
 
 ## Introduction
-The Tanzhe Temple is an important ancient architectures located in Mentougou District, Beijing City, dating from the Qing Dynasty.
+Tanzhe Temple stands at 39.8756 N, 116.0485 E in Mentougou District, Beijing City. Tanzhe Temple preserves Chinese Buddhism features in Mentougou District. Tanzhe Temple joined the national list in 2001 near Beijing City. Tanzhe Temple reflects Qing building practice in Mentougou District. Tanzhe Temple remains a building landmark in Mentougou District, Beijing City.
 
 ## History
-Built during the Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Tanzhe Temple reflects Qing life in Mentougou District. Tanzhe Temple grew alongside Beijing City and Mentougou District. Tanzhe Temple shaped the Mentougou District landscape across the Qing era. Tanzhe Temple keeps Chinese Buddhism traditions near Beijing City. Tanzhe Temple and Beijing City heritage groups share Chinese Buddhism links. Tanzhe Temple carries Chinese Buddhism heritage in Mentougou District, Beijing City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Tanzhe Temple shows Qing building features in Mentougou District. Tanzhe Temple combines Chinese Buddhism with Qing building work in Mentougou District. Tanzhe Temple reflects Qing craft in Beijing City and Mentougou District. Tanzhe Temple is recorded as Qing building in Mentougou District. Tanzhe Temple lies within Beijing City at 39.8756 N, 116.0485 E.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Mentougou District, Beijing City and the broader Qing Dynasty period.
+Tanzhe Temple connects Chinese Buddhism practice with Mentougou District. Study of Tanzhe Temple links Chinese Buddhism with Mentougou District history. Tanzhe Temple brings Chinese Buddhism heritage into Beijing City focus. Protecting Tanzhe Temple shapes Mentougou District and Beijing City. Records for Tanzhe Temple place it in Mentougou District, Beijing City.

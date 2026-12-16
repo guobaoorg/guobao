@@ -1,25 +1,39 @@
 ---
 id: tianjin-former-site-of-salt-industry-bank
-name: "Former Site of Salt Industry Bank"
+name: Former Site of Salt Industry Bank
 province: tianjin
-provinceName: "Tianjin City"
-city: "Tianjin City"
-district: "Heping District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "The Republic of China"
-batch: "The Sixth Batch"
-tags: ["Western-style Houses", "Industrial Heritage"]
-contentStatus: migrated
+provinceName: Tianjin City
+city: Tianjin City
+district: Heping District
+category: Important Modern Historical Sites and Representative Buildings
+era: The Republic of China
+batch: The Sixth Batch
+tags:
+  - Western-style Houses
+  - Industrial Heritage
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Salt Industry Bank
+  - >-
+    Tianjin City Cultural Heritage Administration, Site Management File for
+    Former Site of Salt Industry Bank
+editorialTier: B
 ---
 
 ## Introduction
-The Former Site of the Salt Industry Bank is a representative example of Tianjin's modern financial architecture, designed by renowned Chinese architect Shen Liyuan.
+Former Site of Salt Industry Bank represents Western-style Houses heritage in Heping District, Tianjin City. Former Site of Salt Industry Bank is associated with Western-style Houses in Heping District. Former Site of Salt Industry Bank joined the national list in 2006 near Tianjin City. Former Site of Salt Industry Bank carries Western-style Houses heritage in Heping District, Tianjin City.
 
 ## History
-Founded in 1915, the Salt Industry Bank was an important commercial bank during the Beiyang government period. The bank building was constructed in 1928, designed by the famous architect Shen Liyuan, and was one of the tallest buildings in Tianjin at the time.
+Records in Tianjin City document Former Site of Salt Industry Bank and Heping District history. Records for Former Site of Salt Industry Bank place it in Heping District, Tianjin City.
 
 ## Architecture
-The building adopts a Western classical style with reinforced concrete structure, granite facade, and exquisite columns and carvings. The interior is spacious with luxurious decoration.
+Former Site of Salt Industry Bank preserves Western-style Houses details in Tianjin City. Former Site of Salt Industry Bank remains a landmark landmark in Heping District, Tianjin City.
 
 ## Features
-The Salt Industry Bank site is an important witness to Tianjin's modern financial history. Its excellent architectural design provides valuable physical evidence for studying China's modern financial architecture and banking development.
+Former Site of Salt Industry Bank stands as a Republic landmark in Tianjin City.

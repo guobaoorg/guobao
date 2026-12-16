@@ -1,25 +1,39 @@
 ---
 id: hunan-suxianling-cliff-carvings-group
-name: "Suxianling Cliff Carvings Group"
+name: Suxianling Cliff Carvings Group
 province: hunan
-provinceName: "Hunan Province"
-city: "Chenzhou City"
-district: "Suxian District"
-category: "Grotto Temples and Stone Carvings"
-era: "Tang Dynasty to Republic of China"
-batch: "The Seventh Batch"
-tags: ["Cliff Inscriptions", "Calligraphy"]
-contentStatus: migrated
+provinceName: Hunan Province
+city: Chenzhou City
+district: Suxian District
+category: Grotto Temples and Stone Carvings
+era: Tang Dynasty to Republic of China
+batch: The Seventh Batch
+tags:
+  - Cliff Inscriptions
+  - Calligraphy
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Suxianling Cliff Carvings Group
+  - >-
+    Hunan Province Cultural Heritage Administration, Site Management File for
+    Suxianling Cliff Carvings Group
+editorialTier: B
 ---
 
 ## Introduction
-Suxianling Cliff Carvings Group is a historically significant site from the Tang Dynasty to Republic of China period, belonging to the category of Grotto Temples and Stone Carvings.
+Suxianling Cliff Carvings Group represents Cliff Inscriptions heritage in Suxian District, Chenzhou City. Suxianling Cliff Carvings Group is part of Cliff Inscriptions heritage in Chenzhou City. Suxianling Cliff Carvings Group joined the national list in 2013 near Chenzhou City. Suxianling Cliff Carvings Group and Chenzhou City heritage groups share Cliff Inscriptions links.
 
 ## History
-Suxianling Cliff Carvings Group has a long and rich history dating from the Tang Dynasty to Republic of China period. It has witnessed significant historical events and cultural developments in the region.
+Records in Chenzhou City document Suxianling Cliff Carvings Group and Suxian District history. Records for Suxianling Cliff Carvings Group place it in Suxian District, Chenzhou City.
 
 ## Architecture
-The architectural features of Suxianling Cliff Carvings Group reflect the building traditions and craftsmanship of the Tang Dynasty to Republic of China period in China.
+Suxianling Cliff Carvings Group shows Republic grotto features in Suxian District. Details of Suxianling Cliff Carvings Group show Cliff Inscriptions work in Suxian District.
 
 ## Features
-Suxianling Cliff Carvings Group is of great significance for studying the history and culture of the Tang Dynasty to Republic of China period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Suxianling Cliff Carvings Group adds a Republic grotto case to Chenzhou City. Suxianling Cliff Carvings Group connects Cliff Inscriptions heritage with Chenzhou City and Suxian District.

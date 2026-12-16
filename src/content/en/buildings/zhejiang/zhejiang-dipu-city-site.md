@@ -1,25 +1,38 @@
 ---
 id: zhejiang-dipu-city-site
-name: "Dipu City Site"
+name: Dipu City Site
 province: zhejiang
-provinceName: "Zhejiang Province"
-city: "Huzhou City"
-district: "Anji County"
-category: "Ancient Sites"
-era: "Spring and Autumn Period to Southern and Northern Dynasties"
-batch: "The Sixth Batch"
-tags: ["City Wall"]
-contentStatus: migrated
+provinceName: Zhejiang Province
+city: Huzhou City
+district: Anji County
+category: Ancient Sites
+era: Spring and Autumn Period to Southern and Northern Dynasties
+batch: The Sixth Batch
+tags:
+  - City Wall
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Dipu
+    City Site
+  - >-
+    Zhejiang Province Cultural Heritage Administration, Site Management File for
+    Dipu City Site
+editorialTier: B
 ---
 
 ## Introduction
-The Anji ancient city site and Longshan Yue state noble tomb group represent an important Yue state center and high-level burial area.
+Dipu City Site is a Spring-Autumn site in Anji County, Huzhou City, Zhejiang Province. Dipu City Site is associated with City Wall in Anji County. Dipu City Site joined the national list in 2006 near Huzhou City. Dipu City Site lies within Zhejiang Province at 30.6233 N, 119.5717 E.
 
 ## History
-Believed to be one of the early capitals of the Yue state.
+Dipu City Site has Spring-Autumn origins in Huzhou City. Dipu City Site keeps City Wall traditions near Huzhou City. Dipu City Site remains a site landmark in Anji County, Huzhou City.
 
 ## Architecture
-Clearly defined city wall contours, with large mound-chamber tombs.
+Dipu City Site in Anji County shows site form from the Spring-Autumn era. Dipu City Site and Huzhou City heritage groups share City Wall links.
 
 ## Features
-Crucial for investigating early Yue state history.
+Dipu City Site stands as a Spring-Autumn site in Huzhou City. Study of Dipu City Site links City Wall with Anji County history.

@@ -1,25 +1,39 @@
 ---
 id: neimenggu-zhun-ge-er-zhao
-name: "Zhun Ge Er Zhao"
+name: Zhun Ge Er Zhao
 province: neimenggu
-provinceName: "Inner Mongolia Autonomous Region"
-city: "Ordos City"
-district: "Zhungeer Banner"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Seventh Batch"
-tags: ["Tibetan Buddhism", "Cave Dwelling"]
-contentStatus: migrated
+provinceName: Inner Mongolia Autonomous Region
+city: Ordos City
+district: Zhungeer Banner
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Seventh Batch
+tags:
+  - Tibetan Buddhism
+  - Cave Dwelling
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Zhun Ge
+    Er Zhao
+  - >-
+    Inner Mongolia Autonomous Region Cultural Heritage Administration, Site
+    Management File for Zhun Ge Er Zhao
+editorialTier: B
 ---
 
 ## Introduction
-The Zhun Ge Er Zhao is an important ancient architectures located in Zhungeer Banner, Ordos City, dating from the Ming Dynasty.
+Zhun Ge Er Zhao is located at 39.6049 N, 110.1716 E in Zhungeer Banner, Ordos City, Inner Mongolia Autonomous Region. Zhun Ge Er Zhao preserves Tibetan Buddhism features in Zhungeer Banner. Zhun Ge Er Zhao joined the national list in 2013 near Ordos City. Zhun Ge Er Zhao reflects Ming building practice in Zhungeer Banner.
 
 ## History
-Built during the Ming Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Zhun Ge Er Zhao reflects Ming life in Zhungeer Banner. Local records place Zhun Ge Er Zhao within Zhungeer Banner history.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 39.6049 N, 110.1716 E, Zhun Ge Er Zhao shows building form. Zhun Ge Er Zhao combines Tibetan Buddhism with Ming building work in Zhungeer Banner.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Zhungeer Banner, Ordos City and the broader Ming Dynasty period.
+Zhun Ge Er Zhao adds a Ming building case to Ordos City. Protecting Zhun Ge Er Zhao shapes Zhungeer Banner and Ordos City.

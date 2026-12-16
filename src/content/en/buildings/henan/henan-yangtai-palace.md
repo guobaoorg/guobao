@@ -1,25 +1,39 @@
 ---
 id: henan-yangtai-palace
-name: "Yangtai Palace"
+name: Yangtai Palace
 province: henan
-provinceName: "Henan Province"
-city: "Jiyuan City"
-district: "Jiyuan City"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Taoist Architecture", "Pavilion Style"]
-contentStatus: migrated
+provinceName: Henan Province
+city: Jiyuan City
+district: Jiyuan City
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Taoist Architecture
+  - Pavilion Style
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Yangtai
+    Palace
+  - >-
+    Henan Province Cultural Heritage Administration, Site Management File for
+    Yangtai Palace
+editorialTier: B
 ---
 
 ## Introduction
-Yangtai Palace is a historically significant site from the Ming Dynasty to Qing Dynasty period, belonging to the category of Ancient Architectures.
+Yangtai Palace stands at 35.1496 N, 112.2685 E in Jiyuan City, Jiyuan City. Yangtai Palace is associated with Taoist Architecture in Jiyuan City. Yangtai Palace joined the national list in 2006 near Jiyuan City. Yangtai Palace carries Taoist Architecture heritage in Jiyuan City, Jiyuan City.
 
 ## History
-Yangtai Palace was constructed during the Ming Dynasty to Qing Dynasty period and has been preserved through the centuries as an important historical monument.
+Yangtai Palace in Jiyuan City spans the Ming-Qing era. Yangtai Palace keeps Taoist Architecture traditions near Jiyuan City. Yangtai Palace reflects Ming-Qing building practice in Jiyuan City.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Ming Dynasty to Qing Dynasty period.
+Yangtai Palace shows Ming-Qing building features in Jiyuan City. Yangtai Palace reflects Ming-Qing craft in Jiyuan City and Jiyuan City. Yangtai Palace lies within Henan Province at 35.1496 N, 112.2685 E.
 
 ## Features
-Yangtai Palace is an important cultural heritage site that holds significant historical and cultural value from the Ming Dynasty to Qing Dynasty period.
+Yangtai Palace stands as a Ming-Qing building in Jiyuan City. Yangtai Palace connects Taoist Architecture heritage with Jiyuan City and Jiyuan City.

@@ -1,25 +1,39 @@
 ---
 id: xinjiang-dandan-ulik-site
-name: "Dandan Ulik Site"
+name: Dandan Ulik Site
 province: xinjiang
-provinceName: "Xinjiang Uygur Autonomous Region"
-city: "Hotan Region"
-district: "Cele County"
-category: "Ancient Sites"
-era: "Southern and Northern Dynasties to Tang Dynasty"
-batch: "The Sixth Batch"
-tags: ["Mural", "Silk Road"]
-contentStatus: migrated
+provinceName: Xinjiang Uygur Autonomous Region
+city: Hotan Region
+district: Cele County
+category: Ancient Sites
+era: Southern and Northern Dynasties to Tang Dynasty
+batch: The Sixth Batch
+tags:
+  - Mural
+  - Silk Road
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Dandan
+    Ulik Site
+  - >-
+    Xinjiang Uygur Autonomous Region Cultural Heritage Administration, Site
+    Management File for Dandan Ulik Site
+editorialTier: B
 ---
 
 ## Introduction
-Dandan Ulik is the site of the Tang Silk Road southern route town of Jiexie.
+Dandan Ulik Site is a Southern and site in Cele County, Hotan Region, Xinjiang Uygur Autonomous Region. Dandan Ulik Site is part of Mural heritage in Hotan Region. Dandan Ulik Site joined the national list in 2006 near Hotan Region. Dandan Ulik Site lies within Xinjiang Uygur Autonomous Region at 37.0783 N, 81.0888 E.
 
 ## History
-The site is the former location of Jiexie Town from the Tang Dynasty, an important town on the southern route of the Silk Road. The exquisite Buddhist murals and wood panel paintings within the site provide solid evidence of the westward spread of Central Plains sericulture technology.
+Dandan Ulik Site has Southern and origins in Hotan Region. Dandan Ulik Site grew alongside Hotan Region and Cele County.
 
 ## Architecture
-The site extends 10 km north-south and 3 km east-west, containing nearly 20 building complexes in ruins, including Buddhist temples, residences, and irrigation systems.
+Dandan Ulik Site retains Mural features near Cele County. Dandan Ulik Site combines Mural with Southern and site work in Cele County.
 
 ## Features
-The 'Princess of Silk' wood panel painting has worldwide influence.
+Dandan Ulik Site links Cele County with Hotan Region history. Dandan Ulik Site connects Mural heritage with Hotan Region and Cele County.

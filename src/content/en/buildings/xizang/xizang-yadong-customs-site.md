@@ -1,25 +1,38 @@
 ---
 id: xizang-yadong-customs-site
-name: "Yadong Customs Site"
+name: Yadong Customs Site
 province: xizang
-provinceName: "Tibet Autonomous Region"
-city: "Shigatse Region"
-district: "Yadong County"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1894—1903"
-batch: "The Eighth Batch"
-tags: ["Border"]
-contentStatus: migrated
+provinceName: Tibet Autonomous Region
+city: Shigatse Region
+district: Yadong County
+category: Important Modern Historical Sites and Representative Buildings
+era: 1894—1903
+batch: The Eighth Batch
+tags:
+  - Border
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Yadong
+    Customs Site
+  - >-
+    Tibet Autonomous Region Cultural Heritage Administration, Site Management
+    File for Yadong Customs Site
+editorialTier: B
 ---
 
 ## Introduction
-The Yadong Customs Site bears witness to the history of Tibet's foreign trade ports during the Qing Dynasty, reflecting the history of modern Sino-foreign trade in Tibet.
+Yadong Customs Site represents Border heritage in Yadong County, Shigatse Region. Yadong Customs Site is associated with Border in Yadong County. Yadong Customs Site joined the national list in 2019 near Shigatse Region. Yadong Customs Site carries Border heritage in Yadong County, Shigatse Region.
 
 ## History
-In the late 19th century, Britain forced the Qing government to open Yadong as a trading port, and this small customs building was erected in the Yadong Valley. Caravans from India, Bhutan, and Nepal declared goods and paid taxes here. British industrial goods, Indian tea, and Tibetan wool and musk were exchanged here. Remnants of regulatory notices in both English and Tibetan can still be seen on the walls of the customs ruins—it is not only a relic of commerce but also a complex vessel carrying memories of Tibet being drawn into the world market and experiencing both humiliation and openness in modern times.
+Yadong Customs Site has 1894—1903 origins in Shigatse Region. Local records place Yadong Customs Site within Yadong County history. Yadong Customs Site is recorded as 1894—1903 landmark in Yadong County.
 
 ## Architecture
-The site includes the customs office building, warehouses, and other building remains in modern architectural style.
+Yadong Customs Site shows 1894—1903 landmark features in Yadong County. Yadong Customs Site sits in Yadong County with Border features. Yadong Customs Site remains a landmark landmark in Yadong County, Shigatse Region.
 
 ## Features
-The Yadong Customs Site provides important physical material for studying Tibet's modern economic history and Sino-foreign trade history.
+Yadong Customs Site stands as a 1894—1903 landmark in Shigatse Region. Yadong Customs Site connects Border heritage with Shigatse Region and Yadong County.

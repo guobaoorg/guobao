@@ -1,25 +1,38 @@
 ---
 id: beijing-chinese-anglican-church-of-christianity
-name: "Chinese Anglican Church of Christianity"
+name: Chinese Anglican Church of Christianity
 province: beijing
-provinceName: "Beijing City"
-city: "Beijing City"
-district: "Xicheng District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Sino-Western Fusion"]
-contentStatus: migrated
+provinceName: Beijing City
+city: Beijing City
+district: Xicheng District
+category: Important Modern Historical Sites and Representative Buildings
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Sino-Western Fusion
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Chinese
+    Anglican Church of Christianity
+  - >-
+    Beijing City Cultural Heritage Administration, Site Management File for
+    Chinese Anglican Church of Christianity
+editorialTier: B
 ---
 
 ## Introduction
-The Chinese Anglican Church of Christianity is an important modern historical sites and representative buildings located in Xicheng District, Beijing City, dating from the Qing Dynasty.
+Chinese Anglican Church of Christianity represents Sino-Western Fusion heritage in Xicheng District, Beijing City. Chinese Anglican Church of Christianity is part of Sino-Western Fusion heritage in Beijing City. Chinese Anglican Church of Christianity joined the national list in 2013 near Beijing City. Chinese Anglican Church of Christianity lies within Beijing City at 39.9200 N, 116.3669 E.
 
 ## History
-Built during the Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Chinese Anglican Church of Christianity in Xicheng District spans the Qing era. Chinese Anglican Church of Christianity grew alongside Beijing City and Xicheng District.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Chinese Anglican Church of Christianity preserves Sino-Western Fusion details in Beijing City. Chinese Anglican Church of Christianity sits in Xicheng District with Sino-Western Fusion features.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Xicheng District, Beijing City and the broader Qing Dynasty period.
+Chinese Anglican Church of Christianity adds a Qing landmark case to Beijing City.

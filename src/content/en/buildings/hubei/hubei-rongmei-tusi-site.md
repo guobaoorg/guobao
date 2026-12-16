@@ -1,25 +1,38 @@
 ---
 id: hubei-rongmei-tusi-site
-name: "Rongmei Tusi Site"
+name: Rongmei Tusi Site
 province: hubei
-provinceName: "Hubei Province"
-city: "Enshi Tujia and Miao Autonomous Prefecture"
-district: "Hefeng County"
-category: "Ancient Sites"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Government Office"]
-contentStatus: migrated
+provinceName: Hubei Province
+city: Enshi Tujia and Miao Autonomous Prefecture
+district: Hefeng County
+category: Ancient Sites
+era: Ming Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Government Office
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Rongmei
+    Tusi Site
+  - >-
+    Hubei Province Cultural Heritage Administration, Site Management File for
+    Rongmei Tusi Site
+editorialTier: B
 ---
 
 ## Introduction
-Rongmei Tusi Site is a historically significant site from the Ming Dynasty to Qing Dynasty period, belonging to the category of Ancient Sites.
+Rongmei Tusi Site represents Government Office heritage in Hefeng County, Enshi Tujia and Miao Autonomous Prefecture. Rongmei Tusi Site is associated with Government Office in Hefeng County. Rongmei Tusi Site joined the national list in 2006 near Enshi Tujia and Miao Autonomous Prefecture. Rongmei Tusi Site and Enshi Tujia and Miao Autonomous Prefecture heritage groups share Government Office links.
 
 ## History
-Rongmei Tusi Site dates from the Ming Dynasty to Qing Dynasty period and has a rich historical background.
+Archives in Enshi Tujia and Miao Autonomous Prefecture link Rongmei Tusi Site to Hefeng County.
 
 ## Architecture
-The architectural features of Rongmei Tusi Site reflect the building traditions and craftsmanship of the Ming Dynasty to Qing Dynasty period in China.
+Rongmei Tusi Site retains Government Office features near Hefeng County. Details of Rongmei Tusi Site show Government Office work in Hefeng County.
 
 ## Features
-Rongmei Tusi Site is a valuable cultural heritage site that provides important insights into the Ming Dynasty to Qing Dynasty period.
+Rongmei Tusi Site connects Government Office practice with Hefeng County. Rongmei Tusi Site connects Government Office heritage with Enshi Tujia and Miao Autonomous Prefecture and Hefeng County.

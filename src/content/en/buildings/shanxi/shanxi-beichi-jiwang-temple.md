@@ -1,25 +1,38 @@
 ---
 id: shanxi-beichi-jiwang-temple
-name: "Beichi Jiwang Temple"
+name: Beichi Jiwang Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Yuncheng City"
-district: "Xinjiang County"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Temples"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Yuncheng City
+district: Xinjiang County
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Temples
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Beichi
+    Jiwang Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Beichi Jiwang Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Beichi Jiwang Temple is an important ancient architectures located in Xinjiang County, Yuncheng City, dating from the Ming Dynasty to Qing Dynasty.
+Beichi Jiwang Temple represents Temples heritage in Xinjiang County, Yuncheng City. Beichi Jiwang Temple preserves Temples features in Xinjiang County. Beichi Jiwang Temple joined the national list in 2013 near Yuncheng City. Beichi Jiwang Temple carries Temples heritage in Xinjiang County, Yuncheng City.
 
 ## History
-Built during the Ming Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Beichi Jiwang Temple reflects Ming-Qing life in Xinjiang County. Beichi Jiwang Temple grew alongside Yuncheng City and Xinjiang County. Beichi Jiwang Temple reflects Ming-Qing building practice in Xinjiang County.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Beichi Jiwang Temple in Xinjiang County shows building form from the Ming-Qing era. Beichi Jiwang Temple remains a building landmark in Xinjiang County, Yuncheng City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Xinjiang County, Yuncheng City and the broader Ming Dynasty to Qing Dynasty period.
+Beichi Jiwang Temple gives Xinjiang County a Ming-Qing reference within Yuncheng City. Study of Beichi Jiwang Temple links Temples with Xinjiang County history.

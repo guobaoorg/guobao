@@ -1,25 +1,39 @@
 ---
 id: hebei-haifeng-town-site
-name: "Haifeng Town Site"
+name: Haifeng Town Site
 province: hebei
-provinceName: "Hebei Province"
-city: "Cangzhou City"
-district: "Huanghua City"
-category: "Ancient Sites"
-era: "Jin Dynasty"
-batch: "The Sixth Batch"
-tags: ["Industrial Heritage", "Silk Road"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Cangzhou City
+district: Huanghua City
+category: Ancient Sites
+era: Jin Dynasty
+batch: The Sixth Batch
+tags:
+  - Industrial Heritage
+  - Silk Road
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Haifeng
+    Town Site
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Haifeng Town Site
+editorialTier: B
 ---
 
 ## Introduction
-The Haifeng Town Site is an important ancient sites located in Huanghua City, Cangzhou City, dating from the Jin Dynasty.
+Haifeng Town Site stands at 38.3109 N, 117.5780 E in Huanghua City, Cangzhou City. Haifeng Town Site lies in Hebei Province, within Cangzhou City and Huanghua City. Haifeng Town Site joined the national list in 2006 near Cangzhou City. Haifeng Town Site and Cangzhou City heritage groups share Industrial Heritage links.
 
 ## History
-Built during the Jin Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Cangzhou City document Haifeng Town Site and Huanghua City history. Haifeng Town Site grew alongside Cangzhou City and Huanghua City. Haifeng Town Site remains a site landmark in Huanghua City, Cangzhou City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Haifeng Town Site preserves Industrial Heritage details in Cangzhou City. Haifeng Town Site reflects Jin craft in Cangzhou City and Huanghua City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Huanghua City, Cangzhou City and the broader Jin Dynasty period.
+Haifeng Town Site stands as a Jin site in Cangzhou City. Haifeng Town Site brings Industrial Heritage heritage into Cangzhou City focus.

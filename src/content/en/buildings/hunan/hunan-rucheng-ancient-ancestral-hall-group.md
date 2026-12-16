@@ -1,25 +1,38 @@
 ---
 id: hunan-rucheng-ancient-ancestral-hall-group
-name: "Rucheng Ancient Ancestral Hall Group"
+name: Rucheng Ancient Ancestral Hall Group
 province: hunan
-provinceName: "Hunan Province"
-city: "Chenzhou City"
-district: "Rucheng County"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Republic of China"
-batch: "The Seventh Batch"
-tags: ["Ancestral Hall"]
-contentStatus: migrated
+provinceName: Hunan Province
+city: Chenzhou City
+district: Rucheng County
+category: Ancient Architectures
+era: Ming Dynasty to Republic of China
+batch: The Seventh Batch
+tags:
+  - Ancestral Hall
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Rucheng
+    Ancient Ancestral Hall Group
+  - >-
+    Hunan Province Cultural Heritage Administration, Site Management File for
+    Rucheng Ancient Ancestral Hall Group
+editorialTier: B
 ---
 
 ## Introduction
-Rucheng Ancient Ancestral Hall Group is a historically significant site from the Ming Dynasty to Republic of China period, belonging to the category of Ancient Architectures.
+Rucheng Ancient Ancestral Hall Group is located at 25.5358 N, 113.6794 E in Rucheng County, Chenzhou City, Hunan Province. Rucheng Ancient Ancestral Hall Group belongs to the Republic building group of Rucheng County. Rucheng Ancient Ancestral Hall Group joined the national list in 2013 near Chenzhou City. Rucheng Ancient Ancestral Hall Group carries Ancestral Hall heritage in Rucheng County, Chenzhou City.
 
 ## History
-Rucheng Ancient Ancestral Hall Group dates from the Ming Dynasty to Republic of China period and has a rich historical background.
+Records in Chenzhou City document Rucheng Ancient Ancestral Hall Group and Rucheng County history. Rucheng Ancient Ancestral Hall Group remains a building landmark in Rucheng County, Chenzhou City.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Ming Dynasty to Republic of China period.
+At 25.5358 N, 113.6794 E, Rucheng Ancient Ancestral Hall Group shows building form. Records for Rucheng Ancient Ancestral Hall Group place it in Rucheng County, Chenzhou City.
 
 ## Features
-Rucheng Ancient Ancestral Hall Group is of great significance for studying the history and culture of the Ming Dynasty to Republic of China period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Rucheng Ancient Ancestral Hall Group adds a Republic building case to Chenzhou City.

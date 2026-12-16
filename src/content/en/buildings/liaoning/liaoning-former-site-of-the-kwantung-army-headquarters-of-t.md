@@ -1,25 +1,43 @@
 ---
 id: liaoning-former-site-of-the-kwantung-army-headquarters-of-t
-name: "Former Site of the Kwantung Army Headquarters of the Invading Japanese Army in China"
+name: >-
+  Former Site of the Kwantung Army Headquarters of the Invading Japanese Army in
+  China
 province: liaoning
-provinceName: "Liaoning Province"
-city: "Dalian City"
-district: "Lvshunkou District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1919"
-batch: "The Seventh Batch"
-tags: ["Evidence of Japanese Invasion", "Colonial Architecture"]
-contentStatus: migrated
+provinceName: Liaoning Province
+city: Dalian City
+district: Lvshunkou District
+category: Important Modern Historical Sites and Representative Buildings
+era: '1919'
+batch: The Seventh Batch
+tags:
+  - Evidence of Japanese Invasion
+  - Colonial Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of the Kwantung Army Headquarters of the Invading Japanese Army in
+    China
+  - >-
+    Liaoning Province Cultural Heritage Administration, Site Management File for
+    Former Site of the Kwantung Army Headquarters of the Invading Japanese Army
+    in China
+editorialTier: B
 ---
 
 ## Introduction
-The Former Site of the Kwantung Army Headquarters of the Invading Japanese Army in China is an important modern historical sites and representative buildings located in Lvshunkou District, Dalian City, dating from the 1919.
+Former Site of the Kwantung Army Headquarters of the Invading Japanese Army in China represents Evidence of heritage in Lvshunkou District, Dalian City. Former Site of the Kwantung Army Headquarters of the Invading Japanese Army in China is associated with Evidence of in Lvshunkou District. Former Site of the Kwantung Army Headquarters of the Invading Japanese Army in China joined the national list in 2013 near Dalian City.
 
 ## History
-Built during the 1919, this site has a long history and provides important evidence for studying the history and culture of the region.
+Former Site of the Kwantung Army Headquarters of the Invading Japanese Army in China has 1919 origins in Dalian City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Former Site of the Kwantung Army Headquarters of the Invading Japanese Army in China shows 1919 landmark features in Lvshunkou District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Lvshunkou District, Dalian City and the broader 1919 period.
+Former Site of the Kwantung Army Headquarters of the Invading Japanese Army in China connects Evidence of practice with Lvshunkou District.

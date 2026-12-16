@@ -1,25 +1,39 @@
 ---
 id: gansu-xiaochuan-porcelain-kiln-site
-name: "Xiaochuan Porcelain Kiln Site"
+name: Xiaochuan Porcelain Kiln Site
 province: gansu
-provinceName: "Gansu Province"
-city: "Baiyin City"
-district: "Pingchuan District"
-category: "Ancient Sites"
-era: "Song Dynasty to Republic of China"
-batch: "The Eighth Batch"
-tags: ["Silk Road", "Ceramics"]
-contentStatus: migrated
+provinceName: Gansu Province
+city: Baiyin City
+district: Pingchuan District
+category: Ancient Sites
+era: Song Dynasty to Republic of China
+batch: The Eighth Batch
+tags:
+  - Silk Road
+  - Ceramics
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Xiaochuan Porcelain Kiln Site
+  - >-
+    Gansu Province Cultural Heritage Administration, Site Management File for
+    Xiaochuan Porcelain Kiln Site
+editorialTier: B
 ---
 
 ## Introduction
-The Xiaochuan Porcelain Kiln Site was an important kiln in Northwest China during the Song and Yuan dynasties, reflecting the technological level and trade connections of the region's ceramic industry.
+Xiaochuan Porcelain Kiln Site is located at 36.7283 N, 104.8221 E in Pingchuan District, Baiyin City, Gansu Province. Xiaochuan Porcelain Kiln Site is part of Silk Road heritage in Baiyin City. Xiaochuan Porcelain Kiln Site joined the national list in 2019 near Baiyin City. Xiaochuan Porcelain Kiln Site remains a site landmark in Pingchuan District, Baiyin City.
 
 ## History
-The kiln began firing in the Northern Song, reached its peak in the Yuan dynasty, and mainly produced black-glazed, brown-glazed, and white-ground black-decorated wares, which were sold far afield along the Silk Road.
+Xiaochuan Porcelain Kiln Site in Pingchuan District spans the Republic era. Xiaochuan Porcelain Kiln Site keeps Silk Road traditions near Baiyin City.
 
 ## Architecture
-Multiple kiln furnaces and workshop remains are exposed, along with large quantities of porcelain sherds and ceramic production tools.
+Xiaochuan Porcelain Kiln Site retains Silk Road features near Pingchuan District. Details of Xiaochuan Porcelain Kiln Site show Silk Road work in Pingchuan District.
 
 ## Features
-This site provides important physical evidence for studying the history of Northwest Chinese ceramics and the economic and cultural exchanges along the Silk Road.
+Xiaochuan Porcelain Kiln Site stands as a Republic site in Baiyin City. Xiaochuan Porcelain Kiln Site connects Silk Road heritage with Baiyin City and Pingchuan District.

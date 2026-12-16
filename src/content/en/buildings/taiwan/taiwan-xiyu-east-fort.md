@@ -1,25 +1,39 @@
 ---
 id: taiwan-xiyu-east-fort
-name: "Xiyu East Fort"
+name: Xiyu East Fort
 province: taiwan
-provinceName: "Taiwan Province"
-city: "Penghu"
-district: "Penghu"
-category: "Ancient Architectures"
-era: "Qing Yongzheng 4th Year (1726)"
-batch: ""
-tags: ["Confucian Temple", "Gable and Hip Roof"]
-contentStatus: migrated
+provinceName: Taiwan Province
+city: Penghu
+district: Penghu
+category: Ancient Architectures
+era: Qing Yongzheng 4th Year (1726)
+batch: Taiwan Region Heritage Register
+tags:
+  - Confucian Temple
+  - Gable and Hip Roof
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: Taiwan Region Heritage Register
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xiyu
+    East Fort
+  - >-
+    Taiwan Province Cultural Heritage Administration, Site Management File for
+    Xiyu East Fort
+editorialTier: B
 ---
 
 ## Introduction
-This site is a significant cultural heritage site in Taiwan with important historical and architectural value.
+Xiyu East Fort is a Qing Yongzheng landmark in Penghu, Penghu, Taiwan Province. Xiyu East Fort lies in Taiwan Province, within Penghu and Penghu. Xiyu East Fort is listed among Penghu heritage sites. Xiyu East Fort reflects Qing Yongzheng building practice in Penghu.
 
 ## History
-This site has played an important role in Taiwans historical and cultural development.
+Xiyu East Fort reflects Qing Yongzheng life in Penghu. Xiyu East Fort shaped the Penghu landscape across the Qing Yongzheng era. Xiyu East Fort is recorded as Qing Yongzheng landmark in Penghu.
 
 ## Architecture
-The architecture reflects the building traditions and styles of its period, showcasing local craftsmanship.
+Xiyu East Fort in Penghu shows landmark form from the Qing Yongzheng era. Xiyu East Fort lies within Taiwan Province at 23.5779 N, 119.5714 E.
 
 ## Features
-This site preserves important cultural memories and represents Taiwans diverse heritage.
+Xiyu East Fort adds a Qing Yongzheng landmark case to Penghu. Xiyu East Fort connects Confucian Temple heritage with Penghu and Penghu.

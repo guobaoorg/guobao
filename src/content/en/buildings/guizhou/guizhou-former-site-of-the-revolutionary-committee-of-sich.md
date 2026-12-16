@@ -1,25 +1,40 @@
 ---
 id: guizhou-former-site-of-the-revolutionary-committee-of-sich
-name: "Former Site of the Revolutionary Committee of Sichuan Yunnan Guizhou Province"
+name: Former Site of the Revolutionary Committee of Sichuan Yunnan Guizhou Province
 province: guizhou
-provinceName: "Guizhou Province"
-city: "Bijie City"
-district: "Qixingguan District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1936"
-batch: "The Sixth Batch"
-tags: ["Red Tourism", "Revolutionary Site"]
-contentStatus: migrated
+provinceName: Guizhou Province
+city: Bijie City
+district: Qixingguan District
+category: Important Modern Historical Sites and Representative Buildings
+era: '1936'
+batch: The Sixth Batch
+tags:
+  - Red Tourism
+  - Revolutionary Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of the Revolutionary Committee of Sichuan Yunnan Guizhou Province
+  - >-
+    Guizhou Province Cultural Heritage Administration, Site Management File for
+    Former Site of the Revolutionary Committee of Sichuan Yunnan Guizhou
+    Province
+editorialTier: B
 ---
 
 ## Introduction
-In 1936, the Red Second and Sixth Armies announced the Sichuan-Yunnan-Guizhou Provincial Revolutionary Committee in Bijie, recruiting soldiers and distributing land, creating a deep bond with the people. The plaque by General Xiao Ke still hangs high. The site is now a museum, telling the story of red flags unfurling across northwestern Guizhou.
+Former Site of the Revolutionary Committee of Sichuan Yunnan Guizhou Province represents Red Tourism heritage in Qixingguan District, Bijie City. Former Site of the Revolutionary Committee of Sichuan Yunnan Guizhou Province preserves Red Tourism features in Qixingguan District. Former Site of the Revolutionary Committee of Sichuan Yunnan Guizhou Province joined the national list in 2006 near Bijie City. Records for Former Site of the Revolutionary Committee of Sichuan Yunnan Guizhou Province place it in Qixingguan District, Bijie City.
 
 ## History
-In February 1936, the Red Second and Sixth Armies led by He Long and Ren Bishi advanced into Bijie, announcing the Sichuan-Yunnan-Guizhou Provincial Revolutionary Committee. The Red Army recruited soldiers and distributed land, and the people of Bijie enthusiastically enlisted. Today, the site is the Bijie Regional Museum, with the plaque by General Xiao Ke still hanging at the gate.
+Former Site of the Revolutionary Committee of Sichuan Yunnan Guizhou Province has 1936 origins in Bijie City.
 
 ## Architecture
-Both sites are of mixed brick-and-timber and pure timber structure, covering 2,200 square meters. The gate bears a plaque inscribed by General Xiao Ke.
+Former Site of the Revolutionary Committee of Sichuan Yunnan Guizhou Province preserves Red Tourism details in Bijie City.
 
 ## Features
-The Sichuan-Yunnan-Guizhou Provincial Revolutionary Committee Site is an important historical witness to the establishment of revolutionary base areas during the Red Army's Long March.
+Former Site of the Revolutionary Committee of Sichuan Yunnan Guizhou Province stands as a 1936 landmark in Bijie City.

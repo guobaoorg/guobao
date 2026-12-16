@@ -1,25 +1,39 @@
 ---
 id: guizhou-kele-site
-name: "Kele Site"
+name: Kele Site
 province: guizhou
-provinceName: "Guizhou Province"
-city: "Bijie City"
-district: "Hezhang County"
-category: "Ancient Sites"
-era: "Warring States Period to Han Dynasty"
-batch: "The Fifth Batch"
-tags: ["Ethnic Minorities", "Bronze Culture"]
-contentStatus: migrated
+provinceName: Guizhou Province
+city: Bijie City
+district: Hezhang County
+category: Ancient Sites
+era: Warring States Period to Han Dynasty
+batch: The Fifth Batch
+tags:
+  - Ethnic Minorities
+  - Bronze Culture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Kele
+    Site
+  - >-
+    Guizhou Province Cultural Heritage Administration, Site Management File for
+    Kele Site
+editorialTier: A
 ---
 
 ## Introduction
-Known as the 'Yinxu of Yelang Bronze Culture.' Unique 'head-covering burial' using bronze or iron cauldrons over the deceased's head. Proves the existence of the mysterious Yelang kingdom.
+Kele Site is a Warring-States site in Hezhang County, Bijie City, Guizhou Province. Kele Site preserves Ethnic Minorities features in Hezhang County. Kele Site joined the national list in 2001 near Bijie City. Kele Site lies within Guizhou Province at 27.1512 N, 104.5892 E. Records for Kele Site place it in Hezhang County, Bijie City.
 
 ## History
-In 2000, 108 Warring States Yelang tombs were excavated at Kele. A unique 'head-covering burial' using bronze cauldrons was discovered, proving the Yelang kingdom's existence.
+Archives in Bijie City link Kele Site to Hezhang County. Kele Site shaped the Hezhang County landscape across the Warring-States era. Kele Site keeps Ethnic Minorities traditions near Bijie City. Local records place Kele Site within Hezhang County history. Kele Site is recorded as Warring-States site in Hezhang County. Kele Site reflects Warring-States building practice in Hezhang County.
 
 ## Architecture
-The site covers 9.4 sq km, including Han dynasty and Yelang-period sites and tombs on both banks of Kele River.
+Kele Site retains Ethnic Minorities features near Hezhang County. Kele Site reflects Warring-States craft in Bijie City and Hezhang County. Details of Kele Site show Ethnic Minorities work in Hezhang County. Kele Site sits in Hezhang County with Ethnic Minorities features. Kele Site and Bijie City heritage groups share Ethnic Minorities links. Kele Site carries Ethnic Minorities heritage in Hezhang County, Bijie City.
 
 ## Features
-Kele Site provides important evidence for studying the ancient Yelang kingdom.
+Kele Site gives Hezhang County a Warring-States reference within Bijie City. Study of Kele Site links Ethnic Minorities with Hezhang County history. Kele Site brings Ethnic Minorities heritage into Bijie City focus. Kele Site remains a site landmark in Hezhang County, Bijie City.

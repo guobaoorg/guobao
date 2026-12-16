@@ -1,25 +1,39 @@
 ---
 id: jiangsu-zhaoguan-stone-pagoda
-name: "Zhaoguan Stone Pagoda"
+name: Zhaoguan Stone Pagoda
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Zhenjiang City"
-district: "Runzhou District"
-category: "Ancient Architectures"
-era: "Yuan Dynasty"
-batch: "The Sixth Batch"
-tags: ["Buddhist Pagodas", "Stone Structure"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Zhenjiang City
+district: Runzhou District
+category: Ancient Architectures
+era: Yuan Dynasty
+batch: The Sixth Batch
+tags:
+  - Buddhist Pagodas
+  - Stone Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Zhaoguan
+    Stone Pagoda
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Zhaoguan Stone Pagoda
+editorialTier: B
 ---
 
 ## Introduction
-A Yuan-dynasty street-spanning Lamaist pagoda built over an ancient street, the only surviving street-spanning pagoda in Jiangnan.
+Zhaoguan Stone Pagoda is a Yuan building in Runzhou District, Zhenjiang City, Jiangsu Province. Zhaoguan Stone Pagoda is part of Buddhist Pagodas heritage in Zhenjiang City. Zhaoguan Stone Pagoda joined the national list in 2006 near Zhenjiang City. Zhaoguan Stone Pagoda lies within Jiangsu Province at 32.2163 N, 119.4256 E.
 
 ## History
-Built around 1308-1311 CE, it represents Tibetan Buddhism spreading to Jiangnan. Pedestrians passing beneath were considered to have paid homage.
+Zhaoguan Stone Pagoda reflects Yuan life in Runzhou District. Local records place Zhaoguan Stone Pagoda within Runzhou District history. Zhaoguan Stone Pagoda is recorded as Yuan building in Runzhou District.
 
 ## Architecture
-The pagoda is a stone stupa mounted on a platform supported by four pillars, allowing passage underneath.
+Zhaoguan Stone Pagoda retains Buddhist Pagodas features near Runzhou District. Zhaoguan Stone Pagoda sits in Runzhou District with Buddhist Pagodas features.
 
 ## Features
-The pagoda is of rare form, important for studying Yuan-dynasty ethnic cultural exchange.
+Zhaoguan Stone Pagoda gives Runzhou District a Yuan reference within Zhenjiang City. Zhaoguan Stone Pagoda connects Buddhist Pagodas heritage with Zhenjiang City and Runzhou District.

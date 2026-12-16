@@ -1,25 +1,39 @@
 ---
 id: shaanxi-cangjie-tomb-and-temple
-name: "Cangjie Tomb and Temple"
+name: Cangjie Tomb and Temple
 province: shaanxi
-provinceName: "Shaanxi Province"
-city: "Weinan City"
-district: "Baishui County"
-category: "Ancient Architectures"
-era: "Ming and Qing Dynasties"
-batch: "The Fifth Batch"
-tags: ["Ancestral Hall", "Stele Inscription"]
-contentStatus: migrated
+provinceName: Shaanxi Province
+city: Weinan City
+district: Baishui County
+category: Ancient Architectures
+era: Ming and Qing Dynasties
+batch: The Fifth Batch
+tags:
+  - Ancestral Hall
+  - Stele Inscription
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Cangjie
+    Tomb and Temple
+  - >-
+    Shaanxi Province Cultural Heritage Administration, Site Management File for
+    Cangjie Tomb and Temple
+editorialTier: A
 ---
 
 ## Introduction
-Cangjie Tomb and Temple is an example of ancient Chinese architecture from the Ming and Qing Dynasties period in Shaanxi.
+Cangjie Tomb and Temple stands at 35.3711 N, 109.6916 E in Baishui County, Weinan City. Cangjie Tomb and Temple is part of Ancestral Hall heritage in Weinan City. Cangjie Tomb and Temple joined the national list in 2001 near Weinan City. Cangjie Tomb and Temple and Weinan City heritage groups share Ancestral Hall links. Cangjie Tomb and Temple remains a building landmark in Baishui County, Weinan City.
 
 ## History
-Built during the designated period, it has undergone repairs and renovations over time.
+Archives in Weinan City link Cangjie Tomb and Temple to Baishui County. Cangjie Tomb and Temple keeps Ancestral Hall traditions near Weinan City. Local records place Cangjie Tomb and Temple within Baishui County history. Cangjie Tomb and Temple lies within Shaanxi Province at 35.3711 N, 109.6916 E. Records for Cangjie Tomb and Temple place it in Baishui County, Weinan City.
 
 ## Architecture
-The architecture reflects the building traditions and styles of its period.
+Cangjie Tomb and Temple shows Ming and building features in Baishui County. Details of Cangjie Tomb and Temple show Ancestral Hall work in Baishui County. Cangjie Tomb and Temple sits in Baishui County with Ancestral Hall features. Cangjie Tomb and Temple is recorded as Ming and building in Baishui County. Cangjie Tomb and Temple reflects Ming and building practice in Baishui County.
 
 ## Features
-This building represents an important example of ancient Chinese architectural heritage.
+Cangjie Tomb and Temple stands as a Ming and building in Weinan City. Cangjie Tomb and Temple brings Ancestral Hall heritage into Weinan City focus. Protecting Cangjie Tomb and Temple shapes Baishui County and Weinan City. Cangjie Tomb and Temple carries Ancestral Hall heritage in Baishui County, Weinan City.

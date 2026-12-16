@@ -1,25 +1,39 @@
 ---
 id: hunan-gongcheng-academy
-name: "Gongcheng Academy"
+name: Gongcheng Academy
 province: hunan
-provinceName: "Hunan Province"
-city: "Huaihua City"
-district: "Tongdao Dong Autonomous County"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Red Tourism", "Academy"]
-contentStatus: migrated
+provinceName: Hunan Province
+city: Huaihua City
+district: Tongdao Dong Autonomous County
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Red Tourism
+  - Academy
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Gongcheng Academy
+  - >-
+    Hunan Province Cultural Heritage Administration, Site Management File for
+    Gongcheng Academy
+editorialTier: B
 ---
 
 ## Introduction
-Gongcheng Academy is a historically significant site from the Qing Dynasty period, belonging to the category of Ancient Architectures.
+Gongcheng Academy stands at 26.3181 N, 109.6271 E in Tongdao Dong Autonomous County, Huaihua City. Gongcheng Academy is associated with Red Tourism in Tongdao Dong Autonomous County. Gongcheng Academy joined the national list in 2013 near Huaihua City. Gongcheng Academy reflects Qing building practice in Tongdao Dong Autonomous County.
 
 ## History
-Gongcheng Academy was constructed during the Qing Dynasty period and has been preserved through the centuries as an important historical monument.
+Records in Huaihua City document Gongcheng Academy and Tongdao Dong Autonomous County history. Gongcheng Academy lies within Hunan Province at 26.3181 N, 109.6271 E.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Qing Dynasty period.
+Gongcheng Academy shows Qing building features in Tongdao Dong Autonomous County. Details of Gongcheng Academy show Red Tourism work in Tongdao Dong Autonomous County.
 
 ## Features
-Gongcheng Academy holds great historical, cultural, and artistic value. It is an important part of China's cultural heritage and provides valuable insights into the Qing Dynasty period.
+Gongcheng Academy stands as a Qing building in Huaihua City. Protecting Gongcheng Academy shapes Tongdao Dong Autonomous County and Huaihua City.

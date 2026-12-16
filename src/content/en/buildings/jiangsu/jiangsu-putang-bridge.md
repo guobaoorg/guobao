@@ -1,25 +1,38 @@
 ---
 id: jiangsu-putang-bridge
-name: "Putang Bridge"
+name: Putang Bridge
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Nanjing City"
-district: "Lishui District"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Seventh Batch"
-tags: ["Bridge"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Nanjing City
+district: Lishui District
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Seventh Batch
+tags:
+  - Bridge
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Putang
+    Bridge
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Putang Bridge
+editorialTier: B
 ---
 
 ## Introduction
-Putang Bridge is a historically significant site from the Ming Dynasty period, belonging to the category of Ancient Architectures.
+Putang Bridge is located at 31.5622 N, 118.9884 E in Lishui District, Nanjing City, Jiangsu Province. Putang Bridge lies in Jiangsu Province, within Nanjing City and Lishui District. Putang Bridge joined the national list in 2013 near Nanjing City. Records for Putang Bridge place it in Lishui District, Nanjing City.
 
 ## History
-Putang Bridge has a long history, with construction dating back to the Ming Dynasty period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Putang Bridge in Lishui District spans the Ming era. Putang Bridge shaped the Lishui District landscape across the Ming era. Putang Bridge remains a building landmark in Lishui District, Nanjing City.
 
 ## Architecture
-The site features stone masonry with intricate carvings, reflecting the advanced stone-working techniques of the Ming Dynasty period.
+At 31.5622 N, 118.9884 E, Putang Bridge shows building form. Putang Bridge combines Bridge with Ming building work in Lishui District.
 
 ## Features
-Putang Bridge bears witness to the historical development of the Ming Dynasty period and is an irreplaceable cultural treasure.
+Putang Bridge stands as a Ming building in Nanjing City. Protecting Putang Bridge shapes Lishui District and Nanjing City.

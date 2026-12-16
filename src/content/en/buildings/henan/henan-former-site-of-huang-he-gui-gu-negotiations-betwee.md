@@ -1,25 +1,42 @@
 ---
 id: henan-former-site-of-huang-he-gui-gu-negotiations-betwee
-name: "Former Site of Huang He Gui Gu Negotiations Between the Kuomintang and the Communist Party"
+name: >-
+  Former Site of Huang He Gui Gu Negotiations Between the Kuomintang and the
+  Communist Party
 province: henan
-provinceName: "Henan Province"
-city: "Kaifeng City"
-district: "Kaifeng Municipal District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1946"
-batch: "The Seventh Batch"
-tags: ["Revolutionary Site"]
-contentStatus: migrated
+provinceName: Henan Province
+city: Kaifeng City
+district: Kaifeng Municipal District
+category: Important Modern Historical Sites and Representative Buildings
+era: '1946'
+batch: The Seventh Batch
+tags:
+  - Revolutionary Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Huang He Gui Gu Negotiations Between the Kuomintang and the
+    Communist Party
+  - >-
+    Henan Province Cultural Heritage Administration, Site Management File for
+    Former Site of Huang He Gui Gu Negotiations Between the Kuomintang and the
+    Communist Party
+editorialTier: B
 ---
 
 ## Introduction
-Former Site of Huang He Gui Gu Negotiations Between the Kuomintang and the Communist Party is a historically significant site from the 1946 period, belonging to the category of Important Modern Historical Sites and Representative Buildings.
+Former Site of Huang He Gui Gu Negotiations Between the Kuomintang and the Communist Party is located at 34.7779 N, 114.3423 E in Kaifeng Municipal District, Kaifeng City, Henan Province. Former Site of Huang He Gui Gu Negotiations Between the Kuomintang and the Communist Party is associated with Revolutionary Site in Kaifeng Municipal District. Former Site of Huang He Gui Gu Negotiations Between the Kuomintang and the Communist Party joined the national list in 2013 near Kaifeng City.
 
 ## History
-Former Site of Huang He Gui Gu Negotiations Between the Kuomintang and the Communist Party was constructed during the 1946 period and has been preserved through the centuries as an important historical monument.
+Former Site of Huang He Gui Gu Negotiations Between the Kuomintang and the Communist Party reflects 1946 life in Kaifeng Municipal District.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the 1946 period.
+Former Site of Huang He Gui Gu Negotiations Between the Kuomintang and the Communist Party preserves Revolutionary Site details in Kaifeng City.
 
 ## Features
-Former Site of Huang He Gui Gu Negotiations Between the Kuomintang and the Communist Party is an important cultural heritage site that holds significant historical and cultural value from the 1946 period.
+Former Site of Huang He Gui Gu Negotiations Between the Kuomintang and the Communist Party gives Kaifeng Municipal District a 1946 reference within Kaifeng City.

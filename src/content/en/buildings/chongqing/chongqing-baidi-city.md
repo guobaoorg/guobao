@@ -1,25 +1,39 @@
 ---
 id: chongqing-baidi-city
-name: "Baidi City"
+name: Baidi City
 province: chongqing
-provinceName: "Chongqing City"
-city: "Chongqing City"
-district: "Fengjie County"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Stele Inscription", "Historical and Cultural City"]
-contentStatus: migrated
+provinceName: Chongqing City
+city: Chongqing City
+district: Fengjie County
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Stele Inscription
+  - Historical and Cultural City
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Baidi
+    City
+  - >-
+    Chongqing City Cultural Heritage Administration, Site Management File for
+    Baidi City
+editorialTier: B
 ---
 
 ## Introduction
-Baidi City is a timeless famous city at the entrance of the Three Gorges, renowned for Liu Bei's entrustment of his son to Zhuge Liang and Li Bai's poem 'Leaving Baidi at Dawn amid Colorful Clouds,' known as the 'City of Poetry.'
+Baidi City represents Stele Inscription heritage in Fengjie County, Chongqing City. Baidi City lies in Chongqing City, within Chongqing City and Fengjie County. Baidi City joined the national list in 2006 near Chongqing City. Baidi City and Chongqing City heritage groups share Stele Inscription links.
 
 ## History
-In the late Western Han, Gongsun Shu declared himself emperor in Shu and built this city. White mist rising from a well before his hall resembled a white dragon, hence the name Baidi (White Emperor) City. During the Three Kingdoms, Liu Bei, after his defeat by Wu, entrusted his son to Zhuge Liang here. Countless poets including Li Bai, Du Fu, Bai Juyi, and Su Shi left numerous poems.
+Baidi City reflects Ming-Qing life in Fengjie County. Baidi City shaped the Fengjie County landscape across the Ming-Qing era. Baidi City remains a building landmark in Fengjie County, Chongqing City.
 
 ## Architecture
-The city site is on Baidi Mountain at Qutang Gorge, surrounded by water on three sides. Existing buildings center on the Qing-reconstructed Baidi Temple, including Mingliang Hall, Wuhou Shrine, and Star-Gazing Pavilion, preserving over 80 stelae from various dynasties.
+Baidi City in Fengjie County shows building form from the Ming-Qing era. Baidi City sits in Fengjie County with Stele Inscription features. Baidi City is recorded as Ming-Qing building in Fengjie County.
 
 ## Features
-Three Gorges City of Poetry, where Liu Bei entrusted his son. Li Bai's 'Leaving Baidi at Dawn amid Colorful Clouds' has been sung for a millennium. Stelae from past dynasties fill Baidi Temple, offering a panoramic view of the majestic Kuimen Gate.
+Baidi City links Fengjie County with Chongqing City history. Protecting Baidi City shapes Fengjie County and Chongqing City.

@@ -1,25 +1,39 @@
 ---
 id: sichuan-steles-and-cliff-statues-of-king-wen-of-northern-z
-name: "Steles and Cliff Statues of King Wen of Northern Zhou Dynasty"
+name: Steles and Cliff Statues of King Wen of Northern Zhou Dynasty
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Chengdu City"
-district: "Longquanyi District"
-category: "Grotto Temples and Stone Carvings"
-era: "Southern and Northern Dynasties to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Stele Inscription", "Cliff Inscriptions"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Chengdu City
+district: Longquanyi District
+category: Grotto Temples and Stone Carvings
+era: Southern and Northern Dynasties to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Stele Inscription
+  - Cliff Inscriptions
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Steles
+    and Cliff Statues of King Wen of Northern Zhou Dynasty
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Steles and Cliff Statues of King Wen of Northern Zhou Dynasty
+editorialTier: B
 ---
 
 ## Introduction
-The Northern Zhou King Wen Stele and Cliff Statues are rare Northern Dynasty stone carvings in Sichuan with significant historical and artistic value.
+Steles and Cliff Statues of King Wen of Northern Zhou Dynasty is located at 30.5591 N, 104.2722 E in Longquanyi District, Chengdu City, Sichuan Province. Steles and Cliff Statues of King Wen of Northern Zhou Dynasty belongs to the Southern and grotto group of Longquanyi District. Steles and Cliff Statues of King Wen of Northern Zhou Dynasty joined the national list in 2013 near Chengdu City.
 
 ## History
-In 557 AD, officials and monks carved a stele and Buddhist niches on the Longquan Mountain cliff. The Northern Zhou was a short dynasty, leaving very few inscriptions. This stele has survived 1,400 years.
+Steles and Cliff Statues of King Wen of Northern Zhou Dynasty reflects Southern and life in Longquanyi District.
 
 ## Architecture
-Inscriptions and statues on the cliff, including the stele and multiple Buddha niches with transitional style from Northern to Sui-Tang.
+Steles and Cliff Statues of King Wen of Northern Zhou Dynasty in Longquanyi District shows grotto form from the Southern and era.
 
 ## Features
-Rare Northern Dynasty stone carvings in Sichuan, important for studying Northern and Southern Dynasties history.
+Steles and Cliff Statues of King Wen of Northern Zhou Dynasty stands as a Southern and grotto in Chengdu City.

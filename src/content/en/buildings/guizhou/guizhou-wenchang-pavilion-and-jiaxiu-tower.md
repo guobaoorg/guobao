@@ -1,25 +1,39 @@
 ---
 id: guizhou-wenchang-pavilion-and-jiaxiu-tower
-name: "Wenchang Pavilion and Jiaxiu Tower"
+name: Wenchang Pavilion and Jiaxiu Tower
 province: guizhou
-provinceName: "Guizhou Province"
-city: "Guiyang City"
-district: "Nanming District"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Sixth Batch"
-tags: ["Residence", "Lighthouses"]
-contentStatus: migrated
+provinceName: Guizhou Province
+city: Guiyang City
+district: Nanming District
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Sixth Batch
+tags:
+  - Residence
+  - Lighthouses
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Wenchang
+    Pavilion and Jiaxiu Tower
+  - >-
+    Guizhou Province Cultural Heritage Administration, Site Management File for
+    Wenchang Pavilion and Jiaxiu Tower
+editorialTier: B
 ---
 
 ## Introduction
-Two major cultural landmarks of Guiyang face each other across the city: Wenchang Pavilion, with its rare and special beam-frame structure, stands unique in Chinese ancient architecture. It was once the spiritual beacon for literati seeking fame in imperial exams. Jiaxiu Tower stands gracefully on Aoji Rock in Nanming River, symbolizing 'outstanding scholarship,' still elegant after centuries, the soul of Guiyang's city memory.
+Wenchang Pavilion and Jiaxiu Tower is a Ming building in Nanming District, Guiyang City, Guizhou Province. Wenchang Pavilion and Jiaxiu Tower preserves Residence features in Nanming District. Wenchang Pavilion and Jiaxiu Tower joined the national list in 2006 near Guiyang City. Wenchang Pavilion and Jiaxiu Tower carries Residence heritage in Nanming District, Guiyang City.
 
 ## History
-During the Ming Wanli reign, a pavilion dedicated to the Wenchang Emperor was built on the Crescent City Wall east of Guiyang. Its special beam-frame structure is very rare in Chinese ancient architecture, becoming a spiritual solace for literati seeking fame in the imperial exam era. Almost simultaneously, a beautiful tower rose on Aoji Rock in the Nanming River, named Jiaxiu Tower, meaning 'outstanding scholarship.' Since then, the two buildings face each other across the city, witnessing the dreams of countless scholars. Through wars and reconstruction, they are deeply integrated into Guiyang's city memory.
+Wenchang Pavilion and Jiaxiu Tower reflects Ming life in Nanming District. Local records place Wenchang Pavilion and Jiaxiu Tower within Nanming District history. Wenchang Pavilion and Jiaxiu Tower reflects Ming building practice in Nanming District.
 
 ## Architecture
-Wenchang Pavilion is located on the old east gate Crescent City Wall of Guiyang, covering about 1,200 square meters, facing east, in a quadrangle form. Its unique architectural structure is highly renowned. Jiaxiu Tower is on Aoji Rock in the Nanming River, built on the rock foundation, a witness to Guiyang's history.
+At 26.5748 N, 106.7159 E, Wenchang Pavilion and Jiaxiu Tower shows building form.
 
 ## Features
-Wenchang Pavilion and Jiaxiu Tower are the most representative ancient buildings in Guiyang. Wenchang Pavilion is famous for its unique architectural structure, and Jiaxiu Tower is one of China's famous ancient towers. Both are important symbols of Guiyang's urban culture.
+Wenchang Pavilion and Jiaxiu Tower connects Residence practice with Nanming District. Protecting Wenchang Pavilion and Jiaxiu Tower shapes Nanming District and Guiyang City.

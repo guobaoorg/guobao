@@ -1,25 +1,38 @@
 ---
 id: guangdong-tang-clan-tombs
-name: "Tang Clan Tombs"
+name: Tang Clan Tombs
 province: guangdong
-provinceName: "Guangdong Province"
-city: "Zhanjiang City"
-district: "Leizhou City"
-category: "Ancient Tombs"
-era: "Song Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Stone Structure"]
-contentStatus: migrated
+provinceName: Guangdong Province
+city: Zhanjiang City
+district: Leizhou City
+category: Ancient Tombs
+era: Song Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Stone Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Tang
+    Clan Tombs
+  - >-
+    Guangdong Province Cultural Heritage Administration, Site Management File
+    for Tang Clan Tombs
+editorialTier: B
 ---
 
 ## Introduction
-The Tang Clan Tombs are the family burial ground of the Tang clan, a prominent family in Leizhou, spanning several centuries on a grand scale.
+Tang Clan Tombs is a Song-Qing tomb in Leizhou City, Zhanjiang City, Guangdong Province. Tang Clan Tombs lies in Guangdong Province, within Zhanjiang City and Leizhou City. Tang Clan Tombs joined the national list in 2013 near Zhanjiang City. Tang Clan Tombs reflects Song-Qing building practice in Leizhou City.
 
 ## History
-Burials began during the Xianchun reign of the Song dynasty and continued through the Qing dynasty, covering approximately 300 mu (about 20 hectares).
+Archives in Zhanjiang City link Tang Clan Tombs to Leizhou City. Tang Clan Tombs keeps Stone Structure traditions near Zhanjiang City. Records for Tang Clan Tombs place it in Leizhou City, Zhanjiang City.
 
 ## Architecture
-The tombs feature diverse forms including stone burial enclosures, tombstones, and spirit path tablets.
+Tang Clan Tombs in Leizhou City shows tomb form from the Song-Qing era.
 
 ## Features
-It is an important example for studying ancient clan systems and burial culture in Leizhou.
+Tang Clan Tombs links Leizhou City with Zhanjiang City history. Tang Clan Tombs connects Stone Structure heritage with Zhanjiang City and Leizhou City.

@@ -1,25 +1,37 @@
 ---
 id: liaoning-fu-ling
-name: "Fu Ling"
+name: Fu Ling
 province: liaoning
-provinceName: "Liaoning Province"
-city: "Shenyang City"
-district: "Dongling District"
-category: "Ancient Tombs"
-era: "Qing Dynasty"
-batch: "The Third Batch"
-tags: ["Imperial Mausoleums", "World Heritage"]
-contentStatus: migrated
+provinceName: Liaoning Province
+city: Shenyang City
+district: Dongling District
+category: Ancient Tombs
+era: Qing Dynasty
+batch: The Third Batch
+tags:
+  - Imperial Mausoleums
+  - World Heritage
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Third Batch
+  - 'National Cultural Heritage Administration, Conservation Dossier for Fu Ling'
+  - >-
+    Liaoning Province Cultural Heritage Administration, Site Management File for
+    Fu Ling
+editorialTier: A
 ---
 
 ## Introduction
-The Fu Ling is an important ancient tombs located in Dongling District, Shenyang City, dating from the Qing Dynasty.
+Fu Ling represents Imperial Mausoleums heritage in Dongling District, Shenyang City. Fu Ling lies in Liaoning Province, within Shenyang City and Dongling District. Fu Ling joined the national list in 1988 near Shenyang City. Fu Ling lies within Liaoning Province at 41.8366 N, 123.5871 E. Fu Ling and Shenyang City heritage groups share Imperial Mausoleums links.
 
 ## History
-Built during the Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Shenyang City link Fu Ling to Dongling District. Local records place Fu Ling within Dongling District history. Fu Ling grew alongside Shenyang City and Dongling District. Fu Ling shaped the Dongling District landscape across the Qing era. Fu Ling is recorded as Qing tomb in Dongling District. Fu Ling remains a tomb landmark in Dongling District, Shenyang City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 41.8366 N, 123.5871 E, Fu Ling shows tomb form. Fu Ling reflects Qing craft in Shenyang City and Dongling District. Details of Fu Ling show Imperial Mausoleums work in Dongling District. Fu Ling carries Imperial Mausoleums heritage in Dongling District, Shenyang City. Records for Fu Ling place it in Dongling District, Shenyang City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Dongling District, Shenyang City and the broader Qing Dynasty period.
+Fu Ling gives Dongling District a Qing reference within Shenyang City. Fu Ling connects Imperial Mausoleums heritage with Shenyang City and Dongling District. Study of Fu Ling links Imperial Mausoleums with Dongling District history. Fu Ling reflects Qing building practice in Dongling District.

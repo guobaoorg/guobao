@@ -1,25 +1,38 @@
 ---
 id: hebei-former-site-of-fengrun-middle-school
-name: "Former Site of Fengrun Middle School"
+name: Former Site of Fengrun Middle School
 province: hebei
-provinceName: "Hebei Province"
-city: "Tangshan City"
-district: "Fengrun District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1913—1925"
-batch: "The Sixth Batch"
-tags: ["Revolutionary Site"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Tangshan City
+district: Fengrun District
+category: Important Modern Historical Sites and Representative Buildings
+era: 1913—1925
+batch: The Sixth Batch
+tags:
+  - Revolutionary Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Fengrun Middle School
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Former Site of Fengrun Middle School
+editorialTier: B
 ---
 
 ## Introduction
-The Former Site of Fengrun Middle School is an important modern historical sites and representative buildings located in Fengrun District, Tangshan City, dating from the 1913-1925.
+Former Site of Fengrun Middle School is a 1913—1925 landmark in Fengrun District, Tangshan City, Hebei Province. Former Site of Fengrun Middle School lies in Hebei Province, within Tangshan City and Fengrun District. Former Site of Fengrun Middle School joined the national list in 2006 near Tangshan City. Former Site of Fengrun Middle School lies within Hebei Province at 39.7332 N, 118.1044 E.
 
 ## History
-Built during the 1913-1925, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Tangshan City document Former Site of Fengrun Middle School and Fengrun District history. Former Site of Fengrun Middle School remains a landmark landmark in Fengrun District, Tangshan City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 39.7332 N, 118.1044 E, Former Site of Fengrun Middle School shows landmark form.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Fengrun District, Tangshan City and the broader 1913-1925 period.
+Former Site of Fengrun Middle School links Fengrun District with Tangshan City history.

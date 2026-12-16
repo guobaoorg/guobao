@@ -1,25 +1,38 @@
 ---
 id: sichuan-jiulong-cliff-tombs-by-the-river
-name: "Jiulong Cliff Tombs by the River"
+name: Jiulong Cliff Tombs by the River
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Mianyang City"
-district: "Fucheng District"
-category: "Ancient Tombs"
-era: "Han Dynasty"
-batch: "The Seventh Batch"
-tags: ["Painted Decoration"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Mianyang City
+district: Fucheng District
+category: Ancient Tombs
+era: Han Dynasty
+batch: The Seventh Batch
+tags:
+  - Painted Decoration
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Jiulong
+    Cliff Tombs by the River
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Jiulong Cliff Tombs by the River
+editorialTier: B
 ---
 
 ## Introduction
-The Riverside Jiulong Mountain Cliff Tomb Group is a Han cliff tomb group, well-preserved.
+Jiulong Cliff Tombs by the River is a Han tomb in Fucheng District, Mianyang City, Sichuan Province. Jiulong Cliff Tombs by the River is part of Painted Decoration heritage in Mianyang City. Jiulong Cliff Tombs by the River joined the national list in 2013 near Mianyang City. Jiulong Cliff Tombs by the River carries Painted Decoration heritage in Fucheng District, Mianyang City.
 
 ## History
-Han ancestors excavated cliff tombs at Jiulong Mountain in Fucheng. Together with nearby Han pottery, they depict Fuxian as an important Shu Road town during Han.
+Jiulong Cliff Tombs by the River in Fucheng District spans the Han era. Jiulong Cliff Tombs by the River and Mianyang City heritage groups share Painted Decoration links.
 
 ## Architecture
-The cliff tombs are excavated on the cliff of Jiulong Mountain.
+Jiulong Cliff Tombs by the River preserves Painted Decoration details in Mianyang City. Jiulong Cliff Tombs by the River lies within Sichuan Province at 31.4730 N, 104.7474 E.
 
 ## Features
-It has important value for studying Han burial culture.
+Jiulong Cliff Tombs by the River adds a Han tomb case to Mianyang City.

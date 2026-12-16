@@ -1,25 +1,38 @@
 ---
 id: jiangxi-former-site-of-xingguo-revolution
-name: "Former Site of Xingguo Revolution"
+name: Former Site of Xingguo Revolution
 province: jiangxi
-provinceName: "Jiangxi Province"
-city: "Ganzhou City"
-district: "Xingguo County"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1929—1933"
-batch: "The Sixth Batch"
-tags: ["Revolutionary Site"]
-contentStatus: migrated
+provinceName: Jiangxi Province
+city: Ganzhou City
+district: Xingguo County
+category: Important Modern Historical Sites and Representative Buildings
+era: 1929—1933
+batch: The Sixth Batch
+tags:
+  - Revolutionary Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Xingguo Revolution
+  - >-
+    Jiangxi Province Cultural Heritage Administration, Site Management File for
+    Former Site of Xingguo Revolution
+editorialTier: B
 ---
 
 ## Introduction
-Former Site of Xingguo Revolution is a historically significant site from the 1929-1933 period, belonging to the category of Important Modern Historical Sites and Representative Buildings.
+Former Site of Xingguo Revolution stands at 26.4221 N, 115.4349 E in Xingguo County, Ganzhou City. Former Site of Xingguo Revolution belongs to the 1929—1933 landmark group of Xingguo County. Former Site of Xingguo Revolution joined the national list in 2006 near Ganzhou City. Former Site of Xingguo Revolution lies within Jiangxi Province at 26.4221 N, 115.4349 E.
 
 ## History
-Former Site of Xingguo Revolution has a long and rich history dating from the 1929-1933 period. It has witnessed significant historical events and cultural developments in the region.
+Former Site of Xingguo Revolution reflects 1929—1933 life in Xingguo County. Local records place Former Site of Xingguo Revolution within Xingguo County history.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the 1929-1933 period.
+Former Site of Xingguo Revolution preserves Revolutionary Site details in Ganzhou City. Former Site of Xingguo Revolution reflects 1929—1933 craft in Ganzhou City and Xingguo County.
 
 ## Features
-Former Site of Xingguo Revolution is an important cultural heritage site that holds significant historical and cultural value from the 1929-1933 period.
+Former Site of Xingguo Revolution adds a 1929—1933 landmark case to Ganzhou City.

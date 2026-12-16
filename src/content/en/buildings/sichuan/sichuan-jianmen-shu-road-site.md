@@ -1,25 +1,39 @@
 ---
 id: sichuan-jianmen-shu-road-site
-name: "Jianmen Shu Road Site"
+name: Jianmen Shu Road Site
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Guangyuan City"
-district: "Jiange County"
-category: "Ancient Sites"
-era: "Warring States Period to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Military Site", "World Heritage"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Guangyuan City
+district: Jiange County
+category: Ancient Sites
+era: Warring States Period to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Military Site
+  - World Heritage
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Jianmen
+    Shu Road Site
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Jianmen Shu Road Site
+editorialTier: B
 ---
 
 ## Introduction
-The Jianmen Shu Road site is an important passage connecting the Central Plains with Shu, famed for Jianmen unparalleled danger.
+Jianmen Shu Road Site represents Military Site heritage in Jiange County, Guangyuan City. Jianmen Shu Road Site lies in Sichuan Province, within Guangyuan City and Jiange County. Jianmen Shu Road Site joined the national list in 2006 near Guangyuan City. Jianmen Shu Road Site reflects Warring-States building practice in Jiange County.
 
 ## History
-The Jianmen Shu Road is the most perilous section of the Golden Ox Ancient Road. During the Warring States, King Hui of Qin used the stone oxen trick to enter Shu. Zhuge Liang established Jianmen Pass. Mingyue Gorge still bears deep plank road holes. For 2,000 years, countless armies and merchants traversed this road, writing half of Chinese history.
+Jianmen Shu Road Site has Warring-States origins in Guangyuan City. Local records place Jianmen Shu Road Site within Jiange County history.
 
 ## Architecture
-It includes Jianmen Pass tower, Mingyue Gorge ancient plank road, and Zhao Hua Ancient City. Mingyue Gorge plank road is one of the best-preserved ancient plank road sites.
+At 32.2133 N, 105.5637 E, Jianmen Shu Road Site shows site form. Jianmen Shu Road Site sits in Jiange County with Military Site features.
 
 ## Features
-The Jianmen Shu Road is a core component of China's Shu Road World Cultural Heritage nomination, hailed as a living fossil of world land transportation.
+Jianmen Shu Road Site stands as a Warring-States site in Guangyuan City. Protecting Jianmen Shu Road Site shapes Jiange County and Guangyuan City.

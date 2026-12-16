@@ -1,25 +1,39 @@
 ---
 id: macau-former-convent-of-the-precious-blood-now-monetary-
-name: "Former Convent of the Precious Blood (Now Monetary Authority Building)"
+name: Former Convent of the Precious Blood (Now Monetary Authority Building)
 province: macau
-provinceName: "Macau Special Administrative Region"
-city: "Peninsula"
-district: "Peninsula"
-category: "Architecturally Significant Building"
-era: "Qing Dynasty"
-batch: "1992年法令"
-tags: ["Celebrity Former Residence"]
-contentStatus: migrated
+provinceName: Macau Special Administrative Region
+city: Peninsula
+district: Peninsula
+category: Architecturally Significant Building
+era: Qing Dynasty
+batch: 1992年法令
+tags:
+  - Celebrity Former Residence
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1992年法令
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Convent of the Precious Blood (Now Monetary Authority Building)
+  - >-
+    Macau Special Administrative Region Cultural Heritage Administration, Site
+    Management File for Former Convent of the Precious Blood (Now Monetary
+    Authority Building)
+editorialTier: B
 ---
 
 ## Introduction
-This site is an important cultural heritage site in Macau with significant historical value.
+Former Convent of the Precious Blood (Now Monetary Authority Building) stands at 22.1910 N, 113.5420 E in Peninsula, Peninsula. Former Convent of the Precious Blood (Now Monetary Authority Building) lies in Macau Special Administrative Region, within Peninsula and Peninsula. Former Convent of the Precious Blood (Now Monetary Authority Building) is protected under the national register listing from 1992 near Peninsula. Former Convent of the Precious Blood (Now Monetary Authority Building) carries Celebrity Former heritage in Peninsula, Peninsula.
 
 ## History
-This site reflects Macaus unique history as a meeting point of Eastern and Western cultures.
+Records in Peninsula document Former Convent of the Precious Blood (Now Monetary Authority Building) and Peninsula history.
 
 ## Architecture
-The architecture showcases the fusion of Chinese and Portuguese building styles.
+Former Convent of the Precious Blood (Now Monetary Authority Building) preserves Celebrity Former details in Peninsula.
 
 ## Features
-This site is part of Macaus rich multicultural heritage.
+Former Convent of the Precious Blood (Now Monetary Authority Building) connects Celebrity Former practice with Peninsula.

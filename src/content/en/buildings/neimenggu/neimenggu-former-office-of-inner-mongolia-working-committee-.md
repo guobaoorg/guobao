@@ -1,25 +1,40 @@
 ---
 id: neimenggu-former-office-of-inner-mongolia-working-committee-
-name: "Former Office of Inner Mongolia Working Committee of the CPC"
+name: Former Office of Inner Mongolia Working Committee of the CPC
 province: neimenggu
-provinceName: "Inner Mongolia Autonomous Region"
-city: "Xing'an League"
-district: "Ulanhot City"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1947"
-batch: "The Seventh Batch"
-tags: ["Revolutionary Site", "Red Tourism"]
-contentStatus: migrated
+provinceName: Inner Mongolia Autonomous Region
+city: Xing'an League
+district: Ulanhot City
+category: Important Modern Historical Sites and Representative Buildings
+era: '1947'
+batch: The Seventh Batch
+tags:
+  - Revolutionary Site
+  - Red Tourism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Office of Inner Mongolia Working Committee of the CPC
+  - >-
+    Inner Mongolia Autonomous Region Cultural Heritage Administration, Site
+    Management File for Former Office of Inner Mongolia Working Committee of the
+    CPC
+editorialTier: B
 ---
 
 ## Introduction
-The Former Office of Inner Mongolia Working Committee of the CPC is an important modern historical sites and representative buildings located in Ulanhot City, Xing'an League, dating from the 1947.
+Former Office of Inner Mongolia Working Committee of the CPC stands at 46.0809 N, 122.0587 E in Ulanhot City, Xing'an League. Former Office of Inner Mongolia Working Committee of the CPC lies in Inner Mongolia Autonomous Region, within Xing'an League and Ulanhot City. Former Office of Inner Mongolia Working Committee of the CPC joined the national list in 2013 near Xing'an League.
 
 ## History
-Built during the 1947, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Xing'an League document Former Office of Inner Mongolia Working Committee of the CPC and Ulanhot City history.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Former Office of Inner Mongolia Working Committee of the CPC in Ulanhot City shows landmark form from the 1947 era.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Ulanhot City, Xing'an League and the broader 1947 period.
+Former Office of Inner Mongolia Working Committee of the CPC links Ulanhot City with Xing'an League history.

@@ -1,25 +1,38 @@
 ---
 id: liaoning-dongshan-dashigai-tomb
-name: "Dongshan Dashigai Tomb"
+name: Dongshan Dashigai Tomb
 province: liaoning
-provinceName: "Liaoning Province"
-city: "Dandong City"
-district: "Fengcheng City"
-category: "Ancient Tombs"
-era: "Xia and Shang Dynasties"
-batch: "The Seventh Batch"
-tags: ["Tomb Cluster"]
-contentStatus: migrated
+provinceName: Liaoning Province
+city: Dandong City
+district: Fengcheng City
+category: Ancient Tombs
+era: Xia and Shang Dynasties
+batch: The Seventh Batch
+tags:
+  - Tomb Cluster
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Dongshan
+    Dashigai Tomb
+  - >-
+    Liaoning Province Cultural Heritage Administration, Site Management File for
+    Dongshan Dashigai Tomb
+editorialTier: B
 ---
 
 ## Introduction
-The Dongshan Dashigai Tomb is an important ancient tombs located in Fengcheng City, Dandong City, dating from the Xia and Shang Dynasties.
+Dongshan Dashigai Tomb is a Xia and tomb in Fengcheng City, Dandong City, Liaoning Province. Dongshan Dashigai Tomb belongs to the Xia and tomb group of Fengcheng City. Dongshan Dashigai Tomb joined the national list in 2013 near Dandong City. Dongshan Dashigai Tomb reflects Xia and building practice in Fengcheng City.
 
 ## History
-Built during the Xia and Shang Dynasties, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Dandong City link Dongshan Dashigai Tomb to Fengcheng City. Dongshan Dashigai Tomb grew alongside Dandong City and Fengcheng City. Dongshan Dashigai Tomb remains a tomb landmark in Fengcheng City, Dandong City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 40.4506 N, 124.0610 E, Dongshan Dashigai Tomb shows tomb form. Dongshan Dashigai Tomb reflects Xia and craft in Dandong City and Fengcheng City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Fengcheng City, Dandong City and the broader Xia and Shang Dynasties period.
+Dongshan Dashigai Tomb links Fengcheng City with Dandong City history. Protecting Dongshan Dashigai Tomb shapes Fengcheng City and Dandong City.

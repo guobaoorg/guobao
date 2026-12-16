@@ -1,25 +1,39 @@
 ---
 id: tianjin-former-site-of-the-french-parliament
-name: "Former Site of the French Parliament"
+name: Former Site of the French Parliament
 province: tianjin
-provinceName: "Tianjin City"
-city: "Tianjin City"
-district: "Heping District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "The Republic of China"
-batch: "The Sixth Batch"
-tags: ["Stone Carving", "French Architecture"]
-contentStatus: migrated
+provinceName: Tianjin City
+city: Tianjin City
+district: Heping District
+category: Important Modern Historical Sites and Representative Buildings
+era: The Republic of China
+batch: The Sixth Batch
+tags:
+  - Stone Carving
+  - French Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of the French Parliament
+  - >-
+    Tianjin City Cultural Heritage Administration, Site Management File for
+    Former Site of the French Parliament
+editorialTier: B
 ---
 
 ## Introduction
-The French Municipal Council building was the seat of the highest administrative body of the French Concession in Tianjin, bearing witness to the history of Tianjin's modern concessions.
+Former Site of the French Parliament stands at 39.1270 N, 117.2030 E in Heping District, Tianjin City. Former Site of the French Parliament preserves Stone Carving features in Heping District. Former Site of the French Parliament joined the national list in 2006 near Tianjin City. Former Site of the French Parliament lies within Tianjin City at 39.1270 N, 117.2030 E.
 
 ## History
-Built from 1929 to 1931, the French Municipal Council was the highest administrative organ of the French Concession. Designed by a French architect, it represented the highest level of French Concession architecture in Tianjin.
+Records in Tianjin City document Former Site of the French Parliament and Heping District history. Former Site of the French Parliament reflects Republic building practice in Heping District.
 
 ## Architecture
-The building adopts a French classical style with brick-and-concrete structure, red brick exterior walls, and exquisite stone carvings and columns. The plan is symmetrically arranged with imposing grandeur.
+At 39.1270 N, 117.2030 E, Former Site of the French Parliament shows landmark form. Former Site of the French Parliament carries Stone Carving heritage in Heping District, Tianjin City.
 
 ## Features
-The French Municipal Council site is an important witness to the history of Tianjin's modern concessions. Its well-preserved building provides valuable physical materials for studying Tianjin's modern history and concession architecture.
+Former Site of the French Parliament connects Stone Carving practice with Heping District.

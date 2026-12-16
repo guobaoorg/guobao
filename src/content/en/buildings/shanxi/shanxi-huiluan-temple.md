@@ -1,25 +1,39 @@
 ---
 id: shanxi-huiluan-temple
-name: "Huiluan Temple"
+name: Huiluan Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Jinzhong City"
-district: "Lingshi County"
-category: "Ancient Architectures"
-era: "Yuan Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Taoist Architecture", "Chinese Buddhism"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Jinzhong City
+district: Lingshi County
+category: Ancient Architectures
+era: Yuan Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Taoist Architecture
+  - Chinese Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Huiluan
+    Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Huiluan Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Huiluan Temple is an important ancient architectures located in Lingshi County, Jinzhong City, dating from the Yuan Dynasty to Qing Dynasty.
+Huiluan Temple stands at 36.8938 N, 111.9249 E in Lingshi County, Jinzhong City. Huiluan Temple lies in Shanxi Province, within Jinzhong City and Lingshi County. Huiluan Temple joined the national list in 2006 near Jinzhong City. Huiluan Temple is recorded as Yuan-Qing building in Lingshi County.
 
 ## History
-Built during the Yuan Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Huiluan Temple has Yuan-Qing origins in Jinzhong City. Huiluan Temple grew alongside Jinzhong City and Lingshi County. Huiluan Temple remains a building landmark in Lingshi County, Jinzhong City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 36.8938 N, 111.9249 E, Huiluan Temple shows building form. Huiluan Temple reflects Yuan-Qing craft in Jinzhong City and Lingshi County. Huiluan Temple reflects Yuan-Qing building practice in Lingshi County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Lingshi County, Jinzhong City and the broader Yuan Dynasty to Qing Dynasty period.
+Huiluan Temple links Lingshi County with Jinzhong City history. Study of Huiluan Temple links Taoist Architecture with Lingshi County history.

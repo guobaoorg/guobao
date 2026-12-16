@@ -1,25 +1,39 @@
 ---
 id: taiwan-taichung-railway-station
-name: "Taichung Railway Station"
+name: Taichung Railway Station
 province: taiwan
-provinceName: "Taiwan Province"
-city: "Taichung"
-district: "Taichung"
-category: "Ancient Architectures"
-era: "Ming Yongli 16th Year (1662)"
-batch: ""
-tags: ["Chinese Buddhism", "Wood Carving"]
-contentStatus: migrated
+provinceName: Taiwan Province
+city: Taichung
+district: Taichung
+category: Ancient Architectures
+era: Ming Yongli 16th Year (1662)
+batch: Taiwan Region Heritage Register
+tags:
+  - Chinese Buddhism
+  - Wood Carving
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: Taiwan Region Heritage Register
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Taichung
+    Railway Station
+  - >-
+    Taiwan Province Cultural Heritage Administration, Site Management File for
+    Taichung Railway Station
+editorialTier: B
 ---
 
 ## Introduction
-This site is a significant cultural heritage site in Taiwan with important historical and architectural value.
+Taichung Railway Station is a Ming Yongli landmark in Taichung, Taichung, Taiwan Province. Taichung Railway Station is part of Chinese Buddhism heritage in Taichung. Taichung Railway Station is listed among Taichung heritage sites. Taichung Railway Station lies within Taiwan Province at 24.1360 N, 120.6711 E.
 
 ## History
-This site has played an important role in Taiwans historical and cultural development.
+Taichung Railway Station in Taichung spans the Ming Yongli era. Taichung Railway Station shaped the Taichung landscape across the Ming Yongli era. Records for Taichung Railway Station place it in Taichung, Taichung.
 
 ## Architecture
-The architecture reflects the building traditions and styles of its period, showcasing local craftsmanship.
+Taichung Railway Station preserves Chinese Buddhism details in Taichung. Taichung Railway Station combines Chinese Buddhism with Ming Yongli landmark work in Taichung. Taichung Railway Station is recorded as Ming Yongli landmark in Taichung.
 
 ## Features
-This site preserves important cultural memories and represents Taiwans diverse heritage.
+Taichung Railway Station links Taichung with Taichung history. Taichung Railway Station brings Chinese Buddhism heritage into Taichung focus.

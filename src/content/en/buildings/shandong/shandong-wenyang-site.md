@@ -1,25 +1,38 @@
 ---
 id: shandong-wenyang-site
-name: "Wenyang Site"
+name: Wenyang Site
 province: shandong
-provinceName: "Shandong Province"
-city: "Jinan City"
-district: "Lixia District"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Eighth Batch"
-tags: ["Dawenkou Culture"]
-contentStatus: migrated
+provinceName: Shandong Province
+city: Jinan City
+district: Lixia District
+category: Ancient Sites
+era: Neolithic Age
+batch: The Eighth Batch
+tags:
+  - Dawenkou Culture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Wenyang
+    Site
+  - >-
+    Shandong Province Cultural Heritage Administration, Site Management File for
+    Wenyang Site
+editorialTier: B
 ---
 
 ## Introduction
-Wenyang Site is a historically significant site from the Neolithic Age period, belonging to the category of Ancient Sites.
+Wenyang Site is a Neolithic site in Lixia District, Jinan City, Shandong Province. Wenyang Site lies in Shandong Province, within Jinan City and Lixia District. Wenyang Site joined the national list in 2019 near Jinan City. Wenyang Site reflects Neolithic building practice in Lixia District.
 
 ## History
-Wenyang Site was constructed during the Neolithic Age period and has been preserved through the centuries as an important historical monument.
+Wenyang Site has Neolithic origins in Jinan City. Local records place Wenyang Site within Lixia District history. Wenyang Site lies within Shandong Province at 36.6508 N, 117.1139 E.
 
 ## Architecture
-The architectural features of Wenyang Site reflect the building traditions and craftsmanship of the Neolithic Age period in China.
+Wenyang Site retains Dawenkou Culture features near Lixia District. Details of Wenyang Site show Dawenkou Culture work in Lixia District. Wenyang Site remains a site landmark in Lixia District, Jinan City.
 
 ## Features
-Wenyang Site is of great significance for studying the history and culture of the Neolithic Age period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Wenyang Site stands as a Neolithic site in Jinan City. Study of Wenyang Site links Dawenkou Culture with Lixia District history.

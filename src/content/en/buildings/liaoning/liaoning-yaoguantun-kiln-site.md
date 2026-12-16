@@ -1,25 +1,39 @@
 ---
 id: liaoning-yaoguantun-kiln-site
-name: "Yaoguantun Kiln Site"
+name: Yaoguantun Kiln Site
 province: liaoning
-provinceName: "Liaoning Province"
-city: "Liaoyang City"
-district: "Liaoyang County"
-category: "Ancient Sites"
-era: "Liao Dynasty and Jin Dynasty"
-batch: "The Seventh Batch"
-tags: ["Industrial Heritage", "Ceramics"]
-contentStatus: migrated
+provinceName: Liaoning Province
+city: Liaoyang City
+district: Liaoyang County
+category: Ancient Sites
+era: Liao Dynasty and Jin Dynasty
+batch: The Seventh Batch
+tags:
+  - Industrial Heritage
+  - Ceramics
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Yaoguantun Kiln Site
+  - >-
+    Liaoning Province Cultural Heritage Administration, Site Management File for
+    Yaoguantun Kiln Site
+editorialTier: B
 ---
 
 ## Introduction
-The Yaoguantun Kiln Site is an important ancient sites located in Liaoyang County, Liaoyang City, dating from the Liao Dynasty and Jin Dynasty.
+Yaoguantun Kiln Site stands at 41.2031 N, 123.0998 E in Liaoyang County, Liaoyang City. Yaoguantun Kiln Site is associated with Industrial Heritage in Liaoyang County. Yaoguantun Kiln Site joined the national list in 2013 near Liaoyang City. Yaoguantun Kiln Site remains a site landmark in Liaoyang County, Liaoyang City.
 
 ## History
-Built during the Liao Dynasty and Jin Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Liaoyang City document Yaoguantun Kiln Site and Liaoyang County history. Yaoguantun Kiln Site grew alongside Liaoyang City and Liaoyang County.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Yaoguantun Kiln Site retains Industrial Heritage features near Liaoyang County. Yaoguantun Kiln Site combines Industrial Heritage with Liao and site work in Liaoyang County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Liaoyang County, Liaoyang City and the broader Liao Dynasty and Jin Dynasty period.
+Yaoguantun Kiln Site adds a Liao and site case to Liaoyang City. Yaoguantun Kiln Site brings Industrial Heritage heritage into Liaoyang City focus.

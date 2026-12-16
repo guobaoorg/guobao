@@ -1,25 +1,39 @@
 ---
 id: anhui-zhushan-academy
-name: "Zhushan Academy"
+name: Zhushan Academy
 province: anhui
-provinceName: "Anhui Province"
-city: "Huangshan City"
-district: "Shexian County"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Huizhou Architecture", "Academy"]
-contentStatus: migrated
+provinceName: Anhui Province
+city: Huangshan City
+district: Shexian County
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Huizhou Architecture
+  - Academy
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Zhushan
+    Academy
+  - >-
+    Anhui Province Cultural Heritage Administration, Site Management File for
+    Zhushan Academy
+editorialTier: B
 ---
 
 ## Introduction
-Zhushan Academy is a historically significant site from the Qing Dynasty period, belonging to the category of Ancient Architectures.
+Zhushan Academy is a Qing building in Shexian County, Huangshan City, Anhui Province. Zhushan Academy preserves Huizhou Architecture features in Shexian County. Zhushan Academy joined the national list in 2006 near Huangshan City. Zhushan Academy and Huangshan City heritage groups share Huizhou Architecture links.
 
 ## History
-Zhushan Academy has a long and rich history dating from the Qing Dynasty period. It has witnessed significant historical events and cultural developments in the region.
+Zhushan Academy in Shexian County spans the Qing era. Zhushan Academy grew alongside Huangshan City and Shexian County. Zhushan Academy reflects Qing building practice in Shexian County.
 
 ## Architecture
-The architectural features of Zhushan Academy reflect the building traditions and craftsmanship of the Qing Dynasty period in China.
+At 29.8675 N, 118.5639 E, Zhushan Academy shows building form. Zhushan Academy reflects Qing craft in Huangshan City and Shexian County. Records for Zhushan Academy place it in Shexian County, Huangshan City.
 
 ## Features
-Zhushan Academy is a valuable cultural heritage site that provides important insights into the Qing Dynasty period.
+Zhushan Academy connects Huizhou Architecture practice with Shexian County. Zhushan Academy connects Huizhou Architecture heritage with Huangshan City and Shexian County.

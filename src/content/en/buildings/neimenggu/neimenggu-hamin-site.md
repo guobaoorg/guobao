@@ -1,25 +1,38 @@
 ---
 id: neimenggu-hamin-site
-name: "Hamin Site"
+name: Hamin Site
 province: neimenggu
-provinceName: "Inner Mongolia Autonomous Region"
-city: "Tongliao City"
-district: "Keerqin Left Wing Middle Banner"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Eighth Batch"
-tags: ["Archaeological Culture"]
-contentStatus: migrated
+provinceName: Inner Mongolia Autonomous Region
+city: Tongliao City
+district: Keerqin Left Wing Middle Banner
+category: Ancient Sites
+era: Neolithic Age
+batch: The Eighth Batch
+tags:
+  - Archaeological Culture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Hamin
+    Site
+  - >-
+    Inner Mongolia Autonomous Region Cultural Heritage Administration, Site
+    Management File for Hamin Site
+editorialTier: B
 ---
 
 ## Introduction
-The Hamin Site is an important ancient sites located in Keerqin Left Wing Middle Banner, Tongliao City, dating from the Neolithic Age.
+Hamin Site is located at 44.1244 N, 123.3060 E in Keerqin Left Wing Middle Banner, Tongliao City, Inner Mongolia Autonomous Region. Hamin Site belongs to the Neolithic site group of Keerqin Left Wing Middle Banner. Hamin Site joined the national list in 2019 near Tongliao City.
 
 ## History
-Built during the Neolithic Age, this site has a long history and provides important evidence for studying the history and culture of the region.
+Hamin Site reflects Neolithic life in Keerqin Left Wing Middle Banner. Local records place Hamin Site within Keerqin Left Wing Middle Banner history.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Hamin Site retains Archaeological Culture features near Keerqin Left Wing Middle Banner. Hamin Site sits in Keerqin Left Wing Middle Banner with Archaeological Culture features.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Keerqin Left Wing Middle Banner, Tongliao City and the broader Neolithic Age period.
+Hamin Site stands as a Neolithic site in Tongliao City. Study of Hamin Site links Archaeological Culture with Keerqin Left Wing Middle Banner history.

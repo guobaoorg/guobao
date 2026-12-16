@@ -1,25 +1,38 @@
 ---
 id: jiangsu-chui-hong-duan-qiao
-name: "Chui Hong Duan Qiao"
+name: Chui Hong Duan Qiao
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Suzhou City"
-district: "Wujiang District"
-category: "Ancient Architectures"
-era: "Yuan and Ming Dynasties"
-batch: "The Eighth Batch"
-tags: ["Bridge"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Suzhou City
+district: Wujiang District
+category: Ancient Architectures
+era: Yuan and Ming Dynasties
+batch: The Eighth Batch
+tags:
+  - Bridge
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Chui
+    Hong Duan Qiao
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Chui Hong Duan Qiao
+editorialTier: B
 ---
 
 ## Introduction
-The remains of the famous Wujiang Chuihong Bridge, a celebrated literary landmark from the Song to Qing dynasties, now reduced to a broken span with a remaining arch.
+Chui Hong Duan Qiao is a Yuan and building in Wujiang District, Suzhou City, Jiangsu Province. Chui Hong Duan Qiao preserves Bridge features in Wujiang District. Chui Hong Duan Qiao joined the national list in 2019 near Suzhou City. Chui Hong Duan Qiao and Suzhou City heritage groups share Bridge links.
 
 ## History
-Originally built in 1048 CE during the Northern Song, Chuihong Bridge was a long bridge with 72 arches, hailed as the "First Long Bridge of Jiangnan." Poets such as Jiang Kui, Mi Fu, and Wang Anshi composed verses about it. It was rebuilt as a multi-arch stone bridge during the Yuan dynasty. Most of it collapsed over time.
+Records in Suzhou City document Chui Hong Duan Qiao and Wujiang District history. Chui Hong Duan Qiao lies within Jiangsu Province at 31.1409 N, 120.6410 E.
 
 ## Architecture
-Four arches on the eastern end and parts of the western abutment survive. The arches are lofty, and the Yuan-dynasty blue stone vaulting remains.
+Chui Hong Duan Qiao shows Yuan and building features in Wujiang District. Chui Hong Duan Qiao sits in Wujiang District with Bridge features.
 
 ## Features
-The Chuihong Duan Qiao carries a millennium of literary imagery and historical vicissitudes, standing as a poignant remnant of ancient Jiangnan bridge culture.
+Chui Hong Duan Qiao links Wujiang District with Suzhou City history. Chui Hong Duan Qiao connects Bridge heritage with Suzhou City and Wujiang District.

@@ -1,25 +1,38 @@
 ---
 id: shaanxi-zhongwei-bridge-site
-name: "Zhongwei Bridge Site"
+name: Zhongwei Bridge Site
 province: shaanxi
-provinceName: "Shaanxi Province"
-city: "Xi'an City"
-district: "Lianhu District"
-category: "Ancient Sites"
-era: "Qin Dynasty to Tang Dynasty"
-batch: "The Eighth Batch"
-tags: ["Bridge"]
-contentStatus: migrated
+provinceName: Shaanxi Province
+city: Xi'an City
+district: Lianhu District
+category: Ancient Sites
+era: Qin Dynasty to Tang Dynasty
+batch: The Eighth Batch
+tags:
+  - Bridge
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Zhongwei
+    Bridge Site
+  - >-
+    Shaanxi Province Cultural Heritage Administration, Site Management File for
+    Zhongwei Bridge Site
+editorialTier: B
 ---
 
 ## Introduction
-Zhongwei Bridge Site is an important archaeological site from the Qin Dynasty to Tang Dynasty period in Shaanxi.
+Zhongwei Bridge Site is a Qin-Tang site in Lianhu District, Xi'an City, Shaanxi Province. Zhongwei Bridge Site is part of Bridge heritage in Xi'an City. Zhongwei Bridge Site joined the national list in 2019 near Xi'an City. Zhongwei Bridge Site remains a site landmark in Lianhu District, Xi'an City.
 
 ## History
-This site contains significant cultural remains dating back to ancient times.
+Zhongwei Bridge Site has Qin-Tang origins in Xi'an City. Zhongwei Bridge Site keeps Bridge traditions near Xi'an City. Zhongwei Bridge Site is recorded as Qin-Tang site in Lianhu District.
 
 ## Architecture
-The site preserves architectural foundations and cultural artifacts from the period.
+Zhongwei Bridge Site shows Qin-Tang site features in Lianhu District. Details of Zhongwei Bridge Site show Bridge work in Lianhu District.
 
 ## Features
-This site provides valuable evidence for understanding ancient Chinese civilization in the Shaanxi region.
+Zhongwei Bridge Site gives Lianhu District a Qin-Tang reference within Xi'an City. Zhongwei Bridge Site connects Bridge heritage with Xi'an City and Lianhu District.

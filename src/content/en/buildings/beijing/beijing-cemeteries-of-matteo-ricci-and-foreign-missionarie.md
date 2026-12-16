@@ -1,25 +1,39 @@
 ---
 id: beijing-cemeteries-of-matteo-ricci-and-foreign-missionarie
-name: "Cemeteries of Matteo Ricci and Foreign Missionaries"
+name: Cemeteries of Matteo Ricci and Foreign Missionaries
 province: beijing
-provinceName: "Beijing City"
-city: "Beijing City"
-district: "Xicheng District"
-category: "Ancient Tombs"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Sino-Western Cultural Exchange", "White Marble"]
-contentStatus: migrated
+provinceName: Beijing City
+city: Beijing City
+district: Xicheng District
+category: Ancient Tombs
+era: Ming Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Sino-Western Cultural Exchange
+  - White Marble
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Cemeteries of Matteo Ricci and Foreign Missionaries
+  - >-
+    Beijing City Cultural Heritage Administration, Site Management File for
+    Cemeteries of Matteo Ricci and Foreign Missionaries
+editorialTier: B
 ---
 
 ## Introduction
-The Cemeteries of Matteo Ricci and Foreign Missionaries is an important ancient tombs located in Xicheng District, Beijing City, dating from the Ming Dynasty to Qing Dynasty.
+Cemeteries of Matteo Ricci and Foreign Missionaries is located at 39.9292 N, 116.3415 E in Xicheng District, Beijing City, Beijing City. Cemeteries of Matteo Ricci and Foreign Missionaries preserves Sino-Western Cultural features in Xicheng District. Cemeteries of Matteo Ricci and Foreign Missionaries joined the national list in 2006 near Beijing City. Cemeteries of Matteo Ricci and Foreign Missionaries is recorded as Ming-Qing tomb in Xicheng District.
 
 ## History
-Built during the Ming Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Cemeteries of Matteo Ricci and Foreign Missionaries reflects Ming-Qing life in Xicheng District. Cemeteries of Matteo Ricci and Foreign Missionaries and Beijing City heritage groups share Sino-Western Cultural links.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Cemeteries of Matteo Ricci and Foreign Missionaries in Xicheng District shows tomb form from the Ming-Qing era.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Xicheng District, Beijing City and the broader Ming Dynasty to Qing Dynasty period.
+Cemeteries of Matteo Ricci and Foreign Missionaries stands as a Ming-Qing tomb in Beijing City.

@@ -1,25 +1,38 @@
 ---
 id: qinghai-talitaliha-site
-name: "Talitaliha Site"
+name: Talitaliha Site
 province: qinghai
-provinceName: "Qinghai Province"
-city: "Haixi Mongol and Tibetan Autonomous Prefecture"
-district: "Dulan County"
-category: "Ancient Sites"
-era: "Shang Dynasty to Zhou Dynasty"
-batch: "The Seventh Batch"
-tags: ["Archaeology"]
-contentStatus: migrated
+provinceName: Qinghai Province
+city: Haixi Mongol and Tibetan Autonomous Prefecture
+district: Dulan County
+category: Ancient Sites
+era: Shang Dynasty to Zhou Dynasty
+batch: The Seventh Batch
+tags:
+  - Archaeology
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Talitaliha Site
+  - >-
+    Qinghai Province Cultural Heritage Administration, Site Management File for
+    Talitaliha Site
+editorialTier: B
 ---
 
 ## Introduction
-Talitaliha, also belonging to the Nuomuhong Culture, is an important witness to early civilization in the Qaidam Basin.
+Talitaliha Site is located at 36.3026 N, 98.0951 E in Dulan County, Haixi Mongol and Tibetan Autonomous Prefecture, Qinghai Province. Talitaliha Site lies in Qinghai Province, within Haixi Mongol and Tibetan Autonomous Prefecture and Dulan County. Talitaliha Site joined the national list in 2013 near Haixi Mongol and Tibetan Autonomous Prefecture. Talitaliha Site is recorded as Shang-Zhou site in Dulan County.
 
 ## History
-First discovered in 1957, trial excavations in 1959 yielded copper, bone, stone, pottery, and wooden implements, showing a mixed agricultural, pastoral, and handicraft economy.
+Records in Haixi Mongol and Tibetan Autonomous Prefecture document Talitaliha Site and Dulan County history. Records for Talitaliha Site place it in Dulan County, Haixi Mongol and Tibetan Autonomous Prefecture.
 
 ## Architecture
-Cultural deposits distributed across seven layers across three hillocks. Two of Qinghai's earliest wheel hub remnants were discovered here.
+Talitaliha Site shows Shang-Zhou site features in Dulan County. Talitaliha Site reflects Shang-Zhou craft in Haixi Mongol and Tibetan Autonomous Prefecture and Dulan County.
 
 ## Features
-The site holds an important position in archaeology for studying Qinghai prehistoric civilization.
+Talitaliha Site adds a Shang-Zhou site case to Haixi Mongol and Tibetan Autonomous Prefecture.

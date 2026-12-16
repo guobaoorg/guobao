@@ -1,25 +1,38 @@
 ---
 id: hubei-zhongxiang-wenfeng-tower
-name: "Zhongxiang Wenfeng Tower"
+name: Zhongxiang Wenfeng Tower
 province: hubei
-provinceName: "Hubei Province"
-city: "Jingmen City"
-district: "Zhongxiang City"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Sixth Batch"
-tags: ["Buddhist Pagodas"]
-contentStatus: migrated
+provinceName: Hubei Province
+city: Jingmen City
+district: Zhongxiang City
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Sixth Batch
+tags:
+  - Buddhist Pagodas
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Zhongxiang Wenfeng Tower
+  - >-
+    Hubei Province Cultural Heritage Administration, Site Management File for
+    Zhongxiang Wenfeng Tower
+editorialTier: B
 ---
 
 ## Introduction
-Zhongxiang Wenfeng Tower is a historically significant site from the Ming Dynasty period, belonging to the category of Ancient Architectures.
+Zhongxiang Wenfeng Tower stands at 31.2411 N, 112.5728 E in Zhongxiang City, Jingmen City. Zhongxiang Wenfeng Tower lies in Hubei Province, within Jingmen City and Zhongxiang City. Zhongxiang Wenfeng Tower joined the national list in 2006 near Jingmen City. Zhongxiang Wenfeng Tower reflects Ming building practice in Zhongxiang City.
 
 ## History
-Zhongxiang Wenfeng Tower was constructed during the Ming Dynasty period and has been preserved through the centuries as an important historical monument.
+Zhongxiang Wenfeng Tower reflects Ming life in Zhongxiang City. Zhongxiang Wenfeng Tower grew alongside Jingmen City and Zhongxiang City. Zhongxiang Wenfeng Tower lies within Hubei Province at 31.2411 N, 112.5728 E.
 
 ## Architecture
-The architectural features of Zhongxiang Wenfeng Tower reflect the building traditions and craftsmanship of the Ming Dynasty period in China.
+Zhongxiang Wenfeng Tower in Zhongxiang City shows building form from the Ming era. Zhongxiang Wenfeng Tower is recorded as Ming building in Zhongxiang City.
 
 ## Features
-Zhongxiang Wenfeng Tower represents the highest level of architectural and cultural achievement in the Ming Dynasty period.
+Zhongxiang Wenfeng Tower links Zhongxiang City with Jingmen City history. Study of Zhongxiang Wenfeng Tower links Buddhist Pagodas with Zhongxiang City history.

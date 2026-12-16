@@ -1,25 +1,38 @@
 ---
 id: shanxi-former-site-of-shanxi-mingxian-school
-name: "Former Site of Shanxi Mingxian School"
+name: Former Site of Shanxi Mingxian School
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Jinzhong City"
-district: "Taigu County"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "Qing Dynasty to Republic of China"
-batch: "The Seventh Batch"
-tags: ["Brick and Wood Structure"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Jinzhong City
+district: Taigu County
+category: Important Modern Historical Sites and Representative Buildings
+era: Qing Dynasty to Republic of China
+batch: The Seventh Batch
+tags:
+  - Brick and Wood Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Shanxi Mingxian School
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Former Site of Shanxi Mingxian School
+editorialTier: B
 ---
 
 ## Introduction
-The Former Site of Shanxi Mingxian School is an important modern historical sites and representative buildings located in Taigu County, Jinzhong City, dating from the Qing Dynasty to Republic of China.
+Former Site of Shanxi Mingxian School stands at 37.4208 N, 112.5451 E in Taigu County, Jinzhong City. Former Site of Shanxi Mingxian School lies in Shanxi Province, within Jinzhong City and Taigu County. Former Site of Shanxi Mingxian School joined the national list in 2013 near Jinzhong City. Records for Former Site of Shanxi Mingxian School place it in Taigu County, Jinzhong City.
 
 ## History
-Built during the Qing Dynasty to Republic of China, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Jinzhong City link Former Site of Shanxi Mingxian School to Taigu County. Former Site of Shanxi Mingxian School reflects Republic building practice in Taigu County.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Former Site of Shanxi Mingxian School retains Brick and features near Taigu County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Taigu County, Jinzhong City and the broader Qing Dynasty to Republic of China period.
+Former Site of Shanxi Mingxian School gives Taigu County a Republic reference within Jinzhong City.

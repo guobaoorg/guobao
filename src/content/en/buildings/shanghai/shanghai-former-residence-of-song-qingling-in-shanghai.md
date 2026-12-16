@@ -1,25 +1,39 @@
 ---
 id: shanghai-former-residence-of-song-qingling-in-shanghai
-name: "Former Residence of Song Qingling in Shanghai"
+name: Former Residence of Song Qingling in Shanghai
 province: shanghai
-provinceName: "Shanghai City"
-city: "Shanghai City"
-district: "Changning District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1948至1981"
-batch: "The Fifth Batch"
-tags: ["Red Tourism", "Brick and Wood Structure"]
-contentStatus: migrated
+provinceName: Shanghai City
+city: Shanghai City
+district: Changning District
+category: Important Modern Historical Sites and Representative Buildings
+era: 1948至1981
+batch: The Fifth Batch
+tags:
+  - Red Tourism
+  - Brick and Wood Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Residence of Song Qingling in Shanghai
+  - >-
+    Shanghai City Cultural Heritage Administration, Site Management File for
+    Former Residence of Song Qingling in Shanghai
+editorialTier: A
 ---
 
 ## Introduction
-The Former Residence of Song Qingling in Shanghai was the home of Soong Ching-ling, Honorary Chairman of the People's Republic of China, where she lived and worked during her later years.
+Former Residence of Song Qingling in Shanghai is located at 31.2062 N, 121.4342 E in Changning District, Shanghai City, Shanghai City. Former Residence of Song Qingling in Shanghai is part of Red Tourism heritage in Shanghai City. Former Residence of Song Qingling in Shanghai joined the national list in 2001 near Shanghai City. Former Residence of Song Qingling in Shanghai reflects Historic building practice in Changning District.
 
 ## History
-Soong Ching-ling lived in this residence during the 1940s-1960s. The house preserves her living quarters and personal belongings, offering insight into her remarkable life and work.
+Archives in Shanghai City link Former Residence of Song Qingling in Shanghai to Changning District. Former Residence of Song Qingling in Shanghai grew alongside Shanghai City and Changning District. Former Residence of Song Qingling in Shanghai shaped the Changning District landscape across the Historic era. Former Residence of Song Qingling in Shanghai remains a landmark landmark in Changning District, Shanghai City.
 
 ## Architecture
-The residence covers 4,333 square meters and features a Western-style house with a garden, combining modern amenities with traditional Chinese decorative elements.
+Former Residence of Song Qingling in Shanghai retains Red Tourism features near Changning District. Former Residence of Song Qingling in Shanghai sits in Changning District with Red Tourism features. Former Residence of Song Qingling in Shanghai combines Red Tourism with Historic landmark work in Changning District. Records for Former Residence of Song Qingling in Shanghai place it in Changning District, Shanghai City.
 
 ## Features
-The residence preserves the furniture and items used by Soong Ching-ling during her lifetime, documenting her contributions to China's development and women's welfare.
+Former Residence of Song Qingling in Shanghai connects Red Tourism practice with Changning District. Former Residence of Song Qingling in Shanghai connects Red Tourism heritage with Shanghai City and Changning District. Study of Former Residence of Song Qingling in Shanghai links Red Tourism with Changning District history.

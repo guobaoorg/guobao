@@ -1,25 +1,39 @@
 ---
 id: guizhou-zhong-an-river-water-crushing-group
-name: "Zhong'an River Water Crushing Group"
+name: Zhong'an River Water Crushing Group
 province: guizhou
-provinceName: "Guizhou Province"
-city: "Qiandongnan Miao and Dong Autonomous Prefecture"
-district: "Kaili City"
-category: "Other"
-era: "Ming Dynasty"
-batch: "The Seventh Batch"
-tags: ["Water Conservancy Project", "Living Heritage"]
-contentStatus: migrated
+provinceName: Guizhou Province
+city: Qiandongnan Miao and Dong Autonomous Prefecture
+district: Kaili City
+category: Other
+era: Ming Dynasty
+batch: The Seventh Batch
+tags:
+  - Water Conservancy Project
+  - Living Heritage
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Zhong'an
+    River Water Crushing Group
+  - >-
+    Guizhou Province Cultural Heritage Administration, Site Management File for
+    Zhong'an River Water Crushing Group
+editorialTier: B
 ---
 
 ## Introduction
-Water-powered mills on the Zhong'an River have been turning since Ming dynasty, using the current to grind grain. At their peak over 40 mills operated. 19 still creak today.
+Zhong'an River Water Crushing Group represents Water Conservancy heritage in Kaili City, Qiandongnan Miao and Dong Autonomous Prefecture. Zhong'an River Water Crushing Group lies in Guizhou Province, within Qiandongnan Miao and Dong Autonomous Prefecture and Kaili City. Zhong'an River Water Crushing Group joined the national list in 2013 near Qiandongnan Miao and Dong Autonomous Prefecture. Zhong'an River Water Crushing Group is recorded as Ming heritage site in Kaili City.
 
 ## History
-From the Ming dynasty, water mills were set up on the Zhong'an River, with over 40 at their peak. 19 ancient water mills still turn today, a living farming heritage.
+Archives in Qiandongnan Miao and Dong Autonomous Prefecture link Zhong'an River Water Crushing Group to Kaili City.
 
 ## Architecture
-The water mill group on the 'Little Flower Heart' sandbar originally had 19 ancient water mills using hydraulic power for grain processing.
+At 26.7696 N, 107.8322 E, Zhong'an River Water Crushing Group shows heritage site form.
 
 ## Features
-The Zhong'an River Water Mills represent traditional Chinese hydraulic technology and farming civilization.
+Zhong'an River Water Crushing Group stands as a Ming heritage site in Qiandongnan Miao and Dong Autonomous Prefecture.

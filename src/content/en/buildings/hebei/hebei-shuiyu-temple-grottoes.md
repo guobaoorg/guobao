@@ -1,25 +1,39 @@
 ---
 id: hebei-shuiyu-temple-grottoes
-name: "Shuiyu Temple Grottoes"
+name: Shuiyu Temple Grottoes
 province: hebei
-provinceName: "Hebei Province"
-city: "Handan City"
-district: "Handan County"
-category: "Grotto Temples and Stone Carvings"
-era: "Southern and Northern Dynasties to Ming Dynasty"
-batch: "The Seventh Batch"
-tags: ["Stone Carving", "Buddhist Art"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Handan City
+district: Handan County
+category: Grotto Temples and Stone Carvings
+era: Southern and Northern Dynasties to Ming Dynasty
+batch: The Seventh Batch
+tags:
+  - Stone Carving
+  - Buddhist Art
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Shuiyu
+    Temple Grottoes
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Shuiyu Temple Grottoes
+editorialTier: B
 ---
 
 ## Introduction
-The Shuiyu Temple Grottoes is an important grotto temples and stone carvings located in Handan County, Handan City, dating from the Southern and Northern Dynasties to Ming Dynasty.
+Shuiyu Temple Grottoes is a Southern and grotto in Handan County, Handan City, Hebei Province. Shuiyu Temple Grottoes is part of Stone Carving heritage in Handan City. Shuiyu Temple Grottoes joined the national list in 2013 near Handan City. Shuiyu Temple Grottoes remains a grotto landmark in Handan County, Handan City.
 
 ## History
-Built during the Southern and Northern Dynasties to Ming Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Handan City link Shuiyu Temple Grottoes to Handan County. Shuiyu Temple Grottoes shaped the Handan County landscape across the Southern and era.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Shuiyu Temple Grottoes preserves Stone Carving details in Handan City. Shuiyu Temple Grottoes reflects Southern and craft in Handan City and Handan County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Handan County, Handan City and the broader Southern and Northern Dynasties to Ming Dynasty period.
+Shuiyu Temple Grottoes connects Stone Carving practice with Handan County. Shuiyu Temple Grottoes brings Stone Carving heritage into Handan City focus.

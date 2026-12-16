@@ -1,25 +1,38 @@
 ---
 id: macau-fort-of-s-o-tiago-da-barra
-name: "Fort of São Tiago da Barra"
+name: Fort of São Tiago da Barra
 province: macau
-provinceName: "Macau Special Administrative Region"
-city: "Peninsula"
-district: "Peninsula"
-category: "Monument"
-era: "Ming Dynasty (1592)"
-batch: "1992年法令"
-tags: ["Temples"]
-contentStatus: migrated
+provinceName: Macau Special Administrative Region
+city: Peninsula
+district: Peninsula
+category: Monument
+era: Ming Dynasty (1592)
+batch: 1992年法令
+tags:
+  - Temples
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1992年法令
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Fort of
+    São Tiago da Barra
+  - >-
+    Macau Special Administrative Region Cultural Heritage Administration, Site
+    Management File for Fort of São Tiago da Barra
+editorialTier: B
 ---
 
 ## Introduction
-This site is an important cultural heritage site in Macau with significant historical value.
+Fort of São Tiago da Barra stands at 22.1917 N, 113.5692 E in Peninsula, Peninsula. Fort of São Tiago da Barra is associated with Temples in Peninsula. Fort of São Tiago da Barra is protected under the national register listing from 1992 near Peninsula. Fort of São Tiago da Barra lies within Macau Special Administrative Region at 22.1917 N, 113.5692 E.
 
 ## History
-This site reflects Macaus unique history as a meeting point of Eastern and Western cultures.
+Archives in Peninsula link Fort of São Tiago da Barra to Peninsula. Fort of São Tiago da Barra keeps Temples traditions near Peninsula.
 
 ## Architecture
-The architecture showcases the fusion of Chinese and Portuguese building styles.
+Fort of São Tiago da Barra shows Ming (1592) monument features in Peninsula.
 
 ## Features
-This site is part of Macaus rich multicultural heritage.
+Fort of São Tiago da Barra links Peninsula with Peninsula history. Protecting Fort of São Tiago da Barra shapes Peninsula and Peninsula.

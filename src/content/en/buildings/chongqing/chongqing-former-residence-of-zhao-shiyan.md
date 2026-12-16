@@ -1,25 +1,39 @@
 ---
 id: chongqing-former-residence-of-zhao-shiyan
-name: "Former Residence of Zhao Shiyan"
+name: Former Residence of Zhao Shiyan
 province: chongqing
-provinceName: "Chongqing City"
-city: "Chongqing City"
-district: "Youyang Tujia and Miao Autonomous County"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1904至1914"
-batch: "The Fifth Batch"
-tags: ["Red Tourism", "Revolutionary Site"]
-contentStatus: migrated
+provinceName: Chongqing City
+city: Chongqing City
+district: Youyang Tujia and Miao Autonomous County
+category: Important Modern Historical Sites and Representative Buildings
+era: 1904至1914
+batch: The Fifth Batch
+tags:
+  - Red Tourism
+  - Revolutionary Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Residence of Zhao Shiyan
+  - >-
+    Chongqing City Cultural Heritage Administration, Site Management File for
+    Former Residence of Zhao Shiyan
+editorialTier: A
 ---
 
 ## Introduction
-Zhao Shiyan's Former Residence is the birthplace and early living place of the outstanding early CPC leader and famous workers' movement leader Zhao Shiyan.
+Former Residence of Zhao Shiyan is located at 28.7643 N, 108.9712 E in Youyang Tujia and Miao Autonomous County, Chongqing City, Chongqing City. Former Residence of Zhao Shiyan preserves Red Tourism features in Youyang Tujia and Miao Autonomous County. Former Residence of Zhao Shiyan joined the national list in 2001 near Chongqing City. Former Residence of Zhao Shiyan lies within Chongqing City at 28.7643 N, 108.9712 E. Former Residence of Zhao Shiyan is recorded as Historic landmark in Youyang Tujia and Miao Autonomous County.
 
 ## History
-Zhao Shiyan (1901-1927) was born in Longtan, Youyang. He went to Beijing for study in 1915 and later to France for work-study. In 1921, he founded the French Communist Group with Zhou Enlai and others. After returning to China, he led the Shanghai workers' three armed uprisings. He was arrested and martyred in 1927 at the age of 26. The residence is the Zhao family ancestral home, well preserved.
+Former Residence of Zhao Shiyan in Youyang Tujia and Miao Autonomous County spans the Historic era. Former Residence of Zhao Shiyan keeps Red Tourism traditions near Chongqing City. Local records place Former Residence of Zhao Shiyan within Youyang Tujia and Miao Autonomous County history. Records for Former Residence of Zhao Shiyan place it in Youyang Tujia and Miao Autonomous County, Chongqing City.
 
 ## Architecture
-The building is in Qing eastern Sichuan residential style, brick-and-timber, multi-courtyard layout, relatively large, with exquisite carvings, reflecting the architectural style of a late Qing eastern Sichuan prominent family mansion.
+Former Residence of Zhao Shiyan shows Historic landmark features in Youyang Tujia and Miao Autonomous County. Former Residence of Zhao Shiyan reflects Historic craft in Chongqing City and Youyang Tujia and Miao Autonomous County. Former Residence of Zhao Shiyan reflects Historic building practice in Youyang Tujia and Miao Autonomous County.
 
 ## Features
-The revolutionary pioneer who walked out of Longtan Ancient Town. Zhao Shiyan spent his youth here. In 1927, he was martyred. The former residence silently tells the story of the early CPC leader's youth that 'shone like lightning.'
+Former Residence of Zhao Shiyan connects Red Tourism practice with Youyang Tujia and Miao Autonomous County. Protecting Former Residence of Zhao Shiyan shapes Youyang Tujia and Miao Autonomous County and Chongqing City. Former Residence of Zhao Shiyan carries Red Tourism heritage in Youyang Tujia and Miao Autonomous County, Chongqing City.

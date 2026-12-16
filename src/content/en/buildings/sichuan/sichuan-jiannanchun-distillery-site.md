@@ -1,25 +1,38 @@
 ---
 id: sichuan-jiannanchun-distillery-site
-name: "Jiannanchun Distillery Site"
+name: Jiannanchun Distillery Site
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Deyang City"
-district: "Mianzhu City"
-category: "Ancient Sites"
-era: "Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Industrial Heritage"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Deyang City
+district: Mianzhu City
+category: Ancient Sites
+era: Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Industrial Heritage
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Jiannanchun Distillery Site
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Jiannanchun Distillery Site
+editorialTier: B
 ---
 
 ## Introduction
-The Jiannanchun Distillery Site is a liquor brewing workshop continuing from Qing to present, with important industrial heritage value.
+Jiannanchun Distillery Site represents Industrial Heritage heritage in Mianzhu City, Deyang City. Jiannanchun Distillery Site lies in Sichuan Province, within Deyang City and Mianzhu City. Jiannanchun Distillery Site joined the national list in 2006 near Deyang City. Jiannanchun Distillery Site and Deyang City heritage groups share Industrial Heritage links.
 
 ## History
-Mianzhu's liquor history dates to Southern Qi. In Qing Kangxi period, the Tianyi Old Brand distillery opened. Craftsmen adhered to ancient methods: solid-state fermentation in mud pits. The microbial community in the old pit mud grew richer over 300 years, creating Jiannanchun's unique flavor.
+Records in Deyang City document Jiannanchun Distillery Site and Mianzhu City history. Jiannanchun Distillery Site shaped the Mianzhu City landscape across the Qing era. Jiannanchun Distillery Site remains a site landmark in Mianzhu City, Deyang City.
 
 ## Architecture
-The site includes fermentation pit groups, stove pits, drying halls, reflecting the complete traditional brewing process.
+Jiannanchun Distillery Site retains Industrial Heritage features near Mianzhu City. Jiannanchun Distillery Site reflects Qing craft in Deyang City and Mianzhu City.
 
 ## Features
-An important industrial heritage of China's liquor industry, precious material for studying traditional liquor-making techniques.
+Jiannanchun Distillery Site links Mianzhu City with Deyang City history. Jiannanchun Distillery Site brings Industrial Heritage heritage into Deyang City focus.

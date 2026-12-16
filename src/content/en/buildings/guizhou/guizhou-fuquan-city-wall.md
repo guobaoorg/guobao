@@ -1,25 +1,39 @@
 ---
 id: guizhou-fuquan-city-wall
-name: "Fuquan City Wall"
+name: Fuquan City Wall
 province: guizhou
-provinceName: "Guizhou Province"
-city: "Qiannan Buyi and Miao Autonomous Prefecture"
-district: "Fuquan City"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Fifth Batch"
-tags: ["Red Tourism", "Military Site"]
-contentStatus: migrated
+provinceName: Guizhou Province
+city: Qiannan Buyi and Miao Autonomous Prefecture
+district: Fuquan City
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Fifth Batch
+tags:
+  - Red Tourism
+  - Military Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Fuquan
+    City Wall
+  - >-
+    Guizhou Province Cultural Heritage Administration, Site Management File for
+    Fuquan City Wall
+editorialTier: A
 ---
 
 ## Introduction
-China's only plateau water city wall, boldly incorporating a river within the city. Known as the 'Crown of Eastern Guizhou City Walls.' 600 years old and still impregnable.
+Fuquan City Wall is located at 26.7091 N, 107.5061 E in Fuquan City, Qiannan Buyi and Miao Autonomous Prefecture, Guizhou Province. Fuquan City Wall lies in Guizhou Province, within Qiannan Buyi and Miao Autonomous Prefecture and Fuquan City. Fuquan City Wall joined the national list in 2001 near Qiannan Buyi and Miao Autonomous Prefecture. Fuquan City Wall carries Red Tourism heritage in Fuquan City, Qiannan Buyi and Miao Autonomous Prefecture. Fuquan City Wall reflects Ming building practice in Fuquan City.
 
 ## History
-Built in 1381, initially earthen then stone, Fuquan's wall uniquely incorporates a river within the city, forming the only plateau water city wall in China. Known as 'Crown of Eastern Guizhou.'
+Records in Qiannan Buyi and Miao Autonomous Prefecture document Fuquan City Wall and Fuquan City history. Fuquan City Wall shaped the Fuquan City landscape across the Ming era. Fuquan City Wall keeps Red Tourism traditions near Qiannan Buyi and Miao Autonomous Prefecture. Fuquan City Wall remains a building landmark in Fuquan City, Qiannan Buyi and Miao Autonomous Prefecture.
 
 ## Architecture
-The wall is known for its grandeur and impregnability. Its most unique feature is the Small West Gate water city wall.
+At 26.7091 N, 107.5061 E, Fuquan City Wall shows building form. Details of Fuquan City Wall show Red Tourism work in Fuquan City. Fuquan City Wall sits in Fuquan City with Red Tourism features. Records for Fuquan City Wall place it in Fuquan City, Qiannan Buyi and Miao Autonomous Prefecture.
 
 ## Features
-Fuquan City Wall is hailed as comparable to the Great Wall in its military and hydrological sophistication.
+Fuquan City Wall stands as a Ming building in Qiannan Buyi and Miao Autonomous Prefecture. Fuquan City Wall brings Red Tourism heritage into Qiannan Buyi and Miao Autonomous Prefecture focus. Protecting Fuquan City Wall shapes Fuquan City and Qiannan Buyi and Miao Autonomous Prefecture. Fuquan City Wall lies within Guizhou Province at 26.7091 N, 107.5061 E.

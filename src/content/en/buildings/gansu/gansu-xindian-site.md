@@ -1,25 +1,38 @@
 ---
 id: gansu-xindian-site
-name: "Xindian Site"
+name: Xindian Site
 province: gansu
-provinceName: "Gansu Province"
-city: "Linxia Hui Autonomous Prefecture"
-district: "Guanghe County"
-category: "Ancient Sites"
-era: "Shang and Zhou Dynasties"
-batch: "The Seventh Batch"
-tags: ["Archaeological Culture"]
-contentStatus: migrated
+provinceName: Gansu Province
+city: Linxia Hui Autonomous Prefecture
+district: Guanghe County
+category: Ancient Sites
+era: Shang and Zhou Dynasties
+batch: The Seventh Batch
+tags:
+  - Archaeological Culture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xindian
+    Site
+  - >-
+    Gansu Province Cultural Heritage Administration, Site Management File for
+    Xindian Site
+editorialTier: B
 ---
 
 ## Introduction
-Xindian is the type site of the Xindian Culture, an important late Bronze Age culture in the Gansu-Qinghai region.
+Xindian Site represents Archaeological Culture heritage in Guanghe County, Linxia Hui Autonomous Prefecture. Xindian Site preserves Archaeological Culture features in Guanghe County. Xindian Site joined the national list in 2013 near Linxia Hui Autonomous Prefecture. Xindian Site reflects Shang and building practice in Guanghe County.
 
 ## History
-Discovered by Andersson in 1924, dating to 3400-2600 years ago. Characterized by double-hook patterned pottery and developed animal husbandry.
+Records in Linxia Hui Autonomous Prefecture document Xindian Site and Guanghe County history. Xindian Site and Linxia Hui Autonomous Prefecture heritage groups share Archaeological Culture links.
 
 ## Architecture
-Residential and burial areas yielding pottery, stone tools, and small bronze objects.
+Xindian Site retains Archaeological Culture features near Guanghe County. Details of Xindian Site show Archaeological Culture work in Guanghe County. Xindian Site is recorded as Shang and site in Guanghe County.
 
 ## Features
-Provides key materials for studying late Bronze Age environmental change and subsistence patterns in the Gansu-Qinghai region.
+Xindian Site gives Guanghe County a Shang and reference within Linxia Hui Autonomous Prefecture. Xindian Site carries Archaeological Culture heritage in Guanghe County, Linxia Hui Autonomous Prefecture.

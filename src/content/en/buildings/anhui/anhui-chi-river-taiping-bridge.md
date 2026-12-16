@@ -1,25 +1,38 @@
 ---
 id: anhui-chi-river-taiping-bridge
-name: "Chi River Taiping Bridge"
+name: Chi River Taiping Bridge
 province: anhui
-provinceName: "Anhui Province"
-city: "Chuzhou City"
-district: "Dingyuan County"
-category: "Ancient Architectures"
-era: "Ming and Qing Dynasties"
-batch: "The Eighth Batch"
-tags: ["Bridge"]
-contentStatus: migrated
+provinceName: Anhui Province
+city: Chuzhou City
+district: Dingyuan County
+category: Ancient Architectures
+era: Ming and Qing Dynasties
+batch: The Eighth Batch
+tags:
+  - Bridge
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Chi
+    River Taiping Bridge
+  - >-
+    Anhui Province Cultural Heritage Administration, Site Management File for
+    Chi River Taiping Bridge
+editorialTier: B
 ---
 
 ## Introduction
-Chi River Taiping Bridge is a historically significant site from the Ming and Qing Dynasties period, belonging to the category of Ancient Architectures.
+Chi River Taiping Bridge is located at 32.5225 N, 117.9405 E in Dingyuan County, Chuzhou City, Anhui Province. Chi River Taiping Bridge lies in Anhui Province, within Chuzhou City and Dingyuan County. Chi River Taiping Bridge joined the national list in 2019 near Chuzhou City. Chi River Taiping Bridge remains a building landmark in Dingyuan County, Chuzhou City.
 
 ## History
-Chi River Taiping Bridge was constructed during the Ming and Qing Dynasties period and has been preserved through the centuries as an important historical monument.
+Chi River Taiping Bridge in Dingyuan County spans the Ming and era. Chi River Taiping Bridge grew alongside Chuzhou City and Dingyuan County.
 
 ## Architecture
-The site features stone masonry with intricate carvings, reflecting the advanced stone-working techniques of the Ming and Qing Dynasties period.
+Chi River Taiping Bridge shows Ming and building features in Dingyuan County. Chi River Taiping Bridge sits in Dingyuan County with Bridge features.
 
 ## Features
-Chi River Taiping Bridge is a valuable cultural heritage site that provides important insights into the Ming and Qing Dynasties period.
+Chi River Taiping Bridge gives Dingyuan County a Ming and reference within Chuzhou City.

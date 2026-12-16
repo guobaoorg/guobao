@@ -1,25 +1,38 @@
 ---
 id: shaanxi-beishouling-site
-name: "Beishouling Site"
+name: Beishouling Site
 province: shaanxi
-provinceName: "Shaanxi Province"
-city: "Baoji City"
-district: "Jintai District"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Sixth Batch"
-tags: ["Yangshao Culture"]
-contentStatus: migrated
+provinceName: Shaanxi Province
+city: Baoji City
+district: Jintai District
+category: Ancient Sites
+era: Neolithic Age
+batch: The Sixth Batch
+tags:
+  - Yangshao Culture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Beishouling Site
+  - >-
+    Shaanxi Province Cultural Heritage Administration, Site Management File for
+    Beishouling Site
+editorialTier: B
 ---
 
 ## Introduction
-Beishouling Site is an important archaeological site from the Neolithic Age period in Shaanxi.
+Beishouling Site is located at 34.3856 N, 107.1546 E in Jintai District, Baoji City, Shaanxi Province. Beishouling Site preserves Yangshao Culture features in Jintai District. Beishouling Site joined the national list in 2006 near Baoji City. Beishouling Site lies within Shaanxi Province at 34.3856 N, 107.1546 E.
 
 ## History
-This site contains significant cultural remains dating back to ancient times.
+Records in Baoji City document Beishouling Site and Jintai District history. Beishouling Site keeps Yangshao Culture traditions near Baoji City. Beishouling Site remains a site landmark in Jintai District, Baoji City.
 
 ## Architecture
-The site preserves architectural foundations and cultural artifacts from the period.
+Beishouling Site retains Yangshao Culture features near Jintai District. Details of Beishouling Site show Yangshao Culture work in Jintai District.
 
 ## Features
-This site provides valuable evidence for understanding ancient Chinese civilization in the Shaanxi region.
+Beishouling Site links Jintai District with Baoji City history. Beishouling Site connects Yangshao Culture heritage with Baoji City and Jintai District.

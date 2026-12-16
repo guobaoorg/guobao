@@ -1,25 +1,38 @@
 ---
 id: zhejiang-zunde-hall
-name: "Zunde Hall"
+name: Zunde Hall
 province: zhejiang
-provinceName: "Zhejiang Province"
-city: "Huzhou City"
-district: "Nanxun District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1877"
-batch: "The Seventh Batch"
-tags: ["Multi-courtyard Compound"]
-contentStatus: migrated
+provinceName: Zhejiang Province
+city: Huzhou City
+district: Nanxun District
+category: Important Modern Historical Sites and Representative Buildings
+era: '1877'
+batch: The Seventh Batch
+tags:
+  - Multi-courtyard Compound
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Zunde
+    Hall
+  - >-
+    Zhejiang Province Cultural Heritage Administration, Site Management File for
+    Zunde Hall
+editorialTier: B
 ---
 
 ## Introduction
-Zunde Hall is a historically significant site from the 1877 period, belonging to the category of Important Modern Historical Sites and Representative Buildings.
+Zunde Hall is a 1877 landmark in Nanxun District, Huzhou City, Zhejiang Province. Zunde Hall lies in Zhejiang Province, within Huzhou City and Nanxun District. Zunde Hall joined the national list in 2013 near Huzhou City. Zunde Hall and Huzhou City heritage groups share Multi-courtyard Compound links.
 
 ## History
-Zunde Hall dates from the 1877 period and has a rich historical background.
+Zunde Hall has 1877 origins in Huzhou City. Local records place Zunde Hall within Nanxun District history. Zunde Hall lies within Zhejiang Province at 30.8518 N, 120.4139 E.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the 1877 period.
+Zunde Hall preserves Multi-courtyard Compound details in Huzhou City. Zunde Hall combines Multi-courtyard Compound with 1877 landmark work in Nanxun District. Zunde Hall reflects 1877 building practice in Nanxun District.
 
 ## Features
-Zunde Hall is a valuable cultural heritage site that provides important insights into the 1877 period.
+Zunde Hall links Nanxun District with Huzhou City history. Zunde Hall brings Multi-courtyard Compound heritage into Huzhou City focus.

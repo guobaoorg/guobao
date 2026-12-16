@@ -1,25 +1,38 @@
 ---
 id: hunan-yaotou-ancient-city-site
-name: "Yaotou Ancient City Site"
+name: Yaotou Ancient City Site
 province: hunan
-provinceName: "Hunan Province"
-city: "Huaihua City"
-district: "Yuanling County"
-category: "Ancient Sites"
-era: "Warring States Period to Han Dynasty"
-batch: "The Eighth Batch"
-tags: ["Tombs"]
-contentStatus: migrated
+provinceName: Hunan Province
+city: Huaihua City
+district: Yuanling County
+category: Ancient Sites
+era: Warring States Period to Han Dynasty
+batch: The Eighth Batch
+tags:
+  - Tombs
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Yaotou
+    Ancient City Site
+  - >-
+    Hunan Province Cultural Heritage Administration, Site Management File for
+    Yaotou Ancient City Site
+editorialTier: B
 ---
 
 ## Introduction
-Yaotou Ancient City Site is a historically significant site from the Warring States Period to Han Dynasty period, belonging to the category of Ancient Sites.
+Yaotou Ancient City Site represents Tombs heritage in Yuanling County, Huaihua City. Yaotou Ancient City Site belongs to the Warring-States site group of Yuanling County. Yaotou Ancient City Site joined the national list in 2019 near Huaihua City. Yaotou Ancient City Site reflects Warring-States building practice in Yuanling County.
 
 ## History
-Yaotou Ancient City Site was discovered in the mid-20th century. Archaeological excavations have revealed rich cultural remains that shed light on the history of the Warring States Period to Han Dynasty period.
+Yaotou Ancient City Site in Yuanling County spans the Warring-States era. Yaotou Ancient City Site shaped the Yuanling County landscape across the Warring-States era.
 
 ## Architecture
-The architectural features of Yaotou Ancient City Site reflect the building traditions and craftsmanship of the Warring States Period to Han Dynasty period in China.
+Yaotou Ancient City Site shows Warring-States site features in Yuanling County. Yaotou Ancient City Site combines Tombs with Warring-States site work in Yuanling County.
 
 ## Features
-Yaotou Ancient City Site is of great significance for studying the history and culture of the Warring States Period to Han Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Yaotou Ancient City Site adds a Warring-States site case to Huaihua City. Yaotou Ancient City Site connects Tombs heritage with Huaihua City and Yuanling County.

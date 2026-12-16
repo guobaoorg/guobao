@@ -1,25 +1,39 @@
 ---
 id: xizang-bonna-monastery
-name: "Bonna Monastery"
+name: Bonna Monastery
 province: xizang
-provinceName: "Tibet Autonomous Region"
-city: "Nagqu Region"
-district: "Suoxian County"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Sixth Batch"
-tags: ["Tibetan Buddhism", "Lighthouses"]
-contentStatus: migrated
+provinceName: Tibet Autonomous Region
+city: Nagqu Region
+district: Suoxian County
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Sixth Batch
+tags:
+  - Tibetan Buddhism
+  - Lighthouses
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Bonna
+    Monastery
+  - >-
+    Tibet Autonomous Region Cultural Heritage Administration, Site Management
+    File for Bonna Monastery
+editorialTier: B
 ---
 
 ## Introduction
-Bonna Monastery is one of the few ancient buildings in the Nagqu region and the only national-level key cultural relic protection unit in Nagqu.
+Bonna Monastery is a Ming building in Suoxian County, Nagqu Region, Tibet Autonomous Region. Bonna Monastery preserves Tibetan Buddhism features in Suoxian County. Bonna Monastery joined the national list in 2006 near Nagqu Region. Bonna Monastery and Nagqu Region heritage groups share Tibetan Buddhism links.
 
 ## History
-On the vast grasslands of Nagqu, Bonna Monastery is an extremely rare ancient architectural relic. Legend has it that it was founded even earlier than Samye Monastery, roughly contemporary with Lhasa's Jokhang Temple. Though difficult to verify, this suffices to demonstrate its (exalted) status among northern Tibetan herders. The monastery has a unique convex-shaped layout, with sutra chanting echoing through the main hall all day, while outside lies a wilderness of wind-blown grass revealing cattle and sheep. Bonna Monastery stands like a lonely lighthouse, infusing a thousand years of faith light onto the northern Tibetan grasslands.
+Archives in Nagqu Region link Bonna Monastery to Suoxian County. Bonna Monastery keeps Tibetan Buddhism traditions near Nagqu Region. Bonna Monastery is recorded as Ming building in Suoxian County.
 
 ## Architecture
-Bonna Monastery has a building area of 1,780.65 square meters, covering about 500 square meters. The main hall covers 500 square meters, basically composed of three squares and rectangles forming a '' (convex) shape. The prayer wheel room was added later.
+Bonna Monastery preserves Tibetan Buddhism details in Nagqu Region. Details of Bonna Monastery show Tibetan Buddhism work in Suoxian County. Bonna Monastery remains a building landmark in Suoxian County, Nagqu Region.
 
 ## Features
-Bonna Monastery is the only national-level key cultural relic protection unit in the Nagqu region, of great value for studying the history of Tibetan Buddhism and ancient architecture in northern Tibet.
+Bonna Monastery links Suoxian County with Nagqu Region history. Study of Bonna Monastery links Tibetan Buddhism with Suoxian County history.

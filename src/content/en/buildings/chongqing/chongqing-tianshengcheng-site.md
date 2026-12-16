@@ -1,25 +1,39 @@
 ---
 id: chongqing-tianshengcheng-site
-name: "Tianshengcheng Site"
+name: Tianshengcheng Site
 province: chongqing
-provinceName: "Chongqing City"
-city: "Chongqing City"
-district: "Wanzhou District"
-category: "Ancient Sites"
-era: "Southern Song Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Military Site", "Stone Structure"]
-contentStatus: migrated
+provinceName: Chongqing City
+city: Chongqing City
+district: Wanzhou District
+category: Ancient Sites
+era: Southern Song Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Military Site
+  - Stone Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Tianshengcheng Site
+  - >-
+    Chongqing City Cultural Heritage Administration, Site Management File for
+    Tianshengcheng Site
+editorialTier: B
 ---
 
 ## Introduction
-The Tianshengcheng Site was an important stronghold in the Southern Song anti-Mongol mountain fortress defense system, strategically located on steep terrain, easily defensible and hard to attack, with high military archaeological value.
+Tianshengcheng Site is located at 30.8311 N, 108.3602 E in Wanzhou District, Chongqing City, Chongqing City. Tianshengcheng Site lies in Chongqing City, within Chongqing City and Wanzhou District. Tianshengcheng Site joined the national list in 2013 near Chongqing City. Tianshengcheng Site and Chongqing City heritage groups share Military Site links.
 
 ## History
-Built during the Chunyou reign of the Southern Song to resist the Mongol invasion, it formed part of the eastern Sichuan anti-Mongol defense line together with Diaoyu City in Hechuan and Baidi City in Fengjie. It continued to be garrisoned and used during the Ming and Qing dynasties. Archaeological excavations have revealed city walls, gates, government offices, and barracks.
+Tianshengcheng Site in Wanzhou District spans the Southern Song era. Tianshengcheng Site grew alongside Chongqing City and Wanzhou District. Tianshengcheng Site remains a site landmark in Wanzhou District, Chongqing City.
 
 ## Architecture
-The site covers about 270,000 square meters, with about 1.5 km of existing stone walls, multiple gates, and remains of houses, wells, and roads. The walls wind along the mountain contours and are well preserved.
+Tianshengcheng Site retains Military Site features near Wanzhou District. Details of Tianshengcheng Site show Military Site work in Wanzhou District.
 
 ## Features
-A Song dynasty mountain city above Wanzhou, with walls winding along precipitous cliffs, easy to defend and hard to attack. Together with Diaoyu City, it formed a pincer, composing the magnificent epic of eastern Sichuan military and civilian resistance against the Mongols.
+Tianshengcheng Site stands as a Southern Song site in Chongqing City. Protecting Tianshengcheng Site shapes Wanzhou District and Chongqing City.

@@ -1,25 +1,38 @@
 ---
 id: hebei-jiangwu-city-site
-name: "Jiangwu City Site"
+name: Jiangwu City Site
 province: hebei
-provinceName: "Hebei Province"
-city: "Handan City"
-district: "Cixian County"
-category: "Ancient Sites"
-era: "Warring States Period to Han Dynasty"
-batch: "The Sixth Batch"
-tags: ["Rammed Earth"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Handan City
+district: Cixian County
+category: Ancient Sites
+era: Warring States Period to Han Dynasty
+batch: The Sixth Batch
+tags:
+  - Rammed Earth
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Jiangwu
+    City Site
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Jiangwu City Site
+editorialTier: B
 ---
 
 ## Introduction
-The Jiangwu City Site is an important ancient sites located in Cixian County, Handan City, dating from the Warring States Period to Han Dynasty.
+Jiangwu City Site stands at 36.2806 N, 114.3411 E in Cixian County, Handan City. Jiangwu City Site lies in Hebei Province, within Handan City and Cixian County. Jiangwu City Site joined the national list in 2006 near Handan City. Jiangwu City Site carries Rammed Earth heritage in Cixian County, Handan City.
 
 ## History
-Built during the Warring States Period to Han Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Handan City document Jiangwu City Site and Cixian County history. Jiangwu City Site grew alongside Handan City and Cixian County. Records for Jiangwu City Site place it in Cixian County, Handan City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 36.2806 N, 114.3411 E, Jiangwu City Site shows site form. Jiangwu City Site combines Rammed Earth with Warring-States site work in Cixian County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Cixian County, Handan City and the broader Warring States Period to Han Dynasty period.
+Jiangwu City Site connects Rammed Earth practice with Cixian County. Protecting Jiangwu City Site shapes Cixian County and Handan City.

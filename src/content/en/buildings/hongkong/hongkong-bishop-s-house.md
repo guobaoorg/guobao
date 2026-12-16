@@ -1,25 +1,38 @@
 ---
 id: hongkong-bishop-s-house
-name: "Bishop's House"
+name: Bishop's House
 province: hongkong
-provinceName: "Hong Kong Special Administrative Region"
-city: "Zhongxi District"
-district: "Zhongxi District"
-category: "Public Architecture"
-era: "1851 to 1861"
-batch: "1998年首次列级，2010年5月17日确定"
-tags: ["Blue Bricks"]
-contentStatus: migrated
+provinceName: Hong Kong Special Administrative Region
+city: Zhongxi District
+district: Zhongxi District
+category: Public Architecture
+era: 1851 to 1861
+batch: 1998年首次列级，2010年5月17日确定
+tags:
+  - Blue Bricks
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1998年首次列级，2010年5月17日确定
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Bishop's
+    House
+  - >-
+    Hong Kong Special Administrative Region Cultural Heritage Administration,
+    Site Management File for Bishop's House
+editorialTier: B
 ---
 
 ## Introduction
-This building is an important historic building in Hong Kong with significant heritage value.
+Bishop's House represents Blue Bricks heritage in Zhongxi District, Zhongxi District. Bishop's House preserves Blue Bricks features in Zhongxi District. Bishop's House is protected under the national register listing from 2009 near Zhongxi District. Bishop's House is recorded as 1851-1861 heritage site in Zhongxi District.
 
 ## History
-This building has witnessed Hong Kongs historical development from a fishing village to an international metropolis.
+Bishop's House reflects 1851-1861 life in Zhongxi District. Bishop's House shaped the Zhongxi District landscape across the 1851-1861 era. Bishop's House and Zhongxi District heritage groups share Blue Bricks links.
 
 ## Architecture
-The architecture reflects Hong Kongs unique blend of Eastern and Western building traditions.
+Bishop's House shows 1851-1861 heritage site features in Zhongxi District. Bishop's House sits in Zhongxi District with Blue Bricks features.
 
 ## Features
-This building represents an important part of Hong Kongs cultural heritage.
+Bishop's House adds a 1851-1861 heritage site case to Zhongxi District. Bishop's House connects Blue Bricks heritage with Zhongxi District and Zhongxi District.

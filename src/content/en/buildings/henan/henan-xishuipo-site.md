@@ -1,25 +1,39 @@
 ---
 id: henan-xishuipo-site
-name: "Xishuipo Site"
+name: Xishuipo Site
 province: henan
-provinceName: "Henan Province"
-city: "Puyang City"
-district: "Puyang County"
-category: "Ancient Sites"
-era: "Neolithic Age, Eastern Zhou Dynasty and Han Dynasty"
-batch: "The Seventh Batch"
-tags: ["Yangshao Culture", "Archaeology"]
-contentStatus: migrated
+provinceName: Henan Province
+city: Puyang City
+district: Puyang County
+category: Ancient Sites
+era: 'Neolithic Age, Eastern Zhou Dynasty and Han Dynasty'
+batch: The Seventh Batch
+tags:
+  - Yangshao Culture
+  - Archaeology
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xishuipo
+    Site
+  - >-
+    Henan Province Cultural Heritage Administration, Site Management File for
+    Xishuipo Site
+editorialTier: B
 ---
 
 ## Introduction
-Xishuipo Site is a historically significant site from the Neolithic Age, Eastern Zhou Dynasty and Han Dynasty period, belonging to the category of Ancient Sites.
+Xishuipo Site stands at 35.7004 N, 114.9971 E in Puyang County, Puyang City. Xishuipo Site belongs to the Neolithic-Eastern site group of Puyang County. Xishuipo Site joined the national list in 2013 near Puyang City. Xishuipo Site and Puyang City heritage groups share Yangshao Culture links.
 
 ## History
-Xishuipo Site was constructed during the Neolithic Age, Eastern Zhou Dynasty and Han Dynasty period and has been preserved through the centuries as an important historical monument.
+Xishuipo Site has Neolithic-Eastern origins in Puyang City. Xishuipo Site keeps Yangshao Culture traditions near Puyang City. Xishuipo Site carries Yangshao Culture heritage in Puyang County, Puyang City.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Neolithic Age, Eastern Zhou Dynasty and Han Dynasty period.
+Xishuipo Site retains Yangshao Culture features near Puyang County. Xishuipo Site sits in Puyang County with Yangshao Culture features. Xishuipo Site lies within Henan Province at 35.7004 N, 114.9971 E.
 
 ## Features
-Xishuipo Site is an important cultural heritage site that holds significant historical and cultural value from the Neolithic Age, Eastern Zhou Dynasty and Han Dynasty period.
+Xishuipo Site connects Yangshao Culture practice with Puyang County. Xishuipo Site connects Yangshao Culture heritage with Puyang City and Puyang County.

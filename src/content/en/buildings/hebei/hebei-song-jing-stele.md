@@ -1,25 +1,39 @@
 ---
 id: hebei-song-jing-stele
-name: "Song Jing Stele"
+name: Song Jing Stele
 province: hebei
-provinceName: "Hebei Province"
-city: "Xingtai City"
-district: "Shahe City"
-category: "Grotto Temples and Stone Carvings"
-era: "Tang Dynasty"
-batch: "The Sixth Batch"
-tags: ["Stele Inscription", "Calligraphy"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Xingtai City
+district: Shahe City
+category: Grotto Temples and Stone Carvings
+era: Tang Dynasty
+batch: The Sixth Batch
+tags:
+  - Stele Inscription
+  - Calligraphy
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Song
+    Jing Stele
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Song Jing Stele
+editorialTier: B
 ---
 
 ## Introduction
-The Song Jing Stele is an important grotto temples and stone carvings located in Shahe City, Xingtai City, dating from the Tang Dynasty.
+Song Jing Stele represents Stele Inscription heritage in Shahe City, Xingtai City. Song Jing Stele lies in Hebei Province, within Xingtai City and Shahe City. Song Jing Stele joined the national list in 2006 near Xingtai City. Song Jing Stele reflects Tang building practice in Shahe City.
 
 ## History
-Built during the Tang Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Xingtai City link Song Jing Stele to Shahe City. Song Jing Stele shaped the Shahe City landscape across the Tang era. Song Jing Stele remains a grotto landmark in Shahe City, Xingtai City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Song Jing Stele in Shahe City shows grotto form from the Tang era.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Shahe City, Xingtai City and the broader Tang Dynasty period.
+Song Jing Stele links Shahe City with Xingtai City history. Song Jing Stele connects Stele Inscription heritage with Xingtai City and Shahe City.

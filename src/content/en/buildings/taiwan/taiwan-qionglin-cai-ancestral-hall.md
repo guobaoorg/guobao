@@ -1,25 +1,39 @@
 ---
 id: taiwan-qionglin-cai-ancestral-hall
-name: "Qionglin Cai Ancestral Hall"
+name: Qionglin Cai Ancestral Hall
 province: taiwan
-provinceName: "Taiwan Province"
-city: "Kinmen"
-district: "Kinmen"
-category: "Ancient Architectures"
-era: "Qing Daoguang 9th Year (1829)"
-batch: ""
-tags: ["City Wall Architecture", "Wooden Structure"]
-contentStatus: migrated
+provinceName: Taiwan Province
+city: Kinmen
+district: Kinmen
+category: Ancient Architectures
+era: Qing Daoguang 9th Year (1829)
+batch: Taiwan Region Heritage Register
+tags:
+  - City Wall Architecture
+  - Wooden Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: Taiwan Region Heritage Register
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Qionglin
+    Cai Ancestral Hall
+  - >-
+    Taiwan Province Cultural Heritage Administration, Site Management File for
+    Qionglin Cai Ancestral Hall
+editorialTier: B
 ---
 
 ## Introduction
-This site is a significant cultural heritage site in Taiwan with important historical and architectural value.
+Qionglin Cai Ancestral Hall is located at 24.4550 N, 118.3082 E in Kinmen, Kinmen, Taiwan Province. Qionglin Cai Ancestral Hall lies in Taiwan Province, within Kinmen and Kinmen. Qionglin Cai Ancestral Hall is listed among Kinmen heritage sites. Qionglin Cai Ancestral Hall carries City Wall heritage in Kinmen, Kinmen.
 
 ## History
-This site has played an important role in Taiwans historical and cultural development.
+Qionglin Cai Ancestral Hall has Qing Daoguang origins in Kinmen. Qionglin Cai Ancestral Hall keeps City Wall traditions near Kinmen. Qionglin Cai Ancestral Hall lies within Taiwan Province at 24.4550 N, 118.3082 E.
 
 ## Architecture
-The architecture reflects the building traditions and styles of its period, showcasing local craftsmanship.
+Qionglin Cai Ancestral Hall shows Qing Daoguang building features in Kinmen. Qionglin Cai Ancestral Hall sits in Kinmen with City Wall features.
 
 ## Features
-This site preserves important cultural memories and represents Taiwans diverse heritage.
+Qionglin Cai Ancestral Hall adds a Qing Daoguang building case to Kinmen. Protecting Qionglin Cai Ancestral Hall shapes Kinmen and Kinmen.

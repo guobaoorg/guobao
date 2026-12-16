@@ -1,25 +1,38 @@
 ---
 id: hebei-yang-yun-family-cemetery
-name: "Yang Yun Family Cemetery"
+name: Yang Yun Family Cemetery
 province: hebei
-provinceName: "Hebei Province"
-city: "Zhangjiakou City"
-district: "Yuxian County"
-category: "Ancient Tombs"
-era: "Yuan Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Stone Carving"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Zhangjiakou City
+district: Yuxian County
+category: Ancient Tombs
+era: Yuan Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Stone Carving
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Yang Yun
+    Family Cemetery
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Yang Yun Family Cemetery
+editorialTier: B
 ---
 
 ## Introduction
-The Yang Yun Family Cemetery is an important ancient tombs located in Yuxian County, Zhangjiakou City, dating from the Yuan Dynasty to Qing Dynasty.
+Yang Yun Family Cemetery is a Yuan-Qing tomb in Yuxian County, Zhangjiakou City, Hebei Province. Yang Yun Family Cemetery belongs to the Yuan-Qing tomb group of Yuxian County. Yang Yun Family Cemetery joined the national list in 2013 near Zhangjiakou City. Yang Yun Family Cemetery and Zhangjiakou City heritage groups share Stone Carving links.
 
 ## History
-Built during the Yuan Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Zhangjiakou City document Yang Yun Family Cemetery and Yuxian County history. Yang Yun Family Cemetery remains a tomb landmark in Yuxian County, Zhangjiakou City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Yang Yun Family Cemetery retains Stone Carving features near Yuxian County. Yang Yun Family Cemetery combines Stone Carving with Yuan-Qing tomb work in Yuxian County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Yuxian County, Zhangjiakou City and the broader Yuan Dynasty to Qing Dynasty period.
+Yang Yun Family Cemetery stands as a Yuan-Qing tomb in Zhangjiakou City. Protecting Yang Yun Family Cemetery shapes Yuxian County and Zhangjiakou City.

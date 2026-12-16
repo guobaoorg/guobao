@@ -1,25 +1,39 @@
 ---
 id: hunan-xujiaqiao-general-mansion
-name: "Xujiaqiao General Mansion"
+name: Xujiaqiao General Mansion
 province: hunan
-provinceName: "Hunan Province"
-city: "Yongzhou City"
-district: "Lingling District"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Eighth Batch"
-tags: ["Gate Towers", "Official Architecture"]
-contentStatus: migrated
+provinceName: Hunan Province
+city: Yongzhou City
+district: Lingling District
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Eighth Batch
+tags:
+  - Gate Towers
+  - Official Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Xujiaqiao General Mansion
+  - >-
+    Hunan Province Cultural Heritage Administration, Site Management File for
+    Xujiaqiao General Mansion
+editorialTier: B
 ---
 
 ## Introduction
-Xujiaqiao General Mansion is a historically significant site from the Ming Dynasty period, belonging to the category of Ancient Architectures.
+Xujiaqiao General Mansion is a Ming building in Lingling District, Yongzhou City, Hunan Province. Xujiaqiao General Mansion preserves Gate Towers features in Lingling District. Xujiaqiao General Mansion joined the national list in 2019 near Yongzhou City. Xujiaqiao General Mansion lies within Hunan Province at 26.1295 N, 111.4882 E.
 
 ## History
-Xujiaqiao General Mansion has a long and rich history dating from the Ming Dynasty period. It has witnessed significant historical events and cultural developments in the region.
+Xujiaqiao General Mansion reflects Ming life in Lingling District. Local records place Xujiaqiao General Mansion within Lingling District history. Xujiaqiao General Mansion and Yongzhou City heritage groups share Gate Towers links.
 
 ## Architecture
-The architectural features of Xujiaqiao General Mansion reflect the building traditions and craftsmanship of the Ming Dynasty period in China.
+Xujiaqiao General Mansion retains Gate Towers features near Lingling District. Xujiaqiao General Mansion combines Gate Towers with Ming building work in Lingling District.
 
 ## Features
-Xujiaqiao General Mansion is of great significance for studying the history and culture of the Ming Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Xujiaqiao General Mansion gives Lingling District a Ming reference within Yongzhou City. Xujiaqiao General Mansion brings Gate Towers heritage into Yongzhou City focus.

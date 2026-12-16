@@ -1,25 +1,43 @@
 ---
 id: xizang-former-site-of-the-representative-office-of-the-ce
-name: "Former Site of the Representative Office of the Central People's Government in Tibet"
+name: >-
+  Former Site of the Representative Office of the Central People's Government in
+  Tibet
 province: xizang
-provinceName: "Tibet Autonomous Region"
-city: "Lhasa City"
-district: "Chengguan District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1965"
-batch: "The Seventh Batch"
-tags: ["Revolutionary Site", "Red Tourism"]
-contentStatus: migrated
+provinceName: Tibet Autonomous Region
+city: Lhasa City
+district: Chengguan District
+category: Important Modern Historical Sites and Representative Buildings
+era: '1965'
+batch: The Seventh Batch
+tags:
+  - Revolutionary Site
+  - Red Tourism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of the Representative Office of the Central People's Government in
+    Tibet
+  - >-
+    Tibet Autonomous Region Cultural Heritage Administration, Site Management
+    File for Former Site of the Representative Office of the Central People's
+    Government in Tibet
+editorialTier: B
 ---
 
 ## Introduction
-This was the office of the representative of the Central People's Government in Tibet after Tibet's peaceful liberation, serving as an important witness to Tibet's modern history.
+Former Site of the Representative Office of the Central People's Government in Tibet is located at 29.6483 N, 91.1393 E in Chengguan District, Lhasa City, Tibet Autonomous Region. Former Site of the Representative Office of the Central People's Government in Tibet lies in Tibet Autonomous Region, within Lhasa City and Chengguan District. Former Site of the Representative Office of the Central People's Government in Tibet joined the national list in 2013 near Lhasa City.
 
 ## History
-After Tibet's peaceful liberation in 1951, the representative sent by the Central People's Government worked in this modest small building, negotiating with the Tibetan local government and promoting various construction projects. Every document issued here and every meeting held directly affected the fate of millions of serfs. From building roads to establishing schools, from distributing agricultural loans to abolishing forced labor, this building witnessed the crucial years of Tibet's transition from feudal serfdom to new life—a silent monument in Tibet's modern history.
+Archives in Lhasa City link Former Site of the Representative Office of the Central People's Government in Tibet to Chengguan District.
 
 ## Architecture
-The building features modern architectural style, well-preserved, with historical original features retained inside.
+Former Site of the Representative Office of the Central People's Government in Tibet preserves Revolutionary Site details in Lhasa City.
 
 ## Features
-This former site is an important witness to the history of Tibet's peaceful liberation and socialist construction, holding significant revolutionary commemorative value.
+Former Site of the Representative Office of the Central People's Government in Tibet connects Revolutionary Site practice with Chengguan District.

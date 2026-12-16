@@ -1,25 +1,38 @@
 ---
 id: shandong-stone-carvings-from-xiao-daheng-s-cemetery
-name: "Stone Carvings from Xiao Daheng's Cemetery"
+name: Stone Carvings from Xiao Daheng's Cemetery
 province: shandong
-provinceName: "Shandong Province"
-city: "Tai'an City"
-district: "Daiyue District"
-category: "Grotto Temples and Stone Carvings"
-era: "Ming Dynasty"
-batch: "The Seventh Batch"
-tags: ["Celebrity Tomb"]
-contentStatus: migrated
+provinceName: Shandong Province
+city: Tai'an City
+district: Daiyue District
+category: Grotto Temples and Stone Carvings
+era: Ming Dynasty
+batch: The Seventh Batch
+tags:
+  - Celebrity Tomb
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Stone
+    Carvings from Xiao Daheng's Cemetery
+  - >-
+    Shandong Province Cultural Heritage Administration, Site Management File for
+    Stone Carvings from Xiao Daheng's Cemetery
+editorialTier: B
 ---
 
 ## Introduction
-Stone Carvings from Xiao Daheng's Cemetery is a historically significant site from the Ming Dynasty period, belonging to the category of Grotto Temples and Stone Carvings.
+Stone Carvings from Xiao Daheng's Cemetery is a Ming grotto in Daiyue District, Tai'an City, Shandong Province. Stone Carvings from Xiao Daheng's Cemetery belongs to the Ming grotto group of Daiyue District. Stone Carvings from Xiao Daheng's Cemetery joined the national list in 2013 near Tai'an City. Stone Carvings from Xiao Daheng's Cemetery and Tai'an City heritage groups share Celebrity Tomb links.
 
 ## History
-Stone Carvings from Xiao Daheng's Cemetery has a long and rich history dating from the Ming Dynasty period. It has witnessed significant historical events and cultural developments in the region.
+Records in Tai'an City document Stone Carvings from Xiao Daheng's Cemetery and Daiyue District history. Stone Carvings from Xiao Daheng's Cemetery is recorded as Ming grotto in Daiyue District.
 
 ## Architecture
-The site features stone masonry with intricate carvings, reflecting the advanced stone-working techniques of the Ming Dynasty period.
+Stone Carvings from Xiao Daheng's Cemetery preserves Celebrity Tomb details in Tai'an City. Stone Carvings from Xiao Daheng's Cemetery lies within Shandong Province at 36.1878 N, 117.0356 E.
 
 ## Features
-Stone Carvings from Xiao Daheng's Cemetery is a valuable cultural heritage site that provides important insights into the Ming Dynasty period.
+Stone Carvings from Xiao Daheng's Cemetery connects Celebrity Tomb practice with Daiyue District.

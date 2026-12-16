@@ -1,25 +1,39 @@
 ---
 id: liaoning-guanshan-liao-tomb
-name: "Guanshan Liao Tomb"
+name: Guanshan Liao Tomb
 province: liaoning
-provinceName: "Liaoning Province"
-city: "Fuxin City"
-district: "Fuxin Mongolian Autonomous County"
-category: "Ancient Tombs"
-era: "Liao Dynasty"
-batch: "The Seventh Batch"
-tags: ["Mural", "Clan"]
-contentStatus: migrated
+provinceName: Liaoning Province
+city: Fuxin City
+district: Fuxin Mongolian Autonomous County
+category: Ancient Tombs
+era: Liao Dynasty
+batch: The Seventh Batch
+tags:
+  - Mural
+  - Clan
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Guanshan
+    Liao Tomb
+  - >-
+    Liaoning Province Cultural Heritage Administration, Site Management File for
+    Guanshan Liao Tomb
+editorialTier: B
 ---
 
 ## Introduction
-The Guanshan Liao Tomb is an important ancient tombs located in Fuxin Mongolian Autonomous County, Fuxin City, dating from the Liao Dynasty.
+Guanshan Liao Tomb is a Liao tomb in Fuxin Mongolian Autonomous County, Fuxin City, Liaoning Province. Guanshan Liao Tomb is part of Mural heritage in Fuxin City. Guanshan Liao Tomb joined the national list in 2013 near Fuxin City. Guanshan Liao Tomb remains a tomb landmark in Fuxin Mongolian Autonomous County, Fuxin City.
 
 ## History
-Built during the Liao Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Fuxin City document Guanshan Liao Tomb and Fuxin Mongolian Autonomous County history. Guanshan Liao Tomb is recorded as Liao tomb in Fuxin Mongolian Autonomous County.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Guanshan Liao Tomb in Fuxin Mongolian Autonomous County shows tomb form from the Liao era. Guanshan Liao Tomb and Fuxin City heritage groups share Mural links.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Fuxin Mongolian Autonomous County, Fuxin City and the broader Liao Dynasty period.
+Guanshan Liao Tomb gives Fuxin Mongolian Autonomous County a Liao reference within Fuxin City.

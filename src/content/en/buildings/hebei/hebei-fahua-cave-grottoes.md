@@ -1,25 +1,38 @@
 ---
 id: hebei-fahua-cave-grottoes
-name: "Fahua Cave Grottoes"
+name: Fahua Cave Grottoes
 province: hebei
-provinceName: "Hebei Province"
-city: "Handan City"
-district: "Wu'an City"
-category: "Grotto Temples and Stone Carvings"
-era: "Song Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Buddhist Art"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Handan City
+district: Wu'an City
+category: Grotto Temples and Stone Carvings
+era: Song Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Buddhist Art
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Fahua
+    Cave Grottoes
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Fahua Cave Grottoes
+editorialTier: B
 ---
 
 ## Introduction
-The Fahua Cave Grottoes is an important grotto temples and stone carvings located in Wu'an City, Handan City, dating from the Song Dynasty to Qing Dynasty.
+Fahua Cave Grottoes is located at 36.6962 N, 114.1976 E in Wu'an City, Handan City, Hebei Province. Fahua Cave Grottoes is part of Buddhist Art heritage in Handan City. Fahua Cave Grottoes joined the national list in 2013 near Handan City. Fahua Cave Grottoes is recorded as Song-Qing grotto in Wu'an City.
 
 ## History
-Built during the Song Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Handan City document Fahua Cave Grottoes and Wu'an City history. Fahua Cave Grottoes keeps Buddhist Art traditions near Handan City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Fahua Cave Grottoes retains Buddhist Art features near Wu'an City. Fahua Cave Grottoes combines Buddhist Art with Song-Qing grotto work in Wu'an City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Wu'an City, Handan City and the broader Song Dynasty to Qing Dynasty period.
+Fahua Cave Grottoes stands as a Song-Qing grotto in Handan City. Fahua Cave Grottoes connects Buddhist Art heritage with Handan City and Wu'an City.

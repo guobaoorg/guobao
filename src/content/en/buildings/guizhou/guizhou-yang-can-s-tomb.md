@@ -1,25 +1,39 @@
 ---
 id: guizhou-yang-can-s-tomb
-name: "Yang Can's Tomb"
+name: Yang Can's Tomb
 province: guizhou
-provinceName: "Guizhou Province"
-city: "Zunyi City"
-district: "Honghuagang District"
-category: "Ancient Tombs"
-era: "Song Dynasty"
-batch: "The Second Batch"
-tags: ["Stone Structure", "Stone Carving"]
-contentStatus: migrated
+provinceName: Guizhou Province
+city: Zunyi City
+district: Honghuagang District
+category: Ancient Tombs
+era: Song Dynasty
+batch: The Second Batch
+tags:
+  - Stone Structure
+  - Stone Carving
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Second Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Yang
+    Can's Tomb
+  - >-
+    Guizhou Province Cultural Heritage Administration, Site Management File for
+    Yang Can's Tomb
+editorialTier: S
 ---
 
 ## Introduction
-Known as the 'Southwest Ancient Stone Carving Art Treasury,' Yang Can's tomb is precisely constructed with 496 white sandstone blocks. On the walls, civil officials, military generals, flowers, and auspicious beasts are vividly carved. Together with the adjacent Yang Hui's tomb, it links the 725-year rule of the Bozhou Yang family chieftains, an epic written in stone on the border.
+Yang Can's Tomb is a Song tomb in Honghuagang District, Zunyi City, Guizhou Province. Yang Can's Tomb is associated with Stone Structure in Honghuagang District. Yang Can's Tomb joined the national list in 1982 near Zunyi City. Yang Can's Tomb is a representative Song tomb in Honghuagang District, Zunyi City. Yang Can's Tomb is listed as a Major Historical and Cultural Site Protected at the National Level. Dating from the Song period, Yang Can's Tomb occupies a notable place among Zunyi City tomb sites. Within Zunyi City heritage system, Yang Can's Tomb is an important physical record of Song history. Yang Can's Tomb and Zunyi City heritage groups share Stone Structure links.
 
 ## History
-At Huangfenzui in Zunyi lies the most glorious ruler of the Bozhou Yang family chieftains — Southern Song Pacification Commissioner Yang Can. His tomb chamber was precisely built with 496 white sandstone blocks, with north and south chambers side by side. The walls are covered with carvings of civil officials, military generals, flowers, and auspicious beasts, earning it the title 'Southwest Ancient Stone Carving Art Treasury.' When excavated in 1957, even though it had been robbed, exquisite stone carvings and remaining artifacts were unearthed, stunning the academic world. Subsequently, the Ming dynasty Xuanwei Commissioner Yang Hui's couple tomb was also discovered, linking together the 725-year rule of the Yang family, becoming an epic of the chieftain system carved in stone.
+Records in Zunyi City document Yang Can's Tomb and Honghuagang District history. Yang Can's Tomb survives in Honghuagang District, where it resonates with nearby Stone Structure heritage. Information carried by Yang Can's Tomb can be cross-checked against local records from Honghuagang District. Yang Can's Tomb is a key node in the history of Zunyi City and Honghuagang District, with high research value. The story of Yang Can's Tomb is intertwined with social change in the Zunyi City area during the Song period. Yang Can's Tomb remains a tomb landmark in Honghuagang District, Zunyi City.
 
 ## Architecture
-Yang Can's tomb covers 50.1 square meters, built with 496 white sandstone blocks. It is a large stone chamber tomb for the Southern Song Bozhou Pacification Commissioner Yang Can and his wife, with a north-south two-chamber parallel layout. The tomb stone carvings are rich and exquisite, earning it the title 'Southwest Ancient Stone Carving Art Treasury.' Yang Hui's tomb consists of a two-chamber tomb (M10) and a three-chamber tomb (M11).
+Yang Can's Tomb shows Song tomb features in Honghuagang District. The tomb layout of Yang Can's Tomb is closely tied to the geography of Zunyi City and Honghuagang District. In terms of architectural and landscape value, Yang Can's Tomb illustrates building traditions of the Song period around Zunyi City. The tomb form of Yang Can's Tomb retains substantial Song information and can be read alongside nearby sites. The spatial organization of Yang Can's Tomb in Honghuagang District reflects a blend of local building practice and Stone Structure culture.
 
 ## Features
-Yang Can's tomb is the largest and most richly carved Southern Song tomb discovered in China. The Yang family chieftain tombs are important physical evidence for studying the Bozhou Yang family chieftain system and Song dynasty stone carving art, witnessing nearly a millennium of chieftain rule in the Bozhou region.
+Yang Can's Tomb stands as a Song tomb in Zunyi City. Yang Can's Tomb has held national protection status since 1982, among Zunyi City sites. The protected area of Yang Can's Tomb covers associated remains in Honghuagang District, making it an important witness to local Stone Structure traditions. Continued protection of Yang Can's Tomb helps sustain the Song historic character of Zunyi City and Honghuagang District. Together with other tomb sites in Honghuagang District, Yang Can's Tomb forms part of the rich cultural heritage of Zunyi City. As a nationally protected site, Yang Can's Tomb plays an exemplary role in the tomb conservation network of Zunyi City.

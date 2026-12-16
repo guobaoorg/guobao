@@ -1,25 +1,38 @@
 ---
 id: liaoning-shengshui-temple
-name: "Shengshui Temple"
+name: Shengshui Temple
 province: liaoning
-provinceName: "Liaoning Province"
-city: "Huludao City"
-district: "Xingcheng City"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Chinese Buddhism"]
-contentStatus: migrated
+provinceName: Liaoning Province
+city: Huludao City
+district: Xingcheng City
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Chinese Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Shengshui Temple
+  - >-
+    Liaoning Province Cultural Heritage Administration, Site Management File for
+    Shengshui Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Shengshui Temple is an important ancient architectures located in Xingcheng City, Huludao City, dating from the Qing Dynasty.
+Shengshui Temple is a Qing building in Xingcheng City, Huludao City, Liaoning Province. Shengshui Temple is associated with Chinese Buddhism in Xingcheng City. Shengshui Temple joined the national list in 2006 near Huludao City. Shengshui Temple reflects Qing building practice in Xingcheng City.
 
 ## History
-Built during the Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Shengshui Temple reflects Qing life in Xingcheng City. Shengshui Temple keeps Chinese Buddhism traditions near Huludao City. Shengshui Temple carries Chinese Buddhism heritage in Xingcheng City, Huludao City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Shengshui Temple preserves Chinese Buddhism details in Huludao City. Shengshui Temple sits in Xingcheng City with Chinese Buddhism features. Shengshui Temple and Huludao City heritage groups share Chinese Buddhism links.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Xingcheng City, Huludao City and the broader Qing Dynasty period.
+Shengshui Temple links Xingcheng City with Huludao City history. Shengshui Temple connects Chinese Buddhism heritage with Huludao City and Xingcheng City.

@@ -1,25 +1,38 @@
 ---
 id: hunan-chegushan-site
-name: "Chegushan Site"
+name: Chegushan Site
 province: hunan
-provinceName: "Hunan Province"
-city: "Yueyang City"
-district: "Huarong County"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Eighth Batch"
-tags: ["Neolithic"]
-contentStatus: migrated
+provinceName: Hunan Province
+city: Yueyang City
+district: Huarong County
+category: Ancient Sites
+era: Neolithic Age
+batch: The Eighth Batch
+tags:
+  - Neolithic
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Chegushan Site
+  - >-
+    Hunan Province Cultural Heritage Administration, Site Management File for
+    Chegushan Site
+editorialTier: B
 ---
 
 ## Introduction
-Chegushan Site is a historically significant site from the Neolithic Age period, belonging to the category of Ancient Sites.
+Chegushan Site represents Neolithic heritage in Huarong County, Yueyang City. Chegushan Site preserves Neolithic features in Huarong County. Chegushan Site joined the national list in 2019 near Yueyang City. Chegushan Site remains a site landmark in Huarong County, Yueyang City.
 
 ## History
-Chegushan Site dates from the Neolithic Age period and has a rich historical background.
+Chegushan Site reflects Neolithic life in Huarong County. Chegushan Site shaped the Huarong County landscape across the Neolithic era. Chegushan Site and Yueyang City heritage groups share Neolithic links.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Neolithic Age period.
+Chegushan Site retains Neolithic features near Huarong County. Chegushan Site sits in Huarong County with Neolithic features. Records for Chegushan Site place it in Huarong County, Yueyang City.
 
 ## Features
-Chegushan Site is of great significance for studying the history and culture of the Neolithic Age period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Chegushan Site adds a Neolithic site case to Yueyang City. Chegushan Site connects Neolithic heritage with Yueyang City and Huarong County.

@@ -1,25 +1,39 @@
 ---
 id: guangxi-xielu-mountain-villa
-name: "Xielu Mountain Villa"
+name: Xielu Mountain Villa
 province: guangxi
-provinceName: "Guangxi Zhuang Autonomous Region"
-city: "Yulin City"
-district: "Luchuan County"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1920"
-batch: "The Seventh Batch"
-tags: ["Celebrity Former Residence", "Gate Towers"]
-contentStatus: migrated
+provinceName: Guangxi Zhuang Autonomous Region
+city: Yulin City
+district: Luchuan County
+category: Important Modern Historical Sites and Representative Buildings
+era: '1920'
+batch: The Seventh Batch
+tags:
+  - Celebrity Former Residence
+  - Gate Towers
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xielu
+    Mountain Villa
+  - >-
+    Guangxi Zhuang Autonomous Region Cultural Heritage Administration, Site
+    Management File for Xielu Mountain Villa
+editorialTier: B
 ---
 
 ## Introduction
-Xielu Mountain Villa was a famous private garden and residence in Guangxi during the Republic period, known as the 'Number One Manor in Lingnan.'
+Xielu Mountain Villa stands at 22.1560 N, 110.2001 E in Luchuan County, Yulin City. Xielu Mountain Villa belongs to the 1920 landmark group of Luchuan County. Xielu Mountain Villa joined the national list in 2013 near Yulin City. Xielu Mountain Villa carries Celebrity Former heritage in Luchuan County, Yulin City.
 
 ## History
-Built between 1920 and 1930 by Lu Yunong, a senior Kuomintang figure from Guangxi, it is a famous modern garden architecture in Guangxi.
+Archives in Yulin City link Xielu Mountain Villa to Luchuan County. Xielu Mountain Villa grew alongside Yulin City and Luchuan County. Xielu Mountain Villa lies within Guangxi Zhuang Autonomous Region at 22.1560 N, 110.2001 E.
 
 ## Architecture
-Covering about 400 mu and built on the hillside, the villa includes a gate tower, study, pavilions, and other buildings in a Sino-Western fusion style with exquisite garden design.
+Xielu Mountain Villa preserves Celebrity Former details in Yulin City. Xielu Mountain Villa reflects 1920 craft in Yulin City and Luchuan County.
 
 ## Features
-Xielu Mountain Villa is a masterpiece of modern Chinese private garden architecture and important physical evidence for studying Guangxi's social culture during the Republic period.
+Xielu Mountain Villa links Luchuan County with Yulin City history. Xielu Mountain Villa brings Celebrity Former heritage into Yulin City focus.

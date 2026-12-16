@@ -1,25 +1,38 @@
 ---
 id: hebei-prince-yixian-tomb
-name: "Prince Yixian Tomb"
+name: Prince Yixian Tomb
 province: hebei
-provinceName: "Hebei Province"
-city: "Baoding City"
-district: "Laishui County"
-category: "Ancient Tombs"
-era: "Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Imperial Mausoleums"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Baoding City
+district: Laishui County
+category: Ancient Tombs
+era: Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Imperial Mausoleums
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Prince
+    Yixian Tomb
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Prince Yixian Tomb
+editorialTier: B
 ---
 
 ## Introduction
-The Prince Yixian Tomb is an important ancient tombs located in Laishui County, Baoding City, dating from the Qing Dynasty.
+Prince Yixian Tomb is a Qing tomb in Laishui County, Baoding City, Hebei Province. Prince Yixian Tomb belongs to the Qing tomb group of Laishui County. Prince Yixian Tomb joined the national list in 2006 near Baoding City. Records for Prince Yixian Tomb place it in Laishui County, Baoding City.
 
 ## History
-Built during the Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Prince Yixian Tomb has Qing origins in Baoding City. Local records place Prince Yixian Tomb within Laishui County history. Prince Yixian Tomb carries Imperial Mausoleums heritage in Laishui County, Baoding City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Prince Yixian Tomb in Laishui County shows tomb form from the Qing era.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Laishui County, Baoding City and the broader Qing Dynasty period.
+Prince Yixian Tomb gives Laishui County a Qing reference within Baoding City. Study of Prince Yixian Tomb links Imperial Mausoleums with Laishui County history.

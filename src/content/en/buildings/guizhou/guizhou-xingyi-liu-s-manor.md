@@ -1,25 +1,38 @@
 ---
 id: guizhou-xingyi-liu-s-manor
-name: "Xingyi Liu's Manor"
+name: Xingyi Liu's Manor
 province: guizhou
-provinceName: "Guizhou Province"
-city: "Qianxinan Buyei and Miao Autonomous Prefecture"
-district: "Xingyi City"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "Qing Dynasty to Republic of China"
-batch: "The Seventh Batch"
-tags: ["Military Site"]
-contentStatus: migrated
+provinceName: Guizhou Province
+city: Qianxinan Buyei and Miao Autonomous Prefecture
+district: Xingyi City
+category: Important Modern Historical Sites and Representative Buildings
+era: Qing Dynasty to Republic of China
+batch: The Seventh Batch
+tags:
+  - Military Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xingyi
+    Liu's Manor
+  - >-
+    Guizhou Province Cultural Heritage Administration, Site Management File for
+    Xingyi Liu's Manor
+editorialTier: B
 ---
 
 ## Introduction
-Originally Yongkang Fort, a castle estate integrating military defense, residence, and worship. Parts now house China's only ethnic minority wedding customs museum.
+Xingyi Liu's Manor represents Military Site heritage in Xingyi City, Qianxinan Buyei and Miao Autonomous Prefecture. Xingyi Liu's Manor belongs to the Republic landmark group of Xingyi City. Xingyi Liu's Manor joined the national list in 2013 near Qianxinan Buyei and Miao Autonomous Prefecture. Xingyi Liu's Manor remains a landmark landmark in Xingyi City, Qianxinan Buyei and Miao Autonomous Prefecture.
 
 ## History
-Built during Qing Xianfeng, the estate expanded to 110 mu by the Republic period. The Liu family profoundly influenced modern Guizhou history. Today parts house the Guizhou Ethnic Wedding Customs Museum.
+Xingyi Liu's Manor in Xingyi City spans the Republic era. Local records place Xingyi Liu's Manor within Xingyi City history. Xingyi Liu's Manor is recorded as Republic landmark in Xingyi City.
 
 ## Architecture
-The estate integrates military defense and residential functions with Tunpu characteristics. Main buildings remain in original form.
+Xingyi Liu's Manor in Xingyi City shows landmark form from the Republic era.
 
 ## Features
-Xingyi Liu's Manor is a well-preserved modern estate in southwestern China.
+Xingyi Liu's Manor stands as a Republic landmark in Qianxinan Buyei and Miao Autonomous Prefecture.

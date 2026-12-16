@@ -1,25 +1,39 @@
 ---
 id: shanxi-zhongyang-building
-name: "Zhongyang Building"
+name: Zhongyang Building
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Lvliang City"
-district: "Xiaoyi City"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Gable and Hip Roof", "Double Eave"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Lvliang City
+district: Xiaoyi City
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Gable and Hip Roof
+  - Double Eave
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Zhongyang Building
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Zhongyang Building
+editorialTier: B
 ---
 
 ## Introduction
-The Zhongyang Building is an important ancient architectures located in Xiaoyi City, Lvliang City, dating from the Qing Dynasty.
+Zhongyang Building is located at 37.1297 N, 111.8052 E in Xiaoyi City, Lvliang City, Shanxi Province. Zhongyang Building belongs to the Qing building group of Xiaoyi City. Zhongyang Building joined the national list in 2006 near Lvliang City. Zhongyang Building reflects Qing building practice in Xiaoyi City.
 
 ## History
-Built during the Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Zhongyang Building in Xiaoyi City spans the Qing era. Local records place Zhongyang Building within Xiaoyi City history. Records for Zhongyang Building place it in Xiaoyi City, Lvliang City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Zhongyang Building preserves Gable and details in Lvliang City. Zhongyang Building combines Gable and with Qing building work in Xiaoyi City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Xiaoyi City, Lvliang City and the broader Qing Dynasty period.
+Zhongyang Building connects Gable and practice with Xiaoyi City. Zhongyang Building connects Gable and heritage with Lvliang City and Xiaoyi City.

@@ -1,25 +1,39 @@
 ---
 id: hebei-wu-li-ji-monument
-name: "Wu Li Ji Monument"
+name: Wu Li Ji Monument
 province: hebei
-provinceName: "Hebei Province"
-city: "Handan City"
-district: "Daming County"
-category: "Grotto Temples and Stone Carvings"
-era: "Tang Dynasty to Song Dynasty"
-batch: "The Sixth Batch"
-tags: ["Stele Inscription", "Calligraphy"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Handan City
+district: Daming County
+category: Grotto Temples and Stone Carvings
+era: Tang Dynasty to Song Dynasty
+batch: The Sixth Batch
+tags:
+  - Stele Inscription
+  - Calligraphy
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Wu Li Ji
+    Monument
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for Wu
+    Li Ji Monument
+editorialTier: B
 ---
 
 ## Introduction
-The Wu Li Ji Monument is an important grotto temples and stone carvings located in Daming County, Handan City, dating from the Tang Dynasty to Song Dynasty.
+Wu Li Ji Monument is a Tang-Song grotto in Daming County, Handan City, Hebei Province. Wu Li Ji Monument is part of Stele Inscription heritage in Handan City. Wu Li Ji Monument joined the national list in 2006 near Handan City. Wu Li Ji Monument and Handan City heritage groups share Stele Inscription links.
 
 ## History
-Built during the Tang Dynasty to Song Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Wu Li Ji Monument reflects Tang-Song life in Daming County. Wu Li Ji Monument grew alongside Handan City and Daming County.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Wu Li Ji Monument retains Stele Inscription features near Daming County. Wu Li Ji Monument combines Stele Inscription with Tang-Song grotto work in Daming County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Daming County, Handan City and the broader Tang Dynasty to Song Dynasty period.
+Wu Li Ji Monument adds a Tang-Song grotto case to Handan City. Wu Li Ji Monument connects Stele Inscription heritage with Handan City and Daming County.

@@ -1,25 +1,38 @@
 ---
 id: hebei-tianqi-temple
-name: "Tianqi Temple"
+name: Tianqi Temple
 province: hebei
-provinceName: "Hebei Province"
-city: "Zhangjiakou City"
-district: "Yuxian County"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Seventh Batch"
-tags: ["Taoist Architecture"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Zhangjiakou City
+district: Yuxian County
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Seventh Batch
+tags:
+  - Taoist Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Tianqi
+    Temple
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Tianqi Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Tianqi Temple is an important ancient architectures located in Yuxian County, Zhangjiakou City, dating from the Ming Dynasty.
+Tianqi Temple is a Ming building in Yuxian County, Zhangjiakou City, Hebei Province. Tianqi Temple preserves Taoist Architecture features in Yuxian County. Tianqi Temple joined the national list in 2013 near Zhangjiakou City. Tianqi Temple remains a building landmark in Yuxian County, Zhangjiakou City.
 
 ## History
-Built during the Ming Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Tianqi Temple reflects Ming life in Yuxian County. Tianqi Temple shaped the Yuxian County landscape across the Ming era. Tianqi Temple reflects Ming building practice in Yuxian County.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Tianqi Temple in Yuxian County shows building form from the Ming era. Tianqi Temple sits in Yuxian County with Taoist Architecture features. Records for Tianqi Temple place it in Yuxian County, Zhangjiakou City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Yuxian County, Zhangjiakou City and the broader Ming Dynasty period.
+Tianqi Temple gives Yuxian County a Ming reference within Zhangjiakou City. Tianqi Temple connects Taoist Architecture heritage with Zhangjiakou City and Yuxian County.

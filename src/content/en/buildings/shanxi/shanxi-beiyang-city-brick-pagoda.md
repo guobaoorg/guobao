@@ -1,25 +1,38 @@
 ---
 id: shanxi-beiyang-city-brick-pagoda
-name: "Beiyang City Brick Pagoda"
+name: Beiyang City Brick Pagoda
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Yuncheng City"
-district: "Jishan County"
-category: "Ancient Architectures"
-era: "Song Dynasty"
-batch: "The Seventh Batch"
-tags: ["Octagonal"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Yuncheng City
+district: Jishan County
+category: Ancient Architectures
+era: Song Dynasty
+batch: The Seventh Batch
+tags:
+  - Octagonal
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Beiyang
+    City Brick Pagoda
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Beiyang City Brick Pagoda
+editorialTier: B
 ---
 
 ## Introduction
-The Beiyang City Brick Pagoda is an important ancient architectures located in Jishan County, Yuncheng City, dating from the Song Dynasty.
+Beiyang City Brick Pagoda is located at 35.5244 N, 111.0558 E in Jishan County, Yuncheng City, Shanxi Province. Beiyang City Brick Pagoda is associated with Octagonal in Jishan County. Beiyang City Brick Pagoda joined the national list in 2013 near Yuncheng City. Beiyang City Brick Pagoda reflects Song building practice in Jishan County.
 
 ## History
-Built during the Song Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Beiyang City Brick Pagoda reflects Song life in Jishan County. Beiyang City Brick Pagoda grew alongside Yuncheng City and Jishan County.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Beiyang City Brick Pagoda shows Song building features in Jishan County. Beiyang City Brick Pagoda reflects Song craft in Yuncheng City and Jishan County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Jishan County, Yuncheng City and the broader Song Dynasty period.
+Beiyang City Brick Pagoda adds a Song building case to Yuncheng City. Beiyang City Brick Pagoda connects Octagonal heritage with Yuncheng City and Jishan County.

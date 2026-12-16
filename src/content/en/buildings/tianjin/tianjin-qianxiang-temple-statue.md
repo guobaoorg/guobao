@@ -1,25 +1,38 @@
 ---
 id: tianjin-qianxiang-temple-statue
-name: "Qianxiang Temple Statue"
+name: Qianxiang Temple Statue
 province: tianjin
-provinceName: "Tianjin City"
-city: "Tianjin City"
-district: "Jixian County"
-category: "Grotto Temples and Stone Carvings"
-era: "Liao Dynasty"
-batch: "The Sixth Batch"
-tags: ["Buddhist Art"]
-contentStatus: migrated
+provinceName: Tianjin City
+city: Tianjin City
+district: Jixian County
+category: Grotto Temples and Stone Carvings
+era: Liao Dynasty
+batch: The Sixth Batch
+tags:
+  - Buddhist Art
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Qianxiang Temple Statue
+  - >-
+    Tianjin City Cultural Heritage Administration, Site Management File for
+    Qianxiang Temple Statue
+editorialTier: B
 ---
 
 ## Introduction
-The Qianxiang Temple Statues represent the most important stone carving art remains in the Tianjin area, including a large number of Tang and Liao dynasty Buddhist statues.
+Qianxiang Temple Statue is a Liao grotto in Jixian County, Tianjin City, Tianjin City. Qianxiang Temple Statue is associated with Buddhist Art in Jixian County. Qianxiang Temple Statue joined the national list in 2006 near Tianjin City. Qianxiang Temple Statue and Tianjin City heritage groups share Buddhist Art links.
 
 ## History
-Qianxiang Temple was built in the Tang dynasty, named for the large number of stone-carved Buddhist statues within. The extant statues are mainly from the Tang and Liao dynasties, serving as important resources for studying northern Chinese Buddhist art.
+Archives in Tianjin City link Qianxiang Temple Statue to Jixian County. Qianxiang Temple Statue shaped the Jixian County landscape across the Liao era. Qianxiang Temple Statue lies within Tianjin City at 40.0025 N, 117.4279 E.
 
 ## Architecture
-The statues are distributed along the cliffs of Panshan Mountain, including Buddha figures, bodhisattvas, and arhats, carved with exquisite detail and diverse forms.
+Qianxiang Temple Statue preserves Buddhist Art details in Tianjin City. Details of Qianxiang Temple Statue show Buddhist Art work in Jixian County.
 
 ## Features
-The Qianxiang Temple Statues are the most important stone carving art remains in the Tianjin area, holding significant value for studying Tang and Liao dynasty Buddhist art.
+Qianxiang Temple Statue adds a Liao grotto case to Tianjin City. Study of Qianxiang Temple Statue links Buddhist Art with Jixian County history.

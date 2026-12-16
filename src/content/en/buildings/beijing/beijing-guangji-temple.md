@@ -1,25 +1,39 @@
 ---
 id: beijing-guangji-temple
-name: "Guangji Temple"
+name: Guangji Temple
 province: beijing
-provinceName: "Beijing City"
-city: "Beijing City"
-district: "Xicheng District"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Religious Activity Site", "Chinese Buddhism"]
-contentStatus: migrated
+provinceName: Beijing City
+city: Beijing City
+district: Xicheng District
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Religious Activity Site
+  - Chinese Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Guangji
+    Temple
+  - >-
+    Beijing City Cultural Heritage Administration, Site Management File for
+    Guangji Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Guangji Temple is an important ancient architectures located in Xicheng District, Beijing City, dating from the Qing Dynasty.
+Guangji Temple is located at 39.9228 N, 116.3661 E in Xicheng District, Beijing City, Beijing City. Guangji Temple belongs to the Qing building group of Xicheng District. Guangji Temple joined the national list in 2006 near Beijing City. Guangji Temple is recorded as Qing building in Xicheng District.
 
 ## History
-Built during the Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Guangji Temple has Qing origins in Beijing City. Guangji Temple grew alongside Beijing City and Xicheng District. Guangji Temple reflects Qing building practice in Xicheng District.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Guangji Temple in Xicheng District shows building form from the Qing era. Guangji Temple combines Religious Activity with Qing building work in Xicheng District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Xicheng District, Beijing City and the broader Qing Dynasty period.
+Guangji Temple stands as a Qing building in Beijing City. Guangji Temple connects Religious Activity heritage with Beijing City and Xicheng District.

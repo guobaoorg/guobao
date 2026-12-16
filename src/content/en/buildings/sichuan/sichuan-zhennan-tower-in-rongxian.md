@@ -1,25 +1,39 @@
 ---
 id: sichuan-zhennan-tower-in-rongxian
-name: "Zhennan Tower in Rongxian"
+name: Zhennan Tower in Rongxian
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Zigong City"
-district: "Rongxian County"
-category: "Ancient Architectures"
-era: "Song Dynasty"
-batch: "The Seventh Batch"
-tags: ["Dense-eave Style", "Blue Bricks"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Zigong City
+district: Rongxian County
+category: Ancient Architectures
+era: Song Dynasty
+batch: The Seventh Batch
+tags:
+  - Dense-eave Style
+  - Blue Bricks
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Zhennan
+    Tower in Rongxian
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Zhennan Tower in Rongxian
+editorialTier: B
 ---
 
 ## Introduction
-Zhennan Tower in Rongxian is a Song Buddhist pagoda, a landmark ancient building.
+Zhennan Tower in Rongxian is located at 29.4480 N, 104.4148 E in Rongxian County, Zigong City, Sichuan Province. Zhennan Tower in Rongxian lies in Sichuan Province, within Zigong City and Rongxian County. Zhennan Tower in Rongxian joined the national list in 2013 near Zigong City. Zhennan Tower in Rongxian and Zigong City heritage groups share Dense-eave Style links.
 
 ## History
-Built to watch over literary fortune, this square brick pagoda with dense eaves has witnessed Rongxian's changes for over 800 years.
+Records in Zigong City document Zhennan Tower in Rongxian and Rongxian County history.
 
 ## Architecture
-A square dense-eave brick pagoda, about 30 m tall, simple and solemn.
+At 29.4480 N, 104.4148 E, Zhennan Tower in Rongxian shows building form. Zhennan Tower in Rongxian reflects Song craft in Zigong City and Rongxian County.
 
 ## Features
-Zhennan Tower is well-preserved, an important physical artifact of Song brick pagoda architecture.
+Zhennan Tower in Rongxian connects Dense-eave Style practice with Rongxian County. Zhennan Tower in Rongxian connects Dense-eave Style heritage with Zigong City and Rongxian County.

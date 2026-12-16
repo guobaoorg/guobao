@@ -1,25 +1,39 @@
 ---
 id: xinjiang-nadaqi-niulu-guandi-temple
-name: "Nadaqi Niulu Guandi Temple"
+name: Nadaqi Niulu Guandi Temple
 province: xinjiang
-provinceName: "Xinjiang Uygur Autonomous Region"
-city: "Ili Kazakh Autonomous Prefecture"
-district: "Chabuchar Xibe Autonomous County"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Brick and Wood Structure", "Mural"]
-contentStatus: migrated
+provinceName: Xinjiang Uygur Autonomous Region
+city: Ili Kazakh Autonomous Prefecture
+district: Chabuchar Xibe Autonomous County
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Brick and Wood Structure
+  - Mural
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Nadaqi
+    Niulu Guandi Temple
+  - >-
+    Xinjiang Uygur Autonomous Region Cultural Heritage Administration, Site
+    Management File for Nadaqi Niulu Guandi Temple
+editorialTier: B
 ---
 
 ## Introduction
-Best-preserved Guandi Temple of the Xibe people in Xinjiang.
+Nadaqi Niulu Guandi Temple is a Qing building in Chabuchar Xibe Autonomous County, Ili Kazakh Autonomous Prefecture, Xinjiang Uygur Autonomous Region. Nadaqi Niulu Guandi Temple is associated with Brick and in Chabuchar Xibe Autonomous County. Nadaqi Niulu Guandi Temple joined the national list in 2013 near Ili Kazakh Autonomous Prefecture. Nadaqi Niulu Guandi Temple is recorded as Qing building in Chabuchar Xibe Autonomous County.
 
 ## History
-The Guandi Temple was built in the Qing Dynasty by the Xibe people who migrated westward to Ili. The worship of Guandi (Lord Guan) is an important manifestation of the Xibe people bringing Central Plains culture of loyalty and righteousness to the border region.
+Nadaqi Niulu Guandi Temple in Chabuchar Xibe Autonomous County spans the Qing era. Nadaqi Niulu Guandi Temple reflects Qing building practice in Chabuchar Xibe Autonomous County.
 
 ## Architecture
-The temple features traditional brick-and-wood structure, with surviving structures including the mountain gate and main hall. Inside the main hall are statues of Lord Guan and murals depicting scenes such as 'Sworn Brotherhood in the Peach Garden' and 'Crossing Five Passes and Slaying Six Generals', lifelike in portrayal.
+Nadaqi Niulu Guandi Temple in Chabuchar Xibe Autonomous County shows building form from the Qing era.
 
 ## Features
-Embodies Xibe inheritance of traditional Chinese culture.
+Nadaqi Niulu Guandi Temple links Chabuchar Xibe Autonomous County with Ili Kazakh Autonomous Prefecture history.

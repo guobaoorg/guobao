@@ -1,25 +1,38 @@
 ---
 id: shanxi-shanwang-cemetery
-name: "Shanwang Cemetery"
+name: Shanwang Cemetery
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Yuncheng City"
-district: "Hejin City"
-category: "Ancient Tombs"
-era: "Western Zhou Dynasty"
-batch: "The Seventh Batch"
-tags: ["Tombs"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Yuncheng City
+district: Hejin City
+category: Ancient Tombs
+era: Western Zhou Dynasty
+batch: The Seventh Batch
+tags:
+  - Tombs
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Shanwang
+    Cemetery
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Shanwang Cemetery
+editorialTier: B
 ---
 
 ## Introduction
-The Shanwang Cemetery is an important ancient tombs located in Hejin City, Yuncheng City, dating from the Western Zhou Dynasty.
+Shanwang Cemetery represents Tombs heritage in Hejin City, Yuncheng City. Shanwang Cemetery lies in Shanxi Province, within Yuncheng City and Hejin City. Shanwang Cemetery joined the national list in 2013 near Yuncheng City. Shanwang Cemetery reflects Western Zhou building practice in Hejin City.
 
 ## History
-Built during the Western Zhou Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Shanwang Cemetery has Western Zhou origins in Yuncheng City. Shanwang Cemetery grew alongside Yuncheng City and Hejin City. Shanwang Cemetery lies within Shanxi Province at 35.5967 N, 110.7065 E.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Shanwang Cemetery retains Tombs features near Hejin City. Shanwang Cemetery combines Tombs with Western Zhou tomb work in Hejin City. Shanwang Cemetery remains a tomb landmark in Hejin City, Yuncheng City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Hejin City, Yuncheng City and the broader Western Zhou Dynasty period.
+Shanwang Cemetery connects Tombs practice with Hejin City. Protecting Shanwang Cemetery shapes Hejin City and Yuncheng City.

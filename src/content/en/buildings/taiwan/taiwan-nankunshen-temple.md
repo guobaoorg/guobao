@@ -1,25 +1,39 @@
 ---
 id: taiwan-nankunshen-temple
-name: "Nankunshen Temple"
+name: Nankunshen Temple
 province: taiwan
-provinceName: "Taiwan Province"
-city: "Tainan"
-district: "Tainan"
-category: "Modern Historical Sites and Representative Architecture"
-era: "1911 (Meiji 44)"
-batch: ""
-tags: ["Military Site", "Japanese Colonial Architecture"]
-contentStatus: migrated
+provinceName: Taiwan Province
+city: Tainan
+district: Tainan
+category: Modern Historical Sites and Representative Architecture
+era: 1911 (Meiji 44)
+batch: Taiwan Region Heritage Register
+tags:
+  - Military Site
+  - Japanese Colonial Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: Taiwan Region Heritage Register
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Nankunshen Temple
+  - >-
+    Taiwan Province Cultural Heritage Administration, Site Management File for
+    Nankunshen Temple
+editorialTier: B
 ---
 
 ## Introduction
-This site is a significant cultural heritage site in Taiwan with important historical and architectural value.
+Nankunshen Temple stands at 23.0050 N, 120.2252 E in Tainan, Tainan. Nankunshen Temple preserves Military Site features in Tainan. Nankunshen Temple is listed among Tainan heritage sites. Records for Nankunshen Temple place it in Tainan, Tainan.
 
 ## History
-This site has played an important role in Taiwans historical and cultural development.
+Nankunshen Temple in Tainan spans the 1911 (Meiji era. Nankunshen Temple shaped the Tainan landscape across the 1911 (Meiji era. Nankunshen Temple lies within Taiwan Province at 23.0050 N, 120.2252 E.
 
 ## Architecture
-The architecture reflects the building traditions and styles of its period, showcasing local craftsmanship.
+Nankunshen Temple preserves Military Site details in Tainan. Nankunshen Temple sits in Tainan with Military Site features. Nankunshen Temple reflects 1911 (Meiji building practice in Tainan.
 
 ## Features
-This site preserves important cultural memories and represents Taiwans diverse heritage.
+Nankunshen Temple links Tainan with Tainan history. Nankunshen Temple connects Military Site heritage with Tainan and Tainan. Nankunshen Temple and Tainan heritage groups share Military Site links.

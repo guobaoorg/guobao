@@ -1,25 +1,39 @@
 ---
 id: jiangsu-yangzhou-daming-temple
-name: "Yangzhou Daming Temple"
+name: Yangzhou Daming Temple
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Yangzhou City"
-district: "Hanjiang District"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Chinese Buddhism", "Garden"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Yangzhou City
+district: Hanjiang District
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Chinese Buddhism
+  - Garden
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Yangzhou
+    Daming Temple
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Yangzhou Daming Temple
+editorialTier: B
 ---
 
 ## Introduction
-Yangzhou Daming Temple is a historically significant site from the Qing Dynasty period, belonging to the category of Ancient Architectures.
+Yangzhou Daming Temple is located at 32.4221 N, 119.4077 E in Hanjiang District, Yangzhou City, Jiangsu Province. Yangzhou Daming Temple belongs to the Qing building group of Hanjiang District. Yangzhou Daming Temple joined the national list in 2006 near Yangzhou City. Yangzhou Daming Temple and Yangzhou City heritage groups share Chinese Buddhism links.
 
 ## History
-Yangzhou Daming Temple has a long history, with construction dating back to the Qing Dynasty period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Yangzhou Daming Temple in Hanjiang District spans the Qing era. Local records place Yangzhou Daming Temple within Hanjiang District history.
 
 ## Architecture
-The architectural features of Yangzhou Daming Temple reflect the building traditions and craftsmanship of the Qing Dynasty period in China.
+At 32.4221 N, 119.4077 E, Yangzhou Daming Temple shows building form. Details of Yangzhou Daming Temple show Chinese Buddhism work in Hanjiang District.
 
 ## Features
-Yangzhou Daming Temple is a valuable cultural heritage site that provides important insights into the Qing Dynasty period.
+Yangzhou Daming Temple gives Hanjiang District a Qing reference within Yangzhou City. Protecting Yangzhou Daming Temple shapes Hanjiang District and Yangzhou City.

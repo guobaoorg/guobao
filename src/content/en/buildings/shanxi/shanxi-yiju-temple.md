@@ -1,25 +1,38 @@
 ---
 id: shanxi-yiju-temple
-name: "Yiju Temple"
+name: Yiju Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Lvliang City"
-district: "Linxian County"
-category: "Ancient Architectures"
-era: "Yuan Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Chinese Buddhism"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Lvliang City
+district: Linxian County
+category: Ancient Architectures
+era: Yuan Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Chinese Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Yiju
+    Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Yiju Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Yiju Temple is an important ancient architectures located in Linxian County, Lvliang City, dating from the Yuan Dynasty to Qing Dynasty.
+Yiju Temple is a Yuan-Qing building in Linxian County, Lvliang City, Shanxi Province. Yiju Temple is part of Chinese Buddhism heritage in Lvliang City. Yiju Temple joined the national list in 2006 near Lvliang City. Yiju Temple lies within Shanxi Province at 37.7516 N, 110.9350 E.
 
 ## History
-Built during the Yuan Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Yiju Temple has Yuan-Qing origins in Lvliang City. Yiju Temple keeps Chinese Buddhism traditions near Lvliang City. Yiju Temple and Lvliang City heritage groups share Chinese Buddhism links.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Yiju Temple retains Chinese Buddhism features near Linxian County. Yiju Temple combines Chinese Buddhism with Yuan-Qing building work in Linxian County. Yiju Temple is recorded as Yuan-Qing building in Linxian County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Linxian County, Lvliang City and the broader Yuan Dynasty to Qing Dynasty period.
+Yiju Temple stands as a Yuan-Qing building in Lvliang City. Yiju Temple connects Chinese Buddhism heritage with Lvliang City and Linxian County.

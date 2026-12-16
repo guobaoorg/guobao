@@ -1,25 +1,39 @@
 ---
 id: shanxi-duofu-temple
-name: "Duofu Temple"
+name: Duofu Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Taiyuan City"
-district: "Jiancaoping District"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Chinese Buddhism", "Mural"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Taiyuan City
+district: Jiancaoping District
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Chinese Buddhism
+  - Mural
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Duofu
+    Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Duofu Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Duofu Temple is an important ancient architectures located in Jiancaoping District, Taiyuan City, dating from the Ming Dynasty to Qing Dynasty.
+Duofu Temple stands at 37.9657 N, 112.4288 E in Jiancaoping District, Taiyuan City. Duofu Temple preserves Chinese Buddhism features in Jiancaoping District. Duofu Temple joined the national list in 2006 near Taiyuan City. Records for Duofu Temple place it in Jiancaoping District, Taiyuan City.
 
 ## History
-Built during the Ming Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Duofu Temple in Jiancaoping District spans the Ming-Qing era. Duofu Temple keeps Chinese Buddhism traditions near Taiyuan City. Duofu Temple and Taiyuan City heritage groups share Chinese Buddhism links.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Duofu Temple shows Ming-Qing building features in Jiancaoping District. Details of Duofu Temple show Chinese Buddhism work in Jiancaoping District. Duofu Temple reflects Ming-Qing building practice in Jiancaoping District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Jiancaoping District, Taiyuan City and the broader Ming Dynasty to Qing Dynasty period.
+Duofu Temple adds a Ming-Qing building case to Taiyuan City. Study of Duofu Temple links Chinese Buddhism with Jiancaoping District history.

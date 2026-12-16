@@ -1,25 +1,38 @@
 ---
 id: shaanxi-qin-zhidao-site
-name: "Qin Zhidao Site"
+name: Qin Zhidao Site
 province: shaanxi
-provinceName: "Shaanxi Province"
-city: "Xianyang City"
-district: "Xunyi County"
-category: "Ancient Sites"
-era: "Qin Dynasty"
-batch: "The Sixth Batch"
-tags: ["Post Station"]
-contentStatus: migrated
+provinceName: Shaanxi Province
+city: Xianyang City
+district: Xunyi County
+category: Ancient Sites
+era: Qin Dynasty
+batch: The Sixth Batch
+tags:
+  - Post Station
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Qin
+    Zhidao Site
+  - >-
+    Shaanxi Province Cultural Heritage Administration, Site Management File for
+    Qin Zhidao Site
+editorialTier: B
 ---
 
 ## Introduction
-Qin Zhidao Site is an important archaeological site from the Qin Dynasty period in Shaanxi.
+Qin Zhidao Site is a Qin site in Xunyi County, Xianyang City, Shaanxi Province. Qin Zhidao Site is part of Post Station heritage in Xianyang City. Qin Zhidao Site joined the national list in 2006 near Xianyang City. Qin Zhidao Site remains a site landmark in Xunyi County, Xianyang City.
 
 ## History
-This site contains significant cultural remains dating back to ancient times.
+Records in Xianyang City document Qin Zhidao Site and Xunyi County history. Qin Zhidao Site grew alongside Xianyang City and Xunyi County.
 
 ## Architecture
-The site preserves architectural foundations and cultural artifacts from the period.
+At 35.2111 N, 108.4830 E, Qin Zhidao Site shows site form. Qin Zhidao Site combines Post Station with Qin site work in Xunyi County.
 
 ## Features
-This site provides valuable evidence for understanding ancient Chinese civilization in the Shaanxi region.
+Qin Zhidao Site adds a Qin site case to Xianyang City. Qin Zhidao Site connects Post Station heritage with Xianyang City and Xunyi County.

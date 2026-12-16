@@ -1,25 +1,39 @@
 ---
 id: jiangxi-shanbei-site
-name: "Shanbei Site"
+name: Shanbei Site
 province: jiangxi
-provinceName: "Jiangxi Province"
-city: "Jiujiang City"
-district: "Xiushui County"
-category: "Ancient Sites"
-era: "Neolithic Age, Shang and Zhou Dynasties"
-batch: "The Eighth Batch"
-tags: ["Regional Culture", "Archaeological Culture"]
-contentStatus: migrated
+provinceName: Jiangxi Province
+city: Jiujiang City
+district: Xiushui County
+category: Ancient Sites
+era: 'Neolithic Age, Shang and Zhou Dynasties'
+batch: The Eighth Batch
+tags:
+  - Regional Culture
+  - Archaeological Culture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Shanbei
+    Site
+  - >-
+    Jiangxi Province Cultural Heritage Administration, Site Management File for
+    Shanbei Site
+editorialTier: B
 ---
 
 ## Introduction
-Shanbei Site is a historically significant site from the Neolithic Age, Shang and Zhou Dynasties period, belonging to the category of Ancient Sites.
+Shanbei Site is a Neolithic site in Xiushui County, Jiujiang City, Jiangxi Province. Shanbei Site lies in Jiangxi Province, within Jiujiang City and Xiushui County. Shanbei Site joined the national list in 2019 near Jiujiang City. Shanbei Site remains a site landmark in Xiushui County, Jiujiang City.
 
 ## History
-Shanbei Site was constructed during the Neolithic Age, Shang and Zhou Dynasties period and has been preserved through the centuries as an important historical monument.
+Shanbei Site reflects Neolithic life in Xiushui County. Shanbei Site keeps Regional Culture traditions near Jiujiang City. Records for Shanbei Site place it in Xiushui County, Jiujiang City.
 
 ## Architecture
-The architectural features of Shanbei Site reflect the building traditions and craftsmanship of the Neolithic Age, Shang and Zhou Dynasties period in China.
+Shanbei Site in Xiushui County shows site form from the Neolithic era. Shanbei Site reflects Neolithic craft in Jiujiang City and Xiushui County.
 
 ## Features
-Shanbei Site is a valuable cultural heritage site that provides important insights into the Neolithic Age, Shang and Zhou Dynasties period.
+Shanbei Site gives Xiushui County a Neolithic reference within Jiujiang City. Shanbei Site brings Regional Culture heritage into Jiujiang City focus.

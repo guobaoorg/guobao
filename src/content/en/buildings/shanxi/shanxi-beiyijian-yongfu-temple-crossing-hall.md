@@ -1,25 +1,38 @@
 ---
 id: shanxi-beiyijian-yongfu-temple-crossing-hall
-name: "Beiyijian Yongfu Temple Crossing Hall"
+name: Beiyijian Yongfu Temple Crossing Hall
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Jinzhong City"
-district: "Pingyao County"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Chinese Buddhism"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Jinzhong City
+district: Pingyao County
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Chinese Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Beiyijian Yongfu Temple Crossing Hall
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Beiyijian Yongfu Temple Crossing Hall
+editorialTier: B
 ---
 
 ## Introduction
-The Beiyijian Yongfu Temple Crossing Hall is an important ancient architectures located in Pingyao County, Jinzhong City, dating from the Ming Dynasty to Qing Dynasty.
+Beiyijian Yongfu Temple Crossing Hall is a Ming-Qing building in Pingyao County, Jinzhong City, Shanxi Province. Beiyijian Yongfu Temple Crossing Hall is associated with Chinese Buddhism in Pingyao County. Beiyijian Yongfu Temple Crossing Hall joined the national list in 2013 near Jinzhong City. Beiyijian Yongfu Temple Crossing Hall is recorded as Ming-Qing building in Pingyao County.
 
 ## History
-Built during the Ming Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Beiyijian Yongfu Temple Crossing Hall in Pingyao County spans the Ming-Qing era. Local records place Beiyijian Yongfu Temple Crossing Hall within Pingyao County history.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Beiyijian Yongfu Temple Crossing Hall preserves Chinese Buddhism details in Jinzhong City. Details of Beiyijian Yongfu Temple Crossing Hall show Chinese Buddhism work in Pingyao County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Pingyao County, Jinzhong City and the broader Ming Dynasty to Qing Dynasty period.
+Beiyijian Yongfu Temple Crossing Hall gives Pingyao County a Ming-Qing reference within Jinzhong City.

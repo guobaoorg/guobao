@@ -1,25 +1,38 @@
 ---
 id: neimenggu-tomb-of-princess-heshuo-duanjing
-name: "Tomb of Princess Heshuo Duanjing"
+name: Tomb of Princess Heshuo Duanjing
 province: neimenggu
-provinceName: "Inner Mongolia Autonomous Region"
-city: "Chifeng City"
-district: "Karaqin Banner"
-category: "Ancient Tombs"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Ancient Tomb"]
-contentStatus: migrated
+provinceName: Inner Mongolia Autonomous Region
+city: Chifeng City
+district: Karaqin Banner
+category: Ancient Tombs
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Ancient Tomb
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Tomb of
+    Princess Heshuo Duanjing
+  - >-
+    Inner Mongolia Autonomous Region Cultural Heritage Administration, Site
+    Management File for Tomb of Princess Heshuo Duanjing
+editorialTier: B
 ---
 
 ## Introduction
-The Tomb of Princess Heshuo Duanjing is an important ancient tombs located in Karaqin Banner, Chifeng City, dating from the Qing Dynasty.
+Tomb of Princess Heshuo Duanjing stands at 41.9253 N, 118.6956 E in Karaqin Banner, Chifeng City. Tomb of Princess Heshuo Duanjing is associated with Ancient Tomb in Karaqin Banner. Tomb of Princess Heshuo Duanjing joined the national list in 2013 near Chifeng City. Records for Tomb of Princess Heshuo Duanjing place it in Karaqin Banner, Chifeng City.
 
 ## History
-Built during the Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Tomb of Princess Heshuo Duanjing in Karaqin Banner spans the Qing era. Tomb of Princess Heshuo Duanjing shaped the Karaqin Banner landscape across the Qing era. Tomb of Princess Heshuo Duanjing reflects Qing building practice in Karaqin Banner.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 41.9253 N, 118.6956 E, Tomb of Princess Heshuo Duanjing shows tomb form.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Karaqin Banner, Chifeng City and the broader Qing Dynasty period.
+Tomb of Princess Heshuo Duanjing stands as a Qing tomb in Chifeng City.

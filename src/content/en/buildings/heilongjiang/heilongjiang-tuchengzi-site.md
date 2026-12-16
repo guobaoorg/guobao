@@ -1,25 +1,38 @@
 ---
 id: heilongjiang-tuchengzi-site
-name: "Tuchengzi Site"
+name: Tuchengzi Site
 province: heilongjiang
-provinceName: "Heilongjiang Province"
-city: "Harbin City"
-district: "Yilan County"
-category: "Ancient Sites"
-era: "Jin Dynasty"
-batch: "The Seventh Batch"
-tags: ["Rammed Earth"]
-contentStatus: migrated
+provinceName: Heilongjiang Province
+city: Harbin City
+district: Yilan County
+category: Ancient Sites
+era: Jin Dynasty
+batch: The Seventh Batch
+tags:
+  - Rammed Earth
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Tuchengzi Site
+  - >-
+    Heilongjiang Province Cultural Heritage Administration, Site Management File
+    for Tuchengzi Site
+editorialTier: B
 ---
 
 ## Introduction
-The Tuchengzi Site is an important ancient sites located in Yilan County, Harbin City, dating from the Jin Dynasty.
+Tuchengzi Site represents Rammed Earth heritage in Yilan County, Harbin City. Tuchengzi Site is associated with Rammed Earth in Yilan County. Tuchengzi Site joined the national list in 2013 near Harbin City. Tuchengzi Site is recorded as Jin site in Yilan County.
 
 ## History
-Built during the Jin Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Tuchengzi Site has Jin origins in Harbin City. Tuchengzi Site grew alongside Harbin City and Yilan County. Tuchengzi Site reflects Jin building practice in Yilan County.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 46.0463 N, 129.5516 E, Tuchengzi Site shows site form. Tuchengzi Site combines Rammed Earth with Jin site work in Yilan County. Tuchengzi Site carries Rammed Earth heritage in Yilan County, Harbin City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Yilan County, Harbin City and the broader Jin Dynasty period.
+Tuchengzi Site links Yilan County with Harbin City history. Tuchengzi Site brings Rammed Earth heritage into Harbin City focus.

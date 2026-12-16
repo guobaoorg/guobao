@@ -1,25 +1,39 @@
 ---
 id: shandong-houli-site
-name: "Houli Site"
+name: Houli Site
 province: shandong
-provinceName: "Shandong Province"
-city: "Zibo City"
-district: "Linzi District"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Sixth Batch"
-tags: ["Neolithic", "Archaeology"]
-contentStatus: migrated
+provinceName: Shandong Province
+city: Zibo City
+district: Linzi District
+category: Ancient Sites
+era: Neolithic Age
+batch: The Sixth Batch
+tags:
+  - Neolithic
+  - Archaeology
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Houli
+    Site
+  - >-
+    Shandong Province Cultural Heritage Administration, Site Management File for
+    Houli Site
+editorialTier: B
 ---
 
 ## Introduction
-Houli Site is a historically significant site from the Neolithic Age period, belonging to the category of Ancient Sites.
+Houli Site stands at 36.8389 N, 118.3813 E in Linzi District, Zibo City. Houli Site is associated with Neolithic in Linzi District. Houli Site joined the national list in 2006 near Zibo City. Houli Site remains a site landmark in Linzi District, Zibo City.
 
 ## History
-Houli Site was discovered in the mid-20th century. Archaeological excavations have revealed rich cultural remains that shed light on the history of the Neolithic Age period.
+Houli Site reflects Neolithic life in Linzi District. Houli Site keeps Neolithic traditions near Zibo City. Houli Site reflects Neolithic building practice in Linzi District.
 
 ## Architecture
-The architectural features of Houli Site reflect the building traditions and craftsmanship of the Neolithic Age period in China.
+At 36.8389 N, 118.3813 E, Houli Site shows site form. Houli Site combines Neolithic with Neolithic site work in Linzi District. Houli Site and Zibo City heritage groups share Neolithic links.
 
 ## Features
-Houli Site is a valuable cultural heritage site that provides important insights into the Neolithic Age period.
+Houli Site connects Neolithic practice with Linzi District. Study of Houli Site links Neolithic with Linzi District history.

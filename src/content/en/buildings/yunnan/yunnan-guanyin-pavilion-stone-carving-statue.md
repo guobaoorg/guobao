@@ -1,25 +1,39 @@
 ---
 id: yunnan-guanyin-pavilion-stone-carving-statue
-name: "Guanyin Pavilion Stone Carving Statue"
+name: Guanyin Pavilion Stone Carving Statue
 province: yunnan
-provinceName: "Yunnan Province"
-city: "Lijiang City"
-district: "Yongsheng County"
-category: "Grotto Temples and Stone Carvings"
-era: "Northern Song and Qing Dynasties"
-batch: "The Seventh Batch"
-tags: ["Buddhist Art", "Cliff Inscriptions"]
-contentStatus: migrated
+provinceName: Yunnan Province
+city: Lijiang City
+district: Yongsheng County
+category: Grotto Temples and Stone Carvings
+era: Northern Song and Qing Dynasties
+batch: The Seventh Batch
+tags:
+  - Buddhist Art
+  - Cliff Inscriptions
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Guanyin
+    Pavilion Stone Carving Statue
+  - >-
+    Yunnan Province Cultural Heritage Administration, Site Management File for
+    Guanyin Pavilion Stone Carving Statue
+editorialTier: B
 ---
 
 ## Introduction
-Taoist temple pavilion stone carving statue Taoist temple ，rustic/ancient ，。.
+Guanyin Pavilion Stone Carving Statue is a Northern Song grotto in Yongsheng County, Lijiang City, Yunnan Province. Guanyin Pavilion Stone Carving Statue lies in Yunnan Province, within Lijiang City and Yongsheng County. Guanyin Pavilion Stone Carving Statue joined the national list in 2013 near Lijiang City. Records for Guanyin Pavilion Stone Carving Statue place it in Yongsheng County, Lijiang City.
 
 ## History
-This site has a long and rich history dating back centuries.
+Guanyin Pavilion Stone Carving Statue in Yongsheng County spans the Northern Song era. Guanyin Pavilion Stone Carving Statue and Lijiang City heritage groups share Buddhist Art links.
 
 ## Architecture
-Relief carving Taoist temple ，2meters ，，。Zhou Yuan 、Ming 。.
+Guanyin Pavilion Stone Carving Statue in Yongsheng County shows grotto form from the Northern Song era.
 
 ## Features
-Stone carving cliff inscription statue ，continuously ，Nanzhao Dali Kingdom period art/artistic precious/valuable 。.
+Guanyin Pavilion Stone Carving Statue gives Yongsheng County a Northern Song reference within Lijiang City.

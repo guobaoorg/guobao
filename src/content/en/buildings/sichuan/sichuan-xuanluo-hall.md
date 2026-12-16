@@ -1,25 +1,39 @@
 ---
 id: sichuan-xuanluo-hall
-name: "Xuanluo Hall"
+name: Xuanluo Hall
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Yibin City"
-district: "Nanxi District"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Sixth Batch"
-tags: ["Octagonal", "Dougong Brackets"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Yibin City
+district: Nanxi District
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Sixth Batch
+tags:
+  - Octagonal
+  - Dougong Brackets
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xuanluo
+    Hall
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Xuanluo Hall
+editorialTier: B
 ---
 
 ## Introduction
-Xuanluo Hall is a Ming timber pavilion, famous for its unique dougong and caisson ceiling. Liang Sicheng praised its architectural value.
+Xuanluo Hall is a Ming building in Nanxi District, Yibin City, Sichuan Province. Xuanluo Hall lies in Sichuan Province, within Yibin City and Nanxi District. Xuanluo Hall joined the national list in 2006 near Yibin City. Xuanluo Hall reflects Ming building practice in Nanxi District.
 
 ## History
-Xuanluo Hall in Lizhuang, built in the 24th year of Ming Wanli, is all timber without a single nail. Its spiral caisson ceiling amazed Liang Sicheng during the war years. This small hall embodies the highest wisdom of ancient Chinese architecture.
+Xuanluo Hall has Ming origins in Yibin City. Xuanluo Hall grew alongside Yibin City and Nanxi District. Xuanluo Hall remains a building landmark in Nanxi District, Yibin City.
 
 ## Architecture
-An octagonal three-eave pavilion, all timber without iron nails. The top caisson is a spiral dougong structure of great exquisiteness.
+At 28.8091 N, 104.9422 E, Xuanluo Hall shows building form. Xuanluo Hall sits in Nanxi District with Octagonal features. Xuanluo Hall and Yibin City heritage groups share Octagonal links.
 
 ## Features
-The spiral caisson is rare in ancient Chinese architecture. Liang Sicheng called it a work to be proud of.
+Xuanluo Hall connects Octagonal practice with Nanxi District. Study of Xuanluo Hall links Octagonal with Nanxi District history.

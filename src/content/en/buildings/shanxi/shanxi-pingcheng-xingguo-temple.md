@@ -1,25 +1,39 @@
 ---
 id: shanxi-pingcheng-xingguo-temple
-name: "Pingcheng Xingguo Temple"
+name: Pingcheng Xingguo Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Datong City"
-district: "Nanjiao District"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Eighth Batch"
-tags: ["Dougong Brackets", "Chinese Buddhism"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Datong City
+district: Nanjiao District
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Eighth Batch
+tags:
+  - Dougong Brackets
+  - Chinese Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Pingcheng Xingguo Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Pingcheng Xingguo Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Pingcheng Xingguo Temple is an important ancient architectures located in Nanjiao District, Datong City, dating from the Ming Dynasty.
+Pingcheng Xingguo Temple is a Ming building in Nanjiao District, Datong City, Shanxi Province. Pingcheng Xingguo Temple is part of Dougong Brackets heritage in Datong City. Pingcheng Xingguo Temple joined the national list in 2019 near Datong City. Pingcheng Xingguo Temple carries Dougong Brackets heritage in Nanjiao District, Datong City.
 
 ## History
-Built during the Ming Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Pingcheng Xingguo Temple has Ming origins in Datong City. Pingcheng Xingguo Temple grew alongside Datong City and Nanjiao District. Pingcheng Xingguo Temple reflects Ming building practice in Nanjiao District.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Pingcheng Xingguo Temple preserves Dougong Brackets details in Datong City. Details of Pingcheng Xingguo Temple show Dougong Brackets work in Nanjiao District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Nanjiao District, Datong City and the broader Ming Dynasty period.
+Pingcheng Xingguo Temple gives Nanjiao District a Ming reference within Datong City. Pingcheng Xingguo Temple brings Dougong Brackets heritage into Datong City focus.

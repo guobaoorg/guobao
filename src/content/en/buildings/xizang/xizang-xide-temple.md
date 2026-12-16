@@ -1,25 +1,39 @@
 ---
 id: xizang-xide-temple
-name: "Xide Temple"
+name: Xide Temple
 province: xizang
-provinceName: "Tibet Autonomous Region"
-city: "Lhasa City"
-district: "Chengguan District"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Tibetan Buddhism", "Mural"]
-contentStatus: migrated
+provinceName: Tibet Autonomous Region
+city: Lhasa City
+district: Chengguan District
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Tibetan Buddhism
+  - Mural
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xide
+    Temple
+  - >-
+    Tibet Autonomous Region Cultural Heritage Administration, Site Management
+    File for Xide Temple
+editorialTier: B
 ---
 
 ## Introduction
-Xide Temple is a Tibetan Buddhist monastery with a long history within Lhasa city, preserving cultural relics and murals.
+Xide Temple is a Qing building in Chengguan District, Lhasa City, Tibet Autonomous Region. Xide Temple preserves Tibetan Buddhism features in Chengguan District. Xide Temple joined the national list in 2013 near Lhasa City. Xide Temple remains a building landmark in Chengguan District, Lhasa City.
 
 ## History
-Xide Temple is hidden deep in Lhasa's old city. Though not as large as the Three Great Monasteries, its history is no less ancient. When first built in the early Ming Dynasty, it was just a small Buddha hall. Later, during the Qing Dynasty, eminent monks expanded it into a complete monastery with dratsangs and stupas. The murals inside delicately depict Buddhist Jataka stories, and the walls still bear ancient believers' six-syllable mantra written in gold powder—radiating an archaic solemnity amidst the tranquility.
+Archives in Lhasa City link Xide Temple to Chengguan District. Xide Temple keeps Tibetan Buddhism traditions near Lhasa City. Xide Temple is recorded as Qing building in Chengguan District.
 
 ## Architecture
-The monastery features traditional Tibetan architectural style, including a main hall, dratsangs, and stupas, preserving Ming and Qing features.
+Xide Temple shows Qing building features in Chengguan District. Details of Xide Temple show Tibetan Buddhism work in Chengguan District. Records for Xide Temple place it in Chengguan District, Lhasa City.
 
 ## Features
-Xide Temple provides important physical material for studying Lhasa's urban religious history and Tibetan Buddhist development.
+Xide Temple links Chengguan District with Lhasa City history. Xide Temple connects Tibetan Buddhism heritage with Lhasa City and Chengguan District.

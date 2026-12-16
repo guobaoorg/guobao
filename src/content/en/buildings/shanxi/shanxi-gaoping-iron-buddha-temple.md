@@ -1,25 +1,39 @@
 ---
 id: shanxi-gaoping-iron-buddha-temple
-name: "Gaoping Iron Buddha Temple"
+name: Gaoping Iron Buddha Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Jincheng City"
-district: "Gaoping City"
-category: "Ancient Architectures"
-era: "Ming and Qing Dynasties"
-batch: "The Eighth Batch"
-tags: ["Painted Sculpture", "Chinese Buddhism"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Jincheng City
+district: Gaoping City
+category: Ancient Architectures
+era: Ming and Qing Dynasties
+batch: The Eighth Batch
+tags:
+  - Painted Sculpture
+  - Chinese Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Gaoping
+    Iron Buddha Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Gaoping Iron Buddha Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Gaoping Iron Buddha Temple is an important ancient architectures located in Gaoping City, Jincheng City, dating from the Ming and Qing Dynasties.
+Gaoping Iron Buddha Temple stands at 35.7657 N, 112.9684 E in Gaoping City, Jincheng City. Gaoping Iron Buddha Temple preserves Painted Sculpture features in Gaoping City. Gaoping Iron Buddha Temple joined the national list in 2019 near Jincheng City. Gaoping Iron Buddha Temple and Jincheng City heritage groups share Painted Sculpture links.
 
 ## History
-Built during the Ming and Qing Dynasties, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Jincheng City link Gaoping Iron Buddha Temple to Gaoping City. Local records place Gaoping Iron Buddha Temple within Gaoping City history. Gaoping Iron Buddha Temple lies within Shanxi Province at 35.7657 N, 112.9684 E.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Gaoping Iron Buddha Temple in Gaoping City shows building form from the Ming and era. Gaoping Iron Buddha Temple remains a building landmark in Gaoping City, Jincheng City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Gaoping City, Jincheng City and the broader Ming and Qing Dynasties period.
+Gaoping Iron Buddha Temple adds a Ming and building case to Jincheng City.

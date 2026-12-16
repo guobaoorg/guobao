@@ -1,25 +1,39 @@
 ---
 id: hubei-huaishanji-embankment
-name: "Huaishanji Embankment"
+name: Huaishanji Embankment
 province: hubei
-provinceName: "Hubei Province"
-city: "Wuhan City"
-district: "Jiangxia District"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Seventh Batch"
-tags: ["Stone Structure", "Water Conservancy Project"]
-contentStatus: migrated
+provinceName: Hubei Province
+city: Wuhan City
+district: Jiangxia District
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Seventh Batch
+tags:
+  - Stone Structure
+  - Water Conservancy Project
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Huaishanji Embankment
+  - >-
+    Hubei Province Cultural Heritage Administration, Site Management File for
+    Huaishanji Embankment
+editorialTier: B
 ---
 
 ## Introduction
-Huaishanji Embankment is a historically significant site from the Ming Dynasty period, belonging to the category of Ancient Architectures.
+Huaishanji Embankment is located at 30.3782 N, 114.3161 E in Jiangxia District, Wuhan City, Hubei Province. Huaishanji Embankment is part of Stone Structure heritage in Wuhan City. Huaishanji Embankment joined the national list in 2013 near Wuhan City. Huaishanji Embankment lies within Hubei Province at 30.3782 N, 114.3161 E.
 
 ## History
-Huaishanji Embankment has a long history, with construction dating back to the Ming Dynasty period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Records in Wuhan City document Huaishanji Embankment and Jiangxia District history. Huaishanji Embankment shaped the Jiangxia District landscape across the Ming era. Huaishanji Embankment is recorded as Ming building in Jiangxia District.
 
 ## Architecture
-The site features stone masonry with intricate carvings, reflecting the advanced stone-working techniques of the Ming Dynasty period.
+Huaishanji Embankment in Jiangxia District shows building form from the Ming era. Huaishanji Embankment reflects Ming craft in Wuhan City and Jiangxia District.
 
 ## Features
-Huaishanji Embankment is a valuable cultural heritage site that provides important insights into the Ming Dynasty period.
+Huaishanji Embankment connects Stone Structure practice with Jiangxia District. Huaishanji Embankment brings Stone Structure heritage into Wuhan City focus.

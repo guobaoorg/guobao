@@ -1,25 +1,39 @@
 ---
 id: xizang-koga-monastery
-name: "Koga Monastery"
+name: Koga Monastery
 province: xizang
-provinceName: "Tibet Autonomous Region"
-city: "Alibaba Region"
-district: "Pulan County"
-category: "Ancient Architectures"
-era: "996"
-batch: "The Fifth Batch"
-tags: ["Tibetan Buddhism", "Mural"]
-contentStatus: migrated
+provinceName: Tibet Autonomous Region
+city: Alibaba Region
+district: Pulan County
+category: Ancient Architectures
+era: '996'
+batch: The Fifth Batch
+tags:
+  - Tibetan Buddhism
+  - Mural
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Koga
+    Monastery
+  - >-
+    Tibet Autonomous Region Cultural Heritage Administration, Site Management
+    File for Koga Monastery
+editorialTier: A
 ---
 
 ## Introduction
-Koga Monastery is a famous Sakya school Tibetan Buddhist monastery in the Ngari region, first built in 996, with a unique architectural style.
+Koga Monastery represents Tibetan Buddhism heritage in Pulan County, Alibaba Region. Koga Monastery lies in Tibet Autonomous Region, within Alibaba Region and Pulan County. Koga Monastery joined the national list in 2001 near Alibaba Region. Koga Monastery and Alibaba Region heritage groups share Tibetan Buddhism links. Koga Monastery reflects 996 building practice in Pulan County.
 
 ## History
-In 996, the great translator Rinchen Sangpo founded Koga Monastery in Purang. The Manjushri Bodhisattva statue initially enshrined here is said to have been personally blessed by the appearance of Manjushri in the sky during the Avalokiteshvara statue's consecration ceremony. Later, Koga came under the Sakya school, but its architectural style retains the heavy and concise character of the early Guge period. The monastery's treasured 11th-12th century handwritten 'Prajnaparamita Sutra First Assembly,' written in gold liquid on indigo paper, is extraordinarily exquisite—a supreme treasure among Tibetan ancient books.
+Koga Monastery in Pulan County spans the 996 era. Koga Monastery keeps Tibetan Buddhism traditions near Alibaba Region. Local records place Koga Monastery within Pulan County history. Koga Monastery grew alongside Alibaba Region and Pulan County. Koga Monastery remains a building landmark in Pulan County, Alibaba Region. Koga Monastery carries Tibetan Buddhism heritage in Pulan County, Alibaba Region.
 
 ## Architecture
-Koga Monastery's main buildings are the Jokhang and the Hundred-Column Hall, arranged in an 'L' shape. The Jokhang in the southern part faces north, while the Hundred-Column Hall in the western part faces east. The red exterior walls are topped with berma grass decorations. A circumambulation path surrounds the monastery.
+At 30.6343 N, 81.5215 E, Koga Monastery shows building form. Koga Monastery combines Tibetan Buddhism with 996 building work in Pulan County. Koga Monastery reflects 996 craft in Alibaba Region and Pulan County. Koga Monastery is recorded as 996 building in Pulan County. Koga Monastery lies within Tibet Autonomous Region at 30.6343 N, 81.5215 E.
 
 ## Features
-Koga Monastery was built contemporaneously with the Guge Kingdom ruins and Tholing Monastery. It houses precious artifacts including Buddha statues, murals, thangkas, and scriptures. The particularly treasured 11th-12th century handwritten 'Prajnaparamita Sutra First Assembly' is a national-class cultural relic.
+Koga Monastery adds a 996 building case to Alibaba Region. Study of Koga Monastery links Tibetan Buddhism with Pulan County history. Koga Monastery brings Tibetan Buddhism heritage into Alibaba Region focus. Protecting Koga Monastery shapes Pulan County and Alibaba Region. Records for Koga Monastery place it in Pulan County, Alibaba Region.

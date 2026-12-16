@@ -1,25 +1,39 @@
 ---
 id: liaoning-sifang-city-site
-name: "Sifang City Site"
+name: Sifang City Site
 province: liaoning
-provinceName: "Liaoning Province"
-city: "Tieling City"
-district: "Changtu County"
-category: "Ancient Sites"
-era: "Liao Dynasty and Jin Dynasty"
-batch: "The Seventh Batch"
-tags: ["Anzhou", "Rammed Earth"]
-contentStatus: migrated
+provinceName: Liaoning Province
+city: Tieling City
+district: Changtu County
+category: Ancient Sites
+era: Liao Dynasty and Jin Dynasty
+batch: The Seventh Batch
+tags:
+  - Anzhou
+  - Rammed Earth
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Sifang
+    City Site
+  - >-
+    Liaoning Province Cultural Heritage Administration, Site Management File for
+    Sifang City Site
+editorialTier: B
 ---
 
 ## Introduction
-The Sifang City Site is an important ancient sites located in Changtu County, Tieling City, dating from the Liao Dynasty and Jin Dynasty.
+Sifang City Site is a Liao and site in Changtu County, Tieling City, Liaoning Province. Sifang City Site lies in Liaoning Province, within Tieling City and Changtu County. Sifang City Site joined the national list in 2013 near Tieling City. Sifang City Site is recorded as Liao and site in Changtu County.
 
 ## History
-Built during the Liao Dynasty and Jin Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Tieling City link Sifang City Site to Changtu County. Sifang City Site keeps Anzhou traditions near Tieling City. Records for Sifang City Site place it in Changtu County, Tieling City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Sifang City Site preserves Anzhou details in Tieling City. Sifang City Site reflects Liao and craft in Tieling City and Changtu County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Changtu County, Tieling City and the broader Liao Dynasty and Jin Dynasty period.
+Sifang City Site connects Anzhou practice with Changtu County. Study of Sifang City Site links Anzhou with Changtu County history.

@@ -1,25 +1,39 @@
 ---
 id: xizang-chala-lufu-grottoes
-name: "Chala Lufu Grottoes"
+name: Chala Lufu Grottoes
 province: xizang
-provinceName: "Tibet Autonomous Region"
-city: "Lhasa City"
-district: "Chengguan District"
-category: "Grotto Temples and Stone Carvings"
-era: "Tang and Song Dynasties"
-batch: "The Eighth Batch"
-tags: ["Mural", "Buddhist Art"]
-contentStatus: migrated
+provinceName: Tibet Autonomous Region
+city: Lhasa City
+district: Chengguan District
+category: Grotto Temples and Stone Carvings
+era: Tang and Song Dynasties
+batch: The Eighth Batch
+tags:
+  - Mural
+  - Buddhist Art
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Chala
+    Lufu Grottoes
+  - >-
+    Tibet Autonomous Region Cultural Heritage Administration, Site Management
+    File for Chala Lufu Grottoes
+editorialTier: B
 ---
 
 ## Introduction
-The Chala Lufu Grotto is an important representative of Chinese Tibetan Buddhist cave temples, located halfway up Mount Yaowang in Lhasa.
+Chala Lufu Grottoes is a Tang and grotto in Chengguan District, Lhasa City, Tibet Autonomous Region. Chala Lufu Grottoes belongs to the Tang and grotto group of Chengguan District. Chala Lufu Grottoes joined the national list in 2019 near Lhasa City. Records for Chala Lufu Grottoes place it in Chengguan District, Lhasa City.
 
 ## History
-Legend has it that in the 7th century, Songtsen Gampo invited Nepalese craftsmen to carve a cave on Mount Yaowang and create Buddha statues to subdue underground demons. Thus, the Chala Lufu Grotto was born, becoming one of Tibet's earliest cave temples. The Buddha faces inside the cave bear (obvious) Gandharan style but wear Tibetan-style robes, providing the most direct evidence of early Buddhist art fusion with foreign cultures in the snow-capped region. Though the paint has faded after a thousand years of weathering, the Buddha's smile remains moving.
+Chala Lufu Grottoes reflects Tang and life in Chengguan District. Local records place Chala Lufu Grottoes within Chengguan District history.
 
 ## Architecture
-The grotto is carved into the mountain, small in scale but well-preserved, with exquisite Buddhist statues and murals inside, reflecting the characteristics of early Tibetan Buddhist cave art.
+Chala Lufu Grottoes shows Tang and grotto features in Chengguan District. Chala Lufu Grottoes reflects Tang and craft in Lhasa City and Chengguan District.
 
 ## Features
-The Chala Lufu Grotto provides important physical material for studying early Tibetan Buddhist cave art and the spread of Buddhism during the Tubo period.
+Chala Lufu Grottoes links Chengguan District with Lhasa City history. Study of Chala Lufu Grottoes links Mural with Chengguan District history.

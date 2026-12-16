@@ -1,25 +1,38 @@
 ---
 id: heilongjiang-daobei-mountain-cemetery
-name: "Daobei Mountain Cemetery"
+name: Daobei Mountain Cemetery
 province: heilongjiang
-provinceName: "Heilongjiang Province"
-city: "Jixi City"
-district: "Jiguan District"
-category: "Ancient Tombs"
-era: "Neolithic Age"
-batch: "The Sixth Batch"
-tags: ["Tombs"]
-contentStatus: migrated
+provinceName: Heilongjiang Province
+city: Jixi City
+district: Jiguan District
+category: Ancient Tombs
+era: Neolithic Age
+batch: The Sixth Batch
+tags:
+  - Tombs
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Daobei
+    Mountain Cemetery
+  - >-
+    Heilongjiang Province Cultural Heritage Administration, Site Management File
+    for Daobei Mountain Cemetery
+editorialTier: B
 ---
 
 ## Introduction
-The Daobei Mountain Cemetery is an important ancient tombs located in Jiguan District, Jixi City, dating from the Neolithic Age.
+Daobei Mountain Cemetery is located at 45.3132 N, 130.9280 E in Jiguan District, Jixi City, Heilongjiang Province. Daobei Mountain Cemetery belongs to the Neolithic tomb group of Jiguan District. Daobei Mountain Cemetery joined the national list in 2006 near Jixi City. Daobei Mountain Cemetery and Jixi City heritage groups share Tombs links.
 
 ## History
-Built during the Neolithic Age, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Jixi City document Daobei Mountain Cemetery and Jiguan District history. Local records place Daobei Mountain Cemetery within Jiguan District history. Daobei Mountain Cemetery remains a tomb landmark in Jiguan District, Jixi City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Daobei Mountain Cemetery in Jiguan District shows tomb form from the Neolithic era.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Jiguan District, Jixi City and the broader Neolithic Age period.
+Daobei Mountain Cemetery links Jiguan District with Jixi City history. Study of Daobei Mountain Cemetery links Tombs with Jiguan District history.

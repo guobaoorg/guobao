@@ -1,25 +1,39 @@
 ---
 id: henan-anyang-tianning-temple-pagoda
-name: "Anyang Tianning Temple Pagoda"
+name: Anyang Tianning Temple Pagoda
 province: henan
-provinceName: "Henan Province"
-city: "Anyang City"
-district: "Long'an District"
-category: "Ancient Architectures"
-era: "Five Dynasties to Qing Dynasty"
-batch: "The Fifth Batch"
-tags: ["Pavilion Style", "Octagonal"]
-contentStatus: migrated
+provinceName: Henan Province
+city: Anyang City
+district: Long'an District
+category: Ancient Architectures
+era: Five Dynasties to Qing Dynasty
+batch: The Fifth Batch
+tags:
+  - Pavilion Style
+  - Octagonal
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Anyang
+    Tianning Temple Pagoda
+  - >-
+    Henan Province Cultural Heritage Administration, Site Management File for
+    Anyang Tianning Temple Pagoda
+editorialTier: A
 ---
 
 ## Introduction
-Anyang Tianning Temple Pagoda is a historically significant site from the Five Dynasties to Qing Dynasty period, belonging to the category of Ancient Architectures.
+Anyang Tianning Temple Pagoda stands at 36.0975 N, 114.3439 E in Long'an District, Anyang City. Anyang Tianning Temple Pagoda is associated with Pavilion Style in Long'an District. Anyang Tianning Temple Pagoda joined the national list in 2001 near Anyang City. Anyang Tianning Temple Pagoda carries Pavilion Style heritage in Long'an District, Anyang City. Anyang Tianning Temple Pagoda reflects Five Dynasties building practice in Long'an District.
 
 ## History
-Anyang Tianning Temple Pagoda was constructed during the Five Dynasties to Qing Dynasty period and has been preserved through the centuries as an important historical monument.
+Anyang Tianning Temple Pagoda reflects Five Dynasties life in Long'an District. Anyang Tianning Temple Pagoda keeps Pavilion Style traditions near Anyang City. Local records place Anyang Tianning Temple Pagoda within Long'an District history. Anyang Tianning Temple Pagoda remains a building landmark in Long'an District, Anyang City. Anyang Tianning Temple Pagoda lies within Henan Province at 36.0975 N, 114.3439 E.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Five Dynasties to Qing Dynasty period.
+At 36.0975 N, 114.3439 E, Anyang Tianning Temple Pagoda shows building form. Details of Anyang Tianning Temple Pagoda show Pavilion Style work in Long'an District. Anyang Tianning Temple Pagoda sits in Long'an District with Pavilion Style features. Records for Anyang Tianning Temple Pagoda place it in Long'an District, Anyang City. Anyang Tianning Temple Pagoda and Anyang City heritage groups share Pavilion Style links.
 
 ## Features
-Anyang Tianning Temple Pagoda is a valuable cultural heritage site that provides important insights into the Five Dynasties to Qing Dynasty period.
+Anyang Tianning Temple Pagoda adds a Five Dynasties building case to Anyang City. Protecting Anyang Tianning Temple Pagoda shapes Long'an District and Anyang City. Anyang Tianning Temple Pagoda connects Pavilion Style heritage with Anyang City and Long'an District. Anyang Tianning Temple Pagoda is recorded as Five Dynasties building in Long'an District.

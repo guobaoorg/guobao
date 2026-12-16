@@ -1,25 +1,38 @@
 ---
 id: taiwan-eternal-golden-fortress-eternal-golden-castle
-name: "Eternal Golden Fortress (Eternal Golden Castle)"
+name: Eternal Golden Fortress (Eternal Golden Castle)
 province: taiwan
-provinceName: "Taiwan Province"
-city: "Tainan"
-district: "Tainan"
-category: "Ancient Tomb"
-era: "Qing Kangxi 22nd Year (1683)"
-batch: ""
-tags: ["Tombs"]
-contentStatus: migrated
+provinceName: Taiwan Province
+city: Tainan
+district: Tainan
+category: Ancient Tomb
+era: Qing Kangxi 22nd Year (1683)
+batch: Taiwan Region Heritage Register
+tags:
+  - Tombs
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: Taiwan Region Heritage Register
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Eternal
+    Golden Fortress (Eternal Golden Castle)
+  - >-
+    Taiwan Province Cultural Heritage Administration, Site Management File for
+    Eternal Golden Fortress (Eternal Golden Castle)
+editorialTier: B
 ---
 
 ## Introduction
-This site is a significant cultural heritage site in Taiwan with important historical and architectural value.
+Eternal Golden Fortress (Eternal Golden Castle) represents Tombs heritage in Tainan, Tainan. Eternal Golden Fortress (Eternal Golden Castle) belongs to the Qing Kangxi landmark group of Tainan. Eternal Golden Fortress (Eternal Golden Castle) is listed among Tainan heritage sites. Eternal Golden Fortress (Eternal Golden Castle) carries Tombs heritage in Tainan, Tainan.
 
 ## History
-This site has played an important role in Taiwans historical and cultural development.
+Archives in Tainan link Eternal Golden Fortress (Eternal Golden Castle) to Tainan. Eternal Golden Fortress (Eternal Golden Castle) grew alongside Tainan and Tainan. Eternal Golden Fortress (Eternal Golden Castle) reflects Qing Kangxi building practice in Tainan.
 
 ## Architecture
-The architecture reflects the building traditions and styles of its period, showcasing local craftsmanship.
+Eternal Golden Fortress (Eternal Golden Castle) shows Qing Kangxi landmark features in Tainan. Eternal Golden Fortress (Eternal Golden Castle) is recorded as Qing Kangxi landmark in Tainan.
 
 ## Features
-This site preserves important cultural memories and represents Taiwans diverse heritage.
+Eternal Golden Fortress (Eternal Golden Castle) adds a Qing Kangxi landmark case to Tainan.

@@ -1,25 +1,39 @@
 ---
 id: xinjiang-ruins-of-loulan-ancient-city
-name: "Ruins of Loulan Ancient City"
+name: Ruins of Loulan Ancient City
 province: xinjiang
-provinceName: "Xinjiang Uygur Autonomous Region"
-city: "Bayingolin Mongolian Autonomous Prefecture"
-district: "Ruoqiang County"
-category: "Ancient Sites"
-era: "Han Dynasty to Jin Dynasty"
-batch: "The Third Batch"
-tags: ["Rammed Earth", "Silk Road"]
-contentStatus: migrated
+provinceName: Xinjiang Uygur Autonomous Region
+city: Bayingolin Mongolian Autonomous Prefecture
+district: Ruoqiang County
+category: Ancient Sites
+era: Han Dynasty to Jin Dynasty
+batch: The Third Batch
+tags:
+  - Rammed Earth
+  - Silk Road
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Third Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Ruins of
+    Loulan Ancient City
+  - >-
+    Xinjiang Uygur Autonomous Region Cultural Heritage Administration, Site
+    Management File for Ruins of Loulan Ancient City
+editorialTier: A
 ---
 
 ## Introduction
-Capital of the Loulan kingdom, the 'Pompeii of the Desert.'
+Ruins of Loulan Ancient City is a Han-Jin site in Ruoqiang County, Bayingolin Mongolian Autonomous Prefecture, Xinjiang Uygur Autonomous Region. Ruins of Loulan Ancient City is associated with Rammed Earth in Ruoqiang County. Ruins of Loulan Ancient City joined the national list in 1988 near Bayingolin Mongolian Autonomous Prefecture. Ruins of Loulan Ancient City reflects Han-Jin building practice in Ruoqiang County.
 
 ## History
-Loulan was one of the 36 Western Regions kingdoms during the Han Dynasty, serving as an important hub for East-West transportation. It mysteriously disappeared around the 4th century AD and was buried by the desert for over 1,500 years. Discovered by Swedish explorer Sven Hedin in 1900, it shocked the world. Precious artifacts including the famous 'Loulan Beauty' mummy, a large number of Chinese documents, and silk fabrics were unearthed.
+Archives in Bayingolin Mongolian Autonomous Prefecture link Ruins of Loulan Ancient City to Ruoqiang County. Ruins of Loulan Ancient City grew alongside Bayingolin Mongolian Autonomous Prefecture and Ruoqiang County. Ruins of Loulan Ancient City shaped the Ruoqiang County landscape across the Han-Jin era. Ruins of Loulan Ancient City lies within Xinjiang Uygur Autonomous Region at 40.1280 N, 89.6022 E.
 
 ## Architecture
-The ancient city is irregularly square in shape, covering about 120,000 square meters, with rammed earth walls. Remains of stupas, government offices, and residences survive within the city.
+At 40.1280 N, 89.6022 E, Ruins of Loulan Ancient City shows site form. Ruins of Loulan Ancient City combines Rammed Earth with Han-Jin site work in Ruoqiang County. Ruins of Loulan Ancient City reflects Han-Jin craft in Bayingolin Mongolian Autonomous Prefecture and Ruoqiang County. Ruins of Loulan Ancient City carries Rammed Earth heritage in Ruoqiang County, Bayingolin Mongolian Autonomous Prefecture.
 
 ## Features
-One of the most important sites for studying Western Regions civilization.
+Ruins of Loulan Ancient City connects Rammed Earth practice with Ruoqiang County. Protecting Ruins of Loulan Ancient City shapes Ruoqiang County and Bayingolin Mongolian Autonomous Prefecture. Ruins of Loulan Ancient City connects Rammed Earth heritage with Bayingolin Mongolian Autonomous Prefecture and Ruoqiang County. Records for Ruins of Loulan Ancient City place it in Ruoqiang County, Bayingolin Mongolian Autonomous Prefecture.

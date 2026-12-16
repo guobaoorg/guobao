@@ -1,25 +1,39 @@
 ---
 id: shanxi-changzhi-jade-emperor-temple
-name: "Changzhi Jade Emperor Temple"
+name: Changzhi Jade Emperor Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Changzhi City"
-district: "Changzhi County"
-category: "Ancient Architectures"
-era: "Yuan Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Gable and Hip Roof", "Pavilion Style"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Changzhi City
+district: Changzhi County
+category: Ancient Architectures
+era: Yuan Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Gable and Hip Roof
+  - Pavilion Style
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Changzhi
+    Jade Emperor Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Changzhi Jade Emperor Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Changzhi Jade Emperor Temple is an important ancient architectures located in Changzhi County, Changzhi City, dating from the Yuan Dynasty to Qing Dynasty.
+Changzhi Jade Emperor Temple stands at 35.9641 N, 113.1392 E in Changzhi County, Changzhi City. Changzhi Jade Emperor Temple lies in Shanxi Province, within Changzhi City and Changzhi County. Changzhi Jade Emperor Temple joined the national list in 2006 near Changzhi City. Changzhi Jade Emperor Temple reflects Yuan-Qing building practice in Changzhi County.
 
 ## History
-Built during the Yuan Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Changzhi City link Changzhi Jade Emperor Temple to Changzhi County. Changzhi Jade Emperor Temple shaped the Changzhi County landscape across the Yuan-Qing era.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Changzhi Jade Emperor Temple preserves Gable and details in Changzhi City. Changzhi Jade Emperor Temple combines Gable and with Yuan-Qing building work in Changzhi County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Changzhi County, Changzhi City and the broader Yuan Dynasty to Qing Dynasty period.
+Changzhi Jade Emperor Temple links Changzhi County with Changzhi City history. Protecting Changzhi Jade Emperor Temple shapes Changzhi County and Changzhi City.

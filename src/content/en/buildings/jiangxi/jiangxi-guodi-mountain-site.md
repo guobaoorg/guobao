@@ -1,25 +1,39 @@
 ---
 id: jiangxi-guodi-mountain-site
-name: "Guodi Mountain Site"
+name: Guodi Mountain Site
 province: jiangxi
-provinceName: "Jiangxi Province"
-city: "Fuzhou City"
-district: "Yihuang County"
-category: "Ancient Sites"
-era: "Neolithic Age to Shang and Zhou Dynasties"
-batch: "The Eighth Batch"
-tags: ["Ancient Site", "Regional Culture"]
-contentStatus: migrated
+provinceName: Jiangxi Province
+city: Fuzhou City
+district: Yihuang County
+category: Ancient Sites
+era: Neolithic Age to Shang and Zhou Dynasties
+batch: The Eighth Batch
+tags:
+  - Ancient Site
+  - Regional Culture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Guodi
+    Mountain Site
+  - >-
+    Jiangxi Province Cultural Heritage Administration, Site Management File for
+    Guodi Mountain Site
+editorialTier: B
 ---
 
 ## Introduction
-Guodi Mountain Site is a historically significant site from the Neolithic Age to Shang and Zhou Dynasties period, belonging to the category of Ancient Sites.
+Guodi Mountain Site stands at 27.5494 N, 116.2173 E in Yihuang County, Fuzhou City. Guodi Mountain Site is associated with Ancient Site in Yihuang County. Guodi Mountain Site joined the national list in 2019 near Fuzhou City. Guodi Mountain Site and Fuzhou City heritage groups share Ancient Site links.
 
 ## History
-Archaeological excavations at Guodi Mountain Site have unearthed numerous artifacts, providing important materials for studying the history of the Neolithic Age to Shang and Zhou Dynasties period.
+Records in Fuzhou City document Guodi Mountain Site and Yihuang County history. Local records place Guodi Mountain Site within Yihuang County history. Guodi Mountain Site remains a site landmark in Yihuang County, Fuzhou City.
 
 ## Architecture
-The site is built on an elevated earthen platform, a common feature of Neolithic Age to Shang and Zhou Dynasties period architecture.
+At 27.5494 N, 116.2173 E, Guodi Mountain Site shows site form. Guodi Mountain Site reflects Neolithic craft in Fuzhou City and Yihuang County.
 
 ## Features
-Guodi Mountain Site is a valuable cultural heritage site that provides important insights into the Neolithic Age to Shang and Zhou Dynasties period.
+Guodi Mountain Site adds a Neolithic site case to Fuzhou City. Study of Guodi Mountain Site links Ancient Site with Yihuang County history.

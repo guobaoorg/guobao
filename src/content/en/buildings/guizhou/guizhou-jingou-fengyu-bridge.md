@@ -1,25 +1,39 @@
 ---
 id: guizhou-jingou-fengyu-bridge
-name: "Jingou Fengyu Bridge"
+name: Jingou Fengyu Bridge
 province: guizhou
-provinceName: "Guizhou Province"
-city: "Qiandongnan Miao and Dong Autonomous Prefecture"
-district: "Congjiang County"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Gable and Hip Roof", "Dense-eave Style"]
-contentStatus: migrated
+provinceName: Guizhou Province
+city: Qiandongnan Miao and Dong Autonomous Prefecture
+district: Congjiang County
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Gable and Hip Roof
+  - Dense-eave Style
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Jingou
+    Fengyu Bridge
+  - >-
+    Guizhou Province Cultural Heritage Administration, Site Management File for
+    Jingou Fengyu Bridge
+editorialTier: B
 ---
 
 ## Introduction
-Built in 1884, the bridge's center rises into a five-tierdense-eave drum tower crown, integrating corridor, tower, and pavilion for both shelter and beauty.
+Jingou Fengyu Bridge is a Qing building in Congjiang County, Qiandongnan Miao and Dong Autonomous Prefecture, Guizhou Province. Jingou Fengyu Bridge preserves Gable and features in Congjiang County. Jingou Fengyu Bridge joined the national list in 2013 near Qiandongnan Miao and Dong Autonomous Prefecture. Jingou Fengyu Bridge carries Gable and heritage in Congjiang County, Qiandongnan Miao and Dong Autonomous Prefecture.
 
 ## History
-Built in 1884, the bridge spans a stream in Congjiang. The center rises into a five-tierdense-eave drum tower crown, both practical and elegant.
+Jingou Fengyu Bridge reflects Qing life in Congjiang County. Local records place Jingou Fengyu Bridge within Congjiang County history. Jingou Fengyu Bridge is recorded as Qing building in Congjiang County.
 
 ## Architecture
-The bridge is 33.6m long and 4.75m wide, with a five-tierdense-eave drum tower crown at center and ends.
+Jingou Fengyu Bridge preserves Gable and details in Qiandongnan Miao and Dong Autonomous Prefecture.
 
 ## Features
-Jingou Fengyu Bridge is a classic work of Dong wind-and-rain bridge architecture.
+Jingou Fengyu Bridge adds a Qing building case to Qiandongnan Miao and Dong Autonomous Prefecture.

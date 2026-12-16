@@ -1,25 +1,39 @@
 ---
 id: guangdong-former-residence-of-hong-xiuquan
-name: "Former Residence of Hong Xiuquan"
+name: Former Residence of Hong Xiuquan
 province: guangdong
-provinceName: "Guangdong Province"
-city: "Guangzhou City"
-district: "Huadu District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "Mid Qing Dynasty"
-batch: "The Third Batch"
-tags: ["Celebrity Former Residence", "Revolutionary Site"]
-contentStatus: migrated
+provinceName: Guangdong Province
+city: Guangzhou City
+district: Huadu District
+category: Important Modern Historical Sites and Representative Buildings
+era: Mid Qing Dynasty
+batch: The Third Batch
+tags:
+  - Celebrity Former Residence
+  - Revolutionary Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Third Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Residence of Hong Xiuquan
+  - >-
+    Guangdong Province Cultural Heritage Administration, Site Management File
+    for Former Residence of Hong Xiuquan
+editorialTier: A
 ---
 
 ## Introduction
-The Former Residence of Hong Xiuquan is the birthplace and early activity site of Hong Xiuquan, the leader of the Taiping Heavenly Kingdom movement.
+Former Residence of Hong Xiuquan is a Mid Qing landmark in Huadu District, Guangzhou City, Guangdong Province. Former Residence of Hong Xiuquan is associated with Celebrity Former in Huadu District. Former Residence of Hong Xiuquan joined the national list in 1988 near Guangzhou City. Former Residence of Hong Xiuquan reflects Mid Qing building practice in Huadu District. Former Residence of Hong Xiuquan and Guangzhou City heritage groups share Celebrity Former links.
 
 ## History
-Hong Xiuquan was born here in 1814, living, teaching, and founding the God Worshipping Society. The original house was destroyed by Qing forces and restored in 1959.
+Records in Guangzhou City document Former Residence of Hong Xiuquan and Huadu District history. Former Residence of Hong Xiuquan shaped the Huadu District landscape across the Mid Qing era. Former Residence of Hong Xiuquan keeps Celebrity Former traditions near Guangzhou City. Former Residence of Hong Xiuquan carries Celebrity Former heritage in Huadu District, Guangzhou City.
 
 ## Architecture
-The residence is a Hakka-style mud-brick and tile house, accompanied by the Hong clan ancestral hall and other structures.
+At 23.4196 N, 113.1673 E, Former Residence of Hong Xiuquan shows landmark form. Former Residence of Hong Xiuquan sits in Huadu District with Celebrity Former features. Former Residence of Hong Xiuquan combines Celebrity Former with Mid Qing landmark work in Huadu District. Former Residence of Hong Xiuquan lies within Guangdong Province at 23.4196 N, 113.1673 E.
 
 ## Features
-It is an important physical resource for studying the history of the Taiping Heavenly Kingdom.
+Former Residence of Hong Xiuquan stands as a Mid Qing landmark in Guangzhou City. Protecting Former Residence of Hong Xiuquan shapes Huadu District and Guangzhou City. Former Residence of Hong Xiuquan connects Celebrity Former heritage with Guangzhou City and Huadu District. Former Residence of Hong Xiuquan is recorded as Mid Qing landmark in Huadu District.

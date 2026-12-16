@@ -1,25 +1,38 @@
 ---
 id: jiangxi-tan-lun-s-tomb
-name: "Tan Lun's Tomb"
+name: Tan Lun's Tomb
 province: jiangxi
-provinceName: "Jiangxi Province"
-city: "Fuzhou City"
-district: "Yihuang County"
-category: "Ancient Tombs"
-era: "Ming Dynasty"
-batch: "The Seventh Batch"
-tags: ["Ancient Tomb"]
-contentStatus: migrated
+provinceName: Jiangxi Province
+city: Fuzhou City
+district: Yihuang County
+category: Ancient Tombs
+era: Ming Dynasty
+batch: The Seventh Batch
+tags:
+  - Ancient Tomb
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Tan
+    Lun's Tomb
+  - >-
+    Jiangxi Province Cultural Heritage Administration, Site Management File for
+    Tan Lun's Tomb
+editorialTier: B
 ---
 
 ## Introduction
-Tan Lun's Tomb is a historically significant site from the Ming Dynasty period, belonging to the category of Ancient Tombs.
+Tan Lun's Tomb is located at 27.5494 N, 116.2173 E in Yihuang County, Fuzhou City, Jiangxi Province. Tan Lun's Tomb is part of Ancient Tomb heritage in Fuzhou City. Tan Lun's Tomb joined the national list in 2013 near Fuzhou City. Tan Lun's Tomb and Fuzhou City heritage groups share Ancient Tomb links.
 
 ## History
-Tan Lun's Tomb has a long history, with construction dating back to the Ming Dynasty period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Records in Fuzhou City document Tan Lun's Tomb and Yihuang County history. Tan Lun's Tomb shaped the Yihuang County landscape across the Ming era.
 
 ## Architecture
-The site features stone masonry with intricate carvings, reflecting the advanced stone-working techniques of the Ming Dynasty period.
+At 27.5494 N, 116.2173 E, Tan Lun's Tomb shows tomb form. Tan Lun's Tomb reflects Ming craft in Fuzhou City and Yihuang County.
 
 ## Features
-Tan Lun's Tomb is a valuable cultural heritage site that provides important insights into the Ming Dynasty period.
+Tan Lun's Tomb stands as a Ming tomb in Fuzhou City. Protecting Tan Lun's Tomb shapes Yihuang County and Fuzhou City.

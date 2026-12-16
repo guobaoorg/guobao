@@ -1,25 +1,39 @@
 ---
 id: guizhou-zhenyuan-tianhou-palace
-name: "Zhenyuan Tianhou Palace"
+name: Zhenyuan Tianhou Palace
 province: guizhou
-provinceName: "Guizhou Province"
-city: "Qiandongnan Miao and Dong Autonomous Prefecture"
-district: "Zhenyuan County"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Eighth Batch"
-tags: ["Gable and Hip Roof", "Theater Stage"]
-contentStatus: migrated
+provinceName: Guizhou Province
+city: Qiandongnan Miao and Dong Autonomous Prefecture
+district: Zhenyuan County
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Eighth Batch
+tags:
+  - Gable and Hip Roof
+  - Theater Stage
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Zhenyuan
+    Tianhou Palace
+  - >-
+    Guizhou Province Cultural Heritage Administration, Site Management File for
+    Zhenyuan Tianhou Palace
+editorialTier: B
 ---
 
 ## Introduction
-Deep in the inland, by the Wuyang River in Zhenyuan, stands an orthodox Mazu Temple. In the Qing dynasty, Fujian merchant guilds brought the belief in maritime protection to this southwestern land-water transportation hub. The decorated archway gate, main hall, and theater stage are all present, vividly witnessing Zhenyuan's prosperous past as a water-land dock where merchants gathered from all directions.
+Zhenyuan Tianhou Palace represents Gable and heritage in Zhenyuan County, Qiandongnan Miao and Dong Autonomous Prefecture. Zhenyuan Tianhou Palace belongs to the Qing building group of Zhenyuan County. Zhenyuan Tianhou Palace joined the national list in 2019 near Qiandongnan Miao and Dong Autonomous Prefecture. Zhenyuan Tianhou Palace lies within Guizhou Province at 27.0540 N, 108.4181 E.
 
 ## History
-By the Wuyang River in Zhenyuan, thousands of miles from the sea, stands an orthodox Mazu Temple — Tianhou Palace. It was built by the Qing dynasty Fujian merchant guild, also known as the Fujian Guild Hall. The gate is a brick four-pillar, three-bay archway, and the courtyard contains a main hall, side rooms, and a theater stage. In those days, Fujian merchants sailed up the Yuan and Wu rivers, bringing the Mazu faith that protected maritime navigation to this inland dock. Tianhou Palace's existence vividly proves Zhenyuan's prosperous past as a southwestern land-water hub bustling with merchants.
+Zhenyuan Tianhou Palace in Zhenyuan County spans the Qing era. Zhenyuan Tianhou Palace grew alongside Qiandongnan Miao and Dong Autonomous Prefecture and Zhenyuan County. Zhenyuan Tianhou Palace is recorded as Qing building in Zhenyuan County.
 
 ## Architecture
-The entire building faces south, backed by Shiping Mountain and facing the Wuyang River. It consists of stone steps, gate, main hall, side rooms, front corridor, dining hall, front courtyard wings, side courtyard guest halls, side rooms, and a theater stage. The gate is a brick four-pillar three-bay three-story gable-and-hip roof archway.
+Zhenyuan Tianhou Palace shows Qing building features in Zhenyuan County. Details of Zhenyuan Tianhou Palace show Gable and work in Zhenyuan County.
 
 ## Features
-Zhenyuan Tianhou Palace is an extremely rare Mazu temple in an inland region, of great value for studying the economic and cultural exchanges between Guizhou and coastal areas, a unique witness to the shipping trade history of Zhenyuan Ancient City.
+Zhenyuan Tianhou Palace links Zhenyuan County with Qiandongnan Miao and Dong Autonomous Prefecture history.

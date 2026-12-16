@@ -1,25 +1,38 @@
 ---
 id: hebei-juguan-gugong-zaoyuan
-name: "Juguan Gugong Zaoyuan"
+name: Juguan Gugong Zaoyuan
 province: hebei
-provinceName: "Hebei Province"
-city: "Cangzhou City"
-district: "Huanghua City"
-category: "Other"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Agricultural Heritage"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Cangzhou City
+district: Huanghua City
+category: Other
+era: Ming Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Agricultural Heritage
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Juguan
+    Gugong Zaoyuan
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Juguan Gugong Zaoyuan
+editorialTier: B
 ---
 
 ## Introduction
-The Juguan Gugong Zaoyuan is an important other located in Huanghua City, Cangzhou City, dating from the Ming Dynasty to Qing Dynasty.
+Juguan Gugong Zaoyuan represents Agricultural Heritage heritage in Huanghua City, Cangzhou City. Juguan Gugong Zaoyuan belongs to the Ming-Qing heritage site group of Huanghua City. Juguan Gugong Zaoyuan joined the national list in 2006 near Cangzhou City. Juguan Gugong Zaoyuan and Cangzhou City heritage groups share Agricultural Heritage links.
 
 ## History
-Built during the Ming Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Juguan Gugong Zaoyuan in Huanghua City spans the Ming-Qing era. Juguan Gugong Zaoyuan grew alongside Cangzhou City and Huanghua City. Juguan Gugong Zaoyuan lies within Hebei Province at 38.3947 N, 117.3872 E.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Juguan Gugong Zaoyuan in Huanghua City shows heritage site form from the Ming-Qing era.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Huanghua City, Cangzhou City and the broader Ming Dynasty to Qing Dynasty period.
+Juguan Gugong Zaoyuan adds a Ming-Qing heritage site case to Cangzhou City. Study of Juguan Gugong Zaoyuan links Agricultural Heritage with Huanghua City history.

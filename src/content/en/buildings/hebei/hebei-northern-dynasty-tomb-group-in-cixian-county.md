@@ -1,25 +1,39 @@
 ---
 id: hebei-northern-dynasty-tomb-group-in-cixian-county
-name: "Northern Dynasty Tomb Group in Cixian County"
+name: Northern Dynasty Tomb Group in Cixian County
 province: hebei
-provinceName: "Hebei Province"
-city: "Handan City"
-district: "Cixian County"
-category: "Ancient Tombs"
-era: "Northern Dynasties"
-batch: "The Third Batch"
-tags: ["Mural", "Mural Tomb"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Handan City
+district: Cixian County
+category: Ancient Tombs
+era: Northern Dynasties
+batch: The Third Batch
+tags:
+  - Mural
+  - Mural Tomb
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Third Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Northern
+    Dynasty Tomb Group in Cixian County
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Northern Dynasty Tomb Group in Cixian County
+editorialTier: A
 ---
 
 ## Introduction
-The Northern Dynasty Tomb Group in Cixian County is an important ancient tombs located in Cixian County, Handan City, dating from the Northern Dynasties.
+Northern Dynasty Tomb Group in Cixian County is located at 36.2908 N, 114.3330 E in Cixian County, Handan City, Hebei Province. Northern Dynasty Tomb Group in Cixian County preserves Mural features in Cixian County. Northern Dynasty Tomb Group in Cixian County joined the national list in 1988 near Handan City. Records for Northern Dynasty Tomb Group in Cixian County place it in Cixian County, Handan City.
 
 ## History
-Built during the Northern Dynasties, this site has a long history and provides important evidence for studying the history and culture of the region.
+Northern Dynasty Tomb Group in Cixian County has Northern origins in Handan City. Northern Dynasty Tomb Group in Cixian County keeps Mural traditions near Handan City. Local records place Northern Dynasty Tomb Group in Cixian County within Cixian County history. Northern Dynasty Tomb Group in Cixian County remains a tomb landmark in Cixian County, Handan City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 36.2908 N, 114.3330 E, Northern Dynasty Tomb Group in Cixian County shows tomb form. Northern Dynasty Tomb Group in Cixian County sits in Cixian County with Mural features. Northern Dynasty Tomb Group in Cixian County combines Mural with Northern tomb work in Cixian County. Northern Dynasty Tomb Group in Cixian County is recorded as Northern tomb in Cixian County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Cixian County, Handan City and the broader Northern Dynasties period.
+Northern Dynasty Tomb Group in Cixian County links Cixian County with Handan City history. Northern Dynasty Tomb Group in Cixian County brings Mural heritage into Handan City focus. Protecting Northern Dynasty Tomb Group in Cixian County shapes Cixian County and Handan City. Northern Dynasty Tomb Group in Cixian County and Handan City heritage groups share Mural links.

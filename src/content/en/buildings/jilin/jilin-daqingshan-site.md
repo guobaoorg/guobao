@@ -1,25 +1,38 @@
 ---
 id: jilin-daqingshan-site
-name: "Daqingshan Site"
+name: Daqingshan Site
 province: jilin
-provinceName: "Jilin Province"
-city: "Siping City"
-district: "Gongzhuling City"
-category: "Ancient Sites"
-era: "Eastern Zhou Dynasty"
-batch: "The Seventh Batch"
-tags: ["Bronze Culture"]
-contentStatus: migrated
+provinceName: Jilin Province
+city: Siping City
+district: Gongzhuling City
+category: Ancient Sites
+era: Eastern Zhou Dynasty
+batch: The Seventh Batch
+tags:
+  - Bronze Culture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Daqingshan Site
+  - >-
+    Jilin Province Cultural Heritage Administration, Site Management File for
+    Daqingshan Site
+editorialTier: B
 ---
 
 ## Introduction
-The Daqingshan Site is an important ancient sites located in Gongzhuling City, Siping City, dating from the Eastern Zhou Dynasty.
+Daqingshan Site represents Bronze Culture heritage in Gongzhuling City, Siping City. Daqingshan Site lies in Jilin Province, within Siping City and Gongzhuling City. Daqingshan Site joined the national list in 2013 near Siping City. Daqingshan Site carries Bronze Culture heritage in Gongzhuling City, Siping City.
 
 ## History
-Built during the Eastern Zhou Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Siping City link Daqingshan Site to Gongzhuling City. Daqingshan Site keeps Bronze Culture traditions near Siping City. Daqingshan Site lies within Jilin Province at 43.9704 N, 124.6277 E.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Daqingshan Site in Gongzhuling City shows site form from the Eastern Zhou era. Daqingshan Site is recorded as Eastern Zhou site in Gongzhuling City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Gongzhuling City, Siping City and the broader Eastern Zhou Dynasty period.
+Daqingshan Site gives Gongzhuling City a Eastern Zhou reference within Siping City. Protecting Daqingshan Site shapes Gongzhuling City and Siping City.

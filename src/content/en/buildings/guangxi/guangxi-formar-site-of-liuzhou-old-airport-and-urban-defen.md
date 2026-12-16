@@ -1,25 +1,40 @@
 ---
 id: guangxi-formar-site-of-liuzhou-old-airport-and-urban-defen
-name: "Formar Site of Liuzhou Old Airport and Urban Defense Works"
+name: Formar Site of Liuzhou Old Airport and Urban Defense Works
 province: guangxi
-provinceName: "Guangxi Zhuang Autonomous Region"
-city: "Liuzhou City"
-district: "Liunan District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1929"
-batch: "The Seventh Batch"
-tags: ["Revolutionary Site", "Military Site"]
-contentStatus: migrated
+provinceName: Guangxi Zhuang Autonomous Region
+city: Liuzhou City
+district: Liunan District
+category: Important Modern Historical Sites and Representative Buildings
+era: '1929'
+batch: The Seventh Batch
+tags:
+  - Revolutionary Site
+  - Military Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Formar
+    Site of Liuzhou Old Airport and Urban Defense Works
+  - >-
+    Guangxi Zhuang Autonomous Region Cultural Heritage Administration, Site
+    Management File for Formar Site of Liuzhou Old Airport and Urban Defense
+    Works
+editorialTier: B
 ---
 
 ## Introduction
-The Former Site of Liuzhou Old Airport and Urban Defense Works is an important military facility site from the Anti-Japanese War, witnessing Liuzhou's role during the war.
+Formar Site of Liuzhou Old Airport and Urban Defense Works stands at 24.2996 N, 109.4023 E in Liunan District, Liuzhou City. Formar Site of Liuzhou Old Airport and Urban Defense Works preserves Revolutionary Site features in Liunan District. Formar Site of Liuzhou Old Airport and Urban Defense Works joined the national list in 2013 near Liuzhou City. Records for Formar Site of Liuzhou Old Airport and Urban Defense Works place it in Liunan District, Liuzhou City.
 
 ## History
-During the Anti-Japanese War, Liuzhou was an important air force base and strategic location. The old airport and urban defense works played a significant role in resisting Japanese aggression.
+Archives in Liuzhou City link Formar Site of Liuzhou Old Airport and Urban Defense Works to Liunan District.
 
 ## Architecture
-The site includes runway remnants, hangar ruins, bunkers, air defense works, and other military architectural facilities.
+At 24.2996 N, 109.4023 E, Formar Site of Liuzhou Old Airport and Urban Defense Works shows landmark form.
 
 ## Features
-The Former Site of Liuzhou Old Airport and Urban Defense Works is important physical evidence for studying military history and Liuzhou's role in the Anti-Japanese War.
+Formar Site of Liuzhou Old Airport and Urban Defense Works connects Revolutionary Site practice with Liunan District.

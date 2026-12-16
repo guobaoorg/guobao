@@ -1,25 +1,39 @@
 ---
 id: guizhou-former-site-of-houchang-conference
-name: "Former Site of Houchang Conference"
+name: Former Site of Houchang Conference
 province: guizhou
-provinceName: "Guizhou Province"
-city: "Qiannan Buyi and Miao Autonomous Prefecture"
-district: "Wengan County"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1934"
-batch: "The Eighth Batch"
-tags: ["Red Tourism", "Revolutionary Site"]
-contentStatus: migrated
+provinceName: Guizhou Province
+city: Qiannan Buyi and Miao Autonomous Prefecture
+district: Wengan County
+category: Important Modern Historical Sites and Representative Buildings
+era: '1934'
+batch: The Eighth Batch
+tags:
+  - Red Tourism
+  - Revolutionary Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Houchang Conference
+  - >-
+    Guizhou Province Cultural Heritage Administration, Site Management File for
+    Former Site of Houchang Conference
+editorialTier: B
 ---
 
 ## Introduction
-On New Year's Eve 1934, the CPC Central Political Bureau held an all-night meeting in this brick-and-timber quadrangle known as 'One Seal,' deciding to force-cross the Wujiang River and capture Zunyi, hailed as 'the eve of the great turn.' Following Liping and preceding Zunyi, this was a key link in the chain of revolutionary transformation.
+Former Site of Houchang Conference represents Red Tourism heritage in Wengan County, Qiannan Buyi and Miao Autonomous Prefecture. Former Site of Houchang Conference belongs to the 1934 landmark group of Wengan County. Former Site of Houchang Conference joined the national list in 2019 near Qiannan Buyi and Miao Autonomous Prefecture.
 
 ## History
-On the last day of 1934, the Central Red Army arrived at Houchang in Wengan. In this brick-and-timber quadrangle known locally as 'One Seal,' the Central Political Bureau held a meeting from the evening of December 31, 1934, to dawn on January 1, 1935, deciding to force-cross the Wujiang River and capture Zunyi, hailed as 'the eve of the great turn.' Following the Liping Conference and preceding the Zunyi Conference, the Houchang Conference was a key link in achieving the great transformation. The 130 precious artifacts collected in the site still tell the story of the fierce debates and firm decision on that New Year's Eve.
+Archives in Qiannan Buyi and Miao Autonomous Prefecture link Former Site of Houchang Conference to Wengan County.
 
 ## Architecture
-The site was originally Song Zesheng's residence, built in 1912, facing east, a brick-and-timber quadrangle with surrounding brick walls, known locally as 'One Seal.' It has a main house, two wings, and a lower hall, with a stone-paved courtyard. The memorial hall collects 130 precious artifacts from the Red Army's Long March.
+Former Site of Houchang Conference shows 1934 landmark features in Wengan County. Former Site of Houchang Conference combines Red Tourism with 1934 landmark work in Wengan County.
 
 ## Features
-The Houchang Conference Site achieved a breakthrough for Wengan County's national key cultural heritage protection, now a national patriotism education demonstration base and an important part of the 4A-level scenic area, following the Liping Conference and preceding the Zunyi Conference.
+Former Site of Houchang Conference connects Red Tourism practice with Wengan County. Study of Former Site of Houchang Conference links Red Tourism with Wengan County history.

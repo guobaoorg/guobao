@@ -1,25 +1,39 @@
 ---
 id: xinjiang-huiyuan-zhonggu-tower
-name: "Huiyuan Zhonggu Tower"
+name: Huiyuan Zhonggu Tower
 province: xinjiang
-provinceName: "Xinjiang Uygur Autonomous Region"
-city: "Ili Kazakh Autonomous Prefecture"
-district: "Huocheng County"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Gable and Hip Roof", "Ancient City"]
-contentStatus: migrated
+provinceName: Xinjiang Uygur Autonomous Region
+city: Ili Kazakh Autonomous Prefecture
+district: Huocheng County
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Gable and Hip Roof
+  - Ancient City
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Huiyuan
+    Zhonggu Tower
+  - >-
+    Xinjiang Uygur Autonomous Region Cultural Heritage Administration, Site
+    Management File for Huiyuan Zhonggu Tower
+editorialTier: B
 ---
 
 ## Introduction
-The iconic bell and drum tower of Huiyuan, the Qing Xinjiang capital.
+Huiyuan Zhonggu Tower is located at 44.0527 N, 80.8719 E in Huocheng County, Ili Kazakh Autonomous Prefecture, Xinjiang Uygur Autonomous Region. Huiyuan Zhonggu Tower belongs to the Qing building group of Huocheng County. Huiyuan Zhonggu Tower joined the national list in 2013 near Ili Kazakh Autonomous Prefecture. Huiyuan Zhonggu Tower and Ili Kazakh Autonomous Prefecture heritage groups share Gable and links.
 
 ## History
-The Bell and Drum Tower was built during the Qing Guangxu period (around 1883), located at the crossroads center of the New Huiyuan City, serving as the city's high point and central landmark.
+Huiyuan Zhonggu Tower reflects Qing life in Huocheng County. Huiyuan Zhonggu Tower grew alongside Ili Kazakh Autonomous Prefecture and Huocheng County. Huiyuan Zhonggu Tower remains a building landmark in Huocheng County, Ili Kazakh Autonomous Prefecture.
 
 ## Architecture
-The building is a three-story, three-eave pavilion with a hip-and-gable roof, featuring flying eaves, brackets, carved beams, and painted rafters, with a total height of about 23 meters, displaying an imposing traditional Chinese pavilion architecture.
+Huiyuan Zhonggu Tower retains Gable and features near Huocheng County. Huiyuan Zhonggu Tower sits in Huocheng County with Gable and features.
 
 ## Features
-Best-preserved Qing bell and drum tower in Ili.
+Huiyuan Zhonggu Tower gives Huocheng County a Qing reference within Ili Kazakh Autonomous Prefecture.

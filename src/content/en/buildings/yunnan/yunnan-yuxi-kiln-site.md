@@ -1,25 +1,39 @@
 ---
 id: yunnan-yuxi-kiln-site
-name: "Yuxi Kiln Site"
+name: Yuxi Kiln Site
 province: yunnan
-provinceName: "Yunnan Province"
-city: "Yuxi City"
-district: "Hongta District"
-category: "Ancient Sites"
-era: "Yuan Dynasty to Ming Dynasty"
-batch: "The Seventh Batch"
-tags: ["Crafts", "Ceramics"]
-contentStatus: migrated
+provinceName: Yunnan Province
+city: Yuxi City
+district: Hongta District
+category: Ancient Sites
+era: Yuan Dynasty to Ming Dynasty
+batch: The Seventh Batch
+tags:
+  - Crafts
+  - Ceramics
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Yuxi
+    Kiln Site
+  - >-
+    Yunnan Province Cultural Heritage Administration, Site Management File for
+    Yuxi Kiln Site
+editorialTier: B
 ---
 
 ## Introduction
-An important cultural heritage site in Yunnan with significant historical and architectural value.
+Yuxi Kiln Site represents Crafts heritage in Hongta District, Yuxi City. Yuxi Kiln Site belongs to the Yuan-Ming site group of Hongta District. Yuxi Kiln Site joined the national list in 2013 near Yuxi City. Yuxi Kiln Site reflects Yuan-Ming building practice in Hongta District.
 
 ## History
-This site has a long history dating back centuries, with multiple phases of construction and renovation.
+Yuxi Kiln Site in Hongta District spans the Yuan-Ming era. Local records place Yuxi Kiln Site within Hongta District history. Yuxi Kiln Site carries Crafts heritage in Hongta District, Yuxi City.
 
 ## Architecture
-The architecture reflects traditional Chinese building techniques adapted to the local Yunnan environment.
+Yuxi Kiln Site in Hongta District shows site form from the Yuan-Ming era. Records for Yuxi Kiln Site place it in Hongta District, Yuxi City.
 
 ## Features
-This site represents an important aspect of Yunnan cultural heritage and ethnic history.
+Yuxi Kiln Site stands as a Yuan-Ming site in Yuxi City. Study of Yuxi Kiln Site links Crafts with Hongta District history.

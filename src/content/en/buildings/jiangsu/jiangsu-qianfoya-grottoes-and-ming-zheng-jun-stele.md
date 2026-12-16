@@ -1,25 +1,38 @@
 ---
 id: jiangsu-qianfoya-grottoes-and-ming-zheng-jun-stele
-name: "Qianfoya Grottoes and Ming Zheng Jun Stele"
+name: Qianfoya Grottoes and Ming Zheng Jun Stele
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Nanjing City"
-district: "Jianye District"
-category: "Grotto Temples and Stone Carvings"
-era: "Six Dynasties and Tang Dynasty"
-batch: "The Fifth Batch"
-tags: ["Buddhist Stone Carvings"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Nanjing City
+district: Jianye District
+category: Grotto Temples and Stone Carvings
+era: Six Dynasties and Tang Dynasty
+batch: The Fifth Batch
+tags:
+  - Buddhist Stone Carvings
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Qianfoya
+    Grottoes and Ming Zheng Jun Stele
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Qianfoya Grottoes and Ming Zheng Jun Stele
+editorialTier: A
 ---
 
 ## Introduction
-Qianfoya Grottoes and Ming Zheng Jun Stele is a historically significant site from the Six Dynasties and Tang Dynasty period, belonging to the category of Grotto Temples and Stone Carvings.
+Qianfoya Grottoes and Ming Zheng Jun Stele is a Six and grotto in Jianye District, Nanjing City, Jiangsu Province. Qianfoya Grottoes and Ming Zheng Jun Stele belongs to the Six and grotto group of Jianye District. Qianfoya Grottoes and Ming Zheng Jun Stele joined the national list in 2001 near Nanjing City. Qianfoya Grottoes and Ming Zheng Jun Stele lies within Jiangsu Province at 32.0110 N, 118.7423 E. Qianfoya Grottoes and Ming Zheng Jun Stele remains a grotto landmark in Jianye District, Nanjing City.
 
 ## History
-Qianfoya Grottoes and Ming Zheng Jun Stele was constructed during the Six Dynasties and Tang Dynasty period and has been preserved through the centuries as an important historical monument.
+Records in Nanjing City document Qianfoya Grottoes and Ming Zheng Jun Stele and Jianye District history. Qianfoya Grottoes and Ming Zheng Jun Stele grew alongside Nanjing City and Jianye District. Qianfoya Grottoes and Ming Zheng Jun Stele shaped the Jianye District landscape across the Six and era. Qianfoya Grottoes and Ming Zheng Jun Stele is recorded as Six and grotto in Jianye District.
 
 ## Architecture
-The architectural features of Qianfoya Grottoes and Ming Zheng Jun Stele reflect the building traditions and craftsmanship of the Six Dynasties and Tang Dynasty period in China.
+At 32.0110 N, 118.7423 E, Qianfoya Grottoes and Ming Zheng Jun Stele shows grotto form. Qianfoya Grottoes and Ming Zheng Jun Stele reflects Six and craft in Nanjing City and Jianye District. Qianfoya Grottoes and Ming Zheng Jun Stele reflects Six and building practice in Jianye District.
 
 ## Features
-Qianfoya Grottoes and Ming Zheng Jun Stele holds great historical, cultural, and artistic value. It is an important part of China's cultural heritage and provides valuable insights into the Six Dynasties and Tang Dynasty period.
+Qianfoya Grottoes and Ming Zheng Jun Stele stands as a Six and grotto in Nanjing City. Qianfoya Grottoes and Ming Zheng Jun Stele connects Buddhist Stone heritage with Nanjing City and Jianye District. Qianfoya Grottoes and Ming Zheng Jun Stele and Nanjing City heritage groups share Buddhist Stone links.

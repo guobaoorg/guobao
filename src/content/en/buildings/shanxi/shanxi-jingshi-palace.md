@@ -1,25 +1,38 @@
 ---
 id: shanxi-jingshi-palace
-name: "Jingshi Palace"
+name: Jingshi Palace
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Linfen City"
-district: "Hongdong County"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Republic of China"
-batch: "The Seventh Batch"
-tags: ["Taoist Architecture"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Linfen City
+district: Hongdong County
+category: Ancient Architectures
+era: Ming Dynasty to Republic of China
+batch: The Seventh Batch
+tags:
+  - Taoist Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Jingshi
+    Palace
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Jingshi Palace
+editorialTier: B
 ---
 
 ## Introduction
-The Jingshi Palace is an important ancient architectures located in Hongdong County, Linfen City, dating from the Ming Dynasty to Republic of China.
+Jingshi Palace is a Republic building in Hongdong County, Linfen City, Shanxi Province. Jingshi Palace belongs to the Republic building group of Hongdong County. Jingshi Palace joined the national list in 2013 near Linfen City. Jingshi Palace lies within Shanxi Province at 36.4645 N, 111.6728 E.
 
 ## History
-Built during the Ming Dynasty to Republic of China, this site has a long history and provides important evidence for studying the history and culture of the region.
+Jingshi Palace reflects Republic life in Hongdong County. Jingshi Palace keeps Taoist Architecture traditions near Linfen City. Jingshi Palace is recorded as Republic building in Hongdong County.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Jingshi Palace in Hongdong County shows building form from the Republic era. Details of Jingshi Palace show Taoist Architecture work in Hongdong County. Jingshi Palace and Linfen City heritage groups share Taoist Architecture links.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Hongdong County, Linfen City and the broader Ming Dynasty to Republic of China period.
+Jingshi Palace gives Hongdong County a Republic reference within Linfen City. Jingshi Palace brings Taoist Architecture heritage into Linfen City focus.

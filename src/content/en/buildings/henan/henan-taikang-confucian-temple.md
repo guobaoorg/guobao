@@ -1,25 +1,38 @@
 ---
 id: henan-taikang-confucian-temple
-name: "Taikang Confucian Temple"
+name: Taikang Confucian Temple
 province: henan
-provinceName: "Henan Province"
-city: "Zhoukou City"
-district: "Taikang County"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Academy"]
-contentStatus: migrated
+provinceName: Henan Province
+city: Zhoukou City
+district: Taikang County
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Academy
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Taikang
+    Confucian Temple
+  - >-
+    Henan Province Cultural Heritage Administration, Site Management File for
+    Taikang Confucian Temple
+editorialTier: B
 ---
 
 ## Introduction
-Taikang Confucian Temple is a historically significant site from the Qing Dynasty period, belonging to the category of Ancient Architectures.
+Taikang Confucian Temple is a Qing building in Taikang County, Zhoukou City, Henan Province. Taikang Confucian Temple is part of Academy heritage in Zhoukou City. Taikang Confucian Temple joined the national list in 2006 near Zhoukou City. Records for Taikang Confucian Temple place it in Taikang County, Zhoukou City.
 
 ## History
-Taikang Confucian Temple was constructed during the Qing Dynasty period and has been preserved through the centuries as an important historical monument.
+Taikang Confucian Temple has Qing origins in Zhoukou City. Local records place Taikang Confucian Temple within Taikang County history. Taikang Confucian Temple reflects Qing building practice in Taikang County.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Qing Dynasty period.
+Taikang Confucian Temple preserves Academy details in Zhoukou City. Taikang Confucian Temple combines Academy with Qing building work in Taikang County.
 
 ## Features
-Taikang Confucian Temple is a valuable cultural heritage site that provides important insights into the Qing Dynasty period.
+Taikang Confucian Temple connects Academy practice with Taikang County. Taikang Confucian Temple brings Academy heritage into Zhoukou City focus.

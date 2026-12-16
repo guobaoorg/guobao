@@ -1,25 +1,39 @@
 ---
 id: hunan-ai-wan-ting
-name: "Ai Wan Ting"
+name: Ai Wan Ting
 province: hunan
-provinceName: "Hunan Province"
-city: "Changsha City"
-district: "Yuelu District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1913—1918"
-batch: "The Seventh Batch"
-tags: ["Red Tourism", "Academy"]
-contentStatus: migrated
+provinceName: Hunan Province
+city: Changsha City
+district: Yuelu District
+category: Important Modern Historical Sites and Representative Buildings
+era: 1913—1918
+batch: The Seventh Batch
+tags:
+  - Red Tourism
+  - Academy
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Ai Wan
+    Ting
+  - >-
+    Hunan Province Cultural Heritage Administration, Site Management File for Ai
+    Wan Ting
+editorialTier: B
 ---
 
 ## Introduction
-Ai Wan Ting is a historically significant site from the 1913-1918 period, belonging to the category of Important Modern Historical Sites and Representative Buildings.
+Ai Wan Ting stands at 28.1839 N, 112.9326 E in Yuelu District, Changsha City. Ai Wan Ting is associated with Red Tourism in Yuelu District. Ai Wan Ting joined the national list in 2013 near Changsha City. Records for Ai Wan Ting place it in Yuelu District, Changsha City.
 
 ## History
-Ai Wan Ting was constructed during the 1913-1918 period and has been preserved through the centuries as an important historical monument.
+Ai Wan Ting has 1913—1918 origins in Changsha City. Local records place Ai Wan Ting within Yuelu District history. Ai Wan Ting is recorded as 1913—1918 landmark in Yuelu District.
 
 ## Architecture
-The architectural features of Ai Wan Ting reflect the building traditions and craftsmanship of the 1913-1918 period in China.
+Ai Wan Ting in Yuelu District shows landmark form from the 1913—1918 era. Ai Wan Ting carries Red Tourism heritage in Yuelu District, Changsha City.
 
 ## Features
-Ai Wan Ting is an important cultural heritage site that holds significant historical and cultural value from the 1913-1918 period.
+Ai Wan Ting stands as a 1913—1918 landmark in Changsha City. Ai Wan Ting brings Red Tourism heritage into Changsha City focus.

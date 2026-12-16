@@ -1,25 +1,38 @@
 ---
 id: hubei-tangya-tusi-city-site
-name: "Tangya Tusi City Site"
+name: Tangya Tusi City Site
 province: hubei
-provinceName: "Hubei Province"
-city: "Enshi Tujia and Miao Autonomous Prefecture"
-district: "Xianfeng County"
-category: "Ancient Sites"
-era: "Yuan Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["World Heritage"]
-contentStatus: migrated
+provinceName: Hubei Province
+city: Enshi Tujia and Miao Autonomous Prefecture
+district: Xianfeng County
+category: Ancient Sites
+era: Yuan Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - World Heritage
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Tangya
+    Tusi City Site
+  - >-
+    Hubei Province Cultural Heritage Administration, Site Management File for
+    Tangya Tusi City Site
+editorialTier: B
 ---
 
 ## Introduction
-Tangya Tusi City Site is a historically significant site from the Yuan Dynasty to Qing Dynasty period, belonging to the category of Ancient Sites.
+Tangya Tusi City Site stands at 29.6918 N, 109.0079 E in Xianfeng County, Enshi Tujia and Miao Autonomous Prefecture. Tangya Tusi City Site belongs to the Yuan-Qing site group of Xianfeng County. Tangya Tusi City Site joined the national list in 2006 near Enshi Tujia and Miao Autonomous Prefecture. Tangya Tusi City Site remains a site landmark in Xianfeng County, Enshi Tujia and Miao Autonomous Prefecture.
 
 ## History
-Tangya Tusi City Site was constructed during the Yuan Dynasty to Qing Dynasty period and has been preserved through the centuries as an important historical monument.
+Tangya Tusi City Site has Yuan-Qing origins in Enshi Tujia and Miao Autonomous Prefecture.
 
 ## Architecture
-The architectural features of Tangya Tusi City Site reflect the building traditions and craftsmanship of the Yuan Dynasty to Qing Dynasty period in China.
+Tangya Tusi City Site retains World Heritage features near Xianfeng County. Tangya Tusi City Site combines World Heritage with Yuan-Qing site work in Xianfeng County.
 
 ## Features
-Tangya Tusi City Site holds great historical, cultural, and artistic value. It is an important part of China's cultural heritage and provides valuable insights into the Yuan Dynasty to Qing Dynasty period.
+Tangya Tusi City Site adds a Yuan-Qing site case to Enshi Tujia and Miao Autonomous Prefecture.

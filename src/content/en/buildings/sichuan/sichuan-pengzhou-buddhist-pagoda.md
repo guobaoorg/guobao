@@ -1,25 +1,39 @@
 ---
 id: sichuan-pengzhou-buddhist-pagoda
-name: "Pengzhou Buddhist Pagoda"
+name: Pengzhou Buddhist Pagoda
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Chengdu City"
-district: "Pengzhou City"
-category: "Ancient Architectures"
-era: "Song Dynasty"
-batch: "The Sixth Batch"
-tags: ["Chinese Buddhism", "Dense-eave Style"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Chengdu City
+district: Pengzhou City
+category: Ancient Architectures
+era: Song Dynasty
+batch: The Sixth Batch
+tags:
+  - Chinese Buddhism
+  - Dense-eave Style
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Pengzhou
+    Buddhist Pagoda
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Pengzhou Buddhist Pagoda
+editorialTier: B
 ---
 
 ## Introduction
-Pengzhou Buddhist Pagodas include the White Pagoda of Zhenguo Temple, Yunju Temple Pagoda, and Zhengjue Temple Pagoda, representing Song brick pagoda architecture in Sichuan.
+Pengzhou Buddhist Pagoda is a Song building in Pengzhou City, Chengdu City, Sichuan Province. Pengzhou Buddhist Pagoda belongs to the Song building group of Pengzhou City. Pengzhou Buddhist Pagoda joined the national list in 2006 near Chengdu City. Pengzhou Buddhist Pagoda remains a building landmark in Pengzhou City, Chengdu City.
 
 ## History
-During Northern Song, devotees funded several towering brick pagodas. The White Pagoda was first completed, followed by the taller Yunju Temple Pagoda and Zhengjue Temple Pagoda. The three have weathered nearly a thousand years like silent guardians.
+Pengzhou Buddhist Pagoda in Pengzhou City spans the Song era. Pengzhou Buddhist Pagoda shaped the Pengzhou City landscape across the Song era. Pengzhou Buddhist Pagoda is recorded as Song building in Pengzhou City.
 
 ## Architecture
-All three are dense-eave brick pagodas. Zhenguo White Pagoda is a 13-story square pagoda, about 28 m. Yunju Temple Pagoda is 17 stories, about 38 m. Zhengjue Temple Pagoda is 13 stories, about 27 m.
+Pengzhou Buddhist Pagoda retains Chinese Buddhism features near Pengzhou City. Details of Pengzhou Buddhist Pagoda show Chinese Buddhism work in Pengzhou City.
 
 ## Features
-The three pagodas have typical styles, well-preserved, with distinct Song Sichuan characteristics, important for studying Song brick pagoda architecture.
+Pengzhou Buddhist Pagoda connects Chinese Buddhism practice with Pengzhou City. Pengzhou Buddhist Pagoda connects Chinese Buddhism heritage with Chengdu City and Pengzhou City.

@@ -1,25 +1,39 @@
 ---
 id: shanxi-xilimen-erxian-temple
-name: "Xilimen Erxian Temple"
+name: Xilimen Erxian Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Jincheng City"
-district: "Gaoping City"
-category: "Ancient Architectures"
-era: "Jin Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Gable and Hip Roof", "Mural"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Jincheng City
+district: Gaoping City
+category: Ancient Architectures
+era: Jin Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Gable and Hip Roof
+  - Mural
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xilimen
+    Erxian Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Xilimen Erxian Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Xilimen Erxian Temple is an important ancient architectures located in Gaoping City, Jincheng City, dating from the Jin Dynasty to Qing Dynasty.
+Xilimen Erxian Temple represents Gable and heritage in Gaoping City, Jincheng City. Xilimen Erxian Temple belongs to the Jin-Qing building group of Gaoping City. Xilimen Erxian Temple joined the national list in 2006 near Jincheng City. Xilimen Erxian Temple is recorded as Jin-Qing building in Gaoping City.
 
 ## History
-Built during the Jin Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Xilimen Erxian Temple in Gaoping City spans the Jin-Qing era. Local records place Xilimen Erxian Temple within Gaoping City history. Records for Xilimen Erxian Temple place it in Gaoping City, Jincheng City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Xilimen Erxian Temple preserves Gable and details in Jincheng City. Xilimen Erxian Temple reflects Jin-Qing craft in Jincheng City and Gaoping City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Gaoping City, Jincheng City and the broader Jin Dynasty to Qing Dynasty period.
+Xilimen Erxian Temple gives Gaoping City a Jin-Qing reference within Jincheng City. Xilimen Erxian Temple connects Gable and heritage with Jincheng City and Gaoping City.

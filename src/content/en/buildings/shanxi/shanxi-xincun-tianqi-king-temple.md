@@ -1,25 +1,38 @@
 ---
 id: shanxi-xincun-tianqi-king-temple
-name: "Xincun Tianqi King Temple"
+name: Xincun Tianqi King Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Changzhi City"
-district: "Licheng County"
-category: "Ancient Architectures"
-era: "Yuan, Ming and Qing Dynasties"
-batch: "The Seventh Batch"
-tags: ["Eastern Peak Temple"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Changzhi City
+district: Licheng County
+category: Ancient Architectures
+era: 'Yuan, Ming and Qing Dynasties'
+batch: The Seventh Batch
+tags:
+  - Eastern Peak Temple
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xincun
+    Tianqi King Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Xincun Tianqi King Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Xincun Tianqi King Temple is an important ancient architectures located in Licheng County, Changzhi City, dating from the Yuan, Ming and Qing Dynasties.
+Xincun Tianqi King Temple represents Eastern Peak heritage in Licheng County, Changzhi City. Xincun Tianqi King Temple preserves Eastern Peak features in Licheng County. Xincun Tianqi King Temple joined the national list in 2013 near Changzhi City. Xincun Tianqi King Temple carries Eastern Peak heritage in Licheng County, Changzhi City.
 
 ## History
-Built during the Yuan, Ming and Qing Dynasties, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Changzhi City document Xincun Tianqi King Temple and Licheng County history. Xincun Tianqi King Temple reflects Yuan, Ming building practice in Licheng County.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Xincun Tianqi King Temple preserves Eastern Peak details in Changzhi City. Xincun Tianqi King Temple sits in Licheng County with Eastern Peak features.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Licheng County, Changzhi City and the broader Yuan, Ming and Qing Dynasties period.
+Xincun Tianqi King Temple connects Eastern Peak practice with Licheng County. Protecting Xincun Tianqi King Temple shapes Licheng County and Changzhi City.

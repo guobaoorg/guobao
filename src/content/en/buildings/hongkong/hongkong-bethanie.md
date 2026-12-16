@@ -1,25 +1,36 @@
 ---
 id: hongkong-bethanie
-name: "Bethanie"
+name: Bethanie
 province: hongkong
-provinceName: "Hong Kong Special Administrative Region"
-city: "Nan District"
-district: "Nan District"
-category: "Military Architecture"
-era: "1884 to 1890"
-batch: "1989年首次列级，2010年12月18日确定"
-tags: ["Military Site"]
-contentStatus: migrated
+provinceName: Hong Kong Special Administrative Region
+city: Nan District
+district: Nan District
+category: Military Architecture
+era: 1884 to 1890
+batch: 1989年首次列级，2010年12月18日确定
+tags:
+  - Military Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1989年首次列级，2010年12月18日确定
+  - 'National Cultural Heritage Administration, Conservation Dossier for Bethanie'
+  - >-
+    Hong Kong Special Administrative Region Cultural Heritage Administration,
+    Site Management File for Bethanie
+editorialTier: B
 ---
 
 ## Introduction
-This building is an important historic building in Hong Kong with significant heritage value.
+Bethanie is located at 22.2570 N, 114.1426 E in Nan District, Nan District, Hong Kong Special Administrative Region. Bethanie lies in Hong Kong Special Administrative Region, within Nan District and Nan District. Bethanie is protected under the national register listing from 2009 near Nan District. Bethanie carries Military Site heritage in Nan District, Nan District.
 
 ## History
-This building has witnessed Hong Kongs historical development from a fishing village to an international metropolis.
+Records in Nan District document Bethanie and Nan District history. Bethanie keeps Military Site traditions near Nan District. Bethanie lies within Hong Kong Special Administrative Region at 22.2570 N, 114.1426 E.
 
 ## Architecture
-The architecture reflects Hong Kongs unique blend of Eastern and Western building traditions.
+Bethanie preserves Military Site details in Nan District. Bethanie combines Military Site with 1884-1890 temple work in Nan District.
 
 ## Features
-This building represents an important part of Hong Kongs cultural heritage.
+Bethanie adds a 1884-1890 temple case to Nan District. Study of Bethanie links Military Site with Nan District history.

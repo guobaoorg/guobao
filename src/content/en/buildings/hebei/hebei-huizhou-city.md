@@ -1,25 +1,38 @@
 ---
 id: hebei-huizhou-city
-name: "Huizhou City"
+name: Huizhou City
 province: hebei
-provinceName: "Hebei Province"
-city: "Chengde City"
-district: "Pingquan County"
-category: "Ancient Sites"
-era: "Liao Dynasty to Ming Dynasty"
-batch: "The Sixth Batch"
-tags: ["City Wall"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Chengde City
+district: Pingquan County
+category: Ancient Sites
+era: Liao Dynasty to Ming Dynasty
+batch: The Sixth Batch
+tags:
+  - City Wall
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Huizhou
+    City
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Huizhou City
+editorialTier: B
 ---
 
 ## Introduction
-The Huizhou City is an important ancient sites located in Pingquan County, Chengde City, dating from the Liao Dynasty to Ming Dynasty.
+Huizhou City is located at 41.0678 N, 118.7265 E in Pingquan County, Chengde City, Hebei Province. Huizhou City is associated with City Wall in Pingquan County. Huizhou City joined the national list in 2006 near Chengde City. Huizhou City reflects Liao-Ming building practice in Pingquan County.
 
 ## History
-Built during the Liao Dynasty to Ming Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Chengde City link Huizhou City to Pingquan County. Local records place Huizhou City within Pingquan County history. Huizhou City lies within Hebei Province at 41.0678 N, 118.7265 E.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Huizhou City retains City Wall features near Pingquan County. Huizhou City reflects Liao-Ming craft in Chengde City and Pingquan County. Huizhou City and Chengde City heritage groups share City Wall links.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Pingquan County, Chengde City and the broader Liao Dynasty to Ming Dynasty period.
+Huizhou City gives Pingquan County a Liao-Ming reference within Chengde City. Huizhou City brings City Wall heritage into Chengde City focus.

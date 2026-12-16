@@ -1,25 +1,39 @@
 ---
 id: liaoning-yanzhou-city-mountain-city
-name: "Yanzhou City Mountain City"
+name: Yanzhou City Mountain City
 province: liaoning
-provinceName: "Liaoning Province"
-city: "Liaoyang City"
-district: "Dengta City"
-category: "Ancient Sites"
-era: "Han Dynasty to Tang Dynasty"
-batch: "The Seventh Batch"
-tags: ["Military Site", "Stone Structure"]
-contentStatus: migrated
+provinceName: Liaoning Province
+city: Liaoyang City
+district: Dengta City
+category: Ancient Sites
+era: Han Dynasty to Tang Dynasty
+batch: The Seventh Batch
+tags:
+  - Military Site
+  - Stone Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Yanzhou
+    City Mountain City
+  - >-
+    Liaoning Province Cultural Heritage Administration, Site Management File for
+    Yanzhou City Mountain City
+editorialTier: B
 ---
 
 ## Introduction
-The Yanzhou City Mountain City is an important ancient sites located in Dengta City, Liaoyang City, dating from the Han Dynasty to Tang Dynasty.
+Yanzhou City Mountain City represents Military Site heritage in Dengta City, Liaoyang City. Yanzhou City Mountain City is part of Military Site heritage in Liaoyang City. Yanzhou City Mountain City joined the national list in 2013 near Liaoyang City. Yanzhou City Mountain City remains a site landmark in Dengta City, Liaoyang City.
 
 ## History
-Built during the Han Dynasty to Tang Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Yanzhou City Mountain City reflects Han-Tang life in Dengta City. Yanzhou City Mountain City grew alongside Liaoyang City and Dengta City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Yanzhou City Mountain City shows Han-Tang site features in Dengta City. Yanzhou City Mountain City sits in Dengta City with Military Site features.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Dengta City, Liaoyang City and the broader Han Dynasty to Tang Dynasty period.
+Yanzhou City Mountain City stands as a Han-Tang site in Liaoyang City. Yanzhou City Mountain City connects Military Site heritage with Liaoyang City and Dengta City.

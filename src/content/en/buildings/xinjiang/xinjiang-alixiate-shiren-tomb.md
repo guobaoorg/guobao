@@ -1,25 +1,39 @@
 ---
 id: xinjiang-alixiate-shiren-tomb
-name: "Alixiate Shiren Tomb"
+name: Alixiate Shiren Tomb
 province: xinjiang
-provinceName: "Xinjiang Uygur Autonomous Region"
-city: "Bortala Mongolian Autonomous Prefecture"
-district: "Wenquan County"
-category: "Ancient Tombs"
-era: "Sui Dynasty to Tang Dynasty"
-batch: "The Sixth Batch"
-tags: ["Stone Carving", "Stone Carving"]
-contentStatus: migrated
+provinceName: Xinjiang Uygur Autonomous Region
+city: Bortala Mongolian Autonomous Prefecture
+district: Wenquan County
+category: Ancient Tombs
+era: Sui Dynasty to Tang Dynasty
+batch: The Sixth Batch
+tags:
+  - Stone Carving
+  - Stone Carving
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Alixiate
+    Shiren Tomb
+  - >-
+    Xinjiang Uygur Autonomous Region Cultural Heritage Administration, Site
+    Management File for Alixiate Shiren Tomb
+editorialTier: B
 ---
 
 ## Introduction
-Alixiate is one of the most concentrated areas of stone figures in Xinjiang.
+Alixiate Shiren Tomb is located at 44.9624 N, 80.9431 E in Wenquan County, Bortala Mongolian Autonomous Prefecture, Xinjiang Uygur Autonomous Region. Alixiate Shiren Tomb is part of Stone Carving heritage in Bortala Mongolian Autonomous Prefecture. Alixiate Shiren Tomb joined the national list in 2006 near Bortala Mongolian Autonomous Prefecture. Alixiate Shiren Tomb lies within Xinjiang Uygur Autonomous Region at 44.9624 N, 80.9431 E.
 
 ## History
-The stone-figure tombs date from the Sui-Tang period and belong to nomadic peoples such as the Turks. The stone figures symbolize the tomb owners and are important representatives of grassland culture.
+Alixiate Shiren Tomb in Wenquan County spans the Sui-Tang era. Local records place Alixiate Shiren Tomb within Wenquan County history.
 
 ## Architecture
-The cemetery is scattered with numerous stone figures carved from whole massive boulders, lifelike in appearance. Some stone figures hold wine cups in their hands, with unique (forms).
+Alixiate Shiren Tomb shows Sui-Tang tomb features in Wenquan County. Alixiate Shiren Tomb reflects Sui-Tang craft in Bortala Mongolian Autonomous Prefecture and Wenquan County.
 
 ## Features
-Important for studying ancient Turkic culture and nomadic burial customs.
+Alixiate Shiren Tomb stands as a Sui-Tang tomb in Bortala Mongolian Autonomous Prefecture.

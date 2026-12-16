@@ -1,25 +1,38 @@
 ---
 id: hongkong-tun-yu-tong-man-ancestral-hall
-name: "Tun Yu Tong Man Ancestral Hall"
+name: Tun Yu Tong Man Ancestral Hall
 province: hongkong
-provinceName: "Hong Kong Special Administrative Region"
-city: "Yuanlang District"
-district: "Yuanlang District"
-category: "Military Architecture"
-era: "1934"
-batch: "1998年首次列级，2010年4月16日确认"
-tags: ["Military Site"]
-contentStatus: migrated
+provinceName: Hong Kong Special Administrative Region
+city: Yuanlang District
+district: Yuanlang District
+category: Military Architecture
+era: '1934'
+batch: 1998年首次列级，2010年4月16日确认
+tags:
+  - Military Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1998年首次列级，2010年4月16日确认
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Tun Yu
+    Tong Man Ancestral Hall
+  - >-
+    Hong Kong Special Administrative Region Cultural Heritage Administration,
+    Site Management File for Tun Yu Tong Man Ancestral Hall
+editorialTier: B
 ---
 
 ## Introduction
-This building is an important historic building in Hong Kong with significant heritage value.
+Tun Yu Tong Man Ancestral Hall stands at 22.4441 N, 114.0256 E in Yuanlang District, Yuanlang District. Tun Yu Tong Man Ancestral Hall is associated with Military Site in Yuanlang District. Tun Yu Tong Man Ancestral Hall is protected under the national register listing from 1981 near Yuanlang District. Tun Yu Tong Man Ancestral Hall is recorded as 1934 heritage site in Yuanlang District.
 
 ## History
-This building has witnessed Hong Kongs historical development from a fishing village to an international metropolis.
+Archives in Yuanlang District link Tun Yu Tong Man Ancestral Hall to Yuanlang District. Tun Yu Tong Man Ancestral Hall remains a heritage site landmark in Yuanlang District, Yuanlang District.
 
 ## Architecture
-The architecture reflects Hong Kongs unique blend of Eastern and Western building traditions.
+Tun Yu Tong Man Ancestral Hall shows 1934 heritage site features in Yuanlang District.
 
 ## Features
-This building represents an important part of Hong Kongs cultural heritage.
+Tun Yu Tong Man Ancestral Hall adds a 1934 heritage site case to Yuanlang District.

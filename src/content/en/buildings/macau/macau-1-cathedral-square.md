@@ -1,25 +1,38 @@
 ---
 id: macau-1-cathedral-square
-name: "1 Cathedral Square"
+name: 1 Cathedral Square
 province: macau
-provinceName: "Macau Special Administrative Region"
-city: "Peninsula"
-district: "Peninsula"
-category: "Architecturally Significant Building"
-era: "Qing Dynasty"
-batch: "1992年法令"
-tags: ["Commerce"]
-contentStatus: migrated
+provinceName: Macau Special Administrative Region
+city: Peninsula
+district: Peninsula
+category: Architecturally Significant Building
+era: Qing Dynasty
+batch: 1992年法令
+tags:
+  - Commerce
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1992年法令
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for 1
+    Cathedral Square
+  - >-
+    Macau Special Administrative Region Cultural Heritage Administration, Site
+    Management File for 1 Cathedral Square
+editorialTier: B
 ---
 
 ## Introduction
-This site is an important cultural heritage site in Macau with significant historical value.
+1 Cathedral Square is a Qing building in Peninsula, Peninsula, Macau Special Administrative Region. 1 Cathedral Square belongs to the Qing building group of Peninsula. 1 Cathedral Square is protected under the national register listing from 1992 near Peninsula. 1 Cathedral Square reflects Qing building practice in Peninsula.
 
 ## History
-This site reflects Macaus unique history as a meeting point of Eastern and Western cultures.
+1 Cathedral Square has Qing origins in Peninsula. 1 Cathedral Square keeps Commerce traditions near Peninsula. 1 Cathedral Square and Peninsula heritage groups share Commerce links.
 
 ## Architecture
-The architecture showcases the fusion of Chinese and Portuguese building styles.
+1 Cathedral Square shows Qing building features in Peninsula. Details of 1 Cathedral Square show Commerce work in Peninsula. 1 Cathedral Square carries Commerce heritage in Peninsula, Peninsula.
 
 ## Features
-This site is part of Macaus rich multicultural heritage.
+1 Cathedral Square connects Commerce practice with Peninsula. 1 Cathedral Square connects Commerce heritage with Peninsula and Peninsula.

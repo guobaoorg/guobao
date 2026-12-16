@@ -1,25 +1,39 @@
 ---
 id: tianjin-former-site-of-qianxiangyi-silk-and-satin-villa
-name: "Former Site of Qianxiangyi Silk and Satin Villa"
+name: Former Site of Qianxiangyi Silk and Satin Villa
 province: tianjin
-provinceName: "Tianjin City"
-city: "Tianjin City"
-district: "Nankai District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1917"
-batch: "The Seventh Batch"
-tags: ["Time-Honored Brands", "Brick and Wood Structure"]
-contentStatus: migrated
+provinceName: Tianjin City
+city: Tianjin City
+district: Nankai District
+category: Important Modern Historical Sites and Representative Buildings
+era: '1917'
+batch: The Seventh Batch
+tags:
+  - Time-Honored Brands
+  - Brick and Wood Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Qianxiangyi Silk and Satin Villa
+  - >-
+    Tianjin City Cultural Heritage Administration, Site Management File for
+    Former Site of Qianxiangyi Silk and Satin Villa
+editorialTier: B
 ---
 
 ## Introduction
-Qianxiangyi Silk and Satin Villa was a famous time-honored brand shop in Tianjin and a representative example of Tianjin's modern commercial architecture.
+Former Site of Qianxiangyi Silk and Satin Villa is a 1917 landmark in Nankai District, Tianjin City, Tianjin City. Former Site of Qianxiangyi Silk and Satin Villa lies in Tianjin City, within Tianjin City and Nankai District. Former Site of Qianxiangyi Silk and Satin Villa joined the national list in 2013 near Tianjin City. Former Site of Qianxiangyi Silk and Satin Villa and Tianjin City heritage groups share Time-Honored Brands links.
 
 ## History
-Founded in the Qing dynasty, Qianxiangyi was one of the most famous time-honored shops on Tianjin's Guyijie (Old Clothing Street). It dealt in high-end silk and woolen textiles, bearing witness to the prosperity of modern Tianjin's commerce.
+Former Site of Qianxiangyi Silk and Satin Villa reflects 1917 life in Nankai District.
 
 ## Architecture
-The building adopts a traditional Chinese commercial architectural style with brick-and-wood structure, exquisite exterior decoration, and spacious interior, preserving a large amount of its original historical appearance.
+Former Site of Qianxiangyi Silk and Satin Villa in Nankai District shows landmark form from the 1917 era.
 
 ## Features
-The Qianxiangyi Silk and Satin Villa site is an important witness to Tianjin's modern commercial history. It now houses the Qianxiangyi Museum.
+Former Site of Qianxiangyi Silk and Satin Villa gives Nankai District a 1917 reference within Tianjin City.

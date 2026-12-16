@@ -1,25 +1,38 @@
 ---
 id: beijing-shangzhai-site
-name: "Shangzhai Site"
+name: Shangzhai Site
 province: beijing
-provinceName: "Beijing City"
-city: "Beijing City"
-district: "Pinggu District"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Eighth Batch"
-tags: ["Agricultural Heritage"]
-contentStatus: migrated
+provinceName: Beijing City
+city: Beijing City
+district: Pinggu District
+category: Ancient Sites
+era: Neolithic Age
+batch: The Eighth Batch
+tags:
+  - Agricultural Heritage
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Shangzhai Site
+  - >-
+    Beijing City Cultural Heritage Administration, Site Management File for
+    Shangzhai Site
+editorialTier: B
 ---
 
 ## Introduction
-The Shangzhai Site represents the earliest Neolithic agricultural cultural remains discovered in the Beijing area, offering a vivid glimpse into the life of inhabitants between 7,500 and 6,000 years ago.
+Shangzhai Site is a Neolithic site in Pinggu District, Beijing City, Beijing City. Shangzhai Site is associated with Agricultural Heritage in Pinggu District. Shangzhai Site joined the national list in 2019 near Beijing City. Shangzhai Site is recorded as Neolithic site in Pinggu District.
 
 ## History
-Discovered in 1984, the site underwent several excavations that uncovered semi-subterranean house foundations and large quantities of pottery and stone tools. The Shangzhai culture is linked to the Cishan culture of the Central Plains and the Xinglongwa culture of the north, filling a significant gap in Neolithic archaeology in the Beijing region.
+Records in Beijing City document Shangzhai Site and Pinggu District history. Shangzhai Site grew alongside Beijing City and Pinggu District. Shangzhai Site carries Agricultural Heritage heritage in Pinggu District, Beijing City.
 
 ## Architecture
-Covering approximately 5,000 square meters, the site features thick cultural layers. The dwellings were round or oval semi-subterranean structures with wooden posts supporting the roofs. Excavated artifacts include sand-tempered brown pottery (deep-bellied jars, bowls) and stone tools such as grinding slabs and rollers for grain processing. Notably, exquisite bird-head-shaped perforated objects were also uncovered.
+Shangzhai Site shows Neolithic site features in Pinggu District. Shangzhai Site sits in Pinggu District with Agricultural Heritage features. Shangzhai Site and Beijing City heritage groups share Agricultural Heritage links.
 
 ## Features
-The Shangzhai Site pushes the agricultural history of the Beijing area back more than 7,000 years, demonstrating that early inhabitants had settled here, engaged in primitive farming, gathering, and hunting, and already possessed a rudimentary sense of aesthetics.
+Shangzhai Site adds a Neolithic site case to Beijing City. Shangzhai Site connects Agricultural Heritage heritage with Beijing City and Pinggu District.

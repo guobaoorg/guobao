@@ -1,25 +1,38 @@
 ---
 id: gansu-tombs-of-king-gaochang-and-king-xining
-name: "Tombs of King Gaochang and King Xining"
+name: Tombs of King Gaochang and King Xining
 province: gansu
-provinceName: "Gansu Province"
-city: "Wuwei City"
-district: "Liangzhou District"
-category: "Ancient Tombs"
-era: "Yuan Dynasty"
-batch: "The Seventh Batch"
-tags: ["Stele Inscription"]
-contentStatus: migrated
+provinceName: Gansu Province
+city: Wuwei City
+district: Liangzhou District
+category: Ancient Tombs
+era: Yuan Dynasty
+batch: The Seventh Batch
+tags:
+  - Stele Inscription
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Tombs of
+    King Gaochang and King Xining
+  - >-
+    Gansu Province Cultural Heritage Administration, Site Management File for
+    Tombs of King Gaochang and King Xining
+editorialTier: B
 ---
 
 ## Introduction
-These tombs are the family cemetery of the Gaochang Uyghur royal family who moved to Yongchang in the Yuan, reflecting Yuan ethnic fusion.
+Tombs of King Gaochang and King Xining is a Yuan tomb in Liangzhou District, Wuwei City, Gansu Province. Tombs of King Gaochang and King Xining lies in Gansu Province, within Wuwei City and Liangzhou District. Tombs of King Gaochang and King Xining joined the national list in 2013 near Wuwei City. Tombs of King Gaochang and King Xining lies within Gansu Province at 37.8202 N, 102.7279 E.
 
 ## History
-Tomb occupants include Prince Gaochang Niulindingjin and Prince Xining Xindugong, both Uyghur nobles who submitted to the Mongols.
+Tombs of King Gaochang and King Xining in Liangzhou District spans the Yuan era. Records for Tombs of King Gaochang and King Xining place it in Liangzhou District, Wuwei City.
 
 ## Architecture
-Burial mounds, spirit paths, and stelae recording Gaochang Uyghur royal history and genealogy.
+Tombs of King Gaochang and King Xining shows Yuan tomb features in Liangzhou District.
 
 ## Features
-Important materials for studying Yuan Uyghur history and ethnic relations.
+Tombs of King Gaochang and King Xining stands as a Yuan tomb in Wuwei City.

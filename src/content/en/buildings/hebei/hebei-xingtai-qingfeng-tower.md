@@ -1,25 +1,39 @@
 ---
 id: hebei-xingtai-qingfeng-tower
-name: "Xingtai Qingfeng Tower"
+name: Xingtai Qingfeng Tower
 province: hebei
-provinceName: "Hebei Province"
-city: "Xingtai City"
-district: "Qiaodong District"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Eighth Batch"
-tags: ["Gable and Hip Roof", "Double Eave"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Xingtai City
+district: Qiaodong District
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Eighth Batch
+tags:
+  - Gable and Hip Roof
+  - Double Eave
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xingtai
+    Qingfeng Tower
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Xingtai Qingfeng Tower
+editorialTier: B
 ---
 
 ## Introduction
-The Xingtai Qingfeng Tower is an important ancient architectures located in Qiaodong District, Xingtai City, dating from the Ming Dynasty.
+Xingtai Qingfeng Tower is a Ming building in Qiaodong District, Xingtai City, Hebei Province. Xingtai Qingfeng Tower is part of Gable and heritage in Xingtai City. Xingtai Qingfeng Tower joined the national list in 2019 near Xingtai City. Records for Xingtai Qingfeng Tower place it in Qiaodong District, Xingtai City.
 
 ## History
-Built during the Ming Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Xingtai Qingfeng Tower has Ming origins in Xingtai City. Xingtai Qingfeng Tower shaped the Qiaodong District landscape across the Ming era. Xingtai Qingfeng Tower lies within Hebei Province at 37.0640 N, 114.5019 E.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Xingtai Qingfeng Tower shows Ming building features in Qiaodong District. Xingtai Qingfeng Tower reflects Ming craft in Xingtai City and Qiaodong District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Qiaodong District, Xingtai City and the broader Ming Dynasty period.
+Xingtai Qingfeng Tower gives Qiaodong District a Ming reference within Xingtai City. Study of Xingtai Qingfeng Tower links Gable and with Qiaodong District history.

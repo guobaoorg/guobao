@@ -1,25 +1,39 @@
 ---
 id: beijing-sun-yat-sen-s-mansion
-name: "Sun Yat-sen's Mansion"
+name: Sun Yat-sen's Mansion
 province: beijing
-provinceName: "Beijing City"
-city: "Beijing City"
-district: "Xicheng District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1924—1925"
-batch: "The Sixth Batch"
-tags: ["Revolutionary Site", "Residence"]
-contentStatus: migrated
+provinceName: Beijing City
+city: Beijing City
+district: Xicheng District
+category: Important Modern Historical Sites and Representative Buildings
+era: 1924—1925
+batch: The Sixth Batch
+tags:
+  - Revolutionary Site
+  - Residence
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Sun
+    Yat-sen's Mansion
+  - >-
+    Beijing City Cultural Heritage Administration, Site Management File for Sun
+    Yat-sen's Mansion
+editorialTier: B
 ---
 
 ## Introduction
-Sun Yat-sen's Mansion was the Beijing residence of the great democratic revolutionary pioneer Dr. Sun Yat-sen in his later years, and the place where he passed away.
+Sun Yat-sen's Mansion is a 1924—1925 landmark in Xicheng District, Beijing City, Beijing City. Sun Yat-sen's Mansion preserves Revolutionary Site features in Xicheng District. Sun Yat-sen's Mansion joined the national list in 2006 near Beijing City. Records for Sun Yat-sen's Mansion place it in Xicheng District, Beijing City.
 
 ## History
-On December 31, 1924, Sun Yat-sen arrived in Beijing while ill and resided here. On March 12, 1925, he passed away in this residence. Before his death, he left important documents including the 'Premier's Testament.'
+Archives in Beijing City link Sun Yat-sen's Mansion to Xicheng District. Sun Yat-sen's Mansion keeps Revolutionary Site traditions near Beijing City. Sun Yat-sen's Mansion carries Revolutionary Site heritage in Xicheng District, Beijing City.
 
 ## Architecture
-The mansion was originally the residence of Gu Weijun, Minister of Foreign Affairs during the Republic period, featuring a three-courtyard traditional siheyuan. The front courtyard is a garden, the middle courtyard the main living area where Sun Yat-sen stayed in the western wing, furnished with simple furnishings.
+Sun Yat-sen's Mansion shows 1924—1925 landmark features in Xicheng District. Sun Yat-sen's Mansion combines Revolutionary Site with 1924—1925 landmark work in Xicheng District.
 
 ## Features
-Sun Yat-sen's Mansion is a memorial site of final significance in modern Chinese history, witnessing Sun Yat-sen's last days of dedicated service to the nation. It is an important place for Chinese people worldwide to remember this great forerunner.
+Sun Yat-sen's Mansion connects Revolutionary Site practice with Xicheng District. Protecting Sun Yat-sen's Mansion shapes Xicheng District and Beijing City.

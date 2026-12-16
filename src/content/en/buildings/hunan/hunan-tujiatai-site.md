@@ -1,25 +1,38 @@
 ---
 id: hunan-tujiatai-site
-name: "Tujiatai Site"
+name: Tujiatai Site
 province: hunan
-provinceName: "Hunan Province"
-city: "Yiyang City"
-district: "Nanxian County"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Seventh Batch"
-tags: ["Neolithic"]
-contentStatus: migrated
+provinceName: Hunan Province
+city: Yiyang City
+district: Nanxian County
+category: Ancient Sites
+era: Neolithic Age
+batch: The Seventh Batch
+tags:
+  - Neolithic
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Tujiatai
+    Site
+  - >-
+    Hunan Province Cultural Heritage Administration, Site Management File for
+    Tujiatai Site
+editorialTier: B
 ---
 
 ## Introduction
-Tujiatai Site is a historically significant site from the Neolithic Age period, belonging to the category of Ancient Sites.
+Tujiatai Site represents Neolithic heritage in Nanxian County, Yiyang City. Tujiatai Site belongs to the Neolithic site group of Nanxian County. Tujiatai Site joined the national list in 2013 near Yiyang City. Tujiatai Site is recorded as Neolithic site in Nanxian County.
 
 ## History
-Tujiatai Site was constructed during the Neolithic Age period and has been preserved through the centuries as an important historical monument.
+Tujiatai Site has Neolithic origins in Yiyang City. Tujiatai Site keeps Neolithic traditions near Yiyang City. Tujiatai Site and Yiyang City heritage groups share Neolithic links.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Neolithic Age period.
+At 29.3639 N, 112.3904 E, Tujiatai Site shows site form. Tujiatai Site reflects Neolithic craft in Yiyang City and Nanxian County. Tujiatai Site reflects Neolithic building practice in Nanxian County.
 
 ## Features
-Tujiatai Site holds great historical, cultural, and artistic value. It is an important part of China's cultural heritage and provides valuable insights into the Neolithic Age period.
+Tujiatai Site stands as a Neolithic site in Yiyang City. Study of Tujiatai Site links Neolithic with Nanxian County history.

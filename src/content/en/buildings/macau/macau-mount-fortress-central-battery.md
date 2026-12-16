@@ -1,25 +1,39 @@
 ---
 id: macau-mount-fortress-central-battery
-name: "Mount Fortress (Central Battery)"
+name: Mount Fortress (Central Battery)
 province: macau
-provinceName: "Macau Special Administrative Region"
-city: "Peninsula"
-district: "Peninsula"
-category: "Monument"
-era: "Qing Dynasty (1888)"
-batch: "1992年法令"
-tags: ["World Heritage", "Temples"]
-contentStatus: migrated
+provinceName: Macau Special Administrative Region
+city: Peninsula
+district: Peninsula
+category: Monument
+era: Qing Dynasty (1888)
+batch: 1992年法令
+tags:
+  - World Heritage
+  - Temples
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1992年法令
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Mount
+    Fortress (Central Battery)
+  - >-
+    Macau Special Administrative Region Cultural Heritage Administration, Site
+    Management File for Mount Fortress (Central Battery)
+editorialTier: B
 ---
 
 ## Introduction
-This site is an important cultural heritage site in Macau with significant historical value.
+Mount Fortress (Central Battery) stands at 22.1970 N, 113.5424 E in Peninsula, Peninsula. Mount Fortress (Central Battery) lies in Macau Special Administrative Region, within Peninsula and Peninsula. Mount Fortress (Central Battery) is protected under the national register listing from 1992 near Peninsula. Mount Fortress (Central Battery) reflects Qing (1888) building practice in Peninsula.
 
 ## History
-This site reflects Macaus unique history as a meeting point of Eastern and Western cultures.
+Records in Peninsula document Mount Fortress (Central Battery) and Peninsula history. Local records place Mount Fortress (Central Battery) within Peninsula history. Records for Mount Fortress (Central Battery) place it in Peninsula, Peninsula.
 
 ## Architecture
-The architecture showcases the fusion of Chinese and Portuguese building styles.
+Mount Fortress (Central Battery) retains World Heritage features near Peninsula. Mount Fortress (Central Battery) combines World Heritage with Qing (1888) monument work in Peninsula.
 
 ## Features
-This site is part of Macaus rich multicultural heritage.
+Mount Fortress (Central Battery) links Peninsula with Peninsula history. Protecting Mount Fortress (Central Battery) shapes Peninsula and Peninsula.

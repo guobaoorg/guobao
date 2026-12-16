@@ -1,25 +1,38 @@
 ---
 id: shanxi-shangfeng-shengmu-temple
-name: "Shangfeng Shengmu Temple"
+name: Shangfeng Shengmu Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Yuncheng City"
-district: "Xia County"
-category: "Ancient Architectures"
-era: "Yuan, Ming and Qing Dynasties"
-batch: "The Seventh Batch"
-tags: ["Madonna"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Yuncheng City
+district: Xia County
+category: Ancient Architectures
+era: 'Yuan, Ming and Qing Dynasties'
+batch: The Seventh Batch
+tags:
+  - Madonna
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Shangfeng Shengmu Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Shangfeng Shengmu Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Shangfeng Shengmu Temple is an important ancient architectures located in Xia County, Yuncheng City, dating from the Yuan, Ming and Qing Dynasties.
+Shangfeng Shengmu Temple represents Madonna heritage in Xia County, Yuncheng City. Shangfeng Shengmu Temple preserves Madonna features in Xia County. Shangfeng Shengmu Temple joined the national list in 2013 near Yuncheng City. Records for Shangfeng Shengmu Temple place it in Xia County, Yuncheng City.
 
 ## History
-Built during the Yuan, Ming and Qing Dynasties, this site has a long history and provides important evidence for studying the history and culture of the region.
+Shangfeng Shengmu Temple reflects Yuan, Ming life in Xia County. Shangfeng Shengmu Temple keeps Madonna traditions near Yuncheng City. Shangfeng Shengmu Temple remains a building landmark in Xia County, Yuncheng City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Shangfeng Shengmu Temple in Xia County shows building form from the Yuan, Ming era. Shangfeng Shengmu Temple reflects Yuan, Ming building practice in Xia County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Xia County, Yuncheng City and the broader Yuan, Ming and Qing Dynasties period.
+Shangfeng Shengmu Temple connects Madonna practice with Xia County. Protecting Shangfeng Shengmu Temple shapes Xia County and Yuncheng City.

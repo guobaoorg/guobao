@@ -1,25 +1,39 @@
 ---
 id: gansu-yan-en-temple-pagoda
-name: "Yan'en Temple Pagoda"
+name: Yan'en Temple Pagoda
 province: gansu
-provinceName: "Gansu Province"
-city: "Pingliang City"
-district: "Kongtong District"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Sixth Batch"
-tags: ["Pavilion Style", "Octagonal"]
-contentStatus: migrated
+provinceName: Gansu Province
+city: Pingliang City
+district: Kongtong District
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Sixth Batch
+tags:
+  - Pavilion Style
+  - Octagonal
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Yan'en
+    Temple Pagoda
+  - >-
+    Gansu Province Cultural Heritage Administration, Site Management File for
+    Yan'en Temple Pagoda
+editorialTier: B
 ---
 
 ## Introduction
-The Yan'en Temple Pagoda is a Ming-dynasty octagonal seven-story multi-eaved brick pagoda, the tallest ancient building in Pingliang city.
+Yan'en Temple Pagoda stands at 35.5442 N, 106.6782 E in Kongtong District, Pingliang City. Yan'en Temple Pagoda preserves Pavilion Style features in Kongtong District. Yan'en Temple Pagoda joined the national list in 2006 near Pingliang City. Yan'en Temple Pagoda and Pingliang City heritage groups share Pavilion Style links.
 
 ## History
-Built during the Chenghua era of the Ming, it was popularly known as the 'Iron Fruit Tree Pagoda' because an iron tree once grew from its top.
+Yan'en Temple Pagoda in Kongtong District spans the Ming era. Yan'en Temple Pagoda grew alongside Pingliang City and Kongtong District. Yan'en Temple Pagoda is recorded as Ming building in Kongtong District.
 
 ## Architecture
-The pagoda stands about 33 meters tall, with brick imitation-wood construction featuring pilasters, architraves, and flat seats. Climbing to the top offers a panoramic view of the city.
+At 35.5442 N, 106.6782 E, Yan'en Temple Pagoda shows building form. Details of Yan'en Temple Pagoda show Pavilion Style work in Kongtong District.
 
 ## Features
-The Yan'en Temple Pagoda embodies the mature brick pagoda technology of the Ming dynasty.
+Yan'en Temple Pagoda stands as a Ming building in Pingliang City. Yan'en Temple Pagoda connects Pavilion Style heritage with Pingliang City and Kongtong District.

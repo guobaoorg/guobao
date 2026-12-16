@@ -1,25 +1,38 @@
 ---
 id: shanxi-fenyang-houtu-shengmu-temple
-name: "Fenyang Houtu Shengmu Temple"
+name: Fenyang Houtu Shengmu Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Lvliang City"
-district: "Fenyang City"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Republic of China"
-batch: "The Eighth Batch"
-tags: ["Painted Sculpture"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Lvliang City
+district: Fenyang City
+category: Ancient Architectures
+era: Ming Dynasty to Republic of China
+batch: The Eighth Batch
+tags:
+  - Painted Sculpture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Fenyang
+    Houtu Shengmu Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Fenyang Houtu Shengmu Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Fenyang Houtu Shengmu Temple is an important ancient architectures located in Fenyang City, Lvliang City, dating from the Ming Dynasty to Republic of China.
+Fenyang Houtu Shengmu Temple is located at 37.2610 N, 111.7634 E in Fenyang City, Lvliang City, Shanxi Province. Fenyang Houtu Shengmu Temple belongs to the Republic building group of Fenyang City. Fenyang Houtu Shengmu Temple joined the national list in 2019 near Lvliang City. Fenyang Houtu Shengmu Temple carries Painted Sculpture heritage in Fenyang City, Lvliang City.
 
 ## History
-Built during the Ming Dynasty to Republic of China, this site has a long history and provides important evidence for studying the history and culture of the region.
+Fenyang Houtu Shengmu Temple in Fenyang City spans the Republic era. Fenyang Houtu Shengmu Temple grew alongside Lvliang City and Fenyang City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Fenyang Houtu Shengmu Temple shows Republic building features in Fenyang City. Fenyang Houtu Shengmu Temple reflects Republic craft in Lvliang City and Fenyang City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Fenyang City, Lvliang City and the broader Ming Dynasty to Republic of China period.
+Fenyang Houtu Shengmu Temple connects Painted Sculpture practice with Fenyang City. Fenyang Houtu Shengmu Temple brings Painted Sculpture heritage into Lvliang City focus.

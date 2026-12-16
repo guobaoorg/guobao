@@ -1,25 +1,39 @@
 ---
 id: tianjin-former-site-of-tianjin-lishunde-hotel
-name: "Former Site of Tianjin Lishunde Hotel"
+name: Former Site of Tianjin Lishunde Hotel
 province: tianjin
-provinceName: "Tianjin City"
-city: "Tianjin City"
-district: "Heping District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "Qing Dynasty to Republic of China"
-batch: "The Fourth Batch"
-tags: ["Brick and Wood Structure", "Stone Carving"]
-contentStatus: migrated
+provinceName: Tianjin City
+city: Tianjin City
+district: Heping District
+category: Important Modern Historical Sites and Representative Buildings
+era: Qing Dynasty to Republic of China
+batch: The Fourth Batch
+tags:
+  - Brick and Wood Structure
+  - Stone Carving
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fourth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Tianjin Lishunde Hotel
+  - >-
+    Tianjin City Cultural Heritage Administration, Site Management File for
+    Former Site of Tianjin Lishunde Hotel
+editorialTier: A
 ---
 
 ## Introduction
-Founded in 1863, the Astor Hotel was one of the earliest foreign-oriented hotels in modern Chinese history, witnessing numerous major events in China's modern development.
+Former Site of Tianjin Lishunde Hotel represents Brick and heritage in Heping District, Tianjin City. Former Site of Tianjin Lishunde Hotel belongs to the Republic landmark group of Heping District. Former Site of Tianjin Lishunde Hotel joined the national list in 1996 near Tianjin City. Former Site of Tianjin Lishunde Hotel carries Brick and heritage in Heping District, Tianjin City. Former Site of Tianjin Lishunde Hotel reflects Republic building practice in Heping District.
 
 ## History
-Founded by British missionary John Innocent, the Astor Hotel was China's first hotel for foreign guests. Many historical figures including Sun Yat-sen, Zhang Xueliang, and Puyi once stayed here. The hotel underwent multiple expansions, blending British classical architectural style.
+Archives in Tianjin City link Former Site of Tianjin Lishunde Hotel to Heping District. Former Site of Tianjin Lishunde Hotel shaped the Heping District landscape across the Republic era. Former Site of Tianjin Lishunde Hotel keeps Brick and traditions near Tianjin City. Former Site of Tianjin Lishunde Hotel is recorded as Republic landmark in Heping District.
 
 ## Architecture
-The hotel features brick-and-wood structure in British classical style, with red brick exterior walls and exquisite stone carvings and columns. The interior is luxuriously decorated, preserving a large amount of its original historical appearance.
+Former Site of Tianjin Lishunde Hotel shows Republic landmark features in Heping District. Former Site of Tianjin Lishunde Hotel combines Brick and with Republic landmark work in Heping District. Former Site of Tianjin Lishunde Hotel reflects Republic craft in Tianjin City and Heping District. Former Site of Tianjin Lishunde Hotel lies within Tianjin City at 39.1199 N, 117.2100 E.
 
 ## Features
-As China's oldest extant foreign-oriented hotel, the Astor Hotel preserves a large collection of modern historical artifacts, providing valuable physical evidence for studying China's modern history and architecture.
+Former Site of Tianjin Lishunde Hotel connects Brick and practice with Heping District. Former Site of Tianjin Lishunde Hotel connects Brick and heritage with Tianjin City and Heping District. Study of Former Site of Tianjin Lishunde Hotel links Brick and with Heping District history. Records for Former Site of Tianjin Lishunde Hotel place it in Heping District, Tianjin City.

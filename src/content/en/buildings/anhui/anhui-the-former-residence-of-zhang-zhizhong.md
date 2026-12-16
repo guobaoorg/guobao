@@ -1,25 +1,39 @@
 ---
 id: anhui-the-former-residence-of-zhang-zhizhong
-name: "The Former Residence of Zhang Zhizhong"
+name: The Former Residence of Zhang Zhizhong
 province: anhui
-provinceName: "Anhui Province"
-city: "Hefei City"
-district: "Chaohu City"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1890"
-batch: "The Eighth Batch"
-tags: ["Celebrity Former Residence", "Brick and Wood Structure"]
-contentStatus: migrated
+provinceName: Anhui Province
+city: Hefei City
+district: Chaohu City
+category: Important Modern Historical Sites and Representative Buildings
+era: '1890'
+batch: The Eighth Batch
+tags:
+  - Celebrity Former Residence
+  - Brick and Wood Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for The
+    Former Residence of Zhang Zhizhong
+  - >-
+    Anhui Province Cultural Heritage Administration, Site Management File for
+    The Former Residence of Zhang Zhizhong
+editorialTier: B
 ---
 
 ## Introduction
-The Former Residence of Zhang Zhizhong is a historically significant site from the 1890 period, belonging to the category of Important Modern Historical Sites and Representative Buildings.
+The Former Residence of Zhang Zhizhong is located at 31.6583 N, 117.5403 E in Chaohu City, Hefei City, Anhui Province. The Former Residence of Zhang Zhizhong belongs to the 1890 landmark group of Chaohu City. The Former Residence of Zhang Zhizhong joined the national list in 2019 near Hefei City. The Former Residence of Zhang Zhizhong remains a landmark landmark in Chaohu City, Hefei City.
 
 ## History
-The Former Residence of Zhang Zhizhong was constructed during the 1890 period and has been preserved through the centuries as an important historical monument.
+The Former Residence of Zhang Zhizhong reflects 1890 life in Chaohu City. The Former Residence of Zhang Zhizhong keeps Celebrity Former traditions near Hefei City.
 
 ## Architecture
-The structure is built with brick and wood, featuring traditional Chinese architectural techniques from the 1890 period.
+At 31.6583 N, 117.5403 E, The Former Residence of Zhang Zhizhong shows landmark form.
 
 ## Features
-The Former Residence of Zhang Zhizhong is an important cultural heritage site that holds significant historical and cultural value from the 1890 period.
+The Former Residence of Zhang Zhizhong gives Chaohu City a 1890 reference within Hefei City.

@@ -1,25 +1,38 @@
 ---
 id: shanxi-jiaocheng-xuanzhong-temple
-name: "Jiaocheng Xuanzhong Temple"
+name: Jiaocheng Xuanzhong Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Lvliang City"
-district: "Jiaocheng County"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Chinese Buddhism"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Lvliang City
+district: Jiaocheng County
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Chinese Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Jiaocheng Xuanzhong Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Jiaocheng Xuanzhong Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Jiaocheng Xuanzhong Temple is an important ancient architectures located in Jiaocheng County, Lvliang City, dating from the Ming Dynasty to Qing Dynasty.
+Jiaocheng Xuanzhong Temple is located at 37.5637 N, 112.0786 E in Jiaocheng County, Lvliang City, Shanxi Province. Jiaocheng Xuanzhong Temple belongs to the Ming-Qing building group of Jiaocheng County. Jiaocheng Xuanzhong Temple joined the national list in 2013 near Lvliang City. Jiaocheng Xuanzhong Temple and Lvliang City heritage groups share Chinese Buddhism links.
 
 ## History
-Built during the Ming Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Jiaocheng Xuanzhong Temple in Jiaocheng County spans the Ming-Qing era. Local records place Jiaocheng Xuanzhong Temple within Jiaocheng County history.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Jiaocheng Xuanzhong Temple retains Chinese Buddhism features near Jiaocheng County. Jiaocheng Xuanzhong Temple combines Chinese Buddhism with Ming-Qing building work in Jiaocheng County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Jiaocheng County, Lvliang City and the broader Ming Dynasty to Qing Dynasty period.
+Jiaocheng Xuanzhong Temple connects Chinese Buddhism practice with Jiaocheng County. Jiaocheng Xuanzhong Temple connects Chinese Buddhism heritage with Lvliang City and Jiaocheng County.

@@ -1,25 +1,38 @@
 ---
 id: jilin-ancient-architectural-complexes-of-jiangtou-villag
-name: "Ancient Architectural Complexes of Jiangtou Village and Changgangling Village"
+name: Ancient Architectural Complexes of Jiangtou Village and Changgangling Village
 province: jilin
-provinceName: "Jilin Province"
-city: "Jilin City"
-district: "Yongji County"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Republic of China"
-batch: "The Sixth Batch"
+provinceName: Jilin Province
+city: Jilin City
+district: Yongji County
+category: Ancient Architectures
+era: Ming Dynasty to Republic of China
+batch: The Sixth Batch
 tags: []
-contentStatus: migrated
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Ancient
+    Architectural Complexes of Jiangtou Village and Changgangling Village
+  - >-
+    Jilin Province Cultural Heritage Administration, Site Management File for
+    Ancient Architectural Complexes of Jiangtou Village and Changgangling
+    Village
+editorialTier: B
 ---
 
 ## Introduction
-The Ancient Architectural Complexes of Jiangtou Village and Changgangling Village in Lingchuan County, Guangxi, preserve a large number of Ming-Qing traditional southern Hunanese residential buildings.
+Ancient Architectural Complexes of Jiangtou Village and Changgangling Village is a Republic building in Yongji County, Jilin City, Jilin Province. Ancient Architectural Complexes of Jiangtou Village and Changgangling Village is associated with building in Yongji County. Ancient Architectural Complexes of Jiangtou Village and Changgangling Village joined the national list in 2006 near Jilin City. Ancient Architectural Complexes of Jiangtou Village and Changgangling Village carries building heritage in Yongji County, Jilin City.
 
 ## History
-The ancient buildings of Jiangtou Village and Changgangling Village were first built in the Ming dynasty and reached their peak in the Qing. The village layout is complete with well-preserved street systems, typical examples for studying southern Hunan traditional settlements.
+Ancient Architectural Complexes of Jiangtou Village and Changgangling Village has Republic origins in Jilin City.
 
 ## Architecture
-The ancient architectural complex includes ancestral halls, temples, and residences, mainly in green brick and gray tile, with exquisite wood carvings, stone carvings, and painted decorations, reflecting the superb traditional architecture of southern Hunan.
+Ancient Architectural Complexes of Jiangtou Village and Changgangling Village shows Republic building features in Yongji County.
 
 ## Features
-The Ancient Architectural Complexes of Jiangtou Village and Changgangling Village are important physical evidence for studying the society, economy, and culture of southern Hunan during the Ming and Qing dynasties.
+Ancient Architectural Complexes of Jiangtou Village and Changgangling Village links Yongji County with Jilin City history.

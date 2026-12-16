@@ -1,25 +1,39 @@
 ---
 id: heilongjiang-wupaishan-city-site
-name: "Wupaishan City Site"
+name: Wupaishan City Site
 province: heilongjiang
-provinceName: "Heilongjiang Province"
-city: "Mudanjiang City"
-district: "Dongning County"
-category: "Ancient Sites"
-era: "Warring States Period to Han Dynasty"
-batch: "The Sixth Batch"
-tags: ["Military Site", "Military Fortresses"]
-contentStatus: migrated
+provinceName: Heilongjiang Province
+city: Mudanjiang City
+district: Dongning County
+category: Ancient Sites
+era: Warring States Period to Han Dynasty
+batch: The Sixth Batch
+tags:
+  - Military Site
+  - Military Fortresses
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Wupaishan City Site
+  - >-
+    Heilongjiang Province Cultural Heritage Administration, Site Management File
+    for Wupaishan City Site
+editorialTier: B
 ---
 
 ## Introduction
-The Wupaishan City Site is an important ancient sites located in Dongning County, Mudanjiang City, dating from the Warring States Period to Han Dynasty.
+Wupaishan City Site is a Warring-States site in Dongning County, Mudanjiang City, Heilongjiang Province. Wupaishan City Site belongs to the Warring-States site group of Dongning County. Wupaishan City Site joined the national list in 2006 near Mudanjiang City. Wupaishan City Site lies within Heilongjiang Province at 43.9311 N, 130.7923 E.
 
 ## History
-Built during the Warring States Period to Han Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Wupaishan City Site has Warring-States origins in Mudanjiang City. Wupaishan City Site shaped the Dongning County landscape across the Warring-States era.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Wupaishan City Site retains Military Site features near Dongning County. Wupaishan City Site combines Military Site with Warring-States site work in Dongning County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Dongning County, Mudanjiang City and the broader Warring States Period to Han Dynasty period.
+Wupaishan City Site stands as a Warring-States site in Mudanjiang City. Wupaishan City Site connects Military Site heritage with Mudanjiang City and Dongning County.

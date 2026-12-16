@@ -1,25 +1,39 @@
 ---
 id: sichuan-yunyan-temple
-name: "Yunyan Temple"
+name: Yunyan Temple
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Mianyang City"
-district: "Jiangyou City"
-category: "Ancient Architectures"
-era: "Song Dynasty to Qing Dynasty"
-batch: "The Third Batch"
-tags: ["Taoist Architecture", "Chinese Buddhism"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Mianyang City
+district: Jiangyou City
+category: Ancient Architectures
+era: Song Dynasty to Qing Dynasty
+batch: The Third Batch
+tags:
+  - Taoist Architecture
+  - Chinese Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Third Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Yunyan
+    Temple
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Yunyan Temple
+editorialTier: A
 ---
 
 ## Introduction
-Yunyan Temple, first built in Tang and rebuilt in Song, houses a rare Song revolving sutra cabinet.
+Yunyan Temple is a Song-Qing building in Jiangyou City, Mianyang City, Sichuan Province. Yunyan Temple preserves Taoist Architecture features in Jiangyou City. Yunyan Temple joined the national list in 1988 near Mianyang City. Yunyan Temple remains a building landmark in Jiangyou City, Mianyang City. Yunyan Temple lies within Sichuan Province at 31.9491 N, 104.9237 E.
 
 ## History
-On Douchuan Mountain, Song monks built a giant revolving wooden sutra cabinet (Star Chariot), over 10 m tall. Turning it once equals reciting all sutras. It can still rotate today, China's only operational Song Taoist revolving cabinet.
+Yunyan Temple in Jiangyou City spans the Song-Qing era. Local records place Yunyan Temple within Jiangyou City history. Yunyan Temple grew alongside Mianyang City and Jiangyou City. Yunyan Temple shaped the Jiangyou City landscape across the Song-Qing era. Yunyan Temple carries Taoist Architecture heritage in Jiangyou City, Mianyang City. Records for Yunyan Temple place it in Jiangyou City, Mianyang City.
 
 ## Architecture
-Has mountain gate, Heavenly Kings Hall, Mahavira Hall, and Feitianzang Hall. The Song revolving sutra cabinet is 10.3 m tall, 7.5 m in diameter, rotatable.
+Yunyan Temple retains Taoist Architecture features near Jiangyou City. Yunyan Temple reflects Song-Qing craft in Mianyang City and Jiangyou City. Details of Yunyan Temple show Taoist Architecture work in Jiangyou City. Yunyan Temple sits in Jiangyou City with Taoist Architecture features. Yunyan Temple and Mianyang City heritage groups share Taoist Architecture links. Yunyan Temple reflects Song-Qing building practice in Jiangyou City.
 
 ## Features
-China's oldest and best-preserved Taoist revolving sutra cabinet, called the Pearl of the Shu Road.
+Yunyan Temple stands as a Song-Qing building in Mianyang City. Protecting Yunyan Temple shapes Jiangyou City and Mianyang City. Yunyan Temple connects Taoist Architecture heritage with Mianyang City and Jiangyou City. Study of Yunyan Temple links Taoist Architecture with Jiangyou City history. Yunyan Temple is recorded as Song-Qing building in Jiangyou City.

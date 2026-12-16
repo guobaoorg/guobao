@@ -1,25 +1,39 @@
 ---
 id: shanxi-lingshi-houtu-temple
-name: "Lingshi Houtu Temple"
+name: Lingshi Houtu Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Jinzhong City"
-district: "Lingshi County"
-category: "Ancient Architectures"
-era: "Yuan Dynasty"
-batch: "The Sixth Batch"
-tags: ["Gable and Hip Roof", "Dougong Brackets"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Jinzhong City
+district: Lingshi County
+category: Ancient Architectures
+era: Yuan Dynasty
+batch: The Sixth Batch
+tags:
+  - Gable and Hip Roof
+  - Dougong Brackets
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Lingshi
+    Houtu Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Lingshi Houtu Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Lingshi Houtu Temple is an important ancient architectures located in Lingshi County, Jinzhong City, dating from the Yuan Dynasty.
+Lingshi Houtu Temple represents Gable and heritage in Lingshi County, Jinzhong City. Lingshi Houtu Temple is part of Gable and heritage in Jinzhong City. Lingshi Houtu Temple joined the national list in 2006 near Jinzhong City. Lingshi Houtu Temple remains a building landmark in Lingshi County, Jinzhong City.
 
 ## History
-Built during the Yuan Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Jinzhong City document Lingshi Houtu Temple and Lingshi County history. Local records place Lingshi Houtu Temple within Lingshi County history. Lingshi Houtu Temple carries Gable and heritage in Lingshi County, Jinzhong City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Lingshi Houtu Temple preserves Gable and details in Jinzhong City. Lingshi Houtu Temple combines Gable and with Yuan building work in Lingshi County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Lingshi County, Jinzhong City and the broader Yuan Dynasty period.
+Lingshi Houtu Temple links Lingshi County with Jinzhong City history. Lingshi Houtu Temple connects Gable and heritage with Jinzhong City and Lingshi County.

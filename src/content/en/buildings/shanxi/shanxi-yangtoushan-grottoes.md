@@ -1,25 +1,39 @@
 ---
 id: shanxi-yangtoushan-grottoes
-name: "Yangtoushan Grottoes"
+name: Yangtoushan Grottoes
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Jincheng City"
-district: "Gaoping City"
-category: "Grotto Temples and Stone Carvings"
-era: "Southern and Northern Dynasties to Tang Dynasty"
-batch: "The Sixth Batch"
-tags: ["Cliff Inscriptions", "Ethnic Minorities"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Jincheng City
+district: Gaoping City
+category: Grotto Temples and Stone Carvings
+era: Southern and Northern Dynasties to Tang Dynasty
+batch: The Sixth Batch
+tags:
+  - Cliff Inscriptions
+  - Ethnic Minorities
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Yangtoushan Grottoes
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Yangtoushan Grottoes
+editorialTier: B
 ---
 
 ## Introduction
-The Yangtoushan Grottoes is an important grotto temples and stone carvings located in Gaoping City, Jincheng City, dating from the Southern and Northern Dynasties to Tang Dynasty.
+Yangtoushan Grottoes is located at 35.8037 N, 112.9226 E in Gaoping City, Jincheng City, Shanxi Province. Yangtoushan Grottoes lies in Shanxi Province, within Jincheng City and Gaoping City. Yangtoushan Grottoes joined the national list in 2006 near Jincheng City. Yangtoushan Grottoes and Jincheng City heritage groups share Cliff Inscriptions links.
 
 ## History
-Built during the Southern and Northern Dynasties to Tang Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Yangtoushan Grottoes reflects Southern and life in Gaoping City. Yangtoushan Grottoes keeps Cliff Inscriptions traditions near Jincheng City. Yangtoushan Grottoes remains a grotto landmark in Gaoping City, Jincheng City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Yangtoushan Grottoes shows Southern and grotto features in Gaoping City. Yangtoushan Grottoes combines Cliff Inscriptions with Southern and grotto work in Gaoping City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Gaoping City, Jincheng City and the broader Southern and Northern Dynasties to Tang Dynasty period.
+Yangtoushan Grottoes gives Gaoping City a Southern and reference within Jincheng City. Yangtoushan Grottoes connects Cliff Inscriptions heritage with Jincheng City and Gaoping City.

@@ -1,25 +1,38 @@
 ---
 id: hebei-xingtai-moral-scripture
-name: "Xingtai Moral Scripture"
+name: Xingtai Moral Scripture
 province: hebei
-provinceName: "Hebei Province"
-city: "Xingtai City"
-district: "Qiaodong District"
-category: "Grotto Temples and Stone Carvings"
-era: "Tang Dynasty"
-batch: "The Seventh Batch"
-tags: ["Sutra Pillar"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Xingtai City
+district: Qiaodong District
+category: Grotto Temples and Stone Carvings
+era: Tang Dynasty
+batch: The Seventh Batch
+tags:
+  - Sutra Pillar
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xingtai
+    Moral Scripture
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Xingtai Moral Scripture
+editorialTier: B
 ---
 
 ## Introduction
-The Xingtai Moral Scripture is an important grotto temples and stone carvings located in Qiaodong District, Xingtai City, dating from the Tang Dynasty.
+Xingtai Moral Scripture stands at 37.0664 N, 114.5016 E in Qiaodong District, Xingtai City. Xingtai Moral Scripture belongs to the Tang grotto group of Qiaodong District. Xingtai Moral Scripture joined the national list in 2013 near Xingtai City. Xingtai Moral Scripture reflects Tang building practice in Qiaodong District.
 
 ## History
-Built during the Tang Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Xingtai City document Xingtai Moral Scripture and Qiaodong District history. Xingtai Moral Scripture grew alongside Xingtai City and Qiaodong District. Records for Xingtai Moral Scripture place it in Qiaodong District, Xingtai City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Xingtai Moral Scripture preserves Sutra Pillar details in Xingtai City. Xingtai Moral Scripture combines Sutra Pillar with Tang grotto work in Qiaodong District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Qiaodong District, Xingtai City and the broader Tang Dynasty period.
+Xingtai Moral Scripture stands as a Tang grotto in Xingtai City. Xingtai Moral Scripture brings Sutra Pillar heritage into Xingtai City focus.

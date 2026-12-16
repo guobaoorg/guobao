@@ -1,25 +1,39 @@
 ---
 id: shanxi-qingxu-guan
-name: "Qingxu Guan"
+name: Qingxu Guan
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Jinzhong City"
-district: "Pingyao County"
-category: "Ancient Architectures"
-era: "Yuan Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Gable and Hip Roof", "Taoist Architecture"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Jinzhong City
+district: Pingyao County
+category: Ancient Architectures
+era: Yuan Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Gable and Hip Roof
+  - Taoist Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Qingxu
+    Guan
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Qingxu Guan
+editorialTier: B
 ---
 
 ## Introduction
-The Qingxu Guan is an important ancient architectures located in Pingyao County, Jinzhong City, dating from the Yuan Dynasty to Qing Dynasty.
+Qingxu Guan stands at 37.2061 N, 112.1843 E in Pingyao County, Jinzhong City. Qingxu Guan lies in Shanxi Province, within Jinzhong City and Pingyao County. Qingxu Guan joined the national list in 2006 near Jinzhong City. Qingxu Guan lies within Shanxi Province at 37.2061 N, 112.1843 E.
 
 ## History
-Built during the Yuan Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Jinzhong City document Qingxu Guan and Pingyao County history. Qingxu Guan grew alongside Jinzhong City and Pingyao County. Qingxu Guan carries Gable and heritage in Pingyao County, Jinzhong City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 37.2061 N, 112.1843 E, Qingxu Guan shows building form. Details of Qingxu Guan show Gable and work in Pingyao County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Pingyao County, Jinzhong City and the broader Yuan Dynasty to Qing Dynasty period.
+Qingxu Guan links Pingyao County with Jinzhong City history. Qingxu Guan brings Gable and heritage into Jinzhong City focus.

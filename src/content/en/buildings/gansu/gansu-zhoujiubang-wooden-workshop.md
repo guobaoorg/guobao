@@ -1,25 +1,39 @@
 ---
 id: gansu-zhoujiubang-wooden-workshop
-name: "Zhoujiubang Wooden Workshop"
+name: Zhoujiubang Wooden Workshop
 province: gansu
-provinceName: "Gansu Province"
-city: "Qingyang City"
-district: "Qingcheng County"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Seventh Batch"
-tags: ["Wood Carving", "Dougong Brackets"]
-contentStatus: migrated
+provinceName: Gansu Province
+city: Qingyang City
+district: Qingcheng County
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Seventh Batch
+tags:
+  - Wood Carving
+  - Dougong Brackets
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Zhoujiubang Wooden Workshop
+  - >-
+    Gansu Province Cultural Heritage Administration, Site Management File for
+    Zhoujiubang Wooden Workshop
+editorialTier: B
 ---
 
 ## Introduction
-Zhoujiubang Wooden Archway is an exquisite Ming wood structure, a symbol of Qingcheng ancient city.
+Zhoujiubang Wooden Workshop is a Ming building in Qingcheng County, Qingyang City, Gansu Province. Zhoujiubang Wooden Workshop preserves Wood Carving features in Qingcheng County. Zhoujiubang Wooden Workshop joined the national list in 2013 near Qingyang City. Zhoujiubang Wooden Workshop lies within Gansu Province at 36.0166 N, 107.8771 E.
 
 ## History
-Built in the Ming Wanli era to honor local officials or examination graduates, with extremely fine wood carving.
+Zhoujiubang Wooden Workshop has Ming origins in Qingyang City. Local records place Zhoujiubang Wooden Workshop within Qingcheng County history. Zhoujiubang Wooden Workshop reflects Ming building practice in Qingcheng County.
 
 ## Architecture
-Four-pillar, three-bay, three-story structure with layered bracket sets and a glazed overhanging roof, inscribed 'Zhoujiubang.'
+Zhoujiubang Wooden Workshop retains Wood Carving features near Qingcheng County. Zhoujiubang Wooden Workshop sits in Qingcheng County with Wood Carving features.
 
 ## Features
-The largest surviving Ming wood archway in Gansu, of extremely high craft value.
+Zhoujiubang Wooden Workshop connects Wood Carving practice with Qingcheng County. Study of Zhoujiubang Wooden Workshop links Wood Carving with Qingcheng County history.

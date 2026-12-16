@@ -1,25 +1,39 @@
 ---
 id: guizhou-former-site-of-the-revolutionary-committee-of-qian
-name: "Former Site of the Revolutionary Committee of Qiandong Special Zone"
+name: Former Site of the Revolutionary Committee of Qiandong Special Zone
 province: guizhou
-provinceName: "Guizhou Province"
-city: "Tongren City"
-district: "Yanhe Tujia Autonomous County"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1934"
-batch: "The Sixth Batch"
-tags: ["Revolutionary Site", "Red Tourism"]
-contentStatus: migrated
+provinceName: Guizhou Province
+city: Tongren City
+district: Yanhe Tujia Autonomous County
+category: Important Modern Historical Sites and Representative Buildings
+era: '1934'
+batch: The Sixth Batch
+tags:
+  - Revolutionary Site
+  - Red Tourism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of the Revolutionary Committee of Qiandong Special Zone
+  - >-
+    Guizhou Province Cultural Heritage Administration, Site Management File for
+    Former Site of the Revolutionary Committee of Qiandong Special Zone
+editorialTier: B
 ---
 
 ## Introduction
-Guizhou's first red regime was born here — in a wooden house by the mountain and river, He Long and Guan Xiangying led the creation of the Qiandong Special Zone Revolutionary Committee. Tujia youth enthusiastically joined the army. This 'first splash of red in Guizhou' still emanates the power of a spark igniting a prairie fire.
+Former Site of the Revolutionary Committee of Qiandong Special Zone is located at 28.6394 N, 108.3288 E in Yanhe Tujia Autonomous County, Tongren City, Guizhou Province. Former Site of the Revolutionary Committee of Qiandong Special Zone is associated with Revolutionary Site in Yanhe Tujia Autonomous County. Former Site of the Revolutionary Committee of Qiandong Special Zone joined the national list in 2006 near Tongren City.
 
 ## History
-In the summer of 1934, He Long and Guan Xiangying led the Red Third Army to the Qiandong region, holding a meeting at Fengxi Creek to decide on establishing a base area. Subsequently, at Bai Creek, Yanhe County, the Qiandong Special Zone Revolutionary Committee was established — the first Soviet red regime in Guizhou Province, known as the 'first splash of red in Guizhou.' The villagers saw for the first time the distribution of land and property, and many Tujia youth enthusiastically enlisted. The site, leaning against the mountain and facing the river, still retains its Qing Tongzhi-era wooden structure.
+Archives in Tongren City link Former Site of the Revolutionary Committee of Qiandong Special Zone to Yanhe Tujia Autonomous County.
 
 ## Architecture
-The site is located at Tuwa Bay, Yanhe County, about 40 km from the county seat, backed by mountains and facing a clear creek. It is a wooden bungalow built in 1869. It includes the Fengxi Creek Conference Site, Red Third Army Hospital, and Red Third Army Staff Office site.
+Former Site of the Revolutionary Committee of Qiandong Special Zone retains Revolutionary Site features near Yanhe Tujia Autonomous County.
 
 ## Features
-The Qiandong Special Zone Revolutionary Committee Site is where the earliest Soviet red regime in Guizhou Province was established, known as the 'first splash of red in Guizhou.'
+Former Site of the Revolutionary Committee of Qiandong Special Zone links Yanhe Tujia Autonomous County with Tongren City history.

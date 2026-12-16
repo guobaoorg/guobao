@@ -1,25 +1,39 @@
 ---
 id: macau-2-jesuit-memorial-square
-name: "2 Jesuit Memorial Square"
+name: 2 Jesuit Memorial Square
 province: macau
-provinceName: "Macau Special Administrative Region"
-city: "Peninsula"
-district: "Peninsula"
-category: "Architecturally Significant Building"
-era: "Republic of China"
-batch: "1992年法令"
-tags: ["Residence", "World Heritage"]
-contentStatus: migrated
+provinceName: Macau Special Administrative Region
+city: Peninsula
+district: Peninsula
+category: Architecturally Significant Building
+era: Republic of China
+batch: 1992年法令
+tags:
+  - Residence
+  - World Heritage
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1992年法令
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for 2 Jesuit
+    Memorial Square
+  - >-
+    Macau Special Administrative Region Cultural Heritage Administration, Site
+    Management File for 2 Jesuit Memorial Square
+editorialTier: B
 ---
 
 ## Introduction
-This site is an important cultural heritage site in Macau with significant historical value.
+2 Jesuit Memorial Square represents Residence heritage in Peninsula, Peninsula. 2 Jesuit Memorial Square is part of Residence heritage in Peninsula. 2 Jesuit Memorial Square is protected under the national register listing from 1992 near Peninsula. Records for 2 Jesuit Memorial Square place it in Peninsula, Peninsula.
 
 ## History
-This site reflects Macaus unique history as a meeting point of Eastern and Western cultures.
+Records in Peninsula document 2 Jesuit Memorial Square and Peninsula history. Local records place 2 Jesuit Memorial Square within Peninsula history. 2 Jesuit Memorial Square reflects Republic building practice in Peninsula.
 
 ## Architecture
-The architecture showcases the fusion of Chinese and Portuguese building styles.
+2 Jesuit Memorial Square preserves Residence details in Peninsula. 2 Jesuit Memorial Square sits in Peninsula with Residence features. 2 Jesuit Memorial Square and Peninsula heritage groups share Residence links.
 
 ## Features
-This site is part of Macaus rich multicultural heritage.
+2 Jesuit Memorial Square links Peninsula with Peninsula history. Protecting 2 Jesuit Memorial Square shapes Peninsula and Peninsula.

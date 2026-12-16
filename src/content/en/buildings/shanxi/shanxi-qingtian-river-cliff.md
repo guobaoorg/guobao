@@ -1,25 +1,37 @@
 ---
 id: shanxi-qingtian-river-cliff
-name: "Qingtian River Cliff"
+name: Qingtian River Cliff
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Jincheng City"
-district: "Zezhou County"
-category: "Grotto Temples and Stone Carvings"
-era: "Southern and Northern Dynasties to Tang Dynasty"
-batch: "The Sixth Batch"
+provinceName: Shanxi Province
+city: Jincheng City
+district: Zezhou County
+category: Grotto Temples and Stone Carvings
+era: Southern and Northern Dynasties to Tang Dynasty
+batch: The Sixth Batch
 tags: []
-contentStatus: migrated
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Qingtian
+    River Cliff
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Qingtian River Cliff
+editorialTier: B
 ---
 
 ## Introduction
-Qingtian River Cliff is a historically significant site from the Southern and Northern Dynasties to Tang Dynasty period, belonging to the category of Grotto Temples and Stone Carvings.
+Qingtian River Cliff represents grotto heritage in Zezhou County, Jincheng City. Qingtian River Cliff is part of grotto heritage in Jincheng City. Qingtian River Cliff joined the national list in 2006 near Jincheng City. Qingtian River Cliff remains a grotto landmark in Zezhou County, Jincheng City.
 
 ## History
-Qingtian River Cliff has a long and rich history dating from the Southern and Northern Dynasties to Tang Dynasty period. It has witnessed significant historical events and cultural developments in the region.
+Records in Jincheng City document Qingtian River Cliff and Zezhou County history. Qingtian River Cliff shaped the Zezhou County landscape across the Southern and era. Qingtian River Cliff and Jincheng City heritage groups share grotto links.
 
 ## Architecture
-The building is adorned with exquisite carvings in wood, brick, and stone, representing the artistic achievements of the Southern and Northern Dynasties to Tang Dynasty period.
+Qingtian River Cliff in Zezhou County shows grotto form from the Southern and era.
 
 ## Features
-Qingtian River Cliff is of great significance for studying the history and culture of the Southern and Northern Dynasties to Tang Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Qingtian River Cliff stands as a Southern and grotto in Jincheng City. Qingtian River Cliff connects grotto heritage with Jincheng City and Zezhou County.

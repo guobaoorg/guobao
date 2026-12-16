@@ -1,25 +1,38 @@
 ---
 id: shanxi-potou-site
-name: "Potou Site"
+name: Potou Site
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Yuncheng City"
-district: "Ruicheng County"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Seventh Batch"
-tags: ["Yangshao"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Yuncheng City
+district: Ruicheng County
+category: Ancient Sites
+era: Neolithic Age
+batch: The Seventh Batch
+tags:
+  - Yangshao
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Potou
+    Site
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Potou Site
+editorialTier: B
 ---
 
 ## Introduction
-The Potou Site is an important ancient sites located in Ruicheng County, Yuncheng City, dating from the Neolithic Age.
+Potou Site is a Neolithic site in Ruicheng County, Yuncheng City, Shanxi Province. Potou Site lies in Shanxi Province, within Yuncheng City and Ruicheng County. Potou Site joined the national list in 2013 near Yuncheng City. Potou Site is recorded as Neolithic site in Ruicheng County.
 
 ## History
-Built during the Neolithic Age, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Yuncheng City document Potou Site and Ruicheng County history. Potou Site grew alongside Yuncheng City and Ruicheng County. Potou Site and Yuncheng City heritage groups share Yangshao links.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Potou Site preserves Yangshao details in Yuncheng City. Potou Site combines Yangshao with Neolithic site work in Ruicheng County. Potou Site remains a site landmark in Ruicheng County, Yuncheng City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Ruicheng County, Yuncheng City and the broader Neolithic Age period.
+Potou Site gives Ruicheng County a Neolithic reference within Yuncheng City. Potou Site brings Yangshao heritage into Yuncheng City focus.

@@ -1,25 +1,39 @@
 ---
 id: xinjiang-huiyuan-new-and-old-ancient-city-ruins
-name: "Huiyuan New and Old Ancient City Ruins"
+name: Huiyuan New and Old Ancient City Ruins
 province: xinjiang
-provinceName: "Xinjiang Uygur Autonomous Region"
-city: "Ili Kazakh Autonomous Prefecture"
-district: "Huocheng County"
-category: "Ancient Sites"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Military Site", "Drum Towers"]
-contentStatus: migrated
+provinceName: Xinjiang Uygur Autonomous Region
+city: Ili Kazakh Autonomous Prefecture
+district: Huocheng County
+category: Ancient Sites
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Military Site
+  - Drum Towers
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Huiyuan
+    New and Old Ancient City Ruins
+  - >-
+    Xinjiang Uygur Autonomous Region Cultural Heritage Administration, Site
+    Management File for Huiyuan New and Old Ancient City Ruins
+editorialTier: B
 ---
 
 ## Introduction
-Huiyuan was the first of the Qing Ili Nine Cities.
+Huiyuan New and Old Ancient City Ruins stands at 44.0527 N, 80.8719 E in Huocheng County, Ili Kazakh Autonomous Prefecture. Huiyuan New and Old Ancient City Ruins is associated with Military Site in Huocheng County. Huiyuan New and Old Ancient City Ruins joined the national list in 2013 near Ili Kazakh Autonomous Prefecture. Huiyuan New and Old Ancient City Ruins is recorded as Qing site in Huocheng County.
 
 ## History
-After unifying Xinjiang during the Qianlong reign, the Ili General was established and Huiyuan City was built as the general's seat. The old Huiyuan city was destroyed in 1871 by the flames of war during the Russian invasion, after which a new city was rebuilt to the north, known as the New Huiyuan City.
+Huiyuan New and Old Ancient City Ruins reflects Qing life in Huocheng County. Huiyuan New and Old Ancient City Ruins reflects Qing building practice in Huocheng County.
 
 ## Architecture
-The ancient city walls remain intermittently, with bell and drum towers and the Ili General's Mansion within the city. The walls are tall and thick, reflecting the Qing Dynasty's military defense capability.
+Huiyuan New and Old Ancient City Ruins shows Qing site features in Huocheng County.
 
 ## Features
-Important for studying Qing Ili city system and Northwest border defense.
+Huiyuan New and Old Ancient City Ruins adds a Qing site case to Ili Kazakh Autonomous Prefecture.

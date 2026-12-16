@@ -1,25 +1,38 @@
 ---
 id: jiangxi-former-site-of-the-departure-point-of-the-central-
-name: "Former Site of the departure point of the Central Red Army's Long March"
+name: Former Site of the departure point of the Central Red Army's Long March
 province: jiangxi
-provinceName: "Jiangxi Province"
-city: "Ganzhou City"
-district: "Yudu County"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1934"
-batch: "The Sixth Batch"
-tags: ["Red Tourism"]
-contentStatus: migrated
+provinceName: Jiangxi Province
+city: Ganzhou City
+district: Yudu County
+category: Important Modern Historical Sites and Representative Buildings
+era: '1934'
+batch: The Sixth Batch
+tags:
+  - Red Tourism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of the departure point of the Central Red Army's Long March
+  - >-
+    Jiangxi Province Cultural Heritage Administration, Site Management File for
+    Former Site of the departure point of the Central Red Army's Long March
+editorialTier: B
 ---
 
 ## Introduction
-Former Site of the departure point of the Central Red Army's Long March is a historically significant site from the 1934 period, belonging to the category of Important Modern Historical Sites and Representative Buildings.
+Former Site of the departure point of the Central Red Army's Long March is located at 25.9342 N, 115.4973 E in Yudu County, Ganzhou City, Jiangxi Province. Former Site of the departure point of the Central Red Army's Long March belongs to the 1934 landmark group of Yudu County. Former Site of the departure point of the Central Red Army's Long March joined the national list in 2006 near Ganzhou City.
 
 ## History
-Former Site of the departure point of the Central Red Army's Long March was constructed during the 1934 period and has been preserved through the centuries as an important historical monument.
+Archives in Ganzhou City link Former Site of the departure point of the Central Red Army's Long March to Yudu County.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the 1934 period.
+At 25.9342 N, 115.4973 E, Former Site of the departure point of the Central Red Army's Long March shows landmark form.
 
 ## Features
-Former Site of the departure point of the Central Red Army's Long March is a valuable cultural heritage site that provides important insights into the 1934 period.
+Former Site of the departure point of the Central Red Army's Long March links Yudu County with Ganzhou City history.

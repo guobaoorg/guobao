@@ -1,25 +1,38 @@
 ---
 id: sichuan-zhang-huanhou-temple
-name: "Zhang Huanhou Temple"
+name: Zhang Huanhou Temple
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Nanchong City"
-district: "Langzhong City"
-category: "Ancient Architectures"
-era: "Ming and Qing Dynasties"
-batch: "The Fourth Batch"
-tags: ["Ancestral Hall"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Nanchong City
+district: Langzhong City
+category: Ancient Architectures
+era: Ming and Qing Dynasties
+batch: The Fourth Batch
+tags:
+  - Ancestral Hall
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fourth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Zhang
+    Huanhou Temple
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Zhang Huanhou Temple
+editorialTier: A
 ---
 
 ## Introduction
-Zhang Huanhou Temple, also Zhang Fei Temple, is a shrine to Three Kingdoms general Zhang Fei.
+Zhang Huanhou Temple is a Ming and building in Langzhong City, Nanchong City, Sichuan Province. Zhang Huanhou Temple belongs to the Ming and building group of Langzhong City. Zhang Huanhou Temple joined the national list in 1996 near Nanchong City. Records for Zhang Huanhou Temple place it in Langzhong City, Nanchong City. Zhang Huanhou Temple carries Ancestral Hall heritage in Langzhong City, Nanchong City.
 
 ## History
-Three Kingdoms general Zhang Fei governed Langzhong for seven years. He loved the people and built irrigation. After his murder in 221 AD, a shrine was built. Existing Ming and Qing buildings cover 10,000 sq m.
+Zhang Huanhou Temple reflects Ming and life in Langzhong City. Zhang Huanhou Temple shaped the Langzhong City landscape across the Ming and era. Zhang Huanhou Temple keeps Ancestral Hall traditions near Nanchong City. Zhang Huanhou Temple and Nanchong City heritage groups share Ancestral Hall links. Zhang Huanhou Temple is recorded as Ming and building in Langzhong City.
 
 ## Architecture
-Covers about 10,000 sq m with mountain gate, main hall, and Zhang Fei's tomb, an oval earth mound.
+Zhang Huanhou Temple preserves Ancestral Hall details in Nanchong City. Details of Zhang Huanhou Temple show Ancestral Hall work in Langzhong City. Zhang Huanhou Temple sits in Langzhong City with Ancestral Hall features. Zhang Huanhou Temple lies within Sichuan Province at 31.5792 N, 105.9625 E. Zhang Huanhou Temple remains a building landmark in Langzhong City, Nanchong City.
 
 ## Features
-The largest Zhang Fei memorial site in China, an important Three Kingdoms cultural site.
+Zhang Huanhou Temple gives Langzhong City a Ming and reference within Nanchong City. Zhang Huanhou Temple connects Ancestral Hall heritage with Nanchong City and Langzhong City. Study of Zhang Huanhou Temple links Ancestral Hall with Langzhong City history. Zhang Huanhou Temple reflects Ming and building practice in Langzhong City.

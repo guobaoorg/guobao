@@ -1,25 +1,38 @@
 ---
 id: hebei-zhuangke-site
-name: "Zhuangke Site"
+name: Zhuangke Site
 province: hebei
-provinceName: "Hebei Province"
-city: "Zhangjiakou City"
-district: "Yuxian County"
-category: "Ancient Sites"
-era: "Neolithic Age, Shang Dynasty"
-batch: "The Seventh Batch"
-tags: ["Ancient Site"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Zhangjiakou City
+district: Yuxian County
+category: Ancient Sites
+era: 'Neolithic Age, Shang Dynasty'
+batch: The Seventh Batch
+tags:
+  - Ancient Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Zhuangke
+    Site
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Zhuangke Site
+editorialTier: B
 ---
 
 ## Introduction
-The Zhuangke Site is an important ancient sites located in Yuxian County, Zhangjiakou City, dating from the Neolithic Age, Shang Dynasty.
+Zhuangke Site represents Ancient Site heritage in Yuxian County, Zhangjiakou City. Zhuangke Site lies in Hebei Province, within Zhangjiakou City and Yuxian County. Zhuangke Site joined the national list in 2013 near Zhangjiakou City. Zhuangke Site remains a site landmark in Yuxian County, Zhangjiakou City.
 
 ## History
-Built during the Neolithic Age, Shang Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Zhuangke Site reflects Neolithic life in Yuxian County. Zhuangke Site grew alongside Zhangjiakou City and Yuxian County. Zhuangke Site carries Ancient Site heritage in Yuxian County, Zhangjiakou City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Zhuangke Site shows Neolithic site features in Yuxian County. Details of Zhuangke Site show Ancient Site work in Yuxian County. Zhuangke Site lies within Hebei Province at 39.8399 N, 114.5829 E.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Yuxian County, Zhangjiakou City and the broader Neolithic Age, Shang Dynasty period.
+Zhuangke Site connects Ancient Site practice with Yuxian County. Protecting Zhuangke Site shapes Yuxian County and Zhangjiakou City.

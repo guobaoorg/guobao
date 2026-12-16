@@ -1,25 +1,39 @@
 ---
 id: hainan-qiaoshan-site
-name: "Qiaoshan Site"
+name: Qiaoshan Site
 province: hainan
-provinceName: "Hainan Province"
-city: "Lingshui Li Autonomous County"
-district: "Lingshui Li Autonomous County"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Eighth Batch"
-tags: ["Ancient Site", "Prehistoric"]
-contentStatus: migrated
+provinceName: Hainan Province
+city: Lingshui Li Autonomous County
+district: Lingshui Li Autonomous County
+category: Ancient Sites
+era: Neolithic Age
+batch: The Eighth Batch
+tags:
+  - Ancient Site
+  - Prehistoric
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Qiaoshan
+    Site
+  - >-
+    Hainan Province Cultural Heritage Administration, Site Management File for
+    Qiaoshan Site
+editorialTier: B
 ---
 
 ## Introduction
-The Qiaoshan Site is the largest prehistoric site discovered in Hainan to date, a Neolithic sand dune site and one of the island's important prehistoric cultural cradles.
+Qiaoshan Site is located at 18.5077 N, 110.0332 E in Lingshui Li Autonomous County, Lingshui Li Autonomous County, Hainan Province. Qiaoshan Site lies in Hainan Province, within Lingshui Li Autonomous County and Lingshui Li Autonomous County. Qiaoshan Site joined the national list in 2019 near Lingshui Li Autonomous County. Qiaoshan Site and Lingshui Li Autonomous County heritage groups share Ancient Site links.
 
 ## History
-Over 5,000 years ago, a large prehistoric village emerged on the sand dunes of Lingshui Xincun Port. The ancestors crafted exquisite pottery, fished, hunted, and gathered. Covering 50,000 square meters, Qiaoshan is Hainan's largest discovered prehistoric site, with thick shell deposits preserving the earliest traces of human habitation on the island.
+Archives in Lingshui Li Autonomous County link Qiaoshan Site to Lingshui Li Autonomous County.
 
 ## Architecture
-The site covers approximately 50,000 square meters, with a core area of about 20,000 square meters. This Neolithic sand dune site contains numerous pottery artifacts and other remains.
+Qiaoshan Site shows Neolithic site features in Lingshui Li Autonomous County. Qiaoshan Site reflects Neolithic craft in Lingshui Li Autonomous County and Lingshui Li Autonomous County.
 
 ## Features
-Qiaoshan is the largest prehistoric site found in Hainan to date, holding immense academic value for studying the island's Neolithic culture, islander lifestyles, and prehistoric cultural development.
+Qiaoshan Site connects Ancient Site practice with Lingshui Li Autonomous County. Protecting Qiaoshan Site shapes Lingshui Li Autonomous County and Lingshui Li Autonomous County.

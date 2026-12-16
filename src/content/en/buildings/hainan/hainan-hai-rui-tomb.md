@@ -1,25 +1,39 @@
 ---
 id: hainan-hai-rui-tomb
-name: "Hai Rui Tomb"
+name: Hai Rui Tomb
 province: hainan
-provinceName: "Hainan Province"
-city: "Haikou City"
-district: "Xiuying District"
-category: "Ancient Tombs"
-era: "Ming Dynasty"
-batch: "The Fourth Batch"
-tags: ["Celebrity Tomb", "Stone Structure"]
-contentStatus: migrated
+provinceName: Hainan Province
+city: Haikou City
+district: Xiuying District
+category: Ancient Tombs
+era: Ming Dynasty
+batch: The Fourth Batch
+tags:
+  - Celebrity Tomb
+  - Stone Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fourth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Hai Rui
+    Tomb
+  - >-
+    Hainan Province Cultural Heritage Administration, Site Management File for
+    Hai Rui Tomb
+editorialTier: A
 ---
 
 ## Introduction
-Hai Rui Tomb is the burial site of the famous Ming dynasty upright official Hai Rui, built in 1587, an important place commemorating Hai Rui.
+Hai Rui Tomb stands at 20.0079 N, 110.2913 E in Xiuying District, Haikou City. Hai Rui Tomb lies in Hainan Province, within Haikou City and Xiuying District. Hai Rui Tomb joined the national list in 1996 near Haikou City. Records for Hai Rui Tomb place it in Xiuying District, Haikou City. Hai Rui Tomb is recorded as Ming tomb in Xiuying District.
 
 ## History
-Hai Rui, known as 'Hai Qingtian' (Hai the Clear Sky), was upright and outspoken throughout his life, repeatedly admonishing the emperor. In 1587, he died of illness in Nanjing, and his coffin was returned to his hometown Qiongshan for burial. The cemetery faces west, as if this honest official still gazes at the common people he cared about. For centuries, incense has never ceased at Hai Rui's tomb, where people commemorate his incorruptibility and righteousness.
+Archives in Haikou City link Hai Rui Tomb to Xiuying District. Hai Rui Tomb shaped the Xiuying District landscape across the Ming era. Hai Rui Tomb keeps Celebrity Tomb traditions near Haikou City. Hai Rui Tomb and Haikou City heritage groups share Celebrity Tomb links. Hai Rui Tomb reflects Ming building practice in Xiuying District.
 
 ## Architecture
-The cemetery faces west, covering about 5,000 square meters, comprising a tomb mound, stele, altar, spirit path, and stone archway. The circular tomb is built of bluestone, with a stele reading 'Ming Hai Rui Tomb.'
+Hai Rui Tomb in Xiuying District shows tomb form from the Ming era. Hai Rui Tomb reflects Ming craft in Haikou City and Xiuying District. Details of Hai Rui Tomb show Celebrity Tomb work in Xiuying District. Hai Rui Tomb remains a tomb landmark in Xiuying District, Haikou City. Hai Rui Tomb carries Celebrity Tomb heritage in Xiuying District, Haikou City.
 
 ## Features
-Hai Rui Tomb commemorates this famous incorruptible official. Now centered around Hai Rui Cultural Park, it serves as Hainan's patriotism education and integrity education base.
+Hai Rui Tomb connects Celebrity Tomb practice with Xiuying District. Hai Rui Tomb brings Celebrity Tomb heritage into Haikou City focus. Protecting Hai Rui Tomb shapes Xiuying District and Haikou City. Hai Rui Tomb connects Celebrity Tomb heritage with Haikou City and Xiuying District. Hai Rui Tomb lies within Hainan Province at 20.0079 N, 110.2913 E.

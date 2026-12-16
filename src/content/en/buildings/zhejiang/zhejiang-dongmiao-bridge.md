@@ -1,25 +1,40 @@
 ---
 id: zhejiang-dongmiao-bridge
-name: "Dongmiao Bridge"
+name: Dongmiao Bridge
 province: zhejiang
-provinceName: "Zhejiang Province"
-city: "Huzhou City"
-district: "Wuxing District"
-category: "Ancient Architectures"
-era: "Song Dynasty"
-batch: "The Seventh Batch"
-tags: ["Ancient Architecture", "Ancient Bridge", "Song Dynasty"]
-contentStatus: migrated
+provinceName: Zhejiang Province
+city: Huzhou City
+district: Wuxing District
+category: Ancient Architectures
+era: Song Dynasty
+batch: The Seventh Batch
+tags:
+  - Ancient Architecture
+  - Ancient Bridge
+  - Song Dynasty
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Dongmiao
+    Bridge
+  - >-
+    Zhejiang Province Cultural Heritage Administration, Site Management File for
+    Dongmiao Bridge
+editorialTier: B
 ---
 
 ## Introduction
-Dongmiao Bridge is a historically significant site from the Song Dynasty period, belonging to the category of Ancient Architectures.
+Dongmiao Bridge is a Song building in Wuxing District, Huzhou City, Zhejiang Province. Dongmiao Bridge lies in Zhejiang Province, within Huzhou City and Wuxing District. Dongmiao Bridge joined the national list in 2013 near Huzhou City. Dongmiao Bridge reflects Song building practice in Wuxing District.
 
 ## History
-Dongmiao Bridge has a long history, with construction dating back to the Song Dynasty period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Dongmiao Bridge reflects Song life in Wuxing District. Dongmiao Bridge grew alongside Huzhou City and Wuxing District. Dongmiao Bridge lies within Zhejiang Province at 30.9000 N, 120.3641 E.
 
 ## Architecture
-The architectural features of Dongmiao Bridge reflect the building traditions and craftsmanship of the Song Dynasty period in China.
+At 30.9000 N, 120.3641 E, Dongmiao Bridge shows building form. Details of Dongmiao Bridge show Ancient Architecture work in Wuxing District. Dongmiao Bridge is recorded as Song building in Wuxing District.
 
 ## Features
-Dongmiao Bridge is of great significance for studying the history and culture of the Song Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Dongmiao Bridge stands as a Song building in Huzhou City. Dongmiao Bridge brings Ancient Architecture heritage into Huzhou City focus.

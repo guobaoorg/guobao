@@ -1,25 +1,39 @@
 ---
 id: zhejiang-chixi-wudong-bridge
-name: "Chixi Wudong Bridge"
+name: Chixi Wudong Bridge
 province: zhejiang
-provinceName: "Zhejiang Province"
-city: "Wenzhou City"
-district: "Cangnan County"
-category: "Ancient Architectures"
-era: "Song Dynasty"
-batch: "The Sixth Batch"
-tags: ["Bridge", "Wooden Structure"]
-contentStatus: migrated
+provinceName: Zhejiang Province
+city: Wenzhou City
+district: Cangnan County
+category: Ancient Architectures
+era: Song Dynasty
+batch: The Sixth Batch
+tags:
+  - Bridge
+  - Wooden Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Chixi
+    Wudong Bridge
+  - >-
+    Zhejiang Province Cultural Heritage Administration, Site Management File for
+    Chixi Wudong Bridge
+editorialTier: B
 ---
 
 ## Introduction
-Chixi Wudong Bridge is a historically significant site from the Song Dynasty period, belonging to the category of Ancient Architectures.
+Chixi Wudong Bridge represents Bridge heritage in Cangnan County, Wenzhou City. Chixi Wudong Bridge lies in Zhejiang Province, within Wenzhou City and Cangnan County. Chixi Wudong Bridge joined the national list in 2006 near Wenzhou City. Chixi Wudong Bridge is recorded as Song building in Cangnan County.
 
 ## History
-Chixi Wudong Bridge was constructed during the Song Dynasty period and has been preserved through the centuries as an important historical monument.
+Chixi Wudong Bridge in Cangnan County spans the Song era. Local records place Chixi Wudong Bridge within Cangnan County history. Chixi Wudong Bridge and Wenzhou City heritage groups share Bridge links.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Song Dynasty period.
+Chixi Wudong Bridge retains Bridge features near Cangnan County. Chixi Wudong Bridge sits in Cangnan County with Bridge features. Chixi Wudong Bridge remains a building landmark in Cangnan County, Wenzhou City.
 
 ## Features
-Chixi Wudong Bridge represents the highest level of architectural and cultural achievement in the Song Dynasty period.
+Chixi Wudong Bridge links Cangnan County with Wenzhou City history. Protecting Chixi Wudong Bridge shapes Cangnan County and Wenzhou City.

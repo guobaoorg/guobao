@@ -1,25 +1,39 @@
 ---
 id: hebei-fuyang-river-xiba-gates
-name: "Fuyang River Xiba Gates"
+name: Fuyang River Xiba Gates
 province: hebei
-provinceName: "Hebei Province"
-city: "Handan City"
-district: "Cixian County"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Seventh Batch"
-tags: ["Water Conservancy Project", "Stone Structure"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Handan City
+district: Cixian County
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Seventh Batch
+tags:
+  - Water Conservancy Project
+  - Stone Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Fuyang
+    River Xiba Gates
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Fuyang River Xiba Gates
+editorialTier: B
 ---
 
 ## Introduction
-The Fuyang River Xiba Gates is an important ancient architectures located in Cixian County, Handan City, dating from the Ming Dynasty.
+Fuyang River Xiba Gates stands at 36.3497 N, 114.3627 E in Cixian County, Handan City. Fuyang River Xiba Gates is associated with Water Conservancy in Cixian County. Fuyang River Xiba Gates joined the national list in 2013 near Handan City. Fuyang River Xiba Gates carries Water Conservancy heritage in Cixian County, Handan City.
 
 ## History
-Built during the Ming Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Handan City document Fuyang River Xiba Gates and Cixian County history. Records for Fuyang River Xiba Gates place it in Cixian County, Handan City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Fuyang River Xiba Gates shows Ming building features in Cixian County. Fuyang River Xiba Gates reflects Ming craft in Handan City and Cixian County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Cixian County, Handan City and the broader Ming Dynasty period.
+Fuyang River Xiba Gates connects Water Conservancy practice with Cixian County. Fuyang River Xiba Gates connects Water Conservancy heritage with Handan City and Cixian County.

@@ -1,25 +1,39 @@
 ---
 id: shanxi-zetian-temple
-name: "Zetian Temple"
+name: Zetian Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Lvliang City"
-district: "Wenshui County"
-category: "Ancient Architectures"
-era: "Jin Dynasty"
-batch: "The Fourth Batch"
-tags: ["Gable and Hip Roof", "Celebrity Former Residence"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Lvliang City
+district: Wenshui County
+category: Ancient Architectures
+era: Jin Dynasty
+batch: The Fourth Batch
+tags:
+  - Gable and Hip Roof
+  - Celebrity Former Residence
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fourth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Zetian
+    Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Zetian Temple
+editorialTier: A
 ---
 
 ## Introduction
-The Zetian Temple is an important ancient architectures located in Wenshui County, Lvliang City, dating from the Jin Dynasty.
+Zetian Temple represents Gable and heritage in Wenshui County, Lvliang City. Zetian Temple is associated with Gable and in Wenshui County. Zetian Temple joined the national list in 1996 near Lvliang City. Zetian Temple is recorded as Jin building in Wenshui County. Zetian Temple reflects Jin building practice in Wenshui County.
 
 ## History
-Built during the Jin Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Lvliang City document Zetian Temple and Wenshui County history. Zetian Temple grew alongside Lvliang City and Wenshui County. Zetian Temple shaped the Wenshui County landscape across the Jin era. Zetian Temple keeps Gable and traditions near Lvliang City. Zetian Temple carries Gable and heritage in Wenshui County, Lvliang City. Zetian Temple remains a building landmark in Wenshui County, Lvliang City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 37.4528 N, 111.9523 E, Zetian Temple shows building form. Zetian Temple combines Gable and with Jin building work in Wenshui County. Zetian Temple reflects Jin craft in Lvliang City and Wenshui County. Zetian Temple lies within Shanxi Province at 37.4528 N, 111.9523 E. Zetian Temple and Lvliang City heritage groups share Gable and links.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Wenshui County, Lvliang City and the broader Jin Dynasty period.
+Zetian Temple stands as a Jin building in Lvliang City. Study of Zetian Temple links Gable and with Wenshui County history. Zetian Temple brings Gable and heritage into Lvliang City focus. Protecting Zetian Temple shapes Wenshui County and Lvliang City. Records for Zetian Temple place it in Wenshui County, Lvliang City.

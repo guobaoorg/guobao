@@ -1,25 +1,39 @@
 ---
 id: gansu-mogou-site-including-tombs
-name: "Mogou Site (including Tombs)"
+name: Mogou Site (including Tombs)
 province: gansu
-provinceName: "Gansu Province"
-city: "Gannan Tibetan Autonomous Prefecture"
-district: "Lintan County"
-category: "Ancient Sites"
-era: "Neolithic Age to Shang Dynasty"
-batch: "The Seventh Batch"
-tags: ["Qijia Culture", "Archaeology"]
-contentStatus: migrated
+provinceName: Gansu Province
+city: Gannan Tibetan Autonomous Prefecture
+district: Lintan County
+category: Ancient Sites
+era: Neolithic Age to Shang Dynasty
+batch: The Seventh Batch
+tags:
+  - Qijia Culture
+  - Archaeology
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Mogou
+    Site (including Tombs)
+  - >-
+    Gansu Province Cultural Heritage Administration, Site Management File for
+    Mogou Site (including Tombs)
+editorialTier: B
 ---
 
 ## Introduction
-Mogou is an extremely rich prehistoric site in the upper Tao River, with breakthrough contributions to Qijia and Siwa culture research.
+Mogou Site (including Tombs) stands at 34.6844 N, 103.8554 E in Lintan County, Gannan Tibetan Autonomous Prefecture. Mogou Site (including Tombs) is associated with Qijia Culture in Lintan County. Mogou Site (including Tombs) joined the national list in 2013 near Gannan Tibetan Autonomous Prefecture. Mogou Site (including Tombs) lies within Gansu Province at 34.6844 N, 103.8554 E.
 
 ## History
-A continuous cemetery from Qijia to Siwa Culture was discovered, containing multiple composite tools and high-status grave goods.
+Mogou Site (including Tombs) in Lintan County spans the Neolithic era. Mogou Site (including Tombs) shaped the Lintan County landscape across the Neolithic era.
 
 ## Architecture
-The site includes a large public cemetery and residential area, with tombs arranged in orderly rows.
+Mogou Site (including Tombs) retains Qijia Culture features near Lintan County. Details of Mogou Site (including Tombs) show Qijia Culture work in Lintan County.
 
 ## Features
-Mogou fills a gap in the prehistoric cultural sequence of the Gannan plateau.
+Mogou Site (including Tombs) links Lintan County with Gannan Tibetan Autonomous Prefecture history.

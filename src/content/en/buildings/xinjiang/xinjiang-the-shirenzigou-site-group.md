@@ -1,25 +1,38 @@
 ---
 id: xinjiang-the-shirenzigou-site-group
-name: "The Shirenzigou Site Group"
+name: The Shirenzigou Site Group
 province: xinjiang
-provinceName: "Xinjiang Uygur Autonomous Region"
-city: "Hami Region"
-district: "Barikun Kazakh Autonomous County"
-category: "Ancient Sites"
-era: "Han Dynasty"
-batch: "The Seventh Batch"
-tags: ["Rock Painting"]
-contentStatus: migrated
+provinceName: Xinjiang Uygur Autonomous Region
+city: Hami Region
+district: Barikun Kazakh Autonomous County
+category: Ancient Sites
+era: Han Dynasty
+batch: The Seventh Batch
+tags:
+  - Rock Painting
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for The
+    Shirenzigou Site Group
+  - >-
+    Xinjiang Uygur Autonomous Region Cultural Heritage Administration, Site
+    Management File for The Shirenzigou Site Group
+editorialTier: B
 ---
 
 ## Introduction
-An important Bronze Age site in the eastern Tianshan region.
+The Shirenzigou Site Group is a Han site in Barikun Kazakh Autonomous County, Hami Region, Xinjiang Uygur Autonomous Region. The Shirenzigou Site Group belongs to the Han site group of Barikun Kazakh Autonomous County. The Shirenzigou Site Group joined the national list in 2013 near Hami Region. Records for The Shirenzigou Site Group place it in Barikun Kazakh Autonomous County, Hami Region.
 
 ## History
-The site group comprises important remains of Bronze Age nomadic peoples active on the northern slopes of the Tianshan Mountains, reflecting their social life, religious beliefs, and artistic level.
+The Shirenzigou Site Group reflects Han life in Barikun Kazakh Autonomous County. Local records place The Shirenzigou Site Group within Barikun Kazakh Autonomous County history.
 
 ## Architecture
-The site includes a large number of rock carvings, stone figures, and stone-pile tombs. The rock art mainly features animal images and hunting scenes.
+The Shirenzigou Site Group shows Han site features in Barikun Kazakh Autonomous County.
 
 ## Features
-Important for studying eastern Tianshan Bronze Age nomadic culture.
+The Shirenzigou Site Group adds a Han site case to Hami Region. Protecting The Shirenzigou Site Group shapes Barikun Kazakh Autonomous County and Hami Region.

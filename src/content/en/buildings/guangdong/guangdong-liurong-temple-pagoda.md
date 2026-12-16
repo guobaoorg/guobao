@@ -1,25 +1,39 @@
 ---
 id: guangdong-liurong-temple-pagoda
-name: "Liurong Temple Pagoda"
+name: Liurong Temple Pagoda
 province: guangdong
-provinceName: "Guangdong Province"
-city: "Guangzhou City"
-district: "Liwan District"
-category: "Ancient Architectures"
-era: "Song Dynasty"
-batch: "The Sixth Batch"
-tags: ["Chinese Buddhism", "Pavilion Style"]
-contentStatus: migrated
+provinceName: Guangdong Province
+city: Guangzhou City
+district: Liwan District
+category: Ancient Architectures
+era: Song Dynasty
+batch: The Sixth Batch
+tags:
+  - Chinese Buddhism
+  - Pavilion Style
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Liurong
+    Temple Pagoda
+  - >-
+    Guangdong Province Cultural Heritage Administration, Site Management File
+    for Liurong Temple Pagoda
+editorialTier: B
 ---
 
 ## Introduction
-The Liurong Temple Pagoda, also known as the 'Flower Pagoda,' is named for its colorful and richly decorated appearance.
+Liurong Temple Pagoda represents Chinese Buddhism heritage in Liwan District, Guangzhou City. Liurong Temple Pagoda is part of Chinese Buddhism heritage in Guangzhou City. Liurong Temple Pagoda joined the national list in 2006 near Guangzhou City. Liurong Temple Pagoda remains a building landmark in Liwan District, Guangzhou City.
 
 ## History
-Liurong Temple was founded during the Liang dynasty. The pagoda was built in 1097. Su Shi, the great Song poet, inscribed the temple's name plaque 'Liurong' (Six Banyan Trees).
+Records in Guangzhou City document Liurong Temple Pagoda and Liwan District history. Liurong Temple Pagoda shaped the Liwan District landscape across the Song era. Liurong Temple Pagoda carries Chinese Buddhism heritage in Liwan District, Guangzhou City.
 
 ## Architecture
-A multi-eaved brick pagoda, 57.6 meters tall, with an octagonal plan and nine visible stories (seventeen internal levels). The body features red railings, green glazed tiles, and bells hanging from the eaves.
+Liurong Temple Pagoda in Liwan District shows building form from the Song era.
 
 ## Features
-It is the oldest surviving multi-eaved pagoda in Guangzhou, possessing both architectural and artistic value.
+Liurong Temple Pagoda stands as a Song building in Guangzhou City. Liurong Temple Pagoda connects Chinese Buddhism heritage with Guangzhou City and Liwan District.

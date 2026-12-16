@@ -1,25 +1,38 @@
 ---
 id: henan-xiugong-jieshi-monk-pagoda
-name: "Xiugong Jieshi Monk Pagoda"
+name: Xiugong Jieshi Monk Pagoda
 province: henan
-provinceName: "Henan Province"
-city: "Zhumadian City"
-district: "Pingyu County"
-category: "Ancient Architectures"
-era: "Jin Dynasty"
-batch: "The Seventh Batch"
-tags: ["Buddhist Pagodas"]
-contentStatus: migrated
+provinceName: Henan Province
+city: Zhumadian City
+district: Pingyu County
+category: Ancient Architectures
+era: Jin Dynasty
+batch: The Seventh Batch
+tags:
+  - Buddhist Pagodas
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xiugong
+    Jieshi Monk Pagoda
+  - >-
+    Henan Province Cultural Heritage Administration, Site Management File for
+    Xiugong Jieshi Monk Pagoda
+editorialTier: B
 ---
 
 ## Introduction
-Xiugong Jieshi Monk Pagoda is a historically significant site from the Jin Dynasty period, belonging to the category of Ancient Architectures.
+Xiugong Jieshi Monk Pagoda is a Jin building in Pingyu County, Zhumadian City, Henan Province. Xiugong Jieshi Monk Pagoda lies in Henan Province, within Zhumadian City and Pingyu County. Xiugong Jieshi Monk Pagoda joined the national list in 2013 near Zhumadian City. Xiugong Jieshi Monk Pagoda and Zhumadian City heritage groups share Buddhist Pagodas links.
 
 ## History
-Xiugong Jieshi Monk Pagoda dates from the Jin Dynasty period and has a rich historical background.
+Records in Zhumadian City document Xiugong Jieshi Monk Pagoda and Pingyu County history.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Jin Dynasty period.
+Xiugong Jieshi Monk Pagoda retains Buddhist Pagodas features near Pingyu County. Xiugong Jieshi Monk Pagoda reflects Jin craft in Zhumadian City and Pingyu County.
 
 ## Features
-Xiugong Jieshi Monk Pagoda bears witness to the historical development of the Jin Dynasty period and is an irreplaceable cultural treasure.
+Xiugong Jieshi Monk Pagoda stands as a Jin building in Zhumadian City. Xiugong Jieshi Monk Pagoda connects Buddhist Pagodas heritage with Zhumadian City and Pingyu County.

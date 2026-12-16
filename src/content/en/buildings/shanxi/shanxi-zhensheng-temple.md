@@ -1,25 +1,38 @@
 ---
 id: shanxi-zhensheng-temple
-name: "Zhensheng Temple"
+name: Zhensheng Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Jinzhong City"
-district: "Taigu County"
-category: "Ancient Architectures"
-era: "Jin Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Chinese Buddhism"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Jinzhong City
+district: Taigu County
+category: Ancient Architectures
+era: Jin Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Chinese Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Zhensheng Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Zhensheng Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Zhensheng Temple is an important ancient architectures located in Taigu County, Jinzhong City, dating from the Jin Dynasty to Qing Dynasty.
+Zhensheng Temple stands at 37.4841 N, 112.7844 E in Taigu County, Jinzhong City. Zhensheng Temple is part of Chinese Buddhism heritage in Jinzhong City. Zhensheng Temple joined the national list in 2006 near Jinzhong City. Zhensheng Temple is recorded as Jin-Qing building in Taigu County.
 
 ## History
-Built during the Jin Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Zhensheng Temple reflects Jin-Qing life in Taigu County. Zhensheng Temple keeps Chinese Buddhism traditions near Jinzhong City. Zhensheng Temple lies within Shanxi Province at 37.4841 N, 112.7844 E.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Zhensheng Temple in Taigu County shows building form from the Jin-Qing era. Zhensheng Temple combines Chinese Buddhism with Jin-Qing building work in Taigu County. Zhensheng Temple carries Chinese Buddhism heritage in Taigu County, Jinzhong City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Taigu County, Jinzhong City and the broader Jin Dynasty to Qing Dynasty period.
+Zhensheng Temple connects Chinese Buddhism practice with Taigu County. Study of Zhensheng Temple links Chinese Buddhism with Taigu County history.

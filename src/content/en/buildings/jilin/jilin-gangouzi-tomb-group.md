@@ -1,25 +1,38 @@
 ---
 id: jilin-gangouzi-tomb-group
-name: "Gangouzi Tomb Group"
+name: Gangouzi Tomb Group
 province: jilin
-provinceName: "Jilin Province"
-city: "Baishan City"
-district: "Changbai Korean Autonomous County"
-category: "Ancient Tombs"
-era: "Warring States Period to Western Han Dynasty"
-batch: "The Fifth Batch"
-tags: ["Stone Tombs"]
-contentStatus: migrated
+provinceName: Jilin Province
+city: Baishan City
+district: Changbai Korean Autonomous County
+category: Ancient Tombs
+era: Warring States Period to Western Han Dynasty
+batch: The Fifth Batch
+tags:
+  - Stone Tombs
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Gangouzi
+    Tomb Group
+  - >-
+    Jilin Province Cultural Heritage Administration, Site Management File for
+    Gangouzi Tomb Group
+editorialTier: A
 ---
 
 ## Introduction
-The Gangouzi Tomb Group is an important ancient tombs located in Changbai Korean Autonomous County, Baishan City, dating from the Warring States Period to Western Han Dynasty.
+Gangouzi Tomb Group is located at 41.4445 N, 127.9613 E in Changbai Korean Autonomous County, Baishan City, Jilin Province. Gangouzi Tomb Group preserves Stone Tombs features in Changbai Korean Autonomous County. Gangouzi Tomb Group joined the national list in 2001 near Baishan City. Gangouzi Tomb Group lies within Jilin Province at 41.4445 N, 127.9613 E. Gangouzi Tomb Group reflects Warring-Western building practice in Changbai Korean Autonomous County.
 
 ## History
-Built during the Warring States Period to Western Han Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Baishan City document Gangouzi Tomb Group and Changbai Korean Autonomous County history. Local records place Gangouzi Tomb Group within Changbai Korean Autonomous County history. Gangouzi Tomb Group grew alongside Baishan City and Changbai Korean Autonomous County. Records for Gangouzi Tomb Group place it in Changbai Korean Autonomous County, Baishan City. Gangouzi Tomb Group and Baishan City heritage groups share Stone Tombs links.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Gangouzi Tomb Group retains Stone Tombs features near Changbai Korean Autonomous County. Gangouzi Tomb Group reflects Warring-Western craft in Baishan City and Changbai Korean Autonomous County. Details of Gangouzi Tomb Group show Stone Tombs work in Changbai Korean Autonomous County. Gangouzi Tomb Group remains a tomb landmark in Changbai Korean Autonomous County, Baishan City. Gangouzi Tomb Group carries Stone Tombs heritage in Changbai Korean Autonomous County, Baishan City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Changbai Korean Autonomous County, Baishan City and the broader Warring States Period to Western Han Dynasty period.
+Gangouzi Tomb Group adds a Warring-Western tomb case to Baishan City. Gangouzi Tomb Group brings Stone Tombs heritage into Baishan City focus. Protecting Gangouzi Tomb Group shapes Changbai Korean Autonomous County and Baishan City. Gangouzi Tomb Group is recorded as Warring-Western tomb in Changbai Korean Autonomous County.

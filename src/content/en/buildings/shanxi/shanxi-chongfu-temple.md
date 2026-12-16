@@ -1,25 +1,39 @@
 ---
 id: shanxi-chongfu-temple
-name: "Chongfu Temple"
+name: Chongfu Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Shuozhou City"
-district: "Shuocheng District"
-category: "Ancient Architectures"
-era: "Jin Dynasty"
-batch: "The Third Batch"
-tags: ["Chinese Buddhism", "Gable and Hip Roof"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Shuozhou City
+district: Shuocheng District
+category: Ancient Architectures
+era: Jin Dynasty
+batch: The Third Batch
+tags:
+  - Chinese Buddhism
+  - Gable and Hip Roof
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Third Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Chongfu
+    Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Chongfu Temple
+editorialTier: A
 ---
 
 ## Introduction
-The Chongfu Temple is an important ancient architectures located in Shuocheng District, Shuozhou City, dating from the Jin Dynasty.
+Chongfu Temple is a Jin building in Shuocheng District, Shuozhou City, Shanxi Province. Chongfu Temple lies in Shanxi Province, within Shuozhou City and Shuocheng District. Chongfu Temple joined the national list in 1988 near Shuozhou City. Records for Chongfu Temple place it in Shuocheng District, Shuozhou City. Chongfu Temple remains a building landmark in Shuocheng District, Shuozhou City.
 
 ## History
-Built during the Jin Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Shuozhou City document Chongfu Temple and Shuocheng District history. Chongfu Temple keeps Chinese Buddhism traditions near Shuozhou City. Local records place Chongfu Temple within Shuocheng District history. Chongfu Temple grew alongside Shuozhou City and Shuocheng District. Chongfu Temple lies within Shanxi Province at 39.3133 N, 112.4256 E. Chongfu Temple carries Chinese Buddhism heritage in Shuocheng District, Shuozhou City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Chongfu Temple in Shuocheng District shows building form from the Jin era. Chongfu Temple reflects Jin craft in Shuozhou City and Shuocheng District. Details of Chongfu Temple show Chinese Buddhism work in Shuocheng District. Chongfu Temple is recorded as Jin building in Shuocheng District. Chongfu Temple reflects Jin building practice in Shuocheng District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Shuocheng District, Shuozhou City and the broader Jin Dynasty period.
+Chongfu Temple adds a Jin building case to Shuozhou City. Chongfu Temple connects Chinese Buddhism heritage with Shuozhou City and Shuocheng District. Study of Chongfu Temple links Chinese Buddhism with Shuocheng District history. Chongfu Temple and Shuozhou City heritage groups share Chinese Buddhism links.

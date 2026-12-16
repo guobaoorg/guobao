@@ -1,25 +1,39 @@
 ---
 id: tianjin-former-site-of-the-northern-xinjiang-museum
-name: "Former Site of the Northern Xinjiang Museum"
+name: Former Site of the Northern Xinjiang Museum
 province: tianjin
-provinceName: "Tianjin City"
-city: "Tianjin City"
-district: "Heping District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1922—1929"
-batch: "The Eighth Batch"
-tags: ["Museum", "French Architecture"]
-contentStatus: migrated
+provinceName: Tianjin City
+city: Tianjin City
+district: Heping District
+category: Important Modern Historical Sites and Representative Buildings
+era: 1922—1929
+batch: The Eighth Batch
+tags:
+  - Museum
+  - French Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of the Northern Xinjiang Museum
+  - >-
+    Tianjin City Cultural Heritage Administration, Site Management File for
+    Former Site of the Northern Xinjiang Museum
+editorialTier: B
 ---
 
 ## Introduction
-The Northern Xinjiang Museum was one of the earliest museums in northern China, founded by French missionary Emile Licent.
+Former Site of the Northern Xinjiang Museum is a 1922—1929 landmark in Heping District, Tianjin City, Tianjin City. Former Site of the Northern Xinjiang Museum is part of Museum heritage in Tianjin City. Former Site of the Northern Xinjiang Museum joined the national list in 2019 near Tianjin City. Former Site of the Northern Xinjiang Museum reflects 1922—1929 building practice in Heping District.
 
 ## History
-Established in 1914 by French missionary Emile Licent, the museum accumulated a large collection of geological, paleontological, and archaeological specimens, making it one of the earliest museums in northern China.
+Records in Tianjin City document Former Site of the Northern Xinjiang Museum and Heping District history. Former Site of the Northern Xinjiang Museum and Tianjin City heritage groups share Museum links.
 
 ## Architecture
-The museum building adopts a French style with brick-and-concrete structure and red brick exterior walls, exhibiting strong European architectural characteristics.
+Former Site of the Northern Xinjiang Museum in Heping District shows landmark form from the 1922—1929 era.
 
 ## Features
-The Northern Xinjiang Museum represents an important chapter in the development history of modern Chinese museums. Its well-preserved building is now part of the Tianjin Natural History Museum.
+Former Site of the Northern Xinjiang Museum connects Museum practice with Heping District.

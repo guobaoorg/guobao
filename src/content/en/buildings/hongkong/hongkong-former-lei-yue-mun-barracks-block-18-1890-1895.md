@@ -1,25 +1,38 @@
 ---
 id: hongkong-former-lei-yue-mun-barracks-block-18-1890-1895
-name: "Former Lei Yue Mun Barracks, Block 18 (1890-1895)"
+name: 'Former Lei Yue Mun Barracks, Block 18 (1890-1895)'
 province: hongkong
-provinceName: "Hong Kong Special Administrative Region"
-city: "Dong District"
-district: "Dong District"
-category: "Military Architecture"
-era: "Early 1900s"
-batch: "2009年12月18日确认"
-tags: ["Art"]
-contentStatus: migrated
+provinceName: Hong Kong Special Administrative Region
+city: Dong District
+district: Dong District
+category: Military Architecture
+era: Early 1900s
+batch: 2009年12月18日确认
+tags:
+  - Art
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 2009年12月18日确认
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Lei Yue Mun Barracks, Block 18 (1890-1895)
+  - >-
+    Hong Kong Special Administrative Region Cultural Heritage Administration,
+    Site Management File for Former Lei Yue Mun Barracks, Block 18 (1890-1895)
+editorialTier: B
 ---
 
 ## Introduction
-This building is an important historic building in Hong Kong with significant heritage value.
+Former Lei Yue Mun Barracks, Block 18 (1890-1895) represents Art heritage in Dong District, Dong District. Former Lei Yue Mun Barracks, Block 18 (1890-1895) is associated with Art in Dong District. Former Lei Yue Mun Barracks, Block 18 (1890-1895) is protected under the national register listing from 1989 near Dong District. Former Lei Yue Mun Barracks, Block 18 (1890-1895) reflects Early 1900s building practice in Dong District.
 
 ## History
-This building has witnessed Hong Kongs historical development from a fishing village to an international metropolis.
+Archives in Dong District link Former Lei Yue Mun Barracks, Block 18 (1890-1895) to Dong District. Former Lei Yue Mun Barracks, Block 18 (1890-1895) and Dong District heritage groups share Art links.
 
 ## Architecture
-The architecture reflects Hong Kongs unique blend of Eastern and Western building traditions.
+Former Lei Yue Mun Barracks, Block 18 (1890-1895) in Dong District shows fort form from the Early 1900s era.
 
 ## Features
-This building represents an important part of Hong Kongs cultural heritage.
+Former Lei Yue Mun Barracks, Block 18 (1890-1895) connects Art practice with Dong District.

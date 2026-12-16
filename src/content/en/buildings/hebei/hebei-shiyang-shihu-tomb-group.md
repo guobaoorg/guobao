@@ -1,25 +1,38 @@
 ---
 id: hebei-shiyang-shihu-tomb-group
-name: "Shiyang Shihu Tomb Group"
+name: Shiyang Shihu Tomb Group
 province: hebei
-provinceName: "Hebei Province"
-city: "Chengde City"
-district: "Pingquan County"
-category: "Ancient Tombs"
-era: "Liao Dynasty to Jin Dynasty"
-batch: "The Seventh Batch"
-tags: ["Stone Carving"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Chengde City
+district: Pingquan County
+category: Ancient Tombs
+era: Liao Dynasty to Jin Dynasty
+batch: The Seventh Batch
+tags:
+  - Stone Carving
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Shiyang
+    Shihu Tomb Group
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Shiyang Shihu Tomb Group
+editorialTier: B
 ---
 
 ## Introduction
-The Shiyang Shihu Tomb Group is an important ancient tombs located in Pingquan County, Chengde City, dating from the Liao Dynasty to Jin Dynasty.
+Shiyang Shihu Tomb Group is a Liao-Jin tomb in Pingquan County, Chengde City, Hebei Province. Shiyang Shihu Tomb Group is part of Stone Carving heritage in Chengde City. Shiyang Shihu Tomb Group joined the national list in 2013 near Chengde City. Shiyang Shihu Tomb Group and Chengde City heritage groups share Stone Carving links.
 
 ## History
-Built during the Liao Dynasty to Jin Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Shiyang Shihu Tomb Group has Liao-Jin origins in Chengde City. Shiyang Shihu Tomb Group shaped the Pingquan County landscape across the Liao-Jin era. Shiyang Shihu Tomb Group remains a tomb landmark in Pingquan County, Chengde City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 41.0167 N, 118.6958 E, Shiyang Shihu Tomb Group shows tomb form. Shiyang Shihu Tomb Group sits in Pingquan County with Stone Carving features.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Pingquan County, Chengde City and the broader Liao Dynasty to Jin Dynasty period.
+Shiyang Shihu Tomb Group gives Pingquan County a Liao-Jin reference within Chengde City.

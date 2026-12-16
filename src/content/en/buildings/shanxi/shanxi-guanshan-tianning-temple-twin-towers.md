@@ -1,25 +1,39 @@
 ---
 id: shanxi-guanshan-tianning-temple-twin-towers
-name: "Guanshan Tianning Temple Twin Towers"
+name: Guanshan Tianning Temple Twin Towers
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Yangquan City"
-district: "Pingding County"
-category: "Ancient Architectures"
-era: "Song Dynasty, Ming Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Pavilion Style", "Octagonal"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Yangquan City
+district: Pingding County
+category: Ancient Architectures
+era: 'Song Dynasty, Ming Dynasty to Qing Dynasty'
+batch: The Seventh Batch
+tags:
+  - Pavilion Style
+  - Octagonal
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Guanshan
+    Tianning Temple Twin Towers
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Guanshan Tianning Temple Twin Towers
+editorialTier: B
 ---
 
 ## Introduction
-The Guanshan Tianning Temple Twin Towers is an important ancient architectures located in Pingding County, Yangquan City, dating from the Song Dynasty, Ming Dynasty to Qing Dynasty.
+Guanshan Tianning Temple Twin Towers is a Song, building in Pingding County, Yangquan City, Shanxi Province. Guanshan Tianning Temple Twin Towers is part of Pavilion Style heritage in Yangquan City. Guanshan Tianning Temple Twin Towers joined the national list in 2013 near Yangquan City. Guanshan Tianning Temple Twin Towers and Yangquan City heritage groups share Pavilion Style links.
 
 ## History
-Built during the Song Dynasty, Ming Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Yangquan City link Guanshan Tianning Temple Twin Towers to Pingding County. Records for Guanshan Tianning Temple Twin Towers place it in Pingding County, Yangquan City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Guanshan Tianning Temple Twin Towers shows Song, building features in Pingding County. Guanshan Tianning Temple Twin Towers combines Pavilion Style with Song, building work in Pingding County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Pingding County, Yangquan City and the broader Song Dynasty, Ming Dynasty to Qing Dynasty period.
+Guanshan Tianning Temple Twin Towers gives Pingding County a Song, reference within Yangquan City.

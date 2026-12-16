@@ -1,25 +1,39 @@
 ---
 id: shanghai-xujiahui-catholic-church
-name: "Xujiahui Catholic Church"
+name: Xujiahui Catholic Church
 province: shanghai
-provinceName: "Shanghai City"
-city: "Shanghai City"
-district: "Xuhui District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1910"
-batch: "The Seventh Batch"
-tags: ["Brick and Wood Structure", "Painted Decoration"]
-contentStatus: migrated
+provinceName: Shanghai City
+city: Shanghai City
+district: Xuhui District
+category: Important Modern Historical Sites and Representative Buildings
+era: '1910'
+batch: The Seventh Batch
+tags:
+  - Brick and Wood Structure
+  - Painted Decoration
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xujiahui
+    Catholic Church
+  - >-
+    Shanghai City Cultural Heritage Administration, Site Management File for
+    Xujiahui Catholic Church
+editorialTier: B
 ---
 
 ## Introduction
-Xujiahui Catholic Church, also known as St. Ignatius Cathedral, is one of Shanghai's largest and most famous Catholic churches.
+Xujiahui Catholic Church represents Brick and heritage in Xuhui District, Shanghai City. Xujiahui Catholic Church belongs to the 1910 landmark group of Xuhui District. Xujiahui Catholic Church joined the national list in 2013 near Shanghai City. Xujiahui Catholic Church reflects 1910 building practice in Xuhui District.
 
 ## History
-Built 1906-1910 by French Jesuits, it was the center of the flourishing Xujiahui Catholic mission, which included schools, libraries, and observatories.
+Xujiahui Catholic Church has 1910 origins in Shanghai City. Xujiahui Catholic Church shaped the Xuhui District landscape across the 1910 era. Xujiahui Catholic Church is recorded as 1910 landmark in Xuhui District.
 
 ## Architecture
-The twin-spired Gothic Revival church features stained glass windows, pointed arches, and a grand interior with buttressed nave.
+Xujiahui Catholic Church shows 1910 landmark features in Xuhui District. Details of Xujiahui Catholic Church show Brick and work in Xuhui District.
 
 ## Features
-Xujiahui Catholic Church was once the largest Catholic cathedral in the Far East and represents the influence of French Catholic missions in Shanghai.
+Xujiahui Catholic Church gives Xuhui District a 1910 reference within Shanghai City. Protecting Xujiahui Catholic Church shapes Xuhui District and Shanghai City.

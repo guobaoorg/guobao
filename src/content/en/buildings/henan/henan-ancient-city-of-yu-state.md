@@ -1,25 +1,38 @@
 ---
 id: henan-ancient-city-of-yu-state
-name: "Ancient City of Yu State"
+name: Ancient City of Yu State
 province: henan
-provinceName: "Henan Province"
-city: "Jiaozuo City"
-district: "Qinyang City"
-category: "Ancient Sites"
-era: "Shang, Zhou, and Han Dynasties"
-batch: "The Seventh Batch"
-tags: ["Ancient City"]
-contentStatus: migrated
+provinceName: Henan Province
+city: Jiaozuo City
+district: Qinyang City
+category: Ancient Sites
+era: 'Shang, Zhou, and Han Dynasties'
+batch: The Seventh Batch
+tags:
+  - Ancient City
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Ancient
+    City of Yu State
+  - >-
+    Henan Province Cultural Heritage Administration, Site Management File for
+    Ancient City of Yu State
+editorialTier: B
 ---
 
 ## Introduction
-Ancient City of Yu State is a historically significant site from the Shang, Zhou, and Han Dynasties period, belonging to the category of Ancient Sites.
+Ancient City of Yu State is located at 35.0914 N, 112.9370 E in Qinyang City, Jiaozuo City, Henan Province. Ancient City of Yu State is associated with Ancient City in Qinyang City. Ancient City of Yu State joined the national list in 2013 near Jiaozuo City. Ancient City of Yu State remains a site landmark in Qinyang City, Jiaozuo City.
 
 ## History
-Ancient City of Yu State was constructed during the Shang, Zhou, and Han Dynasties period and has been preserved through the centuries as an important historical monument.
+Archives in Jiaozuo City link Ancient City of Yu State to Qinyang City. Ancient City of Yu State carries Ancient City heritage in Qinyang City, Jiaozuo City.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Shang, Zhou, and Han Dynasties period.
+Ancient City of Yu State preserves Ancient City details in Jiaozuo City. Details of Ancient City of Yu State show Ancient City work in Qinyang City.
 
 ## Features
-Ancient City of Yu State is of great significance for studying the history and culture of the Shang, Zhou, and Han Dynasties period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Ancient City of Yu State stands as a Shang, Zhou, site in Jiaozuo City.

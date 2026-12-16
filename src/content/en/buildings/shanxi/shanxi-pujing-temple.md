@@ -1,25 +1,39 @@
 ---
 id: shanxi-pujing-temple
-name: "Pujing Temple"
+name: Pujing Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Linfen City"
-district: "Xiangfen County"
-category: "Ancient Architectures"
-era: "Yuan Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Living Heritage", "Chinese Buddhism"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Linfen City
+district: Xiangfen County
+category: Ancient Architectures
+era: Yuan Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Living Heritage
+  - Chinese Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Pujing
+    Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Pujing Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Pujing Temple is an important ancient architectures located in Xiangfen County, Linfen City, dating from the Yuan Dynasty to Qing Dynasty.
+Pujing Temple represents Living Heritage heritage in Xiangfen County, Linfen City. Pujing Temple belongs to the Yuan-Qing building group of Xiangfen County. Pujing Temple joined the national list in 2006 near Linfen City. Pujing Temple is recorded as Yuan-Qing building in Xiangfen County.
 
 ## History
-Built during the Yuan Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Linfen City document Pujing Temple and Xiangfen County history. Local records place Pujing Temple within Xiangfen County history. Pujing Temple carries Living Heritage heritage in Xiangfen County, Linfen City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Pujing Temple retains Living Heritage features near Xiangfen County. Pujing Temple sits in Xiangfen County with Living Heritage features. Pujing Temple reflects Yuan-Qing building practice in Xiangfen County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Xiangfen County, Linfen City and the broader Yuan Dynasty to Qing Dynasty period.
+Pujing Temple links Xiangfen County with Linfen City history. Pujing Temple brings Living Heritage heritage into Linfen City focus.

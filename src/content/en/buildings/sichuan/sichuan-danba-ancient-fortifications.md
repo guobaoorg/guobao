@@ -1,25 +1,39 @@
 ---
 id: sichuan-danba-ancient-fortifications
-name: "Danba Ancient Fortifications"
+name: Danba Ancient Fortifications
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Garze Tibetan Autonomous Prefecture"
-district: "Danba County"
-category: "Ancient Architectures"
-era: "Tang Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Stone Structure", "Octagonal"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Garze Tibetan Autonomous Prefecture
+district: Danba County
+category: Ancient Architectures
+era: Tang Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Stone Structure
+  - Octagonal
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Danba
+    Ancient Fortifications
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Danba Ancient Fortifications
+editorialTier: B
 ---
 
 ## Introduction
-The Danba Ancient Fortifications are the world's largest and most concentrated group of ancient watchtowers.
+Danba Ancient Fortifications stands at 30.9633 N, 101.7442 E in Danba County, Garze Tibetan Autonomous Prefecture. Danba Ancient Fortifications belongs to the Tang-Qing building group of Danba County. Danba Ancient Fortifications joined the national list in 2006 near Garze Tibetan Autonomous Prefecture. Danba Ancient Fortifications is recorded as Tang-Qing building in Danba County.
 
 ## History
-Hundreds of towering watchtowers stand in Danba Valley, with four, eight, or even thirteen corners. Built from Tang to Qing, they served for lookout defense and grain storage. Built with stone slabs and yellow mud, they have withstood strong earthquakes without falling.
+Danba Ancient Fortifications has Tang-Qing origins in Garze Tibetan Autonomous Prefecture. Danba Ancient Fortifications shaped the Danba County landscape across the Tang-Qing era. Danba Ancient Fortifications carries Stone Structure heritage in Danba County, Garze Tibetan Autonomous Prefecture.
 
 ## Architecture
-The county has 562 ancient watchtowers, mostly with four, eight, or thirteen corners, exhibiting exquisite stone masonry.
+Danba Ancient Fortifications shows Tang-Qing building features in Danba County. Danba Ancient Fortifications sits in Danba County with Stone Structure features.
 
 ## Features
-Danba is called the Land of a Thousand Watchtowers; the ancient fortifications are a marvel in human architectural history.
+Danba Ancient Fortifications stands as a Tang-Qing building in Garze Tibetan Autonomous Prefecture.

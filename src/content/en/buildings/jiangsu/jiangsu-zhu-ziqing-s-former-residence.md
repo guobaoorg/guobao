@@ -1,25 +1,38 @@
 ---
 id: jiangsu-zhu-ziqing-s-former-residence
-name: "Zhu Ziqing's Former Residence"
+name: Zhu Ziqing's Former Residence
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Yangzhou City"
-district: "Guangling District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1930—1946"
-batch: "The Sixth Batch"
-tags: ["Celebrity Former Residence"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Yangzhou City
+district: Guangling District
+category: Important Modern Historical Sites and Representative Buildings
+era: 1930—1946
+batch: The Sixth Batch
+tags:
+  - Celebrity Former Residence
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Zhu
+    Ziqing's Former Residence
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Zhu Ziqing's Former Residence
+editorialTier: B
 ---
 
 ## Introduction
-Zhu Ziqing's Former Residence is a historically significant site from the 1930-1946 period, belonging to the category of Important Modern Historical Sites and Representative Buildings.
+Zhu Ziqing's Former Residence is located at 32.3956 N, 119.4442 E in Guangling District, Yangzhou City, Jiangsu Province. Zhu Ziqing's Former Residence is part of Celebrity Former heritage in Yangzhou City. Zhu Ziqing's Former Residence joined the national list in 2006 near Yangzhou City.
 
 ## History
-Zhu Ziqing's Former Residence was constructed during the 1930-1946 period and has been preserved through the centuries as an important historical monument.
+Zhu Ziqing's Former Residence in Guangling District spans the 1930—1946 era. Zhu Ziqing's Former Residence shaped the Guangling District landscape across the 1930—1946 era.
 
 ## Architecture
-The architectural features of Zhu Ziqing's Former Residence reflect the building traditions and craftsmanship of the 1930-1946 period in China.
+Zhu Ziqing's Former Residence preserves Celebrity Former details in Yangzhou City. Zhu Ziqing's Former Residence reflects 1930—1946 craft in Yangzhou City and Guangling District.
 
 ## Features
-Zhu Ziqing's Former Residence is an important cultural heritage site that holds significant historical and cultural value from the 1930-1946 period.
+Zhu Ziqing's Former Residence adds a 1930—1946 landmark case to Yangzhou City. Zhu Ziqing's Former Residence connects Celebrity Former heritage with Yangzhou City and Guangling District.

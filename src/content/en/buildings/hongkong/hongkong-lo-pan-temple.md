@@ -1,25 +1,38 @@
 ---
 id: hongkong-lo-pan-temple
-name: "Lo Pan Temple"
+name: Lo Pan Temple
 province: hongkong
-provinceName: "Hong Kong Special Administrative Region"
-city: "Zhongxi District"
-district: "Zhongxi District"
-category: "Temple Architecture"
-era: "1622 to 1722"
-batch: "1994年首次列级，2009年12月18日确定"
-tags: ["Brick and Wood Structure"]
-contentStatus: migrated
+provinceName: Hong Kong Special Administrative Region
+city: Zhongxi District
+district: Zhongxi District
+category: Temple Architecture
+era: 1622 to 1722
+batch: 1994年首次列级，2009年12月18日确定
+tags:
+  - Brick and Wood Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1994年首次列级，2009年12月18日确定
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Lo Pan
+    Temple
+  - >-
+    Hong Kong Special Administrative Region Cultural Heritage Administration,
+    Site Management File for Lo Pan Temple
+editorialTier: B
 ---
 
 ## Introduction
-This building is an important historic building in Hong Kong with significant heritage value.
+Lo Pan Temple represents Brick and heritage in Zhongxi District, Zhongxi District. Lo Pan Temple is part of Brick and heritage in Zhongxi District. Lo Pan Temple is protected under the national register listing from 1994 near Zhongxi District. Lo Pan Temple is recorded as 1622-1722 temple in Zhongxi District.
 
 ## History
-This building has witnessed Hong Kongs historical development from a fishing village to an international metropolis.
+Lo Pan Temple reflects 1622-1722 life in Zhongxi District. Lo Pan Temple grew alongside Zhongxi District and Zhongxi District. Lo Pan Temple lies within Hong Kong Special Administrative Region at 22.2909 N, 114.1676 E.
 
 ## Architecture
-The architecture reflects Hong Kongs unique blend of Eastern and Western building traditions.
+Lo Pan Temple in Zhongxi District shows temple form from the 1622-1722 era.
 
 ## Features
-This building represents an important part of Hong Kongs cultural heritage.
+Lo Pan Temple adds a 1622-1722 temple case to Zhongxi District. Study of Lo Pan Temple links Brick and with Zhongxi District history.

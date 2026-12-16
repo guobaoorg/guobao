@@ -1,25 +1,38 @@
 ---
 id: hongkong-mei-fung-hau-ancestral-hall
-name: "Mei Fung Hau Ancestral Hall"
+name: Mei Fung Hau Ancestral Hall
 province: hongkong
-provinceName: "Hong Kong Special Administrative Region"
-city: "Bei District"
-district: "Bei District"
-category: "Residential Architecture"
-era: "1911"
-batch: "2009年12月18日确认"
-tags: ["Colonial Architecture"]
-contentStatus: migrated
+provinceName: Hong Kong Special Administrative Region
+city: Bei District
+district: Bei District
+category: Residential Architecture
+era: '1911'
+batch: 2009年12月18日确认
+tags:
+  - Colonial Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 2009年12月18日确认
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Mei Fung
+    Hau Ancestral Hall
+  - >-
+    Hong Kong Special Administrative Region Cultural Heritage Administration,
+    Site Management File for Mei Fung Hau Ancestral Hall
+editorialTier: B
 ---
 
 ## Introduction
-This building is an important historic building in Hong Kong with significant heritage value.
+Mei Fung Hau Ancestral Hall stands at 22.4897 N, 114.1539 E in Bei District, Bei District. Mei Fung Hau Ancestral Hall lies in Hong Kong Special Administrative Region, within Bei District and Bei District. Mei Fung Hau Ancestral Hall is protected under the national register listing from 2010 near Bei District. Mei Fung Hau Ancestral Hall reflects 1911 building practice in Bei District.
 
 ## History
-This building has witnessed Hong Kongs historical development from a fishing village to an international metropolis.
+Archives in Bei District link Mei Fung Hau Ancestral Hall to Bei District. Mei Fung Hau Ancestral Hall and Bei District heritage groups share Colonial Architecture links.
 
 ## Architecture
-The architecture reflects Hong Kongs unique blend of Eastern and Western building traditions.
+Mei Fung Hau Ancestral Hall in Bei District shows heritage site form from the 1911 era.
 
 ## Features
-This building represents an important part of Hong Kongs cultural heritage.
+Mei Fung Hau Ancestral Hall gives Bei District a 1911 reference within Bei District.

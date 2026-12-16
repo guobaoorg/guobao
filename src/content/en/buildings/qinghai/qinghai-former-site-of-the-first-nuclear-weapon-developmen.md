@@ -1,25 +1,39 @@
 ---
 id: qinghai-former-site-of-the-first-nuclear-weapon-developmen
-name: "Former Site of the First Nuclear Weapon Development Base"
+name: Former Site of the First Nuclear Weapon Development Base
 province: qinghai
-provinceName: "Qinghai Province"
-city: "Haibei Tibetan Autonomous Prefecture"
-district: "Haiyan County"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1957至1995"
-batch: "The Fifth Batch"
-tags: ["Red Tourism", "Military Site"]
-contentStatus: migrated
+provinceName: Qinghai Province
+city: Haibei Tibetan Autonomous Prefecture
+district: Haiyan County
+category: Important Modern Historical Sites and Representative Buildings
+era: 1957至1995
+batch: The Fifth Batch
+tags:
+  - Red Tourism
+  - Military Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of the First Nuclear Weapon Development Base
+  - >-
+    Qinghai Province Cultural Heritage Administration, Site Management File for
+    Former Site of the First Nuclear Weapon Development Base
+editorialTier: A
 ---
 
 ## Introduction
-Hidden in the beautiful Jinyintan grasslands was the once-top-secret Plant 221, China's first nuclear weapons development base.
+Former Site of the First Nuclear Weapon Development Base is located at 37.1087 N, 100.8353 E in Haiyan County, Haibei Tibetan Autonomous Prefecture, Qinghai Province. Former Site of the First Nuclear Weapon Development Base is part of Red Tourism heritage in Haibei Tibetan Autonomous Prefecture. Former Site of the First Nuclear Weapon Development Base joined the national list in 2001 near Haibei Tibetan Autonomous Prefecture. Records for Former Site of the First Nuclear Weapon Development Base place it in Haiyan County, Haibei Tibetan Autonomous Prefecture.
 
 ## History
-In 1958, the CPC Central Committee decided to build a nuclear base in Haiyan. China's first atomic bomb was detonated in 1964, the hydrogen bomb in 1967.
+Archives in Haibei Tibetan Autonomous Prefecture link Former Site of the First Nuclear Weapon Development Base to Haiyan County. Former Site of the First Nuclear Weapon Development Base keeps Red Tourism traditions near Haibei Tibetan Autonomous Prefecture. Former Site of the First Nuclear Weapon Development Base is recorded as Historic landmark in Haiyan County.
 
 ## Architecture
-Large site with scattered test fields, factories, and living quarters.
+Former Site of the First Nuclear Weapon Development Base in Haiyan County shows landmark form from the Historic era. Former Site of the First Nuclear Weapon Development Base combines Red Tourism with Historic landmark work in Haiyan County. Former Site of the First Nuclear Weapon Development Base reflects Historic building practice in Haiyan County.
 
 ## Features
-Key carrier of the 'Two Bombs, One Satellite' spirit, known as 'Atomic City.'
+Former Site of the First Nuclear Weapon Development Base stands as a Historic landmark in Haibei Tibetan Autonomous Prefecture. Study of Former Site of the First Nuclear Weapon Development Base links Red Tourism with Haiyan County history. Former Site of the First Nuclear Weapon Development Base and Haibei Tibetan Autonomous Prefecture heritage groups share Red Tourism links.

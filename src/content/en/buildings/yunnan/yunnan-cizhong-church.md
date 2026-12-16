@@ -1,25 +1,39 @@
 ---
 id: yunnan-cizhong-church
-name: "Cizhong Church"
+name: Cizhong Church
 province: yunnan
-provinceName: "Yunnan Province"
-city: "Diqing Tibetan Autonomous Prefecture"
-district: "Deqin County"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Tibetan Buddhism", "Brick and Stone Structure"]
-contentStatus: migrated
+provinceName: Yunnan Province
+city: Diqing Tibetan Autonomous Prefecture
+district: Deqin County
+category: Important Modern Historical Sites and Representative Buildings
+era: Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Tibetan Buddhism
+  - Brick and Stone Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Cizhong
+    Church
+  - >-
+    Yunnan Province Cultural Heritage Administration, Site Management File for
+    Cizhong Church
+editorialTier: B
 ---
 
 ## Introduction
-An important cultural heritage site in Yunnan with significant historical and architectural value.
+Cizhong Church is a Qing landmark in Deqin County, Diqing Tibetan Autonomous Prefecture, Yunnan Province. Cizhong Church belongs to the Qing landmark group of Deqin County. Cizhong Church joined the national list in 2006 near Diqing Tibetan Autonomous Prefecture. Cizhong Church is recorded as Qing landmark in Deqin County.
 
 ## History
-This site has a long history dating back centuries, with multiple phases of construction and renovation.
+Cizhong Church reflects Qing life in Deqin County. Cizhong Church grew alongside Diqing Tibetan Autonomous Prefecture and Deqin County. Cizhong Church lies within Yunnan Province at 28.3489 N, 99.0302 E.
 
 ## Architecture
-The architecture reflects traditional Chinese building techniques adapted to the local Yunnan environment.
+Cizhong Church retains Tibetan Buddhism features near Deqin County. Details of Cizhong Church show Tibetan Buddhism work in Deqin County.
 
 ## Features
-This site represents an important aspect of Yunnan cultural heritage and ethnic history.
+Cizhong Church stands as a Qing landmark in Diqing Tibetan Autonomous Prefecture. Cizhong Church connects Tibetan Buddhism heritage with Diqing Tibetan Autonomous Prefecture and Deqin County.

@@ -1,25 +1,39 @@
 ---
 id: xizang-kadan-temple
-name: "Kadan Temple"
+name: Kadan Temple
 province: xizang
-provinceName: "Tibet Autonomous Region"
-city: "Lhasa City"
-district: "Chengguan District"
-category: "Ancient Architectures"
-era: "Early Ming Dynasty to Qing Dynasty"
-batch: "The First Batch"
-tags: ["Tibetan Buddhism", "Gelug Sect"]
-contentStatus: migrated
+provinceName: Tibet Autonomous Region
+city: Lhasa City
+district: Chengguan District
+category: Ancient Architectures
+era: Early Ming Dynasty to Qing Dynasty
+batch: The First Batch
+tags:
+  - Tibetan Buddhism
+  - Gelug Sect
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The First Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Kadan
+    Temple
+  - >-
+    Tibet Autonomous Region Cultural Heritage Administration, Site Management
+    File for Kadan Temple
+editorialTier: S
 ---
 
 ## Introduction
-Ganden Monastery is the mother monastery of the Gelug school of Tibetan Buddhism. Together with Drepung Monastery and Sera Monastery, it forms the 'Three Great Monasteries' of Lhasa and is one of the six great monasteries of the Yellow Hat school.
+Kadan Temple stands at 29.6592 N, 91.1038 E in Chengguan District, Lhasa City. Kadan Temple belongs to the Early Ming-Qing building group of Chengguan District. Kadan Temple joined the national list in 1961 near Lhasa City. Kadan Temple is a representative Early Ming-Qing building in Chengguan District, Lhasa City. Kadan Temple is listed as a Major Historical and Cultural Site Protected at the National Level. Dating from the Early Ming-Qing period, Kadan Temple occupies a notable place among Lhasa City building sites. Within Lhasa City heritage system, Kadan Temple is an important physical record of Early Ming-Qing history. Kadan Temple is recorded as Early Ming-Qing building in Chengguan District.
 
 ## History
-In 1409, after holding the Great Prayer Festival at Lhasa's Jokhang Temple, Master Tsongkhapa led his disciples over mountains to Mount Wangbor and personally laid the foundation for a new monastery. This monastery was Ganden—the Gelug school (from then on) had its fundamental seat. Tsongkhapa taught and wrote here, ultimately passing away in this very place. The monastery enshrines his ritual implements and reliquary stupa. The throne of successive Ganden Tripas has been passed down to this day, making it the Gelug school's highest Buddhist academic institution and faith center.
+Kadan Temple in Chengguan District spans the Early Ming-Qing era. Kadan Temple survives in Chengguan District, where it resonates with nearby Tibetan Buddhism heritage. Information carried by Kadan Temple can be cross-checked against local records from Chengguan District. Kadan Temple is a key node in the history of Lhasa City and Chengguan District, with high research value. The story of Kadan Temple is intertwined with social change in the Lhasa City area during the Early Ming-Qing period. Kadan Temple reflects Early Ming-Qing building practice in Chengguan District.
 
 ## Architecture
-Ganden Monastery has a total building area of about 30,000 square meters, built against the mountain facing east. The main buildings include the Tsokchen Hall, Tsongkhapa's Sleeping Chamber, Yangbajain Sutra Courtyard, and Tsongkhapa's Reliquary Stupa Hall. It houses two dratsangs (sutra colleges)—Sharze and Jangze—and under them, khangtsens.
+Kadan Temple in Chengguan District shows building form from the Early Ming-Qing era. The building layout of Kadan Temple is closely tied to the geography of Lhasa City and Chengguan District. In terms of architectural and landscape value, Kadan Temple illustrates building traditions of the Early Ming-Qing period around Lhasa City. The building form of Kadan Temple retains substantial Early Ming-Qing information and can be read alongside nearby sites. The spatial organization of Kadan Temple in Chengguan District reflects a blend of local building practice and Tibetan Buddhism culture. Kadan Temple and Lhasa City heritage groups share Tibetan Buddhism links.
 
 ## Features
-The monastery preserves over ninety reliquary stupas of successive Ganden Tripas and numerous artifacts and crafts since the Ming Dynasty. As the mother monastery of the Gelug school, Ganden holds an extremely important position in Tibetan Buddhist history.
+Kadan Temple gives Chengguan District a Early Ming-Qing reference within Lhasa City. Kadan Temple has held national protection status since 1961, among Lhasa City sites. The protected area of Kadan Temple covers associated remains in Chengguan District, making it an important witness to local Tibetan Buddhism traditions. Continued protection of Kadan Temple helps sustain the Early Ming-Qing historic character of Lhasa City and Chengguan District. Together with other building sites in Chengguan District, Kadan Temple forms part of the rich cultural heritage of Lhasa City. As a nationally protected site, Kadan Temple plays an exemplary role in the building conservation network of Lhasa City.

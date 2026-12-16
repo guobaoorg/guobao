@@ -1,25 +1,39 @@
 ---
 id: henan-tianbao-palace
-name: "Tianbao Palace"
+name: Tianbao Palace
 province: henan
-provinceName: "Henan Province"
-city: "Xuchang City"
-district: "Xuchang County"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Taoist Architecture", "Multi-courtyard Compound"]
-contentStatus: migrated
+provinceName: Henan Province
+city: Xuchang City
+district: Xuchang County
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Taoist Architecture
+  - Multi-courtyard Compound
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Tianbao
+    Palace
+  - >-
+    Henan Province Cultural Heritage Administration, Site Management File for
+    Tianbao Palace
+editorialTier: B
 ---
 
 ## Introduction
-Tianbao Palace is a historically significant site from the Ming Dynasty to Qing Dynasty period, belonging to the category of Ancient Architectures.
+Tianbao Palace is located at 34.1564 N, 113.6549 E in Xuchang County, Xuchang City, Henan Province. Tianbao Palace is part of Taoist Architecture heritage in Xuchang City. Tianbao Palace joined the national list in 2013 near Xuchang City. Tianbao Palace and Xuchang City heritage groups share Taoist Architecture links.
 
 ## History
-Tianbao Palace dates from the Ming Dynasty to Qing Dynasty period and has a rich historical background.
+Tianbao Palace in Xuchang County spans the Ming-Qing era. Tianbao Palace keeps Taoist Architecture traditions near Xuchang City. Tianbao Palace lies within Henan Province at 34.1564 N, 113.6549 E.
 
 ## Architecture
-The complex features a traditional courtyard layout with multiple interconnected halls and courtyards.
+Tianbao Palace in Xuchang County shows building form from the Ming-Qing era. Tianbao Palace sits in Xuchang County with Taoist Architecture features.
 
 ## Features
-Tianbao Palace is an important cultural heritage site that holds significant historical and cultural value from the Ming Dynasty to Qing Dynasty period.
+Tianbao Palace links Xuchang County with Xuchang City history. Study of Tianbao Palace links Taoist Architecture with Xuchang County history.

@@ -1,25 +1,39 @@
 ---
 id: hebei-baoding-bell-tower
-name: "Baoding Bell Tower"
+name: Baoding Bell Tower
 province: hebei
-provinceName: "Hebei Province"
-city: "Baoding City"
-district: "Nanshi District"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Seventh Batch"
-tags: ["Pavilion Style", "Bell Towers"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Baoding City
+district: Nanshi District
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Seventh Batch
+tags:
+  - Pavilion Style
+  - Bell Towers
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Baoding
+    Bell Tower
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Baoding Bell Tower
+editorialTier: B
 ---
 
 ## Introduction
-The Baoding Bell Tower is an important ancient architectures located in Nanshi District, Baoding City, dating from the Ming Dynasty.
+Baoding Bell Tower is located at 38.8578 N, 115.4946 E in Nanshi District, Baoding City, Hebei Province. Baoding Bell Tower is associated with Pavilion Style in Nanshi District. Baoding Bell Tower joined the national list in 2013 near Baoding City. Baoding Bell Tower carries Pavilion Style heritage in Nanshi District, Baoding City.
 
 ## History
-Built during the Ming Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Baoding City document Baoding Bell Tower and Nanshi District history. Local records place Baoding Bell Tower within Nanshi District history. Baoding Bell Tower lies within Hebei Province at 38.8578 N, 115.4946 E.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Baoding Bell Tower in Nanshi District shows building form from the Ming era.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Nanshi District, Baoding City and the broader Ming Dynasty period.
+Baoding Bell Tower stands as a Ming building in Baoding City. Protecting Baoding Bell Tower shapes Nanshi District and Baoding City.

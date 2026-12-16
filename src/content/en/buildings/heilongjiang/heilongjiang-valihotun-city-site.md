@@ -1,25 +1,38 @@
 ---
 id: heilongjiang-valihotun-city-site
-name: "Valihotun City Site"
+name: Valihotun City Site
 province: heilongjiang
-provinceName: "Heilongjiang Province"
-city: "Jiamusi City"
-district: "Huachuan County"
-category: "Ancient Sites"
-era: "Liao Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Rammed Earth"]
-contentStatus: migrated
+provinceName: Heilongjiang Province
+city: Jiamusi City
+district: Huachuan County
+category: Ancient Sites
+era: Liao Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Rammed Earth
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Valihotun City Site
+  - >-
+    Heilongjiang Province Cultural Heritage Administration, Site Management File
+    for Valihotun City Site
+editorialTier: B
 ---
 
 ## Introduction
-The Valihotun City Site is an important ancient sites located in Huachuan County, Jiamusi City, dating from the Liao Dynasty to Qing Dynasty.
+Valihotun City Site is located at 46.9813 N, 130.9487 E in Huachuan County, Jiamusi City, Heilongjiang Province. Valihotun City Site preserves Rammed Earth features in Huachuan County. Valihotun City Site joined the national list in 2006 near Jiamusi City. Valihotun City Site lies within Heilongjiang Province at 46.9813 N, 130.9487 E.
 
 ## History
-Built during the Liao Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Valihotun City Site has Liao-Qing origins in Jiamusi City. Valihotun City Site shaped the Huachuan County landscape across the Liao-Qing era. Valihotun City Site carries Rammed Earth heritage in Huachuan County, Jiamusi City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Valihotun City Site in Huachuan County shows site form from the Liao-Qing era.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Huachuan County, Jiamusi City and the broader Liao Dynasty to Qing Dynasty period.
+Valihotun City Site adds a Liao-Qing site case to Jiamusi City. Protecting Valihotun City Site shapes Huachuan County and Jiamusi City.

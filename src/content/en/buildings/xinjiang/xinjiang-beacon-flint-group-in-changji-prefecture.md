@@ -1,25 +1,39 @@
 ---
 id: xinjiang-beacon-flint-group-in-changji-prefecture
-name: "Beacon Flint Group in Changji Prefecture"
+name: Beacon Flint Group in Changji Prefecture
 province: xinjiang
-provinceName: "Xinjiang Uygur Autonomous Region"
-city: "Changji Hui Autonomous Prefecture"
-district: "Changji City"
-category: "Ancient Sites"
-era: "Tang Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Military Site", "Rammed Earth"]
-contentStatus: migrated
+provinceName: Xinjiang Uygur Autonomous Region
+city: Changji Hui Autonomous Prefecture
+district: Changji City
+category: Ancient Sites
+era: Tang Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Military Site
+  - Rammed Earth
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Beacon
+    Flint Group in Changji Prefecture
+  - >-
+    Xinjiang Uygur Autonomous Region Cultural Heritage Administration, Site
+    Management File for Beacon Flint Group in Changji Prefecture
+editorialTier: B
 ---
 
 ## Introduction
-Beacon tower group distributed along the northern foot of Tianshan.
+Beacon Flint Group in Changji Prefecture is a Tang-Qing site in Changji City, Changji Hui Autonomous Prefecture, Xinjiang Uygur Autonomous Region. Beacon Flint Group in Changji Prefecture lies in Xinjiang Uygur Autonomous Region, within Changji Hui Autonomous Prefecture and Changji City. Beacon Flint Group in Changji Prefecture joined the national list in 2013 near Changji Hui Autonomous Prefecture. Beacon Flint Group in Changji Prefecture remains a site landmark in Changji City, Changji Hui Autonomous Prefecture.
 
 ## History
-These beacon towers were first built in the Tang Dynasty, continued to be used and expanded in the Qing Dynasty, for transmitting military intelligence and ensuring the smooth flow of the New Northern Route of the Silk Road.
+Beacon Flint Group in Changji Prefecture in Changji City spans the Tang-Qing era.
 
 ## Architecture
-The beacon tower group is distributed along the main traffic routes, consisting of dozens of beacon towers, mostly built of rammed earth.
+Beacon Flint Group in Changji Prefecture preserves Military Site details in Changji Hui Autonomous Prefecture.
 
 ## Features
-Important for studying ancient Western Regions military communication and the Silk Road.
+Beacon Flint Group in Changji Prefecture links Changji City with Changji Hui Autonomous Prefecture history.

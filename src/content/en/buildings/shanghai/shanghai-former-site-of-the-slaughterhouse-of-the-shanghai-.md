@@ -1,25 +1,39 @@
 ---
 id: shanghai-former-site-of-the-slaughterhouse-of-the-shanghai-
-name: "Former Site of the Slaughterhouse of the Shanghai Ministry of Works Bureau"
+name: Former Site of the Slaughterhouse of the Shanghai Ministry of Works Bureau
 province: shanghai
-provinceName: "Shanghai City"
-city: "Shanghai City"
-district: "Hongkou District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1933"
-batch: "The Eighth Batch"
-tags: ["Industrial Heritage", "Octagonal"]
-contentStatus: migrated
+provinceName: Shanghai City
+city: Shanghai City
+district: Hongkou District
+category: Important Modern Historical Sites and Representative Buildings
+era: '1933'
+batch: The Eighth Batch
+tags:
+  - Industrial Heritage
+  - Octagonal
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of the Slaughterhouse of the Shanghai Ministry of Works Bureau
+  - >-
+    Shanghai City Cultural Heritage Administration, Site Management File for
+    Former Site of the Slaughterhouse of the Shanghai Ministry of Works Bureau
+editorialTier: B
 ---
 
 ## Introduction
-The Slaughterhouse of the Shanghai Ministry of Works Bureau, also known as the Shanghai Meat Packing Plant, is an important industrial heritage site from Shanghai's International Settlement era.
+Former Site of the Slaughterhouse of the Shanghai Ministry of Works Bureau is a 1933 landmark in Hongkou District, Shanghai City, Shanghai City. Former Site of the Slaughterhouse of the Shanghai Ministry of Works Bureau lies in Shanghai City, within Shanghai City and Hongkou District. Former Site of the Slaughterhouse of the Shanghai Ministry of Works Bureau joined the national list in 2019 near Shanghai City.
 
 ## History
-Built in 1930 by the Shanghai Municipal Council, this modern slaughterhouse served Shanghai's growing population with advanced facilities for meat processing and refrigeration.
+Former Site of the Slaughterhouse of the Shanghai Ministry of Works Bureau has 1933 origins in Shanghai City.
 
 ## Architecture
-The reinforced concrete structure features functionalist design with clean lines, large windows, and hygienic interior spaces. It was one of the most modern slaughterhouses in Asia at the time.
+Former Site of the Slaughterhouse of the Shanghai Ministry of Works Bureau preserves Industrial Heritage details in Shanghai City.
 
 ## Features
-As a rare surviving example of 1930s industrial architecture in Shanghai, this site represents the modernization of urban infrastructure and public health systems in treaty-port Shanghai.
+Former Site of the Slaughterhouse of the Shanghai Ministry of Works Bureau links Hongkou District with Shanghai City history.

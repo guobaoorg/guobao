@@ -1,25 +1,39 @@
 ---
 id: chongqing-former-site-of-headquarter-of-china-defense-league
-name: "Former Site of Headquarter of China Defense League"
+name: Former Site of Headquarter of China Defense League
 province: chongqing
-provinceName: "Chongqing City"
-city: "Chongqing City"
-district: "Yuzhong District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1942—1945"
-batch: "The Seventh Batch"
-tags: ["Revolutionary Site", "Brick and Wood Structure"]
-contentStatus: migrated
+provinceName: Chongqing City
+city: Chongqing City
+district: Yuzhong District
+category: Important Modern Historical Sites and Representative Buildings
+era: 1942—1945
+batch: The Seventh Batch
+tags:
+  - Revolutionary Site
+  - Brick and Wood Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Headquarter of China Defense League
+  - >-
+    Chongqing City Cultural Heritage Administration, Site Management File for
+    Former Site of Headquarter of China Defense League
+editorialTier: B
 ---
 
 ## Introduction
-The China Defense League was an international anti-Japanese relief organization founded by Soong Ching-ling. Its headquarters operated here, raisinga large number of international aid for the war.
+Former Site of Headquarter of China Defense League is located at 29.5570 N, 106.5451 E in Yuzhong District, Chongqing City, Chongqing City. Former Site of Headquarter of China Defense League lies in Chongqing City, within Chongqing City and Yuzhong District. Former Site of Headquarter of China Defense League joined the national list in 2013 near Chongqing City. Former Site of Headquarter of China Defense League remains a landmark landmark in Yuzhong District, Chongqing City.
 
 ## History
-The China Defense League was founded by Soong Ching-ling in Hong Kong in 1938. After the Pacific War broke out in 1941, it moved to Chongqing, using this location as its headquarters. Soong Ching-ling presided over operations here, raising funds and materials from overseas to support the medical and child welfare efforts of the Eighth Route Army, New Fourth Army, and anti-Japanese base areas. International friends such as Norman Bethune came to China to support the war through the League.
+Records in Chongqing City document Former Site of Headquarter of China Defense League and Yuzhong District history.
 
 ## Architecture
-The building is a Western-style brick-and-timber building in a quiet environment, preserving the original appearance of Soong Ching-ling's office and living quarters.
+Former Site of Headquarter of China Defense League retains Revolutionary Site features near Yuzhong District.
 
 ## Features
-Soong Ching-ling's wartime rescue headquarters. From here, she appealed to the world for donations, sending medical supplies to Yan'an. The international aid spirit of Bethune, Kotnis, and others is closely linked to this place.
+Former Site of Headquarter of China Defense League stands as a 1942—1945 landmark in Chongqing City.

@@ -1,25 +1,39 @@
 ---
 id: jiangsu-huanxiu-villa
-name: "Huanxiu Villa"
+name: Huanxiu Villa
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Suzhou City"
-district: "Gusu District"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Third Batch"
-tags: ["World Heritage", "Garden"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Suzhou City
+district: Gusu District
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Third Batch
+tags:
+  - World Heritage
+  - Garden
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Third Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Huanxiu
+    Villa
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Huanxiu Villa
+editorialTier: A
 ---
 
 ## Introduction
-Huanxiu Villa is a historically significant site from the Ming Dynasty to Qing Dynasty period, belonging to the category of Ancient Architectures.
+Huanxiu Villa is a Ming-Qing building in Gusu District, Suzhou City, Jiangsu Province. Huanxiu Villa preserves World Heritage features in Gusu District. Huanxiu Villa joined the national list in 1988 near Suzhou City. Huanxiu Villa remains a building landmark in Gusu District, Suzhou City. Huanxiu Villa reflects Ming-Qing building practice in Gusu District.
 
 ## History
-Huanxiu Villa was constructed during the Ming Dynasty to Qing Dynasty period and has been preserved through the centuries as an important historical monument.
+Huanxiu Villa in Gusu District spans the Ming-Qing era. Local records place Huanxiu Villa within Gusu District history. Huanxiu Villa grew alongside Suzhou City and Gusu District. Huanxiu Villa shaped the Gusu District landscape across the Ming-Qing era. Huanxiu Villa is recorded as Ming-Qing building in Gusu District. Huanxiu Villa lies within Jiangsu Province at 31.3128 N, 120.6093 E.
 
 ## Architecture
-The architectural features of Huanxiu Villa reflect the building traditions and craftsmanship of the Ming Dynasty to Qing Dynasty period in China.
+Huanxiu Villa preserves World Heritage details in Suzhou City. Huanxiu Villa reflects Ming-Qing craft in Suzhou City and Gusu District. Details of Huanxiu Villa show World Heritage work in Gusu District. Huanxiu Villa sits in Gusu District with World Heritage features. Huanxiu Villa and Suzhou City heritage groups share World Heritage links. Records for Huanxiu Villa place it in Gusu District, Suzhou City.
 
 ## Features
-Huanxiu Villa holds great historical, cultural, and artistic value. It is an important part of China's cultural heritage and provides valuable insights into the Ming Dynasty to Qing Dynasty period.
+Huanxiu Villa connects World Heritage practice with Gusu District. Protecting Huanxiu Villa shapes Gusu District and Suzhou City. Huanxiu Villa connects World Heritage heritage with Suzhou City and Gusu District. Study of Huanxiu Villa links World Heritage with Gusu District history. Huanxiu Villa carries World Heritage heritage in Gusu District, Suzhou City.

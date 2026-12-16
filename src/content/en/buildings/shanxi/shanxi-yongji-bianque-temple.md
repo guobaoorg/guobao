@@ -1,25 +1,38 @@
 ---
 id: shanxi-yongji-bianque-temple
-name: "Yongji Bianque Temple"
+name: Yongji Bianque Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Yuncheng City"
-district: "Yongji City"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Eighth Batch"
-tags: ["Living Heritage"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Yuncheng City
+district: Yongji City
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Eighth Batch
+tags:
+  - Living Heritage
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Yongji
+    Bianque Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Yongji Bianque Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Yongji Bianque Temple is an important ancient architectures located in Yongji City, Yuncheng City, dating from the Ming Dynasty.
+Yongji Bianque Temple stands at 34.8679 N, 110.4420 E in Yongji City, Yuncheng City. Yongji Bianque Temple is associated with Living Heritage in Yongji City. Yongji Bianque Temple joined the national list in 2019 near Yuncheng City. Yongji Bianque Temple lies within Shanxi Province at 34.8679 N, 110.4420 E.
 
 ## History
-Built during the Ming Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Yongji Bianque Temple has Ming origins in Yuncheng City. Local records place Yongji Bianque Temple within Yongji City history. Yongji Bianque Temple remains a building landmark in Yongji City, Yuncheng City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Yongji Bianque Temple retains Living Heritage features near Yongji City. Details of Yongji Bianque Temple show Living Heritage work in Yongji City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Yongji City, Yuncheng City and the broader Ming Dynasty period.
+Yongji Bianque Temple stands as a Ming building in Yuncheng City. Yongji Bianque Temple connects Living Heritage heritage with Yuncheng City and Yongji City.

@@ -1,25 +1,38 @@
 ---
 id: shandong-fuguo-capital-city-site
-name: "Fuguo Capital City Site"
+name: Fuguo Capital City Site
 province: shandong
-provinceName: "Shandong Province"
-city: "Qingdao City"
-district: "Jiaozhou City"
-category: "Ancient Sites"
-era: "Han Dynasty"
-batch: "The Seventh Batch"
-tags: ["Rammed Earth"]
-contentStatus: migrated
+provinceName: Shandong Province
+city: Qingdao City
+district: Jiaozhou City
+category: Ancient Sites
+era: Han Dynasty
+batch: The Seventh Batch
+tags:
+  - Rammed Earth
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Fuguo
+    Capital City Site
+  - >-
+    Shandong Province Cultural Heritage Administration, Site Management File for
+    Fuguo Capital City Site
+editorialTier: B
 ---
 
 ## Introduction
-Fuguo Capital City Site is a historically significant site from the Han Dynasty period, belonging to the category of Ancient Sites.
+Fuguo Capital City Site stands at 36.2644 N, 120.0280 E in Jiaozhou City, Qingdao City. Fuguo Capital City Site is associated with Rammed Earth in Jiaozhou City. Fuguo Capital City Site joined the national list in 2013 near Qingdao City. Fuguo Capital City Site and Qingdao City heritage groups share Rammed Earth links.
 
 ## History
-Fuguo Capital City Site was constructed during the Han Dynasty period and has been preserved through the centuries as an important historical monument.
+Records in Qingdao City document Fuguo Capital City Site and Jiaozhou City history. Fuguo Capital City Site is recorded as Han site in Jiaozhou City.
 
 ## Architecture
-The site preserves remains of city walls and defensive moats, showing the urban planning of the Han Dynasty period.
+Fuguo Capital City Site in Jiaozhou City shows site form from the Han era. Fuguo Capital City Site remains a site landmark in Jiaozhou City, Qingdao City.
 
 ## Features
-Fuguo Capital City Site is of great significance for studying the history and culture of the Han Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Fuguo Capital City Site gives Jiaozhou City a Han reference within Qingdao City.

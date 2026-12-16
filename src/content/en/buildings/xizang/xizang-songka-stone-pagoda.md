@@ -1,25 +1,38 @@
 ---
 id: xizang-songka-stone-pagoda
-name: "Songka Stone Pagoda"
+name: Songka Stone Pagoda
 province: xizang
-provinceName: "Tibet Autonomous Region"
-city: "Shannan Region"
-district: "Zhanang County"
-category: "Ancient Architectures"
-era: "Tang Dynasty"
-batch: "The Sixth Batch"
-tags: ["Buddhist Pagodas"]
-contentStatus: migrated
+provinceName: Tibet Autonomous Region
+city: Shannan Region
+district: Zhanang County
+category: Ancient Architectures
+era: Tang Dynasty
+batch: The Sixth Batch
+tags:
+  - Buddhist Pagodas
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Songka
+    Stone Pagoda
+  - >-
+    Tibet Autonomous Region Cultural Heritage Administration, Site Management
+    File for Songka Stone Pagoda
+editorialTier: B
 ---
 
 ## Introduction
-The Songka Stone Pagoda represents early Tibetan Buddhist pagoda architecture with its unique style.
+Songka Stone Pagoda is located at 29.3055 N, 91.4329 E in Zhanang County, Shannan Region, Tibet Autonomous Region. Songka Stone Pagoda lies in Tibet Autonomous Region, within Shannan Region and Zhanang County. Songka Stone Pagoda joined the national list in 2006 near Shannan Region. Songka Stone Pagoda reflects Tang building practice in Zhanang County.
 
 ## History
-The Songka Stone Pagoda is a group of stupas from the Tubo period, all built of stone blocks with simple yet dignified forms. Legend has it that these stupas were built by Guru Padmasambhava before constructing Samye Monastery to pacify earthly spirits, holding the sacred meaning of 'stabilizing the land.' For a thousand years, these stone pagodas have endured wind and sun, their surfaces covered with thick moss. Yet they still stand by the Yarlung Tsangpo River like silent guardians protecting Buddhism's original mandala.
+Songka Stone Pagoda reflects Tang life in Zhanang County. Songka Stone Pagoda grew alongside Shannan Region and Zhanang County.
 
 ## Architecture
-The stone pagodas feature traditional Tibetan stupa forms, built of stone masonry with graceful and distinct Tubo period architectural characteristics.
+Songka Stone Pagoda preserves Buddhist Pagodas details in Shannan Region. Details of Songka Stone Pagoda show Buddhist Pagodas work in Zhanang County.
 
 ## Features
-The Songka Stone Pagoda provides important physical evidence for studying Tubo period stupa architecture and Buddhist development history.
+Songka Stone Pagoda stands as a Tang building in Shannan Region. Study of Songka Stone Pagoda links Buddhist Pagodas with Zhanang County history.

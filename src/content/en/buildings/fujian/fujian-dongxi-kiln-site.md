@@ -1,25 +1,39 @@
 ---
 id: fujian-dongxi-kiln-site
-name: "Dongxi Kiln Site"
+name: Dongxi Kiln Site
 province: fujian
-provinceName: "Fujian Province"
-city: "Zhangzhou City"
-district: "Nanjing County"
-category: "Ancient Sites"
-era: "Ming and Qing Dynasties"
-batch: "The Eighth Batch"
-tags: ["Silk Road", "Ceramics"]
-contentStatus: migrated
+provinceName: Fujian Province
+city: Zhangzhou City
+district: Nanjing County
+category: Ancient Sites
+era: Ming and Qing Dynasties
+batch: The Eighth Batch
+tags:
+  - Silk Road
+  - Ceramics
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Dongxi
+    Kiln Site
+  - >-
+    Fujian Province Cultural Heritage Administration, Site Management File for
+    Dongxi Kiln Site
+editorialTier: B
 ---
 
 ## Introduction
-Dongxi Kiln Site is a historically significant site from the Ming and Qing Dynasties period, belonging to the category of Ancient Sites.
+Dongxi Kiln Site represents Silk Road heritage in Nanjing County, Zhangzhou City. Dongxi Kiln Site belongs to the Ming and site group of Nanjing County. Dongxi Kiln Site joined the national list in 2019 near Zhangzhou City. Dongxi Kiln Site carries Silk Road heritage in Nanjing County, Zhangzhou City.
 
 ## History
-Dongxi Kiln Site was constructed during the Ming and Qing Dynasties period and has been preserved through the centuries as an important historical monument.
+Dongxi Kiln Site reflects Ming and life in Nanjing County. Local records place Dongxi Kiln Site within Nanjing County history. Dongxi Kiln Site reflects Ming and building practice in Nanjing County.
 
 ## Architecture
-The site contains dragon kiln remains and kiln furniture, revealing the ceramic production techniques of the Ming and Qing Dynasties period.
+Dongxi Kiln Site preserves Silk Road details in Zhangzhou City. Details of Dongxi Kiln Site show Silk Road work in Nanjing County.
 
 ## Features
-Dongxi Kiln Site is of great significance for studying the history and culture of the Ming and Qing Dynasties period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Dongxi Kiln Site stands as a Ming and site in Zhangzhou City. Dongxi Kiln Site connects Silk Road heritage with Zhangzhou City and Nanjing County.

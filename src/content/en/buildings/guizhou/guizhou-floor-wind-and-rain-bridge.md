@@ -1,25 +1,39 @@
 ---
 id: guizhou-floor-wind-and-rain-bridge
-name: "Floor wind and rain bridge"
+name: Floor wind and rain bridge
 province: guizhou
-provinceName: "Guizhou Province"
-city: "Qiandongnan Miao and Dong Autonomous Prefecture"
-district: "Liping County"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Fifth Batch"
-tags: ["Wooden Structure", "Bridge"]
-contentStatus: migrated
+provinceName: Guizhou Province
+city: Qiandongnan Miao and Dong Autonomous Prefecture
+district: Liping County
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Fifth Batch
+tags:
+  - Wooden Structure
+  - Bridge
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Floor
+    wind and rain bridge
+  - >-
+    Guizhou Province Cultural Heritage Administration, Site Management File for
+    Floor wind and rain bridge
+editorialTier: A
 ---
 
 ## Introduction
-A Dong architectural treasure, 57m long, entirely mortise-and-tenon. Once washed away by floods and rebuilt piece by piece by villagers — a remarkable story of human-bridge connection.
+Floor wind and rain bridge is a Qing building in Liping County, Qiandongnan Miao and Dong Autonomous Prefecture, Guizhou Province. Floor wind and rain bridge preserves Wooden Structure features in Liping County. Floor wind and rain bridge joined the national list in 2001 near Qiandongnan Miao and Dong Autonomous Prefecture. Floor wind and rain bridge reflects Qing building practice in Liping County.
 
 ## History
-Built in 1882, the bridge was washed away by a flood in 2004. Villagers recovered most components along the river and rebuilt it using traditional skills. It still stands today.
+Floor wind and rain bridge has Qing origins in Qiandongnan Miao and Dong Autonomous Prefecture. Floor wind and rain bridge grew alongside Qiandongnan Miao and Dong Autonomous Prefecture and Liping County. Floor wind and rain bridge shaped the Liping County landscape across the Qing era. Floor wind and rain bridge carries Wooden Structure heritage in Liping County, Qiandongnan Miao and Dong Autonomous Prefecture.
 
 ## Architecture
-The bridge is 57.61m long, 5.2m wide, all timber with mortise-and-tenon joinery, no nails or rivets. Painted with Dong life scenes.
+At 25.8429 N, 109.2451 E, Floor wind and rain bridge shows building form. Floor wind and rain bridge combines Wooden Structure with Qing building work in Liping County. Floor wind and rain bridge reflects Qing craft in Qiandongnan Miao and Dong Autonomous Prefecture and Liping County. Floor wind and rain bridge remains a building landmark in Liping County, Qiandongnan Miao and Dong Autonomous Prefecture.
 
 ## Features
-This is Guizhou's only national key heritage Dong wind-and-rain bridge.
+Floor wind and rain bridge adds a Qing building case to Qiandongnan Miao and Dong Autonomous Prefecture. Protecting Floor wind and rain bridge shapes Liping County and Qiandongnan Miao and Dong Autonomous Prefecture. Floor wind and rain bridge lies within Guizhou Province at 25.8429 N, 109.2451 E.

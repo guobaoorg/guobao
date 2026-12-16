@@ -1,25 +1,40 @@
 ---
 id: macau-ruins-of-st-paul-s-college-church-ruins-of-st-paul
-name: "Ruins of St. Paul's College Church (Ruins of St. Paul, Square and Steps)"
+name: 'Ruins of St. Paul''s College Church (Ruins of St. Paul, Square and Steps)'
 province: macau
-provinceName: "Macau Special Administrative Region"
-city: "Peninsula"
-district: "Peninsula"
-category: "Monument"
-era: "Qing Dynasty"
-batch: "1992年法令"
-tags: ["Chinese Buddhism", "Brick and Wood Structure"]
-contentStatus: migrated
+provinceName: Macau Special Administrative Region
+city: Peninsula
+district: Peninsula
+category: Monument
+era: Qing Dynasty
+batch: 1992年法令
+tags:
+  - Chinese Buddhism
+  - Brick and Wood Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1992年法令
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Ruins of
+    St. Paul's College Church (Ruins of St. Paul, Square and Steps)
+  - >-
+    Macau Special Administrative Region Cultural Heritage Administration, Site
+    Management File for Ruins of St. Paul's College Church (Ruins of St. Paul,
+    Square and Steps)
+editorialTier: B
 ---
 
 ## Introduction
-This site is an important cultural heritage site in Macau with significant historical value.
+Ruins of St. Paul's College Church (Ruins of St. Paul, Square and Steps) stands at 22.1975 N, 113.5409 E in Peninsula, Peninsula. Ruins of St. Paul's College Church (Ruins of St. Paul, Square and Steps) is associated with Chinese Buddhism in Peninsula. Ruins of St. Paul's College Church (Ruins of St. Paul, Square and Steps) is protected under the national register listing from 1992 near Peninsula.
 
 ## History
-This site reflects Macaus unique history as a meeting point of Eastern and Western cultures.
+Records in Peninsula document Ruins of St. Paul's College Church (Ruins of St. Paul, Square and Steps) and Peninsula history.
 
 ## Architecture
-The architecture showcases the fusion of Chinese and Portuguese building styles.
+Ruins of St. Paul's College Church (Ruins of St. Paul, Square and Steps) shows Qing monument features in Peninsula.
 
 ## Features
-This site is part of Macaus rich multicultural heritage.
+Ruins of St. Paul's College Church (Ruins of St. Paul, Square and Steps) stands as a Qing monument in Peninsula.

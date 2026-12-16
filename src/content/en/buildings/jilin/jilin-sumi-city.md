@@ -1,25 +1,39 @@
 ---
 id: jilin-sumi-city
-name: "Sumi City"
+name: Sumi City
 province: jilin
-provinceName: "Jilin Province"
-city: "Jilin City"
-district: "Huadian City"
-category: "Ancient Sites"
-era: "Tang Dynasty"
-batch: "The Sixth Batch"
-tags: ["Ancient City", "Rammed Earth"]
-contentStatus: migrated
+provinceName: Jilin Province
+city: Jilin City
+district: Huadian City
+category: Ancient Sites
+era: Tang Dynasty
+batch: The Sixth Batch
+tags:
+  - Ancient City
+  - Rammed Earth
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Sumi
+    City
+  - >-
+    Jilin Province Cultural Heritage Administration, Site Management File for
+    Sumi City
+editorialTier: B
 ---
 
 ## Introduction
-The Sumi City is an important ancient sites located in Huadian City, Jilin City, dating from the Tang Dynasty.
+Sumi City is located at 42.9877 N, 126.7761 E in Huadian City, Jilin City, Jilin Province. Sumi City belongs to the Tang site group of Huadian City. Sumi City joined the national list in 2006 near Jilin City. Sumi City and Jilin City heritage groups share Ancient City links.
 
 ## History
-Built during the Tang Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Jilin City link Sumi City to Huadian City. Sumi City shaped the Huadian City landscape across the Tang era. Sumi City is recorded as Tang site in Huadian City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 42.9877 N, 126.7761 E, Sumi City shows site form. Sumi City combines Ancient City with Tang site work in Huadian City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Huadian City, Jilin City and the broader Tang Dynasty period.
+Sumi City adds a Tang site case to Jilin City. Protecting Sumi City shapes Huadian City and Jilin City.

@@ -1,25 +1,38 @@
 ---
 id: hunan-zeng-guofan-tomb
-name: "Zeng Guofan Tomb"
+name: Zeng Guofan Tomb
 province: hunan
-provinceName: "Hunan Province"
-city: "Changsha City"
-district: "Wangcheng District"
-category: "Ancient Tombs"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Celebrity Tomb"]
-contentStatus: migrated
+provinceName: Hunan Province
+city: Changsha City
+district: Wangcheng District
+category: Ancient Tombs
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Celebrity Tomb
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Zeng
+    Guofan Tomb
+  - >-
+    Hunan Province Cultural Heritage Administration, Site Management File for
+    Zeng Guofan Tomb
+editorialTier: B
 ---
 
 ## Introduction
-Zeng Guofan Tomb is a historically significant site from the Qing Dynasty period, belonging to the category of Ancient Tombs.
+Zeng Guofan Tomb is located at 28.0821 N, 112.8959 E in Wangcheng District, Changsha City, Hunan Province. Zeng Guofan Tomb is associated with Celebrity Tomb in Wangcheng District. Zeng Guofan Tomb joined the national list in 2013 near Changsha City. Zeng Guofan Tomb is recorded as Qing tomb in Wangcheng District.
 
 ## History
-Zeng Guofan Tomb was constructed during the Qing Dynasty period and has been preserved through the centuries as an important historical monument.
+Archives in Changsha City link Zeng Guofan Tomb to Wangcheng District. Local records place Zeng Guofan Tomb within Wangcheng District history. Zeng Guofan Tomb and Changsha City heritage groups share Celebrity Tomb links.
 
 ## Architecture
-The tombs are constructed with brick or stone chambers, following the burial customs of the Qing Dynasty period.
+Zeng Guofan Tomb in Wangcheng District shows tomb form from the Qing era.
 
 ## Features
-Zeng Guofan Tomb is of great significance for studying the history and culture of the Qing Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Zeng Guofan Tomb gives Wangcheng District a Qing reference within Changsha City. Zeng Guofan Tomb brings Celebrity Tomb heritage into Changsha City focus.

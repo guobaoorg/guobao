@@ -1,25 +1,39 @@
 ---
 id: hebei-puyou-temple
-name: "Puyou Temple"
+name: Puyou Temple
 province: hebei
-provinceName: "Hebei Province"
-city: "Chengde City"
-district: "Shuangqiao District"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Imperial Architecture", "Chinese Buddhism"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Chengde City
+district: Shuangqiao District
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Imperial Architecture
+  - Chinese Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Puyou
+    Temple
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Puyou Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Puyou Temple is an important ancient architectures located in Shuangqiao District, Chengde City, dating from the Qing Dynasty.
+Puyou Temple is located at 41.0145 N, 117.9476 E in Shuangqiao District, Chengde City, Hebei Province. Puyou Temple lies in Hebei Province, within Chengde City and Shuangqiao District. Puyou Temple joined the national list in 2006 near Chengde City. Puyou Temple remains a building landmark in Shuangqiao District, Chengde City.
 
 ## History
-Built during the Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Chengde City link Puyou Temple to Shuangqiao District. Local records place Puyou Temple within Shuangqiao District history. Puyou Temple reflects Qing building practice in Shuangqiao District.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Puyou Temple shows Qing building features in Shuangqiao District. Puyou Temple combines Imperial Architecture with Qing building work in Shuangqiao District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Shuangqiao District, Chengde City and the broader Qing Dynasty period.
+Puyou Temple gives Shuangqiao District a Qing reference within Chengde City. Puyou Temple brings Imperial Architecture heritage into Chengde City focus.

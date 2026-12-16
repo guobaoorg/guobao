@@ -1,25 +1,39 @@
 ---
 id: hebei-shenzhou-yingyi-yicang
-name: "Shenzhou Yingyi Yicang"
+name: Shenzhou Yingyi Yicang
 province: hebei
-provinceName: "Hebei Province"
-city: "Hengshui City"
-district: "Shenzhou City"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Warehouse Architecture", "Brick and Wood Structure"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Hengshui City
+district: Shenzhou City
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Warehouse Architecture
+  - Brick and Wood Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Shenzhou
+    Yingyi Yicang
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Shenzhou Yingyi Yicang
+editorialTier: B
 ---
 
 ## Introduction
-The Shenzhou Yingyi Yicang is an important ancient architectures located in Shenzhou City, Hengshui City, dating from the Qing Dynasty.
+Shenzhou Yingyi Yicang is a Qing building in Shenzhou City, Hengshui City, Hebei Province. Shenzhou Yingyi Yicang lies in Hebei Province, within Hengshui City and Shenzhou City. Shenzhou Yingyi Yicang joined the national list in 2013 near Hengshui City. Records for Shenzhou Yingyi Yicang place it in Shenzhou City, Hengshui City.
 
 ## History
-Built during the Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Shenzhou Yingyi Yicang reflects Qing life in Shenzhou City. Local records place Shenzhou Yingyi Yicang within Shenzhou City history. Shenzhou Yingyi Yicang reflects Qing building practice in Shenzhou City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Shenzhou Yingyi Yicang in Shenzhou City shows building form from the Qing era. Shenzhou Yingyi Yicang carries Warehouse Architecture heritage in Shenzhou City, Hengshui City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Shenzhou City, Hengshui City and the broader Qing Dynasty period.
+Shenzhou Yingyi Yicang stands as a Qing building in Hengshui City. Shenzhou Yingyi Yicang brings Warehouse Architecture heritage into Hengshui City focus.

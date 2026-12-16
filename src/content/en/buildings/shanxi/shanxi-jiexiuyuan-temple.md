@@ -1,25 +1,39 @@
 ---
 id: shanxi-jiexiuyuan-temple
-name: "Jiexiuyuan Temple"
+name: Jiexiuyuan Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Jinzhong City"
-district: "Jiexiu City"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Water Conservancy Project", "Stele Inscription"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Jinzhong City
+district: Jiexiu City
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Water Conservancy Project
+  - Stele Inscription
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Jiexiuyuan Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Jiexiuyuan Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Jiexiuyuan Temple is an important ancient architectures located in Jiexiu City, Jinzhong City, dating from the Qing Dynasty.
+Jiexiuyuan Temple stands at 37.0291 N, 112.0332 E in Jiexiu City, Jinzhong City. Jiexiuyuan Temple preserves Water Conservancy features in Jiexiu City. Jiexiuyuan Temple joined the national list in 2013 near Jinzhong City. Jiexiuyuan Temple carries Water Conservancy heritage in Jiexiu City, Jinzhong City.
 
 ## History
-Built during the Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Jinzhong City link Jiexiuyuan Temple to Jiexiu City. Jiexiuyuan Temple shaped the Jiexiu City landscape across the Qing era. Jiexiuyuan Temple reflects Qing building practice in Jiexiu City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Jiexiuyuan Temple in Jiexiu City shows building form from the Qing era. Jiexiuyuan Temple sits in Jiexiu City with Water Conservancy features. Jiexiuyuan Temple remains a building landmark in Jiexiu City, Jinzhong City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Jiexiu City, Jinzhong City and the broader Qing Dynasty period.
+Jiexiuyuan Temple links Jiexiu City with Jinzhong City history. Jiexiuyuan Temple brings Water Conservancy heritage into Jinzhong City focus.

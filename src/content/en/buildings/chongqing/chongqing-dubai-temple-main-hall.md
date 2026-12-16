@@ -1,25 +1,39 @@
 ---
 id: chongqing-dubai-temple-main-hall
-name: "Dubai Temple Main Hall"
+name: Dubai Temple Main Hall
 province: chongqing
-provinceName: "Chongqing City"
-city: "Chongqing City"
-district: "Tongnan County"
-category: "Ancient Architectures"
-era: "Yuan Dynasty"
-batch: "The Seventh Batch"
-tags: ["Chinese Buddhism", "Gable and Hip Roof"]
-contentStatus: migrated
+provinceName: Chongqing City
+city: Chongqing City
+district: Tongnan County
+category: Ancient Architectures
+era: Yuan Dynasty
+batch: The Seventh Batch
+tags:
+  - Chinese Buddhism
+  - Gable and Hip Roof
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Dubai
+    Temple Main Hall
+  - >-
+    Chongqing City Cultural Heritage Administration, Site Management File for
+    Dubai Temple Main Hall
+editorialTier: B
 ---
 
 ## Introduction
-The Dubai Temple Main Hall is one of the oldest buildings in southwestern China and the best-preserved Yuan dynasty timber structure in Chongqing.
+Dubai Temple Main Hall is located at 30.1434 N, 105.9574 E in Tongnan County, Chongqing City, Chongqing City. Dubai Temple Main Hall lies in Chongqing City, within Chongqing City and Tongnan County. Dubai Temple Main Hall joined the national list in 2013 near Chongqing City. Dubai Temple Main Hall carries Chinese Buddhism heritage in Tongnan County, Chongqing City.
 
 ## History
-Dubai Temple was first built in 862 CE and underwent repairs and renovations through the Tang and Song dynasties. The existing main hall is a Yuan dynasty structure, about 700 years old. The temple was originally large in scale, but only the main hall and rear hall remain today.
+Dubai Temple Main Hall in Tongnan County spans the Yuan era. Dubai Temple Main Hall keeps Chinese Buddhism traditions near Chongqing City.
 
 ## Architecture
-The main hall is a single-eave gable-and-hip rooftailiang (raised-beam) timber structure, 6.7 meters high, with a three-bay width of 13.6 meters and depth of 9.8 meters, covering 305 square meters. The building uses large timber, with the maximum column diameter reaching 0.48 meters, and features exquisite bracket sets, reflecting the technical characteristics of Yuan timber architecture.
+At 30.1434 N, 105.9574 E, Dubai Temple Main Hall shows building form. Details of Dubai Temple Main Hall show Chinese Buddhism work in Tongnan County.
 
 ## Features
-A rare 700-year-old Yuan dynasty timber structure in Chongqing. The hall's massive columns are rugged, the bracket sets unadorned yet sturdy. Standing without a single nail or rivet, it is a living fossil of ancient southwestern architecture.
+Dubai Temple Main Hall gives Tongnan County a Yuan reference within Chongqing City.

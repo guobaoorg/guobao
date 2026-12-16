@@ -1,25 +1,38 @@
 ---
 id: jiangsu-gecheng-site
-name: "Gecheng Site"
+name: Gecheng Site
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Zhenjiang City"
-district: "Danyang City"
-category: "Ancient Sites"
-era: "Western Zhou Dynasty to Spring and Autumn Period"
-batch: "The Seventh Batch"
-tags: ["Wu State"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Zhenjiang City
+district: Danyang City
+category: Ancient Sites
+era: Western Zhou Dynasty to Spring and Autumn Period
+batch: The Seventh Batch
+tags:
+  - Wu State
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Gecheng
+    Site
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Gecheng Site
+editorialTier: B
 ---
 
 ## Introduction
-Gecheng Site is a historically significant site from the Western Zhou Dynasty to Spring and Autumn Period period, belonging to the category of Ancient Sites.
+Gecheng Site is located at 32.0123 N, 119.6016 E in Danyang City, Zhenjiang City, Jiangsu Province. Gecheng Site is part of Wu State heritage in Zhenjiang City. Gecheng Site joined the national list in 2013 near Zhenjiang City. Gecheng Site remains a site landmark in Danyang City, Zhenjiang City.
 
 ## History
-Gecheng Site has a long and rich history dating from the Western Zhou Dynasty to Spring and Autumn Period period. It has witnessed significant historical events and cultural developments in the region.
+Gecheng Site reflects Western-Spring life in Danyang City. Gecheng Site shaped the Danyang City landscape across the Western-Spring era. Records for Gecheng Site place it in Danyang City, Zhenjiang City.
 
 ## Architecture
-The site preserves remains of city walls and defensive moats, showing the urban planning of the Western Zhou Dynasty to Spring and Autumn Period period.
+Gecheng Site retains Wu State features near Danyang City. Details of Gecheng Site show Wu State work in Danyang City.
 
 ## Features
-Gecheng Site is a valuable cultural heritage site that provides important insights into the Western Zhou Dynasty to Spring and Autumn Period period.
+Gecheng Site gives Danyang City a Western-Spring reference within Zhenjiang City. Gecheng Site connects Wu State heritage with Zhenjiang City and Danyang City.

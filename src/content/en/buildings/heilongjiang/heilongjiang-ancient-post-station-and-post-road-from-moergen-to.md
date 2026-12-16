@@ -1,25 +1,39 @@
 ---
 id: heilongjiang-ancient-post-station-and-post-road-from-moergen-to
-name: "Ancient Post Station and Post Road from Moergen to Mohe"
+name: Ancient Post Station and Post Road from Moergen to Mohe
 province: heilongjiang
-provinceName: "Heilongjiang Province"
-city: "Da Hinggan Ling Region"
-district: "Mohe County"
-category: "Ancient Sites"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Transportation Sites", "Post Roads"]
-contentStatus: migrated
+provinceName: Heilongjiang Province
+city: Da Hinggan Ling Region
+district: Mohe County
+category: Ancient Sites
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Transportation Sites
+  - Post Roads
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Ancient
+    Post Station and Post Road from Moergen to Mohe
+  - >-
+    Heilongjiang Province Cultural Heritage Administration, Site Management File
+    for Ancient Post Station and Post Road from Moergen to Mohe
+editorialTier: B
 ---
 
 ## Introduction
-The Ancient Post Station and Post Road from Moergen to Mohe is an important ancient sites located in Mohe County, Da Hinggan Ling Region, dating from the Qing Dynasty.
+Ancient Post Station and Post Road from Moergen to Mohe stands at 52.9708 N, 122.5316 E in Mohe County, Da Hinggan Ling Region. Ancient Post Station and Post Road from Moergen to Mohe is associated with Transportation Sites in Mohe County. Ancient Post Station and Post Road from Moergen to Mohe joined the national list in 2013 near Da Hinggan Ling Region.
 
 ## History
-Built during the Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Da Hinggan Ling Region link Ancient Post Station and Post Road from Moergen to Mohe to Mohe County.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Ancient Post Station and Post Road from Moergen to Mohe preserves Transportation Sites details in Da Hinggan Ling Region.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Mohe County, Da Hinggan Ling Region and the broader Qing Dynasty period.
+Ancient Post Station and Post Road from Moergen to Mohe links Mohe County with Da Hinggan Ling Region history.

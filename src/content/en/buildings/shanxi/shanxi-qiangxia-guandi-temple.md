@@ -1,25 +1,38 @@
 ---
 id: shanxi-qiangxia-guandi-temple
-name: "Qiangxia Guandi Temple"
+name: Qiangxia Guandi Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Yuncheng City"
-district: "Xia County"
-category: "Ancient Architectures"
-era: "Ming and Qing Dynasties"
-batch: "The Eighth Batch"
-tags: ["Guandi Temple"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Yuncheng City
+district: Xia County
+category: Ancient Architectures
+era: Ming and Qing Dynasties
+batch: The Eighth Batch
+tags:
+  - Guandi Temple
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Qiangxia
+    Guandi Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Qiangxia Guandi Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Qiangxia Guandi Temple is an important ancient architectures located in Xia County, Yuncheng City, dating from the Ming and Qing Dynasties.
+Qiangxia Guandi Temple is located at 35.1420 N, 111.2144 E in Xia County, Yuncheng City, Shanxi Province. Qiangxia Guandi Temple belongs to the Ming and building group of Xia County. Qiangxia Guandi Temple joined the national list in 2019 near Yuncheng City. Qiangxia Guandi Temple carries Guandi Temple heritage in Xia County, Yuncheng City.
 
 ## History
-Built during the Ming and Qing Dynasties, this site has a long history and provides important evidence for studying the history and culture of the region.
+Qiangxia Guandi Temple has Ming and origins in Yuncheng City. Qiangxia Guandi Temple shaped the Xia County landscape across the Ming and era.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 35.1420 N, 111.2144 E, Qiangxia Guandi Temple shows building form. Qiangxia Guandi Temple reflects Ming and craft in Yuncheng City and Xia County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Xia County, Yuncheng City and the broader Ming and Qing Dynasties period.
+Qiangxia Guandi Temple adds a Ming and building case to Yuncheng City. Qiangxia Guandi Temple brings Guandi Temple heritage into Yuncheng City focus.

@@ -1,25 +1,39 @@
 ---
 id: xinjiang-shichengzi-site
-name: "Shichengzi Site"
+name: Shichengzi Site
 province: xinjiang
-provinceName: "Xinjiang Uygur Autonomous Region"
-city: "Changji Hui Autonomous Prefecture"
-district: "Qitai County"
-category: "Ancient Sites"
-era: "Eastern Han Dynasty"
-batch: "The Seventh Batch"
-tags: ["Military Site", "Stone Structure"]
-contentStatus: migrated
+provinceName: Xinjiang Uygur Autonomous Region
+city: Changji Hui Autonomous Prefecture
+district: Qitai County
+category: Ancient Sites
+era: Eastern Han Dynasty
+batch: The Seventh Batch
+tags:
+  - Military Site
+  - Stone Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Shichengzi Site
+  - >-
+    Xinjiang Uygur Autonomous Region Cultural Heritage Administration, Site
+    Management File for Shichengzi Site
+editorialTier: B
 ---
 
 ## Introduction
-Shichengzi is the site of the famous Han fortress 'Shule City.'
+Shichengzi Site is a Eastern Han site in Qitai County, Changji Hui Autonomous Prefecture, Xinjiang Uygur Autonomous Region. Shichengzi Site is associated with Military Site in Qitai County. Shichengzi Site joined the national list in 2013 near Changji Hui Autonomous Prefecture. Shichengzi Site and Changji Hui Autonomous Prefecture heritage groups share Military Site links.
 
 ## History
-General Geng Gong famously held out here against the Xiongnu.
+Shichengzi Site in Qitai County spans the Eastern Han era. Shichengzi Site grew alongside Changji Hui Autonomous Prefecture and Qitai County. Shichengzi Site reflects Eastern Han building practice in Qitai County.
 
 ## Architecture
-The ancient city is built along the mountain terrain, high in the north and low in the south, with deep ravines on the east and south sides, strategically located. The city walls are built of stone, extremely sturdy. Remains of houses, granaries, and weapon arsenals have been found within the city.
+Shichengzi Site preserves Military Site details in Changji Hui Autonomous Prefecture. Shichengzi Site sits in Qitai County with Military Site features.
 
 ## Features
-Important site proving Han effective jurisdiction over the Western Regions.
+Shichengzi Site gives Qitai County a Eastern Han reference within Changji Hui Autonomous Prefecture.

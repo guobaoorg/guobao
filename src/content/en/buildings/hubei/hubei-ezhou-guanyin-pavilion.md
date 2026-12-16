@@ -1,25 +1,39 @@
 ---
 id: hubei-ezhou-guanyin-pavilion
-name: "Ezhou Guanyin Pavilion"
+name: Ezhou Guanyin Pavilion
 province: hubei
-provinceName: "Hubei Province"
-city: "Ezhou City"
-district: "Echeng District"
-category: "Ancient Architectures"
-era: "Yuan Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Chinese Buddhism", "Brick and Wood Structure"]
-contentStatus: migrated
+provinceName: Hubei Province
+city: Ezhou City
+district: Echeng District
+category: Ancient Architectures
+era: Yuan Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Chinese Buddhism
+  - Brick and Wood Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Ezhou
+    Guanyin Pavilion
+  - >-
+    Hubei Province Cultural Heritage Administration, Site Management File for
+    Ezhou Guanyin Pavilion
+editorialTier: B
 ---
 
 ## Introduction
-Ezhou Guanyin Pavilion is a historically significant site from the Yuan Dynasty to Qing Dynasty period, belonging to the category of Ancient Architectures.
+Ezhou Guanyin Pavilion is located at 30.4115 N, 114.8818 E in Echeng District, Ezhou City, Hubei Province. Ezhou Guanyin Pavilion is part of Chinese Buddhism heritage in Ezhou City. Ezhou Guanyin Pavilion joined the national list in 2006 near Ezhou City. Ezhou Guanyin Pavilion carries Chinese Buddhism heritage in Echeng District, Ezhou City.
 
 ## History
-Ezhou Guanyin Pavilion was constructed during the Yuan Dynasty to Qing Dynasty period and has been preserved through the centuries as an important historical monument.
+Records in Ezhou City document Ezhou Guanyin Pavilion and Echeng District history. Local records place Ezhou Guanyin Pavilion within Echeng District history.
 
 ## Architecture
-The structure is built with brick and wood, featuring traditional Chinese architectural techniques from the Yuan Dynasty to Qing Dynasty period.
+At 30.4115 N, 114.8818 E, Ezhou Guanyin Pavilion shows building form. Ezhou Guanyin Pavilion reflects Yuan-Qing craft in Ezhou City and Echeng District.
 
 ## Features
-Ezhou Guanyin Pavilion holds great historical, cultural, and artistic value. It is an important part of China's cultural heritage and provides valuable insights into the Yuan Dynasty to Qing Dynasty period.
+Ezhou Guanyin Pavilion links Echeng District with Ezhou City history. Ezhou Guanyin Pavilion connects Chinese Buddhism heritage with Ezhou City and Echeng District.

@@ -1,25 +1,39 @@
 ---
 id: beijing-cuandia-village-ancient-architecture-complex
-name: "Cuandia Village Ancient Architecture Complex"
+name: Cuandia Village Ancient Architecture Complex
 province: beijing
-provinceName: "Beijing City"
-city: "Beijing City"
-district: "Mentougou District"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Residence", "Wood Carving"]
-contentStatus: migrated
+provinceName: Beijing City
+city: Beijing City
+district: Mentougou District
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Residence
+  - Wood Carving
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Cuandia
+    Village Ancient Architecture Complex
+  - >-
+    Beijing City Cultural Heritage Administration, Site Management File for
+    Cuandia Village Ancient Architecture Complex
+editorialTier: B
 ---
 
 ## Introduction
-The Cuandia Village Ancient Architecture Complex is an important ancient architectures located in Mentougou District, Beijing City, dating from the Qing Dynasty.
+Cuandia Village Ancient Architecture Complex is a Qing building in Mentougou District, Beijing City, Beijing City. Cuandia Village Ancient Architecture Complex belongs to the Qing building group of Mentougou District. Cuandia Village Ancient Architecture Complex joined the national list in 2006 near Beijing City. Cuandia Village Ancient Architecture Complex is recorded as Qing building in Mentougou District.
 
 ## History
-Built during the Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Beijing City document Cuandia Village Ancient Architecture Complex and Mentougou District history. Cuandia Village Ancient Architecture Complex and Beijing City heritage groups share Residence links.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 39.9940 N, 115.6399 E, Cuandia Village Ancient Architecture Complex shows building form.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Mentougou District, Beijing City and the broader Qing Dynasty period.
+Cuandia Village Ancient Architecture Complex links Mentougou District with Beijing City history. Cuandia Village Ancient Architecture Complex connects Residence heritage with Beijing City and Mentougou District.

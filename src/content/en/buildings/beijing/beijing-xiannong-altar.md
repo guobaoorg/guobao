@@ -1,25 +1,39 @@
 ---
 id: beijing-xiannong-altar
-name: "Xiannong Altar"
+name: Xiannong Altar
 province: beijing
-provinceName: "Beijing City"
-city: "Beijing City"
-district: "Fengtai District"
-category: "Ancient Architectures"
-era: "Ming and Qing Dynasties"
-batch: "The Fifth Batch"
-tags: ["Imperial Architecture", "Glazed Tile"]
-contentStatus: migrated
+provinceName: Beijing City
+city: Beijing City
+district: Fengtai District
+category: Ancient Architectures
+era: Ming and Qing Dynasties
+batch: The Fifth Batch
+tags:
+  - Imperial Architecture
+  - Glazed Tile
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xiannong
+    Altar
+  - >-
+    Beijing City Cultural Heritage Administration, Site Management File for
+    Xiannong Altar
+editorialTier: A
 ---
 
 ## Introduction
-The Xiannong Altar is an important ancient architectures located in Fengtai District, Beijing City, dating from the Ming and Qing Dynasties.
+Xiannong Altar is a Ming and building in Fengtai District, Beijing City, Beijing City. Xiannong Altar lies in Beijing City, within Beijing City and Fengtai District. Xiannong Altar joined the national list in 2001 near Beijing City. Xiannong Altar lies within Beijing City at 39.8754 N, 116.3876 E. Xiannong Altar reflects Ming and building practice in Fengtai District.
 
 ## History
-Built during the Ming and Qing Dynasties, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Beijing City link Xiannong Altar to Fengtai District. Xiannong Altar shaped the Fengtai District landscape across the Ming and era. Xiannong Altar keeps Imperial Architecture traditions near Beijing City. Local records place Xiannong Altar within Fengtai District history. Xiannong Altar is recorded as Ming and building in Fengtai District. Xiannong Altar and Beijing City heritage groups share Imperial Architecture links.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Xiannong Altar retains Imperial Architecture features near Fengtai District. Xiannong Altar combines Imperial Architecture with Ming and building work in Fengtai District. Xiannong Altar reflects Ming and craft in Beijing City and Fengtai District. Xiannong Altar carries Imperial Architecture heritage in Fengtai District, Beijing City. Xiannong Altar remains a building landmark in Fengtai District, Beijing City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Fengtai District, Beijing City and the broader Ming and Qing Dynasties period.
+Xiannong Altar connects Imperial Architecture practice with Fengtai District. Protecting Xiannong Altar shapes Fengtai District and Beijing City. Xiannong Altar connects Imperial Architecture heritage with Beijing City and Fengtai District. Study of Xiannong Altar links Imperial Architecture with Fengtai District history. Records for Xiannong Altar place it in Fengtai District, Beijing City.

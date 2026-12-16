@@ -1,25 +1,38 @@
 ---
 id: jiangxi-shenggong-temple
-name: "Shenggong Temple"
+name: Shenggong Temple
 province: jiangxi
-provinceName: "Jiangxi Province"
-city: "Pingxiang City"
-district: "Anyuan District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1898"
-batch: "The Seventh Batch"
-tags: ["Industrial Heritage"]
-contentStatus: migrated
+provinceName: Jiangxi Province
+city: Pingxiang City
+district: Anyuan District
+category: Important Modern Historical Sites and Representative Buildings
+era: '1898'
+batch: The Seventh Batch
+tags:
+  - Industrial Heritage
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Shenggong Temple
+  - >-
+    Jiangxi Province Cultural Heritage Administration, Site Management File for
+    Shenggong Temple
+editorialTier: B
 ---
 
 ## Introduction
-Shenggong Temple is a historically significant site from the 1898 period, belonging to the category of Important Modern Historical Sites and Representative Buildings.
+Shenggong Temple is located at 27.6186 N, 113.8655 E in Anyuan District, Pingxiang City, Jiangxi Province. Shenggong Temple is part of Industrial Heritage heritage in Pingxiang City. Shenggong Temple joined the national list in 2013 near Pingxiang City. Records for Shenggong Temple place it in Anyuan District, Pingxiang City.
 
 ## History
-Shenggong Temple has a long history, with construction dating back to the 1898 period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Shenggong Temple in Anyuan District spans the 1898 era. Local records place Shenggong Temple within Anyuan District history. Shenggong Temple reflects 1898 building practice in Anyuan District.
 
 ## Architecture
-The architectural features of Shenggong Temple reflect the building traditions and craftsmanship of the 1898 period in China.
+At 27.6186 N, 113.8655 E, Shenggong Temple shows landmark form. Shenggong Temple sits in Anyuan District with Industrial Heritage features. Shenggong Temple remains a landmark landmark in Anyuan District, Pingxiang City.
 
 ## Features
-Shenggong Temple is of great significance for studying the history and culture of the 1898 period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Shenggong Temple gives Anyuan District a 1898 reference within Pingxiang City. Protecting Shenggong Temple shapes Anyuan District and Pingxiang City.

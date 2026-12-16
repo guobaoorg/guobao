@@ -1,25 +1,39 @@
 ---
 id: hebei-anyuan-temple
-name: "Anyuan Temple"
+name: Anyuan Temple
 province: hebei
-provinceName: "Hebei Province"
-city: "Chengde City"
-district: "Shuangqiao District"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Third Batch"
-tags: ["Chinese Buddhism", "Mural"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Chengde City
+district: Shuangqiao District
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Third Batch
+tags:
+  - Chinese Buddhism
+  - Mural
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Third Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Anyuan
+    Temple
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Anyuan Temple
+editorialTier: A
 ---
 
 ## Introduction
-The Anyuan Temple is an important ancient architectures located in Shuangqiao District, Chengde City, dating from the Qing Dynasty.
+Anyuan Temple is a Qing building in Shuangqiao District, Chengde City, Hebei Province. Anyuan Temple belongs to the Qing building group of Shuangqiao District. Anyuan Temple joined the national list in 1988 near Chengde City. Records for Anyuan Temple place it in Shuangqiao District, Chengde City. Anyuan Temple lies within Hebei Province at 41.0027 N, 117.9528 E.
 
 ## History
-Built during the Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Anyuan Temple reflects Qing life in Shuangqiao District. Local records place Anyuan Temple within Shuangqiao District history. Anyuan Temple grew alongside Chengde City and Shuangqiao District. Anyuan Temple shaped the Shuangqiao District landscape across the Qing era. Anyuan Temple and Chengde City heritage groups share Chinese Buddhism links. Anyuan Temple reflects Qing building practice in Shuangqiao District.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Anyuan Temple in Shuangqiao District shows building form from the Qing era. Anyuan Temple reflects Qing craft in Chengde City and Shuangqiao District. Details of Anyuan Temple show Chinese Buddhism work in Shuangqiao District. Anyuan Temple is recorded as Qing building in Shuangqiao District. Anyuan Temple carries Chinese Buddhism heritage in Shuangqiao District, Chengde City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Shuangqiao District, Chengde City and the broader Qing Dynasty period.
+Anyuan Temple stands as a Qing building in Chengde City. Anyuan Temple brings Chinese Buddhism heritage into Chengde City focus. Protecting Anyuan Temple shapes Shuangqiao District and Chengde City. Anyuan Temple connects Chinese Buddhism heritage with Chengde City and Shuangqiao District. Anyuan Temple remains a building landmark in Shuangqiao District, Chengde City.

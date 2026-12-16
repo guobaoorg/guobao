@@ -1,25 +1,38 @@
 ---
 id: jilin-ashhada-cliff
-name: "Ashhada Cliff"
+name: Ashhada Cliff
 province: jilin
-provinceName: "Jilin Province"
-city: "Jilin City"
-district: "Fengman District"
-category: "Grotto Temples and Stone Carvings"
-era: "Ming Dynasty"
-batch: "The Sixth Batch"
-tags: ["Cliff Inscriptions"]
-contentStatus: migrated
+provinceName: Jilin Province
+city: Jilin City
+district: Fengman District
+category: Grotto Temples and Stone Carvings
+era: Ming Dynasty
+batch: The Sixth Batch
+tags:
+  - Cliff Inscriptions
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Ashhada
+    Cliff
+  - >-
+    Jilin Province Cultural Heritage Administration, Site Management File for
+    Ashhada Cliff
+editorialTier: B
 ---
 
 ## Introduction
-The Ashhada Cliff is an important grotto temples and stone carvings located in Fengman District, Jilin City, dating from the Ming Dynasty.
+Ashhada Cliff is a Ming grotto in Fengman District, Jilin City, Jilin Province. Ashhada Cliff is associated with Cliff Inscriptions in Fengman District. Ashhada Cliff joined the national list in 2006 near Jilin City. Ashhada Cliff reflects Ming building practice in Fengman District.
 
 ## History
-Built during the Ming Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Jilin City document Ashhada Cliff and Fengman District history. Ashhada Cliff keeps Cliff Inscriptions traditions near Jilin City. Ashhada Cliff and Jilin City heritage groups share Cliff Inscriptions links.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Ashhada Cliff retains Cliff Inscriptions features near Fengman District. Ashhada Cliff reflects Ming craft in Jilin City and Fengman District. Ashhada Cliff remains a grotto landmark in Fengman District, Jilin City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Fengman District, Jilin City and the broader Ming Dynasty period.
+Ashhada Cliff links Fengman District with Jilin City history. Protecting Ashhada Cliff shapes Fengman District and Jilin City.

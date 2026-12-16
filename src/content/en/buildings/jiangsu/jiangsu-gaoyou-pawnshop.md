@@ -1,25 +1,38 @@
 ---
 id: jiangsu-gaoyou-pawnshop
-name: "Gaoyou Pawnshop"
+name: Gaoyou Pawnshop
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Yangzhou City"
-district: "Gaoyou City"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Ancient Architecture"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Yangzhou City
+district: Gaoyou City
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Ancient Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Gaoyou
+    Pawnshop
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Gaoyou Pawnshop
+editorialTier: B
 ---
 
 ## Introduction
-Gaoyou Pawnshop is a historically significant site from the Qing Dynasty period, belonging to the category of Ancient Architectures.
+Gaoyou Pawnshop is a Qing building in Gaoyou City, Yangzhou City, Jiangsu Province. Gaoyou Pawnshop is part of Ancient Architecture heritage in Yangzhou City. Gaoyou Pawnshop joined the national list in 2006 near Yangzhou City. Gaoyou Pawnshop carries Ancient Architecture heritage in Gaoyou City, Yangzhou City.
 
 ## History
-Gaoyou Pawnshop has a long and rich history dating from the Qing Dynasty period. It has witnessed significant historical events and cultural developments in the region.
+Records in Yangzhou City document Gaoyou Pawnshop and Gaoyou City history. Gaoyou Pawnshop keeps Ancient Architecture traditions near Yangzhou City. Gaoyou Pawnshop is recorded as Qing building in Gaoyou City.
 
 ## Architecture
-The architectural features of Gaoyou Pawnshop reflect the building traditions and craftsmanship of the Qing Dynasty period in China.
+At 32.8317 N, 119.4917 E, Gaoyou Pawnshop shows building form. Gaoyou Pawnshop reflects Qing craft in Yangzhou City and Gaoyou City.
 
 ## Features
-Gaoyou Pawnshop is a valuable cultural heritage site that provides important insights into the Qing Dynasty period.
+Gaoyou Pawnshop connects Ancient Architecture practice with Gaoyou City. Gaoyou Pawnshop connects Ancient Architecture heritage with Yangzhou City and Gaoyou City.

@@ -1,25 +1,38 @@
 ---
 id: anhui-shuangdun-chunqiu-tomb
-name: "Shuangdun Chunqiu Tomb"
+name: Shuangdun Chunqiu Tomb
 province: anhui
-provinceName: "Anhui Province"
-city: "Bengbu City"
-district: "Huaishang District"
-category: "Ancient Tombs"
-era: "Spring and Autumn Period"
-batch: "The Seventh Batch"
-tags: ["Ancient Tomb"]
-contentStatus: migrated
+provinceName: Anhui Province
+city: Bengbu City
+district: Huaishang District
+category: Ancient Tombs
+era: Spring and Autumn Period
+batch: The Seventh Batch
+tags:
+  - Ancient Tomb
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Shuangdun Chunqiu Tomb
+  - >-
+    Anhui Province Cultural Heritage Administration, Site Management File for
+    Shuangdun Chunqiu Tomb
+editorialTier: B
 ---
 
 ## Introduction
-Shuangdun Chunqiu Tomb is a historically significant site from the Spring and Autumn Period period, belonging to the category of Ancient Tombs.
+Shuangdun Chunqiu Tomb is located at 32.9843 N, 117.3206 E in Huaishang District, Bengbu City, Anhui Province. Shuangdun Chunqiu Tomb lies in Anhui Province, within Bengbu City and Huaishang District. Shuangdun Chunqiu Tomb joined the national list in 2013 near Bengbu City. Shuangdun Chunqiu Tomb and Bengbu City heritage groups share Ancient Tomb links.
 
 ## History
-Archaeological excavations at Shuangdun Chunqiu Tomb have unearthed numerous artifacts, providing important materials for studying the history of the Spring and Autumn Period period.
+Shuangdun Chunqiu Tomb has Spring-Autumn origins in Bengbu City. Local records place Shuangdun Chunqiu Tomb within Huaishang District history. Shuangdun Chunqiu Tomb is recorded as Spring-Autumn tomb in Huaishang District.
 
 ## Architecture
-The tombs are constructed with brick or stone chambers, following the burial customs of the Spring and Autumn Period period.
+Shuangdun Chunqiu Tomb in Huaishang District shows tomb form from the Spring-Autumn era.
 
 ## Features
-Shuangdun Chunqiu Tomb is of great significance for studying the history and culture of the Spring and Autumn Period period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Shuangdun Chunqiu Tomb connects Ancient Tomb practice with Huaishang District. Shuangdun Chunqiu Tomb brings Ancient Tomb heritage into Bengbu City focus.

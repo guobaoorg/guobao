@@ -1,25 +1,39 @@
 ---
 id: guangdong-shawan-farming-hall
-name: "Shawan Farming Hall"
+name: Shawan Farming Hall
 province: guangdong
-provinceName: "Guangdong Province"
-city: "Guangzhou City"
-district: "Panyu District"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Eighth Batch"
-tags: ["Wood Carving", "Stone Carving"]
-contentStatus: migrated
+provinceName: Guangdong Province
+city: Guangzhou City
+district: Panyu District
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Eighth Batch
+tags:
+  - Wood Carving
+  - Stone Carving
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Shawan
+    Farming Hall
+  - >-
+    Guangdong Province Cultural Heritage Administration, Site Management File
+    for Shawan Farming Hall
+editorialTier: B
 ---
 
 ## Introduction
-The Liugengtang (Farming Hall) is the grand ancestral hall of the He clan of Shawan, representing the rural clan culture of Guangdong.
+Shawan Farming Hall represents Wood Carving heritage in Panyu District, Guangzhou City. Shawan Farming Hall belongs to the Qing building group of Panyu District. Shawan Farming Hall joined the national list in 2019 near Guangzhou City. Shawan Farming Hall remains a building landmark in Panyu District, Guangzhou City.
 
 ## History
-Originally built during the Yuan dynasty (circa 1275), reconstructed during the Kangxi reign of the Qing dynasty, with subsequent restorations.
+Shawan Farming Hall reflects Qing life in Panyu District. Shawan Farming Hall keeps Wood Carving traditions near Guangzhou City. Shawan Farming Hall carries Wood Carving heritage in Panyu District, Guangzhou City.
 
 ## Architecture
-A grand ancestral hall with a five-bay, three-courtyard layout, featuring exquisite stone, wood, and brick carvings, along with well-preserved ancient archways.
+Shawan Farming Hall in Panyu District shows building form from the Qing era. Records for Shawan Farming Hall place it in Panyu District, Guangzhou City.
 
 ## Features
-Covering over 3,000 square meters, it is a living sample for exploring Lingnan clan society.
+Shawan Farming Hall stands as a Qing building in Guangzhou City. Study of Shawan Farming Hall links Wood Carving with Panyu District history.

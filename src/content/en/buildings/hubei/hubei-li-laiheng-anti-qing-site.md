@@ -1,25 +1,38 @@
 ---
 id: hubei-li-laiheng-anti-qing-site
-name: "Li Laiheng Anti Qing Site"
+name: Li Laiheng Anti Qing Site
 province: hubei
-provinceName: "Hubei Province"
-city: "Yichang City"
-district: "Xingshan County"
-category: "Ancient Sites"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Military Site"]
-contentStatus: migrated
+provinceName: Hubei Province
+city: Yichang City
+district: Xingshan County
+category: Ancient Sites
+era: Ming Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Military Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Li
+    Laiheng Anti Qing Site
+  - >-
+    Hubei Province Cultural Heritage Administration, Site Management File for Li
+    Laiheng Anti Qing Site
+editorialTier: B
 ---
 
 ## Introduction
-Li Laiheng Anti Qing Site is a historically significant site from the Ming Dynasty to Qing Dynasty period, belonging to the category of Ancient Sites.
+Li Laiheng Anti Qing Site represents Military Site heritage in Xingshan County, Yichang City. Li Laiheng Anti Qing Site is part of Military Site heritage in Yichang City. Li Laiheng Anti Qing Site joined the national list in 2013 near Yichang City.
 
 ## History
-Li Laiheng Anti Qing Site was constructed during the Ming Dynasty to Qing Dynasty period and has been preserved through the centuries as an important historical monument.
+Li Laiheng Anti Qing Site in Xingshan County spans the Ming-Qing era. Li Laiheng Anti Qing Site grew alongside Yichang City and Xingshan County.
 
 ## Architecture
-The architectural features of Li Laiheng Anti Qing Site reflect the building traditions and craftsmanship of the Ming Dynasty to Qing Dynasty period in China.
+Li Laiheng Anti Qing Site shows Ming-Qing site features in Xingshan County. Li Laiheng Anti Qing Site combines Military Site with Ming-Qing site work in Xingshan County.
 
 ## Features
-Li Laiheng Anti Qing Site is a valuable cultural heritage site that provides important insights into the Ming Dynasty to Qing Dynasty period.
+Li Laiheng Anti Qing Site links Xingshan County with Yichang City history. Li Laiheng Anti Qing Site brings Military Site heritage into Yichang City focus.

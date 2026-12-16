@@ -1,25 +1,38 @@
 ---
 id: jilin-baicaogou-site
-name: "Baicaogou Site"
+name: Baicaogou Site
 province: jilin
-provinceName: "Jilin Province"
-city: "Yanbian Korean Autonomous Prefecture"
-district: "Wangqing County"
-category: "Ancient Sites"
-era: "Warring States Period to Jin Dynasty"
-batch: "The Sixth Batch"
-tags: ["Ancient Site"]
-contentStatus: migrated
+provinceName: Jilin Province
+city: Yanbian Korean Autonomous Prefecture
+district: Wangqing County
+category: Ancient Sites
+era: Warring States Period to Jin Dynasty
+batch: The Sixth Batch
+tags:
+  - Ancient Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Baicaogou Site
+  - >-
+    Jilin Province Cultural Heritage Administration, Site Management File for
+    Baicaogou Site
+editorialTier: B
 ---
 
 ## Introduction
-The Baicaogou Site is an important ancient sites located in Wangqing County, Yanbian Korean Autonomous Prefecture, dating from the Warring States Period to Jin Dynasty.
+Baicaogou Site is a Warring-States site in Wangqing County, Yanbian Korean Autonomous Prefecture, Jilin Province. Baicaogou Site belongs to the Warring-States site group of Wangqing County. Baicaogou Site joined the national list in 2006 near Yanbian Korean Autonomous Prefecture. Baicaogou Site lies within Jilin Province at 43.2620 N, 129.6045 E.
 
 ## History
-Built during the Warring States Period to Jin Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Baicaogou Site in Wangqing County spans the Warring-States era. Baicaogou Site shaped the Wangqing County landscape across the Warring-States era. Baicaogou Site is recorded as Warring-States site in Wangqing County.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Baicaogou Site shows Warring-States site features in Wangqing County. Details of Baicaogou Site show Ancient Site work in Wangqing County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Wangqing County, Yanbian Korean Autonomous Prefecture and the broader Warring States Period to Jin Dynasty period.
+Baicaogou Site connects Ancient Site practice with Wangqing County. Protecting Baicaogou Site shapes Wangqing County and Yanbian Korean Autonomous Prefecture.

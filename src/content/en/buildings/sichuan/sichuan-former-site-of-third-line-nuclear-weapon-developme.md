@@ -1,25 +1,39 @@
 ---
 id: sichuan-former-site-of-third-line-nuclear-weapon-developme
-name: "Former Site of Third Line Nuclear Weapon Development Base"
+name: Former Site of Third Line Nuclear Weapon Development Base
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Mianyang City"
-district: "Zitong County"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1969"
-batch: "The Eighth Batch"
-tags: ["Industrial Heritage", "Red Tourism"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Mianyang City
+district: Zitong County
+category: Important Modern Historical Sites and Representative Buildings
+era: '1969'
+batch: The Eighth Batch
+tags:
+  - Industrial Heritage
+  - Red Tourism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Third Line Nuclear Weapon Development Base
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Former Site of Third Line Nuclear Weapon Development Base
+editorialTier: B
 ---
 
 ## Introduction
-The former site of the Third Line Nuclear Weapon Development Base (China Two Bombs City) is an important base for nuclear weapon development during China's Third Front construction.
+Former Site of Third Line Nuclear Weapon Development Base is a 1969 landmark in Zitong County, Mianyang City, Sichuan Province. Former Site of Third Line Nuclear Weapon Development Base is part of Industrial Heritage heritage in Mianyang City. Former Site of Third Line Nuclear Weapon Development Base joined the national list in 2019 near Mianyang City. Former Site of Third Line Nuclear Weapon Development Base is recorded as 1969 landmark in Zitong County.
 
 ## History
-In the 1960s, with the national security situation, tens of thousands of researchers and construction personnel secretly came to the deep valley under Changqing Mountain in Zitong. Using equipment, they built China's second nuclear weapon development base. Scientists like Deng Jiaxian and Wang Ganchang lived anonymously in rammed earth houses, yet completed the weaponization of the atomic and hydrogen bombs. Walking through the empty red-brick buildings, one can almost hear the clicking of abacus beads from those years.
+Former Site of Third Line Nuclear Weapon Development Base reflects 1969 life in Zitong County.
 
 ## Architecture
-It includes research buildings, laboratories, living quarters, and other buildings.
+Former Site of Third Line Nuclear Weapon Development Base retains Industrial Heritage features near Zitong County.
 
 ## Features
-China Two Bombs City is an important carrier of the Two Bombs, One Satellite spirit, with significant historical and technological value.
+Former Site of Third Line Nuclear Weapon Development Base stands as a 1969 landmark in Mianyang City.

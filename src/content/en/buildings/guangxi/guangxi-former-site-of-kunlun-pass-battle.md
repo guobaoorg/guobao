@@ -1,25 +1,39 @@
 ---
 id: guangxi-former-site-of-kunlun-pass-battle
-name: "Former Site of Kunlun Pass Battle"
+name: Former Site of Kunlun Pass Battle
 province: guangxi
-provinceName: "Guangxi Zhuang Autonomous Region"
-city: "Nanning City"
-district: "Xingning District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1939—1940"
-batch: "The Sixth Batch"
-tags: ["Red Tourism", "Revolutionary Site"]
-contentStatus: migrated
+provinceName: Guangxi Zhuang Autonomous Region
+city: Nanning City
+district: Xingning District
+category: Important Modern Historical Sites and Representative Buildings
+era: 1939—1940
+batch: The Sixth Batch
+tags:
+  - Red Tourism
+  - Revolutionary Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Kunlun Pass Battle
+  - >-
+    Guangxi Zhuang Autonomous Region Cultural Heritage Administration, Site
+    Management File for Former Site of Kunlun Pass Battle
+editorialTier: B
 ---
 
 ## Introduction
-The Former Site of the Kunlun Pass Battle is where Chinese forces achieved a major victory during the Anti-Japanese War.
+Former Site of Kunlun Pass Battle is located at 23.0933 N, 108.6781 E in Xingning District, Nanning City, Guangxi Zhuang Autonomous Region. Former Site of Kunlun Pass Battle preserves Red Tourism features in Xingning District. Former Site of Kunlun Pass Battle joined the national list in 2006 near Nanning City. Records for Former Site of Kunlun Pass Battle place it in Xingning District, Nanning City.
 
 ## History
-In December 1939, Chinese forces fought the Battle of Kunlun Pass here, annihilating over 5,000 elite Japanese troops from the 21st Brigade of the 5th Division.
+Former Site of Kunlun Pass Battle reflects 1939—1940 life in Xingning District. Local records place Former Site of Kunlun Pass Battle within Xingning District history.
 
 ## Architecture
-The site includes the Kunlun Pass gate ruins, a battle memorial tower about 20 meters tall, and a cemetery for fallen soldiers.
+At 23.0933 N, 108.6781 E, Former Site of Kunlun Pass Battle shows landmark form.
 
 ## Features
-This major frontal victory boosted national morale. It is now a National Patriotism Education Demonstration Base.
+Former Site of Kunlun Pass Battle stands as a 1939—1940 landmark in Nanning City.

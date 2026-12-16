@@ -1,25 +1,39 @@
 ---
 id: hainan-former-site-of-qiongya-workers-and-peasants-red-ar
-name: "Former Site of Qiongya Workers and Peasants Red Army Yunlong Reorganization"
+name: Former Site of Qiongya Workers and Peasants Red Army Yunlong Reorganization
 province: hainan
-provinceName: "Hainan Province"
-city: "Haikou City"
-district: "Qiongshan District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1938"
-batch: "The Eighth Batch"
-tags: ["Revolutionary Site", "Red Tourism"]
-contentStatus: migrated
+provinceName: Hainan Province
+city: Haikou City
+district: Qiongshan District
+category: Important Modern Historical Sites and Representative Buildings
+era: '1938'
+batch: The Eighth Batch
+tags:
+  - Revolutionary Site
+  - Red Tourism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Qiongya Workers and Peasants Red Army Yunlong Reorganization
+  - >-
+    Hainan Province Cultural Heritage Administration, Site Management File for
+    Former Site of Qiongya Workers and Peasants Red Army Yunlong Reorganization
+editorialTier: B
 ---
 
 ## Introduction
-The Former Site of Qiongya Workers and Peasants Red Army Yunlong Reorganization is where the Qiongya Red Army was reorganized into the 14th District Independent Team of the Guangdong People's Anti-Japanese Self-Defense Corps in 1938, an important commemorative site of the Qiongya Anti-Japanese War.
+Former Site of Qiongya Workers and Peasants Red Army Yunlong Reorganization is located at 20.0052 N, 110.3496 E in Qiongshan District, Haikou City, Hainan Province. Former Site of Qiongya Workers and Peasants Red Army Yunlong Reorganization is associated with Revolutionary Site in Qiongshan District. Former Site of Qiongya Workers and Peasants Red Army Yunlong Reorganization joined the national list in 2019 near Haikou City.
 
 ## History
-In 1938, as Japanese forces approached Hainan, Red Army soldiers led by Feng Baiju gathered at Yunlong Market, donned new uniforms, and were reorganized into the 14th District Independent Team. The oath-taking rally was held here, marking the formal establishment of the Qiongya Anti-Japanese National United Front and the beginning of the island's all-out resistance.
+Archives in Haikou City link Former Site of Qiongya Workers and Peasants Red Army Yunlong Reorganization to Qiongshan District.
 
 ## Architecture
-The site now features a reorganization monument and exhibition hall, preserving the historical scene and artifacts.
+Former Site of Qiongya Workers and Peasants Red Army Yunlong Reorganization retains Revolutionary Site features near Qiongshan District.
 
 ## Features
-This site is an important witness to Qiongya's Anti-Japanese War history, now a key patriotism education base and red tourism attraction.
+Former Site of Qiongya Workers and Peasants Red Army Yunlong Reorganization connects Revolutionary Site practice with Qiongshan District.

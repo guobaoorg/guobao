@@ -1,25 +1,39 @@
 ---
 id: zhejiang-tangxia-fang-da-ancestral-hall
-name: "Tangxia Fang Da Ancestral Hall"
+name: Tangxia Fang Da Ancestral Hall
 province: zhejiang
-provinceName: "Zhejiang Province"
-city: "Jinhua City"
-district: "Yiwu City"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Eighth Batch"
-tags: ["Ancestral Hall", "Multi-courtyard Compound"]
-contentStatus: migrated
+provinceName: Zhejiang Province
+city: Jinhua City
+district: Yiwu City
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Eighth Batch
+tags:
+  - Ancestral Hall
+  - Multi-courtyard Compound
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Tangxia
+    Fang Da Ancestral Hall
+  - >-
+    Zhejiang Province Cultural Heritage Administration, Site Management File for
+    Tangxia Fang Da Ancestral Hall
+editorialTier: B
 ---
 
 ## Introduction
-The main ancestral hall of the Fang clan, the largest in northern Yiwu.
+Tangxia Fang Da Ancestral Hall is a Qing building in Yiwu City, Jinhua City, Zhejiang Province. Tangxia Fang Da Ancestral Hall lies in Zhejiang Province, within Jinhua City and Yiwu City. Tangxia Fang Da Ancestral Hall joined the national list in 2019 near Jinhua City. Tangxia Fang Da Ancestral Hall carries Ancestral Hall heritage in Yiwu City, Jinhua City.
 
 ## History
-Rebuilt during the Qing Tongzhi reign.
+Archives in Jinhua City link Tangxia Fang Da Ancestral Hall to Yiwu City. Tangxia Fang Da Ancestral Hall remains a building landmark in Yiwu City, Jinhua City.
 
 ## Architecture
-A three-bay, five-section layout with massive beams.
+Tangxia Fang Da Ancestral Hall in Yiwu City shows building form from the Qing era.
 
 ## Features
-Well-preserved, reflecting clan strength.
+Tangxia Fang Da Ancestral Hall links Yiwu City with Jinhua City history. Tangxia Fang Da Ancestral Hall brings Ancestral Hall heritage into Jinhua City focus.

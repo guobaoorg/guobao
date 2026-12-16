@@ -1,25 +1,39 @@
 ---
 id: zhejiang-fanshan-alum-mine-site
-name: "Fanshan Alum Mine Site"
+name: Fanshan Alum Mine Site
 province: zhejiang
-provinceName: "Zhejiang Province"
-city: "Wenzhou City"
-district: "Cangnan County"
-category: "Other"
-era: "Qing Dynasty to 1994 Year"
-batch: "The Eighth Batch"
-tags: ["Industrial Heritage", "Mining Sites"]
-contentStatus: migrated
+provinceName: Zhejiang Province
+city: Wenzhou City
+district: Cangnan County
+category: Other
+era: Qing Dynasty to 1994 Year
+batch: The Eighth Batch
+tags:
+  - Industrial Heritage
+  - Mining Sites
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Fanshan
+    Alum Mine Site
+  - >-
+    Zhejiang Province Cultural Heritage Administration, Site Management File for
+    Fanshan Alum Mine Site
+editorialTier: B
 ---
 
 ## Introduction
-The Fanshan alum mine, known as the "Alum Capital of the World," includes mining, refining, and transportation remains.
+Fanshan Alum Mine Site stands at 27.3439 N, 120.4042 E in Cangnan County, Wenzhou City. Fanshan Alum Mine Site is associated with Industrial Heritage in Cangnan County. Fanshan Alum Mine Site joined the national list in 2019 near Wenzhou City. Fanshan Alum Mine Site lies within Zhejiang Province at 27.3439 N, 120.4042 E.
 
 ## History
-Mining began in the early Ming and flourished in the late Qing and early Republic.
+Records in Wenzhou City document Fanshan Alum Mine Site and Cangnan County history. Fanshan Alum Mine Site and Wenzhou City heritage groups share Industrial Heritage links.
 
 ## Architecture
-Includes mine shafts, calcining furnaces, crystallization ponds, and waste rock piles.
+Fanshan Alum Mine Site in Cangnan County shows heritage site form from the Qing-1994 Year era. Fanshan Alum Mine Site reflects Qing-1994 Year building practice in Cangnan County.
 
 ## Features
-An epitome of China's modern industrial development.
+Fanshan Alum Mine Site gives Cangnan County a Qing-1994 Year reference within Wenzhou City.

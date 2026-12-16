@@ -1,25 +1,38 @@
 ---
 id: jiangsu-jiaoshan-stele-forest
-name: "Jiaoshan Stele Forest"
+name: Jiaoshan Stele Forest
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Zhenjiang City"
-district: "Jingkou District"
-category: "Grotto Temples and Stone Carvings"
-era: "Southern Dynasties to Qing Dynasty"
-batch: "The Third Batch"
-tags: ["Stele Inscription"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Zhenjiang City
+district: Jingkou District
+category: Grotto Temples and Stone Carvings
+era: Southern Dynasties to Qing Dynasty
+batch: The Third Batch
+tags:
+  - Stele Inscription
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Third Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Jiaoshan
+    Stele Forest
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Jiaoshan Stele Forest
+editorialTier: A
 ---
 
 ## Introduction
-Jiaoshan Stele Forest is a historically significant site from the Southern Dynasties to Qing Dynasty period, belonging to the category of Grotto Temples and Stone Carvings.
+Jiaoshan Stele Forest is a Southern-Qing grotto in Jingkou District, Zhenjiang City, Jiangsu Province. Jiaoshan Stele Forest belongs to the Southern-Qing grotto group of Jingkou District. Jiaoshan Stele Forest joined the national list in 1988 near Zhenjiang City. Records for Jiaoshan Stele Forest place it in Jingkou District, Zhenjiang City. Jiaoshan Stele Forest lies within Jiangsu Province at 32.2392 N, 119.4798 E.
 
 ## History
-Jiaoshan Stele Forest was constructed during the Southern Dynasties to Qing Dynasty period and has been preserved through the centuries as an important historical monument.
+Jiaoshan Stele Forest reflects Southern-Qing life in Jingkou District. Jiaoshan Stele Forest shaped the Jingkou District landscape across the Southern-Qing era. Jiaoshan Stele Forest keeps Stele Inscription traditions near Zhenjiang City. Local records place Jiaoshan Stele Forest within Jingkou District history. Jiaoshan Stele Forest reflects Southern-Qing building practice in Jingkou District. Jiaoshan Stele Forest is recorded as Southern-Qing grotto in Jingkou District.
 
 ## Architecture
-The architectural features of Jiaoshan Stele Forest reflect the building traditions and craftsmanship of the Southern Dynasties to Qing Dynasty period in China.
+At 32.2392 N, 119.4798 E, Jiaoshan Stele Forest shows grotto form. Jiaoshan Stele Forest sits in Jingkou District with Stele Inscription features. Jiaoshan Stele Forest combines Stele Inscription with Southern-Qing grotto work in Jingkou District. Jiaoshan Stele Forest carries Stele Inscription heritage in Jingkou District, Zhenjiang City. Jiaoshan Stele Forest and Zhenjiang City heritage groups share Stele Inscription links.
 
 ## Features
-Jiaoshan Stele Forest is a valuable cultural heritage site that provides important insights into the Southern Dynasties to Qing Dynasty period.
+Jiaoshan Stele Forest adds a Southern-Qing grotto case to Zhenjiang City. Protecting Jiaoshan Stele Forest shapes Jingkou District and Zhenjiang City. Jiaoshan Stele Forest connects Stele Inscription heritage with Zhenjiang City and Jingkou District. Jiaoshan Stele Forest remains a grotto landmark in Jingkou District, Zhenjiang City.

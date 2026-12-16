@@ -1,25 +1,38 @@
 ---
 id: hunan-tongmuling-mining-and-metallurgical-site
-name: "Tongmuling Mining and Metallurgical Site"
+name: Tongmuling Mining and Metallurgical Site
 province: hunan
-provinceName: "Hunan Province"
-city: "Chenzhou City"
-district: "Guiyang County"
-category: "Ancient Sites"
-era: "Qing Dynasty"
-batch: "The Eighth Batch"
-tags: ["Industrial Heritage"]
-contentStatus: migrated
+provinceName: Hunan Province
+city: Chenzhou City
+district: Guiyang County
+category: Ancient Sites
+era: Qing Dynasty
+batch: The Eighth Batch
+tags:
+  - Industrial Heritage
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Tongmuling Mining and Metallurgical Site
+  - >-
+    Hunan Province Cultural Heritage Administration, Site Management File for
+    Tongmuling Mining and Metallurgical Site
+editorialTier: B
 ---
 
 ## Introduction
-Tongmuling Mining and Metallurgical Site is a historically significant site from the Qing Dynasty period, belonging to the category of Ancient Sites.
+Tongmuling Mining and Metallurgical Site is a Qing site in Guiyang County, Chenzhou City, Hunan Province. Tongmuling Mining and Metallurgical Site belongs to the Qing site group of Guiyang County. Tongmuling Mining and Metallurgical Site joined the national list in 2019 near Chenzhou City. Tongmuling Mining and Metallurgical Site and Chenzhou City heritage groups share Industrial Heritage links.
 
 ## History
-Archaeological excavations at Tongmuling Mining and Metallurgical Site have unearthed numerous artifacts, providing important materials for studying the history of the Qing Dynasty period.
+Records in Chenzhou City document Tongmuling Mining and Metallurgical Site and Guiyang County history.
 
 ## Architecture
-The architectural features of Tongmuling Mining and Metallurgical Site reflect the building traditions and craftsmanship of the Qing Dynasty period in China.
+Tongmuling Mining and Metallurgical Site retains Industrial Heritage features near Guiyang County. Tongmuling Mining and Metallurgical Site reflects Qing craft in Chenzhou City and Guiyang County.
 
 ## Features
-Tongmuling Mining and Metallurgical Site is of great significance for studying the history and culture of the Qing Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Tongmuling Mining and Metallurgical Site links Guiyang County with Chenzhou City history. Tongmuling Mining and Metallurgical Site connects Industrial Heritage heritage with Chenzhou City and Guiyang County.

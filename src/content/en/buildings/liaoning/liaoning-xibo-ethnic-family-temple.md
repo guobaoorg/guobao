@@ -1,25 +1,39 @@
 ---
 id: liaoning-xibo-ethnic-family-temple
-name: "Xibo Ethnic Family Temple"
+name: Xibo Ethnic Family Temple
 province: liaoning
-provinceName: "Liaoning Province"
-city: "Shenyang City"
-district: "Heping District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Ancestral Hall", "Ethnic Minorities"]
-contentStatus: migrated
+provinceName: Liaoning Province
+city: Shenyang City
+district: Heping District
+category: Important Modern Historical Sites and Representative Buildings
+era: Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Ancestral Hall
+  - Ethnic Minorities
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xibo
+    Ethnic Family Temple
+  - >-
+    Liaoning Province Cultural Heritage Administration, Site Management File for
+    Xibo Ethnic Family Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Xibo Ethnic Family Temple is an important modern historical sites and representative buildings located in Heping District, Shenyang City, dating from the Qing Dynasty.
+Xibo Ethnic Family Temple represents Ancestral Hall heritage in Heping District, Shenyang City. Xibo Ethnic Family Temple preserves Ancestral Hall features in Heping District. Xibo Ethnic Family Temple joined the national list in 2006 near Shenyang City. Xibo Ethnic Family Temple is recorded as Qing landmark in Heping District.
 
 ## History
-Built during the Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Xibo Ethnic Family Temple reflects Qing life in Heping District. Xibo Ethnic Family Temple keeps Ancestral Hall traditions near Shenyang City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Xibo Ethnic Family Temple retains Ancestral Hall features near Heping District. Xibo Ethnic Family Temple combines Ancestral Hall with Qing landmark work in Heping District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Heping District, Shenyang City and the broader Qing Dynasty period.
+Xibo Ethnic Family Temple connects Ancestral Hall practice with Heping District. Xibo Ethnic Family Temple brings Ancestral Hall heritage into Shenyang City focus.

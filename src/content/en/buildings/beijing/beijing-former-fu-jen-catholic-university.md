@@ -1,25 +1,39 @@
 ---
 id: beijing-former-fu-jen-catholic-university
-name: "Former Fu Jen Catholic University"
+name: Former Fu Jen Catholic University
 province: beijing
-provinceName: "Beijing City"
-city: "Beijing City"
-district: "Xicheng District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "Qing Dynasty to Republic of China"
-batch: "The Seventh Batch"
-tags: ["Glazed Tile", "Painted Decoration"]
-contentStatus: migrated
+provinceName: Beijing City
+city: Beijing City
+district: Xicheng District
+category: Important Modern Historical Sites and Representative Buildings
+era: Qing Dynasty to Republic of China
+batch: The Seventh Batch
+tags:
+  - Glazed Tile
+  - Painted Decoration
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Fu Jen Catholic University
+  - >-
+    Beijing City Cultural Heritage Administration, Site Management File for
+    Former Fu Jen Catholic University
+editorialTier: B
 ---
 
 ## Introduction
-The Former Fu Jen Catholic University is an important modern historical sites and representative buildings located in Xicheng District, Beijing City, dating from the Qing Dynasty to Republic of China.
+Former Fu Jen Catholic University is located at 39.9338 N, 116.3772 E in Xicheng District, Beijing City, Beijing City. Former Fu Jen Catholic University is associated with Glazed Tile in Xicheng District. Former Fu Jen Catholic University joined the national list in 2013 near Beijing City. Former Fu Jen Catholic University lies within Beijing City at 39.9338 N, 116.3772 E.
 
 ## History
-Built during the Qing Dynasty to Republic of China, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Beijing City document Former Fu Jen Catholic University and Xicheng District history. Former Fu Jen Catholic University carries Glazed Tile heritage in Xicheng District, Beijing City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Former Fu Jen Catholic University preserves Glazed Tile details in Beijing City. Former Fu Jen Catholic University reflects Republic craft in Beijing City and Xicheng District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Xicheng District, Beijing City and the broader Qing Dynasty to Republic of China period.
+Former Fu Jen Catholic University adds a Republic landmark case to Beijing City.

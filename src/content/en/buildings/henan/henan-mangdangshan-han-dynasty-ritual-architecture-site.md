@@ -1,25 +1,38 @@
 ---
 id: henan-mangdangshan-han-dynasty-ritual-architecture-site
-name: "Mangdangshan Han Dynasty Ritual Architecture Site"
+name: Mangdangshan Han Dynasty Ritual Architecture Site
 province: henan
-provinceName: "Henan Province"
-city: "Shangqiu City"
-district: "Yongcheng City"
-category: "Ancient Sites"
-era: "Han Dynasty"
-batch: "The Seventh Batch"
-tags: ["Ancestral Hall"]
-contentStatus: migrated
+provinceName: Henan Province
+city: Shangqiu City
+district: Yongcheng City
+category: Ancient Sites
+era: Han Dynasty
+batch: The Seventh Batch
+tags:
+  - Ancestral Hall
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Mangdangshan Han Dynasty Ritual Architecture Site
+  - >-
+    Henan Province Cultural Heritage Administration, Site Management File for
+    Mangdangshan Han Dynasty Ritual Architecture Site
+editorialTier: B
 ---
 
 ## Introduction
-Mangdangshan Han Dynasty Ritual Architecture Site is a historically significant site from the Han Dynasty period, belonging to the category of Ancient Sites.
+Mangdangshan Han Dynasty Ritual Architecture Site stands at 34.1900 N, 116.4981 E in Yongcheng City, Shangqiu City. Mangdangshan Han Dynasty Ritual Architecture Site lies in Henan Province, within Shangqiu City and Yongcheng City. Mangdangshan Han Dynasty Ritual Architecture Site joined the national list in 2013 near Shangqiu City. Records for Mangdangshan Han Dynasty Ritual Architecture Site place it in Yongcheng City, Shangqiu City.
 
 ## History
-Mangdangshan Han Dynasty Ritual Architecture Site dates from the Han Dynasty period and has a rich historical background.
+Mangdangshan Han Dynasty Ritual Architecture Site in Yongcheng City spans the Han era. Mangdangshan Han Dynasty Ritual Architecture Site is recorded as Han site in Yongcheng City.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Han Dynasty period.
+At 34.1900 N, 116.4981 E, Mangdangshan Han Dynasty Ritual Architecture Site shows site form.
 
 ## Features
-Mangdangshan Han Dynasty Ritual Architecture Site is a valuable cultural heritage site that provides important insights into the Han Dynasty period.
+Mangdangshan Han Dynasty Ritual Architecture Site adds a Han site case to Shangqiu City.

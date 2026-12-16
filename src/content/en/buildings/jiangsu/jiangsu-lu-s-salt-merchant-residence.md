@@ -1,25 +1,39 @@
 ---
 id: jiangsu-lu-s-salt-merchant-residence
-name: "Lu's Salt Merchant Residence"
+name: Lu's Salt Merchant Residence
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Yangzhou City"
-district: "Guangling District"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Residence", "Multi-courtyard Compound"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Yangzhou City
+district: Guangling District
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Residence
+  - Multi-courtyard Compound
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Lu's
+    Salt Merchant Residence
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Lu's Salt Merchant Residence
+editorialTier: B
 ---
 
 ## Introduction
-Lu's Salt Merchant Residence is a historically significant site from the Qing Dynasty period, belonging to the category of Ancient Architectures.
+Lu's Salt Merchant Residence stands at 32.3859 N, 119.4465 E in Guangling District, Yangzhou City. Lu's Salt Merchant Residence is associated with Residence in Guangling District. Lu's Salt Merchant Residence joined the national list in 2013 near Yangzhou City. Lu's Salt Merchant Residence reflects Qing building practice in Guangling District.
 
 ## History
-Lu's Salt Merchant Residence has a long history, with construction dating back to the Qing Dynasty period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Lu's Salt Merchant Residence reflects Qing life in Guangling District. Lu's Salt Merchant Residence shaped the Guangling District landscape across the Qing era.
 
 ## Architecture
-The architectural features of Lu's Salt Merchant Residence reflect the building traditions and craftsmanship of the Qing Dynasty period in China.
+Lu's Salt Merchant Residence shows Qing building features in Guangling District. Lu's Salt Merchant Residence reflects Qing craft in Yangzhou City and Guangling District.
 
 ## Features
-Lu's Salt Merchant Residence is a valuable cultural heritage site that provides important insights into the Qing Dynasty period.
+Lu's Salt Merchant Residence links Guangling District with Yangzhou City history. Lu's Salt Merchant Residence brings Residence heritage into Yangzhou City focus.

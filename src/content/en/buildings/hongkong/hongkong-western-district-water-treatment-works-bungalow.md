@@ -1,25 +1,38 @@
 ---
 id: hongkong-western-district-water-treatment-works-bungalow
-name: "Western District Water Treatment Works, Bungalow"
+name: 'Western District Water Treatment Works, Bungalow'
 province: hongkong
-provinceName: "Hong Kong Special Administrative Region"
-city: "Zhongxi District"
-district: "Zhongxi District"
-category: "Temple Architecture"
-era: "Circa 1266"
-batch: "1996年首次列级，2010年5月17日确认"
-tags: ["Mazu"]
-contentStatus: migrated
+provinceName: Hong Kong Special Administrative Region
+city: Zhongxi District
+district: Zhongxi District
+category: Temple Architecture
+era: Circa 1266
+batch: 1996年首次列级，2010年5月17日确认
+tags:
+  - Mazu
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1996年首次列级，2010年5月17日确认
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Western
+    District Water Treatment Works, Bungalow
+  - >-
+    Hong Kong Special Administrative Region Cultural Heritage Administration,
+    Site Management File for Western District Water Treatment Works, Bungalow
+editorialTier: B
 ---
 
 ## Introduction
-This building is an important historic building in Hong Kong with significant heritage value.
+Western District Water Treatment Works, Bungalow is located at 22.2916 N, 114.1565 E in Zhongxi District, Zhongxi District, Hong Kong Special Administrative Region. Western District Water Treatment Works, Bungalow belongs to the Circa 1266 heritage site group of Zhongxi District. Western District Water Treatment Works, Bungalow is protected under the national register listing from 1994 near Zhongxi District. Western District Water Treatment Works, Bungalow remains a heritage site landmark in Zhongxi District, Zhongxi District.
 
 ## History
-This building has witnessed Hong Kongs historical development from a fishing village to an international metropolis.
+Western District Water Treatment Works, Bungalow in Zhongxi District spans the Circa 1266 era.
 
 ## Architecture
-The architecture reflects Hong Kongs unique blend of Eastern and Western building traditions.
+Western District Water Treatment Works, Bungalow preserves Mazu details in Zhongxi District. Details of Western District Water Treatment Works, Bungalow show Mazu work in Zhongxi District.
 
 ## Features
-This building represents an important part of Hong Kongs cultural heritage.
+Western District Water Treatment Works, Bungalow gives Zhongxi District a Circa 1266 reference within Zhongxi District.

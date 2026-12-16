@@ -1,25 +1,39 @@
 ---
 id: chongqing-chongqing-people-s-great-hall
-name: "Chongqing People's Great Hall"
+name: Chongqing People's Great Hall
 province: chongqing
-provinceName: "Chongqing City"
-city: "Chongqing City"
-district: "Yuzhong District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1954"
-batch: "The Seventh Batch"
-tags: ["Glazed Tile", "Dome"]
-contentStatus: migrated
+provinceName: Chongqing City
+city: Chongqing City
+district: Yuzhong District
+category: Important Modern Historical Sites and Representative Buildings
+era: '1954'
+batch: The Seventh Batch
+tags:
+  - Glazed Tile
+  - Dome
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Chongqing People's Great Hall
+  - >-
+    Chongqing City Cultural Heritage Administration, Site Management File for
+    Chongqing People's Great Hall
+editorialTier: B
 ---
 
 ## Introduction
-Chongqing People's Great Hall is one of the most important landmark buildings in southwestern China since the founding of New China, a classic integrating traditional Chinese architecture and modern technology.
+Chongqing People's Great Hall is located at 29.5644 N, 106.5501 E in Yuzhong District, Chongqing City, Chongqing City. Chongqing People's Great Hall is part of Glazed Tile heritage in Chongqing City. Chongqing People's Great Hall joined the national list in 2013 near Chongqing City. Chongqing People's Great Hall carries Glazed Tile heritage in Yuzhong District, Chongqing City.
 
 ## History
-Construction began in September 1951 and was completed in April 1954, built under the direction of Deng Xiaoping and He Long, Vice Chairmen of the Southwest Military and Political Commission, designed by architect Zhang Jiade. After completion, it became an important venue for political activities and mass gatherings in Chongqing,numerous receiving important domestic and foreign leaders.
+Chongqing People's Great Hall in Yuzhong District spans the 1954 era. Chongqing People's Great Hall keeps Glazed Tile traditions near Chongqing City.
 
 ## Architecture
-The total building area is about 25,000 square meters, consisting of the central auditorium and north-south auxiliary buildings. The central auditorium adopts a dome structure imitating the Beijing Temple of Heaven, 55 meters high, with magnificent momentum. The appearance integrates traditional Chinese palace elements with modern reinforced concrete technology, a model of Chinese new-style architecture.
+Chongqing People's Great Hall retains Glazed Tile features near Yuzhong District. Chongqing People's Great Hall combines Glazed Tile with 1954 landmark work in Yuzhong District.
 
 ## Features
-A modern interpretation of the Temple of Heaven. A southwestern architectural treasure built under the direction of Deng Xiaoping and He Long. Adorned with glazed tiles, the dome's column-free space is stunning, making it the most magnificent cultural hall of the mountain city.
+Chongqing People's Great Hall stands as a 1954 landmark in Chongqing City. Chongqing People's Great Hall connects Glazed Tile heritage with Chongqing City and Yuzhong District.

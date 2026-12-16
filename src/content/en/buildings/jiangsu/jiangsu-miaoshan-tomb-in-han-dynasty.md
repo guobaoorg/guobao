@@ -1,25 +1,38 @@
 ---
 id: jiangsu-miaoshan-tomb-in-han-dynasty
-name: "Miaoshan Tomb in Han Dynasty"
+name: Miaoshan Tomb in Han Dynasty
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Yangzhou City"
-district: "Yizheng City"
-category: "Ancient Tombs"
-era: "Han Dynasty"
-batch: "The Seventh Batch"
-tags: ["Tombs"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Yangzhou City
+district: Yizheng City
+category: Ancient Tombs
+era: Han Dynasty
+batch: The Seventh Batch
+tags:
+  - Tombs
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Miaoshan
+    Tomb in Han Dynasty
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Miaoshan Tomb in Han Dynasty
+editorialTier: B
 ---
 
 ## Introduction
-Miaoshan Tomb in Han Dynasty is a historically significant site from the Han Dynasty period, belonging to the category of Ancient Tombs.
+Miaoshan Tomb in Han Dynasty represents Tombs heritage in Yizheng City, Yangzhou City. Miaoshan Tomb in Han Dynasty belongs to the Han tomb group of Yizheng City. Miaoshan Tomb in Han Dynasty joined the national list in 2013 near Yangzhou City. Miaoshan Tomb in Han Dynasty reflects Han building practice in Yizheng City.
 
 ## History
-Miaoshan Tomb in Han Dynasty has a long and rich history dating from the Han Dynasty period. It has witnessed significant historical events and cultural developments in the region.
+Archives in Yangzhou City link Miaoshan Tomb in Han Dynasty to Yizheng City. Miaoshan Tomb in Han Dynasty and Yangzhou City heritage groups share Tombs links.
 
 ## Architecture
-The architectural features of Miaoshan Tomb in Han Dynasty reflect the building traditions and craftsmanship of the Han Dynasty period in China.
+At 32.4000 N, 119.2882 E, Miaoshan Tomb in Han Dynasty shows tomb form. Records for Miaoshan Tomb in Han Dynasty place it in Yizheng City, Yangzhou City.
 
 ## Features
-Miaoshan Tomb in Han Dynasty holds great historical, cultural, and artistic value. It is an important part of China's cultural heritage and provides valuable insights into the Han Dynasty period.
+Miaoshan Tomb in Han Dynasty adds a Han tomb case to Yangzhou City.

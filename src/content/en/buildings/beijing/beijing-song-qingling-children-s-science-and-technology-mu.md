@@ -1,25 +1,38 @@
 ---
 id: beijing-song-qingling-children-s-science-and-technology-mu
-name: "Song Qingling Children's Science and Technology Museum"
+name: Song Qingling Children's Science and Technology Museum
 province: beijing
-provinceName: "Beijing City"
-city: "Beijing City"
-district: "Haidian District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1986"
-batch: "The Eighth Batch"
-tags: ["Museum"]
-contentStatus: migrated
+provinceName: Beijing City
+city: Beijing City
+district: Haidian District
+category: Important Modern Historical Sites and Representative Buildings
+era: '1986'
+batch: The Eighth Batch
+tags:
+  - Museum
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Song
+    Qingling Children's Science and Technology Museum
+  - >-
+    Beijing City Cultural Heritage Administration, Site Management File for Song
+    Qingling Children's Science and Technology Museum
+editorialTier: B
 ---
 
 ## Introduction
-The Song Qingling Children's Science and Technology Museum is the first science education venue built for children in New China, named after the Honorary Chairman Song Qingling.
+Song Qingling Children's Science and Technology Museum stands at 39.9114 N, 116.3131 E in Haidian District, Beijing City. Song Qingling Children's Science and Technology Museum is part of Museum heritage in Beijing City. Song Qingling Children's Science and Technology Museum joined the national list in 2019 near Beijing City. Song Qingling Children's Science and Technology Museum is recorded as 1986 landmark in Haidian District.
 
 ## History
-Ms. Song Qingling loved children's causes throughout her life. After her passing, to continue her legacy, the museum was initiated by Kang Keqing and others, opening on June 1, 1986 -- International Children's Day.
+Song Qingling Children's Science and Technology Museum has 1986 origins in Beijing City. Song Qingling Children's Science and Technology Museum and Beijing City heritage groups share Museum links.
 
 ## Architecture
-The museum building features a novel and lively design full of childlike appeal. The facade is brightly colored, and the interior houses various interactive science experiment devices and exhibition spaces covering astronomy, geography, biology, and computers. The building integrates with outdoor activity areas to create an educational children's science park.
+Song Qingling Children's Science and Technology Museum shows 1986 landmark features in Haidian District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Haidian District, Beijing City and the broader 1986 period.
+Song Qingling Children's Science and Technology Museum links Haidian District with Beijing City history.

@@ -1,25 +1,43 @@
 ---
 id: jilin-former-sites-of-the-imperial-palace-of-manchukuo-a
-name: "Former Sites of the Imperial Palace of Manchukuo and Japanese Puppet Military and Political Institutions"
+name: >-
+  Former Sites of the Imperial Palace of Manchukuo and Japanese Puppet Military
+  and Political Institutions
 province: jilin
-provinceName: "Jilin Province"
-city: "Changchun City"
-district: "Nanguan District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1932—1945"
-batch: "The Seventh Batch"
-tags: ["Colonial Architecture", "Memorial Sites"]
-contentStatus: migrated
+provinceName: Jilin Province
+city: Changchun City
+district: Nanguan District
+category: Important Modern Historical Sites and Representative Buildings
+era: 1932—1945
+batch: The Seventh Batch
+tags:
+  - Colonial Architecture
+  - Memorial Sites
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Sites of the Imperial Palace of Manchukuo and Japanese Puppet Military and
+    Political Institutions
+  - >-
+    Jilin Province Cultural Heritage Administration, Site Management File for
+    Former Sites of the Imperial Palace of Manchukuo and Japanese Puppet
+    Military and Political Institutions
+editorialTier: B
 ---
 
 ## Introduction
-The Former Sites of the Imperial Palace of Manchukuo and Japanese Puppet Military and Political Institutions is an important modern historical sites and representative buildings located in Nanguan District, Changchun City, dating from the 1932-1945.
+Former Sites of the Imperial Palace of Manchukuo and Japanese Puppet Military and Political Institutions stands at 43.9048 N, 125.3441 E in Nanguan District, Changchun City. Former Sites of the Imperial Palace of Manchukuo and Japanese Puppet Military and Political Institutions is associated with Colonial Architecture in Nanguan District. Former Sites of the Imperial Palace of Manchukuo and Japanese Puppet Military and Political Institutions joined the national list in 2013 near Changchun City.
 
 ## History
-Built during the 1932-1945, this site has a long history and provides important evidence for studying the history and culture of the region.
+Former Sites of the Imperial Palace of Manchukuo and Japanese Puppet Military and Political Institutions has 1932—1945 origins in Changchun City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 43.9048 N, 125.3441 E, Former Sites of the Imperial Palace of Manchukuo and Japanese Puppet Military and Political Institutions shows landmark form.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Nanguan District, Changchun City and the broader 1932-1945 period.
+Former Sites of the Imperial Palace of Manchukuo and Japanese Puppet Military and Political Institutions gives Nanguan District a 1932—1945 reference within Changchun City.

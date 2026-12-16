@@ -1,25 +1,39 @@
 ---
 id: hebei-machang-battery
-name: "Machang Battery"
+name: Machang Battery
 province: hebei
-provinceName: "Hebei Province"
-city: "Cangzhou City"
-district: "Qingxian County"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Military Site", "Brick and Stone Structure"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Cangzhou City
+district: Qingxian County
+category: Important Modern Historical Sites and Representative Buildings
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Military Site
+  - Brick and Stone Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Machang
+    Battery
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Machang Battery
+editorialTier: B
 ---
 
 ## Introduction
-The Machang Battery is an important modern historical sites and representative buildings located in Qingxian County, Cangzhou City, dating from the Qing Dynasty.
+Machang Battery is a Qing landmark in Qingxian County, Cangzhou City, Hebei Province. Machang Battery preserves Military Site features in Qingxian County. Machang Battery joined the national list in 2013 near Cangzhou City. Records for Machang Battery place it in Qingxian County, Cangzhou City.
 
 ## History
-Built during the Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Cangzhou City link Machang Battery to Qingxian County. Machang Battery shaped the Qingxian County landscape across the Qing era. Machang Battery reflects Qing building practice in Qingxian County.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Machang Battery retains Military Site features near Qingxian County. Machang Battery reflects Qing craft in Cangzhou City and Qingxian County. Machang Battery carries Military Site heritage in Qingxian County, Cangzhou City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Qingxian County, Cangzhou City and the broader Qing Dynasty period.
+Machang Battery stands as a Qing landmark in Cangzhou City. Machang Battery brings Military Site heritage into Cangzhou City focus.

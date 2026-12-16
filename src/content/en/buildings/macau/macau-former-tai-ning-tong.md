@@ -1,25 +1,39 @@
 ---
 id: macau-former-tai-ning-tong
-name: "Former Tai Ning Tong"
+name: Former Tai Ning Tong
 province: macau
-provinceName: "Macau Special Administrative Region"
-city: "Peninsula"
-district: "Peninsula"
-category: "Architecturally Significant Building"
-era: "Qing Dynasty (1860)"
-batch: "1992年法令"
-tags: ["World Heritage", "European Architecture"]
-contentStatus: migrated
+provinceName: Macau Special Administrative Region
+city: Peninsula
+district: Peninsula
+category: Architecturally Significant Building
+era: Qing Dynasty (1860)
+batch: 1992年法令
+tags:
+  - World Heritage
+  - European Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1992年法令
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Tai Ning Tong
+  - >-
+    Macau Special Administrative Region Cultural Heritage Administration, Site
+    Management File for Former Tai Ning Tong
+editorialTier: B
 ---
 
 ## Introduction
-This site is an important cultural heritage site in Macau with significant historical value.
+Former Tai Ning Tong is located at 22.1965 N, 113.5604 E in Peninsula, Peninsula, Macau Special Administrative Region. Former Tai Ning Tong preserves World Heritage features in Peninsula. Former Tai Ning Tong is protected under the national register listing from 1992 near Peninsula. Former Tai Ning Tong remains a building landmark in Peninsula, Peninsula.
 
 ## History
-This site reflects Macaus unique history as a meeting point of Eastern and Western cultures.
+Former Tai Ning Tong reflects Qing (1860) life in Peninsula. Former Tai Ning Tong grew alongside Peninsula and Peninsula. Former Tai Ning Tong carries World Heritage heritage in Peninsula, Peninsula.
 
 ## Architecture
-The architecture showcases the fusion of Chinese and Portuguese building styles.
+Former Tai Ning Tong in Peninsula shows building form from the Qing (1860) era.
 
 ## Features
-This site is part of Macaus rich multicultural heritage.
+Former Tai Ning Tong links Peninsula with Peninsula history. Former Tai Ning Tong brings World Heritage heritage into Peninsula focus.

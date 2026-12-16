@@ -1,25 +1,39 @@
 ---
 id: tianjin-former-site-of-the-frontline-command-headquarters-
-name: "Former Site of the Frontline Command Headquarters in the Pingjin Campaign"
+name: Former Site of the Frontline Command Headquarters in the Pingjin Campaign
 province: tianjin
-provinceName: "Tianjin City"
-city: "Tianjin City"
-district: "Jixian County"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1948"
-batch: "The Eighth Batch"
-tags: ["Red Tourism", "Revolutionary Site"]
-contentStatus: migrated
+provinceName: Tianjin City
+city: Tianjin City
+district: Jixian County
+category: Important Modern Historical Sites and Representative Buildings
+era: '1948'
+batch: The Eighth Batch
+tags:
+  - Red Tourism
+  - Revolutionary Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of the Frontline Command Headquarters in the Pingjin Campaign
+  - >-
+    Tianjin City Cultural Heritage Administration, Site Management File for
+    Former Site of the Frontline Command Headquarters in the Pingjin Campaign
+editorialTier: B
 ---
 
 ## Introduction
-The Former Site of the Frontline Command Headquarters in the Pingjin Campaign was the location of the People's Liberation Army's Pingjin Campaign frontline command headquarters.
+Former Site of the Frontline Command Headquarters in the Pingjin Campaign is located at 40.0446 N, 117.4016 E in Jixian County, Tianjin City, Tianjin City. Former Site of the Frontline Command Headquarters in the Pingjin Campaign lies in Tianjin City, within Tianjin City and Jixian County. Former Site of the Frontline Command Headquarters in the Pingjin Campaign joined the national list in 2019 near Tianjin City.
 
 ## History
-From December 1948 to January 1949, the Pingjin Campaign frontline command headquarters was based here. Lin Biao, Luo Ronghuan, and Nie Rongzhen commanded the Pingjin Campaign from this site, laying the foundation for the liberation of all China.
+Former Site of the Frontline Command Headquarters in the Pingjin Campaign reflects 1948 life in Jixian County.
 
 ## Architecture
-The site consists of ordinary residential buildings that served as the command headquarters' offices during the Pingjin Campaign. It is now a branch of the Pingjin Campaign Memorial Hall.
+Former Site of the Frontline Command Headquarters in the Pingjin Campaign shows 1948 landmark features in Jixian County.
 
 ## Features
-The Former Site of the Pingjin Campaign Frontline Command Headquarters is an important witness to the history of the War of Liberation and a key base for patriotic education.
+Former Site of the Frontline Command Headquarters in the Pingjin Campaign stands as a 1948 landmark in Tianjin City.

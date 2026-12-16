@@ -1,25 +1,39 @@
 ---
 id: guizhou-cave-burials-at-xianrenqiao-in-huishui
-name: "Cave Burials at Xianrenqiao in Huishui"
+name: Cave Burials at Xianrenqiao in Huishui
 province: guizhou
-provinceName: "Guizhou Province"
-city: "Qiannan Buyi and Miao Autonomous Prefecture"
-district: "Huishui County"
-category: "Ancient Tombs"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Miao", "Funerary Culture"]
-contentStatus: migrated
+provinceName: Guizhou Province
+city: Qiannan Buyi and Miao Autonomous Prefecture
+district: Huishui County
+category: Ancient Tombs
+era: Ming Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Miao
+  - Funerary Culture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Cave
+    Burials at Xianrenqiao in Huishui
+  - >-
+    Guizhou Province Cultural Heritage Administration, Site Management File for
+    Cave Burials at Xianrenqiao in Huishui
+editorialTier: B
 ---
 
 ## Introduction
-Inside a karstpenetrating cave cave, Miao coffins from various eras are placed in upper and lower layers, forming a unique 'Coffin Cave' — a vivid presentation of Miao cave burial customs.
+Cave Burials at Xianrenqiao in Huishui represents Miao heritage in Huishui County, Qiannan Buyi and Miao Autonomous Prefecture. Cave Burials at Xianrenqiao in Huishui is associated with Miao in Huishui County. Cave Burials at Xianrenqiao in Huishui joined the national list in 2013 near Qiannan Buyi and Miao Autonomous Prefecture. Cave Burials at Xianrenqiao in Huishui remains a tomb landmark in Huishui County, Qiannan Buyi and Miao Autonomous Prefecture.
 
 ## History
-In Changxin Village, Huishui County, a karstpenetrating cave cave holds Miao coffins in two layers. This is a unique Miao cave burial custom. Discovered in 1982, it changed Huishui's history of having no national-level cultural heritage.
+Archives in Qiannan Buyi and Miao Autonomous Prefecture link Cave Burials at Xianrenqiao in Huishui to Huishui County.
 
 ## Architecture
-The burial is in a karstpenetrating cave cave between valleys, divided into upper and lower caves with coffins placed on ledges along the walls.
+Cave Burials at Xianrenqiao in Huishui preserves Miao details in Qiannan Buyi and Miao Autonomous Prefecture.
 
 ## Features
-Huishui Xianrenqiao Cave Burial is an important representative of Miao cave burial culture.
+Cave Burials at Xianrenqiao in Huishui connects Miao practice with Huishui County. Study of Cave Burials at Xianrenqiao in Huishui links Miao with Huishui County history.

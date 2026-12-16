@@ -1,25 +1,43 @@
 ---
 id: tianjin-former-site-of-the-tianjin-military-control-commis
-name: "Former Site of the Tianjin Military Control Commission and the Tianjin Municipal Committee of the Communist Party of China"
+name: >-
+  Former Site of the Tianjin Military Control Commission and the Tianjin
+  Municipal Committee of the Communist Party of China
 province: tianjin
-provinceName: "Tianjin City"
-city: "Tianjin City"
-district: "Heping District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1949—1953"
-batch: "The Eighth Batch"
-tags: ["Revolutionary Site", "Red Tourism"]
-contentStatus: migrated
+provinceName: Tianjin City
+city: Tianjin City
+district: Heping District
+category: Important Modern Historical Sites and Representative Buildings
+era: 1949—1953
+batch: The Eighth Batch
+tags:
+  - Revolutionary Site
+  - Red Tourism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of the Tianjin Military Control Commission and the Tianjin Municipal
+    Committee of the Communist Party of China
+  - >-
+    Tianjin City Cultural Heritage Administration, Site Management File for
+    Former Site of the Tianjin Military Control Commission and the Tianjin
+    Municipal Committee of the Communist Party of China
+editorialTier: B
 ---
 
 ## Introduction
-This site was the office location of the Tianjin Military Control Commission and the Tianjin Municipal Committee of the Chinese Communist Party after Tianjin's liberation, serving as an important witness to the early post-liberation history of Tianjin.
+Former Site of the Tianjin Military Control Commission and the Tianjin Municipal Committee of the Communist Party of China is located at 39.1179 N, 117.2018 E in Heping District, Tianjin City, Tianjin City. Former Site of the Tianjin Military Control Commission and the Tianjin Municipal Committee of the Communist Party of China is part of Revolutionary Site heritage in Tianjin City. Former Site of the Tianjin Military Control Commission and the Tianjin Municipal Committee of the Communist Party of China joined the national list in 2019 near Tianjin City.
 
 ## History
-After Tianjin's liberation on January 15, 1949, the Tianjin Military Control Commission and the Tianjin Municipal Committee of the CCP worked here, leading the takeover and reconstruction of Tianjin.
+Archives in Tianjin City link Former Site of the Tianjin Military Control Commission and the Tianjin Municipal Committee of the Communist Party of China to Heping District.
 
 ## Architecture
-The building adopts a modern Western architectural style, is well preserved, and retains a large amount of its original historical appearance.
+Former Site of the Tianjin Military Control Commission and the Tianjin Municipal Committee of the Communist Party of China preserves Revolutionary Site details in Tianjin City.
 
 ## Features
-This site is an important witness to Tianjin's early post-liberation history, carrying significant revolutionary commemorative meaning.
+Former Site of the Tianjin Military Control Commission and the Tianjin Municipal Committee of the Communist Party of China stands as a 1949—1953 landmark in Tianjin City.

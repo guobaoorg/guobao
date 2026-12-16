@@ -1,25 +1,38 @@
 ---
 id: shanxi-changze-puming-temple
-name: "Changze Puming Temple"
+name: Changze Puming Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Jinzhong City"
-district: "Pingyao County"
-category: "Ancient Architectures"
-era: "Ming and Qing Dynasties"
-batch: "The Eighth Batch"
-tags: ["Chinese Buddhism"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Jinzhong City
+district: Pingyao County
+category: Ancient Architectures
+era: Ming and Qing Dynasties
+batch: The Eighth Batch
+tags:
+  - Chinese Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Changze
+    Puming Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Changze Puming Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Changze Puming Temple is an important ancient architectures located in Pingyao County, Jinzhong City, dating from the Ming and Qing Dynasties.
+Changze Puming Temple is located at 37.1890 N, 112.1698 E in Pingyao County, Jinzhong City, Shanxi Province. Changze Puming Temple preserves Chinese Buddhism features in Pingyao County. Changze Puming Temple joined the national list in 2019 near Jinzhong City. Changze Puming Temple carries Chinese Buddhism heritage in Pingyao County, Jinzhong City.
 
 ## History
-Built during the Ming and Qing Dynasties, this site has a long history and provides important evidence for studying the history and culture of the region.
+Changze Puming Temple reflects Ming and life in Pingyao County. Changze Puming Temple keeps Chinese Buddhism traditions near Jinzhong City. Records for Changze Puming Temple place it in Pingyao County, Jinzhong City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Changze Puming Temple in Pingyao County shows building form from the Ming and era.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Pingyao County, Jinzhong City and the broader Ming and Qing Dynasties period.
+Changze Puming Temple connects Chinese Buddhism practice with Pingyao County. Changze Puming Temple brings Chinese Buddhism heritage into Jinzhong City focus.

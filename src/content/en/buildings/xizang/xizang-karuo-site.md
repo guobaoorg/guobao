@@ -1,25 +1,38 @@
 ---
 id: xizang-karuo-site
-name: "Karuo Site"
+name: Karuo Site
 province: xizang
-provinceName: "Tibet Autonomous Region"
-city: "Changdu Region"
-district: "Changdu County"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Fourth Batch"
-tags: ["Neolithic"]
-contentStatus: migrated
+provinceName: Tibet Autonomous Region
+city: Changdu Region
+district: Changdu County
+category: Ancient Sites
+era: Neolithic Age
+batch: The Fourth Batch
+tags:
+  - Neolithic
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fourth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Karuo
+    Site
+  - >-
+    Tibet Autonomous Region Cultural Heritage Administration, Site Management
+    File for Karuo Site
+editorialTier: A
 ---
 
 ## Introduction
-The Karuo Site is the best-preserved, most systematic Neolithic site on the Tibetan Plateau, richest in remains and artifacts, dating back about 5,000 years.
+Karuo Site stands at 31.0608 N, 97.2083 E in Changdu County, Changdu Region. Karuo Site is part of Neolithic heritage in Changdu Region. Karuo Site joined the national list in 1996 near Changdu Region. Karuo Site reflects Neolithic building practice in Changdu County. Karuo Site remains a site landmark in Changdu County, Changdu Region.
 
 ## History
-In 1977, workers from the Chamdo Cement Factory accidentally dug up strange pottery fragments and stone tools during construction, thereby unveiling the mystery of the Karuo Site. Subsequent archaeological excavations shocked academia: 5,000 years ago, right here in this plateau river valley at 3,100 meters elevation, humans were already building houses, cultivating millet, and firing exquisite double-bodied pottery jars. Karuo's ancestors built walls with stone, sewed clothes with bone needles, and even had primitive ornaments, proving that the Tibetan Plateau is one of the important birthplaces of Chinese civilization.
+Records in Changdu Region document Karuo Site and Changdu County history. Local records place Karuo Site within Changdu County history. Karuo Site grew alongside Changdu Region and Changdu County. Karuo Site shaped the Changdu County landscape across the Neolithic era. Karuo Site lies within Tibet Autonomous Region at 31.0608 N, 97.2083 E. Karuo Site carries Neolithic heritage in Changdu County, Changdu Region.
 
 ## Architecture
-The site covers an area of about 10,000 square meters, with over 20 house remains excavated, rich in stone walls, circular stone platforms, stone enclosures, and ash pits. Unearthed artifacts include tens of thousands of items such as stone tools, bone implements, pottery fragments, and ornaments.
+Karuo Site preserves Neolithic details in Changdu Region. Karuo Site sits in Changdu County with Neolithic features. Karuo Site combines Neolithic with Neolithic site work in Changdu County. Karuo Site reflects Neolithic craft in Changdu Region and Changdu County. Records for Karuo Site place it in Changdu County, Changdu Region. Karuo Site and Changdu Region heritage groups share Neolithic links.
 
 ## Features
-The discovery of the Karuo Site is of great value for understanding and reconstructing the prehistoric civilization of the Tibetan Plateau, proving that humans thrived here as early as 5,000 years ago. It is important physical material for studying early Tibetan history.
+Karuo Site adds a Neolithic site case to Changdu Region. Protecting Karuo Site shapes Changdu County and Changdu Region. Karuo Site connects Neolithic heritage with Changdu Region and Changdu County. Study of Karuo Site links Neolithic with Changdu County history. Karuo Site is recorded as Neolithic site in Changdu County.

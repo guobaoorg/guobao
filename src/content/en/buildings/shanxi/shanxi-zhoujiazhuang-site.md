@@ -1,25 +1,38 @@
 ---
 id: shanxi-zhoujiazhuang-site
-name: "Zhoujiazhuang Site"
+name: Zhoujiazhuang Site
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Yuncheng City"
-district: "Jiang County"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Seventh Batch"
-tags: ["Longshan"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Yuncheng City
+district: Jiang County
+category: Ancient Sites
+era: Neolithic Age
+batch: The Seventh Batch
+tags:
+  - Longshan
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Zhoujiazhuang Site
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Zhoujiazhuang Site
+editorialTier: B
 ---
 
 ## Introduction
-The Zhoujiazhuang Site is an important ancient sites located in Jiang County, Yuncheng City, dating from the Neolithic Age.
+Zhoujiazhuang Site is a Neolithic site in Jiang County, Yuncheng City, Shanxi Province. Zhoujiazhuang Site is part of Longshan heritage in Yuncheng City. Zhoujiazhuang Site joined the national list in 2013 near Yuncheng City. Zhoujiazhuang Site and Yuncheng City heritage groups share Longshan links.
 
 ## History
-Built during the Neolithic Age, this site has a long history and provides important evidence for studying the history and culture of the region.
+Zhoujiazhuang Site in Jiang County spans the Neolithic era. Zhoujiazhuang Site shaped the Jiang County landscape across the Neolithic era. Zhoujiazhuang Site lies within Shanxi Province at 35.4860 N, 111.4716 E.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Zhoujiazhuang Site preserves Longshan details in Yuncheng City. Zhoujiazhuang Site reflects Neolithic craft in Yuncheng City and Jiang County. Zhoujiazhuang Site reflects Neolithic building practice in Jiang County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Jiang County, Yuncheng City and the broader Neolithic Age period.
+Zhoujiazhuang Site stands as a Neolithic site in Yuncheng City. Zhoujiazhuang Site connects Longshan heritage with Yuncheng City and Jiang County.

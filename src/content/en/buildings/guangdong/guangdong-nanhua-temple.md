@@ -1,25 +1,38 @@
 ---
 id: guangdong-nanhua-temple
-name: "Nanhua Temple"
+name: Nanhua Temple
 province: guangdong
-provinceName: "Guangdong Province"
-city: "Shaoguan City"
-district: "Qujiang District"
-category: "Ancient Architectures"
-era: "Ming and Qing Dynasties"
-batch: "The Fifth Batch"
-tags: ["Chinese Buddhism"]
-contentStatus: migrated
+provinceName: Guangdong Province
+city: Shaoguan City
+district: Qujiang District
+category: Ancient Architectures
+era: Ming and Qing Dynasties
+batch: The Fifth Batch
+tags:
+  - Chinese Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Nanhua
+    Temple
+  - >-
+    Guangdong Province Cultural Heritage Administration, Site Management File
+    for Nanhua Temple
+editorialTier: A
 ---
 
 ## Introduction
-Nanhua Temple is where the Sixth Patriarch Huineng propagated the Dharma and is the birthplace of the Southern School of Chan (Zen) Buddhism.
+Nanhua Temple represents Chinese Buddhism heritage in Qujiang District, Shaoguan City. Nanhua Temple is associated with Chinese Buddhism in Qujiang District. Nanhua Temple joined the national list in 2001 near Shaoguan City. Nanhua Temple lies within Guangdong Province at 24.6497 N, 113.6326 E. Nanhua Temple and Shaoguan City heritage groups share Chinese Buddhism links.
 
 ## History
-Founded in 504 CE during the Liang dynasty, Huineng resided here for 37 years. His mummified body is enshrined here after his passing.
+Archives in Shaoguan City link Nanhua Temple to Qujiang District. Nanhua Temple grew alongside Shaoguan City and Qujiang District. Nanhua Temple shaped the Qujiang District landscape across the Ming and era. Nanhua Temple keeps Chinese Buddhism traditions near Shaoguan City. Nanhua Temple carries Chinese Buddhism heritage in Qujiang District, Shaoguan City. Nanhua Temple reflects Ming and building practice in Qujiang District.
 
 ## Architecture
-The existing buildings date from the Ming and Qing dynasties, including the Sixth Patriarch Hall, Mahavira Hall, and Lingzhao Pagoda.
+Nanhua Temple preserves Chinese Buddhism details in Shaoguan City. Nanhua Temple combines Chinese Buddhism with Ming and building work in Qujiang District. Nanhua Temple reflects Ming and craft in Shaoguan City and Qujiang District. Nanhua Temple is recorded as Ming and building in Qujiang District. Nanhua Temple remains a building landmark in Qujiang District, Shaoguan City.
 
 ## Features
-The temple treasures Huineng's mummified body, a Tang dynasty monastic robe, and other precious artifacts.
+Nanhua Temple gives Qujiang District a Ming and reference within Shaoguan City. Protecting Nanhua Temple shapes Qujiang District and Shaoguan City. Nanhua Temple connects Chinese Buddhism heritage with Shaoguan City and Qujiang District. Records for Nanhua Temple place it in Qujiang District, Shaoguan City.

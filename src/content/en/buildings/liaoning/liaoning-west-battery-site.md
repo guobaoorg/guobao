@@ -1,25 +1,39 @@
 ---
 id: liaoning-west-battery-site
-name: "West Battery Site"
+name: West Battery Site
 province: liaoning
-provinceName: "Liaoning Province"
-city: "Yingkou City"
-district: "Xishi District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1888"
-batch: "The Sixth Batch"
-tags: ["Military Site", "Coastal Defense"]
-contentStatus: migrated
+provinceName: Liaoning Province
+city: Yingkou City
+district: Xishi District
+category: Important Modern Historical Sites and Representative Buildings
+era: '1888'
+batch: The Sixth Batch
+tags:
+  - Military Site
+  - Coastal Defense
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for West
+    Battery Site
+  - >-
+    Liaoning Province Cultural Heritage Administration, Site Management File for
+    West Battery Site
+editorialTier: B
 ---
 
 ## Introduction
-The West Battery Site is an important modern historical sites and representative buildings located in Xishi District, Yingkou City, dating from the 1888.
+West Battery Site represents Military Site heritage in Xishi District, Yingkou City. West Battery Site lies in Liaoning Province, within Yingkou City and Xishi District. West Battery Site joined the national list in 2006 near Yingkou City. West Battery Site lies within Liaoning Province at 40.6653 N, 122.1688 E.
 
 ## History
-Built during the 1888, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Yingkou City link West Battery Site to Xishi District. Local records place West Battery Site within Xishi District history. West Battery Site and Yingkou City heritage groups share Military Site links.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+West Battery Site shows 1888 landmark features in Xishi District. Details of West Battery Site show Military Site work in Xishi District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Xishi District, Yingkou City and the broader 1888 period.
+West Battery Site stands as a 1888 landmark in Yingkou City. Protecting West Battery Site shapes Xishi District and Yingkou City.

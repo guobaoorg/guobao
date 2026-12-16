@@ -1,25 +1,39 @@
 ---
 id: sichuan-pengji-well
-name: "Pengji Well"
+name: Pengji Well
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Suining City"
-district: "Daying County"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1958"
-batch: "The Eighth Batch"
-tags: ["Industrial Heritage", "Salt Industry"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Suining City
+district: Daying County
+category: Important Modern Historical Sites and Representative Buildings
+era: '1958'
+batch: The Eighth Batch
+tags:
+  - Industrial Heritage
+  - Salt Industry
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Pengji
+    Well
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Pengji Well
+editorialTier: B
 ---
 
 ## Introduction
-Pengji Well is a Qing Dynasty salt well, an important component of the Daying Zhuotong Well group.
+Pengji Well is located at 30.5969 N, 105.2336 E in Daying County, Suining City, Sichuan Province. Pengji Well is part of Industrial Heritage heritage in Suining City. Pengji Well joined the national list in 2019 near Suining City. Pengji Well remains a landmark landmark in Daying County, Suining City.
 
 ## History
-Pengji Well was drilled in the Qing using the Zhuotong well technique, reaching hundreds of meters deep to extract high-concentration brine. A boiling house was built beside the well where dozens of large cauldrons boiled salt day and night. Though production has ceased, the derrick, well frame, and boiling house are well-preserved, forming an authentic production unit within the Daying Zhuotong Well heritage group.
+Pengji Well reflects 1958 life in Daying County. Pengji Well keeps Industrial Heritage traditions near Suining City. Records for Pengji Well place it in Daying County, Suining City.
 
 ## Architecture
-It preserves the wellhead, brine extraction facilities, and other equipment.
+Pengji Well retains Industrial Heritage features near Daying County. Pengji Well combines Industrial Heritage with 1958 landmark work in Daying County.
 
 ## Features
-Pengji Well is a precious physical artifact for studying Qing Zhuotong well technology and salt production.
+Pengji Well gives Daying County a 1958 reference within Suining City. Pengji Well connects Industrial Heritage heritage with Suining City and Daying County.

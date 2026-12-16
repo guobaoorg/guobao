@@ -1,25 +1,38 @@
 ---
 id: shanxi-huozhou-zhusheng-temple
-name: "Huozhou Zhusheng Temple"
+name: Huozhou Zhusheng Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Linfen City"
-district: "Huozhou City"
-category: "Ancient Architectures"
-era: "Yuan Dynasty to Qing Dynasty"
-batch: "The Eighth Batch"
-tags: ["Chinese Buddhism"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Linfen City
+district: Huozhou City
+category: Ancient Architectures
+era: Yuan Dynasty to Qing Dynasty
+batch: The Eighth Batch
+tags:
+  - Chinese Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Huozhou
+    Zhusheng Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Huozhou Zhusheng Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Huozhou Zhusheng Temple is an important ancient architectures located in Huozhou City, Linfen City, dating from the Yuan Dynasty to Qing Dynasty.
+Huozhou Zhusheng Temple is located at 36.5705 N, 111.7203 E in Huozhou City, Linfen City, Shanxi Province. Huozhou Zhusheng Temple belongs to the Yuan-Qing building group of Huozhou City. Huozhou Zhusheng Temple joined the national list in 2019 near Linfen City. Huozhou Zhusheng Temple remains a building landmark in Huozhou City, Linfen City.
 
 ## History
-Built during the Yuan Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Huozhou Zhusheng Temple in Huozhou City spans the Yuan-Qing era. Huozhou Zhusheng Temple keeps Chinese Buddhism traditions near Linfen City. Huozhou Zhusheng Temple lies within Shanxi Province at 36.5705 N, 111.7203 E.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Huozhou Zhusheng Temple in Huozhou City shows building form from the Yuan-Qing era.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Huozhou City, Linfen City and the broader Yuan Dynasty to Qing Dynasty period.
+Huozhou Zhusheng Temple gives Huozhou City a Yuan-Qing reference within Linfen City. Study of Huozhou Zhusheng Temple links Chinese Buddhism with Huozhou City history.

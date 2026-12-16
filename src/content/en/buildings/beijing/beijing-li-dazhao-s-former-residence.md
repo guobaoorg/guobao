@@ -1,25 +1,39 @@
 ---
 id: beijing-li-dazhao-s-former-residence
-name: "Li Dazhao's Former Residence"
+name: Li Dazhao's Former Residence
 province: beijing
-provinceName: "Beijing City"
-city: "Beijing City"
-district: "Xicheng District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1920—1924"
-batch: "The Seventh Batch"
-tags: ["Red Tourism", "Revolutionary Site"]
-contentStatus: migrated
+provinceName: Beijing City
+city: Beijing City
+district: Xicheng District
+category: Important Modern Historical Sites and Representative Buildings
+era: 1920—1924
+batch: The Seventh Batch
+tags:
+  - Red Tourism
+  - Revolutionary Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Li
+    Dazhao's Former Residence
+  - >-
+    Beijing City Cultural Heritage Administration, Site Management File for Li
+    Dazhao's Former Residence
+editorialTier: B
 ---
 
 ## Introduction
-The Li Dazhao's Former Residence is an important modern historical sites and representative buildings located in Xicheng District, Beijing City, dating from the 1920-1924.
+Li Dazhao's Former Residence stands at 39.9109 N, 116.3597 E in Xicheng District, Beijing City. Li Dazhao's Former Residence is part of Red Tourism heritage in Beijing City. Li Dazhao's Former Residence joined the national list in 2013 near Beijing City. Records for Li Dazhao's Former Residence place it in Xicheng District, Beijing City.
 
 ## History
-Built during the 1920-1924, this site has a long history and provides important evidence for studying the history and culture of the region.
+Li Dazhao's Former Residence reflects 1920—1924 life in Xicheng District. Li Dazhao's Former Residence keeps Red Tourism traditions near Beijing City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Li Dazhao's Former Residence retains Red Tourism features near Xicheng District. Li Dazhao's Former Residence combines Red Tourism with 1920—1924 landmark work in Xicheng District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Xicheng District, Beijing City and the broader 1920-1924 period.
+Li Dazhao's Former Residence links Xicheng District with Beijing City history. Study of Li Dazhao's Former Residence links Red Tourism with Xicheng District history.

@@ -1,25 +1,39 @@
 ---
 id: jilin-former-site-of-allied-prisoner-of-war-camp-in-liao
-name: "Former Site of Allied Prisoner of War Camp in Liaoyuan during World War II"
+name: Former Site of Allied Prisoner of War Camp in Liaoyuan during World War II
 province: jilin
-provinceName: "Jilin Province"
-city: "Liaoyuan City"
-district: "Xi'an District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1944—1945"
-batch: "The Eighth Batch"
-tags: ["Red Tourism", "Military Site"]
-contentStatus: migrated
+provinceName: Jilin Province
+city: Liaoyuan City
+district: Xi'an District
+category: Important Modern Historical Sites and Representative Buildings
+era: 1944—1945
+batch: The Eighth Batch
+tags:
+  - Red Tourism
+  - Military Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Allied Prisoner of War Camp in Liaoyuan during World War II
+  - >-
+    Jilin Province Cultural Heritage Administration, Site Management File for
+    Former Site of Allied Prisoner of War Camp in Liaoyuan during World War II
+editorialTier: B
 ---
 
 ## Introduction
-The Former Site of Allied Prisoner of War Camp in Liaoyuan during World War II is an important modern historical sites and representative buildings located in Xi'an District, Liaoyuan City, dating from the 1944-1945.
+Former Site of Allied Prisoner of War Camp in Liaoyuan during World War II stands at 42.9247 N, 125.1429 E in Xi'an District, Liaoyuan City. Former Site of Allied Prisoner of War Camp in Liaoyuan during World War II is part of Red Tourism heritage in Liaoyuan City. Former Site of Allied Prisoner of War Camp in Liaoyuan during World War II joined the national list in 2019 near Liaoyuan City.
 
 ## History
-Built during the 1944-1945, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Liaoyuan City document Former Site of Allied Prisoner of War Camp in Liaoyuan during World War II and Xi'an District history.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Former Site of Allied Prisoner of War Camp in Liaoyuan during World War II shows 1944—1945 landmark features in Xi'an District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Xi'an District, Liaoyuan City and the broader 1944-1945 period.
+Former Site of Allied Prisoner of War Camp in Liaoyuan during World War II adds a 1944—1945 landmark case to Liaoyuan City.

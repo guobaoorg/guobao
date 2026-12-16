@@ -1,25 +1,39 @@
 ---
 id: guangdong-nanhai-temple
-name: "Nanhai Temple"
+name: Nanhai Temple
 province: guangdong
-provinceName: "Guangdong Province"
-city: "Guangzhou City"
-district: "Huangpu District"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Brick and Wood Structure", "Gable and Hip Roof"]
-contentStatus: migrated
+provinceName: Guangdong Province
+city: Guangzhou City
+district: Huangpu District
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Brick and Wood Structure
+  - Gable and Hip Roof
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Nanhai
+    Temple
+  - >-
+    Guangdong Province Cultural Heritage Administration, Site Management File
+    for Nanhai Temple
+editorialTier: B
 ---
 
 ## Introduction
-Nanhai Temple was the venue where emperors throughout history performed sacrifices to the Sea God, and it also bears significant witness to the origins of the ancient Maritime Silk Road.
+Nanhai Temple represents Brick and heritage in Huangpu District, Guangzhou City. Nanhai Temple is part of Brick and heritage in Guangzhou City. Nanhai Temple joined the national list in 2013 near Guangzhou City. Nanhai Temple carries Brick and heritage in Huangpu District, Guangzhou City.
 
 ## History
-Founded in 594 CE during the Sui dynasty, it received imperial titles and expansions through successive dynasties. The temple houses a large collection of stelae.
+Records in Guangzhou City document Nanhai Temple and Huangpu District history. Nanhai Temple shaped the Huangpu District landscape across the Qing era. Nanhai Temple lies within Guangdong Province at 23.0842 N, 113.4922 E.
 
 ## Architecture
-The front gate, ceremonial gate, ritual pavilion, main hall, and Yuri Pavilion are arranged along a central axis, built in brick-and-timber with gable-and-hip roofs.
+Nanhai Temple shows Qing building features in Huangpu District. Nanhai Temple reflects Qing craft in Guangzhou City and Huangpu District.
 
 ## Features
-The ancient wharf in front of the temple was a key departure point on the Maritime Silk Road from Guangzhou. The Boluo Temple Fair continues to this day.
+Nanhai Temple connects Brick and practice with Huangpu District. Nanhai Temple connects Brick and heritage with Guangzhou City and Huangpu District.

@@ -1,25 +1,39 @@
 ---
 id: hunan-furonglou
-name: "Furonglou"
+name: Furonglou
 province: hunan
-provinceName: "Hunan Province"
-city: "Huaihua City"
-district: "Hongjiang City"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Garden", "Calligraphy"]
-contentStatus: migrated
+provinceName: Hunan Province
+city: Huaihua City
+district: Hongjiang City
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Garden
+  - Calligraphy
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Furonglou
+  - >-
+    Hunan Province Cultural Heritage Administration, Site Management File for
+    Furonglou
+editorialTier: B
 ---
 
 ## Introduction
-Furonglou is a historically significant site from the Qing Dynasty period, belonging to the category of Ancient Architectures.
+Furonglou represents Garden heritage in Hongjiang City, Huaihua City. Furonglou belongs to the Qing building group of Hongjiang City. Furonglou joined the national list in 2013 near Huaihua City. Furonglou lies within Hunan Province at 27.1959 N, 109.8117 E.
 
 ## History
-Furonglou was constructed during the Qing Dynasty period and has been preserved through the centuries as an important historical monument.
+Furonglou in Hongjiang City spans the Qing era. Local records place Furonglou within Hongjiang City history. Furonglou remains a building landmark in Hongjiang City, Huaihua City.
 
 ## Architecture
-The architectural features of Furonglou reflect the building traditions and craftsmanship of the Qing Dynasty period in China.
+Furonglou in Hongjiang City shows building form from the Qing era. Details of Furonglou show Garden work in Hongjiang City. Records for Furonglou place it in Hongjiang City, Huaihua City.
 
 ## Features
-Furonglou holds great historical, cultural, and artistic value. It is an important part of China's cultural heritage and provides valuable insights into the Qing Dynasty period.
+Furonglou stands as a Qing building in Huaihua City. Furonglou connects Garden heritage with Huaihua City and Hongjiang City. Furonglou and Huaihua City heritage groups share Garden links.

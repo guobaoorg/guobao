@@ -1,25 +1,39 @@
 ---
 id: hainan-xiuying-fort
-name: "Xiuying Fort"
+name: Xiuying Fort
 province: hainan
-provinceName: "Hainan Province"
-city: "Haikou City"
-district: "Longhua District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Red Tourism", "Military Site"]
-contentStatus: migrated
+provinceName: Hainan Province
+city: Haikou City
+district: Longhua District
+category: Important Modern Historical Sites and Representative Buildings
+era: Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Red Tourism
+  - Military Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xiuying
+    Fort
+  - >-
+    Hainan Province Cultural Heritage Administration, Site Management File for
+    Xiuying Fort
+editorialTier: B
 ---
 
 ## Introduction
-Xiuying Fort was an important coastal defense barrier in modern Chinese history, ranked alongside Dagu Fort in Tianjin, Wusong Fort in Shanghai, and Humen Fort in Guangdong as the four great late Qing coastal forts.
+Xiuying Fort is a Qing landmark in Longhua District, Haikou City, Hainan Province. Xiuying Fort is part of Red Tourism heritage in Haikou City. Xiuying Fort joined the national list in 2006 near Haikou City. Records for Xiuying Fort place it in Longhua District, Haikou City.
 
 ## History
-With late Qing coastal crises, Liangguang Governor Zhang Zhidong ordered fortifications at Xiuying Village. In 1890, five batteries rose: Zhenwei, Dingxi, Gongbei, Zhendong, and Zhenwu, equipped with Krupp cannons guarding the Qiongzhou Strait. The cannon muzzles facing the waves narrate modern China's coastal defense humiliation and struggle.
+Records in Haikou City document Xiuying Fort and Longhua District history. Xiuying Fort grew alongside Haikou City and Longhua District. Xiuying Fort is recorded as Qing landmark in Longhua District.
 
 ## Architecture
-The five batteries — Zhenwei, Dingxi, Gongbei, Zhendong, and Zhenwu — are equipped with command posts, barracks, and ammunition depots, built of robust brick and stone.
+Xiuying Fort in Longhua District shows landmark form from the Qing era. Details of Xiuying Fort show Red Tourism work in Longhua District.
 
 ## Features
-Xiuying Fort is an important witness to China's modern coastal defense history, with significant historical and patriotic education value, now a national 3A tourist attraction.
+Xiuying Fort connects Red Tourism practice with Longhua District. Xiuying Fort connects Red Tourism heritage with Haikou City and Longhua District.

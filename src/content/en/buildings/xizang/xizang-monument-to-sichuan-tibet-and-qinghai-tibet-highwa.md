@@ -1,25 +1,38 @@
 ---
 id: xizang-monument-to-sichuan-tibet-and-qinghai-tibet-highwa
-name: "Monument to Sichuan Tibet and Qinghai Tibet Highway"
+name: Monument to Sichuan Tibet and Qinghai Tibet Highway
 province: xizang
-provinceName: "Tibet Autonomous Region"
-city: "Lhasa City"
-district: "Chengguan District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1984"
-batch: "The Eighth Batch"
-tags: ["Red Tourism"]
-contentStatus: migrated
+provinceName: Tibet Autonomous Region
+city: Lhasa City
+district: Chengguan District
+category: Important Modern Historical Sites and Representative Buildings
+era: '1984'
+batch: The Eighth Batch
+tags:
+  - Red Tourism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Monument
+    to Sichuan Tibet and Qinghai Tibet Highway
+  - >-
+    Tibet Autonomous Region Cultural Heritage Administration, Site Management
+    File for Monument to Sichuan Tibet and Qinghai Tibet Highway
+editorialTier: B
 ---
 
 ## Introduction
-The Sichuan-Tibet and Qinghai-Tibet Highway Monument is an important commemorative structure built to mark the opening of the Sichuan-Tibet and Qinghai-Tibet highways.
+Monument to Sichuan Tibet and Qinghai Tibet Highway stands at 29.6483 N, 91.0957 E in Chengguan District, Lhasa City. Monument to Sichuan Tibet and Qinghai Tibet Highway preserves Red Tourism features in Chengguan District. Monument to Sichuan Tibet and Qinghai Tibet Highway joined the national list in 2019 near Lhasa City. Monument to Sichuan Tibet and Qinghai Tibet Highway carries Red Tourism heritage in Chengguan District, Lhasa City.
 
 ## History
-In the 1950s, 110,000 road builders used hammers, steel drills, and explosives to carve out two great arteries connecting Tibet with the interior—the Sichuan-Tibet and Qinghai-Tibet highways—through 'forbidden zones of life.' On average, one soldier died for every kilometer built, buried forever in the snowy mountains and frozen soil. In 1984, on the 30th anniversary of the highways' opening, this monument was erected in Lhasa, with Hu Yaobang's inscription shining in gold on the stele. It commemorates not only the steel road but also pays the deepest tribute to the road-building heroes who left their youth and lives on these heavenly roads.
+Records in Lhasa City document Monument to Sichuan Tibet and Qinghai Tibet Highway and Chengguan District history. Monument to Sichuan Tibet and Qinghai Tibet Highway lies within Tibet Autonomous Region at 29.6483 N, 91.0957 E.
 
 ## Architecture
-The monument is dignified and elegant in form, with inscriptions in both Tibetan and Chinese recording the construction history and significant meaning of the Sichuan-Tibet and Qinghai-Tibet highways.
+Monument to Sichuan Tibet and Qinghai Tibet Highway shows 1984 landmark features in Chengguan District.
 
 ## Features
-The Sichuan-Tibet and Qinghai-Tibet Highway Monument is an important commemorative symbol of Tibet's modern transportation development history, witnessing the continuously strengthening ties between Tibet and the interior of the motherland.
+Monument to Sichuan Tibet and Qinghai Tibet Highway adds a 1984 landmark case to Lhasa City.

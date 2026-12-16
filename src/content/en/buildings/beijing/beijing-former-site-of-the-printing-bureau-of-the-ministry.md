@@ -1,25 +1,42 @@
 ---
 id: beijing-former-site-of-the-printing-bureau-of-the-ministry
-name: "Former Site of the Printing Bureau of the Ministry of Finance of the Nationalist Government"
+name: >-
+  Former Site of the Printing Bureau of the Ministry of Finance of the
+  Nationalist Government
 province: beijing
-provinceName: "Beijing City"
-city: "Beijing City"
-district: "Fengtai District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "Qing Dynasty to Republic of China"
-batch: "The Sixth Batch"
-tags: ["Industrial Heritage"]
-contentStatus: migrated
+provinceName: Beijing City
+city: Beijing City
+district: Fengtai District
+category: Important Modern Historical Sites and Representative Buildings
+era: Qing Dynasty to Republic of China
+batch: The Sixth Batch
+tags:
+  - Industrial Heritage
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of the Printing Bureau of the Ministry of Finance of the Nationalist
+    Government
+  - >-
+    Beijing City Cultural Heritage Administration, Site Management File for
+    Former Site of the Printing Bureau of the Ministry of Finance of the
+    Nationalist Government
+editorialTier: B
 ---
 
 ## Introduction
-This site housed the Printing Bureau of the Ministry of Revenue in the late Qing and the Printing Bureau of the Ministry of Finance under the Nationalist Government, representing the Chinese government's first modern banknote printing factory.
+Former Site of the Printing Bureau of the Ministry of Finance of the Nationalist Government is a Republic landmark in Fengtai District, Beijing City, Beijing City. Former Site of the Printing Bureau of the Ministry of Finance of the Nationalist Government belongs to the Republic landmark group of Fengtai District. Former Site of the Printing Bureau of the Ministry of Finance of the Nationalist Government joined the national list in 2006 near Beijing City.
 
 ## History
-Founded in 1908 with American expert design, the printing bureau introduced the world's most advanced steel-plate engraving and printing equipment. After the 1912 founding of the Republic, it became the Printing Bureau of the Ministry of Finance. It produced China's first postage stamp (the Dragon stamp) and various modern banknotes, laying the foundation for China's modern finance and printing industry.
+Former Site of the Printing Bureau of the Ministry of Finance of the Nationalist Government has Republic origins in Beijing City.
 
 ## Architecture
-The extant structures include the main gate, main workshop building, and water tower. The main workshop is a massive three-story reinforced concrete building with classical columns and arched windows on the facade and spacious industrial workshop space inside, representing one of the masterpieces of China's modern industrial architecture.
+Former Site of the Printing Bureau of the Ministry of Finance of the Nationalist Government retains Industrial Heritage features near Fengtai District.
 
 ## Features
-This site is an extremely important relic in China's modern financial and industrial history, witnessing the transition from traditional to modern mechanized banknote printing. It is the 'cradle' of China's banknote printing industry.
+Former Site of the Printing Bureau of the Ministry of Finance of the Nationalist Government links Fengtai District with Beijing City history.

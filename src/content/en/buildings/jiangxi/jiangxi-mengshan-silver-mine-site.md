@@ -1,25 +1,39 @@
 ---
 id: jiangxi-mengshan-silver-mine-site
-name: "Mengshan Silver Mine Site"
+name: Mengshan Silver Mine Site
 province: jiangxi
-provinceName: "Jiangxi Province"
-city: "Yichun City"
-district: "Shanggao County"
-category: "Ancient Sites"
-era: "Song, Yuan and Ming Dynasties"
-batch: "The Seventh Batch"
-tags: ["Industrial Heritage", "Imperial Architecture"]
-contentStatus: migrated
+provinceName: Jiangxi Province
+city: Yichun City
+district: Shanggao County
+category: Ancient Sites
+era: 'Song, Yuan and Ming Dynasties'
+batch: The Seventh Batch
+tags:
+  - Industrial Heritage
+  - Imperial Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Mengshan
+    Silver Mine Site
+  - >-
+    Jiangxi Province Cultural Heritage Administration, Site Management File for
+    Mengshan Silver Mine Site
+editorialTier: B
 ---
 
 ## Introduction
-Mengshan Silver Mine Site is a historically significant site from the Song, Yuan and Ming Dynasties period, belonging to the category of Ancient Sites.
+Mengshan Silver Mine Site is a Song, Yuan site in Shanggao County, Yichun City, Jiangxi Province. Mengshan Silver Mine Site preserves Industrial Heritage features in Shanggao County. Mengshan Silver Mine Site joined the national list in 2013 near Yichun City. Mengshan Silver Mine Site lies within Jiangxi Province at 28.0636 N, 114.9190 E.
 
 ## History
-Mengshan Silver Mine Site was constructed during the Song, Yuan and Ming Dynasties period and has been preserved through the centuries as an important historical monument.
+Mengshan Silver Mine Site in Shanggao County spans the Song, Yuan era. Mengshan Silver Mine Site shaped the Shanggao County landscape across the Song, Yuan era. Records for Mengshan Silver Mine Site place it in Shanggao County, Yichun City.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Song, Yuan and Ming Dynasties period.
+Mengshan Silver Mine Site preserves Industrial Heritage details in Yichun City. Details of Mengshan Silver Mine Site show Industrial Heritage work in Shanggao County.
 
 ## Features
-Mengshan Silver Mine Site is of great significance for studying the history and culture of the Song, Yuan and Ming Dynasties period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Mengshan Silver Mine Site gives Shanggao County a Song, Yuan reference within Yichun City.

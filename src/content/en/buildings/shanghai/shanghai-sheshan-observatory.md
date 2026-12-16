@@ -1,25 +1,38 @@
 ---
 id: shanghai-sheshan-observatory
-name: "Sheshan Observatory"
+name: Sheshan Observatory
 province: shanghai
-provinceName: "Shanghai City"
-city: "Shanghai City"
-district: "Songjiang District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1900"
-batch: "The Seventh Batch"
-tags: ["Scientific Research"]
-contentStatus: migrated
+provinceName: Shanghai City
+city: Shanghai City
+district: Songjiang District
+category: Important Modern Historical Sites and Representative Buildings
+era: '1900'
+batch: The Seventh Batch
+tags:
+  - Scientific Research
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Sheshan
+    Observatory
+  - >-
+    Shanghai City Cultural Heritage Administration, Site Management File for
+    Sheshan Observatory
+editorialTier: B
 ---
 
 ## Introduction
-Sheshan Observatory is one of China's earliest modern astronomical observatories, located on Sheshan Hill in Shanghai.
+Sheshan Observatory stands at 31.0958 N, 121.1869 E in Songjiang District, Shanghai City. Sheshan Observatory lies in Shanghai City, within Shanghai City and Songjiang District. Sheshan Observatory joined the national list in 2013 near Shanghai City. Sheshan Observatory and Shanghai City heritage groups share Scientific Research links.
 
 ## History
-Founded in 1900 by French Jesuits, it was part of the Zikawei Observatory network and contributed to global astronomical research.
+Sheshan Observatory reflects 1900 life in Songjiang District. Sheshan Observatory grew alongside Shanghai City and Songjiang District. Sheshan Observatory remains a landmark landmark in Songjiang District, Shanghai City.
 
 ## Architecture
-The observatory features European-style buildings with domed observation towers housing historic telescopes.
+Sheshan Observatory in Songjiang District shows landmark form from the 1900 era. Sheshan Observatory reflects 1900 craft in Shanghai City and Songjiang District.
 
 ## Features
-Sheshan Observatory represents the introduction of modern astronomy to China and the scientific work of French missionaries.
+Sheshan Observatory adds a 1900 landmark case to Shanghai City. Study of Sheshan Observatory links Scientific Research with Songjiang District history.

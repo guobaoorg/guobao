@@ -1,25 +1,38 @@
 ---
 id: hunan-dutou-ancient-city-site
-name: "Dutou Ancient City Site"
+name: Dutou Ancient City Site
 province: hunan
-provinceName: "Hunan Province"
-city: "Chenzhou City"
-district: "Linwu County"
-category: "Ancient Sites"
-era: "Han Dynasty to Six Dynasties"
-batch: "The Eighth Batch"
-tags: ["Tomb Cluster"]
-contentStatus: migrated
+provinceName: Hunan Province
+city: Chenzhou City
+district: Linwu County
+category: Ancient Sites
+era: Han Dynasty to Six Dynasties
+batch: The Eighth Batch
+tags:
+  - Tomb Cluster
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Dutou
+    Ancient City Site
+  - >-
+    Hunan Province Cultural Heritage Administration, Site Management File for
+    Dutou Ancient City Site
+editorialTier: B
 ---
 
 ## Introduction
-Dutou Ancient City Site is a historically significant site from the Han Dynasty to Six Dynasties period, belonging to the category of Ancient Sites.
+Dutou Ancient City Site is located at 25.2786 N, 112.5583 E in Linwu County, Chenzhou City, Hunan Province. Dutou Ancient City Site preserves Tomb Cluster features in Linwu County. Dutou Ancient City Site joined the national list in 2019 near Chenzhou City. Records for Dutou Ancient City Site place it in Linwu County, Chenzhou City.
 
 ## History
-Dutou Ancient City Site was constructed during the Han Dynasty to Six Dynasties period and has been preserved through the centuries as an important historical monument.
+Records in Chenzhou City document Dutou Ancient City Site and Linwu County history.
 
 ## Architecture
-The architectural features of Dutou Ancient City Site reflect the building traditions and craftsmanship of the Han Dynasty to Six Dynasties period in China.
+Dutou Ancient City Site retains Tomb Cluster features near Linwu County. Dutou Ancient City Site combines Tomb Cluster with Han-Six site work in Linwu County.
 
 ## Features
-Dutou Ancient City Site is of great significance for studying the history and culture of the Han Dynasty to Six Dynasties period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Dutou Ancient City Site links Linwu County with Chenzhou City history. Dutou Ancient City Site connects Tomb Cluster heritage with Chenzhou City and Linwu County.

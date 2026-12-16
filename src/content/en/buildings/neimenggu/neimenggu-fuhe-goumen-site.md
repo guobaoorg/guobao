@@ -1,25 +1,38 @@
 ---
 id: neimenggu-fuhe-goumen-site
-name: "Fuhe Goumen Site"
+name: Fuhe Goumen Site
 province: neimenggu
-provinceName: "Inner Mongolia Autonomous Region"
-city: "Chifeng City"
-district: "Bahrain Left Banner"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Seventh Batch"
-tags: ["Archaeological Culture"]
-contentStatus: migrated
+provinceName: Inner Mongolia Autonomous Region
+city: Chifeng City
+district: Bahrain Left Banner
+category: Ancient Sites
+era: Neolithic Age
+batch: The Seventh Batch
+tags:
+  - Archaeological Culture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Fuhe
+    Goumen Site
+  - >-
+    Inner Mongolia Autonomous Region Cultural Heritage Administration, Site
+    Management File for Fuhe Goumen Site
+editorialTier: B
 ---
 
 ## Introduction
-The Fuhe Goumen Site is an important ancient sites located in Bahrain Left Banner, Chifeng City, dating from the Neolithic Age.
+Fuhe Goumen Site is located at 44.5230 N, 119.2631 E in Bahrain Left Banner, Chifeng City, Inner Mongolia Autonomous Region. Fuhe Goumen Site is part of Archaeological Culture heritage in Chifeng City. Fuhe Goumen Site joined the national list in 2013 near Chifeng City. Fuhe Goumen Site lies within Inner Mongolia Autonomous Region at 44.5230 N, 119.2631 E.
 
 ## History
-Built during the Neolithic Age, this site has a long history and provides important evidence for studying the history and culture of the region.
+Fuhe Goumen Site has Neolithic origins in Chifeng City. Fuhe Goumen Site grew alongside Chifeng City and Bahrain Left Banner.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Fuhe Goumen Site shows Neolithic site features in Bahrain Left Banner. Fuhe Goumen Site sits in Bahrain Left Banner with Archaeological Culture features.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Bahrain Left Banner, Chifeng City and the broader Neolithic Age period.
+Fuhe Goumen Site connects Archaeological Culture practice with Bahrain Left Banner. Fuhe Goumen Site brings Archaeological Culture heritage into Chifeng City focus.

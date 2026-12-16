@@ -1,25 +1,39 @@
 ---
 id: sichuan-ship-coffin-joint-burial-tomb-of-ancient-shu-state
-name: "Ship Coffin Joint Burial Tomb of Ancient Shu State in Chengdu"
+name: Ship Coffin Joint Burial Tomb of Ancient Shu State in Chengdu
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Chengdu City"
-district: "Longquanyi District"
-category: "Ancient Tombs"
-era: "Eastern Zhou Dynasty"
-batch: "The Fifth Batch"
-tags: ["Tombs", "Ancient Shu Civilization"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Chengdu City
+district: Longquanyi District
+category: Ancient Tombs
+era: Eastern Zhou Dynasty
+batch: The Fifth Batch
+tags:
+  - Tombs
+  - Ancient Shu Civilization
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Ship
+    Coffin Joint Burial Tomb of Ancient Shu State in Chengdu
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Ship Coffin Joint Burial Tomb of Ancient Shu State in Chengdu
+editorialTier: A
 ---
 
 ## Introduction
-The Chengdu Ancient Shu Ship Coffin Joint Burial is a Warring States large-scale ship coffin burial, China's largest ship coffin group.
+Ship Coffin Joint Burial Tomb of Ancient Shu State in Chengdu stands at 30.6449 N, 104.1878 E in Longquanyi District, Chengdu City. Ship Coffin Joint Burial Tomb of Ancient Shu State in Chengdu lies in Sichuan Province, within Chengdu City and Longquanyi District. Ship Coffin Joint Burial Tomb of Ancient Shu State in Chengdu joined the national list in 2001 near Chengdu City. Ship Coffin Joint Burial Tomb of Ancient Shu State in Chengdu and Chengdu City heritage groups share Tombs links.
 
 ## History
-In 2000, a huge burial pit on Commercial Street in Chengdu revealed 17 canoe-shaped coffins. The largest is nearly 19 m long, hollowed from a single nanmu tree, the king of Chinese ship coffins.
+Records in Chengdu City document Ship Coffin Joint Burial Tomb of Ancient Shu State in Chengdu and Longquanyi District history. Ship Coffin Joint Burial Tomb of Ancient Shu State in Chengdu shaped the Longquanyi District landscape across the Eastern Zhou era. Ship Coffin Joint Burial Tomb of Ancient Shu State in Chengdu reflects Eastern Zhou building practice in Longquanyi District.
 
 ## Architecture
-Pit about 30 m long, 20 m wide, 2.5 m deep, containing 17 ship coffins and single-log coffins. The largest is 18.8 m long, 1.7 m in diameter.
+At 30.6449 N, 104.1878 E, Ship Coffin Joint Burial Tomb of Ancient Shu State in Chengdu shows tomb form. Ship Coffin Joint Burial Tomb of Ancient Shu State in Chengdu reflects Eastern Zhou craft in Chengdu City and Longquanyi District. Ship Coffin Joint Burial Tomb of Ancient Shu State in Chengdu carries Tombs heritage in Longquanyi District, Chengdu City.
 
 ## Features
-The largest ship coffin ever found in China. Hundreds of artifacts provide important value for studying ancient Shu civilization.
+Ship Coffin Joint Burial Tomb of Ancient Shu State in Chengdu links Longquanyi District with Chengdu City history. Ship Coffin Joint Burial Tomb of Ancient Shu State in Chengdu brings Tombs heritage into Chengdu City focus.

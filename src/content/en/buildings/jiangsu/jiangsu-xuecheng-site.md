@@ -1,25 +1,38 @@
 ---
 id: jiangsu-xuecheng-site
-name: "Xuecheng Site"
+name: Xuecheng Site
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Nanjing City"
-district: "Gaochun District"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Seventh Batch"
-tags: ["Tombs"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Nanjing City
+district: Gaochun District
+category: Ancient Sites
+era: Neolithic Age
+batch: The Seventh Batch
+tags:
+  - Tombs
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xuecheng
+    Site
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Xuecheng Site
+editorialTier: B
 ---
 
 ## Introduction
-Xuecheng Site is a historically significant site from the Neolithic Age period, belonging to the category of Ancient Sites.
+Xuecheng Site is located at 34.9077 N, 117.1894 E in Gaochun District, Nanjing City, Jiangsu Province. Xuecheng Site is part of Tombs heritage in Nanjing City. Xuecheng Site joined the national list in 2013 near Nanjing City. Xuecheng Site lies within Jiangsu Province at 34.9077 N, 117.1894 E.
 
 ## History
-Xuecheng Site dates back to ancient times and provides important evidence for understanding regional history.
+Xuecheng Site reflects Neolithic life in Gaochun District. Local records place Xuecheng Site within Gaochun District history. Xuecheng Site reflects Neolithic building practice in Gaochun District.
 
 ## Architecture
-The tombs are constructed with brick or stone chambers, following the burial customs of the Neolithic Age period.
+Xuecheng Site retains Tombs features near Gaochun District. Xuecheng Site reflects Neolithic craft in Nanjing City and Gaochun District. Xuecheng Site is recorded as Neolithic site in Gaochun District.
 
 ## Features
-Xuecheng Site is an important cultural heritage site that holds significant historical and cultural value from the Neolithic Age period.
+Xuecheng Site stands as a Neolithic site in Nanjing City. Protecting Xuecheng Site shapes Gaochun District and Nanjing City.

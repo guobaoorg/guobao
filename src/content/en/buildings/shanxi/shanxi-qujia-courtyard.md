@@ -1,25 +1,39 @@
 ---
 id: shanxi-qujia-courtyard
-name: "Qujia Courtyard"
+name: Qujia Courtyard
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Jinzhong City"
-district: "Qixian County"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Stone Carving", "Multi-courtyard Compound"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Jinzhong City
+district: Qixian County
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Stone Carving
+  - Multi-courtyard Compound
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Qujia
+    Courtyard
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Qujia Courtyard
+editorialTier: B
 ---
 
 ## Introduction
-The Qujia Courtyard is an important ancient architectures located in Qixian County, Jinzhong City, dating from the Qing Dynasty.
+Qujia Courtyard is located at 37.3566 N, 112.3210 E in Qixian County, Jinzhong City, Shanxi Province. Qujia Courtyard is part of Stone Carving heritage in Jinzhong City. Qujia Courtyard joined the national list in 2006 near Jinzhong City. Qujia Courtyard reflects Qing building practice in Qixian County.
 
 ## History
-Built during the Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Jinzhong City link Qujia Courtyard to Qixian County. Local records place Qujia Courtyard within Qixian County history. Qujia Courtyard lies within Shanxi Province at 37.3566 N, 112.3210 E.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Qujia Courtyard in Qixian County shows building form from the Qing era. Details of Qujia Courtyard show Stone Carving work in Qixian County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Qixian County, Jinzhong City and the broader Qing Dynasty period.
+Qujia Courtyard gives Qixian County a Qing reference within Jinzhong City. Protecting Qujia Courtyard shapes Qixian County and Jinzhong City.

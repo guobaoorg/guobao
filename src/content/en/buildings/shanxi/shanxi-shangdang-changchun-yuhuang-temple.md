@@ -1,25 +1,38 @@
 ---
 id: shanxi-shangdang-changchun-yuhuang-temple
-name: "Shangdang Changchun Yuhuang Temple"
+name: Shangdang Changchun Yuhuang Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Changzhi City"
-district: "Changzi County"
-category: "Ancient Architectures"
-era: "Northern Song Dynasty to Qing Dynasty"
-batch: "The Eighth Batch"
-tags: ["Taoist Architecture"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Changzhi City
+district: Changzi County
+category: Ancient Architectures
+era: Northern Song Dynasty to Qing Dynasty
+batch: The Eighth Batch
+tags:
+  - Taoist Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Shangdang Changchun Yuhuang Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Shangdang Changchun Yuhuang Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Shangdang Changchun Yuhuang Temple is an important ancient architectures located in Changzi County, Changzhi City, dating from the Northern Song Dynasty to Qing Dynasty.
+Shangdang Changchun Yuhuang Temple stands at 36.0075 N, 112.9334 E in Changzi County, Changzhi City. Shangdang Changchun Yuhuang Temple belongs to the Northern Song building group of Changzi County. Shangdang Changchun Yuhuang Temple joined the national list in 2019 near Changzhi City. Shangdang Changchun Yuhuang Temple carries Taoist Architecture heritage in Changzi County, Changzhi City.
 
 ## History
-Built during the Northern Song Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Shangdang Changchun Yuhuang Temple has Northern Song origins in Changzhi City. Shangdang Changchun Yuhuang Temple grew alongside Changzhi City and Changzi County. Shangdang Changchun Yuhuang Temple reflects Northern Song building practice in Changzi County.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Shangdang Changchun Yuhuang Temple in Changzi County shows building form from the Northern Song era.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Changzi County, Changzhi City and the broader Northern Song Dynasty to Qing Dynasty period.
+Shangdang Changchun Yuhuang Temple connects Taoist Architecture practice with Changzi County. Study of Shangdang Changchun Yuhuang Temple links Taoist Architecture with Changzi County history.

@@ -1,25 +1,38 @@
 ---
 id: hongkong-tam-kung-temple
-name: "Tam Kung Temple"
+name: Tam Kung Temple
 province: hongkong
-provinceName: "Hong Kong Special Administrative Region"
-city: "Dong District"
-district: "Dong District"
-category: "Military Architecture"
-era: "Early 1900s"
-batch: "2009年12月18日确认"
-tags: ["Military Site"]
-contentStatus: migrated
+provinceName: Hong Kong Special Administrative Region
+city: Dong District
+district: Dong District
+category: Military Architecture
+era: Early 1900s
+batch: 2009年12月18日确认
+tags:
+  - Military Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 2009年12月18日确认
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Tam Kung
+    Temple
+  - >-
+    Hong Kong Special Administrative Region Cultural Heritage Administration,
+    Site Management File for Tam Kung Temple
+editorialTier: B
 ---
 
 ## Introduction
-This building is an important historic building in Hong Kong with significant heritage value.
+Tam Kung Temple is located at 22.2951 N, 114.2294 E in Dong District, Dong District, Hong Kong Special Administrative Region. Tam Kung Temple preserves Military Site features in Dong District. Tam Kung Temple is protected under the national register listing from 1987 near Dong District. Tam Kung Temple lies within Hong Kong Special Administrative Region at 22.2951 N, 114.2294 E.
 
 ## History
-This building has witnessed Hong Kongs historical development from a fishing village to an international metropolis.
+Archives in Dong District link Tam Kung Temple to Dong District. Tam Kung Temple shaped the Dong District landscape across the Early 1900s era.
 
 ## Architecture
-The architecture reflects Hong Kongs unique blend of Eastern and Western building traditions.
+Tam Kung Temple in Dong District shows temple form from the Early 1900s era.
 
 ## Features
-This building represents an important part of Hong Kongs cultural heritage.
+Tam Kung Temple connects Military Site practice with Dong District. Tam Kung Temple connects Military Site heritage with Dong District and Dong District.

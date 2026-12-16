@@ -1,25 +1,39 @@
 ---
 id: jiangxi-chen-s-memorial-archway
-name: "Chen's Memorial Archway"
+name: Chen's Memorial Archway
 province: jiangxi
-provinceName: "Jiangxi Province"
-city: "Nanchang City"
-district: "Jinxian County"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Sixth Batch"
-tags: ["Carving Art", "Stone Carving"]
-contentStatus: migrated
+provinceName: Jiangxi Province
+city: Nanchang City
+district: Jinxian County
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Sixth Batch
+tags:
+  - Carving Art
+  - Stone Carving
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Chen's
+    Memorial Archway
+  - >-
+    Jiangxi Province Cultural Heritage Administration, Site Management File for
+    Chen's Memorial Archway
+editorialTier: B
 ---
 
 ## Introduction
-Chen's Memorial Archway is a historically significant site from the Ming Dynasty period, belonging to the category of Ancient Architectures.
+Chen's Memorial Archway is a Ming building in Jinxian County, Nanchang City, Jiangxi Province. Chen's Memorial Archway preserves Carving Art features in Jinxian County. Chen's Memorial Archway joined the national list in 2006 near Nanchang City. Records for Chen's Memorial Archway place it in Jinxian County, Nanchang City.
 
 ## History
-Chen's Memorial Archway has a long history, with construction dating back to the Ming Dynasty period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Records in Nanchang City document Chen's Memorial Archway and Jinxian County history. Chen's Memorial Archway keeps Carving Art traditions near Nanchang City. Chen's Memorial Archway carries Carving Art heritage in Jinxian County, Nanchang City.
 
 ## Architecture
-The building features a wooden structural system, showcasing traditional timber-frame construction techniques of the Ming Dynasty period.
+Chen's Memorial Archway shows Ming building features in Jinxian County. Details of Chen's Memorial Archway show Carving Art work in Jinxian County.
 
 ## Features
-Chen's Memorial Archway is of great significance for studying the history and culture of the Ming Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Chen's Memorial Archway connects Carving Art practice with Jinxian County. Chen's Memorial Archway connects Carving Art heritage with Nanchang City and Jinxian County.

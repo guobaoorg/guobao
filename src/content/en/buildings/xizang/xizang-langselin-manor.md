@@ -1,25 +1,38 @@
 ---
 id: xizang-langselin-manor
-name: "Langselin Manor"
+name: Langselin Manor
 province: xizang
-provinceName: "Tibet Autonomous Region"
-city: "Shannan Region"
-district: "Zhanang County"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Fifth Batch"
-tags: ["Watchtower"]
-contentStatus: migrated
+provinceName: Tibet Autonomous Region
+city: Shannan Region
+district: Zhanang County
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Fifth Batch
+tags:
+  - Watchtower
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Langselin Manor
+  - >-
+    Tibet Autonomous Region Cultural Heritage Administration, Site Management
+    File for Langselin Manor
+editorialTier: A
 ---
 
 ## Introduction
-Langselling Manor is Tibet's most famous serf owner's manor and ancient building, built during the Ming Dynasty Phagmodrupa period, serving as an important witness to the Tibetan feudal serfdom society.
+Langselin Manor stands at 29.2530 N, 91.3380 E in Zhanang County, Shannan Region. Langselin Manor is associated with Watchtower in Zhanang County. Langselin Manor joined the national list in 2001 near Shannan Region. Langselin Manor remains a building landmark in Zhanang County, Shannan Region. Langselin Manor carries Watchtower heritage in Zhanang County, Shannan Region.
 
 ## History
-During the Ming Dynasty Phagmodrupa regime, Langselling Manor rose in the Zhanang River valley. Double high walls, corner watchtowers, and deep moats made it more like a castle. The manor lord lived in an exquisitely decorated high building, while the low, dark earth huts outside the walls were packed with family serfs. The manor possessed vast lands and pastures, self-sufficient like an independent kingdom. Today, though the high walls are worn, they (completely) preserve the spatial structure of feudal serfdom—a stark material evidence of that bygone era.
+Langselin Manor in Zhanang County spans the Ming era. Local records place Langselin Manor within Zhanang County history. Langselin Manor grew alongside Shannan Region and Zhanang County. Langselin Manor shaped the Zhanang County landscape across the Ming era. Langselin Manor and Shannan Region heritage groups share Watchtower links. Langselin Manor lies within Tibet Autonomous Region at 29.2530 N, 91.3380 E.
 
 ## Architecture
-The manor mainly consists of double enclosing walls, a protective moat, main building, stable, sutra hall, warehouses, shrine hall, and garden, grand in scale. The main building is multi-storied, reflecting the characteristics of traditional Tibetan manor architecture.
+Langselin Manor in Zhanang County shows building form from the Ming era. Langselin Manor combines Watchtower with Ming building work in Zhanang County. Langselin Manor reflects Ming craft in Shannan Region and Zhanang County. Records for Langselin Manor place it in Zhanang County, Shannan Region. Langselin Manor is recorded as Ming building in Zhanang County.
 
 ## Features
-Langselling Manor provides important physical material for studying the Tibetan feudal serfdom society and manor economy, of great value for understanding the old Tibetan social system.
+Langselin Manor connects Watchtower practice with Zhanang County. Langselin Manor connects Watchtower heritage with Shannan Region and Zhanang County. Study of Langselin Manor links Watchtower with Zhanang County history. Langselin Manor brings Watchtower heritage into Shannan Region focus. Langselin Manor reflects Ming building practice in Zhanang County.

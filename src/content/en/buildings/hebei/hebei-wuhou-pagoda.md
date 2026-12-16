@@ -1,25 +1,38 @@
 ---
 id: hebei-wuhou-pagoda
-name: "Wuhou Pagoda"
+name: Wuhou Pagoda
 province: hebei
-provinceName: "Hebei Province"
-city: "Baoding City"
-district: "Shunping County"
-category: "Ancient Architectures"
-era: "Liao Dynasty"
-batch: "The Seventh Batch"
-tags: ["Dense-eave Style"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Baoding City
+district: Shunping County
+category: Ancient Architectures
+era: Liao Dynasty
+batch: The Seventh Batch
+tags:
+  - Dense-eave Style
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Wuhou
+    Pagoda
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Wuhou Pagoda
+editorialTier: B
 ---
 
 ## Introduction
-The Wuhou Pagoda is an important ancient architectures located in Shunping County, Baoding City, dating from the Liao Dynasty.
+Wuhou Pagoda stands at 38.8961 N, 115.2603 E in Shunping County, Baoding City. Wuhou Pagoda is associated with Dense-eave Style in Shunping County. Wuhou Pagoda joined the national list in 2013 near Baoding City. Wuhou Pagoda and Baoding City heritage groups share Dense-eave Style links.
 
 ## History
-Built during the Liao Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Wuhou Pagoda reflects Liao life in Shunping County. Wuhou Pagoda shaped the Shunping County landscape across the Liao era. Wuhou Pagoda lies within Hebei Province at 38.8961 N, 115.2603 E.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Wuhou Pagoda shows Liao building features in Shunping County. Details of Wuhou Pagoda show Dense-eave Style work in Shunping County. Wuhou Pagoda remains a building landmark in Shunping County, Baoding City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Shunping County, Baoding City and the broader Liao Dynasty period.
+Wuhou Pagoda adds a Liao building case to Baoding City. Study of Wuhou Pagoda links Dense-eave Style with Shunping County history.

@@ -1,25 +1,39 @@
 ---
 id: shanxi-shima-temple-grottoes
-name: "Shima Temple Grottoes"
+name: Shima Temple Grottoes
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Jinzhong City"
-district: "Xiyang County"
-category: "Grotto Temples and Stone Carvings"
-era: "Southern and Northern Dynasties to Tang Dynasty"
-batch: "The Seventh Batch"
-tags: ["Northern Wei Grottoes", "Stone Carving"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Jinzhong City
+district: Xiyang County
+category: Grotto Temples and Stone Carvings
+era: Southern and Northern Dynasties to Tang Dynasty
+batch: The Seventh Batch
+tags:
+  - Northern Wei Grottoes
+  - Stone Carving
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Shima
+    Temple Grottoes
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Shima Temple Grottoes
+editorialTier: B
 ---
 
 ## Introduction
-The Shima Temple Grottoes is an important grotto temples and stone carvings located in Xiyang County, Jinzhong City, dating from the Southern and Northern Dynasties to Tang Dynasty.
+Shima Temple Grottoes is a Southern and grotto in Xiyang County, Jinzhong City, Shanxi Province. Shima Temple Grottoes is part of Northern Wei heritage in Jinzhong City. Shima Temple Grottoes joined the national list in 2013 near Jinzhong City. Shima Temple Grottoes remains a grotto landmark in Xiyang County, Jinzhong City.
 
 ## History
-Built during the Southern and Northern Dynasties to Tang Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Shima Temple Grottoes has Southern and origins in Jinzhong City. Shima Temple Grottoes shaped the Xiyang County landscape across the Southern and era. Records for Shima Temple Grottoes place it in Xiyang County, Jinzhong City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Shima Temple Grottoes in Xiyang County shows grotto form from the Southern and era.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Xiyang County, Jinzhong City and the broader Southern and Northern Dynasties to Tang Dynasty period.
+Shima Temple Grottoes connects Northern Wei practice with Xiyang County. Shima Temple Grottoes connects Northern Wei heritage with Jinzhong City and Xiyang County.

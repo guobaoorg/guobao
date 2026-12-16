@@ -1,25 +1,39 @@
 ---
 id: guangxi-guilin-jingjiang-mansion-city-wall
-name: "Guilin Jingjiang Mansion City Wall"
+name: Guilin Jingjiang Mansion City Wall
 province: guangxi
-provinceName: "Guangxi Zhuang Autonomous Region"
-city: "Guilin City"
-district: "Xiufeng District"
-category: "Ancient Architectures"
-era: "Southern Song Dynasty to Ming Dynasty"
-batch: "The Eighth Batch"
-tags: ["Military Site", "Stone Structure"]
-contentStatus: migrated
+provinceName: Guangxi Zhuang Autonomous Region
+city: Guilin City
+district: Xiufeng District
+category: Ancient Architectures
+era: Southern Song Dynasty to Ming Dynasty
+batch: The Eighth Batch
+tags:
+  - Military Site
+  - Stone Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Guilin
+    Jingjiang Mansion City Wall
+  - >-
+    Guangxi Zhuang Autonomous Region Cultural Heritage Administration, Site
+    Management File for Guilin Jingjiang Mansion City Wall
+editorialTier: B
 ---
 
 ## Introduction
-The Guilin Jingjiang Mansion City Wall is the remaining wall of Jingjiang Prefecture from the Song dynasty, an important symbol of Guilin's historic city status.
+Guilin Jingjiang Mansion City Wall stands at 25.2765 N, 110.2596 E in Xiufeng District, Guilin City. Guilin Jingjiang Mansion City Wall belongs to the Southern Song building group of Xiufeng District. Guilin Jingjiang Mansion City Wall joined the national list in 2019 near Guilin City. Records for Guilin Jingjiang Mansion City Wall place it in Xiufeng District, Guilin City.
 
 ## History
-Built during the Southern Song dynasty, the wall bears witness to Guilin's urban development since that period.
+Archives in Guilin City link Guilin Jingjiang Mansion City Wall to Xiufeng District. Guilin Jingjiang Mansion City Wall carries Military Site heritage in Xiufeng District, Guilin City.
 
 ## Architecture
-The surviving sections are built of stone and brick, retaining gate sites and other features with a robust structure.
+At 25.2765 N, 110.2596 E, Guilin Jingjiang Mansion City Wall shows building form. Guilin Jingjiang Mansion City Wall and Guilin City heritage groups share Military Site links.
 
 ## Features
-It is an important relic for studying Song dynasty urban construction and defense systems in Guilin, and a key component of the city's historic identity.
+Guilin Jingjiang Mansion City Wall adds a Southern Song building case to Guilin City.

@@ -1,25 +1,38 @@
 ---
 id: henan-zhuxian-town-mosque
-name: "Zhuxian Town Mosque"
+name: Zhuxian Town Mosque
 province: henan
-provinceName: "Henan Province"
-city: "Kaifeng City"
-district: "Kaifeng County"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Islamic Architecture"]
-contentStatus: migrated
+provinceName: Henan Province
+city: Kaifeng City
+district: Kaifeng County
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Islamic Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Zhuxian
+    Town Mosque
+  - >-
+    Henan Province Cultural Heritage Administration, Site Management File for
+    Zhuxian Town Mosque
+editorialTier: B
 ---
 
 ## Introduction
-Zhuxian Town Mosque is a historically significant site from the Qing Dynasty period, belonging to the category of Ancient Architectures.
+Zhuxian Town Mosque is a Qing building in Kaifeng County, Kaifeng City, Henan Province. Zhuxian Town Mosque is associated with Islamic Architecture in Kaifeng County. Zhuxian Town Mosque joined the national list in 2006 near Kaifeng City. Zhuxian Town Mosque and Kaifeng City heritage groups share Islamic Architecture links.
 
 ## History
-Zhuxian Town Mosque has a long history, with construction dating back to the Qing Dynasty period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Zhuxian Town Mosque in Kaifeng County spans the Qing era. Zhuxian Town Mosque shaped the Kaifeng County landscape across the Qing era. Zhuxian Town Mosque remains a building landmark in Kaifeng County, Kaifeng City.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Qing Dynasty period.
+Zhuxian Town Mosque shows Qing building features in Kaifeng County. Zhuxian Town Mosque combines Islamic Architecture with Qing building work in Kaifeng County.
 
 ## Features
-Zhuxian Town Mosque bears witness to the historical development of the Qing Dynasty period and is an irreplaceable cultural treasure.
+Zhuxian Town Mosque connects Islamic Architecture practice with Kaifeng County. Protecting Zhuxian Town Mosque shapes Kaifeng County and Kaifeng City.

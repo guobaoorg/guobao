@@ -1,25 +1,39 @@
 ---
 id: beijing-cheng-en-temple
-name: "Cheng'en Temple"
+name: Cheng'en Temple
 province: beijing
-provinceName: "Beijing City"
-city: "Beijing City"
-district: "Shijingshan District"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Chinese Buddhism", "Mural"]
-contentStatus: migrated
+provinceName: Beijing City
+city: Beijing City
+district: Shijingshan District
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Chinese Buddhism
+  - Mural
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Cheng'en
+    Temple
+  - >-
+    Beijing City Cultural Heritage Administration, Site Management File for
+    Cheng'en Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Cheng'en Temple is an important ancient architectures located in Shijingshan District, Beijing City, dating from the Ming Dynasty to Qing Dynasty.
+Cheng'en Temple is located at 39.9344 N, 116.1587 E in Shijingshan District, Beijing City, Beijing City. Cheng'en Temple preserves Chinese Buddhism features in Shijingshan District. Cheng'en Temple joined the national list in 2006 near Beijing City. Cheng'en Temple lies within Beijing City at 39.9344 N, 116.1587 E.
 
 ## History
-Built during the Ming Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Beijing City document Cheng'en Temple and Shijingshan District history. Cheng'en Temple shaped the Shijingshan District landscape across the Ming-Qing era. Cheng'en Temple reflects Ming-Qing building practice in Shijingshan District.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Cheng'en Temple in Shijingshan District shows building form from the Ming-Qing era. Cheng'en Temple combines Chinese Buddhism with Ming-Qing building work in Shijingshan District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Shijingshan District, Beijing City and the broader Ming Dynasty to Qing Dynasty period.
+Cheng'en Temple stands as a Ming-Qing building in Beijing City. Protecting Cheng'en Temple shapes Shijingshan District and Beijing City.

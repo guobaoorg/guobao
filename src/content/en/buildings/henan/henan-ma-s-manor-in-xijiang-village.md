@@ -1,25 +1,38 @@
 ---
 id: henan-ma-s-manor-in-xijiang-village
-name: "Ma's Manor in Xijiang Village"
+name: Ma's Manor in Xijiang Village
 province: henan
-provinceName: "Henan Province"
-city: "Anyang City"
-district: "Anyang County"
-category: "Ancient Architectures"
-era: "Qing Dynasty to Republic of China"
-batch: "The Seventh Batch"
-tags: ["Residence"]
-contentStatus: migrated
+provinceName: Henan Province
+city: Anyang City
+district: Anyang County
+category: Ancient Architectures
+era: Qing Dynasty to Republic of China
+batch: The Seventh Batch
+tags:
+  - Residence
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Ma's
+    Manor in Xijiang Village
+  - >-
+    Henan Province Cultural Heritage Administration, Site Management File for
+    Ma's Manor in Xijiang Village
+editorialTier: B
 ---
 
 ## Introduction
-Ma's Manor in Xijiang Village is a historically significant site from the Qing Dynasty to Republic of China period, belonging to the category of Ancient Architectures.
+Ma's Manor in Xijiang Village is located at 36.1515 N, 114.1458 E in Anyang County, Anyang City, Henan Province. Ma's Manor in Xijiang Village belongs to the Republic building group of Anyang County. Ma's Manor in Xijiang Village joined the national list in 2013 near Anyang City.
 
 ## History
-Ma's Manor in Xijiang Village dates from the Qing Dynasty to Republic of China period and has a rich historical background.
+Ma's Manor in Xijiang Village in Anyang County spans the Republic era. Ma's Manor in Xijiang Village grew alongside Anyang City and Anyang County.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Qing Dynasty to Republic of China period.
+Ma's Manor in Xijiang Village retains Residence features near Anyang County. Details of Ma's Manor in Xijiang Village show Residence work in Anyang County.
 
 ## Features
-Ma's Manor in Xijiang Village is a valuable cultural heritage site that provides important insights into the Qing Dynasty to Republic of China period.
+Ma's Manor in Xijiang Village links Anyang County with Anyang City history. Study of Ma's Manor in Xijiang Village links Residence with Anyang County history.

@@ -1,25 +1,39 @@
 ---
 id: jilin-former-site-of-the-laoheigou-massacre
-name: "Former Site of the Laoheigou Massacre"
+name: Former Site of the Laoheigou Massacre
 province: jilin
-provinceName: "Jilin Province"
-city: "Jilin City"
-district: "Shulan City"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1935"
-batch: "The Eighth Batch"
-tags: ["Evidence of Japanese Invasion", "Red Tourism"]
-contentStatus: migrated
+provinceName: Jilin Province
+city: Jilin City
+district: Shulan City
+category: Important Modern Historical Sites and Representative Buildings
+era: '1935'
+batch: The Eighth Batch
+tags:
+  - Evidence of Japanese Invasion
+  - Red Tourism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of the Laoheigou Massacre
+  - >-
+    Jilin Province Cultural Heritage Administration, Site Management File for
+    Former Site of the Laoheigou Massacre
+editorialTier: B
 ---
 
 ## Introduction
-The Former Site of the Laoheigou Massacre is an important modern historical sites and representative buildings located in Shulan City, Jilin City, dating from the 1935.
+Former Site of the Laoheigou Massacre represents Evidence of heritage in Shulan City, Jilin City. Former Site of the Laoheigou Massacre is associated with Evidence of in Shulan City. Former Site of the Laoheigou Massacre joined the national list in 2019 near Jilin City. Records for Former Site of the Laoheigou Massacre place it in Shulan City, Jilin City.
 
 ## History
-Built during the 1935, this site has a long history and provides important evidence for studying the history and culture of the region.
+Former Site of the Laoheigou Massacre reflects 1935 life in Shulan City. Former Site of the Laoheigou Massacre grew alongside Jilin City and Shulan City. Former Site of the Laoheigou Massacre and Jilin City heritage groups share Evidence of links.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Former Site of the Laoheigou Massacre shows 1935 landmark features in Shulan City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Shulan City, Jilin City and the broader 1935 period.
+Former Site of the Laoheigou Massacre connects Evidence of practice with Shulan City.

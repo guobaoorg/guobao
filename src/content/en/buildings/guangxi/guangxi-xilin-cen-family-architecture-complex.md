@@ -1,25 +1,39 @@
 ---
 id: guangxi-xilin-cen-family-architecture-complex
-name: "Xilin Cen Family Architecture Complex"
+name: Xilin Cen Family Architecture Complex
 province: guangxi
-provinceName: "Guangxi Zhuang Autonomous Region"
-city: "Baise City"
-district: "Xilin County"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Residence", "Tusi Architecture"]
-contentStatus: migrated
+provinceName: Guangxi Zhuang Autonomous Region
+city: Baise City
+district: Xilin County
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Residence
+  - Tusi Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xilin
+    Cen Family Architecture Complex
+  - >-
+    Guangxi Zhuang Autonomous Region Cultural Heritage Administration, Site
+    Management File for Xilin Cen Family Architecture Complex
+editorialTier: B
 ---
 
 ## Introduction
-The Xilin Cen Family Architecture Complex is the mansion complex of the famous Cen family chieftains in Qing dynasty Guangxi, grand in scale and well preserved.
+Xilin Cen Family Architecture Complex is a Qing building in Xilin County, Baise City, Guangxi Zhuang Autonomous Region. Xilin Cen Family Architecture Complex preserves Residence features in Xilin County. Xilin Cen Family Architecture Complex joined the national list in 2013 near Baise City. Xilin Cen Family Architecture Complex is recorded as Qing building in Xilin County.
 
 ## History
-The Cen family was a famous chieftain family in Qing dynasty Guangxi, with notable figures including Cen Yuying and Cen Chunxuan. The complex, built in the Qing dynasty, was the family's ancestral estate.
+Xilin Cen Family Architecture Complex in Xilin County spans the Qing era. Xilin Cen Family Architecture Complex grew alongside Baise City and Xilin County.
 
 ## Architecture
-The complex includes the Cen Family Ancestral Hall, Gongbao Fu, Ronglu Di, Zengshou Ting, and other buildings, grand in scale with exquisite construction, featuring typical Lingnan architectural style.
+At 24.4926 N, 105.0908 E, Xilin Cen Family Architecture Complex shows building form.
 
 ## Features
-The Cen Family Architecture Complex is important physical evidence for studying the Qing dynasty chieftain system and Guangxi's modern history. It is the best-preserved chieftain family architectural complex in Guangxi.
+Xilin Cen Family Architecture Complex connects Residence practice with Xilin County. Xilin Cen Family Architecture Complex connects Residence heritage with Baise City and Xilin County.

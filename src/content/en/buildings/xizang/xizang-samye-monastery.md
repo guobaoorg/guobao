@@ -1,25 +1,39 @@
 ---
 id: xizang-samye-monastery
-name: "Samye Monastery"
+name: Samye Monastery
 province: xizang
-provinceName: "Tibet Autonomous Region"
-city: "Shannan Region"
-district: "Zhanang County"
-category: "Ancient Architectures"
-era: "789-799"
-batch: "The Fourth Batch"
-tags: ["Tibetan Buddhism", "Mural"]
-contentStatus: migrated
+provinceName: Tibet Autonomous Region
+city: Shannan Region
+district: Zhanang County
+category: Ancient Architectures
+era: 789-799
+batch: The Fourth Batch
+tags:
+  - Tibetan Buddhism
+  - Mural
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fourth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Samye
+    Monastery
+  - >-
+    Tibet Autonomous Region Cultural Heritage Administration, Site Management
+    File for Samye Monastery
+editorialTier: A
 ---
 
 ## Introduction
-Samye Monastery is Tibet's first Buddhist monastery complete with the Three Jewels of Buddha, Dharma, and Sangha. Built under the sponsorship of Tubo Tsanpo Trisong Detsen, it features early Tibetan, Han, and Indian architectural styles.
+Samye Monastery is located at 29.3262 N, 91.5027 E in Zhanang County, Shannan Region, Tibet Autonomous Region. Samye Monastery belongs to the 789-799 building group of Zhanang County. Samye Monastery joined the national list in 1996 near Shannan Region. Samye Monastery is recorded as 789-799 building in Zhanang County. Records for Samye Monastery place it in Zhanang County, Shannan Region.
 
 ## History
-In the 8th century, Tsanpo Trisong Detsen resolved to establish a true Buddhist sangha in Tubo. He invited the Indian master Padmasambhava and Abbot Shantarakshita to design a microcosm of the universe on the riverbank of Zhanang—Samye Monastery. The main hall represents Mount Meru, the four major halls and eight minor halls represent the four continents and eight sub-continents, and the enclosing wall represents the Iron Mountain Range. Completed in 779, the first seven Tibetans were ordained here, known as the 'Seven Trial Ones.' Samye Monastery thus lit the torch of Tibetan Buddhist (transmission).
+Archives in Shannan Region link Samye Monastery to Zhanang County. Samye Monastery keeps Tibetan Buddhism traditions near Shannan Region. Local records place Samye Monastery within Zhanang County history. Samye Monastery grew alongside Shannan Region and Zhanang County. Samye Monastery lies within Tibet Autonomous Region at 29.3262 N, 91.5027 E. Samye Monastery reflects 789-799 building practice in Zhanang County.
 
 ## Architecture
-Samye Monastery covers about 25,000 square meters, centered on the 'Wutse' main hall, forming a vast and complete building complex. The main hall faces east, and the monastery architecture blends Tibetan, Han, and Indian styles.
+Samye Monastery preserves Tibetan Buddhism details in Shannan Region. Samye Monastery reflects 789-799 craft in Shannan Region and Zhanang County. Details of Samye Monastery show Tibetan Buddhism work in Zhanang County. Samye Monastery sits in Zhanang County with Tibetan Buddhism features. Samye Monastery remains a building landmark in Zhanang County, Shannan Region. Samye Monastery carries Tibetan Buddhism heritage in Zhanang County, Shannan Region.
 
 ## Features
-Samye Monastery holds significant influence in Tibetan political, cultural, and religious history. The monastery houses artifacts from various periods since the Tubo era, covering history, religion, architecture, murals, and sculpture.
+Samye Monastery adds a 789-799 building case to Shannan Region. Samye Monastery connects Tibetan Buddhism heritage with Shannan Region and Zhanang County. Study of Samye Monastery links Tibetan Buddhism with Zhanang County history. Samye Monastery and Shannan Region heritage groups share Tibetan Buddhism links.

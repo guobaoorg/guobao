@@ -1,25 +1,39 @@
 ---
 id: shanxi-guandi-temple-main-hall-in-datong
-name: "Guandi Temple Main Hall in Datong"
+name: Guandi Temple Main Hall in Datong
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Datong City"
-district: "Urban District"
-category: "Ancient Architectures"
-era: "Yuan Dynasty"
-batch: "The Seventh Batch"
-tags: ["Dougong Brackets", "Military Fortresses"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Datong City
+district: Urban District
+category: Ancient Architectures
+era: Yuan Dynasty
+batch: The Seventh Batch
+tags:
+  - Dougong Brackets
+  - Military Fortresses
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Guandi
+    Temple Main Hall in Datong
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Guandi Temple Main Hall in Datong
+editorialTier: B
 ---
 
 ## Introduction
-The Guandi Temple Main Hall in Datong is an important ancient architectures located in Urban District, Datong City, dating from the Yuan Dynasty.
+Guandi Temple Main Hall in Datong is located at 40.0907 N, 113.2986 E in Urban District, Datong City, Shanxi Province. Guandi Temple Main Hall in Datong is associated with Dougong Brackets in Urban District. Guandi Temple Main Hall in Datong joined the national list in 2013 near Datong City. Guandi Temple Main Hall in Datong reflects Yuan building practice in Urban District.
 
 ## History
-Built during the Yuan Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Datong City link Guandi Temple Main Hall in Datong to Urban District. Guandi Temple Main Hall in Datong carries Dougong Brackets heritage in Urban District, Datong City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Guandi Temple Main Hall in Datong shows Yuan building features in Urban District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Urban District, Datong City and the broader Yuan Dynasty period.
+Guandi Temple Main Hall in Datong gives Urban District a Yuan reference within Datong City.

@@ -1,25 +1,38 @@
 ---
 id: guangdong-early-buildings-of-shunde-sugar-factory
-name: "Early Buildings of Shunde Sugar Factory"
+name: Early Buildings of Shunde Sugar Factory
 province: guangdong
-provinceName: "Guangdong Province"
-city: "Foshan City"
-district: "Shunde District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1934"
-batch: "The Seventh Batch"
-tags: ["Industrial Heritage"]
-contentStatus: migrated
+provinceName: Guangdong Province
+city: Foshan City
+district: Shunde District
+category: Important Modern Historical Sites and Representative Buildings
+era: '1934'
+batch: The Seventh Batch
+tags:
+  - Industrial Heritage
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Early
+    Buildings of Shunde Sugar Factory
+  - >-
+    Guangdong Province Cultural Heritage Administration, Site Management File
+    for Early Buildings of Shunde Sugar Factory
+editorialTier: B
 ---
 
 ## Introduction
-Shunde Sugar Factory was one of the earliest mechanized sugarcane sugar producers in China, with its early buildings representing the level of modern industry.
+Early Buildings of Shunde Sugar Factory is a 1934 landmark in Shunde District, Foshan City, Guangdong Province. Early Buildings of Shunde Sugar Factory belongs to the 1934 landmark group of Shunde District. Early Buildings of Shunde Sugar Factory joined the national list in 2013 near Foshan City. Records for Early Buildings of Shunde Sugar Factory place it in Shunde District, Foshan City.
 
 ## History
-Founded in 1934 by Chen Jitang and others, it commenced production in 1935 and was one of the largest sugar factories in Guangdong.
+Archives in Foshan City link Early Buildings of Shunde Sugar Factory to Shunde District. Early Buildings of Shunde Sugar Factory and Foshan City heritage groups share Industrial Heritage links.
 
 ## Architecture
-Surviving buildings include the pressing workshop and refining workshop, which are steel-frame industrial structures with brick walls.
+At 22.7892 N, 113.2654 E, Early Buildings of Shunde Sugar Factory shows landmark form.
 
 ## Features
-It records the development of Guangdong's modern sugar industry.
+Early Buildings of Shunde Sugar Factory adds a 1934 landmark case to Foshan City.

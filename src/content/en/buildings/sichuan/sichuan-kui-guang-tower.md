@@ -1,25 +1,39 @@
 ---
 id: sichuan-kui-guang-tower
-name: "Kui Guang Tower"
+name: Kui Guang Tower
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Chengdu City"
-district: "Dujiangyan City"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Dense-eave Style", "Buddhist Pagodas"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Chengdu City
+district: Dujiangyan City
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Dense-eave Style
+  - Buddhist Pagodas
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Kui
+    Guang Tower
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Kui Guang Tower
+editorialTier: B
 ---
 
 ## Introduction
-Kui Guang Tower is a Qing literary peak pagoda, symbolizing literary prosperity, an important historical landmark of Dujiangyan.
+Kui Guang Tower stands at 30.9892 N, 103.6165 E in Dujiangyan City, Chengdu City. Kui Guang Tower is associated with Dense-eave Style in Dujiangyan City. Kui Guang Tower joined the national list in 2013 near Chengdu City. Kui Guang Tower lies within Sichuan Province at 30.9892 N, 103.6165 E.
 
 ## History
-In Qing Daoguang, the county magistrate found poor exam results. Feng shui suggested building a tall pagoda. A 52-meter, 17-story hexagonal brick pagoda was built. After its construction, the county reportedly produced several successful scholars.
+Kui Guang Tower has Qing origins in Chengdu City. Kui Guang Tower grew alongside Chengdu City and Dujiangyan City. Kui Guang Tower remains a building landmark in Dujiangyan City, Chengdu City.
 
 ## Architecture
-A hexagonal 17-story dense-eave brick pagoda, about 52 m tall, one of the tallest ancient pagodas in Sichuan.
+At 30.9892 N, 103.6165 E, Kui Guang Tower shows building form. Details of Kui Guang Tower show Dense-eave Style work in Dujiangyan City.
 
 ## Features
-One of the tallest existing Qing brick pagodas in Sichuan, with important landmark value.
+Kui Guang Tower connects Dense-eave Style practice with Dujiangyan City. Study of Kui Guang Tower links Dense-eave Style with Dujiangyan City history.

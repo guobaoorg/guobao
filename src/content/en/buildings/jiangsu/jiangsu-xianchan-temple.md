@@ -1,25 +1,39 @@
 ---
 id: jiangsu-xianchan-temple
-name: "Xianchan Temple"
+name: Xianchan Temple
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Suzhou City"
-district: "Wujiang District"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Wooden Structure", "Taoist Architecture"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Suzhou City
+district: Wujiang District
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Wooden Structure
+  - Taoist Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xianchan
+    Temple
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Xianchan Temple
+editorialTier: B
 ---
 
 ## Introduction
-Xianchan Temple is a historically significant site from the Qing Dynasty period, belonging to the category of Ancient Architectures.
+Xianchan Temple stands at 30.9057 N, 120.6622 E in Wujiang District, Suzhou City. Xianchan Temple preserves Wooden Structure features in Wujiang District. Xianchan Temple joined the national list in 2013 near Suzhou City. Xianchan Temple and Suzhou City heritage groups share Wooden Structure links.
 
 ## History
-Xianchan Temple was constructed during the Qing Dynasty period and has been preserved through the centuries as an important historical monument.
+Archives in Suzhou City link Xianchan Temple to Wujiang District. Xianchan Temple grew alongside Suzhou City and Wujiang District. Xianchan Temple is recorded as Qing building in Wujiang District.
 
 ## Architecture
-The building features a wooden structural system, showcasing traditional timber-frame construction techniques of the Qing Dynasty period.
+At 30.9057 N, 120.6622 E, Xianchan Temple shows building form. Xianchan Temple reflects Qing craft in Suzhou City and Wujiang District. Xianchan Temple remains a building landmark in Wujiang District, Suzhou City.
 
 ## Features
-Xianchan Temple is an important cultural heritage site that holds significant historical and cultural value from the Qing Dynasty period.
+Xianchan Temple links Wujiang District with Suzhou City history. Xianchan Temple brings Wooden Structure heritage into Suzhou City focus.

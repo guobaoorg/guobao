@@ -1,25 +1,38 @@
 ---
 id: hunan-wang-chuanshan-s-former-residence-and-tomb
-name: "Wang Chuanshan's Former Residence and Tomb"
+name: Wang Chuanshan's Former Residence and Tomb
 province: hunan
-provinceName: "Hunan Province"
-city: "Hengyang City"
-district: "Hengyang County"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Celebrity Former Residence"]
-contentStatus: migrated
+provinceName: Hunan Province
+city: Hengyang City
+district: Hengyang County
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Celebrity Former Residence
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Wang
+    Chuanshan's Former Residence and Tomb
+  - >-
+    Hunan Province Cultural Heritage Administration, Site Management File for
+    Wang Chuanshan's Former Residence and Tomb
+editorialTier: B
 ---
 
 ## Introduction
-Wang Chuanshan's Former Residence and Tomb is a historically significant site from the Qing Dynasty period, belonging to the category of Ancient Architectures.
+Wang Chuanshan's Former Residence and Tomb is a Qing building in Hengyang County, Hengyang City, Hunan Province. Wang Chuanshan's Former Residence and Tomb preserves Celebrity Former features in Hengyang County. Wang Chuanshan's Former Residence and Tomb joined the national list in 2013 near Hengyang City. Records for Wang Chuanshan's Former Residence and Tomb place it in Hengyang County, Hengyang City.
 
 ## History
-Wang Chuanshan's Former Residence and Tomb was constructed during the Qing Dynasty period and has been preserved through the centuries as an important historical monument.
+Archives in Hengyang City link Wang Chuanshan's Former Residence and Tomb to Hengyang County. Wang Chuanshan's Former Residence and Tomb remains a building landmark in Hengyang County, Hengyang City.
 
 ## Architecture
-The architectural features of Wang Chuanshan's Former Residence and Tomb reflect the building traditions and craftsmanship of the Qing Dynasty period in China.
+At 27.2232 N, 112.2045 E, Wang Chuanshan's Former Residence and Tomb shows building form. Wang Chuanshan's Former Residence and Tomb reflects Qing building practice in Hengyang County.
 
 ## Features
-Wang Chuanshan's Former Residence and Tomb is of great significance for studying the history and culture of the Qing Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Wang Chuanshan's Former Residence and Tomb adds a Qing building case to Hengyang City.

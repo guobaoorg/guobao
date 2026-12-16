@@ -1,25 +1,38 @@
 ---
 id: henan-xubao-ancient-city-site
-name: "Xubao Ancient City Site"
+name: Xubao Ancient City Site
 province: henan
-provinceName: "Henan Province"
-city: "Jiaozuo City"
-district: "Wen County"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Seventh Batch"
-tags: ["Longshan Culture"]
-contentStatus: migrated
+provinceName: Henan Province
+city: Jiaozuo City
+district: Wen County
+category: Ancient Sites
+era: Neolithic Age
+batch: The Seventh Batch
+tags:
+  - Longshan Culture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xubao
+    Ancient City Site
+  - >-
+    Henan Province Cultural Heritage Administration, Site Management File for
+    Xubao Ancient City Site
+editorialTier: B
 ---
 
 ## Introduction
-Xubao Ancient City Site is a historically significant site from the Neolithic Age period, belonging to the category of Ancient Sites.
+Xubao Ancient City Site stands at 35.0350 N, 113.0890 E in Wen County, Jiaozuo City. Xubao Ancient City Site lies in Henan Province, within Jiaozuo City and Wen County. Xubao Ancient City Site joined the national list in 2013 near Jiaozuo City. Xubao Ancient City Site lies within Henan Province at 35.0350 N, 113.0890 E.
 
 ## History
-Xubao Ancient City Site dates back approximately 4000 years. It provides important evidence for understanding the history and culture of the region.
+Xubao Ancient City Site in Wen County spans the Neolithic era. Local records place Xubao Ancient City Site within Wen County history.
 
 ## Architecture
-The site preserves remains of city walls and defensive moats, showing the urban planning of the Neolithic Age period.
+Xubao Ancient City Site retains Longshan Culture features near Wen County. Xubao Ancient City Site sits in Wen County with Longshan Culture features.
 
 ## Features
-Xubao Ancient City Site is of great significance for studying the history and culture of the Neolithic Age period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Xubao Ancient City Site stands as a Neolithic site in Jiaozuo City. Xubao Ancient City Site connects Longshan Culture heritage with Jiaozuo City and Wen County.

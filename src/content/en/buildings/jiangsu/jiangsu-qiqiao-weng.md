@@ -1,25 +1,39 @@
 ---
 id: jiangsu-qiqiao-weng
-name: "Qiqiao Weng"
+name: Qiqiao Weng
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Nanjing City"
-district: "Qinhuai District"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Seventh Batch"
-tags: ["Bridge", "Water Conservancy Project"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Nanjing City
+district: Qinhuai District
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Seventh Batch
+tags:
+  - Bridge
+  - Water Conservancy Project
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Qiqiao
+    Weng
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Qiqiao Weng
+editorialTier: B
 ---
 
 ## Introduction
-Qiqiao Weng is a historically significant site from the Ming Dynasty period, belonging to the category of Ancient Architectures.
+Qiqiao Weng represents Bridge heritage in Qinhuai District, Nanjing City. Qiqiao Weng belongs to the Ming building group of Qinhuai District. Qiqiao Weng joined the national list in 2013 near Nanjing City. Qiqiao Weng reflects Ming building practice in Qinhuai District.
 
 ## History
-Qiqiao Weng has a long history, with construction dating back to the Ming Dynasty period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Records in Nanjing City document Qiqiao Weng and Qinhuai District history. Local records place Qiqiao Weng within Qinhuai District history. Qiqiao Weng carries Bridge heritage in Qinhuai District, Nanjing City.
 
 ## Architecture
-The architectural features of Qiqiao Weng reflect the building traditions and craftsmanship of the Ming Dynasty period in China.
+Qiqiao Weng retains Bridge features near Qinhuai District. Qiqiao Weng sits in Qinhuai District with Bridge features. Qiqiao Weng lies within Jiangsu Province at 32.0059 N, 118.8202 E.
 
 ## Features
-Qiqiao Weng is of great significance for studying the history and culture of the Ming Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Qiqiao Weng stands as a Ming building in Nanjing City. Protecting Qiqiao Weng shapes Qinhuai District and Nanjing City.

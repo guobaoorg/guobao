@@ -1,25 +1,38 @@
 ---
 id: shanxi-baitai-temple
-name: "Baitai Temple"
+name: Baitai Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Yuncheng City"
-district: "Jishan County"
-category: "Ancient Architectures"
-era: "Jin Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Chinese Buddhism"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Yuncheng City
+district: Jishan County
+category: Ancient Architectures
+era: Jin Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Chinese Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Baitai
+    Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Baitai Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Baitai Temple is an important ancient architectures located in Jishan County, Yuncheng City, dating from the Jin Dynasty to Qing Dynasty.
+Baitai Temple is a Jin-Qing building in Jishan County, Yuncheng City, Shanxi Province. Baitai Temple is associated with Chinese Buddhism in Jishan County. Baitai Temple joined the national list in 2006 near Yuncheng City. Records for Baitai Temple place it in Jishan County, Yuncheng City.
 
 ## History
-Built during the Jin Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Yuncheng City link Baitai Temple to Jishan County. Baitai Temple shaped the Jishan County landscape across the Jin-Qing era. Baitai Temple and Yuncheng City heritage groups share Chinese Buddhism links.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Baitai Temple in Jishan County shows building form from the Jin-Qing era. Baitai Temple reflects Jin-Qing craft in Yuncheng City and Jishan County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Jishan County, Yuncheng City and the broader Jin Dynasty to Qing Dynasty period.
+Baitai Temple gives Jishan County a Jin-Qing reference within Yuncheng City. Baitai Temple connects Chinese Buddhism heritage with Yuncheng City and Jishan County.

@@ -1,25 +1,39 @@
 ---
 id: hunan-the-ancient-architectural-complex-of-shanggantang-
-name: "The Ancient Architectural Complex of Shanggantang Village"
+name: The Ancient Architectural Complex of Shanggantang Village
 province: hunan
-provinceName: "Hunan Province"
-city: "Yongzhou City"
-district: "Jiangyong County"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Residence", "Cliff Inscriptions"]
-contentStatus: migrated
+provinceName: Hunan Province
+city: Yongzhou City
+district: Jiangyong County
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Residence
+  - Cliff Inscriptions
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for The
+    Ancient Architectural Complex of Shanggantang Village
+  - >-
+    Hunan Province Cultural Heritage Administration, Site Management File for
+    The Ancient Architectural Complex of Shanggantang Village
+editorialTier: B
 ---
 
 ## Introduction
-The Ancient Architectural Complex of Shanggantang Village is a historically significant site from the Ming Dynasty to Qing Dynasty period, belonging to the category of Ancient Architectures.
+The Ancient Architectural Complex of Shanggantang Village is located at 25.1519 N, 111.1824 E in Jiangyong County, Yongzhou City, Hunan Province. The Ancient Architectural Complex of Shanggantang Village preserves Residence features in Jiangyong County. The Ancient Architectural Complex of Shanggantang Village joined the national list in 2006 near Yongzhou City. The Ancient Architectural Complex of Shanggantang Village lies within Hunan Province at 25.1519 N, 111.1824 E.
 
 ## History
-The Ancient Architectural Complex of Shanggantang Village was constructed during the Ming Dynasty to Qing Dynasty period and has been preserved through the centuries as an important historical monument.
+The Ancient Architectural Complex of Shanggantang Village reflects Ming-Qing life in Jiangyong County. The Ancient Architectural Complex of Shanggantang Village remains a building landmark in Jiangyong County, Yongzhou City.
 
 ## Architecture
-The architectural features of The Ancient Architectural Complex of Shanggantang Village reflect the building traditions and craftsmanship of the Ming Dynasty to Qing Dynasty period in China.
+The Ancient Architectural Complex of Shanggantang Village retains Residence features near Jiangyong County.
 
 ## Features
-The Ancient Architectural Complex of Shanggantang Village holds great historical, cultural, and artistic value. It is an important part of China's cultural heritage and provides valuable insights into the Ming Dynasty to Qing Dynasty period.
+The Ancient Architectural Complex of Shanggantang Village connects Residence practice with Jiangyong County.

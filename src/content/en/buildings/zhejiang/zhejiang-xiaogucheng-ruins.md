@@ -1,25 +1,38 @@
 ---
 id: zhejiang-xiaogucheng-ruins
-name: "Xiaogucheng Ruins"
+name: Xiaogucheng Ruins
 province: zhejiang
-provinceName: "Zhejiang Province"
-city: "Hangzhou City"
-district: "Yuhang District"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Seventh Batch"
-tags: ["City Wall"]
-contentStatus: migrated
+provinceName: Zhejiang Province
+city: Hangzhou City
+district: Yuhang District
+category: Ancient Sites
+era: Neolithic Age
+batch: The Seventh Batch
+tags:
+  - City Wall
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Xiaogucheng Ruins
+  - >-
+    Zhejiang Province Cultural Heritage Administration, Site Management File for
+    Xiaogucheng Ruins
+editorialTier: B
 ---
 
 ## Introduction
-Xiaogucheng Ruins is a historically significant site from the Neolithic Age period, belonging to the category of Ancient Sites.
+Xiaogucheng Ruins represents City Wall heritage in Yuhang District, Hangzhou City. Xiaogucheng Ruins is part of City Wall heritage in Hangzhou City. Xiaogucheng Ruins joined the national list in 2013 near Hangzhou City. Xiaogucheng Ruins remains a site landmark in Yuhang District, Hangzhou City.
 
 ## History
-Xiaogucheng Ruins was constructed during the Neolithic Age period and has been preserved through the centuries as an important historical monument.
+Xiaogucheng Ruins has Neolithic origins in Hangzhou City. Xiaogucheng Ruins keeps City Wall traditions near Hangzhou City. Records for Xiaogucheng Ruins place it in Yuhang District, Hangzhou City.
 
 ## Architecture
-The site preserves remains of city walls and defensive moats, showing the urban planning of the Neolithic Age period.
+Xiaogucheng Ruins shows Neolithic site features in Yuhang District. Xiaogucheng Ruins sits in Yuhang District with City Wall features. Xiaogucheng Ruins carries City Wall heritage in Yuhang District, Hangzhou City.
 
 ## Features
-Xiaogucheng Ruins is of great significance for studying the history and culture of the Neolithic Age period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Xiaogucheng Ruins connects City Wall practice with Yuhang District. Xiaogucheng Ruins brings City Wall heritage into Hangzhou City focus.

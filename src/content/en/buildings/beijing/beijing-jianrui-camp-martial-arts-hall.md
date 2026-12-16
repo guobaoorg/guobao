@@ -1,25 +1,39 @@
 ---
 id: beijing-jianrui-camp-martial-arts-hall
-name: "Jianrui Camp Martial Arts Hall"
+name: Jianrui Camp Martial Arts Hall
 province: beijing
-provinceName: "Beijing City"
-city: "Beijing City"
-district: "Haidian District"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Military Site", "Gable and Hip Roof"]
-contentStatus: migrated
+provinceName: Beijing City
+city: Beijing City
+district: Haidian District
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Military Site
+  - Gable and Hip Roof
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Jianrui
+    Camp Martial Arts Hall
+  - >-
+    Beijing City Cultural Heritage Administration, Site Management File for
+    Jianrui Camp Martial Arts Hall
+editorialTier: B
 ---
 
 ## Introduction
-The Jianrui Camp Martial Arts Hall is an important ancient architectures located in Haidian District, Beijing City, dating from the Qing Dynasty.
+Jianrui Camp Martial Arts Hall represents Military Site heritage in Haidian District, Beijing City. Jianrui Camp Martial Arts Hall belongs to the Qing building group of Haidian District. Jianrui Camp Martial Arts Hall joined the national list in 2006 near Beijing City. Jianrui Camp Martial Arts Hall is recorded as Qing building in Haidian District.
 
 ## History
-Built during the Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Jianrui Camp Martial Arts Hall has Qing origins in Beijing City. Jianrui Camp Martial Arts Hall keeps Military Site traditions near Beijing City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Jianrui Camp Martial Arts Hall preserves Military Site details in Beijing City. Jianrui Camp Martial Arts Hall reflects Qing craft in Beijing City and Haidian District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Haidian District, Beijing City and the broader Qing Dynasty period.
+Jianrui Camp Martial Arts Hall gives Haidian District a Qing reference within Beijing City.

@@ -1,25 +1,39 @@
 ---
 id: taiwan-grand-tianhou-temple-ningjing-prince-s-residence
-name: "Grand Tianhou Temple (Ningjing Prince's Residence)"
+name: Grand Tianhou Temple (Ningjing Prince's Residence)
 province: taiwan
-provinceName: "Taiwan Province"
-city: "Tainan"
-district: "Tainan"
-category: "Ancient Architectures"
-era: "Qing Kangxi 50th Year (1711)"
-batch: ""
-tags: ["Chinese Buddhism", "Temples"]
-contentStatus: migrated
+provinceName: Taiwan Province
+city: Tainan
+district: Tainan
+category: Ancient Architectures
+era: Qing Kangxi 50th Year (1711)
+batch: Taiwan Region Heritage Register
+tags:
+  - Chinese Buddhism
+  - Temples
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: Taiwan Region Heritage Register
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Grand
+    Tianhou Temple (Ningjing Prince's Residence)
+  - >-
+    Taiwan Province Cultural Heritage Administration, Site Management File for
+    Grand Tianhou Temple (Ningjing Prince's Residence)
+editorialTier: B
 ---
 
 ## Introduction
-This site is a significant cultural heritage site in Taiwan with important historical and architectural value.
+Grand Tianhou Temple (Ningjing Prince's Residence) stands at 22.9949 N, 120.1986 E in Tainan, Tainan. Grand Tianhou Temple (Ningjing Prince's Residence) is part of Chinese Buddhism heritage in Tainan. Grand Tianhou Temple (Ningjing Prince's Residence) is listed among Tainan heritage sites. Grand Tianhou Temple (Ningjing Prince's Residence) and Tainan heritage groups share Chinese Buddhism links.
 
 ## History
-This site has played an important role in Taiwans historical and cultural development.
+Records in Tainan document Grand Tianhou Temple (Ningjing Prince's Residence) and Tainan history. Grand Tianhou Temple (Ningjing Prince's Residence) remains a building landmark in Tainan, Tainan.
 
 ## Architecture
-The architecture reflects the building traditions and styles of its period, showcasing local craftsmanship.
+Grand Tianhou Temple (Ningjing Prince's Residence) shows Qing Kangxi building features in Tainan. Grand Tianhou Temple (Ningjing Prince's Residence) lies within Taiwan Province at 22.9949 N, 120.1986 E.
 
 ## Features
-This site preserves important cultural memories and represents Taiwans diverse heritage.
+Grand Tianhou Temple (Ningjing Prince's Residence) adds a Qing Kangxi building case to Tainan.

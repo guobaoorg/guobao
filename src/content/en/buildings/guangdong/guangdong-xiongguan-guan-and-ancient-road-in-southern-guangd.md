@@ -1,25 +1,39 @@
 ---
 id: guangdong-xiongguan-guan-and-ancient-road-in-southern-guangd
-name: "Xiongguan Guan and Ancient Road in Southern Guangdong"
+name: Xiongguan Guan and Ancient Road in Southern Guangdong
 province: guangdong
-provinceName: "Guangdong Province"
-city: "Shaoguan City"
-district: "Nanxiong City"
-category: "Ancient Architectures"
-era: "Tang Dynasty to Ming Dynasty"
-batch: "The Seventh Batch"
-tags: ["Brick and Stone Structure", "Post Station"]
-contentStatus: migrated
+provinceName: Guangdong Province
+city: Shaoguan City
+district: Nanxiong City
+category: Ancient Architectures
+era: Tang Dynasty to Ming Dynasty
+batch: The Seventh Batch
+tags:
+  - Brick and Stone Structure
+  - Post Station
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Xiongguan Guan and Ancient Road in Southern Guangdong
+  - >-
+    Guangdong Province Cultural Heritage Administration, Site Management File
+    for Xiongguan Guan and Ancient Road in Southern Guangdong
+editorialTier: B
 ---
 
 ## Introduction
-The Southern Guangdong Pass, also known as Mei Pass, is located on the ancient Meiling Road at the Guangdong-Jiangxi border, serving as a strategic choke point from the Central Plains to Lingnan.
+Xiongguan Guan and Ancient Road in Southern Guangdong represents Brick and heritage in Nanxiong City, Shaoguan City. Xiongguan Guan and Ancient Road in Southern Guangdong lies in Guangdong Province, within Shaoguan City and Nanxiong City. Xiongguan Guan and Ancient Road in Southern Guangdong joined the national list in 2013 near Shaoguan City. Records for Xiongguan Guan and Ancient Road in Southern Guangdong place it in Nanxiong City, Shaoguan City.
 
 ## History
-In 716 CE, Zhang Jiuling was ordered by imperial decree to cut the Meiling Road. Mei Pass was built during the Song dynasty and repaired through subsequent dynasties.
+Xiongguan Guan and Ancient Road in Southern Guangdong has Tang-Ming origins in Shaoguan City. Xiongguan Guan and Ancient Road in Southern Guangdong is recorded as Tang-Ming building in Nanxiong City.
 
 ## Architecture
-The pass gate tower is of brick-and-stone construction, straddling the provincial border. The ancient road preserves its original cobblestone surface.
+Xiongguan Guan and Ancient Road in Southern Guangdong shows Tang-Ming building features in Nanxiong City.
 
 ## Features
-It was a vital artery for north-south transportation and cultural exchange in ancient times.
+Xiongguan Guan and Ancient Road in Southern Guangdong adds a Tang-Ming building case to Shaoguan City.

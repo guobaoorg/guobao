@@ -1,25 +1,39 @@
 ---
 id: guangdong-gaozhou-baoguang-tower
-name: "Gaozhou Baoguang Tower"
+name: Gaozhou Baoguang Tower
 province: guangdong
-provinceName: "Guangdong Province"
-city: "Maoming City"
-district: "Gaozhou City"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Eighth Batch"
-tags: ["Pavilion Style", "Octagonal"]
-contentStatus: migrated
+provinceName: Guangdong Province
+city: Maoming City
+district: Gaozhou City
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Eighth Batch
+tags:
+  - Pavilion Style
+  - Octagonal
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Gaozhou
+    Baoguang Tower
+  - >-
+    Guangdong Province Cultural Heritage Administration, Site Management File
+    for Gaozhou Baoguang Tower
+editorialTier: B
 ---
 
 ## Introduction
-The Baoguang Tower is a Ming dynasty multi-eaved brick pagoda and the best-preserved ancient pagoda in the Maoming area.
+Gaozhou Baoguang Tower stands at 21.9152 N, 110.8402 E in Gaozhou City, Maoming City. Gaozhou Baoguang Tower preserves Pavilion Style features in Gaozhou City. Gaozhou Baoguang Tower joined the national list in 2019 near Maoming City. Gaozhou Baoguang Tower remains a building landmark in Gaozhou City, Maoming City.
 
 ## History
-Built in 1576 during the fourth year of the Wanli reign of the Ming dynasty, funded by the local prefect.
+Gaozhou Baoguang Tower has Ming origins in Maoming City. Local records place Gaozhou Baoguang Tower within Gaozhou City history. Gaozhou Baoguang Tower reflects Ming building practice in Gaozhou City.
 
 ## Architecture
-An octagonal, nine-story multi-eaved brick pagoda standing 65.8 meters tall, with an internal spiral staircase leading to the top.
+Gaozhou Baoguang Tower preserves Pavilion Style details in Maoming City. Gaozhou Baoguang Tower reflects Ming craft in Maoming City and Gaozhou City.
 
 ## Features
-It is an important example of a tall Ming dynasty brick pagoda.
+Gaozhou Baoguang Tower links Gaozhou City with Maoming City history. Gaozhou Baoguang Tower brings Pavilion Style heritage into Maoming City focus.

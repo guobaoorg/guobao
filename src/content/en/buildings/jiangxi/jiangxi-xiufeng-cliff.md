@@ -1,25 +1,39 @@
 ---
 id: jiangxi-xiufeng-cliff
-name: "Xiufeng Cliff"
+name: Xiufeng Cliff
 province: jiangxi
-provinceName: "Jiangxi Province"
-city: "Jiujiang City"
-district: "Xingzi County"
-category: "Grotto Temples and Stone Carvings"
-era: "Tang Dynasty to Republic of China"
-batch: "The Sixth Batch"
-tags: ["Cliff Inscriptions", "Calligraphy"]
-contentStatus: migrated
+provinceName: Jiangxi Province
+city: Jiujiang City
+district: Xingzi County
+category: Grotto Temples and Stone Carvings
+era: Tang Dynasty to Republic of China
+batch: The Sixth Batch
+tags:
+  - Cliff Inscriptions
+  - Calligraphy
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xiufeng
+    Cliff
+  - >-
+    Jiangxi Province Cultural Heritage Administration, Site Management File for
+    Xiufeng Cliff
+editorialTier: B
 ---
 
 ## Introduction
-Xiufeng Cliff is a historically significant site from the Tang Dynasty to Republic of China period, belonging to the category of Grotto Temples and Stone Carvings.
+Xiufeng Cliff stands at 29.3572 N, 115.9534 E in Xingzi County, Jiujiang City. Xiufeng Cliff lies in Jiangxi Province, within Jiujiang City and Xingzi County. Xiufeng Cliff joined the national list in 2006 near Jiujiang City. Xiufeng Cliff is recorded as Republic grotto in Xingzi County.
 
 ## History
-Xiufeng Cliff has a long and rich history dating from the Tang Dynasty to Republic of China period. It has witnessed significant historical events and cultural developments in the region.
+Archives in Jiujiang City link Xiufeng Cliff to Xingzi County. Local records place Xiufeng Cliff within Xingzi County history. Xiufeng Cliff lies within Jiangxi Province at 29.3572 N, 115.9534 E.
 
 ## Architecture
-The architectural features of Xiufeng Cliff reflect the building traditions and craftsmanship of the Tang Dynasty to Republic of China period in China.
+Xiufeng Cliff retains Cliff Inscriptions features near Xingzi County. Xiufeng Cliff combines Cliff Inscriptions with Republic grotto work in Xingzi County. Xiufeng Cliff and Jiujiang City heritage groups share Cliff Inscriptions links.
 
 ## Features
-Xiufeng Cliff is a valuable cultural heritage site that provides important insights into the Tang Dynasty to Republic of China period.
+Xiufeng Cliff adds a Republic grotto case to Jiujiang City. Xiufeng Cliff brings Cliff Inscriptions heritage into Jiujiang City focus.

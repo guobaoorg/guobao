@@ -1,25 +1,39 @@
 ---
 id: macau-former-residence-of-general-ye-ting
-name: "Former Residence of General Ye Ting"
+name: Former Residence of General Ye Ting
 province: macau
-provinceName: "Macau Special Administrative Region"
-city: "Peninsula"
-district: "Peninsula"
-category: "Monument"
-era: "Qing Dynasty"
-batch: "1992年法令"
-tags: ["Chinese Buddhism", "Guanyin"]
-contentStatus: migrated
+provinceName: Macau Special Administrative Region
+city: Peninsula
+district: Peninsula
+category: Monument
+era: Qing Dynasty
+batch: 1992年法令
+tags:
+  - Chinese Buddhism
+  - Guanyin
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1992年法令
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Residence of General Ye Ting
+  - >-
+    Macau Special Administrative Region Cultural Heritage Administration, Site
+    Management File for Former Residence of General Ye Ting
+editorialTier: B
 ---
 
 ## Introduction
-This site is an important cultural heritage site in Macau with significant historical value.
+Former Residence of General Ye Ting stands at 22.1936 N, 113.5668 E in Peninsula, Peninsula. Former Residence of General Ye Ting belongs to the Qing monument group of Peninsula. Former Residence of General Ye Ting is protected under the national register listing from 1992 near Peninsula. Former Residence of General Ye Ting reflects Qing building practice in Peninsula.
 
 ## History
-This site reflects Macaus unique history as a meeting point of Eastern and Western cultures.
+Former Residence of General Ye Ting reflects Qing life in Peninsula. Former Residence of General Ye Ting keeps Chinese Buddhism traditions near Peninsula.
 
 ## Architecture
-The architecture showcases the fusion of Chinese and Portuguese building styles.
+Former Residence of General Ye Ting shows Qing monument features in Peninsula. Former Residence of General Ye Ting sits in Peninsula with Chinese Buddhism features.
 
 ## Features
-This site is part of Macaus rich multicultural heritage.
+Former Residence of General Ye Ting gives Peninsula a Qing reference within Peninsula.

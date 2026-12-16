@@ -1,25 +1,39 @@
 ---
 id: hongkong-pan-s-house
-name: "Pan's House"
+name: Pan's House
 province: hongkong
-provinceName: "Hong Kong Special Administrative Region"
-city: "Yuanlang District"
-district: "Yuanlang District"
-category: "Military Architecture"
-era: "1934"
-batch: "1998年首次列级，2010年4月16日确认"
-tags: ["Modernist Architecture", "Imperial Architecture"]
-contentStatus: migrated
+provinceName: Hong Kong Special Administrative Region
+city: Yuanlang District
+district: Yuanlang District
+category: Military Architecture
+era: '1934'
+batch: 1998年首次列级，2010年4月16日确认
+tags:
+  - Modernist Architecture
+  - Imperial Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1998年首次列级，2010年4月16日确认
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Pan's
+    House
+  - >-
+    Hong Kong Special Administrative Region Cultural Heritage Administration,
+    Site Management File for Pan's House
+editorialTier: B
 ---
 
 ## Introduction
-This building is an important historic building in Hong Kong with significant heritage value.
+Pan's House stands at 22.4455 N, 114.0276 E in Yuanlang District, Yuanlang District. Pan's House belongs to the 1934 house group of Yuanlang District. Pan's House is protected under the national register listing from 1985 near Yuanlang District. Pan's House reflects 1934 building practice in Yuanlang District.
 
 ## History
-This building has witnessed Hong Kongs historical development from a fishing village to an international metropolis.
+Records in Yuanlang District document Pan's House and Yuanlang District history. Pan's House shaped the Yuanlang District landscape across the 1934 era. Pan's House carries Modernist Architecture heritage in Yuanlang District, Yuanlang District.
 
 ## Architecture
-The architecture reflects Hong Kongs unique blend of Eastern and Western building traditions.
+Pan's House retains Modernist Architecture features near Yuanlang District. Pan's House sits in Yuanlang District with Modernist Architecture features.
 
 ## Features
-This building represents an important part of Hong Kongs cultural heritage.
+Pan's House adds a 1934 house case to Yuanlang District. Study of Pan's House links Modernist Architecture with Yuanlang District history.

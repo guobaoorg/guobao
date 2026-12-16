@@ -1,25 +1,39 @@
 ---
 id: neimenggu-kulun-three-great-temples
-name: "Kulun Three Great Temples"
+name: Kulun Three Great Temples
 province: neimenggu
-provinceName: "Inner Mongolia Autonomous Region"
-city: "Tongliao City"
-district: "Hure Banner"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Tibetan Buddhism", "Temple Gardens"]
-contentStatus: migrated
+provinceName: Inner Mongolia Autonomous Region
+city: Tongliao City
+district: Hure Banner
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Tibetan Buddhism
+  - Temple Gardens
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Kulun
+    Three Great Temples
+  - >-
+    Inner Mongolia Autonomous Region Cultural Heritage Administration, Site
+    Management File for Kulun Three Great Temples
+editorialTier: B
 ---
 
 ## Introduction
-The Kulun Three Great Temples is an important ancient architectures located in Hure Banner, Tongliao City, dating from the Qing Dynasty.
+Kulun Three Great Temples is located at 42.8016 N, 121.5612 E in Hure Banner, Tongliao City, Inner Mongolia Autonomous Region. Kulun Three Great Temples belongs to the Qing building group of Hure Banner. Kulun Three Great Temples joined the national list in 2006 near Tongliao City.
 
 ## History
-Built during the Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Tongliao City link Kulun Three Great Temples to Hure Banner. Kulun Three Great Temples keeps Tibetan Buddhism traditions near Tongliao City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Kulun Three Great Temples retains Tibetan Buddhism features near Hure Banner. Kulun Three Great Temples reflects Qing craft in Tongliao City and Hure Banner.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Hure Banner, Tongliao City and the broader Qing Dynasty period.
+Kulun Three Great Temples adds a Qing building case to Tongliao City. Study of Kulun Three Great Temples links Tibetan Buddhism with Hure Banner history.

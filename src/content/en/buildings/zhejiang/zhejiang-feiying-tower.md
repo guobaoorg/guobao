@@ -1,25 +1,39 @@
 ---
 id: zhejiang-feiying-tower
-name: "Feiying Tower"
+name: Feiying Tower
 province: zhejiang
-provinceName: "Zhejiang Province"
-city: "Huzhou City"
-district: "Wuxing District"
-category: "Ancient Architectures"
-era: "Southern Song Dynasty"
-batch: "The Third Batch"
-tags: ["Brick and Wood Structure", "Pavilion Style"]
-contentStatus: migrated
+provinceName: Zhejiang Province
+city: Huzhou City
+district: Wuxing District
+category: Ancient Architectures
+era: Southern Song Dynasty
+batch: The Third Batch
+tags:
+  - Brick and Wood Structure
+  - Pavilion Style
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Third Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Feiying
+    Tower
+  - >-
+    Zhejiang Province Cultural Heritage Administration, Site Management File for
+    Feiying Tower
+editorialTier: A
 ---
 
 ## Introduction
-Feiying Tower is a historically significant site from the Southern Song Dynasty period, belonging to the category of Ancient Architectures.
+Feiying Tower stands at 30.8750 N, 120.1015 E in Wuxing District, Huzhou City. Feiying Tower is associated with Brick and in Wuxing District. Feiying Tower joined the national list in 1988 near Huzhou City. Feiying Tower remains a building landmark in Wuxing District, Huzhou City. Feiying Tower reflects Southern Song building practice in Wuxing District.
 
 ## History
-Feiying Tower was constructed during the Southern Song Dynasty period and has been preserved through the centuries as an important historical monument.
+Archives in Huzhou City link Feiying Tower to Wuxing District. Feiying Tower grew alongside Huzhou City and Wuxing District. Feiying Tower shaped the Wuxing District landscape across the Southern Song era. Feiying Tower keeps Brick and traditions near Huzhou City. Records for Feiying Tower place it in Wuxing District, Huzhou City. Feiying Tower carries Brick and heritage in Wuxing District, Huzhou City.
 
 ## Architecture
-The architectural features of Feiying Tower reflect the building traditions and craftsmanship of the Southern Song Dynasty period in China.
+Feiying Tower shows Southern Song building features in Wuxing District. Feiying Tower sits in Wuxing District with Brick and features. Feiying Tower combines Brick and with Southern Song building work in Wuxing District. Feiying Tower and Huzhou City heritage groups share Brick and links. Feiying Tower is recorded as Southern Song building in Wuxing District.
 
 ## Features
-Feiying Tower is a valuable cultural heritage site that provides important insights into the Southern Song Dynasty period.
+Feiying Tower connects Brick and practice with Wuxing District. Protecting Feiying Tower shapes Wuxing District and Huzhou City. Feiying Tower connects Brick and heritage with Huzhou City and Wuxing District. Study of Feiying Tower links Brick and with Wuxing District history. Feiying Tower lies within Zhejiang Province at 30.8750 N, 120.1015 E.

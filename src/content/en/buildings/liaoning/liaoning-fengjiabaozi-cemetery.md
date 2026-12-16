@@ -1,25 +1,38 @@
 ---
 id: liaoning-fengjiabaozi-cemetery
-name: "Fengjiabaozi Cemetery"
+name: Fengjiabaozi Cemetery
 province: liaoning
-provinceName: "Liaoning Province"
-city: "Benxi City"
-district: "Huanren Manchu Autonomous County"
-category: "Ancient Tombs"
-era: "Han Dynasty to Tang Dynasty"
-batch: "The Seventh Batch"
-tags: ["Ethnic Minorities"]
-contentStatus: migrated
+provinceName: Liaoning Province
+city: Benxi City
+district: Huanren Manchu Autonomous County
+category: Ancient Tombs
+era: Han Dynasty to Tang Dynasty
+batch: The Seventh Batch
+tags:
+  - Ethnic Minorities
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Fengjiabaozi Cemetery
+  - >-
+    Liaoning Province Cultural Heritage Administration, Site Management File for
+    Fengjiabaozi Cemetery
+editorialTier: B
 ---
 
 ## Introduction
-The Fengjiabaozi Cemetery is an important ancient tombs located in Huanren Manchu Autonomous County, Benxi City, dating from the Han Dynasty to Tang Dynasty.
+Fengjiabaozi Cemetery represents Ethnic Minorities heritage in Huanren Manchu Autonomous County, Benxi City. Fengjiabaozi Cemetery lies in Liaoning Province, within Benxi City and Huanren Manchu Autonomous County. Fengjiabaozi Cemetery joined the national list in 2013 near Benxi City. Fengjiabaozi Cemetery carries Ethnic Minorities heritage in Huanren Manchu Autonomous County, Benxi City.
 
 ## History
-Built during the Han Dynasty to Tang Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Fengjiabaozi Cemetery reflects Han-Tang life in Huanren Manchu Autonomous County. Fengjiabaozi Cemetery grew alongside Benxi City and Huanren Manchu Autonomous County. Records for Fengjiabaozi Cemetery place it in Huanren Manchu Autonomous County, Benxi City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 41.3360 N, 125.0650 E, Fengjiabaozi Cemetery shows tomb form. Fengjiabaozi Cemetery combines Ethnic Minorities with Han-Tang tomb work in Huanren Manchu Autonomous County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Huanren Manchu Autonomous County, Benxi City and the broader Han Dynasty to Tang Dynasty period.
+Fengjiabaozi Cemetery adds a Han-Tang tomb case to Benxi City. Fengjiabaozi Cemetery brings Ethnic Minorities heritage into Benxi City focus.

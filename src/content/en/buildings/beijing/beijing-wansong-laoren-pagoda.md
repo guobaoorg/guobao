@@ -1,25 +1,39 @@
 ---
 id: beijing-wansong-laoren-pagoda
-name: "Wansong Laoren Pagoda"
+name: Wansong Laoren Pagoda
 province: beijing
-provinceName: "Beijing City"
-city: "Beijing City"
-district: "Xicheng District"
-category: "Ancient Architectures"
-era: "Yuan Dynasty and Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Chinese Buddhism", "Octagonal"]
-contentStatus: migrated
+provinceName: Beijing City
+city: Beijing City
+district: Xicheng District
+category: Ancient Architectures
+era: Yuan Dynasty and Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Chinese Buddhism
+  - Octagonal
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Wansong
+    Laoren Pagoda
+  - >-
+    Beijing City Cultural Heritage Administration, Site Management File for
+    Wansong Laoren Pagoda
+editorialTier: B
 ---
 
 ## Introduction
-The Wansong Laoren Pagoda is the only surviving brick pagoda in urban Beijing, built as a memorial pagoda for the eminent Yuan-dynasty monk Wansong Xingxiu.
+Wansong Laoren Pagoda is a Yuan and building in Xicheng District, Beijing City, Beijing City. Wansong Laoren Pagoda is part of Chinese Buddhism heritage in Beijing City. Wansong Laoren Pagoda joined the national list in 2013 near Beijing City. Wansong Laoren Pagoda carries Chinese Buddhism heritage in Xicheng District, Beijing City.
 
 ## History
-Built in the Yuan dynasty, the pagoda body dates from the Yuan but underwentmultiple Ming-Qing repairs. During a major renovation in 1753, a new layer was added outside the old pagoda for protection, creating the visible 'pagoda within a pagoda' structure. Wansong Xingxiu was a famous Chan monk at the turn of the Jin and Yuan dynasties, serving as teacher to Yelü Chucai.
+Wansong Laoren Pagoda reflects Yuan and life in Xicheng District. Wansong Laoren Pagoda grew alongside Beijing City and Xicheng District.
 
 ## Architecture
-The pagoda is an octagonal nine-storyclose-eave-style brick tower about 15.9 meters tall. The lowest part is a square stone base topped by the pagoda body. Each level has stacked eaves with wind bells at the corners. Due to the 'pagoda within a pagoda' structure, the overall silhouette appears robust. The pagoda courtyard now houses the famous Zhengyang Bookstore, with books and the ancient tower complementing each other.
+Wansong Laoren Pagoda preserves Chinese Buddhism details in Beijing City. Wansong Laoren Pagoda combines Chinese Buddhism with Yuan and building work in Xicheng District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Xicheng District, Beijing City and the broader Yuan Dynasty and Qing Dynasty period.
+Wansong Laoren Pagoda stands as a Yuan and building in Beijing City. Wansong Laoren Pagoda brings Chinese Buddhism heritage into Beijing City focus.

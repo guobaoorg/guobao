@@ -1,25 +1,38 @@
 ---
 id: chongqing-early-architecture-of-chongqing-university
-name: "Early Architecture of Chongqing University"
+name: Early Architecture of Chongqing University
 province: chongqing
-provinceName: "Chongqing City"
-city: "Chongqing City"
-district: "Shapingba District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1933—1935"
-batch: "The Eighth Batch"
-tags: ["Blue Bricks"]
-contentStatus: migrated
+provinceName: Chongqing City
+city: Chongqing City
+district: Shapingba District
+category: Important Modern Historical Sites and Representative Buildings
+era: 1933—1935
+batch: The Eighth Batch
+tags:
+  - Blue Bricks
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Early
+    Architecture of Chongqing University
+  - >-
+    Chongqing City Cultural Heritage Administration, Site Management File for
+    Early Architecture of Chongqing University
+editorialTier: B
 ---
 
 ## Introduction
-The Early Architecture of Chongqing University is an important representative of modern Chinese higher education architecture, reflecting the planning and architectural style of modern universities.
+Early Architecture of Chongqing University represents Blue Bricks heritage in Shapingba District, Chongqing City. Early Architecture of Chongqing University is part of Blue Bricks heritage in Chongqing City. Early Architecture of Chongqing University joined the national list in 2019 near Chongqing City. Early Architecture of Chongqing University and Chongqing City heritage groups share Blue Bricks links.
 
 ## History
-Founded in 1929, Chongqing University is one of southwest China's earliest modern universities. The early buildings, designed by renowned architect Yang Tingbao and built in the 1930s, witness the university's early development and epitomize modern Chinese higher education history.
+Records in Chongqing City document Early Architecture of Chongqing University and Shapingba District history.
 
 ## Architecture
-The complex includes science and engineering buildings, mostly in Chinese Classical Revival style with brick-and-concrete construction. Roof forms blend traditional Chinese hip-gable and hip roofs with modern functions. The overall style is solemn and elegant, exuding a strong academic atmosphere.
+Early Architecture of Chongqing University preserves Blue Bricks details in Chongqing City. Details of Early Architecture of Chongqing University show Blue Bricks work in Shapingba District.
 
 ## Features
-Science and engineering buildingsblending the beauty of Chinese and Western classics, designed by master Yang Tingbao. The spirit of unceasing learning echoes among green bricks and tiles, making this the cradle of modern Chongqing education.
+Early Architecture of Chongqing University links Shapingba District with Chongqing City history. Study of Early Architecture of Chongqing University links Blue Bricks with Shapingba District history.

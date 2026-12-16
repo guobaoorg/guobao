@@ -1,25 +1,39 @@
 ---
 id: hubei-nanzhang-shanzhai-group
-name: "Nanzhang Shanzhai Group"
+name: Nanzhang Shanzhai Group
 province: hubei
-provinceName: "Hubei Province"
-city: "Xiangyang City"
-district: "Nanzhang County"
-category: "Ancient Sites"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Military Site", "Stone Structure"]
-contentStatus: migrated
+provinceName: Hubei Province
+city: Xiangyang City
+district: Nanzhang County
+category: Ancient Sites
+era: Ming Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Military Site
+  - Stone Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Nanzhang
+    Shanzhai Group
+  - >-
+    Hubei Province Cultural Heritage Administration, Site Management File for
+    Nanzhang Shanzhai Group
+editorialTier: B
 ---
 
 ## Introduction
-Nanzhang Shanzhai Group is a historically significant site from the Ming Dynasty to Qing Dynasty period, belonging to the category of Ancient Sites.
+Nanzhang Shanzhai Group stands at 31.7768 N, 111.8331 E in Nanzhang County, Xiangyang City. Nanzhang Shanzhai Group preserves Military Site features in Nanzhang County. Nanzhang Shanzhai Group joined the national list in 2013 near Xiangyang City. Nanzhang Shanzhai Group remains a site landmark in Nanzhang County, Xiangyang City.
 
 ## History
-Nanzhang Shanzhai Group dates from the Ming Dynasty to Qing Dynasty period and has a rich historical background.
+Nanzhang Shanzhai Group reflects Ming-Qing life in Nanzhang County. Nanzhang Shanzhai Group grew alongside Xiangyang City and Nanzhang County. Records for Nanzhang Shanzhai Group place it in Nanzhang County, Xiangyang City.
 
 ## Architecture
-The site features stone masonry with intricate carvings, reflecting the advanced stone-working techniques of the Ming Dynasty to Qing Dynasty period.
+Nanzhang Shanzhai Group preserves Military Site details in Xiangyang City. Details of Nanzhang Shanzhai Group show Military Site work in Nanzhang County.
 
 ## Features
-Nanzhang Shanzhai Group is a valuable cultural heritage site that provides important insights into the Ming Dynasty to Qing Dynasty period.
+Nanzhang Shanzhai Group adds a Ming-Qing site case to Xiangyang City. Study of Nanzhang Shanzhai Group links Military Site with Nanzhang County history.

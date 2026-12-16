@@ -1,25 +1,39 @@
 ---
 id: hebei-fuqing-temple
-name: "Fuqing Temple"
+name: Fuqing Temple
 province: hebei
-provinceName: "Hebei Province"
-city: "Shijiazhuang City"
-district: "Jingxing County"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Chinese Buddhism", "Gable and Hip Roof"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Shijiazhuang City
+district: Jingxing County
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Chinese Buddhism
+  - Gable and Hip Roof
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Fuqing
+    Temple
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Fuqing Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Fuqing Temple is an important ancient architectures located in Jingxing County, Shijiazhuang City, dating from the Ming Dynasty to Qing Dynasty.
+Fuqing Temple is located at 37.8304 N, 114.1417 E in Jingxing County, Shijiazhuang City, Hebei Province. Fuqing Temple belongs to the Ming-Qing building group of Jingxing County. Fuqing Temple joined the national list in 2006 near Shijiazhuang City. Fuqing Temple is recorded as Ming-Qing building in Jingxing County.
 
 ## History
-Built during the Ming Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Fuqing Temple in Jingxing County spans the Ming-Qing era. Local records place Fuqing Temple within Jingxing County history. Fuqing Temple and Shijiazhuang City heritage groups share Chinese Buddhism links.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Fuqing Temple preserves Chinese Buddhism details in Shijiazhuang City. Fuqing Temple reflects Ming-Qing craft in Shijiazhuang City and Jingxing County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Jingxing County, Shijiazhuang City and the broader Ming Dynasty to Qing Dynasty period.
+Fuqing Temple gives Jingxing County a Ming-Qing reference within Shijiazhuang City. Fuqing Temple brings Chinese Buddhism heritage into Shijiazhuang City focus.

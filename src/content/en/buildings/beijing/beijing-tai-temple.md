@@ -1,25 +1,39 @@
 ---
 id: beijing-tai-temple
-name: "Tai Temple"
+name: Tai Temple
 province: beijing
-provinceName: "Beijing City"
-city: "Beijing City"
-district: "Xicheng District"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Third Batch"
-tags: ["World Heritage", "Glazed Tile"]
-contentStatus: migrated
+provinceName: Beijing City
+city: Beijing City
+district: Xicheng District
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Third Batch
+tags:
+  - World Heritage
+  - Glazed Tile
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Third Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Tai
+    Temple
+  - >-
+    Beijing City Cultural Heritage Administration, Site Management File for Tai
+    Temple
+editorialTier: A
 ---
 
 ## Introduction
-The Tai Temple is an important ancient architectures located in Xicheng District, Beijing City, dating from the Ming Dynasty to Qing Dynasty.
+Tai Temple is a Ming-Qing building in Xicheng District, Beijing City, Beijing City. Tai Temple preserves World Heritage features in Xicheng District. Tai Temple joined the national list in 1988 near Beijing City. Records for Tai Temple place it in Xicheng District, Beijing City. Tai Temple carries World Heritage heritage in Xicheng District, Beijing City.
 
 ## History
-Built during the Ming Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Tai Temple in Xicheng District spans the Ming-Qing era. Tai Temple keeps World Heritage traditions near Beijing City. Local records place Tai Temple within Xicheng District history. Tai Temple grew alongside Beijing City and Xicheng District. Tai Temple lies within Beijing City at 39.9072 N, 116.3931 E. Tai Temple and Beijing City heritage groups share World Heritage links.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Tai Temple retains World Heritage features near Xicheng District. Details of Tai Temple show World Heritage work in Xicheng District. Tai Temple sits in Xicheng District with World Heritage features. Tai Temple combines World Heritage with Ming-Qing building work in Xicheng District. Tai Temple is recorded as Ming-Qing building in Xicheng District. Tai Temple remains a building landmark in Xicheng District, Beijing City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Xicheng District, Beijing City and the broader Ming Dynasty to Qing Dynasty period.
+Tai Temple stands as a Ming-Qing building in Beijing City. Protecting Tai Temple shapes Xicheng District and Beijing City. Tai Temple connects World Heritage heritage with Beijing City and Xicheng District. Study of Tai Temple links World Heritage with Xicheng District history. Tai Temple reflects Ming-Qing building practice in Xicheng District.

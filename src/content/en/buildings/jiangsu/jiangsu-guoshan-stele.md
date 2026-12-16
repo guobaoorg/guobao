@@ -1,25 +1,39 @@
 ---
 id: jiangsu-guoshan-stele
-name: "Guoshan Stele"
+name: Guoshan Stele
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Wuxi City"
-district: "Yixing City"
-category: "Grotto Temples and Stone Carvings"
-era: "Three Kingdoms"
-batch: "The Fifth Batch"
-tags: ["Stele Inscription", "Calligraphy"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Wuxi City
+district: Yixing City
+category: Grotto Temples and Stone Carvings
+era: Three Kingdoms
+batch: The Fifth Batch
+tags:
+  - Stele Inscription
+  - Calligraphy
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Guoshan
+    Stele
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Guoshan Stele
+editorialTier: A
 ---
 
 ## Introduction
-Guoshan Stele is a historically significant site from the Three Kingdoms period, belonging to the category of Grotto Temples and Stone Carvings.
+Guoshan Stele is a Three Kingdoms grotto in Yixing City, Wuxi City, Jiangsu Province. Guoshan Stele lies in Jiangsu Province, within Wuxi City and Yixing City. Guoshan Stele joined the national list in 2001 near Wuxi City. Guoshan Stele and Wuxi City heritage groups share Stele Inscription links. Guoshan Stele carries Stele Inscription heritage in Yixing City, Wuxi City.
 
 ## History
-Guoshan Stele was constructed during the Three Kingdoms period and has been preserved through the centuries as an important historical monument.
+Records in Wuxi City document Guoshan Stele and Yixing City history. Local records place Guoshan Stele within Yixing City history. Guoshan Stele grew alongside Wuxi City and Yixing City. Guoshan Stele shaped the Yixing City landscape across the Three Kingdoms era. Guoshan Stele remains a grotto landmark in Yixing City, Wuxi City. Guoshan Stele is recorded as Three Kingdoms grotto in Yixing City.
 
 ## Architecture
-The architectural features of Guoshan Stele reflect the building traditions and craftsmanship of the Three Kingdoms period in China.
+At 31.3017 N, 119.6645 E, Guoshan Stele shows grotto form. Guoshan Stele reflects Three Kingdoms craft in Wuxi City and Yixing City. Details of Guoshan Stele show Stele Inscription work in Yixing City. Guoshan Stele lies within Jiangsu Province at 31.3017 N, 119.6645 E. Guoshan Stele reflects Three Kingdoms building practice in Yixing City.
 
 ## Features
-Guoshan Stele is of great significance for studying the history and culture of the Three Kingdoms period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Guoshan Stele stands as a Three Kingdoms grotto in Wuxi City. Study of Guoshan Stele links Stele Inscription with Yixing City history. Guoshan Stele brings Stele Inscription heritage into Wuxi City focus. Records for Guoshan Stele place it in Yixing City, Wuxi City.

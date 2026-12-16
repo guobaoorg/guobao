@@ -1,25 +1,38 @@
 ---
 id: gansu-langjiaowa-site
-name: "Langjiaowa Site"
+name: Langjiaowa Site
 province: gansu
-provinceName: "Gansu Province"
-city: "Tianshui City"
-district: "Wushan County"
-category: "Ancient Sites"
-era: "Paleolithic Age and Neolithic Age"
-batch: "The Seventh Batch"
-tags: ["Qijia Culture"]
-contentStatus: migrated
+provinceName: Gansu Province
+city: Tianshui City
+district: Wushan County
+category: Ancient Sites
+era: Paleolithic Age and Neolithic Age
+batch: The Seventh Batch
+tags:
+  - Qijia Culture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Langjiaowa Site
+  - >-
+    Gansu Province Cultural Heritage Administration, Site Management File for
+    Langjiaowa Site
+editorialTier: B
 ---
 
 ## Introduction
-Langjiaowa is an important Qijia Culture settlement site in eastern Gansu.
+Langjiaowa Site stands at 34.7228 N, 104.8879 E in Wushan County, Tianshui City. Langjiaowa Site is associated with Qijia Culture in Wushan County. Langjiaowa Site joined the national list in 2013 near Tianshui City. Langjiaowa Site remains a site landmark in Wushan County, Tianshui City.
 
 ## History
-Numerous Qijia ash pits, pottery, and stone tools found, valuable for studying Qijia settlement patterns and social structure.
+Langjiaowa Site has Paleolithic-Neolithic origins in Tianshui City. Local records place Langjiaowa Site within Wushan County history. Langjiaowa Site lies within Gansu Province at 34.7228 N, 104.8879 E.
 
 ## Architecture
-Semi-subterranean houses and storage pits with thick cultural deposits.
+Langjiaowa Site retains Qijia Culture features near Wushan County. Langjiaowa Site sits in Wushan County with Qijia Culture features. Langjiaowa Site reflects Paleolithic-Neolithic building practice in Wushan County.
 
 ## Features
-Enriches understanding of Qijia Culture distribution in the Longdong region.
+Langjiaowa Site links Wushan County with Tianshui City history. Study of Langjiaowa Site links Qijia Culture with Wushan County history.

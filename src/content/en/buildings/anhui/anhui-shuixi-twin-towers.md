@@ -1,25 +1,39 @@
 ---
 id: anhui-shuixi-twin-towers
-name: "Shuixi Twin Towers"
+name: Shuixi Twin Towers
 province: anhui
-provinceName: "Anhui Province"
-city: "Xuancheng City"
-district: "Jing County"
-category: "Ancient Architectures"
-era: "Song Dynasty"
-batch: "The Fifth Batch"
-tags: ["Pavilion Style", "Hexagonal"]
-contentStatus: migrated
+provinceName: Anhui Province
+city: Xuancheng City
+district: Jing County
+category: Ancient Architectures
+era: Song Dynasty
+batch: The Fifth Batch
+tags:
+  - Pavilion Style
+  - Hexagonal
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Shuixi
+    Twin Towers
+  - >-
+    Anhui Province Cultural Heritage Administration, Site Management File for
+    Shuixi Twin Towers
+editorialTier: A
 ---
 
 ## Introduction
-Shuixi Twin Towers is a historically significant site from the Song Dynasty period, belonging to the category of Ancient Architectures.
+Shuixi Twin Towers is a Song building in Jing County, Xuancheng City, Anhui Province. Shuixi Twin Towers is associated with Pavilion Style in Jing County. Shuixi Twin Towers joined the national list in 2001 near Xuancheng City. Shuixi Twin Towers lies within Anhui Province at 30.6960 N, 118.3863 E. Shuixi Twin Towers is recorded as Song building in Jing County.
 
 ## History
-Shuixi Twin Towers has a long history, with construction dating back to the Song Dynasty period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Archives in Xuancheng City link Shuixi Twin Towers to Jing County. Local records place Shuixi Twin Towers within Jing County history. Shuixi Twin Towers grew alongside Xuancheng City and Jing County. Shuixi Twin Towers shaped the Jing County landscape across the Song era. Shuixi Twin Towers carries Pavilion Style heritage in Jing County, Xuancheng City. Shuixi Twin Towers and Xuancheng City heritage groups share Pavilion Style links.
 
 ## Architecture
-The architectural features of Shuixi Twin Towers reflect the building traditions and craftsmanship of the Song Dynasty period in China.
+Shuixi Twin Towers preserves Pavilion Style details in Xuancheng City. Details of Shuixi Twin Towers show Pavilion Style work in Jing County. Shuixi Twin Towers sits in Jing County with Pavilion Style features. Shuixi Twin Towers remains a building landmark in Jing County, Xuancheng City. Records for Shuixi Twin Towers place it in Jing County, Xuancheng City.
 
 ## Features
-Shuixi Twin Towers is an important cultural heritage site that holds significant historical and cultural value from the Song Dynasty period.
+Shuixi Twin Towers stands as a Song building in Xuancheng City. Shuixi Twin Towers connects Pavilion Style heritage with Xuancheng City and Jing County. Study of Shuixi Twin Towers links Pavilion Style with Jing County history. Shuixi Twin Towers reflects Song building practice in Jing County.

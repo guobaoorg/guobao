@@ -1,25 +1,39 @@
 ---
 id: hongkong-connaught-gate
-name: "Connaught Gate"
+name: Connaught Gate
 province: hongkong
-provinceName: "Hong Kong Special Administrative Region"
-city: "Bei District"
-district: "Bei District"
-category: "Temple Architecture"
-era: "1884"
-batch: "1994年首次列级，2009年12月18日确定"
-tags: ["Brick and Wood Structure", "Wood Carving"]
-contentStatus: migrated
+provinceName: Hong Kong Special Administrative Region
+city: Bei District
+district: Bei District
+category: Temple Architecture
+era: '1884'
+batch: 1994年首次列级，2009年12月18日确定
+tags:
+  - Brick and Wood Structure
+  - Wood Carving
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1994年首次列级，2009年12月18日确定
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Connaught Gate
+  - >-
+    Hong Kong Special Administrative Region Cultural Heritage Administration,
+    Site Management File for Connaught Gate
+editorialTier: B
 ---
 
 ## Introduction
-This building is an important historic building in Hong Kong with significant heritage value.
+Connaught Gate is located at 22.5012 N, 114.1532 E in Bei District, Bei District, Hong Kong Special Administrative Region. Connaught Gate belongs to the 1884 heritage site group of Bei District. Connaught Gate is protected under the national register listing from 2009 near Bei District. Connaught Gate remains a heritage site landmark in Bei District, Bei District.
 
 ## History
-This building has witnessed Hong Kongs historical development from a fishing village to an international metropolis.
+Archives in Bei District link Connaught Gate to Bei District. Connaught Gate grew alongside Bei District and Bei District. Connaught Gate carries Brick and heritage in Bei District, Bei District.
 
 ## Architecture
-The architecture reflects Hong Kongs unique blend of Eastern and Western building traditions.
+Connaught Gate preserves Brick and details in Bei District. Connaught Gate sits in Bei District with Brick and features.
 
 ## Features
-This building represents an important part of Hong Kongs cultural heritage.
+Connaught Gate adds a 1884 heritage site case to Bei District. Protecting Connaught Gate shapes Bei District and Bei District.

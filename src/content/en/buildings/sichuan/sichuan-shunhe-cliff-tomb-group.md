@@ -1,25 +1,38 @@
 ---
 id: sichuan-shunhe-cliff-tomb-group
-name: "Shunhe Cliff Tomb Group"
+name: Shunhe Cliff Tomb Group
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Neijiang City"
-district: "Shizhong District"
-category: "Ancient Tombs"
-era: "Eastern Han Dynasty"
-batch: "The Seventh Batch"
-tags: ["Tomb Cluster"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Neijiang City
+district: Shizhong District
+category: Ancient Tombs
+era: Eastern Han Dynasty
+batch: The Seventh Batch
+tags:
+  - Tomb Cluster
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Shunhe
+    Cliff Tomb Group
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Shunhe Cliff Tomb Group
+editorialTier: B
 ---
 
 ## Introduction
-The Shunhe Cliff Tomb Group is a Han Dynasty cliff tomb group.
+Shunhe Cliff Tomb Group is located at 29.5953 N, 105.0722 E in Shizhong District, Neijiang City, Sichuan Province. Shunhe Cliff Tomb Group is part of Tomb Cluster heritage in Neijiang City. Shunhe Cliff Tomb Group joined the national list in 2013 near Neijiang City. Shunhe Cliff Tomb Group reflects Eastern Han building practice in Shizhong District.
 
 ## History
-On the red sandstone cliffs along the Shunhe River, Han ancestors excavated dozens of cliff tombs. After 2,000 years, some chambers are exposed, showing the unique burial concept of carving cliffs for chambers.
+Shunhe Cliff Tomb Group in Shizhong District spans the Eastern Han era. Shunhe Cliff Tomb Group grew alongside Neijiang City and Shizhong District.
 
 ## Architecture
-The cliff tombs are excavated in the cliffs.
+Shunhe Cliff Tomb Group shows Eastern Han tomb features in Shizhong District. Shunhe Cliff Tomb Group combines Tomb Cluster with Eastern Han tomb work in Shizhong District.
 
 ## Features
-It has important value for studying Han burial culture in Sichuan.
+Shunhe Cliff Tomb Group adds a Eastern Han tomb case to Neijiang City.

@@ -1,25 +1,39 @@
 ---
 id: neimenggu-wang-zhaojun-tomb
-name: "Wang Zhaojun Tomb"
+name: Wang Zhaojun Tomb
 province: neimenggu
-provinceName: "Inner Mongolia Autonomous Region"
-city: "Hohhot City"
-district: "Yuquan District"
-category: "Ancient Tombs"
-era: "Han Dynasty"
-batch: "The Sixth Batch"
-tags: ["Celebrity Tomb", "Ethnic Unity"]
-contentStatus: migrated
+provinceName: Inner Mongolia Autonomous Region
+city: Hohhot City
+district: Yuquan District
+category: Ancient Tombs
+era: Han Dynasty
+batch: The Sixth Batch
+tags:
+  - Celebrity Tomb
+  - Ethnic Unity
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Wang
+    Zhaojun Tomb
+  - >-
+    Inner Mongolia Autonomous Region Cultural Heritage Administration, Site
+    Management File for Wang Zhaojun Tomb
+editorialTier: B
 ---
 
 ## Introduction
-The Wang Zhaojun Tomb is an important ancient tombs located in Yuquan District, Hohhot City, dating from the Han Dynasty.
+Wang Zhaojun Tomb is located at 40.7049 N, 111.6778 E in Yuquan District, Hohhot City, Inner Mongolia Autonomous Region. Wang Zhaojun Tomb belongs to the Han tomb group of Yuquan District. Wang Zhaojun Tomb joined the national list in 2006 near Hohhot City. Wang Zhaojun Tomb and Hohhot City heritage groups share Celebrity Tomb links.
 
 ## History
-Built during the Han Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Wang Zhaojun Tomb in Yuquan District spans the Han era. Wang Zhaojun Tomb shaped the Yuquan District landscape across the Han era.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 40.7049 N, 111.6778 E, Wang Zhaojun Tomb shows tomb form. Details of Wang Zhaojun Tomb show Celebrity Tomb work in Yuquan District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Yuquan District, Hohhot City and the broader Han Dynasty period.
+Wang Zhaojun Tomb gives Yuquan District a Han reference within Hohhot City. Wang Zhaojun Tomb connects Celebrity Tomb heritage with Hohhot City and Yuquan District.

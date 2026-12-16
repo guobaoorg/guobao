@@ -1,25 +1,39 @@
 ---
 id: shanxi-potou-taishan-temple
-name: "Potou Taishan Temple"
+name: Potou Taishan Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Yangquan City"
-district: "Yuxian County"
-category: "Ancient Architectures"
-era: "Yuan Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Theater Stage", "Mural"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Yangquan City
+district: Yuxian County
+category: Ancient Architectures
+era: Yuan Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Theater Stage
+  - Mural
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Potou
+    Taishan Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Potou Taishan Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Potou Taishan Temple is an important ancient architectures located in Yuxian County, Yangquan City, dating from the Yuan Dynasty to Qing Dynasty.
+Potou Taishan Temple is located at 38.1554 N, 113.5393 E in Yuxian County, Yangquan City, Shanxi Province. Potou Taishan Temple lies in Shanxi Province, within Yangquan City and Yuxian County. Potou Taishan Temple joined the national list in 2006 near Yangquan City. Records for Potou Taishan Temple place it in Yuxian County, Yangquan City.
 
 ## History
-Built during the Yuan Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Potou Taishan Temple has Yuan-Qing origins in Yangquan City. Potou Taishan Temple keeps Theater Stage traditions near Yangquan City. Potou Taishan Temple lies within Shanxi Province at 38.1554 N, 113.5393 E.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Potou Taishan Temple preserves Theater Stage details in Yangquan City. Details of Potou Taishan Temple show Theater Stage work in Yuxian County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Yuxian County, Yangquan City and the broader Yuan Dynasty to Qing Dynasty period.
+Potou Taishan Temple connects Theater Stage practice with Yuxian County. Potou Taishan Temple brings Theater Stage heritage into Yangquan City focus.

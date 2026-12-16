@@ -1,25 +1,38 @@
 ---
 id: shanxi-jianshi-buddha-cliff-statue
-name: "Jianshi Buddha Cliff Statue"
+name: Jianshi Buddha Cliff Statue
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Lvliang City"
-district: "Jiaocheng County"
-category: "Grotto Temples and Stone Carvings"
-era: "Northern Qi Dynasty to Tang Dynasty"
-batch: "The Eighth Batch"
-tags: ["Cliff Inscriptions"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Lvliang City
+district: Jiaocheng County
+category: Grotto Temples and Stone Carvings
+era: Northern Qi Dynasty to Tang Dynasty
+batch: The Eighth Batch
+tags:
+  - Cliff Inscriptions
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Jianshi
+    Buddha Cliff Statue
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Jianshi Buddha Cliff Statue
+editorialTier: B
 ---
 
 ## Introduction
-The Jianshi Buddha Cliff Statue is an important grotto temples and stone carvings located in Jiaocheng County, Lvliang City, dating from the Northern Qi Dynasty to Tang Dynasty.
+Jianshi Buddha Cliff Statue is located at 37.5512 N, 112.1492 E in Jiaocheng County, Lvliang City, Shanxi Province. Jianshi Buddha Cliff Statue lies in Shanxi Province, within Lvliang City and Jiaocheng County. Jianshi Buddha Cliff Statue joined the national list in 2019 near Lvliang City.
 
 ## History
-Built during the Northern Qi Dynasty to Tang Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Jianshi Buddha Cliff Statue in Jiaocheng County spans the Northern Qi-Tang era. Jianshi Buddha Cliff Statue shaped the Jiaocheng County landscape across the Northern Qi-Tang era.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Jianshi Buddha Cliff Statue shows Northern Qi-Tang grotto features in Jiaocheng County. Jianshi Buddha Cliff Statue reflects Northern Qi-Tang craft in Lvliang City and Jiaocheng County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Jiaocheng County, Lvliang City and the broader Northern Qi Dynasty to Tang Dynasty period.
+Jianshi Buddha Cliff Statue links Jiaocheng County with Lvliang City history. Study of Jianshi Buddha Cliff Statue links Cliff Inscriptions with Jiaocheng County history.

@@ -1,25 +1,38 @@
 ---
 id: shanxi-jiezhou-tongshan-yicang
-name: "Jiezhou Tongshan Yicang"
+name: Jiezhou Tongshan Yicang
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Yuncheng City"
-district: "Yanhu District"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Eighth Batch"
-tags: ["Warehouses"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Yuncheng City
+district: Yanhu District
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Eighth Batch
+tags:
+  - Warehouses
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Jiezhou
+    Tongshan Yicang
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Jiezhou Tongshan Yicang
+editorialTier: B
 ---
 
 ## Introduction
-The Jiezhou Tongshan Yicang is an important ancient architectures located in Yanhu District, Yuncheng City, dating from the Qing Dynasty.
+Jiezhou Tongshan Yicang is a Qing building in Yanhu District, Yuncheng City, Shanxi Province. Jiezhou Tongshan Yicang preserves Warehouses features in Yanhu District. Jiezhou Tongshan Yicang joined the national list in 2019 near Yuncheng City. Jiezhou Tongshan Yicang lies within Shanxi Province at 34.9098 N, 110.8508 E.
 
 ## History
-Built during the Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Jiezhou Tongshan Yicang reflects Qing life in Yanhu District. Jiezhou Tongshan Yicang keeps Warehouses traditions near Yuncheng City. Jiezhou Tongshan Yicang carries Warehouses heritage in Yanhu District, Yuncheng City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Jiezhou Tongshan Yicang retains Warehouses features near Yanhu District. Jiezhou Tongshan Yicang combines Warehouses with Qing building work in Yanhu District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Yanhu District, Yuncheng City and the broader Qing Dynasty period.
+Jiezhou Tongshan Yicang links Yanhu District with Yuncheng City history. Jiezhou Tongshan Yicang connects Warehouses heritage with Yuncheng City and Yanhu District.

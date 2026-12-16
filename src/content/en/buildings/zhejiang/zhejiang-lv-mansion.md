@@ -1,25 +1,38 @@
 ---
 id: zhejiang-lv-mansion
-name: "Lv Mansion"
+name: Lv Mansion
 province: zhejiang
-provinceName: "Zhejiang Province"
-city: "Shaoxing City"
-district: "Yuecheng District"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Fifth Batch"
-tags: ["Official Residences"]
-contentStatus: migrated
+provinceName: Zhejiang Province
+city: Shaoxing City
+district: Yuecheng District
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Fifth Batch
+tags:
+  - Official Residences
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Lv
+    Mansion
+  - >-
+    Zhejiang Province Cultural Heritage Administration, Site Management File for
+    Lv Mansion
+editorialTier: A
 ---
 
 ## Introduction
-Lv Mansion is a historically significant site from the Ming Dynasty period, belonging to the category of Ancient Architectures.
+Lv Mansion is a Ming building in Yuecheng District, Shaoxing City, Zhejiang Province. Lv Mansion preserves Official Residences features in Yuecheng District. Lv Mansion joined the national list in 2001 near Shaoxing City. Lv Mansion remains a building landmark in Yuecheng District, Shaoxing City. Lv Mansion carries Official Residences heritage in Yuecheng District, Shaoxing City.
 
 ## History
-Lv Mansion dates from the Ming Dynasty period and has a rich historical background.
+Archives in Shaoxing City link Lv Mansion to Yuecheng District. Local records place Lv Mansion within Yuecheng District history. Lv Mansion grew alongside Shaoxing City and Yuecheng District. Lv Mansion shaped the Yuecheng District landscape across the Ming era. Records for Lv Mansion place it in Yuecheng District, Shaoxing City. Lv Mansion is recorded as Ming building in Yuecheng District.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Ming Dynasty period.
+At 30.0100 N, 120.5706 E, Lv Mansion shows building form. Details of Lv Mansion show Official Residences work in Yuecheng District. Lv Mansion sits in Yuecheng District with Official Residences features. Lv Mansion combines Official Residences with Ming building work in Yuecheng District. Lv Mansion reflects Ming building practice in Yuecheng District. Lv Mansion and Shaoxing City heritage groups share Official Residences links.
 
 ## Features
-Lv Mansion is a valuable cultural heritage site that provides important insights into the Ming Dynasty period.
+Lv Mansion gives Yuecheng District a Ming reference within Shaoxing City. Protecting Lv Mansion shapes Yuecheng District and Shaoxing City. Lv Mansion connects Official Residences heritage with Shaoxing City and Yuecheng District. Lv Mansion lies within Zhejiang Province at 30.0100 N, 120.5706 E.

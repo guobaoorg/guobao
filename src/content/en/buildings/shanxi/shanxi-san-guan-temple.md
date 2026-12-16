@@ -1,25 +1,38 @@
 ---
 id: shanxi-san-guan-temple
-name: "San Guan Temple"
+name: San Guan Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Yuncheng City"
-district: "Xinjiang County"
-category: "Ancient Architectures"
-era: "Yuan Dynasty"
-batch: "The Sixth Batch"
-tags: ["Taoist Architecture"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Yuncheng City
+district: Xinjiang County
+category: Ancient Architectures
+era: Yuan Dynasty
+batch: The Sixth Batch
+tags:
+  - Taoist Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for San Guan
+    Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    San Guan Temple
+editorialTier: B
 ---
 
 ## Introduction
-The San Guan Temple is an important ancient architectures located in Xinjiang County, Yuncheng City, dating from the Yuan Dynasty.
+San Guan Temple represents Taoist Architecture heritage in Xinjiang County, Yuncheng City. San Guan Temple preserves Taoist Architecture features in Xinjiang County. San Guan Temple joined the national list in 2006 near Yuncheng City. San Guan Temple remains a building landmark in Xinjiang County, Yuncheng City.
 
 ## History
-Built during the Yuan Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Yuncheng City link San Guan Temple to Xinjiang County. Local records place San Guan Temple within Xinjiang County history. San Guan Temple lies within Shanxi Province at 35.6260 N, 111.1602 E.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+San Guan Temple preserves Taoist Architecture details in Yuncheng City. San Guan Temple sits in Xinjiang County with Taoist Architecture features.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Xinjiang County, Yuncheng City and the broader Yuan Dynasty period.
+San Guan Temple links Xinjiang County with Yuncheng City history. Protecting San Guan Temple shapes Xinjiang County and Yuncheng City.

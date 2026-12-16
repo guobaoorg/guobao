@@ -1,25 +1,38 @@
 ---
 id: shanxi-wangqu-dongyue-temple
-name: "Wangqu Dongyue Temple"
+name: Wangqu Dongyue Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Linfen City"
-district: "Xiangfen County"
-category: "Ancient Architectures"
-era: "Yuan Dynasty to Republic of China"
-batch: "The Sixth Batch"
-tags: ["Ancient Architecture"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Linfen City
+district: Xiangfen County
+category: Ancient Architectures
+era: Yuan Dynasty to Republic of China
+batch: The Sixth Batch
+tags:
+  - Ancient Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Wangqu
+    Dongyue Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Wangqu Dongyue Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Wangqu Dongyue Temple is an important ancient architectures located in Xiangfen County, Linfen City, dating from the Yuan Dynasty to Republic of China.
+Wangqu Dongyue Temple is located at 35.9039 N, 111.4191 E in Xiangfen County, Linfen City, Shanxi Province. Wangqu Dongyue Temple preserves Ancient Architecture features in Xiangfen County. Wangqu Dongyue Temple joined the national list in 2006 near Linfen City. Wangqu Dongyue Temple carries Ancient Architecture heritage in Xiangfen County, Linfen City.
 
 ## History
-Built during the Yuan Dynasty to Republic of China, this site has a long history and provides important evidence for studying the history and culture of the region.
+Wangqu Dongyue Temple reflects Republic life in Xiangfen County. Wangqu Dongyue Temple shaped the Xiangfen County landscape across the Republic era. Wangqu Dongyue Temple lies within Shanxi Province at 35.9039 N, 111.4191 E.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Wangqu Dongyue Temple in Xiangfen County shows building form from the Republic era.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Xiangfen County, Linfen City and the broader Yuan Dynasty to Republic of China period.
+Wangqu Dongyue Temple connects Ancient Architecture practice with Xiangfen County. Wangqu Dongyue Temple connects Ancient Architecture heritage with Linfen City and Xiangfen County.

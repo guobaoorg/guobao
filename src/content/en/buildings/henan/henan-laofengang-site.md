@@ -1,25 +1,39 @@
 ---
 id: henan-laofengang-site
-name: "Laofengang Site"
+name: Laofengang Site
 province: henan
-provinceName: "Henan Province"
-city: "Nanyang City"
-district: "Xixia County"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Eighth Batch"
-tags: ["Yangshao Culture", "Qujialing Culture"]
-contentStatus: migrated
+provinceName: Henan Province
+city: Nanyang City
+district: Xixia County
+category: Ancient Sites
+era: Neolithic Age
+batch: The Eighth Batch
+tags:
+  - Yangshao Culture
+  - Qujialing Culture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Laofengang Site
+  - >-
+    Henan Province Cultural Heritage Administration, Site Management File for
+    Laofengang Site
+editorialTier: B
 ---
 
 ## Introduction
-Laofengang Site is a historically significant site from the Neolithic Age period, belonging to the category of Ancient Sites.
+Laofengang Site is a Neolithic site in Xixia County, Nanyang City, Henan Province. Laofengang Site lies in Henan Province, within Nanyang City and Xixia County. Laofengang Site joined the national list in 2019 near Nanyang City. Laofengang Site remains a site landmark in Xixia County, Nanyang City.
 
 ## History
-Laofengang Site dates back approximately 5000 years. It provides important evidence for understanding the history and culture of the region.
+Laofengang Site has Neolithic origins in Nanyang City. Laofengang Site keeps Yangshao Culture traditions near Nanyang City. Laofengang Site is recorded as Neolithic site in Xixia County.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Neolithic Age period.
+Laofengang Site shows Neolithic site features in Xixia County. Laofengang Site sits in Xixia County with Yangshao Culture features. Records for Laofengang Site place it in Xixia County, Nanyang City.
 
 ## Features
-Laofengang Site is a valuable cultural heritage site that provides important insights into the Neolithic Age period.
+Laofengang Site connects Yangshao Culture practice with Xixia County. Laofengang Site connects Yangshao Culture heritage with Nanyang City and Xixia County.

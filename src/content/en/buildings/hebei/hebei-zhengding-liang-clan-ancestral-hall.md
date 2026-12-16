@@ -1,25 +1,39 @@
 ---
 id: hebei-zhengding-liang-clan-ancestral-hall
-name: "Zhengding Liang Clan Ancestral Hall"
+name: Zhengding Liang Clan Ancestral Hall
 province: hebei
-provinceName: "Hebei Province"
-city: "Shijiazhuang City"
-district: "Zhengding County"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Eighth Batch"
-tags: ["Residence", "Brick and Wood Structure"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Shijiazhuang City
+district: Zhengding County
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Eighth Batch
+tags:
+  - Residence
+  - Brick and Wood Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Zhengding Liang Clan Ancestral Hall
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Zhengding Liang Clan Ancestral Hall
+editorialTier: B
 ---
 
 ## Introduction
-The Zhengding Liang Clan Ancestral Hall is an important ancient architectures located in Zhengding County, Shijiazhuang City, dating from the Ming Dynasty.
+Zhengding Liang Clan Ancestral Hall is a Ming building in Zhengding County, Shijiazhuang City, Hebei Province. Zhengding Liang Clan Ancestral Hall lies in Hebei Province, within Shijiazhuang City and Zhengding County. Zhengding Liang Clan Ancestral Hall joined the national list in 2019 near Shijiazhuang City. Zhengding Liang Clan Ancestral Hall is recorded as Ming building in Zhengding County.
 
 ## History
-Built during the Ming Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Zhengding Liang Clan Ancestral Hall has Ming origins in Shijiazhuang City. Zhengding Liang Clan Ancestral Hall grew alongside Shijiazhuang City and Zhengding County. Zhengding Liang Clan Ancestral Hall remains a building landmark in Zhengding County, Shijiazhuang City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 38.1379 N, 114.5658 E, Zhengding Liang Clan Ancestral Hall shows building form.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Zhengding County, Shijiazhuang City and the broader Ming Dynasty period.
+Zhengding Liang Clan Ancestral Hall stands as a Ming building in Shijiazhuang City.

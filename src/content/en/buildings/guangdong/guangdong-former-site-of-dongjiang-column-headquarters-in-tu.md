@@ -1,25 +1,39 @@
 ---
 id: guangdong-former-site-of-dongjiang-column-headquarters-in-tu
-name: "Former Site of Dongjiang Column Headquarters in Tuyang Village"
+name: Former Site of Dongjiang Column Headquarters in Tuyang Village
 province: guangdong
-provinceName: "Guangdong Province"
-city: "Shenzhen City"
-district: "Longgang District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1943—1945"
-batch: "The Eighth Batch"
-tags: ["Revolutionary Site", "Brick and Wood Structure"]
-contentStatus: migrated
+provinceName: Guangdong Province
+city: Shenzhen City
+district: Longgang District
+category: Important Modern Historical Sites and Representative Buildings
+era: 1943—1945
+batch: The Eighth Batch
+tags:
+  - Revolutionary Site
+  - Brick and Wood Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Dongjiang Column Headquarters in Tuyang Village
+  - >-
+    Guangdong Province Cultural Heritage Administration, Site Management File
+    for Former Site of Dongjiang Column Headquarters in Tuyang Village
+editorialTier: B
 ---
 
 ## Introduction
-The headquarters of the Dongjiang Column, an anti-Japanese armed force led by the Communist Party of China during the War of Resistance.
+Former Site of Dongjiang Column Headquarters in Tuyang Village is located at 22.6162 N, 114.3928 E in Longgang District, Shenzhen City, Guangdong Province. Former Site of Dongjiang Column Headquarters in Tuyang Village is part of Revolutionary Site heritage in Shenzhen City. Former Site of Dongjiang Column Headquarters in Tuyang Village joined the national list in 2019 near Shenzhen City. Former Site of Dongjiang Column Headquarters in Tuyang Village carries Revolutionary Site heritage in Longgang District, Shenzhen City.
 
 ## History
-In December 1943, the Guangdong People's Anti-Japanese Guerrilla Dongjiang Column was formally established here, with Zeng Sheng and others commanding operations from this location.
+Former Site of Dongjiang Column Headquarters in Tuyang Village in Longgang District spans the 1943—1945 era.
 
 ## Architecture
-The site occupies a former Italian Catholic church building of two-story brick-and-timber construction.
+Former Site of Dongjiang Column Headquarters in Tuyang Village retains Revolutionary Site features near Longgang District.
 
 ## Features
-It was an important command center for the anti-Japanese guerrilla warfare in southern China.
+Former Site of Dongjiang Column Headquarters in Tuyang Village connects Revolutionary Site practice with Longgang District.

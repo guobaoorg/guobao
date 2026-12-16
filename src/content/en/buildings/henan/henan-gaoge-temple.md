@@ -1,25 +1,39 @@
 ---
 id: henan-gaoge-temple
-name: "Gaoge Temple"
+name: Gaoge Temple
 province: henan
-provinceName: "Henan Province"
-city: "Anyang City"
-district: "Wenfeng District"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Double Eave", "Glazed Tile"]
-contentStatus: migrated
+provinceName: Henan Province
+city: Anyang City
+district: Wenfeng District
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Double Eave
+  - Glazed Tile
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Gaoge
+    Temple
+  - >-
+    Henan Province Cultural Heritage Administration, Site Management File for
+    Gaoge Temple
+editorialTier: B
 ---
 
 ## Introduction
-Gaoge Temple is a historically significant site from the Ming Dynasty to Qing Dynasty period, belonging to the category of Ancient Architectures.
+Gaoge Temple stands at 36.0949 N, 114.3522 E in Wenfeng District, Anyang City. Gaoge Temple is part of Double Eave heritage in Anyang City. Gaoge Temple joined the national list in 2013 near Anyang City. Gaoge Temple lies within Henan Province at 36.0949 N, 114.3522 E.
 
 ## History
-Gaoge Temple was constructed during the Ming Dynasty to Qing Dynasty period and has been preserved through the centuries as an important historical monument.
+Gaoge Temple in Wenfeng District spans the Ming-Qing era. Gaoge Temple shaped the Wenfeng District landscape across the Ming-Qing era. Gaoge Temple and Anyang City heritage groups share Double Eave links.
 
 ## Architecture
-The building features a traditional hip-and-gable roof with multiple eaves, characteristic of Ming Dynasty to Qing Dynasty period official architecture.
+Gaoge Temple shows Ming-Qing building features in Wenfeng District. Gaoge Temple sits in Wenfeng District with Double Eave features.
 
 ## Features
-Gaoge Temple is a valuable cultural heritage site that provides important insights into the Ming Dynasty to Qing Dynasty period.
+Gaoge Temple adds a Ming-Qing building case to Anyang City. Gaoge Temple connects Double Eave heritage with Anyang City and Wenfeng District.

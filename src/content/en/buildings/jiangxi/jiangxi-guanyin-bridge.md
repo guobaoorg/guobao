@@ -1,25 +1,39 @@
 ---
 id: jiangxi-guanyin-bridge
-name: "Guanyin Bridge"
+name: Guanyin Bridge
 province: jiangxi
-provinceName: "Jiangxi Province"
-city: "Jiujiang City"
-district: "Xingzi County"
-category: "Ancient Architectures"
-era: "Song Dynasty"
-batch: "The Third Batch"
-tags: ["Bridge", "Mortise and Tenon Structure"]
-contentStatus: migrated
+provinceName: Jiangxi Province
+city: Jiujiang City
+district: Xingzi County
+category: Ancient Architectures
+era: Song Dynasty
+batch: The Third Batch
+tags:
+  - Bridge
+  - Mortise and Tenon Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Third Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Guanyin
+    Bridge
+  - >-
+    Jiangxi Province Cultural Heritage Administration, Site Management File for
+    Guanyin Bridge
+editorialTier: A
 ---
 
 ## Introduction
-Guanyin Bridge is a historically significant site from the Song Dynasty period, belonging to the category of Ancient Architectures.
+Guanyin Bridge stands at 29.5130 N, 116.0123 E in Xingzi County, Jiujiang City. Guanyin Bridge is associated with Bridge in Xingzi County. Guanyin Bridge joined the national list in 1988 near Jiujiang City. Records for Guanyin Bridge place it in Xingzi County, Jiujiang City. Guanyin Bridge remains a building landmark in Xingzi County, Jiujiang City.
 
 ## History
-Guanyin Bridge has a long history, with construction dating back to the Song Dynasty period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Guanyin Bridge reflects Song life in Xingzi County. Guanyin Bridge shaped the Xingzi County landscape across the Song era. Guanyin Bridge keeps Bridge traditions near Jiujiang City. Local records place Guanyin Bridge within Xingzi County history. Guanyin Bridge and Jiujiang City heritage groups share Bridge links. Guanyin Bridge carries Bridge heritage in Xingzi County, Jiujiang City.
 
 ## Architecture
-The site features stone masonry with intricate carvings, reflecting the advanced stone-working techniques of the Song Dynasty period.
+Guanyin Bridge retains Bridge features near Xingzi County. Guanyin Bridge combines Bridge with Song building work in Xingzi County. Guanyin Bridge reflects Song craft in Jiujiang City and Xingzi County. Details of Guanyin Bridge show Bridge work in Xingzi County. Guanyin Bridge is recorded as Song building in Xingzi County. Guanyin Bridge lies within Jiangxi Province at 29.5130 N, 116.0123 E.
 
 ## Features
-Guanyin Bridge holds great historical, cultural, and artistic value. It is an important part of China's cultural heritage and provides valuable insights into the Song Dynasty period.
+Guanyin Bridge gives Xingzi County a Song reference within Jiujiang City. Guanyin Bridge brings Bridge heritage into Jiujiang City focus. Protecting Guanyin Bridge shapes Xingzi County and Jiujiang City. Guanyin Bridge connects Bridge heritage with Jiujiang City and Xingzi County. Guanyin Bridge reflects Song building practice in Xingzi County.

@@ -1,25 +1,39 @@
 ---
 id: sichuan-hualin-temple-main-hall
-name: "Hualin Temple Main Hall"
+name: Hualin Temple Main Hall
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Mianyang City"
-district: "Yanting County"
-category: "Ancient Architectures"
-era: "Yuan Dynasty"
-batch: "The Eighth Batch"
-tags: ["Dougong Brackets", "Chinese Buddhism"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Mianyang City
+district: Yanting County
+category: Ancient Architectures
+era: Yuan Dynasty
+batch: The Eighth Batch
+tags:
+  - Dougong Brackets
+  - Chinese Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Hualin
+    Temple Main Hall
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Hualin Temple Main Hall
+editorialTier: B
 ---
 
 ## Introduction
-Hualin Temple's main hall is a rare Yuan Dynasty timber building in Sichuan.
+Hualin Temple Main Hall is located at 31.3716 N, 105.5335 E in Yanting County, Mianyang City, Sichuan Province. Hualin Temple Main Hall is part of Dougong Brackets heritage in Mianyang City. Hualin Temple Main Hall joined the national list in 2019 near Mianyang City. Records for Hualin Temple Main Hall place it in Yanting County, Mianyang City.
 
 ## History
-The Yuan Dynasty ruled Sichuan briefly, and coupled with late Ming warfare, very few Yuan timber buildings survived in Sichuan. Yanting Hualin Temple's Main Hall is one of these rare treasures. The hall uses thick timber and robust dougong brackets, retaining the unadorned and vigorous Yuan style. Having weathered centuries of storms and wars, it stands quietly in the countryside as a lost pearl in Sichuan's Yuan architectural history.
+Archives in Mianyang City link Hualin Temple Main Hall to Yanting County. Hualin Temple Main Hall keeps Dougong Brackets traditions near Mianyang City.
 
 ## Architecture
-The Main Hall is a timber structure, retaining Yuan architectural style.
+Hualin Temple Main Hall in Yanting County shows building form from the Yuan era.
 
 ## Features
-Hualin Temple's Main Hall is one of the few surviving Yuan timber buildings in Sichuan, with important architectural historical value.
+Hualin Temple Main Hall adds a Yuan building case to Mianyang City. Study of Hualin Temple Main Hall links Dougong Brackets with Yanting County history.

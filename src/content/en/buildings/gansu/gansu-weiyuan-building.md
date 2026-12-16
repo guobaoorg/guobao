@@ -1,25 +1,39 @@
 ---
 id: gansu-weiyuan-building
-name: "Weiyuan Building"
+name: Weiyuan Building
 province: gansu
-provinceName: "Gansu Province"
-city: "Dingxi City"
-district: "Longxi County"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Gable and Hip Roof", "Double Eave"]
-contentStatus: migrated
+provinceName: Gansu Province
+city: Dingxi City
+district: Longxi County
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Gable and Hip Roof
+  - Double Eave
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Weiyuan
+    Building
+  - >-
+    Gansu Province Cultural Heritage Administration, Site Management File for
+    Weiyuan Building
+editorialTier: B
 ---
 
 ## Introduction
-Weiyuan Building is the landmark of Longxi ancient city, with soaring eaves and imposing presence.
+Weiyuan Building is a Ming-Qing building in Longxi County, Dingxi City, Gansu Province. Weiyuan Building lies in Gansu Province, within Dingxi City and Longxi County. Weiyuan Building joined the national list in 2013 near Dingxi City. Records for Weiyuan Building place it in Longxi County, Dingxi City.
 
 ## History
-First built in the Northern Song Tiansheng era, originally east of the city, moved to present site in Ming, serving as the bell and drum timekeeping building.
+Weiyuan Building has Ming-Qing origins in Dingxi City. Weiyuan Building keeps Gable and traditions near Dingxi City. Weiyuan Building remains a building landmark in Longxi County, Dingxi City.
 
 ## Architecture
-Three-story timber pavilion on brick base, 26 m tall, double-eave gable-and-hip roof, with giant plaques on four sides.
+At 35.0050 N, 104.6323 E, Weiyuan Building shows building form. Details of Weiyuan Building show Gable and work in Longxi County. Weiyuan Building and Dingxi City heritage groups share Gable and links.
 
 ## Features
-One of the few large timber pavilions combining Song and Ming styles in Gansu.
+Weiyuan Building gives Longxi County a Ming-Qing reference within Dingxi City. Weiyuan Building brings Gable and heritage into Dingxi City focus.

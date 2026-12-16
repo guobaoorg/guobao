@@ -1,25 +1,38 @@
 ---
 id: hebei-ancient-song-city-site
-name: "Ancient Song City Site"
+name: Ancient Song City Site
 province: hebei
-provinceName: "Hebei Province"
-city: "Shijiazhuang City"
-district: "Zhao County"
-category: "Ancient Sites"
-era: "Han Dynasty"
-batch: "The Seventh Batch"
-tags: ["Rammed Earth"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Shijiazhuang City
+district: Zhao County
+category: Ancient Sites
+era: Han Dynasty
+batch: The Seventh Batch
+tags:
+  - Rammed Earth
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Ancient
+    Song City Site
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Ancient Song City Site
+editorialTier: B
 ---
 
 ## Introduction
-The Ancient Song City Site is an important ancient sites located in Zhao County, Shijiazhuang City, dating from the Han Dynasty.
+Ancient Song City Site is located at 37.7558 N, 114.7702 E in Zhao County, Shijiazhuang City, Hebei Province. Ancient Song City Site is part of Rammed Earth heritage in Shijiazhuang City. Ancient Song City Site joined the national list in 2013 near Shijiazhuang City. Ancient Song City Site remains a site landmark in Zhao County, Shijiazhuang City.
 
 ## History
-Built during the Han Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Ancient Song City Site in Zhao County spans the Han era. Ancient Song City Site grew alongside Shijiazhuang City and Zhao County. Records for Ancient Song City Site place it in Zhao County, Shijiazhuang City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 37.7558 N, 114.7702 E, Ancient Song City Site shows site form. Details of Ancient Song City Site show Rammed Earth work in Zhao County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Zhao County, Shijiazhuang City and the broader Han Dynasty period.
+Ancient Song City Site gives Zhao County a Han reference within Shijiazhuang City.

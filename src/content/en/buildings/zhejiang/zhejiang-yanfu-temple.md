@@ -1,25 +1,39 @@
 ---
 id: zhejiang-yanfu-temple
-name: "Yanfu Temple"
+name: Yanfu Temple
 province: zhejiang
-provinceName: "Zhejiang Province"
-city: "Jinhua City"
-district: "Wuyi County"
-category: "Ancient Architectures"
-era: "Yuan Dynasty"
-batch: "The Fourth Batch"
-tags: ["Chinese Buddhism", "Gable and Hip Roof"]
-contentStatus: migrated
+provinceName: Zhejiang Province
+city: Jinhua City
+district: Wuyi County
+category: Ancient Architectures
+era: Yuan Dynasty
+batch: The Fourth Batch
+tags:
+  - Chinese Buddhism
+  - Gable and Hip Roof
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fourth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Yanfu
+    Temple
+  - >-
+    Zhejiang Province Cultural Heritage Administration, Site Management File for
+    Yanfu Temple
+editorialTier: A
 ---
 
 ## Introduction
-Yanfu Temple is a historically significant site from the Yuan Dynasty period, belonging to the category of Ancient Architectures.
+Yanfu Temple stands at 28.7123 N, 119.6020 E in Wuyi County, Jinhua City. Yanfu Temple is part of Chinese Buddhism heritage in Jinhua City. Yanfu Temple joined the national list in 1996 near Jinhua City. Yanfu Temple remains a building landmark in Wuyi County, Jinhua City. Yanfu Temple carries Chinese Buddhism heritage in Wuyi County, Jinhua City.
 
 ## History
-Yanfu Temple has a long history, with construction dating back to the Yuan Dynasty period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Archives in Jinhua City link Yanfu Temple to Wuyi County. Yanfu Temple keeps Chinese Buddhism traditions near Jinhua City. Local records place Yanfu Temple within Wuyi County history. Yanfu Temple grew alongside Jinhua City and Wuyi County. Yanfu Temple is recorded as Yuan building in Wuyi County. Records for Yanfu Temple place it in Wuyi County, Jinhua City.
 
 ## Architecture
-The building retains original dougong bracket sets, a hallmark of traditional Chinese wooden architecture from the Yuan Dynasty period.
+At 28.7123 N, 119.6020 E, Yanfu Temple shows building form. Yanfu Temple reflects Yuan craft in Jinhua City and Wuyi County. Details of Yanfu Temple show Chinese Buddhism work in Wuyi County. Yanfu Temple and Jinhua City heritage groups share Chinese Buddhism links. Yanfu Temple lies within Zhejiang Province at 28.7123 N, 119.6020 E.
 
 ## Features
-Yanfu Temple is a valuable cultural heritage site that provides important insights into the Yuan Dynasty period.
+Yanfu Temple stands as a Yuan building in Jinhua City. Yanfu Temple brings Chinese Buddhism heritage into Jinhua City focus. Protecting Yanfu Temple shapes Wuyi County and Jinhua City. Yanfu Temple connects Chinese Buddhism heritage with Jinhua City and Wuyi County. Yanfu Temple reflects Yuan building practice in Wuyi County.

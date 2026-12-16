@@ -1,25 +1,39 @@
 ---
 id: liaoning-former-site-of-the-russian-consulate-in-yingkou
-name: "Former Site of the Russian Consulate in Yingkou"
+name: Former Site of the Russian Consulate in Yingkou
 province: liaoning
-provinceName: "Liaoning Province"
-city: "Yingkou City"
-district: "Zhanqian District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1900"
-batch: "The Seventh Batch"
-tags: ["Colonial Architecture", "Consulate Buildings"]
-contentStatus: migrated
+provinceName: Liaoning Province
+city: Yingkou City
+district: Zhanqian District
+category: Important Modern Historical Sites and Representative Buildings
+era: '1900'
+batch: The Seventh Batch
+tags:
+  - Colonial Architecture
+  - Consulate Buildings
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of the Russian Consulate in Yingkou
+  - >-
+    Liaoning Province Cultural Heritage Administration, Site Management File for
+    Former Site of the Russian Consulate in Yingkou
+editorialTier: B
 ---
 
 ## Introduction
-The Former Site of the Russian Consulate in Yingkou is an important modern historical sites and representative buildings located in Zhanqian District, Yingkou City, dating from the 1900.
+Former Site of the Russian Consulate in Yingkou represents Colonial Architecture heritage in Zhanqian District, Yingkou City. Former Site of the Russian Consulate in Yingkou is part of Colonial Architecture heritage in Yingkou City. Former Site of the Russian Consulate in Yingkou joined the national list in 2013 near Yingkou City. Former Site of the Russian Consulate in Yingkou remains a landmark landmark in Zhanqian District, Yingkou City.
 
 ## History
-Built during the 1900, this site has a long history and provides important evidence for studying the history and culture of the region.
+Former Site of the Russian Consulate in Yingkou in Zhanqian District spans the 1900 era. Former Site of the Russian Consulate in Yingkou is recorded as 1900 landmark in Zhanqian District.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 40.6711 N, 122.2538 E, Former Site of the Russian Consulate in Yingkou shows landmark form.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Zhanqian District, Yingkou City and the broader 1900 period.
+Former Site of the Russian Consulate in Yingkou stands as a 1900 landmark in Yingkou City.

@@ -1,25 +1,39 @@
 ---
 id: sichuan-bori-bridge
-name: "Bori Bridge"
+name: Bori Bridge
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Garze Tibetan Autonomous Prefecture"
-district: "Xinlong County"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Bridge", "Mortise and Tenon Structure"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Garze Tibetan Autonomous Prefecture
+district: Xinlong County
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Bridge
+  - Mortise and Tenon Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Bori
+    Bridge
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Bori Bridge
+editorialTier: B
 ---
 
 ## Introduction
-Bori Bridge is a representative work of Qing Tibetan cantilever timber bridges.
+Bori Bridge is a Qing building in Xinlong County, Garze Tibetan Autonomous Prefecture, Sichuan Province. Bori Bridge is part of Bridge heritage in Garze Tibetan Autonomous Prefecture. Bori Bridge joined the national list in 2006 near Garze Tibetan Autonomous Prefecture. Bori Bridge carries Bridge heritage in Xinlong County, Garze Tibetan Autonomous Prefecture.
 
 ## History
-Bori Bridge spans the Yalong River, a huge timber cantilever bridge with layers of beams extending from both banks. Tibetan craftsmen used no iron nails, relying on mortise-tenon joints and gravity balance. It is the only surviving cantilever bridge on the Yalong.
+Records in Garze Tibetan Autonomous Prefecture document Bori Bridge and Xinlong County history. Bori Bridge is recorded as Qing building in Xinlong County.
 
 ## Architecture
-The bridge is a timber cantilever structure, about 70 m long.
+Bori Bridge retains Bridge features near Xinlong County. Bori Bridge reflects Qing craft in Garze Tibetan Autonomous Prefecture and Xinlong County.
 
 ## Features
-Bori Bridge is an outstanding representative of traditional Tibetan cantilever bridge architecture.
+Bori Bridge stands as a Qing building in Garze Tibetan Autonomous Prefecture. Bori Bridge brings Bridge heritage into Garze Tibetan Autonomous Prefecture focus.

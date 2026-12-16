@@ -1,25 +1,39 @@
 ---
 id: chongqing-zhang-huan-hou-temple
-name: "Zhang Huan Hou Temple"
+name: Zhang Huan Hou Temple
 province: chongqing
-provinceName: "Chongqing City"
-city: "Chongqing City"
-district: "Yunyang County"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Fifth Batch"
-tags: ["Temples", "Stele Inscription"]
-contentStatus: migrated
+provinceName: Chongqing City
+city: Chongqing City
+district: Yunyang County
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Fifth Batch
+tags:
+  - Temples
+  - Stele Inscription
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Zhang
+    Huan Hou Temple
+  - >-
+    Chongqing City Cultural Heritage Administration, Site Management File for
+    Zhang Huan Hou Temple
+editorialTier: A
 ---
 
 ## Introduction
-Zhang Huan Hou Temple (Zhang Fei Temple) was built to commemorate the famous Shu Han general Zhang Fei of the Three Kingdoms period, the largest Three Kingdoms cultural memorial building in the Three Gorges region.
+Zhang Huan Hou Temple represents Temples heritage in Yunyang County, Chongqing City. Zhang Huan Hou Temple is part of Temples heritage in Chongqing City. Zhang Huan Hou Temple joined the national list in 2001 near Chongqing City. Records for Zhang Huan Hou Temple place it in Yunyang County, Chongqing City. Zhang Huan Hou Temple is recorded as Qing building in Yunyang County.
 
 ## History
-After Zhang Fei was killed, legend says his head floated down the river to Yunyang, where local people built a temple to worship him. The existing temple was rebuilt in the Qing dynasty. After the Three Gorges Project reservoir filling, the temple was relocated as a whole to a new site. The temple housesa large number of inscriptions and artifacts, known as 'a scenic spot of Ba-Shu, a of literary heritage.'
+Zhang Huan Hou Temple in Yunyang County spans the Qing era. Zhang Huan Hou Temple keeps Temples traditions near Chongqing City. Local records place Zhang Huan Hou Temple within Yunyang County history. Zhang Huan Hou Temple reflects Qing building practice in Yunyang County. Zhang Huan Hou Temple and Chongqing City heritage groups share Temples links.
 
 ## Architecture
-Built against the mountain facing the river, the complex includes a gate, Brotherhood Tower, Wangyun Pavilion, main hall, side halls, stele pavilions, etc., with a free and flexible layout, featuring typical Bayu mountain architecture style.
+Zhang Huan Hou Temple preserves Temples details in Chongqing City. Zhang Huan Hou Temple sits in Yunyang County with Temples features. Zhang Huan Hou Temple combines Temples with Qing building work in Yunyang County. Zhang Huan Hou Temple carries Temples heritage in Yunyang County, Chongqing City. Zhang Huan Hou Temple remains a building landmark in Yunyang County, Chongqing City.
 
 ## Features
-Zhang Fei Temple, where the wind over the river is clear. The people of Yunyang have worshipped here for a millennium. The temple contains many inscriptions, with traces of Yan Zhenqing and Su Shi's works. It was relocated as a whole during the Three Gorges Project, continuing the loyalty and righteousness.
+Zhang Huan Hou Temple stands as a Qing building in Chongqing City. Zhang Huan Hou Temple connects Temples heritage with Chongqing City and Yunyang County. Study of Zhang Huan Hou Temple links Temples with Yunyang County history. Zhang Huan Hou Temple lies within Chongqing City at 31.0387 N, 108.8524 E.

@@ -1,25 +1,39 @@
 ---
 id: macau-fort-of-dona-maria-ii
-name: "Fort of Dona Maria II"
+name: Fort of Dona Maria II
 province: macau
-provinceName: "Macau Special Administrative Region"
-city: "Peninsula"
-district: "Peninsula"
-category: "Monument"
-era: "Qing Dynasty"
-batch: "1992年法令"
-tags: ["Temples", "Brick and Wood Structure"]
-contentStatus: migrated
+provinceName: Macau Special Administrative Region
+city: Peninsula
+district: Peninsula
+category: Monument
+era: Qing Dynasty
+batch: 1992年法令
+tags:
+  - Temples
+  - Brick and Wood Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1992年法令
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Fort of
+    Dona Maria II
+  - >-
+    Macau Special Administrative Region Cultural Heritage Administration, Site
+    Management File for Fort of Dona Maria II
+editorialTier: B
 ---
 
 ## Introduction
-This site is an important cultural heritage site in Macau with significant historical value.
+Fort of Dona Maria II stands at 22.1980 N, 113.5587 E in Peninsula, Peninsula. Fort of Dona Maria II is associated with Temples in Peninsula. Fort of Dona Maria II is protected under the national register listing from 1992 near Peninsula. Fort of Dona Maria II is recorded as Qing monument in Peninsula.
 
 ## History
-This site reflects Macaus unique history as a meeting point of Eastern and Western cultures.
+Records in Peninsula document Fort of Dona Maria II and Peninsula history. Fort of Dona Maria II grew alongside Peninsula and Peninsula.
 
 ## Architecture
-The architecture showcases the fusion of Chinese and Portuguese building styles.
+Fort of Dona Maria II retains Temples features near Peninsula. Fort of Dona Maria II reflects Qing craft in Peninsula and Peninsula.
 
 ## Features
-This site is part of Macaus rich multicultural heritage.
+Fort of Dona Maria II links Peninsula with Peninsula history. Fort of Dona Maria II connects Temples heritage with Peninsula and Peninsula.

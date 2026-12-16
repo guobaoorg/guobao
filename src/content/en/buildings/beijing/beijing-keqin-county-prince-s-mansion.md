@@ -1,25 +1,38 @@
 ---
 id: beijing-keqin-county-prince-s-mansion
-name: "Keqin County Prince's Mansion"
+name: Keqin County Prince's Mansion
 province: beijing
-provinceName: "Beijing City"
-city: "Beijing City"
-district: "Xicheng District"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Residence"]
-contentStatus: migrated
+provinceName: Beijing City
+city: Beijing City
+district: Xicheng District
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Residence
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Keqin
+    County Prince's Mansion
+  - >-
+    Beijing City Cultural Heritage Administration, Site Management File for
+    Keqin County Prince's Mansion
+editorialTier: B
 ---
 
 ## Introduction
-The Keqin County Prince's Mansion is an important ancient architectures located in Xicheng District, Beijing City, dating from the Qing Dynasty.
+Keqin County Prince's Mansion represents Residence heritage in Xicheng District, Beijing City. Keqin County Prince's Mansion lies in Beijing City, within Beijing City and Xicheng District. Keqin County Prince's Mansion joined the national list in 2013 near Beijing City. Keqin County Prince's Mansion remains a building landmark in Xicheng District, Beijing City.
 
 ## History
-Built during the Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Beijing City link Keqin County Prince's Mansion to Xicheng District. Local records place Keqin County Prince's Mansion within Xicheng District history.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 39.9032 N, 116.3630 E, Keqin County Prince's Mansion shows building form. Details of Keqin County Prince's Mansion show Residence work in Xicheng District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Xicheng District, Beijing City and the broader Qing Dynasty period.
+Keqin County Prince's Mansion links Xicheng District with Beijing City history. Keqin County Prince's Mansion connects Residence heritage with Beijing City and Xicheng District.

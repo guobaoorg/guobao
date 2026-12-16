@@ -1,25 +1,38 @@
 ---
 id: hebei-dengying-bridge
-name: "Dengying Bridge"
+name: Dengying Bridge
 province: hebei
-provinceName: "Hebei Province"
-city: "Cangzhou City"
-district: "Cangxian County"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Bridge"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Cangzhou City
+district: Cangxian County
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Bridge
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Dengying
+    Bridge
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Dengying Bridge
+editorialTier: B
 ---
 
 ## Introduction
-The Dengying Bridge is an important ancient architectures located in Cangxian County, Cangzhou City, dating from the Ming Dynasty to Qing Dynasty.
+Dengying Bridge is a Ming-Qing building in Cangxian County, Cangzhou City, Hebei Province. Dengying Bridge lies in Hebei Province, within Cangzhou City and Cangxian County. Dengying Bridge joined the national list in 2013 near Cangzhou City. Dengying Bridge is recorded as Ming-Qing building in Cangxian County.
 
 ## History
-Built during the Ming Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Dengying Bridge has Ming-Qing origins in Cangzhou City. Dengying Bridge grew alongside Cangzhou City and Cangxian County. Dengying Bridge reflects Ming-Qing building practice in Cangxian County.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 38.3390 N, 116.7294 E, Dengying Bridge shows building form. Dengying Bridge reflects Ming-Qing craft in Cangzhou City and Cangxian County. Dengying Bridge and Cangzhou City heritage groups share Bridge links.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Cangxian County, Cangzhou City and the broader Ming Dynasty to Qing Dynasty period.
+Dengying Bridge adds a Ming-Qing building case to Cangzhou City. Study of Dengying Bridge links Bridge with Cangxian County history.

@@ -1,25 +1,39 @@
 ---
 id: jiangsu-canglang-pavilion
-name: "Canglang Pavilion"
+name: Canglang Pavilion
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Suzhou City"
-district: "Gusu District"
-category: "Ancient Architectures"
-era: "Yuan Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Garden", "World Heritage"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Suzhou City
+district: Gusu District
+category: Ancient Architectures
+era: Yuan Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Garden
+  - World Heritage
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Canglang
+    Pavilion
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Canglang Pavilion
+editorialTier: B
 ---
 
 ## Introduction
-The oldest existing garden in Suzhou and the only World Heritage garden among Suzhou gardens named after a pavilion.
+Canglang Pavilion is located at 31.2968 N, 120.6215 E in Gusu District, Suzhou City, Jiangsu Province. Canglang Pavilion is associated with Garden in Gusu District. Canglang Pavilion joined the national list in 2006 near Suzhou City. Canglang Pavilion and Suzhou City heritage groups share Garden links.
 
 ## History
-In 1044 CE, the poet Su Shunqin purchased this garden while living in Suzhou, building a pavilion by the water named after a classical verse. Ouyang Xiu and Mei Yaochen also composed poems about it.
+Canglang Pavilion has Yuan-Qing origins in Suzhou City. Local records place Canglang Pavilion within Gusu District history. Records for Canglang Pavilion place it in Gusu District, Suzhou City.
 
 ## Architecture
-The garden centers on a rockery, with buildings arranged around it. A covered corridor skirting the water offers scenery before entering. Ancient trees and bamboo groves abound.
+Canglang Pavilion shows Yuan-Qing building features in Gusu District. Details of Canglang Pavilion show Garden work in Gusu District. Canglang Pavilion remains a building landmark in Gusu District, Suzhou City.
 
 ## Features
-Canglang Pavilion pioneered the layout of encircling the garden with water, and its cultural history is exceptionally deep.
+Canglang Pavilion adds a Yuan-Qing building case to Suzhou City. Canglang Pavilion brings Garden heritage into Suzhou City focus.

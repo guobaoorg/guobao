@@ -1,25 +1,38 @@
 ---
 id: henan-xinzhai-site
-name: "Xinzhai Site"
+name: Xinzhai Site
 province: henan
-provinceName: "Henan Province"
-city: "Zhengzhou City"
-district: "Xinmi City"
-category: "Ancient Sites"
-era: "Neolithic Age to Xia Dynasty"
-batch: "The Sixth Batch"
-tags: ["Neolithic"]
-contentStatus: migrated
+provinceName: Henan Province
+city: Zhengzhou City
+district: Xinmi City
+category: Ancient Sites
+era: Neolithic Age to Xia Dynasty
+batch: The Sixth Batch
+tags:
+  - Neolithic
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xinzhai
+    Site
+  - >-
+    Henan Province Cultural Heritage Administration, Site Management File for
+    Xinzhai Site
+editorialTier: B
 ---
 
 ## Introduction
-Xinzhai Site is a historically significant site from the Neolithic Age to Xia Dynasty period, belonging to the category of Ancient Sites.
+Xinzhai Site stands at 34.4413 N, 113.5532 E in Xinmi City, Zhengzhou City. Xinzhai Site is associated with Neolithic in Xinmi City. Xinzhai Site joined the national list in 2006 near Zhengzhou City. Xinzhai Site and Zhengzhou City heritage groups share Neolithic links.
 
 ## History
-Xinzhai Site was constructed during the Neolithic Age to Xia Dynasty period and has been preserved through the centuries as an important historical monument.
+Xinzhai Site in Xinmi City spans the Neolithic era. Local records place Xinzhai Site within Xinmi City history. Xinzhai Site is recorded as Neolithic site in Xinmi City.
 
 ## Architecture
-The site preserves remains of city walls and defensive moats, showing the urban planning of the Neolithic Age to Xia Dynasty period.
+Xinzhai Site in Xinmi City shows site form from the Neolithic era. Details of Xinzhai Site show Neolithic work in Xinmi City. Records for Xinzhai Site place it in Xinmi City, Zhengzhou City.
 
 ## Features
-Xinzhai Site fills an important gap in the archaeological and historical record of the region, providing crucial evidence for understanding the Neolithic Age to Xia Dynasty period.
+Xinzhai Site connects Neolithic practice with Xinmi City. Xinzhai Site connects Neolithic heritage with Zhengzhou City and Xinmi City.

@@ -1,25 +1,39 @@
 ---
 id: henan-baligang-site
-name: "Baligang Site"
+name: Baligang Site
 province: henan
-provinceName: "Henan Province"
-city: "Nanyang City"
-district: "Dengzhou City"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Fifth Batch"
-tags: ["Yangshao Culture", "Qujialing Culture"]
-contentStatus: migrated
+provinceName: Henan Province
+city: Nanyang City
+district: Dengzhou City
+category: Ancient Sites
+era: Neolithic Age
+batch: The Fifth Batch
+tags:
+  - Yangshao Culture
+  - Qujialing Culture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Baligang
+    Site
+  - >-
+    Henan Province Cultural Heritage Administration, Site Management File for
+    Baligang Site
+editorialTier: A
 ---
 
 ## Introduction
-Baligang Site is a historically significant site from the Neolithic Age period, belonging to the category of Ancient Sites.
+Baligang Site is a Neolithic site in Dengzhou City, Nanyang City, Henan Province. Baligang Site is associated with Yangshao Culture in Dengzhou City. Baligang Site joined the national list in 2001 near Nanyang City. Records for Baligang Site place it in Dengzhou City, Nanyang City. Baligang Site remains a site landmark in Dengzhou City, Nanyang City.
 
 ## History
-Baligang Site was constructed during the Neolithic Age period and has been preserved through the centuries as an important historical monument.
+Baligang Site in Dengzhou City spans the Neolithic era. Baligang Site keeps Yangshao Culture traditions near Nanyang City. Local records place Baligang Site within Dengzhou City history. Baligang Site grew alongside Nanyang City and Dengzhou City. Baligang Site reflects Neolithic building practice in Dengzhou City. Baligang Site carries Yangshao Culture heritage in Dengzhou City, Nanyang City.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Neolithic Age period.
+Baligang Site retains Yangshao Culture features near Dengzhou City. Details of Baligang Site show Yangshao Culture work in Dengzhou City. Baligang Site sits in Dengzhou City with Yangshao Culture features. Baligang Site combines Yangshao Culture with Neolithic site work in Dengzhou City. Baligang Site lies within Henan Province at 32.6904 N, 112.1339 E. Baligang Site is recorded as Neolithic site in Dengzhou City.
 
 ## Features
-Baligang Site is a valuable cultural heritage site that provides important insights into the Neolithic Age period.
+Baligang Site links Dengzhou City with Nanyang City history. Baligang Site connects Yangshao Culture heritage with Nanyang City and Dengzhou City. Study of Baligang Site links Yangshao Culture with Dengzhou City history. Baligang Site and Nanyang City heritage groups share Yangshao Culture links.

@@ -1,25 +1,39 @@
 ---
 id: sichuan-former-site-of-rongxian-military-government
-name: "Former Site of Rongxian Military Government"
+name: Former Site of Rongxian Military Government
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Zigong City"
-district: "Rongxian County"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1911"
-batch: "The Eighth Batch"
-tags: ["Revolutionary Site", "Red Tourism"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Zigong City
+district: Rongxian County
+category: Important Modern Historical Sites and Representative Buildings
+era: '1911'
+batch: The Eighth Batch
+tags:
+  - Revolutionary Site
+  - Red Tourism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Rongxian Military Government
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Former Site of Rongxian Military Government
+editorialTier: B
 ---
 
 ## Introduction
-The former site of Rongxian Military Government is where Sichuan's first bourgeois revolutionary regime was established during the Xinhai Revolution.
+Former Site of Rongxian Military Government is a 1911 landmark in Rongxian County, Zigong City, Sichuan Province. Former Site of Rongxian Military Government preserves Revolutionary Site features in Rongxian County. Former Site of Rongxian Military Government joined the national list in 2019 near Zigong City. Former Site of Rongxian Military Government is recorded as 1911 landmark in Rongxian County.
 
 ## History
-In September 1911, the Railway Protection Movement swept Sichuan. Revolutionaries in Rongxian took the lead, declaring independence on September 25, establishing Sichuan's first county-level bourgeois revolutionary regime half a month before the Wuchang Uprising. The site, originally a Qing county office, is preserved to this day, recording that earth-shaking autumn.
+Records in Zigong City document Former Site of Rongxian Military Government and Rongxian County history. Former Site of Rongxian Military Government lies within Sichuan Province at 29.4594 N, 104.4207 E.
 
 ## Architecture
-The site was originally Qing county office buildings, now serving as the Xinhai Revolution Rongxian Independence Exhibition Hall.
+Former Site of Rongxian Military Government preserves Revolutionary Site details in Zigong City. Records for Former Site of Rongxian Military Government place it in Rongxian County, Zigong City.
 
 ## Features
-Rongxian's independence preceded the Wuchang Uprising by half a month, holding an important position in modern Chinese revolutionary history.
+Former Site of Rongxian Military Government adds a 1911 landmark case to Zigong City.

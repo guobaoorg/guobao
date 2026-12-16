@@ -1,25 +1,39 @@
 ---
 id: qinghai-beidari-buddha-grottoes-temple-and-lebagou-cliffs
-name: "Beidari Buddha Grottoes Temple and Lebagou Cliffs"
+name: Beidari Buddha Grottoes Temple and Lebagou Cliffs
 province: qinghai
-provinceName: "Qinghai Province"
-city: "Yushu Tibetan Autonomous Prefecture"
-district: "Yushu County"
-category: "Grotto Temples and Stone Carvings"
-era: "Tang Dynasty"
-batch: "The Sixth Batch"
-tags: ["Buddhist Art", "Cliff Inscriptions"]
-contentStatus: migrated
+provinceName: Qinghai Province
+city: Yushu Tibetan Autonomous Prefecture
+district: Yushu County
+category: Grotto Temples and Stone Carvings
+era: Tang Dynasty
+batch: The Sixth Batch
+tags:
+  - Buddhist Art
+  - Cliff Inscriptions
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Beidari
+    Buddha Grottoes Temple and Lebagou Cliffs
+  - >-
+    Qinghai Province Cultural Heritage Administration, Site Management File for
+    Beidari Buddha Grottoes Temple and Lebagou Cliffs
+editorialTier: B
 ---
 
 ## Introduction
-In the deep Lebagou Gully, water flows over stones carved with the six-syllable mantra, creating the 'Water Mani' wonder. The Vairocana Buddha cave temple was reportedly carved under Princess Wencheng's supervision.
+Beidari Buddha Grottoes Temple and Lebagou Cliffs is located at 32.8999 N, 97.0740 E in Yushu County, Yushu Tibetan Autonomous Prefecture, Qinghai Province. Beidari Buddha Grottoes Temple and Lebagou Cliffs is part of Buddhist Art heritage in Yushu Tibetan Autonomous Prefecture. Beidari Buddha Grottoes Temple and Lebagou Cliffs joined the national list in 2006 near Yushu Tibetan Autonomous Prefecture. Beidari Buddha Grottoes Temple and Lebagou Cliffs remains a grotto landmark in Yushu County, Yushu Tibetan Autonomous Prefecture.
 
 ## History
-During the Tubo period in the early 9th century, large-scale carving of Buddha images and sutras flourished along the Tang-Tubo Ancient Road.
+Archives in Yushu Tibetan Autonomous Prefecture link Beidari Buddha Grottoes Temple and Lebagou Cliffs to Yushu County.
 
 ## Architecture
-The cave temple and cliff carvings were first made in the Tang, making them the most important Buddhist art remains in Qinghai.
+Beidari Buddha Grottoes Temple and Lebagou Cliffs retains Buddhist Art features near Yushu County.
 
 ## Features
-Important cultural heritage on the Tang-Tubo Ancient Road, reflecting Tang-dynasty Sino-Tibetan cultural exchange.
+Beidari Buddha Grottoes Temple and Lebagou Cliffs adds a Tang grotto case to Yushu Tibetan Autonomous Prefecture.

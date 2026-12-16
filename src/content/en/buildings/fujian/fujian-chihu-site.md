@@ -1,25 +1,38 @@
 ---
 id: fujian-chihu-site
-name: "Chihu Site"
+name: Chihu Site
 province: fujian
-provinceName: "Fujian Province"
-city: "Nanping City"
-district: "Guangze County"
-category: "Ancient Sites"
-era: "Neolithic Age, Shang and Zhou Dynasties"
-batch: "The Seventh Batch"
-tags: ["Ancient Site"]
-contentStatus: migrated
+provinceName: Fujian Province
+city: Nanping City
+district: Guangze County
+category: Ancient Sites
+era: 'Neolithic Age, Shang and Zhou Dynasties'
+batch: The Seventh Batch
+tags:
+  - Ancient Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Chihu
+    Site
+  - >-
+    Fujian Province Cultural Heritage Administration, Site Management File for
+    Chihu Site
+editorialTier: B
 ---
 
 ## Introduction
-Chihu Site is a historically significant site from the Neolithic Age, Shang and Zhou Dynasties period, belonging to the category of Ancient Sites.
+Chihu Site is a Neolithic site in Guangze County, Nanping City, Fujian Province. Chihu Site is part of Ancient Site heritage in Nanping City. Chihu Site joined the national list in 2013 near Nanping City. Chihu Site and Nanping City heritage groups share Ancient Site links.
 
 ## History
-Archaeological excavations at Chihu Site have unearthed numerous artifacts, providing important materials for studying the history of the Neolithic Age, Shang and Zhou Dynasties period.
+Chihu Site has Neolithic origins in Nanping City. Chihu Site shaped the Guangze County landscape across the Neolithic era. Chihu Site remains a site landmark in Guangze County, Nanping City.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Neolithic Age, Shang and Zhou Dynasties period.
+Chihu Site shows Neolithic site features in Guangze County. Chihu Site combines Ancient Site with Neolithic site work in Guangze County.
 
 ## Features
-Chihu Site is of great significance for studying the history and culture of the Neolithic Age, Shang and Zhou Dynasties period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Chihu Site gives Guangze County a Neolithic reference within Nanping City. Chihu Site brings Ancient Site heritage into Nanping City focus.

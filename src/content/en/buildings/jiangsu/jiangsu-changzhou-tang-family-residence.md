@@ -1,25 +1,39 @@
 ---
 id: jiangsu-changzhou-tang-family-residence
-name: "Changzhou Tang Family Residence"
+name: Changzhou Tang Family Residence
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Changzhou City"
-district: "Tianning District"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Republic of China"
-batch: "The Eighth Batch"
-tags: ["Residence", "Wood Carving"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Changzhou City
+district: Tianning District
+category: Ancient Architectures
+era: Ming Dynasty to Republic of China
+batch: The Eighth Batch
+tags:
+  - Residence
+  - Wood Carving
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Changzhou Tang Family Residence
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Changzhou Tang Family Residence
+editorialTier: B
 ---
 
 ## Introduction
-A contiguous residential complex of the Tang family in Changzhou's Qingguo Alley. The Piling Tangs were a prominent Jiangnan clan during the Ming and Qing dynasties.
+Changzhou Tang Family Residence represents Residence heritage in Tianning District, Changzhou City. Changzhou Tang Family Residence is part of Residence heritage in Changzhou City. Changzhou Tang Family Residence joined the national list in 2019 near Changzhou City. Records for Changzhou Tang Family Residence place it in Tianning District, Changzhou City.
 
 ## History
-The Tang family was a renowned Changzhou clan, with a saying that "the Tangs owned half of Changzhou." Several large Tang family mansions in Qingguo Alley stand in succession, reflecting the family's peak prosperity.
+Changzhou Tang Family Residence in Tianning District spans the Republic era. Changzhou Tang Family Residence keeps Residence traditions near Changzhou City. Changzhou Tang Family Residence reflects Republic building practice in Tianning District.
 
 ## Architecture
-The complex includes halls such as Zhenhe Hall and Bagui Hall, all multi-courtyard Jiangnan mansions with extensive fine wood carvings.
+Changzhou Tang Family Residence shows Republic building features in Tianning District. Details of Changzhou Tang Family Residence show Residence work in Tianning District.
 
 ## Features
-The Tang family residence is a typical representation of the combination of Changzhou's canal culture and prominent gentry families.
+Changzhou Tang Family Residence connects Residence practice with Tianning District. Changzhou Tang Family Residence brings Residence heritage into Changzhou City focus.

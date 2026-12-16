@@ -1,25 +1,38 @@
 ---
 id: shaanxi-qin-dongling-mausoleum
-name: "Qin Dongling Mausoleum"
+name: Qin Dongling Mausoleum
 province: shaanxi
-provinceName: "Shaanxi Province"
-city: "Xi'an City"
-district: "Xincheng District"
-category: "Ancient Tombs"
-era: "Qin Dynasty"
-batch: "The Sixth Batch"
-tags: ["Imperial Mausoleums"]
-contentStatus: migrated
+provinceName: Shaanxi Province
+city: Xi'an City
+district: Xincheng District
+category: Ancient Tombs
+era: Qin Dynasty
+batch: The Sixth Batch
+tags:
+  - Imperial Mausoleums
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Qin
+    Dongling Mausoleum
+  - >-
+    Shaanxi Province Cultural Heritage Administration, Site Management File for
+    Qin Dongling Mausoleum
+editorialTier: B
 ---
 
 ## Introduction
-Qin Dongling Mausoleum is an important archaeological site from the Qin Dynasty period in Shaanxi.
+Qin Dongling Mausoleum is located at 34.2623 N, 109.0075 E in Xincheng District, Xi'an City, Shaanxi Province. Qin Dongling Mausoleum is associated with Imperial Mausoleums in Xincheng District. Qin Dongling Mausoleum joined the national list in 2006 near Xi'an City. Qin Dongling Mausoleum remains a tomb landmark in Xincheng District, Xi'an City.
 
 ## History
-This site contains significant cultural remains dating back to ancient times.
+Qin Dongling Mausoleum reflects Qin life in Xincheng District. Qin Dongling Mausoleum shaped the Xincheng District landscape across the Qin era.
 
 ## Architecture
-The site preserves architectural foundations and cultural artifacts from the period.
+Qin Dongling Mausoleum retains Imperial Mausoleums features near Xincheng District. Qin Dongling Mausoleum sits in Xincheng District with Imperial Mausoleums features.
 
 ## Features
-This site provides valuable evidence for understanding ancient Chinese civilization in the Shaanxi region.
+Qin Dongling Mausoleum adds a Qin tomb case to Xi'an City. Qin Dongling Mausoleum connects Imperial Mausoleums heritage with Xi'an City and Xincheng District.

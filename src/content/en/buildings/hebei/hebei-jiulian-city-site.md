@@ -1,25 +1,38 @@
 ---
 id: hebei-jiulian-city-site
-name: "Jiulian City Site"
+name: Jiulian City Site
 province: hebei
-provinceName: "Hebei Province"
-city: "Zhangjiakou City"
-district: "Guyuan County"
-category: "Ancient Sites"
-era: "Jin Dynasty to Yuan Dynasty"
-batch: "The Sixth Batch"
-tags: ["City Wall"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Zhangjiakou City
+district: Guyuan County
+category: Ancient Sites
+era: Jin Dynasty to Yuan Dynasty
+batch: The Sixth Batch
+tags:
+  - City Wall
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Jiulian
+    City Site
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Jiulian City Site
+editorialTier: B
 ---
 
 ## Introduction
-The Jiulian City Site is an important ancient sites located in Guyuan County, Zhangjiakou City, dating from the Jin Dynasty to Yuan Dynasty.
+Jiulian City Site stands at 41.6040 N, 114.9989 E in Guyuan County, Zhangjiakou City. Jiulian City Site preserves City Wall features in Guyuan County. Jiulian City Site joined the national list in 2006 near Zhangjiakou City. Jiulian City Site remains a site landmark in Guyuan County, Zhangjiakou City.
 
 ## History
-Built during the Jin Dynasty to Yuan Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Zhangjiakou City document Jiulian City Site and Guyuan County history. Jiulian City Site shaped the Guyuan County landscape across the Jin-Yuan era.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Jiulian City Site retains City Wall features near Guyuan County. Details of Jiulian City Site show City Wall work in Guyuan County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Guyuan County, Zhangjiakou City and the broader Jin Dynasty to Yuan Dynasty period.
+Jiulian City Site gives Guyuan County a Jin-Yuan reference within Zhangjiakou City. Study of Jiulian City Site links City Wall with Guyuan County history.

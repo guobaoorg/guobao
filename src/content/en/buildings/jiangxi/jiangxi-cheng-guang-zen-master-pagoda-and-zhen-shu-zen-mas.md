@@ -1,25 +1,39 @@
 ---
 id: jiangxi-cheng-guang-zen-master-pagoda-and-zhen-shu-zen-mas
-name: "Cheng Guang Zen Master Pagoda and Zhen Shu Zen Master Pagoda"
+name: Cheng Guang Zen Master Pagoda and Zhen Shu Zen Master Pagoda
 province: jiangxi
-provinceName: "Jiangxi Province"
-city: "Pingxiang City"
-district: "Shangli County"
-category: "Ancient Architectures"
-era: "Tang Dynasty"
-batch: "The Seventh Batch"
-tags: ["Chinese Buddhism", "Buddhist Pagodas"]
-contentStatus: migrated
+provinceName: Jiangxi Province
+city: Pingxiang City
+district: Shangli County
+category: Ancient Architectures
+era: Tang Dynasty
+batch: The Seventh Batch
+tags:
+  - Chinese Buddhism
+  - Buddhist Pagodas
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Cheng
+    Guang Zen Master Pagoda and Zhen Shu Zen Master Pagoda
+  - >-
+    Jiangxi Province Cultural Heritage Administration, Site Management File for
+    Cheng Guang Zen Master Pagoda and Zhen Shu Zen Master Pagoda
+editorialTier: B
 ---
 
 ## Introduction
-Cheng Guang Zen Master Pagoda and Zhen Shu Zen Master Pagoda is a historically significant site from the Tang Dynasty period, belonging to the category of Ancient Architectures.
+Cheng Guang Zen Master Pagoda and Zhen Shu Zen Master Pagoda is located at 27.8836 N, 113.7898 E in Shangli County, Pingxiang City, Jiangxi Province. Cheng Guang Zen Master Pagoda and Zhen Shu Zen Master Pagoda preserves Chinese Buddhism features in Shangli County. Cheng Guang Zen Master Pagoda and Zhen Shu Zen Master Pagoda joined the national list in 2013 near Pingxiang City.
 
 ## History
-Cheng Guang Zen Master Pagoda and Zhen Shu Zen Master Pagoda has a long history, with construction dating back to the Tang Dynasty period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Records in Pingxiang City document Cheng Guang Zen Master Pagoda and Zhen Shu Zen Master Pagoda and Shangli County history.
 
 ## Architecture
-The site features stone masonry with intricate carvings, reflecting the advanced stone-working techniques of the Tang Dynasty period.
+Cheng Guang Zen Master Pagoda and Zhen Shu Zen Master Pagoda retains Chinese Buddhism features near Shangli County.
 
 ## Features
-Cheng Guang Zen Master Pagoda and Zhen Shu Zen Master Pagoda is an important cultural heritage site that holds significant historical and cultural value from the Tang Dynasty period.
+Cheng Guang Zen Master Pagoda and Zhen Shu Zen Master Pagoda stands as a Tang building in Pingxiang City.

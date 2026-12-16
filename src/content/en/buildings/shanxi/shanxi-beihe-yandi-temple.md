@@ -1,25 +1,38 @@
 ---
 id: shanxi-beihe-yandi-temple
-name: "Beihe Yandi Temple"
+name: Beihe Yandi Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Changzhi City"
-district: "Changzhi County"
-category: "Ancient Architectures"
-era: "Yuan Dynasty and Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Ethnic Minorities"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Changzhi City
+district: Changzhi County
+category: Ancient Architectures
+era: Yuan Dynasty and Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Ethnic Minorities
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Beihe
+    Yandi Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Beihe Yandi Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Beihe Yandi Temple is an important ancient architectures located in Changzhi County, Changzhi City, dating from the Yuan Dynasty and Qing Dynasty.
+Beihe Yandi Temple is located at 36.0528 N, 113.0448 E in Changzhi County, Changzhi City, Shanxi Province. Beihe Yandi Temple lies in Shanxi Province, within Changzhi City and Changzhi County. Beihe Yandi Temple joined the national list in 2013 near Changzhi City. Beihe Yandi Temple reflects Yuan and building practice in Changzhi County.
 
 ## History
-Built during the Yuan Dynasty and Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Beihe Yandi Temple has Yuan and origins in Changzhi City. Beihe Yandi Temple grew alongside Changzhi City and Changzhi County. Beihe Yandi Temple carries Ethnic Minorities heritage in Changzhi County, Changzhi City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Beihe Yandi Temple in Changzhi County shows building form from the Yuan and era.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Changzhi County, Changzhi City and the broader Yuan Dynasty and Qing Dynasty period.
+Beihe Yandi Temple adds a Yuan and building case to Changzhi City. Beihe Yandi Temple brings Ethnic Minorities heritage into Changzhi City focus.

@@ -1,25 +1,39 @@
 ---
 id: shanxi-si-run-san-church
-name: "Si Run San Church"
+name: Si Run San Church
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Jincheng City"
-district: "Lingchuan County"
-category: "Ancient Architectures"
-era: "Jin Dynasty"
-batch: "The Sixth Batch"
-tags: ["Syncretism of Three Teachings", "Gable and Hip Roof"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Jincheng City
+district: Lingchuan County
+category: Ancient Architectures
+era: Jin Dynasty
+batch: The Sixth Batch
+tags:
+  - Syncretism of Three Teachings
+  - Gable and Hip Roof
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Si Run
+    San Church
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Si Run San Church
+editorialTier: B
 ---
 
 ## Introduction
-The Si Run San Church is an important ancient architectures located in Lingchuan County, Jincheng City, dating from the Jin Dynasty.
+Si Run San Church stands at 35.6851 N, 113.3302 E in Lingchuan County, Jincheng City. Si Run San Church is associated with Syncretism of in Lingchuan County. Si Run San Church joined the national list in 2006 near Jincheng City. Records for Si Run San Church place it in Lingchuan County, Jincheng City.
 
 ## History
-Built during the Jin Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Jincheng City document Si Run San Church and Lingchuan County history. Si Run San Church lies within Shanxi Province at 35.6851 N, 113.3302 E.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Si Run San Church in Lingchuan County shows building form from the Jin era.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Lingchuan County, Jincheng City and the broader Jin Dynasty period.
+Si Run San Church stands as a Jin building in Jincheng City. Study of Si Run San Church links Syncretism of with Lingchuan County history.

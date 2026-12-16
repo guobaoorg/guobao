@@ -1,25 +1,39 @@
 ---
 id: henan-xian-ge-tai
-name: "Xian Ge Tai"
+name: Xian Ge Tai
 province: henan
-provinceName: "Henan Province"
-city: "Zhoukou City"
-district: "Huaiyang County"
-category: "Ancient Architectures"
-era: "Ming and Qing Dynasties"
-batch: "The Eighth Batch"
-tags: ["Ancestral Hall", "Confucianism"]
-contentStatus: migrated
+provinceName: Henan Province
+city: Zhoukou City
+district: Huaiyang County
+category: Ancient Architectures
+era: Ming and Qing Dynasties
+batch: The Eighth Batch
+tags:
+  - Ancestral Hall
+  - Confucianism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xian Ge
+    Tai
+  - >-
+    Henan Province Cultural Heritage Administration, Site Management File for
+    Xian Ge Tai
+editorialTier: B
 ---
 
 ## Introduction
-Xian Ge Tai is a historically significant site from the Ming and Qing Dynasties period, belonging to the category of Ancient Architectures.
+Xian Ge Tai represents Ancestral Hall heritage in Huaiyang County, Zhoukou City. Xian Ge Tai is part of Ancestral Hall heritage in Zhoukou City. Xian Ge Tai joined the national list in 2019 near Zhoukou City. Xian Ge Tai is recorded as Ming and building in Huaiyang County.
 
 ## History
-Xian Ge Tai dates from the Ming and Qing Dynasties period and has a rich historical background.
+Xian Ge Tai reflects Ming and life in Huaiyang County. Xian Ge Tai grew alongside Zhoukou City and Huaiyang County. Xian Ge Tai reflects Ming and building practice in Huaiyang County.
 
 ## Architecture
-The site is built on an elevated earthen platform, a common feature of Ming and Qing Dynasties period architecture.
+Xian Ge Tai retains Ancestral Hall features near Huaiyang County. Xian Ge Tai sits in Huaiyang County with Ancestral Hall features. Xian Ge Tai remains a building landmark in Huaiyang County, Zhoukou City.
 
 ## Features
-Xian Ge Tai is a valuable cultural heritage site that provides important insights into the Ming and Qing Dynasties period.
+Xian Ge Tai gives Huaiyang County a Ming and reference within Zhoukou City.

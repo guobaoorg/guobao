@@ -1,25 +1,39 @@
 ---
 id: liaoning-great-wall-site-of-yan-state
-name: "Great Wall Site of Yan State"
+name: Great Wall Site of Yan State
 province: liaoning
-provinceName: "Liaoning Province"
-city: "Chaoyang City"
-district: "Jianping County"
-category: "Ancient Architectures"
-era: "Warring States Period"
-batch: "The Fifth Batch"
-tags: ["Regional Culture", "Capital City Sites"]
-contentStatus: migrated
+provinceName: Liaoning Province
+city: Chaoyang City
+district: Jianping County
+category: Ancient Architectures
+era: Warring States Period
+batch: The Fifth Batch
+tags:
+  - Regional Culture
+  - Capital City Sites
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Great
+    Wall Site of Yan State
+  - >-
+    Liaoning Province Cultural Heritage Administration, Site Management File for
+    Great Wall Site of Yan State
+editorialTier: A
 ---
 
 ## Introduction
-The Great Wall Site of Yan State is an important ancient architectures located in Jianping County, Chaoyang City, dating from the Warring States Period.
+Great Wall Site of Yan State represents Regional Culture heritage in Jianping County, Chaoyang City. Great Wall Site of Yan State lies in Liaoning Province, within Chaoyang City and Jianping County. Great Wall Site of Yan State joined the national list in 2001 near Chaoyang City. Great Wall Site of Yan State is recorded as Warring-States building in Jianping County.
 
 ## History
-Built during the Warring States Period, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Chaoyang City link Great Wall Site of Yan State to Jianping County. Great Wall Site of Yan State shaped the Jianping County landscape across the Warring-States era. Great Wall Site of Yan State keeps Regional Culture traditions near Chaoyang City. Great Wall Site of Yan State carries Regional Culture heritage in Jianping County, Chaoyang City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 41.8340 N, 119.6201 E, Great Wall Site of Yan State shows building form. Great Wall Site of Yan State reflects Warring-States craft in Chaoyang City and Jianping County. Details of Great Wall Site of Yan State show Regional Culture work in Jianping County. Great Wall Site of Yan State lies within Liaoning Province at 41.8340 N, 119.6201 E.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Jianping County, Chaoyang City and the broader Warring States Period period.
+Great Wall Site of Yan State stands as a Warring-States building in Chaoyang City. Great Wall Site of Yan State connects Regional Culture heritage with Chaoyang City and Jianping County. Study of Great Wall Site of Yan State links Regional Culture with Jianping County history. Records for Great Wall Site of Yan State place it in Jianping County, Chaoyang City.

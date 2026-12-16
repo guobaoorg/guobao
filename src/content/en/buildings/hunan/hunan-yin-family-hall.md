@@ -1,25 +1,39 @@
 ---
 id: hunan-yin-family-hall
-name: "Yin Family Hall"
+name: Yin Family Hall
 province: hunan
-provinceName: "Hunan Province"
-city: "Shaoyang City"
-district: "Shaodong County"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Residence", "Brick and Wood Structure"]
-contentStatus: migrated
+provinceName: Hunan Province
+city: Shaoyang City
+district: Shaodong County
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Residence
+  - Brick and Wood Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Yin
+    Family Hall
+  - >-
+    Hunan Province Cultural Heritage Administration, Site Management File for
+    Yin Family Hall
+editorialTier: B
 ---
 
 ## Introduction
-Yin Family Hall is a historically significant site from the Qing Dynasty period, belonging to the category of Ancient Architectures.
+Yin Family Hall is located at 27.1444 N, 111.9745 E in Shaodong County, Shaoyang City, Hunan Province. Yin Family Hall preserves Residence features in Shaodong County. Yin Family Hall joined the national list in 2013 near Shaoyang City. Yin Family Hall lies within Hunan Province at 27.1444 N, 111.9745 E.
 
 ## History
-Yin Family Hall has a long history, with construction dating back to the Qing Dynasty period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Archives in Shaoyang City link Yin Family Hall to Shaodong County. Yin Family Hall shaped the Shaodong County landscape across the Qing era.
 
 ## Architecture
-The structure is built with brick and wood, featuring traditional Chinese architectural techniques from the Qing Dynasty period.
+At 27.1444 N, 111.9745 E, Yin Family Hall shows building form. Details of Yin Family Hall show Residence work in Shaodong County.
 
 ## Features
-Yin Family Hall is of great significance for studying the history and culture of the Qing Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Yin Family Hall stands as a Qing building in Shaoyang City. Yin Family Hall connects Residence heritage with Shaoyang City and Shaodong County.

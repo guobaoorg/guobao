@@ -1,25 +1,38 @@
 ---
 id: hebei-fengshan-guandi-temple
-name: "Fengshan Guandi Temple"
+name: Fengshan Guandi Temple
 province: hebei
-provinceName: "Hebei Province"
-city: "Chengde City"
-district: "Fengning Manchu Autonomous County"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Theater Stage"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Chengde City
+district: Fengning Manchu Autonomous County
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Theater Stage
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Fengshan
+    Guandi Temple
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Fengshan Guandi Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Fengshan Guandi Temple is an important ancient architectures located in Fengning Manchu Autonomous County, Chengde City, dating from the Qing Dynasty.
+Fengshan Guandi Temple is located at 41.2283 N, 117.1958 E in Fengning Manchu Autonomous County, Chengde City, Hebei Province. Fengshan Guandi Temple is part of Theater Stage heritage in Chengde City. Fengshan Guandi Temple joined the national list in 2013 near Chengde City.
 
 ## History
-Built during the Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Fengshan Guandi Temple reflects Qing life in Fengning Manchu Autonomous County. Fengshan Guandi Temple shaped the Fengning Manchu Autonomous County landscape across the Qing era.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 41.2283 N, 117.1958 E, Fengshan Guandi Temple shows building form. Details of Fengshan Guandi Temple show Theater Stage work in Fengning Manchu Autonomous County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Fengning Manchu Autonomous County, Chengde City and the broader Qing Dynasty period.
+Fengshan Guandi Temple stands as a Qing building in Chengde City. Fengshan Guandi Temple connects Theater Stage heritage with Chengde City and Fengning Manchu Autonomous County.

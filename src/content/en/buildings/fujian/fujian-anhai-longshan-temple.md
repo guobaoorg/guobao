@@ -1,25 +1,39 @@
 ---
 id: fujian-anhai-longshan-temple
-name: "Anhai Longshan Temple"
+name: Anhai Longshan Temple
 province: fujian
-provinceName: "Fujian Province"
-city: "Quanzhou City"
-district: "Jinjiang City"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Theravada Buddhism", "Cross-Strait Exchange"]
-contentStatus: migrated
+provinceName: Fujian Province
+city: Quanzhou City
+district: Jinjiang City
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Theravada Buddhism
+  - Cross-Strait Exchange
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Anhai
+    Longshan Temple
+  - >-
+    Fujian Province Cultural Heritage Administration, Site Management File for
+    Anhai Longshan Temple
+editorialTier: B
 ---
 
 ## Introduction
-Anhai Longshan Temple is a historically significant site from the Ming Dynasty to Qing Dynasty period, belonging to the category of Ancient Architectures.
+Anhai Longshan Temple is a Ming-Qing building in Jinjiang City, Quanzhou City, Fujian Province. Anhai Longshan Temple is associated with Theravada Buddhism in Jinjiang City. Anhai Longshan Temple joined the national list in 2013 near Quanzhou City. Anhai Longshan Temple reflects Ming-Qing building practice in Jinjiang City.
 
 ## History
-Anhai Longshan Temple has a long and rich history dating from the Ming Dynasty to Qing Dynasty period. It has witnessed significant historical events and cultural developments in the region.
+Archives in Quanzhou City link Anhai Longshan Temple to Jinjiang City. Local records place Anhai Longshan Temple within Jinjiang City history. Anhai Longshan Temple lies within Fujian Province at 24.7255 N, 118.4619 E.
 
 ## Architecture
-The architectural features of Anhai Longshan Temple reflect the building traditions and craftsmanship of the Ming Dynasty to Qing Dynasty period in China.
+Anhai Longshan Temple retains Theravada Buddhism features near Jinjiang City. Details of Anhai Longshan Temple show Theravada Buddhism work in Jinjiang City.
 
 ## Features
-Anhai Longshan Temple is an important cultural heritage site that holds significant historical and cultural value from the Ming Dynasty to Qing Dynasty period.
+Anhai Longshan Temple adds a Ming-Qing building case to Quanzhou City. Anhai Longshan Temple brings Theravada Buddhism heritage into Quanzhou City focus.

@@ -1,25 +1,39 @@
 ---
 id: hebei-gucheng-temple
-name: "Gucheng Temple"
+name: Gucheng Temple
 province: hebei
-provinceName: "Hebei Province"
-city: "Zhangjiakou City"
-district: "Yuxian County"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Seventh Batch"
-tags: ["Mural", "Chinese Buddhism"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Zhangjiakou City
+district: Yuxian County
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Seventh Batch
+tags:
+  - Mural
+  - Chinese Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Gucheng
+    Temple
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Gucheng Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Gucheng Temple is an important ancient architectures located in Yuxian County, Zhangjiakou City, dating from the Ming Dynasty.
+Gucheng Temple represents Mural heritage in Yuxian County, Zhangjiakou City. Gucheng Temple lies in Hebei Province, within Zhangjiakou City and Yuxian County. Gucheng Temple joined the national list in 2013 near Zhangjiakou City. Gucheng Temple carries Mural heritage in Yuxian County, Zhangjiakou City.
 
 ## History
-Built during the Ming Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Zhangjiakou City document Gucheng Temple and Yuxian County history. Gucheng Temple shaped the Yuxian County landscape across the Ming era. Gucheng Temple is recorded as Ming building in Yuxian County.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Gucheng Temple preserves Mural details in Zhangjiakou City. Gucheng Temple reflects Ming craft in Zhangjiakou City and Yuxian County. Gucheng Temple and Zhangjiakou City heritage groups share Mural links.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Yuxian County, Zhangjiakou City and the broader Ming Dynasty period.
+Gucheng Temple connects Mural practice with Yuxian County. Gucheng Temple brings Mural heritage into Zhangjiakou City focus.

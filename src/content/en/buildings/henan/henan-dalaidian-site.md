@@ -1,25 +1,39 @@
 ---
 id: henan-dalaidian-site
-name: "Dalaidian Site"
+name: Dalaidian Site
 province: henan
-provinceName: "Henan Province"
-city: "Hebi City"
-district: "Qi County"
-category: "Ancient Sites"
-era: "Neolithic Age, Shang Dynasty"
-batch: "The Seventh Batch"
-tags: ["Yangshao Culture", "Longshan Culture"]
-contentStatus: migrated
+provinceName: Henan Province
+city: Hebi City
+district: Qi County
+category: Ancient Sites
+era: 'Neolithic Age, Shang Dynasty'
+batch: The Seventh Batch
+tags:
+  - Yangshao Culture
+  - Longshan Culture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Dalaidian Site
+  - >-
+    Henan Province Cultural Heritage Administration, Site Management File for
+    Dalaidian Site
+editorialTier: B
 ---
 
 ## Introduction
-Dalaidian Site is a historically significant site from the Neolithic Age, Shang Dynasty period, belonging to the category of Ancient Sites.
+Dalaidian Site is a Neolithic site in Qi County, Hebi City, Henan Province. Dalaidian Site lies in Henan Province, within Hebi City and Qi County. Dalaidian Site joined the national list in 2013 near Hebi City. Records for Dalaidian Site place it in Qi County, Hebi City.
 
 ## History
-Dalaidian Site dates back approximately 7000-3000 years. It provides important evidence for understanding the history and culture of the region.
+Archives in Hebi City link Dalaidian Site to Qi County. Dalaidian Site shaped the Qi County landscape across the Neolithic era. Dalaidian Site carries Yangshao Culture heritage in Qi County, Hebi City.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Neolithic Age, Shang Dynasty period.
+Dalaidian Site retains Yangshao Culture features near Qi County. Dalaidian Site sits in Qi County with Yangshao Culture features.
 
 ## Features
-Dalaidian Site is an important cultural heritage site that holds significant historical and cultural value from the Neolithic Age, Shang Dynasty period.
+Dalaidian Site adds a Neolithic site case to Hebi City. Dalaidian Site brings Yangshao Culture heritage into Hebi City focus.

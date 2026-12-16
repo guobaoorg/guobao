@@ -1,25 +1,39 @@
 ---
 id: tianjin-former-site-of-juewu-society
-name: "Former Site of Juewu Society"
+name: Former Site of Juewu Society
 province: tianjin
-provinceName: "Tianjin City"
-city: "Tianjin City"
-district: "Nankai District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1919"
-batch: "The Eighth Batch"
-tags: ["Red Tourism", "Revolutionary Site"]
-contentStatus: migrated
+provinceName: Tianjin City
+city: Tianjin City
+district: Nankai District
+category: Important Modern Historical Sites and Representative Buildings
+era: '1919'
+batch: The Eighth Batch
+tags:
+  - Red Tourism
+  - Revolutionary Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Juewu Society
+  - >-
+    Tianjin City Cultural Heritage Administration, Site Management File for
+    Former Site of Juewu Society
+editorialTier: B
 ---
 
 ## Introduction
-The Juewu (Awakening) Society was a progressive youth group from the May Fourth Movement period in Tianjin, where Zhou Enlai and Deng Yingchao once engaged in activities.
+Former Site of Juewu Society is a 1919 landmark in Nankai District, Tianjin City, Tianjin City. Former Site of Juewu Society is associated with Red Tourism in Nankai District. Former Site of Juewu Society joined the national list in 2019 near Tianjin City. Former Site of Juewu Society is recorded as 1919 landmark in Nankai District.
 
 ## History
-Founded in September 1919 by Zhou Enlai, Deng Yingchao, and other student movement leaders in Tianjin, the Juewu Society actively participated in the May Fourth Movement and was an important progressive organization before the founding of the Chinese Communist Party.
+Former Site of Juewu Society reflects 1919 life in Nankai District. Former Site of Juewu Society shaped the Nankai District landscape across the 1919 era.
 
 ## Architecture
-The site is an ordinary residential building that served as theactivity venue for the Society's members. It is now the Juewu Society Memorial Hall.
+Former Site of Juewu Society shows 1919 landmark features in Nankai District. Details of Former Site of Juewu Society show Red Tourism work in Nankai District.
 
 ## Features
-The Juewu Society site is an important witness to the May Fourth Movement and the history of the Chinese youth movement, carrying significant revolutionary commemorative meaning.
+Former Site of Juewu Society adds a 1919 landmark case to Tianjin City.

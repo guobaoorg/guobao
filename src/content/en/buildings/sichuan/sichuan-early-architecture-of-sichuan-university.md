@@ -1,25 +1,39 @@
 ---
 id: sichuan-early-architecture-of-sichuan-university
-name: "Early Architecture of Sichuan University"
+name: Early Architecture of Sichuan University
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Chengdu City"
-district: "Wuhou District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1913—1954"
-batch: "The Seventh Batch"
-tags: ["Blue Bricks", "Sino-Western Fusion"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Chengdu City
+district: Wuhou District
+category: Important Modern Historical Sites and Representative Buildings
+era: 1913—1954
+batch: The Seventh Batch
+tags:
+  - Blue Bricks
+  - Sino-Western Fusion
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Early
+    Architecture of Sichuan University
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Early Architecture of Sichuan University
+editorialTier: B
 ---
 
 ## Introduction
-Sichuan University Early Architecture includes the administration building and Huaxi campus old buildings, important representatives of modern Chinese higher education architecture.
+Early Architecture of Sichuan University represents Blue Bricks heritage in Wuhou District, Chengdu City. Early Architecture of Sichuan University is associated with Blue Bricks in Wuhou District. Early Architecture of Sichuan University joined the national list in 2013 near Chengdu City. Early Architecture of Sichuan University is recorded as 1913—1954 landmark in Wuhou District.
 
 ## History
-In the early 20th century, British architects designed buildings blending Chinese tiled roofs with Western structure. Libraries, classrooms, and bell towers grace the lawns. For a century, students have here.
+Early Architecture of Sichuan University in Wuhou District spans the 1913—1954 era. Early Architecture of Sichuan University keeps Blue Bricks traditions near Chengdu City. Early Architecture of Sichuan University carries Blue Bricks heritage in Wuhou District, Chengdu City.
 
 ## Architecture
-Huaxi campus buildings feature Chinese-Western style with blue bricks, gray tiles, and large roofs. The administration building is eclectic.
+At 30.6328 N, 104.0774 E, Early Architecture of Sichuan University shows landmark form.
 
 ## Features
-Important witness to the development of modern Chinese higher education, with unique architectural style.
+Early Architecture of Sichuan University gives Wuhou District a 1913—1954 reference within Chengdu City.

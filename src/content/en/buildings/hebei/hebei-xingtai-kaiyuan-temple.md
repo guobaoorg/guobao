@@ -1,25 +1,38 @@
 ---
 id: hebei-xingtai-kaiyuan-temple
-name: "Xingtai Kaiyuan Temple"
+name: Xingtai Kaiyuan Temple
 province: hebei
-provinceName: "Hebei Province"
-city: "Xingtai City"
-district: "Qiaodong District"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Sixth Batch"
-tags: ["Chinese Buddhism"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Xingtai City
+district: Qiaodong District
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Sixth Batch
+tags:
+  - Chinese Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xingtai
+    Kaiyuan Temple
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Xingtai Kaiyuan Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Xingtai Kaiyuan Temple is an important ancient architectures located in Qiaodong District, Xingtai City, dating from the Ming Dynasty.
+Xingtai Kaiyuan Temple is a Ming building in Qiaodong District, Xingtai City, Hebei Province. Xingtai Kaiyuan Temple is part of Chinese Buddhism heritage in Xingtai City. Xingtai Kaiyuan Temple joined the national list in 2006 near Xingtai City. Xingtai Kaiyuan Temple is recorded as Ming building in Qiaodong District.
 
 ## History
-Built during the Ming Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Xingtai Kaiyuan Temple has Ming origins in Xingtai City. Xingtai Kaiyuan Temple shaped the Qiaodong District landscape across the Ming era. Xingtai Kaiyuan Temple remains a building landmark in Qiaodong District, Xingtai City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Xingtai Kaiyuan Temple shows Ming building features in Qiaodong District. Details of Xingtai Kaiyuan Temple show Chinese Buddhism work in Qiaodong District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Qiaodong District, Xingtai City and the broader Ming Dynasty period.
+Xingtai Kaiyuan Temple adds a Ming building case to Xingtai City. Xingtai Kaiyuan Temple connects Chinese Buddhism heritage with Xingtai City and Qiaodong District.

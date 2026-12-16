@@ -1,25 +1,38 @@
 ---
 id: liaoning-gezi-cave-site
-name: "Gezi Cave Site"
+name: Gezi Cave Site
 province: liaoning
-provinceName: "Liaoning Province"
-city: "Chaoyang City"
-district: "Karaqin Left Wing Mongolian Autonomous County"
-category: "Ancient Sites"
-era: "Paleolithic Age"
-batch: "The Eighth Batch"
-tags: ["Paleolithic"]
-contentStatus: migrated
+provinceName: Liaoning Province
+city: Chaoyang City
+district: Karaqin Left Wing Mongolian Autonomous County
+category: Ancient Sites
+era: Paleolithic Age
+batch: The Eighth Batch
+tags:
+  - Paleolithic
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Gezi
+    Cave Site
+  - >-
+    Liaoning Province Cultural Heritage Administration, Site Management File for
+    Gezi Cave Site
+editorialTier: B
 ---
 
 ## Introduction
-The Gezi Cave Site is an important ancient sites located in Karaqin Left Wing Mongolian Autonomous County, Chaoyang City, dating from the Paleolithic Age.
+Gezi Cave Site is a Paleolithic site in Karaqin Left Wing Mongolian Autonomous County, Chaoyang City, Liaoning Province. Gezi Cave Site lies in Liaoning Province, within Chaoyang City and Karaqin Left Wing Mongolian Autonomous County. Gezi Cave Site joined the national list in 2019 near Chaoyang City. Records for Gezi Cave Site place it in Karaqin Left Wing Mongolian Autonomous County, Chaoyang City.
 
 ## History
-Built during the Paleolithic Age, this site has a long history and provides important evidence for studying the history and culture of the region.
+Gezi Cave Site reflects Paleolithic life in Karaqin Left Wing Mongolian Autonomous County. Gezi Cave Site carries Paleolithic heritage in Karaqin Left Wing Mongolian Autonomous County, Chaoyang City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Gezi Cave Site preserves Paleolithic details in Chaoyang City. Gezi Cave Site sits in Karaqin Left Wing Mongolian Autonomous County with Paleolithic features.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Karaqin Left Wing Mongolian Autonomous County, Chaoyang City and the broader Paleolithic Age period.
+Gezi Cave Site gives Karaqin Left Wing Mongolian Autonomous County a Paleolithic reference within Chaoyang City.

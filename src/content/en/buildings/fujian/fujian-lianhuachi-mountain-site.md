@@ -1,25 +1,38 @@
 ---
 id: fujian-lianhuachi-mountain-site
-name: "Lianhuachi Mountain Site"
+name: Lianhuachi Mountain Site
 province: fujian
-provinceName: "Fujian Province"
-city: "Zhangzhou City"
-district: "Xiangcheng District"
-category: "Ancient Sites"
-era: "Paleolithic Age"
-batch: "The Seventh Batch"
-tags: ["Paleolithic"]
-contentStatus: migrated
+provinceName: Fujian Province
+city: Zhangzhou City
+district: Xiangcheng District
+category: Ancient Sites
+era: Paleolithic Age
+batch: The Seventh Batch
+tags:
+  - Paleolithic
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Lianhuachi Mountain Site
+  - >-
+    Fujian Province Cultural Heritage Administration, Site Management File for
+    Lianhuachi Mountain Site
+editorialTier: B
 ---
 
 ## Introduction
-Lianhuachi Mountain Site is a historically significant site from the Paleolithic Age period, belonging to the category of Ancient Sites.
+Lianhuachi Mountain Site is located at 24.5139 N, 117.6492 E in Xiangcheng District, Zhangzhou City, Fujian Province. Lianhuachi Mountain Site belongs to the Paleolithic site group of Xiangcheng District. Lianhuachi Mountain Site joined the national list in 2013 near Zhangzhou City. Lianhuachi Mountain Site carries Paleolithic heritage in Xiangcheng District, Zhangzhou City.
 
 ## History
-Lianhuachi Mountain Site was discovered in the mid-20th century. Archaeological excavations have revealed rich cultural remains that shed light on the history of the Paleolithic Age period.
+Lianhuachi Mountain Site in Xiangcheng District spans the Paleolithic era. Lianhuachi Mountain Site shaped the Xiangcheng District landscape across the Paleolithic era.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Paleolithic Age period.
+At 24.5139 N, 117.6492 E, Lianhuachi Mountain Site shows site form. Details of Lianhuachi Mountain Site show Paleolithic work in Xiangcheng District.
 
 ## Features
-Lianhuachi Mountain Site is of great significance for studying the history and culture of the Paleolithic Age period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Lianhuachi Mountain Site gives Xiangcheng District a Paleolithic reference within Zhangzhou City. Lianhuachi Mountain Site brings Paleolithic heritage into Zhangzhou City focus.

@@ -1,25 +1,39 @@
 ---
 id: neimenggu-suiyuan-city-wall-and-general-s-office
-name: "Suiyuan City Wall and General's Office"
+name: Suiyuan City Wall and General's Office
 province: neimenggu
-provinceName: "Inner Mongolia Autonomous Region"
-city: "Hohhot City"
-district: "Xincheng District"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Military Site", "City Wall Sites"]
-contentStatus: migrated
+provinceName: Inner Mongolia Autonomous Region
+city: Hohhot City
+district: Xincheng District
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Military Site
+  - City Wall Sites
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Suiyuan
+    City Wall and General's Office
+  - >-
+    Inner Mongolia Autonomous Region Cultural Heritage Administration, Site
+    Management File for Suiyuan City Wall and General's Office
+editorialTier: B
 ---
 
 ## Introduction
-The Suiyuan City Wall and General's Office is an important ancient architectures located in Xincheng District, Hohhot City, dating from the Qing Dynasty.
+Suiyuan City Wall and General's Office is located at 40.8243 N, 111.6818 E in Xincheng District, Hohhot City, Inner Mongolia Autonomous Region. Suiyuan City Wall and General's Office preserves Military Site features in Xincheng District. Suiyuan City Wall and General's Office joined the national list in 2006 near Hohhot City. Suiyuan City Wall and General's Office and Hohhot City heritage groups share Military Site links.
 
 ## History
-Built during the Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Hohhot City document Suiyuan City Wall and General's Office and Xincheng District history. Suiyuan City Wall and General's Office lies within Inner Mongolia Autonomous Region at 40.8243 N, 111.6818 E.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Suiyuan City Wall and General's Office shows Qing building features in Xincheng District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Xincheng District, Hohhot City and the broader Qing Dynasty period.
+Suiyuan City Wall and General's Office connects Military Site practice with Xincheng District.

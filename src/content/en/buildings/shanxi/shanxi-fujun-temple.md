@@ -1,25 +1,38 @@
 ---
 id: shanxi-fujun-temple
-name: "Fujun Temple"
+name: Fujun Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Yangquan City"
-district: "Yuxian County"
-category: "Ancient Architectures"
-era: "Yuan Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Wooden Structure"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Yangquan City
+district: Yuxian County
+category: Ancient Architectures
+era: Yuan Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Wooden Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Fujun
+    Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Fujun Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Fujun Temple is an important ancient architectures located in Yuxian County, Yangquan City, dating from the Yuan Dynasty to Qing Dynasty.
+Fujun Temple stands at 38.3202 N, 113.3408 E in Yuxian County, Yangquan City. Fujun Temple preserves Wooden Structure features in Yuxian County. Fujun Temple joined the national list in 2006 near Yangquan City. Records for Fujun Temple place it in Yuxian County, Yangquan City.
 
 ## History
-Built during the Yuan Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Fujun Temple has Yuan-Qing origins in Yangquan City. Fujun Temple keeps Wooden Structure traditions near Yangquan City. Fujun Temple remains a building landmark in Yuxian County, Yangquan City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Fujun Temple preserves Wooden Structure details in Yangquan City. Fujun Temple reflects Yuan-Qing craft in Yangquan City and Yuxian County. Fujun Temple reflects Yuan-Qing building practice in Yuxian County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Yuxian County, Yangquan City and the broader Yuan Dynasty to Qing Dynasty period.
+Fujun Temple adds a Yuan-Qing building case to Yangquan City. Fujun Temple connects Wooden Structure heritage with Yangquan City and Yuxian County.

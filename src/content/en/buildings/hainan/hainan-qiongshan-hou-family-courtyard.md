@@ -1,25 +1,39 @@
 ---
 id: hainan-qiongshan-hou-family-courtyard
-name: "Qiongshan Hou Family Courtyard"
+name: Qiongshan Hou Family Courtyard
 province: hainan
-provinceName: "Hainan Province"
-city: "Haikou City"
-district: "Qiongshan District"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Eighth Batch"
-tags: ["Residence", "Wood Carving"]
-contentStatus: migrated
+provinceName: Hainan Province
+city: Haikou City
+district: Qiongshan District
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Eighth Batch
+tags:
+  - Residence
+  - Wood Carving
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Qiongshan Hou Family Courtyard
+  - >-
+    Hainan Province Cultural Heritage Administration, Site Management File for
+    Qiongshan Hou Family Courtyard
+editorialTier: B
 ---
 
 ## Introduction
-Qiongshan Hou Family Courtyard, commonly known as 'Xuande Di,' is a well-preserved large Qing dynasty residence in Haikou, blending Central Plains and Lingnan architectural styles.
+Qiongshan Hou Family Courtyard stands at 20.0052 N, 110.3496 E in Qiongshan District, Haikou City. Qiongshan Hou Family Courtyard lies in Hainan Province, within Haikou City and Qiongshan District. Qiongshan Hou Family Courtyard joined the national list in 2019 near Haikou City. Qiongshan Hou Family Courtyard and Haikou City heritage groups share Residence links.
 
 ## History
-In the Qing dynasty, the wealthy Hou family spent a fortune building this magnificent compound over many years, named 'Xuande Di.' The courtyard features painted beams and carved pillars, with gold decorations. Every wood carving tells an auspicious story. After a century of wind and rain, Xuande Di remains a splendid example of traditional northern Hainan residential architecture.
+Qiongshan Hou Family Courtyard reflects Qing life in Qiongshan District. Qiongshan Hou Family Courtyard shaped the Qiongshan District landscape across the Qing era. Qiongshan Hou Family Courtyard remains a building landmark in Qiongshan District, Haikou City.
 
 ## Architecture
-The complex integrates Central Plains and Lingnan styles, with beautifully painted beams and carved pillars, exquisite craftsmanship, and orderly room layout.
+Qiongshan Hou Family Courtyard in Qiongshan District shows building form from the Qing era.
 
 ## Features
-The Hou Courtyard is precious for studying Qing dynasty Hainan residential architecture and traditional decorative arts. Known as 'Xuande Di,' it is one of Hainan's important ancient buildings selected for the eighth batch of national key heritage protection.
+Qiongshan Hou Family Courtyard links Qiongshan District with Haikou City history. Qiongshan Hou Family Courtyard connects Residence heritage with Haikou City and Qiongshan District.

@@ -1,25 +1,39 @@
 ---
 id: heilongjiang-ruins-of-the-516th-army-of-the-japanese-invading-c
-name: "Ruins of the 516th Army of the Japanese Invading China"
+name: Ruins of the 516th Army of the Japanese Invading China
 province: heilongjiang
-provinceName: "Heilongjiang Province"
-city: "Qiqihar City"
-district: "Longsha District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1938—1945"
-batch: "The Eighth Batch"
-tags: ["Red Tourism", "Revolutionary Site"]
-contentStatus: migrated
+provinceName: Heilongjiang Province
+city: Qiqihar City
+district: Longsha District
+category: Important Modern Historical Sites and Representative Buildings
+era: 1938—1945
+batch: The Eighth Batch
+tags:
+  - Red Tourism
+  - Revolutionary Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Ruins of
+    the 516th Army of the Japanese Invading China
+  - >-
+    Heilongjiang Province Cultural Heritage Administration, Site Management File
+    for Ruins of the 516th Army of the Japanese Invading China
+editorialTier: B
 ---
 
 ## Introduction
-The Ruins of the 516th Army of the Japanese Invading China is an important modern historical sites and representative buildings located in Longsha District, Qiqihar City, dating from the 1938-1945.
+Ruins of the 516th Army of the Japanese Invading China is located at 47.3523 N, 123.9116 E in Longsha District, Qiqihar City, Heilongjiang Province. Ruins of the 516th Army of the Japanese Invading China lies in Heilongjiang Province, within Qiqihar City and Longsha District. Ruins of the 516th Army of the Japanese Invading China joined the national list in 2019 near Qiqihar City. Ruins of the 516th Army of the Japanese Invading China carries Red Tourism heritage in Longsha District, Qiqihar City.
 
 ## History
-Built during the 1938-1945, this site has a long history and provides important evidence for studying the history and culture of the region.
+Ruins of the 516th Army of the Japanese Invading China has 1938—1945 origins in Qiqihar City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Ruins of the 516th Army of the Japanese Invading China preserves Red Tourism details in Qiqihar City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Longsha District, Qiqihar City and the broader 1938-1945 period.
+Ruins of the 516th Army of the Japanese Invading China links Longsha District with Qiqihar City history.

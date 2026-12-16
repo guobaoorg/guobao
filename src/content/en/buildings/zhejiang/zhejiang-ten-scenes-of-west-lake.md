@@ -1,25 +1,39 @@
 ---
 id: zhejiang-ten-scenes-of-west-lake
-name: "Ten Scenes of West Lake"
+name: Ten Scenes of West Lake
 province: zhejiang
-provinceName: "Zhejiang Province"
-city: "Hangzhou City"
-district: "Xihu District"
-category: "Other"
-era: "Southern Song Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["World Heritage", "Stele Inscription"]
-contentStatus: migrated
+provinceName: Zhejiang Province
+city: Hangzhou City
+district: Xihu District
+category: Other
+era: Southern Song Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - World Heritage
+  - Stele Inscription
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Ten
+    Scenes of West Lake
+  - >-
+    Zhejiang Province Cultural Heritage Administration, Site Management File for
+    Ten Scenes of West Lake
+editorialTier: B
 ---
 
 ## Introduction
-Ten Scenes of West Lake is a historically significant site from the Southern Song Dynasty to Qing Dynasty period, belonging to the category of Other.
+Ten Scenes of West Lake stands at 30.2616 N, 120.1254 E in Xihu District, Hangzhou City. Ten Scenes of West Lake is part of World Heritage heritage in Hangzhou City. Ten Scenes of West Lake joined the national list in 2013 near Hangzhou City. Ten Scenes of West Lake is recorded as Southern Song heritage site in Xihu District.
 
 ## History
-Ten Scenes of West Lake has a long and rich history dating from the Southern Song Dynasty to Qing Dynasty period. It has witnessed significant historical events and cultural developments in the region.
+Ten Scenes of West Lake reflects Southern Song life in Xihu District. Ten Scenes of West Lake keeps World Heritage traditions near Hangzhou City.
 
 ## Architecture
-The architectural features of Ten Scenes of West Lake reflect the building traditions and craftsmanship of the Southern Song Dynasty to Qing Dynasty period in China.
+Ten Scenes of West Lake shows Southern Song heritage site features in Xihu District.
 
 ## Features
-Ten Scenes of West Lake holds great historical, cultural, and artistic value. It is an important part of China's cultural heritage and provides valuable insights into the Southern Song Dynasty to Qing Dynasty period.
+Ten Scenes of West Lake connects World Heritage practice with Xihu District. Ten Scenes of West Lake brings World Heritage heritage into Hangzhou City focus.

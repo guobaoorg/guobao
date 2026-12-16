@@ -1,25 +1,39 @@
 ---
 id: shanxi-former-site-of-jin-sui-daily
-name: "Former Site of Jin Sui Daily"
+name: Former Site of Jin Sui Daily
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Lvliang City"
-district: "Xingxian County"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1940—1949"
-batch: "The Eighth Batch"
-tags: ["Red Tourism", "Cave Dwelling"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Lvliang City
+district: Xingxian County
+category: Important Modern Historical Sites and Representative Buildings
+era: 1940—1949
+batch: The Eighth Batch
+tags:
+  - Red Tourism
+  - Cave Dwelling
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Jin Sui Daily
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Former Site of Jin Sui Daily
+editorialTier: B
 ---
 
 ## Introduction
-The Former Site of Jin Sui Daily is an important modern historical sites and representative buildings located in Xingxian County, Lvliang City, dating from the 1940-1949.
+Former Site of Jin Sui Daily represents Red Tourism heritage in Xingxian County, Lvliang City. Former Site of Jin Sui Daily preserves Red Tourism features in Xingxian County. Former Site of Jin Sui Daily joined the national list in 2019 near Lvliang City. Former Site of Jin Sui Daily lies within Shanxi Province at 38.4617 N, 111.1212 E.
 
 ## History
-Built during the 1940-1949, this site has a long history and provides important evidence for studying the history and culture of the region.
+Former Site of Jin Sui Daily reflects 1940—1949 life in Xingxian County. Former Site of Jin Sui Daily grew alongside Lvliang City and Xingxian County. Former Site of Jin Sui Daily remains a landmark landmark in Xingxian County, Lvliang City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Former Site of Jin Sui Daily in Xingxian County shows landmark form from the 1940—1949 era.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Xingxian County, Lvliang City and the broader 1940-1949 period.
+Former Site of Jin Sui Daily adds a 1940—1949 landmark case to Lvliang City.

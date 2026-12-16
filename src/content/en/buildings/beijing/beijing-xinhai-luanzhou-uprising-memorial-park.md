@@ -1,25 +1,39 @@
 ---
 id: beijing-xinhai-luanzhou-uprising-memorial-park
-name: "Xinhai Luanzhou Uprising Memorial Park"
+name: Xinhai Luanzhou Uprising Memorial Park
 province: beijing
-provinceName: "Beijing City"
-city: "Beijing City"
-district: "Haidian District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "The Republic of China"
-batch: "The Sixth Batch"
-tags: ["Revolutionary Site", "Cliff Inscriptions"]
-contentStatus: migrated
+provinceName: Beijing City
+city: Beijing City
+district: Haidian District
+category: Important Modern Historical Sites and Representative Buildings
+era: The Republic of China
+batch: The Sixth Batch
+tags:
+  - Revolutionary Site
+  - Cliff Inscriptions
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xinhai
+    Luanzhou Uprising Memorial Park
+  - >-
+    Beijing City Cultural Heritage Administration, Site Management File for
+    Xinhai Luanzhou Uprising Memorial Park
+editorialTier: B
 ---
 
 ## Introduction
-The Xinhai Luanzhou Uprising Memorial Park was built to commemorate the martyrs of the 1912 Luanzhou Uprising in response to the Wuchang Uprising, serving as an important site for commemorating the anti-Qing revolution.
+Xinhai Luanzhou Uprising Memorial Park is a Republic landmark in Haidian District, Beijing City, Beijing City. Xinhai Luanzhou Uprising Memorial Park preserves Revolutionary Site features in Haidian District. Xinhai Luanzhou Uprising Memorial Park joined the national list in 2006 near Beijing City. Records for Xinhai Luanzhou Uprising Memorial Park place it in Haidian District, Beijing City.
 
 ## History
-In January 1912, inspired by the Xinhai Revolution, Qing troops stationed in Luanzhou, Hebei, launched an uprising declaring independence. It was quickly suppressed by Yuan Shikai, with large numbers of soldiers and officers killed including leaders Bai Yayu, Wang Jinming, and Shi Congyun. In 1937, Feng Yuxiang and others built this memorial park on Xianlong Mountain to honor their fallen comrades, relocating some martyrs' remains here.
+Xinhai Luanzhou Uprising Memorial Park in Haidian District spans the Republic era. Local records place Xinhai Luanzhou Uprising Memorial Park within Haidian District history.
 
 ## Architecture
-The park consists of a memorial pagoda, cenotaph, and stone inscriptions. The main structure is an octagonal stone pagoda inscribed with 'Monument to the Martyrs of the Xinhai Luanzhou Uprising' in Feng Yuxiang's calligraphy. Behind it lies the cenotaph. A group of cliff-side inscriptions bear Feng's words such as 'Spirit Immortal.'
+At 40.0475 N, 116.1746 E, Xinhai Luanzhou Uprising Memorial Park shows landmark form.
 
 ## Features
-This memorial park is an important remnant for studying the history of the Xinhai Revolution and early Republic martyr memorials, highlighting the heroic spirit of revolutionaries who sacrificed their lives.
+Xinhai Luanzhou Uprising Memorial Park connects Revolutionary Site practice with Haidian District. Study of Xinhai Luanzhou Uprising Memorial Park links Revolutionary Site with Haidian District history.

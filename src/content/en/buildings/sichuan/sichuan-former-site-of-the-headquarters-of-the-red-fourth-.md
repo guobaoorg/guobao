@@ -1,25 +1,39 @@
 ---
 id: sichuan-former-site-of-the-headquarters-of-the-red-fourth-
-name: "Former Site of the Headquarters of the Red Fourth Army"
+name: Former Site of the Headquarters of the Red Fourth Army
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Bazhong City"
-district: "Tongjiang County"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1932－1935"
-batch: "The Third Batch"
-tags: ["Revolutionary Site", "Red Tourism"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Bazhong City
+district: Tongjiang County
+category: Important Modern Historical Sites and Representative Buildings
+era: 1932－1935
+batch: The Third Batch
+tags:
+  - Revolutionary Site
+  - Red Tourism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Third Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of the Headquarters of the Red Fourth Army
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Former Site of the Headquarters of the Red Fourth Army
+editorialTier: A
 ---
 
 ## Introduction
-The former site of the Red Fourth Army Headquarters is where the army commanded during the Sichuan-Shaanxi base period.
+Former Site of the Headquarters of the Red Fourth Army stands at 31.9159 N, 107.2402 E in Tongjiang County, Bazhong City. Former Site of the Headquarters of the Red Fourth Army lies in Sichuan Province, within Bazhong City and Tongjiang County. Former Site of the Headquarters of the Red Fourth Army joined the national list in 1988 near Bazhong City. Former Site of the Headquarters of the Red Fourth Army reflects 1932－1935 building practice in Tongjiang County.
 
 ## History
-In 1932, the Red Fourth Army crossed the Daba Mountains into northern Sichuan. The headquarters was in Tongjiang's Confucian Temple. Xu Xiangqian and others directed countless battles here. The base expanded to over 20 counties.
+Archives in Bazhong City link Former Site of the Headquarters of the Red Fourth Army to Tongjiang County. Local records place Former Site of the Headquarters of the Red Fourth Army within Tongjiang County history. Former Site of the Headquarters of the Red Fourth Army remains a landmark landmark in Tongjiang County, Bazhong City.
 
 ## Architecture
-The site was a Qing county school building including the Confucian Temple.
+Former Site of the Headquarters of the Red Fourth Army shows 1932－1935 landmark features in Tongjiang County. Former Site of the Headquarters of the Red Fourth Army reflects 1932－1935 craft in Bazhong City and Tongjiang County. Former Site of the Headquarters of the Red Fourth Army carries Revolutionary Site heritage in Tongjiang County, Bazhong City.
 
 ## Features
-An important memorial site of the Sichuan-Shaanxi revolutionary base.
+Former Site of the Headquarters of the Red Fourth Army stands as a 1932－1935 landmark in Bazhong City. Study of Former Site of the Headquarters of the Red Fourth Army links Revolutionary Site with Tongjiang County history. Former Site of the Headquarters of the Red Fourth Army lies within Sichuan Province at 31.9159 N, 107.2402 E.

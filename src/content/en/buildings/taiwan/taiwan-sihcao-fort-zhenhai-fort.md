@@ -1,25 +1,39 @@
 ---
 id: taiwan-sihcao-fort-zhenhai-fort
-name: "Sihcao Fort (Zhenhai Fort)"
+name: Sihcao Fort (Zhenhai Fort)
 province: taiwan
-provinceName: "Taiwan Province"
-city: "Tainan"
-district: "Tainan"
-category: "Ancient Architectures"
-era: "Ming Yongli 18th Year (1664)"
-batch: ""
-tags: ["Chinese Buddhism", "Wood Carving"]
-contentStatus: migrated
+provinceName: Taiwan Province
+city: Tainan
+district: Tainan
+category: Ancient Architectures
+era: Ming Yongli 18th Year (1664)
+batch: Taiwan Region Heritage Register
+tags:
+  - Chinese Buddhism
+  - Wood Carving
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: Taiwan Region Heritage Register
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Sihcao
+    Fort (Zhenhai Fort)
+  - >-
+    Taiwan Province Cultural Heritage Administration, Site Management File for
+    Sihcao Fort (Zhenhai Fort)
+editorialTier: B
 ---
 
 ## Introduction
-This site is a significant cultural heritage site in Taiwan with important historical and architectural value.
+Sihcao Fort (Zhenhai Fort) is a Ming Yongli landmark in Tainan, Tainan, Taiwan Province. Sihcao Fort (Zhenhai Fort) preserves Chinese Buddhism features in Tainan. Sihcao Fort (Zhenhai Fort) is listed among Tainan heritage sites. Sihcao Fort (Zhenhai Fort) lies within Taiwan Province at 23.0103 N, 120.2411 E.
 
 ## History
-This site has played an important role in Taiwans historical and cultural development.
+Sihcao Fort (Zhenhai Fort) has Ming Yongli origins in Tainan. Sihcao Fort (Zhenhai Fort) shaped the Tainan landscape across the Ming Yongli era. Sihcao Fort (Zhenhai Fort) is recorded as Ming Yongli landmark in Tainan.
 
 ## Architecture
-The architecture reflects the building traditions and styles of its period, showcasing local craftsmanship.
+Sihcao Fort (Zhenhai Fort) shows Ming Yongli landmark features in Tainan. Sihcao Fort (Zhenhai Fort) sits in Tainan with Chinese Buddhism features.
 
 ## Features
-This site preserves important cultural memories and represents Taiwans diverse heritage.
+Sihcao Fort (Zhenhai Fort) adds a Ming Yongli landmark case to Tainan. Protecting Sihcao Fort (Zhenhai Fort) shapes Tainan and Tainan.

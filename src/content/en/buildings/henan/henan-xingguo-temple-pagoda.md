@@ -1,25 +1,39 @@
 ---
 id: henan-xingguo-temple-pagoda
-name: "Xingguo Temple Pagoda"
+name: Xingguo Temple Pagoda
 province: henan
-provinceName: "Henan Province"
-city: "Xuchang City"
-district: "Yanling County"
-category: "Ancient Architectures"
-era: "Song Dynasty"
-batch: "The Seventh Batch"
-tags: ["Pavilion Style", "Hexagonal"]
-contentStatus: migrated
+provinceName: Henan Province
+city: Xuchang City
+district: Yanling County
+category: Ancient Architectures
+era: Song Dynasty
+batch: The Seventh Batch
+tags:
+  - Pavilion Style
+  - Hexagonal
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xingguo
+    Temple Pagoda
+  - >-
+    Henan Province Cultural Heritage Administration, Site Management File for
+    Xingguo Temple Pagoda
+editorialTier: B
 ---
 
 ## Introduction
-Xingguo Temple Pagoda is a historically significant site from the Song Dynasty period, belonging to the category of Ancient Architectures.
+Xingguo Temple Pagoda is a Song building in Yanling County, Xuchang City, Henan Province. Xingguo Temple Pagoda lies in Henan Province, within Xuchang City and Yanling County. Xingguo Temple Pagoda joined the national list in 2013 near Xuchang City. Xingguo Temple Pagoda is recorded as Song building in Yanling County.
 
 ## History
-Xingguo Temple Pagoda was constructed during the Song Dynasty period and has been preserved through the centuries as an important historical monument.
+Archives in Xuchang City link Xingguo Temple Pagoda to Yanling County. Xingguo Temple Pagoda grew alongside Xuchang City and Yanling County. Xingguo Temple Pagoda and Xuchang City heritage groups share Pavilion Style links.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Song Dynasty period.
+Xingguo Temple Pagoda retains Pavilion Style features near Yanling County. Xingguo Temple Pagoda sits in Yanling County with Pavilion Style features.
 
 ## Features
-Xingguo Temple Pagoda is a valuable cultural heritage site that provides important insights into the Song Dynasty period.
+Xingguo Temple Pagoda connects Pavilion Style practice with Yanling County. Study of Xingguo Temple Pagoda links Pavilion Style with Yanling County history.

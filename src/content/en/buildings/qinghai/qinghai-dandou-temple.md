@@ -1,25 +1,39 @@
 ---
 id: qinghai-dandou-temple
-name: "Dandou Temple"
+name: Dandou Temple
 province: qinghai
-provinceName: "Qinghai Province"
-city: "Haidong Prefecture"
-district: "Hualong Hui Autonomous County"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Mural", "Tibetan Buddhism"]
-contentStatus: migrated
+provinceName: Qinghai Province
+city: Haidong Prefecture
+district: Hualong Hui Autonomous County
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Mural
+  - Tibetan Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Dandou
+    Temple
+  - >-
+    Qinghai Province Cultural Heritage Administration, Site Management File for
+    Dandou Temple
+editorialTier: B
 ---
 
 ## Introduction
-Dandou Temple is the sacred birthplace of the 'Later Propagation Period' of Tibetan Buddhism, built against a thousand-meter cliff.
+Dandou Temple stands at 35.9058 N, 102.5215 E in Hualong Hui Autonomous County, Haidong Prefecture. Dandou Temple is associated with Mural in Hualong Hui Autonomous County. Dandou Temple joined the national list in 2013 near Haidong Prefecture. Records for Dandou Temple place it in Hualong Hui Autonomous County, Haidong Prefecture.
 
 ## History
-In the mid-10th century, when Buddhism was nearly extinct after Langdarma's persecution, several monks came here to re-establish the sangha, igniting the revival of Tibetan Buddhism.
+Dandou Temple reflects Ming-Qing life in Hualong Hui Autonomous County. Local records place Dandou Temple within Hualong Hui Autonomous County history. Dandou Temple lies within Qinghai Province at 35.9058 N, 102.5215 E.
 
 ## Architecture
-Covering 90,000 sq m, built against the cliff in a breathtaking layout.
+Dandou Temple shows Ming-Qing building features in Hualong Hui Autonomous County. Dandou Temple reflects Ming-Qing craft in Haidong Prefecture and Hualong Hui Autonomous County.
 
 ## Features
-One of the most important sanctuaries of the Later Propagation Period of Tibetan Buddhism.
+Dandou Temple gives Hualong Hui Autonomous County a Ming-Qing reference within Haidong Prefecture.

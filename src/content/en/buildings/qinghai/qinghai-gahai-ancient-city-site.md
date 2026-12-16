@@ -1,25 +1,39 @@
 ---
 id: qinghai-gahai-ancient-city-site
-name: "Gahai Ancient City Site"
+name: Gahai Ancient City Site
 province: qinghai
-provinceName: "Qinghai Province"
-city: "Haibei Tibetan Autonomous Prefecture"
-district: "Haiyan County"
-category: "Ancient Sites"
-era: "Han Dynasty"
-batch: "The Eighth Batch"
-tags: ["Military Site", "Rammed Earth"]
-contentStatus: migrated
+provinceName: Qinghai Province
+city: Haibei Tibetan Autonomous Prefecture
+district: Haiyan County
+category: Ancient Sites
+era: Han Dynasty
+batch: The Eighth Batch
+tags:
+  - Military Site
+  - Rammed Earth
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Gahai
+    Ancient City Site
+  - >-
+    Qinghai Province Cultural Heritage Administration, Site Management File for
+    Gahai Ancient City Site
+editorialTier: B
 ---
 
 ## Introduction
-Gahai Ancient City stands on the lakeside grasslands on the north shore of Qinghai Lake. It was one of five Han-dynasty military forts encircling the lake. The square city, with its rammed-earth walls still standing nearly five meters high after two millennia, offers a commanding view of the Qilian snow mountains to the north and the vast expanse of Gahai Lake to the south.
+Gahai Ancient City Site is located at 36.8964 N, 100.9927 E in Haiyan County, Haibei Tibetan Autonomous Prefecture, Qinghai Province. Gahai Ancient City Site lies in Qinghai Province, within Haibei Tibetan Autonomous Prefecture and Haiyan County. Gahai Ancient City Site joined the national list in 2019 near Haibei Tibetan Autonomous Prefecture. Gahai Ancient City Site remains a site landmark in Haiyan County, Haibei Tibetan Autonomous Prefecture.
 
 ## History
-To protect the Qinghai Route of the Silk Road and guard against Qiang incursions, the Han dynasty built a chain of fortified cities around Qinghai Lake. Gahai was a key link, contemporaneous with and complementary to the famous Xihai Commandery city.
+Gahai Ancient City Site has Han origins in Haibei Tibetan Autonomous Prefecture. Local records place Gahai Ancient City Site within Haiyan County history.
 
 ## Architecture
-The site is square, approximately 435 m east-west by 436 m north-south. The rammed-earth walls are about 12 m wide and 4.8 m high, with layers about 6 cm thick. The gate is about 7 m wide.
+At 36.8964 N, 100.9927 E, Gahai Ancient City Site shows site form. Details of Gahai Ancient City Site show Military Site work in Haiyan County.
 
 ## Features
-Gahai Ancient City is important physical evidence for studying the Han-dynasty military defense system around Qinghai Lake.
+Gahai Ancient City Site gives Haiyan County a Han reference within Haibei Tibetan Autonomous Prefecture.

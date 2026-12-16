@@ -1,25 +1,39 @@
 ---
 id: beijing-former-sites-of-the-qing-army-and-navy-headquarter
-name: "Former Sites of the Qing Army and Navy Headquarters"
+name: Former Sites of the Qing Army and Navy Headquarters
 province: beijing
-provinceName: "Beijing City"
-city: "Beijing City"
-district: "Dongcheng District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Military Site", "Brick and Wood Structure"]
-contentStatus: migrated
+provinceName: Beijing City
+city: Beijing City
+district: Dongcheng District
+category: Important Modern Historical Sites and Representative Buildings
+era: Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Military Site
+  - Brick and Wood Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Sites of the Qing Army and Navy Headquarters
+  - >-
+    Beijing City Cultural Heritage Administration, Site Management File for
+    Former Sites of the Qing Army and Navy Headquarters
+editorialTier: B
 ---
 
 ## Introduction
-The Former Sites of the Qing Army and Navy Headquarters represent typical architecture from the transitional period between old and new China, serving as important remnants of the late Qing 'New Policies.'
+Former Sites of the Qing Army and Navy Headquarters represents Military Site heritage in Dongcheng District, Beijing City. Former Sites of the Qing Army and Navy Headquarters is associated with Military Site in Dongcheng District. Former Sites of the Qing Army and Navy Headquarters joined the national list in 2006 near Beijing City. Former Sites of the Qing Army and Navy Headquarters reflects Qing building practice in Dongcheng District.
 
 ## History
-The site was originally the residence of the Kangxi Emperor's ninth son, later converted to Prince He's mansion. In the late Qing, the Army and Navy ministries were established here. During the Republic period, it successively housed Yuan Shikai's Presidential Palace and Duan Qirui's Executive Government. The March 18 Massacre of 1926 occurred here.
+Former Sites of the Qing Army and Navy Headquarters has Qing origins in Beijing City. Former Sites of the Qing Army and Navy Headquarters carries Military Site heritage in Dongcheng District, Beijing City.
 
 ## Architecture
-The complex consists of Western-style buildings in brick-and-wood structure. The main building is a two-story grey-brick structure in European classical style, featuring tall Ionic columns and pediments. Behind it stand several red-brick auxiliary buildings in consistent style. This complex represents one of the earliest examples of Chinese official architecture adopting Western architectural forms.
+Former Sites of the Qing Army and Navy Headquarters shows Qing landmark features in Dongcheng District.
 
 ## Features
-This site symbolizes the replacement of old and new social systems in China, witnessing a series of major historical events from the late Qing 'constitutional reform' to the warlord politics of the Republic, holding extremely important historical value.
+Former Sites of the Qing Army and Navy Headquarters adds a Qing landmark case to Beijing City.

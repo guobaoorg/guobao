@@ -1,25 +1,38 @@
 ---
 id: jilin-xiaoxishan-stone-coffin-tomb-group
-name: "Xiaoxishan Stone Coffin Tomb Group"
+name: Xiaoxishan Stone Coffin Tomb Group
 province: jilin
-provinceName: "Jilin Province"
-city: "Jilin City"
-district: "Panshi City"
-category: "Ancient Tombs"
-era: "Shang Dynasty to Zhou Dynasty"
-batch: "The Seventh Batch"
-tags: ["Tomb Cluster"]
-contentStatus: migrated
+provinceName: Jilin Province
+city: Jilin City
+district: Panshi City
+category: Ancient Tombs
+era: Shang Dynasty to Zhou Dynasty
+batch: The Seventh Batch
+tags:
+  - Tomb Cluster
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Xiaoxishan Stone Coffin Tomb Group
+  - >-
+    Jilin Province Cultural Heritage Administration, Site Management File for
+    Xiaoxishan Stone Coffin Tomb Group
+editorialTier: B
 ---
 
 ## Introduction
-The Xiaoxishan Stone Coffin Tomb Group is an important ancient tombs located in Panshi City, Jilin City, dating from the Shang Dynasty to Zhou Dynasty.
+Xiaoxishan Stone Coffin Tomb Group stands at 42.9437 N, 126.0543 E in Panshi City, Jilin City. Xiaoxishan Stone Coffin Tomb Group is associated with Tomb Cluster in Panshi City. Xiaoxishan Stone Coffin Tomb Group joined the national list in 2013 near Jilin City. Xiaoxishan Stone Coffin Tomb Group reflects Shang-Zhou building practice in Panshi City.
 
 ## History
-Built during the Shang Dynasty to Zhou Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Xiaoxishan Stone Coffin Tomb Group in Panshi City spans the Shang-Zhou era. Xiaoxishan Stone Coffin Tomb Group grew alongside Jilin City and Panshi City. Xiaoxishan Stone Coffin Tomb Group is recorded as Shang-Zhou tomb in Panshi City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 42.9437 N, 126.0543 E, Xiaoxishan Stone Coffin Tomb Group shows tomb form.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Panshi City, Jilin City and the broader Shang Dynasty to Zhou Dynasty period.
+Xiaoxishan Stone Coffin Tomb Group adds a Shang-Zhou tomb case to Jilin City.

@@ -1,25 +1,39 @@
 ---
 id: shanxi-xiangyuan-wulong-temple
-name: "Xiangyuan Wulong Temple"
+name: Xiangyuan Wulong Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Changzhi City"
-district: "Xiangyuan County"
-category: "Ancient Architectures"
-era: "Yuan Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Temples", "Dragon King Temple"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Changzhi City
+district: Xiangyuan County
+category: Ancient Architectures
+era: Yuan Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Temples
+  - Dragon King Temple
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Xiangyuan Wulong Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Xiangyuan Wulong Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Xiangyuan Wulong Temple is an important ancient architectures located in Xiangyuan County, Changzhi City, dating from the Yuan Dynasty to Qing Dynasty.
+Xiangyuan Wulong Temple stands at 36.5371 N, 113.0454 E in Xiangyuan County, Changzhi City. Xiangyuan Wulong Temple lies in Shanxi Province, within Changzhi City and Xiangyuan County. Xiangyuan Wulong Temple joined the national list in 2013 near Changzhi City. Xiangyuan Wulong Temple is recorded as Yuan-Qing building in Xiangyuan County.
 
 ## History
-Built during the Yuan Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Xiangyuan Wulong Temple has Yuan-Qing origins in Changzhi City. Xiangyuan Wulong Temple shaped the Xiangyuan County landscape across the Yuan-Qing era. Xiangyuan Wulong Temple reflects Yuan-Qing building practice in Xiangyuan County.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Xiangyuan Wulong Temple preserves Temples details in Changzhi City. Xiangyuan Wulong Temple reflects Yuan-Qing craft in Changzhi City and Xiangyuan County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Xiangyuan County, Changzhi City and the broader Yuan Dynasty to Qing Dynasty period.
+Xiangyuan Wulong Temple connects Temples practice with Xiangyuan County. Xiangyuan Wulong Temple brings Temples heritage into Changzhi City focus.

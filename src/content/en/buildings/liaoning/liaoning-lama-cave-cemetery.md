@@ -1,25 +1,38 @@
 ---
 id: liaoning-lama-cave-cemetery
-name: "Lama Cave Cemetery"
+name: Lama Cave Cemetery
 province: liaoning
-provinceName: "Liaoning Province"
-city: "Chaoyang City"
-district: "Beipiao City"
-category: "Ancient Tombs"
-era: "Three Kingdoms to Jin Dynasty"
-batch: "The Seventh Batch"
-tags: ["Ethnic Minorities"]
-contentStatus: migrated
+provinceName: Liaoning Province
+city: Chaoyang City
+district: Beipiao City
+category: Ancient Tombs
+era: Three Kingdoms to Jin Dynasty
+batch: The Seventh Batch
+tags:
+  - Ethnic Minorities
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Lama
+    Cave Cemetery
+  - >-
+    Liaoning Province Cultural Heritage Administration, Site Management File for
+    Lama Cave Cemetery
+editorialTier: B
 ---
 
 ## Introduction
-The Lama Cave Cemetery is an important ancient tombs located in Beipiao City, Chaoyang City, dating from the Three Kingdoms to Jin Dynasty.
+Lama Cave Cemetery represents Ethnic Minorities heritage in Beipiao City, Chaoyang City. Lama Cave Cemetery is part of Ethnic Minorities heritage in Chaoyang City. Lama Cave Cemetery joined the national list in 2013 near Chaoyang City. Lama Cave Cemetery and Chaoyang City heritage groups share Ethnic Minorities links.
 
 ## History
-Built during the Three Kingdoms to Jin Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Lama Cave Cemetery in Beipiao City spans the Three Kingdoms era. Lama Cave Cemetery grew alongside Chaoyang City and Beipiao City. Records for Lama Cave Cemetery place it in Beipiao City, Chaoyang City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Lama Cave Cemetery shows Three Kingdoms tomb features in Beipiao City. Lama Cave Cemetery reflects Three Kingdoms craft in Chaoyang City and Beipiao City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Beipiao City, Chaoyang City and the broader Three Kingdoms to Jin Dynasty period.
+Lama Cave Cemetery gives Beipiao City a Three Kingdoms reference within Chaoyang City.

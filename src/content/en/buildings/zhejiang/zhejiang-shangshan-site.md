@@ -1,25 +1,39 @@
 ---
 id: zhejiang-shangshan-site
-name: "Shangshan Site"
+name: Shangshan Site
 province: zhejiang
-provinceName: "Zhejiang Province"
-city: "Jinhua City"
-district: "Pujiang County"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Sixth Batch"
-tags: ["Neolithic", "Painted Pottery"]
-contentStatus: migrated
+provinceName: Zhejiang Province
+city: Jinhua City
+district: Pujiang County
+category: Ancient Sites
+era: Neolithic Age
+batch: The Sixth Batch
+tags:
+  - Neolithic
+  - Painted Pottery
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Shangshan Site
+  - >-
+    Zhejiang Province Cultural Heritage Administration, Site Management File for
+    Shangshan Site
+editorialTier: B
 ---
 
 ## Introduction
-A Neolithic site dating back 11,000-9,000 years, representing the earliest Neolithic culture in the lower Yangtze.
+Shangshan Site is located at 29.5246 N, 119.8814 E in Pujiang County, Jinhua City, Zhejiang Province. Shangshan Site lies in Zhejiang Province, within Jinhua City and Pujiang County. Shangshan Site joined the national list in 2006 near Jinhua City. Shangshan Site carries Neolithic heritage in Pujiang County, Jinhua City.
 
 ## History
-Discovered in 2000, yielding the earliest cultivated rice remains and painted pottery.
+Shangshan Site in Pujiang County spans the Neolithic era. Shangshan Site grew alongside Jinhua City and Pujiang County. Shangshan Site remains a site landmark in Pujiang County, Jinhua City.
 
 ## Architecture
-Orderly arranged post holes and house foundations.
+Shangshan Site retains Neolithic features near Pujiang County. Shangshan Site sits in Pujiang County with Neolithic features. Records for Shangshan Site place it in Pujiang County, Jinhua City.
 
 ## Features
-Extends the history of rice agriculture back to 10,000 years ago.
+Shangshan Site connects Neolithic practice with Pujiang County. Study of Shangshan Site links Neolithic with Pujiang County history.

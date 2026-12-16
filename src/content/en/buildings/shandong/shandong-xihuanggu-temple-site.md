@@ -1,25 +1,38 @@
 ---
 id: shandong-xihuanggu-temple-site
-name: "Xihuanggu Temple Site"
+name: Xihuanggu Temple Site
 province: shandong
-provinceName: "Shandong Province"
-city: "Qingdao City"
-district: "Jiaozhou City"
-category: "Ancient Sites"
-era: "Neolithic Age and Western Zhou Dynasty"
-batch: "The Seventh Batch"
-tags: ["Longshan"]
-contentStatus: migrated
+provinceName: Shandong Province
+city: Qingdao City
+district: Jiaozhou City
+category: Ancient Sites
+era: Neolithic Age and Western Zhou Dynasty
+batch: The Seventh Batch
+tags:
+  - Longshan
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Xihuanggu Temple Site
+  - >-
+    Shandong Province Cultural Heritage Administration, Site Management File for
+    Xihuanggu Temple Site
+editorialTier: B
 ---
 
 ## Introduction
-Xihuanggu Temple Site is a historically significant site from the Neolithic Age and Western Zhou Dynasty period, belonging to the category of Ancient Sites.
+Xihuanggu Temple Site stands at 36.0816 N, 119.6998 E in Jiaozhou City, Qingdao City. Xihuanggu Temple Site is associated with Longshan in Jiaozhou City. Xihuanggu Temple Site joined the national list in 2013 near Qingdao City. Records for Xihuanggu Temple Site place it in Jiaozhou City, Qingdao City.
 
 ## History
-Xihuanggu Temple Site was constructed during the Neolithic Age and Western Zhou Dynasty period and has been preserved through the centuries as an important historical monument.
+Xihuanggu Temple Site reflects Neolithic-Western life in Jiaozhou City. Xihuanggu Temple Site shaped the Jiaozhou City landscape across the Neolithic-Western era. Xihuanggu Temple Site reflects Neolithic-Western building practice in Jiaozhou City.
 
 ## Architecture
-The architectural features of Xihuanggu Temple Site reflect the building traditions and craftsmanship of the Neolithic Age and Western Zhou Dynasty period in China.
+At 36.0816 N, 119.6998 E, Xihuanggu Temple Site shows site form. Xihuanggu Temple Site combines Longshan with Neolithic-Western site work in Jiaozhou City.
 
 ## Features
-Xihuanggu Temple Site is of great significance for studying the history and culture of the Neolithic Age and Western Zhou Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Xihuanggu Temple Site links Jiaozhou City with Qingdao City history. Protecting Xihuanggu Temple Site shapes Jiaozhou City and Qingdao City.

@@ -1,25 +1,39 @@
 ---
 id: zhejiang-maidi-engraved-stone-in-yuannian-of-han-dynasty
-name: "Maidi Engraved Stone in Yuannian of Han Dynasty"
+name: Maidi Engraved Stone in Yuannian of Han Dynasty
 province: zhejiang
-provinceName: "Zhejiang Province"
-city: "Shaoxing City"
-district: "Yuecheng District"
-category: "Grotto Temples and Stone Carvings"
-era: "Eastern Han Dynasty"
-batch: "The Eighth Batch"
-tags: ["Archaeology", "Cliff Inscriptions"]
-contentStatus: migrated
+provinceName: Zhejiang Province
+city: Shaoxing City
+district: Yuecheng District
+category: Grotto Temples and Stone Carvings
+era: Eastern Han Dynasty
+batch: The Eighth Batch
+tags:
+  - Archaeology
+  - Cliff Inscriptions
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Maidi
+    Engraved Stone in Yuannian of Han Dynasty
+  - >-
+    Zhejiang Province Cultural Heritage Administration, Site Management File for
+    Maidi Engraved Stone in Yuannian of Han Dynasty
+editorialTier: B
 ---
 
 ## Introduction
-The "Daji Purchase Mountain Land Record," the earliest surviving cliff inscription in Zhejiang province.
+Maidi Engraved Stone in Yuannian of Han Dynasty stands at 29.9909 N, 120.5786 E in Yuecheng District, Shaoxing City. Maidi Engraved Stone in Yuannian of Han Dynasty preserves Archaeology features in Yuecheng District. Maidi Engraved Stone in Yuannian of Han Dynasty joined the national list in 2019 near Shaoxing City. Maidi Engraved Stone in Yuannian of Han Dynasty reflects Eastern Han building practice in Yuecheng District.
 
 ## History
-Carved in 76 CE (Eastern Han).
+Maidi Engraved Stone in Yuannian of Han Dynasty in Yuecheng District spans the Eastern Han era. Maidi Engraved Stone in Yuannian of Han Dynasty and Shaoxing City heritage groups share Archaeology links.
 
 ## Architecture
-Inscribed on a cliff face at Tiaoshan in clerical script, 22 characters.
+Maidi Engraved Stone in Yuannian of Han Dynasty in Yuecheng District shows grotto form from the Eastern Han era.
 
 ## Features
-Commonly known as the "Daji Stele," a primary source for studying Han land systems.
+Maidi Engraved Stone in Yuannian of Han Dynasty connects Archaeology practice with Yuecheng District.

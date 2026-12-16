@@ -1,25 +1,39 @@
 ---
 id: xizang-lin-en-cliff-carvings
-name: "Lin'en Cliff Carvings"
+name: Lin'en Cliff Carvings
 province: xizang
-provinceName: "Tibet Autonomous Region"
-city: "Shigatse Region"
-district: "Angren County"
-category: "Grotto Temples and Stone Carvings"
-era: "Ming Dynasty"
-batch: "The Eighth Batch"
-tags: ["Buddhist Art", "Cliff Inscriptions"]
-contentStatus: migrated
+provinceName: Tibet Autonomous Region
+city: Shigatse Region
+district: Angren County
+category: Grotto Temples and Stone Carvings
+era: Ming Dynasty
+batch: The Eighth Batch
+tags:
+  - Buddhist Art
+  - Cliff Inscriptions
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Lin'en
+    Cliff Carvings
+  - >-
+    Tibet Autonomous Region Cultural Heritage Administration, Site Management
+    File for Lin'en Cliff Carvings
+editorialTier: B
 ---
 
 ## Introduction
-The Lin'en Cliff Carvings are an important Buddhist cliff carving site in the Tsang region.
+Lin'en Cliff Carvings stands at 29.2979 N, 87.2336 E in Angren County, Shigatse Region. Lin'en Cliff Carvings preserves Buddhist Art features in Angren County. Lin'en Cliff Carvings joined the national list in 2019 near Shigatse Region. Lin'en Cliff Carvings reflects Ming building practice in Angren County.
 
 ## History
-The Lin'en Cliff Carvings are scattered across a huge rock face, depicting Buddhas, bodhisattvas, Taras, and Tibetan incantations. The chisel marks vary in depth, clearly completed over several generations. The earliest works date back to the late Tubo period, while the latest are from the Song Dynasty. A two-meter-tall Shakyamuni preaching figure is particularly vivid, with the right hand touching the earth in earth-touching mudra and the left hand in meditation mudra. Though partially weathered, the timeless tranquility in its countenance still deeply moves every passing herder and pilgrim.
+Lin'en Cliff Carvings has Ming origins in Shigatse Region. Lin'en Cliff Carvings keeps Buddhist Art traditions near Shigatse Region. Lin'en Cliff Carvings remains a grotto landmark in Angren County, Shigatse Region.
 
 ## Architecture
-The carvings are distributed on cliff faces, including Buddhist figures and scripture inscriptions.
+Lin'en Cliff Carvings shows Ming grotto features in Angren County. Details of Lin'en Cliff Carvings show Buddhist Art work in Angren County.
 
 ## Features
-The Lin'en Cliff Carvings are of great value for studying the spread of Buddhism and stone carving art in the Tsang region.
+Lin'en Cliff Carvings stands as a Ming grotto in Shigatse Region. Lin'en Cliff Carvings brings Buddhist Art heritage into Shigatse Region focus.

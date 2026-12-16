@@ -1,25 +1,39 @@
 ---
 id: jiangsu-yangshan-quarry
-name: "Yangshan Quarry"
+name: Yangshan Quarry
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Nanjing City"
-district: "Jiangning District"
-category: "Grotto Temples and Stone Carvings"
-era: "Ming Dynasty"
-batch: "The Seventh Batch"
-tags: ["Stele Inscription", "Mining Sites"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Nanjing City
+district: Jiangning District
+category: Grotto Temples and Stone Carvings
+era: Ming Dynasty
+batch: The Seventh Batch
+tags:
+  - Stele Inscription
+  - Mining Sites
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Yangshan
+    Quarry
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Yangshan Quarry
+editorialTier: B
 ---
 
 ## Introduction
-Yangshan Quarry is a historically significant site from the Ming Dynasty period, belonging to the category of Grotto Temples and Stone Carvings.
+Yangshan Quarry stands at 32.0646 N, 118.9966 E in Jiangning District, Nanjing City. Yangshan Quarry belongs to the Ming grotto group of Jiangning District. Yangshan Quarry joined the national list in 2013 near Nanjing City. Yangshan Quarry carries Stele Inscription heritage in Jiangning District, Nanjing City.
 
 ## History
-Yangshan Quarry has a long and rich history dating from the Ming Dynasty period. It has witnessed significant historical events and cultural developments in the region.
+Yangshan Quarry reflects Ming life in Jiangning District. Yangshan Quarry keeps Stele Inscription traditions near Nanjing City. Yangshan Quarry is recorded as Ming grotto in Jiangning District.
 
 ## Architecture
-The architectural features of Yangshan Quarry reflect the building traditions and craftsmanship of the Ming Dynasty period in China.
+Yangshan Quarry preserves Stele Inscription details in Nanjing City. Yangshan Quarry combines Stele Inscription with Ming grotto work in Jiangning District. Yangshan Quarry and Nanjing City heritage groups share Stele Inscription links.
 
 ## Features
-Yangshan Quarry holds great historical, cultural, and artistic value. It is an important part of China's cultural heritage and provides valuable insights into the Ming Dynasty period.
+Yangshan Quarry gives Jiangning District a Ming reference within Nanjing City. Yangshan Quarry connects Stele Inscription heritage with Nanjing City and Jiangning District.

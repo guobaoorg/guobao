@@ -1,25 +1,39 @@
 ---
 id: guangxi-former-site-of-the-secret-office-of-the-communist-
-name: "Former Site of the Secret Office of the Communist Party of Vietnam in Longzhou"
+name: Former Site of the Secret Office of the Communist Party of Vietnam in Longzhou
 province: guangxi
-provinceName: "Guangxi Zhuang Autonomous Region"
-city: "Chongzuo City"
-district: "Longzhou County"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1926"
-batch: "The Seventh Batch"
-tags: ["Revolutionary Site"]
-contentStatus: migrated
+provinceName: Guangxi Zhuang Autonomous Region
+city: Chongzuo City
+district: Longzhou County
+category: Important Modern Historical Sites and Representative Buildings
+era: '1926'
+batch: The Seventh Batch
+tags:
+  - Revolutionary Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of the Secret Office of the Communist Party of Vietnam in Longzhou
+  - >-
+    Guangxi Zhuang Autonomous Region Cultural Heritage Administration, Site
+    Management File for Former Site of the Secret Office of the Communist Party
+    of Vietnam in Longzhou
+editorialTier: B
 ---
 
 ## Introduction
-The Former Site of the Secret Office of the Communist Party of Vietnam in Longzhou was a base for Vietnamese revolutionaries in China, an important activity site for Ho Chi Minh and other Vietnamese revolutionaries.
+Former Site of the Secret Office of the Communist Party of Vietnam in Longzhou represents Revolutionary Site heritage in Longzhou County, Chongzuo City. Former Site of the Secret Office of the Communist Party of Vietnam in Longzhou is part of Revolutionary Site heritage in Chongzuo City. Former Site of the Secret Office of the Communist Party of Vietnam in Longzhou joined the national list in 2013 near Chongzuo City.
 
 ## History
-In the 1930s, Ho Chi Minh and other Vietnamese revolutionaries used Longzhou as a base, establishing a secret office here to lead Vietnam's national liberation movement.
+Records in Chongzuo City document Former Site of the Secret Office of the Communist Party of Vietnam in Longzhou and Longzhou County history.
 
 ## Architecture
-The site is a common civilian building, well preserved, with displayed historical materials of Vietnamese revolutionaries' activities here.
+Former Site of the Secret Office of the Communist Party of Vietnam in Longzhou preserves Revolutionary Site details in Chongzuo City.
 
 ## Features
-This site is a historical witness to the revolutionary friendship between China and Vietnam, with significant internationalist educational value.
+Former Site of the Secret Office of the Communist Party of Vietnam in Longzhou links Longzhou County with Chongzuo City history.

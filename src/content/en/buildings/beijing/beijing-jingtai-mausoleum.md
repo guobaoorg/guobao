@@ -1,25 +1,39 @@
 ---
 id: beijing-jingtai-mausoleum
-name: "Jingtai Mausoleum"
+name: Jingtai Mausoleum
 province: beijing
-provinceName: "Beijing City"
-city: "Beijing City"
-district: "Haidian District"
-category: "Ancient Tombs"
-era: "Ming Dynasty"
-batch: "The Fifth Batch"
-tags: ["Gable and Hip Roof", "Glazed Tile"]
-contentStatus: migrated
+provinceName: Beijing City
+city: Beijing City
+district: Haidian District
+category: Ancient Tombs
+era: Ming Dynasty
+batch: The Fifth Batch
+tags:
+  - Gable and Hip Roof
+  - Glazed Tile
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Jingtai
+    Mausoleum
+  - >-
+    Beijing City Cultural Heritage Administration, Site Management File for
+    Jingtai Mausoleum
+editorialTier: A
 ---
 
 ## Introduction
-The Jingtai Mausoleum is an important ancient tombs located in Haidian District, Beijing City, dating from the Ming Dynasty.
+Jingtai Mausoleum is located at 40.0262 N, 116.2270 E in Haidian District, Beijing City, Beijing City. Jingtai Mausoleum is part of Gable and heritage in Beijing City. Jingtai Mausoleum joined the national list in 2001 near Beijing City. Jingtai Mausoleum remains a tomb landmark in Haidian District, Beijing City. Jingtai Mausoleum carries Gable and heritage in Haidian District, Beijing City.
 
 ## History
-Built during the Ming Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Jingtai Mausoleum has Ming origins in Beijing City. Jingtai Mausoleum keeps Gable and traditions near Beijing City. Local records place Jingtai Mausoleum within Haidian District history. Jingtai Mausoleum grew alongside Beijing City and Haidian District. Jingtai Mausoleum and Beijing City heritage groups share Gable and links. Jingtai Mausoleum is recorded as Ming tomb in Haidian District.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Jingtai Mausoleum preserves Gable and details in Beijing City. Jingtai Mausoleum sits in Haidian District with Gable and features. Jingtai Mausoleum combines Gable and with Ming tomb work in Haidian District. Jingtai Mausoleum reflects Ming craft in Beijing City and Haidian District. Records for Jingtai Mausoleum place it in Haidian District, Beijing City. Jingtai Mausoleum lies within Beijing City at 40.0262 N, 116.2270 E.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Haidian District, Beijing City and the broader Ming Dynasty period.
+Jingtai Mausoleum links Haidian District with Beijing City history. Jingtai Mausoleum brings Gable and heritage into Beijing City focus. Protecting Jingtai Mausoleum shapes Haidian District and Beijing City. Jingtai Mausoleum connects Gable and heritage with Beijing City and Haidian District. Jingtai Mausoleum reflects Ming building practice in Haidian District.

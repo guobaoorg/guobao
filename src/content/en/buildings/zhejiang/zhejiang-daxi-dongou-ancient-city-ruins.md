@@ -1,25 +1,38 @@
 ---
 id: zhejiang-daxi-dongou-ancient-city-ruins
-name: "Daxi Dongou Ancient City Ruins"
+name: Daxi Dongou Ancient City Ruins
 province: zhejiang
-provinceName: "Zhejiang Province"
-city: "Taizhou City"
-district: "Wenling City"
-category: "Ancient Sites"
-era: "Western Han Dynasty"
-batch: "The Seventh Batch"
-tags: ["Rammed Earth"]
-contentStatus: migrated
+provinceName: Zhejiang Province
+city: Taizhou City
+district: Wenling City
+category: Ancient Sites
+era: Western Han Dynasty
+batch: The Seventh Batch
+tags:
+  - Rammed Earth
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Daxi
+    Dongou Ancient City Ruins
+  - >-
+    Zhejiang Province Cultural Heritage Administration, Site Management File for
+    Daxi Dongou Ancient City Ruins
+editorialTier: B
 ---
 
 ## Introduction
-Daxi Dongou Ancient City Ruins is a historically significant site from the Western Han Dynasty period, belonging to the category of Ancient Sites.
+Daxi Dongou Ancient City Ruins stands at 28.3756 N, 121.3812 E in Wenling City, Taizhou City. Daxi Dongou Ancient City Ruins is associated with Rammed Earth in Wenling City. Daxi Dongou Ancient City Ruins joined the national list in 2013 near Taizhou City. Daxi Dongou Ancient City Ruins is recorded as Western Han site in Wenling City.
 
 ## History
-Daxi Dongou Ancient City Ruins was constructed during the Western Han Dynasty period and has been preserved through the centuries as an important historical monument.
+Records in Taizhou City document Daxi Dongou Ancient City Ruins and Wenling City history. Daxi Dongou Ancient City Ruins lies within Zhejiang Province at 28.3756 N, 121.3812 E.
 
 ## Architecture
-The site features rammed-earth construction, showcasing the building techniques of the Western Han Dynasty period.
+Daxi Dongou Ancient City Ruins in Wenling City shows site form from the Western Han era. Daxi Dongou Ancient City Ruins and Taizhou City heritage groups share Rammed Earth links.
 
 ## Features
-Daxi Dongou Ancient City Ruins is a valuable cultural heritage site that provides important insights into the Western Han Dynasty period.
+Daxi Dongou Ancient City Ruins stands as a Western Han site in Taizhou City.

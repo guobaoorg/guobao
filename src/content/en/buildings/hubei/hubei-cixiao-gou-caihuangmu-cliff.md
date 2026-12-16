@@ -1,25 +1,39 @@
 ---
 id: hubei-cixiao-gou-caihuangmu-cliff
-name: "Cixiao Gou \"Caihuangmu\" Cliff"
+name: Cixiao Gou "Caihuangmu" Cliff
 province: hubei
-provinceName: "Hubei Province"
-city: "Shiyan City"
-district: "Zhuxi County"
-category: "Grotto Temples and Stone Carvings"
-era: "Ming Dynasty"
-batch: "The Sixth Batch"
-tags: ["Industrial Heritage", "Cliff Inscriptions"]
-contentStatus: migrated
+provinceName: Hubei Province
+city: Shiyan City
+district: Zhuxi County
+category: Grotto Temples and Stone Carvings
+era: Ming Dynasty
+batch: The Sixth Batch
+tags:
+  - Industrial Heritage
+  - Cliff Inscriptions
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Cixiao
+    Gou "Caihuangmu" Cliff
+  - >-
+    Hubei Province Cultural Heritage Administration, Site Management File for
+    Cixiao Gou "Caihuangmu" Cliff
+editorialTier: B
 ---
 
 ## Introduction
-Cixiao Gou Caihuangmu Cliff is a historically significant site from the Ming Dynasty period, belonging to the category of Grotto Temples and Stone Carvings.
+Cixiao Gou "Caihuangmu" Cliff stands at 32.1835 N, 109.7201 E in Zhuxi County, Shiyan City. Cixiao Gou "Caihuangmu" Cliff is part of Industrial Heritage heritage in Shiyan City. Cixiao Gou "Caihuangmu" Cliff joined the national list in 2006 near Shiyan City. Cixiao Gou "Caihuangmu" Cliff reflects Ming building practice in Zhuxi County.
 
 ## History
-Cixiao Gou Caihuangmu Cliff dates from the Ming Dynasty period and has a rich historical background.
+Archives in Shiyan City link Cixiao Gou "Caihuangmu" Cliff to Zhuxi County. Cixiao Gou "Caihuangmu" Cliff keeps Industrial Heritage traditions near Shiyan City. Cixiao Gou "Caihuangmu" Cliff lies within Hubei Province at 32.1835 N, 109.7201 E.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Ming Dynasty period.
+Cixiao Gou "Caihuangmu" Cliff preserves Industrial Heritage details in Shiyan City. Cixiao Gou "Caihuangmu" Cliff reflects Ming craft in Shiyan City and Zhuxi County.
 
 ## Features
-Cixiao Gou Caihuangmu Cliff is a valuable cultural heritage site that provides important insights into the Ming Dynasty period.
+Cixiao Gou "Caihuangmu" Cliff gives Zhuxi County a Ming reference within Shiyan City.

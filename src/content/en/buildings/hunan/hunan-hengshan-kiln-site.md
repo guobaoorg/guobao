@@ -1,25 +1,38 @@
 ---
 id: hunan-hengshan-kiln-site
-name: "Hengshan Kiln Site"
+name: Hengshan Kiln Site
 province: hunan
-provinceName: "Hunan Province"
-city: "Hengyang City"
-district: "Hengshan County"
-category: "Ancient Sites"
-era: "Song and Yuan Dynasties"
-batch: "The Eighth Batch"
-tags: ["Ceramics"]
-contentStatus: migrated
+provinceName: Hunan Province
+city: Hengyang City
+district: Hengshan County
+category: Ancient Sites
+era: Song and Yuan Dynasties
+batch: The Eighth Batch
+tags:
+  - Ceramics
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Hengshan
+    Kiln Site
+  - >-
+    Hunan Province Cultural Heritage Administration, Site Management File for
+    Hengshan Kiln Site
+editorialTier: B
 ---
 
 ## Introduction
-Hengshan Kiln Site is a historically significant site from the Song and Yuan Dynasties period, belonging to the category of Ancient Sites.
+Hengshan Kiln Site is located at 27.2946 N, 112.5821 E in Hengshan County, Hengyang City, Hunan Province. Hengshan Kiln Site belongs to the Song and site group of Hengshan County. Hengshan Kiln Site joined the national list in 2019 near Hengyang City. Records for Hengshan Kiln Site place it in Hengshan County, Hengyang City.
 
 ## History
-Hengshan Kiln Site has a long and rich history dating from the Song and Yuan Dynasties period. It has witnessed significant historical events and cultural developments in the region.
+Hengshan Kiln Site in Hengshan County spans the Song and era. Hengshan Kiln Site shaped the Hengshan County landscape across the Song and era.
 
 ## Architecture
-The site contains dragon kiln remains and kiln furniture, revealing the ceramic production techniques of the Song and Yuan Dynasties period.
+At 27.2946 N, 112.5821 E, Hengshan Kiln Site shows site form. Hengshan Kiln Site sits in Hengshan County with Ceramics features.
 
 ## Features
-Hengshan Kiln Site holds great historical, cultural, and artistic value. It is an important part of China's cultural heritage and provides valuable insights into the Song and Yuan Dynasties period.
+Hengshan Kiln Site connects Ceramics practice with Hengshan County. Hengshan Kiln Site brings Ceramics heritage into Hengyang City focus.

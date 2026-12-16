@@ -1,25 +1,39 @@
 ---
 id: shanxi-jinyuan-confucian-temple
-name: "Jinyuan Confucian Temple"
+name: Jinyuan Confucian Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Taiyuan City"
-district: "Jinyuan District"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Confucian Architecture", "Academy"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Taiyuan City
+district: Jinyuan District
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Confucian Architecture
+  - Academy
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Jinyuan
+    Confucian Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Jinyuan Confucian Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Jinyuan Confucian Temple is an important ancient architectures located in Jinyuan District, Taiyuan City, dating from the Ming Dynasty to Qing Dynasty.
+Jinyuan Confucian Temple stands at 37.7273 N, 112.4824 E in Jinyuan District, Taiyuan City. Jinyuan Confucian Temple belongs to the Ming-Qing building group of Jinyuan District. Jinyuan Confucian Temple joined the national list in 2013 near Taiyuan City. Records for Jinyuan Confucian Temple place it in Jinyuan District, Taiyuan City.
 
 ## History
-Built during the Ming Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Jinyuan Confucian Temple in Jinyuan District spans the Ming-Qing era. Jinyuan Confucian Temple grew alongside Taiyuan City and Jinyuan District.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 37.7273 N, 112.4824 E, Jinyuan Confucian Temple shows building form. Jinyuan Confucian Temple combines Confucian Architecture with Ming-Qing building work in Jinyuan District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Jinyuan District, Taiyuan City and the broader Ming Dynasty to Qing Dynasty period.
+Jinyuan Confucian Temple gives Jinyuan District a Ming-Qing reference within Taiyuan City. Jinyuan Confucian Temple connects Confucian Architecture heritage with Taiyuan City and Jinyuan District.

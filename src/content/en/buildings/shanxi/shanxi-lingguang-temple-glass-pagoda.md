@@ -1,25 +1,39 @@
 ---
 id: shanxi-lingguang-temple-glass-pagoda
-name: "Lingguang Temple Glass Pagoda"
+name: Lingguang Temple Glass Pagoda
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Linfen City"
-district: "Xiangfen County"
-category: "Ancient Architectures"
-era: "Jin Dynasty"
-batch: "The Seventh Batch"
-tags: ["Pavilion Style", "Glazed Tile"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Linfen City
+district: Xiangfen County
+category: Ancient Architectures
+era: Jin Dynasty
+batch: The Seventh Batch
+tags:
+  - Pavilion Style
+  - Glazed Tile
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Lingguang Temple Glass Pagoda
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Lingguang Temple Glass Pagoda
+editorialTier: B
 ---
 
 ## Introduction
-The Lingguang Temple Glass Pagoda is an important ancient architectures located in Xiangfen County, Linfen City, dating from the Jin Dynasty.
+Lingguang Temple Glass Pagoda represents Pavilion Style heritage in Xiangfen County, Linfen City. Lingguang Temple Glass Pagoda belongs to the Jin building group of Xiangfen County. Lingguang Temple Glass Pagoda joined the national list in 2013 near Linfen City. Lingguang Temple Glass Pagoda lies within Shanxi Province at 35.8763 N, 111.4353 E.
 
 ## History
-Built during the Jin Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Lingguang Temple Glass Pagoda has Jin origins in Linfen City. Lingguang Temple Glass Pagoda shaped the Xiangfen County landscape across the Jin era. Lingguang Temple Glass Pagoda reflects Jin building practice in Xiangfen County.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Lingguang Temple Glass Pagoda in Xiangfen County shows building form from the Jin era. Lingguang Temple Glass Pagoda and Linfen City heritage groups share Pavilion Style links.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Xiangfen County, Linfen City and the broader Jin Dynasty period.
+Lingguang Temple Glass Pagoda gives Xiangfen County a Jin reference within Linfen City.

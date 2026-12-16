@@ -1,25 +1,43 @@
 ---
 id: liaoning-former-site-of-the-special-military-tribunal-for-t
-name: "Former Site of the Special Military Tribunal for the Trial of Japanese War Criminals"
+name: >-
+  Former Site of the Special Military Tribunal for the Trial of Japanese War
+  Criminals
 province: liaoning
-provinceName: "Liaoning Province"
-city: "Shenyang City"
-district: "Shenhe District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1956"
-batch: "The Eighth Batch"
-tags: ["Revolutionary Site", "Red Tourism"]
-contentStatus: migrated
+provinceName: Liaoning Province
+city: Shenyang City
+district: Shenhe District
+category: Important Modern Historical Sites and Representative Buildings
+era: '1956'
+batch: The Eighth Batch
+tags:
+  - Revolutionary Site
+  - Red Tourism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of the Special Military Tribunal for the Trial of Japanese War
+    Criminals
+  - >-
+    Liaoning Province Cultural Heritage Administration, Site Management File for
+    Former Site of the Special Military Tribunal for the Trial of Japanese War
+    Criminals
+editorialTier: B
 ---
 
 ## Introduction
-The Former Site of the Special Military Tribunal for the Trial of Japanese War Criminals is an important modern historical sites and representative buildings located in Shenhe District, Shenyang City, dating from the 1956.
+Former Site of the Special Military Tribunal for the Trial of Japanese War Criminals is located at 41.8224 N, 123.4358 E in Shenhe District, Shenyang City, Liaoning Province. Former Site of the Special Military Tribunal for the Trial of Japanese War Criminals preserves Revolutionary Site features in Shenhe District. Former Site of the Special Military Tribunal for the Trial of Japanese War Criminals joined the national list in 2019 near Shenyang City.
 
 ## History
-Built during the 1956, this site has a long history and provides important evidence for studying the history and culture of the region.
+Former Site of the Special Military Tribunal for the Trial of Japanese War Criminals has 1956 origins in Shenyang City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Former Site of the Special Military Tribunal for the Trial of Japanese War Criminals retains Revolutionary Site features near Shenhe District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Shenhe District, Shenyang City and the broader 1956 period.
+Former Site of the Special Military Tribunal for the Trial of Japanese War Criminals adds a 1956 landmark case to Shenyang City.

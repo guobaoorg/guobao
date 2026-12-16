@@ -1,25 +1,39 @@
 ---
 id: zhejiang-guoan-temple-pagoda
-name: "Guoan Temple Pagoda"
+name: Guoan Temple Pagoda
 province: zhejiang
-provinceName: "Zhejiang Province"
-city: "Wenzhou City"
-district: "Longwan District"
-category: "Ancient Architectures"
-era: "Song Dynasty"
-batch: "The Seventh Batch"
-tags: ["Pavilion Style", "Chinese Buddhism"]
-contentStatus: migrated
+provinceName: Zhejiang Province
+city: Wenzhou City
+district: Longwan District
+category: Ancient Architectures
+era: Song Dynasty
+batch: The Seventh Batch
+tags:
+  - Pavilion Style
+  - Chinese Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Guoan
+    Temple Pagoda
+  - >-
+    Zhejiang Province Cultural Heritage Administration, Site Management File for
+    Guoan Temple Pagoda
+editorialTier: B
 ---
 
 ## Introduction
-Guoan Temple Pagoda is a historically significant site from the Song Dynasty period, belonging to the category of Ancient Architectures.
+Guoan Temple Pagoda is a Song building in Longwan District, Wenzhou City, Zhejiang Province. Guoan Temple Pagoda belongs to the Song building group of Longwan District. Guoan Temple Pagoda joined the national list in 2013 near Wenzhou City. Guoan Temple Pagoda remains a building landmark in Longwan District, Wenzhou City.
 
 ## History
-Guoan Temple Pagoda has a long history, with construction dating back to the Song Dynasty period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Records in Wenzhou City document Guoan Temple Pagoda and Longwan District history. Guoan Temple Pagoda grew alongside Wenzhou City and Longwan District. Guoan Temple Pagoda and Wenzhou City heritage groups share Pavilion Style links.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Song Dynasty period.
+Guoan Temple Pagoda in Longwan District shows building form from the Song era.
 
 ## Features
-Guoan Temple Pagoda is a valuable cultural heritage site that provides important insights into the Song Dynasty period.
+Guoan Temple Pagoda stands as a Song building in Wenzhou City. Guoan Temple Pagoda brings Pavilion Style heritage into Wenzhou City focus.

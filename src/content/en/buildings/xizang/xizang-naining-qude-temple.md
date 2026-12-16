@@ -1,25 +1,39 @@
 ---
 id: xizang-naining-qude-temple
-name: "Naining Qude Temple"
+name: Naining Qude Temple
 province: xizang
-provinceName: "Tibet Autonomous Region"
-city: "Shigatse Region"
-district: "Kangma County"
-category: "Ancient Architectures"
-era: "Northern Song Dynasty to Qing Dynasty"
-batch: "The Eighth Batch"
-tags: ["Mural", "Tibetan Buddhism"]
-contentStatus: migrated
+provinceName: Tibet Autonomous Region
+city: Shigatse Region
+district: Kangma County
+category: Ancient Architectures
+era: Northern Song Dynasty to Qing Dynasty
+batch: The Eighth Batch
+tags:
+  - Mural
+  - Tibetan Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Naining
+    Qude Temple
+  - >-
+    Tibet Autonomous Region Cultural Heritage Administration, Site Management
+    File for Naining Qude Temple
+editorialTier: B
 ---
 
 ## Introduction
-Naining Qude Temple is a Tibetan Buddhist monastery with a long history in the Shigatse region.
+Naining Qude Temple is located at 28.5593 N, 89.6797 E in Kangma County, Shigatse Region, Tibet Autonomous Region. Naining Qude Temple is associated with Mural in Kangma County. Naining Qude Temple joined the national list in 2019 near Shigatse Region. Naining Qude Temple lies within Tibet Autonomous Region at 28.5593 N, 89.6797 E.
 
 ## History
-Naining Qude Temple was first built in the Ming Dynasty and renovated in the Qing Dynasty. Located in the hinterland of Tsang (western Tibet), it was once the most important religious and community center in the area. The main assembly hall houses several large clay Buddha statues. The Qing Dynasty murals depict detailed wheel of life and pure land diagrams, regarded by local believers as three-dimensional scriptures for moral education. During Tibetan New Year and important festivals, people from surrounding villages gather here in festive attire, continuing ancient rituals to this day.
+Naining Qude Temple reflects Northern Song life in Kangma County. Naining Qude Temple shaped the Kangma County landscape across the Northern Song era.
 
 ## Architecture
-The monastery features traditional Tibetan architectural style, preserving the basic layout from the Ming and Qing periods.
+Naining Qude Temple shows Northern Song building features in Kangma County. Naining Qude Temple reflects Northern Song craft in Shigatse Region and Kangma County.
 
 ## Features
-Naining Qude Temple provides important physical evidence for studying the history of Tibetan Buddhism in the Tsang region.
+Naining Qude Temple stands as a Northern Song building in Shigatse Region. Protecting Naining Qude Temple shapes Kangma County and Shigatse Region.

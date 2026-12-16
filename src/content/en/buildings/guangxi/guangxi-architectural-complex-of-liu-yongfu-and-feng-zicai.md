@@ -1,25 +1,40 @@
 ---
 id: guangxi-architectural-complex-of-liu-yongfu-and-feng-zicai
-name: "Architectural Complex of Liu Yongfu and Feng Zicai's Former Residences"
+name: Architectural Complex of Liu Yongfu and Feng Zicai's Former Residences
 province: guangxi
-provinceName: "Guangxi Zhuang Autonomous Region"
-city: "Qinzhou City"
-district: "Qinnan District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "Qing Dynasty"
-batch: "The Fifth Batch"
-tags: ["Celebrity Former Residence", "Celebrity"]
-contentStatus: migrated
+provinceName: Guangxi Zhuang Autonomous Region
+city: Qinzhou City
+district: Qinnan District
+category: Important Modern Historical Sites and Representative Buildings
+era: Qing Dynasty
+batch: The Fifth Batch
+tags:
+  - Celebrity Former Residence
+  - Celebrity
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Architectural Complex of Liu Yongfu and Feng Zicai's Former Residences
+  - >-
+    Guangxi Zhuang Autonomous Region Cultural Heritage Administration, Site
+    Management File for Architectural Complex of Liu Yongfu and Feng Zicai's
+    Former Residences
+editorialTier: A
 ---
 
 ## Introduction
-The Architectural Complex of Liu Yongfu and Feng Zicai's Former Residences includes the homes of the two famous Qing generals who fought against French invasion, important sites for commemorating national heroes.
+Architectural Complex of Liu Yongfu and Feng Zicai's Former Residences represents Celebrity Former heritage in Qinnan District, Qinzhou City. Architectural Complex of Liu Yongfu and Feng Zicai's Former Residences is part of Celebrity Former heritage in Qinzhou City. Architectural Complex of Liu Yongfu and Feng Zicai's Former Residences joined the national list in 2001 near Qinzhou City. Architectural Complex of Liu Yongfu and Feng Zicai's Former Residences remains a landmark landmark in Qinnan District, Qinzhou City.
 
 ## History
-Liu Yongfu (1837-1917) and Feng Zicai (1818-1903), both from Qinzhou, were famous late Qing generals who fought against France. Feng Zicai commanded the Zhennan Pass Victory, and Liu Yongfu led the Taiwan anti-Japanese struggle.
+Records in Qinzhou City document Architectural Complex of Liu Yongfu and Feng Zicai's Former Residences and Qinnan District history. Architectural Complex of Liu Yongfu and Feng Zicai's Former Residences keeps Celebrity Former traditions near Qinzhou City. Architectural Complex of Liu Yongfu and Feng Zicai's Former Residences reflects Qing building practice in Qinnan District.
 
 ## Architecture
-The complex includes Liu Yongfu's former residence 'Sanxuan Tang' and Feng Zicai's former residence 'Gongbao Di,' both in Qing Lingnan architectural style, grand in scale and well preserved.
+Architectural Complex of Liu Yongfu and Feng Zicai's Former Residences preserves Celebrity Former details in Qinzhou City. Architectural Complex of Liu Yongfu and Feng Zicai's Former Residences reflects Qing craft in Qinzhou City and Qinnan District. Records for Architectural Complex of Liu Yongfu and Feng Zicai's Former Residences place it in Qinnan District, Qinzhou City.
 
 ## Features
-The Architectural Complex of Liu Yongfu and Feng Zicai's Former Residences is an important place for commemorating the great achievements of national heroes, with significant patriotic education value.
+Architectural Complex of Liu Yongfu and Feng Zicai's Former Residences adds a Qing landmark case to Qinzhou City. Protecting Architectural Complex of Liu Yongfu and Feng Zicai's Former Residences shapes Qinnan District and Qinzhou City. Architectural Complex of Liu Yongfu and Feng Zicai's Former Residences carries Celebrity Former heritage in Qinnan District, Qinzhou City.

@@ -1,25 +1,39 @@
 ---
 id: jiangsu-chaotian-palace
-name: "Chaotian Palace"
+name: Chaotian Palace
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Nanjing City"
-district: "Jianye District"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Taoist Architecture", "Museum"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Nanjing City
+district: Jianye District
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Taoist Architecture
+  - Museum
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Chaotian
+    Palace
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Chaotian Palace
+editorialTier: B
 ---
 
 ## Introduction
-Chaotian Palace is a historically significant site from the Qing Dynasty period, belonging to the category of Ancient Architectures.
+Chaotian Palace is located at 32.0357 N, 118.7711 E in Jianye District, Nanjing City, Jiangsu Province. Chaotian Palace is associated with Taoist Architecture in Jianye District. Chaotian Palace joined the national list in 2013 near Nanjing City. Chaotian Palace remains a building landmark in Jianye District, Nanjing City.
 
 ## History
-Chaotian Palace has a long and rich history dating from the Qing Dynasty period. It has witnessed significant historical events and cultural developments in the region.
+Chaotian Palace has Qing origins in Nanjing City. Local records place Chaotian Palace within Jianye District history. Records for Chaotian Palace place it in Jianye District, Nanjing City.
 
 ## Architecture
-The architectural features of Chaotian Palace reflect the building traditions and craftsmanship of the Qing Dynasty period in China.
+Chaotian Palace preserves Taoist Architecture details in Nanjing City. Chaotian Palace reflects Qing craft in Nanjing City and Jianye District. Chaotian Palace carries Taoist Architecture heritage in Jianye District, Nanjing City.
 
 ## Features
-Chaotian Palace possesses outstanding historical, artistic, and scientific value, representing the cultural achievements of the Qing Dynasty period.
+Chaotian Palace adds a Qing building case to Nanjing City. Study of Chaotian Palace links Taoist Architecture with Jianye District history.

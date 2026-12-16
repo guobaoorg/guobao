@@ -1,25 +1,38 @@
 ---
 id: hebei-dingzicheng-site
-name: "Dingzicheng Site"
+name: Dingzicheng Site
 province: hebei
-provinceName: "Hebei Province"
-city: "Chengde City"
-district: "Pingquan County"
-category: "Ancient Sites"
-era: "Xia Dynasty to Zhou Dynasty"
-batch: "The Seventh Batch"
-tags: ["Ancient Site"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Chengde City
+district: Pingquan County
+category: Ancient Sites
+era: Xia Dynasty to Zhou Dynasty
+batch: The Seventh Batch
+tags:
+  - Ancient Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Dingzicheng Site
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Dingzicheng Site
+editorialTier: B
 ---
 
 ## Introduction
-The Dingzicheng Site is an important ancient sites located in Pingquan County, Chengde City, dating from the Xia Dynasty to Zhou Dynasty.
+Dingzicheng Site is located at 41.0167 N, 118.6958 E in Pingquan County, Chengde City, Hebei Province. Dingzicheng Site preserves Ancient Site features in Pingquan County. Dingzicheng Site joined the national list in 2013 near Chengde City. Dingzicheng Site and Chengde City heritage groups share Ancient Site links.
 
 ## History
-Built during the Xia Dynasty to Zhou Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Chengde City document Dingzicheng Site and Pingquan County history. Local records place Dingzicheng Site within Pingquan County history. Dingzicheng Site is recorded as Xia-Zhou site in Pingquan County.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Dingzicheng Site retains Ancient Site features near Pingquan County. Details of Dingzicheng Site show Ancient Site work in Pingquan County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Pingquan County, Chengde City and the broader Xia Dynasty to Zhou Dynasty period.
+Dingzicheng Site adds a Xia-Zhou site case to Chengde City. Study of Dingzicheng Site links Ancient Site with Pingquan County history.

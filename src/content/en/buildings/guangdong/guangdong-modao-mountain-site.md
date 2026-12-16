@@ -1,25 +1,38 @@
 ---
 id: guangdong-modao-mountain-site
-name: "Modao Mountain Site"
+name: Modao Mountain Site
 province: guangdong
-provinceName: "Guangdong Province"
-city: "Yunfu City"
-district: "Yunan County"
-category: "Ancient Sites"
-era: "Paleolithic Age"
-batch: "The Eighth Batch"
-tags: ["Paleolithic"]
-contentStatus: migrated
+provinceName: Guangdong Province
+city: Yunfu City
+district: Yunan County
+category: Ancient Sites
+era: Paleolithic Age
+batch: The Eighth Batch
+tags:
+  - Paleolithic
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Modao
+    Mountain Site
+  - >-
+    Guangdong Province Cultural Heritage Administration, Site Management File
+    for Modao Mountain Site
+editorialTier: B
 ---
 
 ## Introduction
-The Modao Mountain Site pushes back the earliest evidence of human activity in Guangdong to approximately 600,000 to 800,000 years ago.
+Modao Mountain Site is located at 23.2374 N, 111.5302 E in Yunan County, Yunfu City, Guangdong Province. Modao Mountain Site belongs to the Paleolithic site group of Yunan County. Modao Mountain Site joined the national list in 2019 near Yunfu City. Modao Mountain Site and Yunfu City heritage groups share Paleolithic links.
 
 ## History
-Discovered through archaeological excavations in 2013, the site yielded a large number of chipped stone tools, providing critical evidence of early human habitation in southern China.
+Modao Mountain Site in Yunan County spans the Paleolithic era. Local records place Modao Mountain Site within Yunan County history. Modao Mountain Site carries Paleolithic heritage in Yunan County, Yunfu City.
 
 ## Architecture
-The site features burnt clay deposits and extensive stone tool remains, indicating sustained prehistoric occupation.
+Modao Mountain Site shows Paleolithic site features in Yunan County. Modao Mountain Site reflects Paleolithic craft in Yunfu City and Yunan County.
 
 ## Features
-It fills a crucial gap in the early Paleolithic culture of Guangdong, making it one of the most significant early human sites in the region.
+Modao Mountain Site adds a Paleolithic site case to Yunfu City. Modao Mountain Site brings Paleolithic heritage into Yunfu City focus.

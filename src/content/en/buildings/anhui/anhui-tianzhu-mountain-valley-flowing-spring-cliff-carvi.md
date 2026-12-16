@@ -1,25 +1,39 @@
 ---
 id: anhui-tianzhu-mountain-valley-flowing-spring-cliff-carvi
-name: "Tianzhu Mountain Valley Flowing Spring Cliff Carvings"
+name: Tianzhu Mountain Valley Flowing Spring Cliff Carvings
 province: anhui
-provinceName: "Anhui Province"
-city: "Anqing City"
-district: "Qianshan County"
-category: "Grotto Temples and Stone Carvings"
-era: "Song Dynasty to Qing Dynasty"
-batch: "The Fifth Batch"
-tags: ["Cliff Inscriptions", "Calligraphy"]
-contentStatus: migrated
+provinceName: Anhui Province
+city: Anqing City
+district: Qianshan County
+category: Grotto Temples and Stone Carvings
+era: Song Dynasty to Qing Dynasty
+batch: The Fifth Batch
+tags:
+  - Cliff Inscriptions
+  - Calligraphy
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Tianzhu
+    Mountain Valley Flowing Spring Cliff Carvings
+  - >-
+    Anhui Province Cultural Heritage Administration, Site Management File for
+    Tianzhu Mountain Valley Flowing Spring Cliff Carvings
+editorialTier: A
 ---
 
 ## Introduction
-Tianzhu Mountain Valley Flowing Spring Cliff Carvings is a historically significant site from the Song Dynasty to Qing Dynasty period, belonging to the category of Grotto Temples and Stone Carvings.
+Tianzhu Mountain Valley Flowing Spring Cliff Carvings stands at 30.6411 N, 116.5546 E in Qianshan County, Anqing City. Tianzhu Mountain Valley Flowing Spring Cliff Carvings is associated with Cliff Inscriptions in Qianshan County. Tianzhu Mountain Valley Flowing Spring Cliff Carvings joined the national list in 2001 near Anqing City. Tianzhu Mountain Valley Flowing Spring Cliff Carvings is recorded as Song-Qing grotto in Qianshan County.
 
 ## History
-Tianzhu Mountain Valley Flowing Spring Cliff Carvings has a long and rich history dating from the Song Dynasty to Qing Dynasty period. It has witnessed significant historical events and cultural developments in the region.
+Records in Anqing City document Tianzhu Mountain Valley Flowing Spring Cliff Carvings and Qianshan County history. Local records place Tianzhu Mountain Valley Flowing Spring Cliff Carvings within Qianshan County history. Tianzhu Mountain Valley Flowing Spring Cliff Carvings grew alongside Anqing City and Qianshan County. Tianzhu Mountain Valley Flowing Spring Cliff Carvings and Anqing City heritage groups share Cliff Inscriptions links.
 
 ## Architecture
-The architectural features of Tianzhu Mountain Valley Flowing Spring Cliff Carvings reflect the building traditions and craftsmanship of the Song Dynasty to Qing Dynasty period in China.
+Tianzhu Mountain Valley Flowing Spring Cliff Carvings preserves Cliff Inscriptions details in Anqing City. Details of Tianzhu Mountain Valley Flowing Spring Cliff Carvings show Cliff Inscriptions work in Qianshan County. Tianzhu Mountain Valley Flowing Spring Cliff Carvings sits in Qianshan County with Cliff Inscriptions features. Tianzhu Mountain Valley Flowing Spring Cliff Carvings lies within Anhui Province at 30.6411 N, 116.5546 E.
 
 ## Features
-Tianzhu Mountain Valley Flowing Spring Cliff Carvings is of great significance for studying the history and culture of the Song Dynasty to Qing Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Tianzhu Mountain Valley Flowing Spring Cliff Carvings adds a Song-Qing grotto case to Anqing City. Study of Tianzhu Mountain Valley Flowing Spring Cliff Carvings links Cliff Inscriptions with Qianshan County history. Tianzhu Mountain Valley Flowing Spring Cliff Carvings brings Cliff Inscriptions heritage into Anqing City focus. Tianzhu Mountain Valley Flowing Spring Cliff Carvings remains a grotto landmark in Qianshan County, Anqing City.

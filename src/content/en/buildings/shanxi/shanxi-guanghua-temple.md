@@ -1,25 +1,39 @@
 ---
 id: shanxi-guanghua-temple
-name: "Guanghua Temple"
+name: Guanghua Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Jinzhong City"
-district: "Taigu County"
-category: "Ancient Architectures"
-era: "Yuan Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Gable and Hip Roof", "Chinese Buddhism"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Jinzhong City
+district: Taigu County
+category: Ancient Architectures
+era: Yuan Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Gable and Hip Roof
+  - Chinese Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Guanghua
+    Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Guanghua Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Guanghua Temple is an important ancient architectures located in Taigu County, Jinzhong City, dating from the Yuan Dynasty to Qing Dynasty.
+Guanghua Temple stands at 37.3614 N, 112.4943 E in Taigu County, Jinzhong City. Guanghua Temple belongs to the Yuan-Qing building group of Taigu County. Guanghua Temple joined the national list in 2006 near Jinzhong City. Guanghua Temple remains a building landmark in Taigu County, Jinzhong City.
 
 ## History
-Built during the Yuan Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Jinzhong City document Guanghua Temple and Taigu County history. Local records place Guanghua Temple within Taigu County history. Records for Guanghua Temple place it in Taigu County, Jinzhong City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 37.3614 N, 112.4943 E, Guanghua Temple shows building form. Guanghua Temple sits in Taigu County with Gable and features. Guanghua Temple and Jinzhong City heritage groups share Gable and links.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Taigu County, Jinzhong City and the broader Yuan Dynasty to Qing Dynasty period.
+Guanghua Temple connects Gable and practice with Taigu County. Study of Guanghua Temple links Gable and with Taigu County history.

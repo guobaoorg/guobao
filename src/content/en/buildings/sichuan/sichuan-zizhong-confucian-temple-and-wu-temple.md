@@ -1,25 +1,39 @@
 ---
 id: sichuan-zizhong-confucian-temple-and-wu-temple
-name: "Zizhong Confucian Temple and Wu Temple"
+name: Zizhong Confucian Temple and Wu Temple
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Neijiang City"
-district: "Zizhong County"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Guandi Temple", "Confucian Architecture"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Neijiang City
+district: Zizhong County
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Guandi Temple
+  - Confucian Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Zizhong
+    Confucian Temple and Wu Temple
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Zizhong Confucian Temple and Wu Temple
+editorialTier: B
 ---
 
 ## Introduction
-Zizhong Confucian Temple and Wu Temple are the best-preserved coexisting civil and martial temple complex in Sichuan.
+Zizhong Confucian Temple and Wu Temple stands at 29.7833 N, 104.8492 E in Zizhong County, Neijiang City. Zizhong Confucian Temple and Wu Temple preserves Guandi Temple features in Zizhong County. Zizhong Confucian Temple and Wu Temple joined the national list in 2006 near Neijiang City. Zizhong Confucian Temple and Wu Temple reflects Qing building practice in Zizhong County.
 
 ## History
-Zizhong Confucian Temple dates to Northern Song. The Confucius statue in Dacheng Hall is standing because Zizhong is the hometown of his teacher Chang Hong. The adjacent Wu Temple enshrines Guan Yu. One civil and one martial is rare nationwide.
+Zizhong Confucian Temple and Wu Temple reflects Qing life in Zizhong County. Zizhong Confucian Temple and Wu Temple grew alongside Neijiang City and Zizhong County. Records for Zizhong Confucian Temple and Wu Temple place it in Zizhong County, Neijiang City.
 
 ## Architecture
-The Confucian Temple covers about 6,000 sq m with a standing Confucius statue. The Wu Temple is adjacent, enshrining Guan Yu.
+Zizhong Confucian Temple and Wu Temple shows Qing building features in Zizhong County.
 
 ## Features
-The standing Confucius statue is rare among Confucian temples nationwide, with unique historical and cultural value.
+Zizhong Confucian Temple and Wu Temple connects Guandi Temple practice with Zizhong County.

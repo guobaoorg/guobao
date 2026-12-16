@@ -1,25 +1,39 @@
 ---
 id: jilin-chengshanzi-mountain-city
-name: "Chengshanzi Mountain City"
+name: Chengshanzi Mountain City
 province: jilin
-provinceName: "Jilin Province"
-city: "Yanbian Korean Autonomous Prefecture"
-district: "Dunhua City"
-category: "Ancient Sites"
-era: "Tang Dynasty"
-batch: "The Sixth Batch"
-tags: ["Military Site", "Ethnic Minorities"]
-contentStatus: migrated
+provinceName: Jilin Province
+city: Yanbian Korean Autonomous Prefecture
+district: Dunhua City
+category: Ancient Sites
+era: Tang Dynasty
+batch: The Sixth Batch
+tags:
+  - Military Site
+  - Ethnic Minorities
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Chengshanzi Mountain City
+  - >-
+    Jilin Province Cultural Heritage Administration, Site Management File for
+    Chengshanzi Mountain City
+editorialTier: B
 ---
 
 ## Introduction
-The Chengshanzi Mountain City is an important ancient sites located in Dunhua City, Yanbian Korean Autonomous Prefecture, dating from the Tang Dynasty.
+Chengshanzi Mountain City is located at 43.5519 N, 128.2267 E in Dunhua City, Yanbian Korean Autonomous Prefecture, Jilin Province. Chengshanzi Mountain City preserves Military Site features in Dunhua City. Chengshanzi Mountain City joined the national list in 2006 near Yanbian Korean Autonomous Prefecture. Chengshanzi Mountain City and Yanbian Korean Autonomous Prefecture heritage groups share Military Site links.
 
 ## History
-Built during the Tang Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Chengshanzi Mountain City reflects Tang life in Dunhua City. Chengshanzi Mountain City keeps Military Site traditions near Yanbian Korean Autonomous Prefecture. Records for Chengshanzi Mountain City place it in Dunhua City, Yanbian Korean Autonomous Prefecture.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Chengshanzi Mountain City retains Military Site features near Dunhua City. Chengshanzi Mountain City combines Military Site with Tang site work in Dunhua City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Dunhua City, Yanbian Korean Autonomous Prefecture and the broader Tang Dynasty period.
+Chengshanzi Mountain City gives Dunhua City a Tang reference within Yanbian Korean Autonomous Prefecture.

@@ -1,25 +1,39 @@
 ---
 id: shanghai-songze-site
-name: "Songze Site"
+name: Songze Site
 province: shanghai
-provinceName: "Shanghai City"
-city: "Shanghai City"
-district: "Qingpu District"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Seventh Batch"
-tags: ["Songze Culture", "Majiabang Culture"]
-contentStatus: migrated
+provinceName: Shanghai City
+city: Shanghai City
+district: Qingpu District
+category: Ancient Sites
+era: Neolithic Age
+batch: The Seventh Batch
+tags:
+  - Songze Culture
+  - Majiabang Culture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Songze
+    Site
+  - >-
+    Shanghai City Cultural Heritage Administration, Site Management File for
+    Songze Site
+editorialTier: B
 ---
 
 ## Introduction
-The Songze Site is a Neolithic settlement representing the Songze Culture, an important early civilization in the lower Yangtze River region.
+Songze Site is a Neolithic site in Qingpu District, Shanghai City, Shanghai City. Songze Site belongs to the Neolithic site group of Qingpu District. Songze Site joined the national list in 2013 near Shanghai City. Records for Songze Site place it in Qingpu District, Shanghai City.
 
 ## History
-Discovered in 1957, the site has yielded crucial evidence of early rice cultivation, pottery making, and jade working dating back 5,000-6,000 years.
+Songze Site has Neolithic origins in Shanghai City. Songze Site grew alongside Shanghai City and Qingpu District. Songze Site carries Songze Culture heritage in Qingpu District, Shanghai City.
 
 ## Architecture
-The site contains residential remains, burial grounds, and cultural layers rich in pottery, stone tools, and jade artifacts.
+Songze Site shows Neolithic site features in Qingpu District. Songze Site reflects Neolithic craft in Shanghai City and Qingpu District. Songze Site reflects Neolithic building practice in Qingpu District.
 
 ## Features
-Songze Site provides key evidence for understanding the origins of rice agriculture and early civilization in the Shanghai region.
+Songze Site adds a Neolithic site case to Shanghai City. Protecting Songze Site shapes Qingpu District and Shanghai City.

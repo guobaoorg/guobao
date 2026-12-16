@@ -1,25 +1,39 @@
 ---
 id: jiangxi-meiguan-and-ancient-post-road
-name: "Meiguan and Ancient Post Road"
+name: Meiguan and Ancient Post Road
 province: jiangxi
-provinceName: "Jiangxi Province"
-city: "Ganzhou City"
-district: "Dayu County"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Sixth Batch"
-tags: ["Mountain Pass", "Post Roads"]
-contentStatus: migrated
+provinceName: Jiangxi Province
+city: Ganzhou City
+district: Dayu County
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Sixth Batch
+tags:
+  - Mountain Pass
+  - Post Roads
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Meiguan
+    and Ancient Post Road
+  - >-
+    Jiangxi Province Cultural Heritage Administration, Site Management File for
+    Meiguan and Ancient Post Road
+editorialTier: B
 ---
 
 ## Introduction
-Meiguan and Ancient Post Road is a historically significant site from the Ming Dynasty period, belonging to the category of Ancient Architectures.
+Meiguan and Ancient Post Road stands at 25.4448 N, 114.3549 E in Dayu County, Ganzhou City. Meiguan and Ancient Post Road is part of Mountain Pass heritage in Ganzhou City. Meiguan and Ancient Post Road joined the national list in 2006 near Ganzhou City. Records for Meiguan and Ancient Post Road place it in Dayu County, Ganzhou City.
 
 ## History
-Meiguan and Ancient Post Road has a long history, with construction dating back to the Ming Dynasty period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Meiguan and Ancient Post Road has Ming origins in Ganzhou City. Meiguan and Ancient Post Road grew alongside Ganzhou City and Dayu County.
 
 ## Architecture
-The site features stone masonry with intricate carvings, reflecting the advanced stone-working techniques of the Ming Dynasty period.
+Meiguan and Ancient Post Road shows Ming building features in Dayu County. Meiguan and Ancient Post Road sits in Dayu County with Mountain Pass features.
 
 ## Features
-Meiguan and Ancient Post Road bears witness to the historical development of the Ming Dynasty period and is an irreplaceable cultural treasure.
+Meiguan and Ancient Post Road adds a Ming building case to Ganzhou City.

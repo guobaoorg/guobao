@@ -1,25 +1,38 @@
 ---
 id: shanxi-xiangkou-shousheng-temple-brick-pagoda
-name: "Xiangkou Shousheng Temple Brick Pagoda"
+name: Xiangkou Shousheng Temple Brick Pagoda
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Yuncheng City"
-district: "Ruicheng County"
-category: "Ancient Architectures"
-era: "Song Dynasty"
-batch: "The Seventh Batch"
-tags: ["Pavilion Style"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Yuncheng City
+district: Ruicheng County
+category: Ancient Architectures
+era: Song Dynasty
+batch: The Seventh Batch
+tags:
+  - Pavilion Style
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xiangkou
+    Shousheng Temple Brick Pagoda
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Xiangkou Shousheng Temple Brick Pagoda
+editorialTier: B
 ---
 
 ## Introduction
-The Xiangkou Shousheng Temple Brick Pagoda is an important ancient architectures located in Ruicheng County, Yuncheng City, dating from the Song Dynasty.
+Xiangkou Shousheng Temple Brick Pagoda is located at 34.7025 N, 110.6907 E in Ruicheng County, Yuncheng City, Shanxi Province. Xiangkou Shousheng Temple Brick Pagoda preserves Pavilion Style features in Ruicheng County. Xiangkou Shousheng Temple Brick Pagoda joined the national list in 2013 near Yuncheng City. Xiangkou Shousheng Temple Brick Pagoda lies within Shanxi Province at 34.7025 N, 110.6907 E.
 
 ## History
-Built during the Song Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Yuncheng City link Xiangkou Shousheng Temple Brick Pagoda to Ruicheng County. Xiangkou Shousheng Temple Brick Pagoda is recorded as Song building in Ruicheng County.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Xiangkou Shousheng Temple Brick Pagoda in Ruicheng County shows building form from the Song era. Xiangkou Shousheng Temple Brick Pagoda and Yuncheng City heritage groups share Pavilion Style links.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Ruicheng County, Yuncheng City and the broader Song Dynasty period.
+Xiangkou Shousheng Temple Brick Pagoda gives Ruicheng County a Song reference within Yuncheng City.

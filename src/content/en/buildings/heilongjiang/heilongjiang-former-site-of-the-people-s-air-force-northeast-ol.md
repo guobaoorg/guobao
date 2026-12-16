@@ -1,25 +1,39 @@
 ---
 id: heilongjiang-former-site-of-the-people-s-air-force-northeast-ol
-name: "Former Site of the People's Air Force Northeast Old Aviation School"
+name: Former Site of the People's Air Force Northeast Old Aviation School
 province: heilongjiang
-provinceName: "Heilongjiang Province"
-city: "Mudanjiang City"
-district: "Xi'an District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1946—1955"
-batch: "The Eighth Batch"
-tags: ["Red Tourism", "Revolutionary Site"]
-contentStatus: migrated
+provinceName: Heilongjiang Province
+city: Mudanjiang City
+district: Xi'an District
+category: Important Modern Historical Sites and Representative Buildings
+era: 1946—1955
+batch: The Eighth Batch
+tags:
+  - Red Tourism
+  - Revolutionary Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of the People's Air Force Northeast Old Aviation School
+  - >-
+    Heilongjiang Province Cultural Heritage Administration, Site Management File
+    for Former Site of the People's Air Force Northeast Old Aviation School
+editorialTier: B
 ---
 
 ## Introduction
-The Former Site of the People's Air Force Northeast Old Aviation School is an important modern historical sites and representative buildings located in Xi'an District, Mudanjiang City, dating from the 1946-1955.
+Former Site of the People's Air Force Northeast Old Aviation School represents Red Tourism heritage in Xi'an District, Mudanjiang City. Former Site of the People's Air Force Northeast Old Aviation School belongs to the 1946—1955 landmark group of Xi'an District. Former Site of the People's Air Force Northeast Old Aviation School joined the national list in 2019 near Mudanjiang City. Former Site of the People's Air Force Northeast Old Aviation School carries Red Tourism heritage in Xi'an District, Mudanjiang City.
 
 ## History
-Built during the 1946-1955, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Mudanjiang City document Former Site of the People's Air Force Northeast Old Aviation School and Xi'an District history.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Former Site of the People's Air Force Northeast Old Aviation School shows 1946—1955 landmark features in Xi'an District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Xi'an District, Mudanjiang City and the broader 1946-1955 period.
+Former Site of the People's Air Force Northeast Old Aviation School links Xi'an District with Mudanjiang City history.

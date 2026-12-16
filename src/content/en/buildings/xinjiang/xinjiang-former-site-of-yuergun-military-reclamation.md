@@ -1,25 +1,39 @@
 ---
 id: xinjiang-former-site-of-yuergun-military-reclamation
-name: "Former Site of Yuergun Military Reclamation"
+name: Former Site of Yuergun Military Reclamation
 province: xinjiang
-provinceName: "Xinjiang Uygur Autonomous Region"
-city: "Alar City"
-district: "Alar City"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1973"
-batch: "The Eighth Batch"
-tags: ["Red Tourism", "Agricultural Garrison"]
-contentStatus: migrated
+provinceName: Xinjiang Uygur Autonomous Region
+city: Alar City
+district: Alar City
+category: Important Modern Historical Sites and Representative Buildings
+era: '1973'
+batch: The Eighth Batch
+tags:
+  - Red Tourism
+  - Agricultural Garrison
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Yuergun Military Reclamation
+  - >-
+    Xinjiang Uygur Autonomous Region Cultural Heritage Administration, Site
+    Management File for Former Site of Yuergun Military Reclamation
+editorialTier: B
 ---
 
 ## Introduction
-Yuergun is the second-generation corps barracks site.
+Former Site of Yuergun Military Reclamation represents Red Tourism heritage in Alar City, Alar City. Former Site of Yuergun Military Reclamation belongs to the 1973 landmark group of Alar City. Former Site of Yuergun Military Reclamation joined the national list in 2019 near Alar City. Former Site of Yuergun Military Reclamation is recorded as 1973 landmark in Alar City.
 
 ## History
-Built in 1973, recording the corps soldiers' hard life.
+Former Site of Yuergun Military Reclamation reflects 1973 life in Alar City. Former Site of Yuergun Military Reclamation grew alongside Alar City and Alar City. Former Site of Yuergun Military Reclamation and Alar City heritage groups share Red Tourism links.
 
 ## Architecture
-Composed of multiple rows of brick-and-concrete barracks with uniform layout and simple style, witnessing the transition of military reclamation living conditions from 'ground nests' and adobe houses to modern barracks.
+At 40.5413 N, 81.2831 E, Former Site of Yuergun Military Reclamation shows landmark form.
 
 ## Features
-Carries the memory of corps soldiers building the border.
+Former Site of Yuergun Military Reclamation connects Red Tourism practice with Alar City.

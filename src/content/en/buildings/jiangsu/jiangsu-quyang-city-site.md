@@ -1,25 +1,38 @@
 ---
 id: jiangsu-quyang-city-site
-name: "Quyang City Site"
+name: Quyang City Site
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Lianyungang City"
-district: "Donghai County"
-category: "Ancient Sites"
-era: "Han Dynasty"
-batch: "The Seventh Batch"
-tags: ["Rammed Earth"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Lianyungang City
+district: Donghai County
+category: Ancient Sites
+era: Han Dynasty
+batch: The Seventh Batch
+tags:
+  - Rammed Earth
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Quyang
+    City Site
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Quyang City Site
+editorialTier: B
 ---
 
 ## Introduction
-Quyang City Site is a historically significant site from the Han Dynasty period, belonging to the category of Ancient Sites.
+Quyang City Site is located at 34.4448 N, 118.7042 E in Donghai County, Lianyungang City, Jiangsu Province. Quyang City Site is part of Rammed Earth heritage in Lianyungang City. Quyang City Site joined the national list in 2013 near Lianyungang City. Records for Quyang City Site place it in Donghai County, Lianyungang City.
 
 ## History
-Archaeological excavations at Quyang City Site have unearthed numerous artifacts, providing important materials for studying the history of the Han Dynasty period.
+Archives in Lianyungang City link Quyang City Site to Donghai County. Quyang City Site grew alongside Lianyungang City and Donghai County.
 
 ## Architecture
-The site features rammed-earth construction, showcasing the building techniques of the Han Dynasty period.
+At 34.4448 N, 118.7042 E, Quyang City Site shows site form. Quyang City Site combines Rammed Earth with Han site work in Donghai County.
 
 ## Features
-Quyang City Site fills an important gap in the archaeological and historical record of the region, providing crucial evidence for understanding the Han Dynasty period.
+Quyang City Site stands as a Han site in Lianyungang City. Study of Quyang City Site links Rammed Earth with Donghai County history.

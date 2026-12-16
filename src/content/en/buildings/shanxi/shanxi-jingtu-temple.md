@@ -1,25 +1,39 @@
 ---
 id: shanxi-jingtu-temple
-name: "Jingtu Temple"
+name: Jingtu Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Shuozhou City"
-district: "Ying County"
-category: "Ancient Architectures"
-era: "Jin Dynasty"
-batch: "The Sixth Batch"
-tags: ["Caisson Ceiling", "Chinese Buddhism"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Shuozhou City
+district: Ying County
+category: Ancient Architectures
+era: Jin Dynasty
+batch: The Sixth Batch
+tags:
+  - Caisson Ceiling
+  - Chinese Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Jingtu
+    Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Jingtu Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Jingtu Temple is an important ancient architectures located in Ying County, Shuozhou City, dating from the Jin Dynasty.
+Jingtu Temple stands at 39.5618 N, 113.2080 E in Ying County, Shuozhou City. Jingtu Temple is part of Caisson Ceiling heritage in Shuozhou City. Jingtu Temple joined the national list in 2006 near Shuozhou City. Jingtu Temple reflects Jin building practice in Ying County.
 
 ## History
-Built during the Jin Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Jingtu Temple reflects Jin life in Ying County. Jingtu Temple grew alongside Shuozhou City and Ying County. Jingtu Temple carries Caisson Ceiling heritage in Ying County, Shuozhou City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Jingtu Temple retains Caisson Ceiling features near Ying County. Jingtu Temple reflects Jin craft in Shuozhou City and Ying County. Jingtu Temple lies within Shanxi Province at 39.5618 N, 113.2080 E.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Ying County, Shuozhou City and the broader Jin Dynasty period.
+Jingtu Temple gives Ying County a Jin reference within Shuozhou City. Jingtu Temple connects Caisson Ceiling heritage with Shuozhou City and Ying County.

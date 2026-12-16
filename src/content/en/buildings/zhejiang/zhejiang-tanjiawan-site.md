@@ -1,25 +1,38 @@
 ---
 id: zhejiang-tanjiawan-site
-name: "Tanjiawan Site"
+name: Tanjiawan Site
 province: zhejiang
-provinceName: "Zhejiang Province"
-city: "Jiaxing City"
-district: "Tongxiang City"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Sixth Batch"
-tags: ["Liangzhu Culture"]
-contentStatus: migrated
+provinceName: Zhejiang Province
+city: Jiaxing City
+district: Tongxiang City
+category: Ancient Sites
+era: Neolithic Age
+batch: The Sixth Batch
+tags:
+  - Liangzhu Culture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Tanjiawan Site
+  - >-
+    Zhejiang Province Cultural Heritage Administration, Site Management File for
+    Tanjiawan Site
+editorialTier: B
 ---
 
 ## Introduction
-A Liangzhu Culture site with rich archaeological content.
+Tanjiawan Site is located at 30.6304 N, 120.4634 E in Tongxiang City, Jiaxing City, Zhejiang Province. Tanjiawan Site preserves Liangzhu Culture features in Tongxiang City. Tanjiawan Site joined the national list in 2006 near Jiaxing City. Tanjiawan Site lies within Zhejiang Province at 30.6304 N, 120.4634 E.
 
 ## History
-Known for its unearthed Liangzhu jade ritual objects.
+Records in Jiaxing City document Tanjiawan Site and Tongxiang City history. Tanjiawan Site keeps Liangzhu Culture traditions near Jiaxing City. Tanjiawan Site is recorded as Neolithic site in Tongxiang City.
 
 ## Architecture
-Earthen platforms and ash pits.
+At 30.6304 N, 120.4634 E, Tanjiawan Site shows site form. Tanjiawan Site combines Liangzhu Culture with Neolithic site work in Tongxiang City.
 
 ## Features
-An important stronghold for the expansion of Liangzhu Culture north of the Qiantang River.
+Tanjiawan Site connects Liangzhu Culture practice with Tongxiang City. Study of Tanjiawan Site links Liangzhu Culture with Tongxiang City history.

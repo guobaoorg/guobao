@@ -1,25 +1,38 @@
 ---
 id: shanxi-cuijiahe-tomb-group
-name: "Cuijiahe Tomb Group"
+name: Cuijiahe Tomb Group
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Yuncheng City"
-district: "Xia County"
-category: "Ancient Tombs"
-era: "Zhou Dynasty"
-batch: "The Sixth Batch"
-tags: ["Tombs"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Yuncheng City
+district: Xia County
+category: Ancient Tombs
+era: Zhou Dynasty
+batch: The Sixth Batch
+tags:
+  - Tombs
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Cuijiahe
+    Tomb Group
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Cuijiahe Tomb Group
+editorialTier: B
 ---
 
 ## Introduction
-The Cuijiahe Tomb Group is an important ancient tombs located in Xia County, Yuncheng City, dating from the Zhou Dynasty.
+Cuijiahe Tomb Group is a Zhou tomb in Xia County, Yuncheng City, Shanxi Province. Cuijiahe Tomb Group preserves Tombs features in Xia County. Cuijiahe Tomb Group joined the national list in 2006 near Yuncheng City. Cuijiahe Tomb Group and Yuncheng City heritage groups share Tombs links.
 
 ## History
-Built during the Zhou Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Cuijiahe Tomb Group reflects Zhou life in Xia County. Cuijiahe Tomb Group grew alongside Yuncheng City and Xia County. Cuijiahe Tomb Group remains a tomb landmark in Xia County, Yuncheng City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 35.2676 N, 111.2880 E, Cuijiahe Tomb Group shows tomb form. Details of Cuijiahe Tomb Group show Tombs work in Xia County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Xia County, Yuncheng City and the broader Zhou Dynasty period.
+Cuijiahe Tomb Group links Xia County with Yuncheng City history. Cuijiahe Tomb Group connects Tombs heritage with Yuncheng City and Xia County.

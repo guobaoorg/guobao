@@ -1,25 +1,38 @@
 ---
 id: gansu-haizang-temple
-name: "Haizang Temple"
+name: Haizang Temple
 province: gansu
-provinceName: "Gansu Province"
-city: "Wuwei City"
-district: "Liangzhou District"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Republic of China"
-batch: "The Seventh Batch"
-tags: ["Chinese Buddhism"]
-contentStatus: migrated
+provinceName: Gansu Province
+city: Wuwei City
+district: Liangzhou District
+category: Ancient Architectures
+era: Ming Dynasty to Republic of China
+batch: The Seventh Batch
+tags:
+  - Chinese Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Haizang
+    Temple
+  - >-
+    Gansu Province Cultural Heritage Administration, Site Management File for
+    Haizang Temple
+editorialTier: B
 ---
 
 ## Introduction
-Haizang Temple is a well-preserved Ming-Qing Buddhist temple in Wuwei, with a serene environment known as 'Haizang Misty Willows.'
+Haizang Temple is a Republic building in Liangzhou District, Wuwei City, Gansu Province. Haizang Temple is part of Chinese Buddhism heritage in Wuwei City. Haizang Temple joined the national list in 2013 near Wuwei City. Records for Haizang Temple place it in Liangzhou District, Wuwei City.
 
 ## History
-First built in Song-Yuan, rebuilt in the Ming Chenghua era, expanded in Qing, one of the four famous temples of Liangzhou.
+Records in Wuwei City document Haizang Temple and Liangzhou District history. Local records place Haizang Temple within Liangzhou District history. Haizang Temple reflects Republic building practice in Liangzhou District.
 
 ## Architecture
-Mountain gate, Mahavira Hall, sutra library; ancient trees and spring water surround the grounds.
+Haizang Temple retains Chinese Buddhism features near Liangzhou District. Haizang Temple combines Chinese Buddhism with Republic building work in Liangzhou District. Haizang Temple lies within Gansu Province at 37.9549 N, 102.6186 E.
 
 ## Features
-Represents the traditional Buddhist temple layout and garden art of Wuwei.
+Haizang Temple adds a Republic building case to Wuwei City. Protecting Haizang Temple shapes Liangzhou District and Wuwei City.

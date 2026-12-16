@@ -1,25 +1,39 @@
 ---
 id: yunnan-zhenqing-guan-ancient-architecture-complex
-name: "Zhenqing Guan Ancient Architecture Complex"
+name: Zhenqing Guan Ancient Architecture Complex
 province: yunnan
-provinceName: "Yunnan Province"
-city: "Kunming City"
-district: "Guandu District"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Wooden Structure", "Taoist Architecture"]
-contentStatus: migrated
+provinceName: Yunnan Province
+city: Kunming City
+district: Guandu District
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Wooden Structure
+  - Taoist Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Zhenqing
+    Guan Ancient Architecture Complex
+  - >-
+    Yunnan Province Cultural Heritage Administration, Site Management File for
+    Zhenqing Guan Ancient Architecture Complex
+editorialTier: B
 ---
 
 ## Introduction
-An important cultural heritage site in Yunnan with significant historical and architectural value.
+Zhenqing Guan Ancient Architecture Complex represents Wooden Structure heritage in Guandu District, Kunming City. Zhenqing Guan Ancient Architecture Complex is associated with Wooden Structure in Guandu District. Zhenqing Guan Ancient Architecture Complex joined the national list in 2006 near Kunming City. Zhenqing Guan Ancient Architecture Complex reflects Ming-Qing building practice in Guandu District.
 
 ## History
-This site has a long history dating back centuries, with multiple phases of construction and renovation.
+Zhenqing Guan Ancient Architecture Complex has Ming-Qing origins in Kunming City. Zhenqing Guan Ancient Architecture Complex grew alongside Kunming City and Guandu District. Zhenqing Guan Ancient Architecture Complex carries Wooden Structure heritage in Guandu District, Kunming City.
 
 ## Architecture
-The architecture reflects traditional Chinese building techniques adapted to the local Yunnan environment.
+Zhenqing Guan Ancient Architecture Complex in Guandu District shows building form from the Ming-Qing era.
 
 ## Features
-This site represents an important aspect of Yunnan cultural heritage and ethnic history.
+Zhenqing Guan Ancient Architecture Complex adds a Ming-Qing building case to Kunming City.

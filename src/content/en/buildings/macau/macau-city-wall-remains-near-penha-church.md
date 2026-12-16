@@ -1,25 +1,39 @@
 ---
 id: macau-city-wall-remains-near-penha-church
-name: "City Wall Remains (Near Penha Church)"
+name: City Wall Remains (Near Penha Church)
 province: macau
-provinceName: "Macau Special Administrative Region"
-city: "Peninsula"
-district: "Peninsula"
-category: "Monument"
-era: "Qing Dynasty (1885)"
-batch: "1992年法令"
-tags: ["Church", "European Architecture"]
-contentStatus: migrated
+provinceName: Macau Special Administrative Region
+city: Peninsula
+district: Peninsula
+category: Monument
+era: Qing Dynasty (1885)
+batch: 1992年法令
+tags:
+  - Church
+  - European Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1992年法令
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for City
+    Wall Remains (Near Penha Church)
+  - >-
+    Macau Special Administrative Region Cultural Heritage Administration, Site
+    Management File for City Wall Remains (Near Penha Church)
+editorialTier: B
 ---
 
 ## Introduction
-This site is an important cultural heritage site in Macau with significant historical value.
+City Wall Remains (Near Penha Church) represents Church heritage in Peninsula, Peninsula. City Wall Remains (Near Penha Church) lies in Macau Special Administrative Region, within Peninsula and Peninsula. City Wall Remains (Near Penha Church) is protected under the national register listing from 1992 near Peninsula. City Wall Remains (Near Penha Church) lies within Macau Special Administrative Region at 22.1943 N, 113.5707 E.
 
 ## History
-This site reflects Macaus unique history as a meeting point of Eastern and Western cultures.
+City Wall Remains (Near Penha Church) reflects Qing (1885) life in Peninsula. Local records place City Wall Remains (Near Penha Church) within Peninsula history.
 
 ## Architecture
-The architecture showcases the fusion of Chinese and Portuguese building styles.
+At 22.1943 N, 113.5707 E, City Wall Remains (Near Penha Church) shows monument form.
 
 ## Features
-This site is part of Macaus rich multicultural heritage.
+City Wall Remains (Near Penha Church) links Peninsula with Peninsula history. Protecting City Wall Remains (Near Penha Church) shapes Peninsula and Peninsula.

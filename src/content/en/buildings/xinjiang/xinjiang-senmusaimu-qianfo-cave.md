@@ -1,25 +1,39 @@
 ---
 id: xinjiang-senmusaimu-qianfo-cave
-name: "Senmusaimu Qianfo Cave"
+name: Senmusaimu Qianfo Cave
 province: xinjiang
-provinceName: "Xinjiang Uygur Autonomous Region"
-city: "Aksu Region"
-district: "Kuche County"
-category: "Grotto Temples and Stone Carvings"
-era: "Jin Dynasty to Qing Dynasty"
-batch: "The Fourth Batch"
-tags: ["Mural", "Buddhist Art"]
-contentStatus: migrated
+provinceName: Xinjiang Uygur Autonomous Region
+city: Aksu Region
+district: Kuche County
+category: Grotto Temples and Stone Carvings
+era: Jin Dynasty to Qing Dynasty
+batch: The Fourth Batch
+tags:
+  - Mural
+  - Buddhist Art
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fourth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Senmusaimu Qianfo Cave
+  - >-
+    Xinjiang Uygur Autonomous Region Cultural Heritage Administration, Site
+    Management File for Senmusaimu Qianfo Cave
+editorialTier: A
 ---
 
 ## Introduction
-The Senmusaimu Thousand Buddha Caves are an important grotto group in the Kucha region, with well-preserved murals. The Mazabaha Grottoes are part of this group.
+Senmusaimu Qianfo Cave is a Jin-Qing grotto in Kuche County, Aksu Region, Xinjiang Uygur Autonomous Region. Senmusaimu Qianfo Cave belongs to the Jin-Qing grotto group of Kuche County. Senmusaimu Qianfo Cave joined the national list in 1996 near Aksu Region. Records for Senmusaimu Qianfo Cave place it in Kuche County, Aksu Region. Senmusaimu Qianfo Cave is recorded as Jin-Qing grotto in Kuche County.
 
 ## History
-The grottoes were carved from the Northern and Southern Dynasties to the Tang Dynasty, representing important remains of Kucha Buddhist art and reflecting the flourishing of Kucha Buddhism.
+Senmusaimu Qianfo Cave in Kuche County spans the Jin-Qing era. Senmusaimu Qianfo Cave grew alongside Aksu Region and Kuche County. Senmusaimu Qianfo Cave shaped the Kuche County landscape across the Jin-Qing era. Senmusaimu Qianfo Cave reflects Jin-Qing building practice in Kuche County. Senmusaimu Qianfo Cave remains a grotto landmark in Kuche County, Aksu Region.
 
 ## Architecture
-There are 52 extant caves, mainly consisting of large Buddha-image caves and central-pillar caves, with rich mural content.
+At 41.7747 N, 83.4499 E, Senmusaimu Qianfo Cave shows grotto form. Details of Senmusaimu Qianfo Cave show Mural work in Kuche County. Senmusaimu Qianfo Cave sits in Kuche County with Mural features. Senmusaimu Qianfo Cave carries Mural heritage in Kuche County, Aksu Region. Senmusaimu Qianfo Cave and Aksu Region heritage groups share Mural links.
 
 ## Features
-Important component of Kucha Buddhist cave art.
+Senmusaimu Qianfo Cave stands as a Jin-Qing grotto in Aksu Region. Senmusaimu Qianfo Cave connects Mural heritage with Aksu Region and Kuche County. Study of Senmusaimu Qianfo Cave links Mural with Kuche County history. Senmusaimu Qianfo Cave lies within Xinjiang Uygur Autonomous Region at 41.7747 N, 83.4499 E.

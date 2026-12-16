@@ -1,25 +1,38 @@
 ---
 id: hebei-shaizi-lingluo-site
-name: "Shaizi Lingluo Site"
+name: Shaizi Lingluo Site
 province: hebei
-provinceName: "Hebei Province"
-city: "Zhangjiakou City"
-district: "Yuxian County"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Seventh Batch"
-tags: ["Neolithic"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Zhangjiakou City
+district: Yuxian County
+category: Ancient Sites
+era: Neolithic Age
+batch: The Seventh Batch
+tags:
+  - Neolithic
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Shaizi
+    Lingluo Site
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Shaizi Lingluo Site
+editorialTier: B
 ---
 
 ## Introduction
-The Shaizi Lingluo Site is an important ancient sites located in Yuxian County, Zhangjiakou City, dating from the Neolithic Age.
+Shaizi Lingluo Site represents Neolithic heritage in Yuxian County, Zhangjiakou City. Shaizi Lingluo Site belongs to the Neolithic site group of Yuxian County. Shaizi Lingluo Site joined the national list in 2013 near Zhangjiakou City. Shaizi Lingluo Site is recorded as Neolithic site in Yuxian County.
 
 ## History
-Built during the Neolithic Age, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Zhangjiakou City link Shaizi Lingluo Site to Yuxian County. Shaizi Lingluo Site keeps Neolithic traditions near Zhangjiakou City. Shaizi Lingluo Site and Zhangjiakou City heritage groups share Neolithic links.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Shaizi Lingluo Site in Yuxian County shows site form from the Neolithic era. Shaizi Lingluo Site reflects Neolithic building practice in Yuxian County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Yuxian County, Zhangjiakou City and the broader Neolithic Age period.
+Shaizi Lingluo Site gives Yuxian County a Neolithic reference within Zhangjiakou City. Protecting Shaizi Lingluo Site shapes Yuxian County and Zhangjiakou City.

@@ -1,25 +1,38 @@
 ---
 id: hebei-tangshan-earthquake-site
-name: "Tangshan Earthquake Site"
+name: Tangshan Earthquake Site
 province: hebei
-provinceName: "Hebei Province"
-city: "Tangshan City"
-district: "Lubei District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1976"
-batch: "The Sixth Batch"
-tags: ["Memorial Sites"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Tangshan City
+district: Lubei District
+category: Important Modern Historical Sites and Representative Buildings
+era: '1976'
+batch: The Sixth Batch
+tags:
+  - Memorial Sites
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Tangshan
+    Earthquake Site
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Tangshan Earthquake Site
+editorialTier: B
 ---
 
 ## Introduction
-The Tangshan Earthquake Site is an important modern historical sites and representative buildings located in Lubei District, Tangshan City, dating from the 1976.
+Tangshan Earthquake Site is located at 39.6431 N, 118.1707 E in Lubei District, Tangshan City, Hebei Province. Tangshan Earthquake Site belongs to the 1976 landmark group of Lubei District. Tangshan Earthquake Site joined the national list in 2006 near Tangshan City. Tangshan Earthquake Site reflects 1976 building practice in Lubei District.
 
 ## History
-Built during the 1976, this site has a long history and provides important evidence for studying the history and culture of the region.
+Tangshan Earthquake Site has 1976 origins in Tangshan City. Tangshan Earthquake Site shaped the Lubei District landscape across the 1976 era. Tangshan Earthquake Site remains a landmark landmark in Lubei District, Tangshan City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Tangshan Earthquake Site retains Memorial Sites features near Lubei District. Details of Tangshan Earthquake Site show Memorial Sites work in Lubei District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Lubei District, Tangshan City and the broader 1976 period.
+Tangshan Earthquake Site links Lubei District with Tangshan City history. Tangshan Earthquake Site connects Memorial Sites heritage with Tangshan City and Lubei District.

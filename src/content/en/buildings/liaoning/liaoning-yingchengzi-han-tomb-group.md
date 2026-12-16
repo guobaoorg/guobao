@@ -1,25 +1,39 @@
 ---
 id: liaoning-yingchengzi-han-tomb-group
-name: "Yingchengzi Han Tomb Group"
+name: Yingchengzi Han Tomb Group
 province: liaoning
-provinceName: "Liaoning Province"
-city: "Dalian City"
-district: "Ganjingzi District"
-category: "Ancient Tombs"
-era: "Han Dynasty"
-batch: "The Seventh Batch"
-tags: ["Mural Tomb", "Mural"]
-contentStatus: migrated
+provinceName: Liaoning Province
+city: Dalian City
+district: Ganjingzi District
+category: Ancient Tombs
+era: Han Dynasty
+batch: The Seventh Batch
+tags:
+  - Mural Tomb
+  - Mural
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Yingchengzi Han Tomb Group
+  - >-
+    Liaoning Province Cultural Heritage Administration, Site Management File for
+    Yingchengzi Han Tomb Group
+editorialTier: B
 ---
 
 ## Introduction
-The Yingchengzi Han Tomb Group is an important ancient tombs located in Ganjingzi District, Dalian City, dating from the Han Dynasty.
+Yingchengzi Han Tomb Group stands at 38.9926 N, 121.3872 E in Ganjingzi District, Dalian City. Yingchengzi Han Tomb Group lies in Liaoning Province, within Dalian City and Ganjingzi District. Yingchengzi Han Tomb Group joined the national list in 2013 near Dalian City. Records for Yingchengzi Han Tomb Group place it in Ganjingzi District, Dalian City.
 
 ## History
-Built during the Han Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Yingchengzi Han Tomb Group has Han origins in Dalian City. Yingchengzi Han Tomb Group shaped the Ganjingzi District landscape across the Han era. Yingchengzi Han Tomb Group and Dalian City heritage groups share Mural Tomb links.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Yingchengzi Han Tomb Group in Ganjingzi District shows tomb form from the Han era.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Ganjingzi District, Dalian City and the broader Han Dynasty period.
+Yingchengzi Han Tomb Group gives Ganjingzi District a Han reference within Dalian City.

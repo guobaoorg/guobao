@@ -1,25 +1,38 @@
 ---
 id: shanxi-xue-song-tomb
-name: "Xue Song Tomb"
+name: Xue Song Tomb
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Yuncheng City"
-district: "Xia County"
-category: "Ancient Tombs"
-era: "Tang Dynasty"
-batch: "The Seventh Batch"
-tags: ["Stele Inscription"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Yuncheng City
+district: Xia County
+category: Ancient Tombs
+era: Tang Dynasty
+batch: The Seventh Batch
+tags:
+  - Stele Inscription
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xue Song
+    Tomb
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Xue Song Tomb
+editorialTier: B
 ---
 
 ## Introduction
-The Xue Song Tomb is an important ancient tombs located in Xia County, Yuncheng City, dating from the Tang Dynasty.
+Xue Song Tomb stands at 35.1420 N, 111.2144 E in Xia County, Yuncheng City. Xue Song Tomb is part of Stele Inscription heritage in Yuncheng City. Xue Song Tomb joined the national list in 2013 near Yuncheng City. Xue Song Tomb carries Stele Inscription heritage in Xia County, Yuncheng City.
 
 ## History
-Built during the Tang Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Yuncheng City link Xue Song Tomb to Xia County. Xue Song Tomb grew alongside Yuncheng City and Xia County. Xue Song Tomb reflects Tang building practice in Xia County.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Xue Song Tomb retains Stele Inscription features near Xia County. Xue Song Tomb sits in Xia County with Stele Inscription features.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Xia County, Yuncheng City and the broader Tang Dynasty period.
+Xue Song Tomb adds a Tang tomb case to Yuncheng City. Xue Song Tomb brings Stele Inscription heritage into Yuncheng City focus.

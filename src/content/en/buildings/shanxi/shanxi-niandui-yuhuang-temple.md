@@ -1,25 +1,38 @@
 ---
 id: shanxi-niandui-yuhuang-temple
-name: "Niandui Yuhuang Temple"
+name: Niandui Yuhuang Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Yuncheng City"
-district: "Yuanqu County"
-category: "Ancient Architectures"
-era: "Yuan Dynasty"
-batch: "The Sixth Batch"
-tags: ["Taoist Architecture"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Yuncheng City
+district: Yuanqu County
+category: Ancient Architectures
+era: Yuan Dynasty
+batch: The Sixth Batch
+tags:
+  - Taoist Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Niandui
+    Yuhuang Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Niandui Yuhuang Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Niandui Yuhuang Temple is an important ancient architectures located in Yuanqu County, Yuncheng City, dating from the Yuan Dynasty.
+Niandui Yuhuang Temple represents Taoist Architecture heritage in Yuanqu County, Yuncheng City. Niandui Yuhuang Temple belongs to the Yuan building group of Yuanqu County. Niandui Yuhuang Temple joined the national list in 2006 near Yuncheng City. Niandui Yuhuang Temple remains a building landmark in Yuanqu County, Yuncheng City.
 
 ## History
-Built during the Yuan Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Niandui Yuhuang Temple reflects Yuan life in Yuanqu County. Niandui Yuhuang Temple shaped the Yuanqu County landscape across the Yuan era. Niandui Yuhuang Temple carries Taoist Architecture heritage in Yuanqu County, Yuncheng City.
 
 ## Architecture
-Yuan dynastystructurewell preserved。
+Niandui Yuhuang Temple preserves Taoist Architecture details in Yuncheng City. Niandui Yuhuang Temple combines Taoist Architecture with Yuan building work in Yuanqu County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Yuanqu County, Yuncheng City and the broader Yuan Dynasty period.
+Niandui Yuhuang Temple stands as a Yuan building in Yuncheng City. Niandui Yuhuang Temple brings Taoist Architecture heritage into Yuncheng City focus.

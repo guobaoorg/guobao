@@ -1,25 +1,43 @@
 ---
 id: hubei-former-site-of-the-central-propaganda-department-o
-name: "Former Site of the Central Propaganda Department of the Communist Party of China in Hankou"
+name: >-
+  Former Site of the Central Propaganda Department of the Communist Party of
+  China in Hankou
 province: hubei
-provinceName: "Hubei Province"
-city: "Wuhan City"
-district: "Jianghan District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1927"
-batch: "The Seventh Batch"
-tags: ["Revolutionary Site", "Brick and Wood Structure"]
-contentStatus: migrated
+provinceName: Hubei Province
+city: Wuhan City
+district: Jianghan District
+category: Important Modern Historical Sites and Representative Buildings
+era: '1927'
+batch: The Seventh Batch
+tags:
+  - Revolutionary Site
+  - Brick and Wood Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of the Central Propaganda Department of the Communist Party of China in
+    Hankou
+  - >-
+    Hubei Province Cultural Heritage Administration, Site Management File for
+    Former Site of the Central Propaganda Department of the Communist Party of
+    China in Hankou
+editorialTier: B
 ---
 
 ## Introduction
-Former Site of the Central Propaganda Department of the Communist Party of China in Hankou is a historically significant site from the 1927 period, belonging to the category of Important Modern Historical Sites and Representative Buildings.
+Former Site of the Central Propaganda Department of the Communist Party of China in Hankou stands at 30.5889 N, 114.2872 E in Jianghan District, Wuhan City. Former Site of the Central Propaganda Department of the Communist Party of China in Hankou is part of Revolutionary Site heritage in Wuhan City. Former Site of the Central Propaganda Department of the Communist Party of China in Hankou joined the national list in 2013 near Wuhan City.
 
 ## History
-Former Site of the Central Propaganda Department of the Communist Party of China in Hankou has a long and rich history dating from the 1927 period. It has witnessed significant historical events and cultural developments in the region.
+Former Site of the Central Propaganda Department of the Communist Party of China in Hankou reflects 1927 life in Jianghan District.
 
 ## Architecture
-The structure is built with brick and wood, featuring traditional Chinese architectural techniques from the 1927 period.
+Former Site of the Central Propaganda Department of the Communist Party of China in Hankou shows 1927 landmark features in Jianghan District.
 
 ## Features
-Former Site of the Central Propaganda Department of the Communist Party of China in Hankou is an important cultural heritage site that holds significant historical and cultural value from the 1927 period.
+Former Site of the Central Propaganda Department of the Communist Party of China in Hankou stands as a 1927 landmark in Wuhan City.

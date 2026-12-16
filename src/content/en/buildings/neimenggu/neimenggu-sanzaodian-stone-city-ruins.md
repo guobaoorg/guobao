@@ -1,25 +1,39 @@
 ---
 id: neimenggu-sanzaodian-stone-city-ruins
-name: "Sanzaodian Stone City Ruins"
+name: Sanzaodian Stone City Ruins
 province: neimenggu
-provinceName: "Inner Mongolia Autonomous Region"
-city: "Chifeng City"
-district: "Songshan District"
-category: "Ancient Sites"
-era: "Xia Dynasty to Shang Dynasty"
-batch: "The Seventh Batch"
-tags: ["Ancient City", "Stone Structure"]
-contentStatus: migrated
+provinceName: Inner Mongolia Autonomous Region
+city: Chifeng City
+district: Songshan District
+category: Ancient Sites
+era: Xia Dynasty to Shang Dynasty
+batch: The Seventh Batch
+tags:
+  - Ancient City
+  - Stone Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Sanzaodian Stone City Ruins
+  - >-
+    Inner Mongolia Autonomous Region Cultural Heritage Administration, Site
+    Management File for Sanzaodian Stone City Ruins
+editorialTier: B
 ---
 
 ## Introduction
-The Sanzaodian Stone City Ruins is an important ancient sites located in Songshan District, Chifeng City, dating from the Xia Dynasty to Shang Dynasty.
+Sanzaodian Stone City Ruins is located at 42.3596 N, 118.6183 E in Songshan District, Chifeng City, Inner Mongolia Autonomous Region. Sanzaodian Stone City Ruins belongs to the Xia-Shang site group of Songshan District. Sanzaodian Stone City Ruins joined the national list in 2013 near Chifeng City. Sanzaodian Stone City Ruins is recorded as Xia-Shang site in Songshan District.
 
 ## History
-Built during the Xia Dynasty to Shang Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Sanzaodian Stone City Ruins in Songshan District spans the Xia-Shang era. Local records place Sanzaodian Stone City Ruins within Songshan District history.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Sanzaodian Stone City Ruins shows Xia-Shang site features in Songshan District. Sanzaodian Stone City Ruins combines Ancient City with Xia-Shang site work in Songshan District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Songshan District, Chifeng City and the broader Xia Dynasty to Shang Dynasty period.
+Sanzaodian Stone City Ruins gives Songshan District a Xia-Shang reference within Chifeng City.

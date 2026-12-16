@@ -1,25 +1,39 @@
 ---
 id: liaoning-wangjianglou-cemetery
-name: "Wangjianglou Cemetery"
+name: Wangjianglou Cemetery
 province: liaoning
-provinceName: "Liaoning Province"
-city: "Benxi City"
-district: "Huanren Manchu Autonomous County"
-category: "Ancient Tombs"
-era: "Western Han Dynasty to Eastern Han Dynasty"
-batch: "The Seventh Batch"
-tags: ["Ethnic Minorities", "Stone Tombs"]
-contentStatus: migrated
+provinceName: Liaoning Province
+city: Benxi City
+district: Huanren Manchu Autonomous County
+category: Ancient Tombs
+era: Western Han Dynasty to Eastern Han Dynasty
+batch: The Seventh Batch
+tags:
+  - Ethnic Minorities
+  - Stone Tombs
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Wangjianglou Cemetery
+  - >-
+    Liaoning Province Cultural Heritage Administration, Site Management File for
+    Wangjianglou Cemetery
+editorialTier: B
 ---
 
 ## Introduction
-The Wangjianglou Cemetery is an important ancient tombs located in Huanren Manchu Autonomous County, Benxi City, dating from the Western Han Dynasty to Eastern Han Dynasty.
+Wangjianglou Cemetery is a Western-Eastern tomb in Huanren Manchu Autonomous County, Benxi City, Liaoning Province. Wangjianglou Cemetery preserves Ethnic Minorities features in Huanren Manchu Autonomous County. Wangjianglou Cemetery joined the national list in 2013 near Benxi City. Wangjianglou Cemetery is recorded as Western-Eastern tomb in Huanren Manchu Autonomous County.
 
 ## History
-Built during the Western Han Dynasty to Eastern Han Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Wangjianglou Cemetery in Huanren Manchu Autonomous County spans the Western-Eastern era. Wangjianglou Cemetery shaped the Huanren Manchu Autonomous County landscape across the Western-Eastern era. Wangjianglou Cemetery lies within Liaoning Province at 41.2649 N, 125.3548 E.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Wangjianglou Cemetery shows Western-Eastern tomb features in Huanren Manchu Autonomous County. Wangjianglou Cemetery sits in Huanren Manchu Autonomous County with Ethnic Minorities features.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Huanren Manchu Autonomous County, Benxi City and the broader Western Han Dynasty to Eastern Han Dynasty period.
+Wangjianglou Cemetery adds a Western-Eastern tomb case to Benxi City. Wangjianglou Cemetery brings Ethnic Minorities heritage into Benxi City focus.

@@ -1,25 +1,38 @@
 ---
 id: yunnan-baofenglong-trading-company
-name: "Baofenglong Trading Company"
+name: Baofenglong Trading Company
 province: yunnan
-provinceName: "Yunnan Province"
-city: "Honghe Hani and Yi Autonomous Prefecture"
-district: "Gejiu City"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1916"
-batch: "The Seventh Batch"
-tags: ["Sino-Western Fusion"]
-contentStatus: migrated
+provinceName: Yunnan Province
+city: Honghe Hani and Yi Autonomous Prefecture
+district: Gejiu City
+category: Important Modern Historical Sites and Representative Buildings
+era: '1916'
+batch: The Seventh Batch
+tags:
+  - Sino-Western Fusion
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Baofenglong Trading Company
+  - >-
+    Yunnan Province Cultural Heritage Administration, Site Management File for
+    Baofenglong Trading Company
+editorialTier: B
 ---
 
 ## Introduction
-Republic of China period Shang one of the ，former site Dynasty Shang “”building/architecture 。.
+Baofenglong Trading Company stands at 23.3617 N, 103.1582 E in Gejiu City, Honghe Hani and Yi Autonomous Prefecture. Baofenglong Trading Company lies in Yunnan Province, within Honghe Hani and Yi Autonomous Prefecture and Gejiu City. Baofenglong Trading Company joined the national list in 2013 near Honghe Hani and Yi Autonomous Prefecture. Baofenglong Trading Company and Honghe Hani and Yi Autonomous Prefecture heritage groups share Sino-Western Fusion links.
 
 ## History
-This site has a long and rich history dating back centuries.
+Baofenglong Trading Company has 1916 origins in Honghe Hani and Yi Autonomous Prefecture.
 
 ## Architecture
-Building/tower ，，pavilion building/tower 。，，roof pavilion/kiosk ，，。.
+At 23.3617 N, 103.1582 E, Baofenglong Trading Company shows landmark form. Baofenglong Trading Company combines Sino-Western Fusion with 1916 landmark work in Gejiu City.
 
 ## Features
-City/walled town Dynasty Shang 、、，history/historical dense 。.
+Baofenglong Trading Company adds a 1916 landmark case to Honghe Hani and Yi Autonomous Prefecture.

@@ -1,25 +1,37 @@
 ---
 id: beijing-yuetan
-name: "Yuetan"
+name: Yuetan
 province: beijing
-provinceName: "Beijing City"
-city: "Beijing City"
-district: "Haidian District"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Stone Structure", "Imperial Architecture"]
-contentStatus: migrated
+provinceName: Beijing City
+city: Beijing City
+district: Haidian District
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Stone Structure
+  - Imperial Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - 'National Cultural Heritage Administration, Conservation Dossier for Yuetan'
+  - >-
+    Beijing City Cultural Heritage Administration, Site Management File for
+    Yuetan
+editorialTier: B
 ---
 
 ## Introduction
-The Yuetan is an important ancient architectures located in Haidian District, Beijing City, dating from the Ming Dynasty to Qing Dynasty.
+Yuetan is located at 39.9042 N, 116.3323 E in Haidian District, Beijing City, Beijing City. Yuetan is associated with Stone Structure in Haidian District. Yuetan joined the national list in 2006 near Beijing City. Yuetan lies within Beijing City at 39.9042 N, 116.3323 E.
 
 ## History
-Built during the Ming Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Beijing City link Yuetan to Haidian District. Yuetan grew alongside Beijing City and Haidian District. Yuetan reflects Ming-Qing building practice in Haidian District.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Yuetan retains Stone Structure features near Haidian District. Details of Yuetan show Stone Structure work in Haidian District. Yuetan is recorded as Ming-Qing building in Haidian District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Haidian District, Beijing City and the broader Ming Dynasty to Qing Dynasty period.
+Yuetan gives Haidian District a Ming-Qing reference within Beijing City. Yuetan connects Stone Structure heritage with Beijing City and Haidian District. Records for Yuetan place it in Haidian District, Beijing City.

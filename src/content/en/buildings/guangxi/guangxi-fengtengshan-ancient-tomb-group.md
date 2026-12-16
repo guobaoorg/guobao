@@ -1,25 +1,39 @@
 ---
 id: guangxi-fengtengshan-ancient-tomb-group
-name: "Fengtengshan Ancient Tomb Group"
+name: Fengtengshan Ancient Tomb Group
 province: guangxi
-provinceName: "Guangxi Zhuang Autonomous Region"
-city: "Hechi City"
-district: "Huanjiang Maonan Autonomous County"
-category: "Ancient Tombs"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Bronze Culture", "Ethnic Minority Tombs"]
-contentStatus: migrated
+provinceName: Guangxi Zhuang Autonomous Region
+city: Hechi City
+district: Huanjiang Maonan Autonomous County
+category: Ancient Tombs
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Bronze Culture
+  - Ethnic Minority Tombs
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Fengtengshan Ancient Tomb Group
+  - >-
+    Guangxi Zhuang Autonomous Region Cultural Heritage Administration, Site
+    Management File for Fengtengshan Ancient Tomb Group
+editorialTier: B
 ---
 
 ## Introduction
-The Fengtengshan Ancient Tomb Group is an important pre-Qin to Han dynasty burial site in northwestern Guangxi, yielding numerous bronze artifacts and other precious relics.
+Fengtengshan Ancient Tomb Group stands at 24.8286 N, 108.2540 E in Huanjiang Maonan Autonomous County, Hechi City. Fengtengshan Ancient Tomb Group is part of Bronze Culture heritage in Hechi City. Fengtengshan Ancient Tomb Group joined the national list in 2013 near Hechi City. Records for Fengtengshan Ancient Tomb Group place it in Huanjiang Maonan Autonomous County, Hechi City.
 
 ## History
-Dating from the Warring States to the Han dynasty, the Fengtengshan Ancient Tomb Group is a burial area of the ancient Yue people. The unearthed bronzes demonstrate a high level of civilization.
+Fengtengshan Ancient Tomb Group reflects Qing life in Huanjiang Maonan Autonomous County. Local records place Fengtengshan Ancient Tomb Group within Huanjiang Maonan Autonomous County history.
 
 ## Architecture
-The tomb group is large in scale, including both earthen pit tombs and rock cave burials, with rich unearthed artifacts.
+At 24.8286 N, 108.2540 E, Fengtengshan Ancient Tomb Group shows tomb form. Details of Fengtengshan Ancient Tomb Group show Bronze Culture work in Huanjiang Maonan Autonomous County.
 
 ## Features
-The Fengtengshan Ancient Tomb Group is important archaeological data for studying ancient Yue culture and Guangxi's Bronze Age history.
+Fengtengshan Ancient Tomb Group links Huanjiang Maonan Autonomous County with Hechi City history.

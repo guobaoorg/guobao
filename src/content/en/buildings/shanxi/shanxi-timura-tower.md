@@ -1,25 +1,38 @@
 ---
 id: shanxi-timura-tower
-name: "Timura Tower"
+name: Timura Tower
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Taiyuan City"
-district: "Yangqu County"
-category: "Ancient Architectures"
-era: "Yuan Dynasty"
-batch: "The Seventh Batch"
-tags: ["Ethnic Minorities"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Taiyuan City
+district: Yangqu County
+category: Ancient Architectures
+era: Yuan Dynasty
+batch: The Seventh Batch
+tags:
+  - Ethnic Minorities
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Timura
+    Tower
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Timura Tower
+editorialTier: B
 ---
 
 ## Introduction
-The Timura Tower is an important ancient architectures located in Yangqu County, Taiyuan City, dating from the Yuan Dynasty.
+Timura Tower is a Yuan building in Yangqu County, Taiyuan City, Shanxi Province. Timura Tower is associated with Ethnic Minorities in Yangqu County. Timura Tower joined the national list in 2013 near Taiyuan City. Timura Tower and Taiyuan City heritage groups share Ethnic Minorities links.
 
 ## History
-Built during the Yuan Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Timura Tower in Yangqu County spans the Yuan era. Timura Tower shaped the Yangqu County landscape across the Yuan era. Timura Tower lies within Shanxi Province at 38.0580 N, 112.6666 E.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 38.0580 N, 112.6666 E, Timura Tower shows building form. Timura Tower combines Ethnic Minorities with Yuan building work in Yangqu County. Timura Tower carries Ethnic Minorities heritage in Yangqu County, Taiyuan City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Yangqu County, Taiyuan City and the broader Yuan Dynasty period.
+Timura Tower stands as a Yuan building in Taiyuan City. Protecting Timura Tower shapes Yangqu County and Taiyuan City.

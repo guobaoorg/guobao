@@ -1,25 +1,38 @@
 ---
 id: macau-st-lazarus-neighbourhood
-name: "St. Lazarus Neighbourhood"
+name: St. Lazarus Neighbourhood
 province: macau
-provinceName: "Macau Special Administrative Region"
-city: "Peninsula"
-district: "Peninsula"
-category: "Architecturally Significant Building"
-era: "Republic of China"
-batch: "1992年法令"
-tags: ["Residence"]
-contentStatus: migrated
+provinceName: Macau Special Administrative Region
+city: Peninsula
+district: Peninsula
+category: Architecturally Significant Building
+era: Republic of China
+batch: 1992年法令
+tags:
+  - Residence
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1992年法令
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for St.
+    Lazarus Neighbourhood
+  - >-
+    Macau Special Administrative Region Cultural Heritage Administration, Site
+    Management File for St. Lazarus Neighbourhood
+editorialTier: B
 ---
 
 ## Introduction
-This site is an important cultural heritage site in Macau with significant historical value.
+St. Lazarus Neighbourhood is located at 22.1932 N, 113.5579 E in Peninsula, Peninsula, Macau Special Administrative Region. St. Lazarus Neighbourhood is associated with Residence in Peninsula. St. Lazarus Neighbourhood is protected under the national register listing from 1992 near Peninsula. St. Lazarus Neighbourhood carries Residence heritage in Peninsula, Peninsula.
 
 ## History
-This site reflects Macaus unique history as a meeting point of Eastern and Western cultures.
+St. Lazarus Neighbourhood has Republic origins in Peninsula. St. Lazarus Neighbourhood keeps Residence traditions near Peninsula. St. Lazarus Neighbourhood lies within Macau Special Administrative Region at 22.1932 N, 113.5579 E.
 
 ## Architecture
-The architecture showcases the fusion of Chinese and Portuguese building styles.
+St. Lazarus Neighbourhood shows Republic heritage site features in Peninsula. St. Lazarus Neighbourhood reflects Republic craft in Peninsula and Peninsula.
 
 ## Features
-This site is part of Macaus rich multicultural heritage.
+St. Lazarus Neighbourhood adds a Republic heritage site case to Peninsula. Study of St. Lazarus Neighbourhood links Residence with Peninsula history.

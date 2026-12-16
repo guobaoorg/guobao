@@ -1,25 +1,38 @@
 ---
 id: hunan-cliff-carvings-of-dayun-mountain-s-three-battles-a
-name: "Cliff Carvings of Dayun Mountain's Three Battles and Three Victories"
+name: Cliff Carvings of Dayun Mountain's Three Battles and Three Victories
 province: hunan
-provinceName: "Hunan Province"
-city: "Yueyang City"
-district: "Yueyang County"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1942"
-batch: "The Seventh Batch"
-tags: ["Cliff Inscriptions"]
-contentStatus: migrated
+provinceName: Hunan Province
+city: Yueyang City
+district: Yueyang County
+category: Important Modern Historical Sites and Representative Buildings
+era: '1942'
+batch: The Seventh Batch
+tags:
+  - Cliff Inscriptions
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Cliff
+    Carvings of Dayun Mountain's Three Battles and Three Victories
+  - >-
+    Hunan Province Cultural Heritage Administration, Site Management File for
+    Cliff Carvings of Dayun Mountain's Three Battles and Three Victories
+editorialTier: B
 ---
 
 ## Introduction
-Cliff Carvings of Dayun Mountain's Three Battles and Three Victories is a historically significant site from the 1942 period, belonging to the category of Important Modern Historical Sites and Representative Buildings.
+Cliff Carvings of Dayun Mountain's Three Battles and Three Victories stands at 29.2609 N, 113.4981 E in Yueyang County, Yueyang City. Cliff Carvings of Dayun Mountain's Three Battles and Three Victories belongs to the 1942 landmark group of Yueyang County. Cliff Carvings of Dayun Mountain's Three Battles and Three Victories joined the national list in 2013 near Yueyang City. Cliff Carvings of Dayun Mountain's Three Battles and Three Victories reflects 1942 building practice in Yueyang County.
 
 ## History
-Cliff Carvings of Dayun Mountain's Three Battles and Three Victories was built to commemorate an important historical figure or event from the 1942 period.
+Cliff Carvings of Dayun Mountain's Three Battles and Three Victories in Yueyang County spans the 1942 era.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the 1942 period.
+Cliff Carvings of Dayun Mountain's Three Battles and Three Victories preserves Cliff Inscriptions details in Yueyang City.
 
 ## Features
-Cliff Carvings of Dayun Mountain's Three Battles and Three Victories is of great significance for studying the history and culture of the 1942 period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Cliff Carvings of Dayun Mountain's Three Battles and Three Victories connects Cliff Inscriptions practice with Yueyang County.

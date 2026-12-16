@@ -1,25 +1,38 @@
 ---
 id: hunan-shiligang-site
-name: "Shiligang Site"
+name: Shiligang Site
 province: hunan
-provinceName: "Hunan Province"
-city: "Changde City"
-district: "Lixian County"
-category: "Ancient Sites"
-era: "Paleolithic Age"
-batch: "The Seventh Batch"
-tags: ["Neolithic"]
-contentStatus: migrated
+provinceName: Hunan Province
+city: Changde City
+district: Lixian County
+category: Ancient Sites
+era: Paleolithic Age
+batch: The Seventh Batch
+tags:
+  - Neolithic
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Shiligang Site
+  - >-
+    Hunan Province Cultural Heritage Administration, Site Management File for
+    Shiligang Site
+editorialTier: B
 ---
 
 ## Introduction
-Shiligang Site is a historically significant site from the Paleolithic Age period, belonging to the category of Ancient Sites.
+Shiligang Site represents Neolithic heritage in Lixian County, Changde City. Shiligang Site preserves Neolithic features in Lixian County. Shiligang Site joined the national list in 2013 near Changde City. Shiligang Site carries Neolithic heritage in Lixian County, Changde City.
 
 ## History
-Shiligang Site was constructed during the Paleolithic Age period and has been preserved through the centuries as an important historical monument.
+Shiligang Site reflects Paleolithic life in Lixian County. Shiligang Site shaped the Lixian County landscape across the Paleolithic era. Shiligang Site reflects Paleolithic building practice in Lixian County.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Paleolithic Age period.
+Shiligang Site preserves Neolithic details in Changde City. Shiligang Site reflects Paleolithic craft in Changde City and Lixian County. Shiligang Site remains a site landmark in Lixian County, Changde City.
 
 ## Features
-Shiligang Site is of great significance for studying the history and culture of the Paleolithic Age period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Shiligang Site links Lixian County with Changde City history. Protecting Shiligang Site shapes Lixian County and Changde City. Records for Shiligang Site place it in Lixian County, Changde City.

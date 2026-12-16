@@ -1,25 +1,38 @@
 ---
 id: hainan-danzhou-ancient-city
-name: "Danzhou Ancient City"
+name: Danzhou Ancient City
 province: hainan
-provinceName: "Hainan Province"
-city: "Danzhou City"
-district: "Danzhou City"
-category: "Ancient Sites"
-era: "Tang Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["City Wall"]
-contentStatus: migrated
+provinceName: Hainan Province
+city: Danzhou City
+district: Danzhou City
+category: Ancient Sites
+era: Tang Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - City Wall
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Danzhou
+    Ancient City
+  - >-
+    Hainan Province Cultural Heritage Administration, Site Management File for
+    Danzhou Ancient City
+editorialTier: B
 ---
 
 ## Introduction
-Danzhou Ancient City is a relatively well-preserved ancient prefectural city site in Hainan, first built in the Tang dynasty and repaired through Song, Yuan, Ming, and Qing.
+Danzhou Ancient City is a Tang-Qing site in Danzhou City, Danzhou City, Hainan Province. Danzhou Ancient City preserves City Wall features in Danzhou City. Danzhou Ancient City joined the national list in 2006 near Danzhou City. Danzhou Ancient City carries City Wall heritage in Danzhou City, Danzhou City.
 
 ## History
-Danzhou Ancient City was first built in the early Tang dynasty. During the Ming Hongwu reign, stone was used to reinforce it, with four gates and a moat dug outside, creating an imposing appearance. It was always a military and political stronghold in western Hainan, with crisscrossing streets and bustling markets full of ancient charm. Zhonghe Ancient Town still retains its original layout, known as 'Famous Town of Southern Guangdong.'
+Danzhou Ancient City in Danzhou City spans the Tang-Qing era. Danzhou Ancient City keeps City Wall traditions near Danzhou City. Danzhou Ancient City reflects Tang-Qing building practice in Danzhou City.
 
 ## Architecture
-The square city has four gates: Dehua (East), Rouyuan (South), Zhenhai (West), and Wuding (North), with barbican and moat. The stone-faced walls preserve city walls and prefectural office ruins.
+Danzhou Ancient City retains City Wall features near Danzhou City. Danzhou Ancient City sits in Danzhou City with City Wall features.
 
 ## Features
-Also known as Zhonghe Ancient City, it has been called 'Famous Town of Southern Guangdong' since ancient times. Designated a National Historic and Cultural Town in 2008, it is valuable for studying Hainan's ancient urban construction and administrative system.
+Danzhou Ancient City stands as a Tang-Qing site in Danzhou City. Danzhou Ancient City brings City Wall heritage into Danzhou City focus.

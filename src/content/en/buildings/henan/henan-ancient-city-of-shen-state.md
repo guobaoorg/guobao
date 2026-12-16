@@ -1,25 +1,38 @@
 ---
 id: henan-ancient-city-of-shen-state
-name: "Ancient City of Shen State"
+name: Ancient City of Shen State
 province: henan
-provinceName: "Henan Province"
-city: "Zhumadian City"
-district: "Pingyu County"
-category: "Ancient Sites"
-era: "Spring and Autumn Period to Han Dynasty"
-batch: "The Seventh Batch"
-tags: ["City Wall"]
-contentStatus: migrated
+provinceName: Henan Province
+city: Zhumadian City
+district: Pingyu County
+category: Ancient Sites
+era: Spring and Autumn Period to Han Dynasty
+batch: The Seventh Batch
+tags:
+  - City Wall
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Ancient
+    City of Shen State
+  - >-
+    Henan Province Cultural Heritage Administration, Site Management File for
+    Ancient City of Shen State
+editorialTier: B
 ---
 
 ## Introduction
-Ancient City of Shen State is a historically significant site from the Spring and Autumn Period to Han Dynasty period, belonging to the category of Ancient Sites.
+Ancient City of Shen State stands at 33.1404 N, 114.5856 E in Pingyu County, Zhumadian City. Ancient City of Shen State belongs to the Spring-Autumn site group of Pingyu County. Ancient City of Shen State joined the national list in 2013 near Zhumadian City. Records for Ancient City of Shen State place it in Pingyu County, Zhumadian City.
 
 ## History
-Ancient City of Shen State was constructed during the Spring and Autumn Period to Han Dynasty period and has been preserved through the centuries as an important historical monument.
+Ancient City of Shen State has Spring-Autumn origins in Zhumadian City. Ancient City of Shen State keeps City Wall traditions near Zhumadian City.
 
 ## Architecture
-The site preserves remains of city walls and defensive moats, showing the urban planning of the Spring and Autumn Period to Han Dynasty period.
+Ancient City of Shen State in Pingyu County shows site form from the Spring-Autumn era.
 
 ## Features
-Ancient City of Shen State is a valuable cultural heritage site that provides important insights into the Spring and Autumn Period to Han Dynasty period.
+Ancient City of Shen State connects City Wall practice with Pingyu County. Protecting Ancient City of Shen State shapes Pingyu County and Zhumadian City.

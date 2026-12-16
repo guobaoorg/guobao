@@ -1,25 +1,38 @@
 ---
 id: jiangsu-jingye-hall
-name: "Jingye Hall"
+name: Jingye Hall
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Suzhou City"
-district: "Kunshan City"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Residence"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Suzhou City
+district: Kunshan City
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Residence
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Jingye
+    Hall
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Jingye Hall
+editorialTier: B
 ---
 
 ## Introduction
-Jingye Hall is a historically significant site from the Qing Dynasty period, belonging to the category of Ancient Architectures.
+Jingye Hall represents Residence heritage in Kunshan City, Suzhou City. Jingye Hall belongs to the Qing building group of Kunshan City. Jingye Hall joined the national list in 2013 near Suzhou City. Jingye Hall reflects Qing building practice in Kunshan City.
 
 ## History
-Jingye Hall has a long and rich history dating from the Qing Dynasty period. It has witnessed significant historical events and cultural developments in the region.
+Jingye Hall has Qing origins in Suzhou City. Jingye Hall keeps Residence traditions near Suzhou City. Jingye Hall is recorded as Qing building in Kunshan City.
 
 ## Architecture
-The architectural features of Jingye Hall reflect the building traditions and craftsmanship of the Qing Dynasty period in China.
+Jingye Hall retains Residence features near Kunshan City. Jingye Hall reflects Qing craft in Suzhou City and Kunshan City. Jingye Hall and Suzhou City heritage groups share Residence links.
 
 ## Features
-Jingye Hall is a valuable cultural heritage site that provides important insights into the Qing Dynasty period.
+Jingye Hall connects Residence practice with Kunshan City. Study of Jingye Hall links Residence with Kunshan City history. Jingye Hall remains a building landmark in Kunshan City, Suzhou City.

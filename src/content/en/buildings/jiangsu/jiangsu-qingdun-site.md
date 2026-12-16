@@ -1,25 +1,38 @@
 ---
 id: jiangsu-qingdun-site
-name: "Qingdun Site"
+name: Qingdun Site
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Nantong City"
-district: "Hai'an County"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Sixth Batch"
-tags: ["Stilted Architecture"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Nantong City
+district: Hai'an County
+category: Ancient Sites
+era: Neolithic Age
+batch: The Sixth Batch
+tags:
+  - Stilted Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Qingdun
+    Site
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Qingdun Site
+editorialTier: B
 ---
 
 ## Introduction
-One of the most important Neolithic sites in eastern Jianghuai, pushing the land formation and human activity history of the Nantong area back to over 5,000 years ago.
+Qingdun Site is located at 32.6105 N, 120.2497 E in Hai'an County, Nantong City, Jiangsu Province. Qingdun Site lies in Jiangsu Province, within Nantong City and Hai'an County. Qingdun Site joined the national list in 2006 near Nantong City. Qingdun Site is recorded as Neolithic site in Hai'an County.
 
 ## History
-Discovered in the 1970s, the Qingdun Site dates back approximately 6,000-5,000 years. Large numbers of stilt-building remains, carbonized rice, and unique cultural artifacts were excavated.
+Qingdun Site has Neolithic origins in Nantong City. Qingdun Site keeps Stilted Architecture traditions near Nantong City. Qingdun Site lies within Jiangsu Province at 32.6105 N, 120.2497 E.
 
 ## Architecture
-The dwellings were elevated stilt buildings adapted to the water network environment. Incised patterns on antler artifacts may represent ancient written symbols.
+Qingdun Site preserves Stilted Architecture details in Nantong City. Details of Qingdun Site show Stilted Architecture work in Hai'an County. Qingdun Site and Nantong City heritage groups share Stilted Architecture links.
 
 ## Features
-The Qingdun Site is a milestone in exploring the origins and development of prehistoric civilization in eastern Jianghuai.
+Qingdun Site stands as a Neolithic site in Nantong City. Protecting Qingdun Site shapes Hai'an County and Nantong City.

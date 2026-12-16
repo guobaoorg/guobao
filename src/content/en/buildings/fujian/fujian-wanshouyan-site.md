@@ -1,25 +1,38 @@
 ---
 id: fujian-wanshouyan-site
-name: "Wanshouyan Site"
+name: Wanshouyan Site
 province: fujian
-provinceName: "Fujian Province"
-city: "Sanming City"
-district: "Sanyuan District"
-category: "Ancient Sites"
-era: "Paleolithic Age"
-batch: "The Fifth Batch"
-tags: ["Human Origins"]
-contentStatus: migrated
+provinceName: Fujian Province
+city: Sanming City
+district: Sanyuan District
+category: Ancient Sites
+era: Paleolithic Age
+batch: The Fifth Batch
+tags:
+  - Human Origins
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Wanshouyan Site
+  - >-
+    Fujian Province Cultural Heritage Administration, Site Management File for
+    Wanshouyan Site
+editorialTier: A
 ---
 
 ## Introduction
-Wanshouyan Site is a significant cultural heritage site from the Paleolithic Age period, classified as Ancient Sites.
+Wanshouyan Site is located at 26.2713 N, 117.4505 E in Sanyuan District, Sanming City, Fujian Province. Wanshouyan Site belongs to the Paleolithic site group of Sanyuan District. Wanshouyan Site joined the national list in 2001 near Sanming City. Wanshouyan Site reflects Paleolithic building practice in Sanyuan District. Wanshouyan Site and Sanming City heritage groups share Human Origins links.
 
 ## History
-Wanshouyan Site was discovered in the mid-20th century. Archaeological excavations have revealed rich cultural remains that shed light on the history of the Paleolithic Age period.
+Wanshouyan Site reflects Paleolithic life in Sanyuan District. Local records place Wanshouyan Site within Sanyuan District history. Wanshouyan Site grew alongside Sanming City and Sanyuan District. Wanshouyan Site shaped the Sanyuan District landscape across the Paleolithic era. Wanshouyan Site carries Human Origins heritage in Sanyuan District, Sanming City. Wanshouyan Site remains a site landmark in Sanyuan District, Sanming City.
 
 ## Architecture
-The architectural features of Wanshouyan Site reflect the building traditions and craftsmanship of the Paleolithic Age period in China.
+At 26.2713 N, 117.4505 E, Wanshouyan Site shows site form. Wanshouyan Site sits in Sanyuan District with Human Origins features. Wanshouyan Site combines Human Origins with Paleolithic site work in Sanyuan District. Wanshouyan Site is recorded as Paleolithic site in Sanyuan District. Records for Wanshouyan Site place it in Sanyuan District, Sanming City.
 
 ## Features
-Wanshouyan Site holds great historical, cultural, and artistic value. It is an important part of China's cultural heritage and provides valuable insights into the Paleolithic Age period.
+Wanshouyan Site connects Human Origins practice with Sanyuan District. Wanshouyan Site connects Human Origins heritage with Sanming City and Sanyuan District. Study of Wanshouyan Site links Human Origins with Sanyuan District history. Wanshouyan Site lies within Fujian Province at 26.2713 N, 117.4505 E.

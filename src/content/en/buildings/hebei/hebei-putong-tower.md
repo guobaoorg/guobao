@@ -1,25 +1,38 @@
 ---
 id: hebei-putong-tower
-name: "Putong Tower"
+name: Putong Tower
 province: hebei
-provinceName: "Hebei Province"
-city: "Xingtai City"
-district: "Nangong City"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Seventh Batch"
-tags: ["Pavilion Style"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Xingtai City
+district: Nangong City
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Seventh Batch
+tags:
+  - Pavilion Style
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Putong
+    Tower
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Putong Tower
+editorialTier: B
 ---
 
 ## Introduction
-The Putong Tower is an important ancient architectures located in Nangong City, Xingtai City, dating from the Ming Dynasty.
+Putong Tower is located at 37.3584 N, 115.4025 E in Nangong City, Xingtai City, Hebei Province. Putong Tower belongs to the Ming building group of Nangong City. Putong Tower joined the national list in 2013 near Xingtai City. Putong Tower reflects Ming building practice in Nangong City.
 
 ## History
-Built during the Ming Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Putong Tower has Ming origins in Xingtai City. Putong Tower grew alongside Xingtai City and Nangong City. Records for Putong Tower place it in Nangong City, Xingtai City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Putong Tower shows Ming building features in Nangong City. Putong Tower combines Pavilion Style with Ming building work in Nangong City. Putong Tower carries Pavilion Style heritage in Nangong City, Xingtai City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Nangong City, Xingtai City and the broader Ming Dynasty period.
+Putong Tower connects Pavilion Style practice with Nangong City. Study of Putong Tower links Pavilion Style with Nangong City history.

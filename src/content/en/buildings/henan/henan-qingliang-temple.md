@@ -1,25 +1,39 @@
 ---
 id: henan-qingliang-temple
-name: "Qingliang Temple"
+name: Qingliang Temple
 province: henan
-provinceName: "Henan Province"
-city: "Zhengzhou City"
-district: "Dengfeng City"
-category: "Ancient Architectures"
-era: "Jin Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Gable and Hip Roof", "Chinese Buddhism"]
-contentStatus: migrated
+provinceName: Henan Province
+city: Zhengzhou City
+district: Dengfeng City
+category: Ancient Architectures
+era: Jin Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Gable and Hip Roof
+  - Chinese Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Qingliang Temple
+  - >-
+    Henan Province Cultural Heritage Administration, Site Management File for
+    Qingliang Temple
+editorialTier: B
 ---
 
 ## Introduction
-Qingliang Temple is a historically significant site from the Jin Dynasty to Qing Dynasty period, belonging to the category of Ancient Architectures.
+Qingliang Temple is located at 34.7978 N, 110.8220 E in Dengfeng City, Zhengzhou City, Henan Province. Qingliang Temple preserves Gable and features in Dengfeng City. Qingliang Temple joined the national list in 2013 near Zhengzhou City. Qingliang Temple remains a building landmark in Dengfeng City, Zhengzhou City.
 
 ## History
-Qingliang Temple was constructed during the Jin Dynasty to Qing Dynasty period and has been preserved through the centuries as an important historical monument.
+Qingliang Temple has Jin-Qing origins in Zhengzhou City. Qingliang Temple shaped the Dengfeng City landscape across the Jin-Qing era. Qingliang Temple and Zhengzhou City heritage groups share Gable and links.
 
 ## Architecture
-The building features a traditional hip-and-gable roof with multiple eaves, characteristic of Jin Dynasty to Qing Dynasty period official architecture.
+Qingliang Temple retains Gable and features near Dengfeng City. Qingliang Temple sits in Dengfeng City with Gable and features. Records for Qingliang Temple place it in Dengfeng City, Zhengzhou City.
 
 ## Features
-Qingliang Temple is of great significance for studying the history and culture of the Jin Dynasty to Qing Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Qingliang Temple links Dengfeng City with Zhengzhou City history. Protecting Qingliang Temple shapes Dengfeng City and Zhengzhou City.

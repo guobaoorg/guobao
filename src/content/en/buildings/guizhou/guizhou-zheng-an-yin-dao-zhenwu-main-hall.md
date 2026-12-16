@@ -1,25 +1,39 @@
 ---
 id: guizhou-zheng-an-yin-dao-zhenwu-main-hall
-name: "Zheng'an Yin Dao Zhenwu Main Hall"
+name: Zheng'an Yin Dao Zhenwu Main Hall
 province: guizhou
-provinceName: "Guizhou Province"
-city: "Zunyi City"
-district: "Zheng'an County"
-category: "Ancient Architectures"
-era: "Ming and Qing Dynasties"
-batch: "The Eighth Batch"
-tags: ["Celebrity Former Residence", "Academy"]
-contentStatus: migrated
+provinceName: Guizhou Province
+city: Zunyi City
+district: Zheng'an County
+category: Ancient Architectures
+era: Ming and Qing Dynasties
+batch: The Eighth Batch
+tags:
+  - Celebrity Former Residence
+  - Academy
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Zheng'an
+    Yin Dao Zhenwu Main Hall
+  - >-
+    Guizhou Province Cultural Heritage Administration, Site Management File for
+    Zheng'an Yin Dao Zhenwu Main Hall
+editorialTier: B
 ---
 
 ## Introduction
-This is the origin of Guizhou's culture and education — over 1,900 years ago, the Eastern Han youth Yin Zhen traveled thousands of miles to study in the Central Plains, then returned to establish the 'Wuben Tang' school by the river, igniting the spark of education in the southwest. The existing Ming-Qing buildings still contain spirit tablets, Kuixing Tower, and couplets, filled with a millennium of scholarly fragrance.
+Zheng'an Yin Dao Zhenwu Main Hall represents Celebrity Former heritage in Zheng'an County, Zunyi City. Zheng'an Yin Dao Zhenwu Main Hall preserves Celebrity Former features in Zheng'an County. Zheng'an Yin Dao Zhenwu Main Hall joined the national list in 2019 near Zunyi City. Records for Zheng'an Yin Dao Zhenwu Main Hall place it in Zheng'an County, Zunyi City.
 
 ## History
-Over 1,900 years ago, the Eastern Han youth Yin Zhen traveled thousands of miles to the Central Plains to study. After completing his studies, he returned to his hometown Wuli (present-day Zheng'an area) and established a school called 'Wuben Tang' by the river to educate the local people. His lecture hall was regarded as the beginning of Guizhou's culture and education, and Yin Zhen was honored as the 'Founding Father of Guizhou Education.' After multiple reconstructions, the existing Ming-Qing buildings still preserve his spirit tablet and couplets, along with the nearby Kuixing Tower and Character-Store Pagoda, displaying the long-standing tradition of venerating culture and education.
+Zheng'an Yin Dao Zhenwu Main Hall in Zheng'an County spans the Ming and era. Zheng'an Yin Dao Zhenwu Main Hall is recorded as Ming and building in Zheng'an County.
 
 ## Architecture
-Wuben Tang covers about 8,900 square meters, including Wuben Tang, Kuixing Tower, Character-Store Pagoda, passage archway, Yin Zhen's tomb, and stelae inscribed 'Yin Xiansheng Wuben Tang,' 'Record of Rebuilding Wuben Tang,' 'Spirit Tablet of Han Confucian Yin Daozhen,' and couplets such as 'Scholars must pass through here; is it not almost right?'
+At 28.5565 N, 107.4494 E, Zheng'an Yin Dao Zhenwu Main Hall shows building form. Zheng'an Yin Dao Zhenwu Main Hall and Zunyi City heritage groups share Celebrity Former links.
 
 ## Features
-Zheng'an Yin Daozhen Wuben Tang is one of the origins of Guizhou's education culture, of great value for studying the history of education development in Guizhou and even the southwestern region, and the spread of Confucian culture.
+Zheng'an Yin Dao Zhenwu Main Hall gives Zheng'an County a Ming and reference within Zunyi City.

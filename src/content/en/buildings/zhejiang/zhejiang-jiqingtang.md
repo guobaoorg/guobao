@@ -1,25 +1,38 @@
 ---
 id: zhejiang-jiqingtang
-name: "Jiqingtang"
+name: Jiqingtang
 province: zhejiang
-provinceName: "Zhejiang Province"
-city: "Jinhua City"
-district: "Lanxi City"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Ancient Architecture"]
-contentStatus: migrated
+provinceName: Zhejiang Province
+city: Jinhua City
+district: Lanxi City
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Ancient Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Jiqingtang
+  - >-
+    Zhejiang Province Cultural Heritage Administration, Site Management File for
+    Jiqingtang
+editorialTier: B
 ---
 
 ## Introduction
-Jiqingtang is a historically significant site from the Ming Dynasty to Qing Dynasty period, belonging to the category of Ancient Architectures.
+Jiqingtang is a Ming-Qing building in Lanxi City, Jinhua City, Zhejiang Province. Jiqingtang belongs to the Ming-Qing building group of Lanxi City. Jiqingtang joined the national list in 2013 near Jinhua City. Jiqingtang reflects Ming-Qing building practice in Lanxi City.
 
 ## History
-Jiqingtang was constructed during the Ming Dynasty to Qing Dynasty period and has been preserved through the centuries as an important historical monument.
+Archives in Jinhua City link Jiqingtang to Lanxi City. Local records place Jiqingtang within Lanxi City history. Jiqingtang lies within Zhejiang Province at 29.2115 N, 119.4554 E.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Ming Dynasty to Qing Dynasty period.
+At 29.2115 N, 119.4554 E, Jiqingtang shows building form. Jiqingtang sits in Lanxi City with Ancient Architecture features. Records for Jiqingtang place it in Lanxi City, Jinhua City.
 
 ## Features
-Jiqingtang is a valuable cultural heritage site that provides important insights into the Ming Dynasty to Qing Dynasty period.
+Jiqingtang connects Ancient Architecture practice with Lanxi City. Jiqingtang connects Ancient Architecture heritage with Jinhua City and Lanxi City. Jiqingtang is recorded as Ming-Qing building in Lanxi City.

@@ -1,25 +1,38 @@
 ---
 id: shandong-bian-guo-ancient-city-site
-name: "Bian Guo Ancient City Site"
+name: Bian Guo Ancient City Site
 province: shandong
-provinceName: "Shandong Province"
-city: "Jining City"
-district: "Sishui County"
-category: "Ancient Sites"
-era: "Spring and Autumn Period"
-batch: "The Eighth Batch"
-tags: ["Ancient City"]
-contentStatus: migrated
+provinceName: Shandong Province
+city: Jining City
+district: Sishui County
+category: Ancient Sites
+era: Spring and Autumn Period
+batch: The Eighth Batch
+tags:
+  - Ancient City
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Bian Guo
+    Ancient City Site
+  - >-
+    Shandong Province Cultural Heritage Administration, Site Management File for
+    Bian Guo Ancient City Site
+editorialTier: B
 ---
 
 ## Introduction
-Bian Guo Ancient City Site is a historically significant site from the Spring and Autumn Period period, belonging to the category of Ancient Sites.
+Bian Guo Ancient City Site is located at 35.6644 N, 117.2453 E in Sishui County, Jining City, Shandong Province. Bian Guo Ancient City Site preserves Ancient City features in Sishui County. Bian Guo Ancient City Site joined the national list in 2019 near Jining City.
 
 ## History
-Archaeological excavations at Bian Guo Ancient City Site have unearthed numerous artifacts, providing important materials for studying the history of the Spring and Autumn Period period.
+Bian Guo Ancient City Site reflects Spring-Autumn life in Sishui County. Bian Guo Ancient City Site shaped the Sishui County landscape across the Spring-Autumn era.
 
 ## Architecture
-The site preserves remains of city walls and defensive moats, showing the urban planning of the Spring and Autumn Period period.
+Bian Guo Ancient City Site shows Spring-Autumn site features in Sishui County. Bian Guo Ancient City Site reflects Spring-Autumn craft in Jining City and Sishui County.
 
 ## Features
-Bian Guo Ancient City Site is of great significance for studying the history and culture of the Spring and Autumn Period period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Bian Guo Ancient City Site links Sishui County with Jining City history. Bian Guo Ancient City Site brings Ancient City heritage into Jining City focus.

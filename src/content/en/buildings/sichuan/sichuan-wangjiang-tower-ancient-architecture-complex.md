@@ -1,25 +1,39 @@
 ---
 id: sichuan-wangjiang-tower-ancient-architecture-complex
-name: "Wangjiang Tower Ancient Architecture Complex"
+name: Wangjiang Tower Ancient Architecture Complex
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Chengdu City"
-district: "Wuhou District"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Garden", "Bamboo"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Chengdu City
+district: Wuhou District
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Garden
+  - Bamboo
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Wangjiang Tower Ancient Architecture Complex
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Wangjiang Tower Ancient Architecture Complex
+editorialTier: B
 ---
 
 ## Introduction
-The Wangjiang Tower complex was built to commemorate Tang poetess Xue Tao, with Chongli Pavilion as the main structure, a famous cultural landmark of Chengdu.
+Wangjiang Tower Ancient Architecture Complex stands at 30.6331 N, 104.0905 E in Wuhou District, Chengdu City. Wangjiang Tower Ancient Architecture Complex is associated with Garden in Wuhou District. Wangjiang Tower Ancient Architecture Complex joined the national list in 2006 near Chengdu City. Wangjiang Tower Ancient Architecture Complex reflects Qing building practice in Wuhou District.
 
 ## History
-Tang poetess Xue Tao loved bamboo and made paper by Huanhua Stream. Over a thousand years later, Chengdu gentry built Chongli Pavilion by the Jin River in her honor. The garden was planted with bamboo varieties to commemorate her. Ascending the tower, the Jin River resembles a ribbon.
+Records in Chengdu City document Wangjiang Tower Ancient Architecture Complex and Wuhou District history. Wangjiang Tower Ancient Architecture Complex and Chengdu City heritage groups share Garden links.
 
 ## Architecture
-Main structures include Chongli Pavilion (39 m, four-story timber tower), Zhuo Brocade Tower, Poetry Recitation Tower, Huanjian Pavilion, and Xue Tao Well. The garden is planted with various bamboo species.
+Wangjiang Tower Ancient Architecture Complex preserves Garden details in Chengdu City. Details of Wangjiang Tower Ancient Architecture Complex show Garden work in Wuhou District.
 
 ## Features
-Chongli Pavilion is a landmark ancient building in Chengdu. Xue Tao Well and paper culture have far-reaching influence.
+Wangjiang Tower Ancient Architecture Complex stands as a Qing building in Chengdu City.

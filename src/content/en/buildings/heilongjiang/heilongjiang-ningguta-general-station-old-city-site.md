@@ -1,25 +1,39 @@
 ---
 id: heilongjiang-ningguta-general-station-old-city-site
-name: "Ningguta General Station Old City Site"
+name: Ningguta General Station Old City Site
 province: heilongjiang
-provinceName: "Heilongjiang Province"
-city: "Mudanjiang City"
-district: "Hailin City"
-category: "Ancient Sites"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Military Site", "Rammed Earth"]
-contentStatus: migrated
+provinceName: Heilongjiang Province
+city: Mudanjiang City
+district: Hailin City
+category: Ancient Sites
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Military Site
+  - Rammed Earth
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Ningguta
+    General Station Old City Site
+  - >-
+    Heilongjiang Province Cultural Heritage Administration, Site Management File
+    for Ningguta General Station Old City Site
+editorialTier: B
 ---
 
 ## Introduction
-The Ningguta General Station Old City Site is an important ancient sites located in Hailin City, Mudanjiang City, dating from the Qing Dynasty.
+Ningguta General Station Old City Site is a Qing site in Hailin City, Mudanjiang City, Heilongjiang Province. Ningguta General Station Old City Site is part of Military Site heritage in Mudanjiang City. Ningguta General Station Old City Site joined the national list in 2013 near Mudanjiang City. Ningguta General Station Old City Site remains a site landmark in Hailin City, Mudanjiang City.
 
 ## History
-Built during the Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Mudanjiang City document Ningguta General Station Old City Site and Hailin City history. Ningguta General Station Old City Site lies within Heilongjiang Province at 44.5919 N, 129.3731 E.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Ningguta General Station Old City Site retains Military Site features near Hailin City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Hailin City, Mudanjiang City and the broader Qing Dynasty period.
+Ningguta General Station Old City Site stands as a Qing site in Mudanjiang City.

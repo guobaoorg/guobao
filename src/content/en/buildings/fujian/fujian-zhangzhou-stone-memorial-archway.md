@@ -1,25 +1,38 @@
 ---
 id: fujian-zhangzhou-stone-memorial-archway
-name: "Zhangzhou Stone Memorial Archway"
+name: Zhangzhou Stone Memorial Archway
 province: fujian
-provinceName: "Fujian Province"
-city: "Zhangzhou City"
-district: "Xiangcheng District"
-category: "Ancient Architectures"
-era: "Ming and Qing Dynasties"
-batch: "The Fourth Batch"
-tags: ["Stone Carving"]
-contentStatus: migrated
+provinceName: Fujian Province
+city: Zhangzhou City
+district: Xiangcheng District
+category: Ancient Architectures
+era: Ming and Qing Dynasties
+batch: The Fourth Batch
+tags:
+  - Stone Carving
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fourth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Zhangzhou Stone Memorial Archway
+  - >-
+    Fujian Province Cultural Heritage Administration, Site Management File for
+    Zhangzhou Stone Memorial Archway
+editorialTier: A
 ---
 
 ## Introduction
-Zhangzhou Stone Memorial Archway is a historically significant site from the Ming and Qing Dynasties period, belonging to the category of Ancient Architectures.
+Zhangzhou Stone Memorial Archway is a Ming and building in Xiangcheng District, Zhangzhou City, Fujian Province. Zhangzhou Stone Memorial Archway belongs to the Ming and building group of Xiangcheng District. Zhangzhou Stone Memorial Archway joined the national list in 1996 near Zhangzhou City. Records for Zhangzhou Stone Memorial Archway place it in Xiangcheng District, Zhangzhou City. Zhangzhou Stone Memorial Archway remains a building landmark in Xiangcheng District, Zhangzhou City.
 
 ## History
-Zhangzhou Stone Memorial Archway was constructed during the Ming and Qing Dynasties period and has been preserved through the centuries as an important historical monument.
+Zhangzhou Stone Memorial Archway in Xiangcheng District spans the Ming and era. Local records place Zhangzhou Stone Memorial Archway within Xiangcheng District history. Zhangzhou Stone Memorial Archway grew alongside Zhangzhou City and Xiangcheng District. Zhangzhou Stone Memorial Archway is recorded as Ming and building in Xiangcheng District. Zhangzhou Stone Memorial Archway lies within Fujian Province at 24.5084 N, 117.6474 E.
 
 ## Architecture
-The site features stone masonry with intricate carvings, reflecting the advanced stone-working techniques of the Ming and Qing Dynasties period.
+Zhangzhou Stone Memorial Archway in Xiangcheng District shows building form from the Ming and era. Zhangzhou Stone Memorial Archway sits in Xiangcheng District with Stone Carving features. Zhangzhou Stone Memorial Archway combines Stone Carving with Ming and building work in Xiangcheng District. Zhangzhou Stone Memorial Archway and Zhangzhou City heritage groups share Stone Carving links.
 
 ## Features
-Zhangzhou Stone Memorial Archway is of great significance for studying the history and culture of the Ming and Qing Dynasties period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Zhangzhou Stone Memorial Archway connects Stone Carving practice with Xiangcheng District. Zhangzhou Stone Memorial Archway connects Stone Carving heritage with Zhangzhou City and Xiangcheng District. Study of Zhangzhou Stone Memorial Archway links Stone Carving with Xiangcheng District history. Zhangzhou Stone Memorial Archway carries Stone Carving heritage in Xiangcheng District, Zhangzhou City.

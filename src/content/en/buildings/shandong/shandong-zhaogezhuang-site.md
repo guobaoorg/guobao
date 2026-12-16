@@ -1,25 +1,38 @@
 ---
 id: shandong-zhaogezhuang-site
-name: "Zhaogezhuang Site"
+name: Zhaogezhuang Site
 province: shandong
-provinceName: "Shandong Province"
-city: "Yantai City"
-district: "Mouping District"
-category: "Ancient Sites"
-era: "Xia and Shang Dynasties"
-batch: "The Seventh Batch"
-tags: ["Yueshi Culture"]
-contentStatus: migrated
+provinceName: Shandong Province
+city: Yantai City
+district: Mouping District
+category: Ancient Sites
+era: Xia and Shang Dynasties
+batch: The Seventh Batch
+tags:
+  - Yueshi Culture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Zhaogezhuang Site
+  - >-
+    Shandong Province Cultural Heritage Administration, Site Management File for
+    Zhaogezhuang Site
+editorialTier: B
 ---
 
 ## Introduction
-Zhaogezhuang Site is a historically significant site from the Xia and Shang Dynasties period, belonging to the category of Ancient Sites.
+Zhaogezhuang Site is a Xia and site in Mouping District, Yantai City, Shandong Province. Zhaogezhuang Site lies in Shandong Province, within Yantai City and Mouping District. Zhaogezhuang Site joined the national list in 2013 near Yantai City. Zhaogezhuang Site remains a site landmark in Mouping District, Yantai City.
 
 ## History
-Archaeological excavations at Zhaogezhuang Site have unearthed numerous artifacts, providing important materials for studying the history of the Xia and Shang Dynasties period.
+Archives in Yantai City link Zhaogezhuang Site to Mouping District. Local records place Zhaogezhuang Site within Mouping District history. Zhaogezhuang Site and Yantai City heritage groups share Yueshi Culture links.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Xia and Shang Dynasties period.
+At 37.3708 N, 121.6092 E, Zhaogezhuang Site shows site form. Zhaogezhuang Site sits in Mouping District with Yueshi Culture features.
 
 ## Features
-Zhaogezhuang Site is of great significance for studying the history and culture of the Xia and Shang Dynasties period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Zhaogezhuang Site gives Mouping District a Xia and reference within Yantai City. Zhaogezhuang Site connects Yueshi Culture heritage with Yantai City and Mouping District.

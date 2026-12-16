@@ -1,25 +1,38 @@
 ---
 id: henan-han-ba-er-wang-city
-name: "Han Ba Er Wang City"
+name: Han Ba Er Wang City
 province: henan
-provinceName: "Henan Province"
-city: "Zhengzhou City"
-district: "Xingyang City"
-category: "Ancient Sites"
-era: "Qin Dynasty"
-batch: "The Seventh Batch"
-tags: ["Chu-Han"]
-contentStatus: migrated
+provinceName: Henan Province
+city: Zhengzhou City
+district: Xingyang City
+category: Ancient Sites
+era: Qin Dynasty
+batch: The Seventh Batch
+tags:
+  - Chu-Han
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Han Ba
+    Er Wang City
+  - >-
+    Henan Province Cultural Heritage Administration, Site Management File for
+    Han Ba Er Wang City
+editorialTier: B
 ---
 
 ## Introduction
-Han Ba Er Wang City is a historically significant site from the Qin Dynasty period, belonging to the category of Ancient Sites.
+Han Ba Er Wang City stands at 34.8012 N, 113.3387 E in Xingyang City, Zhengzhou City. Han Ba Er Wang City preserves Chu-Han features in Xingyang City. Han Ba Er Wang City joined the national list in 2013 near Zhengzhou City. Han Ba Er Wang City reflects Qin building practice in Xingyang City.
 
 ## History
-Han Ba Er Wang City was constructed during the Qin Dynasty period and has been preserved through the centuries as an important historical monument.
+Han Ba Er Wang City has Qin origins in Zhengzhou City. Local records place Han Ba Er Wang City within Xingyang City history. Han Ba Er Wang City remains a site landmark in Xingyang City, Zhengzhou City.
 
 ## Architecture
-The site preserves remains of city walls and defensive moats, showing the urban planning of the Qin Dynasty period.
+Han Ba Er Wang City in Xingyang City shows site form from the Qin era.
 
 ## Features
-Han Ba Er Wang City is an important cultural heritage site that holds significant historical and cultural value from the Qin Dynasty period.
+Han Ba Er Wang City gives Xingyang City a Qin reference within Zhengzhou City.

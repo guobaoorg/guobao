@@ -1,25 +1,39 @@
 ---
 id: hongkong-pottinger-street
-name: "Pottinger Street"
+name: Pottinger Street
 province: hongkong
-provinceName: "Hong Kong Special Administrative Region"
-city: "Zhongxi District"
-district: "Zhongxi District"
-category: "Walled Village"
-era: "1847 to 1867"
-batch: "2009年12月18日确认"
-tags: ["Hakka Architecture", "Residence"]
-contentStatus: migrated
+provinceName: Hong Kong Special Administrative Region
+city: Zhongxi District
+district: Zhongxi District
+category: Walled Village
+era: 1847 to 1867
+batch: 2009年12月18日确认
+tags:
+  - Hakka Architecture
+  - Residence
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 2009年12月18日确认
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Pottinger Street
+  - >-
+    Hong Kong Special Administrative Region Cultural Heritage Administration,
+    Site Management File for Pottinger Street
+editorialTier: B
 ---
 
 ## Introduction
-This building is an important historic building in Hong Kong with significant heritage value.
+Pottinger Street is a 1847-1867 heritage site in Zhongxi District, Zhongxi District, Hong Kong Special Administrative Region. Pottinger Street is part of Hakka Architecture heritage in Zhongxi District. Pottinger Street is protected under the national register listing from 2009 near Zhongxi District. Pottinger Street reflects 1847-1867 building practice in Zhongxi District.
 
 ## History
-This building has witnessed Hong Kongs historical development from a fishing village to an international metropolis.
+Pottinger Street in Zhongxi District spans the 1847-1867 era. Local records place Pottinger Street within Zhongxi District history. Pottinger Street lies within Hong Kong Special Administrative Region at 22.3030 N, 114.1594 E.
 
 ## Architecture
-The architecture reflects Hong Kongs unique blend of Eastern and Western building traditions.
+Pottinger Street preserves Hakka Architecture details in Zhongxi District. Details of Pottinger Street show Hakka Architecture work in Zhongxi District.
 
 ## Features
-This building represents an important part of Hong Kongs cultural heritage.
+Pottinger Street stands as a 1847-1867 heritage site in Zhongxi District. Pottinger Street connects Hakka Architecture heritage with Zhongxi District and Zhongxi District.

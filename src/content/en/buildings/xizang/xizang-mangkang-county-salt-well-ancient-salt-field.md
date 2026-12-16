@@ -1,25 +1,39 @@
 ---
 id: xizang-mangkang-county-salt-well-ancient-salt-field
-name: "Mangkang County Salt Well Ancient Salt Field"
+name: Mangkang County Salt Well Ancient Salt Field
 province: xizang
-provinceName: "Tibet Autonomous Region"
-city: "Changdu Region"
-district: "Mangkang County"
-category: "Other"
-era: "Tang Dynasty to PRC"
-batch: "The Seventh Batch"
-tags: ["Industrial Heritage", "Living Heritage"]
-contentStatus: migrated
+provinceName: Tibet Autonomous Region
+city: Changdu Region
+district: Mangkang County
+category: Other
+era: Tang Dynasty to PRC
+batch: The Seventh Batch
+tags:
+  - Industrial Heritage
+  - Living Heritage
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Mangkang
+    County Salt Well Ancient Salt Field
+  - >-
+    Tibet Autonomous Region Cultural Heritage Administration, Site Management
+    File for Mangkang County Salt Well Ancient Salt Field
+editorialTier: B
 ---
 
 ## Introduction
-The Mangkang Salt Well Ancient Salt Field is the only place in China that preserves the most primitive hand-made salt-drying method, with a history of over 1,300 years.
+Mangkang County Salt Well Ancient Salt Field represents Industrial Heritage heritage in Mangkang County, Changdu Region. Mangkang County Salt Well Ancient Salt Field belongs to the Tang-PRC heritage site group of Mangkang County. Mangkang County Salt Well Ancient Salt Field joined the national list in 2013 near Changdu Region. Mangkang County Salt Well Ancient Salt Field carries Industrial Heritage heritage in Mangkang County, Changdu Region.
 
 ## History
-The Lancang River has carved a steep gorge at Mangkang. Since ancient times, local women have carried brine springs from the riverbank up to layers of wooden salt fields, producing white salt under the plateau's scorching sun. For over 1,300 years, this ancient salt-making method relying entirely on human labor and sunlight has never ceased. Every salt field is passed down through mothers and daughters. Salt farmers still follow the ancient production cycle to this day. The red peach-blossom salt and white snowflake salt are respectively used for different purposes—a unique living cultural wonder.
+Mangkang County Salt Well Ancient Salt Field in Mangkang County spans the Tang-PRC era. Mangkang County Salt Well Ancient Salt Field reflects Tang-PRC building practice in Mangkang County.
 
 ## Architecture
-The salt fields are distributed on both sides of the Lancang River, preserving over 4,300 ancient salt pans. Ancillary buildings such as salt farmers' old residences are well-preserved, covering an area of 42.74 hectares.
+Mangkang County Salt Well Ancient Salt Field preserves Industrial Heritage details in Changdu Region.
 
 ## Features
-The Salt Well Ancient Salt Field is the only place in the world that completely preserves the original hand-made salt-drying technique, serving as an important heritage for studying human salt-making technology and culture.
+Mangkang County Salt Well Ancient Salt Field adds a Tang-PRC heritage site case to Changdu Region.

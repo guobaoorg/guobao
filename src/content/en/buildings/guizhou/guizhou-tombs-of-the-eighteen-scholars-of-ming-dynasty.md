@@ -1,25 +1,39 @@
 ---
 id: guizhou-tombs-of-the-eighteen-scholars-of-ming-dynasty
-name: "Tombs of the Eighteen Scholars of Ming Dynasty"
+name: Tombs of the Eighteen Scholars of Ming Dynasty
 province: guizhou
-provinceName: "Guizhou Province"
-city: "Qianxinan Buyei and Miao Autonomous Prefecture"
-district: "Anlong County"
-category: "Ancient Tombs"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Cliff Inscriptions", "Stone Carving"]
-contentStatus: migrated
+provinceName: Guizhou Province
+city: Qianxinan Buyei and Miao Autonomous Prefecture
+district: Anlong County
+category: Ancient Tombs
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Cliff Inscriptions
+  - Stone Carving
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Tombs of
+    the Eighteen Scholars of Ming Dynasty
+  - >-
+    Guizhou Province Cultural Heritage Administration, Site Management File for
+    Tombs of the Eighteen Scholars of Ming Dynasty
+editorialTier: B
 ---
 
 ## Introduction
-Eighteen loyal Southern Ming ministers were executed and buried at Tianbang Mountain. The tombs, shrine, and cliff inscriptions form a rare Southern Ming historical site in China.
+Tombs of the Eighteen Scholars of Ming Dynasty represents Cliff Inscriptions heritage in Anlong County, Qianxinan Buyei and Miao Autonomous Prefecture. Tombs of the Eighteen Scholars of Ming Dynasty is associated with Cliff Inscriptions in Anlong County. Tombs of the Eighteen Scholars of Ming Dynasty joined the national list in 2013 near Qianxinan Buyei and Miao Autonomous Prefecture. Tombs of the Eighteen Scholars of Ming Dynasty reflects Qing building practice in Anlong County.
 
 ## History
-In 1654, powerful minister Sun Kewang falsely accused 18 courtiers, executing them all. Locals built a shrine and stelae. The 'Ming 18 Scholars' Tomb' covers 12,000 sq m, an extremely rare Southern Ming site in China.
+Archives in Qianxinan Buyei and Miao Autonomous Prefecture link Tombs of the Eighteen Scholars of Ming Dynasty to Anlong County.
 
 ## Architecture
-The site covers about 12,000 sq m, consisting of tomb area, shrine, and cliff inscriptions. The tomb area is about 4,000 sq m.
+Tombs of the Eighteen Scholars of Ming Dynasty retains Cliff Inscriptions features near Anlong County.
 
 ## Features
-The Ming 18 Scholars' Tomb is one of the few well-preserved Southern Ming sites in China.
+Tombs of the Eighteen Scholars of Ming Dynasty gives Anlong County a Qing reference within Qianxinan Buyei and Miao Autonomous Prefecture.

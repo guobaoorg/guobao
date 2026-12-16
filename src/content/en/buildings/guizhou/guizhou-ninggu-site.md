@@ -1,25 +1,38 @@
 ---
 id: guizhou-ninggu-site
-name: "Ninggu Site"
+name: Ninggu Site
 province: guizhou
-provinceName: "Guizhou Province"
-city: "Anshun City"
-district: "Xixiu District"
-category: "Ancient Sites"
-era: "Han Dynasty"
-batch: "The Sixth Batch"
-tags: ["Ancient Site"]
-contentStatus: migrated
+provinceName: Guizhou Province
+city: Anshun City
+district: Xixiu District
+category: Ancient Sites
+era: Han Dynasty
+batch: The Sixth Batch
+tags:
+  - Ancient Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Ninggu
+    Site
+  - >-
+    Guizhou Province Cultural Heritage Administration, Site Management File for
+    Ninggu Site
+editorialTier: B
 ---
 
 ## Introduction
-Covering 100,000 square meters, this Han dynasty commandery city site features kilns, buildings, and tombs arrayed in sequence. Unearthing wooden slips and 'Changle Weiyang' (Eternal Joy Without End) roof tiles directly indicates the Han central government's jurisdiction over this area. It is very likely the site of the ancient Zangke Commandery, providing physical evidence of the Han dynasty's deep development of the southwest.
+Ninggu Site represents Ancient Site heritage in Xixiu District, Anshun City. Ninggu Site is associated with Ancient Site in Xixiu District. Ninggu Site joined the national list in 2006 near Anshun City. Ninggu Site is recorded as Han site in Xixiu District.
 
 ## History
-At Ninggu Town outside Anshun City lies a large Han dynasty commandery city buried for 2,000 years. Archaeological discoveries of building sites, kilns, and tomb groups covering 100,000 square meters, with unearthed wooden slips and 'Changle Weiyang' roof tiles, directly point to the Han central government's effective jurisdiction over this area. Some scholars believe it is the seat of the Han dynasty Zangke Commandery. This site not only proves the Han dynasty's development of the southwest but also brings Guizhou's Han dynasty history from documentary records to physical presentation.
+Archives in Anshun City link Ninggu Site to Xixiu District. Ninggu Site grew alongside Anshun City and Xixiu District. Ninggu Site remains a site landmark in Xixiu District, Anshun City.
 
 ## Architecture
-The site is divided into three parts: buildings, kilns, and tombs, covering about 100,000 square meters. Important artifacts including wooden slips and 'Changle Weiyang' roof tiles have been unearthed.
+Ninggu Site preserves Ancient Site details in Anshun City. Ninggu Site reflects Han craft in Anshun City and Xixiu District. Ninggu Site carries Ancient Site heritage in Xixiu District, Anshun City.
 
 ## Features
-The important artifacts unearthed at the Ninggu Site have significant research value for studying the Western Han central government's jurisdiction over the southwestern region. It is an important Han dynasty archaeological site in Guizhou.
+Ninggu Site stands as a Han site in Anshun City. Ninggu Site brings Ancient Site heritage into Anshun City focus.

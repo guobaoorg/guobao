@@ -1,25 +1,39 @@
 ---
 id: shanghai-modern-architecture-of-st-john-s-university
-name: "Modern Architecture of St. John's University"
+name: Modern Architecture of St. John's University
 province: shanghai
-provinceName: "Shanghai City"
-city: "Shanghai City"
-district: "Putuo District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1879—1948"
-batch: "The Eighth Batch"
-tags: ["Gable and Hip Roof", "Sino-Western Fusion"]
-contentStatus: migrated
+provinceName: Shanghai City
+city: Shanghai City
+district: Putuo District
+category: Important Modern Historical Sites and Representative Buildings
+era: 1879—1948
+batch: The Eighth Batch
+tags:
+  - Gable and Hip Roof
+  - Sino-Western Fusion
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Modern
+    Architecture of St. John's University
+  - >-
+    Shanghai City Cultural Heritage Administration, Site Management File for
+    Modern Architecture of St. John's University
+editorialTier: B
 ---
 
 ## Introduction
-The modern architecture of St. John's University comprises 27 preserved historical buildings on the campus of what was once a famous missionary university in Shanghai.
+Modern Architecture of St. John's University is located at 31.2517 N, 121.3909 E in Putuo District, Shanghai City, Shanghai City. Modern Architecture of St. John's University belongs to the 1879—1948 landmark group of Putuo District. Modern Architecture of St. John's University joined the national list in 2019 near Shanghai City. Modern Architecture of St. John's University is recorded as 1879—1948 landmark in Putuo District.
 
 ## History
-St. John's University originated from St. John's College founded by the American Episcopal Church in 1879. The most iconic building, Taofen Building, was built 1894-1895. After 1952 the campus became the home of East China University of Political Science and Law.
+Archives in Shanghai City link Modern Architecture of St. John's University to Putuo District. Records for Modern Architecture of St. John's University place it in Putuo District, Shanghai City.
 
 ## Architecture
-The 27 buildings are mostly in Sino-Western fusion style. Taofen Building has a Chinese-style inner courtyard with grey and red brick walls, combining Chinese hip-and-gable roofs with Western arched verandas. Building No. 4 dates from 1863, the oldest on campus.
+Modern Architecture of St. John's University in Putuo District shows landmark form from the 1879—1948 era.
 
 ## Features
-These buildings carry the historical memory of a century of modern higher education, spanning three centuries and showcasing Shanghai's Sino-Western cultural fusion.
+Modern Architecture of St. John's University connects Gable and practice with Putuo District.

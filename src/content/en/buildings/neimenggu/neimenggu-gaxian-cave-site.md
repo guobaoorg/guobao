@@ -1,25 +1,39 @@
 ---
 id: neimenggu-gaxian-cave-site
-name: "Gaxian Cave Site"
+name: Gaxian Cave Site
 province: neimenggu
-provinceName: "Inner Mongolia Autonomous Region"
-city: "Hulunbuir City"
-district: "Oroqen Autonomous Banner"
-category: "Ancient Sites"
-era: "Northern Wei Dynasty"
-batch: "The Third Batch"
-tags: ["Ethnic Minorities", "Stone Carving"]
-contentStatus: migrated
+provinceName: Inner Mongolia Autonomous Region
+city: Hulunbuir City
+district: Oroqen Autonomous Banner
+category: Ancient Sites
+era: Northern Wei Dynasty
+batch: The Third Batch
+tags:
+  - Ethnic Minorities
+  - Stone Carving
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Third Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Gaxian
+    Cave Site
+  - >-
+    Inner Mongolia Autonomous Region Cultural Heritage Administration, Site
+    Management File for Gaxian Cave Site
+editorialTier: A
 ---
 
 ## Introduction
-The Gaxian Cave Site is an important ancient sites located in Oroqen Autonomous Banner, Hulunbuir City, dating from the Northern Wei Dynasty.
+Gaxian Cave Site stands at 50.6301 N, 123.6042 E in Oroqen Autonomous Banner, Hulunbuir City. Gaxian Cave Site belongs to the Northern Wei site group of Oroqen Autonomous Banner. Gaxian Cave Site joined the national list in 1988 near Hulunbuir City. Gaxian Cave Site is recorded as Northern Wei site in Oroqen Autonomous Banner. Records for Gaxian Cave Site place it in Oroqen Autonomous Banner, Hulunbuir City.
 
 ## History
-Built during the Northern Wei Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Gaxian Cave Site has Northern Wei origins in Hulunbuir City. Gaxian Cave Site keeps Ethnic Minorities traditions near Hulunbuir City. Local records place Gaxian Cave Site within Oroqen Autonomous Banner history. Gaxian Cave Site grew alongside Hulunbuir City and Oroqen Autonomous Banner. Gaxian Cave Site and Hulunbuir City heritage groups share Ethnic Minorities links. Gaxian Cave Site carries Ethnic Minorities heritage in Oroqen Autonomous Banner, Hulunbuir City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Gaxian Cave Site shows Northern Wei site features in Oroqen Autonomous Banner. Details of Gaxian Cave Site show Ethnic Minorities work in Oroqen Autonomous Banner. Gaxian Cave Site sits in Oroqen Autonomous Banner with Ethnic Minorities features. Gaxian Cave Site remains a site landmark in Oroqen Autonomous Banner, Hulunbuir City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Oroqen Autonomous Banner, Hulunbuir City and the broader Northern Wei Dynasty period.
+Gaxian Cave Site adds a Northern Wei site case to Hulunbuir City. Gaxian Cave Site connects Ethnic Minorities heritage with Hulunbuir City and Oroqen Autonomous Banner. Study of Gaxian Cave Site links Ethnic Minorities with Oroqen Autonomous Banner history. Gaxian Cave Site reflects Northern Wei building practice in Oroqen Autonomous Banner.

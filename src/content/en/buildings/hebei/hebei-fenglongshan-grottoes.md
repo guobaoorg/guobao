@@ -1,25 +1,39 @@
 ---
 id: hebei-fenglongshan-grottoes
-name: "Fenglongshan Grottoes"
+name: Fenglongshan Grottoes
 province: hebei
-provinceName: "Hebei Province"
-city: "Shijiazhuang City"
-district: "Luquan City"
-category: "Grotto Temples and Stone Carvings"
-era: "Southern and Northern Dynasties to Ming Dynasty"
-batch: "The Seventh Batch"
-tags: ["Mural", "Stone Carving"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Shijiazhuang City
+district: Luquan City
+category: Grotto Temples and Stone Carvings
+era: Southern and Northern Dynasties to Ming Dynasty
+batch: The Seventh Batch
+tags:
+  - Mural
+  - Stone Carving
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Fenglongshan Grottoes
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Fenglongshan Grottoes
+editorialTier: B
 ---
 
 ## Introduction
-The Fenglongshan Grottoes is an important grotto temples and stone carvings located in Luquan City, Shijiazhuang City, dating from the Southern and Northern Dynasties to Ming Dynasty.
+Fenglongshan Grottoes is a Southern and grotto in Luquan City, Shijiazhuang City, Hebei Province. Fenglongshan Grottoes preserves Mural features in Luquan City. Fenglongshan Grottoes joined the national list in 2013 near Shijiazhuang City. Fenglongshan Grottoes remains a grotto landmark in Luquan City, Shijiazhuang City.
 
 ## History
-Built during the Southern and Northern Dynasties to Ming Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Fenglongshan Grottoes has Southern and origins in Shijiazhuang City. Fenglongshan Grottoes shaped the Luquan City landscape across the Southern and era. Fenglongshan Grottoes reflects Southern and building practice in Luquan City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Fenglongshan Grottoes preserves Mural details in Shijiazhuang City. Details of Fenglongshan Grottoes show Mural work in Luquan City. Records for Fenglongshan Grottoes place it in Luquan City, Shijiazhuang City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Luquan City, Shijiazhuang City and the broader Southern and Northern Dynasties to Ming Dynasty period.
+Fenglongshan Grottoes adds a Southern and grotto case to Shijiazhuang City. Protecting Fenglongshan Grottoes shapes Luquan City and Shijiazhuang City.

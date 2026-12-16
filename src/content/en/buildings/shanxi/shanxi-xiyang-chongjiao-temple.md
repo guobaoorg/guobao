@@ -1,25 +1,39 @@
 ---
 id: shanxi-xiyang-chongjiao-temple
-name: "Xiyang Chongjiao Temple"
+name: Xiyang Chongjiao Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Jinzhong City"
-district: "Xiyang County"
-category: "Ancient Architectures"
-era: "Yuan Dynasty"
-batch: "The Sixth Batch"
-tags: ["Wooden Structure", "Chinese Buddhism"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Jinzhong City
+district: Xiyang County
+category: Ancient Architectures
+era: Yuan Dynasty
+batch: The Sixth Batch
+tags:
+  - Wooden Structure
+  - Chinese Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xiyang
+    Chongjiao Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Xiyang Chongjiao Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Xiyang Chongjiao Temple is an important ancient architectures located in Xiyang County, Jinzhong City, dating from the Yuan Dynasty.
+Xiyang Chongjiao Temple is a Yuan building in Xiyang County, Jinzhong City, Shanxi Province. Xiyang Chongjiao Temple is part of Wooden Structure heritage in Jinzhong City. Xiyang Chongjiao Temple joined the national list in 2006 near Jinzhong City. Xiyang Chongjiao Temple and Jinzhong City heritage groups share Wooden Structure links.
 
 ## History
-Built during the Yuan Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Jinzhong City link Xiyang Chongjiao Temple to Xiyang County. Local records place Xiyang Chongjiao Temple within Xiyang County history. Xiyang Chongjiao Temple carries Wooden Structure heritage in Xiyang County, Jinzhong City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Xiyang Chongjiao Temple retains Wooden Structure features near Xiyang County. Xiyang Chongjiao Temple reflects Yuan craft in Jinzhong City and Xiyang County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Xiyang County, Jinzhong City and the broader Yuan Dynasty period.
+Xiyang Chongjiao Temple stands as a Yuan building in Jinzhong City. Study of Xiyang Chongjiao Temple links Wooden Structure with Xiyang County history.

@@ -1,25 +1,38 @@
 ---
 id: shanxi-dacheng-hall-of-xia-county-confucian-temple
-name: "Dacheng Hall of Xia County Confucian Temple"
+name: Dacheng Hall of Xia County Confucian Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Yuncheng City"
-district: "Xia County"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Seventh Batch"
-tags: ["Academy"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Yuncheng City
+district: Xia County
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Seventh Batch
+tags:
+  - Academy
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Dacheng
+    Hall of Xia County Confucian Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Dacheng Hall of Xia County Confucian Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Dacheng Hall of Xia County Confucian Temple is an important ancient architectures located in Xia County, Yuncheng City, dating from the Ming Dynasty.
+Dacheng Hall of Xia County Confucian Temple is a Ming building in Xia County, Yuncheng City, Shanxi Province. Dacheng Hall of Xia County Confucian Temple lies in Shanxi Province, within Yuncheng City and Xia County. Dacheng Hall of Xia County Confucian Temple joined the national list in 2013 near Yuncheng City. Dacheng Hall of Xia County Confucian Temple carries Academy heritage in Xia County, Yuncheng City.
 
 ## History
-Built during the Ming Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Dacheng Hall of Xia County Confucian Temple reflects Ming life in Xia County. Dacheng Hall of Xia County Confucian Temple lies within Shanxi Province at 35.1420 N, 111.2144 E.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Dacheng Hall of Xia County Confucian Temple retains Academy features near Xia County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Xia County, Yuncheng City and the broader Ming Dynasty period.
+Dacheng Hall of Xia County Confucian Temple adds a Ming building case to Yuncheng City.

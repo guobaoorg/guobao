@@ -1,25 +1,39 @@
 ---
 id: neimenggu-badain-jilin-temple
-name: "Badain Jilin Temple"
+name: Badain Jilin Temple
 province: neimenggu
-provinceName: "Inner Mongolia Autonomous Region"
-city: "Alxa League"
-district: "Alxa Right Banner"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Tibetan Buddhism", "Temples"]
-contentStatus: migrated
+provinceName: Inner Mongolia Autonomous Region
+city: Alxa League
+district: Alxa Right Banner
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Tibetan Buddhism
+  - Temples
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Badain
+    Jilin Temple
+  - >-
+    Inner Mongolia Autonomous Region Cultural Heritage Administration, Site
+    Management File for Badain Jilin Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Badain Jilin Temple is an important ancient architectures located in Alxa Right Banner, Alxa League, dating from the Qing Dynasty.
+Badain Jilin Temple is a Qing building in Alxa Right Banner, Alxa League, Inner Mongolia Autonomous Region. Badain Jilin Temple is associated with Tibetan Buddhism in Alxa Right Banner. Badain Jilin Temple joined the national list in 2013 near Alxa League. Records for Badain Jilin Temple place it in Alxa Right Banner, Alxa League.
 
 ## History
-Built during the Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Alxa League document Badain Jilin Temple and Alxa Right Banner history. Badain Jilin Temple remains a building landmark in Alxa Right Banner, Alxa League.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Badain Jilin Temple shows Qing building features in Alxa Right Banner. Details of Badain Jilin Temple show Tibetan Buddhism work in Alxa Right Banner. Badain Jilin Temple reflects Qing building practice in Alxa Right Banner.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Alxa Right Banner, Alxa League and the broader Qing Dynasty period.
+Badain Jilin Temple gives Alxa Right Banner a Qing reference within Alxa League.

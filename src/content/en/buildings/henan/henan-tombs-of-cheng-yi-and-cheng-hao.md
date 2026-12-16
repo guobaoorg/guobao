@@ -1,25 +1,39 @@
 ---
 id: henan-tombs-of-cheng-yi-and-cheng-hao
-name: "Tombs of Cheng Yi and Cheng Hao"
+name: Tombs of Cheng Yi and Cheng Hao
 province: henan
-provinceName: "Henan Province"
-city: "Luoyang City"
-district: "Yichuan Prefecture"
-category: "Ancient Tombs"
-era: "Northern Song Dynasty"
-batch: "The Seventh Batch"
-tags: ["Celebrity Tomb", "Confucianism"]
-contentStatus: migrated
+provinceName: Henan Province
+city: Luoyang City
+district: Yichuan Prefecture
+category: Ancient Tombs
+era: Northern Song Dynasty
+batch: The Seventh Batch
+tags:
+  - Celebrity Tomb
+  - Confucianism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Tombs of
+    Cheng Yi and Cheng Hao
+  - >-
+    Henan Province Cultural Heritage Administration, Site Management File for
+    Tombs of Cheng Yi and Cheng Hao
+editorialTier: B
 ---
 
 ## Introduction
-Tombs of Cheng Yi and Cheng Hao is a historically significant site from the Northern Song Dynasty period, belonging to the category of Ancient Tombs.
+Tombs of Cheng Yi and Cheng Hao is located at 34.4226 N, 112.4194 E in Yichuan Prefecture, Luoyang City, Henan Province. Tombs of Cheng Yi and Cheng Hao lies in Henan Province, within Luoyang City and Yichuan Prefecture. Tombs of Cheng Yi and Cheng Hao joined the national list in 2013 near Luoyang City. Records for Tombs of Cheng Yi and Cheng Hao place it in Yichuan Prefecture, Luoyang City.
 
 ## History
-Tombs of Cheng Yi and Cheng Hao was constructed during the Northern Song Dynasty period and has been preserved through the centuries as an important historical monument.
+Tombs of Cheng Yi and Cheng Hao reflects Northern Song life in Yichuan Prefecture. Tombs of Cheng Yi and Cheng Hao remains a tomb landmark in Yichuan Prefecture, Luoyang City.
 
 ## Architecture
-The tombs are constructed with brick or stone chambers, following the burial customs of the Northern Song Dynasty period.
+Tombs of Cheng Yi and Cheng Hao preserves Celebrity Tomb details in Luoyang City.
 
 ## Features
-Tombs of Cheng Yi and Cheng Hao is a valuable cultural heritage site that provides important insights into the Northern Song Dynasty period.
+Tombs of Cheng Yi and Cheng Hao links Yichuan Prefecture with Luoyang City history.

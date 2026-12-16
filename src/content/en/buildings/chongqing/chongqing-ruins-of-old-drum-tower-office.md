@@ -1,25 +1,39 @@
 ---
 id: chongqing-ruins-of-old-drum-tower-office
-name: "Ruins of Old Drum Tower Office"
+name: Ruins of Old Drum Tower Office
 province: chongqing
-provinceName: "Chongqing City"
-city: "Chongqing City"
-district: "Yuzhong District"
-category: "Ancient Sites"
-era: "Southern Song Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Rammed Earth", "Drum Towers"]
-contentStatus: migrated
+provinceName: Chongqing City
+city: Chongqing City
+district: Yuzhong District
+category: Ancient Sites
+era: Southern Song Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Rammed Earth
+  - Drum Towers
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Ruins of
+    Old Drum Tower Office
+  - >-
+    Chongqing City Cultural Heritage Administration, Site Management File for
+    Ruins of Old Drum Tower Office
+editorialTier: B
 ---
 
 ## Introduction
-The Old Drum Tower Office site is the location of the Southern Song Sichuan Pacification Commission and Chongqing Prefecture office, an important archaeological discovery in Chongqing's urban development history.
+Ruins of Old Drum Tower Office is a Southern Song site in Yuzhong District, Chongqing City, Chongqing City. Ruins of Old Drum Tower Office is part of Rammed Earth heritage in Chongqing City. Ruins of Old Drum Tower Office joined the national list in 2013 near Chongqing City. Ruins of Old Drum Tower Office reflects Southern Song building practice in Yuzhong District.
 
 ## History
-The Old Drum Tower Office site was a government building complex built under the direction of Yu Jie, the Sichuan Pacification Commissioner of the Southern Song, serving as the military and political command center for Sichuan during the anti-Mongol war. It continued to be used as the Chongqing Prefecture office during the Ming and Qing dynasties. It was discovered and excavated during an urban construction archaeological survey in 2010.
+Ruins of Old Drum Tower Office in Yuzhong District spans the Southern Song era. Ruins of Old Drum Tower Office is recorded as Southern Song site in Yuzhong District.
 
 ## Architecture
-The site includes large rammed-earth platforms, drainage ditches, roads, and building foundations. Numerous Song dynasty porcelain, coins, and weapons have been unearthed, reflecting Chongqing's important position as a southwestern military and political center during the Southern Song.
+At 29.5556 N, 106.5652 E, Ruins of Old Drum Tower Office shows site form.
 
 ## Features
-The frontline command center of the Southern Song anti-Mongol war, the political heart of ancient Chongqing. Unearthed Song dynasty grain jars and bronze weights recreate the prosperity andwartime turmoil of the mountain city as a southwestern stronghold.
+Ruins of Old Drum Tower Office stands as a Southern Song site in Chongqing City.

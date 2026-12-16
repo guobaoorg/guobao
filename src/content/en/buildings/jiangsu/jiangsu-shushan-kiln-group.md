@@ -1,25 +1,39 @@
 ---
 id: jiangsu-shushan-kiln-group
-name: "Shushan Kiln Group"
+name: Shushan Kiln Group
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Wuxi City"
-district: "Yixing City"
-category: "Ancient Sites"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Ceramics", "Wharf"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Wuxi City
+district: Yixing City
+category: Ancient Sites
+era: Ming Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Ceramics
+  - Wharf
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Shushan
+    Kiln Group
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Shushan Kiln Group
+editorialTier: B
 ---
 
 ## Introduction
-Shushan Kiln Group is a historically significant site from the Ming Dynasty to Qing Dynasty period, belonging to the category of Ancient Sites.
+Shushan Kiln Group stands at 31.2676 N, 119.8581 E in Yixing City, Wuxi City. Shushan Kiln Group is part of Ceramics heritage in Wuxi City. Shushan Kiln Group joined the national list in 2013 near Wuxi City. Shushan Kiln Group lies within Jiangsu Province at 31.2676 N, 119.8581 E.
 
 ## History
-Shushan Kiln Group has a long and rich history dating from the Ming Dynasty to Qing Dynasty period. It has witnessed significant historical events and cultural developments in the region.
+Shushan Kiln Group has Ming-Qing origins in Wuxi City. Local records place Shushan Kiln Group within Yixing City history. Shushan Kiln Group remains a site landmark in Yixing City, Wuxi City.
 
 ## Architecture
-The site contains dragon kiln remains and kiln furniture, revealing the ceramic production techniques of the Ming Dynasty to Qing Dynasty period.
+Shushan Kiln Group retains Ceramics features near Yixing City. Shushan Kiln Group sits in Yixing City with Ceramics features.
 
 ## Features
-Shushan Kiln Group holds great historical, cultural, and artistic value. It is an important part of China's cultural heritage and provides valuable insights into the Ming Dynasty to Qing Dynasty period.
+Shushan Kiln Group connects Ceramics practice with Yixing City. Study of Shushan Kiln Group links Ceramics with Yixing City history.

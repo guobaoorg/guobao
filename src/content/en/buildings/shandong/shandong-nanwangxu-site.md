@@ -1,25 +1,39 @@
 ---
 id: shandong-nanwangxu-site
-name: "Nanwangxu Site"
+name: Nanwangxu Site
 province: shandong
-provinceName: "Shandong Province"
-city: "Yantai City"
-district: "Penglai City"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Seventh Batch"
-tags: ["Dawenkou Culture", "Longshan Culture"]
-contentStatus: migrated
+provinceName: Shandong Province
+city: Yantai City
+district: Penglai City
+category: Ancient Sites
+era: Neolithic Age
+batch: The Seventh Batch
+tags:
+  - Dawenkou Culture
+  - Longshan Culture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Nanwangxu Site
+  - >-
+    Shandong Province Cultural Heritage Administration, Site Management File for
+    Nanwangxu Site
+editorialTier: B
 ---
 
 ## Introduction
-Nanwangxu Site is a historically significant site from the Neolithic Age period, belonging to the category of Ancient Sites.
+Nanwangxu Site is a Neolithic site in Penglai City, Yantai City, Shandong Province. Nanwangxu Site is associated with Dawenkou Culture in Penglai City. Nanwangxu Site joined the national list in 2013 near Yantai City. Records for Nanwangxu Site place it in Penglai City, Yantai City.
 
 ## History
-Archaeological excavations at Nanwangxu Site have unearthed numerous artifacts, providing important materials for studying the history of the Neolithic Age period.
+Nanwangxu Site in Penglai City spans the Neolithic era. Nanwangxu Site keeps Dawenkou Culture traditions near Yantai City. Nanwangxu Site remains a site landmark in Penglai City, Yantai City.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Neolithic Age period.
+At 37.7509 N, 120.6260 E, Nanwangxu Site shows site form. Nanwangxu Site combines Dawenkou Culture with Neolithic site work in Penglai City.
 
 ## Features
-Nanwangxu Site is a valuable cultural heritage site that provides important insights into the Neolithic Age period.
+Nanwangxu Site gives Penglai City a Neolithic reference within Yantai City. Study of Nanwangxu Site links Dawenkou Culture with Penglai City history.

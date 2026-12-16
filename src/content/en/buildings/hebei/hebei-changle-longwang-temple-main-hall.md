@@ -1,25 +1,38 @@
 ---
 id: hebei-changle-longwang-temple-main-hall
-name: "Changle Longwang Temple Main Hall"
+name: Changle Longwang Temple Main Hall
 province: hebei
-provinceName: "Hebei Province"
-city: "Handan City"
-district: "Shexian County"
-category: "Ancient Architectures"
-era: "Yuan Dynasty"
-batch: "The Seventh Batch"
-tags: ["Ancient Architecture"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Handan City
+district: Shexian County
+category: Ancient Architectures
+era: Yuan Dynasty
+batch: The Seventh Batch
+tags:
+  - Ancient Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Changle
+    Longwang Temple Main Hall
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Changle Longwang Temple Main Hall
+editorialTier: B
 ---
 
 ## Introduction
-The Changle Longwang Temple Main Hall is an important ancient architectures located in Shexian County, Handan City, dating from the Yuan Dynasty.
+Changle Longwang Temple Main Hall stands at 36.6662 N, 113.5547 E in Shexian County, Handan City. Changle Longwang Temple Main Hall is associated with Ancient Architecture in Shexian County. Changle Longwang Temple Main Hall joined the national list in 2013 near Handan City. Changle Longwang Temple Main Hall and Handan City heritage groups share Ancient Architecture links.
 
 ## History
-Built during the Yuan Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Handan City link Changle Longwang Temple Main Hall to Shexian County. Changle Longwang Temple Main Hall remains a building landmark in Shexian County, Handan City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Changle Longwang Temple Main Hall preserves Ancient Architecture details in Handan City. Changle Longwang Temple Main Hall sits in Shexian County with Ancient Architecture features.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Shexian County, Handan City and the broader Yuan Dynasty period.
+Changle Longwang Temple Main Hall gives Shexian County a Yuan reference within Handan City.

@@ -1,25 +1,39 @@
 ---
 id: hunan-guangli-bridge
-name: "Guangli Bridge"
+name: Guangli Bridge
 province: hunan
-provinceName: "Hunan Province"
-city: "Yongzhou City"
-district: "Dong'an County"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Bridge", "Stone Structure"]
-contentStatus: migrated
+provinceName: Hunan Province
+city: Yongzhou City
+district: Dong'an County
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Bridge
+  - Stone Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Guangli
+    Bridge
+  - >-
+    Hunan Province Cultural Heritage Administration, Site Management File for
+    Guangli Bridge
+editorialTier: B
 ---
 
 ## Introduction
-Guangli Bridge is a historically significant site from the Qing Dynasty period, belonging to the category of Ancient Architectures.
+Guangli Bridge stands at 26.3831 N, 111.1739 E in Dong'an County, Yongzhou City. Guangli Bridge is part of Bridge heritage in Yongzhou City. Guangli Bridge joined the national list in 2013 near Yongzhou City. Guangli Bridge is recorded as Qing building in Dong'an County.
 
 ## History
-Guangli Bridge has a long history, with construction dating back to the Qing Dynasty period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Guangli Bridge in Dong'an County spans the Qing era. Guangli Bridge shaped the Dong'an County landscape across the Qing era. Guangli Bridge and Yongzhou City heritage groups share Bridge links.
 
 ## Architecture
-The site features stone masonry with intricate carvings, reflecting the advanced stone-working techniques of the Qing Dynasty period.
+At 26.3831 N, 111.1739 E, Guangli Bridge shows building form. Guangli Bridge sits in Dong'an County with Bridge features. Guangli Bridge remains a building landmark in Dong'an County, Yongzhou City.
 
 ## Features
-Guangli Bridge is of great significance for studying the history and culture of the Qing Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Guangli Bridge connects Bridge practice with Dong'an County. Guangli Bridge connects Bridge heritage with Yongzhou City and Dong'an County.

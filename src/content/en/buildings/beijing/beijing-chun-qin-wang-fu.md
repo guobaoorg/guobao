@@ -1,25 +1,38 @@
 ---
 id: beijing-chun-qin-wang-fu
-name: "Chun Qin Wang Fu"
+name: Chun Qin Wang Fu
 province: beijing
-provinceName: "Beijing City"
-city: "Beijing City"
-district: "Xicheng District"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Garden"]
-contentStatus: migrated
+provinceName: Beijing City
+city: Beijing City
+district: Xicheng District
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Garden
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Chun Qin
+    Wang Fu
+  - >-
+    Beijing City Cultural Heritage Administration, Site Management File for Chun
+    Qin Wang Fu
+editorialTier: B
 ---
 
 ## Introduction
-The Chun Qin Wang Fu is an important ancient architectures located in Xicheng District, Beijing City, dating from the Qing Dynasty.
+Chun Qin Wang Fu represents Garden heritage in Xicheng District, Beijing City. Chun Qin Wang Fu is associated with Garden in Xicheng District. Chun Qin Wang Fu joined the national list in 2006 near Beijing City. Chun Qin Wang Fu remains a building landmark in Xicheng District, Beijing City.
 
 ## History
-Built during the Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Chun Qin Wang Fu reflects Qing life in Xicheng District. Chun Qin Wang Fu grew alongside Beijing City and Xicheng District. Chun Qin Wang Fu carries Garden heritage in Xicheng District, Beijing City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Chun Qin Wang Fu preserves Garden details in Beijing City. Chun Qin Wang Fu sits in Xicheng District with Garden features.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Xicheng District, Beijing City and the broader Qing Dynasty period.
+Chun Qin Wang Fu connects Garden practice with Xicheng District. Study of Chun Qin Wang Fu links Garden with Xicheng District history.

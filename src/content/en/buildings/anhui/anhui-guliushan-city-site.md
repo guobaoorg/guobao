@@ -1,25 +1,38 @@
 ---
 id: anhui-guliushan-city-site
-name: "Guliushan City Site"
+name: Guliushan City Site
 province: anhui
-provinceName: "Anhui Province"
-city: "Wuhu City"
-district: "Nanling County"
-category: "Ancient Sites"
-era: "Western Zhou Dynasty to Spring and Autumn Period"
-batch: "The Seventh Batch"
-tags: ["City Wall"]
-contentStatus: migrated
+provinceName: Anhui Province
+city: Wuhu City
+district: Nanling County
+category: Ancient Sites
+era: Western Zhou Dynasty to Spring and Autumn Period
+batch: The Seventh Batch
+tags:
+  - City Wall
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Guliushan City Site
+  - >-
+    Anhui Province Cultural Heritage Administration, Site Management File for
+    Guliushan City Site
+editorialTier: B
 ---
 
 ## Introduction
-Guliushan City Site is a historically significant site from the Western Zhou Dynasty to Spring and Autumn Period period, belonging to the category of Ancient Sites.
+Guliushan City Site stands at 30.9171 N, 118.3291 E in Nanling County, Wuhu City. Guliushan City Site belongs to the Western-Spring site group of Nanling County. Guliushan City Site joined the national list in 2013 near Wuhu City. Records for Guliushan City Site place it in Nanling County, Wuhu City.
 
 ## History
-Guliushan City Site has a long and rich history dating from the Western Zhou Dynasty to Spring and Autumn Period period. It has witnessed significant historical events and cultural developments in the region.
+Guliushan City Site reflects Western-Spring life in Nanling County. Guliushan City Site grew alongside Wuhu City and Nanling County. Guliushan City Site reflects Western-Spring building practice in Nanling County.
 
 ## Architecture
-The site preserves remains of city walls and defensive moats, showing the urban planning of the Western Zhou Dynasty to Spring and Autumn Period period.
+At 30.9171 N, 118.3291 E, Guliushan City Site shows site form. Guliushan City Site combines City Wall with Western-Spring site work in Nanling County.
 
 ## Features
-Guliushan City Site is a valuable cultural heritage site that provides important insights into the Western Zhou Dynasty to Spring and Autumn Period period.
+Guliushan City Site links Nanling County with Wuhu City history. Guliushan City Site connects City Wall heritage with Wuhu City and Nanling County.

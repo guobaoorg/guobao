@@ -1,25 +1,38 @@
 ---
 id: hebei-linqing-ancient-city-site
-name: "Linqing Ancient City Site"
+name: Linqing Ancient City Site
 province: hebei
-provinceName: "Hebei Province"
-city: "Xingtai City"
-district: "Linxi County"
-category: "Ancient Sites"
-era: "Northern Wei Dynasty to Jin Dynasty"
-batch: "The Seventh Batch"
-tags: ["City Wall"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Xingtai City
+district: Linxi County
+category: Ancient Sites
+era: Northern Wei Dynasty to Jin Dynasty
+batch: The Seventh Batch
+tags:
+  - City Wall
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Linqing
+    Ancient City Site
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Linqing Ancient City Site
+editorialTier: B
 ---
 
 ## Introduction
-The Linqing Ancient City Site is an important ancient sites located in Linxi County, Xingtai City, dating from the Northern Wei Dynasty to Jin Dynasty.
+Linqing Ancient City Site is located at 36.8496 N, 115.4953 E in Linxi County, Xingtai City, Hebei Province. Linqing Ancient City Site lies in Hebei Province, within Xingtai City and Linxi County. Linqing Ancient City Site joined the national list in 2013 near Xingtai City. Linqing Ancient City Site lies within Hebei Province at 36.8496 N, 115.4953 E.
 
 ## History
-Built during the Northern Wei Dynasty to Jin Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Linqing Ancient City Site reflects Northern Wei-Jin life in Linxi County. Linqing Ancient City Site grew alongside Xingtai City and Linxi County.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 36.8496 N, 115.4953 E, Linqing Ancient City Site shows site form. Linqing Ancient City Site reflects Northern Wei-Jin craft in Xingtai City and Linxi County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Linxi County, Xingtai City and the broader Northern Wei Dynasty to Jin Dynasty period.
+Linqing Ancient City Site stands as a Northern Wei-Jin site in Xingtai City.

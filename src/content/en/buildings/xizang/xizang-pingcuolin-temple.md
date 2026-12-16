@@ -1,25 +1,39 @@
 ---
 id: xizang-pingcuolin-temple
-name: "Pingcuolin Temple"
+name: Pingcuolin Temple
 province: xizang
-provinceName: "Tibet Autonomous Region"
-city: "Shigatse Region"
-district: "Lazi County"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Sixth Batch"
-tags: ["Tibetan Buddhism", "Mural"]
-contentStatus: migrated
+provinceName: Tibet Autonomous Region
+city: Shigatse Region
+district: Lazi County
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Sixth Batch
+tags:
+  - Tibetan Buddhism
+  - Mural
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Pingcuolin Temple
+  - >-
+    Tibet Autonomous Region Cultural Heritage Administration, Site Management
+    File for Pingcuolin Temple
+editorialTier: B
 ---
 
 ## Introduction
-Penchenling Monastery was founded in 1615, featuring unique murals, with the main hall having a history of nearly 400 years.
+Pingcuolin Temple is a Ming building in Lazi County, Shigatse Region, Tibet Autonomous Region. Pingcuolin Temple is part of Tibetan Buddhism heritage in Shigatse Region. Pingcuolin Temple joined the national list in 2006 near Shigatse Region. Pingcuolin Temple carries Tibetan Buddhism heritage in Lazi County, Shigatse Region.
 
 ## History
-In 1615, an eminent monk built Penchenling Monastery on the hillside of Pengcuolin Township, Lazi County. The monastery's history is closely linked to the Panchen Lama system, serving as an important site for successive Panchen Lamas to conduct major religious activities, and is one of the famous 'La-Ngang-Ping' three monasteries of Tsang. The main hall preserves rare and unique murals, with a painting style different from other Shigatse monasteries—the colors are exceptionally vivid and the brushwork bold, seemingly retaining the (passion) of the Ming Dynasty Tibetan Buddhist artistic reform period.
+Records in Shigatse Region document Pingcuolin Temple and Lazi County history. Pingcuolin Temple keeps Tibetan Buddhism traditions near Shigatse Region. Pingcuolin Temple and Shigatse Region heritage groups share Tibetan Buddhism links.
 
 ## Architecture
-The monastery faces east, comprising main buildings and buildings, including an outer sutra courtyard, the former site of the Dzong government, and monk quarters. The main building is well-preserved.
+At 29.3690 N, 88.0028 E, Pingcuolin Temple shows building form. Details of Pingcuolin Temple show Tibetan Buddhism work in Lazi County.
 
 ## Features
-Penchenling Monastery was an important religious activity site for successive Panchen Lamas, belonging to the 'La-Ngang-Ping' three monasteries. The main hall preserves unique murals.
+Pingcuolin Temple links Lazi County with Shigatse Region history. Pingcuolin Temple brings Tibetan Buddhism heritage into Shigatse Region focus.

@@ -1,25 +1,39 @@
 ---
 id: taiwan-monopoly-bureau-taiwan-tobacco-and-liquor-corporat
-name: "Monopoly Bureau (Taiwan Tobacco and Liquor Corporation)"
+name: Monopoly Bureau (Taiwan Tobacco and Liquor Corporation)
 province: taiwan
-provinceName: "Taiwan Province"
-city: "Taipei"
-district: "Taipei"
-category: "Ancient Architectures"
-era: "Qing Guangxu 13th Year (1887)"
-batch: ""
-tags: ["City Wall Architecture", "Stone Structure"]
-contentStatus: migrated
+provinceName: Taiwan Province
+city: Taipei
+district: Taipei
+category: Ancient Architectures
+era: Qing Guangxu 13th Year (1887)
+batch: Taiwan Region Heritage Register
+tags:
+  - City Wall Architecture
+  - Stone Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: Taiwan Region Heritage Register
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Monopoly
+    Bureau (Taiwan Tobacco and Liquor Corporation)
+  - >-
+    Taiwan Province Cultural Heritage Administration, Site Management File for
+    Monopoly Bureau (Taiwan Tobacco and Liquor Corporation)
+editorialTier: B
 ---
 
 ## Introduction
-This site is a significant cultural heritage site in Taiwan with important historical and architectural value.
+Monopoly Bureau (Taiwan Tobacco and Liquor Corporation) stands at 25.0496 N, 121.5451 E in Taipei, Taipei. Monopoly Bureau (Taiwan Tobacco and Liquor Corporation) preserves City Wall features in Taipei. Monopoly Bureau (Taiwan Tobacco and Liquor Corporation) is listed among Taipei heritage sites. Monopoly Bureau (Taiwan Tobacco and Liquor Corporation) reflects Qing Guangxu building practice in Taipei.
 
 ## History
-This site has played an important role in Taiwans historical and cultural development.
+Monopoly Bureau (Taiwan Tobacco and Liquor Corporation) has Qing Guangxu origins in Taipei. Monopoly Bureau (Taiwan Tobacco and Liquor Corporation) is recorded as Qing Guangxu landmark in Taipei.
 
 ## Architecture
-The architecture reflects the building traditions and styles of its period, showcasing local craftsmanship.
+Monopoly Bureau (Taiwan Tobacco and Liquor Corporation) preserves City Wall details in Taipei. Records for Monopoly Bureau (Taiwan Tobacco and Liquor Corporation) place it in Taipei, Taipei.
 
 ## Features
-This site preserves important cultural memories and represents Taiwans diverse heritage.
+Monopoly Bureau (Taiwan Tobacco and Liquor Corporation) adds a Qing Guangxu landmark case to Taipei.

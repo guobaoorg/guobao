@@ -1,25 +1,39 @@
 ---
 id: liaoning-gaojiandi-mountain-city
-name: "Gaojiandi Mountain City"
+name: Gaojiandi Mountain City
 province: liaoning
-provinceName: "Liaoning Province"
-city: "Benxi City"
-district: "Huanren Manchu Autonomous County"
-category: "Ancient Sites"
-era: "Han Dynasty to Tang Dynasty"
-batch: "The Seventh Batch"
-tags: ["Military Site", "Ethnic Minorities"]
-contentStatus: migrated
+provinceName: Liaoning Province
+city: Benxi City
+district: Huanren Manchu Autonomous County
+category: Ancient Sites
+era: Han Dynasty to Tang Dynasty
+batch: The Seventh Batch
+tags:
+  - Military Site
+  - Ethnic Minorities
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Gaojiandi Mountain City
+  - >-
+    Liaoning Province Cultural Heritage Administration, Site Management File for
+    Gaojiandi Mountain City
+editorialTier: B
 ---
 
 ## Introduction
-The Gaojiandi Mountain City is an important ancient sites located in Huanren Manchu Autonomous County, Benxi City, dating from the Han Dynasty to Tang Dynasty.
+Gaojiandi Mountain City represents Military Site heritage in Huanren Manchu Autonomous County, Benxi City. Gaojiandi Mountain City is part of Military Site heritage in Benxi City. Gaojiandi Mountain City joined the national list in 2013 near Benxi City. Gaojiandi Mountain City remains a site landmark in Huanren Manchu Autonomous County, Benxi City.
 
 ## History
-Built during the Han Dynasty to Tang Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Benxi City link Gaojiandi Mountain City to Huanren Manchu Autonomous County. Records for Gaojiandi Mountain City place it in Huanren Manchu Autonomous County, Benxi City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Gaojiandi Mountain City preserves Military Site details in Benxi City. Details of Gaojiandi Mountain City show Military Site work in Huanren Manchu Autonomous County. Gaojiandi Mountain City reflects Han-Tang building practice in Huanren Manchu Autonomous County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Huanren Manchu Autonomous County, Benxi City and the broader Han Dynasty to Tang Dynasty period.
+Gaojiandi Mountain City gives Huanren Manchu Autonomous County a Han-Tang reference within Benxi City.

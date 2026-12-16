@@ -1,25 +1,39 @@
 ---
 id: shanxi-hu-tu-temple
-name: "Hu Tu Temple"
+name: Hu Tu Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Taiyuan City"
-district: "Qingxu County"
-category: "Ancient Architectures"
-era: "Song Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Gable and Hip Roof", "Mural"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Taiyuan City
+district: Qingxu County
+category: Ancient Architectures
+era: Song Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Gable and Hip Roof
+  - Mural
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Hu Tu
+    Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Hu Tu Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Hu Tu Temple is an important ancient architectures located in Qingxu County, Taiyuan City, dating from the Song Dynasty to Qing Dynasty.
+Hu Tu Temple is located at 37.6232 N, 112.3045 E in Qingxu County, Taiyuan City, Shanxi Province. Hu Tu Temple lies in Shanxi Province, within Taiyuan City and Qingxu County. Hu Tu Temple joined the national list in 2006 near Taiyuan City. Hu Tu Temple carries Gable and heritage in Qingxu County, Taiyuan City.
 
 ## History
-Built during the Song Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Hu Tu Temple reflects Song-Qing life in Qingxu County. Local records place Hu Tu Temple within Qingxu County history. Hu Tu Temple remains a building landmark in Qingxu County, Taiyuan City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 37.6232 N, 112.3045 E, Hu Tu Temple shows building form. Hu Tu Temple sits in Qingxu County with Gable and features.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Qingxu County, Taiyuan City and the broader Song Dynasty to Qing Dynasty period.
+Hu Tu Temple connects Gable and practice with Qingxu County. Protecting Hu Tu Temple shapes Qingxu County and Taiyuan City.

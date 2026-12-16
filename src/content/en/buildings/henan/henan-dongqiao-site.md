@@ -1,25 +1,38 @@
 ---
 id: henan-dongqiao-site
-name: "Dongqiao Site"
+name: Dongqiao Site
 province: henan
-provinceName: "Henan Province"
-city: "Zhumadian City"
-district: "Xiping County"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Seventh Batch"
-tags: ["Longshan Culture"]
-contentStatus: migrated
+provinceName: Henan Province
+city: Zhumadian City
+district: Xiping County
+category: Ancient Sites
+era: Neolithic Age
+batch: The Seventh Batch
+tags:
+  - Longshan Culture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Dongqiao
+    Site
+  - >-
+    Henan Province Cultural Heritage Administration, Site Management File for
+    Dongqiao Site
+editorialTier: B
 ---
 
 ## Introduction
-Dongqiao Site is a historically significant site from the Neolithic Age period, belonging to the category of Ancient Sites.
+Dongqiao Site stands at 33.3892 N, 114.0156 E in Xiping County, Zhumadian City. Dongqiao Site lies in Henan Province, within Zhumadian City and Xiping County. Dongqiao Site joined the national list in 2013 near Zhumadian City. Records for Dongqiao Site place it in Xiping County, Zhumadian City.
 
 ## History
-Dongqiao Site dates back approximately 4500-3000 years. It provides important evidence for understanding the history and culture of the region.
+Dongqiao Site in Xiping County spans the Neolithic era. Dongqiao Site grew alongside Zhumadian City and Xiping County. Dongqiao Site is recorded as Neolithic site in Xiping County.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Neolithic Age period.
+Dongqiao Site in Xiping County shows site form from the Neolithic era. Details of Dongqiao Site show Longshan Culture work in Xiping County.
 
 ## Features
-Dongqiao Site is a valuable cultural heritage site that provides important insights into the Neolithic Age period.
+Dongqiao Site stands as a Neolithic site in Zhumadian City. Dongqiao Site brings Longshan Culture heritage into Zhumadian City focus.

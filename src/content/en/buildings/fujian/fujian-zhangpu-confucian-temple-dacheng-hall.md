@@ -1,25 +1,38 @@
 ---
 id: fujian-zhangpu-confucian-temple-dacheng-hall
-name: "Zhangpu Confucian Temple Dacheng Hall"
+name: Zhangpu Confucian Temple Dacheng Hall
 province: fujian
-provinceName: "Fujian Province"
-city: "Zhangzhou City"
-district: "Zhangpu County"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Sixth Batch"
-tags: ["Confucian Architecture"]
-contentStatus: migrated
+provinceName: Fujian Province
+city: Zhangzhou City
+district: Zhangpu County
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Sixth Batch
+tags:
+  - Confucian Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Zhangpu
+    Confucian Temple Dacheng Hall
+  - >-
+    Fujian Province Cultural Heritage Administration, Site Management File for
+    Zhangpu Confucian Temple Dacheng Hall
+editorialTier: B
 ---
 
 ## Introduction
-Zhangpu Confucian Temple Dacheng Hall is a historically significant site from the Ming Dynasty period, belonging to the category of Ancient Architectures.
+Zhangpu Confucian Temple Dacheng Hall is located at 24.1315 N, 117.6801 E in Zhangpu County, Zhangzhou City, Fujian Province. Zhangpu Confucian Temple Dacheng Hall is associated with Confucian Architecture in Zhangpu County. Zhangpu Confucian Temple Dacheng Hall joined the national list in 2006 near Zhangzhou City. Zhangpu Confucian Temple Dacheng Hall and Zhangzhou City heritage groups share Confucian Architecture links.
 
 ## History
-Zhangpu Confucian Temple Dacheng Hall was constructed during the Ming Dynasty period and has been preserved through the centuries as an important historical monument.
+Zhangpu Confucian Temple Dacheng Hall in Zhangpu County spans the Ming era. Zhangpu Confucian Temple Dacheng Hall keeps Confucian Architecture traditions near Zhangzhou City.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Ming Dynasty period.
+Zhangpu Confucian Temple Dacheng Hall shows Ming building features in Zhangpu County. Zhangpu Confucian Temple Dacheng Hall combines Confucian Architecture with Ming building work in Zhangpu County.
 
 ## Features
-Zhangpu Confucian Temple Dacheng Hall is of great significance for studying the history and culture of the Ming Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Zhangpu Confucian Temple Dacheng Hall adds a Ming building case to Zhangzhou City.

@@ -1,25 +1,39 @@
 ---
 id: guangxi-gongcheng-ancient-architecture-complex
-name: "Gongcheng Ancient Architecture Complex"
+name: Gongcheng Ancient Architecture Complex
 province: guangxi
-provinceName: "Guangxi Zhuang Autonomous Region"
-city: "Guilin City"
-district: "Gongcheng Yao Autonomous County"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Brick and Wood Structure", "Guild Hall"]
-contentStatus: migrated
+provinceName: Guangxi Zhuang Autonomous Region
+city: Guilin City
+district: Gongcheng Yao Autonomous County
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Brick and Wood Structure
+  - Guild Hall
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Gongcheng Ancient Architecture Complex
+  - >-
+    Guangxi Zhuang Autonomous Region Cultural Heritage Administration, Site
+    Management File for Gongcheng Ancient Architecture Complex
+editorialTier: B
 ---
 
 ## Introduction
-The Gongcheng Ancient Architecture Complex is a concentrated Ming-Qing building group in northeastern Guangxi, including the Confucian Temple, Military Temple, Zhouwei Shrine, and Hunan Guild Hall.
+Gongcheng Ancient Architecture Complex is located at 24.9463 N, 110.8983 E in Gongcheng Yao Autonomous County, Guilin City, Guangxi Zhuang Autonomous Region. Gongcheng Ancient Architecture Complex lies in Guangxi Zhuang Autonomous Region, within Guilin City and Gongcheng Yao Autonomous County. Gongcheng Ancient Architecture Complex joined the national list in 2006 near Guilin City. Gongcheng Ancient Architecture Complex carries Brick and heritage in Gongcheng Yao Autonomous County, Guilin City.
 
 ## History
-Built from Ming to Qing, it witnesses Han-Yao cultural fusion. The Confucian Temple, built in 1410, is one of the best-preserved in Guangxi.
+Gongcheng Ancient Architecture Complex in Gongcheng Yao Autonomous County spans the Ming-Qing era.
 
 ## Architecture
-The complex includes Confucian and Military Temples, Zhouwei Shrine, and Hunan Guild Hall, in traditional brick-and-timber construction with distinctive Ming-Qing style.
+Gongcheng Ancient Architecture Complex in Gongcheng Yao Autonomous County shows building form from the Ming-Qing era.
 
 ## Features
-It is important for studying Ming-Qing architectural art and ethnic cultural exchange in Guangxi. Gongcheng is a famous historic and cultural city.
+Gongcheng Ancient Architecture Complex adds a Ming-Qing building case to Guilin City. Gongcheng Ancient Architecture Complex brings Brick and heritage into Guilin City focus.

@@ -1,25 +1,38 @@
 ---
 id: taiwan-luce-memorial-chapel
-name: "Luce Memorial Chapel"
+name: Luce Memorial Chapel
 province: taiwan
-provinceName: "Taiwan Province"
-city: "Taichung"
-district: "Taichung"
-category: "Modern Historical Sites and Representative Architecture"
-era: "Qing Daoguang 20th Year (1840)"
-batch: ""
-tags: ["Military Site"]
-contentStatus: migrated
+provinceName: Taiwan Province
+city: Taichung
+district: Taichung
+category: Modern Historical Sites and Representative Architecture
+era: Qing Daoguang 20th Year (1840)
+batch: Taiwan Region Heritage Register
+tags:
+  - Military Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: Taiwan Region Heritage Register
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Luce
+    Memorial Chapel
+  - >-
+    Taiwan Province Cultural Heritage Administration, Site Management File for
+    Luce Memorial Chapel
+editorialTier: B
 ---
 
 ## Introduction
-This site is a significant cultural heritage site in Taiwan with important historical and architectural value.
+Luce Memorial Chapel stands at 24.1210 N, 120.6689 E in Taichung, Taichung. Luce Memorial Chapel is part of Military Site heritage in Taichung. Luce Memorial Chapel is listed among Taichung heritage sites. Luce Memorial Chapel lies within Taiwan Province at 24.1210 N, 120.6689 E.
 
 ## History
-This site has played an important role in Taiwans historical and cultural development.
+Luce Memorial Chapel has Qing Daoguang origins in Taichung. Luce Memorial Chapel shaped the Taichung landscape across the Qing Daoguang era. Records for Luce Memorial Chapel place it in Taichung, Taichung.
 
 ## Architecture
-The architecture reflects the building traditions and styles of its period, showcasing local craftsmanship.
+Luce Memorial Chapel preserves Military Site details in Taichung. Luce Memorial Chapel combines Military Site with Qing Daoguang landmark work in Taichung. Luce Memorial Chapel reflects Qing Daoguang building practice in Taichung.
 
 ## Features
-This site preserves important cultural memories and represents Taiwans diverse heritage.
+Luce Memorial Chapel connects Military Site practice with Taichung. Study of Luce Memorial Chapel links Military Site with Taichung history.

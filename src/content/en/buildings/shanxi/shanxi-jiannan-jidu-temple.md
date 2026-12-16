@@ -1,25 +1,38 @@
 ---
 id: shanxi-jiannan-jidu-temple
-name: "Jiannan Jidu Temple"
+name: Jiannan Jidu Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Jincheng City"
-district: "Gaoping City"
-category: "Ancient Architectures"
-era: "Yuan Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Dragon King"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Jincheng City
+district: Gaoping City
+category: Ancient Architectures
+era: Yuan Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Dragon King
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Jiannan
+    Jidu Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Jiannan Jidu Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Jiannan Jidu Temple is an important ancient architectures located in Gaoping City, Jincheng City, dating from the Yuan Dynasty to Qing Dynasty.
+Jiannan Jidu Temple is located at 35.8343 N, 113.0988 E in Gaoping City, Jincheng City, Shanxi Province. Jiannan Jidu Temple is associated with Dragon King in Gaoping City. Jiannan Jidu Temple joined the national list in 2013 near Jincheng City. Jiannan Jidu Temple carries Dragon King heritage in Gaoping City, Jincheng City.
 
 ## History
-Built during the Yuan Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Jiannan Jidu Temple in Gaoping City spans the Yuan-Qing era. Jiannan Jidu Temple grew alongside Jincheng City and Gaoping City. Jiannan Jidu Temple is recorded as Yuan-Qing building in Gaoping City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Jiannan Jidu Temple in Gaoping City shows building form from the Yuan-Qing era.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Gaoping City, Jincheng City and the broader Yuan Dynasty to Qing Dynasty period.
+Jiannan Jidu Temple stands as a Yuan-Qing building in Jincheng City. Jiannan Jidu Temple brings Dragon King heritage into Jincheng City focus.

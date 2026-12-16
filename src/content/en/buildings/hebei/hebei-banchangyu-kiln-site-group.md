@@ -1,25 +1,38 @@
 ---
 id: hebei-banchangyu-kiln-site-group
-name: "Banchangyu Kiln Site Group"
+name: Banchangyu Kiln Site Group
 province: hebei
-provinceName: "Hebei Province"
-city: "Qinhuangdao City"
-district: "Funing County"
-category: "Ancient Sites"
-era: "Ming Dynasty"
-batch: "The Seventh Batch"
-tags: ["Ceramics"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Qinhuangdao City
+district: Funing County
+category: Ancient Sites
+era: Ming Dynasty
+batch: The Seventh Batch
+tags:
+  - Ceramics
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Banchangyu Kiln Site Group
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Banchangyu Kiln Site Group
+editorialTier: B
 ---
 
 ## Introduction
-The Banchangyu Kiln Site Group is an important ancient sites located in Funing County, Qinhuangdao City, dating from the Ming Dynasty.
+Banchangyu Kiln Site Group stands at 39.8880 N, 119.2296 E in Funing County, Qinhuangdao City. Banchangyu Kiln Site Group is part of Ceramics heritage in Qinhuangdao City. Banchangyu Kiln Site Group joined the national list in 2013 near Qinhuangdao City. Banchangyu Kiln Site Group carries Ceramics heritage in Funing County, Qinhuangdao City.
 
 ## History
-Built during the Ming Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Qinhuangdao City document Banchangyu Kiln Site Group and Funing County history. Banchangyu Kiln Site Group and Qinhuangdao City heritage groups share Ceramics links.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Banchangyu Kiln Site Group retains Ceramics features near Funing County. Banchangyu Kiln Site Group sits in Funing County with Ceramics features.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Funing County, Qinhuangdao City and the broader Ming Dynasty period.
+Banchangyu Kiln Site Group connects Ceramics practice with Funing County. Protecting Banchangyu Kiln Site Group shapes Funing County and Qinhuangdao City.

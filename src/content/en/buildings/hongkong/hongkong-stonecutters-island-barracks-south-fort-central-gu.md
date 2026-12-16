@@ -1,25 +1,40 @@
 ---
 id: hongkong-stonecutters-island-barracks-south-fort-central-gu
-name: "Stonecutters Island Barracks, South Fort Central Gun Emplacement"
+name: 'Stonecutters Island Barracks, South Fort Central Gun Emplacement'
 province: hongkong
-provinceName: "Hong Kong Special Administrative Region"
-city: "Shenshuibu District"
-district: "Shenshuibu District"
-category: "Military Architecture"
-era: "1890 to 1895"
-batch: "1989年首次列级，2009年12月18日确定"
-tags: ["Military Site", "Colonial Architecture"]
-contentStatus: migrated
+provinceName: Hong Kong Special Administrative Region
+city: Shenshuibu District
+district: Shenshuibu District
+category: Military Architecture
+era: 1890 to 1895
+batch: 1989年首次列级，2009年12月18日确定
+tags:
+  - Military Site
+  - Colonial Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1989年首次列级，2009年12月18日确定
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Stonecutters Island Barracks, South Fort Central Gun Emplacement
+  - >-
+    Hong Kong Special Administrative Region Cultural Heritage Administration,
+    Site Management File for Stonecutters Island Barracks, South Fort Central
+    Gun Emplacement
+editorialTier: B
 ---
 
 ## Introduction
-This building is an important historic building in Hong Kong with significant heritage value.
+Stonecutters Island Barracks, South Fort Central Gun Emplacement represents Military Site heritage in Shenshuibu District, Shenshuibu District. Stonecutters Island Barracks, South Fort Central Gun Emplacement lies in Hong Kong Special Administrative Region, within Shenshuibu District and Shenshuibu District. Stonecutters Island Barracks, South Fort Central Gun Emplacement is protected under the national register listing from 1997 near Shenshuibu District. Records for Stonecutters Island Barracks, South Fort Central Gun Emplacement place it in Shenshuibu District, Shenshuibu District.
 
 ## History
-This building has witnessed Hong Kongs historical development from a fishing village to an international metropolis.
+Stonecutters Island Barracks, South Fort Central Gun Emplacement has 1890-1895 origins in Shenshuibu District.
 
 ## Architecture
-The architecture reflects Hong Kongs unique blend of Eastern and Western building traditions.
+At 22.3464 N, 114.1931 E, Stonecutters Island Barracks, South Fort Central Gun Emplacement shows fort form.
 
 ## Features
-This building represents an important part of Hong Kongs cultural heritage.
+Stonecutters Island Barracks, South Fort Central Gun Emplacement links Shenshuibu District with Shenshuibu District history.

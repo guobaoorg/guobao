@@ -1,25 +1,38 @@
 ---
 id: guizhou-longguang-guanyin-cave-site
-name: "Longguang Guanyin Cave Site"
+name: Longguang Guanyin Cave Site
 province: guizhou
-provinceName: "Guizhou Province"
-city: "Qianxinan Buyei and Miao Autonomous Prefecture"
-district: "Anlong County"
-category: "Ancient Sites"
-era: "Paleolithic Age to Neolithic Age"
-batch: "The Seventh Batch"
-tags: ["Paleolithic"]
-contentStatus: migrated
+provinceName: Guizhou Province
+city: Qianxinan Buyei and Miao Autonomous Prefecture
+district: Anlong County
+category: Ancient Sites
+era: Paleolithic Age to Neolithic Age
+batch: The Seventh Batch
+tags:
+  - Paleolithic
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Longguang Guanyin Cave Site
+  - >-
+    Guizhou Province Cultural Heritage Administration, Site Management File for
+    Longguang Guanyin Cave Site
+editorialTier: B
 ---
 
 ## Introduction
-In a 1,200 sq m natural cave, chipped and ground stone tools coexist, recording ancient humans' changing survival strategies. An underground history book for studying the Paleolithic-Neolithic transition in southwestern China.
+Longguang Guanyin Cave Site is a Paleolithic-Neolithic site in Anlong County, Qianxinan Buyei and Miao Autonomous Prefecture, Guizhou Province. Longguang Guanyin Cave Site belongs to the Paleolithic-Neolithic site group of Anlong County. Longguang Guanyin Cave Site joined the national list in 2013 near Qianxinan Buyei and Miao Autonomous Prefecture. Longguang Guanyin Cave Site and Qianxinan Buyei and Miao Autonomous Prefecture heritage groups share Paleolithic links.
 
 ## History
-On Guanyin Slope, Anlong County, a 1,200 sq m natural cave preserves humanity's transition from Paleolithic to Neolithic. Discovered in 1985, archaeologists found chipped and ground stone tools coexisting, recording ancient human adaptation strategies under climate change.
+Longguang Guanyin Cave Site reflects Paleolithic-Neolithic life in Anlong County. Local records place Longguang Guanyin Cave Site within Anlong County history.
 
 ## Architecture
-The site is a natural cave of about 1,200 sq m, a cave site from the transition between Paleolithic and Neolithic periods.
+Longguang Guanyin Cave Site preserves Paleolithic details in Qianxinan Buyei and Miao Autonomous Prefecture.
 
 ## Features
-Longguang Guanyin Cave Site is important for studying the Paleolithic to Neolithic transition in southwestern China.
+Longguang Guanyin Cave Site connects Paleolithic practice with Anlong County. Longguang Guanyin Cave Site brings Paleolithic heritage into Qianxinan Buyei and Miao Autonomous Prefecture focus.

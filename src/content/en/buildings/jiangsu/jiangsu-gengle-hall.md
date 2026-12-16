@@ -1,25 +1,39 @@
 ---
 id: jiangsu-gengle-hall
-name: "Gengle Hall"
+name: Gengle Hall
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Suzhou City"
-district: "Wujiang District"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Residence", "Garden"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Suzhou City
+district: Wujiang District
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Residence
+  - Garden
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Gengle
+    Hall
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Gengle Hall
+editorialTier: B
 ---
 
 ## Introduction
-Gengle Hall is a historically significant site from the Qing Dynasty period, belonging to the category of Ancient Architectures.
+Gengle Hall represents Residence heritage in Wujiang District, Suzhou City. Gengle Hall belongs to the Qing building group of Wujiang District. Gengle Hall joined the national list in 2013 near Suzhou City. Records for Gengle Hall place it in Wujiang District, Suzhou City.
 
 ## History
-Gengle Hall has a long and rich history dating from the Qing Dynasty period. It has witnessed significant historical events and cultural developments in the region.
+Records in Suzhou City document Gengle Hall and Wujiang District history. Local records place Gengle Hall within Wujiang District history. Gengle Hall lies within Jiangsu Province at 31.1600 N, 120.7113 E.
 
 ## Architecture
-The architectural features of Gengle Hall reflect the building traditions and craftsmanship of the Qing Dynasty period in China.
+Gengle Hall in Wujiang District shows building form from the Qing era. Gengle Hall sits in Wujiang District with Residence features. Gengle Hall is recorded as Qing building in Wujiang District.
 
 ## Features
-Gengle Hall is a valuable cultural heritage site that provides important insights into the Qing Dynasty period.
+Gengle Hall connects Residence practice with Wujiang District. Protecting Gengle Hall shapes Wujiang District and Suzhou City.

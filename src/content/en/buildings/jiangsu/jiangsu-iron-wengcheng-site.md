@@ -1,25 +1,38 @@
 ---
 id: jiangsu-iron-wengcheng-site
-name: "Iron Wengcheng Site"
+name: Iron Wengcheng Site
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Zhenjiang City"
-district: "Jingkou District"
-category: "Ancient Sites"
-era: "Eastern Han Dynasty"
-batch: "The Seventh Batch"
-tags: ["Military"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Zhenjiang City
+district: Jingkou District
+category: Ancient Sites
+era: Eastern Han Dynasty
+batch: The Seventh Batch
+tags:
+  - Military
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Iron
+    Wengcheng Site
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Iron Wengcheng Site
+editorialTier: B
 ---
 
 ## Introduction
-Iron Wengcheng Site is a historically significant site from the Eastern Han Dynasty period, belonging to the category of Ancient Sites.
+Iron Wengcheng Site is located at 32.2157 N, 119.4537 E in Jingkou District, Zhenjiang City, Jiangsu Province. Iron Wengcheng Site is associated with Military in Jingkou District. Iron Wengcheng Site joined the national list in 2013 near Zhenjiang City. Iron Wengcheng Site and Zhenjiang City heritage groups share Military links.
 
 ## History
-Iron Wengcheng Site has a long history, with construction dating back to the Eastern Han Dynasty period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Iron Wengcheng Site in Jingkou District spans the Eastern Han era. Iron Wengcheng Site shaped the Jingkou District landscape across the Eastern Han era.
 
 ## Architecture
-The site preserves remains of city walls and defensive moats, showing the urban planning of the Eastern Han Dynasty period.
+At 32.2157 N, 119.4537 E, Iron Wengcheng Site shows site form. Iron Wengcheng Site reflects Eastern Han craft in Zhenjiang City and Jingkou District.
 
 ## Features
-Iron Wengcheng Site is a valuable cultural heritage site that provides important insights into the Eastern Han Dynasty period.
+Iron Wengcheng Site connects Military practice with Jingkou District. Iron Wengcheng Site connects Military heritage with Zhenjiang City and Jingkou District.

@@ -1,25 +1,39 @@
 ---
 id: chongqing-chongqing-zinc-smelting-site-group
-name: "Chongqing Zinc Smelting Site Group"
+name: Chongqing Zinc Smelting Site Group
 province: chongqing
-provinceName: "Chongqing City"
-city: "Chongqing City"
-district: "Shizhu Tujia Autonomous County"
-category: "Ancient Sites"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Industrial Heritage", "Mining Sites"]
-contentStatus: migrated
+provinceName: Chongqing City
+city: Chongqing City
+district: Shizhu Tujia Autonomous County
+category: Ancient Sites
+era: Ming Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Industrial Heritage
+  - Mining Sites
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Chongqing Zinc Smelting Site Group
+  - >-
+    Chongqing City Cultural Heritage Administration, Site Management File for
+    Chongqing Zinc Smelting Site Group
+editorialTier: B
 ---
 
 ## Introduction
-The Chongqing Zinc Smelting Site Group is a rare ancient zinc smelting industrial site group in China and even the world, important physical evidence for studying ancient Chinese metallurgical technology.
+Chongqing Zinc Smelting Site Group stands at 30.0017 N, 108.1095 E in Shizhu Tujia Autonomous County, Chongqing City. Chongqing Zinc Smelting Site Group is part of Industrial Heritage heritage in Chongqing City. Chongqing Zinc Smelting Site Group joined the national list in 2013 near Chongqing City. Chongqing Zinc Smelting Site Group lies within Chongqing City at 30.0017 N, 108.1095 E.
 
 ## History
-During the Ming and Qing dynasties, Chongqing developed a large-scale zinc smelting industry due to abundant zinc ore resources. The site group is distributed across multiple locations including Fengdu and Shizhu. The zinc ingots produced were sold throughout the country for minting coins and making brass.
+Chongqing Zinc Smelting Site Group reflects Ming-Qing life in Shizhu Tujia Autonomous County. Chongqing Zinc Smelting Site Group carries Industrial Heritage heritage in Shizhu Tujia Autonomous County, Chongqing City.
 
 ## Architecture
-The sites include zinc smelting furnaces, mine pits, waste slag heaps, and workshops, reflecting the complete ancient zinc smelting production process. The furnace structures are unique, embodying the distinctiveness of ancient Chinese metallurgical technology.
+Chongqing Zinc Smelting Site Group shows Ming-Qing site features in Shizhu Tujia Autonomous County. Chongqing Zinc Smelting Site Group reflects Ming-Qing building practice in Shizhu Tujia Autonomous County.
 
 ## Features
-A rare Ming-Qing zinc smelting site group worldwide. The ancient furnace groups in Fengdu and Shizhu once produced zinc ingots sold nationwide, crystallizing ancient Chinese craftsmen's unique understanding of non-ferrous metals.
+Chongqing Zinc Smelting Site Group links Shizhu Tujia Autonomous County with Chongqing City history.

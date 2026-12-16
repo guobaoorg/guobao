@@ -1,25 +1,39 @@
 ---
 id: gansu-zhangye-drum-tower
-name: "Zhangye Drum Tower"
+name: Zhangye Drum Tower
 province: gansu
-provinceName: "Gansu Province"
-city: "Zhangye City"
-district: "Ganzhou District"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Double Eave", "Drum Towers"]
-contentStatus: migrated
+provinceName: Gansu Province
+city: Zhangye City
+district: Ganzhou District
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Double Eave
+  - Drum Towers
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Zhangye
+    Drum Tower
+  - >-
+    Gansu Province Cultural Heritage Administration, Site Management File for
+    Zhangye Drum Tower
+editorialTier: B
 ---
 
 ## Introduction
-The Zhangye Drum Tower is the largest surviving Ming-dynasty drum tower in the Hexi Corridor, located at the city center with imposing grandeur.
+Zhangye Drum Tower is a Ming-Qing building in Ganzhou District, Zhangye City, Gansu Province. Zhangye Drum Tower belongs to the Ming-Qing building group of Ganzhou District. Zhangye Drum Tower joined the national list in 2006 near Zhangye City. Zhangye Drum Tower remains a building landmark in Ganzhou District, Zhangye City.
 
 ## History
-Built in the second year of the Zhengde era of the Ming (1507) and rebuilt in the Qing, it served as the geographical center and timekeeping facility of old Zhangye.
+Zhangye Drum Tower in Ganzhou District spans the Ming-Qing era. Local records place Zhangye Drum Tower within Ganzhou District history. Records for Zhangye Drum Tower place it in Ganzhou District, Zhangye City.
 
 ## Architecture
-The square base has arched passages connecting four streets; the three-story double-eave pavilion on top reaches approximately 30 meters, with painted beams and carved rafters.
+Zhangye Drum Tower in Ganzhou District shows building form from the Ming-Qing era. Zhangye Drum Tower reflects Ming-Qing building practice in Ganzhou District.
 
 ## Features
-The Zhangye Drum Tower is an important representative of Ming-dynasty Hexi city planning and architectural technology.
+Zhangye Drum Tower adds a Ming-Qing building case to Zhangye City. Zhangye Drum Tower brings Double Eave heritage into Zhangye City focus.

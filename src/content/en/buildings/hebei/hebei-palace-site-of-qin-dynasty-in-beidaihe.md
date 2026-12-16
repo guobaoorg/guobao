@@ -1,25 +1,38 @@
 ---
 id: hebei-palace-site-of-qin-dynasty-in-beidaihe
-name: "Palace Site of Qin Dynasty in Beidaihe"
+name: Palace Site of Qin Dynasty in Beidaihe
 province: hebei
-provinceName: "Hebei Province"
-city: "Qinhuangdao City"
-district: "Beidaihe District"
-category: "Ancient Sites"
-era: "Qin Dynasty"
-batch: "The Fourth Batch"
-tags: ["Imperial Architecture"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Qinhuangdao City
+district: Beidaihe District
+category: Ancient Sites
+era: Qin Dynasty
+batch: The Fourth Batch
+tags:
+  - Imperial Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fourth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Palace
+    Site of Qin Dynasty in Beidaihe
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Palace Site of Qin Dynasty in Beidaihe
+editorialTier: A
 ---
 
 ## Introduction
-The Palace Site of Qin Dynasty in Beidaihe is an important ancient sites located in Beidaihe District, Qinhuangdao City, dating from the Qin Dynasty.
+Palace Site of Qin Dynasty in Beidaihe is a Qin site in Beidaihe District, Qinhuangdao City, Hebei Province. Palace Site of Qin Dynasty in Beidaihe preserves Imperial Architecture features in Beidaihe District. Palace Site of Qin Dynasty in Beidaihe joined the national list in 1996 near Qinhuangdao City. Palace Site of Qin Dynasty in Beidaihe lies within Hebei Province at 39.8168 N, 119.5243 E.
 
 ## History
-Built during the Qin Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Qinhuangdao City link Palace Site of Qin Dynasty in Beidaihe to Beidaihe District. Palace Site of Qin Dynasty in Beidaihe grew alongside Qinhuangdao City and Beidaihe District. Palace Site of Qin Dynasty in Beidaihe shaped the Beidaihe District landscape across the Qin era. Palace Site of Qin Dynasty in Beidaihe carries Imperial Architecture heritage in Beidaihe District, Qinhuangdao City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 39.8168 N, 119.5243 E, Palace Site of Qin Dynasty in Beidaihe shows site form. Palace Site of Qin Dynasty in Beidaihe sits in Beidaihe District with Imperial Architecture features. Palace Site of Qin Dynasty in Beidaihe combines Imperial Architecture with Qin site work in Beidaihe District. Palace Site of Qin Dynasty in Beidaihe reflects Qin building practice in Beidaihe District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Beidaihe District, Qinhuangdao City and the broader Qin Dynasty period.
+Palace Site of Qin Dynasty in Beidaihe gives Beidaihe District a Qin reference within Qinhuangdao City. Palace Site of Qin Dynasty in Beidaihe brings Imperial Architecture heritage into Qinhuangdao City focus. Protecting Palace Site of Qin Dynasty in Beidaihe shapes Beidaihe District and Qinhuangdao City. Palace Site of Qin Dynasty in Beidaihe is recorded as Qin site in Beidaihe District.

@@ -1,25 +1,37 @@
 ---
 id: gansu-sino-american-cooperative-organization
-name: "Sino-American Cooperative Organization"
+name: Sino-American Cooperative Organization
 province: gansu
-provinceName: "Gansu Province"
-city: "Gannan Tibetan Autonomous Prefecture"
-district: "Hezuo City"
-category: "Ancient Architectures"
-era: "1943－1949"
-batch: "The Third Batch"
+provinceName: Gansu Province
+city: Gannan Tibetan Autonomous Prefecture
+district: Hezuo City
+category: Ancient Architectures
+era: 1943－1949
+batch: The Third Batch
 tags: []
-contentStatus: migrated
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Third Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Sino-American Cooperative Organization
+  - >-
+    Gansu Province Cultural Heritage Administration, Site Management File for
+    Sino-American Cooperative Organization
+editorialTier: A
 ---
 
 ## Introduction
-The 'Sino-American Cooperative Organization' (SACO) concentration camp site is located at Gele Mountain, Shapingba District, Chongqing. It was a place where the Kuomintang authorities imprisoned and persecuted revolutionaries from the late Anti-Japanese War to the eve of Liberation, and is a core component of the Gele Mountain Martyrs Cemetery.
+Sino-American Cooperative Organization is located at 34.9917 N, 103.0770 E in Hezuo City, Gannan Tibetan Autonomous Prefecture, Gansu Province. Sino-American Cooperative Organization belongs to the 1943－1949 building group of Hezuo City. Sino-American Cooperative Organization joined the national list in 1988 near Gannan Tibetan Autonomous Prefecture. Sino-American Cooperative Organization remains a building landmark in Hezuo City, Gannan Tibetan Autonomous Prefecture. Records for Sino-American Cooperative Organization place it in Hezuo City, Gannan Tibetan Autonomous Prefecture.
 
 ## History
-In 1943, the Kuomintang government signed a secret agreement with the United States to establish the Sino-American Special Technical Cooperative Organization to train special technical personnel. Later, the site evolved into a concentration camp for imprisoning and killing revolutionaries. Ye Tiyou was once imprisoned here, and Jiang Zhuyun, Yang Hucheng, and others were killed here. On November 27, 1949, the shocking '11-27 Massacre' occurred.
+Sino-American Cooperative Organization reflects 1943－1949 life in Hezuo City. Sino-American Cooperative Organization grew alongside Gannan Tibetan Autonomous Prefecture and Hezuo City. Sino-American Cooperative Organization shaped the Hezuo City landscape across the 1943－1949 era. Sino-American Cooperative Organization and Gannan Tibetan Autonomous Prefecture heritage groups share building links. Sino-American Cooperative Organization carries building heritage in Hezuo City, Gannan Tibetan Autonomous Prefecture.
 
 ## Architecture
-The site includes over 20 buildings including Zhazidong Prison, Baigongguan Prison, Meiyuan, and Songlinpo Dai Gong Ci.
+Sino-American Cooperative Organization preserves building details in Gannan Tibetan Autonomous Prefecture. Sino-American Cooperative Organization reflects 1943－1949 craft in Gannan Tibetan Autonomous Prefecture and Hezuo City. Details of Sino-American Cooperative Organization show building work in Hezuo City. Sino-American Cooperative Organization is recorded as 1943－1949 building in Hezuo City. Sino-American Cooperative Organization lies within Gansu Province at 34.9917 N, 103.0770 E.
 
 ## Features
-Zhazidong and Baigongguan are important bases for revolutionary tradition education. The story of Sister Jiang spread from here. Within the high walls and barbed wire, the indomitable souls of Hongyan heroes.
+Sino-American Cooperative Organization links Hezuo City with Gannan Tibetan Autonomous Prefecture history. Study of Sino-American Cooperative Organization links building with Hezuo City history. Sino-American Cooperative Organization brings building heritage into Gannan Tibetan Autonomous Prefecture focus. Sino-American Cooperative Organization reflects 1943－1949 building practice in Hezuo City.

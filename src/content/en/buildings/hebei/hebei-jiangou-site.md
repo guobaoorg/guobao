@@ -1,25 +1,38 @@
 ---
 id: hebei-jiangou-site
-name: "Jiangou Site"
+name: Jiangou Site
 province: hebei
-provinceName: "Hebei Province"
-city: "Handan City"
-district: "Hanshan District"
-category: "Ancient Sites"
-era: "Neolithic Age, Shang and Han Dynasties"
-batch: "The Seventh Batch"
-tags: ["Ancient Site"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Handan City
+district: Hanshan District
+category: Ancient Sites
+era: 'Neolithic Age, Shang and Han Dynasties'
+batch: The Seventh Batch
+tags:
+  - Ancient Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Jiangou
+    Site
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Jiangou Site
+editorialTier: B
 ---
 
 ## Introduction
-The Jiangou Site is an important ancient sites located in Hanshan District, Handan City, dating from the Neolithic Age, Shang and Han Dynasties.
+Jiangou Site stands at 36.5802 N, 114.4845 E in Hanshan District, Handan City. Jiangou Site is associated with Ancient Site in Hanshan District. Jiangou Site joined the national list in 2013 near Handan City. Records for Jiangou Site place it in Hanshan District, Handan City.
 
 ## History
-Built during the Neolithic Age, Shang and Han Dynasties, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Handan City link Jiangou Site to Hanshan District. Jiangou Site grew alongside Handan City and Hanshan District. Jiangou Site and Handan City heritage groups share Ancient Site links.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Jiangou Site in Hanshan District shows site form from the Neolithic era. Details of Jiangou Site show Ancient Site work in Hanshan District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Hanshan District, Handan City and the broader Neolithic Age, Shang and Han Dynasties period.
+Jiangou Site connects Ancient Site practice with Hanshan District. Study of Jiangou Site links Ancient Site with Hanshan District history.

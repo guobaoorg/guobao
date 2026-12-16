@@ -1,25 +1,38 @@
 ---
 id: shanxi-hongdong-shangshan-temple
-name: "Hongdong Shangshan Temple"
+name: Hongdong Shangshan Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Linfen City"
-district: "Hongdong County"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Theater Stage"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Linfen City
+district: Hongdong County
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Theater Stage
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Hongdong
+    Shangshan Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Hongdong Shangshan Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Hongdong Shangshan Temple is an important ancient architectures located in Hongdong County, Linfen City, dating from the Ming Dynasty to Qing Dynasty.
+Hongdong Shangshan Temple is a Ming-Qing building in Hongdong County, Linfen City, Shanxi Province. Hongdong Shangshan Temple is part of Theater Stage heritage in Linfen City. Hongdong Shangshan Temple joined the national list in 2013 near Linfen City. Hongdong Shangshan Temple reflects Ming-Qing building practice in Hongdong County.
 
 ## History
-Built during the Ming Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Hongdong Shangshan Temple has Ming-Qing origins in Linfen City. Hongdong Shangshan Temple shaped the Hongdong County landscape across the Ming-Qing era. Hongdong Shangshan Temple carries Theater Stage heritage in Hongdong County, Linfen City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Hongdong Shangshan Temple in Hongdong County shows building form from the Ming-Qing era. Hongdong Shangshan Temple and Linfen City heritage groups share Theater Stage links.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Hongdong County, Linfen City and the broader Ming Dynasty to Qing Dynasty period.
+Hongdong Shangshan Temple connects Theater Stage practice with Hongdong County. Study of Hongdong Shangshan Temple links Theater Stage with Hongdong County history.

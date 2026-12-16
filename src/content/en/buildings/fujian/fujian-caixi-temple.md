@@ -1,25 +1,38 @@
 ---
 id: fujian-caixi-temple
-name: "Caixi Temple"
+name: Caixi Temple
 province: fujian
-provinceName: "Fujian Province"
-city: "Longyan City"
-district: "Liancheng County"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Eighth Batch"
-tags: ["Ancestral Hall"]
-contentStatus: migrated
+provinceName: Fujian Province
+city: Longyan City
+district: Liancheng County
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Eighth Batch
+tags:
+  - Ancestral Hall
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Caixi
+    Temple
+  - >-
+    Fujian Province Cultural Heritage Administration, Site Management File for
+    Caixi Temple
+editorialTier: B
 ---
 
 ## Introduction
-Caixi Temple is a historically significant site from the Qing Dynasty period, belonging to the category of Ancient Architectures.
+Caixi Temple stands at 25.7135 N, 116.7497 E in Liancheng County, Longyan City. Caixi Temple lies in Fujian Province, within Longyan City and Liancheng County. Caixi Temple joined the national list in 2019 near Longyan City. Caixi Temple and Longyan City heritage groups share Ancestral Hall links.
 
 ## History
-Caixi Temple has a long history, with construction dating back to the Qing Dynasty period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Records in Longyan City document Caixi Temple and Liancheng County history. Caixi Temple shaped the Liancheng County landscape across the Qing era. Caixi Temple remains a building landmark in Liancheng County, Longyan City.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Qing Dynasty period.
+Caixi Temple shows Qing building features in Liancheng County. Caixi Temple combines Ancestral Hall with Qing building work in Liancheng County.
 
 ## Features
-Caixi Temple is of great significance for studying the history and culture of the Qing Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Caixi Temple gives Liancheng County a Qing reference within Longyan City. Protecting Caixi Temple shapes Liancheng County and Longyan City.

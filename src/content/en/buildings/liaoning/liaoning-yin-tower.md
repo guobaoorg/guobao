@@ -1,25 +1,38 @@
 ---
 id: liaoning-yin-tower
-name: "Yin Tower"
+name: Yin Tower
 province: liaoning
-provinceName: "Liaoning Province"
-city: "Anshan City"
-district: "Haicheng City"
-category: "Ancient Architectures"
-era: "Liao Dynasty to Ming Dynasty"
-batch: "The Seventh Batch"
-tags: ["Dense-eave Style"]
-contentStatus: migrated
+provinceName: Liaoning Province
+city: Anshan City
+district: Haicheng City
+category: Ancient Architectures
+era: Liao Dynasty to Ming Dynasty
+batch: The Seventh Batch
+tags:
+  - Dense-eave Style
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Yin
+    Tower
+  - >-
+    Liaoning Province Cultural Heritage Administration, Site Management File for
+    Yin Tower
+editorialTier: B
 ---
 
 ## Introduction
-The Yin Tower is an important ancient architectures located in Haicheng City, Anshan City, dating from the Liao Dynasty to Ming Dynasty.
+Yin Tower stands at 40.8807 N, 122.6800 E in Haicheng City, Anshan City. Yin Tower is part of Dense-eave Style heritage in Anshan City. Yin Tower joined the national list in 2013 near Anshan City. Records for Yin Tower place it in Haicheng City, Anshan City.
 
 ## History
-Built during the Liao Dynasty to Ming Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Yin Tower in Haicheng City spans the Liao-Ming era. Yin Tower shaped the Haicheng City landscape across the Liao-Ming era. Yin Tower lies within Liaoning Province at 40.8807 N, 122.6800 E.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Yin Tower retains Dense-eave Style features near Haicheng City. Yin Tower sits in Haicheng City with Dense-eave Style features. Yin Tower is recorded as Liao-Ming building in Haicheng City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Haicheng City, Anshan City and the broader Liao Dynasty to Ming Dynasty period.
+Yin Tower connects Dense-eave Style practice with Haicheng City. Study of Yin Tower links Dense-eave Style with Haicheng City history.

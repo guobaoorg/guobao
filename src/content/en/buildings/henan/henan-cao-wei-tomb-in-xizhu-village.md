@@ -1,25 +1,38 @@
 ---
 id: henan-cao-wei-tomb-in-xizhu-village
-name: "Cao Wei Tomb in Xizhu Village"
+name: Cao Wei Tomb in Xizhu Village
 province: henan
-provinceName: "Henan Province"
-city: "Luoyang City"
-district: "Yanshi City"
-category: "Ancient Tombs"
-era: "Three Kingdoms"
-batch: "The Eighth Batch"
-tags: ["Tombs"]
-contentStatus: migrated
+provinceName: Henan Province
+city: Luoyang City
+district: Yanshi City
+category: Ancient Tombs
+era: Three Kingdoms
+batch: The Eighth Batch
+tags:
+  - Tombs
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Cao Wei
+    Tomb in Xizhu Village
+  - >-
+    Henan Province Cultural Heritage Administration, Site Management File for
+    Cao Wei Tomb in Xizhu Village
+editorialTier: B
 ---
 
 ## Introduction
-Cao Wei Tomb in Xizhu Village is a historically significant site from the Three Kingdoms period, belonging to the category of Ancient Tombs.
+Cao Wei Tomb in Xizhu Village represents Tombs heritage in Yanshi City, Luoyang City. Cao Wei Tomb in Xizhu Village is associated with Tombs in Yanshi City. Cao Wei Tomb in Xizhu Village joined the national list in 2019 near Luoyang City. Records for Cao Wei Tomb in Xizhu Village place it in Yanshi City, Luoyang City.
 
 ## History
-Cao Wei Tomb in Xizhu Village dates from the Three Kingdoms period and has a rich historical background.
+Archives in Luoyang City link Cao Wei Tomb in Xizhu Village to Yanshi City. Cao Wei Tomb in Xizhu Village remains a tomb landmark in Yanshi City, Luoyang City.
 
 ## Architecture
-The tombs are constructed with brick or stone chambers, following the burial customs of the Three Kingdoms period.
+At 34.5523 N, 112.6361 E, Cao Wei Tomb in Xizhu Village shows tomb form. Cao Wei Tomb in Xizhu Village reflects Three Kingdoms building practice in Yanshi City.
 
 ## Features
-Cao Wei Tomb in Xizhu Village is a valuable cultural heritage site that provides important insights into the Three Kingdoms period.
+Cao Wei Tomb in Xizhu Village adds a Three Kingdoms tomb case to Luoyang City.

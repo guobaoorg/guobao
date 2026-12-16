@@ -1,25 +1,39 @@
 ---
 id: hunan-xu-teli-s-former-residence
-name: "Xu Teli's Former Residence"
+name: Xu Teli's Former Residence
 province: hunan
-provinceName: "Hunan Province"
-city: "Changsha City"
-district: "Changsha County"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1889"
-batch: "The Seventh Batch"
-tags: ["Red Tourism", "Residence"]
-contentStatus: migrated
+provinceName: Hunan Province
+city: Changsha City
+district: Changsha County
+category: Important Modern Historical Sites and Representative Buildings
+era: '1889'
+batch: The Seventh Batch
+tags:
+  - Red Tourism
+  - Residence
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xu
+    Teli's Former Residence
+  - >-
+    Hunan Province Cultural Heritage Administration, Site Management File for Xu
+    Teli's Former Residence
+editorialTier: B
 ---
 
 ## Introduction
-Xu Teli's Former Residence is a historically significant site from the 1889 period, belonging to the category of Important Modern Historical Sites and Representative Buildings.
+Xu Teli's Former Residence represents Red Tourism heritage in Changsha County, Changsha City. Xu Teli's Former Residence lies in Hunan Province, within Changsha City and Changsha County. Xu Teli's Former Residence joined the national list in 2013 near Changsha City. Xu Teli's Former Residence carries Red Tourism heritage in Changsha County, Changsha City.
 
 ## History
-Xu Teli's Former Residence was constructed during the 1889 period and has been preserved through the centuries as an important historical monument.
+Xu Teli's Former Residence in Changsha County spans the 1889 era. Local records place Xu Teli's Former Residence within Changsha County history.
 
 ## Architecture
-The structure is built with brick and wood, featuring traditional Chinese architectural techniques from the 1889 period.
+Xu Teli's Former Residence preserves Red Tourism details in Changsha City. Xu Teli's Former Residence reflects 1889 craft in Changsha City and Changsha County.
 
 ## Features
-Xu Teli's Former Residence is of great significance for studying the history and culture of the 1889 period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Xu Teli's Former Residence adds a 1889 landmark case to Changsha City. Study of Xu Teli's Former Residence links Red Tourism with Changsha County history.

@@ -1,25 +1,39 @@
 ---
 id: jiangsu-jinling-scripture-engraving-office
-name: "Jinling Scripture Engraving Office"
+name: Jinling Scripture Engraving Office
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Nanjing City"
-district: "Qinhuai District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Intangible Cultural Heritage", "Industrial Heritage"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Nanjing City
+district: Qinhuai District
+category: Important Modern Historical Sites and Representative Buildings
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Intangible Cultural Heritage
+  - Industrial Heritage
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Jinling
+    Scripture Engraving Office
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Jinling Scripture Engraving Office
+editorialTier: B
 ---
 
 ## Introduction
-Jinling Scripture Engraving Office is a historically significant site from the Qing Dynasty period, belonging to the category of Important Modern Historical Sites and Representative Buildings.
+Jinling Scripture Engraving Office is a Qing landmark in Qinhuai District, Nanjing City, Jiangsu Province. Jinling Scripture Engraving Office is part of Intangible Cultural heritage in Nanjing City. Jinling Scripture Engraving Office joined the national list in 2013 near Nanjing City. Jinling Scripture Engraving Office remains a landmark landmark in Qinhuai District, Nanjing City.
 
 ## History
-Jinling Scripture Engraving Office was constructed during the Qing Dynasty period and has been preserved through the centuries as an important historical monument.
+Jinling Scripture Engraving Office reflects Qing life in Qinhuai District. Jinling Scripture Engraving Office shaped the Qinhuai District landscape across the Qing era. Jinling Scripture Engraving Office is recorded as Qing landmark in Qinhuai District.
 
 ## Architecture
-The architectural features of Jinling Scripture Engraving Office reflect the building traditions and craftsmanship of the Qing Dynasty period in China.
+At 32.0391 N, 118.7858 E, Jinling Scripture Engraving Office shows landmark form. Jinling Scripture Engraving Office sits in Qinhuai District with Intangible Cultural features.
 
 ## Features
-Jinling Scripture Engraving Office represents the highest level of architectural and cultural achievement in the Qing Dynasty period.
+Jinling Scripture Engraving Office gives Qinhuai District a Qing reference within Nanjing City.

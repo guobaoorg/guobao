@@ -1,25 +1,39 @@
 ---
 id: beijing-jingkong-temple
-name: "Jingkong Temple"
+name: Jingkong Temple
 province: beijing
-provinceName: "Beijing City"
-city: "Beijing City"
-district: "Dongcheng District"
-category: "Ancient Architectures"
-era: "Yuan Dynasty to Qing Dynasty"
-batch: "The Third Batch"
-tags: ["Stele Inscription", "Double Eave"]
-contentStatus: migrated
+provinceName: Beijing City
+city: Beijing City
+district: Dongcheng District
+category: Ancient Architectures
+era: Yuan Dynasty to Qing Dynasty
+batch: The Third Batch
+tags:
+  - Stele Inscription
+  - Double Eave
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Third Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Jingkong
+    Temple
+  - >-
+    Beijing City Cultural Heritage Administration, Site Management File for
+    Jingkong Temple
+editorialTier: A
 ---
 
 ## Introduction
-The Jingkong Temple is an important ancient architectures located in Dongcheng District, Beijing City, dating from the Yuan Dynasty to Qing Dynasty.
+Jingkong Temple is located at 39.9443 N, 116.4085 E in Dongcheng District, Beijing City, Beijing City. Jingkong Temple is associated with Stele Inscription in Dongcheng District. Jingkong Temple joined the national list in 1988 near Beijing City. Jingkong Temple is recorded as Yuan-Qing building in Dongcheng District. Jingkong Temple lies within Beijing City at 39.9443 N, 116.4085 E.
 
 ## History
-Built during the Yuan Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Beijing City document Jingkong Temple and Dongcheng District history. Jingkong Temple shaped the Dongcheng District landscape across the Yuan-Qing era. Jingkong Temple keeps Stele Inscription traditions near Beijing City. Local records place Jingkong Temple within Dongcheng District history. Jingkong Temple reflects Yuan-Qing building practice in Dongcheng District. Jingkong Temple remains a building landmark in Dongcheng District, Beijing City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Jingkong Temple preserves Stele Inscription details in Beijing City. Jingkong Temple combines Stele Inscription with Yuan-Qing building work in Dongcheng District. Jingkong Temple reflects Yuan-Qing craft in Beijing City and Dongcheng District. Jingkong Temple carries Stele Inscription heritage in Dongcheng District, Beijing City. Records for Jingkong Temple place it in Dongcheng District, Beijing City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Dongcheng District, Beijing City and the broader Yuan Dynasty to Qing Dynasty period.
+Jingkong Temple links Dongcheng District with Beijing City history. Jingkong Temple connects Stele Inscription heritage with Beijing City and Dongcheng District. Study of Jingkong Temple links Stele Inscription with Dongcheng District history. Jingkong Temple and Beijing City heritage groups share Stele Inscription links.

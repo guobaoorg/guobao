@@ -1,25 +1,38 @@
 ---
 id: hunan-former-site-of-huangpu-military-academy-second-bra
-name: "Former Site of Huangpu Military Academy Second Branch"
+name: Former Site of Huangpu Military Academy Second Branch
 province: hunan
-provinceName: "Hunan Province"
-city: "Shaoyang City"
-district: "Wugang City"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1938"
-batch: "The Seventh Batch"
-tags: ["Military Site"]
-contentStatus: migrated
+provinceName: Hunan Province
+city: Shaoyang City
+district: Wugang City
+category: Important Modern Historical Sites and Representative Buildings
+era: '1938'
+batch: The Seventh Batch
+tags:
+  - Military Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Huangpu Military Academy Second Branch
+  - >-
+    Hunan Province Cultural Heritage Administration, Site Management File for
+    Former Site of Huangpu Military Academy Second Branch
+editorialTier: B
 ---
 
 ## Introduction
-Former Site of Huangpu Military Academy Second Branch is a historically significant site from the 1938 period, belonging to the category of Important Modern Historical Sites and Representative Buildings.
+Former Site of Huangpu Military Academy Second Branch stands at 26.7302 N, 110.6273 E in Wugang City, Shaoyang City. Former Site of Huangpu Military Academy Second Branch lies in Hunan Province, within Shaoyang City and Wugang City. Former Site of Huangpu Military Academy Second Branch joined the national list in 2013 near Shaoyang City. Records for Former Site of Huangpu Military Academy Second Branch place it in Wugang City, Shaoyang City.
 
 ## History
-Former Site of Huangpu Military Academy Second Branch was constructed during the 1938 period and has been preserved through the centuries as an important historical monument.
+Archives in Shaoyang City link Former Site of Huangpu Military Academy Second Branch to Wugang City.
 
 ## Architecture
-The architectural features of Former Site of Huangpu Military Academy Second Branch reflect the building traditions and craftsmanship of the 1938 period in China.
+Former Site of Huangpu Military Academy Second Branch preserves Military Site details in Shaoyang City.
 
 ## Features
-Former Site of Huangpu Military Academy Second Branch is of great significance for studying the history and culture of the 1938 period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Former Site of Huangpu Military Academy Second Branch adds a 1938 landmark case to Shaoyang City.

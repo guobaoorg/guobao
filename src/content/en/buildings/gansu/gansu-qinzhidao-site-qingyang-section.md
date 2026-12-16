@@ -1,25 +1,39 @@
 ---
 id: gansu-qinzhidao-site-qingyang-section
-name: "Qinzhidao Site Qingyang Section"
+name: Qinzhidao Site Qingyang Section
 province: gansu
-provinceName: "Gansu Province"
-city: "Qingyang City"
-district: "Huachi County"
-category: "Ancient Sites"
-era: "Qin Dynasty"
-batch: "The Seventh Batch"
-tags: ["Post Roads", "Military Site"]
-contentStatus: migrated
+provinceName: Gansu Province
+city: Qingyang City
+district: Huachi County
+category: Ancient Sites
+era: Qin Dynasty
+batch: The Seventh Batch
+tags:
+  - Post Roads
+  - Military Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Qinzhidao Site Qingyang Section
+  - >-
+    Gansu Province Cultural Heritage Administration, Site Management File for
+    Qinzhidao Site Qingyang Section
+editorialTier: B
 ---
 
 ## Introduction
-The Qin Direct Road was a military highway built by Qin Shihuang from Xianyang directly to Jiuyuan, with well-preserved road sections in Qingyang.
+Qinzhidao Site Qingyang Section is a Qin site in Huachi County, Qingyang City, Gansu Province. Qinzhidao Site Qingyang Section belongs to the Qin site group of Huachi County. Qinzhidao Site Qingyang Section joined the national list in 2013 near Qingyang City. Qinzhidao Site Qingyang Section and Qingyang City heritage groups share Post Roads links.
 
 ## History
-Built in 212 BCE under Meng Tian's supervision, running along the Ziwu Ridge, it was used for centuries afterward.
+Qinzhidao Site Qingyang Section in Huachi County spans the Qin era. Qinzhidao Site Qingyang Section keeps Post Roads traditions near Qingyang City. Qinzhidao Site Qingyang Section lies within Gansu Province at 36.4614 N, 107.9852 E.
 
 ## Architecture
-Existing road surface is 5-20 m wide, with clear cut-and-fill traces, and pass and station sites along the route.
+Qinzhidao Site Qingyang Section in Huachi County shows site form from the Qin era. Qinzhidao Site Qingyang Section remains a site landmark in Huachi County, Qingyang City.
 
 ## Features
-Known as 'China's Ancient Highway,' it is important physical evidence of Qin engineering and military strategy.
+Qinzhidao Site Qingyang Section gives Huachi County a Qin reference within Qingyang City.

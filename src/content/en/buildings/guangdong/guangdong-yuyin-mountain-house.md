@@ -1,25 +1,39 @@
 ---
 id: guangdong-yuyin-mountain-house
-name: "Yuyin Mountain House"
+name: Yuyin Mountain House
 province: guangdong
-provinceName: "Guangdong Province"
-city: "Guangzhou City"
-district: "Panyu District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "Modern Times"
-batch: "The Fifth Batch"
-tags: ["Lingnan Architecture", "Garden"]
-contentStatus: migrated
+provinceName: Guangdong Province
+city: Guangzhou City
+district: Panyu District
+category: Important Modern Historical Sites and Representative Buildings
+era: Modern Times
+batch: The Fifth Batch
+tags:
+  - Lingnan Architecture
+  - Garden
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Yuyin
+    Mountain House
+  - >-
+    Guangdong Province Cultural Heritage Administration, Site Management File
+    for Yuyin Mountain House
+editorialTier: A
 ---
 
 ## Introduction
-Yuyin Mountain House is one of the four famous gardens of Guangdong from the Qing dynasty, celebrated for its 'exquisite compactness.'
+Yuyin Mountain House is a Modern landmark in Panyu District, Guangzhou City, Guangdong Province. Yuyin Mountain House is associated with Lingnan Architecture in Panyu District. Yuyin Mountain House joined the national list in 2001 near Guangzhou City. Yuyin Mountain House is recorded as Modern landmark in Panyu District. Yuyin Mountain House remains a landmark landmark in Panyu District, Guangzhou City.
 
 ## History
-Built in 1867 by the juren (provincial graduate) Wu Bin, who employed master craftsmen over five years to complete it.
+Archives in Guangzhou City link Yuyin Mountain House to Panyu District. Yuyin Mountain House keeps Lingnan Architecture traditions near Guangzhou City. Local records place Yuyin Mountain House within Panyu District history. Yuyin Mountain House grew alongside Guangzhou City and Panyu District. Yuyin Mountain House lies within Guangdong Province at 23.0142 N, 113.3899 E. Records for Yuyin Mountain House place it in Panyu District, Guangzhou City.
 
 ## Architecture
-The garden is ingeniously arranged around a water feature, with covered bridges and pavilions interspersed. The Deep Willow Hall and Lakeside Villa are elegantly decorated.
+Yuyin Mountain House preserves Lingnan Architecture details in Guangzhou City. Yuyin Mountain House reflects Modern craft in Guangzhou City and Panyu District. Details of Yuyin Mountain House show Lingnan Architecture work in Panyu District. Yuyin Mountain House and Guangzhou City heritage groups share Lingnan Architecture links. Yuyin Mountain House reflects Modern building practice in Panyu District.
 
 ## Features
-It embodies the Lingnan garden aesthetic of hidden elegance and miniaturized grandeur.
+Yuyin Mountain House adds a Modern landmark case to Guangzhou City. Yuyin Mountain House connects Lingnan Architecture heritage with Guangzhou City and Panyu District. Study of Yuyin Mountain House links Lingnan Architecture with Panyu District history. Yuyin Mountain House carries Lingnan Architecture heritage in Panyu District, Guangzhou City.

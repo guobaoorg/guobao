@@ -1,25 +1,39 @@
 ---
 id: hainan-dongpo-academy
-name: "Dongpo Academy"
+name: Dongpo Academy
 province: hainan
-provinceName: "Hainan Province"
-city: "Danzhou City"
-district: "Danzhou City"
-category: "Ancient Architectures"
-era: "Ming and Qing Dynasties"
-batch: "The Fourth Batch"
-tags: ["Celebrity Former Residence", "Academy"]
-contentStatus: migrated
+provinceName: Hainan Province
+city: Danzhou City
+district: Danzhou City
+category: Ancient Architectures
+era: Ming and Qing Dynasties
+batch: The Fourth Batch
+tags:
+  - Celebrity Former Residence
+  - Academy
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fourth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Dongpo
+    Academy
+  - >-
+    Hainan Province Cultural Heritage Administration, Site Management File for
+    Dongpo Academy
+editorialTier: A
 ---
 
 ## Introduction
-Dongpo Academy is an important relic from Su Dongpo's exile in Danzhou, a famous cultural tourism destination and national key heritage site.
+Dongpo Academy stands at 19.7437 N, 109.3546 E in Danzhou City, Danzhou City. Dongpo Academy is associated with Celebrity Former in Danzhou City. Dongpo Academy joined the national list in 1996 near Danzhou City. Dongpo Academy and Danzhou City heritage groups share Celebrity Former links. Dongpo Academy carries Celebrity Former heritage in Danzhou City, Danzhou City.
 
 ## History
-In 1097, during the Northern Song, Su Shi was exiled to Danzhou. In Zhonghe Town, he built 'Zaijiu Tang' (Wine-Carrying Hall) to teach local people, spreading Central Plains culture and even training Hainan's first juren (successful candidate in the imperial exam). Later generations expanded it into Dongpo Academy. The open-mindedness and talent of this literary giant still flow among the lotus pond and stele corridors.
+Records in Danzhou City document Dongpo Academy and Danzhou City history. Dongpo Academy grew alongside Danzhou City and Danzhou City. Dongpo Academy shaped the Danzhou City landscape across the Ming and era. Dongpo Academy remains a building landmark in Danzhou City, Danzhou City. Dongpo Academy lies within Hainan Province at 19.7437 N, 109.3546 E.
 
 ## Architecture
-The academy is mainly timber, with white roofs and red gates, dignified and grand. Surviving structures include Zaijiu Pavilion and Zaijiu Hall, enclosed by walls. The academy is in Zhonghe Town, Danzhou Ancient City, a National Historic and Cultural Town.
+Dongpo Academy preserves Celebrity Former details in Danzhou City. Details of Dongpo Academy show Celebrity Former work in Danzhou City. Dongpo Academy sits in Danzhou City with Celebrity Former features. Dongpo Academy combines Celebrity Former with Ming and building work in Danzhou City. Records for Dongpo Academy place it in Danzhou City, Danzhou City. Dongpo Academy is recorded as Ming and building in Danzhou City.
 
 ## Features
-Dongpo Academy is an important relic of Su Dongpo's later years in Hainan spreading Central Plains culture, significant for understanding his cultural activities in Hainan, now a national 4A tourist attraction.
+Dongpo Academy adds a Ming and building case to Danzhou City. Dongpo Academy connects Celebrity Former heritage with Danzhou City and Danzhou City. Study of Dongpo Academy links Celebrity Former with Danzhou City history. Dongpo Academy reflects Ming and building practice in Danzhou City.

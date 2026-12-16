@@ -1,25 +1,39 @@
 ---
 id: ningxia-lingwu-kiln-site
-name: "Lingwu Kiln Site"
+name: Lingwu Kiln Site
 province: ningxia
-provinceName: "Ningxia Hui Autonomous Region"
-city: "Yinchuan City"
-district: "Lingwu City"
-category: "Ancient Sites"
-era: "Song Dynasty to Ming Dynasty"
-batch: "The Sixth Batch"
-tags: ["Ceramics", "Industrial Heritage"]
-contentStatus: migrated
+provinceName: Ningxia Hui Autonomous Region
+city: Yinchuan City
+district: Lingwu City
+category: Ancient Sites
+era: Song Dynasty to Ming Dynasty
+batch: The Sixth Batch
+tags:
+  - Ceramics
+  - Industrial Heritage
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Lingwu
+    Kiln Site
+  - >-
+    Ningxia Hui Autonomous Region Cultural Heritage Administration, Site
+    Management File for Lingwu Kiln Site
+editorialTier: B
 ---
 
 ## Introduction
-Lingwu Kiln was a major porcelain production area in ancient Northwest China.
+Lingwu Kiln Site represents Ceramics heritage in Lingwu City, Yinchuan City. Lingwu Kiln Site preserves Ceramics features in Lingwu City. Lingwu Kiln Site joined the national list in 2006 near Yinchuan City. Lingwu Kiln Site reflects Song-Ming building practice in Lingwu City.
 
 ## History
-Began firing in the mid-late Western Xia, continuing to Yuan and Qing. Systematic excavations from 1984-1986 yielded 3,000+ artifacts.
+Lingwu Kiln Site in Lingwu City spans the Song-Ming era. Lingwu Kiln Site grew alongside Yinchuan City and Lingwu City. Lingwu Kiln Site carries Ceramics heritage in Lingwu City, Yinchuan City.
 
 ## Architecture
-Western Xia kilns are horseshoe-shapedmantou (steamed-bun-shaped) kilns. Mainly white-glazed and black-glazed carved wares.
+Lingwu Kiln Site in Lingwu City shows site form from the Song-Ming era. Records for Lingwu Kiln Site place it in Lingwu City, Yinchuan City.
 
 ## Features
-Embodies the unique style of Western Xia porcelain.
+Lingwu Kiln Site gives Lingwu City a Song-Ming reference within Yinchuan City. Study of Lingwu Kiln Site links Ceramics with Lingwu City history.

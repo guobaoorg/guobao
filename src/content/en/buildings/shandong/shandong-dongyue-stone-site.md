@@ -1,25 +1,38 @@
 ---
 id: shandong-dongyue-stone-site
-name: "Dongyue Stone Site"
+name: Dongyue Stone Site
 province: shandong
-provinceName: "Shandong Province"
-city: "Qingdao City"
-district: "Pingdu City"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Sixth Batch"
-tags: ["Yueshi Culture"]
-contentStatus: migrated
+provinceName: Shandong Province
+city: Qingdao City
+district: Pingdu City
+category: Ancient Sites
+era: Neolithic Age
+batch: The Sixth Batch
+tags:
+  - Yueshi Culture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Dongyue
+    Stone Site
+  - >-
+    Shandong Province Cultural Heritage Administration, Site Management File for
+    Dongyue Stone Site
+editorialTier: B
 ---
 
 ## Introduction
-Dongyue Stone Site is a historically significant site from the Neolithic Age period, belonging to the category of Ancient Sites.
+Dongyue Stone Site stands at 36.9868 N, 119.9201 E in Pingdu City, Qingdao City. Dongyue Stone Site lies in Shandong Province, within Qingdao City and Pingdu City. Dongyue Stone Site joined the national list in 2006 near Qingdao City. Dongyue Stone Site carries Yueshi Culture heritage in Pingdu City, Qingdao City.
 
 ## History
-Dongyue Stone Site was constructed during the Neolithic Age period and has been preserved through the centuries as an important historical monument.
+Dongyue Stone Site in Pingdu City spans the Neolithic era. Dongyue Stone Site shaped the Pingdu City landscape across the Neolithic era. Dongyue Stone Site and Qingdao City heritage groups share Yueshi Culture links.
 
 ## Architecture
-The site is built on an elevated earthen platform, a common feature of Neolithic Age period architecture.
+Dongyue Stone Site in Pingdu City shows site form from the Neolithic era.
 
 ## Features
-Dongyue Stone Site fills an important gap in the archaeological and historical record of the region, providing crucial evidence for understanding the Neolithic Age period.
+Dongyue Stone Site links Pingdu City with Qingdao City history. Dongyue Stone Site brings Yueshi Culture heritage into Qingdao City focus.

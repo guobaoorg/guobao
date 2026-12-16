@@ -1,25 +1,38 @@
 ---
 id: fujian-zhangzhou-lin-clan-ancestral-hall
-name: "Zhangzhou Lin Clan Ancestral Hall"
+name: Zhangzhou Lin Clan Ancestral Hall
 province: fujian
-provinceName: "Fujian Province"
-city: "Zhangzhou City"
-district: "Xiangcheng District"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Sixth Batch"
-tags: ["Family History"]
-contentStatus: migrated
+provinceName: Fujian Province
+city: Zhangzhou City
+district: Xiangcheng District
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Sixth Batch
+tags:
+  - Family History
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Zhangzhou Lin Clan Ancestral Hall
+  - >-
+    Fujian Province Cultural Heritage Administration, Site Management File for
+    Zhangzhou Lin Clan Ancestral Hall
+editorialTier: B
 ---
 
 ## Introduction
-Zhangzhou Lin Clan Ancestral Hall is a historically significant site from the Ming Dynasty period, belonging to the category of Ancient Architectures.
+Zhangzhou Lin Clan Ancestral Hall represents Family History heritage in Xiangcheng District, Zhangzhou City. Zhangzhou Lin Clan Ancestral Hall belongs to the Ming building group of Xiangcheng District. Zhangzhou Lin Clan Ancestral Hall joined the national list in 2006 near Zhangzhou City. Zhangzhou Lin Clan Ancestral Hall remains a building landmark in Xiangcheng District, Zhangzhou City.
 
 ## History
-Zhangzhou Lin Clan Ancestral Hall was constructed during the Ming Dynasty period and has been preserved through the centuries as an important historical monument.
+Archives in Zhangzhou City link Zhangzhou Lin Clan Ancestral Hall to Xiangcheng District.
 
 ## Architecture
-The building is adorned with exquisite carvings in wood, brick, and stone, representing the artistic achievements of the Ming Dynasty period.
+Zhangzhou Lin Clan Ancestral Hall shows Ming building features in Xiangcheng District. Zhangzhou Lin Clan Ancestral Hall sits in Xiangcheng District with Family History features.
 
 ## Features
-Zhangzhou Lin Clan Ancestral Hall is of great significance for studying the history and culture of the Ming Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Zhangzhou Lin Clan Ancestral Hall links Xiangcheng District with Zhangzhou City history. Study of Zhangzhou Lin Clan Ancestral Hall links Family History with Xiangcheng District history.

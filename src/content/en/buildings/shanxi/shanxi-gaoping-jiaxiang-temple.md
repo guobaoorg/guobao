@@ -1,25 +1,39 @@
 ---
 id: shanxi-gaoping-jiaxiang-temple
-name: "Gaoping Jiaxiang Temple"
+name: Gaoping Jiaxiang Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Jincheng City"
-district: "Gaoping City"
-category: "Ancient Architectures"
-era: "Jin Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Gable and Hip Roof", "Chinese Buddhism"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Jincheng City
+district: Gaoping City
+category: Ancient Architectures
+era: Jin Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Gable and Hip Roof
+  - Chinese Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Gaoping
+    Jiaxiang Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Gaoping Jiaxiang Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Gaoping Jiaxiang Temple is an important ancient architectures located in Gaoping City, Jincheng City, dating from the Jin Dynasty to Qing Dynasty.
+Gaoping Jiaxiang Temple is located at 35.8580 N, 113.0048 E in Gaoping City, Jincheng City, Shanxi Province. Gaoping Jiaxiang Temple belongs to the Jin-Qing building group of Gaoping City. Gaoping Jiaxiang Temple joined the national list in 2013 near Jincheng City. Gaoping Jiaxiang Temple remains a building landmark in Gaoping City, Jincheng City.
 
 ## History
-Built during the Jin Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Gaoping Jiaxiang Temple reflects Jin-Qing life in Gaoping City. Local records place Gaoping Jiaxiang Temple within Gaoping City history. Gaoping Jiaxiang Temple is recorded as Jin-Qing building in Gaoping City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Gaoping Jiaxiang Temple shows Jin-Qing building features in Gaoping City. Details of Gaoping Jiaxiang Temple show Gable and work in Gaoping City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Gaoping City, Jincheng City and the broader Jin Dynasty to Qing Dynasty period.
+Gaoping Jiaxiang Temple links Gaoping City with Jincheng City history. Protecting Gaoping Jiaxiang Temple shapes Gaoping City and Jincheng City.

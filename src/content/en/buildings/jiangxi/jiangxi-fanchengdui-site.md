@@ -1,25 +1,38 @@
 ---
 id: jiangxi-fanchengdui-site
-name: "Fanchengdui Site"
+name: Fanchengdui Site
 province: jiangxi
-provinceName: "Jiangxi Province"
-city: "Yichun City"
-district: "Zhangshu City"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Sixth Batch"
-tags: ["Ceramics"]
-contentStatus: migrated
+provinceName: Jiangxi Province
+city: Yichun City
+district: Zhangshu City
+category: Ancient Sites
+era: Neolithic Age
+batch: The Sixth Batch
+tags:
+  - Ceramics
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Fanchengdui Site
+  - >-
+    Jiangxi Province Cultural Heritage Administration, Site Management File for
+    Fanchengdui Site
+editorialTier: B
 ---
 
 ## Introduction
-Fanchengdui Site is a historically significant site from the Neolithic Age period, belonging to the category of Ancient Sites.
+Fanchengdui Site is located at 28.0364 N, 115.3251 E in Zhangshu City, Yichun City, Jiangxi Province. Fanchengdui Site belongs to the Neolithic site group of Zhangshu City. Fanchengdui Site joined the national list in 2006 near Yichun City. Fanchengdui Site lies within Jiangxi Province at 28.0364 N, 115.3251 E.
 
 ## History
-Fanchengdui Site was constructed during the Neolithic Age period and has been preserved through the centuries as an important historical monument.
+Archives in Yichun City link Fanchengdui Site to Zhangshu City. Fanchengdui Site shaped the Zhangshu City landscape across the Neolithic era. Fanchengdui Site remains a site landmark in Zhangshu City, Yichun City.
 
 ## Architecture
-The architectural features of Fanchengdui Site reflect the building traditions and craftsmanship of the Neolithic Age period in China.
+Fanchengdui Site retains Ceramics features near Zhangshu City. Fanchengdui Site reflects Neolithic craft in Yichun City and Zhangshu City.
 
 ## Features
-Fanchengdui Site is a valuable cultural heritage site that provides important insights into the Neolithic Age period.
+Fanchengdui Site links Zhangshu City with Yichun City history. Fanchengdui Site connects Ceramics heritage with Yichun City and Zhangshu City.

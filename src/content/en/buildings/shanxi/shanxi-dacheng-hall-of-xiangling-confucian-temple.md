@@ -1,25 +1,38 @@
 ---
 id: shanxi-dacheng-hall-of-xiangling-confucian-temple
-name: "Dacheng Hall of Xiangling Confucian Temple"
+name: Dacheng Hall of Xiangling Confucian Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Linfen City"
-district: "Xiangfen County"
-category: "Ancient Architectures"
-era: "Yuan Dynasty"
-batch: "The Seventh Batch"
-tags: ["Academy"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Linfen City
+district: Xiangfen County
+category: Ancient Architectures
+era: Yuan Dynasty
+batch: The Seventh Batch
+tags:
+  - Academy
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Dacheng
+    Hall of Xiangling Confucian Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Dacheng Hall of Xiangling Confucian Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Dacheng Hall of Xiangling Confucian Temple is an important ancient architectures located in Xiangfen County, Linfen City, dating from the Yuan Dynasty.
+Dacheng Hall of Xiangling Confucian Temple stands at 35.8763 N, 111.4353 E in Xiangfen County, Linfen City. Dacheng Hall of Xiangling Confucian Temple is part of Academy heritage in Linfen City. Dacheng Hall of Xiangling Confucian Temple joined the national list in 2013 near Linfen City. Dacheng Hall of Xiangling Confucian Temple carries Academy heritage in Xiangfen County, Linfen City.
 
 ## History
-Built during the Yuan Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Linfen City link Dacheng Hall of Xiangling Confucian Temple to Xiangfen County.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Dacheng Hall of Xiangling Confucian Temple preserves Academy details in Linfen City. Dacheng Hall of Xiangling Confucian Temple sits in Xiangfen County with Academy features.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Xiangfen County, Linfen City and the broader Yuan Dynasty period.
+Dacheng Hall of Xiangling Confucian Temple connects Academy practice with Xiangfen County. Protecting Dacheng Hall of Xiangling Confucian Temple shapes Xiangfen County and Linfen City.

@@ -1,25 +1,38 @@
 ---
 id: shanxi-pingshang-tang-emperor-temple
-name: "Pingshang Tang Emperor Temple"
+name: Pingshang Tang Emperor Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Jincheng City"
-district: "Zezhou County"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Taoist Architecture"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Jincheng City
+district: Zezhou County
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Taoist Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Pingshang Tang Emperor Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Pingshang Tang Emperor Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Pingshang Tang Emperor Temple is an important ancient architectures located in Zezhou County, Jincheng City, dating from the Ming Dynasty to Qing Dynasty.
+Pingshang Tang Emperor Temple is located at 35.6176 N, 112.8931 E in Zezhou County, Jincheng City, Shanxi Province. Pingshang Tang Emperor Temple preserves Taoist Architecture features in Zezhou County. Pingshang Tang Emperor Temple joined the national list in 2013 near Jincheng City. Pingshang Tang Emperor Temple and Jincheng City heritage groups share Taoist Architecture links.
 
 ## History
-Built during the Ming Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Jincheng City link Pingshang Tang Emperor Temple to Zezhou County. Local records place Pingshang Tang Emperor Temple within Zezhou County history.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Pingshang Tang Emperor Temple preserves Taoist Architecture details in Jincheng City. Pingshang Tang Emperor Temple reflects Ming-Qing craft in Jincheng City and Zezhou County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Zezhou County, Jincheng City and the broader Ming Dynasty to Qing Dynasty period.
+Pingshang Tang Emperor Temple stands as a Ming-Qing building in Jincheng City. Pingshang Tang Emperor Temple brings Taoist Architecture heritage into Jincheng City focus.

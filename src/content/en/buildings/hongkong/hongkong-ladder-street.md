@@ -1,25 +1,39 @@
 ---
 id: hongkong-ladder-street
-name: "Ladder Street"
+name: Ladder Street
 province: hongkong
-provinceName: "Hong Kong Special Administrative Region"
-city: "Zhongxi District"
-district: "Zhongxi District"
-category: "Residential Architecture"
-era: "1930s and Earlier"
-batch: "2010年11月10日确认"
-tags: ["Village Houses", "Blue Bricks"]
-contentStatus: migrated
+provinceName: Hong Kong Special Administrative Region
+city: Zhongxi District
+district: Zhongxi District
+category: Residential Architecture
+era: 1930s and Earlier
+batch: 2010年11月10日确认
+tags:
+  - Village Houses
+  - Blue Bricks
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 2010年11月10日确认
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Ladder
+    Street
+  - >-
+    Hong Kong Special Administrative Region Cultural Heritage Administration,
+    Site Management File for Ladder Street
+editorialTier: B
 ---
 
 ## Introduction
-This building is an important historic building in Hong Kong with significant heritage value.
+Ladder Street is a 1930s and heritage site in Zhongxi District, Zhongxi District, Hong Kong Special Administrative Region. Ladder Street is part of Village Houses heritage in Zhongxi District. Ladder Street is protected under the national register listing from 2009 near Zhongxi District. Ladder Street remains a heritage site landmark in Zhongxi District, Zhongxi District.
 
 ## History
-This building has witnessed Hong Kongs historical development from a fishing village to an international metropolis.
+Ladder Street in Zhongxi District spans the 1930s and era. Ladder Street shaped the Zhongxi District landscape across the 1930s and era.
 
 ## Architecture
-The architecture reflects Hong Kongs unique blend of Eastern and Western building traditions.
+Ladder Street shows 1930s and heritage site features in Zhongxi District. Ladder Street sits in Zhongxi District with Village Houses features.
 
 ## Features
-This building represents an important part of Hong Kongs cultural heritage.
+Ladder Street links Zhongxi District with Zhongxi District history. Ladder Street connects Village Houses heritage with Zhongxi District and Zhongxi District.

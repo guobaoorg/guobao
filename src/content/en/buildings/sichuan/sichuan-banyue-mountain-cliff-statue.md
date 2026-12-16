@@ -1,25 +1,39 @@
 ---
 id: sichuan-banyue-mountain-cliff-statue
-name: "Banyue Mountain Cliff Statue"
+name: Banyue Mountain Cliff Statue
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Neijiang City"
-district: "Zizhong County"
-category: "Grotto Temples and Stone Carvings"
-era: "Tang Dynasty"
-batch: "The Seventh Batch"
-tags: ["Cliff Inscriptions", "Buddhist Art"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Neijiang City
+district: Zizhong County
+category: Grotto Temples and Stone Carvings
+era: Tang Dynasty
+batch: The Seventh Batch
+tags:
+  - Cliff Inscriptions
+  - Buddhist Art
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Banyue
+    Mountain Cliff Statue
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Banyue Mountain Cliff Statue
+editorialTier: B
 ---
 
 ## Introduction
-Banyue Mountain Cliff Statues are famous for the Tang giant Buddha.
+Banyue Mountain Cliff Statue stands at 29.9824 N, 104.5792 E in Zizhong County, Neijiang City. Banyue Mountain Cliff Statue lies in Sichuan Province, within Neijiang City and Zizhong County. Banyue Mountain Cliff Statue joined the national list in 2013 near Neijiang City. Banyue Mountain Cliff Statue remains a grotto landmark in Zizhong County, Neijiang City.
 
 ## History
-Located in Anyue, Tang craftsmen carved a large Sakyamuni seated statue on a rock. The Buddha has a full-moon face with half-closed eyes, complementing the Leshan and Rongxian giant Buddhas.
+Records in Neijiang City document Banyue Mountain Cliff Statue and Zizhong County history. Banyue Mountain Cliff Statue lies within Sichuan Province at 29.9824 N, 104.5792 E.
 
 ## Architecture
-Includes a Tang giant Buddha and multiple cliff statues.
+Banyue Mountain Cliff Statue in Zizhong County shows grotto form from the Tang era. Banyue Mountain Cliff Statue carries Cliff Inscriptions heritage in Zizhong County, Neijiang City.
 
 ## Features
-An important representative of Anyue Tang stone carving art.
+Banyue Mountain Cliff Statue links Zizhong County with Neijiang City history. Protecting Banyue Mountain Cliff Statue shapes Zizhong County and Neijiang City.

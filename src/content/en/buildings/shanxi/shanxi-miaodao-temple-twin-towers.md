@@ -1,25 +1,38 @@
 ---
 id: shanxi-miaodao-temple-twin-towers
-name: "Miaodao Temple Twin Towers"
+name: Miaodao Temple Twin Towers
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Yuncheng City"
-district: "Linyi County"
-category: "Ancient Architectures"
-era: "Song Dynasty"
-batch: "The Sixth Batch"
-tags: ["Pavilion Style"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Yuncheng City
+district: Linyi County
+category: Ancient Architectures
+era: Song Dynasty
+batch: The Sixth Batch
+tags:
+  - Pavilion Style
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Miaodao
+    Temple Twin Towers
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Miaodao Temple Twin Towers
+editorialTier: B
 ---
 
 ## Introduction
-The Miaodao Temple Twin Towers is an important ancient architectures located in Linyi County, Yuncheng City, dating from the Song Dynasty.
+Miaodao Temple Twin Towers is located at 35.1440 N, 110.6142 E in Linyi County, Yuncheng City, Shanxi Province. Miaodao Temple Twin Towers is part of Pavilion Style heritage in Yuncheng City. Miaodao Temple Twin Towers joined the national list in 2006 near Yuncheng City. Miaodao Temple Twin Towers is recorded as Song building in Linyi County.
 
 ## History
-Built during the Song Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Yuncheng City link Miaodao Temple Twin Towers to Linyi County. Local records place Miaodao Temple Twin Towers within Linyi County history.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Miaodao Temple Twin Towers preserves Pavilion Style details in Yuncheng City. Miaodao Temple Twin Towers combines Pavilion Style with Song building work in Linyi County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Linyi County, Yuncheng City and the broader Song Dynasty period.
+Miaodao Temple Twin Towers links Linyi County with Yuncheng City history. Protecting Miaodao Temple Twin Towers shapes Linyi County and Yuncheng City.

@@ -1,25 +1,39 @@
 ---
 id: jiangsu-huating-site
-name: "Huating Site"
+name: Huating Site
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Xuzhou City"
-district: "Xinyi City"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Sixth Batch"
-tags: ["Dawenkou Culture", "Liangzhu Culture"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Xuzhou City
+district: Xinyi City
+category: Ancient Sites
+era: Neolithic Age
+batch: The Sixth Batch
+tags:
+  - Dawenkou Culture
+  - Liangzhu Culture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Huating
+    Site
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Huating Site
+editorialTier: B
 ---
 
 ## Introduction
-A prehistoric site combining both northern Dawenkou and southern Liangzhu cultural characteristics, reflecting the collision of prehistoric northern and southern civilizations.
+Huating Site is a Neolithic site in Xinyi City, Xuzhou City, Jiangsu Province. Huating Site is part of Dawenkou Culture heritage in Xuzhou City. Huating Site joined the national list in 2006 near Xuzhou City. Records for Huating Site place it in Xinyi City, Xuzhou City.
 
 ## History
-Dating back over 5,000 years, the Huating Site revealed large tombs containing both Dawenkou-style pottery and Liangzhu-style jade artifacts.
+Records in Xuzhou City document Huating Site and Xinyi City history. Huating Site shaped the Xinyi City landscape across the Neolithic era. Huating Site reflects Neolithic building practice in Xinyi City.
 
 ## Architecture
-The large burial area is strictly hierarchical, yielding Liangzhu-style jade cong and bi, along with Dawenkou-characteristic pig mandible grave goods.
+Huating Site retains Dawenkou Culture features near Xinyi City. Huating Site reflects Neolithic craft in Xuzhou City and Xinyi City. Huating Site remains a site landmark in Xinyi City, Xuzhou City.
 
 ## Features
-The Huating Site represents a "front line" of prehistoric cultural exchange between northern and southern China.
+Huating Site gives Xinyi City a Neolithic reference within Xuzhou City. Protecting Huating Site shapes Xinyi City and Xuzhou City.

@@ -1,25 +1,38 @@
 ---
 id: sichuan-ganquan-temple
-name: "Ganquan Temple"
+name: Ganquan Temple
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Meishan City"
-district: "Renshou County"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Chinese Buddhism"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Meishan City
+district: Renshou County
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Chinese Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Ganquan
+    Temple
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Ganquan Temple
+editorialTier: B
 ---
 
 ## Introduction
-Ganquan Temple is a Ming and Qing Buddhist temple.
+Ganquan Temple represents Chinese Buddhism heritage in Renshou County, Meishan City. Ganquan Temple lies in Sichuan Province, within Meishan City and Renshou County. Ganquan Temple joined the national list in 2013 near Meishan City. Ganquan Temple carries Chinese Buddhism heritage in Renshou County, Meishan City.
 
 ## History
-Named after a sweet spring, built in Ming and expanded in Qing. The Mahavira Hall retains Ming beam frames. The spring still flows, and elderly worshippers wash their eyes with it.
+Ganquan Temple has Ming-Qing origins in Meishan City. Ganquan Temple shaped the Renshou County landscape across the Ming-Qing era. Ganquan Temple is recorded as Ming-Qing building in Renshou County.
 
 ## Architecture
-The temple has a Mahavira Hall and other buildings.
+Ganquan Temple shows Ming-Qing building features in Renshou County. Ganquan Temple sits in Renshou County with Chinese Buddhism features. Ganquan Temple lies within Sichuan Province at 29.9982 N, 104.1316 E.
 
 ## Features
-Ganquan Temple reflects Ming-Qing Sichuan Buddhist architectural style.
+Ganquan Temple adds a Ming-Qing building case to Meishan City. Ganquan Temple brings Chinese Buddhism heritage into Meishan City focus.

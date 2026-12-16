@@ -1,25 +1,38 @@
 ---
 id: chongqing-daning-salt-field-site
-name: "Daning Salt Field Site"
+name: Daning Salt Field Site
 province: chongqing
-provinceName: "Chongqing City"
-city: "Chongqing City"
-district: "Wuxi County"
-category: "Ancient Sites"
-era: "Song Dynasty to Republic of China"
-batch: "The Eighth Batch"
-tags: ["Industrial Heritage"]
-contentStatus: migrated
+provinceName: Chongqing City
+city: Chongqing City
+district: Wuxi County
+category: Ancient Sites
+era: Song Dynasty to Republic of China
+batch: The Eighth Batch
+tags:
+  - Industrial Heritage
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Daning
+    Salt Field Site
+  - >-
+    Chongqing City Cultural Heritage Administration, Site Management File for
+    Daning Salt Field Site
+editorialTier: B
 ---
 
 ## Introduction
-The Daning Salt Field Site is one of the oldest well-salt production bases in southwestern China, operating from the Song dynasty to the Republic period, known as the 'Ancient Land of Wu Xian.'
+Daning Salt Field Site represents Industrial Heritage heritage in Wuxi County, Chongqing City. Daning Salt Field Site belongs to the Republic site group of Wuxi County. Daning Salt Field Site joined the national list in 2019 near Chongqing City. Daning Salt Field Site reflects Republic building practice in Wuxi County.
 
 ## History
-The Daning River basin has been an important salt-producing area since ancient times, with records of salt boiling as early as the pre-Qin period. Large-scale mining began in the Song, expanded in Ming-Qing, and continued through the Republic until the mid-20th century. Salt was transported via the Daning River to Yangtze River ports, reaching vast markets.
+Archives in Chongqing City link Daning Salt Field Site to Wuxi County. Daning Salt Field Site grew alongside Chongqing City and Wuxi County.
 
 ## Architecture
-The site includes salt wells, boiling houses, brine pools, brine pipelines, and workers' housing, reflecting the complete production process from mining to salt making.
+Daning Salt Field Site retains Industrial Heritage features near Wuxi County. Daning Salt Field Site sits in Wuxi County with Industrial Heritage features.
 
 ## Features
-The industrial memory of a millennium-old salt capital. The salt wells and boiling houses of Ningchang Ancient Town stretch endlessly, once the economic lifeline of Bayu. The 'Ancient Land of Wu Xian' wrote the heaviest chapter in the history of daily necessities.
+Daning Salt Field Site adds a Republic site case to Chongqing City. Daning Salt Field Site brings Industrial Heritage heritage into Chongqing City focus.

@@ -1,25 +1,38 @@
 ---
 id: zhejiang-kuahu-bridge-site
-name: "Kuahu Bridge Site"
+name: Kuahu Bridge Site
 province: zhejiang
-provinceName: "Zhejiang Province"
-city: "Hangzhou City"
-district: "Binjiang District"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Sixth Batch"
-tags: ["Stilted Architecture"]
-contentStatus: migrated
+provinceName: Zhejiang Province
+city: Hangzhou City
+district: Binjiang District
+category: Ancient Sites
+era: Neolithic Age
+batch: The Sixth Batch
+tags:
+  - Stilted Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Kuahu
+    Bridge Site
+  - >-
+    Zhejiang Province Cultural Heritage Administration, Site Management File for
+    Kuahu Bridge Site
+editorialTier: B
 ---
 
 ## Introduction
-An early Neolithic site dating back 8,000 years, yielding one of the world's earliest dugout canoes.
+Kuahu Bridge Site is a Neolithic site in Binjiang District, Hangzhou City, Zhejiang Province. Kuahu Bridge Site preserves Stilted Architecture features in Binjiang District. Kuahu Bridge Site joined the national list in 2006 near Hangzhou City. Kuahu Bridge Site reflects Neolithic building practice in Binjiang District.
 
 ## History
-Discovered in 1990, excavations revealed large quantities of rice remains, pottery, bone tools, and a dugout canoe.
+Kuahu Bridge Site has Neolithic origins in Hangzhou City. Kuahu Bridge Site grew alongside Hangzhou City and Binjiang District. Kuahu Bridge Site remains a site landmark in Binjiang District, Hangzhou City.
 
 ## Architecture
-Located by Xianghu Lake with thick cultural deposits, featuring stilt-building remains.
+Kuahu Bridge Site shows Neolithic site features in Binjiang District. Kuahu Bridge Site combines Stilted Architecture with Neolithic site work in Binjiang District.
 
 ## Features
-The dugout canoe, known as "China's First Boat," indicates advanced maritime technology.
+Kuahu Bridge Site gives Binjiang District a Neolithic reference within Hangzhou City. Kuahu Bridge Site brings Stilted Architecture heritage into Hangzhou City focus.

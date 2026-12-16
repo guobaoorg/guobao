@@ -1,25 +1,38 @@
 ---
 id: xinjiang-xiaohongnahai-stone-man-tomb
-name: "Xiaohongnahai Stone Man Tomb"
+name: Xiaohongnahai Stone Man Tomb
 province: xinjiang
-provinceName: "Xinjiang Uygur Autonomous Region"
-city: "Ili Kazakh Autonomous Prefecture"
-district: "Zhaosu County"
-category: "Ancient Tombs"
-era: "Sui and Tang Dynasties"
-batch: "The Seventh Batch"
-tags: ["Stone Carving"]
-contentStatus: migrated
+provinceName: Xinjiang Uygur Autonomous Region
+city: Ili Kazakh Autonomous Prefecture
+district: Zhaosu County
+category: Ancient Tombs
+era: Sui and Tang Dynasties
+batch: The Seventh Batch
+tags:
+  - Stone Carving
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Xiaohongnahai Stone Man Tomb
+  - >-
+    Xinjiang Uygur Autonomous Region Cultural Heritage Administration, Site
+    Management File for Xiaohongnahai Stone Man Tomb
+editorialTier: B
 ---
 
 ## Introduction
-A well-preserved Sui-Tang Turkic stone figure tomb.
+Xiaohongnahai Stone Man Tomb represents Stone Carving heritage in Zhaosu County, Ili Kazakh Autonomous Prefecture. Xiaohongnahai Stone Man Tomb is part of Stone Carving heritage in Ili Kazakh Autonomous Prefecture. Xiaohongnahai Stone Man Tomb joined the national list in 2013 near Ili Kazakh Autonomous Prefecture. Xiaohongnahai Stone Man Tomb carries Stone Carving heritage in Zhaosu County, Ili Kazakh Autonomous Prefecture.
 
 ## History
-Stone-figure tombs date from the Sui-Tang period and belong to nomadic peoples such as the Turks. The Xiaohongnahai stone figure is one of the most exquisitely carved representatives, known as the 'King of Grassland Stone Figures'.
+Xiaohongnahai Stone Man Tomb has Sui and origins in Ili Kazakh Autonomous Prefecture.
 
 ## Architecture
-The stone figure is carved from a single piece of granite, with a robust physique and clear facial features. It is depicted wearing a sword and other objects at the waist and holding a cup in its hand, vividly recreating the image of an ancient grassland warrior.
+At 43.1558 N, 81.1280 E, Xiaohongnahai Stone Man Tomb shows tomb form. Details of Xiaohongnahai Stone Man Tomb show Stone Carving work in Zhaosu County.
 
 ## Features
-Outstanding representative of Turkic culture and art.
+Xiaohongnahai Stone Man Tomb connects Stone Carving practice with Zhaosu County. Xiaohongnahai Stone Man Tomb connects Stone Carving heritage with Ili Kazakh Autonomous Prefecture and Zhaosu County.

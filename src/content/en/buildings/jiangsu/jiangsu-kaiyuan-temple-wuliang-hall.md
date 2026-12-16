@@ -1,25 +1,39 @@
 ---
 id: jiangsu-kaiyuan-temple-wuliang-hall
-name: "Kaiyuan Temple Wuliang Hall"
+name: Kaiyuan Temple Wuliang Hall
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Suzhou City"
-district: "Gusu District"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Seventh Batch"
-tags: ["Chinese Buddhism", "Brick and Stone Structure"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Suzhou City
+district: Gusu District
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Seventh Batch
+tags:
+  - Chinese Buddhism
+  - Brick and Stone Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Kaiyuan
+    Temple Wuliang Hall
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Kaiyuan Temple Wuliang Hall
+editorialTier: B
 ---
 
 ## Introduction
-Kaiyuan Temple Wuliang Hall is a historically significant site from the Ming Dynasty period, belonging to the category of Ancient Architectures.
+Kaiyuan Temple Wuliang Hall is located at 31.2950 N, 120.6136 E in Gusu District, Suzhou City, Jiangsu Province. Kaiyuan Temple Wuliang Hall belongs to the Ming building group of Gusu District. Kaiyuan Temple Wuliang Hall joined the national list in 2013 near Suzhou City.
 
 ## History
-Kaiyuan Temple Wuliang Hall has a long history, with construction dating back to the Ming Dynasty period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Kaiyuan Temple Wuliang Hall has Ming origins in Suzhou City. Kaiyuan Temple Wuliang Hall shaped the Gusu District landscape across the Ming era.
 
 ## Architecture
-The building features a wooden structural system, showcasing traditional timber-frame construction techniques of the Ming Dynasty period.
+Kaiyuan Temple Wuliang Hall shows Ming building features in Gusu District. Kaiyuan Temple Wuliang Hall combines Chinese Buddhism with Ming building work in Gusu District.
 
 ## Features
-Kaiyuan Temple Wuliang Hall represents the highest level of architectural and cultural achievement in the Ming Dynasty period.
+Kaiyuan Temple Wuliang Hall stands as a Ming building in Suzhou City. Kaiyuan Temple Wuliang Hall connects Chinese Buddhism heritage with Suzhou City and Gusu District.

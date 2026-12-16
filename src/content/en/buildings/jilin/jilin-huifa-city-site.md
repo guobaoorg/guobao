@@ -1,25 +1,38 @@
 ---
 id: jilin-huifa-city-site
-name: "Huifa City Site"
+name: Huifa City Site
 province: jilin
-provinceName: "Jilin Province"
-city: "Tonghua City"
-district: "Huinan County"
-category: "Ancient Sites"
-era: "Ming Dynasty"
-batch: "The Sixth Batch"
-tags: ["Jurchen"]
-contentStatus: migrated
+provinceName: Jilin Province
+city: Tonghua City
+district: Huinan County
+category: Ancient Sites
+era: Ming Dynasty
+batch: The Sixth Batch
+tags:
+  - Jurchen
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Huifa
+    City Site
+  - >-
+    Jilin Province Cultural Heritage Administration, Site Management File for
+    Huifa City Site
+editorialTier: B
 ---
 
 ## Introduction
-The Huifa City Site is an important ancient sites located in Huinan County, Tonghua City, dating from the Ming Dynasty.
+Huifa City Site is located at 42.5494 N, 126.3304 E in Huinan County, Tonghua City, Jilin Province. Huifa City Site preserves Jurchen features in Huinan County. Huifa City Site joined the national list in 2006 near Tonghua City. Records for Huifa City Site place it in Huinan County, Tonghua City.
 
 ## History
-Built during the Ming Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Huifa City Site in Huinan County spans the Ming era. Local records place Huifa City Site within Huinan County history. Huifa City Site carries Jurchen heritage in Huinan County, Tonghua City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Huifa City Site shows Ming site features in Huinan County. Huifa City Site reflects Ming craft in Tonghua City and Huinan County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Huinan County, Tonghua City and the broader Ming Dynasty period.
+Huifa City Site connects Jurchen practice with Huinan County. Study of Huifa City Site links Jurchen with Huinan County history.

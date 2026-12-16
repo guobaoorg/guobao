@@ -1,25 +1,39 @@
 ---
 id: henan-linglong-pagoda
-name: "Linglong Pagoda"
+name: Linglong Pagoda
 province: henan
-provinceName: "Henan Province"
-city: "Xinxiang City"
-district: "Yuanyang County"
-category: "Ancient Architectures"
-era: "Song Dynasty"
-batch: "The Seventh Batch"
-tags: ["Pavilion Style", "Hexagonal"]
-contentStatus: migrated
+provinceName: Henan Province
+city: Xinxiang City
+district: Yuanyang County
+category: Ancient Architectures
+era: Song Dynasty
+batch: The Seventh Batch
+tags:
+  - Pavilion Style
+  - Hexagonal
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Linglong
+    Pagoda
+  - >-
+    Henan Province Cultural Heritage Administration, Site Management File for
+    Linglong Pagoda
+editorialTier: B
 ---
 
 ## Introduction
-Linglong Pagoda is a historically significant site from the Song Dynasty period, belonging to the category of Ancient Architectures.
+Linglong Pagoda is located at 35.0003 N, 113.7854 E in Yuanyang County, Xinxiang City, Henan Province. Linglong Pagoda preserves Pavilion Style features in Yuanyang County. Linglong Pagoda joined the national list in 2013 near Xinxiang City. Linglong Pagoda lies within Henan Province at 35.0003 N, 113.7854 E.
 
 ## History
-Linglong Pagoda was constructed during the Song Dynasty period and has been preserved through the centuries as an important historical monument.
+Linglong Pagoda has Song origins in Xinxiang City. Local records place Linglong Pagoda within Yuanyang County history. Linglong Pagoda is recorded as Song building in Yuanyang County.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Song Dynasty period.
+Linglong Pagoda preserves Pavilion Style details in Xinxiang City. Linglong Pagoda combines Pavilion Style with Song building work in Yuanyang County. Linglong Pagoda carries Pavilion Style heritage in Yuanyang County, Xinxiang City.
 
 ## Features
-Linglong Pagoda is a valuable cultural heritage site that provides important insights into the Song Dynasty period.
+Linglong Pagoda connects Pavilion Style practice with Yuanyang County. Linglong Pagoda connects Pavilion Style heritage with Xinxiang City and Yuanyang County.

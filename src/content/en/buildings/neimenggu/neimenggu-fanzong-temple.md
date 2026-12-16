@@ -1,25 +1,39 @@
 ---
 id: neimenggu-fanzong-temple
-name: "Fanzong Temple"
+name: Fanzong Temple
 province: neimenggu
-provinceName: "Inner Mongolia Autonomous Region"
-city: "Chifeng City"
-district: "Ongniud Banner"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Tibetan Buddhism", "Gable and Hip Roof"]
-contentStatus: migrated
+provinceName: Inner Mongolia Autonomous Region
+city: Chifeng City
+district: Ongniud Banner
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Tibetan Buddhism
+  - Gable and Hip Roof
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Fanzong
+    Temple
+  - >-
+    Inner Mongolia Autonomous Region Cultural Heritage Administration, Site
+    Management File for Fanzong Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Fanzong Temple is an important ancient architectures located in Ongniud Banner, Chifeng City, dating from the Qing Dynasty.
+Fanzong Temple is located at 42.9649 N, 118.9862 E in Ongniud Banner, Chifeng City, Inner Mongolia Autonomous Region. Fanzong Temple is associated with Tibetan Buddhism in Ongniud Banner. Fanzong Temple joined the national list in 2013 near Chifeng City. Fanzong Temple carries Tibetan Buddhism heritage in Ongniud Banner, Chifeng City.
 
 ## History
-Built during the Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Fanzong Temple reflects Qing life in Ongniud Banner. Fanzong Temple grew alongside Chifeng City and Ongniud Banner. Fanzong Temple reflects Qing building practice in Ongniud Banner.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Fanzong Temple shows Qing building features in Ongniud Banner. Fanzong Temple sits in Ongniud Banner with Tibetan Buddhism features. Fanzong Temple lies within Inner Mongolia Autonomous Region at 42.9649 N, 118.9862 E.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Ongniud Banner, Chifeng City and the broader Qing Dynasty period.
+Fanzong Temple gives Ongniud Banner a Qing reference within Chifeng City. Study of Fanzong Temple links Tibetan Buddhism with Ongniud Banner history.

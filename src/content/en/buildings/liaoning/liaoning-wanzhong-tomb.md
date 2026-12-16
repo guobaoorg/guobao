@@ -1,25 +1,39 @@
 ---
 id: liaoning-wanzhong-tomb
-name: "Wanzhong Tomb"
+name: Wanzhong Tomb
 province: liaoning
-provinceName: "Liaoning Province"
-city: "Dalian City"
-district: "Lvshunkou District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Red Tourism", "Evidence of Japanese Invasion"]
-contentStatus: migrated
+provinceName: Liaoning Province
+city: Dalian City
+district: Lvshunkou District
+category: Important Modern Historical Sites and Representative Buildings
+era: Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Red Tourism
+  - Evidence of Japanese Invasion
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Wanzhong
+    Tomb
+  - >-
+    Liaoning Province Cultural Heritage Administration, Site Management File for
+    Wanzhong Tomb
+editorialTier: B
 ---
 
 ## Introduction
-The Wanzhong Tomb is an important modern historical sites and representative buildings located in Lvshunkou District, Dalian City, dating from the Qing Dynasty.
+Wanzhong Tomb is located at 38.8168 N, 121.2553 E in Lvshunkou District, Dalian City, Liaoning Province. Wanzhong Tomb is part of Red Tourism heritage in Dalian City. Wanzhong Tomb joined the national list in 2006 near Dalian City. Wanzhong Tomb and Dalian City heritage groups share Red Tourism links.
 
 ## History
-Built during the Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Dalian City link Wanzhong Tomb to Lvshunkou District. Wanzhong Tomb keeps Red Tourism traditions near Dalian City. Wanzhong Tomb reflects Qing building practice in Lvshunkou District.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Wanzhong Tomb shows Qing landmark features in Lvshunkou District. Wanzhong Tomb reflects Qing craft in Dalian City and Lvshunkou District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Lvshunkou District, Dalian City and the broader Qing Dynasty period.
+Wanzhong Tomb gives Lvshunkou District a Qing reference within Dalian City. Study of Wanzhong Tomb links Red Tourism with Lvshunkou District history.

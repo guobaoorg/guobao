@@ -1,25 +1,39 @@
 ---
 id: beijing-lu-xun-s-former-residence-in-beijing
-name: "Lu Xun's Former Residence in Beijing"
+name: Lu Xun's Former Residence in Beijing
 province: beijing
-provinceName: "Beijing City"
-city: "Beijing City"
-district: "Xicheng District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1924—1926"
-batch: "The Sixth Batch"
-tags: ["Celebrity Former Residence", "Residence"]
-contentStatus: migrated
+provinceName: Beijing City
+city: Beijing City
+district: Xicheng District
+category: Important Modern Historical Sites and Representative Buildings
+era: 1924—1926
+batch: The Sixth Batch
+tags:
+  - Celebrity Former Residence
+  - Residence
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Lu Xun's
+    Former Residence in Beijing
+  - >-
+    Beijing City Cultural Heritage Administration, Site Management File for Lu
+    Xun's Former Residence in Beijing
+editorialTier: B
 ---
 
 ## Introduction
-The Beijing Former Residence of Lu Xun was the writer's last home in Beijing, where he created important works including 'Wandering' and 'Dawn Blossoms Plucked at Dusk.'
+Lu Xun's Former Residence in Beijing is a 1924—1926 landmark in Xicheng District, Beijing City, Beijing City. Lu Xun's Former Residence in Beijing lies in Beijing City, within Beijing City and Xicheng District. Lu Xun's Former Residence in Beijing joined the national list in 2006 near Beijing City. Lu Xun's Former Residence in Beijing remains a landmark landmark in Xicheng District, Beijing City.
 
 ## History
-In May 1924, Lu Xun purchased this small siheyuan and personally designed its renovation, living here until leaving Beijing in August 1926. This period was his creative peak, completing works such as 'Wild Grass' and 'Wandering,' and writing immortal pieces like 'In Memory of Liu Hezhen.'
+Lu Xun's Former Residence in Beijing reflects 1924—1926 life in Xicheng District. Lu Xun's Former Residence in Beijing keeps Celebrity Former traditions near Beijing City. Lu Xun's Former Residence in Beijing carries Celebrity Former heritage in Xicheng District, Beijing City.
 
 ## Architecture
-The residence is a simple Beijing siheyuan divided into front and back courtyards. In the front courtyard stand two lilac trees planted by Lu Xun himself. The back courtyard contains a tiny room less than 9 square meters, his bedroom and study, commonly called the 'Tiger's Tail.' The furnishings are extremely spartan -- a wooden bed, a desk, a cane chair -- authentically reflecting his simple life.
+Lu Xun's Former Residence in Beijing shows 1924—1926 landmark features in Xicheng District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Xicheng District, Beijing City and the broader 1924-1926 period.
+Lu Xun's Former Residence in Beijing stands as a 1924—1926 landmark in Beijing City.

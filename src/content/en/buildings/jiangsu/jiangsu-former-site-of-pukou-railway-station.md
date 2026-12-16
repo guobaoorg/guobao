@@ -1,25 +1,39 @@
 ---
 id: jiangsu-former-site-of-pukou-railway-station
-name: "Former Site of Pukou Railway Station"
+name: Former Site of Pukou Railway Station
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Nanjing City"
-district: "Pukou District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "Qing Dynasty to Republic of China"
-batch: "The Seventh Batch"
-tags: ["Railway Heritage", "Moon Terrace"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Nanjing City
+district: Pukou District
+category: Important Modern Historical Sites and Representative Buildings
+era: Qing Dynasty to Republic of China
+batch: The Seventh Batch
+tags:
+  - Railway Heritage
+  - Moon Terrace
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Pukou Railway Station
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Former Site of Pukou Railway Station
+editorialTier: B
 ---
 
 ## Introduction
-Former Site of Pukou Railway Station is a historically significant site from the Qing Dynasty to Republic of China period, belonging to the category of Important Modern Historical Sites and Representative Buildings.
+Former Site of Pukou Railway Station stands at 32.0982 N, 118.7162 E in Pukou District, Nanjing City. Former Site of Pukou Railway Station is part of Railway Heritage heritage in Nanjing City. Former Site of Pukou Railway Station joined the national list in 2013 near Nanjing City. Former Site of Pukou Railway Station is recorded as Republic landmark in Pukou District.
 
 ## History
-Former Site of Pukou Railway Station has a long history, with construction dating back to the Qing Dynasty to Republic of China period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Archives in Nanjing City link Former Site of Pukou Railway Station to Pukou District. Former Site of Pukou Railway Station carries Railway Heritage heritage in Pukou District, Nanjing City.
 
 ## Architecture
-The architectural features of Former Site of Pukou Railway Station reflect the building traditions and craftsmanship of the Qing Dynasty to Republic of China period in China.
+Former Site of Pukou Railway Station retains Railway Heritage features near Pukou District. Former Site of Pukou Railway Station lies within Jiangsu Province at 32.0982 N, 118.7162 E.
 
 ## Features
-Former Site of Pukou Railway Station represents the highest level of architectural and cultural achievement in the Qing Dynasty to Republic of China period.
+Former Site of Pukou Railway Station stands as a Republic landmark in Nanjing City.

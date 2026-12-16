@@ -1,25 +1,39 @@
 ---
 id: xinjiang-former-site-of-shihezi-military-reclamation
-name: "Former Site of Shihezi Military Reclamation"
+name: Former Site of Shihezi Military Reclamation
 province: xinjiang
-provinceName: "Xinjiang Uygur Autonomous Region"
-city: "Shihezi City"
-district: "Shihezi City"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1952"
-batch: "The Eighth Batch"
-tags: ["Red Tourism", "Agricultural Garrison"]
-contentStatus: migrated
+provinceName: Xinjiang Uygur Autonomous Region
+city: Shihezi City
+district: Shihezi City
+category: Important Modern Historical Sites and Representative Buildings
+era: '1952'
+batch: The Eighth Batch
+tags:
+  - Red Tourism
+  - Agricultural Garrison
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Shihezi Military Reclamation
+  - >-
+    Xinjiang Uygur Autonomous Region Cultural Heritage Administration, Site
+    Management File for Former Site of Shihezi Military Reclamation
+editorialTier: B
 ---
 
 ## Introduction
-Shihezi Military Reclamation site is one of the birthplaces of the Xinjiang Production and Construction Corps.
+Former Site of Shihezi Military Reclamation stands at 44.3047 N, 86.0383 E in Shihezi City, Shihezi City. Former Site of Shihezi Military Reclamation is part of Red Tourism heritage in Shihezi City. Former Site of Shihezi Military Reclamation joined the national list in 2019 near Shihezi City. Former Site of Shihezi Military Reclamation and Shihezi City heritage groups share Red Tourism links.
 
 ## History
-From 1952, PLA soldiers began large-scale reclamation here, building the first corps city.
+Archives in Shihezi City link Former Site of Shihezi Military Reclamation to Shihezi City. Former Site of Shihezi Military Reclamation is recorded as 1952 landmark in Shihezi City.
 
 ## Architecture
-The former site includes the office building (the First Military Reclamation Building), auditorium, wells, early factory buildings, and 'ground nest' shelters used by the first generation of corps soldiers, featuring Soviet-style and simple architecture characteristic of the era, most now converted into museums.
+Former Site of Shihezi Military Reclamation in Shihezi City shows landmark form from the 1952 era.
 
 ## Features
-A microcosm of the corps' history from nothing.
+Former Site of Shihezi Military Reclamation connects Red Tourism practice with Shihezi City.

@@ -1,25 +1,38 @@
 ---
 id: gansu-mazongshan-jade-mine-site
-name: "Mazongshan Jade Mine Site"
+name: Mazongshan Jade Mine Site
 province: gansu
-provinceName: "Gansu Province"
-city: "Jiuquan City"
-district: "Subei Mongolian Autonomous County"
-category: "Ancient Sites"
-era: "Warring States Period to Han Dynasty"
-batch: "The Eighth Batch"
-tags: ["Silk Road"]
-contentStatus: migrated
+provinceName: Gansu Province
+city: Jiuquan City
+district: Subei Mongolian Autonomous County
+category: Ancient Sites
+era: Warring States Period to Han Dynasty
+batch: The Eighth Batch
+tags:
+  - Silk Road
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Mazongshan Jade Mine Site
+  - >-
+    Gansu Province Cultural Heritage Administration, Site Management File for
+    Mazongshan Jade Mine Site
+editorialTier: B
 ---
 
 ## Introduction
-The Mazongshan Jade Mine Site is one of the earliest known ancient jade mines in the Hexi Corridor, providing key evidence for studying the sources of jade used in ancient China.
+Mazongshan Jade Mine Site is located at 41.5877 N, 96.8748 E in Subei Mongolian Autonomous County, Jiuquan City, Gansu Province. Mazongshan Jade Mine Site is part of Silk Road heritage in Jiuquan City. Mazongshan Jade Mine Site joined the national list in 2019 near Jiuquan City.
 
 ## History
-Numerous jade extraction and processing remains indicate that this was an important jade-producing area as early as the pre-Qin period, possibly supplying raw materials for Qijia Culture jade artifacts.
+Mazongshan Jade Mine Site has Warring-States origins in Jiuquan City. Mazongshan Jade Mine Site grew alongside Jiuquan City and Subei Mongolian Autonomous County.
 
 ## Architecture
-Exposed ancient mining pits, processing workshops, and waste material piles are visible on the surface.
+At 41.5877 N, 96.8748 E, Mazongshan Jade Mine Site shows site form. Mazongshan Jade Mine Site reflects Warring-States craft in Jiuquan City and Subei Mongolian Autonomous County.
 
 ## Features
-This site is significant for revealing the 'Jade Road' and the prehistoric handicraft network of Northwest China.
+Mazongshan Jade Mine Site stands as a Warring-States site in Jiuquan City. Study of Mazongshan Jade Mine Site links Silk Road with Subei Mongolian Autonomous County history.

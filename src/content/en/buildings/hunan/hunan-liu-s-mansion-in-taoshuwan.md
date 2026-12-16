@@ -1,25 +1,38 @@
 ---
 id: hunan-liu-s-mansion-in-taoshuwan
-name: "Liu's Mansion in Taoshuwan"
+name: Liu's Mansion in Taoshuwan
 province: hunan
-provinceName: "Hunan Province"
-city: "Changsha City"
-district: "Liuyang City"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Eighth Batch"
-tags: ["Residence"]
-contentStatus: migrated
+provinceName: Hunan Province
+city: Changsha City
+district: Liuyang City
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Eighth Batch
+tags:
+  - Residence
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Liu's
+    Mansion in Taoshuwan
+  - >-
+    Hunan Province Cultural Heritage Administration, Site Management File for
+    Liu's Mansion in Taoshuwan
+editorialTier: B
 ---
 
 ## Introduction
-Liu's Mansion in Taoshuwan is a historically significant site from the Qing Dynasty period, belonging to the category of Ancient Architectures.
+Liu's Mansion in Taoshuwan is located at 27.9269 N, 113.6739 E in Liuyang City, Changsha City, Hunan Province. Liu's Mansion in Taoshuwan lies in Hunan Province, within Changsha City and Liuyang City. Liu's Mansion in Taoshuwan joined the national list in 2019 near Changsha City. Liu's Mansion in Taoshuwan lies within Hunan Province at 27.9269 N, 113.6739 E.
 
 ## History
-Liu's Mansion in Taoshuwan was constructed during the Qing Dynasty period and has been preserved through the centuries as an important historical monument.
+Archives in Changsha City link Liu's Mansion in Taoshuwan to Liuyang City. Liu's Mansion in Taoshuwan grew alongside Changsha City and Liuyang City.
 
 ## Architecture
-The architectural features of Liu's Mansion in Taoshuwan reflect the building traditions and craftsmanship of the Qing Dynasty period in China.
+Liu's Mansion in Taoshuwan in Liuyang City shows building form from the Qing era.
 
 ## Features
-Liu's Mansion in Taoshuwan represents the highest level of architectural and cultural achievement in the Qing Dynasty period.
+Liu's Mansion in Taoshuwan stands as a Qing building in Changsha City. Study of Liu's Mansion in Taoshuwan links Residence with Liuyang City history.

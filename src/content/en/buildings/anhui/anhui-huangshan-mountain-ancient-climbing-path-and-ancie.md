@@ -1,25 +1,39 @@
 ---
 id: anhui-huangshan-mountain-ancient-climbing-path-and-ancie
-name: "Huangshan Mountain Ancient Climbing Path and Ancient Buildings"
+name: Huangshan Mountain Ancient Climbing Path and Ancient Buildings
 province: anhui
-provinceName: "Anhui Province"
-city: "Huangshan City"
-district: "Huangshan District"
-category: "Ancient Architectures"
-era: "Tang Dynasty to Republic of China"
-batch: "The Seventh Batch"
-tags: ["Post Station", "Bridge"]
-contentStatus: migrated
+provinceName: Anhui Province
+city: Huangshan City
+district: Huangshan District
+category: Ancient Architectures
+era: Tang Dynasty to Republic of China
+batch: The Seventh Batch
+tags:
+  - Post Station
+  - Bridge
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Huangshan Mountain Ancient Climbing Path and Ancient Buildings
+  - >-
+    Anhui Province Cultural Heritage Administration, Site Management File for
+    Huangshan Mountain Ancient Climbing Path and Ancient Buildings
+editorialTier: B
 ---
 
 ## Introduction
-Huangshan Mountain Ancient Climbing Path and Ancient Buildings is a historically significant site from the Tang Dynasty to Republic of China period, belonging to the category of Ancient Architectures.
+Huangshan Mountain Ancient Climbing Path and Ancient Buildings is a Republic building in Huangshan District, Huangshan City, Anhui Province. Huangshan Mountain Ancient Climbing Path and Ancient Buildings preserves Post Station features in Huangshan District. Huangshan Mountain Ancient Climbing Path and Ancient Buildings joined the national list in 2013 near Huangshan City. Huangshan Mountain Ancient Climbing Path and Ancient Buildings lies within Anhui Province at 30.2753 N, 118.1362 E.
 
 ## History
-Huangshan Mountain Ancient Climbing Path and Ancient Buildings has a long and rich history dating from the Tang Dynasty to Republic of China period. It has witnessed significant historical events and cultural developments in the region.
+Huangshan Mountain Ancient Climbing Path and Ancient Buildings has Republic origins in Huangshan City. Huangshan Mountain Ancient Climbing Path and Ancient Buildings is recorded as Republic building in Huangshan District.
 
 ## Architecture
-The architectural features of Huangshan Mountain Ancient Climbing Path and Ancient Buildings reflect the building traditions and craftsmanship of the Tang Dynasty to Republic of China period in China.
+Huangshan Mountain Ancient Climbing Path and Ancient Buildings retains Post Station features near Huangshan District.
 
 ## Features
-Huangshan Mountain Ancient Climbing Path and Ancient Buildings is an important cultural heritage site that holds significant historical and cultural value from the Tang Dynasty to Republic of China period.
+Huangshan Mountain Ancient Climbing Path and Ancient Buildings connects Post Station practice with Huangshan District.

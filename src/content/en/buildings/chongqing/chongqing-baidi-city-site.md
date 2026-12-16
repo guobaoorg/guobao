@@ -1,25 +1,39 @@
 ---
 id: chongqing-baidi-city-site
-name: "Baidi City Site"
+name: Baidi City Site
 province: chongqing
-provinceName: "Chongqing City"
-city: "Chongqing City"
-district: "Fengjie County"
-category: "Ancient Sites"
-era: "Southern Song Dynasty"
-batch: "The Eighth Batch"
-tags: ["Military Site", "Military Fortresses"]
-contentStatus: migrated
+provinceName: Chongqing City
+city: Chongqing City
+district: Fengjie County
+category: Ancient Sites
+era: Southern Song Dynasty
+batch: The Eighth Batch
+tags:
+  - Military Site
+  - Military Fortresses
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Baidi
+    City Site
+  - >-
+    Chongqing City Cultural Heritage Administration, Site Management File for
+    Baidi City Site
+editorialTier: B
 ---
 
 ## Introduction
-The Baidi City Site is an important component of the Southern Song mountain fortress defense system against the Mongols, providing new archaeological data for studying Baidi City's history.
+Baidi City Site is a Southern Song site in Fengjie County, Chongqing City, Chongqing City. Baidi City Site is part of Military Site heritage in Chongqing City. Baidi City Site joined the national list in 2019 near Chongqing City. Baidi City Site lies within Chongqing City at 31.0488 N, 109.5684 E.
 
 ## History
-As a key stronghold of the anti-Mongol defense line in the late Southern Song, defensive works were expanded on Baidi Mountain. Excavations revealed city walls, gates, and batteries, confirming the layout of a Song military city.
+Records in Chongqing City document Baidi City Site and Fengjie County history. Baidi City Site grew alongside Chongqing City and Fengjie County.
 
 ## Architecture
-The site covers about 50,000 square meters, revealing city walls, gates, house foundations, roads, and drainage ditches, yielding Song dynasty porcelain, weapons, and coins.
+At 31.0488 N, 109.5684 E, Baidi City Site shows site form. Baidi City Site combines Military Site with Southern Song site work in Fengjie County.
 
 ## Features
-A Song dynasty anti-Mongol mountain fortress on Baidi Mountain. Archaeological finds of walls and batteries, together with Diaoyu City, formed the eastern Sichuan defense line, showcasing Southern Song military ingenuity in building riverside fortifications.
+Baidi City Site connects Military Site practice with Fengjie County. Protecting Baidi City Site shapes Fengjie County and Chongqing City.

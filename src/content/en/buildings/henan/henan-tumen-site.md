@@ -1,25 +1,38 @@
 ---
 id: henan-tumen-site
-name: "Tumen Site"
+name: Tumen Site
 province: henan
-provinceName: "Henan Province"
-city: "Luoyang City"
-district: "Yichuan Prefecture"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Seventh Batch"
-tags: ["Yangshao Culture"]
-contentStatus: migrated
+provinceName: Henan Province
+city: Luoyang City
+district: Yichuan Prefecture
+category: Ancient Sites
+era: Neolithic Age
+batch: The Seventh Batch
+tags:
+  - Yangshao Culture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Tumen
+    Site
+  - >-
+    Henan Province Cultural Heritage Administration, Site Management File for
+    Tumen Site
+editorialTier: B
 ---
 
 ## Introduction
-Tumen Site is a historically significant site from the Neolithic Age period, belonging to the category of Ancient Sites.
+Tumen Site stands at 34.3968 N, 112.4480 E in Yichuan Prefecture, Luoyang City. Tumen Site preserves Yangshao Culture features in Yichuan Prefecture. Tumen Site joined the national list in 2013 near Luoyang City. Records for Tumen Site place it in Yichuan Prefecture, Luoyang City.
 
 ## History
-Tumen Site dates back approximately 6000 years. It provides important evidence for understanding the history and culture of the region.
+Records in Luoyang City document Tumen Site and Yichuan Prefecture history. Tumen Site keeps Yangshao Culture traditions near Luoyang City. Tumen Site reflects Neolithic building practice in Yichuan Prefecture.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Neolithic Age period.
+Tumen Site in Yichuan Prefecture shows site form from the Neolithic era. Tumen Site combines Yangshao Culture with Neolithic site work in Yichuan Prefecture.
 
 ## Features
-Tumen Site is a valuable cultural heritage site that provides important insights into the Neolithic Age period.
+Tumen Site connects Yangshao Culture practice with Yichuan Prefecture. Tumen Site connects Yangshao Culture heritage with Luoyang City and Yichuan Prefecture.

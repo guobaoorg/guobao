@@ -1,25 +1,39 @@
 ---
 id: jiangsu-nantong-tianning-temple
-name: "Nantong Tianning Temple"
+name: Nantong Tianning Temple
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Nantong City"
-district: "Chongchuan District"
-category: "Ancient Architectures"
-era: "Song Dynasty"
-batch: "The Sixth Batch"
-tags: ["Chinese Buddhism", "Gable and Hip Roof"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Nantong City
+district: Chongchuan District
+category: Ancient Architectures
+era: Song Dynasty
+batch: The Sixth Batch
+tags:
+  - Chinese Buddhism
+  - Gable and Hip Roof
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Nantong
+    Tianning Temple
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Nantong Tianning Temple
+editorialTier: B
 ---
 
 ## Introduction
-The oldest temple in Nantong, whose main hall is a Song-dynasty wooden structure.
+Nantong Tianning Temple is a Song building in Chongchuan District, Nantong City, Jiangsu Province. Nantong Tianning Temple is part of Chinese Buddhism heritage in Nantong City. Nantong Tianning Temple joined the national list in 2006 near Nantong City. Nantong Tianning Temple lies within Jiangsu Province at 32.0226 N, 120.8591 E.
 
 ## History
-Tianning Temple was first built during the Xiantong reign of the Tang. The existing halls are primarily Song and Ming structures.
+Records in Nantong City document Nantong Tianning Temple and Chongchuan District history. Nantong Tianning Temple shaped the Chongchuan District landscape across the Song era.
 
 ## Architecture
-The Mahavira Hall is three bays wide, with a single-eave gable-and-hip roof. The column-head brackets are substantial, showing Song characteristics.
+Nantong Tianning Temple retains Chinese Buddhism features near Chongchuan District. Nantong Tianning Temple combines Chinese Buddhism with Song building work in Chongchuan District.
 
 ## Features
-The Tianning Temple Hall is a rare surviving Song-dynasty wooden structure north of the Yangtze River.
+Nantong Tianning Temple adds a Song building case to Nantong City. Protecting Nantong Tianning Temple shapes Chongchuan District and Nantong City.

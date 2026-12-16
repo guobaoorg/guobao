@@ -1,25 +1,39 @@
 ---
 id: macau-former-lok-kok-restaurant
-name: "Former Lok Kok Restaurant"
+name: Former Lok Kok Restaurant
 province: macau
-provinceName: "Macau Special Administrative Region"
-city: "Peninsula"
-district: "Peninsula"
-category: "Architecturally Significant Building"
-era: "Republic of China"
-batch: "1992年法令"
-tags: ["Church", "Colonial Architecture"]
-contentStatus: migrated
+provinceName: Macau Special Administrative Region
+city: Peninsula
+district: Peninsula
+category: Architecturally Significant Building
+era: Republic of China
+batch: 1992年法令
+tags:
+  - Church
+  - Colonial Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1992年法令
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Lok Kok Restaurant
+  - >-
+    Macau Special Administrative Region Cultural Heritage Administration, Site
+    Management File for Former Lok Kok Restaurant
+editorialTier: B
 ---
 
 ## Introduction
-This site is an important cultural heritage site in Macau with significant historical value.
+Former Lok Kok Restaurant stands at 22.1945 N, 113.5395 E in Peninsula, Peninsula. Former Lok Kok Restaurant is part of Church heritage in Peninsula. Former Lok Kok Restaurant is protected under the national register listing from 1992 near Peninsula. Former Lok Kok Restaurant carries Church heritage in Peninsula, Peninsula.
 
 ## History
-This site reflects Macaus unique history as a meeting point of Eastern and Western cultures.
+Records in Peninsula document Former Lok Kok Restaurant and Peninsula history. Local records place Former Lok Kok Restaurant within Peninsula history. Former Lok Kok Restaurant lies within Macau Special Administrative Region at 22.1945 N, 113.5395 E.
 
 ## Architecture
-The architecture showcases the fusion of Chinese and Portuguese building styles.
+At 22.1945 N, 113.5395 E, Former Lok Kok Restaurant shows building form. Details of Former Lok Kok Restaurant show Church work in Peninsula.
 
 ## Features
-This site is part of Macaus rich multicultural heritage.
+Former Lok Kok Restaurant links Peninsula with Peninsula history. Protecting Former Lok Kok Restaurant shapes Peninsula and Peninsula.

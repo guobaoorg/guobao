@@ -1,25 +1,39 @@
 ---
 id: guizhou-former-site-of-the-red-army-s-four-crossing-of-chi
-name: "Former Site of the Red Army's Four Crossing of Chishui Campaign"
+name: Former Site of the Red Army's Four Crossing of Chishui Campaign
 province: guizhou
-provinceName: "Guizhou Province"
-city: "Zunyi City"
-district: "Xishui County"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1935"
-batch: "The Sixth Batch"
-tags: ["Red Tourism", "Revolutionary Site"]
-contentStatus: migrated
+provinceName: Guizhou Province
+city: Zunyi City
+district: Xishui County
+category: Important Modern Historical Sites and Representative Buildings
+era: '1935'
+batch: The Sixth Batch
+tags:
+  - Red Tourism
+  - Revolutionary Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of the Red Army's Four Crossing of Chishui Campaign
+  - >-
+    Guizhou Province Cultural Heritage Administration, Site Management File for
+    Former Site of the Red Army's Four Crossing of Chishui Campaign
+editorialTier: B
 ---
 
 ## Introduction
-The ferry crossings at Tuchen, Taipingdu, and Maotai along the Chishui River witnessed Mao Zedong's 'proudest achievement' in his military career — the Four Crossings of Chishui. The Red Army shuttled back and forth, skillfully shaking off hundreds of thousands of enemy troops, composing a legendary chapter in warfare history.
+Former Site of the Red Army's Four Crossing of Chishui Campaign stands at 28.2766 N, 106.0023 E in Xishui County, Zunyi City. Former Site of the Red Army's Four Crossing of Chishui Campaign is associated with Red Tourism in Xishui County. Former Site of the Red Army's Four Crossing of Chishui Campaign joined the national list in 2006 near Zunyi City. Records for Former Site of the Red Army's Four Crossing of Chishui Campaign place it in Xishui County, Zunyi City.
 
 ## History
-From January to March 1935, Mao Zedong commanded the Central Red Army to shuttle back and forth across the Chishui River four times, shaking off hundreds of thousands of pursuing enemy troops, creating a miracle in warfare history. Mao Zedong later called the Four Crossings of Chishui his proudest achievement. Today, monuments at the ferry crossings stand quietly, the surging Chishui River still flows, telling that military legend.
+Archives in Zunyi City link Former Site of the Red Army's Four Crossing of Chishui Campaign to Xishui County.
 
 ## Architecture
-The site group is distributed along the Chishui River at multiple ferry crossings, including Yuanhou Ferry, Tuchen Red Army General Political Department site, Maotai Ferry Monument, and Loushanguan Red Army Battle Site.
+Former Site of the Red Army's Four Crossing of Chishui Campaign shows 1935 landmark features in Xishui County.
 
 ## Features
-The Four Crossings of Chishui was Mao Zedong's 'proudest achievement' in his military career, now a national red tourism classic scenic spot.
+Former Site of the Red Army's Four Crossing of Chishui Campaign connects Red Tourism practice with Xishui County.

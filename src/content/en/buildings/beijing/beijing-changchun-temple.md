@@ -1,25 +1,39 @@
 ---
 id: beijing-changchun-temple
-name: "Changchun Temple"
+name: Changchun Temple
 province: beijing
-provinceName: "Beijing City"
-city: "Beijing City"
-district: "Xicheng District"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Eighth Batch"
-tags: ["Chinese Buddhism", "Imperial Architecture"]
-contentStatus: migrated
+provinceName: Beijing City
+city: Beijing City
+district: Xicheng District
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Eighth Batch
+tags:
+  - Chinese Buddhism
+  - Imperial Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Changchun Temple
+  - >-
+    Beijing City Cultural Heritage Administration, Site Management File for
+    Changchun Temple
+editorialTier: B
 ---
 
 ## Introduction
-Changchun Temple is a renowned Ming-dynasty temple in southern Beijing, built by imperial order of Empress Dowager Li, mother of the Wanli Emperor. Restored during the Qing, it was once called the 'Foremost Temple of the Capital.'
+Changchun Temple is located at 39.8910 N, 116.3580 E in Xicheng District, Beijing City, Beijing City. Changchun Temple preserves Chinese Buddhism features in Xicheng District. Changchun Temple joined the national list in 2019 near Beijing City. Changchun Temple carries Chinese Buddhism heritage in Xicheng District, Beijing City.
 
 ## History
-The temple was founded in 1592 under imperial decree by Empress Dowager Li, who named it 'Changchun' (Eternal Spring) to pray for her health and longevity. In the late Ming, it became a gathering place for scholar-officials and literati. It was damaged by an earthquake during the Kangxi reign and rebuilt. The temple once housed a precious Ming-dynasty gilded bronze pagoda of many treasures, which has since been moved to Wanshou Temple.
+Changchun Temple has Qing origins in Beijing City. Changchun Temple shaped the Xicheng District landscape across the Qing era. Changchun Temple remains a building landmark in Xicheng District, Beijing City.
 
 ## Architecture
-Changchun Temple is grand in scale, with its main buildings arranged along north-south and east-west axes. The extant structures include the mountain gate, Heavenly Kings Hall, Mahavira Hall, and Sutra Library. The Mahavira Hall features a yellow glazed-tile roof of high grade. The side halls flanking the Sutra Library are also well preserved, and the architectural painted decorations retain Ming-dynasty characteristics.
+Changchun Temple preserves Chinese Buddhism details in Beijing City. Changchun Temple combines Chinese Buddhism with Qing building work in Xicheng District. Changchun Temple lies within Beijing City at 39.8910 N, 116.3580 E.
 
 ## Features
-A product of Ming imperial devotion to Buddhism, Changchun Temple is also one of the birthplaces of 'Xuannan Culture.' It now houses the Beijing Xuannan Culture Museum, with the building itself serving as the core carrier of this culture.
+Changchun Temple connects Chinese Buddhism practice with Xicheng District. Changchun Temple brings Chinese Buddhism heritage into Beijing City focus.

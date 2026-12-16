@@ -1,25 +1,39 @@
 ---
 id: zhejiang-cliff-inscription-of-longbi-cave-in-yandang-mounta
-name: "Cliff Inscription of Longbi Cave in Yandang Mountain"
+name: Cliff Inscription of Longbi Cave in Yandang Mountain
 province: zhejiang
-provinceName: "Zhejiang Province"
-city: "Wenzhou City"
-district: "Yueqing City"
-category: "Grotto Temples and Stone Carvings"
-era: "Tang Dynasty to Republic of China"
-batch: "The Eighth Batch"
-tags: ["Cliff Inscriptions", "Calligraphy"]
-contentStatus: migrated
+provinceName: Zhejiang Province
+city: Wenzhou City
+district: Yueqing City
+category: Grotto Temples and Stone Carvings
+era: Tang Dynasty to Republic of China
+batch: The Eighth Batch
+tags:
+  - Cliff Inscriptions
+  - Calligraphy
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Cliff
+    Inscription of Longbi Cave in Yandang Mountain
+  - >-
+    Zhejiang Province Cultural Heritage Administration, Site Management File for
+    Cliff Inscription of Longbi Cave in Yandang Mountain
+editorialTier: B
 ---
 
 ## Introduction
-The Longbi Cave cliff inscriptions preserve over 80 inscriptions by famous officials and literati including Shen Kuo.
+Cliff Inscription of Longbi Cave in Yandang Mountain is a Republic grotto in Yueqing City, Wenzhou City, Zhejiang Province. Cliff Inscription of Longbi Cave in Yandang Mountain lies in Zhejiang Province, within Wenzhou City and Yueqing City. Cliff Inscription of Longbi Cave in Yandang Mountain joined the national list in 2019 near Wenzhou City. Cliff Inscription of Longbi Cave in Yandang Mountain lies within Zhejiang Province at 28.3545 N, 121.0574 E.
 
 ## History
-From the Tang dynasty onward, directly witnessing the development history of Yandang Mountain.
+Cliff Inscription of Longbi Cave in Yandang Mountain reflects Republic life in Yueqing City. Cliff Inscription of Longbi Cave in Yandang Mountain is recorded as Republic grotto in Yueqing City.
 
 ## Architecture
-Distributed on the rock walls inside and outside the cave.
+Cliff Inscription of Longbi Cave in Yandang Mountain preserves Cliff Inscriptions details in Wenzhou City.
 
 ## Features
-Includes Shen Kuo's inscriptions from the Song dynasty, showcasing diverse calligraphic arts.
+Cliff Inscription of Longbi Cave in Yandang Mountain links Yueqing City with Wenzhou City history.

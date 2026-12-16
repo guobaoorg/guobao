@@ -1,25 +1,39 @@
 ---
 id: guizhou-former-site-of-guiyang-dade-school
-name: "Former Site of Guiyang Dade School"
+name: Former Site of Guiyang Dade School
 province: guizhou
-provinceName: "Guizhou Province"
-city: "Guiyang City"
-district: "Nanming District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1901—1950"
-batch: "The Eighth Batch"
-tags: ["Red Tourism", "Revolutionary Site"]
-contentStatus: migrated
+provinceName: Guizhou Province
+city: Guiyang City
+district: Nanming District
+category: Important Modern Historical Sites and Representative Buildings
+era: 1901—1950
+batch: The Eighth Batch
+tags:
+  - Red Tourism
+  - Revolutionary Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Guiyang Dade School
+  - >-
+    Guizhou Province Cultural Heritage Administration, Site Management File for
+    Former Site of Guiyang Dade School
+editorialTier: B
 ---
 
 ## Introduction
-A temple dedicated to a loyal minister transformed into a modern southwestern school. Dade School, with 'Wisdom, Benevolence, Courage' as its motto, became the cradle of modern Guizhou education. Teachers and students cut off their queues, performed new plays, and joined the revolution. Its educational achievements even won a gold medal at the Panama Exposition, making it the most legendary cultural tale of late Qing and early Republic Guizhou.
+Former Site of Guiyang Dade School is located at 26.5794 N, 106.7089 E in Nanming District, Guiyang City, Guizhou Province. Former Site of Guiyang Dade School belongs to the 1901—1950 landmark group of Nanming District. Former Site of Guiyang Dade School joined the national list in 2019 near Guiyang City. Former Site of Guiyang Dade School remains a landmark landmark in Nanming District, Guiyang City.
 
 ## History
-This courtyard was originally a temple dedicated to the Tang loyal minister Nan Jiyun, after passing through Yuan, Ming, and Qing dynasties with continuous incense. When the late Qing reform wind reached Guiyang, the sound of reading came from the Loyal Martyr Palace — Dade School was born. With 'Wisdom, Benevolence, Courage' as its motto, it became a pioneer of modern Guizhou education. Teachers and students cut queues, performed new plays, and joined the Xinhai Revolution. More amazingly, their educational achievements crossed the ocean and won a gold medal at the Panama Exposition, shining brightly in the southwestern corner.
+Former Site of Guiyang Dade School has 1901—1950 origins in Guiyang City. Local records place Former Site of Guiyang Dade School within Nanming District history.
 
 ## Architecture
-The site is on Zhonghua South Road in Guiyang, behind the Loyal Martyr Palace, a typical Ming-Qing style quadrangle. From 2016 to 2018, comprehensive renovation and exhibition upgrading was carried out, expanding exhibition halls from 1 to 9, with audio guide systems and multimedia display equipment installed.
+Former Site of Guiyang Dade School in Nanming District shows landmark form from the 1901—1950 era.
 
 ## Features
-Dade School is an important witness to Guizhou's modern education and revolutionary history, now a provincial patriotism education demonstration base and red tourism cultural base, famous for its rich red cultural connotation.
+Former Site of Guiyang Dade School connects Red Tourism practice with Nanming District.

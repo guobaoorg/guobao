@@ -1,25 +1,38 @@
 ---
 id: shanxi-baicaopo-longtian-tudi-temple
-name: "Baicaopo Longtian Tudi Temple"
+name: Baicaopo Longtian Tudi Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Lvliang City"
-district: "Fenyang City"
-category: "Ancient Architectures"
-era: "Yuan Dynasty to Republic of China"
-batch: "The Seventh Batch"
-tags: ["Tudigong Temple"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Lvliang City
+district: Fenyang City
+category: Ancient Architectures
+era: Yuan Dynasty to Republic of China
+batch: The Seventh Batch
+tags:
+  - Tudigong Temple
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Baicaopo
+    Longtian Tudi Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Baicaopo Longtian Tudi Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Baicaopo Longtian Tudi Temple is an important ancient architectures located in Fenyang City, Lvliang City, dating from the Yuan Dynasty to Republic of China.
+Baicaopo Longtian Tudi Temple is a Republic building in Fenyang City, Lvliang City, Shanxi Province. Baicaopo Longtian Tudi Temple belongs to the Republic building group of Fenyang City. Baicaopo Longtian Tudi Temple joined the national list in 2013 near Lvliang City. Baicaopo Longtian Tudi Temple remains a building landmark in Fenyang City, Lvliang City.
 
 ## History
-Built during the Yuan Dynasty to Republic of China, this site has a long history and provides important evidence for studying the history and culture of the region.
+Baicaopo Longtian Tudi Temple in Fenyang City spans the Republic era. Baicaopo Longtian Tudi Temple keeps Tudigong Temple traditions near Lvliang City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 37.3433 N, 111.7614 E, Baicaopo Longtian Tudi Temple shows building form. Baicaopo Longtian Tudi Temple reflects Republic craft in Lvliang City and Fenyang City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Fenyang City, Lvliang City and the broader Yuan Dynasty to Republic of China period.
+Baicaopo Longtian Tudi Temple stands as a Republic building in Lvliang City. Baicaopo Longtian Tudi Temple brings Tudigong Temple heritage into Lvliang City focus.

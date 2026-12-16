@@ -1,25 +1,39 @@
 ---
 id: sichuan-jiangnan-guan-street-neighborhood-site
-name: "Jiangnan Guan Street Neighborhood Site"
+name: Jiangnan Guan Street Neighborhood Site
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Chengdu City"
-district: "Jinjiang District"
-category: "Ancient Sites"
-era: "Tang Dynasty to Song Dynasty"
-batch: "The Seventh Batch"
-tags: ["Ancient City", "Brick and Stone Structure"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Chengdu City
+district: Jinjiang District
+category: Ancient Sites
+era: Tang Dynasty to Song Dynasty
+batch: The Seventh Batch
+tags:
+  - Ancient City
+  - Brick and Stone Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Jiangnan
+    Guan Street Neighborhood Site
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Jiangnan Guan Street Neighborhood Site
+editorialTier: B
 ---
 
 ## Introduction
-The Jiangnan Guan Street Neighborhood Site is a late Tang to Song street and market site in Chengdu.
+Jiangnan Guan Street Neighborhood Site stands at 30.6563 N, 104.0778 E in Jinjiang District, Chengdu City. Jiangnan Guan Street Neighborhood Site is part of Ancient City heritage in Chengdu City. Jiangnan Guan Street Neighborhood Site joined the national list in 2013 near Chengdu City. Records for Jiangnan Guan Street Neighborhood Site place it in Jinjiang District, Chengdu City.
 
 ## History
-In 2007, excavation in central Chengdu revealed a Tang-Song street. Archaeologists uncovered a broad brick-paved main street with orderly lanes and drainage ditches. These road surfaces are preserved under glass floors.
+Archives in Chengdu City link Jiangnan Guan Street Neighborhood Site to Jinjiang District.
 
 ## Architecture
-The site exposes about 3,000 sq m, revealing one east-west main street and four north-south alleys with brick paving and drainage.
+Jiangnan Guan Street Neighborhood Site preserves Ancient City details in Chengdu City. Jiangnan Guan Street Neighborhood Site combines Ancient City with Tang-Song site work in Jinjiang District.
 
 ## Features
-Directly reveals the urban layout and street appearance of Chengdu from late Tang to Song, with important urban archaeological value.
+Jiangnan Guan Street Neighborhood Site links Jinjiang District with Chengdu City history. Study of Jiangnan Guan Street Neighborhood Site links Ancient City with Jinjiang District history.

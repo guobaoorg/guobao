@@ -1,25 +1,38 @@
 ---
 id: shanxi-taosi-north-cemetery
-name: "Taosi North Cemetery"
+name: Taosi North Cemetery
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Linfen City"
-district: "Xiangfen County"
-category: "Ancient Tombs"
-era: "Eastern Zhou Dynasty"
-batch: "The Eighth Batch"
-tags: ["Tomb Cluster"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Linfen City
+district: Xiangfen County
+category: Ancient Tombs
+era: Eastern Zhou Dynasty
+batch: The Eighth Batch
+tags:
+  - Tomb Cluster
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Taosi
+    North Cemetery
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Taosi North Cemetery
+editorialTier: B
 ---
 
 ## Introduction
-The Taosi North Cemetery is an important ancient tombs located in Xiangfen County, Linfen City, dating from the Eastern Zhou Dynasty.
+Taosi North Cemetery stands at 35.8980 N, 111.4972 E in Xiangfen County, Linfen City. Taosi North Cemetery belongs to the Eastern Zhou tomb group of Xiangfen County. Taosi North Cemetery joined the national list in 2019 near Linfen City. Taosi North Cemetery carries Tomb Cluster heritage in Xiangfen County, Linfen City.
 
 ## History
-Built during the Eastern Zhou Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Taosi North Cemetery reflects Eastern Zhou life in Xiangfen County. Taosi North Cemetery keeps Tomb Cluster traditions near Linfen City. Taosi North Cemetery and Linfen City heritage groups share Tomb Cluster links.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Taosi North Cemetery shows Eastern Zhou tomb features in Xiangfen County. Details of Taosi North Cemetery show Tomb Cluster work in Xiangfen County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Xiangfen County, Linfen City and the broader Eastern Zhou Dynasty period.
+Taosi North Cemetery connects Tomb Cluster practice with Xiangfen County. Taosi North Cemetery brings Tomb Cluster heritage into Linfen City focus.

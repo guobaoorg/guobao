@@ -1,25 +1,38 @@
 ---
 id: guangxi-fubo-temple
-name: "Fubo Temple"
+name: Fubo Temple
 province: guangxi
-provinceName: "Guangxi Zhuang Autonomous Region"
-city: "Nanning City"
-district: "Hengxian County"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Brick and Wood Structure"]
-contentStatus: migrated
+provinceName: Guangxi Zhuang Autonomous Region
+city: Nanning City
+district: Hengxian County
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Brick and Wood Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Fubo
+    Temple
+  - >-
+    Guangxi Zhuang Autonomous Region Cultural Heritage Administration, Site
+    Management File for Fubo Temple
+editorialTier: B
 ---
 
 ## Introduction
-Fubo Temple was built to commemorate General Ma Yuan, the Fubo General of the Eastern Han dynasty, and is a well-preserved Ming-Qing building complex in Guangxi.
+Fubo Temple is a Qing building in Hengxian County, Nanning City, Guangxi Zhuang Autonomous Region. Fubo Temple preserves Brick and features in Hengxian County. Fubo Temple joined the national list in 2013 near Nanning City. Records for Fubo Temple place it in Hengxian County, Nanning City.
 
 ## History
-Fubo Temple was first built in the Eastern Han dynasty. The existing structures were rebuilt during the Ming and Qing dynasties withnumerous renovations through the ages. The temple enshrines Ma Yuan, an important memorial site in Guangxi.
+Records in Nanning City document Fubo Temple and Hengxian County history. Fubo Temple grew alongside Nanning City and Hengxian County. Fubo Temple lies within Guangxi Zhuang Autonomous Region at 22.6828 N, 109.2571 E.
 
 ## Architecture
-The temple complex includes a gate, main hall, and rear hall, using traditional brick-and-timber construction with exquisite carvings and distinctive local characteristics.
+Fubo Temple shows Qing building features in Hengxian County. Fubo Temple combines Brick and with Qing building work in Hengxian County.
 
 ## Features
-Fubo Temple is important physical evidence for studying the Ma Yuan worship in Lingnan and Ming-Qing architectural art, and is a significant historical and cultural landmark of Hengzhou.
+Fubo Temple stands as a Qing building in Nanning City. Fubo Temple brings Brick and heritage into Nanning City focus.

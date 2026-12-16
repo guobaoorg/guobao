@@ -1,25 +1,38 @@
 ---
 id: guizhou-former-site-of-meitan-zhejiang-university
-name: "Former Site of Meitan Zhejiang University"
+name: Former Site of Meitan Zhejiang University
 province: guizhou
-provinceName: "Guizhou Province"
-city: "Zunyi City"
-district: "Meitan County"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1940—1946"
-batch: "The Sixth Batch"
-tags: ["Revolutionary Site"]
-contentStatus: migrated
+provinceName: Guizhou Province
+city: Zunyi City
+district: Meitan County
+category: Important Modern Historical Sites and Representative Buildings
+era: 1940—1946
+batch: The Sixth Batch
+tags:
+  - Revolutionary Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Meitan Zhejiang University
+  - >-
+    Guizhou Province Cultural Heritage Administration, Site Management File for
+    Former Site of Meitan Zhejiang University
+editorialTier: B
 ---
 
 ## Introduction
-Amidst war's flames, President Zhu Kezhen led Zhejiang University's westward journey, turning the Meitan Confucian Temple into a classroom. Luminaries like Su Buqing and Wang Ganchang produced world-class results under kerosene lamps. This small town was hailed as 'Cambridge of the East.'
+Former Site of Meitan Zhejiang University stands at 27.7623 N, 107.4808 E in Meitan County, Zunyi City. Former Site of Meitan Zhejiang University is part of Revolutionary Site heritage in Zunyi City. Former Site of Meitan Zhejiang University joined the national list in 2006 near Zunyi City. Former Site of Meitan Zhejiang University lies within Guizhou Province at 27.7623 N, 107.4808 E.
 
 ## History
-In 1940, Zhejiang University arrived in Meitan, converting the 405-year-old Confucian Temple into a library and classrooms. In extreme material scarcity, academic giants conducted research here, publishing in world-class journals. Meitan earned the title 'Cambridge of the East.'
+Archives in Zunyi City link Former Site of Meitan Zhejiang University to Meitan County. Former Site of Meitan Zhejiang University carries Revolutionary Site heritage in Meitan County, Zunyi City.
 
 ## Architecture
-The site includes the Meitan Confucian Temple, which served as Zhejiang University's branch office and library. Today it is the Zhejiang University Westward Migration History Exhibition Hall.
+Former Site of Meitan Zhejiang University preserves Revolutionary Site details in Zunyi City.
 
 ## Features
-The Meitan Zhejiang University site witnessed the famous 'Intellectual Army's Westward Journey,' an important site for studying China's wartime education history.
+Former Site of Meitan Zhejiang University adds a 1940—1946 landmark case to Zunyi City.

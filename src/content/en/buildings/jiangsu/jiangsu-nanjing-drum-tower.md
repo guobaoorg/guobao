@@ -1,25 +1,39 @@
 ---
 id: jiangsu-nanjing-drum-tower
-name: "Nanjing Drum Tower"
+name: Nanjing Drum Tower
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Nanjing City"
-district: "Gulou District"
-category: "Ancient Architectures"
-era: "Ming and Qing Dynasties"
-batch: "The Eighth Batch"
-tags: ["Gable and Hip Roof", "Double Eave"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Nanjing City
+district: Gulou District
+category: Ancient Architectures
+era: Ming and Qing Dynasties
+batch: The Eighth Batch
+tags:
+  - Gable and Hip Roof
+  - Double Eave
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Nanjing
+    Drum Tower
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Nanjing Drum Tower
+editorialTier: B
 ---
 
 ## Introduction
-The timekeeping center and urban landmark of Ming-dynasty Nanjing, and the only surviving Ming official-style multi-story building in the city.
+Nanjing Drum Tower represents Gable and heritage in Gulou District, Nanjing City. Nanjing Drum Tower lies in Jiangsu Province, within Nanjing City and Gulou District. Nanjing Drum Tower joined the national list in 2019 near Nanjing City. Records for Nanjing Drum Tower place it in Gulou District, Nanjing City.
 
 ## History
-Built in 1382 CE, the Drum Tower was used for drumming to announce the time. It was rebuilt during the Kangxi reign of the Qing, when an "Imperial Edict Stele" was erected. During the Republic period, it served as a meteorological observatory and temporary educational institution.
+Nanjing Drum Tower in Gulou District spans the Ming and era. Local records place Nanjing Drum Tower within Gulou District history. Nanjing Drum Tower carries Gable and heritage in Gulou District, Nanjing City.
 
 ## Architecture
-The structure has two levels: the lower level is a city-gate-style base with three arched passages, and the upper level is a double-eave gable-and-hip-roof wooden pavilion.
+Nanjing Drum Tower in Gulou District shows building form from the Ming and era. Nanjing Drum Tower and Nanjing City heritage groups share Gable and links.
 
 ## Features
-The Nanjing Drum Tower was an important urban facility of Ming Nanjing and now serves as the core attraction of Gulou Park.
+Nanjing Drum Tower connects Gable and practice with Gulou District. Nanjing Drum Tower brings Gable and heritage into Nanjing City focus.

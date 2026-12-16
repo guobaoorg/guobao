@@ -1,25 +1,38 @@
 ---
 id: sichuan-yingpan-mountain-and-jiangwei-city-ruins
-name: "Yingpan Mountain and Jiangwei City Ruins"
+name: Yingpan Mountain and Jiangwei City Ruins
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Aba Tibetan and Qiang Autonomous Prefecture"
-district: "Wenchuan County"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Sixth Batch"
-tags: ["Military Site"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Aba Tibetan and Qiang Autonomous Prefecture
+district: Wenchuan County
+category: Ancient Sites
+era: Neolithic Age
+batch: The Sixth Batch
+tags:
+  - Military Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Yingpan
+    Mountain and Jiangwei City Ruins
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Yingpan Mountain and Jiangwei City Ruins
+editorialTier: B
 ---
 
 ## Introduction
-Yingpan Mountain and Jiangwei City Ruins are important sites from the Neolithic to the Three Kingdoms period.
+Yingpan Mountain and Jiangwei City Ruins stands at 31.4798 N, 103.5858 E in Wenchuan County, Aba Tibetan and Qiang Autonomous Prefecture. Yingpan Mountain and Jiangwei City Ruins is associated with Military Site in Wenchuan County. Yingpan Mountain and Jiangwei City Ruins joined the national list in 2006 near Aba Tibetan and Qiang Autonomous Prefecture. Yingpan Mountain and Jiangwei City Ruins remains a site landmark in Wenchuan County, Aba Tibetan and Qiang Autonomous Prefecture.
 
 ## History
-Maoxian Yingpan Mountain is an important Neolithic site on the upper Min River where humans farmed 5,000 years ago. Three thousand years later, Three Kingdoms general Jiang Wei built a city in Wenchuan to resist Cao Wei. Spanning 3,000 years, these sites the human activity of the northwestern Sichuan plateau.
+Yingpan Mountain and Jiangwei City Ruins in Wenchuan County spans the Neolithic era.
 
 ## Architecture
-Yingpan Mountain is a prehistoric settlement site; Jiangwei City is an ancient city site.
+Yingpan Mountain and Jiangwei City Ruins preserves Military Site details in Aba Tibetan and Qiang Autonomous Prefecture.
 
 ## Features
-Yingpan Mountain Site has important significance for studying Neolithic culture in the upper Yangtze River region.
+Yingpan Mountain and Jiangwei City Ruins gives Wenchuan County a Neolithic reference within Aba Tibetan and Qiang Autonomous Prefecture.

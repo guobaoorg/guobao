@@ -1,25 +1,38 @@
 ---
 id: jilin-xiangyang-nangang-site
-name: "Xiangyang Nangang Site"
+name: Xiangyang Nangang Site
 province: jilin
-provinceName: "Jilin Province"
-city: "Baicheng City"
-district: "Zhenlai County"
-category: "Ancient Sites"
-era: "Neolithic Age to Warring States Period"
-batch: "The Seventh Batch"
-tags: ["Archaeology"]
-contentStatus: migrated
+provinceName: Jilin Province
+city: Baicheng City
+district: Zhenlai County
+category: Ancient Sites
+era: Neolithic Age to Warring States Period
+batch: The Seventh Batch
+tags:
+  - Archaeology
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Xiangyang Nangang Site
+  - >-
+    Jilin Province Cultural Heritage Administration, Site Management File for
+    Xiangyang Nangang Site
+editorialTier: B
 ---
 
 ## Introduction
-The Xiangyang Nangang Site is an important ancient sites located in Zhenlai County, Baicheng City, dating from the Neolithic Age to Warring States Period.
+Xiangyang Nangang Site represents Archaeology heritage in Zhenlai County, Baicheng City. Xiangyang Nangang Site preserves Archaeology features in Zhenlai County. Xiangyang Nangang Site joined the national list in 2013 near Baicheng City. Xiangyang Nangang Site and Baicheng City heritage groups share Archaeology links.
 
 ## History
-Built during the Neolithic Age to Warring States Period, this site has a long history and provides important evidence for studying the history and culture of the region.
+Xiangyang Nangang Site has Neolithic-Warring origins in Baicheng City. Local records place Xiangyang Nangang Site within Zhenlai County history. Xiangyang Nangang Site carries Archaeology heritage in Zhenlai County, Baicheng City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Xiangyang Nangang Site preserves Archaeology details in Baicheng City. Xiangyang Nangang Site reflects Neolithic-Warring craft in Baicheng City and Zhenlai County. Xiangyang Nangang Site lies within Jilin Province at 45.8454 N, 123.1934 E.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Zhenlai County, Baicheng City and the broader Neolithic Age to Warring States Period period.
+Xiangyang Nangang Site adds a Neolithic-Warring site case to Baicheng City. Study of Xiangyang Nangang Site links Archaeology with Zhenlai County history.

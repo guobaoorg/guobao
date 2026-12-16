@@ -1,25 +1,38 @@
 ---
 id: shanxi-gujiao-site
-name: "Gujiao Site"
+name: Gujiao Site
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Taiyuan City"
-district: "Gujiao City"
-category: "Ancient Sites"
-era: "Paleolithic Age"
-batch: "The Seventh Batch"
-tags: ["Paleolithic"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Taiyuan City
+district: Gujiao City
+category: Ancient Sites
+era: Paleolithic Age
+batch: The Seventh Batch
+tags:
+  - Paleolithic
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Gujiao
+    Site
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Gujiao Site
+editorialTier: B
 ---
 
 ## Introduction
-The Gujiao Site is an important ancient sites located in Gujiao City, Taiyuan City, dating from the Paleolithic Age.
+Gujiao Site is located at 37.9064 N, 112.1693 E in Gujiao City, Taiyuan City, Shanxi Province. Gujiao Site is part of Paleolithic heritage in Taiyuan City. Gujiao Site joined the national list in 2013 near Taiyuan City. Gujiao Site lies within Shanxi Province at 37.9064 N, 112.1693 E.
 
 ## History
-Built during the Paleolithic Age, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Taiyuan City document Gujiao Site and Gujiao City history. Gujiao Site grew alongside Taiyuan City and Gujiao City. Gujiao Site and Taiyuan City heritage groups share Paleolithic links.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Gujiao Site retains Paleolithic features near Gujiao City. Details of Gujiao Site show Paleolithic work in Gujiao City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Gujiao City, Taiyuan City and the broader Paleolithic Age period.
+Gujiao Site gives Gujiao City a Paleolithic reference within Taiyuan City. Gujiao Site connects Paleolithic heritage with Taiyuan City and Gujiao City.

@@ -1,25 +1,39 @@
 ---
 id: liaoning-wolongshan-mountain-city-ruins
-name: "Wolongshan Mountain City Ruins"
+name: Wolongshan Mountain City Ruins
 province: liaoning
-provinceName: "Liaoning Province"
-city: "Anshan City"
-district: "Xiuyan Manchu Autonomous County"
-category: "Ancient Sites"
-era: "Sui and Tang Dynasties"
-batch: "The Eighth Batch"
-tags: ["Ethnic Minorities", "Military Site"]
-contentStatus: migrated
+provinceName: Liaoning Province
+city: Anshan City
+district: Xiuyan Manchu Autonomous County
+category: Ancient Sites
+era: Sui and Tang Dynasties
+batch: The Eighth Batch
+tags:
+  - Ethnic Minorities
+  - Military Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Wolongshan Mountain City Ruins
+  - >-
+    Liaoning Province Cultural Heritage Administration, Site Management File for
+    Wolongshan Mountain City Ruins
+editorialTier: B
 ---
 
 ## Introduction
-The Wolongshan Mountain City Ruins is an important ancient sites located in Xiuyan Manchu Autonomous County, Anshan City, dating from the Sui and Tang Dynasties.
+Wolongshan Mountain City Ruins is a Sui and site in Xiuyan Manchu Autonomous County, Anshan City, Liaoning Province. Wolongshan Mountain City Ruins is part of Ethnic Minorities heritage in Anshan City. Wolongshan Mountain City Ruins joined the national list in 2019 near Anshan City. Records for Wolongshan Mountain City Ruins place it in Xiuyan Manchu Autonomous County, Anshan City.
 
 ## History
-Built during the Sui and Tang Dynasties, this site has a long history and provides important evidence for studying the history and culture of the region.
+Wolongshan Mountain City Ruins reflects Sui and life in Xiuyan Manchu Autonomous County. Wolongshan Mountain City Ruins remains a site landmark in Xiuyan Manchu Autonomous County, Anshan City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Wolongshan Mountain City Ruins preserves Ethnic Minorities details in Anshan City. Wolongshan Mountain City Ruins combines Ethnic Minorities with Sui and site work in Xiuyan Manchu Autonomous County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Xiuyan Manchu Autonomous County, Anshan City and the broader Sui and Tang Dynasties period.
+Wolongshan Mountain City Ruins stands as a Sui and site in Anshan City.

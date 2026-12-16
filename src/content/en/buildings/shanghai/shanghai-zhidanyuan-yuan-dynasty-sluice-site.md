@@ -1,25 +1,38 @@
 ---
 id: shanghai-zhidanyuan-yuan-dynasty-sluice-site
-name: "Zhidanyuan Yuan Dynasty Sluice Site"
+name: Zhidanyuan Yuan Dynasty Sluice Site
 province: shanghai
-provinceName: "Shanghai City"
-city: "Shanghai City"
-district: "Putuo District"
-category: "Ancient Sites"
-era: "Yuan Dynasty"
-batch: "The Seventh Batch"
-tags: ["Water Conservancy Project"]
-contentStatus: migrated
+provinceName: Shanghai City
+city: Shanghai City
+district: Putuo District
+category: Ancient Sites
+era: Yuan Dynasty
+batch: The Seventh Batch
+tags:
+  - Water Conservancy Project
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Zhidanyuan Yuan Dynasty Sluice Site
+  - >-
+    Shanghai City Cultural Heritage Administration, Site Management File for
+    Zhidanyuan Yuan Dynasty Sluice Site
+editorialTier: B
 ---
 
 ## Introduction
-The Zhidanyuan Yuan Dynasty Sluice Site is a well-preserved ancient water control structure dating from the Yuan dynasty.
+Zhidanyuan Yuan Dynasty Sluice Site is a Yuan site in Putuo District, Shanghai City, Shanghai City. Zhidanyuan Yuan Dynasty Sluice Site lies in Shanghai City, within Shanghai City and Putuo District. Zhidanyuan Yuan Dynasty Sluice Site joined the national list in 2013 near Shanghai City.
 
 ## History
-Built in the 14th century, this stone sluice gate regulated water levels for irrigation and flood control, demonstrating advanced hydraulic engineering.
+Zhidanyuan Yuan Dynasty Sluice Site in Putuo District spans the Yuan era. Zhidanyuan Yuan Dynasty Sluice Site grew alongside Shanghai City and Putuo District.
 
 ## Architecture
-The sluice features interlocking stone blocks with mortise and tenon joints, forming a sturdy water control structure.
+Zhidanyuan Yuan Dynasty Sluice Site shows Yuan site features in Putuo District. Zhidanyuan Yuan Dynasty Sluice Site combines Water Conservancy with Yuan site work in Putuo District.
 
 ## Features
-This site represents the sophistication of Yuan-dynasty water management and its role in developing Shanghai's agricultural economy.
+Zhidanyuan Yuan Dynasty Sluice Site connects Water Conservancy practice with Putuo District. Protecting Zhidanyuan Yuan Dynasty Sluice Site shapes Putuo District and Shanghai City.

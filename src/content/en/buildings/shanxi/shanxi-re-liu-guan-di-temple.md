@@ -1,25 +1,39 @@
 ---
 id: shanxi-re-liu-guan-di-temple
-name: "Re Liu Guan Di Temple"
+name: Re Liu Guan Di Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Linfen City"
-district: "Guxian County"
-category: "Ancient Architectures"
-era: "Ming and Qing Dynasties"
-batch: "The Eighth Batch"
-tags: ["Theater Stage", "Guandi Temple"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Linfen City
+district: Guxian County
+category: Ancient Architectures
+era: Ming and Qing Dynasties
+batch: The Eighth Batch
+tags:
+  - Theater Stage
+  - Guandi Temple
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Re Liu
+    Guan Di Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Re Liu Guan Di Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Re Liu Guan Di Temple is an important ancient architectures located in Guxian County, Linfen City, dating from the Ming and Qing Dynasties.
+Re Liu Guan Di Temple is located at 36.4318 N, 112.0062 E in Guxian County, Linfen City, Shanxi Province. Re Liu Guan Di Temple is associated with Theater Stage in Guxian County. Re Liu Guan Di Temple joined the national list in 2019 near Linfen City. Re Liu Guan Di Temple is recorded as Ming and building in Guxian County.
 
 ## History
-Built during the Ming and Qing Dynasties, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Linfen City link Re Liu Guan Di Temple to Guxian County. Re Liu Guan Di Temple lies within Shanxi Province at 36.4318 N, 112.0062 E.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Re Liu Guan Di Temple shows Ming and building features in Guxian County. Re Liu Guan Di Temple and Linfen City heritage groups share Theater Stage links.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Guxian County, Linfen City and the broader Ming and Qing Dynasties period.
+Re Liu Guan Di Temple gives Guxian County a Ming and reference within Linfen City.

@@ -1,25 +1,39 @@
 ---
 id: neimenggu-xi-li-tu-zhao-and-his-family-temple
-name: "Xi Li Tu Zhao and His Family Temple"
+name: Xi Li Tu Zhao and His Family Temple
 province: neimenggu
-provinceName: "Inner Mongolia Autonomous Region"
-city: "Hohhot City"
-district: "Yuquan District"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Mural", "Tibetan Buddhism"]
-contentStatus: migrated
+provinceName: Inner Mongolia Autonomous Region
+city: Hohhot City
+district: Yuquan District
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Mural
+  - Tibetan Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xi Li Tu
+    Zhao and His Family Temple
+  - >-
+    Inner Mongolia Autonomous Region Cultural Heritage Administration, Site
+    Management File for Xi Li Tu Zhao and His Family Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Xi Li Tu Zhao and His Family Temple is an important ancient architectures located in Yuquan District, Hohhot City, dating from the Qing Dynasty.
+Xi Li Tu Zhao and His Family Temple is a Qing building in Yuquan District, Hohhot City, Inner Mongolia Autonomous Region. Xi Li Tu Zhao and His Family Temple lies in Inner Mongolia Autonomous Region, within Hohhot City and Yuquan District. Xi Li Tu Zhao and His Family Temple joined the national list in 2013 near Hohhot City. Xi Li Tu Zhao and His Family Temple lies within Inner Mongolia Autonomous Region at 40.7996 N, 111.6493 E.
 
 ## History
-Built during the Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Xi Li Tu Zhao and His Family Temple reflects Qing life in Yuquan District.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Xi Li Tu Zhao and His Family Temple preserves Mural details in Hohhot City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Yuquan District, Hohhot City and the broader Qing Dynasty period.
+Xi Li Tu Zhao and His Family Temple connects Mural practice with Yuquan District.

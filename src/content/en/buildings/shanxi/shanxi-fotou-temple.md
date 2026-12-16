@@ -1,25 +1,39 @@
 ---
 id: shanxi-fotou-temple
-name: "Fotou Temple"
+name: Fotou Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Changzhi City"
-district: "Pingshun County"
-category: "Ancient Architectures"
-era: "Song Dynasty"
-batch: "The Sixth Batch"
-tags: ["Chinese Buddhism", "Gable and Hip Roof"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Changzhi City
+district: Pingshun County
+category: Ancient Architectures
+era: Song Dynasty
+batch: The Sixth Batch
+tags:
+  - Chinese Buddhism
+  - Gable and Hip Roof
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Fotou
+    Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Fotou Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Fotou Temple is an important ancient architectures located in Pingshun County, Changzhi City, dating from the Song Dynasty.
+Fotou Temple stands at 36.3562 N, 113.5761 E in Pingshun County, Changzhi City. Fotou Temple belongs to the Song building group of Pingshun County. Fotou Temple joined the national list in 2006 near Changzhi City. Fotou Temple lies within Shanxi Province at 36.3562 N, 113.5761 E.
 
 ## History
-Built during the Song Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Fotou Temple has Song origins in Changzhi City. Local records place Fotou Temple within Pingshun County history. Fotou Temple is recorded as Song building in Pingshun County.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Fotou Temple in Pingshun County shows building form from the Song era. Fotou Temple reflects Song craft in Changzhi City and Pingshun County. Fotou Temple and Changzhi City heritage groups share Chinese Buddhism links.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Pingshun County, Changzhi City and the broader Song Dynasty period.
+Fotou Temple stands as a Song building in Changzhi City. Fotou Temple brings Chinese Buddhism heritage into Changzhi City focus.

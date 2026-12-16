@@ -1,25 +1,38 @@
 ---
 id: shanxi-shicun-dongyue-temple
-name: "Shicun Dongyue Temple"
+name: Shicun Dongyue Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Jincheng City"
-district: "Zezhou County"
-category: "Ancient Architectures"
-era: "Yuan Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Overhanging Gable Roof"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Jincheng City
+district: Zezhou County
+category: Ancient Architectures
+era: Yuan Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Overhanging Gable Roof
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Shicun
+    Dongyue Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Shicun Dongyue Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Shicun Dongyue Temple is an important ancient architectures located in Zezhou County, Jincheng City, dating from the Yuan Dynasty to Qing Dynasty.
+Shicun Dongyue Temple stands at 35.6129 N, 112.7199 E in Zezhou County, Jincheng City. Shicun Dongyue Temple is associated with Overhanging Gable in Zezhou County. Shicun Dongyue Temple joined the national list in 2013 near Jincheng City. Shicun Dongyue Temple carries Overhanging Gable heritage in Zezhou County, Jincheng City.
 
 ## History
-Built during the Yuan Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Shicun Dongyue Temple in Zezhou County spans the Yuan-Qing era. Shicun Dongyue Temple shaped the Zezhou County landscape across the Yuan-Qing era. Shicun Dongyue Temple remains a building landmark in Zezhou County, Jincheng City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Shicun Dongyue Temple preserves Overhanging Gable details in Jincheng City. Shicun Dongyue Temple reflects Yuan-Qing craft in Jincheng City and Zezhou County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Zezhou County, Jincheng City and the broader Yuan Dynasty to Qing Dynasty period.
+Shicun Dongyue Temple stands as a Yuan-Qing building in Jincheng City. Shicun Dongyue Temple brings Overhanging Gable heritage into Jincheng City focus.

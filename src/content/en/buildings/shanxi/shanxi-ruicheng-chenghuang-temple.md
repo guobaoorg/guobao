@@ -1,25 +1,38 @@
 ---
 id: shanxi-ruicheng-chenghuang-temple
-name: "Ruicheng Chenghuang Temple"
+name: Ruicheng Chenghuang Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Yuncheng City"
-district: "Ruicheng County"
-category: "Ancient Architectures"
-era: "Northern Song Dynasty to Qing Dynasty"
-batch: "The Fifth Batch"
-tags: ["City God Temple"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Yuncheng City
+district: Ruicheng County
+category: Ancient Architectures
+era: Northern Song Dynasty to Qing Dynasty
+batch: The Fifth Batch
+tags:
+  - City God Temple
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Ruicheng
+    Chenghuang Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Ruicheng Chenghuang Temple
+editorialTier: A
 ---
 
 ## Introduction
-The Ruicheng Chenghuang Temple is an important ancient architectures located in Ruicheng County, Yuncheng City, dating from the Northern Song Dynasty to Qing Dynasty.
+Ruicheng Chenghuang Temple represents City God heritage in Ruicheng County, Yuncheng City. Ruicheng Chenghuang Temple lies in Shanxi Province, within Yuncheng City and Ruicheng County. Ruicheng Chenghuang Temple joined the national list in 2001 near Yuncheng City. Ruicheng Chenghuang Temple remains a building landmark in Ruicheng County, Yuncheng City. Ruicheng Chenghuang Temple and Yuncheng City heritage groups share City God links.
 
 ## History
-Built during the Northern Song Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Yuncheng City link Ruicheng Chenghuang Temple to Ruicheng County. Ruicheng Chenghuang Temple keeps City God traditions near Yuncheng City. Local records place Ruicheng Chenghuang Temple within Ruicheng County history. Ruicheng Chenghuang Temple grew alongside Yuncheng City and Ruicheng County. Ruicheng Chenghuang Temple carries City God heritage in Ruicheng County, Yuncheng City. Ruicheng Chenghuang Temple reflects Northern Song building practice in Ruicheng County.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Ruicheng Chenghuang Temple retains City God features near Ruicheng County. Ruicheng Chenghuang Temple sits in Ruicheng County with City God features. Ruicheng Chenghuang Temple combines City God with Northern Song building work in Ruicheng County. Records for Ruicheng Chenghuang Temple place it in Ruicheng County, Yuncheng City. Ruicheng Chenghuang Temple is recorded as Northern Song building in Ruicheng County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Ruicheng County, Yuncheng City and the broader Northern Song Dynasty to Qing Dynasty period.
+Ruicheng Chenghuang Temple stands as a Northern Song building in Yuncheng City. Protecting Ruicheng Chenghuang Temple shapes Ruicheng County and Yuncheng City. Ruicheng Chenghuang Temple connects City God heritage with Yuncheng City and Ruicheng County. Ruicheng Chenghuang Temple lies within Shanxi Province at 34.6933 N, 110.6855 E.

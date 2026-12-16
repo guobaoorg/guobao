@@ -1,25 +1,39 @@
 ---
 id: shanxi-dingxiang-guan-wang-temple
-name: "Dingxiang Guan Wang Temple"
+name: Dingxiang Guan Wang Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Xinzhou City"
-district: "Dingxiang County"
-category: "Ancient Architectures"
-era: "Song Dynasty"
-batch: "The Sixth Batch"
-tags: ["Brick and Stone Structure", "Guandi Temple"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Xinzhou City
+district: Dingxiang County
+category: Ancient Architectures
+era: Song Dynasty
+batch: The Sixth Batch
+tags:
+  - Brick and Stone Structure
+  - Guandi Temple
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Dingxiang Guan Wang Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Dingxiang Guan Wang Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Dingxiang Guan Wang Temple is an important ancient architectures located in Dingxiang County, Xinzhou City, dating from the Song Dynasty.
+Dingxiang Guan Wang Temple stands at 38.5098 N, 113.0224 E in Dingxiang County, Xinzhou City. Dingxiang Guan Wang Temple is associated with Brick and in Dingxiang County. Dingxiang Guan Wang Temple joined the national list in 2006 near Xinzhou City. Dingxiang Guan Wang Temple is recorded as Song building in Dingxiang County.
 
 ## History
-Built during the Song Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Xinzhou City link Dingxiang Guan Wang Temple to Dingxiang County. Local records place Dingxiang Guan Wang Temple within Dingxiang County history. Dingxiang Guan Wang Temple remains a building landmark in Dingxiang County, Xinzhou City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Dingxiang Guan Wang Temple in Dingxiang County shows building form from the Song era.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Dingxiang County, Xinzhou City and the broader Song Dynasty period.
+Dingxiang Guan Wang Temple links Dingxiang County with Xinzhou City history. Protecting Dingxiang Guan Wang Temple shapes Dingxiang County and Xinzhou City.

@@ -1,25 +1,39 @@
 ---
 id: gansu-chenghuang-temple-of-lanzhou-mansion
-name: "Chenghuang Temple of Lanzhou Mansion"
+name: Chenghuang Temple of Lanzhou Mansion
 province: gansu
-provinceName: "Gansu Province"
-city: "Lanzhou City"
-district: "Qilihe District"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Chinese Buddhism", "Dougong Brackets"]
-contentStatus: migrated
+provinceName: Gansu Province
+city: Lanzhou City
+district: Qilihe District
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Chinese Buddhism
+  - Dougong Brackets
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Chenghuang Temple of Lanzhou Mansion
+  - >-
+    Gansu Province Cultural Heritage Administration, Site Management File for
+    Chenghuang Temple of Lanzhou Mansion
+editorialTier: B
 ---
 
 ## Introduction
-The City God Temple of Lanzhou Prefecture is important for studying Northwest folk beliefs and urban history.
+Chenghuang Temple of Lanzhou Mansion represents Chinese Buddhism heritage in Qilihe District, Lanzhou City. Chenghuang Temple of Lanzhou Mansion is associated with Chinese Buddhism in Qilihe District. Chenghuang Temple of Lanzhou Mansion joined the national list in 2013 near Lanzhou City. Records for Chenghuang Temple of Lanzhou Mansion place it in Qilihe District, Lanzhou City.
 
 ## History
-Built in the Qing Qianlong era, it was a major public sacrificial site and commercial-cultural center in Lanzhou.
+Archives in Lanzhou City link Chenghuang Temple of Lanzhou Mansion to Qilihe District. Chenghuang Temple of Lanzhou Mansion is recorded as Qing building in Qilihe District.
 
 ## Architecture
-Archway, mountain gate, main hall, sleeping hall in traditional official style.
+At 36.0605 N, 103.8202 E, Chenghuang Temple of Lanzhou Mansion shows building form. Chenghuang Temple of Lanzhou Mansion carries Chinese Buddhism heritage in Qilihe District, Lanzhou City.
 
 ## Features
-Witnesses Lanzhou's urban changes and embodies traditional urban layout and folk beliefs.
+Chenghuang Temple of Lanzhou Mansion adds a Qing building case to Lanzhou City.

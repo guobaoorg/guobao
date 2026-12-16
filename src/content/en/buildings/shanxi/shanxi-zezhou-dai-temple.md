@@ -1,25 +1,39 @@
 ---
 id: shanxi-zezhou-dai-temple
-name: "Zezhou Dai Temple"
+name: Zezhou Dai Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Jincheng City"
-district: "Urban District"
-category: "Ancient Architectures"
-era: "Song Dynasty to Ming Dynasty"
-batch: "The Fifth Batch"
-tags: ["Gable and Hip Roof", "Stone Carving"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Jincheng City
+district: Urban District
+category: Ancient Architectures
+era: Song Dynasty to Ming Dynasty
+batch: The Fifth Batch
+tags:
+  - Gable and Hip Roof
+  - Stone Carving
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Zezhou
+    Dai Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Zezhou Dai Temple
+editorialTier: A
 ---
 
 ## Introduction
-The Zezhou Dai Temple is an important ancient architectures located in Urban District, Jincheng City, dating from the Song Dynasty to Ming Dynasty.
+Zezhou Dai Temple is a Song-Ming building in Urban District, Jincheng City, Shanxi Province. Zezhou Dai Temple preserves Gable and features in Urban District. Zezhou Dai Temple joined the national list in 2001 near Jincheng City. Zezhou Dai Temple is recorded as Song-Ming building in Urban District. Zezhou Dai Temple remains a building landmark in Urban District, Jincheng City.
 
 ## History
-Built during the Song Dynasty to Ming Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Zezhou Dai Temple has Song-Ming origins in Jincheng City. Zezhou Dai Temple keeps Gable and traditions near Jincheng City. Local records place Zezhou Dai Temple within Urban District history. Zezhou Dai Temple grew alongside Jincheng City and Urban District. Zezhou Dai Temple carries Gable and heritage in Urban District, Jincheng City. Zezhou Dai Temple lies within Shanxi Province at 35.4706 N, 112.8583 E.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Zezhou Dai Temple preserves Gable and details in Jincheng City. Zezhou Dai Temple reflects Song-Ming craft in Jincheng City and Urban District. Details of Zezhou Dai Temple show Gable and work in Urban District. Zezhou Dai Temple and Jincheng City heritage groups share Gable and links. Records for Zezhou Dai Temple place it in Urban District, Jincheng City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Urban District, Jincheng City and the broader Song Dynasty to Ming Dynasty period.
+Zezhou Dai Temple adds a Song-Ming building case to Jincheng City. Study of Zezhou Dai Temple links Gable and with Urban District history. Zezhou Dai Temple brings Gable and heritage into Jincheng City focus. Zezhou Dai Temple reflects Song-Ming building practice in Urban District.

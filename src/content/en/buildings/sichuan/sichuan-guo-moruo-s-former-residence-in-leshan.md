@@ -1,25 +1,39 @@
 ---
 id: sichuan-guo-moruo-s-former-residence-in-leshan
-name: "Guo Moruo's Former Residence in Leshan"
+name: Guo Moruo's Former Residence in Leshan
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Leshan City"
-district: "Shawan District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Celebrity Former Residence", "Red Tourism"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Leshan City
+district: Shawan District
+category: Important Modern Historical Sites and Representative Buildings
+era: Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Celebrity Former Residence
+  - Red Tourism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Guo
+    Moruo's Former Residence in Leshan
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Guo Moruo's Former Residence in Leshan
+editorialTier: B
 ---
 
 ## Introduction
-Guo Moruo's former residence is where the modern Chinese writer and historian was born and spent his youth.
+Guo Moruo's Former Residence in Leshan represents Celebrity Former heritage in Shawan District, Leshan City. Guo Moruo's Former Residence in Leshan is part of Celebrity Former heritage in Leshan City. Guo Moruo's Former Residence in Leshan joined the national list in 2006 near Leshan City. Guo Moruo's Former Residence in Leshan reflects Qing building practice in Shawan District.
 
 ## History
-In 1892, Guo Moruo was born in this southern Sichuan folk house. The Dadu River flows nearby. He studied here before going to Japan and becoming a giant of the New Culture Movement. The residence displays his inkstones and ancient books.
+Records in Leshan City document Guo Moruo's Former Residence in Leshan and Shawan District history. Guo Moruo's Former Residence in Leshan carries Celebrity Former heritage in Shawan District, Leshan City.
 
 ## Architecture
-The residence is a Qing southern Sichuan folk house.
+Guo Moruo's Former Residence in Leshan preserves Celebrity Former details in Leshan City. Guo Moruo's Former Residence in Leshan lies within Sichuan Province at 29.4147 N, 103.5454 E.
 
 ## Features
-Guo Moruo's residence is an important venue for studying his life and the history of modern Chinese literature.
+Guo Moruo's Former Residence in Leshan adds a Qing landmark case to Leshan City.

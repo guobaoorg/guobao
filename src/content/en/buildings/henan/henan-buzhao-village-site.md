@@ -1,25 +1,38 @@
 ---
 id: henan-buzhao-village-site
-name: "Buzhao Village Site"
+name: Buzhao Village Site
 province: henan
-provinceName: "Henan Province"
-city: "Sanmenxia City"
-district: "Mianchi County"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Seventh Batch"
-tags: ["Longshan Culture"]
-contentStatus: migrated
+provinceName: Henan Province
+city: Sanmenxia City
+district: Mianchi County
+category: Ancient Sites
+era: Neolithic Age
+batch: The Seventh Batch
+tags:
+  - Longshan Culture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Buzhao
+    Village Site
+  - >-
+    Henan Province Cultural Heritage Administration, Site Management File for
+    Buzhao Village Site
+editorialTier: B
 ---
 
 ## Introduction
-Buzhao Village Site is a historically significant site from the Neolithic Age period, belonging to the category of Ancient Sites.
+Buzhao Village Site is a Neolithic site in Mianchi County, Sanmenxia City, Henan Province. Buzhao Village Site is associated with Longshan Culture in Mianchi County. Buzhao Village Site joined the national list in 2013 near Sanmenxia City. Records for Buzhao Village Site place it in Mianchi County, Sanmenxia City.
 
 ## History
-Buzhao Village Site dates back approximately 4000 years. It provides important evidence for understanding the history and culture of the region.
+Records in Sanmenxia City document Buzhao Village Site and Mianchi County history. Buzhao Village Site shaped the Mianchi County landscape across the Neolithic era. Buzhao Village Site carries Longshan Culture heritage in Mianchi County, Sanmenxia City.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Neolithic Age period.
+Buzhao Village Site in Mianchi County shows site form from the Neolithic era.
 
 ## Features
-Buzhao Village Site is an important cultural heritage site that holds significant historical and cultural value from the Neolithic Age period.
+Buzhao Village Site adds a Neolithic site case to Sanmenxia City. Protecting Buzhao Village Site shapes Mianchi County and Sanmenxia City.

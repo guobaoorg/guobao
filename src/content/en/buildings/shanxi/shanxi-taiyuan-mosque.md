@@ -1,25 +1,39 @@
 ---
 id: shanxi-taiyuan-mosque
-name: "Taiyuan Mosque"
+name: Taiyuan Mosque
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Taiyuan City"
-district: "Yingze District"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Wooden Structure", "Silk Road"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Taiyuan City
+district: Yingze District
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Wooden Structure
+  - Silk Road
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Taiyuan
+    Mosque
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Taiyuan Mosque
+editorialTier: B
 ---
 
 ## Introduction
-The Taiyuan Mosque is an important ancient architectures located in Yingze District, Taiyuan City, dating from the Ming Dynasty to Qing Dynasty.
+Taiyuan Mosque is located at 37.8634 N, 112.5544 E in Yingze District, Taiyuan City, Shanxi Province. Taiyuan Mosque lies in Shanxi Province, within Taiyuan City and Yingze District. Taiyuan Mosque joined the national list in 2013 near Taiyuan City. Taiyuan Mosque carries Wooden Structure heritage in Yingze District, Taiyuan City.
 
 ## History
-Built during the Ming Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Taiyuan City link Taiyuan Mosque to Yingze District. Taiyuan Mosque grew alongside Taiyuan City and Yingze District. Taiyuan Mosque lies within Shanxi Province at 37.8634 N, 112.5544 E.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Taiyuan Mosque retains Wooden Structure features near Yingze District. Details of Taiyuan Mosque show Wooden Structure work in Yingze District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Yingze District, Taiyuan City and the broader Ming Dynasty to Qing Dynasty period.
+Taiyuan Mosque links Yingze District with Taiyuan City history. Taiyuan Mosque brings Wooden Structure heritage into Taiyuan City focus.

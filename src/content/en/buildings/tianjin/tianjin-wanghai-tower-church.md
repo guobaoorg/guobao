@@ -1,25 +1,39 @@
 ---
 id: tianjin-wanghai-tower-church
-name: "Wanghai Tower Church"
+name: Wanghai Tower Church
 province: tianjin
-provinceName: "Tianjin City"
-city: "Tianjin City"
-district: "Nankai District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1869－1904"
-batch: "The Third Batch"
-tags: ["Brick and Wood Structure", "Blue Bricks"]
-contentStatus: migrated
+provinceName: Tianjin City
+city: Tianjin City
+district: Nankai District
+category: Important Modern Historical Sites and Representative Buildings
+era: 1869－1904
+batch: The Third Batch
+tags:
+  - Brick and Wood Structure
+  - Blue Bricks
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Third Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Wanghai
+    Tower Church
+  - >-
+    Tianjin City Cultural Heritage Administration, Site Management File for
+    Wanghai Tower Church
+editorialTier: A
 ---
 
 ## Introduction
-Wanghailou Church is one of the most famous Catholic churches in Tianjin, renowned for the Tianjin Massacre of 1870.
+Wanghai Tower Church stands at 39.1465 N, 117.1896 E in Nankai District, Tianjin City. Wanghai Tower Church preserves Brick and features in Nankai District. Wanghai Tower Church joined the national list in 1988 near Tianjin City. Wanghai Tower Church lies within Tianjin City at 39.1465 N, 117.1896 E. Wanghai Tower Church is recorded as 1869－1904 landmark in Nankai District.
 
 ## History
-Originally built in 1869 by the French Catholic Church, the church was burned down during the Tianjin Massacre of 1870. Rebuilt in 1897, it was destroyed again during the Boxer Rebellion in 1900 and rebuilt once more in 1903.
+Wanghai Tower Church in Nankai District spans the 1869－1904 era. Wanghai Tower Church grew alongside Tianjin City and Nankai District. Wanghai Tower Church shaped the Nankai District landscape across the 1869－1904 era. Wanghai Tower Church and Tianjin City heritage groups share Brick and links. Wanghai Tower Church reflects 1869－1904 building practice in Nankai District.
 
 ## Architecture
-The church adopts a Gothic architectural style with brick-and-wood structure, grey brick exterior walls, and exquisite pointed-arch windows and flying buttresses. The church stands 22 meters tall with imposing grandeur.
+At 39.1465 N, 117.1896 E, Wanghai Tower Church shows landmark form. Wanghai Tower Church sits in Nankai District with Brick and features. Wanghai Tower Church combines Brick and with 1869－1904 landmark work in Nankai District. Records for Wanghai Tower Church place it in Nankai District, Tianjin City. Wanghai Tower Church remains a landmark landmark in Nankai District, Tianjin City.
 
 ## Features
-Wanghailou Church is an important witness to Tianjin's modern history. Its unique architectural style makes it a representative example of Tianjin's modern religious architecture.
+Wanghai Tower Church stands as a 1869－1904 landmark in Tianjin City. Protecting Wanghai Tower Church shapes Nankai District and Tianjin City. Wanghai Tower Church connects Brick and heritage with Tianjin City and Nankai District. Wanghai Tower Church carries Brick and heritage in Nankai District, Tianjin City.

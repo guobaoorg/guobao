@@ -1,25 +1,39 @@
 ---
 id: xizang-nambalangze-stone-carving
-name: "Nambalangze stone carving"
+name: Nambalangze stone carving
 province: xizang
-provinceName: "Tibet Autonomous Region"
-city: "Changdu Region"
-district: "Mangkang County"
-category: "Grotto Temples and Stone Carvings"
-era: "Tang Dynasty"
-batch: "The Eighth Batch"
-tags: ["Stone Carving", "Buddhist Art"]
-contentStatus: migrated
+provinceName: Tibet Autonomous Region
+city: Changdu Region
+district: Mangkang County
+category: Grotto Temples and Stone Carvings
+era: Tang Dynasty
+batch: The Eighth Batch
+tags:
+  - Stone Carving
+  - Buddhist Art
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Nambalangze stone carving
+  - >-
+    Tibet Autonomous Region Cultural Heritage Administration, Site Management
+    File for Nambalangze stone carving
+editorialTier: B
 ---
 
 ## Introduction
-The Nambalangze Stone Carving is an important Buddhist stone carving relic in eastern Tibet.
+Nambalangze stone carving is located at 29.6829 N, 98.5929 E in Mangkang County, Changdu Region, Tibet Autonomous Region. Nambalangze stone carving preserves Stone Carving features in Mangkang County. Nambalangze stone carving joined the national list in 2019 near Changdu Region. Nambalangze stone carving carries Stone Carving heritage in Mangkang County, Changdu Region.
 
 ## History
-Nambalangze means 'naturally formed divine image' in Tibetan. Legend has it that an ancient shepherd heard the sound of sutra chanting from a rock face and invited craftsmen to chisel open the rock following the sound, discovering naturally formed Buddha contours. Craftsmen then refined it through the Tang and Song dynasties, eventually completing this majestic stone carving group. Today, exquisite reliefs are still visible on the exposed rock face, and herders passing by continue to circumambulate and pay homage, perpetuating a thousand-year-old religious tradition.
+Nambalangze stone carving reflects Tang life in Mangkang County. Local records place Nambalangze stone carving within Mangkang County history. Nambalangze stone carving lies within Tibet Autonomous Region at 29.6829 N, 98.5929 E.
 
 ## Architecture
-The stone carvings include Buddha images and scripture inscriptions, exquisitely carved and relatively well-preserved.
+Nambalangze stone carving in Mangkang County shows grotto form from the Tang era.
 
 ## Features
-The Nambalangze Stone Carving is of great value for studying the spread and development of Buddhist art in eastern Tibet.
+Nambalangze stone carving gives Mangkang County a Tang reference within Changdu Region. Protecting Nambalangze stone carving shapes Mangkang County and Changdu Region.

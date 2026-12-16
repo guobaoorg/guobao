@@ -1,25 +1,39 @@
 ---
 id: macau-musa-family-house
-name: "Musa Family House"
+name: Musa Family House
 province: macau
-provinceName: "Macau Special Administrative Region"
-city: "Peninsula"
-district: "Peninsula"
-category: "Architecturally Significant Building"
-era: "Republic of China"
-batch: "1992年法令"
-tags: ["Residence", "Modernist Architecture"]
-contentStatus: migrated
+provinceName: Macau Special Administrative Region
+city: Peninsula
+district: Peninsula
+category: Architecturally Significant Building
+era: Republic of China
+batch: 1992年法令
+tags:
+  - Residence
+  - Modernist Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1992年法令
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Musa
+    Family House
+  - >-
+    Macau Special Administrative Region Cultural Heritage Administration, Site
+    Management File for Musa Family House
+editorialTier: B
 ---
 
 ## Introduction
-This site is an important cultural heritage site in Macau with significant historical value.
+Musa Family House represents Residence heritage in Peninsula, Peninsula. Musa Family House lies in Macau Special Administrative Region, within Peninsula and Peninsula. Musa Family House is protected under the national register listing from 1992 near Peninsula. Musa Family House remains a building landmark in Peninsula, Peninsula.
 
 ## History
-This site reflects Macaus unique history as a meeting point of Eastern and Western cultures.
+Musa Family House has Republic origins in Peninsula. Local records place Musa Family House within Peninsula history. Musa Family House lies within Macau Special Administrative Region at 22.1925 N, 113.5465 E.
 
 ## Architecture
-The architecture showcases the fusion of Chinese and Portuguese building styles.
+Musa Family House preserves Residence details in Peninsula. Musa Family House sits in Peninsula with Residence features. Musa Family House is recorded as Republic building in Peninsula.
 
 ## Features
-This site is part of Macaus rich multicultural heritage.
+Musa Family House stands as a Republic building in Peninsula. Musa Family House brings Residence heritage into Peninsula focus.

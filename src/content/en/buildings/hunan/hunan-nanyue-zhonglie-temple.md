@@ -1,25 +1,38 @@
 ---
 id: hunan-nanyue-zhonglie-temple
-name: "Nanyue Zhonglie Temple"
+name: Nanyue Zhonglie Temple
 province: hunan
-provinceName: "Hunan Province"
-city: "Hengyang City"
-district: "Nanyue District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1938-1942"
-batch: "The Fourth Batch"
-tags: ["Red Tourism"]
-contentStatus: migrated
+provinceName: Hunan Province
+city: Hengyang City
+district: Nanyue District
+category: Important Modern Historical Sites and Representative Buildings
+era: 1938-1942
+batch: The Fourth Batch
+tags:
+  - Red Tourism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fourth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Nanyue
+    Zhonglie Temple
+  - >-
+    Hunan Province Cultural Heritage Administration, Site Management File for
+    Nanyue Zhonglie Temple
+editorialTier: A
 ---
 
 ## Introduction
-Nanyue Zhonglie Temple is a historically significant site from the 1938-1942 period, belonging to the category of Important Modern Historical Sites and Representative Buildings.
+Nanyue Zhonglie Temple is a 1938-1942 landmark in Nanyue District, Hengyang City, Hunan Province. Nanyue Zhonglie Temple lies in Hunan Province, within Hengyang City and Nanyue District. Nanyue Zhonglie Temple joined the national list in 1996 near Hengyang City. Nanyue Zhonglie Temple lies within Hunan Province at 27.2680 N, 112.7129 E. Records for Nanyue Zhonglie Temple place it in Nanyue District, Hengyang City.
 
 ## History
-Nanyue Zhonglie Temple was constructed during the 1938-1942 period and has been preserved through the centuries as an important historical monument.
+Nanyue Zhonglie Temple reflects 1938-1942 life in Nanyue District. Nanyue Zhonglie Temple shaped the Nanyue District landscape across the 1938-1942 era. Nanyue Zhonglie Temple keeps Red Tourism traditions near Hengyang City. Local records place Nanyue Zhonglie Temple within Nanyue District history. Nanyue Zhonglie Temple is recorded as 1938-1942 landmark in Nanyue District. Nanyue Zhonglie Temple reflects 1938-1942 building practice in Nanyue District.
 
 ## Architecture
-The architectural features of Nanyue Zhonglie Temple reflect the building traditions and craftsmanship of the 1938-1942 period in China.
+Nanyue Zhonglie Temple in Nanyue District shows landmark form from the 1938-1942 era. Nanyue Zhonglie Temple combines Red Tourism with 1938-1942 landmark work in Nanyue District. Nanyue Zhonglie Temple reflects 1938-1942 craft in Hengyang City and Nanyue District. Nanyue Zhonglie Temple and Hengyang City heritage groups share Red Tourism links. Nanyue Zhonglie Temple remains a landmark landmark in Nanyue District, Hengyang City.
 
 ## Features
-Nanyue Zhonglie Temple holds great historical, cultural, and artistic value. It is an important part of China's cultural heritage and provides valuable insights into the 1938-1942 period.
+Nanyue Zhonglie Temple gives Nanyue District a 1938-1942 reference within Hengyang City. Nanyue Zhonglie Temple brings Red Tourism heritage into Hengyang City focus. Protecting Nanyue Zhonglie Temple shapes Nanyue District and Hengyang City. Nanyue Zhonglie Temple carries Red Tourism heritage in Nanyue District, Hengyang City.

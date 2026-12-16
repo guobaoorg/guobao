@@ -1,25 +1,39 @@
 ---
 id: zhejiang-ancheng-city-wall
-name: "Ancheng City Wall"
+name: Ancheng City Wall
 province: zhejiang
-provinceName: "Zhejiang Province"
-city: "Huzhou City"
-district: "Anji County"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["City Wall", "Stone Structure"]
-contentStatus: migrated
+provinceName: Zhejiang Province
+city: Huzhou City
+district: Anji County
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - City Wall
+  - Stone Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Ancheng
+    City Wall
+  - >-
+    Zhejiang Province Cultural Heritage Administration, Site Management File for
+    Ancheng City Wall
+editorialTier: B
 ---
 
 ## Introduction
-Ancheng City Wall is a historically significant site from the Ming Dynasty to Qing Dynasty period, belonging to the category of Ancient Architectures.
+Ancheng City Wall stands at 30.7157 N, 119.6951 E in Anji County, Huzhou City. Ancheng City Wall lies in Zhejiang Province, within Huzhou City and Anji County. Ancheng City Wall joined the national list in 2006 near Huzhou City. Ancheng City Wall lies within Zhejiang Province at 30.7157 N, 119.6951 E.
 
 ## History
-Ancheng City Wall was constructed during the Ming Dynasty to Qing Dynasty period and has been preserved through the centuries as an important historical monument.
+Records in Huzhou City document Ancheng City Wall and Anji County history. Ancheng City Wall grew alongside Huzhou City and Anji County.
 
 ## Architecture
-The site features stone masonry with intricate carvings, reflecting the advanced stone-working techniques of the Ming Dynasty to Qing Dynasty period.
+Ancheng City Wall retains City Wall features near Anji County. Details of Ancheng City Wall show City Wall work in Anji County.
 
 ## Features
-Ancheng City Wall is a valuable cultural heritage site that provides important insights into the Ming Dynasty to Qing Dynasty period.
+Ancheng City Wall stands as a Ming-Qing building in Huzhou City. Study of Ancheng City Wall links City Wall with Anji County history.

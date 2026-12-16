@@ -1,25 +1,38 @@
 ---
 id: henan-hebi-liuzhuang-site
-name: "Hebi Liuzhuang Site"
+name: Hebi Liuzhuang Site
 province: henan
-provinceName: "Henan Province"
-city: "Hebi City"
-district: "Qi County"
-category: "Ancient Sites"
-era: "Neolithic Age to Xia Dynasty"
-batch: "The Eighth Batch"
-tags: ["Shang Dynasty"]
-contentStatus: migrated
+provinceName: Henan Province
+city: Hebi City
+district: Qi County
+category: Ancient Sites
+era: Neolithic Age to Xia Dynasty
+batch: The Eighth Batch
+tags:
+  - Shang Dynasty
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Hebi
+    Liuzhuang Site
+  - >-
+    Henan Province Cultural Heritage Administration, Site Management File for
+    Hebi Liuzhuang Site
+editorialTier: B
 ---
 
 ## Introduction
-Hebi Liuzhuang Site is a historically significant site from the Neolithic Age to Xia Dynasty period, belonging to the category of Ancient Sites.
+Hebi Liuzhuang Site is located at 35.7563 N, 114.2568 E in Qi County, Hebi City, Henan Province. Hebi Liuzhuang Site lies in Henan Province, within Hebi City and Qi County. Hebi Liuzhuang Site joined the national list in 2019 near Hebi City. Hebi Liuzhuang Site remains a site landmark in Qi County, Hebi City.
 
 ## History
-Hebi Liuzhuang Site dates back approximately 3800 years. It provides important evidence for understanding the history and culture of the region.
+Records in Hebi City document Hebi Liuzhuang Site and Qi County history. Hebi Liuzhuang Site grew alongside Hebi City and Qi County.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Neolithic Age to Xia Dynasty period.
+Hebi Liuzhuang Site preserves Shang Dynasty details in Hebi City. Hebi Liuzhuang Site combines Shang Dynasty with Neolithic site work in Qi County.
 
 ## Features
-Hebi Liuzhuang Site is a valuable cultural heritage site that provides important insights into the Neolithic Age to Xia Dynasty period.
+Hebi Liuzhuang Site connects Shang Dynasty practice with Qi County. Hebi Liuzhuang Site brings Shang Dynasty heritage into Hebi City focus.

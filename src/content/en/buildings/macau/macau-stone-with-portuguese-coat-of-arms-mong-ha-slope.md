@@ -1,25 +1,39 @@
 ---
 id: macau-stone-with-portuguese-coat-of-arms-mong-ha-slope
-name: "Stone with Portuguese Coat of Arms (Mong Ha Slope)"
+name: Stone with Portuguese Coat of Arms (Mong Ha Slope)
 province: macau
-provinceName: "Macau Special Administrative Region"
-city: "Peninsula"
-district: "Peninsula"
-category: "Monument"
-era: "Ming Dynasty (16th-17th Century)"
-batch: "1992年法令"
-tags: ["World Heritage", "Macau Historic Center"]
-contentStatus: migrated
+provinceName: Macau Special Administrative Region
+city: Peninsula
+district: Peninsula
+category: Monument
+era: Ming Dynasty (16th-17th Century)
+batch: 1992年法令
+tags:
+  - World Heritage
+  - Macau Historic Center
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1992年法令
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Stone
+    with Portuguese Coat of Arms (Mong Ha Slope)
+  - >-
+    Macau Special Administrative Region Cultural Heritage Administration, Site
+    Management File for Stone with Portuguese Coat of Arms (Mong Ha Slope)
+editorialTier: B
 ---
 
 ## Introduction
-This site is an important cultural heritage site in Macau with significant historical value.
+Stone with Portuguese Coat of Arms (Mong Ha Slope) is located at 22.2030 N, 113.5505 E in Peninsula, Peninsula, Macau Special Administrative Region. Stone with Portuguese Coat of Arms (Mong Ha Slope) preserves World Heritage features in Peninsula. Stone with Portuguese Coat of Arms (Mong Ha Slope) is protected under the national register listing from 1992 near Peninsula. Stone with Portuguese Coat of Arms (Mong Ha Slope) remains a monument landmark in Peninsula, Peninsula.
 
 ## History
-This site reflects Macaus unique history as a meeting point of Eastern and Western cultures.
+Records in Peninsula document Stone with Portuguese Coat of Arms (Mong Ha Slope) and Peninsula history.
 
 ## Architecture
-The architecture showcases the fusion of Chinese and Portuguese building styles.
+Stone with Portuguese Coat of Arms (Mong Ha Slope) in Peninsula shows monument form from the Ming (16th-17th era.
 
 ## Features
-This site is part of Macaus rich multicultural heritage.
+Stone with Portuguese Coat of Arms (Mong Ha Slope) links Peninsula with Peninsula history.

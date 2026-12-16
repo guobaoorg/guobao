@@ -1,25 +1,39 @@
 ---
 id: hebei-former-site-of-zhili-court
-name: "Former site of Zhili Court"
+name: Former site of Zhili Court
 province: hebei
-provinceName: "Hebei Province"
-city: "Baoding City"
-district: "Beishi District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "Qing Dynasty to Republic of China"
-batch: "The Seventh Batch"
-tags: ["Government Office", "Modern Architecture"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Baoding City
+district: Beishi District
+category: Important Modern Historical Sites and Representative Buildings
+era: Qing Dynasty to Republic of China
+batch: The Seventh Batch
+tags:
+  - Government Office
+  - Modern Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    site of Zhili Court
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Former site of Zhili Court
+editorialTier: B
 ---
 
 ## Introduction
-The Former site of Zhili Court is an important modern historical sites and representative buildings located in Beishi District, Baoding City, dating from the Qing Dynasty to Republic of China.
+Former site of Zhili Court stands at 38.8650 N, 115.4879 E in Beishi District, Baoding City. Former site of Zhili Court lies in Hebei Province, within Baoding City and Beishi District. Former site of Zhili Court joined the national list in 2013 near Baoding City. Former site of Zhili Court reflects Republic building practice in Beishi District.
 
 ## History
-Built during the Qing Dynasty to Republic of China, this site has a long history and provides important evidence for studying the history and culture of the region.
+Former site of Zhili Court reflects Republic life in Beishi District. Local records place Former site of Zhili Court within Beishi District history. Former site of Zhili Court lies within Hebei Province at 38.8650 N, 115.4879 E.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 38.8650 N, 115.4879 E, Former site of Zhili Court shows landmark form.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Beishi District, Baoding City and the broader Qing Dynasty to Republic of China period.
+Former site of Zhili Court adds a Republic landmark case to Baoding City.

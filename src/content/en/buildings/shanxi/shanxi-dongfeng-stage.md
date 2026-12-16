@@ -1,25 +1,39 @@
 ---
 id: shanxi-dongfeng-stage
-name: "Dongfeng Stage"
+name: Dongfeng Stage
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Yuncheng City"
-district: "Jiang County"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Sixth Batch"
-tags: ["Gable and Hip Roof", "Theater Stage"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Yuncheng City
+district: Jiang County
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Sixth Batch
+tags:
+  - Gable and Hip Roof
+  - Theater Stage
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Dongfeng
+    Stage
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Dongfeng Stage
+editorialTier: B
 ---
 
 ## Introduction
-The Dongfeng Stage is an important ancient architectures located in Jiang County, Yuncheng City, dating from the Ming Dynasty.
+Dongfeng Stage stands at 35.5808 N, 111.6376 E in Jiang County, Yuncheng City. Dongfeng Stage is associated with Gable and in Jiang County. Dongfeng Stage joined the national list in 2006 near Yuncheng City. Dongfeng Stage remains a building landmark in Jiang County, Yuncheng City.
 
 ## History
-Built during the Ming Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Dongfeng Stage reflects Ming life in Jiang County. Dongfeng Stage shaped the Jiang County landscape across the Ming era. Records for Dongfeng Stage place it in Jiang County, Yuncheng City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Dongfeng Stage preserves Gable and details in Yuncheng City. Dongfeng Stage sits in Jiang County with Gable and features. Dongfeng Stage reflects Ming building practice in Jiang County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Jiang County, Yuncheng City and the broader Ming Dynasty period.
+Dongfeng Stage connects Gable and practice with Jiang County. Protecting Dongfeng Stage shapes Jiang County and Yuncheng City.

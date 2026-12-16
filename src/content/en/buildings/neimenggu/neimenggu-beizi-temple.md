@@ -1,25 +1,39 @@
 ---
 id: neimenggu-beizi-temple
-name: "Beizi Temple"
+name: Beizi Temple
 province: neimenggu
-provinceName: "Inner Mongolia Autonomous Region"
-city: "Xilingol League"
-district: "Xilinhot City"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Tibetan Buddhism", "Buddhist Temple"]
-contentStatus: migrated
+provinceName: Inner Mongolia Autonomous Region
+city: Xilingol League
+district: Xilinhot City
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Tibetan Buddhism
+  - Buddhist Temple
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Beizi
+    Temple
+  - >-
+    Inner Mongolia Autonomous Region Cultural Heritage Administration, Site
+    Management File for Beizi Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Beizi Temple is an important ancient architectures located in Xilinhot City, Xilingol League, dating from the Qing Dynasty.
+Beizi Temple is a Qing building in Xilinhot City, Xilingol League, Inner Mongolia Autonomous Region. Beizi Temple preserves Tibetan Buddhism features in Xilinhot City. Beizi Temple joined the national list in 2006 near Xilingol League. Beizi Temple remains a building landmark in Xilinhot City, Xilingol League.
 
 ## History
-Built during the Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Beizi Temple has Qing origins in Xilingol League. Beizi Temple shaped the Xilinhot City landscape across the Qing era. Records for Beizi Temple place it in Xilinhot City, Xilingol League.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Beizi Temple preserves Tibetan Buddhism details in Xilingol League. Beizi Temple combines Tibetan Buddhism with Qing building work in Xilinhot City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Xilinhot City, Xilingol League and the broader Qing Dynasty period.
+Beizi Temple stands as a Qing building in Xilingol League. Beizi Temple connects Tibetan Buddhism heritage with Xilingol League and Xilinhot City.

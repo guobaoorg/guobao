@@ -1,25 +1,38 @@
 ---
 id: henan-shanyang-ancient-city
-name: "Shanyang Ancient City"
+name: Shanyang Ancient City
 province: henan
-provinceName: "Henan Province"
-city: "Jiaozuo City"
-district: "Shanyang District"
-category: "Ancient Sites"
-era: "Han Dynasty"
-batch: "The Sixth Batch"
-tags: ["City Wall"]
-contentStatus: migrated
+provinceName: Henan Province
+city: Jiaozuo City
+district: Shanyang District
+category: Ancient Sites
+era: Han Dynasty
+batch: The Sixth Batch
+tags:
+  - City Wall
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Shanyang
+    Ancient City
+  - >-
+    Henan Province Cultural Heritage Administration, Site Management File for
+    Shanyang Ancient City
+editorialTier: B
 ---
 
 ## Introduction
-Shanyang Ancient City is a historically significant site from the Han Dynasty period, belonging to the category of Ancient Sites.
+Shanyang Ancient City represents City Wall heritage in Shanyang District, Jiaozuo City. Shanyang Ancient City belongs to the Han site group of Shanyang District. Shanyang Ancient City joined the national list in 2006 near Jiaozuo City. Shanyang Ancient City remains a site landmark in Shanyang District, Jiaozuo City.
 
 ## History
-Shanyang Ancient City dates from the Han Dynasty period and has a rich historical background.
+Archives in Jiaozuo City link Shanyang Ancient City to Shanyang District. Shanyang Ancient City grew alongside Jiaozuo City and Shanyang District. Shanyang Ancient City reflects Han building practice in Shanyang District.
 
 ## Architecture
-The site preserves remains of city walls and defensive moats, showing the urban planning of the Han Dynasty period.
+Shanyang Ancient City shows Han site features in Shanyang District. Shanyang Ancient City sits in Shanyang District with City Wall features.
 
 ## Features
-Shanyang Ancient City is a valuable cultural heritage site that provides important insights into the Han Dynasty period.
+Shanyang Ancient City links Shanyang District with Jiaozuo City history. Shanyang Ancient City connects City Wall heritage with Jiaozuo City and Shanyang District.

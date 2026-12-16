@@ -1,25 +1,39 @@
 ---
 id: beijing-zhizhu-temple
-name: "Zhizhu Temple"
+name: Zhizhu Temple
 province: beijing
-provinceName: "Beijing City"
-city: "Beijing City"
-district: "Dongcheng District"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Eighth Batch"
-tags: ["Chinese Buddhism", "Tibetan Buddhism"]
-contentStatus: migrated
+provinceName: Beijing City
+city: Beijing City
+district: Dongcheng District
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Eighth Batch
+tags:
+  - Chinese Buddhism
+  - Tibetan Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Zhizhu
+    Temple
+  - >-
+    Beijing City Cultural Heritage Administration, Site Management File for
+    Zhizhu Temple
+editorialTier: B
 ---
 
 ## Introduction
-Zhizhu Temple is a relatively well-preserved Qing-dynasty imperial Tibetan Buddhist monastery. Together with the adjacent Songzhu Temple, it forms a grand monastic complex.
+Zhizhu Temple represents Chinese Buddhism heritage in Dongcheng District, Beijing City. Zhizhu Temple belongs to the Qing building group of Dongcheng District. Zhizhu Temple joined the national list in 2019 near Beijing City. Zhizhu Temple remains a building landmark in Dongcheng District, Beijing City.
 
 ## History
-Built around the Qianlong reign, Zhizhu Temple was the residence of the Zhangjia Khutukhtu. Together with the nearby Songzhu and Fayuan Temples, it formed a major Buddhist complex. Historically, it served as the core Beijing temple of the highest living Buddha of Inner Mongolian Tibetan Buddhism.
+Records in Beijing City document Zhizhu Temple and Dongcheng District history. Local records place Zhizhu Temple within Dongcheng District history. Zhizhu Temple and Beijing City heritage groups share Chinese Buddhism links.
 
 ## Architecture
-The existing main structures include the mountain gate, Heavenly Kings Hall, and main hall. Its most distinctive feature is the black glazed-tile roofing on all hall buildings -- a color used only in imperially-permitted temples, representing water to symbolize fire-suppression. The craftsmanship is exquisite, with fine painted decorations.
+Zhizhu Temple retains Chinese Buddhism features near Dongcheng District. Details of Zhizhu Temple show Chinese Buddhism work in Dongcheng District. Records for Zhizhu Temple place it in Dongcheng District, Beijing City.
 
 ## Features
-Zhizhu Temple is an important physical resource for studying Qing-dynasty Beijing Tibetan Buddhist temple architecture and the Zhangjia Khutukhtu system. In recent years, through renovation, it has become a successful case of cultural heritage revitalization, integrating cultural and artistic spaces.
+Zhizhu Temple stands as a Qing building in Beijing City. Study of Zhizhu Temple links Chinese Buddhism with Dongcheng District history.

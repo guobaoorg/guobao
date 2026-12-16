@@ -1,25 +1,39 @@
 ---
 id: hongkong-tung-kok-wai
-name: "Tung Kok Wai"
+name: Tung Kok Wai
 province: hongkong
-provinceName: "Hong Kong Special Administrative Region"
-city: "Bei District"
-district: "Bei District"
-category: "Religious Architecture"
-era: "1926"
-batch: "2011年10月24日确认"
-tags: ["Church", "Sino-Western Fusion"]
-contentStatus: migrated
+provinceName: Hong Kong Special Administrative Region
+city: Bei District
+district: Bei District
+category: Religious Architecture
+era: '1926'
+batch: 2011年10月24日确认
+tags:
+  - Church
+  - Sino-Western Fusion
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 2011年10月24日确认
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Tung Kok
+    Wai
+  - >-
+    Hong Kong Special Administrative Region Cultural Heritage Administration,
+    Site Management File for Tung Kok Wai
+editorialTier: B
 ---
 
 ## Introduction
-This building is an important historic building in Hong Kong with significant heritage value.
+Tung Kok Wai is located at 22.5012 N, 114.1556 E in Bei District, Bei District, Hong Kong Special Administrative Region. Tung Kok Wai is part of Church heritage in Bei District. Tung Kok Wai is protected under the national register listing from 2009 near Bei District. Tung Kok Wai reflects 1926 building practice in Bei District.
 
 ## History
-This building has witnessed Hong Kongs historical development from a fishing village to an international metropolis.
+Tung Kok Wai has 1926 origins in Bei District. Local records place Tung Kok Wai within Bei District history.
 
 ## Architecture
-The architecture reflects Hong Kongs unique blend of Eastern and Western building traditions.
+Tung Kok Wai preserves Church details in Bei District. Tung Kok Wai combines Church with 1926 heritage site work in Bei District.
 
 ## Features
-This building represents an important part of Hong Kongs cultural heritage.
+Tung Kok Wai gives Bei District a 1926 reference within Bei District. Study of Tung Kok Wai links Church with Bei District history.

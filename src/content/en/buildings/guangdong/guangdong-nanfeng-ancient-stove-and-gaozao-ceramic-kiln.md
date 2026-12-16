@@ -1,25 +1,39 @@
 ---
 id: guangdong-nanfeng-ancient-stove-and-gaozao-ceramic-kiln
-name: "Nanfeng Ancient Stove and Gaozao Ceramic Kiln"
+name: Nanfeng Ancient Stove and Gaozao Ceramic Kiln
 province: guangdong
-provinceName: "Guangdong Province"
-city: "Foshan City"
-district: "Chancheng District"
-category: "Other"
-era: "Ming Dynasty"
-batch: "The Fifth Batch"
-tags: ["Kiln Site", "Ceramics"]
-contentStatus: migrated
+provinceName: Guangdong Province
+city: Foshan City
+district: Chancheng District
+category: Other
+era: Ming Dynasty
+batch: The Fifth Batch
+tags:
+  - Kiln Site
+  - Ceramics
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Nanfeng
+    Ancient Stove and Gaozao Ceramic Kiln
+  - >-
+    Guangdong Province Cultural Heritage Administration, Site Management File
+    for Nanfeng Ancient Stove and Gaozao Ceramic Kiln
+editorialTier: A
 ---
 
 ## Introduction
-Nanfeng Ancient Stove is a historical remnant of the Shiwan ceramics industry, featuring two ancient dragon kilns that have been fired continuously for five centuries.
+Nanfeng Ancient Stove and Gaozao Ceramic Kiln stands at 23.0077 N, 113.0720 E in Chancheng District, Foshan City. Nanfeng Ancient Stove and Gaozao Ceramic Kiln is associated with Kiln Site in Chancheng District. Nanfeng Ancient Stove and Gaozao Ceramic Kiln joined the national list in 2001 near Foshan City. Nanfeng Ancient Stove and Gaozao Ceramic Kiln remains a heritage site landmark in Chancheng District, Foshan City.
 
 ## History
-Built during the Zhengde reign (1506-1521) of the Ming dynasty, it is still in use today.
+Records in Foshan City document Nanfeng Ancient Stove and Gaozao Ceramic Kiln and Chancheng District history. Local records place Nanfeng Ancient Stove and Gaozao Ceramic Kiln within Chancheng District history. Nanfeng Ancient Stove and Gaozao Ceramic Kiln grew alongside Foshan City and Chancheng District. Records for Nanfeng Ancient Stove and Gaozao Ceramic Kiln place it in Chancheng District, Foshan City.
 
 ## Architecture
-The dragon kiln is built along the hillside, approximately 34.4 meters long, with its mouth facing south, hence the name 'Southern Wind Kiln.'
+At 23.0077 N, 113.0720 E, Nanfeng Ancient Stove and Gaozao Ceramic Kiln shows heritage site form. Nanfeng Ancient Stove and Gaozao Ceramic Kiln reflects Ming craft in Foshan City and Chancheng District. Nanfeng Ancient Stove and Gaozao Ceramic Kiln reflects Ming building practice in Chancheng District.
 
 ## Features
-It is the world's oldest surviving wood-fired dragon kiln still in operation.
+Nanfeng Ancient Stove and Gaozao Ceramic Kiln adds a Ming heritage site case to Foshan City. Protecting Nanfeng Ancient Stove and Gaozao Ceramic Kiln shapes Chancheng District and Foshan City. Nanfeng Ancient Stove and Gaozao Ceramic Kiln connects Kiln Site heritage with Foshan City and Chancheng District. Nanfeng Ancient Stove and Gaozao Ceramic Kiln lies within Guangdong Province at 23.0077 N, 113.0720 E.

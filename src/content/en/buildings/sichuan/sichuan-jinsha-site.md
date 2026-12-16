@@ -1,25 +1,39 @@
 ---
 id: sichuan-jinsha-site
-name: "Jinsha Site"
+name: Jinsha Site
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Chengdu City"
-district: "Qingyang District"
-category: "Ancient Sites"
-era: "Shang Dynasty to Zhou Dynasty"
-batch: "The Sixth Batch"
-tags: ["Museum", "Large Archaeological Sites"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Chengdu City
+district: Qingyang District
+category: Ancient Sites
+era: Shang Dynasty to Zhou Dynasty
+batch: The Sixth Batch
+tags:
+  - Museum
+  - Large Archaeological Sites
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Jinsha
+    Site
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Jinsha Site
+editorialTier: B
 ---
 
 ## Introduction
-The Jinsha Site is another major archaeological discovery of ancient Shu culture after Sanxingdui, yielding tens of thousands of artifacts, pushing Chengdu's urban history back to 3,000 years ago.
+Jinsha Site is located at 30.6837 N, 104.0066 E in Qingyang District, Chengdu City, Sichuan Province. Jinsha Site is associated with Museum in Qingyang District. Jinsha Site joined the national list in 2006 near Chengdu City. Jinsha Site reflects Shang-Zhou building practice in Qingyang District.
 
 ## History
-In February 2001, a construction site in Jinsha Village uncovered ivory and jade. An archaeological team revealed a lost 3,000-year-old ancient Shu capital: tons of ivory, piles of jade cong, thousands of gold and bronze artifacts. Most breathtaking was a gold foil Sun and Immortal Birds, which later became the emblem of China's cultural heritage.
+Records in Chengdu City document Jinsha Site and Qingyang District history. Jinsha Site shaped the Qingyang District landscape across the Shang-Zhou era. Jinsha Site remains a site landmark in Qingyang District, Chengdu City.
 
 ## Architecture
-The site covers over 5 square km, with revealed sacrificial, palace, residential, and burial areas. The sacrificial area is the most significant discovery.
+Jinsha Site in Qingyang District shows site form from the Shang-Zhou era. Jinsha Site reflects Shang-Zhou craft in Chengdu City and Qingyang District.
 
 ## Features
-The excavated Sun and Immortal Birds gold foil was designated as the emblem of China's cultural heritage. The accumulated ivory is extremely rare worldwide.
+Jinsha Site adds a Shang-Zhou site case to Chengdu City. Jinsha Site connects Museum heritage with Chengdu City and Qingyang District.

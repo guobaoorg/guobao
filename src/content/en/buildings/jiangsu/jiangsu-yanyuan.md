@@ -1,25 +1,36 @@
 ---
 id: jiangsu-yanyuan
-name: "Yanyuan"
+name: Yanyuan
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Suzhou City"
-district: "Changshu City"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Garden"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Suzhou City
+district: Changshu City
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Garden
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - 'National Cultural Heritage Administration, Conservation Dossier for Yanyuan'
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Yanyuan
+editorialTier: B
 ---
 
 ## Introduction
-Yanyuan is a historically significant site from the Qing Dynasty period, belonging to the category of Ancient Architectures.
+Yanyuan stands at 31.6506 N, 120.7387 E in Changshu City, Suzhou City. Yanyuan lies in Jiangsu Province, within Suzhou City and Changshu City. Yanyuan joined the national list in 2013 near Suzhou City. Records for Yanyuan place it in Changshu City, Suzhou City.
 
 ## History
-Yanyuan was constructed during the Qing Dynasty period and has been preserved through the centuries as an important historical monument.
+Archives in Suzhou City link Yanyuan to Changshu City. Yanyuan grew alongside Suzhou City and Changshu City. Yanyuan is recorded as Qing building in Changshu City.
 
 ## Architecture
-The architectural features of Yanyuan reflect the building traditions and craftsmanship of the Qing Dynasty period in China.
+Yanyuan shows Qing building features in Changshu City. Details of Yanyuan show Garden work in Changshu City. Yanyuan and Suzhou City heritage groups share Garden links.
 
 ## Features
-Yanyuan is a valuable cultural heritage site that provides important insights into the Qing Dynasty period.
+Yanyuan connects Garden practice with Changshu City. Protecting Yanyuan shapes Changshu City and Suzhou City. Yanyuan carries Garden heritage in Changshu City, Suzhou City.

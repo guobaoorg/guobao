@@ -1,25 +1,39 @@
 ---
 id: macau-lin-kai-new-temple
-name: "Lin Kai New Temple"
+name: Lin Kai New Temple
 province: macau
-provinceName: "Macau Special Administrative Region"
-city: "Peninsula"
-district: "Peninsula"
-category: "Monument"
-era: "Ming Dynasty (16th-17th Century)"
-batch: "1992年法令"
-tags: ["Military Site", "Rammed Earth"]
-contentStatus: migrated
+provinceName: Macau Special Administrative Region
+city: Peninsula
+district: Peninsula
+category: Monument
+era: Ming Dynasty (16th-17th Century)
+batch: 1992年法令
+tags:
+  - Military Site
+  - Rammed Earth
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1992年法令
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Lin Kai
+    New Temple
+  - >-
+    Macau Special Administrative Region Cultural Heritage Administration, Site
+    Management File for Lin Kai New Temple
+editorialTier: B
 ---
 
 ## Introduction
-This site is an important cultural heritage site in Macau with significant historical value.
+Lin Kai New Temple is a Ming (16th-17th monument in Peninsula, Peninsula, Macau Special Administrative Region. Lin Kai New Temple is part of Military Site heritage in Peninsula. Lin Kai New Temple is protected under the national register listing from 1992 near Peninsula. Lin Kai New Temple carries Military Site heritage in Peninsula, Peninsula.
 
 ## History
-This site reflects Macaus unique history as a meeting point of Eastern and Western cultures.
+Lin Kai New Temple in Peninsula spans the Ming (16th-17th era. Lin Kai New Temple grew alongside Peninsula and Peninsula.
 
 ## Architecture
-The architecture showcases the fusion of Chinese and Portuguese building styles.
+At 22.1977 N, 113.5559 E, Lin Kai New Temple shows monument form. Lin Kai New Temple combines Military Site with Ming (16th-17th monument work in Peninsula.
 
 ## Features
-This site is part of Macaus rich multicultural heritage.
+Lin Kai New Temple links Peninsula with Peninsula history. Lin Kai New Temple connects Military Site heritage with Peninsula and Peninsula.

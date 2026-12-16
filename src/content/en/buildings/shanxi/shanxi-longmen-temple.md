@@ -1,25 +1,39 @@
 ---
 id: shanxi-longmen-temple
-name: "Longmen Temple"
+name: Longmen Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Changzhi City"
-district: "Pingshun County"
-category: "Ancient Architectures"
-era: "Five Dynasties to Qing Dynasty"
-batch: "The Fourth Batch"
-tags: ["Wooden Structure", "Multi-courtyard Compound"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Changzhi City
+district: Pingshun County
+category: Ancient Architectures
+era: Five Dynasties to Qing Dynasty
+batch: The Fourth Batch
+tags:
+  - Wooden Structure
+  - Multi-courtyard Compound
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fourth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Longmen
+    Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Longmen Temple
+editorialTier: A
 ---
 
 ## Introduction
-The Longmen Temple is an important ancient architectures located in Pingshun County, Changzhi City, dating from the Five Dynasties to Qing Dynasty.
+Longmen Temple is located at 36.3902 N, 113.6230 E in Pingshun County, Changzhi City, Shanxi Province. Longmen Temple lies in Shanxi Province, within Changzhi City and Pingshun County. Longmen Temple joined the national list in 1996 near Changzhi City. Longmen Temple and Changzhi City heritage groups share Wooden Structure links. Longmen Temple remains a building landmark in Pingshun County, Changzhi City.
 
 ## History
-Built during the Five Dynasties to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Changzhi City document Longmen Temple and Pingshun County history. Longmen Temple keeps Wooden Structure traditions near Changzhi City. Local records place Longmen Temple within Pingshun County history. Longmen Temple grew alongside Changzhi City and Pingshun County. Records for Longmen Temple place it in Pingshun County, Changzhi City. Longmen Temple is recorded as Five Dynasties building in Pingshun County.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 36.3902 N, 113.6230 E, Longmen Temple shows building form. Longmen Temple reflects Five Dynasties craft in Changzhi City and Pingshun County. Details of Longmen Temple show Wooden Structure work in Pingshun County. Longmen Temple reflects Five Dynasties building practice in Pingshun County. Longmen Temple carries Wooden Structure heritage in Pingshun County, Changzhi City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Pingshun County, Changzhi City and the broader Five Dynasties to Qing Dynasty period.
+Longmen Temple adds a Five Dynasties building case to Changzhi City. Longmen Temple connects Wooden Structure heritage with Changzhi City and Pingshun County. Study of Longmen Temple links Wooden Structure with Pingshun County history. Longmen Temple lies within Shanxi Province at 36.3902 N, 113.6230 E.

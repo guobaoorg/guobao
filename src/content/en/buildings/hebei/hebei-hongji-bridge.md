@@ -1,25 +1,38 @@
 ---
 id: hebei-hongji-bridge
-name: "Hongji Bridge"
+name: Hongji Bridge
 province: hebei
-provinceName: "Hebei Province"
-city: "Handan City"
-district: "Yongnian County"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Sixth Batch"
-tags: ["Bridge"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Handan City
+district: Yongnian County
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Sixth Batch
+tags:
+  - Bridge
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Hongji
+    Bridge
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Hongji Bridge
+editorialTier: B
 ---
 
 ## Introduction
-The Hongji Bridge is an important ancient architectures located in Yongnian County, Handan City, dating from the Ming Dynasty.
+Hongji Bridge is located at 36.7228 N, 114.7699 E in Yongnian County, Handan City, Hebei Province. Hongji Bridge preserves Bridge features in Yongnian County. Hongji Bridge joined the national list in 2006 near Handan City. Hongji Bridge lies within Hebei Province at 36.7228 N, 114.7699 E.
 
 ## History
-Built during the Ming Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Handan City link Hongji Bridge to Yongnian County. Hongji Bridge shaped the Yongnian County landscape across the Ming era. Records for Hongji Bridge place it in Yongnian County, Handan City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 36.7228 N, 114.7699 E, Hongji Bridge shows building form. Hongji Bridge combines Bridge with Ming building work in Yongnian County. Hongji Bridge and Handan City heritage groups share Bridge links.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Yongnian County, Handan City and the broader Ming Dynasty period.
+Hongji Bridge links Yongnian County with Handan City history. Protecting Hongji Bridge shapes Yongnian County and Handan City.

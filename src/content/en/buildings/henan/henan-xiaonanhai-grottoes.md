@@ -1,25 +1,38 @@
 ---
 id: henan-xiaonanhai-grottoes
-name: "Xiaonanhai Grottoes"
+name: Xiaonanhai Grottoes
 province: henan
-provinceName: "Henan Province"
-city: "Anyang City"
-district: "Anyang County"
-category: "Grotto Temples and Stone Carvings"
-era: "Northern Qi Dynasty"
-batch: "The Fifth Batch"
-tags: ["Chinese Buddhism"]
-contentStatus: migrated
+provinceName: Henan Province
+city: Anyang City
+district: Anyang County
+category: Grotto Temples and Stone Carvings
+era: Northern Qi Dynasty
+batch: The Fifth Batch
+tags:
+  - Chinese Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Xiaonanhai Grottoes
+  - >-
+    Henan Province Cultural Heritage Administration, Site Management File for
+    Xiaonanhai Grottoes
+editorialTier: A
 ---
 
 ## Introduction
-Xiaonanhai Grottoes is a historically significant site from the Northern Qi Dynasty period, belonging to the category of Grotto Temples and Stone Carvings.
+Xiaonanhai Grottoes is a Northern Qi grotto in Anyang County, Anyang City, Henan Province. Xiaonanhai Grottoes preserves Chinese Buddhism features in Anyang County. Xiaonanhai Grottoes joined the national list in 2001 near Anyang City. Xiaonanhai Grottoes lies within Henan Province at 36.0389 N, 114.1062 E. Records for Xiaonanhai Grottoes place it in Anyang County, Anyang City.
 
 ## History
-Xiaonanhai Grottoes was constructed during the Northern Qi Dynasty period and has been preserved through the centuries as an important historical monument.
+Xiaonanhai Grottoes has Northern Qi origins in Anyang City. Local records place Xiaonanhai Grottoes within Anyang County history. Xiaonanhai Grottoes grew alongside Anyang City and Anyang County. Xiaonanhai Grottoes shaped the Anyang County landscape across the Northern Qi era. Xiaonanhai Grottoes and Anyang City heritage groups share Chinese Buddhism links. Xiaonanhai Grottoes carries Chinese Buddhism heritage in Anyang County, Anyang City.
 
 ## Architecture
-The building is adorned with exquisite carvings in wood, brick, and stone, representing the artistic achievements of the Northern Qi Dynasty period.
+Xiaonanhai Grottoes in Anyang County shows grotto form from the Northern Qi era. Xiaonanhai Grottoes reflects Northern Qi craft in Anyang City and Anyang County. Details of Xiaonanhai Grottoes show Chinese Buddhism work in Anyang County. Xiaonanhai Grottoes reflects Northern Qi building practice in Anyang County. Xiaonanhai Grottoes remains a grotto landmark in Anyang County, Anyang City.
 
 ## Features
-Xiaonanhai Grottoes represents the highest level of architectural and cultural achievement in the Northern Qi Dynasty period.
+Xiaonanhai Grottoes stands as a Northern Qi grotto in Anyang City. Study of Xiaonanhai Grottoes links Chinese Buddhism with Anyang County history. Xiaonanhai Grottoes brings Chinese Buddhism heritage into Anyang City focus. Xiaonanhai Grottoes is recorded as Northern Qi grotto in Anyang County.

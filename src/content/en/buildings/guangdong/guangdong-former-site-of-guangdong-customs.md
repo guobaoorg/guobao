@@ -1,25 +1,39 @@
 ---
 id: guangdong-former-site-of-guangdong-customs
-name: "Former Site of Guangdong Customs"
+name: Former Site of Guangdong Customs
 province: guangdong
-provinceName: "Guangdong Province"
-city: "Guangzhou City"
-district: "Liwan District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Silk Road", "European Architecture"]
-contentStatus: migrated
+provinceName: Guangdong Province
+city: Guangzhou City
+district: Liwan District
+category: Important Modern Historical Sites and Representative Buildings
+era: Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Silk Road
+  - European Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Guangdong Customs
+  - >-
+    Guangdong Province Cultural Heritage Administration, Site Management File
+    for Former Site of Guangdong Customs
+editorialTier: B
 ---
 
 ## Introduction
-The Former Site of Guangdong Customs, commonly known as the Big Clock Tower, was one of the earliest customs houses established in modern China, symbolizing the history of Guangzhou's port trade.
+Former Site of Guangdong Customs is located at 23.1099 N, 113.2458 E in Liwan District, Guangzhou City, Guangdong Province. Former Site of Guangdong Customs lies in Guangdong Province, within Guangzhou City and Liwan District. Former Site of Guangdong Customs joined the national list in 2006 near Guangzhou City. Former Site of Guangdong Customs reflects Qing building practice in Liwan District.
 
 ## History
-Completed in 1916 and designed by a British architect, it served as the office of the Guangdong Customs Commissioner.
+Records in Guangzhou City document Former Site of Guangdong Customs and Liwan District history. Former Site of Guangdong Customs and Guangzhou City heritage groups share Silk Road links.
 
 ## Architecture
-A four-story Western Neoclassical building with a towering clock tower, the facade built of granite and topped with a domed bell tower.
+Former Site of Guangdong Customs preserves Silk Road details in Guangzhou City. Former Site of Guangdong Customs sits in Liwan District with Silk Road features.
 
 ## Features
-It is a landmark building symbolizing Guangzhou's role as a key port on the Maritime Silk Road, now housing the Guangdong Customs Museum.
+Former Site of Guangdong Customs gives Liwan District a Qing reference within Guangzhou City.

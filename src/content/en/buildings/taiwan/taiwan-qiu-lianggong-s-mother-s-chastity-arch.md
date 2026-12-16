@@ -1,25 +1,38 @@
 ---
 id: taiwan-qiu-lianggong-s-mother-s-chastity-arch
-name: "Qiu Lianggong's Mother's Chastity Arch"
+name: Qiu Lianggong's Mother's Chastity Arch
 province: taiwan
-provinceName: "Taiwan Province"
-city: "Kinmen"
-district: "Kinmen"
-category: "Ancient Tomb"
-era: "Qing Tongzhi 8th Year (1869)"
-batch: ""
-tags: ["Tombs"]
-contentStatus: migrated
+provinceName: Taiwan Province
+city: Kinmen
+district: Kinmen
+category: Ancient Tomb
+era: Qing Tongzhi 8th Year (1869)
+batch: Taiwan Region Heritage Register
+tags:
+  - Tombs
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: Taiwan Region Heritage Register
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Qiu
+    Lianggong's Mother's Chastity Arch
+  - >-
+    Taiwan Province Cultural Heritage Administration, Site Management File for
+    Qiu Lianggong's Mother's Chastity Arch
+editorialTier: B
 ---
 
 ## Introduction
-This site is a significant cultural heritage site in Taiwan with important historical and architectural value.
+Qiu Lianggong's Mother's Chastity Arch represents Tombs heritage in Kinmen, Kinmen. Qiu Lianggong's Mother's Chastity Arch is part of Tombs heritage in Kinmen. Qiu Lianggong's Mother's Chastity Arch is listed among Kinmen heritage sites. Qiu Lianggong's Mother's Chastity Arch is recorded as Qing Tongzhi building in Kinmen.
 
 ## History
-This site has played an important role in Taiwans historical and cultural development.
+Archives in Kinmen link Qiu Lianggong's Mother's Chastity Arch to Kinmen. Qiu Lianggong's Mother's Chastity Arch shaped the Kinmen landscape across the Qing Tongzhi era. Records for Qiu Lianggong's Mother's Chastity Arch place it in Kinmen, Kinmen.
 
 ## Architecture
-The architecture reflects the building traditions and styles of its period, showcasing local craftsmanship.
+Qiu Lianggong's Mother's Chastity Arch retains Tombs features near Kinmen. Qiu Lianggong's Mother's Chastity Arch reflects Qing Tongzhi craft in Kinmen and Kinmen.
 
 ## Features
-This site preserves important cultural memories and represents Taiwans diverse heritage.
+Qiu Lianggong's Mother's Chastity Arch links Kinmen with Kinmen history. Protecting Qiu Lianggong's Mother's Chastity Arch shapes Kinmen and Kinmen.

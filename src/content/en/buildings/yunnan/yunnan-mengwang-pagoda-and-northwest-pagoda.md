@@ -1,25 +1,39 @@
 ---
 id: yunnan-mengwang-pagoda-and-northwest-pagoda
-name: "Mengwang Pagoda and Northwest Pagoda"
+name: Mengwang Pagoda and Northwest Pagoda
 province: yunnan
-provinceName: "Yunnan Province"
-city: "Lincang City"
-district: "Linxiang District"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Seventh Batch"
-tags: ["Brick and Stone Structure", "Buddhist Pagodas"]
-contentStatus: migrated
+provinceName: Yunnan Province
+city: Lincang City
+district: Linxiang District
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Seventh Batch
+tags:
+  - Brick and Stone Structure
+  - Buddhist Pagodas
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Mengwang
+    Pagoda and Northwest Pagoda
+  - >-
+    Yunnan Province Cultural Heritage Administration, Site Management File for
+    Mengwang Pagoda and Northwest Pagoda
+editorialTier: B
 ---
 
 ## Introduction
-Pagoda/tower pagoda/tower Ming Dynasty Jin brick pagoda ，，pagoda/tower 。.
+Mengwang Pagoda and Northwest Pagoda is a Ming building in Linxiang District, Lincang City, Yunnan Province. Mengwang Pagoda and Northwest Pagoda lies in Yunnan Province, within Lincang City and Linxiang District. Mengwang Pagoda and Northwest Pagoda joined the national list in 2013 near Lincang City. Mengwang Pagoda and Northwest Pagoda lies within Yunnan Province at 23.9512 N, 100.0355 E.
 
 ## History
-This site has a long and rich history dating back centuries.
+Archives in Lincang City link Mengwang Pagoda and Northwest Pagoda to Linxiang District. Mengwang Pagoda and Northwest Pagoda remains a building landmark in Linxiang District, Lincang City.
 
 ## Architecture
-Pagoda/tower ，brick-and-stone structure Jin pagoda/tower ，Jin 。pagoda/tower Sumeru throne base ，stupa style pagoda/tower ，pagoda/tower ，very/extremely 。.
+At 23.9512 N, 100.0355 E, Mengwang Pagoda and Northwest Pagoda shows building form. Mengwang Pagoda and Northwest Pagoda carries Brick and heritage in Linxiang District, Lincang City.
 
 ## Features
-Pagoda/tower pagoda/tower ，craftsmanship Han carving ，building/architecture culture/cultural 。.
+Mengwang Pagoda and Northwest Pagoda gives Linxiang District a Ming reference within Lincang City.

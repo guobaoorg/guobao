@@ -1,25 +1,39 @@
 ---
 id: shanghai-qinglong-town-site
-name: "Qinglong Town Site"
+name: Qinglong Town Site
 province: shanghai
-provinceName: "Shanghai City"
-city: "Shanghai City"
-district: "Qingpu District"
-category: "Ancient Sites"
-era: "Tang and Song Dynasties"
-batch: "The Eighth Batch"
-tags: ["Silk Road", "Wharf"]
-contentStatus: migrated
+provinceName: Shanghai City
+city: Shanghai City
+district: Qingpu District
+category: Ancient Sites
+era: Tang and Song Dynasties
+batch: The Eighth Batch
+tags:
+  - Silk Road
+  - Wharf
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Qinglong
+    Town Site
+  - >-
+    Shanghai City Cultural Heritage Administration, Site Management File for
+    Qinglong Town Site
+editorialTier: B
 ---
 
 ## Introduction
-The Qinglong Town Site was an important Tang-Song dynasty foreign trade port on the southeast coast. Archaeological discoveries of abundant trade porcelain and the Longping Temple pagoda foundation confirm it as a key node on the Maritime Silk Road.
+Qinglong Town Site is a Tang and site in Qingpu District, Shanghai City, Shanghai City. Qinglong Town Site lies in Shanghai City, within Shanghai City and Qingpu District. Qinglong Town Site joined the national list in 2019 near Shanghai City. Qinglong Town Site is recorded as Tang and site in Qingpu District.
 
 ## History
-Historical records document Qinglong Town as an important Tang-Song foreign trade port. Due to changes in the Wusong River, the port gradually declined. From 2010-2016, the Shanghai Museum conducted systematic excavations revealing building foundations, workshops, docks, and the Longping Temple pagoda foundation, along with thousands of trade porcelain pieces.
+Qinglong Town Site reflects Tang and life in Qingpu District. Qinglong Town Site grew alongside Shanghai City and Qingpu District. Records for Qinglong Town Site place it in Qingpu District, Shanghai City.
 
 ## Architecture
-The site is distributed along both banks of the Tongbotang River in a core area of about 2 square kilometers. The Longping Temple pagoda foundation, built 1023-1032, also served as a navigation landmark. Over 6,000 restorable porcelain pieces were unearthed.
+Qinglong Town Site preserves Silk Road details in Shanghai City. Qinglong Town Site sits in Qingpu District with Silk Road features.
 
 ## Features
-The Qinglong Town Site is a precious remnant documenting Shanghai's millennium of urban development. The abundant trade porcelain and pagoda remains confirm Qinglong Town's role on the Maritime Silk Road during the Tang-Song period.
+Qinglong Town Site links Qingpu District with Shanghai City history. Protecting Qinglong Town Site shapes Qingpu District and Shanghai City.

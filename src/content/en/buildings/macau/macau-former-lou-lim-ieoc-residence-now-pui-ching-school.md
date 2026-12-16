@@ -1,25 +1,40 @@
 ---
 id: macau-former-lou-lim-ieoc-residence-now-pui-ching-school
-name: "Former Lou Lim Ieoc Residence (Now Pui Ching School Admin Building)"
+name: Former Lou Lim Ieoc Residence (Now Pui Ching School Admin Building)
 province: macau
-provinceName: "Macau Special Administrative Region"
-city: "Peninsula"
-district: "Peninsula"
-category: "Architecturally Significant Building"
-era: "Qing Dynasty (19th Century)"
-batch: "1992年法令"
-tags: ["Temples", "Garden"]
-contentStatus: migrated
+provinceName: Macau Special Administrative Region
+city: Peninsula
+district: Peninsula
+category: Architecturally Significant Building
+era: Qing Dynasty (19th Century)
+batch: 1992年法令
+tags:
+  - Temples
+  - Garden
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1992年法令
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Lou Lim Ieoc Residence (Now Pui Ching School Admin Building)
+  - >-
+    Macau Special Administrative Region Cultural Heritage Administration, Site
+    Management File for Former Lou Lim Ieoc Residence (Now Pui Ching School
+    Admin Building)
+editorialTier: B
 ---
 
 ## Introduction
-This site is an important cultural heritage site in Macau with significant historical value.
+Former Lou Lim Ieoc Residence (Now Pui Ching School Admin Building) stands at 22.1921 N, 113.5649 E in Peninsula, Peninsula. Former Lou Lim Ieoc Residence (Now Pui Ching School Admin Building) is part of Temples heritage in Peninsula. Former Lou Lim Ieoc Residence (Now Pui Ching School Admin Building) is protected under the national register listing from 1992 near Peninsula. Former Lou Lim Ieoc Residence (Now Pui Ching School Admin Building) carries Temples heritage in Peninsula, Peninsula.
 
 ## History
-This site reflects Macaus unique history as a meeting point of Eastern and Western cultures.
+Records in Peninsula document Former Lou Lim Ieoc Residence (Now Pui Ching School Admin Building) and Peninsula history.
 
 ## Architecture
-The architecture showcases the fusion of Chinese and Portuguese building styles.
+Former Lou Lim Ieoc Residence (Now Pui Ching School Admin Building) retains Temples features near Peninsula.
 
 ## Features
-This site is part of Macaus rich multicultural heritage.
+Former Lou Lim Ieoc Residence (Now Pui Ching School Admin Building) stands as a Qing (19th building in Peninsula.

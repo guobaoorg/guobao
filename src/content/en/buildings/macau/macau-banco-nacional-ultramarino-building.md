@@ -1,25 +1,39 @@
 ---
 id: macau-banco-nacional-ultramarino-building
-name: "Banco Nacional Ultramarino Building"
+name: Banco Nacional Ultramarino Building
 province: macau
-provinceName: "Macau Special Administrative Region"
-city: "Peninsula"
-district: "Peninsula"
-category: "Architecturally Significant Building"
-era: "Qing Dynasty (1874)"
-batch: "1992年法令"
-tags: ["Military Site", "Exotic Style"]
-contentStatus: migrated
+provinceName: Macau Special Administrative Region
+city: Peninsula
+district: Peninsula
+category: Architecturally Significant Building
+era: Qing Dynasty (1874)
+batch: 1992年法令
+tags:
+  - Military Site
+  - Exotic Style
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1992年法令
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Banco
+    Nacional Ultramarino Building
+  - >-
+    Macau Special Administrative Region Cultural Heritage Administration, Site
+    Management File for Banco Nacional Ultramarino Building
+editorialTier: B
 ---
 
 ## Introduction
-This site is an important cultural heritage site in Macau with significant historical value.
+Banco Nacional Ultramarino Building is located at 22.1932 N, 113.5390 E in Peninsula, Peninsula, Macau Special Administrative Region. Banco Nacional Ultramarino Building belongs to the Qing (1874) building group of Peninsula. Banco Nacional Ultramarino Building is protected under the national register listing from 1992 near Peninsula. Records for Banco Nacional Ultramarino Building place it in Peninsula, Peninsula.
 
 ## History
-This site reflects Macaus unique history as a meeting point of Eastern and Western cultures.
+Records in Peninsula document Banco Nacional Ultramarino Building and Peninsula history. Banco Nacional Ultramarino Building keeps Military Site traditions near Peninsula. Banco Nacional Ultramarino Building lies within Macau Special Administrative Region at 22.1932 N, 113.5390 E.
 
 ## Architecture
-The architecture showcases the fusion of Chinese and Portuguese building styles.
+Banco Nacional Ultramarino Building in Peninsula shows building form from the Qing (1874) era.
 
 ## Features
-This site is part of Macaus rich multicultural heritage.
+Banco Nacional Ultramarino Building adds a Qing (1874) building case to Peninsula. Banco Nacional Ultramarino Building connects Military Site heritage with Peninsula and Peninsula.

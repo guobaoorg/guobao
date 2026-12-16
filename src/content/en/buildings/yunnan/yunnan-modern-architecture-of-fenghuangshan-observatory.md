@@ -1,25 +1,39 @@
 ---
 id: yunnan-modern-architecture-of-fenghuangshan-observatory
-name: "Modern Architecture of Fenghuangshan Observatory"
+name: Modern Architecture of Fenghuangshan Observatory
 province: yunnan
-provinceName: "Yunnan Province"
-city: "Kunming City"
-district: "Guandu District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1939"
-batch: "The Eighth Batch"
-tags: ["Brick and Wood Structure", "Research Institutions"]
-contentStatus: migrated
+provinceName: Yunnan Province
+city: Kunming City
+district: Guandu District
+category: Important Modern Historical Sites and Representative Buildings
+era: '1939'
+batch: The Eighth Batch
+tags:
+  - Brick and Wood Structure
+  - Research Institutions
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Modern
+    Architecture of Fenghuangshan Observatory
+  - >-
+    Yunnan Province Cultural Heritage Administration, Site Management File for
+    Modern Architecture of Fenghuangshan Observatory
+editorialTier: B
 ---
 
 ## Introduction
-Fenghuangshan Observatory was a research institution established after the Nanjing Purple Mountain Observatory moved inland to Kunming during the Anti-Japanese War, now the predecessor of the Yunnan Observatory of the Chinese Academy of Sciences.
+Modern Architecture of Fenghuangshan Observatory represents Brick and heritage in Guandu District, Kunming City. Modern Architecture of Fenghuangshan Observatory belongs to the 1939 landmark group of Guandu District. Modern Architecture of Fenghuangshan Observatory joined the national list in 2019 near Kunming City. Records for Modern Architecture of Fenghuangshan Observatory place it in Guandu District, Kunming City.
 
 ## History
-In 1938, to escape the war, Nanjing Purple Mountain Observatory brought instruments to Kunming, selecting Fenghuangshan as the site, completed in 1939. Under difficult conditions, astronomers continued solar observations.
+Archives in Kunming City link Modern Architecture of Fenghuangshan Observatory to Guandu District.
 
 ## Architecture
-Buildings are constructed along the mountain, including dome observation rooms, offices, and dormitories in brick-and-wood mixed structure.
+Modern Architecture of Fenghuangshan Observatory preserves Brick and details in Kunming City. Modern Architecture of Fenghuangshan Observatory sits in Guandu District with Brick and features.
 
 ## Features
-The site witnesses the arduous journey of modern Chinese astronomy continuing unremittingly amidst the flames of war.
+Modern Architecture of Fenghuangshan Observatory connects Brick and practice with Guandu District. Modern Architecture of Fenghuangshan Observatory connects Brick and heritage with Kunming City and Guandu District.

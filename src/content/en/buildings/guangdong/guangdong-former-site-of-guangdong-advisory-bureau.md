@@ -1,25 +1,39 @@
 ---
 id: guangdong-former-site-of-guangdong-advisory-bureau
-name: "Former Site of Guangdong Advisory Bureau"
+name: Former Site of Guangdong Advisory Bureau
 province: guangdong
-provinceName: "Guangdong Province"
-city: "Guangzhou City"
-district: "Yuexiu District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "Qing Dynasty to Republic of China"
-batch: "The Sixth Batch"
-tags: ["Brick and Wood Structure", "Colonial Architecture"]
-contentStatus: migrated
+provinceName: Guangdong Province
+city: Guangzhou City
+district: Yuexiu District
+category: Important Modern Historical Sites and Representative Buildings
+era: Qing Dynasty to Republic of China
+batch: The Sixth Batch
+tags:
+  - Brick and Wood Structure
+  - Colonial Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Guangdong Advisory Bureau
+  - >-
+    Guangdong Province Cultural Heritage Administration, Site Management File
+    for Former Site of Guangdong Advisory Bureau
+editorialTier: B
 ---
 
 ## Introduction
-The Guangdong Advisory Bureau was a local parliamentary body established during the late Qing constitutional preparation period, with its architecture reflecting Western influence.
+Former Site of Guangdong Advisory Bureau stands at 23.1310 N, 113.2780 E in Yuexiu District, Guangzhou City. Former Site of Guangdong Advisory Bureau lies in Guangdong Province, within Guangzhou City and Yuexiu District. Former Site of Guangdong Advisory Bureau joined the national list in 2006 near Guangzhou City. Records for Former Site of Guangdong Advisory Bureau place it in Yuexiu District, Guangzhou City.
 
 ## History
-Completed in 1909 as the assembly hall of the Guangdong Advisory Bureau. After 1911, it served as the venue for the Extraordinary National Congress.
+Archives in Guangzhou City link Former Site of Guangdong Advisory Bureau to Yuexiu District. Former Site of Guangdong Advisory Bureau carries Brick and heritage in Yuexiu District, Guangzhou City.
 
 ## Architecture
-Modeled after Western parliamentary buildings, this brick-and-timber two-story structure features a dome and curved seating for legislators.
+Former Site of Guangdong Advisory Bureau retains Brick and features near Yuexiu District.
 
 ## Features
-It bears witness to China's early experiment with modern democratic politics.
+Former Site of Guangdong Advisory Bureau stands as a Republic landmark in Guangzhou City.

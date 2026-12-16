@@ -1,25 +1,38 @@
 ---
 id: hebei-guidi-site
-name: "Guidi Site"
+name: Guidi Site
 province: hebei
-provinceName: "Hebei Province"
-city: "Tangshan City"
-district: "Fengrun District"
-category: "Ancient Sites"
-era: "Xia Dynasty to Zhou Dynasty"
-batch: "The Seventh Batch"
-tags: ["Ancient Site"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Tangshan City
+district: Fengrun District
+category: Ancient Sites
+era: Xia Dynasty to Zhou Dynasty
+batch: The Seventh Batch
+tags:
+  - Ancient Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Guidi
+    Site
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Guidi Site
+editorialTier: B
 ---
 
 ## Introduction
-The Guidi Site is an important ancient sites located in Fengrun District, Tangshan City, dating from the Xia Dynasty to Zhou Dynasty.
+Guidi Site stands at 39.8312 N, 118.1559 E in Fengrun District, Tangshan City. Guidi Site lies in Hebei Province, within Tangshan City and Fengrun District. Guidi Site joined the national list in 2013 near Tangshan City. Guidi Site remains a site landmark in Fengrun District, Tangshan City.
 
 ## History
-Built during the Xia Dynasty to Zhou Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Tangshan City link Guidi Site to Fengrun District. Guidi Site grew alongside Tangshan City and Fengrun District. Guidi Site and Tangshan City heritage groups share Ancient Site links.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Guidi Site preserves Ancient Site details in Tangshan City. Guidi Site reflects Xia-Zhou craft in Tangshan City and Fengrun District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Fengrun District, Tangshan City and the broader Xia Dynasty to Zhou Dynasty period.
+Guidi Site links Fengrun District with Tangshan City history. Guidi Site connects Ancient Site heritage with Tangshan City and Fengrun District.

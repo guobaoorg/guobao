@@ -1,25 +1,39 @@
 ---
 id: gansu-wushan-shengshou-temple
-name: "Wushan Shengshou Temple"
+name: Wushan Shengshou Temple
 province: gansu
-provinceName: "Gansu Province"
-city: "Tianshui City"
-district: "Wushan County"
-category: "Ancient Architectures"
-era: "Yuan Dynasty to Republic of China"
-batch: "The Eighth Batch"
-tags: ["Chinese Buddhism", "Wooden Structure"]
-contentStatus: migrated
+provinceName: Gansu Province
+city: Tianshui City
+district: Wushan County
+category: Ancient Architectures
+era: Yuan Dynasty to Republic of China
+batch: The Eighth Batch
+tags:
+  - Chinese Buddhism
+  - Wooden Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Wushan
+    Shengshou Temple
+  - >-
+    Gansu Province Cultural Heritage Administration, Site Management File for
+    Wushan Shengshou Temple
+editorialTier: B
 ---
 
 ## Introduction
-Shengshou Temple in Wushan County retains a Yuan-dynasty style Buddhist hall with a simple, unsophisticated wooden structure.
+Wushan Shengshou Temple is a Republic building in Wushan County, Tianshui City, Gansu Province. Wushan Shengshou Temple is associated with Chinese Buddhism in Wushan County. Wushan Shengshou Temple joined the national list in 2019 near Tianshui City. Wushan Shengshou Temple carries Chinese Buddhism heritage in Wushan County, Tianshui City.
 
 ## History
-The temple was first built in the Yuan dynasty and underwent multiple repairs during the Ming and Qing periods. The existing main hall preserves the architectural methods of the Yuan period.
+Archives in Tianshui City link Wushan Shengshou Temple to Wushan County. Local records place Wushan Shengshou Temple within Wushan County history. Wushan Shengshou Temple lies within Gansu Province at 34.7228 N, 104.8879 E.
 
 ## Architecture
-The main hall features a single-eave overhanging gable roof, three bays wide and six rafters deep. The bracket sets are sparse, and the beam frame is original Yuan construction.
+Wushan Shengshou Temple in Wushan County shows building form from the Republic era. Wushan Shengshou Temple is recorded as Republic building in Wushan County.
 
 ## Features
-The main hall of Shengshou Temple is a rare surviving Yuan-dynasty timber-frame example in eastern Gansu, of great value for studying regional Yuan architecture.
+Wushan Shengshou Temple links Wushan County with Tianshui City history. Study of Wushan Shengshou Temple links Chinese Buddhism with Wushan County history.

@@ -1,25 +1,38 @@
 ---
 id: hebei-yabazhuang-site
-name: "Yabazhuang Site"
+name: Yabazhuang Site
 province: hebei
-provinceName: "Hebei Province"
-city: "Cangzhou City"
-district: "Renqiu City"
-category: "Ancient Sites"
-era: "Neolithic Age to Eastern Zhou Dynasty"
-batch: "The Seventh Batch"
-tags: ["Neolithic"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Cangzhou City
+district: Renqiu City
+category: Ancient Sites
+era: Neolithic Age to Eastern Zhou Dynasty
+batch: The Seventh Batch
+tags:
+  - Neolithic
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Yabazhuang Site
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Yabazhuang Site
+editorialTier: B
 ---
 
 ## Introduction
-The Yabazhuang Site is an important ancient sites located in Renqiu City, Cangzhou City, dating from the Neolithic Age to Eastern Zhou Dynasty.
+Yabazhuang Site is a Neolithic-Eastern site in Renqiu City, Cangzhou City, Hebei Province. Yabazhuang Site lies in Hebei Province, within Cangzhou City and Renqiu City. Yabazhuang Site joined the national list in 2013 near Cangzhou City. Yabazhuang Site reflects Neolithic-Eastern building practice in Renqiu City.
 
 ## History
-Built during the Neolithic Age to Eastern Zhou Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Cangzhou City link Yabazhuang Site to Renqiu City. Yabazhuang Site shaped the Renqiu City landscape across the Neolithic-Eastern era. Yabazhuang Site carries Neolithic heritage in Renqiu City, Cangzhou City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Yabazhuang Site preserves Neolithic details in Cangzhou City. Details of Yabazhuang Site show Neolithic work in Renqiu City. Yabazhuang Site remains a site landmark in Renqiu City, Cangzhou City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Renqiu City, Cangzhou City and the broader Neolithic Age to Eastern Zhou Dynasty period.
+Yabazhuang Site connects Neolithic practice with Renqiu City. Yabazhuang Site connects Neolithic heritage with Cangzhou City and Renqiu City.

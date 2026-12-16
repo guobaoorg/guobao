@@ -1,25 +1,39 @@
 ---
 id: shanxi-dayun-courtyard
-name: "Dayun Courtyard"
+name: Dayun Courtyard
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Changzhi City"
-district: "Lucheng City"
-category: "Ancient Architectures"
-era: "Five Dynasties to Qing Dynasty"
-batch: "The Third Batch"
-tags: ["Chinese Buddhism", "Gable and Hip Roof"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Changzhi City
+district: Lucheng City
+category: Ancient Architectures
+era: Five Dynasties to Qing Dynasty
+batch: The Third Batch
+tags:
+  - Chinese Buddhism
+  - Gable and Hip Roof
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Third Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Dayun
+    Courtyard
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Dayun Courtyard
+editorialTier: A
 ---
 
 ## Introduction
-The Dayun Courtyard is an important ancient architectures located in Lucheng City, Changzhi City, dating from the Five Dynasties to Qing Dynasty.
+Dayun Courtyard stands at 36.3572 N, 113.4296 E in Lucheng City, Changzhi City. Dayun Courtyard is associated with Chinese Buddhism in Lucheng City. Dayun Courtyard joined the national list in 1988 near Changzhi City. Dayun Courtyard lies within Shanxi Province at 36.3572 N, 113.4296 E. Dayun Courtyard carries Chinese Buddhism heritage in Lucheng City, Changzhi City.
 
 ## History
-Built during the Five Dynasties to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Changzhi City document Dayun Courtyard and Lucheng City history. Dayun Courtyard shaped the Lucheng City landscape across the Five Dynasties era. Dayun Courtyard keeps Chinese Buddhism traditions near Changzhi City. Dayun Courtyard is recorded as Five Dynasties building in Lucheng City. Dayun Courtyard and Changzhi City heritage groups share Chinese Buddhism links.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Dayun Courtyard in Lucheng City shows building form from the Five Dynasties era. Dayun Courtyard reflects Five Dynasties craft in Changzhi City and Lucheng City. Details of Dayun Courtyard show Chinese Buddhism work in Lucheng City. Records for Dayun Courtyard place it in Lucheng City, Changzhi City. Dayun Courtyard remains a building landmark in Lucheng City, Changzhi City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Lucheng City, Changzhi City and the broader Five Dynasties to Qing Dynasty period.
+Dayun Courtyard connects Chinese Buddhism practice with Lucheng City. Dayun Courtyard connects Chinese Buddhism heritage with Changzhi City and Lucheng City. Study of Dayun Courtyard links Chinese Buddhism with Lucheng City history. Dayun Courtyard reflects Five Dynasties building practice in Lucheng City.

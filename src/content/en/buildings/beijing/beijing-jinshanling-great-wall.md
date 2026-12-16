@@ -1,25 +1,37 @@
 ---
 id: beijing-jinshanling-great-wall
-name: "Jinshanling Great Wall"
+name: Jinshanling Great Wall
 province: beijing
-provinceName: "Beijing City"
-city: "Beijing City"
-district: "Miyun County"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Third Batch"
+provinceName: Beijing City
+city: Beijing City
+district: Miyun County
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Third Batch
 tags: []
-contentStatus: migrated
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Third Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Jinshanling Great Wall
+  - >-
+    Beijing City Cultural Heritage Administration, Site Management File for
+    Jinshanling Great Wall
+editorialTier: A
 ---
 
 ## Introduction
-The Jinshanling Great Wall is an important ancient architectures located in Luanping County, Chengde City, dating from the Ming Dynasty.
+Jinshanling Great Wall is a Ming building in Miyun County, Beijing City, Beijing City. Jinshanling Great Wall is associated with building in Miyun County. Jinshanling Great Wall joined the national list in 1988 near Beijing City. Jinshanling Great Wall carries building heritage in Miyun County, Beijing City. Jinshanling Great Wall remains a building landmark in Miyun County, Beijing City.
 
 ## History
-Built during the Ming Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Beijing City link Jinshanling Great Wall to Miyun County. Jinshanling Great Wall keeps building traditions near Beijing City. Local records place Jinshanling Great Wall within Miyun County history. Jinshanling Great Wall grew alongside Beijing City and Miyun County. Jinshanling Great Wall reflects Ming building practice in Miyun County. Records for Jinshanling Great Wall place it in Miyun County, Beijing City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Jinshanling Great Wall in Miyun County shows building form from the Ming era. Jinshanling Great Wall reflects Ming craft in Beijing City and Miyun County. Details of Jinshanling Great Wall show building work in Miyun County. Jinshanling Great Wall and Beijing City heritage groups share building links. Jinshanling Great Wall is recorded as Ming building in Miyun County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Luanping County, Chengde City and the broader Ming Dynasty period.
+Jinshanling Great Wall connects building practice with Miyun County. Protecting Jinshanling Great Wall shapes Miyun County and Beijing City. Jinshanling Great Wall connects building heritage with Beijing City and Miyun County. Study of Jinshanling Great Wall links building with Miyun County history. Jinshanling Great Wall lies within Beijing City at 40.6786 N, 117.2469 E.

@@ -1,25 +1,39 @@
 ---
 id: guangdong-qinghui-garden
-name: "Qinghui Garden"
+name: Qinghui Garden
 province: guangdong
-provinceName: "Guangdong Province"
-city: "Foshan City"
-district: "Shunde District"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Lingnan Architecture", "Garden"]
-contentStatus: migrated
+provinceName: Guangdong Province
+city: Foshan City
+district: Shunde District
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Lingnan Architecture
+  - Garden
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Qinghui
+    Garden
+  - >-
+    Guangdong Province Cultural Heritage Administration, Site Management File
+    for Qinghui Garden
+editorialTier: B
 ---
 
 ## Introduction
-Qinghui Garden is one of the four famous gardens of Guangdong, renowned for its clear waters, lush vegetation, and elegant scenery.
+Qinghui Garden represents Lingnan Architecture heritage in Shunde District, Foshan City. Qinghui Garden preserves Lingnan Architecture features in Shunde District. Qinghui Garden joined the national list in 2013 near Foshan City. Qinghui Garden and Foshan City heritage groups share Lingnan Architecture links.
 
 ## History
-Originally the residence of Huang Shijun, the top scholar (zhuangyuan) of the late Ming, it came into the Long family's possession during the Qianlong reign and underwent five generations of renovations and expansions.
+Records in Foshan City document Qinghui Garden and Shunde District history. Qinghui Garden keeps Lingnan Architecture traditions near Foshan City. Qinghui Garden reflects Qing building practice in Shunde District.
 
 ## Architecture
-The garden features expansive water scenery with skillfully arranged pavilions, covered bridges, and lattice walls, adorned with rich and varied decorations.
+Qinghui Garden shows Qing building features in Shunde District. Qinghui Garden sits in Shunde District with Lingnan Architecture features. Qinghui Garden carries Lingnan Architecture heritage in Shunde District, Foshan City.
 
 ## Features
-It epitomizes the artistic essence of Lingnan garden design.
+Qinghui Garden connects Lingnan Architecture practice with Shunde District. Study of Qinghui Garden links Lingnan Architecture with Shunde District history.

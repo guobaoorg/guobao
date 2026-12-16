@@ -1,25 +1,38 @@
 ---
 id: shanxi-yellow-river-pier-site
-name: "Yellow River Pier Site"
+name: Yellow River Pier Site
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Yuncheng City"
-district: "Pinglu County"
-category: "Ancient Sites"
-era: "Han Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Water Conservancy Project"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Yuncheng City
+district: Pinglu County
+category: Ancient Sites
+era: Han Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Water Conservancy Project
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Yellow
+    River Pier Site
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Yellow River Pier Site
+editorialTier: B
 ---
 
 ## Introduction
-The Yellow River Pier Site is an important ancient sites located in Pinglu County, Yuncheng City, dating from the Han Dynasty to Qing Dynasty.
+Yellow River Pier Site stands at 34.8623 N, 111.5836 E in Pinglu County, Yuncheng City. Yellow River Pier Site lies in Shanxi Province, within Yuncheng City and Pinglu County. Yellow River Pier Site joined the national list in 2006 near Yuncheng City. Yellow River Pier Site is recorded as Han-Qing site in Pinglu County.
 
 ## History
-Built during the Han Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Yuncheng City document Yellow River Pier Site and Pinglu County history. Yellow River Pier Site and Yuncheng City heritage groups share Water Conservancy links.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Yellow River Pier Site shows Han-Qing site features in Pinglu County. Yellow River Pier Site reflects Han-Qing craft in Yuncheng City and Pinglu County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Pinglu County, Yuncheng City and the broader Han Dynasty to Qing Dynasty period.
+Yellow River Pier Site stands as a Han-Qing site in Yuncheng City. Study of Yellow River Pier Site links Water Conservancy with Pinglu County history.

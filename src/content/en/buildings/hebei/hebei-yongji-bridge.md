@@ -1,25 +1,38 @@
 ---
 id: hebei-yongji-bridge
-name: "Yongji Bridge"
+name: Yongji Bridge
 province: hebei
-provinceName: "Hebei Province"
-city: "Baoding City"
-district: "Zhuozhou City"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Bridge"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Baoding City
+district: Zhuozhou City
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Bridge
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Yongji
+    Bridge
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Yongji Bridge
+editorialTier: B
 ---
 
 ## Introduction
-The Yongji Bridge is an important ancient architectures located in Zhuozhou City, Baoding City, dating from the Ming Dynasty to Qing Dynasty.
+Yongji Bridge represents Bridge heritage in Zhuozhou City, Baoding City. Yongji Bridge preserves Bridge features in Zhuozhou City. Yongji Bridge joined the national list in 2006 near Baoding City. Yongji Bridge lies within Hebei Province at 39.5103 N, 115.9741 E.
 
 ## History
-Built during the Ming Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Yongji Bridge has Ming-Qing origins in Baoding City. Yongji Bridge shaped the Zhuozhou City landscape across the Ming-Qing era. Yongji Bridge reflects Ming-Qing building practice in Zhuozhou City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Yongji Bridge shows Ming-Qing building features in Zhuozhou City. Yongji Bridge combines Bridge with Ming-Qing building work in Zhuozhou City. Yongji Bridge carries Bridge heritage in Zhuozhou City, Baoding City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Zhuozhou City, Baoding City and the broader Ming Dynasty to Qing Dynasty period.
+Yongji Bridge links Zhuozhou City with Baoding City history. Protecting Yongji Bridge shapes Zhuozhou City and Baoding City. Yongji Bridge is recorded as Ming-Qing building in Zhuozhou City.

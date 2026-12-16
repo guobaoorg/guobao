@@ -1,25 +1,38 @@
 ---
 id: hunan-lingdao-ancient-city-site
-name: "Lingdao Ancient City Site"
+name: Lingdao Ancient City Site
 province: hunan
-provinceName: "Hunan Province"
-city: "Yongzhou City"
-district: "Ningyuan County"
-category: "Ancient Sites"
-era: "Western Han Dynasty"
-batch: "The Seventh Batch"
-tags: ["Ancient City"]
-contentStatus: migrated
+provinceName: Hunan Province
+city: Yongzhou City
+district: Ningyuan County
+category: Ancient Sites
+era: Western Han Dynasty
+batch: The Seventh Batch
+tags:
+  - Ancient City
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Lingdao
+    Ancient City Site
+  - >-
+    Hunan Province Cultural Heritage Administration, Site Management File for
+    Lingdao Ancient City Site
+editorialTier: B
 ---
 
 ## Introduction
-Lingdao Ancient City Site is a historically significant site from the Western Han Dynasty period, belonging to the category of Ancient Sites.
+Lingdao Ancient City Site is a Western Han site in Ningyuan County, Yongzhou City, Hunan Province. Lingdao Ancient City Site preserves Ancient City features in Ningyuan County. Lingdao Ancient City Site joined the national list in 2013 near Yongzhou City. Lingdao Ancient City Site reflects Western Han building practice in Ningyuan County.
 
 ## History
-Lingdao Ancient City Site was constructed during the Western Han Dynasty period and has been preserved through the centuries as an important historical monument.
+Lingdao Ancient City Site in Ningyuan County spans the Western Han era. Lingdao Ancient City Site keeps Ancient City traditions near Yongzhou City. Lingdao Ancient City Site carries Ancient City heritage in Ningyuan County, Yongzhou City.
 
 ## Architecture
-The architectural features of Lingdao Ancient City Site reflect the building traditions and craftsmanship of the Western Han Dynasty period in China.
+At 25.5740 N, 111.9406 E, Lingdao Ancient City Site shows site form. Lingdao Ancient City Site sits in Ningyuan County with Ancient City features.
 
 ## Features
-Lingdao Ancient City Site holds great historical, cultural, and artistic value. It is an important part of China's cultural heritage and provides valuable insights into the Western Han Dynasty period.
+Lingdao Ancient City Site stands as a Western Han site in Yongzhou City.

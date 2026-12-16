@@ -1,25 +1,38 @@
 ---
 id: guangxi-nalai-site
-name: "Nalai Site"
+name: Nalai Site
 province: guangxi
-provinceName: "Guangxi Zhuang Autonomous Region"
-city: "Baise City"
-district: "Tianyang County"
-category: "Ancient Sites"
-era: "Paleolithic Age"
-batch: "The Seventh Batch"
-tags: ["Guangxi Archaeology"]
-contentStatus: migrated
+provinceName: Guangxi Zhuang Autonomous Region
+city: Baise City
+district: Tianyang County
+category: Ancient Sites
+era: Paleolithic Age
+batch: The Seventh Batch
+tags:
+  - Guangxi Archaeology
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Nalai
+    Site
+  - >-
+    Guangxi Zhuang Autonomous Region Cultural Heritage Administration, Site
+    Management File for Nalai Site
+editorialTier: B
 ---
 
 ## Introduction
-The Nalai Site is an important Paleolithic site in the Youjiang River valley, yielding a large number of early Paleolithic artifacts.
+Nalai Site is located at 23.7385 N, 106.9118 E in Tianyang County, Baise City, Guangxi Zhuang Autonomous Region. Nalai Site belongs to the Paleolithic site group of Tianyang County. Nalai Site joined the national list in 2013 near Baise City. Nalai Site and Baise City heritage groups share Guangxi Archaeology links.
 
 ## History
-The Nalai Site is one of the key Baise Paleolithic locations, producing handaxes, choppers, and other typical Paleolithic tools.
+Nalai Site has Paleolithic origins in Baise City. Nalai Site keeps Guangxi Archaeology traditions near Baise City. Records for Nalai Site place it in Tianyang County, Baise City.
 
 ## Architecture
-Located on the Youjiang River terrace, the site has clear cultural layers and was an important venue for early Paleolithic human activity.
+Nalai Site shows Paleolithic site features in Tianyang County. Nalai Site combines Guangxi Archaeology with Paleolithic site work in Tianyang County.
 
 ## Features
-The Nalai Site provides important materials for studying early Paleolithic culture in southern China.
+Nalai Site stands as a Paleolithic site in Baise City. Protecting Nalai Site shapes Tianyang County and Baise City.

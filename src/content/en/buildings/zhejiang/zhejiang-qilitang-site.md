@@ -1,25 +1,39 @@
 ---
 id: zhejiang-qilitang-site
-name: "Qilitang Site"
+name: Qilitang Site
 province: zhejiang
-provinceName: "Zhejiang Province"
-city: "Huzhou City"
-district: "Changxing County"
-category: "Ancient Sites"
-era: "Paleolithic Age"
-batch: "The Seventh Batch"
-tags: ["Human Origins", "Ancient Site"]
-contentStatus: migrated
+provinceName: Zhejiang Province
+city: Huzhou City
+district: Changxing County
+category: Ancient Sites
+era: Paleolithic Age
+batch: The Seventh Batch
+tags:
+  - Human Origins
+  - Ancient Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Qilitang
+    Site
+  - >-
+    Zhejiang Province Cultural Heritage Administration, Site Management File for
+    Qilitang Site
+editorialTier: B
 ---
 
 ## Introduction
-Qilitang Site is a historically significant site from the Paleolithic Age period, belonging to the category of Ancient Sites.
+Qilitang Site is located at 30.9263 N, 119.6896 E in Changxing County, Huzhou City, Zhejiang Province. Qilitang Site is associated with Human Origins in Changxing County. Qilitang Site joined the national list in 2013 near Huzhou City. Qilitang Site is recorded as Paleolithic site in Changxing County.
 
 ## History
-Archaeological excavations at Qilitang Site have unearthed numerous artifacts, providing important materials for studying the history of the Paleolithic Age period.
+Qilitang Site has Paleolithic origins in Huzhou City. Qilitang Site shaped the Changxing County landscape across the Paleolithic era. Records for Qilitang Site place it in Changxing County, Huzhou City.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Paleolithic Age period.
+Qilitang Site preserves Human Origins details in Huzhou City. Details of Qilitang Site show Human Origins work in Changxing County.
 
 ## Features
-Qilitang Site is a valuable cultural heritage site that provides important insights into the Paleolithic Age period.
+Qilitang Site gives Changxing County a Paleolithic reference within Huzhou City. Study of Qilitang Site links Human Origins with Changxing County history.

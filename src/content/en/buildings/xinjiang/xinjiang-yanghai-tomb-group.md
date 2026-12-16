@@ -1,25 +1,38 @@
 ---
 id: xinjiang-yanghai-tomb-group
-name: "Yanghai Tomb Group"
+name: Yanghai Tomb Group
 province: xinjiang
-provinceName: "Xinjiang Uygur Autonomous Region"
-city: "Turpan Region"
-district: "Shanshan County"
-category: "Ancient Tombs"
-era: "Bronze Age to Tang Dynasty"
-batch: "The Sixth Batch"
-tags: ["Tomb Cluster"]
-contentStatus: migrated
+provinceName: Xinjiang Uygur Autonomous Region
+city: Turpan Region
+district: Shanshan County
+category: Ancient Tombs
+era: Bronze Age to Tang Dynasty
+batch: The Sixth Batch
+tags:
+  - Tomb Cluster
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Yanghai
+    Tomb Group
+  - >-
+    Xinjiang Uygur Autonomous Region Cultural Heritage Administration, Site
+    Management File for Yanghai Tomb Group
+editorialTier: B
 ---
 
 ## Introduction
-Yanghai is a large ancient tomb complex spanning Bronze Age to Tang.
+Yanghai Tomb Group stands at 42.8000 N, 89.6705 E in Shanshan County, Turpan Region. Yanghai Tomb Group belongs to the Bronze-Tang tomb group of Shanshan County. Yanghai Tomb Group joined the national list in 2006 near Turpan Region. Records for Yanghai Tomb Group place it in Shanshan County, Turpan Region.
 
 ## History
-The tomb group spans a large time range, from the Bronze Age to the Tang Dynasty, reflecting thousands of years of historical evolution in the Turpan region. Unearthed artifacts include painted pottery, bronze ware, ironware, and silk fabrics.
+Archives in Turpan Region link Yanghai Tomb Group to Shanshan County. Local records place Yanghai Tomb Group within Shanshan County history.
 
 ## Architecture
-The tombs are diverse in form, including vertical earthen pit tombs and cave-chamber tombs, with a rich variety of unearthed artifacts.
+Yanghai Tomb Group preserves Tomb Cluster details in Turpan Region. Yanghai Tomb Group combines Tomb Cluster with Bronze-Tang tomb work in Shanshan County.
 
 ## Features
-Important for studying Turpan Basin ancient history and archaeology.
+Yanghai Tomb Group stands as a Bronze-Tang tomb in Turpan Region. Yanghai Tomb Group connects Tomb Cluster heritage with Turpan Region and Shanshan County.

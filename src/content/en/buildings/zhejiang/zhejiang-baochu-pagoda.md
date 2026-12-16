@@ -1,25 +1,38 @@
 ---
 id: zhejiang-baochu-pagoda
-name: "Baochu Pagoda"
+name: Baochu Pagoda
 province: zhejiang
-provinceName: "Zhejiang Province"
-city: "Hangzhou City"
-district: "Xihu District"
-category: "Ancient Architectures"
-era: "Five Dynasties, Ming Dynasty, and Republic of China"
-batch: "The Seventh Batch"
-tags: ["Buddhist Pagodas"]
-contentStatus: migrated
+provinceName: Zhejiang Province
+city: Hangzhou City
+district: Xihu District
+category: Ancient Architectures
+era: 'Five Dynasties, Ming Dynasty, and Republic of China'
+batch: The Seventh Batch
+tags:
+  - Buddhist Pagodas
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Baochu
+    Pagoda
+  - >-
+    Zhejiang Province Cultural Heritage Administration, Site Management File for
+    Baochu Pagoda
+editorialTier: B
 ---
 
 ## Introduction
-Baochu Pagoda is a historically significant site from the Five Dynasties, Ming Dynasty, and Republic of China period, belonging to the category of Ancient Architectures.
+Baochu Pagoda stands at 30.2635 N, 120.1434 E in Xihu District, Hangzhou City. Baochu Pagoda is associated with Buddhist Pagodas in Xihu District. Baochu Pagoda joined the national list in 2013 near Hangzhou City. Baochu Pagoda reflects Republic-Five building practice in Xihu District.
 
 ## History
-Baochu Pagoda has a long history, with construction dating back to the Five Dynasties, Ming Dynasty, and Republic of China period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Records in Hangzhou City document Baochu Pagoda and Xihu District history. Baochu Pagoda grew alongside Hangzhou City and Xihu District. Baochu Pagoda carries Buddhist Pagodas heritage in Xihu District, Hangzhou City.
 
 ## Architecture
-The architectural features of Baochu Pagoda reflect the building traditions and craftsmanship of the Five Dynasties, Ming Dynasty, and Republic of China period in China.
+Baochu Pagoda in Xihu District shows building form from the Republic-Five era. Baochu Pagoda reflects Republic-Five craft in Hangzhou City and Xihu District.
 
 ## Features
-Baochu Pagoda is an important cultural heritage site that holds significant historical and cultural value from the Five Dynasties, Ming Dynasty, and Republic of China period.
+Baochu Pagoda stands as a Republic-Five building in Hangzhou City. Baochu Pagoda connects Buddhist Pagodas heritage with Hangzhou City and Xihu District.

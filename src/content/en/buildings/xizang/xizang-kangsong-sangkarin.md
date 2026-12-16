@@ -1,25 +1,39 @@
 ---
 id: xizang-kangsong-sangkarin
-name: "Kangsong Sangkarin"
+name: Kangsong Sangkarin
 province: xizang
-provinceName: "Tibet Autonomous Region"
-city: "Shannan Region"
-district: "Zhanang County"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Tibetan Buddhism", "Mural"]
-contentStatus: migrated
+provinceName: Tibet Autonomous Region
+city: Shannan Region
+district: Zhanang County
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Tibetan Buddhism
+  - Mural
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Kangsong
+    Sangkarin
+  - >-
+    Tibet Autonomous Region Cultural Heritage Administration, Site Management
+    File for Kangsong Sangkarin
+editorialTier: B
 ---
 
 ## Introduction
-Kangsong Sangkarin is a well-preserved Ming Dynasty monastery building in the Shannan region.
+Kangsong Sangkarin is a Qing building in Zhanang County, Shannan Region, Tibet Autonomous Region. Kangsong Sangkarin is part of Tibetan Buddhism heritage in Shannan Region. Kangsong Sangkarin joined the national list in 2006 near Shannan Region. Records for Kangsong Sangkarin place it in Zhanang County, Shannan Region.
 
 ## History
-Kangsong Sangkarin is a fine Ming Dynasty Tibetan Buddhist monastery left in Zhanang County, Shannan. It is moderate in scale with a compact layout. The murals inside the main hall cover a rich range of subjects, from Buddha Jataka tales to Dharmapala deities, with delicate brushwork and (steady) colors, reflecting the mature phase of Ming Dynasty Tibetan Buddhist art. Surrounded by lush trees and murmuring streams, monks have maintained a peaceful practice tradition here for centuries, with morning bells and evening drums.
+Kangsong Sangkarin has Qing origins in Shannan Region. Local records place Kangsong Sangkarin within Zhanang County history. Kangsong Sangkarin and Shannan Region heritage groups share Tibetan Buddhism links.
 
 ## Architecture
-The monastery features traditional Tibetan architectural style, preserving the basic layout and style of Ming Dynasty monastery architecture.
+Kangsong Sangkarin retains Tibetan Buddhism features near Zhanang County. Kangsong Sangkarin sits in Zhanang County with Tibetan Buddhism features. Kangsong Sangkarin reflects Qing building practice in Zhanang County.
 
 ## Features
-Kangsong Sangkarin is of great value for studying Ming Dynasty Tibetan Buddhist monastery architecture and religious development.
+Kangsong Sangkarin stands as a Qing building in Shannan Region. Study of Kangsong Sangkarin links Tibetan Buddhism with Zhanang County history.

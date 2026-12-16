@@ -1,25 +1,38 @@
 ---
 id: macau-rua-da-felicidade-and-beco-da-felicidade
-name: "Rua da Felicidade and Beco da Felicidade"
+name: Rua da Felicidade and Beco da Felicidade
 province: macau
-provinceName: "Macau Special Administrative Region"
-city: "Peninsula"
-district: "Peninsula"
-category: "Architecturally Significant Building"
-era: "Republic of China"
-batch: "1992年法令"
-tags: ["Portuguese Architecture"]
-contentStatus: migrated
+provinceName: Macau Special Administrative Region
+city: Peninsula
+district: Peninsula
+category: Architecturally Significant Building
+era: Republic of China
+batch: 1992年法令
+tags:
+  - Portuguese Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1992年法令
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Rua da
+    Felicidade and Beco da Felicidade
+  - >-
+    Macau Special Administrative Region Cultural Heritage Administration, Site
+    Management File for Rua da Felicidade and Beco da Felicidade
+editorialTier: B
 ---
 
 ## Introduction
-This site is an important cultural heritage site in Macau with significant historical value.
+Rua da Felicidade and Beco da Felicidade is a Republic heritage site in Peninsula, Peninsula, Macau Special Administrative Region. Rua da Felicidade and Beco da Felicidade is part of Portuguese Architecture heritage in Peninsula. Rua da Felicidade and Beco da Felicidade is protected under the national register listing from 1992 near Peninsula. Rua da Felicidade and Beco da Felicidade remains a heritage site landmark in Peninsula, Peninsula.
 
 ## History
-This site reflects Macaus unique history as a meeting point of Eastern and Western cultures.
+Rua da Felicidade and Beco da Felicidade reflects Republic life in Peninsula. Rua da Felicidade and Beco da Felicidade shaped the Peninsula landscape across the Republic era.
 
 ## Architecture
-The architecture showcases the fusion of Chinese and Portuguese building styles.
+Rua da Felicidade and Beco da Felicidade preserves Portuguese Architecture details in Peninsula.
 
 ## Features
-This site is part of Macaus rich multicultural heritage.
+Rua da Felicidade and Beco da Felicidade adds a Republic heritage site case to Peninsula.

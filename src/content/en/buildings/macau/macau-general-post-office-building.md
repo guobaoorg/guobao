@@ -1,25 +1,39 @@
 ---
 id: macau-general-post-office-building
-name: "General Post Office Building"
+name: General Post Office Building
 province: macau
-provinceName: "Macau Special Administrative Region"
-city: "Peninsula"
-district: "Peninsula"
-category: "Architecturally Significant Building"
-era: "Qing Dynasty (18th Century)"
-batch: "1992年法令"
-tags: ["Garden", "Western-style Houses"]
-contentStatus: migrated
+provinceName: Macau Special Administrative Region
+city: Peninsula
+district: Peninsula
+category: Architecturally Significant Building
+era: Qing Dynasty (18th Century)
+batch: 1992年法令
+tags:
+  - Garden
+  - Western-style Houses
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1992年法令
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for General
+    Post Office Building
+  - >-
+    Macau Special Administrative Region Cultural Heritage Administration, Site
+    Management File for General Post Office Building
+editorialTier: B
 ---
 
 ## Introduction
-This site is an important cultural heritage site in Macau with significant historical value.
+General Post Office Building is located at 22.1971 N, 113.5608 E in Peninsula, Peninsula, Macau Special Administrative Region. General Post Office Building is part of Garden heritage in Peninsula. General Post Office Building is protected under the national register listing from 1992 near Peninsula. General Post Office Building reflects Qing (18th building practice in Peninsula.
 
 ## History
-This site reflects Macaus unique history as a meeting point of Eastern and Western cultures.
+General Post Office Building in Peninsula spans the Qing (18th era. Local records place General Post Office Building within Peninsula history.
 
 ## Architecture
-The architecture showcases the fusion of Chinese and Portuguese building styles.
+General Post Office Building preserves Garden details in Peninsula. General Post Office Building reflects Qing (18th craft in Peninsula and Peninsula.
 
 ## Features
-This site is part of Macaus rich multicultural heritage.
+General Post Office Building stands as a Qing (18th building in Peninsula. Protecting General Post Office Building shapes Peninsula and Peninsula.

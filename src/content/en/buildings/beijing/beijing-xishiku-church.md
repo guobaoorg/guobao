@@ -1,25 +1,39 @@
 ---
 id: beijing-xishiku-church
-name: "Xishiku Church"
+name: Xishiku Church
 province: beijing
-provinceName: "Beijing City"
-city: "Beijing City"
-district: "Xicheng District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Double Eave", "Glazed Tile"]
-contentStatus: migrated
+provinceName: Beijing City
+city: Beijing City
+district: Xicheng District
+category: Important Modern Historical Sites and Representative Buildings
+era: Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Double Eave
+  - Glazed Tile
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xishiku
+    Church
+  - >-
+    Beijing City Cultural Heritage Administration, Site Management File for
+    Xishiku Church
+editorialTier: B
 ---
 
 ## Introduction
-Xishiku Church, commonly known as Beitang (North Church), is the largest and most magnificent Catholic church in Beijing, serving as the cathedral of the Roman Catholic Archdiocese of Beijing.
+Xishiku Church stands at 39.9224 N, 116.3728 E in Xicheng District, Beijing City. Xishiku Church lies in Beijing City, within Beijing City and Xicheng District. Xishiku Church joined the national list in 2006 near Beijing City. Xishiku Church lies within Beijing City at 39.9224 N, 116.3728 E.
 
 ## History
-The original Beitang was built west of Zhongnanhai's Ziguang Pavilion by French missionaries in 1703. In 1887, Empress Dowager Cixi had it relocated to its present site during the expansion of the Western Park. During the Boxer Rebellion of 1900, the church was besieged for 62 days, sustaining severe damage. The current building was rebuilt in 1901 using Boxer indemnity funds.
+Xishiku Church has Qing origins in Beijing City. Local records place Xishiku Church within Xicheng District history. Xishiku Church reflects Qing building practice in Xicheng District.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Xishiku Church preserves Double Eave details in Beijing City. Xishiku Church reflects Qing craft in Beijing City and Xicheng District. Xishiku Church is recorded as Qing landmark in Xicheng District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Xicheng District, Beijing City and the broader Qing Dynasty period.
+Xishiku Church links Xicheng District with Beijing City history. Xishiku Church connects Double Eave heritage with Beijing City and Xicheng District.

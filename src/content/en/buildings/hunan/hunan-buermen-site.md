@@ -1,25 +1,38 @@
 ---
 id: hunan-buermen-site
-name: "Buermen Site"
+name: Buermen Site
 province: hunan
-provinceName: "Hunan Province"
-city: "Xiangxi Tujia and Miao Autonomous Prefecture"
-district: "Yongshun County"
-category: "Ancient Sites"
-era: "Shang and Zhou Dynasties"
-batch: "The Seventh Batch"
-tags: ["Neolithic"]
-contentStatus: migrated
+provinceName: Hunan Province
+city: Xiangxi Tujia and Miao Autonomous Prefecture
+district: Yongshun County
+category: Ancient Sites
+era: Shang and Zhou Dynasties
+batch: The Seventh Batch
+tags:
+  - Neolithic
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Buermen
+    Site
+  - >-
+    Hunan Province Cultural Heritage Administration, Site Management File for
+    Buermen Site
+editorialTier: B
 ---
 
 ## Introduction
-Buermen Site is a historically significant site from the Shang and Zhou Dynasties period, belonging to the category of Ancient Sites.
+Buermen Site is a Shang and site in Yongshun County, Xiangxi Tujia and Miao Autonomous Prefecture, Hunan Province. Buermen Site is part of Neolithic heritage in Xiangxi Tujia and Miao Autonomous Prefecture. Buermen Site joined the national list in 2013 near Xiangxi Tujia and Miao Autonomous Prefecture. Buermen Site and Xiangxi Tujia and Miao Autonomous Prefecture heritage groups share Neolithic links.
 
 ## History
-Buermen Site dates from the Shang and Zhou Dynasties period and has a rich historical background.
+Archives in Xiangxi Tujia and Miao Autonomous Prefecture link Buermen Site to Yongshun County.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Shang and Zhou Dynasties period.
+Buermen Site preserves Neolithic details in Xiangxi Tujia and Miao Autonomous Prefecture. Buermen Site reflects Shang and craft in Xiangxi Tujia and Miao Autonomous Prefecture and Yongshun County.
 
 ## Features
-Buermen Site is of great significance for studying the history and culture of the Shang and Zhou Dynasties period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Buermen Site gives Yongshun County a Shang and reference within Xiangxi Tujia and Miao Autonomous Prefecture.

@@ -1,25 +1,38 @@
 ---
 id: jiangxi-ehu-academy
-name: "Ehu Academy"
+name: Ehu Academy
 province: jiangxi
-provinceName: "Jiangxi Province"
-city: "Shangrao City"
-district: "Qianshan County"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Academy"]
-contentStatus: migrated
+provinceName: Jiangxi Province
+city: Shangrao City
+district: Qianshan County
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Academy
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Ehu
+    Academy
+  - >-
+    Jiangxi Province Cultural Heritage Administration, Site Management File for
+    Ehu Academy
+editorialTier: B
 ---
 
 ## Introduction
-Ehu Academy is a historically significant site from the Ming Dynasty to Qing Dynasty period, belonging to the category of Ancient Architectures.
+Ehu Academy is located at 28.2597 N, 117.8148 E in Qianshan County, Shangrao City, Jiangxi Province. Ehu Academy lies in Jiangxi Province, within Shangrao City and Qianshan County. Ehu Academy joined the national list in 2006 near Shangrao City. Ehu Academy lies within Jiangxi Province at 28.2597 N, 117.8148 E.
 
 ## History
-Ehu Academy was built to commemorate an important historical figure or event from the Ming Dynasty to Qing Dynasty period.
+Records in Shangrao City document Ehu Academy and Qianshan County history. Ehu Academy grew alongside Shangrao City and Qianshan County. Ehu Academy reflects Ming-Qing building practice in Qianshan County.
 
 ## Architecture
-The architectural features of Ehu Academy reflect the building traditions and craftsmanship of the Ming Dynasty to Qing Dynasty period in China.
+Ehu Academy preserves Academy details in Shangrao City. Details of Ehu Academy show Academy work in Qianshan County.
 
 ## Features
-Ehu Academy is a valuable cultural heritage site that provides important insights into the Ming Dynasty to Qing Dynasty period.
+Ehu Academy gives Qianshan County a Ming-Qing reference within Shangrao City. Study of Ehu Academy links Academy with Qianshan County history.

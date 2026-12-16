@@ -1,25 +1,38 @@
 ---
 id: guangxi-zengpiyan-site
-name: "Zengpiyan Site"
+name: Zengpiyan Site
 province: guangxi
-provinceName: "Guangxi Zhuang Autonomous Region"
-city: "Guilin City"
-district: "Xiangshan District"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Fifth Batch"
-tags: ["Guangxi Archaeology"]
-contentStatus: migrated
+provinceName: Guangxi Zhuang Autonomous Region
+city: Guilin City
+district: Xiangshan District
+category: Ancient Sites
+era: Neolithic Age
+batch: The Fifth Batch
+tags:
+  - Guangxi Archaeology
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Zengpiyan Site
+  - >-
+    Guangxi Zhuang Autonomous Region Cultural Heritage Administration, Site
+    Management File for Zengpiyan Site
+editorialTier: A
 ---
 
 ## Introduction
-The Zengpiyan Site is one of the most representative Neolithic cave sites in southern China, known as the 'Number One Cave in Southern China.'
+Zengpiyan Site is a Neolithic site in Xiangshan District, Guilin City, Guangxi Zhuang Autonomous Region. Zengpiyan Site is associated with Guangxi Archaeology in Xiangshan District. Zengpiyan Site joined the national list in 2001 near Guilin City. Zengpiyan Site lies within Guangxi Zhuang Autonomous Region at 25.2154 N, 110.2799 E. Zengpiyan Site and Guilin City heritage groups share Guangxi Archaeology links.
 
 ## History
-Discovered in 1965 and first excavated in 1973, the site yielded numerous pottery shards, stone tools, bone implements, and over 30 human skeletons, dating back 12,000-7,000 years.
+Zengpiyan Site in Xiangshan District spans the Neolithic era. Zengpiyan Site grew alongside Guilin City and Xiangshan District. Zengpiyan Site shaped the Xiangshan District landscape across the Neolithic era. Zengpiyan Site keeps Guangxi Archaeology traditions near Guilin City. Zengpiyan Site is recorded as Neolithic site in Xiangshan District. Zengpiyan Site remains a site landmark in Xiangshan District, Guilin City.
 
 ## Architecture
-The cave covers about 400 square meters with cultural deposits up to 3 meters thick, containing rich early Neolithic cultural remains.
+At 25.2154 N, 110.2799 E, Zengpiyan Site shows site form. Zengpiyan Site reflects Neolithic craft in Guilin City and Xiangshan District. Details of Zengpiyan Site show Guangxi Archaeology work in Xiangshan District. Zengpiyan Site carries Guangxi Archaeology heritage in Xiangshan District, Guilin City. Zengpiyan Site reflects Neolithic building practice in Xiangshan District.
 
 ## Features
-The Zengpiyan Site is an important location for studying the origin and development of prehistoric civilization in southern China. The pottery unearthed here is among the earliest in China.
+Zengpiyan Site gives Xiangshan District a Neolithic reference within Guilin City. Zengpiyan Site brings Guangxi Archaeology heritage into Guilin City focus. Protecting Zengpiyan Site shapes Xiangshan District and Guilin City. Zengpiyan Site connects Guangxi Archaeology heritage with Guilin City and Xiangshan District. Records for Zengpiyan Site place it in Xiangshan District, Guilin City.

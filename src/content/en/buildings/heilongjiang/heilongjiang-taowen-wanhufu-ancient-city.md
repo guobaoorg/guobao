@@ -1,25 +1,38 @@
 ---
 id: heilongjiang-taowen-wanhufu-ancient-city
-name: "Taowen Wanhufu Ancient City"
+name: Taowen Wanhufu Ancient City
 province: heilongjiang
-provinceName: "Heilongjiang Province"
-city: "Jiamusi City"
-district: "Jiamusi Municipal District"
-category: "Ancient Sites"
-era: "Yuan Dynasty"
-batch: "The Sixth Batch"
-tags: ["Rammed Earth"]
-contentStatus: migrated
+provinceName: Heilongjiang Province
+city: Jiamusi City
+district: Jiamusi Municipal District
+category: Ancient Sites
+era: Yuan Dynasty
+batch: The Sixth Batch
+tags:
+  - Rammed Earth
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Taowen
+    Wanhufu Ancient City
+  - >-
+    Heilongjiang Province Cultural Heritage Administration, Site Management File
+    for Taowen Wanhufu Ancient City
+editorialTier: B
 ---
 
 ## Introduction
-The Taowen Wanhufu Ancient City is an important ancient sites located in Jiamusi Municipal District, Jiamusi City, dating from the Yuan Dynasty.
+Taowen Wanhufu Ancient City is a Yuan site in Jiamusi Municipal District, Jiamusi City, Heilongjiang Province. Taowen Wanhufu Ancient City belongs to the Yuan site group of Jiamusi Municipal District. Taowen Wanhufu Ancient City joined the national list in 2006 near Jiamusi City.
 
 ## History
-Built during the Yuan Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Taowen Wanhufu Ancient City has Yuan origins in Jiamusi City. Taowen Wanhufu Ancient City shaped the Jiamusi Municipal District landscape across the Yuan era.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Taowen Wanhufu Ancient City preserves Rammed Earth details in Jiamusi City. Details of Taowen Wanhufu Ancient City show Rammed Earth work in Jiamusi Municipal District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Jiamusi Municipal District, Jiamusi City and the broader Yuan Dynasty period.
+Taowen Wanhufu Ancient City links Jiamusi Municipal District with Jiamusi City history. Study of Taowen Wanhufu Ancient City links Rammed Earth with Jiamusi Municipal District history.

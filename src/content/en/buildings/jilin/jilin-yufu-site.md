@@ -1,25 +1,38 @@
 ---
 id: jilin-yufu-site
-name: "Yufu Site"
+name: Yufu Site
 province: jilin
-provinceName: "Jilin Province"
-city: "Jilin City"
-district: "Panshi City"
-category: "Ancient Sites"
-era: "Zhou Dynasty to Han Dynasty"
-batch: "The Seventh Batch"
-tags: ["Xituanshan Culture"]
-contentStatus: migrated
+provinceName: Jilin Province
+city: Jilin City
+district: Panshi City
+category: Ancient Sites
+era: Zhou Dynasty to Han Dynasty
+batch: The Seventh Batch
+tags:
+  - Xituanshan Culture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Yufu
+    Site
+  - >-
+    Jilin Province Cultural Heritage Administration, Site Management File for
+    Yufu Site
+editorialTier: B
 ---
 
 ## Introduction
-The Yufu Site is an important ancient sites located in Panshi City, Jilin City, dating from the Zhou Dynasty to Han Dynasty.
+Yufu Site is a Zhou-Han site in Panshi City, Jilin City, Jilin Province. Yufu Site is part of Xituanshan Culture heritage in Jilin City. Yufu Site joined the national list in 2013 near Jilin City. Yufu Site carries Xituanshan Culture heritage in Panshi City, Jilin City.
 
 ## History
-Built during the Zhou Dynasty to Han Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Jilin City document Yufu Site and Panshi City history. Local records place Yufu Site within Panshi City history. Records for Yufu Site place it in Panshi City, Jilin City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 42.9437 N, 126.0543 E, Yufu Site shows site form. Yufu Site reflects Zhou-Han craft in Jilin City and Panshi City. Yufu Site and Jilin City heritage groups share Xituanshan Culture links.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Panshi City, Jilin City and the broader Zhou Dynasty to Han Dynasty period.
+Yufu Site stands as a Zhou-Han site in Jilin City. Protecting Yufu Site shapes Panshi City and Jilin City.

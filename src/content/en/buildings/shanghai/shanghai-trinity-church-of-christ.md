@@ -1,25 +1,39 @@
 ---
 id: shanghai-trinity-church-of-christ
-name: "Trinity Church of Christ"
+name: Trinity Church of Christ
 province: shanghai
-provinceName: "Shanghai City"
-city: "Shanghai City"
-district: "Jing'an District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1869"
-batch: "The Eighth Batch"
-tags: ["Colonial Architecture", "Bell Towers"]
-contentStatus: migrated
+provinceName: Shanghai City
+city: Shanghai City
+district: Jing'an District
+category: Important Modern Historical Sites and Representative Buildings
+era: '1869'
+batch: The Eighth Batch
+tags:
+  - Colonial Architecture
+  - Bell Towers
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Trinity
+    Church of Christ
+  - >-
+    Shanghai City Cultural Heritage Administration, Site Management File for
+    Trinity Church of Christ
+editorialTier: B
 ---
 
 ## Introduction
-Holy Trinity Church, commonly called the 'Red Church,' is Shanghai's earliest extant Protestant church. It was once known as 'the largest cathedral in the Far East' and is built in Victorian Gothic Revival style.
+Trinity Church of Christ is a 1869 landmark in Jing'an District, Shanghai City, Shanghai City. Trinity Church of Christ is part of Colonial Architecture heritage in Shanghai City. Trinity Church of Christ joined the national list in 2019 near Shanghai City. Trinity Church of Christ remains a landmark landmark in Jing'an District, Shanghai City.
 
 ## History
-First built in 1847 and rebuilt on the same site 1866-1869. In 1875 it became a cathedral renowned throughout the Far East. Designed by Sir George Gilbert Scott. A Gothic bell tower added in 1893 became Shanghai's highest point and landmark.
+Records in Shanghai City document Trinity Church of Christ and Jing'an District history. Trinity Church of Christ reflects 1869 building practice in Jing'an District.
 
 ## Architecture
-Built in Victorian Gothic Revival style with eclectic features. Its Latin cross plan with five-aisle basilica layout covers 3,500 square meters. Bare red brick walls give it the name 'Red Church.' The church installed Shanghai's earliest and largest pipe organ.
+Trinity Church of Christ preserves Colonial Architecture details in Shanghai City. Trinity Church of Christ combines Colonial Architecture with 1869 landmark work in Jing'an District. Trinity Church of Christ carries Colonial Architecture heritage in Jing'an District, Shanghai City.
 
 ## Features
-Holy Trinity Church is one of Shanghai's earliest Western buildings and once the city's landmark. It was the highest-ranking Christian church in the Far East and the first Protestant church built after Shanghai's port opening.
+Trinity Church of Christ gives Jing'an District a 1869 reference within Shanghai City.

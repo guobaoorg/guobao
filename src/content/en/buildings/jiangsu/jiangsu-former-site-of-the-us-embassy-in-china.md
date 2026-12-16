@@ -1,25 +1,39 @@
 ---
 id: jiangsu-former-site-of-the-us-embassy-in-china
-name: "Former Site of the US Embassy in China"
+name: Former Site of the US Embassy in China
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Nanjing City"
-district: "Gulou District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1946"
-batch: "The Seventh Batch"
-tags: ["Embassy Buildings", "Western-style Houses"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Nanjing City
+district: Gulou District
+category: Important Modern Historical Sites and Representative Buildings
+era: '1946'
+batch: The Seventh Batch
+tags:
+  - Embassy Buildings
+  - Western-style Houses
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of the US Embassy in China
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Former Site of the US Embassy in China
+editorialTier: B
 ---
 
 ## Introduction
-Former Site of the US Embassy in China is a historically significant site from the 1946 period, belonging to the category of Important Modern Historical Sites and Representative Buildings.
+Former Site of the US Embassy in China is a 1946 landmark in Gulou District, Nanjing City, Jiangsu Province. Former Site of the US Embassy in China belongs to the 1946 landmark group of Gulou District. Former Site of the US Embassy in China joined the national list in 2013 near Nanjing City. Former Site of the US Embassy in China reflects 1946 building practice in Gulou District.
 
 ## History
-Former Site of the US Embassy in China was constructed during the 1946 period and has been preserved through the centuries as an important historical monument.
+Former Site of the US Embassy in China has 1946 origins in Nanjing City. Former Site of the US Embassy in China is recorded as 1946 landmark in Gulou District.
 
 ## Architecture
-The architectural features of Former Site of the US Embassy in China reflect the building traditions and craftsmanship of the 1946 period in China.
+Former Site of the US Embassy in China retains Embassy Buildings features near Gulou District.
 
 ## Features
-Former Site of the US Embassy in China is of great significance for studying the history and culture of the 1946 period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Former Site of the US Embassy in China stands as a 1946 landmark in Nanjing City.

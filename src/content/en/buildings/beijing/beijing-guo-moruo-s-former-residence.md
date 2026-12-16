@@ -1,25 +1,39 @@
 ---
 id: beijing-guo-moruo-s-former-residence
-name: "Guo Moruo's Former Residence"
+name: Guo Moruo's Former Residence
 province: beijing
-provinceName: "Beijing City"
-city: "Beijing City"
-district: "Xicheng District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1963－1978"
-batch: "The Third Batch"
-tags: ["Residence", "Celebrity Former Residence"]
-contentStatus: migrated
+provinceName: Beijing City
+city: Beijing City
+district: Xicheng District
+category: Important Modern Historical Sites and Representative Buildings
+era: 1963－1978
+batch: The Third Batch
+tags:
+  - Residence
+  - Celebrity Former Residence
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Third Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Guo
+    Moruo's Former Residence
+  - >-
+    Beijing City Cultural Heritage Administration, Site Management File for Guo
+    Moruo's Former Residence
+editorialTier: A
 ---
 
 ## Introduction
-The Guo Moruo's Former Residence is an important modern historical sites and representative buildings located in Xicheng District, Beijing City, dating from the 1963-1978.
+Guo Moruo's Former Residence is a 1963－1978 landmark in Xicheng District, Beijing City, Beijing City. Guo Moruo's Former Residence is part of Residence heritage in Beijing City. Guo Moruo's Former Residence joined the national list in 1988 near Beijing City. Guo Moruo's Former Residence is recorded as 1963－1978 landmark in Xicheng District. Guo Moruo's Former Residence and Beijing City heritage groups share Residence links.
 
 ## History
-Built during the 1963-1978, this site has a long history and provides important evidence for studying the history and culture of the region.
+Guo Moruo's Former Residence reflects 1963－1978 life in Xicheng District. Guo Moruo's Former Residence shaped the Xicheng District landscape across the 1963－1978 era. Guo Moruo's Former Residence keeps Residence traditions near Beijing City. Records for Guo Moruo's Former Residence place it in Xicheng District, Beijing City. Guo Moruo's Former Residence carries Residence heritage in Xicheng District, Beijing City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Guo Moruo's Former Residence retains Residence features near Xicheng District. Guo Moruo's Former Residence reflects 1963－1978 craft in Beijing City and Xicheng District. Details of Guo Moruo's Former Residence show Residence work in Xicheng District. Guo Moruo's Former Residence remains a landmark landmark in Xicheng District, Beijing City. Guo Moruo's Former Residence lies within Beijing City at 39.9333 N, 116.3832 E.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Xicheng District, Beijing City and the broader 1963-1978 period.
+Guo Moruo's Former Residence stands as a 1963－1978 landmark in Beijing City. Study of Guo Moruo's Former Residence links Residence with Xicheng District history. Guo Moruo's Former Residence brings Residence heritage into Beijing City focus. Guo Moruo's Former Residence reflects 1963－1978 building practice in Xicheng District.

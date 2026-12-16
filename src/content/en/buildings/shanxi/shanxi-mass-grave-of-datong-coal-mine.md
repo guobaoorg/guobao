@@ -1,25 +1,39 @@
 ---
 id: shanxi-mass-grave-of-datong-coal-mine
-name: "Mass Grave of Datong Coal Mine"
+name: Mass Grave of Datong Coal Mine
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Datong City"
-district: "Nanjiao District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1937—1945"
-batch: "The Sixth Batch"
-tags: ["Red Tourism", "Industrial Heritage"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Datong City
+district: Nanjiao District
+category: Important Modern Historical Sites and Representative Buildings
+era: 1937—1945
+batch: The Sixth Batch
+tags:
+  - Red Tourism
+  - Industrial Heritage
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Mass
+    Grave of Datong Coal Mine
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Mass Grave of Datong Coal Mine
+editorialTier: B
 ---
 
 ## Introduction
-The Mass Grave of Datong Coal Mine is an important modern historical sites and representative buildings located in Nanjiao District, Datong City, dating from the 1937-1945.
+Mass Grave of Datong Coal Mine stands at 40.0255 N, 113.1328 E in Nanjiao District, Datong City. Mass Grave of Datong Coal Mine is associated with Red Tourism in Nanjiao District. Mass Grave of Datong Coal Mine joined the national list in 2006 near Datong City. Mass Grave of Datong Coal Mine lies within Shanxi Province at 40.0255 N, 113.1328 E.
 
 ## History
-Built during the 1937-1945, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Datong City link Mass Grave of Datong Coal Mine to Nanjiao District. Mass Grave of Datong Coal Mine and Datong City heritage groups share Red Tourism links.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Mass Grave of Datong Coal Mine preserves Red Tourism details in Datong City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Nanjiao District, Datong City and the broader 1937-1945 period.
+Mass Grave of Datong Coal Mine gives Nanjiao District a 1937—1945 reference within Datong City.

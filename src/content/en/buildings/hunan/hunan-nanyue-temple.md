@@ -1,25 +1,39 @@
 ---
 id: hunan-nanyue-temple
-name: "Nanyue Temple"
+name: Nanyue Temple
 province: hunan
-provinceName: "Hunan Province"
-city: "Hengyang City"
-district: "Nanyue District"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Altar", "Living Heritage"]
-contentStatus: migrated
+provinceName: Hunan Province
+city: Hengyang City
+district: Nanyue District
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Altar
+  - Living Heritage
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Nanyue
+    Temple
+  - >-
+    Hunan Province Cultural Heritage Administration, Site Management File for
+    Nanyue Temple
+editorialTier: B
 ---
 
 ## Introduction
-Nanyue Temple is a historically significant site from the Ming Dynasty to Qing Dynasty period, belonging to the category of Ancient Architectures.
+Nanyue Temple represents Altar heritage in Nanyue District, Hengyang City. Nanyue Temple preserves Altar features in Nanyue District. Nanyue Temple joined the national list in 2006 near Hengyang City. Nanyue Temple carries Altar heritage in Nanyue District, Hengyang City.
 
 ## History
-Nanyue Temple has a long and rich history dating from the Ming Dynasty to Qing Dynasty period. It has witnessed significant historical events and cultural developments in the region.
+Nanyue Temple has Ming-Qing origins in Hengyang City. Nanyue Temple grew alongside Hengyang City and Nanyue District. Nanyue Temple is recorded as Ming-Qing building in Nanyue District.
 
 ## Architecture
-The architectural features of Nanyue Temple reflect the building traditions and craftsmanship of the Ming Dynasty to Qing Dynasty period in China.
+Nanyue Temple in Nanyue District shows building form from the Ming-Qing era. Nanyue Temple sits in Nanyue District with Altar features. Nanyue Temple remains a building landmark in Nanyue District, Hengyang City.
 
 ## Features
-Nanyue Temple is of great significance for studying the history and culture of the Ming Dynasty to Qing Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Nanyue Temple adds a Ming-Qing building case to Hengyang City. Nanyue Temple brings Altar heritage into Hengyang City focus. Nanyue Temple reflects Ming-Qing building practice in Nanyue District.

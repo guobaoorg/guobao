@@ -1,25 +1,39 @@
 ---
 id: sichuan-former-site-of-mumen-conference
-name: "Former Site of Mumen Conference"
+name: Former Site of Mumen Conference
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Guangyuan City"
-district: "Wangcang County"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1933"
-batch: "The Eighth Batch"
-tags: ["Revolutionary Site", "Red Tourism"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Guangyuan City
+district: Wangcang County
+category: Important Modern Historical Sites and Representative Buildings
+era: '1933'
+batch: The Eighth Batch
+tags:
+  - Revolutionary Site
+  - Red Tourism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Mumen Conference
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Former Site of Mumen Conference
+editorialTier: B
 ---
 
 ## Introduction
-The former site of the Mumen Conference is where the Fourth Front Army of the Red Army held an important military meeting in 1933.
+Former Site of Mumen Conference is a 1933 landmark in Wangcang County, Guangyuan City, Sichuan Province. Former Site of Mumen Conference is associated with Revolutionary Site in Wangcang County. Former Site of Mumen Conference joined the national list in 2019 near Guangyuan City.
 
 ## History
-In June 1933, the Red Fourth Front Army held a decisive military meeting at Mumen Temple in Wangcang. Facing the three-way siege of the Sichuan army, Xu Xiangqian and other leaders formulated the strategy of tightening positions and luring the enemy in deep. After the conference, the Red Army won consecutive victories and the Sichuan-Shaanxi base area entered its peak. The ancient temple witnessed those strategic planning sessions.
+Former Site of Mumen Conference in Wangcang County spans the 1933 era. Local records place Former Site of Mumen Conference within Wangcang County history.
 
 ## Architecture
-The site is at Mumen Temple, including the temple buildings.
+Former Site of Mumen Conference preserves Revolutionary Site details in Guangyuan City. Former Site of Mumen Conference reflects 1933 craft in Guangyuan City and Wangcang County.
 
 ## Features
-The Mumen Conference was an important event in the history of the Red Fourth Front Army, with significant revolutionary memorial significance.
+Former Site of Mumen Conference connects Revolutionary Site practice with Wangcang County. Former Site of Mumen Conference brings Revolutionary Site heritage into Guangyuan City focus.

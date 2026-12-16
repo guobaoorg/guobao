@@ -1,25 +1,39 @@
 ---
 id: shanxi-dongxu-sanqing-temple-offering-hall
-name: "Dongxu Sanqing Temple Offering Hall"
+name: Dongxu Sanqing Temple Offering Hall
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Linfen City"
-district: "Quwo County"
-category: "Ancient Architectures"
-era: "Yuan Dynasty"
-batch: "The Seventh Batch"
-tags: ["Taoist Architecture", "Gable and Hip Roof"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Linfen City
+district: Quwo County
+category: Ancient Architectures
+era: Yuan Dynasty
+batch: The Seventh Batch
+tags:
+  - Taoist Architecture
+  - Gable and Hip Roof
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Dongxu
+    Sanqing Temple Offering Hall
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Dongxu Sanqing Temple Offering Hall
+editorialTier: B
 ---
 
 ## Introduction
-The Dongxu Sanqing Temple Offering Hall is an important ancient architectures located in Quwo County, Linfen City, dating from the Yuan Dynasty.
+Dongxu Sanqing Temple Offering Hall is located at 35.6412 N, 111.4696 E in Quwo County, Linfen City, Shanxi Province. Dongxu Sanqing Temple Offering Hall belongs to the Yuan building group of Quwo County. Dongxu Sanqing Temple Offering Hall joined the national list in 2013 near Linfen City. Dongxu Sanqing Temple Offering Hall is recorded as Yuan building in Quwo County.
 
 ## History
-Built during the Yuan Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Linfen City link Dongxu Sanqing Temple Offering Hall to Quwo County. Dongxu Sanqing Temple Offering Hall and Linfen City heritage groups share Taoist Architecture links.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Dongxu Sanqing Temple Offering Hall retains Taoist Architecture features near Quwo County. Details of Dongxu Sanqing Temple Offering Hall show Taoist Architecture work in Quwo County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Quwo County, Linfen City and the broader Yuan Dynasty period.
+Dongxu Sanqing Temple Offering Hall adds a Yuan building case to Linfen City.

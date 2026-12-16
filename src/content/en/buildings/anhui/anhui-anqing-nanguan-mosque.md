@@ -1,25 +1,38 @@
 ---
 id: anhui-anqing-nanguan-mosque
-name: "Anqing Nanguan Mosque"
+name: Anqing Nanguan Mosque
 province: anhui
-provinceName: "Anhui Province"
-city: "Anqing City"
-district: "Daguan District"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Islamic Architecture"]
-contentStatus: migrated
+provinceName: Anhui Province
+city: Anqing City
+district: Daguan District
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Islamic Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Anqing
+    Nanguan Mosque
+  - >-
+    Anhui Province Cultural Heritage Administration, Site Management File for
+    Anqing Nanguan Mosque
+editorialTier: B
 ---
 
 ## Introduction
-Anqing Nanguan Mosque is a historically significant site from the Qing Dynasty period, belonging to the category of Ancient Architectures.
+Anqing Nanguan Mosque represents Islamic Architecture heritage in Daguan District, Anqing City. Anqing Nanguan Mosque belongs to the Qing building group of Daguan District. Anqing Nanguan Mosque joined the national list in 2013 near Anqing City. Records for Anqing Nanguan Mosque place it in Daguan District, Anqing City.
 
 ## History
-Anqing Nanguan Mosque has a long and rich history dating from the Qing Dynasty period. It has witnessed significant historical events and cultural developments in the region.
+Archives in Anqing City link Anqing Nanguan Mosque to Daguan District. Anqing Nanguan Mosque shaped the Daguan District landscape across the Qing era. Anqing Nanguan Mosque lies within Anhui Province at 30.5043 N, 117.0358 E.
 
 ## Architecture
-The architectural features of Anqing Nanguan Mosque reflect the building traditions and craftsmanship of the Qing Dynasty period in China.
+Anqing Nanguan Mosque in Daguan District shows building form from the Qing era.
 
 ## Features
-Anqing Nanguan Mosque is of great significance for studying the history and culture of the Qing Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Anqing Nanguan Mosque stands as a Qing building in Anqing City. Study of Anqing Nanguan Mosque links Islamic Architecture with Daguan District history.

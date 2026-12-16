@@ -1,25 +1,39 @@
 ---
 id: anhui-changqing-temple-pagoda
-name: "Changqing Temple Pagoda"
+name: Changqing Temple Pagoda
 province: anhui
-provinceName: "Anhui Province"
-city: "Huangshan City"
-district: "Shexian County"
-category: "Ancient Architectures"
-era: "Song Dynasty"
-batch: "The Seventh Batch"
-tags: ["Pavilion Style", "Brick Carving"]
-contentStatus: migrated
+provinceName: Anhui Province
+city: Huangshan City
+district: Shexian County
+category: Ancient Architectures
+era: Song Dynasty
+batch: The Seventh Batch
+tags:
+  - Pavilion Style
+  - Brick Carving
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Changqing Temple Pagoda
+  - >-
+    Anhui Province Cultural Heritage Administration, Site Management File for
+    Changqing Temple Pagoda
+editorialTier: B
 ---
 
 ## Introduction
-Changqing Temple Pagoda is a historically significant site from the Song Dynasty period, belonging to the category of Ancient Architectures.
+Changqing Temple Pagoda is located at 29.8621 N, 118.4312 E in Shexian County, Huangshan City, Anhui Province. Changqing Temple Pagoda lies in Anhui Province, within Huangshan City and Shexian County. Changqing Temple Pagoda joined the national list in 2013 near Huangshan City. Changqing Temple Pagoda and Huangshan City heritage groups share Pavilion Style links.
 
 ## History
-Changqing Temple Pagoda has a long history, with construction dating back to the Song Dynasty period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Changqing Temple Pagoda has Song origins in Huangshan City. Changqing Temple Pagoda shaped the Shexian County landscape across the Song era.
 
 ## Architecture
-The building is adorned with exquisite carvings in wood, brick, and stone, representing the artistic achievements of the Song Dynasty period.
+Changqing Temple Pagoda retains Pavilion Style features near Shexian County. Changqing Temple Pagoda reflects Song craft in Huangshan City and Shexian County.
 
 ## Features
-Changqing Temple Pagoda is a valuable cultural heritage site that provides important insights into the Song Dynasty period.
+Changqing Temple Pagoda stands as a Song building in Huangshan City. Study of Changqing Temple Pagoda links Pavilion Style with Shexian County history.

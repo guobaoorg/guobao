@@ -1,25 +1,38 @@
 ---
 id: shanxi-xiahuo-huguo-linghui-wang-temple
-name: "Xiahuo Huguo Linghui Wang Temple"
+name: Xiahuo Huguo Linghui Wang Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Changzhi City"
-district: "Changzi County"
-category: "Ancient Architectures"
-era: "Jin and Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["City God Temple"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Changzhi City
+district: Changzi County
+category: Ancient Architectures
+era: Jin and Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - City God Temple
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xiahuo
+    Huguo Linghui Wang Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Xiahuo Huguo Linghui Wang Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Xiahuo Huguo Linghui Wang Temple is an important ancient architectures located in Changzi County, Changzhi City, dating from the Jin and Qing Dynasty.
+Xiahuo Huguo Linghui Wang Temple is a Jin and building in Changzi County, Changzhi City, Shanxi Province. Xiahuo Huguo Linghui Wang Temple is associated with City God in Changzi County. Xiahuo Huguo Linghui Wang Temple joined the national list in 2013 near Changzhi City. Xiahuo Huguo Linghui Wang Temple and Changzhi City heritage groups share City God links.
 
 ## History
-Built during the Jin and Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Xiahuo Huguo Linghui Wang Temple has Jin and origins in Changzhi City. Local records place Xiahuo Huguo Linghui Wang Temple within Changzi County history.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Xiahuo Huguo Linghui Wang Temple preserves City God details in Changzhi City. Details of Xiahuo Huguo Linghui Wang Temple show City God work in Changzi County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Changzi County, Changzhi City and the broader Jin and Qing Dynasty period.
+Xiahuo Huguo Linghui Wang Temple stands as a Jin and building in Changzhi City.

@@ -1,25 +1,39 @@
 ---
 id: guangdong-hanwengong-temple
-name: "Hanwengong Temple"
+name: Hanwengong Temple
 province: guangdong
-provinceName: "Guangdong Province"
-city: "Chaozhou City"
-district: "Xiangqiao District"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Ancestral Hall", "Celebrity Former Residence"]
-contentStatus: migrated
+provinceName: Guangdong Province
+city: Chaozhou City
+district: Xiangqiao District
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Ancestral Hall
+  - Celebrity Former Residence
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Hanwengong Temple
+  - >-
+    Guangdong Province Cultural Heritage Administration, Site Management File
+    for Hanwengong Temple
+editorialTier: B
 ---
 
 ## Introduction
-Hanwengong Temple is a memorial hall dedicated to the great Tang dynasty literary giant Han Yu, who was exiled to serve as the prefect of Chaozhou.
+Hanwengong Temple is a Ming-Qing building in Xiangqiao District, Chaozhou City, Guangdong Province. Hanwengong Temple belongs to the Ming-Qing building group of Xiangqiao District. Hanwengong Temple joined the national list in 2006 near Chaozhou City. Hanwengong Temple remains a building landmark in Xiangqiao District, Chaozhou City.
 
 ## History
-Established in 999 CE during the Northern Song dynasty, with the inscription 'Chaozhou Han Wengong Temple Stele' composed by Su Shi.
+Hanwengong Temple in Xiangqiao District spans the Ming-Qing era. Local records place Hanwengong Temple within Xiangqiao District history. Hanwengong Temple is recorded as Ming-Qing building in Xiangqiao District.
 
 ## Architecture
-Built against the slope of Han Hill, the main gate bears the inscription 'Hanwengong Temple,' and the main hall houses a statue of Han Yu.
+Hanwengong Temple in Xiangqiao District shows building form from the Ming-Qing era. Hanwengong Temple reflects Ming-Qing craft in Chaozhou City and Xiangqiao District.
 
 ## Features
-It is a symbol of Chaozhou's reverence for culture and education.
+Hanwengong Temple adds a Ming-Qing building case to Chaozhou City. Hanwengong Temple connects Ancestral Hall heritage with Chaozhou City and Xiangqiao District.

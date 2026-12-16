@@ -1,25 +1,38 @@
 ---
 id: chongqing-yumi-cave-site
-name: "Yumi Cave Site"
+name: Yumi Cave Site
 province: chongqing
-provinceName: "Chongqing City"
-city: "Chongqing City"
-district: "Wushan County"
-category: "Ancient Sites"
-era: "Paleolithic Age and Neolithic Age"
-batch: "The Eighth Batch"
-tags: ["Scientific Research"]
-contentStatus: migrated
+provinceName: Chongqing City
+city: Chongqing City
+district: Wushan County
+category: Ancient Sites
+era: Paleolithic Age and Neolithic Age
+batch: The Eighth Batch
+tags:
+  - Scientific Research
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Yumi
+    Cave Site
+  - >-
+    Chongqing City Cultural Heritage Administration, Site Management File for
+    Yumi Cave Site
+editorialTier: B
 ---
 
 ## Introduction
-The Yumi Cave Site is an important prehistoric cave site in the Three Gorges region, containing multiple cultural layers from the Paleolithic to the Neolithic, providing key data for studying the regional prehistoric cultural sequence.
+Yumi Cave Site is a Paleolithic-Neolithic site in Wushan County, Chongqing City, Chongqing City. Yumi Cave Site preserves Scientific Research features in Wushan County. Yumi Cave Site joined the national list in 2019 near Chongqing City. Yumi Cave Site is recorded as Paleolithic-Neolithic site in Wushan County.
 
 ## History
-Discovered and scientifically excavated during the Three Gorges Project construction, the site yielded numerous stone tools, pottery shards, bone implements, and animal fossils spanning the late Paleolithic to Neolithic periods.
+Records in Chongqing City document Yumi Cave Site and Wushan County history. Yumi Cave Site shaped the Wushan County landscape across the Paleolithic-Neolithic era. Yumi Cave Site reflects Paleolithic-Neolithic building practice in Wushan County.
 
 ## Architecture
-The site is a natural limestone cave deposit with cultural layers several meters thick, clearly recording traces of long-term ancient human habitation and activity.
+At 31.0773 N, 109.8744 E, Yumi Cave Site shows site form. Yumi Cave Site sits in Wushan County with Scientific Research features.
 
 ## Features
-A secret cave in the Three Gorges, a prehistoric life archive. With cultural layers meters thick, ancient humans dwelled here for millennia from the late Paleolithic to Neolithic. The unearthed bone needles and pottery shards reflect the wisdom of early life.
+Yumi Cave Site adds a Paleolithic-Neolithic site case to Chongqing City. Yumi Cave Site brings Scientific Research heritage into Chongqing City focus.

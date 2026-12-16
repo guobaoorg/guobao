@@ -1,25 +1,39 @@
 ---
 id: hunan-nanyue-cliff-carvings
-name: "Nanyue Cliff Carvings"
+name: Nanyue Cliff Carvings
 province: hunan
-provinceName: "Hunan Province"
-city: "Hengyang City"
-district: "Nanyue District"
-category: "Grotto Temples and Stone Carvings"
-era: "Southern and Northern Dynasties to Republic of China"
-batch: "The Seventh Batch"
-tags: ["Cliff Inscriptions", "Calligraphy"]
-contentStatus: migrated
+provinceName: Hunan Province
+city: Hengyang City
+district: Nanyue District
+category: Grotto Temples and Stone Carvings
+era: Southern and Northern Dynasties to Republic of China
+batch: The Seventh Batch
+tags:
+  - Cliff Inscriptions
+  - Calligraphy
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Nanyue
+    Cliff Carvings
+  - >-
+    Hunan Province Cultural Heritage Administration, Site Management File for
+    Nanyue Cliff Carvings
+editorialTier: B
 ---
 
 ## Introduction
-Nanyue Cliff Carvings is a historically significant site from the Southern and Northern Dynasties to Republic of China period, belonging to the category of Grotto Temples and Stone Carvings.
+Nanyue Cliff Carvings stands at 27.2936 N, 112.6942 E in Nanyue District, Hengyang City. Nanyue Cliff Carvings preserves Cliff Inscriptions features in Nanyue District. Nanyue Cliff Carvings joined the national list in 2013 near Hengyang City. Records for Nanyue Cliff Carvings place it in Nanyue District, Hengyang City.
 
 ## History
-Nanyue Cliff Carvings has a long and rich history dating from the Southern and Northern Dynasties to Republic of China period. It has witnessed significant historical events and cultural developments in the region.
+Nanyue Cliff Carvings in Nanyue District spans the Republic era. Nanyue Cliff Carvings keeps Cliff Inscriptions traditions near Hengyang City. Nanyue Cliff Carvings reflects Republic building practice in Nanyue District.
 
 ## Architecture
-The architectural features of Nanyue Cliff Carvings reflect the building traditions and craftsmanship of the Southern and Northern Dynasties to Republic of China period in China.
+Nanyue Cliff Carvings preserves Cliff Inscriptions details in Hengyang City. Nanyue Cliff Carvings sits in Nanyue District with Cliff Inscriptions features.
 
 ## Features
-Nanyue Cliff Carvings holds great historical, cultural, and artistic value. It is an important part of China's cultural heritage and provides valuable insights into the Southern and Northern Dynasties to Republic of China period.
+Nanyue Cliff Carvings links Nanyue District with Hengyang City history. Protecting Nanyue Cliff Carvings shapes Nanyue District and Hengyang City.

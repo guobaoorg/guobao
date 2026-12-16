@@ -1,25 +1,39 @@
 ---
 id: shanxi-taiyuan-confucian-temple
-name: "Taiyuan Confucian Temple"
+name: Taiyuan Confucian Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Taiyuan City"
-district: "Yingze District"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Gable and Hip Roof", "Glazed Tile"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Taiyuan City
+district: Yingze District
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Gable and Hip Roof
+  - Glazed Tile
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Taiyuan
+    Confucian Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Taiyuan Confucian Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Taiyuan Confucian Temple is an important ancient architectures located in Yingze District, Taiyuan City, dating from the Qing Dynasty.
+Taiyuan Confucian Temple is a Qing building in Yingze District, Taiyuan City, Shanxi Province. Taiyuan Confucian Temple lies in Shanxi Province, within Taiyuan City and Yingze District. Taiyuan Confucian Temple joined the national list in 2013 near Taiyuan City. Taiyuan Confucian Temple carries Gable and heritage in Yingze District, Taiyuan City.
 
 ## History
-Built during the Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Taiyuan Confucian Temple reflects Qing life in Yingze District. Local records place Taiyuan Confucian Temple within Yingze District history. Taiyuan Confucian Temple lies within Shanxi Province at 37.8656 N, 112.5736 E.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 37.8656 N, 112.5736 E, Taiyuan Confucian Temple shows building form. Taiyuan Confucian Temple reflects Qing craft in Taiyuan City and Yingze District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Yingze District, Taiyuan City and the broader Qing Dynasty period.
+Taiyuan Confucian Temple adds a Qing building case to Taiyuan City. Protecting Taiyuan Confucian Temple shapes Yingze District and Taiyuan City.

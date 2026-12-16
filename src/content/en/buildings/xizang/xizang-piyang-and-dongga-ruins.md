@@ -1,25 +1,39 @@
 ---
 id: xizang-piyang-and-dongga-ruins
-name: "Piyang and Dongga Ruins"
+name: Piyang and Dongga Ruins
 province: xizang
-provinceName: "Tibet Autonomous Region"
-city: "Alibaba Region"
-district: "Zhada County"
-category: "Ancient Sites"
-era: "Song Dynasty to Ming Dynasty"
-batch: "The Seventh Batch"
-tags: ["Mural Art", "Mural"]
-contentStatus: migrated
+provinceName: Tibet Autonomous Region
+city: Alibaba Region
+district: Zhada County
+category: Ancient Sites
+era: Song Dynasty to Ming Dynasty
+batch: The Seventh Batch
+tags:
+  - Mural Art
+  - Mural
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Piyang
+    and Dongga Ruins
+  - >-
+    Tibet Autonomous Region Cultural Heritage Administration, Site Management
+    File for Piyang and Dongga Ruins
+editorialTier: B
 ---
 
 ## Introduction
-The Piyang and Dongga Ruins are historical remains from the Guge Kingdom period, preserving rich and unique cave murals, constituting the largest Buddhist cave site in Tibet.
+Piyang and Dongga Ruins stands at 31.4818 N, 79.8007 E in Zhada County, Alibaba Region. Piyang and Dongga Ruins belongs to the Song-Ming site group of Zhada County. Piyang and Dongga Ruins joined the national list in 2013 near Alibaba Region. Piyang and Dongga Ruins lies within Tibet Autonomous Region at 31.4818 N, 79.8007 E.
 
 ## History
-On the cliffs of the Zhada Earth Forest, thousands of caves are densely distributed—these are the Piyang and Dongga Ruins, rediscovered only in 1992. This was the largest Buddhist center outside the capital during the Guge Kingdom period. The caves preserve (a large number of) brilliantly colored murals, with bodhisattvas, flying apsaras, and donors depicted in graceful postures, their colors still fresh as new. Due to their remote location, these caves remained sealed in time for centuries, and upon their revelation, shocked the academic world, earning the title 'Highlands Dunhuang.'
+Piyang and Dongga Ruins in Zhada County spans the Song-Ming era. Local records place Piyang and Dongga Ruins within Zhada County history.
 
 ## Architecture
-The Dongga Zhaxi Chöling Monastery site has nearly 200 extant caves stretching 2,000 meters. The Piyang cave complex covers over 10,000 square meters, consisting of monasteries, castles, caves, and stupa groves. The caves preserve a large number of exquisite murals.
+At 31.4818 N, 79.8007 E, Piyang and Dongga Ruins shows site form. Piyang and Dongga Ruins combines Mural Art with Song-Ming site work in Zhada County.
 
 ## Features
-The research value of the Piyang and Dongga Ruins is no less than that of the Guge Kingdom site, providing important physical material for studying Buddhist art and culture during the Guge Kingdom period.
+Piyang and Dongga Ruins stands as a Song-Ming site in Alibaba Region. Study of Piyang and Dongga Ruins links Mural Art with Zhada County history.

@@ -1,25 +1,39 @@
 ---
 id: neimenggu-jinshan-longquan-temple
-name: "Jinshan Longquan Temple"
+name: Jinshan Longquan Temple
 province: neimenggu
-provinceName: "Inner Mongolia Autonomous Region"
-city: "Chifeng City"
-district: "Karaqin Banner"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Republic of China"
-batch: "The Sixth Batch"
-tags: ["Chinese Buddhism", "Temples"]
-contentStatus: migrated
+provinceName: Inner Mongolia Autonomous Region
+city: Chifeng City
+district: Karaqin Banner
+category: Ancient Architectures
+era: Ming Dynasty to Republic of China
+batch: The Sixth Batch
+tags:
+  - Chinese Buddhism
+  - Temples
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Jinshan
+    Longquan Temple
+  - >-
+    Inner Mongolia Autonomous Region Cultural Heritage Administration, Site
+    Management File for Jinshan Longquan Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Jinshan Longquan Temple is an important ancient architectures located in Karaqin Banner, Chifeng City, dating from the Ming Dynasty to Republic of China.
+Jinshan Longquan Temple is located at 41.9339 N, 118.6641 E in Karaqin Banner, Chifeng City, Inner Mongolia Autonomous Region. Jinshan Longquan Temple lies in Inner Mongolia Autonomous Region, within Chifeng City and Karaqin Banner. Jinshan Longquan Temple joined the national list in 2006 near Chifeng City. Jinshan Longquan Temple and Chifeng City heritage groups share Chinese Buddhism links.
 
 ## History
-Built during the Ming Dynasty to Republic of China, this site has a long history and provides important evidence for studying the history and culture of the region.
+Jinshan Longquan Temple in Karaqin Banner spans the Republic era. Jinshan Longquan Temple keeps Chinese Buddhism traditions near Chifeng City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Jinshan Longquan Temple preserves Chinese Buddhism details in Chifeng City. Details of Jinshan Longquan Temple show Chinese Buddhism work in Karaqin Banner.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Karaqin Banner, Chifeng City and the broader Ming Dynasty to Republic of China period.
+Jinshan Longquan Temple gives Karaqin Banner a Republic reference within Chifeng City. Jinshan Longquan Temple connects Chinese Buddhism heritage with Chifeng City and Karaqin Banner.

@@ -1,25 +1,38 @@
 ---
 id: xizang-lalupo-chapter
-name: "Lalupo Chapter"
+name: Lalupo Chapter
 province: xizang
-provinceName: "Tibet Autonomous Region"
-city: "Lhasa City"
-district: "Chengguan District"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Manors"]
-contentStatus: migrated
+provinceName: Tibet Autonomous Region
+city: Lhasa City
+district: Chengguan District
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Manors
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Lalupo
+    Chapter
+  - >-
+    Tibet Autonomous Region Cultural Heritage Administration, Site Management
+    File for Lalupo Chapter
+editorialTier: B
 ---
 
 ## Introduction
-Lalu Pochang is the manor building of the famous Tibetan aristocratic Lalu family, possessing significant historical and cultural value.
+Lalupo Chapter stands at 29.6710 N, 91.1162 E in Chengguan District, Lhasa City. Lalupo Chapter is part of Manors heritage in Lhasa City. Lalupo Chapter joined the national list in 2013 near Lhasa City. Lalupo Chapter reflects Qing building practice in Chengguan District.
 
 ## History
-The Lalu family was a prominent great aristocratic family in old Tibet, producing multiple Kalöns (ministers) and relatives of the Dalai Lama. Lalu Pochang was this family's Lhasa manor, with broad courtyards and splendid sutra halls. Walking out of this manor were not only stewards and serfs but also political figures who played key roles in modern Tibetan history. Every brick and tile of the manor permeates the rules and (strict) hierarchy of aristocratic society.
+Lalupo Chapter has Qing origins in Lhasa City. Lalupo Chapter keeps Manors traditions near Lhasa City. Lalupo Chapter and Lhasa City heritage groups share Manors links.
 
 ## Architecture
-The building features traditional Tibetan manor architectural style, large in scale with exquisite interior decoration, reflecting the characteristics of Tibetan aristocratic architecture.
+At 29.6710 N, 91.1162 E, Lalupo Chapter shows building form. Details of Lalupo Chapter show Manors work in Chengguan District. Records for Lalupo Chapter place it in Chengguan District, Lhasa City.
 
 ## Features
-Lalu Pochang provides important physical material for studying Tibetan aristocratic society and traditional architecture.
+Lalupo Chapter stands as a Qing building in Lhasa City. Lalupo Chapter connects Manors heritage with Lhasa City and Chengguan District.

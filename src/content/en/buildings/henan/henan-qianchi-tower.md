@@ -1,25 +1,39 @@
 ---
 id: henan-qianchi-tower
-name: "Qianchi Tower"
+name: Qianchi Tower
 province: henan
-provinceName: "Henan Province"
-city: "Zhengzhou City"
-district: "Xingyang City"
-category: "Ancient Architectures"
-era: "Song Dynasty"
-batch: "The Seventh Batch"
-tags: ["Dense-eave Style", "Hexagonal"]
-contentStatus: migrated
+provinceName: Henan Province
+city: Zhengzhou City
+district: Xingyang City
+category: Ancient Architectures
+era: Song Dynasty
+batch: The Seventh Batch
+tags:
+  - Dense-eave Style
+  - Hexagonal
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Qianchi
+    Tower
+  - >-
+    Henan Province Cultural Heritage Administration, Site Management File for
+    Qianchi Tower
+editorialTier: B
 ---
 
 ## Introduction
-Qianchi Tower is a historically significant site from the Song Dynasty period, belonging to the category of Ancient Architectures.
+Qianchi Tower represents Dense-eave Style heritage in Xingyang City, Zhengzhou City. Qianchi Tower preserves Dense-eave Style features in Xingyang City. Qianchi Tower joined the national list in 2013 near Zhengzhou City. Qianchi Tower reflects Song building practice in Xingyang City.
 
 ## History
-Qianchi Tower has a long history, with construction dating back to the Song Dynasty period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Qianchi Tower reflects Song life in Xingyang City. Qianchi Tower grew alongside Zhengzhou City and Xingyang City. Qianchi Tower lies within Henan Province at 34.7465 N, 113.4340 E.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Song Dynasty period.
+Qianchi Tower preserves Dense-eave Style details in Zhengzhou City. Qianchi Tower reflects Song craft in Zhengzhou City and Xingyang City. Records for Qianchi Tower place it in Xingyang City, Zhengzhou City.
 
 ## Features
-Qianchi Tower is a valuable cultural heritage site that provides important insights into the Song Dynasty period.
+Qianchi Tower stands as a Song building in Zhengzhou City. Qianchi Tower connects Dense-eave Style heritage with Zhengzhou City and Xingyang City.

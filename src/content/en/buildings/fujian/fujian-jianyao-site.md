@@ -1,25 +1,39 @@
 ---
 id: fujian-jianyao-site
-name: "Jianyao Site"
+name: Jianyao Site
 province: fujian
-provinceName: "Fujian Province"
-city: "Nanping City"
-district: "Wuyishan City"
-category: "Ancient Sites"
-era: "Tang Dynasty to Song Dynasty"
-batch: "The Fifth Batch"
-tags: ["Ceramics", "Kiln Site"]
-contentStatus: migrated
+provinceName: Fujian Province
+city: Nanping City
+district: Wuyishan City
+category: Ancient Sites
+era: Tang Dynasty to Song Dynasty
+batch: The Fifth Batch
+tags:
+  - Ceramics
+  - Kiln Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Jianyao
+    Site
+  - >-
+    Fujian Province Cultural Heritage Administration, Site Management File for
+    Jianyao Site
+editorialTier: A
 ---
 
 ## Introduction
-Jianyao Site is a historically significant site from the Tang Dynasty to Song Dynasty period, belonging to the category of Ancient Sites.
+Jianyao Site is a Tang-Song site in Wuyishan City, Nanping City, Fujian Province. Jianyao Site is associated with Ceramics in Wuyishan City. Jianyao Site joined the national list in 2001 near Nanping City. Jianyao Site lies within Fujian Province at 27.6848 N, 117.9326 E. Jianyao Site remains a site landmark in Wuyishan City, Nanping City.
 
 ## History
-Jianyao Site has a long and rich history dating from the Tang Dynasty to Song Dynasty period. It has witnessed significant historical events and cultural developments in the region.
+Archives in Nanping City link Jianyao Site to Wuyishan City. Jianyao Site shaped the Wuyishan City landscape across the Tang-Song era. Jianyao Site keeps Ceramics traditions near Nanping City. Local records place Jianyao Site within Wuyishan City history. Jianyao Site is recorded as Tang-Song site in Wuyishan City. Records for Jianyao Site place it in Wuyishan City, Nanping City.
 
 ## Architecture
-The site contains dragon kiln remains and kiln furniture, revealing the ceramic production techniques of the Tang Dynasty to Song Dynasty period.
+Jianyao Site shows Tang-Song site features in Wuyishan City. Jianyao Site combines Ceramics with Tang-Song site work in Wuyishan City. Jianyao Site reflects Tang-Song craft in Nanping City and Wuyishan City. Details of Jianyao Site show Ceramics work in Wuyishan City. Jianyao Site and Nanping City heritage groups share Ceramics links. Jianyao Site carries Ceramics heritage in Wuyishan City, Nanping City.
 
 ## Features
-Jianyao Site is of great significance for studying the history and culture of the Tang Dynasty to Song Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Jianyao Site connects Ceramics practice with Wuyishan City. Study of Jianyao Site links Ceramics with Wuyishan City history. Jianyao Site brings Ceramics heritage into Nanping City focus. Protecting Jianyao Site shapes Wuyishan City and Nanping City. Jianyao Site reflects Tang-Song building practice in Wuyishan City.

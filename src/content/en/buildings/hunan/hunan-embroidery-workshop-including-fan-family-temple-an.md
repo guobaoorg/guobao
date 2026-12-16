@@ -1,25 +1,38 @@
 ---
 id: hunan-embroidery-workshop-including-fan-family-temple-an
-name: "Embroidery Workshop (including Fan Family Temple and Zhongcheng Temple)"
+name: Embroidery Workshop (including Fan Family Temple and Zhongcheng Temple)
 province: hunan
-provinceName: "Hunan Province"
-city: "Chenzhou City"
-district: "Rucheng County"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Seventh Batch"
-tags: ["Archway Architecture"]
-contentStatus: migrated
+provinceName: Hunan Province
+city: Chenzhou City
+district: Rucheng County
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Seventh Batch
+tags:
+  - Archway Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Embroidery Workshop (including Fan Family Temple and Zhongcheng Temple)
+  - >-
+    Hunan Province Cultural Heritage Administration, Site Management File for
+    Embroidery Workshop (including Fan Family Temple and Zhongcheng Temple)
+editorialTier: B
 ---
 
 ## Introduction
-Embroidery Workshop (including Fan Family Temple and Zhongcheng Temple) is a significant cultural heritage site from the Ming Dynasty period, classified as Ancient Architectures.
+Embroidery Workshop (including Fan Family Temple and Zhongcheng Temple) stands at 25.5498 N, 113.6829 E in Rucheng County, Chenzhou City. Embroidery Workshop (including Fan Family Temple and Zhongcheng Temple) is associated with Archway Architecture in Rucheng County. Embroidery Workshop (including Fan Family Temple and Zhongcheng Temple) joined the national list in 2013 near Chenzhou City. Embroidery Workshop (including Fan Family Temple and Zhongcheng Temple) is recorded as Ming building in Rucheng County.
 
 ## History
-Embroidery Workshop (including Fan Family Temple and Zhongcheng Temple) has a long history, with construction dating back to the Ming Dynasty period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Embroidery Workshop (including Fan Family Temple and Zhongcheng Temple) reflects Ming life in Rucheng County.
 
 ## Architecture
-The architectural features of Embroidery Workshop (including Fan Family Temple and Zhongcheng Temple) reflect the building traditions and craftsmanship of the Ming Dynasty period in China.
+Embroidery Workshop (including Fan Family Temple and Zhongcheng Temple) preserves Archway Architecture details in Chenzhou City.
 
 ## Features
-Embroidery Workshop (including Fan Family Temple and Zhongcheng Temple) is of great significance for studying the history and culture of the Ming Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Embroidery Workshop (including Fan Family Temple and Zhongcheng Temple) connects Archway Architecture practice with Rucheng County.

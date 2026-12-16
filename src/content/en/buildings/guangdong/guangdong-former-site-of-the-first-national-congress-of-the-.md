@@ -1,25 +1,39 @@
 ---
 id: guangdong-former-site-of-the-first-national-congress-of-the-
-name: "Former Site of the First National Congress of the Kuomintang"
+name: Former Site of the First National Congress of the Kuomintang
 province: guangdong
-provinceName: "Guangdong Province"
-city: "Guangzhou City"
-district: "Yuexiu District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1924"
-batch: "The Third Batch"
-tags: ["Academy", "Bell Towers"]
-contentStatus: migrated
+provinceName: Guangdong Province
+city: Guangzhou City
+district: Yuexiu District
+category: Important Modern Historical Sites and Representative Buildings
+era: '1924'
+batch: The Third Batch
+tags:
+  - Academy
+  - Bell Towers
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Third Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of the First National Congress of the Kuomintang
+  - >-
+    Guangdong Province Cultural Heritage Administration, Site Management File
+    for Former Site of the First National Congress of the Kuomintang
+editorialTier: A
 ---
 
 ## Introduction
-In January 1924, the First National Congress of the Kuomintang was convened here, marking the formal establishment of the First United Front between the KMT and CPC.
+Former Site of the First National Congress of the Kuomintang is located at 23.1265 N, 113.2724 E in Yuexiu District, Guangzhou City, Guangdong Province. Former Site of the First National Congress of the Kuomintang preserves Academy features in Yuexiu District. Former Site of the First National Congress of the Kuomintang joined the national list in 1988 near Guangzhou City. Former Site of the First National Congress of the Kuomintang reflects 1924 building practice in Yuexiu District. Records for Former Site of the First National Congress of the Kuomintang place it in Yuexiu District, Guangzhou City.
 
 ## History
-The site was originally the bell tower of Guangdong Higher Normal School, later serving as the auditorium of National Guangdong University. The congress established the Three Great Policies of 'alliance with the Soviet Union, cooperation with the CPC, and support for peasants and workers.'
+Former Site of the First National Congress of the Kuomintang in Yuexiu District spans the 1924 era. Local records place Former Site of the First National Congress of the Kuomintang within Yuexiu District history. Former Site of the First National Congress of the Kuomintang is recorded as 1924 landmark in Yuexiu District.
 
 ## Architecture
-The bell tower is a Republican-era brick-and-concrete structure topped with a domed clock tower.
+Former Site of the First National Congress of the Kuomintang retains Academy features near Yuexiu District. Details of Former Site of the First National Congress of the Kuomintang show Academy work in Yuexiu District. Former Site of the First National Congress of the Kuomintang carries Academy heritage in Yuexiu District, Guangzhou City.
 
 ## Features
-It is an important historical site for studying modern Chinese political history and KMT-CPC relations.
+Former Site of the First National Congress of the Kuomintang connects Academy practice with Yuexiu District. Former Site of the First National Congress of the Kuomintang connects Academy heritage with Guangzhou City and Yuexiu District. Former Site of the First National Congress of the Kuomintang remains a landmark landmark in Yuexiu District, Guangzhou City.

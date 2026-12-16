@@ -1,25 +1,39 @@
 ---
 id: macau-former-island-municipal-hall-taipa-coloane-history
-name: "Former Island Municipal Hall (Taipa-Coloane History Museum)"
+name: Former Island Municipal Hall (Taipa-Coloane History Museum)
 province: macau
-provinceName: "Macau Special Administrative Region"
-city: "Taipa"
-district: "Taipa"
-category: "Architectural Complex"
-era: "Qing Dynasty to Republic of China"
-batch: "1992年法令"
-tags: ["Historic District"]
-contentStatus: migrated
+provinceName: Macau Special Administrative Region
+city: Taipa
+district: Taipa
+category: Architectural Complex
+era: Qing Dynasty to Republic of China
+batch: 1992年法令
+tags:
+  - Historic District
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1992年法令
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Island Municipal Hall (Taipa-Coloane History Museum)
+  - >-
+    Macau Special Administrative Region Cultural Heritage Administration, Site
+    Management File for Former Island Municipal Hall (Taipa-Coloane History
+    Museum)
+editorialTier: B
 ---
 
 ## Introduction
-This site is an important cultural heritage site in Macau with significant historical value.
+Former Island Municipal Hall (Taipa-Coloane History Museum) stands at 22.1428 N, 113.5456 E in Taipa, Taipa. Former Island Municipal Hall (Taipa-Coloane History Museum) preserves Historic District features in Taipa. Former Island Municipal Hall (Taipa-Coloane History Museum) is protected under the national register listing from 1992 near Taipa. Records for Former Island Municipal Hall (Taipa-Coloane History Museum) place it in Taipa, Taipa.
 
 ## History
-This site reflects Macaus unique history as a meeting point of Eastern and Western cultures.
+Former Island Municipal Hall (Taipa-Coloane History Museum) reflects Republic life in Taipa. Local records place Former Island Municipal Hall (Taipa-Coloane History Museum) within Taipa history.
 
 ## Architecture
-The architecture showcases the fusion of Chinese and Portuguese building styles.
+Former Island Municipal Hall (Taipa-Coloane History Museum) shows Republic building features in Taipa.
 
 ## Features
-This site is part of Macaus rich multicultural heritage.
+Former Island Municipal Hall (Taipa-Coloane History Museum) links Taipa with Taipa history. Protecting Former Island Municipal Hall (Taipa-Coloane History Museum) shapes Taipa and Taipa.

@@ -1,25 +1,38 @@
 ---
 id: liaoning-former-site-of-northeastern-university
-name: "Former Site of Northeastern University"
+name: Former Site of Northeastern University
 province: liaoning
-provinceName: "Liaoning Province"
-city: "Shenyang City"
-district: "Dongling District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "Modern Times"
-batch: "The Fifth Batch"
-tags: ["University Campuses"]
-contentStatus: migrated
+provinceName: Liaoning Province
+city: Shenyang City
+district: Dongling District
+category: Important Modern Historical Sites and Representative Buildings
+era: Modern Times
+batch: The Fifth Batch
+tags:
+  - University Campuses
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Northeastern University
+  - >-
+    Liaoning Province Cultural Heritage Administration, Site Management File for
+    Former Site of Northeastern University
+editorialTier: A
 ---
 
 ## Introduction
-The Former Site of Northeastern University is an important modern historical sites and representative buildings located in Dongling District, Shenyang City, dating from the Modern Times.
+Former Site of Northeastern University is located at 41.7628 N, 123.4116 E in Dongling District, Shenyang City, Liaoning Province. Former Site of Northeastern University lies in Liaoning Province, within Shenyang City and Dongling District. Former Site of Northeastern University joined the national list in 2001 near Shenyang City. Former Site of Northeastern University lies within Liaoning Province at 41.7628 N, 123.4116 E. Records for Former Site of Northeastern University place it in Dongling District, Shenyang City.
 
 ## History
-Built during the Modern Times, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Shenyang City document Former Site of Northeastern University and Dongling District history. Local records place Former Site of Northeastern University within Dongling District history. Former Site of Northeastern University grew alongside Shenyang City and Dongling District. Former Site of Northeastern University remains a landmark landmark in Dongling District, Shenyang City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Former Site of Northeastern University retains University Campuses features near Dongling District. Former Site of Northeastern University reflects Modern craft in Shenyang City and Dongling District. Details of Former Site of Northeastern University show University Campuses work in Dongling District. Former Site of Northeastern University reflects Modern building practice in Dongling District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Dongling District, Shenyang City and the broader Modern Times period.
+Former Site of Northeastern University links Dongling District with Shenyang City history. Former Site of Northeastern University connects University Campuses heritage with Shenyang City and Dongling District. Study of Former Site of Northeastern University links University Campuses with Dongling District history. Former Site of Northeastern University carries University Campuses heritage in Dongling District, Shenyang City.

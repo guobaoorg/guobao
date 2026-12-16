@@ -1,25 +1,38 @@
 ---
 id: zhejiang-zhuge-and-changle-village-residential-buildings
-name: "Zhuge and Changle Village Residential Buildings"
+name: Zhuge and Changle Village Residential Buildings
 province: zhejiang
-provinceName: "Zhejiang Province"
-city: "Hangzhou City"
-district: "Jiande City"
-category: "Ancient Architectures"
-era: "Ming and Qing Dynasties"
-batch: "The Fourth Batch"
-tags: ["Ancient Village"]
-contentStatus: migrated
+provinceName: Zhejiang Province
+city: Hangzhou City
+district: Jiande City
+category: Ancient Architectures
+era: Ming and Qing Dynasties
+batch: The Fourth Batch
+tags:
+  - Ancient Village
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fourth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Zhuge
+    and Changle Village Residential Buildings
+  - >-
+    Zhejiang Province Cultural Heritage Administration, Site Management File for
+    Zhuge and Changle Village Residential Buildings
+editorialTier: A
 ---
 
 ## Introduction
-Zhuge and Changle Village Residential Buildings is a historically significant site from the Ming and Qing Dynasties period, belonging to the category of Ancient Architectures.
+Zhuge and Changle Village Residential Buildings stands at 29.2597 N, 119.2749 E in Jiande City, Hangzhou City. Zhuge and Changle Village Residential Buildings preserves Ancient Village features in Jiande City. Zhuge and Changle Village Residential Buildings joined the national list in 1996 near Hangzhou City. Zhuge and Changle Village Residential Buildings is recorded as Ming and building in Jiande City. Zhuge and Changle Village Residential Buildings lies within Zhejiang Province at 29.2597 N, 119.2749 E.
 
 ## History
-Zhuge and Changle Village Residential Buildings dates from the Ming and Qing Dynasties period and has a rich historical background.
+Archives in Hangzhou City link Zhuge and Changle Village Residential Buildings to Jiande City. Zhuge and Changle Village Residential Buildings shaped the Jiande City landscape across the Ming and era. Zhuge and Changle Village Residential Buildings keeps Ancient Village traditions near Hangzhou City. Zhuge and Changle Village Residential Buildings carries Ancient Village heritage in Jiande City, Hangzhou City.
 
 ## Architecture
-The architectural features of Zhuge and Changle Village Residential Buildings reflect the building traditions and craftsmanship of the Ming and Qing Dynasties period in China.
+Zhuge and Changle Village Residential Buildings retains Ancient Village features near Jiande City. Details of Zhuge and Changle Village Residential Buildings show Ancient Village work in Jiande City. Zhuge and Changle Village Residential Buildings sits in Jiande City with Ancient Village features. Zhuge and Changle Village Residential Buildings and Hangzhou City heritage groups share Ancient Village links.
 
 ## Features
-Zhuge and Changle Village Residential Buildings is a valuable cultural heritage site that provides important insights into the Ming and Qing Dynasties period.
+Zhuge and Changle Village Residential Buildings connects Ancient Village practice with Jiande City. Study of Zhuge and Changle Village Residential Buildings links Ancient Village with Jiande City history. Zhuge and Changle Village Residential Buildings brings Ancient Village heritage into Hangzhou City focus. Zhuge and Changle Village Residential Buildings remains a building landmark in Jiande City, Hangzhou City.

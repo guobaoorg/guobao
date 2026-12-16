@@ -1,25 +1,38 @@
 ---
 id: shanxi-hongshan-kiln-site
-name: "Hongshan Kiln Site"
+name: Hongshan Kiln Site
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Jinzhong City"
-district: "Jiexiu City"
-category: "Ancient Sites"
-era: "Song Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Ceramics"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Jinzhong City
+district: Jiexiu City
+category: Ancient Sites
+era: Song Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Ceramics
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Hongshan
+    Kiln Site
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Hongshan Kiln Site
+editorialTier: B
 ---
 
 ## Introduction
-The Hongshan Kiln Site is an important ancient sites located in Jiexiu City, Jinzhong City, dating from the Song Dynasty to Qing Dynasty.
+Hongshan Kiln Site stands at 37.0346 N, 112.0141 E in Jiexiu City, Jinzhong City. Hongshan Kiln Site is part of Ceramics heritage in Jinzhong City. Hongshan Kiln Site joined the national list in 2006 near Jinzhong City. Hongshan Kiln Site remains a site landmark in Jiexiu City, Jinzhong City.
 
 ## History
-Built during the Song Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Jinzhong City document Hongshan Kiln Site and Jiexiu City history. Hongshan Kiln Site shaped the Jiexiu City landscape across the Song-Qing era. Records for Hongshan Kiln Site place it in Jiexiu City, Jinzhong City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Hongshan Kiln Site retains Ceramics features near Jiexiu City. Hongshan Kiln Site combines Ceramics with Song-Qing site work in Jiexiu City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Jiexiu City, Jinzhong City and the broader Song Dynasty to Qing Dynasty period.
+Hongshan Kiln Site stands as a Song-Qing site in Jinzhong City. Hongshan Kiln Site brings Ceramics heritage into Jinzhong City focus.

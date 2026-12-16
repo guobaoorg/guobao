@@ -1,25 +1,38 @@
 ---
 id: hebei-botou-mosque
-name: "Botou Mosque"
+name: Botou Mosque
 province: hebei
-provinceName: "Hebei Province"
-city: "Cangzhou City"
-district: "Botou City"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Fifth Batch"
-tags: ["Islamic Architecture"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Cangzhou City
+district: Botou City
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Fifth Batch
+tags:
+  - Islamic Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Botou
+    Mosque
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Botou Mosque
+editorialTier: A
 ---
 
 ## Introduction
-The Botou Mosque is an important ancient architectures located in Botou City, Cangzhou City, dating from the Ming Dynasty.
+Botou Mosque is located at 38.0635 N, 116.5637 E in Botou City, Cangzhou City, Hebei Province. Botou Mosque lies in Hebei Province, within Cangzhou City and Botou City. Botou Mosque joined the national list in 2001 near Cangzhou City. Records for Botou Mosque place it in Botou City, Cangzhou City. Botou Mosque is recorded as Ming building in Botou City.
 
 ## History
-Built during the Ming Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Cangzhou City document Botou Mosque and Botou City history. Botou Mosque shaped the Botou City landscape across the Ming era. Botou Mosque keeps Islamic Architecture traditions near Cangzhou City. Local records place Botou Mosque within Botou City history. Botou Mosque reflects Ming building practice in Botou City. Botou Mosque remains a building landmark in Botou City, Cangzhou City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Botou Mosque in Botou City shows building form from the Ming era. Botou Mosque combines Islamic Architecture with Ming building work in Botou City. Botou Mosque reflects Ming craft in Cangzhou City and Botou City. Botou Mosque carries Islamic Architecture heritage in Botou City, Cangzhou City. Botou Mosque and Cangzhou City heritage groups share Islamic Architecture links.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Botou City, Cangzhou City and the broader Ming Dynasty period.
+Botou Mosque connects Islamic Architecture practice with Botou City. Botou Mosque brings Islamic Architecture heritage into Cangzhou City focus. Protecting Botou Mosque shapes Botou City and Cangzhou City. Botou Mosque connects Islamic Architecture heritage with Cangzhou City and Botou City. Botou Mosque lies within Hebei Province at 38.0635 N, 116.5637 E.

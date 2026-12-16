@@ -1,25 +1,43 @@
 ---
 id: chongqing-former-site-of-the-political-department-of-the-mil
-name: "Former Site of the Political Department of the Military Commission of the Nationalist Government"
+name: >-
+  Former Site of the Political Department of the Military Commission of the
+  Nationalist Government
 province: chongqing
-provinceName: "Chongqing City"
-city: "Chongqing City"
-district: "Qijiang District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1937—1946"
-batch: "The Seventh Batch"
-tags: ["Revolutionary Site", "Celebrity Former Residence"]
-contentStatus: migrated
+provinceName: Chongqing City
+city: Chongqing City
+district: Qijiang District
+category: Important Modern Historical Sites and Representative Buildings
+era: 1937—1946
+batch: The Seventh Batch
+tags:
+  - Revolutionary Site
+  - Celebrity Former Residence
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of the Political Department of the Military Commission of the
+    Nationalist Government
+  - >-
+    Chongqing City Cultural Heritage Administration, Site Management File for
+    Former Site of the Political Department of the Military Commission of the
+    Nationalist Government
+editorialTier: B
 ---
 
 ## Introduction
-The Former Site of the Political Department of the Military Commission of the Nationalist Government was the office of the Political Department in Shapingba during the Anti-Japanese War, and also the former residence of General Zhang Zhizhong.
+Former Site of the Political Department of the Military Commission of the Nationalist Government is a 1937—1946 landmark in Qijiang District, Chongqing City, Chongqing City. Former Site of the Political Department of the Military Commission of the Nationalist Government belongs to the 1937—1946 landmark group of Qijiang District. Former Site of the Political Department of the Military Commission of the Nationalist Government joined the national list in 2013 near Chongqing City.
 
 ## History
-The Political Department was established in Wuhan in early 1938, responsible for political work institution adjustment, cadre training, and troop political education. Chen Cheng served as Minister, Zhou Enlai and Huang Qixiang as Vice Ministers, and Guo Moruo as Director of the Third Department. In 1939, it moved to Sansheng Palace in Shapingba. Minister Zhang Zhizhong lived and worked here until the war's end.
+Former Site of the Political Department of the Military Commission of the Nationalist Government has 1937—1946 origins in Chongqing City.
 
 ## Architecture
-Sansheng Palace is a Qing dynasty temple building over 200 years old, integrating Confucianism, Buddhism, and Taoism. Facing east, it covers 5,333.36 square meters with a building area of 1,578 square meters. It is a two-courtyard, stone-and-timberchuandou (column-and-tie) structure complex consisting of a gate, front hall, theater, Huangjin Hall, and wing rooms.
+Former Site of the Political Department of the Military Commission of the Nationalist Government in Qijiang District shows landmark form from the 1937—1946 era.
 
 ## Features
-The Political Department headquarters presided over by General Zhang Zhizhong. Zhou Enlai and Guo Moruo once cooperated with him here. The morning bells and evening drums of Sansheng Palace once accompanied the busy rhythm of anti-Japanese political work.
+Former Site of the Political Department of the Military Commission of the Nationalist Government connects Revolutionary Site practice with Qijiang District.

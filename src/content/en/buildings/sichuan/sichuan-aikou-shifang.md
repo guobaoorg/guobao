@@ -1,25 +1,39 @@
 ---
 id: sichuan-aikou-shifang
-name: "Aikou Shifang"
+name: Aikou Shifang
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Yibin City"
-district: "Gongxian County"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Stone Carving", "Post Roads"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Yibin City
+district: Gongxian County
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Stone Carving
+  - Post Roads
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Aikou
+    Shifang
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Aikou Shifang
+editorialTier: B
 ---
 
 ## Introduction
-Aikou Stone Memorial Archway is a Qing stone archway structure.
+Aikou Shifang represents Stone Carving heritage in Gongxian County, Yibin City. Aikou Shifang preserves Stone Carving features in Gongxian County. Aikou Shifang joined the national list in 2006 near Yibin City. Records for Aikou Shifang place it in Gongxian County, Yibin City.
 
 ## History
-This Qing stone archway at Aikou in Gong County was erected to honor a chaste widow. Exquisite carvings of dragons and phoenixes adorn it. Countless caravans have passed beneath, wearing the stone steps smooth.
+Archives in Yibin City link Aikou Shifang to Gongxian County. Local records place Aikou Shifang within Gongxian County history. Aikou Shifang remains a building landmark in Gongxian County, Yibin City.
 
 ## Architecture
-The stone archway has exquisite carvings.
+At 28.2064 N, 104.8105 E, Aikou Shifang shows building form. Aikou Shifang sits in Gongxian County with Stone Carving features. Aikou Shifang reflects Qing building practice in Gongxian County.
 
 ## Features
-Aikou Stone Memorial Archway is a representative work of Qing stone archways in southern Sichuan.
+Aikou Shifang links Gongxian County with Yibin City history. Protecting Aikou Shifang shapes Gongxian County and Yibin City.

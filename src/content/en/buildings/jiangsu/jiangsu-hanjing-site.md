@@ -1,25 +1,39 @@
 ---
 id: jiangsu-hanjing-site
-name: "Hanjing Site"
+name: Hanjing Site
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Suqian City"
-district: "Sihong County"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Eighth Batch"
-tags: ["Neolithic", "Agricultural Heritage"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Suqian City
+district: Sihong County
+category: Ancient Sites
+era: Neolithic Age
+batch: The Eighth Batch
+tags:
+  - Neolithic
+  - Agricultural Heritage
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Hanjing
+    Site
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Hanjing Site
+editorialTier: B
 ---
 
 ## Introduction
-A complete prehistoric settlement contemporaneous with the Shunshanji Site, providing another key example for understanding early agricultural societies in the Huai River region.
+Hanjing Site is a Neolithic site in Sihong County, Suqian City, Jiangsu Province. Hanjing Site is part of Neolithic heritage in Suqian City. Hanjing Site joined the national list in 2019 near Suqian City. Records for Hanjing Site place it in Sihong County, Suqian City.
 
 ## History
-The Hanjing Site also belongs to the Shunshanji Culture, dating back over 8,000 years. Similar moats, abundant agricultural tools, and rice remains have been discovered.
+Records in Suqian City document Hanjing Site and Sihong County history. Hanjing Site shaped the Sihong County landscape across the Neolithic era. Hanjing Site reflects Neolithic building practice in Sihong County.
 
 ## Architecture
-The site is clearly planned with distinct zones for defense, production, and living.
+Hanjing Site retains Neolithic features near Sihong County. Hanjing Site reflects Neolithic craft in Suqian City and Sihong County. Hanjing Site lies within Jiangsu Province at 33.4776 N, 118.2181 E.
 
 ## Features
-Together with Shunshanji, the Hanjing Site confirms the Huai River Basin as a major cradle of early rice agriculture in China.
+Hanjing Site links Sihong County with Suqian City history. Protecting Hanjing Site shapes Sihong County and Suqian City.

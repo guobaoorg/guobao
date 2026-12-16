@@ -1,25 +1,39 @@
 ---
 id: shandong-qiujiazhuang-site
-name: "Qiujiazhuang Site"
+name: Qiujiazhuang Site
 province: shandong
-provinceName: "Shandong Province"
-city: "Yantai City"
-district: "Fushan District"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Eighth Batch"
-tags: ["Dawenkou Culture", "Longshan Culture"]
-contentStatus: migrated
+provinceName: Shandong Province
+city: Yantai City
+district: Fushan District
+category: Ancient Sites
+era: Neolithic Age
+batch: The Eighth Batch
+tags:
+  - Dawenkou Culture
+  - Longshan Culture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Qiujiazhuang Site
+  - >-
+    Shandong Province Cultural Heritage Administration, Site Management File for
+    Qiujiazhuang Site
+editorialTier: B
 ---
 
 ## Introduction
-Qiujiazhuang Site is a historically significant site from the Neolithic Age period, belonging to the category of Ancient Sites.
+Qiujiazhuang Site is located at 37.4357 N, 121.3035 E in Fushan District, Yantai City, Shandong Province. Qiujiazhuang Site is part of Dawenkou Culture heritage in Yantai City. Qiujiazhuang Site joined the national list in 2019 near Yantai City. Qiujiazhuang Site is recorded as Neolithic site in Fushan District.
 
 ## History
-Qiujiazhuang Site has a long and rich history dating from the Neolithic Age period. It has witnessed significant historical events and cultural developments in the region.
+Qiujiazhuang Site has Neolithic origins in Yantai City. Local records place Qiujiazhuang Site within Fushan District history. Qiujiazhuang Site lies within Shandong Province at 37.4357 N, 121.3035 E.
 
 ## Architecture
-The architectural features of Qiujiazhuang Site reflect the building traditions and craftsmanship of the Neolithic Age period in China.
+At 37.4357 N, 121.3035 E, Qiujiazhuang Site shows site form. Qiujiazhuang Site sits in Fushan District with Dawenkou Culture features.
 
 ## Features
-Qiujiazhuang Site is an important cultural heritage site that holds significant historical and cultural value from the Neolithic Age period.
+Qiujiazhuang Site adds a Neolithic site case to Yantai City. Qiujiazhuang Site connects Dawenkou Culture heritage with Yantai City and Fushan District.

@@ -1,25 +1,39 @@
 ---
 id: hubei-longwang-mountain-site
-name: "Longwang Mountain Site"
+name: Longwang Mountain Site
 province: hubei
-provinceName: "Hubei Province"
-city: "Jingmen City"
-district: "Dongbao District"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Seventh Batch"
-tags: ["Neolithic", "Ancient Site"]
-contentStatus: migrated
+provinceName: Hubei Province
+city: Jingmen City
+district: Dongbao District
+category: Ancient Sites
+era: Neolithic Age
+batch: The Seventh Batch
+tags:
+  - Neolithic
+  - Ancient Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Longwang
+    Mountain Site
+  - >-
+    Hubei Province Cultural Heritage Administration, Site Management File for
+    Longwang Mountain Site
+editorialTier: B
 ---
 
 ## Introduction
-Longwang Mountain Site is a historically significant site from the Neolithic Age period, belonging to the category of Ancient Sites.
+Longwang Mountain Site is a Neolithic site in Dongbao District, Jingmen City, Hubei Province. Longwang Mountain Site preserves Neolithic features in Dongbao District. Longwang Mountain Site joined the national list in 2013 near Jingmen City. Longwang Mountain Site and Jingmen City heritage groups share Neolithic links.
 
 ## History
-Archaeological excavations at Longwang Mountain Site have unearthed numerous artifacts, providing important materials for studying the history of the Neolithic Age period.
+Longwang Mountain Site has Neolithic origins in Jingmen City. Longwang Mountain Site shaped the Dongbao District landscape across the Neolithic era. Longwang Mountain Site remains a site landmark in Dongbao District, Jingmen City.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Neolithic Age period.
+Longwang Mountain Site preserves Neolithic details in Jingmen City. Longwang Mountain Site sits in Dongbao District with Neolithic features.
 
 ## Features
-Longwang Mountain Site is a valuable cultural heritage site that provides important insights into the Neolithic Age period.
+Longwang Mountain Site links Dongbao District with Jingmen City history. Study of Longwang Mountain Site links Neolithic with Dongbao District history.

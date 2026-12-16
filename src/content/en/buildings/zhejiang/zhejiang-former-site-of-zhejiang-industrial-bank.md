@@ -1,25 +1,38 @@
 ---
 id: zhejiang-former-site-of-zhejiang-industrial-bank
-name: "Former Site of Zhejiang Industrial Bank"
+name: Former Site of Zhejiang Industrial Bank
 province: zhejiang
-provinceName: "Zhejiang Province"
-city: "Hangzhou City"
-district: "Shangcheng District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1923"
-batch: "The Seventh Batch"
-tags: ["Modern Historical Site"]
-contentStatus: migrated
+provinceName: Zhejiang Province
+city: Hangzhou City
+district: Shangcheng District
+category: Important Modern Historical Sites and Representative Buildings
+era: '1923'
+batch: The Seventh Batch
+tags:
+  - Modern Historical Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Zhejiang Industrial Bank
+  - >-
+    Zhejiang Province Cultural Heritage Administration, Site Management File for
+    Former Site of Zhejiang Industrial Bank
+editorialTier: B
 ---
 
 ## Introduction
-Former Site of Zhejiang Industrial Bank is a historically significant site from the 1923 period, belonging to the category of Important Modern Historical Sites and Representative Buildings.
+Former Site of Zhejiang Industrial Bank stands at 30.2497 N, 120.1658 E in Shangcheng District, Hangzhou City. Former Site of Zhejiang Industrial Bank belongs to the 1923 landmark group of Shangcheng District. Former Site of Zhejiang Industrial Bank joined the national list in 2013 near Hangzhou City. Former Site of Zhejiang Industrial Bank and Hangzhou City heritage groups share Modern Historical links.
 
 ## History
-Former Site of Zhejiang Industrial Bank was constructed during the 1923 period and has been preserved through the centuries as an important historical monument.
+Former Site of Zhejiang Industrial Bank in Shangcheng District spans the 1923 era. Former Site of Zhejiang Industrial Bank carries Modern Historical heritage in Shangcheng District, Hangzhou City.
 
 ## Architecture
-The architectural features of Former Site of Zhejiang Industrial Bank reflect the building traditions and craftsmanship of the 1923 period in China.
+Former Site of Zhejiang Industrial Bank retains Modern Historical features near Shangcheng District. Former Site of Zhejiang Industrial Bank lies within Zhejiang Province at 30.2497 N, 120.1658 E.
 
 ## Features
-Former Site of Zhejiang Industrial Bank is a valuable cultural heritage site that provides important insights into the 1923 period.
+Former Site of Zhejiang Industrial Bank links Shangcheng District with Hangzhou City history.

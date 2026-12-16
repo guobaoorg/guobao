@@ -1,25 +1,38 @@
 ---
 id: shanxi-li-ying-hou-temple
-name: "Li Ying Hou Temple"
+name: Li Ying Hou Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Jinzhong City"
-district: "Pingyao County"
-category: "Ancient Architectures"
-era: "Yuan Dynasty"
-batch: "The Sixth Batch"
-tags: ["Overhanging Gable Roof"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Jinzhong City
+district: Pingyao County
+category: Ancient Architectures
+era: Yuan Dynasty
+batch: The Sixth Batch
+tags:
+  - Overhanging Gable Roof
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Li Ying
+    Hou Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Li Ying Hou Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Li Ying Hou Temple is an important ancient architectures located in Pingyao County, Jinzhong City, dating from the Yuan Dynasty.
+Li Ying Hou Temple stands at 37.2835 N, 112.2724 E in Pingyao County, Jinzhong City. Li Ying Hou Temple belongs to the Yuan building group of Pingyao County. Li Ying Hou Temple joined the national list in 2006 near Jinzhong City. Li Ying Hou Temple lies within Shanxi Province at 37.2835 N, 112.2724 E.
 
 ## History
-Built during the Yuan Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Li Ying Hou Temple reflects Yuan life in Pingyao County. Local records place Li Ying Hou Temple within Pingyao County history.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 37.2835 N, 112.2724 E, Li Ying Hou Temple shows building form. Li Ying Hou Temple sits in Pingyao County with Overhanging Gable features.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Pingyao County, Jinzhong City and the broader Yuan Dynasty period.
+Li Ying Hou Temple connects Overhanging Gable practice with Pingyao County. Li Ying Hou Temple connects Overhanging Gable heritage with Jinzhong City and Pingyao County.

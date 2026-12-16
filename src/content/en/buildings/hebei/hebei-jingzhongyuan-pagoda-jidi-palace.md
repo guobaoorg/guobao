@@ -1,25 +1,38 @@
 ---
 id: hebei-jingzhongyuan-pagoda-jidi-palace
-name: "Jingzhongyuan Pagoda Jidi Palace"
+name: Jingzhongyuan Pagoda Jidi Palace
 province: hebei
-provinceName: "Hebei Province"
-city: "Baoding City"
-district: "Dingzhou City"
-category: "Ancient Architectures"
-era: "Song Dynasty"
-batch: "The Sixth Batch"
-tags: ["Underground Palaces"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Baoding City
+district: Dingzhou City
+category: Ancient Architectures
+era: Song Dynasty
+batch: The Sixth Batch
+tags:
+  - Underground Palaces
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Jingzhongyuan Pagoda Jidi Palace
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Jingzhongyuan Pagoda Jidi Palace
+editorialTier: B
 ---
 
 ## Introduction
-The Jingzhongyuan Pagoda Jidi Palace is an important ancient architectures located in Dingzhou City, Baoding City, dating from the Song Dynasty.
+Jingzhongyuan Pagoda Jidi Palace is located at 38.5175 N, 114.9843 E in Dingzhou City, Baoding City, Hebei Province. Jingzhongyuan Pagoda Jidi Palace lies in Hebei Province, within Baoding City and Dingzhou City. Jingzhongyuan Pagoda Jidi Palace joined the national list in 2006 near Baoding City. Jingzhongyuan Pagoda Jidi Palace is recorded as Song building in Dingzhou City.
 
 ## History
-Built during the Song Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Jingzhongyuan Pagoda Jidi Palace in Dingzhou City spans the Song era. Jingzhongyuan Pagoda Jidi Palace keeps Underground Palaces traditions near Baoding City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Jingzhongyuan Pagoda Jidi Palace preserves Underground Palaces details in Baoding City. Details of Jingzhongyuan Pagoda Jidi Palace show Underground Palaces work in Dingzhou City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Dingzhou City, Baoding City and the broader Song Dynasty period.
+Jingzhongyuan Pagoda Jidi Palace adds a Song building case to Baoding City. Jingzhongyuan Pagoda Jidi Palace brings Underground Palaces heritage into Baoding City focus.

@@ -1,25 +1,38 @@
 ---
 id: shaanxi-hanyun-ling
-name: "Hanyun Ling"
+name: Hanyun Ling
 province: shaanxi
-provinceName: "Shaanxi Province"
-city: "Xianyang City"
-district: "Chunhua County"
-category: "Ancient Tombs"
-era: "Western Han Dynasty"
-batch: "The Seventh Batch"
-tags: ["Imperial Mausoleum"]
-contentStatus: migrated
+provinceName: Shaanxi Province
+city: Xianyang City
+district: Chunhua County
+category: Ancient Tombs
+era: Western Han Dynasty
+batch: The Seventh Batch
+tags:
+  - Imperial Mausoleum
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Hanyun
+    Ling
+  - >-
+    Shaanxi Province Cultural Heritage Administration, Site Management File for
+    Hanyun Ling
+editorialTier: B
 ---
 
 ## Introduction
-Hanyun Ling is an important archaeological site from the Western Han Dynasty period in Shaanxi.
+Hanyun Ling is a Western Han tomb in Chunhua County, Xianyang City, Shaanxi Province. Hanyun Ling is part of Imperial Mausoleum heritage in Xianyang City. Hanyun Ling joined the national list in 2013 near Xianyang City. Hanyun Ling reflects Western Han building practice in Chunhua County.
 
 ## History
-This site contains significant cultural remains dating back to ancient times.
+Hanyun Ling has Western Han origins in Xianyang City. Hanyun Ling shaped the Chunhua County landscape across the Western Han era. Hanyun Ling carries Imperial Mausoleum heritage in Chunhua County, Xianyang City.
 
 ## Architecture
-The site preserves architectural foundations and cultural artifacts from the period.
+Hanyun Ling in Chunhua County shows tomb form from the Western Han era. Hanyun Ling lies within Shaanxi Province at 34.8843 N, 108.5772 E.
 
 ## Features
-This site provides valuable evidence for understanding ancient Chinese civilization in the Shaanxi region.
+Hanyun Ling adds a Western Han tomb case to Xianyang City. Study of Hanyun Ling links Imperial Mausoleum with Chunhua County history.

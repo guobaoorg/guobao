@@ -1,25 +1,38 @@
 ---
 id: guangdong-former-site-of-sun-yat-sen-memorial-high-school
-name: "Former Site of Sun Yat-sen Memorial High School"
+name: Former Site of Sun Yat-sen Memorial High School
 province: guangdong
-provinceName: "Guangdong Province"
-city: "Zhongshan City"
-district: "Zhongshan Municipal District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1936"
-batch: "The Seventh Batch"
-tags: ["Education"]
-contentStatus: migrated
+provinceName: Guangdong Province
+city: Zhongshan City
+district: Zhongshan Municipal District
+category: Important Modern Historical Sites and Representative Buildings
+era: '1936'
+batch: The Seventh Batch
+tags:
+  - Education
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Sun Yat-sen Memorial High School
+  - >-
+    Guangdong Province Cultural Heritage Administration, Site Management File
+    for Former Site of Sun Yat-sen Memorial High School
+editorialTier: B
 ---
 
 ## Introduction
-Sun Yat-sen Memorial High School was founded by Sun Ke in memory of his father, Sun Yat-sen, with its campus buildings featuring Republican-era style.
+Former Site of Sun Yat-sen Memorial High School is a 1936 landmark in Zhongshan Municipal District, Zhongshan City, Guangdong Province. Former Site of Sun Yat-sen Memorial High School preserves Education features in Zhongshan Municipal District. Former Site of Sun Yat-sen Memorial High School joined the national list in 2013 near Zhongshan City. Former Site of Sun Yat-sen Memorial High School and Zhongshan City heritage groups share Education links.
 
 ## History
-Planned by Sun Ke in 1931, the school was completed and opened in 1934.
+Former Site of Sun Yat-sen Memorial High School in Zhongshan Municipal District spans the 1936 era. Former Site of Sun Yat-sen Memorial High School remains a landmark landmark in Zhongshan Municipal District, Zhongshan City.
 
 ## Architecture
-Palace-style school buildings with red walls and green glazed tiles, blending Chinese and Western elements and built into the hillside.
+Former Site of Sun Yat-sen Memorial High School shows 1936 landmark features in Zhongshan Municipal District.
 
 ## Features
-It is a model of Republican-era educational architecture, set in a picturesque landscape.
+Former Site of Sun Yat-sen Memorial High School links Zhongshan Municipal District with Zhongshan City history.

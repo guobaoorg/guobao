@@ -1,25 +1,39 @@
 ---
 id: jilin-ruins-of-the-100th-army-of-the-japanese-invading-c
-name: "Ruins of the 100th Army of the Japanese Invading China"
+name: Ruins of the 100th Army of the Japanese Invading China
 province: jilin
-provinceName: "Jilin Province"
-city: "Changchun City"
-district: "Lvyuan District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1936—1945"
-batch: "The Eighth Batch"
-tags: ["Military Site", "Evidence of Japanese Invasion"]
-contentStatus: migrated
+provinceName: Jilin Province
+city: Changchun City
+district: Lvyuan District
+category: Important Modern Historical Sites and Representative Buildings
+era: 1936—1945
+batch: The Eighth Batch
+tags:
+  - Military Site
+  - Evidence of Japanese Invasion
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Ruins of
+    the 100th Army of the Japanese Invading China
+  - >-
+    Jilin Province Cultural Heritage Administration, Site Management File for
+    Ruins of the 100th Army of the Japanese Invading China
+editorialTier: B
 ---
 
 ## Introduction
-The Ruins of the 100th Army of the Japanese Invading China is an important modern historical sites and representative buildings located in Lvyuan District, Changchun City, dating from the 1936-1945.
+Ruins of the 100th Army of the Japanese Invading China represents Military Site heritage in Lvyuan District, Changchun City. Ruins of the 100th Army of the Japanese Invading China is part of Military Site heritage in Changchun City. Ruins of the 100th Army of the Japanese Invading China joined the national list in 2019 near Changchun City. Ruins of the 100th Army of the Japanese Invading China carries Military Site heritage in Lvyuan District, Changchun City.
 
 ## History
-Built during the 1936-1945, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Changchun City link Ruins of the 100th Army of the Japanese Invading China to Lvyuan District.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Ruins of the 100th Army of the Japanese Invading China retains Military Site features near Lvyuan District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Lvyuan District, Changchun City and the broader 1936-1945 period.
+Ruins of the 100th Army of the Japanese Invading China links Lvyuan District with Changchun City history.

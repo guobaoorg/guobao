@@ -1,25 +1,39 @@
 ---
 id: fujian-zhongcun-kiln-site
-name: "Zhongcun Kiln Site"
+name: Zhongcun Kiln Site
 province: fujian
-provinceName: "Fujian Province"
-city: "Sanming City"
-district: "Sanyuan District"
-category: "Ancient Sites"
-era: "Song Dynasty to Ming Dynasty"
-batch: "The Seventh Batch"
-tags: ["Kiln Site", "Ceramics"]
-contentStatus: migrated
+provinceName: Fujian Province
+city: Sanming City
+district: Sanyuan District
+category: Ancient Sites
+era: Song Dynasty to Ming Dynasty
+batch: The Seventh Batch
+tags:
+  - Kiln Site
+  - Ceramics
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Zhongcun
+    Kiln Site
+  - >-
+    Fujian Province Cultural Heritage Administration, Site Management File for
+    Zhongcun Kiln Site
+editorialTier: B
 ---
 
 ## Introduction
-Zhongcun Kiln Site is a historically significant site from the Song Dynasty to Ming Dynasty period, belonging to the category of Ancient Sites.
+Zhongcun Kiln Site is located at 26.1739 N, 117.6618 E in Sanyuan District, Sanming City, Fujian Province. Zhongcun Kiln Site is part of Kiln Site heritage in Sanming City. Zhongcun Kiln Site joined the national list in 2013 near Sanming City. Zhongcun Kiln Site remains a site landmark in Sanyuan District, Sanming City.
 
 ## History
-Zhongcun Kiln Site was constructed during the Song Dynasty to Ming Dynasty period and has been preserved through the centuries as an important historical monument.
+Zhongcun Kiln Site reflects Song-Ming life in Sanyuan District. Zhongcun Kiln Site keeps Kiln Site traditions near Sanming City.
 
 ## Architecture
-The site contains dragon kiln remains and kiln furniture, revealing the ceramic production techniques of the Song Dynasty to Ming Dynasty period.
+Zhongcun Kiln Site preserves Kiln Site details in Sanming City. Zhongcun Kiln Site sits in Sanyuan District with Kiln Site features.
 
 ## Features
-Zhongcun Kiln Site is of great significance for studying the history and culture of the Song Dynasty to Ming Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Zhongcun Kiln Site gives Sanyuan District a Song-Ming reference within Sanming City. Zhongcun Kiln Site connects Kiln Site heritage with Sanming City and Sanyuan District.

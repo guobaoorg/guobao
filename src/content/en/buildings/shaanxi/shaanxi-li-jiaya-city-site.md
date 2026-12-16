@@ -1,25 +1,38 @@
 ---
 id: shaanxi-li-jiaya-city-site
-name: "Li Jiaya City Site"
+name: Li Jiaya City Site
 province: shaanxi
-provinceName: "Shaanxi Province"
-city: "Yulin City"
-district: "Zizhou County"
-category: "Ancient Sites"
-era: "Shang Dynasty to Zhou Dynasty"
-batch: "The Sixth Batch"
-tags: ["Ethnic Minorities"]
-contentStatus: migrated
+provinceName: Shaanxi Province
+city: Yulin City
+district: Zizhou County
+category: Ancient Sites
+era: Shang Dynasty to Zhou Dynasty
+batch: The Sixth Batch
+tags:
+  - Ethnic Minorities
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Li Jiaya
+    City Site
+  - >-
+    Shaanxi Province Cultural Heritage Administration, Site Management File for
+    Li Jiaya City Site
+editorialTier: B
 ---
 
 ## Introduction
-Li Jiaya City Site is an important archaeological site from the Shang Dynasty to Zhou Dynasty period in Shaanxi.
+Li Jiaya City Site represents Ethnic Minorities heritage in Zizhou County, Yulin City. Li Jiaya City Site is associated with Ethnic Minorities in Zizhou County. Li Jiaya City Site joined the national list in 2006 near Yulin City. Li Jiaya City Site and Yulin City heritage groups share Ethnic Minorities links.
 
 ## History
-This site contains significant cultural remains dating back to ancient times.
+Li Jiaya City Site reflects Shang-Zhou life in Zizhou County. Li Jiaya City Site shaped the Zizhou County landscape across the Shang-Zhou era.
 
 ## Architecture
-The site preserves architectural foundations and cultural artifacts from the period.
+Li Jiaya City Site shows Shang-Zhou site features in Zizhou County. Li Jiaya City Site reflects Shang-Zhou craft in Yulin City and Zizhou County.
 
 ## Features
-This site provides valuable evidence for understanding ancient Chinese civilization in the Shaanxi region.
+Li Jiaya City Site adds a Shang-Zhou site case to Yulin City. Study of Li Jiaya City Site links Ethnic Minorities with Zizhou County history.

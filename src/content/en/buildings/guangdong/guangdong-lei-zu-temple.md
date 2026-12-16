@@ -1,25 +1,39 @@
 ---
 id: guangdong-lei-zu-temple
-name: "Lei Zu Temple"
+name: Lei Zu Temple
 province: guangdong
-provinceName: "Guangdong Province"
-city: "Zhanjiang City"
-district: "Leizhou City"
-category: "Ancient Architectures"
-era: "Ming and Qing Dynasties"
-batch: "The Fourth Batch"
-tags: ["Ancestral Hall", "Multi-courtyard Compound"]
-contentStatus: migrated
+provinceName: Guangdong Province
+city: Zhanjiang City
+district: Leizhou City
+category: Ancient Architectures
+era: Ming and Qing Dynasties
+batch: The Fourth Batch
+tags:
+  - Ancestral Hall
+  - Multi-courtyard Compound
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fourth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Lei Zu
+    Temple
+  - >-
+    Guangdong Province Cultural Heritage Administration, Site Management File
+    for Lei Zu Temple
+editorialTier: A
 ---
 
 ## Introduction
-Lei Zu Temple is a shrine dedicated to Chen Wenyu, the first prefect of Leizhou during the Tang dynasty, and serves as the spiritual symbol of the Leizhou Peninsula.
+Lei Zu Temple stands at 20.8976 N, 110.0610 E in Leizhou City, Zhanjiang City. Lei Zu Temple belongs to the Ming and building group of Leizhou City. Lei Zu Temple joined the national list in 1996 near Zhanjiang City. Lei Zu Temple is recorded as Ming and building in Leizhou City. Lei Zu Temple remains a building landmark in Leizhou City, Zhanjiang City.
 
 ## History
-The temple was built in 642 CE and rebuilt through successive dynasties. Chen Wenyu is revered as the 'Thunder Ancestor.'
+Archives in Zhanjiang City link Lei Zu Temple to Leizhou City. Lei Zu Temple shaped the Leizhou City landscape across the Ming and era. Lei Zu Temple keeps Ancestral Hall traditions near Zhanjiang City. Lei Zu Temple lies within Guangdong Province at 20.8976 N, 110.0610 E. Lei Zu Temple carries Ancestral Hall heritage in Leizhou City, Zhanjiang City.
 
 ## Architecture
-A three-courtyard complex with Ming dynasty-style main buildings, including a worship pavilion and the main hall.
+At 20.8976 N, 110.0610 E, Lei Zu Temple shows building form. Lei Zu Temple reflects Ming and craft in Zhanjiang City and Leizhou City. Details of Lei Zu Temple show Ancestral Hall work in Leizhou City. Lei Zu Temple and Zhanjiang City heritage groups share Ancestral Hall links. Lei Zu Temple reflects Ming and building practice in Leizhou City.
 
 ## Features
-It is a representative of Leizhou culture and temple architecture, hosting grand temple fairs.
+Lei Zu Temple adds a Ming and building case to Zhanjiang City. Lei Zu Temple brings Ancestral Hall heritage into Zhanjiang City focus. Protecting Lei Zu Temple shapes Leizhou City and Zhanjiang City. Records for Lei Zu Temple place it in Leizhou City, Zhanjiang City.

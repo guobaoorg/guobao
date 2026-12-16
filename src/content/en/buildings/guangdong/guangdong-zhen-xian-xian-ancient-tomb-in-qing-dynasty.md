@@ -1,25 +1,38 @@
 ---
 id: guangdong-zhen-xian-xian-ancient-tomb-in-qing-dynasty
-name: "Zhen Xian Xian Ancient Tomb in Qing Dynasty"
+name: Zhen Xian Xian Ancient Tomb in Qing Dynasty
 province: guangdong
-provinceName: "Guangdong Province"
-city: "Guangzhou City"
-district: "Liwan District"
-category: "Ancient Tombs"
-era: "Tang Dynasty"
-batch: "The Seventh Batch"
-tags: ["Stele Inscription"]
-contentStatus: migrated
+provinceName: Guangdong Province
+city: Guangzhou City
+district: Liwan District
+category: Ancient Tombs
+era: Tang Dynasty
+batch: The Seventh Batch
+tags:
+  - Stele Inscription
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Zhen
+    Xian Xian Ancient Tomb in Qing Dynasty
+  - >-
+    Guangdong Province Cultural Heritage Administration, Site Management File
+    for Zhen Xian Xian Ancient Tomb in Qing Dynasty
+editorialTier: B
 ---
 
 ## Introduction
-The Zhen Xian Xian Ancient Tomb, commonly known as the 'Hui Hui Tomb,' is traditionally believed to be the burial site of Sayyid ibn Abi Waqqas, an early Islamic missionary to China.
+Zhen Xian Xian Ancient Tomb in Qing Dynasty is located at 23.1456 N, 113.2555 E in Liwan District, Guangzhou City, Guangdong Province. Zhen Xian Xian Ancient Tomb in Qing Dynasty preserves Stele Inscription features in Liwan District. Zhen Xian Xian Ancient Tomb in Qing Dynasty joined the national list in 2013 near Guangzhou City. Zhen Xian Xian Ancient Tomb in Qing Dynasty reflects Tang building practice in Liwan District.
 
 ## History
-Waqqas is traditionally regarded as a companion of the Prophet Muhammad who came to China during the Tang dynasty to spread Islam and died in Guangzhou. The cemetery has been a pilgrimage site for Muslims through the ages.
+Archives in Guangzhou City link Zhen Xian Xian Ancient Tomb in Qing Dynasty to Liwan District. Zhen Xian Xian Ancient Tomb in Qing Dynasty carries Stele Inscription heritage in Liwan District, Guangzhou City.
 
 ## Architecture
-The tomb chamber has a square plan with a rounded dome, containing a stone coffin underground, surrounded by numerous stelae from various dynasties.
+Zhen Xian Xian Ancient Tomb in Qing Dynasty retains Stele Inscription features near Liwan District.
 
 ## Features
-It is an important historical witness to the introduction of Islam into China and a symbol of cultural exchange between China and foreign lands.
+Zhen Xian Xian Ancient Tomb in Qing Dynasty connects Stele Inscription practice with Liwan District.

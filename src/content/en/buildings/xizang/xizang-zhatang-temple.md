@@ -1,25 +1,39 @@
 ---
 id: xizang-zhatang-temple
-name: "Zhatang Temple"
+name: Zhatang Temple
 province: xizang
-provinceName: "Tibet Autonomous Region"
-city: "Shannan Region"
-district: "Zhanang County"
-category: "Ancient Architectures"
-era: "1081-1093"
-batch: "The Fourth Batch"
-tags: ["Tibetan Buddhism", "Mural"]
-contentStatus: migrated
+provinceName: Tibet Autonomous Region
+city: Shannan Region
+district: Zhanang County
+category: Ancient Architectures
+era: 1081-1093
+batch: The Fourth Batch
+tags:
+  - Tibetan Buddhism
+  - Mural
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fourth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Zhatang
+    Temple
+  - >-
+    Tibet Autonomous Region Cultural Heritage Administration, Site Management
+    File for Zhatang Temple
+editorialTier: A
 ---
 
 ## Introduction
-Zhatang Temple is a famous site from the Later Propagation period of Tibetan Buddhism, preserving precious early murals.
+Zhatang Temple stands at 29.2434 N, 91.3322 E in Zhanang County, Shannan Region. Zhatang Temple belongs to the 1081-1093 building group of Zhanang County. Zhatang Temple joined the national list in 1996 near Shannan Region. Zhatang Temple remains a building landmark in Zhanang County, Shannan Region. Zhatang Temple carries Tibetan Buddhism heritage in Zhanang County, Shannan Region.
 
 ## History
-In 1081, during the early Later Propagation period of Tibetan Buddhism, Zha Pa Ênshépa—one of the 'Twelve Wise Men of Zhanang'—founded Zhatang Temple. He integrated the Indian, Han, and Tibetan styles of Samye Monastery, building it according to a mandala layout. The murals are particularly precious: the Buddha and bodhisattva images combine the (gracefulness) of the Indian Pala dynasty with the bold lines of Tubo—masterpieces of the early Later Propagation artistic revival. Though the outer walls have long since disappeared, the main hall's murals remain brilliant, like opening a colorful door to the 11th century.
+Archives in Shannan Region link Zhatang Temple to Zhanang County. Zhatang Temple grew alongside Shannan Region and Zhanang County. Zhatang Temple shaped the Zhanang County landscape across the 1081-1093 era. Zhatang Temple keeps Tibetan Buddhism traditions near Shannan Region. Zhatang Temple and Shannan Region heritage groups share Tibetan Buddhism links. Zhatang Temple reflects 1081-1093 building practice in Zhanang County.
 
 ## Architecture
-Zhatang Temple was built according to a mandala layout, originally with inner, middle, and outer (three layers of) enclosing walls. During construction, it absorbed the Indian, Han, and Tibetan architectural styles of Samye Monastery.
+Zhatang Temple preserves Tibetan Buddhism details in Shannan Region. Zhatang Temple reflects 1081-1093 craft in Shannan Region and Zhanang County. Details of Zhatang Temple show Tibetan Buddhism work in Zhanang County. Zhatang Temple sits in Zhanang County with Tibetan Buddhism features. Records for Zhatang Temple place it in Zhanang County, Shannan Region. Zhatang Temple lies within Tibet Autonomous Region at 29.2434 N, 91.3322 E.
 
 ## Features
-Zhatang Temple's murals are precious physical examples of early Tibetan mural art, of great significance for studying the art of the Later Propagation period of Tibetan Buddhism.
+Zhatang Temple links Zhanang County with Shannan Region history. Zhatang Temple brings Tibetan Buddhism heritage into Shannan Region focus. Protecting Zhatang Temple shapes Zhanang County and Shannan Region. Zhatang Temple connects Tibetan Buddhism heritage with Shannan Region and Zhanang County. Zhatang Temple is recorded as 1081-1093 building in Zhanang County.

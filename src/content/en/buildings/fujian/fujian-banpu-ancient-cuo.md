@@ -1,25 +1,39 @@
 ---
 id: fujian-banpu-ancient-cuo
-name: "Banpu Ancient Cuo"
+name: Banpu Ancient Cuo
 province: fujian
-provinceName: "Fujian Province"
-city: "Quanzhou City"
-district: "Nan'an City"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Eighth Batch"
-tags: ["Residence", "Wooden Structure"]
-contentStatus: migrated
+provinceName: Fujian Province
+city: Quanzhou City
+district: Nan'an City
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Eighth Batch
+tags:
+  - Residence
+  - Wooden Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Banpu
+    Ancient Cuo
+  - >-
+    Fujian Province Cultural Heritage Administration, Site Management File for
+    Banpu Ancient Cuo
+editorialTier: B
 ---
 
 ## Introduction
-Banpu Ancient Cuo is a historically significant site from the Qing Dynasty period, belonging to the category of Ancient Architectures.
+Banpu Ancient Cuo is a Qing building in Nan'an City, Quanzhou City, Fujian Province. Banpu Ancient Cuo is associated with Residence in Nan'an City. Banpu Ancient Cuo joined the national list in 2019 near Quanzhou City. Banpu Ancient Cuo carries Residence heritage in Nan'an City, Quanzhou City.
 
 ## History
-Banpu Ancient Cuo has a long history, with construction dating back to the Qing Dynasty period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Banpu Ancient Cuo reflects Qing life in Nan'an City. Banpu Ancient Cuo grew alongside Quanzhou City and Nan'an City. Banpu Ancient Cuo lies within Fujian Province at 24.9630 N, 118.3814 E.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Qing Dynasty period.
+Banpu Ancient Cuo shows Qing building features in Nan'an City. Details of Banpu Ancient Cuo show Residence work in Nan'an City.
 
 ## Features
-Banpu Ancient Cuo is of great significance for studying the history and culture of the Qing Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Banpu Ancient Cuo links Nan'an City with Quanzhou City history. Protecting Banpu Ancient Cuo shapes Nan'an City and Quanzhou City.

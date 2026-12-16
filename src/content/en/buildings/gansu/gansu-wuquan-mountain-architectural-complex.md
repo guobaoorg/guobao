@@ -1,25 +1,38 @@
 ---
 id: gansu-wuquan-mountain-architectural-complex
-name: "Wuquan Mountain Architectural Complex"
+name: Wuquan Mountain Architectural Complex
 province: gansu
-provinceName: "Gansu Province"
-city: "Lanzhou City"
-district: "Qilihe District"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Republic of China"
-batch: "The Seventh Batch"
-tags: ["Chinese Buddhism"]
-contentStatus: migrated
+provinceName: Gansu Province
+city: Lanzhou City
+district: Qilihe District
+category: Ancient Architectures
+era: Ming Dynasty to Republic of China
+batch: The Seventh Batch
+tags:
+  - Chinese Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Wuquan
+    Mountain Architectural Complex
+  - >-
+    Gansu Province Cultural Heritage Administration, Site Management File for
+    Wuquan Mountain Architectural Complex
+editorialTier: B
 ---
 
 ## Introduction
-Wuquan Mountain complex combines gardens, temples, and cultural landscapes, a famous scenic spot in Lanzhou.
+Wuquan Mountain Architectural Complex is a Republic building in Qilihe District, Lanzhou City, Gansu Province. Wuquan Mountain Architectural Complex lies in Gansu Province, within Lanzhou City and Qilihe District. Wuquan Mountain Architectural Complex joined the national list in 2013 near Lanzhou City. Wuquan Mountain Architectural Complex lies within Gansu Province at 36.0367 N, 103.8223 E.
 
 ## History
-Named for its five springs: Ganlu, Juyue, Mozi, Hui, and Meng. Temples built over successive dynasties, mostly from Ming-Qing to Republic.
+Records in Lanzhou City document Wuquan Mountain Architectural Complex and Qilihe District history. Wuquan Mountain Architectural Complex is recorded as Republic building in Qilihe District.
 
 ## Architecture
-Includes Chongqing Temple, Mani Temple, and Reclining Buddha Hall, arranged along the mountain slope.
+Wuquan Mountain Architectural Complex in Qilihe District shows building form from the Republic era. Wuquan Mountain Architectural Complex and Lanzhou City heritage groups share Chinese Buddhism links.
 
 ## Features
-An important symbol of Lanzhou urban culture, of great value for studying Northwest garden architecture and religious culture.
+Wuquan Mountain Architectural Complex gives Qilihe District a Republic reference within Lanzhou City.

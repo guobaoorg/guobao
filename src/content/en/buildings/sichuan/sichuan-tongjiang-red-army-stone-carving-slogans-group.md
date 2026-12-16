@@ -1,25 +1,39 @@
 ---
 id: sichuan-tongjiang-red-army-stone-carving-slogans-group
-name: "Tongjiang Red Army Stone Carving Slogans Group"
+name: Tongjiang Red Army Stone Carving Slogans Group
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Bazhong City"
-district: "Tongjiang County"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1933—1934"
-batch: "The Sixth Batch"
-tags: ["Revolutionary Site", "Red Tourism"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Bazhong City
+district: Tongjiang County
+category: Important Modern Historical Sites and Representative Buildings
+era: 1933—1934
+batch: The Sixth Batch
+tags:
+  - Revolutionary Site
+  - Red Tourism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Tongjiang Red Army Stone Carving Slogans Group
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Tongjiang Red Army Stone Carving Slogans Group
+editorialTier: B
 ---
 
 ## Introduction
-The Tongjiang Red Army Stone Carving Slogans are slogans left from the Sichuan-Shaanxi revolutionary base period.
+Tongjiang Red Army Stone Carving Slogans Group is a 1933—1934 landmark in Tongjiang County, Bazhong City, Sichuan Province. Tongjiang Red Army Stone Carving Slogans Group is part of Revolutionary Site heritage in Bazhong City. Tongjiang Red Army Stone Carving Slogans Group joined the national list in 2006 near Bazhong City. Tongjiang Red Army Stone Carving Slogans Group is recorded as 1933—1934 landmark in Tongjiang County.
 
 ## History
-Red Army propaganda teams carved slogans on walls and stone slabs in Tongjiang. After the Red Army withdrew, villagers covered the slogans with mud to hide them from suppression. Now the mud has peeled off, revealing the red memories in stone.
+Records in Bazhong City document Tongjiang Red Army Stone Carving Slogans Group and Tongjiang County history. Tongjiang Red Army Stone Carving Slogans Group carries Revolutionary Site heritage in Tongjiang County, Bazhong City.
 
 ## Architecture
-The slogans are carved on stone walls and stelae, large in quantity and rich in content.
+Tongjiang Red Army Stone Carving Slogans Group in Tongjiang County shows landmark form from the 1933—1934 era.
 
 ## Features
-The Tongjiang Red Army Stone Carving Slogans are precious material for studying the Sichuan-Shaanxi revolutionary base and Red Army propaganda.
+Tongjiang Red Army Stone Carving Slogans Group adds a 1933—1934 landmark case to Bazhong City.

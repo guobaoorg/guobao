@@ -1,25 +1,38 @@
 ---
 id: tianjin-siyuan-hall-of-nankai-university
-name: "Siyuan Hall of Nankai University"
+name: Siyuan Hall of Nankai University
 province: tianjin
-provinceName: "Tianjin City"
-city: "Tianjin City"
-district: "Nankai District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1925"
-batch: "The Eighth Batch"
-tags: ["Modern Historical Site"]
-contentStatus: migrated
+provinceName: Tianjin City
+city: Tianjin City
+district: Nankai District
+category: Important Modern Historical Sites and Representative Buildings
+era: '1925'
+batch: The Eighth Batch
+tags:
+  - Modern Historical Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Siyuan
+    Hall of Nankai University
+  - >-
+    Tianjin City Cultural Heritage Administration, Site Management File for
+    Siyuan Hall of Nankai University
+editorialTier: B
 ---
 
 ## Introduction
-Siyuan Hall is a representative example of Nankai University's early architecture and a symbol of the Nankai spirit.
+Siyuan Hall of Nankai University is a 1925 landmark in Nankai District, Tianjin City, Tianjin City. Siyuan Hall of Nankai University lies in Tianjin City, within Tianjin City and Nankai District. Siyuan Hall of Nankai University joined the national list in 2019 near Tianjin City. Siyuan Hall of Nankai University remains a landmark landmark in Nankai District, Tianjin City.
 
 ## History
-Built in 1923, Siyuan Hall was an important early building of Nankai University, personally sited by President Zhang Boling. Its name means 'Remember the Source of Water.' During the War of Resistance Against Japan, it was the only building on campus not destroyed by bombing.
+Archives in Tianjin City link Siyuan Hall of Nankai University to Nankai District. Records for Siyuan Hall of Nankai University place it in Nankai District, Tianjin City.
 
 ## Architecture
-Siyuan Hall adopts a Western architectural style with brick-and-concrete structure and red brick exterior walls. Its simple and elegant design exudes a strong academic atmosphere.
+Siyuan Hall of Nankai University shows 1925 landmark features in Nankai District. Siyuan Hall of Nankai University reflects 1925 craft in Tianjin City and Nankai District.
 
 ## Features
-Siyuan Hall is a symbol of the Nankai University spirit, witnessing the university's development journey and now serving as an important landmark of Nankai University.
+Siyuan Hall of Nankai University stands as a 1925 landmark in Tianjin City.

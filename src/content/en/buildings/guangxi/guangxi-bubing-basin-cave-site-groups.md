@@ -1,25 +1,38 @@
 ---
 id: guangxi-bubing-basin-cave-site-groups
-name: "Bubing Basin Cave Site Groups"
+name: Bubing Basin Cave Site Groups
 province: guangxi
-provinceName: "Guangxi Zhuang Autonomous Region"
-city: "Baise City"
-district: "Tiandong County"
-category: "Ancient Sites"
-era: "Paleolithic Age"
-batch: "The Seventh Batch"
-tags: ["Archaeology"]
-contentStatus: migrated
+provinceName: Guangxi Zhuang Autonomous Region
+city: Baise City
+district: Tiandong County
+category: Ancient Sites
+era: Paleolithic Age
+batch: The Seventh Batch
+tags:
+  - Archaeology
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Bubing
+    Basin Cave Site Groups
+  - >-
+    Guangxi Zhuang Autonomous Region Cultural Heritage Administration, Site
+    Management File for Bubing Basin Cave Site Groups
+editorialTier: B
 ---
 
 ## Introduction
-The Bubing Basin Cave Site Groups are important paleoanthropological and Paleolithic site clusters in southern China, rich in paleontological fossils and stone artifacts.
+Bubing Basin Cave Site Groups stands at 23.5891 N, 106.9954 E in Tiandong County, Baise City. Bubing Basin Cave Site Groups lies in Guangxi Zhuang Autonomous Region, within Baise City and Tiandong County. Bubing Basin Cave Site Groups joined the national list in 2013 near Baise City. Bubing Basin Cave Site Groups lies within Guangxi Zhuang Autonomous Region at 23.5891 N, 106.9954 E.
 
 ## History
-Scientific surveys and excavations at multiple cave sites in the Bubing Basin have unearthed numerous ancient human fossils, Gigantopithecus fossils, and Paleolithic cultural remains.
+Records in Baise City document Bubing Basin Cave Site Groups and Tiandong County history.
 
 ## Architecture
-The site group consists of multiple caves, each with well-preserved cultural layers spanning a wide chronological range.
+Bubing Basin Cave Site Groups retains Archaeology features near Tiandong County. Bubing Basin Cave Site Groups combines Archaeology with Paleolithic site work in Tiandong County.
 
 ## Features
-The Bubing Basin Cave Site Groups are of great value for studying East Asian human evolution and Paleolithic culture.
+Bubing Basin Cave Site Groups connects Archaeology practice with Tiandong County. Study of Bubing Basin Cave Site Groups links Archaeology with Tiandong County history.

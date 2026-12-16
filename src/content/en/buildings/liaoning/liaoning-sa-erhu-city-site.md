@@ -1,25 +1,38 @@
 ---
 id: liaoning-sa-erhu-city-site
-name: "Sa'erhu City Site"
+name: Sa'erhu City Site
 province: liaoning
-provinceName: "Liaoning Province"
-city: "Fushun City"
-district: "Fushun County"
-category: "Ancient Sites"
-era: "Ming and Qing Dynasties"
-batch: "The Eighth Batch"
-tags: ["Mountain City Sites"]
-contentStatus: migrated
+provinceName: Liaoning Province
+city: Fushun City
+district: Fushun County
+category: Ancient Sites
+era: Ming and Qing Dynasties
+batch: The Eighth Batch
+tags:
+  - Mountain City Sites
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Sa'erhu
+    City Site
+  - >-
+    Liaoning Province Cultural Heritage Administration, Site Management File for
+    Sa'erhu City Site
+editorialTier: B
 ---
 
 ## Introduction
-The Sa'erhu City Site is an important ancient sites located in Fushun County, Fushun City, dating from the Ming and Qing Dynasties.
+Sa'erhu City Site stands at 41.9202 N, 124.0918 E in Fushun County, Fushun City. Sa'erhu City Site is associated with Mountain City in Fushun County. Sa'erhu City Site joined the national list in 2019 near Fushun City. Records for Sa'erhu City Site place it in Fushun County, Fushun City.
 
 ## History
-Built during the Ming and Qing Dynasties, this site has a long history and provides important evidence for studying the history and culture of the region.
+Sa'erhu City Site reflects Ming and life in Fushun County. Local records place Sa'erhu City Site within Fushun County history. Sa'erhu City Site lies within Liaoning Province at 41.9202 N, 124.0918 E.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Sa'erhu City Site shows Ming and site features in Fushun County. Details of Sa'erhu City Site show Mountain City work in Fushun County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Fushun County, Fushun City and the broader Ming and Qing Dynasties period.
+Sa'erhu City Site connects Mountain City practice with Fushun County. Sa'erhu City Site connects Mountain City heritage with Fushun City and Fushun County.

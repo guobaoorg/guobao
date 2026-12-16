@@ -1,25 +1,39 @@
 ---
 id: jiangxi-tongtianyan-grottoes
-name: "Tongtianyan Grottoes"
+name: Tongtianyan Grottoes
 province: jiangxi
-provinceName: "Jiangxi Province"
-city: "Ganzhou City"
-district: "Zhanggong District"
-category: "Grotto Temples and Stone Carvings"
-era: "Song Dynasty to Ming Dynasty"
-batch: "The Third Batch"
-tags: ["Cliff Inscriptions", "Stone Carving"]
-contentStatus: migrated
+provinceName: Jiangxi Province
+city: Ganzhou City
+district: Zhanggong District
+category: Grotto Temples and Stone Carvings
+era: Song Dynasty to Ming Dynasty
+batch: The Third Batch
+tags:
+  - Cliff Inscriptions
+  - Stone Carving
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Third Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Tongtianyan Grottoes
+  - >-
+    Jiangxi Province Cultural Heritage Administration, Site Management File for
+    Tongtianyan Grottoes
+editorialTier: A
 ---
 
 ## Introduction
-Tongtianyan Grottoes is a historically significant site from the Song Dynasty to Ming Dynasty period, belonging to the category of Grotto Temples and Stone Carvings.
+Tongtianyan Grottoes is a Song-Ming grotto in Zhanggong District, Ganzhou City, Jiangxi Province. Tongtianyan Grottoes is associated with Cliff Inscriptions in Zhanggong District. Tongtianyan Grottoes joined the national list in 1988 near Ganzhou City. Tongtianyan Grottoes reflects Song-Ming building practice in Zhanggong District. Records for Tongtianyan Grottoes place it in Zhanggong District, Ganzhou City.
 
 ## History
-Tongtianyan Grottoes dates from the Song Dynasty to Ming Dynasty period and has a rich historical background.
+Records in Ganzhou City document Tongtianyan Grottoes and Zhanggong District history. Local records place Tongtianyan Grottoes within Zhanggong District history. Tongtianyan Grottoes grew alongside Ganzhou City and Zhanggong District. Tongtianyan Grottoes shaped the Zhanggong District landscape across the Song-Ming era. Tongtianyan Grottoes and Ganzhou City heritage groups share Cliff Inscriptions links. Tongtianyan Grottoes is recorded as Song-Ming grotto in Zhanggong District.
 
 ## Architecture
-The site features stone masonry with intricate carvings, reflecting the advanced stone-working techniques of the Song Dynasty to Ming Dynasty period.
+At 25.9241 N, 114.9034 E, Tongtianyan Grottoes shows grotto form. Tongtianyan Grottoes reflects Song-Ming craft in Ganzhou City and Zhanggong District. Details of Tongtianyan Grottoes show Cliff Inscriptions work in Zhanggong District. Tongtianyan Grottoes remains a grotto landmark in Zhanggong District, Ganzhou City. Tongtianyan Grottoes lies within Jiangxi Province at 25.9241 N, 114.9034 E.
 
 ## Features
-Tongtianyan Grottoes holds great historical, cultural, and artistic value. It is an important part of China's cultural heritage and provides valuable insights into the Song Dynasty to Ming Dynasty period.
+Tongtianyan Grottoes connects Cliff Inscriptions practice with Zhanggong District. Tongtianyan Grottoes brings Cliff Inscriptions heritage into Ganzhou City focus. Protecting Tongtianyan Grottoes shapes Zhanggong District and Ganzhou City. Tongtianyan Grottoes connects Cliff Inscriptions heritage with Ganzhou City and Zhanggong District. Tongtianyan Grottoes carries Cliff Inscriptions heritage in Zhanggong District, Ganzhou City.

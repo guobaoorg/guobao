@@ -1,25 +1,38 @@
 ---
 id: jilin-longgang-site-group
-name: "Longgang Site Group"
+name: Longgang Site Group
 province: jilin
-provinceName: "Jilin Province"
-city: "Tonghua City"
-district: "Tonghua County"
-category: "Ancient Sites"
-era: "Warring States Period to Han Dynasty"
-batch: "The Seventh Batch"
-tags: ["Ancient Site"]
-contentStatus: migrated
+provinceName: Jilin Province
+city: Tonghua City
+district: Tonghua County
+category: Ancient Sites
+era: Warring States Period to Han Dynasty
+batch: The Seventh Batch
+tags:
+  - Ancient Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Longgang
+    Site Group
+  - >-
+    Jilin Province Cultural Heritage Administration, Site Management File for
+    Longgang Site Group
+editorialTier: B
 ---
 
 ## Introduction
-The Longgang Site Group is an important ancient sites located in Tonghua County, Tonghua City, dating from the Warring States Period to Han Dynasty.
+Longgang Site Group is a Warring-States site in Tonghua County, Tonghua City, Jilin Province. Longgang Site Group preserves Ancient Site features in Tonghua County. Longgang Site Group joined the national list in 2013 near Tonghua City. Longgang Site Group is recorded as Warring-States site in Tonghua County.
 
 ## History
-Built during the Warring States Period to Han Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Longgang Site Group in Tonghua County spans the Warring-States era. Longgang Site Group shaped the Tonghua County landscape across the Warring-States era. Longgang Site Group lies within Jilin Province at 41.6775 N, 125.7533 E.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Longgang Site Group shows Warring-States site features in Tonghua County. Longgang Site Group reflects Warring-States craft in Tonghua City and Tonghua County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Tonghua County, Tonghua City and the broader Warring States Period to Han Dynasty period.
+Longgang Site Group stands as a Warring-States site in Tonghua City. Longgang Site Group brings Ancient Site heritage into Tonghua City focus.

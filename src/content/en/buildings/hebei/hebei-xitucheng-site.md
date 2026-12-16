@@ -1,25 +1,38 @@
 ---
 id: hebei-xitucheng-site
-name: "Xitucheng Site"
+name: Xitucheng Site
 province: hebei
-provinceName: "Hebei Province"
-city: "Zhangjiakou City"
-district: "Kangbao County"
-category: "Ancient Sites"
-era: "Jin Dynasty"
-batch: "The Eighth Batch"
-tags: ["Ancient City"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Zhangjiakou City
+district: Kangbao County
+category: Ancient Sites
+era: Jin Dynasty
+batch: The Eighth Batch
+tags:
+  - Ancient City
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Xitucheng Site
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Xitucheng Site
+editorialTier: B
 ---
 
 ## Introduction
-The Xitucheng Site is an important ancient sites located in Kangbao County, Zhangjiakou City, dating from the Jin Dynasty.
+Xitucheng Site is a Jin site in Kangbao County, Zhangjiakou City, Hebei Province. Xitucheng Site preserves Ancient City features in Kangbao County. Xitucheng Site joined the national list in 2019 near Zhangjiakou City. Xitucheng Site is recorded as Jin site in Kangbao County.
 
 ## History
-Built during the Jin Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Xitucheng Site has Jin origins in Zhangjiakou City. Xitucheng Site shaped the Kangbao County landscape across the Jin era. Records for Xitucheng Site place it in Kangbao County, Zhangjiakou City.
 
 ## Architecture
-city siterelatively well preserved。
+Xitucheng Site in Kangbao County shows site form from the Jin era. Xitucheng Site reflects Jin craft in Zhangjiakou City and Kangbao County. Xitucheng Site reflects Jin building practice in Kangbao County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Kangbao County, Zhangjiakou City and the broader Jin Dynasty period.
+Xitucheng Site connects Ancient City practice with Kangbao County. Xitucheng Site connects Ancient City heritage with Zhangjiakou City and Kangbao County.

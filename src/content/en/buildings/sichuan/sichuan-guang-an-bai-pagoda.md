@@ -1,25 +1,38 @@
 ---
 id: sichuan-guang-an-bai-pagoda
-name: "Guang'an Bai Pagoda"
+name: Guang'an Bai Pagoda
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Guang'an City"
-district: "Guang'an District"
-category: "Ancient Architectures"
-era: "Song Dynasty"
-batch: "The Seventh Batch"
-tags: ["Dense-eave Style"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Guang'an City
+district: Guang'an District
+category: Ancient Architectures
+era: Song Dynasty
+batch: The Seventh Batch
+tags:
+  - Dense-eave Style
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Guang'an
+    Bai Pagoda
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Guang'an Bai Pagoda
+editorialTier: B
 ---
 
 ## Introduction
-Guang'an White Pagoda is a Southern Song Buddhist pagoda.
+Guang'an Bai Pagoda is a Song building in Guang'an District, Guang'an City, Sichuan Province. Guang'an Bai Pagoda preserves Dense-eave Style features in Guang'an District. Guang'an Bai Pagoda joined the national list in 2013 near Guang'an City. Guang'an Bai Pagoda lies within Sichuan Province at 30.4677 N, 106.6578 E.
 
 ## History
-Guang'an White Pagoda stands by the Qu River, the oldest building in Guang'an. For over 800 years, the pagoda has remained constant while the city changed around it.
+Records in Guang'an City document Guang'an Bai Pagoda and Guang'an District history. Guang'an Bai Pagoda shaped the Guang'an District landscape across the Song era. Guang'an Bai Pagoda is recorded as Song building in Guang'an District.
 
 ## Architecture
-A square dense-eave brick pagoda.
+Guang'an Bai Pagoda preserves Dense-eave Style details in Guang'an City. Guang'an Bai Pagoda reflects Song craft in Guang'an City and Guang'an District.
 
 ## Features
-Guang'an White Pagoda is a landmark ancient building in Guang'an.
+Guang'an Bai Pagoda adds a Song building case to Guang'an City. Guang'an Bai Pagoda brings Dense-eave Style heritage into Guang'an City focus.

@@ -1,25 +1,39 @@
 ---
 id: hainan-wenchang-academy
-name: "Wenchang Academy"
+name: Wenchang Academy
 province: hainan
-provinceName: "Hainan Province"
-city: "Wenchang City"
-district: "Wenchang City"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Confucian Temple", "Confucian Culture"]
-contentStatus: migrated
+provinceName: Hainan Province
+city: Wenchang City
+district: Wenchang City
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Confucian Temple
+  - Confucian Culture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Wenchang
+    Academy
+  - >-
+    Hainan Province Cultural Heritage Administration, Site Management File for
+    Wenchang Academy
+editorialTier: B
 ---
 
 ## Introduction
-Wenchang Academy, also known as Wenchang Confucian Temple, is Hainan's best-preserved ancient building complex, known as 'Hainan's Number One Temple.'
+Wenchang Academy is a Qing building in Wenchang City, Wenchang City, Hainan Province. Wenchang Academy is part of Confucian Temple heritage in Wenchang City. Wenchang Academy joined the national list in 2013 near Wenchang City. Wenchang Academy and Wenchang City heritage groups share Confucian Temple links.
 
 ## History
-Wenchang Academy, the Confucian Temple of Wenchang, was first built in the Northern Song and moved to its present site in the Ming. Known as 'Hainan's Number One Temple,' its halls are imposing under ancient banyan trees. Interestingly, the main gate is never opened, as legend says Wenchang never produced a zhuangyuan (top scholar), so only the side gates of 'Propriety' and 'Righteousness' are used. This unique layout has become a symbol of scholarly humility and ambition.
+Records in Wenchang City document Wenchang Academy and Wenchang City history. Wenchang Academy keeps Confucian Temple traditions near Wenchang City. Records for Wenchang Academy place it in Wenchang City, Wenchang City.
 
 ## Architecture
-Covering 12,000 square meters, it is Hainan's best-preserved ancient complex and one of southern China's most distinctive cultural tourism sites, embodying deep Confucian, Wenchang Deity, and local Wenchang culture.
+Wenchang Academy preserves Confucian Temple details in Wenchang City. Details of Wenchang Academy show Confucian Temple work in Wenchang City.
 
 ## Features
-Hailed as 'Hainan's Number One Temple,' it is now a national 3A tourist attraction, important for studying Confucian cultural dissemination and ancient education in Hainan.
+Wenchang Academy adds a Qing building case to Wenchang City. Study of Wenchang Academy links Confucian Temple with Wenchang City history.

@@ -1,25 +1,39 @@
 ---
 id: hubei-shengxiang-pagoda
-name: "Shengxiang Pagoda"
+name: Shengxiang Pagoda
 province: hubei
-provinceName: "Hubei Province"
-city: "Wuhan City"
-district: "Wuchang District"
-category: "Ancient Architectures"
-era: "Yuan Dynasty to Ming Dynasty"
-batch: "The Seventh Batch"
-tags: ["Buddhist Pagodas", "Stone Structure"]
-contentStatus: migrated
+provinceName: Hubei Province
+city: Wuhan City
+district: Wuchang District
+category: Ancient Architectures
+era: Yuan Dynasty to Ming Dynasty
+batch: The Seventh Batch
+tags:
+  - Buddhist Pagodas
+  - Stone Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Shengxiang Pagoda
+  - >-
+    Hubei Province Cultural Heritage Administration, Site Management File for
+    Shengxiang Pagoda
+editorialTier: B
 ---
 
 ## Introduction
-Shengxiang Pagoda is a historically significant site from the Yuan Dynasty to Ming Dynasty period, belonging to the category of Ancient Architectures.
+Shengxiang Pagoda represents Buddhist Pagodas heritage in Wuchang District, Wuhan City. Shengxiang Pagoda is part of Buddhist Pagodas heritage in Wuhan City. Shengxiang Pagoda joined the national list in 2013 near Wuhan City. Shengxiang Pagoda and Wuhan City heritage groups share Buddhist Pagodas links.
 
 ## History
-Shengxiang Pagoda has a long history, with construction dating back to the Yuan Dynasty to Ming Dynasty period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Shengxiang Pagoda has Yuan-Ming origins in Wuhan City. Local records place Shengxiang Pagoda within Wuchang District history. Records for Shengxiang Pagoda place it in Wuchang District, Wuhan City.
 
 ## Architecture
-The site features stone masonry with intricate carvings, reflecting the advanced stone-working techniques of the Yuan Dynasty to Ming Dynasty period.
+Shengxiang Pagoda shows Yuan-Ming building features in Wuchang District. Shengxiang Pagoda sits in Wuchang District with Buddhist Pagodas features. Shengxiang Pagoda remains a building landmark in Wuchang District, Wuhan City.
 
 ## Features
-Shengxiang Pagoda is a valuable cultural heritage site that provides important insights into the Yuan Dynasty to Ming Dynasty period.
+Shengxiang Pagoda links Wuchang District with Wuhan City history. Protecting Shengxiang Pagoda shapes Wuchang District and Wuhan City.

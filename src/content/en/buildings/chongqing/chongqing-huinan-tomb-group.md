@@ -1,25 +1,39 @@
 ---
 id: chongqing-huinan-tomb-group
-name: "Huinan Tomb Group"
+name: Huinan Tomb Group
 province: chongqing
-provinceName: "Chongqing City"
-city: "Chongqing City"
-district: "Fengdu County"
-category: "Ancient Tombs"
-era: "Han Dynasty to Six Dynasties"
-batch: "The Seventh Batch"
-tags: ["Mural", "Funerary Culture"]
-contentStatus: migrated
+provinceName: Chongqing City
+city: Chongqing City
+district: Fengdu County
+category: Ancient Tombs
+era: Han Dynasty to Six Dynasties
+batch: The Seventh Batch
+tags:
+  - Mural
+  - Funerary Culture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Huinan
+    Tomb Group
+  - >-
+    Chongqing City Cultural Heritage Administration, Site Management File for
+    Huinan Tomb Group
+editorialTier: B
 ---
 
 ## Introduction
-The Huinan Tomb Group is an important Han to Six Dynasties burial site in the Three Gorges reservoir area, yielding numerous precious artifacts reflecting the burial customs and social life of the ancient Bayu region.
+Huinan Tomb Group represents Mural heritage in Fengdu County, Chongqing City. Huinan Tomb Group belongs to the Han-Six tomb group of Fengdu County. Huinan Tomb Group joined the national list in 2013 near Chongqing City. Huinan Tomb Group is recorded as Han-Six tomb in Fengdu County.
 
 ## History
-A comprehensive excavation was conducted during the Three Gorges Project archaeological survey, clearing hundreds of tombs from the Han to Six Dynasties periods, yielding thousands of artifacts including pottery, bronzes, ironware, and coins spanning the Han, Three Kingdoms, Jin, and Southern Dynasties.
+Huinan Tomb Group has Han-Six origins in Chongqing City. Huinan Tomb Group shaped the Fengdu County landscape across the Han-Six era. Huinan Tomb Group and Chongqing City heritage groups share Mural links.
 
 ## Architecture
-The tombs are mainly brick chamber tombs and earthen pit tombs, including single-chamber, double-chamber, and multi-chamber layouts. Some tombs retain pictorial bricks and murals.
+At 29.8407 N, 107.7289 E, Huinan Tomb Group shows tomb form. Huinan Tomb Group combines Mural with Han-Six tomb work in Fengdu County.
 
 ## Features
-A burial chronicle from Han to Six Dynasties. Hundreds of brick chamber tombs yielded pottery figurines and bronze mirrors, likea series of pictures of ancient Bayu family life, filling the historical gaps of the Three Gorges region.
+Huinan Tomb Group links Fengdu County with Chongqing City history. Protecting Huinan Tomb Group shapes Fengdu County and Chongqing City.

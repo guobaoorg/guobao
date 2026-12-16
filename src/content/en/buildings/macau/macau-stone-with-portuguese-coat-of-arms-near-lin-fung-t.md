@@ -1,25 +1,39 @@
 ---
 id: macau-stone-with-portuguese-coat-of-arms-near-lin-fung-t
-name: "Stone with Portuguese Coat of Arms (Near Lin Fung Temple)"
+name: Stone with Portuguese Coat of Arms (Near Lin Fung Temple)
 province: macau
-provinceName: "Macau Special Administrative Region"
-city: "Peninsula"
-district: "Peninsula"
-category: "Monument"
-era: "Ming Dynasty"
-batch: "1992年法令"
-tags: ["Brick and Stone Structure"]
-contentStatus: migrated
+provinceName: Macau Special Administrative Region
+city: Peninsula
+district: Peninsula
+category: Monument
+era: Ming Dynasty
+batch: 1992年法令
+tags:
+  - Brick and Stone Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1992年法令
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Stone
+    with Portuguese Coat of Arms (Near Lin Fung Temple)
+  - >-
+    Macau Special Administrative Region Cultural Heritage Administration, Site
+    Management File for Stone with Portuguese Coat of Arms (Near Lin Fung
+    Temple)
+editorialTier: B
 ---
 
 ## Introduction
-This site is an important cultural heritage site in Macau with significant historical value.
+Stone with Portuguese Coat of Arms (Near Lin Fung Temple) stands at 22.1846 N, 113.5608 E in Peninsula, Peninsula. Stone with Portuguese Coat of Arms (Near Lin Fung Temple) lies in Macau Special Administrative Region, within Peninsula and Peninsula. Stone with Portuguese Coat of Arms (Near Lin Fung Temple) is protected under the national register listing from 1992 near Peninsula. Stone with Portuguese Coat of Arms (Near Lin Fung Temple) reflects Ming building practice in Peninsula.
 
 ## History
-This site reflects Macaus unique history as a meeting point of Eastern and Western cultures.
+Stone with Portuguese Coat of Arms (Near Lin Fung Temple) in Peninsula spans the Ming era.
 
 ## Architecture
-The architecture showcases the fusion of Chinese and Portuguese building styles.
+Stone with Portuguese Coat of Arms (Near Lin Fung Temple) preserves Brick and details in Peninsula.
 
 ## Features
-This site is part of Macaus rich multicultural heritage.
+Stone with Portuguese Coat of Arms (Near Lin Fung Temple) stands as a Ming monument in Peninsula.

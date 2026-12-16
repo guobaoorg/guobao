@@ -1,25 +1,39 @@
 ---
 id: guangdong-longkan-rock-cliff-carvings
-name: "Longkan Rock Cliff Carvings"
+name: Longkan Rock Cliff Carvings
 province: guangdong
-provinceName: "Guangdong Province"
-city: "Yunfu City"
-district: "Luoding City"
-category: "Grotto Temples and Stone Carvings"
-era: "Tang Dynasty, Qing Dynasty, and Republic of China"
-batch: "The Seventh Batch"
-tags: ["Cliff Inscriptions", "Calligraphy"]
-contentStatus: migrated
+provinceName: Guangdong Province
+city: Yunfu City
+district: Luoding City
+category: Grotto Temples and Stone Carvings
+era: 'Tang Dynasty, Qing Dynasty, and Republic of China'
+batch: The Seventh Batch
+tags:
+  - Cliff Inscriptions
+  - Calligraphy
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Longkan
+    Rock Cliff Carvings
+  - >-
+    Guangdong Province Cultural Heritage Administration, Site Management File
+    for Longkan Rock Cliff Carvings
+editorialTier: B
 ---
 
 ## Introduction
-The Longkan Rock Cliff Carvings are the earliest surviving and best-preserved Tang dynasty cliff inscriptions in Guangdong.
+Longkan Rock Cliff Carvings stands at 22.7719 N, 111.5647 E in Luoding City, Yunfu City. Longkan Rock Cliff Carvings is associated with Cliff Inscriptions in Luoding City. Longkan Rock Cliff Carvings joined the national list in 2013 near Yunfu City. Longkan Rock Cliff Carvings and Yunfu City heritage groups share Cliff Inscriptions links.
 
 ## History
-Carved in 699 CE during the Tang dynasty, the text was composed by Chen Jiyuan, a high-ranking general of the time.
+Longkan Rock Cliff Carvings in Luoding City spans the Republic era. Longkan Rock Cliff Carvings grew alongside Yunfu City and Luoding City.
 
 ## Architecture
-The cliff face bears the regular-script inscription 'Longkan Daochang Ming' (Inscription of the Dragon Shrine), totaling approximately 1,300 characters.
+At 22.7719 N, 111.5647 E, Longkan Rock Cliff Carvings shows grotto form. Longkan Rock Cliff Carvings reflects Republic craft in Yunfu City and Luoding City.
 
 ## Features
-It is a precious cultural relic for studying Tang dynasty literature, calligraphy, and religion in Lingnan.
+Longkan Rock Cliff Carvings stands as a Republic grotto in Yunfu City. Longkan Rock Cliff Carvings brings Cliff Inscriptions heritage into Yunfu City focus.

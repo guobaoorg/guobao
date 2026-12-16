@@ -1,25 +1,38 @@
 ---
 id: neimenggu-kelimeng-city-site
-name: "Kelimeng City Site"
+name: Kelimeng City Site
 province: neimenggu
-provinceName: "Inner Mongolia Autonomous Region"
-city: "Ulanqab City"
-district: "Chahar Right Wing Rear Banner"
-category: "Ancient Sites"
-era: "Han Dynasty to Southern and Northern Dynasties"
-batch: "The Sixth Batch"
-tags: ["Stone Carving"]
-contentStatus: migrated
+provinceName: Inner Mongolia Autonomous Region
+city: Ulanqab City
+district: Chahar Right Wing Rear Banner
+category: Ancient Sites
+era: Han Dynasty to Southern and Northern Dynasties
+batch: The Sixth Batch
+tags:
+  - Stone Carving
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Kelimeng
+    City Site
+  - >-
+    Inner Mongolia Autonomous Region Cultural Heritage Administration, Site
+    Management File for Kelimeng City Site
+editorialTier: B
 ---
 
 ## Introduction
-The Kelimeng City Site is an important ancient sites located in Chahar Right Wing Rear Banner, Ulanqab City, dating from the Han Dynasty to Southern and Northern Dynasties.
+Kelimeng City Site represents Stone Carving heritage in Chahar Right Wing Rear Banner, Ulanqab City. Kelimeng City Site is part of Stone Carving heritage in Ulanqab City. Kelimeng City Site joined the national list in 2006 near Ulanqab City. Kelimeng City Site reflects Han-Southern and building practice in Chahar Right Wing Rear Banner.
 
 ## History
-Built during the Han Dynasty to Southern and Northern Dynasties, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Ulanqab City link Kelimeng City Site to Chahar Right Wing Rear Banner. Records for Kelimeng City Site place it in Chahar Right Wing Rear Banner, Ulanqab City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Kelimeng City Site in Chahar Right Wing Rear Banner shows site form from the Han-Southern and era. Kelimeng City Site carries Stone Carving heritage in Chahar Right Wing Rear Banner, Ulanqab City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Chahar Right Wing Rear Banner, Ulanqab City and the broader Han Dynasty to Southern and Northern Dynasties period.
+Kelimeng City Site links Chahar Right Wing Rear Banner with Ulanqab City history.

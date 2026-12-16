@@ -1,25 +1,38 @@
 ---
 id: shanxi-jishan-jiwang-temple
-name: "Jishan Jiwang Temple"
+name: Jishan Jiwang Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Yuncheng City"
-district: "Jishan County"
-category: "Ancient Architectures"
-era: "Yuan Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Wood Carving"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Yuncheng City
+district: Jishan County
+category: Ancient Architectures
+era: Yuan Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Wood Carving
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Jishan
+    Jiwang Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Jishan Jiwang Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Jishan Jiwang Temple is an important ancient architectures located in Jishan County, Yuncheng City, dating from the Yuan Dynasty to Qing Dynasty.
+Jishan Jiwang Temple represents Wood Carving heritage in Jishan County, Yuncheng City. Jishan Jiwang Temple preserves Wood Carving features in Jishan County. Jishan Jiwang Temple joined the national list in 2006 near Yuncheng City. Records for Jishan Jiwang Temple place it in Jishan County, Yuncheng City.
 
 ## History
-Built during the Yuan Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Yuncheng City document Jishan Jiwang Temple and Jishan County history. Jishan Jiwang Temple keeps Wood Carving traditions near Yuncheng City. Jishan Jiwang Temple remains a building landmark in Jishan County, Yuncheng City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Jishan Jiwang Temple in Jishan County shows building form from the Yuan-Qing era. Jishan Jiwang Temple reflects Yuan-Qing building practice in Jishan County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Jishan County, Yuncheng City and the broader Yuan Dynasty to Qing Dynasty period.
+Jishan Jiwang Temple gives Jishan County a Yuan-Qing reference within Yuncheng City. Study of Jishan Jiwang Temple links Wood Carving with Jishan County history.

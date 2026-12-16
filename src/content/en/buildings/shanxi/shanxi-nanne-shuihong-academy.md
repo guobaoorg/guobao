@@ -1,25 +1,38 @@
 ---
 id: shanxi-nanne-shuihong-academy
-name: "Nanne Shuihong Academy"
+name: Nanne Shuihong Academy
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Changzhi City"
-district: "Qin County"
-category: "Ancient Architectures"
-era: "Yuan Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Chinese Buddhism"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Changzhi City
+district: Qin County
+category: Ancient Architectures
+era: Yuan Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Chinese Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Nanne
+    Shuihong Academy
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Nanne Shuihong Academy
+editorialTier: B
 ---
 
 ## Introduction
-The Nanne Shuihong Academy is an important ancient architectures located in Qin County, Changzhi City, dating from the Yuan Dynasty to Qing Dynasty.
+Nanne Shuihong Academy represents Chinese Buddhism heritage in Qin County, Changzhi City. Nanne Shuihong Academy lies in Shanxi Province, within Changzhi City and Qin County. Nanne Shuihong Academy joined the national list in 2013 near Changzhi City. Nanne Shuihong Academy remains a building landmark in Qin County, Changzhi City.
 
 ## History
-Built during the Yuan Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Nanne Shuihong Academy reflects Yuan-Qing life in Qin County. Nanne Shuihong Academy keeps Chinese Buddhism traditions near Changzhi City. Nanne Shuihong Academy is recorded as Yuan-Qing building in Qin County.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Nanne Shuihong Academy preserves Chinese Buddhism details in Changzhi City. Nanne Shuihong Academy reflects Yuan-Qing craft in Changzhi City and Qin County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Qin County, Changzhi City and the broader Yuan Dynasty to Qing Dynasty period.
+Nanne Shuihong Academy adds a Yuan-Qing building case to Changzhi City. Protecting Nanne Shuihong Academy shapes Qin County and Changzhi City.

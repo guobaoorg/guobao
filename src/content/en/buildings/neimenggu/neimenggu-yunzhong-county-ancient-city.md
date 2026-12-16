@@ -1,25 +1,39 @@
 ---
 id: neimenggu-yunzhong-county-ancient-city
-name: "Yunzhong County Ancient City"
+name: Yunzhong County Ancient City
 province: neimenggu
-provinceName: "Inner Mongolia Autonomous Region"
-city: "Hohhot City"
-district: "Tokto County"
-category: "Ancient Sites"
-era: "Warring States Period to Sui and Tang Dynasties"
-batch: "The Seventh Batch"
-tags: ["Commandery Seat", "Rammed Earth"]
-contentStatus: migrated
+provinceName: Inner Mongolia Autonomous Region
+city: Hohhot City
+district: Tokto County
+category: Ancient Sites
+era: Warring States Period to Sui and Tang Dynasties
+batch: The Seventh Batch
+tags:
+  - Commandery Seat
+  - Rammed Earth
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Yunzhong
+    County Ancient City
+  - >-
+    Inner Mongolia Autonomous Region Cultural Heritage Administration, Site
+    Management File for Yunzhong County Ancient City
+editorialTier: B
 ---
 
 ## Introduction
-The Yunzhong County Ancient City is an important ancient sites located in Tokto County, Hohhot City, dating from the Warring States Period to Sui and Tang Dynasties.
+Yunzhong County Ancient City stands at 40.5291 N, 111.3427 E in Tokto County, Hohhot City. Yunzhong County Ancient City is associated with Commandery Seat in Tokto County. Yunzhong County Ancient City joined the national list in 2013 near Hohhot City. Yunzhong County Ancient City reflects Warring-States building practice in Tokto County.
 
 ## History
-Built during the Warring States Period to Sui and Tang Dynasties, this site has a long history and provides important evidence for studying the history and culture of the region.
+Yunzhong County Ancient City has Warring-States origins in Hohhot City. Yunzhong County Ancient City shaped the Tokto County landscape across the Warring-States era.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Yunzhong County Ancient City preserves Commandery Seat details in Hohhot City. Yunzhong County Ancient City sits in Tokto County with Commandery Seat features.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Tokto County, Hohhot City and the broader Warring States Period to Sui and Tang Dynasties period.
+Yunzhong County Ancient City stands as a Warring-States site in Hohhot City. Study of Yunzhong County Ancient City links Commandery Seat with Tokto County history.

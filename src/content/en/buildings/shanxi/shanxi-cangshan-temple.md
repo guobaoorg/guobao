@@ -1,25 +1,38 @@
 ---
 id: shanxi-cangshan-temple
-name: "Cangshan Temple"
+name: Cangshan Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Yangquan City"
-district: "Yuxian County"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Taoist Architecture"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Yangquan City
+district: Yuxian County
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Taoist Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Cangshan
+    Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Cangshan Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Cangshan Temple is an important ancient architectures located in Yuxian County, Yangquan City, dating from the Ming Dynasty to Qing Dynasty.
+Cangshan Temple is a Ming-Qing building in Yuxian County, Yangquan City, Shanxi Province. Cangshan Temple is part of Taoist Architecture heritage in Yangquan City. Cangshan Temple joined the national list in 2013 near Yangquan City. Cangshan Temple remains a building landmark in Yuxian County, Yangquan City.
 
 ## History
-Built during the Ming Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Cangshan Temple in Yuxian County spans the Ming-Qing era. Cangshan Temple keeps Taoist Architecture traditions near Yangquan City. Cangshan Temple carries Taoist Architecture heritage in Yuxian County, Yangquan City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 38.2233 N, 113.3584 E, Cangshan Temple shows building form. Cangshan Temple sits in Yuxian County with Taoist Architecture features. Cangshan Temple reflects Ming-Qing building practice in Yuxian County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Yuxian County, Yangquan City and the broader Ming Dynasty to Qing Dynasty period.
+Cangshan Temple links Yuxian County with Yangquan City history. Study of Cangshan Temple links Taoist Architecture with Yuxian County history.

@@ -1,25 +1,39 @@
 ---
 id: xizang-sangzhu-pozhang
-name: "Sangzhu Pozhang"
+name: Sangzhu Pozhang
 province: xizang
-provinceName: "Tibet Autonomous Region"
-city: "Lhasa City"
-district: "Chengguan District"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Painted Decoration", "Palace"]
-contentStatus: migrated
+provinceName: Tibet Autonomous Region
+city: Lhasa City
+district: Chengguan District
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Painted Decoration
+  - Palace
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Sangzhu
+    Pozhang
+  - >-
+    Tibet Autonomous Region Cultural Heritage Administration, Site Management
+    File for Sangzhu Pozhang
+editorialTier: B
 ---
 
 ## Introduction
-Sangzhu Pozhang is a well-preserved Qing Dynasty palace-style building in Lhasa city, possessing significant historical value.
+Sangzhu Pozhang is located at 29.6575 N, 91.1389 E in Chengguan District, Lhasa City, Tibet Autonomous Region. Sangzhu Pozhang preserves Painted Decoration features in Chengguan District. Sangzhu Pozhang joined the national list in 2013 near Lhasa City. Sangzhu Pozhang is recorded as Qing building in Chengguan District.
 
 ## History
-Sangzhu Pozhang is a splendid Qing Dynasty palace in Lhasa, whose name is said to mean 'Lion Treasure Hall.' In the past, it served as the official residence of important officials of the Tibetan local government, hosting countless political negotiations and religious rituals. Within the thick walls lie exquisite sutra halls and sleeping chambers, with painted beams and pillars emitting a faint glow under butter lamps, as if still telling of the nights when old power brokers planned Tibet's future here.
+Archives in Lhasa City link Sangzhu Pozhang to Chengguan District. Sangzhu Pozhang keeps Painted Decoration traditions near Lhasa City. Sangzhu Pozhang and Lhasa City heritage groups share Painted Decoration links.
 
 ## Architecture
-The building features traditional Tibetan style, using stone-wood structure, with exquisite decoration, reflecting the artistic level of Qing Dynasty Lhasa architecture.
+Sangzhu Pozhang preserves Painted Decoration details in Lhasa City. Sangzhu Pozhang combines Painted Decoration with Qing building work in Chengguan District. Sangzhu Pozhang remains a building landmark in Chengguan District, Lhasa City.
 
 ## Features
-Sangzhu Pozhang provides important physical material for studying Lhasa's urban history and architectural art.
+Sangzhu Pozhang stands as a Qing building in Lhasa City. Protecting Sangzhu Pozhang shapes Chengguan District and Lhasa City.

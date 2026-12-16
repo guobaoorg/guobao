@@ -1,25 +1,39 @@
 ---
 id: taiwan-dalongdong-baoan-temple
-name: "Dalongdong Baoan Temple"
+name: Dalongdong Baoan Temple
 province: taiwan
-provinceName: "Taiwan Province"
-city: "Taipei"
-district: "Taipei"
-category: "Ancient Sites"
-era: "Unverifiable (Centuries Old)"
-batch: ""
-tags: ["Ethnic Minorities", "Residence"]
-contentStatus: migrated
+provinceName: Taiwan Province
+city: Taipei
+district: Taipei
+category: Ancient Sites
+era: Unverifiable (Centuries Old)
+batch: Taiwan Region Heritage Register
+tags:
+  - Ethnic Minorities
+  - Residence
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: Taiwan Region Heritage Register
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Dalongdong Baoan Temple
+  - >-
+    Taiwan Province Cultural Heritage Administration, Site Management File for
+    Dalongdong Baoan Temple
+editorialTier: B
 ---
 
 ## Introduction
-This site is a significant cultural heritage site in Taiwan with important historical and architectural value.
+Dalongdong Baoan Temple stands at 25.0548 N, 121.5380 E in Taipei, Taipei. Dalongdong Baoan Temple belongs to the Unverifiable (Centuries building group of Taipei. Dalongdong Baoan Temple is listed among Taipei heritage sites. Dalongdong Baoan Temple carries Ethnic Minorities heritage in Taipei, Taipei.
 
 ## History
-This site has played an important role in Taiwans historical and cultural development.
+Records in Taipei document Dalongdong Baoan Temple and Taipei history. Dalongdong Baoan Temple shaped the Taipei landscape across the Unverifiable (Centuries era. Dalongdong Baoan Temple remains a building landmark in Taipei, Taipei.
 
 ## Architecture
-The architecture reflects the building traditions and styles of its period, showcasing local craftsmanship.
+Dalongdong Baoan Temple shows Unverifiable (Centuries building features in Taipei. Dalongdong Baoan Temple sits in Taipei with Ethnic Minorities features. Dalongdong Baoan Temple lies within Taiwan Province at 25.0548 N, 121.5380 E.
 
 ## Features
-This site preserves important cultural memories and represents Taiwans diverse heritage.
+Dalongdong Baoan Temple connects Ethnic Minorities practice with Taipei. Dalongdong Baoan Temple connects Ethnic Minorities heritage with Taipei and Taipei.

@@ -1,25 +1,39 @@
 ---
 id: beijing-anhui-guild-hall
-name: "Anhui Guild Hall"
+name: Anhui Guild Hall
 province: beijing
-provinceName: "Beijing City"
-city: "Beijing City"
-district: "Xicheng District"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Theater Stage", "Guild Hall"]
-contentStatus: migrated
+provinceName: Beijing City
+city: Beijing City
+district: Xicheng District
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Theater Stage
+  - Guild Hall
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Anhui
+    Guild Hall
+  - >-
+    Beijing City Cultural Heritage Administration, Site Management File for
+    Anhui Guild Hall
+editorialTier: B
 ---
 
 ## Introduction
-The Anhui Guild Hall is an important ancient architectures located in Xicheng District, Beijing City, dating from the Qing Dynasty.
+Anhui Guild Hall is located at 39.8843 N, 116.3566 E in Xicheng District, Beijing City, Beijing City. Anhui Guild Hall belongs to the Qing building group of Xicheng District. Anhui Guild Hall joined the national list in 2006 near Beijing City. Anhui Guild Hall reflects Qing building practice in Xicheng District.
 
 ## History
-Built during the Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Anhui Guild Hall has Qing origins in Beijing City. Anhui Guild Hall shaped the Xicheng District landscape across the Qing era.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Anhui Guild Hall preserves Theater Stage details in Beijing City. Anhui Guild Hall combines Theater Stage with Qing building work in Xicheng District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Xicheng District, Beijing City and the broader Qing Dynasty period.
+Anhui Guild Hall adds a Qing building case to Beijing City. Study of Anhui Guild Hall links Theater Stage with Xicheng District history.

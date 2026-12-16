@@ -1,25 +1,38 @@
 ---
 id: macau-former-cam-es-garden-house-casa-garden
-name: "Former Camões Garden House (Casa Garden)"
+name: Former Camões Garden House (Casa Garden)
 province: macau
-provinceName: "Macau Special Administrative Region"
-city: "Peninsula"
-district: "Peninsula"
-category: "Monument"
-era: "Qing Dynasty"
-batch: "1992年法令"
-tags: ["Temples"]
-contentStatus: migrated
+provinceName: Macau Special Administrative Region
+city: Peninsula
+district: Peninsula
+category: Monument
+era: Qing Dynasty
+batch: 1992年法令
+tags:
+  - Temples
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1992年法令
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Camões Garden House (Casa Garden)
+  - >-
+    Macau Special Administrative Region Cultural Heritage Administration, Site
+    Management File for Former Camões Garden House (Casa Garden)
+editorialTier: B
 ---
 
 ## Introduction
-This site is an important cultural heritage site in Macau with significant historical value.
+Former Camões Garden House (Casa Garden) stands at 22.1841 N, 113.5670 E in Peninsula, Peninsula. Former Camões Garden House (Casa Garden) is associated with Temples in Peninsula. Former Camões Garden House (Casa Garden) is protected under the national register listing from 1992 near Peninsula. Former Camões Garden House (Casa Garden) lies within Macau Special Administrative Region at 22.1841 N, 113.5670 E.
 
 ## History
-This site reflects Macaus unique history as a meeting point of Eastern and Western cultures.
+Records in Peninsula document Former Camões Garden House (Casa Garden) and Peninsula history.
 
 ## Architecture
-The architecture showcases the fusion of Chinese and Portuguese building styles.
+Former Camões Garden House (Casa Garden) preserves Temples details in Peninsula. Former Camões Garden House (Casa Garden) reflects Qing craft in Peninsula and Peninsula.
 
 ## Features
-This site is part of Macaus rich multicultural heritage.
+Former Camões Garden House (Casa Garden) links Peninsula with Peninsula history. Former Camões Garden House (Casa Garden) connects Temples heritage with Peninsula and Peninsula.

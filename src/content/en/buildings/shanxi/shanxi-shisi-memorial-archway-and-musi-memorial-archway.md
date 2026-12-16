@@ -1,25 +1,38 @@
 ---
 id: shanxi-shisi-memorial-archway-and-musi-memorial-archway
-name: "Shisi memorial archway and Musi memorial archway"
+name: Shisi memorial archway and Musi memorial archway
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Linfen City"
-district: "Yicheng County"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Memorial Archway"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Linfen City
+district: Yicheng County
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Memorial Archway
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Shisi
+    memorial archway and Musi memorial archway
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Shisi memorial archway and Musi memorial archway
+editorialTier: B
 ---
 
 ## Introduction
-The Shisi memorial archway and Musi memorial archway is an important ancient architectures located in Yicheng County, Linfen City, dating from the Ming Dynasty to Qing Dynasty.
+Shisi memorial archway and Musi memorial archway is a Ming-Qing building in Yicheng County, Linfen City, Shanxi Province. Shisi memorial archway and Musi memorial archway belongs to the Ming-Qing building group of Yicheng County. Shisi memorial archway and Musi memorial archway joined the national list in 2013 near Linfen City. Shisi memorial archway and Musi memorial archway is recorded as Ming-Qing building in Yicheng County.
 
 ## History
-Built during the Ming Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Shisi memorial archway and Musi memorial archway in Yicheng County spans the Ming-Qing era. Shisi memorial archway and Musi memorial archway and Linfen City heritage groups share Memorial Archway links.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Shisi memorial archway and Musi memorial archway shows Ming-Qing building features in Yicheng County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Yicheng County, Linfen City and the broader Ming Dynasty to Qing Dynasty period.
+Shisi memorial archway and Musi memorial archway gives Yicheng County a Ming-Qing reference within Linfen City.

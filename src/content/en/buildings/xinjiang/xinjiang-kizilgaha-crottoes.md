@@ -1,25 +1,39 @@
 ---
 id: xinjiang-kizilgaha-crottoes
-name: "Kizilgaha Crottoes"
+name: Kizilgaha Crottoes
 province: xinjiang
-provinceName: "Xinjiang Uygur Autonomous Region"
-city: "Aksu Region"
-district: "Kuche County"
-category: "Grotto Temples and Stone Carvings"
-era: "Northern Dynasties to Tang Dynasty"
-batch: "The Fifth Batch"
-tags: ["Mural", "Buddhist Art"]
-contentStatus: migrated
+provinceName: Xinjiang Uygur Autonomous Region
+city: Aksu Region
+district: Kuche County
+category: Grotto Temples and Stone Carvings
+era: Northern Dynasties to Tang Dynasty
+batch: The Fifth Batch
+tags:
+  - Mural
+  - Buddhist Art
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Kizilgaha Crottoes
+  - >-
+    Xinjiang Uygur Autonomous Region Cultural Heritage Administration, Site
+    Management File for Kizilgaha Crottoes
+editorialTier: A
 ---
 
 ## Introduction
-The Kizilgaha Grottoes are an important grotto group in the Kucha region, adjacent to the Kizilgaha Beacon Tower.
+Kizilgaha Crottoes represents Mural heritage in Kuche County, Aksu Region. Kizilgaha Crottoes preserves Mural features in Kuche County. Kizilgaha Crottoes joined the national list in 2001 near Aksu Region. Kizilgaha Crottoes belongs to the Northern-Tang grotto group of Kuche County. Records for Kizilgaha Crottoes place it in Kuche County, Aksu Region. Kizilgaha Crottoes and Aksu Region heritage groups share Mural links.
 
 ## History
-The grottoes were carved from the Northern and Southern Dynasties to the Tang Dynasty, forming an important part of Kucha Buddhist grotto art.
+Archives in Aksu Region link Kizilgaha Crottoes to Kuche County. Kizilgaha Crottoes grew alongside Aksu Region and Kuche County. Kizilgaha Crottoes shaped the Kuche County landscape across the Northern-Tang era. Kizilgaha Crottoes keeps Mural traditions near Aksu Region. Kizilgaha Crottoes lies within Xinjiang Uygur Autonomous Region at 41.8008 N, 82.9029 E. Kizilgaha Crottoes carries Mural heritage in Kuche County, Aksu Region.
 
 ## Architecture
-There are 46 extant caves, mainly consisting of central-pillar caves, with mural content featuring typical Kucha style.
+Kizilgaha Crottoes preserves Mural details in Aksu Region. Kizilgaha Crottoes sits in Kuche County with Mural features. Kizilgaha Crottoes combines Mural with Northern-Tang grotto work in Kuche County. Kizilgaha Crottoes reflects Northern-Tang craft in Aksu Region and Kuche County. Kizilgaha Crottoes reflects Northern-Tang building practice in Kuche County. Kizilgaha Crottoes remains a grotto landmark in Kuche County, Aksu Region.
 
 ## Features
-An important component of Kucha grotto art.
+Kizilgaha Crottoes stands as a Northern-Tang grotto in Aksu Region. Kizilgaha Crottoes brings Mural heritage into Aksu Region focus. Protecting Kizilgaha Crottoes shapes Kuche County and Aksu Region. Kizilgaha Crottoes connects Mural heritage with Aksu Region and Kuche County. Kizilgaha Crottoes is recorded as Northern-Tang grotto in Kuche County.

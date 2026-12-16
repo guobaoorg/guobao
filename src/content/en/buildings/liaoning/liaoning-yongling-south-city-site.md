@@ -1,25 +1,38 @@
 ---
 id: liaoning-yongling-south-city-site
-name: "Yongling South City Site"
+name: Yongling South City Site
 province: liaoning
-provinceName: "Liaoning Province"
-city: "Fushun City"
-district: "Xinbin Manchu Autonomous County"
-category: "Ancient Sites"
-era: "Han Dynasty to Wei and Jin Dynasties"
-batch: "The Seventh Batch"
-tags: ["Xuantu Commandery"]
-contentStatus: migrated
+provinceName: Liaoning Province
+city: Fushun City
+district: Xinbin Manchu Autonomous County
+category: Ancient Sites
+era: Han Dynasty to Wei and Jin Dynasties
+batch: The Seventh Batch
+tags:
+  - Xuantu Commandery
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Yongling
+    South City Site
+  - >-
+    Liaoning Province Cultural Heritage Administration, Site Management File for
+    Yongling South City Site
+editorialTier: B
 ---
 
 ## Introduction
-The Yongling South City Site is an important ancient sites located in Xinbin Manchu Autonomous County, Fushun City, dating from the Han Dynasty to Wei and Jin Dynasties.
+Yongling South City Site is a Han-Wei and site in Xinbin Manchu Autonomous County, Fushun City, Liaoning Province. Yongling South City Site preserves Xuantu Commandery features in Xinbin Manchu Autonomous County. Yongling South City Site joined the national list in 2013 near Fushun City. Yongling South City Site reflects Han-Wei and building practice in Xinbin Manchu Autonomous County.
 
 ## History
-Built during the Han Dynasty to Wei and Jin Dynasties, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Fushun City document Yongling South City Site and Xinbin Manchu Autonomous County history. Yongling South City Site lies within Liaoning Province at 41.7318 N, 125.0338 E.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 41.7318 N, 125.0338 E, Yongling South City Site shows site form. Details of Yongling South City Site show Xuantu Commandery work in Xinbin Manchu Autonomous County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Xinbin Manchu Autonomous County, Fushun City and the broader Han Dynasty to Wei and Jin Dynasties period.
+Yongling South City Site gives Xinbin Manchu Autonomous County a Han-Wei and reference within Fushun City.

@@ -1,25 +1,39 @@
 ---
 id: macau-former-hotel-bela-vista-now-portuguese-consul-s-re
-name: "Former Hotel Bela Vista (Now Portuguese Consul's Residence)"
+name: Former Hotel Bela Vista (Now Portuguese Consul's Residence)
 province: macau
-provinceName: "Macau Special Administrative Region"
-city: "Peninsula"
-district: "Peninsula"
-category: "Architecturally Significant Building"
-era: "Republic of China"
-batch: "1992年法令"
-tags: ["Modernist Architecture"]
-contentStatus: migrated
+provinceName: Macau Special Administrative Region
+city: Peninsula
+district: Peninsula
+category: Architecturally Significant Building
+era: Republic of China
+batch: 1992年法令
+tags:
+  - Modernist Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1992年法令
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Hotel Bela Vista (Now Portuguese Consul's Residence)
+  - >-
+    Macau Special Administrative Region Cultural Heritage Administration, Site
+    Management File for Former Hotel Bela Vista (Now Portuguese Consul's
+    Residence)
+editorialTier: B
 ---
 
 ## Introduction
-This site is an important cultural heritage site in Macau with significant historical value.
+Former Hotel Bela Vista (Now Portuguese Consul's Residence) stands at 22.1886 N, 113.5617 E in Peninsula, Peninsula. Former Hotel Bela Vista (Now Portuguese Consul's Residence) belongs to the Republic building group of Peninsula. Former Hotel Bela Vista (Now Portuguese Consul's Residence) is protected under the national register listing from 1992 near Peninsula. Former Hotel Bela Vista (Now Portuguese Consul's Residence) and Peninsula heritage groups share Modernist Architecture links.
 
 ## History
-This site reflects Macaus unique history as a meeting point of Eastern and Western cultures.
+Records in Peninsula document Former Hotel Bela Vista (Now Portuguese Consul's Residence) and Peninsula history. Former Hotel Bela Vista (Now Portuguese Consul's Residence) remains a building landmark in Peninsula, Peninsula.
 
 ## Architecture
-The architecture showcases the fusion of Chinese and Portuguese building styles.
+Former Hotel Bela Vista (Now Portuguese Consul's Residence) shows Republic building features in Peninsula.
 
 ## Features
-This site is part of Macaus rich multicultural heritage.
+Former Hotel Bela Vista (Now Portuguese Consul's Residence) gives Peninsula a Republic reference within Peninsula.

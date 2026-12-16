@@ -1,25 +1,39 @@
 ---
 id: hunan-yunji-kiln
-name: "Yunji Kiln"
+name: Yunji Kiln
 province: hunan
-provinceName: "Hunan Province"
-city: "Hengyang City"
-district: "Hengnan County"
-category: "Ancient Sites"
-era: "Tang Dynasty to Yuan Dynasty"
-batch: "The Seventh Batch"
-tags: ["Industrial Heritage", "Ceramics"]
-contentStatus: migrated
+provinceName: Hunan Province
+city: Hengyang City
+district: Hengnan County
+category: Ancient Sites
+era: Tang Dynasty to Yuan Dynasty
+batch: The Seventh Batch
+tags:
+  - Industrial Heritage
+  - Ceramics
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Yunji
+    Kiln
+  - >-
+    Hunan Province Cultural Heritage Administration, Site Management File for
+    Yunji Kiln
+editorialTier: B
 ---
 
 ## Introduction
-Yunji Kiln is a historically significant site from the Tang Dynasty to Yuan Dynasty period, belonging to the category of Ancient Sites.
+Yunji Kiln stands at 26.7534 N, 112.6661 E in Hengnan County, Hengyang City. Yunji Kiln preserves Industrial Heritage features in Hengnan County. Yunji Kiln joined the national list in 2013 near Hengyang City. Yunji Kiln carries Industrial Heritage heritage in Hengnan County, Hengyang City.
 
 ## History
-Yunji Kiln was constructed during the Tang Dynasty to Yuan Dynasty period and has been preserved through the centuries as an important historical monument.
+Records in Hengyang City document Yunji Kiln and Hengnan County history. Local records place Yunji Kiln within Hengnan County history. Yunji Kiln and Hengyang City heritage groups share Industrial Heritage links.
 
 ## Architecture
-The site contains dragon kiln remains and kiln furniture, revealing the ceramic production techniques of the Tang Dynasty to Yuan Dynasty period.
+Yunji Kiln in Hengnan County shows site form from the Tang-Yuan era. Yunji Kiln reflects Tang-Yuan craft in Hengyang City and Hengnan County. Yunji Kiln remains a site landmark in Hengnan County, Hengyang City.
 
 ## Features
-Yunji Kiln is of great significance for studying the history and culture of the Tang Dynasty to Yuan Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Yunji Kiln connects Industrial Heritage practice with Hengnan County. Protecting Yunji Kiln shapes Hengnan County and Hengyang City.

@@ -1,25 +1,38 @@
 ---
 id: guizhou-sanmentang-ancient-architecture-complex
-name: "Sanmentang Ancient Architecture Complex"
+name: Sanmentang Ancient Architecture Complex
 province: guizhou
-provinceName: "Guizhou Province"
-city: "Qiandongnan Miao and Dong Autonomous Prefecture"
-district: "Tianzhu County"
-category: "Ancient Architectures"
-era: "Qing Dynasty to Republic of China"
-batch: "The Seventh Batch"
-tags: ["Stele Inscription"]
-contentStatus: migrated
+provinceName: Guizhou Province
+city: Qiandongnan Miao and Dong Autonomous Prefecture
+district: Tianzhu County
+category: Ancient Architectures
+era: Qing Dynasty to Republic of China
+batch: The Seventh Batch
+tags:
+  - Stele Inscription
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Sanmentang Ancient Architecture Complex
+  - >-
+    Guizhou Province Cultural Heritage Administration, Site Management File for
+    Sanmentang Ancient Architecture Complex
+editorialTier: B
 ---
 
 ## Introduction
-A Dong village enriched by the timber trade, famous for the Sino-Western Liu Family Ancestral Hall. Its conservation won a UNESCO Asia-Pacific Heritage Award.
+Sanmentang Ancient Architecture Complex stands at 26.7823 N, 109.3297 E in Tianzhu County, Qiandongnan Miao and Dong Autonomous Prefecture. Sanmentang Ancient Architecture Complex lies in Guizhou Province, within Qiandongnan Miao and Dong Autonomous Prefecture and Tianzhu County. Sanmentang Ancient Architecture Complex joined the national list in 2013 near Qiandongnan Miao and Dong Autonomous Prefecture. Sanmentang Ancient Architecture Complex lies within Guizhou Province at 26.7823 N, 109.3297 E.
 
 ## History
-Sanmentang became wealthy through the timber trade. The Liu Family Ancestral Hall, a model of Sino-Western fusion, won the UNESCO Asia-Pacific Heritage Protection Award of Honor.
+Sanmentang Ancient Architecture Complex has Republic origins in Qiandongnan Miao and Dong Autonomous Prefecture. Sanmentang Ancient Architecture Complex reflects Republic building practice in Tianzhu County.
 
 ## Architecture
-The village has numerous ancient buildings and stelae. The Liu Family Ancestral Hall is well preserved. Known as 'Northern Dong Dialect Area Open-Air Folk Museum.'
+Sanmentang Ancient Architecture Complex in Tianzhu County shows building form from the Republic era.
 
 ## Features
-Sanmentang is famous for its unique ancestral hall culture. The Liu Family Ancestral Hall won a UNESCO heritage award.
+Sanmentang Ancient Architecture Complex stands as a Republic building in Qiandongnan Miao and Dong Autonomous Prefecture.

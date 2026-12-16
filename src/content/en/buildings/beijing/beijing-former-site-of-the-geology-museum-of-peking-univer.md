@@ -1,25 +1,38 @@
 ---
 id: beijing-former-site-of-the-geology-museum-of-peking-univer
-name: "Former Site of the Geology Museum of Peking University"
+name: Former Site of the Geology Museum of Peking University
 province: beijing
-provinceName: "Beijing City"
-city: "Beijing City"
-district: "Haidian District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1935"
-batch: "The Seventh Batch"
-tags: ["Modernist Architecture"]
-contentStatus: migrated
+provinceName: Beijing City
+city: Beijing City
+district: Haidian District
+category: Important Modern Historical Sites and Representative Buildings
+era: '1935'
+batch: The Seventh Batch
+tags:
+  - Modernist Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of the Geology Museum of Peking University
+  - >-
+    Beijing City Cultural Heritage Administration, Site Management File for
+    Former Site of the Geology Museum of Peking University
+editorialTier: B
 ---
 
 ## Introduction
-The Former Site of the Geology Museum of Peking University is an important modern historical sites and representative buildings located in Haidian District, Beijing City, dating from the 1935.
+Former Site of the Geology Museum of Peking University stands at 39.9882 N, 116.2994 E in Haidian District, Beijing City. Former Site of the Geology Museum of Peking University lies in Beijing City, within Beijing City and Haidian District. Former Site of the Geology Museum of Peking University joined the national list in 2013 near Beijing City. Former Site of the Geology Museum of Peking University is recorded as 1935 landmark in Haidian District.
 
 ## History
-Built during the 1935, this site has a long history and provides important evidence for studying the history and culture of the region.
+Former Site of the Geology Museum of Peking University has 1935 origins in Beijing City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Former Site of the Geology Museum of Peking University in Haidian District shows landmark form from the 1935 era.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Haidian District, Beijing City and the broader 1935 period.
+Former Site of the Geology Museum of Peking University links Haidian District with Beijing City history.

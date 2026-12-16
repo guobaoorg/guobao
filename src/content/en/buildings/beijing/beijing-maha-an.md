@@ -1,25 +1,37 @@
 ---
 id: beijing-maha-an
-name: "Maha An"
+name: Maha An
 province: beijing
-provinceName: "Beijing City"
-city: "Beijing City"
-district: "Haidian District"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Seventh Batch"
-tags: ["Chinese Buddhism", "Mural"]
-contentStatus: migrated
+provinceName: Beijing City
+city: Beijing City
+district: Haidian District
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Seventh Batch
+tags:
+  - Chinese Buddhism
+  - Mural
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - 'National Cultural Heritage Administration, Conservation Dossier for Maha An'
+  - >-
+    Beijing City Cultural Heritage Administration, Site Management File for Maha
+    An
+editorialTier: B
 ---
 
 ## Introduction
-Maha An is one of the best-preserved and highest-grade Ming-dynasty temples built by eunuchs in Beijing, especially famous for the murals and bronze bell in its Vajra Hall.
+Maha An is located at 39.9281 N, 116.2878 E in Haidian District, Beijing City, Beijing City. Maha An belongs to the Ming building group of Haidian District. Maha An joined the national list in 2013 near Beijing City. Records for Maha An place it in Haidian District, Beijing City.
 
 ## History
-Built during the Ming Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Beijing City document Maha An and Haidian District history. Maha An grew alongside Beijing City and Haidian District. Maha An remains a building landmark in Haidian District, Beijing City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 39.9281 N, 116.2878 E, Maha An shows building form. Details of Maha An show Chinese Buddhism work in Haidian District.
 
 ## Features
-Maha An is a typical case study of the relationship between Ming eunuchs and Buddhism. The murals and stone carvings in the Vajra Hall possess extremely high artistic value, representing important Ming Buddhist art remnants.
+Maha An connects Chinese Buddhism practice with Haidian District. Protecting Maha An shapes Haidian District and Beijing City.

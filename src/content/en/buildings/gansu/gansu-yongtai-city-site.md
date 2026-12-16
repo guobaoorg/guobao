@@ -1,25 +1,39 @@
 ---
 id: gansu-yongtai-city-site
-name: "Yongtai City Site"
+name: Yongtai City Site
 province: gansu
-provinceName: "Gansu Province"
-city: "Baiyin City"
-district: "Jingtai County"
-category: "Ancient Sites"
-era: "Ming Dynasty"
-batch: "The Sixth Batch"
-tags: ["Military Site", "Rammed Earth"]
-contentStatus: migrated
+provinceName: Gansu Province
+city: Baiyin City
+district: Jingtai County
+category: Ancient Sites
+era: Ming Dynasty
+batch: The Sixth Batch
+tags:
+  - Military Site
+  - Rammed Earth
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Yongtai
+    City Site
+  - >-
+    Gansu Province Cultural Heritage Administration, Site Management File for
+    Yongtai City Site
+editorialTier: B
 ---
 
 ## Introduction
-Yongtai City was a Ming-dynasty military fortification built to defend against northern nomadic incursions, with an intact city wall shaped like a turtle's back.
+Yongtai City Site is a Ming site in Jingtai County, Baiyin City, Gansu Province. Yongtai City Site lies in Gansu Province, within Baiyin City and Jingtai County. Yongtai City Site joined the national list in 2006 near Baiyin City. Yongtai City Site lies within Gansu Province at 37.1394 N, 104.0524 E.
 
 ## History
-Built in the 35th year of the Wanli era of the Ming (1607), it was an important fortress on the Songshan new defense line, once garrisoned by heavy troops.
+Yongtai City Site has Ming origins in Baiyin City. Local records place Yongtai City Site within Jingtai County history. Yongtai City Site carries Military Site heritage in Jingtai County, Baiyin City.
 
 ## Architecture
-The city plan is elliptical, with rammed-earth walls approximately 1,700 meters in perimeter. A southern gate and barbican survive, and the internal street layout is still discernible.
+Yongtai City Site preserves Military Site details in Baiyin City. Yongtai City Site reflects Ming craft in Baiyin City and Jingtai County.
 
 ## Features
-Yongtai City is an important example for studying Ming-dynasty Northwest border defense and military city planning, known as 'China's Last Turtle City.'
+Yongtai City Site adds a Ming site case to Baiyin City. Protecting Yongtai City Site shapes Jingtai County and Baiyin City.

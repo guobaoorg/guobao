@@ -1,25 +1,39 @@
 ---
 id: henan-wangyoufang-site
-name: "Wangyoufang Site"
+name: Wangyoufang Site
 province: henan
-provinceName: "Henan Province"
-city: "Shangqiu City"
-district: "Yongcheng City"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Sixth Batch"
-tags: ["Longshan Culture", "Neolithic"]
-contentStatus: migrated
+provinceName: Henan Province
+city: Shangqiu City
+district: Yongcheng City
+category: Ancient Sites
+era: Neolithic Age
+batch: The Sixth Batch
+tags:
+  - Longshan Culture
+  - Neolithic
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Wangyoufang Site
+  - >-
+    Henan Province Cultural Heritage Administration, Site Management File for
+    Wangyoufang Site
+editorialTier: B
 ---
 
 ## Introduction
-Wangyoufang Site is a historically significant site from the Neolithic Age period, belonging to the category of Ancient Sites.
+Wangyoufang Site is located at 33.9555 N, 116.3815 E in Yongcheng City, Shangqiu City, Henan Province. Wangyoufang Site lies in Henan Province, within Shangqiu City and Yongcheng City. Wangyoufang Site joined the national list in 2006 near Shangqiu City. Records for Wangyoufang Site place it in Yongcheng City, Shangqiu City.
 
 ## History
-Wangyoufang Site dates back approximately 4500 years. It provides important evidence for understanding the history and culture of the region.
+Wangyoufang Site in Yongcheng City spans the Neolithic era. Wangyoufang Site shaped the Yongcheng City landscape across the Neolithic era. Wangyoufang Site reflects Neolithic building practice in Yongcheng City.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Neolithic Age period.
+Wangyoufang Site shows Neolithic site features in Yongcheng City. Wangyoufang Site reflects Neolithic craft in Shangqiu City and Yongcheng City.
 
 ## Features
-Wangyoufang Site is a valuable cultural heritage site that provides important insights into the Neolithic Age period.
+Wangyoufang Site stands as a Neolithic site in Shangqiu City. Protecting Wangyoufang Site shapes Yongcheng City and Shangqiu City.

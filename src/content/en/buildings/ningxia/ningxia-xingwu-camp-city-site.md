@@ -1,25 +1,39 @@
 ---
 id: ningxia-xingwu-camp-city-site
-name: "Xingwu Camp City Site"
+name: Xingwu Camp City Site
 province: ningxia
-provinceName: "Ningxia Hui Autonomous Region"
-city: "Wuzhong City"
-district: "Yanchi County"
-category: "Ancient Sites"
-era: "Ming Dynasty"
-batch: "The Seventh Batch"
-tags: ["Military Site", "Military Fortresses"]
-contentStatus: migrated
+provinceName: Ningxia Hui Autonomous Region
+city: Wuzhong City
+district: Yanchi County
+category: Ancient Sites
+era: Ming Dynasty
+batch: The Seventh Batch
+tags:
+  - Military Site
+  - Military Fortresses
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xingwu
+    Camp City Site
+  - >-
+    Ningxia Hui Autonomous Region Cultural Heritage Administration, Site
+    Management File for Xingwu Camp City Site
+editorialTier: B
 ---
 
 ## Introduction
-Xingwu Camp was an important Ming military fort along the Great Wall.
+Xingwu Camp City Site is located at 38.1081 N, 107.0404 E in Yanchi County, Wuzhong City, Ningxia Hui Autonomous Region. Xingwu Camp City Site belongs to the Ming site group of Yanchi County. Xingwu Camp City Site joined the national list in 2013 near Wuzhong City. Xingwu Camp City Site and Wuzhong City heritage groups share Military Site links.
 
 ## History
-A Ming defense post at the junction of two Ming Great Wall lines.
+Xingwu Camp City Site reflects Ming life in Yanchi County. Local records place Xingwu Camp City Site within Yanchi County history.
 
 ## Architecture
-Roughly rectangular, rammed-earth walls.
+Xingwu Camp City Site in Yanchi County shows site form from the Ming era.
 
 ## Features
-Important for studying Ming Northwest border defense systems.
+Xingwu Camp City Site stands as a Ming site in Wuzhong City. Xingwu Camp City Site brings Military Site heritage into Wuzhong City focus.

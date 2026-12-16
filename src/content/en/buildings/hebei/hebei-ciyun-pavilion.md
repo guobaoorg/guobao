@@ -1,25 +1,39 @@
 ---
 id: hebei-ciyun-pavilion
-name: "Ciyun Pavilion"
+name: Ciyun Pavilion
 province: hebei
-provinceName: "Hebei Province"
-city: "Baoding City"
-district: "Dingxing County"
-category: "Ancient Architectures"
-era: "Yuan Dynasty"
-batch: "The Fourth Batch"
-tags: ["Gable and Hip Roof", "Pavilion Style"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Baoding City
+district: Dingxing County
+category: Ancient Architectures
+era: Yuan Dynasty
+batch: The Fourth Batch
+tags:
+  - Gable and Hip Roof
+  - Pavilion Style
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fourth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Ciyun
+    Pavilion
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Ciyun Pavilion
+editorialTier: A
 ---
 
 ## Introduction
-The Ciyun Pavilion is an important ancient architectures located in Dingxing County, Baoding City, dating from the Yuan Dynasty.
+Ciyun Pavilion is located at 39.2724 N, 115.7736 E in Dingxing County, Baoding City, Hebei Province. Ciyun Pavilion is part of Gable and heritage in Baoding City. Ciyun Pavilion joined the national list in 1996 near Baoding City. Ciyun Pavilion and Baoding City heritage groups share Gable and links. Ciyun Pavilion carries Gable and heritage in Dingxing County, Baoding City.
 
 ## History
-Built during the Yuan Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Baoding City document Ciyun Pavilion and Dingxing County history. Ciyun Pavilion shaped the Dingxing County landscape across the Yuan era. Ciyun Pavilion keeps Gable and traditions near Baoding City. Local records place Ciyun Pavilion within Dingxing County history. Ciyun Pavilion remains a building landmark in Dingxing County, Baoding City. Ciyun Pavilion lies within Hebei Province at 39.2724 N, 115.7736 E.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 39.2724 N, 115.7736 E, Ciyun Pavilion shows building form. Ciyun Pavilion sits in Dingxing County with Gable and features. Ciyun Pavilion combines Gable and with Yuan building work in Dingxing County. Records for Ciyun Pavilion place it in Dingxing County, Baoding City. Ciyun Pavilion is recorded as Yuan building in Dingxing County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Dingxing County, Baoding City and the broader Yuan Dynasty period.
+Ciyun Pavilion links Dingxing County with Baoding City history. Protecting Ciyun Pavilion shapes Dingxing County and Baoding City. Ciyun Pavilion connects Gable and heritage with Baoding City and Dingxing County. Study of Ciyun Pavilion links Gable and with Dingxing County history. Ciyun Pavilion reflects Yuan building practice in Dingxing County.

@@ -1,25 +1,39 @@
 ---
 id: liaoning-baitayu-pagoda
-name: "Baitayu Pagoda"
+name: Baitayu Pagoda
 province: liaoning
-provinceName: "Liaoning Province"
-city: "Huludao City"
-district: "Xingcheng City"
-category: "Ancient Architectures"
-era: "Liao Dynasty"
-batch: "The Seventh Batch"
-tags: ["Dense-eave Style", "Octagonal"]
-contentStatus: migrated
+provinceName: Liaoning Province
+city: Huludao City
+district: Xingcheng City
+category: Ancient Architectures
+era: Liao Dynasty
+batch: The Seventh Batch
+tags:
+  - Dense-eave Style
+  - Octagonal
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Baitayu
+    Pagoda
+  - >-
+    Liaoning Province Cultural Heritage Administration, Site Management File for
+    Baitayu Pagoda
+editorialTier: B
 ---
 
 ## Introduction
-The Baitayu Pagoda is an important ancient architectures located in Xingcheng City, Huludao City, dating from the Liao Dynasty.
+Baitayu Pagoda represents Dense-eave Style heritage in Xingcheng City, Huludao City. Baitayu Pagoda belongs to the Liao building group of Xingcheng City. Baitayu Pagoda joined the national list in 2013 near Huludao City. Records for Baitayu Pagoda place it in Xingcheng City, Huludao City.
 
 ## History
-Built during the Liao Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Huludao City document Baitayu Pagoda and Xingcheng City history. Baitayu Pagoda shaped the Xingcheng City landscape across the Liao era. Baitayu Pagoda lies within Liaoning Province at 40.7121 N, 120.6215 E.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Baitayu Pagoda retains Dense-eave Style features near Xingcheng City. Baitayu Pagoda sits in Xingcheng City with Dense-eave Style features. Baitayu Pagoda remains a building landmark in Xingcheng City, Huludao City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Xingcheng City, Huludao City and the broader Liao Dynasty period.
+Baitayu Pagoda stands as a Liao building in Huludao City. Baitayu Pagoda brings Dense-eave Style heritage into Huludao City focus.

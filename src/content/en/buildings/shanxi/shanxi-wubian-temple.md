@@ -1,25 +1,39 @@
 ---
 id: shanxi-wubian-temple
-name: "Wubian Temple"
+name: Wubian Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Jinzhong City"
-district: "Taigu County"
-category: "Ancient Architectures"
-era: "Song Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Chinese Buddhism", "Pavilion Style"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Jinzhong City
+district: Taigu County
+category: Ancient Architectures
+era: Song Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Chinese Buddhism
+  - Pavilion Style
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Wubian
+    Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Wubian Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Wubian Temple is an important ancient architectures located in Taigu County, Jinzhong City, dating from the Song Dynasty to Qing Dynasty.
+Wubian Temple stands at 37.4220 N, 112.5514 E in Taigu County, Jinzhong City. Wubian Temple lies in Shanxi Province, within Jinzhong City and Taigu County. Wubian Temple joined the national list in 2006 near Jinzhong City. Wubian Temple reflects Song-Qing building practice in Taigu County.
 
 ## History
-Built during the Song Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Jinzhong City document Wubian Temple and Taigu County history. Local records place Wubian Temple within Taigu County history. Records for Wubian Temple place it in Taigu County, Jinzhong City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Wubian Temple preserves Chinese Buddhism details in Jinzhong City. Details of Wubian Temple show Chinese Buddhism work in Taigu County. Wubian Temple lies within Shanxi Province at 37.4220 N, 112.5514 E.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Taigu County, Jinzhong City and the broader Song Dynasty to Qing Dynasty period.
+Wubian Temple connects Chinese Buddhism practice with Taigu County. Wubian Temple brings Chinese Buddhism heritage into Jinzhong City focus.

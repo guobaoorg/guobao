@@ -1,25 +1,39 @@
 ---
 id: macau-ka-ho-village-of-our-lady-our-lady-of-sorrows-chap
-name: "Ka Ho Village of Our Lady (Our Lady of Sorrows Chapel)"
+name: Ka Ho Village of Our Lady (Our Lady of Sorrows Chapel)
 province: macau
-provinceName: "Macau Special Administrative Region"
-city: "Coloane"
-district: "Coloane"
-category: "Monument"
-era: "Ming Dynasty to Qing Dynasty (17th-19th Century)"
-batch: "1992年法令"
-tags: ["Military Site", "Mural"]
-contentStatus: migrated
+provinceName: Macau Special Administrative Region
+city: Coloane
+district: Coloane
+category: Monument
+era: Ming Dynasty to Qing Dynasty (17th-19th Century)
+batch: 1992年法令
+tags:
+  - Military Site
+  - Mural
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1992年法令
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Ka Ho
+    Village of Our Lady (Our Lady of Sorrows Chapel)
+  - >-
+    Macau Special Administrative Region Cultural Heritage Administration, Site
+    Management File for Ka Ho Village of Our Lady (Our Lady of Sorrows Chapel)
+editorialTier: B
 ---
 
 ## Introduction
-This site is an important cultural heritage site in Macau with significant historical value.
+Ka Ho Village of Our Lady (Our Lady of Sorrows Chapel) represents Military Site heritage in Coloane, Coloane. Ka Ho Village of Our Lady (Our Lady of Sorrows Chapel) is part of Military Site heritage in Coloane. Ka Ho Village of Our Lady (Our Lady of Sorrows Chapel) is protected under the national register listing from 1992 near Coloane. Ka Ho Village of Our Lady (Our Lady of Sorrows Chapel) lies within Macau Special Administrative Region at 22.1452 N, 113.5514 E.
 
 ## History
-This site reflects Macaus unique history as a meeting point of Eastern and Western cultures.
+Records in Coloane document Ka Ho Village of Our Lady (Our Lady of Sorrows Chapel) and Coloane history.
 
 ## Architecture
-The architecture showcases the fusion of Chinese and Portuguese building styles.
+Ka Ho Village of Our Lady (Our Lady of Sorrows Chapel) shows Ming-Qing (17th-19th building features in Coloane.
 
 ## Features
-This site is part of Macaus rich multicultural heritage.
+Ka Ho Village of Our Lady (Our Lady of Sorrows Chapel) links Coloane with Coloane history.

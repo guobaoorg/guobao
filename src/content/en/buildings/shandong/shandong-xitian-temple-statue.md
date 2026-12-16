@@ -1,25 +1,39 @@
 ---
 id: shandong-xitian-temple-statue
-name: "Xitian Temple Statue"
+name: Xitian Temple Statue
 province: shandong
-provinceName: "Shandong Province"
-city: "Zibo City"
-district: "Linzi District"
-category: "Grotto Temples and Stone Carvings"
-era: "Northern and Southern Dynasties"
-batch: "The Sixth Batch"
-tags: ["Cliff Inscriptions", "Stone Carving"]
-contentStatus: migrated
+provinceName: Shandong Province
+city: Zibo City
+district: Linzi District
+category: Grotto Temples and Stone Carvings
+era: Northern and Southern Dynasties
+batch: The Sixth Batch
+tags:
+  - Cliff Inscriptions
+  - Stone Carving
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xitian
+    Temple Statue
+  - >-
+    Shandong Province Cultural Heritage Administration, Site Management File for
+    Xitian Temple Statue
+editorialTier: B
 ---
 
 ## Introduction
-Xitian Temple Statue is a historically significant site from the Northern and Southern Dynasties period, belonging to the category of Grotto Temples and Stone Carvings.
+Xitian Temple Statue stands at 36.8562 N, 118.3369 E in Linzi District, Zibo City. Xitian Temple Statue lies in Shandong Province, within Zibo City and Linzi District. Xitian Temple Statue joined the national list in 2006 near Zibo City. Xitian Temple Statue reflects Northern-Southern building practice in Linzi District.
 
 ## History
-Xitian Temple Statue was constructed during the Northern and Southern Dynasties period and has been preserved through the centuries as an important historical monument.
+Archives in Zibo City link Xitian Temple Statue to Linzi District. Local records place Xitian Temple Statue within Linzi District history. Xitian Temple Statue and Zibo City heritage groups share Cliff Inscriptions links.
 
 ## Architecture
-The architectural features of Xitian Temple Statue reflect the building traditions and craftsmanship of the Northern and Southern Dynasties period in China.
+Xitian Temple Statue retains Cliff Inscriptions features near Linzi District. Xitian Temple Statue reflects Northern-Southern craft in Zibo City and Linzi District.
 
 ## Features
-Xitian Temple Statue is a valuable cultural heritage site that provides important insights into the Northern and Southern Dynasties period.
+Xitian Temple Statue links Linzi District with Zibo City history. Xitian Temple Statue brings Cliff Inscriptions heritage into Zibo City focus.

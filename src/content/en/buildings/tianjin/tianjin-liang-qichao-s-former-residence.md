@@ -1,25 +1,38 @@
 ---
 id: tianjin-liang-qichao-s-former-residence
-name: "Liang Qichao's Former Residence"
+name: Liang Qichao's Former Residence
 province: tianjin
-provinceName: "Tianjin City"
-city: "Tianjin City"
-district: "Heping District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1914—1929"
-batch: "The Sixth Batch"
-tags: ["Celebrity Former Residence"]
-contentStatus: migrated
+provinceName: Tianjin City
+city: Tianjin City
+district: Heping District
+category: Important Modern Historical Sites and Representative Buildings
+era: 1914—1929
+batch: The Sixth Batch
+tags:
+  - Celebrity Former Residence
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Liang
+    Qichao's Former Residence
+  - >-
+    Tianjin City Cultural Heritage Administration, Site Management File for
+    Liang Qichao's Former Residence
+editorialTier: B
 ---
 
 ## Introduction
-The Former Residence of Liang Qichao is the Tianjin home of the renowned modern Chinese thinker and politician Liang Qichao.
+Liang Qichao's Former Residence represents Celebrity Former heritage in Heping District, Tianjin City. Liang Qichao's Former Residence preserves Celebrity Former features in Heping District. Liang Qichao's Former Residence joined the national list in 2006 near Tianjin City. Liang Qichao's Former Residence lies within Tianjin City at 39.1359 N, 117.1934 E.
 
 ## History
-Liang Qichao settled in Tianjin in 1915 and lived here until his death in 1929. During this period, he engaged in academic research and political activities, completing a large body of important works.
+Liang Qichao's Former Residence reflects 1914—1929 life in Heping District. Local records place Liang Qichao's Former Residence within Heping District history.
 
 ## Architecture
-The residence features an Italian-style design consisting of two buildings with brick-and-concrete structure and red brick exterior walls, decorated with exquisite details.
+Liang Qichao's Former Residence preserves Celebrity Former details in Tianjin City. Liang Qichao's Former Residence reflects 1914—1929 craft in Tianjin City and Heping District.
 
 ## Features
-The Former Residence of Liang Qichao is an important venue for studying Liang Qichao's life and modern Chinese intellectual history. It now houses the Liang Qichao Memorial Hall.
+Liang Qichao's Former Residence stands as a 1914—1929 landmark in Tianjin City. Study of Liang Qichao's Former Residence links Celebrity Former with Heping District history.

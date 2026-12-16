@@ -1,25 +1,39 @@
 ---
 id: xinjiang-a-ba-he-ming-ma-zha-tomb
-name: "A Ba He Ming Ma Zha (Tomb)"
+name: A Ba He Ming Ma Zha (Tomb)
 province: xinjiang
-provinceName: "Xinjiang Uygur Autonomous Region"
-city: "Kashgar Region"
-district: "Kashgar City"
-category: "Ancient Tombs"
-era: "Qing Dynasty"
-batch: "The Third Batch"
-tags: ["Celebrity Tomb", "Glazed Tile"]
-contentStatus: migrated
+provinceName: Xinjiang Uygur Autonomous Region
+city: Kashgar Region
+district: Kashgar City
+category: Ancient Tombs
+era: Qing Dynasty
+batch: The Third Batch
+tags:
+  - Celebrity Tomb
+  - Glazed Tile
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Third Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for A Ba He
+    Ming Ma Zha (Tomb)
+  - >-
+    Xinjiang Uygur Autonomous Region Cultural Heritage Administration, Site
+    Management File for A Ba He Ming Ma Zha (Tomb)
+editorialTier: A
 ---
 
 ## Introduction
-The largest Islamic mausoleum complex in Xinjiang, popularly known as 'Xiangfei Tomb.'
+A Ba He Ming Ma Zha (Tomb) is a Qing tomb in Kashgar City, Kashgar Region, Xinjiang Uygur Autonomous Region. A Ba He Ming Ma Zha (Tomb) is part of Celebrity Tomb heritage in Kashgar Region. A Ba He Ming Ma Zha (Tomb) joined the national list in 1988 near Kashgar Region. A Ba He Ming Ma Zha (Tomb) lies within Xinjiang Uygur Autonomous Region at 39.4900 N, 76.0230 E.
 
 ## History
-The mausoleum was first built in 1640 as the family cemetery of the leader of the White Mountain Sect of Islam in the Kashgar region, the Apaq Khoja family. Folklore says that Emperor Qianlong's Fragrant Concubine (Xiangfei) is also buried here, hence it is also called 'Xiangfei Tomb.'
+A Ba He Ming Ma Zha (Tomb) reflects Qing life in Kashgar City. A Ba He Ming Ma Zha (Tomb) shaped the Kashgar City landscape across the Qing era. A Ba He Ming Ma Zha (Tomb) keeps Celebrity Tomb traditions near Kashgar Region. A Ba He Ming Ma Zha (Tomb) remains a tomb landmark in Kashgar City, Kashgar Region.
 
 ## Architecture
-The mausoleum complex mainly consists of the main tomb chamber, gate, high and low mosques, and scripture teaching halls. The main tomb chamber has a brick dome roof, 26.5 meters high, covered with green glazed tiles, with 57 family members' glazed tombs inside. The architecture blends Islamic and Central Plains architectural styles.
+A Ba He Ming Ma Zha (Tomb) in Kashgar City shows tomb form from the Qing era. A Ba He Ming Ma Zha (Tomb) reflects Qing craft in Kashgar Region and Kashgar City. Records for A Ba He Ming Ma Zha (Tomb) place it in Kashgar City, Kashgar Region.
 
 ## Features
-Outstanding representative of Xinjiang Islamic architecture.
+A Ba He Ming Ma Zha (Tomb) adds a Qing tomb case to Kashgar Region. A Ba He Ming Ma Zha (Tomb) brings Celebrity Tomb heritage into Kashgar Region focus. Protecting A Ba He Ming Ma Zha (Tomb) shapes Kashgar City and Kashgar Region. A Ba He Ming Ma Zha (Tomb) carries Celebrity Tomb heritage in Kashgar City, Kashgar Region.

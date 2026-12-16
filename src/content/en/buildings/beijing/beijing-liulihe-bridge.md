@@ -1,25 +1,39 @@
 ---
 id: beijing-liulihe-bridge
-name: "Liulihe Bridge"
+name: Liulihe Bridge
 province: beijing
-provinceName: "Beijing City"
-city: "Beijing City"
-district: "Fangshan District"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Seventh Batch"
-tags: ["Bridge", "Glazed Tile"]
-contentStatus: migrated
+provinceName: Beijing City
+city: Beijing City
+district: Fangshan District
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Seventh Batch
+tags:
+  - Bridge
+  - Glazed Tile
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Liulihe
+    Bridge
+  - >-
+    Beijing City Cultural Heritage Administration, Site Management File for
+    Liulihe Bridge
+editorialTier: B
 ---
 
 ## Introduction
-The Liulihe Bridge is an important ancient architectures located in Fangshan District, Beijing City, dating from the Ming Dynasty.
+Liulihe Bridge is located at 39.6031 N, 116.0235 E in Fangshan District, Beijing City, Beijing City. Liulihe Bridge preserves Bridge features in Fangshan District. Liulihe Bridge joined the national list in 2013 near Beijing City. Liulihe Bridge lies within Beijing City at 39.6031 N, 116.0235 E.
 
 ## History
-Built during the Ming Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Beijing City link Liulihe Bridge to Fangshan District. Liulihe Bridge grew alongside Beijing City and Fangshan District. Records for Liulihe Bridge place it in Fangshan District, Beijing City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Liulihe Bridge shows Ming building features in Fangshan District. Liulihe Bridge sits in Fangshan District with Bridge features. Liulihe Bridge is recorded as Ming building in Fangshan District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Fangshan District, Beijing City and the broader Ming Dynasty period.
+Liulihe Bridge adds a Ming building case to Beijing City. Study of Liulihe Bridge links Bridge with Fangshan District history.

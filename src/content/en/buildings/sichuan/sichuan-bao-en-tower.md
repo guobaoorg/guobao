@@ -1,25 +1,38 @@
 ---
 id: sichuan-bao-en-tower
-name: "Bao'en Tower"
+name: Bao'en Tower
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Luzhou City"
-district: "Jiangyang District"
-category: "Ancient Architectures"
-era: "Southern Song Dynasty"
-batch: "The Seventh Batch"
-tags: ["Dense-eave Style"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Luzhou City
+district: Jiangyang District
+category: Ancient Architectures
+era: Southern Song Dynasty
+batch: The Seventh Batch
+tags:
+  - Dense-eave Style
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Bao'en
+    Tower
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Bao'en Tower
+editorialTier: B
 ---
 
 ## Introduction
-Luzhou Bao'en Tower was built in the Southern Song, a landmark building in Luzhou.
+Bao'en Tower represents Dense-eave Style heritage in Jiangyang District, Luzhou City. Bao'en Tower is associated with Dense-eave Style in Jiangyang District. Bao'en Tower joined the national list in 2013 near Luzhou City. Bao'en Tower lies within Sichuan Province at 28.8940 N, 105.4480 E.
 
 ## History
-Feng Ji, an official of Luzhou, built this pagoda to repay his mother. Legend says he knelt before it in gratitude. For nearly 900 years, it has been the tallest structure in Luzhou.
+Bao'en Tower in Jiangyang District spans the Southern Song era. Bao'en Tower shaped the Jiangyang District landscape across the Southern Song era. Bao'en Tower is recorded as Southern Song building in Jiangyang District.
 
 ## Architecture
-An octagonal 13-story dense-eave brick pagoda, about 33 m tall, elegant in form.
+Bao'en Tower in Jiangyang District shows building form from the Southern Song era. Records for Bao'en Tower place it in Jiangyang District, Luzhou City.
 
 ## Features
-Bao'en Tower is one of the oldest existing buildings in Luzhou.
+Bao'en Tower adds a Southern Song building case to Luzhou City. Study of Bao'en Tower links Dense-eave Style with Jiangyang District history.

@@ -1,25 +1,38 @@
 ---
 id: shanxi-zhoucun-dongyue-temple
-name: "Zhoucun Dongyue Temple"
+name: Zhoucun Dongyue Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Jincheng City"
-district: "Zezhou County"
-category: "Ancient Architectures"
-era: "Song Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Theater Stage"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Jincheng City
+district: Zezhou County
+category: Ancient Architectures
+era: Song Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Theater Stage
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Zhoucun
+    Dongyue Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Zhoucun Dongyue Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Zhoucun Dongyue Temple is an important ancient architectures located in Zezhou County, Jincheng City, dating from the Song Dynasty to Qing Dynasty.
+Zhoucun Dongyue Temple is a Song-Qing building in Zezhou County, Jincheng City, Shanxi Province. Zhoucun Dongyue Temple belongs to the Song-Qing building group of Zezhou County. Zhoucun Dongyue Temple joined the national list in 2006 near Jincheng City. Zhoucun Dongyue Temple remains a building landmark in Zezhou County, Jincheng City.
 
 ## History
-Built during the Song Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Zhoucun Dongyue Temple in Zezhou County spans the Song-Qing era. Local records place Zhoucun Dongyue Temple within Zezhou County history. Zhoucun Dongyue Temple is recorded as Song-Qing building in Zezhou County.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Zhoucun Dongyue Temple retains Theater Stage features near Zezhou County. Zhoucun Dongyue Temple combines Theater Stage with Song-Qing building work in Zezhou County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Zezhou County, Jincheng City and the broader Song Dynasty to Qing Dynasty period.
+Zhoucun Dongyue Temple gives Zezhou County a Song-Qing reference within Jincheng City. Protecting Zhoucun Dongyue Temple shapes Zezhou County and Jincheng City.

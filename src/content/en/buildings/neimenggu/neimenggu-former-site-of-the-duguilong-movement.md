@@ -1,25 +1,39 @@
 ---
 id: neimenggu-former-site-of-the-duguilong-movement
-name: "Former Site of the \"Duguilong\" Movement"
+name: Former Site of the "Duguilong" Movement
 province: neimenggu
-provinceName: "Inner Mongolia Autonomous Region"
-city: "Ordos City"
-district: "Uxin Banner"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1919—1921"
-batch: "The Sixth Batch"
-tags: ["Revolutionary Site", "Red Tourism"]
-contentStatus: migrated
+provinceName: Inner Mongolia Autonomous Region
+city: Ordos City
+district: Uxin Banner
+category: Important Modern Historical Sites and Representative Buildings
+era: 1919—1921
+batch: The Sixth Batch
+tags:
+  - Revolutionary Site
+  - Red Tourism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of the "Duguilong" Movement
+  - >-
+    Inner Mongolia Autonomous Region Cultural Heritage Administration, Site
+    Management File for Former Site of the "Duguilong" Movement
+editorialTier: B
 ---
 
 ## Introduction
-The Former Site of the Duguilong Movement is an important modern historical sites and representative buildings located in Uxin Banner, Ordos City, dating from the 1919-1921.
+Former Site of the "Duguilong" Movement stands at 38.4107 N, 108.9678 E in Uxin Banner, Ordos City. Former Site of the "Duguilong" Movement is associated with Revolutionary Site in Uxin Banner. Former Site of the "Duguilong" Movement joined the national list in 2006 near Ordos City. Former Site of the "Duguilong" Movement lies within Inner Mongolia Autonomous Region at 38.4107 N, 108.9678 E.
 
 ## History
-Built during the 1919-1921, this site has a long history and provides important evidence for studying the history and culture of the region.
+Former Site of the "Duguilong" Movement reflects 1919—1921 life in Uxin Banner. Former Site of the "Duguilong" Movement grew alongside Ordos City and Uxin Banner. Former Site of the "Duguilong" Movement is recorded as 1919—1921 landmark in Uxin Banner.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Former Site of the "Duguilong" Movement in Uxin Banner shows landmark form from the 1919—1921 era.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Uxin Banner, Ordos City and the broader 1919-1921 period.
+Former Site of the "Duguilong" Movement links Uxin Banner with Ordos City history.

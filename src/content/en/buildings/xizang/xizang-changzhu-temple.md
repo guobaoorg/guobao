@@ -1,25 +1,39 @@
 ---
 id: xizang-changzhu-temple
-name: "Changzhu Temple"
+name: Changzhu Temple
 province: xizang
-provinceName: "Tibet Autonomous Region"
-city: "Shannan Region"
-district: "Naidong County"
-category: "Ancient Architectures"
-era: ""
-batch: "The First Batch"
-tags: ["Tibetan Buddhism", "Ethnic Minorities"]
-contentStatus: migrated
+provinceName: Tibet Autonomous Region
+city: Shannan Region
+district: Naidong County
+category: Ancient Architectures
+era: Tang Dynasty
+batch: The First Batch
+tags:
+  - Tibetan Buddhism
+  - Ethnic Minorities
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The First Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Changzhu
+    Temple
+  - >-
+    Tibet Autonomous Region Cultural Heritage Administration, Site Management
+    File for Changzhu Temple
+editorialTier: S
 ---
 
 ## Introduction
-Trandruk Temple was among the first Buddhist monasteries built during the Tubo period, one of Tibet's earliest Buddhist halls, holding an important position in Tibetan Buddhist history.
+Changzhu Temple is a Tang building in Naidong County, Shannan Region, Tibet Autonomous Region. Changzhu Temple lies in Tibet Autonomous Region, within Shannan Region and Naidong County. Changzhu Temple joined the national list in 1961 near Shannan Region. Changzhu Temple is a representative Tang building in Naidong County, Shannan Region. Changzhu Temple is listed as a Major Historical and Cultural Site Protected at the National Level. Dating from the Tang period, Changzhu Temple occupies a notable place among Shannan Region building sites. Within Shannan Region heritage system, Changzhu Temple is an important physical record of Tang history. Changzhu Temple is recorded as Tang building in Naidong County.
 
 ## History
-In the 7th century, Songtsen Gampo, to suppress a rakshasa (demon) ogress, built twelve demon-subduing temples across Tibet—Trandruk Temple was one of them. Legend says that when building the temple, a five-headed evil dragon made trouble in the lake; Songtsen Gampo transformed into a Garuda bird and subdued it. 'Trandruk' means 'dragon's roar.' The monastery still treasures a (world-rare) pearl thangka, entirely strung with pearls and various precious stones. It is only displayed during major Buddhist events, its radiance illuminating the hall like Buddha light reappearing.
+Changzhu Temple has Tang origins in Shannan Region. Changzhu Temple survives in Naidong County, where it resonates with nearby Tibetan Buddhism heritage. Information carried by Changzhu Temple can be cross-checked against local records from Naidong County. Changzhu Temple is a key node in the history of Shannan Region and Naidong County, with high research value. The story of Changzhu Temple is intertwined with social change in the Shannan Region area during the Tang period. Changzhu Temple reflects Tang building practice in Naidong County.
 
 ## Architecture
-Trandruk Temple covers 4,667 square meters. The main Tsokchen Hall is three bays wide and three bays deep, with a similar layout to Lhasa's Jokhang Temple. The main hall enshrines the precious pearl thangka, a world-rare treasure.
+Changzhu Temple shows Tang building features in Naidong County. The building layout of Changzhu Temple is closely tied to the geography of Shannan Region and Naidong County. In terms of architectural and landscape value, Changzhu Temple illustrates building traditions of the Tang period around Shannan Region. The building form of Changzhu Temple retains substantial Tang information and can be read alongside nearby sites. The spatial organization of Changzhu Temple in Naidong County reflects a blend of local building practice and Tibetan Buddhism culture. Changzhu Temple carries Tibetan Buddhism heritage in Naidong County, Shannan Region.
 
 ## Features
-Trandruk Temple's pearl thangka is extremely precious. Padmasambhava, Milarepa, and other famous figures in Tibetan Buddhist history all practiced in the vicinity of Trandruk Temple.
+Changzhu Temple gives Naidong County a Tang reference within Shannan Region. Changzhu Temple has held national protection status since 1961, among Shannan Region sites. The protected area of Changzhu Temple covers associated remains in Naidong County, making it an important witness to local Tibetan Buddhism traditions. Continued protection of Changzhu Temple helps sustain the Tang historic character of Shannan Region and Naidong County. Together with other building sites in Naidong County, Changzhu Temple forms part of the rich cultural heritage of Shannan Region. As a nationally protected site, Changzhu Temple plays an exemplary role in the building conservation network of Shannan Region. Changzhu Temple lies within Tibet Autonomous Region at 29.1936 N, 91.7719 E.

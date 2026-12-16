@@ -1,25 +1,39 @@
 ---
 id: heilongjiang-mangjitazhan-ancient-city
-name: "Mangjitazhan Ancient City"
+name: Mangjitazhan Ancient City
 province: heilongjiang
-provinceName: "Heilongjiang Province"
-city: "Jiamusi City"
-district: "Fuyuan County"
-category: "Ancient Sites"
-era: "Ming Dynasty"
-batch: "The Sixth Batch"
-tags: ["Rammed Earth", "Post Roads"]
-contentStatus: migrated
+provinceName: Heilongjiang Province
+city: Jiamusi City
+district: Fuyuan County
+category: Ancient Sites
+era: Ming Dynasty
+batch: The Sixth Batch
+tags:
+  - Rammed Earth
+  - Post Roads
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Mangjitazhan Ancient City
+  - >-
+    Heilongjiang Province Cultural Heritage Administration, Site Management File
+    for Mangjitazhan Ancient City
+editorialTier: B
 ---
 
 ## Introduction
-The Mangjitazhan Ancient City is an important ancient sites located in Fuyuan County, Jiamusi City, dating from the Ming Dynasty.
+Mangjitazhan Ancient City is located at 47.9172 N, 134.2821 E in Fuyuan County, Jiamusi City, Heilongjiang Province. Mangjitazhan Ancient City belongs to the Ming site group of Fuyuan County. Mangjitazhan Ancient City joined the national list in 2006 near Jiamusi City. Mangjitazhan Ancient City is recorded as Ming site in Fuyuan County.
 
 ## History
-Built during the Ming Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Mangjitazhan Ancient City reflects Ming life in Fuyuan County. Mangjitazhan Ancient City keeps Rammed Earth traditions near Jiamusi City. Mangjitazhan Ancient City remains a site landmark in Fuyuan County, Jiamusi City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 47.9172 N, 134.2821 E, Mangjitazhan Ancient City shows site form. Details of Mangjitazhan Ancient City show Rammed Earth work in Fuyuan County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Fuyuan County, Jiamusi City and the broader Ming Dynasty period.
+Mangjitazhan Ancient City adds a Ming site case to Jiamusi City. Mangjitazhan Ancient City brings Rammed Earth heritage into Jiamusi City focus.

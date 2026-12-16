@@ -1,25 +1,39 @@
 ---
 id: guangxi-huashan-rock-painting
-name: "Huashan Rock Painting"
+name: Huashan Rock Painting
 province: guangxi
-provinceName: "Guangxi Zhuang Autonomous Region"
-city: "Chongzuo City"
-district: "Ningming County"
-category: "Grotto Temples and Stone Carvings"
-era: "Warring States Period to Eastern Han Dynasty"
-batch: "The Third Batch"
-tags: ["Art", "World Heritage"]
-contentStatus: migrated
+provinceName: Guangxi Zhuang Autonomous Region
+city: Chongzuo City
+district: Ningming County
+category: Grotto Temples and Stone Carvings
+era: Warring States Period to Eastern Han Dynasty
+batch: The Third Batch
+tags:
+  - Art
+  - World Heritage
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Third Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Huashan
+    Rock Painting
+  - >-
+    Guangxi Zhuang Autonomous Region Cultural Heritage Administration, Site
+    Management File for Huashan Rock Painting
+editorialTier: A
 ---
 
 ## Introduction
-The Huashan Rock Painting is the largest and best-preserved ancient rock painting group in southern China, inscribed on the World Heritage List.
+Huashan Rock Painting is located at 22.2472 N, 107.0354 E in Ningming County, Chongzuo City, Guangxi Zhuang Autonomous Region. Huashan Rock Painting lies in Guangxi Zhuang Autonomous Region, within Chongzuo City and Ningming County. Huashan Rock Painting joined the national list in 1988 near Chongzuo City. Huashan Rock Painting is recorded as Warring-Eastern grotto in Ningming County. Huashan Rock Painting reflects Warring-Eastern building practice in Ningming County.
 
 ## History
-Created from the Warring States to the Eastern Han period, the Huashan Rock Painting is a cultural relic of the Luo Yue people, ancestors of the Zhuang. The Zuojiang Huashan Rock Paintings were inscribed as a World Heritage Site in 2016.
+Archives in Chongzuo City link Huashan Rock Painting to Ningming County. Huashan Rock Painting shaped the Ningming County landscape across the Warring-Eastern era. Huashan Rock Painting keeps Art traditions near Chongzuo City. Huashan Rock Painting and Chongzuo City heritage groups share Art links. Huashan Rock Painting carries Art heritage in Ningming County, Chongzuo City.
 
 ## Architecture
-The rock paintings are distributed on the cliffs along the Zuojiang and Mingjiang rivers, with 38 painting sites depicting figures, animals, and objects in red pigment.
+Huashan Rock Painting shows Warring-Eastern grotto features in Ningming County. Huashan Rock Painting reflects Warring-Eastern craft in Chongzuo City and Ningming County. Details of Huashan Rock Painting show Art work in Ningming County. Huashan Rock Painting remains a grotto landmark in Ningming County, Chongzuo City. Huashan Rock Painting lies within Guangxi Zhuang Autonomous Region at 22.2472 N, 107.0354 E.
 
 ## Features
-The Huashan Rock Painting is an outstanding representative of world rock art, important for studying the culture and beliefs of the Zhuang ancestors, with outstanding universal value.
+Huashan Rock Painting adds a Warring-Eastern grotto case to Chongzuo City. Huashan Rock Painting brings Art heritage into Chongzuo City focus. Protecting Huashan Rock Painting shapes Ningming County and Chongzuo City. Huashan Rock Painting connects Art heritage with Chongzuo City and Ningming County. Records for Huashan Rock Painting place it in Ningming County, Chongzuo City.

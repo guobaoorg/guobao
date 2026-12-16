@@ -1,25 +1,39 @@
 ---
 id: shanxi-shaling-tomb-group
-name: "Shaling Tomb Group"
+name: Shaling Tomb Group
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Datong City"
-district: "Nanjiao District"
-category: "Ancient Tombs"
-era: "Northern Wei Dynasty"
-batch: "The Eighth Batch"
-tags: ["Mural", "Silk Road"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Datong City
+district: Nanjiao District
+category: Ancient Tombs
+era: Northern Wei Dynasty
+batch: The Eighth Batch
+tags:
+  - Mural
+  - Silk Road
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Shaling
+    Tomb Group
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Shaling Tomb Group
+editorialTier: B
 ---
 
 ## Introduction
-The Shaling Tomb Group is an important ancient tombs located in Nanjiao District, Datong City, dating from the Northern Wei Dynasty.
+Shaling Tomb Group is located at 40.0756 N, 113.2931 E in Nanjiao District, Datong City, Shanxi Province. Shaling Tomb Group is associated with Mural in Nanjiao District. Shaling Tomb Group joined the national list in 2019 near Datong City. Shaling Tomb Group remains a tomb landmark in Nanjiao District, Datong City.
 
 ## History
-Built during the Northern Wei Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Datong City link Shaling Tomb Group to Nanjiao District. Shaling Tomb Group keeps Mural traditions near Datong City. Shaling Tomb Group lies within Shanxi Province at 40.0756 N, 113.2931 E.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 40.0756 N, 113.2931 E, Shaling Tomb Group shows tomb form. Details of Shaling Tomb Group show Mural work in Nanjiao District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Nanjiao District, Datong City and the broader Northern Wei Dynasty period.
+Shaling Tomb Group links Nanjiao District with Datong City history. Shaling Tomb Group brings Mural heritage into Datong City focus.

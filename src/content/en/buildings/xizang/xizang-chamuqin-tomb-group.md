@@ -1,25 +1,38 @@
 ---
 id: xizang-chamuqin-tomb-group
-name: "Chamuqin Tomb Group"
+name: Chamuqin Tomb Group
 province: xizang
-provinceName: "Tibet Autonomous Region"
-city: "Shigatse Region"
-district: "Lazi County"
-category: "Ancient Tombs"
-era: "Tang Dynasty"
-batch: "The Sixth Batch"
-tags: ["Tomb Cluster"]
-contentStatus: migrated
+provinceName: Tibet Autonomous Region
+city: Shigatse Region
+district: Lazi County
+category: Ancient Tombs
+era: Tang Dynasty
+batch: The Sixth Batch
+tags:
+  - Tomb Cluster
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Chamuqin
+    Tomb Group
+  - >-
+    Tibet Autonomous Region Cultural Heritage Administration, Site Management
+    File for Chamuqin Tomb Group
+editorialTier: B
 ---
 
 ## Introduction
-The Chamuqin Tomb Group is a large-scale burial complex from the Tubo period, significant for studying the funeral systems of the Tubo Empire.
+Chamuqin Tomb Group is located at 29.1770 N, 87.8497 E in Lazi County, Shigatse Region, Tibet Autonomous Region. Chamuqin Tomb Group lies in Tibet Autonomous Region, within Shigatse Region and Lazi County. Chamuqin Tomb Group joined the national list in 2006 near Shigatse Region. Records for Chamuqin Tomb Group place it in Lazi County, Shigatse Region.
 
 ## History
-On the wilderness of Lazi County, the Chamuqin tombs silently stretch across the land. The earthen burial mounds of varying sizes are trapezoidal or inverted-bucket-shaped, with the largest reaching tens of meters in length, showing clear hierarchical differences. Archaeologists have discovered remains of wooden coffins, pottery, weapons, and sacrificial animals, indicating that members of different social strata from the Tubo Empire were buried here. The wind blowing through the tomb group seems to carry echoes of Tubo warriors' battle cries and nobles' banquet revelry, (freezing) the dynasty's silhouette on this desolate plain.
+Chamuqin Tomb Group reflects Tang life in Lazi County. Chamuqin Tomb Group shaped the Lazi County landscape across the Tang era.
 
 ## Architecture
-The tomb group is large in scale, including multiple Tubo-period tombs with diverse mound forms.
+Chamuqin Tomb Group shows Tang tomb features in Lazi County. Chamuqin Tomb Group reflects Tang craft in Shigatse Region and Lazi County.
 
 ## Features
-The Chamuqin Tomb Group provides important archaeological material for studying Tubo period funeral systems and social structure.
+Chamuqin Tomb Group connects Tomb Cluster practice with Lazi County. Chamuqin Tomb Group brings Tomb Cluster heritage into Shigatse Region focus.

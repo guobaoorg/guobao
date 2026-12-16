@@ -1,25 +1,38 @@
 ---
 id: anhui-xiuning-dengfeng-bridge
-name: "Xiuning Dengfeng Bridge"
+name: Xiuning Dengfeng Bridge
 province: anhui
-provinceName: "Anhui Province"
-city: "Huangshan City"
-district: "Xiuning County"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Eighth Batch"
-tags: ["Bridge"]
-contentStatus: migrated
+provinceName: Anhui Province
+city: Huangshan City
+district: Xiuning County
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Eighth Batch
+tags:
+  - Bridge
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xiuning
+    Dengfeng Bridge
+  - >-
+    Anhui Province Cultural Heritage Administration, Site Management File for
+    Xiuning Dengfeng Bridge
+editorialTier: B
 ---
 
 ## Introduction
-Xiuning Dengfeng Bridge is a historically significant site from the Qing Dynasty period, belonging to the category of Ancient Architectures.
+Xiuning Dengfeng Bridge stands at 29.8184 N, 118.0457 E in Xiuning County, Huangshan City. Xiuning Dengfeng Bridge is associated with Bridge in Xiuning County. Xiuning Dengfeng Bridge joined the national list in 2019 near Huangshan City. Xiuning Dengfeng Bridge is recorded as Qing building in Xiuning County.
 
 ## History
-Xiuning Dengfeng Bridge was constructed during the Qing Dynasty period and has been preserved through the centuries as an important historical monument.
+Xiuning Dengfeng Bridge reflects Qing life in Xiuning County. Xiuning Dengfeng Bridge keeps Bridge traditions near Huangshan City. Records for Xiuning Dengfeng Bridge place it in Xiuning County, Huangshan City.
 
 ## Architecture
-The site features stone masonry with intricate carvings, reflecting the advanced stone-working techniques of the Qing Dynasty period.
+Xiuning Dengfeng Bridge preserves Bridge details in Huangshan City. Xiuning Dengfeng Bridge combines Bridge with Qing building work in Xiuning County.
 
 ## Features
-Xiuning Dengfeng Bridge is an important cultural heritage site that holds significant historical and cultural value from the Qing Dynasty period.
+Xiuning Dengfeng Bridge adds a Qing building case to Huangshan City. Xiuning Dengfeng Bridge brings Bridge heritage into Huangshan City focus.

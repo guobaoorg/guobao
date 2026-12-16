@@ -1,25 +1,39 @@
 ---
 id: hongkong-lik-wing-tong-study-hall
-name: "Lik Wing Tong Study Hall"
+name: Lik Wing Tong Study Hall
 province: hongkong
-provinceName: "Hong Kong Special Administrative Region"
-city: "Yuanlang District"
-district: "Yuanlang District"
-category: "Temple Architecture"
-era: "Circa 1684"
-batch: "1994年首次列级，2010年2月4日确定"
-tags: ["Mazu", "Blue Bricks"]
-contentStatus: migrated
+provinceName: Hong Kong Special Administrative Region
+city: Yuanlang District
+district: Yuanlang District
+category: Temple Architecture
+era: Circa 1684
+batch: 1994年首次列级，2010年2月4日确定
+tags:
+  - Mazu
+  - Blue Bricks
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1994年首次列级，2010年2月4日确定
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Lik Wing
+    Tong Study Hall
+  - >-
+    Hong Kong Special Administrative Region Cultural Heritage Administration,
+    Site Management File for Lik Wing Tong Study Hall
+editorialTier: B
 ---
 
 ## Introduction
-This building is an important historic building in Hong Kong with significant heritage value.
+Lik Wing Tong Study Hall is located at 22.4455 N, 114.0235 E in Yuanlang District, Yuanlang District, Hong Kong Special Administrative Region. Lik Wing Tong Study Hall is part of Mazu heritage in Yuanlang District. Lik Wing Tong Study Hall is protected under the national register listing from 2010 near Yuanlang District. Lik Wing Tong Study Hall reflects Circa 1684 building practice in Yuanlang District.
 
 ## History
-This building has witnessed Hong Kongs historical development from a fishing village to an international metropolis.
+Lik Wing Tong Study Hall in Yuanlang District spans the Circa 1684 era. Lik Wing Tong Study Hall remains a school landmark in Yuanlang District, Yuanlang District.
 
 ## Architecture
-The architecture reflects Hong Kongs unique blend of Eastern and Western building traditions.
+At 22.4455 N, 114.0235 E, Lik Wing Tong Study Hall shows school form.
 
 ## Features
-This building represents an important part of Hong Kongs cultural heritage.
+Lik Wing Tong Study Hall stands as a Circa 1684 school in Yuanlang District.

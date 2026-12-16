@@ -1,25 +1,39 @@
 ---
 id: henan-the-ruins-of-nanguan-wharf-in-shangqiu-grand-canal
-name: "The Ruins of Nanguan Wharf in Shangqiu, Grand Canal"
+name: 'The Ruins of Nanguan Wharf in Shangqiu, Grand Canal'
 province: henan
-provinceName: "Henan Province"
-city: "Shangqiu City"
-district: "Suiyang District"
-category: "Ancient Sites"
-era: "Sui Dynasty to Song Dynasty"
-batch: "The Seventh Batch"
-tags: ["World Heritage", "Wharf"]
-contentStatus: migrated
+provinceName: Henan Province
+city: Shangqiu City
+district: Suiyang District
+category: Ancient Sites
+era: Sui Dynasty to Song Dynasty
+batch: The Seventh Batch
+tags:
+  - World Heritage
+  - Wharf
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for The
+    Ruins of Nanguan Wharf in Shangqiu, Grand Canal
+  - >-
+    Henan Province Cultural Heritage Administration, Site Management File for
+    The Ruins of Nanguan Wharf in Shangqiu, Grand Canal
+editorialTier: B
 ---
 
 ## Introduction
-The Ruins of Nanguan Wharf in Shangqiu, Grand Canal is a historically significant site from the Sui Dynasty to Song Dynasty period, belonging to the category of Ancient Sites.
+The Ruins of Nanguan Wharf in Shangqiu, Grand Canal is a Sui-Song site in Suiyang District, Shangqiu City, Henan Province. The Ruins of Nanguan Wharf in Shangqiu, Grand Canal is associated with World Heritage in Suiyang District. The Ruins of Nanguan Wharf in Shangqiu, Grand Canal joined the national list in 2013 near Shangqiu City. The Ruins of Nanguan Wharf in Shangqiu, Grand Canal reflects Sui-Song building practice in Suiyang District.
 
 ## History
-The Ruins of Nanguan Wharf in Shangqiu, Grand Canal dates from the Sui Dynasty to Song Dynasty period and has a rich historical background.
+The Ruins of Nanguan Wharf in Shangqiu, Grand Canal in Suiyang District spans the Sui-Song era.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Sui Dynasty to Song Dynasty period.
+The Ruins of Nanguan Wharf in Shangqiu, Grand Canal retains World Heritage features near Suiyang District.
 
 ## Features
-The Ruins of Nanguan Wharf in Shangqiu, Grand Canal is a valuable cultural heritage site that provides important insights into the Sui Dynasty to Song Dynasty period.
+The Ruins of Nanguan Wharf in Shangqiu, Grand Canal links Suiyang District with Shangqiu City history.

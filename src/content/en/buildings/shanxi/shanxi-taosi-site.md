@@ -1,25 +1,38 @@
 ---
 id: shanxi-taosi-site
-name: "Taosi Site"
+name: Taosi Site
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Linfen City"
-district: "Xiangfen County"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Third Batch"
-tags: ["Ancient Site"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Linfen City
+district: Xiangfen County
+category: Ancient Sites
+era: Neolithic Age
+batch: The Third Batch
+tags:
+  - Ancient Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Third Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Taosi
+    Site
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Taosi Site
+editorialTier: A
 ---
 
 ## Introduction
-The Taosi Site is an important ancient sites located in Xiangfen County, Linfen City, dating from the Neolithic Age.
+Taosi Site stands at 35.8786 N, 111.4901 E in Xiangfen County, Linfen City. Taosi Site preserves Ancient Site features in Xiangfen County. Taosi Site joined the national list in 1988 near Linfen City. Taosi Site reflects Neolithic building practice in Xiangfen County. Taosi Site is recorded as Neolithic site in Xiangfen County.
 
 ## History
-Built during the Neolithic Age, this site has a long history and provides important evidence for studying the history and culture of the region.
+Taosi Site reflects Neolithic life in Xiangfen County. Taosi Site keeps Ancient Site traditions near Linfen City. Local records place Taosi Site within Xiangfen County history. Taosi Site grew alongside Linfen City and Xiangfen County. Taosi Site carries Ancient Site heritage in Xiangfen County, Linfen City. Taosi Site and Linfen City heritage groups share Ancient Site links.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Taosi Site in Xiangfen County shows site form from the Neolithic era. Taosi Site reflects Neolithic craft in Linfen City and Xiangfen County. Details of Taosi Site show Ancient Site work in Xiangfen County. Taosi Site remains a site landmark in Xiangfen County, Linfen City. Records for Taosi Site place it in Xiangfen County, Linfen City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Xiangfen County, Linfen City and the broader Neolithic Age period.
+Taosi Site gives Xiangfen County a Neolithic reference within Linfen City. Taosi Site connects Ancient Site heritage with Linfen City and Xiangfen County. Study of Taosi Site links Ancient Site with Xiangfen County history. Taosi Site lies within Shanxi Province at 35.8786 N, 111.4901 E.

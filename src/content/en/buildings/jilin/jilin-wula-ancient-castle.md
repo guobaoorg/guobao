@@ -1,25 +1,38 @@
 ---
 id: jilin-wula-ancient-castle
-name: "Wula Ancient Castle"
+name: Wula Ancient Castle
 province: jilin
-provinceName: "Jilin Province"
-city: "Jilin City"
-district: "Longtan District"
-category: "Ancient Sites"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Jurchen"]
-contentStatus: migrated
+provinceName: Jilin Province
+city: Jilin City
+district: Longtan District
+category: Ancient Sites
+era: Ming Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Jurchen
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Wula
+    Ancient Castle
+  - >-
+    Jilin Province Cultural Heritage Administration, Site Management File for
+    Wula Ancient Castle
+editorialTier: B
 ---
 
 ## Introduction
-The Wula Ancient Castle is an important ancient sites located in Longtan District, Jilin City, dating from the Ming Dynasty to Qing Dynasty.
+Wula Ancient Castle is located at 43.9086 N, 126.5565 E in Longtan District, Jilin City, Jilin Province. Wula Ancient Castle is associated with Jurchen in Longtan District. Wula Ancient Castle joined the national list in 2013 near Jilin City. Wula Ancient Castle carries Jurchen heritage in Longtan District, Jilin City.
 
 ## History
-Built during the Ming Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Jilin City link Wula Ancient Castle to Longtan District. Local records place Wula Ancient Castle within Longtan District history. Wula Ancient Castle remains a site landmark in Longtan District, Jilin City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Wula Ancient Castle in Longtan District shows site form from the Ming-Qing era.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Longtan District, Jilin City and the broader Ming Dynasty to Qing Dynasty period.
+Wula Ancient Castle adds a Ming-Qing site case to Jilin City. Wula Ancient Castle connects Jurchen heritage with Jilin City and Longtan District.

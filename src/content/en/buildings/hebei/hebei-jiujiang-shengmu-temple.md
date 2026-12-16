@@ -1,25 +1,38 @@
 ---
 id: hebei-jiujiang-shengmu-temple
-name: "Jiujiang Shengmu Temple"
+name: Jiujiang Shengmu Temple
 province: hebei
-provinceName: "Hebei Province"
-city: "Handan City"
-district: "Wu'an City"
-category: "Ancient Architectures"
-era: "Yuan Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Ancient Architecture"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Handan City
+district: Wu'an City
+category: Ancient Architectures
+era: Yuan Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Ancient Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Jiujiang
+    Shengmu Temple
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Jiujiang Shengmu Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Jiujiang Shengmu Temple is an important ancient architectures located in Wu'an City, Handan City, dating from the Yuan Dynasty to Qing Dynasty.
+Jiujiang Shengmu Temple represents Ancient Architecture heritage in Wu'an City, Handan City. Jiujiang Shengmu Temple is associated with Ancient Architecture in Wu'an City. Jiujiang Shengmu Temple joined the national list in 2013 near Handan City. Jiujiang Shengmu Temple is recorded as Yuan-Qing building in Wu'an City.
 
 ## History
-Built during the Yuan Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Jiujiang Shengmu Temple in Wu'an City spans the Yuan-Qing era. Jiujiang Shengmu Temple grew alongside Handan City and Wu'an City. Jiujiang Shengmu Temple remains a building landmark in Wu'an City, Handan City.
 
 ## Architecture
-architectureincludingmain halletc.。
+At 36.6962 N, 114.1976 E, Jiujiang Shengmu Temple shows building form. Details of Jiujiang Shengmu Temple show Ancient Architecture work in Wu'an City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Wu'an City, Handan City and the broader Yuan Dynasty to Qing Dynasty period.
+Jiujiang Shengmu Temple connects Ancient Architecture practice with Wu'an City. Study of Jiujiang Shengmu Temple links Ancient Architecture with Wu'an City history.

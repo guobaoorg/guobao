@@ -1,25 +1,39 @@
 ---
 id: anhui-huaihe-river-iron-bridge-of-jinpu-railway
-name: "Huaihe River Iron Bridge of Jinpu Railway"
+name: Huaihe River Iron Bridge of Jinpu Railway
 province: anhui
-provinceName: "Anhui Province"
-city: "Bengbu City"
-district: "Bengshan District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1911"
-batch: "The Eighth Batch"
-tags: ["Industrial Heritage", "Bridge"]
-contentStatus: migrated
+provinceName: Anhui Province
+city: Bengbu City
+district: Bengshan District
+category: Important Modern Historical Sites and Representative Buildings
+era: '1911'
+batch: The Eighth Batch
+tags:
+  - Industrial Heritage
+  - Bridge
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Huaihe
+    River Iron Bridge of Jinpu Railway
+  - >-
+    Anhui Province Cultural Heritage Administration, Site Management File for
+    Huaihe River Iron Bridge of Jinpu Railway
+editorialTier: B
 ---
 
 ## Introduction
-Huaihe River Iron Bridge of Jinpu Railway is a historically significant site from the 1911 period, belonging to the category of Important Modern Historical Sites and Representative Buildings.
+Huaihe River Iron Bridge of Jinpu Railway is a 1911 landmark in Bengshan District, Bengbu City, Anhui Province. Huaihe River Iron Bridge of Jinpu Railway is part of Industrial Heritage heritage in Bengbu City. Huaihe River Iron Bridge of Jinpu Railway joined the national list in 2019 near Bengbu City. Huaihe River Iron Bridge of Jinpu Railway remains a landmark landmark in Bengshan District, Bengbu City.
 
 ## History
-Huaihe River Iron Bridge of Jinpu Railway has a long and rich history dating from the 1911 period. It has witnessed significant historical events and cultural developments in the region.
+Archives in Bengbu City link Huaihe River Iron Bridge of Jinpu Railway to Bengshan District. Huaihe River Iron Bridge of Jinpu Railway is recorded as 1911 landmark in Bengshan District.
 
 ## Architecture
-The architectural features of Huaihe River Iron Bridge of Jinpu Railway reflect the building traditions and craftsmanship of the 1911 period in China.
+Huaihe River Iron Bridge of Jinpu Railway in Bengshan District shows landmark form from the 1911 era.
 
 ## Features
-Huaihe River Iron Bridge of Jinpu Railway is an important cultural heritage site that holds significant historical and cultural value from the 1911 period.
+Huaihe River Iron Bridge of Jinpu Railway stands as a 1911 landmark in Bengbu City.

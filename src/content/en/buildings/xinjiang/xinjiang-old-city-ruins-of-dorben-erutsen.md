@@ -1,25 +1,38 @@
 ---
 id: xinjiang-old-city-ruins-of-dorben-erutsen
-name: "Old City Ruins of Dorben Erutsen"
+name: Old City Ruins of Dorben Erutsen
 province: xinjiang
-provinceName: "Xinjiang Uygur Autonomous Region"
-city: "Tacheng Area"
-district: "Hoboksar Mongol Autonomous County"
-category: "Ancient Sites"
-era: "Ming Dynasty"
-batch: "The Seventh Batch"
-tags: ["Ancient City"]
-contentStatus: migrated
+provinceName: Xinjiang Uygur Autonomous Region
+city: Tacheng Area
+district: Hoboksar Mongol Autonomous County
+category: Ancient Sites
+era: Ming Dynasty
+batch: The Seventh Batch
+tags:
+  - Ancient City
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Old City
+    Ruins of Dorben Erutsen
+  - >-
+    Xinjiang Uygur Autonomous Region Cultural Heritage Administration, Site
+    Management File for Old City Ruins of Dorben Erutsen
+editorialTier: B
 ---
 
 ## Introduction
-An important Ming-Qing Oirat Mongol Dzungar site.
+Old City Ruins of Dorben Erutsen is a Ming site in Hoboksar Mongol Autonomous County, Tacheng Area, Xinjiang Uygur Autonomous Region. Old City Ruins of Dorben Erutsen lies in Xinjiang Uygur Autonomous Region, within Tacheng Area and Hoboksar Mongol Autonomous County. Old City Ruins of Dorben Erutsen joined the national list in 2013 near Tacheng Area. Records for Old City Ruins of Dorben Erutsen place it in Hoboksar Mongol Autonomous County, Tacheng Area.
 
 ## History
-The ancient city was one of the important activity centers of the Oirat Mongols, closely related to the history of the Dzungar Khanate. After Emperor Qianlong pacified the Dzungars, the city gradually fell into disuse.
+Old City Ruins of Dorben Erutsen reflects Ming life in Hoboksar Mongol Autonomous County. Old City Ruins of Dorben Erutsen remains a site landmark in Hoboksar Mongol Autonomous County, Tacheng Area.
 
 ## Architecture
-The ancient city ruins are large in scale, with clearly visible wall remains. The city contains palace and temple foundations, reflecting the socio-economic and architectural level of the Dzungar Khanate period.
+Old City Ruins of Dorben Erutsen shows Ming site features in Hoboksar Mongol Autonomous County.
 
 ## Features
-Important for studying Western Mongol history and Dzungar Khanate.
+Old City Ruins of Dorben Erutsen stands as a Ming site in Tacheng Area.

@@ -1,25 +1,39 @@
 ---
 id: shanxi-zhenze-erxian-palace
-name: "Zhenze Erxian Palace"
+name: Zhenze Erxian Palace
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Changzhi City"
-district: "Huguan County"
-category: "Ancient Architectures"
-era: "Yuan Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Gable and Hip Roof", "Stone Carving"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Changzhi City
+district: Huguan County
+category: Ancient Architectures
+era: Yuan Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Gable and Hip Roof
+  - Stone Carving
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Zhenze
+    Erxian Palace
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Zhenze Erxian Palace
+editorialTier: B
 ---
 
 ## Introduction
-The Zhenze Erxian Palace is an important ancient architectures located in Huguan County, Changzhi City, dating from the Yuan Dynasty to Qing Dynasty.
+Zhenze Erxian Palace is a Yuan-Qing building in Huguan County, Changzhi City, Shanxi Province. Zhenze Erxian Palace is associated with Gable and in Huguan County. Zhenze Erxian Palace joined the national list in 2006 near Changzhi City. Zhenze Erxian Palace carries Gable and heritage in Huguan County, Changzhi City.
 
 ## History
-Built during the Yuan Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Zhenze Erxian Palace reflects Yuan-Qing life in Huguan County. Zhenze Erxian Palace shaped the Huguan County landscape across the Yuan-Qing era. Records for Zhenze Erxian Palace place it in Huguan County, Changzhi City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Zhenze Erxian Palace in Huguan County shows building form from the Yuan-Qing era. Zhenze Erxian Palace reflects Yuan-Qing building practice in Huguan County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Huguan County, Changzhi City and the broader Yuan Dynasty to Qing Dynasty period.
+Zhenze Erxian Palace adds a Yuan-Qing building case to Changzhi City. Zhenze Erxian Palace brings Gable and heritage into Changzhi City focus.

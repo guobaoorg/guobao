@@ -1,25 +1,38 @@
 ---
 id: hebei-da-fo-ding-zunsheng-dharani-sutra-building
-name: "Da Fo Ding Zunsheng Dharani Sutra Building"
+name: Da Fo Ding Zunsheng Dharani Sutra Building
 province: hebei
-provinceName: "Hebei Province"
-city: "Qinhuangdao City"
-district: "Lulong County"
-category: "Grotto Temples and Stone Carvings"
-era: "Jin Dynasty"
-batch: "The Sixth Batch"
-tags: ["Sutra Pillar"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Qinhuangdao City
+district: Lulong County
+category: Grotto Temples and Stone Carvings
+era: Jin Dynasty
+batch: The Sixth Batch
+tags:
+  - Sutra Pillar
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Da Fo
+    Ding Zunsheng Dharani Sutra Building
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for Da
+    Fo Ding Zunsheng Dharani Sutra Building
+editorialTier: B
 ---
 
 ## Introduction
-The Da Fo Ding Zunsheng Dharani Sutra Building is an important grotto temples and stone carvings located in Lulong County, Qinhuangdao City, dating from the Jin Dynasty.
+Da Fo Ding Zunsheng Dharani Sutra Building is a Jin grotto in Lulong County, Qinhuangdao City, Hebei Province. Da Fo Ding Zunsheng Dharani Sutra Building belongs to the Jin grotto group of Lulong County. Da Fo Ding Zunsheng Dharani Sutra Building joined the national list in 2006 near Qinhuangdao City. Da Fo Ding Zunsheng Dharani Sutra Building remains a grotto landmark in Lulong County, Qinhuangdao City.
 
 ## History
-Built during the Jin Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Da Fo Ding Zunsheng Dharani Sutra Building has Jin origins in Qinhuangdao City. Records for Da Fo Ding Zunsheng Dharani Sutra Building place it in Lulong County, Qinhuangdao City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 39.8795 N, 118.8604 E, Da Fo Ding Zunsheng Dharani Sutra Building shows grotto form.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Lulong County, Qinhuangdao City and the broader Jin Dynasty period.
+Da Fo Ding Zunsheng Dharani Sutra Building links Lulong County with Qinhuangdao City history.

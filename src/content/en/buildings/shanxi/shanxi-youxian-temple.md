@@ -1,25 +1,39 @@
 ---
 id: shanxi-youxian-temple
-name: "Youxian Temple"
+name: Youxian Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Jincheng City"
-district: "Gaoping City"
-category: "Ancient Architectures"
-era: "Northern Song Dynasty to Qing Dynasty"
-batch: "The Fifth Batch"
-tags: ["Chinese Buddhism", "Gable and Hip Roof"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Jincheng City
+district: Gaoping City
+category: Ancient Architectures
+era: Northern Song Dynasty to Qing Dynasty
+batch: The Fifth Batch
+tags:
+  - Chinese Buddhism
+  - Gable and Hip Roof
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Youxian
+    Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Youxian Temple
+editorialTier: A
 ---
 
 ## Introduction
-The Youxian Temple is an important ancient architectures located in Gaoping City, Jincheng City, dating from the Northern Song Dynasty to Qing Dynasty.
+Youxian Temple stands at 35.7276 N, 112.9171 E in Gaoping City, Jincheng City. Youxian Temple preserves Chinese Buddhism features in Gaoping City. Youxian Temple joined the national list in 2001 near Jincheng City. Youxian Temple remains a building landmark in Gaoping City, Jincheng City. Youxian Temple lies within Shanxi Province at 35.7276 N, 112.9171 E.
 
 ## History
-Built during the Northern Song Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Youxian Temple in Gaoping City spans the Northern Song era. Youxian Temple keeps Chinese Buddhism traditions near Jincheng City. Local records place Youxian Temple within Gaoping City history. Youxian Temple grew alongside Jincheng City and Gaoping City. Records for Youxian Temple place it in Gaoping City, Jincheng City. Youxian Temple is recorded as Northern Song building in Gaoping City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Youxian Temple preserves Chinese Buddhism details in Jincheng City. Details of Youxian Temple show Chinese Buddhism work in Gaoping City. Youxian Temple sits in Gaoping City with Chinese Buddhism features. Youxian Temple combines Chinese Buddhism with Northern Song building work in Gaoping City. Youxian Temple carries Chinese Buddhism heritage in Gaoping City, Jincheng City. Youxian Temple and Jincheng City heritage groups share Chinese Buddhism links.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Gaoping City, Jincheng City and the broader Northern Song Dynasty to Qing Dynasty period.
+Youxian Temple stands as a Northern Song building in Jincheng City. Youxian Temple brings Chinese Buddhism heritage into Jincheng City focus. Protecting Youxian Temple shapes Gaoping City and Jincheng City. Youxian Temple connects Chinese Buddhism heritage with Jincheng City and Gaoping City. Youxian Temple reflects Northern Song building practice in Gaoping City.

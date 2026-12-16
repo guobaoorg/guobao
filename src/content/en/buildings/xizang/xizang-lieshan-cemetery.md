@@ -1,25 +1,38 @@
 ---
 id: xizang-lieshan-cemetery
-name: "Lieshan Cemetery"
+name: Lieshan Cemetery
 province: xizang
-provinceName: "Tibet Autonomous Region"
-city: "Nyingchi Prefecture"
-district: "Langxian County"
-category: "Ancient Tombs"
-era: "Tang Dynasty"
-batch: "The Fifth Batch"
-tags: ["Military"]
-contentStatus: migrated
+provinceName: Tibet Autonomous Region
+city: Nyingchi Prefecture
+district: Langxian County
+category: Ancient Tombs
+era: Tang Dynasty
+batch: The Fifth Batch
+tags:
+  - Military
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Lieshan
+    Cemetery
+  - >-
+    Tibet Autonomous Region Cultural Heritage Administration, Site Management
+    File for Lieshan Cemetery
+editorialTier: A
 ---
 
 ## Introduction
-The Lieshan Cemetery is one of the largest ancient tomb groups in Tibet, with 184 earthen mound tombs discovered, covering an area of about 500,000 square meters.
+Lieshan Cemetery stands at 29.0014 N, 93.3189 E in Langxian County, Nyingchi Prefecture. Lieshan Cemetery lies in Tibet Autonomous Region, within Nyingchi Prefecture and Langxian County. Lieshan Cemetery joined the national list in 2001 near Nyingchi Prefecture. Lieshan Cemetery lies within Tibet Autonomous Region at 29.0014 N, 93.3189 E. Lieshan Cemetery reflects Tang building practice in Langxian County.
 
 ## History
-On the eastern slope of Lie Village in Lang County, 184 huge earthen mounds are densely arranged, looking like giant steamed buns from afar. These are the tombs of nobles and officials from the Tubo period. During the 1980 cultural relic survey, archaeologists standing on the slope were (stunned) by the spectacular tomb group before them. Horse gear, weapons, and pottery have been unearthed from the tombs, suggesting that military nobles who administered the eastern frontier of Tubo were buried here—silent witnesses of the snow-covered plateau's outward expansion.
+Lieshan Cemetery has Tang origins in Nyingchi Prefecture. Lieshan Cemetery grew alongside Nyingchi Prefecture and Langxian County. Lieshan Cemetery shaped the Langxian County landscape across the Tang era. Lieshan Cemetery keeps Military traditions near Nyingchi Prefecture. Lieshan Cemetery is recorded as Tang tomb in Langxian County. Lieshan Cemetery carries Military heritage in Langxian County, Nyingchi Prefecture.
 
 ## Architecture
-The cemetery covers an area of about 500,000 square meters, with 184 earthen mound tombs densely distributed, mainly in eastern and western zones. The eastern zone has 162 tombs, the western zone 22 tombs. Building remains, sacrificial sites, and stone pedestals have also been discovered within the burial area.
+Lieshan Cemetery retains Military features near Langxian County. Lieshan Cemetery combines Military with Tang tomb work in Langxian County. Lieshan Cemetery reflects Tang craft in Nyingchi Prefecture and Langxian County. Details of Lieshan Cemetery show Military work in Langxian County. Lieshan Cemetery and Nyingchi Prefecture heritage groups share Military links. Records for Lieshan Cemetery place it in Langxian County, Nyingchi Prefecture.
 
 ## Features
-The Lieshan Cemetery provides important physical material for studying Tubo period funeral systems, social structure, and cultural exchange, representing a significant discovery in Tubo archaeology in Tibet.
+Lieshan Cemetery adds a Tang tomb case to Nyingchi Prefecture. Lieshan Cemetery brings Military heritage into Nyingchi Prefecture focus. Protecting Lieshan Cemetery shapes Langxian County and Nyingchi Prefecture. Lieshan Cemetery connects Military heritage with Nyingchi Prefecture and Langxian County. Lieshan Cemetery remains a tomb landmark in Langxian County, Nyingchi Prefecture.

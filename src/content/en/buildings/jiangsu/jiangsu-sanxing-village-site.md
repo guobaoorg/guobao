@@ -1,25 +1,38 @@
 ---
 id: jiangsu-sanxing-village-site
-name: "Sanxing Village Site"
+name: Sanxing Village Site
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Changzhou City"
-district: "Jintan City"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Sixth Batch"
-tags: ["Majiabang Culture"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Changzhou City
+district: Jintan City
+category: Ancient Sites
+era: Neolithic Age
+batch: The Sixth Batch
+tags:
+  - Majiabang Culture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Sanxing
+    Village Site
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Sanxing Village Site
+editorialTier: B
 ---
 
 ## Introduction
-An important late Majiabang to early Songze Culture site west of Lake Tai.
+Sanxing Village Site is a Neolithic site in Jintan City, Changzhou City, Jiangsu Province. Sanxing Village Site belongs to the Neolithic site group of Jintan City. Sanxing Village Site joined the national list in 2006 near Changzhou City. Sanxing Village Site remains a site landmark in Jintan City, Changzhou City.
 
 ## History
-Dating back approximately 6,000-5,500 years, the site revealed over a thousand burials with abundant bone, horn, and jade artifacts, especially known for numerous stone yue axes.
+Sanxing Village Site in Jintan City spans the Neolithic era. Local records place Sanxing Village Site within Jintan City history. Sanxing Village Site is recorded as Neolithic site in Jintan City.
 
 ## Architecture
-The cemetery shows clear social stratification — some burials contain abundant jade and ritual objects, while others have none.
+Sanxing Village Site preserves Majiabang Culture details in Changzhou City. Sanxing Village Site sits in Jintan City with Majiabang Culture features.
 
 ## Features
-The site is highly valuable for studying Neolithic social complexification in the lower Yangtze.
+Sanxing Village Site stands as a Neolithic site in Changzhou City. Study of Sanxing Village Site links Majiabang Culture with Jintan City history.

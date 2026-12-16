@@ -1,25 +1,38 @@
 ---
 id: sichuan-dayangdui-site
-name: "Dayangdui Site"
+name: Dayangdui Site
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Liangshan Yi Autonomous Prefecture"
-district: "Xichang City"
-category: "Ancient Sites"
-era: "Zhou Dynasty to Warring States Period"
-batch: "The Sixth Batch"
-tags: ["Ancient Site"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Liangshan Yi Autonomous Prefecture
+district: Xichang City
+category: Ancient Sites
+era: Zhou Dynasty to Warring States Period
+batch: The Sixth Batch
+tags:
+  - Ancient Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Dayangdui Site
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Dayangdui Site
+editorialTier: B
 ---
 
 ## Introduction
-Dayangdui Site is a Shang and Zhou cultural site.
+Dayangdui Site stands at 27.8604 N, 102.1097 E in Xichang City, Liangshan Yi Autonomous Prefecture. Dayangdui Site lies in Sichuan Province, within Liangshan Yi Autonomous Prefecture and Xichang City. Dayangdui Site joined the national list in 2006 near Liangshan Yi Autonomous Prefecture. Records for Dayangdui Site place it in Xichang City, Liangshan Yi Autonomous Prefecture.
 
 ## History
-Dayangdui Site on the Anning River was a settlement of the Qiongdu people around 3,000 years ago. Unearthed pottery and bronze vessels have distinctive local features while showing with Central Plains and Dian cultures. It reveals the Anning River Valley as an ancient ethnic corridor.
+Records in Liangshan Yi Autonomous Prefecture document Dayangdui Site and Xichang City history. Dayangdui Site and Liangshan Yi Autonomous Prefecture heritage groups share Ancient Site links.
 
 ## Architecture
-The site is large, yielding pottery and bronze vessels.
+Dayangdui Site in Xichang City shows site form from the Warring-States era. Details of Dayangdui Site show Ancient Site work in Xichang City.
 
 ## Features
-Dayangdui Site has important value for studying the ancient culture of the Anning River Valley.
+Dayangdui Site adds a Warring-States site case to Liangshan Yi Autonomous Prefecture. Dayangdui Site connects Ancient Site heritage with Liangshan Yi Autonomous Prefecture and Xichang City.

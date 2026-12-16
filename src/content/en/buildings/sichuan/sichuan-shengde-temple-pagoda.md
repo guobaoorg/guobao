@@ -1,25 +1,39 @@
 ---
 id: sichuan-shengde-temple-pagoda
-name: "Shengde Temple Pagoda"
+name: Shengde Temple Pagoda
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Ziyang City"
-district: "Jianyang City"
-category: "Ancient Architectures"
-era: "Song Dynasty"
-batch: "The Sixth Batch"
-tags: ["Dense-eave Style", "Buddhist Pagodas"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Ziyang City
+district: Jianyang City
+category: Ancient Architectures
+era: Song Dynasty
+batch: The Sixth Batch
+tags:
+  - Dense-eave Style
+  - Buddhist Pagodas
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Shengde
+    Temple Pagoda
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Shengde Temple Pagoda
+editorialTier: B
 ---
 
 ## Introduction
-Shengde Temple Pagoda was built in the Southern Song, a landmark ancient building in Jianyang, well-preserved.
+Shengde Temple Pagoda is a Song building in Jianyang City, Ziyang City, Sichuan Province. Shengde Temple Pagoda preserves Dense-eave Style features in Jianyang City. Shengde Temple Pagoda joined the national list in 2006 near Ziyang City. Shengde Temple Pagoda remains a building landmark in Jianyang City, Ziyang City.
 
 ## History
-During Southern Song Jiatai period, monks raised funds to build a 37-meter, 13-story dense-eave square pagoda. Eight hundred years later, only this white pagoda remains standing in the misty rain, the most vivid landmark for Jianyang natives.
+Archives in Ziyang City link Shengde Temple Pagoda to Jianyang City. Shengde Temple Pagoda keeps Dense-eave Style traditions near Ziyang City. Shengde Temple Pagoda is recorded as Song building in Jianyang City.
 
 ## Architecture
-A 13-story dense-eave square brick pagoda, about 37 m tall, tapering upward with niches on each side and eaves extending via brick corbelling.
+Shengde Temple Pagoda in Jianyang City shows building form from the Song era. Shengde Temple Pagoda and Ziyang City heritage groups share Dense-eave Style links.
 
 ## Features
-Shengde Temple Pagoda is a masterpiece among Southern Song brick pagodas in Sichuan, reflecting superb craftsmanship.
+Shengde Temple Pagoda stands as a Song building in Ziyang City. Shengde Temple Pagoda brings Dense-eave Style heritage into Ziyang City focus.

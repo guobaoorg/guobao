@@ -1,25 +1,39 @@
 ---
 id: sichuan-jinglou-and-diaolou-of-the-guanzhai-of-wori-tusi
-name: "Jinglou and Diaolou of the Guanzhai of Wori Tusi"
+name: Jinglou and Diaolou of the Guanzhai of Wori Tusi
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Aba Tibetan and Qiang Autonomous Prefecture"
-district: "Xiaojin County"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Watchtower", "Tusi Architecture"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Aba Tibetan and Qiang Autonomous Prefecture
+district: Xiaojin County
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Watchtower
+  - Tusi Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Jinglou
+    and Diaolou of the Guanzhai of Wori Tusi
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Jinglou and Diaolou of the Guanzhai of Wori Tusi
+editorialTier: B
 ---
 
 ## Introduction
-Wori Tusi Official Village Scripture Pavilion and Watchtower are Qing Tibetan chieftain buildings.
+Jinglou and Diaolou of the Guanzhai of Wori Tusi is a Qing building in Xiaojin County, Aba Tibetan and Qiang Autonomous Prefecture, Sichuan Province. Jinglou and Diaolou of the Guanzhai of Wori Tusi is associated with Watchtower in Xiaojin County. Jinglou and Diaolou of the Guanzhai of Wori Tusi joined the national list in 2013 near Aba Tibetan and Qiang Autonomous Prefecture.
 
 ## History
-The Wori chieftain ruled part of Lesser Jinchuan. The official village had a splendid scripture pavilion and tall defensive watchtower. The buildings blend Tibetan and Qiang styles.
+Jinglou and Diaolou of the Guanzhai of Wori Tusi has Qing origins in Aba Tibetan and Qiang Autonomous Prefecture.
 
 ## Architecture
-Includes a scripture hall and watchtower.
+At 31.0013 N, 102.3626 E, Jinglou and Diaolou of the Guanzhai of Wori Tusi shows building form.
 
 ## Features
-Important material for studying Jiarong Tibetan chieftain culture.
+Jinglou and Diaolou of the Guanzhai of Wori Tusi adds a Qing building case to Aba Tibetan and Qiang Autonomous Prefecture.

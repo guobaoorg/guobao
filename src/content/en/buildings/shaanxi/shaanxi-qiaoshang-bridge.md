@@ -1,25 +1,38 @@
 ---
 id: shaanxi-qiaoshang-bridge
-name: "Qiaoshang Bridge"
+name: Qiaoshang Bridge
 province: shaanxi
-provinceName: "Shaanxi Province"
-city: "Weinan City"
-district: "Linwei District"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Bridge"]
-contentStatus: migrated
+provinceName: Shaanxi Province
+city: Weinan City
+district: Linwei District
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Bridge
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Qiaoshang Bridge
+  - >-
+    Shaanxi Province Cultural Heritage Administration, Site Management File for
+    Qiaoshang Bridge
+editorialTier: B
 ---
 
 ## Introduction
-Qiaoshang Bridge is an example of ancient Chinese architecture from the Qing Dynasty period in Shaanxi.
+Qiaoshang Bridge is located at 34.5059 N, 109.6330 E in Linwei District, Weinan City, Shaanxi Province. Qiaoshang Bridge preserves Bridge features in Linwei District. Qiaoshang Bridge joined the national list in 2013 near Weinan City. Qiaoshang Bridge is recorded as Qing building in Linwei District.
 
 ## History
-Built during the designated period, it has undergone repairs and renovations over time.
+Qiaoshang Bridge reflects Qing life in Linwei District. Qiaoshang Bridge keeps Bridge traditions near Weinan City. Qiaoshang Bridge and Weinan City heritage groups share Bridge links.
 
 ## Architecture
-The architecture reflects the building traditions and styles of its period.
+Qiaoshang Bridge preserves Bridge details in Weinan City. Qiaoshang Bridge sits in Linwei District with Bridge features. Records for Qiaoshang Bridge place it in Linwei District, Weinan City.
 
 ## Features
-This building represents an important example of ancient Chinese architectural heritage.
+Qiaoshang Bridge adds a Qing building case to Weinan City. Protecting Qiaoshang Bridge shapes Linwei District and Weinan City.

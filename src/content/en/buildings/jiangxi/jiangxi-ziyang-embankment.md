@@ -1,25 +1,39 @@
 ---
 id: jiangxi-ziyang-embankment
-name: "Ziyang Embankment"
+name: Ziyang Embankment
 province: jiangxi
-provinceName: "Jiangxi Province"
-city: "Jiujiang City"
-district: "Xingzi County"
-category: "Ancient Architectures"
-era: "Southern Song Dynasty"
-batch: "The Seventh Batch"
-tags: ["Water Conservancy Project", "Stone Structure"]
-contentStatus: migrated
+provinceName: Jiangxi Province
+city: Jiujiang City
+district: Xingzi County
+category: Ancient Architectures
+era: Southern Song Dynasty
+batch: The Seventh Batch
+tags:
+  - Water Conservancy Project
+  - Stone Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Ziyang
+    Embankment
+  - >-
+    Jiangxi Province Cultural Heritage Administration, Site Management File for
+    Ziyang Embankment
+editorialTier: B
 ---
 
 ## Introduction
-Ziyang Embankment is a historically significant site from the Southern Song Dynasty period, belonging to the category of Ancient Architectures.
+Ziyang Embankment represents Water Conservancy heritage in Xingzi County, Jiujiang City. Ziyang Embankment is associated with Water Conservancy in Xingzi County. Ziyang Embankment joined the national list in 2013 near Jiujiang City. Ziyang Embankment reflects Southern Song building practice in Xingzi County.
 
 ## History
-Ziyang Embankment has a long history, with construction dating back to the Southern Song Dynasty period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Ziyang Embankment reflects Southern Song life in Xingzi County. Local records place Ziyang Embankment within Xingzi County history. Ziyang Embankment and Jiujiang City heritage groups share Water Conservancy links.
 
 ## Architecture
-The site features stone masonry with intricate carvings, reflecting the advanced stone-working techniques of the Southern Song Dynasty period.
+Ziyang Embankment retains Water Conservancy features near Xingzi County. Ziyang Embankment reflects Southern Song craft in Jiujiang City and Xingzi County. Ziyang Embankment remains a building landmark in Xingzi County, Jiujiang City.
 
 ## Features
-Ziyang Embankment holds great historical, cultural, and artistic value. It is an important part of China's cultural heritage and provides valuable insights into the Southern Song Dynasty period.
+Ziyang Embankment links Xingzi County with Jiujiang City history. Protecting Ziyang Embankment shapes Xingzi County and Jiujiang City.

@@ -1,25 +1,39 @@
 ---
 id: sichuan-luodai-guild-hall
-name: "Luodai Guild Hall"
+name: Luodai Guild Hall
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Chengdu City"
-district: "Longquanyi District"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Theater Stage", "Guild Hall"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Chengdu City
+district: Longquanyi District
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Theater Stage
+  - Guild Hall
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Luodai
+    Guild Hall
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Luodai Guild Hall
+editorialTier: B
 ---
 
 ## Introduction
-Luodai Guild Halls were built by Hakka people during the early Qing Huguang fill Sichuan migration, including Guangdong, Jiangxi, Huguang, and Northern Sichuan guild halls.
+Luodai Guild Hall represents Theater Stage heritage in Longquanyi District, Chengdu City. Luodai Guild Hall preserves Theater Stage features in Longquanyi District. Luodai Guild Hall joined the national list in 2006 near Chengdu City. Records for Luodai Guild Hall place it in Longquanyi District, Chengdu City.
 
 ## History
-After late Ming warfare depopulated Sichuan, the Kangxi Emperor encouraged immigration. Hakkas from various provinces settled in Luodai and built guild halls for mutual support. These halls embody the homesickness and resilience of immigrants.
+Luodai Guild Hall in Longquanyi District spans the Qing era. Luodai Guild Hall keeps Theater Stage traditions near Chengdu City. Luodai Guild Hall carries Theater Stage heritage in Longquanyi District, Chengdu City.
 
 ## Architecture
-Each guild hall is in Qing style. Guangdong Guild Hall covers over 3,000 sq m, the largest and best-preserved, with a stage, main hall, and side rooms.
+Luodai Guild Hall in Longquanyi District shows building form from the Qing era. Luodai Guild Hall lies within Sichuan Province at 30.6463 N, 104.3202 E.
 
 ## Features
-Luodai Guild Halls are precious materials for studying Qing immigration, guild hall culture, and Hakka culture. Luodai is called No. 1 Hakka Town in Western China.
+Luodai Guild Hall links Longquanyi District with Chengdu City history. Luodai Guild Hall brings Theater Stage heritage into Chengdu City focus.

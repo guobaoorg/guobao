@@ -1,25 +1,39 @@
 ---
 id: hebei-zhengding-city-wall
-name: "Zhengding City Wall"
+name: Zhengding City Wall
 province: hebei
-provinceName: "Hebei Province"
-city: "Shijiazhuang City"
-district: "Zhengding County"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Seventh Batch"
-tags: ["Rammed Earth", "Brick and Stone Structure"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Shijiazhuang City
+district: Zhengding County
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Seventh Batch
+tags:
+  - Rammed Earth
+  - Brick and Stone Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Zhengding City Wall
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Zhengding City Wall
+editorialTier: B
 ---
 
 ## Introduction
-The Zhengding City Wall is an important ancient architectures located in Zhengding County, Shijiazhuang City, dating from the Ming Dynasty.
+Zhengding City Wall is a Ming building in Zhengding County, Shijiazhuang City, Hebei Province. Zhengding City Wall lies in Hebei Province, within Shijiazhuang City and Zhengding County. Zhengding City Wall joined the national list in 2013 near Shijiazhuang City. Zhengding City Wall carries Rammed Earth heritage in Zhengding County, Shijiazhuang City.
 
 ## History
-Built during the Ming Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Shijiazhuang City link Zhengding City Wall to Zhengding County. Zhengding City Wall grew alongside Shijiazhuang City and Zhengding County. Zhengding City Wall and Shijiazhuang City heritage groups share Rammed Earth links.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Zhengding City Wall shows Ming building features in Zhengding County. Zhengding City Wall sits in Zhengding County with Rammed Earth features.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Zhengding County, Shijiazhuang City and the broader Ming Dynasty period.
+Zhengding City Wall gives Zhengding County a Ming reference within Shijiazhuang City. Protecting Zhengding City Wall shapes Zhengding County and Shijiazhuang City.

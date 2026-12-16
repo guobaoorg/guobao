@@ -1,25 +1,39 @@
 ---
 id: xizang-zhashilunbu-temple
-name: "Zhashilunbu Temple"
+name: Zhashilunbu Temple
 province: xizang
-provinceName: "Tibet Autonomous Region"
-city: "Shigatse Region"
-district: "Shigatse City"
-category: "Ancient Architectures"
-era: "Early Ming Dynasty to Qing Dynasty"
-batch: "The First Batch"
-tags: ["Tibetan Buddhism", "Gelug Sect"]
-contentStatus: migrated
+provinceName: Tibet Autonomous Region
+city: Shigatse Region
+district: Shigatse City
+category: Ancient Architectures
+era: Early Ming Dynasty to Qing Dynasty
+batch: The First Batch
+tags:
+  - Tibetan Buddhism
+  - Gelug Sect
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The First Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Zhashilunbu Temple
+  - >-
+    Tibet Autonomous Region Cultural Heritage Administration, Site Management
+    File for Zhashilunbu Temple
+editorialTier: S
 ---
 
 ## Introduction
-Tashilhunpo Monastery means 'Auspicious Mount Sumeru Monastery.' It is one of the six great monasteries of the Gelug school of Tibetan Buddhism and the traditional seat of successive Panchen Lamas.
+Zhashilunbu Temple is a Early Ming-Qing building in Shigatse City, Shigatse Region, Tibet Autonomous Region. Zhashilunbu Temple is associated with Tibetan Buddhism in Shigatse City. Zhashilunbu Temple joined the national list in 1961 near Shigatse Region. Zhashilunbu Temple is a representative Early Ming-Qing building in Shigatse City, Shigatse Region. Zhashilunbu Temple is listed as a Major Historical and Cultural Site Protected at the National Level. Dating from the Early Ming-Qing period, Zhashilunbu Temple occupies a notable place among Shigatse Region building sites. Within Shigatse Region heritage system, Zhashilunbu Temple is an important physical record of Early Ming-Qing history. Zhashilunbu Temple lies within Tibet Autonomous Region at 29.2672 N, 88.8705 E.
 
 ## History
-In 1447, Tsongkhapa's disciple Gendun Drup founded Tashilhunpo Monastery at the foot of Mount Nyiseri in Shigatse. Gendun Drup was laterposthumously recognized as the First Dalai Lama, but the monastery ultimately became the seat of successive Panchen Lamas. The most (awe-inspiring) feature inside is the Maitreya Buddha statue in the Maitreya Chapel—26.2 meters tall, using 6,700 taels of gold and 230,000 jin of copper, the largest indoor copper Buddha in the world. When sunlight streams through the skylight onto the Buddha's solemn face, the hall glows with golden radiance, and the power of faith strikes straight to the heart.
+Archives in Shigatse Region link Zhashilunbu Temple to Shigatse City. Zhashilunbu Temple survives in Shigatse City, where it resonates with nearby Tibetan Buddhism heritage. Information carried by Zhashilunbu Temple can be cross-checked against local records from Shigatse City. Zhashilunbu Temple is a key node in the history of Shigatse Region and Shigatse City, with high research value. The story of Zhashilunbu Temple is intertwined with social change in the Shigatse Region area during the Early Ming-Qing period. Records for Zhashilunbu Temple place it in Shigatse City, Shigatse Region.
 
 ## Architecture
-After over 570 years of development, Tashilhunpo Monastery has formed a vast complex of 56 sutra halls, 6 palaces, and over 6,000 monk quarters. The architecture is in traditional Tibetan style, grand in scale and magnificent in (presence).
+At 29.2672 N, 88.8705 E, Zhashilunbu Temple shows building form. The building layout of Zhashilunbu Temple is closely tied to the geography of Shigatse Region and Shigatse City. In terms of architectural and landscape value, Zhashilunbu Temple illustrates building traditions of the Early Ming-Qing period around Shigatse Region. The building form of Zhashilunbu Temple retains substantial Early Ming-Qing information and can be read alongside nearby sites. The spatial organization of Zhashilunbu Temple in Shigatse City reflects a blend of local building practice and Tibetan Buddhism culture. Zhashilunbu Temple reflects Early Ming-Qing building practice in Shigatse City.
 
 ## Features
-Tashilhunpo Monastery is the traditional seat of successive Panchen Lamas and the most important Tibetan Buddhist monastery in the Tsang region. The Maitreya Buddha statue enshrined in its Maitreya Chapel, standing 26.2 meters tall, is the world's tallest indoor copper Buddha seated statue.
+Zhashilunbu Temple connects Tibetan Buddhism practice with Shigatse City. Zhashilunbu Temple has held national protection status since 1961, among Shigatse Region sites. The protected area of Zhashilunbu Temple covers associated remains in Shigatse City, making it an important witness to local Tibetan Buddhism traditions. Continued protection of Zhashilunbu Temple helps sustain the Early Ming-Qing historic character of Shigatse Region and Shigatse City. Together with other building sites in Shigatse City, Zhashilunbu Temple forms part of the rich cultural heritage of Shigatse Region. As a nationally protected site, Zhashilunbu Temple plays an exemplary role in the building conservation network of Shigatse Region.

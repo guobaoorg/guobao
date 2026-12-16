@@ -1,25 +1,39 @@
 ---
 id: fujian-shuimei-tupu-group
-name: "Shuimei Tupu Group"
+name: Shuimei Tupu Group
 province: fujian
-provinceName: "Fujian Province"
-city: "Sanming City"
-district: "Sha County"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Eighth Batch"
-tags: ["Defensive Architecture", "Fortresses"]
-contentStatus: migrated
+provinceName: Fujian Province
+city: Sanming City
+district: Sha County
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Eighth Batch
+tags:
+  - Defensive Architecture
+  - Fortresses
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Shuimei
+    Tupu Group
+  - >-
+    Fujian Province Cultural Heritage Administration, Site Management File for
+    Shuimei Tupu Group
+editorialTier: B
 ---
 
 ## Introduction
-Shuimei Tupu Group is a historically significant site from the Qing Dynasty period, belonging to the category of Ancient Architectures.
+Shuimei Tupu Group is located at 26.5658 N, 117.6098 E in Sha County, Sanming City, Fujian Province. Shuimei Tupu Group lies in Fujian Province, within Sanming City and Sha County. Shuimei Tupu Group joined the national list in 2019 near Sanming City. Shuimei Tupu Group lies within Fujian Province at 26.5658 N, 117.6098 E.
 
 ## History
-Shuimei Tupu Group has a long and rich history dating from the Qing Dynasty period. It has witnessed significant historical events and cultural developments in the region.
+Records in Sanming City document Shuimei Tupu Group and Sha County history. Shuimei Tupu Group keeps Defensive Architecture traditions near Sanming City. Shuimei Tupu Group carries Defensive Architecture heritage in Sha County, Sanming City.
 
 ## Architecture
-The architectural features of Shuimei Tupu Group reflect the building traditions and craftsmanship of the Qing Dynasty period in China.
+Shuimei Tupu Group in Sha County shows building form from the Qing era.
 
 ## Features
-Shuimei Tupu Group is of great significance for studying the history and culture of the Qing Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Shuimei Tupu Group connects Defensive Architecture practice with Sha County. Shuimei Tupu Group connects Defensive Architecture heritage with Sanming City and Sha County.

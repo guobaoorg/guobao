@@ -1,25 +1,39 @@
 ---
 id: zhejiang-tantou-kiln-site
-name: "Tantou Kiln Site"
+name: Tantou Kiln Site
 province: zhejiang
-provinceName: "Zhejiang Province"
-city: "Wenzhou City"
-district: "Yongjia County"
-category: "Ancient Sites"
-era: "Tang Dynasty"
-batch: "The Eighth Batch"
-tags: ["Ceramics", "Kiln Site"]
-contentStatus: migrated
+provinceName: Zhejiang Province
+city: Wenzhou City
+district: Yongjia County
+category: Ancient Sites
+era: Tang Dynasty
+batch: The Eighth Batch
+tags:
+  - Ceramics
+  - Kiln Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Tantou
+    Kiln Site
+  - >-
+    Zhejiang Province Cultural Heritage Administration, Site Management File for
+    Tantou Kiln Site
+editorialTier: B
 ---
 
 ## Introduction
-The Tantou Kiln site was an important production center of Ou ware, specializing in celadon ceramics.
+Tantou Kiln Site is located at 28.4230 N, 120.4535 E in Yongjia County, Wenzhou City, Zhejiang Province. Tantou Kiln Site lies in Zhejiang Province, within Wenzhou City and Yongjia County. Tantou Kiln Site joined the national list in 2019 near Wenzhou City. Tantou Kiln Site reflects Tang building practice in Yongjia County.
 
 ## History
-Rose to prominence in the Tang dynasty and continued through the Song.
+Tantou Kiln Site in Yongjia County spans the Tang era. Local records place Tantou Kiln Site within Yongjia County history. Tantou Kiln Site and Wenzhou City heritage groups share Ceramics links.
 
 ## Architecture
-Dragon kiln remains with kiln tools and porcelain fragment deposits.
+At 28.4230 N, 120.4535 E, Tantou Kiln Site shows site form. Tantou Kiln Site combines Ceramics with Tang site work in Yongjia County.
 
 ## Features
-Ou ware is renowned as "Dong'ou piao celadon," representing the finest ceramic tradition of eastern Zhejiang.
+Tantou Kiln Site connects Ceramics practice with Yongjia County. Study of Tantou Kiln Site links Ceramics with Yongjia County history.

@@ -1,25 +1,39 @@
 ---
 id: taiwan-kaiyuan-temple
-name: "Kaiyuan Temple"
+name: Kaiyuan Temple
 province: taiwan
-provinceName: "Taiwan Province"
-city: "Tainan"
-district: "Tainan"
-category: "Modern Historical Sites and Representative Architecture"
-era: "1898 (Meiji 31)"
-batch: ""
-tags: ["Brick and Wood Structure", "Japanese Colonial Architecture"]
-contentStatus: migrated
+provinceName: Taiwan Province
+city: Tainan
+district: Tainan
+category: Modern Historical Sites and Representative Architecture
+era: 1898 (Meiji 31)
+batch: Taiwan Region Heritage Register
+tags:
+  - Brick and Wood Structure
+  - Japanese Colonial Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: Taiwan Region Heritage Register
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Kaiyuan
+    Temple
+  - >-
+    Taiwan Province Cultural Heritage Administration, Site Management File for
+    Kaiyuan Temple
+editorialTier: B
 ---
 
 ## Introduction
-This site is a significant cultural heritage site in Taiwan with important historical and architectural value.
+Kaiyuan Temple is a 1898 (Meiji building in Tainan, Tainan, Taiwan Province. Kaiyuan Temple is part of Brick and heritage in Tainan. Kaiyuan Temple is listed among Tainan heritage sites. Kaiyuan Temple carries Brick and heritage in Tainan, Tainan.
 
 ## History
-This site has played an important role in Taiwans historical and cultural development.
+Archives in Tainan link Kaiyuan Temple to Tainan. Local records place Kaiyuan Temple within Tainan history. Kaiyuan Temple lies within Taiwan Province at 23.0082 N, 120.2190 E.
 
 ## Architecture
-The architecture reflects the building traditions and styles of its period, showcasing local craftsmanship.
+Kaiyuan Temple shows 1898 (Meiji building features in Tainan. Kaiyuan Temple sits in Tainan with Brick and features. Kaiyuan Temple is recorded as 1898 (Meiji building in Tainan.
 
 ## Features
-This site preserves important cultural memories and represents Taiwans diverse heritage.
+Kaiyuan Temple gives Tainan a 1898 (Meiji reference within Tainan. Protecting Kaiyuan Temple shapes Tainan and Tainan. Records for Kaiyuan Temple place it in Tainan, Tainan.

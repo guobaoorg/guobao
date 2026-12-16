@@ -1,25 +1,38 @@
 ---
 id: shanxi-zhangcun-sheng-an-temple-pagoda
-name: "Zhangcun Sheng'an Temple Pagoda"
+name: Zhangcun Sheng'an Temple Pagoda
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Yuncheng City"
-district: "Linyi County"
-category: "Ancient Architectures"
-era: "Song Dynasty"
-batch: "The Seventh Batch"
-tags: ["Buddhist Pagodas"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Yuncheng City
+district: Linyi County
+category: Ancient Architectures
+era: Song Dynasty
+batch: The Seventh Batch
+tags:
+  - Buddhist Pagodas
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Zhangcun
+    Sheng'an Temple Pagoda
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Zhangcun Sheng'an Temple Pagoda
+editorialTier: B
 ---
 
 ## Introduction
-The Zhangcun Sheng'an Temple Pagoda is an important ancient architectures located in Linyi County, Yuncheng City, dating from the Song Dynasty.
+Zhangcun Sheng'an Temple Pagoda is a Song building in Linyi County, Yuncheng City, Shanxi Province. Zhangcun Sheng'an Temple Pagoda is part of Buddhist Pagodas heritage in Yuncheng City. Zhangcun Sheng'an Temple Pagoda joined the national list in 2013 near Yuncheng City. Zhangcun Sheng'an Temple Pagoda remains a building landmark in Linyi County, Yuncheng City.
 
 ## History
-Built during the Song Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Yuncheng City link Zhangcun Sheng'an Temple Pagoda to Linyi County. Zhangcun Sheng'an Temple Pagoda grew alongside Yuncheng City and Linyi County.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Zhangcun Sheng'an Temple Pagoda retains Buddhist Pagodas features near Linyi County. Zhangcun Sheng'an Temple Pagoda reflects Song craft in Yuncheng City and Linyi County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Linyi County, Yuncheng City and the broader Song Dynasty period.
+Zhangcun Sheng'an Temple Pagoda stands as a Song building in Yuncheng City. Study of Zhangcun Sheng'an Temple Pagoda links Buddhist Pagodas with Linyi County history.

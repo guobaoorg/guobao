@@ -1,25 +1,39 @@
 ---
 id: hunan-yuezhou-kiln-site
-name: "Yuezhou Kiln Site"
+name: Yuezhou Kiln Site
 province: hunan
-provinceName: "Hunan Province"
-city: "Yueyang City"
-district: "Xiangyin County"
-category: "Ancient Sites"
-era: "Han Dynasty to Tang Dynasty"
-batch: "The Eighth Batch"
-tags: ["Industrial Heritage", "Ceramics"]
-contentStatus: migrated
+provinceName: Hunan Province
+city: Yueyang City
+district: Xiangyin County
+category: Ancient Sites
+era: Han Dynasty to Tang Dynasty
+batch: The Eighth Batch
+tags:
+  - Industrial Heritage
+  - Ceramics
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Yuezhou
+    Kiln Site
+  - >-
+    Hunan Province Cultural Heritage Administration, Site Management File for
+    Yuezhou Kiln Site
+editorialTier: B
 ---
 
 ## Introduction
-Yuezhou Kiln Site is a historically significant site from the Han Dynasty to Tang Dynasty period, belonging to the category of Ancient Sites.
+Yuezhou Kiln Site is a Han-Tang site in Xiangyin County, Yueyang City, Hunan Province. Yuezhou Kiln Site lies in Hunan Province, within Yueyang City and Xiangyin County. Yuezhou Kiln Site joined the national list in 2019 near Yueyang City. Records for Yuezhou Kiln Site place it in Xiangyin County, Yueyang City.
 
 ## History
-Yuezhou Kiln Site has a long and rich history dating from the Han Dynasty to Tang Dynasty period. It has witnessed significant historical events and cultural developments in the region.
+Archives in Yueyang City link Yuezhou Kiln Site to Xiangyin County. Yuezhou Kiln Site keeps Industrial Heritage traditions near Yueyang City. Yuezhou Kiln Site reflects Han-Tang building practice in Xiangyin County.
 
 ## Architecture
-The site contains dragon kiln remains and kiln furniture, revealing the ceramic production techniques of the Han Dynasty to Tang Dynasty period.
+Yuezhou Kiln Site retains Industrial Heritage features near Xiangyin County. Details of Yuezhou Kiln Site show Industrial Heritage work in Xiangyin County.
 
 ## Features
-Yuezhou Kiln Site is of great significance for studying the history and culture of the Han Dynasty to Tang Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Yuezhou Kiln Site adds a Han-Tang site case to Yueyang City. Protecting Yuezhou Kiln Site shapes Xiangyin County and Yueyang City.

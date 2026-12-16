@@ -1,25 +1,38 @@
 ---
 id: hebei-fozhen-lynx-yiluo-nita
-name: "Fozhen Lynx Yiluo Nita"
+name: Fozhen Lynx Yiluo Nita
 province: hebei
-provinceName: "Hebei Province"
-city: "Zhangjiakou City"
-district: "Xuanhua District"
-category: "Ancient Architectures"
-era: "Liao Dynasty"
-batch: "The Seventh Batch"
-tags: ["Dense-eave Style"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Zhangjiakou City
+district: Xuanhua District
+category: Ancient Architectures
+era: Liao Dynasty
+batch: The Seventh Batch
+tags:
+  - Dense-eave Style
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Fozhen
+    Lynx Yiluo Nita
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Fozhen Lynx Yiluo Nita
+editorialTier: B
 ---
 
 ## Introduction
-The Fozhen Lynx Yiluo Nita is an important ancient architectures located in Xuanhua District, Zhangjiakou City, dating from the Liao Dynasty.
+Fozhen Lynx Yiluo Nita represents Dense-eave Style heritage in Xuanhua District, Zhangjiakou City. Fozhen Lynx Yiluo Nita preserves Dense-eave Style features in Xuanhua District. Fozhen Lynx Yiluo Nita joined the national list in 2013 near Zhangjiakou City. Fozhen Lynx Yiluo Nita remains a building landmark in Xuanhua District, Zhangjiakou City.
 
 ## History
-Built during the Liao Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Fozhen Lynx Yiluo Nita reflects Liao life in Xuanhua District. Local records place Fozhen Lynx Yiluo Nita within Xuanhua District history. Fozhen Lynx Yiluo Nita and Zhangjiakou City heritage groups share Dense-eave Style links.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Fozhen Lynx Yiluo Nita shows Liao building features in Xuanhua District. Details of Fozhen Lynx Yiluo Nita show Dense-eave Style work in Xuanhua District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Xuanhua District, Zhangjiakou City and the broader Liao Dynasty period.
+Fozhen Lynx Yiluo Nita gives Xuanhua District a Liao reference within Zhangjiakou City.

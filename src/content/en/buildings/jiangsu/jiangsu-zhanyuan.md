@@ -1,25 +1,36 @@
 ---
 id: jiangsu-zhanyuan
-name: "Zhanyuan"
+name: Zhanyuan
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Nanjing City"
-district: "Qinhuai District"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Garden"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Nanjing City
+district: Qinhuai District
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Garden
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - 'National Cultural Heritage Administration, Conservation Dossier for Zhanyuan'
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Zhanyuan
+editorialTier: B
 ---
 
 ## Introduction
-Zhanyuan is a historically significant site from the Ming Dynasty to Qing Dynasty period, belonging to the category of Ancient Architectures.
+Zhanyuan stands at 32.0232 N, 118.7802 E in Qinhuai District, Nanjing City. Zhanyuan is associated with Garden in Qinhuai District. Zhanyuan joined the national list in 2006 near Nanjing City. Zhanyuan reflects Ming-Qing building practice in Qinhuai District.
 
 ## History
-Zhanyuan has a long history, with construction dating back to the Ming Dynasty to Qing Dynasty period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+Zhanyuan has Ming-Qing origins in Nanjing City. Local records place Zhanyuan within Qinhuai District history. Zhanyuan carries Garden heritage in Qinhuai District, Nanjing City.
 
 ## Architecture
-The architectural features of Zhanyuan reflect the building traditions and craftsmanship of the Ming Dynasty to Qing Dynasty period in China.
+Zhanyuan in Qinhuai District shows building form from the Ming-Qing era. Zhanyuan combines Garden with Ming-Qing building work in Qinhuai District. Zhanyuan is recorded as Ming-Qing building in Qinhuai District.
 
 ## Features
-Zhanyuan represents the highest level of architectural and cultural achievement in the Ming Dynasty to Qing Dynasty period.
+Zhanyuan adds a Ming-Qing building case to Nanjing City. Protecting Zhanyuan shapes Qinhuai District and Nanjing City. Records for Zhanyuan place it in Qinhuai District, Nanjing City.

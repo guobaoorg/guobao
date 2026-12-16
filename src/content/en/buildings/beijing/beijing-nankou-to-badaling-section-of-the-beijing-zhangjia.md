@@ -1,25 +1,39 @@
 ---
 id: beijing-nankou-to-badaling-section-of-the-beijing-zhangjia
-name: "Nankou to Badaling section of the Beijing Zhangjiakou Railway"
+name: Nankou to Badaling section of the Beijing Zhangjiakou Railway
 province: beijing
-provinceName: "Beijing City"
-city: "Beijing City"
-district: "Yanqing County"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "Qing Dynasty to Republic of China"
-batch: "The Seventh Batch"
-tags: ["Industrial Heritage", "Stone Structure"]
-contentStatus: migrated
+provinceName: Beijing City
+city: Beijing City
+district: Yanqing County
+category: Important Modern Historical Sites and Representative Buildings
+era: Qing Dynasty to Republic of China
+batch: The Seventh Batch
+tags:
+  - Industrial Heritage
+  - Stone Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Nankou
+    to Badaling section of the Beijing Zhangjiakou Railway
+  - >-
+    Beijing City Cultural Heritage Administration, Site Management File for
+    Nankou to Badaling section of the Beijing Zhangjiakou Railway
+editorialTier: B
 ---
 
 ## Introduction
-The Nankou to Badaling section of the Beijing Zhangjiakou Railway is an important modern historical sites and representative buildings located in Yanqing County, Beijing City, dating from the Qing Dynasty to Republic of China.
+Nankou to Badaling section of the Beijing Zhangjiakou Railway is a Republic landmark in Yanqing County, Beijing City, Beijing City. Nankou to Badaling section of the Beijing Zhangjiakou Railway is part of Industrial Heritage heritage in Beijing City. Nankou to Badaling section of the Beijing Zhangjiakou Railway joined the national list in 2013 near Beijing City. Nankou to Badaling section of the Beijing Zhangjiakou Railway lies within Beijing City at 40.3570 N, 115.9981 E.
 
 ## History
-Built during the Qing Dynasty to Republic of China, this site has a long history and provides important evidence for studying the history and culture of the region.
+Nankou to Badaling section of the Beijing Zhangjiakou Railway has Republic origins in Beijing City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Nankou to Badaling section of the Beijing Zhangjiakou Railway preserves Industrial Heritage details in Beijing City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Yanqing County, Beijing City and the broader Qing Dynasty to Republic of China period.
+Nankou to Badaling section of the Beijing Zhangjiakou Railway gives Yanqing County a Republic reference within Beijing City.

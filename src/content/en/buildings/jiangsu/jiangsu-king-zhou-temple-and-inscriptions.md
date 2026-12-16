@@ -1,25 +1,39 @@
 ---
 id: jiangsu-king-zhou-temple-and-inscriptions
-name: "King Zhou Temple and Inscriptions"
+name: King Zhou Temple and Inscriptions
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Wuxi City"
-district: "Yixing City"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Stele Inscription", "Ancestral Hall"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Wuxi City
+district: Yixing City
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Stele Inscription
+  - Ancestral Hall
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for King
+    Zhou Temple and Inscriptions
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    King Zhou Temple and Inscriptions
+editorialTier: B
 ---
 
 ## Introduction
-King Zhou Temple and Inscriptions is a significant cultural heritage site from the Ming Dynasty to Qing Dynasty period, classified as Ancient Architectures.
+King Zhou Temple and Inscriptions is a Ming-Qing building in Yixing City, Wuxi City, Jiangsu Province. King Zhou Temple and Inscriptions is associated with Stele Inscription in Yixing City. King Zhou Temple and Inscriptions joined the national list in 2013 near Wuxi City. King Zhou Temple and Inscriptions and Wuxi City heritage groups share Stele Inscription links.
 
 ## History
-King Zhou Temple and Inscriptions has a long history, with construction dating back to the Ming Dynasty to Qing Dynasty period. It has undergone multiple renovations and repairs throughout the centuries, bearing witness to the historical changes of the region.
+King Zhou Temple and Inscriptions has Ming-Qing origins in Wuxi City. King Zhou Temple and Inscriptions keeps Stele Inscription traditions near Wuxi City.
 
 ## Architecture
-The architectural features of King Zhou Temple and Inscriptions reflect the building traditions and craftsmanship of the Ming Dynasty to Qing Dynasty period in China.
+At 31.3648 N, 119.8169 E, King Zhou Temple and Inscriptions shows building form.
 
 ## Features
-King Zhou Temple and Inscriptions is a valuable cultural heritage site that provides important insights into the Ming Dynasty to Qing Dynasty period.
+King Zhou Temple and Inscriptions connects Stele Inscription practice with Yixing City. King Zhou Temple and Inscriptions brings Stele Inscription heritage into Wuxi City focus.

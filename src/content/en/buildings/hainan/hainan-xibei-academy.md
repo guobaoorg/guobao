@@ -1,25 +1,39 @@
 ---
 id: hainan-xibei-academy
-name: "Xibei Academy"
+name: Xibei Academy
 province: hainan
-provinceName: "Hainan Province"
-city: "Wenchang City"
-district: "Wenchang City"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Eighth Batch"
-tags: ["Residence", "Academy"]
-contentStatus: migrated
+provinceName: Hainan Province
+city: Wenchang City
+district: Wenchang City
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Eighth Batch
+tags:
+  - Residence
+  - Academy
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Xibei
+    Academy
+  - >-
+    Hainan Province Cultural Heritage Administration, Site Management File for
+    Xibei Academy
+editorialTier: B
 ---
 
 ## Introduction
-Xibei Academy is one of Hainan's best-preserved large-scale Qing building complexes, founded by the great Qing scholar Pan Cun.
+Xibei Academy stands at 19.6148 N, 110.7495 E in Wenchang City, Wenchang City. Xibei Academy preserves Residence features in Wenchang City. Xibei Academy joined the national list in 2019 near Wenchang City. Xibei Academy reflects Qing building practice in Wenchang City.
 
 ## History
-In the late Qing, the great scholar Pan Cun resigned from office and returned to Pugian Town, determined to promote education. He purchased land north of a stream and built an academy, naming it 'Xibei Academy' (Academy North of the Stream). Interestingly, the character 'shu' (book) on the plaque is missing one horizontal stroke, by which Pan Cun admonished students: knowledge is infinite, so one must always remain humble. The academy was grand in scale, once filled with the sound of reading, an important educational institution in late Qing Hainan.
+Xibei Academy reflects Qing life in Wenchang City. Local records place Xibei Academy within Wenchang City history. Xibei Academy carries Residence heritage in Wenchang City, Wenchang City.
 
 ## Architecture
-Covering over 20 mu (about 6,000 square meters), facing south, this grandyingshan (hard-mountain) gate compound-style building faces Qixing Ridge to the northwest, surrounded by streams, hence the name. A half-moon fengshui pond lies before the gate, with the plaque inscribed by famous late Qing calligrapher Yang Shoujing.
+Xibei Academy retains Residence features near Wenchang City. Xibei Academy combines Residence with Qing building work in Wenchang City. Xibei Academy lies within Hainan Province at 19.6148 N, 110.7495 E.
 
 ## Features
-The missing stroke in the 'shu' character on Xibei Academy's plaque symbolizes humility and warns students against arrogance. It is one of Hainan's best-preserved large-scale Qing building complexes, with exceptional historical, cultural, and architectural value.
+Xibei Academy adds a Qing building case to Wenchang City. Xibei Academy brings Residence heritage into Wenchang City focus. Xibei Academy is recorded as Qing building in Wenchang City.

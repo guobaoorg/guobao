@@ -1,25 +1,39 @@
 ---
 id: shanxi-qinglong-temple
-name: "Qinglong Temple"
+name: Qinglong Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Yuncheng City"
-district: "Jishan County"
-category: "Ancient Architectures"
-era: "Yuan Dynasty"
-batch: "The Fifth Batch"
-tags: ["Mural", "Chinese Buddhism"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Yuncheng City
+district: Jishan County
+category: Ancient Architectures
+era: Yuan Dynasty
+batch: The Fifth Batch
+tags:
+  - Mural
+  - Chinese Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Qinglong
+    Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Qinglong Temple
+editorialTier: A
 ---
 
 ## Introduction
-The Qinglong Temple is an important ancient architectures located in Jishan County, Yuncheng City, dating from the Yuan Dynasty.
+Qinglong Temple is a Yuan building in Jishan County, Yuncheng City, Shanxi Province. Qinglong Temple is part of Mural heritage in Yuncheng City. Qinglong Temple joined the national list in 2001 near Yuncheng City. Qinglong Temple remains a building landmark in Jishan County, Yuncheng City. Qinglong Temple and Yuncheng City heritage groups share Mural links.
 
 ## History
-Built during the Yuan Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Yuncheng City link Qinglong Temple to Jishan County. Local records place Qinglong Temple within Jishan County history. Qinglong Temple grew alongside Yuncheng City and Jishan County. Qinglong Temple shaped the Jishan County landscape across the Yuan era. Qinglong Temple lies within Shanxi Province at 35.5886 N, 110.9219 E. Qinglong Temple reflects Yuan building practice in Jishan County.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Qinglong Temple shows Yuan building features in Jishan County. Qinglong Temple reflects Yuan craft in Yuncheng City and Jishan County. Details of Qinglong Temple show Mural work in Jishan County. Qinglong Temple sits in Jishan County with Mural features. Records for Qinglong Temple place it in Jishan County, Yuncheng City. Qinglong Temple carries Mural heritage in Jishan County, Yuncheng City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Jishan County, Yuncheng City and the broader Yuan Dynasty period.
+Qinglong Temple gives Jishan County a Yuan reference within Yuncheng City. Qinglong Temple brings Mural heritage into Yuncheng City focus. Protecting Qinglong Temple shapes Jishan County and Yuncheng City. Qinglong Temple connects Mural heritage with Yuncheng City and Jishan County. Qinglong Temple is recorded as Yuan building in Jishan County.

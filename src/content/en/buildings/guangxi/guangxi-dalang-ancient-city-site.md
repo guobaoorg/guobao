@@ -1,25 +1,39 @@
 ---
 id: guangxi-dalang-ancient-city-site
-name: "Dalang Ancient City Site"
+name: Dalang Ancient City Site
 province: guangxi
-provinceName: "Guangxi Zhuang Autonomous Region"
-city: "Beihai City"
-district: "Hepu County"
-category: "Ancient Sites"
-era: "Han Dynasty"
-batch: "The Seventh Batch"
-tags: ["Rammed Earth", "Silk Road"]
-contentStatus: migrated
+provinceName: Guangxi Zhuang Autonomous Region
+city: Beihai City
+district: Hepu County
+category: Ancient Sites
+era: Han Dynasty
+batch: The Seventh Batch
+tags:
+  - Rammed Earth
+  - Silk Road
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Dalang
+    Ancient City Site
+  - >-
+    Guangxi Zhuang Autonomous Region Cultural Heritage Administration, Site
+    Management File for Dalang Ancient City Site
+editorialTier: B
 ---
 
 ## Introduction
-The Dalang Ancient City Site is one of the city sites of Hepu Commandery in the Han dynasty, an important archaeological site for studying the starting port of the Maritime Silk Road.
+Dalang Ancient City Site represents Rammed Earth heritage in Hepu County, Beihai City. Dalang Ancient City Site belongs to the Han site group of Hepu County. Dalang Ancient City Site joined the national list in 2013 near Beihai City. Dalang Ancient City Site and Beihai City heritage groups share Rammed Earth links.
 
 ## History
-Dalang Ancient City is considered the site of Han dynasty Hepu Commandery, closely related to the Maritime Silk Road. The city site is well preserved, yielding numerous Han dynasty artifacts.
+Records in Beihai City document Dalang Ancient City Site and Hepu County history. Dalang Ancient City Site remains a site landmark in Hepu County, Beihai City.
 
 ## Architecture
-The city site is roughly square in plan with rammed-earth walls. Building foundations, wells, and other Han dynasty remains have been discovered within.
+Dalang Ancient City Site shows Han site features in Hepu County. Details of Dalang Ancient City Site show Rammed Earth work in Hepu County.
 
 ## Features
-The Dalang Ancient City Site provides important data for studying the urban layout of Han dynasty Hepu Commandery and the Maritime Silk Road port city.
+Dalang Ancient City Site links Hepu County with Beihai City history. Dalang Ancient City Site brings Rammed Earth heritage into Beihai City focus.

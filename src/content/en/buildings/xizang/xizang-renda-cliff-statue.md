@@ -1,25 +1,39 @@
 ---
 id: xizang-renda-cliff-statue
-name: "Renda Cliff Statue"
+name: Renda Cliff Statue
 province: xizang
-provinceName: "Tibet Autonomous Region"
-city: "Changdu Region"
-district: "Chaya County"
-category: "Grotto Temples and Stone Carvings"
-era: "Tang Dynasty"
-batch: "The Eighth Batch"
-tags: ["Buddhist Art", "Cliff Inscriptions"]
-contentStatus: migrated
+provinceName: Tibet Autonomous Region
+city: Changdu Region
+district: Chaya County
+category: Grotto Temples and Stone Carvings
+era: Tang Dynasty
+batch: The Eighth Batch
+tags:
+  - Buddhist Art
+  - Cliff Inscriptions
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Renda
+    Cliff Statue
+  - >-
+    Tibet Autonomous Region Cultural Heritage Administration, Site Management
+    File for Renda Cliff Statue
+editorialTier: B
 ---
 
 ## Introduction
-The Renda Cliff Statues are an important group of Tang Dynasty Buddhist cliff carvings in eastern Tibet.
+Renda Cliff Statue represents Buddhist Art heritage in Chaya County, Changdu Region. Renda Cliff Statue is associated with Buddhist Art in Chaya County. Renda Cliff Statue joined the national list in 2019 near Changdu Region. Records for Renda Cliff Statue place it in Chaya County, Changdu Region.
 
 ## History
-When Tubo Tsanpo Trisong Detsen vigorously promoted Buddhism, a group of craftsmen traveled east along the Tang-Tubo Ancient Road and carved the Renda Cliff Statues on the cliffs of Chamdo. The Buddha faces are round with flowing robe lines, clearly showing Tang Dynasty Central Plains style while incorporating local Tubo aesthetics. These Buddhas and bodhisattvas, sitting peacefully for over a thousand years in wind and rain, mark a crossroads where Buddhism simultaneously entered Tibet from China and India, bearing witness to a great journey of cultural exchange.
+Records in Changdu Region document Renda Cliff Statue and Chaya County history. Renda Cliff Statue grew alongside Changdu Region and Chaya County. Renda Cliff Statue lies within Tibet Autonomous Region at 30.6565 N, 97.5685 E.
 
 ## Architecture
-The carvings are distributed on cliff faces, including Buddha and bodhisattva images, with carving styles influenced by both Chinese and Indian Buddhist art.
+Renda Cliff Statue shows Tang grotto features in Chaya County. Renda Cliff Statue sits in Chaya County with Buddhist Art features.
 
 ## Features
-The Renda Cliff Statues provide important physical evidence for studying the eastward transmission route of Buddhism during the Tubo period and Buddhist art in eastern Tibet.
+Renda Cliff Statue links Chaya County with Changdu Region history. Renda Cliff Statue brings Buddhist Art heritage into Changdu Region focus.

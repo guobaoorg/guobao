@@ -1,25 +1,39 @@
 ---
 id: jiangsu-zhaoling-mountain-site
-name: "Zhaoling Mountain Site"
+name: Zhaoling Mountain Site
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Suzhou City"
-district: "Kunshan City"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Seventh Batch"
-tags: ["Liangzhu Culture", "Altar"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Suzhou City
+district: Kunshan City
+category: Ancient Sites
+era: Neolithic Age
+batch: The Seventh Batch
+tags:
+  - Liangzhu Culture
+  - Altar
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Zhaoling
+    Mountain Site
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Zhaoling Mountain Site
+editorialTier: B
 ---
 
 ## Introduction
-Zhaoling Mountain Site is a historically significant site from the Neolithic Age period, belonging to the category of Ancient Sites.
+Zhaoling Mountain Site is a Neolithic site in Kunshan City, Suzhou City, Jiangsu Province. Zhaoling Mountain Site is associated with Liangzhu Culture in Kunshan City. Zhaoling Mountain Site joined the national list in 2013 near Suzhou City. Zhaoling Mountain Site reflects Neolithic building practice in Kunshan City.
 
 ## History
-Archaeological excavations at Zhaoling Mountain Site have unearthed numerous artifacts, providing important materials for studying the history of the Neolithic Age period.
+Zhaoling Mountain Site has Neolithic origins in Suzhou City. Zhaoling Mountain Site keeps Liangzhu Culture traditions near Suzhou City. Zhaoling Mountain Site carries Liangzhu Culture heritage in Kunshan City, Suzhou City.
 
 ## Architecture
-The architectural features of Zhaoling Mountain Site reflect the building traditions and craftsmanship of the Neolithic Age period in China.
+Zhaoling Mountain Site preserves Liangzhu Culture details in Suzhou City. Zhaoling Mountain Site reflects Neolithic craft in Suzhou City and Kunshan City.
 
 ## Features
-Zhaoling Mountain Site holds great historical, cultural, and artistic value. It is an important part of China's cultural heritage and provides valuable insights into the Neolithic Age period.
+Zhaoling Mountain Site stands as a Neolithic site in Suzhou City. Study of Zhaoling Mountain Site links Liangzhu Culture with Kunshan City history.

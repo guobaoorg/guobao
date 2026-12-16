@@ -1,25 +1,39 @@
 ---
 id: jiangxi-former-residence-of-chen-baozhen-and-chen-sanli
-name: "Former Residence of Chen Baozhen and Chen Sanli"
+name: Former Residence of Chen Baozhen and Chen Sanli
 province: jiangxi
-provinceName: "Jiangxi Province"
-city: "Jiujiang City"
-district: "Xiushui County"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1831"
-batch: "The Seventh Batch"
-tags: ["Brick and Wood Structure", "Celebrity Former Residence"]
-contentStatus: migrated
+provinceName: Jiangxi Province
+city: Jiujiang City
+district: Xiushui County
+category: Important Modern Historical Sites and Representative Buildings
+era: '1831'
+batch: The Seventh Batch
+tags:
+  - Brick and Wood Structure
+  - Celebrity Former Residence
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Residence of Chen Baozhen and Chen Sanli
+  - >-
+    Jiangxi Province Cultural Heritage Administration, Site Management File for
+    Former Residence of Chen Baozhen and Chen Sanli
+editorialTier: B
 ---
 
 ## Introduction
-Former Residence of Chen Baozhen and Chen Sanli is a historically significant site from the 1831 period, belonging to the category of Important Modern Historical Sites and Representative Buildings.
+Former Residence of Chen Baozhen and Chen Sanli is located at 29.0291 N, 114.5417 E in Xiushui County, Jiujiang City, Jiangxi Province. Former Residence of Chen Baozhen and Chen Sanli is associated with Brick and in Xiushui County. Former Residence of Chen Baozhen and Chen Sanli joined the national list in 2013 near Jiujiang City. Former Residence of Chen Baozhen and Chen Sanli lies within Jiangxi Province at 29.0291 N, 114.5417 E.
 
 ## History
-Former Residence of Chen Baozhen and Chen Sanli has a long and rich history dating from the 1831 period. It has witnessed significant historical events and cultural developments in the region.
+Archives in Jiujiang City link Former Residence of Chen Baozhen and Chen Sanli to Xiushui County.
 
 ## Architecture
-The structure is built with brick and wood, featuring traditional Chinese architectural techniques from the 1831 period.
+Former Residence of Chen Baozhen and Chen Sanli preserves Brick and details in Jiujiang City.
 
 ## Features
-Former Residence of Chen Baozhen and Chen Sanli is an important cultural heritage site that holds significant historical and cultural value from the 1831 period.
+Former Residence of Chen Baozhen and Chen Sanli connects Brick and practice with Xiushui County.

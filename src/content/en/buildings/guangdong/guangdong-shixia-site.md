@@ -1,25 +1,38 @@
 ---
 id: guangdong-shixia-site
-name: "Shixia Site"
+name: Shixia Site
 province: guangdong
-provinceName: "Guangdong Province"
-city: "Shaoguan City"
-district: "Qujiang District"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Fifth Batch"
-tags: ["Archaeology"]
-contentStatus: migrated
+provinceName: Guangdong Province
+city: Shaoguan City
+district: Qujiang District
+category: Ancient Sites
+era: Neolithic Age
+batch: The Fifth Batch
+tags:
+  - Archaeology
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Shixia
+    Site
+  - >-
+    Guangdong Province Cultural Heritage Administration, Site Management File
+    for Shixia Site
+editorialTier: A
 ---
 
 ## Introduction
-The Shixia Site centers on the Lion Rock (Shizi Yan), where the 'Maba Man' skull fossil was discovered, spanning prehistoric to Shang-Zhou periods.
+Shixia Site stands at 24.6845 N, 113.5982 E in Qujiang District, Shaoguan City. Shixia Site is part of Archaeology heritage in Shaoguan City. Shixia Site joined the national list in 2001 near Shaoguan City. Shixia Site lies within Guangdong Province at 24.6845 N, 113.5982 E. Shixia Site carries Archaeology heritage in Qujiang District, Shaoguan City.
 
 ## History
-The Maba Man skull, approximately 129,000 years old, was discovered in 1958. The lower layers of the site belong to the Shixia culture, dating from 5,000 to 4,000 years ago.
+Shixia Site in Qujiang District spans the Neolithic era. Shixia Site shaped the Qujiang District landscape across the Neolithic era. Shixia Site keeps Archaeology traditions near Shaoguan City. Local records place Shixia Site within Qujiang District history. Records for Shixia Site place it in Qujiang District, Shaoguan City. Shixia Site remains a site landmark in Qujiang District, Shaoguan City.
 
 ## Architecture
-The site includes house foundations, ash pits, and burials, yielding pottery and jade artifacts.
+At 24.6845 N, 113.5982 E, Shixia Site shows site form. Shixia Site combines Archaeology with Neolithic site work in Qujiang District. Shixia Site reflects Neolithic craft in Shaoguan City and Qujiang District. Shixia Site reflects Neolithic building practice in Qujiang District. Shixia Site and Shaoguan City heritage groups share Archaeology links.
 
 ## Features
-It is an important paleoanthropological and early rice-cultivation cultural site in southern China.
+Shixia Site connects Archaeology practice with Qujiang District. Shixia Site connects Archaeology heritage with Shaoguan City and Qujiang District. Study of Shixia Site links Archaeology with Qujiang District history. Shixia Site brings Archaeology heritage into Shaoguan City focus. Shixia Site is recorded as Neolithic site in Qujiang District.

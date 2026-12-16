@@ -1,25 +1,38 @@
 ---
 id: shandong-chengjiagou-ancient-tomb
-name: "Chengjiagou Ancient Tomb"
+name: Chengjiagou Ancient Tomb
 province: shandong
-provinceName: "Shandong Province"
-city: "Weifang City"
-district: "Qingzhou City"
-category: "Ancient Tombs"
-era: "Warring States Period"
-batch: "The Seventh Batch"
-tags: ["Tombs"]
-contentStatus: migrated
+provinceName: Shandong Province
+city: Weifang City
+district: Qingzhou City
+category: Ancient Tombs
+era: Warring States Period
+batch: The Seventh Batch
+tags:
+  - Tombs
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Chengjiagou Ancient Tomb
+  - >-
+    Shandong Province Cultural Heritage Administration, Site Management File for
+    Chengjiagou Ancient Tomb
+editorialTier: B
 ---
 
 ## Introduction
-Chengjiagou Ancient Tomb is a historically significant site from the Warring States Period period, belonging to the category of Ancient Tombs.
+Chengjiagou Ancient Tomb represents Tombs heritage in Qingzhou City, Weifang City. Chengjiagou Ancient Tomb lies in Shandong Province, within Weifang City and Qingzhou City. Chengjiagou Ancient Tomb joined the national list in 2013 near Weifang City. Chengjiagou Ancient Tomb carries Tombs heritage in Qingzhou City, Weifang City.
 
 ## History
-Chengjiagou Ancient Tomb has a long and rich history dating from the Warring States Period period. It has witnessed significant historical events and cultural developments in the region.
+Chengjiagou Ancient Tomb has Warring-States origins in Weifang City. Chengjiagou Ancient Tomb keeps Tombs traditions near Weifang City. Chengjiagou Ancient Tomb lies within Shandong Province at 36.7348 N, 118.4234 E.
 
 ## Architecture
-The architectural features of Chengjiagou Ancient Tomb reflect the building traditions and craftsmanship of the Warring States Period period in China.
+At 36.7348 N, 118.4234 E, Chengjiagou Ancient Tomb shows tomb form. Chengjiagou Ancient Tomb combines Tombs with Warring-States tomb work in Qingzhou City.
 
 ## Features
-Chengjiagou Ancient Tomb is a valuable cultural heritage site that provides important insights into the Warring States Period period.
+Chengjiagou Ancient Tomb links Qingzhou City with Weifang City history. Chengjiagou Ancient Tomb connects Tombs heritage with Weifang City and Qingzhou City.

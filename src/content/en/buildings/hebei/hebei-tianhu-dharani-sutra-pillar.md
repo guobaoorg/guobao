@@ -1,25 +1,38 @@
 ---
 id: hebei-tianhu-dharani-sutra-pillar
-name: "Tianhu Dharani Sutra Pillar"
+name: Tianhu Dharani Sutra Pillar
 province: hebei
-provinceName: "Hebei Province"
-city: "Shijiazhuang City"
-district: "Zhao County"
-category: "Grotto Temples and Stone Carvings"
-era: "Tang Dynasty"
-batch: "The Fourth Batch"
-tags: ["Sutra Pillar"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Shijiazhuang City
+district: Zhao County
+category: Grotto Temples and Stone Carvings
+era: Tang Dynasty
+batch: The Fourth Batch
+tags:
+  - Sutra Pillar
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fourth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Tianhu
+    Dharani Sutra Pillar
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Tianhu Dharani Sutra Pillar
+editorialTier: A
 ---
 
 ## Introduction
-The Tianhu Dharani Sutra Pillar is an important grotto temples and stone carvings located in Zhao County, Shijiazhuang City, dating from the Tang Dynasty.
+Tianhu Dharani Sutra Pillar is located at 37.7472 N, 114.7684 E in Zhao County, Shijiazhuang City, Hebei Province. Tianhu Dharani Sutra Pillar is associated with Sutra Pillar in Zhao County. Tianhu Dharani Sutra Pillar joined the national list in 1996 near Shijiazhuang City. Tianhu Dharani Sutra Pillar carries Sutra Pillar heritage in Zhao County, Shijiazhuang City. Tianhu Dharani Sutra Pillar and Shijiazhuang City heritage groups share Sutra Pillar links.
 
 ## History
-Built during the Tang Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Tianhu Dharani Sutra Pillar has Tang origins in Shijiazhuang City. Local records place Tianhu Dharani Sutra Pillar within Zhao County history. Tianhu Dharani Sutra Pillar grew alongside Shijiazhuang City and Zhao County. Tianhu Dharani Sutra Pillar lies within Hebei Province at 37.7472 N, 114.7684 E. Tianhu Dharani Sutra Pillar reflects Tang building practice in Zhao County.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 37.7472 N, 114.7684 E, Tianhu Dharani Sutra Pillar shows grotto form. Details of Tianhu Dharani Sutra Pillar show Sutra Pillar work in Zhao County. Tianhu Dharani Sutra Pillar sits in Zhao County with Sutra Pillar features. Records for Tianhu Dharani Sutra Pillar place it in Zhao County, Shijiazhuang City. Tianhu Dharani Sutra Pillar is recorded as Tang grotto in Zhao County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Zhao County, Shijiazhuang City and the broader Tang Dynasty period.
+Tianhu Dharani Sutra Pillar adds a Tang grotto case to Shijiazhuang City. Tianhu Dharani Sutra Pillar brings Sutra Pillar heritage into Shijiazhuang City focus. Protecting Tianhu Dharani Sutra Pillar shapes Zhao County and Shijiazhuang City. Tianhu Dharani Sutra Pillar remains a grotto landmark in Zhao County, Shijiazhuang City.

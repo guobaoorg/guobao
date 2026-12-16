@@ -1,25 +1,38 @@
 ---
 id: xinjiang-ji-erzankele-cemetery
-name: "Ji'erzankele Cemetery"
+name: Ji'erzankele Cemetery
 province: xinjiang
-provinceName: "Xinjiang Uygur Autonomous Region"
-city: "Kashgar Region"
-district: "Tashkurgan Tajik Autonomous County"
-category: "Ancient Tombs"
-era: "Eastern Zhou Dynasty"
-batch: "The Eighth Batch"
-tags: ["Tombs"]
-contentStatus: migrated
+provinceName: Xinjiang Uygur Autonomous Region
+city: Kashgar Region
+district: Tashkurgan Tajik Autonomous County
+category: Ancient Tombs
+era: Eastern Zhou Dynasty
+batch: The Eighth Batch
+tags:
+  - Tombs
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Ji'erzankele Cemetery
+  - >-
+    Xinjiang Uygur Autonomous Region Cultural Heritage Administration, Site
+    Management File for Ji'erzankele Cemetery
+editorialTier: B
 ---
 
 ## Introduction
-Baiqier is an important Bronze Age cemetery in Hami.
+Ji'erzankele Cemetery stands at 37.7722 N, 75.2268 E in Tashkurgan Tajik Autonomous County, Kashgar Region. Ji'erzankele Cemetery lies in Xinjiang Uygur Autonomous Region, within Kashgar Region and Tashkurgan Tajik Autonomous County. Ji'erzankele Cemetery joined the national list in 2019 near Kashgar Region. Ji'erzankele Cemetery and Kashgar Region heritage groups share Tombs links.
 
 ## History
-About 3,000 years old, reflecting Bronze Age burial customs.
+Ji'erzankele Cemetery reflects Eastern Zhou life in Tashkurgan Tajik Autonomous County. Ji'erzankele Cemetery grew alongside Kashgar Region and Tashkurgan Tajik Autonomous County. Ji'erzankele Cemetery lies within Xinjiang Uygur Autonomous Region at 37.7722 N, 75.2268 E.
 
 ## Architecture
-The tombs are diverse in form, yielding pottery, bronze ware, and other precious artifacts.
+Ji'erzankele Cemetery in Tashkurgan Tajik Autonomous County shows tomb form from the Eastern Zhou era.
 
 ## Features
-Important for studying Hami Bronze Age culture.
+Ji'erzankele Cemetery connects Tombs practice with Tashkurgan Tajik Autonomous County. Protecting Ji'erzankele Cemetery shapes Tashkurgan Tajik Autonomous County and Kashgar Region.

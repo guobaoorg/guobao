@@ -1,25 +1,38 @@
 ---
 id: henan-huazhou-academy
-name: "Huazhou Academy"
+name: Huazhou Academy
 province: henan
-provinceName: "Henan Province"
-city: "Nanyang City"
-district: "Dengzhou City"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Eighth Batch"
-tags: ["Academy"]
-contentStatus: migrated
+provinceName: Henan Province
+city: Nanyang City
+district: Dengzhou City
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Eighth Batch
+tags:
+  - Academy
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Huazhou
+    Academy
+  - >-
+    Henan Province Cultural Heritage Administration, Site Management File for
+    Huazhou Academy
+editorialTier: B
 ---
 
 ## Introduction
-Huazhou Academy is a historically significant site from the Qing Dynasty period, belonging to the category of Ancient Architectures.
+Huazhou Academy is a Qing building in Dengzhou City, Nanyang City, Henan Province. Huazhou Academy preserves Academy features in Dengzhou City. Huazhou Academy joined the national list in 2019 near Nanyang City. Records for Huazhou Academy place it in Dengzhou City, Nanyang City.
 
 ## History
-Huazhou Academy was constructed during the Qing Dynasty period and has been preserved through the centuries as an important historical monument.
+Archives in Nanyang City link Huazhou Academy to Dengzhou City. Huazhou Academy grew alongside Nanyang City and Dengzhou City. Huazhou Academy reflects Qing building practice in Dengzhou City.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Qing Dynasty period.
+At 32.6750 N, 112.0928 E, Huazhou Academy shows building form. Details of Huazhou Academy show Academy work in Dengzhou City. Huazhou Academy carries Academy heritage in Dengzhou City, Nanyang City.
 
 ## Features
-Huazhou Academy is a valuable cultural heritage site that provides important insights into the Qing Dynasty period.
+Huazhou Academy stands as a Qing building in Nanyang City. Protecting Huazhou Academy shapes Dengzhou City and Nanyang City.

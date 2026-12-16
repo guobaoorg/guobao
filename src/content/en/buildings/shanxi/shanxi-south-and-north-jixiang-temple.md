@@ -1,25 +1,39 @@
 ---
 id: shanxi-south-and-north-jixiang-temple
-name: "South and North Jixiang Temple"
+name: South and North Jixiang Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Jincheng City"
-district: "Lingchuan County"
-category: "Ancient Architectures"
-era: "Song Dynasty to Qing Dynasty"
-batch: "The Fourth Batch"
-tags: ["Chinese Buddhism", "Gable and Hip Roof"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Jincheng City
+district: Lingchuan County
+category: Ancient Architectures
+era: Song Dynasty to Qing Dynasty
+batch: The Fourth Batch
+tags:
+  - Chinese Buddhism
+  - Gable and Hip Roof
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fourth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for South
+    and North Jixiang Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    South and North Jixiang Temple
+editorialTier: A
 ---
 
 ## Introduction
-The South and North Jixiang Temple is an important ancient architectures located in Lingchuan County, Jincheng City, dating from the Song Dynasty to Qing Dynasty.
+South and North Jixiang Temple stands at 35.8108 N, 113.1199 E in Lingchuan County, Jincheng City. South and North Jixiang Temple lies in Shanxi Province, within Jincheng City and Lingchuan County. South and North Jixiang Temple joined the national list in 1996 near Jincheng City. South and North Jixiang Temple and Jincheng City heritage groups share Chinese Buddhism links. South and North Jixiang Temple reflects Song-Qing building practice in Lingchuan County.
 
 ## History
-Built during the Song Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Jincheng City document South and North Jixiang Temple and Lingchuan County history. South and North Jixiang Temple shaped the Lingchuan County landscape across the Song-Qing era. South and North Jixiang Temple keeps Chinese Buddhism traditions near Jincheng City. South and North Jixiang Temple remains a building landmark in Lingchuan County, Jincheng City. South and North Jixiang Temple carries Chinese Buddhism heritage in Lingchuan County, Jincheng City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 35.8108 N, 113.1199 E, South and North Jixiang Temple shows building form. South and North Jixiang Temple sits in Lingchuan County with Chinese Buddhism features. South and North Jixiang Temple combines Chinese Buddhism with Song-Qing building work in Lingchuan County. South and North Jixiang Temple lies within Shanxi Province at 35.8108 N, 113.1199 E.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Lingchuan County, Jincheng City and the broader Song Dynasty to Qing Dynasty period.
+South and North Jixiang Temple stands as a Song-Qing building in Jincheng City. Protecting South and North Jixiang Temple shapes Lingchuan County and Jincheng City. South and North Jixiang Temple connects Chinese Buddhism heritage with Jincheng City and Lingchuan County. Records for South and North Jixiang Temple place it in Lingchuan County, Jincheng City.

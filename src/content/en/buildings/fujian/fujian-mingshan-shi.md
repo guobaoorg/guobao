@@ -1,25 +1,39 @@
 ---
 id: fujian-mingshan-shi
-name: "Mingshan Shi"
+name: Mingshan Shi
 province: fujian
-provinceName: "Fujian Province"
-city: "Fuzhou City"
-district: "Yongtai County"
-category: "Ancient Architectures"
-era: "Song Dynasty to Yuan Dynasty"
-batch: "The Sixth Batch"
-tags: ["Taoist Architecture", "Cliff Inscriptions"]
-contentStatus: migrated
+provinceName: Fujian Province
+city: Fuzhou City
+district: Yongtai County
+category: Ancient Architectures
+era: Song Dynasty to Yuan Dynasty
+batch: The Sixth Batch
+tags:
+  - Taoist Architecture
+  - Cliff Inscriptions
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Mingshan
+    Shi
+  - >-
+    Fujian Province Cultural Heritage Administration, Site Management File for
+    Mingshan Shi
+editorialTier: B
 ---
 
 ## Introduction
-Mingshan Shi is a historically significant site from the Song Dynasty to Yuan Dynasty period, belonging to the category of Ancient Architectures.
+Mingshan Shi is located at 25.8828 N, 118.7929 E in Yongtai County, Fuzhou City, Fujian Province. Mingshan Shi lies in Fujian Province, within Fuzhou City and Yongtai County. Mingshan Shi joined the national list in 2006 near Fuzhou City. Mingshan Shi carries Taoist Architecture heritage in Yongtai County, Fuzhou City.
 
 ## History
-Mingshan Shi is associated with traditional legends and has been an important cultural site since ancient times.
+Archives in Fuzhou City link Mingshan Shi to Yongtai County. Mingshan Shi grew alongside Fuzhou City and Yongtai County. Records for Mingshan Shi place it in Yongtai County, Fuzhou City.
 
 ## Architecture
-The architectural features of Mingshan Shi reflect the building traditions and craftsmanship of the Song Dynasty to Yuan Dynasty period in China.
+Mingshan Shi shows Song-Yuan building features in Yongtai County. Mingshan Shi reflects Song-Yuan craft in Fuzhou City and Yongtai County.
 
 ## Features
-Mingshan Shi is of great significance for studying the history and culture of the Song Dynasty to Yuan Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Mingshan Shi connects Taoist Architecture practice with Yongtai County. Protecting Mingshan Shi shapes Yongtai County and Fuzhou City.

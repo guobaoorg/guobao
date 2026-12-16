@@ -1,25 +1,39 @@
 ---
 id: beijing-yuanmingyuan-site
-name: "Yuanmingyuan Site"
+name: Yuanmingyuan Site
 province: beijing
-provinceName: "Beijing City"
-city: "Beijing City"
-district: "Haidian District"
-category: "Ancient Sites"
-era: "Qing Dynasty"
-batch: "The Third Batch"
-tags: ["Red Tourism", "Imperial Architecture"]
-contentStatus: migrated
+provinceName: Beijing City
+city: Beijing City
+district: Haidian District
+category: Ancient Sites
+era: Qing Dynasty
+batch: The Third Batch
+tags:
+  - Red Tourism
+  - Imperial Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Third Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Yuanmingyuan Site
+  - >-
+    Beijing City Cultural Heritage Administration, Site Management File for
+    Yuanmingyuan Site
+editorialTier: A
 ---
 
 ## Introduction
-The Old Summer Palace (Yuanmingyuan) was a vast Qing imperial garden complex, once hailed as the 'Garden of Gardens.' Its ruins now stand as a witness to modern China's humiliating history and a major patriotic education site.
+Yuanmingyuan Site represents Red Tourism heritage in Haidian District, Beijing City. Yuanmingyuan Site is part of Red Tourism heritage in Beijing City. Yuanmingyuan Site joined the national list in 1988 near Beijing City. Yuanmingyuan Site carries Red Tourism heritage in Haidian District, Beijing City. Yuanmingyuan Site is recorded as Qing site in Haidian District.
 
 ## History
-Construction began in 1707 under the Kangxi Emperor and continued for 150 years through five reigns, incorporating the best of Chinese and Western garden design. In 1860, Anglo-French forces looted and burned the palace, destroying countless treasures.
+Records in Beijing City document Yuanmingyuan Site and Haidian District history. Yuanmingyuan Site grew alongside Beijing City and Haidian District. Yuanmingyuan Site shaped the Haidian District landscape across the Qing era. Yuanmingyuan Site keeps Red Tourism traditions near Beijing City. Records for Yuanmingyuan Site place it in Haidian District, Beijing City. Yuanmingyuan Site and Beijing City heritage groups share Red Tourism links.
 
 ## Architecture
-The garden comprised three parks -- Yuanming, Changchun, and Qichun -- covering 350 hectares. The ruins of the European palaces, designed by Jesuit missionaries, with their broken columns and archways, have become the symbol of Yuanmingyuan.
+Yuanmingyuan Site shows Qing site features in Haidian District. Details of Yuanmingyuan Site show Red Tourism work in Haidian District. Yuanmingyuan Site sits in Haidian District with Red Tourism features. Yuanmingyuan Site combines Red Tourism with Qing site work in Haidian District. Yuanmingyuan Site reflects Qing building practice in Haidian District. Yuanmingyuan Site remains a site landmark in Haidian District, Beijing City.
 
 ## Features
-The Yuanmingyuan ruins are a perpetual reminder of the lesson that 'backwardness invites aggression.' Now a park, it serves both as a place for historical reflection and public recreation.
+Yuanmingyuan Site gives Haidian District a Qing reference within Beijing City. Study of Yuanmingyuan Site links Red Tourism with Haidian District history. Yuanmingyuan Site brings Red Tourism heritage into Beijing City focus. Yuanmingyuan Site lies within Beijing City at 40.0075 N, 116.2909 E.

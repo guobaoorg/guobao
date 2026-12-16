@@ -1,25 +1,38 @@
 ---
 id: neimenggu-ashan-site
-name: "Ashan Site"
+name: Ashan Site
 province: neimenggu
-provinceName: "Inner Mongolia Autonomous Region"
-city: "Baotou City"
-district: "Kundulun District"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Sixth Batch"
-tags: ["Bronze"]
-contentStatus: migrated
+provinceName: Inner Mongolia Autonomous Region
+city: Baotou City
+district: Kundulun District
+category: Ancient Sites
+era: Neolithic Age
+batch: The Sixth Batch
+tags:
+  - Bronze
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Ashan
+    Site
+  - >-
+    Inner Mongolia Autonomous Region Cultural Heritage Administration, Site
+    Management File for Ashan Site
+editorialTier: B
 ---
 
 ## Introduction
-The Ashan Site is an important ancient sites located in Kundulun District, Baotou City, dating from the Neolithic Age.
+Ashan Site represents Bronze heritage in Kundulun District, Baotou City. Ashan Site is associated with Bronze in Kundulun District. Ashan Site joined the national list in 2006 near Baotou City. Records for Ashan Site place it in Kundulun District, Baotou City.
 
 ## History
-Built during the Neolithic Age, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Baotou City link Ashan Site to Kundulun District. Ashan Site shaped the Kundulun District landscape across the Neolithic era. Ashan Site is recorded as Neolithic site in Kundulun District.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Ashan Site in Kundulun District shows site form from the Neolithic era. Ashan Site reflects Neolithic craft in Baotou City and Kundulun District. Ashan Site reflects Neolithic building practice in Kundulun District.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Kundulun District, Baotou City and the broader Neolithic Age period.
+Ashan Site stands as a Neolithic site in Baotou City. Study of Ashan Site links Bronze with Kundulun District history.

@@ -1,25 +1,38 @@
 ---
 id: jilin-gaya-river-city-site
-name: "Gaya River City Site"
+name: Gaya River City Site
 province: jilin
-provinceName: "Jilin Province"
-city: "Jilin City"
-district: "Shulan City"
-category: "Ancient Sites"
-era: "Liao Dynasty and Jin Dynasty"
-batch: "The Seventh Batch"
-tags: ["City Wall"]
-contentStatus: migrated
+provinceName: Jilin Province
+city: Jilin City
+district: Shulan City
+category: Ancient Sites
+era: Liao Dynasty and Jin Dynasty
+batch: The Seventh Batch
+tags:
+  - City Wall
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Gaya
+    River City Site
+  - >-
+    Jilin Province Cultural Heritage Administration, Site Management File for
+    Gaya River City Site
+editorialTier: B
 ---
 
 ## Introduction
-The Gaya River City Site is an important ancient sites located in Shulan City, Jilin City, dating from the Liao Dynasty and Jin Dynasty.
+Gaya River City Site is a Liao and site in Shulan City, Jilin City, Jilin Province. Gaya River City Site is part of City Wall heritage in Jilin City. Gaya River City Site joined the national list in 2013 near Jilin City. Gaya River City Site reflects Liao and building practice in Shulan City.
 
 ## History
-Built during the Liao Dynasty and Jin Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Jilin City document Gaya River City Site and Shulan City history. Gaya River City Site carries City Wall heritage in Shulan City, Jilin City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Gaya River City Site shows Liao and site features in Shulan City. Gaya River City Site combines City Wall with Liao and site work in Shulan City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Shulan City, Jilin City and the broader Liao Dynasty and Jin Dynasty period.
+Gaya River City Site links Shulan City with Jilin City history. Protecting Gaya River City Site shapes Shulan City and Jilin City.

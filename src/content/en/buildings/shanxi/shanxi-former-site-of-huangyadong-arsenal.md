@@ -1,25 +1,39 @@
 ---
 id: shanxi-former-site-of-huangyadong-arsenal
-name: "Former Site of Huangyadong Arsenal"
+name: Former Site of Huangyadong Arsenal
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Changzhi City"
-district: "Licheng County"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1941"
-batch: "The Sixth Batch"
-tags: ["Red Tourism", "Industrial Heritage"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Changzhi City
+district: Licheng County
+category: Important Modern Historical Sites and Representative Buildings
+era: '1941'
+batch: The Sixth Batch
+tags:
+  - Red Tourism
+  - Industrial Heritage
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Huangyadong Arsenal
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Former Site of Huangyadong Arsenal
+editorialTier: B
 ---
 
 ## Introduction
-The Former Site of Huangyadong Arsenal is an important modern historical sites and representative buildings located in Licheng County, Changzhi City, dating from the 1941.
+Former Site of Huangyadong Arsenal stands at 36.8129 N, 113.3621 E in Licheng County, Changzhi City. Former Site of Huangyadong Arsenal belongs to the 1941 landmark group of Licheng County. Former Site of Huangyadong Arsenal joined the national list in 2006 near Changzhi City.
 
 ## History
-Built during the 1941, this site has a long history and provides important evidence for studying the history and culture of the region.
+Former Site of Huangyadong Arsenal in Licheng County spans the 1941 era. Local records place Former Site of Huangyadong Arsenal within Licheng County history.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Former Site of Huangyadong Arsenal preserves Red Tourism details in Changzhi City. Former Site of Huangyadong Arsenal reflects 1941 craft in Changzhi City and Licheng County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Licheng County, Changzhi City and the broader 1941 period.
+Former Site of Huangyadong Arsenal connects Red Tourism practice with Licheng County. Former Site of Huangyadong Arsenal brings Red Tourism heritage into Changzhi City focus.

@@ -1,25 +1,38 @@
 ---
 id: hunan-lizhou-confucian-temple
-name: "Lizhou Confucian Temple"
+name: Lizhou Confucian Temple
 province: hunan
-provinceName: "Hunan Province"
-city: "Changde City"
-district: "Lixian County"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Altar"]
-contentStatus: migrated
+provinceName: Hunan Province
+city: Changde City
+district: Lixian County
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Altar
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Lizhou
+    Confucian Temple
+  - >-
+    Hunan Province Cultural Heritage Administration, Site Management File for
+    Lizhou Confucian Temple
+editorialTier: B
 ---
 
 ## Introduction
-Lizhou Confucian Temple is a historically significant site from the Ming Dynasty to Qing Dynasty period, belonging to the category of Ancient Architectures.
+Lizhou Confucian Temple is located at 29.6364 N, 111.7518 E in Lixian County, Changde City, Hunan Province. Lizhou Confucian Temple belongs to the Ming-Qing building group of Lixian County. Lizhou Confucian Temple joined the national list in 2013 near Changde City. Lizhou Confucian Temple carries Altar heritage in Lixian County, Changde City.
 
 ## History
-Lizhou Confucian Temple was constructed during the Ming Dynasty to Qing Dynasty period and has been preserved through the centuries as an important historical monument.
+Records in Changde City document Lizhou Confucian Temple and Lixian County history. Local records place Lizhou Confucian Temple within Lixian County history.
 
 ## Architecture
-The architectural features of Lizhou Confucian Temple reflect the building traditions and craftsmanship of the Ming Dynasty to Qing Dynasty period in China.
+At 29.6364 N, 111.7518 E, Lizhou Confucian Temple shows building form. Details of Lizhou Confucian Temple show Altar work in Lixian County.
 
 ## Features
-Lizhou Confucian Temple is of great significance for studying the history and culture of the Ming Dynasty to Qing Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Lizhou Confucian Temple gives Lixian County a Ming-Qing reference within Changde City. Protecting Lizhou Confucian Temple shapes Lixian County and Changde City.

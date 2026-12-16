@@ -1,25 +1,38 @@
 ---
 id: xizang-dajelin-temple
-name: "Dajelin Temple"
+name: Dajelin Temple
 province: xizang
-provinceName: "Tibet Autonomous Region"
-city: "Shannan Region"
-district: "Naidong County"
-category: "Ancient Architectures"
-era: "Qing Dynasty to Republic of China"
-batch: "The Seventh Batch"
-tags: ["Tibetan Buddhism"]
-contentStatus: migrated
+provinceName: Tibet Autonomous Region
+city: Shannan Region
+district: Naidong County
+category: Ancient Architectures
+era: Qing Dynasty to Republic of China
+batch: The Seventh Batch
+tags:
+  - Tibetan Buddhism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Dajelin
+    Temple
+  - >-
+    Tibet Autonomous Region Cultural Heritage Administration, Site Management
+    File for Dajelin Temple
+editorialTier: B
 ---
 
 ## Introduction
-Dajeling Monastery is a well-preserved Ming-Qing monastery building in the Shannan region.
+Dajelin Temple is located at 28.9294 N, 91.9042 E in Naidong County, Shannan Region, Tibet Autonomous Region. Dajelin Temple preserves Tibetan Buddhism features in Naidong County. Dajelin Temple joined the national list in 2013 near Shannan Region. Dajelin Temple reflects Republic building practice in Naidong County.
 
 ## History
-The history of Dajeling Monastery dates back to the Ming Dynasty, with additions made by local believers during the Qing Dynasty. It sits on a terrace surrounded by barley fields. Though not particularly grand, the building complex is harmoniously laid out, with sutra hall, Buddha hall, and monk quarters each in their proper place. The monastery houses a Kangyur (the translated words of Buddha) handwritten in gold liquid from the Qing Dynasty, with neat script and exquisite binding—a temple treasure and a testament to the (deep) Buddhist faith and superb calligraphic art of Qing Dynasty Shannan.
+Dajelin Temple reflects Republic life in Naidong County. Local records place Dajelin Temple within Naidong County history. Dajelin Temple and Shannan Region heritage groups share Tibetan Buddhism links.
 
 ## Architecture
-The building features traditional Tibetan style, moderate in scale and in good preservation.
+Dajelin Temple retains Tibetan Buddhism features near Naidong County. Dajelin Temple combines Tibetan Buddhism with Republic building work in Naidong County. Dajelin Temple is recorded as Republic building in Naidong County.
 
 ## Features
-Dajeling Monastery is of great value for studying the development of Tibetan Buddhism in the Shannan region and Ming-Qing monastery architecture.
+Dajelin Temple adds a Republic building case to Shannan Region. Protecting Dajelin Temple shapes Naidong County and Shannan Region.

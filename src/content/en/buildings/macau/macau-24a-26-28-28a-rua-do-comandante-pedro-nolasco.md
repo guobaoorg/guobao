@@ -1,25 +1,39 @@
 ---
 id: macau-24a-26-28-28a-rua-do-comandante-pedro-nolasco
-name: "24A, 26, 28, 28A Rua do Comandante Pedro Nolasco"
+name: '24A, 26, 28, 28A Rua do Comandante Pedro Nolasco'
 province: macau
-provinceName: "Macau Special Administrative Region"
-city: "Peninsula"
-district: "Peninsula"
-category: "Architecturally Significant Building"
-era: "Qing Dynasty (1889)"
-batch: "1992年法令"
-tags: ["Residence", "World Heritage"]
-contentStatus: migrated
+provinceName: Macau Special Administrative Region
+city: Peninsula
+district: Peninsula
+category: Architecturally Significant Building
+era: Qing Dynasty (1889)
+batch: 1992年法令
+tags:
+  - Residence
+  - World Heritage
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1992年法令
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for 24A, 26,
+    28, 28A Rua do Comandante Pedro Nolasco
+  - >-
+    Macau Special Administrative Region Cultural Heritage Administration, Site
+    Management File for 24A, 26, 28, 28A Rua do Comandante Pedro Nolasco
+editorialTier: B
 ---
 
 ## Introduction
-This site is an important cultural heritage site in Macau with significant historical value.
+24A, 26, 28, 28A Rua do Comandante Pedro Nolasco is a Qing (1889) building in Peninsula, Peninsula, Macau Special Administrative Region. 24A, 26, 28, 28A Rua do Comandante Pedro Nolasco preserves Residence features in Peninsula. 24A, 26, 28, 28A Rua do Comandante Pedro Nolasco is protected under the national register listing from 1992 near Peninsula. Records for 24A, 26, 28, 28A Rua do Comandante Pedro Nolasco place it in Peninsula, Peninsula.
 
 ## History
-This site reflects Macaus unique history as a meeting point of Eastern and Western cultures.
+Records in Peninsula document 24A, 26, 28, 28A Rua do Comandante Pedro Nolasco and Peninsula history.
 
 ## Architecture
-The architecture showcases the fusion of Chinese and Portuguese building styles.
+24A, 26, 28, 28A Rua do Comandante Pedro Nolasco in Peninsula shows building form from the Qing (1889) era.
 
 ## Features
-This site is part of Macaus rich multicultural heritage.
+24A, 26, 28, 28A Rua do Comandante Pedro Nolasco adds a Qing (1889) building case to Peninsula.

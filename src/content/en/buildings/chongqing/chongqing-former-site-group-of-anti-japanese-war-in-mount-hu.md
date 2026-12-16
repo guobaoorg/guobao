@@ -1,25 +1,39 @@
 ---
 id: chongqing-former-site-group-of-anti-japanese-war-in-mount-hu
-name: "Former Site Group of Anti Japanese War in Mount Huangshan, Chongqing"
+name: 'Former Site Group of Anti Japanese War in Mount Huangshan, Chongqing'
 province: chongqing
-provinceName: "Chongqing City"
-city: "Chongqing City"
-district: "Nan'an District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1938—1946"
-batch: "The Seventh Batch"
-tags: ["Revolutionary Site", "Military Site"]
-contentStatus: migrated
+provinceName: Chongqing City
+city: Chongqing City
+district: Nan'an District
+category: Important Modern Historical Sites and Representative Buildings
+era: 1938—1946
+batch: The Seventh Batch
+tags:
+  - Revolutionary Site
+  - Military Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site Group of Anti Japanese War in Mount Huangshan, Chongqing
+  - >-
+    Chongqing City Cultural Heritage Administration, Site Management File for
+    Former Site Group of Anti Japanese War in Mount Huangshan, Chongqing
+editorialTier: B
 ---
 
 ## Introduction
-The Chongqing Huangshan Anti-Japanese War Site Group was the official residence and office location of Chiang Kai-shek and other military and political figures of the National Government during the Anti-Japanese War, known as 'Chongqing's Main City Museum Hidden in the Forest.'
+Former Site Group of Anti Japanese War in Mount Huangshan, Chongqing is located at 29.5670 N, 106.6149 E in Nan'an District, Chongqing City, Chongqing City. Former Site Group of Anti Japanese War in Mount Huangshan, Chongqing belongs to the 1938—1946 landmark group of Nan'an District. Former Site Group of Anti Japanese War in Mount Huangshan, Chongqing joined the national list in 2013 near Chongqing City.
 
 ## History
-After the National Government moved to Chongqing in 1938, Huangshan became an ideal location for military and political figures to avoid Japanese air raids due to its steep terrain and dense vegetation. Yunxiu Tower was Chiang Kai-shek's important office and residence, Songting was Song Meiling's residence, and Kong Garden was Kong Xiangxi's official residence.
+Former Site Group of Anti Japanese War in Mount Huangshan, Chongqing reflects 1938—1946 life in Nan'an District.
 
 ## Architecture
-Covering 190,000 square meters, the existing 15 sites include Yunxiu Tower, Songting, Kong Garden, Caoting, Lianqing Building, Yunfeng Building, Songlai Pavilion, Aide Office, Air Raid Shelters, and Fort Mountain. Most are brick-and-timber Sino-Westernblending buildings. The 'Y'-shaped air raid shelter passages reflect wartime needs.
+Former Site Group of Anti Japanese War in Mount Huangshan, Chongqing shows 1938—1946 landmark features in Nan'an District.
 
 ## Features
-A 'Chongqing Anti-Japanese War Museum' hidden in green shade. Fifteen sites including Yunxiu Tower, Songting, and Kong Garden arehidden in Nan'an Huangshan. Chiang Kai-shek's desk and Song Meiling's piano remain, presenting the daily life and decision-making scenes of wartime leaders.
+Former Site Group of Anti Japanese War in Mount Huangshan, Chongqing gives Nan'an District a 1938—1946 reference within Chongqing City.

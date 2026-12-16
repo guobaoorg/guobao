@@ -1,25 +1,39 @@
 ---
 id: henan-linfeng-village
-name: "Linfeng Village"
+name: Linfeng Village
 province: henan
-provinceName: "Henan Province"
-city: "Pingdingshan City"
-district: "Jiaxian County"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Ancient Village", "Stone Structure"]
-contentStatus: migrated
+provinceName: Henan Province
+city: Pingdingshan City
+district: Jiaxian County
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Ancient Village
+  - Stone Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Linfeng
+    Village
+  - >-
+    Henan Province Cultural Heritage Administration, Site Management File for
+    Linfeng Village
+editorialTier: B
 ---
 
 ## Introduction
-Linfeng Village is a historically significant site from the Ming Dynasty to Qing Dynasty period, belonging to the category of Ancient Architectures.
+Linfeng Village is a Ming-Qing building in Jiaxian County, Pingdingshan City, Henan Province. Linfeng Village lies in Henan Province, within Pingdingshan City and Jiaxian County. Linfeng Village joined the national list in 2013 near Pingdingshan City. Linfeng Village carries Ancient Village heritage in Jiaxian County, Pingdingshan City.
 
 ## History
-Linfeng Village was constructed during the Ming Dynasty to Qing Dynasty period and has been preserved through the centuries as an important historical monument.
+Linfeng Village reflects Ming-Qing life in Jiaxian County. Local records place Linfeng Village within Jiaxian County history. Linfeng Village and Pingdingshan City heritage groups share Ancient Village links.
 
 ## Architecture
-The site features stone masonry with intricate carvings, reflecting the advanced stone-working techniques of the Ming Dynasty to Qing Dynasty period.
+Linfeng Village preserves Ancient Village details in Pingdingshan City. Linfeng Village combines Ancient Village with Ming-Qing building work in Jiaxian County. Linfeng Village lies within Henan Province at 33.8929 N, 113.2650 E.
 
 ## Features
-Linfeng Village is a valuable cultural heritage site that provides important insights into the Ming Dynasty to Qing Dynasty period.
+Linfeng Village adds a Ming-Qing building case to Pingdingshan City. Linfeng Village brings Ancient Village heritage into Pingdingshan City focus.

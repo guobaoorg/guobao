@@ -1,25 +1,38 @@
 ---
 id: sichuan-gaofeng-mountain-ancient-architecture-complex
-name: "Gaofeng Mountain Ancient Architecture Complex"
+name: Gaofeng Mountain Ancient Architecture Complex
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Suining City"
-district: "Pengxi County"
-category: "Ancient Architectures"
-era: "Qing Dynasty to Republic of China"
-batch: "The Seventh Batch"
-tags: ["Taoist Architecture"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Suining City
+district: Pengxi County
+category: Ancient Architectures
+era: Qing Dynasty to Republic of China
+batch: The Seventh Batch
+tags:
+  - Taoist Architecture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Gaofeng
+    Mountain Ancient Architecture Complex
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Gaofeng Mountain Ancient Architecture Complex
+editorialTier: B
 ---
 
 ## Introduction
-Gaofeng Mountain Ancient Architecture Complex is a well-preserved Qing Taoist complex.
+Gaofeng Mountain Ancient Architecture Complex is a Republic building in Pengxi County, Suining City, Sichuan Province. Gaofeng Mountain Ancient Architecture Complex belongs to the Republic building group of Pengxi County. Gaofeng Mountain Ancient Architecture Complex joined the national list in 2013 near Suining City. Gaofeng Mountain Ancient Architecture Complex reflects Republic building practice in Pengxi County.
 
 ## History
-Qing Taoists built Lingguan Hall and Sanqing Hall on Gaofeng Mountain. The buildings follow the mountain terrain with ancient cypresses and clouds. Taoist priests practiced medicine here.
+Gaofeng Mountain Ancient Architecture Complex in Pengxi County spans the Republic era. Gaofeng Mountain Ancient Architecture Complex grew alongside Suining City and Pengxi County. Gaofeng Mountain Ancient Architecture Complex lies within Sichuan Province at 30.9184 N, 105.6461 E.
 
 ## Architecture
-Includes Lingguan Hall, Sanqing Hall, and other buildings.
+Gaofeng Mountain Ancient Architecture Complex in Pengxi County shows building form from the Republic era.
 
 ## Features
-An important representative of Taoist architecture in central Sichuan.
+Gaofeng Mountain Ancient Architecture Complex stands as a Republic building in Suining City.

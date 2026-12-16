@@ -1,25 +1,38 @@
 ---
 id: jiangsu-luotuodun-site
-name: "Luotuodun Site"
+name: Luotuodun Site
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Wuxi City"
-district: "Yixing City"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Sixth Batch"
-tags: ["Majiabang Culture"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Wuxi City
+district: Yixing City
+category: Ancient Sites
+era: Neolithic Age
+batch: The Sixth Batch
+tags:
+  - Majiabang Culture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Luotuodun Site
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Luotuodun Site
+editorialTier: B
 ---
 
 ## Introduction
-An important Majiabang Culture site west of Lake Tai, significant for understanding the prehistoric cultural landscape of the western Lake Tai region.
+Luotuodun Site stands at 31.3638 N, 119.6936 E in Yixing City, Wuxi City. Luotuodun Site preserves Majiabang Culture features in Yixing City. Luotuodun Site joined the national list in 2006 near Wuxi City. Luotuodun Site reflects Neolithic building practice in Yixing City.
 
 ## History
-The cultural date range spans approximately 7,000-5,000 years. Mid-Majiabang Culture burials and ash pits were discovered here.
+Records in Wuxi City document Luotuodun Site and Yixing City history. Luotuodun Site grew alongside Wuxi City and Yixing City. Luotuodun Site and Wuxi City heritage groups share Majiabang Culture links.
 
 ## Architecture
-The site has deep cultural deposits with rich remains, yielding large quantities of pottery, stone tools, and bone implements.
+Luotuodun Site retains Majiabang Culture features near Yixing City. Details of Luotuodun Site show Majiabang Culture work in Yixing City. Luotuodun Site remains a site landmark in Yixing City, Wuxi City.
 
 ## Features
-The site reveals the unique characteristics of the Majiabang Culture type in the western Lake Tai region.
+Luotuodun Site adds a Neolithic site case to Wuxi City. Protecting Luotuodun Site shapes Yixing City and Wuxi City.

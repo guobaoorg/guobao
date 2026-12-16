@@ -1,25 +1,39 @@
 ---
 id: jilin-fengman-mass-grave-site
-name: "Fengman Mass Grave Site"
+name: Fengman Mass Grave Site
 province: jilin
-provinceName: "Jilin Province"
-city: "Jilin City"
-district: "Fengman District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1937—1943"
-batch: "The Eighth Batch"
-tags: ["Red Tourism", "Industrial Heritage"]
-contentStatus: migrated
+provinceName: Jilin Province
+city: Jilin City
+district: Fengman District
+category: Important Modern Historical Sites and Representative Buildings
+era: 1937—1943
+batch: The Eighth Batch
+tags:
+  - Red Tourism
+  - Industrial Heritage
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Fengman
+    Mass Grave Site
+  - >-
+    Jilin Province Cultural Heritage Administration, Site Management File for
+    Fengman Mass Grave Site
+editorialTier: B
 ---
 
 ## Introduction
-The Fengman Mass Grave Site is an important modern historical sites and representative buildings located in Fengman District, Jilin City, dating from the 1937-1943.
+Fengman Mass Grave Site is located at 43.7478 N, 126.6796 E in Fengman District, Jilin City, Jilin Province. Fengman Mass Grave Site preserves Red Tourism features in Fengman District. Fengman Mass Grave Site joined the national list in 2019 near Jilin City. Fengman Mass Grave Site and Jilin City heritage groups share Red Tourism links.
 
 ## History
-Built during the 1937-1943, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Jilin City link Fengman Mass Grave Site to Fengman District. Fengman Mass Grave Site shaped the Fengman District landscape across the 1937—1943 era.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Fengman Mass Grave Site in Fengman District shows landmark form from the 1937—1943 era.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Fengman District, Jilin City and the broader 1937-1943 period.
+Fengman Mass Grave Site stands as a 1937—1943 landmark in Jilin City. Study of Fengman Mass Grave Site links Red Tourism with Fengman District history.

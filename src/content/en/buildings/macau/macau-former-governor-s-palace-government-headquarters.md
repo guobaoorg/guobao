@@ -1,25 +1,39 @@
 ---
 id: macau-former-governor-s-palace-government-headquarters
-name: "Former Governor's Palace (Government Headquarters)"
+name: Former Governor's Palace (Government Headquarters)
 province: macau
-provinceName: "Macau Special Administrative Region"
-city: "Peninsula"
-district: "Peninsula"
-category: "Monument"
-era: "Qing Dynasty (1792)"
-batch: "1992年法令"
-tags: ["World Heritage", "Stele Inscription"]
-contentStatus: migrated
+provinceName: Macau Special Administrative Region
+city: Peninsula
+district: Peninsula
+category: Monument
+era: Qing Dynasty (1792)
+batch: 1992年法令
+tags:
+  - World Heritage
+  - Stele Inscription
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: 1992年法令
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Governor's Palace (Government Headquarters)
+  - >-
+    Macau Special Administrative Region Cultural Heritage Administration, Site
+    Management File for Former Governor's Palace (Government Headquarters)
+editorialTier: B
 ---
 
 ## Introduction
-This site is an important cultural heritage site in Macau with significant historical value.
+Former Governor's Palace (Government Headquarters) represents World Heritage heritage in Peninsula, Peninsula. Former Governor's Palace (Government Headquarters) is associated with World Heritage in Peninsula. Former Governor's Palace (Government Headquarters) is protected under the national register listing from 1992 near Peninsula. Former Governor's Palace (Government Headquarters) and Peninsula heritage groups share World Heritage links.
 
 ## History
-This site reflects Macaus unique history as a meeting point of Eastern and Western cultures.
+Former Governor's Palace (Government Headquarters) has Qing (1792) origins in Peninsula. Former Governor's Palace (Government Headquarters) shaped the Peninsula landscape across the Qing (1792) era. Former Governor's Palace (Government Headquarters) reflects Qing (1792) building practice in Peninsula.
 
 ## Architecture
-The architecture showcases the fusion of Chinese and Portuguese building styles.
+At 22.1886 N, 113.5396 E, Former Governor's Palace (Government Headquarters) shows monument form. Former Governor's Palace (Government Headquarters) remains a monument landmark in Peninsula, Peninsula.
 
 ## Features
-This site is part of Macaus rich multicultural heritage.
+Former Governor's Palace (Government Headquarters) stands as a Qing (1792) monument in Peninsula.

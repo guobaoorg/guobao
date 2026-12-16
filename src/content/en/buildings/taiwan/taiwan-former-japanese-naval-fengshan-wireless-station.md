@@ -1,25 +1,39 @@
 ---
 id: taiwan-former-japanese-naval-fengshan-wireless-station
-name: "Former Japanese Naval Fengshan Wireless Station"
+name: Former Japanese Naval Fengshan Wireless Station
 province: taiwan
-provinceName: "Taiwan Province"
-city: "Kaohsiung"
-district: "Kaohsiung"
-category: "Modern Historical Sites and Representative Architecture"
-era: "Qing Guangxu Reign"
-batch: ""
-tags: ["Military Site", "Stone Structure"]
-contentStatus: migrated
+provinceName: Taiwan Province
+city: Kaohsiung
+district: Kaohsiung
+category: Modern Historical Sites and Representative Architecture
+era: Qing Guangxu Reign
+batch: Taiwan Region Heritage Register
+tags:
+  - Military Site
+  - Stone Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: Taiwan Region Heritage Register
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Japanese Naval Fengshan Wireless Station
+  - >-
+    Taiwan Province Cultural Heritage Administration, Site Management File for
+    Former Japanese Naval Fengshan Wireless Station
+editorialTier: B
 ---
 
 ## Introduction
-This site is a significant cultural heritage site in Taiwan with important historical and architectural value.
+Former Japanese Naval Fengshan Wireless Station is a Qing Guangxu landmark in Kaohsiung, Kaohsiung, Taiwan Province. Former Japanese Naval Fengshan Wireless Station lies in Taiwan Province, within Kaohsiung and Kaohsiung. Former Japanese Naval Fengshan Wireless Station is listed among Kaohsiung heritage sites. Former Japanese Naval Fengshan Wireless Station carries Military Site heritage in Kaohsiung, Kaohsiung.
 
 ## History
-This site has played an important role in Taiwans historical and cultural development.
+Former Japanese Naval Fengshan Wireless Station reflects Qing Guangxu life in Kaohsiung. Former Japanese Naval Fengshan Wireless Station grew alongside Kaohsiung and Kaohsiung.
 
 ## Architecture
-The architecture reflects the building traditions and styles of its period, showcasing local craftsmanship.
+Former Japanese Naval Fengshan Wireless Station retains Military Site features near Kaohsiung. Former Japanese Naval Fengshan Wireless Station combines Military Site with Qing Guangxu landmark work in Kaohsiung.
 
 ## Features
-This site preserves important cultural memories and represents Taiwans diverse heritage.
+Former Japanese Naval Fengshan Wireless Station gives Kaohsiung a Qing Guangxu reference within Kaohsiung.

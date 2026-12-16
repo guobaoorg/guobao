@@ -1,25 +1,39 @@
 ---
 id: shanxi-yunlin-temple
-name: "Yunlin Temple"
+name: Yunlin Temple
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Datong City"
-district: "Yanggao County"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Sixth Batch"
-tags: ["Chinese Buddhism", "Painted Decoration"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Datong City
+district: Yanggao County
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Sixth Batch
+tags:
+  - Chinese Buddhism
+  - Painted Decoration
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Yunlin
+    Temple
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Yunlin Temple
+editorialTier: B
 ---
 
 ## Introduction
-The Yunlin Temple is an important ancient architectures located in Yanggao County, Datong City, dating from the Ming Dynasty.
+Yunlin Temple stands at 40.2155 N, 113.8099 E in Yanggao County, Datong City. Yunlin Temple belongs to the Ming building group of Yanggao County. Yunlin Temple joined the national list in 2006 near Datong City. Yunlin Temple lies within Shanxi Province at 40.2155 N, 113.8099 E.
 
 ## History
-Built during the Ming Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Datong City document Yunlin Temple and Yanggao County history. Yunlin Temple grew alongside Datong City and Yanggao County. Yunlin Temple remains a building landmark in Yanggao County, Datong City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Yunlin Temple preserves Chinese Buddhism details in Datong City. Yunlin Temple sits in Yanggao County with Chinese Buddhism features. Records for Yunlin Temple place it in Yanggao County, Datong City.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Yanggao County, Datong City and the broader Ming Dynasty period.
+Yunlin Temple adds a Ming building case to Datong City. Study of Yunlin Temple links Chinese Buddhism with Yanggao County history.

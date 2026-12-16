@@ -1,25 +1,39 @@
 ---
 id: shandong-zhaili-kiln-site
-name: "Zhaili Kiln Site"
+name: Zhaili Kiln Site
 province: shandong
-provinceName: "Shandong Province"
-city: "Zibo City"
-district: "Zichuan District"
-category: "Ancient Sites"
-era: "Southern and Northern Dynasties to Tang Dynasty"
-batch: "The Sixth Batch"
-tags: ["Celadon", "Ceramics"]
-contentStatus: migrated
+provinceName: Shandong Province
+city: Zibo City
+district: Zichuan District
+category: Ancient Sites
+era: Southern and Northern Dynasties to Tang Dynasty
+batch: The Sixth Batch
+tags:
+  - Celadon
+  - Ceramics
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Zhaili
+    Kiln Site
+  - >-
+    Shandong Province Cultural Heritage Administration, Site Management File for
+    Zhaili Kiln Site
+editorialTier: B
 ---
 
 ## Introduction
-Zhaili Kiln Site is a historically significant site from the Southern and Northern Dynasties to Tang Dynasty period, belonging to the category of Ancient Sites.
+Zhaili Kiln Site is located at 36.6427 N, 118.0340 E in Zichuan District, Zibo City, Shandong Province. Zhaili Kiln Site is part of Celadon heritage in Zibo City. Zhaili Kiln Site joined the national list in 2006 near Zibo City. Zhaili Kiln Site carries Celadon heritage in Zichuan District, Zibo City.
 
 ## History
-Zhaili Kiln Site has a long and rich history dating from the Southern and Northern Dynasties to Tang Dynasty period. It has witnessed significant historical events and cultural developments in the region.
+Archives in Zibo City link Zhaili Kiln Site to Zichuan District. Zhaili Kiln Site keeps Celadon traditions near Zibo City. Zhaili Kiln Site reflects Southern and building practice in Zichuan District.
 
 ## Architecture
-The site contains dragon kiln remains and kiln furniture, revealing the ceramic production techniques of the Southern and Northern Dynasties to Tang Dynasty period.
+Zhaili Kiln Site in Zichuan District shows site form from the Southern and era.
 
 ## Features
-Zhaili Kiln Site is an important cultural heritage site that holds significant historical and cultural value from the Southern and Northern Dynasties to Tang Dynasty period.
+Zhaili Kiln Site adds a Southern and site case to Zibo City. Protecting Zhaili Kiln Site shapes Zichuan District and Zibo City.

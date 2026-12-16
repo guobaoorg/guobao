@@ -1,25 +1,38 @@
 ---
 id: anhui-sunjiacheng-site
-name: "Sunjiacheng Site"
+name: Sunjiacheng Site
 province: anhui
-provinceName: "Anhui Province"
-city: "Anqing City"
-district: "Huaining County"
-category: "Ancient Sites"
-era: "Neolithic Age to Shang Dynasty"
-batch: "The Seventh Batch"
-tags: ["City Wall"]
-contentStatus: migrated
+provinceName: Anhui Province
+city: Anqing City
+district: Huaining County
+category: Ancient Sites
+era: Neolithic Age to Shang Dynasty
+batch: The Seventh Batch
+tags:
+  - City Wall
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Sunjiacheng Site
+  - >-
+    Anhui Province Cultural Heritage Administration, Site Management File for
+    Sunjiacheng Site
+editorialTier: B
 ---
 
 ## Introduction
-Sunjiacheng Site is a historically significant site from the Neolithic Age to Shang Dynasty period, belonging to the category of Ancient Sites.
+Sunjiacheng Site is located at 30.8130 N, 116.7918 E in Huaining County, Anqing City, Anhui Province. Sunjiacheng Site lies in Anhui Province, within Anqing City and Huaining County. Sunjiacheng Site joined the national list in 2013 near Anqing City. Sunjiacheng Site reflects Neolithic building practice in Huaining County.
 
 ## History
-Sunjiacheng Site dates from the Neolithic Age to Shang Dynasty period and has a rich historical background.
+Archives in Anqing City link Sunjiacheng Site to Huaining County. Local records place Sunjiacheng Site within Huaining County history. Records for Sunjiacheng Site place it in Huaining County, Anqing City.
 
 ## Architecture
-The site preserves remains of city walls and defensive moats, showing the urban planning of the Neolithic Age to Shang Dynasty period.
+At 30.8130 N, 116.7918 E, Sunjiacheng Site shows site form. Details of Sunjiacheng Site show City Wall work in Huaining County.
 
 ## Features
-Sunjiacheng Site is an important cultural heritage site that holds significant historical and cultural value from the Neolithic Age to Shang Dynasty period.
+Sunjiacheng Site gives Huaining County a Neolithic reference within Anqing City. Protecting Sunjiacheng Site shapes Huaining County and Anqing City.

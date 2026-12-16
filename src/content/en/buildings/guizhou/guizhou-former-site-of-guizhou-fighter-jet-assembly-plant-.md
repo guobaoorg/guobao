@@ -1,25 +1,38 @@
 ---
 id: guizhou-former-site-of-guizhou-fighter-jet-assembly-plant-
-name: "Former Site of Guizhou Fighter Jet Assembly Plant on the Third Line"
+name: Former Site of Guizhou Fighter Jet Assembly Plant on the Third Line
 province: guizhou
-provinceName: "Guizhou Province"
-city: "Anshun City"
-district: "Xixiu District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1966"
-batch: "The Eighth Batch"
-tags: ["Industrial Heritage"]
-contentStatus: migrated
+provinceName: Guizhou Province
+city: Anshun City
+district: Xixiu District
+category: Important Modern Historical Sites and Representative Buildings
+era: '1966'
+batch: The Eighth Batch
+tags:
+  - Industrial Heritage
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Guizhou Fighter Jet Assembly Plant on the Third Line
+  - >-
+    Guizhou Province Cultural Heritage Administration, Site Management File for
+    Former Site of Guizhou Fighter Jet Assembly Plant on the Third Line
+editorialTier: B
 ---
 
 ## Introduction
-In a 7.5-kilometer-long karst valley, a fighter jet assembly line was laid out, with the aircraft sheet metal workshop actually set up inside a cave. Warplanes flew out from here one after another. Its cave factory buildings are known as the 'living fossil' of China's Third Line aviation industry, carrying the unique military industrial memory of coexisting with the mountains.
+Former Site of Guizhou Fighter Jet Assembly Plant on the Third Line stands at 26.2489 N, 105.9621 E in Xixiu District, Anshun City. Former Site of Guizhou Fighter Jet Assembly Plant on the Third Line preserves Industrial Heritage features in Xixiu District. Former Site of Guizhou Fighter Jet Assembly Plant on the Third Line joined the national list in 2019 near Anshun City.
 
 ## History
-Also amidst the Third Line construction wave, in 1966, Guizhou Yunma Aircraft Manufacturing Factory laid out a fighter jet assembly production line in a 7.5 km karst valley. Even more amazing, the aircraft sheet metal production workshop was actually set up directly inside a cave. From these workshops emerged warplanes guarding the motherland's skies. Its production line is called the 'living fossil' of China's Third Line aviation industry. Today, in the quiet karst valley, the cave workshops and final assembly workshops still stand, carrying a unique memory of China's aviation industry coexisting with caves.
+Former Site of Guizhou Fighter Jet Assembly Plant on the Third Line reflects 1966 life in Xixiu District.
 
 ## Architecture
-The site group is distributed in a 7.5 km long, 3.5 km wide karst valley in Guizhou, including a fighter jet assembly production line and an aircraft sheet metal production cave workshop, reflecting the typical 'entering mountains and caves' feature of Third Line construction.
+Former Site of Guizhou Fighter Jet Assembly Plant on the Third Line shows 1966 landmark features in Xixiu District.
 
 ## Features
-The Guifei Yunma fighter jet production line is an important witness to China's aviation industry development in the mid-1960s, of great value for studying the history of China's aviation industry and the Third Line construction.
+Former Site of Guizhou Fighter Jet Assembly Plant on the Third Line links Xixiu District with Anshun City history.

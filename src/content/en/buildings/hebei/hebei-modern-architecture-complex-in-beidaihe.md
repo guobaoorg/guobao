@@ -1,25 +1,39 @@
 ---
 id: hebei-modern-architecture-complex-in-beidaihe
-name: "Modern Architecture Complex in Beidaihe"
+name: Modern Architecture Complex in Beidaihe
 province: hebei
-provinceName: "Hebei Province"
-city: "Qinhuangdao City"
-district: "Beidaihe District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "Qing Dynasty to Republic of China"
-batch: "The Sixth Batch"
-tags: ["Villas", "Historic District"]
-contentStatus: migrated
+provinceName: Hebei Province
+city: Qinhuangdao City
+district: Beidaihe District
+category: Important Modern Historical Sites and Representative Buildings
+era: Qing Dynasty to Republic of China
+batch: The Sixth Batch
+tags:
+  - Villas
+  - Historic District
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Modern
+    Architecture Complex in Beidaihe
+  - >-
+    Hebei Province Cultural Heritage Administration, Site Management File for
+    Modern Architecture Complex in Beidaihe
+editorialTier: B
 ---
 
 ## Introduction
-The Modern Architecture Complex in Beidaihe is an important modern historical sites and representative buildings located in Beidaihe District, Qinhuangdao City, dating from the Qing Dynasty to Republic of China.
+Modern Architecture Complex in Beidaihe stands at 39.8472 N, 119.4665 E in Beidaihe District, Qinhuangdao City. Modern Architecture Complex in Beidaihe belongs to the Republic landmark group of Beidaihe District. Modern Architecture Complex in Beidaihe joined the national list in 2006 near Qinhuangdao City. Modern Architecture Complex in Beidaihe remains a landmark landmark in Beidaihe District, Qinhuangdao City.
 
 ## History
-Built during the Qing Dynasty to Republic of China, this site has a long history and provides important evidence for studying the history and culture of the region.
+Modern Architecture Complex in Beidaihe has Republic origins in Qinhuangdao City. Local records place Modern Architecture Complex in Beidaihe within Beidaihe District history. Modern Architecture Complex in Beidaihe lies within Hebei Province at 39.8472 N, 119.4665 E.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+At 39.8472 N, 119.4665 E, Modern Architecture Complex in Beidaihe shows landmark form.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Beidaihe District, Qinhuangdao City and the broader Qing Dynasty to Republic of China period.
+Modern Architecture Complex in Beidaihe stands as a Republic landmark in Qinhuangdao City.

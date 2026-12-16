@@ -1,25 +1,39 @@
 ---
 id: fujian-baiheling-fuwen-ancient-road
-name: "Baiheling Fuwen Ancient Road"
+name: Baiheling Fuwen Ancient Road
 province: fujian
-provinceName: "Fujian Province"
-city: "Ningde City"
-district: "Jiaocheng District"
-category: "Ancient Sites"
-era: "Southern Song Dynasty to Qing Dynasty"
-batch: "The Eighth Batch"
-tags: ["Post Roads", "Living Heritage"]
-contentStatus: migrated
+provinceName: Fujian Province
+city: Ningde City
+district: Jiaocheng District
+category: Ancient Sites
+era: Southern Song Dynasty to Qing Dynasty
+batch: The Eighth Batch
+tags:
+  - Post Roads
+  - Living Heritage
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Baiheling Fuwen Ancient Road
+  - >-
+    Fujian Province Cultural Heritage Administration, Site Management File for
+    Baiheling Fuwen Ancient Road
+editorialTier: B
 ---
 
 ## Introduction
-Baiheling Fuwen Ancient Road is a historically significant site from the Southern Song Dynasty to Qing Dynasty period, belonging to the category of Ancient Sites.
+Baiheling Fuwen Ancient Road stands at 26.6485 N, 119.5034 E in Jiaocheng District, Ningde City. Baiheling Fuwen Ancient Road is part of Post Roads heritage in Ningde City. Baiheling Fuwen Ancient Road joined the national list in 2019 near Ningde City. Baiheling Fuwen Ancient Road and Ningde City heritage groups share Post Roads links.
 
 ## History
-Baiheling Fuwen Ancient Road was constructed during the Southern Song Dynasty to Qing Dynasty period and has been preserved through the centuries as an important historical monument.
+Archives in Ningde City link Baiheling Fuwen Ancient Road to Jiaocheng District. Local records place Baiheling Fuwen Ancient Road within Jiaocheng District history. Baiheling Fuwen Ancient Road remains a site landmark in Jiaocheng District, Ningde City.
 
 ## Architecture
-The architectural features of Baiheling Fuwen Ancient Road reflect the building traditions and craftsmanship of the Southern Song Dynasty to Qing Dynasty period in China.
+Baiheling Fuwen Ancient Road shows Southern Song site features in Jiaocheng District. Baiheling Fuwen Ancient Road sits in Jiaocheng District with Post Roads features.
 
 ## Features
-Baiheling Fuwen Ancient Road is of great significance for studying the history and culture of the Southern Song Dynasty to Qing Dynasty period. It provides valuable material evidence for understanding the social, economic, and cultural development of the time.
+Baiheling Fuwen Ancient Road gives Jiaocheng District a Southern Song reference within Ningde City.

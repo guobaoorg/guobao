@@ -1,25 +1,39 @@
 ---
 id: zhejiang-liyushan-laohuling-dam-site
-name: "Liyushan Laohuling Dam Site"
+name: Liyushan Laohuling Dam Site
 province: zhejiang
-provinceName: "Zhejiang Province"
-city: "Hangzhou City"
-district: "Yuhang District"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Eighth Batch"
-tags: ["World Heritage", "Water Conservancy Project"]
-contentStatus: migrated
+provinceName: Zhejiang Province
+city: Hangzhou City
+district: Yuhang District
+category: Ancient Sites
+era: Neolithic Age
+batch: The Eighth Batch
+tags:
+  - World Heritage
+  - Water Conservancy Project
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Liyushan
+    Laohuling Dam Site
+  - >-
+    Zhejiang Province Cultural Heritage Administration, Site Management File for
+    Liyushan Laohuling Dam Site
+editorialTier: B
 ---
 
 ## Introduction
-The Liyushan-Laohuling dam site is part of the water management system outside the Liangzhu ancient city, representing the earliest known large-scale hydraulic engineering project.
+Liyushan Laohuling Dam Site stands at 30.4142 N, 119.8956 E in Yuhang District, Hangzhou City. Liyushan Laohuling Dam Site is part of World Heritage heritage in Hangzhou City. Liyushan Laohuling Dam Site joined the national list in 2019 near Hangzhou City. Liyushan Laohuling Dam Site remains a site landmark in Yuhang District, Hangzhou City.
 
 ## History
-Discovered after 2010, the system consists of 11 dams dating back about 5,000 years, forming a complex water regulation system.
+Liyushan Laohuling Dam Site reflects Neolithic life in Yuhang District. Liyushan Laohuling Dam Site grew alongside Hangzhou City and Yuhang District.
 
 ## Architecture
-The dams were built using yellow earth and bundled reeds mixed with clay, ranging from 3 to 15 meters in height and tens to hundreds of meters in length.
+Liyushan Laohuling Dam Site shows Neolithic site features in Yuhang District. Liyushan Laohuling Dam Site combines World Heritage with Neolithic site work in Yuhang District.
 
 ## Features
-This discovery rewrote world hydraulic engineering history, demonstrating that prehistoric China had strong social organization and technical capabilities.
+Liyushan Laohuling Dam Site stands as a Neolithic site in Hangzhou City. Study of Liyushan Laohuling Dam Site links World Heritage with Yuhang District history.

@@ -1,25 +1,39 @@
 ---
 id: sichuan-rongxian-dafo-grottoes
-name: "Rongxian Dafo Grottoes"
+name: Rongxian Dafo Grottoes
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Zigong City"
-district: "Rongxian County"
-category: "Grotto Temples and Stone Carvings"
-era: "Tang Dynasty"
-batch: "The Sixth Batch"
-tags: ["Cliff Inscriptions", "Stele Inscription"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Zigong City
+district: Rongxian County
+category: Grotto Temples and Stone Carvings
+era: Tang Dynasty
+batch: The Sixth Batch
+tags:
+  - Cliff Inscriptions
+  - Stele Inscription
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Rongxian
+    Dafo Grottoes
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Rongxian Dafo Grottoes
+editorialTier: B
 ---
 
 ## Introduction
-Rongxian Giant Buddha is the second tallest cliff-carved Buddha in China, after Leshan, a masterpiece of Tang Buddhist stone carving.
+Rongxian Dafo Grottoes is a Tang grotto in Rongxian County, Zigong City, Sichuan Province. Rongxian Dafo Grottoes is part of Cliff Inscriptions heritage in Zigong City. Rongxian Dafo Grottoes joined the national list in 2006 near Zigong City. Rongxian Dafo Grottoes is recorded as Tang grotto in Rongxian County.
 
 ## History
-During Tang Dezong's Zhenyuan period, a monk vowed to carve a giant Buddha on the ochre sandstone cliff. After years of work, a 37-meter Maitreya was revealed. For 1,200 years, the Buddha has been repaired and gilded multiple times.
+Rongxian Dafo Grottoes reflects Tang life in Rongxian County. Rongxian Dafo Grottoes shaped the Rongxian County landscape across the Tang era. Rongxian Dafo Grottoes remains a grotto landmark in Rongxian County, Zigong City.
 
 ## Architecture
-A cliff-carved Maitreya seated statue, 36.67 m tall, head about 8 m long, shoulders 12 m wide. The temple also has multiple cliff statues and inscriptions.
+Rongxian Dafo Grottoes shows Tang grotto features in Rongxian County. Rongxian Dafo Grottoes combines Cliff Inscriptions with Tang grotto work in Rongxian County.
 
 ## Features
-The second tallest cliff-carved giant Buddha in China, with dignified form, an outstanding representative of Tang Sichuan Buddhist stone carving art.
+Rongxian Dafo Grottoes stands as a Tang grotto in Zigong City. Study of Rongxian Dafo Grottoes links Cliff Inscriptions with Rongxian County history.

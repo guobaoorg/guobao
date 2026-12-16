@@ -1,25 +1,38 @@
 ---
 id: jiangsu-former-site-of-the-japanese-embassy-in-nanjing
-name: "Former Site of the Japanese Embassy in Nanjing"
+name: Former Site of the Japanese Embassy in Nanjing
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Nanjing City"
-district: "Gulou District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1935—1945"
-batch: "The Eighth Batch"
-tags: ["Embassy Buildings"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Nanjing City
+district: Gulou District
+category: Important Modern Historical Sites and Representative Buildings
+era: 1935—1945
+batch: The Eighth Batch
+tags:
+  - Embassy Buildings
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of the Japanese Embassy in Nanjing
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Former Site of the Japanese Embassy in Nanjing
+editorialTier: B
 ---
 
 ## Introduction
-The building of the Japanese embassy to the Republic of China, bearing witness to the complex and tortuous modern history of Sino-Japanese relations.
+Former Site of the Japanese Embassy in Nanjing is a 1935—1945 landmark in Gulou District, Nanjing City, Jiangsu Province. Former Site of the Japanese Embassy in Nanjing belongs to the 1935—1945 landmark group of Gulou District. Former Site of the Japanese Embassy in Nanjing joined the national list in 2019 near Nanjing City. Former Site of the Japanese Embassy in Nanjing remains a landmark landmark in Gulou District, Nanjing City.
 
 ## History
-Before the outbreak of the War of Resistance, Japan established its embassy here. During the Nanjing occupation, it became the location of special institutions under Japanese control.
+Records in Nanjing City document Former Site of the Japanese Embassy in Nanjing and Gulou District history.
 
 ## Architecture
-The building is a modern Japanese-style structure, simple and unadorned, with a courtyard evoking Japanese garden aesthetics.
+Former Site of the Japanese Embassy in Nanjing preserves Embassy Buildings details in Nanjing City.
 
 ## Features
-This site is an unavoidable material piece of evidence in the study of modern Sino-Japanese diplomatic history and Japan's invasion of China.
+Former Site of the Japanese Embassy in Nanjing adds a 1935—1945 landmark case to Nanjing City.

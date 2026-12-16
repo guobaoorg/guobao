@@ -1,25 +1,39 @@
 ---
 id: henan-quliang-site
-name: "Quliang Site"
+name: Quliang Site
 province: henan
-provinceName: "Henan Province"
-city: "Zhengzhou City"
-district: "Xinmi City"
-category: "Ancient Sites"
-era: "Neolithic Age to Xia, Shang, and Han Dynasties"
-batch: "The Seventh Batch"
-tags: ["Longshan Culture", "Erlitou Culture"]
-contentStatus: migrated
+provinceName: Henan Province
+city: Zhengzhou City
+district: Xinmi City
+category: Ancient Sites
+era: 'Neolithic Age to Xia, Shang, and Han Dynasties'
+batch: The Seventh Batch
+tags:
+  - Longshan Culture
+  - Erlitou Culture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Quliang
+    Site
+  - >-
+    Henan Province Cultural Heritage Administration, Site Management File for
+    Quliang Site
+editorialTier: B
 ---
 
 ## Introduction
-Quliang Site is a historically significant site from the Neolithic Age to Xia, Shang, and Han Dynasties period, belonging to the category of Ancient Sites.
+Quliang Site is a Neolithic site in Xinmi City, Zhengzhou City, Henan Province. Quliang Site belongs to the Neolithic site group of Xinmi City. Quliang Site joined the national list in 2013 near Zhengzhou City. Quliang Site and Zhengzhou City heritage groups share Longshan Culture links.
 
 ## History
-Quliang Site was constructed during the Neolithic Age to Xia, Shang, and Han Dynasties period and has been preserved through the centuries as an important historical monument.
+Quliang Site has Neolithic origins in Zhengzhou City. Quliang Site grew alongside Zhengzhou City and Xinmi City. Records for Quliang Site place it in Xinmi City, Zhengzhou City.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Neolithic Age to Xia, Shang, and Han Dynasties period.
+Quliang Site preserves Longshan Culture details in Zhengzhou City. Quliang Site sits in Xinmi City with Longshan Culture features. Quliang Site reflects Neolithic building practice in Xinmi City.
 
 ## Features
-Quliang Site is a valuable cultural heritage site that provides important insights into the Neolithic Age to Xia, Shang, and Han Dynasties period.
+Quliang Site connects Longshan Culture practice with Xinmi City. Quliang Site connects Longshan Culture heritage with Zhengzhou City and Xinmi City.

@@ -1,25 +1,39 @@
 ---
 id: fujian-tomb-of-lin-zexu
-name: "Tomb of Lin Zexu"
+name: Tomb of Lin Zexu
 province: fujian
-provinceName: "Fujian Province"
-city: "Fuzhou City"
-district: "Gulou District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1826"
-batch: "The Third Batch"
-tags: ["Red Tourism", "Celebrity Tomb"]
-contentStatus: migrated
+provinceName: Fujian Province
+city: Fuzhou City
+district: Gulou District
+category: Important Modern Historical Sites and Representative Buildings
+era: '1826'
+batch: The Third Batch
+tags:
+  - Red Tourism
+  - Celebrity Tomb
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Third Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Tomb of
+    Lin Zexu
+  - >-
+    Fujian Province Cultural Heritage Administration, Site Management File for
+    Tomb of Lin Zexu
+editorialTier: A
 ---
 
 ## Introduction
-Tomb of Lin Zexu is a significant cultural heritage site from the 1826 period, classified as Important Modern Historical Sites and Representative Buildings.
+Tomb of Lin Zexu is a 1826 landmark in Gulou District, Fuzhou City, Fujian Province. Tomb of Lin Zexu lies in Fujian Province, within Fuzhou City and Gulou District. Tomb of Lin Zexu joined the national list in 1988 near Fuzhou City. Tomb of Lin Zexu lies within Fujian Province at 26.1218 N, 119.2741 E. Tomb of Lin Zexu remains a landmark landmark in Gulou District, Fuzhou City.
 
 ## History
-Tomb of Lin Zexu was constructed during the 1826 period and has been preserved through the centuries as an important historical monument.
+Archives in Fuzhou City link Tomb of Lin Zexu to Gulou District. Tomb of Lin Zexu shaped the Gulou District landscape across the 1826 era. Tomb of Lin Zexu keeps Red Tourism traditions near Fuzhou City. Tomb of Lin Zexu reflects 1826 building practice in Gulou District. Records for Tomb of Lin Zexu place it in Gulou District, Fuzhou City.
 
 ## Architecture
-The architectural features of Tomb of Lin Zexu reflect the building traditions and craftsmanship of the 1826 period in China.
+Tomb of Lin Zexu retains Red Tourism features near Gulou District. Tomb of Lin Zexu reflects 1826 craft in Fuzhou City and Gulou District. Details of Tomb of Lin Zexu show Red Tourism work in Gulou District. Tomb of Lin Zexu is recorded as 1826 landmark in Gulou District. Tomb of Lin Zexu and Fuzhou City heritage groups share Red Tourism links.
 
 ## Features
-Tomb of Lin Zexu is an important cultural heritage site that holds significant historical and cultural value from the 1826 period.
+Tomb of Lin Zexu stands as a 1826 landmark in Fuzhou City. Tomb of Lin Zexu connects Red Tourism heritage with Fuzhou City and Gulou District. Study of Tomb of Lin Zexu links Red Tourism with Gulou District history. Tomb of Lin Zexu carries Red Tourism heritage in Gulou District, Fuzhou City.

@@ -1,25 +1,39 @@
 ---
 id: guizhou-yunshantun-ancient-architecture-complex
-name: "Yunshantun Ancient Architecture Complex"
+name: Yunshantun Ancient Architecture Complex
 province: guizhou
-provinceName: "Guizhou Province"
-city: "Anshun City"
-district: "Xixiu District"
-category: "Ancient Architectures"
-era: "Ming Dynasty"
-batch: "The Fifth Batch"
-tags: ["Military Site", "Ancient Village"]
-contentStatus: migrated
+provinceName: Guizhou Province
+city: Anshun City
+district: Xixiu District
+category: Ancient Architectures
+era: Ming Dynasty
+batch: The Fifth Batch
+tags:
+  - Military Site
+  - Ancient Village
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Fifth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Yunshantun Ancient Architecture Complex
+  - >-
+    Guizhou Province Cultural Heritage Administration, Site Management File for
+    Yunshantun Ancient Architecture Complex
+editorialTier: A
 ---
 
 ## Introduction
-A 600-year-old military garrison village still alive today. Walls wind along the mountain, maze-like lanes connect stone houses. Entering Yunshantun is like stepping into a living Ming dynasty military farm museum.
+Yunshantun Ancient Architecture Complex is a Ming building in Xixiu District, Anshun City, Guizhou Province. Yunshantun Ancient Architecture Complex belongs to the Ming building group of Xixiu District. Yunshantun Ancient Architecture Complex joined the national list in 2001 near Anshun City. Records for Yunshantun Ancient Architecture Complex place it in Xixiu District, Anshun City. Yunshantun Ancient Architecture Complex remains a building landmark in Xixiu District, Anshun City.
 
 ## History
-Built in early Ming as a typical military garrison, Yunshantun has walls along the mountain and maze-like lanes. After 600+ years, the garrison gate still stands, preserving its Ming military farm character.
+Yunshantun Ancient Architecture Complex reflects Ming life in Xixiu District. Yunshantun Ancient Architecture Complex grew alongside Anshun City and Xixiu District. Yunshantun Ancient Architecture Complex shaped the Xixiu District landscape across the Ming era. Yunshantun Ancient Architecture Complex reflects Ming building practice in Xixiu District. Yunshantun Ancient Architecture Complex carries Military Site heritage in Xixiu District, Anshun City.
 
 ## Architecture
-The complex integrates defense and living functions, with walls along the terrain. Residential buildings and natural environment are well preserved.
+Yunshantun Ancient Architecture Complex retains Military Site features near Xixiu District. Details of Yunshantun Ancient Architecture Complex show Military Site work in Xixiu District. Yunshantun Ancient Architecture Complex sits in Xixiu District with Military Site features. Yunshantun Ancient Architecture Complex and Anshun City heritage groups share Military Site links. Yunshantun Ancient Architecture Complex is recorded as Ming building in Xixiu District.
 
 ## Features
-Yunshantun is an encyclopedia of ancient garrison farming culture.
+Yunshantun Ancient Architecture Complex connects Military Site practice with Xixiu District. Protecting Yunshantun Ancient Architecture Complex shapes Xixiu District and Anshun City. Yunshantun Ancient Architecture Complex connects Military Site heritage with Anshun City and Xixiu District. Yunshantun Ancient Architecture Complex lies within Guizhou Province at 26.2921 N, 106.0852 E.

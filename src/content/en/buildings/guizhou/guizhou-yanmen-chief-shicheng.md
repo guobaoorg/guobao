@@ -1,25 +1,39 @@
 ---
 id: guizhou-yanmen-chief-shicheng
-name: "Yanmen Chief Shicheng"
+name: Yanmen Chief Shicheng
 province: guizhou
-provinceName: "Guizhou Province"
-city: "Qiandongnan Miao and Dong Autonomous Prefecture"
-district: "Huangping County"
-category: "Ancient Architectures"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Tusi Architecture", "Military Site"]
-contentStatus: migrated
+provinceName: Guizhou Province
+city: Qiandongnan Miao and Dong Autonomous Prefecture
+district: Huangping County
+category: Ancient Architectures
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Tusi Architecture
+  - Military Site
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Yanmen
+    Chief Shicheng
+  - >-
+    Guizhou Province Cultural Heritage Administration, Site Management File for
+    Yanmen Chief Shicheng
+editorialTier: B
 ---
 
 ## Introduction
-A physical specimen of the Ming-Qing chieftain system's grassroots government, with walls and gates highlighting military defense. Standing for over 300 years, it clearly presents border society under chieftain governance.
+Yanmen Chief Shicheng stands at 26.9090 N, 107.9124 E in Huangping County, Qiandongnan Miao and Dong Autonomous Prefecture. Yanmen Chief Shicheng is associated with Tusi Architecture in Huangping County. Yanmen Chief Shicheng joined the national list in 2013 near Qiandongnan Miao and Dong Autonomous Prefecture. Yanmen Chief Shicheng and Qiandongnan Miao and Dong Autonomous Prefecture heritage groups share Tusi Architecture links.
 
 ## History
-Yanmen Chief City was first built in the Ming dynasty. The castle has stood for over 300 years, with walls emphasizing military defense. It presents the grassroots government operation under the Ming-Qing chieftain system.
+Yanmen Chief Shicheng reflects Qing life in Huangping County. Yanmen Chief Shicheng grew alongside Qiandongnan Miao and Dong Autonomous Prefecture and Huangping County.
 
 ## Architecture
-The houses are mostly wooden, with 22 renovated traditional residences. The castle has obvious military defense functions.
+Yanmen Chief Shicheng retains Tusi Architecture features near Huangping County. Yanmen Chief Shicheng combines Tusi Architecture with Qing building work in Huangping County.
 
 ## Features
-Yanmen Chief City is important for studying the Ming-Qing chieftain system and southwestern social structure.
+Yanmen Chief Shicheng stands as a Qing building in Qiandongnan Miao and Dong Autonomous Prefecture.

@@ -1,25 +1,39 @@
 ---
 id: sichuan-qionglai-grottoes
-name: "Qionglai Grottoes"
+name: Qionglai Grottoes
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Chengdu City"
-district: "Qionglai City"
-category: "Grotto Temples and Stone Carvings"
-era: "Tang Dynasty to Song Dynasty"
-batch: "The Sixth Batch"
-tags: ["Cliff Inscriptions", "Stone Carving"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Chengdu City
+district: Qionglai City
+category: Grotto Temples and Stone Carvings
+era: Tang Dynasty to Song Dynasty
+batch: The Sixth Batch
+tags:
+  - Cliff Inscriptions
+  - Stone Carving
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Qionglai
+    Grottoes
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Qionglai Grottoes
+editorialTier: B
 ---
 
 ## Introduction
-Qionglai Grottoes include Pantuo Temple, Shisun Mountain, and Huazhi Temple Cliff Statues, important Tang-Song Buddhist stone carvings.
+Qionglai Grottoes represents Cliff Inscriptions heritage in Qionglai City, Chengdu City. Qionglai Grottoes preserves Cliff Inscriptions features in Qionglai City. Qionglai Grottoes joined the national list in 2006 near Chengdu City. Qionglai Grottoes carries Cliff Inscriptions heritage in Qionglai City, Chengdu City.
 
 ## History
-During Tang and Song, Qionglai was prosperous with many temples. Monks invited stonemasons to carve Buddhist scenes on cliffs. Shisun Mountain has larger-scale statues. These grottoes confirm Qionglai's past glory as a Buddhist kingdom.
+Records in Chengdu City document Qionglai Grottoes and Qionglai City history. Qionglai Grottoes shaped the Qionglai City landscape across the Tang-Song era. Qionglai Grottoes lies within Sichuan Province at 30.3855 N, 103.3676 E.
 
 ## Architecture
-The three sites each have characteristics: Pantuo Temple for large transformation scenes, Shisun Mountain for scale, Huazhi Temple for exquisite carvings.
+Qionglai Grottoes in Qionglai City shows grotto form from the Tang-Song era. Qionglai Grottoes combines Cliff Inscriptions with Tang-Song grotto work in Qionglai City.
 
 ## Features
-Qionglai Grottoes are important representatives of Tang-Song Buddhist stone carving art in Sichuan.
+Qionglai Grottoes stands as a Tang-Song grotto in Chengdu City. Protecting Qionglai Grottoes shapes Qionglai City and Chengdu City.

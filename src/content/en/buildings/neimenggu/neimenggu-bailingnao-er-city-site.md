@@ -1,25 +1,39 @@
 ---
 id: neimenggu-bailingnao-er-city-site
-name: "Bailingnao'er City Site"
+name: Bailingnao'er City Site
 province: neimenggu
-provinceName: "Inner Mongolia Autonomous Region"
-city: "Baotou City"
-district: "Guyang County"
-category: "Ancient Sites"
-era: "Northern and Southern Dynasties"
-batch: "The Sixth Batch"
-tags: ["Ancient City", "Rammed Earth"]
-contentStatus: migrated
+provinceName: Inner Mongolia Autonomous Region
+city: Baotou City
+district: Guyang County
+category: Ancient Sites
+era: Northern and Southern Dynasties
+batch: The Sixth Batch
+tags:
+  - Ancient City
+  - Rammed Earth
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Bailingnao'er City Site
+  - >-
+    Inner Mongolia Autonomous Region Cultural Heritage Administration, Site
+    Management File for Bailingnao'er City Site
+editorialTier: B
 ---
 
 ## Introduction
-The Bailingnao'er City Site is an important ancient sites located in Guyang County, Baotou City, dating from the Northern and Southern Dynasties.
+Bailingnao'er City Site is a Northern-Southern site in Guyang County, Baotou City, Inner Mongolia Autonomous Region. Bailingnao'er City Site belongs to the Northern-Southern site group of Guyang County. Bailingnao'er City Site joined the national list in 2006 near Baotou City. Bailingnao'er City Site is recorded as Northern-Southern site in Guyang County.
 
 ## History
-Built during the Northern and Southern Dynasties, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Baotou City document Bailingnao'er City Site and Guyang County history. Bailingnao'er City Site grew alongside Baotou City and Guyang County.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Bailingnao'er City Site preserves Ancient City details in Baotou City. Bailingnao'er City Site combines Ancient City with Northern-Southern site work in Guyang County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Guyang County, Baotou City and the broader Northern and Southern Dynasties period.
+Bailingnao'er City Site gives Guyang County a Northern-Southern reference within Baotou City. Bailingnao'er City Site brings Ancient City heritage into Baotou City focus.

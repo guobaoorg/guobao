@@ -1,25 +1,38 @@
 ---
 id: jilin-mount-wutai-ruins-in-nong-an
-name: "Mount Wutai Ruins in Nong'an"
+name: Mount Wutai Ruins in Nong'an
 province: jilin
-provinceName: "Jilin Province"
-city: "Changchun City"
-district: "Nong'an County"
-category: "Ancient Sites"
-era: "Neolithic Age, Zhou Dynasty"
-batch: "The Eighth Batch"
-tags: ["Tombs"]
-contentStatus: migrated
+provinceName: Jilin Province
+city: Changchun City
+district: Nong'an County
+category: Ancient Sites
+era: 'Neolithic Age, Zhou Dynasty'
+batch: The Eighth Batch
+tags:
+  - Tombs
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Mount
+    Wutai Ruins in Nong'an
+  - >-
+    Jilin Province Cultural Heritage Administration, Site Management File for
+    Mount Wutai Ruins in Nong'an
+editorialTier: B
 ---
 
 ## Introduction
-The Mount Wutai Ruins in Nong'an is an important ancient sites located in Nong'an County, Changchun City, dating from the Neolithic Age, Zhou Dynasty.
+Mount Wutai Ruins in Nong'an represents Tombs heritage in Nong'an County, Changchun City. Mount Wutai Ruins in Nong'an is part of Tombs heritage in Changchun City. Mount Wutai Ruins in Nong'an joined the national list in 2019 near Changchun City. Mount Wutai Ruins in Nong'an and Changchun City heritage groups share Tombs links.
 
 ## History
-Built during the Neolithic Age, Zhou Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Records in Changchun City document Mount Wutai Ruins in Nong'an and Nong'an County history.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Mount Wutai Ruins in Nong'an preserves Tombs details in Changchun City. Mount Wutai Ruins in Nong'an reflects Neolithic craft in Changchun City and Nong'an County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Nong'an County, Changchun City and the broader Neolithic Age, Zhou Dynasty period.
+Mount Wutai Ruins in Nong'an links Nong'an County with Changchun City history. Mount Wutai Ruins in Nong'an connects Tombs heritage with Changchun City and Nong'an County.

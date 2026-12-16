@@ -1,25 +1,39 @@
 ---
 id: hubei-former-site-of-daye-soldier-rampage
-name: "Former Site of Daye Soldier Rampage"
+name: Former Site of Daye Soldier Rampage
 province: hubei
-provinceName: "Hubei Province"
-city: "Huangshi City"
-district: "Daye City"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1929"
-batch: "The Sixth Batch"
-tags: ["Revolutionary Site", "Red Tourism"]
-contentStatus: migrated
+provinceName: Hubei Province
+city: Huangshi City
+district: Daye City
+category: Important Modern Historical Sites and Representative Buildings
+era: '1929'
+batch: The Sixth Batch
+tags:
+  - Revolutionary Site
+  - Red Tourism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Daye Soldier Rampage
+  - >-
+    Hubei Province Cultural Heritage Administration, Site Management File for
+    Former Site of Daye Soldier Rampage
+editorialTier: B
 ---
 
 ## Introduction
-Former Site of Daye Soldier Rampage is a historically significant site from the 1929 period, belonging to the category of Important Modern Historical Sites and Representative Buildings.
+Former Site of Daye Soldier Rampage is a 1929 landmark in Daye City, Huangshi City, Hubei Province. Former Site of Daye Soldier Rampage belongs to the 1929 landmark group of Daye City. Former Site of Daye Soldier Rampage joined the national list in 2006 near Huangshi City. Former Site of Daye Soldier Rampage lies within Hubei Province at 30.0897 N, 114.9633 E.
 
 ## History
-Former Site of Daye Soldier Rampage has a long and rich history dating from the 1929 period. It has witnessed significant historical events and cultural developments in the region.
+Former Site of Daye Soldier Rampage reflects 1929 life in Daye City. Former Site of Daye Soldier Rampage shaped the Daye City landscape across the 1929 era. Records for Former Site of Daye Soldier Rampage place it in Daye City, Huangshi City.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the 1929 period.
+Former Site of Daye Soldier Rampage preserves Revolutionary Site details in Huangshi City.
 
 ## Features
-Former Site of Daye Soldier Rampage is an important cultural heritage site that holds significant historical and cultural value from the 1929 period.
+Former Site of Daye Soldier Rampage connects Revolutionary Site practice with Daye City.

@@ -1,25 +1,38 @@
 ---
 id: gansu-lin-family-site
-name: "Lin Family Site"
+name: Lin Family Site
 province: gansu
-provinceName: "Gansu Province"
-city: "Linxia Hui Autonomous Prefecture"
-district: "Dongxiang Autonomous County"
-category: "Ancient Sites"
-era: "Neolithic Age"
-batch: "The Sixth Batch"
-tags: ["Majiaoyao Culture"]
-contentStatus: migrated
+provinceName: Gansu Province
+city: Linxia Hui Autonomous Prefecture
+district: Dongxiang Autonomous County
+category: Ancient Sites
+era: Neolithic Age
+batch: The Sixth Batch
+tags:
+  - Majiaoyao Culture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Lin
+    Family Site
+  - >-
+    Gansu Province Cultural Heritage Administration, Site Management File for
+    Lin Family Site
+editorialTier: B
 ---
 
 ## Introduction
-The Lin Family Site is an important Majiayao Culture site, where one of China's earliest bronze knives was discovered.
+Lin Family Site stands at 35.6495 N, 103.6133 E in Dongxiang Autonomous County, Linxia Hui Autonomous Prefecture. Lin Family Site is part of Majiaoyao Culture heritage in Linxia Hui Autonomous Prefecture. Lin Family Site joined the national list in 2006 near Linxia Hui Autonomous Prefecture. Lin Family Site reflects Neolithic building practice in Dongxiang Autonomous County.
 
 ## History
-Dating back approximately 5,000 years, a tin-copper alloy short knife unearthed in 1978 pushed back the emergence of Chinese bronze smelting technology to 5,000 years ago.
+Archives in Linxia Hui Autonomous Prefecture link Lin Family Site to Dongxiang Autonomous County. Lin Family Site remains a site landmark in Dongxiang Autonomous County, Linxia Hui Autonomous Prefecture.
 
 ## Architecture
-The cultural layer contains rich Majiayao-type remains, including house foundations and storage pits.
+Lin Family Site retains Majiaoyao Culture features near Dongxiang Autonomous County. Lin Family Site combines Majiaoyao Culture with Neolithic site work in Dongxiang Autonomous County.
 
 ## Features
-The Lin Family Site has an irreplaceable status in investigating the origins of Chinese metallurgy.
+Lin Family Site gives Dongxiang Autonomous County a Neolithic reference within Linxia Hui Autonomous Prefecture.

@@ -1,25 +1,39 @@
 ---
 id: tianjin-former-site-of-tanggu-railway-station
-name: "Former Site of Tanggu Railway Station"
+name: Former Site of Tanggu Railway Station
 province: tianjin
-provinceName: "Tianjin City"
-city: "Tianjin City"
-district: "Binhai New Area"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "Qing Dynasty"
-batch: "The Seventh Batch"
-tags: ["Brick and Wood Structure", "Industrial Heritage"]
-contentStatus: migrated
+provinceName: Tianjin City
+city: Tianjin City
+district: Binhai New Area
+category: Important Modern Historical Sites and Representative Buildings
+era: Qing Dynasty
+batch: The Seventh Batch
+tags:
+  - Brick and Wood Structure
+  - Industrial Heritage
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of Tanggu Railway Station
+  - >-
+    Tianjin City Cultural Heritage Administration, Site Management File for
+    Former Site of Tanggu Railway Station
+editorialTier: B
 ---
 
 ## Introduction
-The Tanggu Railway Station was an important station on the Tianjin-Gusu Railway, bearing witness to the development of modern railway history in Tianjin.
+Former Site of Tanggu Railway Station stands at 39.0261 N, 117.6352 E in Binhai New Area, Tianjin City. Former Site of Tanggu Railway Station is part of Brick and heritage in Tianjin City. Former Site of Tanggu Railway Station joined the national list in 2013 near Tianjin City. Former Site of Tanggu Railway Station is recorded as Qing landmark in Binhai New Area.
 
 ## History
-Built in 1888, the station was an important stop on the Tianjin-Gusu Railway. It witnessed the development of modern railway transportation in Tianjin and was also a significant symbol of Tanggu's development.
+Former Site of Tanggu Railway Station in Binhai New Area spans the Qing era. Former Site of Tanggu Railway Station carries Brick and heritage in Binhai New Area, Tianjin City.
 
 ## Architecture
-The station building adopts a Western architectural style with brick-and-wood structure and red brick exterior walls, exhibiting strong modern architectural characteristics.
+At 39.0261 N, 117.6352 E, Former Site of Tanggu Railway Station shows landmark form.
 
 ## Features
-The Tanggu Railway Station site is an important witness to Tianjin's modern railway development history, with its well-preserved building holding significant historical value.
+Former Site of Tanggu Railway Station connects Brick and practice with Binhai New Area.

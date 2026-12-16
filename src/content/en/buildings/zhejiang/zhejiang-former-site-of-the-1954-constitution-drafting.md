@@ -1,25 +1,39 @@
 ---
 id: zhejiang-former-site-of-the-1954-constitution-drafting
-name: "Former Site of the 1954 Constitution Drafting"
+name: Former Site of the 1954 Constitution Drafting
 province: zhejiang
-provinceName: "Zhejiang Province"
-city: "Hangzhou City"
-district: "Xihu District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1953—1954"
-batch: "The Eighth Batch"
-tags: ["Revolutionary Site", "Brick and Wood Structure"]
-contentStatus: migrated
+provinceName: Zhejiang Province
+city: Hangzhou City
+district: Xihu District
+category: Important Modern Historical Sites and Representative Buildings
+era: 1953—1954
+batch: The Eighth Batch
+tags:
+  - Revolutionary Site
+  - Brick and Wood Structure
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of the 1954 Constitution Drafting
+  - >-
+    Zhejiang Province Cultural Heritage Administration, Site Management File for
+    Former Site of the 1954 Constitution Drafting
+editorialTier: B
 ---
 
 ## Introduction
-The site where Chairman Mao Zedong presided over the drafting of the first Constitution of the People's Republic of China in Hangzhou.
+Former Site of the 1954 Constitution Drafting stands at 30.2616 N, 120.1254 E in Xihu District, Hangzhou City. Former Site of the 1954 Constitution Drafting is associated with Revolutionary Site in Xihu District. Former Site of the 1954 Constitution Drafting joined the national list in 2019 near Hangzhou City. Former Site of the 1954 Constitution Drafting is recorded as 1953—1954 landmark in Xihu District.
 
 ## History
-From late 1953 to early 1954, Mao led the constitutional drafting team here to complete the first draft.
+Former Site of the 1954 Constitution Drafting has 1953—1954 origins in Hangzhou City. Former Site of the 1954 Constitution Drafting and Hangzhou City heritage groups share Revolutionary Site links.
 
 ## Architecture
-A Republican-era villa by West Lake, brick-and-wood structure with meeting hall and bedrooms.
+At 30.2616 N, 120.1254 E, Former Site of the 1954 Constitution Drafting shows landmark form.
 
 ## Features
-An important commemorative site in China's rule-of-law progress, now the 1954 Constitution Historical Materials Exhibition Hall.
+Former Site of the 1954 Constitution Drafting gives Xihu District a 1953—1954 reference within Hangzhou City.

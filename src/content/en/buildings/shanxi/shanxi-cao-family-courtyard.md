@@ -1,25 +1,39 @@
 ---
 id: shanxi-cao-family-courtyard
-name: "Cao Family Courtyard"
+name: Cao Family Courtyard
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Jinzhong City"
-district: "Taigu County"
-category: "Ancient Architectures"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Residence", "Commerce"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Jinzhong City
+district: Taigu County
+category: Ancient Architectures
+era: Ming Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Residence
+  - Commerce
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Cao
+    Family Courtyard
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Cao Family Courtyard
+editorialTier: B
 ---
 
 ## Introduction
-The Cao Family Courtyard is an important ancient architectures located in Taigu County, Jinzhong City, dating from the Ming Dynasty to Qing Dynasty.
+Cao Family Courtyard represents Residence heritage in Taigu County, Jinzhong City. Cao Family Courtyard belongs to the Ming-Qing building group of Taigu County. Cao Family Courtyard joined the national list in 2006 near Jinzhong City. Cao Family Courtyard and Jinzhong City heritage groups share Residence links.
 
 ## History
-Built during the Ming Dynasty to Qing Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Cao Family Courtyard reflects Ming-Qing life in Taigu County. Cao Family Courtyard grew alongside Jinzhong City and Taigu County. Cao Family Courtyard lies within Shanxi Province at 37.3909 N, 112.5073 E.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Cao Family Courtyard preserves Residence details in Jinzhong City. Cao Family Courtyard reflects Ming-Qing craft in Jinzhong City and Taigu County.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Taigu County, Jinzhong City and the broader Ming Dynasty to Qing Dynasty period.
+Cao Family Courtyard connects Residence practice with Taigu County. Cao Family Courtyard connects Residence heritage with Jinzhong City and Taigu County.

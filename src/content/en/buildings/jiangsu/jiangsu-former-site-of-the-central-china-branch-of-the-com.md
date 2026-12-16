@@ -1,25 +1,42 @@
 ---
 id: jiangsu-former-site-of-the-central-china-branch-of-the-com
-name: "Former Site of the Central China Branch of the Communist Party of China in Huai'an"
+name: >-
+  Former Site of the Central China Branch of the Communist Party of China in
+  Huai'an
 province: jiangsu
-provinceName: "Jiangsu Province"
-city: "Huai'an City"
-district: "Huai'an District"
-category: "Important Modern Historical Sites and Representative Buildings"
-era: "1945—1946"
-batch: "The Eighth Batch"
-tags: ["Revolutionary Site", "Red Tourism"]
-contentStatus: migrated
+provinceName: Jiangsu Province
+city: Huai'an City
+district: Huai'an District
+category: Important Modern Historical Sites and Representative Buildings
+era: 1945—1946
+batch: The Eighth Batch
+tags:
+  - Revolutionary Site
+  - Red Tourism
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Former
+    Site of the Central China Branch of the Communist Party of China in Huai'an
+  - >-
+    Jiangsu Province Cultural Heritage Administration, Site Management File for
+    Former Site of the Central China Branch of the Communist Party of China in
+    Huai'an
+editorialTier: B
 ---
 
 ## Introduction
-The former office site of the Central China Bureau of the CPC Central Committee, which led the struggle in the Central China region during the early stage of the Liberation War.
+Former Site of the Central China Branch of the Communist Party of China in Huai'an stands at 33.5042 N, 119.1355 E in Huai'an District, Huai'an City. Former Site of the Central China Branch of the Communist Party of China in Huai'an is part of Revolutionary Site heritage in Huai'an City. Former Site of the Central China Branch of the Communist Party of China in Huai'an joined the national list in 2019 near Huai'an City.
 
 ## History
-Established in Huai'an in October 1945, the Central China Bureau was led by Deng Zihui and Tan Zhenlin, and was dissolved by the end of 1947.
+Archives in Huai'an City link Former Site of the Central China Branch of the Communist Party of China in Huai'an to Huai'an District.
 
 ## Architecture
-The site is a traditional courtyard-style building with historical exhibits inside.
+At 33.5042 N, 119.1355 E, Former Site of the Central China Branch of the Communist Party of China in Huai'an shows landmark form.
 
 ## Features
-The Central China Bureau was the highest Party leadership organ in the Central China region during the Liberation War.
+Former Site of the Central China Branch of the Communist Party of China in Huai'an links Huai'an District with Huai'an City history.

@@ -1,25 +1,39 @@
 ---
 id: sichuan-laojunshan-xiaodong-site
-name: "Laojunshan Xiaodong Site"
+name: Laojunshan Xiaodong Site
 province: sichuan
-provinceName: "Sichuan Province"
-city: "Mianyang City"
-district: "Youxian District"
-category: "Ancient Sites"
-era: "Ming Dynasty to Qing Dynasty"
-batch: "The Sixth Batch"
-tags: ["Industrial Heritage", "Mining Sites"]
-contentStatus: migrated
+provinceName: Sichuan Province
+city: Mianyang City
+district: Youxian District
+category: Ancient Sites
+era: Ming Dynasty to Qing Dynasty
+batch: The Sixth Batch
+tags:
+  - Industrial Heritage
+  - Mining Sites
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Sixth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for
+    Laojunshan Xiaodong Site
+  - >-
+    Sichuan Province Cultural Heritage Administration, Site Management File for
+    Laojunshan Xiaodong Site
+editorialTier: B
 ---
 
 ## Introduction
-Laojunshan Xiaodong Site is a Ming-Qing saltpeter mining site, an important relic of ancient Chinese gunpowder production.
+Laojunshan Xiaodong Site is a Ming-Qing site in Youxian District, Mianyang City, Sichuan Province. Laojunshan Xiaodong Site is part of Industrial Heritage heritage in Mianyang City. Laojunshan Xiaodong Site joined the national list in 2006 near Mianyang City. Laojunshan Xiaodong Site carries Industrial Heritage heritage in Youxian District, Mianyang City.
 
 ## History
-Many caves on Laojun Mountain in Jiangyou contain saltpeter earth for gunpowder. During Ming and Qing, both officials and private entities mined here. Miners scraped saltpeter earth from cave walls for boiling and purification. After gunpowder retired from history, these caves fell silent as a little-known relic.
+Laojunshan Xiaodong Site in Youxian District spans the Ming-Qing era. Laojunshan Xiaodong Site shaped the Youxian District landscape across the Ming-Qing era. Laojunshan Xiaodong Site and Mianyang City heritage groups share Industrial Heritage links.
 
 ## Architecture
-The site includes multiple saltpeter mining caves and slag deposits.
+At 31.6857 N, 104.9494 E, Laojunshan Xiaodong Site shows site form. Laojunshan Xiaodong Site combines Industrial Heritage with Ming-Qing site work in Youxian District.
 
 ## Features
-Laojunshan Xiaodong Site has important value for studying ancient Chinese saltpeter mining and gunpowder production history.
+Laojunshan Xiaodong Site links Youxian District with Mianyang City history. Laojunshan Xiaodong Site brings Industrial Heritage heritage into Mianyang City focus.

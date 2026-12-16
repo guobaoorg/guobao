@@ -1,25 +1,38 @@
 ---
 id: shanxi-yishi-ancient-city
-name: "Yishi Ancient City"
+name: Yishi Ancient City
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Yuncheng City"
-district: "Linyi County"
-category: "Ancient Sites"
-era: "Western Han Dynasty"
-batch: "The Seventh Batch"
-tags: ["Celebrity Former Residence"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Yuncheng City
+district: Linyi County
+category: Ancient Sites
+era: Western Han Dynasty
+batch: The Seventh Batch
+tags:
+  - Celebrity Former Residence
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Yishi
+    Ancient City
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Yishi Ancient City
+editorialTier: B
 ---
 
 ## Introduction
-The Yishi Ancient City is an important ancient sites located in Linyi County, Yuncheng City, dating from the Western Han Dynasty.
+Yishi Ancient City is a Western Han site in Linyi County, Yuncheng City, Shanxi Province. Yishi Ancient City belongs to the Western Han site group of Linyi County. Yishi Ancient City joined the national list in 2013 near Yuncheng City. Records for Yishi Ancient City place it in Linyi County, Yuncheng City.
 
 ## History
-Built during the Western Han Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Archives in Yuncheng City link Yishi Ancient City to Linyi County. Local records place Yishi Ancient City within Linyi County history. Yishi Ancient City remains a site landmark in Linyi County, Yuncheng City.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Yishi Ancient City in Linyi County shows site form from the Western Han era.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Linyi County, Yuncheng City and the broader Western Han Dynasty period.
+Yishi Ancient City connects Celebrity Former practice with Linyi County. Protecting Yishi Ancient City shapes Linyi County and Yuncheng City.

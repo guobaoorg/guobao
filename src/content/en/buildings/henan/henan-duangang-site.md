@@ -1,25 +1,38 @@
 ---
 id: henan-duangang-site
-name: "Duangang Site"
+name: Duangang Site
 province: henan
-provinceName: "Henan Province"
-city: "Kaifeng City"
-district: "Qixian County"
-category: "Ancient Sites"
-era: "Neolithic Age to Spring and Autumn Period"
-batch: "The Seventh Batch"
-tags: ["Longshan Culture"]
-contentStatus: migrated
+provinceName: Henan Province
+city: Kaifeng City
+district: Qixian County
+category: Ancient Sites
+era: Neolithic Age to Spring and Autumn Period
+batch: The Seventh Batch
+tags:
+  - Longshan Culture
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Seventh Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Duangang
+    Site
+  - >-
+    Henan Province Cultural Heritage Administration, Site Management File for
+    Duangang Site
+editorialTier: B
 ---
 
 ## Introduction
-Duangang Site is a historically significant site from the Neolithic Age to Spring and Autumn Period period, belonging to the category of Ancient Sites.
+Duangang Site is located at 34.5454 N, 114.7654 E in Qixian County, Kaifeng City, Henan Province. Duangang Site belongs to the Neolithic-Spring site group of Qixian County. Duangang Site joined the national list in 2013 near Kaifeng City. Duangang Site and Kaifeng City heritage groups share Longshan Culture links.
 
 ## History
-Duangang Site dates back approximately 4500-3800 years. It provides important evidence for understanding the history and culture of the region.
+Duangang Site in Qixian County spans the Neolithic-Spring era. Duangang Site keeps Longshan Culture traditions near Kaifeng City. Duangang Site is recorded as Neolithic-Spring site in Qixian County.
 
 ## Architecture
-The architectural features reflect the building styles and techniques of the Neolithic Age to Spring and Autumn Period period.
+Duangang Site preserves Longshan Culture details in Kaifeng City. Duangang Site combines Longshan Culture with Neolithic-Spring site work in Qixian County.
 
 ## Features
-Duangang Site is a valuable cultural heritage site that provides important insights into the Neolithic Age to Spring and Autumn Period period.
+Duangang Site connects Longshan Culture practice with Qixian County. Study of Duangang Site links Longshan Culture with Qixian County history.

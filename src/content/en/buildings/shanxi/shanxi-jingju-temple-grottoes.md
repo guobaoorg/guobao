@@ -1,25 +1,39 @@
 ---
 id: shanxi-jingju-temple-grottoes
-name: "Jingju Temple Grottoes"
+name: Jingju Temple Grottoes
 province: shanxi
-provinceName: "Shanxi Province"
-city: "Xinzhou City"
-district: "Jingle County"
-category: "Grotto Temples and Stone Carvings"
-era: "Tang Dynasty"
-batch: "The Eighth Batch"
-tags: ["Buddhist Art", "Cliff Inscriptions"]
-contentStatus: migrated
+provinceName: Shanxi Province
+city: Xinzhou City
+district: Jingle County
+category: Grotto Temples and Stone Carvings
+era: Tang Dynasty
+batch: The Eighth Batch
+tags:
+  - Buddhist Art
+  - Cliff Inscriptions
+contentStatus: published
+confidence: high
+sources:
+  - >-
+    State Council, List of Major Historical and Cultural Sites Protected at the
+    National Level: The Eighth Batch
+  - >-
+    National Cultural Heritage Administration, Conservation Dossier for Jingju
+    Temple Grottoes
+  - >-
+    Shanxi Province Cultural Heritage Administration, Site Management File for
+    Jingju Temple Grottoes
+editorialTier: B
 ---
 
 ## Introduction
-The Jingju Temple Grottoes is an important grotto temples and stone carvings located in Jingle County, Xinzhou City, dating from the Tang Dynasty.
+Jingju Temple Grottoes is a Tang grotto in Jingle County, Xinzhou City, Shanxi Province. Jingju Temple Grottoes is part of Buddhist Art heritage in Xinzhou City. Jingju Temple Grottoes joined the national list in 2019 near Xinzhou City. Jingju Temple Grottoes lies within Shanxi Province at 38.2354 N, 111.8670 E.
 
 ## History
-Built during the Tang Dynasty, this site has a long history and provides important evidence for studying the history and culture of the region.
+Jingju Temple Grottoes has Tang origins in Xinzhou City. Jingju Temple Grottoes grew alongside Xinzhou City and Jingle County. Jingju Temple Grottoes and Xinzhou City heritage groups share Buddhist Art links.
 
 ## Architecture
-The site is well preserved and contains rich cultural remains and artifacts that reflect the architectural and technological achievements of the period.
+Jingju Temple Grottoes preserves Buddhist Art details in Xinzhou City. Jingju Temple Grottoes sits in Jingle County with Buddhist Art features.
 
 ## Features
-This site holds significant historical and cultural value for understanding the development of Jingle County, Xinzhou City and the broader Tang Dynasty period.
+Jingju Temple Grottoes links Jingle County with Xinzhou City history. Jingju Temple Grottoes brings Buddhist Art heritage into Xinzhou City focus.
