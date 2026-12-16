@@ -984,7 +984,7 @@
       "province": "beijing",
       "batch": 2,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "calligraphy-of-masters",
@@ -996,7 +996,7 @@
       "province": "beijing",
       "batch": 2,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "orchid-pavilion-preface-feng-chengsu-copy",
@@ -1008,7 +1008,7 @@
       "province": "beijing",
       "batch": 2,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "boyuan-tie",
@@ -1020,7 +1020,7 @@
       "province": "beijing",
       "batch": 2,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "pingfu-tie",
@@ -1032,7 +1032,7 @@
       "province": "beijing",
       "batch": 2,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "three-calligraphy-scrolls",
