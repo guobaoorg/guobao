@@ -1464,7 +1464,7 @@
       "province": "xinjiang",
       "batch": 3,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "embroidered-buddha",
@@ -1476,7 +1476,7 @@
       "province": "gansu",
       "batch": 3,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "checkered-brocade",
@@ -1488,7 +1488,7 @@
       "province": "xinjiang",
       "batch": 3,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "brocade-robe",
@@ -1500,7 +1500,7 @@
       "province": "beijing",
       "batch": 3,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "stone-drums",
@@ -1512,7 +1512,7 @@
       "province": "beijing",
       "batch": 3,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "six-steeds-of-zhaoling",
