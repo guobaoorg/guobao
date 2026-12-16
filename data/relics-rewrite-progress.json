@@ -1404,7 +1404,7 @@
       "province": "anhui",
       "batch": 3,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "wooden-pearl-relary-standard",
@@ -1416,7 +1416,7 @@
       "province": "jiangsu",
       "batch": 3,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "ivory-comb",
@@ -1428,7 +1428,7 @@
       "province": "shandong",
       "batch": 3,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "green-glass-jar",
@@ -1440,7 +1440,7 @@
       "province": "beijing",
       "batch": 3,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "green-glass-vial",
@@ -1452,7 +1452,7 @@
       "province": "beijing",
       "batch": 3,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "woven-robe",
