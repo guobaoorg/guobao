@@ -1,18 +1,18 @@
 {
- "generatedAt": "2026-12-16T09:22:17.989Z",
+ "generatedAt": "2026-12-16T09:38:03.662Z",
  "gate": false,
  "summary": {
   "craft": {
-   "total": 100,
-   "pass": 92,
+   "total": 106,
+   "pass": 98,
    "warn": 8,
    "fail": 0,
    "byStatus": {
-    "published": 100
+    "published": 106
    },
    "dimFail": {},
    "dimWarn": {
-    "template": 13
+    "template": 8
    },
    "reasonCount": {}
   }
@@ -200,14 +200,8 @@
     {
      "level": "warn",
      "dim": "template",
-     "code": "template_similarity_zh",
-     "message": "中文跨条目 8 字重合率 10.3%（≥ 10% 提醒）"
-    },
-    {
-     "level": "warn",
-     "dim": "template",
      "code": "template_similarity_en",
-     "message": "英文跨条目 5 词重合率 15.0%（≥ 10% 提醒）"
+     "message": "英文跨条目 5 词重合率 13.9%（≥ 10% 提醒）"
     }
    ]
   },
@@ -240,14 +234,8 @@
     {
      "level": "warn",
      "dim": "template",
-     "code": "template_similarity_zh",
-     "message": "中文跨条目 8 字重合率 11.5%（≥ 10% 提醒）"
-    },
-    {
-     "level": "warn",
-     "dim": "template",
      "code": "template_similarity_en",
-     "message": "英文跨条目 5 词重合率 14.5%（≥ 10% 提醒）"
+     "message": "英文跨条目 5 词重合率 13.9%（≥ 10% 提醒）"
     }
    ]
   },
@@ -326,7 +314,7 @@
      "level": "warn",
      "dim": "template",
      "code": "template_similarity_en",
-     "message": "英文跨条目 5 词重合率 14.3%（≥ 10% 提醒）"
+     "message": "英文跨条目 5 词重合率 13.3%（≥ 10% 提醒）"
     }
    ]
   },
@@ -334,6 +322,15 @@
    "site": "craft",
    "id": "jingdezhen-porcelain",
    "name": "景德镇手工制瓷技艺",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "jingling-scripture-printing",
+   "name": "金陵刻经印刷技艺",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -413,16 +410,19 @@
     {
      "level": "warn",
      "dim": "template",
-     "code": "template_similarity_zh",
-     "message": "中文跨条目 8 字重合率 10.2%（≥ 10% 提醒）"
-    },
-    {
-     "level": "warn",
-     "dim": "template",
      "code": "template_similarity_en",
-     "message": "英文跨条目 5 词重合率 12.2%（≥ 10% 提醒）"
+     "message": "英文跨条目 5 词重合率 12.0%（≥ 10% 提醒）"
     }
    ]
+  },
+  {
+   "site": "craft",
+   "id": "mianzhu-woodblock-new-year-picture",
+   "name": "绵竹木版年画",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
   },
   {
    "site": "craft",
@@ -489,14 +489,8 @@
     {
      "level": "warn",
      "dim": "template",
-     "code": "template_similarity_zh",
-     "message": "中文跨条目 8 字重合率 10.4%（≥ 10% 提醒）"
-    },
-    {
-     "level": "warn",
-     "dim": "template",
      "code": "template_similarity_en",
-     "message": "英文跨条目 5 词重合率 16.8%（≥ 10% 提醒）"
+     "message": "英文跨条目 5 词重合率 15.1%（≥ 10% 提醒）"
     }
    ]
   },
@@ -557,7 +551,7 @@
      "level": "warn",
      "dim": "template",
      "code": "template_similarity_en",
-     "message": "英文跨条目 5 词重合率 12.2%（≥ 10% 提醒）"
+     "message": "英文跨条目 5 词重合率 11.2%（≥ 10% 提醒）"
     }
    ]
   },
@@ -574,6 +568,15 @@
    "site": "craft",
    "id": "qingtian-stone-carving",
    "name": "青田石雕",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "qingyang-incense-sachet",
+   "name": "庆阳香包绣制",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -617,14 +620,8 @@
     {
      "level": "warn",
      "dim": "template",
-     "code": "template_similarity_zh",
-     "message": "中文跨条目 8 字重合率 10.4%（≥ 10% 提醒）"
-    },
-    {
-     "level": "warn",
-     "dim": "template",
      "code": "template_similarity_en",
-     "message": "英文跨条目 5 词重合率 16.5%（≥ 10% 提醒）"
+     "message": "英文跨条目 5 词重合率 15.5%（≥ 10% 提醒）"
     }
    ]
   },
@@ -668,6 +665,15 @@
    "site": "craft",
    "id": "shu-embroidery",
    "name": "蜀绣",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "shui-horse-tail-embroidery",
+   "name": "水族马尾绣",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -792,6 +798,15 @@
   },
   {
    "site": "craft",
+   "id": "tu-embroidery",
+   "name": "土族盘绣",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
    "id": "uyghur-muqam",
    "name": "新疆维吾尔木卡姆艺术",
    "status": "published",
@@ -838,7 +853,7 @@
      "level": "warn",
      "dim": "template",
      "code": "template_similarity_en",
-     "message": "英文跨条目 5 词重合率 12.8%（≥ 10% 提醒）"
+     "message": "英文跨条目 5 词重合率 12.4%（≥ 10% 提醒）"
     }
    ]
   },
@@ -999,6 +1014,15 @@
    "site": "craft",
    "id": "zhuang-brocade",
    "name": "壮族织锦技艺",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "zhuxianzhen-woodblock-new-year-picture",
+   "name": "朱仙镇木版年画",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
