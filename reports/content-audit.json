@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-16T05:12:53.427Z",
+ "generatedAt": "2026-12-16T05:19:58.418Z",
  "gate": false,
  "summary": {
   "relics": {
-   "total": 142,
-   "pass": 101,
+   "total": 147,
+   "pass": 106,
    "warn": 0,
    "fail": 41,
    "byStatus": {
-    "published": 101,
+    "published": 106,
     "draft": 41
    },
    "dimFail": {
@@ -556,6 +556,15 @@
    "site": "relics",
    "id": "bunian-tu-emperor-taizong-of-tang-receiving-the-ti",
    "name": "步辇图",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
+   "id": "cai-xiang-self-written-poems",
+   "name": "蔡襄自书诗",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -1857,6 +1866,15 @@
   },
   {
    "site": "relics",
+   "id": "gaoyi-tu-seven-sages",
+   "name": "高逸图",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
    "id": "gold-scepter",
    "name": "金杖",
    "status": "draft",
@@ -2524,6 +2542,15 @@
      "message": "英文跨条目 5 词重合率 57.6%（≥ 20%）"
     }
    ]
+  },
+  {
+   "site": "relics",
+   "id": "han-qi-letters",
+   "name": "韩琦行楷信札卷",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
   },
   {
    "site": "relics",
@@ -3586,6 +3613,15 @@
      "message": "英文跨条目 5 词重合率 59.9%（≥ 20%）"
     }
    ]
+  },
+  {
+   "site": "relics",
+   "id": "kanshu-tu-collating-books",
+   "name": "勘书图",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
   },
   {
    "site": "relics",
@@ -6023,6 +6059,15 @@
      "message": "英文跨条目 5 词重合率 60.6%（≥ 20%）"
     }
    ]
+  },
+  {
+   "site": "relics",
+   "id": "shurangama-sutra-essentials",
+   "name": "楞严经旨要",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
   },
   {
    "site": "relics",

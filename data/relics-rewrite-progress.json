@@ -1164,7 +1164,7 @@
       "province": "beijing",
       "batch": 2,
       "existing": false,
-      "done": false
+      "done": true
     },
     {
       "id": "han-qi-letters",
@@ -1176,7 +1176,7 @@
       "province": "guizhou",
       "batch": 2,
       "existing": false,
-      "done": false
+      "done": true
     },
     {
       "id": "shurangama-sutra-essentials",
@@ -1188,7 +1188,7 @@
       "province": "shanghai",
       "batch": 2,
       "existing": false,
-      "done": false
+      "done": true
     },
     {
       "id": "gaoyi-tu-seven-sages",
@@ -1200,7 +1200,7 @@
       "province": "shanghai",
       "batch": 2,
       "existing": false,
-      "done": false
+      "done": true
     },
     {
       "id": "kanshu-tu-collating-books",
@@ -1212,7 +1212,7 @@
       "province": "jiangsu",
       "batch": 2,
       "existing": false,
-      "done": false
+      "done": true
     },
     {
       "id": "ivory-carving-with-double-birds-and-sun",
