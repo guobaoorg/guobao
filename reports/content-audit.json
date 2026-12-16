@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-16T05:51:21.601Z",
+ "generatedAt": "2026-12-16T05:53:37.939Z",
  "gate": false,
  "summary": {
   "relics": {
-   "total": 161,
-   "pass": 161,
+   "total": 166,
+   "pass": 166,
    "warn": 0,
    "fail": 0,
    "byStatus": {
-    "published": 161
+    "published": 166
    },
    "dimFail": {},
    "dimWarn": {},
@@ -74,6 +74,15 @@
    "site": "relics",
    "id": "blue-and-white-underglaze-red-porcelain-granary",
    "name": "青花釉里红瓷仓",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
+   "id": "boat-shaped-painted-pottery-vessel-with-net-pattern",
+   "name": "新石器时代仰韶文化彩陶网纹船形壶",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -299,6 +308,15 @@
    "site": "relics",
    "id": "cao-quan-stele-rubbing",
    "name": "曹全碑初拓本",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
+   "id": "celadon-granary-jar-with-applied-figurines-yong-an-third-year-mark",
+   "name": "吴“永安三年”款青釉堆塑谷仓罐",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -1017,8 +1035,35 @@
   },
   {
    "site": "relics",
+   "id": "painted-pottery-dou-with-eight-pointed-star-design",
+   "name": "新石器时代大汶口文化彩陶八角星纹豆",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
    "id": "painted-pottery-jar-with-stork-fish-and-stone-axe-",
    "name": "彩绘鹳鱼石斧图陶缸",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
+   "id": "painted-pottery-plate-with-coiled-dragon",
+   "name": "新石器时代龙山文化彩绘蟠龙纹陶盘",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
+   "id": "painted-pottery-two-handled-bottle-with-human-figure",
+   "name": "新石器时代仰韶文化彩陶人形双系瓶",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",

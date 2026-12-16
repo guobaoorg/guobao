@@ -1,0 +1,28 @@
+---
+id: painted-pottery-dou-with-eight-pointed-star-design
+name: "Painted Pottery Dou with Eight-pointed Star Design"
+era: "新石器时代"
+category: "陶器"
+museum: "山东省文物考古研究所"
+province: shandong
+provinceName: "山东省"
+batch: 3
+protection: "Grade I"
+excavation: "Excavated in 1978 at the Dawenkou site, Tai'an, Shandong"
+tags: ["Pottery", "Neolithic", "Forbidden from Export"]
+confidence: "high"
+contentStatus: published
+sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Shandong Provincial Institute of Cultural Relics and Archaeology note on the eight-pointed star painted dou", "Shandong Publicity Network article on the Dawenkou site", "Confucius Museum lecture series on early ritual culture in Shandong", "Dazhong Daily article on the eight-pointed star painted dou"]
+---
+
+## Introduction
+The Painted Pottery Dou with Eight-pointed Star Design, also called the eight-pointed star painted stemmed bowl, is Dawenkou culture painted pottery for serving food, in the third batch of relics forbidden from exhibition abroad, kept in the Shandong Provincial Institute of Cultural Relics and Archaeology. Excavated in 1978 at the Dawenkou site, Tai'an, Shandong, it is 28.4 cm high, 26 cm in rim diameter and 14.5 cm in foot diameter. Made of fine red clay with a deep red slip over the whole, it has a bowl with rounded lip and deep belly like a basin on a flaring high ring foot. The rim face is painted white as ground, with patterns of half-moons alternating with vertical strokes in brown ochre and red; the bowl's belly, on the dark red ground, carries five square-centred eight-pointed stars in white whose rays radiate in all directions, the stars separated by pairs of white vertical lines; the bell-shaped foot has a brown band with a continuous white geometric design of bracket- or shell-like arcs. Symmetrical in composition, strong in red, white and brown contrast, fluent and naive in line, the eight-pointed star is among the most representative Dawenkou painted motifs, often interpreted as the radiating sun, or as heaven round and earth square and the four seasons and eight directions.
+
+## History
+The Dawenkou site lies on both banks of the Dawen River between Dawenkou town, Daiyue district, Tai'an, and Ciyao town, Ningyang county, Shandong, dating from about 6300 to 4600 years ago, an important central settlement of the late Neolithic Haidai region. In 1959, rescue excavation ahead of construction uncovered 133 tombs with over 2,400 pottery, stone, bone and jade objects, and in 1964 Xia Nai formally named the Dawenkou culture. In 1974 and 1978 the Shandong archaeological authorities excavated again, clearing a number of middle and late Dawenkou tombs, and from the 1978 season came this painted dou. In the middle Dawenkou period painted pottery flourished, with dou, bowls, basins and jars, the eight-pointed star and linked-fence patterns most distinctive, the painted dou being the signature object. As a food vessel the dou was often buried with pig heads, jaws and trotters as offerings, perhaps serving also as ritual ware. Dawenkou followed Beixin culture and preceded Longshan, and its ritual elements and vessel sets influenced later Xia and Shang culture. In 2013 it was listed in the third batch of relics forbidden from exhibition abroad.
+
+## Body
+The dou was built of fine red clay, the surface covered with a deep red slip and burnished. The bowl is basin-like with deep belly, rounded lip and near-upright mouth, the lower part drawing in to meet the foot; the foot is narrow above and broad below, flaring like a trumpet with a flat base, steadying the tall slender vessel. The painting uses white, brown ochre, red ochre and black, switching between red on white and white on red to mark out zones. The rim face is grounded in white and carries a band of half-moons alternating with vertical lines in brown and red, like sun and moon in motion when seen from above. The belly is the main field: on the deep red slip are five white square-centred eight-pointed stars, each a central square with eight triangular points projecting outward, some edges outlined in dark colour, separated by pairs of white vertical lines, red and white alternating in brisk rhythm. The foot has two broad brown bands enclosing a continuous white geometric pattern of bracket-shaped arcs joined end to end around the foot. Polychrome painting, symmetry with variation, strong yet clear colour, and a three-part progression from fine to open to dense ornament give the vessel a strong ceremonial and decorative presence.
+
+## Value
+The dou is the signature painted work of the Dawenkou culture, its stemmed form and eight-pointed star providing a standard specimen for the middle Dawenkou painted design system, colour use and painting technique. The eight-pointed star occurs on prehistoric objects of the east, including the Lingjiatan jade plaque and other Dawenkou pottery, and is often read as a symbol of sun worship, an expression of heaven round and earth square, or the idea of four seasons and eight directions, important for eastern prehistoric religion, astronomy and regional exchange. As a food vessel often buried with pig offerings in high-ranking tombs, the dou embodies the first stirrings of ritual and wealth difference in the middle and late Dawenkou culture, offering material for early ritual civilisation in Haidai. Its flaring high foot, polychrome ornament and orderly composition hold a notable place in prehistoric Chinese ceramic art. In 2013 it was listed in the third batch of relics forbidden from exhibition abroad.

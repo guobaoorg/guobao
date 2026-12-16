@@ -1944,7 +1944,7 @@
       "province": "beijing",
       "batch": 3,
       "existing": false,
-      "done": false
+      "done": true
     },
     {
       "id": "painted-pottery-plate-with-coiled-dragon",
@@ -1956,7 +1956,7 @@
       "province": "beijing",
       "batch": 3,
       "existing": false,
-      "done": false
+      "done": true
     },
     {
       "id": "painted-pottery-two-handled-bottle-with-human-figure",
@@ -1968,7 +1968,7 @@
       "province": "gansu",
       "batch": 3,
       "existing": false,
-      "done": false
+      "done": true
     },
     {
       "id": "painted-pottery-dou-with-eight-pointed-star-design",
@@ -1980,7 +1980,7 @@
       "province": "shandong",
       "batch": 3,
       "existing": false,
-      "done": false
+      "done": true
     },
     {
       "id": "celadon-granary-jar-with-applied-figurines-yong-an-third-year-mark",
@@ -1992,7 +1992,7 @@
       "province": "beijing",
       "batch": 3,
       "existing": false,
-      "done": false
+      "done": true
     },
     {
       "id": "celadon-tiger-shaped-chamber-pot-chiwu-fourteenth-year-mark",
