@@ -2030,6 +2030,60 @@
       "protection": "国家一级",
       "iucn": "濒危(EN)",
       "province": "guangxi"
+    },
+    {
+      "name": "川金丝猴",
+      "nameEn": "Golden Snub-nosed Monkey",
+      "scientificName": "Rhinopithecus roxellana",
+      "category": "哺乳动物",
+      "protection": "国家一级",
+      "iucn": "濒危(EN)",
+      "province": "sichuan"
+    },
+    {
+      "name": "海南坡鹿",
+      "nameEn": "Hainan Eld's Deer",
+      "scientificName": "Rucervus eldii hainanus",
+      "category": "哺乳动物",
+      "protection": "国家一级",
+      "iucn": "濒危(EN)",
+      "province": "hainan"
+    },
+    {
+      "name": "普氏原羚",
+      "nameEn": "Przewalski's Gazelle",
+      "scientificName": "Procapra przewalskii",
+      "category": "哺乳动物",
+      "protection": "国家一级",
+      "iucn": "濒危(EN)",
+      "province": "qinghai"
+    },
+    {
+      "name": "野骆驼",
+      "nameEn": "Wild Bactrian Camel",
+      "scientificName": "Camelus ferus",
+      "category": "哺乳动物",
+      "protection": "国家一级",
+      "iucn": "极危(CR)",
+      "province": "gansu"
+    },
+    {
+      "name": "黑颈鹤",
+      "nameEn": "Black-necked Crane",
+      "scientificName": "Grus nigricollis",
+      "category": "鸟类",
+      "protection": "国家一级",
+      "iucn": "近危(NT)",
+      "province": "qinghai"
+    },
+    {
+      "name": "白鹤",
+      "nameEn": "Siberian Crane",
+      "scientificName": "Leucogeranus leucogeranus",
+      "category": "鸟类",
+      "protection": "国家一级",
+      "iucn": "极危(CR)",
+      "province": "jiangxi"
     }
   ]
 }
