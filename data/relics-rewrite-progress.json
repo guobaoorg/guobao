@@ -2244,7 +2244,7 @@
       "province": "jilin",
       "batch": 3,
       "existing": false,
-      "done": false
+      "done": true
     },
     {
       "id": "dengfeng-kiln-pearly-ground-vase-with-tiger-and-leopard",
@@ -2256,7 +2256,7 @@
       "province": "beijing",
       "batch": 3,
       "existing": false,
-      "done": false
+      "done": true
     },
     {
       "id": "yuan-blue-and-white-meiping-with-xiao-he-pursuing-han-xin",
@@ -2268,7 +2268,7 @@
       "province": "jiangsu",
       "batch": 3,
       "existing": false,
-      "done": false
+      "done": true
     },
     {
       "id": "blue-glazed-white-dragon-meiping",
@@ -2280,7 +2280,7 @@
       "province": "jiangsu",
       "batch": 3,
       "existing": false,
-      "done": false
+      "done": true
     },
     {
       "id": "jade-dragon-of-hongshan-culture",
@@ -2292,7 +2292,7 @@
       "province": "beijing",
       "batch": 3,
       "existing": false,
-      "done": false
+      "done": true
     },
     {
       "id": "jade-yue-with-deity-and-beast-mask",

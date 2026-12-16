@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-16T06:04:45.829Z",
+ "generatedAt": "2026-12-16T06:07:48.215Z",
  "gate": false,
  "summary": {
   "relics": {
-   "total": 186,
-   "pass": 186,
+   "total": 191,
+   "pass": 191,
    "warn": 0,
    "fail": 0,
    "byStatus": {
-    "published": 186
+    "published": 191
    },
    "dimFail": {},
    "dimWarn": {},
@@ -74,6 +74,15 @@
    "site": "relics",
    "id": "blue-and-white-underglaze-red-porcelain-granary",
    "name": "青花釉里红瓷仓",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
+   "id": "blue-glazed-white-dragon-meiping",
+   "name": "元蓝釉白龙纹梅瓶",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -504,6 +513,15 @@
   },
   {
    "site": "relics",
+   "id": "dengfeng-kiln-pearly-ground-vase-with-tiger-and-leopard",
+   "name": "宋登封窑珍珠地划花虎豹纹瓶",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
    "id": "dense-snow-on-reed-banks",
    "name": "芦汀密雪图",
    "status": "published",
@@ -666,6 +684,15 @@
   },
   {
    "site": "relics",
+   "id": "guan-kiln-zun-with-tubular-handles",
+   "name": "北宋官窑贯耳尊",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
    "id": "guo-jizi-bai-pan-water-vessel",
    "name": "虢季子白盘",
    "status": "published",
@@ -794,6 +821,15 @@
    "site": "relics",
    "id": "ivory-cup-inlaid-with-turquoise",
    "name": "嵌绿松石象牙杯",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
+   "id": "jade-dragon-of-hongshan-culture",
+   "name": "红山文化玉龙",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -1667,6 +1703,15 @@
    "site": "relics",
    "id": "yaozhou-kiln-makara-shaped-water-dropper",
    "name": "五代耀州窑摩羯形水盂",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
+   "id": "yuan-blue-and-white-meiping-with-xiao-he-pursuing-han-xin",
+   "name": "元青花萧何月下追韩信图梅瓶",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
