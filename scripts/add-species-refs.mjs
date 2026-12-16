@@ -7,6 +7,8 @@ const add = [
   { name: '藏野驴', nameEn: 'Tibetan Wild Ass', scientificName: 'Equus kiang', category: '哺乳动物', protection: '国家一级', iucn: '无危(LC)', province: 'qinghai' },
   { name: '野牦牛', nameEn: 'Wild Yak', scientificName: 'Bos mutus', category: '哺乳动物', protection: '国家一级', iucn: '易危(VU)', province: 'qinghai' },
   { name: '云豹', nameEn: 'Clouded Leopard', scientificName: 'Neofelis nebulosa', category: '哺乳动物', protection: '国家一级', iucn: '易危(VU)', province: 'yunnan' },
+  { name: '中华穿山甲', nameEn: 'Chinese Pangolin', scientificName: 'Manis pentadactyla', category: '哺乳动物', protection: '国家一级', iucn: '极危(CR)', province: 'yunnan' },
+  { name: '东北豹', nameEn: 'Amur Leopard', scientificName: 'Panthera pardus orientalis', category: '哺乳动物', protection: '国家一级', iucn: '极危(CR)', province: 'jilin' },
 ];
 for (const a of add) if (!fr.flagshipSpecies.some((x) => x.name === a.name)) fr.flagshipSpecies.push(a);
 fs.writeFileSync(p, JSON.stringify(fr, null, 2) + '\n', 'utf8');

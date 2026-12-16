@@ -2129,6 +2129,24 @@
       "protection": "国家一级",
       "iucn": "易危(VU)",
       "province": "yunnan"
+    },
+    {
+      "name": "中华穿山甲",
+      "nameEn": "Chinese Pangolin",
+      "scientificName": "Manis pentadactyla",
+      "category": "哺乳动物",
+      "protection": "国家一级",
+      "iucn": "极危(CR)",
+      "province": "yunnan"
+    },
+    {
+      "name": "东北豹",
+      "nameEn": "Amur Leopard",
+      "scientificName": "Panthera pardus orientalis",
+      "category": "哺乳动物",
+      "protection": "国家一级",
+      "iucn": "极危(CR)",
+      "province": "jilin"
     }
   ]
 }
