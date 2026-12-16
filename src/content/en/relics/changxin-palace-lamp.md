@@ -1,28 +1,28 @@
 ---
 id: changxin-palace-lamp
 name: "Changxin Palace Lamp"
-era: "Han Dynasty"
-category: "Bronze"
+era: "西汉"
+category: "青铜器"
 museum: "河北博物院"
 province: hebei
 provinceName: "河北省"
 batch: 1
 protection: "Grade I"
-excavation: ""
-tags: ["Bronze", "Han Dynasty", "Forbidden from Export"]
+excavation: "1968年河北满城陵山二号墓"
+tags: ["青铜器", "西汉", "禁止出境展览"]
 confidence: "high"
-contentStatus: draft
-sources: ["国家文物局禁止出国(境)展览文物名录", "河北博物院官网藏品信息", "学术图录交叉验证"]
+contentStatus: published
+sources: ["河北博物院《满城汉墓》陈列图录", "国家文物局首批禁止出国（境）展览文物名录", "《文物》满城汉墓发掘报告"]
 ---
 
 ## Introduction
-Changxin Palace Lamp is a Han Dynasty bronze and one of the 195 relics forbidden from export (Batch 1), currently housed in 河北博物院. As a representative bronze of the Han Dynasty, it holds exceptional historical, artistic, and scientific value as a tangible testament to Chinese civilization.
+The Changxin Palace Lamp is a gilded bronze lamp excavated in 1968 from Tomb No. 2 at Lingshan in Mancheng, Hebei, the burial of Dou Wan, wife of Liu Sheng, Prince Jing of Zhongshan of the Western Han. It stands 48 centimetres high and weighs 15.85 kilograms, taking the form of a kneeling palace maid who holds the lamp with both hands. Its body can be taken apart in six sections, and inscriptions including the words for the Changxin palace bathhouse gave it its name. Now in the Hebei Museum, it joined the first export-ban list in 2002 and is admired for its ingenious design and realistic modelling.
 
 ## History
-Changxin Palace Lamp dates to the Han Dynasty. The Han Dynasty was a period of remarkable achievement in craftsmanship and aesthetics. Surviving intact for over a millennium, it attests to the continuity of Chinese civilization.
+Nine inscriptions totalling about sixty-five characters name owners and places of use, among them a marquis's household, the Changxin palace bathhouse and an imperial inner-store office. Scholars suggest the lamp passed from the household of the Marquis of Yangxin to the Changxin Palace of the empress dowager and finally into Dou Wan's tomb. The Mancheng tombs were discovered in 1968 during mountain quarrying, and archaeological excavation of Tomb No. 2 followed. The lamp came from the burial chamber; some gilding had worn away, but its form and parts were largely intact and were later restored.
 
 ## Body
-As a Han Dynasty bronze, Changxin Palace Lamp embodies the pinnacle of bronze craftsmanship of its time. Its refined technique, distinctive form, and elegant decoration embody the superb skill and aesthetic pursuit of ancient artisans.
+The maid wears her hair in a bun covered by a scarf and a deep-curved robe. She kneels with her left hand supporting the lamp base while her raised right arm lets a wide sleeve hang over the lamp. The head, right arm, shade, tray, base and body can be removed for cleaning and moving. The hollow right arm and sleeve form a flue: smoke is drawn into the hollow torso and absorbed by water stored at the bottom, reducing indoor fumes. A rotating curved shade lets the user adjust the light and direction, and the whole surface is gilded with fluent lines marking the robe.
 
 ## Value
-Changxin Palace Lamp is among the relics forbidden from export, representing irreplaceable historical, artistic, and scientific value. As a precious relic, it is vital material evidence for studying Han Dynasty history, culture, and technology. The list of 195 relics forbidden from export represents China's highest level of cultural relic protection — Changxin Palace Lamp truly deserves the title of "national treasure among national treasures."
+The lamp combines lighting, dimming and smoke removal in one object, showing that Western Han craftsmen understood airflow, bronze casting and fitted moving parts. Its inscriptions supply written clues to the circulation of court objects and to palace and workshop administration, while the realistic figure offers direct evidence for Han dress, posture and court life. It has long been treated as a representative work of Han bronze art.

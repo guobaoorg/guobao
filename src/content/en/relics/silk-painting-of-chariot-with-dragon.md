@@ -1,28 +1,28 @@
 ---
 id: silk-painting-of-chariot-with-dragon
 name: "Silk Painting of Chariot with Dragon"
-era: "Warring States"
-category: "Painting & Calligraphy"
+era: "战国中晚期"
+category: "书画"
 museum: "湖南博物院"
 province: hunan
 provinceName: "湖南省"
 batch: 1
 protection: "Grade I"
-excavation: ""
-tags: ["Painting & Calligraphy", "Warring States", "Forbidden from Export"]
+excavation: "1973年湖南长沙子弹库一号墓"
+tags: ["书画", "战国中晚期", "禁止出境展览"]
 confidence: "high"
-contentStatus: draft
-sources: ["国家文物局禁止出国(境)展览文物名录", "湖南博物院官网藏品信息", "学术图录交叉验证"]
+contentStatus: published
+sources: ["湖南博物院官网《战国人物御龙帛画》", "国家文物局首批禁止出国（境）展览文物名录", "《文物》长沙子弹库楚墓清理简报"]
 ---
 
 ## Introduction
-Silk Painting of Chariot with Dragon is a Warring States painting & calligraphy and one of the 195 relics forbidden from export (Batch 1), currently housed in 湖南博物院. As a representative painting & calligraphy of the Warring States, it holds exceptional historical, artistic, and scientific value as a tangible testament to Chinese civilization.
+The Silk Painting of a Man Riding a Dragon is a Warring States silk painting unearthed in 1973 from Chu Tomb No. 1 at Zidanku in Changsha, Hunan. It measures 37.5 centimetres high and 28 centimetres wide. At the centre a man in a tall hat and sash, wearing a sword, stands in profile on a dragon and holds its reins as he rides through the air. Now in the Hunan Museum, it joined the first export-ban list in 2002. Together with the silk painting of a figure with phoenix and dragon it is celebrated as one of the twin masterpieces of pre-Qin painting.
 
 ## History
-Silk Painting of Chariot with Dragon dates to the Warring States. The Warring States was a period of remarkable achievement in craftsmanship and aesthetics. Surviving intact for over a millennium, it attests to the continuity of Chinese civilization.
+Tomb No. 1 at Zidanku had been looted in 1942, and its famous silk manuscript found its way abroad. In 1973 archaeologists re-excavated the tomb and found this painting on the board between the coffin lid and the outer coffin. A bamboo rod was attached across the top with a brown silk cord at its centre, allowing it to be hung, which shows that it served as a funerary banner. Chu people of the Warring States believed the soul could ascend to heaven, and such banners were placed near the coffin during burial rites to guide the soul of the deceased upward.
 
 ## Body
-As a Warring States painting & calligraphy, Silk Painting of Chariot with Dragon embodies the pinnacle of painting & calligraphy craftsmanship of its time. Its refined technique, distinctive form, and elegant decoration embody the superb skill and aesthetic pursuit of ancient artisans.
+The painting is drawn in ink on dark brown plain silk with a little light colour. Facing left, the man in his tall hat and broad robe, a sword at his waist, has a calm bearing beneath a canopy. The tassels of the canopy, his hat ribbons and the folds of his sleeves stream backward, conveying rapid motion in the wind. The dragon raises its head and curls its tail, its body bent like a boat; a long-necked crane or phoenix stands on the tail looking upward, while a carp swims below the dragon's belly. Fine lines define the man's face and hair, and the drapery flows freely.
 
 ## Value
-Silk Painting of Chariot with Dragon is among the relics forbidden from export, representing irreplaceable historical, artistic, and scientific value. As a precious relic, it is vital material evidence for studying Warring States history, culture, and technology. The list of 195 relics forbidden from export represents China's highest level of cultural relic protection — Silk Painting of Chariot with Dragon truly deserves the title of "national treasure among national treasures."
+The banner shows that independent paintings already existed in the late Warring States and that an expressive linear portrait style had taken shape, making it essential for the history of early Chinese painting. The dress, sword and canopy provide visual material for Chu material culture, while the dragon, crane and fish and the theme of the soul's ascent offer key evidence for Chu mythology and for the continuation of such banners into the early Han.

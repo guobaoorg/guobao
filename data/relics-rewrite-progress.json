@@ -624,7 +624,7 @@
       "province": "hebei",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "changxin-palace-lamp",
@@ -636,7 +636,7 @@
       "province": "hebei",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "bronze-screen-components",
@@ -648,7 +648,7 @@
       "province": "guangdong",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "horn-shaped-jade-cup",
@@ -660,7 +660,7 @@
       "province": "guangdong",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "silk-painting-of-chariot-with-dragon",
@@ -672,7 +672,7 @@
       "province": "hunan",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "silk-painting-of-dragon-and-phoenix",
