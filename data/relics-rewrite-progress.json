@@ -804,7 +804,7 @@
       "province": "beijing",
       "batch": 2,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "herding-horses-by-wei-yan",
@@ -816,7 +816,7 @@
       "province": "beijing",
       "batch": 2,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "along-the-river-during-the-qingming-festival",
@@ -828,7 +828,7 @@
       "province": "beijing",
       "batch": 2,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "ode-to-the-red-cliff",
@@ -840,7 +840,7 @@
       "province": "beijing",
       "batch": 2,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "emperor-zhongxuan-playing-chess",
@@ -852,7 +852,7 @@
       "province": "beijing",
       "batch": 2,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "insects-and-birds",

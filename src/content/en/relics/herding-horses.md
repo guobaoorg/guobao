@@ -1,28 +1,28 @@
 ---
 id: herding-horses
 name: "Herding Horses"
-era: "Northern Song"
-category: "Painting & Calligraphy"
+era: "北宋"
+category: "书画"
 museum: "故宫博物院"
 province: beijing
 provinceName: "北京市"
 batch: 2
 protection: "Grade I"
 excavation: ""
-tags: ["Painting & Calligraphy", "Northern Song", "Forbidden from Export"]
+tags: ["书画", "北宋", "禁止出境展览"]
 confidence: "high"
-contentStatus: draft
-sources: ["国家文物局禁止出国(境)展览文物名录", "故宫博物院官网藏品信息", "学术图录交叉验证"]
+contentStatus: published
+sources: ["故宫博物院官网《宋祁序江山放牧图卷》藏品资料", "国家文物局第二批禁止出国（境）展览文物名录", "《石渠宝笈初编》著录"]
 ---
 
 ## Introduction
-Herding Horses is a Northern Song painting & calligraphy and one of the 195 relics forbidden from export (Batch 2), currently housed in 故宫博物院. As a representative painting & calligraphy of the Northern Song, it holds exceptional historical, artistic, and scientific value as a tangible testament to Chinese civilization.
+Herding Horses is a Northern Song handscroll in ink and colour on silk by Qi Xu, measuring 47.3 centimetres high and 115.6 centimetres wide. Using a level far-view composition, it shows herdsmen and cattle among lake shores and slopes in early spring, with cattle drinking, lifting their heads, turning or walking slowly. Now in the Palace Museum, it joined the second export-ban list in 2012. It is Qi Xu's only surviving work and a representative of Song genre and animal painting.
 
 ## History
-Herding Horses dates to the Northern Song. The Northern Song was a period of remarkable achievement in craftsmanship and aesthetics. Surviving intact for over a millennium, it attests to the continuity of Chinese civilization.
+Little is known of Qi Xu's life beyond his Jiangnan origin. The Northern Song imperial catalogue Xuanhe Huapu records that he excelled in flowers, bamboo and birds and was also skilled in painting cattle, following Dai Song with an emphasis on observation; forty-four of his works were listed. This scroll has no artist's signature or seal. A thin gold-script title slip by Emperor Zhangzong of Jin is mounted before the painting, while Qing collector Liang Qingbiao wrote a label and the Qianlong emperor added a five-character regulated poem. Seals of Geng Zhaozhong, Liang Qingbiao and others are also present.
 
 ## Body
-As a Northern Song painting & calligraphy, Herding Horses embodies the pinnacle of painting & calligraphy craftsmanship of its time. Its refined technique, distinctive form, and elegant decoration embody the superb skill and aesthetic pursuit of ancient artisans.
+The composition opens with near banks and scattered trees, broads the middle ground with lake waters and lets the distance dissolve into mist, creating an open space with clear layers. Herdsmen appear in small groups, riding, walking or leading cattle along the shoals, tiny in scale yet lively in action. Fine lines define the animals' bodies, and pale ink wash models muscles and coats, accurately rendering drinking, looking up, turning and moving forward. Slopes are washed in dark green, and the gnarled trees carry the crisp manner associated with the late Northern Song painter Li Tang, filling the scene with the air of early spring.
 
 ## Value
-Herding Horses is among the relics forbidden from export, representing irreplaceable historical, artistic, and scientific value. As a precious relic, it is vital material evidence for studying Northern Song history, culture, and technology. The list of 195 relics forbidden from export represents China's highest level of cultural relic protection — Herding Horses truly deserves the title of "national treasure among national treasures."
+By placing cattle herding within a landscape, the scroll is both a genre scene and a vehicle for pastoral sentiment, offering visual material on Northern Song rural life, animal husbandry and popular dress. As Qi Xu's only surviving work, it confirms the catalogue's praise of his cattle painting and is important for studying the transmission of animal subjects, realist technique and the union of ink and colour in Song painting. The Jin title slip, Qing palace seals and Shiqu Baoji record also trace its collecting history.

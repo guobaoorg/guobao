@@ -1,28 +1,28 @@
 ---
 id: ode-to-the-red-cliff
 name: "Ode to the Red Cliff"
-era: "Southern Song"
-category: "Painting & Calligraphy"
+era: "南宋"
+category: "书画"
 museum: "故宫博物院"
 province: beijing
 provinceName: "北京市"
 batch: 2
 protection: "Grade I"
 excavation: ""
-tags: ["Painting & Calligraphy", "Southern Song", "Forbidden from Export"]
+tags: ["书画", "南宋", "禁止出境展览"]
 confidence: "high"
-contentStatus: draft
-sources: ["国家文物局禁止出国(境)展览文物名录", "故宫博物院官网藏品信息", "学术图录交叉验证"]
+contentStatus: published
+sources: ["故宫博物院官网《宋马和之后赤壁赋图卷》藏品资料", "国家文物局第二批禁止出国（境）展览文物名录", "《石渠宝笈续编》著录"]
 ---
 
 ## Introduction
-Ode to the Red Cliff is a Southern Song painting & calligraphy and one of the 195 relics forbidden from export (Batch 2), currently housed in 故宫博物院. As a representative painting & calligraphy of the Southern Song, it holds exceptional historical, artistic, and scientific value as a tangible testament to Chinese civilization.
+Ode to the Red Cliff is a Southern Song handscroll in ink and colour on silk by Ma Hezhi, illustrating Su Shi's Second Ode to the Red Cliff. It measures 25.9 centimetres high and 143 centimetres wide. It shows Su Shi and his companions in a small boat on the moonlit river below the cliff, while a lone crane flies past, with hills like pale brows and rapids swirling beneath the rock. Now in the Palace Museum, it joined the second export-ban list in 2012. The scroll is a combined painting and calligraphy work, with Emperor Gaozong's cursive transcription of the ode at the end.
 
 ## History
-Ode to the Red Cliff dates to the Southern Song. The Southern Song was a period of remarkable achievement in craftsmanship and aesthetics. Surviving intact for over a millennium, it attests to the continuity of Chinese civilization.
+In 1082, while banished to Huangzhou, Su Shi wrote his two Red Cliff odes. In the early Southern Song, Emperor Gaozong promoted Su's literary reputation to assert cultural legitimacy, commissioning the court painter Ma Hezhi to illustrate the ode and writing out the text himself. Ma Hezhi was a Qiantang native, a jinshi of the Shaoxing reign and vice minister of works, skilled in landscape and figures. He developed the willow-leaf line and was called the young Wu Daozi. Recorded in Shiqu Baoji Xubian and kept in the Qianqing Palace with Qianlong seals, the scroll shows the court's embrace of literati culture.
 
 ## Body
-As a Southern Song painting & calligraphy, Ode to the Red Cliff embodies the pinnacle of painting & calligraphy craftsmanship of its time. Its refined technique, distinctive form, and elegant decoration embody the superb skill and aesthetic pursuit of ancient artisans.
+Rather than illustrating the whole text in episodes, the painting selects the return by boat and the moment when a lone crane flies across the river. Most of the composition is open water, its ripples drawn in fine, gentle lines. The cliff stands to one side, rocks modelled in pale ink washes, with swift currents turning at its foot; a few distant ridges resemble painted brows. A single small boat drifts midstream with figures seated inside, a boatman poling and one passenger looking back. The crane suggests transcendence, while blank space and spare brushwork create a cool, ethereal night scene that answers Gaozong's cursive text at the end.
 
 ## Value
-Ode to the Red Cliff is among the relics forbidden from export, representing irreplaceable historical, artistic, and scientific value. As a precious relic, it is vital material evidence for studying Southern Song history, culture, and technology. The list of 195 relics forbidden from export represents China's highest level of cultural relic protection — Ode to the Red Cliff truly deserves the title of "national treasure among national treasures."
+The scroll turns poetry into painting, prizing mood and literati sensibility over dense colour, and is a model of early Southern Song poetic painting. Ma's willow-leaf lines, drifting yet restrained, influenced court figure painting and later drapery techniques; Gaozong's cursive script, following the Two Wangs, is also important material for imperial calligraphy. By turning Su Shi's literary memory of exile in Huangzhou into a symbol of court-approved cultural orthodoxy, the work holds special significance in literary reception, calligraphy and painting history.

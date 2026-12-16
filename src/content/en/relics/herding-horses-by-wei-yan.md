@@ -1,28 +1,28 @@
 ---
 id: herding-horses-by-wei-yan
 name: "Herding Horses by Wei Yan"
-era: "Northern Song"
-category: "Painting & Calligraphy"
+era: "北宋"
+category: "书画"
 museum: "故宫博物院"
 province: beijing
 provinceName: "北京市"
 batch: 2
 protection: "Grade I"
 excavation: ""
-tags: ["Painting & Calligraphy", "Northern Song", "Forbidden from Export"]
+tags: ["书画", "北宋", "禁止出境展览"]
 confidence: "high"
-contentStatus: draft
-sources: ["国家文物局禁止出国(境)展览文物名录", "故宫博物院官网藏品信息", "学术图录交叉验证"]
+contentStatus: published
+sources: ["故宫博物院官网《李公麟摹韦偃牧放图卷》藏品资料", "国家文物局第二批禁止出国（境）展览文物名录", "《石渠宝笈》著录"]
 ---
 
 ## Introduction
-Herding Horses by Wei Yan is a Northern Song painting & calligraphy and one of the 195 relics forbidden from export (Batch 2), currently housed in 故宫博物院. As a representative painting & calligraphy of the Northern Song, it holds exceptional historical, artistic, and scientific value as a tangible testament to Chinese civilization.
+Herding Horses by Wei Yan is the title under which the Northern Song master Li Gonglin's copy of Wei Yan's herding scene is known. The handscroll, in ink and colour on silk, measures 46.2 centimetres high and 429.8 centimetres wide. It reproduces a Tang original depicting herdsmen driving a vast imperial horse herd from right to left across rolling sand hills and winding rivers. The scroll contains 142 herdsmen and 1,247 horses, numerous yet clearly ordered. Now in the Palace Museum, it joined the second export-ban list in 2012 and is one of the two surviving works accepted as Li Gonglin's own hand.
 
 ## History
-Herding Horses by Wei Yan dates to the Northern Song. The Northern Song was a period of remarkable achievement in craftsmanship and aesthetics. Surviving intact for over a millennium, it attests to the continuity of Chinese civilization.
+Wei Yan was a Tang painter famous for horses, praised in a poem by Du Fu. In the Northern Song, Li Gonglin (1049-1106) saw Wei's original and copied it in this long scroll, keeping the grandeur of the Tang herding scene while adding his own brushwork. Li, courtesy name Boshi and sobriquet Longmian Jushi, was a native of Shuzhou and a leading literati painter skilled in figures, horses and landscape. At the end of the scroll is an autograph colophon by the Ming founder Zhu Yuanzhang dated 1370, recalling his campaigns and stressing the importance of horses; the Qianlong emperor also added a poem, and the scroll entered the Qing palace collection.
 
 ## Body
-As a Northern Song painting & calligraphy, Herding Horses by Wei Yan embodies the pinnacle of painting & calligraphy craftsmanship of its time. Its refined technique, distinctive form, and elegant decoration embody the superb skill and aesthetic pursuit of ancient artisans.
+The handscroll unfolds across undulating dunes and winding riverbanks. The herd pours in from the right and then gradually spreads out, galloping, grazing, resting or rolling in play. Herdsmen ride, walk or crack whips among the animals, their dress and poses varied. Li's lines are fine and resilient: fluid contours define each horse, pale ink models muscle, mane and tail, and the animals appear well-fleshed and spirited. Though the human figures are small, their proportions are accurate and movements natural. Dense and open passages alternate across the long composition without crowding, showing his command of large scenes.
 
 ## Value
-Herding Horses by Wei Yan is among the relics forbidden from export, representing irreplaceable historical, artistic, and scientific value. As a precious relic, it is vital material evidence for studying Northern Song history, culture, and technology. The list of 195 relics forbidden from export represents China's highest level of cultural relic protection — Herding Horses by Wei Yan truly deserves the title of "national treasure among national treasures."
+The scroll provides important visual evidence for Tang imperial horse management, horse types and the transmission of horse painting from Tang to Song, and it is a core work for the study of Northern Song equestrian painting. Li Gonglin applied the plain-line baimiao method to a vast herd, achieving concise lines of rich expressive power that deeply influenced later figure and horse painters. Colophons by Zhu Yuanzhang and Qianlong add value for political and collecting history, and because so few authentic Li Gonglin works survive, the scroll holds a particularly high place in art-historical study.
