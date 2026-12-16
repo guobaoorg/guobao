@@ -1,1775 +1,3300 @@
 {
- "generatedAt": "2026-12-16T06:09:58.480Z",
+ "generatedAt": "2026-12-16T06:14:26.218Z",
  "gate": false,
  "summary": {
-  "relics": {
-   "total": 195,
-   "pass": 195,
+  "nature": {
+   "total": 35,
+   "pass": 6,
    "warn": 0,
-   "fail": 0,
+   "fail": 29,
    "byStatus": {
-    "published": 195
+    "draft": 29,
+    "published": 6
    },
-   "dimFail": {},
+   "dimFail": {
+    "structure": 138,
+    "specificity": 169,
+    "template": 150,
+    "bilingual": 29
+   },
    "dimWarn": {},
-   "reasonCount": {}
+   "reasonCount": {
+    "zh_too_short": 29,
+    "section_too_short": 116,
+    "facts_low": 29,
+    "facts_sections_low": 24,
+    "banned_phrase": 29,
+    "sources_reused": 29,
+    "template_similarity_zh": 29,
+    "opening_reused": 29,
+    "en_too_short": 29,
+    "en_has_cjk": 29,
+    "template_similarity_en": 14,
+    "missing_field": 80,
+    "source_generic": 20
+   }
   }
  },
  "results": [
   {
-   "site": "relics",
-   "id": "a-thousand-li-of-rivers-and-mountains",
-   "name": "千里江山图",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "agate-cup-with-gold-beast-head",
-   "name": "镶金兽首玛瑙杯",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "along-the-river-during-the-qingming-festival",
-   "name": "清明上河图",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "bianzhong-chime-bells-of-marquis-jin-su",
-   "name": "晋侯苏钟",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "bianzhong-chime-bells-of-marquis-yi-of-zeng",
-   "name": "曾侯乙编钟",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "bird-shaped-zun-of-the-marquis-of-jin",
-   "name": "西周晋侯鸟尊",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "blue-and-white-underglaze-red-porcelain-granary",
-   "name": "青花釉里红瓷仓",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "blue-glazed-white-dragon-meiping",
-   "name": "元蓝釉白龙纹梅瓶",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "boat-shaped-painted-pottery-vessel-with-net-pattern",
-   "name": "新石器时代仰韶文化彩陶网纹船形壶",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "boju-li",
-   "name": "西周伯矩鬲",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "boyuan-tie",
-   "name": "伯远帖",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "brick-relief-of-seven-sages",
-   "name": "竹林七贤砖印模画",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "brocade-armband",
-   "name": "五星出东方利中国护膊",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "brocade-robe",
-   "name": "灵鹫纹锦袍",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "brocade-with-cloud-and-sun-patterns",
-   "name": "红地云珠日天锦",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "bronze-chariot-and-horses",
-   "name": "铜车马",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "bronze-ding-with-iron-legs",
-   "name": "中山王铁足铜鼎",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "bronze-galloping-horse",
-   "name": "铜奔马",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "bronze-jin-table",
-   "name": "淅川出土铜禁",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "bronze-pot-with-gold-and-silver-inlay-and-openwork-mesh",
-   "name": "战国错金银镶嵌丝网套铜壶",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "bronze-sacred-tree",
-   "name": "青铜神树",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "bronze-screen-components",
-   "name": "铜屏风构件",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "bronze-square-hu-with-lotus-and-crane",
-   "name": "莲鹤铜方壶",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "bronze-square-mirror",
-   "name": "齐王墓青铜方镜",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "bronze-standing-figure",
-   "name": "商铜立人像",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "bronze-stupa",
-   "name": "铜浮屠",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "bronze-table-with-gold-and-silver-inlay",
-   "name": "铜错金银四龙四凤方案",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "bronze-umbrella-socket",
-   "name": "错金银镶松石狩猎纹铜伞铤",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "bronze-zun-and-pan-of-marquis-yi",
-   "name": "曾侯乙青铜尊盘",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "bunian-tu-emperor-taizong-of-tang-receiving-the-ti",
-   "name": "步辇图",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "cai-xiang-self-written-poems",
-   "name": "蔡襄自书诗",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "calligraphy-by-wang-xizhi-and-family",
-   "name": "摹王羲之一门书翰",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "calligraphy-of-masters",
-   "name": "诸上座",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "cao-quan-stele-rubbing",
-   "name": "曹全碑初拓本",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "celadon-ewer-with-phoenix-head-and-dragon-handle",
-   "name": "唐青釉凤首龙柄壶",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "celadon-granary-jar-with-applied-figurines-yong-an-third-year-mark",
-   "name": "吴“永安三年”款青釉堆塑谷仓罐",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "celadon-lotus-zun",
-   "name": "北齐青釉仰覆莲花尊",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "celadon-tiger-shaped-chamber-pot-chiwu-fourteenth-year-mark",
-   "name": "吴“赤乌十四年”款青釉虎子",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "celadon-two-handled-ewer-with-feathered-figure",
-   "name": "吴青釉褐彩羽人纹双系壶",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "celadon-zun-with-mythical-beast",
-   "name": "西晋青釉神兽尊",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "changsha-kiln-celadon-ewer-with-brown-appliqu-figures",
-   "name": "唐长沙窑青釉褐彩贴花人物纹壶",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "changsha-kiln-celadon-jar-with-brown-and-blue-splashes",
-   "name": "唐长沙窑青釉褐蓝彩双系罐",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "changxin-palace-lamp",
-   "name": "长信宫灯",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "changyang-taizun-stone-statue",
-   "name": "常阳太尊石像",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "checkered-brocade",
-   "name": "方格兽纹锦",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "chu-slips-on-confucius-and-poetry",
-   "name": "楚简孔子诗论",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "chunhua-large-ding",
-   "name": "淳化大鼎",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "court-ladies-mural",
-   "name": "永泰公主墓壁画宫女图",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "court-ladies-waving-fan",
-   "name": "挥扇仕女图",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "cowrie-container-with-human-sacrifice-scene",
-   "name": "西汉杀人祭柱场面贮贝器",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "cowrie-container-with-oath-taking-scene",
-   "name": "西汉诅盟场面贮贝器",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "cursive-thousand-character-classic",
-   "name": "草书千字文",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "da-ke-ding",
-   "name": "大克鼎",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "da-yu-ding",
-   "name": "大盂鼎",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "dahe-square-ding",
-   "name": "商大禾方鼎",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "dengfeng-kiln-pearly-ground-vase-with-tiger-and-leopard",
-   "name": "宋登封窑珍珠地划花虎豹纹瓶",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "dense-snow-on-reed-banks",
-   "name": "芦汀密雪图",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "ding-kiln-white-glazed-dragon-head-bottle",
-   "name": "北宋定窑白釉刻莲花瓣纹龙首净瓶",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "dragon-pattern-si-gong",
-   "name": "商龙纹兕觥",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "duck-shaped-glass-vessel",
-   "name": "鸭形玻璃注",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "eight-fold-jade-treasure-casket",
-   "name": "八重宝函",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "embroidered-buddha",
-   "name": "刺绣佛像供养人",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "emperor-zhongxuan-playing-chess",
-   "name": "重屏会棋图",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "empress-seal",
-   "name": "皇后之玺",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "excursion-in-the-spring",
-   "name": "游春图",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "fan-zhongyan-collection",
-   "name": "刻本范文正公文集",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "five-oxen",
-   "name": "五牛图",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "four-ram-square-zun",
-   "name": "商四羊方尊",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "gaoyi-tu-seven-sages",
-   "name": "高逸图",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "gold-scepter",
-   "name": "金杖",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "gold-thread-jade-burial-suit-of-liu-sheng",
-   "name": "刘胜金缕玉衣",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "green-glass-jar",
-   "name": "绿玻璃盖罐",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "green-glass-vial",
-   "name": "绿玻璃小瓶",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "guan-kiln-vase-with-bow-string-pattern",
-   "name": "北宋官窑弦纹瓶",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "guan-kiln-zun-with-tubular-handles",
-   "name": "北宋官窑贯耳尊",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "guo-jizi-bai-pan-water-vessel",
-   "name": "虢季子白盘",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "guodian-chu-slips-laozi",
-   "name": "郭店楚简老子",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "han-qi-letters",
-   "name": "韩琦行楷信札卷",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "he-zun-wine-vessel",
-   "name": "何尊",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "herding-horses-by-wei-yan",
-   "name": "韦偃牧放图",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "herding-horses",
-   "name": "江山牧放图",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "hongshan-culture-goddess-figure",
-   "name": "红山文化女神像",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "horn-shaped-jade-cup",
-   "name": "角形玉杯",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "houmuwu-square-ding",
-   "name": "后母戊鼎",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "hu-gui",
-   "name": "西周害夫簋",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "hunting-procession-mural",
-   "name": "章怀太子墓壁画狩猎出行图",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "insects-and-birds",
-   "name": "写生珍禽图",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "ivory-carving-with-double-birds-and-sun",
-   "name": "河姆渡文化双鸟朝阳纹象牙雕刻器",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "ivory-comb",
-   "name": "大汶口文化象牙梳",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "ivory-cup-inlaid-with-turquoise",
-   "name": "嵌绿松石象牙杯",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "jade-dragon-of-hongshan-culture",
-   "name": "红山文化玉龙",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "jade-pendant-set-of-the-marquis-of-jin-s-wife",
-   "name": "西周晋侯夫人组玉佩",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "jade-screen-with-dongwanggong-and-xiwangmu",
-   "name": "镂雕东王公西王母纹玉座屏",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "jade-yue-with-deity-and-beast-mask",
-   "name": "良渚文化神人兽面纹玉钺",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "jade-zhang-blade",
-   "name": "三星堆出土玉边璋",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "jade-zun-with-beast-patterns",
-   "name": "神兽纹玉樽",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "jingyun-bronze-bell",
-   "name": "景云铜钟",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "jun-kiln-moon-white-zun-with-flanges",
-   "name": "北宋钧窑月白釉出戟尊",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "kaibao-zang-scripture",
-   "name": "刻开宝藏本阿惟越致经",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "kanshu-tu-collating-books",
-   "name": "勘书图",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "king-of-cong-jade",
-   "name": "良渚出土玉琮王",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "kusun-tie",
-   "name": "苦笋帖",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "lacquered-box-in-mandarin-duck-shape",
-   "name": "彩绘乐舞图鸳鸯形漆盒",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "lacquered-ear-cup",
-   "name": "皮胎犀皮漆鎏金铜扣耳杯",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "lacquered-plate-with-ji-zha",
-   "name": "彩绘季札挂剑图漆盘",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "lacquered-plate-with-noble-life-scene",
-   "name": "朱然墓出土贵族生活图漆盘",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "lacquered-rectangular-box",
-   "name": "识文彩绘盝顶长方形漆奁",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "lacquered-screen",
-   "name": "司马金龙墓出土漆屏",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "lacquered-wooden-clogs",
-   "name": "朱然墓出土漆木屐",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "lai-pan",
-   "name": "西周逨盘",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "large-bronze-ding-of-zhu-ke",
-   "name": "铸客大铜鼎",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "large-jade-ge-dagger-axe",
-   "name": "大玉戈",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "li-gui-food-vessel",
-   "name": "利簋",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "lin-bu-self-written-poems",
-   "name": "林逋自书诗",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "liu-bo-game-set",
-   "name": "黑漆朱绘六博具",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "lushan-kiln-black-glazed-drum-with-blue-splashes",
-   "name": "唐鲁山窑黑釉蓝斑腰鼓",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "maoling-stone-carvings",
-   "name": "茂陵石雕",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "mawangdui-silk-book-zhouyi",
-   "name": "马王堆汉墓帛书周易",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "mengdian-tie",
-   "name": "梦奠帖",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "money-tree",
-   "name": "摇钱树",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "multi-section-jade-pendant-with-linked-rings",
-   "name": "战国多节活环套练玉佩",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "mural-of-lou-rui-s-procession",
-   "name": "娄睿墓鞍马出行图壁画",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "nestorian-stele",
-   "name": "大秦景教流行中国碑",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "night-revels-of-han-xizai",
-   "name": "韩熙载夜宴图",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "nirvana-stele",
-   "name": "涅槃变相碑",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "ode-to-the-red-cliff",
-   "name": "后赤壁赋图",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "orchid-pavilion-preface-feng-chengsu-copy",
-   "name": "兰亭序(冯承素摹)",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "outer-coffin-of-marquis-yi",
-   "name": "曾侯乙墓外棺",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "painted-bronze-mirror-with-figures-and-chariots",
-   "name": "西汉彩绘人物车马镜",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "painted-pottery-basin-with-dancing-figures",
-   "name": "新石器时代马家窑文化彩陶舞蹈纹盆",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "painted-pottery-basin-with-human-face-and-fish-design",
-   "name": "新石器时代仰韶文化彩陶人面鱼纹盆",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "painted-pottery-dou-with-eight-pointed-star-design",
-   "name": "新石器时代大汶口文化彩陶八角星纹豆",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "painted-pottery-jar-with-stork-fish-and-stone-axe-",
-   "name": "彩绘鹳鱼石斧图陶缸",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "painted-pottery-plate-with-coiled-dragon",
-   "name": "新石器时代龙山文化彩绘蟠龙纹陶盘",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "painted-pottery-two-handled-bottle-with-human-figure",
-   "name": "新石器时代仰韶文化彩陶人形双系瓶",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "painted-pottery-two-handled-jar-with-applied-human-figures",
-   "name": "新石器时代马家窑文化彩陶贴塑人纹双系壶",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "phoenix-crown",
-   "name": "凤冠",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "pines-and-golden-palace",
-   "name": "万松金阙图",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "pingfu-tie",
-   "name": "平复帖",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "plain-gauze-gown",
-   "name": "直裾素纱襌衣",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "poem-on-zhang-haohao",
-   "name": "张好好诗",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "poems-on-tiaoxi-stream",
-   "name": "苕溪诗",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "polo-painting-mural",
-   "name": "章怀太子墓壁画马球图",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "polychrome-lacquered-wood-screen",
-   "name": "彩漆木雕小座屏",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "pottery-eagle-ding-tripod",
-   "name": "陶鹰鼎",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "pottery-stove",
-   "name": "河姆渡出土陶灶",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "qiang-pan-water-vessel",
-   "name": "墙盘",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "qieyun-rhyme-book",
-   "name": "刊谬补缺切韵",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "qin-slips-mathematics",
-   "name": "秦简数",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "que-tower-mural",
-   "name": "懿德太子墓壁画阙楼图",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "resting-after-the-hunt",
-   "name": "卓歇图",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "ru-kiln-sky-blue-zun-with-bow-string-pattern",
-   "name": "北宋汝窑天青釉弦纹樽",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "scholar-in-a-landscape",
-   "name": "高士图",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "seal-of-king-of-dian",
-   "name": "滇王之印",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "seal-of-state-preceptor",
-   "name": "统领释教大元国师之印",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "seven-holed-jade-blade",
-   "name": "夏七孔玉刀",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "shang-yang-square-sheng",
-   "name": "战国商鞅方升",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "shang-zilong-ding",
-   "name": "商子龙鼎",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "shanjianlu-vinaya-scroll",
-   "name": "善见律",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "shenxian-qiju-fa-tie",
-   "name": "神仙起居法帖",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "shuihudi-qin-slips",
-   "name": "云梦睡虎地秦简语书",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "shurangama-sutra-essentials",
-   "name": "楞严经旨要",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "silk-painting-of-chariot-with-dragon",
-   "name": "人物御龙帛画",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "silk-painting-of-dragon-and-phoenix",
-   "name": "人物龙凤帛画",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "silver-belt-hook",
-   "name": "包金镶玉嵌琉璃银带钩",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "silver-cylinder-with-tortoise",
-   "name": "龟负论语玉烛酒筹鎏金银筒",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "silver-pot-in-leather-bag-shape",
-   "name": "舞马衔杯仿皮囊式银壶",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "silver-tin-staff-with-twelve-rings",
-   "name": "银花双轮十二环锡杖",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "six-steeds-of-zhaoling",
-   "name": "昭陵六骏石刻",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "snowy-scene-on-a-fishing-village",
-   "name": "渔村小雪图",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "song-rubbing-of-hua-shan-stele",
-   "name": "宋拓西岳华山庙碑册",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "stone-drums",
-   "name": "石鼓",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "summer-mountains-and-river-crossing",
-   "name": "夏景山口待渡图",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "sun-and-immortal-birds-gold-ornament",
-   "name": "太阳神鸟金箔片",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "sword-of-goujian",
-   "name": "春秋越王勾践剑",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "t-shaped-silk-painting",
-   "name": "马王堆一号墓T型帛画",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "taibao-ding",
-   "name": "太保鼎",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "tangut-buddhist-scripture",
-   "name": "西夏文佛经吉祥遍至口和本续",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "three-calligraphy-scrolls",
-   "name": "三帖卷",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "tianwang-gui",
-   "name": "西周天亡簋",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "tri-colour-glazed-camel-with-musicians-2",
-   "name": "唐三彩骆驼载乐俑",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "tri-colour-glazed-camel-with-musicians",
-   "name": "唐代陶骆驼载乐舞三彩俑",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "vermilion-lacquered-wooden-bowl",
-   "name": "河姆渡出土朱漆碗",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "warring-states-bamboo-slip",
-   "name": "战国简金縢",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "warring-states-crystal-cup",
-   "name": "战国水晶杯",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "white-glazed-flask-with-green-splashes",
-   "name": "北齐白釉绿彩长颈瓶",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "white-glazed-twin-flask-with-dragon-handles",
-   "name": "隋白釉龙柄双联传瓶",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "wooden-coffin-of-mawangdui",
-   "name": "马王堆一号墓木棺椁",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "wooden-pearl-relary-standard",
-   "name": "木雕真珠舍利宝幢",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "woven-robe",
-   "name": "红地对人兽树纹罽袍",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "yaozhou-kiln-celadon-ewer-with-overhead-handle",
-   "name": "五代耀州窑青釉刻花提梁倒流壶",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "yaozhou-kiln-makara-shaped-water-dropper",
-   "name": "五代耀州窑摩羯形水盂",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "yuan-blue-and-white-meiping-with-xiao-he-pursuing-han-xin",
-   "name": "元青花萧何月下追韩信图梅瓶",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "yue-kiln-celadon-five-legged-censer-with-brown-clouds",
-   "name": "唐越窑青釉褐彩云纹五足炉",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "relics",
-   "id": "yue-kiln-lotus-shaped-cup-and-stand",
-   "name": "五代越窑莲花式托盏",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
+   "site": "nature",
+   "id": "asian-elephant",
+   "name": "亚洲象",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 362 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」69 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史」103 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「本体」85 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「价值」105 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 1 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_sections_low",
+     "message": "含硬事实的段落 1 段 < 2"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "sources_reused",
+     "message": "sources 组合与另外 17 条完全相同（模板化来源）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 74.0%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（2 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 196 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 21 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 78.4%（≥ 20%）"
+    }
+   ]
+  },
+  {
+   "site": "nature",
+   "id": "chinese-alligator",
+   "name": "扬子鳄",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 360 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」68 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史」103 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「本体」84 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「价值」105 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 1 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_sections_low",
+     "message": "含硬事实的段落 1 段 < 2"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "sources_reused",
+     "message": "sources 组合与另外 17 条完全相同（模板化来源）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 72.7%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（2 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 196 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 19 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 75.8%（≥ 20%）"
+    }
+   ]
+  },
+  {
+   "site": "nature",
+   "id": "crested-ibis",
+   "name": "朱鹮",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 350 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」66 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史」102 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「本体」81 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「价值」101 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 1 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_sections_low",
+     "message": "含硬事实的段落 1 段 < 2"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "sources_reused",
+     "message": "sources 组合与另外 17 条完全相同（模板化来源）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 78.2%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（3 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 196 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 17 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 78.4%（≥ 20%）"
+    }
+   ]
+  },
+  {
+   "site": "nature",
+   "id": "fanjing-mountain",
+   "name": "贵州梵净山",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 scientificName"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 protection"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 249 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」53 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史」59 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「本体」77 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「价值」60 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 1 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_sections_low",
+     "message": "含硬事实的段落 1 段 < 2"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体： provincial 官方资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "sources_reused",
+     "message": "sources 组合与另外 39 条完全相同（模板化来源）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 78.0%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（3 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 scientificName"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 protection"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 5 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 249 个"
+    }
+   ]
+  },
+  {
+   "site": "nature",
+   "id": "giant-panda-national-park",
+   "name": "大熊猫国家公园",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 scientificName"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 protection"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 279 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」59 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史」77 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「本体」79 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「价值」64 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 4 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体： provincial 官方资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "sources_reused",
+     "message": "sources 组合与另外 39 条完全相同（模板化来源）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 77.3%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（3 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 scientificName"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 protection"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 8 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 279 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 40.0%（≥ 20%）"
+    }
+   ]
+  },
+  {
+   "site": "nature",
+   "id": "giant-panda",
+   "name": "大熊猫",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
+   "id": "golden-camellia",
+   "name": "金花茶",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 362 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」71 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史」103 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「本体」83 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「价值」105 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 1 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_sections_low",
+     "message": "含硬事实的段落 1 段 < 2"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "sources_reused",
+     "message": "sources 组合与另外 17 条完全相同（模板化来源）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 73.7%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（2 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 196 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 21 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 78.4%（≥ 20%）"
+    }
+   ]
+  },
+  {
+   "site": "nature",
+   "id": "green-peafowl",
+   "name": "绿孔雀",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 358 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」67 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史」103 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「本体」83 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「价值」105 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 1 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_sections_low",
+     "message": "含硬事实的段落 1 段 < 2"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "sources_reused",
+     "message": "sources 组合与另外 17 条完全相同（模板化来源）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 76.5%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（3 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 196 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 17 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 78.4%（≥ 20%）"
+    }
+   ]
+  },
+  {
+   "site": "nature",
+   "id": "hainan-gibbon",
+   "name": "海南长臂猿",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
+   "id": "hainan-tropical-rainforest-national-park",
+   "name": "海南热带雨林国家公园",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 scientificName"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 protection"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 297 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」62 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史」83 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「本体」82 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「价值」70 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 4 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体： provincial 官方资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "sources_reused",
+     "message": "sources 组合与另外 39 条完全相同（模板化来源）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 76.5%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（3 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 scientificName"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 protection"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 9 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 297 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 33.3%（≥ 20%）"
+    }
+   ]
+  },
+  {
+   "site": "nature",
+   "id": "hoh-xil",
+   "name": "青海可可西里",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 scientificName"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 protection"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 254 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」54 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史」60 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「本体」78 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「价值」62 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 1 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_sections_low",
+     "message": "含硬事实的段落 1 段 < 2"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体： provincial 官方资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "sources_reused",
+     "message": "sources 组合与另外 39 条完全相同（模板化来源）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 74.9%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（3 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 scientificName"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 protection"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 5 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 254 个"
+    }
+   ]
+  },
+  {
+   "site": "nature",
+   "id": "huanglong-scenic-area",
+   "name": "黄龙风景名胜区",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 scientificName"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 protection"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 259 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」55 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史」61 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「本体」79 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「价值」64 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 1 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_sections_low",
+     "message": "含硬事实的段落 1 段 < 2"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体： provincial 官方资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "sources_reused",
+     "message": "sources 组合与另外 39 条完全相同（模板化来源）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 75.0%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（3 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 scientificName"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 protection"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 6 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 259 个"
+    }
+   ]
+  },
+  {
+   "site": "nature",
+   "id": "jinfoshan",
+   "name": "重庆金佛山",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 scientificName"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 protection"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 249 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」53 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史」59 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「本体」77 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「价值」60 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 1 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_sections_low",
+     "message": "含硬事实的段落 1 段 < 2"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体： provincial 官方资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "sources_reused",
+     "message": "sources 组合与另外 39 条完全相同（模板化来源）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 77.6%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（3 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 scientificName"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 protection"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 4 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 249 个"
+    }
+   ]
+  },
+  {
+   "site": "nature",
+   "id": "jiuzhaigou-valley",
+   "name": "九寨沟风景名胜区",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 scientificName"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 protection"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 264 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」56 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史」62 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「本体」80 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「价值」66 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 1 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_sections_low",
+     "message": "含硬事实的段落 1 段 < 2"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体： provincial 官方资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "sources_reused",
+     "message": "sources 组合与另外 39 条完全相同（模板化来源）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 74.7%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（3 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 scientificName"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 protection"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 5 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 264 个"
+    }
+   ]
+  },
+  {
+   "site": "nature",
+   "id": "mount-qomolangma",
+   "name": "西藏珠穆朗玛",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 scientificName"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 protection"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 256 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」56 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史」60 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「本体」78 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「价值」62 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 1 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_sections_low",
+     "message": "含硬事实的段落 1 段 < 2"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体： provincial 官方资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "sources_reused",
+     "message": "sources 组合与另外 39 条完全相同（模板化来源）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 73.9%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（3 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 scientificName"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 protection"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 5 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 256 个"
+    }
+   ]
+  },
+  {
+   "site": "nature",
+   "id": "mount-sanqing",
+   "name": "江西三清山",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 scientificName"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 protection"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 249 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」53 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史」59 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「本体」77 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「价值」60 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 1 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_sections_low",
+     "message": "含硬事实的段落 1 段 < 2"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体： provincial 官方资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "sources_reused",
+     "message": "sources 组合与另外 39 条完全相同（模板化来源）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 78.0%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（3 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 scientificName"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 protection"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 5 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 249 个"
+    }
+   ]
+  },
+  {
+   "site": "nature",
+   "id": "mount-wuyi",
+   "name": "福建武夷山",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 scientificName"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 protection"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 249 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」53 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史」59 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「本体」77 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「价值」60 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 1 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_sections_low",
+     "message": "含硬事实的段落 1 段 < 2"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体： provincial 官方资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "sources_reused",
+     "message": "sources 组合与另外 39 条完全相同（模板化来源）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 78.0%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（3 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 scientificName"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 protection"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 5 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 249 个"
+    }
+   ]
+  },
+  {
+   "site": "nature",
+   "id": "northeast-china-tiger-and-leopard-national-park",
+   "name": "东北虎豹国家公园",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 scientificName"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 protection"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 285 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」60 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史」79 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「本体」80 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「价值」66 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 4 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体： provincial 官方资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "sources_reused",
+     "message": "sources 组合与另外 39 条完全相同（模板化来源）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 77.1%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（3 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 scientificName"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 protection"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 11 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 285 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 25.0%（≥ 20%）"
+    }
+   ]
+  },
+  {
+   "site": "nature",
+   "id": "pere-david-s-deer",
+   "name": "麋鹿",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
+   "id": "red-crowned-crane",
+   "name": "丹顶鹤",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 353 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」68 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史」103 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「本体」77 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「价值」105 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 1 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_sections_low",
+     "message": "含硬事实的段落 1 段 < 2"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "sources_reused",
+     "message": "sources 组合与另外 17 条完全相同（模板化来源）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 69.9%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（3 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 195 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 18 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 68.9%（≥ 20%）"
+    }
+   ]
+  },
+  {
+   "site": "nature",
+   "id": "sanjiangyuan-national-park",
+   "name": "三江源国家公园",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 scientificName"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 protection"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 279 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」59 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史」77 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「本体」79 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「价值」64 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 4 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体： provincial 官方资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "sources_reused",
+     "message": "sources 组合与另外 39 条完全相同（模板化来源）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 77.3%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（3 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 scientificName"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 protection"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 7 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 279 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 50.0%（≥ 20%）"
+    }
+   ]
+  },
+  {
+   "site": "nature",
+   "id": "scaly-sided-merganser",
+   "name": "中华秋沙鸭",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 368 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」69 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史」105 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「本体」81 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「价值」113 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 1 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_sections_low",
+     "message": "含硬事实的段落 1 段 < 2"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "sources_reused",
+     "message": "sources 组合与另外 17 条完全相同（模板化来源）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 67.2%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（3 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 195 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 17 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 68.9%（≥ 20%）"
+    }
+   ]
+  },
+  {
+   "site": "nature",
+   "id": "shennongjia",
+   "name": "湖北神农架",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 scientificName"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 protection"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 249 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」53 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史」59 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「本体」77 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「价值」60 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 1 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_sections_low",
+     "message": "含硬事实的段落 1 段 < 2"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体： provincial 官方资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "sources_reused",
+     "message": "sources 组合与另外 39 条完全相同（模板化来源）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 76.4%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（3 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 scientificName"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 protection"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 4 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 249 个"
+    }
+   ]
+  },
+  {
+   "site": "nature",
+   "id": "sichuan-giant-panda-sanctuaries",
+   "name": "卧龙大熊猫栖息地",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 scientificName"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 protection"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 264 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」56 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史」62 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「本体」80 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「价值」66 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 1 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_sections_low",
+     "message": "含硬事实的段落 1 段 < 2"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体： provincial 官方资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "sources_reused",
+     "message": "sources 组合与另外 39 条完全相同（模板化来源）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 73.2%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（3 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 scientificName"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 protection"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 7 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 264 个"
+    }
+   ]
+  },
+  {
+   "site": "nature",
+   "id": "snow-leopard",
+   "name": "雪豹",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
+   "id": "south-china-karst",
+   "name": "中国南方喀斯特",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 scientificName"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 protection"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 259 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」55 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史」61 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「本体」79 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「价值」64 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 1 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_sections_low",
+     "message": "含硬事实的段落 1 段 < 2"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体： provincial 官方资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "sources_reused",
+     "message": "sources 组合与另外 39 条完全相同（模板化来源）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 73.5%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（3 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 scientificName"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 protection"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 6 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 259 个"
+    }
+   ]
+  },
+  {
+   "site": "nature",
+   "id": "south-china-tiger",
+   "name": "华南虎",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
+   "id": "stone-forest",
+   "name": "云南石林",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 scientificName"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 protection"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 244 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」52 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史」58 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「本体」76 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「价值」58 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 1 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_sections_low",
+     "message": "含硬事实的段落 1 段 < 2"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体： provincial 官方资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "sources_reused",
+     "message": "sources 组合与另外 39 条完全相同（模板化来源）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 78.4%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（3 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 scientificName"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 protection"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 5 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 244 个"
+    }
+   ]
+  },
+  {
+   "site": "nature",
+   "id": "three-parallel-rivers",
+   "name": "三江并流保护区",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 scientificName"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 protection"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 259 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」55 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史」61 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「本体」79 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「价值」64 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 1 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_sections_low",
+     "message": "含硬事实的段落 1 段 < 2"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体： provincial 官方资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "sources_reused",
+     "message": "sources 组合与另外 39 条完全相同（模板化来源）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 75.4%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（3 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 scientificName"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 protection"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 6 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 259 个"
+    }
+   ]
+  },
+  {
+   "site": "nature",
+   "id": "tibetan-antelope",
+   "name": "藏羚羊",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
+   "id": "wulingyuan",
+   "name": "武陵源风景名胜区",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 scientificName"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 protection"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 264 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」56 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史」62 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「本体」80 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「价值」66 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 1 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_sections_low",
+     "message": "含硬事实的段落 1 段 < 2"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体： provincial 官方资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "sources_reused",
+     "message": "sources 组合与另外 39 条完全相同（模板化来源）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 75.1%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（3 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 scientificName"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 protection"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 4 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 264 个"
+    }
+   ]
+  },
+  {
+   "site": "nature",
+   "id": "wuyi-mountain-national-park",
+   "name": "武夷山国家公园",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 scientificName"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 protection"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 279 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」59 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史」77 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「本体」79 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「价值」64 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 4 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体： provincial 官方资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "sources_reused",
+     "message": "sources 组合与另外 39 条完全相同（模板化来源）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 77.3%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（3 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 scientificName"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 protection"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 8 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 279 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 40.0%（≥ 20%）"
+    }
+   ]
+  },
+  {
+   "site": "nature",
+   "id": "yangtze-finless-porpoise",
+   "name": "长江江豚",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 370 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」70 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史」104 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「本体」87 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「价值」109 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 1 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_sections_low",
+     "message": "含硬事实的段落 1 段 < 2"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "sources_reused",
+     "message": "sources 组合与另外 17 条完全相同（模板化来源）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 70.5%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（2 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 203 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 21 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 73.1%（≥ 20%）"
+    }
+   ]
+  },
+  {
+   "site": "nature",
+   "id": "yellow-breasted-bunting",
+   "name": "黄胸鹀",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 358 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」67 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史」103 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「本体」83 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「价值」105 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 1 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_sections_low",
+     "message": "含硬事实的段落 1 段 < 2"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "sources_reused",
+     "message": "sources 组合与另外 17 条完全相同（模板化来源）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 74.5%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（3 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 196 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 17 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 73.1%（≥ 20%）"
+    }
+   ]
+  },
+  {
+   "site": "nature",
+   "id": "yuntai-mountain",
+   "name": "河南云台山",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 scientificName"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 protection"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 249 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」53 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史」59 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「本体」77 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「价值」60 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 1 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_sections_low",
+     "message": "含硬事实的段落 1 段 < 2"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体： provincial 官方资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "sources_reused",
+     "message": "sources 组合与另外 39 条完全相同（模板化来源）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 78.4%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（3 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 scientificName"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "missing_field",
+     "message": "缺字段 protection"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 5 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 249 个"
+    }
+   ]
   }
  ]
 }
