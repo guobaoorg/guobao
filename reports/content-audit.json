@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-16T09:09:15.128Z",
+ "generatedAt": "2026-12-16T09:17:02.796Z",
  "gate": false,
  "summary": {
   "craft": {
-   "total": 88,
-   "pass": 88,
+   "total": 94,
+   "pass": 94,
    "warn": 0,
    "fail": 0,
    "byStatus": {
-    "published": 88
+    "published": 94
    },
    "dimFail": {},
    "dimWarn": {},
@@ -16,6 +16,15 @@
   }
  },
  "results": [
+  {
+   "site": "craft",
+   "id": "ansai-waist-drum",
+   "name": "安塞腰鼓",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
   {
    "site": "craft",
    "id": "beijing-jade-carving",
@@ -135,6 +144,15 @@
   },
   {
    "site": "craft",
+   "id": "flower-drum-lantern",
+   "name": "花鼓灯",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
    "id": "foshan-paper-cutting",
    "name": "佛山剪纸",
    "status": "published",
@@ -236,6 +254,24 @@
    "site": "craft",
    "id": "jiading-bamboo-carving",
    "name": "嘉定竹刻",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "jiaozhou-yangge",
+   "name": "胶州秧歌",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "jin-opera",
+   "name": "晋剧",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -407,6 +443,15 @@
    "site": "craft",
    "id": "pu-er-tea-processing",
    "name": "普洱茶制作技艺",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "pu-opera",
+   "name": "蒲剧",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -740,6 +785,15 @@
    "site": "craft",
    "id": "yixing-purple-clay-pottery",
    "name": "宜兴紫砂陶制作技艺",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "yu-opera-henan",
+   "name": "豫剧",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
