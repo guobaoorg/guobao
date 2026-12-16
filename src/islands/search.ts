@@ -7,6 +7,8 @@ import Fuse from 'fuse.js';
 
 interface SearchItem {
   id: string;
+  site?: string;
+  route?: string;
   name: string;
   province: string;
   provinceName: string;
@@ -166,9 +168,12 @@ function doSearch(query: string) {
     .map((r) => {
       const item = r.item;
       const reasons = getMatchReasons(item, r.matches, currentLang);
-      const detailUrl = currentLang === 'zh'
-        ? `/building/${item.province}/${item.id.split('-').slice(1).join('-') || item.id}`
-        : `/en/building/${item.province}/${item.id}`;
+      const baseRoute = item.route || `/building/${item.province}/${item.id}`;
+      const detailUrl = currentLang === 'zh' ? baseRoute : `/en${baseRoute}`;
+      const metaBits: string[] = [];
+      if (item.era) metaBits.push(`📅 ${item.era}`);
+      if (item.provinceName || item.city) metaBits.push(`📍 ${item.provinceName} ${item.city}`.trim());
+      if (reasons.length) metaBits.push(`匹配：${reasons.join('、')}`);
       return `
         <a href="${detailUrl}" class="search-result-item">
           <div class="search-result-header">
@@ -176,9 +181,7 @@ function doSearch(query: string) {
             <span class="search-result-category">${item.category}</span>
           </div>
           <div class="search-result-meta">
-            <span>📅 ${item.era}</span>
-            <span>📍 ${item.provinceName} ${item.city}</span>
-            ${reasons.length ? `<span class="search-result-reasons">匹配：${reasons.join('、')}</span>` : ''}
+            ${metaBits.map((b) => `<span>${b}</span>`).join('')}
           </div>
           <p class="search-result-desc">${item.desc.slice(0, 80)}${item.desc.length > 80 ? '…' : ''}</p>
         </a>`;

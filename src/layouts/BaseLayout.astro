@@ -14,6 +14,20 @@ interface Props {
 const { title, description, lang = 'zh' } = Astro.props;
 const pageTitle = title ? `${title} | ${t('site.name', lang)}` : t('meta.pageTitle', lang);
 const pageDesc = description || t('meta.description', lang);
+const site = Astro.site || new URL('https://guobao.org');
+const origin = site.origin;
+const rawPath = Astro.url.pathname.replace(/\/index\.html$/, '/');
+const pathNoPrefix = rawPath.startsWith('/en/') ? rawPath.slice(3) : (rawPath === '/en' ? '/' : rawPath);
+const pathZh = pathNoPrefix.startsWith('/') ? pathNoPrefix : '/' + pathNoPrefix;
+const pathEn = pathZh === '/' ? '/en/' : '/en' + pathZh;
+const canonical = origin + (lang === 'en' ? pathEn : pathZh);
+const jsonLd = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: t('site.name', lang),
+  url: canonical,
+  inLanguage: lang === 'en' ? 'en' : 'zh-CN',
+});
 ---
 
 <!DOCTYPE html>
@@ -25,6 +39,20 @@ const pageDesc = description || t('meta.description', lang);
     <meta name="theme-color" content="#B22222" />
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🐲%3C/text%3E%3C/svg%3E" />
     <title>{pageTitle}</title>
+    <link rel="canonical" href={canonical} />
+    <link rel="alternate" hreflang="zh-CN" href={origin + pathZh} />
+    <link rel="alternate" hreflang="en" href={origin + pathEn} />
+    <link rel="alternate" hreflang="x-default" href={origin + pathZh} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={t('site.name', lang)} />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDesc} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:locale" content={lang === 'en' ? 'en_US' : 'zh_CN'} />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={pageDesc} />
+    <script type="application/ld+json" set:html={jsonLd} />
     <slot name="head" />
   </head>
   <body>

@@ -1,0 +1,30 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+---
+
+<PageLayout lang="zh" currentPath="/404" title="页面未找到">
+  <div class="container not-found">
+    <p class="not-found__code">404</p>
+    <h1>这个页面走失了</h1>
+    <p>您访问的地址不存在，或者内容已迁移。可以回到首页，或从下面的入口继续浏览。</p>
+    <div class="not-found__links">
+      <a href="/">首页</a>
+      <a href="/search">搜索</a>
+      <a href="/relics">国宝文物</a>
+      <a href="/nature">国宝自然</a>
+      <a href="/craft">非遗技艺</a>
+      <a href="/trail">主题路线</a>
+      <a href="/en/">English</a>
+    </div>
+  </div>
+</PageLayout>
+
+<style>
+  .not-found { max-width: 680px; margin: 3rem auto; text-align: center; padding: 1.5rem; }
+  .not-found__code { font-size: 4.5rem; font-weight: 800; color: var(--color-primary, #B22222); line-height: 1; margin: 0 0 1rem; }
+  .not-found h1 { font-size: 1.6rem; margin: 0 0 0.75rem; }
+  .not-found p { color: var(--color-text-secondary, #666); line-height: 1.8; }
+  .not-found__links { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.6rem; margin-top: 1.5rem; }
+  .not-found__links a { padding: 0.4rem 0.9rem; border: 1px solid currentColor; border-radius: 999px; text-decoration: none; font-size: 0.9rem; }
+  .not-found__links a:hover { background: var(--color-primary, #B22222); color: #fff; border-color: transparent; }
+</style>
