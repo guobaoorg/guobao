@@ -1104,7 +1104,7 @@
       "province": "beijing",
       "batch": 2,
       "existing": false,
-      "done": false
+      "done": true
     },
     {
       "id": "kusun-tie",
@@ -1116,7 +1116,7 @@
       "province": "shanghai",
       "batch": 2,
       "existing": false,
-      "done": false
+      "done": true
     },
     {
       "id": "poem-on-zhang-haohao",
@@ -1128,7 +1128,7 @@
       "province": "beijing",
       "batch": 2,
       "existing": false,
-      "done": false
+      "done": true
     },
     {
       "id": "shenxian-qiju-fa-tie",
@@ -1140,7 +1140,7 @@
       "province": "beijing",
       "batch": 2,
       "existing": false,
-      "done": false
+      "done": true
     },
     {
       "id": "lin-bu-self-written-poems",
@@ -1152,7 +1152,7 @@
       "province": "beijing",
       "batch": 2,
       "existing": false,
-      "done": false
+      "done": true
     },
     {
       "id": "cai-xiang-self-written-poems",

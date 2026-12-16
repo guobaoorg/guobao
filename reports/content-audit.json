@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-16T05:05:10.965Z",
+ "generatedAt": "2026-12-16T05:12:53.427Z",
  "gate": false,
  "summary": {
   "relics": {
-   "total": 137,
-   "pass": 96,
+   "total": 142,
+   "pass": 101,
    "warn": 0,
    "fail": 41,
    "byStatus": {
-    "published": 96,
+    "published": 101,
     "draft": 41
    },
    "dimFail": {
@@ -1176,7 +1176,7 @@
      "level": "fail",
      "dim": "template",
      "code": "template_similarity_zh",
-     "message": "中文跨条目 8 字重合率 56.8%（≥ 20%）"
+     "message": "中文跨条目 8 字重合率 54.2%（≥ 20%）"
     },
     {
      "level": "fail",
@@ -1248,7 +1248,7 @@
      "level": "fail",
      "dim": "template",
      "code": "template_similarity_en",
-     "message": "英文跨条目 5 词重合率 72.4%（≥ 20%）"
+     "message": "英文跨条目 5 词重合率 62.6%（≥ 20%）"
     }
    ]
   },
@@ -2669,7 +2669,7 @@
      "level": "fail",
      "dim": "template",
      "code": "template_similarity_zh",
-     "message": "中文跨条目 8 字重合率 56.4%（≥ 20%）"
+     "message": "中文跨条目 8 字重合率 53.8%（≥ 20%）"
     },
     {
      "level": "fail",
@@ -2741,7 +2741,7 @@
      "level": "fail",
      "dim": "template",
      "code": "template_similarity_en",
-     "message": "英文跨条目 5 词重合率 72.4%（≥ 20%）"
+     "message": "英文跨条目 5 词重合率 62.6%（≥ 20%）"
     }
    ]
   },
@@ -3342,7 +3342,7 @@
      "level": "fail",
      "dim": "template",
      "code": "template_similarity_zh",
-     "message": "中文跨条目 8 字重合率 47.9%（≥ 20%）"
+     "message": "中文跨条目 8 字重合率 47.6%（≥ 20%）"
     },
     {
      "level": "fail",
@@ -3598,6 +3598,15 @@
   },
   {
    "site": "relics",
+   "id": "kusun-tie",
+   "name": "苦笋帖",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
    "id": "lacquered-box-in-mandarin-duck-shape",
    "name": "彩绘乐舞图鸳鸯形漆盒",
    "status": "draft",
@@ -3680,7 +3689,7 @@
      "level": "fail",
      "dim": "template",
      "code": "template_similarity_zh",
-     "message": "中文跨条目 8 字重合率 55.0%（≥ 20%）"
+     "message": "中文跨条目 8 字重合率 54.7%（≥ 20%）"
     },
     {
      "level": "fail",
@@ -4175,7 +4184,7 @@
      "level": "fail",
      "dim": "template",
      "code": "template_similarity_zh",
-     "message": "中文跨条目 8 字重合率 55.0%（≥ 20%）"
+     "message": "中文跨条目 8 字重合率 54.7%（≥ 20%）"
     },
     {
      "level": "fail",
@@ -4298,6 +4307,15 @@
   },
   {
    "site": "relics",
+   "id": "lin-bu-self-written-poems",
+   "name": "林逋自书诗",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
    "id": "liu-bo-game-set",
    "name": "黑漆朱绘六博具",
    "status": "draft",
@@ -4386,7 +4404,7 @@
      "level": "fail",
      "dim": "template",
      "code": "template_similarity_zh",
-     "message": "中文跨条目 8 字重合率 55.7%（≥ 20%）"
+     "message": "中文跨条目 8 字重合率 55.4%（≥ 20%）"
     },
     {
      "level": "fail",
@@ -4561,7 +4579,7 @@
      "level": "fail",
      "dim": "template",
      "code": "template_similarity_zh",
-     "message": "中文跨条目 8 字重合率 54.7%（≥ 20%）"
+     "message": "中文跨条目 8 字重合率 54.4%（≥ 20%）"
     },
     {
      "level": "fail",
@@ -4765,6 +4783,15 @@
   },
   {
    "site": "relics",
+   "id": "poem-on-zhang-haohao",
+   "name": "张好好诗",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
    "id": "poems-on-tiaoxi-stream",
    "name": "苕溪诗",
    "status": "published",
@@ -4862,7 +4889,7 @@
      "level": "fail",
      "dim": "template",
      "code": "template_similarity_zh",
-     "message": "中文跨条目 8 字重合率 56.8%（≥ 20%）"
+     "message": "中文跨条目 8 字重合率 54.2%（≥ 20%）"
     },
     {
      "level": "fail",
@@ -4934,7 +4961,7 @@
      "level": "fail",
      "dim": "template",
      "code": "template_similarity_en",
-     "message": "英文跨条目 5 词重合率 72.4%（≥ 20%）"
+     "message": "英文跨条目 5 词重合率 62.6%（≥ 20%）"
     }
    ]
   },
@@ -5064,7 +5091,7 @@
      "level": "fail",
      "dim": "template",
      "code": "template_similarity_zh",
-     "message": "中文跨条目 8 字重合率 59.4%（≥ 20%）"
+     "message": "中文跨条目 8 字重合率 56.7%（≥ 20%）"
     },
     {
      "level": "fail",
@@ -5136,7 +5163,7 @@
      "level": "fail",
      "dim": "template",
      "code": "template_similarity_en",
-     "message": "英文跨条目 5 词重合率 71.2%（≥ 20%）"
+     "message": "英文跨条目 5 词重合率 61.6%（≥ 20%）"
     }
    ]
   },
@@ -5224,7 +5251,7 @@
      "level": "fail",
      "dim": "template",
      "code": "template_similarity_zh",
-     "message": "中文跨条目 8 字重合率 61.2%（≥ 20%）"
+     "message": "中文跨条目 8 字重合率 60.9%（≥ 20%）"
     },
     {
      "level": "fail",
@@ -5390,7 +5417,7 @@
      "level": "fail",
      "dim": "template",
      "code": "template_similarity_zh",
-     "message": "中文跨条目 8 字重合率 56.8%（≥ 20%）"
+     "message": "中文跨条目 8 字重合率 54.2%（≥ 20%）"
     },
     {
      "level": "fail",
@@ -5462,7 +5489,7 @@
      "level": "fail",
      "dim": "template",
      "code": "template_similarity_en",
-     "message": "英文跨条目 5 词重合率 72.4%（≥ 20%）"
+     "message": "英文跨条目 5 词重合率 62.6%（≥ 20%）"
     }
    ]
   },
@@ -5821,6 +5848,24 @@
   },
   {
    "site": "relics",
+   "id": "shanjianlu-vinaya-scroll",
+   "name": "善见律",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
+   "id": "shenxian-qiju-fa-tie",
+   "name": "神仙起居法帖",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
    "id": "shuihudi-qin-slips",
    "name": "云梦睡虎地秦简语书",
    "status": "draft",
@@ -5903,7 +5948,7 @@
      "level": "fail",
      "dim": "template",
      "code": "template_similarity_zh",
-     "message": "中文跨条目 8 字重合率 54.9%（≥ 20%）"
+     "message": "中文跨条目 8 字重合率 54.5%（≥ 20%）"
     },
     {
      "level": "fail",
@@ -6247,7 +6292,7 @@
      "level": "fail",
      "dim": "template",
      "code": "template_similarity_zh",
-     "message": "中文跨条目 8 字重合率 56.7%（≥ 20%）"
+     "message": "中文跨条目 8 字重合率 54.1%（≥ 20%）"
     },
     {
      "level": "fail",
@@ -6319,7 +6364,7 @@
      "level": "fail",
      "dim": "template",
      "code": "template_similarity_en",
-     "message": "英文跨条目 5 词重合率 69.6%（≥ 20%）"
+     "message": "英文跨条目 5 词重合率 60.2%（≥ 20%）"
     }
    ]
   },
@@ -6425,7 +6470,7 @@
      "level": "fail",
      "dim": "template",
      "code": "template_similarity_zh",
-     "message": "中文跨条目 8 字重合率 58.7%（≥ 20%）"
+     "message": "中文跨条目 8 字重合率 56.0%（≥ 20%）"
     },
     {
      "level": "fail",
@@ -6497,7 +6542,7 @@
      "level": "fail",
      "dim": "template",
      "code": "template_similarity_en",
-     "message": "英文跨条目 5 词重合率 69.6%（≥ 20%）"
+     "message": "英文跨条目 5 词重合率 60.2%（≥ 20%）"
     }
    ]
   },
