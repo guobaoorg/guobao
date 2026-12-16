@@ -1,28 +1,28 @@
 ---
 id: changyang-taizun-stone-statue
 name: "Changyang Taizun Stone Statue"
-era: "Tang Dynasty"
+era: "Tang"
 category: "Stone Carving"
 museum: "山西省艺术博物馆(纯阳宫)"
 province: shanxi
 provinceName: "山西省"
 batch: 1
 protection: "Grade I"
-excavation: ""
-tags: ["Stone Carving", "Tang Dynasty", "Forbidden from Export"]
+excavation: "Originally at Jingyun Abbey, Zhongchencun, Yanhu District, Yuncheng, Shanxi; later moved to Chunyang Palace, Taiyuan"
+tags: ["Stone Carving", "Tang", "Forbidden from Export"]
 confidence: "high"
-contentStatus: draft
-sources: ["国家文物局禁止出国(境)展览文物名录", "山西省艺术博物馆(纯阳宫)官网藏品信息", "学术图录交叉验证"]
+contentStatus: published
+sources: ["National Cultural Heritage Administration, 'First Batch of Cultural Relics Prohibited from Overseas Exhibition' (2002)", "Shanxi Art Museum, 'Statue of Changyang Tianzun' collection page", "Taiyuan Daily, 'Chunyang Palace: A Hidden World in the Busy City' (2021-04-13)"]
 ---
 
 ## Introduction
-Changyang Taizun Stone Statue is a Tang Dynasty stone carving and one of the 195 relics forbidden from export (Batch 1), currently housed in 山西省艺术博物馆(纯阳宫). As a representative stone carving of the Tang Dynasty, it holds exceptional historical, artistic, and scientific value as a tangible testament to Chinese civilization.
+The Changyang Taizun Stone Statue is a Tang Daoist statue originally kept at Jingyun Abbey in Zhongchencun, Yanhu District, Yuncheng, Shanxi, and later moved to Chunyang Palace in Taiyuan, where it is held by the Shanxi Art Museum. Carved in the seventh year of Kaiyuan, 719, it stands 2.56 metres high overall, the figure itself 2.2 metres, and consists of a white marble image on limestone base and plinth. The deity wears a lotus crown and long beard, sits cross-legged in a wide robe on a rectangular limestone seat, right hand holding a fan and fly-whisk, left hand resting on an armrest. Twenty-two lines of inscription cover the front of the base. In 2002 the statue entered the first list of relics banned from overseas exhibition.
 
 ## History
-Changyang Taizun Stone Statue dates to the Tang Dynasty. The Tang Dynasty was a period of remarkable achievement in craftsmanship and aesthetics. Surviving intact for over a millennium, it attests to the continuity of Chinese civilization.
+Jingyun Abbey stood at Zhongchencun in Yanhu District, Yuncheng; its buildings long ago disappeared and only the statue survived, later transferred to Taiyuan's Chunyang Palace for safekeeping. Chunyang Palace was founded at the end of the Song and rebuilt in the Ming as a shrine to Lü Dongbin, whose style name was Chunyangzi; after 1949 it became a centre for collecting and displaying Shanxi stone carvings, and the statue was placed in the Qianzhen Cave of the fifth courtyard. Daoists revere Laozi, Li Er, as founder, and the Tang imperial house of Li claimed descent from him, building abbeys and statues throughout the empire. The Kaiyuan date falls in the early reign of Emperor Xuanzong, when Tang power and Daoist patronage were at their height. The inscription records the reason for the commission, donors and date, offering direct evidence for local abbey organization and belief.
 
 ## Body
-As a Tang Dynasty stone carving, Changyang Taizun Stone Statue embodies the pinnacle of stone carving craftsmanship of its time. Its refined technique, distinctive form, and elegant decoration embody the superb skill and aesthetic pursuit of ancient artisans.
+Carved from fine white marble that has weathered to a warm patina, the deity wears a lotus-shaped crown topped by a round ornament. His face is full, eyes gently narrowed, brows long and curved, beard falling to his chest, expression serene. A broad-sleeved Daoist robe falls in rounded, flowing folds to his feet, where crossed legs appear beneath the hem. The raised right hand holds a plantain fan and a fly-whisk, both simply modelled; the left rests on a low armrest, fingers long and slender. Image and seat form one block; the front of the rectangular limestone base bears the inscription "Statue of Tianzun with Preface" in twenty-two lines of regular script. Disciples and Daoist priests with donors' surnames are engraved on the sides and back, surrounded by lotus, honeysuckle and crane motifs in a mature High Tang manner.
 
 ## Value
-Changyang Taizun Stone Statue is among the relics forbidden from export, representing irreplaceable historical, artistic, and scientific value. As a precious relic, it is vital material evidence for studying Tang Dynasty history, culture, and technology. The list of 195 relics forbidden from export represents China's highest level of cultural relic protection — Changyang Taizun Stone Statue truly deserves the title of "national treasure among national treasures."
+Carved from a single block of white marble on a monumental scale yet balanced in proportion, the statue joins Daoist divinity and the full-faced realism of Tang portraiture, making it a standard work for the study of Tang Daoist iconography, dress and carving technique. Its dated inscription provides a benchmark for statues of the Kaiyuan period, while the donors and priests engraved on the base illuminate lay patronage and local abbey life. Tang Daoist sculpture is far rarer than Buddhist work, and this image is therefore especially precious; one of the "Three Wonders" of Chunyang Palace, it is protected from overseas exhibition.
