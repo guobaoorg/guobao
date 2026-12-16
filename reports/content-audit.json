@@ -1,335 +1,6209 @@
 {
- "generatedAt": "2026-12-16T06:31:58.631Z",
+ "generatedAt": "2026-12-16T06:35:46.884Z",
  "gate": false,
  "summary": {
-  "nature": {
-   "total": 35,
-   "pass": 35,
+  "craft": {
+   "total": 64,
+   "pass": 7,
    "warn": 0,
-   "fail": 0,
+   "fail": 57,
    "byStatus": {
-    "published": 35
+    "draft": 57,
+    "published": 7
    },
-   "dimFail": {},
+   "dimFail": {
+    "structure": 114,
+    "specificity": 285,
+    "template": 467,
+    "bilingual": 57
+   },
    "dimWarn": {},
-   "reasonCount": {}
+   "reasonCount": {
+    "zh_too_short": 57,
+    "section_too_short": 228,
+    "facts_low": 57,
+    "banned_phrase": 168,
+    "source_generic": 114,
+    "sources_reused": 14,
+    "template_similarity_zh": 57,
+    "opening_reused": 57,
+    "en_too_short": 57,
+    "en_has_cjk": 57,
+    "template_similarity_en": 57
+   }
   }
  },
  "results": [
   {
-   "site": "nature",
-   "id": "asian-elephant",
-   "name": "亚洲象",
+   "site": "craft",
+   "id": "beijing-jade-carving",
+   "name": "玉雕（北京玉雕）",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 343 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」73 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」95 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」70 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」105 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：北京地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "sources_reused",
+     "message": "sources 组合与另外 7 条完全相同（模板化来源）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 69.2%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（3 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 205 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 28 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 76.8%（≥ 20%）"
+    }
+   ]
+  },
+  {
+   "site": "craft",
+   "id": "cantonese-opera",
+   "name": "粤剧",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 311 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」65 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」87 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」66 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」93 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：广东地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 74.2%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（2 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 197 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 28 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 80.1%（≥ 20%）"
+    }
+   ]
+  },
+  {
+   "site": "craft",
+   "id": "chaozhou-wood-carving",
+   "name": "潮州木雕",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 333 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」73 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」93 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」68 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」99 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：广东潮州地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 68.3%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（2 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 205 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 34 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 76.8%（≥ 20%）"
+    }
+   ]
+  },
+  {
+   "site": "craft",
+   "id": "chinese-paper-cutting",
+   "name": "中国剪纸",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 325 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」67 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」91 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」68 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」99 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：全国地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "sources_reused",
+     "message": "sources 组合与另外 7 条完全相同（模板化来源）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 69.4%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（3 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 196 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 26 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 72.7%（≥ 20%）"
+    }
+   ]
+  },
+  {
+   "site": "craft",
+   "id": "clay-figurine-zhang",
+   "name": "天津泥人张彩塑",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 351 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」75 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」97 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」71 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」108 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：天津地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 62.8%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（2 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 205 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 28 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 72.7%（≥ 20%）"
+    }
+   ]
+  },
+  {
+   "site": "craft",
+   "id": "cloisonn-enamel",
+   "name": "景泰蓝制作技艺",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 347 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」77 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」97 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」65 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」108 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：北京地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "sources_reused",
+     "message": "sources 组合与另外 7 条完全相同（模板化来源）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 65.6%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（3 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 189 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 30 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 69.1%（≥ 20%）"
+    }
+   ]
+  },
+  {
+   "site": "craft",
+   "id": "dehua-white-porcelain",
+   "name": "德化白瓷烧制技艺",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
    "issues": []
   },
   {
-   "site": "nature",
-   "id": "chinese-alligator",
-   "name": "扬子鳄",
+   "site": "craft",
+   "id": "dong-grand-choir",
+   "name": "侗族大歌",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 333 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」73 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」93 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」68 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」99 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：贵州侗族地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 65.9%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（2 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 205 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 34 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 72.7%（≥ 20%）"
+    }
+   ]
+  },
+  {
+   "site": "craft",
+   "id": "duan-inkstone-making",
+   "name": "端砚制作技艺",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
    "issues": []
   },
   {
-   "site": "nature",
-   "id": "crested-ibis",
-   "name": "朱鹮",
+   "site": "craft",
+   "id": "epic-of-jangar",
+   "name": "江格尔",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 339 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」82 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」94 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」67 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」96 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：新疆蒙古自治州地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 59.8%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（2 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 205 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 48 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 72.7%（≥ 20%）"
+    }
+   ]
+  },
+  {
+   "site": "craft",
+   "id": "epic-of-king-gesar",
+   "name": "格萨（斯）尔",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 341 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」79 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」95 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」68 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」99 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：西藏/青海/甘肃地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 58.9%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（2 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 213 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 42 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 71.6%（≥ 20%）"
+    }
+   ]
+  },
+  {
+   "site": "craft",
+   "id": "epic-of-manas",
+   "name": "玛纳斯",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 336 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」80 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」93 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」67 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」96 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：新疆柯尔克孜地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 59.8%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（2 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 205 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 45 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 72.7%（≥ 20%）"
+    }
+   ]
+  },
+  {
+   "site": "craft",
+   "id": "filigree-inlay",
+   "name": "花丝镶嵌制作技艺",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
    "issues": []
   },
   {
-   "site": "nature",
-   "id": "fanjing-mountain",
-   "name": "贵州梵净山",
+   "site": "craft",
+   "id": "foshan-paper-cutting",
+   "name": "佛山剪纸",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 333 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」73 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」93 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」68 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」99 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：广东佛山地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 66.2%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（2 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 197 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 34 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 72.7%（≥ 20%）"
+    }
+   ]
+  },
+  {
+   "site": "craft",
+   "id": "fuzhou-bodiless-lacquerware",
+   "name": "福州脱胎漆器髹饰技艺",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
    "issues": []
   },
   {
-   "site": "nature",
-   "id": "giant-panda-national-park",
-   "name": "大熊猫国家公园",
+   "site": "craft",
+   "id": "guqin-art",
+   "name": "古琴艺术",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 325 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」67 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」91 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」68 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」99 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：全国地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "sources_reused",
+     "message": "sources 组合与另外 7 条完全相同（模板化来源）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 69.4%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（3 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 196 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 26 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 75.8%（≥ 20%）"
+    }
+   ]
+  },
+  {
+   "site": "craft",
+   "id": "hu-brush-making",
+   "name": "湖笔制作技艺",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
    "issues": []
   },
   {
-   "site": "nature",
-   "id": "giant-panda",
-   "name": "大熊猫",
+   "site": "craft",
+   "id": "huangmei-opera",
+   "name": "黄梅戏",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 325 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」71 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」91 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」67 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」96 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：安徽安庆地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 70.9%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（2 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 197 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 34 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 80.1%（≥ 20%）"
+    }
+   ]
+  },
+  {
+   "site": "craft",
+   "id": "hui-ink-stick-making",
+   "name": "徽墨制作技艺",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
    "issues": []
   },
   {
-   "site": "nature",
-   "id": "golden-camellia",
-   "name": "金花茶",
+   "site": "craft",
+   "id": "huishan-clay-figurine",
+   "name": "惠山泥人",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 333 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」73 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」93 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」68 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」99 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：江苏无锡地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 66.2%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（2 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 205 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 34 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 72.7%（≥ 20%）"
+    }
+   ]
+  },
+  {
+   "site": "craft",
+   "id": "inside-painted-snuff-bottle",
+   "name": "内画鼻烟壶",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 342 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」76 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」95 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」69 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」102 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：河北衡水地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 64.1%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（2 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 205 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 35 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 71.6%（≥ 20%）"
+    }
+   ]
+  },
+  {
+   "site": "craft",
+   "id": "ivory-carving",
+   "name": "牙雕（象牙雕刻）",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 343 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」73 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」95 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」70 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」105 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：北京地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "sources_reused",
+     "message": "sources 组合与另外 7 条完全相同（模板化来源）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 67.5%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（3 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 197 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 28 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 80.1%（≥ 20%）"
+    }
+   ]
+  },
+  {
+   "site": "craft",
+   "id": "jingdezhen-porcelain",
+   "name": "景德镇手工制瓷技艺",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 377 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」87 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」104 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」72 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」114 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：江西景德镇地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 65.7%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（2 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 198 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 39 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 75.9%（≥ 20%）"
+    }
+   ]
+  },
+  {
+   "site": "craft",
+   "id": "jun-porcelain",
+   "name": "钧瓷烧制技艺",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 350 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」79 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」97 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」69 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」105 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：河南禹州地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 70.1%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（2 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 198 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 36 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 75.9%（≥ 20%）"
+    }
+   ]
+  },
+  {
+   "site": "craft",
+   "id": "kunqu-opera",
+   "name": "昆曲",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 317 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」69 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」89 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」66 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」93 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：江苏昆山地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 71.5%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（2 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 197 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 34 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 80.1%（≥ 20%）"
+    }
+   ]
+  },
+  {
+   "site": "craft",
+   "id": "liling-underglaze-porcelain",
+   "name": "醴陵釉下五彩瓷烧制技艺",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 390 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」89 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」107 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」74 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」120 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：湖南醴陵地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 67.6%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（2 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 206 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 36 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 72.8%（≥ 20%）"
+    }
+   ]
+  },
+  {
+   "site": "craft",
+   "id": "longjing-tea-processing",
+   "name": "龙井茶制作技艺",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 357 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」79 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」99 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」71 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」108 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：浙江杭州地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 69.4%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（2 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 205 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 34 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 72.7%（≥ 20%）"
+    }
+   ]
+  },
+  {
+   "site": "craft",
+   "id": "longquan-celadon",
+   "name": "龙泉青瓷烧制技艺",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
    "issues": []
   },
   {
-   "site": "nature",
-   "id": "green-peafowl",
-   "name": "绿孔雀",
-   "status": "published",
-   "verdict": "pass",
+   "site": "craft",
+   "id": "longquan-sword-forging",
+   "name": "龙泉宝剑锻制技艺",
+   "status": "draft",
+   "verdict": "fail",
    "tier": "curated",
-   "issues": []
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 361 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」83 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」101 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」66 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」111 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：浙江龙泉地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 59.1%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（2 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 197 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 36 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 66.1%（≥ 20%）"
+    }
+   ]
   },
   {
-   "site": "nature",
-   "id": "hainan-gibbon",
-   "name": "海南长臂猿",
-   "status": "published",
-   "verdict": "pass",
+   "site": "craft",
+   "id": "mongolian-long-song",
+   "name": "蒙古长调",
+   "status": "draft",
+   "verdict": "fail",
    "tier": "curated",
-   "issues": []
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 333 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」74 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」92 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」68 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」99 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：内蒙古地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 65.9%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（2 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 205 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 34 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 72.7%（≥ 20%）"
+    }
+   ]
   },
   {
-   "site": "nature",
-   "id": "hainan-tropical-rainforest-national-park",
-   "name": "海南热带雨林国家公园",
-   "status": "published",
-   "verdict": "pass",
+   "site": "craft",
+   "id": "moutai-liquor-brewing",
+   "name": "茅台酒酿制技艺",
+   "status": "draft",
+   "verdict": "fail",
    "tier": "curated",
-   "issues": []
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 357 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」79 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」99 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」71 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」108 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：贵州仁怀地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 66.9%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（2 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 205 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 34 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 72.7%（≥ 20%）"
+    }
+   ]
   },
   {
-   "site": "nature",
-   "id": "hoh-xil",
-   "name": "青海可可西里",
-   "status": "published",
-   "verdict": "pass",
+   "site": "craft",
+   "id": "nanjing-yunjin-brocade",
+   "name": "云锦织造技艺",
+   "status": "draft",
+   "verdict": "fail",
    "tier": "curated",
-   "issues": []
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 344 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」77 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」97 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」65 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」105 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：江苏南京地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "sources_reused",
+     "message": "sources 组合与另外 5 条完全相同（模板化来源）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 71.7%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（3 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 203 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 34 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 72.4%（≥ 20%）"
+    }
+   ]
   },
   {
-   "site": "nature",
-   "id": "huanglong-scenic-area",
-   "name": "黄龙风景名胜区",
-   "status": "published",
-   "verdict": "pass",
+   "site": "craft",
+   "id": "peking-opera",
+   "name": "京剧",
+   "status": "draft",
+   "verdict": "fail",
    "tier": "curated",
-   "issues": []
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 311 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」65 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」87 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」66 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」93 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：北京地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "sources_reused",
+     "message": "sources 组合与另外 7 条完全相同（模板化来源）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 78.1%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（3 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 197 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 28 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 80.1%（≥ 20%）"
+    }
+   ]
   },
   {
-   "site": "nature",
-   "id": "jinfoshan",
-   "name": "重庆金佛山",
-   "status": "published",
-   "verdict": "pass",
+   "site": "craft",
+   "id": "pipa-art",
+   "name": "琵琶艺术",
+   "status": "draft",
+   "verdict": "fail",
    "tier": "curated",
-   "issues": []
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 333 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」73 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」93 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」68 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」99 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：上海/江苏地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 64.0%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（2 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 197 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 34 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 75.8%（≥ 20%）"
+    }
+   ]
   },
   {
-   "site": "nature",
-   "id": "jiuzhaigou-valley",
-   "name": "九寨沟风景名胜区",
-   "status": "published",
-   "verdict": "pass",
+   "site": "craft",
+   "id": "pu-er-tea-processing",
+   "name": "普洱茶制作技艺",
+   "status": "draft",
+   "verdict": "fail",
    "tier": "curated",
-   "issues": []
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 351 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」75 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」97 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」71 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」108 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：云南地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 69.8%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（2 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 205 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 28 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 72.7%（≥ 20%）"
+    }
+   ]
   },
   {
-   "site": "nature",
-   "id": "mount-qomolangma",
-   "name": "西藏珠穆朗玛",
-   "status": "published",
-   "verdict": "pass",
+   "site": "craft",
+   "id": "putian-wood-carving",
+   "name": "莆田木雕",
+   "status": "draft",
+   "verdict": "fail",
    "tier": "curated",
-   "issues": []
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 333 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」73 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」93 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」68 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」99 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：福建莆田地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 67.7%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（2 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 205 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 34 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 76.8%（≥ 20%）"
+    }
+   ]
   },
   {
-   "site": "nature",
-   "id": "mount-sanqing",
-   "name": "江西三清山",
-   "status": "published",
-   "verdict": "pass",
+   "site": "craft",
+   "id": "qingtian-stone-carving",
+   "name": "青田石雕",
+   "status": "draft",
+   "verdict": "fail",
    "tier": "curated",
-   "issues": []
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 333 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」73 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」93 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」68 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」99 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：浙江青田地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 68.0%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（2 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 205 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 34 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 76.8%（≥ 20%）"
+    }
+   ]
   },
   {
-   "site": "nature",
-   "id": "mount-wuyi",
-   "name": "福建武夷山",
-   "status": "published",
-   "verdict": "pass",
+   "site": "craft",
+   "id": "quanzhou-marionette",
+   "name": "泉州提线木偶戏",
+   "status": "draft",
+   "verdict": "fail",
    "tier": "curated",
-   "issues": []
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 358 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」80 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」99 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」71 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」108 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：福建泉州地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 63.5%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（2 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 197 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 35 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 75.8%（≥ 20%）"
+    }
+   ]
   },
   {
-   "site": "nature",
-   "id": "northeast-china-tiger-and-leopard-national-park",
-   "name": "东北虎豹国家公园",
-   "status": "published",
-   "verdict": "pass",
+   "site": "craft",
+   "id": "ronghua-silk-flower",
+   "name": "绒花制作技艺",
+   "status": "draft",
+   "verdict": "fail",
    "tier": "curated",
-   "issues": []
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 349 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」77 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」97 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」70 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」105 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：江苏南京地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "sources_reused",
+     "message": "sources 组合与另外 5 条完全相同（模板化来源）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 70.6%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（3 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 205 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 34 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 72.7%（≥ 20%）"
+    }
+   ]
   },
   {
-   "site": "nature",
-   "id": "pere-david-s-deer",
-   "name": "麋鹿",
-   "status": "published",
-   "verdict": "pass",
+   "site": "craft",
+   "id": "shaoxing-rice-wine",
+   "name": "绍兴黄酒酿制技艺",
+   "status": "draft",
+   "verdict": "fail",
    "tier": "curated",
-   "issues": []
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 365 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」81 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」101 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」72 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」111 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：浙江绍兴地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 67.2%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（2 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 205 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 34 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 72.7%（≥ 20%）"
+    }
+   ]
   },
   {
-   "site": "nature",
-   "id": "red-crowned-crane",
-   "name": "丹顶鹤",
-   "status": "published",
-   "verdict": "pass",
+   "site": "craft",
+   "id": "she-inkstone-making",
+   "name": "歙砚制作技艺",
+   "status": "draft",
+   "verdict": "fail",
    "tier": "curated",
-   "issues": []
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 351 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」79 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」97 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」70 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」105 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：安徽黄山地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 69.7%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（2 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 205 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 36 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 72.7%（≥ 20%）"
+    }
+   ]
   },
   {
-   "site": "nature",
-   "id": "sanjiangyuan-national-park",
-   "name": "三江源国家公园",
-   "status": "published",
-   "verdict": "pass",
+   "site": "craft",
+   "id": "shoushan-stone-carving",
+   "name": "寿山石雕",
+   "status": "draft",
+   "verdict": "fail",
    "tier": "curated",
-   "issues": []
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 333 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」73 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」93 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」68 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」99 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：福建福州地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 68.3%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（2 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 205 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 34 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 76.8%（≥ 20%）"
+    }
+   ]
   },
   {
-   "site": "nature",
-   "id": "scaly-sided-merganser",
-   "name": "中华秋沙鸭",
-   "status": "published",
-   "verdict": "pass",
+   "site": "craft",
+   "id": "shu-brocade",
+   "name": "蜀锦织造技艺",
+   "status": "draft",
+   "verdict": "fail",
    "tier": "curated",
-   "issues": []
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 344 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」77 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」97 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」65 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」105 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：四川成都地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 70.8%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（2 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 195 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 34 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 75.5%（≥ 20%）"
+    }
+   ]
   },
   {
-   "site": "nature",
-   "id": "shennongjia",
-   "name": "湖北神农架",
-   "status": "published",
-   "verdict": "pass",
+   "site": "craft",
+   "id": "sichuan-opera",
+   "name": "川剧",
+   "status": "draft",
+   "verdict": "fail",
    "tier": "curated",
-   "issues": []
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 311 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」65 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」87 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」66 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」93 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：四川地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 74.2%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（2 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 197 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 28 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 80.1%（≥ 20%）"
+    }
+   ]
   },
   {
-   "site": "nature",
-   "id": "sichuan-giant-panda-sanctuaries",
-   "name": "卧龙大熊猫栖息地",
-   "status": "published",
-   "verdict": "pass",
+   "site": "craft",
+   "id": "song-brocade",
+   "name": "宋锦织造技艺",
+   "status": "draft",
+   "verdict": "fail",
    "tier": "curated",
-   "issues": []
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 344 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」77 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」97 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」65 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」105 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：江苏苏州地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "sources_reused",
+     "message": "sources 组合与另外 5 条完全相同（模板化来源）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 71.7%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（3 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 195 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 34 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 75.5%（≥ 20%）"
+    }
+   ]
   },
   {
-   "site": "nature",
-   "id": "snow-leopard",
-   "name": "雪豹",
-   "status": "published",
-   "verdict": "pass",
+   "site": "craft",
+   "id": "suzhou-embroidery",
+   "name": "苏绣",
+   "status": "draft",
+   "verdict": "fail",
    "tier": "curated",
-   "issues": []
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 317 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」69 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」89 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」66 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」93 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：江苏苏州地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "sources_reused",
+     "message": "sources 组合与另外 5 条完全相同（模板化来源）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 70.2%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（3 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 197 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 34 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 75.8%（≥ 20%）"
+    }
+   ]
   },
   {
-   "site": "nature",
-   "id": "south-china-karst",
-   "name": "中国南方喀斯特",
-   "status": "published",
-   "verdict": "pass",
+   "site": "craft",
+   "id": "tang-sancai-pottery",
+   "name": "唐三彩制作技艺",
+   "status": "draft",
+   "verdict": "fail",
    "tier": "curated",
-   "issues": []
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 358 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」81 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」99 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」70 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」108 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：河南洛阳地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 70.1%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（2 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 206 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 36 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 72.8%（≥ 20%）"
+    }
+   ]
   },
   {
-   "site": "nature",
-   "id": "south-china-tiger",
-   "name": "华南虎",
-   "status": "published",
-   "verdict": "pass",
+   "site": "craft",
+   "id": "tangshan-shadow-puppetry",
+   "name": "唐山皮影戏",
+   "status": "draft",
+   "verdict": "fail",
    "tier": "curated",
-   "issues": []
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 341 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」75 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」95 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」69 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」102 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：河北唐山地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 66.4%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（2 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 205 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 34 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 72.7%（≥ 20%）"
+    }
+   ]
   },
   {
-   "site": "nature",
-   "id": "stone-forest",
-   "name": "云南石林",
-   "status": "published",
-   "verdict": "pass",
+   "site": "craft",
+   "id": "taohuawu-new-year-picture",
+   "name": "桃花坞木版年画",
+   "status": "draft",
+   "verdict": "fail",
    "tier": "curated",
-   "issues": []
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 357 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」79 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」99 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」71 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」108 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：江苏苏州地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "sources_reused",
+     "message": "sources 组合与另外 5 条完全相同（模板化来源）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 62.6%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（3 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 213 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 34 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 71.6%（≥ 20%）"
+    }
+   ]
   },
   {
-   "site": "nature",
-   "id": "three-parallel-rivers",
-   "name": "三江并流保护区",
-   "status": "published",
-   "verdict": "pass",
+   "site": "craft",
+   "id": "tibetan-opera",
+   "name": "藏戏",
+   "status": "draft",
+   "verdict": "fail",
    "tier": "curated",
-   "issues": []
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 313 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」67 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」87 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」66 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」93 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：西藏地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 73.7%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（2 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 197 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 30 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 80.1%（≥ 20%）"
+    }
+   ]
   },
   {
-   "site": "nature",
-   "id": "tibetan-antelope",
-   "name": "藏羚羊",
-   "status": "published",
-   "verdict": "pass",
+   "site": "craft",
+   "id": "traditional-wooden-architecture",
+   "name": "中国传统木结构建筑营造技艺",
+   "status": "draft",
+   "verdict": "fail",
    "tier": "curated",
-   "issues": []
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 397 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」85 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」109 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」77 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」126 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：全国地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "sources_reused",
+     "message": "sources 组合与另外 7 条完全相同（模板化来源）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 69.0%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（3 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 204 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 26 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 72.7%（≥ 20%）"
+    }
+   ]
   },
   {
-   "site": "nature",
-   "id": "wulingyuan",
-   "name": "武陵源风景名胜区",
-   "status": "published",
-   "verdict": "pass",
+   "site": "craft",
+   "id": "uyghur-muqam",
+   "name": "新疆维吾尔木卡姆艺术",
+   "status": "draft",
+   "verdict": "fail",
    "tier": "curated",
-   "issues": []
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 382 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」88 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」103 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」74 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」117 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：新疆地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 61.0%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（2 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 197 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 35 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 75.8%（≥ 20%）"
+    }
+   ]
   },
   {
-   "site": "nature",
-   "id": "wuyi-mountain-national-park",
-   "name": "武夷山国家公园",
-   "status": "published",
-   "verdict": "pass",
+   "site": "craft",
+   "id": "weifang-pit-sculpture",
+   "name": "潍坊核雕",
+   "status": "draft",
+   "verdict": "fail",
    "tier": "curated",
-   "issues": []
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 333 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」73 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」93 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」68 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」99 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：山东潍坊地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 67.7%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（2 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 205 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 34 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 72.7%（≥ 20%）"
+    }
+   ]
   },
   {
-   "site": "nature",
-   "id": "yangtze-finless-porpoise",
-   "name": "长江江豚",
-   "status": "published",
-   "verdict": "pass",
+   "site": "craft",
+   "id": "woodblock-new-year-picture",
+   "name": "木版年画",
+   "status": "draft",
+   "verdict": "fail",
    "tier": "curated",
-   "issues": []
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 325 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」67 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」91 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」68 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」99 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：全国地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "sources_reused",
+     "message": "sources 组合与另外 7 条完全相同（模板化来源）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 69.4%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（3 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 212 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 26 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 71.6%（≥ 20%）"
+    }
+   ]
   },
   {
-   "site": "nature",
-   "id": "yellow-breasted-bunting",
-   "name": "黄胸鹀",
-   "status": "published",
-   "verdict": "pass",
+   "site": "craft",
+   "id": "xuan-paper-making",
+   "name": "宣纸制作技艺",
+   "status": "draft",
+   "verdict": "fail",
    "tier": "curated",
-   "issues": []
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 349 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」77 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」97 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」70 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」105 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：安徽泾县地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 69.8%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（2 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 205 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 34 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 72.7%（≥ 20%）"
+    }
+   ]
   },
   {
-   "site": "nature",
-   "id": "yuntai-mountain",
-   "name": "河南云台山",
-   "status": "published",
-   "verdict": "pass",
+   "site": "craft",
+   "id": "yangliuqing-new-year-picture",
+   "name": "杨柳青年画",
+   "status": "draft",
+   "verdict": "fail",
    "tier": "curated",
-   "issues": []
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 335 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」71 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」93 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」69 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」102 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：天津地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 65.5%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（2 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 213 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 28 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 71.6%（≥ 20%）"
+    }
+   ]
+  },
+  {
+   "site": "craft",
+   "id": "yangzhou-jade-carving",
+   "name": "扬州玉雕",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 333 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」73 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」93 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」68 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」99 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：江苏扬州地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 68.6%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（2 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 205 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 34 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 76.8%（≥ 20%）"
+    }
+   ]
+  },
+  {
+   "site": "craft",
+   "id": "yangzhou-paper-cutting",
+   "name": "扬州剪纸",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 333 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」73 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」93 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」68 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」99 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：江苏扬州地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 66.8%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（2 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 197 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 34 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 72.7%（≥ 20%）"
+    }
+   ]
+  },
+  {
+   "site": "craft",
+   "id": "yixing-black-tea",
+   "name": "宜兴红茶制作技艺",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 365 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」81 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」101 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」72 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」111 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：江苏宜兴地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 68.9%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（2 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 205 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 34 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 72.7%（≥ 20%）"
+    }
+   ]
+  },
+  {
+   "site": "craft",
+   "id": "yixing-purple-clay-pottery",
+   "name": "宜兴紫砂陶制作技艺",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 374 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」85 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」103 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」72 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」114 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：江苏宜兴地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 70.3%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（2 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 214 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 36 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 71.7%（≥ 20%）"
+    }
+   ]
+  },
+  {
+   "site": "craft",
+   "id": "yu-opera",
+   "name": "豫剧",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 311 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」65 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」87 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」66 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」93 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：河南地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 74.2%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（2 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 197 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 28 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 80.1%（≥ 20%）"
+    }
+   ]
+  },
+  {
+   "site": "craft",
+   "id": "yue-opera",
+   "name": "越剧",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 317 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」69 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」89 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」66 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」93 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：浙江绍兴地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 73.4%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（2 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 197 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 34 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 80.1%（≥ 20%）"
+    }
+   ]
+  },
+  {
+   "site": "craft",
+   "id": "yunjin-wooden-loom-weaving",
+   "name": "南京云锦木机妆花手工织造技艺",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 408 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」93 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」113 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」73 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」129 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：江苏南京地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "sources_reused",
+     "message": "sources 组合与另外 5 条完全相同（模板化来源）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 69.0%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（3 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 211 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 34 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 71.3%（≥ 20%）"
+    }
+   ]
+  },
+  {
+   "site": "craft",
+   "id": "zhang-xiaoquan-scissors",
+   "name": "张小泉剪刀锻制技艺",
+   "status": "draft",
+   "verdict": "fail",
+   "tier": "curated",
+   "issues": [
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "zh_too_short",
+     "message": "中文全文 369 字 < 800"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「简介」85 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「历史渊源」103 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「技艺流程」67 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "section_too_short",
+     "message": "分段「文化价值」114 字 < 150"
+    },
+    {
+     "level": "fail",
+     "dim": "specificity",
+     "code": "facts_low",
+     "message": "硬事实 3 个 < 5"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「具有极高的…价值」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "套话「历史悠久，世代传承」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "banned_phrase",
+     "message": "叠词笔误「传统传统」"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：浙江杭州地方志/非遗中心"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "source_generic",
+     "message": "来源不具体：传承人访谈资料"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_zh",
+     "message": "中文跨条目 8 字重合率 59.5%（≥ 20%）"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "opening_reused",
+     "message": "段落开头句跨条目复用（2 处）"
+    },
+    {
+     "level": "fail",
+     "dim": "structure",
+     "code": "en_too_short",
+     "message": "英文 197 词 < 250"
+    },
+    {
+     "level": "fail",
+     "dim": "bilingual",
+     "code": "en_has_cjk",
+     "message": "英文正文含中文字符 36 个"
+    },
+    {
+     "level": "fail",
+     "dim": "template",
+     "code": "template_similarity_en",
+     "message": "英文跨条目 5 词重合率 66.1%（≥ 20%）"
+    }
+   ]
   }
  ]
 }
