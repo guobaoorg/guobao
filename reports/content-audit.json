@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-16T07:09:04.105Z",
+ "generatedAt": "2026-12-16T07:15:08.320Z",
  "gate": false,
  "summary": {
   "craft": {
-   "total": 64,
-   "pass": 64,
+   "total": 70,
+   "pass": 70,
    "warn": 0,
    "fail": 0,
    "byStatus": {
-    "published": 64
+    "published": 70
    },
    "dimFail": {},
    "dimWarn": {},
@@ -216,6 +216,15 @@
   },
   {
    "site": "craft",
+   "id": "jiading-bamboo-carving",
+   "name": "嘉定竹刻",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
    "id": "jingdezhen-porcelain",
    "name": "景德镇手工制瓷技艺",
    "status": "published",
@@ -299,6 +308,15 @@
    "site": "craft",
    "id": "nanjing-yunjin-brocade",
    "name": "云锦织造技艺",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "nantong-blue-calico",
+   "name": "南通蓝印花布印染技艺",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -432,6 +450,15 @@
   },
   {
    "site": "craft",
+   "id": "suzhou-kesi-silk-tapestry",
+   "name": "苏州缂丝织造技艺",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
    "id": "tang-sancai-pottery",
    "name": "唐三彩制作技艺",
    "status": "published",
@@ -497,6 +524,33 @@
    "site": "craft",
    "id": "woodblock-new-year-picture",
    "name": "木版年画",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "wuqiang-woodblock-new-year-picture",
+   "name": "武强木版年画",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "xian-drum-music",
+   "name": "西安鼓乐",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "xiang-embroidery",
+   "name": "湘绣",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
