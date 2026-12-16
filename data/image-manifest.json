@@ -1,0 +1,127 @@
+{
+  "generatedAt": "2026-12-16",
+  "policy": "仅收录可免费商用（CC0 / Public Domain / CC BY / CC BY-SA，拒绝 NC/ND 与带水印图库图）的真实且与条目直接相关的图片；未能确认许可的仅作候选记录，状态为 pending-review，不得直接上线。",
+  "networkNote": "本机及云主机访问 commons.wikimedia.org / upload.wikimedia.org 超时，Wikimedia Commons 与台北故宫开放数据暂无法直连下载；候选图为检索阶段记录，待网络可用时经 scripts/fetch-images.mjs 按许可白名单复核后入库。",
+  "entries": [
+    {
+      "id": "shanjianlu-vinaya-scroll",
+      "name": "善见律",
+      "candidates": [
+        {
+          "url": "https://aka.doubaocdn.com/l/QYkBRiDUDD",
+          "sourcePage": "http://m.meishuziliao.com/zhongguo/f0e1294cbc3cd3c0ba3e3d52afbaf10e.html",
+          "description": "故宫博物院藏国诠楷书善见律卷全卷图（1258×500）",
+          "licenseStatus": "pending-review",
+          "note": "原作唐代公有领域；图片来自第三方转载的故宫藏品资料，需核验是否为故宫开放授权图"
+        },
+        {
+          "url": "https://aka.doubaocdn.com/l/1Td7EZfqjI",
+          "sourcePage": "http://m.toutiao.com/group/6372057322096918785/",
+          "description": "善见律卷全卷图（1953×903）",
+          "licenseStatus": "pending-review"
+        },
+        {
+          "url": "https://aka.doubaocdn.com/l/YtdHjQO2jf",
+          "sourcePage": "http://weibo.com/p/230418139bd5ebe0102ww2s",
+          "description": "善见律卷局部（636×583）",
+          "licenseStatus": "pending-review"
+        }
+      ]
+    },
+    {
+      "id": "kusun-tie",
+      "name": "苦笋帖",
+      "candidates": [
+        {
+          "url": "https://aka.doubaocdn.com/l/JdrcOmy6gk",
+          "sourcePage": "https://www.shanghaimuseum.net/resource/winchance/n11.html",
+          "description": "上海博物馆官网唐怀素草书苦笋帖卷图（692×558）",
+          "licenseStatus": "pending-review",
+          "note": "原作唐代公有领域；上海博物馆官网藏品图，需核验馆方开放许可条款"
+        },
+        {
+          "url": "https://aka.doubaocdn.com/l/clPx2loQ3q",
+          "sourcePage": "http://culture.people.com.cn/n/2014/0504/c87423-24968869.html",
+          "description": "人民网文化频道苦笋帖本幅图（400×624）",
+          "licenseStatus": "pending-review"
+        }
+      ],
+      "rejected": [
+        {
+          "url": "https://aka.doubaocdn.com/l/Qml6ZPJUqM",
+          "sourcePage": "https://www.vcg.com/creative-image/huaisu/",
+          "reason": "视觉中国版权图库，带水印/商业授权，非免费商用"
+        },
+        {
+          "url": "https://aka.doubaocdn.com/l/Z2YhcoQgxX",
+          "sourcePage": "https://www.vcg.com/creative-image/huaisu/",
+          "reason": "视觉中国版权图库，非免费商用"
+        }
+      ]
+    },
+    {
+      "id": "poem-on-zhang-haohao",
+      "name": "张好好诗",
+      "candidates": [
+        {
+          "url": "https://aka.doubaocdn.com/l/P4tV4CPsbK",
+          "sourcePage": "https://www.zgbk.com/ecph/words?ID=283869&SiteID=1",
+          "description": "《张好好诗》卷本幅局部（600×666）",
+          "licenseStatus": "pending-review",
+          "note": "原作唐代公有领域；中国大百科全书条目图，需核验许可"
+        },
+        {
+          "url": "https://aka.doubaocdn.com/l/WfOakmZnAG",
+          "sourcePage": "https://m.163.com/house/article/IINCR4BD0521BRHI.html",
+          "description": "张好好诗帖局部（960×470）",
+          "licenseStatus": "pending-review"
+        }
+      ],
+      "rejected": [
+        {
+          "url": "https://aka.doubaocdn.com/l/GBrJ2KmGZm",
+          "sourcePage": "https://www.vcg.com/creative-image/lishangyin/",
+          "reason": "视觉中国版权图库，非免费商用"
+        }
+      ]
+    },
+    {
+      "id": "shenxian-qiju-fa-tie",
+      "name": "神仙起居法帖",
+      "candidates": [
+        {
+          "url": "https://aka.doubaocdn.com/l/VdBctQaqwD",
+          "sourcePage": "https://www.zgbk.com/ecph/words?ID=284203&SiteID=1",
+          "description": "《神仙起居法帖》卷本幅（600×731）",
+          "licenseStatus": "pending-review",
+          "note": "原作五代公有领域；中国大百科全书条目图，需核验许可"
+        },
+        {
+          "url": "https://aka.doubaocdn.com/l/AIZnC9ONF8",
+          "sourcePage": "http://meishuziliao.com/shufa/12a656bda2941161e2443139db68e92a.html",
+          "description": "神仙起居法卷整幅（1000×618）",
+          "licenseStatus": "pending-review"
+        }
+      ]
+    },
+    {
+      "id": "lin-bu-self-written-poems",
+      "name": "林逋自书诗",
+      "candidates": [
+        {
+          "url": "https://aka.doubaocdn.com/l/AtTGzcAiJl",
+          "sourcePage": "http://m.toutiao.com/group/6725811102975787532/",
+          "description": "林逋松扇五诗卷局部（1080×501）",
+          "licenseStatus": "pending-review",
+          "note": "原作北宋公有领域；需核验发布方许可"
+        },
+        {
+          "url": "https://aka.doubaocdn.com/l/qyxaEX5H8j",
+          "sourcePage": "https://www.xinhandan.net/cms/show-2712.html",
+          "description": "松扇五诗卷局部放大（1276×592）",
+          "licenseStatus": "pending-review"
+        }
+      ]
+    }
+  ]
+}
