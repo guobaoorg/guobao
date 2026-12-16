@@ -1,28 +1,28 @@
 ---
 id: five-oxen
 name: "Five Oxen"
-era: "Tang Dynasty"
-category: "Painting & Calligraphy"
+era: "唐代"
+category: "书画"
 museum: "故宫博物院"
 province: beijing
 provinceName: "北京市"
 batch: 2
 protection: "Grade I"
 excavation: ""
-tags: ["Painting & Calligraphy", "Tang Dynasty", "Forbidden from Export"]
+tags: ["书画", "唐代", "禁止出境展览"]
 confidence: "high"
-contentStatus: draft
-sources: ["国家文物局禁止出国(境)展览文物名录", "故宫博物院官网藏品信息", "学术图录交叉验证"]
+contentStatus: published
+sources: ["故宫博物院官网《韩滉五牛图卷》藏品资料", "国家文物局第二批禁止出国（境）展览文物名录", "赵孟頫题跋《五牛图》"]
 ---
 
 ## Introduction
-Five Oxen is a Tang Dynasty painting & calligraphy and one of the 195 relics forbidden from export (Batch 2), currently housed in 故宫博物院. As a representative painting & calligraphy of the Tang Dynasty, it holds exceptional historical, artistic, and scientific value as a tangible testament to Chinese civilization.
+Five Oxen is a handscroll in ink and colour on paper by the Tang painter Han Huang, 20.8 centimetres high and 139.8 centimetres wide. On hemp paper it portrays five yellow oxen in sequence, each forming its own group yet linked to the next, in varied poses: grazing with lowered head, looking up, walking slowly, turning to lick its tongue, or rubbing against a thorn bush. Now in the Palace Museum, it joined the second export-ban list in 2012 and is one of the earliest surviving Chinese paintings on paper and a masterpiece of Tang animal painting.
 
 ## History
-Five Oxen dates to the Tang Dynasty. The Tang Dynasty was a period of remarkable achievement in craftsmanship and aesthetics. Surviving intact for over a millennium, it attests to the continuity of Chinese civilization.
+Han Huang (723-787), courtesy name Taichong, was a Chang'an native who served as chancellor under Emperor Dezong and was enfeoffed Duke of Jin, also holding military governorships. He loved rural life and excelled in figures, oxen and fields, painting cattle with close attention to nature. The scroll has no signature, but three colophons by the Yuan master Zhao Mengfu praise the oxen as spirited and superb, attributing them to Han Huang. It entered the Southern Song and later Ming and Qing collections, was recorded in Shiqu Baoji, left the palace during the turmoil of 1900 and was bought back by the state from Hong Kong in the 1950s.
 
 ## Body
-As a Tang Dynasty painting & calligraphy, Five Oxen embodies the pinnacle of painting & calligraphy craftsmanship of its time. Its refined technique, distinctive form, and elegant decoration embody the superb skill and aesthetic pursuit of ancient artisans.
+Arranged from left to right, the five oxen stand, walk or stretch, their structures accurate and expressions distinct. Han Huang outlined bones, muscles and contours with bold, varied lines, then washed the coats in pale ochre and ink to model light and shade. Horns, eyes, noses and hooves are finely described, while the turns of tail and back are natural and strong. Spaces between the animals separate them into units, yet their raised or lowered heads create a connected rhythm. The paper shows mottled traces of age, but the lines remain legible, revealing deep knowledge of bovine habits and anatomy.
 
 ## Value
-Five Oxen is among the relics forbidden from export, representing irreplaceable historical, artistic, and scientific value. As a precious relic, it is vital material evidence for studying Tang Dynasty history, culture, and technology. The list of 195 relics forbidden from export represents China's highest level of cultural relic protection — Five Oxen truly deserves the title of "national treasure among national treasures."
+With concise, lively brushwork Five Oxen creates five distinct animal characters and marks the maturity of Tang animal painting in uniting realism with inner spirit, deeply influencing later cattle painting. As a rare Tang painting on paper, it offers precious material for studying Tang paper, pigments and brush techniques. Its dispersal from the palace and later return have also made it a widely followed national treasure in modern conservation history, with combined artistic, historical and cultural value.

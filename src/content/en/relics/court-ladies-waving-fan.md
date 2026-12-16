@@ -1,28 +1,28 @@
 ---
 id: court-ladies-waving-fan
 name: "Court Ladies Waving Fan"
-era: "Tang Dynasty"
-category: "Painting & Calligraphy"
+era: "唐代"
+category: "书画"
 museum: "故宫博物院"
 province: beijing
 provinceName: "北京市"
 batch: 2
 protection: "Grade I"
 excavation: ""
-tags: ["Painting & Calligraphy", "Tang Dynasty", "Forbidden from Export"]
+tags: ["书画", "唐代", "禁止出境展览"]
 confidence: "high"
-contentStatus: draft
-sources: ["国家文物局禁止出国(境)展览文物名录", "故宫博物院官网藏品信息", "学术图录交叉验证"]
+contentStatus: published
+sources: ["故宫博物院官网《周昉挥扇仕女图卷》藏品资料", "国家文物局第二批禁止出国（境）展览文物名录", "《清河书画舫》著录"]
 ---
 
 ## Introduction
-Court Ladies Waving Fan is a Tang Dynasty painting & calligraphy and one of the 195 relics forbidden from export (Batch 2), currently housed in 故宫博物院. As a representative painting & calligraphy of the Tang Dynasty, it holds exceptional historical, artistic, and scientific value as a tangible testament to Chinese civilization.
+Court Ladies Waving Fan is attributed to the Tang painter Zhou Fang and is executed in ink and colour on silk, 33.7 centimetres high and 204.8 centimetres wide. It depicts thirteen consorts and palace women with high buns, fine eyes, round faces and trailing skirts, arranged horizontally in groups that show them sitting idly with fans, unpacking a qin, dressing before a mirror, working at embroidery or resting. Now in the Palace Museum, it joined the second export-ban list in 2012 and is a representative of Tang court-lady painting.
 
 ## History
-Court Ladies Waving Fan dates to the Tang Dynasty. The Tang Dynasty was a period of remarkable achievement in craftsmanship and aesthetics. Surviving intact for over a millennium, it attests to the continuity of Chinese civilization.
+Zhou Fang was active during the Tianbao reign and came from a wealthy official family familiar with aristocratic luxury. He excelled in court ladies, portraits and religious painting, and his plump feminine figures and Water-Moon Guanyin defined the Zhou family style that dominated the middle and late Tang. The scroll bears no artist's signature, but Zhou Mi's Southern Song record Yunyan Guoyan Lu and Zhang Chou's Ming catalogue Qinghe Shuhua Fang both list it as Zhou Fang's work, noting an earlier inscription by Emperor Gaozong. The frontispiece carries Qianlong's four-character title, and thirty-one seals of Ming and Qing collectors are affixed.
 
 ## Body
-As a Tang Dynasty painting & calligraphy, Court Ladies Waving Fan embodies the pinnacle of painting & calligraphy craftsmanship of its time. Its refined technique, distinctive form, and elegant decoration embody the superb skill and aesthetic pursuit of ancient artisans.
+The composition unfolds horizontally, dividing the thirteen women into several groups whose spacing and height create a gentle rhythm. Most wear broad-sleeved long skirts with scarves over their shoulders, hair piled high and faces full, their poses languid and quiet. Cinnabar red dominates the colouring, balanced by blue, grey, purple and green, so that costly fabrics and delicate skin set each other off. Drapery is drawn in lines close to iron-wire line, rounded, firm and resilient, accurately describing posture and folds. The background is left blank, focusing attention on expression and gesture.
 
 ## Value
-Court Ladies Waving Fan is among the relics forbidden from export, representing irreplaceable historical, artistic, and scientific value. As a precious relic, it is vital material evidence for studying Tang Dynasty history, culture, and technology. The list of 195 relics forbidden from export represents China's highest level of cultural relic protection — Court Ladies Waving Fan truly deserves the title of "national treasure among national treasures."
+The scroll records Tang palace women's dress, hairstyles, cosmetics and daily routine with realism, offering direct material for the study of Tang textiles, jewellery and lifestyle. Rather than virtuous heroines or immortals, Zhou Fang portrayed real aristocratic women, whose idle, languid poses reveal loneliness and spiritual emptiness behind palace luxury and give the genre a stronger sense of reality. The work occupies an important place in the evolution of Tang figure painting and exerted lasting influence on Five Dynasties and Song-Yuan court-lady painting.
