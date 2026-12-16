@@ -1,6 +1,8 @@
 # 国保地图（guobao.org）· 总计划 v3.0
 
-> 状态：**现行 · 唯一执行依据**
+> ⚠️ **本文件已由 `MASTER-PLAN-v4.md` 取代（2026-12-16 全站审核）**。以下内容保留为历史记录；执行路线、进度判断与验收以 v4 为准。
+
+> 状态：**历史 · 已被 v4 取代**
 > 制定日期：2026-12-16
 > **执行进度（2026-12-16 更新）**：阶段 0 ✅ 完成；阶段 1 ✅ 完成；阶段 2A relics 195/195 ✅；阶段 2B nature 41 条全部 pass（核心 35 + 扩容 6：川金丝猴、海南坡鹿、普氏原羚、野骆驼、黑颈鹤、白鹤）；阶段 2C craft 118 条全部 pass（110 pass / 8 warn / 0 fail）。阶段 3：图片许可核验与入库管线已打通，`data/image-manifest.json` 已登记 5 张 CC0/公有领域/CC BY 真实图片，craft 详情页与 `/gallery` 已接入真实图片与署名。阶段 5 提前完成：canonical / hreflang / Open Graph / JSON-LD、robots.txt、404 页、全站统一搜索索引（11720 条，覆盖 buildings / relics / nature / craft / trails，gzip 875 KB）。阶段 4 已生成 `data/content-tiers.json`（S 242 / A 1037 / B 4190），待逐批重写。**下一步：继续 craft 扩容（目标 ~300）、nature 扩容（目标 ~100）与图片库扩充；按 S→A→B 推进国保 5469 条重写。**
 > 取代：`REFACTOR-PLAN.md` v2.0 的实施路线部分、`NEW-SITES-CONTENT-PLAN.md` v1.1 的进度与验收部分（两文仍作为设计依据与历史记录保留，冲突处以本文为准）
