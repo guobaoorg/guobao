@@ -1,8 +1,8 @@
 # HANDOFF.md · 国保地图（guobao.org）重构项目 · AI 交接文档
 
 > 写给**接手这个项目的下一个 AI**。先读本文，再按需读 `PROJECT-SUMMARY.md`、`REFACTOR-PLAN.md`。
-> 最后更新：2026-12-16。
-> ⚠️ 执行计划以根目录 `MASTER-PLAN.md`（v3.0，2026-12-16）为准；本文档 §7 待办已被新计划重排（审核结论：三站 243 条内容为模板文，需重做）。
+> 最后更新：2026-12-16（阶段 0 / 阶段 1 已完成，`test.guobao.org` 已上线）
+> ⚠️ 执行计划以根目录 `MASTER-PLAN.md`（v3.0，2026-12-16）为准；下一阶段从 **阶段 2A：relics 195 件重写** 开始。
 
 ---
 
@@ -11,16 +11,18 @@
 ```bash
 cd C:/Users/yuyan/Desktop/guobao
 npm run build        # 全量：prebuild（坐标管线+搜索索引+CNAME）→ astro build → dist/（13150 页）
-# 本地预览（沙箱/本机起不了 astro dev 时）：
+# 本地预览：
 cd dist && python -m http.server 4321 --bind 127.0.0.1   # 访问 http://127.0.0.1:4321/
 # 校验：
-node scripts/verify-migration.mjs      # 5469 迁移一致性 + id-坐标对齐
-node scripts/verify-new-sites.mjs      # 三分站 AI 多维自验证（5 维度）
+npm run verify:migration               # 5469 迁移一致性 + id-坐标对齐
+npm run verify:content                 # 内容质量门（7 维，写 reports/content-audit.md/.json）
+node scripts/verify-content.mjs --gate # CI 门禁：published 必须全部 pass
+# 说明：verify-new-sites.mjs 已退役（只查结构、曾把模板文误判为 high），不要再用
 ```
 
 **项目一句话**：把旧站"国保地图 guobao.org"（5469 条全国重点文物保护单位）重构成 Astro 5 全静态站；主站 + relics/nature/craft 三个新分站在**同一个仓库**（路径分区），图片分站机制已定义、未上线。
 
-**当前进度**：四步走已❸步（搭站✅ / 填旧内容✅ / 三分站试点✅）；**第四步国保重做未开始**；本地未 git init / 未部署。
+**当前进度（2026-12-16）**：阶段 0 ✅（修复 P0 缺陷；新仓库 `guobaoorg/guobao` 已建；`test.guobao.org` 已通过 Actions 部署在线）；阶段 1 ✅（`CONTENT-STANDARD.md` + `scripts/verify-content.mjs`；三站存量 243 条回退 draft 并生成 `data/rewrite-queue.json`；3 条示范样条重写并通过质量门）。**下一阶段 = 阶段 2 三站内容重做**（见 `MASTER-PLAN.md`）。生产 `guobao.org` 仍由旧仓库 `guobaoorg/www` 提供，不要动。
 
 ---
 
@@ -32,7 +34,7 @@ node scripts/verify-new-sites.mjs      # 三分站 AI 多维自验证（5 维度
 | 2 | **内容 = Markdown，中英分仓**：`src/content/zh/**` 与 `src/content/en/**`，同 id 互链 | 英文是**重写**不是直译 |
 | 3 | **坐标不进 Markdown**；单独加密文件 `data/coordinates.enc.json` + `data/site-coordinates.enc.json`，前端运行时解密 | 用户明确强调的合规红线，见 §4 |
 | 4 | **根路径中文、`/en/` 英文** | `prefixDefaultLocale: false`；`localePath(path, lang)` 处理 |
-| 5 | **没有人工核验**，全部由 AI 完成，质量靠 `verify-new-sites.mjs` 的 5 维自验证 | 用户 2026-12-12 明确说"没有人工核验，全由 AI，多想点办法多维度验证" |
+| 5 | **没有人工核验**，全部由 AI 完成，质量靠 `verify-content.mjs` 的 7 维自验证 | 用户 2026-12-12 明确说"没有人工核验，全由 AI，多想点办法多维度验证" |
 | 6 | **干净目录式 URL**：`build.format: 'directory'` | `/relics/`、`/relics/{id}/`、`/map/`、`/en/relics/`（**不要改回 `file`**） |
 | 7 | **不改主站线上**：新东西全在 `test` 分支测试（`test.guobao.org`），`main` 才是生产（guobao.org） | 用户 2026-12-13 要求 |
 | 8 | **首页要有地图 + 图层选择**：默认全部国宝点位，按钮切换 建筑/文物/自然/技艺 | 用户 2026-12-13 要求，已实现 |
@@ -108,7 +110,7 @@ data/.geo-key（64位hex，不进git）
 **关键约束**：
 - `extract-coordinates.mjs` 与 `migrate-to-new-format.mjs` **必须共用 `scripts/lib/slug.mjs`**（`slugify` + `dedupeSlug`）→ 内容 id 与坐标 id 严格对齐（已校验 5469↔5469）
 - **任何 Markdown 不能出现 lng/lat**；`dist/` 里不能出现明文经纬度（构建后 `grep` 验证过）
-- `.gitignore` 已忽略 `data/.geo-key`、`data/coordinates.enc.json`、`data/coordinates.sample.json`；**⚠️ 还没忽略 `data/site-coordinates.enc.json`，接手后第一件事补上**
+- `.gitignore` 已忽略 `data/.geo-key`、`data/coordinates.enc.json`、`data/coordinates.sample.json`、`data/site-coordinates.enc.json`、`public/data/`、`public/search-index.json`、`public/CNAME`、`dist/`、`.astro/`（2026-12-16 已补齐）
 - 威胁模型是"防顺手抓取/搜索引擎/明文仓库"，**不是**防专业逆向（用户已接受，别再卷）
 
 ---
@@ -136,41 +138,37 @@ data/.geo-key（64位hex，不进git）
 
 **buildings**（5469×2，`contentStatus: migrated`）：`id name province provinceName city district category era batch tags contentStatus` + sections(desc/hist/arch/feat)
 **trails**（37×2）：`id title subtitle type icon color description stopCount` + sections(desc/route)
-**relics**（144×2，published）：`id name era category museum province provinceName batch protection excavation tags confidence contentStatus sources` + sections(desc/hist/arch/feat)
-**nature**（35×2，published）：`id name nameEn scientificName category protection iucn distribution province provinceName tags confidence contentStatus sources` + sections
-**craft**（64×2，published）：`id name category subCategory level batch origin province provinceName inheritor tags confidence contentStatus sources` + sections
+**relics**（144×2，除示范样条 `bianzhong-chime-bells-of-marquis-yi-of-zeng` 为 published 外均为 draft）：`id name era category museum province provinceName batch protection excavation tags confidence contentStatus sources` + sections(简介/历史/本体/价值)
+**nature**（35×2，除示范样条 `giant-panda` 为 published 外均为 draft）：`id name nameEn scientificName category protection iucn distribution province provinceName tags confidence contentStatus sources` + sections
+**craft**（64×2，除示范样条 `longquan-celadon` 为 published 外均为 draft）：`id name category subCategory level batch origin province provinceName inheritor tags confidence contentStatus sources` + sections(简介/历史渊源/技艺流程/文化价值)
 
 **参照表** `data/fact-reference.json`：
 - `forbiddenExportRelics.batch1_2002`（64 条）/ `batch2_2012_painting`（37 条）/ `batch3_2013`（43 条，**应为 94 条，待补**）
 - `nationalParks`（5）/ `worldNaturalHeritage`（15）/ `flagshipSpecies`（15）
 
-**AI 多维自验证 5 维度**（`scripts/verify-new-sites.mjs`）：
-1. 结构校验（必填字段 + 分段 ≥3）
-2. 跨字段一致性（年代×类别矩阵 / 博物馆省份×坐标省份 / 物种×保护级别）
-3. 知识库交叉比对（fact-reference）
-4. 内容-元数据一致性（正文实体 vs frontmatter）
-5. 置信度分级（high/medium/low）
+**AI 多维自验证（`scripts/verify-content.mjs` → `reports/content-audit.md/.json`）**：7 维度 = 结构 / 反模板 / 具体性 / 事实一致 / 双语 / 坐标 / 图片合规；判定 pass / warn / fail，`--gate` 要求 published 全部 pass。标准见 `CONTENT-STANDARD.md`。`verify-new-sites.mjs` 已退役（仅作历史记录）。
 
 ---
 
-## 7. 待办（按优先级）
+## 7. 待办（按 `MASTER-PLAN.md` 阶段推进，2026-12-16 更新）
 
-### P0（接手先做，半天内）
-1. **`git init` + 首次提交**（当前不是 git 仓库！），把 `data/site-coordinates.enc.json` 加进 `.gitignore`，检查 `data/.geo-key` 未被提交
-2. 推 GitHub → 配 Pages（Settings→Pages→Source: GitHub Actions）→ 配 `GEO_KEY` secret → 建 `test` 分支验证 `test.guobao.org` 流程（见 `DEPLOYMENT.md` §2A）
-3. 本地 `npm run build` 确认仍 13150 页 0 错误；`verify-migration.mjs` + `verify-new-sites.mjs` 全过
+### 已完成（阶段 0 / 阶段 1）
+- [x] `.gitignore` / `prebuild-geo.mjs` / `package.json` 修复；本地构建 13150 页
+- [x] `git init` + 首提交 + 推送 `guobaoorg/guobao`；Pages + Secrets + `test.guobao.org` 上线
+- [x] `CONTENT-STANDARD.md`、`scripts/verify-content.mjs`、`reports/content-audit.*`
+- [x] 三站 243 条 `contentStatus` 回退 `draft`，生成 `data/rewrite-queue.json`
+- [x] 3 条示范样条重写并通过 `verify-content --gate`
 
-### P1（第四步之前 / 补齐第三站试点）
-4. relics 参照表补全至 195 件（第三批缺 51 件：补 `batch3_2013` 数组 → 重跑 `gen-relics.mjs` → `verify-new-sites.mjs`）
-5. craft 扩展（64 → ~300）：在 `gen-craft.mjs` 的 `CRAFTS` 数组追加
-6. nature 古树名木（计划 ~50 株一级古树：加数据 + 生成）
-7. 写 `scripts/fetch-images.mjs` 实际采图（台北故宫 CC BY / Wikimedia）+ `image-manifest.json` + 图片分站仓库；配合 `ImageWithAttribution.astro` 上传线
-8. 修复 21 条 medium 告警里确实可修的（年代×类别矩阵补全如唐代玉器；实体提取收紧）
+### 下一步（阶段 2A · relics 195 件，最高优先）
+1. `data/fact-reference.json` 补全 `batch3_2013` 至 94 件（现 43，缺 51）
+2. `data/museum-coordinates.json` 补 3 座缺坐标的博物馆（现 141/144）
+3. 按 `data/rewrite-queue.json` 分批重写 relics 144 条 + 新增 51 条；每批 `verify-content` fail 清零
+4. 之后：阶段 2B nature（35 重写 → ~100）、2C craft（64 重写 → ~300）
 
-### P2（第四步 国保重做 —— 最大工程量）
-9. 5469 条逐条出版级重做（S ~200 / A ~1500 / B ~3700 分级，见 REFACTOR-PLAN §3.4）；改造 `verify-migration` 为内容质量门
-10. 三站独立子域名拆分（relics.guobao.org 等），图片分站独立仓库
-11. 路线 cross.json 6 条跨省聚合迁移
+### 后续阶段（详见 `MASTER-PLAN.md`）
+5. 阶段 3 图片体系（采集管线 + 图片分站 + 版权清单 + 页面接入）
+6. 阶段 4 国保 5469 条 S/A/B 分级重做
+7. 阶段 5 体验/SEO/404/搜索收口 → `guobao.org` 正式切换
 
 ---
 
@@ -191,13 +189,14 @@ data/.geo-key（64位hex，不进git）
 
 | 想知道… | 读这个 |
 |---|---|
-| 为什么有这个项目 / 站点矩阵 / 四步走 | `REFACTOR-PLAN.md` §0-§1 |
+| 为什么有这个项目 / 站点矩阵 / 四步走 | `REFACTOR-PLAN.md` §0-§1（路线部分以 `MASTER-PLAN.md` 为准） |
 | 内容分级 / 坐标方案 / 图片方案 | `REFACTOR-PLAN.md` §3 §6 §7 |
-| 三分站内容怎么写 / 数据源 / 验证 | `NEW-SITES-CONTENT-PLAN.md` |
-| 怎么部署 / test 分支 | `DEPLOYMENT.md`（尤其 §2A） |
+| 现行总计划与阶段 | `MASTER-PLAN.md`（唯一执行依据） |
+| 内容写作与验收标准 | `CONTENT-STANDARD.md` |
+| 怎么部署 / test 分支 / 新仓库 | `DEPLOYMENT.md`（v2） |
 | 现状汇总（给负责人看） | `PROJECT-SUMMARY.md` |
-| 上次干了啥 | `.workbuddy/memory/2026-12-11.md`（含 12-12、12-13 追加） |
-| 验证结果 | `reports/new-sites-verification.md` |
+| 上次干了啥 | `.workbuddy/memory/2026-12-16.md` |
+| 内容质量审计 | `reports/content-audit.md`（自动生成） |
 
 ---
 

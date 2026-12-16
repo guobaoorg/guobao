@@ -1,186 +1,101 @@
-# 部署与子域名规划
+# 部署手册（DEPLOYMENT.md）v2
 
-> 配套文档：`REFACTOR-PLAN.md`（v2.0）§9 部署方案
-> 本文档说明 GitHub Pages 部署结构、子域名 DNS 配置、CI/CD 流程。
-
----
-
-## 1. 部署总览
-
-| 站点 | 域名 | 仓库 | 说明 |
-|------|------|------|------|
-| 主站（聚合门户） | `guobao.org` | 本仓库（main） | 首页/地图/搜索/路线/省份/城市/详情/标签/索引 |
-| 建筑站 | `sites.guobao.org` | 二期（内容就绪后拆出） | 国保单位/世遗/考古遗址 |
-| 文物站 | `relics.guobao.org` | 二期 | 可移动文物 |
-| 自然站 | `nature.guobao.org` | 二期 | 动物/古树/国家公园 |
-| 非遗站 | `craft.guobao.org` | 二期 | 传统技艺 |
-| 建筑图片站 | `sitesimg.guobao.org` | 独立仓库 | 瀑布流画廊 + 图床 |
-| 文物图片站 | `relicsimg.guobao.org` | 独立仓库 | 同上 |
-| 自然图片站 | `natureimg.guobao.org` | 独立仓库 | 同上 |
-| 非遗图片站 | `craftimg.guobao.org` | 独立仓库 | 同上 |
-| 开源内容仓 | — | `china-historical-heritage-zh` / `-en` | Markdown 内容（中英分版） |
-
-**一期部署范围**：主站 `guobao.org` + 图片分站机制（占位）。其余分站内容就绪后再拆。
+> 更新日期：2026-12-16
+> 配套：`MASTER-PLAN.md` v3.0 阶段 0 / 阶段 5
+> 状态：阶段 0 新站通路已打通（新仓库 + Actions + Pages + Secrets 已配置，`test.guobao.org` 已上线验收）
 
 ---
 
-## 2. GitHub Pages 配置（主站）
+## 1. 当前部署结构（两个仓库）
 
-### 2.1 启用 Pages
+| 环境 | 域名 | 仓库 / 分支 | 部署方式 | 说明 |
+|---|---|---|---|---|
+| 生产（旧站） | `guobao.org` | `guobaoorg/www`（`main`） | Pages legacy | **线上生产站，不要动**；阶段 5 之前保持不变 |
+| 新站验收 | `test.guobao.org` | `guobaoorg/guobao`（`test`） | GitHub Actions → GitHub Pages | 新站唯一在线验收环境；push 自动构建并部署 |
+| 新站构建校验 | — | `guobaoorg/guobao`（`main`） | GitHub Actions（不部署） | push 仅跑校验 + 构建，确保主干可复现构建 |
 
-1. 仓库 **Settings → Pages**
-2. **Build and deployment** → Source 选 **GitHub Actions**（不用 branch 部署，用 Actions 工作流）
-3. 推送代码到 `main` 分支后，`.github/workflows/deploy.yml` 自动构建部署
-
-### 2.2 自定义域名
-
-1. 仓库已有 `CNAME` 文件（内容 `guobao.org`）
-2. DNS 配置（域名服务商处）：
-   - `guobao.org` → A 记录指向 GitHub Pages IP（`185.199.108.153` 等 4 个），或 CNAME 指向 `<username>.github.io`
-   - 推荐用 A 记录（4 个 IP：`185.199.108.153` / `185.199.109.153` / `185.199.110.153` / `185.199.111.153`）
-3. GitHub Pages 设置里填写自定义域名 `guobao.org`，勾选 **Enforce HTTPS**
-
-### 2.3 坐标密钥（CI）
-
-- 坐标加密数据**不进仓库**（`.gitignore` 已忽略 `data/.geo-key`、`data/coordinates.enc.json`）
-- CI 构建时从 **GitHub Secrets** 注入 `GEO_KEY`（64 位 hex）
-- 配置：仓库 **Settings → Secrets and variables → Actions → New repository secret** → Name: `GEO_KEY`，Value: 64 位 hex 密钥
-- 本地构建：`data/.geo-key` 文件存在则用之，否则生成临时密钥（仅演示）
+**阶段 5 正式切换时**才把 `guobao.org` 切到新站：新仓库 Pages 自定义域名由 `test.guobao.org` 改为 `guobao.org`、`SITE_URL/SITE_DOMAIN` 默认值即生产、在 `main` 启用部署 job（届时同步修改 workflow 与 `CNAME`）。
 
 ---
 
-## 2A. test 测试版部署（不影响主站）
+## 2. 新仓库配置记录（`guobaoorg/guobao`，public）
 
-**需求**：新做的分站/首页要先测试，不能影响主站 `guobao.org` 的访问。用 `test` 前缀做测试版。
+- **Pages**：GitHub Actions 构建（`build_type: workflow`），自定义域名 `test.guobao.org`
+- **环境分支策略**：`github-pages` 环境允许 `main` 与 `test` 分支部署（Pages 创建环境时默认只放行 `main`，已补 `test` 策略）
+- **Secrets**（Actions secrets，2026-12-16 写入）：
+  - `GEO_KEY`：生产（main 构建校验用）
+  - `GEO_KEY_TEST`：test 部署用
+  - 两者当前均与本地 `data/.geo-key`（64 位 hex）一致；密钥只存在本地与 GitHub Secrets，不进仓库
+- **本地 `CNAME` 文件**：`guobao.org`（生产域名）；CI 通过 `SITE_DOMAIN` 覆盖为 `test.guobao.org` 写入 `public/CNAME`
+- **DNS**：`test.guobao.org` 已由用户在 Cloudflare 配置解析到 GitHub Pages；本仓库绑定自定义域名后自动生效
 
-### 方案：分支隔离（推荐）
+---
 
-GitHub Pages 单个站点只能绑一个域名，因此 test 测试版用**独立测试环境**：
-
-| 分支 | 部署目标 | 域名 | 用途 |
-|------|---------|------|------|
-| `main` | 生产环境 | `guobao.org` | 主站（正式） |
-| `test` | 测试环境 | `test.guobao.org` | 测试版（验证新功能） |
-
-`.github/workflows/deploy.yml` 已按分支区分：
-- push 到 `main` → `deploy-prod` job → 生产环境
-- push 到 `test` → `deploy-test` job → 测试环境
-
-### 配置步骤
-
-1. **创建 test 分支**：
-   ```bash
-   git checkout -b test
-   git push -u origin test
-   ```
-
-2. **DNS 配置**（域名服务商处）：
-   - `test.guobao.org` → CNAME 指向测试环境域名（或 A 记录指向 GitHub Pages IP）
-
-3. **测试环境域名绑定**：
-   - 若用**同一个 GitHub 仓库的两个 Pages 环境**：在仓库 Settings → Pages 配置两个 environment（github-pages / github-pages-test），各自绑域名
-   - 若用**独立测试仓库**（更彻底的隔离）：新建 `guobao-test` 仓库，push test 分支代码，该仓库 Pages 绑 `test.guobao.org`
-
-4. **坐标密钥**：测试环境用 `GEO_KEY_TEST` secret（与生产 `GEO_KEY` 隔离），或共用 `GEO_KEY`
-
-### 验证流程
+## 3. CI/CD 流程（`.github/workflows/deploy.yml`）
 
 ```
-本地开发 → push 到 test 分支 → 自动部署到 test.guobao.org
-         → 在 test.guobao.org 验证新功能（首页地图/三站/新内容）
-         → 验证通过 → merge test 到 main → 自动部署到 guobao.org（主站）
-```
-
-### 注意事项
-
-- **test 分支的改动不影响主站**，直到 merge 到 main
-- test 环境可与主站并行访问，用 test.guobao.org 验证
-- 若测试环境域名 DNS 未生效，可先用 GitHub 默认域名 `<repo>.github.io` 访问测试版
-- 三站（relics/nature/craft）目前在主仓库内路径分区（/relics/ 等），test 版同样可访问；二期拆独立子域名时，test 版对应 `test-relics.guobao.org` 等
-
----
-
-## 3. 子域名配置（二期）
-
-每个分站是**独立的 GitHub 仓库 + 独立 GitHub Pages 站点**，通过 CNAME 指向各自子域名。
-
-### 3.1 DNS 配置
-
-在域名服务商处为每个子域名加 CNAME 记录：
-
-| 子域名 | CNAME 指向 |
-|--------|-----------|
-| `sites.guobao.org` | `<username>.github.io`（建筑站仓库） |
-| `relics.guobao.org` | `<username>.github.io`（文物站仓库） |
-| `nature.guobao.org` | `<username>.github.io`（自然站仓库） |
-| `craft.guobao.org` | `<username>.github.io`（非遗站仓库） |
-| `sitesimg.guobao.org` | `<username>.github.io`（建筑图片站仓库） |
-| `relicsimg.guobao.org` | `<username>.github.io`（文物图片站仓库） |
-| `natureimg.guobao.org` | `<username>.github.io`（自然图片站仓库） |
-| `craftimg.guobao.org` | `<username>.github.io`（非遗图片站仓库） |
-
-### 3.2 每个分站仓库结构
-
-- 各自独立仓库，含 `CNAME` 文件（子域名）
-- 各自 `.github/workflows/deploy.yml`（可复用主站模板）
-- 图片站仓库：存图片 + 瀑布流画廊页，构建为静态站
-
-### 3.3 图片站要点
-
-- 图片站是**独立仓库**（控主仓库体积）
-- 主站/各分站通过绝对 URL 引用：`https://{主题}img.guobao.org/xxx.webp`
-- 图片清单 `image-manifest.json` 随图片站维护（署名信息一并输出）
-- **诚实提醒**：GitHub Pages 不是真 CDN，跨站"加速"效果有限；真要加速需套 CDN 或对象存储（后续可选）
-
----
-
-## 4. CI/CD 流程
-
-```
-push 到 main
+push main / test（或 workflow_dispatch）
    ↓
-GitHub Actions (deploy.yml)
-   ├── checkout
-   ├── setup Node 22 + npm cache
+job: build（ubuntu-latest，Node 22）
+   ├── actions/checkout@v4
+   ├── actions/setup-node@v4（npm cache）
    ├── npm ci
-   ├── 注入 GEO_KEY secret → data/.geo-key
-   ├── npm run build（prebuild: 坐标提取+加密+密钥注入+搜索索引 → astro build）
-   ├── upload dist/ artifact
-   └── deploy to GitHub Pages
+   ├── 注入坐标密钥：test → secrets.GEO_KEY_TEST；其他 → secrets.GEO_KEY；写入 data/.geo-key
+   ├── node scripts/extract-coordinates.mjs         # 建筑 5469 坐标加密（data/coordinates.enc.json）
+   ├── node scripts/extract-site-coordinates.mjs    # 三站 240 坐标加密（data/site-coordinates.enc.json）
+   ├── node scripts/verify-migration.mjs            # 迁移一致性
+   ├── node scripts/verify-content.mjs --gate       # 内容质量门：published 必须全部 pass
+   ├── npm run build（prebuild：坐标/密钥/搜索索引/CNAME → astro build；SITE_URL/SITE_DOMAIN 按分支注入）
+   └── [仅 test] configure-pages → upload-pages-artifact（dist）
    ↓
-https://guobao.org 更新
+job: deploy-test（仅 test，needs build）
+   └── actions/deploy-pages@v4 → test.guobao.org
 ```
 
-**注意**：
-- `npm run build` 已包含 `prebuild`（坐标管线 + 搜索索引）
-- 坐标密钥片段文件（`src/utils/geo-parts/*.ts`）进仓库，但每段经变换、单看无意义
-- 加密坐标数据 `data/coordinates.enc.json` 不进仓库，CI 构建时生成
+要点：
+- `npm run build` 自动触发 `prebuild`（`scripts/prebuild-geo.mjs`），不要重复写 `npm run prebuild && astro build`
+- 构造 `SITE_URL`/`SITE_DOMAIN`：test 分支为 `https://test.guobao.org` / `test.guobao.org`，其他分支默认生产 `https://guobao.org` / `guobao.org`
+- `data/.geo-key`、`data/coordinates.enc.json`、`data/site-coordinates.enc.json`、`public/data/`、`public/search-index.json`、`public/CNAME` 均被 `.gitignore` 忽略，CI 每次现生成
+- 本地曾遇到 `github.com:443` 无法直连的环境问题：仓库保留 `origin`（https）与 `ssh-origin`（`ssh://git@ssh.github.com:443/guobaoorg/guobao.git`）；直连不通时走 `ssh-origin` 推送（临时部署密钥已登记在仓库 Deploy keys，可在完成后吊销）
 
 ---
 
-## 5. 本地构建验证
+## 4. 本地构建与校验
 
 ```bash
-# 完整构建（含坐标管线 + 搜索索引）
-npm run build
-
-# 仅开发（不含 prebuild，坐标/索引需已存在）
-npm run dev
-
-# 单独跑坐标管线
-npm run geo:extract && npm run geo:inject
-
-# 单独生成搜索索引
-node scripts/build-search-index.mjs
+cd C:/Users/yuyan/Desktop/guobao
+npm run build                 # 全量构建（prebuild + astro build，13150 页）
+npm run verify:migration      # 迁移一致性 + id 坐标对齐
+npm run verify:content        # 全量内容审计（写 reports/content-audit.md / .json）
+node scripts/verify-content.mjs --gate   # 质量门：published 必须全部 pass
+# 本地静态预览：
+cd dist && python -m http.server 4321 --bind 127.0.0.1
 ```
 
 ---
 
-## 6. 待办（部署相关）
+## 5. 分支与发布规则
 
-- [ ] 初始化 git 仓库（`git init` + 首次提交）
-- [ ] 推送到 GitHub（需用户提供仓库地址/权限）
-- [ ] 配置 GitHub Pages（Source: GitHub Actions）
-- [ ] 配置 DNS（guobao.org → GitHub Pages IP）
-- [ ] 配置 `GEO_KEY` secret（生产密钥）
-- [ ] 二期：各分站仓库 + 图片站仓库创建
+1. 日常开发直接推 `test`（或 `main` 与 `test` 同步），在 `test.guobao.org` 验收
+2. `main` 必须保持可构建、质量门通过；阶段 2–4 的内容分批先落 `test` 验收，再同步 `main`
+3. **阶段 5 之前绝不修改 `guobaoorg/www` 仓库，也不改生产 `guobao.org` 的 DNS/Pages 设置**
+4. 任何提交前自查：`git status` 不包含 `.geo-key`、`*.enc.json`、`public/data/`、`dist/`
+
+---
+
+## 6. 阶段 5 待办（正式上线相关）
+
+- [ ] 新仓库 Pages 自定义域名改为 `guobao.org`，并启用 HTTPS 强制
+- [ ] workflow 增加 main 部署 job（或在阶段 5 把 `test` 合并为发布分支策略）
+- [ ] Cloudflare DNS：`guobao.org` 指向 GitHub Pages（新仓库）
+- [ ] 停用/归档 `guobaoorg/www` 旧站（确认后再操作）
+- [ ] 提交 sitemap 到 Google / Bing / 百度，上线后监控 404 与索引
+
+---
+
+## 7. 二期子域名（不阻塞上线）
+
+| 子域名 | 说明 |
+|---|---|
+| `sites/relics/nature/craft.guobao.org` | 三站独立子域名拆分（当前单仓库路径分区 `/relics/` `/nature/` `/craft/`） |
+| `sitesimg/relicsimg/natureimg/craftimg.guobao.org` | 独立图片仓库 + 瀑布流画廊（阶段 3 落地） |

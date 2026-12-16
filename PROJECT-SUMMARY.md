@@ -2,7 +2,9 @@
 
 > 文档日期：2026-12-16
 > 适用读者：项目负责人 / 后续开发者
-> 配套交接文档：`HANDOFF.md`（给接手的 AI 读）、`REFACTOR-PLAN.md`（v2.0 总体计划）、`NEW-SITES-CONTENT-PLAN.md`（三分站内容计划）、`DEPLOYMENT.md`（部署手册）
+> 配套交接文档：`HANDOFF.md`（给接手的 AI 读）、`MASTER-PLAN.md`（v3.0 唯一执行计划）、`CONTENT-STANDARD.md`（内容标准）、`DEPLOYMENT.md`（部署手册 v2）
+
+> **⚠️ 2026-12-16 执行更新（以 `MASTER-PLAN.md` v3.0 为准）**：原「四步走」已升级为六阶段。阶段 0（P0 修复 + git + CI + 新仓库 `guobaoorg/guobao` + `test.guobao.org` 上线）✅；阶段 1（内容标准 + `verify-content.mjs` + 三站 243 条回退 draft + 3 条示范样条 pass）✅。下文 §2 的「第三步 ✅」与 §7 的「222 high」是审核前快照，已作废；最新状态见 `MASTER-PLAN.md` §0 与 `reports/content-audit.md`。
 
 ---
 
@@ -24,8 +26,9 @@
 |------|------|------|
 | **第一步 搭站** | 全站骨架 + 数据管线 + 地图/搜索岛屿 + 图片分站机制 + 部署配置（样本验证） | ✅ 完成（2026-12-12） |
 | **第二步 填旧内容** | 5469 条国保 + 37 条路线机械迁移到新格式，主站带真实内容上线 | ✅ 完成（2026-12-12） |
-| **第三步 新站内容** | relics / nature / craft 三站试点批次（AI 多维自验证，无人工核验） | ✅ 完成（2026-12-12） |
-| **第四步 国保重做** | 5469 条逐条出版级重做（分省分批，管线放大） | ⏳ 未开始（最大工程量） |
+| **第三步 新站内容** | relics / nature / craft 三站试点批次（AI 多维自验证，无人工核验） | ❌ 2026-12-16 审核为模板文（旧验证 222 high 属误判）；243 条已回退 draft，按新标准重做 |
+| **第四步 国保重做** | 5469 条逐条出版级重做（分省分批，管线放大） | ⏳ 未开始（阶段 4） |
+| **阶段 0/1 质量基建** | P0 修复 + git/CI + `test.guobao.org` 上线；内容标准 + `verify-content.mjs` + 3 条示范样条 | ✅ 完成（2026-12-16） |
 
 另有 2026-12-13 的两项增量：
 - **首页多主题地图**：首页嵌入地图，带图层切换（全部/建筑/文物/自然/技艺）
@@ -209,11 +212,17 @@ Markdown 正文按 `##` 标题切分为 `sections` 字段：
 
 ---
 
-## 8. 部署现状
+## 8. 部署现状（2026-12-16 更新）
 
-- **GitHub Actions**（`.github/workflows/deploy.yml`）：`push main` → `deploy-prod`（guobao.org）；`push test` → `deploy-test`（test.guobao.org）；密钥从 Secrets 注入（`GEO_KEY` / `GEO_KEY_TEST`）。
-- **CNAME**：`guobao.org`。
-- **⚠️ 尚未完成**：本地目录**还不是 git 仓库**（`git init` 未做），未推送到 GitHub，GitHub Pages / DNS / Secrets 均未实际配置。以上只是配置就绪，等用户提供仓库权限后执行。
+- **新仓库**：`guobaoorg/guobao`（public），已推送 `main` 与 `test` 分支
+- **GitHub Actions**（`.github/workflows/deploy.yml`）：
+  - `push main` → 构建校验：`verify-migration` + `verify-content --gate` + `npm run build`（不部署）
+  - `push test` → 同等校验 + `npm run build` + 部署到 GitHub Pages → `test.guobao.org`
+  - Secrets：`GEO_KEY`、`GEO_KEY_TEST`（均与本地 `data/.geo-key` 一致）
+  - `SITE_URL` / `SITE_DOMAIN` 在 test 分支自动注入为 `https://test.guobao.org` / `test.guobao.org`
+- **Pages**：build_type=workflow，自定义域名 `test.guobao.org`；`github-pages` 环境已允许 `main` 与 `test` 分支
+- **生产 `guobao.org`**：仍由旧仓库 `guobaoorg/www` 提供，**未改动**；阶段 5 才切换
+- **本地推送注意**：当前环境 `github.com:443` 直连不稳定，已配置 `ssh-origin`（`ssh://git@ssh.github.com:443/guobaoorg/guobao.git`）并使用临时 deploy key 推送
 
 ---
 
@@ -221,13 +230,13 @@ Markdown 正文按 `##` 标题切分为 `sections` 字段：
 
 | # | 问题 | 说明 |
 |---|------|------|
-| 1 | 未初始化 git / 未推送 / 未配置 Pages | 见 §8 |
+| 1 | ~~未初始化 git / 未推送 / 未配置 Pages~~ | ✅ 已解决（2026-12-16）：`guobaoorg/guobao` + `test.guobao.org` 在线 |
 | 2 | 地图首页数据 | 建筑 5469 条 + 三站 240 条在首页/地图页加载，浏览器端解密后全部标点（样本阶段遗留已解决；若浏览器验证有问题需排查） |
 | 3 | relics 参照表未满 195 | fact-reference 现录 144 件（第一批 64 + 第二批 37 + 第三批 43），第三批完整 94 件待补 |
 | 4 | craft 仅 64 项 | 计划 ~300 项，待扩展 |
 | 5 | nature 古树名木未做 | 计划 ~50 株一级古树 |
 | 6 | 实际图片未采集 | 目前无真实图片（gallery 为占位图），`fetch-images.mjs` 未写；图片分站 URL 机制已定义 |
-| 7 | `site-coordinates.enc.json` 未列入 .gitignore | 需补（与 `coordinates.enc.json` 同等对待） |
+| 7 | ~~`site-coordinates.enc.json` 未列入 .gitignore~~ | ✅ 已补（2026-12-16），并加入 `public/data/`、`public/search-index.json`、`public/CNAME`、`.astro/` 忽略 |
 | 8 | 沙箱环境无法起 `astro dev` | Vite deps 清理被 safe-delete 拦截；本地预览用 `python -m http.server` 跑 `dist/` 即可（需 `build.format: directory` 的目录式产物） |
 | 9 | 第四步未开始 | 5469 条逐条出版级重做（S/A/B 分级），最大工程量 |
 | 10 | 三站独立子域名未拆 | 当前在主仓库路径分区（/relics /nature /craft），二期再拆 `relics.guobao.org` 等 |
@@ -240,12 +249,14 @@ Markdown 正文按 `##` 标题切分为 `sections` 字段：
 
 | 文档 | 内容 | 何时看 |
 |---|---|---|
-| `REFACTOR-PLAN.md` | v2.0 总体计划：站点矩阵/技术架构/内容分级/坐标方案/图片方案/四步走/风险 | 理解全局与约束 |
-| `NEW-SITES-CONTENT-PLAN.md` | 三分站内容计划：数据源/多源验证/图片版权/坐标/批次/验收 | 做内容时 |
-| `DEPLOYMENT.md` | GitHub Pages 配置 + test 测试版 + 子域名 DNS | 部署时 |
+| `MASTER-PLAN.md` | **v3.0 唯一执行计划**（六阶段、质量门、里程碑） | 先看全局与进度 |
+| `CONTENT-STANDARD.md` | 内容写作与验收标准 v1.0 | 做内容时 |
+| `REFACTOR-PLAN.md` | v2.0 总体计划（设计依据，路线部分已被 MASTER-PLAN 取代） | 理解设计背景 |
+| `NEW-SITES-CONTENT-PLAN.md` | 三分站内容计划（验收部分已被取代） | 做内容参考 |
+| `DEPLOYMENT.md` | 部署手册 v2（新仓库 / test 环境 / Secrets / CI 流程） | 部署时 |
 | `PROJECT-SUMMARY.md` | 本文件（项目总结） | 了解现状 |
 | `HANDOFF.md` | **AI 交接文档**（新 AI 先读这个） | **接手第一步** |
-| `reports/new-sites-verification.md` | AI 多维自验证报告 | 查验证状态 |
+| `reports/content-audit.md` | 内容质量审计报告（自动生成） | 查验证状态 |
 
 ---
 

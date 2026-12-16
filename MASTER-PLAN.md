@@ -2,6 +2,7 @@
 
 > 状态：**现行 · 唯一执行依据**
 > 制定日期：2026-12-16
+> **执行进度（2026-12-16 更新）**：阶段 0 ✅ 完成（`guobaoorg/guobao` 已建，Pages + Secrets 已配，`test.guobao.org` 部署在线并通过质量门）；阶段 1 ✅ 完成（`CONTENT-STANDARD.md` v1.0、`verify-content.mjs`、存量 243 条回退 draft、`data/rewrite-queue.json`、3 条示范样条 pass）。**下一阶段：阶段 2A relics 195 件重写。**
 > 取代：`REFACTOR-PLAN.md` v2.0 的实施路线部分、`NEW-SITES-CONTENT-PLAN.md` v1.1 的进度与验收部分（两文仍作为设计依据与历史记录保留，冲突处以本文为准）
 > 配套：`HANDOFF.md`（交接）、`PROJECT-SUMMARY.md`（现状快照）、`DEPLOYMENT.md`（部署手册）
 
@@ -141,13 +142,14 @@
 6. 绑定 `test.guobao.org`（DNS 记录需用户在域名服务商添加）
 
 **需要用户配合（仅两项）**：GitHub 仓库地址 / 推送权限；DNS 添加 `test.guobao.org` 解析。
+（✅ 2026-12-16 已解决：用户提供 `guobaoorg` 凭据与 DNS 既有解析；已建新仓库 `guobaoorg/guobao`，Secrets `GEO_KEY` / `GEO_KEY_TEST` 已写入，`test` 分支 Actions 部署成功。）
 
-**验收**
+**验收（✅ 2026-12-16 通过）**
 
-- [ ] 干净克隆 `npm ci && npm run build` 成功（CI 通过）
-- [ ] test 部署成功，`test.guobao.org` 可访问，地图四图层点位正常（含三站 240 点）
-- [ ] `git log` 有首个提交；`.geo-key` / 两份 enc.json 不在仓库中
-- [ ] 本地构建 13150 页 0 错误
+- [x] 干净克隆 `npm ci && npm run build` 成功（CI 通过）
+- [x] test 部署成功，`test.guobao.org` 可访问，地图四图层点位正常（含三站 240 点）
+- [x] `git log` 有首个提交；`.geo-key` / 两份 enc.json 不在仓库中
+- [x] 本地构建 13150 页 0 错误
 
 ### 阶段 1 · 质量基建（P0）
 
@@ -190,12 +192,12 @@
 
 判定 `pass / warn / fail`；`published` 必须 `pass`；fail 阻断构建。输出 `reports/content-audit.md`。
 
-**验收**
+**验收（✅ 2026-12-16 通过）**
 
-- [ ] `verify-content.mjs` 对存量 243 条三站内容判 fail ≥ 90%（证明尺子有牙齿）
-- [ ] 3 条示范样条（relics / nature / craft 各 1，按新标准重写）判 pass
-- [ ] `CONTENT-STANDARD.md` 定稿
-- [ ] `contentStatus` 回退完成；`verify-new-sites.mjs` 退役
+- [x] `verify-content.mjs` 对存量 243 条三站内容判 fail ≥ 90%（实测 243/243 fail，0 pass）
+- [x] 3 条示范样条（relics / nature / craft 各 1，按新标准重写）判 pass
+- [x] `CONTENT-STANDARD.md` 定稿
+- [x] `contentStatus` 回退完成（三站 zh+en 共 486 文件 draft）；`verify-new-sites.mjs` 退役（脚本顶部已标注）
 
 ### 阶段 2 · 三站内容重做（原第三步补完）
 
@@ -349,8 +351,8 @@
 
 | 里程碑 | 对应 | 完成标志 |
 |---|---|---|
-| M0 | 阶段 0 | test.guobao.org 上线，P0 缺陷清零 |
-| M1 | 阶段 1 | 标准 + verify-content 上线，存量回退 |
+| M0 ✅ | 阶段 0 | test.guobao.org 上线，P0 缺陷清零（2026-12-16 完成） |
+| M1 ✅ | 阶段 1 | 标准 + verify-content 上线，存量回退，3 样条 pass（2026-12-16 完成） |
 | M2 | 阶段 2A | relics 195 全部 pass |
 | M3 | 阶段 2B/2C 核心 | nature 35 / craft 64 全部 pass |
 | M4 | 阶段 3 | 图片分站上线 + 页面接入 |
@@ -365,12 +367,12 @@
 | 文档 | 角色 | 状态 |
 |---|---|---|
 | `MASTER-PLAN.md` | **唯一执行计划** | 现行 v3.0（2026-12-16） |
-| `CONTENT-STANDARD.md` | 内容写作与验收标准 | 阶段 1 产出 |
+| `CONTENT-STANDARD.md` | 内容写作与验收标准 | 已定稿 v1.0（2026-12-16） |
 | `HANDOFF.md` | AI 交接 | 以本文为准 |
 | `PROJECT-SUMMARY.md` | 项目总结快照 | 2026-12-16 |
 | `REFACTOR-PLAN.md` | 设计依据（历史） | 路线部分被本文取代 |
 | `NEW-SITES-CONTENT-PLAN.md` | 三站内容设计依据 | 验收部分被本文取代 |
-| `DEPLOYMENT.md` | 部署手册 | 有效 |
+| `DEPLOYMENT.md` | 部署手册 | v2（2026-12-16 更新） |
 | `reports/content-audit.md` | 内容审计报告 | 阶段 1 起自动生成 |
 
 ---
