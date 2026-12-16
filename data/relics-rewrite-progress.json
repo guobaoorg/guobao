@@ -72,7 +72,7 @@
       "province": "beijing",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "phoenix-crown",
@@ -84,19 +84,19 @@
       "province": "beijing",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "ivory-cup-inlaid-with-turquoise",
       "name": "嵌绿松石象牙杯",
       "nameEn": "Ivory Cup Inlaid with Turquoise",
       "era": "商代",
-      "category": "玉器",
-      "museum": "中国社会科学院考古研究所",
+      "category": "象牙器",
+      "museum": "中国国家博物馆",
       "province": "beijing",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "bianzhong-chime-bells-of-marquis-jin-su",
@@ -108,7 +108,7 @@
       "province": "shanghai",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "da-ke-ding",
@@ -120,7 +120,7 @@
       "province": "shanghai",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "taibao-ding",
