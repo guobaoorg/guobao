@@ -1,28 +1,28 @@
 ---
 id: tangut-buddhist-scripture
 name: "Tangut Buddhist Scripture"
-era: "Xia Dynasty"
+era: "Xi Xia"
 category: "Ancient Book"
 museum: "宁夏文物考古研究所"
 province: ningxia
 provinceName: "宁夏回族自治区"
 batch: 1
 protection: "Grade I"
-excavation: ""
-tags: ["Ancient Book", "Xia Dynasty", "Forbidden from Export"]
+excavation: "1991年宁夏贺兰县拜寺沟方塔废墟"
+tags: ["Ancient Book", "Xi Xia", "Forbidden from Export"]
 confidence: "high"
-contentStatus: draft
-sources: ["国家文物局禁止出国(境)展览文物名录", "宁夏文物考古研究所官网藏品信息", "学术图录交叉验证"]
+contentStatus: published
+sources: ["宁夏文物考古研究所官网《西夏文佛经吉祥遍至口和本续》研究资料", "国家文物局首批禁止出国（境）展览文物名录", "《文物》拜寺沟方塔出土西夏文献简报"]
 ---
 
 ## Introduction
-Tangut Buddhist Scripture is a Xia Dynasty ancient book and one of the 195 relics forbidden from export (Batch 1), currently housed in 宁夏文物考古研究所. As a representative ancient book of the Xia Dynasty, it holds exceptional historical, artistic, and scientific value as a tangible testament to Chinese civilization.
+The Tangut Buddhist scripture known as the Auspicious Tantra of All-Reaching Union is a late Xi Xia woodblock-type print discovered in 1991 in the ruins of the Baisigou square pagoda in Helan County, Ningxia. It comprises nine volumes and more than 240 pages, about 100,000 characters. Printed on fine white hemp paper in butterfly binding, it has a text frame 30.7 centimetres high and 38 centimetres wide, with ten lines and twenty-two characters per half page in a regular, elegant script. Held by the Ningxia Institute of Cultural Relics and Archaeology, it joined the first export-ban list in 2002.
 
 ## History
-Tangut Buddhist Scripture dates to the Xia Dynasty. The Xia Dynasty was a period of remarkable achievement in craftsmanship and aesthetics. Surviving intact for over a millennium, it attests to the continuity of Chinese civilization.
+The Baisigou pagoda was destroyed by explosives in the early 1990s, and in 1991 the Ningxia Institute conducted a rescue excavation of the debris, recovering the scriptures from among bricks and earth. According to headings in the text, the sutra was translated from Tibetan into Tangut and belongs to Tibetan Buddhist teachings, dealing with ritual practice. The Xi Xia state lasted nearly two centuries, created its own script and sponsored extensive translation and printing of Buddhist texts; the pagoda find provides primary material for the study of Xi Xia Buddhism, translation and printing, and scholars date the books to the second half of the twelfth century.
 
 ## Body
-As a Xia Dynasty ancient book, Tangut Buddhist Scripture embodies the pinnacle of ancient book craftsmanship of its time. Its refined technique, distinctive form, and elegant decoration embody the superb skill and aesthetic pursuit of ancient artisans.
+The nine volumes contain four scriptures including the title text, and complete copies keep their covers, title pages and labels. The yellowish covers carry a long vertical label at upper left within a frame. The narrow centre column is 1.2 centimetres wide, without fish-tail decoration, giving the abbreviated title above and the page number below in Chinese, Tangut or mixed characters. Each half page has a double-line border without grid lines, ten lines of twenty-two characters, each about one centimetre square. The paper is smooth white hemp paper, ink tones vary, identical characters sometimes differ in stroke shape, and borders are occasionally left out, all features typical of movable-type printing.
 
 ## Value
-Tangut Buddhist Scripture is among the relics forbidden from export, representing irreplaceable historical, artistic, and scientific value. As a precious relic, it is vital material evidence for studying Xia Dynasty history, culture, and technology. The list of 195 relics forbidden from export represents China's highest level of cultural relic protection — Tangut Buddhist Scripture truly deserves the title of "national treasure among national treasures."
+Study of the printing characteristics, including gaps at border corners, text lines that fail to meet the borders and reversed page numbers, led scholars to identify the book as a movable wooden-type print. The discovery pushed the known use of wooden movable type in China back from the Yuan dynasty to the late Xi Xia, with lasting influence on the history of printing. The volumes also preserve Tibetan-Tangut titles, translator names and page-number conventions, providing rich material for Tangut language studies, Buddhist translation and hemp-paper manufacture, and reflecting Xi Xia's distinctive place in Silk Road exchange.

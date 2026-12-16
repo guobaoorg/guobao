@@ -744,7 +744,7 @@
       "province": "ningxia",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "blue-and-white-underglaze-red-porcelain-granary",
@@ -756,7 +756,7 @@
       "province": "jiangxi",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "brick-relief-of-seven-sages",
@@ -768,7 +768,7 @@
       "province": "jiangsu",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "bunian-tu-emperor-taizong-of-tang-receiving-the-ti",
@@ -780,7 +780,7 @@
       "province": "beijing",
       "batch": 2,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "pines-and-golden-palace",
@@ -792,7 +792,7 @@
       "province": "beijing",
       "batch": 2,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "herding-horses",
