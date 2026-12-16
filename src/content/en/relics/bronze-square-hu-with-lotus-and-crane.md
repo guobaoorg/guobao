@@ -1,28 +1,28 @@
 ---
 id: bronze-square-hu-with-lotus-and-crane
 name: "Bronze Square Hu with Lotus and Crane"
-era: "Spring and Autumn Period"
+era: "Spring and Autumn"
 category: "Bronze"
 museum: "河南博物院"
 province: henan
 provinceName: "河南省"
 batch: 1
 protection: "Grade I"
-excavation: ""
-tags: ["Bronze", "Spring and Autumn Period", "Forbidden from Export"]
+excavation: "Unearthed in 1923 from the Tomb of a Duke of Zheng at Lijialou, Xinzheng, Henan"
+tags: ["Bronze", "Spring and Autumn", "Forbidden from Export"]
 confidence: "high"
-contentStatus: draft
-sources: ["国家文物局禁止出国(境)展览文物名录", "河南博物院官网藏品信息", "学术图录交叉验证"]
+contentStatus: published
+sources: ["National Cultural Heritage Administration, 'First Batch of Cultural Relics Prohibited from Overseas Exhibition' (2002)", "Henan Museum, 'Square Hu with Lotus and Crane' collection page", "Research literature on the bronzes from the Xinzheng Duke of Zheng tomb"]
 ---
 
 ## Introduction
-Bronze Square Hu with Lotus and Crane is a Spring and Autumn Period bronze and one of the 195 relics forbidden from export (Batch 1), currently housed in 河南博物院. As a representative bronze of the Spring and Autumn Period, it holds exceptional historical, artistic, and scientific value as a tangible testament to Chinese civilization.
+The Bronze Square Hu with Lotus and Crane is a mid-Spring and Autumn bronze ritual wine vessel unearthed in 1923 from the tomb of a Duke of Zheng at Lijialou in Xinzheng, Henan. One of a pair, one is in the Henan Museum and the other in the Palace Museum in Beijing. It stands 117 centimetres high, with a mouth 30.5 centimetres long and 24.9 centimetres wide, and weighs about 64.3 kilograms. The cover forms a double tier of lotus petals supporting a crane with outstretched wings; dragon handles flank the neck, coiled-dragon patterns cover the belly, and two scroll-tailed beasts support the foot. In 2002 it entered the first list of relics banned from overseas exhibition.
 
 ## History
-Bronze Square Hu with Lotus and Crane dates to the Spring and Autumn Period. The Spring and Autumn Period was a period of remarkable achievement in craftsmanship and aesthetics. Surviving intact for over a millennium, it attests to the continuity of Chinese civilization.
+In 1923 villagers digging earth at Lijialou in Xinzheng found a large Spring and Autumn tomb yielding a group of bronzes, known as the "Xinzheng bronzes", of which the lotus-crane hu is the most famous. In the ensuing wars the objects were moved and dispersed among collectors before being divided after 1949 between the Henan Museum and the Palace Museum. Scholars have proposed several occupants for the tomb, including Duke Cheng of Zheng, but all place it at the rank of a Zheng ruler in the mid-Spring and Autumn period. The hu was found as a matching pair of nearly identical size and design. Guo Moruo praised it as breaking through the darkness of high antiquity, arguing that the petals and crane embodied the new spirit of the age; his view made the vessel a standard example of the transition from Western Zhou ritual bronze to the new styles of the Warring States.
 
 ## Body
-As a Spring and Autumn Period bronze, Bronze Square Hu with Lotus and Crane embodies the pinnacle of bronze craftsmanship of its time. Its refined technique, distinctive form, and elegant decoration embody the superb skill and aesthetic pursuit of ancient artisans.
+The square hu rises in a tall slender silhouette with a rectangular flat-rimmed mouth, a narrow neck, a slightly swelling belly and a high ring foot. The cover consists of two tiers of openwork lotus petals spreading outward with upturned tips, and at their centre stands a crane with raised head and wings spread as if about to fly. On either side of the neck a backward-turning dragon clings as a handle, its body curved and scales clearly defined. Coiled-dragon and curled-ranwei patterns fill the four faces of the belly, divided by raised flanges. Below the foot two scroll-tailed beasts act as supports, heads upward and tails curling. Separate castings for petals, crane and dragon handles were joined to the main body. The surface is grey-green with patches of corrosion.
 
 ## Value
-Bronze Square Hu with Lotus and Crane is among the relics forbidden from export, representing irreplaceable historical, artistic, and scientific value. As a precious relic, it is vital material evidence for studying Spring and Autumn Period history, culture, and technology. The list of 195 relics forbidden from export represents China's highest level of cultural relic protection — Bronze Square Hu with Lotus and Crane truly deserves the title of "national treasure among national treasures."
+By combining a naturalistic crane and open lotus with traditional coiled dragons, the vessel breaks the solemn, mysterious formula of Western Zhou ritual bronzes and expresses the changed taste of the Spring and Autumn period as well as advances in casting. The crane's poised wings are often read as a symbol of release from ritual restraint, and the lotus and bird also offer images of plants and animals in contemporary gardens and palaces. As the most celebrated of the Xinzheng bronzes, it is a treasure of the Henan Museum and a frequently cited landmark in histories of Chinese bronze art.

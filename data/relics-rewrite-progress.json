@@ -192,7 +192,7 @@
       "province": "henan",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "bronze-square-hu-with-lotus-and-crane",
@@ -204,7 +204,7 @@
       "province": "henan",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "bronze-square-mirror",
@@ -216,7 +216,7 @@
       "province": "shandong",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "large-bronze-ding-of-zhu-ke",
@@ -228,7 +228,7 @@
       "province": "anhui",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "lacquered-wooden-clogs",
@@ -240,7 +240,7 @@
       "province": "anhui",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "lacquered-plate-with-noble-life-scene",
