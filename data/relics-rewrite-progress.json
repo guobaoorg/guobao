@@ -2004,7 +2004,7 @@
       "province": "beijing",
       "batch": 3,
       "existing": false,
-      "done": false
+      "done": true
     },
     {
       "id": "celadon-two-handled-ewer-with-feathered-figure",
@@ -2016,7 +2016,7 @@
       "province": "jiangsu",
       "batch": 3,
       "existing": false,
-      "done": false
+      "done": true
     },
     {
       "id": "celadon-zun-with-mythical-beast",
@@ -2028,7 +2028,7 @@
       "province": "jiangsu",
       "batch": 3,
       "existing": false,
-      "done": false
+      "done": true
     },
     {
       "id": "celadon-lotus-zun",
@@ -2040,7 +2040,7 @@
       "province": "beijing",
       "batch": 3,
       "existing": false,
-      "done": false
+      "done": true
     },
     {
       "id": "white-glazed-flask-with-green-splashes",
@@ -2052,7 +2052,7 @@
       "province": "henan",
       "batch": 3,
       "existing": false,
-      "done": false
+      "done": true
     },
     {
       "id": "white-glazed-twin-flask-with-dragon-handles",

@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-16T05:53:37.939Z",
+ "generatedAt": "2026-12-16T05:56:14.685Z",
  "gate": false,
  "summary": {
   "relics": {
-   "total": 166,
-   "pass": 166,
+   "total": 171,
+   "pass": 171,
    "warn": 0,
    "fail": 0,
    "byStatus": {
-    "published": 166
+    "published": 171
    },
    "dimFail": {},
    "dimWarn": {},
@@ -317,6 +317,42 @@
    "site": "relics",
    "id": "celadon-granary-jar-with-applied-figurines-yong-an-third-year-mark",
    "name": "吴“永安三年”款青釉堆塑谷仓罐",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
+   "id": "celadon-lotus-zun",
+   "name": "北齐青釉仰覆莲花尊",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
+   "id": "celadon-tiger-shaped-chamber-pot-chiwu-fourteenth-year-mark",
+   "name": "吴“赤乌十四年”款青釉虎子",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
+   "id": "celadon-two-handled-ewer-with-feathered-figure",
+   "name": "吴青釉褐彩羽人纹双系壶",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
+   "id": "celadon-zun-with-mythical-beast",
+   "name": "西晋青釉神兽尊",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -1478,6 +1514,15 @@
    "site": "relics",
    "id": "warring-states-crystal-cup",
    "name": "战国水晶杯",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
+   "id": "white-glazed-flask-with-green-splashes",
+   "name": "北齐白釉绿彩长颈瓶",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
