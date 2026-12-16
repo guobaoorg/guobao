@@ -1,0 +1,28 @@
+---
+id: tianwang-gui
+name: "Tianwang Gui"
+era: "西周"
+category: "青铜器"
+museum: "中国国家博物馆"
+province: beijing
+provinceName: "北京市"
+batch: 3
+protection: "Grade I"
+excavation: ""
+tags: ["Bronze Ware", "Western Zhou", "Forbidden from Export"]
+confidence: "high"
+contentStatus: published
+sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "National Museum of China object records", "China University of Political Science and Law legal history institute note on the Tianwang Gui", "Chinese Social Sciences Network feature on the Dafeng Gui", "Chongzhen Yike article on the Tianwang Gui"]
+---
+
+## Introduction
+The Tianwang Gui, also called Dafeng Gui, Zhen Gui or Dan Gui, is an early Western Zhou bronze ritual vessel of the reign of King Wu, listed in the third batch of relics forbidden from exhibition abroad and kept in the National Museum of China. It is 24.2 cm high, 21 cm in rim diameter and 18.5 cm in base diameter, with a square base 9.8 cm high. It has a flared mouth, round belly and a ring foot cast together with a square base, four animal-head handles with broad rectangular pendants hanging below, and whorl-bodied animal and kui-dragon decoration on the body and base. The interior bottom bears an inscription of eight lines and seventy-eight characters recording that after the conquest of Shang King Wu sacrificed at the Heavenly Chamber on the yihai day, sacrificed throughout to King Wen and to Shangdi, and that Tianwang assisted the rite; on dingchou the king feasted and Tianwang received cups and goblets as gifts, and so made this gui to extol the king's grace. The inscription, with varied character sizes and vigorous strokes, is a representative early Western Zhou bronze script and a standard vessel for dating the period.
+
+## History
+The vessel is said to have been unearthed in the Daoguang period, between 1821 and 1850, at Licun, Mei county, Shaanxi, then called Mei county of the capital region, in present-day Baoji, though another account places its find together with the Mao Gong Ding at Qishan. It passed through several hands, was kept for more than thirty years by the late Qing epigrapher Chen Jieqi, and later entered the National Museum of China. Scholars largely agree that it dates to King Wu, though whether the inscription records events before the conquest, after it, or after King Wu's eastern tour and settlement planning remains debated. The term Heavenly Chamber has been explained as Mount Taishi, the Bright Hall or a place of sacrifice to Heaven; the character feng in Dafeng has been read as ritual, enfeoffment or the name of a rite or music, giving the vessel several names. Xu Tongbai's late Qing catalogue first recorded it, and Guo Moruo, Tang Lan, Yu Xingwu, Yang Shuda and Qiu Xigui are among those who have discussed it, making it a famous piece for early Western Zhou history and bronze epigraphy. In 2013 it was listed in the third batch of relics forbidden from exhibition abroad.
+
+## Body
+Cast in bronze, the vessel has a flared mouth, a fairly deep belly, a ring foot cast together with its square base, and four symmetrical animal-head handles with inward-curling horns above and broad rectangular pendants below, giving it a weighty, powerful look. Pairs of opposing kui dragons decorate the body and the four faces of the base, bodies curled like snails, claws beneath the head, antennae above, long snouts turned up and fangs crossed in the open jaws; a band of curved-horn bird pattern runs around the ring foot, drawn in looping lines without a ground pattern, showing the plain, vigorous style of early Zhou bronzes. The four-handled square-base form with this curled dragon pattern is an early Western Zhou type not found among Shang vessels and shows how early Zhou ritual vessels inherited and transformed Shang practice. The inscription of eight lines and seventy-eight characters is loosely arranged, characters of uneven size, strokes heavy and light, pointed at entry and exit, the spacing natural, combining solemn sacrificial language with free brushwork. The text says that the king held a great rite and gathered the three quarters, sacrificing at the Heavenly Chamber; it describes the ancestral sacrifice to the illustrious father King Wen and the service of Shangdi, and declares that the Zhou king had taken over the sacrifice of Yin. The latter half records the feast on the dingchou day and Tianwang's gifts of cups and goblets, and his making of the precious gui to extol the king's virtue. The verse alternates rhymed and unrhymed couplets in balanced syntax rarely seen in Shang divination records or bronzes.
+
+## Value
+With the Li Gui, the Tianwang Gui is among the earliest and most representative inscribed bronzes of the Western Zhou. Its inscription directly records the great sacrifice after the conquest, the Zhou pairing of King Wen with Heaven and their claim to replace the Shang king's sacrifice, and is valuable for the date of the conquest, events alluded to in the Book of Documents and the Book of Songs, and early Zhou ideas of Heaven's mandate and sacrificial institutions. Its shape and ornament inherit late Shang forms while forming a style of their own, the four-handled square base unique to the early Western Zhou, and it is a standard for dating bronze types and patterns. The inscription's calligraphy, harmonious amid apparent disorder, natural in movement and rhymed in syntax, is an important early specimen of pre-Qin verse and bronze script. In 2013 it was listed in the third batch of relics forbidden from exhibition abroad.

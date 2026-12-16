@@ -1,32 +1,18 @@
 {
- "generatedAt": "2026-12-16T05:43:27.547Z",
+ "generatedAt": "2026-12-16T05:46:39.117Z",
  "gate": false,
  "summary": {
   "relics": {
-   "total": 147,
-   "pass": 146,
+   "total": 151,
+   "pass": 151,
    "warn": 0,
-   "fail": 1,
+   "fail": 0,
    "byStatus": {
-    "published": 146,
-    "draft": 1
+    "published": 151
    },
-   "dimFail": {
-    "structure": 2,
-    "specificity": 5,
-    "template": 14,
-    "bilingual": 1
-   },
+   "dimFail": {},
    "dimWarn": {},
-   "reasonCount": {
-    "zh_too_short": 1,
-    "section_too_short": 4,
-    "facts_low": 1,
-    "banned_phrase": 13,
-    "source_generic": 1,
-    "en_too_short": 1,
-    "en_has_cjk": 1
-   }
+   "reasonCount": {}
   }
  },
  "results": [
@@ -77,8 +63,26 @@
   },
   {
    "site": "relics",
+   "id": "bird-shaped-zun-of-the-marquis-of-jin",
+   "name": "西周晋侯鸟尊",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
    "id": "blue-and-white-underglaze-red-porcelain-granary",
    "name": "青花釉里红瓷仓",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
+   "id": "boju-li",
+   "name": "西周伯矩鬲",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -617,6 +621,15 @@
   },
   {
    "site": "relics",
+   "id": "hu-gui",
+   "name": "西周害夫簋",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
    "id": "hunting-procession-mural",
    "name": "章怀太子墓壁画狩猎出行图",
    "status": "published",
@@ -853,143 +866,10 @@
    "site": "relics",
    "id": "mawangdui-silk-book-zhouyi",
    "name": "马王堆汉墓帛书周易",
-   "status": "draft",
-   "verdict": "fail",
+   "status": "published",
+   "verdict": "pass",
    "tier": "curated",
-   "issues": [
-    {
-     "level": "fail",
-     "dim": "structure",
-     "code": "zh_too_short",
-     "message": "中文全文 327 字 < 800"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "section_too_short",
-     "message": "分段「简介」81 字 < 150"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "section_too_short",
-     "message": "分段「历史」71 字 < 150"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "section_too_short",
-     "message": "分段「本体」59 字 < 150"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "section_too_short",
-     "message": "分段「价值」116 字 < 150"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "facts_low",
-     "message": "硬事实 3 个 < 5"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "套话「具有极高的…价值」"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "套话「中华文明的重要…见证」"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "套话「最高水平/最高成就」"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "套话「国宝中的国宝」"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "套话「是研究…的重要实物」"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "source_generic",
-     "message": "来源不具体：学术图录交叉验证"
-    },
-    {
-     "level": "fail",
-     "dim": "structure",
-     "code": "en_too_short",
-     "message": "英文 197 词 < 250"
-    },
-    {
-     "level": "fail",
-     "dim": "bilingual",
-     "code": "en_has_cjk",
-     "message": "英文正文含中文字符 5 个"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "cliché \"exceptional historical/artistic value\""
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "cliché \"tangible testament to Chinese civilization\""
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "cliché \"embodies the pinnacle\""
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "cliché \"national treasure among national treasures\""
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "cliché \"highest level of cultural relic protection\""
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "cliché \"remarkable achievement in craftsmanship\""
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "cliché \"vital material evidence for studying\""
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "cliché \"continuity of Chinese civilization\""
-    }
-   ]
+   "issues": []
   },
   {
    "site": "relics",
@@ -1427,6 +1307,15 @@
    "site": "relics",
    "id": "three-calligraphy-scrolls",
    "name": "三帖卷",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
+   "id": "tianwang-gui",
+   "name": "西周天亡簋",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
