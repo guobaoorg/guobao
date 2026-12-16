@@ -1224,7 +1224,7 @@
       "province": "zhejiang",
       "batch": 3,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "bronze-umbrella-socket",
@@ -1232,11 +1232,11 @@
       "nameEn": "Bronze Umbrella Socket",
       "era": "西汉",
       "category": "青铜器",
-      "museum": "河南省文物研究所",
-      "province": "henan",
+      "museum": "河北省文物研究所",
+      "province": "hebei",
       "batch": 3,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "empress-seal",
@@ -1248,7 +1248,7 @@
       "province": "shaanxi",
       "batch": 3,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "jade-screen-with-dongwanggong-and-xiwangmu",
@@ -1260,7 +1260,7 @@
       "province": "hebei",
       "batch": 3,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "jade-zun-with-beast-patterns",
@@ -1272,7 +1272,7 @@
       "province": "hunan",
       "batch": 3,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "seal-of-state-preceptor",
