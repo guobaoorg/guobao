@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T15:17:50.746Z",
+ "generatedAt": "2026-12-16T15:46:53.613Z",
  "gate": true,
  "summary": {
   "relics": {
@@ -15,12 +15,12 @@
    "reasonCount": {}
   },
   "nature": {
-   "total": 50,
-   "pass": 50,
+   "total": 100,
+   "pass": 100,
    "warn": 0,
    "fail": 0,
    "byStatus": {
-    "published": 50
+    "published": 100
    },
    "dimFail": {},
    "dimWarn": {},
@@ -1848,6 +1848,24 @@
   },
   {
    "site": "nature",
+   "id": "baishanzu-fir",
+   "name": "百山祖冷杉",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
+   "id": "black-faced-spoonbill",
+   "name": "黑脸琵鹭",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
    "id": "black-necked-crane",
    "name": "黑颈鹤",
    "status": "published",
@@ -1857,8 +1875,35 @@
   },
   {
    "site": "nature",
+   "id": "brown-eared-pheasant",
+   "name": "褐马鸡",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
+   "id": "cathaya",
+   "name": "银杉",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
    "id": "chinese-alligator",
    "name": "扬子鳄",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
+   "id": "chinese-crested-tern",
+   "name": "中华凤头燕鸥",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -1884,8 +1929,26 @@
   },
   {
    "site": "nature",
+   "id": "chinese-white-dolphin",
+   "name": "中华白海豚",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
    "id": "clouded-leopard",
    "name": "云豹",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
+   "id": "confucius-hand-cypress",
+   "name": "曲阜先师手植桧",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -1902,6 +1965,33 @@
   },
   {
    "site": "nature",
+   "id": "dove-tree",
+   "name": "珙桐",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
+   "id": "dujiangyan-zhangsong-ginkgo",
+   "name": "都江堰张松银杏",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
+   "id": "ejin-huyang-king",
+   "name": "额济纳胡杨王",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
    "id": "fanjing-mountain",
    "name": "贵州梵净山",
    "status": "published",
@@ -1911,8 +2001,26 @@
   },
   {
    "site": "nature",
+   "id": "fengqing-tea-king",
+   "name": "凤庆香竹箐古茶树王",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
    "id": "francois-langur",
    "name": "黑叶猴",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
+   "id": "fuzhou-banyan-king",
+   "name": "福州榕树王",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -1956,8 +2064,26 @@
   },
   {
    "site": "nature",
+   "id": "great-bustard",
+   "name": "大鸨",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
    "id": "green-peafowl",
    "name": "绿孔雀",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
+   "id": "guangzhou-kapok",
+   "name": "广州中山纪念堂木棉王",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -2001,8 +2127,44 @@
   },
   {
    "site": "nature",
+   "id": "huangdi-hand-cypress",
+   "name": "黄帝手植柏",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
    "id": "huanglong-scenic-area",
    "name": "黄龙风景名胜区",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
+   "id": "huangshan-guest-welcoming-pine",
+   "name": "黄山迎客松",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
+   "id": "jietai-julong-pine",
+   "name": "戒台寺九龙松",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
+   "id": "jinci-zhou-cypress",
+   "name": "晋祠周柏",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -2019,8 +2181,89 @@
   },
   {
    "site": "nature",
+   "id": "jiuhuashan-phoenix-pine",
+   "name": "九华山凤凰松",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
    "id": "jiuzhaigou-valley",
    "name": "九寨沟风景名胜区",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
+   "id": "jizhou-panshan-pine",
+   "name": "蓟州盘山迎客松",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
+   "id": "julai-ginkgo",
+   "name": "浮来山银杏王",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
+   "id": "kunming-tang-plum",
+   "name": "昆明黑龙潭唐梅",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
+   "id": "laoling-jujube-king",
+   "name": "乐陵千年枣树王",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
+   "id": "linggu-temple-ginkgo",
+   "name": "南京灵谷寺古银杏",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
+   "id": "linzhi-cypress-king",
+   "name": "林芝柏树王",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
+   "id": "luoyang-white-horse-ginkgo",
+   "name": "洛阳白马寺古银杏",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
+   "id": "lushan-three-treasures",
+   "name": "庐山三宝树",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -2064,6 +2307,15 @@
   },
   {
    "site": "nature",
+   "id": "panxian-ginkgo",
+   "name": "盘州妥乐古银杏王",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
    "id": "pere-david-s-deer",
    "name": "麋鹿",
    "status": "published",
@@ -2073,8 +2325,62 @@
   },
   {
    "site": "nature",
+   "id": "pizhi-ginkgo",
+   "name": "甪直保圣寺古银杏",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
    "id": "przewalski-s-gazelle",
    "name": "普氏原羚",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
+   "id": "przewalski-s-horse",
+   "name": "普氏野马",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
+   "id": "qianjiazhai-tea-king",
+   "name": "千家寨野生茶树王",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
+   "id": "qingcheng-tianshi-ginkgo",
+   "name": "青城山天师银杏",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
+   "id": "quanzhou-ancient-mulberry",
+   "name": "泉州开元寺古桑",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
+   "id": "qufu-five-cypresses",
+   "name": "曲阜五柏抱槐",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -2102,6 +2408,15 @@
    "site": "nature",
    "id": "scaly-sided-merganser",
    "name": "中华秋沙鸭",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
+   "id": "shennongjia-ancient-ginkgo",
+   "name": "神农架古银杏",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -2145,6 +2460,15 @@
   },
   {
    "site": "nature",
+   "id": "songyang-ergeneral-cypress",
+   "name": "嵩阳书院二将军柏",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
    "id": "south-china-karst",
    "name": "中国南方喀斯特",
    "status": "published",
@@ -2172,8 +2496,44 @@
   },
   {
    "site": "nature",
+   "id": "taishan-wangren-pine",
+   "name": "泰山望人松",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
+   "id": "tanzhesi-emperor-ginkgo",
+   "name": "潭柘寺帝王树",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
    "id": "three-parallel-rivers",
    "name": "三江并流保护区",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
+   "id": "tianmu-wild-ginkgo",
+   "name": "西天目山古银杏",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
+   "id": "tiantai-sui-plum",
+   "name": "天台山国清寺隋梅",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -2235,6 +2595,15 @@
   },
   {
    "site": "nature",
+   "id": "wudang-ancient-ginkgo",
+   "name": "武当山古银杏",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
    "id": "wulingyuan",
    "name": "武陵源风景名胜区",
    "status": "published",
@@ -2244,8 +2613,44 @@
   },
   {
    "site": "nature",
+   "id": "wutai-foguang-pine",
+   "name": "五台山佛光寺古松",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
    "id": "wuyi-mountain-national-park",
    "name": "武夷山国家公园",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
+   "id": "xian-guanyin-ginkgo",
+   "name": "西安古观音禅寺银杏",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
+   "id": "yaan-red-bean-tree",
+   "name": "雅安红豆树",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
+   "id": "yangshuo-big-banyan",
+   "name": "阳朔大榕树",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -2271,8 +2676,53 @@
   },
   {
    "site": "nature",
+   "id": "yuelu-mountain-ginkgo",
+   "name": "岳麓山麓山寺古银杏",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
+   "id": "yufeng-mountain-camellia",
+   "name": "丽江万朵山茶",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
+   "id": "yunnan-snub-nosed-monkey",
+   "name": "滇金丝猴",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
    "id": "yuntai-mountain",
    "name": "河南云台山",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
+   "id": "zhaoqing-meian-plum",
+   "name": "肇庆梅庵古梅",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
+   "id": "zhengding-longxing-locust",
+   "name": "正定隆兴寺古槐",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",

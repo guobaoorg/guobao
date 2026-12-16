@@ -1,6 +1,6 @@
 # 内容质量审计报告（content-audit）
 
-> 生成时间：2026-12-16T15:17:50.746Z
+> 生成时间：2026-12-16T15:46:53.613Z
 > 工具：`scripts/verify-content.mjs`（CONTENT-STANDARD v1.0）
 > 模式：CI 门禁 --gate
 
@@ -9,7 +9,7 @@
 | 分站 | 条目 | pass | warn | fail | published | migrated | draft | 其他状态 |
 |---|---|---|---|---|---|---|---|---|
 | relics | 195 | 195 | 0 | 0 | 195 | 0 | 0 | — |
-| nature | 50 | 50 | 0 | 0 | 50 | 0 | 0 | — |
+| nature | 100 | 100 | 0 | 0 | 100 | 0 | 0 | — |
 | craft | 121 | 121 | 0 | 0 | 121 | 0 | 0 | — |
 | buildings | 5469 | 5469 | 0 | 0 | 5469 | 0 | 0 | — |
 | trails | 43 | 0 | 0 | 43 | 0 | 0 | 0 | n/a:43 |
@@ -35,7 +35,7 @@
 
 ## 4. 已发布（published）门禁状态
 
-- published 条目：**5835** 条；其中 pass **5835** / warn 0 / fail 0
+- published 条目：**5885** 条；其中 pass **5885** / warn 0 / fail 0
 - ✅ 门禁通过
 
 ## 5. 未启用 / 部分启用的维度

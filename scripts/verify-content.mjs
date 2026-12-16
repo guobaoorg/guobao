@@ -151,7 +151,7 @@ const RELIC_REF_ALL = [
   ...FACT_REF.forbiddenExportRelics.batch2_2012_painting,
   ...FACT_REF.forbiddenExportRelics.batch3_2013,
 ];
-const NATURE_REF_ALL = [...FACT_REF.nationalParks, ...FACT_REF.worldNaturalHeritage, ...FACT_REF.flagshipSpecies];
+const NATURE_REF_ALL = [...FACT_REF.nationalParks, ...FACT_REF.worldNaturalHeritage, ...FACT_REF.flagshipSpecies, ...(FACT_REF.ancientTrees || [])];
 
 // 分级（阶段 4 生成；当前不存在时 buildings 一律按 B 级）
 let CONTENT_TIERS = {};
