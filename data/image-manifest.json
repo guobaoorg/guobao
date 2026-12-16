@@ -162,6 +162,44 @@
       "width": 430,
       "height": 599,
       "fetchedAt": "2026-12-16"
+    },
+    {
+      "id": "suzhou-embroidery-process",
+      "itemSite": "craft",
+      "itemId": "suzhou-embroidery",
+      "type": "photo",
+      "source": "Wikimedia Commons",
+      "originalFile": "Chinese embroidery (Gary Soup, Flickr)",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Chinese_embroidery.jpg",
+      "url": "https://aka.doubaocdn.com/l/vRaDLVzStV",
+      "localPath": "public/images/craft/suzhou-embroidery/suzhou-embroidery-process.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "author": "Gary Soup",
+      "attribution": "Gary Soup / Wikimedia Commons (CC BY 2.0)",
+      "description": "苏州顾氏刺绣工坊中艺人以传统针法绣制山水图景（实拍工艺过程）",
+      "width": 800,
+      "height": 600,
+      "fetchedAt": "2026-12-16"
+    },
+    {
+      "id": "peking-opera-ma-su",
+      "itemSite": "craft",
+      "itemId": "peking-opera",
+      "type": "photo",
+      "source": "Wikimedia Commons",
+      "originalFile": "File:Ma Su on Peking Opera 馬謖.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Ma_Su_on_Peking_Opera_%E9%A6%AC%E8%AC%96.jpg",
+      "url": "https://aka.doubaocdn.com/l/LTjeqiA4LI",
+      "localPath": "public/images/craft/peking-opera/peking-opera-ma-su.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "ウィキ太郎 (WikiTaro)",
+      "attribution": "WikiTaro / Wikimedia Commons (CC0 1.0)",
+      "description": "京剧《失街亭》中马谡一角，京剧演员侯伟饰演，舞台实拍",
+      "width": 500,
+      "height": 628,
+      "fetchedAt": "2026-12-16"
     }
   ]
 }
