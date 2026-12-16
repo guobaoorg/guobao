@@ -52,7 +52,9 @@ jobs:
           echo "$KEY" > data/.geo-key
 
       - name: Extract coordinates (for verification)
-        run: node scripts/extract-coordinates.mjs
+        run: |
+          node scripts/extract-coordinates.mjs
+          node scripts/extract-site-coordinates.mjs
 
       - name: Verify migration consistency
         run: node scripts/verify-migration.mjs
