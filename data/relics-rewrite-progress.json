@@ -12,7 +12,7 @@
       "province": "beijing",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "pottery-eagle-ding-tripod",
@@ -24,7 +24,7 @@
       "province": "beijing",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "houmuwu-square-ding",
@@ -36,7 +36,7 @@
       "province": "beijing",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "li-gui-food-vessel",
@@ -48,7 +48,7 @@
       "province": "beijing",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "da-yu-ding",
@@ -60,7 +60,7 @@
       "province": "beijing",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "guo-jizi-bai-pan-water-vessel",
