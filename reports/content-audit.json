@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-16T07:24:06.275Z",
+ "generatedAt": "2026-12-16T09:08:01.966Z",
  "gate": false,
  "summary": {
   "craft": {
-   "total": 82,
-   "pass": 82,
+   "total": 88,
+   "pass": 88,
    "warn": 0,
    "fail": 0,
    "byStatus": {
-    "published": 82
+    "published": 88
    },
    "dimFail": {},
    "dimWarn": {},
@@ -369,8 +369,26 @@
   },
   {
    "site": "craft",
+   "id": "northeast-errenzhuan",
+   "name": "东北二人转",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
    "id": "peking-opera",
    "name": "京剧",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "pingju-opera",
+   "name": "评剧",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -657,6 +675,15 @@
   },
   {
    "site": "craft",
+   "id": "xiang-opera",
+   "name": "湘剧",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
    "id": "xuan-paper-making",
    "name": "宣纸制作技艺",
    "status": "published",
@@ -686,6 +713,15 @@
    "site": "craft",
    "id": "yangzhou-paper-cutting",
    "name": "扬州剪纸",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "yangzhou-pinghua",
+   "name": "扬州评话",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -747,8 +783,26 @@
   },
   {
    "site": "craft",
+   "id": "yuxian-paper-cutting",
+   "name": "蔚县剪纸",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
    "id": "zhang-xiaoquan-scissors",
    "name": "张小泉剪刀锻制技艺",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "zhuang-brocade",
+   "name": "壮族织锦技艺",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
