@@ -1,37 +1,37 @@
 {
- "generatedAt": "2026-12-16T04:35:16.986Z",
+ "generatedAt": "2026-12-16T04:37:35.786Z",
  "gate": false,
  "summary": {
   "relics": {
    "total": 147,
-   "pass": 46,
+   "pass": 51,
    "warn": 0,
-   "fail": 101,
+   "fail": 96,
    "byStatus": {
-    "draft": 101,
-    "published": 46
+    "draft": 96,
+    "published": 51
    },
    "dimFail": {
-    "structure": 202,
-    "specificity": 505,
-    "template": 1782,
-    "bilingual": 101
+    "structure": 192,
+    "specificity": 480,
+    "template": 1690,
+    "bilingual": 96
    },
    "dimWarn": {
-    "fact": 2
+    "fact": 1
    },
    "reasonCount": {
-    "zh_too_short": 101,
-    "section_too_short": 404,
-    "facts_low": 101,
-    "banned_phrase": 1307,
-    "source_generic": 101,
-    "sources_reused": 71,
-    "template_similarity_zh": 101,
-    "opening_reused": 101,
-    "en_too_short": 101,
-    "en_has_cjk": 101,
-    "template_similarity_en": 101
+    "zh_too_short": 96,
+    "section_too_short": 384,
+    "facts_low": 96,
+    "banned_phrase": 1243,
+    "source_generic": 96,
+    "sources_reused": 63,
+    "template_similarity_zh": 96,
+    "opening_reused": 96,
+    "en_too_short": 96,
+    "en_has_cjk": 96,
+    "template_similarity_en": 96
    }
   }
  },
@@ -206,173 +206,10 @@
    "site": "relics",
    "id": "agate-cup-with-gold-beast-head",
    "name": "镶金兽首玛瑙杯",
-   "status": "draft",
-   "verdict": "fail",
+   "status": "published",
+   "verdict": "pass",
    "tier": "curated",
-   "issues": [
-    {
-     "level": "fail",
-     "dim": "structure",
-     "code": "zh_too_short",
-     "message": "中文全文 314 字 < 800"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "section_too_short",
-     "message": "分段「简介」79 字 < 150"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "section_too_short",
-     "message": "分段「历史」67 字 < 150"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "section_too_short",
-     "message": "分段「本体」56 字 < 150"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "section_too_short",
-     "message": "分段「价值」112 字 < 150"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "facts_low",
-     "message": "硬事实 3 个 < 5"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "套话「具有极高的…价值」"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "套话「中华文明的重要…见证」"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "套话「最高水平/最高成就」"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "套话「国宝中的国宝」"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "套话「是研究…的重要实物」"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "source_generic",
-     "message": "来源不具体：学术图录交叉验证"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "sources_reused",
-     "message": "sources 组合与另外 13 条完全相同（模板化来源）"
-    },
-    {
-     "level": "warn",
-     "dim": "fact",
-     "code": "era_category",
-     "message": "年代×类别可疑：era=\"唐代\" category=\"玉器\""
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "template_similarity_zh",
-     "message": "中文跨条目 8 字重合率 49.0%（≥ 20%）"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "opening_reused",
-     "message": "段落开头句跨条目复用（2 处）"
-    },
-    {
-     "level": "fail",
-     "dim": "structure",
-     "code": "en_too_short",
-     "message": "英文 195 词 < 250"
-    },
-    {
-     "level": "fail",
-     "dim": "bilingual",
-     "code": "en_has_cjk",
-     "message": "英文正文含中文字符 7 个"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "cliché \"exceptional historical/artistic value\""
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "cliché \"tangible testament to Chinese civilization\""
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "cliché \"embodies the pinnacle\""
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "cliché \"national treasure among national treasures\""
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "cliché \"highest level of cultural relic protection\""
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "cliché \"remarkable achievement in craftsmanship\""
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "cliché \"vital material evidence for studying\""
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "cliché \"continuity of Chinese civilization\""
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "template_similarity_en",
-     "message": "英文跨条目 5 词重合率 70.0%（≥ 20%）"
-    }
-   ]
+   "issues": []
   },
   {
    "site": "relics",
@@ -1990,14 +1827,8 @@
     {
      "level": "fail",
      "dim": "template",
-     "code": "sources_reused",
-     "message": "sources 组合与另外 5 条完全相同（模板化来源）"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
      "code": "template_similarity_zh",
-     "message": "中文跨条目 8 字重合率 68.1%（≥ 20%）"
+     "message": "中文跨条目 8 字重合率 63.1%（≥ 20%）"
     },
     {
      "level": "fail",
@@ -2069,7 +1900,7 @@
      "level": "fail",
      "dim": "template",
      "code": "template_similarity_en",
-     "message": "英文跨条目 5 词重合率 80.8%（≥ 20%）"
+     "message": "英文跨条目 5 词重合率 73.3%（≥ 20%）"
     }
    ]
   },
@@ -3636,13 +3467,13 @@
      "level": "fail",
      "dim": "template",
      "code": "sources_reused",
-     "message": "sources 组合与另外 13 条完全相同（模板化来源）"
+     "message": "sources 组合与另外 9 条完全相同（模板化来源）"
     },
     {
      "level": "fail",
      "dim": "template",
      "code": "template_similarity_zh",
-     "message": "中文跨条目 8 字重合率 59.7%（≥ 20%）"
+     "message": "中文跨条目 8 字重合率 58.7%（≥ 20%）"
     },
     {
      "level": "fail",
@@ -4344,14 +4175,8 @@
     {
      "level": "fail",
      "dim": "template",
-     "code": "sources_reused",
-     "message": "sources 组合与另外 5 条完全相同（模板化来源）"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
      "code": "template_similarity_zh",
-     "message": "中文跨条目 8 字重合率 66.4%（≥ 20%）"
+     "message": "中文跨条目 8 字重合率 61.6%（≥ 20%）"
     },
     {
      "level": "fail",
@@ -4423,7 +4248,7 @@
      "level": "fail",
      "dim": "template",
      "code": "template_similarity_en",
-     "message": "英文跨条目 5 词重合率 76.4%（≥ 20%）"
+     "message": "英文跨条目 5 词重合率 69.2%（≥ 20%）"
     }
    ]
   },
@@ -4837,13 +4662,13 @@
      "level": "fail",
      "dim": "template",
      "code": "sources_reused",
-     "message": "sources 组合与另外 13 条完全相同（模板化来源）"
+     "message": "sources 组合与另外 9 条完全相同（模板化来源）"
     },
     {
      "level": "fail",
      "dim": "template",
      "code": "template_similarity_zh",
-     "message": "中文跨条目 8 字重合率 51.9%（≥ 20%）"
+     "message": "中文跨条目 8 字重合率 51.6%（≥ 20%）"
     },
     {
      "level": "fail",
@@ -5504,7 +5329,7 @@
      "level": "fail",
      "dim": "template",
      "code": "template_similarity_zh",
-     "message": "中文跨条目 8 字重合率 66.9%（≥ 20%）"
+     "message": "中文跨条目 8 字重合率 61.8%（≥ 20%）"
     },
     {
      "level": "fail",
@@ -5576,7 +5401,7 @@
      "level": "fail",
      "dim": "template",
      "code": "template_similarity_en",
-     "message": "英文跨条目 5 词重合率 70.9%（≥ 20%）"
+     "message": "英文跨条目 5 词重合率 63.4%（≥ 20%）"
     }
    ]
   },
@@ -7016,13 +6841,13 @@
      "level": "fail",
      "dim": "template",
      "code": "sources_reused",
-     "message": "sources 组合与另外 13 条完全相同（模板化来源）"
+     "message": "sources 组合与另外 9 条完全相同（模板化来源）"
     },
     {
      "level": "fail",
      "dim": "template",
      "code": "template_similarity_zh",
-     "message": "中文跨条目 8 字重合率 59.3%（≥ 20%）"
+     "message": "中文跨条目 8 字重合率 58.3%（≥ 20%）"
     },
     {
      "level": "fail",
@@ -7932,161 +7757,10 @@
    "site": "relics",
    "id": "jingyun-bronze-bell",
    "name": "景云铜钟",
-   "status": "draft",
-   "verdict": "fail",
+   "status": "published",
+   "verdict": "pass",
    "tier": "curated",
-   "issues": [
-    {
-     "level": "fail",
-     "dim": "structure",
-     "code": "zh_too_short",
-     "message": "中文全文 325 字 < 800"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "section_too_short",
-     "message": "分段「简介」75 字 < 150"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "section_too_short",
-     "message": "分段「历史」72 字 < 150"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "section_too_short",
-     "message": "分段「本体」66 字 < 150"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "section_too_short",
-     "message": "分段「价值」112 字 < 150"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "facts_low",
-     "message": "硬事实 3 个 < 5"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "套话「具有极高的…价值」"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "套话「中华文明的重要…见证」"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "套话「最高水平/最高成就」"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "套话「国宝中的国宝」"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "source_generic",
-     "message": "来源不具体：学术图录交叉验证"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "sources_reused",
-     "message": "sources 组合与另外 5 条完全相同（模板化来源）"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "template_similarity_zh",
-     "message": "中文跨条目 8 字重合率 31.9%（≥ 20%）"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "opening_reused",
-     "message": "段落开头句跨条目复用（2 处）"
-    },
-    {
-     "level": "fail",
-     "dim": "structure",
-     "code": "en_too_short",
-     "message": "英文 180 词 < 250"
-    },
-    {
-     "level": "fail",
-     "dim": "bilingual",
-     "code": "en_has_cjk",
-     "message": "英文正文含中文字符 7 个"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "cliché \"exceptional historical/artistic value\""
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "cliché \"tangible testament to Chinese civilization\""
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "cliché \"embodies the pinnacle\""
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "cliché \"national treasure among national treasures\""
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "cliché \"highest level of cultural relic protection\""
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "cliché \"remarkable achievement in craftsmanship\""
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "cliché \"vital material evidence for studying\""
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "cliché \"continuity of Chinese civilization\""
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "template_similarity_en",
-     "message": "英文跨条目 5 词重合率 72.4%（≥ 20%）"
-    }
-   ]
+   "issues": []
   },
   {
    "site": "relics",
@@ -9984,167 +9658,10 @@
    "site": "relics",
    "id": "nestorian-stele",
    "name": "大秦景教流行中国碑",
-   "status": "draft",
-   "verdict": "fail",
+   "status": "published",
+   "verdict": "pass",
    "tier": "curated",
-   "issues": [
-    {
-     "level": "fail",
-     "dim": "structure",
-     "code": "zh_too_short",
-     "message": "中文全文 329 字 < 800"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "section_too_short",
-     "message": "分段「简介」83 字 < 150"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "section_too_short",
-     "message": "分段「历史」71 字 < 150"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "section_too_short",
-     "message": "分段「本体」59 字 < 150"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "section_too_short",
-     "message": "分段「价值」116 字 < 150"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "facts_low",
-     "message": "硬事实 3 个 < 5"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "套话「具有极高的…价值」"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "套话「中华文明的重要…见证」"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "套话「最高水平/最高成就」"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "套话「国宝中的国宝」"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "套话「是研究…的重要实物」"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "source_generic",
-     "message": "来源不具体：学术图录交叉验证"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "sources_reused",
-     "message": "sources 组合与另外 5 条完全相同（模板化来源）"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "template_similarity_zh",
-     "message": "中文跨条目 8 字重合率 57.6%（≥ 20%）"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "opening_reused",
-     "message": "段落开头句跨条目复用（2 处）"
-    },
-    {
-     "level": "fail",
-     "dim": "structure",
-     "code": "en_too_short",
-     "message": "英文 179 词 < 250"
-    },
-    {
-     "level": "fail",
-     "dim": "bilingual",
-     "code": "en_has_cjk",
-     "message": "英文正文含中文字符 7 个"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "cliché \"exceptional historical/artistic value\""
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "cliché \"tangible testament to Chinese civilization\""
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "cliché \"embodies the pinnacle\""
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "cliché \"national treasure among national treasures\""
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "cliché \"highest level of cultural relic protection\""
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "cliché \"remarkable achievement in craftsmanship\""
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "cliché \"vital material evidence for studying\""
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "cliché \"continuity of Chinese civilization\""
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "template_similarity_en",
-     "message": "英文跨条目 5 词重合率 73.3%（≥ 20%）"
-    }
-   ]
+   "issues": []
   },
   {
    "site": "relics",
@@ -11428,13 +10945,13 @@
      "level": "fail",
      "dim": "template",
      "code": "sources_reused",
-     "message": "sources 组合与另外 13 条完全相同（模板化来源）"
+     "message": "sources 组合与另外 9 条完全相同（模板化来源）"
     },
     {
      "level": "fail",
      "dim": "template",
      "code": "template_similarity_zh",
-     "message": "中文跨条目 8 字重合率 59.7%（≥ 20%）"
+     "message": "中文跨条目 8 字重合率 58.7%（≥ 20%）"
     },
     {
      "level": "fail",
@@ -12122,13 +11639,13 @@
      "level": "fail",
      "dim": "template",
      "code": "sources_reused",
-     "message": "sources 组合与另外 13 条完全相同（模板化来源）"
+     "message": "sources 组合与另外 9 条完全相同（模板化来源）"
     },
     {
      "level": "fail",
      "dim": "template",
      "code": "template_similarity_zh",
-     "message": "中文跨条目 8 字重合率 59.7%（≥ 20%）"
+     "message": "中文跨条目 8 字重合率 58.7%（≥ 20%）"
     },
     {
      "level": "fail",
@@ -12626,7 +12143,7 @@
      "level": "fail",
      "dim": "template",
      "code": "template_similarity_zh",
-     "message": "中文跨条目 8 字重合率 66.2%（≥ 20%）"
+     "message": "中文跨条目 8 字重合率 61.4%（≥ 20%）"
     },
     {
      "level": "fail",
@@ -12698,7 +12215,7 @@
      "level": "fail",
      "dim": "template",
      "code": "template_similarity_en",
-     "message": "英文跨条目 5 词重合率 76.4%（≥ 20%）"
+     "message": "英文跨条目 5 词重合率 69.2%（≥ 20%）"
     }
    ]
   },
@@ -13453,7 +12970,7 @@
      "level": "fail",
      "dim": "template",
      "code": "template_similarity_zh",
-     "message": "中文跨条目 8 字重合率 60.8%（≥ 20%）"
+     "message": "中文跨条目 8 字重合率 56.4%（≥ 20%）"
     },
     {
      "level": "fail",
@@ -13525,7 +13042,7 @@
      "level": "fail",
      "dim": "template",
      "code": "template_similarity_en",
-     "message": "英文跨条目 5 词重合率 78.0%（≥ 20%）"
+     "message": "英文跨条目 5 词重合率 71.2%（≥ 20%）"
     }
    ]
   },
@@ -13613,7 +13130,7 @@
      "level": "fail",
      "dim": "template",
      "code": "template_similarity_zh",
-     "message": "中文跨条目 8 字重合率 61.1%（≥ 20%）"
+     "message": "中文跨条目 8 字重合率 56.7%（≥ 20%）"
     },
     {
      "level": "fail",
@@ -13685,7 +13202,7 @@
      "level": "fail",
      "dim": "template",
      "code": "template_similarity_en",
-     "message": "英文跨条目 5 词重合率 76.8%（≥ 20%）"
+     "message": "英文跨条目 5 词重合率 69.6%（≥ 20%）"
     }
    ]
   },
@@ -13693,333 +13210,19 @@
    "site": "relics",
    "id": "silver-pot-in-leather-bag-shape",
    "name": "舞马衔杯仿皮囊式银壶",
-   "status": "draft",
-   "verdict": "fail",
+   "status": "published",
+   "verdict": "pass",
    "tier": "curated",
-   "issues": [
-    {
-     "level": "fail",
-     "dim": "structure",
-     "code": "zh_too_short",
-     "message": "中文全文 340 字 < 800"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "section_too_short",
-     "message": "分段「简介」87 字 < 150"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "section_too_short",
-     "message": "分段「历史」73 字 < 150"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "section_too_short",
-     "message": "分段「本体」62 字 < 150"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "section_too_short",
-     "message": "分段「价值」118 字 < 150"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "facts_low",
-     "message": "硬事实 3 个 < 5"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "套话「具有极高的…价值」"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "套话「中华文明的重要…见证」"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "套话「最高水平/最高成就」"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "套话「国宝中的国宝」"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "套话「是研究…的重要实物」"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "source_generic",
-     "message": "来源不具体：学术图录交叉验证"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "sources_reused",
-     "message": "sources 组合与另外 13 条完全相同（模板化来源）"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "template_similarity_zh",
-     "message": "中文跨条目 8 字重合率 62.1%（≥ 20%）"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "opening_reused",
-     "message": "段落开头句跨条目复用（4 处）"
-    },
-    {
-     "level": "fail",
-     "dim": "structure",
-     "code": "en_too_short",
-     "message": "英文 203 词 < 250"
-    },
-    {
-     "level": "fail",
-     "dim": "bilingual",
-     "code": "en_has_cjk",
-     "message": "英文正文含中文字符 7 个"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "cliché \"exceptional historical/artistic value\""
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "cliché \"tangible testament to Chinese civilization\""
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "cliché \"embodies the pinnacle\""
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "cliché \"national treasure among national treasures\""
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "cliché \"highest level of cultural relic protection\""
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "cliché \"remarkable achievement in craftsmanship\""
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "cliché \"vital material evidence for studying\""
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "cliché \"continuity of Chinese civilization\""
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "template_similarity_en",
-     "message": "英文跨条目 5 词重合率 76.0%（≥ 20%）"
-    }
-   ]
+   "issues": []
   },
   {
    "site": "relics",
    "id": "silver-tin-staff-with-twelve-rings",
    "name": "银花双轮十二环锡杖",
-   "status": "draft",
-   "verdict": "fail",
+   "status": "published",
+   "verdict": "pass",
    "tier": "curated",
-   "issues": [
-    {
-     "level": "fail",
-     "dim": "structure",
-     "code": "zh_too_short",
-     "message": "中文全文 332 字 < 800"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "section_too_short",
-     "message": "分段「简介」84 字 < 150"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "section_too_short",
-     "message": "分段「历史」71 字 < 150"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "section_too_short",
-     "message": "分段「本体」61 字 < 150"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "section_too_short",
-     "message": "分段「价值」116 字 < 150"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "facts_low",
-     "message": "硬事实 3 个 < 5"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "套话「具有极高的…价值」"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "套话「中华文明的重要…见证」"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "套话「最高水平/最高成就」"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "套话「国宝中的国宝」"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "套话「是研究…的重要实物」"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "source_generic",
-     "message": "来源不具体：学术图录交叉验证"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "sources_reused",
-     "message": "sources 组合与另外 5 条完全相同（模板化来源）"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "template_similarity_zh",
-     "message": "中文跨条目 8 字重合率 61.5%（≥ 20%）"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "opening_reused",
-     "message": "段落开头句跨条目复用（4 处）"
-    },
-    {
-     "level": "fail",
-     "dim": "structure",
-     "code": "en_too_short",
-     "message": "英文 203 词 < 250"
-    },
-    {
-     "level": "fail",
-     "dim": "bilingual",
-     "code": "en_has_cjk",
-     "message": "英文正文含中文字符 6 个"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "cliché \"exceptional historical/artistic value\""
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "cliché \"tangible testament to Chinese civilization\""
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "cliché \"embodies the pinnacle\""
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "cliché \"national treasure among national treasures\""
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "cliché \"highest level of cultural relic protection\""
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "cliché \"remarkable achievement in craftsmanship\""
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "cliché \"vital material evidence for studying\""
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "cliché \"continuity of Chinese civilization\""
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "template_similarity_en",
-     "message": "英文跨条目 5 词重合率 76.0%（≥ 20%）"
-    }
-   ]
+   "issues": []
   },
   {
    "site": "relics",
@@ -14104,14 +13307,8 @@
     {
      "level": "fail",
      "dim": "template",
-     "code": "sources_reused",
-     "message": "sources 组合与另外 5 条完全相同（模板化来源）"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
      "code": "template_similarity_zh",
-     "message": "中文跨条目 8 字重合率 59.3%（≥ 20%）"
+     "message": "中文跨条目 8 字重合率 58.7%（≥ 20%）"
     },
     {
      "level": "fail",
@@ -15101,7 +14298,7 @@
      "level": "fail",
      "dim": "template",
      "code": "template_similarity_zh",
-     "message": "中文跨条目 8 字重合率 58.8%（≥ 20%）"
+     "message": "中文跨条目 8 字重合率 54.3%（≥ 20%）"
     },
     {
      "level": "fail",
@@ -15173,7 +14370,7 @@
      "level": "fail",
      "dim": "template",
      "code": "template_similarity_en",
-     "message": "英文跨条目 5 词重合率 66.7%（≥ 20%）"
+     "message": "英文跨条目 5 词重合率 59.6%（≥ 20%）"
     }
    ]
   },

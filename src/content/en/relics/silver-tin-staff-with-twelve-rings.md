@@ -1,28 +1,28 @@
 ---
 id: silver-tin-staff-with-twelve-rings
-name: "Silver Tin Staff with Twelve Rings"
-era: "Tang Dynasty"
-category: "Gold & Silver"
+name: "Silver Tin Staff with Twelve Rings and Double Wheels"
+era: "Tang"
+category: "Gold and Silver"
 museum: "法门寺博物馆"
 province: shaanxi
 provinceName: "陕西省"
 batch: 1
 protection: "Grade I"
-excavation: ""
-tags: ["Gold & Silver", "Tang Dynasty", "Forbidden from Export"]
+excavation: "Unearthed in 1987 from the crypt of Famen Temple, Fufeng, Shaanxi"
+tags: ["Gold and Silver", "Tang", "Forbidden from Export"]
 confidence: "high"
-contentStatus: draft
-sources: ["国家文物局禁止出国(境)展览文物名录", "法门寺博物馆官网藏品信息", "学术图录交叉验证"]
+contentStatus: published
+sources: ["National Cultural Heritage Administration, 'First Batch of Cultural Relics Prohibited from Overseas Exhibition' (2002)", "Famen Temple Museum, 'Gilt Silver Staff with Double Wheels and Twelve Rings' collection page", "Shaanxi Institute of Archaeology, Famen Temple archaeological excavation report"]
 ---
 
 ## Introduction
-Silver Tin Staff with Twelve Rings is a Tang Dynasty gold & silver and one of the 195 relics forbidden from export (Batch 1), currently housed in 法门寺博物馆. As a representative gold & silver of the Tang Dynasty, it holds exceptional historical, artistic, and scientific value as a tangible testament to Chinese civilization.
+The Silver Tin Staff with Twelve Rings is a Tang Buddhist ritual implement unearthed in 1987 from the crypt of Famen Temple in Fufeng, Shaanxi, and now in the Famen Temple Museum. It measures 196.5 centimetres long and weighs about 2,390 grams, made of silver and fully gilt, with a head of two wheels, four prongs and twelve rings and a shaft engraved with lotus, scrolls, clouds and monks' names. A Buddhist monk's staff was carried in travel; the more rings, the higher the rank, and a twelve-ring staff was the highest grade, proper to a Buddha or eminent master. This is the most complete and highest-ranking Tang silver staff known, entering the first list of relics prohibited from overseas exhibition in 2002.
 
 ## History
-Silver Tin Staff with Twelve Rings dates to the Tang Dynasty. The Tang Dynasty was a period of remarkable achievement in craftsmanship and aesthetics. Surviving intact for over a millennium, it attests to the continuity of Chinese civilization.
+Famen Temple at Fufeng in Shaanxi was founded in the Eastern Han and became an imperial temple in the Tang, housing a finger relic of the Buddha. When archaeologists excavated the crypt beneath its pagoda in 1987, they found the relic together with imperial offerings of gold, silver, secret-colour porcelain and glass, the twelve-ring staff among the most important ritual pieces. The crypt inventory stele records that it was offered by the court in 873, the fourteenth year of Xiantong, during Emperor Yizong's grand reception of the relic, and inscriptions on the shaft include the name of the Wensi Yuan workshop and many monks, showing court manufacture. Emperor Yizong personally presided over the translation and reception of the relic, and the staff, incense burners and tea wares offered by the palace represent the summit of late Tang gold and silver work and the strength of Tang Buddhist devotion.
 
 ## Body
-As a Tang Dynasty gold & silver, Silver Tin Staff with Twelve Rings embodies the pinnacle of gold & silver craftsmanship of its time. Its refined technique, distinctive form, and elegant decoration embody the superb skill and aesthetic pursuit of ancient artisans.
+The staff consists of head, shaft and tip. Two silver wheels are stacked at the head, each holding six small rings, twelve in all, free to move and ring when shaken; four silver prongs rise around them to a lotus-and-pearl finial with vase and flame ornaments, all gilt. The long slender shaft is engraved with dense patterns: intertwining lotus, vines and flowing clouds run down its length among dozens of monks' names and dedications in neat script. The tip tapers to a point for planting in the ground. Hammering, casting, chasing and gilding combine, the lines fine and fluent and the silver and gold alternating, solemn and splendid. The staff was found essentially complete, with slight wear to the gilding.
 
 ## Value
-Silver Tin Staff with Twelve Rings is among the relics forbidden from export, representing irreplaceable historical, artistic, and scientific value. As a precious relic, it is vital material evidence for studying Tang Dynasty history, culture, and technology. The list of 195 relics forbidden from export represents China's highest level of cultural relic protection — Silver Tin Staff with Twelve Rings truly deserves the title of "national treasure among national treasures."
+The twelve-ring double-wheel staff is the finest Tang Buddhist staff, its rank and workmanship marking it as an offering of the highest imperial order and providing direct evidence for Tang Buddhist ritual and Famen Temple's relic receptions. Its inscriptions naming the Wensi Yuan and monks offer rare data on the late Tang court workshops and Buddhist monastic organization. Its complete form nearly two metres long, complex double-wheel structure and superb engraved gilding sum up late Tang metalwork, earning it protection from overseas exhibition and the title "king of tin staffs".

@@ -504,7 +504,7 @@
       "province": "shaanxi",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "silver-pot-in-leather-bag-shape",
@@ -516,7 +516,7 @@
       "province": "shaanxi",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "agate-cup-with-gold-beast-head",
@@ -528,7 +528,7 @@
       "province": "shaanxi",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "jingyun-bronze-bell",
@@ -540,7 +540,7 @@
       "province": "shaanxi",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "silver-tin-staff-with-twelve-rings",
@@ -552,7 +552,7 @@
       "province": "shaanxi",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "eight-fold-jade-treasure-casket",
