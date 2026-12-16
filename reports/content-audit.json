@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-16T09:45:18.796Z",
+ "generatedAt": "2026-12-16T09:47:36.419Z",
  "gate": false,
  "summary": {
   "craft": {
-   "total": 112,
-   "pass": 104,
+   "total": 118,
+   "pass": 110,
    "warn": 8,
    "fail": 0,
    "byStatus": {
-    "published": 112
+    "published": 118
    },
    "dimFail": {},
    "dimWarn": {
@@ -85,6 +85,15 @@
    "site": "craft",
    "id": "cloisonn-enamel",
    "name": "景泰蓝制作技艺",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "dai-slow-wheel-pottery",
+   "name": "傣族慢轮制陶技艺",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -304,6 +313,15 @@
   },
   {
    "site": "craft",
+   "id": "huizhou-three-carvings",
+   "name": "徽州三雕",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
    "id": "inside-painted-snuff-bottle",
    "name": "内画鼻烟壶",
    "status": "published",
@@ -394,6 +412,15 @@
    "site": "craft",
    "id": "kunqu-opera",
    "name": "昆曲",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "li-original-pottery",
+   "name": "黎族原始制陶技艺",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -516,6 +543,15 @@
   },
   {
    "site": "craft",
+   "id": "ningbo-zhu-jin-lacquer-wood-carving",
+   "name": "宁波朱金漆木雕",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
    "id": "north-road-bangzi",
    "name": "北路梆子",
    "status": "published",
@@ -631,6 +667,15 @@
    "site": "craft",
    "id": "quanzhou-marionette",
    "name": "泉州提线木偶戏",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "quyang-stone-carving",
+   "name": "曲阳石雕",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -969,6 +1014,15 @@
    "site": "craft",
    "id": "yangzhou-pinghua",
    "name": "扬州评话",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "yaozhou-kiln-porcelain",
+   "name": "耀州窑陶瓷烧制技艺",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
