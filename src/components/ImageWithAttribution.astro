@@ -1,38 +1,95 @@
 ---
-// 图片组件：图片 + 署名 + AI 生成标识
-// AI 生成图必须显示"AI 生成"显著提示（合规要求 §7.5）
+// 图片组件：响应式 WebP srcset + 原图回退 + 署名 / 许可 / 来源 + AI 标识
+export interface ImageVariant {
+  width: number;
+  path: string;
+}
 interface Props {
   src: string;
+  variants?: ImageVariant[];
   alt: string;
   attribution?: string;
+  author?: string;
+  license?: string;
+  licenseUrl?: string;
+  sourcePage?: string;
+  description?: string;
+  width?: number;
+  height?: number;
   aiLabel?: boolean;
   loading?: 'lazy' | 'eager';
+  class?: string;
 }
 
-const { src, alt, attribution = '', aiLabel = false, loading = 'lazy' } = Astro.props;
+const {
+  src,
+  variants = [],
+  alt,
+  attribution = '',
+  author = '',
+  license = '',
+  licenseUrl = '',
+  sourcePage = '',
+  description = '',
+  width,
+  height,
+  aiLabel = false,
+  loading = 'lazy',
+  class: className = '',
+} = Astro.props;
+
+const sorted = [...variants].sort((a, b) => a.width - b.width);
+const srcset = sorted.length ? sorted.map((v) => `${v.path.replace(/^public/, '')} ${v.width}w`).join(', ') : '';
+const fallbackSrc = src.replace(/^public/, '');
+const largest = sorted.length ? sorted[sorted.length - 1].path.replace(/^public/, '') : fallbackSrc;
+const sizesAttr = '(max-width: 640px) 100vw, (max-width: 1000px) 720px, 820px';
 ---
 
-<figure class="img-attrib">
-  <img src={src} alt={alt} loading={loading} class="img-attrib__img" />
-  {aiLabel && (
-    <div class="img-attrib__ai-badge">AI 生成示意图 · 非实景</div>
-  )}
-  {attribution && (
-    <figcaption class="img-attrib__caption">{attribution}</figcaption>
+<figure class={`img-attrib ${className}`}>
+  <picture>
+    {srcset && <source type="image/webp" srcset={srcset} sizes={sizesAttr} />}
+    <img
+      src={largest}
+      srcset={srcset || undefined}
+      sizes={srcset ? sizesAttr : undefined}
+      alt={alt}
+      width={width}
+      height={height}
+      loading={loading}
+      decoding="async"
+      class="img-attrib__img"
+    />
+  </picture>
+  {aiLabel && <div class="img-attrib__ai-badge">AI 生成示意图 · 非实景</div>}
+  {(attribution || description || sourcePage) && (
+    <figcaption class="img-attrib__caption">
+      {description && <span class="img-attrib__desc">{description}</span>}
+      {(attribution || author) && <span class="img-attrib__credit">{attribution || author}</span>}
+      <span class="img-attrib__links">
+        {sourcePage && <a href={sourcePage} target="_blank" rel="noopener noreferrer nofollow">来源页</a>}
+        {licenseUrl && <a href={licenseUrl} target="_blank" rel="noopener noreferrer nofollow">{license || '许可协议'}</a>}
+        {!licenseUrl && license && <span>{license}</span>}
+      </span>
+    </figcaption>
   )}
 </figure>
 
 <style is:global>
   .img-attrib { margin: 0; position: relative; }
-  .img-attrib__img { width: 100%; height: auto; border-radius: 8px; display: block; }
+  .img-attrib picture { display: block; }
+  .img-attrib__img { width: 100%; height: auto; border-radius: 8px; display: block; background: var(--bg-card, #f5f5f5); }
   .img-attrib__ai-badge {
     position: absolute; top: 8px; right: 8px;
     padding: 0.2rem 0.6rem; border-radius: 4px;
-    background: rgba(0,0,0,0.7); color: #fff;
+    background: rgba(0, 0, 0, 0.72); color: #fff;
     font-size: 0.6875rem; font-weight: 600;
   }
   .img-attrib__caption {
-    margin-top: 0.375rem; font-size: 0.6875rem;
-    color: var(--text-muted, #999); line-height: 1.4;
+    margin-top: 0.5rem; font-size: 0.75rem; color: var(--text-muted, #777);
+    line-height: 1.55; display: flex; flex-direction: column; gap: 0.15rem;
   }
+  .img-attrib__desc { color: var(--text-secondary, #555); }
+  .img-attrib__links { display: flex; gap: 0.65rem; flex-wrap: wrap; }
+  .img-attrib__links a { color: var(--text-secondary, #555); text-decoration: underline; text-underline-offset: 2px; }
+  .img-attrib__links a:hover { color: var(--text-primary, #111); }
 </style>

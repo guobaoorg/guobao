@@ -2,25 +2,19 @@
 // craft 非遗详情页
 import { getCollection } from 'astro:content';
 import PageLayout from '../../layouts/PageLayout.astro';
-import ImageWithAttribution from '../../components/ImageWithAttribution.astro';
-import manifest from '../../../data/image-manifest.json';
+import ItemGallery from '../../components/ItemGallery.astro';
 import { getLangFromUrl, localePath, type Lang } from '../../utils/i18n';
 
 export async function getStaticPaths() {
   const zh = await getCollection('craft-zh');
-  const en = await getCollection('craft-en');
   const paths: Array<{ params: { id: string }; props: { item: any; lang: 'zh' | 'en' } }> = [];
   for (const e of zh) paths.push({ params: { id: e.data.id }, props: { item: e, lang: 'zh' } });
-  for (const e of en) paths.push({ params: { id: `en/${e.data.id}` }, props: { item: e, lang: 'en' } });
   return paths;
 }
 
 const { item, lang } = Astro.props;
 const { data } = item;
 const sections = data.sections || {};
-const itemImages = ((manifest as any).images || []).filter(
-  (im: any) => im.itemSite === 'craft' && im.itemId === data.id
-);
 
 const sectionLabels = lang === 'zh'
   ? { desc: '简介', hist: '历史渊源', arch: '技艺流程', feat: '文化价值' }
@@ -54,18 +48,8 @@ const sectionLabels = lang === 'zh'
         )}
       </header>
 
-      {itemImages.length > 0 && (
-        <div class="craft-detail__gallery">
-          {itemImages.map((img: any) => (
-            <ImageWithAttribution
-              src={img.localPath.replace(/^public/, '')}
-              alt={`${data.name} — ${img.description}`}
-              attribution={img.attribution}
-              loading="eager"
-            />
-          ))}
-        </div>
-      )}
+      <ItemGallery site="craft" itemId={data.id} title={data.name} lang={lang} />
+
 
       <div class="craft-detail__content">
         {sections.desc && <section><h2>{sectionLabels.desc}</h2><p>{sections.desc}</p></section>}

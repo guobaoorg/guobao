@@ -1,28 +1,30 @@
 # HANDOFF.md · 国保地图（guobao.org）重构项目 · AI 交接文档
 
 > 写给**接手这个项目的下一个 AI**。先读本文，再按需读 `PROJECT-SUMMARY.md`、`REFACTOR-PLAN.md`。
-> 最后更新：2026-12-16（阶段 0 / 阶段 1 已完成，`test.guobao.org` 已上线）
-> ⚠️ 执行计划以根目录 `MASTER-PLAN.md`（v3.0，2026-12-16）为准；下一阶段从 **阶段 2A：relics 195 件重写** 开始。
+> 最后更新：2026-12-16（阶段 0/1 收口，阶段 2 图片管线与首批跨站素材落地）
+> 唯一执行计划：`MASTER-PLAN-v4.md`（v4.0，2026-12-16）。`MASTER-PLAN.md` v3.0 仅作历史文档。
+> 下一阶段从 **阶段 2：图片覆盖率提升** 与 **阶段 3：nature 50→100 / craft 121→300** 继续，随后进入阶段 4（国保建筑 5469 条分级重写）。
 
 ---
 
 ## 0. 一分钟上手
 
-```bash
-cd C:/Users/yuyan/Desktop/guobao
-npm run build        # 全量：prebuild（坐标管线+搜索索引+CNAME）→ astro build → dist/（13150 页）
-# 本地预览：
-cd dist && python -m http.server 4321 --bind 127.0.0.1   # 访问 http://127.0.0.1:4321/
-# 校验：
-npm run verify:migration               # 5469 迁移一致性 + id-坐标对齐
-npm run verify:content                 # 内容质量门（7 维，写 reports/content-audit.md/.json）
-node scripts/verify-content.mjs --gate # CI 门禁：published 必须全部 pass
-# 说明：verify-new-sites.mjs 已退役（只查结构、曾把模板文误判为 high），不要再用
+```powershell
+cd C:\Users\yuyan\Desktop\guobao
+npm run build              # prebuild-geo → astro build → dist/（约 13400+ 页）
+npm run preview            # 本地预览 dist（http://localhost:4321）
+npm run verify:all         # 迁移 + 质量门 + trails + images + routes + SEO 全套校验
 ```
 
-**项目一句话**：把旧站"国保地图 guobao.org"（5469 条全国重点文物保护单位）重构成 Astro 5 全静态站；主站 + relics/nature/craft 三个新分站在**同一个仓库**（路径分区），图片分站机制已定义、未上线。
+**项目一句话**：把旧站“国保地图 guobao.org”（5469 条全国重点文物保护单位）重构成 Astro 5 全静态站；主站 + relics/nature/craft 三个分站在同一仓库（路径分区），中文根路径、英文 `/en/` 对称路由。
 
-**当前进度（2026-12-16）**：阶段 0 ✅（修复 P0 缺陷；新仓库 `guobaoorg/guobao` 已建；`test.guobao.org` 已通过 Actions 部署在线）；阶段 1 ✅（`CONTENT-STANDARD.md` + `scripts/verify-content.mjs`；三站存量 243 条回退 draft 并生成 `data/rewrite-queue.json`；3 条示范样条重写并通过质量门）。**下一阶段 = 阶段 2 三站内容重做**（见 `MASTER-PLAN.md`）。生产 `guobao.org` 仍由旧仓库 `guobaoorg/www` 提供，不要动。
+**当前进度（2026-12-16）**：
+- 阶段 0 ✅ 发布阻断修复：英文路由/导航收口、`/building` 列表、404、主题跟随系统与无障碍、移动菜单焦点管理、CI 质量门、sitemap/robots/manifest。
+- 阶段 1 ✅ 内容与体验基线：relics 195、nature 50、craft 121 全 published pass（已移除重复的 `yu-opera-henan`）；trails 43 对中英校验 0 错；SEO 检查器（标题/描述/OG/Twitter/JSON-LD，13421 页 0 错误 0 警告）；跳过导航、focus-visible、面包屑、OG 图与 Article/Breadcrumb JSON-LD；全站路由/内链/hreflang/sitemap 检查 0 错；Lighthouse 移动端首页 96/96/100/100、英文首页 93/96/100/100、列表 100/95/100/100、搜索 95/95/100/100、详情 96/96/100/100，`/map/` 57/92/96/100 已记录为已知重交互页基线缺口（见 `reports/lighthouse-baseline.md`）。
+- 阶段 2 🔄 图片管线完成（`ingest-image.mjs` + `verify-images.mjs` + `ItemGallery`），已入库 17 张真实免费商用图片：relics 3、nature 9、craft 5，含 WebP 480/800/1600 变体；核心覆盖率仍远低于 80% 目标。
+- 阶段 3 ⏳ nature 尚未扩容（50/100），craft 已剔除重复条目（121/300，原计划记 122 包含重复）。
+- 阶段 4 ⏳ 国保建筑 5469 条中仅 1 条 published，其余 5468 migrated 仅有元数据兜底，仍待出版级重写。
+- 阶段 5 ⏳ 未开始；生产 `guobao.org` 仍由旧仓库 `guobaoorg/www` 提供，勿动。
 
 ---
 

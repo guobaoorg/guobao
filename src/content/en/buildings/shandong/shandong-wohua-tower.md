@@ -3,7 +3,7 @@ id: shandong-wohua-tower
 name: "Wohua Tower"
 province: shandong
 provinceName: "Shandong Province"
-city: "HeZe City"
+city: "Heze City"
 district: "Chengwu County"
 category: "Ancient Architectures"
 era: "Tang Dynasty"

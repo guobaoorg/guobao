@@ -6,18 +6,10 @@ import { getLangFromUrl, useTranslations, localePath, type Lang } from '../../ut
 
 export async function getStaticPaths() {
   const zhBuildings = await getCollection('buildings-zh');
-
-  // 收集所有标签（用中文 collection，避免中英文标签重复）
   const tagSet = new Set<string>();
-  for (const e of zhBuildings) {
-    for (const tag of e.data.tags || []) tagSet.add(tag);
-  }
-
+  for (const e of zhBuildings) for (const tag of e.data.tags || []) tagSet.add(tag);
   const paths: Array<{ params: { name: string }; props: { tag: string; lang: 'zh' | 'en' } }> = [];
-  for (const tag of tagSet) {
-    paths.push({ params: { name: encodeURIComponent(tag) }, props: { tag, lang: 'zh' } });
-    paths.push({ params: { name: `en/${encodeURIComponent(tag)}` }, props: { tag, lang: 'en' } });
-  }
+  for (const tag of tagSet) paths.push({ params: { name: encodeURIComponent(tag) }, props: { tag, lang: 'zh' } });
   return paths;
 }
 
@@ -30,7 +22,7 @@ const allEntries = await getCollection(collectionName as any);
 const buildings = allEntries.filter((e: any) => (e.data.tags || []).includes(decodedTag));
 ---
 
-<PageLayout lang={lang} currentPath="/tag" title={`#${decodedTag}`}>
+<PageLayout lang={lang} currentPath="/tag" title={`#${decodedTag}`} noAlternates>
   <div class="container">
     <nav class="breadcrumb">
       <a href={localePath('/', lang)}>{tr('breadcrumb.home')}</a>

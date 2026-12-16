@@ -7,16 +7,10 @@ import { getProvinceStyle, provinceStyles } from '../../utils/config';
 
 export async function getStaticPaths() {
   const zhBuildings = await getCollection('buildings-zh');
-
-  // 收集所有省份（用中文 collection，province id 是拼音，中英一致）
   const provSet = new Set<string>();
   for (const e of zhBuildings) provSet.add(e.data.province);
-
   const paths: Array<{ params: { id: string }; props: { provinceId: string; lang: 'zh' | 'en' } }> = [];
-  for (const provId of provSet) {
-    paths.push({ params: { id: provId }, props: { provinceId: provId, lang: 'zh' } });
-    paths.push({ params: { id: `en/${provId}` }, props: { provinceId: provId, lang: 'en' } });
-  }
+  for (const provId of provSet) paths.push({ params: { id: provId }, props: { provinceId: provId, lang: 'zh' } });
   return paths;
 }
 

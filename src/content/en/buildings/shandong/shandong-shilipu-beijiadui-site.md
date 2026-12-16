@@ -3,7 +3,7 @@ id: shandong-shilipu-beijiadui-site
 name: "Shilipu Beijiadui Site"
 province: shandong
 provinceName: "Shandong Province"
-city: "HeZe City"
+city: "Heze City"
 district: "Dingtao County"
 category: "Ancient Sites"
 era: "Neolithic Age to Shang Dynasty"

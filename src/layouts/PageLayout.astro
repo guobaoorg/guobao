@@ -13,13 +13,53 @@ interface Props {
   description?: string;
   lang?: Lang;
   currentPath?: string;
+  noindex?: boolean;
+  zhPath?: string;
+  enPath?: string;
+  noAlternates?: boolean;
+  ogImage?: string;
 }
 
-const { title, description, lang = 'zh', currentPath = '/' } = Astro.props;
+const { title, description, lang = 'zh', currentPath = '/', noindex = false, zhPath, enPath, noAlternates = false, ogImage } = Astro.props;
+const pagePath = Astro.url.pathname.replace(/\/index\.html$/, '/');
+const noPrefix = pagePath.startsWith('/en/') ? pagePath.slice(3) : (pagePath === '/en' ? '/' : pagePath);
+const autoZh = noPrefix.startsWith('/') ? noPrefix : '/' + noPrefix;
+const resolvedZh = zhPath || autoZh;
+const resolvedEn = enPath || (resolvedZh === '/' ? '/en/' : '/en' + resolvedZh);
+
+const segs = resolvedZh.split('/').filter(Boolean);
+const sectionKey = segs[0] || '';
+const sectionNamesZh: Record<string, string> = {
+  building: '国保建筑',
+  relics: '国宝文物',
+  nature: '国宝自然',
+  craft: '国宝技艺',
+  trail: '主题路线',
+};
+const sectionNamesEn: Record<string, string> = {
+  building: 'Heritage Sites',
+  relics: 'National Treasures',
+  nature: 'Nature',
+  craft: 'Craft',
+  trail: 'Trails',
+};
+const isDetailSection = ['building', 'relics', 'nature', 'craft', 'trail'].includes(sectionKey);
+const isDetail = isDetailSection && (sectionKey === 'building' ? segs.length >= 3 : segs.length >= 2);
+const homePath = lang === 'en' ? '/en/' : '/';
+const sectionPath = `${lang === 'en' ? '/en' : ''}/${sectionKey}/`;
+const isCurrentLangEn = lang === 'en';
+const breadcrumbs = isDetail
+  ? [
+      { name: lang === 'en' ? 'Home' : '首页', path: homePath },
+      { name: (isCurrentLangEn ? sectionNamesEn : sectionNamesZh)[sectionKey] || sectionKey, path: sectionPath },
+      { name: title || '', path: resolvedZh },
+    ]
+  : [];
 ---
 
-<BaseLayout title={title} description={description} lang={lang}>
-  <SiteHeader lang={lang} currentPath={currentPath} />
+<BaseLayout title={title} description={description} lang={lang} noindex={noindex} zhPath={zhPath} enPath={enPath} noAlternates={noAlternates} article={isDetail} breadcrumbs={breadcrumbs} ogImage={ogImage}>
+  <a class="skip-link" href="#mainContent">{lang === 'en' ? 'Skip to main content' : '跳到主要内容'}</a>
+  <SiteHeader lang={lang} currentPath={currentPath} zhPath={resolvedZh} enPath={resolvedEn} hideLangSwitch={noAlternates} />
   <main id="mainContent">
     <slot />
   </main>
@@ -28,6 +68,21 @@ const { title, description, lang = 'zh', currentPath = '/' } = Astro.props;
 </BaseLayout>
 
 <style is_global>
+  .skip-link {
+    position: absolute;
+    left: 0.75rem;
+    top: -60px;
+    z-index: 1000;
+    padding: 0.6rem 0.9rem;
+    background: var(--accent-color, #B22222);
+    color: #fff;
+    border-radius: 0 0 8px 8px;
+    font-size: 0.85rem;
+    text-decoration: none;
+    transition: top 0.15s ease;
+  }
+  .skip-link:focus { top: 0; }
+  :focus-visible { outline: 2px solid var(--accent-color, #B22222); outline-offset: 2px; border-radius: 4px; }
   main {
     min-height: calc(100vh - var(--header-height) - 40px);
     padding: 0.75rem 0 1.5rem;

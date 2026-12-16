@@ -2,9 +2,9 @@
 
 > 文档日期：2026-12-16
 > 适用读者：项目负责人 / 后续开发者
-> 配套交接文档：`HANDOFF.md`（给接手的 AI 读）、`MASTER-PLAN.md`（v3.0 唯一执行计划）、`CONTENT-STANDARD.md`（内容标准）、`DEPLOYMENT.md`（部署手册 v2）
+> 配套交接文档：`HANDOFF.md`（给接手的 AI 读）、`MASTER-PLAN-v4.md`（v4.0 唯一执行计划）、`CONTENT-STANDARD.md`（内容标准）、`DEPLOYMENT.md`（部署手册 v2）
 
-> **⚠️ 2026-12-16 执行更新（以 `MASTER-PLAN.md` v3.0 为准）**：原「四步走」已升级为六阶段。阶段 0（P0 修复 + git + CI + 新仓库 `guobaoorg/guobao` + `test.guobao.org` 上线）✅；阶段 1（内容标准 + `verify-content.mjs` + 三站 243 条回退 draft + 3 条示范样条 pass）✅。下文 §2 的「第三步 ✅」与 §7 的「222 high」是审核前快照，已作废；最新状态见 `MASTER-PLAN.md` §0 与 `reports/content-audit.md`。
+> **⚠️ 2026-12-16 执行更新（以 `MASTER-PLAN-v4.md` 为准）**：阶段 0（发布阻断/路由/导航/SEO/无障碍/CI）与阶段 1（内容质量门、trails 43 对校验、SEO 结构化数据验收）已完成；阶段 2 图片管线与首批 17 张跨站图片已落地（relics 3 / nature 9 / craft 5），覆盖率仍低；阶段 3 未开始（nature 50/100、craft 121/300）；阶段 4 仅 1/5469 建筑 published；阶段 5 未开始。下文 §2 的旧“四步走 / 222 high”为历史快照，已作废；最新状态见 `MASTER-PLAN-v4.md`、`HANDOFF.md` 与 `reports/content-audit.md`。
 
 ---
 

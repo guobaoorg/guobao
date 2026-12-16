@@ -14,10 +14,10 @@ const { lang = 'zh', currentPath = '/' } = Astro.props;
 const tabItems = [
   { key: 'home', path: '/', icon: '🏠' },
   { key: 'map', path: '/map', icon: '🗺️' },
-  { key: 'sites', path: '/sites', icon: '🏛️', external: 'https://sites.guobao.org' },
-  { key: 'relics', path: '/relics', icon: '🏺', external: 'https://relics.guobao.org' },
-  { key: 'nature', path: '/nature', icon: '🌿', external: 'https://nature.guobao.org' },
-  { key: 'craft', path: '/craft', icon: '🎭', external: 'https://craft.guobao.org' },
+  { key: 'sites', path: '/building', icon: '🏛️' },
+  { key: 'relics', path: '/relics', icon: '🏺' },
+  { key: 'nature', path: '/nature', icon: '🌿' },
+  { key: 'craft', path: '/craft', icon: '🎭' },
   { key: 'search', path: '/search', icon: '🔍' },
 ];
 
@@ -30,17 +30,10 @@ const isActive = (path: string) => {
 <nav class="mobile-tab-bar" aria-label="底部导航">
   <div class="mobile-tab-bar__inner">
     {tabItems.map((item) => (
-      item.external ? (
-        <a href={item.external} class="mobile-tab-bar__item">
-          <span class="mobile-tab-bar__icon">{item.icon}</span>
-          <span class="mobile-tab-bar__label">{t(`nav.${item.key}`, lang)}</span>
-        </a>
-      ) : (
-        <a href={localePath(item.path, lang)} class="mobile-tab-bar__item" class:list={{ active: isActive(item.path) }}>
-          <span class="mobile-tab-bar__icon">{item.icon}</span>
-          <span class="mobile-tab-bar__label">{t(`nav.${item.key}`, lang)}</span>
-        </a>
-      )
+      <a href={localePath(item.path, lang)} class="mobile-tab-bar__item" class:list={{ active: isActive(item.path) }}>
+        <span class="mobile-tab-bar__icon">{item.icon}</span>
+        <span class="mobile-tab-bar__label">{t(`nav.${item.key}`, lang)}</span>
+      </a>
     ))}
   </div>
 </nav>

@@ -4,6 +4,8 @@
 > 审核与制定日期：2026-12-16
 > 取代：`MASTER-PLAN.md` v3.0 的执行路线与进度判断（v3 保留为历史文档）
 > 配套：`CONTENT-STANDARD.md`、`HANDOFF.md`、`PROJECT-SUMMARY.md`、`DEPLOYMENT.md`
+>
+> **执行进度快照（2026-12-16 晚）**：阶段 0 ✅、阶段 1 ✅；阶段 2 🔄（图片管线 + 17 张已入库：relics 3 / nature 9 / craft 5，核心覆盖率仍待提升）；阶段 3 ⏳（craft 剔除重复 `yu-opera-henan` 后 121 条；nature 50）；阶段 4 ⏳（1/5469 published）；阶段 5 ⏳。本地全量构建通过，`verify:all` 六项校验通过（迁移、质量门 367 条、trails 86 文件、图片 17 张、路由/内链/搜索/sitemap、SEO/OG/JSON-LD，13421 页 0 错误 0 警告）。Lighthouse 13.8 移动端基线（性能/无障碍/最佳实践/SEO）：首页 96/96/100/100、英文首页 93/96/100/100、国保列表 100/95/100/100、搜索 95/95/100/100、详情 96/96/100/100、地图 57/92/96/100（重交互页已知缺口，记录于 `reports/lighthouse-baseline.md`）。
 
 ---
 

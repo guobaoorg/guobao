@@ -1,0 +1,109 @@
+---
+// relics 文物详情页
+import { getCollection } from 'astro:content';
+import PageLayout from '../../../layouts/PageLayout.astro';
+import ItemGallery from '../../../components/ItemGallery.astro';
+import { getLangFromUrl, useTranslations, localePath, type Lang } from '../../../utils/i18n';
+
+export async function getStaticPaths() {
+  const en = await getCollection('relics-en');
+  const nameCounts = new Map<string, number>();
+  for (const e of en) nameCounts.set(e.data.name, (nameCounts.get(e.data.name) || 0) + 1);
+  const paths: Array<{ params: { id: string }; props: { relic: any; lang: 'zh' | 'en'; seoTitle: string } }> = [];
+  for (const e of en) {
+    const dup = (nameCounts.get(e.data.name) || 0) > 1;
+    const seoTitle = dup && e.data.museum ? `${e.data.name} · ${e.data.museum}` : e.data.name;
+    paths.push({ params: { id: e.data.id }, props: { relic: e, lang: 'en', seoTitle } });
+  }
+  return paths;
+}
+
+const { relic, lang, seoTitle } = Astro.props;
+const tr = useTranslations(lang);
+const { data } = relic;
+const sections = data.sections || {};
+
+const sectionLabels = lang === 'zh'
+  ? { desc: '简介', hist: '历史', arch: '本体', feat: '价值' }
+  : { desc: 'Introduction', hist: 'History', arch: 'Body', feat: 'Value' };
+---
+
+<PageLayout lang={lang} currentPath="/relics" title={seoTitle || data.name}>
+  <div class="container">
+    <nav class="breadcrumb">
+      <a href={localePath('/', lang)}>{tr('breadcrumb.home')}</a>
+      <span>›</span>
+      <a href={localePath('/relics', lang)}>{lang === 'zh' ? '国宝文物' : 'Relics'}</a>
+      <span>›</span>
+      <span>{data.name}</span>
+    </nav>
+
+    <article class="relic-detail">
+      <header class="relic-detail__header">
+        <h1>{data.name}</h1>
+        <div class="relic-detail__meta">
+          <span class="meta-tag era">{data.era}</span>
+          <span class="meta-tag category">{data.category}</span>
+          {data.batch > 0 && <span class="meta-tag badge">禁止出境展览 · 第 {data.batch} 批</span>}
+          {data.protection && <span class="meta-tag protection">{data.protection}</span>}
+        </div>
+        {data.museum && (
+          <div class="relic-detail__museum">
+            📍 {lang === 'zh' ? '现藏' : 'Collection'}：{data.museum}
+            {data.excavation && <span class="relic-detail__excavation">（{data.excavation}）</span>}
+          </div>
+        )}
+        {data.confidence === 'low' && (
+          <div class="relic-detail__notice">⚠️ 该内容存在待核实信息（AI 多维验证标记为低置信度）</div>
+        )}
+      </header>
+      <ItemGallery site="relics" itemId={data.id} title={data.name} lang={lang} />
+
+
+      <div class="relic-detail__content">
+        {sections.desc && (
+          <section><h2>{sectionLabels.desc}</h2><p>{sections.desc}</p></section>
+        )}
+        {sections.hist && (
+          <section><h2>{sectionLabels.hist}</h2><p>{sections.hist}</p></section>
+        )}
+        {sections.arch && (
+          <section><h2>{sectionLabels.arch}</h2><p>{sections.arch}</p></section>
+        )}
+        {sections.feat && (
+          <section><h2>{sectionLabels.feat}</h2><p>{sections.feat}</p></section>
+        )}
+      </div>
+
+      {data.sources && data.sources.length > 0 && (
+        <footer class="relic-detail__sources">
+          <h3>{lang === 'zh' ? '参考来源' : 'Sources'}</h3>
+          <ul>
+            {data.sources.map((s: string) => <li>{s}</li>)}
+          </ul>
+        </footer>
+      )}
+    </article>
+  </div>
+</PageLayout>
+
+<style is:global>
+  .breadcrumb { font-size: 0.8125rem; color: var(--text-secondary); margin: 1rem 0; }
+  .breadcrumb a { color: var(--accent-color); text-decoration: none; }
+  .relic-detail { max-width: 800px; margin: 0 auto; padding-bottom: 2rem; }
+  .relic-detail__header { padding: 1rem 0; border-bottom: 1px solid var(--border-color); margin-bottom: 1.5rem; }
+  .relic-detail__header h1 { font-size: 1.75rem; color: var(--text-primary); margin-bottom: 0.75rem; }
+  .relic-detail__meta { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.5rem; }
+  .meta-tag { font-size: 0.75rem; padding: 0.2rem 0.6rem; border-radius: 999px; background: var(--bg-card); border: 1px solid var(--border-color); }
+  .meta-tag.era { background: #E8F4E8; border-color: #C5E0C5; color: #2D6A2D; }
+  .meta-tag.category { background: #FEF3E2; border-color: #F0D9B5; color: #8B5A00; }
+  .meta-tag.badge { background: #FDE8E8; border-color: #F5C5C5; color: #B22222; }
+  .relic-detail__museum { font-size: 0.8125rem; color: var(--text-secondary); }
+  .relic-detail__notice { font-size: 0.75rem; color: #B22222; background: #FDE8E8; padding: 0.5rem; border-radius: 4px; margin-top: 0.5rem; }
+  .relic-detail__content section { margin-bottom: 1.5rem; }
+  .relic-detail__content h2 { font-size: 1.125rem; color: var(--text-primary); margin-bottom: 0.5rem; padding-bottom: 0.375rem; border-bottom: 2px solid var(--accent-color); display: inline-block; }
+  .relic-detail__content p { line-height: 1.8; color: var(--text-primary); font-size: 0.9375rem; }
+  .relic-detail__sources { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--border-color); }
+  .relic-detail__sources h3 { font-size: 0.875rem; color: var(--text-secondary); margin-bottom: 0.5rem; }
+  .relic-detail__sources ul { font-size: 0.75rem; color: var(--text-muted); padding-left: 1.25rem; }
+</style>

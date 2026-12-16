@@ -3,7 +3,7 @@ id: shandong-dacheng-hall-of-juye-confucian-temple
 name: "Dacheng Hall of Juye Confucian Temple"
 province: shandong
 provinceName: "Shandong Province"
-city: "HeZe City"
+city: "Heze City"
 district: "Juye County"
 category: "Ancient Architectures"
 era: "Ming Dynasty to Qing Dynasty"

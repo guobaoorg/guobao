@@ -142,7 +142,18 @@
       "description": "南宋龙泉窑青瓷双耳瓶（13世纪），个人拍摄后释出公有领域",
       "width": 500,
       "height": 854,
-      "fetchedAt": "2026-12-16"
+      "fetchedAt": "2026-12-16",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/craft/longquan-celadon/longquan-celadon-song-vase-w480.webp"
+        },
+        {
+          "width": 500,
+          "path": "public/images/craft/longquan-celadon/longquan-celadon-song-vase-w500.webp"
+        }
+      ],
+      "sha256": "3fc293775137d43e"
     },
     {
       "id": "jingdezhen-yongle-dragon-jar",
@@ -161,7 +172,14 @@
       "description": "明永乐景德镇窑青花龙纹瓶（1403–1424），日本松冈美术馆藏",
       "width": 430,
       "height": 599,
-      "fetchedAt": "2026-12-16"
+      "fetchedAt": "2026-12-16",
+      "variants": [
+        {
+          "width": 430,
+          "path": "public/images/craft/jingdezhen-porcelain/jingdezhen-yongle-dragon-jar-w430.webp"
+        }
+      ],
+      "sha256": "6ccaab9b2cb3ad3a"
     },
     {
       "id": "suzhou-embroidery-process",
@@ -180,7 +198,18 @@
       "description": "苏州顾氏刺绣工坊中艺人以传统针法绣制山水图景（实拍工艺过程）",
       "width": 800,
       "height": 600,
-      "fetchedAt": "2026-12-16"
+      "fetchedAt": "2026-12-16",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/craft/suzhou-embroidery/suzhou-embroidery-process-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/craft/suzhou-embroidery/suzhou-embroidery-process-w800.webp"
+        }
+      ],
+      "sha256": "9540a8f967127ba9"
     },
     {
       "id": "peking-opera-ma-su",
@@ -199,7 +228,18 @@
       "description": "京剧《失街亭》中马谡一角，京剧演员侯伟饰演，舞台实拍",
       "width": 500,
       "height": 628,
-      "fetchedAt": "2026-12-16"
+      "fetchedAt": "2026-12-16",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/craft/peking-opera/peking-opera-ma-su-w480.webp"
+        },
+        {
+          "width": 500,
+          "path": "public/images/craft/peking-opera/peking-opera-ma-su-w500.webp"
+        }
+      ],
+      "sha256": "a0b029ed082f119d"
     },
     {
       "id": "yixing-teapot-rom",
@@ -218,6 +258,389 @@
       "description": "清乾隆至道光年间宜兴紫砂加彩山水纹方壶（约1765–1835），加拿大多伦多皇家安大略博物馆藏",
       "width": 800,
       "height": 572,
+      "fetchedAt": "2026-12-16",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/craft/yixing-purple-clay-pottery/yixing-teapot-rom-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/craft/yixing-purple-clay-pottery/yixing-teapot-rom-w800.webp"
+        }
+      ],
+      "sha256": "44c69c88296a5332"
+    },
+    {
+      "id": "giant-panda-ocean-park",
+      "itemSite": "nature",
+      "itemId": "giant-panda",
+      "type": "photo",
+      "name": "大熊猫",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Grosser_Panda.JPG",
+      "url": "https://aka.doubaocdn.com/l/XsUjpCt0IN",
+      "localPath": "public/images/nature/giant-panda/giant-panda-ocean-park.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "author": "J. Patrick Fischer",
+      "attribution": "J. Patrick Fischer / Wikimedia Commons (CC BY-SA 3.0)",
+      "description": "大熊猫（香港海洋公园）",
+      "width": 800,
+      "height": 590,
+      "sha256": "4d8b9e6b079b5b0f",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/nature/giant-panda/giant-panda-ocean-park-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/nature/giant-panda/giant-panda-ocean-park-w800.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-16"
+    },
+    {
+      "id": "red-crowned-crane-akan-flight",
+      "itemSite": "nature",
+      "itemId": "red-crowned-crane",
+      "type": "photo",
+      "name": "red-crowned-crane",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Grus_japonensis_in_flight_at_Akan_International_Crane_Center.jpg",
+      "url": "https://aka.doubaocdn.com/l/lF7UXqTLy5",
+      "localPath": "public/images/nature/red-crowned-crane/red-crowned-crane-akan-flight.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "author": "Spaceaero2",
+      "attribution": "Spaceaero2 / Wikimedia Commons (CC BY-SA 3.0)",
+      "description": "丹顶鹤在阿寒国际鹤中心上空飞翔",
+      "width": 500,
+      "height": 750,
+      "sha256": "f27ae0567dfd22b3",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/nature/red-crowned-crane/red-crowned-crane-akan-flight-w480.webp"
+        },
+        {
+          "width": 500,
+          "path": "public/images/nature/red-crowned-crane/red-crowned-crane-akan-flight-w500.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-16"
+    },
+    {
+      "id": "crested-ibis-pair-tree",
+      "itemSite": "nature",
+      "itemId": "crested-ibis",
+      "type": "photo",
+      "name": "crested-ibis",
+      "source": "Creatures in Crisis (credit: Wikimedia Commons)",
+      "sourcePage": "https://creaturesincrisis.org/species/crested-ibis/",
+      "url": "https://aka.doubaocdn.com/l/9aSjv90pfE",
+      "localPath": "public/images/nature/crested-ibis/crested-ibis-pair-tree.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "author": "Ron Knight",
+      "attribution": "Ron Knight / Creatures in Crisis (credit: Wikimedia Commons) (CC BY 2.0)",
+      "description": "朱鹮栖息于树枝",
+      "width": 640,
+      "height": 960,
+      "sha256": "28baf54f7250efea",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/nature/crested-ibis/crested-ibis-pair-tree-w480.webp"
+        },
+        {
+          "width": 640,
+          "path": "public/images/nature/crested-ibis/crested-ibis-pair-tree-w640.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-16"
+    },
+    {
+      "id": "snow-leopard-portrait-rheintal",
+      "itemSite": "nature",
+      "itemId": "snow-leopard",
+      "type": "photo",
+      "name": "snow-leopard",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Snow_leopard_portrait.jpg",
+      "url": "https://aka.doubaocdn.com/l/2xKEf4OUoK",
+      "localPath": "public/images/nature/snow-leopard/snow-leopard-portrait-rheintal.jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "author": "Tambako The Jaguar",
+      "attribution": "Tambako The Jaguar / Wikimedia Commons (CC BY-SA 2.0)",
+      "description": "雪豹肖像",
+      "width": 636,
+      "height": 599,
+      "sha256": "682309b9a04a2b6f",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/nature/snow-leopard/snow-leopard-portrait-rheintal-w480.webp"
+        },
+        {
+          "width": 636,
+          "path": "public/images/nature/snow-leopard/snow-leopard-portrait-rheintal-w636.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-16"
+    },
+    {
+      "id": "south-china-tiger-shanghai-zoo",
+      "itemSite": "nature",
+      "itemId": "south-china-tiger",
+      "type": "photo",
+      "name": "south-china-tiger",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:2012_Suedchinesischer_Tiger.JPG",
+      "url": "https://aka.doubaocdn.com/l/DeUAsmazfl",
+      "localPath": "public/images/nature/south-china-tiger/south-china-tiger-shanghai-zoo.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "author": "J. Patrick Fischer",
+      "attribution": "J. Patrick Fischer / Wikimedia Commons (CC BY-SA 3.0)",
+      "description": "华南虎在上海动物园",
+      "width": 770,
+      "height": 600,
+      "sha256": "bfe1c9348c21a942",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/nature/south-china-tiger/south-china-tiger-shanghai-zoo-w480.webp"
+        },
+        {
+          "width": 770,
+          "path": "public/images/nature/south-china-tiger/south-china-tiger-shanghai-zoo-w770.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-16"
+    },
+    {
+      "id": "asian-elephant-kabini",
+      "itemSite": "nature",
+      "itemId": "asian-elephant",
+      "type": "photo",
+      "name": "asian-elephant",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Asiatic_Elephant_Kabini.jpg",
+      "url": "https://aka.doubaocdn.com/l/fnfGKJjb8V",
+      "localPath": "public/images/nature/asian-elephant/asian-elephant-kabini.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "author": "Sukanta.daswiki",
+      "attribution": "Sukanta.daswiki / Wikimedia Commons (CC BY-SA 4.0)",
+      "description": "亚洲象在卡比尼河岸觅食",
+      "width": 960,
+      "height": 872,
+      "sha256": "c0abbbd2c56d6959",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/nature/asian-elephant/asian-elephant-kabini-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/nature/asian-elephant/asian-elephant-kabini-w800.webp"
+        },
+        {
+          "width": 960,
+          "path": "public/images/nature/asian-elephant/asian-elephant-kabini-w960.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-16"
+    },
+    {
+      "id": "chinese-alligator-cincinnati",
+      "itemSite": "nature",
+      "itemId": "chinese-alligator",
+      "type": "photo",
+      "name": "chinese-alligator",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:ChineseAlligator15.JPG",
+      "url": "https://aka.doubaocdn.com/l/8tQEN5pILU",
+      "localPath": "public/images/nature/chinese-alligator/chinese-alligator-cincinnati.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "author": "Greg Hume",
+      "attribution": "Greg Hume / Wikimedia Commons (CC BY-SA 3.0)",
+      "description": "扬子鳄（辛辛那提动物园）",
+      "width": 960,
+      "height": 685,
+      "sha256": "c1801b0c80528100",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/nature/chinese-alligator/chinese-alligator-cincinnati-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/nature/chinese-alligator/chinese-alligator-cincinnati-w800.webp"
+        },
+        {
+          "width": 960,
+          "path": "public/images/nature/chinese-alligator/chinese-alligator-cincinnati-w960.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-16"
+    },
+    {
+      "id": "golden-snouted-monkey-shanghai",
+      "itemSite": "nature",
+      "itemId": "golden-snouted-monkey",
+      "type": "photo",
+      "name": "golden-snouted-monkey",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:2011_Rhinopithecus_roxellana.JPG",
+      "url": "https://aka.doubaocdn.com/l/CdYW6UDbdy",
+      "localPath": "public/images/nature/golden-snouted-monkey/golden-snouted-monkey-shanghai.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "author": "J. Patrick Fischer",
+      "attribution": "J. Patrick Fischer / Wikimedia Commons (CC BY-SA 3.0)",
+      "description": "川金丝猴（上海动物园）",
+      "width": 800,
+      "height": 583,
+      "sha256": "5998ee2ba13380a4",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/nature/golden-snouted-monkey/golden-snouted-monkey-shanghai-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/nature/golden-snouted-monkey/golden-snouted-monkey-shanghai-w800.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-16"
+    },
+    {
+      "id": "pere-david-deer-park",
+      "itemSite": "nature",
+      "itemId": "pere-david-s-deer",
+      "type": "photo",
+      "name": "pere-david-s-deer",
+      "source": "FaunaHub (credit: Wikimedia Commons)",
+      "sourcePage": "https://faunahub.com/endangered-animals/species/pere-davids-deer",
+      "url": "https://aka.doubaocdn.com/l/cvBRGTLHTW",
+      "localPath": "public/images/nature/pere-david-s-deer/pere-david-deer-park.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "author": "Paul Whippey",
+      "attribution": "Paul Whippey / FaunaHub (credit: Wikimedia Commons) (CC BY-SA 3.0)",
+      "description": "麋鹿",
+      "width": 384,
+      "height": 576,
+      "sha256": "1fb15d35d670553c",
+      "variants": [
+        {
+          "width": 384,
+          "path": "public/images/nature/pere-david-s-deer/pere-david-deer-park-w384.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-16"
+    },
+    {
+      "id": "qingming-shanghe-tu-bridge",
+      "itemSite": "relics",
+      "itemId": "along-the-river-during-the-qingming-festival",
+      "type": "museum",
+      "name": "along-the-river-during-the-qingming-festival",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Qingming_shanghe_tu_bridge.jpg",
+      "url": "https://aka.doubaocdn.com/l/UBP5jIneEO",
+      "localPath": "public/images/relics/along-the-river-during-the-qingming-festival/qingming-shanghe-tu-bridge.jpg",
+      "license": "Public Domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "author": "Zhang Zeduan (张择端)",
+      "attribution": "Zhang Zeduan (张择端) / Wikimedia Commons (Public Domain)",
+      "description": "《清明上河图》虹桥段",
+      "width": 960,
+      "height": 615,
+      "sha256": "7605c0ebfbb7b00e",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/along-the-river-during-the-qingming-festival/qingming-shanghe-tu-bridge-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/along-the-river-during-the-qingming-festival/qingming-shanghe-tu-bridge-w800.webp"
+        },
+        {
+          "width": 960,
+          "path": "public/images/relics/along-the-river-during-the-qingming-festival/qingming-shanghe-tu-bridge-w960.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-16"
+    },
+    {
+      "id": "bianzhong-marquis-yi-hubei-museum",
+      "itemSite": "relics",
+      "itemId": "bianzhong-chime-bells-of-marquis-yi-of-zeng",
+      "type": "museum",
+      "name": "bianzhong-chime-bells-of-marquis-yi-of-zeng",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Bianzhong.jpg",
+      "url": "https://aka.doubaocdn.com/l/Dd9v2Qsqg3",
+      "localPath": "public/images/relics/bianzhong-chime-bells-of-marquis-yi-of-zeng/bianzhong-marquis-yi-hubei-museum.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "author": "Zzjgbc",
+      "attribution": "Zzjgbc / Wikimedia Commons (CC BY-SA 3.0)",
+      "description": "曾侯乙编钟（湖北省博物馆）",
+      "width": 960,
+      "height": 554,
+      "sha256": "2f1f8f1ff1240582",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/bianzhong-chime-bells-of-marquis-yi-of-zeng/bianzhong-marquis-yi-hubei-museum-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/bianzhong-chime-bells-of-marquis-yi-of-zeng/bianzhong-marquis-yi-hubei-museum-w800.webp"
+        },
+        {
+          "width": 960,
+          "path": "public/images/relics/bianzhong-chime-bells-of-marquis-yi-of-zeng/bianzhong-marquis-yi-hubei-museum-w960.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-16"
+    },
+    {
+      "id": "galloping-horse-gansu-museum",
+      "itemSite": "relics",
+      "itemId": "bronze-galloping-horse",
+      "type": "museum",
+      "name": "bronze-galloping-horse",
+      "source": "Ancient Origins (credit: Wikimedia Commons)",
+      "sourcePage": "https://www.ancient-origins.net/news-history-archaeology/flying-horse-gansu-0016972",
+      "url": "https://aka.doubaocdn.com/l/aVOoibmaVS",
+      "localPath": "public/images/relics/bronze-galloping-horse/galloping-horse-gansu-museum.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "author": "G41rn8",
+      "attribution": "G41rn8 / Ancient Origins (credit: Wikimedia Commons) (CC BY-SA 4.0)",
+      "description": "铜奔马（甘肃武威雷台汉墓出土）",
+      "width": 610,
+      "height": 458,
+      "sha256": "cc8e21f75ead5c22",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/bronze-galloping-horse/galloping-horse-gansu-museum-w480.webp"
+        },
+        {
+          "width": 610,
+          "path": "public/images/relics/bronze-galloping-horse/galloping-horse-gansu-museum-w610.webp"
+        }
+      ],
       "fetchedAt": "2026-12-16"
     }
   ]

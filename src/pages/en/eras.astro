@@ -1,0 +1,52 @@
+---
+// 按年代浏览索引页（SEO 长尾入口）
+import { getCollection } from 'astro:content';
+import PageLayout from '../../layouts/PageLayout.astro';
+import { getLangFromUrl, useTranslations, localePath, type Lang } from '../../utils/i18n';
+import { eras, getEarliestDynasty } from '../../utils/config';
+
+const lang = getLangFromUrl(Astro.url) as Lang;
+const tr = useTranslations(lang);
+
+const collectionName = lang === 'zh' ? 'buildings-zh' : 'buildings-en';
+const allEntries = await getCollection(collectionName as any);
+
+// 按朝代分组统计
+const eraCounts = new Map<string, number>();
+for (const e of allEntries) {
+  const eraId = getEarliestDynasty(e.data.era);
+  if (eraId) eraCounts.set(eraId, (eraCounts.get(eraId) || 0) + 1);
+}
+
+const visibleEras = eras.filter((era: any) => era.timeline !== false && eraCounts.has(era.id));
+---
+
+<PageLayout lang={lang} currentPath="/eras" title={lang === 'zh' ? '按年代浏览' : 'Browse by Era'}>
+  <div class="container">
+    <header class="index-header">
+      <h1>{lang === 'zh' ? '按年代浏览' : 'Browse by Era'}</h1>
+      <p class="index-subtitle">
+        {lang === 'zh' ? '从史前到明清，按朝代探索全国重点文物保护单位。' : 'Explore national heritage sites by dynasty, from prehistory to the Ming and Qing.'}
+      </p>
+    </header>
+
+    <div class="era-grid">
+      {visibleEras.map((era: any) => (
+        <div class="era-card">
+          <div class="era-card__name">{lang === 'zh' ? era.name : era.nameEn}</div>
+          <div class="era-card__count">{eraCounts.get(era.id) || 0} {lang === 'zh' ? '处' : 'sites'}</div>
+        </div>
+      ))}
+    </div>
+  </div>
+</PageLayout>
+
+<style is:global>
+  .index-header { text-align: center; padding: 2rem 0; }
+  .index-header h1 { font-size: 1.75rem; color: var(--text-primary); margin-bottom: 0.5rem; }
+  .index-subtitle { font-size: 0.875rem; color: var(--text-secondary); max-width: 560px; margin: 0 auto; line-height: 1.7; }
+  .era-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 0.75rem; padding-bottom: 2rem; }
+  .era-card { padding: 1rem; border-radius: 8px; background: var(--bg-card); border: 1px solid var(--border-color); text-align: center; }
+  .era-card__name { font-size: 1rem; color: var(--text-primary); margin-bottom: 0.25rem; }
+  .era-card__count { font-size: 0.8125rem; color: var(--accent-color); }
+</style>

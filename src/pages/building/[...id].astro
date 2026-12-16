@@ -4,37 +4,49 @@
 import { getCollection } from 'astro:content';
 import { getLangFromUrl, useTranslations, localePath } from '../../utils/i18n';
 import PageLayout from '../../layouts/PageLayout.astro';
+import ItemGallery from '../../components/ItemGallery.astro';
 
 export async function getStaticPaths() {
-  const zhBuildings = await getCollection('buildings-zh');
-  const enBuildings = await getCollection('buildings-en');
-
-  const paths: Array<{ params: { id: string }; props: { building: any; lang: 'zh' | 'en' } }> = [];
-
-  for (const entry of zhBuildings) {
-    // entry.id 形如 "beijing/beijing-the-palace-museum"（相对 srcDir 的路径）
-    paths.push({
-      params: { id: entry.id },
-      props: { building: entry, lang: 'zh' as const },
-    });
+  const allBuildings = await getCollection('buildings-zh');
+  const nameCounts = new Map<string, number>();
+  const descCounts = new Map<string, number>();
+  for (const e of allBuildings) {
+    nameCounts.set(e.data.name, (nameCounts.get(e.data.name) || 0) + 1);
+    const raw = (e.data.sections?.desc || '').trim();
+    if (raw) descCounts.set(raw, (descCounts.get(raw) || 0) + 1);
   }
-  for (const entry of enBuildings) {
-    paths.push({
-      params: { id: `en/${entry.id}` },
-      props: { building: entry, lang: 'en' as const },
-    });
+  const taken = new Set<string>();
+  const paths: Array<{ params: { id: string }; props: { building: any; lang: 'zh' | 'en'; seoTitle: string; seoDescription: string } }> = [];
+  for (const entry of allBuildings) {
+    const d = entry.data;
+    let seoTitle = d.name;
+    if ((nameCounts.get(d.name) || 0) > 1) {
+      const loc = d.provinceName || d.city || d.district;
+      seoTitle = loc ? `${loc} · ${d.name}` : d.name;
+    }
+    if (taken.has(seoTitle)) seoTitle = `${seoTitle} · ${d.batch || entry.id.split('/').pop()}`;
+    taken.add(seoTitle);
+    const rawDesc = (d.sections?.desc || '').trim();
+    const locParts = [d.provinceName, d.city, d.district].filter(Boolean);
+    const context = `位于${locParts.join("")}，年代为${d.era || "不详"}，属${d.category || "古建筑"}，为${d.batch || "全国重点文物保护单位"}。`;
+    const isDup = (descCounts.get(rawDesc) || 0) > 1;
+    const needsContext = !rawDesc || [...rawDesc].length < 60 || isDup;
+    const seoDescription = needsContext
+      ? (isDup || !rawDesc ? `${d.name}：${context}` : `${rawDesc} ${context}`)
+      : rawDesc;
+    paths.push({ params: { id: entry.id }, props: { building: entry, lang: 'zh' as const, seoTitle, seoDescription } });
   }
   return paths;
 }
 
-const { building, lang } = Astro.props;
+const { building, lang, seoTitle, seoDescription } = Astro.props;
 const tr = useTranslations(lang);
 // Astro collection entry 结构：{ id, data, body }，sections 在 data 内
 const { data, body } = building;
 const sections = data.sections || {};
 ---
 
-<PageLayout lang={lang} title={data.name} description={sections.desc}>
+<PageLayout lang={lang} title={seoTitle || data.name} description={seoDescription || sections.desc}>
   <article class="building-detail">
     <nav class="breadcrumb">
       <a href={localePath('/', lang)}>{tr('breadcrumb.home')}</a>
@@ -60,6 +72,8 @@ const sections = data.sections || {};
         </div>
       )}
     </header>
+      <ItemGallery site="buildings" itemId={building.id} title={data.name} lang={lang} />
+
 
     <div class="building-content">
       {sections.desc && (

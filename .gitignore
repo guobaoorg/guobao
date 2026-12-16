@@ -30,3 +30,11 @@ Thumbs.db
 
 # 临时文件
 ~$*.xlsx
+# 本地构建/校验日志
+build-stage*.log
+routes*.log
+seo*.log
+verify*.log
+lighthouse-*.log
+preview.log
+reports/lighthouse-*.json

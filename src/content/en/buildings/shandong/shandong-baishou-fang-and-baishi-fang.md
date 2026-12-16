@@ -3,7 +3,7 @@ id: shandong-baishou-fang-and-baishi-fang
 name: "Baishou Fang and Baishi Fang"
 province: shandong
 provinceName: "Shandong Province"
-city: "HeZe City"
+city: "Heze City"
 district: "Shan County"
 category: "Ancient Architectures"
 era: "Qing Dynasty"

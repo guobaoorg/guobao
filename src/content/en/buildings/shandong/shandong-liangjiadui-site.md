@@ -3,7 +3,7 @@ id: shandong-liangjiadui-site
 name: "Liangjiadui Site"
 province: shandong
 provinceName: "Shandong Province"
-city: "HeZe City"
+city: "Heze City"
 district: "Cao County"
 category: "Ancient Sites"
 era: "Neolithic Age to Shang and Zhou Dynasties"

@@ -2,19 +2,32 @@
 import PageLayout from '../layouts/PageLayout.astro';
 ---
 
-<PageLayout lang="zh" currentPath="/404" title="页面未找到">
+<PageLayout lang="zh" currentPath="/404" title="页面未找到" noindex zhPath="/404.html" enPath="/en/404/">
   <div class="container not-found">
     <p class="not-found__code">404</p>
     <h1>这个页面走失了</h1>
     <p>您访问的地址不存在，或者内容已迁移。可以回到首页，或从下面的入口继续浏览。</p>
     <div class="not-found__links">
       <a href="/">首页</a>
-      <a href="/search">搜索</a>
+      <a href="/building">国保建筑</a>
       <a href="/relics">国宝文物</a>
       <a href="/nature">国宝自然</a>
-      <a href="/craft">非遗技艺</a>
+      <a href="/craft">国宝技艺</a>
       <a href="/trail">主题路线</a>
+      <a href="/search">搜索</a>
       <a href="/en/">English</a>
+    </div>
+    <div class="not-found__en" lang="en">
+      <h2>Page not found</h2>
+      <p>The page you requested does not exist or has moved. Use the links below to continue.</p>
+      <div class="not-found__links">
+        <a href="/en/">Home</a>
+        <a href="/en/building/">Heritage Sites</a>
+        <a href="/en/relics/">Relics</a>
+        <a href="/en/nature/">Nature</a>
+        <a href="/en/craft/">Craft</a>
+        <a href="/en/search/">Search</a>
+      </div>
     </div>
   </div>
 </PageLayout>
@@ -22,9 +35,11 @@ import PageLayout from '../layouts/PageLayout.astro';
 <style>
   .not-found { max-width: 680px; margin: 3rem auto; text-align: center; padding: 1.5rem; }
   .not-found__code { font-size: 4.5rem; font-weight: 800; color: var(--color-primary, #B22222); line-height: 1; margin: 0 0 1rem; }
-  .not-found h1 { font-size: 1.6rem; margin: 0 0 0.75rem; }
+  .not-found h1 { font-size: 1.6rem; margin: 0 0 .75rem; }
+  .not-found h2 { font-size: 1.15rem; margin: 1.5rem 0 .5rem; }
   .not-found p { color: var(--color-text-secondary, #666); line-height: 1.8; }
-  .not-found__links { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.6rem; margin-top: 1.5rem; }
+  .not-found__links { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.6rem; margin-top: 1.25rem; }
   .not-found__links a { padding: 0.4rem 0.9rem; border: 1px solid currentColor; border-radius: 999px; text-decoration: none; font-size: 0.9rem; }
   .not-found__links a:hover { background: var(--color-primary, #B22222); color: #fff; border-color: transparent; }
+  .not-found__en { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--border-color, #ddd); }
 </style>

@@ -1,0 +1,73 @@
+---
+// nature 自然站列表页
+import { getCollection } from 'astro:content';
+import PageLayout from '../../../layouts/PageLayout.astro';
+import { getLangFromUrl, localePath, type Lang } from '../../../utils/i18n';
+
+const lang = getLangFromUrl(Astro.url) as Lang;
+
+const collectionName = lang === 'zh' ? 'nature-zh' : 'nature-en';
+const entries = await getCollection(collectionName as any);
+
+// 按类别分组
+const catMap = new Map<string, any[]>();
+for (const e of entries) {
+  const cat = e.data.category;
+  if (!catMap.has(cat)) catMap.set(cat, []);
+  catMap.get(cat)!.push(e);
+}
+
+const published = entries.filter((e: any) => e.data.contentStatus === 'published' || e.data.contentStatus === 'verified');
+---
+
+<PageLayout lang={lang} currentPath="/nature" title={lang === 'zh' ? '国宝自然' : 'Nature'}>
+  <div class="container">
+    <header class="site-header">
+      <h1>{lang === 'zh' ? '国宝自然' : 'Nature'}</h1>
+      <p class="site-subtitle">
+        {lang === 'zh'
+          ? '大熊猫、朱鹮、雪豹……旗舰物种，国家公园，世界自然遗产，古树名木——中国的自然国宝。'
+          : 'Giant pandas, crested ibises, snow leopards… flagship species, national parks, World Natural Heritage, ancient trees.'}
+      </p>
+    </header>
+
+    {[...catMap.entries()].map(([cat, items]) => (
+        <section class="nature-section">
+          <h2>{cat}</h2>
+          <div class="nature-grid">
+            {items.map((n: any) => (
+              <a href={localePath(`/nature/${n.data.id}`, lang)} class="nature-card">
+                <div class="nature-card__name">{n.data.name}</div>
+                {n.data.nameEn && <div class="nature-card__sci">{n.data.scientificName || n.data.nameEn}</div>}
+                <div class="nature-card__meta">
+                  {n.data.protection && <span class="nature-card__protection">{n.data.protection}</span>}
+                  {n.data.iucn && <span class="nature-card__iucn">IUCN {n.data.iucn}</span>}
+                </div>
+              </a>
+            ))}
+          </div>
+        </section>
+      ))}
+  </div>
+</PageLayout>
+
+<style is:global>
+  .site-header { text-align: center; padding: 2rem 0 1rem; }
+  .site-header h1 { font-size: 1.75rem; color: var(--text-primary); margin-bottom: 0.5rem; }
+  .site-subtitle { font-size: 0.875rem; color: var(--text-secondary); max-width: 600px; margin: 0 auto; line-height: 1.7; }
+  .nature-section { margin-bottom: 2rem; }
+  .nature-section h2 { font-size: 1.25rem; color: var(--text-primary); margin-bottom: 0.75rem; padding-bottom: 0.5rem; border-bottom: 2px solid #2E7D32; display: inline-block; }
+  .nature-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 0.75rem; }
+  .nature-card {
+    display: flex; flex-direction: column; gap: 0.25rem; padding: 1rem;
+    border-radius: 8px; background: var(--bg-card); border: 1px solid var(--border-color);
+    border-left: 3px solid #2E7D32; text-decoration: none; color: inherit;
+    transition: transform 0.15s;
+  }
+  .nature-card:hover { transform: translateY(-2px); }
+  .nature-card__name { font-size: 1rem; font-weight: 700; color: var(--text-primary); }
+  .nature-card__sci { font-size: 0.6875rem; color: var(--text-muted); font-style: italic; }
+  .nature-card__meta { display: flex; flex-wrap: wrap; gap: 0.375rem; font-size: 0.6875rem; }
+  .nature-card__protection { color: #B22222; background: #FDE8E8; padding: 0.1rem 0.4rem; border-radius: 999px; }
+  .nature-card__iucn { color: #8B5A00; background: #FEF3E2; padding: 0.1rem 0.4rem; border-radius: 999px; }
+</style>

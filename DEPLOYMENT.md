@@ -62,15 +62,34 @@ job: deploy-test（仅 test，needs build）
 
 ## 4. 本地构建与校验
 
-```bash
-cd C:/Users/yuyan/Desktop/guobao
-npm run build                 # 全量构建（prebuild + astro build，13150 页）
+```powershell
+cd C:\Users\yuyan\Desktop\guobao
+npm run build                 # 全量构建（prebuild + astro build，约 13400+ 页，5–7 分钟）
 npm run verify:migration      # 迁移一致性 + id 坐标对齐
 npm run verify:content        # 全量内容审计（写 reports/content-audit.md / .json）
-node scripts/verify-content.mjs --gate   # 质量门：published 必须全部 pass
-# 本地静态预览：
-cd dist && python -m http.server 4321 --bind 127.0.0.1
+npm run verify:content:gate   # 质量门：published 必须全部 pass
+npm run verify:trails         # 43 对中英主题路线校验
+npm run verify:images         # 图片 manifest / 许可 / 文件 / 变体校验
+npm run verify:routes         # 全站路由 / 内链 / hreflang / sitemap / 搜索索引（64 线程，约 5 秒）
+npm run verify:seo            # 标题 / 描述去重与长度 / OG / Twitter / JSON-LD
+npm run verify:all            # 以上校验串行执行
 ```
+
+### 性能基线（按需运行）
+
+```powershell
+# 先在另一个终端启动本地预览（dist 静态站点）
+npm run preview -- --host 127.0.0.1 --port 4321
+
+# Lighthouse 移动端基线（不写入 package.json 依赖，使用 npx 缓存）
+npx --yes lighthouse@13.8.0 http://127.0.0.1:4321/ `
+  --chrome-path="C:\Program Files (x86)\Google\Chrome\Application\chrome.exe" `
+  --chrome-flags="--headless=new --no-sandbox --disable-gpu" `
+  --only-categories=performance,accessibility,best-practices,seo `
+  --output=json --output-path=reports/lighthouse-home-zh.json --quiet
+```
+
+目标：首页/列表/详情移动端 Performance ≥ 85、Accessibility ≥ 95、Best Practices ≥ 95、SEO = 100；`/map/`、`/search/` 等重交互页单独记录基线并避免显著回退。
 
 ---
 

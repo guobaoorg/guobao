@@ -1,0 +1,89 @@
+---
+// 路线列表页（足迹）
+import { getCollection } from 'astro:content';
+import PageLayout from '../../../layouts/PageLayout.astro';
+import { getLangFromUrl, useTranslations, localePath, type Lang } from '../../../utils/i18n';
+
+const lang = getLangFromUrl(Astro.url) as Lang;
+const tr = useTranslations(lang);
+
+const collectionName = lang === 'zh' ? 'trails-zh' : 'trails-en';
+const entries = await getCollection(collectionName as any);
+
+const trails = entries
+  .map((e: any) => ({
+    id: e.data.id,
+    title: e.data.title,
+    subtitle: e.data.subtitle || '',
+    type: e.data.type,
+    icon: e.data.icon,
+    color: e.data.color,
+    description: e.data.description,
+    stopCount: e.data.stopCount,
+  }))
+  .sort((a, b) => b.stopCount - a.stopCount);
+
+const typeLabels: Record<string, [string, string]> = {
+  journal: ['游记', 'Journal'],
+  novel: ['小说', 'Novel'],
+  drama: ['戏剧', 'Drama'],
+  history: ['历史', 'History'],
+  game: ['游戏', 'Game'],
+  cross: ['跨省', 'Cross'],
+};
+---
+
+<PageLayout lang={lang} currentPath="/trail" title={tr('nav.trail')}>
+  <div class="container">
+    <header class="trail-header">
+      <h1>{lang === 'zh' ? '足迹路线' : 'Heritage Trails'}</h1>
+      <p class="trail-subtitle">
+        {lang === 'zh'
+          ? '沿着古人的足迹，重走文化之路——跟着游记、小说、历史路线探索全国重点文物保护单位。'
+          : 'Follow the footsteps of the ancients — explore national heritage sites through journals, novels, and historical routes.'}
+      </p>
+    </header>
+
+    <div class="trail-grid">
+      {trails.map((trail) => (
+        <a href={localePath(`/trail/${trail.id}`, lang)} class="trail-card" style="--trail-color:{trail.color};">
+          <div class="trail-card__icon">{trail.icon}</div>
+          <div class="trail-card__body">
+            <div class="trail-card__title-row">
+              <h3 class="trail-card__title">{trail.title}</h3>
+              <span class="trail-card__type">{(typeLabels[trail.type] || [trail.type, trail.type])[lang === 'zh' ? 0 : 1]}</span>
+            </div>
+            {trail.subtitle && <p class="trail-card__subtitle">{trail.subtitle}</p>}
+            <p class="trail-card__desc">{trail.description.slice(0, 80)}{trail.description.length > 80 ? '…' : ''}</p>
+            <div class="trail-card__meta">📍 {trail.stopCount} {lang === 'zh' ? '站' : 'stops'}</div>
+          </div>
+        </a>
+      ))}
+    </div>
+  </div>
+</PageLayout>
+
+<style is:global>
+  .trail-header { text-align: center; padding: 2rem 0; }
+  .trail-header h1 { font-size: 1.75rem; color: var(--text-primary); margin-bottom: 0.5rem; }
+  .trail-subtitle { font-size: 0.875rem; color: var(--text-secondary); max-width: 600px; margin: 0 auto; line-height: 1.7; }
+  .trail-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1rem; padding-bottom: 2rem; }
+  .trail-card {
+    display: flex; gap: 1rem; padding: 1.25rem; border-radius: 12px;
+    background: var(--bg-card); border: 1px solid var(--border-color);
+    border-left: 4px solid var(--trail-color, #B22222);
+    text-decoration: none; color: inherit; transition: transform 0.15s, box-shadow 0.15s;
+  }
+  .trail-card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
+  .trail-card__icon { font-size: 2rem; }
+  .trail-card__body { flex: 1; }
+  .trail-card__title-row { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.25rem; }
+  .trail-card__title { font-size: 1.0625rem; color: var(--text-primary); margin: 0; }
+  .trail-card__type {
+    font-size: 0.6875rem; padding: 0.1rem 0.5rem; border-radius: 999px;
+    background: var(--accent-light, #FDE8E8); color: var(--accent-color);
+  }
+  .trail-card__subtitle { font-size: 0.75rem; color: var(--text-secondary); margin: 0 0 0.5rem; }
+  .trail-card__desc { font-size: 0.8125rem; color: var(--text-secondary); line-height: 1.5; margin: 0 0 0.5rem; }
+  .trail-card__meta { font-size: 0.75rem; color: var(--accent-color); }
+</style>

@@ -1,0 +1,27 @@
+[
+  {
+    "file": "/og/og-default.png",
+    "accent": "#9B1B1B",
+    "title": "国宝地图"
+  },
+  {
+    "file": "/og/og-building.png",
+    "accent": "#8C4A2F",
+    "title": "国保建筑"
+  },
+  {
+    "file": "/og/og-relics.png",
+    "accent": "#A67C00",
+    "title": "国宝文物"
+  },
+  {
+    "file": "/og/og-nature.png",
+    "accent": "#2E6B4F",
+    "title": "国宝自然"
+  },
+  {
+    "file": "/og/og-craft.png",
+    "accent": "#6A3D9A",
+    "title": "国宝技艺"
+  }
+]

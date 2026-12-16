@@ -1,0 +1,79 @@
+---
+// craft 非遗详情页
+import { getCollection } from 'astro:content';
+import PageLayout from '../../../layouts/PageLayout.astro';
+import ItemGallery from '../../../components/ItemGallery.astro';
+import { getLangFromUrl, localePath, type Lang } from '../../../utils/i18n';
+
+export async function getStaticPaths() {
+  const en = await getCollection('craft-en');
+  const paths: Array<{ params: { id: string }; props: { item: any; lang: 'zh' | 'en' } }> = [];
+  for (const e of en) paths.push({ params: { id: e.data.id }, props: { item: e, lang: 'en' } });
+  return paths;
+}
+
+const { item, lang } = Astro.props;
+const { data } = item;
+const sections = data.sections || {};
+
+const sectionLabels = lang === 'zh'
+  ? { desc: '简介', hist: '历史渊源', arch: '技艺流程', feat: '文化价值' }
+  : { desc: 'Introduction', hist: 'History', arch: 'Technique', feat: 'Cultural Value' };
+---
+
+<PageLayout lang={lang} currentPath="/craft" title={data.name}>
+  <div class="container">
+    <nav class="breadcrumb">
+      <a href={localePath('/', lang)}>🏠</a>
+      <span>›</span>
+      <a href={localePath('/craft', lang)}>{lang === 'zh' ? '国宝技艺' : 'Craft'}</a>
+      <span>›</span>
+      <span>{data.name}</span>
+    </nav>
+
+    <article class="craft-detail">
+      <header class="craft-detail__header">
+        <h1>{data.name}</h1>
+        <div class="craft-detail__meta">
+          <span class="meta-tag category">{data.category}</span>
+          {data.subCategory && <span class="meta-tag sub">{data.subCategory}</span>}
+          <span class="meta-tag level">{data.level}</span>
+          {data.batch && <span class="meta-tag batch">{data.batch}</span>}
+          {data.origin && <span class="meta-tag origin">📍 {data.origin}</span>}
+        </div>
+        {data.inheritor && (
+          <div class="craft-detail__inheritor">
+            {lang === 'zh' ? '代表性传承人' : 'Representative Inheritor'}：{data.inheritor}
+          </div>
+        )}
+      </header>
+
+      <ItemGallery site="craft" itemId={data.id} title={data.name} lang={lang} />
+
+
+      <div class="craft-detail__content">
+        {sections.desc && <section><h2>{sectionLabels.desc}</h2><p>{sections.desc}</p></section>}
+        {sections.hist && <section><h2>{sectionLabels.hist}</h2><p>{sections.hist}</p></section>}
+        {sections.arch && <section><h2>{sectionLabels.arch}</h2><p>{sections.arch}</p></section>}
+        {sections.feat && <section><h2>{sectionLabels.feat}</h2><p>{sections.feat}</p></section>}
+      </div>
+    </article>
+  </div>
+</PageLayout>
+
+<style is:global>
+  .breadcrumb { font-size: 0.8125rem; color: var(--text-secondary); margin: 1rem 0; }
+  .breadcrumb a { color: #6A1B9A; text-decoration: none; }
+  .craft-detail { max-width: 800px; margin: 0 auto; padding-bottom: 2rem; }
+  .craft-detail__header { padding: 1rem 0; border-bottom: 1px solid var(--border-color); margin-bottom: 1.5rem; }
+  .craft-detail__header h1 { font-size: 1.75rem; color: var(--text-primary); margin-bottom: 0.75rem; }
+  .craft-detail__meta { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.5rem; }
+  .meta-tag { font-size: 0.75rem; padding: 0.2rem 0.6rem; border-radius: 999px; background: var(--bg-card); border: 1px solid var(--border-color); }
+  .meta-tag.category { background: #F3E5F5; border-color: #E1BEE7; color: #6A1B9A; }
+  .meta-tag.level { background: #E8F4E8; border-color: #C5E0C5; color: #2D6A2D; }
+  .craft-detail__gallery { margin-bottom: 1.5rem; max-width: 560px; }
+  .craft-detail__inheritor { font-size: 0.8125rem; color: var(--text-secondary); }
+  .craft-detail__content section { margin-bottom: 1.5rem; }
+  .craft-detail__content h2 { font-size: 1.125rem; color: var(--text-primary); margin-bottom: 0.5rem; padding-bottom: 0.375rem; border-bottom: 2px solid #6A1B9A; display: inline-block; }
+  .craft-detail__content p { line-height: 1.8; color: var(--text-primary); font-size: 0.9375rem; }
+</style>

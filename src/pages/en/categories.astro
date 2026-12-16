@@ -1,0 +1,57 @@
+---
+// 按类别浏览索引页（SEO 长尾入口）
+import { getCollection } from 'astro:content';
+import PageLayout from '../../layouts/PageLayout.astro';
+import { getLangFromUrl, useTranslations, localePath, type Lang } from '../../utils/i18n';
+import { buildingCategories } from '../../utils/config';
+
+const lang = getLangFromUrl(Astro.url) as Lang;
+const tr = useTranslations(lang);
+
+const collectionName = lang === 'zh' ? 'buildings-zh' : 'buildings-en';
+const allEntries = await getCollection(collectionName as any);
+
+// 按类别分组统计
+const catCounts = new Map<string, number>();
+for (const e of allEntries) {
+  catCounts.set(e.data.category, (catCounts.get(e.data.category) || 0) + 1);
+}
+
+const categories = [...catCounts.entries()].sort((a, b) => b[1] - a[1]);
+---
+
+<PageLayout lang={lang} currentPath="/categories" title={lang === 'zh' ? '按类别浏览' : 'Browse by Category'}>
+  <div class="container">
+    <header class="index-header">
+      <h1>{lang === 'zh' ? '按类别浏览' : 'Browse by Category'}</h1>
+      <p class="index-subtitle">
+        {lang === 'zh' ? '古建筑、古遗址、石窟寺、近现代史迹……按类别探索全国重点文物保护单位。' : 'Ancient architectures, sites, grottoes, modern heritage… explore by category.'}
+      </p>
+    </header>
+
+    <div class="cat-grid">
+      {categories.map(([cat, count]) => {
+        const catConfig = Object.values(buildingCategories).find((c: any) => c.name === cat || c.nameEn === cat);
+        const icon = catConfig?.icon || '🏛️';
+        return (
+          <div class="cat-card">
+            <div class="cat-card__icon">{icon}</div>
+            <div class="cat-card__name">{cat}</div>
+            <div class="cat-card__count">{count} {lang === 'zh' ? '处' : 'sites'}</div>
+          </div>
+        );
+      })}
+    </div>
+  </div>
+</PageLayout>
+
+<style is:global>
+  .index-header { text-align: center; padding: 2rem 0; }
+  .index-header h1 { font-size: 1.75rem; color: var(--text-primary); margin-bottom: 0.5rem; }
+  .index-subtitle { font-size: 0.875rem; color: var(--text-secondary); max-width: 560px; margin: 0 auto; line-height: 1.7; }
+  .cat-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 0.75rem; padding-bottom: 2rem; }
+  .cat-card { padding: 1.25rem 1rem; border-radius: 8px; background: var(--bg-card); border: 1px solid var(--border-color); text-align: center; }
+  .cat-card__icon { font-size: 1.75rem; margin-bottom: 0.5rem; }
+  .cat-card__name { font-size: 0.9375rem; color: var(--text-primary); margin-bottom: 0.25rem; }
+  .cat-card__count { font-size: 0.8125rem; color: var(--accent-color); }
+</style>

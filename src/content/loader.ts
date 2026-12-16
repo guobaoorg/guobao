@@ -134,8 +134,6 @@ export function heritageLoader(): Loader {
             filePath,
           });
 
-          // 调试：打印校验后的数据键
-          logger.info(`[${collection}] ${id} → data keys: ${Object.keys(validated).join(',')} | sections keys: ${validated.sections ? Object.keys(validated.sections).join(',') : 'NONE'}`);
 
           // 写入 store（DataEntry: id + data + filePath + body + digest）
           store.set({

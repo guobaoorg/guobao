@@ -1,0 +1,54 @@
+---
+// 详情页统一「图片与出处」区块：响应式 WebP、署名、许可、来源；无已核验图片时明确标注待补
+import ImageWithAttribution from './ImageWithAttribution.astro';
+import manifest from '../../data/image-manifest.json';
+
+interface Props {
+  site: 'craft' | 'relics' | 'nature' | 'buildings';
+  itemId: string;
+  title: string;
+  lang?: 'zh' | 'en';
+}
+const { site, itemId, title, lang = 'zh' } = Astro.props;
+const images = ((manifest as any).images || []).filter(
+  (im: any) => im.itemSite === site && im.itemId === itemId
+);
+---
+
+<section class="item-gallery" aria-label={lang === 'zh' ? '图片与出处' : 'Images and sources'}>
+  <h2 class="item-gallery__title">{lang === 'zh' ? '图片与出处' : 'Images & Sources'}</h2>
+  {images.length > 0 ? (
+    <div class="item-gallery__grid">
+      {images.map((img: any) => (
+        <ImageWithAttribution
+          src={img.localPath}
+          variants={img.variants || []}
+          alt={`${title} — ${img.description || ''}`}
+          attribution={img.attribution}
+          author={img.author}
+          license={img.license}
+          licenseUrl={img.licenseUrl}
+          sourcePage={img.sourcePage}
+          description={lang === 'zh' ? img.description : (img.descriptionEn || img.description)}
+          width={img.width}
+          height={img.height}
+          aiLabel={img.type === 'ai'}
+          loading="eager"
+        />
+      ))}
+    </div>
+  ) : (
+    <p class="item-gallery__pending">
+      {lang === 'zh'
+        ? '本条目暂无可免费商用的已核验实拍图，图片正按许可逐批补充；不收版权不明或 AI 冒充实景的图片。'
+        : 'No licence-verified, freely reusable photograph is available for this entry yet. Images are being added in reviewed batches only; unclear licences and AI imitations are not used.'}
+    </p>
+  )}
+</section>
+
+<style is:global>
+  .item-gallery { margin: 1.25rem 0 1.75rem; padding: 1rem 1.1rem; border: 1px solid var(--border-color); border-radius: 10px; background: var(--bg-card); }
+  .item-gallery__title { font-size: 1rem; margin: 0 0 0.75rem; color: var(--text-primary); }
+  .item-gallery__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; }
+  .item-gallery__pending { font-size: 0.8125rem; color: var(--text-secondary); line-height: 1.7; margin: 0; }
+</style>

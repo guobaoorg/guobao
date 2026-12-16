@@ -3,7 +3,7 @@ id: shandong-jinshan-han-tomb-group
 name: "Jinshan Han Tomb Group"
 province: shandong
 provinceName: "Shandong Province"
-city: "HeZe City"
+city: "Heze City"
 district: "Juye County"
 category: "Ancient Tombs"
 era: "Western Han Dynasty"

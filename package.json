@@ -18,7 +18,15 @@
     "geo:inject": "node scripts/inject-geo-key.mjs",
     "gen:samples": "node scripts/gen-samples.mjs",
     "verify:migration": "node scripts/verify-migration.mjs",
-    "verify:content": "node scripts/verify-content.mjs"
+    "verify:content": "node scripts/verify-content.mjs",
+    "verify:content:gate": "node scripts/verify-content.mjs --gate",
+    "verify:routes": "node scripts/verify-routes.mjs",
+    "verify:images": "node scripts/verify-images.mjs",
+    "verify:all": "node scripts/verify-migration.mjs && node scripts/verify-content.mjs --gate && node scripts/verify-trails.mjs && node scripts/verify-images.mjs && node scripts/verify-routes.mjs && node scripts/verify-seo.mjs",
+    "verify:trails": "node scripts/verify-trails.mjs",
+    "images:optimize": "node scripts/optimize-images.mjs",
+    "images:ingest": "node scripts/ingest-image.mjs",
+    "verify:seo": "node scripts/verify-seo.mjs"
   },
   "dependencies": {
     "@msgpack/msgpack": "^3.1.3",

@@ -119,7 +119,7 @@ The northern starting point of the Grand Canal is in Beijing. During the Yuan dy
 
 Traveling east along the canal from Tongzhou, you enter the North Canal section of Tianjin. Tianjin prospered because of the canal. The Sancha River Mouth is the confluence of the North and South Canals and the Haihe River. Since ancient times, "At dawn at Sancha Mouth, ten thousand boats gather mast to mast." The prosperity of grain transport directly gave birth to this northern commercial hub.
 
-- [Beijing-Hangzhou Grand Canal](#building-jiangsu-jiangsu_suzhou) （jiangsu/jiangsu_suzhou）
+- [Beijing-Hangzhou Grand Canal](#building-jiangsu-jiangsu_suzhou) （jiangsu/jiangsu_suzhou）
 
 #### Stop 2: Shandong — Crossing the Yellow River
 
@@ -139,7 +139,7 @@ Yangzhou is the most brilliant pearl on the Grand Canal. In the Tang dynasty, Ya
 
 The Suzhou section of the canal features ancient city, gardens, water alleys, and stone bridges in harmonious interplay. Suzhou's classical gardens are masterpieces of canal civilization—the Humble Administrator's Garden, Lingering Garden, Master of the Nets Garden, and other World Heritage sites are all artistic treasures nurtured by the canal.
 
-- [Beijing-Hangzhou Grand Canal](#building-jiangsu-jiangsu_suzhou) （jiangsu/jiangsu_suzhou）
+- [Beijing-Hangzhou Grand Canal](#building-jiangsu-jiangsu_suzhou) （jiangsu/jiangsu_suzhou）
 
 #### Stop 4: Zhejiang — The Canal's Terminus
 
@@ -147,7 +147,7 @@ The southern terminus of the Grand Canal is at Hangzhou. The East Zhejiang Canal
 
 Hangzhou's Gongchen Bridge is the iconic structure at the southern end of the Beijing-Hangzhou Grand Canal. First built in the 4th year of Chongzhen (1631), it is the tallest and longest stone arch bridge among Hangzhou's ancient bridges. Blue waters flow gently beneath the bridge, while pedestrians pass in an endless stream above. The thousand-year canal's terminus here dissolves into the gentleness of the Jiangnan water towns.
 
-- [Beijing-Hangzhou Grand Canal](#building-jiangsu-jiangsu_suzhou) （jiangsu/jiangsu_suzhou）
+- [Beijing-Hangzhou Grand Canal](#building-jiangsu-jiangsu_suzhou) （jiangsu/jiangsu_suzhou）
 
 ## Qin Zhidao Site
 

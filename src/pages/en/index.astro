@@ -1,0 +1,281 @@
+---
+// ============================================================
+// 主站首页 · 聚合门户（多角度串联：主题分站 + 足迹路线 + 地图 + 搜索 + 浏览维度）
+// ============================================================
+import { getCollection } from 'astro:content';
+import PageLayout from '../../layouts/PageLayout.astro';
+import { t, localePath, type Lang } from '../../utils/i18n';
+import { getLangFromUrl, useTranslations } from '../../utils/i18n';
+
+const lang = getLangFromUrl(Astro.url) as Lang;
+const tr = useTranslations(lang);
+
+// 四大主题分站入口
+const portals = [
+  { key: 'sites', icon: '🏛️', url: '/building', color: '#B22222', external: false },
+  { key: 'relics', icon: '🏺', url: '/relics', color: '#8B4513', external: false },
+  { key: 'nature', icon: '🌿', url: '/nature', color: '#2E7D32', external: false },
+  { key: 'craft', icon: '🎭', url: '/craft', color: '#6A1B9A', external: false },
+];
+
+// 足迹路线精选（取站点数最多的前 6 条）
+const trailCollection = lang === 'zh' ? 'trails-zh' : 'trails-en';
+const trailEntries = await getCollection(trailCollection as any);
+const featuredTrails = trailEntries
+  .map((e: any) => ({
+    id: e.data.id,
+    title: e.data.title,
+    icon: e.data.icon,
+    color: e.data.color,
+    stopCount: e.data.stopCount,
+    description: e.data.description,
+  }))
+  .sort((a, b) => b.stopCount - a.stopCount)
+  .slice(0, 6);
+
+// 统计总览
+const buildingCollection = lang === 'zh' ? 'buildings-zh' : 'buildings-en';
+const buildingEntries = await getCollection(buildingCollection as any);
+const totalBuildings = buildingEntries.length;
+const provinceSet = new Set(buildingEntries.map((e: any) => e.data.province));
+const totalProvinces = provinceSet.size;
+
+// 首页地图数据（四主题，紧凑模式）
+const relicsEntries = await getCollection((lang === 'zh' ? 'relics-zh' : 'relics-en') as any);
+const natureEntries = await getCollection((lang === 'zh' ? 'nature-zh' : 'nature-en') as any);
+const craftEntries = await getCollection((lang === 'zh' ? 'craft-zh' : 'craft-en') as any);
+
+const homeMapData = {
+  buildings: buildingEntries.map((e: any) => ({ id: e.data.id, name: e.data.name, nameEn: e.data.name, era: e.data.era, category: e.data.category, province: e.data.province })),
+  relics: relicsEntries.map((e: any) => ({ id: e.data.id, name: e.data.name, nameEn: e.data.nameEn || e.data.name, category: e.data.category })),
+  nature: natureEntries.map((e: any) => ({ id: e.data.id, name: e.data.name, nameEn: e.data.nameEn || e.data.name, category: e.data.category })),
+  craft: craftEntries.map((e: any) => ({ id: e.data.id, name: e.data.name, nameEn: e.data.name, category: e.data.category })),
+};
+---
+
+<PageLayout lang={lang} currentPath="/">
+  <div class="container">
+    {/* Hero 区 */}
+    <section class="hero">
+      <h1 class="hero__title">🐲 {t('site.name', lang)}</h1>
+      <p class="hero__slogan">{t('site.slogan', lang)}</p>
+      <p class="hero__desc">{t('meta.description', lang)}</p>
+      <div class="hero__actions">
+        <a href={localePath('/map', lang)} class="hero__btn hero__btn--primary">🗺️ {t('nav.map', lang)}</a>
+        <a href={localePath('/search', lang)} class="hero__btn">🔍 {t('nav.search', lang)}</a>
+      </div>
+      <div class="hero__stats">
+        <div class="hero__stat">
+          <span class="hero__stat-num">{totalBuildings}</span>
+          <span class="hero__stat-label">{lang === 'zh' ? '处国保单位' : 'heritage sites'}</span>
+        </div>
+        <div class="hero__stat">
+          <span class="hero__stat-num">{totalProvinces}</span>
+          <span class="hero__stat-label">{lang === 'zh' ? '个省级行政区' : 'provinces'}</span>
+        </div>
+        <div class="hero__stat">
+          <span class="hero__stat-num">{trailEntries.length}</span>
+          <span class="hero__stat-label">{lang === 'zh' ? '条足迹路线' : 'trails'}</span>
+        </div>
+      </div>
+    </section>
+
+    {/* 首页地图（多主题图层，紧凑模式） */}
+    <section class="home-map">
+      <h2 class="section-title">
+        <span class="section-icon">🗺️</span>
+        {lang === 'zh' ? '国宝地图' : 'Heritage Map'}
+        <a href={localePath('/map', lang)} class="section-more">{lang === 'zh' ? '展开地图 →' : 'Full Map →'}</a>
+      </h2>
+      <div
+        id="homeMapIsland"
+        class="home-map__island"
+        data-lang={lang}
+        data-map={JSON.stringify(homeMapData)}
+      ></div>
+    </section>
+
+    {/* 四大主题分站入口 */}
+    <section class="portals">
+      <h2 class="section-title">
+        <span class="section-icon">🏛️</span>
+        {lang === 'zh' ? '四大主题' : 'Four Themes'}
+      </h2>
+      <div class="portals__grid">
+        {portals.map((p) => (
+          <a href={p.external ? p.url : localePath(p.url, lang)} class="portal-card" style={`border-left-color: ${p.color}`}>
+            <div class="portal-card__icon" style={`background: ${p.color}15; color: ${p.color}`}>{p.icon}</div>
+            <div class="portal-card__body">
+              <h3 class="portal-card__title">{t(`portals.${p.key}`, lang)}</h3>
+              <p class="portal-card__desc">{t(`portals.${p.key}Desc`, lang)}</p>
+            </div>
+          </a>
+        ))}
+      </div>
+    </section>
+
+    {/* 足迹路线精选（原 trail 内容移入首页） */}
+    {featuredTrails.length > 0 && (
+      <section class="trails">
+        <h2 class="section-title">
+          <span class="section-icon">👣</span>
+          {lang === 'zh' ? '足迹路线' : 'Heritage Trails'}
+          <a href={localePath('/trail', lang)} class="section-more">{lang === 'zh' ? '全部 →' : 'All →'}</a>
+        </h2>
+        <div class="trails__grid">
+          {featuredTrails.map((trail) => (
+            <a href={localePath(`/trail/${trail.id}`, lang)} class="trail-card" style={`--trail-color: ${trail.color}`}>
+              <div class="trail-card__icon">{trail.icon}</div>
+              <div class="trail-card__body">
+                <h3 class="trail-card__title">{trail.title}</h3>
+                <p class="trail-card__desc">{trail.description.slice(0, 60)}{trail.description.length > 60 ? '…' : ''}</p>
+                <div class="trail-card__meta">📍 {trail.stopCount} {lang === 'zh' ? '站' : 'stops'}</div>
+              </div>
+            </a>
+          ))}
+        </div>
+      </section>
+    )}
+
+    {/* 浏览维度入口 */}
+    <section class="browse">
+      <h2 class="section-title">
+        <span class="section-icon">🧭</span>
+        {lang === 'zh' ? '探索方式' : 'Ways to Explore'}
+      </h2>
+      <div class="browse__grid">
+        <a href={localePath('/map', lang)} class="browse-card">
+          <span class="browse-card__icon">🗺️</span>
+          <span class="browse-card__title">{lang === 'zh' ? '地图浏览' : 'Map'}</span>
+          <span class="browse-card__desc">{lang === 'zh' ? '交互式地图，按朝代/类别筛选' : 'Interactive map with era/category filters'}</span>
+        </a>
+        <a href={localePath('/eras', lang)} class="browse-card">
+          <span class="browse-card__icon">📅</span>
+          <span class="browse-card__title">{lang === 'zh' ? '按年代' : 'By Era'}</span>
+          <span class="browse-card__desc">{lang === 'zh' ? '从史前到明清按朝代探索' : 'Explore by dynasty'}</span>
+        </a>
+        <a href={localePath('/categories', lang)} class="browse-card">
+          <span class="browse-card__icon">🏷️</span>
+          <span class="browse-card__title">{lang === 'zh' ? '按类别' : 'By Category'}</span>
+          <span class="browse-card__desc">{lang === 'zh' ? '古建筑/遗址/石窟寺等' : 'Architecture, sites, grottoes'}</span>
+        </a>
+        <a href={localePath('/search', lang)} class="browse-card">
+          <span class="browse-card__icon">🔍</span>
+          <span class="browse-card__title">{lang === 'zh' ? '搜索' : 'Search'}</span>
+          <span class="browse-card__desc">{lang === 'zh' ? '按名称/年代/标签查找' : 'Search by name, era, tags'}</span>
+        </a>
+      </div>
+    </section>
+  </div>
+</PageLayout>
+
+<script>
+  const container = document.getElementById('homeMapIsland') as HTMLElement | null;
+  if (container) {
+    let started = false;
+    const startMap = async () => {
+      if (started) return;
+      started = true;
+      try {
+        const { initMapIsland } = await import('../../islands/map');
+        const lang = (container.dataset.lang === 'en' ? 'en' : 'zh') as 'zh' | 'en';
+        const data = JSON.parse(container.dataset.map || '{}');
+        initMapIsland(container, {
+          buildings: data.buildings || [],
+          relics: data.relics || [],
+          nature: data.nature || [],
+          craft: data.craft || [],
+          lang,
+          compact: true,
+        });
+      } catch (error) {
+        started = false;
+        console.error(error);
+      }
+    };
+    const requestMapStart = () => {
+      if (started) return;
+      if (document.readyState === 'complete' && performance.now() > 2500) {
+        void startMap();
+        return;
+      }
+      const run = () => setTimeout(() => { void startMap(); }, 1200);
+      if (document.readyState === 'complete') run();
+      else window.addEventListener('load', run, { once: true });
+    };
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver((entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) {
+          observer.disconnect();
+          requestMapStart();
+        }
+      }, { rootMargin: '120px 0px' });
+      observer.observe(container);
+    } else {
+      requestMapStart();
+    }
+  }
+</script>
+
+<style is:global>
+  .home-map { margin-top: 2rem; }
+  .home-map__island {
+    width: 100%;
+    height: 55vh;
+    min-height: 320px;
+    max-height: 560px;
+    border-radius: var(--radius);
+    overflow: hidden;
+    border: 1px solid var(--border-light);
+    box-shadow: var(--shadow-md);
+    background: var(--bg-card, #f5f2ea);
+  }
+  .home-map__island .map-page { height: 100%; }
+  .home-map__island .map__themes { padding: 0.5rem 0.6rem; }
+  .home-map__island .map__theme-btn { padding: 0.3rem 0.7rem; font-size: 0.75rem; }
+</style>
+
+<style>
+  .hero { text-align: center; padding: 2.5rem 1rem 2rem; }
+  .hero__title { font-size: 2rem; font-weight: 800; color: var(--text-primary); margin: 0 0 0.5rem; }
+  .hero__slogan { font-size: 1rem; color: var(--accent-color); margin: 0 0 0.75rem; font-weight: 600; }
+  .hero__desc { font-size: 0.875rem; color: var(--text-secondary); max-width: 640px; margin: 0 auto 1.25rem; line-height: 1.7; }
+  .hero__actions { display: flex; gap: 0.625rem; justify-content: center; flex-wrap: wrap; margin-bottom: 1.5rem; }
+  .hero__btn { display: inline-flex; align-items: center; gap: 0.375rem; padding: 0.5rem 1.25rem; border: 1px solid var(--border-color); border-radius: var(--radius-full); color: var(--text-secondary); font-size: 0.875rem; background: var(--bg-card); transition: var(--transition-fast); }
+  .hero__btn:hover { border-color: var(--accent-color); color: var(--accent-color); }
+  .hero__btn--primary { background: var(--accent-color); border-color: var(--accent-color); color: #fff; }
+  .hero__btn--primary:hover { background: var(--accent-hover); border-color: var(--accent-hover); color: #fff; }
+  .hero__stats { display: flex; gap: 2rem; justify-content: center; flex-wrap: wrap; }
+  .hero__stat { display: flex; flex-direction: column; align-items: center; }
+  .hero__stat-num { font-size: 1.5rem; font-weight: 800; color: var(--accent-color); }
+  .hero__stat-label { font-size: 0.75rem; color: var(--text-secondary); }
+
+  .portals, .trails, .browse { margin-top: 2rem; }
+  .section-title { font-size: 1.25rem; font-weight: 700; color: var(--text-primary); margin: 0 0 1rem; display: flex; align-items: center; gap: 0.5rem; }
+  .section-icon { font-size: 1.25rem; }
+  .section-more { margin-left: auto; font-size: 0.8125rem; font-weight: 400; color: var(--accent-color); text-decoration: none; }
+
+  .portals__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 0.75rem; }
+  .portal-card { display: flex; align-items: flex-start; gap: 0.75rem; background: var(--bg-card); border: 1px solid var(--border-light); border-left: 3px solid var(--accent-color); border-radius: var(--radius); padding: 0.875rem; transition: var(--transition); }
+  .portal-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+  .portal-card__icon { width: 2.75rem; height: 2.75rem; border-radius: var(--radius); display: flex; align-items: center; justify-content: center; font-size: 1.375rem; flex-shrink: 0; }
+  .portal-card__body { flex: 1; min-width: 0; }
+  .portal-card__title { font-size: 1.0625rem; font-weight: 700; color: var(--text-primary); margin: 0 0 0.25rem; }
+  .portal-card__desc { font-size: 0.75rem; color: var(--text-muted); line-height: 1.5; margin: 0; }
+
+  .trails__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 0.75rem; }
+  .trail-card { display: flex; gap: 0.75rem; background: var(--bg-card); border: 1px solid var(--border-light); border-left: 3px solid var(--trail-color, #B22222); border-radius: var(--radius); padding: 0.875rem; text-decoration: none; color: inherit; transition: var(--transition); }
+  .trail-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+  .trail-card__icon { font-size: 1.75rem; flex-shrink: 0; }
+  .trail-card__body { flex: 1; min-width: 0; }
+  .trail-card__title { font-size: 0.9375rem; font-weight: 700; color: var(--text-primary); margin: 0 0 0.25rem; }
+  .trail-card__desc { font-size: 0.75rem; color: var(--text-muted); line-height: 1.5; margin: 0 0 0.375rem; }
+  .trail-card__meta { font-size: 0.6875rem; color: var(--accent-color); }
+
+  .browse__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 0.75rem; }
+  .browse-card { display: flex; flex-direction: column; gap: 0.375rem; background: var(--bg-card); border: 1px solid var(--border-light); border-radius: var(--radius); padding: 1rem; text-decoration: none; color: inherit; transition: var(--transition); }
+  .browse-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); border-color: var(--accent-color); }
+  .browse-card__icon { font-size: 1.5rem; }
+  .browse-card__title { font-size: 0.9375rem; font-weight: 700; color: var(--text-primary); }
+  .browse-card__desc { font-size: 0.75rem; color: var(--text-muted); line-height: 1.5; }
+</style>

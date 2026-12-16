@@ -2,18 +2,23 @@
 // relics 文物详情页
 import { getCollection } from 'astro:content';
 import PageLayout from '../../layouts/PageLayout.astro';
+import ItemGallery from '../../components/ItemGallery.astro';
 import { getLangFromUrl, useTranslations, localePath, type Lang } from '../../utils/i18n';
 
 export async function getStaticPaths() {
   const zh = await getCollection('relics-zh');
-  const en = await getCollection('relics-en');
-  const paths: Array<{ params: { id: string }; props: { relic: any; lang: 'zh' | 'en' } }> = [];
-  for (const e of zh) paths.push({ params: { id: e.data.id }, props: { relic: e, lang: 'zh' } });
-  for (const e of en) paths.push({ params: { id: `en/${e.data.id}` }, props: { relic: e, lang: 'en' } });
+  const nameCounts = new Map<string, number>();
+  for (const e of zh) nameCounts.set(e.data.name, (nameCounts.get(e.data.name) || 0) + 1);
+  const paths: Array<{ params: { id: string }; props: { relic: any; lang: 'zh' | 'en'; seoTitle: string } }> = [];
+  for (const e of zh) {
+    const dup = (nameCounts.get(e.data.name) || 0) > 1;
+    const seoTitle = dup && e.data.museum ? `${e.data.name} · ${e.data.museum}` : e.data.name;
+    paths.push({ params: { id: e.data.id }, props: { relic: e, lang: 'zh', seoTitle } });
+  }
   return paths;
 }
 
-const { relic, lang } = Astro.props;
+const { relic, lang, seoTitle } = Astro.props;
 const tr = useTranslations(lang);
 const { data } = relic;
 const sections = data.sections || {};
@@ -23,7 +28,7 @@ const sectionLabels = lang === 'zh'
   : { desc: 'Introduction', hist: 'History', arch: 'Body', feat: 'Value' };
 ---
 
-<PageLayout lang={lang} currentPath="/relics" title={data.name}>
+<PageLayout lang={lang} currentPath="/relics" title={seoTitle || data.name}>
   <div class="container">
     <nav class="breadcrumb">
       <a href={localePath('/', lang)}>{tr('breadcrumb.home')}</a>
@@ -52,6 +57,8 @@ const sectionLabels = lang === 'zh'
           <div class="relic-detail__notice">⚠️ 该内容存在待核实信息（AI 多维验证标记为低置信度）</div>
         )}
       </header>
+      <ItemGallery site="relics" itemId={data.id} title={data.name} lang={lang} />
+
 
       <div class="relic-detail__content">
         {sections.desc && (

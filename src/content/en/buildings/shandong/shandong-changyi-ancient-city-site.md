@@ -3,7 +3,7 @@ id: shandong-changyi-ancient-city-site
 name: "Changyi Ancient City Site"
 province: shandong
 provinceName: "Shandong Province"
-city: "HeZe City"
+city: "Heze City"
 district: "Juye County"
 category: "Ancient Sites"
 era: "Western Han Dynasty"

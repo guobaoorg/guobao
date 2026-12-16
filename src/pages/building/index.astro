@@ -1,0 +1,80 @@
+---
+// 全国重点文物保护单位列表首页（中英同模板，由 URL 语言决定数据与文案）
+import { getCollection } from 'astro:content';
+import PageLayout from '../../layouts/PageLayout.astro';
+import { getLangFromUrl, localePath, type Lang } from '../../utils/i18n';
+
+const lang = getLangFromUrl(Astro.url) as Lang;
+const entries = await getCollection((lang === 'zh' ? 'buildings-zh' : 'buildings-en') as any);
+
+const byProvince = new Map<string, { id: string; name: string; count: number }>();
+for (const e of entries) {
+  const id = e.data.province;
+  if (!byProvince.has(id)) byProvince.set(id, { id, name: e.data.provinceName || id, count: 0 });
+  byProvince.get(id)!.count += 1;
+}
+const provinces = [...byProvince.values()].sort((a, b) => b.count - a.count);
+const batches = new Map<string, number>();
+for (const e of entries) batches.set(e.data.batch, (batches.get(e.data.batch) || 0) + 1);
+const topBatches = [...batches.entries()].sort((a, b) => b[1] - a[1]).slice(0, 8);
+---
+
+<PageLayout lang={lang} currentPath="/building" title={lang === 'zh' ? '国保建筑' : 'Heritage Sites'}>
+  <div class="container">
+    <header class="site-header">
+      <h1>{lang === 'zh' ? '国保建筑' : 'Heritage Sites'}</h1>
+      <p class="site-subtitle">
+        {lang === 'zh'
+          ? `全国重点文物保护单位 ${entries.length} 处，按省份、年代、类别与批次系统浏览。`
+          : `${entries.length} National Key Cultural Heritage Sites across China, browsable by province, era, category and designation batch.`}
+      </p>
+    </header>
+
+    <div class="quick-links">
+      <a href={localePath('/map', lang)}>🗺️ {lang === 'zh' ? '地图浏览' : 'Map view'}</a>
+      <a href={localePath('/eras', lang)}>🕰️ {lang === 'zh' ? '按年代' : 'By era'}</a>
+      <a href={localePath('/categories', lang)}>🏷️ {lang === 'zh' ? '按类别' : 'By category'}</a>
+      <a href={localePath('/search', lang)}>🔍 {lang === 'zh' ? '搜索国保' : 'Search sites'}</a>
+    </div>
+
+    <section class="block">
+      <h2>{lang === 'zh' ? '按省份浏览' : 'Browse by province'}</h2>
+      <div class="province-grid">
+        {provinces.map((p) => (
+          <a href={localePath(`/province/${p.id}`, lang)} class="province-card">
+            <span class="province-card__name">{p.name}</span>
+            <span class="province-card__count">{p.count} {lang === 'zh' ? '处' : 'sites'}</span>
+          </a>
+        ))}
+      </div>
+    </section>
+
+    <section class="block">
+      <h2>{lang === 'zh' ? '按批次浏览' : 'By designation batch'}</h2>
+      <div class="batch-chips">
+        {topBatches.map(([batch, count]) => (
+          <span class="batch-chip">{batch} <strong>{count}</strong></span>
+        ))}
+      </div>
+    </section>
+  </div>
+</PageLayout>
+
+<style is:global>
+  .site-header { text-align: center; padding: 2rem 0 1rem; }
+  .site-header h1 { font-size: 1.75rem; color: var(--text-primary); margin-bottom: 0.5rem; }
+  .site-subtitle { font-size: 0.875rem; color: var(--text-secondary); max-width: 640px; margin: 0 auto; line-height: 1.7; }
+  .quick-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; margin: 1.25rem 0 2rem; }
+  .quick-links a { padding: 0.4rem 0.85rem; border-radius: 999px; border: 1px solid var(--border-color); background: var(--bg-card); color: var(--text-primary); text-decoration: none; font-size: 0.8125rem; }
+  .quick-links a:hover { border-color: var(--accent-color); color: var(--accent-color); }
+  .block { margin-bottom: 2rem; }
+  .block h2 { font-size: 1.125rem; color: var(--text-primary); margin-bottom: 0.75rem; padding-bottom: 0.375rem; border-bottom: 2px solid #B22222; display: inline-block; }
+  .province-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 0.75rem; }
+  .province-card { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; padding: 0.9rem 1rem; border-radius: 8px; background: var(--bg-card); border: 1px solid var(--border-color); border-left: 3px solid #B22222; text-decoration: none; color: inherit; }
+  .province-card:hover { transform: translateY(-1px); box-shadow: 0 3px 10px rgba(0,0,0,0.06); }
+  .province-card__name { font-size: 0.9375rem; color: var(--text-primary); font-weight: 600; }
+  .province-card__count { font-size: 0.75rem; color: var(--accent-color); white-space: nowrap; }
+  .batch-chips { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  .batch-chip { padding: 0.35rem 0.75rem; border-radius: 999px; background: var(--bg-card); border: 1px solid var(--border-color); font-size: 0.8125rem; color: var(--text-secondary); }
+  .batch-chip strong { color: var(--accent-color); margin-left: 0.25rem; }
+</style>

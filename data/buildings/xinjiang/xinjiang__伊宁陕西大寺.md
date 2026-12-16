@@ -51,4 +51,4 @@ The main hall features a traditional wooden structure palace-style building, wit
 
 ## Features
 
-Vivid example ofゆ between and Islamic cultures in border regions.
+Vivid example of cultural fusion between Chinese and Islamic traditions in the border region.

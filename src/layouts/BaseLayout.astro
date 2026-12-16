@@ -1,33 +1,132 @@
 ---
 // ============================================================
-// 全站基础布局：HTML 骨架 + 设计系统 + 主题/语言切换脚本
+// 全站基础布局：HTML 骨架 + 设计系统 + SEO/OG/JSON-LD + 主题脚本
 // ============================================================
 import '../styles/global.css';
 import { t, type Lang } from '../utils/i18n';
 
+interface BreadcrumbItem {
+  name: string;
+  path: string;
+}
 interface Props {
   title?: string;
   description?: string;
   lang?: Lang;
+  noindex?: boolean;
+  zhPath?: string;
+  enPath?: string;
+  noAlternates?: boolean;
+  article?: boolean;
+  breadcrumbs?: BreadcrumbItem[];
+  ogImage?: string;
+  datePublished?: string;
+  dateModified?: string;
 }
 
-const { title, description, lang = 'zh' } = Astro.props;
-const pageTitle = title ? `${title} | ${t('site.name', lang)}` : t('meta.pageTitle', lang);
-const pageDesc = description || t('meta.description', lang);
+const {
+  title,
+  description,
+  lang = 'zh',
+  noindex = false,
+  zhPath,
+  enPath,
+  noAlternates = false,
+  article = false,
+  breadcrumbs = [],
+  ogImage,
+  datePublished,
+  dateModified,
+} = Astro.props;
+
+const siteName = t('site.name', lang);
+const charLen = (v: string) => [...v].length;
+const truncateText = (v: string, max: number) => {
+  if (charLen(v) <= max) return v;
+  const sliced = [...v].slice(0, max - 1).join('');
+  if (lang === 'en') {
+    const cut = sliced.lastIndexOf(' ');
+    return (cut > max * 0.6 ? sliced.slice(0, cut) : sliced).replace(/[\s,;:.\-]+$/, '') + '…';
+  }
+  return sliced.replace(/[\s,，、;；:：.。\-]+$/, '') + '…';
+};
+const titleLimit = 70;
+const rawTitle = title || '';
+const withBrand = rawTitle ? `${rawTitle} | ${siteName}` : t('meta.pageTitle', lang);
+const pageTitle = charLen(withBrand) <= titleLimit
+  ? withBrand
+  : (rawTitle && charLen(rawTitle) <= titleLimit ? rawTitle : truncateText(rawTitle || t('meta.pageTitle', lang), titleLimit));
+const fallbackDesc = lang === 'en'
+  ? (rawTitle
+      ? `${rawTitle} — a Guobao Atlas page connecting Chinese heritage sites, relics, nature and craft entries with locations, dates and source-based context.`
+      : t('meta.description', lang))
+  : (rawTitle
+      ? `${rawTitle}——国保地图专题页面，汇总相关全国重点文物保护单位与文化遗产条目的地点、年代、批次与延伸阅读。`
+      : t('meta.description', lang));
+const pageDesc = truncateText(description || fallbackDesc, 158);
 const site = Astro.site || new URL('https://guobao.org');
 const origin = site.origin;
 const rawPath = Astro.url.pathname.replace(/\/index\.html$/, '/');
 const pathNoPrefix = rawPath.startsWith('/en/') ? rawPath.slice(3) : (rawPath === '/en' ? '/' : rawPath);
-const pathZh = pathNoPrefix.startsWith('/') ? pathNoPrefix : '/' + pathNoPrefix;
-const pathEn = pathZh === '/' ? '/en/' : '/en' + pathZh;
-const canonical = origin + (lang === 'en' ? pathEn : pathZh);
-const jsonLd = JSON.stringify({
-  '@context': 'https://schema.org',
+const autoZh = pathNoPrefix.startsWith('/') ? pathNoPrefix : '/' + pathNoPrefix;
+const resolvedZh = zhPath || autoZh;
+const resolvedEn = enPath || (resolvedZh === '/' ? '/en/' : '/en' + resolvedZh);
+const canonical = origin + (lang === 'en' ? resolvedEn : resolvedZh);
+const inLanguage = lang === 'en' ? 'en' : 'zh-CN';
+const section = pathNoPrefix.split('/').filter(Boolean)[0] || '';
+const ogBySection: Record<string, string> = {
+  building: '/og/og-building.png',
+  relics: '/og/og-relics.png',
+  nature: '/og/og-nature.png',
+  craft: '/og/og-craft.png',
+};
+const ogImagePath = ogImage || ogBySection[section] || '/og/og-default.png';
+const ogImageUrl = new URL(ogImagePath, origin).toString();
+
+const websiteNode = {
   '@type': 'WebSite',
-  name: t('site.name', lang),
-  url: canonical,
-  inLanguage: lang === 'en' ? 'en' : 'zh-CN',
-});
+  '@id': `${origin}/#website`,
+  name: siteName,
+  alternateName: lang === 'en' ? 'China Heritage Atlas' : '国保地图',
+  url: `${origin}${lang === 'en' ? '/en/' : '/'}`,
+  inLanguage,
+};
+const graph: Record<string, any>[] = [websiteNode];
+
+if (article && !noindex) {
+  graph.push({
+    '@type': 'Article',
+    '@id': `${canonical}#article`,
+    headline: title || pageTitle,
+    description: pageDesc,
+    inLanguage,
+    mainEntityOfPage: canonical,
+    url: canonical,
+    isPartOf: { '@id': `${origin}/#website` },
+    publisher: {
+      '@type': 'Organization',
+      name: siteName,
+      url: `${origin}/`,
+    },
+    ...(ogImage ? { image: [ogImageUrl] } : {}),
+    ...(datePublished ? { datePublished } : {}),
+    ...(dateModified ? { dateModified } : {}),
+  });
+}
+
+if (breadcrumbs.length && !noindex) {
+  graph.push({
+    '@type': 'BreadcrumbList',
+    itemListElement: breadcrumbs.map((b, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      name: b.name,
+      item: new URL(b.path, origin).toString(),
+    })),
+  });
+}
+
+const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': graph });
 ---
 
 <!DOCTYPE html>
@@ -37,37 +136,56 @@ const jsonLd = JSON.stringify({
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="description" content={pageDesc} />
     <meta name="theme-color" content="#B22222" />
+    <link rel="manifest" href="/manifest.json" />
+    <script is:inline>
+      // 首屏主题：已保存偏好优先，否则跟随系统，避免闪烁
+      (function () {
+        try {
+          var saved = localStorage.getItem('guobao_theme');
+          var theme = (saved === 'dark' || saved === 'light')
+            ? saved
+            : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+          document.documentElement.setAttribute('data-theme', theme);
+          document.documentElement.dataset.themeSource = (saved === 'dark' || saved === 'light') ? 'user' : 'system';
+        } catch (e) {}
+      })();
+    </script>
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🐲%3C/text%3E%3C/svg%3E" />
     <title>{pageTitle}</title>
-    <link rel="canonical" href={canonical} />
-    <link rel="alternate" hreflang="zh-CN" href={origin + pathZh} />
-    <link rel="alternate" hreflang="en" href={origin + pathEn} />
-    <link rel="alternate" hreflang="x-default" href={origin + pathZh} />
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content={t('site.name', lang)} />
+    {noindex ? (
+      <meta name="robots" content="noindex, follow" />
+    ) : (
+      <>
+        <link rel="canonical" href={canonical} />
+        {!noindex && !noAlternates && (
+          <>
+            <link rel="alternate" hreflang="zh-CN" href={origin + resolvedZh} />
+            <link rel="alternate" hreflang="en" href={origin + resolvedEn} />
+            <link rel="alternate" hreflang="x-default" href={origin + resolvedZh} />
+          </>
+        )}
+      </>
+    )}
+    <meta property="og:type" content={article ? 'article' : 'website'} />
+    <meta property="og:site_name" content={siteName} />
     <meta property="og:title" content={pageTitle} />
     <meta property="og:description" content={pageDesc} />
     <meta property="og:url" content={canonical} />
     <meta property="og:locale" content={lang === 'en' ? 'en_US' : 'zh_CN'} />
-    <meta name="twitter:card" content="summary" />
+    {lang === 'zh' && <meta property="og:locale:alternate" content="en_US" />}
+    {lang === 'en' && <meta property="og:locale:alternate" content="zh_CN" />}
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={title || siteName} />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={pageTitle} />
     <meta name="twitter:description" content={pageDesc} />
-    <script type="application/ld+json" set:html={jsonLd} />
+    <meta name="twitter:image" content={ogImageUrl} />
+    {!noindex && <script type="application/ld+json" set:html={jsonLd} />}
     <slot name="head" />
   </head>
   <body>
     <slot />
-
-    <script is:inline>
-      // 主题切换（无闪烁：构建期读取 localStorage 前由内联脚本先行应用）
-      (function () {
-        try {
-          var saved = localStorage.getItem('guobao_theme');
-          if (saved === 'dark' || saved === 'light') {
-            document.documentElement.setAttribute('data-theme', saved);
-          }
-        } catch (e) {}
-      })();
-    </script>
   </body>
 </html>

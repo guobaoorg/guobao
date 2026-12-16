@@ -2,14 +2,13 @@
 // nature 自然详情页
 import { getCollection } from 'astro:content';
 import PageLayout from '../../layouts/PageLayout.astro';
+import ItemGallery from '../../components/ItemGallery.astro';
 import { getLangFromUrl, localePath, type Lang } from '../../utils/i18n';
 
 export async function getStaticPaths() {
   const zh = await getCollection('nature-zh');
-  const en = await getCollection('nature-en');
   const paths: Array<{ params: { id: string }; props: { item: any; lang: 'zh' | 'en' } }> = [];
   for (const e of zh) paths.push({ params: { id: e.data.id }, props: { item: e, lang: 'zh' } });
-  for (const e of en) paths.push({ params: { id: `en/${e.data.id}` }, props: { item: e, lang: 'en' } });
   return paths;
 }
 
@@ -43,6 +42,8 @@ const sectionLabels = lang === 'zh'
           {data.provinceName && <span class="meta-tag location">📍 {data.provinceName}</span>}
         </div>
       </header>
+      <ItemGallery site="nature" itemId={data.id} title={data.name} lang={lang} />
+
 
       <div class="nature-detail__content">
         {sections.desc && <section><h2>{sectionLabels.desc}</h2><p>{sections.desc}</p></section>}

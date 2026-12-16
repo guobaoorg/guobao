@@ -12,7 +12,7 @@ const tr = useTranslations(lang);
 
 // 四大主题分站入口
 const portals = [
-  { key: 'sites', icon: '🏛️', url: 'https://sites.guobao.org', color: '#B22222', external: true },
+  { key: 'sites', icon: '🏛️', url: '/building', color: '#B22222', external: false },
   { key: 'relics', icon: '🏺', url: '/relics', color: '#8B4513', external: false },
   { key: 'nature', icon: '🌿', url: '/nature', color: '#2E7D32', external: false },
   { key: 'craft', icon: '🎭', url: '/craft', color: '#6A1B9A', external: false },
@@ -170,20 +170,50 @@ const homeMapData = {
 </PageLayout>
 
 <script>
-  import { initMapIsland } from '../islands/map';
-
   const container = document.getElementById('homeMapIsland') as HTMLElement | null;
   if (container) {
-    const lang = (container.dataset.lang === 'en' ? 'en' : 'zh') as 'zh' | 'en';
-    const data = JSON.parse(container.dataset.map || '{}');
-    initMapIsland(container, {
-      buildings: data.buildings || [],
-      relics: data.relics || [],
-      nature: data.nature || [],
-      craft: data.craft || [],
-      lang,
-      compact: true,
-    });
+    let started = false;
+    const startMap = async () => {
+      if (started) return;
+      started = true;
+      try {
+        const { initMapIsland } = await import('../islands/map');
+        const lang = (container.dataset.lang === 'en' ? 'en' : 'zh') as 'zh' | 'en';
+        const data = JSON.parse(container.dataset.map || '{}');
+        initMapIsland(container, {
+          buildings: data.buildings || [],
+          relics: data.relics || [],
+          nature: data.nature || [],
+          craft: data.craft || [],
+          lang,
+          compact: true,
+        });
+      } catch (error) {
+        started = false;
+        console.error(error);
+      }
+    };
+    const requestMapStart = () => {
+      if (started) return;
+      if (document.readyState === 'complete' && performance.now() > 2500) {
+        void startMap();
+        return;
+      }
+      const run = () => setTimeout(() => { void startMap(); }, 1200);
+      if (document.readyState === 'complete') run();
+      else window.addEventListener('load', run, { once: true });
+    };
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver((entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) {
+          observer.disconnect();
+          requestMapStart();
+        }
+      }, { rootMargin: '120px 0px' });
+      observer.observe(container);
+    } else {
+      requestMapStart();
+    }
   }
 </script>
 
@@ -191,12 +221,16 @@ const homeMapData = {
   .home-map { margin-top: 2rem; }
   .home-map__island {
     width: 100%;
+    height: 55vh;
+    min-height: 320px;
+    max-height: 560px;
     border-radius: var(--radius);
     overflow: hidden;
     border: 1px solid var(--border-light);
     box-shadow: var(--shadow-md);
+    background: var(--bg-card, #f5f2ea);
   }
-  .home-map__island .map-page { height: 55vh; }
+  .home-map__island .map-page { height: 100%; }
   .home-map__island .map__themes { padding: 0.5rem 0.6rem; }
   .home-map__island .map__theme-btn { padding: 0.3rem 0.7rem; font-size: 0.75rem; }
 </style>

@@ -22,4 +22,4 @@ The mosque was built in the Qing Dynasty, funded by Hui Muslims from Shaanxi liv
 The main hall features a traditional wooden structure palace-style building, with carved beams and painted rafters and exquisite decoration, distinctly different from common domed mosques, possessing unique characteristics.
 
 ## Features
-Vivid example ofゆ between and Islamic cultures in border regions.
+Vivid example of cultural fusion between Chinese and Islamic traditions in the border region.

@@ -169,7 +169,7 @@ function doSearch(query: string) {
       const item = r.item;
       const reasons = getMatchReasons(item, r.matches, currentLang);
       const baseRoute = item.route || `/building/${item.province}/${item.id}`;
-      const detailUrl = currentLang === 'zh' ? baseRoute : `/en${baseRoute}`;
+      const detailUrl = baseRoute;
       const metaBits: string[] = [];
       if (item.era) metaBits.push(`📅 ${item.era}`);
       if (item.provinceName || item.city) metaBits.push(`📍 ${item.provinceName} ${item.city}`.trim());

@@ -1,0 +1,104 @@
+---
+// 图片画廊：真实已核验图片（来自 data/image-manifest.json）
+import PageLayout from '../../layouts/PageLayout.astro';
+import { getLangFromUrl, type Lang } from '../../utils/i18n';
+import manifest from '../../../data/image-manifest.json';
+
+const lang = getLangFromUrl(Astro.url) as Lang;
+
+const galleryImages = (manifest.images || []).map((img: any) => ({
+  id: img.id,
+  title: img.description || img.itemId,
+  src: (img.localPath || '').replace(/^public/, ''),
+  theme: img.itemSite === 'buildings' ? 'sites' : img.itemSite,
+  attribution: img.attribution || '',
+  license: img.license || '',
+  href: img.itemSite === 'craft' ? `/craft/${img.itemId}/` : img.itemSite === 'relics' ? `/relics/${img.itemId}/` : img.itemSite === 'nature' ? `/nature/${img.itemId}/` : img.itemSite === 'buildings' ? `/building/${img.itemId}/` : '/',
+}));
+
+const themes = [
+  { key: 'sites', label: lang === 'zh' ? '建筑' : 'Sites', icon: '🏛️' },
+  { key: 'relics', label: lang === 'zh' ? '文物' : 'Relics', icon: '🏺' },
+  { key: 'nature', label: lang === 'zh' ? '自然' : 'Nature', icon: '🌿' },
+  { key: 'craft', label: lang === 'zh' ? '技艺' : 'Craft', icon: '🎭' },
+];
+---
+
+<PageLayout lang={lang} currentPath="/gallery" title={lang === 'zh' ? '图片画廊' : 'Image Gallery'}>
+  <div class="container">
+    <header class="gallery-header">
+      <h1>{lang === 'zh' ? '图片画廊' : 'Image Gallery'}</h1>
+      <p class="gallery-subtitle">
+        {lang === 'zh'
+          ? '免费商用的中国文化遗产图片——按主题浏览，所有图片均来自 Wikimedia Commons 等开放来源并标注作者与许可。'
+          : 'Freely-usable images of Chinese cultural heritage — browse by theme. All images come from open sources such as Wikimedia Commons with author and licence noted.'}
+      </p>
+    </header>
+
+    <div class="gallery-themes" role="group" aria-label={lang === 'zh' ? '按主题筛选图片' : 'Filter images by theme'}>
+      <button type="button" class="gallery-theme-chip is-active" data-gallery-filter="all" aria-pressed="true">{lang === 'zh' ? '全部' : 'All'}</button>
+      {themes.map((t) => (
+        <button type="button" class="gallery-theme-chip" data-gallery-filter={t.key} aria-pressed="false">{t.icon} {t.label}</button>
+      ))}
+    </div>
+
+    {galleryImages.length > 0 ? (
+      <div class="masonry">
+        {galleryImages.map((img) => (
+          <figure class="masonry-item" data-theme={img.theme}>
+            <a href={lang === 'en' ? `/en${img.href}` : img.href}>
+              <img src={img.src} alt={img.title} loading="lazy" />
+            </a>
+            <figcaption class="masonry-item__caption">
+              <span class="masonry-item__title">{img.title}</span>
+              <span class="masonry-item__credit">{img.attribution} · {img.license}</span>
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+    ) : (
+      <p class="gallery-note">{lang === 'zh' ? '图片正在逐批核验入库。' : 'Verified images are being added in batches.'}</p>
+    )}
+
+    <p class="gallery-note">
+      {lang === 'zh'
+        ? `当前已入库 ${galleryImages.length} 张经许可核验的真实图片；更多公开许可图片正按主题逐批检索、核验并标注署名。`
+        : `${galleryImages.length} licence-verified images are available now; more public-licence images are being checked, attributed and added by theme.`}
+    </p>
+  </div>
+</PageLayout>
+
+<script>
+  const filterButtons = document.querySelectorAll<HTMLButtonElement>('.gallery-theme-chip');
+  const galleryItems = document.querySelectorAll<HTMLElement>('.masonry-item');
+  filterButtons.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const filter = btn.dataset.galleryFilter || 'all';
+      filterButtons.forEach((b) => {
+        const active = b === btn;
+        b.classList.toggle('is-active', active);
+        b.setAttribute('aria-pressed', String(active));
+      });
+      galleryItems.forEach((item) => {
+        item.hidden = filter !== 'all' && item.dataset.theme !== filter;
+      });
+    });
+  });
+</script>
+
+<style is:global>
+  .gallery-header { text-align: center; padding: 2rem 0 1rem; }
+  .gallery-header h1 { font-size: 1.75rem; color: var(--text-primary); margin-bottom: 0.5rem; }
+  .gallery-subtitle { font-size: 0.875rem; color: var(--text-secondary); max-width: 600px; margin: 0 auto; line-height: 1.7; }
+  .gallery-themes { display: flex; gap: 0.5rem; justify-content: center; flex-wrap: wrap; margin-bottom: 1.5rem; }
+  .gallery-theme-chip { font-size: 0.8125rem; padding: 0.3rem 0.75rem; border-radius: 999px; background: var(--bg-card); border: 1px solid var(--border-color); color: var(--text-secondary); cursor: pointer; }
+  .gallery-theme-chip.is-active { border-color: var(--accent-color); background: var(--accent-soft); color: var(--accent-color); font-weight: 600; }
+  .masonry { columns: 4 240px; column-gap: 0.75rem; }
+  .masonry-item[hidden] { display: none; }
+  .masonry-item { break-inside: avoid; margin: 0 0 0.9rem; border-radius: 8px; overflow: hidden; background: var(--bg-card); border: 1px solid var(--border-color); }
+  .masonry-item img { width: 100%; height: auto; display: block; }
+  .masonry-item__caption { padding: 0.5rem 0.7rem 0.65rem; display: flex; flex-direction: column; gap: 0.25rem; }
+  .masonry-item__title { color: var(--text-primary); font-size: 0.8rem; line-height: 1.45; }
+  .masonry-item__credit { color: var(--text-muted, #888); font-size: 0.68rem; line-height: 1.4; }
+  .gallery-note { font-size: 0.75rem; color: var(--text-muted, #999); text-align: center; padding: 1rem 0; line-height: 1.6; }
+</style>

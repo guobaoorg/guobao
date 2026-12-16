@@ -6,18 +6,12 @@ import { getLangFromUrl, useTranslations, localePath, type Lang } from '../../ut
 
 export async function getStaticPaths() {
   const zhBuildings = await getCollection('buildings-zh');
-
-  // 收集所有 省/市 组合（用中文 collection，避免中英文城市名重复）
   const citySet = new Set<string>();
-  for (const e of zhBuildings) {
-    if (e.data.city) citySet.add(`${e.data.province}/${e.data.city}`);
-  }
-
+  for (const e of zhBuildings) if (e.data.city) citySet.add(`${e.data.province}/${e.data.city}`);
   const paths: Array<{ params: { path: string }; props: { provinceId: string; city: string; lang: 'zh' | 'en' } }> = [];
   for (const key of citySet) {
     const [provId, city] = key.split('/');
     paths.push({ params: { path: `${provId}/${encodeURIComponent(city)}` }, props: { provinceId: provId, city, lang: 'zh' } });
-    paths.push({ params: { path: `en/${provId}/${encodeURIComponent(city)}` }, props: { provinceId: provId, city, lang: 'en' } });
   }
   return paths;
 }
@@ -30,9 +24,15 @@ const allEntries = await getCollection(collectionName as any);
 const buildings = allEntries.filter((e: any) => e.data.province === provinceId && e.data.city === city);
 
 const provinceName = buildings[0]?.data.provinceName || provinceId;
+const enAll = await getCollection('buildings-en' as any);
+const sample = allEntries.find((e: any) => e.data.province === provinceId && e.data.city === city);
+const enSample = enAll.find((e: any) => e.data.id === sample?.data.id && e.data.province === provinceId);
+const cityOther = lang === 'zh' ? (enSample?.data.city || city) : city;
+const zhPath = lang === 'zh' ? `/city/${provinceId}/${encodeURIComponent(city)}/` : `/city/${provinceId}/${encodeURIComponent(cityOther)}/`;
+const enPath = lang === 'en' ? `/en/city/${provinceId}/${encodeURIComponent(city)}/` : `/en/city/${provinceId}/${encodeURIComponent(cityOther)}/`;
 ---
 
-<PageLayout lang={lang} currentPath="/province" title={`${city} · ${provinceName}`}>
+<PageLayout lang={lang} currentPath="/province" title={`${city} · ${provinceName}`} zhPath={zhPath} enPath={enPath}>
   <div class="container">
     <nav class="breadcrumb">
       <a href={localePath('/', lang)}>{tr('breadcrumb.home')}</a>

@@ -3,7 +3,7 @@ id: shandong-king-dingtao-cemetery-wang-ling
 name: "King Dingtao Cemetery (Wang Ling)"
 province: shandong
 provinceName: "Shandong Province"
-city: "HeZe City"
+city: "Heze City"
 district: "Dingtao County"
 category: "Ancient Tombs"
 era: "Han Dynasty"

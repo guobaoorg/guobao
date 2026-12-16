@@ -3,7 +3,7 @@ id: shandong-yongfeng-tower
 name: "Yongfeng Tower"
 province: shandong
 provinceName: "Shandong Province"
-city: "HeZe City"
+city: "Heze City"
 district: "Juye County"
 category: "Ancient Architectures"
 era: "Song Dynasty"

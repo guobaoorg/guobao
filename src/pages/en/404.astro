@@ -1,0 +1,31 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+---
+
+<PageLayout lang="en" currentPath="/404" title="Page Not Found" noindex zhPath="/404.html" enPath="/en/404/">
+  <div class="container not-found">
+    <p class="not-found__code">404</p>
+    <h1>Page not found</h1>
+    <p>The page you requested does not exist or has moved. Use the links below to continue exploring Guobao Atlas.</p>
+    <div class="not-found__links">
+      <a href="/en/">Home</a>
+      <a href="/en/building/">Heritage Sites</a>
+      <a href="/en/relics/">Relics</a>
+      <a href="/en/nature/">Nature</a>
+      <a href="/en/craft/">Craft</a>
+      <a href="/en/trail/">Trails</a>
+      <a href="/en/search/">Search</a>
+      <a href="/" lang="zh-CN">中文首页</a>
+    </div>
+  </div>
+</PageLayout>
+
+<style>
+  .not-found { max-width: 680px; margin: 3rem auto; text-align: center; padding: 1.5rem; }
+  .not-found__code { font-size: 4.5rem; font-weight: 800; color: var(--color-primary, #B22222); line-height: 1; margin: 0 0 1rem; }
+  .not-found h1 { font-size: 1.6rem; margin: 0 0 .75rem; }
+  .not-found p { color: var(--color-text-secondary, #666); line-height: 1.8; }
+  .not-found__links { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.6rem; margin-top: 1.25rem; }
+  .not-found__links a { padding: 0.4rem 0.9rem; border: 1px solid currentColor; border-radius: 999px; text-decoration: none; font-size: 0.9rem; }
+  .not-found__links a:hover { background: var(--color-primary, #B22222); color: #fff; border-color: transparent; }
+</style>

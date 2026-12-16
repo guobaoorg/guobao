@@ -3,7 +3,7 @@ id: shandong-yuncheng-guanyin-temple-pagoda
 name: "Yuncheng Guanyin Temple Pagoda"
 province: shandong
 provinceName: "Shandong Province"
-city: "HeZe City"
+city: "Heze City"
 district: "Yuncheng County"
 category: "Ancient Architectures"
 era: "Five Dynasties"

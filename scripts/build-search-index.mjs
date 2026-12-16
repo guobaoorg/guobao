@@ -59,6 +59,7 @@ function buildItem(site, lang, file, data, content) {
   else if (site === 'nature') route = `/nature/${data.id || rel}`;
   else if (site === 'craft') route = `/craft/${data.id || rel}`;
   else if (site === 'trails') route = `/trail/${data.id || rel}`;
+  if (lang === 'en') route = `/en${route}`;
 
   return {
     id: data.id || rel,
