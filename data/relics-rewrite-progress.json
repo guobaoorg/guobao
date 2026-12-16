@@ -1284,7 +1284,7 @@
       "province": "xizang",
       "batch": 3,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "sun-and-immortal-birds-gold-ornament",
@@ -1296,7 +1296,7 @@
       "province": "sichuan",
       "batch": 3,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "gold-scepter",
@@ -1308,7 +1308,7 @@
       "province": "sichuan",
       "batch": 3,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "silver-belt-hook",
@@ -1320,7 +1320,7 @@
       "province": "beijing",
       "batch": 3,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "seal-of-king-of-dian",
@@ -1332,7 +1332,7 @@
       "province": "beijing",
       "batch": 3,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "silver-cylinder-with-tortoise",
