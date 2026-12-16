@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-16T07:18:07.461Z",
+ "generatedAt": "2026-12-16T07:20:09.448Z",
  "gate": false,
  "summary": {
   "craft": {
-   "total": 76,
-   "pass": 76,
+   "total": 79,
+   "pass": 79,
    "warn": 0,
    "fail": 0,
    "byStatus": {
-    "published": 76
+    "published": 79
    },
    "dimFail": {},
    "dimWarn": {},
@@ -243,6 +243,15 @@
   },
   {
    "site": "craft",
+   "id": "jinshi-seal-carving",
+   "name": "金石篆刻（西泠印社）",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
    "id": "jun-porcelain",
    "name": "钧瓷烧制技艺",
    "status": "published",
@@ -443,6 +452,15 @@
    "site": "craft",
    "id": "shu-brocade",
    "name": "蜀锦织造技艺",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "shu-embroidery",
+   "name": "蜀绣",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -668,6 +686,15 @@
    "site": "craft",
    "id": "yu-opera",
    "name": "豫剧",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "yue-embroidery",
+   "name": "粤绣",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
