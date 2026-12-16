@@ -2,7 +2,7 @@
 
 > 状态：**现行 · 唯一执行依据**
 > 制定日期：2026-12-16
-> **执行进度（2026-12-16 更新）**：阶段 0 ✅ 完成（`guobaoorg/guobao` 已建，Pages + Secrets 已配，`test.guobao.org` 部署在线并通过质量门）；阶段 1 ✅ 完成（`CONTENT-STANDARD.md` v1.0、`verify-content.mjs`、存量 243 条回退 draft、`data/rewrite-queue.json`、3 条示范样条 pass）。**下一阶段：阶段 2A relics 195 件重写。**
+> **执行进度（2026-12-16 更新）**：阶段 0 ✅ 完成；阶段 1 ✅ 完成；阶段 2A relics 195/195 ✅；阶段 2B nature 35/35 ✅；阶段 2C craft 核心 64/64 ✅ 并扩容至 82 条全部 pass（最新批次 17）。阶段 3 图片管线已打通：通过 Wikimedia Commons 核实许可并下载 CC0/公有领域真实文物图 2 张（龙泉青瓷、景德镇青花），登记于 `data/image-manifest.json` 的 `images` 数组，verify 图片维度通过。**下一步：继续 craft 扩容（目标 ~300）、nature 扩容（目标 ~100），同步扩充图片库。**
 > 取代：`REFACTOR-PLAN.md` v2.0 的实施路线部分、`NEW-SITES-CONTENT-PLAN.md` v1.1 的进度与验收部分（两文仍作为设计依据与历史记录保留，冲突处以本文为准）
 > 配套：`HANDOFF.md`（交接）、`PROJECT-SUMMARY.md`（现状快照）、`DEPLOYMENT.md`（部署手册）
 

@@ -123,5 +123,45 @@
         }
       ]
     }
+  ],
+  "images": [
+    {
+      "id": "longquan-celadon-song-vase",
+      "itemSite": "craft",
+      "itemId": "longquan-celadon",
+      "type": "photo",
+      "source": "Wikimedia Commons",
+      "originalFile": "File:Song Dynasty Celadon Vase.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Song_Dynasty_Celadon_Vase.jpg",
+      "url": "https://aka.doubaocdn.com/l/S0VVd18JJa",
+      "localPath": "public/images/craft/longquan-celadon/longquan-celadon-song-vase.jpg",
+      "license": "Public Domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "author": "Iwanafish",
+      "attribution": "Iwanafish / Wikimedia Commons (Public Domain)",
+      "description": "南宋龙泉窑青瓷双耳瓶（13世纪），个人拍摄后释出公有领域",
+      "width": 500,
+      "height": 854,
+      "fetchedAt": "2026-12-16"
+    },
+    {
+      "id": "jingdezhen-yongle-dragon-jar",
+      "itemSite": "craft",
+      "itemId": "jingdezhen-porcelain",
+      "type": "photo",
+      "source": "Wikimedia Commons",
+      "originalFile": "File:Bottle jar with dragon and arabesque design, China, Jingdezhen kiln, Ming dynasty, Yongle period, 1403-1424 AD, blue and white - Matsuoka Museum of Art - Tokyo, Japan - DSC07353.JPG",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Bottle_jar_with_dragon_and_arabesque_design,_China,_Jingdezhen_kiln,_Ming_dynasty,_Yongle_period,_1403-1424_AD,_blue_and_white_-_Matsuoka_Museum_of_Art_-_Tokyo,_Japan_-_DSC07353.JPG",
+      "url": "https://aka.doubaocdn.com/l/D9w3bpaSUo",
+      "localPath": "public/images/craft/jingdezhen-porcelain/jingdezhen-yongle-dragon-jar.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Daderot",
+      "attribution": "Daderot / Wikimedia Commons (CC0 1.0)",
+      "description": "明永乐景德镇窑青花龙纹瓶（1403–1424），日本松冈美术馆藏",
+      "width": 430,
+      "height": 599,
+      "fetchedAt": "2026-12-16"
+    }
   ]
 }
