@@ -2,27 +2,26 @@
 id: sichuan-giant-panda-sanctuaries
 name: "Sichuan Giant Panda Sanctuaries"
 nameEn: "Sichuan Giant Panda Sanctuaries"
-
-category: "World Natural Heritage"
-
-
+scientificName: "World Natural Heritage"
+category: "世界自然遗产"
 distribution: "四川省"
 province: sichuan
 provinceName: "四川省"
+protection: "世界自然遗产"
 tags: ["World Natural Heritage", "Nature Treasure"]
 confidence: "high"
-contentStatus: draft
-sources: ["UNESCO 世界遗产名录", "国家林草局/国家公园管理局", " provincial 官方资料"]
+contentStatus: published
+sources: ["UNESCO World Heritage Centre description of the Sichuan Giant Panda Sanctuaries", "Wolong National Nature Reserve Administration overview of giant panda protection", "Sichuan Forestry and Grassland Bureau note on the Sichuan Giant Panda Sanctuaries World Heritage site", "Chengdu Institute of Biology, Chinese Academy of Sciences study of biodiversity in the Qionglai Mountains", "Ngawa Prefecture Government report on protection of the Wolong World Heritage site"]
 ---
 
 ## Introduction
-卧龙大熊猫栖息地（Sichuan Giant Panda Sanctuaries）位于四川省，是世界自然遗产地。以其独特的自然景观、丰富的生物多样性和重要的生态功能闻名，是中国的"自然国宝"。
+The Sichuan Giant Panda Sanctuaries, also known as the Wolong giant panda habitat, lie where Ngawa Tibetan and Qiang Autonomous Prefecture meets Ya'an in Sichuan, in the Qionglai Mountains. They take in the Wolong, Fengtongzhai, Siguniang Mountain, Jiajin Mountain, Heishuihe and Xuebaoding reserves and several scenic areas, about 9,245 square kilometres in total. On 12 July 2006, at the 30th World Heritage session in Vilnius, Lithuania, the property was inscribed on the UNESCO World Natural Heritage List. Lying in the high mountains and gorges where the eastern Qinghai-Tibet Plateau drops toward the Sichuan Basin, rising from some 1,000 to over 6,000 metres, it preserves large areas of subtropical mountain forest and subalpine conifer forest. It is one of the most important habitats of wild giant pandas, holding more than about thirty per cent of the world's wild population, and home to red panda, golden snub-nosed monkey and takin.
 
 ## History
-卧龙大熊猫栖息地历经亿万年地质演化和自然作用形成，记录了地球历史的重要阶段。被列入世界遗产名录，体现了其突出的普遍价值（OUV）获得国际认可。
+Settlements were few and forests dense through history in these mountains, a natural refuge for ancient species. From the 1960s China set up reserves at Wolong, Fengtongzhai and Siguniang Mountain, Wolong National Nature Reserve being founded in 1963, one of the earliest panda reserves in the country. In 1980 Wolong joined UNESCO's Man and the Biosphere network, and the same year the China-WWF giant panda research centre was established there for captive breeding, disease study and field ecology. From the 1990s the Natural Forest Protection and Grain for Green programmes helped forest recover. The sanctuaries entered the World Heritage List in 2006; the 2008 Wenchuan earthquake damaged Wolong and nearby habitat, followed by reconstruction and restoration; in the 2010s the Giant Panda National Park pilot began and the park was formally set up in 2021, unifying cross-provincial habitat management.
 
 ## Body
-卧龙大熊猫栖息地拥有独特的自然景观和生态系统，是众多珍稀野生动物的栖息地。其地质地貌、水文特征和生物群落具有极高的科研价值和美学价值，是开展生态保护和环境教育的天然场所。
+The sanctuaries lie in the Qionglai and Min mountain systems, their ridges mostly above 4,000 metres; Siguniang Mountain's main peak, Yaomei, at 6,250 metres the highest in the Qionglai, is steep and carries modern glaciers and alpine meadow. Forests are dense, running from low evergreen broad-leaved forest through mixed forest and subalpine dark conifer forest to alpine scrub and meadow, with fir, spruce, hemlock, birch and maple dominant and thick bamboo beneath, the staple food of the panda. Thousands of higher plant species have been recorded, including dove tree, beech, Katsura and yew. Besides the giant panda, red panda, golden monkey, takin, forest musk deer, clouded leopard and Chinese monal live here; the panda depends on bamboo and its range closely follows bamboo distribution. Gorges, waterfalls, alpine lakes and snow peaks diversify the scenery.
 
 ## Value
-卧龙大熊猫栖息地是中国的自然瑰宝，具有生态、科研、美学和文化多重价值。保护卧龙大熊猫栖息地就是保护中国的自然遗产，为子孙后代留下宝贵的自然资源。
+The Sichuan sanctuaries are the most important range of the giant panda today, preserving the forest, bamboo and vertical life zones the species needs, and are indispensable for maintaining wild populations and genetic diversity. Their biodiversity and ecological processes were recognised in 2006 at inscription. As a representative alpine-gorge ecosystem, the succession of vegetation and species distribution here provide important material for studying East Asian flora since the Quaternary and panda evolution. Research and captive breeding at Wolong have made panda conservation a flagship of global biodiversity efforts. Since the Giant Panda National Park was established, the property has strengthened habitat connectivity, community co-management and ecological resettlement, developed eco-tourism and environmental education, and involved local Tibetan and Qiang people as ecological rangers, moving conservation and community development toward harmony.

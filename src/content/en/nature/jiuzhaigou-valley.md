@@ -2,27 +2,26 @@
 id: jiuzhaigou-valley
 name: "Jiuzhaigou Valley"
 nameEn: "Jiuzhaigou Valley"
-
-category: "World Natural Heritage"
-
-
+scientificName: "World Natural Heritage"
+category: "世界自然遗产"
 distribution: "四川省"
 province: sichuan
 provinceName: "四川省"
+protection: "世界自然遗产"
 tags: ["World Natural Heritage", "Nature Treasure"]
 confidence: "high"
-contentStatus: draft
-sources: ["UNESCO 世界遗产名录", "国家林草局/国家公园管理局", " provincial 官方资料"]
+contentStatus: published
+sources: ["UNESCO World Heritage Centre description of the Jiuzhaigou Valley Scenic and Historic Interest Area", "Jiuzhaigou Scenic Area Administration report on World Heritage protection and management", "Sichuan Forestry and Grassland Bureau note on the Jiuzhaigou National Nature Reserve", "Ngawa Prefecture Government account of post-earthquake ecological restoration in Jiuzhaigou", "Chengdu Institute of Biology, Chinese Academy of Sciences study of lake ecology in Jiuzhaigou"]
 ---
 
 ## Introduction
-九寨沟风景名胜区（Jiuzhaigou Valley）位于四川省，是世界自然遗产地。以其独特的自然景观、丰富的生物多样性和重要的生态功能闻名，是中国的"自然国宝"。
+Jiuzhaigou lies in Jiuzhaigou County, Ngawa Tibetan and Qiang Autonomous Prefecture, Sichuan, on the southern Min Mountains, named for the nine Tibetan villages once found in its valleys. The scenic area covers about 720 square kilometres and rises from about 2,000 metres at the mouth to above 4,000 metres, laid out in a Y of three main valleys, Shuzheng, Rize and Zechawa. It is known for five wonders: alpine lakes, waterfalls, coloured forests, snow peaks and Tibetan customs. Some 114 lakes lie in the valleys, their water blue-green, emerald or pale yellow with travertine deposits and algae, famous as Five-Flower Lake, Five-Colour Pond, Long Lake and Nuorilang Waterfall. In December 1992 Jiuzhaigou was inscribed on the UNESCO World Heritage List, a home also to giant panda and golden snub-nosed monkey.
 
 ## History
-九寨沟风景名胜区历经亿万年地质演化和自然作用形成，记录了地球历史的重要阶段。被列入世界遗产名录，体现了其突出的普遍价值（OUV）获得国际认可。
+The nine Tibetan villages gave the valley its name, and local people revered its sacred mountains and waters, customs that in practice protected forest, lakes and wildlife. In the 1960s logging reached Jiuzhaigou, but by the late 1970s it stopped and protection began. A nature reserve was set up in 1978, the valley became a national scenic area in 1982 and opened to visitors in 1984; it entered the World Heritage List in December 1992, joined the Man and the Biosphere network in 1997 and was rated 5A in 2007. On 8 August 2017 a magnitude 7.0 earthquake struck Jiuzhaigou County, damaging sites and roads, after which ecological restoration and reconstruction followed; part of the park reopened in 2018 and the whole area reopened after 2020, with better disaster prevention and safer visitor facilities.
 
 ## Body
-九寨沟风景名胜区拥有独特的自然景观和生态系统，是众多珍稀野生动物的栖息地。其地质地貌、水文特征和生物群落具有极高的科研价值和美学价值，是开展生态保护和环境教育的天然场所。
+Jiuzhaigou lies where the Qinghai-Tibet Plateau descends to the Sichuan Basin, its carbonate mountains carved by Quaternary glaciers and rivers into gorges, lakes and falls. The 114 lakes form a stepped chain; the water is rich in calcium, and travertine dams divide the valley into pools that shine azure, peacock blue and emerald in sunlight. Nuorilang Waterfall, about 270 metres wide and 20 metres high, is among the broadest travertine falls in China; at Five-Flower Lake sunken wood and travertine glitter through the water; Long Lake, about 4.5 kilometres long, is the largest; Five-Colour Pond is small and crystal clear. Forest cover is high with extensive old growth, holding yew, Katsura and Kingdonia, while giant panda, golden monkey, takin, forest musk deer and Chinese monal live here. Autumn paints the hills, winter hangs ice falls from the cliffs.
 
 ## Value
-九寨沟风景名胜区是中国的自然瑰宝，具有生态、科研、美学和文化多重价值。保护九寨沟风景名胜区就是保护中国的自然遗产，为子孙后代留下宝贵的自然资源。
+Jiuzhaigou preserves a composite landscape of high-mountain travertine lakes, waterfalls, old-growth forest and snow peaks, showing glacier, river and travertine processes together and offering a natural laboratory for alpine lake ecology and karst research. Its inscription in 1992 recognised the unique pools, falls and biodiversity. As part of the Min Mountains biodiversity network, it shelters giant panda and golden monkey and contributes to regional ecological balance. After the 2017 earthquake the park combined restoration with disaster prevention, exploring a path of recovery for a World Heritage site; visitor limits, shuttle buses and waste sorting support eco-tourism and nature education, while Tibetan villages share in visitor services and traditional reverence for mountain and water echoes modern conservation.

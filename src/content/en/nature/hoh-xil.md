@@ -2,27 +2,26 @@
 id: hoh-xil
 name: "Hoh Xil"
 nameEn: "Hoh Xil"
-
-category: "World Natural Heritage"
-
-
+scientificName: "World Natural Heritage"
+category: "世界自然遗产"
 distribution: "青海省"
 province: qinghai
 provinceName: "青海省"
+protection: "世界自然遗产"
 tags: ["World Natural Heritage", "Nature Treasure"]
 confidence: "high"
-contentStatus: draft
-sources: ["UNESCO 世界遗产名录", "国家林草局/国家公园管理局", " provincial 官方资料"]
+contentStatus: published
+sources: ["UNESCO World Heritage Centre description of the Hoh Xil property", "Sanjiangyuan National Park Administration report on Hoh Xil World Heritage protection", "Qinghai Provincial Forestry and Grassland Bureau note on the Hoh Xil National Nature Reserve", "Northwest Institute of Plateau Biology, Chinese Academy of Sciences study of Tibetan antelope migration in Hoh Xil", "Yushu Prefecture Government overview of ecological protection in Hoh Xil"]
 ---
 
 ## Introduction
-青海可可西里（Hoh Xil）位于青海省，是世界自然遗产地。以其独特的自然景观、丰富的生物多样性和重要的生态功能闻名，是中国的"自然国宝"。
+Hoh Xil lies in western Yushu Tibetan Autonomous Prefecture, Qinghai, deep in the Qinghai-Tibet Plateau; the Tibetan name means blue mountain ridge or beautiful maiden. On 7 July 2017, at the 41st World Heritage session in Krakow, Poland, Hoh Xil was inscribed on the UNESCO World Natural Heritage List, with a property of about 45,000 square kilometres, one of China's largest natural World Heritage sites. Averaging above 4,600 metres with thin cold air, it holds highland lakes, salt lakes and glaciers amid vast alpine steppe and meadow. It is home to Tibetan antelope, Tibetan wild ass, wild yak and snow leopard, and the antelope's summer migration to give birth around Zhuonai Lake is called the great migration of the plateau.
 
 ## History
-青海可可西里历经亿万年地质演化和自然作用形成，记录了地球历史的重要阶段。被列入世界遗产名录，体现了其突出的普遍价值（OUV）获得国际认可。
+Hoh Xil long had few people, and in the later twentieth century, with the Qinghai-Tibet Highway and growing activity, poaching of Tibetan antelope and illegal gold mining once ran rampant and numbers collapsed. In the 1990s defenders such as Sonam Dargye fought the poachers, and his death in 1994 drew wide public attention to Hoh Xil. A provincial reserve was set up in 1995 and made national in 1997; anti-poaching patrols became routine from the 2000s, and wildlife passages were built during construction of the Qinghai-Tibet Railway. Protection brought the antelope back, and in 2016 the IUCN lowered its threat status from Endangered to Near Threatened. In 2017 Hoh Xil entered the World Heritage List; the Sanjiangyuan National Park pilot began the same year and Hoh Xil joined the park system.
 
 ## Body
-青海可可西里拥有独特的自然景观和生态系统，是众多珍稀野生动物的栖息地。其地质地貌、水文特征和生物群落具有极高的科研价值和美学价值，是开展生态保护和环境教育的天然场所。
+Hoh Xil lies between the Kunlun, Tanggula and Hoh Xil ranges, averaging over 4,600 metres, its highest point Bukadaban Peak in the Kunlun at 6,860 metres. The climate is cold and dry, mean annual temperature below zero, the air thin and sunlight strong; most rivers are internal, and lakes are mostly saline or salt, with Hoh Xil Lake, Zhuonai Lake, Kusa Lake and Taiyang Lake scattered across the land. Alpine steppe of feather grass and sedge dominates, with cushion plants and scree vegetation higher up. Wildlife is rich: the Tibetan antelope is the emblem, males bearing long black horns and females none; each May to July females gather and trek north to calve around Zhuonai and Taiyang lakes, returning in autumn. Tibetan wild ass, wild yak, Tibetan gazelle, snow leopard, brown bear and lynx roam here too, and the lakes host breeding bar-headed geese and ruddy shelducks on migration.
 
 ## Value
-青海可可西里是中国的自然瑰宝，具有生态、科研、美学和文化多重价值。保护青海可可西里就是保护中国的自然遗产，为子孙后代留下宝贵的自然资源。
+Hoh Xil preserves a complete high-cold ecosystem in the plateau interior, where glaciers, lakes, rivers, steppe and animal migration are linked, an important sample for studying how such systems respond to climate change. At inscription in 2017 its vast wilderness, antelope migration and flagship species such as the snow leopard won international recognition. As a key part of the headwaters of the Yangtze, Yellow and Lancang rivers, it stores water, moderates climate and sustains alpine biodiversity. Years of anti-poaching patrols, wildlife monitoring and community co-management have restored antelope and other populations, showing the power of plateau conservation. Under Sanjiangyuan National Park, zoning is stricter, with eco-experience and environmental education; local herders have become ecological rangers, carrying conservation into everyday life.
