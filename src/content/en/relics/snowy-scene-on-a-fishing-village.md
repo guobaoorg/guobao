@@ -11,18 +11,18 @@ protection: "Grade I"
 excavation: ""
 tags: ["Painting & Calligraphy", "Northern Song", "Forbidden from Export"]
 confidence: "high"
-contentStatus: draft
-sources: ["国家文物局禁止出国(境)展览文物名录", "故宫博物院官网藏品信息", "学术图录交叉验证"]
+contentStatus: published
+sources: ["Second batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Palace Museum 'Treasures of the Museum: Snowy Scene on a Fishing Village'"]
 ---
 
 ## Introduction
-Snowy Scene on a Fishing Village is a Northern Song painting & calligraphy and one of the 195 relics forbidden from export (Batch 2), currently housed in 故宫博物院. As a representative painting & calligraphy of the Northern Song, it holds exceptional historical, artistic, and scientific value as a tangible testament to Chinese civilization.
+Snowy Scene on a Fishing Village is a handscroll by Wang Shen of the Northern Song, painted in ink and colour on silk, 44.5 cm high and 219.5 cm wide. One of the second batch of relics forbidden from exhibition abroad, it is kept in the Palace Museum, Beijing. It shows a fishing village and wooded hills after a light snowfall: snowy peaks, old pines, creeks and fishing boats unfold with each turn of the scroll, evoking a reclusive mood cherished by scholars.
 
 ## History
-Snowy Scene on a Fishing Village dates to the Northern Song. The Northern Song was a period of remarkable achievement in craftsmanship and aesthetics. Surviving intact for over a millennium, it attests to the continuity of Chinese civilization.
+Wang Shen (1048-1104), styled Jinqing, was a native of Taiyuan and a son-in-law of the imperial house, married to a daughter of Emperor Yingzong. Close to Su Shi, Huang Tingjian and Mi Fu, he was demoted in 1079 after being implicated in Su Shi's case, and the scroll was probably painted after this disgrace. Emperor Huizong wrote the title in slendered gold script on the front mounting, and the Qianlong emperor inscribed at the end that of the four Wang Shen scrolls in the palace collection this was the finest. The work is recorded in the first Shiqu Baoji and carries eighteen colophons.
 
 ## Body
-As a Northern Song painting & calligraphy, Snowy Scene on a Fishing Village embodies the pinnacle of painting & calligraphy craftsmanship of its time. Its refined technique, distinctive form, and elegant decoration embody the superb skill and aesthetic pursuit of ancient artisans.
+The scroll opens with steep mountains, cliffs and wintry woods. In the middle, boats lie by the bank while fishermen cast lines and haul nets, one net rendered with a tiny ink fish. Further on, travellers and thatched retreats appear among snowy paths. Rocks are modelled with short side-brush strokes and ink outlines softened by the broken-ink method; branches follow Guo Xi's crab-claw manner. Pale green washes the sky and streams, gold touches the treetops and reeds, white powder marks the peaks, and powdered pigment flicked across the sky creates falling snow.
 
 ## Value
-Snowy Scene on a Fishing Village is among the relics forbidden from export, representing irreplaceable historical, artistic, and scientific value. As a precious relic, it is vital material evidence for studying Northern Song history, culture, and technology. The list of 195 relics forbidden from export represents China's highest level of cultural relic protection — Snowy Scene on a Fishing Village truly deserves the title of "national treasure among national treasures."
+The scroll embodies the Northern Song scholar ideal of poetry in painting and is a characteristic work in which Wang Shen, learning from Li Cheng, formed his own manner. Its snow-colouring and powder-flicking techniques are valuable evidence for the development of landscape technique, and the connoisseur Xu Bangda graded it a top-level authentic work. At once lyrical and meticulously painted, it holds an important place in Northern Song scholar landscape painting.

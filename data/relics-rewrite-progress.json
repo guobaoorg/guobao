@@ -924,7 +924,7 @@
       "province": "beijing",
       "batch": 2,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "a-thousand-li-of-rivers-and-mountains",
@@ -936,7 +936,7 @@
       "province": "beijing",
       "batch": 2,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "snowy-scene-on-a-fishing-village",
@@ -948,7 +948,7 @@
       "province": "beijing",
       "batch": 2,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "scholar-in-a-landscape",
@@ -960,7 +960,7 @@
       "province": "beijing",
       "batch": 2,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "excursion-in-the-spring",
@@ -972,7 +972,7 @@
       "province": "beijing",
       "batch": 2,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "poems-on-tiaoxi-stream",

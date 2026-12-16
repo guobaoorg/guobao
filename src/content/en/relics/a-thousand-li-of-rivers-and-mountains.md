@@ -11,18 +11,18 @@ protection: "Grade I"
 excavation: ""
 tags: ["Painting & Calligraphy", "Northern Song", "Forbidden from Export"]
 confidence: "high"
-contentStatus: draft
-sources: ["国家文物局禁止出国(境)展览文物名录", "故宫博物院官网藏品信息", "学术图录交叉验证"]
+contentStatus: published
+sources: ["Second batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Palace Museum official collection notes on Wang Ximeng's A Thousand Li of Rivers and Mountains", "Palace Museum study 'A Closer Look at Wang Ximeng and His Thousand Li Scroll'"]
 ---
 
 ## Introduction
-A Thousand Li of Rivers and Mountains is a Northern Song painting & calligraphy and one of the 195 relics forbidden from export (Batch 2), currently housed in 故宫博物院. As a representative painting & calligraphy of the Northern Song, it holds exceptional historical, artistic, and scientific value as a tangible testament to Chinese civilization.
+A Thousand Li of Rivers and Mountains is a handscroll by Wang Ximeng of the Northern Song, painted in mineral colours on silk and measuring 51.5 cm in height and 1191.5 cm in width. It is the only known surviving work by the artist, belongs to the second batch of relics forbidden from exhibition abroad, and is kept in the Palace Museum, Beijing. Endless peaks and broad waters are dotted with fishing villages, pavilions, bridges and travellers, making it a monumental example of Song blue-and-green landscape painting.
 
 ## History
-A Thousand Li of Rivers and Mountains dates to the Northern Song. The Northern Song was a period of remarkable achievement in craftsmanship and aesthetics. Surviving intact for over a millennium, it attests to the continuity of Chinese civilization.
+The scroll carries no signature of the painter. The sole record of its authorship is a colophon by Cai Jing on the rear mounting: the painting was bestowed on the first day of the intercalary fourth month of the Zhenghe era (1113), when Ximeng was eighteen, having entered the imperial library from the painting academy and been personally instructed by Emperor Huizong; within half a year he completed this scroll as a tribute. It passed through the Song court, the Yuan monk Puguang and the Qing collector Liang Qingbiao before entering the Qing imperial collection, and is recorded in the first compilation of the Shiqu Baoji.
 
 ## Body
-As a Northern Song painting & calligraphy, A Thousand Li of Rivers and Mountains embodies the pinnacle of painting & calligraphy craftsmanship of its time. Its refined technique, distinctive form, and elegant decoration embody the superb skill and aesthetic pursuit of ancient artisans.
+Almost twelve metres long, the scroll uses a shifting, multi-pointed perspective and falls roughly into six sections, each dominated by a mountain mass and linked by long bridges or flowing water. Cliffs, waterfalls, winding paths, thatched cottages, pavilions, water mills, plank roads, boats and tiny figures are fitted naturally to the terrain. The mountains follow the Tang tradition of heavy blue-green colouring, dominated by azurite and malachite with touches of ochre, while hemp-fibre and axe-cut texture strokes give the rock forms their structure.
 
 ## Value
-A Thousand Li of Rivers and Mountains is among the relics forbidden from export, representing irreplaceable historical, artistic, and scientific value. As a precious relic, it is vital material evidence for studying Northern Song history, culture, and technology. The list of 195 relics forbidden from export represents China's highest level of cultural relic protection — A Thousand Li of Rivers and Mountains truly deserves the title of "national treasure among national treasures."
+The work displays the full accomplishment of Northern Song academic blue-and-green landscape painting and deeply influenced later painters of the genre. Cai Jing's colophon remains the only direct source on Wang Ximeng's life and is valuable evidence for the imperial painting academy. The architecture, bridges, water mills and fishing scenes throughout also provide graphic material for the study of landscape and everyday life in Song-dynasty southern China.
