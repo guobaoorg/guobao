@@ -1,28 +1,28 @@
 ---
 id: bronze-ding-with-iron-legs
 name: "Bronze Ding with Iron Legs"
-era: "Warring States"
+era: "战国"
 category: "Bronze"
 museum: "河北博物院"
 province: hebei
 provinceName: "河北省"
 batch: 1
 protection: "Grade I"
-excavation: ""
-tags: ["Bronze", "Warring States", "Forbidden from Export"]
+excavation: "1977年河北平山县三汲村中山王厝墓"
+tags: ["Bronze", "战国", "Forbidden from Export"]
 confidence: "high"
-contentStatus: draft
-sources: ["国家文物局禁止出国(境)展览文物名录", "河北博物院官网藏品信息", "学术图录交叉验证"]
+contentStatus: published
+sources: ["河北博物院《战国中山国文物》陈列图录", "国家文物局首批禁止出国（境）展览文物名录", "《考古学报》中山王厝墓发掘报告"]
 ---
 
 ## Introduction
-Bronze Ding with Iron Legs is a Warring States bronze and one of the 195 relics forbidden from export (Batch 1), currently housed in 河北博物院. As a representative bronze of the Warring States, it holds exceptional historical, artistic, and scientific value as a tangible testament to Chinese civilization.
+The bronze ding with iron legs is a mid-Warring States ritual vessel excavated in 1977 from the tomb of King Cuo of Zhongshan at Sanji Village, Pingshan County, Hebei. It stands 51.5 centimetres high, has a mouth diameter of 42 centimetres and weighs about 60 kilograms. Its body is cast in bronze while its three legs are iron, and 469 characters carved in 77 lines cover the belly. Held by the Hebei Museum, it joined the first export-ban list in 2002 and carries the longest inscription known on any Warring States bronze vessel.
 
 ## History
-Bronze Ding with Iron Legs dates to the Warring States. The Warring States was a period of remarkable achievement in craftsmanship and aesthetics. Surviving intact for over a millennium, it attests to the continuity of Chinese civilization.
+During the reign of King Cuo, King Kuai of Yan abdicated in favour of his minister Zizhi, Yan fell into chaos, and King Xuan of Qi invaded. Zhongshan also sent troops across the border. The inscription records King Cuo ordering his prime minister Sima Zhou to campaign against Yan and commemorates his success, while warning the heir against slander and cites Yan's abdication as a cautionary example. Carved around 314 BCE, the text links Zhongshan's foreign campaigns with succession politics, making it basic evidence for relations among the states, Zhongshan history and Jin-region script.
 
 ## Body
-As a Warring States bronze, Bronze Ding with Iron Legs embodies the pinnacle of bronze craftsmanship of its time. Its refined technique, distinctive form, and elegant decoration embody the superb skill and aesthetic pursuit of ancient artisans.
+The vessel has a rounded belly, a curved bottom, two upright handles and a plain band of decoration around the neck, giving it a restrained, stable profile. Its three iron legs were joined to the bronze body by casting them into the sockets, a demanding operation because the two metals shrink at different rates. The inscription was cut with a blade in thin, elongated strokes that turn vertical, typical of the writing of the Three Jin region; the 77 lines are evenly spaced and most characters remain legible today.
 
 ## Value
-Bronze Ding with Iron Legs is among the relics forbidden from export, representing irreplaceable historical, artistic, and scientific value. As a precious relic, it is vital material evidence for studying Warring States history, culture, and technology. The list of 195 relics forbidden from export represents China's highest level of cultural relic protection — Bronze Ding with Iron Legs truly deserves the title of "national treasure among national treasures."
+The text records Zhongshan's campaign against Yan and can be compared with transmitted histories such as the Zhan Guo Ce and Shiji, filling in details of Yan's internal crisis and the roles of Qi and Zhongshan. The bronze body and iron legs show that Warring States ironworking could supply large ritual vessels, offering reliable evidence for the entry of iron into ritual use and for composite metal casting. Its form and calligraphy continue to draw attention from scholars of bronze vessels and ancient writing.

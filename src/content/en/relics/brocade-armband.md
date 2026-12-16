@@ -1,28 +1,28 @@
 ---
 id: brocade-armband
 name: "Brocade Armband"
-era: "Han Dynasty"
+era: "东汉至魏晋"
 category: "Textile"
 museum: "新疆维吾尔自治区博物馆"
 province: xinjiang
 provinceName: "新疆维吾尔自治区"
 batch: 1
 protection: "Grade I"
-excavation: ""
-tags: ["Textile", "Han Dynasty", "Forbidden from Export"]
+excavation: "1995年新疆民丰县尼雅遗址1号墓地"
+tags: ["Textile", "东汉至魏晋", "Forbidden from Export"]
 confidence: "high"
-contentStatus: draft
-sources: ["国家文物局禁止出国(境)展览文物名录", "新疆维吾尔自治区博物馆官网藏品信息", "学术图录交叉验证"]
+contentStatus: published
+sources: ["新疆维吾尔自治区博物馆《尼雅遗址出土纺织品研究》", "国家文物局首批禁止出国（境）展览文物名录", "《文物》1995年尼雅遗址考古发掘简报"]
 ---
 
 ## Introduction
-Brocade Armband is a Han Dynasty textile and one of the 195 relics forbidden from export (Batch 1), currently housed in 新疆维吾尔自治区博物馆. As a representative textile of the Han Dynasty, it holds exceptional historical, artistic, and scientific value as a tangible testament to Chinese civilization.
+The Brocade Armband is a Han-period silk armband found in October 1995 in tomb M8 at the Niya site in Minfeng County, Xinjiang, and dated to the Eastern Han or Wei-Jin period. Measuring 18.5 centimetres long and 12.5 centimetres wide, it is woven in blue, green, red, yellow and white silk with stars, clouds, auspicious beasts and the eight-character inscription "Five planets rise in the east, beneficial to China." It is now in the Xinjiang Regional Museum and joined the first list of relics forbidden from export in 2002.
 
 ## History
-Brocade Armband dates to the Han Dynasty. The Han Dynasty was a period of remarkable achievement in craftsmanship and aesthetics. Surviving intact for over a millennium, it attests to the continuity of Chinese civilization.
+Niya lies on the southern edge of the Taklamakan Desert and was the heartland of the ancient kingdom of Jingjue. In 1995 a Sino-Japanese team excavated tomb M8, a richly furnished joint burial of a man and a woman. A fragment inscribed with characters meaning "attack the Southern Qiang" was found in the same tomb; read with the armband inscription, it points to the political and military context of Han campaigns in the western regions. Such luxury silk was produced in the Shu commandery and carried west along the Silk Road, documenting exchanges between Central Plains states and the oasis kingdoms.
 
 ## Body
-As a Han Dynasty textile, Brocade Armband embodies the pinnacle of textile craftsmanship of its time. Its refined technique, distinctive form, and elegant decoration embody the superb skill and aesthetic pursuit of ancient artisans.
+The armband is a warp-faced compound weave in five colours, with a warp density of about 220 threads per centimetre, so that several thousand warp threads were coordinated to produce the small panel. Peacocks, cranes, winged beasts and tigers move among stars and cloud scrolls, while white silk binding finishes the edges. The inscription is written in plain Han clerical script and fuses astrological omen with an assertion of Han legitimacy, expressing good fortune for the empire.
 
 ## Value
-Brocade Armband is among the relics forbidden from export, representing irreplaceable historical, artistic, and scientific value. As a precious relic, it is vital material evidence for studying Han Dynasty history, culture, and technology. The list of 195 relics forbidden from export represents China's highest level of cultural relic protection — Brocade Armband truly deserves the title of "national treasure among national treasures."
+Its intact condition and vivid colours make the armband a benchmark object for studying the structure, dyes and design system of Han brocade. The text links astronomical divination with frontier warfare, and when read alongside the "Southern Qiang" fragment from the same tomb it provides written evidence for late Western Han propaganda and regional politics. As direct material proof of silk trade and cultural exchange along the Silk Road, it has become a signature holding of the Xinjiang Regional Museum and a frequent highlight of major exhibitions.

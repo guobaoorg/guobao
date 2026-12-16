@@ -1,28 +1,28 @@
 ---
 id: bronze-table-with-gold-and-silver-inlay
 name: "Bronze Table with Gold and Silver Inlay"
-era: "Warring States"
+era: "战国"
 category: "Bronze"
 museum: "河北博物院"
 province: hebei
 provinceName: "河北省"
 batch: 1
 protection: "Grade I"
-excavation: ""
-tags: ["Bronze", "Warring States", "Forbidden from Export"]
+excavation: "1977年河北平山县三汲村中山王厝墓"
+tags: ["Bronze", "战国", "Forbidden from Export"]
 confidence: "high"
-contentStatus: draft
-sources: ["国家文物局禁止出国(境)展览文物名录", "河北博物院官网藏品信息", "学术图录交叉验证"]
+contentStatus: published
+sources: ["河北博物院《战国中山国文物》陈列图录", "国家文物局首批禁止出国（境）展览文物名录", "《考古学报》中山王厝墓发掘报告"]
 ---
 
 ## Introduction
-Bronze Table with Gold and Silver Inlay is a Warring States bronze and one of the 195 relics forbidden from export (Batch 1), currently housed in 河北博物院. As a representative bronze of the Warring States, it holds exceptional historical, artistic, and scientific value as a tangible testament to Chinese civilization.
+This gold-and-silver-inlaid bronze table is a furniture component from the tomb of King Cuo of Zhongshan, discovered in 1977 at Sanji Village, Pingshan County, Hebei. Dating to the middle Warring States period, it stands 36.2 centimetres high, its square frame measures 47.5 centimetres on each side, and it weighs 18.65 kilograms. Four dragons and four phoenixes support the frame amid gold and silver inlay and turquoise. Now in the Hebei Museum, it was placed on the first export-ban list in 2002 and is regarded as a masterpiece of Zhongshan metalwork.
 
 ## History
-Bronze Table with Gold and Silver Inlay dates to the Warring States. The Warring States was a period of remarkable achievement in craftsmanship and aesthetics. Surviving intact for over a millennium, it attests to the continuity of Chinese civilization.
+Zhongshan was founded by the Xianyu branch of the White Di and took the royal title during the Warring States period. Wedged between Yan and Zhao, it was small yet briefly powerful. King Cuo's tomb, sealed around the late fourth century BCE, contained ritual bronzes, inlaid objects, jades and vessels bearing long inscriptions, showing that Zhongshan adopted Central Plains rites while keeping its own visual taste. Low tables were used for setting out vessels while people sat on mats, and this example from a royal tomb served as court furnishing or ritual equipment.
 
 ## Body
-As a Warring States bronze, Bronze Table with Gold and Silver Inlay embodies the pinnacle of bronze craftsmanship of its time. Its refined technique, distinctive form, and elegant decoration embody the superb skill and aesthetic pursuit of ancient artisans.
+The table rests on a round base supported by four crouching sika deer. Above them four dragons coil upward, lifting the corners of the square frame with their heads, while four phoenixes fold their wings between the dragons. The wooden tabletop has decayed, but the surviving frame is decorated with gold-and-silver-inlaid cloud and geometric patterns set with turquoise. Casting in separate sections, welding and multi-tiered joining allowed many components to be assembled into a stable hemispherical support that balances weight with a sense of movement.
 
 ## Value
-Bronze Table with Gold and Silver Inlay is among the relics forbidden from export, representing irreplaceable historical, artistic, and scientific value. As a precious relic, it is vital material evidence for studying Warring States history, culture, and technology. The list of 195 relics forbidden from export represents China's highest level of cultural relic protection — Bronze Table with Gold and Silver Inlay truly deserves the title of "national treasure among national treasures."
+The piece merges practical furniture with inlaid ornament and animal sculpture, demonstrating the period's command of sectional casting, welding, metal inlay and alloy preparation. Its combination of dragons, phoenixes and deer reflects the blended culture of Zhongshan and supplies a unique specimen for the study of Warring States bronze furniture. As the only such inlaid dragon-and-phoenix table known, it occupies a secure place in the history of Chinese furniture and decorative metalwork.

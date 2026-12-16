@@ -564,7 +564,7 @@
       "province": "shaanxi",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "bronze-stupa",
@@ -576,7 +576,7 @@
       "province": "shaanxi",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "brocade-armband",
@@ -588,7 +588,7 @@
       "province": "xinjiang",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "bronze-table-with-gold-and-silver-inlay",
@@ -600,7 +600,7 @@
       "province": "hebei",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "bronze-ding-with-iron-legs",
@@ -612,7 +612,7 @@
       "province": "hebei",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "gold-thread-jade-burial-suit-of-liu-sheng",
