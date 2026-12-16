@@ -2115,16 +2115,16 @@
       "done": true
     },
     {
-      "id": "yue-kiln-celadon-ewer-with-figure-appliqu",
-      "name": "唐越窑青釉褐彩贴花人物纹壶",
-      "nameEn": "Yue Kiln Celadon Ewer with Figure Appliqué",
+      "id": "yue-kiln-celadon-five-legged-censer-with-brown-clouds",
+      "name": "唐越窑青釉褐彩云纹五足炉",
+      "nameEn": "Yue Kiln Celadon Five-legged Censer with Brown Cloud Design",
       "era": "唐",
       "category": "瓷器",
       "museum": "临安市文物馆",
       "province": "zhejiang",
       "batch": 3,
       "existing": false,
-      "done": false
+      "done": true
     },
     {
       "id": "changsha-kiln-celadon-ewer-with-brown-appliqu-figures",
@@ -2136,7 +2136,7 @@
       "province": "hunan",
       "batch": 3,
       "existing": false,
-      "done": false
+      "done": true
     },
     {
       "id": "tri-colour-glazed-camel-with-musicians-2",
@@ -2148,7 +2148,7 @@
       "province": "shaanxi",
       "batch": 3,
       "existing": false,
-      "done": false
+      "done": true
     },
     {
       "id": "yaozhou-kiln-makara-shaped-water-dropper",
@@ -2160,7 +2160,7 @@
       "province": "liaoning",
       "batch": 3,
       "existing": false,
-      "done": false
+      "done": true
     },
     {
       "id": "yue-kiln-lotus-shaped-cup-and-stand",
@@ -2172,7 +2172,7 @@
       "province": "jiangsu",
       "batch": 3,
       "existing": false,
-      "done": false
+      "done": true
     },
     {
       "id": "yaozhou-kiln-celadon-ewer-with-overhead-handle",

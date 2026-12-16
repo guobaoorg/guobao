@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-16T05:58:52.331Z",
+ "generatedAt": "2026-12-16T06:02:08.805Z",
  "gate": false,
  "summary": {
   "relics": {
-   "total": 176,
-   "pass": 176,
+   "total": 181,
+   "pass": 181,
    "warn": 0,
    "fail": 0,
    "byStatus": {
-    "published": 176
+    "published": 181
    },
    "dimFail": {},
    "dimWarn": {},
@@ -362,6 +362,15 @@
    "site": "relics",
    "id": "celadon-zun-with-mythical-beast",
    "name": "西晋青釉神兽尊",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
+   "id": "changsha-kiln-celadon-ewer-with-brown-appliqu-figures",
+   "name": "唐长沙窑青釉褐彩贴花人物纹壶",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -1521,6 +1530,15 @@
   },
   {
    "site": "relics",
+   "id": "tri-colour-glazed-camel-with-musicians-2",
+   "name": "唐三彩骆驼载乐俑",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
    "id": "tri-colour-glazed-camel-with-musicians",
    "name": "唐代陶骆驼载乐舞三彩俑",
    "status": "published",
@@ -1595,6 +1613,33 @@
    "site": "relics",
    "id": "woven-robe",
    "name": "红地对人兽树纹罽袍",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
+   "id": "yaozhou-kiln-makara-shaped-water-dropper",
+   "name": "五代耀州窑摩羯形水盂",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
+   "id": "yue-kiln-celadon-five-legged-censer-with-brown-clouds",
+   "name": "唐越窑青釉褐彩云纹五足炉",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
+   "id": "yue-kiln-lotus-shaped-cup-and-stand",
+   "name": "五代越窑莲花式托盏",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
