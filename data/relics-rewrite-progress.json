@@ -1584,7 +1584,7 @@
       "province": "beijing",
       "batch": 3,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "polo-painting-mural",
@@ -1596,7 +1596,7 @@
       "province": "shaanxi",
       "batch": 3,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "hunting-procession-mural",
@@ -1608,7 +1608,7 @@
       "province": "shaanxi",
       "batch": 3,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "que-tower-mural",
@@ -1620,7 +1620,7 @@
       "province": "shaanxi",
       "batch": 3,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "court-ladies-mural",
@@ -1632,7 +1632,7 @@
       "province": "shaanxi",
       "batch": 3,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "warring-states-bamboo-slip",
