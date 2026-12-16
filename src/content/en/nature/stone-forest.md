@@ -2,27 +2,26 @@
 id: stone-forest
 name: "Stone Forest"
 nameEn: "Stone Forest"
-
-category: "World Natural Heritage"
-
-
+scientificName: "World Natural Heritage"
+category: "世界自然遗产"
 distribution: "云南省"
 province: yunnan
 provinceName: "云南省"
+protection: "世界自然遗产"
 tags: ["World Natural Heritage", "Nature Treasure"]
 confidence: "high"
-contentStatus: draft
-sources: ["UNESCO 世界遗产名录", "国家林草局/国家公园管理局", " provincial 官方资料"]
+contentStatus: published
+sources: ["UNESCO World Heritage Centre description of the South China Karst property", "Stone Forest Scenic Area Administration report on protection of the World Heritage site", "Yunnan Provincial Forestry and Grassland Bureau note on the Stone Forest World Heritage site", "Kunming Municipal Government account of the Stone Forest nomination", "Institute of Karst Geology, Chinese Academy of Geological Sciences study of karst landforms in Lunan Stone Forest"]
 ---
 
 ## Introduction
-云南石林（Stone Forest）位于云南省，是世界自然遗产地。以其独特的自然景观、丰富的生物多样性和重要的生态功能闻名，是中国的"自然国宝"。
+The Yunnan Stone Forest lies in Shilin Yi Autonomous County, Kunming, about 80 kilometres from the city centre, and forms a key part of the South China Karst World Heritage site. The scenic area covers about 350 square kilometres and includes the Major and Minor Stone Forests, Naigu Stone Forest, Long Lake and Dadieshui, known for classic sword-like and pillar limestone pinnacles. Stone peaks crowd together, strange rocks lie scattered, and the shapes of Sword Peak Pool, Lotus Peak and Ashima look startlingly lifelike, with caves, underground rivers and lakes among them. In June 2007 the Stone Forest entered the UNESCO World Heritage List as part of the first phase of South China Karst, and it is also a national scenic area and 5A scenic area. Shilin is home to the Sani people, whose Ashima legend and Torch Festival add human colour to the stone sea.
 
 ## History
-云南石林历经亿万年地质演化和自然作用形成，记录了地球历史的重要阶段。被列入世界遗产名录，体现了其突出的普遍价值（OUV）获得国际认可。
+Known in earlier times as Stone Gate, the area was visited by the Ming geographer Xu Xiake, whose travel notes described its wonders and gradually made it known. The Sani people farmed among the stones for generations and created oral works such as the long narrative poem Ashima, after which the Ashima rock is named. In the 1930s geologists began scientific study of the karst. It became a national scenic area in 1982, a management office followed in the 1980s and preparatory heritage research began in 1986; in June 2007 UNESCO inscribed the Stone Forest together with Libo in Guizhou and Wulong in Chongqing. The park has since strengthened planning, geological heritage protection and cultural transmission, was rated 5A in 2007, and in the 2010s added smart tourism, eco-parking and visitor dispersal; the Stone Forest Geopark Museum opened in 2019 as a base for earth science education.
 
 ## Body
-云南石林拥有独特的自然景观和生态系统，是众多珍稀野生动物的栖息地。其地质地貌、水文特征和生物群落具有极高的科研价值和美学价值，是开展生态保护和环境教育的天然场所。
+The Stone Forest lies in the eastern Yunnan-Guizhou Plateau, about 1,700 to 2,200 metres above sea level, with Carboniferous to Permian marine carbonate rocks exposed over the area. Long evolution produced dense sword-like, columnar and tower karst pinnacles. Its origin reaches back to seabed deposition about 270 million years ago, later lifted, faulted and dissolved by rain into today's stone array. In the Major Stone Forest the pinnacles are tall and dense, the tallest over thirty metres; Sword Peak Pool mirrors the pillars, Lotus Peak resembles a blooming lotus; the Minor Stone Forest is lower and more open, with Ashima standing by the water; Naigu Stone Forest is built of black limestone among purple soil and wild flowers. The climate is mild and humid, vegetation mostly subtropical evergreen broad-leaved forest and scrub, with cacti, succulents and mosses in crevices; Long Lake is a natural karst lake and Dadieshui Falls drops about 90 metres. Sani Torch Festival, Mizhi Festival, embroidery and folk songs live on.
 
 ## Value
-云南石林是中国的自然瑰宝，具有生态、科研、美学和文化多重价值。保护云南石林就是保护中国的自然遗产，为子孙后代留下宝贵的自然资源。
+The Stone Forest shows the typical form and full evolution of sword-like karst pinnacles and is among the most concentrated and best preserved sword karsts in the world, an important sample for studying karst development, palaeogeography and rock dissolution. Its landscape and scientific value were internationally recognised in 2007. Lying on the divide between the upper Yangtze and upper Pearl River basins, its karst groundwater system matters for regional supply and water conservation, and its lakes, falls and springs are part of local water resources. The Stone Forest and Sani culture are intertwined: the Ashima legend is national intangible heritage and the Torch Festival draws many visitors. Core-zone protection, curbs on mining and building, and geological monitoring have let the park combine conservation with tourism, boosting restaurants, guesthouses and ethnic handicrafts in Shilin and beyond.
