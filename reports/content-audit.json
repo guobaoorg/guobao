@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-16T10:14:17.340Z",
+ "generatedAt": "2026-12-16T10:15:00.380Z",
  "gate": false,
  "summary": {
   "nature": {
-   "total": 45,
-   "pass": 45,
+   "total": 46,
+   "pass": 46,
    "warn": 0,
    "fail": 0,
    "byStatus": {
-    "published": 45
+    "published": 46
    },
    "dimFail": {},
    "dimWarn": {},
@@ -47,6 +47,15 @@
    "site": "nature",
    "id": "chinese-sturgeon",
    "name": "中华鲟",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "nature",
+   "id": "clouded-leopard",
+   "name": "云豹",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",

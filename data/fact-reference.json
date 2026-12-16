@@ -2120,6 +2120,15 @@
       "protection": "国家一级",
       "iucn": "易危(VU)",
       "province": "qinghai"
+    },
+    {
+      "name": "云豹",
+      "nameEn": "Clouded Leopard",
+      "scientificName": "Neofelis nebulosa",
+      "category": "哺乳动物",
+      "protection": "国家一级",
+      "iucn": "易危(VU)",
+      "province": "yunnan"
     }
   ]
 }
