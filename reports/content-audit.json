@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-16T05:56:14.685Z",
+ "generatedAt": "2026-12-16T05:58:52.331Z",
  "gate": false,
  "summary": {
   "relics": {
-   "total": 171,
-   "pass": 171,
+   "total": 176,
+   "pass": 176,
    "warn": 0,
    "fail": 0,
    "byStatus": {
-    "published": 171
+    "published": 176
    },
    "dimFail": {},
    "dimWarn": {},
@@ -315,6 +315,15 @@
   },
   {
    "site": "relics",
+   "id": "celadon-ewer-with-phoenix-head-and-dragon-handle",
+   "name": "唐青釉凤首龙柄壶",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
    "id": "celadon-granary-jar-with-applied-figurines-yong-an-third-year-mark",
    "name": "吴“永安三年”款青釉堆塑谷仓罐",
    "status": "published",
@@ -353,6 +362,15 @@
    "site": "relics",
    "id": "celadon-zun-with-mythical-beast",
    "name": "西晋青釉神兽尊",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
+   "id": "changsha-kiln-celadon-jar-with-brown-and-blue-splashes",
+   "name": "唐长沙窑青釉褐蓝彩双系罐",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -945,6 +963,15 @@
   },
   {
    "site": "relics",
+   "id": "lushan-kiln-black-glazed-drum-with-blue-splashes",
+   "name": "唐鲁山窑黑釉蓝斑腰鼓",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
    "id": "maoling-stone-carvings",
    "name": "茂陵石雕",
    "status": "published",
@@ -1494,6 +1521,15 @@
   },
   {
    "site": "relics",
+   "id": "tri-colour-glazed-camel-with-musicians",
+   "name": "唐代陶骆驼载乐舞三彩俑",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
    "id": "vermilion-lacquered-wooden-bowl",
    "name": "河姆渡出土朱漆碗",
    "status": "published",
@@ -1523,6 +1559,15 @@
    "site": "relics",
    "id": "white-glazed-flask-with-green-splashes",
    "name": "北齐白釉绿彩长颈瓶",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
+   "id": "white-glazed-twin-flask-with-dragon-handles",
+   "name": "隋白釉龙柄双联传瓶",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",

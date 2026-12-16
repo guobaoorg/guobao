@@ -1,0 +1,28 @@
+---
+id: lushan-kiln-black-glazed-drum-with-blue-splashes
+name: "Tang Lushan Kiln Black-glazed Drum with Blue Splashes"
+era: "唐"
+category: "瓷器"
+museum: "故宫博物院"
+province: beijing
+provinceName: "北京市"
+batch: 3
+protection: "Grade I"
+excavation: ""
+tags: ["Porcelain", "Tang Dynasty", "Forbidden from Export"]
+confidence: "high"
+contentStatus: published
+sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Palace Museum collection note on the Lushan kiln flower-glazed drum", "Palace Museum glaze entry on flower ware", "People's Daily Online article on ceramics forbidden from exhibition abroad", "Pingdingshan Daily feature on Lushan flower-ware porcelain"]
+---
+
+## Introduction
+The Tang Lushan Kiln Black-glazed Drum with Blue Splashes, called the Lushan kiln flower-glazed drum by the Palace Museum, is a Tang flower-glazed porcelain from Lushan kiln in the third batch of relics forbidden from exhibition abroad, kept in the Palace Museum and the only complete transmitted Tang flower-glaze drum. The drum is 58.9 cm long with a drum face 22.2 cm in diameter. It has wide mouths and a slender waist, both ends broad like trumpets and the middle drawn in, seven raised string ridges round the body, and flower glaze over all: on an even jet-black ground, moon-white and sky-blue glaze was dotted, painted, poured and dabbed, fusing in the heat into patches of blue-white differing in size and shape, like colour on black satin, or clouds and ink washes, elegant and lovely. The waist drum was originally a wooden instrument from the Western Regions, and making its barrel in porcelain is distinctive. In the 1970s Palace Museum and Henan Museum researchers followed Nan Zhuo's Tang text, which says that the drum is either Qingzhou stoneware or Lushan flower ware, to Lushan in Henan, found black-glazed flower-ware drum sherds identical in character, and proved this drum to be Lushan ware.
+
+## History
+The waist drum, also called the clapped drum, came from the Western Regions as a wooden barrel with cowhide heads, cords gathering at the waist to tune it; it was played on the lap or hung before the chest and struck with the hands, and murals at Dunhuang and Yungang show many musicians playing it. Through the Jin, Southern and Northern Dynasties, Sui and Tang it entered Tang court and popular ensembles, and Tang potters also fired ceramic drums in its form. Lushan kiln at Duandian, Lushan, Henan, began in the Tang and lasted through Song and Jin to Yuan, one of the main Tang producers of flower ware. Nan Zhuo's Records of the Jie Drum report the Tang emperor Xuanzong and his minister Song Jing speaking of drums as either Qingzhou stoneware or Lushan flower ware, so the name entered literature. Yet the kiln's location was long forgotten and the source of transmitted drums uncertain. In the 1970s researchers from the Palace Museum and Henan Museum went to Lushan with this clue and found sherds of black-glazed flower-ware drums at Duandian whose clay, glaze and ridges matched the transmitted drum exactly, proving Lushan kiln origin. In May 2006 the Duandian kiln site was listed as a national key cultural relic, and in May 2021 Lushan kiln firing technique entered the fifth national intangible heritage list. In 2013 the drum was listed in the third batch of relics forbidden from exhibition abroad.
+
+## Body
+The drum was thrown of porcelain clay as a hollow barrel, flaring at both ends in the form called wide heads and slender waist: the mouths open wide, 22.2 cm across at the drum face, with thick level rounded rims; the body narrows gradually from both ends to the waist, 58.9 cm long overall, the outline like two trumpets joined. Seven raised string ridges ring the body from rim to waist, dividing and decorating the barrel and checking the flow of glaze in firing. The whole is glazed. A black ground glaze rich in iron was applied first, then moon-white and sky-blue glaze dotted, splashed and poured over it; patches round or square, gathered or scattered, ran and diffused over the bright black ground, producing black, blue and white trans-mutation with a glassy sheen. Inside the barrel the unglazed clay is greyish white; the vessel is large and regular, its lines soft yet taut. Black ground with blue-white flowers transformed the monochrome look of Tang porcelain; the patches were not painted into a regular pattern but formed by different glazes flowing and fusing at high temperature, every mark unrepeatable, an early successful practice of high-temperature trans-mutation glaze in China.
+
+## Value
+The drum is the only complete transmitted Tang flower-ware drum, an unrivalled standard for its form, body, glaze and firing. Making a Western Regions instrument in porcelain joins instrument form to ceramic craft, reflecting the flourishing Tang music and dance culture and the popularity of Central Asian music in China, and witnessing exchange along the Silk Road. Its black ground and blue-white flower glaze is a pioneering attempt to let different glazes interact at high temperature, breaking the monopoly of monochrome glaze and opening the way for the trans-mutation and phase-separated glazes of Jun and Ru kilns in the Song; it is a milestone in Chinese ceramic glaze history. It is also a classic case of kiln origin established by matching textual record with kiln-site archaeology. In 2013 it was listed in the third batch of relics forbidden from exhibition abroad.

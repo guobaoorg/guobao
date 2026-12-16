@@ -2064,7 +2064,7 @@
       "province": "tianjin",
       "batch": 3,
       "existing": false,
-      "done": false
+      "done": true
     },
     {
       "id": "celadon-ewer-with-phoenix-head-and-dragon-handle",
@@ -2076,7 +2076,7 @@
       "province": "beijing",
       "batch": 3,
       "existing": false,
-      "done": false
+      "done": true
     },
     {
       "id": "lushan-kiln-black-glazed-drum-with-blue-splashes",
@@ -2088,7 +2088,7 @@
       "province": "beijing",
       "batch": 3,
       "existing": false,
-      "done": false
+      "done": true
     },
     {
       "id": "tri-colour-glazed-camel-with-musicians",
@@ -2100,7 +2100,7 @@
       "province": "beijing",
       "batch": 3,
       "existing": false,
-      "done": false
+      "done": true
     },
     {
       "id": "changsha-kiln-celadon-jar-with-brown-and-blue-splashes",
@@ -2112,7 +2112,7 @@
       "province": "jiangsu",
       "batch": 3,
       "existing": false,
-      "done": false
+      "done": true
     },
     {
       "id": "yue-kiln-celadon-ewer-with-figure-appliqu",
