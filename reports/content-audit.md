@@ -1,6 +1,6 @@
 # 内容质量审计报告（content-audit）
 
-> 生成时间：2026-12-16T23:35:14.592Z
+> 生成时间：2026-12-16T23:38:38.941Z
 > 工具：`scripts/verify-content.mjs`（CONTENT-STANDARD v1.0）
 > 模式：CI 门禁 --gate（仅 craft）
 
@@ -8,7 +8,7 @@
 
 | 分站 | 条目 | pass | warn | fail | published | migrated | draft | 其他状态 |
 |---|---|---|---|---|---|---|---|---|
-| craft | 242 | 242 | 0 | 0 | 242 | 0 | 0 | — |
+| craft | 300 | 300 | 0 | 0 | 300 | 0 | 0 | — |
 
 ## 2. 各维度命中（fail 命中次数 / warn 命中次数）
 
@@ -23,7 +23,7 @@
 
 ## 4. 已发布（published）门禁状态
 
-- published 条目：**242** 条；其中 pass **242** / warn 0 / fail 0
+- published 条目：**300** 条；其中 pass **300** / warn 0 / fail 0
 - ✅ 门禁通过
 
 ## 5. 未启用 / 部分启用的维度

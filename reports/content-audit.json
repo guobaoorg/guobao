@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-16T23:35:14.592Z",
+ "generatedAt": "2026-12-16T23:38:38.941Z",
  "gate": true,
  "summary": {
   "craft": {
-   "total": 242,
-   "pass": 242,
+   "total": 300,
+   "pass": 300,
    "warn": 0,
    "fail": 0,
    "byStatus": {
-    "published": 242
+    "published": 300
    },
    "dimFail": {},
    "dimWarn": {},
@@ -16,6 +16,15 @@
   }
  },
  "results": [
+  {
+   "site": "craft",
+   "id": "anhua-qianliang-tea",
+   "name": "安化千两茶制作技艺",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
   {
    "site": "craft",
    "id": "ansai-paper-cutting",
@@ -36,6 +45,15 @@
   },
   {
    "site": "craft",
+   "id": "anshun-dixi-opera",
+   "name": "安顺地戏",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
    "id": "anxi-tieguanyin",
    "name": "安溪铁观音制作技艺",
    "status": "published",
@@ -47,6 +65,15 @@
    "site": "craft",
    "id": "baguazhang",
    "name": "八卦掌",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "bai-raosanling",
+   "name": "白族绕三灵",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -90,8 +117,35 @@
   },
   {
    "site": "craft",
+   "id": "bian-embroidery",
+   "name": "汴绣",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "biluochun-tea",
+   "name": "碧螺春制作技艺",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
    "id": "buyi-brocade",
    "name": "布依族织锦",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "caicha-opera",
+   "name": "采茶戏",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -171,6 +225,24 @@
   },
   {
    "site": "craft",
+   "id": "chongyang-festival",
+   "name": "重阳节",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "cizhou-kiln",
+   "name": "磁州窑烧制技艺",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
    "id": "clay-figurine-zhang",
    "name": "天津泥人张彩塑",
    "status": "published",
@@ -198,15 +270,6 @@
   },
   {
    "site": "craft",
-   "id": "dai-slow-pottery-2",
-   "name": "傣族慢轮制陶",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "craft",
    "id": "dai-slow-wheel-pottery",
    "name": "傣族慢轮制陶技艺",
    "status": "published",
@@ -225,6 +288,15 @@
   },
   {
    "site": "craft",
+   "id": "dayu-ceremony",
+   "name": "大禹祭典",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
    "id": "dehua-white-porcelain",
    "name": "德化白瓷烧制技艺",
    "status": "published",
@@ -234,8 +306,26 @@
   },
   {
    "site": "craft",
+   "id": "dezhou-braised-chicken",
+   "name": "德州扒鸡制作技艺",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
    "id": "dianju-opera",
    "name": "滇剧",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "dong-e-ejiao",
+   "name": "东阿阿胶制作技艺",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -342,6 +432,24 @@
   },
   {
    "site": "craft",
+   "id": "fengyang-huagu",
+   "name": "凤阳花鼓",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "fenjiu-brewing",
+   "name": "汾酒酿制技艺",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
    "id": "filigree-inlay",
    "name": "花丝镶嵌制作技艺",
    "status": "published",
@@ -378,6 +486,42 @@
   },
   {
    "site": "craft",
+   "id": "foshan-zumiao-fair",
+   "name": "佛山祖庙庙会",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "fuding-white-tea",
+   "name": "福鼎白茶制作技艺",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "fuling-pickled-mustard",
+   "name": "涪陵榨菜传统制作技艺",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "fuxi-ceremony",
+   "name": "太昊伏羲祭典",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
    "id": "fuxin-agate-carving",
    "name": "阜新玛瑙雕",
    "status": "published",
@@ -389,6 +533,15 @@
    "site": "craft",
    "id": "fuzhou-bodiless-lacquerware",
    "name": "福州脱胎漆器髹饰技艺",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "fuzhou-pinghua",
+   "name": "福州评话",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -432,6 +585,24 @@
   },
   {
    "site": "craft",
+   "id": "guan-public-faith",
+   "name": "关公信俗",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "guangdong-lion",
+   "name": "广东醒狮",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
    "id": "guangdong-music",
    "name": "广东音乐",
    "status": "published",
@@ -441,8 +612,26 @@
   },
   {
    "site": "craft",
+   "id": "guangfu-nut-carving",
+   "name": "光福核雕",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
    "id": "guiju-opera",
    "name": "桂剧",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "gujinggong-liquor",
+   "name": "古井贡酒酿造技艺",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -531,8 +720,26 @@
   },
   {
    "site": "craft",
+   "id": "henan-zhuizi",
+   "name": "河南坠子",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
    "id": "hu-brush-making",
    "name": "湖笔制作技艺",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "huadeng-opera",
+   "name": "花灯戏",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -569,6 +776,15 @@
    "site": "craft",
    "id": "huangmei-opera",
    "name": "黄梅戏",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "huangshan-maofeng-tea",
+   "name": "黄山毛峰制作技艺",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -622,15 +838,6 @@
   {
    "site": "craft",
    "id": "hui-opera",
-   "name": "徽剧",
-   "status": "published",
-   "verdict": "pass",
-   "tier": "curated",
-   "issues": []
-  },
-  {
-   "site": "craft",
-   "id": "huiju-opera",
    "name": "徽剧",
    "status": "published",
    "verdict": "pass",
@@ -711,6 +918,24 @@
   },
   {
    "site": "craft",
+   "id": "jian-ware",
+   "name": "建窑建盏烧制技艺",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "jianchuan-wood-carving",
+   "name": "剑川木雕",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
    "id": "jianghan-shadow-puppetry",
    "name": "江汉平原皮影戏",
    "status": "published",
@@ -774,6 +999,15 @@
   },
   {
    "site": "craft",
+   "id": "jing-embroidery",
+   "name": "京绣",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
    "id": "jingdezhen-porcelain",
    "name": "景德镇手工制瓷技艺",
    "status": "published",
@@ -792,8 +1026,17 @@
   },
   {
    "site": "craft",
-   "id": "jinju-opera",
-   "name": "晋剧",
+   "id": "jingyun-dagu",
+   "name": "京韵大鼓",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "jinhua-ham",
+   "name": "金华火腿腌制技艺",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -812,6 +1055,15 @@
    "site": "craft",
    "id": "jun-porcelain",
    "name": "钧瓷烧制技艺",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "junshan-yinzhen-tea",
+   "name": "君山银针茶制作技艺",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -846,6 +1098,15 @@
   },
   {
    "site": "craft",
+   "id": "lantern-festival",
+   "name": "元宵节",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
    "id": "lanzhou-taiping-drum",
    "name": "兰州太平鼓",
    "status": "published",
@@ -857,6 +1118,15 @@
    "site": "craft",
    "id": "li-original-pottery",
    "name": "黎族原始制陶技艺",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "li-textile",
+   "name": "黎族传统纺染织绣技艺",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -882,8 +1152,35 @@
   },
   {
    "site": "craft",
+   "id": "liuan-guapian-tea",
+   "name": "六安瓜片制作技艺",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "liuqin-opera",
+   "name": "柳琴戏",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
    "id": "liusanjie-folksong",
    "name": "刘三姐歌谣",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "liuzi-opera",
+   "name": "柳子戏",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -954,8 +1251,17 @@
   },
   {
    "site": "craft",
-   "id": "luju-opera",
-   "name": "吕剧",
+   "id": "luzhou-liquor",
+   "name": "泸州老窖酒酿制技艺",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "maoqiang-opera",
+   "name": "茂腔",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -965,6 +1271,15 @@
    "site": "craft",
    "id": "mazu-ceremony",
    "name": "妈祖祭典",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "mengding-tea",
+   "name": "蒙顶山茶传统制作技艺",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -1017,6 +1332,24 @@
   },
   {
    "site": "craft",
+   "id": "miao-sister-festival",
+   "name": "苗族姊妹节",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "miaofengshan-fair",
+   "name": "妙峰山庙会",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
    "id": "mid-autumn-festival",
    "name": "中秋节",
    "status": "published",
@@ -1062,6 +1395,15 @@
   },
   {
    "site": "craft",
+   "id": "mongol-medicine",
+   "name": "蒙医药",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
    "id": "mongolian-long-song",
    "name": "蒙古长调",
    "status": "published",
@@ -1082,6 +1424,15 @@
    "site": "craft",
    "id": "moutai-liquor-brewing",
    "name": "茅台酒酿制技艺",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "muqian-opera",
+   "name": "目连戏",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -1170,8 +1521,26 @@
   },
   {
    "site": "craft",
+   "id": "nuo-opera",
+   "name": "傩戏",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
    "id": "nüwa-ceremony",
    "name": "女娲祭典",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "ou-embroidery",
+   "name": "瓯绣",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -1208,6 +1577,15 @@
    "site": "craft",
    "id": "pipa-art",
    "name": "琵琶艺术",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "pixian-doubanjiang",
+   "name": "郫县豆瓣传统制作技艺",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -1332,6 +1710,15 @@
   },
   {
    "site": "craft",
+   "id": "quanjude-roast-duck",
+   "name": "全聚德挂炉烤鸭技艺",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
    "id": "quanzhou-marionette",
    "name": "泉州提线木偶戏",
    "status": "published",
@@ -1404,8 +1791,35 @@
   },
   {
    "site": "craft",
+   "id": "shandong-kuaishu",
+   "name": "山东快书",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "shandong-qinshu",
+   "name": "山东琴书",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
    "id": "shangdang-bangzi",
    "name": "上党梆子",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "shanxi-mature-vinegar",
+   "name": "山西老陈醋酿制技艺",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -1530,6 +1944,15 @@
   },
   {
    "site": "craft",
+   "id": "suzhou-jinzhuan-brick",
+   "name": "苏州御窑金砖制作技艺",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
    "id": "suzhou-kesi-silk-tapestry",
    "name": "苏州缂丝织造技艺",
    "status": "published",
@@ -1550,6 +1973,15 @@
    "site": "craft",
    "id": "taiji-quan",
    "name": "太极拳",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "taiping-houkui-tea",
+   "name": "太平猴魁制作技艺",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -1620,8 +2052,26 @@
   },
   {
    "site": "craft",
+   "id": "tianjin-shidiao",
+   "name": "天津时调",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
    "id": "tibetan-carpet",
    "name": "藏族鞣皮技艺",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "tibetan-medicine",
+   "name": "藏医药",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -1694,6 +2144,15 @@
    "site": "craft",
    "id": "tu-embroidery",
    "name": "土族盘绣",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "tu-nadun",
+   "name": "土族纳顿节",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -1827,6 +2286,15 @@
   },
   {
    "site": "craft",
+   "id": "wuyin-opera",
+   "name": "五音戏",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
    "id": "xi-opera",
    "name": "锡剧",
    "status": "published",
@@ -1872,8 +2340,17 @@
   },
   {
    "site": "craft",
-   "id": "xiju-opera",
-   "name": "锡剧",
+   "id": "xibe-embroidery",
+   "name": "锡伯族刺绣",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "xifeng-liquor",
+   "name": "西凤酒酿造技艺",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -1883,6 +2360,15 @@
    "site": "craft",
    "id": "xingyiquan",
    "name": "形意拳",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "xinyang-maojian-tea",
+   "name": "信阳毛尖茶制作技艺",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -1901,6 +2387,15 @@
    "site": "craft",
    "id": "xuan-paper-making",
    "name": "宣纸制作技艺",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "xuanwei-ham",
+   "name": "宣威火腿制作技艺",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -1989,6 +2484,15 @@
   },
   {
    "site": "craft",
+   "id": "yao-long-drum",
+   "name": "瑶族长鼓舞",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
    "id": "yao-panwang-festival",
    "name": "瑶族盘王节",
    "status": "published",
@@ -2000,6 +2504,15 @@
    "site": "craft",
    "id": "yaozhou-kiln-porcelain",
    "name": "耀州窑陶瓷烧制技艺",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "yingge-dance",
+   "name": "英歌舞",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -2117,6 +2630,15 @@
    "site": "craft",
    "id": "zhangzhou-woodblock",
    "name": "漳州木版年画",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "zhenjiang-vinegar",
+   "name": "镇江恒顺香醋酿制技艺",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",

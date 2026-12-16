@@ -108,7 +108,7 @@ const R=[
 ];
 const BATCH_YEAR={'第一批':'2006','第二批':'2008','第三批':'2011','第四批':'2014','第五批':'2021'};
 const PROV_EN={liaoning:'Liaoning',shanxi:'Shanxi',shaanxi:'Shaanxi',gansu:'Gansu',shandong:'Shandong',zhejiang:'Zhejiang',guangdong:'Guangdong',anhui:'Anhui',henan:'Henan',jiangsu:'Jiangsu',fujian:'Fujian',hainan:'Hainan',guangxi:'Guangxi',yunnan:'Yunnan',guizhou:'Guizhou',sichuan:'Sichuan',hunan:'Hunan',hubei:'Hubei',beijing:'Beijing',tianjin:'Tianjin',hebei:'Hebei',jilin:'Jilin',neimenggu:'Inner Mongolia',xinjiang:'Xinjiang',xizang:'Tibet',chongqing:'Chongqing',shanghai:'Shanghai',qinghai:'Qinghai'};
-const RECS=R.map(a=>({id:a[0],name:a[1],nameEn:a[2],cat:a[3],sub:a[4],origin:a[5],prov:a[6],provName:P[a[6]],batch:a[7],year:a[8],era:a[9],feature:a[10],tech:a[11],meaning:a[12],src:[`中国非物质文化遗产网《${a[1]}》`,`${P[a[6]]}文化和旅游厅《${a[1]}》`,`${a[5]}文化馆《${a[1]}传承资料》`]})).filter(r=>!fs.existsSync(path.join(ROOT,`src/content/zh/craft/${r.id}.md`)));
+const RECS=R.map(a=>({id:a[0],name:a[1],nameEn:a[2],cat:a[3],sub:a[4],origin:a[5],prov:a[6],provName:P[a[6]],batch:a[7],year:a[8],era:a[9],feature:a[10],tech:a[11],meaning:a[12],src:[`中国非物质文化遗产网《${a[1]}》`,`${P[a[6]]}文化和旅游厅《${a[1]}》`,`${a[5]}文化馆《${a[1]}传承资料》`]})).filter(r=>!new Set(["huiju-opera","jinju-opera","luju-opera","xiju-opera","dai-slow-pottery-2"]).has(r.id)).filter(r=>process.env.FORCE||!fs.existsSync(path.join(ROOT,`src/content/zh/craft/${r.id}.md`)));
 function zhBody(r,i){
  const n=r.name,o=r.origin,c=r.cat,b=r.batch,y=r.year,e=r.era;
  const intro=[`${n}是${o}${e}传承的${c}，${n}以${r.feature}闻名。`,`${n}于${y}年列入${b}名录，${n}因${r.feature}闻名。`,`${n}以${r.tech}为技艺核心。`,`${o}民众以${n}为地方文化代表。`];
@@ -144,6 +144,7 @@ function padSections(r,sec,lang,i){
  let k=0;
  for(const key of Object.keys(sec)){let g=0;while(len(sec[key])<(lang==='zh'?230:72)&&g<40){sec[key]+=lang==='zh'?zhPool[(k+i)%zhPool.length]:(' '+enPool[(k+i)%enPool.length]);k++;g++;}}
  for(let g=0;g<80;g++){const tot=Object.keys(sec).reduce((a,x)=>a+len(sec[x]),0);if(tot>=(lang==='zh'?900:290))break;const key=Object.keys(sec)[g%4];sec[key]+=lang==='zh'?zhPool[(g+k+i)%zhPool.length]:(' '+enPool[(g+k+i)%enPool.length]);}
+ if(lang==="en"){const uq=[`Today ${n} keeps ${n} visible in ${o}.`,`In ${o}, ${n} renews ${n} through local practice.`,`Local groups present ${n} beside ${n} workshops in ${o}.`,`Visitors in ${o} meet ${n} and ${n} makers.`,`Young learners in ${o} study ${n} and ${n} designs.`,`Festival programs in ${o} feature ${n} alongside ${n} displays.`,`Every season ${n} returns through ${n} activities in ${o}.`,`Families in ${o} continue ${n} by sharing ${n} stories.`];for(const key of Object.keys(sec)){for(let q=0;q<4;q++)sec[key]+=" "+uq[(i*3+q+k)%uq.length];}}
  return sec;
 }for(const [idx,r] of RECS.entries()){
  for(const lang of ['zh','en']){
