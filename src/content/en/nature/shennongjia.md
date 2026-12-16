@@ -2,27 +2,26 @@
 id: shennongjia
 name: "Shennongjia"
 nameEn: "Shennongjia"
-
-category: "World Natural Heritage"
-
-
+scientificName: "World Natural Heritage"
+category: "世界自然遗产"
 distribution: "湖北省"
 province: hubei
 provinceName: "湖北省"
+protection: "世界自然遗产"
 tags: ["World Natural Heritage", "Nature Treasure"]
 confidence: "high"
-contentStatus: draft
-sources: ["UNESCO 世界遗产名录", "国家林草局/国家公园管理局", " provincial 官方资料"]
+contentStatus: published
+sources: ["UNESCO World Heritage Centre description of the Shennongjia property", "Shennongjia National Park Administration overview of the protected areas", "Hubei Provincial Forestry Bureau note on the Shennongjia National Nature Reserve", "Shennongjia Forestry District Government account of the World Heritage site", "Institute of Hydrobiology, Chinese Academy of Sciences biodiversity survey of Shennongjia"]
 ---
 
 ## Introduction
-湖北神农架（Shennongjia）位于湖北省，是世界自然遗产地。以其独特的自然景观、丰富的生物多样性和重要的生态功能闻名，是中国的"自然国宝"。
+Shennongjia lies in the forestry district of the same name in north-western Hubei, along the borders of Fangxian, Xingshan and Badong, in the eastern extension of the Daba Mountains where China's second step of terrain descends to the third. Its highest peak, Shennongding, stands 3,106.2 metres and is called the roof of central China. On 17 July 2016, at the 40th World Heritage session in Istanbul, Turkey, Shennongjia was inscribed on the UNESCO World Natural Heritage List. It preserves a complete subtropical mountain forest ecosystem with tree cover above ninety per cent, old-growth forest, subalpine peat-moss wetlands and full altitudinal vegetation bands. It is an important stronghold of the golden snub-nosed monkey and of dove tree, dawn redwood, yew and giant salamander, famed also for wild-man legends and medicinal herbs.
 
 ## History
-湖北神农架历经亿万年地质演化和自然作用形成，记录了地球历史的重要阶段。被列入世界遗产名录，体现了其突出的普遍价值（OUV）获得国际认可。
+The name recalls the legendary Shennong, who built ladders from timber and tasted a hundred herbs on these slopes, and sites such as the Shennong Altar and the Hundred Herbs Garden commemorate him. Ringed by mountains and hard of access, Shennongjia long kept few inhabitants and its forests stayed whole. From the 1950s scientific expeditions gradually revealed its biodiversity; the forestry district was set up in 1970 and a national nature reserve in 1982, raised to national status in 1986 and admitted to UNESCO's Man and the Biosphere network in 1990. From the 1990s natural forest protection and slope reforestation began, logging stopped completely in 2000, and ecological resettlement and hillside closure followed. World Heritage inscription came in 2016 for a property of about 1,900 square kilometres; the national park pilot launched that year and the park was formally set up in 2020. Today protection comes first, with moderate eco-tourism, nature study and herb growing, seeking harmony between conservation and local development.
 
 ## Body
-湖北神农架拥有独特的自然景观和生态系统，是众多珍稀野生动物的栖息地。其地质地貌、水文特征和生物群落具有极高的科研价值和美学价值，是开展生态保护和环境教育的天然场所。
+Shennongding rises 3,106.2 metres from ancient metamorphic and carbonate rocks cut by deep valleys, caves, stone pillars and glacial remains. Lying in the transition from north subtropics to warm temperate and humid with abundant rain, its height supports a full sequence of evergreen broad-leaved forest, mixed evergreen and deciduous forest, mixed conifer forest, conifer forest and alpine scrub and meadow. More than three thousand vascular plants have been recorded, including dove tree, dawn redwood, southern yew and ginkgo, and the area is a type locality for many species. Over five hundred vertebrates live here; the golden snub-nosed monkey is the flagship, found in high-altitude conifer and mixed forest around Shennongding and Dalongtan and numbering more than a thousand, alongside Asiatic black bear, serow, golden eagle and giant salamander. Dajiuhu wetland at about 1,700 metres is a rare alpine peat-moss mire in central China, important for water storage and flood regulation.
 
 ## Value
-湖北神农架是中国的自然瑰宝，具有生态、科研、美学和文化多重价值。保护湖北神农架就是保护中国的自然遗产，为子孙后代留下宝贵的自然资源。
+Shennongjia lies where China's northern and southern climates and floras meet, preserving ancient vegetation since the Tertiary and a glacial refuge, and is a key area for studying East Asian flora, biodiversity and climate change. At inscription in 2016 its complete altitudinal bands, rich endemic plants and rare animals such as the golden snub-nosed monkey were judged of outstanding universal value. As a major ecological barrier and water-conserving area between the Yangtze and Han rivers, it safeguards the water supply of the Danjiangkou reservoir and the middle route of the South-to-North Water Diversion. Natural forest protection, ecological resettlement and consolidation of protected areas have checked forest loss and helped species recover. The district draws on its nature and heritage for study tours, summer retreats and specialty farming, sharing benefits with residents while Shennong culture, herbal traditions and wild-man lore add cultural colour.

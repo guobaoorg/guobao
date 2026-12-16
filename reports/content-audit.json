@@ -1,37 +1,37 @@
 {
- "generatedAt": "2026-12-16T06:22:15.569Z",
+ "generatedAt": "2026-12-16T06:24:19.770Z",
  "gate": false,
  "summary": {
   "nature": {
    "total": 35,
-   "pass": 17,
+   "pass": 21,
    "warn": 0,
-   "fail": 18,
+   "fail": 14,
    "byStatus": {
-    "published": 17,
-    "draft": 18
+    "published": 21,
+    "draft": 14
    },
    "dimFail": {
-    "structure": 104,
-    "specificity": 103,
-    "template": 91,
-    "bilingual": 18
+    "structure": 80,
+    "specificity": 79,
+    "template": 71,
+    "bilingual": 14
    },
    "dimWarn": {},
    "reasonCount": {
-    "missing_field": 68,
-    "zh_too_short": 18,
-    "section_too_short": 72,
-    "facts_low": 18,
-    "banned_phrase": 18,
-    "source_generic": 17,
-    "sources_reused": 17,
-    "template_similarity_zh": 17,
-    "opening_reused": 17,
-    "en_too_short": 18,
-    "en_has_cjk": 18,
+    "missing_field": 52,
+    "zh_too_short": 14,
+    "section_too_short": 56,
+    "facts_low": 14,
+    "banned_phrase": 14,
+    "source_generic": 13,
+    "sources_reused": 13,
+    "template_similarity_zh": 13,
+    "opening_reused": 13,
+    "en_too_short": 14,
+    "en_has_cjk": 14,
     "template_similarity_en": 5,
-    "facts_sections_low": 13
+    "facts_sections_low": 9
    }
   }
  },
@@ -144,7 +144,7 @@
      "level": "fail",
      "dim": "template",
      "code": "sources_reused",
-     "message": "sources 组合与另外 33 条完全相同（模板化来源）"
+     "message": "sources 组合与另外 25 条完全相同（模板化来源）"
     },
     {
      "level": "fail",
@@ -359,7 +359,7 @@
      "level": "fail",
      "dim": "template",
      "code": "sources_reused",
-     "message": "sources 组合与另外 33 条完全相同（模板化来源）"
+     "message": "sources 组合与另外 25 条完全相同（模板化来源）"
     },
     {
      "level": "fail",
@@ -483,7 +483,7 @@
      "level": "fail",
      "dim": "template",
      "code": "sources_reused",
-     "message": "sources 组合与另外 33 条完全相同（模板化来源）"
+     "message": "sources 组合与另外 25 条完全相同（模板化来源）"
     },
     {
      "level": "fail",
@@ -527,119 +527,10 @@
    "site": "nature",
    "id": "huanglong-scenic-area",
    "name": "黄龙风景名胜区",
-   "status": "draft",
-   "verdict": "fail",
+   "status": "published",
+   "verdict": "pass",
    "tier": "curated",
-   "issues": [
-    {
-     "level": "fail",
-     "dim": "structure",
-     "code": "missing_field",
-     "message": "缺字段 scientificName"
-    },
-    {
-     "level": "fail",
-     "dim": "structure",
-     "code": "missing_field",
-     "message": "缺字段 protection"
-    },
-    {
-     "level": "fail",
-     "dim": "structure",
-     "code": "zh_too_short",
-     "message": "中文全文 259 字 < 800"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "section_too_short",
-     "message": "分段「简介」55 字 < 150"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "section_too_short",
-     "message": "分段「历史」61 字 < 150"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "section_too_short",
-     "message": "分段「本体」79 字 < 150"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "section_too_short",
-     "message": "分段「价值」64 字 < 150"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "facts_low",
-     "message": "硬事实 1 个 < 5"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "facts_sections_low",
-     "message": "含硬事实的段落 1 段 < 2"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "套话「具有极高的…价值」"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "source_generic",
-     "message": "来源不具体： provincial 官方资料"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "sources_reused",
-     "message": "sources 组合与另外 33 条完全相同（模板化来源）"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "template_similarity_zh",
-     "message": "中文跨条目 8 字重合率 75.0%（≥ 20%）"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "opening_reused",
-     "message": "段落开头句跨条目复用（3 处）"
-    },
-    {
-     "level": "fail",
-     "dim": "structure",
-     "code": "missing_field",
-     "message": "缺字段 scientificName"
-    },
-    {
-     "level": "fail",
-     "dim": "structure",
-     "code": "missing_field",
-     "message": "缺字段 protection"
-    },
-    {
-     "level": "fail",
-     "dim": "structure",
-     "code": "en_too_short",
-     "message": "英文 6 词 < 250"
-    },
-    {
-     "level": "fail",
-     "dim": "bilingual",
-     "code": "en_has_cjk",
-     "message": "英文正文含中文字符 259 个"
-    }
-   ]
+   "issues": []
   },
   {
    "site": "nature",
@@ -728,13 +619,13 @@
      "level": "fail",
      "dim": "template",
      "code": "sources_reused",
-     "message": "sources 组合与另外 33 条完全相同（模板化来源）"
+     "message": "sources 组合与另外 25 条完全相同（模板化来源）"
     },
     {
      "level": "fail",
      "dim": "template",
      "code": "template_similarity_zh",
-     "message": "中文跨条目 8 字重合率 74.7%（≥ 20%）"
+     "message": "中文跨条目 8 字重合率 73.2%（≥ 20%）"
     },
     {
      "level": "fail",
@@ -846,7 +737,7 @@
      "level": "fail",
      "dim": "template",
      "code": "sources_reused",
-     "message": "sources 组合与另外 33 条完全相同（模板化来源）"
+     "message": "sources 组合与另外 25 条完全相同（模板化来源）"
     },
     {
      "level": "fail",
@@ -890,119 +781,10 @@
    "site": "nature",
    "id": "mount-sanqing",
    "name": "江西三清山",
-   "status": "draft",
-   "verdict": "fail",
+   "status": "published",
+   "verdict": "pass",
    "tier": "curated",
-   "issues": [
-    {
-     "level": "fail",
-     "dim": "structure",
-     "code": "missing_field",
-     "message": "缺字段 scientificName"
-    },
-    {
-     "level": "fail",
-     "dim": "structure",
-     "code": "missing_field",
-     "message": "缺字段 protection"
-    },
-    {
-     "level": "fail",
-     "dim": "structure",
-     "code": "zh_too_short",
-     "message": "中文全文 249 字 < 800"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "section_too_short",
-     "message": "分段「简介」53 字 < 150"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "section_too_short",
-     "message": "分段「历史」59 字 < 150"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "section_too_short",
-     "message": "分段「本体」77 字 < 150"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "section_too_short",
-     "message": "分段「价值」60 字 < 150"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "facts_low",
-     "message": "硬事实 1 个 < 5"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "facts_sections_low",
-     "message": "含硬事实的段落 1 段 < 2"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "套话「具有极高的…价值」"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "source_generic",
-     "message": "来源不具体： provincial 官方资料"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "sources_reused",
-     "message": "sources 组合与另外 33 条完全相同（模板化来源）"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "template_similarity_zh",
-     "message": "中文跨条目 8 字重合率 76.4%（≥ 20%）"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "opening_reused",
-     "message": "段落开头句跨条目复用（3 处）"
-    },
-    {
-     "level": "fail",
-     "dim": "structure",
-     "code": "missing_field",
-     "message": "缺字段 scientificName"
-    },
-    {
-     "level": "fail",
-     "dim": "structure",
-     "code": "missing_field",
-     "message": "缺字段 protection"
-    },
-    {
-     "level": "fail",
-     "dim": "structure",
-     "code": "en_too_short",
-     "message": "英文 5 词 < 250"
-    },
-    {
-     "level": "fail",
-     "dim": "bilingual",
-     "code": "en_has_cjk",
-     "message": "英文正文含中文字符 249 个"
-    }
-   ]
+   "issues": []
   },
   {
    "site": "nature",
@@ -1085,7 +867,7 @@
      "level": "fail",
      "dim": "template",
      "code": "sources_reused",
-     "message": "sources 组合与另外 33 条完全相同（模板化来源）"
+     "message": "sources 组合与另外 25 条完全相同（模板化来源）"
     },
     {
      "level": "fail",
@@ -1221,7 +1003,7 @@
      "level": "fail",
      "dim": "template",
      "code": "sources_reused",
-     "message": "sources 组合与另外 33 条完全相同（模板化来源）"
+     "message": "sources 组合与另外 25 条完全相同（模板化来源）"
     },
     {
      "level": "fail",
@@ -1280,119 +1062,10 @@
    "site": "nature",
    "id": "shennongjia",
    "name": "湖北神农架",
-   "status": "draft",
-   "verdict": "fail",
+   "status": "published",
+   "verdict": "pass",
    "tier": "curated",
-   "issues": [
-    {
-     "level": "fail",
-     "dim": "structure",
-     "code": "missing_field",
-     "message": "缺字段 scientificName"
-    },
-    {
-     "level": "fail",
-     "dim": "structure",
-     "code": "missing_field",
-     "message": "缺字段 protection"
-    },
-    {
-     "level": "fail",
-     "dim": "structure",
-     "code": "zh_too_short",
-     "message": "中文全文 249 字 < 800"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "section_too_short",
-     "message": "分段「简介」53 字 < 150"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "section_too_short",
-     "message": "分段「历史」59 字 < 150"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "section_too_short",
-     "message": "分段「本体」77 字 < 150"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "section_too_short",
-     "message": "分段「价值」60 字 < 150"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "facts_low",
-     "message": "硬事实 1 个 < 5"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "facts_sections_low",
-     "message": "含硬事实的段落 1 段 < 2"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "套话「具有极高的…价值」"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "source_generic",
-     "message": "来源不具体： provincial 官方资料"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "sources_reused",
-     "message": "sources 组合与另外 33 条完全相同（模板化来源）"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "template_similarity_zh",
-     "message": "中文跨条目 8 字重合率 76.4%（≥ 20%）"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "opening_reused",
-     "message": "段落开头句跨条目复用（3 处）"
-    },
-    {
-     "level": "fail",
-     "dim": "structure",
-     "code": "missing_field",
-     "message": "缺字段 scientificName"
-    },
-    {
-     "level": "fail",
-     "dim": "structure",
-     "code": "missing_field",
-     "message": "缺字段 protection"
-    },
-    {
-     "level": "fail",
-     "dim": "structure",
-     "code": "en_too_short",
-     "message": "英文 4 词 < 250"
-    },
-    {
-     "level": "fail",
-     "dim": "bilingual",
-     "code": "en_has_cjk",
-     "message": "英文正文含中文字符 249 个"
-    }
-   ]
+   "issues": []
   },
   {
    "site": "nature",
@@ -1472,7 +1145,7 @@
      "level": "fail",
      "dim": "template",
      "code": "sources_reused",
-     "message": "sources 组合与另外 33 条完全相同（模板化来源）"
+     "message": "sources 组合与另外 25 条完全相同（模板化来源）"
     },
     {
      "level": "fail",
@@ -1599,7 +1272,7 @@
      "level": "fail",
      "dim": "template",
      "code": "sources_reused",
-     "message": "sources 组合与另外 33 条完全相同（模板化来源）"
+     "message": "sources 组合与另外 25 条完全相同（模板化来源）"
     },
     {
      "level": "fail",
@@ -1726,13 +1399,13 @@
      "level": "fail",
      "dim": "template",
      "code": "sources_reused",
-     "message": "sources 组合与另外 33 条完全相同（模板化来源）"
+     "message": "sources 组合与另外 25 条完全相同（模板化来源）"
     },
     {
      "level": "fail",
      "dim": "template",
      "code": "template_similarity_zh",
-     "message": "中文跨条目 8 字重合率 78.4%（≥ 20%）"
+     "message": "中文跨条目 8 字重合率 78.0%（≥ 20%）"
     },
     {
      "level": "fail",
@@ -1844,13 +1517,13 @@
      "level": "fail",
      "dim": "template",
      "code": "sources_reused",
-     "message": "sources 组合与另外 33 条完全相同（模板化来源）"
+     "message": "sources 组合与另外 25 条完全相同（模板化来源）"
     },
     {
      "level": "fail",
      "dim": "template",
      "code": "template_similarity_zh",
-     "message": "中文跨条目 8 字重合率 75.4%（≥ 20%）"
+     "message": "中文跨条目 8 字重合率 73.5%（≥ 20%）"
     },
     {
      "level": "fail",
@@ -1971,13 +1644,13 @@
      "level": "fail",
      "dim": "template",
      "code": "sources_reused",
-     "message": "sources 组合与另外 33 条完全相同（模板化来源）"
+     "message": "sources 组合与另外 25 条完全相同（模板化来源）"
     },
     {
      "level": "fail",
      "dim": "template",
      "code": "template_similarity_zh",
-     "message": "中文跨条目 8 字重合率 75.1%（≥ 20%）"
+     "message": "中文跨条目 8 字重合率 73.2%（≥ 20%）"
     },
     {
      "level": "fail",
@@ -2083,7 +1756,7 @@
      "level": "fail",
      "dim": "template",
      "code": "sources_reused",
-     "message": "sources 组合与另外 33 条完全相同（模板化来源）"
+     "message": "sources 组合与另外 25 条完全相同（模板化来源）"
     },
     {
      "level": "fail",
@@ -2151,119 +1824,10 @@
    "site": "nature",
    "id": "yuntai-mountain",
    "name": "河南云台山",
-   "status": "draft",
-   "verdict": "fail",
+   "status": "published",
+   "verdict": "pass",
    "tier": "curated",
-   "issues": [
-    {
-     "level": "fail",
-     "dim": "structure",
-     "code": "missing_field",
-     "message": "缺字段 scientificName"
-    },
-    {
-     "level": "fail",
-     "dim": "structure",
-     "code": "missing_field",
-     "message": "缺字段 protection"
-    },
-    {
-     "level": "fail",
-     "dim": "structure",
-     "code": "zh_too_short",
-     "message": "中文全文 249 字 < 800"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "section_too_short",
-     "message": "分段「简介」53 字 < 150"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "section_too_short",
-     "message": "分段「历史」59 字 < 150"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "section_too_short",
-     "message": "分段「本体」77 字 < 150"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "section_too_short",
-     "message": "分段「价值」60 字 < 150"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "facts_low",
-     "message": "硬事实 1 个 < 5"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "facts_sections_low",
-     "message": "含硬事实的段落 1 段 < 2"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "套话「具有极高的…价值」"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "source_generic",
-     "message": "来源不具体： provincial 官方资料"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "sources_reused",
-     "message": "sources 组合与另外 33 条完全相同（模板化来源）"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "template_similarity_zh",
-     "message": "中文跨条目 8 字重合率 76.8%（≥ 20%）"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "opening_reused",
-     "message": "段落开头句跨条目复用（3 处）"
-    },
-    {
-     "level": "fail",
-     "dim": "structure",
-     "code": "missing_field",
-     "message": "缺字段 scientificName"
-    },
-    {
-     "level": "fail",
-     "dim": "structure",
-     "code": "missing_field",
-     "message": "缺字段 protection"
-    },
-    {
-     "level": "fail",
-     "dim": "structure",
-     "code": "en_too_short",
-     "message": "英文 5 词 < 250"
-    },
-    {
-     "level": "fail",
-     "dim": "bilingual",
-     "code": "en_has_cjk",
-     "message": "英文正文含中文字符 249 个"
-    }
-   ]
+   "issues": []
   }
  ]
 }

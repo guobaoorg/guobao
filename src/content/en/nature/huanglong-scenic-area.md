@@ -2,27 +2,26 @@
 id: huanglong-scenic-area
 name: "Huanglong Scenic Area"
 nameEn: "Huanglong Scenic Area"
-
-category: "World Natural Heritage"
-
-
+scientificName: "World Natural Heritage"
+category: "世界自然遗产"
 distribution: "四川省"
 province: sichuan
 provinceName: "四川省"
+protection: "世界自然遗产"
 tags: ["World Natural Heritage", "Nature Treasure"]
 confidence: "high"
-contentStatus: draft
-sources: ["UNESCO 世界遗产名录", "国家林草局/国家公园管理局", " provincial 官方资料"]
+contentStatus: published
+sources: ["UNESCO World Heritage Centre description of the Huanglong Scenic and Historic Interest Area", "Huanglong National Scenic Area Administration report on protecting the travertine landscape", "Sichuan Forestry and Grassland Bureau note on the Huanglong Nature Reserve", "Chengdu Institute of Biology, Chinese Academy of Sciences study on travertine deposition and ecology at Huanglong", "Ngawa Prefecture Government overview of the Huanglong World Heritage site"]
 ---
 
 ## Introduction
-黄龙风景名胜区（Huanglong Scenic Area）位于四川省，是世界自然遗产地。以其独特的自然景观、丰富的生物多样性和重要的生态功能闻名，是中国的"自然国宝"。
+Huanglong lies in Songpan County, Ngawa Tibetan and Qiang Autonomous Prefecture, Sichuan, on the southern Ming Mountains, and includes the Huanglong valley, Xueshan Peak, Munigou, Danyun Gorge and Hongxing Rock, some 1,340 square kilometres in all. The site is famous for open-air travertine landscapes: calcium carbonate deposited in the Huanglong valley has built terraced pools, travertine shoals, falls and caves, some 3,400 pools in all, their water turning blue, green, yellow and white with depth, minerals and algae like the scales of a golden dragon, which gives the place its name. Xueshan Peak, the highest summit at 5,588 metres, is the main peak of the Min Mountains and snow-covered all year. In December 1992 Huanglong was inscribed on the UNESCO World Heritage List, and it shelters giant panda, golden snub-nosed monkey and takin amid Tibetan and Qiang cultures.
 
 ## History
-黄龙风景名胜区历经亿万年地质演化和自然作用形成，记录了地球历史的重要阶段。被列入世界遗产名录，体现了其突出的普遍价值（OUV）获得国际认可。
+Legend says the yellow dragon helped Yu the Great tame the floods, carrying his boat and then retiring to become the many-coloured pools, giving the valley its name. In the Ming a temple was built and grew into front, middle and rear halls, with a fair every sixth lunar month drawing Tibetan and Qiang worshippers. Through the early twentieth century the valley remained remote and its travertine pristine. In 1982 it was made a national scenic area and in 1983 a nature reserve, raised to national status in the 1990s; in December 1992 it entered the World Heritage List, joined the Man and the Biosphere network in 2000 and was rated 5A in 2007. Since then a travertine protection plan has limited visitor activity in the core zone, built boardwalks and eco-toilets, protected water sources and restored vegetation, with digital monitoring tracking deposition and carrying capacity.
 
 ## Body
-黄龙风景名胜区拥有独特的自然景观和生态系统，是众多珍稀野生动物的栖息地。其地质地貌、水文特征和生物群落具有极高的科研价值和美学价值，是开展生态保护和环境教育的天然场所。
+The Huanglong valley runs about 3.6 kilometres between snow peaks, its floor covered by travertine tens of metres thick, forming a shoal some 1.3 kilometres long and hundreds of pools. The stone precipitates as bicarbonate-rich spring water releases carbon dioxide, and algae and microbes paint the pool rims gold and russet. At the head, the Five-Coloured Pools at about 3,576 metres gather hundreds of pools; down the valley come the Contending Pools, Mirror Pool and other groups, and at the mouth the Welcoming Pool greets visitors in steps. In Munigou the Zhaga waterfall drops about 104 metres, among the higher travertine falls in China; Xueshan Peak, 5,588 metres, carries glacier, alpine meadow and azalea scrub in vertical succession. Forest cover exceeds sixty per cent and the area is a biodiversity hotspot of the Min Mountains, home to giant panda, golden monkey, takin, clouded leopard and Chinese monal.
 
 ## Value
-黄龙风景名胜区是中国的自然瑰宝，具有生态、科研、美学和文化多重价值。保护黄龙风景名胜区就是保护中国的自然遗产，为子孙后代留下宝贵的自然资源。
+Huanglong is a rare cold, high-altitude travertine system in China and the world, showing karst processes at work in high mountains and offering valuable science on calcium carbonate deposition and past climate and environment. Its inscription in 1992 recognised the unique combination of travertine pools, falls, snow peaks, forest and gorges, a distinct type of World Heritage property. As a key water-conservation area and biodiversity hotspot of the Min Mountains, the reserve guards habitat for giant panda and other rare species and matters for regional ecological security. In management, Huanglong was early to limit visitors, bury utilities, use clean energy and carry waste out to reduce tourism's effect on the travertine, and through ecology education and Tibetan and Qiang culture display helps visitors understand how fragile the stone landscape is, drawing nearby communities into conservation and visitor services.
