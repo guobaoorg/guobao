@@ -1,37 +1,37 @@
 {
- "generatedAt": "2026-12-16T06:18:13.820Z",
+ "generatedAt": "2026-12-16T06:20:02.493Z",
  "gate": false,
  "summary": {
   "nature": {
    "total": 35,
-   "pass": 11,
+   "pass": 14,
    "warn": 0,
-   "fail": 24,
+   "fail": 21,
    "byStatus": {
-    "published": 11,
-    "draft": 24
+    "published": 14,
+    "draft": 21
    },
    "dimFail": {
-    "structure": 128,
-    "specificity": 139,
-    "template": 125,
-    "bilingual": 24
+    "structure": 122,
+    "specificity": 121,
+    "template": 106,
+    "bilingual": 21
    },
    "dimWarn": {},
    "reasonCount": {
-    "zh_too_short": 24,
-    "section_too_short": 96,
-    "facts_low": 24,
-    "facts_sections_low": 19,
-    "banned_phrase": 24,
-    "sources_reused": 24,
-    "template_similarity_zh": 24,
-    "opening_reused": 24,
-    "en_too_short": 24,
-    "en_has_cjk": 24,
-    "template_similarity_en": 9,
     "missing_field": 80,
-    "source_generic": 20
+    "zh_too_short": 21,
+    "section_too_short": 84,
+    "facts_low": 21,
+    "facts_sections_low": 16,
+    "banned_phrase": 21,
+    "source_generic": 20,
+    "sources_reused": 20,
+    "template_similarity_zh": 20,
+    "opening_reused": 20,
+    "en_too_short": 21,
+    "en_has_cjk": 21,
+    "template_similarity_en": 5
    }
   }
  },
@@ -49,189 +49,19 @@
    "site": "nature",
    "id": "chinese-alligator",
    "name": "扬子鳄",
-   "status": "draft",
-   "verdict": "fail",
+   "status": "published",
+   "verdict": "pass",
    "tier": "curated",
-   "issues": [
-    {
-     "level": "fail",
-     "dim": "structure",
-     "code": "zh_too_short",
-     "message": "中文全文 360 字 < 800"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "section_too_short",
-     "message": "分段「简介」68 字 < 150"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "section_too_short",
-     "message": "分段「历史」103 字 < 150"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "section_too_short",
-     "message": "分段「本体」84 字 < 150"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "section_too_short",
-     "message": "分段「价值」105 字 < 150"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "facts_low",
-     "message": "硬事实 1 个 < 5"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "facts_sections_low",
-     "message": "含硬事实的段落 1 段 < 2"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "套话「具有极高的…价值」"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "sources_reused",
-     "message": "sources 组合与另外 7 条完全相同（模板化来源）"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "template_similarity_zh",
-     "message": "中文跨条目 8 字重合率 66.6%（≥ 20%）"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "opening_reused",
-     "message": "段落开头句跨条目复用（2 处）"
-    },
-    {
-     "level": "fail",
-     "dim": "structure",
-     "code": "en_too_short",
-     "message": "英文 196 词 < 250"
-    },
-    {
-     "level": "fail",
-     "dim": "bilingual",
-     "code": "en_has_cjk",
-     "message": "英文正文含中文字符 19 个"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "template_similarity_en",
-     "message": "英文跨条目 5 词重合率 71.1%（≥ 20%）"
-    }
-   ]
+   "issues": []
   },
   {
    "site": "nature",
    "id": "crested-ibis",
    "name": "朱鹮",
-   "status": "draft",
-   "verdict": "fail",
+   "status": "published",
+   "verdict": "pass",
    "tier": "curated",
-   "issues": [
-    {
-     "level": "fail",
-     "dim": "structure",
-     "code": "zh_too_short",
-     "message": "中文全文 350 字 < 800"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "section_too_short",
-     "message": "分段「简介」66 字 < 150"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "section_too_short",
-     "message": "分段「历史」102 字 < 150"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "section_too_short",
-     "message": "分段「本体」81 字 < 150"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "section_too_short",
-     "message": "分段「价值」101 字 < 150"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "facts_low",
-     "message": "硬事实 1 个 < 5"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "facts_sections_low",
-     "message": "含硬事实的段落 1 段 < 2"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "套话「具有极高的…价值」"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "sources_reused",
-     "message": "sources 组合与另外 7 条完全相同（模板化来源）"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "template_similarity_zh",
-     "message": "中文跨条目 8 字重合率 68.5%（≥ 20%）"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "opening_reused",
-     "message": "段落开头句跨条目复用（2 处）"
-    },
-    {
-     "level": "fail",
-     "dim": "structure",
-     "code": "en_too_short",
-     "message": "英文 196 词 < 250"
-    },
-    {
-     "level": "fail",
-     "dim": "bilingual",
-     "code": "en_has_cjk",
-     "message": "英文正文含中文字符 17 个"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "template_similarity_en",
-     "message": "英文跨条目 5 词重合率 71.1%（≥ 20%）"
-    }
-   ]
+   "issues": []
   },
   {
    "site": "nature",
@@ -536,24 +366,6 @@
     },
     {
      "level": "fail",
-     "dim": "template",
-     "code": "sources_reused",
-     "message": "sources 组合与另外 7 条完全相同（模板化来源）"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "template_similarity_zh",
-     "message": "中文跨条目 8 字重合率 66.2%（≥ 20%）"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "opening_reused",
-     "message": "段落开头句跨条目复用（2 处）"
-    },
-    {
-     "level": "fail",
      "dim": "structure",
      "code": "en_too_short",
      "message": "英文 196 词 < 250"
@@ -563,12 +375,6 @@
      "dim": "bilingual",
      "code": "en_has_cjk",
      "message": "英文正文含中文字符 21 个"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "template_similarity_en",
-     "message": "英文跨条目 5 词重合率 71.1%（≥ 20%）"
     }
    ]
   },
@@ -1792,95 +1598,10 @@
    "site": "nature",
    "id": "scaly-sided-merganser",
    "name": "中华秋沙鸭",
-   "status": "draft",
-   "verdict": "fail",
+   "status": "published",
+   "verdict": "pass",
    "tier": "curated",
-   "issues": [
-    {
-     "level": "fail",
-     "dim": "structure",
-     "code": "zh_too_short",
-     "message": "中文全文 368 字 < 800"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "section_too_short",
-     "message": "分段「简介」69 字 < 150"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "section_too_short",
-     "message": "分段「历史」105 字 < 150"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "section_too_short",
-     "message": "分段「本体」81 字 < 150"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "section_too_short",
-     "message": "分段「价值」113 字 < 150"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "facts_low",
-     "message": "硬事实 1 个 < 5"
-    },
-    {
-     "level": "fail",
-     "dim": "specificity",
-     "code": "facts_sections_low",
-     "message": "含硬事实的段落 1 段 < 2"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "banned_phrase",
-     "message": "套话「具有极高的…价值」"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "sources_reused",
-     "message": "sources 组合与另外 7 条完全相同（模板化来源）"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "template_similarity_zh",
-     "message": "中文跨条目 8 字重合率 65.3%（≥ 20%）"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "opening_reused",
-     "message": "段落开头句跨条目复用（2 处）"
-    },
-    {
-     "level": "fail",
-     "dim": "structure",
-     "code": "en_too_short",
-     "message": "英文 195 词 < 250"
-    },
-    {
-     "level": "fail",
-     "dim": "bilingual",
-     "code": "en_has_cjk",
-     "message": "英文正文含中文字符 17 个"
-    },
-    {
-     "level": "fail",
-     "dim": "template",
-     "code": "template_similarity_en",
-     "message": "英文跨条目 5 词重合率 68.9%（≥ 20%）"
-    }
-   ]
+   "issues": []
   },
   {
    "site": "nature",
