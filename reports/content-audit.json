@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-16T09:38:03.662Z",
+ "generatedAt": "2026-12-16T09:45:18.796Z",
  "gate": false,
  "summary": {
   "craft": {
-   "total": 106,
-   "pass": 98,
+   "total": 112,
+   "pass": 104,
    "warn": 8,
    "fail": 0,
    "byStatus": {
-    "published": 106
+    "published": 112
    },
    "dimFail": {},
    "dimWarn": {
@@ -40,6 +40,15 @@
    "site": "craft",
    "id": "cantonese-opera",
    "name": "粤剧",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "carved-lacquer",
+   "name": "雕漆技艺",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -101,6 +110,15 @@
   },
   {
    "site": "craft",
+   "id": "dongyang-wood-carving",
+   "name": "东阳木雕",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
    "id": "duan-inkstone-making",
    "name": "端砚制作技艺",
    "status": "published",
@@ -137,6 +155,15 @@
   },
   {
    "site": "craft",
+   "id": "fengxiang-woodblock-new-year-picture",
+   "name": "凤翔木版年画",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
    "id": "filigree-inlay",
    "name": "花丝镶嵌制作技艺",
    "status": "published",
@@ -157,6 +184,15 @@
    "site": "craft",
    "id": "foshan-paper-cutting",
    "name": "佛山剪纸",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "foshan-woodblock-new-year-picture",
+   "name": "佛山木版年画",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -895,6 +931,15 @@
   },
   {
    "site": "craft",
+   "id": "yangjiabu-woodblock-new-year-picture",
+   "name": "杨家埠木版年画",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
    "id": "yangliuqing-new-year-picture",
    "name": "杨柳青年画",
    "status": "published",
@@ -978,6 +1023,15 @@
    "site": "craft",
    "id": "yue-opera",
    "name": "越剧",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "craft",
+   "id": "yueqing-boxwood-carving",
+   "name": "乐清黄杨木雕",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",

@@ -1,6 +1,6 @@
 # 内容质量审计报告（content-audit）
 
-> 生成时间：2026-12-16T09:38:03.662Z
+> 生成时间：2026-12-16T09:45:18.796Z
 > 工具：`scripts/verify-content.mjs`（CONTENT-STANDARD v1.0）
 > 模式：全量基线审计（仅 craft）
 
@@ -8,7 +8,7 @@
 
 | 分站 | 条目 | pass | warn | fail | published | migrated | draft | 其他状态 |
 |---|---|---|---|---|---|---|---|---|
-| craft | 106 | 98 | 8 | 0 | 106 | 0 | 0 | — |
+| craft | 112 | 104 | 8 | 0 | 112 | 0 | 0 | — |
 
 ## 2. 各维度命中（fail 命中次数 / warn 命中次数）
 
@@ -23,7 +23,7 @@
 
 ## 4. 已发布（published）门禁状态
 
-- published 条目：**106** 条；其中 pass **98** / warn 8 / fail 0
+- published 条目：**112** 条；其中 pass **104** / warn 8 / fail 0
 - ⚠️ 若开启 --gate 将阻断构建：以下 published 条目未达 pass：
 
   - craft/henan-quju（warn）
