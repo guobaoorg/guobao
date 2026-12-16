@@ -1644,7 +1644,7 @@
       "province": "beijing",
       "batch": 3,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "guodian-chu-slips-laozi",
@@ -1656,7 +1656,7 @@
       "province": "hubei",
       "batch": 3,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "chu-slips-on-confucius-and-poetry",
@@ -1668,7 +1668,7 @@
       "province": "shanghai",
       "batch": 3,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "shuihudi-qin-slips",
@@ -1680,7 +1680,7 @@
       "province": "hubei",
       "batch": 3,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "qin-slips-mathematics",
@@ -1692,7 +1692,7 @@
       "province": "hunan",
       "batch": 3,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "mawangdui-silk-book-zhouyi",
