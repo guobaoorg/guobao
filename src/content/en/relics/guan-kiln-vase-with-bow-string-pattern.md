@@ -1,0 +1,28 @@
+---
+id: guan-kiln-vase-with-bow-string-pattern
+name: "Northern Song Guan Kiln Vase with Bow-string Pattern"
+era: "北宋"
+category: "瓷器"
+museum: "故宫博物院"
+province: beijing
+provinceName: "北京市"
+batch: 3
+protection: "Grade I"
+excavation: ""
+tags: ["Porcelain", "Northern Song", "Forbidden from Export"]
+confidence: "high"
+contentStatus: published
+sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Palace Museum collection note on the Guan kiln powder-blue vase with bow-string bands", "People's Daily Online article on ceramics forbidden from exhibition abroad", "People's Daily Online feature on Palace Museum imperial porcelain", "China Porcelain Network feature on Guan kiln porcelain in the Palace Museum"]
+---
+
+## Introduction
+The Northern Song Guan Kiln Vase with Bow-string Pattern, called the Guan kiln powder-blue vase with bow-string bands by the Palace Museum, is a Song official kiln celadon display vessel in the third batch of relics forbidden from exhibition abroad, kept in the Palace Museum. It is 33.6 cm high, 9.9 cm across the mouth and 14.2 cm in foot diameter. The vase has a wash-basin mouth with broad flat everted rim, long neck, round belly and high ring foot; on each side of the foot is a rectangular slot for threading a cord. Seven raised bow-string bands circle the vase from neck to belly, simple and rhythmic. Powder-blue glaze covers all, thick and deep, green with a blush of blue, having the warm sheen of jade; crackle covers the surface, large and small lines crossing in natural density. The form imitates a Han bronze, dignified and archaic, lines plain and refined, with no carved ornament or painting, glaze colour, crackle and bands alone providing decoration; it is a representative Guan kiln work. Guan body is rich in iron, so the thin glaze at the rim shows a dark purple hue and the bare foot a brown iron colour, the famous purple mouth and iron foot. Tall and elegant, the vase embodies the Song court's plain purity and love of glaze colour.
+
+## History
+Guan kiln, one of the five great Song kilns, was a state-run workshop firing for the court, divided into Northern and Southern Guan. Texts say Northern Guan flourished under Emperor Huizong, its kiln at Bianjing, present Kaifeng, Henan; Yellow River floods and layered cities have so far prevented confirmation of the site, while the Southern Guan kiln at Wuguishan, Hangzhou, has yielded much material through excavation. Guan wares are mainly powder-blue glaze, mostly plain, without fine carving or bright painting, using at most raised straight ridges or bow-string bands and natural crackle to seem lofty and antique. To obtain thick glaze, bodies were often first biscuit-fired and then glazed several times, the glaze sometimes thicker than the body, and fine wood was burned to secure kiln temperature and atmosphere. Guan clay is very rich in iron and feels heavy, dark black-brown; thin glaze at the rim shows a purple tint and bare foot a brown iron colour, named in later times purple mouth and iron foot. Long kept in the Qing palace, the vase is counted among representative Guan pieces, and in 2013 it was listed in the third batch of relics forbidden from exhibition abroad.
+
+## Body
+The vase was thrown from porcelain clay, the body heavy and dark brown-black, rich in iron, ringing clearly when tapped. It is 33.6 cm high, 9.9 cm across the mouth and 14.2 cm in foot diameter, tall in scale. The mouth is a wash-basin form, broad, flat and everted with rounded lip; the neck is long, straight and firm, widening below to join a round full belly, which draws in to a high everted ring foot, steady and dignified. Two symmetrical rectangular slots on the foot sides take a cord, handy for hanging or fixing in display; the bare foot end shows iron brown, the iron foot, and thin glaze at the rim faintly reveals dark purple clay, so the purple mouth and iron foot appear clearly here. From neck to belly seven raised bow-string bands circle the vase at even intervals, fine and firm, breaking the monotony of the plain neck and belly and adding layer to simplicity. Powder-blue glaze covers all, thick as piled fat, green with a blush of pink, lustrous as jade, deep and rich; crackle spreads over the surface, big lines crossing vertically and horizontally with fine ice-crackle between, lines of varying depth forming a net-like decoration in harmony with the green glaze. There is no painted or carved ornament; the clean outline, seven bands, powder-blue glaze and natural crackle make up the aesthetic, dignified, archaic, simple and elegant.
+
+## Value
+Combining a wash-basin mouth, long neck, round belly, high ring foot and seven bands in a clean arrangement, the vase shapes the dignified archaic image of Song court display porcelain; without painting or carving it wins by the jade-like thickness of powder-blue glaze and natural crackle, a typical embodiment of the Song Guan ideal of beauty in glaze and plainness. Its tall form and regular body reflect biscuit-firing, repeated glazing and wood-fired control of temperature and atmosphere, and its purple mouth, iron foot and all-over crackle make it a standard specimen for Guan body and glaze formulas, firing and decoration. The cord slots on the foot combine use and display, giving a detail for Song court porcelain use. Following a Han bronze while adding its own character, the vase reflects the Song taste for archaic ritual forms in porcelain. In 2013 it was listed in the third batch of relics forbidden from exhibition abroad.

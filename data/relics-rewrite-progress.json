@@ -2184,7 +2184,7 @@
       "province": "shaanxi",
       "batch": 3,
       "existing": false,
-      "done": false
+      "done": true
     },
     {
       "id": "ru-kiln-sky-blue-zun-with-bow-string-pattern",
@@ -2196,7 +2196,7 @@
       "province": "beijing",
       "batch": 3,
       "existing": false,
-      "done": false
+      "done": true
     },
     {
       "id": "guan-kiln-vase-with-bow-string-pattern",
@@ -2208,7 +2208,7 @@
       "province": "beijing",
       "batch": 3,
       "existing": false,
-      "done": false
+      "done": true
     },
     {
       "id": "jun-kiln-moon-white-zun-with-flanges",
@@ -2220,7 +2220,7 @@
       "province": "beijing",
       "batch": 3,
       "existing": false,
-      "done": false
+      "done": true
     },
     {
       "id": "ding-kiln-white-glazed-dragon-head-bottle",
@@ -2232,7 +2232,7 @@
       "province": "hebei",
       "batch": 3,
       "existing": false,
-      "done": false
+      "done": true
     },
     {
       "id": "guan-kiln-zun-with-tubular-handles",

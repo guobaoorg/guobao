@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-16T06:02:08.805Z",
+ "generatedAt": "2026-12-16T06:04:45.829Z",
  "gate": false,
  "summary": {
   "relics": {
-   "total": 181,
-   "pass": 181,
+   "total": 186,
+   "pass": 186,
    "warn": 0,
    "fail": 0,
    "byStatus": {
-    "published": 181
+    "published": 186
    },
    "dimFail": {},
    "dimWarn": {},
@@ -513,6 +513,15 @@
   },
   {
    "site": "relics",
+   "id": "ding-kiln-white-glazed-dragon-head-bottle",
+   "name": "北宋定窑白釉刻莲花瓣纹龙首净瓶",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
    "id": "dragon-pattern-si-gong",
    "name": "商龙纹兕觥",
    "status": "published",
@@ -641,6 +650,15 @@
    "site": "relics",
    "id": "green-glass-vial",
    "name": "绿玻璃小瓶",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
+   "id": "guan-kiln-vase-with-bow-string-pattern",
+   "name": "北宋官窑弦纹瓶",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -812,6 +830,15 @@
    "site": "relics",
    "id": "jingyun-bronze-bell",
    "name": "景云铜钟",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
+   "id": "jun-kiln-moon-white-zun-with-flanges",
+   "name": "北宋钧窑月白釉出戟尊",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",
@@ -1287,6 +1314,15 @@
   },
   {
    "site": "relics",
+   "id": "ru-kiln-sky-blue-zun-with-bow-string-pattern",
+   "name": "北宋汝窑天青釉弦纹樽",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
    "id": "scholar-in-a-landscape",
    "name": "高士图",
    "status": "published",
@@ -1613,6 +1649,15 @@
    "site": "relics",
    "id": "woven-robe",
    "name": "红地对人兽树纹罽袍",
+   "status": "published",
+   "verdict": "pass",
+   "tier": "curated",
+   "issues": []
+  },
+  {
+   "site": "relics",
+   "id": "yaozhou-kiln-celadon-ewer-with-overhead-handle",
+   "name": "五代耀州窑青釉刻花提梁倒流壶",
    "status": "published",
    "verdict": "pass",
    "tier": "curated",

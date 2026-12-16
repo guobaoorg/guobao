@@ -1,0 +1,28 @@
+---
+id: jun-kiln-moon-white-zun-with-flanges
+name: "Northern Song Jun Kiln Moon-white Zun with Flanges"
+era: "北宋"
+category: "瓷器"
+museum: "故宫博物院"
+province: beijing
+provinceName: "北京市"
+batch: 3
+protection: "Grade I"
+excavation: ""
+tags: ["Porcelain", "Northern Song", "Forbidden from Export"]
+confidence: "high"
+contentStatus: published
+sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Palace Museum collection note on the Jun kiln moon-white zun with flanges", "People's Daily Online article on ceramics forbidden from exhibition abroad", "Compendium of Chinese Cultural Relics Grading, Grade One, Volume One", "Artron feature on the Jun kiln moon-white zun with flanges"]
+---
+
+## Introduction
+The Northern Song Jun Kiln Moon-white Zun with Flanges is a Northern Song Jun celadon court display vessel in the third batch of relics forbidden from exhibition abroad, kept in the Palace Museum. It is 32.6 cm high, 26 cm across the mouth and 21 cm in foot diameter. The form imitates an ancient bronze ritual zun: flaring trumpet mouth with everted rim, neck tapering inward, small folded shoulder, flattened drum belly and flaring everted ring foot. Vertical rectangular bars are applied on the four faces of neck, belly and foot, four in each tier, twelve in all, paired symmetrically, the corners projecting, popularly called flanges. Moon-white glaze covers all, blue-white and evenly pale, thick as piled fat, dense bubbles and occasional pinholes; at the edges the glaze thinned as it ran in firing so that yellow-brown clay shows through, adding a pale brown line to each flange. The inner wall of the foot is coated with sesame-brown glaze and incised with the numeral three. Dignified and archaic, tall and regular, fine and firm in body, it is a treasure among transmitted Jun wares, a typical Song court display piece kept by Ming and Qing emperors. Jun flanged zun are rare: only about ten are known worldwide.
+
+## History
+Jun kiln, one of the five great Song kilns, stood around Shenhou, Yuzhou, Henan, named from Junzhou, to which the place belonged in the Jin. It began in the Tang and flourished in the late Northern Song, famous for court porcelain, its forms mostly following bronzes: flanged zun, gall-bladder vases, washers, tripod censers, flower pots and pot stands. Belonging to the northern celadon system, Jun broke the Tang pattern of green or white alone; its outstanding achievement was trans-mutation glazes of brilliant colour, while it also fired even pale moon-white. Jun body is heavy and hard, ringing crisply; glaze is thick and the base often brushed with sesame-brown glaze. Transmitted Jun pieces often bear numerals from one to ten incised on the base, and surviving pieces show that the smaller the numeral the larger the vessel; this zun bears three, matching its tall size. Flanged zun are uncommon among transmitted Song Jun wares, most pieces being flower pots and stands. Apart from this Palace Museum piece, the Shanghai Museum has a Song Jun moon-white flanged zun and the Taipei National Palace Museum a clove-purple one, both smaller. Kept by the Ming and Qing courts, the zun passed into the Palace Museum collection and was listed in the third batch of relics forbidden from exhibition abroad in 2013.
+
+## Body
+The zun was thrown from porcelain clay in sections and joined, with flanges applied, the body heavy, fine, dense and hard, dark grey in colour. It is 32.6 cm high, 26 cm across the mouth and 21 cm in foot diameter, tall yet well proportioned. The mouth flares like a trumpet, 26 cm wide, the rim spreading flat with rounded edge; the neck tapers inward below the rim with firm lines; a small folded shoulder separates neck and belly, the belly bulging round and flattened, drawing in at the lower edge; below it the trumpet foot flares outward with broad flat edge. On each of the four faces of neck, belly and foot a vertical rectangular bar is applied, four in each tier, twelve in all, set to the four quarters and paired above and below, corners sharp and standing from the surface, the so-called flanges, adding a solemn ritual air to the curving outline. Pale moon-white glaze covers all, light blue whitening like moonlight on frost, even and quiet; thick, with dense bubbles and occasional pinholes, it thins at ridges and turns to show yellow-brown clay, forming narrow brown outlines against the moon-white. The inner foot wall bears sesame-brown glaze and the incised numeral three in square script. Dignified and solemn, strong and archaic, the cool moon-white set against the hard flange lines gives the vessel the grave elegance of Song court display porcelain.
+
+## Value
+Following bronze ritual models and joining Song ceramic technique, the Jun moon-white flanged zun achieves a strictly symmetrical ritual form with trumpet mouth, drum belly, everted foot and twelve flanges, tall and well proportioned, a typical Song court display vessel. Its even moon-white glaze, thick layer, dense bubbles and yellow-brown clay showing at thinned edges display the maturity of Jun moon-white and thick-glaze technique; the numeral three incised in the foot confirms the Jun rule that smaller numerals mark larger vessels, giving direct evidence for the numbering system, court porcelain management and size grades. Flanged zun are rare among transmitted Jun wares and this is the largest of its kind, valuable for the form, body, glaze, firing and court taste of Northern Song Jun archaistic display porcelain. In 2013 it was listed in the third batch of relics forbidden from exhibition abroad.
