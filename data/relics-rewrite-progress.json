@@ -1044,7 +1044,7 @@
       "province": "beijing",
       "batch": 2,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "summer-mountains-and-river-crossing",
@@ -1056,7 +1056,7 @@
       "province": "liaoning",
       "batch": 2,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "calligraphy-by-wang-xizhi-and-family",
@@ -1068,7 +1068,7 @@
       "province": "liaoning",
       "batch": 2,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "mengdian-tie",
@@ -1080,7 +1080,7 @@
       "province": "liaoning",
       "batch": 2,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "cursive-thousand-character-classic",
@@ -1092,7 +1092,7 @@
       "province": "liaoning",
       "batch": 2,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "song-copy-of-yan-liben",

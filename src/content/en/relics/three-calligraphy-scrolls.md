@@ -11,18 +11,18 @@ protection: "Grade I"
 excavation: ""
 tags: ["Painting & Calligraphy", "Northern Song", "Forbidden from Export"]
 confidence: "high"
-contentStatus: draft
-sources: ["国家文物局禁止出国(境)展览文物名录", "故宫博物院官网藏品信息", "学术图录交叉验证"]
+contentStatus: published
+sources: ["Second batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Palace Museum study on the dating of Wen Yanbo's Three Letters Scroll"]
 ---
 
 ## Introduction
-Three Calligraphy Scrolls is a Northern Song painting & calligraphy and one of the 195 relics forbidden from export (Batch 2), currently housed in 故宫博物院. As a representative painting & calligraphy of the Northern Song, it holds exceptional historical, artistic, and scientific value as a tangible testament to Chinese civilization.
+Three Calligraphy Scrolls, also known as the Three Letters Scroll, is a handscroll of running script by Wen Yanbo of the Northern Song, brush and ink on paper, 43.6 cm high and 223.0 cm wide. It belongs to the second batch of relics forbidden from exhibition abroad and is kept in the Palace Museum, Beijing. It joins three letters, the Letter on Burial, the Letter on Advance Assignment and the Letter on the Bian River, mostly concerned with official business. The writing is clear and vigorous, the characters relaxed and elegant, with the bearing of Tang masters.
 
 ## History
-Three Calligraphy Scrolls dates to the Northern Song. The Northern Song was a period of remarkable achievement in craftsmanship and aesthetics. Surviving intact for over a millennium, it attests to the continuity of Chinese civilization.
+Wen Yanbo (1006-1097), styled Kuanfu, a native of Jiexiu in Fenzhou, served four reigns from Renzong to Zhezong, acting as both general and minister for many decades and holding the title Duke of Lu. By the Southern Song the three letters had already been mounted as one scroll, with colophons by Mi Youren and Xiang Shui of the Song and Yongxing and Mianyi of the Qing; Xiang Shui noted that the letters had once belonged to Xu Zhongmou. Later it entered the imperial collection and is well recorded. Scholars have dated the three letters from their official titles and references to canals and river works, making the scroll valuable for both calligraphy and institutional history.
 
 ## Body
-As a Northern Song painting & calligraphy, Three Calligraphy Scrolls embodies the pinnacle of painting & calligraphy craftsmanship of its time. Its refined technique, distinctive form, and elegant decoration embody the superb skill and aesthetic pursuit of ancient artisans.
+The three letters differ in manner. The first, much older and apparently remounted after damage, has faded ink yet crisp, refined brushwork. The second has characters the size of a fist, with heavy, steady strokes recalling Yan Zhenqing. The third is more casual, its pressure varying widely, with visible corrections that suggest a draft, carrying the spirit of Yan Zhenqing's three drafts and Yang Ningshi's colophons. Together the characters are broad and unhurried, the strokes firm and weighty, and ink tones shift from dark to pale across the scroll, showing the natural conditions of writing.
 
 ## Value
-Three Calligraphy Scrolls is among the relics forbidden from export, representing irreplaceable historical, artistic, and scientific value. As a precious relic, it is vital material evidence for studying Northern Song history, culture, and technology. The list of 195 relics forbidden from export represents China's highest level of cultural relic protection — Three Calligraphy Scrolls truly deserves the title of "national treasure among national treasures."
+The scroll supplies reliable material for understanding Wen Yanbo's calligraphy and the everyday writing of Northern Song scholar-officials, and is a rare example of the physical form of Song official correspondence. Regarded as a model of Song calligraphers learning from Yan Zhenqing while forming their own hand, it gives concrete evidence of the Song taste for Tang models. As one of the second batch of relics forbidden from exhibition abroad, it is prized for both historical and artistic reasons, and its few surviving characters are often cited in Song calligraphy studies.
