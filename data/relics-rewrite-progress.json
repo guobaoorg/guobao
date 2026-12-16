@@ -312,7 +312,7 @@
       "province": "hubei",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "bianzhong-chime-bells-of-marquis-yi-of-zeng",
@@ -336,7 +336,7 @@
       "province": "hubei",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "bronze-zun-and-pan-of-marquis-yi",
@@ -348,7 +348,7 @@
       "province": "hubei",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "polychrome-lacquered-wood-screen",
@@ -360,7 +360,7 @@
       "province": "hubei",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "hongshan-culture-goddess-figure",
@@ -372,7 +372,7 @@
       "province": "liaoning",
       "batch": 1,
       "existing": true,
-      "done": false
+      "done": true
     },
     {
       "id": "duck-shaped-glass-vessel",

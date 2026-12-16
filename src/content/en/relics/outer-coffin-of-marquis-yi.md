@@ -8,21 +8,21 @@ province: hubei
 provinceName: "湖北省"
 batch: 1
 protection: "Grade I"
-excavation: ""
+excavation: "Unearthed in 1978 from Tomb 1 at Leigudun, Suizhou, Hubei"
 tags: ["Lacquerware", "Warring States", "Forbidden from Export"]
 confidence: "high"
-contentStatus: draft
-sources: ["国家文物局禁止出国(境)展览文物名录", "湖北省博物馆官网藏品信息", "学术图录交叉验证"]
+contentStatus: published
+sources: ["National Cultural Heritage Administration, 'First Batch of Cultural Relics Prohibited from Overseas Exhibition' (2002)", "Hubei Provincial Museum, 'Outer Coffin of Marquis Yi' collection page", "Hubei Institute of Cultural Relics and Archaeology, Tomb of Marquis Yi of Zeng excavation report"]
 ---
 
 ## Introduction
-Outer Coffin of Marquis Yi is a Warring States lacquerware and one of the 195 relics forbidden from export (Batch 1), currently housed in 湖北省博物馆. As a representative lacquerware of the Warring States, it holds exceptional historical, artistic, and scientific value as a tangible testament to Chinese civilization.
+The Outer Coffin of Marquis Yi is the monumental burial container of Marquis Yi of Zeng, ruler of the small Warring States state of Zeng, unearthed in 1978 from Tomb 1 at Leigudun in Suizhou, Hubei, and now in the Hubei Provincial Museum. It measures 3.2 metres long, 2.1 metres wide and 2.19 metres high and weighs about seven tonnes. Built of massive wooden planks framed with bronze fittings, and coated in black lacquer painted with coloured designs, it is one of the earliest and largest bronze-and-wood coffins known from China. In 2002 it entered the first list of relics prohibited from overseas exhibition.
 
 ## History
-Outer Coffin of Marquis Yi dates to the Warring States. The Warring States was a period of remarkable achievement in craftsmanship and aesthetics. Surviving intact for over a millennium, it attests to the continuity of Chinese civilization.
+In 1978 soldiers levelling ground at Leigudun in Suizhou uncovered an ancient tomb, and the Hubei Institute of Cultural Relics and Archaeology carried out salvage excavation. The occupant was identified as Marquis Yi of Zeng, buried around 433 BCE or shortly after. One of the great discoveries of twentieth-century Chinese archaeology, the tomb yielded more than fifteen thousand objects, including the famous chime bells, the bronze zun-pan, ritual bronzes, weapons, lacquerware and gold. The outer coffin stood in the eastern chamber, enclosing the inner coffin; its structure was largely intact when found, though some planks had rotted from long immersion. Archaeologists lifted it as a whole, transported it to the Hubei Provincial Museum and conserved it by dehydration and consolidation for display. The combination of bronze frame and timber reflects the position of Zeng at a north-south crossroads with rich copper resources.
 
 ## Body
-As a Warring States lacquerware, Outer Coffin of Marquis Yi embodies the pinnacle of lacquerware craftsmanship of its time. Its refined technique, distinctive form, and elegant decoration embody the superb skill and aesthetic pursuit of ancient artisans.
+The coffin is a great rectangular box assembled from thick planks, its lid, side boards and end boards joined with mortises and reinforced by bronze frames, fittings and feet. The wood was coated entirely in black lacquer and then painted in vermilion, yellow and gold with swirling cloud scrolls, dragon-and-bird motifs and geometric bands whose lines turn and fly, the colours dense and warm. Bronze animal masks, knobs and lifting rings are set around the body and lid, adding both strength and ceremonial gravity. Mats or liners probably covered the interior floor, now difficult to discern. Timbers padded the base when found, and its orientation faced the central chamber containing the chime bells, reflecting the functional zoning of the tomb. After millennia under water the lacquer remained bound to the wood, and conservation restored the coffin's stable outline.
 
 ## Value
-Outer Coffin of Marquis Yi is among the relics forbidden from export, representing irreplaceable historical, artistic, and scientific value. As a precious relic, it is vital material evidence for studying Warring States history, culture, and technology. The list of 195 relics forbidden from export represents China's highest level of cultural relic protection — Outer Coffin of Marquis Yi truly deserves the title of "national treasure among national treasures."
+Through its complex bronze-and-timber structure and enormous scale, the outer coffin demonstrates early Warring States mastery of heavy carpentry, bronze casting and painted lacquer, and provides key evidence for pre-Qin coffin systems and beliefs about death. Its cloud, dragon and phoenix paintings continue and develop Chu lacquer art, offering a large-format sample of Warring States lacquer style. Together with the bells and zun-pan from the same tomb it completes the ritual and funerary ensemble of a Zeng ruler, allowing scholars to reconstruct his underground world. Its lifting and conservation also stand as a successful case in the protection of huge waterlogged lacquered wood.
