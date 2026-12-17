@@ -59,6 +59,14 @@ export async function initSearchIsland(
 
   // 3. 绑定事件
   bindEvents(container);
+
+  // 4. 支持 ?q= 预填充（类别入口等场景）
+  const params = new URLSearchParams(window.location.search);
+  const initialQuery = (params.get('q') || '').trim();
+  if (initialQuery && el.input) {
+    el.input.value = initialQuery;
+    doSearch(initialQuery);
+  }
 }
 
 function renderSearchShell(lang: 'zh' | 'en'): string {

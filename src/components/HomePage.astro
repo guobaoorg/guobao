@@ -1,9 +1,10 @@
 ---
 // ============================================================
-// 主站首页 · 地图优先聚合门户（顶部整幅地图 + 主题分站 + 足迹路线 + 浏览维度）
-// 中英文首页共用，由 src/pages/index.astro 与 src/pages/en/index.astro 渲染
+// 主站首页 · 全屏 3D 卫星地球
+// 顶部：四大主题悬浮切换；底部：年代时光轴；无分类图例，极简沉浸
 // ============================================================
 import { getCollection } from 'astro:content';
+import { eras, eraColors, getEarliestDynasty } from '../utils/config';
 import PageLayout from '../layouts/PageLayout.astro';
 import { t, localePath, type Lang } from '../utils/i18n';
 
@@ -13,304 +14,822 @@ interface Props {
 
 const { lang } = Astro.props;
 
-// 四大主题分站入口
-const portals = [
-  { key: 'sites', icon: '🏛️', url: '/building', color: '#B22222', external: false },
-  { key: 'relics', icon: '🏺', url: '/relics', color: '#8B4513', external: false },
-  { key: 'nature', icon: '🌿', url: '/nature', color: '#2E7D32', external: false },
-  { key: 'craft', icon: '🎭', url: '/craft', color: '#6A1B9A', external: false },
-];
-
-// 足迹路线精选（取站点数最多的前 6 条）
-const trailCollection = lang === 'zh' ? 'trails-zh' : 'trails-en';
-const trailEntries = await getCollection(trailCollection as any);
-const featuredTrails = trailEntries
-  .map((e: any) => ({
-    id: e.data.id,
-    title: e.data.title,
-    icon: e.data.icon,
-    color: e.data.color,
-    stopCount: e.data.stopCount,
-    description: e.data.description,
-  }))
-  .sort((a, b) => b.stopCount - a.stopCount)
-  .slice(0, 6);
-
-// 统计总览
-const buildingCollection = lang === 'zh' ? 'buildings-zh' : 'buildings-en';
-const buildingEntries = await getCollection(buildingCollection as any);
-const totalBuildings = buildingEntries.length;
-const provinceSet = new Set(buildingEntries.map((e: any) => e.data.province));
-const totalProvinces = provinceSet.size;
-
-// 首页地图数据（四主题全量点位）
+const buildingEntries = await getCollection((lang === 'zh' ? 'buildings-zh' : 'buildings-en') as any);
 const relicsEntries = await getCollection((lang === 'zh' ? 'relics-zh' : 'relics-en') as any);
 const natureEntries = await getCollection((lang === 'zh' ? 'nature-zh' : 'nature-en') as any);
 const craftEntries = await getCollection((lang === 'zh' ? 'craft-zh' : 'craft-en') as any);
 
+const themes = [
+  { key: 'sites', icon: '🏛️', label: lang === 'zh' ? '建筑' : 'Sites', color: '#ff7a59', count: buildingEntries.length },
+  { key: 'relics', icon: '🏺', label: lang === 'zh' ? '文物' : 'Relics', color: '#f2c66d', count: relicsEntries.length },
+  { key: 'nature', icon: '🌿', label: lang === 'zh' ? '自然' : 'Nature', color: '#5ee28f', count: natureEntries.length },
+  { key: 'craft', icon: '🎭', label: lang === 'zh' ? '技艺' : 'Craft', color: '#b69cff', count: craftEntries.length },
+];
+
+const visibleEras = eras.filter((e: any) => e.timeline !== false);
+const siteEraCounts = new Map<string, number>();
+for (const e of buildingEntries as any[]) {
+  const eraId = getEarliestDynasty(e.data.era);
+  if (eraId) siteEraCounts.set(eraId, (siteEraCounts.get(eraId) || 0) + 1);
+}
+
+const prefix = lang === 'en' ? '/en' : '';
 const homeMapData = {
-  buildings: buildingEntries.map((e: any) => ({ id: e.data.id, name: e.data.name, nameEn: e.data.nameEn || e.data.name, t: e.data.category, g: e.data.tags || [], era: e.data.era, category: e.data.category, province: e.data.province })),
-  relics: relicsEntries.map((e: any) => ({ id: e.data.id, name: e.data.name, nameEn: e.data.nameEn || e.data.name, category: e.data.category })),
-  nature: natureEntries.map((e: any) => ({ id: e.data.id, name: e.data.name, nameEn: e.data.nameEn || e.data.name, category: e.data.category })),
-  craft: craftEntries.map((e: any) => ({ id: e.data.id, name: e.data.name, nameEn: e.data.name, category: e.data.category })),
+  sites: (buildingEntries as any[]).map((e) => ({
+    id: e.data.id,
+    name: e.data.name,
+    nameEn: e.data.nameEn || '',
+    era: e.data.era || '',
+    category: e.data.category || '',
+    province: e.data.province || '',
+    provinceName: e.data.provinceName || e.data.province || '',
+    href: `${prefix}/building/${e.data.province}/${e.data.id}/`,
+  })),
+  relics: (relicsEntries as any[]).map((e) => ({
+    id: e.data.id,
+    name: e.data.name,
+    nameEn: e.data.nameEn || '',
+    era: e.data.era || '',
+    category: e.data.category || '',
+    provinceName: e.data.provinceName || '',
+    museum: e.data.museum || '',
+    href: `${prefix}/relics/${e.data.id}/`,
+  })),
+  nature: (natureEntries as any[]).map((e) => ({
+    id: e.data.id,
+    name: e.data.name,
+    nameEn: e.data.nameEn || '',
+    category: e.data.category || '',
+    provinceName: e.data.provinceName || '',
+    distribution: e.data.distribution || '',
+    href: `${prefix}/nature/${e.data.id}/`,
+  })),
+  craft: (craftEntries as any[]).map((e) => ({
+    id: e.data.id,
+    name: e.data.name,
+    nameEn: e.data.nameEn || '',
+    category: e.data.category || '',
+    provinceName: e.data.provinceName || '',
+    origin: e.data.origin || '',
+    href: `${prefix}/craft/${e.data.id}/`,
+  })),
 };
+const homeMapJson = JSON.stringify(homeMapData).replace(/</g, '\\u003c');
 ---
 
-<PageLayout lang={lang} currentPath="/">
-  {/* 顶部整幅地图：直接进入首页首屏 */}
-  <section class="home-map-hero" aria-labelledby="home-map-heading">
-    <h1 id="home-map-heading" class="sr-only">{t('site.name', lang)} — {t('site.slogan', lang)}</h1>
-    <div
-      id="homeMapIsland"
-      class="home-map__island home-map__island--hero"
-      data-lang={lang}
-      data-map={JSON.stringify(homeMapData)}
-    >
-      <div class="home-map__loading">{lang === 'zh' ? '正在加载国宝地图…' : 'Loading the map…'}</div>
+<PageLayout lang={lang} currentPath="/" immersive>
+  <section
+    id="globeApp"
+    class="globe-app"
+    data-lang={lang}
+    aria-label={lang === 'zh' ? '国宝地图交互式卫星地球' : 'Guobao Map interactive satellite globe'}
+  >
+    <h1 class="sr-only">{t('site.name', lang)} — {t('site.slogan', lang)}</h1>
+
+    <div id="globeStage" class="globe-stage"></div>
+    <div class="globe-scrim globe-scrim--top" aria-hidden="true"></div>
+    <div class="globe-scrim globe-scrim--bottom" aria-hidden="true"></div>
+
+    <p class="globe-tagline" aria-hidden="true">
+      {lang === 'zh' ? '开图寻往迹 · 揽胜阅千秋' : 'China’s heritage on one globe'}
+    </p>
+
+    <nav class="globe-themes glass" aria-label={lang === 'zh' ? '主题筛选' : 'Theme filter'} role="tablist">
+      {themes.map((th) => (
+        <button
+          type="button"
+          role="tab"
+          class:list={['globe-theme', { 'is-active': th.key === 'sites' }]}
+          data-theme={th.key}
+          aria-selected={th.key === 'sites' ? 'true' : 'false'}
+          style={`--c:${th.color}`}
+        >
+          <span class="globe-theme__icon" aria-hidden="true">{th.icon}</span>
+          <span class="globe-theme__name">{th.label}</span>
+          <span class="globe-theme__count">{th.count}</span>
+        </button>
+      ))}
+    </nav>
+
+    <div class="globe-controls glass" role="group" aria-label={lang === 'zh' ? '地球视角控制' : 'Globe controls'}>
+      <button id="globeZoomIn" type="button" aria-label={lang === 'zh' ? '放大' : 'Zoom in'}>＋</button>
+      <button id="globeZoomOut" type="button" aria-label={lang === 'zh' ? '缩小' : 'Zoom out'}>－</button>
+      <button id="globeReset" type="button" aria-label={lang === 'zh' ? '回到中国视角' : 'Reset view'}>
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg>
+      </button>
+      <button id="globeRotate" type="button" aria-label={lang === 'zh' ? '暂停自动旋转' : 'Pause auto-rotation'} aria-pressed="true">❚❚</button>
     </div>
-  </section>
 
-  <div class="container">
-    {/* 地图下方：站点简介 + 数据总览 + 快捷入口 */}
-    <section class="home-overview" aria-label={lang === 'zh' ? '站点简介' : 'About'}>
-      <div class="home-overview__lead">
-        <p class="home-overview__eyebrow">🐲 {t('site.name', lang)}</p>
-        <p class="home-overview__desc">{t('meta.description', lang)}</p>
-      </div>
-      <div class="home-overview__stats">
-        <div class="home-overview__stat">
-          <span class="home-overview__stat-num">{totalBuildings}</span>
-          <span class="home-overview__stat-label">{lang === 'zh' ? '处国保单位' : 'heritage sites'}</span>
+    <section class="globe-era glass" id="globeEraPanel" aria-label={lang === 'zh' ? '年代筛选' : 'Era filter'}>
+      <div class="globe-era__head">
+        <div class="globe-era__title">
+          <span class="globe-era__icon" aria-hidden="true">◷</span>
+          <span>{lang === 'zh' ? '年代' : 'Era'}</span>
+          <span id="globeEraSelected" class="globe-era__selected">
+            {lang === 'zh' ? `全部年代 · ${buildingEntries.length} 处` : `All eras · ${buildingEntries.length} items`}
+          </span>
         </div>
-        <div class="home-overview__stat">
-          <span class="home-overview__stat-num">{totalProvinces}</span>
-          <span class="home-overview__stat-label">{lang === 'zh' ? '个省级行政区' : 'provinces'}</span>
-        </div>
-        <div class="home-overview__stat">
-          <span class="home-overview__stat-num">{trailEntries.length}</span>
-          <span class="home-overview__stat-label">{lang === 'zh' ? '条足迹路线' : 'trails'}</span>
+        <span id="globeEraHint" class="globe-era__hint">
+          {lang === 'zh' ? '拖动旋转 · 滚轮缩放 · 点击光点查看详情' : 'Drag to rotate · Scroll to zoom · Click a point'}
+        </span>
+        <div class="globe-era__tools">
+          <button id="globeEraReset" class="globe-era__reset" type="button">{lang === 'zh' ? '全部年代' : 'All eras'}</button>
+          <button id="globeEraPrev" class="globe-era__nav" type="button" aria-label={lang === 'zh' ? '向左滚动年代' : 'Scroll eras left'}>‹</button>
+          <button id="globeEraNext" class="globe-era__nav" type="button" aria-label={lang === 'zh' ? '向右滚动年代' : 'Scroll eras right'}>›</button>
         </div>
       </div>
-      <div class="home-overview__actions">
-        <a href={localePath('/search', lang)} class="home-overview__btn home-overview__btn--primary">🔍 {t('nav.search', lang)}</a>
-        <a href={localePath('/map', lang)} class="home-overview__btn">🗺️ {t('nav.map', lang)}</a>
-      </div>
-    </section>
-
-    {/* 四大主题分站入口 */}
-    <section class="portals">
-      <h2 class="section-title">
-        <span class="section-icon">🏛️</span>
-        {lang === 'zh' ? '四大主题' : 'Four Themes'}
-      </h2>
-      <div class="portals__grid">
-        {portals.map((p) => (
-          <a href={p.external ? p.url : localePath(p.url, lang)} class="portal-card" style={`border-left-color: ${p.color}`}>
-            <div class="portal-card__icon" style={`background: ${p.color}15; color: ${p.color}`}>{p.icon}</div>
-            <div class="portal-card__body">
-              <h3 class="portal-card__title">{t(`portals.${p.key}`, lang)}</h3>
-              <p class="portal-card__desc">{t(`portals.${p.key}Desc`, lang)}</p>
-            </div>
-          </a>
+      <div class="globe-era__rail" id="globeEraRail" role="group" aria-label={lang === 'zh' ? '选择年代' : 'Select era'}>
+        <button class="globe-era__chip is-active" data-era="all" type="button" aria-pressed="true">
+          <span class="globe-era__dot" style="--era-color:#f2c66d"></span>
+          <span>{lang === 'zh' ? '全部年代' : 'All eras'}</span>
+          <span class="globe-era__count" data-era-count="all">{buildingEntries.length}</span>
+        </button>
+        {visibleEras.map((e: any) => (
+          <button
+            class="globe-era__chip"
+            data-era={e.id}
+            type="button"
+            aria-pressed="false"
+            style={`--era-color:${eraColors[e.id as keyof typeof eraColors] || '#f2c66d'}`}
+          >
+            <span class="globe-era__dot"></span>
+            <span>{lang === 'zh' ? e.name : (e.nameEn || e.name)}</span>
+            <span class="globe-era__count" data-era-count={e.id}>{siteEraCounts.get(e.id) || 0}</span>
+          </button>
         ))}
       </div>
     </section>
 
-    {/* 足迹路线精选 */}
-    {featuredTrails.length > 0 && (
-      <section class="trails">
-        <h2 class="section-title">
-          <span class="section-icon">👣</span>
-          {lang === 'zh' ? '足迹路线' : 'Heritage Trails'}
-          <a href={localePath('/trail', lang)} class="section-more">{lang === 'zh' ? '全部 →' : 'All →'}</a>
-        </h2>
-        <div class="trails__grid">
-          {featuredTrails.map((trail) => (
-            <a href={localePath(`/trail/${trail.id}`, lang)} class="trail-card" style={`--trail-color: ${trail.color}`}>
-              <div class="trail-card__icon">{trail.icon}</div>
-              <div class="trail-card__body">
-                <h3 class="trail-card__title">{trail.title}</h3>
-                <p class="trail-card__desc">{trail.description.slice(0, 60)}{trail.description.length > 60 ? '…' : ''}</p>
-                <div class="trail-card__meta">📍 {trail.stopCount} {lang === 'zh' ? '站' : 'stops'}</div>
-              </div>
-            </a>
-          ))}
-        </div>
-      </section>
-    )}
+    <div id="globeTooltip" class="globe-tooltip" role="status" aria-live="polite"></div>
 
-    {/* 浏览维度入口 */}
-    <section class="browse">
-      <h2 class="section-title">
-        <span class="section-icon">🧭</span>
-        {lang === 'zh' ? '探索方式' : 'Ways to Explore'}
-      </h2>
-      <div class="browse__grid">
-        <a href={localePath('/map', lang)} class="browse-card">
-          <span class="browse-card__icon">🗺️</span>
-          <span class="browse-card__title">{lang === 'zh' ? '地图浏览' : 'Map'}</span>
-          <span class="browse-card__desc">{lang === 'zh' ? '交互式地图，按朝代/类别筛选' : 'Interactive map with era/category filters'}</span>
-        </a>
-        <a href={localePath('/eras', lang)} class="browse-card">
-          <span class="browse-card__icon">📅</span>
-          <span class="browse-card__title">{lang === 'zh' ? '按年代' : 'By Era'}</span>
-          <span class="browse-card__desc">{lang === 'zh' ? '从史前到明清按朝代探索' : 'Explore by dynasty'}</span>
-        </a>
-        <a href={localePath('/categories', lang)} class="browse-card">
-          <span class="browse-card__icon">🏷️</span>
-          <span class="browse-card__title">{lang === 'zh' ? '按类别' : 'By Category'}</span>
-          <span class="browse-card__desc">{lang === 'zh' ? '古建筑/遗址/石窟寺等' : 'Architecture, sites, grottoes'}</span>
-        </a>
-        <a href={localePath('/search', lang)} class="browse-card">
-          <span class="browse-card__icon">🔍</span>
-          <span class="browse-card__title">{lang === 'zh' ? '搜索' : 'Search'}</span>
-          <span class="browse-card__desc">{lang === 'zh' ? '按名称/年代/标签查找' : 'Search by name, era, tags'}</span>
-        </a>
+    <aside id="globePopover" class="globe-popover glass" aria-hidden="true" aria-label={lang === 'zh' ? '点位详情' : 'Point details'}>
+      <button id="globePopoverClose" class="globe-popover__close" type="button" aria-label={lang === 'zh' ? '关闭' : 'Close'}>×</button>
+      <span id="globePopoverBadge" class="globe-popover__badge"></span>
+      <h2 id="globePopoverTitle" class="globe-popover__title"></h2>
+      <p id="globePopoverSubtitle" class="globe-popover__subtitle"></p>
+      <dl id="globePopoverMeta" class="globe-popover__meta"></dl>
+      <a id="globePopoverLink" class="globe-popover__link" href="#">{lang === 'zh' ? '查看详情 →' : 'View details →'}</a>
+    </aside>
+
+    <div class="globe-credit">Imagery © Esri — World Imagery · Source: Esri, Maxar, Earthstar Geographics</div>
+
+    <div id="globeLoading" class="globe-loading">
+      <div class="globe-loading__ring"></div>
+      <p>{lang === 'zh' ? '正在展开卫星地球…' : 'Loading the satellite globe…'}</p>
+    </div>
+    <script is:inline type="application/json" id="globeData" set:html={homeMapJson}></script>
+
+    <div id="globeFallback" class="globe-fallback" hidden>
+      <div class="globe-fallback__panel glass">
+        <h2>{lang === 'zh' ? '国宝地图' : 'Guobao Map'}</h2>
+        <p>{lang === 'zh' ? '当前浏览器无法启用 3D 地球，可前往卫星地图继续探索。' : '3D globe is unavailable in this browser. Continue on the satellite map.'}</p>
+        <div class="globe-fallback__actions">
+          <a href={localePath('/map', lang)}>{lang === 'zh' ? '打开卫星地图 →' : 'Open satellite map →'}</a>
+          <a href={localePath('/building', lang)}>{lang === 'zh' ? '浏览国保建筑' : 'Browse heritage sites'}</a>
+        </div>
       </div>
-    </section>
-  </div>
+    </div>
+  </section>
 </PageLayout>
 
 <script>
-  const container = document.getElementById('homeMapIsland') as HTMLElement | null;
-  if (container) {
+  const root = document.getElementById('globeApp') as HTMLElement | null;
+  const dataEl = document.getElementById('globeData') as HTMLElement | null;
+  if (root) {
     (async () => {
       try {
-        const { initMapIsland } = await import('../islands/map');
-        const lang = (container.dataset.lang === 'en' ? 'en' : 'zh') as 'zh' | 'en';
-        const data = JSON.parse(container.dataset.map || '{}');
-        initMapIsland(container, {
-          buildings: data.buildings || [],
-          relics: data.relics || [],
-          nature: data.nature || [],
-          craft: data.craft || [],
-          lang,
-        });
+        const mod = await import('../islands/globe');
+        const data = JSON.parse(dataEl?.textContent || root.dataset.map || '{}');
+        await mod.initGlobe(root, data);
       } catch (error) {
-        container.innerHTML = `<div class="home-map__error">${container.dataset.lang === 'en' ? 'Map failed to load. Please refresh the page.' : '地图加载失败，请刷新页面重试。'}</div>`;
-        console.error(error);
+        console.error('Globe init failed', error);
+        try {
+          const mod = await import('../islands/globe');
+          mod.initGlobeFallback(root);
+        } catch {}
       }
     })();
   }
 </script>
 
 <style is:global>
-  .home-map-hero {
-    width: 100%;
-    margin: -0.75rem 0 0;
-    background: var(--bg-secondary);
+  .sr-only {
+    position: absolute !important;
+    width: 1px; height: 1px;
+    padding: 0; margin: -1px;
+    overflow: hidden; clip: rect(0, 0, 0, 0);
+    white-space: nowrap; border: 0;
   }
-  .home-map__island--hero {
-    width: 100%;
-    height: calc(100dvh - var(--header-height));
-    min-height: 540px;
-    border-top: 1px solid var(--border-light);
-    border-bottom: 1px solid var(--border-light);
-    background: var(--bg-card, #f5f2ea);
-    overflow: hidden;
-    position: relative;
-  }
-  .home-map__island--hero .map-page {
-    height: 100%;
-    min-height: 0;
-  }
-  .home-map__island--hero .map__full-wrapper { min-height: 0; }
-  .home-map__island--hero .map__themes { padding: 0.55rem 0.9rem; }
-  .home-map__island--hero .map__timeline { padding: 0.45rem 0.9rem; }
-  .home-map__island--hero .map__legend { padding: 0.45rem 0.9rem; }
-  .home-map__island--hero .map__stats-bar { padding: 0.4rem 0.9rem; }
 
-  .home-map__loading,
-  .home-map__error {
+  body.page-immersive {
+    overflow: hidden;
+    background: #03060d;
+  }
+  body.page-immersive main {
+    padding: 0;
+    height: 100dvh;
+    overflow: hidden;
+  }
+  body.page-immersive .site-footer,
+  body.page-immersive .mobile-tab-bar {
+    display: none !important;
+  }
+
+  /* 顶部透明导航（仅在首页沉浸模式） */
+  body.page-immersive .site-header {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 120;
+    background: linear-gradient(180deg, rgba(2, 5, 11, 0.82) 0%, rgba(2, 5, 11, 0.34) 62%, rgba(2, 5, 11, 0) 100%);
+    border-bottom: 0;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    color: #f4f6fb;
+  }
+  body.page-immersive .site-header .site-logo { color: #fff; text-shadow: 0 1px 12px rgba(0, 0, 0, 0.55); }
+  body.page-immersive .site-header .site-logo__text { letter-spacing: 0.04em; }
+  body.page-immersive .site-header .nav-menu__link {
+    color: rgba(244, 246, 251, 0.76);
+    text-shadow: 0 1px 8px rgba(0, 0, 0, 0.45);
+  }
+  body.page-immersive .site-header .nav-menu__link:hover {
+    color: #fff;
+    background: rgba(255, 255, 255, 0.10);
+  }
+  body.page-immersive .site-header .nav-menu__link.active {
+    color: #fff;
+    background: rgba(255, 122, 89, 0.20);
+  }
+  body.page-immersive .site-header .lang-toggle,
+  body.page-immersive .site-header .theme-toggle,
+  body.page-immersive .site-header .nav-toggle {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    color: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+  }
+  body.page-immersive .site-header .lang-toggle:hover,
+  body.page-immersive .site-header .theme-toggle:hover,
+  body.page-immersive .site-header .nav-toggle:hover {
+    background: rgba(255, 255, 255, 0.16);
+    color: #fff;
+  }
+  body.page-immersive .site-header .nav-menu {
+    background: rgba(8, 13, 23, 0.94);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-top: 0;
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+  }
+  body.page-immersive .site-header .nav-menu.active { display: flex; }
+  body.page-immersive .site-header .nav-menu .nav-menu__link { color: rgba(255, 255, 255, 0.84); }
+  body.page-immersive .site-header .nav-menu .nav-menu__link.active { color: #fff; background: rgba(255, 122, 89, 0.24); }
+  body.page-immersive .site-header .nav-menu__link:hover { color: #fff; background: rgba(255, 255, 255, 0.12); }
+
+  .globe-app {
+    position: relative;
+    width: 100%;
+    height: 100dvh;
+    overflow: hidden;
+    color: #f2f5fb;
+    background:
+      radial-gradient(ellipse 70% 65% at 50% 46%, #10203a 0%, #060c18 52%, #02040a 100%);
+    isolation: isolate;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  }
+  .globe-stage {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    cursor: grab;
+    touch-action: none;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+  .globe-stage:active { cursor: grabbing; }
+  .globe-stage .globe-canvas {
+    display: block;
+    width: 100%;
     height: 100%;
+    outline: none;
+  }
+  .globe-scrim {
+    position: absolute;
+    left: 0; right: 0;
+    pointer-events: none;
+    z-index: 2;
+  }
+  .globe-scrim--top {
+    top: 0;
+    height: 150px;
+    background: linear-gradient(180deg, rgba(2, 5, 11, 0.78) 0%, rgba(2, 5, 11, 0.2) 65%, transparent 100%);
+  }
+  .globe-scrim--bottom {
+    bottom: 0;
+    height: 250px;
+    background: linear-gradient(0deg, rgba(2, 5, 11, 0.88) 0%, rgba(2, 5, 11, 0.35) 55%, transparent 100%);
+  }
+
+  .globe-app .glass {
+    background: rgba(8, 13, 23, 0.62);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    box-shadow: 0 16px 48px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.07);
+    backdrop-filter: blur(18px) saturate(135%);
+    -webkit-backdrop-filter: blur(18px) saturate(135%);
+  }
+
+  .globe-tagline {
+    position: absolute;
+    top: 58px;
+    left: max(24px, calc((100vw - var(--max-width)) / 2 + 12px));
+    z-index: 15;
+    margin: 0;
+    font-family: "Songti SC", "STSong", "Noto Serif SC", "SimSun", serif;
+    font-size: 14px;
+    letter-spacing: 0.22em;
+    color: rgba(244, 240, 230, 0.72);
+    text-shadow: 0 2px 14px rgba(0, 0, 0, 0.75);
+    pointer-events: none;
+    white-space: nowrap;
+  }
+
+  /* 主题切换 */
+  .globe-themes {
+    position: absolute;
+    top: 54px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 20;
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    padding: 5px;
+    border-radius: 999px;
+  }
+  .globe-theme {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 8px 15px;
+    border-radius: 999px;
+    border: 1px solid transparent;
+    background: transparent;
+    color: rgba(242, 245, 251, 0.72);
+    font-size: 13.5px;
+    font-weight: 500;
+    line-height: 1;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+  }
+  .globe-theme:hover { color: #fff; background: rgba(255, 255, 255, 0.09); }
+  .globe-theme__icon { font-size: 15px; line-height: 1; filter: saturate(0.9); }
+  .globe-theme__count {
+    font-size: 10.5px;
+    font-variant-numeric: tabular-nums;
+    color: rgba(255, 255, 255, 0.48);
+    padding: 2px 6px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.07);
+  }
+  .globe-theme.is-active {
+    color: #fff;
+    border-color: var(--c, #ff7a59);
+    background: rgba(255, 255, 255, 0.11);
+    box-shadow: 0 0 22px color-mix(in srgb, var(--c, #ff7a59) 32%, transparent), inset 0 0 0 1px color-mix(in srgb, var(--c, #ff7a59) 22%, transparent);
+  }
+  .globe-theme.is-active .globe-theme__count {
+    color: #fff;
+    background: color-mix(in srgb, var(--c, #ff7a59) 34%, rgba(255, 255, 255, 0.1));
+  }
+
+  /* 右侧视角控制 */
+  .globe-controls {
+    position: absolute;
+    right: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 20;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 5px;
+    border-radius: 16px;
+  }
+  .globe-controls button {
+    width: 36px;
+    height: 36px;
+    border-radius: 11px;
+    border: 0;
+    background: transparent;
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 17px;
+    line-height: 1;
     display: flex;
     align-items: center;
     justify-content: center;
-    color: var(--text-muted);
-    font-size: 0.9rem;
-    background: linear-gradient(180deg, var(--bg-secondary), var(--bg-card));
+    cursor: pointer;
+    transition: background 0.18s ease, color 0.18s ease;
   }
-  .home-map__error { color: var(--accent-color); }
+  .globe-controls button:hover { background: rgba(255, 255, 255, 0.12); color: #fff; }
+  .globe-controls button.is-off { color: #f2c66d; }
+  .globe-controls #globeRotate { font-size: 10px; letter-spacing: 0.04em; }
 
-  @media (max-width: 768px) {
-    .home-map__island--hero {
-      height: calc(100dvh - var(--header-height) - 56px);
-      min-height: 460px;
-    }
-    .home-map__island--hero .map__themes,
-    .home-map__island--hero .map__timeline,
-    .home-map__island--hero .map__legend,
-    .home-map__island--hero .map__stats-bar { padding-left: 0.6rem; padding-right: 0.6rem; }
+  /* 底部年代时光轴 */
+  .globe-era {
+    position: absolute;
+    left: 50%;
+    bottom: 20px;
+    transform: translateX(-50%);
+    z-index: 20;
+    width: min(1180px, calc(100vw - 32px));
+    padding: 10px 14px 11px;
+    border-radius: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
   }
-</style>
-
-<style>
-  .home-overview {
-    margin-top: 1.25rem;
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) auto auto;
+  .globe-era__head {
+    display: flex;
     align-items: center;
-    gap: 1.25rem;
-    padding: 1rem 1.25rem;
-    background: var(--bg-card);
-    border: 1px solid var(--border-light);
-    border-radius: var(--radius-lg);
-    box-shadow: var(--shadow-sm);
+    gap: 10px;
+    min-width: 0;
   }
-  .home-overview__eyebrow { margin: 0 0 0.35rem; font-size: 0.9375rem; font-weight: 700; color: var(--text-primary); }
-  .home-overview__desc { margin: 0; font-size: 0.8125rem; color: var(--text-secondary); line-height: 1.65; max-width: 760px; }
-  .home-overview__stats { display: flex; gap: 1.5rem; }
-  .home-overview__stat { display: flex; flex-direction: column; align-items: center; white-space: nowrap; }
-  .home-overview__stat-num { font-size: 1.375rem; font-weight: 800; color: var(--accent-color); line-height: 1.2; }
-  .home-overview__stat-label { font-size: 0.6875rem; color: var(--text-secondary); }
-  .home-overview__actions { display: flex; gap: 0.5rem; flex-wrap: wrap; }
-  .home-overview__btn {
-    display: inline-flex; align-items: center; gap: 0.3rem;
-    padding: 0.45rem 1rem; border-radius: var(--radius-full);
-    border: 1px solid var(--border-color); background: var(--bg-primary);
-    color: var(--text-secondary); font-size: 0.8125rem; white-space: nowrap;
-    transition: var(--transition-fast);
+  .globe-era__title {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-shrink: 0;
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.52);
+    letter-spacing: 0.06em;
   }
-  .home-overview__btn:hover { border-color: var(--accent-color); color: var(--accent-color); }
-  .home-overview__btn--primary { background: var(--accent-color); border-color: var(--accent-color); color: var(--accent-contrast); }
-  .home-overview__btn--primary:hover { background: var(--accent-hover); border-color: var(--accent-hover); color: #fff; }
+  .globe-era__icon { font-size: 14px; color: #f2c66d; }
+  .globe-era__selected {
+    margin-left: 3px;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.08);
+    color: #fff;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+  .globe-era__hint {
+    margin-left: auto;
+    font-size: 11px;
+    color: rgba(255, 255, 255, 0.42);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .globe-era__tools { display: flex; align-items: center; gap: 4px; flex-shrink: 0; }
+  .globe-era__reset {
+    height: 26px;
+    padding: 0 10px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    background: rgba(255, 255, 255, 0.05);
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 11.5px;
+    cursor: pointer;
+    transition: all 0.18s ease;
+  }
+  .globe-era__reset:hover:not(:disabled) { background: rgba(255, 255, 255, 0.13); color: #fff; }
+  .globe-era__reset:disabled { cursor: default; }
+  .globe-era__nav {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    background: rgba(255, 255, 255, 0.05);
+    color: rgba(255, 255, 255, 0.72);
+    font-size: 16px;
+    line-height: 1;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 0 2px;
+    transition: all 0.18s ease;
+  }
+  .globe-era__nav:hover { background: rgba(255, 255, 255, 0.14); color: #fff; }
 
-  @media (max-width: 1024px) {
-    .home-overview { grid-template-columns: minmax(0, 1fr) auto; }
-    .home-overview__actions { grid-column: 1 / -1; }
+  .globe-era__rail {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 2px 1px 3px;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    mask-image: linear-gradient(90deg, transparent 0, #000 10px, #000 calc(100% - 10px), transparent 100%);
+    -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 10px, #000 calc(100% - 10px), transparent 100%);
   }
+  .globe-era__rail::-webkit-scrollbar { display: none; }
+  .globe-era__chip {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    height: 30px;
+    padding: 0 11px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.10);
+    background: rgba(255, 255, 255, 0.045);
+    color: rgba(255, 255, 255, 0.74);
+    font-size: 12.5px;
+    line-height: 1;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background 0.18s ease, border-color 0.18s ease, color 0.18s ease, box-shadow 0.18s ease;
+  }
+  .globe-era__chip:hover:not(:disabled) {
+    background: rgba(255, 255, 255, 0.11);
+    border-color: rgba(255, 255, 255, 0.24);
+    color: #fff;
+  }
+  .globe-era__chip.is-active {
+    background: rgba(255, 255, 255, 0.15);
+    border-color: var(--era-color, #f2c66d);
+    color: #fff;
+    box-shadow: 0 0 16px color-mix(in srgb, var(--era-color, #f2c66d) 24%, transparent);
+  }
+  .globe-era__chip.is-active .globe-era__dot {
+    box-shadow: 0 0 8px var(--era-color, #f2c66d);
+    opacity: 1;
+  }
+  .globe-era__chip:disabled,
+  .globe-era__chip.is-disabled {
+    opacity: 0.32;
+    cursor: not-allowed;
+    filter: grayscale(0.5);
+  }
+  .globe-era__dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--era-color, #f2c66d);
+    opacity: 0.82;
+    flex-shrink: 0;
+  }
+  .globe-era__count {
+    font-size: 10.5px;
+    color: rgba(255, 255, 255, 0.44);
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* 悬停提示 */
+  .globe-tooltip {
+    position: absolute;
+    z-index: 30;
+    transform: translate(-50%, calc(-100% - 14px));
+    padding: 5px 10px;
+    border-radius: 9px;
+    background: rgba(4, 8, 16, 0.92);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    color: #fff;
+    font-size: 12px;
+    font-weight: 500;
+    white-space: nowrap;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.15s ease;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+  }
+  .globe-tooltip.is-visible { opacity: 1; }
+
+  /* 点位详情卡 */
+  .globe-popover {
+    position: absolute;
+    right: 24px;
+    bottom: 136px;
+    z-index: 40;
+    width: 326px;
+    max-width: calc(100vw - 32px);
+    padding: 16px 16px 14px;
+    border-radius: 18px;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px) scale(0.98);
+    transform-origin: bottom right;
+    transition: opacity 0.22s ease, transform 0.22s ease, visibility 0.22s;
+    pointer-events: none;
+  }
+  .globe-popover.is-open {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0) scale(1);
+    pointer-events: auto;
+  }
+  .globe-popover__close {
+    position: absolute;
+    top: 8px; right: 10px;
+    width: 28px; height: 28px;
+    border-radius: 50%;
+    border: 0;
+    background: transparent;
+    color: rgba(255, 255, 255, 0.55);
+    font-size: 20px;
+    line-height: 1;
+    cursor: pointer;
+  }
+  .globe-popover__close:hover { color: #fff; background: rgba(255, 255, 255, 0.1); }
+  .globe-popover__badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px 9px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    font-size: 11px;
+    line-height: 1.2;
+    margin-bottom: 9px;
+  }
+  .globe-popover__title {
+    margin: 0 26px 3px 0;
+    font-size: 19px;
+    font-weight: 700;
+    line-height: 1.32;
+    color: #fff;
+    letter-spacing: 0.01em;
+  }
+  .globe-popover__subtitle {
+    margin: 0 0 10px;
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.48);
+    line-height: 1.4;
+  }
+  .globe-popover__meta {
+    margin: 0 0 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .globe-popover__row {
+    display: flex;
+    gap: 10px;
+    font-size: 12px;
+    line-height: 1.5;
+  }
+  .globe-popover__row dt {
+    flex-shrink: 0;
+    width: 40px;
+    color: rgba(255, 255, 255, 0.42);
+  }
+  .globe-popover__row dd {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.88);
+  }
+  .globe-popover__link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 38px;
+    border-radius: 11px;
+    background: linear-gradient(135deg, #ff7a59, #e65c3c);
+    color: #fff;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    box-shadow: 0 6px 18px rgba(230, 92, 60, 0.32);
+    transition: filter 0.18s ease, transform 0.18s ease;
+  }
+  .globe-popover__link:hover { filter: brightness(1.08); transform: translateY(-1px); }
+
+  .globe-credit {
+    position: absolute;
+    right: 16px;
+    bottom: 4px;
+    z-index: 12;
+    font-size: 9.5px;
+    line-height: 1.2;
+    color: rgba(255, 255, 255, 0.32);
+    pointer-events: none;
+    white-space: nowrap;
+  }
+
+  /* 加载与降级 */
+  .globe-loading {
+    position: absolute;
+    inset: 0;
+    z-index: 60;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    background: radial-gradient(ellipse at 50% 45%, #0b1a30 0%, #03060d 68%);
+    color: rgba(255, 255, 255, 0.62);
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    transition: opacity 0.55s ease;
+  }
+  .globe-loading.is-hidden { opacity: 0; pointer-events: none; }
+  .globe-loading__ring {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 2px solid rgba(255, 255, 255, 0.12);
+    border-top-color: #f2c66d;
+    animation: globeSpin 0.9s linear infinite;
+  }
+  @keyframes globeSpin { to { transform: rotate(360deg); } }
+
+  .globe-fallback {
+    position: absolute;
+    inset: 0;
+    z-index: 55;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    background: linear-gradient(180deg, rgba(3, 6, 13, 0.45), rgba(3, 6, 13, 0.82)), url('/textures/esri-world-imagery-4096.webp') center / cover no-repeat;
+  }
+  .globe-fallback[hidden] { display: none !important; }
+  .globe-fallback__panel {
+    width: min(460px, 100%);
+    padding: 24px;
+    border-radius: 20px;
+    text-align: center;
+  }
+  .globe-fallback__panel h2 { margin: 0 0 8px; font-size: 22px; }
+  .globe-fallback__panel p { margin: 0 0 16px; font-size: 13px; line-height: 1.7; color: rgba(255, 255, 255, 0.72); }
+  .globe-fallback__actions { display: flex; flex-direction: column; gap: 8px; }
+  .globe-fallback__actions a {
+    display: block;
+    padding: 10px 14px;
+    border-radius: 11px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    color: #fff;
+    font-size: 13px;
+    text-decoration: none;
+  }
+  .globe-fallback__actions a:first-child { background: linear-gradient(135deg, #ff7a59, #e65c3c); border-color: transparent; }
+
+  @media (max-width: 900px) {
+    .globe-tagline { display: none; }
+    .globe-era__hint { display: none; }
+  }
+
   @media (max-width: 768px) {
-    .home-overview { grid-template-columns: 1fr; gap: 0.875rem; padding: 0.875rem; }
-    .home-overview__stats { justify-content: space-between; gap: 0.75rem; }
-    .home-overview__actions { grid-column: auto; }
+    .globe-themes {
+      top: 47px;
+      max-width: calc(100vw - 16px);
+      padding: 4px;
+      gap: 2px;
+    }
+    .globe-theme {
+      padding: 7px 10px;
+      gap: 4px;
+      font-size: 12.5px;
+    }
+    .globe-theme__icon { font-size: 13px; }
+    .globe-theme__count { display: none; }
+    .globe-controls {
+      right: 10px;
+      top: 92px;
+      transform: none;
+      flex-direction: row;
+      padding: 4px;
+      border-radius: 14px;
+    }
+    .globe-controls button { width: 33px; height: 33px; font-size: 15px; }
+    .globe-era {
+      bottom: calc(10px + env(safe-area-inset-bottom, 0px));
+      width: calc(100vw - 16px);
+      padding: 8px 9px 9px;
+      border-radius: 16px;
+      gap: 6px;
+    }
+    .globe-era__head { gap: 6px; }
+    .globe-era__title { font-size: 11px; gap: 4px; }
+    .globe-era__icon { font-size: 13px; }
+    .globe-era__selected { font-size: 11px; padding: 2px 8px; }
+    .globe-era__reset { height: 24px; padding: 0 8px; font-size: 10.5px; }
+    .globe-era__nav { width: 24px; height: 24px; font-size: 14px; }
+    .globe-era__chip { height: 28px; padding: 0 9px; font-size: 11.5px; gap: 5px; }
+    .globe-era__count { font-size: 9.5px; }
+    .globe-popover {
+      right: 8px;
+      left: 8px;
+      bottom: calc(116px + env(safe-area-inset-bottom, 0px));
+      width: auto;
+      max-width: none;
+      padding: 14px 14px 12px;
+      transform-origin: bottom center;
+    }
+    .globe-popover__title { font-size: 17px; }
+    .globe-credit { display: none; }
   }
 
-  .portals, .trails, .browse { margin-top: 2rem; }
-  .section-title { font-size: 1.25rem; font-weight: 700; color: var(--text-primary); margin: 0 0 1rem; display: flex; align-items: center; gap: 0.5rem; }
-  .section-icon { font-size: 1.25rem; }
-  .section-more { margin-left: auto; font-size: 0.8125rem; font-weight: 400; color: var(--accent-color); text-decoration: none; }
-
-  .portals__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 0.75rem; }
-  .portal-card { display: flex; align-items: flex-start; gap: 0.75rem; background: var(--bg-card); border: 1px solid var(--border-light); border-left: 3px solid var(--accent-color); border-radius: var(--radius); padding: 0.875rem; transition: var(--transition); }
-  .portal-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
-  .portal-card__icon { width: 2.75rem; height: 2.75rem; border-radius: var(--radius); display: flex; align-items: center; justify-content: center; font-size: 1.375rem; flex-shrink: 0; }
-  .portal-card__body { flex: 1; min-width: 0; }
-  .portal-card__title { font-size: 1.0625rem; font-weight: 700; color: var(--text-primary); margin: 0 0 0.25rem; }
-  .portal-card__desc { font-size: 0.75rem; color: var(--text-muted); line-height: 1.5; margin: 0; }
-
-  .trails__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 0.75rem; }
-  .trail-card { display: flex; gap: 0.75rem; background: var(--bg-card); border: 1px solid var(--border-light); border-left: 3px solid var(--trail-color, #B22222); border-radius: var(--radius); padding: 0.875rem; text-decoration: none; color: inherit; transition: var(--transition); }
-  .trail-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
-  .trail-card__icon { font-size: 1.75rem; flex-shrink: 0; }
-  .trail-card__body { flex: 1; min-width: 0; }
-  .trail-card__title { font-size: 0.9375rem; font-weight: 700; color: var(--text-primary); margin: 0 0 0.25rem; }
-  .trail-card__desc { font-size: 0.75rem; color: var(--text-muted); line-height: 1.5; margin: 0 0 0.375rem; }
-  .trail-card__meta { font-size: 0.6875rem; color: var(--accent-color); }
-
-  .browse__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 0.75rem; }
-  .browse-card { display: flex; flex-direction: column; gap: 0.375rem; background: var(--bg-card); border: 1px solid var(--border-light); border-radius: var(--radius); padding: 1rem; text-decoration: none; color: inherit; transition: var(--transition); }
-  .browse-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); border-color: var(--accent-color); }
-  .browse-card__icon { font-size: 1.5rem; }
-  .browse-card__title { font-size: 0.9375rem; font-weight: 700; color: var(--text-primary); }
-  .browse-card__desc { font-size: 0.75rem; color: var(--text-muted); line-height: 1.5; }
+  @media (max-width: 420px) {
+    .globe-era__reset { display: none; }
+    .globe-theme { padding: 7px 8px; font-size: 12px; }
+  }
 </style>

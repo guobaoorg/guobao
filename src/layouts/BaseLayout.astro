@@ -24,6 +24,7 @@ interface Props {
   ogImage?: string;
   datePublished?: string;
   dateModified?: string;
+  bodyClass?: string;
 }
 
 const {
@@ -39,6 +40,7 @@ const {
   ogImage,
   datePublished,
   dateModified,
+  bodyClass,
 } = Astro.props;
 
 const siteName = t('site.name', lang);
@@ -187,7 +189,7 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': grap
     {!noindex && <script type="application/ld+json" set:html={jsonLd} />}
     <slot name="head" />
   </head>
-  <body>
+  <body class={bodyClass}>
     <slot />
   </body>
 </html>

@@ -3,9 +3,26 @@
 import { getCollection } from 'astro:content';
 import PageLayout from '../../layouts/PageLayout.astro';
 import { getLangFromUrl, localePath, type Lang } from '../../utils/i18n';
+import { buildingCategories } from '../../utils/config';
 
 const lang = getLangFromUrl(Astro.url) as Lang;
 const entries = await getCollection((lang === 'zh' ? 'buildings-zh' : 'buildings-en') as any);
+
+const catCounts = new Map<string, number>();
+for (const e of entries as any[]) {
+  catCounts.set(e.data.category, (catCounts.get(e.data.category) || 0) + 1);
+}
+const categoryCards = Object.entries(buildingCategories).map(([key, cfg]: [string, any]) => {
+  const matchTypes: string[] = cfg.matchTypes || [cfg.label, cfg.labelEn];
+  const count = matchTypes.reduce((sum, t) => sum + (catCounts.get(t) || 0), 0);
+  return {
+    key,
+    icon: cfg.icon || '🏛️',
+    label: lang === 'zh' ? cfg.label : (cfg.labelEn || cfg.label),
+    color: cfg.markerColor || '#B22222',
+    count,
+  };
+});
 
 const byProvince = new Map<string, { id: string; name: string; count: number }>();
 for (const e of entries) {
@@ -36,6 +53,22 @@ const topBatches = [...batches.entries()].sort((a, b) => b[1] - a[1]).slice(0, 8
       <a href={localePath('/categories', lang)}>🏷️ {lang === 'zh' ? '按类别' : 'By category'}</a>
       <a href={localePath('/search', lang)}>🔍 {lang === 'zh' ? '搜索国保' : 'Search sites'}</a>
     </div>
+
+    <section class="block" id="building-categories">
+      <h2>{lang === 'zh' ? '按类别浏览' : 'Browse by category'}</h2>
+      <div class="category-grid">
+        {categoryCards.filter((c) => c.count > 0).map((c) => (
+          <a href={`${localePath('/categories', lang)}#${c.key}`} class="category-card" style={`--cat-color:${c.color}`}>
+            <span class="category-card__icon">{c.icon}</span>
+            <span class="category-card__name">{c.label}</span>
+            <span class="category-card__count">{c.count} {lang === 'zh' ? '处' : 'sites'}</span>
+          </a>
+        ))}
+      </div>
+      <div class="category-all">
+        <a href={localePath('/categories', lang)}>{lang === 'zh' ? '查看全部类别 →' : 'View all categories →'}</a>
+      </div>
+    </section>
 
     <section class="block">
       <h2>{lang === 'zh' ? '按省份浏览' : 'Browse by province'}</h2>
@@ -69,6 +102,15 @@ const topBatches = [...batches.entries()].sort((a, b) => b[1] - a[1]).slice(0, 8
   .quick-links a:hover { border-color: var(--accent-color); color: var(--accent-color); }
   .block { margin-bottom: 2rem; }
   .block h2 { font-size: 1.125rem; color: var(--text-primary); margin-bottom: 0.75rem; padding-bottom: 0.375rem; border-bottom: 2px solid #B22222; display: inline-block; }
+  .category-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 0.75rem; }
+  .category-card { display: flex; flex-direction: column; align-items: center; gap: 0.35rem; padding: 1rem 0.75rem; border-radius: 12px; background: var(--bg-card); border: 1px solid var(--border-color); border-bottom: 3px solid var(--cat-color, #B22222); text-decoration: none; color: inherit; transition: transform 0.18s ease, box-shadow 0.18s ease; }
+  .category-card:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(0,0,0,0.08); }
+  .category-card__icon { font-size: 1.4rem; line-height: 1; }
+  .category-card__name { font-size: 0.875rem; color: var(--text-primary); font-weight: 600; text-align: center; }
+  .category-card__count { font-size: 0.75rem; color: var(--accent-color); }
+  .category-all { margin-top: 0.75rem; font-size: 0.8125rem; }
+  .category-all a { color: var(--accent-color); text-decoration: none; }
+  .category-all a:hover { text-decoration: underline; }
   .province-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 0.75rem; }
   .province-card { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; padding: 0.9rem 1rem; border-radius: 8px; background: var(--bg-card); border: 1px solid var(--border-color); border-left: 3px solid #B22222; text-decoration: none; color: inherit; }
   .province-card:hover { transform: translateY(-1px); box-shadow: 0 3px 10px rgba(0,0,0,0.06); }

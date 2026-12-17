@@ -18,9 +18,10 @@ interface Props {
   enPath?: string;
   noAlternates?: boolean;
   ogImage?: string;
+  immersive?: boolean;
 }
 
-const { title, description, lang = 'zh', currentPath = '/', noindex = false, zhPath, enPath, noAlternates = false, ogImage } = Astro.props;
+const { title, description, lang = 'zh', currentPath = '/', noindex = false, zhPath, enPath, noAlternates = false, ogImage, immersive = false } = Astro.props;
 const pagePath = Astro.url.pathname.replace(/\/index\.html$/, '/');
 const noPrefix = pagePath.startsWith('/en/') ? pagePath.slice(3) : (pagePath === '/en' ? '/' : pagePath);
 const autoZh = noPrefix.startsWith('/') ? noPrefix : '/' + noPrefix;
@@ -57,7 +58,7 @@ const breadcrumbs = isDetail
   : [];
 ---
 
-<BaseLayout title={title} description={description} lang={lang} noindex={noindex} zhPath={zhPath} enPath={enPath} noAlternates={noAlternates} article={isDetail} breadcrumbs={breadcrumbs} ogImage={ogImage}>
+<BaseLayout title={title} description={description} lang={lang} noindex={noindex} zhPath={zhPath} enPath={enPath} noAlternates={noAlternates} article={isDetail} breadcrumbs={breadcrumbs} ogImage={ogImage} bodyClass={immersive ? 'page-immersive' : undefined}>
   <a class="skip-link" href="#mainContent">{lang === 'en' ? 'Skip to main content' : '跳到主要内容'}</a>
   <SiteHeader lang={lang} currentPath={currentPath} zhPath={resolvedZh} enPath={resolvedEn} hideLangSwitch={noAlternates} />
   <main id="mainContent">
