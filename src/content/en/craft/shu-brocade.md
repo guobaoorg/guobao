@@ -1,15 +1,15 @@
 ---
 id: shu-brocade
 name: "Shu Brocade"
-category: "传统技艺"
-subCategory: "纺织"
+category: "Traditional Craft"
+subCategory: "Weaving"
 level: "National"
-batch: "第一批"
-origin: "四川成都"
+batch: "First Batch"
+origin: "Chengdu, Sichuan"
 province: sichuan
-provinceName: "四川省"
+provinceName: "Sichuan"
 inheritor: ""
-tags: ["传统技艺", "纺织", "National ICH"]
+tags: ["Traditional Craft","Weaving","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Shu brocade weaving", "Sichuan Provincial Department of Culture and Tourism overview of Chengdu Shu brocade", "Chengdu Municipal People's Government profile of the city of brocades", "Chengdu Shu Brocade and Embroidery Museum exhibition of Shu brocade craft", "Sichuan University Textile Research Institute study of Shu brocade pattern and weaving"]

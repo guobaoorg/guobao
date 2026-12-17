@@ -1,16 +1,16 @@
 ---
 id: lanzhou-taiping-drum
-name: "兰州太平鼓"
+name: "Lanzhou Taiping Drum"
 nameEn: "Lanzhou Taiping Drum"
-category: "传统音乐"
-subCategory: "锣鼓"
-level: "国家级"
-batch: "第一批"
-origin: "甘肃兰州"
+category: "Traditional Music"
+subCategory: "Gongs & Drums"
+level: "National"
+batch: "First Batch"
+origin: "Lanzhou, Gansu"
 province: gansu
-provinceName: "甘肃省"
+provinceName: "Gansu"
 inheritor: ""
-tags: ["传统音乐", "锣鼓", "国家级非遗"]
+tags: ["Traditional Music","Gongs & Drums","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《兰州太平鼓》","甘肃省文化和旅游厅《兰州太平鼓》","甘肃兰州文化馆《兰州太平鼓传承资料》"]

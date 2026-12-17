@@ -1,16 +1,16 @@
 ---
 id: uyghur-dawaz
-name: "维吾尔族达瓦孜"
+name: "Uyghur Dawaz Tightrope Walking"
 nameEn: "Uyghur Dawaz Tightrope Walking"
-category: "传统体育、游艺与杂技"
-subCategory: "杂技"
-level: "国家级"
-batch: "第一批"
-origin: "新疆"
+category: "Traditional Sports, Games & Acrobatics"
+subCategory: "Acrobatics"
+level: "National"
+batch: "First Batch"
+origin: "Xinjiang"
 province: xinjiang
-provinceName: "新疆维吾尔自治区"
+provinceName: "Xinjiang"
 inheritor: ""
-tags: ["传统体育、游艺与杂技", "杂技", "国家级非遗"]
+tags: ["Traditional Sports, Games & Acrobatics","Acrobatics","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《维吾尔族达瓦孜》","新疆维吾尔自治区文化和旅游厅《达瓦孜》","新疆非物质文化遗产保护中心《高空走索》"]

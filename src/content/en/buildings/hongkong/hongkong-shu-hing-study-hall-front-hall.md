@@ -7,7 +7,7 @@ city: Yuanlang District
 district: Yuanlang District
 category: Walled Village
 era: 1662 to 1772
-batch: 2010年8月31日确认
+batch: "Confirmed 31 August 2010"
 tags:
   - Blue Bricks
 contentStatus: published

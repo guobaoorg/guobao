@@ -1,16 +1,16 @@
 ---
 id: yao-long-drum
-name: "瑶族长鼓舞"
+name: "Yao Long Drum Dance"
 nameEn: "Yao Long Drum Dance"
-category: "传统舞蹈"
-subCategory: "民族舞蹈"
-level: "国家级"
-batch: "第二批"
-origin: "湖南永州"
+category: "Traditional Dance"
+subCategory: "Ethnic Dance"
+level: "National"
+batch: "Second Batch"
+origin: "Yongzhou, Hunan"
 province: hunan
-provinceName: "湖南省"
+provinceName: "Hunan"
 inheritor: ""
-tags: ["传统舞蹈", "民族舞蹈", "国家级非遗"]
+tags: ["Traditional Dance","Ethnic Dance","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《瑶族长鼓舞》","湖南省文化和旅游厅《瑶族长鼓舞》","湖南永州文化馆《瑶族长鼓舞传承资料》"]

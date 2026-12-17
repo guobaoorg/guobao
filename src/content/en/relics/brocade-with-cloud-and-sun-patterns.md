@@ -1,18 +1,18 @@
 ---
 id: brocade-with-cloud-and-sun-patterns
 name: "Brocade with Cloud and Sun Patterns"
-era: "北朝"
-category: "织绣"
-museum: "青海省文物考古研究所"
+era: "Northern Dynasties"
+category: "Textile"
+museum: "Qinghai Provincial Institute of Cultural Relics and Archaeology"
 province: qinghai
-provinceName: "青海省"
+provinceName: "Qinghai"
 batch: 1
 protection: "Grade I"
-excavation: "1983年青海都兰县热水乡血渭吐蕃墓"
-tags: ["织绣", "北朝", "禁止出境展览"]
+excavation: "Tibetan (Tubo) tomb at Xuewei, Reshui Township, Dulan County, Qinghai, excavated in 1983"
+tags: ["Textile","Northern Dynasties","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
-sources: ["青海省文物考古研究所《都兰出土丝织品》图录", "国家文物局首批禁止出国（境）展览文物名录", "《文物》都兰吐蕃墓出土丝织品研究"]
+sources: ["Qinghai Provincial Institute of Cultural Relics and Archaeology, Catalogue of Silk Textiles Unearthed at Dulan","National Cultural Heritage Administration, First List of Cultural Relics Prohibited from Exhibition Abroad","Studies on silk textiles from the Dulan Tubo tombs, Wenwu (Cultural Relics)"]
 ---
 
 ## Introduction

@@ -1,15 +1,15 @@
 ---
 id: foshan-woodblock-new-year-picture
 name: "Foshan Woodblock New Year Pictures"
-category: "传统美术"
-subCategory: "木版年画"
+category: "Traditional Fine Arts"
+subCategory: "Woodblock New Year Prints"
 level: "National"
-batch: "第一批"
-origin: "广东佛山"
+batch: "First Batch"
+origin: "Foshan, Guangdong"
 province: guangdong
-provinceName: "广东省"
+provinceName: "Guangdong"
 inheritor: ""
-tags: ["传统美术", "木版年画", "National ICH"]
+tags: ["Traditional Fine Arts","Woodblock New Year Prints","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Foshan woodblock New Year pictures", "Guangdong Provincial Department of Culture and Tourism archive of Foshan New Year pictures", "Foshan cultural centre materials on Foshan New Year pictures", "Guangdong People's Publishing House, Foshan Woodblock New Year Pictures", "Guangzhou Academy of Fine Arts study of Foshan New Year pictures"]

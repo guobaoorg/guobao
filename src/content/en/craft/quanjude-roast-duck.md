@@ -1,16 +1,16 @@
 ---
 id: quanjude-roast-duck
-name: "全聚德挂炉烤鸭技艺"
+name: "Quanjude Oven Roast Duck Technique"
 nameEn: "Quanjude Oven Roast Duck Technique"
-category: "传统技艺"
-subCategory: "肉食"
-level: "国家级"
-batch: "第二批"
-origin: "北京"
+category: "Traditional Craft"
+subCategory: "Meat Cuisine"
+level: "National"
+batch: "Second Batch"
+origin: "Beijing"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 inheritor: ""
-tags: ["传统技艺", "肉食", "国家级非遗"]
+tags: ["Traditional Craft","Meat Cuisine","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《全聚德挂炉烤鸭技艺》","北京市文化和旅游厅《全聚德挂炉烤鸭技艺》","北京文化馆《全聚德挂炉烤鸭技艺传承资料》"]

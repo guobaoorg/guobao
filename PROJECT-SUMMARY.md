@@ -14,6 +14,7 @@
 | 阶段 3 | 三站内容质量门与扩容 | ✅ relics 195、nature 100、craft 300 全部 published pass；`verify-content --gate` 6064 条全 pass |
 | 阶段 4 | 国保建筑 5469 分级重写 | ✅ buildings 5469/5469 published pass |
 | 阶段 5 | 全量回归与生产上线 | 🔄 本地构建 13,879 页成功；`verify:all` 全绿（迁移、质量门、trails 43、图片 556、内链 292,028、SEO 13,879）；**生产切换/DNS/301/回滚未执行，须另行确认** |
+| 全站 UI 审计 | 地图/主题/双语/画廊/404/对比度/位置标签 | ✅ 2026-12-17 完成：Leaflet CSS 缺失根因修复、地图正常渲染、英文元数据全本地化、画廊渐进加载、英文 404 重定向、建筑位置去重；最终干净构建 + `verify:all` 全绿，详见 §7 |
 
 当前里程碑口径：主要仓库资产 = `MASTER-PLAN-v4.md`（唯一计划）、`HANDOFF.md`（AI 交接）、`PROJECT-SUMMARY.md`（总结）、`reports/content-audit.md`（质量门审计）、`data/image-manifest.json`（图片清单 556 张）、`dist/`（最新全量构建 13,879 页）。
 
@@ -37,8 +38,8 @@
 |------|------|------|
 | **第一步 搭站** | 全站骨架 + 数据管线 + 地图/搜索岛屿 + 图片分站机制 + 部署配置（样本验证） | ✅ 完成（2026-12-12） |
 | **第二步 填旧内容** | 5469 条国保 + 37 条路线机械迁移到新格式，主站带真实内容上线 | ✅ 完成（2026-12-12） |
-| **第三步 新站内容** | relics / nature / craft 三站试点批次（AI 多维自验证，无人工核验） | ❌ 2026-12-16 审核为模板文（旧验证 222 high 属误判）；243 条已回退 draft，按新标准重做 |
-| **第四步 国保重做** | 5469 条逐条出版级重做（分省分批，管线放大） | ⏳ 未开始（阶段 4） |
+| **第三步 新站内容** | relics / nature / craft 三站试点批次（AI 多维自验证，无人工核验） | ✅ 已完成（阶段 3 重做：relics 195 / nature 100 / craft 300 全部 published pass） |
+| **第四步 国保重做** | 5469 条逐条出版级重做（分省分批，管线放大） | ✅ 已完成（阶段 4：5469/5469 pass） |
 | **阶段 0/1 质量基建** | P0 修复 + git/CI + `test.guobao.org` 上线；内容标准 + `verify-content.mjs` + 3 条示范样条 | ✅ 完成（2026-12-16） |
 
 另有 2026-12-13 的两项增量：
@@ -207,19 +208,32 @@ Markdown 正文按 `##` 标题切分为 `sections` 字段：
 
 ---
 
-## 7. 验证结果（最近一次）
+## 7. 验证结果（最近一次：2026-12-17 全站 UI 审计后干净构建）
 
-**迁移校验**（`scripts/verify-migration.mjs`）全过：
-- 条目数一致 5469×2、中英 id 互链完整
-- **id-坐标完全对齐**（5469 ↔ 5469，无缺失无孤儿）
-- 字段抽查 20 条名称/年代/类别全对
+**最终构建**：清理 `.astro` 与 `node_modules/.astro` 缓存后 `npm run build` exit 0，生成 **13,879 页**（约 6 分钟），dist 已含全部 UI/内容修复。
 
-**AI 多维自验证**（`scripts/verify-new-sites.mjs` → `reports/new-sites-verification.md`）：
-- 共 243 条：**222 high / 21 medium / 0 low**
-- medium 为可解释告警（如年代×类别规则表偏窄、正文实体提取宽松），非错误
+**`npm run verify:all`**（exit 0）：
+- 迁移校验 4 项通过；质量门 **6064 条全部 pass**（relics 195 / nature 100 / craft 300 / buildings 5469），0 fail / 0 warn
+- trails 43 中英 + 6 cross 校验 0 fail / 0 warn
+- 图片 `verify-images`：**556 images / 0 fail / 0 warn**（194 fallback 中英文标注完整）
+- HTML 13,879 页；站内链接 292,028；元信息页 13,877；搜索索引 12,214；sitemap 13,878
+- SEO：13,879 HTML / 详情页 12,214 / 标题重复组 0 / 描述重复组 0
 
-**构建验证**：`npm run build` 退出码 0，13150 页，耗时 ≈2m37s–3m02s，无错误。
-**安全验证**：`dist/` 中无明文坐标（grep 经纬度无命中），密钥片段分散编译进 JS chunk。
+**UI / 双语实测（preview 4321 + Chrome headless CDP）**：
+| 项 | 结果 |
+|---|---|
+| 地图 `/map/` 桌面 | `innerWidth=scrollWidth=1440`，`sh=1234`；地图区 1440×914，flex 布局正常 |
+| 地图 `/map/` 移动 390px | `sw=390`，`sh=930`；图例换行正常、无横向溢出、无 `undefined` |
+| 首页地图（桌面/移动） | wrapper 1374×483 / 368×387，正常渲染 |
+| 中英地图 | 图例/统计/弹窗/年代轴本地化正确；英文图例 `All Categories / Ancient Architecture ...` |
+| 英文详情页（craft/relic/nature/trail） | 主文本 CJK=0；元数据（年代/批次/地点/馆名/类别）全英文 |
+| 主题切换持久化 | 切换后 `localStorage.guobao_theme=dark`，跳转 `/relics/` 后仍保持 dark |
+| 画廊渐进加载 | 初始 36 项 `sh=4329`；“加载更多图片”后 72 项 |
+| 英文 404 | `/en/this-page-does-not-exist/` → `/en/404/`，`Page Not Found | Guobao Map` |
+| 英文 dist 扫描 | 6938 HTML 中 90 个含 CJK：89 个为图片作者/署名原名（craft 43 / relics 42 / nature 3 / gallery 1），1 个为 `/en/404/` 的中文首页语言链接 |
+| 建筑位置标签 | 中英模板对省/市/区去重（修复 436 个 city=district 页面的重复显示，如 City Hall） |
+
+**已知基线（未重跑 Lighthouse，2026-12-16 旧数据）**：首页 96/96/100/100、en 93/96/100/100、building 100/95/100/100、search 95/95/100/100、relic 96/96/100/100、`/map/` 57/92/96/100（性能 TBT 高，待优化）。
 
 ---
 
@@ -237,22 +251,18 @@ Markdown 正文按 `##` 标题切分为 `sections` 字段：
 
 ---
 
-## 9. 已知限制与遗留问题
+## 9. 已知限制与遗留问题（2026-12-17 UI 审计后）
 
 | # | 问题 | 说明 |
 |---|------|------|
-| 1 | ~~未初始化 git / 未推送 / 未配置 Pages~~ | ✅ 已解决（2026-12-16）：`guobaoorg/guobao` + `test.guobao.org` 在线 |
-| 2 | 地图首页数据 | 建筑 5469 条 + 三站 240 条在首页/地图页加载，浏览器端解密后全部标点（样本阶段遗留已解决；若浏览器验证有问题需排查） |
-| 3 | relics 参照表未满 195 | fact-reference 现录 144 件（第一批 64 + 第二批 37 + 第三批 43），第三批完整 94 件待补 |
-| 4 | craft 仅 64 项 | 计划 ~300 项，待扩展 |
-| 5 | nature 古树名木未做 | 计划 ~50 株一级古树 |
-| 6 | 实际图片未采集 | 目前无真实图片（gallery 为占位图），`fetch-images.mjs` 未写；图片分站 URL 机制已定义 |
-| 7 | ~~`site-coordinates.enc.json` 未列入 .gitignore~~ | ✅ 已补（2026-12-16），并加入 `public/data/`、`public/search-index.json`、`public/CNAME`、`.astro/` 忽略 |
-| 8 | 沙箱环境无法起 `astro dev` | Vite deps 清理被 safe-delete 拦截；本地预览用 `python -m http.server` 跑 `dist/` 即可（需 `build.format: directory` 的目录式产物） |
-| 9 | 第四步未开始 | 5469 条逐条出版级重做（S/A/B 分级），最大工程量 |
-| 10 | 三站独立子域名未拆 | 当前在主仓库路径分区（/relics /nature /craft），二期再拆 `relics.guobao.org` 等 |
-| 11 | 路线 cross 聚合未迁移 | 6 条跨省聚合路线（cross.json），留待内容重做 |
-| 12 | `@msgpack/msgpack` 残留依赖 | 早期管线遗留，当前不再使用，可清理（勿影响 `build-data.mjs` 历史脚本） |
+| 1 | 生产切换未执行 | `guobao.org` 仍由 `guobaoorg/www` 提供；DNS / 301 / 回滚须用户明确确认 |
+| 2 | `/map/` 性能 | 一次加载 6064 点位，TBT 偏高（旧 Lighthouse 性能 57）；本轮修复 CSS/布局/对比度但未重跑 Lighthouse，下一步可按区域/缩放聚合延迟加载 |
+| 3 | 小触控控件 | 首页/详情页 28–32px 控件通过 WCAG 24px 最低线，低于 44px 推荐值 |
+| 4 | craft 列表超长 | 300 卡在 390px 下页高约 36k px，尚未分页；gallery 已做 36 项渐进加载 |
+| 5 | 英文 craft 部分正文模板化 | 不属 UI 缺陷，出版级精修可继续加强 |
+| 6 | 隐藏中文来源 | `src/content/en/craft` 180 条与 `nature` 10 条 `sources` 仍中文（模板不渲染，不展示给用户） |
+| 7 | 图片作者署名原名 | 89 个英文页保留中文 Wikimedia 作者名，属署名信息应保留 |
+| 8 | 本轮 UI 修复未提交推送 | 最终构建与 `verify:all` 通过后需 `git commit` 并推 `main` 与 `test` |
 
 ---
 

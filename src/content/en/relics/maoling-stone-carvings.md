@@ -3,13 +3,13 @@ id: maoling-stone-carvings
 name: "Maoling Stone Carvings"
 era: "Western Han"
 category: "Stone Carving"
-museum: "茂陵博物馆"
+museum: "Maoling Mausoleum Museum"
 province: shaanxi
-provinceName: "陕西省"
+provinceName: "Shaanxi"
 batch: 1
 protection: "Grade I"
 excavation: "In front of and around the tomb of Huo Qubing east of Maoling, Xingping, Shaanxi"
-tags: ["Stone Carving", "Western Han", "Forbidden from Export"]
+tags: ["Stone Carving","Western Han","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["National Cultural Heritage Administration, 'First Batch of Cultural Relics Prohibited from Overseas Exhibition' (2002)", "Maoling Museum, 'Stone Carvings at the Tomb of Huo Qubing' collection page", "Shaanxi Institute of Archaeology, survey materials on the stone carvings at Huo Qubing's tomb, Maoling"]

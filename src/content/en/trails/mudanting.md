@@ -10,7 +10,7 @@ stopCount: 6
 ---
 
 ## 简介
-"The Peony Pavilion," full title "The Soul's Return at the Peony Pavilion," is a Ming-dynasty play by Tang Xianzu. Together with "The Story of the Western Wing," "The Injustice to Dou E," and "The Palace of Eternal Youth," it is counted among the Four Great Classical Chinese Dramas. In fifty-five scenes, it tells the fantastical story of Du Linian, who falls in love through a dream, dies for love, and is resurrected through love—a tale of极致 romance that captures the human heart's irrepressible longing for beauty and love.
+"The Peony Pavilion," full title "The Soul's Return at the Peony Pavilion," is a Ming-dynasty play by Tang Xianzu. Together with "The Story of the Western Wing," "The Injustice to Dou E," and "The Palace of Eternal Youth," it is counted among the Four Great Classical Chinese Dramas. In fifty-five scenes, it tells the fantastical story of Du Linian, who falls in love through a dream, dies for love, and is resurrected through love—a tale ofconsummate romance that captures the human heart's irrepressible longing for beauty and love.
 
 ## 路线
 

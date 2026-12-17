@@ -7,7 +7,7 @@ city: Wanzai District
 district: Wanzai District
 category: Residential Architecture
 era: '1887'
-batch: 2011年11月23日确认
+batch: "Confirmed 23 November 2011"
 tags:
   - Residence
 contentStatus: published

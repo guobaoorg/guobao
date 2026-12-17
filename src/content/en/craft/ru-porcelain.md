@@ -1,16 +1,16 @@
 ---
 id: ru-porcelain
-name: "汝瓷烧制技艺"
+name: "Ru Porcelain Firing"
 nameEn: "Ru Porcelain Firing"
-category: "传统技艺"
-subCategory: "陶瓷烧制"
-level: "国家级"
-batch: "第三批"
-origin: "河南汝州"
+category: "Traditional Craft"
+subCategory: "Ceramic Firing"
+level: "National"
+batch: "Third Batch"
+origin: "Ruzhou, Henan"
 province: henan
-provinceName: "河南省"
+provinceName: "Henan"
 inheritor: ""
-tags: ["传统技艺", "陶瓷烧制", "国家级非遗"]
+tags: ["Traditional Craft","Ceramic Firing","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《汝瓷烧制技艺》","汝州市文化广电和旅游局《汝窑》","河南省非物质文化遗产保护中心《汝瓷工艺》"]

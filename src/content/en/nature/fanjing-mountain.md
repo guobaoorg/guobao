@@ -3,12 +3,12 @@ id: fanjing-mountain
 name: "Fanjing Mountain"
 nameEn: "Fanjing Mountain"
 scientificName: "World Natural Heritage"
-category: "世界自然遗产"
-distribution: "贵州省"
+category: "World Natural Heritage"
+distribution: "Guizhou"
 province: guizhou
-provinceName: "贵州省"
-protection: "世界自然遗产"
-tags: ["World Natural Heritage", "Nature Treasure"]
+provinceName: "Guizhou"
+protection: "World Natural Heritage"
+tags: ["World Natural Heritage","Nature Treasure"]
 confidence: "high"
 contentStatus: published
 sources: ["UNESCO World Heritage Centre description of the Fanjingshan property", "Guizhou Fanjingshan National Nature Reserve management report", "Guizhou Provincial Forestry Bureau note on the Fanjingshan World Natural Heritage site", "Tongren Municipal Government overview of Fanjingshan heritage and tourism", "Institute of Hydrobiology, Chinese Academy of Sciences biodiversity survey of Fanjingshan"]

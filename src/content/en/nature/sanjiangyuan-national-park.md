@@ -3,12 +3,12 @@ id: sanjiangyuan-national-park
 name: "Sanjiangyuan National Park"
 nameEn: "Sanjiangyuan National Park"
 scientificName: "National Park"
-category: "国家公园"
-distribution: "青海省"
+category: "National Parks"
+distribution: "Qinghai"
 province: qinghai
-provinceName: "青海省"
-protection: "国家级"
-tags: ["National Park", "Nature Treasure"]
+provinceName: "Qinghai"
+protection: "National Level"
+tags: ["National Park","Nature Treasure"]
 confidence: "high"
 contentStatus: published
 sources: ["National Forestry and Grassland Administration plan for Sanjiangyuan National Park", "Sanjiangyuan National Park Administration report on park construction and management", "Qinghai Provincial Forestry and Grassland Bureau note on ecological protection in the park", "Northwest Institute of Plateau Biology, Chinese Academy of Sciences monitoring of the Sanjiangyuan ecosystem", "Yushu Prefecture Government overview of community co-management in the park"]

@@ -1,16 +1,16 @@
 ---
 id: bai-raosanling
-name: "白族绕三灵"
+name: "Bai Raosanling Festival"
 nameEn: "Bai Raosanling Festival"
-category: "民俗"
-subCategory: "节庆"
-level: "国家级"
-batch: "第一批"
-origin: "云南大理"
+category: "Folk Customs"
+subCategory: "Festivals"
+level: "National"
+batch: "First Batch"
+origin: "Dali, Yunnan"
 province: yunnan
-provinceName: "云南省"
+provinceName: "Yunnan"
 inheritor: ""
-tags: ["民俗", "节庆", "国家级非遗"]
+tags: ["Folk Customs","Festivals","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《白族绕三灵》","云南省文化和旅游厅《白族绕三灵》","云南大理文化馆《白族绕三灵传承资料》"]

@@ -1,16 +1,16 @@
 ---
 id: huju-opera
-name: "沪剧"
+name: "Hu Opera"
 nameEn: "Hu Opera"
-category: "传统戏剧"
-subCategory: "戏曲"
-level: "国家级"
-batch: "第一批"
-origin: "上海"
+category: "Traditional Opera"
+subCategory: "Opera"
+level: "National"
+batch: "First Batch"
+origin: "Shanghai"
 province: shanghai
-provinceName: "上海市"
+provinceName: "Shanghai"
 inheritor: ""
-tags: ["传统戏剧", "戏曲", "国家级非遗"]
+tags: ["Traditional Opera","Opera","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《沪剧》","上海市文化和旅游厅《沪剧》","上海文化馆《沪剧传承资料》"]

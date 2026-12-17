@@ -3,13 +3,13 @@ id: bronze-zun-and-pan-of-marquis-yi
 name: "Bronze Zun and Pan of Marquis Yi"
 era: "Warring States"
 category: "Bronze"
-museum: "湖北省博物馆"
+museum: "Hubei Provincial Museum"
 province: hubei
-provinceName: "湖北省"
+provinceName: "Hubei"
 batch: 1
 protection: "Grade I"
 excavation: "Unearthed in 1978 from Tomb 1 at Leigudun, Suizhou, Hubei"
-tags: ["Bronze", "Warring States", "Forbidden from Export"]
+tags: ["Bronze","Warring States","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["National Cultural Heritage Administration, 'First Batch of Cultural Relics Prohibited from Overseas Exhibition' (2002)", "Hubei Provincial Museum, 'Zun and Pan of Marquis Yi' collection page", "Hubei Institute of Cultural Relics and Archaeology, Tomb of Marquis Yi of Zeng excavation report"]

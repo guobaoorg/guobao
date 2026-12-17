@@ -1,16 +1,16 @@
 ---
 id: qingyang-paper-cutting
-name: "庆阳剪纸"
+name: "Qingyang Paper-cutting"
 nameEn: "Qingyang Paper-cutting"
-category: "传统美术"
-subCategory: "剪纸"
-level: "国家级"
-batch: "第一批"
-origin: "甘肃庆阳"
+category: "Traditional Fine Arts"
+subCategory: "Paper Cutting"
+level: "National"
+batch: "First Batch"
+origin: "Qingyang, Gansu"
 province: gansu
-provinceName: "甘肃省"
+provinceName: "Gansu"
 inheritor: ""
-tags: ["传统美术", "剪纸", "国家级非遗"]
+tags: ["Traditional Fine Arts","Paper Cutting","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《庆阳剪纸》","甘肃省文化和旅游厅《庆阳剪纸》","甘肃庆阳文化馆《庆阳剪纸传承资料》"]

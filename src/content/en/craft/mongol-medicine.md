@@ -1,16 +1,16 @@
 ---
 id: mongol-medicine
-name: "蒙医药"
+name: "Mongolian Medicine"
 nameEn: "Mongolian Medicine"
-category: "传统医药"
-subCategory: "医药"
-level: "国家级"
-batch: "第二批"
-origin: "内蒙古通辽"
+category: "Traditional Medicine"
+subCategory: "Medicine"
+level: "National"
+batch: "Second Batch"
+origin: "Tongliao, Inner Mongolia"
 province: neimenggu
-provinceName: "内蒙古自治区"
+provinceName: "Inner Mongolia"
 inheritor: ""
-tags: ["传统医药", "医药", "国家级非遗"]
+tags: ["Traditional Medicine","Medicine","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《蒙医药》","内蒙古自治区文化和旅游厅《蒙医药》","内蒙古通辽文化馆《蒙医药传承资料》"]

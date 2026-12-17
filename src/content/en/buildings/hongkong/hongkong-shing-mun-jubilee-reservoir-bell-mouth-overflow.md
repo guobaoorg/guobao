@@ -7,7 +7,7 @@ city: Quanwan District
 district: Quanwan District
 category: Military Architecture
 era: '1936'
-batch: 2009年12月18日确认
+batch: "Confirmed 18 December 2009"
 tags:
   - Ancient Architecture
 contentStatus: published

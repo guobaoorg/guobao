@@ -1,15 +1,15 @@
 ---
 id: traditional-wooden-architecture
 name: "Traditional Chinese Timber-Frame Architecture"
-category: "传统技艺"
-subCategory: "建筑"
+category: "Traditional Craft"
+subCategory: "Architecture"
 level: "National"
-batch: "第一批"
-origin: "全国"
+batch: "First Batch"
+origin: "Nationwide"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 inheritor: ""
-tags: ["传统技艺", "建筑", "National ICH"]
+tags: ["Traditional Craft","Architecture","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for traditional Chinese timber-frame building", "Beijing Municipal Bureau of Culture and Tourism overview of official-style historic building craft", "The Palace Museum study of traditional Chinese timber structures", "Chinese Academy of Cultural Heritage annotated edition of the Yingzao Fashi", "UNESCO Representative List of the Intangible Cultural Heritage of Humanity: Chinese traditional architectural craftsmanship for timber-framed structures"]

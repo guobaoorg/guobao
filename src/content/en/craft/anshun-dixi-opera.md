@@ -1,16 +1,16 @@
 ---
 id: anshun-dixi-opera
-name: "安顺地戏"
+name: "Anshun Dixi Opera"
 nameEn: "Anshun Dixi Opera"
-category: "传统戏剧"
-subCategory: "祭祀戏剧"
-level: "国家级"
-batch: "第一批"
-origin: "贵州安顺"
+category: "Traditional Opera"
+subCategory: "Ritual Theatre"
+level: "National"
+batch: "First Batch"
+origin: "Anshun, Guizhou"
 province: guizhou
-provinceName: "贵州省"
+provinceName: "Guizhou"
 inheritor: ""
-tags: ["传统戏剧", "祭祀戏剧", "国家级非遗"]
+tags: ["Traditional Opera","Ritual Theatre","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《安顺地戏》","贵州省文化和旅游厅《安顺地戏》","贵州安顺文化馆《安顺地戏传承资料》"]

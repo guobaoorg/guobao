@@ -3,13 +3,13 @@ id: siberian-crane
 name: "Siberian Crane"
 nameEn: "Siberian Crane"
 scientificName: "Leucogeranus leucogeranus"
-category: "鸟类"
-protection: "国家一级"
-iucn: "极危(CR)"
-distribution: "江西、吉林、内蒙古、黑龙江"
+category: "Birds"
+protection: "National Class I Protected"
+iucn: "Critically Endangered (CR)"
+distribution: "Jiangxi, Jilin, Inner Mongolia, Heilongjiang"
 province: jiangxi
-provinceName: "江西省"
-tags: ["鸟类", "国宝自然", "National Nature"]
+provinceName: "Jiangxi"
+tags: ["Birds","Nature Treasure","National Nature"]
 confidence: "high"
 contentStatus: published
 sources: ["National Forestry and Grassland Administration materials on Siberian crane protection", "Jiangxi Forestry Bureau monitoring of wintering Siberian cranes at Poyang Lake", "IUCN Red List assessment of Leucogeranus leucogeranus", "Jiangxi Poyang Lake National Nature Reserve materials on Siberian crane", "International Crane Foundation study of Siberian crane migration and protection"]

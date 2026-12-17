@@ -7,7 +7,7 @@ city: Nan District
 district: Nan District
 category: Government Architecture
 era: '1956'
-batch: 2011年12月17日确认
+batch: "Confirmed 17 December 2011"
 tags:
   - Modernist Architecture
 contentStatus: published

@@ -3,13 +3,13 @@ id: changyang-taizun-stone-statue
 name: "Changyang Taizun Stone Statue"
 era: "Tang"
 category: "Stone Carving"
-museum: "山西省艺术博物馆(纯阳宫)"
+museum: "Shanxi Art Museum (Chunyang Palace)"
 province: shanxi
-provinceName: "山西省"
+provinceName: "Shanxi"
 batch: 1
 protection: "Grade I"
 excavation: "Originally at Jingyun Abbey, Zhongchencun, Yanhu District, Yuncheng, Shanxi; later moved to Chunyang Palace, Taiyuan"
-tags: ["Stone Carving", "Tang", "Forbidden from Export"]
+tags: ["Stone Carving","Tang","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["National Cultural Heritage Administration, 'First Batch of Cultural Relics Prohibited from Overseas Exhibition' (2002)", "Shanxi Art Museum, 'Statue of Changyang Tianzun' collection page", "Taiyuan Daily, 'Chunyang Palace: A Hidden World in the Busy City' (2021-04-13)"]

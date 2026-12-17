@@ -1,16 +1,16 @@
 ---
 id: muqian-opera
-name: "目连戏"
+name: "Mulian Opera"
 nameEn: "Mulian Opera"
-category: "传统戏剧"
-subCategory: "祭祀戏剧"
-level: "国家级"
-batch: "第一批"
-origin: "安徽黄山"
+category: "Traditional Opera"
+subCategory: "Ritual Theatre"
+level: "National"
+batch: "First Batch"
+origin: "Huangshan, Anhui"
 province: anhui
-provinceName: "安徽省"
+provinceName: "Anhui"
 inheritor: ""
-tags: ["传统戏剧", "祭祀戏剧", "国家级非遗"]
+tags: ["Traditional Opera","Ritual Theatre","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《目连戏》","安徽省文化和旅游厅《目连戏》","安徽黄山文化馆《目连戏传承资料》"]

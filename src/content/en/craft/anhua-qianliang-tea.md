@@ -1,16 +1,16 @@
 ---
 id: anhua-qianliang-tea
-name: "安化千两茶制作技艺"
+name: "Anhua Qianliang Tea Making"
 nameEn: "Anhua Qianliang Tea Making"
-category: "传统技艺"
-subCategory: "制茶"
-level: "国家级"
-batch: "第二批"
-origin: "湖南益阳"
+category: "Traditional Craft"
+subCategory: "Tea Making"
+level: "National"
+batch: "Second Batch"
+origin: "Yiyang, Hunan"
 province: hunan
-provinceName: "湖南省"
+provinceName: "Hunan"
 inheritor: ""
-tags: ["传统技艺", "制茶", "国家级非遗"]
+tags: ["Traditional Craft","Tea Making","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《安化千两茶制作技艺》","湖南省文化和旅游厅《安化千两茶制作技艺》","湖南益阳文化馆《安化千两茶制作技艺传承资料》"]

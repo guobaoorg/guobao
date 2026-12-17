@@ -1,16 +1,16 @@
 ---
 id: nanjing-gold-foil
-name: "南京金箔锻制技艺"
+name: "Nanjing Gold Foil Forging"
 nameEn: "Nanjing Gold Foil Forging"
-category: "传统技艺"
-subCategory: "金属工艺"
-level: "国家级"
-batch: "第一批"
-origin: "江苏南京"
+category: "Traditional Craft"
+subCategory: "Metalwork"
+level: "National"
+batch: "First Batch"
+origin: "Nanjing, Jiangsu"
 province: jiangsu
-provinceName: "江苏省"
+provinceName: "Jiangsu"
 inheritor: ""
-tags: ["传统技艺", "金属工艺", "国家级非遗"]
+tags: ["Traditional Craft","Metalwork","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《南京金箔锻制技艺》","南京市文化和旅游局《南京金箔》","江苏省非物质文化遗产保护中心《金陵金工》"]

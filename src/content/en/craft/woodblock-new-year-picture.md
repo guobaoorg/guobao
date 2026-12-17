@@ -1,15 +1,15 @@
 ---
 id: woodblock-new-year-picture
 name: "Woodblock New Year Pictures"
-category: "传统美术"
-subCategory: "年画"
+category: "Traditional Fine Arts"
+subCategory: "New Year Prints"
 level: "National"
-batch: "第一批"
-origin: "全国"
+batch: "First Batch"
+origin: "Nationwide"
 province: henan
-provinceName: "河南省"
+provinceName: "Henan"
 inheritor: ""
-tags: ["传统美术", "年画", "National ICH"]
+tags: ["Traditional Fine Arts","New Year Prints","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for woodblock New Year pictures", "National Art Museum of China exhibition of Chinese woodblock New Year pictures", "Henan Provincial Department of Culture and Tourism overview of Zhuxianzhen woodblock prints", "Feng Jicai Literature and Art Research Institute, Tianjin University study of Chinese woodblock New Year pictures", "National Library of China exhibition of New Year print documents"]

@@ -3,13 +3,13 @@ id: qin-slips-mathematics
 name: "Qin Slips Mathematics"
 era: "Qin Dynasty"
 category: "Bamboo & Silk Manuscript"
-museum: "湖南大学"
+museum: "Hunan University"
 province: hunan
-provinceName: "湖南省"
+provinceName: "Hunan"
 batch: 3
 protection: "Grade I"
 excavation: ""
-tags: ["Bamboo & Silk Manuscript", "Qin Dynasty", "Forbidden from Export"]
+tags: ["Bamboo & Silk Manuscript","Qin Dynasty","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Hunan University Yuelu Academy edition of the Qin slips Shu", "Chen Songchang survey of the Yuelu Academy Qin slips", "Guangming Daily article on the Yuelu Qin slips and Qin legal history", "Wuhan University bamboo studies site translation of the Yuelu mathematics text"]

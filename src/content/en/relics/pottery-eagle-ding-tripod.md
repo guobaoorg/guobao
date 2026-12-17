@@ -3,13 +3,13 @@ id: pottery-eagle-ding-tripod
 name: "Pottery Eagle-Ding Tripod"
 era: "Neolithic"
 category: "Pottery"
-museum: "中国国家博物馆"
+museum: "National Museum of China"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 batch: 1
 protection: "Grade I"
 excavation: "Unearthed in 1958 at Taipingzhuang, Huaxian, Shaanxi"
-tags: ["Pottery", "Neolithic", "Yangshao Culture", "Forbidden from Export"]
+tags: ["Pottery","Neolithic","Yangshao Culture","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["National Cultural Heritage Administration, 'First Batch of Cultural Relics Prohibited from Overseas Exhibition' (2002)", "National Museum of China, 'Pottery Eagle-Ding Tripod' collection page"]

@@ -1,18 +1,18 @@
 ---
 id: brick-relief-of-seven-sages
 name: "Brick Relief of Seven Sages"
-era: "南朝"
+era: "Southern Dynasties"
 category: "Brick Relief"
-museum: "南京博物院"
+museum: "Nanjing Museum"
 province: jiangsu
-provinceName: "江苏省"
+provinceName: "Jiangsu"
 batch: 1
 protection: "Grade I"
-excavation: "1960年江苏南京西善桥宫山南朝墓"
-tags: ["Brick Relief", "南朝", "禁止出境展览"]
+excavation: "Southern Dynasties tomb at Gongshan, Xishanqiao, Nanjing, Jiangsu, excavated in 1960"
+tags: ["Brick Relief","Southern Dynasties","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
-sources: ["南京博物院官网《竹林七贤与荣启期砖画》藏品资料", "国家文物局首批禁止出国（境）展览文物名录", "《文物》南京西善桥南朝墓发掘简报"]
+sources: ["Nanjing Museum official website, collection record for the brick relief of the Seven Sages of the Bamboo Grove and Rong Qiqi","National Cultural Heritage Administration, First List of Cultural Relics Prohibited from Exhibition Abroad","Excavation report on the Southern Dynasties tomb at Xishanqiao, Nanjing, Wenwu (Cultural Relics)"]
 ---
 
 ## Introduction

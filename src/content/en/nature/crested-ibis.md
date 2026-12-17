@@ -3,13 +3,13 @@ id: crested-ibis
 name: "Crested Ibis"
 nameEn: "Crested Ibis"
 scientificName: "Nipponia nippon"
-category: "鸟类"
-protection: "国家一级"
-iucn: "濒危(EN)"
-distribution: "陕西省"
+category: "Birds"
+protection: "National Class I Protected"
+iucn: "Endangered (EN)"
+distribution: "Shaanxi"
 province: shaanxi
-provinceName: "陕西省"
-tags: ["Bird", "Nature Treasure"]
+provinceName: "Shaanxi"
+tags: ["Bird","Nature Treasure"]
 confidence: "high"
 contentStatus: published
 sources: ["IUCN Red List assessment for Nipponia nippon", "Hanzhong Crested Ibis National Nature Reserve report on forty years of ibis protection", "National Forestry and Grassland Administration account of rescuing and rebuilding the crested ibis", "Institute of Zoology, Chinese Academy of Sciences study on captive breeding of the ibis", "Xinhua feature on the recovery of the crested ibis from seven birds to thousands"]

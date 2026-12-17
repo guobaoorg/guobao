@@ -3,13 +3,13 @@ id: silver-belt-hook
 name: "Silver Belt Hook"
 era: "Warring States"
 category: "Gold & Silver"
-museum: "中国国家博物馆"
+museum: "National Museum of China"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1951 from Tomb 5 at Guweicun, Huixian, Henan"
-tags: ["Gold & Silver", "Warring States", "Forbidden from Export"]
+tags: ["Gold & Silver","Warring States","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "National Museum of China notes on the gilt silver belt hook inlaid with jade and glass", "China Cultural Relics Network article on the gilt silver belt hook"]

@@ -1,16 +1,16 @@
 ---
 id: fuzhou-pinghua
-name: "福州评话"
+name: "Fuzhou Pinghua Storytelling"
 nameEn: "Fuzhou Pinghua Storytelling"
-category: "曲艺"
-subCategory: "评话"
-level: "国家级"
-batch: "第一批"
-origin: "福建福州"
+category: "Quyi"
+subCategory: "Pingshu Storytelling"
+level: "National"
+batch: "First Batch"
+origin: "Fuzhou, Fujian"
 province: fujian
-provinceName: "福建省"
+provinceName: "Fujian"
 inheritor: ""
-tags: ["曲艺", "评话", "国家级非遗"]
+tags: ["Quyi","Pingshu Storytelling","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《福州评话》","福建省文化和旅游厅《福州评话》","福建福州文化馆《福州评话传承资料》"]

@@ -1,16 +1,16 @@
 ---
 id: shandong-kuaishu
-name: "山东快书"
+name: "Shandong Kuaishu"
 nameEn: "Shandong Kuaishu"
-category: "曲艺"
-subCategory: "快书"
-level: "国家级"
-batch: "第一批"
-origin: "山东济南"
+category: "Quyi"
+subCategory: "Kuaishu"
+level: "National"
+batch: "First Batch"
+origin: "Jinan, Shandong"
 province: shandong
-provinceName: "山东省"
+provinceName: "Shandong"
 inheritor: ""
-tags: ["曲艺", "快书", "国家级非遗"]
+tags: ["Quyi","Kuaishu","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《山东快书》","山东省文化和旅游厅《山东快书》","山东济南文化馆《山东快书传承资料》"]

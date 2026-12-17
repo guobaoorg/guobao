@@ -1,16 +1,16 @@
 ---
 id: xushui-lion-dance
-name: "徐水狮舞"
+name: "Xushui Lion Dance"
 nameEn: "Xushui Lion Dance"
-category: "传统舞蹈"
-subCategory: "狮舞"
-level: "国家级"
-batch: "第一批"
-origin: "河北徐水"
+category: "Traditional Dance"
+subCategory: "Lion Dance"
+level: "National"
+batch: "First Batch"
+origin: "Xushui, Hebei"
 province: hebei
-provinceName: "河北省"
+provinceName: "Hebei"
 inheritor: ""
-tags: ["传统舞蹈", "狮舞", "国家级非遗"]
+tags: ["Traditional Dance","Lion Dance","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《徐水狮舞》","河北省文化和旅游厅《徐水狮舞》","河北徐水文化馆《徐水狮舞传承资料》"]

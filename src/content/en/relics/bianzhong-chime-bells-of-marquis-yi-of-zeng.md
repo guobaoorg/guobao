@@ -3,13 +3,13 @@ id: bianzhong-chime-bells-of-marquis-yi-of-zeng
 name: "Bianzhong Chime Bells of Marquis Yi of Zeng"
 era: "Warring States"
 category: "Bronze"
-museum: "湖北省博物馆"
+museum: "Hubei Provincial Museum"
 province: hubei
-provinceName: "湖北省"
+provinceName: "Hubei"
 batch: 1
 protection: "Grade I"
 excavation: "Excavated in 1978 from the tomb of Marquis Yi of Zeng, Suizhou, Hubei"
-tags: ["Bronze", "Warring States", "Forbidden from Export", "Memory of the World"]
+tags: ["Bronze","Warring States","Forbidden from Export","Memory of the World"]
 confidence: "high"
 contentStatus: published
 sources: ["Hubei Museum, 'Chime Bells of Marquis Yi of Zeng' (m-www.hbww.org.cn/p/4695.html)", "Hubei People's Government, 'Suizhou Chime Bells Listed in Memory of the World' (2025-04-18)", "Wuhan Local Chronicles: Cultural Relics Gazetteer, 'Warring States Chime Bells of Marquis Yi of Zeng'", "Suizhou Municipal People's Government, 'The Discovery of the Suizhou Chime Bells of Marquis Yi of Zeng' (2025-04-23)", "CNR, 'Hubei Museum Phase III Galleries and the Chime Bells' Move' (2021-10-13)", "Xinhua, 'The 2,400-Year-Old Instrument' (2024-01-16)"]

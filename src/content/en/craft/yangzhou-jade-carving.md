@@ -1,15 +1,15 @@
 ---
 id: yangzhou-jade-carving
 name: "Yangzhou Jade Carving"
-category: "传统美术"
-subCategory: "玉雕"
+category: "Traditional Fine Arts"
+subCategory: "Jade Carving"
 level: "National"
-batch: "第一批"
-origin: "江苏扬州"
+batch: "First Batch"
+origin: "Yangzhou, Jiangsu"
 province: jiangsu
-provinceName: "江苏省"
+provinceName: "Jiangsu"
 inheritor: ""
-tags: ["传统美术", "玉雕", "National ICH"]
+tags: ["Traditional Fine Arts","Jade Carving","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Yangzhou jade carving", "Jiangsu Provincial Department of Culture and Tourism overview of Yangzhou jade carving", "Yangzhou Municipal People's Government profile of the Yangzhou Jade Factory and transmission", "Yangzhou Jade Factory record of Yangzhou jade carving", "Yangzhou University study of Yangzhou jade carving art"]

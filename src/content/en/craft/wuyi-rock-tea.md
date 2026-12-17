@@ -1,16 +1,16 @@
 ---
 id: wuyi-rock-tea
-name: "武夷岩茶（大红袍）制作技艺"
+name: "Wuyi Rock Tea (Dahongpao) Processing"
 nameEn: "Wuyi Rock Tea (Dahongpao) Processing"
-category: "传统技艺"
-subCategory: "制茶"
-level: "国家级"
-batch: "第一批"
-origin: "福建武夷山"
+category: "Traditional Craft"
+subCategory: "Tea Making"
+level: "National"
+batch: "First Batch"
+origin: "Mount Wuyi, Fujian"
 province: fujian
-provinceName: "福建省"
+provinceName: "Fujian"
 inheritor: ""
-tags: ["传统技艺", "制茶", "国家级非遗"]
+tags: ["Traditional Craft","Tea Making","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《武夷岩茶（大红袍）制作技艺》","武夷山市人民政府《武夷岩茶技艺》","福建省非物质文化遗产保护中心《武夷茶文化》"]

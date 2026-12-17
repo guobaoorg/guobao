@@ -7,7 +7,7 @@ city: Peninsula
 district: Peninsula
 category: Monument
 era: Qing Dynasty (1860)
-batch: 1992年法令
+batch: "1992 Ordinance"
 tags:
   - Brick and Wood Structure
   - Taoist Architecture

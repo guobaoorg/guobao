@@ -1,16 +1,16 @@
 ---
 id: genghis-khan-ceremony
-name: "成吉思汗祭典"
+name: "Genghis Khan Ceremony"
 nameEn: "Genghis Khan Ceremony"
-category: "民俗"
-subCategory: "祭典"
-level: "国家级"
-batch: "第一批"
-origin: "内蒙古鄂尔多斯"
+category: "Folk Customs"
+subCategory: "Rituals & Ceremonies"
+level: "National"
+batch: "First Batch"
+origin: "Ordos, Inner Mongolia"
 province: neimenggu
-provinceName: "内蒙古自治区"
+provinceName: "Inner Mongolia"
 inheritor: ""
-tags: ["民俗", "祭典", "国家级非遗"]
+tags: ["Folk Customs","Rituals & Ceremonies","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《成吉思汗祭典》","内蒙古自治区文化和旅游厅《成吉思汗祭典》","内蒙古鄂尔多斯文化馆《成吉思汗祭典传承资料》"]

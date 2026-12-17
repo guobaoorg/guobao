@@ -1,15 +1,15 @@
 ---
 id: changsha-kiln-celadon-ewer-with-brown-appliqu-figures
 name: "Tang Changsha Kiln Celadon Ewer with Brown Appliqué Figures"
-era: "唐"
-category: "瓷器"
-museum: "湖南博物院"
+era: "Tang"
+category: "Porcelain"
+museum: "Hunan Museum"
 province: hunan
-provinceName: "湖南省"
+provinceName: "Hunan"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1973 from a well on Siqian Street, Hengyang, Hunan"
-tags: ["Porcelain", "Tang Dynasty", "Forbidden from Export"]
+tags: ["Porcelain","Tang Dynasty","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Hunan Museum collection note on the Changsha kiln ewer with brown-splashed appliqué dancers", "Hunan Provincial Department of Culture and Tourism article on the Changsha kiln appliqué dancer ewer", "Rednet feature on Changsha kiln appliqué decoration", "The Paper exhibition catalogue of the Liaoning Provincial Museum's Harmony exhibition"]

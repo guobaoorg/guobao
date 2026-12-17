@@ -7,7 +7,7 @@ city: Zhongxi District
 district: Zhongxi District
 category: Educational Architecture
 era: '1936'
-batch: 2010年5月17日确认
+batch: "Confirmed 17 May 2010"
 tags:
   - Education
 contentStatus: published

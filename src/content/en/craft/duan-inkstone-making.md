@@ -1,15 +1,15 @@
 ---
 id: duan-inkstone-making
 name: "Duan Inkstone Making"
-category: "传统技艺"
-subCategory: "文房四宝"
+category: "Traditional Craft"
+subCategory: "Four Treasures of the Study"
 level: "National"
-batch: "第一批"
-origin: "广东肇庆"
+batch: "First Batch"
+origin: "Zhaoqing, Guangdong"
 province: guangdong
-provinceName: "广东省"
+provinceName: "Guangdong"
 inheritor: ""
-tags: ["传统技艺", "文房四宝", "National ICH"]
+tags: ["Traditional Craft","Four Treasures of the Study","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Duan inkstone making", "Guangdong Provincial Department of Culture and Tourism overview of Zhaoqing Duan inkstones", "Zhaoqing Municipal People's Government account of the inkstone capital", "Guangdong Museum exhibition on Duanxi inkstone stone and art", "Zhaoqing University Duan Inkstone Culture Research Centre study of stone patterns and carving"]

@@ -1,18 +1,18 @@
 ---
 id: five-oxen
 name: "Five Oxen"
-era: "唐代"
-category: "书画"
-museum: "故宫博物院"
+era: "Tang"
+category: "Painting & Calligraphy"
+museum: "Palace Museum"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 batch: 2
 protection: "Grade I"
 excavation: ""
-tags: ["书画", "唐代", "禁止出境展览"]
+tags: ["Painting & Calligraphy","Tang","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
-sources: ["故宫博物院官网《韩滉五牛图卷》藏品资料", "国家文物局第二批禁止出国（境）展览文物名录", "赵孟頫题跋《五牛图》"]
+sources: ["Palace Museum official website, collection record for Han Huang's \"Five Oxen\"","National Cultural Heritage Administration, Second List of Cultural Relics Prohibited from Exhibition Abroad","Zhao Mengfu's colophon on \"Five Oxen\""]
 ---
 
 ## Introduction

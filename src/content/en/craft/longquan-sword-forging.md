@@ -1,15 +1,15 @@
 ---
 id: longquan-sword-forging
 name: "Longquan Sword Forging"
-category: "传统技艺"
-subCategory: "金属工艺"
+category: "Traditional Craft"
+subCategory: "Metalwork"
 level: "National"
-batch: "第一批"
-origin: "浙江龙泉"
+batch: "First Batch"
+origin: "Longquan, Zhejiang"
 province: zhejiang
-provinceName: "浙江省"
+provinceName: "Zhejiang"
 inheritor: ""
-tags: ["传统技艺", "金属工艺", "National ICH"]
+tags: ["Traditional Craft","Metalwork","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Longquan sword forging", "Zhejiang Provincial Department of Culture and Tourism overview of Longquan swords", "Longquan Municipal People's Government profile of swords and celadon", "Zhejiang Provincial Museum exhibition on Longquan sword culture", "Longquan Sword Industry Association record of traditional forging processes"]

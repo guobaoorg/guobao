@@ -1,15 +1,15 @@
 ---
 id: teochew-opera
 name: "Teochew Opera"
-category: "传统戏剧"
-subCategory: "地方戏曲"
-level: "国家级"
-batch: "第一批"
-origin: "广东潮州、汕头、揭阳"
+category: "Traditional Opera"
+subCategory: "Regional Opera"
+level: "National"
+batch: "First Batch"
+origin: "Chaozhou, Shantou and Jieyang, Guangdong"
 province: guangdong
-provinceName: "广东省"
+provinceName: "Guangdong"
 inheritor: ""
-tags: ["传统戏剧", "地方戏曲", "National ICH"]
+tags: ["Traditional Opera","Regional Opera","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network introduction to Teochew Opera", "Guangdong Culture and Tourism Department materials on Teochew Opera protection", "Traditional repertoire materials of the Guangdong Teochew Opera Theatre", "Teochew Opera historical materials from the Shantou Culture, Radio, Television, Tourism and Sports Bureau", "Chaozhou Local Chronicles Office, Chaozhou Opera Records"]

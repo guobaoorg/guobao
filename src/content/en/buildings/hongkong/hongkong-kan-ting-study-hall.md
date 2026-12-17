@@ -7,7 +7,7 @@ city: Yuanlang District
 district: Yuanlang District
 category: Religious Architecture
 era: '1932'
-batch: 2010年12月21日确认
+batch: "Confirmed 21 December 2010"
 tags:
   - Church
   - Dome

@@ -1,15 +1,15 @@
 ---
 id: lushan-kiln-black-glazed-drum-with-blue-splashes
 name: "Tang Lushan Kiln Black-glazed Drum with Blue Splashes"
-era: "唐"
-category: "瓷器"
-museum: "故宫博物院"
+era: "Tang"
+category: "Porcelain"
+museum: "Palace Museum"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 batch: 3
 protection: "Grade I"
 excavation: ""
-tags: ["Porcelain", "Tang Dynasty", "Forbidden from Export"]
+tags: ["Porcelain","Tang Dynasty","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Palace Museum collection note on the Lushan kiln flower-glazed drum", "Palace Museum glaze entry on flower ware", "People's Daily Online article on ceramics forbidden from exhibition abroad", "Pingdingshan Daily feature on Lushan flower-ware porcelain"]

@@ -1,16 +1,16 @@
 ---
 id: regong-art
-name: "热贡艺术"
+name: "Regong Art"
 nameEn: "Regong Art"
-category: "传统美术"
-subCategory: "绘画雕塑"
-level: "国家级"
-batch: "第一批"
-origin: "青海同仁"
+category: "Traditional Fine Arts"
+subCategory: "Painting & Sculpture"
+level: "National"
+batch: "First Batch"
+origin: "Tongren, Qinghai"
 province: qinghai
-provinceName: "青海省"
+provinceName: "Qinghai"
 inheritor: ""
-tags: ["传统美术", "绘画雕塑", "国家级非遗"]
+tags: ["Traditional Fine Arts","Painting & Sculpture","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《热贡艺术》","同仁市文化馆《热贡艺术》","联合国教科文组织《人类非物质文化遗产代表作名录·热贡艺术》"]

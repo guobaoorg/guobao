@@ -1,16 +1,16 @@
 ---
 id: liangping-woodblock
-name: "梁平木版年画"
+name: "Liangping Woodblock New Year Picture"
 nameEn: "Liangping Woodblock New Year Picture"
-category: "传统美术"
-subCategory: "年画"
-level: "国家级"
-batch: "第一批"
-origin: "重庆梁平"
+category: "Traditional Fine Arts"
+subCategory: "New Year Prints"
+level: "National"
+batch: "First Batch"
+origin: "Liangping, Chongqing"
 province: chongqing
-provinceName: "重庆市"
+provinceName: "Chongqing"
 inheritor: ""
-tags: ["传统美术", "年画", "国家级非遗"]
+tags: ["Traditional Fine Arts","New Year Prints","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《梁平木版年画》","重庆市文化和旅游厅《梁平木版年画》","重庆梁平文化馆《梁平木版年画传承资料》"]

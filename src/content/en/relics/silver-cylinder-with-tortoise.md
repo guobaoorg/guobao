@@ -3,13 +3,13 @@ id: silver-cylinder-with-tortoise
 name: "Silver Cylinder with Tortoise"
 era: "Tang Dynasty"
 category: "Gold & Silver"
-museum: "镇江博物馆"
+museum: "Zhenjiang Museum"
 province: jiangsu
-provinceName: "江苏省"
+provinceName: "Jiangsu"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1982 from a Tang silver hoard at Dingmaoqiao, Dantu, Zhenjiang, Jiangsu"
-tags: ["Gold & Silver", "Tang Dynasty", "Forbidden from Export"]
+tags: ["Gold & Silver","Tang Dynasty","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Zhenjiang Museum notes on the gilt silver tortoise-borne wine-tally cylinder", "Jiangsu Provincial Department of Culture and Tourism feature on the wine-tally cylinder"]

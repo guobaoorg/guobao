@@ -1,15 +1,15 @@
 ---
 id: jade-yue-with-deity-and-beast-mask
 name: "Liangzhu Jade Yue with Deity and Beast Mask"
-era: "新石器时代"
-category: "玉器"
-museum: "浙江省博物馆"
+era: "Neolithic"
+category: "Jade"
+museum: "Zhejiang Provincial Museum"
 province: zhejiang
-provinceName: "浙江省"
+provinceName: "Zhejiang"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1986 from Tomb 12 at the Fanshan site, Yuhang, Hangzhou, Zhejiang"
-tags: ["Jade", "Neolithic", "Liangzhu Culture", "Forbidden from Export"]
+tags: ["Jade","Neolithic","Liangzhu Culture","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Beijing News article on Liangzhu jades from the newly inscribed World Heritage site", "Xinhua feature on the motifs of Liangzhu jades", "Huanqiu article on the Liangzhu jade yue with its cap and butt ferrule", "Sina News feature on the Neolithic Liangzhu jade yue with deity and beast mask"]

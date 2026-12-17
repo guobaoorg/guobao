@@ -1,15 +1,15 @@
 ---
 id: carved-lacquer
 name: "Carved Lacquer"
-category: "传统技艺"
-subCategory: "漆器"
+category: "Traditional Craft"
+subCategory: "Lacquerware"
 level: "National"
-batch: "第一批"
-origin: "北京"
+batch: "First Batch"
+origin: "Beijing"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 inheritor: ""
-tags: ["传统技艺", "漆器", "National ICH"]
+tags: ["Traditional Craft","Lacquerware","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for carved lacquer", "Beijing Municipal Bureau of Culture and Tourism archive of carved lacquer", "Beijing Carved Lacquer Factory materials on Beijing carved lacquer", "Beijing Arts and Crafts Publishing House, Carved Lacquer", "Tsinghua University Academy of Arts and Design study of Beijing carved lacquer"]

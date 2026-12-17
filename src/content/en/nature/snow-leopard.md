@@ -3,13 +3,13 @@ id: snow-leopard
 name: "Snow Leopard"
 nameEn: "Snow Leopard"
 scientificName: "Panthera uncia"
-category: "哺乳动物"
-protection: "国家一级"
-iucn: "易危(VU)"
-distribution: "西藏、青海、新疆、甘肃、四川、云南"
+category: "Mammals"
+protection: "National Class I Protected"
+iucn: "Vulnerable (VU)"
+distribution: "Tibet, Qinghai, Xinjiang, Gansu, Sichuan, Yunnan"
 province: xizang
-provinceName: "西藏自治区"
-tags: ["Mammal", "Nature Treasure", "National Park"]
+provinceName: "Tibet"
+tags: ["Mammal","Nature Treasure","National Park"]
 confidence: "high"
 contentStatus: published
 sources: ["National Forestry and Grassland Administration snow leopard survey and conservation programme", "IUCN Red List assessment for Panthera uncia", "Sanjiangyuan National Park Administration species note on the snow leopard", "Shan Shui Conservation Center snow leopard monitoring report for Sanjiangyuan", "Xinhua feature on the snow leopard of the Tibetan Plateau"]

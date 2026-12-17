@@ -7,7 +7,7 @@ city: Kuiqing District
 district: Kuiqing District
 category: Military Architecture
 era: 1843 to 1847
-batch: 1998年首次列级，2010年2月4日确定
+batch: "First listed 1998; confirmed 4 February 2010"
 tags:
   - Brick and Stone Structure
   - Imperial Architecture

@@ -1,15 +1,15 @@
 ---
 id: traditional-chinese-medicine-acupuncture
 name: "Acupuncture and Moxibustion of Traditional Chinese Medicine"
-category: "传统医药"
-subCategory: "中医药"
+category: "Traditional Medicine"
+subCategory: "Traditional Chinese Medicine"
 level: "National"
-batch: "第一批"
-origin: "全国"
+batch: "First Batch"
+origin: "Nationwide"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 inheritor: ""
-tags: ["传统医药", "中医药", "National ICH"]
+tags: ["Traditional Medicine","Traditional Chinese Medicine","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for acupuncture and moxibustion of traditional Chinese medicine", "National Administration of Traditional Chinese Medicine nomination file for acupuncture and moxibustion", "Institute of Acupuncture and Moxibustion, China Academy of Chinese Medical Sciences, textbook", "World Health Organization international standard on acupoint locations", "UNESCO Representative List of the Intangible Cultural Heritage of Humanity: acupuncture and moxibustion of traditional Chinese medicine"]

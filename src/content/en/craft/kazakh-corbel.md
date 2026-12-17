@@ -1,16 +1,16 @@
 ---
 id: kazakh-corbel
-name: "哈萨克族毡房营造技艺"
+name: "Kazakh Yurt Building"
 nameEn: "Kazakh Yurt Building"
-category: "传统技艺"
-subCategory: "建筑"
-level: "国家级"
-batch: "第二批"
-origin: "新疆"
+category: "Traditional Craft"
+subCategory: "Architecture"
+level: "National"
+batch: "Second Batch"
+origin: "Xinjiang"
 province: xinjiang
-provinceName: "新疆维吾尔自治区"
+provinceName: "Xinjiang"
 inheritor: ""
-tags: ["传统技艺", "建筑", "国家级非遗"]
+tags: ["Traditional Craft","Architecture","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《哈萨克族毡房营造技艺》","新疆维吾尔自治区文化和旅游厅《哈萨克族毡房营造技艺》","新疆文化馆《哈萨克族毡房营造技艺传承资料》"]

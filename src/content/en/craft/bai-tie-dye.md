@@ -1,16 +1,16 @@
 ---
 id: bai-tie-dye
-name: "白族扎染技艺"
+name: "Bai Tie-dye"
 nameEn: "Bai Tie-dye"
-category: "传统技艺"
-subCategory: "印染"
-level: "国家级"
-batch: "第一批"
-origin: "云南大理"
+category: "Traditional Craft"
+subCategory: "Dyeing & Printing"
+level: "National"
+batch: "First Batch"
+origin: "Dali, Yunnan"
 province: yunnan
-provinceName: "云南省"
+provinceName: "Yunnan"
 inheritor: ""
-tags: ["传统技艺", "印染", "国家级非遗"]
+tags: ["Traditional Craft","Dyeing & Printing","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《白族扎染技艺》","云南省文化和旅游厅《白族扎染技艺》","云南大理文化馆《白族扎染技艺传承资料》"]

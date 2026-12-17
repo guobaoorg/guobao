@@ -7,7 +7,7 @@ city: Zhongxi District
 district: Zhongxi District
 category: Walled Village
 era: 1847 to 1867
-batch: 2009年12月18日确认
+batch: "Confirmed 18 December 2009"
 tags:
   - Hakka Architecture
   - Residence

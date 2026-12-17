@@ -28,7 +28,7 @@ const provinceName = buildings[0]?.data.provinceName || provinceId;
 // 城市分布
 const cityMap = new Map<string, number>();
 for (const b of buildings) {
-  const city = b.data.city || '未知';
+  const city = b.data.city || 'Unknown';
   cityMap.set(city, (cityMap.get(city) || 0) + 1);
 }
 const cities = [...cityMap.entries()].sort((a, b) => b[1] - a[1]);

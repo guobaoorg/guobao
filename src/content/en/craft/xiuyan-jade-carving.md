@@ -1,16 +1,16 @@
 ---
 id: xiuyan-jade-carving
-name: "岫岩玉雕"
+name: "Xiuyan Jade Carving"
 nameEn: "Xiuyan Jade Carving"
-category: "传统美术"
-subCategory: "玉雕"
-level: "国家级"
-batch: "第一批"
-origin: "辽宁岫岩"
+category: "Traditional Fine Arts"
+subCategory: "Jade Carving"
+level: "National"
+batch: "First Batch"
+origin: "Xiuyan, Liaoning"
 province: liaoning
-provinceName: "辽宁省"
+provinceName: "Liaoning"
 inheritor: ""
-tags: ["传统美术", "玉雕", "国家级非遗"]
+tags: ["Traditional Fine Arts","Jade Carving","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《岫岩玉雕》","辽宁省文化和旅游厅《岫岩玉雕》","辽宁岫岩文化馆《岫岩玉雕传承资料》"]

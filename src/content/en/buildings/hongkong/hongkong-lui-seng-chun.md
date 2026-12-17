@@ -7,7 +7,7 @@ city: Youjianwang District
 district: Youjianwang District
 category: Public Facility
 era: '1895'
-batch: 2000年首次列级，2009年12月18日确定
+batch: "First listed 2000; confirmed 18 December 2009"
 tags:
   - Public Architecture
 contentStatus: published

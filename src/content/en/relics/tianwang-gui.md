@@ -1,15 +1,15 @@
 ---
 id: tianwang-gui
 name: "Tianwang Gui"
-era: "西周"
-category: "青铜器"
-museum: "中国国家博物馆"
+era: "Western Zhou"
+category: "Bronze"
+museum: "National Museum of China"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 batch: 3
 protection: "Grade I"
 excavation: ""
-tags: ["Bronze Ware", "Western Zhou", "Forbidden from Export"]
+tags: ["Bronze Ware","Western Zhou","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "National Museum of China object records", "China University of Political Science and Law legal history institute note on the Tianwang Gui", "Chinese Social Sciences Network feature on the Dafeng Gui", "Chongzhen Yike article on the Tianwang Gui"]

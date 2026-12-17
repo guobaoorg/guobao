@@ -1,16 +1,16 @@
 ---
 id: fuling-pickled-mustard
-name: "涪陵榨菜传统制作技艺"
+name: "Fuling Pickled Mustard Making"
 nameEn: "Fuling Pickled Mustard Making"
-category: "传统技艺"
-subCategory: "酱腌"
-level: "国家级"
-batch: "第二批"
-origin: "重庆涪陵"
+category: "Traditional Craft"
+subCategory: "Pickled Foods"
+level: "National"
+batch: "Second Batch"
+origin: "Fuling, Chongqing"
 province: chongqing
-provinceName: "重庆市"
+provinceName: "Chongqing"
 inheritor: ""
-tags: ["传统技艺", "酱腌", "国家级非遗"]
+tags: ["Traditional Craft","Pickled Foods","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《涪陵榨菜传统制作技艺》","重庆市文化和旅游厅《涪陵榨菜传统制作技艺》","重庆涪陵文化馆《涪陵榨菜传统制作技艺传承资料》"]

@@ -3,13 +3,13 @@ id: scaly-sided-merganser
 name: "Scaly-sided Merganser"
 nameEn: "Scaly-sided Merganser"
 scientificName: "Mergus squamatus"
-category: "鸟类"
-protection: "国家一级"
-iucn: "易危(VU)"
-distribution: "吉林省"
+category: "Birds"
+protection: "National Class I Protected"
+iucn: "Vulnerable (VU)"
+distribution: "Jilin"
 province: jilin
-provinceName: "吉林省"
-tags: ["Bird", "Nature Treasure"]
+provinceName: "Jilin"
+tags: ["Bird","Nature Treasure"]
 confidence: "high"
 contentStatus: published
 sources: ["IUCN Red List assessment for Mergus squamatus", "Jilin Provincial Forestry and Grassland Bureau note on protecting the merganser's breeding grounds", "Changbai Mountain National Nature Reserve species record for the scaly-sided merganser", "National Forestry and Grassland Administration winter survey of the scaly-sided merganser", "Xinhua feature on the scaly-sided merganser as a living fossil of the water"]

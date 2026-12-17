@@ -1,15 +1,15 @@
 ---
 id: yaozhou-kiln-celadon-ewer-with-overhead-handle
 name: "Five Dynasties Yaozhou Kiln Celadon Ewer with Overhead Handle"
-era: "五代"
-category: "瓷器"
-museum: "陕西历史博物馆"
+era: "Five Dynasties"
+category: "Porcelain"
+museum: "Shaanxi History Museum"
 province: shaanxi
-provinceName: "陕西省"
+provinceName: "Shaanxi"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1968 in Bin County, Shaanxi"
-tags: ["Porcelain", "Five Dynasties", "Forbidden from Export"]
+tags: ["Porcelain","Five Dynasties","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Shaanxi History Museum collection note on the Five Dynasties celadon ewer with overhead handle", "Shaanxi Provincial Cultural Heritage Bureau object note on the celadon overhead-handle ewer", "People's Daily Online Shaanxi feature on the magic ewer", "Xinhua feature on the celadon ewer with overhead handle"]

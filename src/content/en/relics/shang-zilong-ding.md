@@ -3,13 +3,13 @@ id: shang-zilong-ding
 name: "Zilong Ding of the Shang Dynasty"
 era: "Shang"
 category: "Bronze"
-museum: "中国国家博物馆"
+museum: "National Museum of China"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 batch: 3
 protection: "Grade I"
 excavation: "Traditionally unearthed in Huixian, Henan, in the 1920s"
-tags: ["Bronze", "Shang", "Forbidden from Export"]
+tags: ["Bronze","Shang","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["National Cultural Heritage Administration, 'Third Batch of Cultural Relics Prohibited from Overseas Exhibition' (2013)", "National Museum of China, '100 Years of the National Museum: Zilong Ding'", "People's Daily Overseas Edition, 'Three Great Ding on Show Together' (2021-09-21)"]

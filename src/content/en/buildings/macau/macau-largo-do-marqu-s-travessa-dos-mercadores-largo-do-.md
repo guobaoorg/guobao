@@ -7,7 +7,7 @@ city: Coloane
 district: Coloane
 category: Monument
 era: Ming Dynasty (1629)
-batch: 1992年法令
+batch: "1992 Ordinance"
 tags:
   - Military Site
   - Brick and Stone Structure

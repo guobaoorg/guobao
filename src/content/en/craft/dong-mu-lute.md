@@ -1,16 +1,16 @@
 ---
 id: dong-mu-lute
-name: "侗族大琵琶"
+name: "Dong Big Pipa"
 nameEn: "Dong Big Pipa"
-category: "传统音乐"
-subCategory: "器乐"
-level: "国家级"
-batch: "第二批"
-origin: "贵州"
+category: "Traditional Music"
+subCategory: "Instrumental Music"
+level: "National"
+batch: "Second Batch"
+origin: "Guizhou"
 province: guizhou
-provinceName: "贵州省"
+provinceName: "Guizhou"
 inheritor: ""
-tags: ["传统音乐", "器乐", "国家级非遗"]
+tags: ["Traditional Music","Instrumental Music","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《侗族大琵琶》","贵州省文化和旅游厅《侗族大琵琶》","贵州文化馆《侗族大琵琶传承资料》"]

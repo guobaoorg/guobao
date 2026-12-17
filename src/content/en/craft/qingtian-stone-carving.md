@@ -1,15 +1,15 @@
 ---
 id: qingtian-stone-carving
 name: "Qingtian Stone Carving"
-category: "传统美术"
-subCategory: "石雕"
+category: "Traditional Fine Arts"
+subCategory: "Stone Carving"
 level: "National"
-batch: "第一批"
-origin: "浙江青田"
+batch: "First Batch"
+origin: "Qingtian, Zhejiang"
 province: zhejiang
-provinceName: "浙江省"
+provinceName: "Zhejiang"
 inheritor: ""
-tags: ["传统美术", "石雕", "National ICH"]
+tags: ["Traditional Fine Arts","Stone Carving","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Qingtian stone carving", "Zhejiang Provincial Department of Culture and Tourism overview of Qingtian stone carving", "Qingtian County People's Government profile of the stone carving homeland", "Qingtian Stone Carving Museum display on Qingtian stone culture and craft", "China Academy of Art study of Qingtian stone form and openwork carving"]

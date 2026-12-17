@@ -1,15 +1,15 @@
 ---
 id: huai-opera
 name: "Huai Opera"
-category: "传统戏剧"
-subCategory: "戏曲"
+category: "Traditional Opera"
+subCategory: "Opera"
 level: "National"
-batch: "第二批"
-origin: "江苏盐城"
+batch: "Second Batch"
+origin: "Yancheng, Jiangsu"
 province: jiangsu
-provinceName: "江苏省"
+provinceName: "Jiangsu"
 inheritor: ""
-tags: ["传统戏剧", "戏曲", "National ICH"]
+tags: ["Traditional Opera","Opera","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Huai opera", "Jiangsu Provincial Department of Culture and Tourism archive of Huai opera", "Yancheng cultural centre materials on Huai opera", "Shanghai Huai Opera Troupe selection of classic plays", "Jiangsu People's Publishing House, Chronicle of Huai Opera"]

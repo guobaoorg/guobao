@@ -7,7 +7,7 @@ city: Peninsula
 district: Peninsula
 category: Monument
 era: Qing Dynasty (1870)
-batch: 1992年法令
+batch: "1992 Ordinance"
 tags:
   - Military Site
 contentStatus: published

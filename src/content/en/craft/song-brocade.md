@@ -1,15 +1,15 @@
 ---
 id: song-brocade
 name: "Song Brocade"
-category: "传统技艺"
-subCategory: "纺织"
+category: "Traditional Craft"
+subCategory: "Weaving"
 level: "National"
-batch: "第一批"
-origin: "江苏苏州"
+batch: "First Batch"
+origin: "Suzhou, Jiangsu"
 province: jiangsu
-provinceName: "江苏省"
+provinceName: "Jiangsu"
 inheritor: ""
-tags: ["传统技艺", "纺织", "National ICH"]
+tags: ["Traditional Craft","Weaving","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Song brocade weaving", "Jiangsu Provincial Department of Culture and Tourism overview of Suzhou Song brocade", "Suzhou Municipal People's Government profile of the silk city", "Suzhou Silk Museum exhibition of Song brocade art", "College of Textile and Clothing Engineering, Soochow University study of Song brocade weaving"]

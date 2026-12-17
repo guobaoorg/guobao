@@ -3,12 +3,12 @@ id: three-parallel-rivers
 name: "Three Parallel Rivers"
 nameEn: "Three Parallel Rivers"
 scientificName: "World Natural Heritage"
-category: "世界自然遗产"
-distribution: "云南省"
+category: "World Natural Heritage"
+distribution: "Yunnan"
 province: yunnan
-provinceName: "云南省"
-protection: "世界自然遗产"
-tags: ["World Natural Heritage", "Nature Treasure"]
+provinceName: "Yunnan"
+protection: "World Natural Heritage"
+tags: ["World Natural Heritage","Nature Treasure"]
 confidence: "high"
 contentStatus: published
 sources: ["UNESCO World Heritage Centre description of the Three Parallel Rivers of Yunnan Protected Areas", "Yunnan Provincial Forestry and Grassland Bureau note on protection of the Three Parallel Rivers World Heritage site", "Diqing Prefecture Government report on protecting the core area", "Yunnan Geological Survey study of the landforms of the Three Parallel Rivers", "Kunming Institute of Botany, Chinese Academy of Sciences study of plant diversity in the Three Parallel Rivers"]

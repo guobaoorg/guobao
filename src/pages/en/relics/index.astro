@@ -47,7 +47,7 @@ const published = entries.filter((e: any) => e.data.contentStatus === 'published
             <span class="relic-card__cat">{relic.data.category}</span>
             {relic.data.museum && <span class="relic-card__museum">📍 {relic.data.museum}</span>}
           </div>
-          {relic.data.batch > 0 && <div class="relic-card__badge">禁出文物 · 第 {relic.data.batch} 批</div>}
+          {relic.data.batch > 0 && <div class="relic-card__badge">Restricted from export · Batch {relic.data.batch}</div>}
         </a>
       ))}
     </div>

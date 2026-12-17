@@ -7,7 +7,7 @@ city: Bei District
 district: Bei District
 category: Religious Architecture
 era: '1901'
-batch: 1990年首次列级，2009年12月18日确认
+batch: "First listed 1990; confirmed 18 December 2009"
 tags:
   - Religious Architecture
 contentStatus: published

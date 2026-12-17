@@ -3,13 +3,13 @@ id: bronze-square-mirror
 name: "Bronze Square Mirror from the Tomb of the King of Qi"
 era: "Han"
 category: "Bronze"
-museum: "淄博市博物馆"
+museum: "Zibo Museum"
 province: shandong
-provinceName: "山东省"
+provinceName: "Shandong"
 batch: 1
 protection: "Grade I"
 excavation: "Unearthed in 1980 from the Western Han King of Qi tomb at Wotuo, Dawu, Zibo, Shandong"
-tags: ["Bronze", "Han", "Forbidden from Export"]
+tags: ["Bronze","Han","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["National Cultural Heritage Administration, 'First Batch of Cultural Relics Prohibited from Overseas Exhibition' (2002)", "Zibo Museum, 'Bronze Square Mirror from the King of Qi Tomb' collection page", "Zibo Museum, excavation report on the Western Han King of Qi tomb pits"]

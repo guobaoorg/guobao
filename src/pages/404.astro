@@ -3,6 +3,9 @@ import PageLayout from '../layouts/PageLayout.astro';
 ---
 
 <PageLayout lang="zh" currentPath="/404" title="页面未找到" noindex zhPath="/404.html" enPath="/en/404/">
+  <script is:inline>
+    if (window.location.pathname.indexOf('/en/') === 0) window.location.replace('/en/404/');
+  </script>
   <div class="container not-found">
     <p class="not-found__code">404</p>
     <h1>这个页面走失了</h1>

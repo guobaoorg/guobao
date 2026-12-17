@@ -7,7 +7,7 @@ city: Wanzai District
 district: Wanzai District
 category: Religious Architecture
 era: 1936 to 1937
-batch: 2009年12月18日确认
+batch: "Confirmed 18 December 2009"
 tags:
   - Islamic Architecture
 contentStatus: published

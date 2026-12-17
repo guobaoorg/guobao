@@ -3,13 +3,13 @@ id: cao-quan-stele-rubbing
 name: "Cao Quan Stele rubbing"
 era: "Ming Dynasty"
 category: "Stele Rubbing"
-museum: "上海博物馆"
+museum: "Shanghai Museum"
 province: shanghai
-provinceName: "上海市"
+provinceName: "Shanghai"
 batch: 3
 protection: "Grade I"
 excavation: ""
-tags: ["Stele Rubbing", "Ming Dynasty", "Forbidden from Export"]
+tags: ["Stele Rubbing","Ming Dynasty","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Shanghai Museum East exhibition notes on Chinese calligraphy", "Suzhou Museum ancient rubbings page on the Ming Cao Quan stele album", "Xiling Seal Art Society facsimile notes on the Cao Quan Stele"]

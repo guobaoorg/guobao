@@ -1,15 +1,15 @@
 ---
 id: suzhou-kesi-silk-tapestry
 name: "Suzhou Kesi Silk Tapestry Weaving"
-category: "传统技艺"
-subCategory: "纺织"
+category: "Traditional Craft"
+subCategory: "Weaving"
 level: "National"
-batch: "第一批"
-origin: "江苏苏州"
+batch: "First Batch"
+origin: "Suzhou, Jiangsu"
 province: jiangsu
-provinceName: "江苏省"
+provinceName: "Jiangsu"
 inheritor: ""
-tags: ["传统技艺", "纺织", "National ICH"]
+tags: ["Traditional Craft","Weaving","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Suzhou kesi silk tapestry weaving", "Jiangsu Provincial Department of Culture and Tourism archive of Suzhou kesi", "Suzhou Silk Museum study of kesi technique", "Palace Museum collection notes on Song dynasty kesi painting", "Shanghai Museum entry for Zhu Kerou's Lotus Pond and Ducklings"]

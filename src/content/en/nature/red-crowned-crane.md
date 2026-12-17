@@ -3,13 +3,13 @@ id: red-crowned-crane
 name: "Red-crowned Crane"
 nameEn: "Red-crowned Crane"
 scientificName: "Grus japonensis"
-category: "鸟类"
-protection: "国家一级"
-iucn: "易危(VU)"
-distribution: "黑龙江、吉林、辽宁、江苏、山东"
+category: "Birds"
+protection: "National Class I Protected"
+iucn: "Vulnerable (VU)"
+distribution: "Heilongjiang, Jilin, Liaoning, Jiangsu, Shandong"
 province: heilongjiang
-provinceName: "黑龙江省"
-tags: ["Bird", "Nature Treasure"]
+provinceName: "Heilongjiang"
+tags: ["Bird","Nature Treasure"]
 confidence: "high"
 contentStatus: published
 sources: ["Zhalong National Nature Reserve species note on the red-crowned crane", "Yancheng Wetland Rare Birds National Nature Reserve overview of crane protection", "IUCN Red List assessment for Grus japonensis", "National Forestry and Grassland Administration monitoring of crane migration and wintering", "Xinhua feature on the migration route of the red-crowned crane"]

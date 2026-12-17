@@ -1,16 +1,16 @@
 ---
 id: jianghan-shadow-puppetry
-name: "江汉平原皮影戏"
+name: "Jianghan Shadow Puppetry"
 nameEn: "Jianghan Shadow Puppetry"
-category: "传统戏剧"
-subCategory: "皮影"
-level: "国家级"
-batch: "第一批"
-origin: "湖北天门"
+category: "Traditional Opera"
+subCategory: "Shadow Puppetry"
+level: "National"
+batch: "First Batch"
+origin: "Tianmen, Hubei"
 province: hubei
-provinceName: "湖北省"
+provinceName: "Hubei"
 inheritor: ""
-tags: ["传统戏剧", "皮影", "国家级非遗"]
+tags: ["Traditional Opera","Shadow Puppetry","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《江汉平原皮影戏》","湖北省文化和旅游厅《江汉平原皮影戏》","湖北天门文化馆《江汉平原皮影戏传承资料》"]

@@ -1,16 +1,16 @@
 ---
 id: zhihuasi-music
-name: "智化寺京音乐"
+name: "Zhihua Temple Music"
 nameEn: "Zhihua Temple Music"
-category: "传统音乐"
-subCategory: "器乐"
-level: "国家级"
-batch: "第一批"
-origin: "北京"
+category: "Traditional Music"
+subCategory: "Instrumental Music"
+level: "National"
+batch: "First Batch"
+origin: "Beijing"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 inheritor: ""
-tags: ["传统音乐", "器乐", "国家级非遗"]
+tags: ["Traditional Music","Instrumental Music","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《智化寺京音乐》","北京市文化和旅游厅《智化寺京音乐》","北京文化馆《智化寺京音乐传承资料》"]

@@ -6,7 +6,7 @@ provinceName: Hubei Province
 city: Huangshi City
 district: Yangxin County
 category: Important Modern Historical Sites and Representative Buildings
-era: 1927至1930
+era: "1927–1930"
 batch: The Fifth Batch
 tags:
   - Revolutionary Site

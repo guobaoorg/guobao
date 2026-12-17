@@ -1,15 +1,15 @@
 ---
 id: xi-opera
 name: "Xi Opera (Wuxi Opera)"
-category: "传统戏剧"
-subCategory: "戏曲"
+category: "Traditional Opera"
+subCategory: "Opera"
 level: "National"
-batch: "第二批"
-origin: "江苏无锡"
+batch: "Second Batch"
+origin: "Wuxi, Jiangsu"
 province: jiangsu
-provinceName: "江苏省"
+provinceName: "Jiangsu"
 inheritor: ""
-tags: ["传统戏剧", "戏曲", "National ICH"]
+tags: ["Traditional Opera","Opera","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Xi opera", "Jiangsu Provincial Department of Culture and Tourism archive of Xi opera", "Wuxi Xi Opera Theatre selection of classic plays", "Jiangsu People's Publishing House, Chronicle of Xi Opera", "Jiangsu Dramatists Association study of Xi opera art"]

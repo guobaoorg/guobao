@@ -1,15 +1,15 @@
 ---
 id: chaozhou-wood-carving
 name: "Chaozhou Wood Carving"
-category: "传统美术"
-subCategory: "木雕"
+category: "Traditional Fine Arts"
+subCategory: "Wood Carving"
 level: "National"
-batch: "第一批"
-origin: "广东潮州"
+batch: "First Batch"
+origin: "Chaozhou, Guangdong"
 province: guangdong
-provinceName: "广东省"
+provinceName: "Guangdong"
 inheritor: ""
-tags: ["传统美术", "木雕", "National ICH"]
+tags: ["Traditional Fine Arts","Wood Carving","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Chaozhou wood carving", "Guangdong Provincial Department of Culture and Tourism overview of Chaozhou wood carving", "Chaozhou Municipal People's Government profile of the wood carving homeland", "Guangdong Museum exhibition of Chaozhou gold-lacquered wood carving", "Hanshan Normal University study of Chaozhou wood carving craft and folk custom"]

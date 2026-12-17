@@ -1,15 +1,15 @@
 ---
 id: inside-painted-snuff-bottle
 name: "Inside-Painted Snuff Bottle"
-category: "传统美术"
-subCategory: "鼻烟壶"
+category: "Traditional Fine Arts"
+subCategory: "Snuff Bottles"
 level: "National"
-batch: "第二批"
-origin: "河北衡水"
+batch: "Second Batch"
+origin: "Hengshui, Hebei"
 province: hebei
-provinceName: "河北省"
+provinceName: "Hebei"
 inheritor: ""
-tags: ["传统美术", "鼻烟壶", "National ICH"]
+tags: ["Traditional Fine Arts","Snuff Bottles","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for inside-painted snuff bottles", "Hebei Provincial Department of Culture and Tourism overview of Hengshui inside painting", "Hengshui Municipal People's Government profile of the inside painting homeland", "Hengshui Inside Painting Art Museum exhibition of snuff bottles", "College of Art and Design, Hebei Normal University study of inside painting"]

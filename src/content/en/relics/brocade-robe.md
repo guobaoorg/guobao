@@ -3,13 +3,13 @@ id: brocade-robe
 name: "Brocade Robe"
 era: "Northern Song"
 category: "Textile"
-museum: "故宫博物院"
+museum: "Palace Museum"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1953 at Aral, Xinjiang"
-tags: ["Textile", "Northern Song", "Forbidden from Export"]
+tags: ["Textile","Northern Song","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Palace Museum notes on the Northern Song brocade robe with vulture motifs", "Palace Museum journal article re-examining the Aral brocade robe", "National Treasures programme feature reposted by Hancheng authority"]

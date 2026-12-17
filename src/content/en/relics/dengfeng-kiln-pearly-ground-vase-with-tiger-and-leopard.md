@@ -1,15 +1,15 @@
 ---
 id: dengfeng-kiln-pearly-ground-vase-with-tiger-and-leopard
 name: "Song Dengfeng Kiln Pearly-ground Vase with Tiger and Leopard"
-era: "宋"
-category: "瓷器"
-museum: "故宫博物院"
+era: "Song"
+category: "Porcelain"
+museum: "Palace Museum"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 batch: 3
 protection: "Grade I"
 excavation: ""
-tags: ["Porcelain", "Song", "Dengfeng Kiln", "Pearly-ground Decoration", "Forbidden from Export"]
+tags: ["Porcelain","Song","Dengfeng Kiln","Pearly-ground Decoration","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Palace Museum collection note on the Dengfeng kiln white-glazed pearly-ground vase with twin tigers", "People's Daily Online article on Song ceramics in the Palace Museum collection, part ten", "Henan Daily feature on the Dengfeng kiln white-glazed pearly-ground vase with twin tigers", "China News Service article on the discovery of the Quhe kiln at Dengfeng"]

@@ -5,12 +5,12 @@ subtitle: "Fan Chengda · Eastward Down the Yangtze from Chengdu · A Myriad-Mil
 type: journal
 icon: "🚢"
 color: "#00695C"
-description: "Fan Chengda (1126–1193), courtesy name Zhineng, sobriquet Shihu Jushi, was born in Wu County, Pingjiang Prefecture (present-day Suzhou, Jiangsu), one of the Four Great Poets of the Southern Song's中兴. "
+description: "Fan Chengda (1126–1193), courtesy name Zhineng, sobriquet Shihu Jushi, was born in Wu County, Pingjiang Prefecture (present-day Suzhou, Jiangsu), one of the Four Great Poets of the Southern Song's restoration. "
 stopCount: 6
 ---
 
 ## 简介
-Fan Chengda (1126–1193), courtesy name Zhineng, sobriquet Shihu Jushi, was born in Wu County, Pingjiang Prefecture (present-day Suzhou, Jiangsu), one of the Four Great Poets of the Southern Song's中兴. In the fourth year of the Chunxi reign (1177), the fifty-two-year-old Fan Chengda departed from his post in Chengdu and traveled eastward home along the Min and Yangtze Rivers, arriving in Lin'an after several months. He recorded his journey in the two-volume Record of a Boat Trip to Wu, capturing the landscapes, ancient sites, and local customs along the way. This route follows Fan Chengda's homeward boat journey, visiting the nationally protected heritage sites that witnessed the poet's downstream verse.
+Fan Chengda (1126–1193), courtesy name Zhineng, sobriquet Shihu Jushi, was born in Wu County, Pingjiang Prefecture (present-day Suzhou, Jiangsu), one of the Four Great Poets of the Southern Song's restoration. In the fourth year of the Chunxi reign (1177), the fifty-two-year-old Fan Chengda departed from his post in Chengdu and traveled eastward home along the Min and Yangtze Rivers, arriving in Lin'an after several months. He recorded his journey in the two-volume Record of a Boat Trip to Wu, capturing the landscapes, ancient sites, and local customs along the way. This route follows Fan Chengda's homeward boat journey, visiting the nationally protected heritage sites that witnessed the poet's downstream verse.
 
 ## 路线
 

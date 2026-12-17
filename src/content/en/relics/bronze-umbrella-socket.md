@@ -1,15 +1,15 @@
 ---
 id: bronze-umbrella-socket
 name: "Bronze Umbrella Socket"
-era: "西汉"
+era: "Western Han"
 category: "Bronze"
-museum: "河北省文物研究所"
+museum: "Hebei Provincial Institute of Cultural Relics"
 province: hebei
-provinceName: "河北省"
+provinceName: "Hebei"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1965 at Sanpanshan, Ding County, Hebei"
-tags: ["Bronze", "西汉", "Forbidden from Export"]
+tags: ["Bronze","Western Han","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Hebei Provincial Institute of Cultural Relics collection notes on the inlaid hunting-scene bronze umbrella socket", "Complete Collection of Chinese Bronzes, Qin and Han volumes"]

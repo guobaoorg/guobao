@@ -6,7 +6,7 @@ provinceName: Zhejiang Province
 city: Huzhou City
 district: Changxing County
 category: Important Modern Historical Sites and Representative Buildings
-era: 1943至1945
+era: "1943–1945"
 batch: The Fifth Batch
 tags:
   - Revolutionary Site

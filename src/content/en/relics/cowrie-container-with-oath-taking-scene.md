@@ -1,15 +1,15 @@
 ---
 id: cowrie-container-with-oath-taking-scene
 name: "Cowrie Container with Oath-taking Scene"
-era: "西汉"
-category: "青铜器"
-museum: "中国国家博物馆"
+era: "Western Han"
+category: "Bronze"
+museum: "National Museum of China"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1956 from Tomb 12 at Shizhaishan, Jinning, Yunnan"
-tags: ["Bronze Ware", "Western Han", "Forbidden from Export"]
+tags: ["Bronze Ware","Western Han","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "National Museum of China object records", "The Paper feature on the Western Han oath-taking cowrie container", "People's Daily Yunnan article on the cowrie containers of Dian bronze culture", "Records of the Southern Region in the Huayang Guozhi on oath-taking customs"]

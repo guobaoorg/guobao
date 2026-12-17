@@ -1,18 +1,18 @@
 ---
 id: brocade-armband
 name: "Brocade Armband"
-era: "东汉至魏晋"
+era: "Eastern Han to Wei–Jin"
 category: "Textile"
-museum: "新疆维吾尔自治区博物馆"
+museum: "Xinjiang Uygur Autonomous Region Museum"
 province: xinjiang
-provinceName: "新疆维吾尔自治区"
+provinceName: "Xinjiang"
 batch: 1
 protection: "Grade I"
-excavation: "1995年新疆民丰县尼雅遗址1号墓地"
-tags: ["Textile", "东汉至魏晋", "Forbidden from Export"]
+excavation: "Cemetery M1 at the Niya site, Minfeng County, Xinjiang, excavated in 1995"
+tags: ["Textile","Eastern Han to Wei–Jin","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
-sources: ["新疆维吾尔自治区博物馆《尼雅遗址出土纺织品研究》", "国家文物局首批禁止出国（境）展览文物名录", "《文物》1995年尼雅遗址考古发掘简报"]
+sources: ["Xinjiang Uygur Autonomous Region Museum, Studies on Textiles Unearthed from the Niya Site","National Cultural Heritage Administration, First List of Cultural Relics Prohibited from Exhibition Abroad","Preliminary report on the 1995 archaeological excavation of the Niya site, Wenwu (Cultural Relics)"]
 ---
 
 ## Introduction

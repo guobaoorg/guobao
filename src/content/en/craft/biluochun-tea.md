@@ -1,16 +1,16 @@
 ---
 id: biluochun-tea
-name: "碧螺春制作技艺"
+name: "Biluochun Tea Making"
 nameEn: "Biluochun Tea Making"
-category: "传统技艺"
-subCategory: "制茶"
-level: "国家级"
-batch: "第二批"
-origin: "江苏苏州"
+category: "Traditional Craft"
+subCategory: "Tea Making"
+level: "National"
+batch: "Second Batch"
+origin: "Suzhou, Jiangsu"
 province: jiangsu
-provinceName: "江苏省"
+provinceName: "Jiangsu"
 inheritor: ""
-tags: ["传统技艺", "制茶", "国家级非遗"]
+tags: ["Traditional Craft","Tea Making","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《碧螺春制作技艺》","江苏省文化和旅游厅《碧螺春制作技艺》","江苏苏州文化馆《碧螺春制作技艺传承资料》"]

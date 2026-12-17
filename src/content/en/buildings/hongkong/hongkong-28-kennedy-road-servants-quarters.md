@@ -7,7 +7,7 @@ city: Zhongxi District
 district: Zhongxi District
 category: Residential Architecture
 era: '1936'
-batch: 1994年首次列级，2009年12月18日确定
+batch: "First listed 1994; confirmed 18 December 2009"
 tags:
   - Residence
   - Rammed Earth

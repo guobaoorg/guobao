@@ -3,13 +3,13 @@ id: chinese-alligator
 name: "Chinese Alligator"
 nameEn: "Chinese Alligator"
 scientificName: "Alligator sinensis"
-category: "爬行类"
-protection: "国家一级"
-iucn: "极危(CR)"
-distribution: "安徽省"
+category: "Reptiles"
+protection: "National Class I Protected"
+iucn: "Critically Endangered (CR)"
+distribution: "Anhui"
 province: anhui
-provinceName: "安徽省"
-tags: ["Reptile", "Nature Treasure"]
+provinceName: "Anhui"
+tags: ["Reptile","Nature Treasure"]
 confidence: "high"
 contentStatus: published
 sources: ["IUCN Red List assessment for Alligator sinensis", "Anhui Chinese Alligator National Nature Reserve overview of protection and breeding", "National Forestry and Grassland Administration action plan for the Chinese alligator", "Anhui Provincial Forestry Bureau report on releasing alligators into the wild", "Xinhua feature on the Chinese alligator's return from near extinction"]

@@ -1,16 +1,16 @@
 ---
 id: guangdong-lion
-name: "广东醒狮"
+name: "Guangdong Lion Dance"
 nameEn: "Guangdong Lion Dance"
-category: "传统舞蹈"
-subCategory: "狮舞"
-level: "国家级"
-batch: "第一批"
-origin: "广东佛山"
+category: "Traditional Dance"
+subCategory: "Lion Dance"
+level: "National"
+batch: "First Batch"
+origin: "Foshan, Guangdong"
 province: guangdong
-provinceName: "广东省"
+provinceName: "Guangdong"
 inheritor: ""
-tags: ["传统舞蹈", "狮舞", "国家级非遗"]
+tags: ["Traditional Dance","Lion Dance","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《广东醒狮》","广东省文化和旅游厅《广东醒狮》","广东佛山文化馆《广东醒狮传承资料》"]

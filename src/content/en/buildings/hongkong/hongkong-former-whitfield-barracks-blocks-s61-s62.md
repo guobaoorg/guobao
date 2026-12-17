@@ -7,7 +7,7 @@ city: Youjianwang District
 district: Youjianwang District
 category: Commercial Architecture
 era: 1924 to 1927
-batch: 2009年12月18日确认
+batch: "Confirmed 18 December 2009"
 tags:
   - European Architecture
 contentStatus: published

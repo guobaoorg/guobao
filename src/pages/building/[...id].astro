@@ -44,6 +44,9 @@ const tr = useTranslations(lang);
 // Astro collection entry 结构：{ id, data, body }，sections 在 data 内
 const { data, body } = building;
 const sections = data.sections || {};
+const locPrimary = [...new Set([data.provinceName, data.city].filter(Boolean))].join(' ');
+const locDistrict = data.district && data.district !== data.city && data.district !== data.provinceName ? ` · ${data.district}` : '';
+const locationLabel = `${locPrimary}${locDistrict}`;
 ---
 
 <PageLayout lang={lang} title={seoTitle || data.name} description={seoDescription || sections.desc}>
@@ -62,7 +65,7 @@ const sections = data.sections || {};
         <span class="meta-tag category">{data.category}</span>
         <span class="meta-tag era">{data.era}</span>
         <span class="meta-tag batch">{data.batch}</span>
-        <span class="meta-tag location">{data.provinceName} {data.city}{data.district ? ' · ' + data.district : ''}</span>
+        <span class="meta-tag location">{locationLabel}</span>
       </div>
       {data.tags.length > 0 && (
         <div class="building-tags">

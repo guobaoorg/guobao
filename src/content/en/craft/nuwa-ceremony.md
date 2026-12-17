@@ -1,16 +1,16 @@
 ---
 id: nuwa-ceremony
-name: "女娲祭典"
+name: "Nuwa Ceremony"
 nameEn: "Nuwa Ceremony"
-category: "民俗"
-subCategory: "祭典"
-level: "国家级"
-batch: "第一批"
-origin: "河北涉县"
+category: "Folk Customs"
+subCategory: "Rituals & Ceremonies"
+level: "National"
+batch: "First Batch"
+origin: "She County, Hebei"
 province: hebei
-provinceName: "河北省"
+provinceName: "Hebei"
 inheritor: ""
-tags: ["民俗", "祭典", "国家级非遗"]
+tags: ["Folk Customs","Rituals & Ceremonies","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《女娲祭典》","河北省文化和旅游厅《女娲祭典》","河北涉县文化馆《女娲祭典传承资料》"]

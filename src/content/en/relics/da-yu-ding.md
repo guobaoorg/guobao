@@ -3,13 +3,13 @@ id: da-yu-ding
 name: "Da Yu Ding"
 era: "Western Zhou"
 category: "Bronze"
-museum: "中国国家博物馆"
+museum: "National Museum of China"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 batch: 1
 protection: "Grade I"
 excavation: "Unearthed at Licun, Meixian, Shaanxi, during the Daoguang reign"
-tags: ["Bronze", "Western Zhou", "Forbidden from Export"]
+tags: ["Bronze","Western Zhou","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["National Cultural Heritage Administration, 'First Batch of Cultural Relics Prohibited from Overseas Exhibition' (2002)", "National Museum of China, 'Da Yu Ding' collection page", "Shanghai Museum, documents on Pan Dayu's donation of the Da Yu Ding and Da Ke Ding"]

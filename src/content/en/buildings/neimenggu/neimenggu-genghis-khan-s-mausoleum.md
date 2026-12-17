@@ -6,7 +6,7 @@ provinceName: Inner Mongolia Autonomous Region
 city: Ordos City
 district: Ejin Horo Banner
 category: Ancient Tombs
-era: 1954迁建
+era: "1954 (relocated)"
 batch: The Second Batch
 tags:
   - Octagonal

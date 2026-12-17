@@ -3,13 +3,13 @@ id: wild-bactrian-camel
 name: "Wild Bactrian Camel"
 nameEn: "Wild Bactrian Camel"
 scientificName: "Camelus ferus"
-category: "哺乳动物"
-protection: "国家一级"
-iucn: "极危(CR)"
-distribution: "新疆、甘肃"
+category: "Mammals"
+protection: "National Class I Protected"
+iucn: "Critically Endangered (CR)"
+distribution: "Xinjiang, Gansu"
 province: gansu
-provinceName: "甘肃省"
-tags: ["哺乳动物", "国宝自然", "National Nature"]
+provinceName: "Gansu"
+tags: ["Mammals","Nature Treasure","National Nature"]
 confidence: "high"
 contentStatus: published
 sources: ["National Forestry and Grassland Administration materials on wild Bactrian camel protection", "Gansu Forestry and Grassland Bureau on Annanba Wild Bactrian Camel National Nature Reserve", "IUCN Red List assessment of Camelus ferus", "Xinjiang Lop Nur Wild Bactrian Camel National Nature Reserve materials", "Xinjiang Institute of Ecology and Geography, Chinese Academy of Sciences study of wild camels"]

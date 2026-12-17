@@ -3,12 +3,12 @@ id: mount-wuyi
 name: "Mount Wuyi"
 nameEn: "Mount Wuyi"
 scientificName: "World Natural Heritage"
-category: "世界自然遗产"
-distribution: "福建省"
+category: "World Natural Heritage"
+distribution: "Fujian"
 province: fujian
-provinceName: "福建省"
-protection: "世界自然遗产"
-tags: ["World Natural Heritage", "Nature Treasure"]
+provinceName: "Fujian"
+protection: "World Natural Heritage"
+tags: ["World Natural Heritage","Nature Treasure"]
 confidence: "high"
 contentStatus: published
 sources: ["UNESCO World Heritage Centre description of the Mount Wuyi property", "Mount Wuyi National Park Administration overview of the national park", "Fujian Provincial Forestry Bureau note on the Wuyishan National Nature Reserve", "Wuyishan Municipal Government account of the mixed World Heritage site", "Institute of Geographic Sciences and Natural Resources Research, Chinese Academy of Sciences study of Wuyi Danxia landforms"]

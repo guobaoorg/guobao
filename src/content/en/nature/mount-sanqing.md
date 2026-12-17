@@ -3,12 +3,12 @@ id: mount-sanqing
 name: "Mount Sanqing"
 nameEn: "Mount Sanqing"
 scientificName: "World Natural Heritage"
-category: "世界自然遗产"
-distribution: "江西省"
+category: "World Natural Heritage"
+distribution: "Jiangxi"
 province: jiangxi
-provinceName: "江西省"
-protection: "世界自然遗产"
-tags: ["World Natural Heritage", "Nature Treasure"]
+provinceName: "Jiangxi"
+protection: "World Natural Heritage"
+tags: ["World Natural Heritage","Nature Treasure"]
 confidence: "high"
 contentStatus: published
 sources: ["UNESCO World Heritage Centre description of the Mount Sanqingshan National Park property", "Mount Sanqing Scenic Area Administration report on World Heritage protection", "Jiangxi Provincial Forestry Bureau note on the Sanqingshan Nature Reserve", "Shangrao Municipal Government overview of the Sanqingshan Global Geopark", "Chinese Academy of Geological Sciences study of the granite landforms of Mount Sanqing"]

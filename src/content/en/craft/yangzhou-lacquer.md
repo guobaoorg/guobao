@@ -1,16 +1,16 @@
 ---
 id: yangzhou-lacquer
-name: "扬州漆器髹饰技艺"
+name: "Yangzhou Lacquerware Decoration"
 nameEn: "Yangzhou Lacquerware Decoration"
-category: "传统技艺"
-subCategory: "漆器"
-level: "国家级"
-batch: "第一批"
-origin: "江苏扬州"
+category: "Traditional Craft"
+subCategory: "Lacquerware"
+level: "National"
+batch: "First Batch"
+origin: "Yangzhou, Jiangsu"
 province: jiangsu
-provinceName: "江苏省"
+provinceName: "Jiangsu"
 inheritor: ""
-tags: ["传统技艺", "漆器", "国家级非遗"]
+tags: ["Traditional Craft","Lacquerware","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《扬州漆器髹饰技艺》","扬州市文化广电和旅游局《扬州漆器》","江苏省非物质文化遗产保护中心《扬州漆史》"]

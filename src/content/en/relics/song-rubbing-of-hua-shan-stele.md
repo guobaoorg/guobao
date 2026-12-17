@@ -3,13 +3,13 @@ id: song-rubbing-of-hua-shan-stele
 name: "Song rubbing of Hua Shan Stele"
 era: "Song Dynasty"
 category: "Stele Rubbing"
-museum: "故宫博物院"
+museum: "Palace Museum"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 batch: 3
 protection: "Grade I"
 excavation: ""
-tags: ["Stele Rubbing", "Song Dynasty", "Forbidden from Export"]
+tags: ["Stele Rubbing","Song Dynasty","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Palace Museum exhibit notes on the Song rubbing of the Eastern Han Huashan Temple Stele, Huayin version", "Palace Museum journal article on the elegant script and fine rubbing of the Huashan Temple Stele", "Shufa Kongjian reference page on the Huashan Temple Stele"]

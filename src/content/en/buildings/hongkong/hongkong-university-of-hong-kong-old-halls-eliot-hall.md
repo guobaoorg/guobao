@@ -7,7 +7,7 @@ city: Zhongxi District
 district: Zhongxi District
 category: Industrial Architecture
 era: 1935 to 1937
-batch: 1994年首次列级，2010年12月21日确定
+batch: "First listed 1994; confirmed 21 December 2010"
 tags:
   - Water Conservancy Project
   - Stone Structure

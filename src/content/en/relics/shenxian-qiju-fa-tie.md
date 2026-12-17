@@ -1,15 +1,15 @@
 ---
 id: shenxian-qiju-fa-tie
 name: "Shenxian Qiju Fa Tie"
-era: "五代"
+era: "Five Dynasties"
 category: "Painting & Calligraphy"
-museum: "故宫博物院"
+museum: "Palace Museum"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 batch: 2
 protection: "Grade I"
 excavation: ""
-tags: ["Painting & Calligraphy", "五代", "Forbidden from Export"]
+tags: ["Painting & Calligraphy","Five Dynasties","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Second batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Palace Museum official notes on Yang Ningshi's Shenxian Qiju Fa scroll", "Shiqu Baoji, third series"]

@@ -1,16 +1,16 @@
 ---
 id: fengyang-huagu
-name: "凤阳花鼓"
+name: "Fengyang Flower Drum Dance"
 nameEn: "Fengyang Flower Drum Dance"
-category: "传统舞蹈"
-subCategory: "花鼓"
-level: "国家级"
-batch: "第一批"
-origin: "安徽滁州"
+category: "Traditional Dance"
+subCategory: "Flower Drum"
+level: "National"
+batch: "First Batch"
+origin: "Chuzhou, Anhui"
 province: anhui
-provinceName: "安徽省"
+provinceName: "Anhui"
 inheritor: ""
-tags: ["传统舞蹈", "花鼓", "国家级非遗"]
+tags: ["Traditional Dance","Flower Drum","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《凤阳花鼓》","安徽省文化和旅游厅《凤阳花鼓》","安徽滁州文化馆《凤阳花鼓传承资料》"]

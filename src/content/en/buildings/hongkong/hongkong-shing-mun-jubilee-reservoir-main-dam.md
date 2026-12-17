@@ -7,7 +7,7 @@ city: Kuiqing District
 district: Kuiqing District
 category: Religious Architecture
 era: '1919'
-batch: 2010年6月24日确认
+batch: "Confirmed 24 June 2010"
 tags:
   - Church
 contentStatus: published

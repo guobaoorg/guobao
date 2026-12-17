@@ -1,16 +1,16 @@
 ---
 id: miaofengshan-fair
-name: "妙峰山庙会"
+name: "Miaofengshan Temple Fair"
 nameEn: "Miaofengshan Temple Fair"
-category: "民俗"
-subCategory: "庙会"
-level: "国家级"
-batch: "第一批"
-origin: "北京"
+category: "Folk Customs"
+subCategory: "Temple Fairs"
+level: "National"
+batch: "First Batch"
+origin: "Beijing"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 inheritor: ""
-tags: ["民俗", "庙会", "国家级非遗"]
+tags: ["Folk Customs","Temple Fairs","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《妙峰山庙会》","北京市文化和旅游厅《妙峰山庙会》","北京文化馆《妙峰山庙会传承资料》"]

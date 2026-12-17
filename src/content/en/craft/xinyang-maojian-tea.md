@@ -1,16 +1,16 @@
 ---
 id: xinyang-maojian-tea
-name: "信阳毛尖茶制作技艺"
+name: "Xinyang Maojian Tea Making"
 nameEn: "Xinyang Maojian Tea Making"
-category: "传统技艺"
-subCategory: "制茶"
-level: "国家级"
-batch: "第二批"
-origin: "河南信阳"
+category: "Traditional Craft"
+subCategory: "Tea Making"
+level: "National"
+batch: "Second Batch"
+origin: "Xinyang, Henan"
 province: henan
-provinceName: "河南省"
+provinceName: "Henan"
 inheritor: ""
-tags: ["传统技艺", "制茶", "国家级非遗"]
+tags: ["Traditional Craft","Tea Making","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《信阳毛尖茶制作技艺》","河南省文化和旅游厅《信阳毛尖茶制作技艺》","河南信阳文化馆《信阳毛尖茶制作技艺传承资料》"]

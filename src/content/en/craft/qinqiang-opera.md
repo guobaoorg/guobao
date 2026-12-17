@@ -1,15 +1,15 @@
 ---
 id: qinqiang-opera
 name: "Qinqiang Opera"
-category: "传统戏剧"
-subCategory: "戏曲"
+category: "Traditional Opera"
+subCategory: "Opera"
 level: "National"
-batch: "第一批"
-origin: "陕西"
+batch: "First Batch"
+origin: "Shaanxi"
 province: shaanxi
-provinceName: "陕西省"
+provinceName: "Shaanxi"
 inheritor: ""
-tags: ["传统戏剧", "戏曲", "National ICH"]
+tags: ["Traditional Opera","Opera","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Qinqiang opera", "Shaanxi Provincial Department of Culture and Tourism archive of Qinqiang", "Shaanxi Traditional Opera Research Institute materials on Qinqiang art", "Shaanxi People's Publishing House, Chronicle of Qinqiang", "Xi'an Yisushe centenary history"]

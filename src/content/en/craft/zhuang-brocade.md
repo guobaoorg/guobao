@@ -1,15 +1,15 @@
 ---
 id: zhuang-brocade
 name: "Zhuang Brocade Weaving"
-category: "传统技艺"
-subCategory: "纺织"
+category: "Traditional Craft"
+subCategory: "Weaving"
 level: "National"
-batch: "第一批"
-origin: "广西"
+batch: "First Batch"
+origin: "Guangxi"
 province: guangxi
-provinceName: "广西壮族自治区"
+provinceName: "Guangxi"
 inheritor: ""
-tags: ["传统技艺", "纺织", "National ICH"]
+tags: ["Traditional Craft","Weaving","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Zhuang brocade weaving", "Guangxi Zhuang Autonomous Region Department of Culture and Tourism archive of Zhuang brocade", "Guangxi Museum of Nationalities study of Zhuang brocade holdings", "Guangxi Arts and Crafts Research Institute study of Zhuang brocade weaving", "Guangxi People's Publishing House collection of Zhuang brocade patterns"]

@@ -1,15 +1,15 @@
 ---
 id: pipa-art
 name: "Pipa Art"
-category: "传统音乐"
-subCategory: "琵琶"
+category: "Traditional Music"
+subCategory: "Pipa"
 level: "National"
-batch: "第二批"
-origin: "上海/江苏"
+batch: "Second Batch"
+origin: "Shanghai / Jiangsu"
 province: shanghai
-provinceName: "上海市"
+provinceName: "Shanghai"
 inheritor: ""
-tags: ["传统音乐", "琵琶", "National ICH"]
+tags: ["Traditional Music","Pipa","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for pipa art", "Shanghai Municipal Administration of Culture and Tourism overview of Pudong pipa art", "Jiangsu Provincial Department of Culture and Tourism overview of Chongming pipa art", "Shanghai Conservatory of Music study of pipa performance and schools", "Chinese National Orchestra Society collection of pipa masterpieces"]

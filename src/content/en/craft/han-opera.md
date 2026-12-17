@@ -1,15 +1,15 @@
 ---
 id: han-opera
 name: "Han Opera"
-category: "传统戏剧"
-subCategory: "地方戏曲"
-level: "国家级"
-batch: "第一批"
-origin: "湖北武汉"
+category: "Traditional Opera"
+subCategory: "Regional Opera"
+level: "National"
+batch: "First Batch"
+origin: "Wuhan, Hubei"
 province: hubei
-provinceName: "湖北省"
+provinceName: "Hubei"
 inheritor: ""
-tags: ["传统戏剧", "地方戏曲", "National ICH"]
+tags: ["Traditional Opera","Regional Opera","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network introduction to Han Opera", "Hubei Culture and Tourism Department materials on Han Opera", "Wuhan Han Opera Theatre materials on masters and repertoire", "Hubei Dramatists Association study of Han Opera vocal styles", "Wuhan Local Chronicles cultural volume"]

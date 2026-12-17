@@ -1,15 +1,15 @@
 ---
 id: tang-sancai-pottery
 name: "Tang Sancai Pottery"
-category: "传统技艺"
-subCategory: "陶瓷烧制"
+category: "Traditional Craft"
+subCategory: "Ceramic Firing"
 level: "National"
-batch: "第二批"
-origin: "河南洛阳"
+batch: "Second Batch"
+origin: "Luoyang, Henan"
 province: henan
-provinceName: "河南省"
+provinceName: "Henan"
 inheritor: ""
-tags: ["传统技艺", "陶瓷烧制", "National ICH"]
+tags: ["Traditional Craft","Ceramic Firing","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Tang sancai pottery making", "Henan Provincial Department of Culture and Tourism overview of Luoyang Tang sancai", "Luoyang Municipal People's Government profile of the sancai homeland", "Luoyang Museum exhibition of Tang sancai art", "Luoyang Institute of Science and Technology study of Tang sancai craft and transmission"]

@@ -3,13 +3,13 @@ id: court-ladies-mural
 name: "Court Ladies mural"
 era: "Tang Dynasty"
 category: "Mural"
-museum: "陕西历史博物馆"
+museum: "Shaanxi History Museum"
 province: shaanxi
-provinceName: "陕西省"
+provinceName: "Shaanxi"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1960 from the south side of the east wall of the front chamber, tomb of Princess Yongtai, Qian County, Shaanxi"
-tags: ["Mural", "Tang Dynasty", "Forbidden from Export"]
+tags: ["Mural","Tang Dynasty","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Shaanxi Cultural Heritage Bureau notes on the Court Ladies mural", "Shaanxi History Museum exhibition of eighteen national treasures", "Guangming Daily feature on the underground gallery of Tang tomb murals", "Shaanxi Provincial Library notes on the Court Ladies mural"]

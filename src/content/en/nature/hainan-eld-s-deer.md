@@ -3,13 +3,13 @@ id: hainan-eld-s-deer
 name: "Hainan Eld's Deer"
 nameEn: "Hainan Eld's Deer"
 scientificName: "Rucervus eldii hainanus"
-category: "哺乳动物"
-protection: "国家一级"
-iucn: "濒危(EN)"
-distribution: "海南省"
+category: "Mammals"
+protection: "National Class I Protected"
+iucn: "Endangered (EN)"
+distribution: "Hainan"
 province: hainan
-provinceName: "海南省"
-tags: ["哺乳动物", "国宝自然", "National Nature"]
+provinceName: "Hainan"
+tags: ["Mammals","Nature Treasure","National Nature"]
 confidence: "high"
 contentStatus: published
 sources: ["National Forestry and Grassland Administration materials on Hainan Eld's deer protection", "Hainan Forestry Bureau on population recovery of Hainan Eld's deer", "IUCN Red List assessment of Rucervus eldii", "Hainan Datian National Nature Reserve, Hainan Eld's Deer", "Institute of Zoology, Chinese Academy of Sciences, Deer of China"]

@@ -3,13 +3,13 @@ id: pingfu-tie
 name: "Pingfu Tie"
 era: "Western Jin"
 category: "Painting & Calligraphy"
-museum: "故宫博物院"
+museum: "Palace Museum"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 batch: 2
 protection: "Grade I"
 excavation: ""
-tags: ["Painting & Calligraphy", "Western Jin", "Forbidden from Export"]
+tags: ["Painting & Calligraphy","Western Jin","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Second batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Palace Museum official notes on Lu Ji's Pingfu Tie"]

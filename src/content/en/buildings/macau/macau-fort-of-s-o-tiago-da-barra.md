@@ -7,7 +7,7 @@ city: Peninsula
 district: Peninsula
 category: Monument
 era: Ming Dynasty (1592)
-batch: 1992年法令
+batch: "1992 Ordinance"
 tags:
   - Temples
 contentStatus: published

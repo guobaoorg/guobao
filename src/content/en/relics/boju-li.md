@@ -1,15 +1,15 @@
 ---
 id: boju-li
 name: "Boju Li"
-era: "西周"
-category: "青铜器"
-museum: "首都博物馆"
+era: "Western Zhou"
+category: "Bronze"
+museum: "Capital Museum"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1975 from Tomb 251 at the Liulihe site, Fangshan, Beijing"
-tags: ["Bronze Ware", "Western Zhou", "Forbidden from Export"]
+tags: ["Bronze Ware","Western Zhou","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Capital Museum object record for the Boju Li", "Guangming Daily article on the Boju Li and Beijing's three-thousand-year history", "Beijing Daily article on the Ox-Head Li and the founding of Beijing", "Capital Museum archaeological reports on the Liulihe Western Zhou Yan cemetery"]

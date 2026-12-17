@@ -1,16 +1,16 @@
 ---
 id: huanxian-shadow-puppetry
-name: "环县道情皮影戏"
+name: "Huanxian Daoqing Shadow Puppetry"
 nameEn: "Huanxian Daoqing Shadow Puppetry"
-category: "传统戏剧"
-subCategory: "皮影"
-level: "国家级"
-batch: "第一批"
-origin: "甘肃环县"
+category: "Traditional Opera"
+subCategory: "Shadow Puppetry"
+level: "National"
+batch: "First Batch"
+origin: "Huan County, Gansu"
 province: gansu
-provinceName: "甘肃省"
+provinceName: "Gansu"
 inheritor: ""
-tags: ["传统戏剧", "皮影", "国家级非遗"]
+tags: ["Traditional Opera","Shadow Puppetry","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《环县道情皮影戏》","甘肃省文化和旅游厅《环县道情皮影戏》","甘肃环县文化馆《环县道情皮影戏传承资料》"]

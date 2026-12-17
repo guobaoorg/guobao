@@ -1,16 +1,16 @@
 ---
 id: jianshui-purple-pottery
-name: "建水紫陶烧制技艺"
+name: "Jianshui Purple Pottery"
 nameEn: "Jianshui Purple Pottery"
-category: "传统技艺"
-subCategory: "陶瓷烧制"
-level: "国家级"
-batch: "第二批"
-origin: "云南建水"
+category: "Traditional Craft"
+subCategory: "Ceramic Firing"
+level: "National"
+batch: "Second Batch"
+origin: "Jianshui, Yunnan"
 province: yunnan
-provinceName: "云南省"
+provinceName: "Yunnan"
 inheritor: ""
-tags: ["传统技艺", "陶瓷烧制", "国家级非遗"]
+tags: ["Traditional Craft","Ceramic Firing","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《陶器烧制技艺（建水紫陶烧制技艺）》","建水县文化和旅游局《建水紫陶》","云南省非物质文化遗产保护中心《滇南制陶》"]

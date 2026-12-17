@@ -1,15 +1,15 @@
 ---
 id: jingling-scripture-printing
 name: "Jingling Scripture Printing"
-category: "传统技艺"
-subCategory: "雕版印刷"
+category: "Traditional Craft"
+subCategory: "Woodblock Printing"
 level: "National"
-batch: "第一批"
-origin: "江苏南京"
+batch: "First Batch"
+origin: "Nanjing, Jiangsu"
 province: jiangsu
-provinceName: "江苏省"
+provinceName: "Jiangsu"
 inheritor: ""
-tags: ["传统技艺", "雕版印刷", "National ICH"]
+tags: ["Traditional Craft","Woodblock Printing","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Jingling scripture printing", "Jiangsu Provincial Department of Culture and Tourism archive of Jingling scripture printing", "Jingling Buddhist Scripture Press catalogue of woodblocks", "Jiangsu People's Publishing House, Jingling Scripture Printing Craft", "Nanjing Library study of the Jingling Scripture Press"]

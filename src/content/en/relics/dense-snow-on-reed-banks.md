@@ -1,18 +1,18 @@
 ---
 id: dense-snow-on-reed-banks
 name: "Dense Snow on Reed Banks"
-era: "北宋"
-category: "书画"
-museum: "故宫博物院"
+era: "Northern Song"
+category: "Painting & Calligraphy"
+museum: "Palace Museum"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 batch: 2
 protection: "Grade I"
 excavation: ""
-tags: ["书画", "北宋", "禁止出境展览"]
+tags: ["Painting & Calligraphy","Northern Song","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
-sources: ["故宫博物院官网《梁师闵芦汀密雪图卷》藏品资料", "国家文物局第二批禁止出国（境）展览文物名录", "《宣和画谱》著录"]
+sources: ["Palace Museum official website, collection record for Liang Shimin's \"Dense Snow on the Reed Shore\"","National Cultural Heritage Administration, Second List of Cultural Relics Prohibited from Exhibition Abroad","Recorded in the Xuanhe Huapu (Xuanhe Catalogue of Paintings)"]
 ---
 
 ## Introduction

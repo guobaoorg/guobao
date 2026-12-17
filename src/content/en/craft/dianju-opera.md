@@ -1,16 +1,16 @@
 ---
 id: dianju-opera
-name: "滇剧"
+name: "Dian Opera"
 nameEn: "Dian Opera"
-category: "传统戏剧"
-subCategory: "戏曲"
-level: "国家级"
-batch: "第一批"
-origin: "云南"
+category: "Traditional Opera"
+subCategory: "Opera"
+level: "National"
+batch: "First Batch"
+origin: "Yunnan"
 province: yunnan
-provinceName: "云南省"
+provinceName: "Yunnan"
 inheritor: ""
-tags: ["传统戏剧", "戏曲", "国家级非遗"]
+tags: ["Traditional Opera","Opera","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《滇剧》","云南省文化和旅游厅《滇剧》","云南文化馆《滇剧传承资料》"]

@@ -1,18 +1,18 @@
 ---
 id: bronze-screen-components
 name: "Bronze Screen Components"
-era: "西汉"
-category: "青铜器"
-museum: "西汉南越王博物馆"
+era: "Western Han"
+category: "Bronze"
+museum: "Museum of the Western Han Dynasty Mausoleum of the Nanyue King"
 province: guangdong
-provinceName: "广东省"
+provinceName: "Guangdong"
 batch: 1
 protection: "Grade I"
-excavation: "1983年广东广州象岗山南越文王墓"
-tags: ["青铜器", "西汉", "禁止出境展览"]
+excavation: "Tomb of King Wen of Nanyue, Xianggangshan, Guangzhou, Guangdong, excavated in 1983"
+tags: ["Bronze","Western Han","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
-sources: ["南越王博物院官网藏品资料", "国家文物局首批禁止出国（境）展览文物名录", "《西汉南越王墓》考古发掘报告"]
+sources: ["Nanyue King Museum official website, collection records","National Cultural Heritage Administration, First List of Cultural Relics Prohibited from Exhibition Abroad","Archaeological Excavation Report of the Western Han Nanyue King's Tomb"]
 ---
 
 ## Introduction

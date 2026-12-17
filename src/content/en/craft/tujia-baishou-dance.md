@@ -1,16 +1,16 @@
 ---
 id: tujia-baishou-dance
-name: "土家族摆手舞"
+name: "Tujia Baishou Dance"
 nameEn: "Tujia Baishou Dance"
-category: "传统舞蹈"
-subCategory: "民族舞"
-level: "国家级"
-batch: "第一批"
-origin: "湖南"
+category: "Traditional Dance"
+subCategory: "Ethnic Dance"
+level: "National"
+batch: "First Batch"
+origin: "Hunan"
 province: hunan
-provinceName: "湖南省"
+provinceName: "Hunan"
 inheritor: ""
-tags: ["传统舞蹈", "民族舞", "国家级非遗"]
+tags: ["Traditional Dance","Ethnic Dance","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《土家族摆手舞》","湖南省文化和旅游厅《土家族摆手舞》","湖南文化馆《土家族摆手舞传承资料》"]

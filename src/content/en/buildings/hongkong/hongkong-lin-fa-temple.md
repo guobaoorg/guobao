@@ -7,7 +7,7 @@ city: Wanzai District
 district: Wanzai District
 category: Temple Architecture
 era: '1923'
-batch: 1987年首次列级，2010年5月17日确认
+batch: "First listed 1987; confirmed 17 May 2010"
 tags:
   - Arcade Buildings
 contentStatus: published

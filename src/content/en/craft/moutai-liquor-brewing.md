@@ -1,15 +1,15 @@
 ---
 id: moutai-liquor-brewing
 name: "Moutai Liquor Brewing"
-category: "传统技艺"
-subCategory: "酿酒"
+category: "Traditional Craft"
+subCategory: "Liquor Making"
 level: "National"
-batch: "第一批"
-origin: "贵州仁怀"
+batch: "First Batch"
+origin: "Renhuai, Guizhou"
 province: guizhou
-provinceName: "贵州省"
+provinceName: "Guizhou"
 inheritor: ""
-tags: ["传统技艺", "酿酒", "National ICH"]
+tags: ["Traditional Craft","Liquor Making","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Moutai liquor brewing", "Guizhou Provincial Department of Culture and Tourism overview of Moutai brewing", "Renhuai Municipal People's Government profile of the liquor capital", "Moutai Liquor Museum exhibition on brewing history", "Kweichow Moutai Company record of the Moutai production process"]

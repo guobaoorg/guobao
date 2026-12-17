@@ -3,13 +3,13 @@ id: black-necked-crane
 name: "Black-necked Crane"
 nameEn: "Black-necked Crane"
 scientificName: "Grus nigricollis"
-category: "鸟类"
-protection: "国家一级"
-iucn: "近危(NT)"
-distribution: "青海、西藏、云南、贵州、甘肃、四川"
+category: "Birds"
+protection: "National Class I Protected"
+iucn: "Near Threatened (NT)"
+distribution: "Qinghai, Tibet, Yunnan, Guizhou, Gansu, Sichuan"
 province: qinghai
-provinceName: "青海省"
-tags: ["鸟类", "国宝自然", "National Nature"]
+provinceName: "Qinghai"
+tags: ["Birds","Nature Treasure","National Nature"]
 confidence: "high"
 contentStatus: published
 sources: ["National Forestry and Grassland Administration materials on black-necked crane protection", "Qinghai Forestry and Grassland Bureau monitoring of breeding black-necked cranes", "IUCN Red List assessment of Grus nigricollis", "Yunnan Dashanbao Black-necked Crane National Nature Reserve materials", "Guizhou Caohai National Nature Reserve study of wintering black-necked cranes"]

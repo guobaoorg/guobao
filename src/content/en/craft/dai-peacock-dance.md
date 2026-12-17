@@ -1,16 +1,16 @@
 ---
 id: dai-peacock-dance
-name: "傣族孔雀舞"
+name: "Dai Peacock Dance"
 nameEn: "Dai Peacock Dance"
-category: "传统舞蹈"
-subCategory: "民族舞"
-level: "国家级"
-batch: "第一批"
-origin: "云南"
+category: "Traditional Dance"
+subCategory: "Ethnic Dance"
+level: "National"
+batch: "First Batch"
+origin: "Yunnan"
 province: yunnan
-provinceName: "云南省"
+provinceName: "Yunnan"
 inheritor: ""
-tags: ["传统舞蹈", "民族舞", "国家级非遗"]
+tags: ["Traditional Dance","Ethnic Dance","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《傣族孔雀舞》","云南省文化和旅游厅《傣族孔雀舞》","云南文化馆《傣族孔雀舞传承资料》"]

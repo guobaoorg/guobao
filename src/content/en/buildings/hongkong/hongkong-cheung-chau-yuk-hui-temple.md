@@ -7,7 +7,7 @@ city: Lidao District
 district: Lidao District
 category: Historic Street
 era: Unknown
-batch: 2011年6月15日确认
+batch: "Confirmed 15 June 2011"
 tags:
   - Residence
 contentStatus: published

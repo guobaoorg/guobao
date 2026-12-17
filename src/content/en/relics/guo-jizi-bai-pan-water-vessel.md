@@ -3,13 +3,13 @@ id: guo-jizi-bai-pan-water-vessel
 name: "Guo Jizi Bai Pan Water Vessel"
 era: "Western Zhou"
 category: "Bronze"
-museum: "中国国家博物馆"
+museum: "National Museum of China"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 batch: 1
 protection: "Grade I"
 excavation: "Unearthed during the Daoguang reign at Guochuansi, Baoji, Shaanxi"
-tags: ["Bronze", "Western Zhou", "Forbidden from Export"]
+tags: ["Bronze","Western Zhou","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["National Cultural Heritage Administration, 'First Batch of Cultural Relics Prohibited from Overseas Exhibition' (2002)", "National Museum of China, 'Guo Jizi Bai Pan' collection page", "Baoji Cultural Relics Bureau, materials on the discovery and transmission of the Guo Jizi Bai Pan"]

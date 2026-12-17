@@ -1,16 +1,16 @@
 ---
 id: tibetan-carpet
-name: "藏族鞣皮技艺"
+name: "Tibetan Fur Tanning"
 nameEn: "Tibetan Fur Tanning"
-category: "传统技艺"
-subCategory: "皮革"
-level: "国家级"
-batch: "第二批"
-origin: "西藏"
+category: "Traditional Craft"
+subCategory: "Leathercraft"
+level: "National"
+batch: "Second Batch"
+origin: "Tibet"
 province: xizang
-provinceName: "西藏自治区"
+provinceName: "Tibet"
 inheritor: ""
-tags: ["传统技艺", "皮革", "国家级非遗"]
+tags: ["Traditional Craft","Leathercraft","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《藏族鞣皮技艺》","西藏自治区文化和旅游厅《藏族鞣皮技艺》","西藏文化馆《藏族鞣皮技艺传承资料》"]

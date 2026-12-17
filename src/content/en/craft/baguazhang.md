@@ -1,16 +1,16 @@
 ---
 id: baguazhang
-name: "八卦掌"
+name: "Bagua Zhang"
 nameEn: "Bagua Zhang"
-category: "传统体育、游艺与杂技"
-subCategory: "武术"
-level: "国家级"
-batch: "第二批"
-origin: "河北廊坊"
+category: "Traditional Sports, Games & Acrobatics"
+subCategory: "Martial Arts"
+level: "National"
+batch: "Second Batch"
+origin: "Langfang, Hebei"
 province: hebei
-provinceName: "河北省"
+provinceName: "Hebei"
 inheritor: ""
-tags: ["传统体育、游艺与杂技", "武术", "国家级非遗"]
+tags: ["Traditional Sports, Games & Acrobatics","Martial Arts","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《八卦掌》","河北省文化和旅游厅《八卦掌》","河北廊坊文化馆《八卦掌传承资料》"]

@@ -1,15 +1,15 @@
 ---
 id: cantonese-opera
 name: "Cantonese Opera"
-category: "传统戏剧"
-subCategory: "戏曲"
+category: "Traditional Opera"
+subCategory: "Opera"
 level: "National"
-batch: "第一批"
-origin: "广东"
+batch: "First Batch"
+origin: "Guangdong"
 province: guangdong
-provinceName: "广东省"
+provinceName: "Guangdong"
 inheritor: ""
-tags: ["传统戏剧", "戏曲", "National ICH"]
+tags: ["Traditional Opera","Opera","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Cantonese opera", "Guangdong Provincial Department of Culture and Tourism overview of Cantonese opera", "Guangdong Cantonese Opera Theatre collection of traditional plays", "Guangzhou Cantonese Opera Theatre record of performance art", "UNESCO Representative List of the Intangible Cultural Heritage of Humanity: Yueju opera"]

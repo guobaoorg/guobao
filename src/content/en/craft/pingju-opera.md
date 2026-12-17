@@ -1,15 +1,15 @@
 ---
 id: pingju-opera
 name: "Pingju Opera"
-category: "传统戏剧"
-subCategory: "戏曲"
+category: "Traditional Opera"
+subCategory: "Opera"
 level: "National"
-batch: "第一批"
-origin: "河北唐山"
+batch: "First Batch"
+origin: "Tangshan, Hebei"
 province: hebei
-provinceName: "河北省"
+provinceName: "Hebei"
 inheritor: ""
-tags: ["传统戏剧", "戏曲", "National ICH"]
+tags: ["Traditional Opera","Opera","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Pingju opera", "Hebei Provincial Department of Culture and Tourism archive of Pingju", "Tianjin Intangible Cultural Heritage Protection Centre materials on Pingju art", "Hebei People's Publishing House, Chronicle of Pingju", "China Theatre Press, Cheng Zhaocai and Pingju"]

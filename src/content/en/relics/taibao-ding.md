@@ -3,13 +3,13 @@ id: taibao-ding
 name: "Taibao Ding"
 era: "Western Zhou"
 category: "Bronze"
-museum: "天津博物馆"
+museum: "Tianjin Museum"
 province: tianjin
-provinceName: "天津市"
+provinceName: "Tianjin"
 batch: 1
 protection: "Grade I"
 excavation: "Unearthed at Liangshan, Shouzhang, Shandong, during the Xianfeng reign"
-tags: ["Bronze", "Western Zhou", "Forbidden from Export"]
+tags: ["Bronze","Western Zhou","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["National Cultural Heritage Administration, 'First Batch of Cultural Relics Prohibited from Overseas Exhibition' (2002)", "Tianjin Museum, 'Taibao Ding of the Western Zhou' collection page", "Shangshu, 'Jianshi', and Shiji, 'Hereditary House of Yan'"]

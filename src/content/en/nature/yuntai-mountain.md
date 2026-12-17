@@ -3,12 +3,12 @@ id: yuntai-mountain
 name: "Yuntai Mountain"
 nameEn: "Yuntai Mountain"
 scientificName: "World Natural Heritage"
-category: "世界自然遗产"
-distribution: "河南省"
+category: "World Natural Heritage"
+distribution: "Henan"
 province: henan
-provinceName: "河南省"
-protection: "世界自然遗产"
-tags: ["World Natural Heritage", "Nature Treasure"]
+provinceName: "Henan"
+protection: "World Natural Heritage"
+tags: ["World Natural Heritage","Nature Treasure"]
 confidence: "high"
 contentStatus: published
 sources: ["UNESCO Global Geoparks Network entry for Yuntai Mountain Geopark", "Henan Provincial Forestry Bureau note on Yuntai Mountain protected areas", "Jiaozuo Municipal Government overview of the Yuntai Mountain scenic area", "Xiuwu County Government guide to the Yuntai Mountain 5A scenic area", "Chinese Academy of Geological Sciences study on the origin of Yuntai landforms"]

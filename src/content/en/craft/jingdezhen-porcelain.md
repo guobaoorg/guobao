@@ -1,15 +1,15 @@
 ---
 id: jingdezhen-porcelain
 name: "Jingdezhen Handmade Porcelain"
-category: "传统技艺"
-subCategory: "陶瓷烧制"
+category: "Traditional Craft"
+subCategory: "Ceramic Firing"
 level: "National"
-batch: "第一批"
-origin: "江西景德镇"
+batch: "First Batch"
+origin: "Jingdezhen, Jiangxi"
 province: jiangxi
-provinceName: "江西省"
+provinceName: "Jiangxi"
 inheritor: ""
-tags: ["传统技艺", "陶瓷烧制", "National ICH"]
+tags: ["Traditional Craft","Ceramic Firing","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Jingdezhen handmade porcelain", "Jiangxi Provincial Department of Culture and Tourism profile of the millennial porcelain capital", "Jingdezhen Municipal People's Government account of local ceramics history and industry", "Jingdezhen China Ceramics Museum exhibition on porcelain processes", "The Palace Museum study of Ming and Qing imperial kiln wares"]

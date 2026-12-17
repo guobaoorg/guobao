@@ -7,7 +7,7 @@ city: Peninsula
 district: Peninsula
 category: Architecturally Significant Building
 era: Republic of China
-batch: 1992年法令
+batch: "1992 Ordinance"
 tags:
   - Residence
   - Modernist Architecture

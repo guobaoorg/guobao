@@ -1,16 +1,16 @@
 ---
 id: fuxi-ceremony
-name: "太昊伏羲祭典"
+name: "Taihao Fuxi Ceremony"
 nameEn: "Taihao Fuxi Ceremony"
-category: "民俗"
-subCategory: "祭典"
-level: "国家级"
-batch: "第一批"
-origin: "甘肃天水"
+category: "Folk Customs"
+subCategory: "Rituals & Ceremonies"
+level: "National"
+batch: "First Batch"
+origin: "Tianshui, Gansu"
 province: gansu
-provinceName: "甘肃省"
+provinceName: "Gansu"
 inheritor: ""
-tags: ["民俗", "祭典", "国家级非遗"]
+tags: ["Folk Customs","Rituals & Ceremonies","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《太昊伏羲祭典》","甘肃省文化和旅游厅《太昊伏羲祭典》","甘肃天水文化馆《太昊伏羲祭典传承资料》"]

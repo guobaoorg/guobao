@@ -3,13 +3,13 @@ id: a-thousand-li-of-rivers-and-mountains
 name: "A Thousand Li of Rivers and Mountains"
 era: "Northern Song"
 category: "Painting & Calligraphy"
-museum: "故宫博物院"
+museum: "Palace Museum"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 batch: 2
 protection: "Grade I"
 excavation: ""
-tags: ["Painting & Calligraphy", "Northern Song", "Forbidden from Export"]
+tags: ["Painting & Calligraphy","Northern Song","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Second batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Palace Museum official collection notes on Wang Ximeng's A Thousand Li of Rivers and Mountains", "Palace Museum study 'A Closer Look at Wang Ximeng and His Thousand Li Scroll'"]

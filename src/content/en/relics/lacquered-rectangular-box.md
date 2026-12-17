@@ -3,13 +3,13 @@ id: lacquered-rectangular-box
 name: "Lacquered Rectangular Box"
 era: "Han Dynasty"
 category: "Lacquerware"
-museum: "湖南博物院"
+museum: "Hunan Museum"
 province: hunan
-provinceName: "湖南省"
+provinceName: "Hunan"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1973 from Mawangdui Tomb 3, Changsha, Hunan"
-tags: ["Lacquerware", "Han Dynasty", "Forbidden from Export"]
+tags: ["Lacquerware","Han Dynasty","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Hunan Museum notes on the oil-painted two-tier rectangular lacquer box", "CCTV feature on the two-tier rectangular lacquer box", "Fine Arts Daily article on the box and the earliest black gauze cap"]

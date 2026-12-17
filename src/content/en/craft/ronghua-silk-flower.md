@@ -1,15 +1,15 @@
 ---
 id: ronghua-silk-flower
 name: "Ronghua Silk Flower"
-category: "传统技艺"
-subCategory: "首饰"
+category: "Traditional Craft"
+subCategory: "Jewellery"
 level: "National"
-batch: "第二批"
-origin: "江苏南京"
+batch: "Second Batch"
+origin: "Nanjing, Jiangsu"
 province: jiangsu
-provinceName: "江苏省"
+provinceName: "Jiangsu"
 inheritor: ""
-tags: ["传统技艺", "首饰", "National ICH"]
+tags: ["Traditional Craft","Jewellery","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for ronghua silk flower making", "Jiangsu Provincial Department of Culture and Tourism overview of Nanjing velvet flowers", "Nanjing Municipal Bureau of Culture and Tourism report on protecting ronghua making", "Nanjing Museum exhibition on Jiangnan silk weaving and velvet flowers", "Nanjing Folk Customs Museum study of velvet flower craft"]

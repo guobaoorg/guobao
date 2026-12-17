@@ -1,15 +1,15 @@
 ---
 id: spring-festival
 name: "Spring Festival"
-category: "民俗"
-subCategory: "节庆"
+category: "Folk Customs"
+subCategory: "Festivals"
 level: "National"
-batch: "第一批"
-origin: "全国"
+batch: "First Batch"
+origin: "Nationwide"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 inheritor: ""
-tags: ["民俗", "节庆", "National ICH"]
+tags: ["Folk Customs","Festivals","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Spring Festival", "Ministry of Culture and Tourism nomination file for Spring Festival, social practices of Chinese people celebrating the traditional new year", "Chinese Folklore Society study of Chinese Spring Festival customs", "UNESCO Representative List of the Intangible Cultural Heritage of Humanity: Spring Festival", "Zhonghua Book Company, Chronicle of Chinese Festivals"]

@@ -1,16 +1,16 @@
 ---
 id: pixian-doubanjiang
-name: "郫县豆瓣传统制作技艺"
+name: "Pixian Doubanjiang Making"
 nameEn: "Pixian Doubanjiang Making"
-category: "传统技艺"
-subCategory: "调味品"
-level: "国家级"
-batch: "第二批"
-origin: "四川成都"
+category: "Traditional Craft"
+subCategory: "Seasonings"
+level: "National"
+batch: "Second Batch"
+origin: "Chengdu, Sichuan"
 province: sichuan
-provinceName: "四川省"
+provinceName: "Sichuan"
 inheritor: ""
-tags: ["传统技艺", "调味品", "国家级非遗"]
+tags: ["Traditional Craft","Seasonings","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《郫县豆瓣传统制作技艺》","四川省文化和旅游厅《郫县豆瓣传统制作技艺》","四川成都文化馆《郫县豆瓣传统制作技艺传承资料》"]

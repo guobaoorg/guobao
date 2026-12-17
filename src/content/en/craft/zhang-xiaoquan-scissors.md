@@ -1,15 +1,15 @@
 ---
 id: zhang-xiaoquan-scissors
 name: "Zhang Xiaoquan Scissors Forging"
-category: "传统技艺"
-subCategory: "金属工艺"
+category: "Traditional Craft"
+subCategory: "Metalwork"
 level: "National"
-batch: "第二批"
-origin: "浙江杭州"
+batch: "Second Batch"
+origin: "Hangzhou, Zhejiang"
 province: zhejiang
-provinceName: "浙江省"
+provinceName: "Zhejiang"
 inheritor: ""
-tags: ["传统技艺", "金属工艺", "National ICH"]
+tags: ["Traditional Craft","Metalwork","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Zhang Xiaoquan scissors forging", "Zhejiang Provincial Department of Culture and Tourism overview of Zhang Xiaoquan scissors", "Hangzhou Municipal People's Government report on protecting the scissors forging craft", "Hangzhou Zhang Xiaoquan Scissors Museum display on scissors culture and craft", "Zhejiang University of Technology study of traditional Zhang Xiaoquan scissors forging"]

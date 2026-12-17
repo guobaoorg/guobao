@@ -1,15 +1,15 @@
 ---
 id: yunjin-wooden-loom-weaving
 name: "Nanjing Yunjin Wooden-Loom Weaving"
-category: "传统技艺"
-subCategory: "纺织"
+category: "Traditional Craft"
+subCategory: "Weaving"
 level: "National"
-batch: "第二批"
-origin: "江苏南京"
+batch: "Second Batch"
+origin: "Nanjing, Jiangsu"
 province: jiangsu
-provinceName: "江苏省"
+provinceName: "Jiangsu"
 inheritor: ""
-tags: ["传统技艺", "纺织", "National ICH"]
+tags: ["Traditional Craft","Weaving","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Nanjing Yunjin wooden-loom weaving", "Jiangsu Provincial Department of Culture and Tourism overview of Nanjing Yunjin", "Nanjing Yunjin Research Institute study of brocade weaving techniques", "Nanjing Museum exhibition of Nanjing Yunjin", "Jiangning Imperial Silk Works Museum display on Yunjin and the Jiangning silk administration"]

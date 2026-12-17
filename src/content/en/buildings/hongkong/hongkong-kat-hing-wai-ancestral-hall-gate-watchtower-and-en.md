@@ -7,7 +7,7 @@ city: Yuanlang District
 district: Yuanlang District
 category: Temple Architecture
 era: Circa 1730
-batch: 1987年首次列级，2010年2月4日确定
+batch: "First listed 1987; confirmed 4 February 2010"
 tags:
   - Taoist Architecture
 contentStatus: published

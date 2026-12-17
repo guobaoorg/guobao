@@ -1,16 +1,16 @@
 ---
 id: dong-e-ejiao
-name: "东阿阿胶制作技艺"
+name: "Dong'e Ejiao Making Technique"
 nameEn: "Dong'e Ejiao Making Technique"
-category: "传统技艺"
-subCategory: "中药"
-level: "国家级"
-batch: "第二批"
-origin: "山东聊城"
+category: "Traditional Craft"
+subCategory: "Chinese Herbal Medicine"
+level: "National"
+batch: "Second Batch"
+origin: "Liaocheng, Shandong"
 province: shandong
-provinceName: "山东省"
+provinceName: "Shandong"
 inheritor: ""
-tags: ["传统技艺", "中药", "国家级非遗"]
+tags: ["Traditional Craft","Chinese Herbal Medicine","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《东阿阿胶制作技艺》","山东省文化和旅游厅《东阿阿胶制作技艺》","山东聊城文化馆《东阿阿胶制作技艺传承资料》"]

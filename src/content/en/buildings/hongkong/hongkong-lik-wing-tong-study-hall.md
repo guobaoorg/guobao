@@ -7,7 +7,7 @@ city: Yuanlang District
 district: Yuanlang District
 category: Temple Architecture
 era: Circa 1684
-batch: 1994年首次列级，2010年2月4日确定
+batch: "First listed 1994; confirmed 4 February 2010"
 tags:
   - Mazu
   - Blue Bricks

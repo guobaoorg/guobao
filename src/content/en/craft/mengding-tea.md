@@ -1,16 +1,16 @@
 ---
 id: mengding-tea
-name: "蒙顶山茶传统制作技艺"
+name: "Mengding Mountain Tea Making"
 nameEn: "Mengding Mountain Tea Making"
-category: "传统技艺"
-subCategory: "制茶"
-level: "国家级"
-batch: "第二批"
-origin: "四川雅安"
+category: "Traditional Craft"
+subCategory: "Tea Making"
+level: "National"
+batch: "Second Batch"
+origin: "Ya'an, Sichuan"
 province: sichuan
-provinceName: "四川省"
+provinceName: "Sichuan"
 inheritor: ""
-tags: ["传统技艺", "制茶", "国家级非遗"]
+tags: ["Traditional Craft","Tea Making","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《蒙顶山茶传统制作技艺》","四川省文化和旅游厅《蒙顶山茶传统制作技艺》","四川雅安文化馆《蒙顶山茶传统制作技艺传承资料》"]

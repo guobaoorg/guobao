@@ -7,7 +7,7 @@ city: Coloane
 district: Coloane
 category: Monument
 era: Ming Dynasty to Qing Dynasty (17th-19th Century)
-batch: 1992年法令
+batch: "1992 Ordinance"
 tags:
   - Military Site
   - Mural

@@ -1,15 +1,15 @@
 ---
 id: han-qi-letters
 name: "Letters by Han Qi in Running-Regular Script"
-era: "北宋"
+era: "Northern Song"
 category: "Painting & Calligraphy"
-museum: "贵州省博物馆"
+museum: "Guizhou Provincial Museum"
 province: guizhou
-provinceName: "贵州省"
+provinceName: "Guizhou"
 batch: 2
 protection: "Grade I"
 excavation: ""
-tags: ["Painting & Calligraphy", "北宋", "Forbidden from Export"]
+tags: ["Painting & Calligraphy","Northern Song","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Second batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "China News Service interview with Liu Heng on the Northern Song Han Qi letters scroll", "Guizhou Provincial Museum research notes on the Han Qi letters scroll"]

@@ -1,16 +1,16 @@
 ---
 id: wudang-martial-arts
-name: "武当武术"
+name: "Wudang Martial Arts"
 nameEn: "Wudang Martial Arts"
-category: "传统体育、游艺与杂技"
-subCategory: "武术"
-level: "国家级"
-batch: "第一批"
-origin: "湖北十堰"
+category: "Traditional Sports, Games & Acrobatics"
+subCategory: "Martial Arts"
+level: "National"
+batch: "First Batch"
+origin: "Shiyan, Hubei"
 province: hubei
-provinceName: "湖北省"
+provinceName: "Hubei"
 inheritor: ""
-tags: ["传统体育、游艺与杂技", "武术", "国家级非遗"]
+tags: ["Traditional Sports, Games & Acrobatics","Martial Arts","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《武当武术》","湖北省文化和旅游厅《武当武术》","湖北十堰文化馆《武当武术传承资料》"]

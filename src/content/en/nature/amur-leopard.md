@@ -3,13 +3,13 @@ id: amur-leopard
 name: "Amur Leopard"
 nameEn: "Amur Leopard"
 scientificName: "Panthera pardus orientalis"
-category: "哺乳动物"
-protection: "国家一级"
-iucn: "极危(CR)"
-distribution: "吉林、黑龙江"
+category: "Mammals"
+protection: "National Class I Protected"
+iucn: "Critically Endangered (CR)"
+distribution: "Jilin, Heilongjiang"
 province: jilin
-provinceName: "吉林省"
-tags: ["哺乳动物", "国宝自然", "National Nature"]
+provinceName: "Jilin"
+tags: ["Mammals","Nature Treasure","National Nature"]
 confidence: "high"
 contentStatus: published
 sources: ["National Forestry and Grassland Administration materials on Amur leopard protection", "Jilin Forestry and Grassland Bureau monitoring of Amur leopards", "IUCN Red List assessment of Panthera pardus orientalis", "Northeast China Tiger and Leopard National Park survey of Amur leopard populations", "Beijing Normal University biodiversity monitoring in the Northeast China Tiger and Leopard National Park"]

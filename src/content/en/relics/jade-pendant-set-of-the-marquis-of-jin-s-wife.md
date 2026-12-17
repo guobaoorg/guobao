@@ -1,15 +1,15 @@
 ---
 id: jade-pendant-set-of-the-marquis-of-jin-s-wife
 name: "Western Zhou Jade Pendant Set of the Marquis of Jin's Wife"
-era: "西周"
-category: "玉器"
-museum: "山西博物院"
+era: "Western Zhou"
+category: "Jade"
+museum: "Shanxi Museum"
 province: shanxi
-provinceName: "山西省"
+provinceName: "Shanxi"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1993 from Tomb 63 at the Jin Marquis cemetery, Beizhao, Quwo, Shanxi"
-tags: ["Jade", "Western Zhou", "Jin Marquis Cemetery", "Jade Pendant Set", "Forbidden from Export"]
+tags: ["Jade","Western Zhou","Jin Marquis Cemetery","Jade Pendant Set","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Shanxi Provincial Cultural Heritage Bureau feature on the Western Zhou jade pendant set", "Economic Daily article on who wore these fine jades", "China Cultural Relics News report on the jade pendant set from Tomb 63 of the Jin Marquis cemetery", "Artron News article on the jade pendant set of the state of Jin"]

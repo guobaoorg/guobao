@@ -3,13 +3,13 @@ id: lacquered-box-in-mandarin-duck-shape
 name: "Lacquered Box in Mandarin Duck Shape"
 era: "Warring States"
 category: "Lacquerware"
-museum: "湖北省博物馆"
+museum: "Hubei Provincial Museum"
 province: hubei
-provinceName: "湖北省"
+provinceName: "Hubei"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1978 from the tomb of Marquis Yi of Zeng at Leigudun, Suizhou, Hubei"
-tags: ["Lacquerware", "Warring States", "Forbidden from Export"]
+tags: ["Lacquerware","Warring States","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Hubei Provincial Museum article on lacquerware from the tomb of Marquis Yi of Zeng", "Hubei Provincial People's Government portal feature on the carved lacquer mandarin duck box"]

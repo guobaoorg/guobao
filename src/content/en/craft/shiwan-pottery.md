@@ -1,16 +1,16 @@
 ---
 id: shiwan-pottery
-name: "石湾陶塑技艺"
+name: "Shiwan Ceramic Sculpture"
 nameEn: "Shiwan Ceramic Sculpture"
-category: "传统技艺"
-subCategory: "陶瓷烧制"
-level: "国家级"
-batch: "第二批"
-origin: "广东佛山"
+category: "Traditional Craft"
+subCategory: "Ceramic Firing"
+level: "National"
+batch: "Second Batch"
+origin: "Foshan, Guangdong"
 province: guangdong
-provinceName: "广东省"
+provinceName: "Guangdong"
 inheritor: ""
-tags: ["传统技艺", "陶瓷烧制", "国家级非遗"]
+tags: ["Traditional Craft","Ceramic Firing","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《石湾陶塑技艺》","佛山市文化广电旅游体育局《石湾陶塑》","广东省非物质文化遗产保护中心《石湾陶艺》"]

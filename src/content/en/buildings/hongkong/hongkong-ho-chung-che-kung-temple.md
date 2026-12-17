@@ -7,7 +7,7 @@ city: Xigong District
 district: Xigong District
 category: Temple Architecture
 era: 1860s
-batch: 2010年5月17日确认
+batch: "Confirmed 17 May 2010"
 tags:
   - Mazu
 contentStatus: published

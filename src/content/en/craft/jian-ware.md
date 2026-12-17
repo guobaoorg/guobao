@@ -1,16 +1,16 @@
 ---
 id: jian-ware
-name: "建窑建盏烧制技艺"
+name: "Jian Ware Teacup Firing Technique"
 nameEn: "Jian Ware Teacup Firing Technique"
-category: "传统技艺"
-subCategory: "陶瓷烧制"
-level: "国家级"
-batch: "第三批"
-origin: "福建南平"
+category: "Traditional Craft"
+subCategory: "Ceramic Firing"
+level: "National"
+batch: "Third Batch"
+origin: "Nanping, Fujian"
 province: fujian
-provinceName: "福建省"
+provinceName: "Fujian"
 inheritor: ""
-tags: ["传统技艺", "陶瓷烧制", "国家级非遗"]
+tags: ["Traditional Craft","Ceramic Firing","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《建窑建盏烧制技艺》","福建省文化和旅游厅《建窑建盏烧制技艺》","福建南平文化馆《建窑建盏烧制技艺传承资料》"]

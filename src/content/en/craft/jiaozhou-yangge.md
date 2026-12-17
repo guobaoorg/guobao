@@ -1,15 +1,15 @@
 ---
 id: jiaozhou-yangge
 name: "Jiaozhou Yangge"
-category: "传统舞蹈"
-subCategory: "秧歌"
+category: "Traditional Dance"
+subCategory: "Yangge"
 level: "National"
-batch: "第一批"
-origin: "山东胶州"
+batch: "First Batch"
+origin: "Jiaozhou, Shandong"
 province: shandong
-provinceName: "山东省"
+provinceName: "Shandong"
 inheritor: ""
-tags: ["传统舞蹈", "秧歌", "National ICH"]
+tags: ["Traditional Dance","Yangge","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Jiaozhou Yangge", "Shandong Provincial Department of Culture and Tourism archive of Jiaozhou Yangge", "Jiaozhou cultural centre materials on Jiaozhou Yangge", "Shandong People's Publishing House, Jiaozhou Yangge", "Shandong Provincial Art Research Institute study of Shandong Yangge"]

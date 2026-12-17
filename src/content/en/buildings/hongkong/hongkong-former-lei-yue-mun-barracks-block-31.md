@@ -7,7 +7,7 @@ city: Dong District
 district: Dong District
 category: Religious Architecture
 era: 1931 to 1932
-batch: 2011年9月2日确认
+batch: "Confirmed 2 September 2011"
 tags:
   - Brick and Stone Structure
   - Church

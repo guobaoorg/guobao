@@ -1,16 +1,16 @@
 ---
 id: wutaishan-buddhist-music
-name: "五台山佛乐"
+name: "Mount Wutai Buddhist Music"
 nameEn: "Mount Wutai Buddhist Music"
-category: "传统音乐"
-subCategory: "宗教音乐"
-level: "国家级"
-batch: "第二批"
-origin: "山西五台山"
+category: "Traditional Music"
+subCategory: "Religious Music"
+level: "National"
+batch: "Second Batch"
+origin: "Mount Wutai, Shanxi"
 province: shanxi
-provinceName: "山西省"
+provinceName: "Shanxi"
 inheritor: ""
-tags: ["传统音乐", "宗教音乐", "国家级非遗"]
+tags: ["Traditional Music","Religious Music","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《五台山佛乐》","山西省文化和旅游厅《五台山佛乐》","山西五台山文化馆《五台山佛乐传承资料》"]

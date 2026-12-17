@@ -1,15 +1,15 @@
 ---
 id: yuxian-paper-cutting
 name: "Yuxian Paper Cutting"
-category: "传统美术"
-subCategory: "剪纸"
+category: "Traditional Fine Arts"
+subCategory: "Paper Cutting"
 level: "National"
-batch: "第一批"
-origin: "河北蔚县"
+batch: "First Batch"
+origin: "Yu County, Hebei"
 province: hebei
-provinceName: "河北省"
+provinceName: "Hebei"
 inheritor: ""
-tags: ["传统美术", "剪纸", "National ICH"]
+tags: ["Traditional Fine Arts","Paper Cutting","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Yuxian paper cutting", "Hebei Provincial Department of Culture and Tourism archive of Yuxian paper cutting", "Yuxian Paper Cutting Museum overview of the art", "Hebei Fine Arts Publishing House volume on Yuxian paper cutting", "UNESCO Representative List of the Intangible Cultural Heritage of Humanity: Chinese paper cutting"]

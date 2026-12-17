@@ -3,13 +3,13 @@ id: lacquered-screen
 name: "Lacquered Screen from the Tomb of Sima Jinlong"
 era: "Northern Wei"
 category: "Lacquerware"
-museum: "大同市博物馆"
+museum: "Datong Museum"
 province: shanxi
-provinceName: "山西省"
+provinceName: "Shanxi"
 batch: 1
 protection: "Grade I"
 excavation: "Unearthed in 1965 from the tomb of Sima Jinlong at Shijiazhai, Datong, Shanxi"
-tags: ["Lacquerware", "Northern Wei", "Forbidden from Export"]
+tags: ["Lacquerware","Northern Wei","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["National Cultural Heritage Administration, 'First Batch of Cultural Relics Prohibited from Overseas Exhibition' (2002)", "Datong Museum, 'Northern Wei Lacquer Screen from the Tomb of Sima Jinlong' collection page", "Datong Museum, excavation materials from the tomb of Sima Jinlong"]

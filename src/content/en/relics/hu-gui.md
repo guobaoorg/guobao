@@ -1,15 +1,15 @@
 ---
 id: hu-gui
 name: "Hu Gui"
-era: "西周"
-category: "青铜器"
-museum: "周原博物馆"
+era: "Western Zhou"
+category: "Bronze"
+museum: "Zhouyuan Museum"
 province: shaanxi
-provinceName: "陕西省"
+provinceName: "Shaanxi"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1978 at Qicun, Fufeng, Shaanxi"
-tags: ["Bronze Ware", "Western Zhou", "Forbidden from Export"]
+tags: ["Bronze Ware","Western Zhou","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Zhouyuan Museum (Fufeng County Museum) collection records", "Baoji Bronze Ware Museum article on the three vessels of King Li", "China News Service report on the reunion exhibition of the three royal vessels of King Li", "Handian calligraphy catalogue entry on the Hu Gui"]

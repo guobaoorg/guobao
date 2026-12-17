@@ -6,7 +6,7 @@ provinceName: Chongqing City
 city: Chongqing City
 district: Youyang Tujia and Miao Autonomous County
 category: Important Modern Historical Sites and Representative Buildings
-era: 1904至1914
+era: "1904–1914"
 batch: The Fifth Batch
 tags:
   - Red Tourism

@@ -1,15 +1,15 @@
 ---
 id: taohuawu-new-year-picture
 name: "Taohuawu Woodblock New Year Pictures"
-category: "传统美术"
-subCategory: "年画"
+category: "Traditional Fine Arts"
+subCategory: "New Year Prints"
 level: "National"
-batch: "第一批"
-origin: "江苏苏州"
+batch: "First Batch"
+origin: "Suzhou, Jiangsu"
 province: jiangsu
-provinceName: "江苏省"
+provinceName: "Jiangsu"
 inheritor: ""
-tags: ["传统美术", "年画", "National ICH"]
+tags: ["Traditional Fine Arts","New Year Prints","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Taohuawu woodblock New Year pictures", "Jiangsu Provincial Department of Culture and Tourism overview of Suzhou Taohuawu New Year prints", "Suzhou Municipal People's Government report on protecting Taohuawu woodblock prints", "Suzhou Taohuawu Woodblock Print Museum exhibition of New Year print art", "Suzhou Vocational University of Art and Design study of Taohuawu prints"]

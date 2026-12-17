@@ -7,7 +7,7 @@ city: Youjianwang District
 district: Youjianwang District
 category: Residential Architecture
 era: '1932'
-batch: 2011年9月2日确认
+batch: "Confirmed 2 September 2011"
 tags:
   - Arcade Buildings
 contentStatus: published

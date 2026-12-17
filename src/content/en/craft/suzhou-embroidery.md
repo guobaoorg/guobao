@@ -1,15 +1,15 @@
 ---
 id: suzhou-embroidery
 name: "Suzhou Embroidery"
-category: "传统美术"
-subCategory: "刺绣"
+category: "Traditional Fine Arts"
+subCategory: "Embroidery"
 level: "National"
-batch: "第一批"
-origin: "江苏苏州"
+batch: "First Batch"
+origin: "Suzhou, Jiangsu"
 province: jiangsu
-provinceName: "江苏省"
+provinceName: "Jiangsu"
 inheritor: ""
-tags: ["传统美术", "刺绣", "National ICH"]
+tags: ["Traditional Fine Arts","Embroidery","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Suzhou embroidery", "Jiangsu Provincial Department of Culture and Tourism overview of Suzhou embroidery", "Suzhou Municipal People's Government profile of the embroidery art homeland", "Suzhou Embroidery Museum exhibition of Su embroidery art", "School of Arts, Soochow University study of Su embroidery stitches and transmission"]

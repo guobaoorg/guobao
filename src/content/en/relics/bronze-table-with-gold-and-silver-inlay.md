@@ -1,18 +1,18 @@
 ---
 id: bronze-table-with-gold-and-silver-inlay
 name: "Bronze Table with Gold and Silver Inlay"
-era: "战国"
+era: "Warring States"
 category: "Bronze"
-museum: "河北博物院"
+museum: "Hebei Museum"
 province: hebei
-provinceName: "河北省"
+provinceName: "Hebei"
 batch: 1
 protection: "Grade I"
-excavation: "1977年河北平山县三汲村中山王厝墓"
-tags: ["Bronze", "战国", "Forbidden from Export"]
+excavation: "Tomb of King Cuo of Zhongshan, Sanji Village, Pingshan County, Hebei, excavated in 1977"
+tags: ["Bronze","Warring States","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
-sources: ["河北博物院《战国中山国文物》陈列图录", "国家文物局首批禁止出国（境）展览文物名录", "《考古学报》中山王厝墓发掘报告"]
+sources: ["Hebei Museum, Exhibition Catalogue of Artifacts from the Zhongshan State of the Warring States Period","National Cultural Heritage Administration, First List of Cultural Relics Prohibited from Exhibition Abroad","Excavation report on the tomb of King Cuo of Zhongshan, Kaogu Xuebao (Acta Archaeologica Sinica)"]
 ---
 
 ## Introduction

@@ -1,15 +1,15 @@
 ---
 id: celadon-tiger-shaped-chamber-pot-chiwu-fourteenth-year-mark
 name: "Celadon Tiger-shaped Chamber Pot, Chiwu Fourteenth Year Mark"
-era: "三国吴"
-category: "瓷器"
-museum: "中国国家博物馆"
+era: "Eastern Wu (Three Kingdoms)"
+category: "Porcelain"
+museum: "National Museum of China"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1955 from Tomb 4 at Zhaoshigang, Guanghuamen, Nanjing, Jiangsu"
-tags: ["Porcelain", "Three Kingdoms Wu", "Forbidden from Export"]
+tags: ["Porcelain","Three Kingdoms Wu","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "National Museum of China collection note on the celadon tiger vessel", "Cultural Tourism China feature on the tiger vessel with Chiwu date", "People's Daily Online article on ceramics forbidden from exhibition abroad", "The Paper reprint of the tiger vessel feature"]

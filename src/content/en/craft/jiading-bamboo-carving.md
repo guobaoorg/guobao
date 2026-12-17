@@ -1,15 +1,15 @@
 ---
 id: jiading-bamboo-carving
 name: "Jiading Bamboo Carving"
-category: "传统美术"
-subCategory: "竹刻"
+category: "Traditional Fine Arts"
+subCategory: "Bamboo Carving"
 level: "National"
-batch: "第一批"
-origin: "上海嘉定"
+batch: "First Batch"
+origin: "Jiading, Shanghai"
 province: shanghai
-provinceName: "上海市"
+provinceName: "Shanghai"
 inheritor: ""
-tags: ["传统美术", "竹刻", "National ICH"]
+tags: ["Traditional Fine Arts","Bamboo Carving","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Jiading bamboo carving", "Shanghai Municipal Administration of Culture and Tourism archive of Jiading bamboo carving", "Shanghai Museum collection notes on Jiading bamboo carving", "Jiading Museum study of Jiading bamboo carving art", "Wang Shixiang, Art of Bamboo Carving"]

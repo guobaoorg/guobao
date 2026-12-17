@@ -1,16 +1,16 @@
 ---
 id: minju-opera
-name: "闽剧"
+name: "Min Opera"
 nameEn: "Min Opera"
-category: "传统戏剧"
-subCategory: "戏曲"
-level: "国家级"
-batch: "第一批"
-origin: "福建福州"
+category: "Traditional Opera"
+subCategory: "Opera"
+level: "National"
+batch: "First Batch"
+origin: "Fuzhou, Fujian"
 province: fujian
-provinceName: "福建省"
+provinceName: "Fujian"
 inheritor: ""
-tags: ["传统戏剧", "戏曲", "国家级非遗"]
+tags: ["Traditional Opera","Opera","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《闽剧》","福建省文化和旅游厅《闽剧》","福建福州文化馆《闽剧传承资料》"]

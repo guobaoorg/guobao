@@ -1,16 +1,16 @@
 ---
 id: luju-anhui-opera
-name: "庐剧"
+name: "Lu Opera of Anhui"
 nameEn: "Lu Opera of Anhui"
-category: "传统戏剧"
-subCategory: "戏曲"
-level: "国家级"
-batch: "第一批"
-origin: "安徽"
+category: "Traditional Opera"
+subCategory: "Opera"
+level: "National"
+batch: "First Batch"
+origin: "Anhui"
 province: anhui
-provinceName: "安徽省"
+provinceName: "Anhui"
 inheritor: ""
-tags: ["传统戏剧", "戏曲", "国家级非遗"]
+tags: ["Traditional Opera","Opera","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《庐剧》","安徽省文化和旅游厅《庐剧》","安徽文化馆《庐剧传承资料》"]

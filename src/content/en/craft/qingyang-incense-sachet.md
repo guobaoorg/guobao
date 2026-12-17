@@ -1,15 +1,15 @@
 ---
 id: qingyang-incense-sachet
 name: "Qingyang Incense Sachet Embroidery"
-category: "传统美术"
-subCategory: "刺绣"
+category: "Traditional Fine Arts"
+subCategory: "Embroidery"
 level: "National"
-batch: "第一批"
-origin: "甘肃庆阳"
+batch: "First Batch"
+origin: "Qingyang, Gansu"
 province: gansu
-provinceName: "甘肃省"
+provinceName: "Gansu"
 inheritor: ""
-tags: ["传统美术", "刺绣", "National ICH"]
+tags: ["Traditional Fine Arts","Embroidery","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Qingyang incense sachet embroidery", "Gansu Provincial Department of Culture and Tourism archive of Qingyang incense sachets", "Qingyang cultural centre materials on Qingyang sachets", "Gansu People's Publishing House, Qingyang Incense Sachet Embroidery", "Gansu Intangible Cultural Heritage Protection Centre study of Qingyang sachets"]

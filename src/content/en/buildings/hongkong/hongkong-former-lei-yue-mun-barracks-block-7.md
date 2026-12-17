@@ -7,7 +7,7 @@ city: Dong District
 district: Dong District
 category: Medical Architecture
 era: '1892'
-batch: 1992年首次列级，2009年12月18日确定
+batch: "First listed 1992; confirmed 18 December 2009"
 tags:
   - Medicine
   - Colonial Architecture

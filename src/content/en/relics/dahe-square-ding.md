@@ -3,13 +3,13 @@ id: dahe-square-ding
 name: "Dahe Square Ding of the Shang Dynasty"
 era: "Shang"
 category: "Bronze"
-museum: "湖南博物院"
+museum: "Hunan Museum"
 province: hunan
-provinceName: "湖南省"
+provinceName: "Hunan"
 batch: 3
 protection: "Grade I"
 excavation: "Unearthed in 1959 in Ningxiang, Hunan"
-tags: ["Bronze", "Shang", "Forbidden from Export"]
+tags: ["Bronze","Shang","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["National Cultural Heritage Administration, 'Third Batch of Cultural Relics Prohibited from Overseas Exhibition' (2013)", "Hunan Museum, 'Dahe Human-face Square Ding' collection page"]

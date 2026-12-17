@@ -3,13 +3,13 @@ id: li-gui-food-vessel
 name: "Li Gui Food Vessel"
 era: "Western Zhou"
 category: "Bronze"
-museum: "中国国家博物馆"
+museum: "National Museum of China"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 batch: 1
 protection: "Grade I"
 excavation: "Unearthed in 1976 at Lingkou, Lintong, Shaanxi"
-tags: ["Bronze", "Western Zhou", "Forbidden from Export"]
+tags: ["Bronze","Western Zhou","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["National Cultural Heritage Administration, 'First Batch of Cultural Relics Prohibited from Overseas Exhibition' (2002)", "National Museum of China, 'Li Gui' collection page", "Xia-Shang-Zhou Chronology Project, Report on the 1996-2000 Phase Results"]

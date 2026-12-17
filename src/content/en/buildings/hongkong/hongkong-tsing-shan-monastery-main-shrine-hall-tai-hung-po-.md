@@ -7,7 +7,7 @@ city: Tunmen District
 district: Tunmen District
 category: Residential Architecture
 era: Early 1920s
-batch: 1999年首次列级，2009年12月18日确认
+batch: "First listed 1999; confirmed 18 December 2009"
 tags:
   - Arcade Buildings
   - Brick and Wood Structure

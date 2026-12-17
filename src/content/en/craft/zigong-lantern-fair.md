@@ -1,16 +1,16 @@
 ---
 id: zigong-lantern-fair
-name: "自贡灯会"
+name: "Zigong Lantern Fair"
 nameEn: "Zigong Lantern Fair"
-category: "民俗"
-subCategory: "节庆"
-level: "国家级"
-batch: "第一批"
-origin: "四川自贡"
+category: "Folk Customs"
+subCategory: "Festivals"
+level: "National"
+batch: "First Batch"
+origin: "Zigong, Sichuan"
 province: sichuan
-provinceName: "四川省"
+provinceName: "Sichuan"
 inheritor: ""
-tags: ["民俗", "节庆", "国家级非遗"]
+tags: ["Folk Customs","Festivals","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《自贡灯会》","四川省文化和旅游厅《自贡灯会》","四川自贡文化馆《自贡灯会传承资料》"]

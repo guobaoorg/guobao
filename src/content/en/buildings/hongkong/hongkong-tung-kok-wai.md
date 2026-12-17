@@ -7,7 +7,7 @@ city: Bei District
 district: Bei District
 category: Religious Architecture
 era: '1926'
-batch: 2011年10月24日确认
+batch: "Confirmed 24 October 2011"
 tags:
   - Church
   - Sino-Western Fusion

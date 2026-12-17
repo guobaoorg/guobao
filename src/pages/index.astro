@@ -46,7 +46,7 @@ const natureEntries = await getCollection((lang === 'zh' ? 'nature-zh' : 'nature
 const craftEntries = await getCollection((lang === 'zh' ? 'craft-zh' : 'craft-en') as any);
 
 const homeMapData = {
-  buildings: buildingEntries.map((e: any) => ({ id: e.data.id, name: e.data.name, nameEn: e.data.name, era: e.data.era, category: e.data.category, province: e.data.province })),
+  buildings: buildingEntries.map((e: any) => ({ id: e.data.id, name: e.data.name, nameEn: e.data.nameEn || e.data.name, t: e.data.category, g: e.data.tags || [], era: e.data.era, category: e.data.category, province: e.data.province })),
   relics: relicsEntries.map((e: any) => ({ id: e.data.id, name: e.data.name, nameEn: e.data.nameEn || e.data.name, category: e.data.category })),
   nature: natureEntries.map((e: any) => ({ id: e.data.id, name: e.data.name, nameEn: e.data.nameEn || e.data.name, category: e.data.category })),
   craft: craftEntries.map((e: any) => ({ id: e.data.id, name: e.data.name, nameEn: e.data.name, category: e.data.category })),
@@ -243,7 +243,7 @@ const homeMapData = {
   .hero__actions { display: flex; gap: 0.625rem; justify-content: center; flex-wrap: wrap; margin-bottom: 1.5rem; }
   .hero__btn { display: inline-flex; align-items: center; gap: 0.375rem; padding: 0.5rem 1.25rem; border: 1px solid var(--border-color); border-radius: var(--radius-full); color: var(--text-secondary); font-size: 0.875rem; background: var(--bg-card); transition: var(--transition-fast); }
   .hero__btn:hover { border-color: var(--accent-color); color: var(--accent-color); }
-  .hero__btn--primary { background: var(--accent-color); border-color: var(--accent-color); color: #fff; }
+  .hero__btn--primary { background: var(--accent-color); border-color: var(--accent-color); color: var(--accent-contrast); }
   .hero__btn--primary:hover { background: var(--accent-hover); border-color: var(--accent-hover); color: #fff; }
   .hero__stats { display: flex; gap: 2rem; justify-content: center; flex-wrap: wrap; }
   .hero__stat { display: flex; flex-direction: column; align-items: center; }

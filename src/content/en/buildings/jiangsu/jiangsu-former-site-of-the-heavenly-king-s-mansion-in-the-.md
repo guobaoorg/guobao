@@ -6,7 +6,7 @@ provinceName: Jiangsu Province
 city: Nanjing City
 district: Qinhuai District
 category: Important Modern Historical Sites and Representative Buildings
-era: 1853至1864
+era: "1853–1864"
 batch: The Second Batch
 tags:
   - Revolutionary Site

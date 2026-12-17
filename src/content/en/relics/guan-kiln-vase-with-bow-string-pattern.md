@@ -1,15 +1,15 @@
 ---
 id: guan-kiln-vase-with-bow-string-pattern
 name: "Northern Song Guan Kiln Vase with Bow-string Pattern"
-era: "北宋"
-category: "瓷器"
-museum: "故宫博物院"
+era: "Northern Song"
+category: "Porcelain"
+museum: "Palace Museum"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 batch: 3
 protection: "Grade I"
 excavation: ""
-tags: ["Porcelain", "Northern Song", "Forbidden from Export"]
+tags: ["Porcelain","Northern Song","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Palace Museum collection note on the Guan kiln powder-blue vase with bow-string bands", "People's Daily Online article on ceramics forbidden from exhibition abroad", "People's Daily Online feature on Palace Museum imperial porcelain", "China Porcelain Network feature on Guan kiln porcelain in the Palace Museum"]

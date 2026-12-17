@@ -1,16 +1,16 @@
 ---
 id: mazu-ceremony
-name: "妈祖祭典"
+name: "Mazu Ceremony"
 nameEn: "Mazu Ceremony"
-category: "民俗"
-subCategory: "祭典"
-level: "国家级"
-batch: "第一批"
-origin: "福建莆田"
+category: "Folk Customs"
+subCategory: "Rituals & Ceremonies"
+level: "National"
+batch: "First Batch"
+origin: "Putian, Fujian"
 province: fujian
-provinceName: "福建省"
+provinceName: "Fujian"
 inheritor: ""
-tags: ["民俗", "祭典", "国家级非遗"]
+tags: ["Folk Customs","Rituals & Ceremonies","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《妈祖祭典》","福建省文化和旅游厅《妈祖祭典》","福建莆田文化馆《妈祖祭典传承资料》"]

@@ -3,13 +3,13 @@ id: warring-states-bamboo-slip
 name: "Warring States Bamboo Slip"
 era: "Warring States"
 category: "Bamboo & Silk Manuscript"
-museum: "清华大学"
+museum: "Tsinghua University"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 batch: 3
 protection: "Grade I"
 excavation: ""
-tags: ["Bamboo & Silk Manuscript", "Warring States", "Forbidden from Export"]
+tags: ["Bamboo & Silk Manuscript","Warring States","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Tsinghua University Center for Research and Conservation of Excavated Texts, first volume of the Tsinghua bamboo manuscripts", "Tsinghua University News feature on the Tsinghua bamboo slips", "China News Service report on the acquisition of the Tsinghua bamboo slips", "Beijing Normal University research note on the Jinteng chapter of the Tsinghua slips"]

@@ -1,15 +1,15 @@
 ---
 id: quyang-stone-carving
 name: "Quyang Stone Carving"
-category: "传统美术"
-subCategory: "石雕"
+category: "Traditional Fine Arts"
+subCategory: "Stone Carving"
 level: "National"
-batch: "第一批"
-origin: "河北保定"
+batch: "First Batch"
+origin: "Baoding, Hebei"
 province: hebei
-provinceName: "河北省"
+provinceName: "Hebei"
 inheritor: ""
-tags: ["传统美术", "石雕", "National ICH"]
+tags: ["Traditional Fine Arts","Stone Carving","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Quyang stone carving", "Hebei Provincial Department of Culture and Tourism archive of Quyang stone carving", "Quyang County cultural centre materials on Quyang stone carving", "Hebei Fine Arts Publishing House, Quyang Stone Carving", "Hebei University study of Quyang stone carving"]

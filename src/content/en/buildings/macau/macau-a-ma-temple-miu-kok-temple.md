@@ -7,7 +7,7 @@ city: Peninsula
 district: Peninsula
 category: Monument
 era: 16th Century
-batch: 1992年法令
+batch: "1992 Ordinance"
 tags:
   - Celebrity Former Residence
   - Colonial Architecture

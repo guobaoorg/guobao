@@ -1,15 +1,15 @@
 ---
 id: hu-brush-making
 name: "Hu Brush Making"
-category: "传统技艺"
-subCategory: "文房四宝"
+category: "Traditional Craft"
+subCategory: "Four Treasures of the Study"
 level: "National"
-batch: "第一批"
-origin: "浙江湖州"
+batch: "First Batch"
+origin: "Huzhou, Zhejiang"
 province: zhejiang
-provinceName: "浙江省"
+provinceName: "Zhejiang"
 inheritor: ""
-tags: ["传统技艺", "文房四宝", "National ICH"]
+tags: ["Traditional Craft","Four Treasures of the Study","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Hu brush making", "Zhejiang Provincial Department of Culture and Tourism overview of Huzhou Hu brushes", "Huzhou Municipal People's Government account of the Hu brush capital", "Huzhou Museum exhibition on Hu brush history and craft", "Shanlian Hu Brush Factory record of brush-making processes"]

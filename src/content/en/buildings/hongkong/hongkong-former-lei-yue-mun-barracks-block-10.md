@@ -7,7 +7,7 @@ city: Dong District
 district: Dong District
 category: Medical Architecture
 era: 1903 to 1907
-batch: 2009年12月18日确认
+batch: "Confirmed 18 December 2009"
 tags:
   - Brick and Stone Structure
   - Colonial Architecture

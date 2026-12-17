@@ -3,13 +3,13 @@ id: golden-snouted-monkey
 name: "Golden Snub-nosed Monkey"
 nameEn: "Golden Snub-nosed Monkey"
 scientificName: "Rhinopithecus roxellana"
-category: "哺乳动物"
-protection: "国家一级"
-iucn: "濒危(EN)"
-distribution: "四川、陕西、甘肃、湖北"
+category: "Mammals"
+protection: "National Class I Protected"
+iucn: "Endangered (EN)"
+distribution: "Sichuan, Shaanxi, Gansu, Hubei"
 province: sichuan
-provinceName: "四川省"
-tags: ["哺乳动物", "国宝自然", "National Nature"]
+provinceName: "Sichuan"
+tags: ["Mammals","Nature Treasure","National Nature"]
 confidence: "high"
 contentStatus: published
 sources: ["National Forestry and Grassland Administration materials on golden snub-nosed monkey protection", "Sichuan Forestry and Grassland Bureau on habitat protection of the golden snub-nosed monkey", "IUCN Red List assessment of Rhinopithecus roxellana", "Shaanxi Forestry Bureau study of Qinling golden snub-nosed monkeys", "Institute of Zoology, Chinese Academy of Sciences, Primates of China"]

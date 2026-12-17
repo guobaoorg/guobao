@@ -1,15 +1,15 @@
 ---
 id: kunqu-opera
 name: "Kunqu Opera"
-category: "传统戏剧"
-subCategory: "戏曲"
+category: "Traditional Opera"
+subCategory: "Opera"
 level: "National"
-batch: "第一批"
-origin: "江苏昆山"
+batch: "First Batch"
+origin: "Kunshan, Jiangsu"
 province: jiangsu
-provinceName: "江苏省"
+provinceName: "Jiangsu"
 inheritor: ""
-tags: ["传统戏剧", "戏曲", "National ICH"]
+tags: ["Traditional Opera","Opera","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Kunqu opera", "Jiangsu Provincial Department of Culture and Tourism overview of Kunqu opera", "Jiangsu Kunqu Theatre collection of traditional plays", "Suzhou Kunqu Theatre record of Kunqu performance art", "UNESCO Masterpieces of the Oral and Intangible Heritage of Humanity: Kunqu opera"]

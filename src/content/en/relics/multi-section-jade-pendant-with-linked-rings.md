@@ -1,15 +1,15 @@
 ---
 id: multi-section-jade-pendant-with-linked-rings
 name: "Warring States Multi-section Jade Pendant with Linked Rings"
-era: "战国"
-category: "玉器"
-museum: "湖北省博物馆"
+era: "Warring States"
+category: "Jade"
+museum: "Hubei Provincial Museum"
 province: hubei
-provinceName: "湖北省"
+provinceName: "Hubei"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1978 from the tomb of Marquis Yi of Zeng at Leigudun, Suizhou, Hubei"
-tags: ["Jade", "Warring States", "Tomb of Marquis Yi of Zeng", "Openwork Rings", "Forbidden from Export"]
+tags: ["Jade","Warring States","Tomb of Marquis Yi of Zeng","Openwork Rings","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "People's Daily Online article on Hubei's third-batch export-forbidden relics", "CCTV News cultural calendar feature on the sixteen-section dragon and phoenix jade pendant", "Sina Collector report on Hubei's relics in the third batch forbidden from export", "Journal of Gems and Gemmology article on openwork ring jade of the pre-Qin period"]

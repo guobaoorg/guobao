@@ -1,16 +1,16 @@
 ---
 id: xibe-embroidery
-name: "锡伯族刺绣"
+name: "Xibe Embroidery"
 nameEn: "Xibe Embroidery"
-category: "传统技艺"
-subCategory: "刺绣"
-level: "国家级"
-batch: "第三批"
-origin: "新疆伊犁"
+category: "Traditional Craft"
+subCategory: "Embroidery"
+level: "National"
+batch: "Third Batch"
+origin: "Ili, Xinjiang"
 province: xinjiang
-provinceName: "新疆维吾尔自治区"
+provinceName: "Xinjiang"
 inheritor: ""
-tags: ["传统技艺", "刺绣", "国家级非遗"]
+tags: ["Traditional Craft","Embroidery","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《锡伯族刺绣》","新疆维吾尔自治区文化和旅游厅《锡伯族刺绣》","新疆伊犁文化馆《锡伯族刺绣传承资料》"]

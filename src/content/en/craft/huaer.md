@@ -1,15 +1,15 @@
 ---
 id: huaer
 name: "Hua'er"
-category: "传统音乐"
-subCategory: "民歌"
+category: "Traditional Music"
+subCategory: "Folk Songs"
 level: "National"
-batch: "第一批"
-origin: "甘肃/青海/宁夏"
+batch: "First Batch"
+origin: "Gansu / Qinghai / Ningxia"
 province: gansu
-provinceName: "甘肃省"
+provinceName: "Gansu"
 inheritor: ""
-tags: ["传统音乐", "民歌", "National ICH"]
+tags: ["Traditional Music","Folk Songs","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Hua'er", "Gansu Provincial Department of Culture and Tourism archive of Hua'er", "Qinghai Provincial Department of Culture and Tourism archive of Hua'er", "China Folk Literature and Art Association study of Hua'er", "UNESCO Representative List of the Intangible Cultural Heritage of Humanity: Hua'er"]

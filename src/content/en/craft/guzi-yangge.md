@@ -1,16 +1,16 @@
 ---
 id: guzi-yangge
-name: "鼓子秧歌"
+name: "Guzi Yangge"
 nameEn: "Guzi Yangge"
-category: "传统舞蹈"
-subCategory: "秧歌"
-level: "国家级"
-batch: "第一批"
-origin: "山东商河"
+category: "Traditional Dance"
+subCategory: "Yangge"
+level: "National"
+batch: "First Batch"
+origin: "Shanghe, Shandong"
 province: shandong
-provinceName: "山东省"
+provinceName: "Shandong"
 inheritor: ""
-tags: ["传统舞蹈", "秧歌", "国家级非遗"]
+tags: ["Traditional Dance","Yangge","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《鼓子秧歌》","山东省文化和旅游厅《鼓子秧歌》","山东商河文化馆《鼓子秧歌传承资料》"]

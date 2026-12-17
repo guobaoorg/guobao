@@ -3,13 +3,13 @@ id: tibetan-antelope
 name: "Tibetan Antelope"
 nameEn: "Tibetan Antelope"
 scientificName: "Pantholops hodgsonii"
-category: "哺乳动物"
-protection: "国家一级"
-iucn: "近危(NT)"
-distribution: "青海、西藏、新疆"
+category: "Mammals"
+protection: "National Class I Protected"
+iucn: "Near Threatened (NT)"
+distribution: "Qinghai, Tibet, Xinjiang"
 province: qinghai
-provinceName: "青海省"
-tags: ["Mammal", "Nature Treasure", "National Park"]
+provinceName: "Qinghai"
+tags: ["Mammal","Nature Treasure","National Park"]
 confidence: "high"
 contentStatus: published
 sources: ["National Forestry and Grassland Administration feature on the Tibetan antelope", "Sanjiangyuan National Park Administration note on antelope migration and calving", "IUCN Red List assessment for Pantholops hodgsonii", "Xinhua report on the calving grounds of Hoh Xil", "China Wildlife Conservation Association review of thirty years of Tibetan antelope protection"]

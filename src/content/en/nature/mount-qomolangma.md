@@ -3,12 +3,12 @@ id: mount-qomolangma
 name: "Mount Qomolangma"
 nameEn: "Mount Qomolangma"
 scientificName: "World Natural Heritage"
-category: "世界自然遗产"
-distribution: "西藏自治区"
+category: "World Natural Heritage"
+distribution: "Tibet"
 province: xizang
-provinceName: "西藏自治区"
-protection: "世界自然遗产"
-tags: ["World Natural Heritage", "Nature Treasure"]
+provinceName: "Tibet"
+protection: "World Natural Heritage"
+tags: ["World Natural Heritage","Nature Treasure"]
 confidence: "high"
 contentStatus: published
 sources: ["Xizang Autonomous Region Forestry and Grassland Bureau overview of the Qomolangma National Nature Reserve", "Shigatse Municipal Government account of ecological protection and climbing management around Qomolangma", "Institute of Tibetan Plateau Research, Chinese Academy of Sciences study of height measurement and glacier monitoring at Qomolangma", "Ministry of Natural Resources bulletin on the 2020 Qomolangma height survey", "Tingri County Government description of the Qomolangma protected area"]

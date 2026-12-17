@@ -1,16 +1,16 @@
 ---
 id: huangshan-maofeng-tea
-name: "黄山毛峰制作技艺"
+name: "Huangshan Maofeng Tea Making"
 nameEn: "Huangshan Maofeng Tea Making"
-category: "传统技艺"
-subCategory: "制茶"
-level: "国家级"
-batch: "第二批"
-origin: "安徽黄山"
+category: "Traditional Craft"
+subCategory: "Tea Making"
+level: "National"
+batch: "Second Batch"
+origin: "Huangshan, Anhui"
 province: anhui
-provinceName: "安徽省"
+provinceName: "Anhui"
 inheritor: ""
-tags: ["传统技艺", "制茶", "国家级非遗"]
+tags: ["Traditional Craft","Tea Making","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《黄山毛峰制作技艺》","安徽省文化和旅游厅《黄山毛峰制作技艺》","安徽黄山文化馆《黄山毛峰制作技艺传承资料》"]

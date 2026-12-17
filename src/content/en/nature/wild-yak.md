@@ -3,13 +3,13 @@ id: wild-yak
 name: "Wild Yak"
 nameEn: "Wild Yak"
 scientificName: "Bos mutus"
-category: "哺乳动物"
-protection: "国家一级"
-iucn: "易危(VU)"
-distribution: "青海、西藏、新疆、四川、甘肃"
+category: "Mammals"
+protection: "National Class I Protected"
+iucn: "Vulnerable (VU)"
+distribution: "Qinghai, Tibet, Xinjiang, Sichuan, Gansu"
 province: qinghai
-provinceName: "青海省"
-tags: ["哺乳动物", "国宝自然", "National Nature"]
+provinceName: "Qinghai"
+tags: ["Mammals","Nature Treasure","National Nature"]
 confidence: "high"
 contentStatus: published
 sources: ["National Forestry and Grassland Administration materials on wild yak protection", "Qinghai Forestry and Grassland Bureau survey of wild yak populations", "IUCN Red List assessment of Bos mutus", "Hoh Xil National Nature Reserve monitoring of wild yak", "Sanjiangyuan National Park habitat protection for wild yak"]

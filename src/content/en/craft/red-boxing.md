@@ -1,16 +1,16 @@
 ---
 id: red-boxing
-name: "红拳"
+name: "Hong Quan"
 nameEn: "Hong Quan"
-category: "传统体育、游艺与杂技"
-subCategory: "武术"
-level: "国家级"
-batch: "第二批"
-origin: "陕西"
+category: "Traditional Sports, Games & Acrobatics"
+subCategory: "Martial Arts"
+level: "National"
+batch: "Second Batch"
+origin: "Shaanxi"
 province: shaanxi
-provinceName: "陕西省"
+provinceName: "Shaanxi"
 inheritor: ""
-tags: ["传统体育、游艺与杂技", "武术", "国家级非遗"]
+tags: ["Traditional Sports, Games & Acrobatics","Martial Arts","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《红拳》","陕西省文化和旅游厅《红拳》","陕西文化馆《红拳传承资料》"]

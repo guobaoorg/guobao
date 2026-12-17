@@ -3,13 +3,13 @@ id: mural-of-lou-rui-s-procession
 name: "Mural of Lou Rui's Procession"
 era: "Northern Qi"
 category: "Mural"
-museum: "山西省考古研究所"
+museum: "Shanxi Provincial Institute of Archaeology"
 province: shanxi
-provinceName: "山西省"
+provinceName: "Shanxi"
 batch: 1
 protection: "Grade I"
 excavation: "Unearthed from 1979 to 1981 from the tomb of Lou Rui at Wangguocun, Taiyuan, Shanxi"
-tags: ["Mural", "Northern Qi", "Forbidden from Export"]
+tags: ["Mural","Northern Qi","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["National Cultural Heritage Administration, 'First Batch of Cultural Relics Prohibited from Overseas Exhibition' (2002)", "Shanxi Institute of Archaeology, excavation report on the Northern Qi tomb of Lou Rui", "Taiyuan Institute of Cultural Relics and Archaeology, conservation studies of the Lou Rui mural"]

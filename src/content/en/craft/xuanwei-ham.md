@@ -1,16 +1,16 @@
 ---
 id: xuanwei-ham
-name: "宣威火腿制作技艺"
+name: "Xuanwei Ham Making"
 nameEn: "Xuanwei Ham Making"
-category: "传统技艺"
-subCategory: "腌腊"
-level: "国家级"
-batch: "第二批"
-origin: "云南曲靖"
+category: "Traditional Craft"
+subCategory: "Cured Meats"
+level: "National"
+batch: "Second Batch"
+origin: "Qujing, Yunnan"
 province: yunnan
-provinceName: "云南省"
+provinceName: "Yunnan"
 inheritor: ""
-tags: ["传统技艺", "腌腊", "国家级非遗"]
+tags: ["Traditional Craft","Cured Meats","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《宣威火腿制作技艺》","云南省文化和旅游厅《宣威火腿制作技艺》","云南曲靖文化馆《宣威火腿制作技艺传承资料》"]

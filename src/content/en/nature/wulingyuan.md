@@ -3,12 +3,12 @@ id: wulingyuan
 name: "Wulingyuan"
 nameEn: "Wulingyuan"
 scientificName: "World Natural Heritage"
-category: "世界自然遗产"
-distribution: "湖南省"
+category: "World Natural Heritage"
+distribution: "Hunan"
 province: hunan
-provinceName: "湖南省"
-protection: "世界自然遗产"
-tags: ["World Natural Heritage", "Nature Treasure"]
+provinceName: "Hunan"
+protection: "World Natural Heritage"
+tags: ["World Natural Heritage","Nature Treasure"]
 confidence: "high"
 contentStatus: published
 sources: ["UNESCO World Heritage Centre description of the Wulingyuan Scenic and Historic Interest Area", "Zhangjiajie Municipal Government report on protection of the Wulingyuan World Heritage site", "Hunan Provincial Forestry Bureau note on the Wulingyuan Nature Reserve", "Zhangjiajie National Forest Park Administration overview of the park", "Hunan Bureau of Geology and Mineral Resources study of the quartz sandstone pinnacle landforms of Wulingyuan"]

@@ -3,13 +3,13 @@ id: he-zun-wine-vessel
 name: "He Zun Wine Vessel"
 era: "Early Western Zhou"
 category: "Bronze"
-museum: "宝鸡青铜器博物馆"
+museum: "Baoji Bronze Ware Museum"
 province: shaanxi
-provinceName: "陕西省"
+provinceName: "Shaanxi"
 batch: 1
 protection: "Grade I"
 excavation: "Unearthed in 1963 at Jiacun Town, Baoji, Shaanxi"
-tags: ["Bronze", "Early Western Zhou", "Forbidden from Export"]
+tags: ["Bronze","Early Western Zhou","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["National Cultural Heritage Administration, 'First Batch of Cultural Relics Prohibited from Overseas Exhibition' (2002)", "Baoji Bronze Ware Museum, 'He Zun' collection page", "Wenwu, special issue on the He Zun inscription (1976)"]

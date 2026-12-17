@@ -3,13 +3,13 @@ id: bianzhong-chime-bells-of-marquis-jin-su
 name: "Bianzhong Chime Bells of Marquis Jin Su"
 era: "Western Zhou"
 category: "Bronze"
-museum: "上海博物馆"
+museum: "Shanghai Museum"
 province: shanghai
-provinceName: "上海市"
+provinceName: "Shanghai"
 batch: 1
 protection: "Grade I"
 excavation: "Unearthed in 1992 from Tomb 8, Jin Hou cemetery, Quwo, Shanxi"
-tags: ["Bronze", "Western Zhou", "Forbidden from Export"]
+tags: ["Bronze","Western Zhou","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["National Cultural Heritage Administration, 'First Batch of Cultural Relics Prohibited from Overseas Exhibition' (2002)", "Shanghai Museum, 'Chime Bells of Marquis Jin Su' collection page", "Shanxi Institute of Archaeology, excavation materials from the Jin Hou cemetery at Tianma-Qucun"]

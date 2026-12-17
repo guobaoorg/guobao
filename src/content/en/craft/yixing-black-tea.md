@@ -1,15 +1,15 @@
 ---
 id: yixing-black-tea
 name: "Yixing Black Tea"
-category: "传统技艺"
-subCategory: "制茶"
+category: "Traditional Craft"
+subCategory: "Tea Making"
 level: "National"
-batch: "第二批"
-origin: "江苏宜兴"
+batch: "Second Batch"
+origin: "Yixing, Jiangsu"
 province: jiangsu
-provinceName: "江苏省"
+provinceName: "Jiangsu"
 inheritor: ""
-tags: ["传统技艺", "制茶", "National ICH"]
+tags: ["Traditional Craft","Tea Making","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Yixing black tea processing", "Jiangsu Provincial Department of Culture and Tourism overview of Yangxian tea", "Yixing Municipal People's Government profile of the famous tea town", "Yixing Tea Culture Museum history and craft of Yixing tea", "Department of Tea Science, Nanjing Agricultural University study of Yixing black tea processing"]

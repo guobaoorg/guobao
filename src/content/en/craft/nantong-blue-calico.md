@@ -1,15 +1,15 @@
 ---
 id: nantong-blue-calico
 name: "Nantong Blue Calico Dyeing and Printing"
-category: "传统技艺"
-subCategory: "印染"
+category: "Traditional Craft"
+subCategory: "Dyeing & Printing"
 level: "National"
-batch: "第一批"
-origin: "江苏南通"
+batch: "First Batch"
+origin: "Nantong, Jiangsu"
 province: jiangsu
-provinceName: "江苏省"
+provinceName: "Jiangsu"
 inheritor: ""
-tags: ["传统技艺", "印染", "National ICH"]
+tags: ["Traditional Craft","Dyeing & Printing","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Nantong blue calico dyeing and printing", "Jiangsu Provincial Department of Culture and Tourism archive of Nantong blue calico", "Nantong Blue Calico Museum permanent collection notes", "Wu Yuanxin collection of Chinese blue calico patterns", "Nantong University Blue Calico Art Institute research output"]

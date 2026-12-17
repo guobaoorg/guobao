@@ -1,15 +1,15 @@
 ---
 id: blue-glazed-white-dragon-meiping
 name: "Blue-glazed White Dragon Meiping"
-era: "元"
-category: "瓷器"
-museum: "扬州博物馆"
+era: "Yuan"
+category: "Porcelain"
+museum: "Yangzhou Museum"
 province: jiangsu
-provinceName: "江苏省"
+provinceName: "Jiangsu"
 batch: 3
 protection: "Grade I"
 excavation: "Acquired in 1984 from the Yangzhou Cultural Relics Shop"
-tags: ["Porcelain", "Yuan", "Jingdezhen Kiln", "Sacrificial Blue Glaze", "Forbidden from Export"]
+tags: ["Porcelain","Yuan","Jingdezhen Kiln","Sacrificial Blue Glaze","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Yangzhou Museum collection note on the sacrificial blue-glazed meiping with white dragon", "Yangzhou Daily feature on the dragon treasure of Yangzhou", "The Paper article on the Yuan sacrificial blue-glazed white dragon meiping", "Yangzhou Museum official Weibo feature on the meiping"]

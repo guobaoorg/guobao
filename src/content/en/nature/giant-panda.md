@@ -3,13 +3,13 @@ id: giant-panda
 name: "Giant Panda"
 nameEn: "Giant Panda"
 scientificName: "Ailuropoda melanoleuca"
-category: "哺乳动物"
-protection: "国家一级"
-iucn: "易危(VU)"
-distribution: "四川、陕西、甘肃"
+category: "Mammals"
+protection: "National Class I Protected"
+iucn: "Vulnerable (VU)"
+distribution: "Sichuan, Shaanxi, Gansu"
 province: sichuan
-provinceName: "四川省"
-tags: ["哺乳动物", "Nature Treasure", "National Park"]
+provinceName: "Sichuan"
+tags: ["Mammals","Nature Treasure","National Park"]
 confidence: "high"
 contentStatus: published
 sources: ["National Forestry and Grassland Administration, 'Main Results of the Fourth National Giant Panda Survey (2011-2014)' (2015-03-02)", "National Forestry and Grassland Administration, 'Ten Years Since the Giant Panda Was Downlisted' (2026-09-07)", "IUCN Red List press release, 'Four out of six great apes one step away from extinction' (2016-09-04)", "Sichuan People's Government, 'All Things Grow Together' (2026-06-08)", "National Forestry and Grassland Administration, 'Witness: Five Years of the Giant Panda National Park' (2026-10-21)", "Xinhua, 'Giant Panda National Park' (2024-11-25)", "China News Service, '150th Anniversary of the Scientific Naming of the Giant Panda' (2019-10-16)"]

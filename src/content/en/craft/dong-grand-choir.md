@@ -1,15 +1,15 @@
 ---
 id: dong-grand-choir
 name: "Dong Grand Choir"
-category: "传统音乐"
-subCategory: "民歌"
+category: "Traditional Music"
+subCategory: "Folk Songs"
 level: "National"
-batch: "第一批"
-origin: "贵州侗族"
+batch: "First Batch"
+origin: "Dong communities, Guizhou"
 province: guizhou
-provinceName: "贵州省"
+provinceName: "Guizhou"
 inheritor: ""
-tags: ["传统音乐", "民歌", "National ICH"]
+tags: ["Traditional Music","Folk Songs","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Dong grand song", "Guizhou Provincial Department of Culture and Tourism overview of Dong grand song", "Liping County Cultural Centre record of Dong grand song transmission", "Guizhou Minzu University study of Dong grand song musical form", "UNESCO Representative List of the Intangible Cultural Heritage of Humanity: Kam grand choirs"]

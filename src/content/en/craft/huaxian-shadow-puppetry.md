@@ -1,16 +1,16 @@
 ---
 id: huaxian-shadow-puppetry
-name: "华县皮影戏"
+name: "Huaxian Shadow Puppetry"
 nameEn: "Huaxian Shadow Puppetry"
-category: "传统戏剧"
-subCategory: "皮影"
-level: "国家级"
-batch: "第一批"
-origin: "陕西华县"
+category: "Traditional Opera"
+subCategory: "Shadow Puppetry"
+level: "National"
+batch: "First Batch"
+origin: "Huazhou District (Huaxian), Shaanxi"
 province: shaanxi
-provinceName: "陕西省"
+provinceName: "Shaanxi"
 inheritor: ""
-tags: ["传统戏剧", "皮影", "国家级非遗"]
+tags: ["Traditional Opera","Shadow Puppetry","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《华县皮影戏》","陕西省文化和旅游厅《华县皮影戏》","陕西华县文化馆《华县皮影戏传承资料》"]

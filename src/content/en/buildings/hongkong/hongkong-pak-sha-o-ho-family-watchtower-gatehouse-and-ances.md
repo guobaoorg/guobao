@@ -7,7 +7,7 @@ city: Dabu District
 district: Dabu District
 category: Religious Architecture
 era: '1915'
-batch: 1990年首次列级，2010年5月17日确认
+batch: "First listed 1990; confirmed 17 May 2010"
 tags:
   - Islamic Architecture
 contentStatus: published

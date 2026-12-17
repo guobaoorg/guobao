@@ -1,15 +1,15 @@
 ---
 id: hui-opera
 name: "Hui Opera"
-category: "传统戏剧"
-subCategory: "地方戏曲"
-level: "国家级"
-batch: "第一批"
-origin: "安徽徽州、安庆"
+category: "Traditional Opera"
+subCategory: "Regional Opera"
+level: "National"
+batch: "First Batch"
+origin: "Huizhou and Anqing, Anhui"
 province: anhui
-provinceName: "安徽省"
+provinceName: "Anhui"
 inheritor: ""
-tags: ["传统戏剧", "地方戏曲", "National ICH"]
+tags: ["Traditional Opera","Regional Opera","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network introduction to Hui Opera", "Anhui Culture and Tourism Department materials on Hui Opera", "Anhui Hui and Peking Opera Theatre classic repertoire", "Anqing Local Chronicles Office opera historical materials", "Anhui Arts Research Institute study of Hui Opera vocal styles and performance"]

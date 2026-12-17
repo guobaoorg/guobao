@@ -1,16 +1,16 @@
 ---
 id: anxi-tieguanyin
-name: "安溪铁观音制作技艺"
+name: "Anxi Tieguanyin Tea Processing"
 nameEn: "Anxi Tieguanyin Tea Processing"
-category: "传统技艺"
-subCategory: "制茶"
-level: "国家级"
-batch: "第二批"
-origin: "福建安溪"
+category: "Traditional Craft"
+subCategory: "Tea Making"
+level: "National"
+batch: "Second Batch"
+origin: "Anxi, Fujian"
 province: fujian
-provinceName: "福建省"
+provinceName: "Fujian"
 inheritor: ""
-tags: ["传统技艺", "制茶", "国家级非遗"]
+tags: ["Traditional Craft","Tea Making","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《乌龙茶制作技艺（铁观音制作技艺）》","安溪县文化体育和旅游局《安溪铁观音制作技艺》","福建省非物质文化遗产保护中心《安溪茶史》"]

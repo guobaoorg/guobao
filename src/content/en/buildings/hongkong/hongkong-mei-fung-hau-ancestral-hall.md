@@ -7,7 +7,7 @@ city: Bei District
 district: Bei District
 category: Residential Architecture
 era: '1911'
-batch: 2009年12月18日确认
+batch: "Confirmed 18 December 2009"
 tags:
   - Colonial Architecture
 contentStatus: published

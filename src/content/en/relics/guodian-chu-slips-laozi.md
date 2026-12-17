@@ -3,13 +3,13 @@ id: guodian-chu-slips-laozi
 name: "Guodian Chu Slips Laozi"
 era: "Warring States"
 category: "Bamboo & Silk Manuscript"
-museum: "荆门市博物馆"
+museum: "Jingmen Museum"
 province: hubei
-provinceName: "湖北省"
+provinceName: "Hubei"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1993 from Tomb 1 at Guodian, Jingmen, Hubei"
-tags: ["Bamboo & Silk Manuscript", "Warring States", "Forbidden from Export"]
+tags: ["Bamboo & Silk Manuscript","Warring States","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Jingmen Museum notes on the Guodian Chu tomb bamboo slips", "Guangming Online article on the international value of the Guodian Laozi", "Annotated transcription of the Guodian Chu tomb bamboo slips", "Jingzhou Museum excavation report on Guodian Tomb 1"]

@@ -7,7 +7,7 @@ city: Dong District
 district: Dong District
 category: Industrial Architecture
 era: '1892'
-batch: 2009年12月18日确认
+batch: "Confirmed 18 December 2009"
 tags:
   - Industrial Heritage
   - Brick and Stone Structure

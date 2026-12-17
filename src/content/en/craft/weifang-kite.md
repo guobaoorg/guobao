@@ -1,16 +1,16 @@
 ---
 id: weifang-kite
-name: "潍坊风筝"
+name: "Weifang Kite Making"
 nameEn: "Weifang Kite Making"
-category: "传统技艺"
-subCategory: "风筝制作"
-level: "国家级"
-batch: "第一批"
-origin: "山东潍坊"
+category: "Traditional Craft"
+subCategory: "Kite Making"
+level: "National"
+batch: "First Batch"
+origin: "Weifang, Shandong"
 province: shandong
-provinceName: "山东省"
+provinceName: "Shandong"
 inheritor: ""
-tags: ["传统技艺", "风筝制作", "国家级非遗"]
+tags: ["Traditional Craft","Kite Making","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《风筝制作技艺（潍坊风筝）》","潍坊市文化和旅游局《潍坊风筝艺术》","山东省非物质文化遗产保护中心《潍坊风筝传承谱系》"]

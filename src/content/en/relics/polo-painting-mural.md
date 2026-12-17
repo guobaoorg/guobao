@@ -3,13 +3,13 @@ id: polo-painting-mural
 name: "Polo Painting mural"
 era: "Tang Dynasty"
 category: "Mural"
-museum: "陕西历史博物馆"
+museum: "Shaanxi History Museum"
 province: shaanxi
-provinceName: "陕西省"
+provinceName: "Shaanxi"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1971 from the west wall of the tomb passage of Crown Prince Zhanghuai (Li Xian), Qian County, Shaanxi"
-tags: ["Mural", "Tang Dynasty", "Forbidden from Export"]
+tags: ["Mural","Tang Dynasty","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Shaanxi Cultural Heritage Bureau notes on the Polo Painting mural", "Shaanxi History Museum exhibition of eighteen national treasures", "People's Daily Online article on Tang sports shown in cultural relics", "Shaanxi Provincial Library Silk Road resource on the polo mural"]

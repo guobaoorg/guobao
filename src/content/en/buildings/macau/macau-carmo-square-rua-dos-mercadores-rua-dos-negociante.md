@@ -7,7 +7,7 @@ city: Taipa
 district: Taipa
 category: Architectural Complex
 era: Republic of China (1960s)
-batch: 1992年法令
+batch: "1992 Ordinance"
 tags:
   - Medicine
   - Modernist Architecture

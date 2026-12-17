@@ -1,16 +1,16 @@
 ---
 id: humei-mongol
-name: "呼麦"
+name: "Mongol Khoomei"
 nameEn: "Mongol Khoomei"
-category: "传统音乐"
-subCategory: "民歌"
-level: "国家级"
-batch: "第一批"
-origin: "内蒙古"
+category: "Traditional Music"
+subCategory: "Folk Songs"
+level: "National"
+batch: "First Batch"
+origin: "Inner Mongolia"
 province: neimenggu
-provinceName: "内蒙古自治区"
+provinceName: "Inner Mongolia"
 inheritor: ""
-tags: ["传统音乐", "民歌", "国家级非遗"]
+tags: ["Traditional Music","Folk Songs","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《呼麦》","内蒙古自治区文化和旅游厅《呼麦》","内蒙古文化馆《呼麦传承资料》"]

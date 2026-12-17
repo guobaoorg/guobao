@@ -3,13 +3,13 @@ id: przewalski-s-gazelle
 name: "Przewalski's Gazelle"
 nameEn: "Przewalski's Gazelle"
 scientificName: "Procapra przewalskii"
-category: "哺乳动物"
-protection: "国家一级"
-iucn: "濒危(EN)"
-distribution: "青海省"
+category: "Mammals"
+protection: "National Class I Protected"
+iucn: "Endangered (EN)"
+distribution: "Qinghai"
 province: qinghai
-provinceName: "青海省"
-tags: ["哺乳动物", "国宝自然", "National Nature"]
+provinceName: "Qinghai"
+tags: ["Mammals","Nature Treasure","National Nature"]
 confidence: "high"
 contentStatus: published
 sources: ["National Forestry and Grassland Administration materials on Przewalski's gazelle protection", "Qinghai Forestry and Grassland Bureau monitoring of Przewalski's gazelle around Qinghai Lake", "IUCN Red List assessment of Procapra przewalskii", "Qinghai Lake National Nature Reserve materials on Przewalski's gazelle", "Northwest Institute of Plateau Biology, Chinese Academy of Sciences study of Przewalski's gazelle"]

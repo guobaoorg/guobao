@@ -7,7 +7,7 @@ city: Jiulongcheng District
 district: Jiulongcheng District
 category: Historic Street
 era: 1841 to 1850
-batch: 2009年12月18日确认
+batch: "Confirmed 18 December 2009"
 tags:
   - Historic District
 contentStatus: published

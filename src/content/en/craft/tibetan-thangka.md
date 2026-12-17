@@ -1,16 +1,16 @@
 ---
 id: tibetan-thangka
-name: "藏族唐卡"
+name: "Tibetan Thangka Painting"
 nameEn: "Tibetan Thangka Painting"
-category: "传统美术"
-subCategory: "绘画"
-level: "国家级"
-batch: "第一批"
-origin: "西藏"
+category: "Traditional Fine Arts"
+subCategory: "Painting"
+level: "National"
+batch: "First Batch"
+origin: "Tibet"
 province: xizang
-provinceName: "西藏自治区"
+provinceName: "Tibet"
 inheritor: ""
-tags: ["传统美术", "绘画", "国家级非遗"]
+tags: ["Traditional Fine Arts","Painting","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《藏族唐卡》","西藏自治区文化厅《唐卡艺术》","西藏大学《唐卡绘制技艺》"]

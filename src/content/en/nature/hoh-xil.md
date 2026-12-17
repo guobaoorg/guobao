@@ -3,12 +3,12 @@ id: hoh-xil
 name: "Hoh Xil"
 nameEn: "Hoh Xil"
 scientificName: "World Natural Heritage"
-category: "世界自然遗产"
-distribution: "青海省"
+category: "World Natural Heritage"
+distribution: "Qinghai"
 province: qinghai
-provinceName: "青海省"
-protection: "世界自然遗产"
-tags: ["World Natural Heritage", "Nature Treasure"]
+provinceName: "Qinghai"
+protection: "World Natural Heritage"
+tags: ["World Natural Heritage","Nature Treasure"]
 confidence: "high"
 contentStatus: published
 sources: ["UNESCO World Heritage Centre description of the Hoh Xil property", "Sanjiangyuan National Park Administration report on Hoh Xil World Heritage protection", "Qinghai Provincial Forestry and Grassland Bureau note on the Hoh Xil National Nature Reserve", "Northwest Institute of Plateau Biology, Chinese Academy of Sciences study of Tibetan antelope migration in Hoh Xil", "Yushu Prefecture Government overview of ecological protection in Hoh Xil"]

@@ -1,16 +1,16 @@
 ---
 id: qinhuai-lantern-fair
-name: "秦淮灯会"
+name: "Qinhuai Lantern Fair"
 nameEn: "Qinhuai Lantern Fair"
-category: "民俗"
-subCategory: "节庆"
-level: "国家级"
-batch: "第一批"
-origin: "江苏南京"
+category: "Folk Customs"
+subCategory: "Festivals"
+level: "National"
+batch: "First Batch"
+origin: "Nanjing, Jiangsu"
 province: jiangsu
-provinceName: "江苏省"
+provinceName: "Jiangsu"
 inheritor: ""
-tags: ["民俗", "节庆", "国家级非遗"]
+tags: ["Folk Customs","Festivals","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《秦淮灯会》","江苏省文化和旅游厅《秦淮灯会》","江苏南京文化馆《秦淮灯会传承资料》"]

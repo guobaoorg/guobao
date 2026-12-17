@@ -1,16 +1,16 @@
 ---
 id: mongol-felt
-name: "蒙古族毡毡技艺"
+name: "Mongol Felt Making"
 nameEn: "Mongol Felt Making"
-category: "传统技艺"
-subCategory: "毡艺"
-level: "国家级"
-batch: "第二批"
-origin: "内蒙古"
+category: "Traditional Craft"
+subCategory: "Felt Craft"
+level: "National"
+batch: "Second Batch"
+origin: "Inner Mongolia"
 province: neimenggu
-provinceName: "内蒙古自治区"
+provinceName: "Inner Mongolia"
 inheritor: ""
-tags: ["传统技艺", "毡艺", "国家级非遗"]
+tags: ["Traditional Craft","Felt Craft","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《蒙古族毡毡技艺》","内蒙古自治区文化和旅游厅《蒙古族毡毡技艺》","内蒙古文化馆《蒙古族毡毡技艺传承资料》"]

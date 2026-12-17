@@ -7,7 +7,7 @@ city: Yuanlang District
 district: Yuanlang District
 category: Military Architecture
 era: '1934'
-batch: 1998年首次列级，2010年4月16日确认
+batch: "First listed 1998; confirmed 16 April 2010"
 tags:
   - Modernist Architecture
   - Imperial Architecture

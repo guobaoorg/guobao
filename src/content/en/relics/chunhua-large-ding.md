@@ -3,13 +3,13 @@ id: chunhua-large-ding
 name: "Chunhua Large Ding"
 era: "Western Zhou"
 category: "Bronze"
-museum: "陕西历史博物馆"
+museum: "Shaanxi History Museum"
 province: shaanxi
-provinceName: "陕西省"
+provinceName: "Shaanxi"
 batch: 1
 protection: "Grade I"
 excavation: "Unearthed in 1979 at Shijiayuan, Chunhua, Shaanxi"
-tags: ["Bronze", "Western Zhou", "Forbidden from Export"]
+tags: ["Bronze","Western Zhou","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["National Cultural Heritage Administration, 'First Batch of Cultural Relics Prohibited from Overseas Exhibition' (2002)", "Shaanxi History Museum, 'Western Zhou Chunhua Large Ding' collection page", "Chunhua County Cultural Center, brief report on the Western Zhou large ding from Shijiayuan, Chunhua"]

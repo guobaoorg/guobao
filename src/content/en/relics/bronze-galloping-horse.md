@@ -3,13 +3,13 @@ id: bronze-galloping-horse
 name: "Bronze Galloping Horse"
 era: "Eastern Han"
 category: "Bronze"
-museum: "甘肃省博物馆"
+museum: "Gansu Provincial Museum"
 province: gansu
-provinceName: "甘肃省"
+provinceName: "Gansu"
 batch: 1
 protection: "Grade I"
 excavation: "Unearthed in 1969 from the Leitai Eastern Han tomb, Wuwei, Gansu"
-tags: ["Bronze", "Eastern Han", "Forbidden from Export"]
+tags: ["Bronze","Eastern Han","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["National Cultural Heritage Administration, 'First Batch of Cultural Relics Prohibited from Overseas Exhibition' (2002)", "Gansu Provincial Museum, 'Bronze Galloping Horse' collection page", "Gansu Institute of Cultural Relics and Archaeology, Wuwei Leitai Han tomb excavation report"]

@@ -1,15 +1,15 @@
 ---
 id: white-glazed-twin-flask-with-dragon-handles
 name: "Sui White-glazed Twin Flask with Dragon Handles"
-era: "隋"
-category: "瓷器"
-museum: "天津博物馆"
+era: "Sui"
+category: "Porcelain"
+museum: "Tianjin Museum"
 province: tianjin
-provinceName: "天津市"
+provinceName: "Tianjin"
 batch: 3
 protection: "Grade I"
 excavation: ""
-tags: ["Porcelain", "Sui Dynasty", "Forbidden from Export"]
+tags: ["Porcelain","Sui Dynasty","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Tianjin Museum collection note on the Sui white-glazed conjoint flask with dragon handles", "Tianjin Museum object research department article on the white-glazed twin flask", "CCTV feature in the Cultural Relics Calendar series on the twin flask", "People's Daily Online article on ceramics forbidden from exhibition abroad"]

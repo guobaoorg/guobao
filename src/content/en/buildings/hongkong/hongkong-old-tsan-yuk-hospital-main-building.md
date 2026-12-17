@@ -7,7 +7,7 @@ city: Zhongxi District
 district: Zhongxi District
 category: Residential Architecture
 era: '1928'
-batch: 2011年10月24日确认
+batch: "Confirmed 24 October 2011"
 tags:
   - Hakka
   - Stone Structure

@@ -1,15 +1,15 @@
 ---
 id: yangzhou-paper-cutting
 name: "Yangzhou Paper Cutting"
-category: "传统美术"
-subCategory: "剪纸"
+category: "Traditional Fine Arts"
+subCategory: "Paper Cutting"
 level: "National"
-batch: "第一批"
-origin: "江苏扬州"
+batch: "First Batch"
+origin: "Yangzhou, Jiangsu"
 province: jiangsu
-provinceName: "江苏省"
+provinceName: "Jiangsu"
 inheritor: ""
-tags: ["传统美术", "剪纸", "National ICH"]
+tags: ["Traditional Fine Arts","Paper Cutting","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Yangzhou paper cutting", "Jiangsu Provincial Department of Culture and Tourism overview of Yangzhou paper cutting", "Yangzhou Municipal People's Government profile of the China Paper Cutting Museum in Yangzhou", "China Paper Cutting Museum in Yangzhou exhibition of Yangzhou paper cut art", "College of Fine Arts and Design, Yangzhou University study of Yangzhou paper cutting"]

@@ -6,7 +6,7 @@ provinceName: Zhejiang Province
 city: Huzhou City
 district: Nanxun District
 category: Important Modern Historical Sites and Representative Buildings
-era: 1899至1906
+era: "1899–1906"
 batch: The Fifth Batch
 tags:
   - Sino-Western Fusion

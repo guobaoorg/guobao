@@ -3,13 +3,13 @@ id: checkered-brocade
 name: "Checkered Brocade"
 era: "Northern Dynasties"
 category: "Textile"
-museum: "新疆维吾尔自治区博物馆"
+museum: "Xinjiang Uygur Autonomous Region Museum"
 province: xinjiang
-provinceName: "新疆维吾尔自治区"
+provinceName: "Xinjiang"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1968 from the Astana cemetery near Turpan, Xinjiang"
-tags: ["Textile", "Northern Dynasties", "Forbidden from Export"]
+tags: ["Textile","Northern Dynasties","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Xinjiang Uygur Autonomous Region Museum notes on the checkered animal-pattern brocade", "Tianshan Net feature on the Northern Dynasties brocade", "Tencent News article on representative brocades of the Northern Dynasties and Sui"]

@@ -1,15 +1,15 @@
 ---
 id: jin-opera
 name: "Jin Opera (Middle Road Bangzi)"
-category: "传统戏剧"
-subCategory: "戏曲"
+category: "Traditional Opera"
+subCategory: "Opera"
 level: "National"
-batch: "第一批"
-origin: "山西"
+batch: "First Batch"
+origin: "Shanxi"
 province: shanxi
-provinceName: "山西省"
+provinceName: "Shanxi"
 inheritor: ""
-tags: ["传统戏剧", "戏曲", "National ICH"]
+tags: ["Traditional Opera","Opera","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Jin opera", "Shanxi Provincial Department of Culture and Tourism archive of Jin opera", "Shanxi People's Publishing House, Chronicle of Jin Opera", "Shanxi Jin Opera Theatre selection of classic plays", "Shanxi Dramatists Association study of Jin opera art"]

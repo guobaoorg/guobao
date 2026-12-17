@@ -1,16 +1,16 @@
 ---
 id: dayu-ceremony
-name: "大禹祭典"
+name: "Dayu Ceremony"
 nameEn: "Dayu Ceremony"
-category: "民俗"
-subCategory: "祭典"
-level: "国家级"
-batch: "第一批"
-origin: "浙江绍兴"
+category: "Folk Customs"
+subCategory: "Rituals & Ceremonies"
+level: "National"
+batch: "First Batch"
+origin: "Shaoxing, Zhejiang"
 province: zhejiang
-provinceName: "浙江省"
+provinceName: "Zhejiang"
 inheritor: ""
-tags: ["民俗", "祭典", "国家级非遗"]
+tags: ["Folk Customs","Rituals & Ceremonies","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《大禹祭典》","浙江省文化和旅游厅《大禹祭典》","浙江绍兴文化馆《大禹祭典传承资料》"]

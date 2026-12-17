@@ -3,13 +3,13 @@ id: liu-bo-game-set
 name: "Liu Bo Game Set"
 era: "Han Dynasty"
 category: "Lacquerware"
-museum: "湖南博物院"
+museum: "Hunan Museum"
 province: hunan
-provinceName: "湖南省"
+provinceName: "Hunan"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1973 from Mawangdui Tomb 3, Changsha, Hunan"
-tags: ["Lacquerware", "Han Dynasty", "Forbidden from Export"]
+tags: ["Lacquerware","Han Dynasty","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Hunan Museum notes on liubo game equipment", "Changsha local gazetteer entry on the game set", "Hunan Sports Network feature on sports relics in the Hunan Museum"]

@@ -1,15 +1,15 @@
 ---
 id: cowrie-container-with-human-sacrifice-scene
 name: "Cowrie Container with Human Sacrifice Scene"
-era: "西汉"
-category: "青铜器"
-museum: "云南省博物馆"
+era: "Western Han"
+category: "Bronze"
+museum: "Yunnan Provincial Museum"
 province: yunnan
-provinceName: "云南省"
+provinceName: "Yunnan"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1955 from Tomb 1 at Shizhaishan, Jinning, Yunnan"
-tags: ["Bronze Ware", "Han Dynasty", "Forbidden from Export"]
+tags: ["Bronze Ware","Han Dynasty","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Yunnan Provincial Museum collection notes on the human-sacrifice cowrie container", "People's Daily Yunnan channel feature on the cowrie containers", "Feng Hanji study of bronze vessel scenes from Shizhaishan", "Episode on Dian cowrie containers in the documentary series Every Treasure Tells a Story"]

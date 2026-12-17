@@ -3,12 +3,12 @@ id: sichuan-giant-panda-sanctuaries
 name: "Sichuan Giant Panda Sanctuaries"
 nameEn: "Sichuan Giant Panda Sanctuaries"
 scientificName: "World Natural Heritage"
-category: "世界自然遗产"
-distribution: "四川省"
+category: "World Natural Heritage"
+distribution: "Sichuan"
 province: sichuan
-provinceName: "四川省"
-protection: "世界自然遗产"
-tags: ["World Natural Heritage", "Nature Treasure"]
+provinceName: "Sichuan"
+protection: "World Natural Heritage"
+tags: ["World Natural Heritage","Nature Treasure"]
 confidence: "high"
 contentStatus: published
 sources: ["UNESCO World Heritage Centre description of the Sichuan Giant Panda Sanctuaries", "Wolong National Nature Reserve Administration overview of giant panda protection", "Sichuan Forestry and Grassland Bureau note on the Sichuan Giant Panda Sanctuaries World Heritage site", "Chengdu Institute of Biology, Chinese Academy of Sciences study of biodiversity in the Qionglai Mountains", "Ngawa Prefecture Government report on protection of the Wolong World Heritage site"]

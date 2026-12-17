@@ -1,16 +1,16 @@
 ---
 id: qianju-opera
-name: "黔剧"
+name: "Qian Opera"
 nameEn: "Qian Opera"
-category: "传统戏剧"
-subCategory: "戏曲"
-level: "国家级"
-batch: "第二批"
-origin: "贵州"
+category: "Traditional Opera"
+subCategory: "Opera"
+level: "National"
+batch: "Second Batch"
+origin: "Guizhou"
 province: guizhou
-provinceName: "贵州省"
+provinceName: "Guizhou"
 inheritor: ""
-tags: ["传统戏剧", "戏曲", "国家级非遗"]
+tags: ["Traditional Opera","Opera","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《黔剧》","贵州省文化和旅游厅《黔剧》","贵州文化馆《黔剧传承资料》"]

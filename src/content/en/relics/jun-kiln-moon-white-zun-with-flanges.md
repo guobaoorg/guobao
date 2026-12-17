@@ -1,15 +1,15 @@
 ---
 id: jun-kiln-moon-white-zun-with-flanges
 name: "Northern Song Jun Kiln Moon-white Zun with Flanges"
-era: "北宋"
-category: "瓷器"
-museum: "故宫博物院"
+era: "Northern Song"
+category: "Porcelain"
+museum: "Palace Museum"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 batch: 3
 protection: "Grade I"
 excavation: ""
-tags: ["Porcelain", "Northern Song", "Forbidden from Export"]
+tags: ["Porcelain","Northern Song","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Palace Museum collection note on the Jun kiln moon-white zun with flanges", "People's Daily Online article on ceramics forbidden from exhibition abroad", "Compendium of Chinese Cultural Relics Grading, Grade One, Volume One", "Artron feature on the Jun kiln moon-white zun with flanges"]

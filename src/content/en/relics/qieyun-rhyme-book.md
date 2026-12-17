@@ -3,13 +3,13 @@ id: qieyun-rhyme-book
 name: "Qieyun rhyme book"
 era: "Tang Dynasty"
 category: "Ancient Book"
-museum: "故宫博物院"
+museum: "Palace Museum"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 batch: 3
 protection: "Grade I"
 excavation: ""
-tags: ["Ancient Book", "Tang Dynasty", "Forbidden from Export"]
+tags: ["Ancient Book","Tang Dynasty","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Palace Museum notes on the Tang manuscript Kaimiu Buque Qieyun", "Palace Museum article on acquisitions of 1947", "Palace Museum journal introduction to Tang manuscripts in the collection"]

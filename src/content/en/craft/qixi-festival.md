@@ -1,16 +1,16 @@
 ---
 id: qixi-festival
-name: "七夕节"
+name: "Qixi Festival"
 nameEn: "Qixi Festival"
-category: "民俗"
-subCategory: "岁时节令"
-level: "国家级"
-batch: "第一批"
-origin: "全国"
+category: "Folk Customs"
+subCategory: "Seasonal Festivals"
+level: "National"
+batch: "First Batch"
+origin: "Nationwide"
 province: shandong
-provinceName: "山东省"
+provinceName: "Shandong"
 inheritor: ""
-tags: ["民俗", "岁时节令", "国家级非遗"]
+tags: ["Folk Customs","Seasonal Festivals","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《七夕节》","文化和旅游部《中国传统节日》","山东省非物质文化遗产保护中心《七夕乞巧》"]

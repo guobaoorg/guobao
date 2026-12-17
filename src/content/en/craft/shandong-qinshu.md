@@ -1,16 +1,16 @@
 ---
 id: shandong-qinshu
-name: "山东琴书"
+name: "Shandong Qinshu"
 nameEn: "Shandong Qinshu"
-category: "曲艺"
-subCategory: "琴书"
-level: "国家级"
-batch: "第一批"
-origin: "山东菏泽"
+category: "Quyi"
+subCategory: "Qinshu"
+level: "National"
+batch: "First Batch"
+origin: "Heze, Shandong"
 province: shandong
-provinceName: "山东省"
+provinceName: "Shandong"
 inheritor: ""
-tags: ["曲艺", "琴书", "国家级非遗"]
+tags: ["Quyi","Qinshu","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《山东琴书》","山东省文化和旅游厅《山东琴书》","山东菏泽文化馆《山东琴书传承资料》"]

@@ -1,16 +1,16 @@
 ---
 id: han-embroidery
-name: "汉绣"
+name: "Han Embroidery"
 nameEn: "Han Embroidery"
-category: "传统美术"
-subCategory: "刺绣"
-level: "国家级"
-batch: "第二批"
-origin: "湖北武汉"
+category: "Traditional Fine Arts"
+subCategory: "Embroidery"
+level: "National"
+batch: "Second Batch"
+origin: "Wuhan, Hubei"
 province: hubei
-provinceName: "湖北省"
+provinceName: "Hubei"
 inheritor: ""
-tags: ["传统美术", "刺绣", "国家级非遗"]
+tags: ["Traditional Fine Arts","Embroidery","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《汉绣》","湖北省文化和旅游厅《汉绣》","湖北武汉文化馆《汉绣传承资料》"]

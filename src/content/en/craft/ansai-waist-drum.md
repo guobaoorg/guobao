@@ -1,15 +1,15 @@
 ---
 id: ansai-waist-drum
 name: "Ansai Waist Drum"
-category: "传统舞蹈"
-subCategory: "鼓舞"
+category: "Traditional Dance"
+subCategory: "Drum Dance"
 level: "National"
-batch: "第一批"
-origin: "陕西延安"
+batch: "First Batch"
+origin: "Yan'an, Shaanxi"
 province: shaanxi
-provinceName: "陕西省"
+provinceName: "Shaanxi"
 inheritor: ""
-tags: ["传统舞蹈", "鼓舞", "National ICH"]
+tags: ["Traditional Dance","Drum Dance","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Ansai waist drum", "Shaanxi Provincial Department of Culture and Tourism archive of Ansai waist drum", "Ansai District cultural centre materials on waist drum", "Shaanxi People's Publishing House, Ansai Waist Drum", "Shaanxi Provincial Art Research Institute study of northern Shaanxi drum dance"]

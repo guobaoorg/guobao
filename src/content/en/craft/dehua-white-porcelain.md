@@ -1,15 +1,15 @@
 ---
 id: dehua-white-porcelain
 name: "Dehua White Porcelain"
-category: "传统技艺"
-subCategory: "陶瓷烧制"
+category: "Traditional Craft"
+subCategory: "Ceramic Firing"
 level: "National"
-batch: "第一批"
-origin: "福建德化"
+batch: "First Batch"
+origin: "Dehua, Fujian"
 province: fujian
-provinceName: "福建省"
+provinceName: "Fujian"
 inheritor: ""
-tags: ["传统技艺", "陶瓷烧制", "National ICH"]
+tags: ["Traditional Craft","Ceramic Firing","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for the Dehua white porcelain firing technique", "Fujian Provincial Department of Culture and Tourism note on Dehua kiln ceramic firing craft", "Dehua County People's Government overview of Dehua, the world ceramics capital", "Quanzhou Maritime Museum exhibition on Dehua export porcelain", "The Palace Museum study of He Chaozong's Dehua porcelain figures"]

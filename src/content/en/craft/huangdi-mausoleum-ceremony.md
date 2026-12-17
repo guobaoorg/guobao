@@ -1,16 +1,16 @@
 ---
 id: huangdi-mausoleum-ceremony
-name: "黄帝陵祭典"
+name: "Huangdi Mausoleum Ceremony"
 nameEn: "Huangdi Mausoleum Ceremony"
-category: "民俗"
-subCategory: "祭典"
-level: "国家级"
-batch: "第一批"
-origin: "陕西黄陵"
+category: "Folk Customs"
+subCategory: "Rituals & Ceremonies"
+level: "National"
+batch: "First Batch"
+origin: "Huangling, Shaanxi"
 province: shaanxi
-provinceName: "陕西省"
+provinceName: "Shaanxi"
 inheritor: ""
-tags: ["民俗", "祭典", "国家级非遗"]
+tags: ["Folk Customs","Rituals & Ceremonies","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《黄帝陵祭典》","陕西省文化和旅游厅《黄帝陵祭典》","陕西黄陵文化馆《黄帝陵祭典传承资料》"]

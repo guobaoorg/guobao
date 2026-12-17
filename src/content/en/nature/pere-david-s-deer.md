@@ -3,13 +3,13 @@ id: pere-david-s-deer
 name: "Pere David's Deer"
 nameEn: "Pere David's Deer"
 scientificName: "Elaphurus davidianus"
-category: "哺乳动物"
-protection: "国家一级"
-iucn: "野外灭绝(EW)"
-distribution: "北京、江苏、湖北"
+category: "Mammals"
+protection: "National Class I Protected"
+iucn: "Extinct in the Wild (EW)"
+distribution: "Beijing, Jiangsu, Hubei"
 province: beijing
-provinceName: "北京市"
-tags: ["Mammal", "Nature Treasure"]
+provinceName: "Beijing"
+tags: ["Mammal","Nature Treasure"]
 confidence: "high"
 contentStatus: published
 sources: ["NanHaizi Milu Park guide to the species", "Dafeng Milu National Nature Reserve survey of the deer population", "National Forestry and Grassland Administration feature on the milu as a model of recovery", "IUCN Red List assessment for Elaphurus davidianus", "Shishou Milu National Nature Reserve review of thirty years since the return of the deer"]

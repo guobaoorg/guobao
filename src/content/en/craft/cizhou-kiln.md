@@ -1,16 +1,16 @@
 ---
 id: cizhou-kiln
-name: "磁州窑烧制技艺"
+name: "Cizhou Kiln Firing Technique"
 nameEn: "Cizhou Kiln Firing Technique"
-category: "传统技艺"
-subCategory: "陶瓷烧制"
-level: "国家级"
-batch: "第一批"
-origin: "河北邯郸"
+category: "Traditional Craft"
+subCategory: "Ceramic Firing"
+level: "National"
+batch: "First Batch"
+origin: "Handan, Hebei"
 province: hebei
-provinceName: "河北省"
+provinceName: "Hebei"
 inheritor: ""
-tags: ["传统技艺", "陶瓷烧制", "国家级非遗"]
+tags: ["Traditional Craft","Ceramic Firing","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《磁州窑烧制技艺》","河北省文化和旅游厅《磁州窑烧制技艺》","河北邯郸文化馆《磁州窑烧制技艺传承资料》"]

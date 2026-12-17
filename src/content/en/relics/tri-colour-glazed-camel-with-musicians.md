@@ -1,15 +1,15 @@
 ---
 id: tri-colour-glazed-camel-with-musicians
 name: "Tang Tri-colour Glazed Camel with Musicians"
-era: "唐"
-category: "陶器"
-museum: "中国国家博物馆"
+era: "Tang"
+category: "Pottery"
+museum: "National Museum of China"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1957 from the tomb of Xianyu Tinghui, Xi'an, Shaanxi"
-tags: ["Pottery", "Tang Dynasty", "Forbidden from Export"]
+tags: ["Pottery","Tang Dynasty","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "National Museum of China notes on the tricolour glazed camel carrying musicians", "National Museum of China Ancient China exhibition label", "People's Daily Online feature on the National Museum's Tang tricolour camel", "Guangming Daily Wenzhai Bao feature on the Tang tricolour camel with musicians"]

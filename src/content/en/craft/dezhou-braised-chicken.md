@@ -1,16 +1,16 @@
 ---
 id: dezhou-braised-chicken
-name: "德州扒鸡制作技艺"
+name: "Dezhou Braised Chicken Making"
 nameEn: "Dezhou Braised Chicken Making"
-category: "传统技艺"
-subCategory: "肉食"
-level: "国家级"
-batch: "第二批"
-origin: "山东德州"
+category: "Traditional Craft"
+subCategory: "Meat Cuisine"
+level: "National"
+batch: "Second Batch"
+origin: "Dezhou, Shandong"
 province: shandong
-provinceName: "山东省"
+provinceName: "Shandong"
 inheritor: ""
-tags: ["传统技艺", "肉食", "国家级非遗"]
+tags: ["Traditional Craft","Meat Cuisine","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《德州扒鸡制作技艺》","山东省文化和旅游厅《德州扒鸡制作技艺》","山东德州文化馆《德州扒鸡制作技艺传承资料》"]

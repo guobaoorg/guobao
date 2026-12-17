@@ -7,7 +7,7 @@ city: Peninsula
 district: Peninsula
 category: Monument
 era: Qing Dynasty
-batch: 1992年法令
+batch: "1992 Ordinance"
 tags:
   - Stone Structure
   - Wharf

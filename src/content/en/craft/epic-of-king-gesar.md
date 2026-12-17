@@ -1,15 +1,15 @@
 ---
 id: epic-of-king-gesar
 name: "Epic of King Gesar"
-category: "民间文学"
-subCategory: "史诗"
+category: "Folk Literature"
+subCategory: "Epics"
 level: "National"
-batch: "第一批"
-origin: "西藏/青海/甘肃"
+batch: "First Batch"
+origin: "Tibet / Qinghai / Gansu"
 province: xizang
-provinceName: "西藏自治区"
+provinceName: "Tibet"
 inheritor: ""
-tags: ["民间文学", "史诗", "National ICH"]
+tags: ["Folk Literature","Epics","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for the Epic of King Gesar", "National Leading Group Office for Gesar Epic study materials", "Institute of Ethnic Literature, Chinese Academy of Social Sciences, Gesar collection", "Tibet Autonomous Region Department of Culture overview of Gesar storytelling", "UNESCO Representative List of the Intangible Cultural Heritage of Humanity: Gesar epic tradition"]

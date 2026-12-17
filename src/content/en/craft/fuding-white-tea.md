@@ -1,16 +1,16 @@
 ---
 id: fuding-white-tea
-name: "福鼎白茶制作技艺"
+name: "Fuding White Tea Making"
 nameEn: "Fuding White Tea Making"
-category: "传统技艺"
-subCategory: "制茶"
-level: "国家级"
-batch: "第二批"
-origin: "福建宁德"
+category: "Traditional Craft"
+subCategory: "Tea Making"
+level: "National"
+batch: "Second Batch"
+origin: "Ningde, Fujian"
 province: fujian
-provinceName: "福建省"
+provinceName: "Fujian"
 inheritor: ""
-tags: ["传统技艺", "制茶", "国家级非遗"]
+tags: ["Traditional Craft","Tea Making","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《福鼎白茶制作技艺》","福建省文化和旅游厅《福鼎白茶制作技艺》","福建宁德文化馆《福鼎白茶制作技艺传承资料》"]

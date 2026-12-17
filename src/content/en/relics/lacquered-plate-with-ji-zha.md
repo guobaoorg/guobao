@@ -3,13 +3,13 @@ id: lacquered-plate-with-ji-zha
 name: "Lacquered Plate with Ji Zha"
 era: "Three Kingdoms (Wu)"
 category: "Lacquerware"
-museum: "安徽省文物考古研究所"
+museum: "Anhui Provincial Institute of Cultural Relics and Archaeology"
 province: anhui
-provinceName: "安徽省"
+provinceName: "Anhui"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1984 from the tomb of Zhu Ran at Ma'anshan, Anhui"
-tags: ["Lacquerware", "Three Kingdoms (Wu)", "Forbidden from Export"]
+tags: ["Lacquerware","Three Kingdoms (Wu)","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Anhui Institute of Cultural Relics and Archaeology notes on the Wu painted plate of Ji Zha hanging his sword", "Guangming Daily article on the painted plate of Ji Zha hanging his sword", "People's Daily Online interpretation of the Ji Zha lacquer plate"]

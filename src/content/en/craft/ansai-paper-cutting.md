@@ -1,16 +1,16 @@
 ---
 id: ansai-paper-cutting
-name: "安塞剪纸"
+name: "Ansai Paper-cutting"
 nameEn: "Ansai Paper-cutting"
-category: "传统美术"
-subCategory: "剪纸"
-level: "国家级"
-batch: "第一批"
-origin: "陕西安塞"
+category: "Traditional Fine Arts"
+subCategory: "Paper Cutting"
+level: "National"
+batch: "First Batch"
+origin: "Ansai, Shaanxi"
 province: shaanxi
-provinceName: "陕西省"
+provinceName: "Shaanxi"
 inheritor: ""
-tags: ["传统美术", "剪纸", "国家级非遗"]
+tags: ["Traditional Fine Arts","Paper Cutting","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《安塞剪纸》","陕西省文化和旅游厅《安塞剪纸》","陕西安塞文化馆《安塞剪纸传承资料》"]

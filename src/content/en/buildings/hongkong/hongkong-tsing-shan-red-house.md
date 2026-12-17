@@ -7,7 +7,7 @@ city: Tunmen District
 district: Tunmen District
 category: Religious Architecture
 era: '1928'
-batch: 2011年9月2日确认
+batch: "Confirmed 2 September 2011"
 tags:
   - Church
 contentStatus: published

@@ -1,16 +1,16 @@
 ---
 id: pingyao-lacquer
-name: "平遥推光漆器髹饰技艺"
+name: "Pingyao Polished Lacquerware"
 nameEn: "Pingyao Polished Lacquerware"
-category: "传统技艺"
-subCategory: "漆器"
-level: "国家级"
-batch: "第一批"
-origin: "山西平遥"
+category: "Traditional Craft"
+subCategory: "Lacquerware"
+level: "National"
+batch: "First Batch"
+origin: "Pingyao, Shanxi"
 province: shanxi
-provinceName: "山西省"
+provinceName: "Shanxi"
 inheritor: ""
-tags: ["传统技艺", "漆器", "国家级非遗"]
+tags: ["Traditional Craft","Lacquerware","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《平遥推光漆器髹饰技艺》","平遥县文化和旅游局《平遥推光漆器》","山西省非物质文化遗产保护中心《晋中漆艺》"]

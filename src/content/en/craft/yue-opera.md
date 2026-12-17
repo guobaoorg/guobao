@@ -1,15 +1,15 @@
 ---
 id: yue-opera
 name: "Yue Opera"
-category: "传统戏剧"
-subCategory: "戏曲"
+category: "Traditional Opera"
+subCategory: "Opera"
 level: "National"
-batch: "第一批"
-origin: "浙江绍兴"
+batch: "First Batch"
+origin: "Shaoxing, Zhejiang"
 province: zhejiang
-provinceName: "浙江省"
+provinceName: "Zhejiang"
 inheritor: ""
-tags: ["传统戏剧", "戏曲", "National ICH"]
+tags: ["Traditional Opera","Opera","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Yue opera", "Zhejiang Provincial Department of Culture and Tourism overview of Yue opera", "Zhejiang Xiaobaihua Yue Opera Theatre collection of classic plays", "Shengzhou Yue Opera Museum history of Yue opera", "Shanghai Yue Opera Theatre record of performance art"]

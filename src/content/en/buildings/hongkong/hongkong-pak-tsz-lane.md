@@ -7,7 +7,7 @@ city: Zhongxi District
 district: Zhongxi District
 category: Military Architecture
 era: 1898 and Earlier
-batch: 2009年12月18日确认
+batch: "Confirmed 18 December 2009"
 tags:
   - Stone Structure
 contentStatus: published

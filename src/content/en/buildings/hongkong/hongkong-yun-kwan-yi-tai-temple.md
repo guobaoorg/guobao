@@ -7,7 +7,7 @@ city: Yuanlang District
 district: Yuanlang District
 category: Ancestral Hall Architecture
 era: Mid 18th Century
-batch: 1981年首次列级，2010年5月17日确定
+batch: "First listed 1981; confirmed 17 May 2010"
 tags:
   - Wood Carving
   - Ancestral Hall

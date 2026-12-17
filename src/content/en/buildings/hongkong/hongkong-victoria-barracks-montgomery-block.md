@@ -7,7 +7,7 @@ city: Zhongxi District
 district: Zhongxi District
 category: Temple Architecture
 era: 1894 to 1895
-batch: 1996年首次列级，2010年4月16日确定
+batch: "First listed 1996; confirmed 16 April 2010"
 tags:
   - Guandi Temple
   - Blue Bricks

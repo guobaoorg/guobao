@@ -1,15 +1,15 @@
 ---
 id: kusun-tie
 name: "Kusun Tie (Bitter Bamboo Shoots Letter)"
-era: "唐代"
+era: "Tang"
 category: "Painting & Calligraphy"
-museum: "上海博物馆"
+museum: "Shanghai Museum"
 province: shanghai
-provinceName: "上海市"
+provinceName: "Shanghai"
 batch: 2
 protection: "Grade I"
 excavation: ""
-tags: ["Painting & Calligraphy", "唐代", "Forbidden from Export"]
+tags: ["Painting & Calligraphy","Tang","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Second batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Shanghai Museum official notes on Huai Su's cursive Kusun Tie", "People's Daily Online culture feature on the Kusun Tie"]

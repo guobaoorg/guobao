@@ -1,15 +1,15 @@
 ---
 id: uyghur-muqam
 name: "Uyghur Muqam of Xinjiang"
-category: "传统音乐"
-subCategory: "音乐舞蹈"
+category: "Traditional Music"
+subCategory: "Music & Dance"
 level: "National"
-batch: "第一批"
-origin: "新疆"
+batch: "First Batch"
+origin: "Xinjiang"
 province: xinjiang
-provinceName: "新疆维吾尔自治区"
+provinceName: "Xinjiang"
 inheritor: ""
-tags: ["传统音乐", "音乐舞蹈", "National ICH"]
+tags: ["Traditional Music","Music & Dance","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Uyghur Muqam of Xinjiang", "Xinjiang Uygur Autonomous Region Department of Culture and Tourism overview of the Twelve Muqam", "Xinjiang Muqam Art Troupe collection of Muqam art", "Xinjiang Arts University study of Uyghur Muqam music", "UNESCO Representative List of the Intangible Cultural Heritage of Humanity: Uyghur Muqam of Xinjiang"]

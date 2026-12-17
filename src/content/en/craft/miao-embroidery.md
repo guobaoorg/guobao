@@ -1,16 +1,16 @@
 ---
 id: miao-embroidery
-name: "苗绣"
+name: "Miao Embroidery"
 nameEn: "Miao Embroidery"
-category: "传统美术"
-subCategory: "刺绣"
-level: "国家级"
-batch: "第一批"
-origin: "贵州"
+category: "Traditional Fine Arts"
+subCategory: "Embroidery"
+level: "National"
+batch: "First Batch"
+origin: "Guizhou"
 province: guizhou
-provinceName: "贵州省"
+provinceName: "Guizhou"
 inheritor: ""
-tags: ["传统美术", "刺绣", "国家级非遗"]
+tags: ["Traditional Fine Arts","Embroidery","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《苗绣》","贵州省非物质文化遗产保护中心《苗绣针法》","黔东南州文化广电旅游局《苗绣纹样》"]

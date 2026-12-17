@@ -1,16 +1,16 @@
 ---
 id: caicha-opera
-name: "采茶戏"
+name: "Caicha Opera"
 nameEn: "Caicha Opera"
-category: "传统戏剧"
-subCategory: "地方戏曲"
-level: "国家级"
-batch: "第一批"
-origin: "江西赣州"
+category: "Traditional Opera"
+subCategory: "Regional Opera"
+level: "National"
+batch: "First Batch"
+origin: "Ganzhou, Jiangxi"
 province: jiangxi
 provinceName: "undefined"
 inheritor: ""
-tags: ["传统戏剧", "地方戏曲", "国家级非遗"]
+tags: ["Traditional Opera","Regional Opera","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《采茶戏》","undefined文化和旅游厅《采茶戏》","江西赣州文化馆《采茶戏传承资料》"]

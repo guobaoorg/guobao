@@ -7,7 +7,7 @@ city: Zhongxi District
 district: Zhongxi District
 category: Settlement Architecture
 era: Approximately 150 Years Old
-batch: 2001年确认
+batch: "Confirmed 2001"
 tags:
   - Ancient Village
   - Stone Structure

@@ -1,15 +1,15 @@
 ---
 id: liling-underglaze-porcelain
 name: "Liling Underglaze Five-Color Porcelain"
-category: "传统技艺"
-subCategory: "陶瓷烧制"
+category: "Traditional Craft"
+subCategory: "Ceramic Firing"
 level: "National"
-batch: "第二批"
-origin: "湖南醴陵"
+batch: "Second Batch"
+origin: "Liling, Hunan"
 province: hunan
-provinceName: "湖南省"
+provinceName: "Hunan"
 inheritor: ""
-tags: ["传统技艺", "陶瓷烧制", "National ICH"]
+tags: ["Traditional Craft","Ceramic Firing","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Liling underglaze five-colour porcelain", "Hunan Provincial Department of Culture and Tourism overview of Liling underglaze ware", "Liling Municipal People's Government profile of the ceramics valley", "Hunan Provincial Museum exhibition of Liling underglaze porcelain", "Liling Underglaze Porcelain Research Institute study of painted underglaze decoration"]

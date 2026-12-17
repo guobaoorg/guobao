@@ -3,13 +3,13 @@ id: white-lipped-deer
 name: "White-lipped Deer"
 nameEn: "White-lipped Deer"
 scientificName: "Przewalskium albirostris"
-category: "哺乳动物"
-protection: "国家一级"
-iucn: "易危(VU)"
-distribution: "青海、四川、西藏、甘肃"
+category: "Mammals"
+protection: "National Class I Protected"
+iucn: "Vulnerable (VU)"
+distribution: "Qinghai, Sichuan, Tibet, Gansu"
 province: qinghai
-provinceName: "青海省"
-tags: ["哺乳动物", "国宝自然", "National Nature"]
+provinceName: "Qinghai"
+tags: ["Mammals","Nature Treasure","National Nature"]
 confidence: "high"
 contentStatus: published
 sources: ["National Forestry and Grassland Administration materials on white-lipped deer protection", "Qinghai Forestry and Grassland Bureau survey of white-lipped deer populations", "IUCN Red List assessment of Przewalskium albirostris", "Sanjiangyuan National Park monitoring of white-lipped deer", "China Wildlife Conservation Association materials on plateau deer"]

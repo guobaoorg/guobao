@@ -7,7 +7,7 @@ city: Youjianwang District
 district: Youjianwang District
 category: Military Architecture
 era: 1885 to 1889
-batch: 1997年确认
+batch: "Confirmed 1997"
 tags:
   - Coastal Defense
 contentStatus: published

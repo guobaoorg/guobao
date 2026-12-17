@@ -1,15 +1,15 @@
 ---
 id: nanyin
 name: "Nanyin"
-category: "传统音乐"
-subCategory: "器乐"
+category: "Traditional Music"
+subCategory: "Instrumental Music"
 level: "National"
-batch: "第一批"
-origin: "福建泉州"
+batch: "First Batch"
+origin: "Quanzhou, Fujian"
 province: fujian
-provinceName: "福建省"
+provinceName: "Fujian"
 inheritor: ""
-tags: ["传统音乐", "器乐", "National ICH"]
+tags: ["Traditional Music","Instrumental Music","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Nanyin", "Fujian Provincial Department of Culture and Tourism archive of Nanyin", "Quanzhou Nanyin Art Research Institute score collection", "Music Research Institute, Chinese National Academy of Arts study of Quanzhou Nanyin", "UNESCO Representative List of the Intangible Cultural Heritage of Humanity: Nanyin"]

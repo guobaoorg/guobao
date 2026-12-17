@@ -1,15 +1,15 @@
 ---
 id: mianzhu-woodblock-new-year-picture
 name: "Mianzhu Woodblock New Year Pictures"
-category: "传统美术"
-subCategory: "木版年画"
+category: "Traditional Fine Arts"
+subCategory: "Woodblock New Year Prints"
 level: "National"
-batch: "第一批"
-origin: "四川德阳"
+batch: "First Batch"
+origin: "Deyang, Sichuan"
 province: sichuan
-provinceName: "四川省"
+provinceName: "Sichuan"
 inheritor: ""
-tags: ["传统美术", "木版年画", "National ICH"]
+tags: ["Traditional Fine Arts","Woodblock New Year Prints","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Mianzhu woodblock New Year pictures", "Sichuan Provincial Department of Culture and Tourism archive of Mianzhu New Year pictures", "Mianzhu New Year Picture Museum, Mianzhu New Year Pictures", "Sichuan People's Publishing House, Mianzhu Woodblock New Year Pictures", "Sichuan Provincial Art Research Institute study of Mianzhu New Year pictures"]

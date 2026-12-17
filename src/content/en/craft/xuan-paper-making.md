@@ -1,15 +1,15 @@
 ---
 id: xuan-paper-making
 name: "Xuan Paper Making"
-category: "传统技艺"
-subCategory: "造纸"
+category: "Traditional Craft"
+subCategory: "Papermaking"
 level: "National"
-batch: "第一批"
-origin: "安徽泾县"
+batch: "First Batch"
+origin: "Jing County, Anhui"
 province: anhui
-provinceName: "安徽省"
+provinceName: "Anhui"
 inheritor: ""
-tags: ["传统技艺", "造纸", "National ICH"]
+tags: ["Traditional Craft","Papermaking","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Xuan paper making", "Anhui Provincial Department of Culture and Tourism profile of Jing County, home of Xuan paper", "Jing County People's Government account of paper history and industry", "China Xuan Paper Museum exhibition of the making process", "Department of History of Science and Technology, University of Science and Technology of China study of Xuan paper materials and craft"]

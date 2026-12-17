@@ -1,15 +1,15 @@
 ---
 id: jun-porcelain
 name: "Jun Porcelain"
-category: "传统技艺"
-subCategory: "陶瓷烧制"
+category: "Traditional Craft"
+subCategory: "Ceramic Firing"
 level: "National"
-batch: "第一批"
-origin: "河南禹州"
+batch: "First Batch"
+origin: "Yuzhou, Henan"
 province: henan
-provinceName: "河南省"
+provinceName: "Henan"
 inheritor: ""
-tags: ["传统技艺", "陶瓷烧制", "National ICH"]
+tags: ["Traditional Craft","Ceramic Firing","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Jun porcelain firing", "Henan Provincial Department of Culture and Tourism overview of Yuzhou Jun ware", "Yuzhou Municipal People's Government account of the Jun porcelain capital", "Henan Museum exhibition of Jun kiln ceramics", "Yuzhou Jun Imperial Kiln Site Museum study of Jun porcelain craft"]

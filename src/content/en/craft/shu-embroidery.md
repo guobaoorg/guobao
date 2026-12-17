@@ -1,15 +1,15 @@
 ---
 id: shu-embroidery
 name: "Shu Embroidery"
-category: "传统美术"
-subCategory: "刺绣"
+category: "Traditional Fine Arts"
+subCategory: "Embroidery"
 level: "National"
-batch: "第一批"
-origin: "四川成都"
+batch: "First Batch"
+origin: "Chengdu, Sichuan"
 province: sichuan
-provinceName: "四川省"
+provinceName: "Sichuan"
 inheritor: ""
-tags: ["传统美术", "刺绣", "National ICH"]
+tags: ["Traditional Fine Arts","Embroidery","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Shu embroidery", "Sichuan Provincial Department of Culture and Tourism archive of Shu embroidery", "Sichuan Shu Embroidery Research Institute stitch handbook", "Chengdu Intangible Cultural Heritage Protection Centre profiles of Shu embroidery inheritors", "Sichuan Fine Arts Publishing House volume on Shu embroidery art"]

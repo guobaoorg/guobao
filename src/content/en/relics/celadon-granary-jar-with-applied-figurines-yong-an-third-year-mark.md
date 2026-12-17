@@ -1,15 +1,15 @@
 ---
 id: celadon-granary-jar-with-applied-figurines-yong-an-third-year-mark
 name: "Celadon Granary Jar with Applied Figurines, Yong'an Third Year Mark"
-era: "三国吴"
-category: "瓷器"
-museum: "故宫博物院"
+era: "Eastern Wu (Three Kingdoms)"
+category: "Porcelain"
+museum: "Palace Museum"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated from a Three Kingdoms Wu tomb in Shaoxing, Zhejiang, in the late 1930s"
-tags: ["Porcelain", "Three Kingdoms Wu", "Forbidden from Export"]
+tags: ["Porcelain","Three Kingdoms Wu","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Palace Museum collection record for the celadon granary jar with applied figures", "Palace Museum ceramics gallery display notes", "Shaoxing Daily feature on Shaoxing treasures in the Palace Museum", "The Paper article on Three Kingdoms ceramics"]

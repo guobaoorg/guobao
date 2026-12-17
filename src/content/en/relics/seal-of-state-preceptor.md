@@ -3,13 +3,13 @@ id: seal-of-state-preceptor
 name: "Seal of State Preceptor"
 era: "Yuan Dynasty"
 category: "Jade"
-museum: "西藏博物馆"
+museum: "Tibet Museum"
 province: xizang
-provinceName: "西藏自治区"
+provinceName: "Tibet"
 batch: 3
 protection: "Grade I"
 excavation: ""
-tags: ["Jade", "Yuan Dynasty", "Forbidden from Export"]
+tags: ["Jade","Yuan Dynasty","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Tibet Museum collection notes on the seal of the State Preceptor in command of Buddhism", "China Ethnic News feature on the Yuan seal as evidence of central administration of Tibet"]

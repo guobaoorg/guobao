@@ -6,7 +6,7 @@ provinceName: Shaanxi Province
 city: Yulin City
 district: Mizhi County
 category: Important Modern Historical Sites and Representative Buildings
-era: 1947至1948
+era: "1947–1948"
 batch: The Fifth Batch
 tags:
   - Revolutionary Site

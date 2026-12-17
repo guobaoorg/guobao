@@ -7,7 +7,7 @@ city: Zhongxi District
 district: Zhongxi District
 category: Public Architecture
 era: 1851 to 1861
-batch: 1998年首次列级，2010年5月17日确定
+batch: "First listed 1998; confirmed 17 May 2010"
 tags:
   - Blue Bricks
 contentStatus: published

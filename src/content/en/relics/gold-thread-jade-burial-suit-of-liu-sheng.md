@@ -1,18 +1,18 @@
 ---
 id: gold-thread-jade-burial-suit-of-liu-sheng
 name: "Gold-thread Jade Burial Suit of Liu Sheng"
-era: "西汉"
-category: "玉器"
-museum: "河北博物院"
+era: "Western Han"
+category: "Jade"
+museum: "Hebei Museum"
 province: hebei
-provinceName: "河北省"
+provinceName: "Hebei"
 batch: 1
 protection: "Grade I"
-excavation: "1968年河北满城陵山一号墓"
-tags: ["玉器", "西汉", "禁止出境展览"]
+excavation: "Tomb M1 at Lingshan, Mancheng, Hebei, excavated in 1968"
+tags: ["Jade","Western Han","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
-sources: ["河北博物院《满城汉墓》陈列图录", "国家文物局首批禁止出国（境）展览文物名录", "《文物》满城汉墓发掘报告"]
+sources: ["Hebei Museum, Exhibition Catalogue of the Mancheng Han Tombs","National Cultural Heritage Administration, First List of Cultural Relics Prohibited from Exhibition Abroad","Excavation report on the Mancheng Han Tombs, Wenwu (Cultural Relics)"]
 ---
 
 ## Introduction

@@ -1,15 +1,15 @@
 ---
 id: yuan-blue-and-white-meiping-with-xiao-he-pursuing-han-xin
 name: "Yuan Blue-and-White Meiping with Xiao He Pursuing Han Xin"
-era: "元"
-category: "瓷器"
-museum: "南京市博物馆"
+era: "Yuan"
+category: "Porcelain"
+museum: "Nanjing Municipal Museum"
 province: jiangsu
-provinceName: "江苏省"
+provinceName: "Jiangsu"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1950 from the tomb of Mu Ying at Guanyinshan, Dongshanqiao, Jiangning, Nanjing, Jiangsu"
-tags: ["Porcelain", "Yuan", "Blue-and-White", "Jingdezhen Kiln", "Forbidden from Export"]
+tags: ["Porcelain","Yuan","Blue-and-White","Jingdezhen Kiln","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Nanjing Museum Administration collection note on the meiping with Xiao He pursuing Han Xin", "Guangming Daily article on cultural exchange behind a Yuan blue-and-white meiping", "Palace Museum introduction to the Jingdezhen porcelain commemorative stamp set", "CCTV feature programme on the meiping with Xiao He pursuing Han Xin"]

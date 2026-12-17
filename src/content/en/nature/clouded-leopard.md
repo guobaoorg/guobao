@@ -3,13 +3,13 @@ id: clouded-leopard
 name: "Clouded Leopard"
 nameEn: "Clouded Leopard"
 scientificName: "Neofelis nebulosa"
-category: "哺乳动物"
-protection: "国家一级"
-iucn: "易危(VU)"
-distribution: "云南、西藏、四川、广西、贵州、湖南、湖北、陕西、甘肃"
+category: "Mammals"
+protection: "National Class I Protected"
+iucn: "Vulnerable (VU)"
+distribution: "Yunnan, Tibet, Sichuan, Guangxi, Guizhou, Hunan, Hubei, Shaanxi, Gansu"
 province: yunnan
-provinceName: "云南省"
-tags: ["哺乳动物", "国宝自然", "National Nature"]
+provinceName: "Yunnan"
+tags: ["Mammals","Nature Treasure","National Nature"]
 confidence: "high"
 contentStatus: published
 sources: ["National Forestry and Grassland Administration materials on clouded leopard protection", "Yunnan Forestry and Grassland Bureau survey of clouded leopard distribution", "IUCN Red List assessment of Neofelis nebulosa", "Peking University camera-trap survey of clouded leopards in China", "China Felid Conservation Alliance clouded leopard research"]

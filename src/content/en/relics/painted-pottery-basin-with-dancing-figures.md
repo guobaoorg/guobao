@@ -1,15 +1,15 @@
 ---
 id: painted-pottery-basin-with-dancing-figures
 name: "Painted Pottery Basin with Dancing Figures"
-era: "新石器时代"
-category: "陶器"
-museum: "中国国家博物馆"
+era: "Neolithic"
+category: "Pottery"
+museum: "National Museum of China"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1973 from the Shangsunjiazhai cemetery, Datong, Qinghai"
-tags: ["Pottery", "Neolithic", "Forbidden from Export"]
+tags: ["Pottery","Neolithic","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "National Museum of China collection note on the painted basin with dancing figures", "CCTV News feature on returned cultural relics and the dancing basin", "Gansu Majiayao Culture Research Association article on the dancing basin", "The Paper feature on dancing motifs on painted basins from Qinghai"]

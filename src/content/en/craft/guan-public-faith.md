@@ -1,16 +1,16 @@
 ---
 id: guan-public-faith
-name: "关公信俗"
+name: "Guangong Folk Belief"
 nameEn: "Guangong Folk Belief"
-category: "民俗"
-subCategory: "信俗"
-level: "国家级"
-batch: "第二批"
-origin: "山西运城"
+category: "Folk Customs"
+subCategory: "Folk Beliefs"
+level: "National"
+batch: "Second Batch"
+origin: "Yuncheng, Shanxi"
 province: shanxi
-provinceName: "山西省"
+provinceName: "Shanxi"
 inheritor: ""
-tags: ["民俗", "信俗", "国家级非遗"]
+tags: ["Folk Customs","Folk Beliefs","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《关公信俗》","山西省文化和旅游厅《关公信俗》","山西运城文化馆《关公信俗传承资料》"]

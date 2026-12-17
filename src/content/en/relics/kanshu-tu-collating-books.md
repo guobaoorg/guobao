@@ -1,15 +1,15 @@
 ---
 id: kanshu-tu-collating-books
 name: "Kanshu Tu (Collating Books)"
-era: "五代"
+era: "Five Dynasties"
 category: "Painting & Calligraphy"
-museum: "南京大学"
+museum: "Nanjing University"
 province: jiangsu
-provinceName: "江苏省"
+provinceName: "Jiangsu"
 batch: 2
 protection: "Grade I"
 excavation: ""
-tags: ["Painting & Calligraphy", "五代", "Forbidden from Export"]
+tags: ["Painting & Calligraphy","Five Dynasties","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Second batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Nanjing University Weekly article on the transmission of the Tiauer Tu and Kanshu Tu", "Xuanhe Huapu (Xuanhe catalogue of painting)"]

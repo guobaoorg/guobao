@@ -3,13 +3,13 @@ id: silver-tin-staff-with-twelve-rings
 name: "Silver Tin Staff with Twelve Rings and Double Wheels"
 era: "Tang"
 category: "Gold and Silver"
-museum: "法门寺博物馆"
+museum: "Famen Temple Museum"
 province: shaanxi
-provinceName: "陕西省"
+provinceName: "Shaanxi"
 batch: 1
 protection: "Grade I"
 excavation: "Unearthed in 1987 from the crypt of Famen Temple, Fufeng, Shaanxi"
-tags: ["Gold and Silver", "Tang", "Forbidden from Export"]
+tags: ["Gold and Silver","Tang","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["National Cultural Heritage Administration, 'First Batch of Cultural Relics Prohibited from Overseas Exhibition' (2002)", "Famen Temple Museum, 'Gilt Silver Staff with Double Wheels and Twelve Rings' collection page", "Shaanxi Institute of Archaeology, Famen Temple archaeological excavation report"]

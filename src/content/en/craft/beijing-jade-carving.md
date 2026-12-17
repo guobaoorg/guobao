@@ -1,15 +1,15 @@
 ---
 id: beijing-jade-carving
 name: "Jade Carving (Beijing Jade Carving)"
-category: "传统美术"
-subCategory: "玉雕"
+category: "Traditional Fine Arts"
+subCategory: "Jade Carving"
 level: "National"
-batch: "第一批"
-origin: "北京"
+batch: "First Batch"
+origin: "Beijing"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 inheritor: ""
-tags: ["传统美术", "玉雕", "National ICH"]
+tags: ["Traditional Fine Arts","Jade Carving","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for jade carving (Beijing jade carving)", "Beijing Municipal Bureau of Culture and Tourism overview of Beijing jade carving", "Beijing Municipal People's Government profile of jade carving among the Eight Crafts of Yanjing", "Beijing Jade Factory record of Beijing jade carving", "The Palace Museum study of Qing court jade"]

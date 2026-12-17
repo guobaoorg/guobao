@@ -7,7 +7,7 @@ city: Zhongxi District
 district: Zhongxi District
 category: Temple Architecture
 era: Circa 1783
-batch: 1981年首次列级，2010年4月16日确定
+batch: "First listed 1981; confirmed 16 April 2010"
 tags:
   - Multi-courtyard Compound
   - Wood Carving

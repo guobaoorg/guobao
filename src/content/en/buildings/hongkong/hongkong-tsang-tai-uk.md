@@ -7,7 +7,7 @@ city: Shatian District
 district: Shatian District
 category: Military Architecture
 era: 1890 to 1895
-batch: 2009年12月18日确认
+batch: "Confirmed 18 December 2009"
 tags:
   - Brick and Stone Structure
 contentStatus: published

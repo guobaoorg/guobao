@@ -1,15 +1,15 @@
 ---
 id: northeast-errenzhuan
 name: "Northeast Errenzhuan"
-category: "曲艺"
-subCategory: "二人转"
+category: "Quyi"
+subCategory: "Errenzhuan"
 level: "National"
-batch: "第一批"
-origin: "辽宁"
+batch: "First Batch"
+origin: "Liaoning"
 province: liaoning
-provinceName: "辽宁省"
+provinceName: "Liaoning"
 inheritor: ""
-tags: ["曲艺", "二人转", "National ICH"]
+tags: ["Quyi","Errenzhuan","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Northeast Errenzhuan", "Liaoning Provincial Department of Culture and Tourism archive of Errenzhuan", "Jilin Folk Art Troupe selection of traditional Errenzhuan plays", "Liaoning People's Publishing House introduction to Errenzhuan art", "Chinese Quyi Artists Association study of Northeast Errenzhuan"]

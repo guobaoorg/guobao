@@ -1,16 +1,16 @@
 ---
 id: henan-zhuizi
-name: "河南坠子"
+name: "Henan Zhuizi"
 nameEn: "Henan Zhuizi"
-category: "曲艺"
-subCategory: "坠子"
-level: "国家级"
-batch: "第一批"
-origin: "河南开封"
+category: "Quyi"
+subCategory: "Zhuizi"
+level: "National"
+batch: "First Batch"
+origin: "Kaifeng, Henan"
 province: henan
-provinceName: "河南省"
+provinceName: "Henan"
 inheritor: ""
-tags: ["曲艺", "坠子", "国家级非遗"]
+tags: ["Quyi","Zhuizi","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《河南坠子》","河南省文化和旅游厅《河南坠子》","河南开封文化馆《河南坠子传承资料》"]

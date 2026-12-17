@@ -1,15 +1,15 @@
 ---
 id: tangshan-shadow-puppetry
 name: "Tangshan Shadow Puppetry"
-category: "传统戏剧"
-subCategory: "皮影"
+category: "Traditional Opera"
+subCategory: "Shadow Puppetry"
 level: "National"
-batch: "第一批"
-origin: "河北唐山"
+batch: "First Batch"
+origin: "Tangshan, Hebei"
 province: hebei
-provinceName: "河北省"
+provinceName: "Hebei"
 inheritor: ""
-tags: ["传统戏剧", "皮影", "National ICH"]
+tags: ["Traditional Opera","Shadow Puppetry","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Tangshan shadow puppetry", "Hebei Provincial Department of Culture and Tourism overview of Tangshan shadow puppetry", "Tangshan Municipal People's Government profile of Luanzhou and Tangshan shadow plays", "Tangshan Shadow Puppet Troupe collection of traditional plays", "Hebei Normal University study of Tangshan shadow puppetry art"]

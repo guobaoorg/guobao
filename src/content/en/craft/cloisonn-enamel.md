@@ -1,15 +1,15 @@
 ---
 id: cloisonn-enamel
 name: "Cloisonné Enamel"
-category: "传统技艺"
-subCategory: "金属工艺"
+category: "Traditional Craft"
+subCategory: "Metalwork"
 level: "National"
-batch: "第一批"
-origin: "北京"
+batch: "First Batch"
+origin: "Beijing"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 inheritor: ""
-tags: ["传统技艺", "金属工艺", "National ICH"]
+tags: ["Traditional Craft","Metalwork","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for cloisonné enamel making", "Beijing Municipal Bureau of Culture and Tourism overview of cloisonné among the Eight Crafts of Yanjing", "The Palace Museum study of Ming and Qing cloisonné enamel", "Beijing Enamel Factory record of the cloisonné technique", "Tsinghua University Academy of Arts and Design study of traditional Chinese metalwork"]

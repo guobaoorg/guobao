@@ -8,7 +8,7 @@ const lang = getLangFromUrl(Astro.url) as Lang;
 
 const galleryImages = (manifest.images || []).map((img: any) => ({
   id: img.id,
-  title: img.description || img.itemId,
+  title: lang === 'zh' ? (img.description || img.itemId) : (img.descriptionEn || img.description || img.itemId),
   src: (img.localPath || '').replace(/^public/, ''),
   theme: img.itemSite === 'buildings' ? 'sites' : img.itemSite,
   attribution: img.attribution || '',
@@ -56,6 +56,7 @@ const themes = [
           </figure>
         ))}
       </div>
+      <button type="button" class="gallery-more" data-gallery-more hidden>{lang === 'zh' ? '加载更多图片' : 'Load more images'}</button>
     ) : (
       <p class="gallery-note">{lang === 'zh' ? '图片正在逐批核验入库。' : 'Verified images are being added in batches.'}</p>
     )}
@@ -69,21 +70,37 @@ const themes = [
 </PageLayout>
 
 <script>
+  const PAGE_SIZE = 36;
   const filterButtons = document.querySelectorAll<HTMLButtonElement>('.gallery-theme-chip');
-  const galleryItems = document.querySelectorAll<HTMLElement>('.masonry-item');
+  const galleryItems = [...document.querySelectorAll<HTMLElement>('.masonry-item')];
+  const moreBtn = document.querySelector<HTMLButtonElement>('.gallery-more');
+  let visibleCount = PAGE_SIZE;
+  let currentFilter = 'all';
+  function applyGallery() {
+    let matched = 0;
+    let shown = 0;
+    galleryItems.forEach((item) => {
+      const matches = currentFilter === 'all' || item.dataset.theme === currentFilter;
+      if (!matches) { item.hidden = true; return; }
+      matched++;
+      if (shown < visibleCount) { item.hidden = false; shown++; } else { item.hidden = true; }
+    });
+    if (moreBtn) moreBtn.hidden = matched <= visibleCount;
+  }
   filterButtons.forEach((btn) => {
     btn.addEventListener('click', () => {
-      const filter = btn.dataset.galleryFilter || 'all';
+      currentFilter = btn.dataset.galleryFilter || 'all';
+      visibleCount = PAGE_SIZE;
       filterButtons.forEach((b) => {
         const active = b === btn;
         b.classList.toggle('is-active', active);
         b.setAttribute('aria-pressed', String(active));
       });
-      galleryItems.forEach((item) => {
-        item.hidden = filter !== 'all' && item.dataset.theme !== filter;
-      });
+      applyGallery();
     });
   });
+  moreBtn?.addEventListener('click', () => { visibleCount += PAGE_SIZE; applyGallery(); });
+  applyGallery();
 </script>
 
 <style is:global>
@@ -101,4 +118,7 @@ const themes = [
   .masonry-item__title { color: var(--text-primary); font-size: 0.8rem; line-height: 1.45; }
   .masonry-item__credit { color: var(--text-muted, #888); font-size: 0.68rem; line-height: 1.4; }
   .gallery-note { font-size: 0.75rem; color: var(--text-muted, #999); text-align: center; padding: 1rem 0; line-height: 1.6; }
+  .gallery-more { display: block; margin: 0.5rem auto 0; padding: 0.55rem 1.4rem; border-radius: 999px; border: 1px solid var(--accent-color); background: var(--bg-card); color: var(--accent-color); font-size: 0.875rem; font-weight: 600; cursor: pointer; }
+  .gallery-more[hidden] { display: none; }
+  .gallery-more:hover { background: var(--accent-color); color: var(--accent-contrast, #fff); }
 </style>

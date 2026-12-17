@@ -1,16 +1,16 @@
 ---
 id: tianjin-shidiao
-name: "天津时调"
+name: "Tianjin Shidiao"
 nameEn: "Tianjin Shidiao"
-category: "曲艺"
-subCategory: "时调"
-level: "国家级"
-batch: "第一批"
-origin: "天津"
+category: "Quyi"
+subCategory: "Shidiao"
+level: "National"
+batch: "First Batch"
+origin: "Tianjin"
 province: tianjin
-provinceName: "天津市"
+provinceName: "Tianjin"
 inheritor: ""
-tags: ["曲艺", "时调", "国家级非遗"]
+tags: ["Quyi","Shidiao","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《天津时调》","天津市文化和旅游厅《天津时调》","天津文化馆《天津时调传承资料》"]

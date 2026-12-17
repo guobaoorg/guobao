@@ -7,7 +7,7 @@ city: Wanzai District
 district: Wanzai District
 category: Religious Architecture
 era: '1845'
-batch: 1999年12月18日确认
+batch: "Confirmed 18 December 1999"
 tags:
   - Church
 contentStatus: published

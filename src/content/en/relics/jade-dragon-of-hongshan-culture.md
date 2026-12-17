@@ -1,15 +1,15 @@
 ---
 id: jade-dragon-of-hongshan-culture
 name: "Jade Dragon of Hongshan Culture"
-era: "新石器时代"
-category: "玉器"
-museum: "中国国家博物馆"
+era: "Neolithic"
+category: "Jade"
+museum: "National Museum of China"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1971 at Sangshentala, Ongniud Banner, Inner Mongolia Autonomous Region"
-tags: ["Jade", "Neolithic", "Hongshan Culture", "Forbidden from Export"]
+tags: ["Jade","Neolithic","Hongshan Culture","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "National Museum of China feature on the coiled Hongshan jade dragon", "National Museum of China article explaining the first dragon of China", "Inner Mongolia Autonomous Region Government feature on the Hongshan jade dragon", "National Gemstone Testing Center article on the Neolithic Hongshan jade dragon"]

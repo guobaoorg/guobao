@@ -6,7 +6,7 @@ provinceName: Zhejiang Province
 city: Ningbo City
 district: Cixi City
 category: Important Modern Historical Sites and Representative Buildings
-era: 1916至1929
+era: "1916–1929"
 batch: The Fifth Batch
 tags:
   - Wood Carving

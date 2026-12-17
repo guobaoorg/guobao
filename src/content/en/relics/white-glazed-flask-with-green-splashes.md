@@ -1,15 +1,15 @@
 ---
 id: white-glazed-flask-with-green-splashes
 name: "Northern Qi White-glazed Flask with Green Splashes"
-era: "北齐"
-category: "瓷器"
-museum: "河南博物院"
+era: "Northern Qi"
+category: "Porcelain"
+museum: "Henan Museum"
 province: henan
-provinceName: "河南省"
+provinceName: "Henan"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1971 from the tomb of Fan Cui, Anyang, Henan"
-tags: ["Porcelain", "Northern Qi", "Forbidden from Export"]
+tags: ["Porcelain","Northern Qi","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Henan Museum collection note on the white-glazed flask with green splashes", "People's Daily Online article on ceramics forbidden from exhibition abroad", "Tencent News feature on Henan Museum treasures", "Wenwu China article on the white-glazed green-splashed flask"]

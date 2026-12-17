@@ -1,15 +1,15 @@
 ---
 id: yue-kiln-celadon-five-legged-censer-with-brown-clouds
 name: "Tang Yue Kiln Celadon Five-legged Censer with Brown Cloud Design"
-era: "唐"
-category: "瓷器"
-museum: "临安市文物馆"
+era: "Tang"
+category: "Porcelain"
+museum: "Lin'an Municipal Cultural Relics Museum"
 province: zhejiang
-provinceName: "浙江省"
+provinceName: "Zhejiang"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1980 from the tomb of Lady Shuiqiu, Lin'an, Zhejiang"
-tags: ["Porcelain", "Tang Dynasty", "Forbidden from Export"]
+tags: ["Porcelain","Tang Dynasty","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "People's Daily Online article on ceramics forbidden from exhibition abroad", "Zhejiang Online guide feature on the Lin'an Yue kiln brown-painted censer", "Hangzhou Net report on the opening of the Lin'an Museum", "Tencent feature on the three national treasures of the Lin'an Museum"]

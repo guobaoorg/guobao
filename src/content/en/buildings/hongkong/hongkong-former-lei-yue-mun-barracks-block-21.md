@@ -7,7 +7,7 @@ city: Dong District
 district: Dong District
 category: Commercial Architecture
 era: '1951'
-batch: 2009年12月18日确认
+batch: "Confirmed 18 December 2009"
 tags:
   - Modernist Architecture
 contentStatus: published

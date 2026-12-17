@@ -3,13 +3,13 @@ id: white-headed-langur
 name: "White-headed Langur"
 nameEn: "White-headed Langur"
 scientificName: "Trachypithecus leucocephalus"
-category: "哺乳动物"
-protection: "国家一级"
-iucn: "极危(CR)"
-distribution: "广西"
+category: "Mammals"
+protection: "National Class I Protected"
+iucn: "Critically Endangered (CR)"
+distribution: "Guangxi"
 province: guangxi
-provinceName: "广西壮族自治区"
-tags: ["哺乳动物", "国宝自然", "National Nature"]
+provinceName: "Guangxi"
+tags: ["Mammals","Nature Treasure","National Nature"]
 confidence: "high"
 contentStatus: published
 sources: ["National Forestry and Grassland Administration materials on white-headed langur protection", "Guangxi Forestry Bureau materials on Chongzuo White-headed Langur National Nature Reserve", "IUCN Red List assessment of Trachypithecus leucocephalus", "Guangxi Normal University study of white-headed langur behavioural ecology", "Monitoring data from Chongzuo White-headed Langur National Nature Reserve"]

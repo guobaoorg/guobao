@@ -3,13 +3,13 @@ id: yellow-breasted-bunting
 name: "Yellow-breasted Bunting"
 nameEn: "Yellow-breasted Bunting"
 scientificName: "Emberiza aureola"
-category: "鸟类"
-protection: "国家一级"
-iucn: "极危(CR)"
-distribution: "广东、广西、海南及东部沿海迁徙带"
+category: "Birds"
+protection: "National Class I Protected"
+iucn: "Critically Endangered (CR)"
+distribution: "Guangdong, Guangxi, Hainan and the eastern coastal migration belt"
 province: guangdong
-provinceName: "广东省"
-tags: ["Bird", "Nature Treasure"]
+provinceName: "Guangdong"
+tags: ["Bird","Nature Treasure"]
 confidence: "high"
 contentStatus: published
 sources: ["IUCN Red List assessment for Emberiza aureola", "National Forestry and Grassland Administration list of key protected wild animals, 2021", "Guangdong Provincial Forestry Bureau note on protecting the bunting's wintering grounds", "Xinhua feature on the yellow-breasted bunting's slide from table bird to critically endangered", "China Wildlife Conservation Association article on migratory birds and bunting protection"]

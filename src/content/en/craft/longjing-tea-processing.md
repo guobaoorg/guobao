@@ -1,15 +1,15 @@
 ---
 id: longjing-tea-processing
 name: "Longjing Tea Processing"
-category: "传统技艺"
-subCategory: "制茶"
+category: "Traditional Craft"
+subCategory: "Tea Making"
 level: "National"
-batch: "第一批"
-origin: "浙江杭州"
+batch: "First Batch"
+origin: "Hangzhou, Zhejiang"
 province: zhejiang
-provinceName: "浙江省"
+provinceName: "Zhejiang"
 inheritor: ""
-tags: ["传统技艺", "制茶", "National ICH"]
+tags: ["Traditional Craft","Tea Making","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for green tea making: West Lake Longjing", "Zhejiang Provincial Department of Culture and Tourism overview of West Lake Longjing tea", "Hangzhou Municipal People's Government profile of Hangzhou, the tea capital", "China National Tea Museum exhibition on Longjing tea", "Zhejiang University Tea Research Institute study of West Lake Longjing pan-firing"]

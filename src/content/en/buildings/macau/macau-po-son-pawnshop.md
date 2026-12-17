@@ -7,7 +7,7 @@ city: Taipa
 district: Taipa
 category: Architectural Complex
 era: Qing Dynasty to Republic of China
-batch: 1992年法令
+batch: "1992 Ordinance"
 tags:
   - Historic District
   - Arcade Buildings

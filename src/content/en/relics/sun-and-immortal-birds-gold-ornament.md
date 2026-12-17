@@ -3,13 +3,13 @@ id: sun-and-immortal-birds-gold-ornament
 name: "Sun and Immortal Birds Gold Ornament"
 era: "Shang Dynasty"
 category: "Gold & Silver"
-museum: "成都金沙遗址博物馆"
+museum: "Jinsha Site Museum, Chengdu"
 province: sichuan
-provinceName: "四川省"
+provinceName: "Sichuan"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 2001 at the Jinsha site, Chengdu, Sichuan"
-tags: ["Gold & Silver", "Shang Dynasty", "Forbidden from Export"]
+tags: ["Gold & Silver","Shang Dynasty","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Jinsha Site Museum collection notes on the Shang and Zhou gold sun and immortal birds ornament", "National Cultural Heritage Administration feature on the Sun and Immortal Birds gold ornament"]

@@ -1,15 +1,15 @@
 ---
 id: yu-opera
 name: "Yu Opera"
-category: "传统戏剧"
-subCategory: "戏曲"
+category: "Traditional Opera"
+subCategory: "Opera"
 level: "National"
-batch: "第一批"
-origin: "河南"
+batch: "First Batch"
+origin: "Henan"
 province: henan
-provinceName: "河南省"
+provinceName: "Henan"
 inheritor: ""
-tags: ["传统戏剧", "戏曲", "National ICH"]
+tags: ["Traditional Opera","Opera","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Yu opera", "Henan Provincial Department of Culture and Tourism overview of Yu opera", "Henan Yu Opera Theatre collection of traditional plays", "Henan Provincial Arts Research Institute study of Yu opera tunes and schools", "National Academy of Chinese Theatre Arts record of Yu opera performance"]

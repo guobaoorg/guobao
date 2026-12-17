@@ -7,7 +7,7 @@ city: Zhongxi District
 district: Zhongxi District
 category: Residential Architecture
 era: 1911 to 1915
-batch: 2010年11月10日确认
+batch: "Confirmed 10 November 2010"
 tags:
   - Gate Towers
   - Hakka Architecture

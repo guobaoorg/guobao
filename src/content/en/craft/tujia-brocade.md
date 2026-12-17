@@ -1,16 +1,16 @@
 ---
 id: tujia-brocade
-name: "土家族织锦技艺"
+name: "Tujia Brocade Weaving"
 nameEn: "Tujia Brocade Weaving"
-category: "传统技艺"
-subCategory: "纺织"
-level: "国家级"
-batch: "第一批"
-origin: "湖南湘西"
+category: "Traditional Craft"
+subCategory: "Weaving"
+level: "National"
+batch: "First Batch"
+origin: "Xiangxi, Hunan"
 province: hunan
-provinceName: "湖南省"
+provinceName: "Hunan"
 inheritor: ""
-tags: ["传统技艺", "纺织", "国家级非遗"]
+tags: ["Traditional Craft","Weaving","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《土家族织锦技艺》","湘西州文化旅游广电局《西兰卡普》","湖南省非物质文化遗产保护中心《土家织锦》"]

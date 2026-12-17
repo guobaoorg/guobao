@@ -1,15 +1,15 @@
 ---
 id: shurangama-sutra-essentials
 name: "Essential Meaning of the Shurangama Sutra"
-era: "北宋"
+era: "Northern Song"
 category: "Painting & Calligraphy"
-museum: "上海博物馆"
+museum: "Shanghai Museum"
 province: shanghai
-provinceName: "上海市"
+provinceName: "Shanghai"
 batch: 2
 protection: "Grade I"
 excavation: ""
-tags: ["Painting & Calligraphy", "北宋", "Forbidden from Export"]
+tags: ["Painting & Calligraphy","Northern Song","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Second batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Shanghai Museum official notes on Wang Anshi's Shurangama Sutra Essentials scroll", "National Library of China study on Wang Anshi's manuscript of the Shurangama Sutra Essentials"]

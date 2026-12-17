@@ -1,16 +1,16 @@
 ---
 id: haicai-qiang
-name: "海菜腔"
+name: "Haicai Qiang"
 nameEn: "Haicai Qiang"
-category: "传统音乐"
-subCategory: "民歌"
-level: "国家级"
-batch: "第一批"
-origin: "云南石屏"
+category: "Traditional Music"
+subCategory: "Folk Songs"
+level: "National"
+batch: "First Batch"
+origin: "Shiping, Yunnan"
 province: yunnan
-provinceName: "云南省"
+provinceName: "Yunnan"
 inheritor: ""
-tags: ["传统音乐", "民歌", "国家级非遗"]
+tags: ["Traditional Music","Folk Songs","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《海菜腔》","云南省文化和旅游厅《海菜腔》","云南石屏文化馆《海菜腔传承资料》"]

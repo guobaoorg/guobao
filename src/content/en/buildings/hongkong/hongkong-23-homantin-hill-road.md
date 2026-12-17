@@ -7,7 +7,7 @@ city: Wanzai District
 district: Wanzai District
 category: Military Architecture
 era: 1936 to 1937
-batch: 1996年确认
+batch: "Confirmed 1996"
 tags:
   - Coastal Defense
 contentStatus: published

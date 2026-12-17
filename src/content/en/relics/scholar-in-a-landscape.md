@@ -3,13 +3,13 @@ id: scholar-in-a-landscape
 name: "Scholar in a Landscape"
 era: "Five Dynasties"
 category: "Painting & Calligraphy"
-museum: "故宫博物院"
+museum: "Palace Museum"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 batch: 2
 protection: "Grade I"
 excavation: ""
-tags: ["Painting & Calligraphy", "Five Dynasties", "Forbidden from Export"]
+tags: ["Painting & Calligraphy","Five Dynasties","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Second batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Palace Museum official collection notes on Wei Xian's Scholar in a Landscape", "Xuanhe Huapu"]

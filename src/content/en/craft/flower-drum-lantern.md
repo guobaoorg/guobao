@@ -1,15 +1,15 @@
 ---
 id: flower-drum-lantern
 name: "Flower Drum Lantern Dance"
-category: "传统舞蹈"
-subCategory: "民间歌舞"
+category: "Traditional Dance"
+subCategory: "Folk Song & Dance"
 level: "National"
-batch: "第一批"
-origin: "安徽蚌埠"
+batch: "First Batch"
+origin: "Bengbu, Anhui"
 province: anhui
-provinceName: "安徽省"
+provinceName: "Anhui"
 inheritor: ""
-tags: ["传统舞蹈", "民间歌舞", "National ICH"]
+tags: ["Traditional Dance","Folk Song & Dance","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Flower Drum Lantern", "Anhui Provincial Department of Culture and Tourism archive of Flower Drum Lantern", "Bengbu culture and tourism bureau materials on Flower Drum Lantern", "Anhui People's Publishing House, Flower Drum Lantern", "Anhui Provincial Art Research Institute study of Flower Drum Lantern"]

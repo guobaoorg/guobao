@@ -3,13 +3,13 @@ id: chinese-sturgeon
 name: "Chinese Sturgeon"
 nameEn: "Chinese Sturgeon"
 scientificName: "Acipenser sinensis"
-category: "鱼类"
-protection: "国家一级"
-iucn: "极危(CR)"
-distribution: "长江、珠江、闽江及近海"
+category: "Fish"
+protection: "National Class I Protected"
+iucn: "Critically Endangered (CR)"
+distribution: "Main streams of the Yangtze, Pearl and Min Rivers and nearby coastal waters"
 province: hubei
-provinceName: "湖北省"
-tags: ["鱼类", "国宝自然", "National Nature"]
+provinceName: "Hubei"
+tags: ["Fish","Nature Treasure","National Nature"]
 confidence: "high"
 contentStatus: published
 sources: ["Ministry of Agriculture and Rural Affairs action plan for Chinese sturgeon protection", "Yangtze River Fisheries Research Institute monitoring of Chinese sturgeon spawning stocks", "IUCN Red List assessment of Acipenser sinensis", "Hubei Agriculture and Rural Affairs Department materials on the Yangtze Chinese sturgeon reserve", "Yangtze Fisheries Resources Management Commission studies of rare Yangtze fishes"]

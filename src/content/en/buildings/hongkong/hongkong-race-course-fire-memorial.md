@@ -7,7 +7,7 @@ city: Wanzai District
 district: Wanzai District
 category: Philanthropic Architecture
 era: '1899'
-batch: 2010年4月16日确认
+batch: "Confirmed 16 April 2010"
 tags:
   - Philanthropy
 contentStatus: published

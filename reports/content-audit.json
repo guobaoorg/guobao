@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T02:19:29.137Z",
+ "generatedAt": "2026-12-17T04:05:34.583Z",
  "gate": true,
  "summary": {
   "relics": {
@@ -54679,7 +54679,7 @@
      "level": "fail",
      "dim": "bilingual",
      "code": "en_has_cjk",
-     "message": "英文正文含中文字符 41 个"
+     "message": "英文正文含中文字符 4 个"
     }
    ]
   },
@@ -54747,7 +54747,7 @@
      "level": "fail",
      "dim": "bilingual",
      "code": "en_has_cjk",
-     "message": "英文正文含中文字符 20 个"
+     "message": "英文正文含中文字符 4 个"
     }
    ]
   },
@@ -54849,7 +54849,7 @@
      "level": "fail",
      "dim": "bilingual",
      "code": "en_has_cjk",
-     "message": "英文正文含中文字符 29 个"
+     "message": "英文正文含中文字符 4 个"
     }
    ]
   },
@@ -54917,7 +54917,7 @@
      "level": "fail",
      "dim": "bilingual",
      "code": "en_has_cjk",
-     "message": "英文正文含中文字符 15 个"
+     "message": "英文正文含中文字符 4 个"
     }
    ]
   },
@@ -54985,7 +54985,7 @@
      "level": "fail",
      "dim": "bilingual",
      "code": "en_has_cjk",
-     "message": "英文正文含中文字符 10 个"
+     "message": "英文正文含中文字符 4 个"
     }
    ]
   },
@@ -55053,7 +55053,7 @@
      "level": "fail",
      "dim": "bilingual",
      "code": "en_has_cjk",
-     "message": "英文正文含中文字符 49 个"
+     "message": "英文正文含中文字符 4 个"
     }
    ]
   },
@@ -55087,7 +55087,7 @@
      "level": "fail",
      "dim": "bilingual",
      "code": "en_has_cjk",
-     "message": "英文正文含中文字符 6 个"
+     "message": "英文正文含中文字符 4 个"
     }
    ]
   },
@@ -55127,7 +55127,7 @@
      "level": "fail",
      "dim": "bilingual",
      "code": "en_has_cjk",
-     "message": "英文正文含中文字符 54 个"
+     "message": "英文正文含中文字符 4 个"
     }
    ]
   },
@@ -55229,7 +55229,7 @@
      "level": "fail",
      "dim": "bilingual",
      "code": "en_has_cjk",
-     "message": "英文正文含中文字符 13 个"
+     "message": "英文正文含中文字符 4 个"
     }
    ]
   },
@@ -55297,7 +55297,7 @@
      "level": "fail",
      "dim": "bilingual",
      "code": "en_has_cjk",
-     "message": "英文正文含中文字符 6 个"
+     "message": "英文正文含中文字符 4 个"
     }
    ]
   },
@@ -55365,7 +55365,7 @@
      "level": "fail",
      "dim": "bilingual",
      "code": "en_has_cjk",
-     "message": "英文正文含中文字符 5 个"
+     "message": "英文正文含中文字符 4 个"
     }
    ]
   },
@@ -55399,7 +55399,7 @@
      "level": "fail",
      "dim": "bilingual",
      "code": "en_has_cjk",
-     "message": "英文正文含中文字符 6 个"
+     "message": "英文正文含中文字符 4 个"
     },
     {
      "level": "fail",
@@ -55439,7 +55439,7 @@
      "level": "fail",
      "dim": "bilingual",
      "code": "en_has_cjk",
-     "message": "英文正文含中文字符 12 个"
+     "message": "英文正文含中文字符 4 个"
     }
    ]
   },
@@ -55507,7 +55507,7 @@
      "level": "fail",
      "dim": "bilingual",
      "code": "en_has_cjk",
-     "message": "英文正文含中文字符 21 个"
+     "message": "英文正文含中文字符 4 个"
     }
    ]
   },
@@ -55575,7 +55575,7 @@
      "level": "fail",
      "dim": "bilingual",
      "code": "en_has_cjk",
-     "message": "英文正文含中文字符 7 个"
+     "message": "英文正文含中文字符 4 个"
     }
    ]
   },
@@ -55643,7 +55643,7 @@
      "level": "fail",
      "dim": "bilingual",
      "code": "en_has_cjk",
-     "message": "英文正文含中文字符 6 个"
+     "message": "英文正文含中文字符 4 个"
     }
    ]
   },
@@ -55677,7 +55677,7 @@
      "level": "fail",
      "dim": "bilingual",
      "code": "en_has_cjk",
-     "message": "英文正文含中文字符 7 个"
+     "message": "英文正文含中文字符 4 个"
     }
    ]
   },
@@ -55745,7 +55745,7 @@
      "level": "fail",
      "dim": "bilingual",
      "code": "en_has_cjk",
-     "message": "英文正文含中文字符 65 个"
+     "message": "英文正文含中文字符 4 个"
     }
    ]
   },
@@ -55779,7 +55779,7 @@
      "level": "fail",
      "dim": "bilingual",
      "code": "en_has_cjk",
-     "message": "英文正文含中文字符 8 个"
+     "message": "英文正文含中文字符 4 个"
     }
    ]
   },
@@ -55881,7 +55881,7 @@
      "level": "fail",
      "dim": "bilingual",
      "code": "en_has_cjk",
-     "message": "英文正文含中文字符 18 个"
+     "message": "英文正文含中文字符 4 个"
     }
    ]
   },
@@ -55915,7 +55915,7 @@
      "level": "fail",
      "dim": "bilingual",
      "code": "en_has_cjk",
-     "message": "英文正文含中文字符 60 个"
+     "message": "英文正文含中文字符 4 个"
     }
    ]
   },
@@ -55949,7 +55949,7 @@
      "level": "fail",
      "dim": "bilingual",
      "code": "en_has_cjk",
-     "message": "英文正文含中文字符 25 个"
+     "message": "英文正文含中文字符 4 个"
     }
    ]
   },

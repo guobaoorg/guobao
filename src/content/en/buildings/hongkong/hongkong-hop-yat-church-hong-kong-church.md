@@ -7,7 +7,7 @@ city: Zhongxi District
 district: Zhongxi District
 category: Religious Architecture
 era: '1918'
-batch: 1985年首次列级，2010年5月17日确定
+batch: "First listed 1985; confirmed 17 May 2010"
 tags:
   - Chinese Buddhism
   - Dougong Brackets

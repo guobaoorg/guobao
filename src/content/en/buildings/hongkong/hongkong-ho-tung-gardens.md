@@ -7,7 +7,7 @@ city: Zhongxi District
 district: Zhongxi District
 category: Ancestral Hall Architecture
 era: '1718'
-batch: 1995年首次列级，2009年12月18日确定
+batch: "First listed 1995; confirmed 18 December 2009"
 tags:
   - Enclosed Houses
 contentStatus: published

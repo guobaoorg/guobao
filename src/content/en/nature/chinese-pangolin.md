@@ -3,13 +3,13 @@ id: chinese-pangolin
 name: "Chinese Pangolin"
 nameEn: "Chinese Pangolin"
 scientificName: "Manis pentadactyla"
-category: "哺乳动物"
-protection: "国家一级"
-iucn: "极危(CR)"
-distribution: "云南、广西、广东、福建、江西、湖南、浙江、安徽、海南、台湾"
+category: "Mammals"
+protection: "National Class I Protected"
+iucn: "Critically Endangered (CR)"
+distribution: "Yunnan, Guangxi, Guangdong, Fujian, Jiangxi, Hunan, Zhejiang, Anhui, Hainan, Taiwan"
 province: yunnan
-provinceName: "云南省"
-tags: ["哺乳动物", "国宝自然", "National Nature"]
+provinceName: "Yunnan"
+tags: ["Mammals","Nature Treasure","National Nature"]
 confidence: "high"
 contentStatus: published
 sources: ["National Forestry and Grassland Administration materials on Chinese pangolin protection", "Yunnan Forestry and Grassland Bureau field monitoring of pangolins", "IUCN Red List assessment of Manis pentadactyla", "South China Normal University study of Chinese pangolin ecology", "China Wildlife Conservation Association pangolin protection action"]

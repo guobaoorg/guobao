@@ -7,7 +7,7 @@ city: Taipa
 district: Taipa
 category: Architectural Complex
 era: Ming-Qing to Republic of China
-batch: 1992年法令
+batch: "1992 Ordinance"
 tags:
   - World Heritage
   - European Architecture

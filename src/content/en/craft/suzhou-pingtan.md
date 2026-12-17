@@ -1,15 +1,15 @@
 ---
 id: suzhou-pingtan
 name: "Suzhou Pingtan"
-category: "曲艺"
-subCategory: "曲艺"
+category: "Quyi"
+subCategory: "Quyi"
 level: "National"
-batch: "第一批"
-origin: "江苏苏州"
+batch: "First Batch"
+origin: "Suzhou, Jiangsu"
 province: jiangsu
-provinceName: "江苏省"
+provinceName: "Jiangsu"
 inheritor: ""
-tags: ["曲艺", "评话", "National ICH"]
+tags: ["Quyi","Pingshu Storytelling","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Suzhou pingtan", "Jiangsu Provincial Department of Culture and Tourism archive of Suzhou pingtan", "Suzhou Municipal Bureau of Culture, Radio, Television and Tourism overview of Suzhou pingtan art", "Suzhou Pingtan School teaching repertoire", "Shanghai Pingtan Troupe research on pingtan art"]

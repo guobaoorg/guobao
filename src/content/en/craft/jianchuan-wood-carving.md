@@ -1,16 +1,16 @@
 ---
 id: jianchuan-wood-carving
-name: "剑川木雕"
+name: "Jianchuan Woodcarving"
 nameEn: "Jianchuan Woodcarving"
-category: "传统技艺"
-subCategory: "木雕"
-level: "国家级"
-batch: "第二批"
-origin: "云南大理"
+category: "Traditional Craft"
+subCategory: "Wood Carving"
+level: "National"
+batch: "Second Batch"
+origin: "Dali, Yunnan"
 province: yunnan
-provinceName: "云南省"
+provinceName: "Yunnan"
 inheritor: ""
-tags: ["传统技艺", "木雕", "国家级非遗"]
+tags: ["Traditional Craft","Wood Carving","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《剑川木雕》","云南省文化和旅游厅《剑川木雕》","云南大理文化馆《剑川木雕传承资料》"]

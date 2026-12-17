@@ -44,17 +44,17 @@ const sectionLabels = lang === 'zh'
         <div class="relic-detail__meta">
           <span class="meta-tag era">{data.era}</span>
           <span class="meta-tag category">{data.category}</span>
-          {data.batch > 0 && <span class="meta-tag badge">禁止出境展览 · 第 {data.batch} 批</span>}
+          {data.batch > 0 && <span class="meta-tag badge">{lang === 'zh' ? `禁止出境展览 · 第 ${data.batch} 批` : `Restricted from overseas exhibition · Batch ${data.batch}`}</span>}
           {data.protection && <span class="meta-tag protection">{data.protection}</span>}
         </div>
         {data.museum && (
           <div class="relic-detail__museum">
-            📍 {lang === 'zh' ? '现藏' : 'Collection'}：{data.museum}
-            {data.excavation && <span class="relic-detail__excavation">（{data.excavation}）</span>}
+            📍 {lang === 'zh' ? '现藏：' : 'Collection: '}{data.museum}
+            {data.excavation && <span class="relic-detail__excavation">{lang === 'zh' ? `（${data.excavation}）` : ` (${data.excavation})`}</span>}
           </div>
         )}
         {data.confidence === 'low' && (
-          <div class="relic-detail__notice">⚠️ 该内容存在待核实信息（AI 多维验证标记为低置信度）</div>
+          <div class="relic-detail__notice">{lang === 'zh' ? '⚠️ 该内容存在待核实信息（AI 多维验证标记为低置信度）' : '⚠️ Some details are awaiting verification (flagged low confidence by multi-dimensional review).'}</div>
         )}
       </header>
       <ItemGallery site="relics" itemId={data.id} title={data.name} lang={lang} />

@@ -3,12 +3,12 @@ id: northeast-china-tiger-and-leopard-national-park
 name: "Northeast China Tiger and Leopard National Park"
 nameEn: "Northeast China Tiger and Leopard National Park"
 scientificName: "National Park"
-category: "国家公园"
-distribution: "吉林省"
+category: "National Parks"
+distribution: "Jilin"
 province: jilin
-provinceName: "吉林省"
-protection: "国家级"
-tags: ["National Park", "Nature Treasure"]
+provinceName: "Jilin"
+protection: "National Level"
+tags: ["National Park","Nature Treasure"]
 confidence: "high"
 contentStatus: published
 sources: ["National Forestry and Grassland Administration plan for the Northeast China Tiger and Leopard National Park", "Northeast China Tiger and Leopard National Park Administration monitoring report", "Jilin Forestry and Grassland Bureau overview of the Jilin section of the park", "Heilongjiang Forestry and Grassland Bureau overview of the Heilongjiang section of the park", "Tiger and Leopard Monitoring and Research Centre study of wild tiger and leopard populations"]

@@ -1,15 +1,15 @@
 ---
 id: tibetan-opera
 name: "Tibetan Opera"
-category: "传统戏剧"
-subCategory: "戏曲"
+category: "Traditional Opera"
+subCategory: "Opera"
 level: "National"
-batch: "第一批"
-origin: "西藏"
+batch: "First Batch"
+origin: "Tibet"
 province: xizang
-provinceName: "西藏自治区"
+provinceName: "Tibet"
 inheritor: ""
-tags: ["传统戏剧", "戏曲", "National ICH"]
+tags: ["Traditional Opera","Opera","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Tibetan opera", "Tibet Autonomous Region Department of Culture overview of Tibetan opera", "Tibet Autonomous Region Tibetan Opera Troupe collection of traditional plays", "Institute of Traditional Opera Research, Chinese Academy of Arts study of Tibetan opera", "UNESCO Representative List of the Intangible Cultural Heritage of Humanity: Tibetan opera"]

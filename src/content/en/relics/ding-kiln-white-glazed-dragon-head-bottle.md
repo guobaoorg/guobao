@@ -1,15 +1,15 @@
 ---
 id: ding-kiln-white-glazed-dragon-head-bottle
 name: "Northern Song Ding Kiln White-glazed Dragon-head Bottle with Carved Lotus Petals"
-era: "北宋"
-category: "瓷器"
-museum: "定州市博物馆"
+era: "Northern Song"
+category: "Porcelain"
+museum: "Dingzhou Museum"
 province: hebei
-provinceName: "河北省"
+provinceName: "Hebei"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1969 from the Jingzhongyuan pagoda crypt, Ding County, Hebei"
-tags: ["Porcelain", "Northern Song", "Forbidden from Export"]
+tags: ["Porcelain","Northern Song","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Dingzhou Museum collection note on the Northern Song Ding kiln white-glazed dragon-head bottle with lotus petals", "Hebei Provincial Cultural Heritage Bureau feature on Dingzhou Museum", "Dingzhou News feature on the king of Ding porcelain", "Headline feature on Hebei's relic forbidden from export, the Ding kiln dragon-head bottle"]

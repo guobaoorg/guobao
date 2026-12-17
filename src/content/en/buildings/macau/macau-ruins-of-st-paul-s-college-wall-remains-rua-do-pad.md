@@ -7,7 +7,7 @@ city: Peninsula
 district: Peninsula
 category: Ancient Architectures
 era: Ming Dynasty to Qing Dynasty
-batch: 1992年法令
+batch: "1992 Ordinance"
 tags:
   - Temples
   - Mazu

@@ -7,7 +7,7 @@ city: Yuanlang District
 district: Yuanlang District
 category: Temple Architecture
 era: '1921'
-batch: 2010年5月17日确认
+batch: "Confirmed 17 May 2010"
 tags:
   - Taoist Architecture
 contentStatus: published

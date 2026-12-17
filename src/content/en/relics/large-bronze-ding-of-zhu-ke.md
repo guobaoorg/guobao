@@ -3,13 +3,13 @@ id: large-bronze-ding-of-zhu-ke
 name: "Large Bronze Ding of Zhu Ke"
 era: "Warring States"
 category: "Bronze"
-museum: "安徽博物院"
+museum: "Anhui Museum"
 province: anhui
-provinceName: "安徽省"
+provinceName: "Anhui"
 batch: 1
 protection: "Grade I"
 excavation: "Unearthed in 1933 from the Chu royal tomb at Lisan Gudui, Zhujiaji, Shouxian, Anhui"
-tags: ["Bronze", "Warring States", "Forbidden from Export"]
+tags: ["Bronze","Warring States","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["National Cultural Heritage Administration, 'First Batch of Cultural Relics Prohibited from Overseas Exhibition' (2002)", "Anhui Museum, 'Great Bronze Ding of Zhu Ke' collection page", "Anhui Provincial Museum, research materials on bronzes from the Shouxian Chu tomb"]

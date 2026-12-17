@@ -7,7 +7,7 @@ city: Bei District
 district: Bei District
 category: Public Architecture
 era: '1962'
-batch: 2009年12月18日确认
+batch: "Confirmed 18 December 2009"
 tags:
   - Modernist Architecture
 contentStatus: published

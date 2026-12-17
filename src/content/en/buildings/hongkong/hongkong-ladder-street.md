@@ -7,7 +7,7 @@ city: Zhongxi District
 district: Zhongxi District
 category: Residential Architecture
 era: 1930s and Earlier
-batch: 2010年11月10日确认
+batch: "Confirmed 10 November 2010"
 tags:
   - Village Houses
   - Blue Bricks

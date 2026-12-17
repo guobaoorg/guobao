@@ -3,13 +3,13 @@ id: dragon-pattern-si-gong
 name: "Dragon-pattern Si Gong of the Shang Dynasty"
 era: "Shang"
 category: "Bronze"
-museum: "山西博物院"
+museum: "Shanxi Museum"
 province: shanxi
-provinceName: "山西省"
+provinceName: "Shanxi"
 batch: 3
 protection: "Grade I"
 excavation: "Unearthed in 1959 at Taohuazhuang, Shilou, Shanxi"
-tags: ["Bronze", "Shang", "Forbidden from Export"]
+tags: ["Bronze","Shang","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["National Cultural Heritage Administration, 'Third Batch of Cultural Relics Prohibited from Overseas Exhibition' (2013)", "Shanxi Museum, 'Dragon-shaped Gong' collection page"]

@@ -1,16 +1,16 @@
 ---
 id: batik-miao
-name: "苗族蜡染技艺"
+name: "Miao Batik"
 nameEn: "Miao Batik"
-category: "传统技艺"
-subCategory: "印染"
-level: "国家级"
-batch: "第二批"
-origin: "贵州"
+category: "Traditional Craft"
+subCategory: "Dyeing & Printing"
+level: "National"
+batch: "Second Batch"
+origin: "Guizhou"
 province: guizhou
-provinceName: "贵州省"
+provinceName: "Guizhou"
 inheritor: ""
-tags: ["传统技艺", "印染", "国家级非遗"]
+tags: ["Traditional Craft","Dyeing & Printing","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《苗族蜡染技艺》","贵州省文化和旅游厅《苗族蜡染技艺》","贵州文化馆《苗族蜡染技艺传承资料》"]

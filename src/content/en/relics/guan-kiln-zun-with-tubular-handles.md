@@ -1,15 +1,15 @@
 ---
 id: guan-kiln-zun-with-tubular-handles
 name: "Northern Song Guan Kiln Zun with Tubular Handles"
-era: "北宋"
-category: "瓷器"
-museum: "吉林省博物院"
+era: "Northern Song"
+category: "Porcelain"
+museum: "Jilin Provincial Museum"
 province: jilin
-provinceName: "吉林省"
+provinceName: "Jilin"
 batch: 3
 protection: "Grade I"
 excavation: ""
-tags: ["Porcelain", "Northern Song", "Guan Kiln", "Forbidden from Export"]
+tags: ["Porcelain","Northern Song","Guan Kiln","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Jilin Daily article on the only relic from Jilin forbidden from exhibition abroad", "CCTV News cultural calendar feature on the Guan kiln jar with tubular handles", "China Jilin Web feature on the Guan kiln green-glazed jar with tubular handles", "Palace Museum collection note on the Guan kiln powder-blue vase with bow-string pattern"]

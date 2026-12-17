@@ -1,18 +1,18 @@
 ---
 id: blue-and-white-underglaze-red-porcelain-granary
 name: "Blue-and-white Underglaze-red Porcelain Granary"
-era: "元代"
-category: "瓷器"
-museum: "江西省博物馆"
+era: "Yuan"
+category: "Porcelain"
+museum: "Jiangxi Provincial Museum"
 province: jiangxi
-provinceName: "江西省"
+provinceName: "Jiangxi"
 batch: 1
 protection: "Grade I"
-excavation: "1974年江西景德镇市郊凌氏墓"
-tags: ["瓷器", "元代", "禁止出境展览"]
+excavation: "Ling family tomb on the outskirts of Jingdezhen, Jiangxi, excavated in 1974"
+tags: ["Porcelain","Yuan","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
-sources: ["江西省博物馆官网《元青花釉里红楼阁式谷仓》藏品资料", "国家文物局首批禁止出国（境）展览文物名录", "《文物》景德镇凌氏墓出土瓷器研究"]
+sources: ["Jiangxi Provincial Museum official website, collection record for the Yuan blue-and-white granary with underglaze-red decoration","National Cultural Heritage Administration, First List of Cultural Relics Prohibited from Exhibition Abroad","Studies on porcelain unearthed from the Ling family tomb in Jingdezhen, Wenwu (Cultural Relics)"]
 ---
 
 ## Introduction

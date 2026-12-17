@@ -3,12 +3,12 @@ id: jiuzhaigou-valley
 name: "Jiuzhaigou Valley"
 nameEn: "Jiuzhaigou Valley"
 scientificName: "World Natural Heritage"
-category: "世界自然遗产"
-distribution: "四川省"
+category: "World Natural Heritage"
+distribution: "Sichuan"
 province: sichuan
-provinceName: "四川省"
-protection: "世界自然遗产"
-tags: ["World Natural Heritage", "Nature Treasure"]
+provinceName: "Sichuan"
+protection: "World Natural Heritage"
+tags: ["World Natural Heritage","Nature Treasure"]
 confidence: "high"
 contentStatus: published
 sources: ["UNESCO World Heritage Centre description of the Jiuzhaigou Valley Scenic and Historic Interest Area", "Jiuzhaigou Scenic Area Administration report on World Heritage protection and management", "Sichuan Forestry and Grassland Bureau note on the Jiuzhaigou National Nature Reserve", "Ngawa Prefecture Government account of post-earthquake ecological restoration in Jiuzhaigou", "Chengdu Institute of Biology, Chinese Academy of Sciences study of lake ecology in Jiuzhaigou"]

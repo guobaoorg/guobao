@@ -1,16 +1,16 @@
 ---
 id: zhoushan-luogu
-name: "舟山锣鼓"
+name: "Zhoushan Luogu"
 nameEn: "Zhoushan Luogu"
-category: "传统音乐"
-subCategory: "锣鼓"
-level: "国家级"
-batch: "第一批"
-origin: "浙江舟山"
+category: "Traditional Music"
+subCategory: "Gongs & Drums"
+level: "National"
+batch: "First Batch"
+origin: "Zhoushan, Zhejiang"
 province: zhejiang
-provinceName: "浙江省"
+provinceName: "Zhejiang"
 inheritor: ""
-tags: ["传统音乐", "锣鼓", "国家级非遗"]
+tags: ["Traditional Music","Gongs & Drums","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《舟山锣鼓》","浙江省文化和旅游厅《舟山锣鼓》","浙江舟山文化馆《舟山锣鼓传承资料》"]

@@ -1,16 +1,16 @@
 ---
 id: weiqi
-name: "围棋"
+name: "Go (Weiqi)"
 nameEn: "Go (Weiqi)"
-category: "传统体育、游艺与杂技"
-subCategory: "棋类"
-level: "国家级"
-batch: "第二批"
-origin: "全国"
+category: "Traditional Sports, Games & Acrobatics"
+subCategory: "Chess & Board Games"
+level: "National"
+batch: "Second Batch"
+origin: "Nationwide"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 inheritor: ""
-tags: ["传统体育、游艺与杂技", "棋类", "国家级非遗"]
+tags: ["Traditional Sports, Games & Acrobatics","Chess & Board Games","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《围棋》","北京市文化和旅游厅《围棋》","全国文化馆《围棋传承资料》"]

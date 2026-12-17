@@ -1,16 +1,16 @@
 ---
 id: qingming-festival
-name: "清明节"
+name: "Qingming Festival"
 nameEn: "Qingming Festival"
-category: "民俗"
-subCategory: "岁时节令"
-level: "国家级"
-batch: "第一批"
-origin: "全国"
+category: "Folk Customs"
+subCategory: "Seasonal Festivals"
+level: "National"
+batch: "First Batch"
+origin: "Nationwide"
 province: shanxi
-provinceName: "山西省"
+provinceName: "Shanxi"
 inheritor: ""
-tags: ["民俗", "岁时节令", "国家级非遗"]
+tags: ["Folk Customs","Seasonal Festivals","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《清明节》","文化和旅游部《中国传统节日》","山西省非物质文化遗产保护中心《寒食清明习俗》"]

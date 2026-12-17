@@ -1,15 +1,15 @@
 ---
 id: painted-pottery-two-handled-jar-with-applied-human-figures
 name: "Painted Pottery Two-handled Jar with Applied Human Figures"
-era: "新石器时代"
-category: "陶器"
-museum: "中国国家博物馆"
+era: "Neolithic"
+category: "Pottery"
+museum: "National Museum of China"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1974 from the Liuwan cemetery, Ledu, Qinghai"
-tags: ["Pottery", "Neolithic", "Forbidden from Export"]
+tags: ["Pottery","Neolithic","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "National Museum of China collection note on the painted jar with applied human figure", "Gansu Majiayao Culture Research Association article on the painted jar", "People's Daily Qinghai channel feature on Liuwan", "Shishi Daily article on human-shaped pottery of the Majiayao culture"]

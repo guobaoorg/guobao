@@ -1,9 +1,9 @@
 # HANDOFF.md · 国保地图（guobao.org）重构项目 · AI 交接文档
 
 > 写给**接手这个项目的下一个 AI**。先读本文，再按需读 `PROJECT-SUMMARY.md`、`REFACTOR-PLAN.md`。
-> 最后更新：2026-12-17（阶段 0–4 全部完成；阶段 5 本地全量构建与验收全绿，生产切换待确认）
-> 唯一执行计划：`MASTER-PLAN-v4.md`（v4.0，2026-12-16）。`MASTER-PLAN.md` v3.0 仅作历史文档。
-> 剩余事项：阶段 5 的**生产切换 / DNS / 301 / 回滚预案**，须获得用户明确确认后再执行；本地内容、图片与全量验收均已完成。
+> 最后更新：2026-12-17（阶段 0–4 全部完成；全站 UI 审计修复完成；本地全量构建与验收全绿，生产切换待确认）
+> 唯一执行计划：`MASTER-PLAN-v4.md`（v4.0，2026-12-16，已追加 2026-12-17 UI 审计结论）。`MASTER-PLAN.md` v3.0 仅作历史文档。
+> 剩余事项：阶段 5 的**生产切换 / DNS / 301 / 回滚预案**，须获得用户明确确认后再执行；本地内容、图片、UI 修复与全量验收均已完成（待提交推送）。
 
 ---
 
@@ -133,16 +133,19 @@ data/.geo-key（64位hex，不进git）
 | 后台进程被回收 | 上一轮 `(python ... &)` 起的服务器下轮就没了 | 用 `run_in_background: true` 的持久后台任务（bash 工具） |
 | 首页 portals 指外链 | 首页四大主题卡片指向 `https://relics.guobao.org` | 三站目前在主仓库内，改站内 `localePath`（relics/nature/craft）；sites 仍是外部子域名 |
 | 生成内容混英文 | 中文段落里出现 `biodiversity`/`heritage` | 生成脚本模板字符串要写中文，逐条检查 |
+| **Leaflet CSS 从未引入** | 地图页/首页地图 pane、tile、marker、控件按文档流竖排，`scrollWidth=2427`、页高约 5000px | `BaseLayout.astro` 顶部在 `global.css` 之前 import `leaflet/dist/leaflet.css` 与 `leaflet.markercluster/dist/MarkerCluster.css`；地图样式统一进 `src/styles/global.css` |
+| **英文内容页元数据仍为中文** | 英文站 UI 混入中文年代、类别、馆名、批次、分布、来源、作者 | 英文 frontmatter 做可见字段本地化；`src/content/en` 可见文本 CJK 扫描为 0（仅隐藏 `craft.sources`/`nature.sources` 部分中文，及图片作者署名保留原名） |
+| **Astro 数据缓存双份** | 源文件与 dev 已更新，但 `dist` 仍产出旧内容 | dev 用 `.astro/data-store.json`，build 用 `node_modules/.astro/data-store.json`；内容大改后若 `dist` 与源不一致，先删这两处缓存再 `npm run build` |
 
 ---
 
 ## 6. 内容数据模型速查
 
-**buildings**（5469×2，`contentStatus: migrated`）：`id name province provinceName city district category era batch tags contentStatus` + sections(desc/hist/arch/feat)
-**trails**（37×2）：`id title subtitle type icon color description stopCount` + sections(desc/route)
-**relics**（144×2，除示范样条 `bianzhong-chime-bells-of-marquis-yi-of-zeng` 为 published 外均为 draft）：`id name era category museum province provinceName batch protection excavation tags confidence contentStatus sources` + sections(简介/历史/本体/价值)
-**nature**（35×2，除示范样条 `giant-panda` 为 published 外均为 draft）：`id name nameEn scientificName category protection iucn distribution province provinceName tags confidence contentStatus sources` + sections
-**craft**（64×2，除示范样条 `longquan-celadon` 为 published 外均为 draft）：`id name category subCategory level batch origin province provinceName inheritor tags confidence contentStatus sources` + sections(简介/历史渊源/技艺流程/文化价值)
+**buildings**（5469×2，全部 published）：`id name province provinceName city district category era batch tags contentStatus` + sections(desc/hist/arch/feat)
+**trails**（43×2，中英对称 + 6 cross）：`id title subtitle type icon color description stopCount` + sections(desc/route)
+**relics**（195×2，全部 published）：`id name era category museum province provinceName batch protection excavation tags confidence contentStatus sources` + sections(简介/历史/本体/价值)
+**nature**（100×2，全部 published）：`id name nameEn scientificName category protection iucn distribution province provinceName tags confidence contentStatus sources` + sections
+**craft**（300×2，全部 published）：`id name category subCategory level batch origin province provinceName inheritor tags confidence contentStatus sources` + sections(简介/历史渊源/技艺流程/文化价值)
 
 **参照表** `data/fact-reference.json`：
 - `forbiddenExportRelics.batch1_2002`（64 条）/ `batch2_2012_painting`（37 条）/ `batch3_2013`（43 条，**应为 94 条，待补**）
@@ -152,24 +155,36 @@ data/.geo-key（64位hex，不进git）
 
 ---
 
-## 7. 待办（按 `MASTER-PLAN.md` 阶段推进，2026-12-16 更新）
+## 7. 待办与完成状态（2026-12-17 更新）
 
-### 已完成（阶段 0 / 阶段 1）
-- [x] `.gitignore` / `prebuild-geo.mjs` / `package.json` 修复；本地构建 13150 页
-- [x] `git init` + 首提交 + 推送 `guobaoorg/guobao`；Pages + Secrets + `test.guobao.org` 上线
-- [x] `CONTENT-STANDARD.md`、`scripts/verify-content.mjs`、`reports/content-audit.*`
-- [x] 三站 243 条 `contentStatus` 回退 `draft`，生成 `data/rewrite-queue.json`
-- [x] 3 条示范样条重写并通过 `verify-content --gate`
+### 内容与图片（阶段 0–4，已完成）
+- [x] 阶段 0–1：发布阻断修复、路由/导航/主题/无障碍、`CONTENT-STANDARD.md`、`verify-content.mjs` 与全套 verify 脚本
+- [x] 阶段 2：图片体系 556 张（relics 157/195、nature 100/100、craft 299/300），全部免费商业许可、署名完整；194 张 fallback 显式标注“非该条目专属实拍”
+- [x] 阶段 3：relics 195 / nature 100 / craft 300 全部 published pass（`verify-content --gate` 6064 条全过）
+- [x] 阶段 4：buildings 5469 全量 published pass；trails 43 对中英 + 6 cross 校验 0 fail
+- [x] 本地构建 13,879 页，`verify:all` 全绿；已推送里程碑 `65c22350` 到 `main` 与 `test`
 
-### 下一步（阶段 2A · relics 195 件，最高优先）
-1. `data/fact-reference.json` 补全 `batch3_2013` 至 94 件（现 43，缺 51）
-2. `data/museum-coordinates.json` 补 3 座缺坐标的博物馆（现 141/144）
-3. 按 `data/rewrite-queue.json` 分批重写 relics 144 条 + 新增 51 条；每批 `verify-content` fail 清零
-4. 之后：阶段 2B nature（35 重写 → ~100）、2C craft（64 重写 → ~300）
+### 全站 UI 审计（2026-12-17，已完成并待提交）
+| 问题 | 修复 | 验证 |
+|---|---|---|
+| Leaflet CSS 从未引入，地图页/首页地图布局损坏（`scrollWidth=2427`、页高 ~5000px） | `BaseLayout.astro` import Leaflet + MarkerCluster CSS；全部地图样式移入 `global.css`，flex/绝对定位/视口高度重写 | 桌面 `/map/` `sw=1440, sh=1234`，地图区 1374×914；移动 `sw=390, sh=930` |
+| 地图标签/英文地图出现 `undefined`；图例、统计、弹窗未本地化 | `getCategoryLabel` 改用 `label/labelEn`；`map.ts` 增加 `mapLang`；地图数据补 `t/g/nameEn` | 中英地图图例、统计、弹窗、年代轴正常 |
+| 暗/亮主题对比度不足；accent 按钮浅色下不可读 | 新增 `--accent-contrast`；调整 `--text-muted`/`--text-secondary`；cluster 44px | 主题切换持久化（`localStorage.guobao_theme`）通过；地图 cluster 44px |
+| 194 张 fallback 描述 `undefined所属…` | 重写中英文描述；全部 556 条 `descriptionEn` 补齐 | `verify-images` 556/0/0 |
+| 英文页面混中文（UI 模板、文物/自然/非遗/建筑/路线元数据） | 模板本地化；英文可见 frontmatter/正文全量英译；仅图片作者署名保留原名、`/en/404/` 中文首页语言链接 | dist 6938 个英文 HTML 扫描：仅 90 个文件含 CJK = 1 个语言链接 + 89 个图片作者署名 |
+| 英文 404 仍为中文体验 | 根 `404.astro` 对 `/en/*` 路径 `location.replace('/en/404/')` | `/en/this-page-does-not-exist/` → `/en/404/`，title/h1 英文 |
+| 画廊页初始高度 29,442px，图片全部一次性加载 | 中英画廊 `PAGE_SIZE=36` 渐进加载 + “加载更多图片 / Load more images”；筛选重置 36 | 初始 36 项 sh=4329，点击后 72 项 |
+| 建筑详情位置标签重复（市=区县或区=区县，436 页） | zh/en building 详情模板对 `provinceName/city/district` 去重 | 英文 City Hall：`Hong Kong Special Administrative Region Zhongxi District` 不再重复 |
 
-### 后续阶段（详见 `MASTER-PLAN.md`）
-5. 阶段 3 图片体系（采集管线 + 图片分站 + 版权清单 + 页面接入）
-6. 阶段 4 国保 5469 条 S/A/B 分级重做
+### 仍待处理 / 已知限制
+1. **生产切换 / DNS / 301 / 回滚**：`guobao.org` 仍由旧仓库 `guobaoorg/www` 提供，须用户明确确认后再动
+2. **性能复测**：本轮未重跑 Lighthouse；`/map/` 一次加载全部 6064 点位、TBT 偏高（旧基线 57/92/96/100），是下一步重点优化项
+3. **小触控控件**：首页/详情页 28–32px 控件通过 WCAG 24px 最低线但低于 44px 推荐值
+4. **长列表**：en/zh craft 300 卡在 390px 下页高约 36k px，尚未分页；gallery 已有渐进加载
+5. **英文 craft 部分正文模板化**：不属 UI 范畴，但以“出版级”标准可继续精修
+6. **本轮修复尚未 git commit / push**（截至本文更新时）
+
+详见 `PROJECT-SUMMARY.md` §7/§9 与 `MASTER-PLAN-v4.md` 顶部执行快照。
 7. 阶段 5 体验/SEO/404/搜索收口 → `guobao.org` 正式切换
 
 ---

@@ -3,13 +3,13 @@ id: large-jade-ge-dagger-axe
 name: "Large Jade Ge Dagger-axe"
 era: "Shang"
 category: "Jade"
-museum: "湖北省博物馆"
+museum: "Hubei Provincial Museum"
 province: hubei
-provinceName: "湖北省"
+provinceName: "Hubei"
 batch: 1
 protection: "Grade I"
 excavation: "Unearthed in 1974 from Tomb 3 at Lijiazui, Panlongcheng, Huangpi, Hubei"
-tags: ["Jade", "Shang", "Forbidden from Export"]
+tags: ["Jade","Shang","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["National Cultural Heritage Administration, 'First Batch of Cultural Relics Prohibited from Overseas Exhibition' (2002)", "Hubei Provincial Museum, 'Large Jade Ge Dagger-axe' collection page", "Hubei Institute of Cultural Relics and Archaeology, Panlongcheng excavation report"]

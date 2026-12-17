@@ -7,7 +7,7 @@ city: Dabu District
 district: Dabu District
 category: Educational Architecture
 era: '1915'
-batch: 2009年12月18日确认
+batch: "Confirmed 18 December 2009"
 tags:
   - Education
 contentStatus: published

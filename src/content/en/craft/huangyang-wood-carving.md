@@ -1,16 +1,16 @@
 ---
 id: huangyang-wood-carving
-name: "黄杨木雕"
+name: "Boxwood Carving"
 nameEn: "Boxwood Carving"
-category: "传统美术"
-subCategory: "木雕"
-level: "国家级"
-batch: "第一批"
-origin: "浙江乐清"
+category: "Traditional Fine Arts"
+subCategory: "Wood Carving"
+level: "National"
+batch: "First Batch"
+origin: "Yueqing, Zhejiang"
 province: zhejiang
-provinceName: "浙江省"
+provinceName: "Zhejiang"
 inheritor: ""
-tags: ["传统美术", "木雕", "国家级非遗"]
+tags: ["Traditional Fine Arts","Wood Carving","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《黄杨木雕》","浙江省文化和旅游厅《黄杨木雕》","浙江乐清文化馆《黄杨木雕传承资料》"]

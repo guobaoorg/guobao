@@ -1,15 +1,15 @@
 ---
 id: guqin-art
 name: "Guqin Art"
-category: "传统音乐"
-subCategory: "古琴"
+category: "Traditional Music"
+subCategory: "Guqin"
 level: "National"
-batch: "第一批"
-origin: "全国"
+batch: "First Batch"
+origin: "Nationwide"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 inheritor: ""
-tags: ["传统音乐", "古琴", "National ICH"]
+tags: ["Traditional Music","Guqin","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for guqin art", "Music Research Institute, Chinese Academy of Arts, guqin art collection", "UNESCO Masterpieces of the Oral and Intangible Heritage of Humanity: guqin", "Central Conservatory of Music study of guqin performance and scholarship", "Chinese Guqin Society record of guqin schools and repertoire"]

@@ -3,13 +3,13 @@ id: painted-pottery-jar-with-stork-fish-and-stone-axe-
 name: "Painted Pottery Jar with Stork, Fish and Stone Axe Design"
 era: "Neolithic"
 category: "Pottery"
-museum: "中国国家博物馆"
+museum: "National Museum of China"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 batch: 1
 protection: "Grade I"
 excavation: "Unearthed in 1978 at Yancun, Linru, Henan"
-tags: ["Pottery", "Neolithic", "Yangshao Culture", "Forbidden from Export"]
+tags: ["Pottery","Neolithic","Yangshao Culture","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["National Cultural Heritage Administration, 'First Batch of Cultural Relics Prohibited from Overseas Exhibition' (2002)", "National Museum of China, 'Painted Pottery Jar with Stork, Fish and Stone Axe' collection page", "Yan Wenming, 'Postscript on the Stork, Fish and Stone Axe Painting', Wenwu 1981(12)"]

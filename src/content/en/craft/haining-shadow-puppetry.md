@@ -1,16 +1,16 @@
 ---
 id: haining-shadow-puppetry
-name: "海宁皮影戏"
+name: "Haining Shadow Puppetry"
 nameEn: "Haining Shadow Puppetry"
-category: "传统戏剧"
-subCategory: "皮影"
-level: "国家级"
-batch: "第一批"
-origin: "浙江海宁"
+category: "Traditional Opera"
+subCategory: "Shadow Puppetry"
+level: "National"
+batch: "First Batch"
+origin: "Haining, Zhejiang"
 province: zhejiang
-provinceName: "浙江省"
+provinceName: "Zhejiang"
 inheritor: ""
-tags: ["传统戏剧", "皮影", "国家级非遗"]
+tags: ["Traditional Opera","Shadow Puppetry","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《海宁皮影戏》","浙江省文化和旅游厅《海宁皮影戏》","浙江海宁文化馆《海宁皮影戏传承资料》"]

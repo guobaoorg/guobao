@@ -1,15 +1,15 @@
 ---
 id: nanjing-yunjin-brocade
 name: "Nanjing Yunjin Weaving"
-category: "传统技艺"
-subCategory: "纺织"
+category: "Traditional Craft"
+subCategory: "Weaving"
 level: "National"
-batch: "第一批"
-origin: "江苏南京"
+batch: "First Batch"
+origin: "Nanjing, Jiangsu"
 province: jiangsu
-provinceName: "江苏省"
+provinceName: "Jiangsu"
 inheritor: ""
-tags: ["传统技艺", "纺织", "National ICH"]
+tags: ["Traditional Craft","Weaving","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Yunjin weaving", "Jiangsu Provincial Department of Culture and Tourism overview of Nanjing Yunjin weaving", "Nanjing Yunjin Museum exhibition of patterns and weaving", "China Brocade Craft Gallery exhibition of fine Yunjin", "School of Arts, Southeast University study of Yunjin art transmission"]

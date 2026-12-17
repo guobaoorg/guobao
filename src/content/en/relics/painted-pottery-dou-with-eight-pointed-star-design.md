@@ -1,15 +1,15 @@
 ---
 id: painted-pottery-dou-with-eight-pointed-star-design
 name: "Painted Pottery Dou with Eight-pointed Star Design"
-era: "新石器时代"
-category: "陶器"
-museum: "山东省文物考古研究所"
+era: "Neolithic"
+category: "Pottery"
+museum: "Shandong Provincial Institute of Cultural Relics and Archaeology"
 province: shandong
-provinceName: "山东省"
+provinceName: "Shandong"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1978 at the Dawenkou site, Tai'an, Shandong"
-tags: ["Pottery", "Neolithic", "Forbidden from Export"]
+tags: ["Pottery","Neolithic","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Shandong Provincial Institute of Cultural Relics and Archaeology note on the eight-pointed star painted dou", "Shandong Publicity Network article on the Dawenkou site", "Confucius Museum lecture series on early ritual culture in Shandong", "Dazhong Daily article on the eight-pointed star painted dou"]

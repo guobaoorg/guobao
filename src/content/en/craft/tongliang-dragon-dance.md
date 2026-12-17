@@ -1,16 +1,16 @@
 ---
 id: tongliang-dragon-dance
-name: "铜梁龙舞"
+name: "Tongliang Dragon Dance"
 nameEn: "Tongliang Dragon Dance"
-category: "传统舞蹈"
-subCategory: "龙舞"
-level: "国家级"
-batch: "第一批"
-origin: "重庆铜梁"
+category: "Traditional Dance"
+subCategory: "Dragon Dance"
+level: "National"
+batch: "First Batch"
+origin: "Tongliang, Chongqing"
 province: chongqing
-provinceName: "重庆市"
+provinceName: "Chongqing"
 inheritor: ""
-tags: ["传统舞蹈", "龙舞", "国家级非遗"]
+tags: ["Traditional Dance","Dragon Dance","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《铜梁龙舞》","重庆市文化和旅游厅《铜梁龙舞》","重庆铜梁文化馆《铜梁龙舞传承资料》"]

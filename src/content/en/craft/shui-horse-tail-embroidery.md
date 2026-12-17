@@ -1,15 +1,15 @@
 ---
 id: shui-horse-tail-embroidery
 name: "Shui Horse-Tail Embroidery"
-category: "传统美术"
-subCategory: "刺绣"
+category: "Traditional Fine Arts"
+subCategory: "Embroidery"
 level: "National"
-batch: "第一批"
-origin: "贵州黔南"
+batch: "First Batch"
+origin: "Qiannan, Guizhou"
 province: guizhou
-provinceName: "贵州省"
+provinceName: "Guizhou"
 inheritor: ""
-tags: ["传统美术", "刺绣", "National ICH"]
+tags: ["Traditional Fine Arts","Embroidery","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Shui horse-tail embroidery", "Guizhou Provincial Department of Culture and Tourism archive of Shui horse-tail embroidery", "Sandu Shui Autonomous County cultural centre materials on horse-tail embroidery", "Guizhou People's Publishing House, Shui Horse-Tail Embroidery", "Guizhou Intangible Cultural Heritage Protection Centre study of Shui horse-tail embroidery"]

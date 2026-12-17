@@ -1,15 +1,15 @@
 ---
 id: yangzhou-pinghua
 name: "Yangzhou Pinghua Storytelling"
-category: "曲艺"
-subCategory: "评话"
+category: "Quyi"
+subCategory: "Pingshu Storytelling"
 level: "National"
-batch: "第一批"
-origin: "江苏扬州"
+batch: "First Batch"
+origin: "Yangzhou, Jiangsu"
 province: jiangsu
-provinceName: "江苏省"
+provinceName: "Jiangsu"
 inheritor: ""
-tags: ["曲艺", "评话", "National ICH"]
+tags: ["Quyi","Pingshu Storytelling","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Yangzhou pinghua", "Jiangsu Provincial Department of Culture and Tourism archive of Yangzhou pinghua", "Yangzhou Quyi Research Institute collection of traditional Yangzhou pinghua texts", "Wang Shaotang oral text, Wu Song", "Jiangsu Literature and Art Publishing House study of Yangzhou pinghua"]

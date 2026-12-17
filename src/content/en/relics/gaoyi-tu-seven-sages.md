@@ -1,15 +1,15 @@
 ---
 id: gaoyi-tu-seven-sages
 name: "Gaoyi Tu (The Seven Sages of the Bamboo Grove)"
-era: "唐代"
+era: "Tang"
 category: "Painting & Calligraphy"
-museum: "上海博物馆"
+museum: "Shanghai Museum"
 province: shanghai
-provinceName: "上海市"
+provinceName: "Shanghai"
 batch: 2
 protection: "Grade I"
 excavation: ""
-tags: ["Painting & Calligraphy", "唐代", "Forbidden from Export"]
+tags: ["Painting & Calligraphy","Tang","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Second batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Shanghai Museum official notes on Sun Wei's Gaoyi Tu handscroll", "People's Daily Online article on Sun Wei's Gaoyi Tu"]

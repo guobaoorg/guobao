@@ -1,15 +1,15 @@
 ---
 id: jade-zun-with-beast-patterns
 name: "Jade Zun with Beast Patterns"
-era: "西晋"
+era: "Western Jin"
 category: "Jade"
-museum: "湖南博物院"
+museum: "Hunan Museum"
 province: hunan
-provinceName: "湖南省"
+provinceName: "Hunan"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1991 from the Western Jin tomb of Liu Hong at Nanchanwan, Huangshantou, Anxiang, Hunan"
-tags: ["Jade", "西晋", "Forbidden from Export"]
+tags: ["Jade","Western Jin","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Hunan Museum collection notes on the jade zun with divine beast patterns", "Wenlv Zhongguo heritage report on the jade zun"]

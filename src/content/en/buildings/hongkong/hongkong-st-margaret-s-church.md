@@ -7,7 +7,7 @@ city: Wanzai District
 district: Wanzai District
 category: Temple Architecture
 era: Circa 1773
-batch: 2010年5月17日确认
+batch: "Confirmed 17 May 2010"
 tags:
   - Brick and Wood Structure
 contentStatus: published

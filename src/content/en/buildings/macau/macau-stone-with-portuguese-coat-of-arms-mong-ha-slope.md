@@ -7,7 +7,7 @@ city: Peninsula
 district: Peninsula
 category: Monument
 era: Ming Dynasty (16th-17th Century)
-batch: 1992年法令
+batch: "1992 Ordinance"
 tags:
   - World Heritage
   - Macau Historic Center

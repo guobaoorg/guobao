@@ -3,13 +3,13 @@ id: mawangdui-silk-book-zhouyi
 name: "Mawangdui Silk Book Zhouyi"
 era: "Han Dynasty"
 category: "Bamboo & Silk Manuscript"
-museum: "湖南博物院"
+museum: "Hunan Museum"
 province: hunan
-provinceName: "湖南省"
+provinceName: "Hunan"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1973 from Mawangdui Han Tomb 3, Changsha, Hunan"
-tags: ["Bamboo & Silk Manuscript", "Han Dynasty", "Forbidden from Export"]
+tags: ["Bamboo & Silk Manuscript","Han Dynasty","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Hunan Museum survey of the Mawangdui Han tomb silk manuscripts", "Hunan Museum Mawangdui Han tomb exhibition object notes", "National Taiwan University of Arts study of the calligraphy of the Mawangdui Zhouyi silk manuscript", "Scholarly study of the silk manuscript Zhouyi and ancient learning"]

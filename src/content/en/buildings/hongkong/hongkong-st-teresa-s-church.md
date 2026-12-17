@@ -7,7 +7,7 @@ city: Jiulongcheng District
 district: Jiulongcheng District
 category: Medical Architecture
 era: '1934'
-batch: 2009年12月18日确认
+batch: "Confirmed 18 December 2009"
 tags:
   - Medicine
   - Colonial Architecture

@@ -1,16 +1,16 @@
 ---
 id: changwo-opera
-name: "藏历新年"
+name: "Tibetan New Year"
 nameEn: "Tibetan New Year"
-category: "民俗"
-subCategory: "节庆"
-level: "国家级"
-batch: "第二批"
-origin: "西藏"
+category: "Folk Customs"
+subCategory: "Festivals"
+level: "National"
+batch: "Second Batch"
+origin: "Tibet"
 province: xizang
-provinceName: "西藏自治区"
+provinceName: "Tibet"
 inheritor: ""
-tags: ["民俗", "节庆", "国家级非遗"]
+tags: ["Folk Customs","Festivals","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《藏历新年》","西藏自治区文化和旅游厅《藏历新年》","西藏文化馆《藏历新年传承资料》"]

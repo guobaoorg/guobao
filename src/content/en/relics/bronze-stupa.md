@@ -3,16 +3,16 @@ id: bronze-stupa
 name: "Bronze Stupa"
 era: "Tang Dynasty"
 category: "Gold & Silver"
-museum: "法门寺博物馆"
+museum: "Famen Temple Museum"
 province: shaanxi
-provinceName: "陕西省"
+provinceName: "Shaanxi"
 batch: 1
 protection: "Grade I"
-excavation: "1987年陕西扶风法门寺塔基地宫"
-tags: ["Gold & Silver", "Tang Dynasty", "Forbidden from Export"]
+excavation: "Crypt beneath the pagoda of Famen Temple, Fufeng, Shaanxi, excavated in 1987"
+tags: ["Gold & Silver","Tang Dynasty","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
-sources: ["法门寺博物馆《法门寺考古发掘报告》", "国家文物局首批禁止出国（境）展览文物名录", "《文物》法门寺地宫出土唐代金银器研究"]
+sources: ["Famen Temple Museum, Archaeological Excavation Report of Famen Temple","National Cultural Heritage Administration, First List of Cultural Relics Prohibited from Exhibition Abroad","Studies on Tang gold and silver wares unearthed from the Famen Temple crypt, Wenwu (Cultural Relics)"]
 ---
 
 ## Introduction

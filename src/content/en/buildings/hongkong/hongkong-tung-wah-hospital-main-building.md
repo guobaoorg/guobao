@@ -7,7 +7,7 @@ city: Zhongxi District
 district: Zhongxi District
 category: Ancestral Hall Architecture
 era: 1763 to 1795
-batch: 2010年11月10日确认
+batch: "Confirmed 10 November 2010"
 tags:
   - Ancestral Hall
 contentStatus: published

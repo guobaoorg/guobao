@@ -1,16 +1,16 @@
 ---
 id: daiju-opera
-name: "傣剧"
+name: "Dai Opera"
 nameEn: "Dai Opera"
-category: "传统戏剧"
-subCategory: "戏曲"
-level: "国家级"
-batch: "第一批"
-origin: "云南德宏"
+category: "Traditional Opera"
+subCategory: "Opera"
+level: "National"
+batch: "First Batch"
+origin: "Dehong, Yunnan"
 province: yunnan
-provinceName: "云南省"
+provinceName: "Yunnan"
 inheritor: ""
-tags: ["传统戏剧", "戏曲", "国家级非遗"]
+tags: ["Traditional Opera","Opera","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《傣剧》","云南省文化和旅游厅《傣剧》","云南德宏文化馆《傣剧传承资料》"]

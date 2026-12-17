@@ -3,13 +3,13 @@ id: pottery-stove
 name: "Pottery Stove from Hemudu"
 era: "Neolithic"
 category: "Pottery"
-museum: "浙江省博物馆"
+museum: "Zhejiang Provincial Museum"
 province: zhejiang
-provinceName: "浙江省"
+provinceName: "Zhejiang"
 batch: 1
 protection: "Grade I"
 excavation: "Unearthed in 1977 at the Hemudu site, Yuyao, Zhejiang"
-tags: ["Pottery", "Neolithic", "Hemudu Culture", "Forbidden from Export"]
+tags: ["Pottery","Neolithic","Hemudu Culture","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["National Cultural Heritage Administration, 'First Batch of Cultural Relics Prohibited from Overseas Exhibition' (2002)", "Zhejiang Provincial Museum, 'Pottery Stove of the Hemudu Culture' collection page", "Baoji Cultural Relics Bureau, 'First Batch of Prohibited Relics: Pottery Stove from Hemudu'"]

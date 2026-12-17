@@ -23,7 +23,7 @@ const images = ((manifest as any).images || []).filter(
         <ImageWithAttribution
           src={img.localPath}
           variants={img.variants || []}
-          alt={`${title} — ${img.description || ''}`}
+          alt={`${title} — ${lang === 'zh' ? img.description : (img.descriptionEn || img.description) || ''}`}
           attribution={img.attribution}
           author={img.author}
           license={img.license}
@@ -34,6 +34,7 @@ const images = ((manifest as any).images || []).filter(
           height={img.height}
           aiLabel={img.type === 'ai'}
           loading="eager"
+          lang={lang}
         />
       ))}
     </div>

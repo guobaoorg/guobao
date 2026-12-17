@@ -1,15 +1,15 @@
 ---
 id: huizhou-three-carvings
 name: "Huizhou Three Carvings"
-category: "传统美术"
-subCategory: "建筑雕刻"
+category: "Traditional Fine Arts"
+subCategory: "Architectural Carving"
 level: "National"
-batch: "第一批"
-origin: "安徽黄山"
+batch: "First Batch"
+origin: "Huangshan, Anhui"
 province: anhui
-provinceName: "安徽省"
+provinceName: "Anhui"
 inheritor: ""
-tags: ["传统美术", "建筑雕刻", "National ICH"]
+tags: ["Traditional Fine Arts","Architectural Carving","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Huizhou three carvings", "Anhui Provincial Department of Culture and Tourism archive of Huizhou three carvings", "Huangshan cultural centre materials on Huizhou three carvings", "Anhui People's Publishing House, Huizhou Three Carvings", "Anhui Jianzhu University study of Huizhou wood, brick and stone carving"]

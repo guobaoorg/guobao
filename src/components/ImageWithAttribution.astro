@@ -18,6 +18,7 @@ interface Props {
   height?: number;
   aiLabel?: boolean;
   loading?: 'lazy' | 'eager';
+  lang?: 'zh' | 'en';
   class?: string;
 }
 
@@ -35,6 +36,7 @@ const {
   height,
   aiLabel = false,
   loading = 'lazy',
+  lang = 'zh',
   class: className = '',
 } = Astro.props;
 
@@ -60,14 +62,14 @@ const sizesAttr = '(max-width: 640px) 100vw, (max-width: 1000px) 720px, 820px';
       class="img-attrib__img"
     />
   </picture>
-  {aiLabel && <div class="img-attrib__ai-badge">AI 生成示意图 · 非实景</div>}
+  {aiLabel && <div class="img-attrib__ai-badge">{lang === 'en' ? 'AI-generated illustration · not a photograph' : 'AI 生成示意图 · 非实景'}</div>}
   {(attribution || description || sourcePage) && (
     <figcaption class="img-attrib__caption">
       {description && <span class="img-attrib__desc">{description}</span>}
       {(attribution || author) && <span class="img-attrib__credit">{attribution || author}</span>}
       <span class="img-attrib__links">
-        {sourcePage && <a href={sourcePage} target="_blank" rel="noopener noreferrer nofollow">来源页</a>}
-        {licenseUrl && <a href={licenseUrl} target="_blank" rel="noopener noreferrer nofollow">{license || '许可协议'}</a>}
+        {sourcePage && <a href={sourcePage} target="_blank" rel="noopener noreferrer nofollow">{lang === 'en' ? 'Source page' : '来源页'}</a>}
+        {licenseUrl && <a href={licenseUrl} target="_blank" rel="noopener noreferrer nofollow">{license || (lang === 'en' ? 'License' : '许可协议')}</a>}
         {!licenseUrl && license && <span>{license}</span>}
       </span>
     </figcaption>

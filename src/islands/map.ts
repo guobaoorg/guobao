@@ -6,7 +6,7 @@
 import L from 'leaflet';
 import 'leaflet.markercluster';
 import { decryptCoordinates, buildGeoIndex, type GeoPoint } from '../utils/geo-decrypt';
-import { buildingCategories, getBuildingCategory, getEarliestDynasty, eras as allEras, eraColors, getEraName, getEraById } from '../utils/config';
+import { buildingCategories, getBuildingCategory, getEarliestDynasty, eras as allEras, eraColors, getEraName, getEraById, getCategoryLabel } from '../utils/config';
 
 declare const L: any;
 
@@ -41,6 +41,7 @@ let mapMarkers: MapMarkerEntry[] = [];
 let activeEraFilter = 'all';
 let activeCategoryFilter = 'all';
 let activeTheme = 'all'; // 当前主题图层
+let mapLang: 'zh' | 'en' = 'zh'; // 当前岛屿语言（用于图例、统计标签、弹窗）
 let geoIndex: Map<string, GeoPoint> | null = null;
 let siteCoordIndex: Map<string, GeoPoint> | null = null; // 三站坐标索引
 
@@ -65,6 +66,7 @@ export async function initMapIsland(container: HTMLElement, options: {
     lang = 'zh', compact = false,
   } = options;
 
+  mapLang = lang;
   container.innerHTML = renderMapShell(lang, compact);
   cacheDOM(container);
   bindEvents(container);
@@ -109,7 +111,7 @@ function renderMapShell(lang: 'zh' | 'en', compact: boolean): string {
   // 类别图例（仅 sites 建筑有细分类别）
   const legendItems = Object.entries(buildingCategories)
     .map(([key, cat]: [string, any]) => {
-      const label = lang === 'zh' ? cat.name : cat.nameEn;
+      const label = getCategoryLabel(cat, lang);
       return `<div class="map__legend-item" data-cat="${key}">
         <span class="map__legend-dot" style="background:${cat.markerColor};"></span>
         <span class="map__legend-label">${cat.icon} ${label}</span>
@@ -218,7 +220,7 @@ function initMap() {
       return L.divIcon({
         html: `<div class="map__cluster map__cluster--${size}"><span>${count}</span></div>`,
         className: 'map__cluster-container',
-        iconSize: L.point(40, 40),
+        iconSize: L.point(44, 44),
       });
     },
   });
@@ -279,9 +281,10 @@ function createMarker(item: any, point: GeoPoint, theme: string, lang: 'zh' | 'e
   marker.bindTooltip(displayName, { direction: 'top', offset: L.point(0, -size / 2 - 4), className: 'route-map__tooltip' });
 
   const detailUrl = getDetailUrl(item, theme, lang);
+  const detailLabel = mapLang === 'en' ? 'View details →' : '查看详情 →';
   const eraText = item.era || item.category || '';
   marker.bindPopup(
-    `<div class="map__popup"><div class="map__popup-header" style="border-left:3px solid ${color};padding-left:8px;"><strong>${icon} ${displayName}</strong></div><div class="map__popup-body"><div class="map__popup-info"><span class="map__popup-era">${eraText}</span></div>${detailUrl ? `<a href="${detailUrl}" target="_blank" class="map__popup-link">查看详情 →</a>` : ''}</div></div>`,
+    `<div class="map__popup"><div class="map__popup-header" style="border-left:3px solid ${color};padding-left:8px;"><strong>${icon} ${displayName}</strong></div><div class="map__popup-body"><div class="map__popup-info"><span class="map__popup-era">${eraText}</span></div>${detailUrl ? `<a href="${detailUrl}" target="_blank" class="map__popup-link">${detailLabel}</a>` : ''}</div></div>`,
     { maxWidth: 280, className: 'map__popup-container' }
   );
 
@@ -345,10 +348,11 @@ function setEraFilter(eraId: string) {
 function updateMapLabel() {
   if (!el.statLabel) return;
   const themeDef = THEMES.find((t) => t.key === activeTheme) || THEMES[0];
-  const themeName = themeDef.label[0];
-  const catName = activeCategoryFilter !== 'all'
-    ? (buildingCategories[activeCategoryFilter]?.name || activeCategoryFilter)
-    : '全部分类';
+  const themeName = themeDef.label[mapLang === 'en' ? 1 : 0];
+  const cat = activeCategoryFilter !== 'all' ? buildingCategories[activeCategoryFilter] : null;
+  const catName = cat
+    ? getCategoryLabel(cat, mapLang)
+    : (activeCategoryFilter !== 'all' ? activeCategoryFilter : (mapLang === 'en' ? 'All categories' : '全部分类'));
   el.statLabel.textContent = `${themeName} · ${catName}`;
 }
 
@@ -380,7 +384,7 @@ function renderTimeline() {
       const color = eraColors[e.id] || '#888';
       const emptyClass = count === 0 ? ' empty' : '';
       return `<div class="era-timeline-block${emptyClass}" data-era="${e.id}" style="--era-color:${color};">
-        <span class="era-timeline-name">${e.name}</span>
+        <span class="era-timeline-name">${getEraName(e, mapLang)}</span>
         <span class="era-timeline-count">${count}</span>
       </div>`;
     })

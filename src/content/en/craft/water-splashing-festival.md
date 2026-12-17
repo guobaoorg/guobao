@@ -1,16 +1,16 @@
 ---
 id: water-splashing-festival
-name: "泼水节"
+name: "Water Splashing Festival"
 nameEn: "Water Splashing Festival"
-category: "民俗"
-subCategory: "节庆"
-level: "国家级"
-batch: "第一批"
-origin: "云南西双版纳"
+category: "Folk Customs"
+subCategory: "Festivals"
+level: "National"
+batch: "First Batch"
+origin: "Xishuangbanna, Yunnan"
 province: yunnan
-provinceName: "云南省"
+provinceName: "Yunnan"
 inheritor: ""
-tags: ["民俗", "节庆", "国家级非遗"]
+tags: ["Folk Customs","Festivals","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《泼水节》","云南省文化和旅游厅《泼水节》","云南西双版纳文化馆《泼水节传承资料》"]

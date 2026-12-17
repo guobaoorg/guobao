@@ -1,15 +1,15 @@
 ---
 id: painted-pottery-basin-with-human-face-and-fish-design
 name: "Painted Pottery Basin with Human Face and Fish Design"
-era: "新石器时代"
-category: "陶器"
-museum: "中国国家博物馆"
+era: "Neolithic"
+category: "Pottery"
+museum: "National Museum of China"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1955 at Banpo, Xi'an, Shaanxi"
-tags: ["Pottery", "Neolithic", "Forbidden from Export"]
+tags: ["Pottery","Neolithic","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "National Museum of China collection note on the painted basin with human face and fish design", "National Museum of China English collection catalogue", "People's Daily Online article on ceramics forbidden from exhibition abroad", "Artron News feature on the human-face-fish painted basin"]

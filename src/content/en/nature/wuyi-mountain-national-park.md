@@ -3,12 +3,12 @@ id: wuyi-mountain-national-park
 name: "Wuyi Mountain National Park"
 nameEn: "Wuyi Mountain National Park"
 scientificName: "National Park"
-category: "国家公园"
-distribution: "福建省"
+category: "National Parks"
+distribution: "Fujian"
 province: fujian
-provinceName: "福建省"
-protection: "国家级"
-tags: ["National Park", "Nature Treasure"]
+provinceName: "Fujian"
+protection: "National Level"
+tags: ["National Park","Nature Treasure"]
 confidence: "high"
 contentStatus: published
 sources: ["National Forestry and Grassland Administration plan for Wuyi Mountain National Park", "Wuyi Mountain National Park Administration report on park construction and management", "Fujian Forestry Bureau overview of the Fujian section of the park", "Jiangxi Forestry Bureau overview of the Jiangxi section of the park", "Fujian Academy of Forestry study of forest ecology in Wuyi Mountain National Park"]

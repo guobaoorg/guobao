@@ -1,15 +1,15 @@
 ---
 id: huangmei-opera
 name: "Huangmei Opera"
-category: "传统戏剧"
-subCategory: "戏曲"
+category: "Traditional Opera"
+subCategory: "Opera"
 level: "National"
-batch: "第一批"
-origin: "安徽安庆"
+batch: "First Batch"
+origin: "Anqing, Anhui"
 province: anhui
-provinceName: "安徽省"
+provinceName: "Anhui"
 inheritor: ""
-tags: ["传统戏剧", "戏曲", "National ICH"]
+tags: ["Traditional Opera","Opera","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Huangmei opera", "Anhui Provincial Department of Culture and Tourism overview of Huangmei opera", "Anhui Huangmei Opera Theatre collection of classic plays", "Anqing Huangmei Opera Art Theatre history of the genre", "School of Arts, Anhui University study of Huangmei opera tunes"]

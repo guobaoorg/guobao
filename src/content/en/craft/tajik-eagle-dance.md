@@ -1,16 +1,16 @@
 ---
 id: tajik-eagle-dance
-name: "塔吉克族鹰舞"
+name: "Tajik Eagle Dance"
 nameEn: "Tajik Eagle Dance"
-category: "传统舞蹈"
-subCategory: "民族舞"
-level: "国家级"
-batch: "第一批"
-origin: "新疆"
+category: "Traditional Dance"
+subCategory: "Ethnic Dance"
+level: "National"
+batch: "First Batch"
+origin: "Xinjiang"
 province: xinjiang
-provinceName: "新疆维吾尔自治区"
+provinceName: "Xinjiang"
 inheritor: ""
-tags: ["传统舞蹈", "民族舞", "国家级非遗"]
+tags: ["Traditional Dance","Ethnic Dance","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《塔吉克族鹰舞》","新疆维吾尔自治区文化和旅游厅《塔吉克族鹰舞》","新疆文化馆《塔吉克族鹰舞传承资料》"]

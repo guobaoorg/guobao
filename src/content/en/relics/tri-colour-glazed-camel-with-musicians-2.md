@@ -1,15 +1,15 @@
 ---
 id: tri-colour-glazed-camel-with-musicians-2
 name: "Tang Tri-colour Glazed Camel with Musicians"
-era: "唐"
-category: "陶器"
-museum: "陕西历史博物馆"
+era: "Tang"
+category: "Pottery"
+museum: "Shaanxi History Museum"
 province: shaanxi
-provinceName: "陕西省"
+provinceName: "Shaanxi"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1959 from a Tang tomb at Zhongbao Village, Xi'an, Shaanxi"
-tags: ["Pottery", "Tang Dynasty", "Forbidden from Export"]
+tags: ["Pottery","Tang Dynasty","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "People's Daily article on the tricolour glazed camel carrying musicians", "People's Daily Online article on ceramics forbidden from exhibition abroad", "Shaanxi Provincial Library Silk Road database entry on the Zhongbao Village camel", "Shaanxi History Museum official Weibo feature on the blue glaze of the camel"]

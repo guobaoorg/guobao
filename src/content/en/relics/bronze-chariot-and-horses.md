@@ -3,13 +3,13 @@ id: bronze-chariot-and-horses
 name: "Bronze Chariot and Horses"
 era: "Qin"
 category: "Bronze"
-museum: "秦始皇兵马俑博物馆"
+museum: "Emperor Qinshihuang's Mausoleum Site Museum"
 province: shaanxi
-provinceName: "陕西省"
+provinceName: "Shaanxi"
 batch: 1
 protection: "Grade I"
 excavation: "Unearthed in 1980 west of the mound of the First Emperor's mausoleum at Lintong, Shaanxi"
-tags: ["Bronze", "Qin", "Forbidden from Export"]
+tags: ["Bronze","Qin","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["National Cultural Heritage Administration, 'First Batch of Cultural Relics Prohibited from Overseas Exhibition' (2002)", "Emperor Qinshihuang's Mausoleum Site Museum, 'Painted Bronze Chariot and Horses' collection page", "Shaanxi Institute of Archaeology, excavation report on the bronze chariots and horses from the First Emperor's mausoleum"]

@@ -3,13 +3,13 @@ id: yangtze-finless-porpoise
 name: "Yangtze Finless Porpoise"
 nameEn: "Yangtze Finless Porpoise"
 scientificName: "Neophocaena asiaeorientalis"
-category: "哺乳动物"
-protection: "国家一级"
-iucn: "极危(CR)"
-distribution: "长江中下游干流及洞庭湖、鄱阳湖"
+category: "Mammals"
+protection: "National Class I Protected"
+iucn: "Critically Endangered (CR)"
+distribution: "Main stream of the middle and lower Yangtze, Dongting Lake and Poyang Lake"
 province: hubei
-provinceName: "湖北省"
-tags: ["Mammal", "Nature Treasure"]
+provinceName: "Hubei"
+tags: ["Mammal","Nature Treasure"]
 confidence: "high"
 contentStatus: published
 sources: ["Ministry of Agriculture and Rural Affairs bulletin on the Yangtze finless porpoise scientific survey", "Institute of Hydrobiology, Chinese Academy of Sciences monitoring report on the porpoise", "IUCN Red List assessment for Neophocaena asiaeorientalis", "Xinhua report on the halt and reversal of the porpoise decline", "Ministry of Agriculture and Rural Affairs rescue action plan for the Yangtze finless porpoise"]

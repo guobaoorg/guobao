@@ -7,7 +7,7 @@ city: Bei District
 district: Bei District
 category: Memorial Architecture
 era: '1923'
-batch: 2009年12月18日确认
+batch: "Confirmed 18 December 2009"
 tags:
   - War of Resistance Memorial
 contentStatus: published

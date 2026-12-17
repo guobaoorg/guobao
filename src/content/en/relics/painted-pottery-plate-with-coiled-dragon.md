@@ -1,15 +1,15 @@
 ---
 id: painted-pottery-plate-with-coiled-dragon
 name: "Painted Pottery Plate with Coiled Dragon"
-era: "新石器时代"
-category: "陶器"
-museum: "中国社会科学院考古研究所"
+era: "Neolithic"
+category: "Pottery"
+museum: "Institute of Archaeology, Chinese Academy of Social Sciences"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1980 from Tomb 3072 at the Taosi site, Xiangfen, Shanxi"
-tags: ["Pottery", "Neolithic", "Forbidden from Export"]
+tags: ["Pottery","Neolithic","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Institute of Archaeology, Chinese Academy of Social Sciences notes on the Taosi painted dragon plate", "China Archaeology Network study of the archaeological origins of the Chinese dragon", "The Paper feature on the painted dragon plate as a ritual vessel", "Yellow River News Network article on early dragon images at Taosi"]

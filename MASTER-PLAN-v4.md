@@ -5,7 +5,7 @@
 > 取代：`MASTER-PLAN.md` v3.0 的执行路线与进度判断（v3 保留为历史文档）
 > 配套：`CONTENT-STANDARD.md`、`HANDOFF.md`、`PROJECT-SUMMARY.md`、`DEPLOYMENT.md`
 >
-> **执行进度快照（2026-12-17）**：阶段 0 ✅、阶段 1 ✅；阶段 2 ✅ 图片体系与覆盖达标：manifest 556 张，`verify-images` 556 images / 0 fail / 0 warn（relics 157/195≈80.5%、nature 100/100、craft 299/300≈99.7%，整体 556/595≈93.4%；其中 194 张同类门类参考图在描述中显式标注“非该条目专属实拍”，relics 157 张均为条目直接对应图）；阶段 3 ✅ relics 195 / nature 100 / craft 300 全部 published pass；阶段 4 ✅ buildings 5469/5469 published pass；阶段 5 🔄 本地全量回归通过：全新构建 13,879 页，`verify:all` 六项全绿（迁移、质量门 6064 条、trails 43、图片 556、路由/内链 292,028、SEO 13,879，标题/描述重复组 0）。**生产切换/DNS 尚未执行，须另行获得用户明确确认。**
+> **执行进度快照（2026-12-17 最终）**：阶段 0 ✅、阶段 1 ✅；阶段 2 ✅ 图片体系与覆盖达标：manifest 556 张，`verify-images` 556 images / 0 fail / 0 warn（relics 157/195≈80.5%、nature 100/100、craft 299/300≈99.7%，整体 556/595≈93.4%；其中 194 张同类门类参考图在描述中显式标注“非该条目专属实拍”，relics 157 张均为条目直接对应图）；阶段 3 ✅ relics 195 / nature 100 / craft 300 全部 published pass；阶段 4 ✅ buildings 5469/5469 published pass；**全站 UI 审计 ✅ 已追加完成**（见文末 §7：修复 Leaflet CSS 缺失导致的地图损坏、英文元数据/模板混中文、194 张 fallback 描述 `undefined`、暗亮对比度、画廊 29k px 超长页、英文 404、建筑位置重复等）；阶段 5 🔄 本地全量回归通过：干净构建 13,879 页，`verify:all` 六项全绿（迁移、质量门 6064 条、trails 43、图片 556、路由/内链 292,028、SEO 13,879，标题/描述重复组 0）；preview 实测地图桌面/移动无横向溢出、主题持久化、画廊渐进加载、en 404 跳转正常。**生产切换/DNS 尚未执行，须另行获得用户明确确认。**
 
 ---
 
@@ -292,3 +292,24 @@
 4. 主题改为跟随系统 + 用户记忆；补路由/死链校验脚本并接入 CI。
 5. 完整重建验证，推送 main 与 test，确认 test.guobao.org 最新构建可访问。
 6. 随后进入阶段 1（trails 修链与校验）与阶段 2/3（图片管线 + nature/craft 扩容并行）。
+
+---
+
+## 7. 全站 UI 审计与修复（2026-12-17 追加，已完成）
+
+用户要求“再检查一遍全站显示风格和 UI，是不是全部都没有问题了”。以出版级标准用本地 dev/preview + Chrome headless CDP + 源码审计覆盖 zh/en、亮/暗主题、1440 桌面与 390 移动、首页/地图/列表/详情/画廊/搜索/404/trails，结论与修复如下：
+
+| 级别 | 发现 | 根因 | 修复 |
+|---|---|---|---|
+| P0 | 地图页与首页地图布局彻底损坏：`scrollWidth=2427`、页高约 5000px；tile/marker/controls 竖排 | 项目从未 import `leaflet/dist/leaflet.css` 与 `MarkerCluster.css` | `BaseLayout.astro` 顶部在 `global.css` 之前引入；全部地图样式移入 `global.css` 并重写 flex/绝对定位/视口高度；删除页面重复 `<style is:global>` |
+| P1 | 地图图例/统计/弹窗出现 `undefined`，英文地图未本地化 | `getCategoryLabel` 误用 `cat.name/nameEn`；`map.ts` 无语言上下文 | 改用 `label/labelEn`；增加 `mapLang`；页面 map data 补齐 `t/g/nameEn` |
+| P1 | 英文站可见中文：模板硬编码 + relics/nature/craft/buildings/trails 英文 frontmatter 元数据与正文零散中文 | 英文内容只翻译了正文，元数据仍是中文 | 模板本地化（ImageWithAttribution/ItemGallery/MobileTabBar/各 en 详情页）；英文可见 frontmatter/正文全量英译；dist 扫描仅余图片作者署名与语言链接 |
+| P1 | 194 张 fallback 图说明出现 `undefined所属…` | manifest description 模板拼接缺字段 | 重写 194 条中英文描述并补齐全部 556 条 `descriptionEn`；`verify-images` 556/0/0 |
+| P1 | 暗色/亮色对比度不足；accent 背景按钮浅色下不可读；cluster 偏小 | 色彩变量与使用场景不匹配 | 新增 `--accent-contrast`，调整 `--text-muted`/`--text-secondary`，cluster 40→44px |
+| P2 | 画廊页初始高度 29,442px、全部图片一次性加载 | 无分页/节流 | 中英画廊 `PAGE_SIZE=36` 渐进显示 + 加载更多按钮；筛选重置 36 |
+| P2 | 英文路径 404 显示中文页 | 根 404 无英文处理 | 根 `404.astro` 内联脚本检测 `/en/` 前缀并 `location.replace('/en/404/')` |
+| P2 | 436 个建筑详情页位置标签重复（city=district） | 模板无条件拼接 `provinceName city · district` | 中英建筑详情模板对省/市/区去重后再显示 |
+
+**最终验收**：清理 `.astro` 与 `node_modules/.astro` 后重新 `npm run build` exit 0（13,879 页），`npm run verify:all` exit 0 全绿；preview 实测地图桌面 `sw=1440/sh=1234`、移动 `sw=390/sh=930`，en 详情主文本 CJK=0，主题切换持久化，画廊 36→72 项，en 404 跳转正确。
+
+**尚未收口（如实保留）**：Lighthouse 未在本轮后重跑（`/map/` 性能 TBT 仍偏高，旧基线 57）；小触控控件 28–32px；craft 列表 300 卡未分页（移动页高约 36k px）；部分英文 craft 正文偏模板化；生产切换/DNS/301/回滚待用户确认；本轮修复尚待提交推送。

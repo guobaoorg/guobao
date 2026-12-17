@@ -7,7 +7,7 @@ city: Coloane
 district: Coloane
 category: Monument
 era: Ming Dynasty (1560)
-batch: 1992年法令
+batch: "1992 Ordinance"
 tags:
   - World Heritage
   - Wharf

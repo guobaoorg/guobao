@@ -1,15 +1,15 @@
 ---
 id: dai-slow-wheel-pottery
 name: "Dai Slow-Wheel Pottery"
-category: "传统技艺"
-subCategory: "陶瓷"
+category: "Traditional Craft"
+subCategory: "Ceramics"
 level: "National"
-batch: "第一批"
-origin: "云南西双版纳"
+batch: "First Batch"
+origin: "Xishuangbanna, Yunnan"
 province: yunnan
-provinceName: "云南省"
+provinceName: "Yunnan"
 inheritor: ""
-tags: ["传统技艺", "陶瓷", "National ICH"]
+tags: ["Traditional Craft","Ceramics","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Dai slow-wheel pottery", "Yunnan Provincial Department of Culture and Tourism archive of Dai slow-wheel pottery", "Xishuangbanna cultural centre materials on Dai slow-wheel pottery", "Yunnan People's Publishing House, Dai Slow-Wheel Pottery", "Yunnan University study of Dai pottery making in Xishuangbanna"]

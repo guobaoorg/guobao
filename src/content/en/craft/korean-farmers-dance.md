@@ -1,16 +1,16 @@
 ---
 id: korean-farmers-dance
-name: "朝鲜族农乐舞"
+name: "Korean Farmers Dance"
 nameEn: "Korean Farmers Dance"
-category: "传统舞蹈"
-subCategory: "民族舞"
-level: "国家级"
-batch: "第一批"
-origin: "吉林"
+category: "Traditional Dance"
+subCategory: "Ethnic Dance"
+level: "National"
+batch: "First Batch"
+origin: "Jilin"
 province: jilin
-provinceName: "吉林省"
+provinceName: "Jilin"
 inheritor: ""
-tags: ["传统舞蹈", "民族舞", "国家级非遗"]
+tags: ["Traditional Dance","Ethnic Dance","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《朝鲜族农乐舞》","吉林省文化和旅游厅《朝鲜族农乐舞》","吉林文化馆《朝鲜族农乐舞传承资料》"]

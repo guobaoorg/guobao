@@ -1,15 +1,15 @@
 ---
 id: jade-screen-with-dongwanggong-and-xiwangmu
 name: "Jade Screen with Dongwanggong and Xiwangmu"
-era: "东汉"
+era: "Eastern Han"
 category: "Jade"
-museum: "定州市博物馆"
+museum: "Dingzhou Museum"
 province: hebei
-provinceName: "河北省"
+provinceName: "Hebei"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1969 from the tomb of Liu Chang, Prince Mu of Zhongshan, Beilingtou, Dingzhou, Hebei"
-tags: ["Jade", "东汉", "Forbidden from Export"]
+tags: ["Jade","Eastern Han","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Dingzhou Museum collection notes on the Eastern Han jade screen", "The Paper heritage feature on the earliest excavated Han jade screen"]

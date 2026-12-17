@@ -7,7 +7,7 @@ city: Yuanlang District
 district: Yuanlang District
 category: Commercial Architecture
 era: 1910s
-batch: 2010年5月19日确认
+batch: "Confirmed 19 May 2010"
 tags:
   - Commerce
 contentStatus: published

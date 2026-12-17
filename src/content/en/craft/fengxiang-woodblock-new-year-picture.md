@@ -1,15 +1,15 @@
 ---
 id: fengxiang-woodblock-new-year-picture
 name: "Fengxiang Woodblock New Year Pictures"
-category: "传统美术"
-subCategory: "木版年画"
+category: "Traditional Fine Arts"
+subCategory: "Woodblock New Year Prints"
 level: "National"
-batch: "第一批"
-origin: "陕西宝鸡"
+batch: "First Batch"
+origin: "Baoji, Shaanxi"
 province: shaanxi
-provinceName: "陕西省"
+provinceName: "Shaanxi"
 inheritor: ""
-tags: ["传统美术", "木版年画", "National ICH"]
+tags: ["Traditional Fine Arts","Woodblock New Year Prints","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Fengxiang woodblock New Year pictures", "Shaanxi Provincial Department of Culture and Tourism archive of Fengxiang New Year pictures", "Baoji Fengxiang District cultural centre materials on Fengxiang New Year pictures", "Shaanxi People's Fine Arts Publishing House, Fengxiang Woodblock New Year Pictures", "Xi'an Academy of Fine Arts study of Fengxiang New Year pictures"]

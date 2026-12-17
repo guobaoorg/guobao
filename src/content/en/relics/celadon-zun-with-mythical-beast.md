@@ -1,15 +1,15 @@
 ---
 id: celadon-zun-with-mythical-beast
 name: "Celadon Zun with Mythical Beast"
-era: "西晋"
-category: "瓷器"
-museum: "南京博物院"
+era: "Western Jin"
+category: "Porcelain"
+museum: "Nanjing Museum"
 province: jiangsu
-provinceName: "江苏省"
+provinceName: "Jiangsu"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1976 from Tomb 4 of the Zhou family cemetery, Yixing, Jiangsu"
-tags: ["Porcelain", "Western Jin", "Forbidden from Export"]
+tags: ["Porcelain","Western Jin","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Nanjing Museum notes on the celadon zun with mythical beast", "People's Daily Online article on ceramics forbidden from exhibition abroad", "inJiangsu feature on national treasures held in Jiangsu", "inJiangsu profile of the Nanjing Museum treasure"]

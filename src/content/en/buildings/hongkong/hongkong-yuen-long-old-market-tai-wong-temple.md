@@ -7,7 +7,7 @@ city: Yuanlang District
 district: Yuanlang District
 category: Residential Architecture
 era: '1934'
-batch: 1985年首次列级，2010年2月4日确定
+batch: "First listed 1985; confirmed 4 February 2010"
 tags:
   - Residence
 contentStatus: published

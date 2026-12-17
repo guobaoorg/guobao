@@ -1,15 +1,15 @@
 ---
 id: chinese-paper-cutting
 name: "Chinese Paper Cutting"
-category: "传统美术"
-subCategory: "剪纸"
+category: "Traditional Fine Arts"
+subCategory: "Paper Cutting"
 level: "National"
-batch: "第一批"
-origin: "全国"
+batch: "First Batch"
+origin: "Nationwide"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 inheritor: ""
-tags: ["传统美术", "剪纸", "National ICH"]
+tags: ["Traditional Fine Arts","Paper Cutting","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for paper-cutting", "UNESCO Representative List of the Intangible Cultural Heritage of Humanity: Chinese paper-cut", "China Folk Literature and Art Association survey of Chinese paper cutting", "National Art Museum of China exhibition of Chinese paper cutting", "Central Academy of Fine Arts study of Chinese folk paper-cut form"]

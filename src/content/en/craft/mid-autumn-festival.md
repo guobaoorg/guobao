@@ -1,16 +1,16 @@
 ---
 id: mid-autumn-festival
-name: "中秋节"
+name: "Mid-Autumn Festival"
 nameEn: "Mid-Autumn Festival"
-category: "民俗"
-subCategory: "岁时节令"
-level: "国家级"
-batch: "第一批"
-origin: "全国"
+category: "Folk Customs"
+subCategory: "Seasonal Festivals"
+level: "National"
+batch: "First Batch"
+origin: "Nationwide"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 inheritor: ""
-tags: ["民俗", "岁时节令", "国家级非遗"]
+tags: ["Folk Customs","Seasonal Festivals","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《中秋节》","文化和旅游部《中国传统节日》","中国民俗学会《中秋岁时记》"]

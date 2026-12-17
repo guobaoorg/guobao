@@ -1,15 +1,15 @@
 ---
 id: mongolian-long-song
 name: "Mongolian Long Song"
-category: "传统音乐"
-subCategory: "民歌"
+category: "Traditional Music"
+subCategory: "Folk Songs"
 level: "National"
-batch: "第一批"
-origin: "内蒙古"
+batch: "First Batch"
+origin: "Inner Mongolia"
 province: neimenggu
-provinceName: "内蒙古自治区"
+provinceName: "Inner Mongolia"
 inheritor: ""
-tags: ["传统音乐", "民歌", "National ICH"]
+tags: ["Traditional Music","Folk Songs","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Mongolian long song", "Inner Mongolia Autonomous Region Department of Culture and Tourism overview of long song", "Inner Mongolia Arts University study of Urtyn duu art", "Research materials on the long song art of Hazhabu", "UNESCO Masterpieces of the Oral and Intangible Heritage of Humanity: Mongolian traditional folk long song"]

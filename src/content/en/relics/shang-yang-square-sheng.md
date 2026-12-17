@@ -1,15 +1,15 @@
 ---
 id: shang-yang-square-sheng
 name: "Shang Yang Square Sheng"
-era: "战国"
-category: "青铜器"
-museum: "上海博物馆"
+era: "Warring States"
+category: "Bronze"
+museum: "Shanghai Museum"
 province: shanghai
-provinceName: "上海市"
+provinceName: "Shanghai"
 batch: 3
 protection: "Grade I"
 excavation: ""
-tags: ["Bronze Ware", "Warring States", "Forbidden from Export"]
+tags: ["Bronze Ware","Warring States","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Shanghai Museum collection record for the Shang Yang square sheng", "The Paper close reading of the Shang Yang square sheng", "China State Finance magazine study of the sheng as a metrological standard", "China Weighing industry article on the Shang Yang square sheng"]

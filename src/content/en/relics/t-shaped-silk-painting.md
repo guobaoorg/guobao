@@ -1,18 +1,18 @@
 ---
 id: t-shaped-silk-painting
 name: "T-shaped Silk Painting"
-era: "西汉"
-category: "书画"
-museum: "湖南博物院"
+era: "Western Han"
+category: "Painting & Calligraphy"
+museum: "Hunan Museum"
 province: hunan
-provinceName: "湖南省"
+provinceName: "Hunan"
 batch: 1
 protection: "Grade I"
-excavation: "1972年湖南长沙马王堆一号汉墓"
-tags: ["书画", "西汉", "禁止出境展览"]
+excavation: "Han Tomb M1 at Mawangdui, Changsha, Hunan, excavated in 1972"
+tags: ["Painting & Calligraphy","Western Han","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
-sources: ["湖南博物院官网《T型帛画》藏品介绍", "国家文物局首批禁止出国（境）展览文物名录", "《长沙马王堆一号汉墓》考古发掘报告"]
+sources: ["Hunan Museum official website, collection introduction to the T-shaped silk painting","National Cultural Heritage Administration, First List of Cultural Relics Prohibited from Exhibition Abroad","Archaeological Excavation Report of Han Tomb No. 1 at Mawangdui, Changsha"]
 ---
 
 ## Introduction

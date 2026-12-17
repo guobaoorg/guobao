@@ -6,7 +6,7 @@ provinceName: Jiangsu Province
 city: Nanjing City
 district: Qinhuai District
 category: Important Modern Historical Sites and Representative Buildings
-era: 1912至1949
+era: "1912–1949"
 batch: The Fifth Batch
 tags:
   - Modernist Architecture

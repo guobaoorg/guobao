@@ -1,18 +1,18 @@
 ---
 id: wooden-coffin-of-mawangdui
 name: "Wooden Coffin of Mawangdui"
-era: "西汉"
-category: "漆器"
-museum: "湖南博物院"
+era: "Western Han"
+category: "Lacquerware"
+museum: "Hunan Museum"
 province: hunan
-provinceName: "湖南省"
+provinceName: "Hunan"
 batch: 1
 protection: "Grade I"
-excavation: "1972年湖南长沙马王堆一号汉墓"
-tags: ["漆器", "西汉", "禁止出境展览"]
+excavation: "Han Tomb M1 at Mawangdui, Changsha, Hunan, excavated in 1972"
+tags: ["Lacquerware","Western Han","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
-sources: ["湖南博物院《马王堆汉墓》陈列资料", "国家文物局首批禁止出国（境）展览文物名录", "《长沙马王堆一号汉墓》考古发掘报告"]
+sources: ["Hunan Museum, exhibition materials for the Mawangdui Han Tombs","National Cultural Heritage Administration, First List of Cultural Relics Prohibited from Exhibition Abroad","Archaeological Excavation Report of Han Tomb No. 1 at Mawangdui, Changsha"]
 ---
 
 ## Introduction

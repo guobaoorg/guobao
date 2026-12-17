@@ -3,13 +3,13 @@ id: money-tree
 name: "Money Tree"
 era: "Eastern Han"
 category: "Bronze"
-museum: "绵阳市博物馆"
+museum: "Mianyang Museum"
 province: sichuan
-provinceName: "四川省"
+provinceName: "Sichuan"
 batch: 1
 protection: "Grade I"
 excavation: "Unearthed in 1990 from Cliff Tomb 2 at Hejiashan, Mianyang, Sichuan"
-tags: ["Bronze", "Eastern Han", "Forbidden from Export"]
+tags: ["Bronze","Eastern Han","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["National Cultural Heritage Administration, 'First Batch of Cultural Relics Prohibited from Overseas Exhibition' (2002)", "Mianyang Museum, 'Eastern Han Money Tree' collection page", "Sichuan Institute of Cultural Relics and Archaeology, brief report on the Hejiashan cliff tombs in Mianyang"]

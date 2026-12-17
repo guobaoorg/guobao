@@ -1,15 +1,15 @@
 ---
 id: putian-wood-carving
 name: "Putian Wood Carving"
-category: "传统美术"
-subCategory: "木雕"
+category: "Traditional Fine Arts"
+subCategory: "Wood Carving"
 level: "National"
-batch: "第二批"
-origin: "福建莆田"
+batch: "Second Batch"
+origin: "Putian, Fujian"
 province: fujian
-provinceName: "福建省"
+provinceName: "Fujian"
 inheritor: ""
-tags: ["传统美术", "木雕", "National ICH"]
+tags: ["Traditional Fine Arts","Wood Carving","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Putian wood carving", "Fujian Provincial Department of Culture and Tourism overview of Putian wood carving", "Putian Municipal People's Government profile of the wood carving city", "Putian Arts and Crafts Association record of Putian carving craft", "Xiamen Academy of Arts and Design, Fuzhou University study of Putian wood carving"]

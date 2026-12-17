@@ -3,12 +3,12 @@ id: shennongjia
 name: "Shennongjia"
 nameEn: "Shennongjia"
 scientificName: "World Natural Heritage"
-category: "世界自然遗产"
-distribution: "湖北省"
+category: "World Natural Heritage"
+distribution: "Hubei"
 province: hubei
-provinceName: "湖北省"
-protection: "世界自然遗产"
-tags: ["World Natural Heritage", "Nature Treasure"]
+provinceName: "Hubei"
+protection: "World Natural Heritage"
+tags: ["World Natural Heritage","Nature Treasure"]
 confidence: "high"
 contentStatus: published
 sources: ["UNESCO World Heritage Centre description of the Shennongjia property", "Shennongjia National Park Administration overview of the protected areas", "Hubei Provincial Forestry Bureau note on the Shennongjia National Nature Reserve", "Shennongjia Forestry District Government account of the World Heritage site", "Institute of Hydrobiology, Chinese Academy of Sciences biodiversity survey of Shennongjia"]

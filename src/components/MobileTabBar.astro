@@ -27,7 +27,7 @@ const isActive = (path: string) => {
 };
 ---
 
-<nav class="mobile-tab-bar" aria-label="底部导航">
+<nav class="mobile-tab-bar" aria-label={lang === 'en' ? 'Bottom navigation' : '底部导航'}>
   <div class="mobile-tab-bar__inner">
     {tabItems.map((item) => (
       <a href={localePath(item.path, lang)} class="mobile-tab-bar__item" class:list={{ active: isActive(item.path) }}>

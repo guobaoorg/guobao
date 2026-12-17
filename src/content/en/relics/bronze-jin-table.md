@@ -3,13 +3,13 @@ id: bronze-jin-table
 name: "Bronze Jin Table from Xichuan"
 era: "Spring and Autumn"
 category: "Bronze"
-museum: "河南博物院"
+museum: "Henan Museum"
 province: henan
-provinceName: "河南省"
+provinceName: "Henan"
 batch: 1
 protection: "Grade I"
 excavation: "Unearthed in 1978 from Tomb 2 at Xiasi, Xichuan, Henan"
-tags: ["Bronze", "Spring and Autumn", "Forbidden from Export"]
+tags: ["Bronze","Spring and Autumn","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["National Cultural Heritage Administration, 'First Batch of Cultural Relics Prohibited from Overseas Exhibition' (2002)", "Henan Museum, 'Cloud-pattern Bronze Jin' collection page", "Henan Institute of Cultural Relics and Archaeology, Xiasi Spring and Autumn Chu Tombs excavation report"]

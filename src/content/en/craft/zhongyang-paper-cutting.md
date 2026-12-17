@@ -1,16 +1,16 @@
 ---
 id: zhongyang-paper-cutting
-name: "中阳剪纸"
+name: "Zhongyang Paper-cutting"
 nameEn: "Zhongyang Paper-cutting"
-category: "传统美术"
-subCategory: "剪纸"
-level: "国家级"
-batch: "第一批"
-origin: "山西中阳"
+category: "Traditional Fine Arts"
+subCategory: "Paper Cutting"
+level: "National"
+batch: "First Batch"
+origin: "Zhongyang, Shanxi"
 province: shanxi
-provinceName: "山西省"
+provinceName: "Shanxi"
 inheritor: ""
-tags: ["传统美术", "剪纸", "国家级非遗"]
+tags: ["Traditional Fine Arts","Paper Cutting","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《中阳剪纸》","山西省文化和旅游厅《中阳剪纸》","山西中阳文化馆《中阳剪纸传承资料》"]

@@ -1,15 +1,15 @@
 ---
 id: seven-holed-jade-blade
 name: "Xia Seven-holed Jade Blade"
-era: "夏"
-category: "玉器"
-museum: "洛阳博物馆"
+era: "Xia"
+category: "Jade"
+museum: "Luoyang Museum"
 province: henan
-provinceName: "河南省"
+provinceName: "Henan"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1975 at the Erlitou site, Yanshi, Henan"
-tags: ["Jade", "Xia", "Erlitou Culture", "Forbidden from Export"]
+tags: ["Jade","Xia","Erlitou Culture","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Luoyang Daily article on the seven-holed jade blade and the puzzle of its use", "Henan Museum exhibit note on the seven-holed jade blade", "Henan Provincial Department of Culture and Tourism feature on seeking the Xia in national treasures", "Wenwu China article on the seven-holed jade blade"]

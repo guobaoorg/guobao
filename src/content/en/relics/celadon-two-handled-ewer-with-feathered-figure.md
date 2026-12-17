@@ -1,15 +1,15 @@
 ---
 id: celadon-two-handled-ewer-with-feathered-figure
 name: "Celadon Two-handled Ewer with Feathered Figure"
-era: "三国吴"
-category: "瓷器"
-museum: "南京市博物馆"
+era: "Eastern Wu (Three Kingdoms)"
+category: "Porcelain"
+museum: "Nanjing Municipal Museum"
 province: jiangsu
-provinceName: "江苏省"
+provinceName: "Jiangsu"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1983 from Tomb 5 at Changgangcun, Yuhuatai, Nanjing, Jiangsu"
-tags: ["Porcelain", "Three Kingdoms Wu", "Forbidden from Export"]
+tags: ["Porcelain","Three Kingdoms Wu","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Nanjing Municipal Museum collection note on the underglaze-painted feathered-figure dish-mouth ewer", "Tencent News feature comparing the feathered-figure ewer with a dotted bowl", "Jiangsu Provincial Information Network article on Nanjing treasures", "inJiangsu feature on national treasures held in Jiangsu"]

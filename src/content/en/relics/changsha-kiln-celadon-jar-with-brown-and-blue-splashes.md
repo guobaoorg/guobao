@@ -1,15 +1,15 @@
 ---
 id: changsha-kiln-celadon-jar-with-brown-and-blue-splashes
 name: "Tang Changsha Kiln Celadon Jar with Brown and Blue Splashes"
-era: "唐"
-category: "瓷器"
-museum: "扬州博物馆"
+era: "Tang"
+category: "Porcelain"
+museum: "Yangzhou Museum"
 province: jiangsu
-provinceName: "江苏省"
+provinceName: "Jiangsu"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1974 from the Tang city site at Shita Road, Yangzhou, Jiangsu"
-tags: ["Porcelain", "Tang Dynasty", "Forbidden from Export"]
+tags: ["Porcelain","Tang Dynasty","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Yangzhou Museum collection note on the celadon jar with brown and blue splashes", "Xinhua feature on the jar with foreign-style pearl-bead roundels", "People's Daily Online article on ceramics forbidden from exhibition abroad", "Sina News article on the Tang Changsha ware jar exported through Yangzhou"]

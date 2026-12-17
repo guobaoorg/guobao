@@ -3,13 +3,13 @@ id: calligraphy-by-wang-xizhi-and-family
 name: "Calligraphy by Wang Xizhi and Family"
 era: "Tang Dynasty"
 category: "Painting & Calligraphy"
-museum: "辽宁省博物馆"
+museum: "Liaoning Provincial Museum"
 province: liaoning
-provinceName: "辽宁省"
+provinceName: "Liaoning"
 batch: 2
 protection: "Grade I"
 excavation: ""
-tags: ["Painting & Calligraphy", "Tang Dynasty", "Forbidden from Export"]
+tags: ["Painting & Calligraphy","Tang Dynasty","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Second batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Liaoning Provincial Museum materials on the Wansui Tongtian copy of Wang family letters", "Shanghai Museum exhibition notes"]

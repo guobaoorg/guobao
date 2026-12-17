@@ -7,7 +7,7 @@ city: Peninsula
 district: Peninsula
 category: Monument
 era: Republic of China (1928)
-batch: 1992年法令
+batch: "1992 Ordinance"
 tags:
   - Church
   - Baroque Style

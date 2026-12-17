@@ -3,13 +3,13 @@ id: chu-slips-on-confucius-and-poetry
 name: "Chu Slips on Confucius and Poetry"
 era: "Warring States"
 category: "Bamboo & Silk Manuscript"
-museum: "上海博物馆"
+museum: "Shanghai Museum"
 province: shanghai
-provinceName: "上海市"
+provinceName: "Shanghai"
 batch: 3
 protection: "Grade I"
 excavation: ""
-tags: ["Bamboo & Silk Manuscript", "Warring States", "Forbidden from Export"]
+tags: ["Bamboo & Silk Manuscript","Warring States","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Shanghai Museum edition of the Warring States Chu bamboo books, volume one", "Guangming Daily article on the Confucius Poetics and early study of the Book of Songs", "Shandong University bamboo studies site article on the editing and study of the Confucius Poetics", "Survey of the Shanghai Museum Warring States Chu bamboo books"]

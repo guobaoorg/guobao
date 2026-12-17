@@ -7,7 +7,7 @@ city: Zhongxi District
 district: Zhongxi District
 category: Temple Architecture
 era: Circa 1699
-batch: 1981年首次列级，2010年5月17日确认
+batch: "First listed 1981; confirmed 17 May 2010"
 tags:
   - Taoist Architecture
 contentStatus: published

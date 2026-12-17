@@ -7,7 +7,7 @@ city: Coloane
 district: Coloane
 category: Monument
 era: Ming Dynasty (1602-1640)
-batch: 1992年法令
+batch: "1992 Ordinance"
 tags:
   - World Heritage
   - Macau Historic Center

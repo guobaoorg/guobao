@@ -1,16 +1,16 @@
 ---
 id: yandi-mausoleum-ceremony
-name: "炎帝陵祭典"
+name: "Yandi Mausoleum Ceremony"
 nameEn: "Yandi Mausoleum Ceremony"
-category: "民俗"
-subCategory: "祭典"
-level: "国家级"
-batch: "第一批"
-origin: "湖南炎陵"
+category: "Folk Customs"
+subCategory: "Rituals & Ceremonies"
+level: "National"
+batch: "First Batch"
+origin: "Yanling, Hunan"
 province: hunan
-provinceName: "湖南省"
+provinceName: "Hunan"
 inheritor: ""
-tags: ["民俗", "祭典", "国家级非遗"]
+tags: ["Folk Customs","Rituals & Ceremonies","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《炎帝陵祭典》","湖南省文化和旅游厅《炎帝陵祭典》","湖南炎陵文化馆《炎帝陵祭典传承资料》"]

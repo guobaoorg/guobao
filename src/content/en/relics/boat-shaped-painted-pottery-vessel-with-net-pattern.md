@@ -1,15 +1,15 @@
 ---
 id: boat-shaped-painted-pottery-vessel-with-net-pattern
 name: "Boat-shaped Painted Pottery Vessel with Net Pattern"
-era: "新石器时代"
-category: "陶器"
-museum: "中国国家博物馆"
+era: "Neolithic"
+category: "Pottery"
+museum: "National Museum of China"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1958 at Beishouling, Baoji, Shaanxi"
-tags: ["Pottery", "Neolithic", "Forbidden from Export"]
+tags: ["Pottery","Neolithic","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "National Museum of China collection note on the boat-shaped painted pot", "People's Daily Online article on familiar classroom relics", "China Archaeology Network article on the net-pattern boat-shaped pot", "Huashang Daily feature on Shaanxi treasures in the National Museum of China"]

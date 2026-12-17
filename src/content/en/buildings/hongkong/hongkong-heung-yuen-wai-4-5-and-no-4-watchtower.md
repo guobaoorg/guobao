@@ -7,7 +7,7 @@ city: Bei District
 district: Bei District
 category: Ancillary Architecture
 era: 1890s
-batch: 2009年12月18日确认
+batch: "Confirmed 18 December 2009"
 tags:
   - Brick and Stone Structure
   - Colonial Architecture

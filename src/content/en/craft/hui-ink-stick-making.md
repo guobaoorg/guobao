@@ -1,15 +1,15 @@
 ---
 id: hui-ink-stick-making
 name: "Hui Ink Stick Making"
-category: "传统技艺"
-subCategory: "文房四宝"
+category: "Traditional Craft"
+subCategory: "Four Treasures of the Study"
 level: "National"
-batch: "第一批"
-origin: "安徽黄山"
+batch: "First Batch"
+origin: "Huangshan, Anhui"
 province: anhui
-provinceName: "安徽省"
+provinceName: "Anhui"
 inheritor: ""
-tags: ["传统技艺", "文房四宝", "National ICH"]
+tags: ["Traditional Craft","Four Treasures of the Study","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Hui ink stick making", "Anhui Provincial Department of Culture and Tourism overview of Hui ink", "Huangshan Municipal People's Government account of the Hui ink capital", "Anhui China Huizhou Culture Museum display on Hui ink", "Tunxi Hu Kaiwen Ink Factory record of Hui ink making technique"]

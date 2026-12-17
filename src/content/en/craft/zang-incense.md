@@ -1,16 +1,16 @@
 ---
 id: zang-incense
-name: "藏族唐卡颜料制作"
+name: "Tibetan Pigment Making"
 nameEn: "Tibetan Pigment Making"
-category: "传统技艺"
-subCategory: "颜料"
-level: "国家级"
-batch: "第二批"
-origin: "西藏"
+category: "Traditional Craft"
+subCategory: "Pigments"
+level: "National"
+batch: "Second Batch"
+origin: "Tibet"
 province: xizang
-provinceName: "西藏自治区"
+provinceName: "Tibet"
 inheritor: ""
-tags: ["传统技艺", "颜料", "国家级非遗"]
+tags: ["Traditional Craft","Pigments","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《藏族唐卡颜料制作》","西藏自治区文化和旅游厅《藏族唐卡颜料制作》","西藏文化馆《藏族唐卡颜料制作传承资料》"]

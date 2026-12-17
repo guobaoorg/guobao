@@ -7,7 +7,7 @@ city: Wanzai District
 district: Wanzai District
 category: Religious Architecture
 era: '1937'
-batch: 1999年12月18日确认
+batch: "Confirmed 18 December 1999"
 tags:
   - Brick and Stone Structure
   - Glazed Tile

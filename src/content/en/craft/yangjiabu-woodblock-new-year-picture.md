@@ -1,15 +1,15 @@
 ---
 id: yangjiabu-woodblock-new-year-picture
 name: "Yangjiabu Woodblock New Year Pictures"
-category: "传统美术"
-subCategory: "木版年画"
+category: "Traditional Fine Arts"
+subCategory: "Woodblock New Year Prints"
 level: "National"
-batch: "第一批"
-origin: "山东潍坊"
+batch: "First Batch"
+origin: "Weifang, Shandong"
 province: shandong
-provinceName: "山东省"
+provinceName: "Shandong"
 inheritor: ""
-tags: ["传统美术", "木版年画", "National ICH"]
+tags: ["Traditional Fine Arts","Woodblock New Year Prints","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Yangjiabu woodblock New Year pictures", "Shandong Provincial Department of Culture and Tourism archive of Yangjiabu New Year pictures", "Weifang Hanting District cultural centre materials on Yangjiabu New Year pictures", "Shandong People's Publishing House, Yangjiabu Woodblock New Year Pictures", "Shandong University of Art and Design study of Yangjiabu New Year pictures"]

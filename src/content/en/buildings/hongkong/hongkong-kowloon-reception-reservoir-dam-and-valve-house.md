@@ -7,7 +7,7 @@ city: Shatian District
 district: Shatian District
 category: Military Architecture
 era: 1890 to 1895
-batch: 1989年首次列级，2009年12月18日确定
+batch: "First listed 1989; confirmed 18 December 2009"
 tags:
   - Military
 contentStatus: published

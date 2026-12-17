@@ -1,16 +1,16 @@
 ---
 id: huadeng-opera
-name: "花灯戏"
+name: "Huadeng Opera"
 nameEn: "Huadeng Opera"
-category: "传统戏剧"
-subCategory: "地方戏曲"
-level: "国家级"
-batch: "第一批"
-origin: "云南玉溪"
+category: "Traditional Opera"
+subCategory: "Regional Opera"
+level: "National"
+batch: "First Batch"
+origin: "Yuxi, Yunnan"
 province: yunnan
-provinceName: "云南省"
+provinceName: "Yunnan"
 inheritor: ""
-tags: ["传统戏剧", "地方戏曲", "国家级非遗"]
+tags: ["Traditional Opera","Regional Opera","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《花灯戏》","云南省文化和旅游厅《花灯戏》","云南玉溪文化馆《花灯戏传承资料》"]

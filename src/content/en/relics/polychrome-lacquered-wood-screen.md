@@ -3,13 +3,13 @@ id: polychrome-lacquered-wood-screen
 name: "Polychrome Lacquered Wood Screen"
 era: "Warring States"
 category: "Lacquerware"
-museum: "湖北省博物馆"
+museum: "Hubei Provincial Museum"
 province: hubei
-provinceName: "湖北省"
+provinceName: "Hubei"
 batch: 1
 protection: "Grade I"
 excavation: "Unearthed in 1965 from Tomb 1 at Wangshan, Jiangling, Hubei"
-tags: ["Lacquerware", "Warring States", "Forbidden from Export"]
+tags: ["Lacquerware","Warring States","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["National Cultural Heritage Administration, 'First Batch of Cultural Relics Prohibited from Overseas Exhibition' (2002)", "Hubei Provincial Museum, 'Polychrome Lacquered Wood Screen' collection page", "Hubei Institute of Cultural Relics and Archaeology, Chu tombs at Wangshan and Shazhong, Jiangling excavation report"]

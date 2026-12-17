@@ -1,15 +1,15 @@
 ---
 id: lai-pan
 name: "Lai Pan"
-era: "西周"
-category: "青铜器"
-museum: "宝鸡青铜器博物馆"
+era: "Western Zhou"
+category: "Bronze"
+museum: "Baoji Bronze Ware Museum"
 province: shaanxi
-provinceName: "陕西省"
+provinceName: "Shaanxi"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 2003 from a bronze hoard at Yangjiacun, Mei County, Shaanxi"
-tags: ["Bronze Ware", "Western Zhou", "Forbidden from Export"]
+tags: ["Bronze Ware","Western Zhou","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Baoji Bronze Ware Museum collection record for the Lai Pan", "Phoenix News feature on the Lai Pan as a bronze book of history", "CCTV News explainer on the Lai Pan", "State Administration of Cultural Heritage article on the Lai Pan inscription"]

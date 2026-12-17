@@ -3,13 +3,13 @@ id: hainan-gibbon
 name: "Hainan Gibbon"
 nameEn: "Hainan Gibbon"
 scientificName: "Nomascus hainanus"
-category: "哺乳动物"
-protection: "国家一级"
-iucn: "极危(CR)"
-distribution: "海南省"
+category: "Mammals"
+protection: "National Class I Protected"
+iucn: "Critically Endangered (CR)"
+distribution: "Hainan"
 province: hainan
-provinceName: "海南省"
-tags: ["Mammal", "Nature Treasure", "National Park"]
+provinceName: "Hainan"
+tags: ["Mammal","Nature Treasure","National Park"]
 confidence: "high"
 contentStatus: published
 sources: ["Hainan Tropical Rainforest National Park Administration species note on the Hainan gibbon", "National Forestry and Grassland Administration report on gibbon population growth", "IUCN Red List assessment for Nomascus hainanus", "Xinhua feature on Bawangling as the home of the Hainan gibbon", "People's Daily article on safeguarding the Hainan gibbon"]

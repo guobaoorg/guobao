@@ -1,15 +1,15 @@
 ---
 id: hebei-bangzi-opera
 name: "Hebei Bangzi Opera"
-category: "传统戏剧"
-subCategory: "戏曲"
+category: "Traditional Opera"
+subCategory: "Opera"
 level: "National"
-batch: "第一批"
-origin: "河北"
+batch: "First Batch"
+origin: "Hebei"
 province: hebei
-provinceName: "河北省"
+provinceName: "Hebei"
 inheritor: ""
-tags: ["传统戏剧", "戏曲", "National ICH"]
+tags: ["Traditional Opera","Opera","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Hebei Bangzi opera", "Hebei Provincial Department of Culture and Tourism archive of Hebei Bangzi", "Hebei Provincial Art Research Institute study of Hebei Bangzi music", "Hebei People's Publishing House, Chronicle of Hebei Bangzi", "Hebei Bangzi Theatre repertoire collection"]

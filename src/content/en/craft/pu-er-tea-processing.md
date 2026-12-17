@@ -1,15 +1,15 @@
 ---
 id: pu-er-tea-processing
 name: "Pu-er Tea Processing"
-category: "传统技艺"
-subCategory: "制茶"
+category: "Traditional Craft"
+subCategory: "Tea Making"
 level: "National"
-batch: "第一批"
-origin: "云南"
+batch: "First Batch"
+origin: "Yunnan"
 province: yunnan
-provinceName: "云南省"
+provinceName: "Yunnan"
 inheritor: ""
-tags: ["传统技艺", "制茶", "National ICH"]
+tags: ["Traditional Craft","Tea Making","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Pu-er tea processing", "Yunnan Provincial Department of Culture and Tourism overview of Pu-er tea", "Pu-er Municipal People's Government profile of the tea city", "Yunnan Tea Museum exhibition on Pu-er tea history and craft", "Pu-er Tea College, Yunnan Agricultural University study of Pu-er processing"]

@@ -1,15 +1,15 @@
 ---
 id: empress-seal
 name: "Empress Seal"
-era: "西汉"
+era: "Western Han"
 category: "Jade"
-museum: "陕西历史博物馆"
+museum: "Shaanxi History Museum"
 province: shaanxi
-provinceName: "陕西省"
+provinceName: "Shaanxi"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1968 at Langjiagou, Hanjiawan, Xianyang, Shaanxi"
-tags: ["Jade", "西汉", "Forbidden from Export"]
+tags: ["Jade","Western Han","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Shaanxi History Museum collection notes on the Han jade seal of the empress", "Xinhua News Agency feature on the Empress Seal"]

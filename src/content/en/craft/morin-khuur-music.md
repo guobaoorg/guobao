@@ -1,15 +1,15 @@
 ---
 id: morin-khuur-music
 name: "Mongol Morin Khuur Music"
-category: "传统音乐"
-subCategory: "器乐"
+category: "Traditional Music"
+subCategory: "Instrumental Music"
 level: "National"
-batch: "第一批"
-origin: "内蒙古"
+batch: "First Batch"
+origin: "Inner Mongolia"
 province: neimenggu
-provinceName: "内蒙古自治区"
+provinceName: "Inner Mongolia"
 inheritor: ""
-tags: ["传统音乐", "器乐", "National ICH"]
+tags: ["Traditional Music","Instrumental Music","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Mongol morin khuur music", "Inner Mongolia Autonomous Region Department of Culture and Tourism archive of morin khuur music", "Inner Mongolia Arts University study of morin khuur performance", "Chinese Musicians Association collection of morin khuur pieces", "Inner Mongolia People's Publishing House, Mongol Instrumental Music"]

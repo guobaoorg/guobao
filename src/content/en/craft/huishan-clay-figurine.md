@@ -1,15 +1,15 @@
 ---
 id: huishan-clay-figurine
 name: "Huishan Clay Figurines"
-category: "传统美术"
-subCategory: "泥塑"
+category: "Traditional Fine Arts"
+subCategory: "Clay Sculpture"
 level: "National"
-batch: "第一批"
-origin: "江苏无锡"
+batch: "First Batch"
+origin: "Wuxi, Jiangsu"
 province: jiangsu
-provinceName: "江苏省"
+provinceName: "Jiangsu"
 inheritor: ""
-tags: ["传统美术", "泥塑", "National ICH"]
+tags: ["Traditional Fine Arts","Clay Sculpture","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Huishan clay figurines", "Jiangsu Provincial Department of Culture and Tourism overview of Wuxi Huishan clay figurines", "Wuxi Municipal People's Government report on protecting Huishan clay figurines", "Wuxi China Clay Figurine Museum exhibition of Huishan clay figures", "School of Design, Jiangnan University study of Huishan clay figurine form and painting"]

@@ -7,7 +7,7 @@ city: Zhongxi District
 district: Zhongxi District
 category: Ancestral Hall Architecture
 era: 18th Century
-batch: 1985年首次列级，2010年5月17日确定
+batch: "First listed 1985; confirmed 17 May 2010"
 tags:
   - Wooden Structure
   - Ancestral Hall

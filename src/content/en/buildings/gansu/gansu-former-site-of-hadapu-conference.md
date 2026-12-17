@@ -6,7 +6,7 @@ provinceName: Gansu Province
 city: Longnan City
 district: Dangchang County
 category: Important Modern Historical Sites and Representative Buildings
-era: 1935至1936
+era: "1935–1936"
 batch: The Fifth Batch
 tags:
   - Red Tourism

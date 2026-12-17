@@ -1,15 +1,15 @@
 ---
 id: yaozhou-kiln-makara-shaped-water-dropper
 name: "Five Dynasties Yaozhou Kiln Makara-shaped Water Dropper"
-era: "五代"
-category: "瓷器"
-museum: "辽宁省博物馆"
+era: "Five Dynasties"
+category: "Porcelain"
+museum: "Liaoning Provincial Museum"
 province: liaoning
-provinceName: "辽宁省"
+provinceName: "Liaoning"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1971 from Liao tomb 1 at Shuiquan, Beipiao, Liaoning"
-tags: ["Porcelain", "Five Dynasties", "Forbidden from Export"]
+tags: ["Porcelain","Five Dynasties","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Liaoning Provincial Museum collection note on the Five Dynasties celadon flying-fish water vessel", "People's Daily Online article on ceramics forbidden from exhibition abroad", "Published studies on the Yaozhou makara water dropper from the Shuiquan Liao tomb", "Sina News feature on the Liaoning Provincial Museum's flying-fish water vessel"]

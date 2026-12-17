@@ -3,12 +3,12 @@ id: jinfoshan
 name: "Jinfoshan"
 nameEn: "Jinfoshan"
 scientificName: "World Natural Heritage"
-category: "世界自然遗产"
-distribution: "重庆市"
+category: "World Natural Heritage"
+distribution: "Chongqing"
 province: chongqing
-provinceName: "重庆市"
-protection: "世界自然遗产"
-tags: ["World Natural Heritage", "Nature Treasure"]
+provinceName: "Chongqing"
+protection: "World Natural Heritage"
+tags: ["World Natural Heritage","Nature Treasure"]
 confidence: "high"
 contentStatus: published
 sources: ["UNESCO World Heritage Centre nomination dossier for the South China Karst phase II extension", "Chongqing Forestry Bureau overview of Jinfoshan National Nature Reserve", "Jinfoshan World Natural Heritage Management Office description of the property", "Institute of Botany, Chinese Academy of Sciences survey of the Cathaya argyrophylla community at Jinfoshan", "Chongqing Culture and Tourism Commission guide to Jinfoshan scenic area"]

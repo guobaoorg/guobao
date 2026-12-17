@@ -7,7 +7,7 @@ city: Zhongxi District
 district: Zhongxi District
 category: Temple Architecture
 era: Circa 1266
-batch: 1996年首次列级，2010年5月17日确认
+batch: "First listed 1996; confirmed 17 May 2010"
 tags:
   - Mazu
 contentStatus: published

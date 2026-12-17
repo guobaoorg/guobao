@@ -7,7 +7,7 @@ city: Tunmen District
 district: Tunmen District
 category: Religious Architecture
 era: '1935'
-batch: 2009年12月18日确认
+batch: "Confirmed 18 December 2009"
 tags:
   - Buddhist Temple
   - Sino-Western Fusion

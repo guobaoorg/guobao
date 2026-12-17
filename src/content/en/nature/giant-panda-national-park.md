@@ -3,12 +3,12 @@ id: giant-panda-national-park
 name: "Giant Panda National Park"
 nameEn: "Giant Panda National Park"
 scientificName: "National Park"
-category: "国家公园"
-distribution: "四川省"
+category: "National Parks"
+distribution: "Sichuan"
 province: sichuan
-provinceName: "四川省"
-protection: "国家级"
-tags: ["National Park", "Nature Treasure"]
+provinceName: "Sichuan"
+protection: "National Level"
+tags: ["National Park","Nature Treasure"]
 confidence: "high"
 contentStatus: published
 sources: ["National Forestry and Grassland Administration plan for Giant Panda National Park", "Giant Panda National Park Administration report on park development", "Sichuan Forestry and Grassland Bureau overview of the Sichuan section of the park", "Shaanxi Forestry Bureau overview of the Shaanxi section of the park", "Gansu Forestry and Grassland Bureau overview of the Gansu section of the park"]

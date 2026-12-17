@@ -1,15 +1,15 @@
 ---
 id: dongyang-wood-carving
 name: "Dongyang Wood Carving"
-category: "传统美术"
-subCategory: "木雕"
+category: "Traditional Fine Arts"
+subCategory: "Wood Carving"
 level: "National"
-batch: "第一批"
-origin: "浙江东阳"
+batch: "First Batch"
+origin: "Dongyang, Zhejiang"
 province: zhejiang
-provinceName: "浙江省"
+provinceName: "Zhejiang"
 inheritor: ""
-tags: ["传统美术", "木雕", "National ICH"]
+tags: ["Traditional Fine Arts","Wood Carving","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Dongyang wood carving", "Zhejiang Provincial Department of Culture and Tourism archive of Dongyang wood carving", "Dongyang culture and tourism bureau materials on Dongyang wood carving", "Zhejiang People's Publishing House, Dongyang Wood Carving", "China Academy of Art study of Dongyang wood carving"]

@@ -1,16 +1,16 @@
 ---
 id: lufeng-shadow-puppetry
-name: "陆丰皮影戏"
+name: "Lufeng Shadow Puppetry"
 nameEn: "Lufeng Shadow Puppetry"
-category: "传统戏剧"
-subCategory: "皮影"
-level: "国家级"
-batch: "第一批"
-origin: "广东汕尾"
+category: "Traditional Opera"
+subCategory: "Shadow Puppetry"
+level: "National"
+batch: "First Batch"
+origin: "Shanwei, Guangdong"
 province: guangdong
-provinceName: "广东省"
+provinceName: "Guangdong"
 inheritor: ""
-tags: ["传统戏剧", "皮影", "国家级非遗"]
+tags: ["Traditional Opera","Shadow Puppetry","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《陆丰皮影戏》","广东省文化和旅游厅《陆丰皮影戏》","广东汕尾文化馆《陆丰皮影戏传承资料》"]

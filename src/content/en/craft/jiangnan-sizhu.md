@@ -1,16 +1,16 @@
 ---
 id: jiangnan-sizhu
-name: "江南丝竹"
+name: "Jiangnan Sizhu"
 nameEn: "Jiangnan Sizhu"
-category: "传统音乐"
-subCategory: "器乐"
-level: "国家级"
-batch: "第一批"
-origin: "江苏上海浙江"
+category: "Traditional Music"
+subCategory: "Instrumental Music"
+level: "National"
+batch: "First Batch"
+origin: "Jiangsu, Shanghai, Zhejiang"
 province: jiangsu
-provinceName: "江苏省"
+provinceName: "Jiangsu"
 inheritor: ""
-tags: ["传统音乐", "器乐", "国家级非遗"]
+tags: ["Traditional Music","Instrumental Music","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《江南丝竹》","江苏省文化和旅游厅《江南丝竹》","江苏上海浙江文化馆《江南丝竹传承资料》"]

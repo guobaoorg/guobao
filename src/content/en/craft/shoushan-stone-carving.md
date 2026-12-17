@@ -1,15 +1,15 @@
 ---
 id: shoushan-stone-carving
 name: "Shoushan Stone Carving"
-category: "传统美术"
-subCategory: "石雕"
+category: "Traditional Fine Arts"
+subCategory: "Stone Carving"
 level: "National"
-batch: "第一批"
-origin: "福建福州"
+batch: "First Batch"
+origin: "Fuzhou, Fujian"
 province: fujian
-provinceName: "福建省"
+provinceName: "Fujian"
 inheritor: ""
-tags: ["传统美术", "石雕", "National ICH"]
+tags: ["Traditional Fine Arts","Stone Carving","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Shoushan stone carving", "Fujian Provincial Department of Culture and Tourism overview of Fuzhou Shoushan stone carving", "Fuzhou Municipal People's Government profile of the Shoushan stone culture homeland", "Fujian Museum exhibition of Shoushan stone carving art", "China Shoushan Stone Museum display on Shoushan varieties and carving"]

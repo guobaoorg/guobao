@@ -1,16 +1,16 @@
 ---
 id: naxi-batik
-name: "纳西族东巴画"
+name: "Naxi Dongba Painting"
 nameEn: "Naxi Dongba Painting"
-category: "传统美术"
-subCategory: "绘画"
-level: "国家级"
-batch: "第一批"
-origin: "云南丽江"
+category: "Traditional Fine Arts"
+subCategory: "Painting"
+level: "National"
+batch: "First Batch"
+origin: "Lijiang, Yunnan"
 province: yunnan
-provinceName: "云南省"
+provinceName: "Yunnan"
 inheritor: ""
-tags: ["传统美术", "绘画", "国家级非遗"]
+tags: ["Traditional Fine Arts","Painting","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《纳西族东巴画》","云南省文化和旅游厅《纳西族东巴画》","云南丽江文化馆《纳西族东巴画传承资料》"]

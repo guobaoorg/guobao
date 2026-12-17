@@ -1,15 +1,15 @@
 ---
 id: yangliuqing-new-year-picture
 name: "Yangliuqing New Year Pictures"
-category: "传统美术"
-subCategory: "年画"
+category: "Traditional Fine Arts"
+subCategory: "New Year Prints"
 level: "National"
-batch: "第一批"
-origin: "天津"
+batch: "First Batch"
+origin: "Tianjin"
 province: tianjin
-provinceName: "天津市"
+provinceName: "Tianjin"
 inheritor: ""
-tags: ["传统美术", "年画", "National ICH"]
+tags: ["Traditional Fine Arts","New Year Prints","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Yangliuqing woodblock New Year pictures", "Tianjin Municipal Bureau of Culture and Tourism overview of Yangliuqing New Year pictures", "Tianjin Municipal People's Government report on protecting Yangliuqing prints", "Tianjin Yangliuqing Woodblock Print Museum exhibition of New Year print art", "Tianjin Normal University study of Yangliuqing New Year pictures"]

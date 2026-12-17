@@ -7,7 +7,7 @@ city: Yuanlang District
 district: Yuanlang District
 category: Residential Architecture
 era: '1874'
-batch: 1990年首次列级，2010年8月31日确定
+batch: "First listed 1990; confirmed 31 August 2010"
 tags:
   - Mural
   - Wood Carving

@@ -7,7 +7,7 @@ city: Shenshuibu District
 district: Shenshuibu District
 category: Temple Architecture
 era: '1905'
-batch: 1987年确认
+batch: "Confirmed 1987"
 tags:
   - Temples
   - Brick and Wood Structure

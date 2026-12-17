@@ -1,15 +1,15 @@
 ---
 id: painted-pottery-two-handled-bottle-with-human-figure
 name: "Painted Pottery Two-handled Bottle with Human Figure"
-era: "新石器时代"
-category: "陶器"
-museum: "甘肃省博物馆"
+era: "Neolithic"
+category: "Pottery"
+museum: "Gansu Provincial Museum"
 province: gansu
-provinceName: "甘肃省"
+provinceName: "Gansu"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1973 at the Dadiwan site, Qin'an, Gansu"
-tags: ["Pottery", "Neolithic", "Forbidden from Export"]
+tags: ["Pottery","Neolithic","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Gansu Provincial Museum collection note on the human-head-mouth painted bottle", "Gansu Provincial Cultural Relics Bureau interview with Li Yongping on the bottle", "National Ethnic Affairs Commission feature on the human-head painted bottle", "China Economic Net article on the human-head painted bottle"]

@@ -3,12 +3,12 @@ id: huanglong-scenic-area
 name: "Huanglong Scenic Area"
 nameEn: "Huanglong Scenic Area"
 scientificName: "World Natural Heritage"
-category: "世界自然遗产"
-distribution: "四川省"
+category: "World Natural Heritage"
+distribution: "Sichuan"
 province: sichuan
-provinceName: "四川省"
-protection: "世界自然遗产"
-tags: ["World Natural Heritage", "Nature Treasure"]
+provinceName: "Sichuan"
+protection: "World Natural Heritage"
+tags: ["World Natural Heritage","Nature Treasure"]
 confidence: "high"
 contentStatus: published
 sources: ["UNESCO World Heritage Centre description of the Huanglong Scenic and Historic Interest Area", "Huanglong National Scenic Area Administration report on protecting the travertine landscape", "Sichuan Forestry and Grassland Bureau note on the Huanglong Nature Reserve", "Chengdu Institute of Biology, Chinese Academy of Sciences study on travertine deposition and ecology at Huanglong", "Ngawa Prefecture Government overview of the Huanglong World Heritage site"]

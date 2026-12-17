@@ -3,13 +3,13 @@ id: lacquered-wooden-clogs
 name: "Lacquered Wooden Clogs from the Tomb of Zhu Ran"
 era: "Three Kingdoms (Wu)"
 category: "Lacquerware"
-museum: "马鞍山市博物馆"
+museum: "Ma'anshan Museum"
 province: anhui
-provinceName: "安徽省"
+provinceName: "Anhui"
 batch: 1
 protection: "Grade I"
 excavation: "Unearthed in 1984 from the tomb of Zhu Ran, Ma'anshan, Anhui"
-tags: ["Lacquerware", "Three Kingdoms", "Forbidden from Export"]
+tags: ["Lacquerware","Three Kingdoms","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["National Cultural Heritage Administration, 'First Batch of Cultural Relics Prohibited from Overseas Exhibition' (2002)", "Ma'anshan Museum, 'Lacquered Wooden Clogs from the Tomb of Zhu Ran' collection page", "Anhui Institute of Cultural Relics and Archaeology, excavation report on the Eastern Wu tomb of Zhu Ran at Ma'anshan"]

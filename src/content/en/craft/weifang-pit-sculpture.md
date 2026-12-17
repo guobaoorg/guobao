@@ -1,15 +1,15 @@
 ---
 id: weifang-pit-sculpture
 name: "Weifang Pit Carving"
-category: "传统美术"
-subCategory: "核雕"
+category: "Traditional Fine Arts"
+subCategory: "Nut Carving"
 level: "National"
-batch: "第二批"
-origin: "山东潍坊"
+batch: "Second Batch"
+origin: "Weifang, Shandong"
 province: shandong
-provinceName: "山东省"
+provinceName: "Shandong"
 inheritor: ""
-tags: ["传统美术", "核雕", "National ICH"]
+tags: ["Traditional Fine Arts","Nut Carving","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Weifang pit carving", "Shandong Provincial Department of Culture and Tourism overview of Weifang pit carving", "Weifang Municipal People's Government profile of the pit carving homeland", "Weifang Museum exhibition of Weifang pit carving art", "Shandong University of Art and Design study of Weifang pit carving craft"]

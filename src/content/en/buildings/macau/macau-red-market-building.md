@@ -7,7 +7,7 @@ city: Peninsula
 district: Peninsula
 category: Architecturally Significant Building
 era: Qing Dynasty (1894)
-batch: 1992年法令
+batch: "1992 Ordinance"
 tags:
   - World Heritage
   - Macau Historic Center

@@ -7,7 +7,7 @@ city: Peninsula
 district: Peninsula
 category: Monument
 era: Qing Dynasty (1784)
-batch: 1992年法令
+batch: "1992 Ordinance"
 tags:
   - World Heritage
   - European Architecture

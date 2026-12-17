@@ -3,13 +3,13 @@ id: golden-camellia
 name: "Golden Camellia"
 nameEn: "Golden Camellia"
 scientificName: "Camellia chrysantha"
-category: "植物"
-protection: "国家一级"
-iucn: "濒危(EN)"
-distribution: "广西壮族自治区"
+category: "Plants"
+protection: "National Class I Protected"
+iucn: "Endangered (EN)"
+distribution: "Guangxi"
 province: guangxi
-provinceName: "广西壮族自治区"
-tags: ["Plant", "Nature Treasure"]
+provinceName: "Guangxi"
+tags: ["Plant","Nature Treasure"]
 confidence: "high"
 contentStatus: published
 sources: ["IUCN Red List assessment for Camellia chrysantha", "Guangxi Fangcheng Golden Camellia National Nature Reserve report on protection and research", "Guangxi Zhuang Autonomous Region Forestry Bureau note on protecting golden camellia germplasm", "South China Botanical Garden, Chinese Academy of Sciences study of plants of the genus Camellia section Chrysantha", "Fangchenggang Municipal Government description of the golden camellia home region"]

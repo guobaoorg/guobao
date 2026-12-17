@@ -1,16 +1,16 @@
 ---
 id: fenjiu-brewing
-name: "汾酒酿制技艺"
+name: "Fenjiu Brewing Technique"
 nameEn: "Fenjiu Brewing Technique"
-category: "传统技艺"
-subCategory: "酿造"
-level: "国家级"
-batch: "第一批"
-origin: "山西汾阳"
+category: "Traditional Craft"
+subCategory: "Brewing"
+level: "National"
+batch: "First Batch"
+origin: "Fenyang, Shanxi"
 province: shanxi
-provinceName: "山西省"
+provinceName: "Shanxi"
 inheritor: ""
-tags: ["传统技艺", "酿造", "国家级非遗"]
+tags: ["Traditional Craft","Brewing","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《汾酒酿制技艺》","山西省文化和旅游厅《汾酒酿制技艺》","山西汾阳文化馆《汾酒酿制技艺传承资料》"]

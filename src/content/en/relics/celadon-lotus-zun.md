@@ -1,15 +1,15 @@
 ---
 id: celadon-lotus-zun
 name: "Northern Qi Celadon Lotus Zun"
-era: "北齐"
-category: "瓷器"
-museum: "中国国家博物馆"
+era: "Northern Qi"
+category: "Porcelain"
+museum: "National Museum of China"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1948 from the Feng family cemetery, Jingxian, Hebei"
-tags: ["Porcelain", "Northern Qi", "Forbidden from Export"]
+tags: ["Porcelain","Northern Qi","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "National Museum of China feature on the celadon lotus zun", "National Museum of China collection note on the celadon lotus zun", "People's Daily Online article on ceramics forbidden from exhibition abroad", "Hengshui Daily appreciation of the Northern Dynasties celadon lotus zun"]

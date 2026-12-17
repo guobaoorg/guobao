@@ -1,16 +1,16 @@
 ---
 id: sar-ma-festival
-name: "侗族萨玛节"
+name: "Dong Sar-ma Festival"
 nameEn: "Dong Sar-ma Festival"
-category: "民俗"
-subCategory: "节庆"
-level: "国家级"
-batch: "第一批"
-origin: "贵州榕江"
+category: "Folk Customs"
+subCategory: "Festivals"
+level: "National"
+batch: "First Batch"
+origin: "Rongjiang, Guizhou"
 province: guizhou
-provinceName: "贵州省"
+provinceName: "Guizhou"
 inheritor: ""
-tags: ["民俗", "节庆", "国家级非遗"]
+tags: ["Folk Customs","Festivals","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《侗族萨玛节》","贵州省文化和旅游厅《侗族萨玛节》","贵州榕江文化馆《侗族萨玛节传承资料》"]

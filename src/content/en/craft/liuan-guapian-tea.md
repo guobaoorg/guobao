@@ -1,16 +1,16 @@
 ---
 id: liuan-guapian-tea
-name: "六安瓜片制作技艺"
+name: "Liuan Guapian Tea Making"
 nameEn: "Liuan Guapian Tea Making"
-category: "传统技艺"
-subCategory: "制茶"
-level: "国家级"
-batch: "第二批"
-origin: "安徽六安"
+category: "Traditional Craft"
+subCategory: "Tea Making"
+level: "National"
+batch: "Second Batch"
+origin: "Lu'an, Anhui"
 province: anhui
-provinceName: "安徽省"
+provinceName: "Anhui"
 inheritor: ""
-tags: ["传统技艺", "制茶", "国家级非遗"]
+tags: ["Traditional Craft","Tea Making","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《六安瓜片制作技艺》","安徽省文化和旅游厅《六安瓜片制作技艺》","安徽六安文化馆《六安瓜片制作技艺传承资料》"]

@@ -7,7 +7,7 @@ city: Shenshuibu District
 district: Shenshuibu District
 category: Military Architecture
 era: '1907'
-batch: 2009年12月18日确认
+batch: "Confirmed 18 December 2009"
 tags:
   - Military Site
   - Colonial Architecture

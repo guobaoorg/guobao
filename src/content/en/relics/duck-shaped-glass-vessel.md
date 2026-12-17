@@ -3,13 +3,13 @@ id: duck-shaped-glass-vessel
 name: "Duck-shaped Glass Vessel"
 era: "Eastern Jin-Sixteen Kingdoms-Northern Yan"
 category: "Glass"
-museum: "辽宁省博物馆"
+museum: "Liaoning Provincial Museum"
 province: liaoning
-provinceName: "辽宁省"
+provinceName: "Liaoning"
 batch: 1
 protection: "Grade I"
 excavation: "Unearthed in 1965 from the tomb of Feng Sufu at Xiguanyingzi, Beipiao, Liaoning"
-tags: ["Glass", "Northern Yan", "Forbidden from Export"]
+tags: ["Glass","Northern Yan","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["National Cultural Heritage Administration, 'First Batch of Cultural Relics Prohibited from Overseas Exhibition' (2002)", "Liaoning Provincial Museum, 'Duck-shaped Glass Vessel' collection page", "Liaoning Institute of Cultural Relics and Archaeology, excavation report on the tomb of Feng Sufu at Beipiao"]

@@ -7,7 +7,7 @@ city: Zhongxi District
 district: Zhongxi District
 category: Temple Architecture
 era: '1918'
-batch: 1985年首次列级，2010年8月31日确定
+batch: "First listed 1985; confirmed 31 August 2010"
 tags:
   - Gate Towers
   - Upturned Eaves

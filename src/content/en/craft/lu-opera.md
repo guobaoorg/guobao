@@ -1,15 +1,15 @@
 ---
 id: lu-opera
 name: "Lu Opera (Shandong Opera)"
-category: "传统戏剧"
-subCategory: "戏曲"
+category: "Traditional Opera"
+subCategory: "Opera"
 level: "National"
-batch: "第二批"
-origin: "山东东营"
+batch: "Second Batch"
+origin: "Dongying, Shandong"
 province: shandong
-provinceName: "山东省"
+provinceName: "Shandong"
 inheritor: ""
-tags: ["传统戏剧", "戏曲", "National ICH"]
+tags: ["Traditional Opera","Opera","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Lu opera", "Shandong Provincial Department of Culture and Tourism archive of Lu opera", "Dongying culture and tourism bureau materials on Lu opera", "Shandong Lu Opera Theatre selection of classic plays", "Shandong People's Publishing House, Chronicle of Lu Opera"]

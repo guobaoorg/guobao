@@ -1,15 +1,15 @@
 ---
 id: yaozhou-kiln-porcelain
 name: "Yaozhou Kiln Porcelain Firing"
-category: "传统技艺"
-subCategory: "陶瓷"
+category: "Traditional Craft"
+subCategory: "Ceramics"
 level: "National"
-batch: "第一批"
-origin: "陕西铜川"
+batch: "First Batch"
+origin: "Tongchuan, Shaanxi"
 province: shaanxi
-provinceName: "陕西省"
+provinceName: "Shaanxi"
 inheritor: ""
-tags: ["传统技艺", "陶瓷", "National ICH"]
+tags: ["Traditional Craft","Ceramics","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Yaozhou kiln porcelain firing", "Shaanxi Provincial Department of Culture and Tourism archive of Yaozhou kiln porcelain", "Yaozhou Kiln Museum, Tongchuan, Yaozhou Kiln", "Shaanxi People's Publishing House, Yaozhou Kiln Ceramics", "Shaanxi Provincial Institute of Archaeology excavation report of the Yaozhou kiln site"]

@@ -1,16 +1,16 @@
 ---
 id: qiongju-opera
-name: "琼剧"
+name: "Qiong Opera"
 nameEn: "Qiong Opera"
-category: "传统戏剧"
-subCategory: "戏曲"
-level: "国家级"
-batch: "第一批"
-origin: "海南"
+category: "Traditional Opera"
+subCategory: "Opera"
+level: "National"
+batch: "First Batch"
+origin: "Hainan"
 province: hainan
-provinceName: "海南省"
+provinceName: "Hainan"
 inheritor: ""
-tags: ["传统戏剧", "戏曲", "国家级非遗"]
+tags: ["Traditional Opera","Opera","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《琼剧》","海南省文化和旅游厅《琼剧》","海南文化馆《琼剧传承资料》"]

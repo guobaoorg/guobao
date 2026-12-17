@@ -1,16 +1,16 @@
 ---
 id: fuxin-agate-carving
-name: "阜新玛瑙雕"
+name: "Fuxin Agate Carving"
 nameEn: "Fuxin Agate Carving"
-category: "传统美术"
-subCategory: "玛瑙雕"
-level: "国家级"
-batch: "第一批"
-origin: "辽宁阜新"
+category: "Traditional Fine Arts"
+subCategory: "Agate Carving"
+level: "National"
+batch: "First Batch"
+origin: "Fuxin, Liaoning"
 province: liaoning
-provinceName: "辽宁省"
+provinceName: "Liaoning"
 inheritor: ""
-tags: ["传统美术", "玛瑙雕", "国家级非遗"]
+tags: ["Traditional Fine Arts","Agate Carving","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《阜新玛瑙雕》","辽宁省文化和旅游厅《阜新玛瑙雕》","辽宁阜新文化馆《阜新玛瑙雕传承资料》"]

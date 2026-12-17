@@ -1,16 +1,16 @@
 ---
 id: chaozhou-music
-name: "潮州音乐"
+name: "Chaozhou Music"
 nameEn: "Chaozhou Music"
-category: "传统音乐"
-subCategory: "器乐"
-level: "国家级"
-batch: "第一批"
-origin: "广东潮州"
+category: "Traditional Music"
+subCategory: "Instrumental Music"
+level: "National"
+batch: "First Batch"
+origin: "Chaozhou, Guangdong"
 province: guangdong
-provinceName: "广东省"
+provinceName: "Guangdong"
 inheritor: ""
-tags: ["传统音乐", "器乐", "国家级非遗"]
+tags: ["Traditional Music","Instrumental Music","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《潮州音乐》","广东省文化和旅游厅《潮州音乐》","广东潮州文化馆《潮州音乐传承资料》"]

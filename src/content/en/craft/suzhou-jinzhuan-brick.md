@@ -1,16 +1,16 @@
 ---
 id: suzhou-jinzhuan-brick
-name: "苏州御窑金砖制作技艺"
+name: "Suzhou Imperial Kiln Brick Making"
 nameEn: "Suzhou Imperial Kiln Brick Making"
-category: "传统技艺"
-subCategory: "砖瓦"
-level: "国家级"
-batch: "第一批"
-origin: "江苏苏州"
+category: "Traditional Craft"
+subCategory: "Brick & Tile"
+level: "National"
+batch: "First Batch"
+origin: "Suzhou, Jiangsu"
 province: jiangsu
-provinceName: "江苏省"
+provinceName: "Jiangsu"
 inheritor: ""
-tags: ["传统技艺", "砖瓦", "国家级非遗"]
+tags: ["Traditional Craft","Brick & Tile","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《苏州御窑金砖制作技艺》","江苏省文化和旅游厅《苏州御窑金砖制作技艺》","江苏苏州文化馆《苏州御窑金砖制作技艺传承资料》"]

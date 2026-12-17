@@ -3,13 +3,13 @@ id: four-ram-square-zun
 name: "Four-Ram Square Zun of the Shang Dynasty"
 era: "Shang"
 category: "Bronze"
-museum: "中国国家博物馆"
+museum: "National Museum of China"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 batch: 3
 protection: "Grade I"
 excavation: "Unearthed in 1938 at Yueshanpu, Ningxiang, Hunan"
-tags: ["Bronze", "Shang", "Forbidden from Export"]
+tags: ["Bronze","Shang","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["National Cultural Heritage Administration, 'Third Batch of Cultural Relics Prohibited from Overseas Exhibition' (2013)", "National Museum of China, 'Four-Ram Square Zun' collection page", "CCTV, restoration records of the Four-Ram Square Zun"]

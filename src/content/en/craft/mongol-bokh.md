@@ -1,16 +1,16 @@
 ---
 id: mongol-bokh
-name: "蒙古族搏克"
+name: "Mongolian Bokh Wrestling"
 nameEn: "Mongolian Bokh Wrestling"
-category: "传统体育、游艺与杂技"
-subCategory: "摔跤"
-level: "国家级"
-batch: "第一批"
-origin: "内蒙古"
+category: "Traditional Sports, Games & Acrobatics"
+subCategory: "Wrestling"
+level: "National"
+batch: "First Batch"
+origin: "Inner Mongolia"
 province: neimenggu
-provinceName: "内蒙古自治区"
+provinceName: "Inner Mongolia"
 inheritor: ""
-tags: ["传统体育、游艺与杂技", "摔跤", "国家级非遗"]
+tags: ["Traditional Sports, Games & Acrobatics","Wrestling","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《蒙古族搏克》","内蒙古自治区文化和旅游厅《那达慕》","内蒙古非物质文化遗产保护中心《蒙古族摔跤》"]

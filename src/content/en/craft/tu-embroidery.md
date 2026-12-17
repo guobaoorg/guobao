@@ -1,15 +1,15 @@
 ---
 id: tu-embroidery
 name: "Tu Pan Embroidery"
-category: "传统美术"
-subCategory: "刺绣"
+category: "Traditional Fine Arts"
+subCategory: "Embroidery"
 level: "National"
-batch: "第一批"
-origin: "青海互助"
+batch: "First Batch"
+origin: "Huzhu, Qinghai"
 province: qinghai
-provinceName: "青海省"
+provinceName: "Qinghai"
 inheritor: ""
-tags: ["传统美术", "刺绣", "National ICH"]
+tags: ["Traditional Fine Arts","Embroidery","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Tu pan embroidery", "Qinghai Provincial Department of Culture and Tourism archive of Tu pan embroidery", "Huzhu Tu Autonomous County cultural centre materials on pan embroidery", "Qinghai People's Publishing House, Tu Pan Embroidery", "Qinghai Intangible Cultural Heritage Protection Centre study of Tu pan embroidery"]

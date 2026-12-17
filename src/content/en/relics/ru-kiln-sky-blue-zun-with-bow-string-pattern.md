@@ -1,15 +1,15 @@
 ---
 id: ru-kiln-sky-blue-zun-with-bow-string-pattern
 name: "Northern Song Ru Kiln Sky-blue Zun with Bow-string Pattern"
-era: "北宋"
-category: "瓷器"
-museum: "故宫博物院"
+era: "Northern Song"
+category: "Porcelain"
+museum: "Palace Museum"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 batch: 3
 protection: "Grade I"
 excavation: ""
-tags: ["Porcelain", "Northern Song", "Forbidden from Export"]
+tags: ["Porcelain","Northern Song","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Palace Museum treasury note on the Ru kiln pale sky-blue tripod zun", "Palace Museum collection note on the Ru kiln pale sky-blue zun-shaped censer", "People's Daily Online article on ceramics forbidden from exhibition abroad", "Beijing Local guide to the Palace Museum Ru kiln exhibition"]

@@ -1,16 +1,16 @@
 ---
 id: li-textile
-name: "黎族传统纺染织绣技艺"
+name: "Li Traditional Spinning Dyeing Weaving"
 nameEn: "Li Traditional Spinning Dyeing Weaving"
-category: "传统技艺"
-subCategory: "纺织染织"
-level: "国家级"
-batch: "第一批"
-origin: "海南"
+category: "Traditional Craft"
+subCategory: "Textile & Dyeing"
+level: "National"
+batch: "First Batch"
+origin: "Hainan"
 province: hainan
-provinceName: "海南省"
+provinceName: "Hainan"
 inheritor: ""
-tags: ["传统技艺", "纺织染织", "国家级非遗"]
+tags: ["Traditional Craft","Textile & Dyeing","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《黎族传统纺染织绣技艺》","海南省文化和旅游厅《黎族传统纺染织绣技艺》","海南文化馆《黎族传统纺染织绣技艺传承资料》"]

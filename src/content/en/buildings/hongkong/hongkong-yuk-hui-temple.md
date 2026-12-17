@@ -7,7 +7,7 @@ city: Wanzai District
 district: Wanzai District
 category: Memorial Architecture
 era: '1922'
-batch: 2011年1月23日确认
+batch: "Confirmed 23 January 2011"
 tags:
   - Monuments
 contentStatus: published

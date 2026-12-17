@@ -7,7 +7,7 @@ city: Youjianwang District
 district: Youjianwang District
 category: Educational Architecture
 era: 1925 to 1930
-batch: 2010年11月10日确认
+batch: "Confirmed 10 November 2010"
 tags:
   - Education
   - Academy

@@ -3,13 +3,13 @@ id: ivory-comb
 name: "Ivory Comb"
 era: "Neolithic"
 category: "Bone & Horn"
-museum: "山东省博物馆"
+museum: "Shandong Museum"
 province: shandong
-provinceName: "山东省"
+provinceName: "Shandong"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1959 from Tomb 26 at the Dawenkou site, Tai'an, Shandong"
-tags: ["Bone & Horn", "Neolithic", "Forbidden from Export"]
+tags: ["Bone & Horn","Neolithic","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Shandong Provincial Museum notes on the Dawenkou culture ivory comb", "China News Service feature on the Dawenkou ivory comb", "Shandong Publicity Network article on the Dawenkou site"]

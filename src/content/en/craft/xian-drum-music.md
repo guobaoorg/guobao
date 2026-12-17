@@ -1,15 +1,15 @@
 ---
 id: xian-drum-music
 name: "Xi'an Drum Music"
-category: "传统音乐"
-subCategory: "器乐"
+category: "Traditional Music"
+subCategory: "Instrumental Music"
 level: "National"
-batch: "第一批"
-origin: "陕西西安"
+batch: "First Batch"
+origin: "Xi'an, Shaanxi"
 province: shaanxi
-provinceName: "陕西省"
+provinceName: "Shaanxi"
 inheritor: ""
-tags: ["传统音乐", "器乐", "National ICH"]
+tags: ["Traditional Music","Instrumental Music","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Xi'an drum music", "Shaanxi Provincial Department of Culture and Tourism archive of Xi'an drum music", "Shaanxi Provincial Art Research Institute collection of Xi'an drum music", "Xi'an Conservatory of Music study of Chang'an ancient music", "UNESCO Representative List of the Intangible Cultural Heritage of Humanity: Xi'an drum music"]

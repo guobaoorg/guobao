@@ -1,15 +1,15 @@
 ---
 id: tongrentang-tcm-culture
 name: "Tongrentang Traditional Chinese Medicine Culture"
-category: "传统医药"
-subCategory: "中医药"
+category: "Traditional Medicine"
+subCategory: "Traditional Chinese Medicine"
 level: "National"
-batch: "第一批"
-origin: "北京"
+batch: "First Batch"
+origin: "Beijing"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 inheritor: ""
-tags: ["传统医药", "中医药", "National ICH"]
+tags: ["Traditional Medicine","Traditional Chinese Medicine","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Tongrentang traditional Chinese medicine culture", "Beijing Municipal Bureau of Culture and Tourism archive of Tongrentang culture", "China Beijing Tongrentang Group catalogue of Tongrentang medicines", "Beijing Tongrentang Research Institute study of traditional Chinese patent medicine making", "China Press of Traditional Chinese Medicine on Tongrentang culture and herb processing"]

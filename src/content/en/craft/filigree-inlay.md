@@ -1,15 +1,15 @@
 ---
 id: filigree-inlay
 name: "Filigree Inlay"
-category: "传统技艺"
-subCategory: "金属工艺"
+category: "Traditional Craft"
+subCategory: "Metalwork"
 level: "National"
-batch: "第一批"
-origin: "北京"
+batch: "First Batch"
+origin: "Beijing"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 inheritor: ""
-tags: ["传统技艺", "金属工艺", "National ICH"]
+tags: ["Traditional Craft","Metalwork","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for filigree inlay making", "Beijing Municipal Bureau of Culture and Tourism overview of filigree inlay among the Eight Crafts of Yanjing", "The Palace Museum study of the gold winged crown from the Ming Dingling tomb", "Beijing Arts and Crafts Museum exhibition of filigree inlay masterpieces", "College of Art and Design, Beijing University of Technology study of filigree inlay transmission"]

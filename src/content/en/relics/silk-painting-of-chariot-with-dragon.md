@@ -1,18 +1,18 @@
 ---
 id: silk-painting-of-chariot-with-dragon
 name: "Silk Painting of Chariot with Dragon"
-era: "战国中晚期"
-category: "书画"
-museum: "湖南博物院"
+era: "Mid-to-Late Warring States"
+category: "Painting & Calligraphy"
+museum: "Hunan Museum"
 province: hunan
-provinceName: "湖南省"
+provinceName: "Hunan"
 batch: 1
 protection: "Grade I"
-excavation: "1973年湖南长沙子弹库一号墓"
-tags: ["书画", "战国中晚期", "禁止出境展览"]
+excavation: "Tomb M1 at Zidanku, Changsha, Hunan, excavated in 1973"
+tags: ["Painting & Calligraphy","Mid-to-Late Warring States","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
-sources: ["湖南博物院官网《战国人物御龙帛画》", "国家文物局首批禁止出国（境）展览文物名录", "《文物》长沙子弹库楚墓清理简报"]
+sources: ["Hunan Museum official website, \"Figure Riding a Dragon\" silk painting from the Warring States period","National Cultural Heritage Administration, First List of Cultural Relics Prohibited from Exhibition Abroad","Preliminary report on the Chu tomb at Zidanku, Changsha, Wenwu (Cultural Relics)"]
 ---
 
 ## Introduction

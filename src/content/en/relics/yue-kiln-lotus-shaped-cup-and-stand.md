@@ -1,15 +1,15 @@
 ---
 id: yue-kiln-lotus-shaped-cup-and-stand
 name: "Five Dynasties Yue Kiln Lotus-shaped Cup and Stand"
-era: "五代"
-category: "瓷器"
-museum: "苏州博物馆"
+era: "Five Dynasties"
+category: "Porcelain"
+museum: "Suzhou Museum"
 province: jiangsu
-provinceName: "江苏省"
+provinceName: "Jiangsu"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1956 from Huqiu Yunyan Temple Pagoda, Suzhou, Jiangsu"
-tags: ["Porcelain", "Five Dynasties", "Forbidden from Export"]
+tags: ["Porcelain","Five Dynasties","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Suzhou Museum collection note on the Five Dynasties secret-colour lotus bowl", "Jiangsu Provincial Department of Culture and Tourism feature on the Suzhou Museum lotus bowl", "Suzhou Museum deputy director Cheng Yi's article on the secret-colour lotus bowl", "CCTV Cultural Relics Calendar feature on secret-colour porcelain"]

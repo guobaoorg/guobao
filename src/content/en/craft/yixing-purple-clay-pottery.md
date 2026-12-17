@@ -1,15 +1,15 @@
 ---
 id: yixing-purple-clay-pottery
 name: "Yixing Purple Clay Pottery"
-category: "传统技艺"
-subCategory: "陶瓷烧制"
+category: "Traditional Craft"
+subCategory: "Ceramic Firing"
 level: "National"
-batch: "第一批"
-origin: "江苏宜兴"
+batch: "First Batch"
+origin: "Yixing, Jiangsu"
 province: jiangsu
-provinceName: "江苏省"
+provinceName: "Jiangsu"
 inheritor: ""
-tags: ["传统技艺", "陶瓷烧制", "National ICH"]
+tags: ["Traditional Craft","Ceramic Firing","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Yixing purple clay pottery", "Jiangsu Provincial Department of Culture and Tourism overview of Yixing purple clay", "Yixing Municipal People's Government profile of the pottery capital", "Yixing China Purple Clay Museum exhibition of purple clay craft", "School of Design, Nanjing University of the Arts study of purple clay forms and craft"]

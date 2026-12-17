@@ -3,13 +3,13 @@ id: wooden-pearl-relary-standard
 name: "Wooden Pearl Relary Standard"
 era: "Northern Song"
 category: "Lacquerware"
-museum: "苏州博物馆"
+museum: "Suzhou Museum"
 province: jiangsu
-provinceName: "江苏省"
+provinceName: "Jiangsu"
 batch: 3
 protection: "Grade I"
 excavation: "Discovered in 1978 in the third-storey chamber of Ruiguang Temple Pagoda, Suzhou, Jiangsu"
-tags: ["Lacquerware", "Northern Song", "Forbidden from Export"]
+tags: ["Lacquerware","Northern Song","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Suzhou Museum notes on the pearl reliquary standard", "Jiangsu Provincial Department of Culture and Tourism feature on the pearl reliquary standard", "The Paper report on the reunified original standard"]

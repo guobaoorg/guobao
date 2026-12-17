@@ -1,16 +1,16 @@
 ---
 id: weifeng-luogu
-name: "威风锣鼓"
+name: "Weifeng Luogu"
 nameEn: "Weifeng Luogu"
-category: "传统音乐"
-subCategory: "锣鼓"
-level: "国家级"
-batch: "第一批"
-origin: "山西临汾"
+category: "Traditional Music"
+subCategory: "Gongs & Drums"
+level: "National"
+batch: "First Batch"
+origin: "Linfen, Shanxi"
 province: shanxi
-provinceName: "山西省"
+provinceName: "Shanxi"
 inheritor: ""
-tags: ["传统音乐", "锣鼓", "国家级非遗"]
+tags: ["Traditional Music","Gongs & Drums","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《威风锣鼓》","山西省文化和旅游厅《威风锣鼓》","山西临汾文化馆《威风锣鼓传承资料》"]

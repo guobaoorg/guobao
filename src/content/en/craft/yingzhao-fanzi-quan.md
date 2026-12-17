@@ -1,16 +1,16 @@
 ---
 id: yingzhao-fanzi-quan
-name: "鹰爪翻子拳"
+name: "Yingzhao Fanzi Quan"
 nameEn: "Yingzhao Fanzi Quan"
-category: "传统体育、游艺与杂技"
-subCategory: "武术"
-level: "国家级"
-batch: "第一批"
-origin: "河北雄县"
+category: "Traditional Sports, Games & Acrobatics"
+subCategory: "Martial Arts"
+level: "National"
+batch: "First Batch"
+origin: "Xiong County, Hebei"
 province: hebei
-provinceName: "河北省"
+provinceName: "Hebei"
 inheritor: ""
-tags: ["传统体育、游艺与杂技", "武术", "国家级非遗"]
+tags: ["Traditional Sports, Games & Acrobatics","Martial Arts","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《鹰爪翻子拳》","河北省文化和旅游厅《鹰爪翻子拳》","河北雄县文化馆《鹰爪翻子拳传承资料》"]

@@ -3,13 +3,13 @@ id: francois-langur
 name: "François' Langur"
 nameEn: "François' Langur"
 scientificName: "Trachypithecus francoisi"
-category: "哺乳动物"
-protection: "国家一级"
-iucn: "濒危(EN)"
-distribution: "广西、贵州、重庆"
+category: "Mammals"
+protection: "National Class I Protected"
+iucn: "Endangered (EN)"
+distribution: "Guangxi, Guizhou, Chongqing"
 province: guizhou
-provinceName: "贵州省"
-tags: ["哺乳动物", "国宝自然", "National Nature"]
+provinceName: "Guizhou"
+tags: ["Mammals","Nature Treasure","National Nature"]
 confidence: "high"
 contentStatus: published
 sources: ["National Forestry and Grassland Administration materials on François' langur protection", "Guizhou Forestry Bureau materials on Mayanghe François' langur reserve", "IUCN Red List assessment of Trachypithecus francoisi", "Guangxi Normal University study of François' langur ecology and behaviour", "François' langur monitoring by Chongqing Jinfoshan National Nature Reserve"]

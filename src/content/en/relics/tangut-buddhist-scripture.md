@@ -3,16 +3,16 @@ id: tangut-buddhist-scripture
 name: "Tangut Buddhist Scripture"
 era: "Xi Xia"
 category: "Ancient Book"
-museum: "宁夏文物考古研究所"
+museum: "Ningxia Institute of Cultural Relics and Archaeology"
 province: ningxia
-provinceName: "宁夏回族自治区"
+provinceName: "Ningxia"
 batch: 1
 protection: "Grade I"
-excavation: "1991年宁夏贺兰县拜寺沟方塔废墟"
-tags: ["Ancient Book", "Xi Xia", "Forbidden from Export"]
+excavation: "Ruins of the square pagoda at Baisigou, Helan County, Ningxia, excavated in 1991"
+tags: ["Ancient Book","Xi Xia","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
-sources: ["宁夏文物考古研究所官网《西夏文佛经吉祥遍至口和本续》研究资料", "国家文物局首批禁止出国（境）展览文物名录", "《文物》拜寺沟方塔出土西夏文献简报"]
+sources: ["Ningxia Institute of Cultural Relics and Archaeology official website, research materials on the Tangut Buddhist scripture \"Auspiciousness Pervading Everything\"","National Cultural Heritage Administration, First List of Cultural Relics Prohibited from Exhibition Abroad","Preliminary report on Tangut documents unearthed from the square pagoda at Baisigou, Wenwu (Cultural Relics)"]
 ---
 
 ## Introduction

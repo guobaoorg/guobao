@@ -3,13 +3,13 @@ id: seal-of-king-of-dian
 name: "Seal of King of Dian"
 era: "Han Dynasty"
 category: "Gold & Silver"
-museum: "中国国家博物馆"
+museum: "National Museum of China"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1956 from Tomb 6 of the Shizhaishan cemetery, Jinning, Yunnan"
-tags: ["Gold & Silver", "Han Dynasty", "Forbidden from Export"]
+tags: ["Gold & Silver","Han Dynasty","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "National Museum of China notes on the Seal of the King of Dian", "National Ethnic Affairs Commission feature on the Seal of the King of Dian", "People's Daily report on the Seal of the King of Dian as documentary evidence"]

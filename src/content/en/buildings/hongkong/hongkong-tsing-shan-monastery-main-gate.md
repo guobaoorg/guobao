@@ -7,7 +7,7 @@ city: Tunmen District
 district: Tunmen District
 category: Temple Architecture
 era: '1863'
-batch: 1987年首次列级，2009年5月17日确认
+batch: "First listed 1987; confirmed 17 May 2009"
 tags:
   - Brick and Wood Structure
   - Stone Carving

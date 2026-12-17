@@ -3,13 +3,13 @@ id: south-china-tiger
 name: "South China Tiger"
 nameEn: "South China Tiger"
 scientificName: "Panthera tigris amoyensis"
-category: "哺乳动物"
-protection: "国家一级"
-iucn: "野外灭绝(EW)"
-distribution: "广东、福建、江西、湖南"
+category: "Mammals"
+protection: "National Class I Protected"
+iucn: "Extinct in the Wild (EW)"
+distribution: "Guangdong, Fujian, Jiangxi, Hunan"
 province: guangdong
-provinceName: "广东省"
-tags: ["Mammal", "Nature Treasure"]
+provinceName: "Guangdong"
+tags: ["Mammal","Nature Treasure"]
 confidence: "high"
 contentStatus: published
 sources: ["Guangdong Provincial Forestry Bureau overview of South China tiger conservation", "National Forestry and Grassland Administration China tiger conservation action plan", "Xinhua feature on the South China tiger, a subspecies seldom traced in the wild", "IUCN Cat Specialist Group profile of Panthera tigris amoyensis", "China Wildlife Conservation Association review of captive breeding and rewilding trials"]

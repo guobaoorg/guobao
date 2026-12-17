@@ -1,15 +1,15 @@
 ---
 id: shangdang-bangzi
 name: "Shangdang Bangzi"
-category: "传统戏剧"
-subCategory: "戏曲"
+category: "Traditional Opera"
+subCategory: "Opera"
 level: "National"
-batch: "第一批"
-origin: "山西晋城"
+batch: "First Batch"
+origin: "Jincheng, Shanxi"
 province: shanxi
-provinceName: "山西省"
+provinceName: "Shanxi"
 inheritor: ""
-tags: ["传统戏剧", "戏曲", "National ICH"]
+tags: ["Traditional Opera","Opera","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Shangdang Bangzi", "Shanxi Provincial Department of Culture and Tourism archive of Shangdang Bangzi", "Jincheng culture and tourism bureau materials on Shangdang Bangzi", "Shanxi People's Publishing House, Chronicle of Shangdang Bangzi", "Changzhi Shangdang Bangzi troupe selection of traditional plays"]

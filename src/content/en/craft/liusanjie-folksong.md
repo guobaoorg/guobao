@@ -1,16 +1,16 @@
 ---
 id: liusanjie-folksong
-name: "刘三姐歌谣"
+name: "Liu Sanjie Folk Songs"
 nameEn: "Liu Sanjie Folk Songs"
-category: "民间文学"
-subCategory: "歌谣"
-level: "国家级"
-batch: "第一批"
-origin: "广西"
+category: "Folk Literature"
+subCategory: "Ballads"
+level: "National"
+batch: "First Batch"
+origin: "Guangxi"
 province: guangxi
-provinceName: "广西壮族自治区"
+provinceName: "Guangxi"
 inheritor: ""
-tags: ["民间文学", "歌谣", "国家级非遗"]
+tags: ["Folk Literature","Ballads","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《刘三姐歌谣》","广西壮族自治区文化和旅游厅《刘三姐歌谣》","广西文化馆《刘三姐歌谣传承资料》"]

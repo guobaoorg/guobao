@@ -1,16 +1,16 @@
 ---
 id: nuo-opera
-name: "傩戏"
+name: "Nuo Opera"
 nameEn: "Nuo Opera"
-category: "传统戏剧"
-subCategory: "祭祀戏剧"
-level: "国家级"
-batch: "第一批"
-origin: "贵州德江"
+category: "Traditional Opera"
+subCategory: "Ritual Theatre"
+level: "National"
+batch: "First Batch"
+origin: "Dejiang, Guizhou"
 province: guizhou
-provinceName: "贵州省"
+provinceName: "Guizhou"
 inheritor: ""
-tags: ["传统戏剧", "祭祀戏剧", "国家级非遗"]
+tags: ["Traditional Opera","Ritual Theatre","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《傩戏》","贵州省文化和旅游厅《傩戏》","贵州德江文化馆《傩戏传承资料》"]

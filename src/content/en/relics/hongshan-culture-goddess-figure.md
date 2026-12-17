@@ -3,13 +3,13 @@ id: hongshan-culture-goddess-figure
 name: "Hongshan Culture Goddess Figure"
 era: "Late Neolithic"
 category: "Pottery"
-museum: "辽宁省考古研究所"
+museum: "Liaoning Provincial Institute of Archaeology"
 province: liaoning
-provinceName: "辽宁省"
+provinceName: "Liaoning"
 batch: 1
 protection: "Grade I"
 excavation: "Unearthed in 1983 from the Goddess Temple at Niuheliang, Chaoyang, Liaoning"
-tags: ["Pottery", "Late Neolithic", "Hongshan Culture", "Forbidden from Export"]
+tags: ["Pottery","Late Neolithic","Hongshan Culture","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["National Cultural Heritage Administration, 'First Batch of Cultural Relics Prohibited from Overseas Exhibition' (2002)", "Liaoning Institute of Cultural Relics and Archaeology, Niuheliang Hongshan Culture site and jade catalogue", "Liaoning Institute of Cultural Relics and Archaeology, excavation brief on the Niuheliang Goddess Temple"]

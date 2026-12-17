@@ -3,13 +3,13 @@ id: da-ke-ding
 name: "Da Ke Ding"
 era: "Western Zhou"
 category: "Bronze"
-museum: "上海博物馆"
+museum: "Shanghai Museum"
 province: shanghai
-provinceName: "上海市"
+provinceName: "Shanghai"
 batch: 1
 protection: "Grade I"
 excavation: "Unearthed in 1890 at Renjiacun, Fufeng, Shaanxi"
-tags: ["Bronze", "Western Zhou", "Forbidden from Export"]
+tags: ["Bronze","Western Zhou","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["National Cultural Heritage Administration, 'First Batch of Cultural Relics Prohibited from Overseas Exhibition' (2002)", "Shanghai Museum, 'Da Ke Ding' collection page", "Shanghai Museum, documents on Pan Dayu's donation of the Da Ke Ding and Da Yu Ding"]

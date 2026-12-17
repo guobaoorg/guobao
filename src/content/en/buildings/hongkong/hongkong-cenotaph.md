@@ -7,7 +7,7 @@ city: Zhongxi District
 district: Zhongxi District
 category: Temple Architecture
 era: '1692'
-batch: 1994年确认
+batch: "Confirmed 1994"
 tags:
   - Guandi Temple
 contentStatus: published

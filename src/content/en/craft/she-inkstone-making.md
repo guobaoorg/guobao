@@ -1,15 +1,15 @@
 ---
 id: she-inkstone-making
 name: "She Inkstone Making"
-category: "传统技艺"
-subCategory: "文房四宝"
+category: "Traditional Craft"
+subCategory: "Four Treasures of the Study"
 level: "National"
-batch: "第一批"
-origin: "安徽黄山"
+batch: "First Batch"
+origin: "Huangshan, Anhui"
 province: anhui
-provinceName: "安徽省"
+provinceName: "Anhui"
 inheritor: ""
-tags: ["传统技艺", "文房四宝", "National ICH"]
+tags: ["Traditional Craft","Four Treasures of the Study","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for She inkstone making", "Anhui Provincial Department of Culture and Tourism overview of She inkstones", "Huangshan Municipal People's Government profile of the She inkstone homeland", "Anhui China Huizhou Culture Museum exhibition of She inkstone art", "She County She Inkstone Association study of stone types and carving"]

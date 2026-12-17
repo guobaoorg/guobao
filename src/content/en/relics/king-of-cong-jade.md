@@ -3,13 +3,13 @@ id: king-of-cong-jade
 name: "King of Cong Jade from Liangzhu"
 era: "Neolithic"
 category: "Jade"
-museum: "浙江省文物考古研究所"
+museum: "Zhejiang Provincial Institute of Cultural Relics and Archaeology"
 province: zhejiang
-provinceName: "浙江省"
+provinceName: "Zhejiang"
 batch: 1
 protection: "Grade I"
 excavation: "Unearthed in 1986 from Tomb 12 at the Fanshan site, Yuhang, Zhejiang"
-tags: ["Jade", "Neolithic", "Liangzhu Culture", "Forbidden from Export"]
+tags: ["Jade","Neolithic","Liangzhu Culture","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["National Cultural Heritage Administration, 'First Batch of Cultural Relics Prohibited from Overseas Exhibition' (2002)", "Zhejiang Provincial Institute of Cultural Relics and Archaeology, Fanshan cemetery excavation materials", "Zhejiang Provincial Museum, exhibition notes for 'Liangzhu and Ancient China'"]

@@ -1,15 +1,15 @@
 ---
 id: wuqiang-woodblock-new-year-picture
 name: "Wuqiang Woodblock New Year Pictures"
-category: "传统美术"
-subCategory: "年画"
+category: "Traditional Fine Arts"
+subCategory: "New Year Prints"
 level: "National"
-batch: "第一批"
-origin: "河北武强"
+batch: "First Batch"
+origin: "Wuqiang, Hebei"
 province: hebei
-provinceName: "河北省"
+provinceName: "Hebei"
 inheritor: ""
-tags: ["传统美术", "年画", "National ICH"]
+tags: ["Traditional Fine Arts","New Year Prints","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Wuqiang woodblock New Year pictures", "Hebei Provincial Department of Culture and Tourism archive of Wuqiang New Year pictures", "Wuqiang New Year Picture Museum permanent display notes", "Feng Jicai, Chinese Woodblock New Year Picture Collection: Wuqiang volume", "Hebei Fine Arts Publishing House volume on Wuqiang New Year pictures"]

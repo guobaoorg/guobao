@@ -3,13 +3,13 @@ id: gold-scepter
 name: "Gold Scepter"
 era: "Shang Dynasty"
 category: "Gold & Silver"
-museum: "三星堆博物馆"
+museum: "Sanxingdui Museum"
 province: sichuan
-provinceName: "四川省"
+provinceName: "Sichuan"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in July 1986 from No. 1 sacrificial pit at Sanxingdui, Guanghan, Sichuan"
-tags: ["Gold & Silver", "Shang Dynasty", "Forbidden from Export"]
+tags: ["Gold & Silver","Shang Dynasty","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Sanxingdui Museum collection notes on the Shang gold scepter", "Sichuan Provincial Bureau of Cultural Heritage feature on Sanxingdui Museum", "Sichuan Institute of Cultural Relics and Archaeology memoir of the No. 1 pit excavation"]

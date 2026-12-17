@@ -7,7 +7,7 @@ city: Zhongxi District
 district: Zhongxi District
 category: Residential Architecture
 era: 1905 and Later
-batch: 1981年首次列级，2009年12月18日确定
+batch: "First listed 1981; confirmed 18 December 2009"
 tags:
   - Red
 contentStatus: published

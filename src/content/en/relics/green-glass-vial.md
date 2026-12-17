@@ -3,13 +3,13 @@ id: green-glass-vial
 name: "Green Glass Vial"
 era: "Sui Dynasty"
 category: "Glass"
-museum: "中国国家博物馆"
+museum: "National Museum of China"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1957 from the Sui tomb of Li Jingxun, Xi'an, Shaanxi"
-tags: ["Glass", "Sui Dynasty", "Forbidden from Export"]
+tags: ["Glass","Sui Dynasty","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "National Museum of China notes on the green glass vial", "Chinese Museums Association exhibition notes on ancient glass", "The Paper feature on Chinese-made ancient glass"]

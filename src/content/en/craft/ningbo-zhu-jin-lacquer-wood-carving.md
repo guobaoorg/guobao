@@ -1,15 +1,15 @@
 ---
 id: ningbo-zhu-jin-lacquer-wood-carving
 name: "Ningbo Red and Gold Lacquer Wood Carving"
-category: "传统美术"
-subCategory: "木雕"
+category: "Traditional Fine Arts"
+subCategory: "Wood Carving"
 level: "National"
-batch: "第一批"
-origin: "浙江宁波"
+batch: "First Batch"
+origin: "Ningbo, Zhejiang"
 province: zhejiang
-provinceName: "浙江省"
+provinceName: "Zhejiang"
 inheritor: ""
-tags: ["传统美术", "木雕", "National ICH"]
+tags: ["Traditional Fine Arts","Wood Carving","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Ningbo red and gold lacquer wood carving", "Zhejiang Provincial Department of Culture and Tourism archive of Ningbo red and gold lacquer wood carving", "Ningbo cultural centre materials on Ningbo red and gold lacquer wood carving", "Zhejiang People's Fine Arts Publishing House, Ningbo Red and Gold Lacquer Wood Carving", "Ningbo University study of red and gold lacquer wood carving"]

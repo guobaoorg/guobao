@@ -1,16 +1,16 @@
 ---
 id: buyi-brocade
-name: "布依族织锦"
+name: "Buyi Brocade"
 nameEn: "Buyi Brocade"
-category: "传统技艺"
-subCategory: "纺织"
-level: "国家级"
-batch: "第二批"
-origin: "贵州"
+category: "Traditional Craft"
+subCategory: "Weaving"
+level: "National"
+batch: "Second Batch"
+origin: "Guizhou"
 province: guizhou
-provinceName: "贵州省"
+provinceName: "Guizhou"
 inheritor: ""
-tags: ["传统技艺", "纺织", "国家级非遗"]
+tags: ["Traditional Craft","Weaving","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《布依族织锦》","贵州省文化和旅游厅《布依族织锦》","贵州文化馆《布依族织锦传承资料》"]

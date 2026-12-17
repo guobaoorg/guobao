@@ -7,7 +7,7 @@ city: Dong District
 district: Dong District
 category: Educational Architecture
 era: '1935'
-batch: 2010年8月31日确认
+batch: "Confirmed 31 August 2010"
 tags:
   - Colonial Architecture
   - European Architecture

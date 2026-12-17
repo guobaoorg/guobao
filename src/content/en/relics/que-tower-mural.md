@@ -3,13 +3,13 @@ id: que-tower-mural
 name: "Que Tower mural"
 era: "Tang Dynasty"
 category: "Mural"
-museum: "陕西历史博物馆"
+museum: "Shaanxi History Museum"
 province: shaanxi
-provinceName: "陕西省"
+provinceName: "Shaanxi"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1971 from both walls of the tomb passage of Crown Prince Yide (Li Chongrun), Qian County, Shaanxi"
-tags: ["Mural", "Tang Dynasty", "Forbidden from Export"]
+tags: ["Mural","Tang Dynasty","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Shaanxi Cultural Heritage Bureau notes on the Que Tower and Procession mural", "Shaanxi Daily feature on the Que Tower Procession mural as an image record of the Tang golden age", "China National Radio article on the three treasures chosen from Shaanxi History Museum", "Shaanxi History Museum exhibition of eighteen national treasures"]

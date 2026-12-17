@@ -3,13 +3,13 @@ id: shuihudi-qin-slips
 name: "Shuihudi Qin Slips"
 era: "Qin Dynasty"
 category: "Bamboo & Silk Manuscript"
-museum: "湖北省博物馆"
+museum: "Hubei Provincial Museum"
 province: hubei
-provinceName: "湖北省"
+provinceName: "Hubei"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1975 from Qin Tomb 11 at Shuihudi, Yunmeng, Hubei"
-tags: ["Bamboo & Silk Manuscript", "Qin Dynasty", "Forbidden from Export"]
+tags: ["Bamboo & Silk Manuscript","Qin Dynasty","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Hubei Provincial Museum notes on the Shuihudi Qin slips", "Edited transcription and report of the Shuihudi Qin tomb bamboo slips", "People's Weekly article on the first systematic discovery of Qin legal documents at Shuihudi", "Shandong University bamboo studies site survey of Hubei Qin and Han slips"]

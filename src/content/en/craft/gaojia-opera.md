@@ -1,16 +1,16 @@
 ---
 id: gaojia-opera
-name: "高甲戏"
+name: "Gaojia Opera"
 nameEn: "Gaojia Opera"
-category: "传统戏剧"
-subCategory: "戏曲"
-level: "国家级"
-batch: "第一批"
-origin: "福建泉州"
+category: "Traditional Opera"
+subCategory: "Opera"
+level: "National"
+batch: "First Batch"
+origin: "Quanzhou, Fujian"
 province: fujian
-provinceName: "福建省"
+provinceName: "Fujian"
 inheritor: ""
-tags: ["传统戏剧", "戏曲", "国家级非遗"]
+tags: ["Traditional Opera","Opera","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《高甲戏》","福建省文化和旅游厅《高甲戏》","福建泉州文化馆《高甲戏传承资料》"]

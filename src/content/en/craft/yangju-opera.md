@@ -1,16 +1,16 @@
 ---
 id: yangju-opera
-name: "扬剧"
+name: "Yang Opera"
 nameEn: "Yang Opera"
-category: "传统戏剧"
-subCategory: "戏曲"
-level: "国家级"
-batch: "第一批"
-origin: "江苏扬州"
+category: "Traditional Opera"
+subCategory: "Opera"
+level: "National"
+batch: "First Batch"
+origin: "Yangzhou, Jiangsu"
 province: jiangsu
-provinceName: "江苏省"
+provinceName: "Jiangsu"
 inheritor: ""
-tags: ["传统戏剧", "戏曲", "国家级非遗"]
+tags: ["Traditional Opera","Opera","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《扬剧》","江苏省文化和旅游厅《扬剧》","江苏扬州文化馆《扬剧传承资料》"]

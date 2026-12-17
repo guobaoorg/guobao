@@ -1,15 +1,15 @@
 ---
 id: li-original-pottery
 name: "Li Original Pottery"
-category: "传统技艺"
-subCategory: "陶瓷"
+category: "Traditional Craft"
+subCategory: "Ceramics"
 level: "National"
-batch: "第一批"
-origin: "海南昌江"
+batch: "First Batch"
+origin: "Changjiang, Hainan"
 province: hainan
-provinceName: "海南省"
+provinceName: "Hainan"
 inheritor: ""
-tags: ["传统技艺", "陶瓷", "National ICH"]
+tags: ["Traditional Craft","Ceramics","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Li original pottery", "Hainan Provincial Department of Tourism, Culture, Radio, Television and Sports archive of Li pottery", "Changjiang Li Autonomous County cultural centre materials on Li pottery", "Hainan Publishing House, Li Original Pottery", "Hainan University study of Li pottery making"]

@@ -1,16 +1,16 @@
 ---
 id: zhuangju-opera
-name: "壮剧"
+name: "Zhuang Opera"
 nameEn: "Zhuang Opera"
-category: "传统戏剧"
-subCategory: "戏曲"
-level: "国家级"
-batch: "第一批"
-origin: "广西"
+category: "Traditional Opera"
+subCategory: "Opera"
+level: "National"
+batch: "First Batch"
+origin: "Guangxi"
 province: guangxi
-provinceName: "广西壮族自治区"
+provinceName: "Guangxi"
 inheritor: ""
-tags: ["传统戏剧", "戏曲", "国家级非遗"]
+tags: ["Traditional Opera","Opera","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《壮剧》","广西壮族自治区文化和旅游厅《壮剧》","广西文化馆《壮剧传承资料》"]

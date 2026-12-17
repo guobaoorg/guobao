@@ -3,13 +3,13 @@ id: green-peafowl
 name: "Green Peafowl"
 nameEn: "Green Peafowl"
 scientificName: "Pavo muticus"
-category: "鸟类"
-protection: "国家一级"
-iucn: "濒危(EN)"
-distribution: "云南省"
+category: "Birds"
+protection: "National Class I Protected"
+iucn: "Endangered (EN)"
+distribution: "Yunnan"
 province: yunnan
-provinceName: "云南省"
-tags: ["Bird", "Nature Treasure"]
+provinceName: "Yunnan"
+tags: ["Bird","Nature Treasure"]
 confidence: "high"
 contentStatus: published
 sources: ["IUCN Red List assessment for Pavo muticus", "Yunnan Provincial Forestry and Grassland Bureau overview of green peafowl protection", "Kunming Institute of Zoology, Chinese Academy of Sciences survey of green peafowl populations", "National Forestry and Grassland Administration action plan for the green peafowl", "Xinhua feature on the green peafowl of the Yunnan mountains"]

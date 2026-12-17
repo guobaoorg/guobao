@@ -1,16 +1,16 @@
 ---
 id: guiju-opera
-name: "桂剧"
+name: "Gui Opera"
 nameEn: "Gui Opera"
-category: "传统戏剧"
-subCategory: "戏曲"
-level: "国家级"
-batch: "第一批"
-origin: "广西桂林"
+category: "Traditional Opera"
+subCategory: "Opera"
+level: "National"
+batch: "First Batch"
+origin: "Guilin, Guangxi"
 province: guangxi
-provinceName: "广西壮族自治区"
+provinceName: "Guangxi"
 inheritor: ""
-tags: ["传统戏剧", "戏曲", "国家级非遗"]
+tags: ["Traditional Opera","Opera","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《桂剧》","广西壮族自治区文化和旅游厅《桂剧》","广西桂林文化馆《桂剧传承资料》"]

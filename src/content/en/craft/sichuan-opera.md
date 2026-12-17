@@ -1,15 +1,15 @@
 ---
 id: sichuan-opera
 name: "Sichuan Opera"
-category: "传统戏剧"
-subCategory: "戏曲"
+category: "Traditional Opera"
+subCategory: "Opera"
 level: "National"
-batch: "第一批"
-origin: "四川"
+batch: "First Batch"
+origin: "Sichuan"
 province: sichuan
-provinceName: "四川省"
+provinceName: "Sichuan"
 inheritor: ""
-tags: ["传统戏剧", "戏曲", "National ICH"]
+tags: ["Traditional Opera","Opera","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Sichuan opera", "Sichuan Provincial Department of Culture and Tourism overview of Sichuan opera", "Sichuan Opera Theatre collection of traditional plays", "Sichuan Academy of Arts study of Sichuan opera tunes and performance", "Chengdu Sichuan Opera Research Institute record of face changing"]

@@ -1,18 +1,18 @@
 ---
 id: bunian-tu-emperor-taizong-of-tang-receiving-the-ti
 name: "Bunian Tu (Emperor Taizong of Tang Receiving the Tibetan Envoy)"
-era: "宋代(摹本)"
-category: "书画"
-museum: "故宫博物院"
+era: "Song Dynasty (copy)"
+category: "Painting & Calligraphy"
+museum: "Palace Museum"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 batch: 2
 protection: "Grade I"
 excavation: ""
-tags: ["书画", "宋代(摹本)", "禁止出境展览"]
+tags: ["Painting & Calligraphy","Song Dynasty (copy)","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
-sources: ["故宫博物院官网《步辇图》卷藏品资料", "国家文物局第二批禁止出国（境）展览文物名录", "《文物》步辇图与唐蕃和亲研究"]
+sources: ["Palace Museum official website, collection record for \"Bunian Tu\" (Palace Sedan Chair)","National Cultural Heritage Administration, Second List of Cultural Relics Prohibited from Exhibition Abroad","Studies on \"Bunian Tu\" and Tang–Tibetan matrimonial alliance, Wenwu (Cultural Relics)"]
 ---
 
 ## Introduction

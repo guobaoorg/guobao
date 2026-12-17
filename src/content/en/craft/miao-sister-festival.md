@@ -1,16 +1,16 @@
 ---
 id: miao-sister-festival
-name: "苗族姊妹节"
+name: "Miao Sister Festival"
 nameEn: "Miao Sister Festival"
-category: "民俗"
-subCategory: "节庆"
-level: "国家级"
-batch: "第一批"
-origin: "贵州黔东南"
+category: "Folk Customs"
+subCategory: "Festivals"
+level: "National"
+batch: "First Batch"
+origin: "Qiandongnan, Guizhou"
 province: guizhou
-provinceName: "贵州省"
+provinceName: "Guizhou"
 inheritor: ""
-tags: ["民俗", "节庆", "国家级非遗"]
+tags: ["Folk Customs","Festivals","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《苗族姊妹节》","贵州省文化和旅游厅《苗族姊妹节》","贵州黔东南文化馆《苗族姊妹节传承资料》"]

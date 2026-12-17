@@ -1,15 +1,15 @@
 ---
 id: ivory-carving-with-double-birds-and-sun
 name: "Ivory Carving with Double Birds and Sun"
-era: "新石器时代"
+era: "Neolithic"
 category: "Bone, Horn and Ivory"
-museum: "浙江省博物馆"
+museum: "Zhejiang Provincial Museum"
 province: zhejiang
-provinceName: "浙江省"
+provinceName: "Zhejiang"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1977 at the Hemudu site, Yuyao, Zhejiang"
-tags: ["Bone, Horn and Ivory", "新石器时代", "Forbidden from Export"]
+tags: ["Bone, Horn and Ivory","Neolithic","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Zhejiang Provincial Museum collection notes on the double-bird-and-sun ivory butterfly-shaped object", "China News Service report on Hemudu culture on a Serbian commemorative stamp"]

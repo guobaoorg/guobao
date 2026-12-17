@@ -1,16 +1,16 @@
 ---
 id: gezai-opera
-name: "歌仔戏"
+name: "Gezai Opera"
 nameEn: "Gezai Opera"
-category: "传统戏剧"
-subCategory: "戏曲"
-level: "国家级"
-batch: "第一批"
-origin: "福建漳州"
+category: "Traditional Opera"
+subCategory: "Opera"
+level: "National"
+batch: "First Batch"
+origin: "Zhangzhou, Fujian"
 province: fujian
-provinceName: "福建省"
+provinceName: "Fujian"
 inheritor: ""
-tags: ["传统戏剧", "戏曲", "国家级非遗"]
+tags: ["Traditional Opera","Opera","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《歌仔戏》","福建省文化和旅游厅《歌仔戏》","福建漳州文化馆《歌仔戏传承资料》"]

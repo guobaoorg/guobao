@@ -3,12 +3,12 @@ id: south-china-karst
 name: "South China Karst"
 nameEn: "South China Karst"
 scientificName: "World Natural Heritage"
-category: "世界自然遗产"
-distribution: "贵州省"
+category: "World Natural Heritage"
+distribution: "Guizhou"
 province: guizhou
-provinceName: "贵州省"
-protection: "世界自然遗产"
-tags: ["World Natural Heritage", "Nature Treasure"]
+provinceName: "Guizhou"
+protection: "World Natural Heritage"
+tags: ["World Natural Heritage","Nature Treasure"]
 confidence: "high"
 contentStatus: published
 sources: ["UNESCO World Heritage Centre description of the South China Karst property", "National Forestry and Grassland Administration note on protection of the South China Karst World Heritage site", "Guizhou Provincial Forestry Bureau overview of the Shibing Karst World Heritage site", "Yunnan Provincial Forestry and Grassland Bureau note on the Stone Forest World Heritage site", "Institute of Karst Geology, Chinese Academy of Geological Sciences study of landform evolution in South China Karst"]

@@ -3,12 +3,12 @@ id: hainan-tropical-rainforest-national-park
 name: "Hainan Tropical Rainforest National Park"
 nameEn: "Hainan Tropical Rainforest National Park"
 scientificName: "National Park"
-category: "国家公园"
-distribution: "海南省"
+category: "National Parks"
+distribution: "Hainan"
 province: hainan
-provinceName: "海南省"
-protection: "国家级"
-tags: ["National Park", "Nature Treasure"]
+provinceName: "Hainan"
+protection: "National Level"
+tags: ["National Park","Nature Treasure"]
 confidence: "high"
 contentStatus: published
 sources: ["National Forestry and Grassland Administration plan for Hainan Tropical Rainforest National Park", "Hainan Tropical Rainforest National Park Administration report on park development", "Hainan Provincial Forestry Bureau note on protection and management of the park", "Hainan University College of Ecology and Environment study of gibbon habitat", "Wuzhishan Municipal Government overview of the Wuzhishan section of the park"]

@@ -1,15 +1,15 @@
 ---
 id: painted-bronze-mirror-with-figures-and-chariots
 name: "Painted Bronze Mirror with Figures and Chariots"
-era: "西汉"
-category: "青铜器"
-museum: "西安博物院"
+era: "Western Han"
+category: "Bronze"
+museum: "Xi'an Museum"
 province: shaanxi
-provinceName: "陕西省"
+provinceName: "Shaanxi"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1963 at Hongmiaopo, Xi'an, Shaanxi"
-tags: ["Bronze Ware", "Han Dynasty", "Forbidden from Export"]
+tags: ["Bronze Ware","Han Dynasty","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Xinhua feature on the painted bronze mirror in the Civilisation Imprints series", "Xi'an Museum display notes for the painted mirror", "Hunan Provincial Institute of Archaeology and Cultural Relics article on special-process mirrors", "State Administration of Cultural Heritage news centre photo feature"]

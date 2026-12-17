@@ -1,15 +1,15 @@
 ---
 id: shaoxing-rice-wine
 name: "Shaoxing Rice Wine Brewing"
-category: "传统技艺"
-subCategory: "酿酒"
+category: "Traditional Craft"
+subCategory: "Liquor Making"
 level: "National"
-batch: "第一批"
-origin: "浙江绍兴"
+batch: "First Batch"
+origin: "Shaoxing, Zhejiang"
 province: zhejiang
-provinceName: "浙江省"
+provinceName: "Zhejiang"
 inheritor: ""
-tags: ["传统技艺", "酿酒", "National ICH"]
+tags: ["Traditional Craft","Liquor Making","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Shaoxing rice wine brewing", "Zhejiang Provincial Department of Culture and Tourism overview of Shaoxing yellow wine", "Shaoxing Municipal People's Government profile of the yellow wine capital", "China Yellow Wine Museum history of Shaoxing brewing", "Zhejiang Shaoxing Yellow Wine Group record of traditional Shaoxing brewing"]

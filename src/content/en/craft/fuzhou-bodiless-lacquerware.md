@@ -1,15 +1,15 @@
 ---
 id: fuzhou-bodiless-lacquerware
 name: "Fuzhou Bodiless Lacquerware"
-category: "传统技艺"
-subCategory: "漆器"
+category: "Traditional Craft"
+subCategory: "Lacquerware"
 level: "National"
-batch: "第一批"
-origin: "福建福州"
+batch: "First Batch"
+origin: "Fuzhou, Fujian"
 province: fujian
-provinceName: "福建省"
+provinceName: "Fujian"
 inheritor: ""
-tags: ["传统技艺", "漆器", "National ICH"]
+tags: ["Traditional Craft","Lacquerware","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for the Fuzhou bodiless lacquerware decoration technique", "Fujian Provincial Department of Culture and Tourism overview of Fuzhou lacquerware", "Fuzhou Municipal People's Government report on protecting the bodiless lacquerware craft", "Fujian Museum exhibition on Shen Shao'an's bodiless lacquerware", "Xiamen Academy of Arts and Design, Fuzhou University study of bodiless lacquer craft"]

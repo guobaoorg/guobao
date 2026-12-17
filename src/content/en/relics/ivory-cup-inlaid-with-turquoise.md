@@ -3,13 +3,13 @@ id: ivory-cup-inlaid-with-turquoise
 name: "Ivory Cup Inlaid with Turquoise"
 era: "Shang"
 category: "Ivory"
-museum: "中国国家博物馆"
+museum: "National Museum of China"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 batch: 1
 protection: "Grade I"
 excavation: "Unearthed in 1976 from the Tomb of Fu Hao, Yinxu, Anyang, Henan"
-tags: ["Ivory", "Shang", "Forbidden from Export"]
+tags: ["Ivory","Shang","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["National Cultural Heritage Administration, 'First Batch of Cultural Relics Prohibited from Overseas Exhibition' (2002)", "National Museum of China, 'Ivory Cup Inlaid with Turquoise' collection page", "Institute of Archaeology, Chinese Academy of Social Sciences, Tomb of Fu Hao at Yinxu excavation report"]

@@ -1,15 +1,15 @@
 ---
 id: peking-opera
 name: "Peking Opera"
-category: "传统戏剧"
-subCategory: "戏曲"
+category: "Traditional Opera"
+subCategory: "Opera"
 level: "National"
-batch: "第一批"
-origin: "北京"
+batch: "First Batch"
+origin: "Beijing"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 inheritor: ""
-tags: ["传统戏剧", "戏曲", "National ICH"]
+tags: ["Traditional Opera","Opera","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Peking opera", "Beijing Municipal Bureau of Culture and Tourism overview of Peking opera", "National Peking Opera Company collection of traditional plays", "National Academy of Chinese Theatre Arts study of performance and music", "UNESCO Representative List of the Intangible Cultural Heritage of Humanity: Peking opera"]

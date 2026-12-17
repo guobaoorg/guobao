@@ -1,18 +1,18 @@
 ---
 id: silk-painting-of-dragon-and-phoenix
 name: "Silk Painting of Dragon and Phoenix"
-era: "战国中晚期"
-category: "书画"
-museum: "湖南博物院"
+era: "Mid-to-Late Warring States"
+category: "Painting & Calligraphy"
+museum: "Hunan Museum"
 province: hunan
-provinceName: "湖南省"
+provinceName: "Hunan"
 batch: 1
 protection: "Grade I"
-excavation: "1949年湖南长沙陈家大山楚墓"
-tags: ["书画", "战国中晚期", "禁止出境展览"]
+excavation: "Chu tomb at Chenjiadashan, Changsha, Hunan, excavated in 1949"
+tags: ["Painting & Calligraphy","Mid-to-Late Warring States","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
-sources: ["湖南博物院官网《人物龙凤帛画》藏品介绍", "国家文物局首批禁止出国（境）展览文物名录", "《文物》长沙陈家大山楚墓帛画研究"]
+sources: ["Hunan Museum official website, collection introduction to the silk painting \"Figure with Dragon and Phoenix\"","National Cultural Heritage Administration, First List of Cultural Relics Prohibited from Exhibition Abroad","Studies on the silk painting from the Chu tomb at Chenjiadashan, Changsha, Wenwu (Cultural Relics)"]
 ---
 
 ## Introduction

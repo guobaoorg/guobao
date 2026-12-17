@@ -1,15 +1,15 @@
 ---
 id: ivory-carving
 name: "Ivory Carving"
-category: "传统美术"
-subCategory: "牙雕"
+category: "Traditional Fine Arts"
+subCategory: "Ivory Carving"
 level: "National"
-batch: "第一批"
-origin: "北京"
+batch: "First Batch"
+origin: "Beijing"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 inheritor: ""
-tags: ["传统美术", "牙雕", "National ICH"]
+tags: ["Traditional Fine Arts","Ivory Carving","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for ivory carving", "Beijing Municipal Bureau of Culture and Tourism overview of Beijing ivory carving", "Beijing Municipal People's Government profile of ivory carving among the Eight Crafts of Yanjing", "The Palace Museum study of Ming and Qing ivory carving", "Beijing Ivory Carving Factory archive of carving techniques"]

@@ -1,16 +1,16 @@
 ---
 id: tibetan-medicine
-name: "藏医药"
+name: "Tibetan Medicine"
 nameEn: "Tibetan Medicine"
-category: "传统医药"
-subCategory: "医药"
-level: "国家级"
-batch: "第一批"
-origin: "西藏拉萨"
+category: "Traditional Medicine"
+subCategory: "Medicine"
+level: "National"
+batch: "First Batch"
+origin: "Lhasa, Tibet"
 province: xizang
-provinceName: "西藏自治区"
+provinceName: "Tibet"
 inheritor: ""
-tags: ["传统医药", "医药", "国家级非遗"]
+tags: ["Traditional Medicine","Medicine","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《藏医药》","西藏自治区文化和旅游厅《藏医药》","西藏拉萨文化馆《藏医药传承资料》"]

@@ -1,15 +1,15 @@
 ---
 id: poem-on-zhang-haohao
 name: "Poem on Zhang Haohao"
-era: "唐代"
+era: "Tang"
 category: "Painting & Calligraphy"
-museum: "故宫博物院"
+museum: "Palace Museum"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 batch: 2
 protection: "Grade I"
 excavation: ""
-tags: ["Painting & Calligraphy", "唐代", "Forbidden from Export"]
+tags: ["Painting & Calligraphy","Tang","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Second batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Palace Museum official notes on Du Mu's Poem on Zhang Haohao", "Xuanhe Shupu (Xuanhe catalogue of calligraphy)"]

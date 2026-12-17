@@ -1,16 +1,16 @@
 ---
 id: yuediao-opera
-name: "越调"
+name: "Yuediao Opera"
 nameEn: "Yuediao Opera"
-category: "传统戏剧"
-subCategory: "戏曲"
-level: "国家级"
-batch: "第一批"
-origin: "河南"
+category: "Traditional Opera"
+subCategory: "Opera"
+level: "National"
+batch: "First Batch"
+origin: "Henan"
 province: henan
-provinceName: "河南省"
+provinceName: "Henan"
 inheritor: ""
-tags: ["传统戏剧", "戏曲", "国家级非遗"]
+tags: ["Traditional Opera","Opera","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《越调》","河南省文化和旅游厅《越调》","河南文化馆《越调传承资料》"]

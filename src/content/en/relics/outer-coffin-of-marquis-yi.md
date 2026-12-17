@@ -3,13 +3,13 @@ id: outer-coffin-of-marquis-yi
 name: "Outer Coffin of Marquis Yi"
 era: "Warring States"
 category: "Lacquerware"
-museum: "湖北省博物馆"
+museum: "Hubei Provincial Museum"
 province: hubei
-provinceName: "湖北省"
+provinceName: "Hubei"
 batch: 1
 protection: "Grade I"
 excavation: "Unearthed in 1978 from Tomb 1 at Leigudun, Suizhou, Hubei"
-tags: ["Lacquerware", "Warring States", "Forbidden from Export"]
+tags: ["Lacquerware","Warring States","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["National Cultural Heritage Administration, 'First Batch of Cultural Relics Prohibited from Overseas Exhibition' (2002)", "Hubei Provincial Museum, 'Outer Coffin of Marquis Yi' collection page", "Hubei Institute of Cultural Relics and Archaeology, Tomb of Marquis Yi of Zeng excavation report"]

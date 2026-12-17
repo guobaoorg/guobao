@@ -1,16 +1,16 @@
 ---
 id: zhenjiang-vinegar
-name: "镇江恒顺香醋酿制技艺"
+name: "Zhenjiang Vinegar Brewing"
 nameEn: "Zhenjiang Vinegar Brewing"
-category: "传统技艺"
-subCategory: "酿造"
-level: "国家级"
-batch: "第一批"
-origin: "江苏镇江"
+category: "Traditional Craft"
+subCategory: "Brewing"
+level: "National"
+batch: "First Batch"
+origin: "Zhenjiang, Jiangsu"
 province: jiangsu
-provinceName: "江苏省"
+provinceName: "Jiangsu"
 inheritor: ""
-tags: ["传统技艺", "酿造", "国家级非遗"]
+tags: ["Traditional Craft","Brewing","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《镇江恒顺香醋酿制技艺》","江苏省文化和旅游厅《镇江恒顺香醋酿制技艺》","江苏镇江文化馆《镇江恒顺香醋酿制技艺传承资料》"]

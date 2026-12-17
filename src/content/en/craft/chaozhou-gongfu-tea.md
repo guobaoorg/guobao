@@ -1,16 +1,16 @@
 ---
 id: chaozhou-gongfu-tea
-name: "潮州工夫茶艺"
+name: "Chaozhou Gongfu Tea Art"
 nameEn: "Chaozhou Gongfu Tea Art"
-category: "民俗"
-subCategory: "茶俗"
-level: "国家级"
-batch: "第二批"
-origin: "广东潮州"
+category: "Folk Customs"
+subCategory: "Tea Customs"
+level: "National"
+batch: "Second Batch"
+origin: "Chaozhou, Guangdong"
 province: guangdong
-provinceName: "广东省"
+provinceName: "Guangdong"
 inheritor: ""
-tags: ["民俗", "茶俗", "国家级非遗"]
+tags: ["Folk Customs","Tea Customs","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《茶艺（潮州工夫茶艺）》","潮州市文化广电旅游体育局《潮州工夫茶》","广东省非物质文化遗产保护中心《潮汕茶俗》"]

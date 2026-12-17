@@ -7,7 +7,7 @@ city: Youjianwang District
 district: Youjianwang District
 category: Military Architecture
 era: 1878 to 1880
-batch: 1997年首次列级，2009年12月18日确定
+batch: "First listed 1997; confirmed 18 December 2009"
 tags:
   - Stone Structure
 contentStatus: published

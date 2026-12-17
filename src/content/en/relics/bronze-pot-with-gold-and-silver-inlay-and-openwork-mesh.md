@@ -1,15 +1,15 @@
 ---
 id: bronze-pot-with-gold-and-silver-inlay-and-openwork-mesh
 name: "Bronze Pot with Gold-and-Silver Inlay and Openwork Mesh"
-era: "战国"
-category: "青铜器"
-museum: "南京博物院"
+era: "Warring States"
+category: "Bronze"
+museum: "Nanjing Museum"
 province: jiangsu
-provinceName: "江苏省"
+provinceName: "Jiangsu"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1982 from the Nanyao hoard at Xuyi, Jiangsu"
-tags: ["Bronze Ware", "Warring States", "Forbidden from Export"]
+tags: ["Bronze Ware","Warring States","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Nanjing Museum collection record for the heavy-gold mesh bronze pot", "The Paper article on the openwork inlaid bronze pot", "CCTV News cultural calendar feature on the pot", "Huai'an CPPCC account of the discovery of the Chen Zhang round pot"]

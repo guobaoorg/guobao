@@ -1,16 +1,16 @@
 ---
 id: haiyang-yangge
-name: "海阳大秧歌"
+name: "Haiyang Yangge"
 nameEn: "Haiyang Yangge"
-category: "传统舞蹈"
-subCategory: "秧歌"
-level: "国家级"
-batch: "第一批"
-origin: "山东海阳"
+category: "Traditional Dance"
+subCategory: "Yangge"
+level: "National"
+batch: "First Batch"
+origin: "Haiyang, Shandong"
 province: shandong
-provinceName: "山东省"
+provinceName: "Shandong"
 inheritor: ""
-tags: ["传统舞蹈", "秧歌", "国家级非遗"]
+tags: ["Traditional Dance","Yangge","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《海阳大秧歌》","山东省文化和旅游厅《海阳大秧歌》","山东海阳文化馆《海阳大秧歌传承资料》"]

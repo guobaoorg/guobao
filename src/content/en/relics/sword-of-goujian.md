@@ -1,15 +1,15 @@
 ---
 id: sword-of-goujian
 name: "Sword of Goujian"
-era: "春秋"
-category: "青铜器"
-museum: "湖北省博物馆"
+era: "Spring and Autumn"
+category: "Bronze"
+museum: "Hubei Provincial Museum"
 province: hubei
-provinceName: "湖北省"
+provinceName: "Hubei"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1965 from Chu Tomb 1 at Wangshan, Jiangling, Hubei"
-tags: ["Bronze Ware", "Spring and Autumn", "Forbidden from Export"]
+tags: ["Bronze Ware","Spring and Autumn","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Hubei Provincial Museum collection record for the Sword of Goujian", "Hubei Provincial Museum list of ten signature treasures", "People's Daily Overseas Edition report on the dedicated gallery for the sword", "Fudan University proton X-ray fluorescence analysis of the sword"]

@@ -1,15 +1,15 @@
 ---
 id: xiang-opera
 name: "Xiang Opera"
-category: "传统戏剧"
-subCategory: "戏曲"
+category: "Traditional Opera"
+subCategory: "Opera"
 level: "National"
-batch: "第一批"
-origin: "湖南长沙"
+batch: "First Batch"
+origin: "Changsha, Hunan"
 province: hunan
-provinceName: "湖南省"
+provinceName: "Hunan"
 inheritor: ""
-tags: ["传统戏剧", "戏曲", "National ICH"]
+tags: ["Traditional Opera","Opera","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Xiang opera", "Hunan Provincial Department of Culture and Tourism archive of Xiang opera", "Hunan Xiang Opera Theatre selection of fine plays", "Hunan Literature and Art Publishing House, Chronicle of Xiang Opera", "Hunan Provincial Art Research Institute study of Xiang opera vocal systems"]

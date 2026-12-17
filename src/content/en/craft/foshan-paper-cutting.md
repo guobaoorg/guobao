@@ -1,15 +1,15 @@
 ---
 id: foshan-paper-cutting
 name: "Foshan Paper Cutting"
-category: "传统美术"
-subCategory: "剪纸"
+category: "Traditional Fine Arts"
+subCategory: "Paper Cutting"
 level: "National"
-batch: "第二批"
-origin: "广东佛山"
+batch: "Second Batch"
+origin: "Foshan, Guangdong"
 province: guangdong
-provinceName: "广东省"
+provinceName: "Guangdong"
 inheritor: ""
-tags: ["传统美术", "剪纸", "National ICH"]
+tags: ["Traditional Fine Arts","Paper Cutting","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Foshan paper cutting", "Guangdong Provincial Department of Culture and Tourism overview of Foshan paper cutting", "Foshan Municipal People's Government profile of Foshan folk art", "Foshan Folk Art Research Society record of Foshan paper-cutting techniques", "School of Design, South China University of Technology study of Foshan paper-cutting art"]

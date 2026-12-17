@@ -1,15 +1,15 @@
 ---
 id: boyuan-tie
 name: "Boyuan Tie"
-era: "东晋"
+era: "Eastern Jin"
 category: "Painting & Calligraphy"
-museum: "故宫博物院"
+museum: "Palace Museum"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 batch: 2
 protection: "Grade I"
 excavation: ""
-tags: ["Painting & Calligraphy", "东晋", "Forbidden from Export"]
+tags: ["Painting & Calligraphy","Eastern Jin","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Second batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Palace Museum official notes on Wang Xun's letter to Boyuan"]

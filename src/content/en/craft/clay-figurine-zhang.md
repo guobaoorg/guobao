@@ -1,15 +1,15 @@
 ---
 id: clay-figurine-zhang
 name: "Clay Figurine Zhang"
-category: "传统美术"
-subCategory: "泥塑"
+category: "Traditional Fine Arts"
+subCategory: "Clay Sculpture"
 level: "National"
-batch: "第一批"
-origin: "天津"
+batch: "First Batch"
+origin: "Tianjin"
 province: tianjin
-provinceName: "天津市"
+provinceName: "Tianjin"
 inheritor: ""
-tags: ["传统美术", "泥塑", "National ICH"]
+tags: ["Traditional Fine Arts","Clay Sculpture","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Clay Figurine Zhang", "Tianjin Municipal Bureau of Culture and Tourism overview of Clay Figurine Zhang", "Tianjin Municipal People's Government report on protecting Clay Figurine Zhang", "Tianjin Clay Figurine Zhang Studio record of the art", "Tianjin Academy of Fine Arts study of Clay Figurine Zhang modelling"]

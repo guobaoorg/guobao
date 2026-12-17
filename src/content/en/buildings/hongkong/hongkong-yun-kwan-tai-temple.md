@@ -7,7 +7,7 @@ city: Yuanlang District
 district: Yuanlang District
 category: Educational Architecture
 era: 1821 to 1850
-batch: 2009年12月18日确认
+batch: "Confirmed 18 December 2009"
 tags:
   - Library Buildings
 contentStatus: published

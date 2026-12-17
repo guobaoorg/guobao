@@ -1,16 +1,16 @@
 ---
 id: duanwu-festival
-name: "端午节"
+name: "Duanwu Dragon Boat Festival"
 nameEn: "Duanwu Dragon Boat Festival"
-category: "民俗"
-subCategory: "岁时节令"
-level: "国家级"
-batch: "第一批"
-origin: "湖北秭归、湖南汨罗等地"
+category: "Folk Customs"
+subCategory: "Seasonal Festivals"
+level: "National"
+batch: "First Batch"
+origin: "Zigui (Hubei), Miluo (Hunan) and nearby areas"
 province: hubei
-provinceName: "湖北省"
+provinceName: "Hubei"
 inheritor: ""
-tags: ["民俗", "岁时节令", "国家级非遗"]
+tags: ["Folk Customs","Seasonal Festivals","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《端午节》","秭归县文化和旅游局《屈原故里端午习俗》","联合国教科文组织《人类非物质文化遗产代表作名录·端午节》"]

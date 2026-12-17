@@ -1,16 +1,16 @@
 ---
 id: miao-silver-forging
-name: "苗族银饰锻制技艺"
+name: "Miao Silver Ornament Forging"
 nameEn: "Miao Silver Ornament Forging"
-category: "传统技艺"
-subCategory: "金属工艺"
-level: "国家级"
-batch: "第一批"
-origin: "贵州雷山"
+category: "Traditional Craft"
+subCategory: "Metalwork"
+level: "National"
+batch: "First Batch"
+origin: "Leishan, Guizhou"
 province: guizhou
-provinceName: "贵州省"
+provinceName: "Guizhou"
 inheritor: ""
-tags: ["传统技艺", "金属工艺", "国家级非遗"]
+tags: ["Traditional Craft","Metalwork","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《苗族银饰锻制技艺》","贵州省文化和旅游厅《苗族银饰锻制技艺》","贵州雷山文化馆《苗族银饰锻制技艺传承资料》"]

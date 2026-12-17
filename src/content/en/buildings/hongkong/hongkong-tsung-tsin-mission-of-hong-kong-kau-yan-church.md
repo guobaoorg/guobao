@@ -7,7 +7,7 @@ city: Zhongxi District
 district: Zhongxi District
 category: Walled Village
 era: 1920s
-batch: 2009年12月18日确认
+batch: "Confirmed 18 December 2009"
 tags:
   - Clan
   - Gate Towers

@@ -7,7 +7,7 @@ city: Nan District
 district: Nan District
 category: Military Architecture
 era: 1900 to 1910
-batch: 1989年首次列级，2010年12月18日确定
+batch: "First listed 1989; confirmed 18 December 2010"
 tags:
   - Military Site
 contentStatus: published

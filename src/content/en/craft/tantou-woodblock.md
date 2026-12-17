@@ -1,16 +1,16 @@
 ---
 id: tantou-woodblock
-name: "滩头木版年画"
+name: "Tantou Woodblock New Year Picture"
 nameEn: "Tantou Woodblock New Year Picture"
-category: "传统美术"
-subCategory: "年画"
-level: "国家级"
-batch: "第一批"
-origin: "湖南隆回"
+category: "Traditional Fine Arts"
+subCategory: "New Year Prints"
+level: "National"
+batch: "First Batch"
+origin: "Longhui, Hunan"
 province: hunan
-provinceName: "湖南省"
+provinceName: "Hunan"
 inheritor: ""
-tags: ["传统美术", "年画", "国家级非遗"]
+tags: ["Traditional Fine Arts","New Year Prints","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《滩头木版年画》","湖南省文化和旅游厅《滩头木版年画》","湖南隆回文化馆《滩头木版年画传承资料》"]

@@ -3,13 +3,13 @@ id: tibetan-wild-ass
 name: "Tibetan Wild Ass"
 nameEn: "Tibetan Wild Ass"
 scientificName: "Equus kiang"
-category: "哺乳动物"
-protection: "国家一级"
-iucn: "无危(LC)"
-distribution: "青海、西藏、新疆、四川、甘肃"
+category: "Mammals"
+protection: "National Class I Protected"
+iucn: "Least Concern (LC)"
+distribution: "Qinghai, Tibet, Xinjiang, Sichuan, Gansu"
 province: qinghai
-provinceName: "青海省"
-tags: ["哺乳动物", "国宝自然", "National Nature"]
+provinceName: "Qinghai"
+tags: ["Mammals","Nature Treasure","National Nature"]
 confidence: "high"
 contentStatus: published
 sources: ["National Forestry and Grassland Administration materials on kiang protection", "Qinghai Forestry and Grassland Bureau monitoring of Tibetan wild ass populations", "IUCN Red List assessment of Equus kiang", "Hoh Xil National Nature Reserve survey of Tibetan wild ass", "Sanjiangyuan National Park monitoring report on Tibetan wild ass"]

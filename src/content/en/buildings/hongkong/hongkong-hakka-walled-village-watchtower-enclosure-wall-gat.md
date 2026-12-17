@@ -9,7 +9,7 @@ city: Bei District
 district: Bei District
 category: Administrative Architecture
 era: '1848'
-batch: 2009年12月18日确认
+batch: "Confirmed 18 December 2009"
 tags:
   - Colonial Architecture
   - Brick and Stone Structure

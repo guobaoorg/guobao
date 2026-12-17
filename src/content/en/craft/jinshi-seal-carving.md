@@ -1,15 +1,15 @@
 ---
 id: jinshi-seal-carving
 name: "Jinshi Seal Carving (Xiling Seal Art Society)"
-category: "传统美术"
-subCategory: "篆刻"
+category: "Traditional Fine Arts"
+subCategory: "Seal Carving"
 level: "National"
-batch: "第一批"
-origin: "浙江杭州"
+batch: "First Batch"
+origin: "Hangzhou, Zhejiang"
 province: zhejiang
-provinceName: "浙江省"
+provinceName: "Zhejiang"
 inheritor: ""
-tags: ["传统美术", "篆刻", "National ICH"]
+tags: ["Traditional Fine Arts","Seal Carving","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Jinshi seal carving and Xiling Seal Art Society", "Zhejiang Provincial Department of Culture and Tourism archive of Jinshi seal carving", "Xiling Seal Art Society chronicle", "Xiling Seal Art Society Publishing House, Art of Chinese Seal Carving", "UNESCO Representative List of the Intangible Cultural Heritage of Humanity: Chinese seal engraving"]

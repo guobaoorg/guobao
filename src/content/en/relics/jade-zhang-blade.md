@@ -3,13 +3,13 @@ id: jade-zhang-blade
 name: "Jade Zhang Blade from Sanxingdui"
 era: "Shang"
 category: "Jade"
-museum: "三星堆博物馆"
+museum: "Sanxingdui Museum"
 province: sichuan
-provinceName: "四川省"
+provinceName: "Sichuan"
 batch: 1
 protection: "Grade I"
 excavation: "Unearthed in 1986 from Sacrificial Pit No. 2 at Sanxingdui, Guanghan, Sichuan"
-tags: ["Jade", "Shang", "Forbidden from Export"]
+tags: ["Jade","Shang","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["National Cultural Heritage Administration, 'First Batch of Cultural Relics Prohibited from Overseas Exhibition' (2002)", "Sanxingdui Museum, 'Jade Zhang Blade' collection page", "Sichuan Institute of Cultural Relics and Archaeology, Sanxingdui Sacrificial Pits excavation report"]

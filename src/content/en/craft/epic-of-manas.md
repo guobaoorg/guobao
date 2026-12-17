@@ -1,15 +1,15 @@
 ---
 id: epic-of-manas
 name: "Manas Epic"
-category: "民间文学"
-subCategory: "史诗"
+category: "Folk Literature"
+subCategory: "Epics"
 level: "National"
-batch: "第一批"
-origin: "新疆柯尔克孜"
+batch: "First Batch"
+origin: "Kizilsu Kyrgyz Autonomous Prefecture, Xinjiang"
 province: xinjiang
-provinceName: "新疆维吾尔自治区"
+provinceName: "Xinjiang"
 inheritor: ""
-tags: ["民间文学", "史诗", "National ICH"]
+tags: ["Folk Literature","Epics","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for the Manas epic", "Xinjiang Uygur Autonomous Region Department of Culture and Tourism overview of the Manas epic", "Xinjiang Folk Literature and Art Association Manas materials", "Kizilsu Kirghiz Autonomous Prefecture record of Manas transmission and protection", "UNESCO Representative List of the Intangible Cultural Heritage of Humanity: Manas"]

@@ -1,15 +1,15 @@
 ---
 id: bird-shaped-zun-of-the-marquis-of-jin
 name: "Bird-shaped Zun of the Marquis of Jin"
-era: "西周"
-category: "青铜器"
-museum: "山西博物院"
+era: "Western Zhou"
+category: "Bronze"
+museum: "Shanxi Museum"
 province: shanxi
-provinceName: "山西省"
+provinceName: "Shanxi"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 2000 from Tomb 114 of the Northern Zhao Jin cemetery, Quwo, Shanxi"
-tags: ["Bronze Ware", "Western Zhou", "Forbidden from Export"]
+tags: ["Bronze Ware","Western Zhou","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Shanxi Museum collection record for the Bird-shaped Zun of the Marquis of Jin", "Shanxi Provincial Cultural Relics Bureau introduction to the Bird-shaped Zun", "Jin State Museum feature on the Jin cemetery excavations", "People's Daily interview on the origin of the name Jin"]

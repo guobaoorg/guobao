@@ -1,16 +1,16 @@
 ---
 id: jing-embroidery
-name: "京绣"
+name: "Beijing Embroidery"
 nameEn: "Beijing Embroidery"
-category: "传统技艺"
-subCategory: "刺绣"
-level: "国家级"
-batch: "第二批"
-origin: "北京"
+category: "Traditional Craft"
+subCategory: "Embroidery"
+level: "National"
+batch: "Second Batch"
+origin: "Beijing"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 inheritor: ""
-tags: ["传统技艺", "刺绣", "国家级非遗"]
+tags: ["Traditional Craft","Embroidery","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《京绣》","北京市文化和旅游厅《京绣》","北京文化馆《京绣传承资料》"]

@@ -1,16 +1,16 @@
 ---
 id: qiang-embroidery
-name: "羌族刺绣"
+name: "Qiang Embroidery"
 nameEn: "Qiang Embroidery"
-category: "传统美术"
-subCategory: "刺绣"
-level: "国家级"
-batch: "第二批"
-origin: "四川阿坝"
+category: "Traditional Fine Arts"
+subCategory: "Embroidery"
+level: "National"
+batch: "Second Batch"
+origin: "Aba, Sichuan"
 province: sichuan
-provinceName: "四川省"
+provinceName: "Sichuan"
 inheritor: ""
-tags: ["传统美术", "刺绣", "国家级非遗"]
+tags: ["Traditional Fine Arts","Embroidery","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《羌族刺绣》","四川省文化和旅游厅《羌族刺绣》","四川阿坝文化馆《羌族刺绣传承资料》"]

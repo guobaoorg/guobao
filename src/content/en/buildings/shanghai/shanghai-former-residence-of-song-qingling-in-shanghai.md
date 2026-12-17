@@ -6,7 +6,7 @@ provinceName: Shanghai City
 city: Shanghai City
 district: Changning District
 category: Important Modern Historical Sites and Representative Buildings
-era: 1948至1981
+era: "1948–1981"
 batch: The Fifth Batch
 tags:
   - Red Tourism

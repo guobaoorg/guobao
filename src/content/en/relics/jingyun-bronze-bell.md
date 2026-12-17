@@ -3,13 +3,13 @@ id: jingyun-bronze-bell
 name: "Jingyun Bronze Bell"
 era: "Tang"
 category: "Bronze"
-museum: "西安碑林博物馆"
+museum: "Xi'an Beilin Museum (Forest of Stone Steles)"
 province: shaanxi
-provinceName: "陕西省"
+provinceName: "Shaanxi"
 batch: 1
 protection: "Grade I"
 excavation: "Cast in 711, originally hung at Jinglong Abbey in Chang'an; now in the Stele Forest Museum, Xi'an"
-tags: ["Bronze", "Tang", "Forbidden from Export"]
+tags: ["Bronze","Tang","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["National Cultural Heritage Administration, 'First Batch of Cultural Relics Prohibited from Overseas Exhibition' (2002)", "Stele Forest Museum, 'Tang Jingyun Bell' collection page", "Stele Forest Museum, research materials on the inscription and casting of the Jingyun Bell"]

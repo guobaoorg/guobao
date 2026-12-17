@@ -1,16 +1,16 @@
 ---
 id: bian-embroidery
-name: "汴绣"
+name: "Bian Embroidery"
 nameEn: "Bian Embroidery"
-category: "传统技艺"
-subCategory: "刺绣"
-level: "国家级"
-batch: "第二批"
-origin: "河南开封"
+category: "Traditional Craft"
+subCategory: "Embroidery"
+level: "National"
+batch: "Second Batch"
+origin: "Kaifeng, Henan"
 province: henan
-provinceName: "河南省"
+provinceName: "Henan"
 inheritor: ""
-tags: ["传统技艺", "刺绣", "国家级非遗"]
+tags: ["Traditional Craft","Embroidery","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《汴绣》","河南省文化和旅游厅《汴绣》","河南开封文化馆《汴绣传承资料》"]

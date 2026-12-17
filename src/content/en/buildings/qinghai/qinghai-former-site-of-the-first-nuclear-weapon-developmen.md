@@ -6,7 +6,7 @@ provinceName: Qinghai Province
 city: Haibei Tibetan Autonomous Prefecture
 district: Haiyan County
 category: Important Modern Historical Sites and Representative Buildings
-era: 1957至1995
+era: "1957–1995"
 batch: The Fifth Batch
 tags:
   - Red Tourism

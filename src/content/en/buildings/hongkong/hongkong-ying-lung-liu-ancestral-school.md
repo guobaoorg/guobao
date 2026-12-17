@@ -7,7 +7,7 @@ city: Bei District
 district: Bei District
 category: Residential Architecture
 era: '1927'
-batch: 2011年1月25日确认
+batch: "Confirmed 25 January 2011"
 tags:
   - Celebrity Former Residence
   - Western-style Houses

@@ -1,16 +1,16 @@
 ---
 id: shaolin-kungfu
-name: "少林功夫"
+name: "Shaolin Kungfu"
 nameEn: "Shaolin Kungfu"
-category: "传统体育、游艺与杂技"
-subCategory: "武术"
-level: "国家级"
-batch: "第一批"
-origin: "河南登封"
+category: "Traditional Sports, Games & Acrobatics"
+subCategory: "Martial Arts"
+level: "National"
+batch: "First Batch"
+origin: "Dengfeng, Henan"
 province: henan
-provinceName: "河南省"
+provinceName: "Henan"
 inheritor: ""
-tags: ["传统体育、游艺与杂技", "武术", "国家级非遗"]
+tags: ["Traditional Sports, Games & Acrobatics","Martial Arts","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《少林功夫》","登封市文化广电旅游体育局《少林武术》","河南省非物质文化遗产保护中心《嵩山少林》"]

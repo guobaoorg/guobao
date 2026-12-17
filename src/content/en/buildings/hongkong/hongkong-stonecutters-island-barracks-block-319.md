@@ -7,7 +7,7 @@ city: Shenshuibu District
 district: Shenshuibu District
 category: Military Architecture
 era: '1890'
-batch: 2009年12月18日确认
+batch: "Confirmed 18 December 2009"
 tags:
   - Stone Structure
 contentStatus: published

@@ -1,16 +1,16 @@
 ---
 id: xifeng-liquor
-name: "西凤酒酿造技艺"
+name: "Xifeng Liquor Brewing Technique"
 nameEn: "Xifeng Liquor Brewing Technique"
-category: "传统技艺"
-subCategory: "酿造"
-level: "国家级"
-batch: "第一批"
-origin: "陕西宝鸡"
+category: "Traditional Craft"
+subCategory: "Brewing"
+level: "National"
+batch: "First Batch"
+origin: "Baoji, Shaanxi"
 province: shaanxi
-provinceName: "陕西省"
+provinceName: "Shaanxi"
 inheritor: ""
-tags: ["传统技艺", "酿造", "国家级非遗"]
+tags: ["Traditional Craft","Brewing","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《西凤酒酿造技艺》","陕西省文化和旅游厅《西凤酒酿造技艺》","陕西宝鸡文化馆《西凤酒酿造技艺传承资料》"]

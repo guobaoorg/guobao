@@ -7,7 +7,7 @@ city: Peninsula
 district: Peninsula
 category: Architecturally Significant Building
 era: Republic of China (1960s)
-batch: 1992年法令
+batch: "1992 Ordinance"
 tags:
   - Church
   - Modernist Architecture

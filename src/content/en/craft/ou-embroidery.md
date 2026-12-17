@@ -1,16 +1,16 @@
 ---
 id: ou-embroidery
-name: "瓯绣"
+name: "Ou Embroidery"
 nameEn: "Ou Embroidery"
-category: "传统技艺"
-subCategory: "刺绣"
-level: "国家级"
-batch: "第二批"
-origin: "浙江温州"
+category: "Traditional Craft"
+subCategory: "Embroidery"
+level: "National"
+batch: "Second Batch"
+origin: "Wenzhou, Zhejiang"
 province: zhejiang
-provinceName: "浙江省"
+provinceName: "Zhejiang"
 inheritor: ""
-tags: ["传统技艺", "刺绣", "国家级非遗"]
+tags: ["Traditional Craft","Embroidery","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《瓯绣》","浙江省文化和旅游厅《瓯绣》","浙江温州文化馆《瓯绣传承资料》"]

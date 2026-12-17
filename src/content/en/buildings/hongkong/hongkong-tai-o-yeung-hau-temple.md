@@ -7,7 +7,7 @@ city: Lidao District
 district: Lidao District
 category: Public Facility
 era: 1914 to 1919
-batch: 1994年首次列级，2010年12月21日确定
+batch: "First listed 1994; confirmed 21 December 2010"
 tags:
   - Water Conservancy Project
 contentStatus: published

@@ -1,15 +1,15 @@
 ---
 id: longquan-celadon
 name: "Longquan Celadon"
-category: "传统技艺"
-subCategory: "陶瓷烧制"
+category: "Traditional Craft"
+subCategory: "Ceramic Firing"
 level: "National"
-batch: "第一批"
-origin: "浙江龙泉"
+batch: "First Batch"
+origin: "Longquan, Zhejiang"
 province: zhejiang
-provinceName: "浙江省"
+provinceName: "Zhejiang"
 inheritor: ""
-tags: ["传统技艺", "陶瓷烧制", "National ICH", "UNESCO ICH"]
+tags: ["Traditional Craft","Ceramic Firing","National ICH","UNESCO ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network, 'Longquan Celadon Firing Technique' (project no. 359, code Ⅷ-9)", "China Intangible Cultural Heritage Network, 'Traditional Firing Technique of Longquan Celadon' (2020-12-28)", "UNESCO Intangible Cultural Heritage, 'Traditional firing technology of Longquan celadon' (nomination no. 00205)", "Ministry of Culture and Tourism of China, '25 Chinese ICH Items Successfully Inscribed on UNESCO Lists' (2010-01-12)", "The Palace Museum, 'Thick-Glaze Technology and Powder-Blue Celadon Firing at the Longquan Kilns'", "Longquan Municipal People's Government, 'Old Heritage Goes Trendy' (2026-10-27)"]

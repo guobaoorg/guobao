@@ -1,16 +1,16 @@
 ---
 id: jinhua-ham
-name: "金华火腿腌制技艺"
+name: "Jinhua Ham Curing Technique"
 nameEn: "Jinhua Ham Curing Technique"
-category: "传统技艺"
-subCategory: "腌腊"
-level: "国家级"
-batch: "第二批"
-origin: "浙江金华"
+category: "Traditional Craft"
+subCategory: "Cured Meats"
+level: "National"
+batch: "Second Batch"
+origin: "Jinhua, Zhejiang"
 province: zhejiang
-provinceName: "浙江省"
+provinceName: "Zhejiang"
 inheritor: ""
-tags: ["传统技艺", "腌腊", "国家级非遗"]
+tags: ["Traditional Craft","Cured Meats","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《金华火腿腌制技艺》","浙江省文化和旅游厅《金华火腿腌制技艺》","浙江金华文化馆《金华火腿腌制技艺传承资料》"]

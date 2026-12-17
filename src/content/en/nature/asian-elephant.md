@@ -3,13 +3,13 @@ id: asian-elephant
 name: "Asian Elephant"
 nameEn: "Asian Elephant"
 scientificName: "Elephas maximus"
-category: "哺乳动物"
-protection: "国家一级"
-iucn: "濒危(EN)"
-distribution: "云南省"
+category: "Mammals"
+protection: "National Class I Protected"
+iucn: "Endangered (EN)"
+distribution: "Yunnan"
 province: yunnan
-provinceName: "云南省"
-tags: ["Mammal", "Nature Treasure"]
+provinceName: "Yunnan"
+tags: ["Mammal","Nature Treasure"]
 confidence: "high"
 contentStatus: published
 sources: ["National Forestry and Grassland Administration note on Asian elephant conservation and monitoring", "Yunnan Provincial Forestry and Grassland Bureau overview of Asian elephant protection", "IUCN Red List assessment for Elephas maximus", "Xinhua report on the northward and southward journey of the elephant herd", "China Wildlife Conservation Association article on human-elephant coexistence"]

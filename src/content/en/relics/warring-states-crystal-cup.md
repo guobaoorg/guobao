@@ -3,13 +3,13 @@ id: warring-states-crystal-cup
 name: "Warring States Crystal Cup"
 era: "Warring States"
 category: "Jade"
-museum: "杭州市博物馆"
+museum: "Hangzhou Museum"
 province: zhejiang
-provinceName: "浙江省"
+provinceName: "Zhejiang"
 batch: 1
 protection: "Grade I"
 excavation: "Unearthed in 1990 at Shitang, Banshan, Hangzhou, Zhejiang"
-tags: ["Jade", "Warring States", "Forbidden from Export"]
+tags: ["Jade","Warring States","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["National Cultural Heritage Administration, 'First Batch of Cultural Relics Prohibited from Overseas Exhibition' (2002)", "Hangzhou Museum, 'Warring States Crystal Cup' collection page", "Hangzhou Institute of Cultural Relics and Archaeology, excavation materials from the Banshan Shitang Warring States tomb"]

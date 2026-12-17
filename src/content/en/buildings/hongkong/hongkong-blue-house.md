@@ -7,7 +7,7 @@ city: Wanzai District
 district: Wanzai District
 category: Residential Architecture
 era: 1915 to 1921
-batch: 1999年12月18日确认
+batch: "Confirmed 18 December 1999"
 tags:
   - Residence
   - Colonial Architecture

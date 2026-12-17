@@ -3,13 +3,13 @@ id: agate-cup-with-gold-beast-head
 name: "Agate Cup with Gold Beast Head"
 era: "Tang"
 category: "Jade"
-museum: "陕西历史博物馆"
+museum: "Shaanxi History Museum"
 province: shaanxi
-provinceName: "陕西省"
+provinceName: "Shaanxi"
 batch: 1
 protection: "Grade I"
 excavation: "Unearthed in 1970 from the Tang cache at Hejiacun, south of Xi'an, Shaanxi"
-tags: ["Jade", "Tang", "Forbidden from Export"]
+tags: ["Jade","Tang","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["National Cultural Heritage Administration, 'First Batch of Cultural Relics Prohibited from Overseas Exhibition' (2002)", "Shaanxi History Museum, 'Agate Cup with Gold Beast Head' collection page", "Shaanxi Provincial Museum, brief report on the Tang cache discovered at Hejiacun south of Xi'an"]

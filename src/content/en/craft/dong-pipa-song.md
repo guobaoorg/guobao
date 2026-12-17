@@ -1,16 +1,16 @@
 ---
 id: dong-pipa-song
-name: "侗族琵琶歌"
+name: "Dong Pipa Song"
 nameEn: "Dong Pipa Song"
-category: "传统音乐"
-subCategory: "民歌"
-level: "国家级"
-batch: "第一批"
-origin: "贵州"
+category: "Traditional Music"
+subCategory: "Folk Songs"
+level: "National"
+batch: "First Batch"
+origin: "Guizhou"
 province: guizhou
-provinceName: "贵州省"
+provinceName: "Guizhou"
 inheritor: ""
-tags: ["传统音乐", "民歌", "国家级非遗"]
+tags: ["Traditional Music","Folk Songs","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《侗族琵琶歌》","贵州省文化和旅游厅《侗族琵琶歌》","贵州文化馆《侗族琵琶歌传承资料》"]

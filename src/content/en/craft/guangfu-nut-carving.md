@@ -1,16 +1,16 @@
 ---
 id: guangfu-nut-carving
-name: "光福核雕"
+name: "Guangfu Pit Carving"
 nameEn: "Guangfu Pit Carving"
-category: "传统技艺"
-subCategory: "雕刻"
-level: "国家级"
-batch: "第二批"
-origin: "江苏苏州"
+category: "Traditional Craft"
+subCategory: "Carving"
+level: "National"
+batch: "Second Batch"
+origin: "Suzhou, Jiangsu"
 province: jiangsu
-provinceName: "江苏省"
+provinceName: "Jiangsu"
 inheritor: ""
-tags: ["传统技艺", "雕刻", "国家级非遗"]
+tags: ["Traditional Craft","Carving","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《光福核雕》","江苏省文化和旅游厅《光福核雕》","江苏苏州文化馆《光福核雕传承资料》"]

@@ -1,16 +1,16 @@
 ---
 id: gujinggong-liquor
-name: "古井贡酒酿造技艺"
+name: "Gujinggong Liquor Brewing Technique"
 nameEn: "Gujinggong Liquor Brewing Technique"
-category: "传统技艺"
-subCategory: "酿造"
-level: "国家级"
-batch: "第二批"
-origin: "安徽亳州"
+category: "Traditional Craft"
+subCategory: "Brewing"
+level: "National"
+batch: "Second Batch"
+origin: "Bozhou, Anhui"
 province: anhui
-provinceName: "安徽省"
+provinceName: "Anhui"
 inheritor: ""
-tags: ["传统技艺", "酿造", "国家级非遗"]
+tags: ["Traditional Craft","Brewing","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《古井贡酒酿造技艺》","安徽省文化和旅游厅《古井贡酒酿造技艺》","安徽亳州文化馆《古井贡酒酿造技艺传承资料》"]

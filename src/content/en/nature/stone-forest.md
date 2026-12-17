@@ -3,12 +3,12 @@ id: stone-forest
 name: "Stone Forest"
 nameEn: "Stone Forest"
 scientificName: "World Natural Heritage"
-category: "世界自然遗产"
-distribution: "云南省"
+category: "World Natural Heritage"
+distribution: "Yunnan"
 province: yunnan
-provinceName: "云南省"
-protection: "世界自然遗产"
-tags: ["World Natural Heritage", "Nature Treasure"]
+provinceName: "Yunnan"
+protection: "World Natural Heritage"
+tags: ["World Natural Heritage","Nature Treasure"]
 confidence: "high"
 contentStatus: published
 sources: ["UNESCO World Heritage Centre description of the South China Karst property", "Stone Forest Scenic Area Administration report on protection of the World Heritage site", "Yunnan Provincial Forestry and Grassland Bureau note on the Stone Forest World Heritage site", "Kunming Municipal Government account of the Stone Forest nomination", "Institute of Karst Geology, Chinese Academy of Geological Sciences study of karst landforms in Lunan Stone Forest"]

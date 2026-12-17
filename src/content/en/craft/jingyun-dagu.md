@@ -1,16 +1,16 @@
 ---
 id: jingyun-dagu
-name: "京韵大鼓"
+name: "Jingyun Dagu"
 nameEn: "Jingyun Dagu"
-category: "曲艺"
-subCategory: "鼓曲"
-level: "国家级"
-batch: "第一批"
-origin: "北京"
+category: "Quyi"
+subCategory: "Drum Ballads"
+level: "National"
+batch: "First Batch"
+origin: "Beijing"
 province: beijing
-provinceName: "北京市"
+provinceName: "Beijing"
 inheritor: ""
-tags: ["曲艺", "鼓曲", "国家级非遗"]
+tags: ["Quyi","Drum Ballads","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《京韵大鼓》","北京市文化和旅游厅《京韵大鼓》","北京文化馆《京韵大鼓传承资料》"]

@@ -1,15 +1,15 @@
 ---
 id: quanzhou-marionette
 name: "Quanzhou String Puppetry"
-category: "传统戏剧"
-subCategory: "木偶戏"
+category: "Traditional Opera"
+subCategory: "Puppetry"
 level: "National"
-batch: "第一批"
-origin: "福建泉州"
+batch: "First Batch"
+origin: "Quanzhou, Fujian"
 province: fujian
-provinceName: "福建省"
+provinceName: "Fujian"
 inheritor: ""
-tags: ["传统戏剧", "木偶戏", "National ICH"]
+tags: ["Traditional Opera","Puppetry","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["China Intangible Cultural Heritage Network entry for Quanzhou string puppetry", "Fujian Provincial Department of Culture and Tourism overview of Quanzhou marionette theatre", "Quanzhou Puppet Troupe collection of traditional marionette plays", "Fujian Normal University study of Quanzhou string puppetry art", "UNESCO Register of Good Safeguarding Practices: strategy for training coming generations of Fujian puppetry practitioners"]

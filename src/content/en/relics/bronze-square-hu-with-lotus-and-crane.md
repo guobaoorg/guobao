@@ -3,13 +3,13 @@ id: bronze-square-hu-with-lotus-and-crane
 name: "Bronze Square Hu with Lotus and Crane"
 era: "Spring and Autumn"
 category: "Bronze"
-museum: "河南博物院"
+museum: "Henan Museum"
 province: henan
-provinceName: "河南省"
+provinceName: "Henan"
 batch: 1
 protection: "Grade I"
 excavation: "Unearthed in 1923 from the Tomb of a Duke of Zheng at Lijialou, Xinzheng, Henan"
-tags: ["Bronze", "Spring and Autumn", "Forbidden from Export"]
+tags: ["Bronze","Spring and Autumn","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["National Cultural Heritage Administration, 'First Batch of Cultural Relics Prohibited from Overseas Exhibition' (2002)", "Henan Museum, 'Square Hu with Lotus and Crane' collection page", "Research literature on the bronzes from the Xinzheng Duke of Zheng tomb"]

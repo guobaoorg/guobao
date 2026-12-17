@@ -1,16 +1,16 @@
 ---
 id: nadam-fair
-name: "那达慕"
+name: "Nadam Fair"
 nameEn: "Nadam Fair"
-category: "民俗"
-subCategory: "节庆"
-level: "国家级"
-batch: "第一批"
-origin: "内蒙古"
+category: "Folk Customs"
+subCategory: "Festivals"
+level: "National"
+batch: "First Batch"
+origin: "Inner Mongolia"
 province: neimenggu
-provinceName: "内蒙古自治区"
+provinceName: "Inner Mongolia"
 inheritor: ""
-tags: ["民俗", "节庆", "国家级非遗"]
+tags: ["Folk Customs","Festivals","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《那达慕》","内蒙古自治区文化和旅游厅《那达慕》","内蒙古文化馆《那达慕传承资料》"]

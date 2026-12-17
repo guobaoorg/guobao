@@ -1,16 +1,16 @@
 ---
 id: liuzi-opera
-name: "柳子戏"
+name: "Liuzi Opera"
 nameEn: "Liuzi Opera"
-category: "传统戏剧"
-subCategory: "地方戏曲"
-level: "国家级"
-batch: "第一批"
-origin: "山东菏泽"
+category: "Traditional Opera"
+subCategory: "Regional Opera"
+level: "National"
+batch: "First Batch"
+origin: "Heze, Shandong"
 province: shandong
-provinceName: "山东省"
+provinceName: "Shandong"
 inheritor: ""
-tags: ["传统戏剧", "地方戏曲", "国家级非遗"]
+tags: ["Traditional Opera","Regional Opera","National ICH"]
 confidence: "high"
 contentStatus: published
 sources: ["中国非物质文化遗产网《柳子戏》","山东省文化和旅游厅《柳子戏》","山东菏泽文化馆《柳子戏传承资料》"]
