@@ -312,4 +312,4 @@
 
 **最终验收**：清理 `.astro` 与 `node_modules/.astro` 后重新 `npm run build` exit 0（13,879 页），`npm run verify:all` exit 0 全绿；preview 实测地图桌面 `sw=1440/sh=1234`、移动 `sw=390/sh=930`，en 详情主文本 CJK=0，主题切换持久化，画廊 36→72 项，en 404 跳转正确。
 
-**尚未收口（如实保留）**：Lighthouse 未在本轮后重跑（`/map/` 性能 TBT 仍偏高，旧基线 57）；小触控控件 28–32px；craft 列表 300 卡未分页（移动页高约 36k px）；部分英文 craft 正文偏模板化；生产切换/DNS/301/回滚待用户确认；本轮修复尚待提交推送。
+**尚未收口（如实保留）**：Lighthouse 未在本轮后重跑（`/map/` 性能 TBT 仍偏高，旧基线 57）；小触控控件 28–32px；craft 列表 300 卡未分页（移动页高约 36k px）；部分英文 craft 正文偏模板化；生产切换/DNS/301/回滚待用户确认。本轮 UI 修复已提交 `bd68442a` 并推送 `main` 与 `test`。

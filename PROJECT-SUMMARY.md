@@ -262,7 +262,7 @@ Markdown 正文按 `##` 标题切分为 `sections` 字段：
 | 5 | 英文 craft 部分正文模板化 | 不属 UI 缺陷，出版级精修可继续加强 |
 | 6 | 隐藏中文来源 | `src/content/en/craft` 180 条与 `nature` 10 条 `sources` 仍中文（模板不渲染，不展示给用户） |
 | 7 | 图片作者署名原名 | 89 个英文页保留中文 Wikimedia 作者名，属署名信息应保留 |
-| 8 | 本轮 UI 修复未提交推送 | 最终构建与 `verify:all` 通过后需 `git commit` 并推 `main` 与 `test` |
+| 8 | ~~本轮 UI 修复未提交推送~~ | ✅ 已提交 `bd68442a` 并推送 `main` 与 `test` |
 
 ---
 
